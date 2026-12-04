@@ -59,6 +59,64 @@
    "method": "auto",
    "note": "wd-research verify: 20 copies match sha256, all quotes found (2026-12-04)",
    "date": "2026-12-04"
+  },
+  {
+   "id": "R1",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04",
+   "version": "facts v2"
+  },
+  {
+   "id": "R2",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04",
+   "version": "facts v2"
+  },
+  {
+   "id": "K1",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04",
+   "version": "facts v2"
+  },
+  {
+   "id": "K2",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04",
+   "version": "facts v2"
+  },
+  {
+   "id": "K3",
+   "stage": "02",
+   "value": 0,
+   "threshold": "0 reads",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "T4r",
+   "stage": "06",
+   "value": 0,
+   "threshold": "0",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04"
   }
  ]
 }

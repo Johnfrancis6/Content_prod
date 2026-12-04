@@ -1,6 +1,6 @@
 {
  "video": "001-nvidia",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "SRC01",
@@ -221,6 +221,17 @@
    "file": "sources/SRC20_supreme_court_per_curiam_23_970.pdf",
    "sha256": "53aaf1f6c21ff33078d62c7b13af27d907c2c04105351279e552d576d8b83387",
    "read_in_full": true
+  },
+  {
+   "id": "SRC21",
+   "kind": "primary",
+   "title": "Quarterly report 10-Q Q2 fiscal 2027",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC21_quarterly_report_10_q_q2_fiscal_2027.htm",
+   "sha256": "4357708bec04d3a21457e76095481119f7f0387ecf7cfebe82acbbb5025b6087",
+   "read_in_full": false
   }
  ],
  "facts": [
@@ -278,11 +289,12 @@
    "quote": "As a result, the Company experienced a significant reduction in revenue from sales of the NV1 and stopped selling the NV1 in the first quarter of 1996.",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "as the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed and stopped in early 1996",
    "calc": null,
    "claim": "NV1 bet on Nvidia's own proprietary standard; by end-1996 the PC industry adopted Microsoft Direct3D and SGI OpenGL; NV1 sales fell and stopped in Q1 1996",
    "source": "SRC01",
-   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+   "locator": "Management's Discussion and Analysis, Overview (¶198)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F005",
@@ -297,7 +309,8 @@
    "calc": null,
    "claim": "Nvidia stopped developing the NV2 (a game-console chip) and started developing the RIVA128 for the mainstream PC",
    "source": "SRC01",
-   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+   "locator": "Management's Discussion and Analysis, Overview (¶198)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F006",
@@ -308,11 +321,12 @@
    "quote": "Rapid changes in the industry forced NVIDIA to give up the contract in a near-death brush with bankruptcy, which Sega’s leadership helped avert.",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "Jensen Huang has said that dropping the Sega contract brought Nvidia close to bankruptcy, and that Sega's leadership helped it survive",
+   "wording": "in Nvidia's own telling, giving up the Sega contract was “a near-death brush with bankruptcy”, and Sega's leadership helped it survive",
    "calc": null,
-   "claim": "Nvidia's own account (Huang, NTU commencement speech, 27 May 2023): giving up the Sega console contract was a near-death brush with bankruptcy that Sega's leadership helped avert",
+   "claim": "Nvidia's own account of Huang's NTU commencement speech (27 May 2023), in the blog's narration: giving up the Sega console contract was a near-death brush with bankruptcy that Sega's leadership helped avert",
    "source": "SRC06",
-   "locator": "NVIDIA blog post on the NTU speech, ¶20"
+   "locator": "NVIDIA blog post on the NTU speech, ¶20",
+   "counter_check": "corrected"
   },
   {
    "id": "F007",
@@ -327,7 +341,8 @@
    "calc": null,
    "claim": "Huang's lesson from the Sega episode, in his words",
    "source": "SRC06",
-   "locator": "NVIDIA blog post on the NTU speech, ¶21"
+   "locator": "NVIDIA blog post on the NTU speech, ¶21",
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -342,7 +357,8 @@
    "calc": null,
    "claim": "RIVA128 commercial shipments began in August 1997 (RIVA128ZX March 1998, RIVA TNT July 1998), compatible with Microsoft Direct3D",
    "source": "SRC01",
-   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+   "locator": "Management's Discussion and Analysis, Overview (¶198)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
@@ -450,11 +466,12 @@
    "quote": "The net proceeds to the Company from the sale of the 3,500,000 shares of Common Stock offered hereby are estimated to be approximately $37.3 million",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "about $37 million",
    "calc": null,
    "claim": "Estimated net proceeds to Nvidia from the IPO (USD 43.1 m if the over-allotment was exercised in full)",
    "source": "SRC01",
-   "locator": "Use of Proceeds (¶169)"
+   "locator": "Use of Proceeds (¶169)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F016",
@@ -480,11 +497,12 @@
    "quote": "In April 2000, Microsoft paid us $200.0 million as an advance against graphics chip purchases.",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "Microsoft paid Nvidia a $200 million advance on future Xbox chip purchases",
    "calc": null,
    "claim": "Microsoft paid Nvidia a USD 200.0 m advance against Xbox graphics chip purchases (agreement of 5 March 2000)",
    "source": "SRC03",
-   "locator": "Item 1. Business, Microsoft Xbox (¶83)"
+   "locator": "Item 1. Business, Microsoft Xbox (¶83)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F018",
@@ -514,7 +532,8 @@
    "calc": null,
    "claim": "In 1998 3dfx sued Nvidia for patent infringement over the RIVA TNT chips; Nvidia countersued in 2000; both suits were dismissed after the asset purchase",
    "source": "SRC03",
-   "locator": "Item 3. Legal Proceedings (¶121) and ¶162"
+   "locator": "Item 3. Legal Proceedings (¶121) and ¶162",
+   "counter_check": "confirmed"
   },
   {
    "id": "F020",
@@ -542,9 +561,10 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "claim": "2 July 2008: Nvidia announced a USD 150–200 m charge for notebook chips failing in the field (weak die/packaging material)",
+   "claim": "2 July 2008: Nvidia announced a USD 150–200 m charge for notebook chips failing in the field; no root cause determined, weak die/packaging material named as one contributing factor",
    "source": "SRC11",
-   "locator": "8-K, Item 8.01"
+   "locator": "8-K, Item 8.01",
+   "counter_check": "confirmed"
   },
   {
    "id": "F022",
@@ -559,7 +579,8 @@
    "calc": null,
    "claim": "Charge actually recorded in July 2008 for the defective notebook chips",
    "source": "SRC04",
-   "locator": "Item 7. MD&A (¶189); also Notes (¶462)"
+   "locator": "Item 7. MD&A (¶189); also Notes (¶462)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F023",
@@ -649,7 +670,8 @@
    "calc": null,
    "claim": "Fiscal 2009 annual report: new GeForce GTX 285/295 chips were designed on CUDA (Compute Unified Device Architecture)",
    "source": "SRC04",
-   "locator": "Item 1. Business (¶134)"
+   "locator": "Item 1. Business (¶134)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F029",
@@ -662,9 +684,10 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "claim": "AlexNet (Krizhevsky, Sutskever, Hinton, NIPS 2012) was trained in five to six days on two Nvidia GTX 580 3GB gaming GPUs",
+   "claim": "AlexNet (Krizhevsky, Sutskever, Hinton, NIPS 2012) was trained in five to six days on two Nvidia GTX 580 3GB GPUs",
    "source": "SRC18",
-   "locator": "Section 5, Details of learning, p. 6"
+   "locator": "Section 5, Details of learning, p. 6",
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -679,7 +702,8 @@
    "calc": null,
    "claim": "SEC order: in fiscal 2018 Nvidia did not disclose that cryptomining was a significant element of the growth of its gaming GPU revenue",
    "source": "SRC07",
-   "locator": "SEC press release 2022-79, ¶2"
+   "locator": "SEC press release 2022-79, ¶2",
+   "counter_check": "confirmed"
   },
   {
    "id": "F031",
@@ -694,7 +718,8 @@
    "calc": null,
    "claim": "Nvidia agreed, without admitting or denying the findings, to a cease-and-desist order and a USD 5.5 m penalty (6 May 2022)",
    "source": "SRC07",
-   "locator": "SEC press release 2022-79, ¶5"
+   "locator": "SEC press release 2022-79, ¶5",
+   "counter_check": "confirmed"
   },
   {
    "id": "F032",
@@ -707,9 +732,10 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "claim": "11 Dec 2024: the Supreme Court dismissed Nvidia's appeal in the investors' crypto suit (NVIDIA v. E. Ohman J:or Fonder AB, No. 23-970) as improvidently granted, so the suit continues",
+   "claim": "11 Dec 2024: the Supreme Court dismissed Nvidia's appeal in the investors' crypto suit (NVIDIA v. E. Ohman J:or Fonder AB, No. 23-970) as improvidently granted",
    "source": "SRC20",
-   "locator": "Per curiam, No. 23-970 (date: docket SRC19, entry of Dec 11 2024)"
+   "locator": "Per curiam, No. 23-970 (date: docket SRC19, entry of Dec 11 2024)",
+   "counter_check": "corrected"
   },
   {
    "id": "F033",
@@ -739,7 +765,8 @@
    "calc": null,
    "claim": "27 April 2020: Nvidia completed the Mellanox acquisition for about USD 7.0 bn",
    "source": "SRC17",
-   "locator": "8-K, Item 2.01"
+   "locator": "8-K, Item 2.01",
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -769,7 +796,8 @@
    "calc": null,
    "claim": "8 Feb 2022: Nvidia and SoftBank terminated the Arm deal because of significant regulatory challenges",
    "source": "SRC14",
-   "locator": "8-K, Item 1.02"
+   "locator": "8-K, Item 1.02",
+   "counter_check": "confirmed"
   },
   {
    "id": "F037",
@@ -784,7 +812,8 @@
    "calc": null,
    "claim": "26 Aug 2022: the US government imposed a licence requirement on exports of Nvidia's A100 and H100 chips to China (incl. Hong Kong) and Russia",
    "source": "SRC15",
-   "locator": "8-K, Item 8.01"
+   "locator": "8-K, Item 8.01",
+   "counter_check": "confirmed"
   },
   {
    "id": "F038",
@@ -810,11 +839,12 @@
    "quote": "As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "a $4.5 billion charge (Nvidia had first expected up to $5.5 billion)",
    "calc": null,
    "claim": "Charge actually recorded in Q1 fiscal 2026 for H20 excess inventory and purchase obligations",
    "source": "SRC05",
-   "locator": "Item 1A. Risk Factors, export controls (¶257)"
+   "locator": "Item 1A. Risk Factors, export controls (¶257)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F040",
@@ -829,7 +859,8 @@
    "calc": null,
    "claim": "After licences granted in Aug 2025, Nvidia made about USD 60 m of H20 revenue; US officials expected 15% or more of licensed sales revenue (no regulation published)",
    "source": "SRC05",
-   "locator": "Item 1A. Risk Factors, export controls (¶258)"
+   "locator": "Item 1A. Risk Factors, export controls (¶258)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F041",
@@ -844,7 +875,8 @@
    "calc": null,
    "claim": "Nvidia says the Chinese government has discouraged customers from buying its data center products",
    "source": "SRC05",
-   "locator": "Item 1A. Risk Factors (¶269)"
+   "locator": "Item 1A. Risk Factors (¶269)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -986,7 +1018,8 @@
    },
    "claim": "Share of fiscal 2026 revenue from the Data Center market",
    "source": "SRC05",
-   "locator": "computed from F048 and F045"
+   "locator": "computed from F048 and F045",
+   "counter_check": "confirmed"
   },
   {
    "id": "F051",
@@ -1030,7 +1063,8 @@
    },
    "claim": "Revenue multiple, fiscal 2026 vs fiscal 2009 (the 2008 crisis year)",
    "source": "SRC02",
-   "locator": "computed from F045 and F024"
+   "locator": "computed from F045 and F024",
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -1041,11 +1075,12 @@
    "quote": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "a single direct customer, unnamed in the filing, made 22% of revenue",
    "calc": null,
    "claim": "Fiscal 2026: one direct customer made 22% of revenue and another 14%",
    "source": "SRC05",
-   "locator": "Item 1A. Risk Factors (¶487); also Notes (¶933)"
+   "locator": "Item 1A. Risk Factors (¶487); also Notes (¶933)",
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1127,7 +1162,8 @@
    "calc": null,
    "claim": "29 Oct 2025: Nvidia became the first company worth USD 5 trillion on the stock market, three months after first passing USD 4 trillion",
    "source": "SRC08",
-   "locator": "AP story, opening paragraph"
+   "locator": "AP story, opening paragraph",
+   "counter_check": "confirmed"
   },
   {
    "id": "F059",
@@ -1138,11 +1174,12 @@
    "quote": "evaporating $593 billion of the chipmaker's market value, a record one-day loss for any company on Wall Street.",
    "status": "contested",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "nearly $600 billion, the biggest one-day loss for any company on Wall Street (figures vary: $589 bn to $593 bn)",
    "calc": null,
    "claim": "27 Jan 2025 (DeepSeek sell-off): Nvidia's market value fell by USD 593 bn, a record one-day loss for any Wall Street company (Reuters, LSEG data)",
    "source": "SRC10",
-   "locator": "Reuters story, ¶ beginning 'Global investors were worried'"
+   "locator": "Reuters story, ¶ beginning 'Global investors were worried'",
+   "counter_check": "contested"
   },
   {
    "id": "F060",
@@ -1153,11 +1190,58 @@
    "quote": "This wiped out over $589 billion in market capitalization for the company",
    "status": "contested",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "nearly $600 billion (Tom's Hardware: $589 bn); do not use its 'from the opening price' basis",
    "calc": null,
    "claim": "Same day, other figure: Tom's Hardware reports USD 589 bn wiped out, shares down nearly 17%",
    "source": "SRC09",
-   "locator": "Tom's Hardware story, second paragraph"
+   "locator": "Tom's Hardware story, second paragraph",
+   "counter_check": "contested"
+  },
+  {
+   "id": "F061",
+   "type": "fact",
+   "claim": "After the Supreme Court dismissal, the investors' crypto suit was remanded to the district court (20 Feb 2025), which certified a class of investors on 25 Mar 2026",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-07-26",
+   "source": "SRC21",
+   "locator": "Part II, Item 1 Legal Proceedings, Securities Class Action and Derivative Lawsuits (¶1846)",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "the investors' case went back to the lower court, which in March 2026 let it go ahead as a class action; nothing has been decided on the merits",
+   "calc": null,
+   "quote": "On February 20, 2025, the Ninth Circuit’s judgment, entered August 25, 2023 and corrected August 28, 2023, took effect, and the case was remanded to the district court for further proceedings.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F062",
+   "type": "opinion",
+   "claim": "Nvidia's own account: the 2007 decision to put CUDA into all its GPUs was an expensive, criticised long-term bet that did not pay off for years, until the chips were used for machine learning",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-05-27",
+   "source": "SRC06",
+   "locator": "NVIDIA blog post on the NTU speech, ¶22",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "in Nvidia's own telling, putting CUDA into every chip in 2007 was a costly bet that only paid off once researchers started using the chips for machine learning",
+   "calc": null,
+   "quote": "The second was the decision in 2007 to put CUDA into all the company’s GPUs, enabling them to crunch data in addition to handling 3D graphics."
+  },
+  {
+   "id": "F063",
+   "type": "fact",
+   "claim": "When the Arm deal was terminated, the sellers kept the USD 1.25 bn Nvidia had prepaid; Nvidia planned a USD 1.36 bn charge in Q1 fiscal 2023",
+   "value": 1.25,
+   "unit": "USD bn",
+   "as_of": "2022-02-08",
+   "source": "SRC14",
+   "locator": "8-K, Item 1.02 (¶43)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "In accordance with the terms of the Purchase Agreement, the Sellers will retain the $1.25 billion prepaid by the Company, and the Company will retain its 20-year Arm license."
   }
  ],
  "colour": [],
@@ -1282,7 +1366,7 @@
   },
   {
    "date": "2024-12-11",
-   "event": "Supreme Court lets the investors' crypto suit go on",
+   "event": "Supreme Court dismisses Nvidia's appeal in the investors' crypto suit",
    "facts": [
     "F032"
    ]
@@ -1319,11 +1403,18 @@
     "F050",
     "F046"
    ]
+  },
+  {
+   "date": "2026-03-25",
+   "event": "District court certifies the investors' class action",
+   "facts": [
+    "F061"
+   ]
   }
  ],
  "central_question": {
   "question": "How did a graphics-chip start-up that nearly failed become the company the AI industry depends on?",
-  "answer": "Partly documented. The near-failure is real but mostly told by Nvidia itself: the NV1 bet on a proprietary standard lost to Direct3D/OpenGL (F004), the console chip was dropped (F005) and Huang says this nearly bankrupted the company (F006). Nvidia survived by switching to the industry standard with RIVA128 (F008), then raised IPO money (F015) and won the Xbox advance (F017). Its graphics chips became general-purpose computers (CUDA, F028), and researchers used two of its gaming GPUs for the 2012 AlexNet breakthrough (F029). It added networking (Mellanox, F034) and by fiscal 2026 data centers made 89.7% of revenue (F050), with revenue 63 times its 2009 crisis level (F052). Not documented here: a primary source tying CUDA strategy directly to its AI dominance; that causal link stays an interpretation.",
+  "answer": "Partly documented. The near-failure is real but mostly told by Nvidia itself: the NV1 bet on a proprietary standard lost to Direct3D/OpenGL (F004), the console chip was dropped (F005) and Huang says this nearly bankrupted the company (F006). Nvidia survived by switching to the industry standard with RIVA128 (F008), then raised IPO money (F015) and won the Xbox advance (F017). Its graphics chips became general-purpose computers (CUDA, F028), and researchers used two of its GTX 580 graphics cards for the 2012 AlexNet breakthrough (F029). It added networking (Mellanox, F034) and by fiscal 2026 data centers made 89.7% of revenue (F050), with revenue 63 times its 2009 crisis level (F052). Not documented here: a primary source tying CUDA strategy directly to its AI dominance; that causal link stays an interpretation.",
   "facts": [
    "F004",
    "F005",
@@ -1369,6 +1460,64 @@
    "from": "IPO investors",
    "to": "Nvidia (net proceeds)",
    "amount_fact": "F015"
+  }
+ ],
+ "changes": [
+  {
+   "fact": "F006",
+   "why": "N0001: the quoted sentence is the NVIDIA blog's narration, not Huang's words; claim and wording now attribute it to Nvidia's account"
+  },
+  {
+   "fact": "F032",
+   "why": "N0002: 'so the suit continues' had no source; removed here and sourced as F061 (SRC21)"
+  },
+  {
+   "fact": "F061",
+   "why": "N0002: new fact from Nvidia's 10-Q Q2 FY2027 (SRC21): remand on 20 Feb 2025, class certified on 25 Mar 2026"
+  },
+  {
+   "fact": "F059",
+   "why": "N0003: contested amount; wording uses 'nearly $600 billion'"
+  },
+  {
+   "fact": "F060",
+   "why": "N0003: contested amount; wording warns against the opening-price basis"
+  },
+  {
+   "fact": "F062",
+   "why": "N0004 (part): Nvidia's own account of the 2007 CUDA decision, from SRC06 ¶22"
+  },
+  {
+   "fact": "F053",
+   "why": "N0005: wording keeps the customer unnamed"
+  },
+  {
+   "fact": "F021",
+   "why": "N0006: no root cause determined; the material is one contributing factor"
+  },
+  {
+   "fact": "F004",
+   "why": "N0007: wording follows the source's chronology"
+  },
+  {
+   "fact": "F029",
+   "why": "N0008: 'gaming' removed (not in SRC18); central-question answer updated the same way"
+  },
+  {
+   "fact": "F015",
+   "why": "N0009: wording 'about $37 million'"
+  },
+  {
+   "fact": "F017",
+   "why": "N0010: wording 'advance on future chip purchases'"
+  },
+  {
+   "fact": "F039",
+   "why": "N0012: wording separates the $5.5 bn estimate from the $4.5 bn recorded"
+  },
+  {
+   "fact": "F063",
+   "why": "N0014: new fact, Arm prepayment kept by the sellers (SRC14 ¶43)"
   }
  ]
 }

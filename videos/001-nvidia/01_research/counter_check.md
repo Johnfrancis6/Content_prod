@@ -1,7 +1,7 @@
-# Counter-check · 001-nvidia · facts v1
+# Counter-check · 001-nvidia · facts v1 (+ F061 of v2)
 > checker: wd-factcheck (independent session, never saw A1's session or dossier.md) · date: 2026-12-04 · copies: `wd-research drive pull 001-nvidia`, R6 clean · 27 key facts (sensitive + central question)
 
-Verdicts: 23 confirmed · 2 corrected (F006, F032) · 2 contested (F059, F060). No blocking note. Notes N0001–N0014 in `notes.json`.
+Verdicts on the 27 key facts of v1: 23 confirmed · 2 corrected (F006, F032) · 2 contested (F059, F060). v2 adds one key fact, F061 (confirmed). No blocking note. Notes N0001–N0014 in `notes.json`.
 Web searches: US web search tool, 2026-12-04. EDGAR reads: `wd-research` fetcher (declared User-Agent), 2026-12-04.
 
 ## F004 · confirmed
@@ -129,6 +129,10 @@ Web searches: US web search tool, 2026-12-04. EDGAR reads: `wd-research` fetcher
 - reread: SRC09 (Tom's Hardware) ¶535: "wiped out over $589 billion"; "nearly 17% drop from its opening price of $142.02". Matches the copy. "From its opening price" is a doubtful basis: the ≈ 17 % fall is usually measured from the previous close.
 - search: (web) same query as F059 → Bloomberg confirms $589 bn; the Reuters/LSEG copy says $593 bn
 - note: N0003 (major).
+
+## F061 · confirmed
+- reread: (added by A1 in facts v2, from N0002) SRC21 ¶1846: "On February 20, 2025, the Ninth Circuit's judgment … took effect, and the case was remanded to the district court"; "On March 25, 2026, the district court granted plaintiffs' motion for class certification". Matches. The SRC21 sha256 (4357708b…) is the copy the checker read during the F032 search.
+- search: (web) the F032 query → Kessler Topaz and a Reuters column (Apr 2026) confirm the certification and Nvidia's appeal of it; a settlement filed on 24 Nov 2026 is reported by one aggregator only (see N0002)
 
 ## Files read
 - CLAUDE.md

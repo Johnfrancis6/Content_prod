@@ -9,7 +9,10 @@
   "problem": "The quote is the NVIDIA blog's narration (SRC06 ¶20), not Huang's words; the wording 'Jensen Huang has said…' attributes a paraphrase to him.",
   "effect": "The narrator would put words in a real person's mouth (bible §4: real people speak only through documented quotes).",
   "suspected_cause": "¶20 sits between two of Huang's quotes. Fix: wording 'In Nvidia's own telling, giving up the Sega contract was a near-death brush with bankruptcy'; for Huang's own words, add a transcript of the 27 May 2023 speech (e.g. Digitimes: 'I needed Sega to pay us or Nvidia would be out of business') as a new source and fact.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F006 claim and wording now attribute the sentence to Nvidia's account; no transcript added (Huang's own words stay limited to F007)",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0002",
@@ -21,7 +24,10 @@
   "problem": "'so the suit continues' is not in SRC20 (the per curiam only dismisses the writ); the clause has no source, and the case has moved since.",
   "effect": "An unsourced statement about live litigation in a sensitive fact.",
   "suspected_cause": "Inference from the dismissal. Fix: source it to Nvidia's 10-Q for Q2 fiscal 2027 (filed 2026-08-26, legal proceedings): remanded to the district court on 20 Feb 2025, class certified on 25 Mar 2026. One aggregator reports a settlement filed on 24 Nov 2026: check the docket (4:18-cv-07669-HSG) before the script.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "'so the suit continues' removed from F032; new key fact F061 from SRC21 (10-Q Q2 FY2027): remand 20 Feb 2025, class certified 25 Mar 2026. The reported Nov 2026 settlement is not added: one aggregator only, to check at stage 03 against the docket",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0003",
@@ -33,7 +39,10 @@
   "problem": "The size of the 27 Jan 2025 loss is contested: $593 bn (Reuters/LSEG copy, SRC10) vs $589 bn (Bloomberg; Reuters via Investing.com; SRC09). F060's '17% from its opening price' is a doubtful basis (the fall is measured from the previous close).",
   "effect": "A precise figure on screen could be wrong whichever one we pick.",
   "suspected_cause": "Different data vendors and share counts. Fix: say 'nearly $600 billion, the biggest one-day loss in Wall Street history', or attribute both figures; do not use Tom's Hardware's opening-price basis.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F059 and F060 stay contested; wording 'nearly $600 billion' with the $589–593 bn range; Tom's opening-price basis flagged",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0004",
@@ -45,7 +54,11 @@
   "problem": "F028 (fiscal 2009 10-K, GTX 285/295 'designed based on CUDA') is a late, weak support for the central-question step 'its graphics chips became general-purpose computers'. CUDA was announced in Nov 2006 with the GeForce 8800 GTX.",
   "effect": "The turning point of the answer rests on a side remark in a 2009 product list.",
   "suspected_cause": "Suggestion (new facts, not added by the checker): Nvidia's own account in SRC06 ¶22 (2007 decision to put CUDA in all GPUs, costly, 'didn't pay off for years until … machine learning') and a primary source for the Nov 2006 CUDA launch. Counterview (Jon Peddie Research): the moat came from software and developers, not foresight about AI. This supports keeping the CUDA→AI link as interpretation.",
-  "status": "open"
+  "status": "refused",
+  "closed_by": "A1",
+  "resolution": "partly applied: F062 added (Nvidia's own account of the 2007 CUDA decision, SRC06 ¶22)",
+  "evidence": "facts.json v2 (changes)",
+  "reason": "A primary source for the Nov 2006 CUDA launch is new research, out of stage 02 scope (brief: new facts are suggested, not added). F028 stays in the central question, whose answer already treats the CUDA→AI link as interpretation. Franco decides whether A1 researches it before the plan."
  },
  {
   "id": "N0005",
@@ -57,7 +70,10 @@
   "problem": "'Direct customers' (SRC05 ¶932) include distributors, ODMs, OEMs and system integrators; the 22% buyer is not identified and may not be the end user.",
   "effect": "The script could name or imply a tech giant.",
   "suspected_cause": "Wording risk only. Say 'a single customer, unnamed in the filing'.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F053 wording keeps the customer unnamed",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0006",
@@ -69,7 +85,10 @@
   "problem": "The 8-K says no root cause was determined; the weak material set, system thermal designs and customer use patterns are 'contributing factors' (SRC11 ¶38). The claim's '(weak die/packaging material)' reads as the single cause.",
   "effect": "Overstated certainty about the defect.",
   "suspected_cause": "Shortened claim. Say 'chips failing in laptops; Nvidia blamed in part a weak packaging material'.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F021 claim: no root cause determined; material named as one contributing factor",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0007",
@@ -81,7 +100,10 @@
   "problem": "SRC01 says NV1 sales stopped in Q1 1996 and that the industry had adopted Direct3D/OpenGL 'by the end of 1996'.",
   "effect": "Telling it as 'the standards won, then sales stopped' reverses the source's dates.",
   "suspected_cause": "Source chronology. Say 'as the industry moved to Microsoft's and SGI's standards, NV1 sales collapsed'.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F004 wording follows the source's chronology",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0008",
@@ -93,7 +115,10 @@
   "problem": "'gaming GPUs' is not in SRC18 (it says 'two NVIDIA GTX 580 3GB GPUs').",
   "effect": "Unsourced qualifier.",
   "suspected_cause": "Common knowledge added to the claim. Either source 'GeForce = gaming line' or say 'two Nvidia graphics cards'.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "'gaming' removed from F029 and from the central-question answer",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0009",
@@ -105,7 +130,10 @@
   "problem": "The prospectus figure ($37.3 m) is an estimate; SRC03 ¶461 records $37.5 m net of $4.5 m issuance costs.",
   "effect": "None if said as 'about $37 million'.",
   "suspected_cause": "Estimate vs recorded. Optional: add the recorded figure as a fact.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F015 wording 'about $37 million'; the recorded $37.5 m is not added (same rounding)",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0010",
@@ -117,7 +145,10 @@
   "problem": "The $200 m was an advance against chip purchases, partly repayable or convertible into preferred stock if Microsoft ended the deal (SRC03 ¶83). A pricing dispute later went to arbitration and was settled in Feb 2003 (press).",
   "effect": "Calling it a 'payment' or a 'bet' would overstate it.",
   "suspected_cause": "Context. Say 'an advance on future chips'.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F017 wording 'advance on future Xbox chip purchases'",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0011",
@@ -141,7 +172,10 @@
   "problem": "SRC16 (8-K, April 2025) expected 'up to approximately $5.5 billion' of H20 charges; $4.5 bn is the amount recorded (SRC05).",
   "effect": "The two figures could be mixed up.",
   "suspected_cause": "Estimate vs recorded. Use $4.5 bn; mention $5.5 bn only as the first estimate.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "F039 wording separates the $5.5 bn estimate from the $4.5 bn recorded",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  },
  {
   "id": "N0013",
@@ -153,7 +187,10 @@
   "problem": "The SRC08 copy is dated 30 Oct 2025; the event (and the claim) is 29 Oct 2025, confirmed by Fortune, Boston Globe and Semafor (closed at $207.04, ≈ $5.03 tn).",
   "effect": "None; the date is right.",
   "suspected_cause": "Syndication date. Optional: add the 29 Oct date's source in the locator.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "no change: the 29 Oct 2025 date is right; the AP copy carries the syndication date",
+  "evidence": "counter_check.md F058 (Fortune, Boston Globe, Semafor)",
+  "closed_by": "A1"
  },
  {
   "id": "N0014",
@@ -165,6 +202,9 @@
   "problem": "SRC14 ¶43 also says the sellers keep Nvidia's $1.25 bn prepayment and Nvidia records a $1.36 bn charge.",
   "effect": "A missed 'who paid' detail for the Arm episode.",
   "suspected_cause": "Suggestion: add as a fact (same source, same paragraph).",
-  "status": "open"
+  "status": "closed",
+  "resolution": "new fact F063 (SRC14 ¶43): sellers keep the $1.25 bn prepayment",
+  "evidence": "facts.json v2 (changes)",
+  "closed_by": "A1"
  }
 ]
