@@ -4,9 +4,13 @@
 **Phase 3 approved** (D-23, 2026-12-04). **Phase 4 written**: `docs/phase4_specification.md` + bible v1. **Waiting for Franco's explicit approval of phase 4.** Nothing is built.
 
 ## What Franco must do now
-Read and approve phase 4 (or send changes). Then, for construction: propose the pilot video subject, subscribe to ElevenLabs, provide a Drive OAuth token as an environment secret (for rclone test).
+- Approve phase 4 (still pending).
+- rclone setup (choice a, 2026-12-04): Google Cloud project `whosedime-rclone` created, Drive API enabled, OAuth client (Desktop) created, consent screen **published in production** (homepage = Franco's GitHub Pages page; a Google Doc link was refused: "Missing domain: google.com"). Franco runs `rclone authorize "drive" <client_id> <client_secret>` on his Windows PC and stores, as **environment variables** (never in the repo): `RCLONE_CONFIG_WDDRIVE_TYPE=drive`, `_SCOPE=drive`, `_ROOT_FOLDER_ID=1yH9oA7cV2NeVfHovWWOPfeUlbZRqcrAW` (Drive folder `WhoseDime`), `_CLIENT_ID`, `_CLIENT_SECRET`, `_TOKEN` (JSON on one line).
 
-## Next step after approval
+## Next step
+- **Test 2 (Drive ⇄ container) as soon as the variables exist** (check names only with `env | grep -o '^RCLONE_CONFIG_WDDRIVE_[A-Z_]*'`, never print values): download rclone from downloads.rclone.org (reachable, measured 2026-12-04), `rclone lsd wddrive:`, round-trip a 50 MB WAV into `WhoseDime/_probes`, compare sha256, time it, record as measured in STATE and phase4 §7.2. If the token is missing or refused, guide Franco (French) through the steps above.
+
+## After phase 4 approval
 Construction order (phase4 §7.2): test 1 voice chain (ElevenLabs → Qwen3-TTS on Colab T4, blind listening) and test 2 Drive transfer, in parallel; then mixed image block; then research/script/validator; story reel + Braintrust; sound + publish; full pilot.
 
 ## Open points (settled — kept for history)
@@ -44,3 +48,4 @@ Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-1
 - 2026-12-04 — Session 2: remaining points settled (D-17…D-22); bible and phase 3 updated; awaiting phase 3 approval.
 - 2026-12-04 — Session 2: research on studio practices (`docs/research_studio_practices.md`, 14 practices, sources dated); mapping to Whose Dime proposed, awaiting Franco.
 - 2026-12-04 — Session 2: D-23 (phase 3 approved + studio practices), D-24 (no voice audition); phase 4 specification and bible v1 written; awaiting phase 4 approval.
+- 2026-12-04 — Session 2: Drive connector measured (upload ≤ ~7.5 MB, no practical download) → Franco chose rclone (D-25); OAuth app set up and published; handoff to session 3 for test 2.
