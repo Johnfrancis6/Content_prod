@@ -24,6 +24,7 @@ Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-1
 - Cloudflare Workers AI `@cf/black-forest-labs/flux-2-dev` works through the connected account (2 images generated).
 - Remotion 4.0.548 + preinstalled headless Chromium (`/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`): coded character scene, 5 s at 1080p30 renders in **18 s** (concurrency 4); with an SVG `feTurbulence`/`feDisplacementMap` "boil" filter: **86 s**. Extrapolation for 12 min without that filter: ≈ 45 min (not measured on a full video).
 - No PyTorch / GPU in the container: GPU work goes to Colab.
+- Google Drive connector (2026-12-04, session 2, method: `create_file` with a file reference into `WhoseDime/_probes/`): existing folder `WhoseDime` found, write allowed. Upload of a 160 KB PNG: OK, size identical. Upload of 10.5 MB and 8.9 MB WAV: **refused**, limit 10 MB per call, about **7.5 MB of file** per request. Download (`download_file_content`) returns the file as base64 inside the conversation, per the tool description (not tested, to spare context): unusable for images and WAV coming back into the container.
 
 ## Verified by reading official sources (2026-12-04)
 - YouTube monetization policies: "Generic or Repetitive Content" (renamed "inauthentic" 2025-07-15), AI personas on sensitive topics incl. "AI-generated podcast hosts offering financial guidance" not monetizable; channel-level review. Disclosure: "Cloning one's own voice" = minor; non-realistic animation needs no disclosure.
