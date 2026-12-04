@@ -1,10 +1,10 @@
 # State — 2026-12-04
 
 ## Where we are
-End of **phase 3** (solutions + bible proposed). Phase 3 is **not yet approved**: Franco must settle the open points below. Then write **phase 4** (specification, see `docs/BRIEF.md`).
+End of **phase 3**. All open points settled by Franco on 2026-12-04 (D-13…D-22). **Waiting for Franco's explicit approval of phase 3** before writing phase 4. Then write **phase 4** (specification, see `docs/BRIEF.md`).
 
 ## What Franco must do now
-Answer the open points 1–6 below (in French, in the new session).
+Approve phase 3 (bible v0.1 + phase3_solutions.md as updated), then phase 4 is written.
 
 ## Open points (settle with Franco before phase 4)
 Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-15), plus principle D-16. Still open: 1, 2, 3; 4 (confirm reading of D-13 + the other [proposé] items); 5b (which style reference wins: D-11 vs `standing_reference_02.png`) and verdict on cast v2.
@@ -37,3 +37,4 @@ Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-1
 ## Log
 - 2026-12-04 — Session 1 (architect): phases 0–3 written; decisions D-01…D-12; style probes (Flux images, Remotion v1 and v2). Handoff to a new session.
 - 2026-12-04 — Session 2: cast v2 probe (corpulence); Franco's answers recorded as D-13…D-16; bible v0.1 and phase 3 updated (per-video casting replaces the fixed troupe; mixed image+code system; variety rule removed).
+- 2026-12-04 — Session 2: remaining points settled (D-17…D-22); bible and phase 3 updated; awaiting phase 3 approval.

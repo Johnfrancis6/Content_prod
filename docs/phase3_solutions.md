@@ -171,12 +171,12 @@ Les champs qu'attendait le script (citation, source, date, unité, confiance, co
 | 🟠 **C2** Deux passages de voix | Le casting (D-15) produit, avant V1, un court **clip de référence** par voix (échantillon ElevenLabs). La prévisualisation de V1 le fait entendre. Aucune génération Qwen avant le verrouillage du script. Une seule génération ensuite, puis V2. |
 | 🟡 **C3** Langues | Anglais seul. Les textes affichés à l'écran sont tous isolés dans `script.json` / `shots.json` pour une traduction ultérieure. Rien d'autre n'est préparé maintenant. |
 | 🟠 **D2** Structure figée | Les 6 temps du son et l'accroche en 4 temps sont retirés. Les sections portent un titre libre. L'empreinte (bible §5) est tenue en journal, sans règle bloquante (D-13). |
-| 🟠 **D3** Part de dialogue | Recommandation : **10 à 25 % du temps**, ajustable selon le sujet. Le dialogue ne porte aucun chiffre sourcé, et chaque voix supplémentaire coûte du temps de génération. ⚖️ Franco tranche. |
+| 🟠 **D3** Part de dialogue | **Décidé (D-19)** : 10 à 25 % du temps, ajustable selon l'histoire. Le dialogue ne porte aucun chiffre sourcé. |
 | 🟠 **D4** Styles visuels | Style sticker (D-10) avec une identité propre, distincte de Crayon Capital (bible §6). **Système mixte image + code** (D-14). Une session de style fixe la grammaire du dessin, la palette et la typographie avant la vidéo pilote ; les personnages sont créés au casting de chaque vidéo (D-15). Les styles gravure et crème/marine sont abandonnés. |
 | 🟠 **D5** Verrouillage des images | Circuit : lot de prompts → génération par Franco dans l'application Gemini → dépôt dans `inbox/`, avec l'identifiant de l'élément dans le nom de fichier → ingestion automatique (contrôle de la taille et du cadrage, détourage sur fond uni pour les stickers, hash) → validation par Franco dans une planche → verrouillage. Le registre note le prompt, le nom du modèle affiché dans l'application, la date et les images de référence. Pas de graine. Filigrane : utiliser l'option officielle de l'application si le compte la propose ; **ne jamais l'effacer à la main**. |
 | 🟠 **D6** Musique | **Bibliothèque audio de YouTube**, filtrée sur « Attribution non requise » : gratuite, monétisable, sans revendication Content ID. Téléchargement par Franco, choix guidé par le son. Chaque morceau est inscrit au registre des licences. Lyria est écarté tant que l'API reste à quota 0. |
 | 🟡 **D7** Réglages repris de Zehon | Remplacés par des valeurs de départ prudentes, recalibrées sur la vidéo pilote : débit mesuré sur Qwen en anglais, longueur des phrases, densité de chiffres. |
-| 🟠 **D8** Stockage | ⚖️ Voir la question 1 en fin de document. Recommandation : **le texte (JSON, Markdown) dans le dépôt Git**, qui est versionné, comparable d'une version à l'autre et protégé par des contrôles automatiques ; **les fichiers lourds (WAV, images, vidéos) dans Drive**, sous la même arborescence. Un manifeste `media.json` dans Git relie chaque fichier lourd à son hash et à son identifiant Drive. Les vues lisibles pour Franco sont copiées dans Drive. |
+| 🟠 **D8** Stockage | **Décidé (D-17)** : **le texte (JSON, Markdown) dans le dépôt Git**, qui est versionné, comparable d'une version à l'autre et protégé par des contrôles automatiques ; **les fichiers lourds (WAV, images, vidéos) dans Drive**, sous la même arborescence. Un manifeste `media.json` dans Git relie chaque fichier lourd à son hash et à son identifiant Drive. Les vues lisibles pour Franco sont copiées dans Drive. |
 | 🟠 **D9** Validations | Trois validations, V1 à V3 (§1.2). |
 | 🟠 **E1** Drive et gros fichiers | Recommandation : **rclone**, avec un jeton OAuth Drive rangé dans les secrets de l'environnement, pour les transferts entre le conteneur et Drive. Colab monte Drive nativement. À tester dès la première session de construction, en même temps que le connecteur. |
 | 🟠 **E2** Moteur de voix | Le premier test de construction porte sur ce point : narrateur ElevenLabs → bibliothèque de tons → Qwen 1.7B sur T4 → écoute à l'aveugle par Franco. En cas d'échec : modèle 0.6B, puis Seed-VC. |
@@ -185,7 +185,7 @@ Les champs qu'attendait le script (citation, source, date, unité, confiance, co
 | 🟡 **E5** Sources de R | CSV FRED sans clé ; copie locale et hash de chaque source dans Drive ; archive.org en option. |
 | 🟡 **E6** Outils de P | Rhubarb devient inutile (bouches pilotées par le volume). OCR et juge artistique repoussés après la vidéo pilote. |
 | 🔴 **F1** Narrateur IA et finance | Règles de la bible §3 : le narrateur raconte et ne conseille jamais ; il ne se présente jamais comme expert ; aucune promesse de rendement ; sources montrées à l'écran ; la page « À propos » dit qu'un humain conçoit, vérifie et signe chaque vidéo ; le contenu IA est déclaré dans YouTube Studio en cas de doute. |
-| 🔴 **F2** Droits sur les voix | Offre ElevenLabs payante (D-05) : l'usage commercial des sorties est autorisé et Franco reste propriétaire des sorties (conditions d'utilisation, art. 1(c) et 4(c), mises à jour le 09/10/2026). ⚖️ **Zone grise à arbitrer** : voir la question 2 en fin de document. |
+| 🔴 **F2** Droits sur les voix | Offre ElevenLabs payante (D-05) : l'usage commercial des sorties est autorisé et Franco reste propriétaire des sorties (conditions d'utilisation, art. 1(c) et 4(c), mises à jour le 09/10/2026). **Décidé (D-18)** : Franco s'abonne ; zone grise acceptée et documentée (aucun réentraînement). |
 | 🟠 **F3** Variété | Empreinte élargie (structure, accroche, point de vue, fin, palette, musique, miniature, titre) tenue comme **journal**, sans règle bloquante (D-13). L'agent script la consulte pour varier. |
 | 🟠 **F4** Propriété intellectuelle | La liste B7. |
 | 🟡 **F5** Déclaration IA | Règle de la bible §9. |
@@ -207,7 +207,7 @@ Les champs qu'attendait le script (citation, source, date, unité, confiance, co
 
 ---
 
-## 5. Deux questions pour Franco
+## 5. Deux questions pour Franco (réglées : D-17, D-18)
 
 **1. Le stockage.** Le brief recherche pose comme décision de Franco : « Storage: Google Drive for all files and information of each video ». Je recommande de garder **le texte dans Git** et **les fichiers lourds dans Drive**, avec une copie des vues lisibles dans Drive. Trois raisons :
 - l'ancienne signature par hash s'est cassée parce que l'éditeur de Drive modifiait les `.md` ;
@@ -224,3 +224,6 @@ Est-ce que tu l'acceptes ?
 
 ## 6. Principe ajouté : les pratiques des grands studios (D-16)
 Franco veut que le système s'inspire des pratiques des meilleurs studios de production. La phase 4 rattachera chaque étape à une pratique reconnue, **sources citées** (pré-production avant fabrication, casting, planches de personnages, story reel/animatique, colour script, revues quotidiennes avec notes, verrouillage de l'image avant le son). Ces pratiques seront vérifiées dans des sources publiques avant d'être citées.
+
+## 7. Coordination script ⇄ production (D-21)
+L'agent production participe dès le plan (V1a) : il lit chaque version du plan et du script, propose la mise en images (ce qui se montre mieux en image, en code, ou en dialogue), signale ce qui sera coûteux ou faible à l'écran, et fixe avec le script la direction artistique de la vidéo (style, casting visuel, palette). Le script garde le dernier mot sur le texte, la production sur l'image ; les désaccords remontent à Franco à V1. Détail du protocole en phase 4.

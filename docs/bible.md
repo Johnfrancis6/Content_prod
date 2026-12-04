@@ -1,6 +1,8 @@
 # Bible de la chaîne Whose Dime — v0.1 (brouillon, 2026-12-04, mise à jour après D-13 à D-16)
 
 Document unique que tous les agents consultent. Rédigé en français pour Franco. La version de travail destinée aux agents sera traduite en anglais au moment de la construction.
+**Principe (D-20)** : cette bible fixe les règles (sources, interdits, politique YouTube, narrateur). Les listes et banques qu'elle contient sont des **points de départ**, pas des modèles : le style, les composants et les formulations changent d'une vidéo à l'autre selon l'histoire, et la bible est réajustée en continu.
+
 Statut des éléments : **[décidé]** par Franco · **[proposé]** à valider · **[à définir]** en session de style ou sur la vidéo pilote.
 
 ---
@@ -36,9 +38,9 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - **Accroche** : point de bascule avant 15 s, accroche complète en 40 s au plus. Pas de salutation. Le type change à chaque vidéo. Elle tient la promesse du titre et de la miniature.
 - **Relances** : une toutes les 60 à 90 s (nouvelle question, retournement, révélation, changement de point de vue).
 - **Le fil « qui a payé ? »** est posé dans l'accroche, entretenu par les relances, résolu à la fin. Le payeur peut surprendre.
-- **Dialogue** : **[proposé]** 10 à 25 % du temps. Il est confié à des **archétypes** (le fondateur, la banquière, le retraité dont le fonds de pension a payé…), ne porte aucun chiffre sourcé, et chaque scène reconstituée est signalée à l'écran.
+- **Dialogue** : **[décidé D-19]** 10 à 25 % du temps, ajustable selon l'histoire. Il est confié à des **archétypes** (le fondateur, la banquière, le retraité dont le fonds de pension a payé…), ne porte aucun chiffre sourcé, et chaque scène reconstituée est signalée à l'écran.
 - **Personnes réelles** : elles ne parlent qu'à travers leurs **citations documentées**, lues par le narrateur avec un changement de ton. Pas de dialogue inventé pour elles.
-- **Banque de formulations de l'incertitude** **[proposé, à valider par Franco]** :
+- **Niveaux d'incertitude** **[décidé]** (la règle : un fait non établi est toujours attribué). **Les formulations sont des exemples, pas une banque imposée (D-20)** :
 
 | Niveau | Ce que c'est | Exemples de formulation |
 |---|---|---|
@@ -75,7 +77,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 
 ## 6. La charte visuelle
 - **[décidé D-14]** **Système mixte** : images Gemini (générées à la main par Franco) et code Remotion, dosés scène par scène avec la production. Exemples : décor en image et interface animée en code ; image servant de base à des dessins animés en code ; personnages en code. Condition : la qualité doit être au niveau.
-- **[décidé]** Personnages en **sticker** : des découpes posées sur les décors. Références : `inputs/style/sticker_reference_01.png` (inspirée de Crayon Capital) et `inputs/style/standing_reference_02.png` (personnage debout). **[à confirmer]** Laquelle des deux fixe le rendu (voir STATE, point 5b). Essai Remotion le plus récent : `docs/previews/compare_cast_v2.png` (corpulence alignée sur la référence 02).
+- **[décidé]** Personnages en **sticker** : des découpes posées sur les décors. Références : `inputs/style/sticker_reference_01.png` (inspirée de Crayon Capital) et `inputs/style/standing_reference_02.png` (personnage debout). **[décidé D-22]** Le rendu (corpulence, style) dépend du contexte de chaque vidéo et se fixe à sa direction artistique ; la corpulence de cast v2 sert de base pour l'instant. Essai Remotion le plus récent : `docs/previews/compare_cast_v2.png` (corpulence alignée sur la référence 02).
 - **[décidé 2026-12-04]** Franco écarte le rendu « sticker détouré avec liseré blanc ». Le style retenu est **proche de la référence** : cartoon dessiné à la main, grosse tête ronde, petits yeux en point, sourcils très expressifs, contours brun foncé irréguliers, aplats avec ombrage doux, éclairage dramatique (lampe, cône de lumière), documents griffonnés. Aperçu : `docs/previews/founder_v2.png`.
 - **Ce qui reste propre à Whose Dime** **[proposé]** :
   - **des personnages originaux, choisis par casting pour chaque vidéo** (D-15) : pas de troupe fixe ; jamais les personnages ni les décors récurrents d'une autre chaîne ;
