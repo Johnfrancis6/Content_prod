@@ -1,12 +1,15 @@
 # State — 2026-12-04
 
 ## Where we are
-End of **phase 3**. All open points settled by Franco on 2026-12-04 (D-13…D-22). **Waiting for Franco's explicit approval of phase 3** before writing phase 4. Then write **phase 4** (specification, see `docs/BRIEF.md`).
+**Phase 3 approved** (D-23, 2026-12-04). **Phase 4 written**: `docs/phase4_specification.md` + bible v1. **Waiting for Franco's explicit approval of phase 4.** Nothing is built.
 
 ## What Franco must do now
-Approve phase 3 (bible v0.1 + phase3_solutions.md as updated), then phase 4 is written.
+Read and approve phase 4 (or send changes). Then, for construction: propose the pilot video subject, subscribe to ElevenLabs, provide a Drive OAuth token as an environment secret (for rclone test).
 
-## Open points (settle with Franco before phase 4)
+## Next step after approval
+Construction order (phase4 §7.2): test 1 voice chain (ElevenLabs → Qwen3-TTS on Colab T4, blind listening) and test 2 Drive transfer, in parallel; then mixed image block; then research/script/validator; story reel + Braintrust; sound + publish; full pilot.
+
+## Open points (settled — kept for history)
 Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-15), plus principle D-16. Still open: 1, 2, 3; 4 (confirm reading of D-13 + the other [proposé] items); 5b (which style reference wins: D-11 vs `standing_reference_02.png`) and verdict on cast v2.
 1. **Storage.** Recommendation: text (JSON/Markdown) in Git, heavy files (WAV, images, video) in Drive under the same tree, `media.json` manifest in Git, readable views copied to Drive. Conflicts with the research brief's "Google Drive for all files", which Franco had decided → needs his explicit OK.
 2. **ElevenLabs × Qwen.** Paid plan grants commercial use and Output ownership (Terms §1(c), §4(c), updated 2026-10-09). But the Prohibited Use Policy §12 forbids using Output "to develop, train, fine-tune, or improve any AI model or service". Zero-shot ICL cloning in Qwen is not training, but not expressly allowed. Recommendation: Franco asks ElevenLabs support in writing before subscribing. Alternative: accept the grey zone and document it.
@@ -39,3 +42,4 @@ Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-1
 - 2026-12-04 — Session 2: cast v2 probe (corpulence); Franco's answers recorded as D-13…D-16; bible v0.1 and phase 3 updated (per-video casting replaces the fixed troupe; mixed image+code system; variety rule removed).
 - 2026-12-04 — Session 2: remaining points settled (D-17…D-22); bible and phase 3 updated; awaiting phase 3 approval.
 - 2026-12-04 — Session 2: research on studio practices (`docs/research_studio_practices.md`, 14 practices, sources dated); mapping to Whose Dime proposed, awaiting Franco.
+- 2026-12-04 — Session 2: D-23 (phase 3 approved + studio practices), D-24 (no voice audition); phase 4 specification and bible v1 written; awaiting phase 4 approval.

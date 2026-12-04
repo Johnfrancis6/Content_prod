@@ -1,4 +1,4 @@
-# Bible de la chaîne Whose Dime — v0.1 (brouillon, 2026-12-04, mise à jour après D-13 à D-16)
+# Bible de la chaîne Whose Dime — v1 (2026-12-04, finale pour la construction ; document vivant, D-20)
 
 Document unique que tous les agents consultent. Rédigé en français pour Franco. La version de travail destinée aux agents sera traduite en anglais au moment de la construction.
 **Principe (D-20)** : cette bible fixe les règles (sources, interdits, politique YouTube, narrateur). Les listes et banques qu'elle contient sont des **points de départ**, pas des modèles : le style, les composants et les formulations changent d'une vidéo à l'autre selon l'histoire, et la bible est réajustée en continu.
@@ -96,6 +96,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 
 ## 7. L'identité sonore
 - **[décidé]** Le narrateur (fixe) et les voix des personnages, choisies **au casting de chaque vidéo** (D-15), créées à partir d'échantillons ElevenLabs (offre payante), puis générées par Qwen3-TTS.
+- **[décidé D-24]** Pas d'audition : pour chaque personnage, l'agent son rédige une **fiche de style de voix** (genre, âge, accent, timbre, débit, mots clés de recherche ElevenLabs, phrase d'échantillon). Franco cherche la voix sur ElevenLabs et génère l'échantillon. Le narrateur a sa propre bibliothèque de clips de tons, fixe pour la chaîne.
 - **[proposé]** 6 tons de référence pour chaque voix : `calm, tension, irony, reveal, hook, question`. Cette liste est la seule acceptée.
 - **[proposé]** Un motif sonore « pièce qui tombe » sur la résolution de « qui a payé ? ». Une palette de bruitages : papier, pièces, tampons, téléphone, clavier.
 - **[proposé]** La musique vient de la bibliothèque audio de YouTube, sans attribution requise. Elle est choisie pour chaque histoire, et le même morceau n'est jamais principal deux vidéos de suite.
@@ -131,3 +132,14 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - Les personnages en sticker ne sont pas réalistes : ils ne demandent pas de déclaration.
 - **[proposé]** Cocher la case « contenu modifié ou généré » dans YouTube Studio dès qu'il y a un doute. La politique officielle précise que cette déclaration ne limite ni l'audience ni la monétisation.
 - La page « À propos » de la chaîne explique comment chaque vidéo est faite : recherche documentaire, script, validation humaine, voix et images générées.
+
+## 11. Méthode de travail (D-23, pratiques de studio)
+- Franco est le **showrunner** ; l'orchestrateur est le **producteur**.
+- Pré-production lourde avant toute fabrication : plan, casting, colour script, planches, lecture à voix haute provisoire, story reel en deux tours.
+- **Braintrust** : une relecture critique indépendante, qui décrit des problèmes sans imposer de solution.
+- Relecture juridique dès le story reel, puis contrôle final.
+- Chaque remarque est suivie jusqu'à sa clôture (`notes.json`) ; l'image est verrouillée avant le son.
+- Détail : `docs/research_studio_practices.md` et `docs/phase4_specification.md`.
+
+## Journal de la bible
+- 2026-12-04 — v1 : casting par vidéo (D-15, D-24), système mixte (D-14), listes = points de départ (D-20), méthode de studio (D-23).
