@@ -1,6 +1,6 @@
 # Phase 3 — Solutions recommandées (2026-12-04)
 
-Références : `phase2_incoherences.md` pour les problèmes, `decisions.md` pour les choix de Franco (D-01 à D-10), `bible.md` pour l'identité de la chaîne.
+Références : `phase2_incoherences.md` pour les problèmes, `DECISIONS.md` pour les choix de Franco (D-01 à D-10), `bible.md` pour l'identité de la chaîne.
 Règle : une seule solution recommandée par problème. Une alternative n'apparaît que lorsque le choix revient à Franco (signalé par ⚖️).
 
 ---

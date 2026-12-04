@@ -12,3 +12,5 @@
 | D-08 | 2026-12-04 | Bruitages, ambiances et musique ajoutés **après** la production, lors d'un assemblage final, pour laisser la production libre | C1 |
 | D-09 | 2026-12-04 | **Pas de Shorts** pour le moment | B4, 9:16 |
 | D-10 | 2026-12-04 | Personnages en sticker : image de style de référence partagée (dessin cartoon, contours sombres irréguliers, aplats, ombrage doux, tête ronde, bras fins, éclairage en cône, documents au texte illisible) ; image **inspirée de Crayon Capital** : la charte devra s'en distinguer nettement | D4 en partie |
+| D-11 | 2026-12-04 | Rendu « sticker détouré avec liseré blanc » refusé. Style retenu : **proche de la référence** (cartoon, tête ronde, yeux en point, sourcils épais, bras « nouille », contours bruns, cône de lumière chaude). Les personnages restent ceux de Whose Dime, pas ceux de la référence. | D4 |
+| D-12 | 2026-12-04 | Franco a demandé si les personnages pouvaient être faits en code Remotion. Essai v2 montré (`docs/previews/founder_remotion_v2.*`) ; **son avis sur la qualité et le choix entre système mixte, tout en code ou personnages Gemini restent ouverts** | — |
