@@ -13,8 +13,8 @@ Kinds: **C** contradiction · **O** obsolete · **D** duplicate · **V** vague /
 | A02 | O | CLAUDE.md:16 | "Build nothing before phase 4 is approved" — approved; the real rule is now the D-29 session order | D-29 | resolved by D-29 |
 | A03 | O | CLAUDE.md:6-12 | Reading order points to phase3/phase4 files that become archive | D-29 (cleanup session) | resolved by D-29 |
 | A04 | O | BRIEF.md:21-22,32 | Phase 3 "open points remain"; phase 4 "once Franco has settled phase 3"; "build nothing before phase 4" | D-23, D-26, D-29 | resolved by D-26/D-29 |
-| A05 | C | STATE.md:18-19 | Heading says "settled — kept for history" but text says "Still open: 1, 2, 3, 4, 5b" | points 1→D-17, 2→D-18, 3→D-19, 4→D-20, 5→D-14/D-22, 6→D-15 | resolved by D-17…D-22 (5b → Q1) |
-| A06 | C | STATE.md:4,16 ; phase4:750 | Build order "least-proven link first" (voice, Drive, image, then research…) | D-29: cleanup → restructuring → one session per stage starting with research; tests 1-2 run in parallel | resolved by D-29 (test 3 → Q2) |
+| A05 | C | STATE.md:18-19 | Heading says "settled — kept for history" but text says "Still open: 1, 2, 3, 4, 5b" | points 1→D-17, 2→D-18, 3→D-19, 4→D-20, 5→D-14/D-22, 6→D-15 | resolved by D-17…D-22 + Franco on 2026-12-04 (Q1, D-30) |
+| A06 | C | STATE.md:4,16 ; phase4:750 | Build order "least-proven link first" (voice, Drive, image, then research…) | D-29: cleanup → restructuring → one session per stage starting with research; tests 1-2 run in parallel | resolved by D-29 + Franco on 2026-12-04 (Q2, D-31) |
 | A07 | O | phase4:4 | "décisions D-01 à D-24" | DECISIONS now D-01…D-29 | resolved by D-29 |
 | A08 | C | phase4:253,308 | Drive folder named `Whose Dime/`; the real folder is `WhoseDime` (root id in STATE, measured 2026-12-04) | D-25 + STATE measured | resolved by D-25 |
 | A09 | O | phase4:260 | `system/` "built in phase 5" — no phase 5 exists; D-29 says "restructuring session" | D-29 | resolved by D-29 |
@@ -22,23 +22,23 @@ Kinds: **C** contradiction · **O** obsolete · **D** duplicate · **V** vague /
 | A11 | O | phase4:51,770,793 | "rclone (à tester)", "jeton OAuth à prévoir" | D-25; test 2 run by session 4 | resolved by D-25 (status kept in STATE, owned by session 4) |
 | A12 | D | phase4:789-797 vs STATE.md:42-45 | "Not verified" list kept in two places | — | **I**: one copy, in STATE (it changes with probes) → resolved by D-29 (cleanup mandate) |
 | A13 | D | phase4:774-785 | Third-party register lives in phase 4; will be `channel/licences.json` at build | CLAUDE rule "list third-party content" | **I**: one table in `docs/system/overview.md` until `licences.json` exists → resolved by D-29 |
-| A14 | V | phase4:190 | "écart toléré Whisper à définir" — no number | D-28 | **I**: starting threshold WER ≤ 3 % per line, calibrate on pilot (stage card 08) → resolved by D-28 |
+| A14 | V | phase4:190 | "écart toléré Whisper à définir" — no number | D-28 | **I**: starting threshold WER ≤ 3 % per line, calibrate on pilot (stage card 07) → resolved by D-28 |
 | A15 | V | phase4:758 ; D-14 "qualité au niveau" | "Franco juge le rendu au niveau" — no measure | D-28 | **I**: Franco score ≥ 4/5 on a written 1–5 scale at dailies/gates → resolved by D-28 |
 | A16 | V | phase4:687 | "voix de secours de niveau chaîne" — which voice? | phase4 §7.2 fallback column (ElevenLabs direct within paid quota) | resolved by D-26 (approved fallback reused) |
-| A17 | C | bible.md:80-81 | Two style references in force: D-11 (brown irregular outlines, warm light cone, `founder_v2.png`) vs `standing_reference_02.png` + cast v2 (thick black outline, flat pale blue-grey) | D-11 vs D-22 — not settled | **needs Franco → Q1** |
-| A18 | V | bible.md:86-88 | "session de style" (drawing grammar, palette, fonts) has no place in the D-29 session order | D-29 silent | **needs Franco → Q3** |
+| A17 | C | bible.md:80-81 | Two style references in force: D-11 (brown irregular outlines, warm light cone, `founder_v2.png`) vs `standing_reference_02.png` + cast v2 (thick black outline, flat pale blue-grey) | D-11 vs D-22 — not settled | resolved by Franco on 2026-12-04 (Q1, D-30) |
+| A18 | V | bible.md:86-88 | "session de style" (drawing grammar, palette, fonts) has no place in the D-29 session order | D-29 silent | resolved by Franco on 2026-12-04 (Q3, D-32) |
 | A19 | O | bible.md:6 and 12 items | Status "[proposé] à valider" — D-20 says proposed items are kept as starting points | D-20 | resolved by D-20 (label becomes "[point de départ]") |
 | A20 | C | bible.md:100 | "Cette liste est la seule acceptée" (tones) vs D-20 "lists are starting points" | D-20 + phase4 §4.2 (list closed for the converter, changed only in the bible) | resolved by D-20 |
 | A21 | O | bible.md:3 | "translated into English at build time" | brief of this session (bible.en.md now) | resolved by D-29 |
-| A22 | C | phase4:187 vs research_studio_practices:121 | "no sound before picture lock" vs "music choice can start before lock" | D-08 says sound added after production; shortlisting not addressed | **needs Franco → Q4** |
+| A22 | C | phase4:187 vs research_studio_practices:121 | "no sound before picture lock" vs "music choice can start before lock" | D-08 says sound added after production; shortlisting not addressed | resolved by Franco on 2026-12-04 (Q4, D-33) |
 | A23 | V | phase4 whole | No quality evaluation per stage | D-28 | **I**: `docs/system/evaluation.md` + Evaluation section in each stage card → resolved by D-28 |
-| A24 | V | D-28 | Who scores, and how much of Franco's time it costs (2 videos/week) | D-04, D-28 | **needs Franco → Q5** |
-| A25 | O | DECISIONS.md:16 (D-12) | D-12 says the choice mixed / all-code / Gemini "remains open" | D-14 (mixed), D-22 (cast v2 for now) | resolved by D-14/D-22 (annotation → Q6) |
-| A26 | O | DECISIONS.md:17 (D-13) | "interprétation… à confirmer" | D-20 "retrait confirmé" | resolved by D-20 (annotation → Q6) |
+| A24 | V | D-28 | Who scores, and how much of Franco's time it costs (2 videos/week) | D-04, D-28 | resolved by Franco on 2026-12-04 (Q5, D-34) |
+| A25 | O | DECISIONS.md:16 (D-12) | D-12 says the choice mixed / all-code / Gemini "remains open" | D-14 (mixed), D-22 (cast v2 for now) | resolved by D-14/D-22; note added (D-35) |
+| A26 | O | DECISIONS.md:17 (D-13) | "interprétation… à confirmer" | D-20 "retrait confirmé" | resolved by D-20; note added (D-35) |
 | A27 | D | phase4 §1, §4, §5 (797 lines, French) | One file mixes roles, formats, orchestration; agents need English | D-29 cleanup goal | **I**: split into `docs/system/` (overview, stages, formats, orchestration, evaluation) → resolved by D-29 |
 | A28 | V | phase4:4-5 vs bible statuses | Two status vocabularies ([décidé]/[mesuré]/[supposé] vs [décidé]/[proposé]/[à définir]) | CLAUDE rule "measured / decided / assumed" | **I**: system docs use `decided` / `measured <date>` / `assumed (calibrate on pilot)` / `starting point (D-20)` → resolved by D-20 |
 | A29 | V | phase4:471 | "Supposé : un échantillon par ton utilisé" | test 1 measures it | resolved by D-26 (stays *assumed*, flagged in stage card) |
-| A30 | C | phase4 §7.2 test 3 | Test 3 (mixed image block) is not in D-29's list of parallel probes (only 1 and 2) | D-29 silent on test 3 | **needs Franco → Q2** |
+| A30 | C | phase4 §7.2 test 3 | Test 3 (mixed image block) is not in D-29's list of parallel probes (only 1 and 2) | D-29 silent on test 3 | resolved by Franco on 2026-12-04 (Q2, D-31) |
 | A31 | V | phase4 §5.4 "Braintrust… Franco tranche" vs §1.7 | Braintrust notes have no severity rule → can block nothing or everything | P3 (no decision power) + principle 7 (blocking only on facts/tech) | **I**: Braintrust notes are `major`/`minor` only, never `blocking` → resolved by D-23 |
 | A32 | V | phase4 principle 7 vs D-28 | Do evaluation scores block a gate? | phase0 "à garder" #2 + principle 7: blocking only on facts and technique | **I**: automatic fact/tech checks block; quality scores inform and are calibrated → resolved by D-28 + phase0 |
 
@@ -67,17 +67,17 @@ Kinds: **C** contradiction · **O** obsolete · **D** duplicate · **V** vague /
 
 ## C. Questions for Franco (Q1…Q6)
 
-See the chat message of 2026-12-04; answers recorded here and in DECISIONS.md.
+Asked in chat on 2026-12-04; Franco answered the same day: "OK pour tout", with one change on Q3. Recorded as D-30…D-36.
 
 | Q | Item(s) | Recommended default | Franco's answer |
 |---|---|---|---|
-| Q1 | A17 | Characters: `standing_reference_02` + cast v2 proportions as the starting base (latest reference, D-22); D-11 traits kept as tools (expressive eyebrows, dramatic lamp/cone lighting for backgrounds); final look fixed per video (D-22) | — |
-| Q2 | A30 | Keep test 3 (mixed image block) as a third parallel probe, run once Q1/Q3 are settled, before the production-stage session | — |
-| Q3 | A18 | Style session = first part of the "art direction" stage session (plan + art direction), done once for the channel before the pilot's casting | — |
-| Q4 | A22 | Music **shortlist** (3–5 candidate tracks, no placement, no edit) allowed from V1; placement and mix only after picture lock | — |
-| Q5 | A24 | Franco scores only at the gates (V1, V2, V3a, V3b): about 6 scores on a 1–5 scale, ≤ 2 min per gate; everything else automatic or independent LLM judge | — |
-| Q6 | A25, A26 | Add a short "→ see D-14/D-22" / "→ confirmed by D-20" note to D-12 and D-13, without changing their text | — |
-| Q7 | archive scope | Archive phase 0–3 docs **and** `research_studio_practices.md` (its conclusions are in D-23 and the stage cards, which cite P1–P14); leave `inputs/` in place, marked historical | — |
+| Q1 | A17 | Characters: `standing_reference_02` + cast v2 proportions as the starting base (latest reference, D-22); D-11 traits kept as tools (expressive eyebrows, dramatic lamp/cone lighting for backgrounds); final look fixed per video (D-22) | OK (D-30) |
+| Q2 | A30 | Keep test 3 (mixed image block) as a third parallel probe, run once Q1/Q3 are settled, before the production-stage session | OK (D-31) |
+| Q3 | A18 | Style session = first part of the "art direction" stage session (plan + art direction), done once for the channel before the pilot's casting | **Changed**: a dedicated visual-style session before the first video (D-32) |
+| Q4 | A22 | Music **shortlist** (3–5 candidate tracks, no placement, no edit) allowed from V1; placement and mix only after picture lock | OK (D-33) |
+| Q5 | A24 | Franco scores only at the gates (V1, V2, V3a, V3b): about 6 scores on a 1–5 scale, ≤ 2 min per gate; everything else automatic or independent LLM judge | OK (D-34) |
+| Q6 | A25, A26 | Add a short "→ see D-14/D-22" / "→ confirmed by D-20" note to D-12 and D-13, without changing their text | OK (D-35) |
+| Q7 | archive scope | Archive phase 0–3 docs **and** `research_studio_practices.md` (its conclusions are in D-23 and the stage cards, which cite P1–P14); leave `inputs/` in place, marked historical | OK (D-36; phase 4 is archived too, as it is fully split into `docs/system/`) |
 
 ## D. Checks made against DECISIONS.md (filled at the end of the session)
 
