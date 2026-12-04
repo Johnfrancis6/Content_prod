@@ -53,3 +53,4 @@ Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-1
 - 2026-12-04 — Session 2: Drive connector measured (upload ≤ ~7.5 MB, no practical download) → Franco chose rclone (D-25); OAuth app set up and published; handoff to session 3 for test 2.
 - 2026-12-04 — Session 4: variables loaded; rclone v1.76.0 installed; `lsd` refused — the TOKEN variable holds only the access token, not the full JSON → Franco guided to fix it.
 - 2026-12-04 — Session 3: variables absent at start → Franco guided; Franco set them and **approved phase 4 (D-26)**; session 4 opened for test 2.
+- 2026-12-04 — Session 2: D-27…D-29 (new system, every stage evaluated, session sequence cleanup → restructuring → one session per stage from research); brief written: `docs/briefs/session_cleanup.md`.
