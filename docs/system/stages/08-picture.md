@@ -43,4 +43,4 @@ Prompt batch → Franco generates in the Gemini app → drops `Annnn_*.png` in `
 | PI3 | Primary documents shown on screen, highlighted, source named | ≥ 3 moments | auto (`source_on_screen`) |
 | PI4 | Dailies: after each render batch, the judge rates each block against its `intent` and the colour script | median ≥ 3.5 / 5; blocks scored ≤ 2 are redone | judge, rubric J-V (sampled frames + shots) |
 | PI5 | Render cost: wall time for 12 min | ≤ 1 h (target from T3) | log |
-| PI6 | Picture quality and consistency (style, characters on model, readable money flows) | Franco ≥ 4 / 5 | Franco at V3a |
+| PI6 | Picture quality and consistency (style, characters on model, figures and graphics readable at first view) | Franco ≥ 4 / 5 | Franco at V3a |

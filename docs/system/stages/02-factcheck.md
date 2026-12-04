@@ -2,7 +2,7 @@
 **Owner**: `wd-factcheck`, in a separate session that has never seen A1's reasoning · **Feeds**: 01 (corrections), V1 · **Practice**: P11 (checker working from a master document)
 
 ## Goal
-Re-verify every **key fact** from its source and look for the source that contradicts it. Key facts are all facts with `risk: sensitive`, plus every fact listed in `who_paid`.
+Re-verify every **key fact** from its source and look for the source that contradicts it. Key facts are all facts with `risk: sensitive`, plus every fact listed in `central_question`.
 
 ## Inputs
 `facts.json` and the source copies. **Not** `dossier.md` and not A1's session.

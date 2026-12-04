@@ -28,9 +28,9 @@ Goal: to know, video after video, how good each stage and the whole system are. 
 
 ## Judge rubrics (anchors for 1 / 3 / 5)
 - **J-R, dossier** (R5):
-  - 1: "who paid" is missing or unsourced;
+  - 1: the answer to the central question is missing or unsourced;
   - 3: present, but the turning point or the disputed points are missing;
-  - 5: who paid, the turn and the disputes are all there, each with fact ids, readable in 5 min.
+  - 5: the answer, the turning points and the disputes are all there, each with fact ids, readable in 5 min.
 - **J-P, hook and promise** (P3):
   - 1: no question raised;
   - 3: a question exists, but is generic ("how did X fail?");
@@ -56,7 +56,7 @@ Goal: to know, video after video, how good each stage and the whole system are. 
   {"id": "S2", "stage": "05", "version": "script v7", "value": 0.17, "threshold": "0.10-0.25", "pass": true, "method": "auto", "date": "2026-12-08"},
   {"id": "S6", "stage": "05", "version": "script v7", "value": 4, "threshold": ">=3.5", "pass": true, "method": "judge",
    "evidence": ["L03.02.04: the relaunch lands", "S04 has no question at its end"], "date": "2026-12-08"},
-  {"id": "T5r", "stage": "06", "value": 4, "threshold": ">=4", "pass": true, "method": "franco", "note": "clear payer, S04 slow", "date": "2026-12-09"}],
+  {"id": "T5r", "stage": "06", "value": 4, "threshold": ">=4", "pass": true, "method": "franco", "note": "clear answer, S04 slow", "date": "2026-12-09"}],
  "system": {"franco_minutes": 340, "gates_first_pass": 3, "gates_total": 4, "notes_open_at_gates": 0, "days_brief_to_upload": 4}}
 ```
 Only the latest result per criterion and version counts. History stays in Git.

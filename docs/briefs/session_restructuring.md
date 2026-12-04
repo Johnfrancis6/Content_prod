@@ -1,7 +1,7 @@
 # Session — Restructuring: repository and system skeleton
 
 ## Read first
-`CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-36; they override everything), `docs/system/overview.md`, `docs/system/formats.md`, `docs/system/orchestration.md`, `docs/system/evaluation.md`, then the ten stage cards in `docs/system/stages/`. History only if needed: `docs/cleanup/register.md`, `docs/archive/`.
+`CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-38; they override everything — note D-37/D-38: the channel tells companies' lived stories, each video has its own central question, no "who paid?" tagline), `docs/system/overview.md`, `docs/system/formats.md`, `docs/system/orchestration.md`, `docs/system/evaluation.md`, then the ten stage cards in `docs/system/stages/`. History only if needed: `docs/cleanup/register.md`, `docs/archive/`.
 
 ## Goal
 Turn the cleaned design into a repository skeleton that the stage sessions can fill in, one stage at a time, without restructuring again. The skeleton must give the build sessions:

@@ -34,4 +34,4 @@ Hear and see the video before anything is built, then fix it while fixing is che
 | T2r | Estimated running time | 600–720 s | auto |
 | T3r | Notes loop: Braintrust and legal notes closed or refused before V1 | 100 % | auto (`notes.json`) |
 | T4r | Legal: `blocking` legal notes open at V1 | 0 | auto — blocking |
-| T5r | V1 scores: clarity of "who paid?" and pull of the story | Franco ≥ 4 / 5 on each | Franco at V1 (2 scores) |
+| T5r | V1 scores: clarity of the central question and its answer; pull of the story | Franco ≥ 4 / 5 on each | Franco at V1 (2 scores) |

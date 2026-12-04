@@ -3,10 +3,10 @@
 Status labels used in every system file: **decided** (D-xx in `docs/DECISIONS.md`, which overrides any other file) · **measured <date>** (method in `docs/STATE.md`) · **assumed** (calibrate on the pilot) · **starting point** (a list or value that may change from video to video, D-20).
 
 ## Purpose
-Whose Dime is a faceless English YouTube channel. Each video runs 10–12 minutes in 16:9 and tells a corporate-finance story (funding, valuation, buyout, collapse) that answers one question: **who paid?** There are no Shorts and no other languages for now (D-01, D-09).
+Whose Dime is a faceless English YouTube channel. Each video runs 10–12 minutes in 16:9 and tells the documented story of what a company lived through: its failures, its successes, its financial growth (D-37). Each video has its **own central question**, chosen in the plan. "Who paid?" is not a recurring tagline (D-38). There are no Shorts and no other languages for now (D-01, D-09).
 The system is new and built from scratch (D-27). It is a chain of AI agents, and Franco is the showrunner. It follows studio practice (D-16, D-23), and every stage is evaluated (D-28).
 - Target: 2 videos per week. Budget: 0 €, except a paid ElevenLabs plan (D-03, D-05).
-- Main risk: YouTube's "inauthentic content" policy. The defence is a visible human signature: primary sources shown on screen, money-flow graphics designed for each story, structures that vary between videos, and Franco's dated validations (bible §2).
+- Main risk: YouTube's "inauthentic content" policy. The defence is a visible human signature: primary sources shown on screen, graphics designed for each story, structures that vary between videos, and Franco's dated validations (bible §2).
 
 ## Principles
 1. **Franco is the showrunner** and has the last word on every creative choice. Agents propose, flag problems and build.

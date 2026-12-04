@@ -47,6 +47,7 @@ Kinds: **C** contradiction · **O** obsolete · **D** duplicate · **V** vague /
 | A36 | I | formats (`notes.json`) | Who may raise `blocking` notes was undefined | principle 6, D-34 | **I**: only fact-check, legal and validators → resolved by D-34 |
 | A37 | C | bible.md §9 (item 9 struck through) vs bible.en.md §9 | Numbering differs (the French version keeps the struck item; the English one merges it) | D-13 | resolved by D-13 (French wins; numbers are not cross-referenced) |
 | A38 | O | STATE.md rclone section, line "record as measured in STATE and phase4 §7.2" | phase 4 is archived; probe results now go to STATE and overview.md T2 | D-36 | resolved by D-36 — left untouched (section owned by the parallel rclone session, per brief) |
+| A39 | C | bible §1–§2, §4–§7; overview; CLAUDE; BRIEF; stages 01, 02, 03, 06, 08; formats; evaluation; orchestration | Mission framed as "who paid?" + money-flow signature; Franco wants the companies' lived story (failures, successes, growth) and no "who paid?" in content | D-37, D-38 | resolved by Franco on 2026-12-04 (D-37, D-38): `who_paid` → `central_question`, `money_flows` optional, `timeline` added, money colour → accent colour for figures |
 
 ## B. Archived documents (moved to `docs/archive/`, kept as history, not reference)
 

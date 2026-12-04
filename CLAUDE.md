@@ -1,6 +1,6 @@
 # Whose Dime — production system (architect and build sessions)
 
-Whose Dime is a faceless English YouTube channel. Its 10–12 minute corporate-finance stories always answer one question: **who paid?**
+Whose Dime is a faceless English YouTube channel. Its 10–12 minute documented stories show what companies live through: their failures, their successes and their financial growth (D-37). Each video has its own central question; "who paid?" is not a recurring tagline (D-38).
 This repo holds the design of its new production system (D-27): a chain of AI agents, with Franco as showrunner. The design is approved (D-26) and cleaned up into `docs/system/`. Nothing is built yet.
 
 ## Read next, in this order

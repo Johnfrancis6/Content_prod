@@ -48,10 +48,11 @@ Times are in **seconds**, with 3 decimals, counted from the start of the video. 
    "status": "verified", "risk": "normal", "calc": {"formula": "operating_loss / trips", "inputs": ["F029", "F030"], "code": "calc/F031.py"}}],
  "colour": [{"id": "C003", "level": "B", "claim": "Board members privately doubted the plan",
    "wording_example": "people close to the board told the Journal…", "sources": ["SRC07"]}],
+ "timeline": [{"date": "2018-01-18", "event": "Consortium investment", "facts": ["F012"]}],
  "money_flows": [{"id": "M01", "from": "Consortium", "to": "Shareholders", "amount_fact": "F012"}],
- "who_paid": {"answer": "…", "facts": ["F012", "F031"], "confidence": "documented"}}
+ "central_question": {"question": "How did a cheap ride become a $9bn bet?", "answer": "…", "facts": ["F012", "F031"], "confidence": "documented"}}
 ```
-`type`: fact · estimate · allegation · opinion. `status`: verified · contested. `risk`: normal · sensitive. Colour levels A–D: bible §4. `confidence`: documented · partial · unknown.
+`type`: fact · estimate · allegation · opinion. `status`: verified · contested. `risk`: normal · sensitive. Colour levels A–D: bible §4. `confidence`: documented · partial · unknown. `money_flows` is optional (only when money moving is part of the story, D-37).
 
 ## `script.md` (A2, master) → `script.json` (generated)
 ```markdown

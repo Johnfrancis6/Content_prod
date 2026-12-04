@@ -1,6 +1,6 @@
 # Brief — the architect mission (done) and what it produced
 
-**Mission (2026-12-04):** design the production system of **Whose Dime** from scratch. Whose Dime is an English, faceless channel that tells corporate-finance stories along one thread: "who paid?".
+**Mission (2026-12-04):** design the production system of **Whose Dime** from scratch. Whose Dime is an English, faceless channel that tells documented stories of what companies live through: failures, successes, financial growth (D-37; the old "who paid?" thread was dropped, D-38).
 The old pipeline produced monotone scripts and voice, no sound, unmotivated zooms and inconsistent visuals, and it never finished a video: about 15 h were spent on "Uber" with no final edit (`docs/archive/phase0_bilan.md`).
 
 ## Channel facts decided by Franco

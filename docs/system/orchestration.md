@@ -69,7 +69,7 @@ Facts are only ever cited through their id, so the impact of a change can always
 | After V3a | The picture is reopened for the touched blocks only; they are re-rendered, then `events.json` and the mix are redone for that zone. |
 | After upload | Public correction, a line in `errors.jsonl`, and a new trap rule for A1. |
 
-4. If the change touches the answer to "who paid?", or a `sensitive` fact tied to an allegation, the video goes through a **full V1** again.
+4. If the change touches the answer to the video's central question, or a `sensitive` fact tied to an allegation, the video goes through a **full V1** again.
 
 ## Notes loop (P2, P3, P12)
 - Every review (fact-check, Braintrust 1 and 2, early legal, V1–V3b, dailies) writes its findings to `notes.json`.

@@ -5,7 +5,7 @@
 Choose how this story will be told and shown:
 - the promise: title idea, thumbnail idea, what the viewer will understand;
 - the shape: structure device, hook type, point of view, ending;
-- the sections, each with the "who paid?" relaunch it carries;
+- the central question of this video (D-37, D-38), and the sections, each with the relaunch it carries;
 - the art direction: style notes on top of the channel base (D-30, D-32), image/code mix (D-14), colour script, cast needs.
 
 ## Inputs

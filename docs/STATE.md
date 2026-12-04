@@ -1,10 +1,10 @@
 # State — 2026-12-04
 
 ## Where we are
-Phases 0–4 approved (D-23, D-26). **Cleanup & coherence session done, awaiting Franco's approval**: the living reference is now `docs/system/` (overview, 10 stage cards, formats, orchestration, evaluation, English bible); phases 0–4 are archived in `docs/archive/` (D-36); register `docs/cleanup/register.md`. Nothing is built yet.
+Phases 0–4 approved (D-23, D-26). **Cleanup & coherence session approved by Franco (2026-12-04)**: the living reference is now `docs/system/` (overview, 10 stage cards, formats, orchestration, evaluation, English bible); phases 0–4 are archived in `docs/archive/` (D-36); register `docs/cleanup/register.md`. Nothing is built yet.
 
 ## What Franco must do now
-- Approve the cleanup session (register + `docs/system/`). Give the **pilot video subject** (still pending, D-13).
+- Give the **pilot video subject** (still pending, D-13).
 - rclone setup (choice a, 2026-12-04): Google Cloud project `whosedime-rclone` created, Drive API enabled, OAuth client (Desktop) created, consent screen **published in production** (homepage = Franco's GitHub Pages page; a Google Doc link was refused: "Missing domain: google.com"). Franco runs `rclone authorize "drive" <client_id> <client_secret>` on his Windows PC and stores, as **environment variables** (never in the repo): `RCLONE_CONFIG_WDDRIVE_TYPE=drive`, `_SCOPE=drive`, `_ROOT_FOLDER_ID=1yH9oA7cV2NeVfHovWWOPfeUlbZRqcrAW` (Drive folder `WhoseDime`), `_CLIENT_ID`, `_CLIENT_SECRET`, `_TOKEN` (JSON on one line).
 
 ## Next step
@@ -13,7 +13,7 @@ Phases 0–4 approved (D-23, D-26). **Cleanup & coherence session done, awaiting
 - **Test 2 (Drive ⇄ container), next session** (check names only with `env | grep -o '^RCLONE_CONFIG_WDDRIVE_[A-Z_]*'`, never print values): download rclone from downloads.rclone.org (reachable, measured 2026-12-04), `rclone lsd wddrive:`, round-trip a 50 MB WAV into `WhoseDime/_probes`, compare sha256, time it, record as measured in STATE and phase4 §7.2. If the token is missing or refused, guide Franco (French) through the steps above.
 
 ## Session order (D-29, D-32) and open points
-1. ~~Cleanup & coherence~~ (2026-12-04, awaiting approval) → 2. **Restructuring** (brief: `docs/briefs/session_restructuring.md`) → 3. **Visual style session**, before the first video (D-32) → 4. one session per stage, from 01 Research (`docs/system/stages/`).
+1. ~~Cleanup & coherence~~ (approved 2026-12-04) → 2. **Restructuring** (session opened 2026-12-04) (brief: `docs/briefs/session_restructuring.md`) → 3. **Visual style session**, before the first video (D-32) → 4. one session per stage, from 01 Research (`docs/system/stages/`).
 - Parallel probes (overview.md): T1 voice (needs ElevenLabs subscription + narrator brief), T2 Drive (see above), T3 mixed image block after the style session (D-31).
 - Open (out of the cleanup session): JSON Schemas, folder skeleton, skills (restructuring); pilot subject (Franco); style grammar, palette, money colour, fonts (style session); every "starting guess" threshold (calibrated on the pilot, evaluation.md).
 - Style probes kept for the style session (measured 2026-12-04, `remotion render`, concurrency 4): cast v1 4 s at 1080p30 in ≈8 s; cast v2 (proportions head 1 : body 0.92 × 1.18 : legs 0.64, base style D-30) 4 s in 7 s; files in `docs/previews/` (`compare_cast_v2.png`, `cast_v2.mp4`, code `remotion_probe/Cast_v2.tsx`). Earlier probes rejected by Franco for finish: founder v1/v2, standing v3 (4 s in ≈13 s).
@@ -49,3 +49,4 @@ Phases 0–4 approved (D-23, D-26). **Cleanup & coherence session done, awaiting
 - 2026-12-04 — Session 3: variables absent at start → Franco guided; Franco set them and **approved phase 4 (D-26)**; session 4 opened for test 2.
 - 2026-12-04 — Session 2: D-27…D-29 (new system, every stage evaluated, session sequence cleanup → restructuring → one session per stage from research); brief written: `docs/briefs/session_cleanup.md`.
 - 2026-12-04 — Cleanup session: register (50 items, 0 open); Franco's answers D-30…D-36 (one change: dedicated style session, D-32); `docs/system/` written; phases 0–4, studio research and cleanup brief archived; bible v1.1 + English bible; awaiting approval, then restructuring session.
+- 2026-12-04 — Cleanup session approved. D-37 (companies' lived story, not only cash), D-38 (no "who paid?" in content; one central question per video) applied to bible v1.2 and `docs/system/`; restructuring session opened.
