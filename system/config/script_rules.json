@@ -1,0 +1,10 @@
+{
+  "_source": "Mirror of the bible (docs/system/bible.en.md §3 forbidden phrases, §7 tones). Change the bible first; wd-validate ci fails if they differ.",
+  "tones": ["calm", "tension", "irony", "reveal", "hook", "question"],
+  "line_flags": ["thought", "relaunch"],
+  "forbidden_phrases": ["you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button", "in today's video", "without further ado", "buckle up"],
+  "number_words": ["million", "billion", "trillion", "percent", "per cent"],
+  "_number_words_status": "starting point: words that make a sentence count as a figure even without digits (S1)",
+  "wpm": 150,
+  "_wpm_status": "assumed until probe T1 measures Qwen's words per minute (bible §4)"
+}

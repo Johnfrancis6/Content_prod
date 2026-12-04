@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# CI check: validates every JSON file in videos/ and channel/, the bible/rules sync, then runs the unit tests.
+# Run by the producer before each handoff, and later by a Git hook. Exit code 0 = everything valid.
+set -euo pipefail
+here="$(cd "$(dirname "$0")" && pwd)"
+python3 "$here/wd-validate" ci
+python3 -m unittest discover -s "$here/../tests" -t "$here/.." -q

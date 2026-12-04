@@ -1,0 +1,9 @@
+{
+ "id": "NARRATOR",
+ "voice": {"brief": "To be written by A4 at stage 04 from bible §3 (curious, precise storyteller, dry humour); Franco finds the voice on ElevenLabs (D-24).",
+  "elevenlabs_voice": null, "sample": null, "licence_ref": null},
+ "tone_clips": {},
+ "wpm_measured": null,
+ "fallback": "ElevenLabs direct, same voice, within the paid quota (orchestration.md > Failures)",
+ "status": "pending"
+}

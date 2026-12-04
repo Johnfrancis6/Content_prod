@@ -1,0 +1,473 @@
+"""Validation of a video folder, of channel/, and the automatic blocking criteria of the stage cards.
+
+Three layers, all reported with the file and the JSON path or line number:
+1. schemas (every JSON file has one, and sits where formats.md > Tree puts it);
+2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
+3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist.
+No stage logic lives here: only the contracts written in docs/system/.
+"""
+import csv
+import datetime as _dt
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+from . import convert as _convert
+from . import schemas
+from .criteria import registry, stage_of
+from .paths import CHANNEL, REPO
+from .rules import bible_sync_errors, script_rules
+
+IGNORED_NAMES = {"README.md", ".gitkeep"}
+PLAN_HEADINGS = ["## Promise", "## Shape", "## Sections", "## Art direction"]
+LEXICON_HEADER = ["written", "spoken", "note"]
+
+
+class Report:
+    def __init__(self, root):
+        self.root = Path(root)
+        self.errors, self.warnings, self.results, self.docs, self.checked = [], [], [], {}, []
+        self.script_errors = []
+
+    def error(self, where, msg):
+        self.errors.append(f"{where}: {msg}")
+
+    def warn(self, where, msg):
+        self.warnings.append(f"{where}: {msg}")
+
+    def rel(self, path):
+        try:
+            return str(Path(path).resolve().relative_to(REPO))
+        except ValueError:
+            return str(path)
+
+    @property
+    def blocking_failures(self):
+        return [r for r in self.results if r.get("blocking") and r["pass"] is False]
+
+
+def load_json(path, report):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        report.error(report.rel(path), f"invalid JSON at line {e.lineno} column {e.colno}: {e.msg}")
+    except OSError as e:
+        report.error(report.rel(path), f"cannot read: {e}")
+    return None
+
+
+def check_file(path, report, kind=None):
+    """Schema check of one JSON or JSONL file. Returns the parsed document (None if broken)."""
+    path = Path(path)
+    kind = kind or schemas.kind_for(path)
+    where = report.rel(path)
+    report.checked.append(where)
+    if kind is None:
+        report.error(where, "no schema for this file name (formats.md lists every exchanged file)")
+        return None
+    if path.suffix == ".jsonl":
+        docs = []
+        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+            if not line.strip():
+                continue
+            try:
+                doc = json.loads(line)
+            except json.JSONDecodeError as e:
+                report.error(f"{where}:{n}", f"invalid JSON: {e.msg}")
+                continue
+            for msg in schemas.validate(kind, doc):
+                report.error(f"{where}:{n}", msg)
+            docs.append(doc)
+        return docs
+    doc = load_json(path, report)
+    if doc is None:
+        return None
+    errs = schemas.validate(kind, doc)
+    for msg in errs:
+        report.error(where, msg)
+    return None if errs else doc
+
+
+# ---------------------------------------------------------------- video folder
+
+def _result(cid, value, passed, version=None, note=None, evidence=None):
+    c = registry()[cid]
+    r = {"id": cid, "stage": c["stage"], "value": value, "threshold": c["threshold"], "pass": passed,
+         "method": "auto", "date": _dt.date.today().isoformat(), "blocking": c["blocking"]}
+    if version:
+        r["version"] = version
+    if note:
+        r["note"] = note
+    if evidence:
+        r["evidence"] = evidence[:10]
+    return r
+
+
+def _ids(items, key="id"):
+    return {i[key] for i in items if isinstance(i, dict) and key in i}
+
+
+def _dupes(items, where, report, key="id"):
+    seen = set()
+    for i in items:
+        k = i.get(key) if isinstance(i, dict) else None
+        if k in seen:
+            report.error(where, f"duplicate id {k}")
+        seen.add(k)
+
+
+def validate_video(folder, gate=None):
+    """Validate one videos/NNN-slug folder. gate (01…10, V1…V3b) makes blocking criteria up to that stage fatal."""
+    folder = Path(folder)
+    report = Report(folder)
+    name = folder.name
+    if name != "_template" and not re.fullmatch(r"[0-9]{3}-[a-z0-9]+(-[a-z0-9]+)*", name):
+        report.error(report.rel(folder), "folder name must be NNN-slug (formats.md > Naming)")
+
+    # 1. schemas and placement
+    for path in sorted(p for p in folder.rglob("*") if p.is_file()):
+        rel = path.relative_to(folder)
+        if path.name in IGNORED_NAMES or rel.parts[0] == "views" or "calc" in rel.parts[:-1]:
+            continue
+        if path.suffix in (".json", ".jsonl"):
+            expected = schemas.VIDEO_LAYOUT.get(path.name)
+            if expected is None:
+                report.error(report.rel(path), "no schema for this file in a video folder (formats.md > Tree)")
+                continue
+            if str(rel.parent) != (expected or "."):
+                report.error(report.rel(path), f"wrong folder: {path.name} belongs in {expected or 'the video root'}/")
+                continue
+            doc = check_file(path, report)
+            if doc is not None:
+                report.docs[path.name] = doc
+                vid = doc.get("video") if isinstance(doc, dict) else None
+                if vid and name != "_template" and vid != name:
+                    report.error(report.rel(path), f"$.video is '{vid}' but the folder is '{name}'")
+    # 2. links between files
+    _links(folder, report)
+    # 3. blocking criteria
+    _blocking(folder, report, gate)
+    if gate:
+        limit = stage_of(gate)
+        for r in report.results:
+            if r["blocking"] and r["pass"] is False and r["stage"] <= limit:
+                report.error(report.rel(folder), f"blocking criterion {r['id']} fails at gate {gate}: {r.get('note', r['value'])}")
+    return report
+
+
+def _links(folder, report):
+    d = report.docs
+    rules = script_rules()
+    facts = d.get("facts.json")
+    fact_ids = (_ids(facts["facts"]) | _ids(facts.get("colour", []))) if facts else None
+    if facts:
+        w = "01_research/facts.json"
+        _dupes(facts["sources"], w, report)
+        _dupes(facts["facts"] + facts.get("colour", []), w, report)
+        src = _ids(facts["sources"])
+        for i, f in enumerate(facts["facts"]):
+            if f["source"] not in src:
+                report.error(w, f"$.facts[{i}].source: {f['source']} is not in $.sources")
+            for inp in (f.get("calc") or {}).get("inputs", []):
+                if inp not in fact_ids:
+                    report.error(w, f"$.facts[{i}].calc.inputs: {inp} is not a fact")
+        for i, c in enumerate(facts.get("colour", [])):
+            for s in c["sources"]:
+                if s not in src:
+                    report.error(w, f"$.colour[{i}].sources: {s} is not in $.sources")
+        refs = [("central_question.facts", x) for x in facts["central_question"]["facts"]]
+        refs += [(f"timeline[{i}].facts", x) for i, t in enumerate(facts.get("timeline", [])) for x in t["facts"]]
+        refs += [(f"money_flows[{i}].amount_fact", m["amount_fact"]) for i, m in enumerate(facts.get("money_flows", []))]
+        for where, x in refs:
+            if x not in fact_ids:
+                report.error(w, f"$.{where}: {x} is not in $.facts or $.colour")
+
+    cast = d.get("cast.json")
+    if cast:
+        _dupes(cast["characters"], "03_cast/cast.json", report)
+    for fname in ("notes.json", "assets.json", "ear_proposals.json"):
+        if fname in d:
+            _dupes(d[fname], fname, report)
+
+    # plan.md: four mandatory headings; every section line names its relaunch (formats.md)
+    plan = folder / "02_story" / "plan.md"
+    if plan.exists():
+        text = plan.read_text(encoding="utf-8")
+        report.checked.append(report.rel(plan))
+        for h in PLAN_HEADINGS:
+            if not re.search(rf"^{re.escape(h)}\s*$", text, re.M):
+                report.error(report.rel(plan), f"missing heading '{h}'")
+        m = re.search(r"^## Sections\s*$(.*?)(?=^## |\Z)", text, re.M | re.S)
+        if m:
+            items = [l for l in m.group(1).splitlines() if l.strip().startswith("- ")]
+            if not items:
+                report.error(report.rel(plan), "'## Sections' lists no section ('- Snn · … — relaunch: …')")
+            for l in items:
+                if "relaunch:" not in l:
+                    report.error(report.rel(plan), f"section line without 'relaunch:': {l.strip()}")
+
+    # script.md -> script.json (generated, never edited by hand)
+    md, js = folder / "02_story" / "script.md", folder / "02_story" / "script.json"
+    script = d.get("script.json")
+    if md.exists():
+        report.checked.append(report.rel(md))
+        version = script["version"] if script else 1
+        locked = script["locked"] if script else False
+        doc, errs = _convert.convert(md.read_text(encoding="utf-8"), video=folder.name, facts=facts, cast=cast,
+                                     version=version, locked=locked)
+        report.script_errors = errs
+        for e in errs:
+            report.error(f"{report.rel(md)}:{e.line}", f"[{e.code}] {e.message}")
+        if not errs:
+            if not js.exists():
+                report.error(report.rel(js), "missing: run 'wd-validate convert' on script.md")
+            elif script is not None and doc != script:
+                report.error(report.rel(js), "differs from script.md: regenerate it with 'wd-validate convert' (never edit it by hand)")
+    elif js.exists():
+        report.error(report.rel(js), "script.json without script.md (script.md is the master)")
+
+    line_ids, block_ids, speakers = set(), set(), {"NARRATOR"} | (_ids(cast["characters"]) if cast else set())
+    if script:
+        for s in script["sections"]:
+            for b in s["blocks"]:
+                block_ids.add(b["id"])
+                line_ids |= _ids(b["lines"])
+                for l in b["lines"]:
+                    if fact_ids is not None:
+                        for f in l["facts"]:
+                            if f not in fact_ids:
+                                report.error("02_story/script.json", f"{l['id']}: unknown fact {f}")
+    if "ear_proposals.json" in d and script:
+        for i, p in enumerate(d["ear_proposals.json"]):
+            if p["line"] not in line_ids:
+                report.error("02_story/ear_proposals.json", f"$[{i}].line: {p['line']} is not a line of script.json")
+    if "colour_script.json" in d and script:
+        covered = _ids(d["colour_script.json"]["sections"])
+        for s in script["sections"]:
+            if s["id"] not in covered:
+                report.warn("02_story/colour_script.json", f"section {s['id']} has no colour (P5)")
+
+    if "lines.json" in d:
+        for i, l in enumerate(d["lines.json"]["lines"]):
+            if l["tone"] not in rules["tones"]:
+                report.error("04_audio/lines.json", f"$.lines[{i}].tone: unknown tone '{l['tone']}'")
+            if script and l["id"] not in line_ids:
+                report.error("04_audio/lines.json", f"$.lines[{i}].id: {l['id']} is not in script.json")
+    if "blocks.json" in d:
+        for i, b in enumerate(d["blocks.json"]["blocks"]):
+            if b["end"] <= b["start"]:
+                report.error("04_audio/blocks.json", f"$.blocks[{i}]: end must be after start")
+            if script and b["id"] not in block_ids:
+                report.error("04_audio/blocks.json", f"$.blocks[{i}].id: {b['id']} is not in script.json")
+            for j, l in enumerate(b["lines"]):
+                if l["end"] <= l["start"] or l["start"] < b["start"] - 1e-6 or l["end"] > b["end"] + 1e-6:
+                    report.error("04_audio/blocks.json", f"$.blocks[{i}].lines[{j}]: times must sit inside the block, end after start")
+    shots = d.get("shots.json")
+    if shots:
+        assets = _ids(d.get("assets.json", []))
+        for i, s in enumerate(shots["shots"]):
+            w = f"05_production/shots.json"
+            if s["end"] <= s["start"]:
+                report.error(w, f"$.shots[{i}]: end must be after start")
+            if script and s["block"] not in block_ids:
+                report.error(w, f"$.shots[{i}].block: {s['block']} is not in script.json")
+            for j, layer in enumerate(s["layers"]):
+                if layer["kind"] == "image" and "assets.json" in d and layer["asset"] not in assets:
+                    report.error(w, f"$.shots[{i}].layers[{j}].asset: {layer['asset']} is not in assets.json")
+                if layer["kind"] == "character" and cast and layer["id"] not in speakers:
+                    report.error(w, f"$.shots[{i}].layers[{j}].id: {layer['id']} is not in cast.json")
+    if "events.json" in d and shots:
+        shot_ids = _ids(shots["shots"])
+        for i, e in enumerate(d["events.json"]["events"]):
+            if "shot" in e and e["shot"] not in shot_ids:
+                report.error("06_sound/events.json", f"$.events[{i}].shot: {e['shot']} is not in shots.json")
+    if "mix.json" in d and "events.json" in d:
+        ev = _ids(d["events.json"]["events"])
+        for key in ("sfx", "skipped"):
+            for i, x in enumerate(d["mix.json"][key]):
+                if x["event"] not in ev:
+                    report.error("06_sound/mix.json", f"$.{key}[{i}].event: {x['event']} is not in events.json")
+    if "notes.json" in d:
+        open_blocking = [n["id"] for n in d["notes.json"] if n["severity"] == "blocking" and n["status"] == "open"]
+        if open_blocking:
+            report.warn("notes.json", f"open blocking notes hold the next gate: {', '.join(open_blocking)}")
+
+
+def _blocking(folder, report, gate):
+    d, res = report.docs, report.results
+    facts = d.get("facts.json")
+    fv = f"facts v{facts['version']}" if facts else None
+    if (folder / "01_research" / "facts.json").exists():
+        # R1: schema (source + locator on every fact, quote on sensitive) and a hashed source copy for sensitive facts
+        if facts is None:
+            res.append(_result("R1", 0.0, False, note="facts.json fails its schema"))
+        else:
+            src = {s["id"]: s for s in facts["sources"]}
+            bad = [f["id"] for f in facts["facts"] if f["risk"] == "sensitive"
+                   and not (src.get(f["source"], {}).get("file") and src.get(f["source"], {}).get("sha256"))]
+            n = len(facts["facts"]) or 1
+            res.append(_result("R1", round(1 - len(bad) / n, 3), not bad, fv,
+                               note=f"sensitive facts without a hashed source copy: {', '.join(bad)}" if bad else None))
+            # R2: each calc script, re-run, prints the stored value (last line of stdout)
+            calc = [f for f in facts["facts"] if f.get("calc")]
+            failed = []
+            for f in calc:
+                ok, why = _rerun_calc(folder / "01_research", f)
+                if not ok:
+                    failed.append(f"{f['id']}: {why}")
+            if calc:
+                res.append(_result("R2", round(1 - len(failed) / len(calc), 3), not failed, fv,
+                                   note="; ".join(failed) if failed else None))
+            # K1: key facts (sensitive + central question) carry a stage-02 verdict
+            key = {f["id"] for f in facts["facts"] if f["risk"] == "sensitive"} | set(facts["central_question"]["facts"])
+            fact_map = {f["id"]: f for f in facts["facts"]}
+            missing = sorted(k for k in key if k in fact_map and fact_map[k].get("counter_check") not in ("confirmed", "corrected", "contested"))
+            if key:
+                res.append(_result("K1", round(1 - len(missing) / len(key), 3), not missing, fv,
+                                   note=f"key facts without a verdict: {', '.join(missing)}" if missing else None))
+    cast = d.get("cast.json")
+    if cast:
+        incomplete = [c["id"] for c in cast["characters"] if not all(k in c for k in ("story", "voice", "look"))]
+        unlocked = [c["id"] for c in cast["characters"]
+                    if any(c.get(k, {}).get("status") != "locked" for k in ("voice", "look"))]
+        at_v1 = gate is not None and stage_of(gate) >= "06"
+        n = len(cast["characters"]) or 1
+        bad = incomplete + (unlocked if at_v1 else [])
+        note = []
+        if incomplete:
+            note.append(f"incomplete: {', '.join(incomplete)}")
+        if unlocked:
+            note.append(f"not locked yet: {', '.join(unlocked)}")
+        res.append(_result("CA1", round(1 - len(incomplete) / n, 3), not bad, note="; ".join(note) or None))
+    if (folder / "02_story" / "script.md").exists():
+        s1 = [e for e in report.script_errors if e.code == "S1"]
+        version = f"script v{d['script.json']['version']}" if "script.json" in d else None
+        res.append(_result("S1", len(s1), not s1, version, evidence=[str(e) for e in s1] or None))
+    if "notes.json" in d:
+        legal = [n["id"] for n in d["notes.json"] if n["author"] == "legal" and n["severity"] == "blocking" and n["status"] == "open"]
+        res.append(_result("T4r", len(legal), not legal, note=f"open: {', '.join(legal)}" if legal else None))
+    shots = d.get("shots.json")
+    if shots:
+        fact_ids = _ids(facts["facts"]) if facts else set()
+        bad, total = [], 0
+        for s in shots["shots"]:
+            for layer in s["layers"]:
+                if layer["kind"] != "component":
+                    continue
+                for k, v in (layer.get("props") or {}).items():
+                    total += 1
+                    if k.endswith("_fact") or k.endswith("_facts"):
+                        for f in (v if isinstance(v, list) else [v]):
+                            if f not in fact_ids:
+                                bad.append(f"{s['id']} {layer['name']}.{k}: {f} is not a fact")
+                    elif isinstance(v, (int, float)) and not isinstance(v, bool) and k not in ("fps",):
+                        bad.append(f"{s['id']} {layer['name']}.{k}: number {v} hard-coded (use a *_fact prop)")
+                    elif isinstance(v, str) and re.search(r"\d", v):
+                        bad.append(f"{s['id']} {layer['name']}.{k}: digits in free text '{v}'")
+        res.append(_result("PI1", round(1 - len(bad) / total, 3) if total else 1.0, not bad, evidence=bad or None))
+    mix = d.get("mix.json")
+    if mix:
+        m, t = mix.get("measured"), mix["target"]
+        if m is None:
+            res.append(_result("SO1", None, False, note="mix.json has no 'measured' levels yet"))
+        else:
+            ok = abs(m["lufs_integrated"] - t["lufs_integrated"]) <= 0.5 and m["true_peak_dbtp"] < t["true_peak_max_dbtp"]
+            res.append(_result("SO1", m["lufs_integrated"], ok,
+                               note=f"{m['lufs_integrated']} LUFS, true peak {m['true_peak_dbtp']} dBTP"))
+        lic_path = CHANNEL / "licences.json"
+        lic = json.loads(lic_path.read_text(encoding="utf-8")) if lic_path.exists() else {"entries": []}
+        known = {e["id"] for e in lic["entries"] if e["status"] in ("ok", "grey_zone_accepted")}
+        used = [x["track"] for x in mix["music"]] + [x["sound"] for x in mix["sfx"]]
+        missing = sorted({u for u in used if u not in known})
+        res.append(_result("SO4", round(1 - len(missing) / len(used), 3) if used else 1.0, not missing,
+                           note=f"not in channel/licences.json (or not cleared): {', '.join(missing)}" if missing else None))
+    if "clearance.json" in d:
+        fails = [i["check"] for i in d["clearance.json"]["items"] if i["status"] == "fail"]
+        res.append(_result("PU1", len(fails), not fails, note=f"fail: {'; '.join(fails)}" if fails else None))
+
+
+def _rerun_calc(research_dir, fact):
+    """Contract (formats.md, facts.json): calc/Fnnn.py prints the value as the last line of stdout."""
+    script = research_dir / fact["calc"]["code"]
+    if not script.exists():
+        return False, f"{fact['calc']['code']} is missing"
+    try:
+        out = subprocess.run([sys.executable, "-I", str(script)], cwd=research_dir, capture_output=True, text=True, timeout=60)
+    except subprocess.TimeoutExpired:
+        return False, "timed out after 60 s"
+    if out.returncode != 0:
+        return False, f"exit {out.returncode}: {out.stderr.strip().splitlines()[-1:] }"
+    try:
+        got = float(out.stdout.strip().splitlines()[-1])
+    except (ValueError, IndexError):
+        return False, "the last line of stdout is not a number"
+    stored = fact.get("value")
+    if stored is None:
+        return False, "the fact has a calc but no value"
+    decimals = len(repr(float(stored)).split(".")[1].rstrip("0")) if "." in repr(float(stored)) else 0
+    if abs(got - stored) > 0.5 * 10 ** (-decimals) + 1e-12:
+        return False, f"computed {got}, stored {stored}"
+    return True, ""
+
+
+# ---------------------------------------------------------------- channel
+
+def validate_channel(root=CHANNEL):
+    root = Path(root)
+    report = Report(root)
+    known = {"narrator.json": "narrator", "licences.json": "licences", "fingerprints.jsonl": "fingerprint", "errors.jsonl": "errors"}
+    for path in sorted(p for p in root.rglob("*") if p.is_file()):
+        if path.name in IGNORED_NAMES:
+            continue
+        if path.suffix in (".json", ".jsonl"):
+            if path.name not in known:
+                report.error(report.rel(path), "no schema for this file in channel/")
+                continue
+            doc = check_file(path, report, known[path.name])
+            if doc is not None:
+                report.docs[path.name] = doc
+        elif path.name == "lexicon.tsv":
+            _check_lexicon(path, report)
+    nar = report.docs.get("narrator.json")
+    if nar:
+        for tone in nar["tone_clips"]:
+            if tone not in script_rules()["tones"]:
+                report.error("channel/narrator/narrator.json", f"$.tone_clips.{tone}: not a tone of bible §7")
+    lic = report.docs.get("licences.json")
+    if lic:
+        _dupes(lic["entries"], "channel/licences.json", report)
+    return report
+
+
+def _check_lexicon(path, report):
+    where = report.rel(path)
+    report.checked.append(where)
+    rows = list(csv.reader(path.read_text(encoding="utf-8").splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE))
+    if not rows or rows[0] != LEXICON_HEADER:
+        report.error(where, f"first line must be the header {'<TAB>'.join(LEXICON_HEADER)}")
+        return
+    seen = set()
+    for n, row in enumerate(rows[1:], start=2):
+        if not any(row):
+            continue
+        if len(row) != 3 or not row[0] or not row[1]:
+            report.error(f"{where}:{n}", "expected 3 tab-separated columns: written, spoken, note")
+        elif row[0] in seen:
+            report.error(f"{where}:{n}", f"duplicate entry '{row[0]}'")
+        else:
+            seen.add(row[0])
+
+
+def validate_repo(repo=REPO):
+    """CI: every video folder (contracts only, no gate), channel/, and the bible/rules sync."""
+    reports = [validate_channel(Path(repo) / "channel")]
+    videos = Path(repo) / "videos"
+    for folder in sorted(p for p in videos.iterdir() if p.is_dir()) if videos.exists() else []:
+        reports.append(validate_video(folder))
+    sync = Report(repo)
+    for msg in bible_sync_errors():
+        sync.error("system", msg)
+    reports.append(sync)
+    return reports

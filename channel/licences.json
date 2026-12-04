@@ -1,0 +1,13 @@
+{
+ "entries": [
+  {"id": "LIC-REM-0001", "item": "Remotion 4.0.548", "kind": "tool", "source": "remotion.dev", "licence": "Free for individuals and companies of up to 3 people, commercial use included", "url": "https://www.remotion.dev/docs/license", "checked": "2026-12-04", "status": "ok"},
+  {"id": "LIC-QWEN-0001", "item": "Qwen3-TTS (Base, ICL voice cloning)", "kind": "model", "source": "Hugging Face (Qwen)", "licence": "Model licence to read at probe T1", "checked": null, "status": "to_check"},
+  {"id": "LIC-EL-0001", "item": "ElevenLabs (paid plan): voice samples", "kind": "service", "source": "elevenlabs.io", "licence": "Commercial use and ownership of outputs (Terms §1(c), §4(c)); grey zone of Prohibited Use §12 (ICL cloning in Qwen) accepted", "checked": "2026-12-04", "status": "grey_zone_accepted", "decision": "D-18", "notes": "each voice sample gets its own LIC-EL-nnnn entry at casting"},
+  {"id": "LIC-GEM-0001", "item": "Gemini app images (made by Franco)", "kind": "service", "source": "gemini.google.com", "licence": "Google terms; watermark never removed", "checked": null, "status": "to_check", "notes": "read before the pilot"},
+  {"id": "LIC-GTTS-0001", "item": "Gemini API TTS (scratch voices for the table read, never published)", "kind": "service", "source": "Gemini API", "licence": "Free-tier terms to read", "checked": null, "status": "to_check"},
+  {"id": "LIC-YTA-0001", "item": "YouTube Audio Library (library terms; each track gets its own LIC-YTA-nnnn entry)", "kind": "music", "source": "YouTube Studio Audio Library, filter 'attribution not required'", "licence": "Monetizable, no Content ID claims", "checked": "2026-12-04", "status": "ok"},
+  {"id": "LIC-RCL-0001", "item": "rclone v1.76.0", "kind": "tool", "source": "downloads.rclone.org", "licence": "MIT (licence text in the release README)", "checked": "2026-12-04", "status": "ok"},
+  {"id": "LIC-PY-0001", "item": "jsonschema 4.26.0 with referencing 0.37.0, rpds-py, attrs, jsonschema-specifications (used by wd-validate)", "kind": "tool", "source": "PyPI (preinstalled in the container)", "licence": "MIT (package metadata, read 2026-12-04)", "checked": "2026-12-04", "status": "ok"},
+  {"id": "LIC-REF-0001", "item": "Style references inputs/style/*.png (from Franco)", "kind": "reference", "source": "Franco", "licence": "Inspiration only, never copied (bible §6, D-10)", "checked": null, "status": "to_check"}
+ ]
+}
