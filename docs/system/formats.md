@@ -1,0 +1,186 @@
+# Exchanged files: tree, naming, formats
+
+Every format gets a JSON Schema in `system/schemas/` (written in the restructuring session). A file that fails its schema is refused before any handoff.
+All examples below are **invented** to show the shape; they are not facts, and the slug is not the pilot.
+
+## Tree
+```
+Content_prod/ (Git)
+├── system/  skills/wd-*/ · schemas/ · remotion/ · colab/qwen_tts.ipynb · bible.en.md (copy of docs/system/bible.en.md)
+├── channel/ narrator/narrator.json (A4) · lexicon.tsv (A4) · licences.json (A5) · fingerprints.jsonl (A5) · errors.jsonl (producer)
+└── videos/NNN-slug/
+    ├── state.json · notes.json · validations.json · media.json · evals.json   (producer)
+    ├── 00_brief/brief.md                                            (Franco)
+    ├── 01_research/ facts.json · dossier.md · calc/ (A1) · counter_check.md (fact-check)
+    ├── 02_story/ plan.md · script.md · script.json (A2) · ear_proposals.json (A4/A2) · colour_script.json (A3)
+    ├── 03_cast/ cast.json (A2 story · A4 voice · A3 look) · voice_briefs.md (A4)
+    ├── 04_audio/ lines.json · blocks.json (A4)
+    ├── 05_production/ shots.json · assets.json · prompts/batch_NN.md (A3)
+    ├── 06_sound/ events.json (A3) · mix.json (A4)
+    └── 07_publish/ clearance.json · publish.json · fingerprint.json · subtitles.srt (A5)
+Drive WhoseDime/videos/NNN-slug/: inbox/ · sources/ · cast/ · images/ · audio/{lines,blocks,table_read}/ ·
+    storyreel/ · renders/blocks/ · renders/picture_lock.mp4 · sound/ · final/ · views/
+```
+
+## Naming
+| Object | Id | Object | Id |
+|---|---|---|---|
+| Video | `NNN-slug` | Character | `CH01` (`NARRATOR` reserved) |
+| Fact / colour / source | `F001` / `C001` / `SRC01` | Shot | `SH02.03.01` |
+| Section / block / line | `S02` / `B02.03` / `L02.03.04` | Visual asset | `A0001` |
+| Sound event / note | `E0001` / `N0001` | Franco's drop | `<id>_<free>.<ext>` |
+| Version | suffix `_vN` | Evaluation criterion | stage-card id (`R1`, `S3`…) |
+
+Times are in **seconds**, with 3 decimals, counted from the start of the video. Remotion converts them to frames at 30 fps.
+
+## `facts.json` (A1)
+```json
+{"video": "001-example", "version": 3,
+ "sources": [{"id": "SRC01", "kind": "primary", "title": "Form S-1", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/…",
+   "accessed": "2026-12-05", "file": "sources/SRC01_s1.pdf", "sha256": "9f2c…", "read_in_full": true}],
+ "facts": [
+  {"id": "F012", "type": "fact", "claim": "Consortium invested in the company", "value": 9.3, "unit": "USD bn",
+   "as_of": "2018-01-18", "quote": "…exact sentence…", "source": "SRC01", "locator": "p. 142",
+   "status": "verified", "risk": "sensitive", "wording": null, "calc": null, "counter_check": "confirmed"},
+  {"id": "F020", "type": "allegation", "claim": "Regulator alleged misleading statements", "quote": "…", "source": "SRC04",
+   "locator": "§12", "status": "contested", "risk": "sensitive", "wording": "the regulator alleged that…", "counter_check": "confirmed"},
+  {"id": "F031", "type": "estimate", "claim": "Loss per ride, 2017", "value": 0.58, "unit": "USD", "source": "SRC01", "locator": "p. 88",
+   "status": "verified", "risk": "normal", "calc": {"formula": "operating_loss / trips", "inputs": ["F029", "F030"], "code": "calc/F031.py"}}],
+ "colour": [{"id": "C003", "level": "B", "claim": "Board members privately doubted the plan",
+   "wording_example": "people close to the board told the Journal…", "sources": ["SRC07"]}],
+ "money_flows": [{"id": "M01", "from": "Consortium", "to": "Shareholders", "amount_fact": "F012"}],
+ "who_paid": {"answer": "…", "facts": ["F012", "F031"], "confidence": "documented"}}
+```
+`type`: fact · estimate · allegation · opinion. `status`: verified · contested. `risk`: normal · sensitive. Colour levels A–D: bible §4. `confidence`: documented · partial · unknown.
+
+## `script.md` (A2, master) → `script.json` (generated)
+```markdown
+## S02 · The cheap ride
+### B02.03 · Driver meets the city council
+> where: council chamber, late evening
+> who: NARRATOR, CH01, CH02
+> intent: the viewer feels the driver is cornered
+> recon: yes
+> hook: no
+> show: money flow Consortium → Company, amount [F012]
+> sound: the room goes quiet before the number
+> beat L02.03.03: CH01 slides the pay slip across the table
+
+NARRATOR (tension): In January 2018, a consortium put {{$9.3 billion}} [F012] into the company.
+CH02 (calm, relaunch): So every ride we subsidise… who exactly is paying for it?
+CH01 (irony): Sure. Cheap for who?
+```
+- Line syntax: `SPEAKER (tone[, thought][, relaunch]): text`.
+- `{{…}}` marks a keyword to time (a few per video).
+- `> hook: yes` marks the block or blocks that form the hook.
+- Accepted tones (bible §7): `calm, tension, irony, reveal, hook, question`. The list can only change in the bible.
+- The converter **refuses** a file that has: an unknown tone; an unknown fact id; a figure without `[F…]`; a speaker missing from `cast.json`; a forbidden tag; dialogue spoken by a real person; a forbidden phrase.
+
+```json
+{"video": "001-example", "version": 7, "locked": false, "sections": [{"id": "S02", "title": "The cheap ride", "blocks": [{
+  "id": "B02.03", "context": "Driver meets the city council", "where": "council chamber, late evening",
+  "who": ["NARRATOR", "CH01", "CH02"], "intent": "the viewer feels the driver is cornered", "recon": true, "hook": false,
+  "show": [{"text": "money flow Consortium → Company", "facts": ["F012"]}], "sound": ["the room goes quiet before the number"],
+  "beats": [{"line": "L02.03.03", "action": "CH01 slides the pay slip across the table"}],
+  "lines": [{"id": "L02.03.01", "speaker": "NARRATOR", "tone": "tension", "thought": false, "relaunch": false,
+    "text": "In January 2018, a consortium put $9.3 billion into the company.", "facts": ["F012"], "keywords": ["$9.3 billion"], "words": 12}]}]}],
+ "stats": {"words": 1630, "dialogue_share": 0.17, "est_duration_s": 652.0, "wpm_used": 150}}
+```
+
+## `plan.md` (A2 + A3): free text under four mandatory headings
+`## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending) · `## Sections` (one line each, with the relaunch it carries) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
+
+## `colour_script.json` (A3)
+```json
+{"video": "001-example", "base_palette": ["#1d2330", "#c9d4d8"], "money_colour": "#2fbf71",
+ "sections": [{"id": "S01", "mood": "hook, cold night", "key": "#24304a", "accent": "#2fbf71", "light": "single hard source"}],
+ "boards": "storyreel/colour_script.png"}
+```
+
+## `cast.json` (three owners) and `voice_briefs.md`
+```json
+{"video": "001-example", "characters": [{"id": "CH01", "label": "the driver",
+  "story": {"archetype": "gig driver who did the maths", "temperament": "tired, dry, fair", "real_person": false, "lines": 9, "tones_used": ["irony", "calm"]},
+  "voice": {"brief": "male, 40s, US Midwest, low-mid, unhurried, slightly gravelly", "elevenlabs_search": ["midwest", "gravelly"],
+            "sample": "cast/CH01_sample.mp3", "sample_text": "…", "tone_clips": {"irony": "cast/CH01_irony.wav"},
+            "fallback": "ElevenLabs direct, same voice", "licence_ref": "LIC-EL-0007", "status": "locked"},
+  "look": {"style": "base D-30", "build": {"body_w": 0.92, "body_h": 1.18, "legs": 0.64}, "outfit": "faded windbreaker, cap",
+           "sheet": "cast/CH01_sheet.png", "component": "system/remotion/characters/Egg.tsx", "status": "locked"}}]}
+```
+`voice_briefs.md` gives each brief in French for Franco: the character, the voice style, the ElevenLabs search words, and a 15–25 s sample sentence.
+
+## `ear_proposals.json` (A4 proposes, A2 decides)
+```json
+[{"id": "EP014", "line": "L02.03.01", "issue": "two numbers in one breath", "proposal": "Split the date from the amount",
+  "decision": "accepted_modified", "by": "A2", "note": "kept one sentence, moved the date"}]
+```
+
+## `notes.json` (one note, one status, one proof)
+```json
+[{"id": "N0042", "stage": "storyreel_v1", "author": "braintrust", "to": "A2", "target": "S03", "severity": "major",
+  "problem": "S03 explains the cap table before we care about the driver", "effect": "viewer drifts around 3:40",
+  "suspected_cause": "relaunch comes after the exposition", "status": "closed",
+  "resolution": "S03 reordered", "evidence": "script v8 diff", "closed_by": "A2", "franco": null}]
+```
+- Severity: `blocking` (holds the gate; allowed only from fact-check, legal and validators) · `major` · `minor`.
+- Status: `open` · `closed` · `refused` (with a reason). Franco settles refused notes at the next gate.
+
+## `lines.json` and `blocks.json` (A4)
+```json
+{"lines": [{"id": "L02.03.01", "speaker": "NARRATOR", "tone": "tension",
+  "spoken": "In January twenty eighteen, a consortium put nine point three billion dollars into the company.",
+  "ref_clip": "channel/narrator/tension.wav", "file": "audio/lines/L02.03.01.wav", "take": 2,
+  "duration_s": 6.412, "wer": 0.0, "status": "ok"}]}
+```
+```json
+{"video": "001-example", "sample_rate": 48000, "blocks": [{"id": "B02.03", "file": "audio/blocks/B02.03.wav",
+  "start": 131.200, "end": 158.940, "lines": [{"id": "L02.03.01", "start": 131.200, "end": 137.612}],
+  "keywords": [{"text": "$9.3 billion", "line": "L02.03.01", "t": 135.480}], "lufs": -16.2, "gap_after_s": 0.6}]}
+```
+
+## `shots.json` (A3)
+```json
+{"video": "001-example", "fps": 30, "shots": [{"id": "SH02.03.01", "block": "B02.03", "start": 131.200, "end": 137.612,
+  "size": "wide", "camera": {"move": "slow push-in", "why": "the number is coming"},
+  "layers": [{"kind": "image", "asset": "A0007", "role": "background"},
+             {"kind": "character", "id": "CH02", "pose": "listening", "mouth": "audio-driven"},
+             {"kind": "component", "name": "MoneyFlow", "props": {"from": "Consortium", "to": "Company", "amount_fact": "F012", "direction": "ltr"}}],
+  "hold_after_impact_s": 1.0, "source_on_screen": "SRC01 p.142"}]}
+```
+
+## `assets.json` and prompt batches (A3)
+```json
+[{"id": "A0007", "kind": "background", "purpose": "council chamber at night, empty seats", "prompt_file": "prompts/batch_01.md#A0007",
+  "file": "images/A0007_bg_council_v2.png", "sha256": "c41e…", "model_shown_in_app": "noted by Franco", "date": "2026-12-08",
+  "refs": ["A0003"], "status": "locked", "licence_ref": "LIC-GEM-0001"}]
+```
+`prompts/batch_01.md` has one block per image: `### A0007 — background (16:9)`, then `Prompt: … no text, no logos, no people.`, then `Ref images:` and `Save as: A0007_*.png into inbox/`.
+
+## `events.json` (A3 → A4, spotting sheet) and `mix.json` (A4)
+```json
+{"video": "001-example", "picture_lock": "renders/picture_lock.mp4", "lock_sha256": "e19a…", "events": [
+  {"id": "E0112", "t": 135.480, "kind": "impact", "what": "money counter lands on $9.3B", "shot": "SH02.03.01"},
+  {"id": "E0114", "t": 131.200, "t_end": 158.940, "kind": "ambience", "what": "council chamber room tone"}]}
+```
+```json
+{"music": [{"track": "LIC-YTA-0031", "from": 0.0, "to": 64.0, "gain_db": -22, "duck_under_voice_db": -8}],
+ "sfx": [{"event": "E0112", "sound": "LIC-SFX-0004", "offset_s": -0.04, "gain_db": -12}], "skipped": [{"event": "E0113", "why": "masks the line"}],
+ "target": {"lufs_integrated": -14.0, "true_peak_max_dbtp": -1.0}, "measured": {"lufs_integrated": -14.1, "true_peak_dbtp": -1.4}}
+```
+
+## Publish files (A5)
+```json
+{"items": [{"check": "allegations attributed", "status": "pass", "evidence": ["F020 → L04.02.03"]},
+           {"check": "logos: identification only", "status": "warn", "note": "logo on SH01.01.02 for 2 s"}]}
+```
+- `publish.json`: `titles[]`, `thumbnail {file, text}`, `description` (ending with the numbered source sheet), `chapters[]`, `srt`, `ai_disclosure {altered_or_synthetic, reason}`.
+- `fingerprint.json`: `hook, device, pov, ending, palette, music_main, thumbnail_pattern, title_form`.
+
+## Producer files
+```json
+{"video": "001-example", "stage": "V1_pending", "locks": {"facts": 3, "script": null, "audio": null, "picture": null, "mix": null},
+ "waiting_for": "Franco: V1", "blocked": [], "open_notes": {"blocking": 0, "major": 1}, "updated": "2026-12-09T10:12:00Z"}
+```
+- `validations.json`: `[{gate, date, verdict, versions, franco_notes, notes_decided, scores}]`.
+- `media.json`: `[{path, sha256, drive_id, added, by}]`.
+- `evals.json`: see `evaluation.md`.
