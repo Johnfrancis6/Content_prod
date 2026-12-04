@@ -8,10 +8,16 @@ description: Independent fact-check (stage 02): re-verifies every key fact of fa
 ## Read first
 - Stage card [02-factcheck.md](../../../docs/system/stages/02-factcheck.md); [DECISIONS](../../../docs/DECISIONS.md) (override everything); [bible](../../bible.en.md) §4 (uncertainty levels) and §8 (source rules); [formats](../../../docs/system/formats.md) (`facts.json`, `notes.json`, `counter_check.md`).
 
-## Independence (K3)
-- Inputs: `01_research/facts.json` and the source copies. **Never** open, grep or cat `dossier.md`; never read A1's session. Exclude it from every search (`--glob '!**/dossier.md'`).
+## Purpose
+An independent pass so that the writer never builds on a wrong or unattributed key fact.
+
+## Inputs
+`01_research/facts.json` and the hashed source copies (Drive `videos/VIDEO/sources/`), plus any source found during the contradiction search.
+
+## Prohibited (independence, K3)
+- Opening, grepping or catting `dossier.md`, or reading A1's session. Exclude it from every search (`--glob '!**/dossier.md'`).
+- Editing `facts.json`: corrections go to A1 as notes.
 - Log every file you open in `## Files read` of `counter_check.md` as you go (K3 counts lines naming `dossier.md`; it must be 0).
-- Never edit `facts.json`: corrections go to A1 as notes.
 
 ## Tools
 - `system/bin/wd-research drive pull VIDEO --rclone PATH`: fetch the source copies first. It must end with "R6 clean" (same hashed copies as A1). rclone goes in the scratchpad, never in the repo.
