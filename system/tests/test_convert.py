@@ -68,6 +68,14 @@ class ConverterTests(unittest.TestCase):
         self.assertIn("must start with B01", msgs)
         self.assertIn("has no '> where:' line", msgs)
 
+    def test_silent_block(self):  # D-40
+        doc, errs = convert("## S01 · T\n### B01.01 · Night\n> where: street\n> who: NARRATOR\n> intent: let it sink in\n"
+                            "> recon: no\n> hook: no\n> silence: 4.5\n> sound: rain only\n", video="001-example", facts=EX["facts"], cast=CAST)
+        self.assertEqual(errs, [])
+        self.assertEqual(doc["sections"][0]["blocks"][0]["silence_s"], 4.5)
+        self.assertEqual(doc["stats"]["est_duration_s"], 4.5)
+        self.assertEqual(schemas.validate("script", doc), [])
+
     def test_stats(self):
         doc, _ = run("NARRATOR (calm): One two three four.\nCH01 (irony): Five six.\n")
         self.assertEqual(doc["stats"]["words"], 6)

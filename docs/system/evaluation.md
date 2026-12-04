@@ -38,7 +38,7 @@ Goal: to know, video after video, how good each stage and the whole system are. 
 - **J-S, story pull** (S6), read as a viewer with no finance background:
   - 1: lost by S02;
   - 3: follows, but at least one section has no reason to keep watching;
-  - 5: every section ends on a question; the money path can be retold in 3 sentences.
+  - 5: every section ends on a question; the company's story can be retold in 3 sentences (D-39).
 - **J-V, dailies** (PI4), per block, from sampled frames, `shots.json` and the block `intent`:
   - 1: the image contradicts the intent or the colour script;
   - 3: neutral illustration;

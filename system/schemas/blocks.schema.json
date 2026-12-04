@@ -11,10 +11,10 @@
     "blocks": {"type": "array", "items": {"type": "object", "required": ["id", "file", "start", "end", "lines"], "additionalProperties": false,
       "properties": {"id": {"$ref": "common.schema.json#/$defs/blockId"}, "file": {"$ref": "common.schema.json#/$defs/relPath"},
         "start": {"$ref": "common.schema.json#/$defs/seconds"}, "end": {"$ref": "common.schema.json#/$defs/seconds"},
-        "lines": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "start", "end"], "additionalProperties": false,
+        "lines": {"type": "array", "items": {"type": "object", "required": ["id", "start", "end"], "additionalProperties": false,
           "properties": {"id": {"$ref": "common.schema.json#/$defs/lineId"}, "start": {"$ref": "common.schema.json#/$defs/seconds"}, "end": {"$ref": "common.schema.json#/$defs/seconds"}}}},
         "keywords": {"type": "array", "items": {"type": "object", "required": ["text", "line", "t"], "additionalProperties": false,
           "properties": {"text": {"$ref": "common.schema.json#/$defs/text"}, "line": {"$ref": "common.schema.json#/$defs/lineId"}, "t": {"$ref": "common.schema.json#/$defs/seconds"}}}},
-        "lufs": {"type": "number"}, "gap_after_s": {"type": "number", "minimum": 0}}}}
+        "silence": {"type": "boolean", "description": "D-40: no voice in this block"}, "lufs": {"type": "number"}, "gap_after_s": {"type": "number", "minimum": 0}}}}
   }
 }

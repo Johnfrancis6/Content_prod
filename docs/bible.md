@@ -102,6 +102,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - **[point de départ]** 6 tons de référence pour chaque voix : `calm, tension, irony, reveal, hook, question`. À tout moment, le convertisseur n'accepte que la liste en vigueur ; elle ne change que dans cette bible (D-20).
 - **[point de départ]** Un motif sonore « pièce qui tombe » sur la résolution de la question centrale. Une palette de bruitages : papier, pièces, tampons, téléphone, clavier.
 - **[point de départ]** La musique vient de la bibliothèque audio de YouTube, sans attribution requise. Elle est choisie pour chaque histoire, et le même morceau n'est jamais principal deux vidéos de suite. **[décidé D-33]** Présélection de 3 à 5 morceaux permise dès V1, placement et mixage après l'image verrouillée.
+- **[décidé D-40]** Des **moments de silence** : aucune voix, seul le son de fond (ambiance) est entendu ; l'image porte le moment.
 - **Niveaux** : voix vers −16 LUFS ; mixage final à −14 LUFS intégré, avec des crêtes réelles sous −1 dBTP.
 
 ## 8. Les règles de sources

@@ -76,6 +76,7 @@ CH01 (irony): Sure. Cheap for who?
 - Line syntax: `SPEAKER (tone[, thought][, relaunch]): text`.
 - `{{…}}` marks a keyword to time (a few per video).
 - `> hook: yes` marks the block or blocks that form the hook.
+- `> silence: 4.0` (D-40) marks a moment of silence: no voice, only the background sound; estimated seconds. A block with `silence` may have no spoken line; its seconds count in `est_duration_s` and become `silence_s` in `script.json`.
 - Accepted tones (bible §7): `calm, tension, irony, reveal, hook, question`. The list can only change in the bible.
 - The converter (`wd-validate convert`) **refuses** a file that has: an unknown tone; an unknown fact id; a figure without `[F…]`; a speaker missing from `cast.json`; a forbidden tag; dialogue spoken by a real person; a forbidden phrase. It also refuses a block without `where`, `who`, `intent`, `recon` or `hook`, a speaker absent from `who`, and any line that is neither `> field: value` nor a spoken line.
 - "Figure without `[F…]`" (S1, **starting point**): every **sentence** that holds a digit, `%` or a number word (million, billion…) cites at least one `[F…]` or `[C…]`. Names are not detected automatically.

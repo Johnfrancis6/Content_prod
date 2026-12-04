@@ -38,4 +38,4 @@ The `script.md` → `script.json` converter, and the automatic fact check (`wd-v
 | S3 | Hook timing, at the measured words per minute (T1) | tipping point ≤ 15 s; hook block ≤ 40 s | auto (block `hook: yes`) |
 | S4 | Relaunch rhythm: longest stretch without a relaunch line | ≤ 90 s estimated | auto (lines tagged `relaunch`) |
 | S5 | Ear: sentences with more than one figure / mean sentence length | 0 / ≤ 20 words (starting guess) | auto |
-| S6 | Story pull: would a viewer with no finance background follow the money and want the answer? | judge ≥ 3.5 / 5 | judge, rubric J-S |
+| S6 | Story pull: would a viewer with no finance background follow the company's story and want the answer (D-39)? | judge ≥ 3.5 / 5 | judge, rubric J-S |

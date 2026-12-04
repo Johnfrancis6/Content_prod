@@ -7,7 +7,7 @@ Rubric text: `docs/system/evaluation.md` > Judge rubrics (it wins if this copy d
 ## Anchors (story pull, read as a viewer with no finance background)
 - **1**: lost by S02;
 - **3**: follows, but at least one section has no reason to keep watching;
-- **5**: every section ends on a question; the money path can be retold in 3 sentences.
+- **5**: every section ends on a question; the company's story can be retold in 3 sentences (D-39).
 2 and 4 sit between the anchors.
 
 ## You write

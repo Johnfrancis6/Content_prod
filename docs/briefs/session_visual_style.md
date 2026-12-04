@@ -1,7 +1,7 @@
 # Session — Visual style (D-32)
 
 ## Read first
-`CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-38 override everything; for this session above all D-10, D-11, D-14, D-15, D-22, D-30, D-31, D-32, D-37), `docs/system/bible.en.md` §6 (visual charter; `docs/bible.md` is Franco's French version and wins), `docs/system/overview.md`, `docs/system/stages/03-plan-art-direction.md`, `04-casting.md`, `08-picture.md`, `docs/system/formats.md` (`colour_script.json`, `cast.json` > `look`, `shots.json`). Style material: `inputs/style/*.png`, `docs/previews/` (cast v2 probe, `compare_cast_v2.png`, `remotion_probe/Cast_v2.tsx`). History only: `docs/archive/`.
+`CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-38 override everything; for this session above all D-10, D-11, D-14, D-15, D-22, D-30, D-31, D-32, D-37, D-40), `docs/system/bible.en.md` §6 (visual charter; `docs/bible.md` is Franco's French version and wins), `docs/system/overview.md`, `docs/system/stages/03-plan-art-direction.md`, `04-casting.md`, `08-picture.md`, `docs/system/formats.md` (`colour_script.json`, `cast.json` > `look`, `shots.json`). Style material: `inputs/style/*.png`, `docs/previews/` (cast v2 probe, `compare_cast_v2.png`, `remotion_probe/Cast_v2.tsx`). History only: `docs/archive/`.
 
 ## Goal
 Fix the channel's **base visual style** before the first video, so that each video's art direction (D-22) starts from a shared, documented base instead of from zero. The base must stay a starting point (D-20): each video adapts it to its story.
@@ -21,8 +21,9 @@ Show Franco **2–3 contrasting style boards** (drawing grammar + palette + acce
 3. **Fonts**: title and body, free licence, embedded with `@fontsource`; each one recorded in `channel/licences.json` with its source and licence.
 4. **Reference boards**: one sheet per element (character base, background, data graphic, real-document highlight), stored in Drive and recorded in `media.json`-style hashes when they are heavy.
 5. **First Remotion components** in `system/remotion/`, only those the boards need (for example the base character rig and one data graphic). Values come from props tied to fact ids (PI1), never hard-coded.
-6. **Gemini prompt rules** for backgrounds and stickers (no text, no logo, no real person, flat background for cut-out; bible §6, §9).
-7. Update bible §6 (French first, then the English copy, then `system/bible.en.md`; `wd-validate ci` checks the copy).
+6. **Moments of silence (D-40)**: how the picture carries a block with no voice, only background sound (a hold, a slow move, an object, light changing), as a few board frames.
+7. **Gemini prompt rules** for backgrounds and stickers (no text, no logo, no real person, flat background for cut-out; bible §6, §9).
+8. Update bible §6 (French first, then the English copy, then `system/bible.en.md`; `wd-validate ci` checks the copy).
 
 ## Out of this session (record as open points in STATE)
 - Stage logic and prompts for stages 03 and 08 (their own sessions).

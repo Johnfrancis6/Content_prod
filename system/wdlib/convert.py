@@ -17,7 +17,7 @@ RE_BRACKET = re.compile(r"\[([^\]]*)\]")
 RE_KEYWORD = re.compile(r"\{\{(.+?)\}\}")
 RE_SENTENCE_END = re.compile(r"(?<=[.!?…])\s+")
 RE_COMMENT = re.compile(r"^<!--.*-->$")
-META_KEYS = {"where", "who", "intent", "recon", "hook", "show", "sound", "beat"}
+META_KEYS = {"where", "who", "intent", "recon", "hook", "show", "sound", "beat", "silence"}
 REQUIRED_META = ("where", "who", "intent", "recon", "hook")
 
 
@@ -88,8 +88,8 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
         for key in REQUIRED_META:
             if key not in block:
                 err(n, "SYNTAX", f"block {block['id']} has no '> {key}:' line")
-        if not block["lines"]:
-            err(n, "SYNTAX", f"block {block['id']} has no spoken line")
+        if not block["lines"] and "silence_s" not in block:
+            err(n, "SYNTAX", f"block {block['id']} has no spoken line (a silent block needs '> silence: N', D-40)")
         line_ids = {l["id"] for l in block["lines"]}
         for beat in block.get("beats", []):
             if beat["line"] not in line_ids:
@@ -161,6 +161,12 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
             elif key == "show":
                 refs = check_refs(n, value)
                 block.setdefault("show", []).append({"text": _clean(value), "facts": refs})
+            elif key == "silence":
+                try:
+                    block["silence_s"] = float(value)
+                    assert block["silence_s"] > 0
+                except (ValueError, AssertionError):
+                    err(n, "SYNTAX", f"'> silence:' takes a positive number of seconds, not '{value}'")
             elif key == "sound":
                 block.setdefault("sound", []).append(value)
             else:
@@ -198,14 +204,15 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
         err(0, "SYNTAX", "no section found")
     if errors:
         return None, errors
-    order = ["id", "context", "where", "who", "intent", "recon", "hook", "show", "sound", "beats", "lines"]
+    order = ["id", "context", "where", "who", "intent", "recon", "hook", "silence_s", "show", "sound", "beats", "lines"]
     for s in sections:
         s.pop("_num", None)
         s["blocks"] = [{k: b[k] for k in order if k in b} for b in s["blocks"]]
     words = sum(l["words"] for s in sections for b in s["blocks"] for l in b["lines"])
     dialogue = sum(l["words"] for s in sections for b in s["blocks"] for l in b["lines"] if l["speaker"] != "NARRATOR")
     wpm = rules["wpm"]
+    silence = sum(b.get("silence_s", 0) for s in sections for b in s["blocks"])
     doc = {"video": video, "version": version, "locked": locked, "sections": sections,
            "stats": {"words": words, "dialogue_share": round(dialogue / words, 3) if words else 0.0,
-                     "est_duration_s": round(words / wpm * 60, 3), "wpm_used": wpm}}
+                     "est_duration_s": round(words / wpm * 60 + silence, 3), "wpm_used": wpm}}
     return doc, []

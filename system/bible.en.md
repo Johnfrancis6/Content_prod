@@ -79,6 +79,7 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
 - **[starting point]** A "falling coin" motif on the resolution of the central question. SFX palette: paper, coins, stamps, phone, keyboard.
 - **[starting point]** Music: YouTube Audio Library, "attribution not required", chosen for each story; the same track is never the main one two videos in a row.
 - **[decided D-33]** A shortlist of 3–5 tracks is allowed from V1; placement and mixing come after picture lock.
+- **[decided D-40]** **Moments of silence**: no voice, only the background sound (ambience) is heard; the picture carries the moment.
 - **Levels**: voice around −16 LUFS; final mix −14 LUFS integrated, true peak < −1 dBTP.
 
 ## 8. Source rules
