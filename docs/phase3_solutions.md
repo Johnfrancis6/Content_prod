@@ -1,6 +1,6 @@
 # Phase 3 — Solutions recommandées (2026-12-04)
 
-Références : `phase2_incoherences.md` pour les problèmes, `DECISIONS.md` pour les choix de Franco (D-01 à D-10), `bible.md` pour l'identité de la chaîne.
+Références : `phase2_incoherences.md` pour les problèmes, `DECISIONS.md` pour les choix de Franco (D-01 à D-16 ; mise à jour après D-13 à D-16), `bible.md` pour l'identité de la chaîne.
 Règle : une seule solution recommandée par problème. Une alternative n'apparaît que lorsque le choix revient à Franco (signalé par ⚖️).
 
 ---
@@ -22,7 +22,7 @@ Règle : une seule solution recommandée par problème. Une alternative n'appara
 | Validation | Ce que Franco voit | Ce qu'elle remplace |
 |---|---|---|
 | **V1 — Script** (en deux temps dans la même session) | (a) le **plan**, construit avec l'agent script : structure, accroche, intro ; (b) le **script complet** sous une forme lisible, avec les faits sensibles surlignés et leur extrait de source, et la **prévisualisation** (§4) | La validation du plan (Sc), celle des 5 à 10 faits sensibles (R), celle du script verrouillé (M) |
-| **V2 — Audio** | La voix complète, bloc par bloc, avec l'écoute des répliques qui ont posé problème | La validation des voix choisies (So) : la troupe est validée une fois pour toutes lors de sa création, pas à chaque vidéo |
+| **V2 — Audio** | La voix complète, bloc par bloc, avec l'écoute des répliques qui ont posé problème | — (le casting des voix est validé à V1, avec le plan : D-15) |
 | **V3 — Production** | Le montage image avec la voix, puis le mixage final | La validation de l'animatique (P) et celle du premier montage (M) |
 
 Le sujet et l'angle sont des **entrées** fournies par Franco, pas une validation supplémentaire.
@@ -36,7 +36,7 @@ Franco : sujet + angle
 [1 RECHERCHE] facts.json, sources, captures ── passe indépendante de contre-enquête
   │
   ▼
-[2 SCRIPT] plan ⇄ Franco ── script.md ──► [3 SON passe 1] propositions d'oral + distribution
+[2 SCRIPT] plan + casting (rôles → voix par le son, planches par la production) ⇄ Franco ── script.md ──► [3 SON passe 1] propositions d'oral + distribution
   │                         ◄── arbitrage par le script (2 tours au plus) ──┘
   │  contrôle automatique des faits (à chaque version)
   │  prévisualisation générée automatiquement (outil de la production)
@@ -76,7 +76,7 @@ Mise en ligne par Franco → corrections éventuelles → journal d'erreurs (enr
 | `facts.json` | Recherche | Faits `F001…`, couleur `C001…`, sources `SRC01…`, chronologie, flux d'argent (montants donnés par identifiant de fait) |
 | `script.md` → `script.json` | Script | **Le fichier maître** : sections, blocs, répliques, intentions dramatiques, intentions visuelles et sonores, renvois aux faits |
 | `ear_proposals.json` | Son | Propositions d'adaptation à l'oral, avec la décision du script |
-| `cast.json` | Son | Qui joue quel archétype, avec quelle voix de la troupe |
+| `cast.json` | Script (rôles), Son (voix), Production (look) — une section chacun | Le casting de la vidéo (D-15) : personnages, voix, planches |
 | `audio/blocks.json` + WAV | Son | Début et fin de chaque bloc et de chaque réplique, en secondes ; heure des mots clés |
 | `shots.json` | Production | Plans, caméra, éléments visuels par bloc |
 | `assets.json` | Production | Registre des images (prompt, fichier, hash, validation) |
@@ -165,14 +165,14 @@ Les champs qu'attendait le script (citation, source, date, unité, confiance, co
 | 🟠 **B5** Sous-titres | Le contrôle et publication produit le `.srt` à partir du texte exact des répliques et de leur minutage. Les répliques longues sont coupées en proportion. Pas de sous-titres incrustés : YouTube affiche le `.srt`. |
 | 🟠 **B6** Publication et caricature | Tâche confiée à l'agent 5. La règle « pas de caricature de personnes réelles » **vaut aussi pour les miniatures** : on y met des archétypes, des objets, des documents ou des chiffres. Le texte de la miniature est posé par du code, jamais dans l'image générée. |
 | 🟠 **B7** Juridique au-delà de la diffamation | Une liste de contrôle tenue par l'agent 5 : allégations formulées comme attribuées ; documents primaires publics plutôt que des captures de presse (presse : citation courte et source nommée) ; logos uniquement pour identifier une entreprise, jamais dans une image générée ni en gros plan décoratif ; registre des licences (voix, musique, polices, images). |
-| 🟠 **B8** Personnages | Un fichier par personnage de la troupe, `troupe/<id>.json`, avec trois sections, chacune tenue par un seul agent : `story` (archétype, tempérament : script), `voice` (voix, tics de langage, palette émotionnelle : son), `look` (planche du sticker et poses : production). |
+| 🟠 **B8** Personnages | **Casting par vidéo** (D-15), sans troupe fixe. Un fichier `cast.json` par vidéo, avec trois sections par personnage, chacune tenue par un seul agent : `story` (rôle, tempérament : script), `voice` (voix, tics, tons : son), `look` (planche et poses : production). Le casting est présenté à V1 avec le plan (planche + clip de voix). Une voix ou une planche réussie peut être réemployée plus tard, mais rien n'est imposé. |
 | 🟡 **B9** Guide du narrateur | Un seul guide, dans la bible : partie écriture (tenue par le script) et partie interprétation (tenue par le son). |
 | 🟠 **C1** Bruitages | Décidé (D-08) : après l'image verrouillée, assemblage final avec ffmpeg, calé sur `events.json`. Pas de module audio dans Remotion. |
-| 🟠 **C2** Deux passages de voix | La prévisualisation de V1 fait entendre les **clips de référence** de la troupe (distribution et tons), qui existent déjà. Aucune génération avant le verrouillage du script. Une seule génération ensuite, puis V2. |
+| 🟠 **C2** Deux passages de voix | Le casting (D-15) produit, avant V1, un court **clip de référence** par voix (échantillon ElevenLabs). La prévisualisation de V1 le fait entendre. Aucune génération Qwen avant le verrouillage du script. Une seule génération ensuite, puis V2. |
 | 🟡 **C3** Langues | Anglais seul. Les textes affichés à l'écran sont tous isolés dans `script.json` / `shots.json` pour une traduction ultérieure. Rien d'autre n'est préparé maintenant. |
-| 🟠 **D2** Structure figée | Les 6 temps du son et l'accroche en 4 temps sont retirés. Les sections portent un titre libre. La variété est mesurée par l'empreinte (bible §5) et vérifiée par l'agent 5 avant la mise en ligne, puis à nouveau dès la validation du plan à V1. |
+| 🟠 **D2** Structure figée | Les 6 temps du son et l'accroche en 4 temps sont retirés. Les sections portent un titre libre. L'empreinte (bible §5) est tenue en journal, sans règle bloquante (D-13). |
 | 🟠 **D3** Part de dialogue | Recommandation : **10 à 25 % du temps**, ajustable selon le sujet. Le dialogue ne porte aucun chiffre sourcé, et chaque voix supplémentaire coûte du temps de génération. ⚖️ Franco tranche. |
-| 🟠 **D4** Styles visuels | Style sticker (D-10) avec une identité propre, distincte de Crayon Capital (bible §6). Une session de style dédiée fixe les personnages, la palette et la typographie avant la vidéo pilote. Les styles gravure et crème/marine sont abandonnés. |
+| 🟠 **D4** Styles visuels | Style sticker (D-10) avec une identité propre, distincte de Crayon Capital (bible §6). **Système mixte image + code** (D-14). Une session de style fixe la grammaire du dessin, la palette et la typographie avant la vidéo pilote ; les personnages sont créés au casting de chaque vidéo (D-15). Les styles gravure et crème/marine sont abandonnés. |
 | 🟠 **D5** Verrouillage des images | Circuit : lot de prompts → génération par Franco dans l'application Gemini → dépôt dans `inbox/`, avec l'identifiant de l'élément dans le nom de fichier → ingestion automatique (contrôle de la taille et du cadrage, détourage sur fond uni pour les stickers, hash) → validation par Franco dans une planche → verrouillage. Le registre note le prompt, le nom du modèle affiché dans l'application, la date et les images de référence. Pas de graine. Filigrane : utiliser l'option officielle de l'application si le compte la propose ; **ne jamais l'effacer à la main**. |
 | 🟠 **D6** Musique | **Bibliothèque audio de YouTube**, filtrée sur « Attribution non requise » : gratuite, monétisable, sans revendication Content ID. Téléchargement par Franco, choix guidé par le son. Chaque morceau est inscrit au registre des licences. Lyria est écarté tant que l'API reste à quota 0. |
 | 🟡 **D7** Réglages repris de Zehon | Remplacés par des valeurs de départ prudentes, recalibrées sur la vidéo pilote : débit mesuré sur Qwen en anglais, longueur des phrases, densité de chiffres. |
@@ -186,7 +186,7 @@ Les champs qu'attendait le script (citation, source, date, unité, confiance, co
 | 🟡 **E6** Outils de P | Rhubarb devient inutile (bouches pilotées par le volume). OCR et juge artistique repoussés après la vidéo pilote. |
 | 🔴 **F1** Narrateur IA et finance | Règles de la bible §3 : le narrateur raconte et ne conseille jamais ; il ne se présente jamais comme expert ; aucune promesse de rendement ; sources montrées à l'écran ; la page « À propos » dit qu'un humain conçoit, vérifie et signe chaque vidéo ; le contenu IA est déclaré dans YouTube Studio en cas de doute. |
 | 🔴 **F2** Droits sur les voix | Offre ElevenLabs payante (D-05) : l'usage commercial des sorties est autorisé et Franco reste propriétaire des sorties (conditions d'utilisation, art. 1(c) et 4(c), mises à jour le 09/10/2026). ⚖️ **Zone grise à arbitrer** : voir la question 2 en fin de document. |
-| 🟠 **F3** Variété | Empreinte élargie : structure, accroche, point de vue, fin, palette de la vidéo, musique, gabarit de la miniature, forme du titre. Refus si une combinaison reprend celle d'une des 4 dernières vidéos (bible §5). |
+| 🟠 **F3** Variété | Empreinte élargie (structure, accroche, point de vue, fin, palette, musique, miniature, titre) tenue comme **journal**, sans règle bloquante (D-13). L'agent script la consulte pour varier. |
 | 🟠 **F4** Propriété intellectuelle | La liste B7. |
 | 🟡 **F5** Déclaration IA | Règle de la bible §9. |
 
@@ -219,3 +219,8 @@ Est-ce que tu l'acceptes ?
 **2. ElevenLabs et Qwen.** La politique d'usage d'ElevenLabs (art. 12, mise à jour le 09/10/2026) interdit d'utiliser les sorties pour « develop, train, fine-tune, or improve any AI model or service ». Cloner une voix sans réentraînement (Qwen en mode ICL) n'est pas de l'entraînement au sens strict, mais aucune clause n'autorise explicitement ce cas.
 - a) Tu acceptes cette zone grise. Je documente l'usage : aucun réentraînement, et les sorties restent dans le registre des licences.
 - b) Avant de t'abonner, tu poses la question par écrit au support d'ElevenLabs. C'est ma recommandation : la réponse coûte un e-mail et protège la chaîne.
+
+---
+
+## 6. Principe ajouté : les pratiques des grands studios (D-16)
+Franco veut que le système s'inspire des pratiques des meilleurs studios de production. La phase 4 rattachera chaque étape à une pratique reconnue, **sources citées** (pré-production avant fabrication, casting, planches de personnages, story reel/animatique, colour script, revues quotidiennes avec notes, verrouillage de l'image avant le son). Ces pratiques seront vérifiées dans des sources publiques avant d'être citées.

@@ -1,4 +1,4 @@
-# Bible de la chaîne Whose Dime — v0 (brouillon, 2026-12-04)
+# Bible de la chaîne Whose Dime — v0.1 (brouillon, 2026-12-04, mise à jour après D-13 à D-16)
 
 Document unique que tous les agents consultent. Rédigé en français pour Franco. La version de travail destinée aux agents sera traduite en anglais au moment de la construction.
 Statut des éléments : **[décidé]** par Franco · **[proposé]** à valider · **[à définir]** en session de style ou sur la vidéo pilote.
@@ -70,18 +70,18 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
   - morceau de musique principal ;
   - gabarit de la miniature ;
   - forme du titre.
-- **Règle** : aucune combinaison « accroche + procédé + fin » ne reprend celle d'une des **4 dernières vidéos**, et au moins 3 dimensions changent par rapport à la vidéo précédente. Contrôle à V1 (sur le plan) et avant la mise en ligne.
+- **[décidé D-13]** Pas de règle bloquante sur les 4 dernières vidéos. **[proposé]** L'empreinte reste tenue comme simple journal, pour que l'agent script voie ce qui a déjà été fait et varie de lui-même (la politique YouTube juge la chaîne entière).
 - **[décidé]** Une même intro ou outro est permise par YouTube. **[proposé]** Pas d'intro fixe ; un court motif sonore de fin suffit.
 
 ## 6. La charte visuelle
-- **[décidé]** Combinaison de Remotion (données, documents, flux, caméra, compositing) et d'images Gemini générées à la main par Franco (décors, personnages, objets).
-- **[décidé]** Personnages en **sticker** : des découpes posées sur les décors. Référence : `inputs/style/sticker_reference_01.png`, inspirée de Crayon Capital.
+- **[décidé D-14]** **Système mixte** : images Gemini (générées à la main par Franco) et code Remotion, dosés scène par scène avec la production. Exemples : décor en image et interface animée en code ; image servant de base à des dessins animés en code ; personnages en code. Condition : la qualité doit être au niveau.
+- **[décidé]** Personnages en **sticker** : des découpes posées sur les décors. Références : `inputs/style/sticker_reference_01.png` (inspirée de Crayon Capital) et `inputs/style/standing_reference_02.png` (personnage debout). **[à confirmer]** Laquelle des deux fixe le rendu (voir STATE, point 5b). Essai Remotion le plus récent : `docs/previews/compare_cast_v2.png` (corpulence alignée sur la référence 02).
 - **[décidé 2026-12-04]** Franco écarte le rendu « sticker détouré avec liseré blanc ». Le style retenu est **proche de la référence** : cartoon dessiné à la main, grosse tête ronde, petits yeux en point, sourcils très expressifs, contours brun foncé irréguliers, aplats avec ombrage doux, éclairage dramatique (lampe, cône de lumière), documents griffonnés. Aperçu : `docs/previews/founder_v2.png`.
 - **Ce qui reste propre à Whose Dime** **[proposé]** :
-  - **des personnages originaux** : nos propres archétypes (coiffures, tenues, accessoires), jamais les personnages ni les décors récurrents d'une autre chaîne ;
+  - **des personnages originaux, choisis par casting pour chaque vidéo** (D-15) : pas de troupe fixe ; jamais les personnages ni les décors récurrents d'une autre chaîne ;
   - **une couleur réservée à l'argent** pour les flux, les compteurs et les surlignages ;
   - **la pièce (le « dime ») comme objet fil rouge**.
-- **[à définir]** En session de style : les bras (fins façon « nouille » ou normaux), l'épaisseur du trait et la planche de chaque archétype (poses, 3 ou 4 bouches, sourcils).
+- **[à définir]** En session de style : la grammaire commune du dessin (trait, proportions de base, bouches, sourcils, poses). **Chaque vidéo** produit ensuite ses planches de personnages au casting (D-15).
 - **Palette** **[à définir]** : la palette crème et marine de l'ancien système est exclue. Une palette de base, plus la couleur argent, plus un « colour script » par vidéo (l'ambiance de chaque section, conçue à l'étape du plan).
 - **Typographie** **[à définir]** : une police de titre et une police de texte, sous licence libre, embarquées (`@fontsource`).
 - **Images générées** :
@@ -93,7 +93,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - **Documents réels** : de vrais documents primaires (dépôts auprès de la SEC, pièces de tribunal, rapports annuels), en capture, avec le passage clé surligné dans la couleur argent, et la source indiquée à l'écran.
 
 ## 7. L'identité sonore
-- **[décidé]** Le narrateur et une troupe de voix créées à partir d'échantillons ElevenLabs (offre payante), puis générées par Qwen3-TTS.
+- **[décidé]** Le narrateur (fixe) et les voix des personnages, choisies **au casting de chaque vidéo** (D-15), créées à partir d'échantillons ElevenLabs (offre payante), puis générées par Qwen3-TTS.
 - **[proposé]** 6 tons de référence pour chaque voix : `calm, tension, irony, reveal, hook, question`. Cette liste est la seule acceptée.
 - **[proposé]** Un motif sonore « pièce qui tombe » sur la résolution de « qui a payé ? ». Une palette de bruitages : papier, pièces, tampons, téléphone, clavier.
 - **[proposé]** La musique vient de la bibliothèque audio de YouTube, sans attribution requise. Elle est choisie pour chaque histoire, et le même morceau n'est jamais principal deux vidéos de suite.
@@ -119,7 +119,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 6. Un chiffre, un nom ou une date sans identifiant de fait.
 7. Du dialogue inventé pour une personne réelle.
 8. Reprendre un élément propre à Crayon Capital ou à une autre chaîne : personnages, palette, formules, habillage.
-9. Une structure, une accroche ou une miniature reprise d'une des 4 dernières vidéos (§5).
+9. ~~Une structure, une accroche ou une miniature reprise d'une des 4 dernières vidéos~~ (retiré, D-13). Reste interdit : une miniature ou un titre copié d'une autre chaîne.
 10. Une capture d'article de presse qui va au-delà d'une courte citation sourcée.
 11. Un son, une musique, une police ou une voix absent du registre des licences.
 12. Effacer à la main un filigrane ou une métadonnée de provenance (Gemini, ElevenLabs).

@@ -7,6 +7,7 @@ End of **phase 3** (solutions + bible proposed). Phase 3 is **not yet approved**
 Answer the open points 1–6 below (in French, in the new session).
 
 ## Open points (settle with Franco before phase 4)
+Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-15), plus principle D-16. Still open: 1, 2, 3; 4 (confirm reading of D-13 + the other [proposé] items); 5b (which style reference wins: D-11 vs `standing_reference_02.png`) and verdict on cast v2.
 1. **Storage.** Recommendation: text (JSON/Markdown) in Git, heavy files (WAV, images, video) in Drive under the same tree, `media.json` manifest in Git, readable views copied to Drive. Conflicts with the research brief's "Google Drive for all files", which Franco had decided → needs his explicit OK.
 2. **ElevenLabs × Qwen.** Paid plan grants commercial use and Output ownership (Terms §1(c), §4(c), updated 2026-10-09). But the Prohibited Use Policy §12 forbids using Output "to develop, train, fine-tune, or improve any AI model or service". Zero-shot ICL cloning in Qwen is not training, but not expressly allowed. Recommendation: Franco asks ElevenLabs support in writing before subscribing. Alternative: accept the grey zone and document it.
 3. **Dialogue share.** Recommendation: 10–25 % of running time (dialogue carries no sourced figures; each voice costs generation time).
@@ -35,3 +36,4 @@ Answer the open points 1–6 below (in French, in the new session).
 
 ## Log
 - 2026-12-04 — Session 1 (architect): phases 0–3 written; decisions D-01…D-12; style probes (Flux images, Remotion v1 and v2). Handoff to a new session.
+- 2026-12-04 — Session 2: cast v2 probe (corpulence); Franco's answers recorded as D-13…D-16; bible v0.1 and phase 3 updated (per-video casting replaces the fixed troupe; mixed image+code system; variety rule removed).
