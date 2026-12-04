@@ -1322,7 +1322,7 @@
   }
  ],
  "central_question": {
-  "question": "How did a graphics-chip start-up that nearly failed in its first years become the company the AI boom runs on?",
+  "question": "How did a graphics-chip start-up that nearly failed become the company the AI industry depends on?",
   "answer": "Partly documented. The near-failure is real but mostly told by Nvidia itself: the NV1 bet on a proprietary standard lost to Direct3D/OpenGL (F004), the console chip was dropped (F005) and Huang says this nearly bankrupted the company (F006). Nvidia survived by switching to the industry standard with RIVA128 (F008), then raised IPO money (F015) and won the Xbox advance (F017). Its graphics chips became general-purpose computers (CUDA, F028), and researchers used two of its gaming GPUs for the 2012 AlexNet breakthrough (F029). It added networking (Mellanox, F034) and by fiscal 2026 data centers made 89.7% of revenue (F050), with revenue 63 times its 2009 crisis level (F052). Not documented here: a primary source tying CUDA strategy directly to its AI dominance; that causal link stays an interpretation.",
   "facts": [
    "F004",

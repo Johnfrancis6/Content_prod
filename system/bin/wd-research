@@ -8,7 +8,8 @@
   find VIDEO SRCnn "phrase"             exact sentence(s) and a locator for a phrase inside a source copy
   calc VIDEO Fnnn --formula F --inputs F001 F002 --expr "F001 / F002" [--ndigits 1]
                                         write calc/Fnnn.py, run it, store value + calc on the fact (R2)
-  verify VIDEO                          copies match their sha256, quotes are found in their copy (self-check RQ)
+  verify VIDEO                          copies match their sha256, quotes are found in their copy (R6)
+  drive push|pull VIDEO [--rclone PATH] copy the source copies to / from Drive videos/VIDEO/sources/ (rclone), then verify
 """
 import argparse
 import datetime
@@ -37,6 +38,8 @@ def main():
     p.add_argument("--formula", required=True); p.add_argument("--inputs", nargs="+", required=True)
     p.add_argument("--expr", required=True); p.add_argument("--ndigits", type=int, default=1)
     p = sub.add_parser("verify"); p.add_argument("video")
+    p = sub.add_parser("drive"); p.add_argument("direction", choices=["push", "pull"]); p.add_argument("video")
+    p.add_argument("--rclone", default="rclone")
     a = ap.parse_args()
 
     if a.cmd == "init":
@@ -65,7 +68,13 @@ def main():
         problems = r.verify(a.video)
         for pr in problems:
             print("✗", pr)
-        print("RQ self-check:", "clean" if not problems else f"{len(problems)} problem(s)")
+        print("R6 self-check:", "clean" if not problems else f"{len(problems)} problem(s)")
+        return 1 if problems else 0
+    elif a.cmd == "drive":
+        problems = r.drive_sync(a.video, a.direction, a.rclone)
+        for pr in problems:
+            print("✗", pr)
+        print(f"drive {a.direction}: R6", "clean" if not problems else f"{len(problems)} problem(s)")
         return 1 if problems else 0
     return 0
 

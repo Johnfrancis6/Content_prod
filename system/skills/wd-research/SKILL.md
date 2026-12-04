@@ -27,6 +27,7 @@ The stage card [01-research.md](../../../docs/system/stages/01-research.md) is t
 | `find VIDEO SRCnn "phrase"` | exact sentence plus locator (heading, page marker, paragraph) |
 | `calc VIDEO Fnnn --formula … --inputs … --expr … --ndigits N` | write `calc/Fnnn.py` (reads its inputs from `facts.json`), run it, store the value |
 | `verify VIDEO` | self-check R6: copies match their sha256, every quote is found in its copy |
+| `drive push\|pull VIDEO [--rclone PATH]` | copy the source copies to / from Drive `videos/VIDEO/sources/`, then verify |
 
 ## Steps
 1. **Read the brief.** Take the central question as written (D-38). If it is missing, propose one in `brief.md`, marked "proposed, to confirm by Franco". Then run `init`.
@@ -66,7 +67,7 @@ The stage card [01-research.md](../../../docs/system/stages/01-research.md) is t
     Then hand off to stage 02 (`facts.json` and the source copies only, never the dossier).
 
 ## Source copies
-The copies are cached in `.cache/sources/VIDEO/` (git-ignored). Their target is Drive `WhoseDime/videos/VIDEO/sources/` (D-17), via rclone once test 2 passes (D-25); until then, they stay in the cache. The sha256 values in `facts.json` let anyone check a copy fetched again later.
+The copies are cached in `.cache/sources/VIDEO/` (git-ignored). Their target is Drive `WhoseDime/videos/VIDEO/sources/` (D-17), via rclone (D-25): `wd-research drive push VIDEO` after collecting, `drive pull VIDEO` in a new session (measured 2026-12-04: 20 files, 15 MB, push 9 s, pull 5 s, sha256 identical). rclone is downloaded from downloads.rclone.org into the scratchpad; the remote comes only from the `RCLONE_CONFIG_WDDRIVE_*` environment variables. The sha256 values in `facts.json` let anyone check a copy fetched again later.
 
 ## Prohibited (stage card)
 - Writing a fact from memory.

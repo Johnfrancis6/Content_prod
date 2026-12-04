@@ -330,3 +330,17 @@ def verify(video):
         if q and p and p.exists() and not quote_in_source(p, q):
             problems.append(f"{f['id']}: quote not found in {f['source']} copy")
     return problems
+
+
+# ---------------------------------------------------------------- Drive (rclone, D-25)
+
+def drive_sync(video, direction, rclone="rclone", remote="wddrive:"):
+    """push: cache -> Drive videos/<video>/sources ; pull: Drive -> cache. The remote is configured only through the
+    RCLONE_CONFIG_WDDRIVE_* environment variables (never in the repo). Returns verify() problems after a pull."""
+    import subprocess
+    local = CACHE / video / "sources"
+    target = f"{remote}videos/{video}/sources"
+    src, dst = (str(local), target) if direction == "push" else (target, str(local))
+    local.mkdir(parents=True, exist_ok=True)
+    subprocess.run([rclone, "copy", src, dst], check=True)
+    return verify(video)

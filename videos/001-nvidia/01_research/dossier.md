@@ -2,7 +2,7 @@
 For the writer (A2). Every claim carries its fact id; the wording and the source are in `facts.json`. No script prose here.
 
 ## Central question and answer
-**Question** (proposed, to be confirmed by Franco): How did a graphics-chip start-up that nearly failed in its first years become the company the AI boom runs on?
+**Question** (set by Franco, D-45): How did a graphics-chip start-up that nearly failed become the company the AI industry depends on?
 
 **Answer — `partial`.**
 1. **The near-failure is documented, but mostly from Nvidia's own telling.** Its first chip, NV1, used Nvidia's own standard. The PC industry chose Microsoft's Direct3D and SGI's OpenGL instead, NV1 sales collapsed and stopped in early 1996 (F003, F004). Nvidia also abandoned the NV2 console chip (F005). Huang says that giving up the Sega contract brought Nvidia close to bankruptcy and that Sega's leadership helped it survive (F006, F007). The prospectus confirms losses every year to late 1997 and a USD 17.1 m deficit (F009, F010). It does not mention bankruptcy.
