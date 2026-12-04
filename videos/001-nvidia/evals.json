@@ -1,0 +1,64 @@
+{
+ "video": "001-nvidia",
+ "results": [
+  {
+   "id": "R1",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04",
+   "version": "facts v1"
+  },
+  {
+   "id": "R2",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-04",
+   "version": "facts v1"
+  },
+  {
+   "id": "K1",
+   "stage": "02",
+   "value": 0.0,
+   "threshold": "100 %",
+   "pass": false,
+   "method": "auto",
+   "date": "2026-12-04",
+   "version": "facts v1",
+   "note": "key facts without a verdict: F004, F005, F006, F007, F008, F015, F017, F019, F021, F022, F028, F029, F030, F031, F032, F034, F036, F037, F039, F040, F041, F050, F052, F053, F058, F059, F060"
+  },
+  {
+   "id": "R5",
+   "stage": "01",
+   "version": "facts v1",
+   "value": 4,
+   "threshold": "judge ≥ 3.5 / 5",
+   "pass": null,
+   "method": "judge",
+   "evidence": [
+    "Central question and answer: answer with 11 fact ids (F004…F052), confidence partial, missing link named",
+    "Turning points: 11 rows, each with ids (F003–F005, F021–F027, F059/F060)",
+    "Disputed points: DeepSeek 593 vs 589 bn (F059/F060), Sega story attributed (F006), SEC findings not admitted (F030/F031)",
+    "Problem: question not yet confirmed by Franco; no colour items; CUDA launch date and Sega's side unsourced"
+   ],
+   "note": "AUTHOR SELF-SCORE (A1), not independent: an independent wd-judge pass is still needed",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "R6",
+   "stage": "01",
+   "version": "facts v1",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "note": "wd-research verify: 20 copies match sha256, all quotes found (2026-12-04)",
+   "date": "2026-12-04"
+  }
+ ]
+}

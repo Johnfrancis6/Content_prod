@@ -51,7 +51,7 @@ class ScorecardTests(unittest.TestCase):
         self.assertTrue(lines[0].startswith("Whose Dime 001 — scorecard (2026-12-12)"))
         self.assertTrue(lines[0].endswith("BLOCKING: all pass ✔"))
         self.assertEqual(lines[1].split(), ["Stage", "criteria", "pass", "below", "worst", "item"])
-        self.assertEqual(lines[2].split()[:5], ["01", "Research", "5", "5", "0"])
+        self.assertEqual(lines[2].split()[:5], ["01", "Research", "6", "5", "0"])
         script = next(l for l in lines if l.startswith("05 Script"))
         self.assertEqual(script.split()[2:5], ["6", "5", "1"])
         self.assertTrue(script.endswith("S5 mean sentence 23 words (≤ 20)"))

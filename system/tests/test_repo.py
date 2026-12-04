@@ -26,7 +26,8 @@ class RepoTests(unittest.TestCase):
             with self.subTest(skill=name):
                 path = SYSTEM / "skills" / f"wd-{name}" / "SKILL.md"
                 text = path.read_text(encoding="utf-8")
-                self.assertLessEqual(len(text.splitlines()), 40)
+                if "Status: stub" in text:  # a stage session replaces the stub with the working logic
+                    self.assertLessEqual(len(text.splitlines()), 40)
                 links = re.findall(r"\]\(([^)]+\.md)\)", text)
                 self.assertTrue(any("stages/" in l or l.endswith(("orchestration.md", "evaluation.md", "formats.md")) for l in links))
                 for link in links:

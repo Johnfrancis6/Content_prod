@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Stage 01 research tool (wd-research). Commands:
+  init VIDEO "question"                 create 01_research/facts.json (central question from 00_brief/brief.md)
+  source VIDEO URL --kind K --title T --publisher P [--id SRCnn] [--partial] [--file PATH]
+                                        fetch (or take a local copy), cache in .cache/sources/VIDEO/, hash, upsert the entry
+  filings CIK [--form 10-K ...]         list EDGAR filings with their URLs
+  xbrl CIK CONCEPT [--unit USD]         annual 10-K values of one XBRL concept (end date, value, accession)
+  find VIDEO SRCnn "phrase"             exact sentence(s) and a locator for a phrase inside a source copy
+  calc VIDEO Fnnn --formula F --inputs F001 F002 --expr "F001 / F002" [--ndigits 1]
+                                        write calc/Fnnn.py, run it, store value + calc on the fact (R2)
+  verify VIDEO                          copies match their sha256, quotes are found in their copy (self-check RQ)
+"""
+import argparse
+import datetime
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from wdlib import research as r  # noqa: E402
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("init"); p.add_argument("video"); p.add_argument("question")
+    p = sub.add_parser("source"); p.add_argument("video"); p.add_argument("url")
+    p.add_argument("--kind", required=True, choices=["primary", "press", "other"])
+    p.add_argument("--title", required=True); p.add_argument("--publisher", required=True)
+    p.add_argument("--id"); p.add_argument("--partial", action="store_true"); p.add_argument("--file")
+    p.add_argument("--paid", action="store_true")
+    p = sub.add_parser("filings"); p.add_argument("cik"); p.add_argument("--form", nargs="*")
+    p = sub.add_parser("xbrl"); p.add_argument("cik"); p.add_argument("concept"); p.add_argument("--unit", default="USD")
+    p.add_argument("--taxonomy", default="us-gaap")
+    p = sub.add_parser("find"); p.add_argument("video"); p.add_argument("source"); p.add_argument("phrase")
+    p = sub.add_parser("calc"); p.add_argument("video"); p.add_argument("fact")
+    p.add_argument("--formula", required=True); p.add_argument("--inputs", nargs="+", required=True)
+    p.add_argument("--expr", required=True); p.add_argument("--ndigits", type=int, default=1)
+    p = sub.add_parser("verify"); p.add_argument("video")
+    a = ap.parse_args()
+
+    if a.cmd == "init":
+        r.init_facts(a.video, a.question)
+        print(r.facts_path(a.video))
+    elif a.cmd == "source":
+        entry, dest = r.add_source(a.video, a.url, a.kind, a.title, a.publisher, datetime.date.today().isoformat(),
+                                   read_in_full=not a.partial, sid=a.id, local_file=a.file, paid=a.paid)
+        print(json.dumps(entry, ensure_ascii=False)); print(f"copy: {dest} ({dest.stat().st_size} bytes)")
+    elif a.cmd == "filings":
+        for f in r.edgar_filings(a.cik, set(a.form) if a.form else None):
+            print(f["form"], f["date"], f["url"])
+    elif a.cmd == "xbrl":
+        cf = json.loads(r.http_get(r.xbrl_companyfacts_url(a.cik))[0])
+        for row in r.xbrl_annual(cf, a.concept, a.taxonomy, a.unit):
+            print(row["start"], row["end"], row["val"], row["accn"], row["form"], row["filed"], row.get("frame", ""))
+    elif a.cmd == "find":
+        src = next(s for s in r.load_facts(a.video)["sources"] if s["id"] == a.source)
+        hits = r.find(r.source_copy(a.video, src), a.phrase)
+        for sent, loc in hits[:10]:
+            print(f"[{loc}]\n  {sent}\n")
+        print(f"{len(hits)} hit(s)")
+    elif a.cmd == "calc":
+        print(r.write_calc(a.video, a.fact, a.formula, a.inputs, a.expr, a.ndigits))
+    elif a.cmd == "verify":
+        problems = r.verify(a.video)
+        for pr in problems:
+            print("✗", pr)
+        print("RQ self-check:", "clean" if not problems else f"{len(problems)} problem(s)")
+        return 1 if problems else 0
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

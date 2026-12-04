@@ -66,7 +66,7 @@ The producer generates `views/scorecard.md` (`wd-validate scorecard`) before eac
 ```
 Whose Dime 001 — scorecard (2026-12-12)          BLOCKING: all pass ✔
 Stage           criteria  pass  below   worst item
-01 Research         5       5     0     —
+01 Research         6       5     0     — (1 not measured)
 05 Script           6       5     1     S5 mean sentence 23 words (≤ 20)
 08 Picture          6       6     0     —
 ...

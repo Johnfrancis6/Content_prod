@@ -390,6 +390,7 @@ def _blocking(folder, report, gate):
 
 def _rerun_calc(research_dir, fact):
     """Contract (formats.md, facts.json): calc/Fnnn.py prints the value as the last line of stdout."""
+    research_dir = Path(research_dir).resolve()
     script = research_dir / fact["calc"]["code"]
     if not script.exists():
         return False, f"{fact['calc']['code']} is missing"

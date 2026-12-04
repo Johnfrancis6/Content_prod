@@ -1,0 +1,1374 @@
+{
+ "video": "001-nvidia",
+ "version": 1,
+ "sources": [
+  {
+   "id": "SRC01",
+   "kind": "primary",
+   "title": "Prospectus 424B4 initial public offering",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287099000192/0001012870-99-000192.txt",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC01_prospectus_424b4_initial_public_offering.txt",
+   "sha256": "4e2eff090c56b733d26ff66a0ca4a09cb6d88461a7ea3a8873ff3a64df650205",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC02",
+   "kind": "primary",
+   "title": "XBRL company facts",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC02_xbrl_company_facts.json",
+   "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC03",
+   "kind": "primary",
+   "title": "Annual report 10-K405 fiscal 2001",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287001500492/d10k405.txt",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC03_annual_report_10_k405_fiscal_2001.txt",
+   "sha256": "7b1fd907135fab107455efb8090cf301471c6b28908a496675288ccda970bae0",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC04",
+   "kind": "primary",
+   "title": "Annual report 10-K fiscal 2009",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581009000013/fy2009form10k.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC04_annual_report_10_k_fiscal_2009.htm",
+   "sha256": "57acabea281dfa006514749124cd0125a9787faa62c794bb40187da4003ab512",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC05",
+   "kind": "primary",
+   "title": "Annual report 10-K fiscal 2026",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC05_annual_report_10_k_fiscal_2026.htm",
+   "sha256": "254b4c2cbb2635318cf34f41ec7f20c523ae64da2533c5e42e859123704f30ac",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC06",
+   "kind": "primary",
+   "title": "NVIDIA blog: Huang NTU commencement speech",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/huang-ntu-commencement/",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC06_nvidia_blog_huang_ntu_commencement_speec.html",
+   "sha256": "6d9c1193da5a0146246e280add003b325ae31e4b4e8e87d9941cdb218ffac5f4",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC07",
+   "kind": "primary",
+   "title": "SEC press release 2022-79 cryptomining disclosures",
+   "publisher": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/news/press-release/2022-79",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC07_sec_press_release_2022_79_cryptomining_d.html",
+   "sha256": "dc881dd0781ca4c4de6d543426fa1ca603c858b2b92a57fe3fd9978664258d88",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC08",
+   "kind": "press",
+   "title": "AP: Nvidia is the first 5 trillion company",
+   "publisher": "Associated Press (via ABC7 News)",
+   "url": "https://abc7news.com/post/nvidia-silicon-valley-based-artificial-intelligence-chipmaker-is-first-5-trillion-company/18086644/",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC08_ap_nvidia_is_the_first_5_trillion_compan.html",
+   "sha256": "84e57c0c78ef8acb157deea905e61874d257045eab445b17f789371e4748e36c",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC09",
+   "kind": "press",
+   "title": "Nvidia loses 589 billion in market cap DeepSeek",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-loses-usd589-billion-in-market-cap-broad-stock-plunge-triggered-by-deepseek-ai-release",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC09_nvidia_loses_589_billion_in_market_cap_d.html",
+   "sha256": "45d38b16105d104f50dc9fca54d4779273f8eeca24edcdd1a190709fe9b73314",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC10",
+   "kind": "press",
+   "title": "Reuters: Nvidia stock plunges as DeepSeek sparks selloff",
+   "publisher": "Reuters (via Khaleej Times)",
+   "url": "https://www.khaleejtimes.com/business/tech/nvidia-stock-plunges-as-deepseek-sparks-ai-stock-selloff-sends-shockwaves",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC10_reuters_nvidia_stock_plunges_as_deepseek.html",
+   "sha256": "184b73835a205dcd71e07d72ab9314eb4178e996f5d5f6cbb24102ba87777bc6",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC11",
+   "kind": "primary",
+   "title": "8-K 2008-07-02 GPU die packaging charge",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312508145974/d8k.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC11_8_k_2008_07_02_gpu_die_packaging_charge.htm",
+   "sha256": "5298a408c186b49c415267141480fdbfe1f1f85826cf7d8a7ba924df489d2da6",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC12",
+   "kind": "primary",
+   "title": "8-K 2019-03-11 Mellanox agreement",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581019000031/mellanoxform8-k.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC12_8_k_2019_03_11_mellanox_agreement.htm",
+   "sha256": "f90d1f5da88b58070b1ab03904c841889fb7b65f957b1075e49cdfd06a21e1a1",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC13",
+   "kind": "primary",
+   "title": "8-K 2020-09-14 Arm agreement",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312520244601/d13958d8k.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC13_8_k_2020_09_14_arm_agreement.htm",
+   "sha256": "3b789ae6ab43f5f71f1d8c7034d859dbeac753d51414ef6773a8b3e0c2228e80",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC14",
+   "kind": "primary",
+   "title": "8-K 2022-02-08 Arm termination",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000005/nvda-20220208.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC14_8_k_2022_02_08_arm_termination.htm",
+   "sha256": "40782e11229d03f81ebdf72c625824076902f2f042b224567c03fbb6d08fd274",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC15",
+   "kind": "primary",
+   "title": "8-K 2022-08-31 China export licence requirement",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC15_8_k_2022_08_31_china_export_licence_requ.htm",
+   "sha256": "a53e0af35ec9118dbd352b45816889b04b9bab33deccf911542b44f2d228dafb",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC16",
+   "kind": "primary",
+   "title": "8-K 2025-04-15 H20 export licence",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC16_8_k_2025_04_15_h20_export_licence.htm",
+   "sha256": "e36809cb4024d623752885d7b05092ceaade42f86e4554558c21ff6c61357028",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC17",
+   "kind": "primary",
+   "title": "8-K 2020-04-27 Mellanox closing",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000052/form8-kmellanoxclosing.htm",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC17_8_k_2020_04_27_mellanox_closing.htm",
+   "sha256": "56feb86ff0414615f7b493aa01f8d166452b23456d906890023eb9139a53b45a",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC18",
+   "kind": "primary",
+   "title": "Krizhevsky Sutskever Hinton ImageNet classification with deep CNNs NIPS 2012",
+   "publisher": "NeurIPS proceedings",
+   "url": "https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC18_krizhevsky_sutskever_hinton_imagenet_cla.pdf",
+   "sha256": "90137160c57217953d5f61857e64ca58e85f06e1b13b4f475c918b1b582b9771",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC19",
+   "kind": "primary",
+   "title": "Supreme Court docket 23-970 NVIDIA v E Ohman J or Fonder AB",
+   "publisher": "Supreme Court of the United States",
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/23-970.html",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC19_supreme_court_docket_23_970_nvidia_v_e_o.html",
+   "sha256": "7dbdbd52339a34916592dc6821ab9b39d61426a3ca32827c89d0b45b150a5e49",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC20",
+   "kind": "primary",
+   "title": "Supreme Court per curiam 23-970",
+   "publisher": "Supreme Court of the United States",
+   "url": "https://www.supremecourt.gov/opinions/24pdf/23-970_2dq3.pdf",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC20_supreme_court_per_curiam_23_970.pdf",
+   "sha256": "53aaf1f6c21ff33078d62c7b13af27d907c2c04105351279e552d576d8b83387",
+   "read_in_full": true
+  }
+ ],
+ "facts": [
+  {
+   "id": "F001",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "1993-04",
+   "quote": "NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Nvidia was incorporated in California in April 1993 and reincorporated in Delaware in April 1998",
+   "source": "SRC05",
+   "locator": "Item 1. Business, Our Company (¶178 of text copy)"
+  },
+  {
+   "id": "F002",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "1993-04",
+   "quote": "Jen-Hsun Huang co-founded the Company in April 1993 and has served as President, Chief Executive Officer and a member of the Board of Directors of the Company since its inception.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Co-founders: Jen-Hsun (Jensen) Huang, Chris A. Malachowsky and Curtis R. Priem, April 1993; Huang has been CEO since inception",
+   "source": "SRC01",
+   "locator": "Management, executive officers biographies (¶398, ¶405, ¶407)"
+  },
+  {
+   "id": "F003",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "1995-05",
+   "quote": "The Company introduced its first product, the NV1, in May 1995.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "First product, the NV1 multimedia accelerator, introduced in May 1995, targeted mainly at the game console market",
+   "source": "SRC01",
+   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+  },
+  {
+   "id": "F004",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "1996",
+   "quote": "As a result, the Company experienced a significant reduction in revenue from sales of the NV1 and stopped selling the NV1 in the first quarter of 1996.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "NV1 bet on Nvidia's own proprietary standard; by end-1996 the PC industry adopted Microsoft Direct3D and SGI OpenGL; NV1 sales fell and stopped in Q1 1996",
+   "source": "SRC01",
+   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+  },
+  {
+   "id": "F005",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "1996",
+   "quote": "The Company also ceased development of the NV2, a product designed for a game console platform, and began developing the RIVA128 graphics processor.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Nvidia stopped developing the NV2 (a game-console chip) and started developing the RIVA128 for the mainstream PC",
+   "source": "SRC01",
+   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+  },
+  {
+   "id": "F006",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-05-27",
+   "quote": "Rapid changes in the industry forced NVIDIA to give up the contract in a near-death brush with bankruptcy, which Sega’s leadership helped avert.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Jensen Huang has said that dropping the Sega contract brought Nvidia close to bankruptcy, and that Sega's leadership helped it survive",
+   "calc": null,
+   "claim": "Nvidia's own account (Huang, NTU commencement speech, 27 May 2023): giving up the Sega console contract was a near-death brush with bankruptcy that Sega's leadership helped avert",
+   "source": "SRC06",
+   "locator": "NVIDIA blog post on the NTU speech, ¶20"
+  },
+  {
+   "id": "F007",
+   "type": "opinion",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-05-27",
+   "quote": "Confronting our mistake and, with humility, asking for help saved NVIDIA,",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "in his words: “Confronting our mistake and, with humility, asking for help saved NVIDIA”",
+   "calc": null,
+   "claim": "Huang's lesson from the Sega episode, in his words",
+   "source": "SRC06",
+   "locator": "NVIDIA blog post on the NTU speech, ¶21"
+  },
+  {
+   "id": "F008",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "1997-08",
+   "quote": "The Company began commercial shipment of its RIVA128, RIVA128ZX and RIVA TNT graphics processors in August 1997, March 1998 and July 1998, respectively.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "RIVA128 commercial shipments began in August 1997 (RIVA128ZX March 1998, RIVA TNT July 1998), compatible with Microsoft Direct3D",
+   "source": "SRC01",
+   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+  },
+  {
+   "id": "F009",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "1997",
+   "quote": "The Company incurred losses in each year from inception through the first three quarters of 1997.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Nvidia lost money every year from 1993 through the first three quarters of 1997",
+   "source": "SRC01",
+   "locator": "Management's Discussion and Analysis, Overview (¶198)"
+  },
+  {
+   "id": "F010",
+   "type": "fact",
+   "value": 17.1,
+   "unit": "USD m",
+   "as_of": "1998-10-25",
+   "quote": "As of October 25, 1998, the Company's accumulated deficit was approximately $17.1 million.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Accumulated deficit at 25 October 1998",
+   "source": "SRC01",
+   "locator": "Risk Factors, Limited Operating History (¶85)"
+  },
+  {
+   "id": "F011",
+   "type": "fact",
+   "value": 86,
+   "unit": "%",
+   "as_of": "1995",
+   "quote": "Diamond accounted for 86% and 82% of the Company's total revenue in 1995 and 1996, respectively.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Share of Nvidia's revenue from one customer, Diamond, in 1995 (82% in 1996)",
+   "source": "SRC01",
+   "locator": "Management's Discussion and Analysis, Overview (¶200)"
+  },
+  {
+   "id": "F012",
+   "type": "fact",
+   "value": 12.0,
+   "unit": "USD",
+   "as_of": "1999-01-22",
+   "quote": "Initial public offering price per share......................... $12.00",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Initial public offering price per share, January 1999",
+   "source": "SRC01",
+   "locator": "Dilution (¶ starting 'Initial public offering price per share')"
+  },
+  {
+   "id": "F013",
+   "type": "fact",
+   "value": 3500000,
+   "unit": "shares",
+   "as_of": "1999-01-22",
+   "quote": "Common Stock offered................. 3,500,000 shares",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Shares sold in the initial public offering",
+   "source": "SRC01",
+   "locator": "Prospectus summary, The Offering"
+  },
+  {
+   "id": "F014",
+   "type": "estimate",
+   "value": 42000000,
+   "unit": "USD",
+   "as_of": "1999-01-22",
+   "quote": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": {
+    "formula": "IPO price per share × shares offered",
+    "inputs": [
+     "F012",
+     "F013"
+    ],
+    "code": "calc/F014.py"
+   },
+   "claim": "Gross IPO amount (price × shares, before fees and before the over-allotment option)",
+   "source": "SRC01",
+   "locator": "computed from F012 and F013"
+  },
+  {
+   "id": "F015",
+   "type": "fact",
+   "value": 37.3,
+   "unit": "USD m",
+   "as_of": "1999-01-22",
+   "quote": "The net proceeds to the Company from the sale of the 3,500,000 shares of Common Stock offered hereby are estimated to be approximately $37.3 million",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Estimated net proceeds to Nvidia from the IPO (USD 43.1 m if the over-allotment was exercised in full)",
+   "source": "SRC01",
+   "locator": "Use of Proceeds (¶169)"
+  },
+  {
+   "id": "F016",
+   "type": "fact",
+   "value": 184,
+   "unit": "employees",
+   "as_of": "1998-10-25",
+   "quote": "As of October 25, 1998, the Company had 184 employees, 97 of whom were engaged in engineering",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Employees at 25 October 1998",
+   "source": "SRC01",
+   "locator": "Business, Employees (¶383)"
+  },
+  {
+   "id": "F017",
+   "type": "fact",
+   "value": 200.0,
+   "unit": "USD m",
+   "as_of": "2000-04",
+   "quote": "In April 2000, Microsoft paid us $200.0 million as an advance against graphics chip purchases.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Microsoft paid Nvidia a USD 200.0 m advance against Xbox graphics chip purchases (agreement of 5 March 2000)",
+   "source": "SRC03",
+   "locator": "Item 1. Business, Microsoft Xbox (¶83)"
+  },
+  {
+   "id": "F018",
+   "type": "fact",
+   "value": 70,
+   "unit": "USD m",
+   "as_of": "2001-04-18",
+   "quote": "We have paid 3dfx approximately $70 million in total consideration.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Nvidia bought the graphics assets of its former rival 3dfx (patents, brands), deal signed 15 Dec 2000 and closed 18 April 2001",
+   "source": "SRC03",
+   "locator": "Item 1. Business, 3dfx (¶116)"
+  },
+  {
+   "id": "F019",
+   "type": "allegation",
+   "value": null,
+   "unit": null,
+   "as_of": "1998-09-21",
+   "quote": "On September 21, 1998, 3dfx Interactive, Inc. filed a patent infringement lawsuit against us in the United States District Court for the Northern District of California alleging infringement of a 3dfx patent.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "3dfx accused Nvidia in court of infringing its patents; the case never reached a verdict: it was dropped when Nvidia bought 3dfx's assets",
+   "calc": null,
+   "claim": "In 1998 3dfx sued Nvidia for patent infringement over the RIVA TNT chips; Nvidia countersued in 2000; both suits were dismissed after the asset purchase",
+   "source": "SRC03",
+   "locator": "Item 3. Legal Proceedings (¶121) and ¶162"
+  },
+  {
+   "id": "F020",
+   "type": "fact",
+   "value": 458,
+   "unit": "employees",
+   "as_of": "2001-01-28",
+   "quote": "We increased the number of our employees engaged in research and development activities to 458 at January 28, 2001 from 214 at January 30, 2000.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Research and development staff: 458 at 28 Jan 2001, against 214 a year earlier",
+   "source": "SRC03",
+   "locator": "Item 1. Business, strategy (¶55)"
+  },
+  {
+   "id": "F021",
+   "type": "fact",
+   "value": 200,
+   "unit": "USD m (upper bound)",
+   "as_of": "2008-07-02",
+   "quote": "On July 2, 2008, NVIDIA Corporation stated that it would take a $150 million to $200 million charge against cost of revenue",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "2 July 2008: Nvidia announced a USD 150–200 m charge for notebook chips failing in the field (weak die/packaging material)",
+   "source": "SRC11",
+   "locator": "8-K, Item 8.01"
+  },
+  {
+   "id": "F022",
+   "type": "fact",
+   "value": 196.0,
+   "unit": "USD m",
+   "as_of": "2008-07",
+   "quote": "For example, in July 2008, we recorded a $196.0 million charge against cost of revenue to cover anticipated customer warranty, repair, return, replacement and other associated costs arising from a weak die/packaging material set",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "Charge actually recorded in July 2008 for the defective notebook chips",
+   "source": "SRC04",
+   "locator": "Item 7. MD&A (¶189); also Notes (¶462)"
+  },
+  {
+   "id": "F023",
+   "type": "fact",
+   "claim": "Revenue, fiscal 2008 (year to Jan 2008)",
+   "value": 4097860000,
+   "unit": "USD",
+   "as_of": "2008-01-27",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:Revenues, fiscal year ended 2008-01-27, accession 0001045810-10-000006 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F024",
+   "type": "fact",
+   "claim": "Revenue, fiscal 2009 (year to Jan 2009)",
+   "value": 3424859000,
+   "unit": "USD",
+   "as_of": "2009-01-25",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:Revenues, fiscal year ended 2009-01-25, accession 0001045810-11-000015 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F025",
+   "type": "fact",
+   "claim": "Net income, fiscal 2008",
+   "value": 797645000,
+   "unit": "USD",
+   "as_of": "2008-01-27",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:NetIncomeLoss, fiscal year ended 2008-01-27, accession 0001045810-10-000006 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F026",
+   "type": "fact",
+   "claim": "Net loss, fiscal 2009 (as restated in the fiscal 2011 10-K)",
+   "value": -30041000,
+   "unit": "USD",
+   "as_of": "2009-01-25",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:NetIncomeLoss, fiscal year ended 2009-01-25, accession 0001045810-11-000015 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F027",
+   "type": "fact",
+   "claim": "Net loss, fiscal 2010",
+   "value": -67987000,
+   "unit": "USD",
+   "as_of": "2010-01-31",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:NetIncomeLoss, fiscal year ended 2010-01-31, accession 0001045810-12-000013 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F028",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "2009",
+   "quote": "We also launched the GeForce GTX 295 and GeForce GTX 285 which were designed based on Compute Unified Device Architecture, or CUDA, technology.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Fiscal 2009 annual report: new GeForce GTX 285/295 chips were designed on CUDA (Compute Unified Device Architecture)",
+   "source": "SRC04",
+   "locator": "Item 1. Business (¶134)"
+  },
+  {
+   "id": "F029",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "2012",
+   "quote": "which took five to six days on two NVIDIA GTX 580 3GB GPUs.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "AlexNet (Krizhevsky, Sutskever, Hinton, NIPS 2012) was trained in five to six days on two Nvidia GTX 580 3GB gaming GPUs",
+   "source": "SRC18",
+   "locator": "Section 5, Details of learning, p. 6"
+  },
+  {
+   "id": "F030",
+   "type": "allegation",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-05-06",
+   "quote": "the company failed to disclose that cryptomining was a significant element of its material revenue growth from the sale of its graphics processing units (GPUs) designed and marketed for gaming.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "according to the SEC's order, which Nvidia settled without admitting or denying the findings, the company did not tell investors how much cryptomining drove its gaming sales",
+   "calc": null,
+   "claim": "SEC order: in fiscal 2018 Nvidia did not disclose that cryptomining was a significant element of the growth of its gaming GPU revenue",
+   "source": "SRC07",
+   "locator": "SEC press release 2022-79, ¶2"
+  },
+  {
+   "id": "F031",
+   "type": "fact",
+   "value": 5.5,
+   "unit": "USD m",
+   "as_of": "2022-05-06",
+   "quote": "Without admitting or denying the SEC’s findings, NVIDIA agreed to a cease-and-desist order and to pay a $5.5 million penalty.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "Nvidia agreed, without admitting or denying the findings, to a cease-and-desist order and a USD 5.5 m penalty (6 May 2022)",
+   "source": "SRC07",
+   "locator": "SEC press release 2022-79, ¶5"
+  },
+  {
+   "id": "F032",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-12-11",
+   "quote": "The writ of certiorari is dismissed as improvidently granted.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "11 Dec 2024: the Supreme Court dismissed Nvidia's appeal in the investors' crypto suit (NVIDIA v. E. Ohman J:or Fonder AB, No. 23-970) as improvidently granted, so the suit continues",
+   "source": "SRC20",
+   "locator": "Per curiam, No. 23-970 (date: docket SRC19, entry of Dec 11 2024)"
+  },
+  {
+   "id": "F033",
+   "type": "fact",
+   "value": 125.0,
+   "unit": "USD per share",
+   "as_of": "2019-03-10",
+   "quote": "in exchange for the right to receive $125.00 in cash",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "10 March 2019: Nvidia agreed to buy the Israeli networking company Mellanox for USD 125.00 per share in cash",
+   "source": "SRC12",
+   "locator": "8-K, Item 1.01, Consideration"
+  },
+  {
+   "id": "F034",
+   "type": "fact",
+   "value": 7.0,
+   "unit": "USD bn",
+   "as_of": "2020-04-27",
+   "quote": "completed its previously announced acquisition of Mellanox Technologies, Ltd., a company organized under the laws of the State of Israel (“Mellanox”), for approximately $7.0 billion",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "27 April 2020: Nvidia completed the Mellanox acquisition for about USD 7.0 bn",
+   "source": "SRC17",
+   "locator": "8-K, Item 2.01"
+  },
+  {
+   "id": "F035",
+   "type": "fact",
+   "value": 40,
+   "unit": "USD bn",
+   "as_of": "2020-09-13",
+   "quote": "in a transaction valued at $40 billion",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "13 Sept 2020: Nvidia agreed to buy Arm from SoftBank in a transaction valued at USD 40 bn",
+   "source": "SRC13",
+   "locator": "8-K, Item 1.01, Transaction Overview"
+  },
+  {
+   "id": "F036",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-02-08",
+   "quote": "The parties agreed to terminate the Purchase Agreement because of significant regulatory challenges preventing the consummation of the transaction.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "8 Feb 2022: Nvidia and SoftBank terminated the Arm deal because of significant regulatory challenges",
+   "source": "SRC14",
+   "locator": "8-K, Item 1.02"
+  },
+  {
+   "id": "F037",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-08-26",
+   "quote": "the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company’s A100 and forthcoming H100 integrated circuits.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "26 Aug 2022: the US government imposed a licence requirement on exports of Nvidia's A100 and H100 chips to China (incl. Hong Kong) and Russia",
+   "source": "SRC15",
+   "locator": "8-K, Item 8.01"
+  },
+  {
+   "id": "F038",
+   "type": "estimate",
+   "value": 5.5,
+   "unit": "USD bn",
+   "as_of": "2025-04-15",
+   "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "April 2025 estimate: first-quarter charges of up to about USD 5.5 bn linked to the H20 China chip",
+   "source": "SRC16",
+   "locator": "8-K, Item 8.01"
+  },
+  {
+   "id": "F039",
+   "type": "fact",
+   "value": 4.5,
+   "unit": "USD bn",
+   "as_of": "2025-04-27",
+   "quote": "As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "Charge actually recorded in Q1 fiscal 2026 for H20 excess inventory and purchase obligations",
+   "source": "SRC05",
+   "locator": "Item 1A. Risk Factors, export controls (¶257)"
+  },
+  {
+   "id": "F040",
+   "type": "fact",
+   "value": 60,
+   "unit": "USD m",
+   "as_of": "2026-01-25",
+   "quote": "We generated approximately $60 million in H20 revenue under those licenses.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "After licences granted in Aug 2025, Nvidia made about USD 60 m of H20 revenue; US officials expected 15% or more of licensed sales revenue (no regulation published)",
+   "source": "SRC05",
+   "locator": "Item 1A. Risk Factors, export controls (¶258)"
+  },
+  {
+   "id": "F041",
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-02-25",
+   "quote": "The Chinese government has encouraged customers to purchase from our China-based competitors and discouraged customers from purchasing, importing, or using our data center products",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "according to Nvidia's own annual report, Beijing has pushed customers toward Chinese competitors",
+   "calc": null,
+   "claim": "Nvidia says the Chinese government has discouraged customers from buying its data center products",
+   "source": "SRC05",
+   "locator": "Item 1A. Risk Factors (¶269)"
+  },
+  {
+   "id": "F042",
+   "type": "fact",
+   "claim": "Revenue, fiscal 2023 (year to Jan 2023, the year ChatGPT launched)",
+   "value": 26974000000,
+   "unit": "USD",
+   "as_of": "2023-01-29",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:Revenues, fiscal year ended 2023-01-29, accession 0001045810-25-000023 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F043",
+   "type": "fact",
+   "claim": "Revenue, fiscal 2024",
+   "value": 60922000000,
+   "unit": "USD",
+   "as_of": "2024-01-28",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:Revenues, fiscal year ended 2024-01-28, accession 0001045810-26-000021 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F044",
+   "type": "fact",
+   "claim": "Revenue, fiscal 2025",
+   "value": 130497000000,
+   "unit": "USD",
+   "as_of": "2025-01-26",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:Revenues, fiscal year ended 2025-01-26, accession 0001045810-26-000021 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F045",
+   "type": "fact",
+   "claim": "Revenue, fiscal 2026 (year to 25 Jan 2026)",
+   "value": 215938000000,
+   "unit": "USD",
+   "as_of": "2026-01-25",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:Revenues, fiscal year ended 2026-01-25, accession 0001045810-26-000021 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F046",
+   "type": "fact",
+   "claim": "Net income, fiscal 2026",
+   "value": 120067000000,
+   "unit": "USD",
+   "as_of": "2026-01-25",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:NetIncomeLoss, fiscal year ended 2026-01-25, accession 0001045810-26-000021 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F047",
+   "type": "fact",
+   "claim": "Net income, fiscal 2023",
+   "value": 4368000000,
+   "unit": "USD",
+   "as_of": "2023-01-29",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:NetIncomeLoss, fiscal year ended 2023-01-29, accession 0001045810-25-000023 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F048",
+   "type": "fact",
+   "value": 193737,
+   "unit": "USD m",
+   "as_of": "2026-01-25",
+   "quote": "Data Center $ 193,737 $ 115,186 $ 47,525",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Data Center revenue, fiscal 2026",
+   "source": "SRC05",
+   "locator": "Notes, Segment information, revenue by market (¶3380)"
+  },
+  {
+   "id": "F049",
+   "type": "fact",
+   "value": 47525,
+   "unit": "USD m",
+   "as_of": "2024-01-28",
+   "quote": "Data Center $ 193,737 $ 115,186 $ 47,525",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Data Center revenue, fiscal 2024",
+   "source": "SRC05",
+   "locator": "Notes, Segment information, revenue by market (¶3380)"
+  },
+  {
+   "id": "F050",
+   "type": "estimate",
+   "value": 89.7,
+   "unit": "%",
+   "as_of": "2026-01-25",
+   "quote": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": {
+    "formula": "Data Center revenue FY2026 (USD m) / (total revenue FY2026 (USD) / 1e6) × 100",
+    "inputs": [
+     "F048",
+     "F045"
+    ],
+    "code": "calc/F050.py"
+   },
+   "claim": "Share of fiscal 2026 revenue from the Data Center market",
+   "source": "SRC05",
+   "locator": "computed from F048 and F045"
+  },
+  {
+   "id": "F051",
+   "type": "estimate",
+   "value": 8.0,
+   "unit": "x",
+   "as_of": "2026-01-25",
+   "quote": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": {
+    "formula": "revenue FY2026 / revenue FY2023",
+    "inputs": [
+     "F045",
+     "F042"
+    ],
+    "code": "calc/F051.py"
+   },
+   "claim": "Revenue multiple, fiscal 2026 vs fiscal 2023 (three years)",
+   "source": "SRC02",
+   "locator": "computed from F045 and F042"
+  },
+  {
+   "id": "F052",
+   "type": "estimate",
+   "value": 63,
+   "unit": "x",
+   "as_of": "2026-01-25",
+   "quote": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": {
+    "formula": "revenue FY2026 / revenue FY2009",
+    "inputs": [
+     "F045",
+     "F024"
+    ],
+    "code": "calc/F052.py"
+   },
+   "claim": "Revenue multiple, fiscal 2026 vs fiscal 2009 (the 2008 crisis year)",
+   "source": "SRC02",
+   "locator": "computed from F045 and F024"
+  },
+  {
+   "id": "F053",
+   "type": "fact",
+   "value": 22,
+   "unit": "%",
+   "as_of": "2026-01-25",
+   "quote": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "Fiscal 2026: one direct customer made 22% of revenue and another 14%",
+   "source": "SRC05",
+   "locator": "Item 1A. Risk Factors (¶487); also Notes (¶933)"
+  },
+  {
+   "id": "F054",
+   "type": "fact",
+   "value": 42000,
+   "unit": "employees",
+   "as_of": "2026-01-25",
+   "quote": "As of the end of fiscal year 2026, we had approximately 42,000 employees in 38 countries; 31,000 were engaged in research and development",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "claim": "Employees at the end of fiscal 2026 (31,000 in research and development)",
+   "source": "SRC05",
+   "locator": "Item 1. Business, Human Capital (¶273)"
+  },
+  {
+   "id": "F055",
+   "type": "estimate",
+   "value": 228,
+   "unit": "x",
+   "as_of": "2026-01-25",
+   "quote": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": {
+    "formula": "employees FY2026 / employees Oct 1998",
+    "inputs": [
+     "F054",
+     "F016"
+    ],
+    "code": "calc/F055.py"
+   },
+   "claim": "Headcount multiple, end of fiscal 2026 vs October 1998",
+   "source": "SRC05",
+   "locator": "computed from F054 and F016"
+  },
+  {
+   "id": "F056",
+   "type": "fact",
+   "claim": "Research and development expense, fiscal 2026",
+   "value": 18497000000,
+   "unit": "USD",
+   "as_of": "2026-01-25",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:ResearchAndDevelopmentExpense, fiscal year ended 2026-01-25, accession 0001045810-26-000021 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F057",
+   "type": "fact",
+   "claim": "Research and development expense, fiscal 2009 (crisis year, spending kept up)",
+   "value": 855879000,
+   "unit": "USD",
+   "as_of": "2009-01-25",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "us-gaap:ResearchAndDevelopmentExpense, fiscal year ended 2009-01-25, accession 0001045810-11-000015 (10-K)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F058",
+   "type": "fact",
+   "value": 5,
+   "unit": "USD tn",
+   "as_of": "2025-10-29",
+   "quote": "Nvidia has become the first $5 trillion company, just three months after the Silicon Valley chipmaker was first to break through the $4 trillion barrier.",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "29 Oct 2025: Nvidia became the first company worth USD 5 trillion on the stock market, three months after first passing USD 4 trillion",
+   "source": "SRC08",
+   "locator": "AP story, opening paragraph"
+  },
+  {
+   "id": "F059",
+   "type": "fact",
+   "value": 593,
+   "unit": "USD bn",
+   "as_of": "2025-01-27",
+   "quote": "evaporating $593 billion of the chipmaker's market value, a record one-day loss for any company on Wall Street.",
+   "status": "contested",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "27 Jan 2025 (DeepSeek sell-off): Nvidia's market value fell by USD 593 bn, a record one-day loss for any Wall Street company (Reuters, LSEG data)",
+   "source": "SRC10",
+   "locator": "Reuters story, ¶ beginning 'Global investors were worried'"
+  },
+  {
+   "id": "F060",
+   "type": "fact",
+   "value": 589,
+   "unit": "USD bn",
+   "as_of": "2025-01-27",
+   "quote": "This wiped out over $589 billion in market capitalization for the company",
+   "status": "contested",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "claim": "Same day, other figure: Tom's Hardware reports USD 589 bn wiped out, shares down nearly 17%",
+   "source": "SRC09",
+   "locator": "Tom's Hardware story, second paragraph"
+  }
+ ],
+ "colour": [],
+ "timeline": [
+  {
+   "date": "1993-04",
+   "event": "Huang, Malachowsky and Priem found Nvidia",
+   "facts": [
+    "F001",
+    "F002"
+   ]
+  },
+  {
+   "date": "1995-05",
+   "event": "First product NV1, built on Nvidia's own standard",
+   "facts": [
+    "F003"
+   ]
+  },
+  {
+   "date": "1996",
+   "event": "Industry picks Direct3D/OpenGL; NV1 dropped, NV2 console chip abandoned (Sega contract given up)",
+   "facts": [
+    "F004",
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "date": "1997-08",
+   "event": "RIVA128 ships, built for Microsoft's standard",
+   "facts": [
+    "F008",
+    "F009"
+   ]
+  },
+  {
+   "date": "1999-01-22",
+   "event": "IPO at USD 12 a share",
+   "facts": [
+    "F012",
+    "F013",
+    "F014",
+    "F015"
+   ]
+  },
+  {
+   "date": "2000-04",
+   "event": "Microsoft pays a USD 200 m advance for Xbox chips",
+   "facts": [
+    "F017"
+   ]
+  },
+  {
+   "date": "2001-04-18",
+   "event": "Nvidia buys rival 3dfx's graphics assets; patent suits dropped",
+   "facts": [
+    "F018",
+    "F019"
+   ]
+  },
+  {
+   "date": "2008-07-02",
+   "event": "Defective notebook chips: USD 196 m charge; two loss-making years follow",
+   "facts": [
+    "F021",
+    "F022",
+    "F026",
+    "F027"
+   ]
+  },
+  {
+   "date": "2009",
+   "event": "CUDA in the fiscal 2009 product line",
+   "facts": [
+    "F028"
+   ]
+  },
+  {
+   "date": "2012",
+   "event": "AlexNet trained on two Nvidia gaming GPUs",
+   "facts": [
+    "F029"
+   ]
+  },
+  {
+   "date": "2019-03-10",
+   "event": "Mellanox deal signed (closed 2020-04-27, about USD 7.0 bn)",
+   "facts": [
+    "F033",
+    "F034"
+   ]
+  },
+  {
+   "date": "2020-09-13",
+   "event": "USD 40 bn Arm deal announced",
+   "facts": [
+    "F035"
+   ]
+  },
+  {
+   "date": "2022-02-08",
+   "event": "Arm deal abandoned over regulatory challenges",
+   "facts": [
+    "F036"
+   ]
+  },
+  {
+   "date": "2022-05-06",
+   "event": "SEC crypto-disclosure settlement, USD 5.5 m",
+   "facts": [
+    "F030",
+    "F031"
+   ]
+  },
+  {
+   "date": "2022-08-26",
+   "event": "US licence requirement on A100/H100 exports to China",
+   "facts": [
+    "F037"
+   ]
+  },
+  {
+   "date": "2024-12-11",
+   "event": "Supreme Court lets the investors' crypto suit go on",
+   "facts": [
+    "F032"
+   ]
+  },
+  {
+   "date": "2025-01-27",
+   "event": "DeepSeek sell-off: record one-day loss in market value",
+   "facts": [
+    "F059",
+    "F060"
+   ]
+  },
+  {
+   "date": "2025-04-09",
+   "event": "H20 licence requirement; USD 4.5 bn charge",
+   "facts": [
+    "F038",
+    "F039"
+   ]
+  },
+  {
+   "date": "2025-10-29",
+   "event": "First company worth USD 5 trillion",
+   "facts": [
+    "F058"
+   ]
+  },
+  {
+   "date": "2026-01-25",
+   "event": "Fiscal 2026: USD 215.9 bn revenue, 89.7% from data centers",
+   "facts": [
+    "F045",
+    "F048",
+    "F050",
+    "F046"
+   ]
+  }
+ ],
+ "central_question": {
+  "question": "How did a graphics-chip start-up that nearly failed in its first years become the company the AI boom runs on?",
+  "answer": "Partly documented. The near-failure is real but mostly told by Nvidia itself: the NV1 bet on a proprietary standard lost to Direct3D/OpenGL (F004), the console chip was dropped (F005) and Huang says this nearly bankrupted the company (F006). Nvidia survived by switching to the industry standard with RIVA128 (F008), then raised IPO money (F015) and won the Xbox advance (F017). Its graphics chips became general-purpose computers (CUDA, F028), and researchers used two of its gaming GPUs for the 2012 AlexNet breakthrough (F029). It added networking (Mellanox, F034) and by fiscal 2026 data centers made 89.7% of revenue (F050), with revenue 63 times its 2009 crisis level (F052). Not documented here: a primary source tying CUDA strategy directly to its AI dominance; that causal link stays an interpretation.",
+  "facts": [
+   "F004",
+   "F005",
+   "F006",
+   "F008",
+   "F015",
+   "F017",
+   "F028",
+   "F029",
+   "F034",
+   "F050",
+   "F052"
+  ],
+  "confidence": "partial"
+ },
+ "money_flows": [
+  {
+   "id": "M01",
+   "from": "Microsoft",
+   "to": "Nvidia (Xbox chip advance)",
+   "amount_fact": "F017"
+  },
+  {
+   "id": "M02",
+   "from": "Nvidia",
+   "to": "3dfx (graphics assets)",
+   "amount_fact": "F018"
+  },
+  {
+   "id": "M03",
+   "from": "Nvidia",
+   "to": "Mellanox shareholders",
+   "amount_fact": "F034"
+  },
+  {
+   "id": "M04",
+   "from": "Nvidia",
+   "to": "US Treasury (SEC penalty)",
+   "amount_fact": "F031"
+  },
+  {
+   "id": "M05",
+   "from": "IPO investors",
+   "to": "Nvidia (net proceeds)",
+   "amount_fact": "F015"
+  }
+ ]
+}

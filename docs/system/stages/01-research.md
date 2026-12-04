@@ -11,7 +11,8 @@ Build the video's fact base and story dossier: timeline, actors, key figures (gr
 `01_research/facts.json` · `01_research/dossier.md` · source copies in Drive `sources/`, each with its sha256 · calculation scripts `01_research/calc/F*.py`.
 
 ## Tools
-- Measured reachable on 2026-12-04: SEC EDGAR (with full-text search and a declared User-Agent), XBRL companyfacts, FRED public CSV, ECB exchange rates, CourtListener API, archive.org availability API.
+- `system/bin/wd-research` (fetch, hash, find quotes, calc scripts, self-check); logic in `system/skills/wd-research/SKILL.md`.
+- Measured reachable on 2026-12-04: SEC EDGAR (with full-text search and a declared User-Agent), XBRL companyfacts, FRED public CSV, ECB exchange rates, archive.org availability API, supremecourt.gov. CourtListener search refuses calls without a key (401/403, measured later the same day).
 - Web search.
 - Code for every calculation; the formula is stored with the fact.
 
@@ -36,3 +37,4 @@ Build the video's fact base and story dossier: timeline, actors, key figures (gr
 | R3 | Primary sources: share of the facts used in the script that come from a primary source | ≥ 60 % (starting guess) | auto, after stage 05 |
 | R4 | Fact-check correction rate: key facts marked `corrected` or `contested` by stage 02 | ≤ 10 % (starting guess) | auto, from `notes.json` |
 | R5 | Dossier usefulness for the writer (central question answered, turning points, disputed points: all present and clear) | judge ≥ 3.5 / 5 | judge, rubric J-R |
+| R6 | Quote fidelity: every stored quote is found in its hashed source copy, and every copy matches its sha256 (added 2026-12-04, stage 01 session) | 100 % | auto (`wd-research verify`) |
