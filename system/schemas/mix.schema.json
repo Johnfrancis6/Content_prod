@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/mix.schema.json",
+  "title": "06_sound/mix.json (owner A4)",
+  "type": "object",
+  "required": ["music", "sfx", "skipped", "target"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "music": {"type": "array", "items": {"type": "object", "required": ["track", "from", "to", "gain_db"], "additionalProperties": false,
+      "properties": {"track": {"$ref": "common.schema.json#/$defs/licenceRef"}, "from": {"$ref": "common.schema.json#/$defs/seconds"},
+        "to": {"$ref": "common.schema.json#/$defs/seconds"}, "gain_db": {"type": "number"}, "duck_under_voice_db": {"type": "number", "maximum": 0}}}},
+    "sfx": {"type": "array", "items": {"type": "object", "required": ["event", "sound"], "additionalProperties": false,
+      "properties": {"event": {"$ref": "common.schema.json#/$defs/eventId"}, "sound": {"$ref": "common.schema.json#/$defs/licenceRef"},
+        "offset_s": {"type": "number"}, "gain_db": {"type": "number"}}}},
+    "skipped": {"type": "array", "items": {"type": "object", "required": ["event", "why"], "additionalProperties": false,
+      "properties": {"event": {"$ref": "common.schema.json#/$defs/eventId"}, "why": {"$ref": "common.schema.json#/$defs/text"}}}},
+    "target": {"type": "object", "required": ["lufs_integrated", "true_peak_max_dbtp"], "additionalProperties": false,
+      "properties": {"lufs_integrated": {"type": "number"}, "true_peak_max_dbtp": {"type": "number"}}},
+    "measured": {"type": "object", "required": ["lufs_integrated", "true_peak_dbtp"], "additionalProperties": false,
+      "properties": {"lufs_integrated": {"type": "number"}, "true_peak_dbtp": {"type": "number"}}}
+  }
+}

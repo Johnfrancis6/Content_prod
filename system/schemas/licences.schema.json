@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/licences.schema.json",
+  "title": "channel/licences.json (owner A5): every third-party model, voice, sound, track, font, image and tool",
+  "type": "object",
+  "required": ["entries"],
+  "additionalProperties": false,
+  "properties": {
+    "entries": {"type": "array", "items": {"type": "object", "required": ["id", "item", "kind", "source", "licence", "checked", "status"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/licenceRef"}, "item": {"$ref": "common.schema.json#/$defs/text"},
+        "kind": {"enum": ["tool", "model", "service", "voice", "music", "sfx", "font", "image", "reference"]},
+        "source": {"$ref": "common.schema.json#/$defs/text"}, "licence": {"$ref": "common.schema.json#/$defs/text"},
+        "url": {"type": "string", "pattern": "^https?://"},
+        "checked": {"anyOf": [{"$ref": "common.schema.json#/$defs/date"}, {"type": "null"}], "description": "date the terms were read; null = not yet"},
+        "status": {"enum": ["ok", "to_check", "grey_zone_accepted", "refused"]},
+        "decision": {"type": "string", "pattern": "^D-[0-9]{2}$"}, "video": {"$ref": "common.schema.json#/$defs/videoId"},
+        "notes": {"type": "string"}},
+      "if": {"properties": {"status": {"const": "ok"}}}, "then": {"properties": {"checked": {"$ref": "common.schema.json#/$defs/date"}}}}}
+  }
+}

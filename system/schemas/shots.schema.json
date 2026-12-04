@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/shots.schema.json",
+  "title": "05_production/shots.json (owner A3)",
+  "type": "object",
+  "required": ["video", "fps", "shots"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "fps": {"const": 30},
+    "timing": {"enum": ["estimated", "real"], "description": "estimated before V2, real (blocks.json) after"},
+    "shots": {"type": "array", "items": {"type": "object", "required": ["id", "block", "start", "end", "size", "camera", "layers"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/shotId"}, "block": {"$ref": "common.schema.json#/$defs/blockId"},
+        "start": {"$ref": "common.schema.json#/$defs/seconds"}, "end": {"$ref": "common.schema.json#/$defs/seconds"},
+        "size": {"$ref": "common.schema.json#/$defs/text"},
+        "camera": {"type": "object", "required": ["move"], "additionalProperties": false,
+          "properties": {"move": {"$ref": "common.schema.json#/$defs/text"}, "why": {"type": "string"}}},
+        "layers": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/layer"}},
+        "hold_after_impact_s": {"type": "number", "minimum": 0},
+        "source_on_screen": {"type": ["string", "null"], "description": "source id + locator of a primary document shown (PI3)"}}}}
+  },
+  "$defs": {
+    "layer": {"type": "object", "required": ["kind"],
+      "oneOf": [
+        {"properties": {"kind": {"const": "image"}, "asset": {"$ref": "common.schema.json#/$defs/assetId"}, "role": {"type": "string"}},
+         "required": ["asset"], "additionalProperties": false},
+        {"properties": {"kind": {"const": "character"}, "id": {"$ref": "common.schema.json#/$defs/characterId"}, "pose": {"type": "string"}, "mouth": {"type": "string"}},
+         "required": ["id"], "additionalProperties": false},
+        {"properties": {"kind": {"const": "component"}, "name": {"type": "string", "pattern": "^[A-Z][A-Za-z0-9]*$"}, "props": {"type": "object"}},
+         "required": ["name"], "additionalProperties": false},
+        {"properties": {"kind": {"const": "document"}, "source": {"$ref": "common.schema.json#/$defs/sourceId"}, "locator": {"type": "string"}, "highlight": {"type": "string"}},
+         "required": ["source"], "additionalProperties": false}]}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/validations.schema.json",
+  "title": "validations.json (producer records Franco's verdicts; Franco decides)",
+  "type": "array",
+  "items": {"type": "object", "required": ["gate", "date", "verdict", "versions", "franco_notes", "notes_decided", "scores"], "additionalProperties": false,
+    "properties": {"gate": {"$ref": "common.schema.json#/$defs/gate"}, "date": {"$ref": "common.schema.json#/$defs/date"},
+      "verdict": {"enum": ["approved", "approved_with_notes", "rejected"]},
+      "versions": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 1}, "description": "e.g. {\"script\": 9, \"facts\": 3}"},
+      "franco_notes": {"type": "array", "items": {"type": "string"}},
+      "notes_decided": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/noteId"}},
+      "scores": {"type": "array", "items": {"type": "object", "required": ["criterion", "value"], "additionalProperties": false,
+        "properties": {"criterion": {"$ref": "common.schema.json#/$defs/criterionId"}, "value": {"$ref": "common.schema.json#/$defs/score15"}, "note": {"type": "string"}}}},
+      "minutes": {"type": "number", "minimum": 0, "description": "Franco's time spent on this gate (SY1)"}}}
+}

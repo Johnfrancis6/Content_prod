@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/colour_script.schema.json",
+  "title": "02_story/colour_script.json (owner A3)",
+  "type": "object",
+  "required": ["video", "base_palette", "money_colour", "sections"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "base_palette": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/hexColour"}},
+    "money_colour": {"$ref": "common.schema.json#/$defs/hexColour", "description": "the accent reserved for figures (bible §6)"},
+    "sections": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "mood", "key", "accent", "light"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/sectionId"}, "mood": {"$ref": "common.schema.json#/$defs/text"},
+        "key": {"$ref": "common.schema.json#/$defs/hexColour"}, "accent": {"$ref": "common.schema.json#/$defs/hexColour"},
+        "light": {"$ref": "common.schema.json#/$defs/text"}}}},
+    "boards": {"$ref": "common.schema.json#/$defs/relPath", "description": "Drive path of the colour-script board"}
+  }
+}

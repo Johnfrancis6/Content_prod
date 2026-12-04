@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/cast.schema.json",
+  "title": "03_cast/cast.json (story: A2 · voice: A4 · look: A3). Sections may be missing while casting runs; CA1 checks completeness.",
+  "type": "object",
+  "required": ["video", "characters"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "characters": {"type": "array", "items": {"$ref": "#/$defs/character"}}
+  },
+  "$defs": {
+    "status": {"enum": ["draft", "proposed", "sample_received", "locked"]},
+    "character": {"type": "object", "required": ["id", "label"], "additionalProperties": false,
+      "properties": {"id": {"type": "string", "pattern": "^CH[0-9]{2}$"}, "label": {"$ref": "common.schema.json#/$defs/text"},
+        "story": {"type": "object", "required": ["archetype", "temperament", "real_person"], "additionalProperties": false,
+          "properties": {"archetype": {"$ref": "common.schema.json#/$defs/text"}, "temperament": {"$ref": "common.schema.json#/$defs/text"},
+            "real_person": {"type": "boolean", "description": "true: may speak only through documented quotes read by the narrator"},
+            "lines": {"type": "integer", "minimum": 0}, "tones_used": {"type": "array", "items": {"type": "string"}}}},
+        "voice": {"type": "object", "required": ["brief", "status"], "additionalProperties": false,
+          "properties": {"brief": {"$ref": "common.schema.json#/$defs/text"},
+            "elevenlabs_search": {"type": "array", "items": {"type": "string"}},
+            "sample": {"$ref": "common.schema.json#/$defs/relPath"}, "sample_text": {"type": "string"},
+            "tone_clips": {"type": "object", "additionalProperties": {"$ref": "common.schema.json#/$defs/relPath"}},
+            "fallback": {"type": "string"}, "licence_ref": {"$ref": "common.schema.json#/$defs/licenceRef"},
+            "status": {"$ref": "#/$defs/status"}},
+          "if": {"properties": {"status": {"const": "locked"}}}, "then": {"required": ["sample", "licence_ref", "fallback"]}},
+        "look": {"type": "object", "required": ["style", "status"], "additionalProperties": false,
+          "properties": {"style": {"$ref": "common.schema.json#/$defs/text"},
+            "build": {"type": "object", "additionalProperties": {"type": "number", "exclusiveMinimum": 0}},
+            "outfit": {"type": "string"}, "sheet": {"$ref": "common.schema.json#/$defs/relPath"},
+            "component": {"$ref": "common.schema.json#/$defs/relPath"}, "status": {"$ref": "#/$defs/status"}},
+          "if": {"properties": {"status": {"const": "locked"}}}, "then": {"required": ["sheet"]}}}}
+  }
+}

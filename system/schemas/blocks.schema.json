@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/blocks.schema.json",
+  "title": "04_audio/blocks.json (owner A4; blocks and lines timed, words not, D-07)",
+  "type": "object",
+  "required": ["video", "sample_rate", "blocks"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "sample_rate": {"type": "integer", "enum": [44100, 48000]},
+    "blocks": {"type": "array", "items": {"type": "object", "required": ["id", "file", "start", "end", "lines"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/blockId"}, "file": {"$ref": "common.schema.json#/$defs/relPath"},
+        "start": {"$ref": "common.schema.json#/$defs/seconds"}, "end": {"$ref": "common.schema.json#/$defs/seconds"},
+        "lines": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "start", "end"], "additionalProperties": false,
+          "properties": {"id": {"$ref": "common.schema.json#/$defs/lineId"}, "start": {"$ref": "common.schema.json#/$defs/seconds"}, "end": {"$ref": "common.schema.json#/$defs/seconds"}}}},
+        "keywords": {"type": "array", "items": {"type": "object", "required": ["text", "line", "t"], "additionalProperties": false,
+          "properties": {"text": {"$ref": "common.schema.json#/$defs/text"}, "line": {"$ref": "common.schema.json#/$defs/lineId"}, "t": {"$ref": "common.schema.json#/$defs/seconds"}}}},
+        "lufs": {"type": "number"}, "gap_after_s": {"type": "number", "minimum": 0}}}}
+  }
+}

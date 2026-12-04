@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/events.schema.json",
+  "title": "06_sound/events.json (A3 → A4 spotting sheet, written at picture lock)",
+  "type": "object",
+  "required": ["video", "picture_lock", "lock_sha256", "events"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "picture_lock": {"$ref": "common.schema.json#/$defs/relPath"},
+    "lock_sha256": {"$ref": "common.schema.json#/$defs/sha256"},
+    "events": {"type": "array", "items": {"type": "object", "required": ["id", "t", "kind", "what"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/eventId"}, "t": {"$ref": "common.schema.json#/$defs/seconds"},
+        "t_end": {"$ref": "common.schema.json#/$defs/seconds"}, "kind": {"type": "string", "pattern": "^[a-z_]+$", "description": "impact, ambience, …"},
+        "what": {"$ref": "common.schema.json#/$defs/text"}, "shot": {"$ref": "common.schema.json#/$defs/shotId"}}}}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/ear_proposals.schema.json",
+  "title": "02_story/ear_proposals.json (A4 proposes, A2 decides)",
+  "type": "array",
+  "items": {"type": "object", "required": ["id", "line", "issue", "proposal", "decision"], "additionalProperties": false,
+    "properties": {"id": {"type": "string", "pattern": "^EP[0-9]{3}$"}, "line": {"$ref": "common.schema.json#/$defs/lineId"},
+      "issue": {"$ref": "common.schema.json#/$defs/text"}, "proposal": {"$ref": "common.schema.json#/$defs/text"},
+      "decision": {"enum": ["pending", "accepted", "accepted_modified", "refused", "to_franco"]},
+      "by": {"enum": ["A2", "franco"]}, "round": {"type": "integer", "minimum": 1, "maximum": 2}, "note": {"type": "string"}},
+    "if": {"properties": {"decision": {"enum": ["accepted_modified", "refused"]}}}, "then": {"required": ["by", "note"]}}
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/evals.schema.json",
+  "title": "evals.json (written by wd-validate and the producer only; evaluation.md)",
+  "type": "object",
+  "required": ["video", "results"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "results": {"type": "array", "items": {"type": "object", "required": ["id", "stage", "value", "threshold", "pass", "method", "date"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/criterionId"},
+        "stage": {"type": "string", "pattern": "^(0[1-9]|10|SY)$"},
+        "version": {"type": "string"},
+        "value": {"type": ["number", "string", "boolean", "null"]},
+        "threshold": {"type": "string"},
+        "pass": {"type": ["boolean", "null"], "description": "null: recorded only (pilot, evaluation.md calibration plan)"},
+        "method": {"enum": ["auto", "judge", "franco"]},
+        "evidence": {"type": "array", "items": {"type": "string"}},
+        "note": {"type": "string"},
+        "date": {"$ref": "common.schema.json#/$defs/date"}},
+      "if": {"properties": {"method": {"const": "judge"}}}, "then": {"required": ["evidence"], "properties": {"evidence": {"minItems": 1}}}}},
+    "system": {"type": "object", "additionalProperties": false,
+      "properties": {"franco_minutes": {"type": "number", "minimum": 0}, "gates_first_pass": {"type": "integer", "minimum": 0},
+        "gates_total": {"type": "integer", "minimum": 0}, "notes_open_at_gates": {"type": "integer", "minimum": 0},
+        "days_brief_to_upload": {"type": "number", "minimum": 0}}}
+  }
+}

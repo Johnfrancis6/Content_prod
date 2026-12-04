@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/common.schema.json",
+  "title": "Shared definitions (ids and units from formats.md > Naming)",
+  "$defs": {
+    "videoId": {"type": "string", "pattern": "^[0-9]{3}-[a-z0-9]+(-[a-z0-9]+)*$", "description": "NNN-slug"},
+    "factId": {"type": "string", "pattern": "^F[0-9]{3}$"},
+    "colourId": {"type": "string", "pattern": "^C[0-9]{3}$"},
+    "factOrColourId": {"type": "string", "pattern": "^[FC][0-9]{3}$"},
+    "sourceId": {"type": "string", "pattern": "^SRC[0-9]{2}$"},
+    "characterId": {"type": "string", "pattern": "^(CH[0-9]{2}|NARRATOR)$"},
+    "sectionId": {"type": "string", "pattern": "^S[0-9]{2}$"},
+    "blockId": {"type": "string", "pattern": "^B[0-9]{2}\\.[0-9]{2}$"},
+    "lineId": {"type": "string", "pattern": "^L[0-9]{2}\\.[0-9]{2}\\.[0-9]{2}$"},
+    "shotId": {"type": "string", "pattern": "^SH[0-9]{2}\\.[0-9]{2}\\.[0-9]{2}$"},
+    "assetId": {"type": "string", "pattern": "^A[0-9]{4}$"},
+    "eventId": {"type": "string", "pattern": "^E[0-9]{4}$"},
+    "noteId": {"type": "string", "pattern": "^N[0-9]{4}$"},
+    "licenceRef": {"type": "string", "pattern": "^LIC-[A-Z0-9]+-[0-9]{4}$"},
+    "criterionId": {"type": "string", "pattern": "^[A-Z]{1,2}[0-9]+[a-z]?$", "description": "stage-card id: R1, S3, T5r, PI4, SY1…"},
+    "gate": {"enum": ["V1", "V2", "V3a", "V3b"]},
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "partialDate": {"type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$", "description": "YYYY, YYYY-MM or YYYY-MM-DD"},
+    "datetime": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2}(\\.[0-9]+)?)?(Z|[+-][0-9]{2}:[0-9]{2})$"},
+    "seconds": {"type": "number", "minimum": 0, "description": "seconds from the start of the video, 3 decimals"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "hexColour": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
+    "relPath": {"type": "string", "minLength": 1, "pattern": "^[^/\\\\][^\\\\]*$", "description": "relative path, forward slashes, may end with #anchor"},
+    "text": {"type": "string", "minLength": 1},
+    "score15": {"type": "number", "minimum": 1, "maximum": 5}
+  }
+}

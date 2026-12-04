@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/narrator.schema.json",
+  "title": "channel/narrator/narrator.json (owner A4): the channel's fixed narrator (D-06)",
+  "type": "object",
+  "required": ["id", "voice", "tone_clips", "fallback", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"const": "NARRATOR"},
+    "voice": {"type": "object", "required": ["brief"], "additionalProperties": false,
+      "properties": {"brief": {"$ref": "common.schema.json#/$defs/text"}, "elevenlabs_voice": {"type": ["string", "null"]},
+        "sample": {"type": ["string", "null"]}, "licence_ref": {"anyOf": [{"$ref": "common.schema.json#/$defs/licenceRef"}, {"type": "null"}]}}},
+    "tone_clips": {"type": "object", "additionalProperties": {"type": "object", "required": ["file", "ref_text"], "additionalProperties": false,
+      "properties": {"file": {"$ref": "common.schema.json#/$defs/relPath"}, "ref_text": {"$ref": "common.schema.json#/$defs/text"}}},
+      "description": "one clip per tone of the bible §7 list, with its exact transcript (Qwen ICL ref_text)"},
+    "wpm_measured": {"type": ["number", "null"], "description": "words per minute measured on Qwen (T1); null until measured"},
+    "fallback": {"$ref": "common.schema.json#/$defs/text"},
+    "status": {"enum": ["pending", "sample_received", "locked"]}
+  }
+}

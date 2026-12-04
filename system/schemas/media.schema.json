@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/media.schema.json",
+  "title": "media.json (owner producer): heavy files in Drive, recorded in Git (D-17)",
+  "type": "array",
+  "items": {"type": "object", "required": ["path", "sha256", "drive_id", "added", "by"], "additionalProperties": false,
+    "properties": {"path": {"$ref": "common.schema.json#/$defs/relPath", "description": "path under WhoseDime/videos/NNN-slug/"},
+      "sha256": {"$ref": "common.schema.json#/$defs/sha256"}, "drive_id": {"type": ["string", "null"]},
+      "added": {"$ref": "common.schema.json#/$defs/date"}, "by": {"$ref": "common.schema.json#/$defs/text"}}}
+}

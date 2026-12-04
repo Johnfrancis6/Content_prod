@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/fingerprint.schema.json",
+  "title": "07_publish/fingerprint.json, and each line of channel/fingerprints.jsonl (which adds video and date)",
+  "type": "object",
+  "required": ["hook", "device", "pov", "ending", "palette", "music_main", "thumbnail_pattern", "title_form"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "date": {"$ref": "common.schema.json#/$defs/date"},
+    "hook": {"$ref": "common.schema.json#/$defs/text"}, "device": {"$ref": "common.schema.json#/$defs/text"},
+    "pov": {"$ref": "common.schema.json#/$defs/text"}, "ending": {"$ref": "common.schema.json#/$defs/text"},
+    "palette": {"$ref": "common.schema.json#/$defs/text"}, "music_main": {"$ref": "common.schema.json#/$defs/text"},
+    "thumbnail_pattern": {"$ref": "common.schema.json#/$defs/text"}, "title_form": {"$ref": "common.schema.json#/$defs/text"}
+  }
+}

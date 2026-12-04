@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/notes.schema.json",
+  "title": "notes.json (producer opens and closes; one note, one status, one proof)",
+  "type": "array",
+  "items": {"type": "object", "required": ["id", "stage", "author", "to", "target", "severity", "problem", "status"], "additionalProperties": false,
+    "properties": {"id": {"$ref": "common.schema.json#/$defs/noteId"},
+      "stage": {"type": "string", "pattern": "^[a-z0-9_]+$", "description": "e.g. factcheck, braintrust_1, storyreel_v1, legal, V1, dailies"},
+      "author": {"enum": ["factcheck", "braintrust", "legal", "judge", "validator", "franco", "producer", "A1", "A2", "A3", "A4", "A5"]},
+      "to": {"enum": ["A1", "A2", "A3", "A4", "A5", "producer", "franco"]},
+      "target": {"$ref": "common.schema.json#/$defs/text", "description": "an id (fact, section, block, line, shot, asset, event) or a file"},
+      "severity": {"enum": ["blocking", "major", "minor"]},
+      "problem": {"$ref": "common.schema.json#/$defs/text"}, "effect": {"type": "string"}, "suspected_cause": {"type": "string"},
+      "status": {"enum": ["open", "closed", "refused"]},
+      "resolution": {"type": ["string", "null"]}, "evidence": {"type": ["string", "null"]}, "reason": {"type": ["string", "null"]},
+      "closed_by": {"type": ["string", "null"]}, "franco": {"type": ["string", "null"], "description": "Franco's ruling on a refused note"}},
+    "allOf": [
+      {"if": {"properties": {"severity": {"const": "blocking"}}}, "then": {"properties": {"author": {"enum": ["factcheck", "legal", "validator"]}}},
+       "description": "only fact-check, legal and validators may block (D-34, P3)"},
+      {"if": {"properties": {"status": {"const": "closed"}}}, "then": {"required": ["resolution", "evidence", "closed_by"],
+        "properties": {"resolution": {"type": "string", "minLength": 1}, "evidence": {"type": "string", "minLength": 1}}}},
+      {"if": {"properties": {"status": {"const": "refused"}}}, "then": {"required": ["reason"], "properties": {"reason": {"type": "string", "minLength": 1}}}}]}
+}

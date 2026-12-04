@@ -1,7 +1,7 @@
 # Exchanged files: tree, naming, formats
 
 Every format gets a JSON Schema in `system/schemas/` (written in the restructuring session). A file that fails its schema is refused before any handoff.
-All examples below are **invented** to show the shape; they are not facts, and the slug is not the pilot.
+All examples below are **invented** to show the shape; they are not facts, and the slug is not the pilot. Every example passes its schema (checked by `system/tests/`); hashes are full 64-character values, never abbreviated.
 
 ## Tree
 ```
@@ -37,7 +37,7 @@ Times are in **seconds**, with 3 decimals, counted from the start of the video. 
 ```json
 {"video": "001-example", "version": 3,
  "sources": [{"id": "SRC01", "kind": "primary", "title": "Form S-1", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/…",
-   "accessed": "2026-12-05", "file": "sources/SRC01_s1.pdf", "sha256": "9f2c…", "read_in_full": true}],
+   "accessed": "2026-12-05", "file": "sources/SRC01_s1.pdf", "sha256": "e6c2447685dd856a6e4dbabbf27df321699fcdb15447bc8d240dce55f301fafc", "read_in_full": true}],
  "facts": [
   {"id": "F012", "type": "fact", "claim": "Consortium invested in the company", "value": 9.3, "unit": "USD bn",
    "as_of": "2018-01-18", "quote": "…exact sentence…", "source": "SRC01", "locator": "p. 142",
@@ -152,14 +152,14 @@ CH01 (irony): Sure. Cheap for who?
 ## `assets.json` and prompt batches (A3)
 ```json
 [{"id": "A0007", "kind": "background", "purpose": "council chamber at night, empty seats", "prompt_file": "prompts/batch_01.md#A0007",
-  "file": "images/A0007_bg_council_v2.png", "sha256": "c41e…", "model_shown_in_app": "noted by Franco", "date": "2026-12-08",
+  "file": "images/A0007_bg_council_v2.png", "sha256": "6c5d0546a4b9e76c1d600d8e57e3b0a335f604ecb49de2db4010939d83b8099b", "model_shown_in_app": "noted by Franco", "date": "2026-12-08",
   "refs": ["A0003"], "status": "locked", "licence_ref": "LIC-GEM-0001"}]
 ```
 `prompts/batch_01.md` has one block per image: `### A0007 — background (16:9)`, then `Prompt: … no text, no logos, no people.`, then `Ref images:` and `Save as: A0007_*.png into inbox/`.
 
 ## `events.json` (A3 → A4, spotting sheet) and `mix.json` (A4)
 ```json
-{"video": "001-example", "picture_lock": "renders/picture_lock.mp4", "lock_sha256": "e19a…", "events": [
+{"video": "001-example", "picture_lock": "renders/picture_lock.mp4", "lock_sha256": "61ea3d3e2531c6de7241405dab6f73c36556dff0cb6a8bab15a2b5b4ada1ac99", "events": [
   {"id": "E0112", "t": 135.480, "kind": "impact", "what": "money counter lands on $9.3B", "shot": "SH02.03.01"},
   {"id": "E0114", "t": 131.200, "t_end": 158.940, "kind": "ambience", "what": "council chamber room tone"}]}
 ```

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/lines.schema.json",
+  "title": "04_audio/lines.json (owner A4)",
+  "type": "object",
+  "required": ["lines"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "lines": {"type": "array", "items": {"type": "object", "required": ["id", "speaker", "tone", "spoken", "status"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/lineId"}, "speaker": {"$ref": "common.schema.json#/$defs/characterId"},
+        "tone": {"type": "string", "pattern": "^[a-z]+$"},
+        "spoken": {"$ref": "common.schema.json#/$defs/text", "description": "numbers in words, lexicon applied"},
+        "ref_clip": {"$ref": "common.schema.json#/$defs/relPath"}, "file": {"$ref": "common.schema.json#/$defs/relPath"},
+        "take": {"type": "integer", "minimum": 1}, "duration_s": {"type": "number", "exclusiveMinimum": 0},
+        "wer": {"type": "number", "minimum": 0}, "status": {"enum": ["pending", "ok", "failed", "flagged"]}},
+      "if": {"properties": {"status": {"const": "ok"}}}, "then": {"required": ["file", "take", "duration_s", "wer"]}}}
+  }
+}

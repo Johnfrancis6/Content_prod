@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/publish.schema.json",
+  "title": "07_publish/publish.json (owner A5; Franco uploads)",
+  "type": "object",
+  "required": ["titles", "thumbnail", "description", "chapters", "srt", "ai_disclosure"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "titles": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "string", "minLength": 1, "maxLength": 100}},
+    "thumbnail": {"type": "object", "required": ["file", "text"], "additionalProperties": false,
+      "properties": {"file": {"$ref": "common.schema.json#/$defs/relPath"}, "text": {"type": "string"}}},
+    "description": {"type": "string", "minLength": 1, "maxLength": 5000, "description": "ends with the numbered source sheet"},
+    "chapters": {"type": "array", "items": {"type": "object", "required": ["t", "title"], "additionalProperties": false,
+      "properties": {"t": {"$ref": "common.schema.json#/$defs/seconds"}, "title": {"$ref": "common.schema.json#/$defs/text"}}}},
+    "srt": {"$ref": "common.schema.json#/$defs/relPath"},
+    "ai_disclosure": {"type": "object", "required": ["altered_or_synthetic", "reason"], "additionalProperties": false,
+      "properties": {"altered_or_synthetic": {"type": "boolean"}, "reason": {"$ref": "common.schema.json#/$defs/text"}}}
+  }
+}

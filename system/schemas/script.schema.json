@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/script.schema.json",
+  "title": "02_story/script.json (generated from script.md by wd-validate convert; never edited by hand)",
+  "type": "object",
+  "required": ["video", "version", "locked", "sections", "stats"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "version": {"type": "integer", "minimum": 1},
+    "locked": {"type": "boolean"},
+    "sections": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "title", "blocks"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/sectionId"}, "title": {"$ref": "common.schema.json#/$defs/text"},
+        "blocks": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/block"}}}}},
+    "stats": {"type": "object", "required": ["words", "dialogue_share", "est_duration_s", "wpm_used"], "additionalProperties": false,
+      "properties": {"words": {"type": "integer", "minimum": 0}, "dialogue_share": {"type": "number", "minimum": 0, "maximum": 1},
+        "est_duration_s": {"$ref": "common.schema.json#/$defs/seconds"}, "wpm_used": {"type": "number", "exclusiveMinimum": 0}}}
+  },
+  "$defs": {
+    "block": {"type": "object", "required": ["id", "context", "where", "who", "intent", "recon", "hook", "lines"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/blockId"}, "context": {"$ref": "common.schema.json#/$defs/text"},
+        "where": {"$ref": "common.schema.json#/$defs/text"},
+        "who": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/characterId"}},
+        "intent": {"$ref": "common.schema.json#/$defs/text"}, "recon": {"type": "boolean"}, "hook": {"type": "boolean"},
+        "show": {"type": "array", "items": {"type": "object", "required": ["text", "facts"], "additionalProperties": false,
+          "properties": {"text": {"$ref": "common.schema.json#/$defs/text"}, "facts": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/factOrColourId"}}}}},
+        "sound": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/text"}},
+        "beats": {"type": "array", "items": {"type": "object", "required": ["line", "action"], "additionalProperties": false,
+          "properties": {"line": {"$ref": "common.schema.json#/$defs/lineId"}, "action": {"$ref": "common.schema.json#/$defs/text"}}}},
+        "lines": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/line"}}}},
+    "line": {"type": "object", "required": ["id", "speaker", "tone", "thought", "relaunch", "text", "facts", "keywords", "words"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/lineId"}, "speaker": {"$ref": "common.schema.json#/$defs/characterId"},
+        "tone": {"type": "string", "pattern": "^[a-z]+$", "description": "checked against system/config/script_rules.json (bible §7)"},
+        "thought": {"type": "boolean"}, "relaunch": {"type": "boolean"}, "text": {"$ref": "common.schema.json#/$defs/text"},
+        "facts": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/factOrColourId"}},
+        "keywords": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/text"}},
+        "words": {"type": "integer", "minimum": 1}}}
+  }
+}

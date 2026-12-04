@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/errors.schema.json",
+  "title": "one line of channel/errors.jsonl (producer): a published error and the trap rule it becomes",
+  "type": "object",
+  "required": ["date", "video", "what", "correction", "lesson", "trap_rule"],
+  "additionalProperties": false,
+  "properties": {
+    "date": {"$ref": "common.schema.json#/$defs/date"}, "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "fact": {"$ref": "common.schema.json#/$defs/factOrColourId"}, "what": {"$ref": "common.schema.json#/$defs/text"},
+    "correction": {"$ref": "common.schema.json#/$defs/text", "description": "where it was corrected: pinned comment, description"},
+    "lesson": {"$ref": "common.schema.json#/$defs/text"}, "trap_rule": {"$ref": "common.schema.json#/$defs/text", "description": "rule A1 applies from now on"}
+  }
+}

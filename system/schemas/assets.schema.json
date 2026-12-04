@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/assets.schema.json",
+  "title": "05_production/assets.json (owner A3; images made by Franco in the Gemini app)",
+  "type": "array",
+  "items": {"type": "object", "required": ["id", "kind", "purpose", "prompt_file", "status"], "additionalProperties": false,
+    "properties": {"id": {"$ref": "common.schema.json#/$defs/assetId"},
+      "kind": {"type": "string", "pattern": "^[a-z_]+$", "description": "background, sticker, prop, document…"},
+      "purpose": {"$ref": "common.schema.json#/$defs/text"}, "prompt_file": {"$ref": "common.schema.json#/$defs/relPath"},
+      "file": {"$ref": "common.schema.json#/$defs/relPath"}, "sha256": {"$ref": "common.schema.json#/$defs/sha256"},
+      "model_shown_in_app": {"type": "string"}, "date": {"$ref": "common.schema.json#/$defs/date"},
+      "refs": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/assetId"}},
+      "status": {"enum": ["requested", "received", "rejected", "locked"]},
+      "licence_ref": {"$ref": "common.schema.json#/$defs/licenceRef"}},
+    "if": {"properties": {"status": {"const": "locked"}}}, "then": {"required": ["file", "sha256", "date", "licence_ref", "model_shown_in_app"]}}
+}
