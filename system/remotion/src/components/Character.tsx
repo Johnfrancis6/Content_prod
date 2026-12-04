@@ -1,5 +1,5 @@
 import React from 'react';
-import {useStyle} from '../lib/style';
+import {useStyle, StyleCtx, Style} from '../lib/style';
 import {ellipsePath, smoothClosed, smoothOpen, rand} from '../lib/geom';
 import {Ink} from './Ink';
 
@@ -57,7 +57,21 @@ const ARMS: Record<Pose, {L: [number, number][]; R: [number, number][]; handsL?:
   think: {L: [[-4, 16], [-22, 90], [-6, 170]], R: [[0, 0], [74, 40], [-40, -128]], handsR: true},
 };
 
+// Characters keep the cast v2 line in every direction (D-30, Franco 2026-12-04):
+// clean black 10 px line, no wobble, no print offset, white face. Only colours of clothes/hair vary.
+export const CHARACTER_LINE = {ink: '#141414', lineW: 10, detailW: 8, wobble: 0, misreg: [0, 0] as [number, number], face: '#ffffff', faceShade: '#c4c4c4'};
+
 export const Character: React.FC<CharacterProps> = (p) => {
+  const base = useStyle();
+  const s: Style = {...base, ...CHARACTER_LINE};
+  return (
+    <StyleCtx.Provider value={s}>
+      <CharacterInner {...p} />
+    </StyleCtx.Provider>
+  );
+};
+
+const CharacterInner: React.FC<CharacterProps> = (p) => {
   const s = useStyle();
   const {x: cx, ground, scale = 1, pose = 'idle', mouth = 'smile', brows = 'neutral', look = 0, blink = false, tilt = 0, bob = 0, outfit = 'hoodie'} = p;
   const wardrobe = p.wardrobe ?? s.wardrobe;

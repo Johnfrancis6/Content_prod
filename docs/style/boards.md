@@ -15,6 +15,8 @@ Same scene in each direction: a founder in a small workshop points at a growth c
 | Bubbles (D-41) | white fill, black text, black hand line | same | same |
 | Mood it serves best | drama, night, failure, tension | clarity, explainer, growth | editorial, archive, history |
 
+Characters keep the cast v2 line in every direction (black 10 px, clean, `CHARACTER_LINE` in `Character.tsx`); the line rows below apply to backgrounds and graphics only.
+
 Revision 2 (D-41): hand-drawn fonts, every object slightly irregular (panels, curves, axes), speech and thought bubbles (`components/Bubble.tsx`).
 
 ## Readability check (PI6), measured 2026-12-04 (WCAG contrast ratio, computed from the hex values)
