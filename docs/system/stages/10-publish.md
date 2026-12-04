@@ -1,0 +1,47 @@
+# 10 Final check and publish package
+**Owner**: A5 (`wd-publish`) · **Franco**: uploads (A5 never publishes) · **Practice**: P11 (clearance report)
+
+## Goal
+Check the finished video against facts, rights and YouTube policy, then hand Franco a complete upload package.
+
+## Inputs
+All of the video's files and renders · `channel/licences.json` · bible §9–§10.
+
+## Outputs
+- `07_publish/clearance.json`: one line per check, `pass` / `warn` / `fail`, with evidence.
+- `07_publish/publish.json`: 2–3 titles, thumbnail (text set by code), description with the source sheet, chapters, AI disclosure.
+- `07_publish/subtitles.srt`, built from the exact line text and timing.
+- `07_publish/fingerprint.json`, then one line appended to `channel/fingerprints.jsonl`.
+
+## Checks (clearance)
+- Allegations are attributed.
+- No real-person likeness, thumbnail included.
+- Logos are used for identification only.
+- Primary documents are preferred over press screenshots.
+- Every third-party asset is in the register.
+- No financial advice and no expert persona.
+- Every on-screen fact matches `facts.json`.
+
+## Prohibited
+- Publishing.
+- Editing content (send notes instead).
+- Caricaturing a real person.
+
+## Done when (blocking)
+- `clearance.json` has no `fail`.
+- `publish.json` passes its schema.
+- Franco has the package.
+
+## After upload
+- A correction is made publicly (pinned comment and description) and logged in `channel/errors.jsonl` with the lesson learned, which becomes a trap rule for stage 01.
+- At day 7, Franco records the YouTube Studio figures in `evals.json`.
+
+## Evaluation
+| ID | Criterion | Threshold | Method |
+|---|---|---|---|
+| PU1 | Clearance | 0 `fail` | auto — blocking |
+| PU2 | Source sheet: sources cited on screen or in the script that appear in the description | 100 % | auto |
+| PU3 | Subtitles: cue start vs line start | within ± 0.2 s | auto (`.srt` vs `blocks.json`) |
+| PU4 | Packaging: the title and thumbnail promise what the hook delivers, with no clickbait beyond the facts | judge ≥ 3.5 / 5 | judge, rubric J-U |
+| PU5 | Audience at day 7: average percentage viewed | ≥ 35 % (starting guess, recalibrate after 5 videos) | Franco copies it from YouTube Studio |
+| PU6 | Published corrections within 30 days | 0 | `errors.jsonl` |

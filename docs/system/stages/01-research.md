@@ -1,0 +1,38 @@
+# 01 Research
+**Owner**: A1 (`wd-research`) · **Feeds**: 02, 03 · **Practice**: P10 (primary sources, public source sheet)
+
+## Goal
+Build the video's fact base and story dossier: timeline, actors, money flows, the disputed points, and a documented answer to "who paid?" ("unknown" is a valid answer).
+
+## Inputs
+`00_brief/brief.md` (Franco: subject and angle) · bible §8 (source rules) · `channel/errors.jsonl` (known traps).
+
+## Outputs
+`01_research/facts.json` · `01_research/dossier.md` · source copies in Drive `sources/`, each with its sha256 · calculation scripts `01_research/calc/F*.py`.
+
+## Tools
+- Measured reachable on 2026-12-04: SEC EDGAR (with full-text search and a declared User-Agent), XBRL companyfacts, FRED public CSV, ECB exchange rates, CourtListener API, archive.org availability API.
+- Web search.
+- Code for every calculation; the formula is stored with the fact.
+
+## Prohibited
+- Writing a fact from memory.
+- Citing a paid source that was not read in full.
+- Doing a calculation without code.
+- Writing script prose.
+- Judging an allegation (it is attributed, never ruled on).
+
+## Done when (blocking)
+- `facts.json` passes its schema.
+- Every `sensitive` fact has an exact quote, a locator and a hashed source copy.
+- `who_paid` holds an answer backed by fact ids, or `confidence: "unknown"`.
+- Stage 02 has left no `blocking` note open.
+
+## Evaluation (method details in `evaluation.md`)
+| ID | Criterion | Threshold | Method |
+|---|---|---|---|
+| R1 | Traceability: facts with source + locator; sensitive facts also with an exact quote | 100 % | auto (schema) — blocking |
+| R2 | Calculations reproduce: each `calc` script re-run gives the stored value | 100 % | auto — blocking |
+| R3 | Primary sources: share of the facts used in the script that come from a primary source | ≥ 60 % (starting guess) | auto, after stage 05 |
+| R4 | Fact-check correction rate: key facts marked `corrected` or `contested` by stage 02 | ≤ 10 % (starting guess) | auto, from `notes.json` |
+| R5 | Dossier usefulness for the writer (who paid, the turn, disputed points: all present and clear) | judge ≥ 3.5 / 5 | judge, rubric J-R |

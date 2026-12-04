@@ -1,0 +1,35 @@
+# 03 Plan and art direction
+**Owners**: A2 (plan) with A3 (art direction), working together from the first line (D-21) · **Feeds**: 04, 05 · **Practice**: P1, P8, P14, P3 (Braintrust round 1)
+
+## Goal
+Choose how this story will be told and shown:
+- the promise: title idea, thumbnail idea, what the viewer will understand;
+- the shape: structure device, hook type, point of view, ending;
+- the sections, each with the "who paid?" relaunch it carries;
+- the art direction: style notes on top of the channel base (D-30, D-32), image/code mix (D-14), colour script, cast needs.
+
+## Inputs
+`facts.json` (stage 02 may still be running: only non-sensitive facts can be relied on until then) · `dossier.md` · bible · `channel/fingerprints.jsonl` (to vary on purpose; no blocking rule, D-13) · Franco's brief.
+
+## Outputs
+- `02_story/plan.md`, with four mandatory headings: Promise · Shape · Sections · Art direction.
+- `02_story/colour_script.json` (A3).
+- Cast needs, as the first draft of the `story` section of `03_cast/cast.json` (A2).
+
+## Prohibited
+- Reusing a structure, palette or character from another channel (bible §9).
+- Writing script prose (stage 05).
+
+## Done when
+- `plan.md` has its four headings and passes its check.
+- The colour script covers every section.
+- Every Braintrust round-1 note is closed or refused with a reason.
+
+## Evaluation
+| ID | Criterion | Threshold | Method |
+|---|---|---|---|
+| P1 | Structure: the 4 headings are present; every section names its relaunch | 100 % | auto |
+| P2 | Variety: fields of the planned fingerprint that differ from each of the last 4 videos | ≥ 3 of 8 (information only, D-13) | auto vs `fingerprints.jsonl` |
+| P3 | Hook and promise strength: does the promise create a question the viewer wants answered, and does the hook pay it within 40 s? | judge ≥ 3.5 / 5 | judge, rubric J-P |
+| P4 | Braintrust round 1: notes written as problem → effect → cause | ≥ 3 notes, 100 % in that form | auto |
+| P5 | Colour script: sections with mood, key colour and light | 100 % | auto (schema) |
