@@ -38,3 +38,4 @@ Settled 2026-12-04: point 4 partly (D-13), point 5 choice a (D-14), point 6 (D-1
 - 2026-12-04 — Session 1 (architect): phases 0–3 written; decisions D-01…D-12; style probes (Flux images, Remotion v1 and v2). Handoff to a new session.
 - 2026-12-04 — Session 2: cast v2 probe (corpulence); Franco's answers recorded as D-13…D-16; bible v0.1 and phase 3 updated (per-video casting replaces the fixed troupe; mixed image+code system; variety rule removed).
 - 2026-12-04 — Session 2: remaining points settled (D-17…D-22); bible and phase 3 updated; awaiting phase 3 approval.
+- 2026-12-04 — Session 2: research on studio practices (`docs/research_studio_practices.md`, 14 practices, sources dated); mapping to Whose Dime proposed, awaiting Franco.
