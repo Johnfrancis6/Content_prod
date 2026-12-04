@@ -70,7 +70,7 @@ Feasibility probes run in parallel (phase-4 tests, D-29, D-31):
 | T2 Drive transfer (rclone) | A 50 MB WAV makes a round trip with the same sha256 in < 2 min | Drive connector for small files; Franco uploads large files by hand |
 | T3 Mixed image block (after the style session) | 20–30 s block in 1080p; Franco score ≥ 4/5; render time extrapolated to 12 min ≤ 1 h | More images and less code, or the reverse |
 
-## Third-party register (until `channel/licences.json` exists)
+## Third-party register (summary; the register in force is `channel/licences.json`, seeded 2026-12-04, which also lists the validator's Python libraries)
 | Item | Source | Licence / terms | Checked |
 |---|---|---|---|
 | Remotion 4.0.548 | remotion.dev | Free for individuals and companies of up to 3 people, commercial use included | read 2026-12-04 |

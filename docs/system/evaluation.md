@@ -26,7 +26,7 @@ Goal: to know, video after video, how good each stage and the whole system are. 
 - 4 = publishable
 - 5 = would show it as an example
 
-## Judge rubrics (anchors for 1 / 3 / 5)
+## Judge rubrics (anchors for 1 / 3 / 5; the judge loads them from `system/skills/wd-judge/rubrics/`, a test keeps the anchors identical)
 - **J-R, dossier** (R5):
   - 1: the answer to the central question is missing or unsourced;
   - 3: present, but the turning point or the disputed points are missing;
@@ -59,10 +59,10 @@ Goal: to know, video after video, how good each stage and the whole system are. 
   {"id": "T5r", "stage": "06", "value": 4, "threshold": ">=4", "pass": true, "method": "franco", "note": "clear answer, S04 slow", "date": "2026-12-09"}],
  "system": {"franco_minutes": 340, "gates_first_pass": 3, "gates_total": 4, "notes_open_at_gates": 0, "days_brief_to_upload": 4}}
 ```
-Only the latest result per criterion and version counts. History stays in Git.
+Only the latest result per criterion, version and method counts (Franco's blind calibration score of a judge criterion is kept beside the judge's). History stays in Git. Written only by `wd-validate video --write-evals` (auto) and `wd-validate record` (judge, Franco); `--record-only` keeps `pass: null` during the pilot.
 
 ## Scorecard (one screen, read in 2 minutes)
-The producer generates `views/scorecard.md` before each gate and at the end of the video:
+The producer generates `views/scorecard.md` (`wd-validate scorecard`) before each gate and at the end of the video:
 ```
 Whose Dime 001 — scorecard (2026-12-12)          BLOCKING: all pass ✔
 Stage           criteria  pass  below   worst item

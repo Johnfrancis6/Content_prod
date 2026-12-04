@@ -1,6 +1,6 @@
 # Exchanged files: tree, naming, formats
 
-Every format gets a JSON Schema in `system/schemas/` (written in the restructuring session). A file that fails its schema is refused before any handoff.
+Every format has a JSON Schema in `system/schemas/` (restructuring session, 2026-12-04). A file that fails its schema is refused before any handoff: `python3 system/bin/wd-validate video videos/NNN-slug` (schemas, links between files, blocking criteria; `--help` for the other commands).
 All examples below are **invented** to show the shape; they are not facts, and the slug is not the pilot. Every example passes its schema (checked by `system/tests/`); hashes are full 64-character values, never abbreviated.
 
 ## Tree
@@ -10,6 +10,7 @@ Content_prod/ (Git)
 ├── channel/ narrator/narrator.json (A4) · lexicon.tsv (A4) · licences.json (A5) · fingerprints.jsonl (A5) · errors.jsonl (producer)
 └── videos/NNN-slug/
     ├── state.json · notes.json · validations.json · media.json · evals.json   (producer)
+    ├── views/scorecard.md                                           (generated: wd-validate scorecard)
     ├── 00_brief/brief.md                                            (Franco)
     ├── 01_research/ facts.json · dossier.md · calc/ (A1) · counter_check.md (fact-check)
     ├── 02_story/ plan.md · script.md · script.json (A2) · ear_proposals.json (A4/A2) · colour_script.json (A3)
@@ -52,6 +53,7 @@ Times are in **seconds**, with 3 decimals, counted from the start of the video. 
  "money_flows": [{"id": "M01", "from": "Consortium", "to": "Shareholders", "amount_fact": "F012"}],
  "central_question": {"question": "How did a cheap ride become a $9bn bet?", "answer": "…", "facts": ["F012", "F031"], "confidence": "documented"}}
 ```
+Each `calc/Fnnn.py` uses the standard library only and prints the value as the **last line of stdout**; R2 reruns it and compares with `value` at the stored precision.
 `type`: fact · estimate · allegation · opinion. `status`: verified · contested. `risk`: normal · sensitive. Colour levels A–D: bible §4. `confidence`: documented · partial · unknown. `money_flows` is optional (only when money moving is part of the story, D-37).
 
 ## `script.md` (A2, master) → `script.json` (generated)
@@ -75,7 +77,9 @@ CH01 (irony): Sure. Cheap for who?
 - `{{…}}` marks a keyword to time (a few per video).
 - `> hook: yes` marks the block or blocks that form the hook.
 - Accepted tones (bible §7): `calm, tension, irony, reveal, hook, question`. The list can only change in the bible.
-- The converter **refuses** a file that has: an unknown tone; an unknown fact id; a figure without `[F…]`; a speaker missing from `cast.json`; a forbidden tag; dialogue spoken by a real person; a forbidden phrase.
+- The converter (`wd-validate convert`) **refuses** a file that has: an unknown tone; an unknown fact id; a figure without `[F…]`; a speaker missing from `cast.json`; a forbidden tag; dialogue spoken by a real person; a forbidden phrase. It also refuses a block without `where`, `who`, `intent`, `recon` or `hook`, a speaker absent from `who`, and any line that is neither `> field: value` nor a spoken line.
+- "Figure without `[F…]`" (S1, **starting point**): every **sentence** that holds a digit, `%` or a number word (million, billion…) cites at least one `[F…]` or `[C…]`. Names are not detected automatically.
+- Tones, line flags and forbidden phrases live in `system/config/script_rules.json`, a mirror of the bible that CI keeps in sync. Words per minute: 150, assumed until T1.
 
 ```json
 {"video": "001-example", "version": 7, "locked": false, "sections": [{"id": "S02", "title": "The cheap ride", "blocks": [{
@@ -89,7 +93,7 @@ CH01 (irony): Sure. Cheap for who?
 ```
 
 ## `plan.md` (A2 + A3): free text under four mandatory headings
-`## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending) · `## Sections` (one line each, with the relaunch it carries) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
+`## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending) · `## Sections` (one list line each, with the relaunch it carries: `- S02 · The cheap ride — relaunch: …`) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
 
 ## `colour_script.json` (A3)
 ```json
