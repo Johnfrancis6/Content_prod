@@ -58,7 +58,8 @@
   "closed_by": "A1",
   "resolution": "partly applied: F062 added (Nvidia's own account of the 2007 CUDA decision, SRC06 ¶22)",
   "evidence": "facts.json v2 (changes)",
-  "reason": "A primary source for the Nov 2006 CUDA launch is new research, out of stage 02 scope (brief: new facts are suggested, not added). F028 stays in the central question, whose answer already treats the CUDA→AI link as interpretation. Franco decides whether A1 researches it before the plan."
+  "reason": "A primary source for the Nov 2006 CUDA launch is new research, out of stage 02 scope (brief: new facts are suggested, not added). F028 stays in the central question, whose answer already treats the CUDA→AI link as interpretation. Franco decides whether A1 researches it before the plan.",
+  "franco": "Refusal upheld: the CUDA→AI link stays an interpretation; no new research (D-46)"
  },
  {
   "id": "N0005",
@@ -160,7 +161,11 @@
   "problem": "Not in facts v1: on 11 Nov 2026 Huang resigned as CEO (8-K); on 22 Nov 2026 the board reinstated him (8-K); on 4 Dec 2026 Nvidia filed an NT 10-Q. That notice says the board is investigating Huang's relationship with a former Megaspeed executive, policy violations, and whether export-control rules were broken, and reports material weaknesses in internal control.",
   "effect": "The story's ending and the China/export facts (F037–F041) may be out of date at publication; the matter is live and concerns a named living person (legal sensitivity).",
   "suspected_cause": "Events after the research date. Decision for Franco: include them (as allegations under investigation, via A1 then legal), end the story before Nov 2026 with an on-screen date, or wait for the 10-Q.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Franco: the story stops before November 2026; the video shows the date it stops at",
+  "evidence": "DECISIONS D-46",
+  "closed_by": "franco",
+  "franco": "Stop the story before Nov 2026 (D-46)"
  },
  {
   "id": "N0012",
