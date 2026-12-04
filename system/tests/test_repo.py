@@ -48,7 +48,7 @@ class RepoTests(unittest.TestCase):
     def test_every_folder_has_a_readme(self):
         for base in ("system", "channel", "videos"):
             for d in [REPO / base, *(p for p in (REPO / base).rglob("*") if p.is_dir())]:
-                if "__pycache__" in d.parts or d.name in ("fixtures",) or d.parent.name == "skills" or d.name == "rubrics" \
+                if "__pycache__" in d.parts or "node_modules" in d.parts or "out" in d.parts or d.name in ("fixtures",) or d.parent.name == "skills" or d.name == "rubrics" \
                         or d.name in ("wdlib", "bin", "config", "tests", "narrator"):
                     continue
                 with self.subTest(folder=str(d.relative_to(REPO))):

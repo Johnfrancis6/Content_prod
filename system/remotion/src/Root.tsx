@@ -1,0 +1,21 @@
+import React from 'react';
+import {Composition, continueRender, delayRender} from 'remotion';
+import {StyleBoardMotion, StyleBoardSheet, BOARD_FRAMES} from './boards/StyleBoard';
+import './fonts';
+
+// Wait for the embedded fonts before any frame is captured
+const fontHandle = delayRender('fonts');
+document.fonts.ready.then(() => continueRender(fontHandle));
+
+const ids = ['A', 'B', 'C'] as const;
+
+export const Root: React.FC = () => (
+  <>
+    {ids.map((id) => (
+      <Composition key={`m${id}`} id={`Board${id}`} component={StyleBoardMotion} defaultProps={{styleId: id}} durationInFrames={BOARD_FRAMES.total} fps={30} width={1920} height={1080} />
+    ))}
+    {ids.map((id) => (
+      <Composition key={`s${id}`} id={`Sheet${id}`} component={StyleBoardSheet} defaultProps={{styleId: id}} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+  </>
+);
