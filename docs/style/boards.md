@@ -1,6 +1,6 @@
 # Style boards — three candidate directions (style session, D-32)
 
-Status: **proposed, awaiting Franco's choice** (2026-12-04). Nothing here is decided until logged in `docs/DECISIONS.md`.
+Status (2026-12-04): **Lamp (A) validated as the default for now (D-43)**; the direction is chosen per video in a dedicated visual session, from the script and story. B and C stay as starting points.
 
 Same scene in each direction: a founder in a small workshop points at a growth curve; the title is the video's central question (D-38, no digits in free text, PI1); then a **silent beat** (D-40): text and chart leave, no voice, the camera pushes in slowly, the lamp dims, the character looks at the coin.
 
@@ -44,5 +44,8 @@ Common rules (bible §6, §9): no text, no letters, no numbers, no logo, no real
 - Growth curve + counter (`components/GrowthChart.tsx`): values only from props with a fact id (PI1), `data-fact` on every rendered figure.
 - Workshop background drawn in code (board stand-in for the Gemini image), lamp cone, coin.
 
-## Open after Franco's choice
-Remove the fonts of the two discarded directions from `package.json` and `channel/licences.json`; write the chosen direction into bible §6 (French first); reference sheets per element (background, data graphic, real-document highlight); timeline and org-chart components (D-37); silence-moment frames library (D-40).
+## Reference sheet (Lamp)
+`docs/previews/style_boards/referenceA.png`: character base (5 poses, bubbles), set + silent beat, timeline + org chart (`components/StoryGraphics.tsx`), real-document highlight. Measured 2026-12-04: still in ≈4.5 s (cached bundle). Each `Reference{A,B,C}` composition renders the same sheet in another direction.
+
+## Open
+Real Gemini backgrounds in the boards (probe T3, D-31); slot of the per-video visual session in the chain (stage 03/08 sessions); more silent-beat patterns (D-40) at stage 08; the sticker-on-Gemini cut-out.

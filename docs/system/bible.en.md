@@ -61,11 +61,10 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
   - **[decided D-22]** the final look is set by each video's art direction.
 - References are for inspiration only, never copied. Never reuse another channel's characters, sets, palette or packaging (Crayon Capital included).
 - **[starting point]** Whose Dime's own markers: characters cast for each video (D-15); **one accent colour reserved for figures** (counters, curves, highlights, flows); **the coin ("dime")** as a recurring object.
-- **[to define, style session D-32, before the first video]**:
-  - the drawing grammar (line, base proportions, mouths, eyebrows, poses);
-  - the base palette (the old cream-and-navy palette is excluded);
-  - title and body fonts (free licence, embedded with `@fontsource`);
-  - the accent colour.
+- **[decided D-32, D-41, D-43]** **Drawing grammar**: characters keep the clean cast v2 line (black `#141414`, 10 px, no wobble) in every direction; sets, panels and graphics use a slightly irregular hand line. Mouths: smile, grin, o, flat, frown, talk. Brows: neutral, raised, worried, angry, skeptic. Poses: idle, point, shrug, hips, think. Characters stand on the set with a floor shadow. Component: `system/remotion/src/components/Character.tsx`. Each video makes its character sheets at casting (D-15).
+- **[decided D-43]** **Visual direction per video**: one dedicated session per video, based on the script and the story, before production continues. Three starting points (`docs/style/boards.md`): **A Lamp** (dark workshop, warm lamp cone, amber figures `#ffb627`), **B Daylight** (light grey-blue, orange figures `#e84a10`, always on a panel), **C Print** (sage and terracotta, offset fills, cobalt figures `#2c5bff`). **Default for now: Lamp.** The old cream-and-navy palette stays excluded. Each video has its colour script.
+- **[decided D-41]** **Type**: artistic hand-drawn fonts, for text only, OFL, embedded with `@fontsource`: Caveat Brush, Kalam (titles), Shantell Sans (titles, body, bubbles). **Speech and thought bubbles: white fill, black text.**
+- **[decided, PI6]** **Readability**: contrast ≥ 3 for figures and graphics, ≥ 4.5 for body text (measured in `docs/style/boards.md`).
 - Generated images:
   - no readable text, no logo, no real person;
   - stickers are generated on a flat background for cut-out.

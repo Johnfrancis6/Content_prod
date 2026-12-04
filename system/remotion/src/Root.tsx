@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition, continueRender, delayRender} from 'remotion';
 import {StyleBoardMotion, StyleBoardSheet, BOARD_FRAMES} from './boards/StyleBoard';
+import {Reference} from './boards/Reference';
 import './fonts';
 
 // Wait for the embedded fonts before any frame is captured
@@ -16,6 +17,9 @@ export const Root: React.FC = () => (
     ))}
     {ids.map((id) => (
       <Composition key={`s${id}`} id={`Sheet${id}`} component={StyleBoardSheet} defaultProps={{styleId: id}} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {ids.map((id) => (
+      <Composition key={`r${id}`} id={`Reference${id}`} component={Reference} defaultProps={{styleId: id}} durationInFrames={1} fps={30} width={1920} height={1080} />
     ))}
   </>
 );

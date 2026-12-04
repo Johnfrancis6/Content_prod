@@ -7,6 +7,7 @@ Choose how this story will be told and shown:
 - the shape: structure device, hook type, point of view, ending;
 - the central question of this video (D-37, D-38), and the sections, each with the relaunch it carries;
 - the art direction: style notes on top of the channel base (D-30, D-32), image/code mix (D-14), colour script, cast needs.
+- **Franco visual session (D-43)**: once the script and story are set, a dedicated session per video where Franco chooses the visual aspects (direction A/B/C or a mix, palette, light, fonts, bubbles) before production continues. A3 prepares one summary image (D-42). Exact slot in the chain: decided at the stage 03 and 08 sessions.
 
 ## Inputs
 `facts.json` (stage 02 may still be running: only non-sensitive facts can be relied on until then) · `dossier.md` · bible · `channel/fingerprints.jsonl` (to vary on purpose; no blocking rule, D-13) · Franco's brief.

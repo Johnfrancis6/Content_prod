@@ -85,9 +85,10 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
   - **des personnages originaux, choisis par casting pour chaque vidéo** (D-15) : pas de troupe fixe ; jamais les personnages ni les décors récurrents d'une autre chaîne ;
   - **une couleur d'accent réservée aux chiffres** : compteurs, courbes, surlignages, flux ;
   - **la pièce (le « dime ») comme objet fil rouge**.
-- **[à définir, session de style D-32, avant la première vidéo]** La grammaire commune du dessin (trait, proportions de base, bouches, sourcils, poses). **Chaque vidéo** produit ensuite ses planches de personnages au casting (D-15).
-- **Palette** **[à définir]** : la palette crème et marine de l'ancien système est exclue. Une palette de base, plus la couleur d'accent, plus un « colour script » par vidéo (l'ambiance de chaque section, conçue à l'étape du plan).
-- **Typographie** **[à définir]** : une police de titre et une police de texte, sous licence libre, embarquées (`@fontsource`).
+- **[décidé D-32, D-41, D-43]** **Grammaire du dessin** : personnages au trait net de cast v2 (noir `#141414`, 10 px, sans irrégularité), dans toutes les directions ; décor, panneaux et graphiques au trait légèrement irrégulier. Bouches : sourire, grand sourire, « o », neutre, moue, parole. Sourcils : neutres, levés, inquiets, fâchés, sceptiques. Poses : repos, montre du doigt, haussement d'épaules, mains aux hanches, réfléchit. Le personnage est posé sur le décor avec une ombre au sol. Composant : `system/remotion/src/components/Character.tsx`. **Chaque vidéo** produit ses planches de personnages au casting (D-15).
+- **[décidé D-43]** **Direction visuelle par vidéo** : une session dédiée par vidéo, d'après le script et l'histoire, avant de poursuivre la production. Trois points de départ (`docs/style/boards.md`) : **A Lamp** (atelier sombre, cône de lampe chaud, chiffres ambre `#ffb627`), **B Daylight** (gris-bleu clair, chiffres orange `#e84a10`, toujours sur un panneau), **C Print** (sauge et terre cuite, aplats décalés, chiffres cobalt `#2c5bff`). **Par défaut pour le moment : Lamp.** La palette crème et marine de l'ancien système reste exclue. Chaque vidéo a son « colour script ».
+- **[décidé D-41]** **Typographie** : polices artistiques dessinées à la main, pour le texte seulement, sous licence OFL, embarquées (`@fontsource`) : Caveat Brush, Kalam (titres), Shantell Sans (titres, texte, bulles). **Bulles de dialogue et de pensée : fond blanc, texte noir.**
+- **[décidé, PI6]** **Lisibilité** : contraste ≥ 3 pour les chiffres et graphiques, ≥ 4,5 pour le texte courant (mesures dans `docs/style/boards.md`).
 - **Images générées** :
   - pas de texte lisible (les documents sont griffonnés, comme dans la référence) ;
   - pas de logo ;
