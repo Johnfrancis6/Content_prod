@@ -24,7 +24,7 @@ Phases 0–4 approved (D-23, D-26). **Cleanup & coherence session approved by Fr
 - Pilot subject: **Nvidia** (D-44), `videos/001-nvidia/` (brief, facts v1, dossier, 5 calc scripts, evals).
 - `system/bin/wd-research` + `system/wdlib/research.py` (standard library): EDGAR filings, XBRL annual values, fetch → cache `.cache/sources/` (git-ignored) → sha256, quote finder with locator, calc writer, `verify` (new criterion **R6**, quote fidelity, in the stage card). `wd-research` skill written (no longer a stub). 7 new tests; `wd-ci` **42 tests pass (measured 2026-12-04)**.
 - Fix: the R2 check failed when `wd-validate video` got a relative path (calc path doubled); paths are now resolved.
-- **Measured on 001-nvidia (2026-12-04)**: 60 facts, 20 sources (16 primary, 4 press); R1 100 %, R2 100 % (5/5), R6 100 %; K1 0 % (expected: stage 02 not run); R5 = 4/5 author self-score, record-only, independent judge pending.
+- **Measured on 001-nvidia (2026-12-04)**: 60 facts, 20 sources (17 primary, 3 press); R1 100 %, R2 100 % (5/5), R6 100 %; K1 0 % (expected: stage 02 not run); R5 = 4/5 author self-score, record-only, independent judge pending.
 
 ## Restructuring session (2026-12-04) — what exists now
 - `system/schemas/`: 22 JSON Schemas (draft 2020-12) + `common.schema.json`, one per format of `formats.md` and per channel file. **Measured 2026-12-04**: the 15 JSON examples of `formats.md` and `evaluation.md` pass (3 abbreviated hashes in `formats.md` replaced by full invented ones).
