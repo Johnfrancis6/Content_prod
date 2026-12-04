@@ -1,4 +1,4 @@
-"""The evals.json writer (evaluation.md > Storage). Only the latest result per criterion and version counts."""
+"""The evals.json writer (evaluation.md > Storage). Only the latest result per criterion, version and method counts."""
 import datetime as _dt
 import json
 from pathlib import Path
@@ -35,7 +35,8 @@ def record(video_dir, results, system=None):
     doc = load(video_dir)
     for r in results:
         r = {k: v for k, v in r.items() if k in FIELDS}
-        doc["results"] = [x for x in doc["results"] if not (x["id"] == r["id"] and x.get("version") == r.get("version"))]
+        same = lambda x: (x["id"], x.get("version"), x["method"]) == (r["id"], r.get("version"), r["method"])
+        doc["results"] = [x for x in doc["results"] if not same(x)]
         doc["results"].append(r)
     if system:
         doc.setdefault("system", {}).update(system)
@@ -47,8 +48,12 @@ def record(video_dir, results, system=None):
 
 
 def latest(doc):
-    """Latest result per criterion (last written wins)."""
-    out = {}
+    """Latest result per criterion (last written wins). A result made with the card's own method wins over a
+    calibration result (e.g. Franco's blind score of a judge criterion, evaluation.md > Judge calibration)."""
+    reg, out = registry(), {}
     for r in doc.get("results", []):
-        out[r["id"]] = r
+        own = reg.get(r["id"], {}).get("method", r["method"])
+        prev = out.get(r["id"])
+        if prev is None or r["method"] == own or prev["method"] != own:
+            out[r["id"]] = r
     return out

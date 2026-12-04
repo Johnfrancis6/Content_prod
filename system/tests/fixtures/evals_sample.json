@@ -1,0 +1,17 @@
+{"video": "001-example", "results": [
+ {"id": "R1", "stage": "01", "version": "facts v3", "value": 1.0, "threshold": "100 %", "pass": true, "method": "auto", "date": "2026-12-06"},
+ {"id": "R2", "stage": "01", "version": "facts v3", "value": 1.0, "threshold": "100 %", "pass": true, "method": "auto", "date": "2026-12-06"},
+ {"id": "R3", "stage": "01", "version": "facts v3", "value": 0.71, "threshold": "≥ 60 % (starting guess)", "pass": true, "method": "auto", "date": "2026-12-08"},
+ {"id": "R4", "stage": "01", "version": "facts v3", "value": 0.05, "threshold": "≤ 10 % (starting guess)", "pass": true, "method": "auto", "date": "2026-12-06"},
+ {"id": "R5", "stage": "01", "version": "facts v3", "value": 4, "threshold": "judge ≥ 3.5 / 5", "pass": true, "method": "judge", "evidence": ["F012, F031 answer the central question"], "date": "2026-12-06"},
+ {"id": "S1", "stage": "05", "version": "script v7", "value": 0, "threshold": "0", "pass": true, "method": "auto", "date": "2026-12-08"},
+ {"id": "S2", "stage": "05", "version": "script v7", "value": 0.17, "threshold": "10–25 % of running time", "pass": true, "method": "auto", "date": "2026-12-08"},
+ {"id": "S3", "stage": "05", "version": "script v7", "value": 12.5, "threshold": "tipping point ≤ 15 s; hook block ≤ 40 s", "pass": true, "method": "auto", "date": "2026-12-08"},
+ {"id": "S4", "stage": "05", "version": "script v7", "value": 74, "threshold": "≤ 90 s estimated", "pass": true, "method": "auto", "date": "2026-12-08"},
+ {"id": "S5", "stage": "05", "version": "script v7", "value": 23, "threshold": "≤ 20", "pass": false, "method": "auto", "note": "mean sentence 23 words", "date": "2026-12-08"},
+ {"id": "S6", "stage": "05", "version": "script v7", "value": 4, "threshold": "judge ≥ 3.5 / 5", "pass": true, "method": "judge", "evidence": ["L03.02.04: the relaunch lands", "S04 has no question at its end"], "date": "2026-12-08"},
+ {"id": "S6", "stage": "05", "version": "script v7", "value": 3.5, "threshold": "judge ≥ 3.5 / 5", "pass": true, "method": "franco", "note": "blind calibration score", "date": "2026-12-08"},
+ {"id": "T5r", "stage": "06", "value": 4, "threshold": "Franco ≥ 4 / 5 on each", "pass": true, "method": "franco", "note": "clear answer, S04 slow", "date": "2026-12-09"},
+ {"id": "PI1", "stage": "08", "value": 1.0, "threshold": "100 %", "pass": true, "method": "auto", "date": "2026-12-11"},
+ {"id": "SO1", "stage": "09", "value": -14.1, "threshold": "−14 LUFS ± 0.5 integrated; true peak < −1 dBTP", "pass": true, "method": "auto", "date": "2026-12-12"}],
+ "system": {"franco_minutes": 340, "gates_first_pass": 3, "gates_total": 4, "notes_open_at_gates": 0, "days_brief_to_upload": 4}}

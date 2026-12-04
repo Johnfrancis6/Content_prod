@@ -1,0 +1,9 @@
+[{"gate": "V1", "date": "2026-12-09", "verdict": "approved_with_notes", "versions": {"facts": 3, "script": 9, "storyreel": 2},
+  "franco_notes": ["S04 is slow"], "notes_decided": ["N0042"],
+  "scores": [{"criterion": "T5r", "value": 4, "note": "clear answer"}, {"criterion": "T5r", "value": 4, "note": "pull"}], "minutes": 75},
+ {"gate": "V2", "date": "2026-12-10", "verdict": "approved", "versions": {"audio": 1}, "franco_notes": [], "notes_decided": [],
+  "scores": [{"criterion": "VO4", "value": 4}], "minutes": 25},
+ {"gate": "V3a", "date": "2026-12-11", "verdict": "approved", "versions": {"picture": 2}, "franco_notes": [], "notes_decided": [],
+  "scores": [{"criterion": "PI6", "value": 3}], "minutes": 30},
+ {"gate": "V3b", "date": "2026-12-12", "verdict": "approved", "versions": {"mix": 1}, "franco_notes": [], "notes_decided": [],
+  "scores": [{"criterion": "SO5", "value": 4}], "minutes": 15}]

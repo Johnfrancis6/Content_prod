@@ -4,4 +4,4 @@
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
 python3 "$here/wd-validate" ci
-python3 -m unittest discover -s "$here/../tests" -t "$here/.." -q
+python3 -m unittest discover -s "$here/../tests"
