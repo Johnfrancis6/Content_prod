@@ -131,6 +131,27 @@ CH01 (irony): Sure. Cheap for who?
 - Severity: `blocking` (holds the gate; allowed only from fact-check, legal and validators) · `major` · `minor`.
 - Status: `open` · `closed` · `refused` (with a reason). Franco settles refused notes at the next gate.
 
+## `counter_check.md` (fact-check, stage 02)
+One entry per key fact (every `sensitive` fact + every fact of `central_question`), then the file-read log.
+```markdown
+# Counter-check · 001-example · facts v1
+> checker: wd-factcheck · date: 2026-12-05 · copies: drive pull, R6 clean
+
+## F012 · confirmed
+- reread: SRC01 p. 142 — value, unit, date and wording match the copy
+- search: (web) "consortium investment 2018 9.3 billion" → two outlets give $9.3bn; no contradiction
+- search: (SRC03) "consortium" → same amount in the 10-K
+- note: N0003 (minor) say "about $9 billion" on screen
+
+## Files read
+- CLAUDE.md
+- videos/001-example/01_research/facts.json
+```
+- Heading `## Fnnn · verdict`; verdict: `confirmed` · `corrected` (the fact needed a change, sent as a note) · `contested` (a serious source disagrees; the script must attribute both).
+- `- reread:` at least one (the source, the locator, what matches or not).
+- `- search:` at least one, written `query → what was found` (web, or another source copy named in brackets). **K2** counts the key facts with a verdict, a re-read and such a search, and checks the verdict matches `counter_check` in `facts.json` once A1 has written it.
+- `## Files read`: every file the checker opened in the session. **K3** = number of lines naming `dossier.md` (must be 0).
+
 ## `lines.json` and `blocks.json` (A4)
 ```json
 {"lines": [{"id": "L02.03.01", "speaker": "NARRATOR", "tone": "tension",

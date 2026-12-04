@@ -3,7 +3,8 @@
 Three layers, all reported with the file and the JSON path or line number:
 1. schemas (every JSON file has one, and sits where formats.md > Tree puts it);
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
-3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist.
+3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
+   plus the non-blocking automatic K2 K3 (counter_check.md).
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -15,6 +16,7 @@ import sys
 from pathlib import Path
 
 from . import convert as _convert
+from . import factcheck as _factcheck
 from . import schemas
 from .criteria import registry, stage_of
 from .paths import CHANNEL, REPO
@@ -327,6 +329,22 @@ def _blocking(folder, report, gate):
             if key:
                 res.append(_result("K1", round(1 - len(missing) / len(key), 3), not missing, fv,
                                    note=f"key facts without a verdict: {', '.join(missing)}" if missing else None))
+            # K2, K3: structure of counter_check.md (formats.md > counter_check.md)
+            cc = folder / "01_research" / "counter_check.md"
+            if cc.exists():
+                report.checked.append(report.rel(cc))
+                parsed = _factcheck.parse(cc.read_text(encoding="utf-8"))
+                for n, msg in parsed["errors"]:
+                    report.error(f"{report.rel(cc)}:{n}", msg)
+                for fid, e in parsed["entries"].items():
+                    if fid not in fact_map:
+                        report.error(f"{report.rel(cc)}:{e['line']}", f"{fid} is not a fact of facts.json")
+                value, bad = _factcheck.k2(facts, parsed)
+                res.append(_result("K2", value, not bad, fv, note="; ".join(bad) if bad else None))
+                reads, note = _factcheck.k3(parsed)
+                res.append(_result("K3", reads, reads == 0, note=note))
+            elif gate is not None and stage_of(gate) >= "02" and key:
+                res.append(_result("K2", 0.0, False, fv, note="01_research/counter_check.md is missing"))
     cast = d.get("cast.json")
     if cast:
         incomplete = [c["id"] for c in cast["characters"] if not all(k in c for k in ("story", "voice", "look"))]

@@ -27,6 +27,6 @@ The same as stage 01.
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
 | K1 | Coverage: key facts with a verdict | 100 % | auto — blocking |
-| K2 | Contradiction search: key facts with at least one logged search for a contradicting source | 100 % | auto (structure of `counter_check.md`) |
-| K3 | Independence: the session's file-read log does not include `dossier.md` | 0 reads | auto (session log) |
+| K2 | Contradiction search: key facts with a verdict, a source re-read and at least one logged search for a contradicting source | 100 % | auto (structure of `counter_check.md`, formats.md) |
+| K3 | Independence: the session's file-read log does not include `dossier.md` | 0 reads | auto (`## Files read` in `counter_check.md`) |
 | K4 | Escaped errors: published corrections traced to a key fact, per video | 0 | `errors.jsonl`, after publication |

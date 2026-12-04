@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Stage 02 fact-check tool (wd-factcheck). Reads facts.json and the source copies only, never dossier.md (K3).
+  keys VIDEO              list the key facts (sensitive + central question) with source, locator and current verdict
+  reread VIDEO Fnnn       print the paragraph(s) of the source copy holding the fact's quote, with neighbours
+  check VIDEO             K1, K2, K3 on the video (same as wd-validate video videos/VIDEO --gate 02)
+Contradiction searches use the stage-01 tools (wd-research find/filings/xbrl) and the web; log each one in counter_check.md.
+"""
+import argparse
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from wdlib import checks, factcheck as fc, research as r  # noqa: E402
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("keys"); p.add_argument("video")
+    p = sub.add_parser("reread"); p.add_argument("video"); p.add_argument("fact")
+    p.add_argument("--context", type=int, default=1)
+    p = sub.add_parser("check"); p.add_argument("video")
+    a = ap.parse_args()
+    if a.cmd == "keys":
+        keys = fc.key_facts(r.load_facts(a.video))
+        for f in keys:
+            print(f"{f['id']}  {f['type']:<10} {f['risk']:<9} {f['source']}  {f.get('counter_check') or '-':<9}  {f['claim'][:90]}")
+        print(f"{len(keys)} key fact(s)")
+    elif a.cmd == "reread":
+        fact = next(f for f in r.load_facts(a.video)["facts"] if f["id"] == a.fact)
+        hits = fc.reread(a.video, fact, a.context)
+        for n, text in hits:
+            print(f"[¶{n}] {text}\n")
+        if not hits:
+            print(f"{a.fact}: quote not found in {fact['source']} (no quote, or a calc/XBRL fact: re-read its inputs)")
+    elif a.cmd == "check":
+        rep = checks.validate_video(r.research_dir(a.video).parent, gate="02")
+        for x in rep.results:
+            if x["id"] in ("K1", "K2", "K3"):
+                print(f"{'pass' if x['pass'] else 'FAIL':<5} {x['id']} = {x['value']}  {x.get('note') or ''}")
+        return 1 if any(x["id"] in ("K1", "K2", "K3") and x["pass"] is False for x in rep.results) else 0
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
