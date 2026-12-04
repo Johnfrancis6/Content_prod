@@ -1,34 +1,34 @@
-# Bible de la chaîne Whose Dime — v1 (2026-12-04, finale pour la construction ; document vivant, D-20)
+# Bible de la chaîne Whose Dime — v1.1 (2026-12-04 ; document vivant, D-20)
 
-Document unique que tous les agents consultent. Rédigé en français pour Franco. La version de travail destinée aux agents sera traduite en anglais au moment de la construction.
+Version de Franco, en français. **Elle fait foi** : la version anglaise pour les agents, `docs/system/bible.en.md`, en est la traduction et se met à jour à chaque changement d'ici.
 **Principe (D-20)** : cette bible fixe les règles (sources, interdits, politique YouTube, narrateur). Les listes et banques qu'elle contient sont des **points de départ**, pas des modèles : le style, les composants et les formulations changent d'une vidéo à l'autre selon l'histoire, et la bible est réajustée en continu.
 
-Statut des éléments : **[décidé]** par Franco · **[proposé]** à valider · **[à définir]** en session de style ou sur la vidéo pilote.
+Statut des éléments : **[décidé]** par Franco · **[point de départ]** gardé tel quel et réajusté en continu (D-20) · **[à définir]** à la session de style (D-32) ou sur la vidéo pilote.
 
 ---
 
 ## 1. Mission et promesse
 - **[décidé]** Whose Dime raconte, sous forme d'histoires, comment les entreprises sont financées, valorisées, rachetées ou s'effondrent. Chaque vidéo répond à une question : **qui a payé ?**
-- **[proposé]** Promesse au spectateur : « tu comprendras où est allé l'argent, et ce sera la vérité, documents à l'appui ».
+- **[point de départ]** Promesse au spectateur : « tu comprendras où est allé l'argent, et ce sera la vérité, documents à l'appui ».
 - **[décidé]** Format : vidéos de 10 à 12 min en 16:9, en anglais. Pas de Shorts pour l'instant.
-- **[proposé]** Public : anglophone, curieux, sans formation financière. Tout terme technique est expliqué la première fois qu'il apparaît.
+- **[point de départ]** Public : anglophone, curieux, sans formation financière. Tout terme technique est expliqué la première fois qu'il apparaît.
 
 ## 2. La signature humaine visible
 C'est la protection contre la politique YouTube : l'évaluation porte sur la chaîne entière, et un contenu « interchangeable d'une vidéo à l'autre » n'est pas monétisé.
-- Des sources primaires **montrées à l'écran**, surlignées, à au moins **[proposé] 3 moments** par vidéo, et citées dans la description.
+- Des sources primaires **montrées à l'écran**, surlignées, à au moins **[point de départ] 3 moments** par vidéo, et citées dans la description.
 - Des graphiques de flux d'argent conçus pour chaque histoire.
 - Une structure, une accroche et une palette d'ambiance différentes d'une vidéo à l'autre (§5).
 - Les choix de Franco, visibles et datés : plan, script, audio et montage validés (journal de validation).
 
 ## 3. Le narrateur
 - **[décidé]** Une voix générée et fixe, l'identité sonore de la chaîne, distincte de toutes les voix de personnages.
-- **[proposé]** Caractère : un conteur curieux, précis, à l'humour sec, qui s'étonne avec le spectateur. Il suit l'argent comme un enquêteur suit une piste.
+- **[point de départ]** Caractère : un conteur curieux, précis, à l'humour sec, qui s'étonne avec le spectateur. Il suit l'argent comme un enquêteur suit une piste.
 - **Il ne fait jamais** (règle de politique YouTube, problème F1) :
   - donner un conseil d'investissement, une recommandation d'achat ou de vente, ou une prévision de rendement ;
   - se présenter comme expert, conseiller, analyste ou titulaire d'un diplôme ;
   - parler de sa propre vie (« when I worked at… ») ;
   - imiter une personne réelle.
-- **[proposé] Tournures interdites** (liste de départ, à enrichir à l'écoute) : « you should invest », « this stock will », « guaranteed », « as a financial expert », « smash that like button », « in today's video », « without further ado », « buckle up ».
+- **[point de départ] Tournures interdites** (liste de départ, à enrichir à l'écoute) : « you should invest », « this stock will », « guaranteed », « as a financial expert », « smash that like button », « in today's video », « without further ado », « buckle up ».
 - **[à définir]** Tournures signature : 3 au maximum, et chacune au plus une fois par vidéo. Choisies à l'écoute sur la vidéo pilote.
 - Interprétation : guide tenu par le son, construit à l'écoute à partir des tons de référence.
 
@@ -53,7 +53,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 
 ## 5. La structure et la variété
 - **Pas de gabarit.** La structure naît de la tension propre à chaque histoire. L'agent script justifie son choix dans le plan.
-- **Répertoire de procédés** (ce sont des outils à combiner, pas des modèles) **[proposé]** :
+- **Répertoire de procédés** (ce sont des outils à combiner, pas des modèles) **[point de départ]** :
   - chronologique ;
   - ouverture au cœur de l'action (in medias res) ;
   - à rebours (on part de l'effondrement) ;
@@ -72,18 +72,19 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
   - morceau de musique principal ;
   - gabarit de la miniature ;
   - forme du titre.
-- **[décidé D-13]** Pas de règle bloquante sur les 4 dernières vidéos. **[proposé]** L'empreinte reste tenue comme simple journal, pour que l'agent script voie ce qui a déjà été fait et varie de lui-même (la politique YouTube juge la chaîne entière).
-- **[décidé]** Une même intro ou outro est permise par YouTube. **[proposé]** Pas d'intro fixe ; un court motif sonore de fin suffit.
+- **[décidé D-13]** Pas de règle bloquante sur les 4 dernières vidéos. **[point de départ]** L'empreinte reste tenue comme simple journal, pour que l'agent script voie ce qui a déjà été fait et varie de lui-même (la politique YouTube juge la chaîne entière).
+- **[décidé]** Une même intro ou outro est permise par YouTube. **[point de départ]** Pas d'intro fixe ; un court motif sonore de fin suffit.
 
 ## 6. La charte visuelle
 - **[décidé D-14]** **Système mixte** : images Gemini (générées à la main par Franco) et code Remotion, dosés scène par scène avec la production. Exemples : décor en image et interface animée en code ; image servant de base à des dessins animés en code ; personnages en code. Condition : la qualité doit être au niveau.
-- **[décidé]** Personnages en **sticker** : des découpes posées sur les décors. Références : `inputs/style/sticker_reference_01.png` (inspirée de Crayon Capital) et `inputs/style/standing_reference_02.png` (personnage debout). **[décidé D-22]** Le rendu (corpulence, style) dépend du contexte de chaque vidéo et se fixe à sa direction artistique ; la corpulence de cast v2 sert de base pour l'instant. Essai Remotion le plus récent : `docs/previews/compare_cast_v2.png` (corpulence alignée sur la référence 02).
-- **[décidé 2026-12-04]** Franco écarte le rendu « sticker détouré avec liseré blanc ». Le style retenu est **proche de la référence** : cartoon dessiné à la main, grosse tête ronde, petits yeux en point, sourcils très expressifs, contours brun foncé irréguliers, aplats avec ombrage doux, éclairage dramatique (lampe, cône de lumière), documents griffonnés. Aperçu : `docs/previews/founder_v2.png`.
-- **Ce qui reste propre à Whose Dime** **[proposé]** :
+- **[décidé D-10, D-11]** Personnages en **sticker** : des découpes posées sur les décors, cartoon dessiné à la main, grosse tête ronde, petits yeux en point, documents griffonnés. Le « sticker détouré avec liseré blanc » est écarté.
+- **[décidé D-30]** **Style de base** : `inputs/style/standing_reference_02.png` et les proportions de cast v2 (tête = 1 ; corps 0,92 × 1,18 ; jambes 0,64), aperçu `docs/previews/compare_cast_v2.png`. Les traits de D-11 restent des **outils** : sourcils très expressifs, éclairage dramatique (lampe, cône de lumière chaude), surtout pour les décors (aperçu `docs/previews/founder_v2.png`). **[décidé D-22]** Le rendu final (corpulence, style) se fixe à la direction artistique de chaque vidéo.
+- Références d'inspiration seulement, jamais copiées : `inputs/style/sticker_reference_01.png` (inspirée de Crayon Capital) et `standing_reference_02.png`.
+- **Ce qui reste propre à Whose Dime** **[point de départ]** :
   - **des personnages originaux, choisis par casting pour chaque vidéo** (D-15) : pas de troupe fixe ; jamais les personnages ni les décors récurrents d'une autre chaîne ;
   - **une couleur réservée à l'argent** pour les flux, les compteurs et les surlignages ;
   - **la pièce (le « dime ») comme objet fil rouge**.
-- **[à définir]** En session de style : la grammaire commune du dessin (trait, proportions de base, bouches, sourcils, poses). **Chaque vidéo** produit ensuite ses planches de personnages au casting (D-15).
+- **[à définir, session de style D-32, avant la première vidéo]** La grammaire commune du dessin (trait, proportions de base, bouches, sourcils, poses). **Chaque vidéo** produit ensuite ses planches de personnages au casting (D-15).
 - **Palette** **[à définir]** : la palette crème et marine de l'ancien système est exclue. Une palette de base, plus la couleur argent, plus un « colour script » par vidéo (l'ambiance de chaque section, conçue à l'étape du plan).
 - **Typographie** **[à définir]** : une police de titre et une police de texte, sous licence libre, embarquées (`@fontsource`).
 - **Images générées** :
@@ -97,9 +98,9 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 ## 7. L'identité sonore
 - **[décidé]** Le narrateur (fixe) et les voix des personnages, choisies **au casting de chaque vidéo** (D-15), créées à partir d'échantillons ElevenLabs (offre payante), puis générées par Qwen3-TTS.
 - **[décidé D-24]** Pas d'audition : pour chaque personnage, l'agent son rédige une **fiche de style de voix** (genre, âge, accent, timbre, débit, mots clés de recherche ElevenLabs, phrase d'échantillon). Franco cherche la voix sur ElevenLabs et génère l'échantillon. Le narrateur a sa propre bibliothèque de clips de tons, fixe pour la chaîne.
-- **[proposé]** 6 tons de référence pour chaque voix : `calm, tension, irony, reveal, hook, question`. Cette liste est la seule acceptée.
-- **[proposé]** Un motif sonore « pièce qui tombe » sur la résolution de « qui a payé ? ». Une palette de bruitages : papier, pièces, tampons, téléphone, clavier.
-- **[proposé]** La musique vient de la bibliothèque audio de YouTube, sans attribution requise. Elle est choisie pour chaque histoire, et le même morceau n'est jamais principal deux vidéos de suite.
+- **[point de départ]** 6 tons de référence pour chaque voix : `calm, tension, irony, reveal, hook, question`. À tout moment, le convertisseur n'accepte que la liste en vigueur ; elle ne change que dans cette bible (D-20).
+- **[point de départ]** Un motif sonore « pièce qui tombe » sur la résolution de « qui a payé ? ». Une palette de bruitages : papier, pièces, tampons, téléphone, clavier.
+- **[point de départ]** La musique vient de la bibliothèque audio de YouTube, sans attribution requise. Elle est choisie pour chaque histoire, et le même morceau n'est jamais principal deux vidéos de suite. **[décidé D-33]** Présélection de 3 à 5 morceaux permise dès V1, placement et mixage après l'image verrouillée.
 - **Niveaux** : voix vers −16 LUFS ; mixage final à −14 LUFS intégré, avec des crêtes réelles sous −1 dBTP.
 
 ## 8. Les règles de sources
@@ -130,7 +131,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 ## 10. La déclaration du contenu IA
 - La déclaration est obligatoire pour un contenu réaliste qui montre un événement qui n'a pas eu lieu, ou une personne réelle. Ces deux cas sont exclus par les interdits.
 - Les personnages en sticker ne sont pas réalistes : ils ne demandent pas de déclaration.
-- **[proposé]** Cocher la case « contenu modifié ou généré » dans YouTube Studio dès qu'il y a un doute. La politique officielle précise que cette déclaration ne limite ni l'audience ni la monétisation.
+- **[point de départ]** Cocher la case « contenu modifié ou généré » dans YouTube Studio dès qu'il y a un doute. La politique officielle précise que cette déclaration ne limite ni l'audience ni la monétisation.
 - La page « À propos » de la chaîne explique comment chaque vidéo est faite : recherche documentaire, script, validation humaine, voix et images générées.
 
 ## 11. Méthode de travail (D-23, pratiques de studio)
@@ -139,7 +140,8 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - **Braintrust** : une relecture critique indépendante, qui décrit des problèmes sans imposer de solution.
 - Relecture juridique dès le story reel, puis contrôle final.
 - Chaque remarque est suivie jusqu'à sa clôture (`notes.json`) ; l'image est verrouillée avant le son.
-- Détail : `docs/research_studio_practices.md` et `docs/phase4_specification.md`.
+- Détail : `docs/system/` (vue d'ensemble, fiches d'étape, évaluation D-28) ; recherche d'origine : `docs/archive/research_studio_practices.md`.
 
 ## Journal de la bible
 - 2026-12-04 — v1 : casting par vidéo (D-15, D-24), système mixte (D-14), listes = points de départ (D-20), méthode de studio (D-23).
+- 2026-12-04 — v1.1 (nettoyage) : « [point de départ] » devient « [point de départ] » (D-20) ; style de base D-30 ; session de style D-32 ; présélection musicale D-33 ; version anglaise `docs/system/bible.en.md`.
