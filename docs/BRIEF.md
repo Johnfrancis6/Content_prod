@@ -1,35 +1,23 @@
-# Brief — Architect session: rebuild the Whose Dime production pipeline
+# Brief — the architect mission (done) and what it produced
 
-## Purpose
-Design, from scratch, the production system of the YouTube channel **Whose Dime** (English, faceless, corporate finance told as stories, thread: "who paid?"). The previous pipeline produced monotone scripts and voice, no sound, uncalibrated zooms, no shot/focal management, inconsistent visuals, and never finished a video (≈15 h spent on video 1 "Uber", no final edit). The new system must fix this (see `docs/phase0_bilan.md`), not retouch the old one. Old technical choices are not constraints.
+**Mission (2026-12-04):** design the production system of **Whose Dime** from scratch. Whose Dime is an English, faceless channel that tells corporate-finance stories along one thread: "who paid?".
+The old pipeline produced monotone scripts and voice, no sound, unmotivated zooms and inconsistent visuals, and it never finished a video: about 15 h were spent on "Uber" with no final edit (`docs/archive/phase0_bilan.md`).
 
-## Channel facts (decided by Franco)
-- 10–12 min videos, 16:9, **English only** at launch; **no Shorts** for now; dubbing into other languages maybe later.
-- Target cadence: **2 long videos per week**. Budget **0 €**, except a **paid ElevenLabs plan** for voice samples.
-- Narrator: a **generated** voice, distinct from the character voices. All voices: ElevenLabs samples → final generation by **Qwen3-TTS** (no fine-tuning) on free Colab, launched by Franco.
-- Images: generated **by hand** by Franco in the Gemini app from calibrated prompts, no cap on count. Animations: Remotion.
-- Human validations: **script, audio, production**.
-- Reference for pace and variety: Crayon Capital, inspiration only, never copy.
+## Channel facts decided by Franco
+- 10–12 min videos in 16:9, English only (D-01), no Shorts (D-09), 2 videos a week.
+- Budget 0 €, except a paid ElevenLabs plan (D-03, D-05).
+- Generated narrator; every voice comes from ElevenLabs samples, then Qwen3-TTS on free Colab, launched by Franco (D-06).
+- Images are made by hand in the Gemini app from calibrated prompts (D-02); animation is done in Remotion; images and code are mixed (D-14).
+- Three human validations: script, audio, production (D-04).
+- Crayon Capital is inspiration only, never copied.
 
-## Main constraint: YouTube "inauthentic content" policy
-No templated or mass-produced content, no AI persona of a financial expert, never a realistic AI image of real executives. Protection = visible human signature: primary sources shown and cited, original money-flow graphics, structures that vary from video to video. Official pages read 2026-12-04: support.google.com/youtube/answer/1311392 and /14328491 (details in `docs/phase2_incoherences.md` §F).
+## Main constraint
+YouTube's "inauthentic content" policy: no templated content, no AI financial-expert persona, no realistic AI image of a real person. Our protection is a visible human signature (bible §2). Policy pages read on 2026-12-04: support.google.com/youtube/answer/1311392 and /14328491.
 
-## The mission, in five phases (stop for Franco's approval after each)
-- **Phase 0, review the old pipeline**: done (`docs/phase0_bilan.md`).
-- **Phase 1, read and summarize the four stage briefs** (research, script, sound, production; `inputs/`): done (`docs/phase1_synthese.md`).
-- **Phase 2, detect inconsistencies**, rated blocking / important / minor with quotes: done (`docs/phase2_incoherences.md`).
-- **Phase 3, recommended solutions + channel bible**: proposal written (`docs/phase3_solutions.md`, `docs/bible.md`); **open points remain** (see `docs/STATE.md`).
-- **Phase 4, specification** (the reference for construction), once Franco has settled phase 3:
-  1. final list of agents: role, inputs, outputs, tools, prohibitions, "done" criteria for each;
-  2. the channel bible (final);
-  3. the shared video folder: tree and file names;
-  4. exact formats of exchanged files (fact base, annotated script, scene/shot file, audio block timing, events timeline…), with an example of each;
-  5. orchestration: who triggers what, what runs in parallel, human validations, what happens when a step fails or a fact changes mid-way;
-  6. language and dubbing handling (English only now; what stays translatable);
-  7. what becomes a skill, and the construction order, starting with a first test on a pilot video (first test = least-proven link).
+## What the mission produced
+- Phases 0–4 (review, synthesis, inconsistencies, solutions, specification): done and approved (D-23, D-26), archived in `docs/archive/`.
+- Cleanup (D-29): the living reference is `docs/system/` plus `docs/bible.md`.
+- Next: the sessions listed in `docs/STATE.md` (D-29, D-32).
 
 ## Rules
-- Answer Franco in French. Build nothing before phase 4 is approved explicitly.
-- Verify tools and models (web or environment test) before claiming they exist or work.
-- One recommended solution per problem; give an alternative only when the choice truly belongs to Franco.
-- Never propose dropping one of Franco's choices without asking him.
+One recommended solution per problem; an alternative only when the choice truly belongs to Franco. Verify before claiming. Build only what the current session's brief allows.

@@ -41,6 +41,12 @@ Kinds: **C** contradiction · **O** obsolete · **D** duplicate · **V** vague /
 | A30 | C | phase4 §7.2 test 3 | Test 3 (mixed image block) is not in D-29's list of parallel probes (only 1 and 2) | D-29 silent on test 3 | resolved by Franco on 2026-12-04 (Q2, D-31) |
 | A31 | V | phase4 §5.4 "Braintrust… Franco tranche" vs §1.7 | Braintrust notes have no severity rule → can block nothing or everything | P3 (no decision power) + principle 7 (blocking only on facts/tech) | **I**: Braintrust notes are `major`/`minor` only, never `blocking` → resolved by D-23 |
 | A32 | V | phase4 principle 7 vs D-28 | Do evaluation scores block a gate? | phase0 "à garder" #2 + principle 7: blocking only on facts and technique | **I**: automatic fact/tech checks block; quality scores inform and are calibrated → resolved by D-28 + phase0 |
+| A33 | I | overview, evaluation | Judge scoring needs an owner that is independent of the authors | D-28, P3 | **I**: new skill `wd-judge`, run as a separate session → resolved by D-28 |
+| A34 | I | formats (script syntax) | S3/S4 (hook timing, relaunch rhythm) can't be measured without markers | D-28 | **I**: block header `> hook: yes` and line flag `relaunch` → resolved by D-28 |
+| A35 | I | formats (`lines.json`, `blocks.json`, `mix.json`, `cast.json`) | Fields needed by the criteria are missing | D-28 | **I**: `wer` (replaces `whisper_match`), block `lufs`, `skipped[]` events with a reason, voice `fallback` → resolved by D-28 |
+| A36 | I | formats (`notes.json`) | Who may raise `blocking` notes was undefined | principle 6, D-34 | **I**: only fact-check, legal and validators → resolved by D-34 |
+| A37 | C | bible.md §9 (item 9 struck through) vs bible.en.md §9 | Numbering differs (the French version keeps the struck item; the English one merges it) | D-13 | resolved by D-13 (French wins; numbers are not cross-referenced) |
+| A38 | O | STATE.md rclone section, line "record as measured in STATE and phase4 §7.2" | phase 4 is archived; probe results now go to STATE and overview.md T2 | D-36 | resolved by D-36 — left untouched (section owned by the parallel rclone session, per brief) |
 
 ## B. Archived documents (moved to `docs/archive/`, kept as history, not reference)
 
@@ -79,6 +85,31 @@ Asked in chat on 2026-12-04; Franco answered the same day: "OK pour tout", with 
 | Q6 | A25, A26 | Add a short "→ see D-14/D-22" / "→ confirmed by D-20" note to D-12 and D-13, without changing their text | OK (D-35) |
 | Q7 | archive scope | Archive phase 0–3 docs **and** `research_studio_practices.md` (its conclusions are in D-23 and the stage cards, which cite P1–P14); leave `inputs/` in place, marked historical | OK (D-36; phase 4 is archived too, as it is fully split into `docs/system/`) |
 
-## D. Checks made against DECISIONS.md (filled at the end of the session)
+## D. Checks made against DECISIONS.md (2026-12-04)
 
-(pending)
+Method: each decision was compared with the living documents (CLAUDE, BRIEF, STATE, DECISIONS, bible, bible.en, `docs/system/**`, `docs/briefs/`). Banned leftovers were also searched with grep: `Shorts`, `troupe`, `Whose Dime/`, `[proposé]`, `phase 5`, `least-proven`, links to the archived phases, `good|clean|natural`. Every hit left is consistent (e.g. "no Shorts", "no fixed troupe").
+
+| D | Reflected in | OK |
+|---|---|---|
+| D-01, D-09 | overview Purpose; bible §1 | ✔ |
+| D-02, D-14 | stage 08 image loop; bible §6 | ✔ |
+| D-03, D-05, D-18 | overview Purpose + third-party table | ✔ |
+| D-04 | overview gates (V1, V2, V3a+V3b) | ✔ |
+| D-06, D-24 | stage 04; bible §3, §7 | ✔ |
+| D-07 | stage 07 (blocks timed; keywords only) | ✔ |
+| D-08, D-33 | stage 09; stage 06 (shortlist); bible §7 | ✔ |
+| D-10, D-11, D-22, D-30 | bible §6 (FR and EN) | ✔ |
+| D-12, D-13 | notes added (D-35); stage 03 P2 is information only | ✔ |
+| D-15 | stage 04 (no troupe) | ✔ |
+| D-16, D-23 | overview roles (P1–P14); orchestration notes loop | ✔ |
+| D-17, D-25 | overview "Where files live"; formats tree (`WhoseDime/`) | ✔ |
+| D-19 | stage 05 S2, prohibitions | ✔ |
+| D-20 | bible statuses `[point de départ]`; tones rule | ✔ |
+| D-21 | stage 03 (A2 + A3 from the first line) | ✔ |
+| D-26 | content of the archived phase 4 fully carried into `docs/system/` (§1→stages, §3–4→formats, §5→orchestration, §7.2→overview probes, §8→overview table, §9→STATE) | ✔ |
+| D-27 | CLAUDE; restructuring brief (out of scope: old skills) | ✔ |
+| D-28, D-34 | evaluation.md; one Evaluation table per stage card; Franco scores only at gates (6 per video) | ✔ |
+| D-29, D-31, D-32 | STATE session order; CLAUDE rules; overview Sessions | ✔ |
+| D-36 | `docs/archive/` + README; `inputs/README.md` | ✔ |
+
+**Line count** (`wc -l`, archive and this register excluded): the baseline at `489f6c1` was 2,185 lines (CLAUDE.md + every `docs/**/*.md`). The living documents now total 1,276 lines = **58 %** (target ≤ 60 %).
