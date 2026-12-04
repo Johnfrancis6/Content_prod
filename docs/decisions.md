@@ -1,0 +1,14 @@
+# Décisions de Franco — journal
+
+| # | Date | Décision | Problèmes réglés |
+|---|---|---|---|
+| D-01 | 2026-12-04 | Lancement en anglais seul ; le français est mis de côté (les doublages restent prévus plus tard) | C3, A6 en partie |
+| D-02 | 2026-12-04 | Pas de plafond sur le nombre d'images : Franco les génère à la main dans Gemini, à partir de prompts calibrés | — |
+| D-03 | 2026-12-04 | Budget de 0 € pour les outils, sauf ElevenLabs (D-05) | — |
+| D-04 | 2026-12-04 | Validations humaines : script, audio, production | D9 en partie |
+| D-05 | 2026-12-04 | ElevenLabs en **offre payante**, pour générer les échantillons de voix seulement ; la narration finale est produite par Qwen3-TTS | F2 (conditions à vérifier) |
+| D-06 | 2026-12-04 | Narrateur distinct des autres voix ; toutes les voix viennent d'échantillons ElevenLabs puis de Qwen (à confirmer : narrateur généré, et non la voix de Franco) | D1 |
+| D-07 | 2026-12-04 | Audio produit **par blocs** (un bloc = un contexte précis, par exemple « discussion avec le maire »), chaque bloc horodaté. **Pas d'alignement forcé** ni de minutage au mot. | A4, E4 |
+| D-08 | 2026-12-04 | Bruitages, ambiances et musique ajoutés **après** la production, lors d'un assemblage final, pour laisser la production libre | C1 |
+| D-09 | 2026-12-04 | **Pas de Shorts** pour le moment | B4, 9:16 |
+| D-10 | 2026-12-04 | Personnages en sticker : image de style de référence partagée (dessin cartoon, contours sombres irréguliers, aplats, ombrage doux, tête ronde, bras fins, éclairage en cône, documents au texte illisible) ; origine de l'image à confirmer | D4 en partie |
