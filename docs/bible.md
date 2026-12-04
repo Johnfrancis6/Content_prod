@@ -1,0 +1,131 @@
+# Bible de la chaîne Whose Dime — v0 (brouillon, 2026-12-04)
+
+Document unique que tous les agents consultent. Rédigé en français pour Franco. La version de travail destinée aux agents sera traduite en anglais au moment de la construction.
+Statut des éléments : **[décidé]** par Franco · **[proposé]** à valider · **[à définir]** en session de style ou sur la vidéo pilote.
+
+---
+
+## 1. Mission et promesse
+- **[décidé]** Whose Dime raconte, sous forme d'histoires, comment les entreprises sont financées, valorisées, rachetées ou s'effondrent. Chaque vidéo répond à une question : **qui a payé ?**
+- **[proposé]** Promesse au spectateur : « tu comprendras où est allé l'argent, et ce sera la vérité, documents à l'appui ».
+- **[décidé]** Format : vidéos de 10 à 12 min en 16:9, en anglais. Pas de Shorts pour l'instant.
+- **[proposé]** Public : anglophone, curieux, sans formation financière. Tout terme technique est expliqué la première fois qu'il apparaît.
+
+## 2. La signature humaine visible
+C'est la protection contre la politique YouTube : l'évaluation porte sur la chaîne entière, et un contenu « interchangeable d'une vidéo à l'autre » n'est pas monétisé.
+- Des sources primaires **montrées à l'écran**, surlignées, à au moins **[proposé] 3 moments** par vidéo, et citées dans la description.
+- Des graphiques de flux d'argent conçus pour chaque histoire.
+- Une structure, une accroche et une palette d'ambiance différentes d'une vidéo à l'autre (§5).
+- Les choix de Franco, visibles et datés : plan, script, audio et montage validés (journal de validation).
+
+## 3. Le narrateur
+- **[décidé]** Une voix générée et fixe, l'identité sonore de la chaîne, distincte de toutes les voix de personnages.
+- **[proposé]** Caractère : un conteur curieux, précis, à l'humour sec, qui s'étonne avec le spectateur. Il suit l'argent comme un enquêteur suit une piste.
+- **Il ne fait jamais** (règle de politique YouTube, problème F1) :
+  - donner un conseil d'investissement, une recommandation d'achat ou de vente, ou une prévision de rendement ;
+  - se présenter comme expert, conseiller, analyste ou titulaire d'un diplôme ;
+  - parler de sa propre vie (« when I worked at… ») ;
+  - imiter une personne réelle.
+- **[proposé] Tournures interdites** (liste de départ, à enrichir à l'écoute) : « you should invest », « this stock will », « guaranteed », « as a financial expert », « smash that like button », « in today's video », « without further ado », « buckle up ».
+- **[à définir]** Tournures signature : 3 au maximum, et chacune au plus une fois par vidéo. Choisies à l'écoute sur la vidéo pilote.
+- Interprétation : guide tenu par le son, construit à l'écoute à partir des tons de référence.
+
+## 4. L'écriture
+- **Écrire pour l'oreille** : la vidéo doit se comprendre sans l'image. Un seul chiffre par phrase, rendu concret (« enough to pay every teacher in Ohio for a year »).
+- **[à définir sur la vidéo pilote]** Longueur des phrases, débit (mots par minute mesurés sur Qwen en anglais), plafond de chiffres par vidéo.
+- **Accroche** : point de bascule avant 15 s, accroche complète en 40 s au plus. Pas de salutation. Le type change à chaque vidéo. Elle tient la promesse du titre et de la miniature.
+- **Relances** : une toutes les 60 à 90 s (nouvelle question, retournement, révélation, changement de point de vue).
+- **Le fil « qui a payé ? »** est posé dans l'accroche, entretenu par les relances, résolu à la fin. Le payeur peut surprendre.
+- **Dialogue** : **[proposé]** 10 à 25 % du temps. Il est confié à des **archétypes** (le fondateur, la banquière, le retraité dont le fonds de pension a payé…), ne porte aucun chiffre sourcé, et chaque scène reconstituée est signalée à l'écran.
+- **Personnes réelles** : elles ne parlent qu'à travers leurs **citations documentées**, lues par le narrateur avec un changement de ton. Pas de dialogue inventé pour elles.
+- **Banque de formulations de l'incertitude** **[proposé, à valider par Franco]** :
+
+| Niveau | Ce que c'est | Exemples de formulation |
+|---|---|---|
+| Fait (`F`, verified) | Documenté, source primaire ou deux sources de référence | formulation directe |
+| Allégation (`F`, allegation) | Affirmé par une partie, non jugé | « according to the lawsuit… », « the SEC alleged… », « prosecutors claimed… » |
+| Couleur A | Documenté (pièce de procès, témoignage sous serment) | « in an email later shown in court… » |
+| Couleur B | Presse de référence, sources anonymes | « people close to the deal told the Journal… » |
+| Couleur C | Rumeur dont la circulation est documentée | « word on the Street was… », « the rumor in the trading pits… » |
+| Couleur D | Légende, démentie ou non sourcée | « legend has it… except the paperwork tells a different story » |
+
+## 5. La structure et la variété
+- **Pas de gabarit.** La structure naît de la tension propre à chaque histoire. L'agent script justifie son choix dans le plan.
+- **Répertoire de procédés** (ce sont des outils à combiner, pas des modèles) **[proposé]** :
+  - chronologique ;
+  - ouverture au cœur de l'action (in medias res) ;
+  - à rebours (on part de l'effondrement) ;
+  - suivre un seul dollar ;
+  - deux camps face à face ;
+  - enquête menée par une question ;
+  - compte à rebours ;
+  - un objet qui traverse l'histoire ;
+  - le point de vue du payeur.
+- **Empreinte d'une vidéo** (`fingerprint.json`) :
+  - type d'accroche ;
+  - procédé principal ;
+  - point de vue ;
+  - type de fin ;
+  - palette d'ambiance dominante ;
+  - morceau de musique principal ;
+  - gabarit de la miniature ;
+  - forme du titre.
+- **Règle** : aucune combinaison « accroche + procédé + fin » ne reprend celle d'une des **4 dernières vidéos**, et au moins 3 dimensions changent par rapport à la vidéo précédente. Contrôle à V1 (sur le plan) et avant la mise en ligne.
+- **[décidé]** Une même intro ou outro est permise par YouTube. **[proposé]** Pas d'intro fixe ; un court motif sonore de fin suffit.
+
+## 6. La charte visuelle
+- **[décidé]** Combinaison de Remotion (données, documents, flux, caméra, compositing) et d'images Gemini générées à la main par Franco (décors, personnages, objets).
+- **[décidé]** Personnages en **sticker**. La référence `inputs/style/sticker_reference_01.png` est **inspirée de Crayon Capital** : on garde l'esprit, **pas les traits**.
+- **Ce qui doit distinguer Whose Dime** **[proposé, à figer en session de style]** :
+  - **un vrai rendu sticker** : découpe avec un liseré blanc et une ombre portée légère. Le personnage semble collé sur le décor, et ce contraste devient la signature ;
+  - **une silhouette propre** : proportions, forme de la tête et mains différentes de la référence. Pas la combinaison « tête parfaitement ronde + bras en fil » ;
+  - **des personnages articulés** par pièces (tête, buste, bras, mains, bouche en 3 ou 4 formes, sourcils), animés dans Remotion. Les poses supplémentaires sont générées par Franco ;
+  - **une couleur réservée à l'argent** : une seule teinte signal pour tout ce qui est argent, dette ou paiement (flux, compteurs, surlignages de documents), jamais employée ailleurs. Elle relie toutes les vidéos ;
+  - **un objet fil rouge** : la pièce (le « dime ») qui voyage d'un payeur à l'autre. C'est elle qui porte visuellement la question « qui a payé ? ».
+- **Palette** **[à définir]** : la palette crème et marine de l'ancien système est exclue. Une palette de base, plus la couleur argent, plus un « colour script » par vidéo (l'ambiance de chaque section, conçue à l'étape du plan).
+- **Typographie** **[à définir]** : une police de titre et une police de texte, sous licence libre, embarquées (`@fontsource`).
+- **Images générées** :
+  - pas de texte lisible (les documents sont griffonnés, comme dans la référence) ;
+  - pas de logo ;
+  - pas de personne réelle ;
+  - les stickers sont générés sur un fond uni pour le détourage.
+- **Caméra** : chaque mouvement a une raison (émotion, révélation, contexte). Les valeurs de plan et le mouvement sont choisis au découpage par la production, d'après l'intention du bloc. On tient sur un plan après chaque impact. Les flux d'argent vont toujours dans le même sens à l'écran au sein d'une vidéo.
+- **Documents réels** : de vrais documents primaires (dépôts auprès de la SEC, pièces de tribunal, rapports annuels), en capture, avec le passage clé surligné dans la couleur argent, et la source indiquée à l'écran.
+
+## 7. L'identité sonore
+- **[décidé]** Le narrateur et une troupe de voix créées à partir d'échantillons ElevenLabs (offre payante), puis générées par Qwen3-TTS.
+- **[proposé]** 6 tons de référence pour chaque voix : `calm, tension, irony, reveal, hook, question`. Cette liste est la seule acceptée.
+- **[proposé]** Un motif sonore « pièce qui tombe » sur la résolution de « qui a payé ? ». Une palette de bruitages : papier, pièces, tampons, téléphone, clavier.
+- **[proposé]** La musique vient de la bibliothèque audio de YouTube, sans attribution requise. Elle est choisie pour chaque histoire, et le même morceau n'est jamais principal deux vidéos de suite.
+- **Niveaux** : voix vers −16 LUFS ; mixage final à −14 LUFS intégré, avec des crêtes réelles sous −1 dBTP.
+
+## 8. Les règles de sources
+- **Jamais de mémoire.** Un fait n'existe que s'il vient d'une source lue pendant la recherche. « Inconnu » est un résultat valable.
+- **Hiérarchie** :
+  1. sources primaires (SEC/EDGAR, rapports annuels, pièces judiciaires, communiqués officiels, données des régulateurs) ;
+  2. presse de référence ;
+  3. tout le reste, seulement pour le contexte.
+- Une source payante qui n'a pas été lue en entier ne prouve rien.
+- Chaque chiffre, nom, date ou citation affiché ou prononcé renvoie à un `F` ou à un `C`. Tous les calculs sont faits par du code, et leur formule est conservée.
+- La description de la vidéo liste toutes les sources citées.
+- Une erreur publiée est corrigée publiquement (commentaire épinglé et description) et inscrite au journal d'erreurs, qui enrichit la liste des pièges.
+
+## 9. Les interdits
+1. Une image générée réaliste d'une personne réelle, dirigeants compris.
+2. La caricature ou l'imitation d'une personne réelle, **miniatures comprises**.
+3. Du texte, un logo ou un chiffre dans une image générée.
+4. Un faux document présenté comme vrai. Un document généré est forcément griffonné et illisible.
+5. Un conseil financier, ou un narrateur qui se présente comme expert.
+6. Un chiffre, un nom ou une date sans identifiant de fait.
+7. Du dialogue inventé pour une personne réelle.
+8. Reprendre un élément propre à Crayon Capital ou à une autre chaîne : personnages, palette, formules, habillage.
+9. Une structure, une accroche ou une miniature reprise d'une des 4 dernières vidéos (§5).
+10. Une capture d'article de presse qui va au-delà d'une courte citation sourcée.
+11. Un son, une musique, une police ou une voix absent du registre des licences.
+12. Effacer à la main un filigrane ou une métadonnée de provenance (Gemini, ElevenLabs).
+
+## 10. La déclaration du contenu IA
+- La déclaration est obligatoire pour un contenu réaliste qui montre un événement qui n'a pas eu lieu, ou une personne réelle. Ces deux cas sont exclus par les interdits.
+- Les personnages en sticker ne sont pas réalistes : ils ne demandent pas de déclaration.
+- **[proposé]** Cocher la case « contenu modifié ou généré » dans YouTube Studio dès qu'il y a un doute. La politique officielle précise que cette déclaration ne limite ni l'audience ni la monétisation.
+- La page « À propos » de la chaîne explique comment chaque vidéo est faite : recherche documentaire, script, validation humaine, voix et images générées.
