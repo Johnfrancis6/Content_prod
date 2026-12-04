@@ -2,7 +2,7 @@
 
 ## Read first
 - `CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md`. D-01…D-46 override everything; above all D-13, D-14, D-21, D-28, D-30, D-37, D-38, D-42, D-43, D-45, D-46.
-- `docs/system/overview.md`, `docs/system/stages/03-plan.md` (the reference), `orchestration.md` (where Braintrust round 1 sits), `evaluation.md` (P1–P5, rubric J-P).
+- `docs/system/overview.md`, `docs/system/stages/03-plan-art-direction.md` (the reference), `orchestration.md` (where Braintrust round 1 sits), `evaluation.md` (P1–P5, rubric J-P).
 - `docs/system/formats.md`: `plan.md`, `colour_script.json`, `cast.json`, `notes.json`.
 - Bible §1–§6 (`docs/bible.md` in French wins; `system/bible.en.md` for agents).
 - Skills (stubs): `system/skills/wd-script`, `wd-production`, `wd-braintrust`; `system/schemas/colour_script.schema.json`, `cast.schema.json`.
@@ -50,7 +50,7 @@ Turn the `wd-script` (A2: plan) and `wd-production` (A3: art direction) stubs in
    - the first draft of the `story` part of `03_cast/cast.json`.
    Each figure in the plan cites an `F` id.
 3. **Braintrust round 1** (`wd-braintrust`): at least 3 notes in problem → effect → cause form in `notes.json`. A2 and A3 close or refuse each one.
-4. **Checks:** run `wd-validate video videos/001-nvidia --write-evals` to compute P1, P2 and P5. Record P3 (J-P judge) if run, otherwise mark it pending. If the criteria change, update the Evaluation table of `03-plan.md` (D-28).
+4. **Checks:** run `wd-validate video videos/001-nvidia --write-evals` to compute P1, P2 and P5. Record P3 (J-P judge) if run, otherwise mark it pending. If the criteria change, update the Evaluation table of `03-plan-art-direction.md` (D-28).
 5. Propose the slot of Franco's visual session (D-43) and record it in STATE as a proposal.
 
 ## Out of this session
