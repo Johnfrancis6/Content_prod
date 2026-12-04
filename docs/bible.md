@@ -75,13 +75,13 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 
 ## 6. La charte visuelle
 - **[décidé]** Combinaison de Remotion (données, documents, flux, caméra, compositing) et d'images Gemini générées à la main par Franco (décors, personnages, objets).
-- **[décidé]** Personnages en **sticker**. La référence `inputs/style/sticker_reference_01.png` est **inspirée de Crayon Capital** : on garde l'esprit, **pas les traits**.
-- **Ce qui doit distinguer Whose Dime** **[proposé, à figer en session de style]** :
-  - **un vrai rendu sticker** : découpe avec un liseré blanc et une ombre portée légère. Le personnage semble collé sur le décor, et ce contraste devient la signature ;
-  - **une silhouette propre** : proportions, forme de la tête et mains différentes de la référence. Pas la combinaison « tête parfaitement ronde + bras en fil » ;
-  - **des personnages articulés** par pièces (tête, buste, bras, mains, bouche en 3 ou 4 formes, sourcils), animés dans Remotion. Les poses supplémentaires sont générées par Franco ;
-  - **une couleur réservée à l'argent** : une seule teinte signal pour tout ce qui est argent, dette ou paiement (flux, compteurs, surlignages de documents), jamais employée ailleurs. Elle relie toutes les vidéos ;
-  - **un objet fil rouge** : la pièce (le « dime ») qui voyage d'un payeur à l'autre. C'est elle qui porte visuellement la question « qui a payé ? ».
+- **[décidé]** Personnages en **sticker** : des découpes posées sur les décors. Référence : `inputs/style/sticker_reference_01.png`, inspirée de Crayon Capital.
+- **[décidé 2026-12-04]** Franco écarte le rendu « sticker détouré avec liseré blanc ». Le style retenu est **proche de la référence** : cartoon dessiné à la main, grosse tête ronde, petits yeux en point, sourcils très expressifs, contours brun foncé irréguliers, aplats avec ombrage doux, éclairage dramatique (lampe, cône de lumière), documents griffonnés. Aperçu : `docs/previews/founder_v2.png`.
+- **Ce qui reste propre à Whose Dime** **[proposé]** :
+  - **des personnages originaux** : nos propres archétypes (coiffures, tenues, accessoires), jamais les personnages ni les décors récurrents d'une autre chaîne ;
+  - **une couleur réservée à l'argent** pour les flux, les compteurs et les surlignages ;
+  - **la pièce (le « dime ») comme objet fil rouge**.
+- **[à définir]** En session de style : les bras (fins façon « nouille » ou normaux), l'épaisseur du trait et la planche de chaque archétype (poses, 3 ou 4 bouches, sourcils).
 - **Palette** **[à définir]** : la palette crème et marine de l'ancien système est exclue. Une palette de base, plus la couleur argent, plus un « colour script » par vidéo (l'ambiance de chaque section, conçue à l'étape du plan).
 - **Typographie** **[à définir]** : une police de titre et une police de texte, sous licence libre, embarquées (`@fontsource`).
 - **Images générées** :
