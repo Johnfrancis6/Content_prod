@@ -8,11 +8,14 @@ Same scene in each direction: a founder in a small workshop points at a growth c
 |---|---|---|---|
 | Sheet | `docs/previews/style_boards/sheetA.png` | `sheetB.png` | `sheetC.png` |
 | Motion (7 s) | `boardA.mp4` | `boardB.mp4` | `boardC.mp4` |
-| Line | dark brown `#2b1a12`, 9 px, hand wobble 2.2 px | black `#141414`, 10 px, clean vector (cast v2) | charcoal `#262626`, 6 px, wobble 1.2 px, fills offset 7/5 px (two-pass print) |
+| Line | dark brown `#2b1a12`, 9 px, hand wobble 3 px | black `#141414`, 10 px, wobble 2.2 px | charcoal `#262626`, 6 px, wobble 2.6 px, fills offset 7/5 px (two-pass print) |
 | Light | warm lamp cone (D-11 tool), dark teal walls | flat daylight, cool grey-blue | flat, sage paper and terracotta |
 | Accent (figures only) | amber `#ffb627` | signal orange `#e84a10` | cobalt `#2c5bff` |
-| Title / body font | Archivo Black (caps) / Inter | Bricolage Grotesque 800 / Atkinson Hyperlegible | Fraunces 900 / Work Sans |
+| Title / body font | Caveat Brush / Shantell Sans | Shantell Sans 800 / Shantell Sans | Kalam 700 / Shantell Sans |
+| Bubbles (D-41) | white fill, black text, black hand line | same | same |
 | Mood it serves best | drama, night, failure, tension | clarity, explainer, growth | editorial, archive, history |
+
+Revision 2 (D-41): hand-drawn fonts, every object slightly irregular (panels, curves, axes), speech and thought bubbles (`components/Bubble.tsx`).
 
 ## Readability check (PI6), measured 2026-12-04 (WCAG contrast ratio, computed from the hex values)
 | | accent on data panel | accent on wall | body text on panel |

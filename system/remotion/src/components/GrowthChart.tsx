@@ -1,7 +1,7 @@
 import React from 'react';
 import {interpolate, Easing} from 'remotion';
 import {useStyle} from '../lib/style';
-import {smoothOpen} from '../lib/geom';
+import {smoothOpen, handRect} from '../lib/geom';
 
 // Data graphic: growth curve + counter. Every figure comes from props carrying a fact id (PI1);
 // the component never holds a number of its own.
@@ -29,7 +29,7 @@ export const GrowthChart: React.FC<GrowthChartProps> = ({label, unit, points, co
   const gh = box.h - pad.t - pad.b;
   const max = Math.max(...points.map((p) => p.y.value)) * 1.08;
   const pts = points.map((p, i) => [gx + (gw * i) / (points.length - 1), gy + gh - (gh * p.y.value) / max] as [number, number]);
-  const d = smoothOpen(pts);
+  const d = smoothOpen(pts, s.wobble * 1.5, 42);
   const len = 2000;
   const shown = interpolate(progress, [0, 1], [0, 1], {easing: Easing.inOut(Easing.cubic)});
   const counterValue = counter.value * shown;
@@ -39,7 +39,7 @@ export const GrowthChart: React.FC<GrowthChartProps> = ({label, unit, points, co
 
   return (
     <g>
-      <rect x={box.x} y={box.y} width={box.w} height={box.h} rx={18} fill={s.panel} stroke={s.ink} strokeWidth={s.detailW * 0.7} />
+      <path d={handRect(box.x, box.y, box.w, box.h, s.wobble * 1.5, 41)} fill={s.panel} stroke={s.ink} strokeWidth={s.detailW * 0.7} strokeLinejoin="round" />
       <text x={box.x + pad.l} y={box.y + 58} fontSize={30} {...title} opacity={0.85}>
         {label}
       </text>
@@ -50,7 +50,7 @@ export const GrowthChart: React.FC<GrowthChartProps> = ({label, unit, points, co
       {[0.25, 0.5, 0.75, 1].map((k) => (
         <line key={k} x1={gx} x2={gx + gw} y1={gy + gh - gh * k} y2={gy + gh - gh * k} stroke={s.chartGrid} strokeWidth={2} strokeDasharray="4 10" />
       ))}
-      <line x1={gx} x2={gx + gw} y1={gy + gh} y2={gy + gh} stroke={s.ink} strokeWidth={s.detailW * 0.7} />
+      <path d={smoothOpen([[gx, gy + gh], [gx + gw / 3, gy + gh + s.wobble], [gx + (2 * gw) / 3, gy + gh - s.wobble], [gx + gw, gy + gh]])} fill="none" stroke={s.ink} strokeWidth={s.detailW * 0.7} strokeLinecap="round" />
       <path d={d} fill="none" stroke={s.accent} strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - shown)} />
       <circle cx={head[0]} cy={head[1]} r={14} fill={s.accent} stroke={s.ink} strokeWidth={4} data-fact={points[lastIdx].y.fact} />
       {points.map((p, i) => (

@@ -4,6 +4,8 @@ import {STYLES, Style, StyleCtx} from '../lib/style';
 import {Character, Mouth, Pose, Brows} from '../components/Character';
 import {Workshop, Veil} from '../components/Workshop';
 import {GrowthChart, GrowthChartProps} from '../components/GrowthChart';
+import {Bubble} from '../components/Bubble';
+import {handRect} from '../lib/geom';
 
 // Demo data for the boards only. Invented values, fake fact ids: never published.
 export const DEMO = {
@@ -58,9 +60,10 @@ export const Scene: React.FC<{style: Style; t: number}> = ({style: s, t}) => {
         {!silent && (
           <g opacity={out}>
             <GrowthChart {...DEMO.chart} progress={progress} box={{x: 1060, y: 250, w: 780, h: 560}} />
+            <Bubble kind="speech" x={650} y={215} w={400} h={140} tail={[730, 380]} text="Then the loan came due." size={25} opacity={interpolate(t, [30, 40], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
             <g opacity={titleIn} transform={`translate(0 ${(1 - titleIn) * -20})`}>
-              <rect x={60} y={50} width={1800} height={140} rx={20} fill={s.panel} />
-              <text x={100} y={142} fontSize={caps ? 44 : 62} fontFamily={s.titleFont} fontWeight={s.titleWeight} fill={s.text} letterSpacing={caps ? 1 : -0.5}>
+              <path d={handRect(60, 50, 1800, 140, s.wobble * 2, 43)} fill={s.panel} />
+              <text x={100} y={142} fontSize={s.titleFont === 'Shantell Sans' ? 52 : 64} fontFamily={s.titleFont} fontWeight={s.titleWeight} fill={s.text} letterSpacing={caps ? 1 : -0.5}>
                 {caps ? DEMO.question.toUpperCase() : DEMO.question}
               </text>
             </g>
@@ -115,7 +118,8 @@ export const StyleBoardSheet: React.FC<{styleId: Style['id']}> = ({styleId}) => 
           <svg viewBox="0 0 1260 600" width="100%" height="100%">
             {faces.map((f, i) => (
               <g key={f.label}>
-                <Character id={`exp-${s.id}-${i}`} x={160 + i * 315} ground={560} scale={0.6} pose={f.pose} mouth={f.mouth} brows={f.brows} look={0} />
+                {i === 3 && <Bubble kind="thought" x={860} y={14} w={240} h={110} tail={[1050, 175]} text="Too fast?" size={36} />}
+                <Character id={`exp-${s.id}-${i}`} x={160 + i * 315} ground={590} scale={0.5} pose={f.pose} mouth={f.mouth} brows={f.brows} look={0} />
               </g>
             ))}
           </svg>
