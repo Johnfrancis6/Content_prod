@@ -327,9 +327,11 @@
   "problem": "The first title idea states 'almost ended Nvidia' flatly, while the plan attributes the near-death to Nvidia's own telling (F006).",
   "effect": "A viewer who reads only the title takes the near-death as documented; the packaging overstates the video (J-U).",
   "suspected_cause": "A title compresses an attributed claim into a statement.",
-  "status": "refused",
-  "closed_by": "A2",
-  "reason": "The title is Franco's choice at V1 (D-04), and the plan already flags it next to the title idea. The documented losses (F009, F010) and the dropped products (F004, F005) support 'almost ended' in substance; the attribution of the near-bankruptcy (F006) is carried by the video. The alternative title makes no such claim. Franco chooses at V1."
+  "status": "closed",
+  "closed_by": "franco",
+  "reason": "The title is Franco's choice at V1 (D-04), and the plan already flags it next to the title idea. The documented losses (F009, F010) and the dropped products (F004, F005) support 'almost ended' in substance; the attribution of the near-bankruptcy (F006) is carried by the video. The alternative title makes no such claim. Franco chooses at V1.",
+  "resolution": "Franco keeps the plan as it is (D-49, 2026-12-05): title 'The Wrong Bet That Almost Ended Nvidia' kept",
+  "evidence": "docs/DECISIONS.md D-49"
  },
  {
   "id": "N0023",
@@ -506,8 +508,10 @@
   "problem": "S02's relaunch asks about three engineers, then spends most of its time on one founder's childhood and early jobs before the booth.",
   "effect": "A viewer who came for the company story waits about half a minute of one man's life before Nvidia; Malachowsky and Priem are names on cards only.",
   "suspected_cause": "The backstory answers a question about three people with the story of one.",
-  "status": "refused",
-  "closed_by": "A2",
-  "reason": "The backstory is Franco's request (D-47), kept to about half a minute by D-48 and closed by the booth with all three founders; no fact documents Malachowsky's or Priem's lives before 1993 in facts v3. Franco settles it at V1."
+  "status": "closed",
+  "closed_by": "franco",
+  "reason": "The backstory is Franco's request (D-47), kept to about half a minute by D-48 and closed by the booth with all three founders; no fact documents Malachowsky's or Priem's lives before 1993 in facts v3. Franco settles it at V1.",
+  "resolution": "Franco keeps the plan as it is (D-49, 2026-12-05): Huang's backstory (about 30 s) kept",
+  "evidence": "docs/DECISIONS.md D-49"
  }
 ]
