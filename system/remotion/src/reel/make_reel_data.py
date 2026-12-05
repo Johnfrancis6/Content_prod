@@ -31,11 +31,43 @@ SETS = [
 DAY_AB = {"S06", "S07", "S10", "S11"}  # option AB (D-58): daylight sections (relief, overcast repair, strategy, growth)
 
 
-def set_type(where):
+def set_type(where, default="workshop"):
     for name, rx in SETS:
         if re.search(rx, where, re.I):
             return name
-    return "workshop"
+    return default
+
+
+DATA_SETS = {"document", "curve", "figure", "bars", "flow", "map"}
+THEN = re.compile(r"[;,]\s*then\s+", re.I)
+
+
+def scenes_of(block, set_of_block, homes, chars):
+    """A block whose `where` names two places ('…; then …') gets one scene per place.
+
+    People go to the place whose set is the only one they appear in elsewhere in the script
+    (CH02 and CH17 always at the counter); the others stay in the first people place; data sets
+    hold nobody. The second place starts after the last line said by someone of the first place,
+    and not before the middle of the block's lines. Rough stand-in for stage 08's shot list.
+    """
+    parts = THEN.split(block["where"])
+    who = [c for c in block["who"] if c != "NARRATOR" and c in chars]
+    if len(parts) < 2 or block["hook"]:
+        return [{"line": 0, "where": block["where"], "set": set_of_block, "who": who}]
+    sets = [set_type(p, set_of_block) for p in parts]
+    people_places = [i for i, k in enumerate(sets) if k not in DATA_SETS] or [0]
+    scenes = [{"line": 0, "where": p.strip(), "set": k, "who": []} for p, k in zip(parts, sets)]
+    for c in who:
+        home = homes.get(c, set())
+        place = next((i for i in people_places if home and home <= {sets[i]}), people_places[0])
+        scenes[place]["who"].append(c)
+    lines = block.get("lines", [])
+    n = len(lines)
+    for k in range(1, len(scenes)):
+        before = {c for sc in scenes[:k] for c in sc["who"]}
+        last = max((i for i, l in enumerate(lines) if l["speaker"] in before), default=-1)
+        scenes[k]["line"] = min(max(last + 1, n * k // len(scenes), scenes[k - 1]["line"] + 1), max(n - 1, 0))
+    return scenes
 
 
 def main():
@@ -77,6 +109,15 @@ def main():
                 "claim": f.get("claim"), "risk": f.get("risk"), "type": f.get("type"), "status": f.get("status"),
                 "source": sources.get(f.get("source"), {}).get("title"), "publisher": sources.get(f.get("source"), {}).get("publisher")}
 
+    # each character's sets elsewhere in the script (to place people in two-place blocks)
+    homes = {}
+    for sec in script["sections"]:
+        for b in sec["blocks"]:
+            if THEN.search(b["where"]) or b["hook"]:
+                continue
+            for c in b["who"]:
+                homes.setdefault(c, set()).add(set_type(b["where"]))
+
     t = 0.0
     blocks, lines_out = [], []
     for sec in script["sections"]:
@@ -110,6 +151,8 @@ def main():
                 ch = chars[c]
                 who.append({"id": c, "label": ch.get("label", c), "real": bool(ch.get("story", {}).get("real_person")),
                             "speaks": any(l["speaker"] == c for l in lines)})
+            bset = "hook" if b["hook"] else set_type(b["where"])
+            scenes = scenes_of(b, bset, homes, chars)
             show = [{"text": s["text"], "facts": [fact_view(f) for f in s["facts"]]} for s in b.get("show", [])]
             sens = sorted({f for f in ids if facts.get(f, {}).get("risk") == "sensitive"})
             recon_card = next((re.search(r'card "([^"]+)"', s["text"]).group(1) for s in b.get("show", [])
@@ -119,7 +162,7 @@ def main():
             p = pal[sec["id"]]
             blocks.append({
                 "id": b["id"], "section": sec["id"], "sectionTitle": sec["title"], "context": b.get("context", ""),
-                "where": b["where"], "set": "hook" if b["hook"] else set_type(b["where"]), "year": year, "recon": b["recon"], "hook": b["hook"],
+                "where": b["where"], "set": bset, "scenes": scenes, "year": year, "recon": b["recon"], "hook": b["hook"],
                 "reconCard": recon_card or ("Reconstruction" if b["recon"] else None), "captions": caption_names,
                 "intent": b["intent"], "who": who, "show": show, "sound": b.get("sound", []),
                 "silence_s": b.get("silence_s", 0), "sensitive": sens,

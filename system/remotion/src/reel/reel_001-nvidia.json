@@ -14,6 +14,14 @@
    "context": "Unsold boxes",
    "where": "a shelf of unsold boxes, early 1996, then the workshop lamp",
    "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a shelf of unsold boxes, early 1996, then the workshop lamp",
+     "set": "hook",
+     "who": []
+    }
+   ],
    "year": 2025,
    "recon": false,
    "hook": true,
@@ -198,6 +206,14 @@
    "context": "Where the story stops",
    "where": "the workshop, the ledger on the bench",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, the ledger on the bench",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 2025,
    "recon": false,
    "hook": false,
@@ -249,6 +265,14 @@
    "context": "The road into the mountains",
    "where": "a road climbing into wooded mountains, early morning, no people",
    "set": "street",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a road climbing into wooded mountains, early morning, no people",
+     "set": "street",
+     "who": []
+    }
+   ],
    "year": 1993,
    "recon": false,
    "hook": false,
@@ -280,6 +304,17 @@
    "context": "The boarding school",
    "where": "a school corridor in the Kentucky mountains, grey morning",
    "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a school corridor in the Kentucky mountains, grey morning",
+     "set": "room",
+     "who": [
+      "CH05",
+      "CH12"
+     ]
+    }
+   ],
    "year": 1993,
    "recon": true,
    "hook": false,
@@ -428,6 +463,14 @@
    "context": "Years later, a diner at night",
    "where": "a diner sign glowing in light rain, no people",
    "set": "diner",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a diner sign glowing in light rain, no people",
+     "set": "diner",
+     "who": []
+    }
+   ],
    "year": 1993,
    "recon": false,
    "hook": false,
@@ -459,6 +502,19 @@
    "context": "The booth",
    "where": "a diner at night, one warm booth lamp",
    "set": "diner",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a diner at night, one warm booth lamp",
+     "set": "diner",
+     "who": [
+      "CH05",
+      "CH06",
+      "CH07",
+      "CH12"
+     ]
+    }
+   ],
    "year": 1993,
    "recon": true,
    "hook": false,
@@ -588,6 +644,14 @@
    "context": "Bet one",
    "where": "the workshop, the ledger",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, the ledger",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 1995,
    "recon": false,
    "hook": false,
@@ -700,6 +764,17 @@
    "context": "The workshop at night",
    "where": "the workshop at night, one board under the lamp",
    "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop at night, one board under the lamp",
+     "set": "workshop",
+     "who": [
+      "CH01",
+      "CH03"
+     ]
+    }
+   ],
    "year": 1995,
    "recon": true,
    "hook": false,
@@ -816,6 +891,14 @@
    "context": "One customer",
    "where": "the workshop, a customer-share bar",
    "set": "bars",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, a customer-share bar",
+     "set": "bars",
+     "who": []
+    }
+   ],
    "year": 1995,
    "recon": false,
    "hook": false,
@@ -901,6 +984,17 @@
    "context": "The sheet",
    "where": "a small meeting room, cold teal light from the window",
    "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a small meeting room, cold teal light from the window",
+     "set": "room",
+     "who": [
+      "CH01",
+      "CH11"
+     ]
+    }
+   ],
    "year": 1998,
    "recon": true,
    "hook": false,
@@ -1017,6 +1111,20 @@
    "context": "What the filing says",
    "where": "the empty meeting room, then the prospectus page",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the empty meeting room",
+     "set": "room",
+     "who": []
+    },
+    {
+     "line": 3,
+     "where": "the prospectus page",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 1998,
    "recon": false,
    "hook": false,
@@ -1160,6 +1268,14 @@
    "context": "The empty bench",
    "where": "the workshop, the empty workbench, the lamp flickers",
    "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, the empty workbench, the lamp flickers",
+     "set": "workshop",
+     "who": []
+    }
+   ],
    "year": 1998,
    "recon": false,
    "hook": false,
@@ -1191,6 +1307,14 @@
    "context": "Who to ask",
    "where": "the workshop, the ledger",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, the ledger",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 1998,
    "recon": false,
    "hook": false,
@@ -1236,6 +1360,17 @@
    "context": "The staff",
    "where": "the workshop, staff standing around the bench",
    "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, staff standing around the bench",
+     "set": "workshop",
+     "who": [
+      "CH05",
+      "CH13"
+     ]
+    }
+   ],
    "year": 1998,
    "recon": true,
    "hook": false,
@@ -1344,6 +1479,14 @@
    "context": "The wait",
    "where": "an empty corridor outside a closed door, late-afternoon light, a bench, no people",
    "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "an empty corridor outside a closed door, late-afternoon light, a bench, no people",
+     "set": "room",
+     "who": []
+    }
+   ],
    "year": 1998,
    "recon": false,
    "hook": false,
@@ -1375,6 +1518,17 @@
    "context": "The low table",
    "where": "a quiet office, two cups on a low table, no logo, nothing that names a city",
    "set": "lowtable",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a quiet office, two cups on a low table, no logo, nothing that names a city",
+     "set": "lowtable",
+     "who": [
+      "CH05",
+      "CH08"
+     ]
+    }
+   ],
    "year": 1998,
    "recon": true,
    "hook": false,
@@ -1528,6 +1682,17 @@
    "context": "Later that night",
    "where": "the workshop later that night, Huang gone, two people at the bench",
    "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop later that night, Huang gone, two people at the bench",
+     "set": "workshop",
+     "who": [
+      "CH01",
+      "CH11"
+     ]
+    }
+   ],
    "year": 1998,
    "recon": true,
    "hook": false,
@@ -1611,6 +1776,14 @@
    "context": "Bet one scored",
    "where": "the ledger",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the ledger",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 1998,
    "recon": false,
    "hook": false,
@@ -1663,6 +1836,14 @@
    "context": "The new chip",
    "where": "daylight panels, the RIVA128 on the bench",
    "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "daylight panels, the RIVA128 on the bench",
+     "set": "workshop",
+     "who": []
+    }
+   ],
    "year": 1997,
    "recon": false,
    "hook": false,
@@ -1752,6 +1933,16 @@
    "context": "The first GPU",
    "where": "a small trade-show stage, faceless audience",
    "set": "stage",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a small trade-show stage, faceless audience",
+     "set": "stage",
+     "who": [
+      "CH14"
+     ]
+    }
+   ],
    "year": 2000,
    "recon": true,
    "hook": false,
@@ -1833,6 +2024,17 @@
    "context": "Below the stage",
    "where": "below the stage, by the speakers",
    "set": "stage",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "below the stage, by the speakers",
+     "set": "stage",
+     "who": [
+      "CH01",
+      "CH03"
+     ]
+    }
+   ],
    "year": 2000,
    "recon": true,
    "hook": false,
@@ -1914,6 +2116,17 @@
    "context": "The shop counter",
    "where": "a small computer shop, a counter, boxes without readable text",
    "set": "counter",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a small computer shop, a counter, boxes without readable text",
+     "set": "counter",
+     "who": [
+      "CH02",
+      "CH17"
+     ]
+    }
+   ],
    "year": 2000,
    "recon": true,
    "hook": false,
@@ -2008,6 +2221,20 @@
    "context": "Bet two scored",
    "where": "money flow Microsoft → Nvidia, left to right, then the ledger",
    "set": "flow",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "money flow Microsoft → Nvidia, left to right",
+     "set": "flow",
+     "who": []
+    },
+    {
+     "line": 2,
+     "where": "the ledger",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 2000,
    "recon": false,
    "hook": false,
@@ -2111,6 +2338,14 @@
    "context": "Bet three opened",
    "where": "the workshop, the ledger, a new coin toss",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, the ledger, a new coin toss",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 2007,
    "recon": false,
    "hook": false,
@@ -2180,6 +2415,17 @@
    "context": "The repair counter",
    "where": "the same counter, now a repair counter; grey light",
    "set": "counter",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the same counter, now a repair counter; grey light",
+     "set": "counter",
+     "who": [
+      "CH02",
+      "CH17"
+     ]
+    }
+   ],
    "year": 2008,
    "recon": true,
    "hook": false,
@@ -2272,6 +2518,20 @@
    "context": "The 8-K",
    "where": "the 8-K of 2 July 2008, then a revenue dip",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the 8-K of 2 July 2008",
+     "set": "document",
+     "who": []
+    },
+    {
+     "line": 3,
+     "where": "a revenue dip",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 2008,
    "recon": false,
    "hook": false,
@@ -2441,6 +2701,14 @@
    "context": "What CUDA does",
    "where": "the workshop, a graphics card opened on the bench",
    "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, a graphics card opened on the bench",
+     "set": "workshop",
+     "who": []
+    }
+   ],
    "year": 2012,
    "recon": false,
    "hook": false,
@@ -2484,6 +2752,17 @@
    "context": "The bedroom",
    "where": "a bedroom at night, one desk lamp, a computer's two fans, screen glow",
    "set": "bedroom",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a bedroom at night, one desk lamp, a computer's two fans, screen glow",
+     "set": "bedroom",
+     "who": [
+      "CH09",
+      "CH10"
+     ]
+    }
+   ],
    "year": 2012,
    "recon": true,
    "hook": false,
@@ -2655,6 +2934,14 @@
    "context": "Bet three scored",
    "where": "the ledger",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the ledger",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 2012,
    "recon": false,
    "hook": false,
@@ -2738,6 +3025,17 @@
    "context": "The counter again",
    "where": "the counter again, the same clerk, older",
    "set": "counter",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the counter again, the same clerk, older",
+     "set": "counter",
+     "who": [
+      "CH02",
+      "CH17"
+     ]
+    }
+   ],
    "year": 2017,
    "recon": true,
    "hook": false,
@@ -2830,6 +3128,20 @@
    "context": "The SEC",
    "where": "a garage of mining rigs, flicker; then the SEC release",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a garage of mining rigs, flicker",
+     "set": "street",
+     "who": []
+    },
+    {
+     "line": 2,
+     "where": "the SEC release",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 2017,
    "recon": false,
    "hook": false,
@@ -2959,6 +3271,14 @@
    "context": "Two purchases",
    "where": "a coded network map on a blueprint board",
    "set": "map",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a coded network map on a blueprint board",
+     "set": "map",
+     "who": []
+    }
+   ],
    "year": 2020,
    "recon": false,
    "hook": false,
@@ -3053,6 +3373,23 @@
    "context": "The letters and the vote",
    "where": "a desk where letters slide in; then a pale hearing room, a long table",
    "set": "stage",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a desk where letters slide in",
+     "set": "document",
+     "who": []
+    },
+    {
+     "line": 1,
+     "where": "a pale hearing room, a long table",
+     "set": "stage",
+     "who": [
+      "CH15",
+      "CH16"
+     ]
+    }
+   ],
    "year": 2021,
    "recon": true,
    "hook": false,
@@ -3157,6 +3494,14 @@
    "context": "Called off",
    "where": "the blueprint board, the Arm link erased",
    "set": "map",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the blueprint board, the Arm link erased",
+     "set": "map",
+     "who": []
+    }
+   ],
    "year": 2022,
    "recon": false,
    "hook": false,
@@ -3242,6 +3587,14 @@
    "context": "The curve",
    "where": "the amber growth curve, full warm light",
    "set": "curve",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the amber growth curve, full warm light",
+     "set": "curve",
+     "who": []
+    }
+   ],
    "year": 2022,
    "recon": false,
    "hook": false,
@@ -3410,6 +3763,26 @@
    "context": "The keynote",
    "where": "the GTC stage, a big screen, audience; then CH17's counter, a laptop playing the keynote",
    "set": "stage",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the GTC stage, a big screen, audience",
+     "set": "stage",
+     "who": [
+      "CH05",
+      "CH14"
+     ]
+    },
+    {
+     "line": 2,
+     "where": "CH17's counter, a laptop playing the keynote",
+     "set": "counter",
+     "who": [
+      "CH02",
+      "CH17"
+     ]
+    }
+   ],
    "year": 2025,
    "recon": true,
    "hook": false,
@@ -3545,6 +3918,14 @@
    "context": "Nine months earlier",
    "where": "the curve freezes; the light turns cold",
    "set": "curve",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the curve freezes; the light turns cold",
+     "set": "curve",
+     "who": []
+    }
+   ],
    "year": 2025,
    "recon": false,
    "hook": false,
@@ -3607,6 +3988,14 @@
    "context": "The sell-off",
    "where": "split warm and cold light, a falling counter",
    "set": "figure",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "split warm and cold light, a falling counter",
+     "set": "figure",
+     "who": []
+    }
+   ],
    "year": 2022,
    "recon": false,
    "hook": false,
@@ -3697,6 +4086,20 @@
    "context": "Washington and Beijing",
    "where": "the export filing, then a map without borders drawn",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the export filing",
+     "set": "document",
+     "who": []
+    },
+    {
+     "line": 2,
+     "where": "a map without borders drawn",
+     "set": "map",
+     "who": []
+    }
+   ],
    "year": 2022,
    "recon": false,
    "hook": false,
@@ -3815,6 +4218,18 @@
    "context": "The long table",
    "where": "a long table, split warm and cold light",
    "set": "longtable",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a long table, split warm and cold light",
+     "set": "longtable",
+     "who": [
+      "CH04",
+      "CH11",
+      "CH03"
+     ]
+    }
+   ],
    "year": 2026,
    "recon": true,
    "hook": false,
@@ -3924,6 +4339,14 @@
    "context": "The customers",
    "where": "customer-share bars, 1995 against 2026",
    "set": "bars",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "customer-share bars, 1995 against 2026",
+     "set": "bars",
+     "who": []
+    }
+   ],
    "year": 2026,
    "recon": false,
    "hook": false,
@@ -4055,6 +4478,14 @@
    "context": "Tokyo at night",
    "where": "an arcade street in Tokyo at night, coloured glow, no logo, no people",
    "set": "street",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "an arcade street in Tokyo at night, coloured glow, no logo, no people",
+     "set": "street",
+     "who": []
+    }
+   ],
    "year": 2026,
    "recon": false,
    "hook": false,
@@ -4086,6 +4517,18 @@
    "context": "The arcade",
    "where": "a Tokyo arcade stage, coloured cabinet glow, no logo",
    "set": "stage",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a Tokyo arcade stage, coloured cabinet glow, no logo",
+     "set": "stage",
+     "who": [
+      "CH05",
+      "CH08",
+      "CH14"
+     ]
+    }
+   ],
    "year": 2026,
    "recon": true,
    "hook": false,
@@ -4197,6 +4640,14 @@
    "context": "The answer",
    "where": "back in the opening workshop, the full ledger under the lamp",
    "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "back in the opening workshop, the full ledger under the lamp",
+     "set": "document",
+     "who": []
+    }
+   ],
    "year": 2025,
    "recon": false,
    "hook": false,
@@ -4406,6 +4857,14 @@
    "context": "The coin",
    "where": "the workshop, the coin spinning on the bench",
    "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workshop, the coin spinning on the bench",
+     "set": "workshop",
+     "who": []
+    }
+   ],
    "year": 2025,
    "recon": false,
    "hook": false,

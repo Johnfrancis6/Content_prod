@@ -14,8 +14,9 @@ import {SetLayer, SetKind, FLOOR_Y} from './Sets';
 
 export type FactView = {id: string; value?: number | null; unit?: string | null; as_of?: string | null; claim?: string; risk?: string; type?: string; missing?: boolean; source?: string; publisher?: string};
 export type ReelLine = {id: string; speaker: string; text: string; tone: string; thought: boolean; keywords: string[]; facts: string[]; from: number; to: number};
+export type ReelScene = {line: number; where: string; set: SetKind; who: string[]};
 export type ReelBlock = {
-  id: string; section: string; sectionTitle: string; context: string; where: string; set: SetKind; year: number | null;
+  id: string; section: string; sectionTitle: string; context: string; where: string; set: SetKind; scenes: ReelScene[]; year: number | null;
   recon: boolean; hook: boolean; reconCard: string | null; captions: string[]; intent: string;
   who: {id: string; label: string; real: boolean; speaks: boolean}[];
   show: {text: string; facts: FactView[]}[]; sound: string[]; silence_s: number; sensitive: string[];
@@ -109,6 +110,16 @@ const resolve = (id: string, b: ReelBlock) => {
   return {look, bodyW: 1, head: undefined};
 };
 
+// the bubble (660 × 230) sits above the speaker, its bottom 40 px or more above the tail's tip; with no room
+// above the head (people on a stage), it goes beside the head, on the side with more room (side ±1)
+const bubbleBox = (x: number, ground: number, scale: number) => {
+  const head = ground - 560 * scale * 1.45;
+  const top = Math.min(70, head - 230 - 40);
+  if (top >= 110 - 40) return {bx: Math.min(Math.max(x - 330, 40), 1920 - 700), by: top, side: 0};
+  const side = x < 960 ? 1 : -1;
+  return {bx: side > 0 ? Math.min(x + 150, 1920 - 700) : Math.max(x - 150 - 660, 40), by: Math.max(120, head - 40), side};
+};
+
 const TONE: Record<string, {pose: Pose; brows: Brows; mouth: Mouth}> = {
   calm: {pose: 'idle', brows: 'neutral', mouth: 'smile'},
   tension: {pose: 'hips', brows: 'worried', mouth: 'frown'},
@@ -121,7 +132,16 @@ const TONE: Record<string, {pose: Pose; brows: Brows; mouth: Mouth}> = {
 // ---------- the frame ----------
 export type FrameProps = {block: ReelBlock; line: ReelLine | null; t: number; option: LookOption; money: string; annotate: boolean; clock?: string};
 
-export const BlockFrame: React.FC<FrameProps> = ({block: b, line, t, option, money, annotate, clock}) => {
+// a block whose `where` names two places shows the place of the current line (make_reel_data.py > scenes_of)
+const sceneOf = (b: ReelBlock, line: ReelLine | null): ReelBlock => {
+  if (!b.scenes || b.scenes.length < 2) return b;
+  const i = line ? b.lines.findIndex((l) => l.id === line.id) : b.lines.length - 1;
+  const sc = [...b.scenes].reverse().find((x) => x.line <= Math.max(i, 0)) ?? b.scenes[0];
+  return {...b, set: sc.set, where: sc.where, who: b.who.filter((w) => sc.who.includes(w.id))};
+};
+
+export const BlockFrame: React.FC<FrameProps> = ({block, line, t, option, money, annotate, clock}) => {
+  const b = sceneOf(block, line);
   const s: Style = lookStyle(option, b.palette, money);
   const data = ['document', 'curve', 'figure', 'bars', 'flow', 'map'].includes(b.set);
   const silent = !line && b.silence_s > 0;
@@ -130,7 +150,9 @@ export const BlockFrame: React.FC<FrameProps> = ({block: b, line, t, option, mon
   const scale = n <= 2 ? 0.62 : n === 3 ? 0.54 : 0.46;
   const span: [number, number] = b.set === 'lowtable' ? [560, 1360] : b.set === 'counter' ? [520, 1500] : data ? [260, 640] : b.set === 'workshop' ? [660, 1260] : [420, 1500];
   const xs = people.map((_, i) => (n === 1 ? (span[0] + span[1]) / 2 : span[0] + ((span[1] - span[0]) * i) / (n - 1)));
-  const ground = b.set === 'stage' ? 730 : b.set === 'counter' ? 880 : FLOOR_Y + 20;
+  // people stand on the stage unless the block is set below it (B06.03 'below the stage, by the speakers')
+  const below = b.set === 'stage' && /below the stage/i.test(b.where);
+  const ground = b.set === 'stage' && !below ? 730 : b.set === 'counter' ? 880 : FLOOR_Y + 20;
   const speakerIdx = line ? people.findIndex((p) => p.id === line.speaker) : -1;
   const tone = TONE[line?.tone ?? 'calm'] ?? TONE.calm;
   const narr = line && (line.speaker === 'NARRATOR' || speakerIdx < 0);
@@ -144,7 +166,7 @@ export const BlockFrame: React.FC<FrameProps> = ({block: b, line, t, option, mon
     <StyleCtx.Provider value={s}>
       <div style={{position: 'absolute', inset: 0, background: s.wall}}>
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
-          <SetLayer kind={b.set} lamp={lamp} />
+          <SetLayer kind={b.set} lamp={lamp} below={below} />
           {b.set === 'hook' && <Veil amount={0.45} />}
           {data && !curveItem && b.set === 'document' && (
             <DocHighlight x={980} y={150} w={760} h={600} lines={9} highlight={[3, 4]} progress={1} source={b.show[0]?.text.slice(0, 60) ?? ''} />
@@ -160,7 +182,7 @@ export const BlockFrame: React.FC<FrameProps> = ({block: b, line, t, option, mon
               counter={{value: (() => { const f = curveItem.facts.filter((x) => formatFact(x)).slice(-1)[0]; return (f.unit === 'USD m' ? 1e6 : f.unit === 'USD bn' ? 1e9 : 1) * (f.value as number); })(), fact: curveItem.facts.slice(-1)[0].id}}
               progress={1}
               box={{x: 620, y: 150, w: 1100, h: 640}}
-              source={`Source: ${curveItem.facts[0].publisher ?? ''}, annual reports (10-K)`}
+              source={`Source: ${[...new Set(curveItem.facts.map((f) => [f.publisher, f.source].filter(Boolean).join(', ')))].join('; ')}`}
             />
           )}
           {people.map((p, i) => {
@@ -177,10 +199,17 @@ export const BlockFrame: React.FC<FrameProps> = ({block: b, line, t, option, mon
           {silent && <Veil amount={0.25} />}
           {/* speech bubble shape (text in HTML below) */}
           {line && !narr && speakerIdx >= 0 && (() => {
-            const bx = Math.min(Math.max(xs[speakerIdx] - 330, 40), 1920 - 700);
-            const by = 70;
-            const tx = xs[speakerIdx] + (xs[speakerIdx] < 960 ? 40 : -40);
-            const ty = ground - 560 * scale * 1.45;
+            const {bx, by, side} = bubbleBox(xs[speakerIdx], ground, scale);
+            const tx = xs[speakerIdx] + (side ? (side > 0 ? 70 : -70) : xs[speakerIdx] < 960 ? 40 : -40);
+            const ty = ground - 560 * scale * 1.45 + (side ? 60 : 0);
+            if (side)
+              return (
+                <g>
+                  <path d={`M ${side > 0 ? bx + 10 : bx + 650} ${by + 90} L ${tx} ${ty} L ${side > 0 ? bx + 10 : bx + 650} ${by + 150} Z`} fill="#fff" stroke="#000" strokeWidth={7} strokeLinejoin="round" />
+                  <path d={blobRect(bx, by, 660, 230, b.id.length * 7 + speakerIdx)} fill="#fff" stroke="#000" strokeWidth={7} />
+                  <path d={`M ${side > 0 ? bx + 4 : bx + 656} ${by + 96} L ${side > 0 ? bx + 4 : bx + 656} ${by + 144}`} stroke="#fff" strokeWidth={14} />
+                </g>
+              );
             return (
               <g>
                 <path d={`M ${bx + 300} ${by + 200} Q ${tx} ${(by + 200 + ty) / 2} ${tx} ${ty} Q ${tx + 30} ${(by + 200 + ty) / 2} ${bx + 380} ${by + 200} Z`} fill="#fff" stroke="#000" strokeWidth={7} strokeLinejoin="round" />
@@ -195,10 +224,10 @@ export const BlockFrame: React.FC<FrameProps> = ({block: b, line, t, option, mon
 
         {/* HTML text layers */}
         {line && !narr && speakerIdx >= 0 && (() => {
-          const bx = Math.min(Math.max(xs[speakerIdx] - 330, 40), 1920 - 700);
+          const {bx, by} = bubbleBox(xs[speakerIdx], ground, scale);
           const long = line.text.length > 90;
           return (
-            <div style={{position: 'absolute', left: bx + 40, top: 70 + 20, width: 580, height: 190, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center',
+            <div style={{position: 'absolute', left: bx + 40, top: by + 20, width: 580, height: 190, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center',
               fontFamily: BUBBLE_FONT, fontWeight: 700, fontSize: long ? 27 : 36, lineHeight: 1.22, color: '#000'}}>
               <div><Marked text={line.text} keywords={line.keywords} accent={money} /></div>
             </div>

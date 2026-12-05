@@ -58,7 +58,8 @@ const Cup: React.FC<{x: number; y: number}> = ({x, y}) => {
   );
 };
 
-export const SetLayer: React.FC<{kind: SetKind; lamp?: number}> = ({kind, lamp = 1}) => {
+// below: the floor in front of a stage (the stage set back, two speaker cabinets), for 'below the stage'
+export const SetLayer: React.FC<{kind: SetKind; lamp?: number; below?: boolean}> = ({kind, lamp = 1, below = false}) => {
   const s = useStyle();
   const W = s.wobble;
   switch (kind) {
@@ -136,6 +137,24 @@ export const SetLayer: React.FC<{kind: SetKind; lamp?: number}> = ({kind, lamp =
         </g>
       );
     case 'stage':
+      if (below)
+        return (
+          <g>
+            <rect x={0} y={0} width={1920} height={1080} fill={mix(s.wall, '#000000', 0.35)} />
+            <Ink d={handRect(660, 70, 600, 300, W, 93)} fill={mix(s.light ?? s.window, s.wall, 0.4)} />
+            <Ink d={handRect(240, 520, 1440, 50, W, 94)} fill={s.prop} />
+            <rect x={240} y={570} width={1440} height={290} fill={mix(s.propShade, '#000000', 0.25)} />
+            {[150, 1630].map((x, i) => (
+              <g key={x}>
+                <Ink d={handRect(x, 500, 150, 360, W, 95 + i)} fill={mix(s.ink, s.wall, 0.15)} />
+                <Ink d={ellipsePath(x + 75, 620, 44, 44, 1.5, 97 + i)} fill={mix(s.wallShade, '#000000', 0.5)} w={s.detailW * 0.6} />
+                <Ink d={ellipsePath(x + 75, 770, 56, 56, 1.5, 99 + i)} fill={mix(s.wallShade, '#000000', 0.5)} w={s.detailW * 0.6} />
+              </g>
+            ))}
+            <rect x={0} y={FLOOR_Y} width={1920} height={220} fill={s.floor} />
+            <path d={handLine(0, FLOOR_Y, 1920, FLOOR_Y, W, 35)} stroke={s.ink} strokeWidth={s.lineW} />
+          </g>
+        );
       return (
         <g>
           <rect x={0} y={0} width={1920} height={1080} fill={mix(s.wall, '#000000', 0.35)} />
