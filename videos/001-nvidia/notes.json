@@ -211,5 +211,101 @@
   "resolution": "new fact F063 (SRC14 ¶43): sellers keep the $1.25 bn prepayment",
   "evidence": "facts.json v2 (changes)",
   "closed_by": "A1"
+ },
+ {
+  "id": "N0015",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "S01",
+  "severity": "major",
+  "problem": "The hook's only evidence of 'nearly failed' is Nvidia's own telling (F006); the documented losses (F009, F010) first appear in S03.",
+  "effect": "In the first 15 s the viewer takes the near-bankruptcy as an established fact, or, if the attribution is heard, doubts the premise of the whole video.",
+  "suspected_cause": "The central question presupposes the near-failure, and the hook was built on the most dramatic source rather than on the documented one.",
+  "status": "open"
+ },
+ {
+  "id": "N0016",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "S05, S06",
+  "severity": "major",
+  "problem": "Bet three is opened in S05 as research spending kept up in the 2008 crisis, then scored in S06 as the CUDA bet, which Nvidia dates to 2007 (F062); the S05 relaunch says part of that spending went into CUDA.",
+  "effect": "The viewer cannot say what bet three was, the timeline jumps back a year, and the viewer believes the crisis-year spending funded CUDA, which no fact says.",
+  "suspected_cause": "Two decisions (keep spending, put CUDA in every chip) share one ledger line, and the relaunch links them to bridge S05 and S06.",
+  "status": "open"
+ },
+ {
+  "id": "N0017",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "S09",
+  "severity": "minor",
+  "problem": "S09 carries nine spoken figures in about 70 s: four yearly revenues, a multiple, net income, a market value, two headcounts.",
+  "effect": "The boom turns into a list; the viewer keeps none of the figures and feels the section as a slowdown just before the twist.",
+  "suspected_cause": "Every boom figure of the dossier is in one section, and the growth curve is not used to carry part of them without speech.",
+  "status": "open"
+ },
+ {
+  "id": "N0018",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "S10 · CH03",
+  "severity": "major",
+  "problem": "In S10 the archetype CH03 speaks as 'the big buyer' of fiscal 2026, in the scene built on the filing's unnamed 22 % customer (F053).",
+  "effect": "Viewers will put a real company's name on him and hear invented lines as that company's words.",
+  "suspected_cause": "An archetype is placed inside a disclosure about one real, identifiable (if unnamed) customer instead of a generic situation.",
+  "status": "open"
+ },
+ {
+  "id": "N0019",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "S06 · CH02",
+  "severity": "minor",
+  "problem": "CH02 appears as a lab student in the 2012 AlexNet beat, in a night lab with one screen.",
+  "effect": "Some viewers will take the student for one of the paper's authors, real people, despite the reconstruction flag.",
+  "suspected_cause": "The scene stages the training itself rather than a reader of the result.",
+  "status": "open"
+ },
+ {
+  "id": "N0020",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A3",
+  "target": "S08, S09",
+  "severity": "minor",
+  "problem": "S08 and S09 both rest on a data-center set (corridor, then hall); the change from strategy to boom is carried by light only.",
+  "effect": "Two sections in a row look alike; the turn into the boom, the video's biggest payoff before the twist, is not felt.",
+  "suspected_cause": "The data-center hall is the only place the plan found for the modern period, and it is spent before the boom.",
+  "status": "open"
+ },
+ {
+  "id": "N0021",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "S11",
+  "severity": "major",
+  "problem": "S11 has 30 s for the answer to the central question, the interpretation flag, the open coin and the cut-off card.",
+  "effect": "The answer is rushed: the viewer leaves with the dependency twist of S10 but without the three-step answer the hook promised.",
+  "suspected_cause": "The twist of S10 and the payoff of S11 compete for the last 90 s, and the runtime target pulled the ending short.",
+  "status": "open"
+ },
+ {
+  "id": "N0022",
+  "stage": "braintrust_1",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "plan.md > Promise",
+  "severity": "major",
+  "problem": "The first title idea states 'almost ended Nvidia' flatly, while the plan attributes the near-death to Nvidia's own telling (F006).",
+  "effect": "A viewer who reads only the title takes the near-death as documented; the packaging overstates the video (J-U).",
+  "suspected_cause": "A title compresses an attributed claim into a statement.",
+  "status": "open"
  }
 ]
