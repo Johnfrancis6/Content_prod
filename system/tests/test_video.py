@@ -112,7 +112,8 @@ class BlockingCriteriaTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             folder = valid_video(tmp)
             report, r = self.results(folder)
-            self.assertEqual(sorted(r), sorted(["R1", "R2", "K1", "CA1", "S1", "T4r", "PI1", "SO1", "SO4", "PU1"]))
+            self.assertEqual(sorted(k for k, v in r.items() if v["blocking"]),
+                             sorted(["R1", "R2", "K1", "CA1", "S1", "T4r", "PI1", "SO1", "SO4", "PU1"]))
             for cid in ("R1", "R2", "S1", "T4r", "PI1", "SO1", "PU1"):
                 self.assertTrue(r[cid]["pass"], cid)
             self.assertFalse(r["K1"]["pass"])        # F031 is in the central question but has no verdict

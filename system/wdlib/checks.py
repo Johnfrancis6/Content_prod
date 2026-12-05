@@ -4,7 +4,7 @@ Three layers, all reported with the file and the JSON path or line number:
 1. schemas (every JSON file has one, and sits where formats.md > Tree puts it);
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
 3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
-   plus the non-blocking automatic K2 K3 (counter_check.md).
+   plus the non-blocking automatic K2 K3 (counter_check.md) and P1 P2 P4 P5 P6 (stage 03, plan.py).
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -17,6 +17,7 @@ from pathlib import Path
 
 from . import convert as _convert
 from . import factcheck as _factcheck
+from . import plan as _plan
 from . import schemas
 from .criteria import registry, stage_of
 from .paths import CHANNEL, REPO
@@ -151,6 +152,8 @@ def validate_video(folder, gate=None):
     _links(folder, report)
     # 3. blocking criteria
     _blocking(folder, report, gate)
+    # 4. stage 03 criteria (non-blocking)
+    _plan_criteria(folder, report)
     if gate:
         limit = stage_of(gate)
         for r in report.results:
@@ -404,6 +407,33 @@ def _blocking(folder, report, gate):
     if "clearance.json" in d:
         fails = [i["check"] for i in d["clearance.json"]["items"] if i["status"] == "fail"]
         res.append(_result("PU1", len(fails), not fails, note=f"fail: {'; '.join(fails)}" if fails else None))
+
+
+def _plan_criteria(folder, report):
+    """P1 P2 P4 P5 P6 (stage card 03). Computed once plan.md exists; never blocking (D-34)."""
+    d, res = report.docs, report.results
+    path = folder / "02_story" / "plan.md"
+    if not path.exists():
+        return
+    text = path.read_text(encoding="utf-8")
+    parsed = _plan.parse(text)
+    value, bad = _plan.p1(parsed)
+    res.append(_result("P1", value, not bad, evidence=bad or None))
+    hist_path = CHANNEL / "fingerprints.jsonl"
+    history = [json.loads(l) for l in hist_path.read_text(encoding="utf-8").splitlines() if l.strip()] if hist_path.exists() else []
+    history = [h for h in history if h.get("video") != folder.name]
+    value, note = _plan.p2(parsed, history)
+    res.append(_result("P2", value, None, note=note))
+    if "notes.json" in d:
+        value, passed, note = _plan.p4(d["notes.json"])
+        res.append(_result("P4", value, passed, note=note))
+    if "colour_script.json" in d:
+        script_sections = [s["id"] for s in d["script.json"]["sections"]] if "script.json" in d else []
+        value, missing = _plan.p5(parsed, d["colour_script.json"], script_sections)
+        res.append(_result("P5", value, not missing, note=f"sections without colour: {', '.join(missing)}" if missing else None))
+    value, bad = _plan.p6(text, parsed, d.get("facts.json"))
+    res.append(_result("P6", value, not bad, evidence=bad or None,
+                       note=f"cut-off {parsed['cutoff']}" if parsed["cutoff"] else None))
 
 
 def _rerun_calc(research_dir, fact):

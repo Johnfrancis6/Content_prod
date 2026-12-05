@@ -94,7 +94,8 @@ CH01 (irony): Sure. Cheap for who?
 ```
 
 ## `plan.md` (A2 + A3): free text under four mandatory headings
-`## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending) · `## Sections` (one list line each, with the relaunch it carries: `- S02 · The cheap ride — relaunch: …`) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
+`## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending · the cut-off line `- Cut-off: YYYY-MM-DD — on screen: "…"` · a `### Planned fingerprint` list with the 8 fields of `fingerprint.json`, `- hook: …`) · `## Sections` (one list line each, with its estimated time and the relaunch it carries: `- S02 · The cheap ride [0:40–1:55] — relaunch: …`) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
+Every figure or date in `plan.md` cites its fact (`[F012]`). Checked by P1, P2, P5, P6 (stage card 03).
 
 ## `colour_script.json` (A3)
 ```json
