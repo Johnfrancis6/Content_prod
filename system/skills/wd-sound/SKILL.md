@@ -3,7 +3,7 @@ name: wd-sound
 description: A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3-TTS on Colab, run by Franco), mix.
 ---
 # wd-sound
-**Status: stage 04 and 05 parts working** (stage 04 and 05 sessions, 2026-12-05, first runs on 001-nvidia). Stage 06, 07 and 09 parts are still stubs. The stage cards win over this file.
+**Status: stage 04, 05 and 06 parts working** (stage 04, 05 and 06 sessions, 2026-12-05, first runs on 001-nvidia). Stage 07 and 09 parts are still stubs. The stage cards win over this file.
 
 ## Purpose
 A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3-TTS on Colab, run by Franco), mix. Every voice is found by Franco (D-24) and must be clearly distinct, and never a real person's.
@@ -33,6 +33,14 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 4. **Ear proposals** (`02_story/ear_proposals.json`, `EPnnn`, `round` 1 or 2): read every line of `script.json` aloud at the basis rate and flag what the ear cannot carry: more than ~20 words or two ideas in one breath, a figure and a date fighting for stress, several names in one sentence, a long quote with no breath at its `…`, a word TTS may misread, a phrase that sounds like a different claim than the fact. Each entry gives the `issue` and a `proposal`; A2 writes the `decision`. Never rewrite the script yourself, never propose a new figure (that is A1).
 5. **Lexicon**: every name, acronym or model number TTS may misread goes to `channel/lexicon.tsv` (`written`, `spoken`, `note` with its fact id); the script keeps the written form.
 
+## Stage 06 logic: the table read (scratch voices, never published)
+1. **Clone test first, one line per voice**: Qwen3-TTS 1.7B Base, ICL clone of each speaker's own sample with its verified `sample_text` (`cast.json` > voice; the narrator's from `narrator.json` > brief). Whisper word match per take, and the median pitch of sample vs take (librosa pyin): a clone far from its sample (ratio outside ≈ 0.8–1.25) is checked by ear on all its takes before the full run. A clone that fails: the character's sample voice through another verified TTS, or flag it; never a real person's voice.
+2. **Full run in the background**: `system/sound/qwen_takes.py --lines all --cast … --narrator … --samples … --lexicon channel/lexicon.tsv --resume --out TAKES` (seed reset per line, so a resumed take is the take a full run makes; `takes.json` written after every take). Push the takes to Drive `videos/VIDEO/audio/table_read/takes/` every ~10 min: the container is temporary. Cost measured on 001 (4 CPU): ≈ 7× real time per take.
+3. **Mix and check**: `system/sound/table_read.py --takes TAKES --script … --out OUT --record videos/VIDEO`: takes trimmed at −45 dB, levelled to −18 LUFS, 0.5 s between lines, each block's D-40 silence after its last line; every take transcribed (faster-whisper `small.en`, decoded audio, not a path); `timeline.json` on Drive and `04_audio/table_read.json` in Git (T2r reads `running_time_s`).
+4. **Flags (match < 0.95)**: listen, then write a `verdict` in `table_read.json`: `spelling` (every word said, Whisper writes it otherwise: licence/license, names), `misread` (a word skipped, added or wrong) → remake that take with another seed (`--seed`, note it) and re-run step 3, then `remade`. Never remake for a spelling.
+5. **Listening guide for Franco** (`videos/VIDEO/04_audio/table_read_guide.md`, French): the Drive link, the running time, then what to listen for with timecodes from `timeline.json`: the hook, long quotes split at `…`, passages dense in figures, the lexicon's names, acted voices against the narrator, clones whose pitch moved. His remarks become notes (`notes.json`) for A2 (text) or A4 (voice, rate).
+6. Copy the mix to `system/remotion/public/reel/table_read.mp3` (git-ignored) for A3's story reel.
+
 ## Franco's standing sound rules (D-53, D-54, bible §7)
 - **Rate (D-54, D-56)**: Franco found the hook too fast (≈ 167 wpm with gaps); he chose **160 wpm** by ear among 170/160/150/140 versions of one passage (session 05d). The basis is measured as script words ÷ (speech + 0.5 s between lines) × 60, the rate `est_duration_s` assumes; a speech-only rate inside a long take reads ≈ 10 % faster (190 vs ≈ 163 for the same voice).
 - **Hook digital noise**: it follows the writing: one light grain per written word (0.10 s, ≈ −32 dBFS) plus a soft breath as the bubble opens (0.35 s, ≈ −28 dBFS), under the voice; made by `system/remotion/sfx/digital_noise.py` (channel-made, no third-party licence) unless a registered library sound is chosen at stage 09.
@@ -41,6 +49,7 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 ## Outputs (each must pass `wd-validate`)
 - Stage 04: `cast.json` > `voice`, `03_cast/voice_briefs.md` (French), `channel/narrator/narrator.json` > `voice.brief`
 - Stage 05: the rate basis (`script_rules.json` > `wpm`), `ear_proposals.json` (proposals), `channel/lexicon.tsv`
+- Stage 06: takes and mix on Drive `audio/table_read/`, `04_audio/table_read.json`, `04_audio/table_read_guide.md` (French)
 - Later: `lines.json`, `blocks.json`, `mix.json`; WAV in Drive
 
 ## Prohibited
@@ -53,6 +62,7 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 
 ## Checks
 - Stage 04: CA1 (completeness, blocking at V1), CA2 (Franco's minutes per voice, ≤ 15), CA3 (blind A/B at V1), CA5 (real people, auto).
+- Stage 06: T2r (running time 600–720 s, measured on the table read).
 - Stage 09: SO1, SO4 blocking (`--gate 09`).
 
 ## Lessons from 001-nvidia (2026-12-05)

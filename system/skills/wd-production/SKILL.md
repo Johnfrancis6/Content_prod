@@ -3,7 +3,7 @@ name: wd-production
 description: A3 Production (director, art director): art direction and colour script with A2 (stage 03), look of the cast (04), story reel (06), shots, prompt batches, coded scenes, renders, spotting sheet (08).
 ---
 # wd-production
-**Status: stage 03 and 04 parts working** (stage 03 and 04 sessions, 2026-12-05, first runs on 001-nvidia). Stage 06 and 08 parts are still stubs. The stage cards win over this file.
+**Status: stage 03, 04 and 06 parts working** (stage 03, 04 and 06 sessions, 2026-12-05, first runs on 001-nvidia). Stage 08 part is still a stub. The stage cards win over this file.
 
 ## Read first
 - Stage cards [03-plan-art-direction.md](../../../docs/system/stages/03-plan-art-direction.md), [04-casting.md](../../../docs/system/stages/04-casting.md), [06-table-read-story-reel.md](../../../docs/system/stages/06-table-read-story-reel.md), [08-picture.md](../../../docs/system/stages/08-picture.md).
@@ -34,6 +34,13 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 6. **Sheet** (`ModelSheet.tsx`, composition `Sheet-<id>`): 5 poses, 6 mouths, 5 brows, the looks by era; extras share one sheet. Render to `videos/<video>/03_cast/sheets/` and fill `cast.json` > `look` (`style`, `build`, `outfit`, `sheet`, `component`, `poses`, `mouths`, `brows`, `status: draft`). CA4 counts it.
 7. **Check by eye** one combined image of the sheets (labels overlapping, hair reading on the face) before showing Franco.
 
+## Stage 06 logic: Franco's visual session, then the story reel
+1. **Visual session (D-43, slot D-49: stable script, before reel v1)**: one image (D-42) with 2–3 look options on the same 2–3 real frames of the video (`LookFrame` composition: a workshop scene, a dialogue scene, a figure), and what each choice changes. Franco chooses; `colour_script.json` > `direction` (first word = option id, read by the reel) and `status: franco_chosen`; plan > Art direction updated.
+2. **Reel data**: `system/remotion/src/reel/make_reel_data.py --video … --timeline OUT/timeline.json --out src/reel/reel_<video>.json`. Everything on a frame comes from `script.json`, `facts.json`, `cast.json`, `colour_script.json`: no authored text or number (PI1). Timing is the table read's (measured); without it, estimated at the script rate. Sets are chosen from `where` by keyword (rough coded stand-ins until stage 08); a `where` with two places (`…; then …`) gets one scene per place: people go to the place whose set is the only one they appear in elsewhere, the second place starts after the last line of someone of the first. The scene year (cast looks) comes from years written in the block's own lines and `where`.
+3. **Check by eye before rendering the reel**: render the stills (`ReelStills --sequence`, all blocks in one render, ≈ 6 s at 540p) and look at a contact sheet: people where `where` puts them (on or below a stage), bubbles not over a head or a card, figures inside their panel and not over the narration, one panel per fact, the right look per era, faceless where the cast says so.
+4. **Render** `StoryReel` at `--scale=0.5` (540p) with the table-read MP3 in `public/reel/`; the annotations (French) show block, time, facts on screen, sensitive facts and silences.
+5. **Board**: `make_board.py --video … --reel … --stills … --version N --render MP4 --render-s S --out DIR` → `board.html` (French labels; per block: time, still, where and provisional set, every line with speaker and facts, figures with value and source, sensitive facts, reconstruction card) and `05_production/storyreel.json` (T1r). MP4, board and stills to Drive `videos/VIDEO/storyreel/vN/`; a small enough MP4 also to `docs/previews/`.
+
 ## Franco's standing picture rules (D-53, D-54, bible §6)
 - **Speech text (D-54)**: every text that shows speech (speech and thought bubbles, subtitles, hook sentences) sits in a slightly deformed, carefully drawn bubble, white fill, black text; figures keep the accent as an amber marker under black text.
 - **Hook (D-55, stage 08 with Franco)**: animated scenes of the company and its current moments of glory behind the narrator; no full-screen narration text, only an optional caption at the bottom that never hides the scene. *Superseded preview (D-53, D-54)*: `components/HookReveal.tsx`: the bubble opens in the middle of the screen from the centre, then the words are written one by one at the frame the voice says them (word times from faster-whisper on the take, `src/preview/make_hook_timeline.py`), each with a short digital grain. Note it in the hook block as `> show:` / `> sound:` at stage 05.
@@ -43,7 +50,8 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 ## Outputs (each must pass `wd-validate`)
 - Stage 03: `plan.md` > Art direction, `colour_script.json`
 - Stage 04: `cast.json` > `look`, `system/remotion/src/cast/<video>.ts`, sheets in `03_cast/sheets/`
-- Later: story reel, `shots.json`, `assets.json`, `prompts/batch_NN.md`, renders, `06_sound/events.json`
+- Stage 06: `colour_script.json` (`franco_chosen`), reel data, story reel MP4 + board on Drive, `05_production/storyreel.json`
+- Later: `shots.json`, `assets.json`, `prompts/batch_NN.md`, renders, `06_sound/events.json`
 
 ## Prohibited
 - changing the script text (send a note)
@@ -55,6 +63,7 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 ## Checks
 - Stage 03: P5 (every section coloured), PI6 contrast computed for the money colour (recorded in the plan).
 - Stage 04: CA4 (auto count; Franco ≥ 4/5 at V1).
+- Stage 06: T1r (every block has a still and a time on the reel, 100 %).
 - Stage 08: PI1 blocking (`--gate 08`). Visual grammar from the style session (D-32, D-41).
 
 ## Lessons from 001-nvidia (2026-12-05)
