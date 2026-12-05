@@ -1,4 +1,4 @@
-# Whose Dime channel bible — v1.4 (English, for agents)
+# Whose Dime channel bible — v1.5 (English, for agents)
 Translation of `docs/bible.md`, which is Franco's version and **wins in any conflict**. Update this file whenever the French bible changes.
 **Principle (D-20)**: the bible sets the **rules** (sources, prohibitions, YouTube policy, narrator). Its lists and banks are **starting points**, not templates: style, components and wording change from one video to the next, following the story.
 Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over time (D-20) · **[to define]** at the style session (D-32) or on the pilot.
@@ -65,9 +65,10 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
   - **[decided D-22]** the final look is set by each video's art direction.
 - References are for inspiration only, never copied. Never reuse another channel's characters, sets, palette or packaging (Crayon Capital included).
 - **[starting point]** Whose Dime's own markers: characters cast for each video (D-15); **one accent colour reserved for figures** (counters, curves, highlights, flows); **the coin ("dime")** as a recurring object.
-- **[decided D-32, D-41, D-43]** **Drawing grammar**: characters keep the clean cast v2 line (black `#141414`, 10 px, no wobble) in every direction; sets, panels and graphics use a slightly irregular hand line. Mouths: smile, grin, o, flat, frown, talk. Brows: neutral, raised, worried, angry, skeptic. Poses: idle, point, shrug, hips, think. Characters stand on the set with a floor shadow. Component: `system/remotion/src/components/Character.tsx`. Each video makes its character sheets at casting (D-15). **[decided D-50]** Head shapes vary slightly from one character to the next; key characters must be **recognisable** at a glance (head shape, hair, clothes).
+- **[decided D-32, D-41, D-43]** **Drawing grammar**: characters keep the clean cast v2 line (black `#141414`, 10 px, no wobble) in every direction; sets, panels and graphics use a slightly irregular hand line. **[decided D-53]** **Drawn objects** (sets, props, scribbled documents) are **slightly deformed** (perspective and proportions a little off, never enough to hurt reading), in a **polished, carefully finished artistic style**: clean finish, soft shading, no sloppy object. Mouths: smile, grin, o, flat, frown, talk. Brows: neutral, raised, worried, angry, skeptic. Poses: idle, point, shrug, hips, think. Characters stand on the set with a floor shadow. Component: `system/remotion/src/components/Character.tsx`. Each video makes its character sheets at casting (D-15). **[decided D-50]** Head shapes vary slightly from one character to the next; key characters must be **recognisable** at a glance (head shape, hair, clothes).
 - **[decided D-43]** **Visual direction per video**: one dedicated session per video, based on the script and the story, before production continues. Three starting points (`docs/style/boards.md`): **A Lamp** (dark workshop, warm lamp cone, amber figures `#ffb627`), **B Daylight** (light grey-blue, orange figures `#e84a10`, always on a panel), **C Print** (sage and terracotta, offset fills, cobalt figures `#2c5bff`). **Default for now: Lamp.** The old cream-and-navy palette stays excluded. Each video has its colour script.
 - **[decided D-41]** **Type**: artistic hand-drawn fonts, for text only, OFL, embedded with `@fontsource`: Caveat Brush, Kalam (titles), Shantell Sans (titles, body, bubbles). **Speech and thought bubbles: white fill, black text.**
+- **[decided D-53]** **Hook on screen**: each sentence of the hook appears **in the middle of the screen** and **unrolls from the centre** towards the edges while it is spoken, with a **light digital noise** while it spreads (component `system/remotion/src/components/HookReveal.tsx`). Figures in it keep the accent colour.
 - **[decided, PI6]** **Readability**: contrast ≥ 3 for figures and graphics, ≥ 4.5 for body text (measured in `docs/style/boards.md`).
 - Generated images:
   - no readable text, no logo, no real person;
@@ -83,6 +84,8 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
 - **[starting point]** Music: YouTube Audio Library, "attribution not required", chosen for each story; the same track is never the main one two videos in a row.
 - **[decided D-33]** A shortlist of 3–5 tracks is allowed from V1; placement and mixing come after picture lock.
 - **[decided D-40]** **Moments of silence**: no voice, only the background sound (ambience) is heard; the picture carries the moment.
+- **[decided D-53]** **Calm ambience breaths**: from time to time the script leaves short moments without voice where a light, calm ambient sound is heard (for example a journey, a short silence, arriving somewhere). They are marked in `script.md` (`> silence:` and `> sound:`) and mixed at stage 09.
+- **[decided D-53]** **Hook digital noise**: light, under the voice, never a trailer effect; synthesized by the channel or taken from a library listed in the licence register.
 - **Levels**: voice around −16 LUFS; final mix −14 LUFS integrated, true peak < −1 dBTP.
 
 ## 8. Source rules

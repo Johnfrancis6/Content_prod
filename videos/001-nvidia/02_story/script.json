@@ -1,6 +1,6 @@
 {
  "video": "001-nvidia",
- "version": 3,
+ "version": 4,
  "locked": false,
  "sections": [
   {
@@ -39,14 +39,19 @@
       {
        "text": "the central question on screen",
        "facts": []
+      },
+      {
+       "text": "each sentence appears in the middle of the screen and unrolls from the centre while it is spoken; the figure stays amber (HookReveal component, decision of Franco)",
+       "facts": []
       }
      ],
      "sound": [
-      "an empty room, a lamp buzzing"
+      "an empty room, a lamp buzzing",
+      "a light digital noise under each sentence as it spreads (D-53)"
      ],
      "beats": [
       {
-       "line": "L01.01.06",
+       "line": "L01.01.07",
        "action": "the ledger opens; bet one is already crossed out"
       }
      ],
@@ -173,6 +178,22 @@
    "blocks": [
     {
      "id": "B02.01",
+     "context": "The road into the mountains",
+     "where": "a road climbing into wooded mountains, early morning, no people",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer arrives somewhere far from any chip (calm breath, D-53)",
+     "recon": false,
+     "hook": false,
+     "silence_s": 3.0,
+     "sound": [
+      "a car on a gravel road, morning birds"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B02.02",
      "context": "The boarding school",
      "where": "a school corridor in the Kentucky mountains, grey morning",
      "who": [
@@ -202,17 +223,17 @@
      ],
      "beats": [
       {
-       "line": "L02.01.01",
+       "line": "L02.02.01",
        "action": "young Huang, silent, mops a bathroom floor"
       },
       {
-       "line": "L02.01.04",
+       "line": "L02.02.06",
        "action": "the voice is a memory over the empty corridor; nobody moves their lips"
       }
      ],
      "lines": [
       {
-       "id": "L02.01.01",
+       "id": "L02.02.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -225,7 +246,7 @@
        "words": 18
       },
       {
-       "id": "L02.01.02",
+       "id": "L02.02.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -238,7 +259,7 @@
        "words": 9
       },
       {
-       "id": "L02.01.03",
+       "id": "L02.02.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -251,7 +272,7 @@
        "words": 14
       },
       {
-       "id": "L02.01.04",
+       "id": "L02.02.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -262,7 +283,7 @@
        "words": 18
       },
       {
-       "id": "L02.01.05",
+       "id": "L02.02.05",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -275,7 +296,7 @@
        "words": 12
       },
       {
-       "id": "L02.01.06",
+       "id": "L02.02.06",
        "speaker": "CH05",
        "tone": "calm",
        "thought": false,
@@ -290,7 +311,23 @@
      ]
     },
     {
-     "id": "B02.02",
+     "id": "B02.03",
+     "context": "Years later, a diner at night",
+     "where": "a diner sign glowing in light rain, no people",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "time passes; the viewer settles before the booth (calm breath, D-53)",
+     "recon": false,
+     "hook": false,
+     "silence_s": 2.0,
+     "sound": [
+      "light rain, a door bell, a coffee machine"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B02.04",
      "context": "The booth",
      "where": "a diner at night, one warm booth lamp",
      "who": [
@@ -316,13 +353,13 @@
      ],
      "beats": [
       {
-       "line": "L02.02.02",
+       "line": "L02.04.02",
        "action": "the three founders, silent, lean over napkins in the booth"
       }
      ],
      "lines": [
       {
-       "id": "L02.02.01",
+       "id": "L02.04.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -335,7 +372,7 @@
        "words": 13
       },
       {
-       "id": "L02.02.02",
+       "id": "L02.04.02",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -348,7 +385,7 @@
        "words": 21
       },
       {
-       "id": "L02.02.03",
+       "id": "L02.04.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -361,7 +398,7 @@
        "words": 15
       },
       {
-       "id": "L02.02.04",
+       "id": "L02.04.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -657,7 +694,7 @@
        "action": "CH01 lays the sheet on the table without a word"
       },
       {
-       "line": "L04.01.07",
+       "line": "L04.01.08",
        "action": "CH11 pushes the sheet back across the table"
       }
      ],
@@ -979,6 +1016,22 @@
     },
     {
      "id": "B05.02",
+     "context": "The journey to Japan",
+     "where": "a plane window over the sea, then a quiet street of low houses, no people",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer travels with the stakes before the meeting (calm breath, D-53)",
+     "recon": false,
+     "hook": false,
+     "silence_s": 3.5,
+     "sound": [
+      "a soft cabin hum, then a quiet street"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B05.03",
      "context": "The low table",
      "where": "a quiet office in Japan, two cups on a low table, no logo",
      "who": [
@@ -1008,13 +1061,13 @@
      ],
      "beats": [
       {
-       "line": "L05.02.03",
+       "line": "L05.03.03",
        "action": "both men silent at the table; the voice is Huang's later memory over the scene"
       }
      ],
      "lines": [
       {
-       "id": "L05.02.01",
+       "id": "L05.03.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1027,7 +1080,7 @@
        "words": 20
       },
       {
-       "id": "L05.02.02",
+       "id": "L05.03.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1040,7 +1093,7 @@
        "words": 18
       },
       {
-       "id": "L05.02.03",
+       "id": "L05.03.03",
        "speaker": "CH05",
        "tone": "calm",
        "thought": false,
@@ -1053,7 +1106,7 @@
        "words": 33
       },
       {
-       "id": "L05.02.04",
+       "id": "L05.03.04",
        "speaker": "CH05",
        "tone": "reveal",
        "thought": false,
@@ -1066,7 +1119,7 @@
        "words": 14
       },
       {
-       "id": "L05.02.05",
+       "id": "L05.03.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1081,7 +1134,7 @@
        "words": 12
       },
       {
-       "id": "L05.02.06",
+       "id": "L05.03.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1096,7 +1149,7 @@
      ]
     },
     {
-     "id": "B05.03",
+     "id": "B05.04",
      "context": "Later that night",
      "where": "the workshop later that night, Huang gone, two people at the bench",
      "who": [
@@ -1117,13 +1170,13 @@
      ],
      "beats": [
       {
-       "line": "L05.03.01",
+       "line": "L05.04.01",
        "action": "time cut; CH11 and CH01 alone by the workbench"
       }
      ],
      "lines": [
       {
-       "id": "L05.03.01",
+       "id": "L05.04.01",
        "speaker": "CH11",
        "tone": "calm",
        "thought": false,
@@ -1134,7 +1187,7 @@
        "words": 9
       },
       {
-       "id": "L05.03.02",
+       "id": "L05.04.02",
        "speaker": "CH01",
        "tone": "reveal",
        "thought": false,
@@ -1145,7 +1198,7 @@
        "words": 7
       },
       {
-       "id": "L05.03.03",
+       "id": "L05.04.03",
        "speaker": "CH11",
        "tone": "irony",
        "thought": false,
@@ -1158,7 +1211,7 @@
      ]
     },
     {
-     "id": "B05.04",
+     "id": "B05.05",
      "context": "Bet one scored",
      "where": "the ledger",
      "who": [
@@ -1169,13 +1222,13 @@
      "hook": false,
      "beats": [
       {
-       "line": "L05.04.01",
+       "line": "L05.05.01",
        "action": "\"Bet 1: lost\" is stamped on the ledger"
       }
      ],
      "lines": [
       {
-       "id": "L05.04.01",
+       "id": "L05.05.01",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1186,7 +1239,7 @@
        "words": 4
       },
       {
-       "id": "L05.04.02",
+       "id": "L05.05.02",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -1875,6 +1928,7 @@
      "intent": "the viewer sees history made in an ordinary room",
      "recon": true,
      "hook": false,
+     "silence_s": 2.5,
      "show": [
       {
        "text": "caption cards \"Alex Krizhevsky\", \"Ilya Sutskever\", 2012",
@@ -1890,11 +1944,12 @@
       }
      ],
      "sound": [
-      "two fans humming"
+      "two fans humming",
+      "after the last line, only the two fans hum (calm breath, D-53)"
      ],
      "beats": [
       {
-       "line": "L08.02.03",
+       "line": "L08.02.07",
        "action": "the two students, silent, watch the training run on the screen"
       }
      ],
@@ -2315,11 +2370,11 @@
      ],
      "beats": [
       {
-       "line": "L10.02.01",
+       "line": "L10.02.02",
        "action": "faceless executives slide letters across a desk; no logos"
       },
       {
-       "line": "L10.02.02",
+       "line": "L10.02.03",
        "action": "four faceless commissioners raise their hands"
       }
      ],
@@ -2869,7 +2924,7 @@
        "action": "CH03, faceless and silent, sits at the far end of the table"
       },
       {
-       "line": "L12.03.04",
+       "line": "L12.03.06",
        "action": "CH11 says nothing and looks down the table"
       }
      ],
@@ -3030,6 +3085,22 @@
    "blocks": [
     {
      "id": "B13.01",
+     "context": "Tokyo at night",
+     "where": "an arcade street in Tokyo at night, coloured glow, no logo, no people",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer arrives in the last room of the story (calm breath, D-53)",
+     "recon": false,
+     "hook": false,
+     "silence_s": 3.0,
+     "sound": [
+      "soft arcade chimes, a street at night"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B13.02",
      "context": "The arcade",
      "where": "a Tokyo arcade stage, coloured cabinet glow, no logo",
      "who": [
@@ -3051,13 +3122,13 @@
      ],
      "beats": [
       {
-       "line": "L13.01.01",
+       "line": "L13.02.01",
        "action": "Huang and Irimajiri stand side by side on the stage, silent"
       }
      ],
      "lines": [
       {
-       "id": "L13.01.01",
+       "id": "L13.02.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3070,7 +3141,7 @@
        "words": 15
       },
       {
-       "id": "L13.01.02",
+       "id": "L13.02.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3083,7 +3154,7 @@
        "words": 11
       },
       {
-       "id": "L13.01.03",
+       "id": "L13.02.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3098,7 +3169,7 @@
      ]
     },
     {
-     "id": "B13.02",
+     "id": "B13.03",
      "context": "The answer",
      "where": "back in the opening workshop, the full ledger under the lamp",
      "who": [
@@ -3124,7 +3195,7 @@
      ],
      "lines": [
       {
-       "id": "L13.02.01",
+       "id": "L13.03.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3135,7 +3206,7 @@
        "words": 16
       },
       {
-       "id": "L13.02.02",
+       "id": "L13.03.02",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -3149,7 +3220,7 @@
        "words": 16
       },
       {
-       "id": "L13.02.03",
+       "id": "L13.03.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3162,7 +3233,7 @@
        "words": 17
       },
       {
-       "id": "L13.02.04",
+       "id": "L13.03.04",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -3175,7 +3246,7 @@
        "words": 13
       },
       {
-       "id": "L13.02.05",
+       "id": "L13.03.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3186,7 +3257,7 @@
        "words": 14
       },
       {
-       "id": "L13.02.06",
+       "id": "L13.03.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3201,7 +3272,7 @@
        "words": 12
       },
       {
-       "id": "L13.02.07",
+       "id": "L13.03.07",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3214,7 +3285,7 @@
        "words": 16
       },
       {
-       "id": "L13.02.08",
+       "id": "L13.03.08",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -3225,7 +3296,7 @@
        "words": 20
       },
       {
-       "id": "L13.02.09",
+       "id": "L13.03.09",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -3240,7 +3311,7 @@
        "words": 14
       },
       {
-       "id": "L13.02.10",
+       "id": "L13.03.10",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -3253,7 +3324,7 @@
      ]
     },
     {
-     "id": "B13.03",
+     "id": "B13.04",
      "context": "The coin",
      "where": "the workshop, the coin spinning on the bench",
      "who": [
@@ -3282,7 +3353,7 @@
  "stats": {
   "words": 2079,
   "dialogue_share": 0.188,
-  "est_duration_s": 665.526,
+  "est_duration_s": 679.526,
   "wpm_used": 190
  }
 }

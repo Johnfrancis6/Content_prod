@@ -10,7 +10,7 @@
  },
  {
   "id": "EP002",
-  "line": "L02.02.02",
+  "line": "L02.04.02",
   "issue": "two asides ('as Nvidia tells it', 'in 1993') come before the verb; the ear waits 8 words for the action",
   "proposal": "Put the date first, then the attribution: 'Then in 1993, as Nvidia tells it, he sat down…'",
   "decision": "accepted",
@@ -28,7 +28,7 @@
  },
  {
   "id": "EP004",
-  "line": "L05.02.03",
+  "line": "L05.03.03",
   "issue": "the 47-word quote runs as one line; the table read cannot breathe at the '…' cut",
   "proposal": "Split it into two lines at the '…', each citing F070 (no [PAUSE] tag, card 05)",
   "decision": "accepted",
@@ -112,7 +112,7 @@
  },
  {
   "id": "EP013",
-  "line": "L13.01.01",
+  "line": "L13.02.01",
   "issue": "23 words; place, people and purpose in one breath",
   "proposal": "Split before the purpose",
   "decision": "accepted",
@@ -121,7 +121,7 @@
  },
  {
   "id": "EP014",
-  "line": "L13.02.05",
+  "line": "L13.03.05",
   "issue": "the definition of a data center sits inside the sentence that carries the figure (22 words); also 'data centers brought in' makes the buildings the payer",
   "proposal": "Define data centers in their own sentence, then 'selling to them brought in 89.7 %'",
   "decision": "accepted",

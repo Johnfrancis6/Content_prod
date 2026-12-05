@@ -1,7 +1,7 @@
-# 001-nvidia — Script v3 (A2, with A3 staging notes and A4 ear proposals, 2026-12-05)
+# 001-nvidia — Script v4 (A2, with A3 staging notes and A4 ear proposals, 2026-12-05)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. -->
 <!-- Rate basis (A4, D-52): 190 words per minute, measured 2026-12-05 on Qwen3-TTS 1.7B Base cloning the narrator sample (ICL, 3 script passages, 137 words in 42.9 s = 191.7 wpm, all words read). ElevenLabs samples: narrator 180, characters 173–200 wpm (texts confirmed by transcription). Word budget for 10–12 min at 190 wpm: about 1,870–2,250 spoken words. -->
-<!-- v2: A4 ear proposals EP001–EP017 decided by A2 (their line ids follow the current script). v3: Braintrust round 1b notes N0040–N0048 closed by A2. -->
+<!-- v2: A4 ear proposals EP001–EP017 decided by A2 (their line ids follow the current script). v3: Braintrust round 1b notes N0040–N0048 closed by A2. v4: Franco's D-53 (hook unrolls from the centre with a light digital noise; calm ambience breaths). -->
 <!-- Built on plan.md v4, facts.json v3, cast.json v3. Acted lines carry no figure, date or real name; real people speak only their own words (D-48, D-49). -->
 
 ## S01 · Two dates
@@ -15,8 +15,10 @@
 > show: prospectus line, losses every year to late 1997 [F009]
 > show: amber counter, $215.9 billion, fiscal 2026 [F045]
 > show: the central question on screen
+> show: each sentence appears in the middle of the screen and unrolls from the centre while it is spoken; the figure stays amber (HookReveal component, decision of Franco)
 > sound: an empty room, a lamp buzzing
-> beat L01.01.06: the ledger opens; bet one is already crossed out
+> sound: a light digital noise under each sentence as it spreads (D-53)
+> beat L01.01.07: the ledger opens; bet one is already crossed out
 
 NARRATOR (hook): Early in 1996, a young chip company stopped selling its very first chip [F003] [F004].
 NARRATOR (tension): That company was Nvidia.
@@ -37,7 +39,16 @@ NARRATOR (irony, relaunch): We'll keep score the only way the paperwork allows: 
 > sound: the lamp, a page turning
 
 ## S02 · Before the booth
-### B02.01 · The boarding school
+### B02.01 · The road into the mountains
+> where: a road climbing into wooded mountains, early morning, no people
+> who: NARRATOR
+> intent: the viewer arrives somewhere far from any chip (calm breath, D-53)
+> recon: no
+> hook: no
+> silence: 3.0
+> sound: a car on a gravel road, morning birds
+
+### B02.02 · The boarding school
 > where: a school corridor in the Kentucky mountains, grey morning
 > who: NARRATOR, CH05, CH12
 > intent: the viewer meets Huang as a boy, far from any chip
@@ -46,8 +57,8 @@ NARRATOR (irony, relaunch): We'll keep score the only way the paperwork allows: 
 > show: caption card "Jensen Huang, as a boy" [F067]
 > show: card "Reconstruction — from Huang, NPR (2012)" [F068]
 > sound: a mop in a bucket, boys' voices down the hall
-> beat L02.01.01: young Huang, silent, mops a bathroom floor
-> beat L02.01.04: the voice is a memory over the empty corridor; nobody moves their lips
+> beat L02.02.01: young Huang, silent, mops a bathroom floor
+> beat L02.02.06: the voice is a memory over the empty corridor; nobody moves their lips
 
 NARRATOR (calm): Before the chips, there was a boy at a tiny boarding school in the mountains of eastern Kentucky [F067].
 NARRATOR (calm): His family had sent him there with his brother [F067].
@@ -56,7 +67,16 @@ NARRATOR (irony): Not the start you'd expect for the man who would run the compa
 NARRATOR (irony): Decades later, he told NPR what he remembered about the other boys [F068].
 CH05 (calm): They all had pocket knives — and when they get in fights, it's not pretty [F068].
 
-### B02.02 · The booth
+### B02.03 · Years later, a diner at night
+> where: a diner sign glowing in light rain, no people
+> who: NARRATOR
+> intent: time passes; the viewer settles before the booth (calm breath, D-53)
+> recon: no
+> hook: no
+> silence: 2.0
+> sound: light rain, a door bell, a coffee machine
+
+### B02.04 · The booth
 > where: a diner at night, one warm booth lamp
 > who: NARRATOR, CH05, CH06, CH07, CH12
 > intent: the viewer sees three engineers commit to one idea
@@ -64,7 +84,7 @@ CH05 (calm): They all had pocket knives — and when they get in fights, it's no
 > hook: no
 > show: caption cards "Jensen Huang", "Chris Malachowsky", "Curtis Priem", 1993 [F064]
 > sound: diner clatter, coffee poured
-> beat L02.02.02: the three founders, silent, lean over napkins in the booth
+> beat L02.04.02: the three founders, silent, lean over napkins in the booth
 
 NARRATOR (calm): He grew up to work in chips, at AMD and at LSI Logic [F066].
 NARRATOR (reveal, relaunch): Then in 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem [F064].
@@ -127,7 +147,7 @@ NARRATOR (question, relaunch): And Nvidia had bet everything on its own standard
 > show: card "Reconstruction — illustration, not a documented meeting"
 > sound: a door, then only the clock
 > beat L04.01.01: CH01 lays the sheet on the table without a word
-> beat L04.01.07: CH11 pushes the sheet back across the table
+> beat L04.01.08: CH11 pushes the sheet back across the table
 
 CH11 (question): What is this?
 CH11 (question): Who's still writing for our chip?
@@ -187,7 +207,16 @@ NARRATOR (question, relaunch): The next move took nerve: asking for help from th
 NARRATOR (tension): Huang has a phrase for moments like this, one he says he has used for more than three decades [F072].
 CH05 (tension): 30 days from going out of business [F072].
 
-### B05.02 · The low table
+### B05.02 · The journey to Japan
+> where: a plane window over the sea, then a quiet street of low houses, no people
+> who: NARRATOR
+> intent: the viewer travels with the stakes before the meeting (calm breath, D-53)
+> recon: no
+> hook: no
+> silence: 3.5
+> sound: a soft cabin hum, then a quiet street
+
+### B05.03 · The low table
 > where: a quiet office in Japan, two cups on a low table, no logo
 > who: NARRATOR, CH05, CH08
 > intent: the viewer feels how much rides on one man's yes
@@ -196,7 +225,7 @@ CH05 (tension): 30 days from going out of business [F072].
 > show: caption cards "Jensen Huang", "Shoichiro Irimajiri, Sega" [F069]
 > show: card "Reconstruction — from Huang, as quoted by VGC (2026)" [F070]
 > sound: a clock, tea poured
-> beat L05.02.03: both men silent at the table; the voice is Huang's later memory over the scene
+> beat L05.03.03: both men silent at the table; the voice is Huang's later memory over the scene
 
 NARRATOR (calm): The customer Nvidia had let down was Sega, and the man across the table was a Sega executive, Shoichiro Irimajiri [F069].
 NARRATOR (calm): What was said there, we only know from Huang himself, years later, as quoted by Video Games Chronicle [F070].
@@ -205,7 +234,7 @@ CH05 (reveal): …he thought about it for a couple of days and said, 'We'll do i
 NARRATOR (reveal): Sega put {{$5 million}} into Nvidia, as Huang and Sega tell it [F069].
 NARRATOR (calm): Nvidia's own account calls the whole episode "a near-death brush with bankruptcy" [F006].
 
-### B05.03 · Later that night
+### B05.04 · Later that night
 > where: the workshop later that night, Huang gone, two people at the bench
 > who: CH01, CH11
 > intent: the viewer feels the company change its mind
@@ -213,19 +242,19 @@ NARRATOR (calm): Nvidia's own account calls the whole episode "a near-death brus
 > hook: no
 > show: card "Reconstruction — illustration"
 > sound: the lamp, a chair scraping
-> beat L05.03.01: time cut; CH11 and CH01 alone by the workbench
+> beat L05.04.01: time cut; CH11 and CH01 alone by the workbench
 
 CH11 (calm): So that's it. We stop building what we like.
 CH01 (reveal): And start building what people actually buy.
 CH11 (irony): Our own standard. It was a lovely idea.
 
-### B05.04 · Bet one scored
+### B05.05 · Bet one scored
 > where: the ledger
 > who: NARRATOR
 > intent: the viewer sees the first score and wants the next bet
 > recon: no
 > hook: no
-> beat L05.04.01: "Bet 1: lost" is stamped on the ledger
+> beat L05.05.01: "Bet 1: lost" is stamped on the ledger
 
 NARRATOR (irony): Bet one, scored: lost.
 NARRATOR (question, relaunch): In Huang's telling, the money kept Nvidia afloat [F069]. Now it had to build for the standard it had bet against.
@@ -365,7 +394,9 @@ NARRATOR (calm): Remember CUDA, the feature that let graphics chips crunch data 
 > show: caption cards "Alex Krizhevsky", "Ilya Sutskever", 2012 [F079]
 > show: the 2012 NIPS paper, hardware sentence highlighted [F029]
 > sound: two fans humming
-> beat L08.02.03: the two students, silent, watch the training run on the screen
+> beat L08.02.07: the two students, silent, watch the training run on the screen
+> silence: 2.5
+> sound: after the last line, only the two fans hum (calm breath, D-53)
 
 NARRATOR (reveal): In 2012, two graduate students at the University of Toronto built a neural network, a program that learns from examples [F079].
 NARRATOR (calm): Their names were Alex Krizhevsky and Ilya Sutskever [F079].
@@ -437,8 +468,8 @@ NARRATOR (reveal): The same year, it agreed to buy Arm, a British chip designer,
 > recon: yes
 > hook: no
 > show: card "Reconstruction — illustration; reported by unnamed sources" [F075]
-> beat L10.02.01: faceless executives slide letters across a desk; no logos
-> beat L10.02.02: four faceless commissioners raise their hands
+> beat L10.02.02: faceless executives slide letters across a desk; no logos
+> beat L10.02.03: four faceless commissioners raise their hands
 
 NARRATOR (calm): Antitrust officials are the people who decide whether a deal leaves enough competition in a market.
 NARRATOR (tension): Rivals objected. According to people familiar with the process, Google, Microsoft and Qualcomm asked antitrust officials to step in [F075].
@@ -536,7 +567,7 @@ NARRATOR (calm): And according to Nvidia's own annual report, Beijing has been p
 > show: card "Reconstruction — illustration, not a documented meeting"
 > beat L12.03.01: CH04 slides a folder to CH11, greyer now
 > beat L12.03.03: CH03, faceless and silent, sits at the far end of the table
-> beat L12.03.04: CH11 says nothing and looks down the table
+> beat L12.03.06: CH11 says nothing and looks down the table
 
 CH04 (calm): From today, some of your chips need a licence before they ship.
 CH11 (question): Which ones?
@@ -560,20 +591,29 @@ NARRATOR (irony): Remember Diamond, at 86% back in 1995 [F011]? One big buyer, a
 NARRATOR (question, relaunch): So who is really holding the coin?
 
 ## S13 · The coin in the air
-### B13.01 · The arcade
+### B13.01 · Tokyo at night
+> where: an arcade street in Tokyo at night, coloured glow, no logo, no people
+> who: NARRATOR
+> intent: the viewer arrives in the last room of the story (calm breath, D-53)
+> recon: no
+> hook: no
+> silence: 3.0
+> sound: soft arcade chimes, a street at night
+
+### B13.02 · The arcade
 > where: a Tokyo arcade stage, coloured cabinet glow, no logo
 > who: NARRATOR, CH05, CH08, CH14
 > intent: the viewer sees the two men from the low table again
 > recon: yes
 > hook: no
 > show: caption cards "Jensen Huang", "Shoichiro Irimajiri", July 2026 [F071]
-> beat L13.01.01: Huang and Irimajiri stand side by side on the stage, silent
+> beat L13.02.01: Huang and Irimajiri stand side by side on the stage, silent
 
 NARRATOR (calm): In July 2026, Huang and Irimajiri stood together on a stage in a Tokyo arcade [F071].
 NARRATOR (calm): They were there to mark a new partnership between their companies [F071].
 NARRATOR (calm): Huang's lesson from that first bet, in his own words: "Confronting our mistake and, with humility, asking for help saved NVIDIA" [F007].
 
-### B13.02 · The answer
+### B13.03 · The answer
 > where: back in the opening workshop, the full ledger under the lamp
 > who: NARRATOR
 > intent: the viewer gets the answer, and sees which part of it is our reading
@@ -593,7 +633,7 @@ NARRATOR (tension): The line from CUDA to Nvidia's grip on AI is our reading of 
 NARRATOR (irony): And the giant now depends on a few customers, and on Washington and Beijing [F037] [F041] [F053].
 NARRATOR (question, relaunch): The last line of the ledger is still open.
 
-### B13.03 · The coin
+### B13.04 · The coin
 > where: the workshop, the coin spinning on the bench
 > who: NARRATOR
 > intent: the viewer leaves with the coin still in the air
