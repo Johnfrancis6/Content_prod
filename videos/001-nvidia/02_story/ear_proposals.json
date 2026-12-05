@@ -28,7 +28,7 @@
  },
  {
   "id": "EP004",
-  "line": "L05.01.03",
+  "line": "L05.02.03",
   "issue": "the 47-word quote runs as one line; the table read cannot breathe at the '…' cut",
   "proposal": "Split it into two lines at the '…', each citing F070 (no [PAUSE] tag, card 05)",
   "decision": "accepted",
@@ -37,7 +37,7 @@
  },
  {
   "id": "EP005",
-  "line": "L05.02.01",
+  "line": "L05.01.01",
   "issue": "'for his whole career' overstates the source: F072 says 33 years, and his career started before that (F066)",
   "proposal": "Say 'for more than three decades'",
   "decision": "accepted",
@@ -65,7 +65,7 @@
  },
  {
   "id": "EP008",
-  "line": "L07.03.03",
+  "line": "L07.03.04",
   "issue": "two revenue figures in consecutive sentences are hard to compare by ear",
   "proposal": "Say the drop as one concrete share ('about a sixth less')",
   "decision": "refused",
@@ -103,7 +103,7 @@
  },
  {
   "id": "EP012",
-  "line": "L12.02.02",
+  "line": "L12.02.03",
   "issue": "27 words; the chip name, the rule and the charge in one breath",
   "proposal": "Split: the rule hits the H20, then the charge",
   "decision": "accepted",
@@ -130,7 +130,7 @@
  },
  {
   "id": "EP015",
-  "line": "L10.02.02",
+  "line": "L10.02.03",
   "issue": "'four to nothing' may be read by TTS as a score",
   "proposal": "Write 'four votes to none'",
   "decision": "accepted_modified",

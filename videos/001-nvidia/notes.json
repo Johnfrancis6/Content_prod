@@ -599,7 +599,10 @@
   "problem": "The first sentence of the video says Nvidia 'stopped selling the only product it had ever made'. F004 says NV1 sales stopped; F003 says NV1 was the first product; no fact says it was the only one.",
   "effect": "The very first claim a viewer hears goes beyond the documents; a sceptical viewer who checks finds the word 'only' unsupported and doubts the rest.",
   "suspected_cause": "The hook joins two facts (first product, sales stopped) into a stronger third one for punch.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "L01.01.01 now says Nvidia 'stopped selling its very first chip' [F003, F004]; 'only product' is gone.",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0041",
@@ -611,7 +614,10 @@
   "problem": "Right after the fictional workshop scene, the narrator says of CH03 'He had a point', then names Diamond in the next sentence.",
   "effect": "The viewer takes CH03 for a real Diamond buyer whose words were recorded; the Reconstruction card is contradicted by the narrator's own bridge.",
   "suspected_cause": "The narrator's transition validates a fictional character and attaches him to a named real company.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "'He had a point' is cut; the narrator now says 'That buyer is made up. The dependence is not.' before Diamond's 86 % [F011] (L03.03.01–02).",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0042",
@@ -623,7 +629,10 @@
   "problem": "CUDA is named in S07 ('a feature called CUDA') and called a costly bet, but what it does is only said in S08, about 50 s later.",
   "effect": "A viewer with no technical background cannot weigh the 'costly bet' or the S07 relaunch ('who was it for?'); the bet that answers the central question is heard as a name only.",
   "suspected_cause": "The plan put the definition beat (F028/F062) in S08, and the script followed the beat order.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "What CUDA does ('crunch data, not only draw 3D graphics', F062) is now said in S07 right after CUDA is named (L07.01.02); S08 opens with a one-line recall.",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0043",
@@ -635,7 +644,10 @@
   "problem": "Bet four is scored 'half won, half lost'. The Arm loss is documented (F036, F063); nothing documents that Mellanox was a win, only that it was bought (F034).",
   "effect": "The ledger's own rule (a bet is scored only when a document allows it) is broken once, in the section where the narrator is most careful; the viewer can no longer trust what a score means.",
   "suspected_cause": "The score rewards completing a purchase as if completion were success.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Bet four is now scored 'as far as the documents go: one company bought, one deal lost' (L10.03.04); the ledger stamp reads 'Mellanox bought, Arm lost'. No win is claimed.",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0044",
@@ -647,7 +659,10 @@
   "problem": "Huang's '30 days from going out of business' comes after Sega's $5 million and the narrator's 'near-death' line.",
   "effect": "The viewer is unsure when the danger was: after the rescue, the phrase sounds like a new crisis rather than the reason to ask Sega.",
   "suspected_cause": "The staff beat follows the investment in the section order.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "S05 reordered: the staff block with Huang's '30 days' [F072] now comes first (B05.01), then the low table and Sega's money (B05.02); the fictional exchange stays after a time cut (B05.03, N0038 kept).",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0045",
@@ -659,7 +674,10 @@
   "problem": "At the repair counter CH02 asks 'Can the chip pay for it?', and the next narrator lines give the charge 'to cover repairs and replacements' [F022].",
   "effect": "The viewer concludes laptop owners were paid back by Nvidia; no fact says who paid this customer's repair (N0037 kept that out).",
   "suspected_cause": "A fictional question is answered by a real figure in the next block.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "CH02's line is now 'Great. Tell that to my homework.' (L07.02.05): no question about who pays, so the charge [F022] answers nothing he asked.",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0046",
@@ -671,7 +689,10 @@
   "problem": "S10 names seven parties in about 50 s: Mellanox, Arm, SoftBank, Google, Microsoft, Qualcomm, the FTC.",
   "effect": "By ear the viewer loses who objected to whom and who called the deal off.",
   "suspected_cause": "Every party is named by the narrator, including those the story does not need to follow.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "SoftBank is no longer named (L10.03.01 'Arm's owner'); the three objecting companies stay, because F075 attributes the objection to them.",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0047",
@@ -683,7 +704,10 @@
   "problem": "'Most of that money no longer came from gamers. It came from data centers' [F050].",
   "effect": "The viewer believes gamers used to bring most of Nvidia's revenue; no fact in the script gives the earlier split.",
   "suspected_cause": "A contrast was written for rhythm, and only its second half has a fact.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "L11.01.05 now reads 'most of that money now came from one kind of customer: data centers' [F050]; no claim about gamers.",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  },
  {
   "id": "N0048",
@@ -695,6 +719,9 @@
   "problem": "The attribution 'in Nvidia's own telling' / 'by its own account' appears 8 times, twice in a row in S07 and in S08; 'a near-death brush' is quoted in the hook and again in S05.",
   "effect": "The warning becomes a verbal tic the ear stops hearing, and S05's quote lands as a repeat instead of a reveal.",
   "suspected_cause": "Every attributed fact uses the same wording, including where the screen already flags the source.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Hook paraphrases only ('by the company's own later account', L01.01.03); the full 'near-death brush' quote is heard once, in S05. Attribution wording varied: 'as Nvidia tells it', 'the company calls it', 'Nvidia later said so itself', 'the company says'.",
+  "evidence": "script.md v3 (script.json v3), commit after 90f0bbb",
+  "closed_by": "A2"
  }
 ]

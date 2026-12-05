@@ -8,11 +8,12 @@
     "archetype": "early start-up chip engineer (fictional, not a founder): proud of the company's own standard (S03), brings back the sheet (S04), decides with CH11 to build what people buy (S05), meets the returning customer below the 1999 stage (S06)",
     "temperament": "proud, quick, certain; then quiet and stubborn once the standard loses",
     "real_person": false,
-    "lines": 8,
+    "lines": 9,
     "tones_used": [
      "calm",
+     "reveal",
      "tension",
-     "reveal"
+     "irony"
     ],
     "tier": "key",
     "speech": "free"
@@ -83,9 +84,10 @@
     "archetype": "everyman who buys Nvidia cards across the decades, always at the same shop counter with the same clerk (CH17): a young gamer's first card (S06, 1999), a laptop that went black (S07, 2008), a miner buying cards not for games (S09, 2017); one face, several outfits",
     "temperament": "curious, practical, self-mocking; the viewer's stand-in",
     "real_person": false,
-    "lines": 6,
+    "lines": 7,
     "tones_used": [
      "irony",
+     "calm",
      "question",
      "reveal"
     ],
@@ -158,11 +160,11 @@
     "archetype": "purchasing manager of the buyer a supplier cannot lose: speaks as the board maker of 1995; seen silent and faceless as the unnamed big buyer of 2026",
     "temperament": "calm, polite, fully aware of his leverage",
     "real_person": false,
-    "lines": 5,
+    "lines": 6,
     "tones_used": [
      "calm",
-     "irony",
-     "question"
+     "question",
+     "irony"
     ],
     "tier": "tertiary",
     "speech": "free"
@@ -233,10 +235,9 @@
     "archetype": "government trade official (fictional) who tells an Nvidia staffer (CH11) at a long table that some chips now need a licence (S12)",
     "temperament": "dry, procedural, never hostile",
     "real_person": false,
-    "lines": 2,
+    "lines": 4,
     "tones_used": [
-     "calm",
-     "tension"
+     "calm"
     ],
     "tier": "tertiary",
     "speech": "free"
@@ -319,7 +320,7 @@
      "S11 GTC 2024 stage [F076, F077]",
      "S13 Tokyo arcade stage [F071]"
     ],
-    "lines": 4,
+    "lines": 5,
     "quote_facts": [
      "F007",
      "F068",
@@ -329,8 +330,8 @@
     ],
     "tones_used": [
      "calm",
-     "reveal",
-     "tension"
+     "tension",
+     "reveal"
     ]
    },
    "voice": {
@@ -702,11 +703,12 @@
     "real_person": false,
     "tier": "tertiary",
     "speech": "free",
-    "lines": 7,
+    "lines": 9,
     "tones_used": [
      "question",
      "tension",
-     "calm"
+     "calm",
+     "irony"
     ]
    },
    "voice": {
@@ -928,11 +930,11 @@
     "real_person": false,
     "tier": "tertiary",
     "speech": "free",
-    "lines": 5,
+    "lines": 6,
     "tones_used": [
+     "question",
      "irony",
-     "calm",
-     "question"
+     "calm"
     ]
    },
    "voice": {

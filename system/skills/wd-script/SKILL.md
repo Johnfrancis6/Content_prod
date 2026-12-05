@@ -3,7 +3,7 @@ name: wd-script
 description: A2 Script (writer): plan with A3 (stage 03), story side of the cast (03, 04), and the master `script.md`, written for the ear (05).
 ---
 # wd-script
-**Status: stage 03 and 04 parts working** (stage 03 and 04 sessions, 2026-12-05, first runs on 001-nvidia). The stage 05 part is still a stub, written in their stage sessions (D-29). The stage cards win over this file.
+**Status: stage 03, 04 and 05 parts working** (stage 03, 04 and 05 sessions, 2026-12-05, first runs on 001-nvidia). The stage cards win over this file.
 
 ## Read first
 - Stage cards [03-plan-art-direction.md](../../../docs/system/stages/03-plan-art-direction.md), [04-casting.md](../../../docs/system/stages/04-casting.md), [05-script.md](../../../docs/system/stages/05-script.md).
@@ -38,6 +38,18 @@ A2 owns `plan.md` > Promise, Shape, Sections; A3 owns `plan.md` > Art direction 
 4. **Recurring fictional roles** add scenes without adding voices (one pair at one counter across decades).
 5. **`cast.json` > `story`**: update `lines` and `tones_used` from the budget; a new speaking role gets `tier` and `speech: free`; then a Braintrust round on the changed sections.
 
+## Stage 05 logic: the master script, for the ear (with A3 and A4)
+1. **Rate first (D-52).** Read the rate basis A4 set in `system/config/script_rules.json` (`wpm`, with its method and date). Word budget = (10–12 min − planned silences) × wpm; aim at the middle (≈ 11 min) so a voice ±10 % off the basis stays inside 10–12 min. Never pick the rate yourself.
+2. **One section at a time, in plan order.** For each plan section: one `## Snn · title` (same id and title as `plan.md`), then one `### Bnn.mm · context` block per place or moment. Every block carries `where`, `who` (everyone on screen, silent real people and extras included), `intent` (what the viewer should feel), `recon` (`yes` for any drawn scene with a real person or a fictional exchange), `hook`. A3 adds staging notes as `> beat Lnn.nn.nn: action`, `> show:` (cards, documents, graphics, with their fact ids) and `> sound:`. No shot, move or duration.
+3. **Narrator lines**: one idea per sentence, at most one figure per sentence (S5), every sentence with a digit or number word cites its `[Fnnn]` (S1 blocks), each id in its own brackets (`[F023] [F024]`). Use the fact's `wording` for corrected, contested and allegation facts; attribute every telling that is a party's own ("as Nvidia tells it", "the company says"), and vary the wording so it stays audible. Explain each technical word the first time (bible §1). The central question is asked in the hook and answered at the end, with any interpretation said as one (D-46).
+4. **Hook**: the first line has tone `hook` and lands the tipping point before 15 s; the `hook: yes` blocks end by 40 s (S3).
+5. **Relaunches**: flag the line that makes the viewer stay (`relaunch`), at least one every 60–90 s, usually the last line of a section (S4).
+6. **Acted scenes (D-48, D-49)**: fictional characters only, ≤ 8 lines, ≤ 15 words a line, no figure, date, product name or real name, never a reply to a real person; after the scene the narrator says it is illustrated ("That scene is ours. The filing is not.") before the document, and never validates a fictional character as if real (N0041). Real people: a line is their quote (`quote_facts`), cut only at `…`, a long quote split at its `…` into two lines; a retrospective quote is a voice-over memory over a silent scene (N0030). Put a time cut between a real quote and fictional talk.
+7. **Silences (D-40)**: a block with `> silence: N` and no line; its seconds count.
+8. **Convert on every version**: `wd-validate convert VIDEO` (version +1 each time), then `wd-validate video VIDEO` for S2–S5. S2 inside 10–25 % (on 001 near 20 %, D-49).
+9. **Ear proposals (A4)**: decide each one in `ear_proposals.json` (`accepted`, `accepted_modified` or `refused` with a note; `to_franco` after two rounds of disagreement). A refusal names the rule that wins (e.g. a computed share needs A1 and a calc script). Keep `line` pointing at the current line id.
+10. **Braintrust (round 1b, full script)**: the Braintrust writes problem → effect → cause notes on the script (`stage: braintrust_1b`); A2 closes each with the script version as evidence, or refuses it with a reason (Franco at V1). Then convert again and rerun the checks.
+
 ## Rules that bite at stage 03
 - Every figure or date in `plan.md` cites a fact (`[F045]`); amounts written as the fact's rounding (P6, bible §8).
 - What a fact does not say stays out: an interpretation is labelled as one in the plan and on screen (D-46 on 001: CUDA → AI).
@@ -59,10 +71,11 @@ A2 owns `plan.md` > Promise, Shape, Sections; A3 owns `plan.md` > Art direction 
 
 ## Checks
 - Stage 03: P1, P5, P6 (auto, `wd-validate video`), P2 (information), P3 (judge J-P, separate session), P4 (Braintrust form).
-- Stage 05: S1 blocking (the converter refuses the file).
+- Stage 05: S1 blocking (the converter refuses the file); S2–S5 automatic, information only (`wd-validate video`, `script_eval.py`); S6 judge J-S (separate session).
 
 ## Lessons from 001-nvidia (2026-12-05)
 - A device that shows *who is scoring* (the bet ledger) keeps an interpretation visible without a disclaimer every minute.
 - "Data center" revenue is not "AI" revenue: say what the filing measures.
 - Writing the plan's numbers with their ids makes P6 trivial; prose about the plan itself (gates, stages, versions) is not a figure.
 - Session 03b (D-47, D-48): backstage rooms between the ledger entries made the plan livelier without new invented speech for real people. Before staging a real person, check that a fact documents the situation itself, not only the event around it (N0029); stage a retrospective quote as a voice-over memory, not inside the scene it describes (N0030).
+- Stage 05 (script v1–v3): the plan's beats map cleanly onto blocks, but the plan's beat order can leave a term undefined for a minute (CUDA, N0042) or a quote after the rescue it explains (N0044): read each section for "what does the viewer need first", not only for the plan order. The device's own rule must hold in every score ("Bet four" was first scored as a win no document gives, N0043). Writing to 150 wpm would have made the script 25 % too long once Qwen was measured at ≈ 190 wpm: measure first.

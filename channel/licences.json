@@ -12,12 +12,14 @@
   },
   {
    "id": "LIC-QWEN-0001",
-   "item": "Qwen3-TTS (Base, ICL voice cloning)",
+   "item": "Qwen3-TTS 12Hz 1.7B Base (ICL voice cloning) and the qwen-tts 0.1.1 package",
    "kind": "model",
    "source": "Hugging Face (Qwen)",
-   "licence": "Model licence to read at probe T1",
-   "checked": null,
-   "status": "to_check"
+   "licence": "Apache-2.0 (model card front matter 'license: apache-2.0', revision fd4b254389122332181a7c3db7f27e918eec64e3; package qwen-tts 0.1.1 on PyPI: Apache-2.0)",
+   "checked": "2026-12-05",
+   "status": "ok",
+   "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "notes": "read at the stage 05 session while measuring the speech rate (T1 rate part); cloning ElevenLabs samples stays the grey zone accepted in D-18 (LIC-EL-0001)"
   },
   {
    "id": "LIC-EL-0001",
@@ -223,6 +225,17 @@
    "decision": "D-18",
    "video": "001-nvidia",
    "notes": "sample 16.5 s, sha256 424e07747565bc70…, Drive id 1KXc3TbUe9aK29bbxfZtSinXcekJEMtUw"
+  },
+  {
+   "id": "LIC-WSP-0001",
+   "item": "faster-whisper 1.2.1 with the Whisper small.en model (Systran/faster-whisper-small.en): transcription tool, never published",
+   "kind": "tool",
+   "source": "PyPI and Hugging Face (Systran; OpenAI Whisper)",
+   "licence": "MIT (model card front matter 'license: mit'; faster-whisper MIT)",
+   "url": "https://huggingface.co/Systran/faster-whisper-small.en",
+   "checked": "2026-12-05",
+   "status": "ok",
+   "notes": "used by A4 to confirm sample texts and check Qwen takes (word error), stage 05 session"
   }
  ]
 }

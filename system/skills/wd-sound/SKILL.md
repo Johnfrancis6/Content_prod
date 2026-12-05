@@ -3,7 +3,7 @@ name: wd-sound
 description: A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3-TTS on Colab, run by Franco), mix.
 ---
 # wd-sound
-**Status: stage 04 part working** (stage 04 session, 2026-12-05, first run on 001-nvidia). Stage 05, 06, 07 and 09 parts are still stubs. The stage cards win over this file.
+**Status: stage 04 and 05 parts working** (stage 04 and 05 sessions, 2026-12-05, first runs on 001-nvidia). Stage 06, 07 and 09 parts are still stubs. The stage cards win over this file.
 
 ## Purpose
 A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3-TTS on Colab, run by Franco), mix. Every voice is found by Franco (D-24) and must be clearly distinct, and never a real person's.
@@ -25,9 +25,17 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 6. **Verify the tool before writing the how-to**: reread ElevenLabs' Voice Library guide, pricing and Prohibited Use Policy and date them in the brief; never rely on an earlier session's reading.
 7. **After Franco's samples**: move `CHnn_sample.mp3` from `inbox/` to `cast/`, set `status: sample_received`, add the licence entry (`channel/licences.json`), run the blind A/B pairs for CA3 at V1; lock at V1.
 
+## Stage 05 logic: the rate basis, then ear proposals (D-52)
+1. **Measure the rate before A2 writes.** Pull the samples from Drive (`rclone copy wddrive:videos/VIDEO/cast …`, `wddrive:channel/narrator …`) into the scratchpad; check each sha256 against `media.json`. Transcribe each sample (faster-whisper `small.en`, CPU) and compare with its `sample_text` (word match ≥ 0.95, else the sample read something else); rate = words of the sample text ÷ clip seconds × 60.
+2. **Qwen (rate part of T1)** when it can run: `qwen-tts` with `Qwen/Qwen3-TTS-12Hz-1.7B-Base`, ICL clone of the narrator sample with its verified `ref_text`, 3 script passages of 40–50 words (one with a written-out amount); transcribe the takes to check nothing was skipped; rate = words ÷ audio seconds. Measured 2026-12-05 on 4 CPU cores: load 24 s, ≈ 5× real time (63–82 s for 12–16 s of audio), 173–211 wpm, 191.7 overall.
+3. **Pick the basis**: the narrator carries ≈ 80 % of the words and the final voice is Qwen (D-05), so the basis is Qwen's measured narrator rate, rounded down; record it in `system/config/script_rules.json` (`wpm`, `_wpm_status` with method, date, measured vs assumed), in `narrator.json` > `wpm_measured`, and in the header of `script.md`. Franco does not decide it. Re-measure at stage 07 on the final takes.
+4. **Ear proposals** (`02_story/ear_proposals.json`, `EPnnn`, `round` 1 or 2): read every line of `script.json` aloud at the basis rate and flag what the ear cannot carry: more than ~20 words or two ideas in one breath, a figure and a date fighting for stress, several names in one sentence, a long quote with no breath at its `…`, a word TTS may misread, a phrase that sounds like a different claim than the fact. Each entry gives the `issue` and a `proposal`; A2 writes the `decision`. Never rewrite the script yourself, never propose a new figure (that is A1).
+5. **Lexicon**: every name, acronym or model number TTS may misread goes to `channel/lexicon.tsv` (`written`, `spoken`, `note` with its fact id); the script keeps the written form.
+
 ## Outputs (each must pass `wd-validate`)
 - Stage 04: `cast.json` > `voice`, `03_cast/voice_briefs.md` (French), `channel/narrator/narrator.json` > `voice.brief`
-- Later: `ear_proposals.json` (proposals), `lines.json`, `blocks.json`, `mix.json`; WAV in Drive
+- Stage 05: the rate basis (`script_rules.json` > `wpm`), `ear_proposals.json` (proposals), `channel/lexicon.tsv`
+- Later: `lines.json`, `blocks.json`, `mix.json`; WAV in Drive
 
 ## Prohibited
 - a voice that imitates a real person, or a search or clone built from a real person's name or recording (D-48, ElevenLabs Prohibited Use Policy §3)
@@ -44,3 +52,4 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 ## Lessons from 001-nvidia (2026-12-05)
 - Seven character voices plus the narrator fit in a voice map only once genders and accents are spread; three male voices in their 30s–50s with American accents would have collided.
 - A recurring pair (the buyer and the clerk at the same counter) adds scenes without adding voices.
+- Stage 05: the ElevenLabs samples ran 173–200 wpm although briefed "medium" or "slow"; Qwen cloning the narrator ran ≈ 190 wpm, faster than its own reference (180). Plan word budgets made at 150 wpm were ≈ 25 % short of runtime.

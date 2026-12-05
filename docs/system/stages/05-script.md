@@ -14,6 +14,8 @@ Write the master file `script.md`, write for the ear, and fold in A4's ear propo
 
 ## Tools
 The `script.md` → `script.json` converter, and the automatic fact check (`wd-validate`). Both run on every version.
+- `wd-validate video` computes S2–S5 from `script.json` (`system/wdlib/script_eval.py`), at the rate basis A4 sets in `system/config/script_rules.json` (D-52; 190 wpm measured on Qwen3-TTS, 2026-12-05).
+- A4 measures the rate on the voice samples and on Qwen (transcription to confirm the text, then words ÷ seconds) before A2 writes; A2 writes to the word budget that gives 10–12 min at that rate.
 
 ## Prohibited
 - A number, name or date without `[Fnnn]`.
@@ -34,8 +36,8 @@ The `script.md` → `script.json` converter, and the automatic fact check (`wd-v
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
 | S1 | Fact links: numbers, names and dates without a valid `[F]` / `[C]` | 0 | auto — blocking |
-| S2 | Dialogue share (D-19) | 10–25 % of running time | auto (`script.json` stats) |
-| S3 | Hook timing, at the measured words per minute (T1) | tipping point ≤ 15 s; hook block ≤ 40 s | auto (block `hook: yes`) |
-| S4 | Relaunch rhythm: longest stretch without a relaunch line | ≤ 90 s estimated | auto (lines tagged `relaunch`) |
-| S5 | Ear: sentences with more than one figure / mean sentence length | 0 / ≤ 20 words (starting guess) | auto |
+| S2 | Dialogue share (D-19) | 10–25 % of running time | auto (`script.json` stats: words of every speaker but the narrator ÷ all spoken words, equal to running time at one rate) |
+| S3 | Hook timing, at the rate basis (`wpm_used`) | tipping point ≤ 15 s; hook block ≤ 40 s | auto (tipping point = end of the first line with tone `hook`; hook = blocks `hook: yes`) |
+| S4 | Relaunch rhythm: longest stretch without a relaunch line | ≤ 90 s estimated | auto (lines tagged `relaunch`, from 0 s to the end, silences counted) |
+| S5 | Ear: sentences with more than one figure / mean sentence length | 0 / ≤ 20 words (starting guess) | auto (a figure = digits not glued to letters, years excluded) |
 | S6 | Story pull: would a viewer with no finance background follow the company's story and want the answer (D-39)? | judge ≥ 3.5 / 5 | judge, rubric J-S |
