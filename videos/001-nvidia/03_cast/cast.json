@@ -32,7 +32,8 @@
     "sample": "cast/CH01_sample.mp3",
     "sample_text": "Look at this board. Every part of it was designed in this room, by people who barely sleep. It doesn't copy anybody. If the game makers write for it, nothing on the market will run their games better. That's the whole idea. Now we just need them to believe it as much as we do.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0003"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",
@@ -106,7 +107,8 @@
     "sample": "cast/CH02_sample.mp3",
     "sample_text": "Okay, so I saved for this all summer. Mowing lawns, washing dishes, the whole thing. The guy at the counter asks me if I even know what it does. Honestly? Not really. But I know my games are going to look amazing tonight, and that's enough for me.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0004"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",
@@ -180,7 +182,8 @@
     "sample": "cast/CH03_sample.mp3",
     "sample_text": "I like what you've built. But let me tell you how this works on my side of the table. I buy what my customers ask for, and my customers buy what their games are written for. So the real question isn't whether your chip is good. It's who's going to write for it.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0005"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",
@@ -253,7 +256,8 @@
     "sample": "cast/CH04_sample.mp3",
     "sample_text": "I'm not here to argue about your business. My job is simpler than that. From today, some products need a licence before they leave the country. You apply, we review, and we tell you the answer. Nothing personal. If you have questions, put them in writing and we'll get back to you.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0006"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",
@@ -344,7 +348,8 @@
     "sample": "cast/CH05_sample.mp3",
     "sample_text": "The workshop was quiet after midnight. A single lamp lit the bench, and the boards were stacked in rows, waiting to be tested. Nobody spoke much. Each test took a few minutes, and each result was written down by hand before the next one started.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0007"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",
@@ -719,7 +724,8 @@
     "sample": "cast/CH11_sample.mp3",
     "sample_text": "I read it twice, just to be sure. Then I read it again, because I didn't want it to say what it says. So, who's still writing for our chip? Anybody? Because I've got a customer on the phone tomorrow morning, and I'd love to tell him something other than nothing.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0008"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",
@@ -944,7 +950,8 @@
     "sample": "cast/CH17_sample.mp3",
     "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0009"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",

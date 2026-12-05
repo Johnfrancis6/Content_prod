@@ -3,11 +3,11 @@
  "voice": {
   "brief": "male, 30–40, General American, warm mid-baritone, clear diction, medium pace (about 150 wpm, assumed until T1); a curious, precise storyteller with dry humour who is surprised along with the viewer (bible §3); never a movie-trailer voice, never a news anchor, never an expert's tone. Channel voice: no character of any video may share both its gender and its accent (voice map, wd-sound). Library filters: Language English, Accent American, Gender Male, Age Young or Middle Aged, Category Narration; keywords: storyteller, documentary, warm. Voice Design prompt (plan B): A man in his thirties with a General American accent, warm mid-baritone voice, clear diction, medium pace, curious and precise storyteller with a hint of dry humour, documentary narration, studio quality. Sample text (≈ 22 s): Every company tells its story the same way: a garage, a bold idea, a lucky break. The paperwork usually tells a different one. So we open the files, follow the decisions one at a time, and look for the people who were in the room when it almost went wrong. Some of them never made the headlines. Written by A4 at the stage 04 session (2026-12-05); proposed, Franco finds the voice (D-24).",
   "elevenlabs_voice": null,
-  "sample": null,
-  "licence_ref": null
+  "sample": "channel/narrator/NARRATOR_sample.mp3",
+  "licence_ref": "LIC-EL-0002"
  },
  "tone_clips": {},
  "wpm_measured": null,
  "fallback": "ElevenLabs direct, same voice, within the paid quota (orchestration.md > Failures)",
- "status": "pending"
+ "status": "sample_received"
 }
