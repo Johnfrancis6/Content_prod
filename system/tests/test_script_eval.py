@@ -58,6 +58,7 @@ class ScriptEvalTests(unittest.TestCase):
         self.assertEqual(se.figures("In 1995, Diamond brought in 86% of revenue."), ["86"])
         self.assertEqual(se.figures("Its A100 and H100 chips, the NV1 and 3D graphics."), [])
         self.assertEqual(se.figures("Revenue fell from $4.1 billion to $3.4 billion."), ["$4.1", "$3.4"])
+        self.assertEqual(se.figures("It paid $2000 in 1999."), ["$2000"])   # an amount that looks like a year (05b)
         s = script([block("B01.01", [line("L01.01.01", "NARRATOR", 0, text="It fell from $4.1 billion to $3.4 billion. In 2009 it lost $30 million.")])])
         value, ok, note, bad = se.s5(s)
         self.assertEqual(value, 1)

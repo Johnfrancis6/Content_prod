@@ -42,7 +42,7 @@ def timeline(script):
 
 
 def figures(sentence):
-    return [m.group(0) for m in RE_NUMBER.finditer(sentence) if not RE_YEAR.match(m.group(0).lstrip("$"))]
+    return [m.group(0) for m in RE_NUMBER.finditer(sentence) if not RE_YEAR.match(m.group(0))]  # "$2000" is an amount, not a year
 
 
 def s2(script):
