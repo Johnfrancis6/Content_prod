@@ -60,10 +60,23 @@ def lexicon(path):
     return sorted(keep, key=lambda p: -len(p[0]))  # longest first (GTX 580s before GTX)
 
 
-def speak(text, lex):
+def speak(text, lex, decimals=False):
     for w, s in lex:
         text = re.sub(rf"(?<![\w-]){re.escape(w)}(?![\w-])", s, text)
+    if decimals:
+        text = spoken_decimals(text)
     return text
+
+
+def spoken_decimals(text):
+    """Decimals said in full, in the text sent to the model only: '$215.9 billion' → '215 point 9 billion dollars',
+    '$1.25 billion' → '1 point 2 5 billion dollars', '89.7%' → '89 point 7 percent'. Session 06c: Whisper heard
+    '$215 $9 billion' and '$17, $1 million' in two takes, the 'point' never written (a skipped 'point' would change
+    the figure)."""
+    pt = lambda m: f"{m.group(1)} point {' '.join(m.group(2))}"
+    text = re.sub(r"\$(\d+)\.(\d+)(\s(?:million|billion|trillion))?",
+                  lambda m: f"{pt(m)}{m.group(3) or ''} dollars", text)
+    return re.sub(r"(\d+)\.(\d+)\s?%", lambda m: f"{pt(m)} percent", text)
 
 
 def narrator_sample_text(narrator):
@@ -100,6 +113,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--seed", type=int, default=1234)
     ap.add_argument("--note", default="")
+    ap.add_argument("--spoken-decimals", action="store_true", help="say decimals in full (see spoken_decimals)")
+    ap.add_argument("--remake", default="", help="A,B,C: make these lines again even if their WAV exists (with --resume)")
     a = ap.parse_args()
 
     import torch, soundfile as sf
@@ -135,27 +150,36 @@ def main():
     def write_meta(takes):
         meta = {"model": MODEL, "mode": "ICL voice clone", "voices": refs, "seed": a.seed,
                 "load_s": round(load_s, 1), "script": a.script, "lines": a.lines,
-                "lexicon": [f"{w} → {s}" for w, s in lex], "note": a.note,
+                "lexicon": [f"{w} → {s}" for w, s in lex], "note": a.note, "spoken_decimals": a.spoken_decimals,
                 "scratch": "never published", "takes": takes}
         if not a.cast:  # keep the single-voice fields of the 05d record
             meta.update(refs["*"])
         meta_f.write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
 
+    remake = set(filter(None, a.remake.split(",")))
+    run = {l["id"] for l in lines}
+    # with --resume, takes of lines outside this run are kept, in script order
+    keep_others = [t for t in old.values() if t["line"] not in run]
+    order = {l["id"]: i for i, l in enumerate(script_lines(a.script))}
     takes = []
+
+    def all_takes():
+        return sorted(keep_others + takes, key=lambda t: order.get(t["line"], 10 ** 6))
     for l in lines:
         f = out / f"{l['id']}.wav"
-        if a.resume and f.exists() and l["id"] in old:
+        if a.resume and f.exists() and l["id"] in old and l["id"] not in remake:
             takes.append(old[l["id"]]); continue
-        said = speak(l["text"], lex)
+        said = speak(l["text"], lex, a.spoken_decimals)
         torch.manual_seed(a.seed)
         t1 = time.time()
         wavs, sr = tts.generate_voice_clone(text=said, language="English", voice_clone_prompt=prompt_for(l["speaker"]))
         sf.write(f, wavs[0], sr)
         takes.append({"line": l["id"], "speaker": l["speaker"], "text": l["text"], "said": said, "file": f.name,
-                      "audio_s": round(len(wavs[0]) / sr, 3), "compute_s": round(time.time() - t1, 1)})
+                      "audio_s": round(len(wavs[0]) / sr, 3), "compute_s": round(time.time() - t1, 1),
+                      **({"seed": a.seed} if a.seed != 1234 else {}), **({"remade": True} if l["id"] in remake else {})})
         print(takes[-1], flush=True)
-        write_meta(takes)  # after every take: a stopped run resumes from here
-    write_meta(takes)
+        write_meta(all_takes())  # after every take: a stopped run resumes from here
+    write_meta(all_takes())
 
 
 if __name__ == "__main__":
