@@ -12,6 +12,11 @@ to the same loudness (ffmpeg loudnorm, −18 LUFS) so a character is not louder 
 Writes to DIR2: `table_read.wav` and `.mp3`, `timeline.json` (every line and block with start and
 end in seconds, Whisper's transcript and word match, the measured running time) and, with
 `--only-check`, the Whisper part alone. A take with word match < 0.95 is listed in `flags`.
+
+`--record VIDEO_DIR` also writes the Git record `VIDEO_DIR/04_audio/table_read.json` (formats.md; T2r
+reads it), with the Drive paths given by `--drive` (default `audio/table_read`). Each flag carries a
+verdict: `open` when new; a verdict A4 already wrote there (spelling, misread, remade) is kept while the
+take is the same (same match).
 Needs ffmpeg, faster-whisper (MIT, LIC-WSP-0001). Reuses rate_check.py's helpers.
 """
 import argparse, json, subprocess, sys
@@ -34,6 +39,31 @@ def silence(path, seconds):
     ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", f"{seconds:.3f}", "-c:a", "pcm_s16le", path)
 
 
+def record(res, script, video, drive):
+    """The Git record of the table read (formats.md > table_read.json); keeps A4's verdicts on unchanged flags."""
+    import datetime as dt
+    path = video / "04_audio" / "table_read.json"
+    old = {f["id"]: f for f in json.loads(path.read_text())["flags"]} if path.exists() else {}
+    flags = []
+    for f in res["flags"]:
+        o = old.get(f["id"])
+        keep = o and o["match"] == f["match"]
+        flags.append({"id": f["id"], "speaker": f["speaker"], "match": f["match"], "heard": f["heard"],
+                      "verdict": o["verdict"] if keep else "open", **({"why": o["why"]} if keep and o.get("why") else {})})
+    doc = {"video": script["video"], "script_version": script["version"], "date": dt.date.today().isoformat(),
+           "takes": f"{drive}/takes", "mix": f"{drive}/table_read.mp3", "model": res["model"], "voices": res["voices"],
+           "gap_s": res["gap_s"], "loudness": res["loudness"], "running_time_s": res["running_time_s"], "words": res["words"],
+           "wpm_with_gaps_and_silences": res["wpm_with_gaps_and_silences"], "speech_only_wpm": res["speech_only_wpm"],
+           "min_match": res["min_match"], "lines_checked": res["lines_checked"], "lines_at_or_above_min": res["lines_at_or_above_min"],
+           "flags": flags,
+           "blocks": [{"id": b["id"], "start": b["start"], "end": b["end"], "silence_s": b["silence_s"]} for b in res["blocks"]],
+           "lines": [{"id": l["id"], "speaker": l["speaker"], "start": l["start"], "end": l["end"], "match": l["match"], "heard": l["heard"]}
+                     for l in res["lines"]],
+           "scratch": "never published"}
+    path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"WROTE {path}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--takes", required=True)
@@ -42,6 +72,8 @@ def main():
     ap.add_argument("--min-match", type=float, default=0.95)
     ap.add_argument("--only-check", action="store_true", help="Whisper check only, no mixdown")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--record", help="video folder: write 04_audio/table_read.json")
+    ap.add_argument("--drive", default="audio/table_read", help="Drive folder of the table read, relative to the video")
     a = ap.parse_args()
 
     import numpy as np
@@ -122,6 +154,8 @@ def main():
         ff("-i", wav, "-c:a", "libmp3lame", "-b:a", "128k", out / "table_read.mp3")
         res["mix_s"] = round(dur(wav), 2)
     prev.write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")
+    if a.record and not missing:
+        record(res, script, Path(a.record), a.drive)
     print(json.dumps({k: v for k, v in res.items() if k not in ("blocks", "lines")}, ensure_ascii=False, indent=1))
 
 

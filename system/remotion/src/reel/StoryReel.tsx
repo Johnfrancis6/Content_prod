@@ -60,6 +60,12 @@ export const ReelStill: React.FC<{block: string; option?: LookOption}> = ({block
   );
 };
 
+// All the board's stills in one render: frame i = the still of block i (render with --sequence)
+export const ReelStills: React.FC<{option?: LookOption}> = ({option}) => {
+  const i = useCurrentFrame();
+  return <ReelStill block={REEL.blocks[Math.min(i, REEL.blocks.length - 1)].id} option={option} />;
+};
+
 // Franco's visual session (D-43): the same block and line under each look option
 export const LookFrame: React.FC<{block: string; line: string; option: LookOption}> = ({block, line, option}) => {
   const b = REEL.blocks.find((x) => x.id === block)!;

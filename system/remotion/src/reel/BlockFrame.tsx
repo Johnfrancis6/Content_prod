@@ -30,6 +30,12 @@ const trim = (x: number) => x.toFixed(1).replace(/\.0$/, '');
 export const formatFact = (f: FactView): string | null => {
   if (f.value === null || f.value === undefined) return null;
   const v = f.value;
+  // a qualifier in the unit ('USD m (upper bound)') is kept after the figure
+  const q = (f.unit ?? '').match(/\(([^)]+)\)/);
+  if (q) {
+    const base = formatFact({...f, unit: (f.unit ?? '').replace(q[0], '').trim()});
+    return base && `${base} (${q[1]})`;
+  }
   const u = (f.unit ?? '').trim();
   const money = (usd: number) => (usd >= 1e12 ? `$${trim(usd / 1e12)} trillion` : usd >= 1e9 ? `$${trim(usd / 1e9)} billion` : usd >= 1e6 ? `$${trim(usd / 1e6)} million` : `$${usd.toLocaleString('en-US')}`);
   if (u === 'USD') return money(v);
@@ -159,7 +165,7 @@ export const BlockFrame: React.FC<FrameProps> = ({block, line, t, option, money,
   const lamp = silent ? 0.55 : 1;
 
   // data panel content from `show` facts
-  const numeric = b.show.flatMap((x) => x.facts).filter((f) => formatFact(f) !== null);
+  const numeric = b.show.flatMap((x) => x.facts).filter((f, i, all) => formatFact(f) !== null && all.findIndex((g) => g.id === f.id) === i);
   const curveItem = b.set === 'curve' ? b.show.find((x) => x.facts.filter((f) => formatFact(f)).length >= 2) : undefined;
 
   return (
@@ -253,7 +259,7 @@ export const BlockFrame: React.FC<FrameProps> = ({block, line, t, option, money,
         })}
         {/* figures of data blocks (not the curve): each numeric fact as an amber counter */}
         {data && !curveItem && numeric.length > 0 && (
-          <div style={{position: 'absolute', left: b.set === 'document' ? 1000 : 720, top: b.set === 'document' ? 560 : 260, width: b.set === 'document' ? 720 : 1000, display: 'flex', flexWrap: 'wrap', gap: 18}}>
+          <div style={{position: 'absolute', left: b.set === 'document' ? 560 : 720, top: b.set === 'document' ? 180 : 260, width: b.set === 'document' ? 400 : 1000, display: 'flex', flexWrap: 'wrap', gap: 18}}>
             {numeric.slice(0, 4).map((f) => (
               <div key={f.id} style={{background: s.panel, borderRadius: 10, padding: '10px 22px', border: `3px solid ${s.ink}`}}>
                 <div style={{fontFamily: s.titleFont, fontSize: 64, color: s.accent, lineHeight: 1}}>{formatFact(f)}</div>
