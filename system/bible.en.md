@@ -1,4 +1,4 @@
-# Whose Dime channel bible — v1.2 (English, for agents)
+# Whose Dime channel bible — v1.3 (English, for agents)
 Translation of `docs/bible.md`, which is Franco's version and **wins in any conflict**. Update this file whenever the French bible changes.
 **Principle (D-20)**: the bible sets the **rules** (sources, prohibitions, YouTube policy, narrator). Its lists and banks are **starting points**, not templates: style, components and wording change from one video to the next, following the story.
 Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over time (D-20) · **[to define]** at the style session (D-32) or on the pilot.
@@ -34,7 +34,11 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
 - **Relaunches**: one every 60–90 s (a new question, a twist, a reveal, a change of point of view).
 - **The central question** is set up in the hook, fed by the relaunches and resolved at the end. The answer may be a surprise.
 - **Dialogue** **[decided D-19]**: 10–25 % of running time. It is given to **archetypes** (the founder, the banker, the retiree whose pension fund paid…), carries no sourced figure, and every reconstructed scene is flagged on screen.
-- **Real people** speak only through **documented quotes**, read by the narrator with a change of tone. Never invented dialogue.
+- **Real people** **[decided D-48]**:
+  - the narrator may read their **documented quotes**, with a change of tone;
+  - they may be **drawn** in the base style, without caricature, identified by a caption card (name) and one documented attribute, and **act silently** in a documented situation;
+  - they may **speak a line taken only from their own documented words** (the quote of a verified fact, trimmed without changing its meaning), in a **distinct voice that never imitates them**; the screen shows "Reconstruction — from <source>";
+  - **never invented dialogue** for them, and no thoughts attributed to them: a thought bubble holds only their own documented words.
 - **Uncertainty levels** **[decided]**: anything not established is attributed. The wordings below are examples, not a mandatory bank.
 
 | Level | Meaning | Example wording |
@@ -100,7 +104,7 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
 4. A fake document presented as real. A generated document is always scribbled and unreadable.
 5. Financial advice, or a narrator presented as an expert.
 6. A figure, name or date without a fact id.
-7. Invented dialogue for a real person.
+7. Invented dialogue for a real person (D-48: only their own documented words, flagged on screen), or a voice that imitates them.
 8. Reusing anything specific to Crayon Capital or another channel: characters, palette, catchphrases, packaging. Copying another channel's thumbnail or title.
 9. A press-article screenshot beyond a short, sourced quote.
 10. A sound, track, font or voice that is not in the licence register.

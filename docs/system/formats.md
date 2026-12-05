@@ -78,7 +78,7 @@ CH01 (irony): Sure. Cheap for who?
 - `> hook: yes` marks the block or blocks that form the hook.
 - `> silence: 4.0` (D-40) marks a moment of silence: no voice, only the background sound; estimated seconds. A block with `silence` may have no spoken line; its seconds count in `est_duration_s` and become `silence_s` in `script.json`.
 - Accepted tones (bible §7): `calm, tension, irony, reveal, hook, question`. The list can only change in the bible.
-- The converter (`wd-validate convert`) **refuses** a file that has: an unknown tone; an unknown fact id; a figure without `[F…]`; a speaker missing from `cast.json`; a forbidden tag; dialogue spoken by a real person; a forbidden phrase. It also refuses a block without `where`, `who`, `intent`, `recon` or `hook`, a speaker absent from `who`, and any line that is neither `> field: value` nor a spoken line.
+- The converter (`wd-validate convert`) **refuses** a file that has: an unknown tone; an unknown fact id; a figure without `[F…]`; a speaker missing from `cast.json`; a forbidden tag; a line by a real person that is not their own documented words (D-48: `speech: quotes_only`, the line cites a fact of `quote_facts` whose `quote` holds the words, verbatim or cut at `…` without adding any word, in a block with `> recon: yes`); a line by a real person with `speech: none` or by an extra; a forbidden phrase. It also refuses a block without `where`, `who`, `intent`, `recon` or `hook`, a speaker absent from `who`, and any line that is neither `> field: value` nor a spoken line.
 - "Figure without `[F…]`" (S1, **starting point**): every **sentence** that holds a digit, `%` or a number word (million, billion…) cites at least one `[F…]` or `[C…]`. Names are not detected automatically.
 - Tones, line flags and forbidden phrases live in `system/config/script_rules.json`, a mirror of the bible that CI keeps in sync. Words per minute: 150, assumed until T1.
 
@@ -115,6 +115,7 @@ Optional: `direction` (A Lamp, B Daylight, C Print or a mix, D-43) and `status` 
   "look": {"style": "base D-30", "build": {"body_w": 0.92, "body_h": 1.18, "legs": 0.64}, "outfit": "faded windbreaker, cap",
            "sheet": "cast/CH01_sheet.png", "component": "system/remotion/characters/Egg.tsx", "status": "locked"}}]}
 ```
+Story fields added by D-48: `tier` (`key` · `tertiary` · `extra`; an extra never speaks), `speech` (`none` · `quotes_only` · `free`; a real person is `none` or `quotes_only`, never `free`), `quote_facts` (the facts whose quotes hold a real person's own words), `identified_by` (caption card and one documented attribute, never exaggerated features), `silent_scenes` (documented situations where a real person acts silently, with fact ids). Example of a real person (story only): `"real_person": true, "tier": "key", "speech": "quotes_only", "quote_facts": ["F007"], "identified_by": "caption card with his name; black leather jacket in scenes after 2010", "silent_scenes": ["Denny's booth, 1993"]`.
 `voice_briefs.md` gives each brief in French for Franco: the character, the voice style, the ElevenLabs search words, and a 15–25 s sample sentence.
 
 ## `ear_proposals.json` (A4 proposes, A2 decides)

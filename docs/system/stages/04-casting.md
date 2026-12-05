@@ -14,7 +14,8 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 - From A3: one model sheet per character (poses, mouths, eyebrows), either as a coded component or as Gemini images.
 
 ## Prohibited
-- A real person as a character with invented lines (real people speak only through documented quotes read by the narrator).
+- A real person with invented lines or attributed thoughts, a caricature, or a voice that imitates them (D-48). A real person is drawn in the base style, identified by a caption card and one documented attribute, acts silently in documented situations, and speaks only their own documented words (`speech: quotes_only`, `quote_facts`), flagged "Reconstruction — from <source>".
+- An extra (`tier: extra`) who speaks.
 - Copying the characters of the reference images (bible §6).
 
 ## Done when
@@ -29,4 +30,5 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 | CA1 | Completeness: characters with `story`, `voice` and `look` filled in | 100 % | auto (schema) — blocking at V1 |
 | CA2 | Brief usability: Franco's search time per voice | ≤ 15 min (starting guess) | Franco logs the minutes |
 | CA3 | Distinct voices: pairs of cast voices (narrator included) that Franco confuses on a blind A/B of the samples | 0 | Franco, at V1 (yes / no per pair) |
+| CA5 | Real people (D-48): every `real_person` character has `speech` `none` or `quotes_only`, `identified_by`, and each of its `quote_facts` is a verified fact with a quote that went through fact-check (`counter_check` confirmed or corrected); extras have `speech: none` | 100 % | auto (`wd-validate video`), information only (D-34); the converter refuses any other real-person line |
 | CA4 | Model sheet: each sheet has ≥ 4 poses and ≥ 3 mouth shapes, and matches the base style | 100 %; Franco ≥ 4 / 5 | auto count + Franco at V1 |

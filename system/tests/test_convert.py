@@ -9,6 +9,15 @@ EX = formats_examples()
 CAST = copy.deepcopy(EX["cast"])
 CAST["characters"].append({"id": "CH02", "label": "council member"})
 CAST["characters"].append({"id": "CH03", "label": "the real CEO", "story": {"archetype": "x", "temperament": "y", "real_person": True}})
+QFACT = {"id": "F900", "type": "opinion", "claim": "the CEO's lesson", "value": None, "unit": None, "as_of": "2023-05-27",
+         "source": "SRC01", "locator": "p1", "status": "verified", "risk": "sensitive", "wording": None, "calc": None,
+         "quote": "Confronting our mistake and, with humility, asking for help saved the company,"}
+FACTS_Q = copy.deepcopy(EX["facts"]); FACTS_Q["facts"].append(QFACT)
+CAST_Q = copy.deepcopy(CAST)
+CAST_Q["characters"].append({"id": "CH04", "label": "the real founder", "story": {"archetype": "x", "temperament": "y",
+    "real_person": True, "tier": "key", "speech": "quotes_only", "quote_facts": ["F900"]}})
+CAST_Q["characters"].append({"id": "CH05", "label": "diner", "story": {"archetype": "x", "temperament": "y",
+    "real_person": False, "tier": "extra", "speech": "none", "lines": 0}})
 
 HEAD = """## S01 · Test
 ### B01.01 · Test block
@@ -56,6 +65,27 @@ class ConverterTests(unittest.TestCase):
         self.assertRefused("NARRATOR (calm): Buckle up, this is wild.\n", "PHRASE", "buckle up")
         self.assertRefused("NARRATOR (calm, shouted): Hello.\n", "TONE", "line flag 'shouted'")
         self.assertRefused("NARRATOR (calm): Hello.\nThis line is loose prose.\n", "SYNTAX", "unrecognised line")
+
+    def runq(self, body, recon="yes"):
+        head = HEAD.replace("> who: NARRATOR, CH01, CH03", "> who: NARRATOR, CH04, CH05").replace("> recon: no", f"> recon: {recon}")
+        return convert(head + body, video="001-example", facts=FACTS_Q, cast=CAST_Q)
+
+    def test_real_person_own_words_d48(self):
+        doc, errs = self.runq("CH04 (calm): Confronting our mistake and, with humility, asking for help saved the company. [F900]\n")
+        self.assertEqual([str(e) for e in errs], [])
+        doc, errs = self.runq("CH04 (calm): Confronting our mistake… asking for help saved the company. [F900]\n")
+        self.assertEqual([str(e) for e in errs], [])
+
+    def test_real_person_refusals_d48(self):
+        def refused(body, fragment, recon="yes"):
+            doc, errs = self.runq(body, recon)
+            self.assertIsNone(doc)
+            self.assertTrue(any(e.code == "REAL_PERSON" and fragment in e.message for e in errs), [str(e) for e in errs])
+        refused("CH04 (calm): We will win this market, believe me. [F900]\n", "not their own documented words")
+        refused("CH04 (calm): Asking for help saved the company, and confronting our mistake. [F900]\n", "not their own documented words")
+        refused("CH04 (calm): Confronting our mistake saved us.\n", "must cite a fact of quote_facts")
+        refused("CH04 (calm): Confronting our mistake and, with humility, asking for help saved the company. [F900]\n", "recon: yes", recon="no")
+        refused("CH05 (calm): One coffee please.\n", "never speaks")
 
     def test_sentence_level_fact_rule(self):
         doc, errs = run("NARRATOR (calm): In 2018 it raised {{$9.3 billion}} [F012]. Nobody asked why.\n")

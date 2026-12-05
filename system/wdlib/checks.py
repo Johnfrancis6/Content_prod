@@ -4,7 +4,7 @@ Three layers, all reported with the file and the JSON path or line number:
 1. schemas (every JSON file has one, and sits where formats.md > Tree puts it);
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
 3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
-   plus the non-blocking automatic K2 K3 (counter_check.md) and P1 P2 P4 P5 P6 (stage 03, plan.py).
+   plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 (stage 03, plan.py) and CA5 (stage 04, D-48).
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -367,6 +367,31 @@ def _blocking(folder, report, gate):
             note.append("casting not due yet (stage 04)")
         res.append(_result("CA1", round(1 - len(incomplete) / n, 3), (not bad) if (due or not bad) else None,
                            note="; ".join(note) or None))
+        # CA5 (card 04, D-48): real people are silent or speak only their own documented, fact-checked words; extras never speak.
+        fmap = {f["id"]: f for f in facts["facts"]} if facts else {}
+        ca5_bad, ca5_n = [], 0
+        for c in cast["characters"]:
+            st = c.get("story", {})
+            if st.get("real_person"):
+                ca5_n += 1
+                why = []
+                if st.get("speech") not in ("none", "quotes_only"):
+                    why.append("speech must be none or quotes_only")
+                if not st.get("identified_by"):
+                    why.append("no identified_by")
+                for fid in st.get("quote_facts", []):
+                    f = fmap.get(fid)
+                    if not f or not f.get("quote") or f.get("status") != "verified" \
+                            or f.get("counter_check") not in ("confirmed", "corrected"):
+                        why.append(f"{fid} is not a verified, fact-checked quote")
+                if why:
+                    ca5_bad.append(f"{c['id']}: {'; '.join(why)}")
+            elif st.get("tier") == "extra":
+                ca5_n += 1
+                if st.get("speech", "none") != "none" or st.get("lines", 0):
+                    ca5_bad.append(f"{c['id']}: an extra never speaks")
+        if ca5_n:
+            res.append(_result("CA5", round(1 - len(ca5_bad) / ca5_n, 3), not ca5_bad, evidence=ca5_bad or None))
     if (folder / "02_story" / "script.md").exists():
         s1 = [e for e in report.script_errors if e.code == "S1"]
         version = f"script v{d['script.json']['version']}" if "script.json" in d else None

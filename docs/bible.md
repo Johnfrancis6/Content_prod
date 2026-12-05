@@ -1,4 +1,4 @@
-# Bible de la chaîne Whose Dime — v1.2 (2026-12-04 ; document vivant, D-20)
+# Bible de la chaîne Whose Dime — v1.3 (2026-12-05 ; document vivant, D-20)
 
 Version de Franco, en français. **Elle fait foi** : la version anglaise pour les agents, `docs/system/bible.en.md`, en est la traduction et se met à jour à chaque changement d'ici.
 **Principe (D-20)** : cette bible fixe les règles (sources, interdits, politique YouTube, narrateur). Les listes et banques qu'elle contient sont des **points de départ**, pas des modèles : le style, les composants et les formulations changent d'une vidéo à l'autre selon l'histoire, et la bible est réajustée en continu.
@@ -40,7 +40,11 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - **Relances** : une toutes les 60 à 90 s (nouvelle question, retournement, révélation, changement de point de vue).
 - **La question centrale** de la vidéo est posée dans l'accroche, entretenue par les relances, résolue à la fin. La réponse peut surprendre.
 - **Dialogue** : **[décidé D-19]** 10 à 25 % du temps, ajustable selon l'histoire. Il est confié à des **archétypes** (le fondateur, la banquière, le retraité dont le fonds de pension a payé…), ne porte aucun chiffre sourcé, et chaque scène reconstituée est signalée à l'écran.
-- **Personnes réelles** : elles ne parlent qu'à travers leurs **citations documentées**, lues par le narrateur avec un changement de ton. Pas de dialogue inventé pour elles.
+- **Personnes réelles** **[décidé D-48]** :
+  - le narrateur peut lire leurs **citations documentées**, avec un changement de ton ;
+  - elles peuvent être **dessinées** dans le style de base, sans caricature, reconnues par un carton (nom) et un attribut documenté, et **agir en silence** dans une situation documentée ;
+  - elles peuvent **dire une réplique tirée uniquement de leurs propres mots documentés** (la citation d'un fait vérifié, coupée sans en changer le sens), avec une **voix distincte qui ne les imite jamais** ; l'écran affiche « Reconstruction — from <source> » ;
+  - **jamais de dialogue inventé** pour elles, ni de pensées prêtées : une bulle de pensée ne contient que leurs propres mots documentés.
 - **Niveaux d'incertitude** **[décidé]** (la règle : un fait non établi est toujours attribué). **Les formulations sont des exemples, pas une banque imposée (D-20)** :
 
 | Niveau | Ce que c'est | Exemples de formulation |
@@ -124,7 +128,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 4. Un faux document présenté comme vrai. Un document généré est forcément griffonné et illisible.
 5. Un conseil financier, ou un narrateur qui se présente comme expert.
 6. Un chiffre, un nom ou une date sans identifiant de fait.
-7. Du dialogue inventé pour une personne réelle.
+7. Du dialogue inventé pour une personne réelle (D-48 : seulement ses propres mots documentés, signalés à l'écran), ou une voix qui l'imite.
 8. Reprendre un élément propre à Crayon Capital ou à une autre chaîne : personnages, palette, formules, habillage.
 9. ~~Une structure, une accroche ou une miniature reprise d'une des 4 dernières vidéos~~ (retiré, D-13). Reste interdit : une miniature ou un titre copié d'une autre chaîne.
 10. Une capture d'article de presse qui va au-delà d'une courte citation sourcée.
@@ -149,3 +153,4 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - 2026-12-04 — v1 : casting par vidéo (D-15, D-24), système mixte (D-14), listes = points de départ (D-20), méthode de studio (D-23).
 - 2026-12-04 — v1.1 (nettoyage) : « [point de départ] » devient « [point de départ] » (D-20) ; style de base D-30 ; session de style D-32 ; présélection musicale D-33 ; version anglaise `docs/system/bible.en.md`.
 - 2026-12-04 — v1.2 : vécu des entreprises (échecs, réussites, croissance), pas seulement le cash (D-37) ; question centrale propre à chaque vidéo, « who paid? » retiré des contenus (D-38) ; couleur d'accent pour les chiffres.
+- 2026-12-05 — v1.3 : personnes réelles dessinées sans caricature, muettes ou disant seulement leurs propres mots documentés, voix jamais imitée, scène signalée (D-48, §4, §9.7).

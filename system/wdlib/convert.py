@@ -1,7 +1,9 @@
 """script.md (A2, master) -> script.json (generated). Syntax: docs/system/formats.md.
 
 The converter refuses a file that has: an unknown tone; an unknown fact id; a figure without [F…];
-a speaker missing from cast.json; a forbidden tag; dialogue spoken by a real person; a forbidden phrase.
+a speaker missing from cast.json; a forbidden tag; a real person's line that is not their own documented words
+(D-48: speech quotes_only, the line cites a fact of quote_facts whose quote holds the words, in a block with recon: yes);
+a line by a real person or an extra who never speaks; a forbidden phrase.
 Every refusal is reported with its line number; all errors are collected, not only the first.
 """
 import re
@@ -47,6 +49,27 @@ def _figure_sentences_without_ref(text, number_words):
     return bad
 
 
+def _norm_words(text):
+    text = text.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    return re.findall(r"[a-z0-9']+", text.lower())
+
+
+def _is_own_words(line, quote):
+    """D-48: the line is the quote, or pieces of it in order (cut at '…' or '...'), with nothing added."""
+    q = " " + " ".join(_norm_words(quote)) + " "
+    pos = 0
+    pieces = [p for p in re.split(r"…|\.\.\.", line) if _norm_words(p)]
+    if not pieces:
+        return False
+    for piece in pieces:
+        w = " " + " ".join(_norm_words(piece)) + " "
+        i = q.find(w, pos)
+        if i < 0:
+            return False
+        pos = i + len(w) - 1
+    return True
+
+
 def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
     """Return (script_json_dict_or_None, [ScriptError]). The dict is None when there are errors."""
     rules = script_rules()
@@ -63,8 +86,15 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
     else:
         err(0, "S1", "facts.json is missing: fact ids cannot be checked")
     speakers = {"NARRATOR": False}
+    speech_rule = {}
     for ch in (cast or {}).get("characters", []):
-        speakers[ch["id"]] = bool(ch.get("story", {}).get("real_person", False))
+        st = ch.get("story", {})
+        speakers[ch["id"]] = bool(st.get("real_person", False))
+        if st.get("real_person"):
+            speech_rule[ch["id"]] = (st.get("speech", "none"), set(st.get("quote_facts", [])))
+        elif st.get("tier") == "extra" or st.get("speech") == "none":
+            speech_rule[ch["id"]] = ("none", set())
+    fact_quotes = {f["id"]: f.get("quote") or "" for f in (facts or {}).get("facts", [])}
     if cast is None:
         err(0, "CAST", "cast.json is missing: only NARRATOR can speak")
 
@@ -183,8 +213,19 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
                     err(n, "TONE", f"unknown line flag '{x}' (allowed: {', '.join(rules['line_flags'])})")
             if speaker not in speakers:
                 err(n, "SPEAKER", f"speaker {speaker} is not in cast.json")
-            elif speakers[speaker]:
-                err(n, "REAL_PERSON", f"{speaker} is a real person: real people speak only through documented quotes read by the NARRATOR")
+            elif speaker in speech_rule:
+                mode, allowed = speech_rule[speaker]
+                kind = "a real person" if speakers[speaker] else "an extra or silent character"
+                if mode != "quotes_only":
+                    err(n, "REAL_PERSON", f"{speaker} is {kind} who never speaks (speech: none); a real person speaks only their own documented words (D-48)")
+                else:
+                    cited = [r for r in RE_REF.findall(text) if r in allowed]
+                    if not block.get("recon"):
+                        err(n, "REAL_PERSON", f"{speaker} is a real person: the block must be flagged '> recon: yes' (Reconstruction — from <source>, D-48)")
+                    if not cited:
+                        err(n, "REAL_PERSON", f"{speaker} is a real person: the line must cite a fact of quote_facts ({', '.join(sorted(allowed)) or 'none'})")
+                    elif not any(_is_own_words(_clean(text), fact_quotes.get(r, "")) for r in cited):
+                        err(n, "REAL_PERSON", f"{speaker} is a real person: the line is not their own documented words (not found in the quote of {', '.join(cited)})")
             low = text.lower()
             for p in phrases:
                 if p in low:
