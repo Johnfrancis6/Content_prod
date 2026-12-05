@@ -32,6 +32,10 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 4. **Ear proposals** (`02_story/ear_proposals.json`, `EPnnn`, `round` 1 or 2): read every line of `script.json` aloud at the basis rate and flag what the ear cannot carry: more than ~20 words or two ideas in one breath, a figure and a date fighting for stress, several names in one sentence, a long quote with no breath at its `…`, a word TTS may misread, a phrase that sounds like a different claim than the fact. Each entry gives the `issue` and a `proposal`; A2 writes the `decision`. Never rewrite the script yourself, never propose a new figure (that is A1).
 5. **Lexicon**: every name, acronym or model number TTS may misread goes to `channel/lexicon.tsv` (`written`, `spoken`, `note` with its fact id); the script keeps the written form.
 
+## Franco's standing sound rules (D-53, bible §7)
+- **Hook digital noise**: light, under the voice (peak ≈ −24 dBFS before the mix), one per hook sentence, starting with its reveal; made by `system/remotion/sfx/digital_noise.py` (channel-made, no third-party licence) unless a registered library sound is chosen at stage 09.
+- **Calm ambience breaths**: at stage 05, A4 checks that the script leaves a few (on 001: five, 2–3.5 s, plus the D-40 silences) at journeys, arrivals and pauses, each with a `> sound:` line; they are mixed at stage 09 (D-08).
+
 ## Outputs (each must pass `wd-validate`)
 - Stage 04: `cast.json` > `voice`, `03_cast/voice_briefs.md` (French), `channel/narrator/narrator.json` > `voice.brief`
 - Stage 05: the rate basis (`script_rules.json` > `wpm`), `ear_proposals.json` (proposals), `channel/lexicon.tsv`
