@@ -25,7 +25,8 @@ RE_NOT_FIGURE = re.compile(
     r"|\bV[1-3][ab]?\b|\bD-[0-9]{2}\b|\b(?:P|R|K|S|T|PI|PU|SO|VO|CA)[0-9]r?\b|\bJ-[A-Z]\b"  # decisions, criteria, rubrics
     r"|#[0-9a-fA-F]{6}\b"                          # colours
     r"|§\s*[0-9]+"                                 # bible sections
-    r"|\b(?:1080p|16:9|D-30)\b")
+    r"|\b(?:1080p|16:9)\b|\b[0-9]+\s?px\b|\bv[0-9]+\b"          # layout, versions
+    r"|\b(?:[Ss]tage|[Gg]ate)s?\s+[0-9]{2}\b|\b[0-9]{2}_[a-z]+")    # pipeline stages, folders
 
 
 def _section_text(text, heading):
@@ -40,9 +41,9 @@ def parse(text):
            "sections": [], "bad_lines": [], "cutoff": None, "fingerprint": {}}
     body = _section_text(text, "## Sections") or ""
     for line in body.splitlines():
-        s = line.strip()
-        if not s.startswith("- "):
+        if not line.startswith("- "):      # indented sub-items (beats, facts, picture) belong to the section above
             continue
+        s = line.strip()
         m = RE_SECTION.match(s)
         if not m:
             out["bad_lines"].append(s)

@@ -7,6 +7,8 @@
   "additionalProperties": false,
   "properties": {
     "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "direction": {"$ref": "common.schema.json#/$defs/text", "description": "visual direction (A Lamp, B Daylight, C Print or a mix, D-43)"},
+    "status": {"enum": ["draft", "franco_chosen"], "description": "draft (A3, stage 03) until Franco's visual session for this video (D-43)"},
     "base_palette": {"type": "array", "minItems": 1, "items": {"$ref": "common.schema.json#/$defs/hexColour"}},
     "money_colour": {"$ref": "common.schema.json#/$defs/hexColour", "description": "the accent reserved for figures (bible §6)"},
     "sections": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "mood", "key", "accent", "light"], "additionalProperties": false,

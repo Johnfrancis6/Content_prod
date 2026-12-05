@@ -1,0 +1,95 @@
+{
+ "video": "001-nvidia",
+ "direction": "A Lamp (default, D-43) until Franco's visual session for this video",
+ "status": "draft",
+ "base_palette": [
+  "#243238",
+  "#1a2428",
+  "#3a3430",
+  "#6b4a33",
+  "#ffd9a0",
+  "#2b1a12",
+  "#f3ede4"
+ ],
+ "money_colour": "#ffb627",
+ "sections": [
+  {
+   "id": "S01",
+   "mood": "cold open: unsold stock and dread, then a jolt of scale",
+   "key": "#1f2a30",
+   "accent": "#ffd9a0",
+   "light": "single warm lamp cone on a dark shelf; hard cut to the amber counter"
+  },
+  {
+   "id": "S02",
+   "mood": "young and sure of itself: a warm workshop at night",
+   "key": "#3a2e24",
+   "accent": "#e8b07a",
+   "light": "warm lamp cone, low and close, cosy shadows"
+  },
+  {
+   "id": "S03",
+   "mood": "near-death: dread, then silence",
+   "key": "#1a2428",
+   "accent": "#6f8f99",
+   "light": "the lamp flickers and dims; cold teal fill; the silent beat in near darkness"
+  },
+  {
+   "id": "S04",
+   "mood": "relief and momentum: the first daylight",
+   "key": "#5b7a86",
+   "accent": "#f3ede4",
+   "light": "soft even daylight through a window, lamp switched off"
+  },
+  {
+   "id": "S05",
+   "mood": "second crisis: grey and stubborn",
+   "key": "#4a4f52",
+   "accent": "#9aa3a8",
+   "light": "flat overcast grey; cold fluorescent light over a repair counter"
+  },
+  {
+   "id": "S06",
+   "mood": "quiet discovery: curiosity at night",
+   "key": "#141c2b",
+   "accent": "#7fd1c7",
+   "light": "one screen glow in a dark lab, faces lit from below"
+  },
+  {
+   "id": "S07",
+   "mood": "suspicion: buzz and glare",
+   "key": "#2a1f2e",
+   "accent": "#c2577a",
+   "light": "harsh flickering LEDs of mining rigs, uneven strobe"
+  },
+  {
+   "id": "S08",
+   "mood": "strategy: cool and deliberate",
+   "key": "#1e3a4f",
+   "accent": "#a8c8dc",
+   "light": "even blueprint light; network lines glow faintly"
+  },
+  {
+   "id": "S09",
+   "mood": "triumph: a flood, almost too much",
+   "key": "#3b2a12",
+   "accent": "#ffd9a0",
+   "light": "full warm flood, the lamp everywhere; the growth curve itself glows"
+  },
+  {
+   "id": "S10",
+   "mood": "unease under success: pulled two ways",
+   "key": "#2b2f36",
+   "accent": "#6f8f99",
+   "light": "split light: warm from the left, cold from the right"
+  },
+  {
+   "id": "S11",
+   "mood": "return: the open question",
+   "key": "#243238",
+   "accent": "#ffd9a0",
+   "light": "back to the opening lamp cone; the coin catches the light"
+  }
+ ],
+ "boards": "storyreel/colour_script.png"
+}

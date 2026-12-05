@@ -43,6 +43,8 @@ class PlanTests(unittest.TestCase):
     def test_p1_valid_plan_and_timing_failures(self):
         good = PLAN.format(middle=middle(8))            # 40 + 8 × 80 = 680 s
         self.assertEqual(plan.p1(plan.parse(good)), (1.0, []))
+        with_items = good.replace("who pays for the discount?", "who pays for the discount?\n  - Facts: F012\n  - Picture: coded")
+        self.assertEqual(plan.p1(plan.parse(with_items)), (1.0, []))
         long_ = PLAN.format(middle=middle(6, 100))      # 100 s sections, 640 s
         value, bad = plan.p1(plan.parse(long_))
         self.assertLess(value, 1)

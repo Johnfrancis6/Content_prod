@@ -206,7 +206,7 @@ def _links(folder, report):
                 report.error(report.rel(plan), f"missing heading '{h}'")
         m = re.search(r"^## Sections\s*$(.*?)(?=^## |\Z)", text, re.M | re.S)
         if m:
-            items = [l for l in m.group(1).splitlines() if l.strip().startswith("- ")]
+            items = [l for l in m.group(1).splitlines() if l.startswith("- ")]  # indented sub-items are details
             if not items:
                 report.error(report.rel(plan), "'## Sections' lists no section ('- Snn · … — relaunch: …')")
             for l in items:

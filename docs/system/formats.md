@@ -103,6 +103,7 @@ Every figure or date in `plan.md` cites its fact (`[F012]`). Checked by P1, P2, 
  "sections": [{"id": "S01", "mood": "hook, cold night", "key": "#24304a", "accent": "#2fbf71", "light": "single hard source"}],
  "boards": "storyreel/colour_script.png"}
 ```
+Optional: `direction` (A Lamp, B Daylight, C Print or a mix, D-43) and `status` (`draft` from A3 at stage 03, `franco_chosen` after Franco's visual session). `money_colour` is reserved for figures; check its contrast on each `key` (PI6: ≥ 3) or put the figures on a panel.
 
 ## `cast.json` (three owners) and `voice_briefs.md`
 ```json
