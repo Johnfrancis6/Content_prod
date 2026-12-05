@@ -94,8 +94,8 @@ CH01 (irony): Sure. Cheap for who?
 ```
 
 ## `plan.md` (A2 + A3): free text under four mandatory headings
-`## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending · the cut-off line `- Cut-off: YYYY-MM-DD — on screen: "…"` · a `### Planned fingerprint` list with the 8 fields of `fingerprint.json`, `- hook: …`) · `## Sections` (one list line each, with its estimated time and the relaunch it carries: `- S02 · The cheap ride [0:40–1:55] — relaunch: …`) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
-Every figure or date in `plan.md` cites its fact (`[F012]`). Checked by P1, P2, P5, P6 (stage card 03).
+`## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending · the cut-off line `- Cut-off: YYYY-MM-DD — on screen: "…"` · a `### Planned fingerprint` list with the 8 fields of `fingerprint.json`, `- hook: …` · a `### Dialogue budget` subsection (since stage 04, D-49): `- Spoken words: N` and a table `| Snn | who | lines | words |`, words may be a sum `47 + 6 + 14`; P7 computes the planned share, P6 skips these counts) · `## Sections` (one list line each, with its estimated time and the relaunch it carries: `- S02 · The cheap ride [0:40–1:55] — relaunch: …`) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
+Every figure or date in `plan.md` cites its fact (`[F012]`). Checked by P1, P2, P5, P6, P7 (stage card 03).
 
 ## `colour_script.json` (A3)
 ```json
@@ -116,7 +116,8 @@ Optional: `direction` (A Lamp, B Daylight, C Print or a mix, D-43) and `status` 
            "sheet": "cast/CH01_sheet.png", "component": "system/remotion/characters/Egg.tsx", "status": "locked"}}]}
 ```
 Story fields added by D-48: `tier` (`key` · `tertiary` · `extra`; an extra never speaks), `speech` (`none` · `quotes_only` · `free`; a real person is `none` or `quotes_only`, never `free`), `quote_facts` (the facts whose quotes hold a real person's own words), `identified_by` (caption card and one documented attribute, never exaggerated features), `silent_scenes` (documented situations where a real person acts silently, with fact ids). Example of a real person (story only): `"real_person": true, "tier": "key", "speech": "quotes_only", "quote_facts": ["F007"], "identified_by": "caption card with his name; black leather jacket in scenes after 2010", "silent_scenes": ["Denny's booth, 1993"]`.
-`voice_briefs.md` gives each brief in French for Franco: the character, the voice style, the ElevenLabs search words, and a 15–25 s sample sentence.
+Look fields added at stage 04 (2026-12-05): `poses`, `mouths`, `brows` (the shapes drawn on the sheet, from the bible §6 lists; CA4 counts ≥ 4 poses and ≥ 3 mouths for key and tertiary characters). `sheet` is a path in the video folder (`03_cast/sheets/CH01_sheet.png`, rendered from `system/remotion/src/cast/`) or in Drive (`cast/…`). Voice `status` may be `not_needed` for a character that never speaks (`speech: none`): CA1 then needs no voice lock.
+`voice_briefs.md` gives each brief in French for Franco: the character, the voice style (gender, age, accent, timbre, pace), the Voice Library filters and search words, what to avoid (for a real person: anything that would sound like them), a Voice Design prompt as plan B, and a 15–25 s sample sentence in English.
 
 ## `ear_proposals.json` (A4 proposes, A2 decides)
 ```json

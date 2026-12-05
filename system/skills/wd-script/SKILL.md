@@ -3,7 +3,7 @@ name: wd-script
 description: A2 Script (writer): plan with A3 (stage 03), story side of the cast (03, 04), and the master `script.md`, written for the ear (05).
 ---
 # wd-script
-**Status: stage 03 part working** (stage 03 session, 2026-12-05, first run on 001-nvidia). Stage 04 and 05 parts are still stubs, written in their stage sessions (D-29). The stage cards win over this file.
+**Status: stage 03 and 04 parts working** (stage 03 and 04 sessions, 2026-12-05, first runs on 001-nvidia). The stage 05 part is still a stub, written in their stage sessions (D-29). The stage cards win over this file.
 
 ## Read first
 - Stage cards [03-plan-art-direction.md](../../../docs/system/stages/03-plan-art-direction.md), [04-casting.md](../../../docs/system/stages/04-casting.md), [05-script.md](../../../docs/system/stages/05-script.md).
@@ -30,6 +30,13 @@ A2 owns `plan.md` > Promise, Shape, Sections; A3 owns `plan.md` > Art direction 
 8. **Cast needs → `03_cast/cast.json` > `story`** (draft): one entry per role with `tier` (`key` · `tertiary` · `extra`), estimated lines and tones (bible §7 list). Fictional roles: `real_person: false`, `speech: free` (extras `none`). **Real people (D-48)**: `real_person: true`, `speech: none` or `quotes_only` with `quote_facts` (verified, fact-checked quotes), `identified_by` (caption card + one documented attribute), `silent_scenes` (each a documented situation with its fact ids). A real person never enters an invented scene, even silent.
 9. **Self-check**: `wd-validate video VIDEO` → P1, P5, P6 at 100 %. Then hand over to the Braintrust (round 1).
 10. **Braintrust notes**: A2 (story) and A3 (picture) close each note with a proof (the plan diff) or refuse it with a reason. A refused note goes to Franco at V1.
+
+## Stage 04 logic: acted dialogue and the story side of the cast (D-49)
+1. **Turn narrated backstage beats into acted exchanges** between fictional characters: who is in the room, what each wants, two to eight short lines; the narrator steps out and comes back with the document. Write the gist and the speakers in `plan.md` under the section (no prose: stage 05).
+2. **Acted lines carry no figure, date or real name**, never answer or explain a real person, never claim a scale or cause no fact gives. A real person speaks only a quote of their `quote_facts`; put a time cut between a real quote and fictional talk in the same room.
+3. **Dialogue budget**: `### Dialogue budget` in `plan.md` (spoken words, one row per section: lines, words; quotes counted from `facts.json`); P7 must sit inside 10–25 % (D-19), on 001 near 20 % (D-49).
+4. **Recurring fictional roles** add scenes without adding voices (one pair at one counter across decades).
+5. **`cast.json` > `story`**: update `lines` and `tones_used` from the budget; a new speaking role gets `tier` and `speech: free`; then a Braintrust round on the changed sections.
 
 ## Rules that bite at stage 03
 - Every figure or date in `plan.md` cites a fact (`[F045]`); amounts written as the fact's rounding (P6, bible §8).

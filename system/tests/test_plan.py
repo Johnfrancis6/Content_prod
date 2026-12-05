@@ -98,6 +98,22 @@ class PlanTests(unittest.TestCase):
             self.assertFalse(r["P6"]["pass"])           # no facts.json in the template: F012 unknown
             self.assertFalse(any(x["blocking"] for x in r.values() if x["id"].startswith("P")))
 
+    def test_p7_dialogue_budget(self):
+        base = PLAN.format(middle=middle(8))
+        self.assertEqual(plan.p7(base)[0], None)                       # no budget: recorded, not failed
+        budget = ("### Dialogue budget\nEstimate.\n- Spoken words: 1700\n\n| Section | Who | Lines | Words |\n|---|---|---|---|\n"
+                  "| S02 | CH01 ↔ CH02 | 6 | 50 |\n| S03 | CH03 quote F012 and CH01 | 3 | 47 + 6 + 14 |\n")
+        text = base.replace("## Sections", budget + "## Sections")
+        value, passed, note = plan.p7(text)
+        self.assertEqual((value, passed), (round(117 / 1700, 3), False))   # under 10 %
+        self.assertIn("117 dialogue words", note)
+        value, passed, _ = plan.p7(text.replace("| 6 | 50 |", "| 6 | 300 |"))
+        self.assertTrue(passed)                                          # 367 / 1700 ≈ 21.6 %
+        self.assertFalse(plan.p7(text.replace("| 6 | 50 |", "| 6 | 400 |"))[1])   # above 25 %
+        # P6 skips the budget's counts but still sees figures elsewhere
+        facts = {"facts": [{"id": "F012", "as_of": "2019-03"}]}
+        self.assertEqual(plan.p6(text, plan.parse(text), facts), plan.p6(base, plan.parse(base), facts))
+
     def test_ca1_not_due_before_casting(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = template_copy(tmp)
@@ -108,6 +124,28 @@ class PlanTests(unittest.TestCase):
             self.assertIn("not due yet", r["CA1"]["note"])
             r = {x["id"]: x for x in checks.validate_video(folder, gate="04").results}
             self.assertFalse(r["CA1"]["pass"])
+
+    def test_ca4_counts_sheets_and_ca1_skips_voices_of_silent_roles(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = template_copy(tmp)
+            look = {"style": "base D-30", "sheet": "cast/CH01_sheet.png", "poses": ["idle", "point", "shrug", "hips"],
+                    "mouths": ["smile", "o", "talk"], "status": "locked"}
+            story = {"archetype": "a", "temperament": "b", "real_person": False, "tier": "key", "speech": "free"}
+            silent = {"archetype": "c", "temperament": "d", "real_person": False, "tier": "tertiary", "speech": "none"}
+            voice = {"brief": "x", "sample": "cast/CH01_sample.mp3", "licence_ref": "LIC-EL-0001", "fallback": "y", "status": "locked"}
+            cast = {"video": "001-example", "characters": [
+                {"id": "CH01", "label": "a", "story": story, "voice": voice, "look": look},
+                {"id": "CH02", "label": "b", "story": silent, "voice": {"brief": "no voice", "status": "not_needed"},
+                 "look": dict(look, poses=["idle", "think"], sheet="cast/CH02_sheet.png")}]}
+            write(folder, "03_cast/cast.json", cast)
+            r = {x["id"]: x for x in checks.validate_video(folder, gate="06").results}
+            self.assertEqual(r["CA4"]["value"], 0.5)
+            self.assertIn("CH02: 2 poses", r["CA4"]["evidence"][0])
+            self.assertTrue(r["CA1"]["pass"])                         # CH02 never speaks: no voice to lock
+            cast["characters"][1]["story"] = dict(silent, speech="free")
+            write(folder, "03_cast/cast.json", cast)
+            r = {x["id"]: x for x in checks.validate_video(folder, gate="06").results}
+            self.assertFalse(r["CA1"]["pass"])                        # a speaking role must lock its voice
 
 
 if __name__ == "__main__":

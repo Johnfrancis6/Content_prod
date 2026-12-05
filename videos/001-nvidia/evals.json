@@ -152,12 +152,22 @@
   {
    "id": "CA1",
    "stage": "04",
-   "value": 0.0,
+   "value": 1.0,
    "threshold": "100 %",
-   "pass": null,
+   "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "note": "incomplete: CH01, CH02, CH03, CH04, CH05, CH06, CH07, CH08, CH09, CH10, CH11, CH12, CH13, CH14, CH15, CH16; not locked yet: CH01, CH02, CH03, CH04, CH05, CH06, CH07, CH08, CH09, CH10, CH11, CH12, CH13, CH14, CH15, CH16; casting not due yet (stage 04)"
+   "note": "not locked yet: CH01, CH02, CH03, CH04, CH05, CH06, CH07, CH08, CH09, CH10, CH11, CH12, CH13, CH14, CH15, CH16, CH17"
+  },
+  {
+   "id": "CA4",
+   "stage": "04",
+   "value": 1.0,
+   "threshold": "100 %; Franco ≥ 4 / 5",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "note": "auto count only; Franco scores the sheets at V1"
   },
   {
    "id": "CA5",
@@ -204,7 +214,7 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "note": "14 notes, 14 as problem → effect → cause"
+   "note": "19 notes, 19 as problem → effect → cause"
   },
   {
    "id": "P5",
@@ -224,6 +234,16 @@
    "method": "auto",
    "date": "2026-12-05",
    "note": "cut-off 2026-07-26"
+  },
+  {
+   "id": "P7",
+   "stage": "03",
+   "value": 0.199,
+   "threshold": "10–25 % (pilot target ≈ 20 %, D-49)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "note": "344 dialogue words of 1728 spoken, 37 lines in 9 sections (estimate; S-stage measures)"
   }
  ]
 }

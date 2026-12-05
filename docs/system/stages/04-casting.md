@@ -11,7 +11,7 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 - `03_cast/cast.json`.
 - `03_cast/voice_briefs.md`, in French for Franco. For each character: gender, age, accent, timbre, pace, ElevenLabs search words, and a sample sentence of 15–25 s.
 - From Franco: `CHnn_sample.mp3` in Drive `inbox/`, then moved to `cast/`.
-- From A3: one model sheet per character (poses, mouths, eyebrows), either as a coded component or as Gemini images.
+- From A3: one model sheet per key and tertiary character (poses, mouths, eyebrows, looks by era) and one shared extras sheet, as a **coded component** rendered by Remotion (`system/remotion/src/cast/`, PNG in `03_cast/sheets/`). Chosen at the stage 04 session (2026-12-05): the base style is the coded cast v2 line (D-30, D-41), real people must not come from an image generator (bible §9.1), and Gemini image models still returned 429 on the free quota (measured 2026-12-05).
 
 ## Prohibited
 - A real person with invented lines or attributed thoughts, a caricature, or a voice that imitates them (D-48). A real person is drawn in the base style, identified by a caption card and one documented attribute, acts silently in documented situations, and speaks only their own documented words (`speech: quotes_only`, `quote_facts`), flagged "Reconstruction — from <source>".
@@ -19,7 +19,7 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 - Copying the characters of the reference images (bible §6).
 
 ## Done when
-- Every character has all three sections with `status: locked`; the lock happens at V1.
+- Every character has all three sections with `status: locked` (a silent character's voice: `not_needed`); the lock happens at V1.
 - Every voice is recorded in the licence register.
 
 **Assumed**: one sample per tone used. Test T1 measures how many reference clips Qwen needs.
@@ -27,8 +27,8 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 ## Evaluation
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| CA1 | Completeness: characters with `story`, `voice` and `look` filled in | 100 % | auto (schema) — blocking at V1 |
+| CA1 | Completeness: characters with `story`, `voice` and `look` filled in; at V1 all locked (a voice with `status: not_needed` counts as done for a character with `speech: none`) | 100 % | auto (schema) — blocking at V1 |
 | CA2 | Brief usability: Franco's search time per voice | ≤ 15 min (starting guess) | Franco logs the minutes |
 | CA3 | Distinct voices: pairs of cast voices (narrator included) that Franco confuses on a blind A/B of the samples | 0 | Franco, at V1 (yes / no per pair) |
 | CA5 | Real people (D-48): every `real_person` character has `speech` `none` or `quotes_only`, `identified_by`, and each of its `quote_facts` is a verified fact with a quote that went through fact-check (`counter_check` confirmed or corrected); extras have `speech: none` | 100 % | auto (`wd-validate video`), information only (D-34); the converter refuses any other real-person line |
-| CA4 | Model sheet: each sheet has ≥ 4 poses and ≥ 3 mouth shapes, and matches the base style | 100 %; Franco ≥ 4 / 5 | auto count + Franco at V1 |
+| CA4 | Model sheet: each key or tertiary character's sheet has ≥ 4 poses and ≥ 3 mouth shapes, and matches the base style | 100 %; Franco ≥ 4 / 5 | auto count from `cast.json` > `look` (`poses`, `mouths`, `sheet`; since stage 04 session, information only) + Franco at V1 |

@@ -18,14 +18,16 @@
     "speech": "free"
    },
    "voice": {
-    "brief": "female, late 20s, General American (West Coast), bright clear mid-high voice, quick confident pace; no rasp; clearly younger and higher than every other voice",
+    "brief": "female, 25–30, General American, bright clear mid-high voice, quick and confident; no rasp; the youngest-sounding woman of the cast. Voice Design prompt (plan B): A young female engineer in her late twenties, General American accent, bright, clear mid-high voice, quick confident delivery, proud of her work, natural conversational tone, studio quality.",
     "elevenlabs_search": [
-     "american",
-     "female",
-     "young",
+     "Language: English",
+     "Accent: American",
+     "Gender: Female",
+     "Age: Young",
+     "Category: Conversational",
      "confident",
      "bright",
-     "conversational"
+     "energetic"
     ],
     "sample": "cast/CH01_sample.mp3",
     "sample_text": "Look at this board. Every part of it was designed in this room, by people who barely sleep. It doesn't copy anybody. If the game makers write for it, nothing on the market will run their games better. That's the whole idea. Now we just need them to believe it as much as we do.",
@@ -84,14 +86,16 @@
     "speech": "free"
    },
    "voice": {
-    "brief": "male, early 20s (ages to 40s on screen, same voice), relaxed casual American (California), light mid-high, quick, smiling, self-mocking; the youngest male voice",
+    "brief": "male, 20–25 (he ages to his 40s on screen, same voice), relaxed casual Californian, light mid-high, fast, smiling, self-mocking; the youngest male voice. Voice Design prompt (plan B): A young man in his early twenties, relaxed casual Californian American accent, light mid-high voice, fast and smiling, self-mocking humour, everyday conversational tone, studio quality.",
     "elevenlabs_search": [
-     "american",
-     "male",
-     "young",
+     "Language: English",
+     "Accent: American",
+     "Gender: Male",
+     "Age: Young",
+     "Category: Conversational",
      "casual",
      "friendly",
-     "upbeat"
+     "californian"
     ],
     "sample": "cast/CH02_sample.mp3",
     "sample_text": "Okay, so I saved for this all summer. Mowing lawns, washing dishes, the whole thing. The guy at the counter asks me if I even know what it does. Honestly? Not really. But I know my games are going to look amazing tonight, and that's enough for me.",
@@ -150,15 +154,16 @@
     "speech": "free"
    },
    "voice": {
-    "brief": "male, late 50s, soft Southern US accent, low smooth velvety voice, slow and polite, never raised; older and slower than the narrator, with a drawl the narrator does not have",
+    "brief": "male, 60–65, soft Southern US accent, deep smooth velvety voice, slow and polite, never raised; the oldest and deepest voice of the cast. Voice Design prompt (plan B): An older man in his early sixties, soft Southern American drawl, deep smooth velvety voice, slow and polite delivery, calm authority of a buyer who knows his leverage, studio quality.",
     "elevenlabs_search": [
+     "Language: English",
+     "Accent: American",
+     "Gender: Male",
+     "Age: Old",
+     "Category: Conversational",
      "southern",
-     "american",
-     "male",
-     "old",
-     "smooth",
      "deep",
-     "calm"
+     "smooth"
     ],
     "sample": "cast/CH03_sample.mp3",
     "sample_text": "I like what you've built. But let me tell you how this works on my side of the table. I buy what my customers ask for, and my customers buy what their games are written for. So the real question isn't whether your chip is good. It's who's going to write for it.",
@@ -216,15 +221,16 @@
     "speech": "free"
    },
    "voice": {
-    "brief": "female, 50s, crisp General American (Washington, Mid-Atlantic), cool mid-low voice, precise diction, even and unhurried, procedural, never hostile",
+    "brief": "female, 50–55, General American (Washington, Mid-Atlantic), cool mid-low voice, crisp precise diction, even medium pace, procedural, never hostile. Voice Design prompt (plan B): A female government official in her early fifties, General American accent, cool mid-low voice, crisp precise diction, even unhurried pace, formal and procedural but never hostile, studio quality.",
     "elevenlabs_search": [
-     "american",
-     "female",
-     "middle aged",
-     "professional",
+     "Language: English",
+     "Accent: American",
+     "Gender: Female",
+     "Age: Middle Aged",
+     "Category: Narration or Educational",
      "crisp",
-     "formal",
-     "authoritative"
+     "professional",
+     "formal"
     ],
     "sample": "cast/CH04_sample.mp3",
     "sample_text": "I'm not here to argue about your business. My job is simpler than that. From today, some products need a licence before they leave the country. You apply, we review, and we tell you the answer. Nothing personal. If you have questions, put them in writing and we'll get back to you.",
@@ -300,11 +306,13 @@
     ]
    },
    "voice": {
-    "brief": "male, 55–65, British English (light southern English), clear light tenor, calm and soft-spoken, measured, slower than average. Deliberately NOT Jensen Huang's voice: he speaks American English, ours is British; ours is lighter, slower and quieter. Never a soundalike (D-48, bible §9.7)",
+    "brief": "male, 50–60, British English (light southern English), clear light tenor, calm, soft-spoken, slow and measured. Deliberately NOT Jensen Huang's voice: he speaks American English; ours is British, lighter, slower and quieter. Never a soundalike (D-48, bible §9.7). Voice Design prompt (plan B): A man in his fifties with a light southern English (British) accent, clear light tenor voice, calm and soft-spoken, slow measured delivery, warm and thoughtful, studio quality.",
     "elevenlabs_search": [
-     "british",
-     "male",
-     "old",
+     "Language: English",
+     "Accent: British",
+     "Gender: Male",
+     "Age: Middle Aged",
+     "Category: Narration or Conversational",
      "calm",
      "soft-spoken",
      "gentle"
@@ -637,15 +645,16 @@
     ]
    },
    "voice": {
-    "brief": "male, mid 30s (ages to late 50s on screen, same voice), Midwest American (Chicago), low-mid, slightly gravelly, tired, blunt, slow; rougher and flatter than the narrator",
+    "brief": "male, 45–55 (the same voice in 1996 and 2022), Australian accent, low, slightly gravelly, tired and blunt, medium pace in short clipped phrases. Voice Design prompt (plan B): A man in his late forties with a natural Australian accent, low slightly gravelly voice, tired and blunt, short clipped phrases at a medium pace, dry and loyal, conversational, studio quality.",
     "elevenlabs_search": [
-     "american",
-     "male",
-     "middle aged",
+     "Language: English",
+     "Accent: Australian",
+     "Gender: Male",
+     "Age: Middle Aged",
+     "Category: Conversational",
      "gravelly",
      "raspy",
-     "tired",
-     "conversational"
+     "tired"
     ],
     "sample": "cast/CH11_sample.mp3",
     "sample_text": "I read it twice, just to be sure. Then I read it again, because I didn't want it to say what it says. So, who's still writing for our chip? Anybody? Because I've got a customer on the phone tomorrow morning, and I'd love to tell him something other than nothing.",
@@ -855,15 +864,16 @@
     ]
    },
    "voice": {
-    "brief": "female, mid 20s (ages to 40s on screen, same voice), New York accent, slightly husky, fast, wry and warm; sarcasm with a smile",
+    "brief": "female, 35–40 (she ages from her 20s to her 40s on screen, same voice), New York accent, slightly husky, fast, wry and warm; sarcasm with a smile. Voice Design prompt (plan B): A woman in her late thirties with a New York accent, slightly husky voice, fast wry delivery, warm sarcasm with a smile, a shop clerk who has seen everything, studio quality.",
     "elevenlabs_search": [
+     "Language: English",
+     "Accent: American",
+     "Gender: Female",
+     "Age: Middle Aged",
+     "Category: Conversational or Characters",
      "new york",
-     "american",
-     "female",
-     "young",
      "husky",
-     "witty",
-     "conversational"
+     "witty"
     ],
     "sample": "cast/CH17_sample.mp3",
     "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",

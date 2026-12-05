@@ -3,7 +3,7 @@ name: wd-production
 description: A3 Production (director, art director): art direction and colour script with A2 (stage 03), look of the cast (04), story reel (06), shots, prompt batches, coded scenes, renders, spotting sheet (08).
 ---
 # wd-production
-**Status: stage 03 part working** (stage 03 session, 2026-12-05, first run on 001-nvidia). Stage 04, 06 and 08 parts are still stubs. The stage cards win over this file.
+**Status: stage 03 and 04 parts working** (stage 03 and 04 sessions, 2026-12-05, first runs on 001-nvidia). Stage 06 and 08 parts are still stubs. The stage cards win over this file.
 
 ## Read first
 - Stage cards [03-plan-art-direction.md](../../../docs/system/stages/03-plan-art-direction.md), [04-casting.md](../../../docs/system/stages/04-casting.md), [06-table-read-story-reel.md](../../../docs/system/stages/06-table-read-story-reel.md), [08-picture.md](../../../docs/system/stages/08-picture.md).
@@ -25,9 +25,18 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 6. **Close or refuse** each Braintrust note aimed at A3, with the diff as proof.
 7. **Prepare Franco's visual session** (D-43, proposed slot: after the stable script, before story reel v1; see STATE): one summary image (D-42) with the colour script, the direction options and what each changes.
 
+## Stage 04 logic: the look of the cast (model sheets)
+1. **Medium**: coded component (Remotion), not generated images: the base style is the coded cast v2 line (D-30, D-41), and a real person must never come from an image generator (bible §9.1). Revisit only if a direction needs painted characters (D-22), after a retest of the image models.
+2. **One look per role and era** in `system/remotion/src/cast/<video>.ts`: outfit (`hoodie` / `jacket`), wardrobe colours, hair colour and `hairStyle` (`side`, `bun`, `long`, `short`, `bald`), `glasses`, `bodyW` (from `look.build.body_w`), `scale` for a child. Characters that age on screen keep their cut and change hair colour or outfit.
+3. **Distinct at a glance**: two characters who share a scene differ in at least two of outfit type, wardrobe colour family, hair style. Never the brand colour of the company, never the money colour (`#ffb627` on Lamp).
+4. **Real people (D-48)**: base face, no likeness study, no exaggerated feature; only a documented attribute (Huang's black leather jacket after 2010 [F065] on 001) and the caption card. Unnamed real people and crowds of them are `faceless`.
+5. **Sheet** (`ModelSheet.tsx`, composition `Sheet-<id>`): 5 poses, 6 mouths, 5 brows, the looks by era; extras share one sheet. Render to `videos/<video>/03_cast/sheets/` and fill `cast.json` > `look` (`style`, `build`, `outfit`, `sheet`, `component`, `poses`, `mouths`, `brows`, `status: draft`). CA4 counts it.
+6. **Check by eye** one combined image of the sheets (labels overlapping, hair reading on the face) before showing Franco.
+
 ## Outputs (each must pass `wd-validate`)
 - Stage 03: `plan.md` > Art direction, `colour_script.json`
-- Later: `cast.json` > `look`, story reel, `shots.json`, `assets.json`, `prompts/batch_NN.md`, renders, `06_sound/events.json`
+- Stage 04: `cast.json` > `look`, `system/remotion/src/cast/<video>.ts`, sheets in `03_cast/sheets/`
+- Later: story reel, `shots.json`, `assets.json`, `prompts/batch_NN.md`, renders, `06_sound/events.json`
 
 ## Prohibited
 - changing the script text (send a note)
@@ -38,6 +47,7 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 
 ## Checks
 - Stage 03: P5 (every section coloured), PI6 contrast computed for the money colour (recorded in the plan).
+- Stage 04: CA4 (auto count; Franco ≥ 4/5 at V1).
 - Stage 08: PI1 blocking (`--gate 08`). Visual grammar from the style session (D-32, D-41).
 
 ## Lessons from 001-nvidia (2026-12-05)
