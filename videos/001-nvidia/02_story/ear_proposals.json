@@ -1,0 +1,161 @@
+[
+ {
+  "id": "EP001",
+  "line": "L01.01.02",
+  "issue": "20 words carry two ideas in one breath: the company's name (the reveal) and the losses",
+  "proposal": "Give the name its own short sentence, then the losses",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP002",
+  "line": "L02.02.02",
+  "issue": "two asides ('as Nvidia tells it', 'in 1993') come before the verb; the ear waits 8 words for the action",
+  "proposal": "Put the date first, then the attribution: 'Then in 1993, as Nvidia tells it, he sat down…'",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP003",
+  "line": "L04.02.04",
+  "issue": "22 words, three clauses; the listener loses which chip is which",
+  "proposal": "Split after 'game console'",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP004",
+  "line": "L05.01.03",
+  "issue": "the 47-word quote runs as one line; the table read cannot breathe at the '…' cut",
+  "proposal": "Split it into two lines at the '…', each citing F070 (no [PAUSE] tag, card 05)",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP005",
+  "line": "L05.02.01",
+  "issue": "'for his whole career' overstates the source: F072 says 33 years, and his career started before that (F066)",
+  "proposal": "Say 'for more than three decades'",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1,
+  "note": "fact wording, not only ear: A4 flagged it while reading for breath"
+ },
+ {
+  "id": "EP006",
+  "line": "L06.05.04",
+  "issue": "'A few years later' covers 2000 to 2008; heard after the Xbox advance it sounds like two or three years",
+  "proposal": "Say 'Years later'",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP007",
+  "line": "L07.03.01",
+  "issue": "26 words; the cause clause arrives after the listener has stopped parsing",
+  "proposal": "Split: failing chips, then 'It had found no single root cause'",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP008",
+  "line": "L07.03.03",
+  "issue": "two revenue figures in consecutive sentences are hard to compare by ear",
+  "proposal": "Say the drop as one concrete share ('about a sixth less')",
+  "decision": "refused",
+  "by": "A2",
+  "round": 1,
+  "note": "a computed share is a new figure: it needs A1 and a calc script (bible §8); the two short sentences stay, the dip is on screen"
+ },
+ {
+  "id": "EP009",
+  "line": "L08.02.02",
+  "issue": "three names in one sentence (Krizhevsky, Sutskever, Hinton); names are the hardest words to hear",
+  "proposal": "Give the advisor his own sentence",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP010",
+  "line": "L11.03.01",
+  "issue": "24 words with a date and an amount; the record is lost before the number lands",
+  "proposal": "Split: 'a very different Monday', then the amount",
+  "decision": "accepted_modified",
+  "by": "A2",
+  "round": 1,
+  "note": "kept the date in the second sentence so the amount still lands last"
+ },
+ {
+  "id": "EP011",
+  "line": "L12.02.01",
+  "issue": "27 words; the licence rule is buried after a scene-setting clause",
+  "proposal": "Split after 'Governments had joined the story too.'",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP012",
+  "line": "L12.02.02",
+  "issue": "27 words; the chip name, the rule and the charge in one breath",
+  "proposal": "Split: the rule hits the H20, then the charge",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP013",
+  "line": "L13.01.01",
+  "issue": "23 words; place, people and purpose in one breath",
+  "proposal": "Split before the purpose",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP014",
+  "line": "L13.02.05",
+  "issue": "the definition of a data center sits inside the sentence that carries the figure (22 words); also 'data centers brought in' makes the buildings the payer",
+  "proposal": "Define data centers in their own sentence, then 'selling to them brought in 89.7 %'",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1
+ },
+ {
+  "id": "EP015",
+  "line": "L10.02.02",
+  "issue": "'four to nothing' may be read by TTS as a score",
+  "proposal": "Write 'four votes to none'",
+  "decision": "accepted_modified",
+  "by": "A2",
+  "round": 1,
+  "note": "'four votes to zero' reads cleaner in English than 'to none'"
+ },
+ {
+  "id": "EP016",
+  "line": "L06.01.01",
+  "issue": "RIVA128, Direct3D and later GeForce 256, GTX 580s, A100, H100, H20, CUDA, Irimajiri, Krizhevsky, Sutskever, Malachowsky, Priem, Mellanox: TTS may mispronounce them",
+  "proposal": "Add each to channel/lexicon.tsv (written → spoken); keep the written form in the script",
+  "decision": "accepted",
+  "by": "A2",
+  "round": 1,
+  "note": "lexicon entries written by A4 in this session; the script keeps the names as written"
+ },
+ {
+  "id": "EP017",
+  "line": "L03.02.07",
+  "issue": "CH03's 'I surely hope so' is the only regional turn of phrase; it fits his brief (soft Southern) but may sound like a put-on next to the plain lines",
+  "proposal": "Keep or plain 'I hope so'",
+  "decision": "refused",
+  "by": "A2",
+  "round": 1,
+  "note": "the brief asks for a soft Southern buyer; one turn of phrase is enough to place him; the table read decides"
+ }
+]

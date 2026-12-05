@@ -63,7 +63,7 @@ def cmd_convert(a):
         return 0
     (story / "script.json").write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     s = doc["stats"]
-    print(f"OK      script.json v{version}: {s['words']} words, dialogue {s['dialogue_share']:.0%}, ≈{s['est_duration_s']:.0f} s at {s['wpm_used']} wpm (assumed until T1)")
+    print(f"OK      script.json v{version}: {s['words']} words, dialogue {s['dialogue_share']:.0%}, ≈{s['est_duration_s']:.0f} s at {s['wpm_used']} wpm (rate basis set by A4, config/script_rules.json)")
     return 0
 
 

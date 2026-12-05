@@ -80,7 +80,7 @@ CH01 (irony): Sure. Cheap for who?
 - Accepted tones (bible §7): `calm, tension, irony, reveal, hook, question`. The list can only change in the bible.
 - The converter (`wd-validate convert`) **refuses** a file that has: an unknown tone; an unknown fact id; a figure without `[F…]`; a speaker missing from `cast.json`; a forbidden tag; a line by a real person that is not their own documented words (D-48: `speech: quotes_only`, the line cites a fact of `quote_facts` whose `quote` holds the words, verbatim or cut at `…` without adding any word, in a block with `> recon: yes`); a line by a real person with `speech: none` or by an extra; a forbidden phrase. It also refuses a block without `where`, `who`, `intent`, `recon` or `hook`, a speaker absent from `who`, and any line that is neither `> field: value` nor a spoken line.
 - "Figure without `[F…]`" (S1, **starting point**): every **sentence** that holds a digit, `%` or a number word (million, billion…) cites at least one `[F…]` or `[C…]`. Names are not detected automatically.
-- Tones, line flags and forbidden phrases live in `system/config/script_rules.json`, a mirror of the bible that CI keeps in sync. Words per minute: 150, assumed until T1.
+- Tones, line flags and forbidden phrases live in `system/config/script_rules.json`, a mirror of the bible that CI keeps in sync. Words per minute (`wpm`): the rate basis A4 sets (D-52); **190, measured 2026-12-05** on Qwen3-TTS 1.7B (ICL clone of the narrator sample, 191.7 wpm on 3 passages), re-measured at stage 07. Each line lasts words ÷ wpm; S2–S5 are computed from `script.json` (`system/wdlib/script_eval.py`).
 
 ```json
 {"video": "001-example", "version": 7, "locked": false, "sections": [{"id": "S02", "title": "The cheap ride", "blocks": [{

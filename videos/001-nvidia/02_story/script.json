@@ -1,6 +1,6 @@
 {
  "video": "001-nvidia",
- "version": 1,
+ "version": 2,
  "locked": false,
  "sections": [
   {
@@ -70,15 +70,26 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "That company was Nvidia, and its own prospectus admits it lost money every year from its founding until late 1997.",
+       "text": "That company was Nvidia.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L01.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Its own prospectus admits it lost money every year from its founding until late 1997.",
        "facts": [
         "F009"
        ],
        "keywords": [],
-       "words": 20
+       "words": 15
       },
       {
-       "id": "L01.01.03",
+       "id": "L01.01.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -91,7 +102,7 @@
        "words": 18
       },
       {
-       "id": "L01.01.04",
+       "id": "L01.01.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -106,7 +117,7 @@
        "words": 15
       },
       {
-       "id": "L01.01.05",
+       "id": "L01.01.06",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -117,7 +128,7 @@
        "words": 17
       },
       {
-       "id": "L01.01.06",
+       "id": "L01.01.07",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -244,6 +255,17 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
+       "text": "Not the start you'd expect for the man who would run the company the AI industry depends on.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L02.01.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
        "text": "Decades later, he told NPR what he remembered about the other boys.",
        "facts": [
         "F068"
@@ -252,7 +274,7 @@
        "words": 12
       },
       {
-       "id": "L02.01.05",
+       "id": "L02.01.06",
        "speaker": "CH05",
        "tone": "calm",
        "thought": false,
@@ -317,7 +339,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": true,
-       "text": "Then, as Nvidia tells it, in 1993 he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem.",
+       "text": "Then in 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem.",
        "facts": [
         "F064"
        ],
@@ -784,15 +806,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Nvidia also dropped its next chip, the NV2, built for a game console, and started on a chip for the ordinary PC.",
+       "text": "Nvidia also dropped its next chip, the NV2, built for a game console.",
        "facts": [
         "F005"
        ],
        "keywords": [],
-       "words": 22
+       "words": 13
       },
       {
        "id": "L04.02.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It started on a chip for the ordinary PC instead.",
+       "facts": [
+        "F005"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L04.02.06",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -804,6 +839,19 @@
        "keywords": [
         "$17.1 million"
        ],
+       "words": 14
+      },
+      {
+       "id": "L04.02.07",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In other words, the company had spent far more than it had ever earned.",
+       "facts": [
+        "F010"
+       ],
+       "keywords": [],
        "words": 14
       }
      ]
@@ -924,15 +972,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance… he thought about it for a couple of days and said, 'We'll do it'.",
+       "text": "I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance…",
        "facts": [
         "F070"
        ],
        "keywords": [],
-       "words": 47
+       "words": 33
       },
       {
        "id": "L05.01.04",
+       "speaker": "CH05",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "…he thought about it for a couple of days and said, 'We'll do it'.",
+       "facts": [
+        "F070"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L05.01.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -947,7 +1008,7 @@
        "words": 12
       },
       {
-       "id": "L05.01.05",
+       "id": "L05.01.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -994,12 +1055,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Huang has a phrase he says he has used for his whole career.",
+       "text": "Huang has a phrase he says he has used for more than three decades.",
        "facts": [
         "F072"
        ],
        "keywords": [],
-       "words": 13
+       "words": 14
       },
       {
        "id": "L05.02.02",
@@ -1451,12 +1512,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "A few years later, Nvidia chips started dying inside people's laptops.",
+       "text": "Years later, Nvidia chips started dying inside people's laptops.",
        "facts": [
         "F021"
        ],
        "keywords": [],
-       "words": 11
+       "words": 9
       }
      ]
     }
@@ -1628,15 +1689,28 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "In July 2008, Nvidia told investors that some of its notebook chips were failing in the field, and that it had found no single root cause.",
+       "text": "In July 2008, Nvidia told investors that some of its notebook chips were failing in the field.",
        "facts": [
         "F021"
        ],
        "keywords": [],
-       "words": 26
+       "words": 17
       },
       {
        "id": "L07.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It had found no single root cause.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L07.03.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1651,7 +1725,7 @@
        "words": 11
       },
       {
-       "id": "L07.03.03",
+       "id": "L07.03.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1664,7 +1738,7 @@
        "words": 8
       },
       {
-       "id": "L07.03.04",
+       "id": "L07.03.05",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1677,7 +1751,7 @@
        "words": 8
       },
       {
-       "id": "L07.03.05",
+       "id": "L07.03.06",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1690,7 +1764,7 @@
        "words": 7
       },
       {
-       "id": "L07.03.06",
+       "id": "L07.03.07",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1703,7 +1777,7 @@
        "words": 12
       },
       {
-       "id": "L07.03.07",
+       "id": "L07.03.08",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1714,7 +1788,7 @@
        "words": 10
       },
       {
-       "id": "L07.03.08",
+       "id": "L07.03.09",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -1813,15 +1887,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Their names were Alex Krizhevsky and Ilya Sutskever, and their advisor was Geoffrey Hinton.",
+       "text": "Their names were Alex Krizhevsky and Ilya Sutskever.",
        "facts": [
         "F079"
        ],
        "keywords": [],
-       "words": 14
+       "words": 8
       },
       {
        "id": "L08.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Their advisor was Geoffrey Hinton.",
+       "facts": [
+        "F079"
+       ],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L08.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1834,7 +1921,7 @@
        "words": 13
       },
       {
-       "id": "L08.02.04",
+       "id": "L08.02.05",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1845,7 +1932,7 @@
        "words": 6
       },
       {
-       "id": "L08.02.05",
+       "id": "L08.02.06",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1858,7 +1945,7 @@
        "words": 8
       },
       {
-       "id": "L08.02.06",
+       "id": "L08.02.07",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1871,7 +1958,7 @@
        "words": 16
       },
       {
-       "id": "L08.02.07",
+       "id": "L08.02.08",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1905,6 +1992,19 @@
       {
        "id": "L08.03.01",
        "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In Nvidia's own telling, researchers had found a use for its chips that had nothing to do with games.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L08.03.02",
+       "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
@@ -1916,7 +2016,7 @@
        "words": 19
       },
       {
-       "id": "L08.03.02",
+       "id": "L08.03.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1927,7 +2027,7 @@
        "words": 8
       },
       {
-       "id": "L08.03.03",
+       "id": "L08.03.04",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2196,6 +2296,17 @@
       {
        "id": "L10.02.01",
        "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Antitrust officials are the people who decide whether a deal leaves enough competition in a market.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L10.02.02",
+       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
@@ -2207,21 +2318,21 @@
        "words": 19
       },
       {
-       "id": "L10.02.02",
+       "id": "L10.02.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "In December 2021, the Federal Trade Commission voted four to nothing to sue to block the deal.",
+       "text": "In December 2021, the Federal Trade Commission voted to sue to block the deal, four votes to zero.",
        "facts": [
         "F073",
         "F074"
        ],
        "keywords": [],
-       "words": 17
+       "words": 18
       },
       {
-       "id": "L10.02.03",
+       "id": "L10.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2405,6 +2516,19 @@
        ],
        "keywords": [],
        "words": 8
+      },
+      {
+       "id": "L11.01.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And most of that money no longer came from gamers. It came from data centers.",
+       "facts": [
+        "F050"
+       ],
+       "keywords": [],
+       "words": 15
       }
      ]
     },
@@ -2518,8 +2642,21 @@
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
+       "relaunch": false,
+       "text": "But nine months before that record, Nvidia had a very different Monday.",
+       "facts": [
+        "F059"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L11.03.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
        "relaunch": true,
-       "text": "But nine months before that record, on a Monday in January 2025, it had lost nearly $600 billion of value in a single day.",
+       "text": "In January 2025, it lost nearly $600 billion of value in a single day.",
        "facts": [
         "F059",
         "F060"
@@ -2527,7 +2664,7 @@
        "keywords": [
         "$600 billion"
        ],
-       "words": 24
+       "words": 14
       }
      ]
     }
@@ -2612,30 +2749,54 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Governments had joined the story too. In August 2022, Nvidia said the US government now required a licence to export its A100 and H100 chips to China.",
-       "facts": [
-        "F037"
-       ],
+       "text": "Governments had joined the story too.",
+       "facts": [],
        "keywords": [],
-       "words": 27
+       "words": 6
       },
       {
        "id": "L12.02.02",
        "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In August 2022, Nvidia said the US government now required a licence to export its A100 and H100 chips to China.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L12.02.03",
+       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Later, new export rules hit a chip made for China, the H20, and Nvidia took a $4.5 billion charge for stock and orders it no longer needed.",
+       "text": "Later, new export rules hit a chip made for China, the H20.",
+       "facts": [
+        "F039"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L12.02.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nvidia took a $4.5 billion charge for stock and orders it no longer needed.",
        "facts": [
         "F039"
        ],
        "keywords": [
         "$4.5 billion"
        ],
-       "words": 27
+       "words": 14
       },
       {
-       "id": "L12.02.03",
+       "id": "L12.02.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2870,15 +3031,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In July 2026, Huang and Irimajiri stood together on a stage in a Tokyo arcade, to mark a new partnership between their companies.",
+       "text": "In July 2026, Huang and Irimajiri stood together on a stage in a Tokyo arcade.",
        "facts": [
         "F071"
        ],
        "keywords": [],
-       "words": 23
+       "words": 15
       },
       {
        "id": "L13.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "They were there to mark a new partnership between their companies.",
+       "facts": [
+        "F071"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L13.01.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2975,17 +3149,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "By fiscal 2026, data centers, the big halls of servers that companies run and rent out, brought in 89.7% of its revenue.",
+       "text": "Data centers are the big halls of servers that companies run and rent out.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L13.02.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By fiscal 2026, selling to them brought in 89.7% of Nvidia's revenue.",
        "facts": [
         "F050"
        ],
        "keywords": [
         "89.7%"
        ],
-       "words": 22
+       "words": 12
       },
       {
-       "id": "L13.02.06",
+       "id": "L13.02.07",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2998,7 +3183,7 @@
        "words": 16
       },
       {
-       "id": "L13.02.07",
+       "id": "L13.02.08",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -3009,7 +3194,7 @@
        "words": 20
       },
       {
-       "id": "L13.02.08",
+       "id": "L13.02.09",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -3024,7 +3209,7 @@
        "words": 14
       },
       {
-       "id": "L13.02.09",
+       "id": "L13.02.10",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -3064,9 +3249,9 @@
   }
  ],
  "stats": {
-  "words": 1968,
-  "dialogue_share": 0.199,
-  "est_duration_s": 796.2,
-  "wpm_used": 150
+  "words": 2055,
+  "dialogue_share": 0.19,
+  "est_duration_s": 657.947,
+  "wpm_used": 190
  }
 }

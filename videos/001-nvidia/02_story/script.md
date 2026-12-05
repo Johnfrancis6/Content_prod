@@ -1,6 +1,7 @@
-# 001-nvidia — Script v1 (A2, with A3 staging notes and A4 ear proposals, 2026-12-05)
+# 001-nvidia — Script v2 (A2, with A3 staging notes and A4 ear proposals, 2026-12-05)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. -->
-<!-- Rate basis (A4, D-52): 180 words per minute, measured 2026-12-05 on the narrator's ElevenLabs sample (57 words in 18.99 s, text confirmed by transcription); character samples 173–200 wpm. Qwen3-TTS (T1): see docs/STATE.md. Word budget: 10–12 min at 180 wpm. -->
+<!-- Rate basis (A4, D-52): 190 words per minute, measured 2026-12-05 on Qwen3-TTS 1.7B Base cloning the narrator sample (ICL, 3 script passages, 137 words in 42.9 s = 191.7 wpm, all words read). ElevenLabs samples: narrator 180, characters 173–200 wpm (texts confirmed by transcription). Word budget for 10–12 min at 190 wpm: about 1,870–2,250 spoken words. -->
+<!-- v2: A4 ear proposals EP001–EP017 decided by A2 (their line ids refer to script v1). -->
 <!-- Built on plan.md v4, facts.json v3, cast.json v3. Acted lines carry no figure, date or real name; real people speak only their own words (D-48, D-49). -->
 
 ## S01 · Two dates
@@ -18,7 +19,8 @@
 > beat L01.01.06: the ledger opens; bet one is already crossed out
 
 NARRATOR (hook): Early in 1996, a young chip company stopped selling the only product it had ever made [F004].
-NARRATOR (tension): That company was Nvidia, and its own prospectus admits it lost money every year from its founding until late 1997 [F009].
+NARRATOR (tension): That company was Nvidia.
+NARRATOR (tension): Its own prospectus admits it lost money every year from its founding until late 1997 [F009].
 NARRATOR (calm): In Nvidia's own telling, it came within reach of bankruptcy: "a near-death brush," as the company puts it [F006].
 NARRATOR (reveal): Now jump to fiscal 2026, when the same company brought in {{$215.9 billion}} in revenue [F045].
 NARRATOR (question): So how did a graphics-chip start-up that nearly failed become the company the AI industry depends on?
@@ -50,6 +52,7 @@ NARRATOR (irony, relaunch): We'll keep score the only way the paperwork allows: 
 NARRATOR (calm): Before the chips, there was a boy at a tiny boarding school in the mountains of eastern Kentucky [F067].
 NARRATOR (calm): His family had sent him there with his brother [F067].
 NARRATOR (calm): His name was Jensen Huang, and the school gave him the bathrooms to clean [F067].
+NARRATOR (irony): Not the start you'd expect for the man who would run the company the AI industry depends on.
 NARRATOR (irony): Decades later, he told NPR what he remembered about the other boys [F068].
 CH05 (calm): They all had pocket knives — and when they get in fights, it's not pretty [F068].
 
@@ -64,7 +67,7 @@ CH05 (calm): They all had pocket knives — and when they get in fights, it's no
 > beat L02.02.02: the three founders, silent, lean over napkins in the booth
 
 NARRATOR (calm): He grew up to work in chips, at AMD and at LSI Logic [F066].
-NARRATOR (reveal, relaunch): Then, as Nvidia tells it, in 1993 he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem [F064].
+NARRATOR (reveal, relaunch): Then in 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem [F064].
 NARRATOR (calm): Their idea: a chip that could put realistic 3D graphics on an ordinary personal computer [F064].
 NARRATOR (irony): It's the first room of this story. And nearly every room after it turns on the same question: who will actually use the chip?
 
@@ -146,8 +149,10 @@ CH11 (calm): Then we'd better find out before Monday does.
 NARRATOR (irony): That scene is ours. The filing is not.
 NARRATOR (calm): A standard is the shared language games are written in. Pick the wrong one, and nobody writes for your chip.
 NARRATOR (tension): As the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed, and stopped in early 1996 [F004].
-NARRATOR (calm): Nvidia also dropped its next chip, the NV2, built for a game console, and started on a chip for the ordinary PC [F005].
+NARRATOR (calm): Nvidia also dropped its next chip, the NV2, built for a game console [F005].
+NARRATOR (calm): It started on a chip for the ordinary PC instead [F005].
 NARRATOR (tension): By late 1998, its losses added up to a hole of about {{$17.1 million}} [F010].
+NARRATOR (calm): In other words, the company had spent far more than it had ever earned [F010].
 
 ### B04.03 · The empty bench
 > where: the workshop, the empty workbench, the lamp flickers
@@ -181,7 +186,8 @@ NARRATOR (question, relaunch): The next move took nerve: asking for help from th
 
 NARRATOR (calm): The customer was Sega, and the man across the table was a Sega executive, Shoichiro Irimajiri [F069].
 NARRATOR (calm): What was said there, we only know from Huang himself, years later, as quoted by Video Games Chronicle [F070].
-CH05 (calm): I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance… he thought about it for a couple of days and said, 'We'll do it' [F070].
+CH05 (calm): I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance… [F070]
+CH05 (reveal): …he thought about it for a couple of days and said, 'We'll do it' [F070].
 NARRATOR (reveal): Sega put {{$5 million}} into Nvidia, as Huang and Sega tell it [F069].
 NARRATOR (calm): Nvidia's own account calls the whole episode "a near-death brush with bankruptcy" [F006].
 
@@ -194,7 +200,7 @@ NARRATOR (calm): Nvidia's own account calls the whole episode "a near-death brus
 > show: card "Reconstruction — from Huang, The Joe Rogan Experience (2025)" [F072]
 > beat L05.02.02: Huang speaks to the standing staff
 
-NARRATOR (tension): Huang has a phrase he says he has used for his whole career [F072].
+NARRATOR (tension): Huang has a phrase he says he has used for more than three decades [F072].
 CH05 (tension): 30 days from going out of business [F072].
 
 ### B05.03 · Later that night
@@ -288,7 +294,7 @@ CH02 (calm): I'll be back for the next one.
 NARRATOR (reveal): Then came Microsoft, the company whose standard had beaten the NV1 [F004].
 NARRATOR (reveal): In April 2000, it paid Nvidia a {{$200 million}} advance on future Xbox chip purchases [F017].
 NARRATOR (irony): Bet two, scored: won.
-NARRATOR (tension, relaunch): A few years later, Nvidia chips started dying inside people's laptops [F021].
+NARRATOR (tension, relaunch): Years later, Nvidia chips started dying inside people's laptops [F021].
 
 ## S07 · The laptops fail
 ### B07.01 · Bet three opened
@@ -327,7 +333,8 @@ CH02 (irony): Great. Can the chip pay for it?
 > show: the 8-K of 2 July 2008, highlighted [F021]
 > show: revenue dip, fiscal 2008 to fiscal 2009 [F023] [F024]
 
-NARRATOR (tension): In July 2008, Nvidia told investors that some of its notebook chips were failing in the field, and that it had found no single root cause [F021].
+NARRATOR (tension): In July 2008, Nvidia told investors that some of its notebook chips were failing in the field [F021].
+NARRATOR (calm): It had found no single root cause [F021].
 NARRATOR (tension): It recorded a {{$196 million}} charge to cover repairs and replacements [F022].
 NARRATOR (calm): Revenue had been $4.1 billion the year before [F023].
 NARRATOR (tension): In fiscal 2009, it fell to $3.4 billion [F024].
@@ -358,7 +365,8 @@ NARRATOR (calm): Here's what CUDA did: it let Nvidia's chips crunch data, not on
 > beat L08.02.03: the two students, silent, watch the training run on the screen
 
 NARRATOR (reveal): In 2012, two graduate students at the University of Toronto built a neural network, a program that learns from examples [F079].
-NARRATOR (calm): Their names were Alex Krizhevsky and Ilya Sutskever, and their advisor was Geoffrey Hinton [F079].
+NARRATOR (calm): Their names were Alex Krizhevsky and Ilya Sutskever [F079].
+NARRATOR (calm): Their advisor was Geoffrey Hinton [F079].
 NARRATOR (calm): They trained it on a computer in Krizhevsky's bedroom, at his parents' house [F080].
 NARRATOR (irony): Not a university lab. A bedroom.
 NARRATOR (reveal): Inside were two Nvidia graphics cards, GTX 580s [F029].
@@ -373,6 +381,7 @@ NARRATOR (reveal): Chips designed to draw pictures had just done something else 
 > hook: no
 > show: ledger stamp "Bet 3: Nvidia's score" with an interpretation flag [F062]
 
+NARRATOR (calm): In Nvidia's own telling, researchers had found a use for its chips that had nothing to do with games [F062].
 NARRATOR (irony): Bet three gets a score, but it's Nvidia's score: in its telling, this is when CUDA finally paid off [F062].
 NARRATOR (calm): Not ours, yet. We'll come back to it.
 NARRATOR (question, relaunch): Meanwhile, the same cards were about to find a very different buyer.
@@ -428,8 +437,9 @@ NARRATOR (reveal): The same year, it agreed to buy Arm, a British chip designer,
 > beat L10.02.01: faceless executives slide letters across a desk; no logos
 > beat L10.02.02: four faceless commissioners raise their hands
 
+NARRATOR (calm): Antitrust officials are the people who decide whether a deal leaves enough competition in a market.
 NARRATOR (tension): Rivals objected. According to people familiar with the process, Google, Microsoft and Qualcomm asked antitrust officials to step in [F075].
-NARRATOR (tension): In December 2021, the Federal Trade Commission voted four to nothing to sue to block the deal [F073] [F074].
+NARRATOR (tension): In December 2021, the Federal Trade Commission voted to sue to block the deal, four votes to zero [F073] [F074].
 NARRATOR (calm): The FTC said the deal would let Nvidia unfairly undermine its rivals; no court ever ruled on that claim [F073].
 
 ### B10.03 · Called off
@@ -460,6 +470,7 @@ NARRATOR (calm): Nvidia's fiscal year ends in late January, so fiscal 2023 is mo
 NARRATOR (calm): That year, Nvidia's revenue was {{$27 billion}} [F042].
 NARRATOR (reveal): Three years later, in fiscal 2026, it was $215.9 billion [F045].
 NARRATOR (irony): That's eight times as much, in three years [F051].
+NARRATOR (reveal): And most of that money no longer came from gamers. It came from data centers [F050].
 
 ### B11.02 · The keynote
 > where: the GTC stage, a big screen, audience; then CH17's counter, a laptop playing the keynote
@@ -484,7 +495,8 @@ NARRATOR (reveal): In October 2025, Nvidia became the first company ever worth {
 > recon: no
 > hook: no
 
-NARRATOR (tension, relaunch): But nine months before that record, on a Monday in January 2025, it had lost nearly {{$600 billion}} of value in a single day [F059] [F060].
+NARRATOR (tension): But nine months before that record, Nvidia had a very different Monday [F059].
+NARRATOR (tension, relaunch): In January 2025, it lost nearly {{$600 billion}} of value in a single day [F059] [F060].
 
 ## S12 · What the giant depends on
 ### B12.01 · The sell-off
@@ -506,8 +518,10 @@ NARRATOR (tension): Reuters called it a record one-day loss for any company on W
 > hook: no
 > show: export licence requirement, August 2022 [F037]; H20 charge $4.5 billion [F039]
 
-NARRATOR (calm): Governments had joined the story too. In August 2022, Nvidia said the US government now required a licence to export its A100 and H100 chips to China [F037].
-NARRATOR (tension): Later, new export rules hit a chip made for China, the H20, and Nvidia took a {{$4.5 billion}} charge for stock and orders it no longer needed [F039].
+NARRATOR (calm): Governments had joined the story too.
+NARRATOR (calm): In August 2022, Nvidia said the US government now required a licence to export its A100 and H100 chips to China [F037].
+NARRATOR (tension): Later, new export rules hit a chip made for China, the H20 [F039].
+NARRATOR (tension): Nvidia took a {{$4.5 billion}} charge for stock and orders it no longer needed [F039].
 NARRATOR (calm): And according to Nvidia's own annual report, Beijing has been pushing Chinese customers toward local rivals [F041].
 
 ### B12.03 · The long table
@@ -552,7 +566,8 @@ NARRATOR (question, relaunch): So who is really holding the coin?
 > show: caption cards "Jensen Huang", "Shoichiro Irimajiri", July 2026 [F071]
 > beat L13.01.01: Huang and Irimajiri stand side by side on the stage, silent
 
-NARRATOR (calm): In July 2026, Huang and Irimajiri stood together on a stage in a Tokyo arcade, to mark a new partnership between their companies [F071].
+NARRATOR (calm): In July 2026, Huang and Irimajiri stood together on a stage in a Tokyo arcade [F071].
+NARRATOR (calm): They were there to mark a new partnership between their companies [F071].
 NARRATOR (calm): Huang's lesson from that first bet, in his own words: "Confronting our mistake and, with humility, asking for help saved NVIDIA" [F007].
 
 ### B13.02 · The answer
@@ -568,7 +583,8 @@ NARRATOR (calm): So how did a start-up that nearly failed become the company the
 NARRATOR (reveal): It lost its first bet, and survived by building for the standard it had bet against [F004] [F008].
 NARRATOR (calm): It kept CUDA in every chip through years when, in its own telling, it did not pay off [F062].
 NARRATOR (reveal): Then two students trained a landmark AI network on two of its cards [F029].
-NARRATOR (calm): By fiscal 2026, data centers, the big halls of servers that companies run and rent out, brought in {{89.7%}} of its revenue [F050].
+NARRATOR (calm): Data centers are the big halls of servers that companies run and rent out.
+NARRATOR (calm): By fiscal 2026, selling to them brought in {{89.7%}} of Nvidia's revenue [F050].
 NARRATOR (calm): Its total revenue was 63 times what it had been in fiscal 2009, its crisis year [F052].
 NARRATOR (tension): The line from CUDA to Nvidia's grip on AI is our reading of these documents. None of them proves it.
 NARRATOR (irony): And the giant now depends on a few customers, and on Washington and Beijing [F037] [F041] [F053].

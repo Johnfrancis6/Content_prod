@@ -4,6 +4,7 @@ import unittest
 from helpers import formats_examples, formats_script_md
 from wdlib import schemas
 from wdlib.convert import convert
+from wdlib.rules import script_rules
 
 EX = formats_examples()
 CAST = copy.deepcopy(EX["cast"])
@@ -116,7 +117,7 @@ class ConverterTests(unittest.TestCase):
         doc, _ = run("NARRATOR (calm): One two three four.\nCH01 (irony): Five six.\n")
         self.assertEqual(doc["stats"]["words"], 6)
         self.assertAlmostEqual(doc["stats"]["dialogue_share"], 0.333)
-        self.assertEqual(doc["stats"]["wpm_used"], 150)
+        self.assertEqual(doc["stats"]["wpm_used"], script_rules()["wpm"])
 
 
 if __name__ == "__main__":

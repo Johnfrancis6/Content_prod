@@ -5,6 +5,6 @@
   "forbidden_phrases": ["you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button", "in today's video", "without further ado", "buckle up"],
   "number_words": ["million", "billion", "trillion", "percent", "per cent"],
   "_number_words_status": "starting point: words that make a sentence count as a figure even without digits (S1)",
-  "wpm": 150,
-  "_wpm_status": "assumed until probe T1 measures Qwen's words per minute (bible §4)"
+  "wpm": 190,
+  "_wpm_status": "measured 2026-12-05 by A4 (D-52): Qwen3-TTS 1.7B Base, ICL clone of the narrator sample, 3 script passages, 137 words in 42.9 s = 191.7 wpm (173–211), rounded down to 190; ElevenLabs samples 173–200 wpm (narrator 180). Re-measure at stage 07 on the final takes (VO criteria)"
 }
