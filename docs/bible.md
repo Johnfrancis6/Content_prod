@@ -1,4 +1,4 @@
-# Bible de la chaîne Whose Dime — v1.6 (2026-12-05 ; document vivant, D-20)
+# Bible de la chaîne Whose Dime — v1.7 (2026-12-05 ; document vivant, D-20)
 
 Version de Franco, en français. **Elle fait foi** : la version anglaise pour les agents, `docs/system/bible.en.md`, en est la traduction et se met à jour à chaque changement d'ici.
 **Principe (D-20)** : cette bible fixe les règles (sources, interdits, politique YouTube, narrateur). Les listes et banques qu'elle contient sont des **points de départ**, pas des modèles : le style, les composants et les formulations changent d'une vidéo à l'autre selon l'histoire, et la bible est réajustée en continu.
@@ -92,11 +92,11 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - **[décidé D-32, D-41, D-43]** **Grammaire du dessin** : personnages au trait net de cast v2 (noir `#141414`, 10 px, sans irrégularité), dans toutes les directions ; décor, panneaux et graphiques au trait légèrement irrégulier. **[décidé D-53]** Les **objets dessinés** (décor, accessoires, documents griffonnés) sont **un peu déformés** (perspective et proportions légèrement faussées, jamais au point de gêner la lecture), dans un **style artistique bien poli et soigné** : finition propre, ombrages doux, aucun objet bâclé. Bouches : sourire, grand sourire, « o », neutre, moue, parole. Sourcils : neutres, levés, inquiets, fâchés, sceptiques. Poses : repos, montre du doigt, haussement d'épaules, mains aux hanches, réfléchit. Le personnage est posé sur le décor avec une ombre au sol. Composant : `system/remotion/src/components/Character.tsx`. **Chaque vidéo** produit ses planches de personnages au casting (D-15). **[décidé D-50]** Les têtes varient légèrement de forme d'un personnage à l'autre ; les personnages clés doivent être **reconnaissables** d'un coup d'œil (forme de tête, coiffure, tenue).
 - **[décidé D-43]** **Direction visuelle par vidéo** : une session dédiée par vidéo, d'après le script et l'histoire, avant de poursuivre la production. Trois points de départ (`docs/style/boards.md`) : **A Lamp** (atelier sombre, cône de lampe chaud, chiffres ambre `#ffb627`), **B Daylight** (gris-bleu clair, chiffres orange `#e84a10`, toujours sur un panneau), **C Print** (sauge et terre cuite, aplats décalés, chiffres cobalt `#2c5bff`). **Par défaut pour le moment : Lamp.** La palette crème et marine de l'ancien système reste exclue. Chaque vidéo a son « colour script ».
 - **[décidé D-41]** **Typographie** : polices artistiques dessinées à la main, pour le texte seulement, sous licence OFL, embarquées (`@fontsource`) : Caveat Brush, Kalam (titres), Shantell Sans (titres, texte, bulles). **Bulles de dialogue et de pensée : fond blanc, texte noir.** **[décidé D-54]** **Tout texte qui illustre une parole** (bulles, sous-titres, phrases du crochet…) est dans une **bulle un peu déformée et artistique**, fond blanc, texte noir ; un chiffre y garde l'accent en surligneur ambre sous le texte noir.
-- **[décidé D-53, D-54]** **Crochet à l'écran** : la bulle (D-54) s'ouvre au milieu de l'écran depuis le centre, puis **la phrase s'écrit mot après mot au rythme de la voix**. Version d'origine (D-53) : chaque phrase du crochet s'affiche **au milieu de l'écran** et **se déroule depuis le centre** vers les bords pendant qu'elle est dite, avec un **léger bruit numérique** pendant l'étalement (composant `system/remotion/src/components/HookReveal.tsx`). Les chiffres y gardent la couleur d'accent.
+- **[décidé D-55, remplace la suite]** **Crochet à l'écran** : derrière la voix, des **scènes animées de l'entreprise** et de ses moments de gloire actuels, au fil du narrateur ; **pas de texte de narration en plein écran**, il peut apparaître **en bas** sans gêner les scènes. Repris par Franco à l'étape 08. *Historique* — **[D-53, D-54]** : la bulle (D-54) s'ouvre au milieu de l'écran depuis le centre, puis **la phrase s'écrit mot après mot au rythme de la voix**. Version d'origine (D-53) : chaque phrase du crochet s'affiche **au milieu de l'écran** et **se déroule depuis le centre** vers les bords pendant qu'elle est dite, avec un **léger bruit numérique** pendant l'étalement (composant `system/remotion/src/components/HookReveal.tsx`). Les chiffres y gardent la couleur d'accent.
 - **[décidé, PI6]** **Lisibilité** : contraste ≥ 3 pour les chiffres et graphiques, ≥ 4,5 pour le texte courant (mesures dans `docs/style/boards.md`).
 - **Images générées** :
   - pas de texte lisible (les documents sont griffonnés, comme dans la référence) ;
-  - pas de logo ;
+  - pas de logo (les logos nécessaires sont **dessinés au trait de la chaîne et posés en code**, D-55, pour identifier l'entreprise, jamais pour suggérer un partenariat) ;
   - pas de personne réelle ;
   - les stickers sont générés sur un fond uni pour le détourage.
 - **Caméra** : chaque mouvement a une raison (émotion, révélation, contexte). Les valeurs de plan et le mouvement sont choisis au découpage par la production, d'après l'intention du bloc. On tient sur un plan après chaque impact. Les flux (argent, produits, personnes) vont toujours dans le même sens à l'écran au sein d'une vidéo.
@@ -127,7 +127,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 ## 9. Les interdits
 1. Une image générée réaliste d'une personne réelle, dirigeants compris.
 2. La caricature ou l'imitation d'une personne réelle, **miniatures comprises**.
-3. Du texte, un logo ou un chiffre dans une image générée.
+3. Du texte, un logo ou un chiffre dans une image générée (un logo dessiné posé en code est permis, D-55).
 4. Un faux document présenté comme vrai. Un document généré est forcément griffonné et illisible.
 5. Un conseil financier, ou un narrateur qui se présente comme expert.
 6. Un chiffre, un nom ou une date sans identifiant de fait.
@@ -153,6 +153,7 @@ C'est la protection contre la politique YouTube : l'évaluation porte sur la cha
 - Détail : `docs/system/` (vue d'ensemble, fiches d'étape, évaluation D-28) ; recherche d'origine : `docs/archive/research_studio_practices.md`.
 
 ## Journal de la bible
+- 2026-12-05 — v1.7 : logos nécessaires dessinés et posés en code ; crochet en scènes animées de l'entreprise, texte de narration seulement en bas (D-55, §6, §9).
 - 2026-12-05 — v1.6 : tout texte qui illustre une parole dans une bulle un peu déformée, fond blanc, texte noir ; crochet écrit mot après mot au rythme de la voix, grain numérique par mot ; débit jugé trop rapide (D-54, §6, §7).
 - 2026-12-04 — v1 : casting par vidéo (D-15, D-24), système mixte (D-14), listes = points de départ (D-20), méthode de studio (D-23).
 - 2026-12-04 — v1.1 (nettoyage) : « [point de départ] » devient « [point de départ] » (D-20) ; style de base D-30 ; session de style D-32 ; présélection musicale D-33 ; version anglaise `docs/system/bible.en.md`.

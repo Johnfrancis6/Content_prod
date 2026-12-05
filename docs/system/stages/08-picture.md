@@ -26,7 +26,7 @@ Prompt batch → Franco generates in the Gemini app → drops `Annnn_*.png` in `
 ## Prohibited
 - Changing the script text (send a note instead).
 - A number hard-coded in a scene (values come from `facts.json` through `[F]` ids).
-- An image of a real person; text or a logo inside a generated image; removing a watermark.
+- An image of a real person; text or a logo inside a generated image (logos needed are drawn and placed in code, D-55); removing a watermark.
 - Touching sound.
 
 ## Done when (blocking)

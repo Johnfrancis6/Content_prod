@@ -1,4 +1,4 @@
-# Whose Dime channel bible — v1.6 (English, for agents)
+# Whose Dime channel bible — v1.7 (English, for agents)
 Translation of `docs/bible.md`, which is Franco's version and **wins in any conflict**. Update this file whenever the French bible changes.
 **Principle (D-20)**: the bible sets the **rules** (sources, prohibitions, YouTube policy, narrator). Its lists and banks are **starting points**, not templates: style, components and wording change from one video to the next, following the story.
 Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over time (D-20) · **[to define]** at the style session (D-32) or on the pilot.
@@ -68,10 +68,10 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
 - **[decided D-32, D-41, D-43]** **Drawing grammar**: characters keep the clean cast v2 line (black `#141414`, 10 px, no wobble) in every direction; sets, panels and graphics use a slightly irregular hand line. **[decided D-53]** **Drawn objects** (sets, props, scribbled documents) are **slightly deformed** (perspective and proportions a little off, never enough to hurt reading), in a **polished, carefully finished artistic style**: clean finish, soft shading, no sloppy object. Mouths: smile, grin, o, flat, frown, talk. Brows: neutral, raised, worried, angry, skeptic. Poses: idle, point, shrug, hips, think. Characters stand on the set with a floor shadow. Component: `system/remotion/src/components/Character.tsx`. Each video makes its character sheets at casting (D-15). **[decided D-50]** Head shapes vary slightly from one character to the next; key characters must be **recognisable** at a glance (head shape, hair, clothes).
 - **[decided D-43]** **Visual direction per video**: one dedicated session per video, based on the script and the story, before production continues. Three starting points (`docs/style/boards.md`): **A Lamp** (dark workshop, warm lamp cone, amber figures `#ffb627`), **B Daylight** (light grey-blue, orange figures `#e84a10`, always on a panel), **C Print** (sage and terracotta, offset fills, cobalt figures `#2c5bff`). **Default for now: Lamp.** The old cream-and-navy palette stays excluded. Each video has its colour script.
 - **[decided D-41]** **Type**: artistic hand-drawn fonts, for text only, OFL, embedded with `@fontsource`: Caveat Brush, Kalam (titles), Shantell Sans (titles, body, bubbles). **Speech and thought bubbles: white fill, black text.** **[decided D-54]** **Every text that shows speech** (bubbles, subtitles, hook sentences…) sits in a **slightly deformed, artistic bubble**, white fill, black text; a figure in it keeps the accent as an amber marker under the black text.
-- **[decided D-53, D-54]** **Hook on screen**: the bubble (D-54) opens in the middle of the screen from the centre, then **the sentence is written word by word, in time with the voice**. Original wording (D-53): each sentence of the hook appears **in the middle of the screen** and **unrolls from the centre** towards the edges while it is spoken, with a **light digital noise** while it spreads (component `system/remotion/src/components/HookReveal.tsx`). Figures in it keep the accent colour.
+- **[decided D-55, supersedes what follows]** **Hook on screen**: behind the voice, **animated scenes of the company** and its current moments of glory, following the narrator; **no full-screen narration text**, it may appear **at the bottom** without hiding the scenes. Franco takes the hook up again at stage 08. *History* — **[D-53, D-54]**: the bubble (D-54) opens in the middle of the screen from the centre, then **the sentence is written word by word, in time with the voice**. Original wording (D-53): each sentence of the hook appears **in the middle of the screen** and **unrolls from the centre** towards the edges while it is spoken, with a **light digital noise** while it spreads (component `system/remotion/src/components/HookReveal.tsx`). Figures in it keep the accent colour.
 - **[decided, PI6]** **Readability**: contrast ≥ 3 for figures and graphics, ≥ 4.5 for body text (measured in `docs/style/boards.md`).
 - Generated images:
-  - no readable text, no logo, no real person;
+  - no readable text, no logo, no real person (the logos needed are **drawn in the channel's line and placed in code**, D-55, to identify the company, never to suggest a partnership);
   - stickers are generated on a flat background for cut-out.
 - **Camera**: every move has a reason (emotion, reveal, context). Hold after every impact. Flows (money, goods, people) always run the same screen direction within a video.
 - **Real documents**: real primary documents (SEC filings, court exhibits, annual reports), captured, with the key passage highlighted in the accent colour and the source shown on screen.
@@ -103,7 +103,7 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
 ## 9. Prohibited
 1. A realistic generated image of a real person, executives included.
 2. Caricature or imitation of a real person, **thumbnails included**.
-3. Text, a logo or a figure inside a generated image.
+3. Text, a logo or a figure inside a generated image (a drawn logo placed in code is allowed, D-55).
 4. A fake document presented as real. A generated document is always scribbled and unreadable.
 5. Financial advice, or a narrator presented as an expert.
 6. A figure, name or date without a fact id.
