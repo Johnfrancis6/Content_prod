@@ -5,29 +5,33 @@
    "id": "CH01",
    "label": "the engineer",
    "story": {
-    "archetype": "early start-up chip engineer who believes in the company's own standard (1995–1997 scenes; not a founder)",
+    "archetype": "early start-up chip engineer who believes in the company's own standard, then brings back the sheet that says the industry chose Direct3D (1995–1997 scenes; fictional, not a founder)",
     "temperament": "proud, quick, certain; then quiet and stubborn once the standard loses",
     "real_person": false,
-    "lines": 3,
+    "lines": 5,
     "tones_used": [
      "calm",
      "tension"
-    ]
+    ],
+    "tier": "key",
+    "speech": "free"
    }
   },
   {
    "id": "CH02",
    "label": "the card buyer",
    "story": {
-    "archetype": "everyman who buys Nvidia cards across the decades: gamer, laptop owner, student reading the AlexNet paper, crypto miner (one face, four outfits)",
+    "archetype": "everyman who buys Nvidia cards across the decades: gamer, laptop owner, crypto miner, then the viewer who sees the bill come due (one face, several outfits; no longer the student, who is now real, S08)",
     "temperament": "curious, practical, self-mocking; the viewer's stand-in",
     "real_person": false,
-    "lines": 6,
+    "lines": 5,
     "tones_used": [
      "irony",
      "question",
      "reveal"
-    ]
+    ],
+    "tier": "key",
+    "speech": "free"
    }
   },
   {
@@ -41,7 +45,9 @@
     "tones_used": [
      "calm",
      "irony"
-    ]
+    ],
+    "tier": "tertiary",
+    "speech": "free"
    }
   },
   {
@@ -55,7 +61,211 @@
     "tones_used": [
      "calm",
      "tension"
+    ],
+    "tier": "tertiary",
+    "speech": "free"
+   }
+  },
+  {
+   "id": "CH05",
+   "label": "Jensen Huang",
+   "story": {
+    "archetype": "co-founder and CEO of Nvidia (real person). Seen in most rooms; speaks four lines, each his own documented words, each flagged 'Reconstruction — from <source>'. Voice (stage 04): distinct, never a soundalike of his voice (D-48)",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "key",
+    "speech": "quotes_only",
+    "identified_by": "hand-lettered caption card (name, role, year); after 2010 only, the black leather jacket Nvidia calls his signature [F065]; no likeness study, no exaggerated features",
+    "silent_scenes": [
+     "S02 boarding school, cleaning [F067]",
+     "S02 Denny's booth [F064]",
+     "S05 table with Sega's executive [F069, F070]",
+     "S05 staff meeting [F072]",
+     "S06 GeForce 256 stage [F078]",
+     "S11 GTC 2024 stage [F076, F077]",
+     "S13 Tokyo arcade stage [F071]"
+    ],
+    "lines": 4,
+    "quote_facts": [
+     "F007",
+     "F068",
+     "F070",
+     "F072",
+     "F077"
+    ],
+    "tones_used": [
+     "calm",
+     "reveal",
+     "tension"
     ]
+   }
+  },
+  {
+   "id": "CH06",
+   "label": "Chris Malachowsky",
+   "story": {
+    "archetype": "co-founder of Nvidia (real person), silent",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "caption card (name, co-founder, 1993)",
+    "silent_scenes": [
+     "S02 Denny's booth [F064]"
+    ],
+    "lines": 0
+   }
+  },
+  {
+   "id": "CH07",
+   "label": "Curtis Priem",
+   "story": {
+    "archetype": "co-founder of Nvidia (real person), silent",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "caption card (name, co-founder, 1993)",
+    "silent_scenes": [
+     "S02 Denny's booth [F064]"
+    ],
+    "lines": 0
+   }
+  },
+  {
+   "id": "CH08",
+   "label": "Shoichiro Irimajiri",
+   "story": {
+    "archetype": "Sega executive who agreed to invest in Nvidia (real person), silent; his answer exists only inside Huang's account [F070]; no title or year on screen (N0023)",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "key",
+    "speech": "none",
+    "identified_by": "caption card (name, 'Sega'); no title",
+    "silent_scenes": [
+     "S05 table with Huang [F069]",
+     "S13 Tokyo arcade stage [F071]"
+    ],
+    "lines": 0
+   }
+  },
+  {
+   "id": "CH09",
+   "label": "Alex Krizhevsky",
+   "story": {
+    "archetype": "University of Toronto graduate student who trained AlexNet (real person), silent",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "caption card (name, graduate student, Toronto, 2012)",
+    "silent_scenes": [
+     "S08 his bedroom, two Nvidia cards [F079, F080]"
+    ],
+    "lines": 0
+   }
+  },
+  {
+   "id": "CH10",
+   "label": "Ilya Sutskever",
+   "story": {
+    "archetype": "University of Toronto graduate student, co-author of AlexNet (real person), silent",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "caption card (name, graduate student, Toronto, 2012)",
+    "silent_scenes": [
+     "S08 the bedroom [F079]"
+    ],
+    "lines": 0
+   }
+  },
+  {
+   "id": "CH11",
+   "label": "the colleague",
+   "story": {
+    "archetype": "fictional Nvidia staffer in the meeting where the sheet lands (1996); asks the question the viewer asks",
+    "temperament": "tired, blunt, loyal",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free",
+    "lines": 2,
+    "tones_used": [
+     "question",
+     "tension"
+    ]
+   }
+  },
+  {
+   "id": "CH12",
+   "label": "diners and schoolboys",
+   "story": {
+    "archetype": "extras: diners at the Denny's (1993), boys in the Kentucky school corridor",
+    "temperament": "background only",
+    "real_person": false,
+    "tier": "extra",
+    "speech": "none",
+    "lines": 0,
+    "tones_used": []
+   }
+  },
+  {
+   "id": "CH13",
+   "label": "Nvidia staff",
+   "story": {
+    "archetype": "extras: staff standing in the workshop while Huang speaks (S05), people at desks",
+    "temperament": "background only",
+    "real_person": false,
+    "tier": "extra",
+    "speech": "none",
+    "lines": 0,
+    "tones_used": []
+   }
+  },
+  {
+   "id": "CH14",
+   "label": "stage audiences",
+   "story": {
+    "archetype": "extras: faceless customers and press at the 1999 and 2024 stages, the Tokyo arcade crowd",
+    "temperament": "background only",
+    "real_person": false,
+    "tier": "extra",
+    "speech": "none",
+    "lines": 0,
+    "tones_used": []
+   }
+  },
+  {
+   "id": "CH15",
+   "label": "the objecting executives",
+   "story": {
+    "archetype": "executives of rival companies who asked regulators to intervene, as reported by unnamed sources [F075] (real people, never identified)",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "extra",
+    "speech": "none",
+    "identified_by": "not identified: faceless, unnamed, no logos (D-48, N0025)",
+    "silent_scenes": [
+     "S10 letters slid across a desk [F075]"
+    ],
+    "lines": 0
+   }
+  },
+  {
+   "id": "CH16",
+   "label": "the FTC commissioners",
+   "story": {
+    "archetype": "the four commissioners who voted 4–0 [F074] (real people, never identified)",
+    "temperament": "as documented only; no invented trait, mood or motive (D-48)",
+    "real_person": true,
+    "tier": "extra",
+    "speech": "none",
+    "identified_by": "not identified: faceless, unnamed",
+    "silent_scenes": [
+     "S10 four hands raised at a long table [F074]"
+    ],
+    "lines": 0
    }
   }
  ]

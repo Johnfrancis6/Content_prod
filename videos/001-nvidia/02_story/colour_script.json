@@ -22,73 +22,87 @@
   },
   {
    "id": "S02",
+   "mood": "origins: a grey school morning, then the warmth of a diner booth where three engineers make a plan",
+   "key": "#2e2a26",
+   "accent": "#d9a46c",
+   "light": "flat grey window light in the corridor; then one warm pendant lamp over the booth, the rest of the diner dim"
+  },
+  {
+   "id": "S03",
    "mood": "young and sure of itself: a warm workshop at night",
    "key": "#3a2e24",
    "accent": "#e8b07a",
    "light": "warm lamp cone, low and close, cosy shadows"
   },
   {
-   "id": "S03",
+   "id": "S04",
    "mood": "near-death: dread, then silence",
    "key": "#1a2428",
    "accent": "#6f8f99",
    "light": "the lamp flickers and dims; cold teal fill; the silent beat in near darkness"
   },
   {
-   "id": "S04",
+   "id": "S05",
+   "mood": "asking for help: quiet, formal, humble; then a tired room of staff",
+   "key": "#34302c",
+   "accent": "#c9b08a",
+   "light": "soft warm-grey afternoon light on a low table; then the workshop lamp, low, over standing staff"
+  },
+  {
+   "id": "S06",
    "mood": "relief and momentum: the first daylight",
    "key": "#5b7a86",
    "accent": "#f3ede4",
    "light": "soft even daylight through a window, lamp switched off"
   },
   {
-   "id": "S05",
+   "id": "S07",
    "mood": "second crisis: grey and stubborn",
    "key": "#4a4f52",
    "accent": "#9aa3a8",
    "light": "flat overcast grey; cold fluorescent light over a repair counter"
   },
   {
-   "id": "S06",
-   "mood": "quiet discovery: curiosity at night",
+   "id": "S08",
+   "mood": "a student's bedroom at night: patience, then a result nobody expected",
    "key": "#141c2b",
    "accent": "#7fd1c7",
-   "light": "one desk lamp and a screen glow in a library at night, the reader lit from below"
+   "light": "one desk lamp and the glow of a screen; the computer's small lights; everything else dark"
   },
   {
-   "id": "S07",
+   "id": "S09",
    "mood": "suspicion: buzz and glare",
    "key": "#2a1f2e",
    "accent": "#c2577a",
    "light": "harsh flickering LEDs of mining rigs, uneven strobe"
   },
   {
-   "id": "S08",
-   "mood": "strategy: cool and deliberate",
+   "id": "S10",
+   "mood": "strategy: cool and deliberate; then a pale hearing room where four hands go up",
    "key": "#1e3a4f",
    "accent": "#a8c8dc",
    "light": "even blueprint light on a board in the workshop; network lines glow faintly"
   },
   {
-   "id": "S09",
+   "id": "S11",
    "mood": "triumph: a flood, almost too much",
    "key": "#3b2a12",
    "accent": "#ffd9a0",
    "light": "full warm flood, the lamp everywhere; the growth curve itself glows"
   },
   {
-   "id": "S10",
+   "id": "S12",
    "mood": "unease under success: pulled two ways",
    "key": "#2b2f36",
    "accent": "#6f8f99",
    "light": "split light: warm from the left, cold from the right"
   },
   {
-   "id": "S11",
-   "mood": "return: the open question",
+   "id": "S13",
+   "mood": "a reunion on a bright arcade stage, then back to the opening lamp; open ending",
    "key": "#243238",
    "accent": "#ffd9a0",
-   "light": "back to the opening lamp cone; the coin catches the light"
+   "light": "coloured arcade-cabinet glow (no brand colours), then the single warm lamp of S01"
   }
  ],
  "boards": "storyreel/colour_script.png"

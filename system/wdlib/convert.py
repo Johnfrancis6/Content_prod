@@ -51,7 +51,7 @@ def _figure_sentences_without_ref(text, number_words):
 
 def _norm_words(text):
     text = text.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
-    return re.findall(r"[a-z0-9']+", text.lower())
+    return [w.strip("'") for w in re.findall(r"[a-z0-9']+", text.lower()) if w.strip("'")]
 
 
 def _is_own_words(line, quote):

@@ -75,6 +75,12 @@ class ConverterTests(unittest.TestCase):
         self.assertEqual([str(e) for e in errs], [])
         doc, errs = self.runq("CH04 (calm): Confronting our mistake… asking for help saved the company. [F900]\n")
         self.assertEqual([str(e) for e in errs], [])
+        QFACT["quote"] = "\u201cYou know the phrase \u201930 days from going out of business,\u2019 I\u2019ve used for 33 years,\u201d"
+        try:
+            doc, errs = self.runq("CH04 (tension): 30 days from going out of business [F900].\n")
+            self.assertEqual([str(e) for e in errs], [])
+        finally:
+            QFACT["quote"] = "Confronting our mistake and, with humility, asking for help saved the company,"
 
     def test_real_person_refusals_d48(self):
         def refused(body, fragment, recon="yes"):

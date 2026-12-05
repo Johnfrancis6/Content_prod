@@ -101,6 +101,46 @@
    "version": "facts v2"
   },
   {
+   "id": "R1",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "facts v3"
+  },
+  {
+   "id": "R2",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "facts v3"
+  },
+  {
+   "id": "K1",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "facts v3"
+  },
+  {
+   "id": "K2",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "facts v3"
+  },
+  {
    "id": "K3",
    "stage": "02",
    "value": 0,
@@ -117,7 +157,16 @@
    "pass": null,
    "method": "auto",
    "date": "2026-12-05",
-   "note": "incomplete: CH01, CH02, CH03, CH04; not locked yet: CH01, CH02, CH03, CH04; casting not due yet (stage 04)"
+   "note": "incomplete: CH01, CH02, CH03, CH04, CH05, CH06, CH07, CH08, CH09, CH10, CH11, CH12, CH13, CH14, CH15, CH16; not locked yet: CH01, CH02, CH03, CH04, CH05, CH06, CH07, CH08, CH09, CH10, CH11, CH12, CH13, CH14, CH15, CH16; casting not due yet (stage 04)"
+  },
+  {
+   "id": "CA5",
+   "stage": "04",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05"
   },
   {
    "id": "T4r",
@@ -155,7 +204,7 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "note": "8 notes, 8 as problem → effect → cause"
+   "note": "14 notes, 14 as problem → effect → cause"
   },
   {
    "id": "P5",

@@ -27,7 +27,7 @@ A2 owns `plan.md` > Promise, Shape, Sections; A3 owns `plan.md` > Art direction 
 5. **Sections.** One list line per section, `- Snn · title [m:ss–m:ss] — relaunch: …`, contiguous from 0:00, none longer than 90 s, total 10–12 min (P1). The relaunch is what makes the viewer stay for the next section: a new question, a twist, a reveal, a change of point of view. Under each line, indented: `Beats` (with fact ids), `Dialogue` (which archetype), `Picture` (A3: Gemini / code / primary document), silences (D-40).
 6. **Promise last.** Title idea, thumbnail idea, what the viewer will understand. The promise must match what the sections deliver (J-U, J-P).
 7. **Planned fingerprint**: the 8 fields of `fingerprint.json` under `### Planned fingerprint` (P2).
-8. **Cast needs → `03_cast/cast.json` > `story`** (draft): one archetype per role, `real_person: false`, estimated lines and tones (bible §7 list). Real people are never characters: they speak through documented quotes read by the narrator.
+8. **Cast needs → `03_cast/cast.json` > `story`** (draft): one entry per role with `tier` (`key` · `tertiary` · `extra`), estimated lines and tones (bible §7 list). Fictional roles: `real_person: false`, `speech: free` (extras `none`). **Real people (D-48)**: `real_person: true`, `speech: none` or `quotes_only` with `quote_facts` (verified, fact-checked quotes), `identified_by` (caption card + one documented attribute), `silent_scenes` (each a documented situation with its fact ids). A real person never enters an invented scene, even silent.
 9. **Self-check**: `wd-validate video VIDEO` → P1, P5, P6 at 100 %. Then hand over to the Braintrust (round 1).
 10. **Braintrust notes**: A2 (story) and A3 (picture) close each note with a proof (the plan diff) or refuse it with a reason. A refused note goes to Franco at V1.
 
@@ -43,7 +43,7 @@ A2 owns `plan.md` > Promise, Shape, Sections; A3 owns `plan.md` > Art direction 
 
 ## Prohibited
 - a number, name or date without `[Fnnn]`
-- invented dialogue for a real person; drawing a real person
+- invented dialogue or attributed thoughts for a real person; a real person in an undocumented situation; a caricature or likeness study (D-48)
 - more than 25 % dialogue (D-19)
 - script prose at stage 03; shots, camera moves or durations in the script
 - `[PAUSE]`, `[SFX]` or `[EMPHASIS]` tags
@@ -58,3 +58,4 @@ A2 owns `plan.md` > Promise, Shape, Sections; A3 owns `plan.md` > Art direction 
 - A device that shows *who is scoring* (the bet ledger) keeps an interpretation visible without a disclaimer every minute.
 - "Data center" revenue is not "AI" revenue: say what the filing measures.
 - Writing the plan's numbers with their ids makes P6 trivial; prose about the plan itself (gates, stages, versions) is not a figure.
+- Session 03b (D-47, D-48): backstage rooms between the ledger entries made the plan livelier without new invented speech for real people. Before staging a real person, check that a fact documents the situation itself, not only the event around it (N0029); stage a retrospective quote as a voice-over memory, not inside the scene it describes (N0030).
