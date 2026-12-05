@@ -134,6 +134,88 @@ Web searches: US web search tool, 2026-12-04. EDGAR reads: `wd-research` fetcher
 - reread: (added by A1 in facts v2, from N0002) SRC21 ¶1846: "On February 20, 2025, the Ninth Circuit's judgment … took effect, and the case was remanded to the district court"; "On March 25, 2026, the district court granted plaintiffs' motion for class certification". Matches. The SRC21 sha256 (4357708b…) is the copy the checker read during the F032 search.
 - search: (web) the F032 query → Kessler Topaz and a Reuters column (Apr 2026) confirm the certification and Nvidia's appeal of it; a settlement filed on 24 Nov 2026 is reported by one aggregator only (see N0002)
 
+# Facts v3 additions (F064–F081) · session 03b · 2026-12-05
+> checker: wd-factcheck pass run in the same session as A1 (session 03b), re-reading only `facts.json` v3 and the hashed source copies; **independence by discipline, not by separation** (limit logged in STATE). dossier.md not opened. Copies: SRC22–SRC32 fetched 2026-12-05 by `wd-research source`, `verify` R6 clean. Verdicts: 16 confirmed · 1 corrected (F069) · 1 contested (F081). Notes N0023–N0028.
+
+## F064 · confirmed
+- reread: SRC22 ¶23: "In 1993, three friends — Huang, Chris Malachowsky and Curtis Priem — met at Denny’s to discuss creating a chip…". Nvidia's account; wording attributes it.
+- search: (web) "Nvidia founded Denny's booth Huang Malachowsky Priem 1993 meeting" → Fortune 2023, CNBC/NBC, ABC (AP) carry the same story; Fortune adds they could not meet at their Sun Microsystems office; no contradiction
+
+## F065 · confirmed
+- reread: SRC06 ¶16: "having swapped his signature black leather jacket for a black graduation robe". Nvidia's own description.
+- search: (SRC28) "Huang" → GTC 2024 wrap-up shows him on stage; no source contradicts the jacket as his usual attribute
+
+## F066 · confirmed
+- reread: SRC23 (bio): "Prior to founding NVIDIA, Huang worked at LSI Logic and Advanced Micro Devices." No dates on that page.
+- search: (web) "Jensen Huang AMD microprocessor designer LSI Logic before Nvidia career" → Nvidia board page, Stanford, Britannica agree (AMD first, then LSI Logic); dates vary by source, so no dates are used
+
+## F067 · confirmed
+- reread: SRC30 ¶250 (Oneida Baptist Institute, eastern Kentucky), ¶255 ("assigned to clean the bathrooms"). Matches the claim.
+- search: (SRC25) "toilet" → Fortune (Dec 2025, Rogan podcast): rural Kentucky boarding school, youngest student at 9, assigned to clean the toilets; consistent. The year differs (NPR context "early 1970s", Fortune "mid-1970s")
+- note: N0028 (minor) — no year on screen.
+
+## F068 · confirmed
+- reread: SRC30 ¶251: "They all had pocket knives — and when they get in fights, it's not pretty." Inside quotation marks, introduced by "Huang says" (¶251). Huang's own words.
+- search: (web) "Jensen Huang Oneida roommate … bullied" → other outlets quote the same NPR line; **no account of bullying in Huang's own words found** (D-48: bullying stays out)
+
+## F069 · corrected
+- reread: SRC24 ¶29: "Sega’s president, Shoichiro Irimajiri, saw potential in Nvidia and agreed to invest $5 million". ¶34: Sega's official post (15 Jul 2026) also says former president Irimajiri decided support of about $5 million.
+- search: (web) "Sega invested $5 million Nvidia 1996 Irimajiri six months to live" → $5 million confirmed (TNW, BGR, Windows Central, Tom's Hardware); **his title differs**: Tom's Hardware and TechSpot call him the head of Sega of America at the time; **the year differs** (1995 in TNW, 1996 elsewhere). as_of "1996" is not in SRC24
+- note: N0023 (major).
+
+## F070 · confirmed
+- reread: SRC24 ¶31: inside quotation marks, "Huang said last year". Huang's own words as quoted by VGC; the original 2025 interview is not named.
+- search: (web) "\"if they invested that money in us, it was likely to be lost\" Huang Sega" → no other copy found. The 2023 NTU speech transcripts (Digitimes, per N0001) carry the same substance ("I needed Sega to pay us or Nvidia would be out of business")
+- note: N0024 (minor).
+
+## F071 · confirmed
+- reread: SRC24 ¶21 (15th Jul 2026), ¶23 ("reunited with Sega’s former president in a Tokyo arcade this week"). Before the cut-off (2026-07-26).
+- search: (SRC24) "Irimajiri" → ¶24 names the arcade (Sega Akihabara, now GiGO Akihabara 3) and ¶33 "Huang appeared on stage with former Sega president Irimajiri"; no contradiction
+
+## F072 · confirmed
+- reread: SRC29 ¶30: "“You know the phrase ’30 days from going out of business,’ I’ve used for 33 years,” Huang said on an episode of The Joe Rogan Experience." Huang's words.
+- search: (web) "Jensen Huang \"30 days from going out of business\" employees" → Entrepreneur, AOL/Benzinga and Fortune 2023 report the same phrase; Inc. and others say it was his opener for internal presentations (press, not Huang's words)
+
+## F073 · confirmed
+- reread: SRC26 ¶245 (December 2, 2021), ¶253–254: the FTC "sued to block", "would … allow the combined firm to unfairly undermine Nvidia’s rivals". Type allegation is right.
+- search: (web) "FTC dismisses Nvidia Arm administrative complaint 2022 after deal abandoned" → FTC case page: Nvidia terminated the deal in February 2022 and the Commission dismissed the complaint; nothing was ruled on the merits, consistent with the wording
+
+## F074 · confirmed
+- reread: SRC26 ¶265: "The Commission vote to issue the administrative complaint was 4-0."
+- search: (web) "ftc.gov press release FTC Sues to Block $40 Billion Semiconductor Chip Merger Commission vote" → same 4-0 vote in press summaries; no contradiction
+
+## F075 · confirmed
+- reread: SRC27 ¶29–30: Google, Microsoft and Qualcomm "asking antitrust officials to intervene, said people familiar with the process who asked not to be identified". Anonymous sources in reference press = bible §4 colour level B.
+- search: (web) "Qualcomm publicly opposed Nvidia Arm acquisition Amon statement regulators 2021" → CNBC (12 Feb 2021) reports Qualcomm's objection to the FTC, EC, CMA and SAMR, also from unnamed people; Qualcomm declined to comment. Two outlets, both anonymous: no on-record CEO statement found
+- note: N0025 (minor).
+
+## F076 · confirmed
+- reread: SRC28 ¶5 (March 18, 2024), ¶15: "introduced that technology — the company’s new Blackwell computing platform".
+- search: (web) "Nvidia GTC 2024 keynote Blackwell Huang" → TechCrunch, Fortune, TechRepublic (18–19 Mar 2024) agree
+
+## F077 · confirmed
+- reread: SRC28 ¶34: "Huang held up a board with the system. “This computer is the first of its kind where this much computing fits into this small of a space,” Huang said." Inside quotation marks.
+- search: (web) same query as F076 → press quotes other lines of the same keynote ("one giant GPU"); none contradicts this one
+
+## F078 · confirmed
+- reread: SRC32 ¶16–17: released 25 years before the post; "introduced as the world’s first GPU". Wording keeps it as Nvidia's term.
+- search: (web) "GeForce 256 1999 \"world's first GPU\" press release" → announced 31 Aug 1999, shipped 11 Oct 1999 (TweakTown, PC Gamer); PC Gamer notes Sony used "GPU" earlier for the PS1
+- note: N0026 (minor).
+
+## F079 · confirmed
+- reread: SRC31 ¶51: "developed in 2012 by then University of Toronto graduate students Alex Krizhevsky and Ilya Sutskever and their faculty advisor Geoffrey Hinton."
+- search: (SRC18) "University of Toronto" → the 2012 paper lists all three authors at the University of Toronto; consistent
+
+## F080 · confirmed
+- reread: SRC31 ¶70: "The training was done on a computer with two NVIDIA cards in Krizhevsky’s bedroom at his parents’ house."
+- search: (SRC18) "GTX 580" → the paper: "five to six days on two NVIDIA GTX 580 3GB GPUs" (F029); consistent. The scene is a bedroom, not a university lab
+
+## F081 · contested
+- reread: SRC32 ¶38: "Huang donated the first NVIDIA DGX-1 AI supercomputer … to OpenAI".
+- search: (SRC25) "nonprofit" → Fortune (Rogan, Dec 2025): Huang said "A nonprofit is not buying a $300,000 computer", "But Musk … insisted", then he delivered it himself: bought or donated is unclear between the two accounts
+- note: N0027 (minor).
+
+
 ## Files read
 - CLAUDE.md
 - docs/briefs/session_02_factcheck.md
@@ -159,3 +241,5 @@ Web searches: US web search tool, 2026-12-04. EDGAR reads: `wd-research` fetcher
 - videos/001-nvidia/01_research/calc/F052.py
 - .cache/sources/001-nvidia/sources/SRC01, SRC02, SRC03, SRC04, SRC05, SRC06, SRC07, SRC08, SRC09, SRC10, SRC11, SRC14, SRC15, SRC16, SRC17, SRC18, SRC20 (via wd-research text extraction)
 - EDGAR (scratchpad copies): 10-Q nvda-20260726, NT 10-Q q3fy27nt10-q, 8-K nvda-20261111, nvda-20261117, nvda-20261122
+- (session 03b, 2026-12-05) videos/001-nvidia/01_research/facts.json v3 (F064–F081 only)
+- .cache/sources/001-nvidia/sources/SRC06, SRC18, SRC22, SRC23, SRC24, SRC25, SRC26, SRC27, SRC28, SRC29, SRC30, SRC31, SRC32 (via wd-research find / wd-factcheck reread)

@@ -1,6 +1,6 @@
 {
  "video": "001-nvidia",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -232,6 +232,127 @@
    "file": "sources/SRC21_quarterly_report_10_q_q2_fiscal_2027.htm",
    "sha256": "4357708bec04d3a21457e76095481119f7f0387ecf7cfebe82acbbb5025b6087",
    "read_in_full": false
+  },
+  {
+   "id": "SRC22",
+   "kind": "other",
+   "title": "NVIDIA blog: Huang returns to Denny's",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/nvidia-dennys-trillion/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC22_nvidia_blog_huang_returns_to_denny_s.html",
+   "sha256": "3aeb0039e242fdbc882105c6a2bd7b2cb43aac14bb4ffaee8f62c8c415dd32c3",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC23",
+   "kind": "other",
+   "title": "NVIDIA newsroom: Jensen Huang biography",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/bios/jensen-huang",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC23_nvidia_newsroom_jensen_huang_biography.html",
+   "sha256": "768cd22979cc1f1911a225d8ed427f999b8e9494a917be4a0032e81c93053bab",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC24",
+   "kind": "press",
+   "title": "VGC: Huang reunites with Sega exec",
+   "publisher": "Video Games Chronicle",
+   "url": "https://www.videogameschronicle.com/news/nvidias-jensen-huang-reunites-with-sega-exec-who-saved-the-company-with-5m-investment/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC24_vgc_huang_reunites_with_sega_exec.html",
+   "sha256": "75dcd254f6b3012f3af61df414fa7a28d2d43bbae5136ca9a2955240a40a38ef",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC25",
+   "kind": "press",
+   "title": "Fortune: Huang was a 9-year-old janitor in Kentucky (Rogan podcast)",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2025/12/05/jensen-huang-nine-year-old-janitor-before-nvidia-joe-rogan-podcast",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC25_fortune_huang_was_a_9_year_old_janitor_i.html",
+   "sha256": "e85f04c86636543d0319cb9dda3a05f246cf39eb8c0ba3152cabd3869c61dd8f",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC26",
+   "kind": "primary",
+   "title": "FTC press release: FTC sues to block 40 billion semiconductor chip merger",
+   "publisher": "FTC",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2021/12/ftc-sues-block-40-billion-semiconductor-chip-merger",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC26_ftc_press_release_ftc_sues_to_block_40_b.html",
+   "sha256": "60a1554dc723686b650caf701af39f224dfc53da2fbb8c09e933754692acd190",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC27",
+   "kind": "press",
+   "title": "Fortune/Bloomberg: Google, Microsoft, Qualcomm protest Nvidia's Arm acquisition",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2021/02/12/google-microsoft-qualcomm-protest-nvidia-arm-acquisition/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC27_fortune_bloomberg_google_microsoft_qualc.html",
+   "sha256": "38c4f3de97cd3a7b37587c13daef49d17f61d1f62fdf0cfb014a04ce44761961",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC28",
+   "kind": "other",
+   "title": "NVIDIA blog: GTC 2024 keynote wrap-up",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC28_nvidia_blog_gtc_2024_keynote_wrap_up.html",
+   "sha256": "f5cba751ece7aaaeba57c0c4bb58b35beb2dd6b991052bda1b4ec81087976e4e",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC29",
+   "kind": "press",
+   "title": "Fortune: Huang works 7 days a week, 30 days from going out of business (Rogan podcast)",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2025/12/04/nvidia-ceo-admits-he-works-7-days-a-week-including-holidays-in-a-constant-state-of-anxiety-out-of-fear-of-going-bankrupt/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC29_fortune_huang_works_7_days_a_week_30_day.html",
+   "sha256": "c2888ad07d1841ae68ca994f786e7fe7868cf13577556d5ce22a43ab02f2e97c",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC30",
+   "kind": "press",
+   "title": "NPR (via KUNC): Tech pioneer channels hard lessons into Silicon Valley success (2012)",
+   "publisher": "NPR, KUNC copy",
+   "url": "https://www.kunc.org/npr-news/2012-02-20/tech-pioneer-channels-hard-lessons-into-silicon-valley-success",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC30_npr_via_kunc_tech_pioneer_channels_hard_.html",
+   "sha256": "b267155029272bff97975c25e53bcd23dd5627a1f43d8f8009c6edff2f012600",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC31",
+   "kind": "other",
+   "title": "Computer History Museum: CHM releases AlexNet source code",
+   "publisher": "Computer History Museum",
+   "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC31_computer_history_museum_chm_releases_ale.html",
+   "sha256": "e5a3d000176cd98bc717a58b02008485f996983a98af5d4ead4c9fd539400021",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC32",
+   "kind": "other",
+   "title": "NVIDIA blog: How the world's first GPU leveled up gaming and ignited the AI era",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/first-gpu-gaming-ai/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC32_nvidia_blog_how_the_world_s_first_gpu_le.html",
+   "sha256": "219833256554227665233328187a0173bcb4f1cf1d465e7689e08757488eee2c",
+   "read_in_full": true
   }
  ],
  "facts": [
@@ -1242,10 +1363,305 @@
    "wording": null,
    "calc": null,
    "quote": "In accordance with the terms of the Purchase Agreement, the Sellers will retain the $1.25 billion prepaid by the Company, and the Company will retain its 20-year Arm license."
+  },
+  {
+   "id": "F064",
+   "type": "fact",
+   "claim": "Nvidia's own account: in 1993 the three founders, Huang, Malachowsky and Priem, met at a Denny's to discuss a chip for realistic 3D graphics on PCs",
+   "value": null,
+   "unit": null,
+   "as_of": "1993",
+   "source": "SRC22",
+   "locator": "NVIDIA blog on Huang's return to Denny's, ¶23",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "in Nvidia's telling, the three founders met at a Denny's in 1993 to talk about a 3D graphics chip",
+   "calc": null,
+   "quote": "In 1993, three friends — Huang, Chris Malachowsky and Curtis Priem — met at Denny’s to discuss creating a chip that would enable realistic 3D graphics on personal computers.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F065",
+   "type": "fact",
+   "claim": "Huang's signature black leather jacket, as Nvidia itself describes it (identifying attribute for the drawn character, D-48)",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-05-27",
+   "source": "SRC06",
+   "locator": "NVIDIA blog post on the NTU speech, ¶16",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "Don’t walk,” Huang said, having swapped his signature black leather jacket for a black graduation robe,",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F066",
+   "type": "fact",
+   "claim": "Before founding Nvidia, Huang worked at LSI Logic and at AMD (Advanced Micro Devices)",
+   "value": null,
+   "unit": null,
+   "as_of": "1993",
+   "source": "SRC23",
+   "locator": "NVIDIA newsroom biography of Jensen Huang",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "Prior to founding NVIDIA, Huang worked at LSI Logic and Advanced Micro Devices.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F067",
+   "type": "fact",
+   "claim": "Huang and his brother were sent to Oneida Baptist Institute, a small boarding school in eastern Kentucky, where he was assigned to clean the bathrooms (as_of = date of Huang's account to NPR; the year he arrived is not stated consistently across sources, so no year is shown)",
+   "value": null,
+   "unit": null,
+   "as_of": "2012-02-20",
+   "source": "SRC30",
+   "locator": "NPR (KUNC copy), 2012, ¶250 and ¶255",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "as Huang told NPR in 2012",
+   "calc": null,
+   "quote": "The Huangs ended up sending Jen-Hsun and his brother to a tiny boarding school — Oneida Baptist Institute — deep in the mountains of eastern Kentucky.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F068",
+   "type": "opinion",
+   "claim": "Huang's memory of the Kentucky school, in his words to NPR",
+   "value": null,
+   "unit": null,
+   "as_of": "2012-02-20",
+   "source": "SRC30",
+   "locator": "NPR (KUNC copy), 2012, ¶251",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "in his words: “They all had pocket knives — and when they get in fights, it's not pretty”",
+   "calc": null,
+   "quote": "They all had pocket knives — and when they get in fights, it's not pretty.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F069",
+   "type": "fact",
+   "claim": "After Nvidia failed to deliver the Sega console chip, Sega, through its executive Shoichiro Irimajiri (VGC calls him Sega's president; other outlets the head of Sega of America at the time), agreed to invest $5 million in Nvidia; Huang later said it kept the company afloat (year not stated in the source)",
+   "value": 5.0,
+   "unit": "USD m",
+   "as_of": "2026-07-15",
+   "source": "SRC24",
+   "locator": "VGC, 15 Jul 2026, ¶29",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Shoichiro Irimajiri, a Sega executive, agreed to put $5 million into Nvidia, as Huang and Sega tell it",
+   "calc": null,
+   "quote": "However, in a pivotal moment, Sega’s president, Shoichiro Irimajiri, saw potential in Nvidia and agreed to invest $5 million into the company, which Huang later reflected had kept it afloat.",
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F070",
+   "type": "opinion",
+   "claim": "Huang's account of what he told Sega's president and of his answer (his words, as quoted by VGC; the original 2025 remark is not traced)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025",
+   "source": "SRC24",
+   "locator": "VGC, 15 Jul 2026, ¶31",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "as Huang tells it, quoted by Video Games Chronicle: “I told him that if they invested that money in us, it was likely to be lost…”",
+   "calc": null,
+   "quote": "I told him that if they invested that money in us, it was likely to be lost. But if they didn’t invest that money, we’d be out of business and have no chance… he thought about it for a couple of days and said, ‘We’ll do it’.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F071",
+   "type": "fact",
+   "claim": "Week of 15 July 2026: Huang reunited on stage with former Sega president Irimajiri at a Tokyo arcade to mark a new partnership",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-07-15",
+   "source": "SRC24",
+   "locator": "VGC, 15 Jul 2026, ¶21 (date) and ¶23",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "30 years after Sega ‘saved’ Nvidia, CEO Jensen Huang reunited with Sega’s former president in a Tokyo arcade this week to celebrate a new partnership between the two companies.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F072",
+   "type": "opinion",
+   "claim": "Huang says he has used the phrase '30 days from going out of business' for 33 years (Joe Rogan Experience, late 2025)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-12",
+   "source": "SRC29",
+   "locator": "Fortune, 4 Dec 2025, ¶30",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "in his words on the Joe Rogan Experience: “the phrase ’30 days from going out of business,’ I’ve used for 33 years”",
+   "calc": null,
+   "quote": "“You know the phrase ’30 days from going out of business,’ I’ve used for 33 years,” Huang said on an episode of The Joe Rogan Experience.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F073",
+   "type": "allegation",
+   "claim": "2 Dec 2021: the FTC sued to block Nvidia's $40 billion acquisition of Arm, saying it would let the combined firm unfairly undermine Nvidia's rivals",
+   "value": 40.0,
+   "unit": "USD bn",
+   "as_of": "2021-12-02",
+   "source": "SRC26",
+   "locator": "FTC press release, ¶245 (date), ¶253–254",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "the FTC sued to block the deal, alleging it would let the combined firm undermine Nvidia's rivals; nothing was ruled before the deal was dropped",
+   "calc": null,
+   "quote": "The Federal Trade Commission today sued to block U.S. chip supplier Nvidia Corp.’s $40 billion acquisition of U.K. chip design provider Arm Ltd.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F074",
+   "type": "fact",
+   "claim": "The FTC commissioners voted 4-0 to issue the complaint against the Nvidia-Arm deal",
+   "value": 4.0,
+   "unit": "votes for",
+   "as_of": "2021-12-02",
+   "source": "SRC26",
+   "locator": "FTC press release, ¶265",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "The Commission vote to issue the administrative complaint was 4-0.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F075",
+   "type": "fact",
+   "claim": "February 2021: Google, Microsoft and Qualcomm were among companies complaining to US antitrust regulators about the Arm deal (Bloomberg, people familiar with the process)",
+   "value": null,
+   "unit": null,
+   "as_of": "2021-02-12",
+   "source": "SRC27",
+   "locator": "Fortune (Bloomberg), 12 Feb 2021, ¶29–30",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "according to people familiar with the process (Bloomberg; colour level B), Google, Microsoft and Qualcomm asked antitrust officials to intervene",
+   "calc": null,
+   "quote": "Alphabet Inc.’s Google, Microsoft Corp. and Qualcomm Inc. are among companies worried about the $40 billion deal and are asking antitrust officials to intervene, said people familiar with the process who asked not to be identified because they weren’t authorized to speak publicly.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F076",
+   "type": "fact",
+   "claim": "18 March 2024, GTC: Huang introduced the Blackwell computing platform",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-03-18",
+   "source": "SRC28",
+   "locator": "NVIDIA blog, 18 Mar 2024, ¶5 (date) and ¶15",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "NVIDIA founder and CEO Jensen Huang on Monday introduced that technology — the company’s new Blackwell computing platform —",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F077",
+   "type": "opinion",
+   "claim": "Huang on stage at GTC 2024, holding up the board, in his words",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-03-18",
+   "source": "SRC28",
+   "locator": "NVIDIA blog, 18 Mar 2024, ¶34",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "in his words: “This computer is the first of its kind where this much computing fits into this small of a space”",
+   "calc": null,
+   "quote": "This computer is the first of its kind where this much computing fits into this small of a space,",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F078",
+   "type": "fact",
+   "claim": "Nvidia's GeForce 256, released in October 1999, was introduced as the world's first GPU (Nvidia's term)",
+   "value": null,
+   "unit": null,
+   "as_of": "1999-10-11",
+   "source": "SRC32",
+   "locator": "NVIDIA blog, 25th anniversary post, ¶16–17",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "what Nvidia called “the world's first GPU”",
+   "calc": null,
+   "quote": "The GeForce 256 wasn’t just another graphics card — it was introduced as the world’s first GPU,",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F079",
+   "type": "fact",
+   "claim": "AlexNet was developed in 2012 by then University of Toronto graduate students Alex Krizhevsky and Ilya Sutskever and their faculty advisor Geoffrey Hinton",
+   "value": null,
+   "unit": null,
+   "as_of": "2012",
+   "source": "SRC31",
+   "locator": "Computer History Museum blog, ¶51",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "It was developed in 2012 by then University of Toronto graduate students Alex Krizhevsky and Ilya Sutskever and their faculty advisor Geoffrey Hinton.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F080",
+   "type": "fact",
+   "claim": "The AlexNet training ran on a computer with two Nvidia cards in Krizhevsky's bedroom at his parents' house",
+   "value": 2.0,
+   "unit": "cards",
+   "as_of": "2012",
+   "source": "SRC31",
+   "locator": "Computer History Museum blog, ¶70",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "The training was done on a computer with two NVIDIA cards in Krizhevsky’s bedroom at his parents’ house.",
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F081",
+   "type": "fact",
+   "claim": "In 2016 Huang donated the first DGX-1 AI supercomputer (eight GPUs) to OpenAI",
+   "value": null,
+   "unit": null,
+   "as_of": "2016",
+   "source": "SRC32",
+   "locator": "NVIDIA blog, 25th anniversary post, ¶38",
+   "status": "contested",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "quote": "In 2016, NVIDIA CEO Jensen Huang donated the first NVIDIA DGX-1 AI supercomputer — a system packed with eight cutting-edge GPUs — to OpenAI,",
+   "counter_check": "contested"
   }
  ],
  "colour": [],
  "timeline": [
+  {
+   "date": "1993",
+   "event": "The founders meet at a Denny's (Nvidia's telling)",
+   "facts": [
+    "F064"
+   ]
+  },
   {
    "date": "1993-04",
    "event": "Huang, Malachowsky and Priem found Nvidia",
@@ -1289,6 +1705,13 @@
    ]
   },
   {
+   "date": "1999-10",
+   "event": "GeForce 256, 'the world's first GPU'",
+   "facts": [
+    "F078"
+   ]
+  },
+  {
    "date": "2000-04",
    "event": "Microsoft pays a USD 200 m advance for Xbox chips",
    "facts": [
@@ -1328,6 +1751,14 @@
    ]
   },
   {
+   "date": "2012",
+   "event": "AlexNet trained in a bedroom on two Nvidia cards",
+   "facts": [
+    "F079",
+    "F080"
+   ]
+  },
+  {
    "date": "2019-03-10",
    "event": "Mellanox deal signed (closed 2020-04-27, about USD 7.0 bn)",
    "facts": [
@@ -1340,6 +1771,14 @@
    "event": "USD 40 bn Arm deal announced",
    "facts": [
     "F035"
+   ]
+  },
+  {
+   "date": "2021-12-02",
+   "event": "FTC votes 4-0 to sue to block the Arm deal",
+   "facts": [
+    "F073",
+    "F074"
    ]
   },
   {
@@ -1362,6 +1801,14 @@
    "event": "US licence requirement on A100/H100 exports to China",
    "facts": [
     "F037"
+   ]
+  },
+  {
+   "date": "2024-03-18",
+   "event": "Huang introduces Blackwell at GTC",
+   "facts": [
+    "F076",
+    "F077"
    ]
   },
   {
@@ -1409,6 +1856,13 @@
    "event": "District court certifies the investors' class action",
    "facts": [
     "F061"
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "event": "Huang and Irimajiri reunite in Tokyo",
+   "facts": [
+    "F071"
    ]
   }
  ],
@@ -1518,6 +1972,102 @@
   {
    "fact": "F063",
    "why": "N0014: new fact, Arm prepayment kept by the sellers (SRC14 ¶43)"
+  },
+  {
+   "fact": "F064",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F065",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F066",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F067",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F068",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F069",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F070",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F071",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F072",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F073",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F074",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F075",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F076",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F077",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F078",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F079",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F080",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F081",
+   "why": "D-47/D-48 (session 03b): new fact for the backstage scenes and the real-people cast"
+  },
+  {
+   "fact": "F069",
+   "why": "N0023: title and year contested; claim, as_of and wording corrected"
+  },
+  {
+   "fact": "F070",
+   "why": "N0024: wording names VGC as the quoting outlet"
+  },
+  {
+   "fact": "F075",
+   "why": "N0025: colour level B wording"
+  },
+  {
+   "fact": "F078",
+   "why": "N0026: Nvidia's term"
+  },
+  {
+   "fact": "F081",
+   "why": "N0027: status contested (donated vs bought); not used in the plan"
+  },
+  {
+   "fact": "F067",
+   "why": "N0028: no year on screen (claim already says so)"
   }
  ]
 }
