@@ -4,7 +4,8 @@ Three layers, all reported with the file and the JSON path or line number:
 1. schemas (every JSON file has one, and sits where formats.md > Tree puts it);
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
 3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
-   plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 P7 (stage 03, plan.py) and CA4 CA5 (stage 04, D-48).
+   plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 P7 (stage 03, plan.py), CA4 CA5 (stage 04, D-48)
+   and S2 S3 S4 S5 (stage 05, script_eval.py).
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -18,6 +19,7 @@ from pathlib import Path
 from . import convert as _convert
 from . import factcheck as _factcheck
 from . import plan as _plan
+from . import script_eval as _script
 from . import schemas
 from .criteria import registry, stage_of
 from .paths import CHANNEL, REPO
@@ -152,8 +154,9 @@ def validate_video(folder, gate=None):
     _links(folder, report)
     # 3. blocking criteria
     _blocking(folder, report, gate)
-    # 4. stage 03 criteria (non-blocking)
+    # 4. stage 03 and 05 criteria (non-blocking)
     _plan_criteria(folder, report)
+    _script_criteria(report)
     if gate:
         limit = stage_of(gate)
         for r in report.results:
@@ -488,6 +491,19 @@ def _plan_criteria(folder, report):
                        note=f"cut-off {parsed['cutoff']}" if parsed["cutoff"] else None))
     value, passed, note = _plan.p7(text)
     res.append(_result("P7", value, passed, note=note))
+
+
+def _script_criteria(report):
+    """S2 S3 S4 S5 (stage card 05), from script.json once it exists; never blocking (D-34)."""
+    script = report.docs.get("script.json")
+    if not script:
+        return
+    version = f"script v{script['version']}"
+    for cid, fn in (("S2", _script.s2), ("S3", _script.s3), ("S4", _script.s4)):
+        value, passed, note = fn(script)
+        report.results.append(_result(cid, value, passed, version, note=f"{note}; at {script['stats']['wpm_used']} wpm"))
+    value, passed, note, bad = _script.s5(script)
+    report.results.append(_result("S5", value, passed, version, note=note, evidence=bad or None))
 
 
 def _rerun_calc(research_dir, fact):

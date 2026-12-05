@@ -1,0 +1,3072 @@
+{
+ "video": "001-nvidia",
+ "version": 1,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "Two dates",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "Unsold boxes",
+     "where": "a shelf of unsold boxes, early 1996, then the workshop lamp",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer feels a company at the edge before knowing its name",
+     "recon": false,
+     "hook": true,
+     "show": [
+      {
+       "text": "a shelf of unsold NV1 boxes, no text",
+       "facts": [
+        "F004"
+       ]
+      },
+      {
+       "text": "prospectus line, losses every year to late 1997",
+       "facts": [
+        "F009"
+       ]
+      },
+      {
+       "text": "amber counter, $215.9 billion, fiscal 2026",
+       "facts": [
+        "F045"
+       ]
+      },
+      {
+       "text": "the central question on screen",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "an empty room, a lamp buzzing"
+     ],
+     "beats": [
+      {
+       "line": "L01.01.06",
+       "action": "the ledger opens; bet one is already crossed out"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Early in 1996, a young chip company stopped selling the only product it had ever made.",
+       "facts": [
+        "F004"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "That company was Nvidia, and its own prospectus admits it lost money every year from its founding until late 1997.",
+       "facts": [
+        "F009"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L01.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In Nvidia's own telling, it came within reach of bankruptcy: \"a near-death brush,\" as the company puts it.",
+       "facts": [
+        "F006"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L01.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now jump to fiscal 2026, when the same company brought in $215.9 billion in revenue.",
+       "facts": [
+        "F045"
+       ],
+       "keywords": [
+        "$215.9 billion"
+       ],
+       "words": 15
+      },
+      {
+       "id": "L01.01.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So how did a graphics-chip start-up that nearly failed become the company the AI industry depends on?",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L01.01.06",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": true,
+       "text": "We'll keep score the only way the paperwork allows: one bet at a time, on a ledger. And bet one is already marked lost.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "Where the story stops",
+     "where": "the workshop, the ledger on the bench",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer knows from the start that the story has an end date",
+     "recon": false,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "card \"This story stops in July 2026.\"",
+       "facts": [
+        "F061"
+       ]
+      }
+     ],
+     "sound": [
+      "the lamp, a page turning"
+     ],
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "Before the booth",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "The boarding school",
+     "where": "a school corridor in the Kentucky mountains, grey morning",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH12"
+     ],
+     "intent": "the viewer meets Huang as a boy, far from any chip",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption card \"Jensen Huang, as a boy\"",
+       "facts": [
+        "F067"
+       ]
+      },
+      {
+       "text": "card \"Reconstruction — from Huang, NPR (2012)\"",
+       "facts": [
+        "F068"
+       ]
+      }
+     ],
+     "sound": [
+      "a mop in a bucket, boys' voices down the hall"
+     ],
+     "beats": [
+      {
+       "line": "L02.01.01",
+       "action": "young Huang, silent, mops a bathroom floor"
+      },
+      {
+       "line": "L02.01.04",
+       "action": "the voice is a memory over the empty corridor; nobody moves their lips"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Before the chips, there was a boy at a tiny boarding school in the mountains of eastern Kentucky.",
+       "facts": [
+        "F067"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "His family had sent him there with his brother.",
+       "facts": [
+        "F067"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "His name was Jensen Huang, and the school gave him the bathrooms to clean.",
+       "facts": [
+        "F067"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L02.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Decades later, he told NPR what he remembered about the other boys.",
+       "facts": [
+        "F068"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L02.01.05",
+       "speaker": "CH05",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "They all had pocket knives — and when they get in fights, it's not pretty.",
+       "facts": [
+        "F068"
+       ],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "The booth",
+     "where": "a diner at night, one warm booth lamp",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH06",
+      "CH07",
+      "CH12"
+     ],
+     "intent": "the viewer sees three engineers commit to one idea",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption cards \"Jensen Huang\", \"Chris Malachowsky\", \"Curtis Priem\", 1993",
+       "facts": [
+        "F064"
+       ]
+      }
+     ],
+     "sound": [
+      "diner clatter, coffee poured"
+     ],
+     "beats": [
+      {
+       "line": "L02.02.02",
+       "action": "the three founders, silent, lean over napkins in the booth"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He grew up to work in chips, at AMD and at LSI Logic.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": true,
+       "text": "Then, as Nvidia tells it, in 1993 he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem.",
+       "facts": [
+        "F064"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Their idea: a chip that could put realistic 3D graphics on an ordinary personal computer.",
+       "facts": [
+        "F064"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L02.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's the first room of this story. And nearly every room after it turns on the same question: who will actually use the chip?",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "A standard of their own",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "Bet one",
+     "where": "the workshop, the ledger",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer understands what Nvidia bet on before it goes wrong",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "timeline, founded April 1993, NV1 May 1995",
+       "facts": [
+        "F002",
+        "F003"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L03.01.04",
+       "action": "a coin is tossed over the ledger; \"Bet 1: our own standard\""
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The three of them founded Nvidia that April, with Huang as chief executive from day one.",
+       "facts": [
+        "F002"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Its first chip, the NV1, came out in May 1995, aimed mostly at game consoles.",
+       "facts": [
+        "F003"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "It used a standard of Nvidia's own design, so games would have to be written especially for it.",
+       "facts": [
+        "F004"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L03.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's bet number one.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "The workshop at night",
+     "where": "the workshop at night, one board under the lamp",
+     "who": [
+      "CH01",
+      "CH03"
+     ],
+     "intent": "the viewer feels the pride in the room and the doubt of the one man who pays",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration, not a documented meeting\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a soldering iron cooling, a fan"
+     ],
+     "beats": [
+      {
+       "line": "L03.02.01",
+       "action": "CH01 turns the board under the lamp for CH03"
+      },
+      {
+       "line": "L03.02.05",
+       "action": "CH03 taps the board, gently"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "CH01",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Look at it. Every part of this board was designed in this room.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "CH03",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's lovely work. And it only speaks your own language?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "CH01",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Our own standard. It doesn't copy anybody.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L03.02.04",
+       "speaker": "CH03",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And if the game makers decide to write for something else?",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L03.02.05",
+       "speaker": "CH03",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Just remember who buys every one of these boards.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L03.02.06",
+       "speaker": "CH01",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "They'll come to us. Once they see it run, they'll come.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L03.02.07",
+       "speaker": "CH03",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "I surely hope so. I've got a warehouse to fill.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B03.03",
+     "context": "One customer",
+     "where": "the workshop, a customer-share bar",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees how fragile one customer makes a company",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "customer-share bar, Diamond 86 % of 1995 revenue",
+       "facts": [
+        "F011"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "He had a point. In 1995, one board maker, Diamond, brought in 86% of Nvidia's revenue.",
+       "facts": [
+        "F011"
+       ],
+       "keywords": [
+        "86%"
+       ],
+       "words": 16
+      },
+      {
+       "id": "L03.03.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "And Nvidia had bet everything on its own standard. So what happens when the industry picks somebody else's?",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "The sheet",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "The sheet",
+     "where": "a small meeting room, cold teal light from the window",
+     "who": [
+      "CH01",
+      "CH11"
+     ],
+     "intent": "the viewer is in the room when the bad news lands",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration, not a documented meeting\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a door, then only the clock"
+     ],
+     "beats": [
+      {
+       "line": "L04.01.01",
+       "action": "CH01 lays the sheet on the table without a word"
+      },
+      {
+       "line": "L04.01.07",
+       "action": "CH11 pushes the sheet back across the table"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "CH11",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "What is this?",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "CH11",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Who's still writing for our chip?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "CH01",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nobody. The whole industry went the other way.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L04.01.04",
+       "speaker": "CH11",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "All of them?",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L04.01.05",
+       "speaker": "CH01",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The big names set the rules now. Everyone follows.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L04.01.06",
+       "speaker": "CH11",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then what do we tell our customer on Monday?",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L04.01.07",
+       "speaker": "CH01",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "I don't know.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L04.01.08",
+       "speaker": "CH11",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then we'd better find out before Monday does.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "What the filing says",
+     "where": "the empty meeting room, then the prospectus page",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer separates the illustrated scene from the documented facts",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the 1999 prospectus, losses passage highlighted",
+       "facts": [
+        "F009"
+       ]
+      },
+      {
+       "text": "deficit counter, $17.1 million",
+       "facts": [
+        "F010"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "That scene is ours. The filing is not.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A standard is the shared language games are written in. Pick the wrong one, and nobody writes for your chip.",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L04.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "As the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed, and stopped in early 1996.",
+       "facts": [
+        "F004"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L04.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nvidia also dropped its next chip, the NV2, built for a game console, and started on a chip for the ordinary PC.",
+       "facts": [
+        "F005"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L04.02.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "By late 1998, its losses added up to a hole of about $17.1 million.",
+       "facts": [
+        "F010"
+       ],
+       "keywords": [
+        "$17.1 million"
+       ],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B04.03",
+     "context": "The empty bench",
+     "where": "the workshop, the empty workbench, the lamp flickers",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer feels the company go quiet",
+     "recon": false,
+     "hook": false,
+     "silence_s": 4.0,
+     "sound": [
+      "the lamp flickers; nothing else"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B04.04",
+     "context": "Who to ask",
+     "where": "the workshop, the ledger",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer wants to know who could possibly help",
+     "recon": false,
+     "hook": false,
+     "lines": [
+      {
+       "id": "L04.04.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "The next move took nerve: asking for help from the very customer whose contract Nvidia was giving up.",
+       "facts": [
+        "F006"
+       ],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "Asking Sega",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "The low table",
+     "where": "a quiet office in Japan, two cups on a low table, no logo",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH08"
+     ],
+     "intent": "the viewer feels how much rides on one man's yes",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption cards \"Jensen Huang\", \"Shoichiro Irimajiri, Sega\"",
+       "facts": [
+        "F069"
+       ]
+      },
+      {
+       "text": "card \"Reconstruction — from Huang, as quoted by VGC (2026)\"",
+       "facts": [
+        "F070"
+       ]
+      }
+     ],
+     "sound": [
+      "a clock, tea poured"
+     ],
+     "beats": [
+      {
+       "line": "L05.01.03",
+       "action": "both men silent at the table; the voice is Huang's later memory over the scene"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The customer was Sega, and the man across the table was a Sega executive, Shoichiro Irimajiri.",
+       "facts": [
+        "F069"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "What was said there, we only know from Huang himself, years later, as quoted by Video Games Chronicle.",
+       "facts": [
+        "F070"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "CH05",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance… he thought about it for a couple of days and said, 'We'll do it'.",
+       "facts": [
+        "F070"
+       ],
+       "keywords": [],
+       "words": 47
+      },
+      {
+       "id": "L05.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Sega put $5 million into Nvidia, as Huang and Sega tell it.",
+       "facts": [
+        "F069"
+       ],
+       "keywords": [
+        "$5 million"
+       ],
+       "words": 12
+      },
+      {
+       "id": "L05.01.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nvidia's own account calls the whole episode \"a near-death brush with bankruptcy\".",
+       "facts": [
+        "F006"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "The staff",
+     "where": "the workshop, staff standing around the bench",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH13"
+     ],
+     "intent": "the viewer hears how close it was, in Huang's own words",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — from Huang, The Joe Rogan Experience (2025)\"",
+       "facts": [
+        "F072"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L05.02.02",
+       "action": "Huang speaks to the standing staff"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Huang has a phrase he says he has used for his whole career.",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "CH05",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "30 days from going out of business.",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    },
+    {
+     "id": "B05.03",
+     "context": "Later that night",
+     "where": "the workshop later that night, Huang gone, two people at the bench",
+     "who": [
+      "CH01",
+      "CH11"
+     ],
+     "intent": "the viewer feels the company change its mind",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "the lamp, a chair scraping"
+     ],
+     "beats": [
+      {
+       "line": "L05.03.01",
+       "action": "time cut; CH11 and CH01 alone by the workbench"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.03.01",
+       "speaker": "CH11",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So that's it. We stop building what we like.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L05.03.02",
+       "speaker": "CH01",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And start building what people actually buy.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L05.03.03",
+       "speaker": "CH11",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Our own standard. It was a lovely idea.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B05.04",
+     "context": "Bet one scored",
+     "where": "the ledger",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the first score and wants the next bet",
+     "recon": false,
+     "hook": false,
+     "beats": [
+      {
+       "line": "L05.04.01",
+       "action": "\"Bet 1: lost\" is stamped on the ledger"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.04.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bet one, scored: lost.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L05.04.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "In Huang's telling, the money kept Nvidia afloat. Now it had to build for the standard it had bet against.",
+       "facts": [
+        "F069"
+       ],
+       "keywords": [],
+       "words": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "Giving in",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "The new chip",
+     "where": "daylight panels, the RIVA128 on the bench",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the company switch sides",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "timeline, RIVA128 August 1997",
+       "facts": [
+        "F008"
+       ]
+      },
+      {
+       "text": "IPO price $12 a share, January 1999, screen only",
+       "facts": [
+        "F012"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It did. In August 1997, Nvidia began shipping the RIVA128, built to work with Microsoft's Direct3D.",
+       "facts": [
+        "F008"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In plain terms, Nvidia gave up its own language and learned everyone else's.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In January 1999, Nvidia sold its shares to the public for the first time.",
+       "facts": [
+        "F012"
+       ],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "The first GPU",
+     "where": "a small trade-show stage, faceless audience",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH14"
+     ],
+     "intent": "the viewer sees Nvidia name a new kind of chip",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption card \"Jensen Huang, 1999\"",
+       "facts": [
+        "F078"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L06.02.01",
+       "action": "Huang on stage holds up a card, silent; the audience leans in"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Later that year, Huang presented the GeForce 256, what Nvidia called \"the world's first GPU\".",
+       "facts": [
+        "F078"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A GPU, or graphics processing unit, is a chip whose whole job is drawing pictures, fast.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B06.03",
+     "context": "Below the stage",
+     "where": "below the stage, by the speakers",
+     "who": [
+      "CH01",
+      "CH03"
+     ],
+     "intent": "the viewer feels the switch paying off, in the room",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration\"",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.03.01",
+       "speaker": "CH03",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Does this one run what the games are written for?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L06.03.02",
+       "speaker": "CH01",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Everything they write. That was the whole point.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L06.03.03",
+       "speaker": "CH03",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then put me down for more. A lot more.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L06.03.04",
+       "speaker": "CH01",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Funny. Last time you asked who would write for it.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B06.04",
+     "context": "The shop counter",
+     "where": "a small computer shop, a counter, boxes without readable text",
+     "who": [
+      "CH02",
+      "CH17"
+     ],
+     "intent": "the viewer meets the buyer who will come back",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a shop door bell"
+     ],
+     "beats": [
+      {
+       "line": "L06.04.01",
+       "action": "CH02, young, puts a boxed card on the counter"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.04.01",
+       "speaker": "CH17",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "First card? Do you even know what it does?",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L06.04.02",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not really. I'll find out tonight.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L06.04.03",
+       "speaker": "CH17",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Famous last words. Enjoy it.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L06.04.04",
+       "speaker": "CH02",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "I'll be back for the next one.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    },
+    {
+     "id": "B06.05",
+     "context": "Bet two scored",
+     "where": "money flow Microsoft → Nvidia, left to right, then the ledger",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the enemy of bet one pay for bet two",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "money flow Microsoft → Nvidia, $200 million",
+       "facts": [
+        "F017"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L06.05.03",
+       "action": "\"Bet 2: won\" is stamped on the ledger"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.05.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then came Microsoft, the company whose standard had beaten the NV1.",
+       "facts": [
+        "F004"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L06.05.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "In April 2000, it paid Nvidia a $200 million advance on future Xbox chip purchases.",
+       "facts": [
+        "F017"
+       ],
+       "keywords": [
+        "$200 million"
+       ],
+       "words": 15
+      },
+      {
+       "id": "L06.05.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bet two, scored: won.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L06.05.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "A few years later, Nvidia chips started dying inside people's laptops.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "The laptops fail",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "Bet three opened",
+     "where": "the workshop, the ledger, a new coin toss",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer notes a quiet bet that nobody cheers",
+     "recon": false,
+     "hook": false,
+     "beats": [
+      {
+       "line": "L07.01.01",
+       "action": "a coin is tossed; \"Bet 3: CUDA in every chip\""
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "But first, bet three. In Nvidia's own telling, from 2007 it put a feature called CUDA into every chip it made.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "By its own account, that was a costly bet that did not pay off for years.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "The repair counter",
+     "where": "the same counter, now a repair counter; grey light",
+     "who": [
+      "CH02",
+      "CH17"
+     ],
+     "intent": "the viewer feels the failure from the customer's side",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration\"",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L07.02.01",
+       "action": "CH02 puts a laptop with a black screen on the counter"
+      },
+      {
+       "line": "L07.02.02",
+       "action": "CH17 opens the laptop and points at the graphics chip"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "CH02",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "It just went black. Fans still running. Did I break it?",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "CH17",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Let me look. It's the graphics chip.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "CH02",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So it's my fault?",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L07.02.04",
+       "speaker": "CH17",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not yours. Not mine. The chip's.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L07.02.05",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Great. Can the chip pay for it?",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    },
+    {
+     "id": "B07.03",
+     "context": "The 8-K",
+     "where": "the 8-K of 2 July 2008, then a revenue dip",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the size of the failure and the crisis year that followed",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the 8-K of 2 July 2008, highlighted",
+       "facts": [
+        "F021"
+       ]
+      },
+      {
+       "text": "revenue dip, fiscal 2008 to fiscal 2009",
+       "facts": [
+        "F023",
+        "F024"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In July 2008, Nvidia told investors that some of its notebook chips were failing in the field, and that it had found no single root cause.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L07.03.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "It recorded a $196 million charge to cover repairs and replacements.",
+       "facts": [
+        "F022"
+       ],
+       "keywords": [
+        "$196 million"
+       ],
+       "words": 11
+      },
+      {
+       "id": "L07.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Revenue had been $4.1 billion the year before.",
+       "facts": [
+        "F023"
+       ],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L07.03.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In fiscal 2009, it fell to $3.4 billion.",
+       "facts": [
+        "F024"
+       ],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L07.03.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "For the year, Nvidia lost $30 million.",
+       "facts": [
+        "F026"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L07.03.06",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And yet it kept spending on research: about $856 million that year.",
+       "facts": [
+        "F057"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L07.03.07",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "No filing says how much of that went to CUDA.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L07.03.08",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So who was this expensive feature for?",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "The bedroom",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "What CUDA does",
+     "where": "the workshop, a graphics card opened on the bench",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer understands CUDA in one sentence",
+     "recon": false,
+     "hook": false,
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Here's what CUDA did: it let Nvidia's chips crunch data, not only draw 3D graphics.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    },
+    {
+     "id": "B08.02",
+     "context": "The bedroom",
+     "where": "a bedroom at night, one desk lamp, a computer's two fans, screen glow",
+     "who": [
+      "NARRATOR",
+      "CH09",
+      "CH10"
+     ],
+     "intent": "the viewer sees history made in an ordinary room",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption cards \"Alex Krizhevsky\", \"Ilya Sutskever\", 2012",
+       "facts": [
+        "F079"
+       ]
+      },
+      {
+       "text": "the 2012 NIPS paper, hardware sentence highlighted",
+       "facts": [
+        "F029"
+       ]
+      }
+     ],
+     "sound": [
+      "two fans humming"
+     ],
+     "beats": [
+      {
+       "line": "L08.02.03",
+       "action": "the two students, silent, watch the training run on the screen"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2012, two graduate students at the University of Toronto built a neural network, a program that learns from examples.",
+       "facts": [
+        "F079"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L08.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Their names were Alex Krizhevsky and Ilya Sutskever, and their advisor was Geoffrey Hinton.",
+       "facts": [
+        "F079"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L08.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "They trained it on a computer in Krizhevsky's bedroom, at his parents' house.",
+       "facts": [
+        "F080"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L08.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not a university lab. A bedroom.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L08.02.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Inside were two Nvidia graphics cards, GTX 580s.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L08.02.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The training took five to six days, and their paper says so in one plain sentence.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L08.02.07",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Chips designed to draw pictures had just done something else entirely.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B08.03",
+     "context": "Bet three scored",
+     "where": "the ledger",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees who is scoring this bet",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "ledger stamp \"Bet 3: Nvidia's score\" with an interpretation flag",
+       "facts": [
+        "F062"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.03.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bet three gets a score, but it's Nvidia's score: in its telling, this is when CUDA finally paid off.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L08.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not ours, yet. We'll come back to it.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L08.03.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "Meanwhile, the same cards were about to find a very different buyer.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "Another buyer",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "The counter again",
+     "where": "the counter again, the same clerk, older",
+     "who": [
+      "CH02",
+      "CH17"
+     ],
+     "intent": "the viewer guesses where the cards are going before the narrator says it",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration\"",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L09.01.01",
+       "action": "CH02 lines up boxes of the same card on the counter"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "CH02",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "More of those. All the same model.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "CH17",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "You don't even play games any more.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L09.01.03",
+       "speaker": "CH02",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "They're not for games now.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L09.01.04",
+       "speaker": "CH17",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then what are they for?",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "The SEC",
+     "where": "a garage of mining rigs, flicker; then the SEC release",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer learns what regulators found, and how it ended",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "SEC press release, highlighted",
+       "facts": [
+        "F030",
+        "F031"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Some of those cards were going into cryptocurrency mining.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "According to an SEC order, Nvidia did not tell investors how much mining was driving its gaming sales in fiscal 2018.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L09.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nvidia settled without admitting or denying the findings, and paid a $5.5 million penalty.",
+       "facts": [
+        "F031"
+       ],
+       "keywords": [
+        "$5.5 million"
+       ],
+       "words": 14
+      },
+      {
+       "id": "L09.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "As this story stops, an investors' lawsuit over the same sales is still open, with nothing decided on the merits.",
+       "facts": [
+        "F061"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L09.02.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "By then, Nvidia wasn't only selling chips. It was trying to buy the roads between them.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "The rivals object",
+   "blocks": [
+    {
+     "id": "B10.01",
+     "context": "Two purchases",
+     "where": "a coded network map on a blueprint board",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees Nvidia reach beyond chips",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "network map, Mellanox about $7 billion; Arm $40 billion",
+       "facts": [
+        "F034",
+        "F035"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2020, Nvidia bought Mellanox, an Israeli networking company, for about $7 billion.",
+       "facts": [
+        "F033",
+        "F034"
+       ],
+       "keywords": [
+        "$7 billion"
+       ],
+       "words": 13
+      },
+      {
+       "id": "L10.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The same year, it agreed to buy Arm, a British chip designer, in a deal valued at $40 billion.",
+       "facts": [
+        "F035",
+        "F073"
+       ],
+       "keywords": [
+        "$40 billion"
+       ],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B10.02",
+     "context": "The letters and the vote",
+     "where": "a desk where letters slide in; then a pale hearing room, a long table",
+     "who": [
+      "NARRATOR",
+      "CH15",
+      "CH16"
+     ],
+     "intent": "the viewer feels the industry push back",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration; reported by unnamed sources\"",
+       "facts": [
+        "F075"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L10.02.01",
+       "action": "faceless executives slide letters across a desk; no logos"
+      },
+      {
+       "line": "L10.02.02",
+       "action": "four faceless commissioners raise their hands"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Rivals objected. According to people familiar with the process, Google, Microsoft and Qualcomm asked antitrust officials to step in.",
+       "facts": [
+        "F075"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L10.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In December 2021, the Federal Trade Commission voted four to nothing to sue to block the deal.",
+       "facts": [
+        "F073",
+        "F074"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L10.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The FTC said the deal would let Nvidia unfairly undermine its rivals; no court ever ruled on that claim.",
+       "facts": [
+        "F073"
+       ],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B10.03",
+     "context": "Called off",
+     "where": "the blueprint board, the Arm link erased",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees what the failed deal cost",
+     "recon": false,
+     "hook": false,
+     "beats": [
+      {
+       "line": "L10.03.04",
+       "action": "\"Bet 4: half won, half lost\" is stamped on the ledger"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In February 2022, Nvidia and SoftBank, Arm's owner, called it off, citing \"significant regulatory challenges\".",
+       "facts": [
+        "F035",
+        "F036"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L10.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The companies didn't say which regulator weighed the most.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L10.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nvidia lost the $1.25 billion it had paid in advance.",
+       "facts": [
+        "F063"
+       ],
+       "keywords": [
+        "$1.25 billion"
+       ],
+       "words": 10
+      },
+      {
+       "id": "L10.03.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bet four, scored: half won, half lost.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L10.03.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": true,
+       "text": "And then, in the year a chatbot called ChatGPT came out, the bill came due, in Nvidia's favour.",
+       "facts": [
+        "F042"
+       ],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "title": "The bill comes due",
+   "blocks": [
+    {
+     "id": "B11.01",
+     "context": "The curve",
+     "where": "the amber growth curve, full warm light",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer feels the scale of the jump",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "growth curve: $27.0 billion, $60.9 billion, $130.5 billion, $215.9 billion",
+       "facts": [
+        "F042",
+        "F043",
+        "F044",
+        "F045"
+       ]
+      },
+      {
+       "text": "net income $120.1 billion, fiscal 2026, screen only",
+       "facts": [
+        "F046"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L11.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nvidia's fiscal year ends in late January, so fiscal 2023 is mostly the year 2022.",
+       "facts": [
+        "F042"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L11.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "That year, Nvidia's revenue was $27 billion.",
+       "facts": [
+        "F042"
+       ],
+       "keywords": [
+        "$27 billion"
+       ],
+       "words": 7
+      },
+      {
+       "id": "L11.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Three years later, in fiscal 2026, it was $215.9 billion.",
+       "facts": [
+        "F045"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L11.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's eight times as much, in three years.",
+       "facts": [
+        "F051"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B11.02",
+     "context": "The keynote",
+     "where": "the GTC stage, a big screen, audience; then CH17's counter, a laptop playing the keynote",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH14",
+      "CH02",
+      "CH17"
+     ],
+     "intent": "the viewer sees the man in the jacket at the top of the curve",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption card \"Jensen Huang, GTC 2024\"",
+       "facts": [
+        "F076"
+       ]
+      },
+      {
+       "text": "card \"Reconstruction — from Huang, GTC 2024, Nvidia blog\"",
+       "facts": [
+        "F077"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L11.02.02",
+       "action": "Huang holds up the board on stage"
+      },
+      {
+       "line": "L11.02.03",
+       "action": "at the counter, CH02, older, and CH17 watch the keynote on a laptop, silent"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L11.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In March 2024, Huang, in his black leather jacket, introduced a new platform called Blackwell.",
+       "facts": [
+        "F065",
+        "F076"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L11.02.02",
+       "speaker": "CH05",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "This computer is the first of its kind where this much computing fits into this small of a space.",
+       "facts": [
+        "F077"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L11.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "At the shop counter, it's just a show on a laptop. For Nvidia, it's the top of the curve.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L11.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "In October 2025, Nvidia became the first company ever worth $5 trillion on the stock market: all its shares, added together.",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [
+        "$5 trillion"
+       ],
+       "words": 21
+      }
+     ]
+    },
+    {
+     "id": "B11.03",
+     "context": "Nine months earlier",
+     "where": "the curve freezes; the light turns cold",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer learns the giant can fall fast",
+     "recon": false,
+     "hook": false,
+     "lines": [
+      {
+       "id": "L11.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "But nine months before that record, on a Monday in January 2025, it had lost nearly $600 billion of value in a single day.",
+       "facts": [
+        "F059",
+        "F060"
+       ],
+       "keywords": [
+        "$600 billion"
+       ],
+       "words": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "What the giant depends on",
+   "blocks": [
+    {
+     "id": "B12.01",
+     "context": "The sell-off",
+     "where": "split warm and cold light, a falling counter",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer understands the drop without a false precise number",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "\"nearly $600 billion; figures vary, $589–593 billion\"",
+       "facts": [
+        "F059",
+        "F060"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It became known as the DeepSeek sell-off, and the exact figure depends on who counted.",
+       "facts": [
+        "F059",
+        "F060"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L12.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Reuters called it a record one-day loss for any company on Wall Street.",
+       "facts": [
+        "F059"
+       ],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B12.02",
+     "context": "Washington and Beijing",
+     "where": "the export filing, then a map without borders drawn",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees that governments now hold part of the coin",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "export licence requirement, August 2022; H20 charge $4.5 billion",
+       "facts": [
+        "F037",
+        "F039"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Governments had joined the story too. In August 2022, Nvidia said the US government now required a licence to export its A100 and H100 chips to China.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L12.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Later, new export rules hit a chip made for China, the H20, and Nvidia took a $4.5 billion charge for stock and orders it no longer needed.",
+       "facts": [
+        "F039"
+       ],
+       "keywords": [
+        "$4.5 billion"
+       ],
+       "words": 27
+      },
+      {
+       "id": "L12.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And according to Nvidia's own annual report, Beijing has been pushing Chinese customers toward local rivals.",
+       "facts": [
+        "F041"
+       ],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B12.03",
+     "context": "The long table",
+     "where": "a long table, split warm and cold light",
+     "who": [
+      "CH04",
+      "CH11",
+      "CH03"
+     ],
+     "intent": "the viewer feels the rules arrive in a room full of people",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration, not a documented meeting\"",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L12.03.01",
+       "action": "CH04 slides a folder to CH11, greyer now"
+      },
+      {
+       "line": "L12.03.03",
+       "action": "CH03, faceless and silent, sits at the far end of the table"
+      },
+      {
+       "line": "L12.03.04",
+       "action": "CH11 says nothing and looks down the table"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.03.01",
+       "speaker": "CH04",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "From today, some of your chips need a licence before they ship.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L12.03.02",
+       "speaker": "CH11",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Which ones?",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      },
+      {
+       "id": "L12.03.03",
+       "speaker": "CH04",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The ones everyone wants.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L12.03.04",
+       "speaker": "CH04",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "You apply, we review, we answer. Nothing personal.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L12.03.05",
+       "speaker": "CH11",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And if the answer is no?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L12.03.06",
+       "speaker": "CH04",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then they don't ship.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B12.04",
+     "context": "The customers",
+     "where": "customer-share bars, 1995 against 2026",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the old weakness come back at giant scale",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the fiscal 2026 10-K, customer passage highlighted",
+       "facts": [
+        "F053"
+       ]
+      },
+      {
+       "text": "customer-share bars, Diamond 86 % in 1995, one customer 22 % and another 14 % in fiscal 2026",
+       "facts": [
+        "F011",
+        "F053"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.04.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The last dependency is in the same annual report. In fiscal 2026, a single direct customer, unnamed, made up 22% of Nvidia's revenue.",
+       "facts": [
+        "F053"
+       ],
+       "keywords": [
+        "22%"
+       ],
+       "words": 23
+      },
+      {
+       "id": "L12.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Another made up 14%.",
+       "facts": [
+        "F053"
+       ],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L12.04.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Remember Diamond, at 86% back in 1995? One big buyer, again.",
+       "facts": [
+        "F011"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L12.04.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So who is really holding the coin?",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "The coin in the air",
+   "blocks": [
+    {
+     "id": "B13.01",
+     "context": "The arcade",
+     "where": "a Tokyo arcade stage, coloured cabinet glow, no logo",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH08",
+      "CH14"
+     ],
+     "intent": "the viewer sees the two men from the low table again",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption cards \"Jensen Huang\", \"Shoichiro Irimajiri\", July 2026",
+       "facts": [
+        "F071"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L13.01.01",
+       "action": "Huang and Irimajiri stand side by side on the stage, silent"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In July 2026, Huang and Irimajiri stood together on a stage in a Tokyo arcade, to mark a new partnership between their companies.",
+       "facts": [
+        "F071"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L13.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Huang's lesson from that first bet, in his own words: \"Confronting our mistake and, with humility, asking for help saved NVIDIA\".",
+       "facts": [
+        "F007"
+       ],
+       "keywords": [],
+       "words": 21
+      }
+     ]
+    },
+    {
+     "id": "B13.02",
+     "context": "The answer",
+     "where": "back in the opening workshop, the full ledger under the lamp",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer gets the answer, and sees which part of it is our reading",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the ledger, each bet with its document",
+       "facts": [
+        "F004",
+        "F008",
+        "F029",
+        "F050"
+       ]
+      },
+      {
+       "text": "flag \"our reading, not a documented cause\" on the line CUDA → AI",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So how did a start-up that nearly failed become the company the AI industry depends on?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L13.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "It lost its first bet, and survived by building for the standard it had bet against.",
+       "facts": [
+        "F004",
+        "F008"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L13.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It kept CUDA in every chip through years when, in its own telling, it did not pay off.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L13.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then two students trained a landmark AI network on two of its cards.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L13.02.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By fiscal 2026, data centers, the big halls of servers that companies run and rent out, brought in 89.7% of its revenue.",
+       "facts": [
+        "F050"
+       ],
+       "keywords": [
+        "89.7%"
+       ],
+       "words": 22
+      },
+      {
+       "id": "L13.02.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Its total revenue was 63 times what it had been in fiscal 2009, its crisis year.",
+       "facts": [
+        "F052"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L13.02.07",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The line from CUDA to Nvidia's grip on AI is our reading of these documents. None of them proves it.",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L13.02.08",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the giant now depends on a few customers, and on Washington and Beijing.",
+       "facts": [
+        "F037",
+        "F041",
+        "F053"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L13.02.09",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "The last line of the ledger is still open.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B13.03",
+     "context": "The coin",
+     "where": "the workshop, the coin spinning on the bench",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer leaves with the coin still in the air",
+     "recon": false,
+     "hook": false,
+     "silence_s": 3.0,
+     "show": [
+      {
+       "text": "card \"This story stops in July 2026.\"",
+       "facts": [
+        "F061"
+       ]
+      }
+     ],
+     "sound": [
+      "the coin spins; the end motif"
+     ],
+     "lines": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1968,
+  "dialogue_share": 0.199,
+  "est_duration_s": 796.2,
+  "wpm_used": 150
+ }
+}
