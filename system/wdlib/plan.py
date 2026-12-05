@@ -7,6 +7,9 @@ Standard library only. Contract: formats.md > plan.md. The criteria (stage card 
 - P4 Braintrust round 1: notes of stage braintrust_1 written as problem → effect → suspected cause.
 - P5 colour script: every section of the plan has a colour entry (mood, key, accent, light: the schema checks fields).
 - P6 facts: every plan line with a digit cites a fact id; every cited fact exists and is dated on or before the cut-off.
+  Lines of the `### Dialogue budget` subsection are counts about the plan itself, not figures: P6 skips them.
+- P7 dialogue budget (D-19, D-49): planned dialogue words ÷ spoken words, from the `### Dialogue budget` subsection
+  (`- Spoken words: N` and a table `| Snn | who | lines | words |`, words may be a sum `47 + 6 + 14`); 10–25 %.
 """
 import re
 
@@ -27,6 +30,12 @@ RE_NOT_FIGURE = re.compile(
     r"|§\s*[0-9]+"                                 # bible sections
     r"|\b(?:1080p|16:9)\b|\b[0-9]+\s?px\b|\bv[0-9]+\b"          # layout, versions
     r"|\b(?:[Ss]tage|[Gg]ate)s?\s+[0-9]{2}\b|\b[0-9]{2}_[a-z]+")    # pipeline stages, folders
+
+
+DIALOGUE_RANGE = (0.10, 0.25)  # D-19
+RE_BUDGET = re.compile(r"^###\s+Dialogue budget\s*$(.*?)(?=^#{1,3} |\Z)", re.M | re.S)
+RE_SPOKEN = re.compile(r"^- Spoken words:\s*([0-9]+)", re.M)
+RE_BUDGET_ROW = re.compile(r"^\|\s*(S[0-9]{2})\s*\|[^|]*\|\s*([0-9]+)\s*\|\s*([0-9+\s]+?)\s*\|\s*$", re.M)
 
 
 def _section_text(text, heading):
@@ -136,6 +145,30 @@ def _as_of_ok(as_of, cutoff):
     return as_of[:n] <= cutoff[:n]
 
 
+def dialogue_budget(text):
+    """{"spoken": int|None, "rows": [(section, lines, words)], "words": int} from `### Dialogue budget`; None if absent."""
+    m = RE_BUDGET.search(text)
+    if not m:
+        return None
+    body = m.group(1)
+    sp = RE_SPOKEN.search(body)
+    rows = [(s, int(n), sum(int(w) for w in ws.split("+") if w.strip())) for s, n, ws in RE_BUDGET_ROW.findall(body)]
+    return {"spoken": int(sp.group(1)) if sp else None, "rows": rows, "words": sum(r[2] for r in rows)}
+
+
+def p7(text):
+    """(value, passed, note): planned dialogue share; value None when the plan has no budget (recorded, not failed)."""
+    b = dialogue_budget(text)
+    if b is None:
+        return None, None, "no '### Dialogue budget' subsection"
+    if not b["spoken"] or not b["rows"]:
+        return None, False, "dialogue budget needs '- Spoken words: N' and at least one '| Snn | who | lines | words |' row"
+    share = round(b["words"] / b["spoken"], 3)
+    lines = sum(r[1] for r in b["rows"])
+    note = f"{b['words']} dialogue words of {b['spoken']} spoken, {lines} lines in {len(b['rows'])} sections (estimate; S-stage measures)"
+    return share, DIALOGUE_RANGE[0] <= share <= DIALOGUE_RANGE[1], note
+
+
 def p6(text, parsed, facts):
     """(value, failures): figure lines citing facts; unknown facts; facts dated after the cut-off."""
     fact_map = {f["id"]: f for f in facts["facts"]} if facts else {}
@@ -144,9 +177,11 @@ def p6(text, parsed, facts):
     cutoff = parsed["cutoff"]
     if cutoff is None:
         bad.append("no '- Cut-off: YYYY-MM-DD' line (D-46: the video states where the story stops)")
+    m = RE_BUDGET.search(text)
+    skip = range(text[:m.start(1)].count("\n") + 1, text[:m.end(1)].count("\n") + 2) if m else range(0)
     for n, line in enumerate(text.splitlines(), start=1):
         s = line.strip()
-        if not s or s.startswith("#") or RE_CUTOFF.match(s):
+        if not s or s.startswith("#") or RE_CUTOFF.match(s) or n in skip:
             continue
         refs = RE_FACT.findall(s)
         for f in refs:

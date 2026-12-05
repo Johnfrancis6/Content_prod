@@ -11,6 +11,7 @@ export type Mouth = 'smile' | 'grin' | 'o' | 'flat' | 'frown' | 'talk';
 export type Brows = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic';
 export type Pose = 'idle' | 'point' | 'shrug' | 'hips' | 'think';
 export type Outfit = 'hoodie' | 'jacket';
+export type HairStyle = 'side' | 'bun' | 'long' | 'short' | 'bald';
 
 export type CharacterProps = {
   id: string;
@@ -28,6 +29,11 @@ export type CharacterProps = {
   wardrobe?: string; // overrides the style's demo colours (casting sets these per video, D-15)
   wardrobeShade?: string;
   hair?: string;
+  // casting additions (stage 04, 2026-12-05); defaults keep the style-session rig unchanged
+  hairStyle?: HairStyle;
+  glasses?: boolean;
+  faceless?: boolean; // unnamed real people and crowds (D-48): no eyes, brows or mouth
+  bodyW?: number; // body width multiplier from cast.json look.build.body_w / 0.92
 };
 
 const eggPath = (cx: number, top: number, bot: number, w: number, wobble: number, seed: number) => {
@@ -77,6 +83,7 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
   const wardrobe = p.wardrobe ?? s.wardrobe;
   const wardrobeShade = p.wardrobeShade ?? s.wardrobeShade;
   const hair = p.hair ?? s.hair;
+  const hairStyle = p.hairStyle ?? 'side';
   const W = s.wobble;
   const seed = p.id.length * 7 + 3;
 
@@ -84,7 +91,7 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
   const RX = head / 2;
   const RY = PROPORTIONS.headH / 2;
   const legH = head * PROPORTIONS.legs;
-  const bodyW = head * PROPORTIONS.bodyW;
+  const bodyW = head * PROPORTIONS.bodyW * (p.bodyW ?? 1);
   const bodyH = head * PROPORTIONS.bodyH;
   // local frame: x = 0 at centre, y = 0 at the feet
   const bodyBot = -legH + 10;
@@ -192,28 +199,47 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
 
       {/* floating head */}
       <g transform={`rotate(${tilt} 0 ${HY + 110})`}>
+        {hairStyle === 'long' && (
+          <Ink d={`M ${-RX - 6} ${HY - 10} C ${-RX - 26} ${HY + 80}, ${-RX - 10} ${HY + RY + 40}, ${-RX + 30} ${HY + RY + 46} L ${RX - 30} ${HY + RY + 46} C ${RX + 10} ${HY + RY + 40}, ${RX + 26} ${HY + 80}, ${RX + 6} ${HY - 10} Z`} fill={hair} w={dw} />
+        )}
+        {hairStyle === 'bun' && <Ink d={ellipsePath(-10, HY - RY - 22, 46, 38, W * 0.5, seed + 11)} fill={hair} w={dw} />}
         <Ink d={ellipsePath(0, HY, RX, RY, W, seed + 4)} fill={s.faceShade} line={false} />
         <g clipPath={`url(#${clip})`}>
           <ellipse cx={30} cy={HY - 6} rx={RX} ry={RY + 6} fill={s.face} />
+          {(hairStyle === 'side' || hairStyle === 'bun' || hairStyle === 'long') && (
           <path
-            d={`M -200 ${HY - 200} L 200 ${HY - 200} L 200 ${HY - 52}
-                C 120 ${HY - 40}, 60 ${HY - 78}, 10 ${HY - 70}
-                C -40 ${HY - 62}, -70 ${HY - 40}, -105 ${HY - 50}
-                C -130 ${HY - 30}, -145 ${HY + 10}, -200 ${HY + 20} Z`}
-            fill={hair}
-            transform={s.misreg[0] ? `translate(${s.misreg[0]} ${s.misreg[1]})` : undefined}
-          />
+              d={`M -200 ${HY - 200} L 200 ${HY - 200} L 200 ${HY - 52}
+                  C 120 ${HY - 40}, 60 ${HY - 78}, 10 ${HY - 70}
+                  C -40 ${HY - 62}, -70 ${HY - 40}, -105 ${HY - 50}
+                  C -130 ${HY - 30}, -145 ${HY + 10}, -200 ${HY + 20} Z`}
+              fill={hair}
+              transform={s.misreg[0] ? `translate(${s.misreg[0]} ${s.misreg[1]})` : undefined}
+            />
+          )}
+          {hairStyle === 'short' && <path d={`M -200 ${HY - 200} L 200 ${HY - 200} L 200 ${HY - 58} C 120 ${HY - 70}, -120 ${HY - 70}, -200 ${HY - 58} Z`} fill={hair} />}
+          {hairStyle === 'bald' && (
+            <g fill={hair}>
+              <ellipse cx={-RX + 14} cy={HY - 8} rx={22} ry={46} />
+              <ellipse cx={RX - 14} cy={HY - 8} rx={22} ry={46} />
+            </g>
+          )}
         </g>
+        {(hairStyle === 'side' || hairStyle === 'bun' || hairStyle === 'long') && (
+          <>
         <path
-          d={`M 148 ${HY - 40} C 120 ${HY - 40}, 60 ${HY - 78}, 10 ${HY - 70} C -40 ${HY - 62}, -70 ${HY - 40}, -105 ${HY - 50} C -125 ${HY - 34}, -138 ${HY - 10}, -148 ${HY + 4}`}
-          stroke={s.ink}
-          strokeWidth={dw}
-          fill="none"
-          strokeLinecap="round"
-        />
-        <Ink d={`M 5 ${HY - RY + 2} C 8 ${HY - RY - 40}, 45 ${HY - RY - 46}, 60 ${HY - RY - 30} C 40 ${HY - RY - 28}, 34 ${HY - RY - 10}, 38 ${HY - RY + 4}`} fill={hair} w={dw} />
+              d={`M 148 ${HY - 40} C 120 ${HY - 40}, 60 ${HY - 78}, 10 ${HY - 70} C -40 ${HY - 62}, -70 ${HY - 40}, -105 ${HY - 50} C -125 ${HY - 34}, -138 ${HY - 10}, -148 ${HY + 4}`}
+              stroke={s.ink}
+              strokeWidth={dw}
+              fill="none"
+              strokeLinecap="round"
+            />
+            <Ink d={`M 5 ${HY - RY + 2} C 8 ${HY - RY - 40}, 45 ${HY - RY - 46}, 60 ${HY - RY - 30} C 40 ${HY - RY - 28}, 34 ${HY - RY - 10}, 38 ${HY - RY + 4}`} fill={hair} w={dw} />
+          </>
+        )}
+        {hairStyle === 'short' && <path d={`M ${-RX + 4} ${HY - 58} C -120 ${HY - 70}, 120 ${HY - 70}, ${RX - 4} ${HY - 58}`} stroke={s.ink} strokeWidth={dw} fill="none" strokeLinecap="round" />}
         <Ink d={ellipsePath(0, HY, RX, RY, W, seed + 4)} />
 
+        {!p.faceless && (<>
         <ellipse cx={-46 + ex} cy={HY + 6} rx={9} ry={eyeRY} fill={s.ink} />
         <ellipse cx={46 + ex} cy={HY + 6} rx={9} ry={eyeRY} fill={s.ink} />
         {!blink && (
@@ -227,6 +253,14 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
           <path d={browPaths[brows][1]} />
         </g>
         {mouthEl}
+        {p.glasses && (
+          <g fill="none" stroke={s.ink} strokeWidth={dw * 0.75}>
+            <circle cx={-46} cy={HY + 6} r={30} />
+            <circle cx={46} cy={HY + 6} r={30} />
+            <path d={`M -16 ${HY + 2} Q 0 ${HY - 8} 16 ${HY + 2}`} />
+          </g>
+        )}
+        </>)}
       </g>
       {hands.handsL && hand(armL.end)}
       {hands.handsR && hand(armR.end)}

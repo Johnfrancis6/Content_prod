@@ -35,3 +35,4 @@ Choose how this story will be told and shown:
 | P4 | Braintrust round 1: notes of stage `braintrust_1` with `problem`, `effect` and `suspected_cause` filled in | ≥ 3 notes, 100 % in that form | auto |
 | P5 | Colour script: sections of the plan (then of the script) that have a colour entry with mood, key colour, accent and light | 100 % | auto (schema + coverage) |
 | P6 | Facts in the plan: every line holding a figure or date cites an `F` id of `facts.json`; no cited fact is dated after the plan's cut-off (D-46) | 100 % | auto (informs; at the script, S1 holds the gate) |
+| P7 | Dialogue budget (D-19, D-49): planned dialogue words ÷ spoken words, from the `### Dialogue budget` subsection of `plan.md` (`- Spoken words: N` and one row per section with lines and words); P6 skips that subsection | 10–25 % (pilot target ≈ 20 %, D-49) | auto (`wdlib/plan.py`, since stage 04 session), information only; the converter measures the real share at stage 05 |

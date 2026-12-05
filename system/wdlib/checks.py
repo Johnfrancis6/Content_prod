@@ -4,7 +4,7 @@ Three layers, all reported with the file and the JSON path or line number:
 1. schemas (every JSON file has one, and sits where formats.md > Tree puts it);
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
 3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
-   plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 (stage 03, plan.py) and CA5 (stage 04, D-48).
+   plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 P7 (stage 03, plan.py) and CA4 CA5 (stage 04, D-48).
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -351,8 +351,10 @@ def _blocking(folder, report, gate):
     cast = d.get("cast.json")
     if cast:
         incomplete = [c["id"] for c in cast["characters"] if not all(k in c for k in ("story", "voice", "look"))]
-        unlocked = [c["id"] for c in cast["characters"]
-                    if any(c.get(k, {}).get("status") != "locked" for k in ("voice", "look"))]
+        # A character that never speaks needs no voice to lock (voice status not_needed, speech none).
+        done = lambda c, k: c.get(k, {}).get("status") == "locked" or (
+            k == "voice" and c.get(k, {}).get("status") == "not_needed" and c.get("story", {}).get("speech", "free") == "none")
+        unlocked = [c["id"] for c in cast["characters"] if not all(done(c, k) for k in ("voice", "look"))]
         at_v1 = gate is not None and stage_of(gate) >= "06"
         n = len(cast["characters"]) or 1
         bad = incomplete + (unlocked if at_v1 else [])
@@ -390,6 +392,26 @@ def _blocking(folder, report, gate):
                 ca5_n += 1
                 if st.get("speech", "none") != "none" or st.get("lines", 0):
                     ca5_bad.append(f"{c['id']}: an extra never speaks")
+        # CA4 (card 04): each key or tertiary character's model sheet has >= 4 poses and >= 3 mouth shapes (auto count from
+        # cast.json > look; the sheet file is checked when it exists). Franco's 1-5 score on the base style comes at V1.
+        sheeted = [c for c in cast["characters"] if c.get("story", {}).get("tier") in ("key", "tertiary")]
+        if sheeted:
+            ca4_bad = []
+            for c in sheeted:
+                lk = c.get("look") or {}
+                why = []
+                if len(lk.get("poses", [])) < 4:
+                    why.append(f"{len(lk.get('poses', []))} poses")
+                if len(lk.get("mouths", [])) < 3:
+                    why.append(f"{len(lk.get('mouths', []))} mouths")
+                if not lk.get("sheet"):
+                    why.append("no sheet")
+                elif not (folder / lk["sheet"]).exists() and not lk["sheet"].startswith("cast/"):
+                    why.append(f"{lk['sheet']} missing")
+                if why:
+                    ca4_bad.append(f"{c['id']}: {', '.join(why)}")
+            res.append(_result("CA4", round(1 - len(ca4_bad) / len(sheeted), 3), not ca4_bad, evidence=ca4_bad or None,
+                               note="auto count only; Franco scores the sheets at V1"))
         if ca5_n:
             res.append(_result("CA5", round(1 - len(ca5_bad) / ca5_n, 3), not ca5_bad, evidence=ca5_bad or None))
     if (folder / "02_story" / "script.md").exists():
@@ -440,7 +462,7 @@ def _blocking(folder, report, gate):
 
 
 def _plan_criteria(folder, report):
-    """P1 P2 P4 P5 P6 (stage card 03). Computed once plan.md exists; never blocking (D-34)."""
+    """P1 P2 P4 P5 P6 P7 (stage card 03). Computed once plan.md exists; never blocking (D-34)."""
     d, res = report.docs, report.results
     path = folder / "02_story" / "plan.md"
     if not path.exists():
@@ -464,6 +486,8 @@ def _plan_criteria(folder, report):
     value, bad = _plan.p6(text, parsed, d.get("facts.json"))
     res.append(_result("P6", value, not bad, evidence=bad or None,
                        note=f"cut-off {parsed['cutoff']}" if parsed["cutoff"] else None))
+    value, passed, note = _plan.p7(text)
+    res.append(_result("P7", value, passed, note=note))
 
 
 def _rerun_calc(research_dir, fact):
