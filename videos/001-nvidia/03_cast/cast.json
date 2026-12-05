@@ -66,7 +66,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 0.94,
+     "h": 1.04,
+     "square": 2.2,
+     "taper": 0.04
+    }
    }
   },
   {
@@ -134,7 +140,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 0.96,
+     "h": 1.0,
+     "square": 2.0,
+     "taper": -0.05
+    }
    }
   },
   {
@@ -202,7 +214,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 1.1,
+     "h": 0.94,
+     "square": 2.6,
+     "taper": -0.08
+    }
    }
   },
   {
@@ -269,7 +287,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 0.9,
+     "h": 1.08,
+     "square": 2.2,
+     "taper": 0.06
+    }
    }
   },
   {
@@ -281,7 +305,7 @@
     "real_person": true,
     "tier": "key",
     "speech": "quotes_only",
-    "identified_by": "hand-lettered caption card (name, role, year); after 2010 only, the black leather jacket Nvidia calls his signature [F065]; no likeness study, no exaggerated features",
+    "identified_by": "hand-lettered caption card (name, role, year), always; light resemblance from public, era-correct traits (D-50): 2024–2026 swept-back grey hair, rectangular glasses, the black leather jacket Nvidia calls his signature [F065]; 1990s dark swept hair, grey jacket; no caricature, no exaggerated feature",
     "silent_scenes": [
      "S02 boarding school, cleaning [F067]",
      "S02 Denny's booth [F064]",
@@ -329,7 +353,7 @@
      "body_h": 1.18,
      "legs": 0.64
     },
-    "outfit": "1993–1999: grey jacket over a shirt; after 2010 only: black leather jacket [F065]; dark side hair; as a boy (S02): smaller scale, grey hoodie. Base face, no likeness study, no exaggerated feature (D-48)",
+    "outfit": "2024–2026: black leather jacket over a dark tee [F065], swept-back grey hair, rectangular glasses (main look, S11, S13); 1993–1999: grey jacket, dark swept hair, no glasses; as a boy (S02): smaller, grey hoodie, dark side hair. Light resemblance, no caricature (D-50)",
     "sheet": "03_cast/sheets/CH05_sheet.png",
     "component": "system/remotion/src/cast/nvidia001.ts",
     "poses": [
@@ -354,7 +378,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 1.06,
+     "h": 0.98,
+     "square": 2.9,
+     "taper": 0.03
+    }
    }
   },
   {
@@ -408,7 +438,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 1.04,
+     "h": 1.0,
+     "square": 2.4,
+     "taper": -0.06
+    }
    }
   },
   {
@@ -462,7 +498,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 0.9,
+     "h": 1.06,
+     "square": 2.0,
+     "taper": 0.09
+    }
    }
   },
   {
@@ -517,7 +559,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 0.98,
+     "h": 1.05,
+     "square": 2.3,
+     "taper": 0.0
+    }
    }
   },
   {
@@ -571,7 +619,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 0.92,
+     "h": 1.06,
+     "square": 2.2,
+     "taper": 0.02
+    }
    }
   },
   {
@@ -625,7 +679,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 1.0,
+     "h": 0.97,
+     "square": 2.0,
+     "taper": -0.03
+    }
    }
   },
   {
@@ -693,7 +753,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 1.08,
+     "h": 0.96,
+     "square": 3.1,
+     "taper": 0.0
+    }
    }
   },
   {
@@ -912,7 +978,13 @@
      "angry",
      "skeptic"
     ],
-    "status": "draft"
+    "status": "draft",
+    "head": {
+     "w": 0.96,
+     "h": 1.02,
+     "square": 2.0,
+     "taper": 0.05
+    }
    }
   }
  ]

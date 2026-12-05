@@ -42,6 +42,8 @@
             "component": {"$ref": "common.schema.json#/$defs/relPath"},
             "poses": {"type": "array", "items": {"enum": ["idle", "point", "shrug", "hips", "think"]}, "uniqueItems": true, "description": "poses drawn on the model sheet (bible §6); CA4 needs ≥ 4 for key and tertiary characters"},
             "mouths": {"type": "array", "items": {"enum": ["smile", "grin", "o", "flat", "frown", "talk"]}, "uniqueItems": true, "description": "mouth shapes on the sheet; CA4 needs ≥ 3"},
+            "head": {"type": "object", "additionalProperties": false, "description": "head shape (D-50): w, h scale; square 2 = ellipse; taper > 0 widens the top",
+              "properties": {"w": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "exclusiveMinimum": 0}, "square": {"type": "number", "minimum": 1.5, "maximum": 4}, "taper": {"type": "number", "minimum": -0.3, "maximum": 0.3}}},
             "brows": {"type": "array", "items": {"enum": ["neutral", "raised", "worried", "angry", "skeptic"]}, "uniqueItems": true},
             "status": {"$ref": "#/$defs/status"}},
           "if": {"properties": {"status": {"const": "locked"}}}, "then": {"required": ["sheet"]}}}}

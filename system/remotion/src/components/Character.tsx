@@ -10,8 +10,25 @@ export const PROPORTIONS = {head: 300, headH: 280, bodyW: 0.92, bodyH: 1.18, leg
 export type Mouth = 'smile' | 'grin' | 'o' | 'flat' | 'frown' | 'talk';
 export type Brows = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic';
 export type Pose = 'idle' | 'point' | 'shrug' | 'hips' | 'think';
-export type Outfit = 'hoodie' | 'jacket';
-export type HairStyle = 'side' | 'bun' | 'long' | 'short' | 'bald';
+export type Outfit = 'hoodie' | 'jacket' | 'leather';
+export type HairStyle = 'side' | 'bun' | 'long' | 'short' | 'bald' | 'swept';
+// Head shape (D-50): w, h scale the head; square 2 = ellipse, higher = squarer; taper > 0 widens the top, < 0 the jaw.
+export type HeadShape = {w?: number; h?: number; square?: number; taper?: number};
+
+// Superellipse head outline with an optional taper; same shape for fill, clip and line.
+export const headPath = (cx: number, cy: number, rx: number, ry: number, square = 2, taper = 0) => {
+  const n = 64;
+  const pts: [number, number][] = [];
+  const e = 2 / square;
+  for (let k = 0; k < n; k++) {
+    const a = (k / n) * Math.PI * 2;
+    const c = Math.cos(a);
+    const s = Math.sin(a);
+    const kx = 1 - taper * s; // s = -1 at the top (SVG y down)
+    pts.push([cx + Math.sign(c) * Math.pow(Math.abs(c), e) * rx * kx, cy + Math.sign(s) * Math.pow(Math.abs(s), e) * ry]);
+  }
+  return smoothClosed(pts);
+};
 
 export type CharacterProps = {
   id: string;
@@ -31,7 +48,8 @@ export type CharacterProps = {
   hair?: string;
   // casting additions (stage 04, 2026-12-05); defaults keep the style-session rig unchanged
   hairStyle?: HairStyle;
-  glasses?: boolean;
+  glasses?: boolean | 'round' | 'rect';
+  head?: HeadShape;
   faceless?: boolean; // unnamed real people and crowds (D-48): no eyes, brows or mouth
   bodyW?: number; // body width multiplier from cast.json look.build.body_w / 0.92
 };
@@ -88,8 +106,11 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
   const seed = p.id.length * 7 + 3;
 
   const head = PROPORTIONS.head;
-  const RX = head / 2;
-  const RY = PROPORTIONS.headH / 2;
+  const hs = p.head ?? {};
+  const RX = (head / 2) * (hs.w ?? 1);
+  const RY = (PROPORTIONS.headH / 2) * (hs.h ?? 1);
+  const plain = !p.head; // default rig: keep the style-session ellipse exactly
+  const headD = (wob: number, sd: number) => (plain ? ellipsePath(0, HY, RX, RY, wob, sd) : headPath(0, HY, RX, RY, hs.square ?? 2, hs.taper ?? 0));
   const legH = head * PROPORTIONS.legs;
   const bodyW = head * PROPORTIONS.bodyW * (p.bodyW ?? 1);
   const bodyH = head * PROPORTIONS.bodyH;
@@ -167,7 +188,7 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
           <path d={body} />
         </clipPath>
         <clipPath id={clip}>
-          <ellipse cx={0} cy={HY} rx={RX} ry={RY} />
+          <path d={headD(0, 0)} />
         </clipPath>
       </defs>
       <Ink d={body} fill={wardrobe} line={false} />
@@ -177,6 +198,8 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
           <path d={`M -96 ${bodyTop + 6} L -60 ${bodyH * 0 + bodyTop + 70} Q 0 ${bodyTop + 98} 60 ${bodyTop + 70} L 96 ${bodyTop + 6} Z`} fill={wardrobeShade} />
         )}
         {outfit === 'jacket' && <path d={`M -56 ${bodyTop - 6} L 0 ${bodyTop + 130} L 56 ${bodyTop - 6} Z`} fill={s.face} />}
+        {outfit === 'leather' && <path d={`M -56 ${bodyTop - 6} L 0 ${bodyTop + 130} L 56 ${bodyTop - 6} Z`} fill="#3a3a3f" />}
+        {outfit === 'leather' && <path d={`M ${-bodyW * 0.3} ${bodyTop + 150} Q ${-bodyW * 0.26} ${bodyTop + 220} ${-bodyW * 0.18} ${bodyTop + 270}`} fill="none" stroke="#6a6a72" strokeWidth={7} strokeLinecap="round" />}
       </g>
       {outfit === 'hoodie' && (
         <g>
@@ -185,7 +208,7 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
           <Ink d={`M -64 ${bodyBot - 120} L 64 ${bodyBot - 120} L 78 ${bodyBot - 56} L -78 ${bodyBot - 56} Z`} fill={wardrobeShade} w={dw} />
         </g>
       )}
-      {outfit === 'jacket' && (
+      {(outfit === 'jacket' || outfit === 'leather') && (
         <g fill="none" stroke={s.ink} strokeWidth={dw} strokeLinejoin="round" strokeLinecap="round">
           <path d={`M -42 ${bodyTop + 4} L -82 ${bodyTop + 62} L -62 ${bodyTop + 80} L -76 ${bodyTop + 104} L 0 ${bodyTop + 130}`} />
           <path d={`M 42 ${bodyTop + 4} L 82 ${bodyTop + 62} L 62 ${bodyTop + 80} L 76 ${bodyTop + 104} L 0 ${bodyTop + 130}`} />
@@ -203,7 +226,7 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
           <Ink d={`M ${-RX - 6} ${HY - 10} C ${-RX - 26} ${HY + 80}, ${-RX - 10} ${HY + RY + 40}, ${-RX + 30} ${HY + RY + 46} L ${RX - 30} ${HY + RY + 46} C ${RX + 10} ${HY + RY + 40}, ${RX + 26} ${HY + 80}, ${RX + 6} ${HY - 10} Z`} fill={hair} w={dw} />
         )}
         {hairStyle === 'bun' && <Ink d={ellipsePath(-10, HY - RY - 22, 46, 38, W * 0.5, seed + 11)} fill={hair} w={dw} />}
-        <Ink d={ellipsePath(0, HY, RX, RY, W, seed + 4)} fill={s.faceShade} line={false} />
+        <Ink d={headD(W, seed + 4)} fill={s.faceShade} line={false} />
         <g clipPath={`url(#${clip})`}>
           <ellipse cx={30} cy={HY - 6} rx={RX} ry={RY + 6} fill={s.face} />
           {(hairStyle === 'side' || hairStyle === 'bun' || hairStyle === 'long') && (
@@ -225,7 +248,7 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
           )}
         </g>
         {(hairStyle === 'side' || hairStyle === 'bun' || hairStyle === 'long') && (
-          <>
+          <g transform={`translate(0 ${HY}) scale(${hs.w ?? 1} 1) translate(0 ${-HY})`}>
         <path
               d={`M 148 ${HY - 40} C 120 ${HY - 40}, 60 ${HY - 78}, 10 ${HY - 70} C -40 ${HY - 62}, -70 ${HY - 40}, -105 ${HY - 50} C -125 ${HY - 34}, -138 ${HY - 10}, -148 ${HY + 4}`}
               stroke={s.ink}
@@ -234,10 +257,26 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
               strokeLinecap="round"
             />
             <Ink d={`M 5 ${HY - RY + 2} C 8 ${HY - RY - 40}, 45 ${HY - RY - 46}, 60 ${HY - RY - 30} C 40 ${HY - RY - 28}, 34 ${HY - RY - 10}, 38 ${HY - RY + 4}`} fill={hair} w={dw} />
-          </>
+          </g>
         )}
         {hairStyle === 'short' && <path d={`M ${-RX + 4} ${HY - 58} C -120 ${HY - 70}, 120 ${HY - 70}, ${RX - 4} ${HY - 58}`} stroke={s.ink} strokeWidth={dw} fill="none" strokeLinecap="round" />}
-        <Ink d={ellipsePath(0, HY, RX, RY, W, seed + 4)} />
+        <Ink d={headD(W, seed + 4)} />
+        {hairStyle === 'swept' && (
+          <g>
+            {/* volume swept up and back: highest at the front left, falling to the back right */}
+            <Ink d={`M ${-RX + 2} ${HY - 44} C ${-RX - 24} ${HY - RY - 34}, ${-RX * 0.72} ${HY - RY - 96}, ${-RX * 0.16} ${HY - RY - 90} C ${RX * 0.36} ${HY - RY - 84}, ${RX + 4} ${HY - RY - 40}, ${RX - 4} ${HY - 40} C ${RX * 0.62} ${HY - 92}, ${RX * 0.25} ${HY - 86}, ${-RX * 0.05} ${HY - 84} C ${-RX * 0.4} ${HY - 82}, ${-RX * 0.72} ${HY - 74}, ${-RX + 4} ${HY - 40} Z`} fill={hair} w={dw} />
+            {/* short sides down to the ears */}
+            <g fill={hair} stroke={s.ink} strokeWidth={dw * 0.7}>
+              <path d={`M ${-RX + 4} ${HY - 42} C ${-RX - 4} ${HY - 20}, ${-RX + 2} ${HY + 4}, ${-RX + 14} ${HY + 8} L ${-RX + 22} ${HY - 50} Z`} />
+              <path d={`M ${RX - 4} ${HY - 42} C ${RX + 4} ${HY - 20}, ${RX - 2} ${HY + 4}, ${RX - 14} ${HY + 8} L ${RX - 22} ${HY - 50} Z`} />
+            </g>
+            {/* strands swept back */}
+            <g fill="none" stroke={s.ink} strokeWidth={dw * 0.5} strokeLinecap="round" opacity={0.7}>
+              <path d={`M ${-RX * 0.5} ${HY - 82} C ${-RX * 0.56} ${HY - RY - 40}, ${-RX * 0.2} ${HY - RY - 80}, ${RX * 0.28} ${HY - RY - 66}`} />
+              <path d={`M ${RX * 0.05} ${HY - 86} C ${RX * 0.06} ${HY - RY - 30}, ${RX * 0.4} ${HY - RY - 52}, ${RX * 0.74} ${HY - RY - 26}`} />
+            </g>
+          </g>
+        )}
 
         {!p.faceless && (<>
         <ellipse cx={-46 + ex} cy={HY + 6} rx={9} ry={eyeRY} fill={s.ink} />
@@ -253,7 +292,14 @@ const CharacterInner: React.FC<CharacterProps> = (p) => {
           <path d={browPaths[brows][1]} />
         </g>
         {mouthEl}
-        {p.glasses && (
+        {p.glasses === 'rect' && (
+          <g fill="none" stroke={s.ink} strokeWidth={dw * 0.7}>
+            <rect x={-82} y={HY - 16} width={70} height={44} rx={12} />
+            <rect x={12} y={HY - 16} width={70} height={44} rx={12} />
+            <path d={`M -12 ${HY + 2} Q 0 ${HY - 6} 12 ${HY + 2}`} />
+          </g>
+        )}
+        {(p.glasses === true || p.glasses === 'round') && (
           <g fill="none" stroke={s.ink} strokeWidth={dw * 0.75}>
             <circle cx={-46} cy={HY + 6} r={30} />
             <circle cx={46} cy={HY + 6} r={30} />

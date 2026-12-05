@@ -50,7 +50,7 @@ A2 owns `plan.md` > Promise, Shape, Sections; A3 owns `plan.md` > Art direction 
 
 ## Prohibited
 - a number, name or date without `[Fnnn]`
-- invented dialogue or attributed thoughts for a real person; a real person in an undocumented situation; a caricature or likeness study (D-48)
+- invented dialogue or attributed thoughts for a real person; a real person in an undocumented situation; a caricature or an exaggerated feature (D-48, D-50)
 - more than 25 % dialogue (D-19)
 - script prose at stage 03; shots, camera moves or durations in the script
 - `[PAUSE]`, `[SFX]` or `[EMPHASIS]` tags

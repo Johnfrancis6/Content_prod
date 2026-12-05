@@ -15,7 +15,7 @@ All of the video's files and renders · `channel/licences.json` · bible §9–�
 
 ## Checks (clearance)
 - Allegations are attributed.
-- No real-person likeness, thumbnail included.
+- No realistic likeness or caricature of a real person, thumbnail included (D-48, D-50: a light drawn resemblance in the video is allowed).
 - Logos are used for identification only.
 - Primary documents are preferred over press screenshots.
 - Every third-party asset is in the register.

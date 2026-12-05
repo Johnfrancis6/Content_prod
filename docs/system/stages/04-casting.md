@@ -14,7 +14,7 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 - From A3: one model sheet per key and tertiary character (poses, mouths, eyebrows, looks by era) and one shared extras sheet, as a **coded component** rendered by Remotion (`system/remotion/src/cast/`, PNG in `03_cast/sheets/`). Chosen at the stage 04 session (2026-12-05): the base style is the coded cast v2 line (D-30, D-41), real people must not come from an image generator (bible §9.1), and Gemini image models still returned 429 on the free quota (measured 2026-12-05).
 
 ## Prohibited
-- A real person with invented lines or attributed thoughts, a caricature, or a voice that imitates them (D-48). A real person is drawn in the base style, identified by a caption card and one documented attribute, acts silently in documented situations, and speaks only their own documented words (`speech: quotes_only`, `quote_facts`), flagged "Reconstruction — from <source>".
+- A real person with invented lines or attributed thoughts, a caricature, or a voice that imitates them (D-48). A real person is drawn in the base style with a light resemblance from public, era-correct traits (D-50: hair, glasses, clothes, face shape; never exaggerated), identified by a caption card, acts silently in documented situations, and speaks only their own documented words (`speech: quotes_only`, `quote_facts`), flagged "Reconstruction — from <source>".
 - An extra (`tier: extra`) who speaks.
 - Copying the characters of the reference images (bible §6).
 

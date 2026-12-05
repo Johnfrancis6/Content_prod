@@ -28,10 +28,11 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 ## Stage 04 logic: the look of the cast (model sheets)
 1. **Medium**: coded component (Remotion), not generated images: the base style is the coded cast v2 line (D-30, D-41), and a real person must never come from an image generator (bible §9.1). Revisit only if a direction needs painted characters (D-22), after a retest of the image models.
 2. **One look per role and era** in `system/remotion/src/cast/<video>.ts`: outfit (`hoodie` / `jacket`), wardrobe colours, hair colour and `hairStyle` (`side`, `bun`, `long`, `short`, `bald`), `glasses`, `bodyW` (from `look.build.body_w`), `scale` for a child. Characters that age on screen keep their cut and change hair colour or outfit.
-3. **Distinct at a glance**: two characters who share a scene differ in at least two of outfit type, wardrobe colour family, hair style. Never the brand colour of the company, never the money colour (`#ffb627` on Lamp).
-4. **Real people (D-48)**: base face, no likeness study, no exaggerated feature; only a documented attribute (Huang's black leather jacket after 2010 [F065] on 001) and the caption card. Unnamed real people and crowds of them are `faceless`.
-5. **Sheet** (`ModelSheet.tsx`, composition `Sheet-<id>`): 5 poses, 6 mouths, 5 brows, the looks by era; extras share one sheet. Render to `videos/<video>/03_cast/sheets/` and fill `cast.json` > `look` (`style`, `build`, `outfit`, `sheet`, `component`, `poses`, `mouths`, `brows`, `status: draft`). CA4 counts it.
-6. **Check by eye** one combined image of the sheets (labels overlapping, hair reading on the face) before showing Franco.
+3. **Head shape per character (D-50)**: `head` (`w`, `h`, `square`, `taper`); key characters recognisable at a glance by head shape, hair and clothes.
+4. **Distinct at a glance**: two characters who share a scene differ in at least two of outfit type, wardrobe colour family, hair style. Never the brand colour of the company, never the money colour (`#ffb627` on Lamp).
+5. **Real people (D-48, D-50)**: a light resemblance from public traits of the era shown (hair style and colour, glasses, clothes, head shape), never an exaggerated feature or a mocking expression, always the caption card. A reference picture from Franco guides the shape only; never copy another channel's drawing (bible §9.8). Unnamed real people and crowds of them are `faceless`.
+6. **Sheet** (`ModelSheet.tsx`, composition `Sheet-<id>`): 5 poses, 6 mouths, 5 brows, the looks by era; extras share one sheet. Render to `videos/<video>/03_cast/sheets/` and fill `cast.json` > `look` (`style`, `build`, `outfit`, `sheet`, `component`, `poses`, `mouths`, `brows`, `status: draft`). CA4 counts it.
+7. **Check by eye** one combined image of the sheets (labels overlapping, hair reading on the face) before showing Franco.
 
 ## Outputs (each must pass `wd-validate`)
 - Stage 03: `plan.md` > Art direction, `colour_script.json`
