@@ -34,8 +34,9 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 6. **Sheet** (`ModelSheet.tsx`, composition `Sheet-<id>`): 5 poses, 6 mouths, 5 brows, the looks by era; extras share one sheet. Render to `videos/<video>/03_cast/sheets/` and fill `cast.json` > `look` (`style`, `build`, `outfit`, `sheet`, `component`, `poses`, `mouths`, `brows`, `status: draft`). CA4 counts it.
 7. **Check by eye** one combined image of the sheets (labels overlapping, hair reading on the face) before showing Franco.
 
-## Franco's standing picture rules (D-53, bible §6)
-- **Hook**: every sentence of the `hook: yes` blocks is shown with `components/HookReveal.tsx` (middle of the screen, unrolls from the centre, light glitch while it spreads, figures in the accent colour); the digital noise (`remotion/sfx/digital_noise.py`) starts with each reveal. Note it in the hook block as `> show:` / `> sound:` at stage 05.
+## Franco's standing picture rules (D-53, D-54, bible §6)
+- **Speech text (D-54)**: every text that shows speech (speech and thought bubbles, subtitles, hook sentences) sits in a slightly deformed, carefully drawn bubble, white fill, black text; figures keep the accent as an amber marker under black text.
+- **Hook**: every sentence of the `hook: yes` blocks is shown with `components/HookReveal.tsx`: the bubble opens in the middle of the screen from the centre, then the words are written one by one at the frame the voice says them (word times from faster-whisper on the take, `src/preview/make_hook_timeline.py`), each with a short digital grain. Note it in the hook block as `> show:` / `> sound:` at stage 05.
 - **Objects**: sets, props and scribbled documents are slightly deformed (perspective and proportions a little off) and carefully finished (clean fills, soft shading); Gemini prompts say so, coded objects use the hand-line helpers plus a small shape distortion. Characters keep the clean cast v2 line (D-41).
 - **Calm breaths**: the script marks short voiceless moments (journey, arrival, a pause) with `> silence:` and `> sound:`; give each a picture that can hold 2–4 s (a landscape, a street, a room settling), never a real person in an undocumented situation.
 

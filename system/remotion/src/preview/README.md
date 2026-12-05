@@ -1,2 +1,2 @@
 # system/remotion/src/preview/ (owner: A3 wd-production)
-Previews shown to Franco before a stage is approved. `HookPreview.tsx`: the 001-nvidia hook with `HookReveal` and the digital noise (D-53); `hookTimeline.json` holds the frame of each line.
+Previews shown to Franco before a stage is approved. `HookPreview.tsx`: the 001-nvidia hook with `HookReveal` (D-53, D-54): white deformed bubble opening from the centre, words written in time with the voice, one digital grain per word; two compositions `HookPreview160` and `HookPreview150` (two candidate rates). `make_hook_timeline.py` writes `hookTimeline_<rate>.json` (audio `<rate>_hook_N.wav`) from the takes' faster-whisper word times. Audio in `public/preview/` (git-ignored).

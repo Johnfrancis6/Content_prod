@@ -1,0 +1,463 @@
+{
+ "_note": "001-nvidia hook, script v4 B01.01; scratch Qwen3-TTS takes (never published), 99 words in 39.47 s = 150 wpm; 0.6 s between lines; last 2.0 s = the silence of B01.02",
+ "fps": 30,
+ "total": 1365,
+ "lines": [
+  {
+   "text": "Early in 1996, a young chip company stopped selling its very first chip.",
+   "file": "150_hook_0.wav",
+   "from": 10,
+   "frames": 155,
+   "words": [
+    {
+     "w": "Early",
+     "at": 0
+    },
+    {
+     "w": "in",
+     "at": 11
+    },
+    {
+     "w": "1996,",
+     "at": 17
+    },
+    {
+     "w": "a",
+     "at": 55
+    },
+    {
+     "w": "young",
+     "at": 56
+    },
+    {
+     "w": "chip",
+     "at": 64
+    },
+    {
+     "w": "company",
+     "at": 71
+    },
+    {
+     "w": "stopped",
+     "at": 85
+    },
+    {
+     "w": "selling",
+     "at": 97
+    },
+    {
+     "w": "its",
+     "at": 110
+    },
+    {
+     "w": "very",
+     "at": 116
+    },
+    {
+     "w": "first",
+     "at": 127
+    },
+    {
+     "w": "chip.",
+     "at": 137
+    }
+   ]
+  },
+  {
+   "text": "That company was Nvidia.",
+   "file": "150_hook_1.wav",
+   "from": 183,
+   "frames": 58,
+   "words": [
+    {
+     "w": "That",
+     "at": 0
+    },
+    {
+     "w": "company",
+     "at": 11
+    },
+    {
+     "w": "was",
+     "at": 22
+    },
+    {
+     "w": "Nvidia.",
+     "at": 30
+    }
+   ]
+  },
+  {
+   "text": "Its own prospectus admits it lost money every year from its founding until late 1997.",
+   "file": "150_hook_2.wav",
+   "from": 259,
+   "frames": 184,
+   "words": [
+    {
+     "w": "Its",
+     "at": 0
+    },
+    {
+     "w": "own",
+     "at": 5
+    },
+    {
+     "w": "prospectus",
+     "at": 13
+    },
+    {
+     "w": "admits",
+     "at": 36
+    },
+    {
+     "w": "it",
+     "at": 47
+    },
+    {
+     "w": "lost",
+     "at": 55
+    },
+    {
+     "w": "money",
+     "at": 63
+    },
+    {
+     "w": "every",
+     "at": 73
+    },
+    {
+     "w": "year",
+     "at": 85
+    },
+    {
+     "w": "from",
+     "at": 92
+    },
+    {
+     "w": "its",
+     "at": 100
+    },
+    {
+     "w": "founding",
+     "at": 104
+    },
+    {
+     "w": "until",
+     "at": 118
+    },
+    {
+     "w": "late",
+     "at": 128
+    },
+    {
+     "w": "1997.",
+     "at": 138
+    }
+   ]
+  },
+  {
+   "text": "By the company's own later account, it came close to bankruptcy.",
+   "file": "150_hook_3.wav",
+   "from": 461,
+   "frames": 121,
+   "words": [
+    {
+     "w": "By",
+     "at": 0
+    },
+    {
+     "w": "the",
+     "at": 4
+    },
+    {
+     "w": "company's",
+     "at": 8
+    },
+    {
+     "w": "own",
+     "at": 22
+    },
+    {
+     "w": "later",
+     "at": 31
+    },
+    {
+     "w": "account,",
+     "at": 41
+    },
+    {
+     "w": "it",
+     "at": 68
+    },
+    {
+     "w": "came",
+     "at": 71
+    },
+    {
+     "w": "close",
+     "at": 77
+    },
+    {
+     "w": "to",
+     "at": 88
+    },
+    {
+     "w": "bankruptcy.",
+     "at": 95
+    }
+   ]
+  },
+  {
+   "text": "Now jump to fiscal 2026, when the same company brought in $215.9 billion in revenue.",
+   "file": "150_hook_4.wav",
+   "from": 600,
+   "frames": 223,
+   "words": [
+    {
+     "w": "Now",
+     "at": 0
+    },
+    {
+     "w": "jump",
+     "at": 7
+    },
+    {
+     "w": "to",
+     "at": 15
+    },
+    {
+     "w": "fiscal",
+     "at": 33
+    },
+    {
+     "w": "2026,",
+     "at": 33
+    },
+    {
+     "w": "when",
+     "at": 73
+    },
+    {
+     "w": "the",
+     "at": 79
+    },
+    {
+     "w": "same",
+     "at": 83
+    },
+    {
+     "w": "company",
+     "at": 92
+    },
+    {
+     "w": "brought",
+     "at": 106
+    },
+    {
+     "w": "in",
+     "at": 116
+    },
+    {
+     "w": "$215.9",
+     "at": 122
+    },
+    {
+     "w": "billion",
+     "at": 185
+    },
+    {
+     "w": "in",
+     "at": 195
+    },
+    {
+     "w": "revenue.",
+     "at": 206
+    }
+   ],
+   "accent": [
+    "$215.9",
+    "billion"
+   ]
+  },
+  {
+   "text": "So how did a graphics-chip start-up that nearly failed become the company the AI industry depends on?",
+   "file": "150_hook_5.wav",
+   "from": 841,
+   "frames": 189,
+   "words": [
+    {
+     "w": "So",
+     "at": 0
+    },
+    {
+     "w": "how",
+     "at": 7
+    },
+    {
+     "w": "did",
+     "at": 14
+    },
+    {
+     "w": "a",
+     "at": 20
+    },
+    {
+     "w": "graphics-chip",
+     "at": 28
+    },
+    {
+     "w": "start-up",
+     "at": 49
+    },
+    {
+     "w": "that",
+     "at": 68
+    },
+    {
+     "w": "nearly",
+     "at": 74
+    },
+    {
+     "w": "failed",
+     "at": 85
+    },
+    {
+     "w": "become",
+     "at": 101
+    },
+    {
+     "w": "the",
+     "at": 113
+    },
+    {
+     "w": "company",
+     "at": 119
+    },
+    {
+     "w": "the",
+     "at": 129
+    },
+    {
+     "w": "AI",
+     "at": 137
+    },
+    {
+     "w": "industry",
+     "at": 151
+    },
+    {
+     "w": "depends",
+     "at": 163
+    },
+    {
+     "w": "on?",
+     "at": 179
+    }
+   ]
+  },
+  {
+   "text": "We'll keep score the only way the paperwork allows: one bet at a time, on a ledger. And bet one is already marked lost.",
+   "file": "150_hook_6.wav",
+   "from": 1048,
+   "frames": 257,
+   "words": [
+    {
+     "w": "We'll",
+     "at": 0
+    },
+    {
+     "w": "keep",
+     "at": 7
+    },
+    {
+     "w": "score",
+     "at": 13
+    },
+    {
+     "w": "the",
+     "at": 25
+    },
+    {
+     "w": "only",
+     "at": 32
+    },
+    {
+     "w": "way",
+     "at": 41
+    },
+    {
+     "w": "the",
+     "at": 49
+    },
+    {
+     "w": "paperwork",
+     "at": 54
+    },
+    {
+     "w": "allows:",
+     "at": 67
+    },
+    {
+     "w": "one",
+     "at": 101
+    },
+    {
+     "w": "bet",
+     "at": 113
+    },
+    {
+     "w": "at",
+     "at": 118
+    },
+    {
+     "w": "a",
+     "at": 123
+    },
+    {
+     "w": "time,",
+     "at": 130
+    },
+    {
+     "w": "on",
+     "at": 146
+    },
+    {
+     "w": "a",
+     "at": 151
+    },
+    {
+     "w": "ledger.",
+     "at": 156
+    },
+    {
+     "w": "And",
+     "at": 183
+    },
+    {
+     "w": "bet",
+     "at": 185
+    },
+    {
+     "w": "one",
+     "at": 192
+    },
+    {
+     "w": "is",
+     "at": 202
+    },
+    {
+     "w": "already",
+     "at": 208
+    },
+    {
+     "w": "marked",
+     "at": 223
+    },
+    {
+     "w": "lost.",
+     "at": 235
+    }
+   ]
+  }
+ ]
+}
