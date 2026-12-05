@@ -28,7 +28,7 @@ SETS = [
     ("room", r"meeting room|corridor|office|school"), ("diner", r"diner"),
     ("street", r"road|street|diner sign|rigs"), ("workshop", r"workshop|bench"),
 ]
-DAY_AB = {"S06", "S07", "S10", "S11"}  # option AB: daylight sections (relief, overcast repair, strategy, growth)
+DAY_AB = {"S06", "S07", "S10", "S11"}  # option AB (D-58): daylight sections (relief, overcast repair, strategy, growth)
 
 
 def set_type(where):
@@ -42,7 +42,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--video", required=True)
     ap.add_argument("--timeline")
-    ap.add_argument("--look", default="A", choices=["A", "AB", "C"])
+    ap.add_argument("--look", choices=["A", "AB", "C"], help="default: the first word of colour_script.json > direction")
     ap.add_argument("--rules", default="system/config/script_rules.json")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
@@ -54,6 +54,7 @@ def main():
     facts = {f["id"]: f for f in fj["facts"]}
     sources = {x["id"]: x for x in fj["sources"]}
     wpm = json.loads(Path(a.rules).read_text())["wpm"]
+    look = a.look or (colour["direction"].split()[0] if colour["direction"].split()[0] in ("A", "AB", "C") else "A")
     tl = json.loads(Path(a.timeline).read_text()) if a.timeline else None
     t_lines = {l["id"]: l for l in tl["lines"]} if tl else {}
     t_blocks = {b["id"]: b for b in tl["blocks"]} if tl else {}
@@ -132,7 +133,7 @@ def main():
             nxt = next((c["year"] for c in blocks[i + 1:] if c["section"] == b["section"] and c["year"]), None)
             b["year"] = nxt or (blocks[i - 1]["year"] if i else None)
     # looks are resolved in TSX against cast/nvidia001.ts from the block's year and section
-    out = {"video": script["video"], "scriptVersion": script["version"], "fps": FPS, "look": a.look,
+    out = {"video": script["video"], "scriptVersion": script["version"], "fps": FPS, "look": look,
            "timing": "measured (table read)" if tl else f"estimated at {wpm} wpm + {GAP} s between lines",
            "total": blocks[-1]["to"], "moneyColour": colour["money_colour"], "blocks": blocks}
     Path(a.out).write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")

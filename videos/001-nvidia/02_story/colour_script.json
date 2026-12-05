@@ -1,7 +1,7 @@
 {
  "video": "001-nvidia",
- "direction": "A Lamp (default, D-43) until Franco's visual session for this video",
- "status": "draft",
+ "direction": "AB Lamp then daylight (Franco, D-58, 2026-12-05, image docs/previews/stage06_look_options.png): Lamp (A) for S01-S05, S08, S09, S12, S13; daylight with B's clean black line for S06, S07, S10, S11; amber figures everywhere (on a dark panel in daylight); code system/remotion/src/lib/look.ts",
+ "status": "franco_chosen",
  "base_palette": [
   "#243238",
   "#1a2428",
