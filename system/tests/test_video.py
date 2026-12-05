@@ -79,7 +79,7 @@ class FullVideoTests(unittest.TestCase):
             folder = valid_video(tmp)
             report = checks.validate_video(folder)
             self.assertEqual(report.errors, [])
-            self.assertEqual(len(report.checked), 21)
+            self.assertEqual(len(report.checked), 23)
 
     def test_hand_edited_script_json_is_refused(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -157,6 +157,59 @@ class BlockingCriteriaTests(unittest.TestCase):
             self.assertIn("S2", ids)                 # the example result is kept
             rc, out = cli_out("video", str(folder), "--write-evals")
             self.assertEqual(len(json.loads((folder / "evals.json").read_text())["results"]), len(doc["results"]))
+
+
+class ReelCriteriaTests(unittest.TestCase):
+    """T1r T2r (card 06): from storyreel.json and table_read.json, else T2r from script.json's estimate."""
+
+    def results(self, folder):
+        report = checks.validate_video(folder)
+        return report, {r["id"]: r for r in report.results}
+
+    def test_t1r_t2r_on_the_examples(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = valid_video(tmp)
+            report, r = self.results(folder)
+            self.assertEqual(report.errors, [])
+            self.assertEqual(r["T1r"]["value"], 1.0)          # the script example has one block, B02.03, with a still
+            self.assertTrue(r["T1r"]["pass"])
+            self.assertEqual(r["T2r"]["value"], 655.2)        # measured on the table read
+            self.assertTrue(r["T2r"]["pass"])
+            self.assertIn("measured on the table read", r["T2r"]["note"])
+            self.assertIn("script is now v7", r["T2r"]["note"])  # the example table read is of script v3
+
+    def test_t1r_counts_blocks_without_a_time_or_still(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = valid_video(tmp)
+            reel = json.loads((folder / "05_production/storyreel.json").read_text())
+            reel["blocks"][0]["to_s"] = reel["blocks"][0]["from_s"]
+            write(folder, "05_production/storyreel.json", reel)
+            _, r = self.results(folder)
+            self.assertEqual(r["T1r"]["value"], 0.0)
+            self.assertFalse(r["T1r"]["pass"])
+            self.assertEqual(r["T1r"]["evidence"], ["B02.03"])
+
+    def test_t2r_out_of_range_and_estimate_without_table_read(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = valid_video(tmp)
+            tr = json.loads((folder / "04_audio/table_read.json").read_text())
+            tr["running_time_s"] = 760.0
+            write(folder, "04_audio/table_read.json", tr)
+            _, r = self.results(folder)
+            self.assertFalse(r["T2r"]["pass"])
+            (folder / "04_audio/table_read.json").unlink()
+            _, r = self.results(folder)
+            self.assertIn("estimated from script.json", r["T2r"]["note"])
+            self.assertEqual(r["T2r"]["value"], json.loads((folder / "02_story/script.json").read_text())["stats"]["est_duration_s"])
+
+    def test_unknown_line_in_table_read_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = valid_video(tmp)
+            tr = json.loads((folder / "04_audio/table_read.json").read_text())
+            tr["lines"][0]["id"] = "L09.09.09"
+            write(folder, "04_audio/table_read.json", tr)
+            report, _ = self.results(folder)
+            self.assertIn("04_audio/table_read.json: $.lines[0].id: L09.09.09 is not in script.json", report.errors)
 
 
 if __name__ == "__main__":

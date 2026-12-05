@@ -15,8 +15,8 @@ Content_prod/ (Git)
     ├── 01_research/ facts.json · dossier.md · calc/ (A1) · counter_check.md (fact-check)
     ├── 02_story/ plan.md · script.md · script.json (A2) · ear_proposals.json (A4/A2) · colour_script.json (A3)
     ├── 03_cast/ cast.json (A2 story · A4 voice · A3 look) · voice_briefs.md (A4)
-    ├── 04_audio/ lines.json · blocks.json (A4)
-    ├── 05_production/ shots.json · assets.json · prompts/batch_NN.md (A3)
+    ├── 04_audio/ table_read.json (A4, stage 06) · lines.json · blocks.json (A4)
+    ├── 05_production/ storyreel.json (A3, stage 06) · shots.json · assets.json · prompts/batch_NN.md (A3)
     ├── 06_sound/ events.json (A3) · mix.json (A4)
     └── 07_publish/ clearance.json · publish.json · fingerprint.json · subtitles.srt (A5)
 Drive WhoseDime/videos/NNN-slug/: inbox/ · sources/ · cast/ · images/ · audio/{lines,blocks,table_read}/ ·
@@ -167,6 +167,27 @@ One entry per key fact (every `sensitive` fact + every fact of `central_question
 {"video": "001-example", "sample_rate": 48000, "blocks": [{"id": "B02.03", "file": "audio/blocks/B02.03.wav",
   "start": 131.200, "end": 158.940, "lines": [{"id": "L02.03.01", "start": 131.200, "end": 137.612}],
   "keywords": [{"text": "$9.3 billion", "line": "L02.03.01", "t": 135.480}], "lufs": -16.2, "gap_after_s": 0.6}]}
+```
+
+## `table_read.json` (A4) and `storyreel.json` (A3), stage 06
+The table read and the story reel live on Drive (scratch voices, never published); these two files are their record in Git.
+`table_read.json` is written by `system/sound/table_read.py --record`: every line placed on the timeline (takes trimmed at −45 dB, `gap_s` between lines, each block's D-40 silence after its last line) with Whisper's word match; `flags` lists the lines under `min_match`, each with a verdict (`spelling`: every word said, Whisper spells it otherwise; `misread`: a real gap; `remade`; `open`). **T2r** reads `running_time_s`.
+```json
+{"video": "001-example", "script_version": 3, "date": "2026-11-02", "takes": "audio/table_read/takes",
+ "mix": "audio/table_read/table_read.mp3", "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base", "voices": {"NARRATOR": "NARRATOR_sample.mp3"},
+ "gap_s": 0.5, "running_time_s": 655.2, "words": 1702, "min_match": 0.95, "lines_checked": 2, "lines_at_or_above_min": 1,
+ "flags": [{"id": "L02.03.02", "speaker": "NARRATOR", "match": 0.917, "heard": "The license was cheap.", "verdict": "spelling", "why": "licence/license"}],
+ "blocks": [{"id": "B02.03", "start": 131.2, "end": 140.4, "silence_s": 0}],
+ "lines": [{"id": "L02.03.01", "speaker": "NARRATOR", "start": 131.2, "end": 135.0, "match": 1.0, "heard": "The council voted."},
+  {"id": "L02.03.02", "speaker": "NARRATOR", "start": 135.5, "end": 140.4, "match": 0.917, "heard": "The license was cheap."}],
+ "scratch": "never published"}
+```
+`storyreel.json` is written by `system/remotion/src/reel/make_board.py`: one entry per block with its time on the reel and its still on the board. **T1r** = blocks of `script.json` with an entry whose `to_s` is after `from_s` and which has a still.
+```json
+{"video": "001-example", "version": 1, "script_version": 3, "look": "A", "timing": "measured (table read)",
+ "render": {"file": "storyreel/v1/story_reel_v1.mp4", "width": 960, "height": 540, "fps": 30, "seconds": 655.2, "size_bytes": 41000000, "render_s": 900, "date": "2026-11-02"},
+ "board": "storyreel/v1/board.html",
+ "blocks": [{"id": "B02.03", "from_s": 131.2, "to_s": 140.4, "still": "storyreel/v1/stills/B02.03.png", "set": "room", "sensitive": ["F012"]}]}
 ```
 
 ## `shots.json` (A3)

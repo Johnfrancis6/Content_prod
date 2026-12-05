@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/storyreel.schema.json",
+  "title": "05_production/storyreel.json (owner A3, stage 06): one story reel version, its render and its board",
+  "type": "object",
+  "required": ["video", "version", "script_version", "look", "timing", "render", "board", "blocks"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {"$ref": "common.schema.json#/$defs/videoId"},
+    "version": {"type": "integer", "minimum": 1},
+    "script_version": {"type": "integer", "minimum": 1},
+    "look": {"enum": ["A", "AB", "C"], "description": "colour_script.json > direction (D-43)"},
+    "timing": {"type": "string", "description": "'measured (table read)' or 'estimated at N wpm…'"},
+    "render": {"type": "object", "required": ["file", "width", "height", "seconds"], "additionalProperties": false,
+      "properties": {"file": {"$ref": "common.schema.json#/$defs/relPath"}, "width": {"type": "integer"}, "height": {"type": "integer"},
+        "fps": {"type": "integer"}, "seconds": {"type": "number", "minimum": 0}, "size_bytes": {"type": "integer", "minimum": 0},
+        "render_s": {"type": "number", "minimum": 0, "description": "measured wall time of the render"}, "date": {"$ref": "common.schema.json#/$defs/date"}}},
+    "board": {"$ref": "common.schema.json#/$defs/relPath", "description": "Drive path of the HTML board"},
+    "blocks": {"type": "array", "items": {"type": "object", "required": ["id", "from_s", "to_s", "still"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "common.schema.json#/$defs/blockId"}, "from_s": {"$ref": "common.schema.json#/$defs/seconds"},
+        "to_s": {"$ref": "common.schema.json#/$defs/seconds"}, "still": {"$ref": "common.schema.json#/$defs/relPath"},
+        "set": {"type": "string"}, "sensitive": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/factId"}}}}}
+  }
+}

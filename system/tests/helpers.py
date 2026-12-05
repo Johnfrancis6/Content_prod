@@ -13,7 +13,7 @@ from wdlib.paths import EVALUATION_MD, FORMATS_MD, REPO  # noqa: E402
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 # JSON examples of formats.md, in the order they appear (a new example must be added here: test fails otherwise).
 FORMATS_ORDER = ["facts", "script", "colour_script", "cast", "ear_proposals", "notes", "lines", "blocks",
-                 "shots", "assets", "events", "mix", "clearance", "state"]
+                 "table_read", "storyreel", "shots", "assets", "events", "mix", "clearance", "state"]
 
 
 def formats_examples():
@@ -34,7 +34,8 @@ def formats_script_md():
 
 FILES = {"facts": "01_research/facts.json", "script": "02_story/script.json", "colour_script": "02_story/colour_script.json",
          "cast": "03_cast/cast.json", "ear_proposals": "02_story/ear_proposals.json", "notes": "notes.json",
-         "lines": "04_audio/lines.json", "blocks": "04_audio/blocks.json", "shots": "05_production/shots.json",
+         "lines": "04_audio/lines.json", "blocks": "04_audio/blocks.json",
+         "table_read": "04_audio/table_read.json", "storyreel": "05_production/storyreel.json", "shots": "05_production/shots.json",
          "assets": "05_production/assets.json", "events": "06_sound/events.json", "mix": "06_sound/mix.json",
          "clearance": "07_publish/clearance.json", "publish": "07_publish/publish.json",
          "fingerprint": "07_publish/fingerprint.json", "state": "state.json", "validations": "validations.json",

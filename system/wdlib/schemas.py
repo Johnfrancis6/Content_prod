@@ -14,7 +14,8 @@ BASE = "https://whosedime.invalid/schemas/"
 FILE_KINDS = {
     "facts.json": "facts", "script.json": "script", "colour_script.json": "colour_script",
     "cast.json": "cast", "ear_proposals.json": "ear_proposals", "notes.json": "notes",
-    "lines.json": "lines", "blocks.json": "blocks", "shots.json": "shots", "assets.json": "assets",
+    "lines.json": "lines", "blocks.json": "blocks", "table_read.json": "table_read", "storyreel.json": "storyreel",
+    "shots.json": "shots", "assets.json": "assets",
     "events.json": "events", "mix.json": "mix", "clearance.json": "clearance", "publish.json": "publish",
     "fingerprint.json": "fingerprint", "state.json": "state", "validations.json": "validations",
     "media.json": "media", "evals.json": "evals", "narrator.json": "narrator", "licences.json": "licences",
@@ -26,7 +27,7 @@ VIDEO_LAYOUT = {
     "state.json": "", "notes.json": "", "validations.json": "", "media.json": "", "evals.json": "",
     "facts.json": "01_research", "script.json": "02_story", "ear_proposals.json": "02_story",
     "colour_script.json": "02_story", "cast.json": "03_cast", "lines.json": "04_audio", "blocks.json": "04_audio",
-    "shots.json": "05_production", "assets.json": "05_production", "events.json": "06_sound", "mix.json": "06_sound",
+    "table_read.json": "04_audio", "storyreel.json": "05_production", "shots.json": "05_production", "assets.json": "05_production", "events.json": "06_sound", "mix.json": "06_sound",
     "clearance.json": "07_publish", "publish.json": "07_publish", "fingerprint.json": "07_publish",
 }
 

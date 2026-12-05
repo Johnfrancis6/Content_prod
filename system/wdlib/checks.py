@@ -5,7 +5,7 @@ Three layers, all reported with the file and the JSON path or line number:
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
 3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
    plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 P7 (stage 03, plan.py), CA4 CA5 (stage 04, D-48)
-   and S2 S3 S4 S5 (stage 05, script_eval.py).
+   and S2 S3 S4 S5 (stage 05, script_eval.py), T1r T2r (stage 06, table_read.json and storyreel.json).
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -157,6 +157,7 @@ def validate_video(folder, gate=None):
     # 4. stage 03 and 05 criteria (non-blocking)
     _plan_criteria(folder, report)
     _script_criteria(report)
+    _reel_criteria(report)
     if gate:
         limit = stage_of(gate)
         for r in report.results:
@@ -272,6 +273,13 @@ def _links(folder, report):
             for j, l in enumerate(b["lines"]):
                 if l["end"] <= l["start"] or l["start"] < b["start"] - 1e-6 or l["end"] > b["end"] + 1e-6:
                     report.error("04_audio/blocks.json", f"$.blocks[{i}].lines[{j}]: times must sit inside the block, end after start")
+    # stage 06 records: every line and block they name is in script.json
+    for fname, folder_, key, known in (("table_read.json", "04_audio", "lines", line_ids), ("table_read.json", "04_audio", "blocks", block_ids),
+                                       ("storyreel.json", "05_production", "blocks", block_ids)):
+        if fname in d and script:
+            for i, x in enumerate(d[fname][key]):
+                if x["id"] not in known:
+                    report.error(f"{folder_}/{fname}", f"$.{key}[{i}].id: {x['id']} is not in script.json")
     shots = d.get("shots.json")
     if shots:
         assets = _ids(d.get("assets.json", []))
@@ -504,6 +512,32 @@ def _script_criteria(report):
         report.results.append(_result(cid, value, passed, version, note=f"{note}; at {script['stats']['wpm_used']} wpm"))
     value, passed, note, bad = _script.s5(script)
     report.results.append(_result("S5", value, passed, version, note=note, evidence=bad or None))
+
+
+def _reel_criteria(report):
+    """T1r T2r (stage card 06), from storyreel.json and table_read.json once they exist; never blocking (D-34)."""
+    d, script = report.docs, report.docs.get("script.json")
+    reel, tr = d.get("storyreel.json"), d.get("table_read.json")
+    if reel and script:
+        have = {b["id"] for b in reel["blocks"] if b["to_s"] > b["from_s"] and b.get("still")}
+        ids = [b["id"] for s in script["sections"] for b in s["blocks"]]
+        missing = [i for i in ids if i not in have]
+        value = round(1 - len(missing) / len(ids), 3) if ids else 0.0
+        report.results.append(_result("T1r", value, not missing, f"story reel v{reel['version']}",
+                                      note=f"{len(ids) - len(missing)} of {len(ids)} blocks of script v{script['version']}"
+                                      + ("" if reel["script_version"] == script["version"] else f"; the reel is built on script v{reel['script_version']}"),
+                                      evidence=missing or None))
+    lo, hi = (float(x) for x in re.findall(r"[0-9]+", registry()["T2r"]["threshold"])[:2])
+    if tr:
+        t = tr["running_time_s"]
+        stale = script and tr["script_version"] != script["version"]
+        report.results.append(_result("T2r", t, lo <= t <= hi, f"table read, script v{tr['script_version']}",
+                                      note=f"measured on the table read ({tr['date']}, scratch voices, {tr['gap_s']} s between lines, D-40 silences)"
+                                      + (f"; script is now v{script['version']}" if stale else "")))
+    elif script:
+        t = script["stats"]["est_duration_s"]
+        report.results.append(_result("T2r", t, lo <= t <= hi, f"script v{script['version']}",
+                                      note=f"estimated from script.json at {script['stats']['wpm_used']} wpm (no table read yet)"))
 
 
 def _rerun_calc(research_dir, fact):
