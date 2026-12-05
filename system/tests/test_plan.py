@@ -98,6 +98,17 @@ class PlanTests(unittest.TestCase):
             self.assertFalse(r["P6"]["pass"])           # no facts.json in the template: F012 unknown
             self.assertFalse(any(x["blocking"] for x in r.values() if x["id"].startswith("P")))
 
+    def test_ca1_not_due_before_casting(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = template_copy(tmp)
+            write(folder, "03_cast/cast.json", {"video": "001-example", "characters": [
+                {"id": "CH01", "label": "the driver", "story": {"archetype": "a", "temperament": "b", "real_person": False}}]})
+            r = {x["id"]: x for x in checks.validate_video(folder, gate="03").results}
+            self.assertIsNone(r["CA1"]["pass"])
+            self.assertIn("not due yet", r["CA1"]["note"])
+            r = {x["id"]: x for x in checks.validate_video(folder, gate="04").results}
+            self.assertFalse(r["CA1"]["pass"])
+
 
 if __name__ == "__main__":
     unittest.main()

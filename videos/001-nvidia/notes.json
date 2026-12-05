@@ -222,7 +222,10 @@
   "problem": "The hook's only evidence of 'nearly failed' is Nvidia's own telling (F006); the documented losses (F009, F010) first appear in S03.",
   "effect": "In the first 15 s the viewer takes the near-bankruptcy as an established fact, or, if the attribution is heard, doubts the premise of the whole video.",
   "suspected_cause": "The central question presupposes the near-failure, and the hook was built on the most dramatic source rather than on the documented one.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "S01 beats and Shape > hook: the documented losses of the prospectus (F009) now come before the attributed near-death (F006), which stays attributed.",
+  "evidence": "plan.md v2 (commit after cf18d85)",
+  "closed_by": "A2"
  },
  {
   "id": "N0016",
@@ -234,7 +237,10 @@
   "problem": "Bet three is opened in S05 as research spending kept up in the 2008 crisis, then scored in S06 as the CUDA bet, which Nvidia dates to 2007 (F062); the S05 relaunch says part of that spending went into CUDA.",
   "effect": "The viewer cannot say what bet three was, the timeline jumps back a year, and the viewer believes the crisis-year spending funded CUDA, which no fact says.",
   "suspected_cause": "Two decisions (keep spending, put CUDA in every chip) share one ledger line, and the relaunch links them to bridge S05 and S06.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Bet three is the CUDA decision only, opened at the start of S05 at its own date (2007, Nvidia's telling, F062) and scored in S06; the crisis-year research figure (F057) stays a fact with the note that no fact says how much went to CUDA; the S05 relaunch no longer links them; three-sentence story reordered.",
+  "evidence": "plan.md v2 (commit after cf18d85)",
+  "closed_by": "A2"
  },
  {
   "id": "N0017",
@@ -246,7 +252,10 @@
   "problem": "S09 carries nine spoken figures in about 70 s: four yearly revenues, a multiple, net income, a market value, two headcounts.",
   "effect": "The boom turns into a list; the viewer keeps none of the figures and feels the section as a slowdown just before the twist.",
   "suspected_cause": "Every boom figure of the dossier is in one section, and the growth curve is not used to carry part of them without speech.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "S09 speaks four figures (F042, F045, F051, F058); the two middle years and net income are on the curve only; headcount cut; S09 shortened to 65 s.",
+  "evidence": "plan.md v2 (commit after cf18d85)",
+  "closed_by": "A2"
  },
  {
   "id": "N0018",
@@ -258,7 +267,10 @@
   "problem": "In S10 the archetype CH03 speaks as 'the big buyer' of fiscal 2026, in the scene built on the filing's unnamed 22 % customer (F053).",
   "effect": "Viewers will put a real company's name on him and hear invented lines as that company's words.",
   "suspected_cause": "An archetype is placed inside a disclosure about one real, identifiable (if unnamed) customer instead of a generic situation.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "CH03 no longer speaks in S10: silent, faceless, at the end of a long table; the filing speaks (F053). cast.json CH03 lines 4 → 3.",
+  "evidence": "plan.md v2 (commit after cf18d85); 03_cast/cast.json",
+  "closed_by": "A2"
  },
  {
   "id": "N0019",
@@ -270,7 +282,10 @@
   "problem": "CH02 appears as a lab student in the 2012 AlexNet beat, in a night lab with one screen.",
   "effect": "Some viewers will take the student for one of the paper's authors, real people, despite the reconstruction flag.",
   "suspected_cause": "The scene stages the training itself rather than a reader of the result.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "CH02 reads the published paper in a library after the fact, never in the lab, never one of the authors; colour script S06 light updated.",
+  "evidence": "plan.md v2 (commit after cf18d85); colour_script.json S06",
+  "closed_by": "A2"
  },
  {
   "id": "N0020",
@@ -282,7 +297,10 @@
   "problem": "S08 and S09 both rest on a data-center set (corridor, then hall); the change from strategy to boom is carried by light only.",
   "effect": "Two sections in a row look alike; the turn into the boom, the video's biggest payoff before the twist, is not felt.",
   "suspected_cause": "The data-center hall is the only place the plan found for the modern period, and it is spent before the boom.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "S08 uses a coded network map on a blueprint board in the workshop; the data-center hall is first seen in S09; colour script S08 light updated.",
+  "evidence": "plan.md v2 (commit after cf18d85); colour_script.json S08",
+  "closed_by": "A3"
  },
  {
   "id": "N0021",
@@ -294,7 +312,10 @@
   "problem": "S11 has 30 s for the answer to the central question, the interpretation flag, the open coin and the cut-off card.",
   "effect": "The answer is rushed: the viewer leaves with the dependency twist of S10 but without the three-step answer the hook promised.",
   "suspected_cause": "The twist of S10 and the payoff of S11 compete for the last 90 s, and the runtime target pulled the ending short.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "S11 lengthened to 45 s (11:00–11:45) by taking 5 s from S09 and moving S10 back 5 s; planned runtime 705 s.",
+  "evidence": "plan.md v2 (commit after cf18d85)",
+  "closed_by": "A2"
  },
  {
   "id": "N0022",
@@ -306,6 +327,8 @@
   "problem": "The first title idea states 'almost ended Nvidia' flatly, while the plan attributes the near-death to Nvidia's own telling (F006).",
   "effect": "A viewer who reads only the title takes the near-death as documented; the packaging overstates the video (J-U).",
   "suspected_cause": "A title compresses an attributed claim into a statement.",
-  "status": "open"
+  "status": "refused",
+  "closed_by": "A2",
+  "reason": "The title is Franco's choice at V1 (D-04), and the plan already flags it next to the title idea. The documented losses (F009, F010) and the dropped products (F004, F005) support 'almost ended' in substance; the attribution of the near-bankruptcy (F006) is carried by the video. The alternative title makes no such claim. Franco chooses at V1."
  }
 ]

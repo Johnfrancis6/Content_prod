@@ -67,7 +67,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "version": "facts v2"
   },
   {
@@ -77,7 +77,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "version": "facts v2"
   },
   {
@@ -87,7 +87,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "version": "facts v2"
   },
   {
@@ -97,7 +97,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "version": "facts v2"
   },
   {
@@ -107,7 +107,17 @@
    "threshold": "0 reads",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-04"
+   "date": "2026-12-05"
+  },
+  {
+   "id": "CA1",
+   "stage": "04",
+   "value": 0.0,
+   "threshold": "100 %",
+   "pass": null,
+   "method": "auto",
+   "date": "2026-12-05",
+   "note": "incomplete: CH01, CH02, CH03, CH04; not locked yet: CH01, CH02, CH03, CH04; casting not due yet (stage 04)"
   },
   {
    "id": "T4r",
@@ -116,7 +126,55 @@
    "threshold": "0",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-04"
+   "date": "2026-12-05"
+  },
+  {
+   "id": "P1",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "P2",
+   "stage": "03",
+   "value": null,
+   "threshold": "≥ 3 of 8 (information only, D-13)",
+   "pass": null,
+   "method": "auto",
+   "date": "2026-12-05",
+   "note": "no earlier video in channel/fingerprints.jsonl"
+  },
+  {
+   "id": "P4",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "≥ 3 notes, 100 % in that form",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "note": "8 notes, 8 as problem → effect → cause"
+  },
+  {
+   "id": "P5",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "P6",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "note": "cut-off 2026-07-26"
   }
  ]
 }

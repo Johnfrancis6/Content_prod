@@ -19,7 +19,7 @@
    "id": "CH02",
    "label": "the card buyer",
    "story": {
-    "archetype": "everyman who buys Nvidia cards across the decades: gamer, laptop owner, lab student, crypto miner (one face, four outfits)",
+    "archetype": "everyman who buys Nvidia cards across the decades: gamer, laptop owner, student reading the AlexNet paper, crypto miner (one face, four outfits)",
     "temperament": "curious, practical, self-mocking; the viewer's stand-in",
     "real_person": false,
     "lines": 6,
@@ -34,10 +34,10 @@
    "id": "CH03",
    "label": "the customer who matters too much",
    "story": {
-    "archetype": "purchasing manager of the buyer a supplier cannot lose: the board maker of 1995, then the unnamed big buyer of 2026 (never named in dialogue)",
+    "archetype": "purchasing manager of the buyer a supplier cannot lose: speaks as the board maker of 1995; seen silent and faceless as the unnamed big buyer of 2026",
     "temperament": "calm, polite, fully aware of his leverage",
     "real_person": false,
-    "lines": 4,
+    "lines": 3,
     "tones_used": [
      "calm",
      "irony"

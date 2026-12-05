@@ -361,7 +361,12 @@ def _blocking(folder, report, gate):
             note.append(f"incomplete: {', '.join(incomplete)}")
         if unlocked:
             note.append(f"not locked yet: {', '.join(unlocked)}")
-        res.append(_result("CA1", round(1 - len(incomplete) / n, 3), not bad, note="; ".join(note) or None))
+        # Before casting (stage 03 writes the story drafts only), an incomplete cast is not yet due: recorded, pass null.
+        due = (stage_of(gate) >= "04") if gate is not None else (folder / "02_story" / "script.md").exists()
+        if not due and incomplete:
+            note.append("casting not due yet (stage 04)")
+        res.append(_result("CA1", round(1 - len(incomplete) / n, 3), (not bad) if (due or not bad) else None,
+                           note="; ".join(note) or None))
     if (folder / "02_story" / "script.md").exists():
         s1 = [e for e in report.script_errors if e.code == "S1"]
         version = f"script v{d['script.json']['version']}" if "script.json" in d else None
