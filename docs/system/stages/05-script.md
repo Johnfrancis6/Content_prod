@@ -14,7 +14,7 @@ Write the master file `script.md`, write for the ear, and fold in A4's ear propo
 
 ## Tools
 The `script.md` → `script.json` converter, and the automatic fact check (`wd-validate`). Both run on every version.
-- `wd-validate video` computes S2–S5 from `script.json` (`system/wdlib/script_eval.py`), at the rate basis A4 sets in `system/config/script_rules.json` (D-52; 190 wpm measured on Qwen3-TTS, 2026-12-05).
+- `wd-validate video` computes S2–S5 from `script.json` (`system/wdlib/script_eval.py`), at the rate basis A4 sets in `system/config/script_rules.json` (D-52, D-56; 160 wpm chosen by Franco by ear on 2026-12-05, measured with 0.5 s between lines; was 190 speech only).
 - A4 measures the rate on the voice samples and on Qwen (transcription to confirm the text, then words ÷ seconds) before A2 writes; A2 writes to the word budget that gives 10–12 min at that rate.
 
 ## Prohibited

@@ -734,10 +734,10 @@
   "problem": "The narrator says 'Later that year, Huang presented the GeForce 256' [F078], and beat L06.02.01 shows Huang on a stage in 1999. F078 (SRC32, Nvidia blog, re-read in full on 2026-12-05) says only that the GeForce 256 'was introduced as the world's first GPU'; no fact says Huang presented it, or where.",
   "effect": "An unsourced claim about a real person is spoken as fact, and a real person is drawn in a situation no fact documents (D-48 b). S1 cannot catch it because the sentence holds no figure.",
   "suspected_cause": "The plan v3 beat 'on a stage in 1999, Huang presents the GeForce 256 [F078]' was carried into the script without checking the fact's wording. Fix belongs to A2 (e.g. 'Later that year, Nvidia released the GeForce 256, what it called…') with A3 (stage without Huang), or to A1 if a source for Huang's launch is found.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "A2, script v5: 'Later that year, Nvidia released the GeForce 256, what it called \"the world's first GPU\" [F078].' B06.02 no longer shows Huang: who = NARRATOR, CH14; caption card 'GeForce 256, 1999'; beat = a card turning under a spotlight on an empty stage, no presenter. cast.json CH05 silent_scenes no longer lists the S06 stage.",
+  "evidence": "script.json v5 L06.02.01, B06.02",
+  "closed_by": "A2"
  },
  {
   "id": "N0050",
@@ -749,10 +749,10 @@
   "problem": "The new calm breath B05.02 is 'The journey to Japan' (a plane window, then a Japanese street) and B05.03 is set in 'a quiet office in Japan'. No fact places the Sega meeting in Japan: F069 notes that other outlets call Irimajiri head of Sega of America at the time, and SRC24 (re-read 2026-12-05) gives no place or year for the meeting.",
   "effect": "The viewer sees Huang travel to Japan and reads it as documented; the breath puts a real person's trip in the story that no source records (wd-production: a breath never puts a real person in an undocumented situation), and the same uncertainty that keeps the year off screen (N0023) is ignored for the place.",
   "suspected_cause": "The plan's picture 'Gemini quiet office in Japan' (approved with plan v3) was never tied to a fact, and v4 built the D-53 journey on it. Suggested to A2/A3: keep the breath but make it place-neutral (a plane over the sea, then a quiet street, no Japanese markers), or ask A1 for the meeting's place. The plan picture is Franco's approved choice: he decides.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "A2, script v5: the breath B05.02 is now 'The wait' (an empty corridor outside a closed door, no people, a clock and distant footsteps); B05.03's where is 'a quiet office, two cups on a low table, no logo, nothing that names a city'. No line, picture or sound places the meeting in a country. plan.md v4 still says 'Japanese office' in its picture list (approved plan, left as written): script.md's where wins at stage 08.",
+  "evidence": "script.json v5 B05.02, B05.03",
+  "closed_by": "A2"
  },
  {
   "id": "N0051",
@@ -764,10 +764,10 @@
   "problem": "'In other words, the company had spent far more than it had ever earned' [F010]. F010 is an accumulated deficit of about $17.1 million; no fact gives the cumulative revenue, so 'far more' is not supported, and 'earned' can be heard as revenue.",
   "effect": "The paraphrase overstates the fact it explains.",
   "suspected_cause": "A plain-English gloss of 'accumulated deficit' went one step past the figure. Suggested: 'In other words, its losses still outweighed every profit it had ever made.'",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "A2, script v5: 'In other words, its losses still outweighed every profit it had ever made [F010].' (the validator's wording).",
+  "evidence": "script.json v5 L04.02.06",
+  "closed_by": "A2"
  },
  {
   "id": "N0052",
@@ -779,10 +779,10 @@
   "problem": "'from 2007 it put a feature called CUDA into every chip it made' (and 'kept CUDA in every chip', ledger 'CUDA in every chip'). F062 says 'all the company's GPUs'; Nvidia also made other chips.",
   "effect": "A small overstatement of an Nvidia-told fact, repeated three times.",
   "suspected_cause": "Shortening 'GPU' to 'chip'. Suggested: 'every graphics chip it made'.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "A2, script v5: 'every graphics chip' in both lines and in the ledger beat ('Bet 3: CUDA in every graphics chip').",
+  "evidence": "script.json v5 L07.01.01, L13.03.03, beat L07.01.01",
+  "closed_by": "A2"
  },
  {
   "id": "N0053",
@@ -794,10 +794,10 @@
   "problem": "'They were there to mark a new partnership between their companies' [F071]. F071 and SRC24 call Irimajiri Sega's former president; the partnership is between Nvidia and Sega.",
   "effect": "The line implies Irimajiri still runs or represents Sega in 2026.",
   "suspected_cause": "'their companies' written for brevity. Suggested: 'a new partnership between Nvidia and Sega'.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "A2, script v5: 'They were there to mark a new partnership between Nvidia and Sega [F071].'",
+  "evidence": "script.json v5 L13.02.02",
+  "closed_by": "A2"
  },
  {
   "id": "N0054",
@@ -809,10 +809,10 @@
   "problem": "Huang's lesson [F007] (said at NTU in 2023) is read right after the two lines about the July 2026 arcade stage, with no time marker.",
   "effect": "The ear places the quote at the arcade, an event where no source records those words.",
   "suspected_cause": "The quote was moved to S13 (N0031) without its date. Suggested: 'Huang's lesson from that first bet, as he put it in 2023: …'.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "A2, script v5: 'Huang's lesson from that first bet, as he put it in 2023: …' [F007]; the date is spoken before the quote.",
+  "evidence": "script.json v5 L13.02.03",
+  "closed_by": "A2"
  },
  {
   "id": "N0055",
@@ -824,10 +824,10 @@
   "problem": "'In March 2024, Huang, in his black leather jacket, introduced … Blackwell' [F065] [F076]. F065 documents the jacket as 'his signature' (Nvidia, 2023); no fact says what he wore at GTC 2024.",
   "effect": "A small detail is spoken as a fact of that day; low risk, but the channel's rule is one claim, one fact.",
   "suspected_cause": "The identifying attribute for the drawing (D-50) slipped into the narration. Suggested: 'in his signature black leather jacket', or keep the jacket on screen only.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "A2, script v5: 'In March 2024, Huang introduced a new platform called Blackwell [F076].' The jacket stays on screen only (cast.json CH05 look, F065 'signature').",
+  "evidence": "script.json v5 L11.02.01",
+  "closed_by": "A2"
  },
  {
   "id": "N0056",
@@ -839,10 +839,10 @@
   "problem": "Spoken names missing from the lexicon: Huang, Jensen, Sega, Qualcomm, DeepSeek, Blackwell, Denny's (27 entries; script v4 speaks all seven).",
   "effect": "TTS may misread them at stage 07; Huang is the most frequent name of the video.",
   "suspected_cause": "EP016 listed chip and person names but not company and product names. Measured here: the 7 Qwen hook takes read 'Nvidia' correctly (Whisper small.en, 2026-12-05).",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "Seven entries added to channel/lexicon.tsv (session 05d): Huang HWAHNG, Jensen JEN-sun, Sega SAY-guh, Qualcomm KWAL-kom, DeepSeek DEEP-seek, Blackwell BLACK-well, Denny's DEN-eez, each with its fact id.",
+  "evidence": "channel/lexicon.tsv (34 entries). Also measured 2026-12-05: in the S08 rate passage Whisper heard 'GTS 580s' for 'GTX 580s' in both runs; the existing entry 'G T X five-eighties' covers it at stage 07.",
+  "closed_by": "A4"
  },
  {
   "id": "N0057",
@@ -854,10 +854,10 @@
   "problem": "The rate basis is clear (method, date, measured vs assumed in `_wpm_status`, STATE and wd-sound), but not repeatable exactly: the 3 Qwen passages (46, 50, 41 words) are not named by line id and their takes are not on Drive; `narrator.json` holds `wpm_measured` 191.7 with no method or date beside it, and its voice brief still says 'about 150 wpm, assumed until T1'. New measurement (2026-12-05, this session): the 7 Qwen hook takes read 99 words in 33.68 s = 176 wpm (142–198); laid end to end with 0.3 s gaps the hook ends at 35.9 s (estimate at 190 wpm: 31.3 s; threshold 40 s).",
   "effect": "A later re-measure at stage 07 cannot reproduce the 191.7 figure; short lines and lines with a figure run slower than the basis, so the estimated runtime may be a little short.",
   "suspected_cause": "The measurement was recorded as a result, not as a reproducible test. Suggested: list the passage line ids in `_wpm_status`, keep the takes on Drive, add the method beside `wpm_measured`, and update the brief's '150 wpm assumed'.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "Rate test redone so it can be repeated (session 05d): passage named by line ids (L08.02.01-L08.03.01, 108 words), reference sha256, seed 1234 and model in takes.json; takes, passages and rate JSON on Drive videos/001-nvidia/previews/rate_05d/; tools system/sound/qwen_takes.py and rate_check.py; rate definition written (script words / (speech + 0.5 s between lines)). Franco chose 160 wpm by ear (D-56); script_rules.json _wpm_status and narrator.json (wpm_measured 162.9, brief no longer says 150 assumed) carry method and date. narrator.json's schema has no method field, so the method sits in the brief text and in videos/001-nvidia/04_audio/rate_test_05d.md.",
+  "evidence": "Measured 2026-12-05: reference as recorded 181.1 wpm speech only, 162.9 with 0.5 s gaps; reference slowed 0.85: 157.8 / 143.8; hook previews re-measured with the same definition: 167.4 (too fast, D-54), 146.3, 137.9.",
+  "closed_by": "A4"
  },
  {
   "id": "N0058",

@@ -5,6 +5,6 @@
   "forbidden_phrases": ["you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button", "in today's video", "without further ado", "buckle up"],
   "number_words": ["million", "billion", "trillion", "percent", "per cent"],
   "_number_words_status": "starting point: words that make a sentence count as a figure even without digits (S1)",
-  "wpm": 190,
-  "_wpm_status": "measured 2026-12-05 by A4 (D-52): Qwen3-TTS 1.7B Base, ICL clone of the narrator sample, 3 script passages, 137 words in 42.9 s = 191.7 wpm (173–211), rounded down to 190; ElevenLabs samples 173–200 wpm (narrator 180). Re-measure at stage 07 on the final takes (VO criteria)"
+  "wpm": 160,
+  "_wpm_status": "chosen by Franco by ear 2026-12-05 (D-56, session 05d) among 170/160/150/140 wpm candidates of one passage (script v4 L08.02.01-L08.03.01, 108 words); definition: script words / (speech + 0.5 s between lines) x 60, i.e. what est_duration_s assumes. Measured the same day: Qwen3-TTS 1.7B Base cloning the narrator sample as recorded = 162.9 wpm with 0.5 s gaps (181.1 speech only), so 160 is reached natively; with the sample slowed (atempo 0.85) = 143.8. Was 190 (speech only inside 41-50-word takes, session 05). Method and takes: videos/001-nvidia/04_audio/rate_test_05d.md, Drive previews/rate_05d/. Re-measure at stage 07 on the final takes (VO criteria)"
 }

@@ -65,7 +65,7 @@
  },
  {
   "id": "EP008",
-  "line": "L07.03.04",
+  "line": "L07.03.03",
   "issue": "two revenue figures in consecutive sentences are hard to compare by ear",
   "proposal": "Say the drop as one concrete share ('about a sixth less')",
   "decision": "refused",
@@ -103,7 +103,7 @@
  },
  {
   "id": "EP012",
-  "line": "L12.02.03",
+  "line": "L12.02.02",
   "issue": "27 words; the chip name, the rule and the charge in one breath",
   "proposal": "Split: the rule hits the H20, then the charge",
   "decision": "accepted",
@@ -121,7 +121,7 @@
  },
  {
   "id": "EP014",
-  "line": "L13.03.05",
+  "line": "L11.01.05",
   "issue": "the definition of a data center sits inside the sentence that carries the figure (22 words); also 'data centers brought in' makes the buildings the payer",
   "proposal": "Define data centers in their own sentence, then 'selling to them brought in 89.7 %'",
   "decision": "accepted",
@@ -130,7 +130,7 @@
  },
  {
   "id": "EP015",
-  "line": "L10.02.03",
+  "line": "L10.02.02",
   "issue": "'four to nothing' may be read by TTS as a score",
   "proposal": "Write 'four votes to none'",
   "decision": "accepted_modified",
@@ -150,7 +150,7 @@
  },
  {
   "id": "EP017",
-  "line": "L03.02.07",
+  "line": "L03.02.06",
   "issue": "CH03's 'I surely hope so' is the only regional turn of phrase; it fits his brief (soft Southern) but may sound like a put-on next to the plain lines",
   "proposal": "Keep or plain 'I hope so'",
   "decision": "refused",

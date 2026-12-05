@@ -1,6 +1,6 @@
 {
  "video": "001-nvidia",
- "version": 4,
+ "version": 5,
  "locked": false,
  "sections": [
   {
@@ -87,12 +87,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Its own prospectus admits it lost money every year from its founding until late 1997.",
+       "text": "Its own prospectus admits it lost money every year until late 1997.",
        "facts": [
         "F009"
        ],
        "keywords": [],
-       "words": 15
+       "words": 12
       },
       {
        "id": "L01.01.04",
@@ -139,10 +139,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": true,
-       "text": "We'll keep score the only way the paperwork allows: one bet at a time, on a ledger. And bet one is already marked lost.",
+       "text": "We'll keep score the way the paperwork allows: one bet at a time. And bet one is already lost.",
        "facts": [],
        "keywords": [],
-       "words": 24
+       "words": 19
       }
      ]
     },
@@ -227,7 +227,7 @@
        "action": "young Huang, silent, mops a bathroom floor"
       },
       {
-       "line": "L02.02.06",
+       "line": "L02.02.05",
        "action": "the voice is a memory over the empty corridor; nobody moves their lips"
       }
      ],
@@ -251,19 +251,6 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "His family had sent him there with his brother.",
-       "facts": [
-        "F067"
-       ],
-       "keywords": [],
-       "words": 9
-      },
-      {
-       "id": "L02.02.03",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
        "text": "His name was Jensen Huang, and the school gave him the bathrooms to clean.",
        "facts": [
         "F067"
@@ -272,31 +259,31 @@
        "words": 14
       },
       {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not the start you'd expect.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
        "id": "L02.02.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Not the start you'd expect for the man who would run the company the AI industry depends on.",
-       "facts": [],
-       "keywords": [],
-       "words": 18
-      },
-      {
-       "id": "L02.02.05",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Decades later, he told NPR what he remembered about the other boys.",
+       "text": "Decades later, he told NPR about the other boys.",
        "facts": [
         "F068"
        ],
        "keywords": [],
-       "words": 12
+       "words": 9
       },
       {
-       "id": "L02.02.06",
+       "id": "L02.02.05",
        "speaker": "CH05",
        "tone": "calm",
        "thought": false,
@@ -364,7 +351,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "He grew up to work in chips, at AMD and at LSI Logic.",
+       "text": "Years later, he was working in chips, at AMD and at LSI Logic.",
        "facts": [
         "F066"
        ],
@@ -377,12 +364,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": true,
-       "text": "Then in 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem.",
+       "text": "In 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem.",
        "facts": [
         "F064"
        ],
        "keywords": [],
-       "words": 21
+       "words": 20
       },
       {
        "id": "L02.04.03",
@@ -403,10 +390,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "It's the first room of this story. And nearly every room after it turns on the same question: who will actually use the chip?",
+       "text": "Nearly every room after this one turns on the same question: who will actually use the chip?",
        "facts": [],
        "keywords": [],
-       "words": 24
+       "words": 17
       }
      ]
     }
@@ -448,12 +435,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The three of them founded Nvidia that April, with Huang as chief executive from day one.",
+       "text": "The three founded Nvidia that April, with Huang as chief executive.",
        "facts": [
         "F002"
        ],
        "keywords": [],
-       "words": 16
+       "words": 11
       },
       {
        "id": "L03.01.02",
@@ -520,7 +507,7 @@
        "action": "CH01 turns the board under the lamp for CH03"
       },
       {
-       "line": "L03.02.05",
+       "line": "L03.02.04",
        "action": "CH03 taps the board, gently"
       }
      ],
@@ -531,10 +518,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Look at it. Every part of this board was designed in this room.",
+       "text": "Look at it. Every part designed in this room.",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 9
       },
       {
        "id": "L03.02.02",
@@ -571,17 +558,6 @@
       },
       {
        "id": "L03.02.05",
-       "speaker": "CH03",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Just remember who buys every one of these boards.",
-       "facts": [],
-       "keywords": [],
-       "words": 9
-      },
-      {
-       "id": "L03.02.06",
        "speaker": "CH01",
        "tone": "tension",
        "thought": false,
@@ -592,7 +568,7 @@
        "words": 11
       },
       {
-       "id": "L03.02.07",
+       "id": "L03.02.06",
        "speaker": "CH03",
        "tone": "irony",
        "thought": false,
@@ -655,10 +631,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "And Nvidia had bet everything on its own standard. So what happens when the industry picks somebody else's?",
+       "text": "So what happens when the industry picks somebody else's standard?",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 10
       }
      ]
     }
@@ -694,7 +670,7 @@
        "action": "CH01 lays the sheet on the table without a word"
       },
       {
-       "line": "L04.01.08",
+       "line": "L04.01.06",
        "action": "CH11 pushes the sheet back across the table"
       }
      ],
@@ -735,28 +711,6 @@
       {
        "id": "L04.01.04",
        "speaker": "CH11",
-       "tone": "tension",
-       "thought": false,
-       "relaunch": false,
-       "text": "All of them?",
-       "facts": [],
-       "keywords": [],
-       "words": 3
-      },
-      {
-       "id": "L04.01.05",
-       "speaker": "CH01",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The big names set the rules now. Everyone follows.",
-       "facts": [],
-       "keywords": [],
-       "words": 9
-      },
-      {
-       "id": "L04.01.06",
-       "speaker": "CH11",
        "tone": "question",
        "thought": false,
        "relaunch": false,
@@ -766,7 +720,7 @@
        "words": 9
       },
       {
-       "id": "L04.01.07",
+       "id": "L04.01.05",
        "speaker": "CH01",
        "tone": "tension",
        "thought": false,
@@ -777,7 +731,7 @@
        "words": 3
       },
       {
-       "id": "L04.01.08",
+       "id": "L04.01.06",
        "speaker": "CH11",
        "tone": "calm",
        "thought": false,
@@ -831,10 +785,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A standard is the shared language games are written in. Pick the wrong one, and nobody writes for your chip.",
+       "text": "A standard is the shared language games are written in. Pick the wrong one, and nobody writes for you.",
        "facts": [],
        "keywords": [],
-       "words": 20
+       "words": 19
       },
       {
        "id": "L04.02.03",
@@ -842,12 +796,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "As the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed, and stopped in early 1996.",
+       "text": "As the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed.",
        "facts": [
         "F004"
        ],
        "keywords": [],
-       "words": 18
+       "words": 13
       },
       {
        "id": "L04.02.04",
@@ -855,28 +809,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Nvidia also dropped its next chip, the NV2, built for a game console.",
+       "text": "It also dropped its next chip, built for a game console, and started one for the ordinary PC.",
        "facts": [
         "F005"
        ],
        "keywords": [],
-       "words": 13
+       "words": 18
       },
       {
        "id": "L04.02.05",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "It started on a chip for the ordinary PC instead.",
-       "facts": [
-        "F005"
-       ],
-       "keywords": [],
-       "words": 10
-      },
-      {
-       "id": "L04.02.06",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -891,17 +832,17 @@
        "words": 14
       },
       {
-       "id": "L04.02.07",
+       "id": "L04.02.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In other words, the company had spent far more than it had ever earned.",
+       "text": "In other words, its losses still outweighed every profit it had ever made.",
        "facts": [
         "F010"
        ],
        "keywords": [],
-       "words": 14
+       "words": 13
       }
      ]
     },
@@ -1016,24 +957,24 @@
     },
     {
      "id": "B05.02",
-     "context": "The journey to Japan",
-     "where": "a plane window over the sea, then a quiet street of low houses, no people",
+     "context": "The wait",
+     "where": "an empty corridor outside a closed door, late-afternoon light, a bench, no people",
      "who": [
       "NARRATOR"
      ],
-     "intent": "the viewer travels with the stakes before the meeting (calm breath, D-53)",
+     "intent": "the viewer waits with the stakes before the meeting (calm breath, D-53; place-neutral, no fact says where the meeting was, N0050)",
      "recon": false,
      "hook": false,
      "silence_s": 3.5,
      "sound": [
-      "a soft cabin hum, then a quiet street"
+      "a clock in an empty corridor, distant footsteps"
      ],
      "lines": []
     },
     {
      "id": "B05.03",
      "context": "The low table",
-     "where": "a quiet office in Japan, two cups on a low table, no logo",
+     "where": "a quiet office, two cups on a low table, no logo, nothing that names a city",
      "who": [
       "NARRATOR",
       "CH05",
@@ -1072,12 +1013,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The customer Nvidia had let down was Sega, and the man across the table was a Sega executive, Shoichiro Irimajiri.",
+       "text": "The customer was Sega. Across the table sat a Sega executive, Shoichiro Irimajiri.",
        "facts": [
         "F069"
        ],
        "keywords": [],
-       "words": 20
+       "words": 13
       },
       {
        "id": "L05.03.02",
@@ -1085,12 +1026,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "What was said there, we only know from Huang himself, years later, as quoted by Video Games Chronicle.",
+       "text": "What was said, we only know from Huang himself, years later.",
        "facts": [
         "F070"
        ],
        "keywords": [],
-       "words": 18
+       "words": 11
       },
       {
        "id": "L05.03.03",
@@ -1131,19 +1072,6 @@
        "keywords": [
         "$5 million"
        ],
-       "words": 12
-      },
-      {
-       "id": "L05.03.06",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Nvidia's own account calls the whole episode \"a near-death brush with bankruptcy\".",
-       "facts": [
-        "F006"
-       ],
-       "keywords": [],
        "words": 12
       }
      ]
@@ -1244,12 +1172,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "In Huang's telling, the money kept Nvidia afloat. Now it had to build for the standard it had bet against.",
-       "facts": [
-        "F069"
-       ],
+       "text": "Nvidia was still alive. Now it had to build for the standard it had bet against.",
+       "facts": [],
        "keywords": [],
-       "words": 20
+       "words": 16
       }
      ]
     }
@@ -1307,19 +1233,6 @@
        "facts": [],
        "keywords": [],
        "words": 13
-      },
-      {
-       "id": "L06.01.03",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "In January 1999, Nvidia sold its shares to the public for the first time.",
-       "facts": [
-        "F012"
-       ],
-       "keywords": [],
-       "words": 14
       }
      ]
     },
@@ -1329,7 +1242,6 @@
      "where": "a small trade-show stage, faceless audience",
      "who": [
       "NARRATOR",
-      "CH05",
       "CH14"
      ],
      "intent": "the viewer sees Nvidia name a new kind of chip",
@@ -1337,7 +1249,7 @@
      "hook": false,
      "show": [
       {
-       "text": "caption card \"Jensen Huang, 1999\"",
+       "text": "caption card \"GeForce 256, 1999\"",
        "facts": [
         "F078"
        ]
@@ -1346,7 +1258,7 @@
      "beats": [
       {
        "line": "L06.02.01",
-       "action": "Huang on stage holds up a card, silent; the audience leans in"
+       "action": "a card turns under a spotlight on an empty stage; the faceless audience leans in (no presenter: no fact says who presented it, N0049)"
       }
      ],
      "lines": [
@@ -1356,7 +1268,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Later that year, Huang presented the GeForce 256, what Nvidia called \"the world's first GPU\".",
+       "text": "Later that year, Nvidia released the GeForce 256, what it called \"the world's first GPU\".",
        "facts": [
         "F078"
        ],
@@ -1369,10 +1281,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A GPU, or graphics processing unit, is a chip whose whole job is drawing pictures, fast.",
+       "text": "A GPU is a chip whose whole job is drawing pictures, fast.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 12
       }
      ]
     },
@@ -1408,13 +1320,13 @@
       {
        "id": "L06.03.02",
        "speaker": "CH01",
-       "tone": "calm",
+       "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Everything they write. That was the whole point.",
+       "text": "Everything they write. Last time, you asked who would.",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 9
       },
       {
        "id": "L06.03.03",
@@ -1426,17 +1338,6 @@
        "facts": [],
        "keywords": [],
        "words": 9
-      },
-      {
-       "id": "L06.03.04",
-       "speaker": "CH01",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Funny. Last time you asked who would write for it.",
-       "facts": [],
-       "keywords": [],
-       "words": 10
       }
      ]
     },
@@ -1611,7 +1512,7 @@
      "beats": [
       {
        "line": "L07.01.01",
-       "action": "a coin is tossed; \"Bet 3: CUDA in every chip\""
+       "action": "a coin is tossed; \"Bet 3: CUDA in every graphics chip\""
       }
      ],
      "lines": [
@@ -1621,12 +1522,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But first, bet three. As Nvidia tells it, from 2007 it put a feature called CUDA into every chip it made.",
+       "text": "But first, bet three. As Nvidia tells it, from 2007 it put a feature called CUDA into every graphics chip it made.",
        "facts": [
         "F062"
        ],
        "keywords": [],
-       "words": 21
+       "words": 22
       },
       {
        "id": "L07.01.02",
@@ -1708,17 +1609,6 @@
       },
       {
        "id": "L07.02.03",
-       "speaker": "CH02",
-       "tone": "question",
-       "thought": false,
-       "relaunch": false,
-       "text": "So it's my fault?",
-       "facts": [],
-       "keywords": [],
-       "words": 4
-      },
-      {
-       "id": "L07.02.04",
        "speaker": "CH17",
        "tone": "irony",
        "thought": false,
@@ -1729,7 +1619,7 @@
        "words": 6
       },
       {
-       "id": "L07.02.05",
+       "id": "L07.02.04",
        "speaker": "CH02",
        "tone": "irony",
        "thought": false,
@@ -1773,28 +1663,15 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "In July 2008, Nvidia told investors that some of its notebook chips were failing in the field.",
+       "text": "In July 2008, Nvidia told investors that some of its laptop chips were failing.",
        "facts": [
         "F021"
        ],
        "keywords": [],
-       "words": 17
+       "words": 14
       },
       {
        "id": "L07.03.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "It had found no single root cause.",
-       "facts": [
-        "F021"
-       ],
-       "keywords": [],
-       "words": 7
-      },
-      {
-       "id": "L07.03.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1809,25 +1686,12 @@
        "words": 11
       },
       {
-       "id": "L07.03.04",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Revenue had been $4.1 billion the year before.",
-       "facts": [
-        "F023"
-       ],
-       "keywords": [],
-       "words": 8
-      },
-      {
-       "id": "L07.03.05",
+       "id": "L07.03.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "In fiscal 2009, it fell to $3.4 billion.",
+       "text": "In fiscal 2009, revenue fell to $3.4 billion.",
        "facts": [
         "F024"
        ],
@@ -1835,7 +1699,7 @@
        "words": 8
       },
       {
-       "id": "L07.03.06",
+       "id": "L07.03.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1848,7 +1712,7 @@
        "words": 7
       },
       {
-       "id": "L07.03.07",
+       "id": "L07.03.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1861,7 +1725,7 @@
        "words": 12
       },
       {
-       "id": "L07.03.08",
+       "id": "L07.03.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1872,7 +1736,7 @@
        "words": 10
       },
       {
-       "id": "L07.03.09",
+       "id": "L07.03.07",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -1907,12 +1771,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Remember CUDA, the feature that let graphics chips crunch data? Here is who it turned out to be for.",
+       "text": "Remember CUDA, the data-crunching feature?",
        "facts": [
         "F062"
        ],
        "keywords": [],
-       "words": 19
+       "words": 5
       }
      ]
     },
@@ -1949,7 +1813,7 @@
      ],
      "beats": [
       {
-       "line": "L08.02.07",
+       "line": "L08.02.06",
        "action": "the two students, silent, watch the training run on the screen"
       }
      ],
@@ -1986,19 +1850,6 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Their advisor was Geoffrey Hinton.",
-       "facts": [
-        "F079"
-       ],
-       "keywords": [],
-       "words": 5
-      },
-      {
-       "id": "L08.02.04",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
        "text": "They trained it on a computer in Krizhevsky's bedroom, at his parents' house.",
        "facts": [
         "F080"
@@ -2007,7 +1858,7 @@
        "words": 13
       },
       {
-       "id": "L08.02.05",
+       "id": "L08.02.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2018,7 +1869,7 @@
        "words": 6
       },
       {
-       "id": "L08.02.06",
+       "id": "L08.02.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2031,20 +1882,20 @@
        "words": 8
       },
       {
-       "id": "L08.02.07",
+       "id": "L08.02.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The training took five to six days, and their paper says so in one plain sentence.",
+       "text": "The training took five to six days.",
        "facts": [
         "F029"
        ],
        "keywords": [],
-       "words": 16
+       "words": 7
       },
       {
-       "id": "L08.02.08",
+       "id": "L08.02.07",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2078,19 +1929,6 @@
       {
        "id": "L08.03.01",
        "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Researchers had found a use for these chips that had nothing to do with games, and Nvidia later said so itself.",
-       "facts": [
-        "F062"
-       ],
-       "keywords": [],
-       "words": 21
-      },
-      {
-       "id": "L08.03.02",
-       "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
@@ -2102,7 +1940,7 @@
        "words": 19
       },
       {
-       "id": "L08.03.03",
+       "id": "L08.03.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2113,7 +1951,7 @@
        "words": 8
       },
       {
-       "id": "L08.03.04",
+       "id": "L08.03.03",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2268,12 +2106,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "As this story stops, an investors' lawsuit over the same sales is still open, with nothing decided on the merits.",
+       "text": "An investors' lawsuit over those sales is still open, with nothing decided.",
        "facts": [
         "F061"
        ],
        "keywords": [],
-       "words": 20
+       "words": 12
       },
       {
        "id": "L09.02.05",
@@ -2370,11 +2208,11 @@
      ],
      "beats": [
       {
-       "line": "L10.02.02",
+       "line": "L10.02.01",
        "action": "faceless executives slide letters across a desk; no logos"
       },
       {
-       "line": "L10.02.03",
+       "line": "L10.02.02",
        "action": "four faceless commissioners raise their hands"
       }
      ],
@@ -2382,21 +2220,10 @@
       {
        "id": "L10.02.01",
        "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Antitrust officials are the people who decide whether a deal leaves enough competition in a market.",
-       "facts": [],
-       "keywords": [],
-       "words": 16
-      },
-      {
-       "id": "L10.02.02",
-       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Rivals objected. According to people familiar with the process, Google, Microsoft and Qualcomm asked antitrust officials to step in.",
+       "text": "Rivals objected. According to people familiar with the process, Google, Microsoft and Qualcomm asked competition regulators to step in.",
        "facts": [
         "F075"
        ],
@@ -2404,7 +2231,7 @@
        "words": 19
       },
       {
-       "id": "L10.02.03",
+       "id": "L10.02.02",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2418,7 +2245,7 @@
        "words": 18
       },
       {
-       "id": "L10.02.04",
+       "id": "L10.02.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2444,7 +2271,7 @@
      "hook": false,
      "beats": [
       {
-       "line": "L10.03.04",
+       "line": "L10.03.03",
        "action": "\"Bet 4: Mellanox bought, Arm lost\" is written on the ledger"
       }
      ],
@@ -2466,17 +2293,6 @@
       {
        "id": "L10.03.02",
        "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The companies didn't say which regulator weighed the most.",
-       "facts": [],
-       "keywords": [],
-       "words": 9
-      },
-      {
-       "id": "L10.03.03",
-       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
@@ -2490,7 +2306,7 @@
        "words": 10
       },
       {
-       "id": "L10.03.04",
+       "id": "L10.03.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2501,17 +2317,17 @@
        "words": 15
       },
       {
-       "id": "L10.03.05",
+       "id": "L10.03.04",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
        "relaunch": true,
-       "text": "And then, in the year a chatbot called ChatGPT came out, the bill came due, in Nvidia's favour.",
+       "text": "Then, in the year a chatbot called ChatGPT came out, the bill came due, in Nvidia's favour.",
        "facts": [
         "F042"
        ],
        "keywords": [],
-       "words": 18
+       "words": 17
       }
      ]
     }
@@ -2555,12 +2371,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Nvidia's fiscal year ends in late January, so fiscal 2023 is mostly the year 2022.",
+       "text": "Nvidia's fiscal 2023 is mostly the year 2022.",
        "facts": [
         "F042"
        ],
        "keywords": [],
-       "words": 15
+       "words": 8
       },
       {
        "id": "L11.01.02",
@@ -2609,12 +2425,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "And most of that money now came from one kind of customer: data centers.",
+       "text": "And most of it now came from data centers, the big halls of servers that companies run and rent out.",
        "facts": [
         "F050"
        ],
        "keywords": [],
-       "words": 14
+       "words": 20
       }
      ]
     },
@@ -2653,7 +2469,7 @@
       },
       {
        "line": "L11.02.03",
-       "action": "at the counter, CH02, older, and CH17 watch the keynote on a laptop, silent"
+       "action": "cut to the counter: CH02, older, and CH17 watch the keynote on a laptop, silent"
       }
      ],
      "lines": [
@@ -2663,13 +2479,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In March 2024, Huang, in his black leather jacket, introduced a new platform called Blackwell.",
+       "text": "In March 2024, Huang introduced a new platform called Blackwell.",
        "facts": [
-        "F065",
         "F076"
        ],
        "keywords": [],
-       "words": 15
+       "words": 10
       },
       {
        "id": "L11.02.02",
@@ -2687,28 +2502,17 @@
       {
        "id": "L11.02.03",
        "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "At the shop counter, it's just a show on a laptop. For Nvidia, it's the top of the curve.",
-       "facts": [],
-       "keywords": [],
-       "words": 19
-      },
-      {
-       "id": "L11.02.04",
-       "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "In October 2025, Nvidia became the first company ever worth $5 trillion on the stock market: all its shares, added together.",
+       "text": "In October 2025, Nvidia became the first company ever worth $5 trillion: all its shares, added together.",
        "facts": [
         "F058"
        ],
        "keywords": [
         "$5 trillion"
        ],
-       "words": 21
+       "words": 17
       }
      ]
     },
@@ -2835,17 +2639,6 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Governments had joined the story too.",
-       "facts": [],
-       "keywords": [],
-       "words": 6
-      },
-      {
-       "id": "L12.02.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
        "text": "In August 2022, Nvidia said the US government now required a licence to export its A100 and H100 chips to China.",
        "facts": [
         "F037"
@@ -2854,7 +2647,7 @@
        "words": 21
       },
       {
-       "id": "L12.02.03",
+       "id": "L12.02.02",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2867,7 +2660,7 @@
        "words": 12
       },
       {
-       "id": "L12.02.04",
+       "id": "L12.02.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2882,17 +2675,17 @@
        "words": 14
       },
       {
-       "id": "L12.02.05",
+       "id": "L12.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And according to Nvidia's own annual report, Beijing has been pushing Chinese customers toward local rivals.",
+       "text": "Its annual report adds that Beijing has been pushing Chinese customers toward local rivals.",
        "facts": [
         "F041"
        ],
        "keywords": [],
-       "words": 16
+       "words": 14
       }
      ]
     },
@@ -2924,7 +2717,7 @@
        "action": "CH03, faceless and silent, sits at the far end of the table"
       },
       {
-       "line": "L12.03.06",
+       "line": "L12.03.05",
        "action": "CH11 says nothing and looks down the table"
       }
      ],
@@ -2964,17 +2757,6 @@
       },
       {
        "id": "L12.03.04",
-       "speaker": "CH04",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "You apply, we review, we answer. Nothing personal.",
-       "facts": [],
-       "keywords": [],
-       "words": 8
-      },
-      {
-       "id": "L12.03.05",
        "speaker": "CH11",
        "tone": "question",
        "thought": false,
@@ -2985,7 +2767,7 @@
        "words": 6
       },
       {
-       "id": "L12.03.06",
+       "id": "L12.03.05",
        "speaker": "CH04",
        "tone": "calm",
        "thought": false,
@@ -3029,14 +2811,14 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "The last dependency is in the same annual report. In fiscal 2026, a single direct customer, unnamed, made up 22% of Nvidia's revenue.",
+       "text": "The last dependency: in fiscal 2026, a single direct customer, unnamed, made up 22% of Nvidia's revenue.",
        "facts": [
         "F053"
        ],
        "keywords": [
         "22%"
        ],
-       "words": 23
+       "words": 17
       },
       {
        "id": "L12.04.02",
@@ -3146,12 +2928,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "They were there to mark a new partnership between their companies.",
+       "text": "They were there to mark a new partnership between Nvidia and Sega.",
        "facts": [
         "F071"
        ],
        "keywords": [],
-       "words": 11
+       "words": 12
       },
       {
        "id": "L13.02.03",
@@ -3159,12 +2941,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Huang's lesson from that first bet, in his own words: \"Confronting our mistake and, with humility, asking for help saved NVIDIA\".",
+       "text": "Huang's lesson from that first bet, as he put it in 2023: \"Confronting our mistake and, with humility, asking for help saved NVIDIA\".",
        "facts": [
         "F007"
        ],
        "keywords": [],
-       "words": 21
+       "words": 23
       }
      ]
     },
@@ -3200,10 +2982,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So how did a start-up that nearly failed become the company the AI industry depends on?",
+       "text": "So how did a start-up that nearly failed get here?",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 10
       },
       {
        "id": "L13.03.02",
@@ -3225,12 +3007,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "It kept CUDA in every chip through years when, the company says, it did not pay off.",
+       "text": "It kept CUDA in every graphics chip through years when, the company says, it did not pay off.",
        "facts": [
         "F062"
        ],
        "keywords": [],
-       "words": 17
+       "words": 18
       },
       {
        "id": "L13.03.04",
@@ -3251,28 +3033,17 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Data centers are the big halls of servers that companies run and rent out.",
-       "facts": [],
-       "keywords": [],
-       "words": 14
-      },
-      {
-       "id": "L13.03.06",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "By fiscal 2026, selling to them brought in 89.7% of Nvidia's revenue.",
+       "text": "By fiscal 2026, data centers brought in 89.7% of Nvidia's revenue.",
        "facts": [
         "F050"
        ],
        "keywords": [
         "89.7%"
        ],
-       "words": 12
+       "words": 11
       },
       {
-       "id": "L13.03.07",
+       "id": "L13.03.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3285,7 +3056,7 @@
        "words": 16
       },
       {
-       "id": "L13.03.08",
+       "id": "L13.03.07",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -3296,7 +3067,7 @@
        "words": 20
       },
       {
-       "id": "L13.03.09",
+       "id": "L13.03.08",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -3311,7 +3082,7 @@
        "words": 14
       },
       {
-       "id": "L13.03.10",
+       "id": "L13.03.09",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -3351,9 +3122,9 @@
   }
  ],
  "stats": {
-  "words": 2079,
-  "dialogue_share": 0.188,
-  "est_duration_s": 679.526,
-  "wpm_used": 190
+  "words": 1759,
+  "dialogue_share": 0.196,
+  "est_duration_s": 682.625,
+  "wpm_used": 160
  }
 }

@@ -155,6 +155,60 @@
    "note": "0 sentence(s) with more than one figure; mean sentence 9.9 words over 210"
   },
   {
+   "id": "S1",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "script v4"
+  },
+  {
+   "id": "S2",
+   "stage": "05",
+   "value": 0.188,
+   "threshold": "10–25 % of running time",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "script v4",
+   "note": "18.8% of 2079 words; at 190 wpm"
+  },
+  {
+   "id": "S3",
+   "stage": "05",
+   "value": 4.1,
+   "threshold": "tipping point ≤ 15 s; hook block ≤ 40 s",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "script v4",
+   "note": "tipping point 4.1 s (≤ 15); hook ends 31.3 s (≤ 40); at 190 wpm"
+  },
+  {
+   "id": "S4",
+   "stage": "05",
+   "value": 64.3,
+   "threshold": "≤ 90 s estimated",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "script v4",
+   "note": "longest 64.3 s (612–677 s), 13 relaunches; at 190 wpm"
+  },
+  {
+   "id": "S5",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0 / ≤ 20 words (starting guess)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-05",
+   "version": "script v4",
+   "note": "0 sentence(s) with more than one figure; mean sentence 9.9 words over 210"
+  },
+  {
    "id": "R1",
    "stage": "01",
    "value": 1.0,
@@ -240,7 +294,7 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "version": "script v4"
+   "version": "script v5"
   },
   {
    "id": "T4r",
@@ -312,35 +366,35 @@
   {
    "id": "S2",
    "stage": "05",
-   "value": 0.188,
+   "value": 0.196,
    "threshold": "10–25 % of running time",
    "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "version": "script v4",
-   "note": "18.8% of 2079 words; at 190 wpm"
+   "version": "script v5",
+   "note": "19.6% of 1759 words; at 160 wpm"
   },
   {
    "id": "S3",
    "stage": "05",
-   "value": 4.1,
+   "value": 4.9,
    "threshold": "tipping point ≤ 15 s; hook block ≤ 40 s",
    "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "version": "script v4",
-   "note": "tipping point 4.1 s (≤ 15); hook ends 31.3 s (≤ 40); at 190 wpm"
+   "version": "script v5",
+   "note": "tipping point 4.9 s (≤ 15); hook ends 34.1 s (≤ 40); at 160 wpm"
   },
   {
    "id": "S4",
    "stage": "05",
-   "value": 64.3,
+   "value": 69.4,
    "threshold": "≤ 90 s estimated",
    "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "version": "script v4",
-   "note": "longest 64.3 s (612–677 s), 13 relaunches; at 190 wpm"
+   "version": "script v5",
+   "note": "longest 69.4 s (610–680 s), 13 relaunches; at 160 wpm"
   },
   {
    "id": "S5",
@@ -350,8 +404,8 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-05",
-   "version": "script v4",
-   "note": "0 sentence(s) with more than one figure; mean sentence 9.9 words over 210"
+   "version": "script v5",
+   "note": "0 sentence(s) with more than one figure; mean sentence 9.6 words over 184"
   }
  ]
 }
