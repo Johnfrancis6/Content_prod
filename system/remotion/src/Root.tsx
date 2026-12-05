@@ -4,6 +4,7 @@ import {StyleBoardMotion, StyleBoardSheet, BOARD_FRAMES} from './boards/StyleBoa
 import {Reference} from './boards/Reference';
 import {ModelSheet, SHEET_IDS} from './cast/ModelSheet';
 import {HookPreview160, HookPreview150, HOOK_160_FRAMES, HOOK_150_FRAMES} from './preview/HookPreview';
+import {StoryReel, ReelStill, LookFrame, REEL} from './reel/StoryReel';
 import './fonts';
 
 // Wait for the embedded fonts before any frame is captured
@@ -27,6 +28,9 @@ export const Root: React.FC = () => (
       <Composition key={`sheet-${id}`} id={`Sheet-${id}`} component={ModelSheet} defaultProps={{id}} durationInFrames={1} fps={30} width={1920} height={1080} />
     ))}
     <Composition id="HookPreview160" component={HookPreview160} durationInFrames={HOOK_160_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="StoryReel" component={StoryReel} durationInFrames={REEL.total} fps={30} width={1920} height={1080} defaultProps={{option: REEL.look}} />
+    <Composition id="ReelStill" component={ReelStill} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{block: 'B03.02', option: REEL.look}} />
+    <Composition id="LookFrame" component={LookFrame} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{block: 'B03.02', line: 'L03.02.04', option: 'A' as const}} />
     <Composition id="HookPreview150" component={HookPreview150} durationInFrames={HOOK_150_FRAMES} fps={30} width={1920} height={1080} />
   </>
 );

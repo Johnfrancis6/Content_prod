@@ -2,3 +2,5 @@ node_modules/
 out/
 public/preview/*
 !public/preview/README.md
+public/reel/*
+!public/reel/README.md

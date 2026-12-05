@@ -2,16 +2,30 @@
 """A4 scratch takes: Qwen3-TTS Base, ICL clone of a reference voice, one WAV per script line.
 
 Scratch voices only (rate tests, previews, table read); never published. The final voice
-is stage 07. Repeatable: the line ids, the reference (with its sha256), the seed and the
+is stage 07. Repeatable: the line ids, each reference (with its sha256), the seed and the
 model are written to takes.json next to the WAVs.
+
+One voice (rate tests, session 05d):
 
     python3 system/sound/qwen_takes.py --script videos/001-nvidia/02_story/script.json \
         --lines L08.02.01-L08.03.01 --ref NARRATOR_sample.mp3 --ref-text-file ref.txt --out DIR
 
-Needs `qwen-tts` (Apache-2.0, LIC-QWEN-0001), torch, soundfile. CPU works (≈ 5× real time
-on 4 cores, measured 2026-12-05).
+The whole cast (table read, stage 06): each speaker is cloned from its own sample and its
+verified sample text (`cast.json` > voice.sample_text, `narrator.json` > the brief's sample text):
+
+    python3 system/sound/qwen_takes.py --script .../script.json --lines all \
+        --cast .../03_cast/cast.json --narrator channel/narrator/narrator.json \
+        --samples DIR_WITH_THE_MP3S --lexicon channel/lexicon.tsv --resume --out DIR
+
+`--lexicon` replaces, in the text sent to the model only, the written forms whose spoken form
+spells letters or numbers (GTX 580s → G T X five-eighties); phonetic respellings (en-VID-ee-uh)
+are not sent, the model reads the written name. `--resume` skips lines whose WAV exists (the
+seed is reset per line, so a resumed take is the take a full run makes).
+
+Needs `qwen-tts` (Apache-2.0, LIC-QWEN-0001), torch, soundfile. CPU works (≈ 8–10× real time
+with one short take per line on 4 cores, measured 2026-12-05).
 """
-import argparse, hashlib, json, time
+import argparse, csv, hashlib, json, re, time
 from pathlib import Path
 
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
@@ -27,7 +41,9 @@ def script_lines(path):
 
 
 def pick(lines, spec):
-    """'L08.02.01-L08.03.01' (inclusive range, script order) or 'A,B,C'."""
+    """'all', 'L08.02.01-L08.03.01' (inclusive range, script order) or 'A,B,C'."""
+    if spec == "all":
+        return lines
     ids = [l["id"] for l in lines]
     if "-" in spec and "," not in spec:
         a, b = spec.split("-")
@@ -36,12 +52,51 @@ def pick(lines, spec):
     return [l for l in lines if l["id"] in want]
 
 
+def lexicon(path):
+    """Entries safe to send to TTS: the written form has a digit, or the spoken form spells letters."""
+    rows = list(csv.DictReader(Path(path).open(encoding="utf-8"), delimiter="\t"))
+    keep = [(r["written"], r["spoken"]) for r in rows
+            if re.search(r"\d", r["written"]) or re.search(r"\b[A-Z] [A-Z]\b", r["spoken"])]
+    return sorted(keep, key=lambda p: -len(p[0]))  # longest first (GTX 580s before GTX)
+
+
+def speak(text, lex):
+    for w, s in lex:
+        text = re.sub(rf"(?<![\w-]){re.escape(w)}(?![\w-])", s, text)
+    return text
+
+
+def narrator_sample_text(narrator):
+    brief = narrator["voice"]["brief"]
+    m = re.search(r"Sample text \([^)]*\):\s*(.+?)\s+Written by", brief)
+    if not m:
+        raise SystemExit("narrator.json: no 'Sample text (…): … Written by' in the brief")
+    return m.group(1).strip()
+
+
+def voices_from_cast(cast_path, narrator_path, samples):
+    """speaker id → (reference file, verified reference text)."""
+    v = {}
+    nar = json.loads(Path(narrator_path).read_text(encoding="utf-8"))
+    v["NARRATOR"] = (Path(samples) / Path(nar["voice"]["sample"]).name, narrator_sample_text(nar))
+    for ch in json.loads(Path(cast_path).read_text(encoding="utf-8"))["characters"]:
+        voice = ch.get("voice", {})
+        if voice.get("sample") and voice.get("sample_text"):
+            v[ch["id"]] = (Path(samples) / Path(voice["sample"]).name, voice["sample_text"].strip())
+    return v
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--script", required=True)
-    ap.add_argument("--lines", required=True)
-    ap.add_argument("--ref", required=True, help="reference audio (the narrator sample, or a stretched copy)")
-    ap.add_argument("--ref-text-file", required=True, help="verified transcript of the reference")
+    ap.add_argument("--lines", required=True, help="'all', a range A-B or a list A,B,C")
+    ap.add_argument("--ref", help="one reference audio for every line (rate tests)")
+    ap.add_argument("--ref-text-file", help="verified transcript of --ref")
+    ap.add_argument("--cast", help="cast.json: clone each speaker from its own sample")
+    ap.add_argument("--narrator", default="channel/narrator/narrator.json")
+    ap.add_argument("--samples", help="folder holding the sample files named in cast.json / narrator.json")
+    ap.add_argument("--lexicon", help="channel/lexicon.tsv (letters and numbers only, see above)")
+    ap.add_argument("--resume", action="store_true")
     ap.add_argument("--out", required=True)
     ap.add_argument("--seed", type=int, default=1234)
     ap.add_argument("--note", default="")
@@ -52,26 +107,55 @@ def main():
 
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     lines = pick(script_lines(a.script), a.lines)
-    ref_text = Path(a.ref_text_file).read_text(encoding="utf-8").strip()
+    if a.cast:
+        voices = voices_from_cast(a.cast, a.narrator, a.samples)
+    else:
+        voices = {"*": (Path(a.ref), Path(a.ref_text_file).read_text(encoding="utf-8").strip())}
+    lex = lexicon(a.lexicon) if a.lexicon else []
+    missing = {l["speaker"] for l in lines} - set(voices) if a.cast else set()
+    if missing:
+        raise SystemExit(f"no sample for {sorted(missing)}")
+
+    meta_f = out / "takes.json"
+    old = {t["line"]: t for t in json.loads(meta_f.read_text())["takes"]} if (a.resume and meta_f.exists()) else {}
     t0 = time.time()
     tts = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=torch.float32)
     load_s = time.time() - t0
-    prompt = tts.create_voice_clone_prompt(ref_audio=a.ref, ref_text=ref_text, x_vector_only_mode=False)
+    prompts = {}
+    refs = {k: {"ref": f.name, "ref_sha256": hashlib.sha256(f.read_bytes()).hexdigest(), "ref_text": t}
+            for k, (f, t) in voices.items()}
+
+    def prompt_for(speaker):
+        k = speaker if a.cast else "*"
+        if k not in prompts:
+            f, t = voices[k]
+            prompts[k] = tts.create_voice_clone_prompt(ref_audio=str(f), ref_text=t, x_vector_only_mode=False)
+        return prompts[k]
+
+    def write_meta(takes):
+        meta = {"model": MODEL, "mode": "ICL voice clone", "voices": refs, "seed": a.seed,
+                "load_s": round(load_s, 1), "script": a.script, "lines": a.lines,
+                "lexicon": [f"{w} → {s}" for w, s in lex], "note": a.note,
+                "scratch": "never published", "takes": takes}
+        if not a.cast:  # keep the single-voice fields of the 05d record
+            meta.update(refs["*"])
+        meta_f.write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
+
     takes = []
     for l in lines:
+        f = out / f"{l['id']}.wav"
+        if a.resume and f.exists() and l["id"] in old:
+            takes.append(old[l["id"]]); continue
+        said = speak(l["text"], lex)
         torch.manual_seed(a.seed)
         t1 = time.time()
-        wavs, sr = tts.generate_voice_clone(text=l["text"], language="English", voice_clone_prompt=prompt)
-        f = out / f"{l['id']}.wav"
+        wavs, sr = tts.generate_voice_clone(text=said, language="English", voice_clone_prompt=prompt_for(l["speaker"]))
         sf.write(f, wavs[0], sr)
-        takes.append({"line": l["id"], "text": l["text"], "file": f.name,
+        takes.append({"line": l["id"], "speaker": l["speaker"], "text": l["text"], "said": said, "file": f.name,
                       "audio_s": round(len(wavs[0]) / sr, 3), "compute_s": round(time.time() - t1, 1)})
         print(takes[-1], flush=True)
-    meta = {"model": MODEL, "mode": "ICL voice clone", "ref": Path(a.ref).name,
-            "ref_sha256": hashlib.sha256(Path(a.ref).read_bytes()).hexdigest(), "ref_text": ref_text,
-            "seed": a.seed, "load_s": round(load_s, 1), "script": a.script, "lines": a.lines,
-            "note": a.note, "scratch": "never published", "takes": takes}
-    (out / "takes.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
+        write_meta(takes)  # after every take: a stopped run resumes from here
+    write_meta(takes)
 
 
 if __name__ == "__main__":
