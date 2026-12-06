@@ -7,3 +7,4 @@ First run: session 05d (2026-12-05), record in `videos/001-nvidia/04_audio/rate_
 - `spoken.py` (stage 07): the spoken form of a line (lexicon letters and numbers, then every number in words); `qwen_takes.py --spoken-numbers` uses it.
 - `final_voice.py` (stage 07): `check` (Whisper WER in canonical words, pitch vs the licensed sample, per take) and `assemble` (best take per line, −16 LUFS blocks, keywords, `04_audio/lines.json` and `blocks.json`, `voice.wav/.mp3`).
 First final voice: session 07 (2026-12-06), 001-nvidia, guide `videos/001-nvidia/04_audio/voice_guide.md`.
+- `mix_plan.py` (stage 09): spotting pass `events.json` → `06_sound/mix.json` (D-69 skips with reasons, sound codes per event kind, music cues M1–M4, starting gains); first run session 09 (2026-12-06), 206 used / 36 skipped.

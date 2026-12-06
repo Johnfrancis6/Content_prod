@@ -1,0 +1,155 @@
+{
+ "video": "001-nvidia",
+ "music": [],
+ "sfx": [],
+ "skipped": [
+  {
+   "event": "E0004",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0009",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0032",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0033",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0037",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0039",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0040",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0041",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0048",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0050",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0052",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0057",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0058",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0070",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0078",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0091",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0110",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0118",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0122",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0126",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0134",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0139",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0152",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0156",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0161",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0162",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0163",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0165",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0185",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0190",
+   "why": "mood change carried by the music cue (D-69)"
+  },
+  {
+   "event": "E0191",
+   "why": "mood change carried by the music cue (D-69)"
+  },
+  {
+   "event": "E0202",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0210",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0217",
+   "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0225",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0226",
+   "why": "hand on the table under the voice: masks the line (D-69)"
+  }
+ ],
+ "target": {
+  "lufs_integrated": -14.0,
+  "true_peak_max_dbtp": -1.0
+ }
+}

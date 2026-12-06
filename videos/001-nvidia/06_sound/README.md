@@ -1,1 +1,3 @@
 Owners: A3 (`events.json`, at picture lock), A4 (`mix.json`).
+- `mix.json` is written by `system/sound/mix_plan.py VIDEO_DIR VOICE_WAV --write` (D-69 skips with reasons; sound codes AMB_nn/SFX_nn/Mn resolved to `channel/licences.json` entries whose `item` starts with the code; unregistered codes stay pending, never written as used).
+- `sound_list.md` (French, for Franco): the sound codes, how many events each covers, what to search and how to drop files in Drive `inbox/`.
