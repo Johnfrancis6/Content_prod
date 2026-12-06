@@ -1,16 +1,16 @@
 {
  "video": "001-nvidia",
- "script_version": 5,
+ "script_version": 6,
  "date": "2026-12-06",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
  "mode": "ICL voice clone with ref_text",
  "vo1_max_wer": 0.03,
  "first_seed": 1235,
  "throughput": {
-  "takes": 378,
-  "compute_s": 11184,
-  "audio_s": 1526,
-  "x_real_time": 7.33,
+  "takes": 384,
+  "compute_s": 11463,
+  "audio_s": 1539,
+  "x_real_time": 7.45,
   "where": "session container, 4 CPU, no GPU, in the background"
  },
  "lines": [
@@ -1851,58 +1851,38 @@
    "id": "L05.04.01",
    "speaker": "CH11",
    "tone": "calm",
-   "text": "So that's it. We stop building what we like.",
-   "spoken": "So that's it. We stop building what we like.",
+   "text": "So that's it. No more building what we like.",
+   "spoken": "So that's it. No more building what we like.",
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L05.04.01.wav",
-   "take": 6,
-   "take_file": "r1240/L05.04.01.wav",
-   "seed": 1240,
+   "take": 2,
+   "take_file": "v6_s1236/L05.04.01.wav",
+   "seed": 1236,
    "candidates": [
     {
      "seed": 1235,
-     "wer": 0.111,
-     "f0_ratio": 0.853
+     "wer": 0.0,
+     "f0_ratio": 0.831
     },
     {
      "seed": 1236,
-     "wer": 0.111,
-     "f0_ratio": 0.896
+     "wer": 0.0,
+     "f0_ratio": 0.955
     },
     {
-     "seed": 1237,
-     "wer": 0.111,
-     "f0_ratio": 1.253
-    },
-    {
-     "seed": 1238,
-     "wer": 0.111,
-     "f0_ratio": 0.909
-    },
-    {
-     "seed": 1239,
-     "wer": 0.111,
-     "f0_ratio": 0.841
-    },
-    {
-     "seed": 1240,
-     "wer": 0.111,
-     "f0_ratio": 1.056
-    },
-    {
-     "seed": 1235,
-     "wer": 0.111,
-     "f0_ratio": 0.656
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.861
     }
    ],
-   "duration_s": 3.038,
-   "words_per_s": 2.96,
-   "heard": "So, that's it, we stopped building what we like.",
-   "wer": 0.111,
-   "f0_ratio": 1.056,
-   "end_db": -20.5,
-   "retake": true,
-   "status": "flagged"
+   "duration_s": 2.733,
+   "words_per_s": 3.29,
+   "heard": "So that's it, no more building what we like.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -28.4,
+   "retake": false,
+   "status": "ok"
   },
   {
    "id": "L05.04.02",
@@ -2537,36 +2517,36 @@
    "id": "L06.05.03",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "Bet two, scored: won.",
-   "spoken": "Bet two, scored: won.",
+   "text": "Bet two, scored: a win.",
+   "spoken": "Bet two, scored: a win.",
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L06.05.03.wav",
-   "take": 1,
-   "take_file": "s1235/L06.05.03.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "v6_s1236/L06.05.03.wav",
+   "seed": 1236,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.989
+     "f0_ratio": 1.159
     },
     {
      "seed": 1236,
      "wer": 0.0,
-     "f0_ratio": 0.939
+     "f0_ratio": 1.017
     },
     {
-     "seed": 1235,
+     "seed": 1234,
      "wer": 0.0,
-     "f0_ratio": 0.983
+     "f0_ratio": 0.866
     }
    ],
-   "duration_s": 1.455,
-   "words_per_s": 2.75,
-   "heard": "Bet 2 scored 1.",
+   "duration_s": 1.6,
+   "words_per_s": 3.12,
+   "heard": "Bet 2 scored a win.",
    "wer": 0.0,
-   "f0_ratio": 0.989,
-   "end_db": -37.1,
+   "f0_ratio": 1.017,
+   "end_db": -16.1,
    "retake": false,
    "status": "ok"
   },

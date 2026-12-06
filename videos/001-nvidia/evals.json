@@ -209,6 +209,115 @@
    "note": "0 sentence(s) with more than one figure; mean sentence 9.9 words over 210"
   },
   {
+   "id": "S1",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "script v5"
+  },
+  {
+   "id": "S2",
+   "stage": "05",
+   "value": 0.196,
+   "threshold": "10–25 % of running time",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "script v5",
+   "note": "19.6% of 1759 words; at 160 wpm"
+  },
+  {
+   "id": "S3",
+   "stage": "05",
+   "value": 4.9,
+   "threshold": "tipping point ≤ 15 s; hook block ≤ 40 s",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "script v5",
+   "note": "tipping point 4.9 s (≤ 15); hook ends 34.1 s (≤ 40); at 160 wpm"
+  },
+  {
+   "id": "S4",
+   "stage": "05",
+   "value": 69.4,
+   "threshold": "≤ 90 s estimated",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "script v5",
+   "note": "longest 69.4 s (610–680 s), 13 relaunches; at 160 wpm"
+  },
+  {
+   "id": "S5",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0 / ≤ 20 words (starting guess)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "script v5",
+   "note": "0 sentence(s) with more than one figure; mean sentence 9.6 words over 184"
+  },
+  {
+   "id": "VO1",
+   "stage": "07",
+   "value": 0.993,
+   "threshold": "≤ 3 % (starting guess)",
+   "pass": false,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final voice, script v5",
+   "note": "148 of 149 lines at or under 3% WER (Whisper small.en, canonical words)",
+   "evidence": [
+    "L05.04.01: \"So, that's it, we stopped building what we like.\""
+   ]
+  },
+  {
+   "id": "VO3",
+   "stage": "07",
+   "value": 0.04,
+   "threshold": "≤ 10 % (starting guess)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final voice, script v5",
+   "note": "6 of 149 lines: the first take (seed 1235) did not pass VO1",
+   "evidence": [
+    "L01.01.02",
+    "L02.02.03",
+    "L04.01.02",
+    "L04.02.01",
+    "L05.04.01",
+    "L08.02.07"
+   ]
+  },
+  {
+   "id": "VO5",
+   "stage": "07",
+   "value": 3.11,
+   "threshold": "≤ 4 h of CPU compute in one session (starting guess; was 1 Colab session)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final voice, script v5",
+   "note": "378 takes, 1526 s of audio in 11184 s of compute (7.33x real time), session container, 4 CPU, no GPU, in the background"
+  },
+  {
+   "id": "VO2",
+   "stage": "07",
+   "value": 1.0,
+   "threshold": "−16 LUFS ± 1",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final voice, script v5",
+   "note": "38 of 38 voiced blocks at -16 LUFS ± 1 (ffmpeg ebur128); -16.4 to -16.0"
+  },
+  {
    "id": "R1",
    "stage": "01",
    "value": 1.0,
@@ -294,7 +403,7 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "script v5"
+   "version": "script v6"
   },
   {
    "id": "T4r",
@@ -366,13 +475,13 @@
   {
    "id": "S2",
    "stage": "05",
-   "value": 0.196,
+   "value": 0.195,
    "threshold": "10–25 % of running time",
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "script v5",
-   "note": "19.6% of 1759 words; at 160 wpm"
+   "version": "script v6",
+   "note": "19.5% of 1760 words; at 160 wpm"
   },
   {
    "id": "S3",
@@ -382,7 +491,7 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "script v5",
+   "version": "script v6",
    "note": "tipping point 4.9 s (≤ 15); hook ends 34.1 s (≤ 40); at 160 wpm"
   },
   {
@@ -393,8 +502,8 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "script v5",
-   "note": "longest 69.4 s (610–680 s), 13 relaunches; at 160 wpm"
+   "version": "script v6",
+   "note": "longest 69.4 s (611–680 s), 13 relaunches; at 160 wpm"
   },
   {
    "id": "S5",
@@ -404,7 +513,7 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "script v5",
+   "version": "script v6",
    "note": "0 sentence(s) with more than one figure; mean sentence 9.6 words over 184"
   },
   {
@@ -416,7 +525,7 @@
    "method": "auto",
    "date": "2026-12-06",
    "version": "story reel v1",
-   "note": "45 of 45 blocks of script v5"
+   "note": "45 of 45 blocks of script v6; the reel is built on script v5"
   },
   {
    "id": "T2r",
@@ -427,51 +536,47 @@
    "method": "auto",
    "date": "2026-12-06",
    "version": "table read, script v5",
-   "note": "measured on the table read (2026-12-06, scratch voices, 0.5 s between lines, D-40 silences)"
+   "note": "measured on the table read (2026-12-06, scratch voices, 0.5 s between lines, D-40 silences); script is now v6"
   },
   {
    "id": "VO1",
    "stage": "07",
-   "value": 0.993,
+   "value": 1.0,
    "threshold": "≤ 3 % (starting guess)",
-   "pass": false,
+   "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "final voice, script v5",
-   "note": "148 of 149 lines at or under 3% WER (Whisper small.en, canonical words)",
-   "evidence": [
-    "L05.04.01: \"So, that's it, we stopped building what we like.\""
-   ]
+   "version": "final voice, script v6",
+   "note": "149 of 149 lines at or under 3% WER (Whisper small.en, canonical words)"
   },
   {
    "id": "VO3",
    "stage": "07",
-   "value": 0.04,
+   "value": 0.034,
    "threshold": "≤ 10 % (starting guess)",
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "final voice, script v5",
-   "note": "6 of 149 lines: the first take (seed 1235) did not pass VO1",
+   "version": "final voice, script v6",
+   "note": "5 of 149 lines: the first take (seed 1235) did not pass VO1",
    "evidence": [
     "L01.01.02",
     "L02.02.03",
     "L04.01.02",
     "L04.02.01",
-    "L05.04.01",
     "L08.02.07"
    ]
   },
   {
    "id": "VO5",
    "stage": "07",
-   "value": 3.11,
+   "value": 3.18,
    "threshold": "≤ 4 h of CPU compute in one session (starting guess; was 1 Colab session)",
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "final voice, script v5",
-   "note": "378 takes, 1526 s of audio in 11184 s of compute (7.33x real time), session container, 4 CPU, no GPU, in the background"
+   "version": "final voice, script v6",
+   "note": "384 takes, 1539 s of audio in 11463 s of compute (7.45x real time), session container, 4 CPU, no GPU, in the background"
   },
   {
    "id": "VO2",
@@ -481,8 +586,19 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-06",
-   "version": "final voice, script v5",
+   "version": "final voice, script v6",
    "note": "38 of 38 voiced blocks at -16 LUFS ± 1 (ffmpeg ebur128); -16.4 to -16.0"
+  },
+  {
+   "id": "VO4",
+   "stage": "07",
+   "version": "final voice, script v5 (session 07)",
+   "value": 3,
+   "threshold": "Franco ≥ 4 / 5; ≤ 5 lines flagged",
+   "pass": false,
+   "method": "franco",
+   "note": "Franco 2026-12-06: 3/5; yes to the two rewordings (D-65); what is missing for 4 not said yet",
+   "date": "2026-12-06"
   }
  ]
 }

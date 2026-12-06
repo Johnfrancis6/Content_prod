@@ -1,6 +1,6 @@
 {
  "video": "001-nvidia",
- "version": 5,
+ "version": 6,
  "locked": false,
  "sections": [
   {
@@ -1109,7 +1109,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So that's it. We stop building what we like.",
+       "text": "So that's it. No more building what we like.",
        "facts": [],
        "keywords": [],
        "words": 9
@@ -1473,10 +1473,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Bet two, scored: won.",
+       "text": "Bet two, scored: a win.",
        "facts": [],
        "keywords": [],
-       "words": 4
+       "words": 5
       },
       {
        "id": "L06.05.04",
@@ -3122,9 +3122,9 @@
   }
  ],
  "stats": {
-  "words": 1759,
-  "dialogue_share": 0.196,
-  "est_duration_s": 682.625,
+  "words": 1760,
+  "dialogue_share": 0.195,
+  "est_duration_s": 683.0,
   "wpm_used": 160
  }
 }

@@ -1,4 +1,6 @@
-# Voix finale — 001-nvidia, script v5 (guide d'écoute V2 pour Franco)
+# Voix finale — 001-nvidia, script v6 (guide d'écoute V2 pour Franco)
+
+> **Mise à jour 2026-12-06 (D-65)** : note de Franco **3/5** ; oui aux deux reformulations. Script v6 : « So that's it. **No more** building what we like. » (3:50,8) et « Bet two, scored: **a win**. » (5:00,3), refaites et entendues justes (VO1 149/149). Durée 686,9 s. Le tableau ci-dessous reste celui de la première écoute.
 
 Voix finale : clones Qwen3-TTS des 8 échantillons ElevenLabs du registre des licences, faits ici, sur le CPU du conteneur (session 07, 2026-12-06). Après votre verdict (V2), l'audio est **verrouillé**.
 

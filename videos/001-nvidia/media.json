@@ -393,7 +393,7 @@
  },
  {
   "path": "audio/lines/L05.04.01.wav",
-  "sha256": "f7b6f12b8be2d51b18e537eae7831b0545c4b1399aa5004779fb67912f2cfab0",
+  "sha256": "f29b6de04d61b546fa7c092026bd8a7a2dafbcacb8f60bee66f96dcc62e4b19d",
   "drive_id": "1KicrglxK4h_psvMb3XhnE-rgA3NR8Ij9",
   "added": "2026-12-06",
   "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
@@ -519,7 +519,7 @@
  },
  {
   "path": "audio/lines/L06.05.03.wav",
-  "sha256": "c5a8660ef68786a05290660908638f983e7096a0065d0eedbfedb1bd200e378d",
+  "sha256": "fe0e881f9830144f0f2953a07b520baf1a3d7b97b8ac97acf68b61a75c1c7009",
   "drive_id": "1Ms1JCHJOXaWDWqgVjTTTm9lXs-jrppDg",
   "added": "2026-12-06",
   "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
@@ -1205,7 +1205,7 @@
  },
  {
   "path": "audio/blocks/B05.04.wav",
-  "sha256": "3dc9ae81cb4360309fa95947662d6fb63b6aabc8238a8380026b047093edc75d",
+  "sha256": "1c72a194b120f9f646a1f01d558712711cf399f5b2c9b7f80bfbba80340e9cf9",
   "drive_id": "1WVF5-4m6pImUI6OQTWNfn0Z25839rDf3",
   "added": "2026-12-06",
   "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
@@ -1247,7 +1247,7 @@
  },
  {
   "path": "audio/blocks/B06.05.wav",
-  "sha256": "54b22c0698ce51de83039dad021a5a73ff028966ecd3b78ff093835014825fe3",
+  "sha256": "0ee696718fb4868d810c8366164926f8888849d35fd7da7f949cf68826e8061b",
   "drive_id": "1f5p3CKTel5ryJbKjE1KbWHCo_r1ZaUlB",
   "added": "2026-12-06",
   "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
@@ -1408,14 +1408,14 @@
  },
  {
   "path": "audio/voice.mp3",
-  "sha256": "566a7ac82fd45af20bfb9644043be0668ed01bfa3fcd62f6d710b7c8cada9406",
+  "sha256": "153728270a5baa8b43b9c0e17d59095d31e0f38bb77d8dfc1dbd57b7ac4142f9",
   "drive_id": "1gcwxNVTEsPGctBhOxZlwgaFNL5z12bPN",
   "added": "2026-12-06",
   "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
  },
  {
   "path": "audio/voice.wav",
-  "sha256": "d572cfba6b984be8536d62101d0dd89c44baefe7fd92dbd7bf65fe763662ad01",
+  "sha256": "6da732a4a68565be138d7dbdcdc629a546a1ce449b9e60fcfd127fd2983dcc53",
   "drive_id": "1BEz2Y1wnNs_DjSwbq7o9arYiLmotkdvw",
   "added": "2026-12-06",
   "by": "A4 (session 07, final voice, Qwen3-TTS clone)"

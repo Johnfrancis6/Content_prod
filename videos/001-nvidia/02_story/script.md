@@ -1,4 +1,4 @@
-# 001-nvidia — Script v5 (A2, with A3 staging notes and A4 ear proposals, 2026-12-05)
+# 001-nvidia — Script v6 (A2, with A3 staging notes and A4 ear proposals, 2026-12-05; v6 2026-12-06: two rewordings for the ear, D-65)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. -->
 <!-- Rate basis (A4, D-52, D-56): 160 words per minute, chosen by Franco by ear on 2026-12-05 among 170/160/150/140 versions of one passage; measured as script words ÷ (speech + 0.5 s between lines), what est_duration_s assumes. The narrator sample cloned by Qwen3-TTS 1.7B Base reads 162.9 wpm that way (method: 04_audio/rate_test_05d.md). Word budget for 10–12 min at 160 wpm with 23 s of silences: about 1,540–1,860 spoken words; v5 aims at about 11 min 20. -->
 <!-- v2: A4 ear proposals EP001–EP017 decided by A2 (their line ids follow the current script). v3: Braintrust round 1b notes N0040–N0048 closed by A2. v4: Franco's D-53 (hook unrolls from the centre with a light digital noise; calm ambience breaths). v5: cut from 2,079 to about 1,750 words for the 160 wpm basis (D-56); notes N0049–N0055 closed (GeForce 256 released by Nvidia, place-neutral wait before the Sega meeting, wordings). The hook's show lines are v4's: D-55 replaces its picture at stage 08. -->
@@ -238,7 +238,7 @@ NARRATOR (reveal): Sega put {{$5 million}} into Nvidia, as Huang and Sega tell i
 > sound: the lamp, a chair scraping
 > beat L05.04.01: time cut; CH11 and CH01 alone by the workbench
 
-CH11 (calm): So that's it. We stop building what we like.
+CH11 (calm): So that's it. No more building what we like.
 CH01 (reveal): And start building what people actually buy.
 CH11 (irony): Our own standard. It was a lovely idea.
 
@@ -316,7 +316,7 @@ CH02 (calm): I'll be back for the next one.
 
 NARRATOR (reveal): Then came Microsoft, the company whose standard had beaten the NV1 [F004].
 NARRATOR (reveal): In April 2000, it paid Nvidia a {{$200 million}} advance on future Xbox chip purchases [F017].
-NARRATOR (irony): Bet two, scored: won.
+NARRATOR (irony): Bet two, scored: a win.
 NARRATOR (tension, relaunch): Years later, Nvidia chips started dying inside people's laptops [F021].
 
 ## S07 · The laptops fail

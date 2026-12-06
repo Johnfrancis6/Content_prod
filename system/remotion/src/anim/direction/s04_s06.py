@@ -220,7 +220,7 @@ shot("SH06.04.04", "B06.04", "L06.04.03", "B06.04:end", "wide", cam([1000, 560, 
 scene("B06.05", "flow", items=[{"kind": "flow", "from": "Microsoft", "to": "Nvidia", "fact": "F017", "t0": T("L06.05.01:Microsoft"), "t1": T("L06.05.02:$200"), "label": "advance on future Xbox chip purchases"}])
 scene("B06.05b", "ledger", block="B06.05", dim=T("L06.05.04:dying"),
       items=[{"kind": "ledger", "rows": [{"label": "Bet 1"}, {"label": "Bet 2"}],
-              "stamps": [{"row": 0, "text": "lost", "t": T("B06.05") - 30, "tone": "down"}, {"row": 1, "text": "won", "t": T("L06.05.03:won"), "tone": "up"}]}])
+              "stamps": [{"row": 0, "text": "lost", "t": T("B06.05") - 30, "tone": "down"}, {"row": 1, "text": "won", "t": T("L06.05.03:win"), "tone": "up"}]}])
 shot("SH06.05.01", "B06.05", "B06.05", "L06.05.02", "insert", cam([960, 540, 1.08], [960, 540, 1.0], "slow pull-back", "the enemy of bet one"), [{"kind": "component", "name": "MoneyFlow", "props": {"from": "Microsoft", "to": "Nvidia", "amount_fact": "F017", "direction": "ltr"}}])
 shot("SH06.05.02", "B06.05", "L06.05.02", "L06.05.03", "insert", cam([960, 520, 1.0], [960, 500, 1.12], "slow push-in", "the money moves left to right"), [{"kind": "component", "name": "MoneyFlow", "props": {"amount_fact": "F017"}}], hold_after_impact_s=1.0, source_on_screen="F017 · SEC EDGAR, 10-K405 fiscal 2001")
 shot("SH06.05.03", "B06.05", "L06.05.03", "L06.05.04", "insert", cam([960, 560, 1.15], [960, 540, 1.3], "slow push-in", "bet two scored"), [{"kind": "component", "name": "Ledger"}], scene="B06.05b")
