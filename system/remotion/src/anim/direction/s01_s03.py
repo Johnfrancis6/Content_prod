@@ -142,7 +142,7 @@ scene("B03.02", "workshop", recon=True, lamp="low",
       props=[{"id": "nv1", "kind": "board", "keys": [{"t": T("B03.02"), "x": 960, "y": 696}, {"t": T("L03.02.01:it.-0.3"), "by": "CH01:R"},
                                                      {"t": T("L03.02.02:lovely+0.6"), "x": 960, "y": 696}]}])
 fshot("SH03.02.01", "B03.02", "B03.02", "L03.02.02", "wide", ["CH01", "CH03"], move="push-in", why="the pride in the room")
-fshot("SH03.02.02", "B03.02", "L03.02.02", "L03.02.03", "over-the-shoulder", ["CH03"], move="hold", why="the one man who pays", fg={"actor": "CH01", "x": 330, "ground": 1500, "scale": 1.45})
+fshot("SH03.02.02", "B03.02", "L03.02.02", "L03.02.03", "over-the-shoulder", ["CH03"], move="hold", why="the one man who pays", at=-15, fg={"actor": "CH01", "x": 330, "ground": 1500, "scale": 1.45})
 fshot("SH03.02.03", "B03.02", "L03.02.03", "L03.02.04", "medium", ["CH01"], move="push-in", why="our own standard")
 fshot("SH03.02.04", "B03.02", "L03.02.04", "L03.02.05", "medium", ["CH03"], move="push-in", why="the doubt, a gentle tap")
 fshot("SH03.02.05", "B03.02", "L03.02.05", "L03.02.06", "close-up", ["CH01"], move="push-in", why="they'll come")

@@ -181,7 +181,7 @@ scene("B06.03", "below", recon=True,
 shot("SH06.03.01", "B06.03", "B06.03", "L06.03.02", "wide", cam([1000, 560, 1.12], [960, 560, 1.18], "slow push-in", "the customer comes back"), chars("CH01", "CH03"))
 shot("SH06.03.02", "B06.03", "L06.03.02", "L06.03.03", "over-the-shoulder", cam([790, 510, 1.7], [790, 510, 1.78], "hold", "her answer, a small smile"), chars("CH01"),
      fg={"actor": "CH03", "x": 1650, "ground": 1520, "scale": 1.45})
-shot("SH06.03.03", "B06.03", "L06.03.03", "B06.03:end", "medium", cam([1120, 500, 1.65], [1110, 500, 1.75], "slow push-in", "'a lot more'"), chars("CH03"))
+shot("SH06.03.03", "B06.03", "L06.03.03", "B06.03:end", "medium", {**cam([1120, 500, 1.65], [1110, 500, 1.75], "slow push-in", "'a lot more'"), "at": -15}, chars("CH03"))
 
 # ---------------- B06.04 the shop counter ----------------
 CT = 690

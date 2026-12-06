@@ -5367,7 +5367,8 @@
      "CH03"
     ],
     "move": "hold",
-    "why": "the one man who pays"
+    "why": "the one man who pays",
+    "at": -15
    },
    "scene": "B03.02"
   },
@@ -6419,7 +6420,8 @@
      "CH03"
     ],
     "move": "push-in",
-    "why": "'a lot more'"
+    "why": "'a lot more'",
+    "at": -15
    },
    "scene": "B06.03"
   },
