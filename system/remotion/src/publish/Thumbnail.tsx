@@ -282,11 +282,12 @@ const E2: React.FC = () => {
 // F/G (Franco 2026-12-06): backgrounds generated with Cloudflare Workers AI
 // @cf/black-forest-labs/flux-1-schnell (Apache-2.0; no text, no logo, no person: bible §9.1, §9.3);
 // Huang (CH05, as drawn in the video), the Nvidia mark and the name are placed in code.
-const GEN: Record<'F' | 'G', {bg: string; x: number; ground: number; scale: number; brand: [number, number, number]}> = {
+const GEN: Record<'F' | 'G' | 'H', {bg: string; x: number; ground: number; scale: number; brand: [number, number, number]}> = {
   F: {bg: 'thumb/gen/city_flux1schnell.jpg', x: 960, ground: 1560, scale: 1.3, brand: [455, 45, 1]},
+  H: {bg: 'thumb/gen/tower_flux1schnell.jpg', x: 300, ground: 1560, scale: 1.15, brand: [0, 0, 1]},
   G: {bg: 'thumb/gen/workshop_flux1schnell.jpg', x: 300, ground: 1480, scale: 1.2, brand: [700, 760, 1]},
 };
-const Gen: React.FC<{v: 'F' | 'G'}> = ({v}) => {
+const Gen: React.FC<{v: 'F' | 'G' | 'H'}> = ({v}) => {
   const g = GEN[v];
   const a = makeActor({id: 'CH05', cast: 'CH05', look: '2024–26', x: g.x, ground: g.ground, scale: g.scale, tw: v === 'G' ? 0.35 : 0, actions: []});
   const positions: Record<string, [number, number]> = {CH05: solve(evaluate(standPose(a.spec.x, a.spec.tw), a.clips, 0, a.build), a.build).head};
@@ -300,7 +301,12 @@ const Gen: React.FC<{v: 'F' | 'G'}> = ({v}) => {
         <StyleCtx.Provider value={STYLES.A}>
           <Figure id="CH05" pose={pose} j={joints} b={a.build} look={a.look} hairLag={hairLag} />
         </StyleCtx.Provider>
-        {v === 'F' ? <Brand /> : (
+        {v === 'H' ? (
+          <g>
+            <NvMark x={868} y={470} s={1.1} />
+            <text x={1890} y={1040} textAnchor="end" fontFamily="Caveat Brush" fontSize={200} fill="#fff" stroke={INK} strokeWidth={24} paintOrder="stroke" strokeLinejoin="round" transform="rotate(-3 1550 980)">NVIDIA</text>
+          </g>
+        ) : v === 'F' ? <Brand /> : (
           <g>
             <NvMark x={1215} y={30} s={0.62} />
             <text x={1890} y={150} textAnchor="end" fontFamily="Caveat Brush" fontSize={160} fill="#fff" stroke={INK} strokeWidth={20} paintOrder="stroke" strokeLinejoin="round" transform="rotate(-2 1500 100)">NVIDIA</text>
@@ -311,5 +317,5 @@ const Gen: React.FC<{v: 'F' | 'G'}> = ({v}) => {
   );
 };
 
-export const Thumbnail: React.FC<{variant: 'A' | 'B' | 'C' | 'D' | 'E' | 'E2' | 'F' | 'G'}> = ({variant}) =>
-  variant === 'A' ? <A /> : variant === 'B' ? <B /> : variant === 'C' ? <C /> : variant === 'D' ? <D /> : variant === 'E2' ? <E2 /> : variant === 'F' || variant === 'G' ? <Gen v={variant} /> : <E />;
+export const Thumbnail: React.FC<{variant: 'A' | 'B' | 'C' | 'D' | 'E' | 'E2' | 'F' | 'G' | 'H'}> = ({variant}) =>
+  variant === 'A' ? <A /> : variant === 'B' ? <B /> : variant === 'C' ? <C /> : variant === 'D' ? <D /> : variant === 'E2' ? <E2 /> : variant === 'F' || variant === 'G' || variant === 'H' ? <Gen v={variant} /> : <E />;

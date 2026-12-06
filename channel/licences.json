@@ -614,6 +614,19 @@
    "decision": "D-75",
    "video": "001-nvidia",
    "notes": "thumbnail options E2, F, G"
+  },
+  {
+   "kind": "image",
+   "source": "Cloudflare Workers AI, model @cf/black-forest-labs/flux-1-schnell (account connected through the session proxy)",
+   "licence": "FLUX.1 [schnell] weights: Apache-2.0 (commercial use allowed); Workers AI model terms link: https://bfl.ai/legal/terms-of-service (not read in full, 2026-12-06)",
+   "url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-75",
+   "video": "001-nvidia",
+   "id": "LIC-CF-0003",
+   "item": "Thumbnail background H: worm's-eye view of skyscrapers leaning in, one dominant tower with a blank glowing green panel (no text, no logo, no person), cropped 16:9",
+   "notes": "system/remotion/public/thumb/gen/tower_flux1schnell.jpg; option H, chosen among 4 generations; Nvidia mark placed on the panel in code"
   }
  ]
 }
