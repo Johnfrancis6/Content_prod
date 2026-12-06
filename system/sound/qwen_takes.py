@@ -150,7 +150,7 @@ def main():
     def write_meta(takes):
         meta = {"model": MODEL, "mode": "ICL voice clone", "voices": refs, "seed": a.seed,
                 "load_s": round(load_s, 1), "script": a.script, "lines": a.lines,
-                "lexicon": [f"{w} → {s}" for w, s in lex], "note": a.note, "spoken_decimals": a.spoken_decimals,
+                "lexicon": [f"{w} → {s}" for w, s in lex], "note": a.note,
                 "scratch": "never published", "takes": takes}
         if not a.cast:  # keep the single-voice fields of the 05d record
             meta.update(refs["*"])
@@ -176,7 +176,8 @@ def main():
         sf.write(f, wavs[0], sr)
         takes.append({"line": l["id"], "speaker": l["speaker"], "text": l["text"], "said": said, "file": f.name,
                       "audio_s": round(len(wavs[0]) / sr, 3), "compute_s": round(time.time() - t1, 1),
-                      **({"seed": a.seed} if a.seed != 1234 else {}), **({"remade": True} if l["id"] in remake else {})})
+                      **({"seed": a.seed} if a.seed != 1234 else {}), **({"spoken_decimals": True} if said != speak(l["text"], lex) else {}),
+                      **({"remade": True} if l["id"] in remake else {})})
         print(takes[-1], flush=True)
         write_meta(all_takes())  # after every take: a stopped run resumes from here
     write_meta(all_takes())

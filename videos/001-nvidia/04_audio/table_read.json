@@ -1,0 +1,1699 @@
+{
+ "video": "001-nvidia",
+ "script_version": 5,
+ "date": "2026-12-06",
+ "takes": "audio/table_read/takes",
+ "mix": "audio/table_read/table_read.mp3",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "voices": {
+  "NARRATOR": "NARRATOR_sample.mp3",
+  "CH01": "CH01_sample.mp3",
+  "CH02": "CH02_sample.mp3",
+  "CH03": "CH03_sample.mp3",
+  "CH04": "CH04_sample.mp3",
+  "CH05": "CH05_sample.mp3",
+  "CH11": "CH11_sample.mp3",
+  "CH17": "CH17_sample.mp3"
+ },
+ "gap_s": 0.5,
+ "loudness": "each take loudnorm I=-18 LUFS, TP -2 dB",
+ "running_time_s": 688.59,
+ "words": 1759,
+ "wpm_with_gaps_and_silences": 153.3,
+ "speech_only_wpm": 178.6,
+ "min_match": 0.95,
+ "lines_checked": 149,
+ "lines_at_or_above_min": 120,
+ "flags": [
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "match": 0.667,
+   "heard": "That company was in video.",
+   "verdict": "open"
+  },
+  {
+   "id": "L01.01.06",
+   "speaker": "NARRATOR",
+   "match": 0.919,
+   "heard": "So how did a graphics chip startup that nearly failed become the company the AI industry depends on?",
+   "verdict": "open"
+  },
+  {
+   "id": "L02.04.02",
+   "speaker": "NARRATOR",
+   "match": 0.9,
+   "heard": "In 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowski and Curtis Priam.",
+   "verdict": "open"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "match": 0.903,
+   "heard": "Its first chip, the NV-1, came out in May 1995, aimed mostly at game consoles.",
+   "verdict": "open"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "match": 0.87,
+   "heard": "In 1995, one boardmaker, Diamond, brought in 86% of NVIDIA's revenue.",
+   "verdict": "open"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "CH11",
+   "match": 0.833,
+   "heard": "Who's still running for our chip?",
+   "verdict": "open"
+  },
+  {
+   "id": "L04.02.05",
+   "speaker": "NARRATOR",
+   "match": 0.929,
+   "heard": "By late 1998, its losses added up to a whole of about $17.1 million.",
+   "verdict": "open"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "match": 0.923,
+   "heard": "The customer was Sega. Across the table sat a Sega executive, Shoichiro Iramajiri.",
+   "verdict": "open"
+  },
+  {
+   "id": "L05.04.01",
+   "speaker": "CH11",
+   "match": 0.889,
+   "heard": "So that's it, we stopped building what we like.",
+   "verdict": "open"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "match": 0.909,
+   "heard": "It did. In August 1997, NVIDIA began shipping the Riva 128, built to work with Microsoft's Direct3D.",
+   "verdict": "open"
+  },
+  {
+   "id": "L06.05.03",
+   "speaker": "NARRATOR",
+   "match": 0.286,
+   "heard": "Bet2 scored 1.",
+   "verdict": "open"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "match": 0.917,
+   "heard": "Kuda let a graphics chip crunch data, not only draw 3D graphics.",
+   "verdict": "open"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "CH17",
+   "match": 0.833,
+   "heard": "Not yours, not mine. The chips.",
+   "verdict": "open"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "match": 0.875,
+   "heard": "Their names were Alex Krzyzewski and Ilya Sutskever.",
+   "verdict": "open"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "match": 0.923,
+   "heard": "They trained it on a computer in Krzyzewski's bedroom at his parents' house.",
+   "verdict": "open"
+  },
+  {
+   "id": "L08.03.01",
+   "speaker": "NARRATOR",
+   "match": 0.919,
+   "heard": "Bet3 gets a score, but it's Nvidia's score, this, the company says, is when CUDA finally paid off.",
+   "verdict": "open"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "CH02",
+   "match": 0.857,
+   "heard": "more of those, all the same models?",
+   "verdict": "open"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "CH17",
+   "match": 0.769,
+   "heard": "You don't even play games anymore.",
+   "verdict": "open"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "match": 0.917,
+   "heard": "An investor's lawsuit over those sales is still open, with nothing decided.",
+   "verdict": "open"
+  },
+  {
+   "id": "L10.03.01",
+   "speaker": "NARRATOR",
+   "match": 0.897,
+   "heard": "In February 2022, Nvidia and arms owner called it off, citing significant regulatory challenges.",
+   "verdict": "open"
+  },
+  {
+   "id": "L10.03.03",
+   "speaker": "NARRATOR",
+   "match": 0.933,
+   "heard": "Bet 4 scored as far as the documents go, one company bought, one deal lost.",
+   "verdict": "open"
+  },
+  {
+   "id": "L10.03.04",
+   "speaker": "NARRATOR",
+   "match": 0.941,
+   "heard": "Then, in the year a chatbot called ChatGPT came out, the bill came due in NVIDIA's favor.",
+   "verdict": "open"
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "match": 0.909,
+   "heard": "It became known as the Deep Seek sell-off, and the exact figure depends on who counted.",
+   "verdict": "open"
+  },
+  {
+   "id": "L12.02.01",
+   "speaker": "NARRATOR",
+   "match": 0.905,
+   "heard": "In August 2022, Nvidia said the U.S. government now required a license to export its A100 and H100 chips to China.",
+   "verdict": "open"
+  },
+  {
+   "id": "L12.03.01",
+   "speaker": "CH04",
+   "match": 0.917,
+   "heard": "From today, some of your chips need a license before they ship.",
+   "verdict": "open"
+  },
+  {
+   "id": "L12.04.02",
+   "speaker": "NARRATOR",
+   "match": 0.667,
+   "heard": "Another made up 14 percent.",
+   "verdict": "open"
+  },
+  {
+   "id": "L13.02.01",
+   "speaker": "NARRATOR",
+   "match": 0.903,
+   "heard": "In July, 2026, Huang and Ira Majiri stood together on a stage in a Tokyo arcade.",
+   "verdict": "open"
+  },
+  {
+   "id": "L13.02.03",
+   "speaker": "NARRATOR",
+   "match": 0.917,
+   "heard": "Huang's lesson from that first bet, as he put it in 2023, confronting our mistake and with humility, asking for help saved in video.",
+   "verdict": "open"
+  },
+  {
+   "id": "L13.03.01",
+   "speaker": "NARRATOR",
+   "match": 0.857,
+   "heard": "So how did a startup that nearly failed get here?",
+   "verdict": "open"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "B01.01",
+   "start": 0.0,
+   "end": 34.746,
+   "silence_s": 0
+  },
+  {
+   "id": "B01.02",
+   "start": 34.746,
+   "end": 36.746,
+   "silence_s": 2.0
+  },
+  {
+   "id": "B02.01",
+   "start": 36.746,
+   "end": 39.746,
+   "silence_s": 3.0
+  },
+  {
+   "id": "B02.02",
+   "start": 39.746,
+   "end": 59.045,
+   "silence_s": 0
+  },
+  {
+   "id": "B02.03",
+   "start": 59.045,
+   "end": 61.045,
+   "silence_s": 2.0
+  },
+  {
+   "id": "B02.04",
+   "start": 61.045,
+   "end": 85.437,
+   "silence_s": 0
+  },
+  {
+   "id": "B03.01",
+   "start": 85.437,
+   "end": 103.894,
+   "silence_s": 0
+  },
+  {
+   "id": "B03.02",
+   "start": 103.894,
+   "end": 124.508,
+   "silence_s": 0
+  },
+  {
+   "id": "B03.03",
+   "start": 124.508,
+   "end": 137.314,
+   "silence_s": 0
+  },
+  {
+   "id": "B04.01",
+   "start": 137.314,
+   "end": 151.711,
+   "silence_s": 0
+  },
+  {
+   "id": "B04.02",
+   "start": 151.711,
+   "end": 182.819,
+   "silence_s": 0
+  },
+  {
+   "id": "B04.03",
+   "start": 182.819,
+   "end": 186.819,
+   "silence_s": 4.0
+  },
+  {
+   "id": "B04.04",
+   "start": 186.819,
+   "end": 192.996,
+   "silence_s": 0
+  },
+  {
+   "id": "B05.01",
+   "start": 192.996,
+   "end": 201.04,
+   "silence_s": 0
+  },
+  {
+   "id": "B05.02",
+   "start": 201.04,
+   "end": 204.54,
+   "silence_s": 3.5
+  },
+  {
+   "id": "B05.03",
+   "start": 204.54,
+   "end": 232.229,
+   "silence_s": 0
+  },
+  {
+   "id": "B05.04",
+   "start": 232.229,
+   "end": 241.619,
+   "silence_s": 0
+  },
+  {
+   "id": "B05.05",
+   "start": 241.619,
+   "end": 248.49,
+   "silence_s": 0
+  },
+  {
+   "id": "B06.01",
+   "start": 248.49,
+   "end": 261.442,
+   "silence_s": 0
+  },
+  {
+   "id": "B06.02",
+   "start": 261.442,
+   "end": 271.891,
+   "silence_s": 0
+  },
+  {
+   "id": "B06.03",
+   "start": 271.891,
+   "end": 281.848,
+   "silence_s": 0
+  },
+  {
+   "id": "B06.04",
+   "start": 281.848,
+   "end": 291.212,
+   "silence_s": 0
+  },
+  {
+   "id": "B06.05",
+   "start": 291.212,
+   "end": 308.276,
+   "silence_s": 0
+  },
+  {
+   "id": "B07.01",
+   "start": 308.276,
+   "end": 325.216,
+   "silence_s": 0
+  },
+  {
+   "id": "B07.02",
+   "start": 325.216,
+   "end": 336.892,
+   "silence_s": 0
+  },
+  {
+   "id": "B07.03",
+   "start": 336.892,
+   "end": 367.229,
+   "silence_s": 0
+  },
+  {
+   "id": "B08.01",
+   "start": 367.229,
+   "end": 370.248,
+   "silence_s": 0
+  },
+  {
+   "id": "B08.02",
+   "start": 370.248,
+   "end": 401.431,
+   "silence_s": 2.5
+  },
+  {
+   "id": "B08.03",
+   "start": 401.431,
+   "end": 414.24,
+   "silence_s": 0
+  },
+  {
+   "id": "B09.01",
+   "start": 414.24,
+   "end": 422.373,
+   "silence_s": 0
+  },
+  {
+   "id": "B09.02",
+   "start": 422.373,
+   "end": 449.168,
+   "silence_s": 0
+  },
+  {
+   "id": "B10.01",
+   "start": 449.168,
+   "end": 462.772,
+   "silence_s": 0
+  },
+  {
+   "id": "B10.02",
+   "start": 462.772,
+   "end": 484.982,
+   "silence_s": 0
+  },
+  {
+   "id": "B10.03",
+   "start": 484.982,
+   "end": 508.482,
+   "silence_s": 0
+  },
+  {
+   "id": "B11.01",
+   "start": 508.482,
+   "end": 531.136,
+   "silence_s": 0
+  },
+  {
+   "id": "B11.02",
+   "start": 531.136,
+   "end": 548.596,
+   "silence_s": 0
+  },
+  {
+   "id": "B11.03",
+   "start": 548.596,
+   "end": 559.026,
+   "silence_s": 0
+  },
+  {
+   "id": "B12.01",
+   "start": 559.026,
+   "end": 568.266,
+   "silence_s": 0
+  },
+  {
+   "id": "B12.02",
+   "start": 568.266,
+   "end": 592.231,
+   "silence_s": 0
+  },
+  {
+   "id": "B12.03",
+   "start": 592.231,
+   "end": 602.877,
+   "silence_s": 0
+  },
+  {
+   "id": "B12.04",
+   "start": 602.877,
+   "end": 621.374,
+   "silence_s": 0
+  },
+  {
+   "id": "B13.01",
+   "start": 621.374,
+   "end": 624.374,
+   "silence_s": 3.0
+  },
+  {
+   "id": "B13.02",
+   "start": 624.374,
+   "end": 642.601,
+   "silence_s": 0
+  },
+  {
+   "id": "B13.03",
+   "start": 642.601,
+   "end": 685.592,
+   "silence_s": 0
+  },
+  {
+   "id": "B13.04",
+   "start": 685.592,
+   "end": 688.592,
+   "silence_s": 3.0
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "start": 0.0,
+   "end": 4.488,
+   "match": 1.0,
+   "heard": "Early in 1996, a young chip company stopped selling its very first chip."
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "start": 4.988,
+   "end": 6.008,
+   "match": 0.667,
+   "heard": "That company was in video."
+  },
+  {
+   "id": "L01.01.03",
+   "speaker": "NARRATOR",
+   "start": 6.508,
+   "end": 10.908,
+   "match": 1.0,
+   "heard": "Its own prospectus admits it lost money every year until late 1997."
+  },
+  {
+   "id": "L01.01.04",
+   "speaker": "NARRATOR",
+   "start": 11.408,
+   "end": 14.759,
+   "match": 1.0,
+   "heard": "by the company's own later account, it came close to bankruptcy."
+  },
+  {
+   "id": "L01.01.05",
+   "speaker": "NARRATOR",
+   "start": 15.259,
+   "end": 21.883,
+   "match": 1.0,
+   "heard": "Now jump to fiscal 2026, when the same company brought in $215.9 billion in revenue."
+  },
+  {
+   "id": "L01.01.06",
+   "speaker": "NARRATOR",
+   "start": 22.383,
+   "end": 28.181,
+   "match": 0.919,
+   "heard": "So how did a graphics chip startup that nearly failed become the company the AI industry depends on?"
+  },
+  {
+   "id": "L01.01.07",
+   "speaker": "NARRATOR",
+   "start": 28.681,
+   "end": 34.246,
+   "match": 1.0,
+   "heard": "We'll keep score the way the paperwork allows. One bet at a time and bet one is already lost."
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "start": 39.746,
+   "end": 44.371,
+   "match": 1.0,
+   "heard": "Before the chips, there was a boy at a tiny boarding school in the mountains of Eastern Kentucky."
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "start": 44.871,
+   "end": 48.54,
+   "match": 1.0,
+   "heard": "His name was Jensen Huang, and the school gave him the bathrooms to clean."
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "start": 49.04,
+   "end": 50.081,
+   "match": 1.0,
+   "heard": "Not the start you'd expect."
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "start": 50.581,
+   "end": 54.27,
+   "match": 1.0,
+   "heard": "Decades later, he told NPR about the other boys."
+  },
+  {
+   "id": "L02.02.05",
+   "speaker": "CH05",
+   "start": 54.77,
+   "end": 58.545,
+   "match": 1.0,
+   "heard": "They all had pocket knives, and when they get in fights, it's not pretty."
+  },
+  {
+   "id": "L02.04.01",
+   "speaker": "NARRATOR",
+   "start": 61.045,
+   "end": 65.345,
+   "match": 1.0,
+   "heard": "Years later, he was working in chips at AMD and at LSI Logic."
+  },
+  {
+   "id": "L02.04.02",
+   "speaker": "NARRATOR",
+   "start": 65.845,
+   "end": 73.364,
+   "match": 0.9,
+   "heard": "In 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowski and Curtis Priam."
+  },
+  {
+   "id": "L02.04.03",
+   "speaker": "NARRATOR",
+   "start": 73.864,
+   "end": 79.174,
+   "match": 1.0,
+   "heard": "Their idea, a chip that could put realistic 3D graphics on an ordinary personal computer."
+  },
+  {
+   "id": "L02.04.04",
+   "speaker": "NARRATOR",
+   "start": 79.674,
+   "end": 84.937,
+   "match": 1.0,
+   "heard": "Nearly every room after this one turns on the same question. Who will actually use the chip?"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "start": 85.437,
+   "end": 89.248,
+   "match": 1.0,
+   "heard": "The three founded NVIDIA that April with Huang as chief executive."
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "start": 89.748,
+   "end": 95.948,
+   "match": 0.903,
+   "heard": "Its first chip, the NV-1, came out in May 1995, aimed mostly at game consoles."
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "start": 96.448,
+   "end": 101.774,
+   "match": 1.0,
+   "heard": "It used a standard of Nvidia's own design, so games would have to be written especially for it."
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "start": 102.274,
+   "end": 103.394,
+   "match": 1.0,
+   "heard": "That's bet number one."
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "CH01",
+   "start": 103.894,
+   "end": 106.425,
+   "match": 1.0,
+   "heard": "Look at it. Every part designed in this room."
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "CH03",
+   "start": 106.925,
+   "end": 110.146,
+   "match": 1.0,
+   "heard": "It's lovely work, and it only speaks your own language."
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "CH01",
+   "start": 110.646,
+   "end": 113.152,
+   "match": 1.0,
+   "heard": "Our own standard, it doesn't copy anybody."
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "CH03",
+   "start": 113.652,
+   "end": 116.604,
+   "match": 1.0,
+   "heard": "And if the game makers decide to write for something else..."
+  },
+  {
+   "id": "L03.02.05",
+   "speaker": "CH01",
+   "start": 117.104,
+   "end": 120.178,
+   "match": 1.0,
+   "heard": "They'll come to us. Once they see it run, they'll come."
+  },
+  {
+   "id": "L03.02.06",
+   "speaker": "CH03",
+   "start": 120.678,
+   "end": 124.008,
+   "match": 1.0,
+   "heard": "I surely hope so. I've got a warehouse to fill."
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "start": 124.508,
+   "end": 127.304,
+   "match": 1.0,
+   "heard": "that buyer is made up, the dependence is not."
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "start": 127.804,
+   "end": 133.193,
+   "match": 0.87,
+   "heard": "In 1995, one boardmaker, Diamond, brought in 86% of NVIDIA's revenue."
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "start": 133.693,
+   "end": 136.814,
+   "match": 1.0,
+   "heard": "So what happens when the industry picks somebody else's standard?"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "CH11",
+   "start": 137.314,
+   "end": 138.129,
+   "match": 1.0,
+   "heard": "What is this?"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "CH11",
+   "start": 138.629,
+   "end": 140.119,
+   "match": 0.833,
+   "heard": "Who's still running for our chip?"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "CH01",
+   "start": 140.619,
+   "end": 143.585,
+   "match": 1.0,
+   "heard": "Nobody. The whole industry went the other way."
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "CH11",
+   "start": 144.085,
+   "end": 146.655,
+   "match": 1.0,
+   "heard": "Then, what do we tell our customer on Monday?"
+  },
+  {
+   "id": "L04.01.05",
+   "speaker": "CH01",
+   "start": 147.155,
+   "end": 147.699,
+   "match": 1.0,
+   "heard": "I don't know."
+  },
+  {
+   "id": "L04.01.06",
+   "speaker": "CH11",
+   "start": 148.199,
+   "end": 151.211,
+   "match": 1.0,
+   "heard": "Then we'd better find out before Monday does."
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "start": 151.711,
+   "end": 154.01,
+   "match": 1.0,
+   "heard": "That scene is ours. The filing is not."
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "start": 154.51,
+   "end": 159.683,
+   "match": 1.0,
+   "heard": "A standard is the shared language games are written in. Pick the wrong one and nobody writes for you."
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "start": 160.183,
+   "end": 165.887,
+   "match": 1.0,
+   "heard": "As the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed."
+  },
+  {
+   "id": "L04.02.04",
+   "speaker": "NARRATOR",
+   "start": 166.387,
+   "end": 171.727,
+   "match": 1.0,
+   "heard": "It also dropped its next chip, built for a game console and started one for the ordinary PC."
+  },
+  {
+   "id": "L04.02.05",
+   "speaker": "NARRATOR",
+   "start": 172.227,
+   "end": 177.659,
+   "match": 0.929,
+   "heard": "By late 1998, its losses added up to a whole of about $17.1 million."
+  },
+  {
+   "id": "L04.02.06",
+   "speaker": "NARRATOR",
+   "start": 178.159,
+   "end": 182.319,
+   "match": 1.0,
+   "heard": "In other words, its losses still outweighed every profit it had ever made."
+  },
+  {
+   "id": "L04.04.01",
+   "speaker": "NARRATOR",
+   "start": 186.819,
+   "end": 192.496,
+   "match": 1.0,
+   "heard": "The next move took nerve, asking for help from the very customer whose contract Nvidia was giving up."
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "start": 192.996,
+   "end": 198.033,
+   "match": 1.0,
+   "heard": "Huang has a phrase for moments like this, one he says he has used for more than three decades."
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "CH05",
+   "start": 198.533,
+   "end": 200.54,
+   "match": 1.0,
+   "heard": "30 days from going out of business."
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "start": 204.54,
+   "end": 210.508,
+   "match": 0.923,
+   "heard": "The customer was Sega. Across the table sat a Sega executive, Shoichiro Iramajiri."
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "start": 211.008,
+   "end": 214.521,
+   "match": 1.0,
+   "heard": "What was said, we only know from Huang himself years later."
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "CH05",
+   "start": 215.021,
+   "end": 223.209,
+   "match": 1.0,
+   "heard": "I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance."
+  },
+  {
+   "id": "L05.03.04",
+   "speaker": "CH05",
+   "start": 223.709,
+   "end": 227.081,
+   "match": 1.0,
+   "heard": "He thought about it for a couple of days and said, we'll do it."
+  },
+  {
+   "id": "L05.03.05",
+   "speaker": "NARRATOR",
+   "start": 227.581,
+   "end": 231.729,
+   "match": 1.0,
+   "heard": "Sega put $5 million into Nvidia, as Huang and Sega tell it."
+  },
+  {
+   "id": "L05.04.01",
+   "speaker": "CH11",
+   "start": 232.229,
+   "end": 235.09,
+   "match": 0.889,
+   "heard": "So that's it, we stopped building what we like."
+  },
+  {
+   "id": "L05.04.02",
+   "speaker": "CH01",
+   "start": 235.59,
+   "end": 237.703,
+   "match": 1.0,
+   "heard": "and start building what people actually buy."
+  },
+  {
+   "id": "L05.04.03",
+   "speaker": "CH11",
+   "start": 238.203,
+   "end": 241.119,
+   "match": 1.0,
+   "heard": "our own standard. It was a lovely idea."
+  },
+  {
+   "id": "L05.05.01",
+   "speaker": "NARRATOR",
+   "start": 241.619,
+   "end": 242.908,
+   "match": 1.0,
+   "heard": "Bet one scored lost."
+  },
+  {
+   "id": "L05.05.02",
+   "speaker": "NARRATOR",
+   "start": 243.408,
+   "end": 247.99,
+   "match": 1.0,
+   "heard": "Nvidia was still alive. Now it had to build for the standard it had bet against."
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "start": 248.49,
+   "end": 256.383,
+   "match": 0.909,
+   "heard": "It did. In August 1997, NVIDIA began shipping the Riva 128, built to work with Microsoft's Direct3D."
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "start": 256.883,
+   "end": 260.942,
+   "match": 1.0,
+   "heard": "In plain terms, NVIDIA gave up its own language and learned everyone else's."
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "start": 261.442,
+   "end": 267.307,
+   "match": 0.968,
+   "heard": "Later that year, Nvidia released the GeForce 256, what it called the world's first GPU."
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "start": 267.807,
+   "end": 271.391,
+   "match": 1.0,
+   "heard": "A GPU is a chip whose whole job is drawing pictures fast."
+  },
+  {
+   "id": "L06.03.01",
+   "speaker": "CH03",
+   "start": 271.891,
+   "end": 274.485,
+   "match": 1.0,
+   "heard": "Does this one run what the games are written for?"
+  },
+  {
+   "id": "L06.03.02",
+   "speaker": "CH01",
+   "start": 274.985,
+   "end": 277.882,
+   "match": 1.0,
+   "heard": "everything they write last time you asked who would"
+  },
+  {
+   "id": "L06.03.03",
+   "speaker": "CH03",
+   "start": 278.382,
+   "end": 281.348,
+   "match": 1.0,
+   "heard": "then put me down for more, a lot more."
+  },
+  {
+   "id": "L06.04.01",
+   "speaker": "CH17",
+   "start": 281.848,
+   "end": 284.11,
+   "match": 1.0,
+   "heard": "First card? Do you even know what it does?"
+  },
+  {
+   "id": "L06.04.02",
+   "speaker": "CH02",
+   "start": 284.61,
+   "end": 286.827,
+   "match": 1.0,
+   "heard": "Not really. I'll find out tonight."
+  },
+  {
+   "id": "L06.04.03",
+   "speaker": "CH17",
+   "start": 287.327,
+   "end": 289.047,
+   "match": 1.0,
+   "heard": "famous last words, enjoy it."
+  },
+  {
+   "id": "L06.04.04",
+   "speaker": "CH02",
+   "start": 289.547,
+   "end": 290.712,
+   "match": 1.0,
+   "heard": "I'll be back for the next one."
+  },
+  {
+   "id": "L06.05.01",
+   "speaker": "NARRATOR",
+   "start": 291.212,
+   "end": 295.244,
+   "match": 1.0,
+   "heard": "Then came Microsoft, the company whose standard had beaten the NV1."
+  },
+  {
+   "id": "L06.05.02",
+   "speaker": "NARRATOR",
+   "start": 295.744,
+   "end": 301.551,
+   "match": 1.0,
+   "heard": "In April 2000, it paid NVIDIA a $200 million advance on future Xbox chip purchases."
+  },
+  {
+   "id": "L06.05.03",
+   "speaker": "NARRATOR",
+   "start": 302.051,
+   "end": 303.57,
+   "match": 0.286,
+   "heard": "Bet2 scored 1."
+  },
+  {
+   "id": "L06.05.04",
+   "speaker": "NARRATOR",
+   "start": 304.07,
+   "end": 307.776,
+   "match": 1.0,
+   "heard": "Years later, Nvidia chips started dying inside people's laptops."
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "start": 308.276,
+   "end": 315.926,
+   "match": 1.0,
+   "heard": "But first, bet three. As Nvidia tells it, from 2007, it put a feature called CUDA into every graphics chip it made."
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "start": 316.426,
+   "end": 320.622,
+   "match": 0.917,
+   "heard": "Kuda let a graphics chip crunch data, not only draw 3D graphics."
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "start": 321.122,
+   "end": 324.716,
+   "match": 1.0,
+   "heard": "The company calls it a costly bet that did not pay off for years."
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "CH02",
+   "start": 325.216,
+   "end": 328.776,
+   "match": 1.0,
+   "heard": "It just went black. Fans still running. Did I break it?"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "CH17",
+   "start": 329.276,
+   "end": 331.418,
+   "match": 1.0,
+   "heard": "Let me look, it's the graphics chip."
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "CH17",
+   "start": 331.918,
+   "end": 334.158,
+   "match": 0.833,
+   "heard": "Not yours, not mine. The chips."
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "CH02",
+   "start": 334.658,
+   "end": 336.392,
+   "match": 1.0,
+   "heard": "Great, tell that to my homework."
+  },
+  {
+   "id": "L07.03.01",
+   "speaker": "NARRATOR",
+   "start": 336.892,
+   "end": 341.642,
+   "match": 1.0,
+   "heard": "In July 2008, Nvidia told investors that some of its laptop chips were failing."
+  },
+  {
+   "id": "L07.03.02",
+   "speaker": "NARRATOR",
+   "start": 342.142,
+   "end": 347.083,
+   "match": 1.0,
+   "heard": "It recorded a $196 million charge to cover repairs and replacements."
+  },
+  {
+   "id": "L07.03.03",
+   "speaker": "NARRATOR",
+   "start": 347.583,
+   "end": 352.31,
+   "match": 1.0,
+   "heard": "In fiscal 2009, revenue fell to $3.4 billion."
+  },
+  {
+   "id": "L07.03.04",
+   "speaker": "NARRATOR",
+   "start": 352.81,
+   "end": 355.735,
+   "match": 1.0,
+   "heard": "For the year, NVIDIA lost $30 million."
+  },
+  {
+   "id": "L07.03.05",
+   "speaker": "NARRATOR",
+   "start": 356.235,
+   "end": 361.104,
+   "match": 1.0,
+   "heard": "And yet it kept spending on research, about $856 million that year."
+  },
+  {
+   "id": "L07.03.06",
+   "speaker": "NARRATOR",
+   "start": 361.604,
+   "end": 364.171,
+   "match": 1.0,
+   "heard": "No filing says how much of that went to CUDA."
+  },
+  {
+   "id": "L07.03.07",
+   "speaker": "NARRATOR",
+   "start": 364.671,
+   "end": 366.729,
+   "match": 1.0,
+   "heard": "So who was this expensive feature for?"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "start": 367.229,
+   "end": 369.748,
+   "match": 1.0,
+   "heard": "Remember CUDA, the data crunching feature?"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "start": 370.248,
+   "end": 376.991,
+   "match": 1.0,
+   "heard": "In 2012, two graduate students at the University of Toronto built a neural network, a program that learns from examples."
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "start": 377.491,
+   "end": 380.771,
+   "match": 0.875,
+   "heard": "Their names were Alex Krzyzewski and Ilya Sutskever."
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "start": 381.271,
+   "end": 385.072,
+   "match": 0.923,
+   "heard": "They trained it on a computer in Krzyzewski's bedroom at his parents' house."
+  },
+  {
+   "id": "L08.02.04",
+   "speaker": "NARRATOR",
+   "start": 385.572,
+   "end": 387.688,
+   "match": 1.0,
+   "heard": "not a university lab, a bedroom."
+  },
+  {
+   "id": "L08.02.05",
+   "speaker": "NARRATOR",
+   "start": 388.188,
+   "end": 392.036,
+   "match": 1.0,
+   "heard": "Inside were two Nvidia graphics cards, GTX 580s."
+  },
+  {
+   "id": "L08.02.06",
+   "speaker": "NARRATOR",
+   "start": 392.536,
+   "end": 394.355,
+   "match": 1.0,
+   "heard": "The training took five to six days."
+  },
+  {
+   "id": "L08.02.07",
+   "speaker": "NARRATOR",
+   "start": 394.855,
+   "end": 398.431,
+   "match": 1.0,
+   "heard": "Chips designed to draw pictures had just done something else entirely."
+  },
+  {
+   "id": "L08.03.01",
+   "speaker": "NARRATOR",
+   "start": 401.431,
+   "end": 407.031,
+   "match": 0.919,
+   "heard": "Bet3 gets a score, but it's Nvidia's score, this, the company says, is when CUDA finally paid off."
+  },
+  {
+   "id": "L08.03.02",
+   "speaker": "NARRATOR",
+   "start": 407.531,
+   "end": 409.888,
+   "match": 1.0,
+   "heard": "Not ours, yet. We'll come back to it."
+  },
+  {
+   "id": "L08.03.03",
+   "speaker": "NARRATOR",
+   "start": 410.388,
+   "end": 413.74,
+   "match": 1.0,
+   "heard": "Meanwhile, the same cards were about to find a very different buyer."
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "CH02",
+   "start": 414.24,
+   "end": 416.32,
+   "match": 0.857,
+   "heard": "more of those, all the same models?"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "CH17",
+   "start": 416.82,
+   "end": 418.476,
+   "match": 0.769,
+   "heard": "You don't even play games anymore."
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "CH02",
+   "start": 418.976,
+   "end": 420.332,
+   "match": 1.0,
+   "heard": "They're not for games now."
+  },
+  {
+   "id": "L09.01.04",
+   "speaker": "CH17",
+   "start": 420.832,
+   "end": 421.873,
+   "match": 1.0,
+   "heard": "then what are they for?"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "start": 422.373,
+   "end": 425.093,
+   "match": 1.0,
+   "heard": "Some of those cards were going into cryptocurrency mining."
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "start": 425.593,
+   "end": 432.528,
+   "match": 1.0,
+   "heard": "According to an SEC order, NVIDIA did not tell investors how much mining was driving its gaming sales in fiscal 2018."
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "start": 433.028,
+   "end": 438.868,
+   "match": 1.0,
+   "heard": "NVIDIA settled without admitting or denying the findings and paid a $5.5 million penalty."
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "start": 439.368,
+   "end": 443.688,
+   "match": 0.917,
+   "heard": "An investor's lawsuit over those sales is still open, with nothing decided."
+  },
+  {
+   "id": "L09.02.05",
+   "speaker": "NARRATOR",
+   "start": 444.188,
+   "end": 448.668,
+   "match": 1.0,
+   "heard": "By then, Nvidia wasn't only selling chips, it was trying to buy the roads between them."
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "start": 449.168,
+   "end": 455.308,
+   "match": 1.0,
+   "heard": "In 2020, Nvidia bought Mellanox, an Israeli networking company, for about $7 billion."
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "start": 455.808,
+   "end": 462.272,
+   "match": 1.0,
+   "heard": "The same year, it agreed to buy ARM, a British chip designer, in a deal valued at $40 billion."
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "NARRATOR",
+   "start": 462.772,
+   "end": 471.008,
+   "match": 1.0,
+   "heard": "Rivals objected. According to people familiar with the process, Google, Microsoft, and Qualcomm asked competition regulators to step in."
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "NARRATOR",
+   "start": 471.508,
+   "end": 477.422,
+   "match": 1.0,
+   "heard": "In December 2021, the Federal Trade Commission voted to sue to block the deal, four votes to zero."
+  },
+  {
+   "id": "L10.02.03",
+   "speaker": "NARRATOR",
+   "start": 477.922,
+   "end": 484.482,
+   "match": 1.0,
+   "heard": "The FTC said the deal would let Nvidia unfairly undermine its rivals. No court ever ruled on that claim."
+  },
+  {
+   "id": "L10.03.01",
+   "speaker": "NARRATOR",
+   "start": 484.982,
+   "end": 491.916,
+   "match": 0.897,
+   "heard": "In February 2022, Nvidia and arms owner called it off, citing significant regulatory challenges."
+  },
+  {
+   "id": "L10.03.02",
+   "speaker": "NARRATOR",
+   "start": 492.416,
+   "end": 496.37,
+   "match": 1.0,
+   "heard": "NVIDIA lost the $1.25 billion it had paid in advance."
+  },
+  {
+   "id": "L10.03.03",
+   "speaker": "NARRATOR",
+   "start": 496.87,
+   "end": 501.962,
+   "match": 0.933,
+   "heard": "Bet 4 scored as far as the documents go, one company bought, one deal lost."
+  },
+  {
+   "id": "L10.03.04",
+   "speaker": "NARRATOR",
+   "start": 502.462,
+   "end": 507.982,
+   "match": 0.941,
+   "heard": "Then, in the year a chatbot called ChatGPT came out, the bill came due in NVIDIA's favor."
+  },
+  {
+   "id": "L11.01.01",
+   "speaker": "NARRATOR",
+   "start": 508.482,
+   "end": 512.288,
+   "match": 1.0,
+   "heard": "NVIDIA's fiscal 2023 is mostly the year 2022."
+  },
+  {
+   "id": "L11.01.02",
+   "speaker": "NARRATOR",
+   "start": 512.788,
+   "end": 516.385,
+   "match": 1.0,
+   "heard": "That year, Nvidia's revenue was $27 billion."
+  },
+  {
+   "id": "L11.01.03",
+   "speaker": "NARRATOR",
+   "start": 516.885,
+   "end": 521.931,
+   "match": 1.0,
+   "heard": "Three years later, in fiscal 2026, it was $215.9 billion."
+  },
+  {
+   "id": "L11.01.04",
+   "speaker": "NARRATOR",
+   "start": 522.431,
+   "end": 524.66,
+   "match": 1.0,
+   "heard": "That's eight times as much in three years."
+  },
+  {
+   "id": "L11.01.05",
+   "speaker": "NARRATOR",
+   "start": 525.16,
+   "end": 530.636,
+   "match": 1.0,
+   "heard": "and most of it now came from data centers. The big halls of servers that companies run and rent out"
+  },
+  {
+   "id": "L11.02.01",
+   "speaker": "NARRATOR",
+   "start": 531.136,
+   "end": 535.167,
+   "match": 1.0,
+   "heard": "In March 2024, Huang introduced a new platform called Blackwell."
+  },
+  {
+   "id": "L11.02.02",
+   "speaker": "CH05",
+   "start": 535.667,
+   "end": 540.53,
+   "match": 1.0,
+   "heard": "This computer is the first of its kind where this much computing fits into this small of a space."
+  },
+  {
+   "id": "L11.02.03",
+   "speaker": "NARRATOR",
+   "start": 541.03,
+   "end": 548.096,
+   "match": 1.0,
+   "heard": "In October, 2025, Nvidia became the first company ever worth $5 trillion, all its shares added together."
+  },
+  {
+   "id": "L11.03.01",
+   "speaker": "NARRATOR",
+   "start": 548.596,
+   "end": 552.541,
+   "match": 1.0,
+   "heard": "But nine months before that record, NVIDIA had a very different Monday."
+  },
+  {
+   "id": "L11.03.02",
+   "speaker": "NARRATOR",
+   "start": 553.041,
+   "end": 558.526,
+   "match": 1.0,
+   "heard": "In January 2025, it lost nearly $600 billion of value in a single day."
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "start": 559.026,
+   "end": 563.586,
+   "match": 0.909,
+   "heard": "It became known as the Deep Seek sell-off, and the exact figure depends on who counted."
+  },
+  {
+   "id": "L12.01.02",
+   "speaker": "NARRATOR",
+   "start": 564.086,
+   "end": 567.766,
+   "match": 1.0,
+   "heard": "Reuters called it a record one day loss for any company on Wall Street."
+  },
+  {
+   "id": "L12.02.01",
+   "speaker": "NARRATOR",
+   "start": 568.266,
+   "end": 576.53,
+   "match": 0.905,
+   "heard": "In August 2022, Nvidia said the U.S. government now required a license to export its A100 and H100 chips to China."
+  },
+  {
+   "id": "L12.02.02",
+   "speaker": "NARRATOR",
+   "start": 577.03,
+   "end": 580.862,
+   "match": 1.0,
+   "heard": "Later, new export rules hit a chip made for China. The H20-"
+  },
+  {
+   "id": "L12.02.03",
+   "speaker": "NARRATOR",
+   "start": 581.362,
+   "end": 586.456,
+   "match": 1.0,
+   "heard": "Nvidia took a $4.5 billion charge for stock and orders it no longer needed."
+  },
+  {
+   "id": "L12.02.04",
+   "speaker": "NARRATOR",
+   "start": 586.956,
+   "end": 591.731,
+   "match": 1.0,
+   "heard": "Its annual report adds that Beijing has been pushing Chinese customers toward local rivals."
+  },
+  {
+   "id": "L12.03.01",
+   "speaker": "CH04",
+   "start": 592.231,
+   "end": 595.421,
+   "match": 0.917,
+   "heard": "From today, some of your chips need a license before they ship."
+  },
+  {
+   "id": "L12.03.02",
+   "speaker": "CH11",
+   "start": 595.921,
+   "end": 596.585,
+   "match": 1.0,
+   "heard": "Which ones?"
+  },
+  {
+   "id": "L12.03.03",
+   "speaker": "CH04",
+   "start": 597.085,
+   "end": 598.573,
+   "match": 1.0,
+   "heard": "the ones everyone wants."
+  },
+  {
+   "id": "L12.03.04",
+   "speaker": "CH11",
+   "start": 599.073,
+   "end": 600.451,
+   "match": 1.0,
+   "heard": "And if the answer is no..."
+  },
+  {
+   "id": "L12.03.05",
+   "speaker": "CH04",
+   "start": 600.951,
+   "end": 602.377,
+   "match": 1.0,
+   "heard": "Then, they don't ship."
+  },
+  {
+   "id": "L12.04.01",
+   "speaker": "NARRATOR",
+   "start": 602.877,
+   "end": 610.78,
+   "match": 1.0,
+   "heard": "The last dependency in fiscal 2026, a single direct customer, unnamed, made up 22% of NVIDIA's revenue."
+  },
+  {
+   "id": "L12.04.02",
+   "speaker": "NARRATOR",
+   "start": 611.28,
+   "end": 612.994,
+   "match": 0.667,
+   "heard": "Another made up 14 percent."
+  },
+  {
+   "id": "L12.04.03",
+   "speaker": "NARRATOR",
+   "start": 613.494,
+   "end": 618.454,
+   "match": 1.0,
+   "heard": "Remember Diamond at 86% back in 1995, one big buyer again."
+  },
+  {
+   "id": "L12.04.04",
+   "speaker": "NARRATOR",
+   "start": 618.954,
+   "end": 620.874,
+   "match": 1.0,
+   "heard": "So who is really holding the coin?"
+  },
+  {
+   "id": "L13.02.01",
+   "speaker": "NARRATOR",
+   "start": 624.374,
+   "end": 629.813,
+   "match": 0.903,
+   "heard": "In July, 2026, Huang and Ira Majiri stood together on a stage in a Tokyo arcade."
+  },
+  {
+   "id": "L13.02.02",
+   "speaker": "NARRATOR",
+   "start": 630.313,
+   "end": 633.539,
+   "match": 1.0,
+   "heard": "They were there to mark a new partnership between NVIDIA and Sega."
+  },
+  {
+   "id": "L13.02.03",
+   "speaker": "NARRATOR",
+   "start": 634.039,
+   "end": 642.101,
+   "match": 0.917,
+   "heard": "Huang's lesson from that first bet, as he put it in 2023, confronting our mistake and with humility, asking for help saved in video."
+  },
+  {
+   "id": "L13.03.01",
+   "speaker": "NARRATOR",
+   "start": 642.601,
+   "end": 645.21,
+   "match": 0.857,
+   "heard": "So how did a startup that nearly failed get here?"
+  },
+  {
+   "id": "L13.03.02",
+   "speaker": "NARRATOR",
+   "start": 645.71,
+   "end": 650.116,
+   "match": 1.0,
+   "heard": "It lost its first bet and survived by building for the standard it had bet against."
+  },
+  {
+   "id": "L13.03.03",
+   "speaker": "NARRATOR",
+   "start": 650.616,
+   "end": 655.654,
+   "match": 1.0,
+   "heard": "It kept CUDA in every graphics chip through years when the company says it did not pay off."
+  },
+  {
+   "id": "L13.03.04",
+   "speaker": "NARRATOR",
+   "start": 656.154,
+   "end": 660.189,
+   "match": 1.0,
+   "heard": "Then, two students trained a landmark AI network on two of its cards."
+  },
+  {
+   "id": "L13.03.05",
+   "speaker": "NARRATOR",
+   "start": 660.689,
+   "end": 666.157,
+   "match": 1.0,
+   "heard": "By fiscal 2026, data centers brought in 89.7% of NVIDIA's revenue."
+  },
+  {
+   "id": "L13.03.06",
+   "speaker": "NARRATOR",
+   "start": 666.657,
+   "end": 671.919,
+   "match": 1.0,
+   "heard": "Its total revenue was 63 times what it had been in fiscal 2009, its crisis year."
+  },
+  {
+   "id": "L13.03.07",
+   "speaker": "NARRATOR",
+   "start": 672.419,
+   "end": 678.068,
+   "match": 1.0,
+   "heard": "The line from CUDA to NVIDIA's grip on AI is our reading of these documents. None of them proves it."
+  },
+  {
+   "id": "L13.03.08",
+   "speaker": "NARRATOR",
+   "start": 678.568,
+   "end": 682.496,
+   "match": 1.0,
+   "heard": "And the giant now depends on a few customers and on Washington and Beijing."
+  },
+  {
+   "id": "L13.03.09",
+   "speaker": "NARRATOR",
+   "start": 682.996,
+   "end": 685.092,
+   "match": 1.0,
+   "heard": "The last line of the ledger is still open."
+  }
+ ],
+ "scratch": "never published"
+}
