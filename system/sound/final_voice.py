@@ -35,16 +35,20 @@ SR = 48000
 TARGET = -16.0
 GAP = 0.5
 VO1_MAX = 0.03
-RATE = (1.8, 4.6)  # words per second of speech: outside, the take is refused (a skip or a stall)
+RATE = (1.8, 4.6)
+END_DB = -30.0  # last 80 ms vs the take's RMS: recorded only. 38 % of takes end above it (the model stops right after the
+# last sound, no trailing silence) and Whisper still hears their last word; a cut word shows in the WER instead
+# ("Not the start you'd exp-", measured 2026-12-06). Every line gets a 20 ms fade-out (no click).  # words per second of speech: outside, the take is refused (a skip or a stall)
 
 # Whisper's spellings of words the voice says right (table read verdicts, session 06c), in canonical words
 EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", "krizhevsky"), ("krizhevskys", "krizhevskys"),
          ("iramajiri", "irimajiri"), ("ira majiri", "irimajiri"), ("irimajiri", "irimajiri"), ("kuda", "cuda"),
          ("license", "licence"), ("favor", "favour"), ("startup", "start up"), ("boardmaker", "board maker"),
-         ("anymore", "any more"), ("deep seek", "deepseek"), ("malachowski", "malachowsky"), ("priam", "priem"),
+         ("anymore", "any more"), ("deep seek", "deepseek"), ("malachowski", "malachowsky"), ("malakowski", "malachowsky"), ("malakowsky", "malachowsky"), ("priam", "priem"),
          ("riva one hundred twenty eight", "riva one twenty eight"), ("geforce two hundred fifty six", "geforce two fifty six"),
          ("g force", "geforce"), ("five hundred eighty s", "five eighties"), ("five eighty s", "five eighties"),
-         ("mellanocks", "mellanox"), ("dennys", "dennys"), ("data centres", "data centers"), ("direct three d", "direct three d"),
+         ("mellanocks", "mellanox"), ("hwang", "huang"), ("wong", "huang"), ("reva", "riva"), ("sitskever", "sutskever"),
+         ("sutskiver", "sutskever"), ("krizevsky", "krizhevsky"), ("dennys", "dennys"), ("data centres", "data centers"), ("direct three d", "direct three d"),
          ("shoichiro", "shoichiro"), ("o k", "okay"), ("ok", "okay"), ("percent", "percent"), ("per cent", "percent")]
 
 
@@ -53,6 +57,8 @@ HOMOPHONES = {"whole": "hole", "won": "one"}
 
 
 def canon(text):
+    while re.search(r"\b([A-Z]) (?=[A-Z]\b)", text):  # spelled letters as one word: 'S G I's' = 'SGI's'
+        text = re.sub(r"\b([A-Z]) (?=[A-Z]\b)", r"\1", text)
     t = numbers_in_words(re.sub(r"(?<=[A-Za-z])(?=\d)|(?<=\d)(?=[A-Za-z])", " ", text.replace(",", "")))
     t = t.lower().replace("’", "'").replace("'", "").replace("-", " ").replace("—", " ")
     toks = re.findall(r"[a-z0-9]+", t)
@@ -67,8 +73,9 @@ def canon(text):
         if w:
             out.append(w)
     s = " " + " ".join(out) + " "
-    for a, b in EQUIV:
-        s = s.replace(f" {a} ", f" {b} ")
+    for _ in range(2):  # twice: a name fixed first can complete a longer entry ('reva' → 'riva' → 'riva one twenty eight')
+        for a, b in EQUIV:
+            s = s.replace(f" {a} ", f" {b} ")
     return [HOMOPHONES.get(w, w) for w in s.split()]
 
 
@@ -80,6 +87,14 @@ def wer(ref, hyp):
         for j in range(1, len(h) + 1):
             prev, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, prev + (r[i - 1] != h[j - 1]))
     return round(d[len(h)] / max(len(r), 1), 3)
+
+
+def end_db(f):
+    """Level of the last 80 ms of a raw take against its RMS, dB: a take that stops mid-word ends loud."""
+    import numpy as np, soundfile as sf
+    y, sr = sf.read(str(f))
+    tail = np.sqrt(np.mean(y[-int(0.08 * sr):] ** 2)) + 1e-9
+    return round(float(20 * np.log10(tail / (np.sqrt(np.mean(y ** 2)) + 1e-9))), 1)
 
 
 def ff(*args):
@@ -163,6 +178,7 @@ def candidates(cands, lex, lines):
         for t in meta["takes"]:
             c = chk.get(t["line"])
             if t["line"] in want and t["said"] == want[t["line"]] and c and (d / t["file"]).exists():
+                c = {**c, "wer": wer(t["said"], c["heard"]), "end_db": end_db(d / t["file"])}  # rescored with today's canonical words
                 out.setdefault(t["line"], []).append({**t, **c, "dir": str(d), "seed": t.get("seed", meta.get("seed", 1234)),
                                                       "ref": meta["voices"][t["speaker"]]["ref"]})
     return out
@@ -217,13 +233,15 @@ def assemble(a):
         trimmed, level = work / f"{l['id']}_t.wav", out / "lines" / f"{l['id']}.wav"
         trim(Path(tk["dir"]) / tk["file"], trimmed)
         i, _ = lufs(trimmed)
-        ff("-i", trimmed, "-af", f"volume={TARGET - i:.2f}dB", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", level)
+        d0 = dur(trimmed)
+        ff("-i", trimmed, "-af", f"volume={TARGET - i:.2f}dB,afade=t=out:st={max(d0 - 0.02, 0):.3f}:d=0.02", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", level)
         kws = [{"text": k, "t_line": keyword_time(wm, level, k)} for k in l.get("keywords", [])]
         by_line[l["id"]] = {"id": l["id"], "speaker": l["speaker"], "tone": l.get("tone"), "text": l["text"], "spoken": tk["said"],
                             "ref_clip": tk["ref"], "file": f"audio/lines/{l['id']}.wav", "take": tk["file"], "seed": tk["seed"],
                             "candidates": [{"seed": t["seed"], "wer": t["wer"], "f0_ratio": t["f0_ratio"]} for t in cands[l["id"]]],
                             "duration_s": round(dur(level), 3), "words_per_s": tk["words_per_s"], "heard": tk["heard"], "wer": tk["wer"], "f0_ratio": tk["f0_ratio"],
-                            "retake": retake, "status": "ok" if tk["wer"] <= VO1_MAX else "check", "_kws": kws}
+                            "end_db": tk["end_db"], "retake": retake,
+                            "status": "ok" if tk["wer"] <= VO1_MAX else "check", "_kws": kws}
         print(l["id"], tk["seed"], tk["wer"], tk["f0_ratio"], flush=True)
 
     blocks, parts_all, t = [], [], 0.0
