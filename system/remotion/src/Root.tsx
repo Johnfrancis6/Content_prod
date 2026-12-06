@@ -6,6 +6,7 @@ import {ModelSheet, SHEET_IDS} from './cast/ModelSheet';
 import {HookPreview160, HookPreview150, HOOK_160_FRAMES, HOOK_150_FRAMES} from './preview/HookPreview';
 import {StoryReel, ReelStill, ReelStills, LookFrame, REEL} from './reel/StoryReel';
 import {RigTest, RIGTEST_FRAMES} from './anim/RigTest';
+import {AnimTestAV, ANIM_FRAMES} from './anim/AnimTest';
 import './fonts';
 
 // Wait for the embedded fonts before any frame is captured
@@ -34,6 +35,7 @@ export const Root: React.FC = () => (
     <Composition id="ReelStills" component={ReelStills} durationInFrames={REEL.blocks.length} fps={30} width={1920} height={1080} defaultProps={{option: REEL.look}} />
     <Composition id="LookFrame" component={LookFrame} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{block: 'B03.02', line: 'L03.02.04', option: 'A' as const}} />
     <Composition id="HookPreview150" component={HookPreview150} durationInFrames={HOOK_150_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="AnimTest" component={AnimTestAV} durationInFrames={ANIM_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1920} height={1080} />
   </>
 );
