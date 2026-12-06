@@ -3,8 +3,8 @@
  "scriptVersion": 5,
  "fps": 30,
  "look": "AB",
- "timing": "estimated at 160 wpm + 0.5 s between lines",
- "total": 20506,
+ "timing": "measured (table read)",
+ "total": 20658,
  "moneyColour": "#ffb627",
  "blocks": [
   {
@@ -107,7 +107,7 @@
     "day": false
    },
    "from": 0,
-   "to": 1024,
+   "to": 1042,
    "lines": [
     {
      "id": "L01.01.01",
@@ -121,7 +121,7 @@
       "F004"
      ],
      "from": 0,
-     "to": 131
+     "to": 135
     },
     {
      "id": "L01.01.02",
@@ -131,8 +131,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 146,
-     "to": 176
+     "from": 150,
+     "to": 180
     },
     {
      "id": "L01.01.03",
@@ -144,8 +144,8 @@
      "facts": [
       "F009"
      ],
-     "from": 191,
-     "to": 311
+     "from": 195,
+     "to": 327
     },
     {
      "id": "L01.01.04",
@@ -157,8 +157,8 @@
      "facts": [
       "F006"
      ],
-     "from": 326,
-     "to": 435
+     "from": 342,
+     "to": 443
     },
     {
      "id": "L01.01.05",
@@ -172,8 +172,8 @@
      "facts": [
       "F045"
      ],
-     "from": 450,
-     "to": 604
+     "from": 458,
+     "to": 656
     },
     {
      "id": "L01.01.06",
@@ -183,8 +183,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 619,
-     "to": 795
+     "from": 671,
+     "to": 845
     },
     {
      "id": "L01.01.07",
@@ -194,8 +194,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 810,
-     "to": 1009
+     "from": 860,
+     "to": 1027
     }
    ]
   },
@@ -254,8 +254,8 @@
     "mood": "cold open: unsold stock and dread, then a jolt of scale",
     "day": false
    },
-   "from": 1024,
-   "to": 1084,
+   "from": 1042,
+   "to": 1102,
    "lines": []
   },
   {
@@ -293,8 +293,8 @@
     "mood": "origins: a grey school morning, then the warmth of a diner booth where three engineers make a plan",
     "day": false
    },
-   "from": 1084,
-   "to": 1174,
+   "from": 1102,
+   "to": 1192,
    "lines": []
   },
   {
@@ -388,8 +388,8 @@
     "mood": "origins: a grey school morning, then the warmth of a diner booth where three engineers make a plan",
     "day": false
    },
-   "from": 1174,
-   "to": 1860,
+   "from": 1192,
+   "to": 1771,
    "lines": [
     {
      "id": "L02.02.01",
@@ -401,8 +401,8 @@
      "facts": [
       "F067"
      ],
-     "from": 1174,
-     "to": 1361
+     "from": 1192,
+     "to": 1331
     },
     {
      "id": "L02.02.02",
@@ -414,8 +414,8 @@
      "facts": [
       "F067"
      ],
-     "from": 1376,
-     "to": 1519
+     "from": 1346,
+     "to": 1456
     },
     {
      "id": "L02.02.03",
@@ -425,8 +425,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 1534,
-     "to": 1575
+     "from": 1471,
+     "to": 1502
     },
     {
      "id": "L02.02.04",
@@ -438,8 +438,8 @@
      "facts": [
       "F068"
      ],
-     "from": 1590,
-     "to": 1676
+     "from": 1517,
+     "to": 1628
     },
     {
      "id": "L02.02.05",
@@ -451,8 +451,8 @@
      "facts": [
       "F068"
      ],
-     "from": 1691,
-     "to": 1845
+     "from": 1643,
+     "to": 1756
     }
    ]
   },
@@ -491,8 +491,8 @@
     "mood": "origins: a grey school morning, then the warmth of a diner booth where three engineers make a plan",
     "day": false
    },
-   "from": 1860,
-   "to": 1920,
+   "from": 1771,
+   "to": 1831,
    "lines": []
   },
   {
@@ -582,8 +582,8 @@
     "mood": "origins: a grey school morning, then the warmth of a diner booth where three engineers make a plan",
     "day": false
    },
-   "from": 1920,
-   "to": 2651,
+   "from": 1831,
+   "to": 2563,
    "lines": [
     {
      "id": "L02.04.01",
@@ -595,8 +595,8 @@
      "facts": [
       "F066"
      ],
-     "from": 1920,
-     "to": 2051
+     "from": 1831,
+     "to": 1960
     },
     {
      "id": "L02.04.02",
@@ -608,8 +608,8 @@
      "facts": [
       "F064"
      ],
-     "from": 2066,
-     "to": 2276
+     "from": 1975,
+     "to": 2201
     },
     {
      "id": "L02.04.03",
@@ -621,8 +621,8 @@
      "facts": [
       "F064"
      ],
-     "from": 2291,
-     "to": 2445
+     "from": 2216,
+     "to": 2375
     },
     {
      "id": "L02.04.04",
@@ -632,8 +632,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 2460,
-     "to": 2636
+     "from": 2390,
+     "to": 2548
     }
    ]
   },
@@ -702,8 +702,8 @@
     "mood": "young and sure of itself: a warm workshop at night",
     "day": false
    },
-   "from": 2651,
-   "to": 3191,
+   "from": 2563,
+   "to": 3117,
    "lines": [
     {
      "id": "L03.01.01",
@@ -715,8 +715,8 @@
      "facts": [
       "F002"
      ],
-     "from": 2651,
-     "to": 2760
+     "from": 2563,
+     "to": 2677
     },
     {
      "id": "L03.01.02",
@@ -728,8 +728,8 @@
      "facts": [
       "F003"
      ],
-     "from": 2775,
-     "to": 2929
+     "from": 2692,
+     "to": 2878
     },
     {
      "id": "L03.01.03",
@@ -741,8 +741,8 @@
      "facts": [
       "F004"
      ],
-     "from": 2944,
-     "to": 3131
+     "from": 2893,
+     "to": 3053
     },
     {
      "id": "L03.01.04",
@@ -752,8 +752,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3146,
-     "to": 3176
+     "from": 3068,
+     "to": 3102
     }
    ]
   },
@@ -813,8 +813,8 @@
     "mood": "young and sure of itself: a warm workshop at night",
     "day": false
    },
-   "from": 3191,
-   "to": 3844,
+   "from": 3117,
+   "to": 3735,
    "lines": [
     {
      "id": "L03.02.01",
@@ -824,8 +824,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3191,
-     "to": 3278
+     "from": 3117,
+     "to": 3193
     },
     {
      "id": "L03.02.02",
@@ -835,8 +835,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3292,
-     "to": 3390
+     "from": 3208,
+     "to": 3304
     },
     {
      "id": "L03.02.03",
@@ -846,8 +846,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3405,
-     "to": 3469
+     "from": 3319,
+     "to": 3395
     },
     {
      "id": "L03.02.04",
@@ -857,8 +857,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3484,
-     "to": 3592
+     "from": 3410,
+     "to": 3498
     },
     {
      "id": "L03.02.05",
@@ -868,8 +868,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3608,
-     "to": 3716
+     "from": 3513,
+     "to": 3605
     },
     {
      "id": "L03.02.06",
@@ -879,8 +879,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3731,
-     "to": 3829
+     "from": 3620,
+     "to": 3720
     }
    ]
   },
@@ -935,8 +935,8 @@
     "mood": "young and sure of itself: a warm workshop at night",
     "day": false
    },
-   "from": 3844,
-   "to": 4192,
+   "from": 3735,
+   "to": 4119,
    "lines": [
     {
      "id": "L03.03.01",
@@ -946,8 +946,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 3844,
-     "to": 3930
+     "from": 3735,
+     "to": 3819
     },
     {
      "id": "L03.03.02",
@@ -961,8 +961,8 @@
      "facts": [
       "F011"
      ],
-     "from": 3945,
-     "to": 4065
+     "from": 3834,
+     "to": 3996
     },
     {
      "id": "L03.03.03",
@@ -972,8 +972,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4080,
-     "to": 4178
+     "from": 4011,
+     "to": 4104
     }
    ]
   },
@@ -1033,8 +1033,8 @@
     "mood": "near-death: dread, then silence",
     "day": false
    },
-   "from": 4192,
-   "to": 4619,
+   "from": 4119,
+   "to": 4551,
    "lines": [
     {
      "id": "L04.01.01",
@@ -1044,8 +1044,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4192,
-     "to": 4216
+     "from": 4119,
+     "to": 4144
     },
     {
      "id": "L04.01.02",
@@ -1055,8 +1055,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4232,
-     "to": 4284
+     "from": 4159,
+     "to": 4204
     },
     {
      "id": "L04.01.03",
@@ -1066,8 +1066,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4299,
-     "to": 4374
+     "from": 4219,
+     "to": 4308
     },
     {
      "id": "L04.01.04",
@@ -1077,8 +1077,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4389,
-     "to": 4475
+     "from": 4323,
+     "to": 4400
     },
     {
      "id": "L04.01.05",
@@ -1088,8 +1088,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4490,
-     "to": 4514
+     "from": 4415,
+     "to": 4431
     },
     {
      "id": "L04.01.06",
@@ -1099,8 +1099,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4529,
-     "to": 4604
+     "from": 4446,
+     "to": 4536
     }
    ]
   },
@@ -1180,8 +1180,8 @@
     "mood": "near-death: dread, then silence",
     "day": false
    },
-   "from": 4619,
-   "to": 5576,
+   "from": 4551,
+   "to": 5485,
    "lines": [
     {
      "id": "L04.02.01",
@@ -1191,8 +1191,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4619,
-     "to": 4694
+     "from": 4551,
+     "to": 4620
     },
     {
      "id": "L04.02.02",
@@ -1202,8 +1202,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4709,
-     "to": 4908
+     "from": 4635,
+     "to": 4790
     },
     {
      "id": "L04.02.03",
@@ -1215,8 +1215,8 @@
      "facts": [
       "F004"
      ],
-     "from": 4923,
-     "to": 5054
+     "from": 4805,
+     "to": 4977
     },
     {
      "id": "L04.02.04",
@@ -1228,8 +1228,8 @@
      "facts": [
       "F005"
      ],
-     "from": 5069,
-     "to": 5257
+     "from": 4992,
+     "to": 5152
     },
     {
      "id": "L04.02.05",
@@ -1243,8 +1243,8 @@
      "facts": [
       "F010"
      ],
-     "from": 5272,
-     "to": 5414
+     "from": 5167,
+     "to": 5330
     },
     {
      "id": "L04.02.06",
@@ -1256,8 +1256,8 @@
      "facts": [
       "F010"
      ],
-     "from": 5429,
-     "to": 5561
+     "from": 5345,
+     "to": 5470
     }
    ]
   },
@@ -1296,8 +1296,8 @@
     "mood": "near-death: dread, then silence",
     "day": false
    },
-   "from": 5576,
-   "to": 5696,
+   "from": 5485,
+   "to": 5605,
    "lines": []
   },
   {
@@ -1335,8 +1335,8 @@
     "mood": "near-death: dread, then silence",
     "day": false
    },
-   "from": 5696,
-   "to": 5898,
+   "from": 5605,
+   "to": 5790,
    "lines": [
     {
      "id": "L04.04.01",
@@ -1348,8 +1348,8 @@
      "facts": [
       "F006"
      ],
-     "from": 5696,
-     "to": 5883
+     "from": 5605,
+     "to": 5775
     }
    ]
   },
@@ -1441,8 +1441,8 @@
     "mood": "asking for help: quiet, formal, humble; then a tired room of staff",
     "day": false
    },
-   "from": 5898,
-   "to": 6191,
+   "from": 5790,
+   "to": 6031,
    "lines": [
     {
      "id": "L05.01.01",
@@ -1454,8 +1454,8 @@
      "facts": [
       "F072"
      ],
-     "from": 5898,
-     "to": 6097
+     "from": 5790,
+     "to": 5941
     },
     {
      "id": "L05.01.02",
@@ -1467,8 +1467,8 @@
      "facts": [
       "F072"
      ],
-     "from": 6112,
-     "to": 6176
+     "from": 5956,
+     "to": 6016
     }
    ]
   },
@@ -1507,8 +1507,8 @@
     "mood": "asking for help: quiet, formal, humble; then a tired room of staff",
     "day": false
    },
-   "from": 6191,
-   "to": 6296,
+   "from": 6031,
+   "to": 6136,
    "lines": []
   },
   {
@@ -1603,8 +1603,8 @@
     "mood": "asking for help: quiet, formal, humble; then a tired room of staff",
     "day": false
    },
-   "from": 6296,
-   "to": 7229,
+   "from": 6136,
+   "to": 6967,
    "lines": [
     {
      "id": "L05.03.01",
@@ -1616,8 +1616,8 @@
      "facts": [
       "F069"
      ],
-     "from": 6296,
-     "to": 6427
+     "from": 6136,
+     "to": 6315
     },
     {
      "id": "L05.03.02",
@@ -1629,8 +1629,8 @@
      "facts": [
       "F070"
      ],
-     "from": 6442,
-     "to": 6551
+     "from": 6330,
+     "to": 6436
     },
     {
      "id": "L05.03.03",
@@ -1642,8 +1642,8 @@
      "facts": [
       "F070"
      ],
-     "from": 6566,
-     "to": 6922
+     "from": 6451,
+     "to": 6696
     },
     {
      "id": "L05.03.04",
@@ -1655,8 +1655,8 @@
      "facts": [
       "F070"
      ],
-     "from": 6937,
-     "to": 7079
+     "from": 6711,
+     "to": 6812
     },
     {
      "id": "L05.03.05",
@@ -1670,8 +1670,8 @@
      "facts": [
       "F069"
      ],
-     "from": 7094,
-     "to": 7214
+     "from": 6827,
+     "to": 6952
     }
    ]
   },
@@ -1731,8 +1731,8 @@
     "mood": "asking for help: quiet, formal, humble; then a tired room of staff",
     "day": false
    },
-   "from": 7229,
-   "to": 7499,
+   "from": 6967,
+   "to": 7249,
    "lines": [
     {
      "id": "L05.04.01",
@@ -1742,8 +1742,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 7229,
-     "to": 7316
+     "from": 6967,
+     "to": 7053
     },
     {
      "id": "L05.04.02",
@@ -1753,8 +1753,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 7331,
-     "to": 7394
+     "from": 7068,
+     "to": 7131
     },
     {
      "id": "L05.04.03",
@@ -1764,8 +1764,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 7409,
-     "to": 7484
+     "from": 7146,
+     "to": 7234
     }
    ]
   },
@@ -1802,8 +1802,8 @@
     "mood": "asking for help: quiet, formal, humble; then a tired room of staff",
     "day": false
    },
-   "from": 7499,
-   "to": 7724,
+   "from": 7249,
+   "to": 7455,
    "lines": [
     {
      "id": "L05.05.01",
@@ -1813,8 +1813,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 7499,
-     "to": 7529
+     "from": 7249,
+     "to": 7287
     },
     {
      "id": "L05.05.02",
@@ -1824,8 +1824,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 7544,
-     "to": 7709
+     "from": 7302,
+     "to": 7440
     }
    ]
   },
@@ -1897,8 +1897,8 @@
     "mood": "relief and momentum: the first daylight",
     "day": true
    },
-   "from": 7724,
-   "to": 8051,
+   "from": 7455,
+   "to": 7843,
    "lines": [
     {
      "id": "L06.01.01",
@@ -1910,8 +1910,8 @@
      "facts": [
       "F008"
      ],
-     "from": 7724,
-     "to": 7889
+     "from": 7455,
+     "to": 7691
     },
     {
      "id": "L06.01.02",
@@ -1921,8 +1921,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 7904,
-     "to": 8036
+     "from": 7706,
+     "to": 7828
     }
    ]
   },
@@ -1988,8 +1988,8 @@
     "mood": "relief and momentum: the first daylight",
     "day": true
    },
-   "from": 8051,
-   "to": 8354,
+   "from": 7843,
+   "to": 8157,
    "lines": [
     {
      "id": "L06.02.01",
@@ -2001,8 +2001,8 @@
      "facts": [
       "F078"
      ],
-     "from": 8051,
-     "to": 8204
+     "from": 7843,
+     "to": 8019
     },
     {
      "id": "L06.02.02",
@@ -2012,8 +2012,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8219,
-     "to": 8339
+     "from": 8034,
+     "to": 8142
     }
    ]
   },
@@ -2071,8 +2071,8 @@
     "mood": "relief and momentum: the first daylight",
     "day": true
    },
-   "from": 8354,
-   "to": 8669,
+   "from": 8157,
+   "to": 8455,
    "lines": [
     {
      "id": "L06.03.01",
@@ -2082,8 +2082,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8354,
-     "to": 8452
+     "from": 8157,
+     "to": 8235
     },
     {
      "id": "L06.03.02",
@@ -2093,8 +2093,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8467,
-     "to": 8553
+     "from": 8250,
+     "to": 8336
     },
     {
      "id": "L06.03.03",
@@ -2104,8 +2104,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8568,
-     "to": 8654
+     "from": 8351,
+     "to": 8440
     }
    ]
   },
@@ -2165,8 +2165,8 @@
     "mood": "relief and momentum: the first daylight",
     "day": true
    },
-   "from": 8669,
-   "to": 8973,
+   "from": 8455,
+   "to": 8736,
    "lines": [
     {
      "id": "L06.04.01",
@@ -2176,8 +2176,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8669,
-     "to": 8756
+     "from": 8455,
+     "to": 8523
     },
     {
      "id": "L06.04.02",
@@ -2187,8 +2187,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8770,
-     "to": 8823
+     "from": 8538,
+     "to": 8605
     },
     {
      "id": "L06.04.03",
@@ -2198,8 +2198,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8838,
-     "to": 8879
+     "from": 8620,
+     "to": 8671
     },
     {
      "id": "L06.04.04",
@@ -2209,8 +2209,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8894,
-     "to": 8958
+     "from": 8686,
+     "to": 8721
     }
    ]
   },
@@ -2274,8 +2274,8 @@
     "mood": "relief and momentum: the first daylight",
     "day": true
    },
-   "from": 8973,
-   "to": 9412,
+   "from": 8736,
+   "to": 9248,
    "lines": [
     {
      "id": "L06.05.01",
@@ -2287,8 +2287,8 @@
      "facts": [
       "F004"
      ],
-     "from": 8973,
-     "to": 9082
+     "from": 8736,
+     "to": 8857
     },
     {
      "id": "L06.05.02",
@@ -2302,8 +2302,8 @@
      "facts": [
       "F017"
      ],
-     "from": 9097,
-     "to": 9250
+     "from": 8872,
+     "to": 9047
     },
     {
      "id": "L06.05.03",
@@ -2313,8 +2313,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 9266,
-     "to": 9296
+     "from": 9062,
+     "to": 9107
     },
     {
      "id": "L06.05.04",
@@ -2326,8 +2326,8 @@
      "facts": [
       "F021"
      ],
-     "from": 9310,
-     "to": 9397
+     "from": 9122,
+     "to": 9233
     }
    ]
   },
@@ -2364,8 +2364,8 @@
     "mood": "second crisis: grey and stubborn",
     "day": true
    },
-   "from": 9412,
-   "to": 9952,
+   "from": 9248,
+   "to": 9756,
    "lines": [
     {
      "id": "L07.01.01",
@@ -2377,8 +2377,8 @@
      "facts": [
       "F062"
      ],
-     "from": 9412,
-     "to": 9644
+     "from": 9248,
+     "to": 9478
     },
     {
      "id": "L07.01.02",
@@ -2390,8 +2390,8 @@
      "facts": [
       "F062"
      ],
-     "from": 9659,
-     "to": 9779
+     "from": 9493,
+     "to": 9619
     },
     {
      "id": "L07.01.03",
@@ -2403,8 +2403,8 @@
      "facts": [
       "F062"
      ],
-     "from": 9794,
-     "to": 9937
+     "from": 9634,
+     "to": 9741
     }
    ]
   },
@@ -2462,8 +2462,8 @@
     "mood": "second crisis: grey and stubborn",
     "day": true
    },
-   "from": 9952,
-   "to": 10289,
+   "from": 9756,
+   "to": 10107,
    "lines": [
     {
      "id": "L07.02.01",
@@ -2473,8 +2473,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 9952,
-     "to": 10060
+     "from": 9756,
+     "to": 9863
     },
     {
      "id": "L07.02.02",
@@ -2484,8 +2484,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 10076,
-     "to": 10139
+     "from": 9878,
+     "to": 9943
     },
     {
      "id": "L07.02.03",
@@ -2495,8 +2495,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 10154,
-     "to": 10207
+     "from": 9958,
+     "to": 10025
     },
     {
      "id": "L07.02.04",
@@ -2506,8 +2506,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 10222,
-     "to": 10274
+     "from": 10040,
+     "to": 10092
     }
    ]
   },
@@ -2600,8 +2600,8 @@
     "mood": "second crisis: grey and stubborn",
     "day": true
    },
-   "from": 10289,
-   "to": 11066,
+   "from": 10107,
+   "to": 11017,
    "lines": [
     {
      "id": "L07.03.01",
@@ -2613,8 +2613,8 @@
      "facts": [
       "F021"
      ],
-     "from": 10289,
-     "to": 10432
+     "from": 10107,
+     "to": 10249
     },
     {
      "id": "L07.03.02",
@@ -2628,8 +2628,8 @@
      "facts": [
       "F022"
      ],
-     "from": 10447,
-     "to": 10556
+     "from": 10264,
+     "to": 10412
     },
     {
      "id": "L07.03.03",
@@ -2641,8 +2641,8 @@
      "facts": [
       "F024"
      ],
-     "from": 10570,
-     "to": 10646
+     "from": 10427,
+     "to": 10569
     },
     {
      "id": "L07.03.04",
@@ -2654,8 +2654,8 @@
      "facts": [
       "F026"
      ],
-     "from": 10660,
-     "to": 10724
+     "from": 10584,
+     "to": 10672
     },
     {
      "id": "L07.03.05",
@@ -2667,8 +2667,8 @@
      "facts": [
       "F057"
      ],
-     "from": 10739,
-     "to": 10859
+     "from": 10687,
+     "to": 10833
     },
     {
      "id": "L07.03.06",
@@ -2678,8 +2678,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 10874,
-     "to": 10972
+     "from": 10848,
+     "to": 10925
     },
     {
      "id": "L07.03.07",
@@ -2689,8 +2689,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 10987,
-     "to": 11050
+     "from": 10940,
+     "to": 11002
     }
    ]
   },
@@ -2727,8 +2727,8 @@
     "mood": "a student's bedroom at night: patience, then a result nobody expected",
     "day": false
    },
-   "from": 11066,
-   "to": 11122,
+   "from": 11017,
+   "to": 11107,
    "lines": [
     {
      "id": "L08.01.01",
@@ -2740,8 +2740,8 @@
      "facts": [
       "F062"
      ],
-     "from": 11066,
-     "to": 11107
+     "from": 11017,
+     "to": 11092
     }
    ]
   },
@@ -2835,8 +2835,8 @@
     "mood": "a student's bedroom at night: patience, then a result nobody expected",
     "day": false
    },
-   "from": 11122,
-   "to": 12018,
+   "from": 11107,
+   "to": 12043,
    "lines": [
     {
      "id": "L08.02.01",
@@ -2848,8 +2848,8 @@
      "facts": [
       "F079"
      ],
-     "from": 11122,
-     "to": 11332
+     "from": 11107,
+     "to": 11310
     },
     {
      "id": "L08.02.02",
@@ -2861,8 +2861,8 @@
      "facts": [
       "F079"
      ],
-     "from": 11347,
-     "to": 11422
+     "from": 11325,
+     "to": 11423
     },
     {
      "id": "L08.02.03",
@@ -2874,8 +2874,8 @@
      "facts": [
       "F080"
      ],
-     "from": 11437,
-     "to": 11568
+     "from": 11438,
+     "to": 11552
     },
     {
      "id": "L08.02.04",
@@ -2885,8 +2885,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11583,
-     "to": 11636
+     "from": 11567,
+     "to": 11631
     },
     {
      "id": "L08.02.05",
@@ -2898,8 +2898,8 @@
      "facts": [
       "F029"
      ],
-     "from": 11650,
-     "to": 11726
+     "from": 11646,
+     "to": 11761
     },
     {
      "id": "L08.02.06",
@@ -2911,8 +2911,8 @@
      "facts": [
       "F029"
      ],
-     "from": 11740,
-     "to": 11804
+     "from": 11776,
+     "to": 11831
     },
     {
      "id": "L08.02.07",
@@ -2922,8 +2922,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11819,
-     "to": 11928
+     "from": 11846,
+     "to": 11953
     }
    ]
   },
@@ -2978,8 +2978,8 @@
     "mood": "a student's bedroom at night: patience, then a result nobody expected",
     "day": false
    },
-   "from": 12018,
-   "to": 12457,
+   "from": 12043,
+   "to": 12427,
    "lines": [
     {
      "id": "L08.03.01",
@@ -2991,8 +2991,8 @@
      "facts": [
       "F062"
      ],
-     "from": 12018,
-     "to": 12217
+     "from": 12043,
+     "to": 12211
     },
     {
      "id": "L08.03.02",
@@ -3002,8 +3002,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12232,
-     "to": 12307
+     "from": 12226,
+     "to": 12297
     },
     {
      "id": "L08.03.03",
@@ -3013,8 +3013,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12322,
-     "to": 12442
+     "from": 12312,
+     "to": 12412
     }
    ]
   },
@@ -3072,8 +3072,8 @@
     "mood": "suspicion: buzz and glare",
     "day": false
    },
-   "from": 12457,
-   "to": 12727,
+   "from": 12427,
+   "to": 12671,
    "lines": [
     {
      "id": "L09.01.01",
@@ -3083,8 +3083,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12457,
-     "to": 12520
+     "from": 12427,
+     "to": 12490
     },
     {
      "id": "L09.01.02",
@@ -3094,8 +3094,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12536,
-     "to": 12599
+     "from": 12505,
+     "to": 12554
     },
     {
      "id": "L09.01.03",
@@ -3105,8 +3105,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12614,
-     "to": 12656
+     "from": 12569,
+     "to": 12610
     },
     {
      "id": "L09.01.04",
@@ -3116,8 +3116,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12670,
-     "to": 12712
+     "from": 12625,
+     "to": 12656
     }
    ]
   },
@@ -3194,8 +3194,8 @@
     "mood": "suspicion: buzz and glare",
     "day": false
    },
-   "from": 12727,
-   "to": 13537,
+   "from": 12671,
+   "to": 13475,
    "lines": [
     {
      "id": "L09.02.01",
@@ -3207,8 +3207,8 @@
      "facts": [
       "F030"
      ],
-     "from": 12727,
-     "to": 12813
+     "from": 12671,
+     "to": 12753
     },
     {
      "id": "L09.02.02",
@@ -3220,8 +3220,8 @@
      "facts": [
       "F030"
      ],
-     "from": 12828,
-     "to": 13049
+     "from": 12768,
+     "to": 12976
     },
     {
      "id": "L09.02.03",
@@ -3235,8 +3235,8 @@
      "facts": [
       "F031"
      ],
-     "from": 13064,
-     "to": 13207
+     "from": 12991,
+     "to": 13166
     },
     {
      "id": "L09.02.04",
@@ -3248,8 +3248,8 @@
      "facts": [
       "F061"
      ],
-     "from": 13222,
-     "to": 13342
+     "from": 13181,
+     "to": 13311
     },
     {
      "id": "L09.02.05",
@@ -3259,8 +3259,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 13357,
-     "to": 13522
+     "from": 13326,
+     "to": 13460
     }
    ]
   },
@@ -3329,8 +3329,8 @@
     "mood": "strategy: cool and deliberate; then a pale hearing room where four hands go up",
     "day": true
    },
-   "from": 13537,
-   "to": 13897,
+   "from": 13475,
+   "to": 13883,
    "lines": [
     {
      "id": "L10.01.01",
@@ -3345,8 +3345,8 @@
       "F033",
       "F034"
      ],
-     "from": 13537,
-     "to": 13668
+     "from": 13475,
+     "to": 13659
     },
     {
      "id": "L10.01.02",
@@ -3361,8 +3361,8 @@
       "F035",
       "F073"
      ],
-     "from": 13683,
-     "to": 13882
+     "from": 13674,
+     "to": 13868
     }
    ]
   },
@@ -3442,8 +3442,8 @@
     "mood": "strategy: cool and deliberate; then a pale hearing room where four hands go up",
     "day": true
    },
-   "from": 13897,
-   "to": 14527,
+   "from": 13883,
+   "to": 14549,
    "lines": [
     {
      "id": "L10.02.01",
@@ -3455,8 +3455,8 @@
      "facts": [
       "F075"
      ],
-     "from": 13897,
-     "to": 14096
+     "from": 13883,
+     "to": 14130
     },
     {
      "id": "L10.02.02",
@@ -3469,8 +3469,8 @@
       "F073",
       "F074"
      ],
-     "from": 14110,
-     "to": 14298
+     "from": 14145,
+     "to": 14323
     },
     {
      "id": "L10.02.03",
@@ -3482,8 +3482,8 @@
      "facts": [
       "F073"
      ],
-     "from": 14313,
-     "to": 14512
+     "from": 14338,
+     "to": 14534
     }
    ]
   },
@@ -3522,8 +3522,8 @@
     "mood": "strategy: cool and deliberate; then a pale hearing room where four hands go up",
     "day": true
    },
-   "from": 14527,
-   "to": 15157,
+   "from": 14549,
+   "to": 15254,
    "lines": [
     {
      "id": "L10.03.01",
@@ -3536,8 +3536,8 @@
       "F035",
       "F036"
      ],
-     "from": 14527,
-     "to": 14669
+     "from": 14549,
+     "to": 14757
     },
     {
      "id": "L10.03.02",
@@ -3551,8 +3551,8 @@
      "facts": [
       "F063"
      ],
-     "from": 14684,
-     "to": 14782
+     "from": 14772,
+     "to": 14891
     },
     {
      "id": "L10.03.03",
@@ -3562,8 +3562,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14797,
-     "to": 14950
+     "from": 14906,
+     "to": 15059
     },
     {
      "id": "L10.03.04",
@@ -3575,8 +3575,8 @@
      "facts": [
       "F042"
      ],
-     "from": 14966,
-     "to": 15142
+     "from": 15074,
+     "to": 15239
     }
    ]
   },
@@ -3684,8 +3684,8 @@
     "mood": "triumph: a flood, almost too much",
     "day": true
    },
-   "from": 15157,
-   "to": 15753,
+   "from": 15254,
+   "to": 15934,
    "lines": [
     {
      "id": "L11.01.01",
@@ -3697,8 +3697,8 @@
      "facts": [
       "F042"
      ],
-     "from": 15157,
-     "to": 15232
+     "from": 15254,
+     "to": 15369
     },
     {
      "id": "L11.01.02",
@@ -3712,8 +3712,8 @@
      "facts": [
       "F042"
      ],
-     "from": 15247,
-     "to": 15310
+     "from": 15384,
+     "to": 15492
     },
     {
      "id": "L11.01.03",
@@ -3725,8 +3725,8 @@
      "facts": [
       "F045"
      ],
-     "from": 15326,
-     "to": 15423
+     "from": 15507,
+     "to": 15658
     },
     {
      "id": "L11.01.04",
@@ -3738,8 +3738,8 @@
      "facts": [
       "F051"
      ],
-     "from": 15438,
-     "to": 15513
+     "from": 15673,
+     "to": 15740
     },
     {
      "id": "L11.01.05",
@@ -3751,8 +3751,8 @@
      "facts": [
       "F050"
      ],
-     "from": 15528,
-     "to": 15738
+     "from": 15755,
+     "to": 15919
     }
    ]
   },
@@ -3865,8 +3865,8 @@
     "mood": "triumph: a flood, almost too much",
     "day": true
    },
-   "from": 15753,
-   "to": 16270,
+   "from": 15934,
+   "to": 16458,
    "lines": [
     {
      "id": "L11.02.01",
@@ -3878,8 +3878,8 @@
      "facts": [
       "F076"
      ],
-     "from": 15753,
-     "to": 15850
+     "from": 15934,
+     "to": 16055
     },
     {
      "id": "L11.02.02",
@@ -3891,8 +3891,8 @@
      "facts": [
       "F077"
      ],
-     "from": 15866,
-     "to": 16064
+     "from": 16070,
+     "to": 16216
     },
     {
      "id": "L11.02.03",
@@ -3906,8 +3906,8 @@
      "facts": [
       "F058"
      ],
-     "from": 16079,
-     "to": 16256
+     "from": 16231,
+     "to": 16443
     }
    ]
   },
@@ -3947,8 +3947,8 @@
     "mood": "triumph: a flood, almost too much",
     "day": true
    },
-   "from": 16270,
-   "to": 16563,
+   "from": 16458,
+   "to": 16771,
    "lines": [
     {
      "id": "L11.03.01",
@@ -3960,8 +3960,8 @@
      "facts": [
       "F059"
      ],
-     "from": 16270,
-     "to": 16390
+     "from": 16458,
+     "to": 16576
     },
     {
      "id": "L11.03.02",
@@ -3976,8 +3976,8 @@
       "F059",
       "F060"
      ],
-     "from": 16406,
-     "to": 16548
+     "from": 16591,
+     "to": 16756
     }
    ]
   },
@@ -4047,8 +4047,8 @@
     "mood": "unease under success: pulled two ways",
     "day": false
    },
-   "from": 16563,
-   "to": 16878,
+   "from": 16771,
+   "to": 17048,
    "lines": [
     {
      "id": "L12.01.01",
@@ -4061,8 +4061,8 @@
       "F059",
       "F060"
      ],
-     "from": 16563,
-     "to": 16717
+     "from": 16771,
+     "to": 16908
     },
     {
      "id": "L12.01.02",
@@ -4074,8 +4074,8 @@
      "facts": [
       "F059"
      ],
-     "from": 16732,
-     "to": 16863
+     "from": 16923,
+     "to": 17033
     }
    ]
   },
@@ -4152,8 +4152,8 @@
     "mood": "unease under success: pulled two ways",
     "day": false
    },
-   "from": 16878,
-   "to": 17564,
+   "from": 17048,
+   "to": 17767,
    "lines": [
     {
      "id": "L12.02.01",
@@ -4165,8 +4165,8 @@
      "facts": [
       "F037"
      ],
-     "from": 16878,
-     "to": 17099
+     "from": 17048,
+     "to": 17296
     },
     {
      "id": "L12.02.02",
@@ -4178,8 +4178,8 @@
      "facts": [
       "F039"
      ],
-     "from": 17114,
-     "to": 17234
+     "from": 17311,
+     "to": 17426
     },
     {
      "id": "L12.02.03",
@@ -4193,8 +4193,8 @@
      "facts": [
       "F039"
      ],
-     "from": 17249,
-     "to": 17392
+     "from": 17441,
+     "to": 17594
     },
     {
      "id": "L12.02.04",
@@ -4206,8 +4206,8 @@
      "facts": [
       "F041"
      ],
-     "from": 17407,
-     "to": 17549
+     "from": 17609,
+     "to": 17752
     }
    ]
   },
@@ -4272,8 +4272,8 @@
     "mood": "unease under success: pulled two ways",
     "day": false
    },
-   "from": 17564,
-   "to": 17896,
+   "from": 17767,
+   "to": 18086,
    "lines": [
     {
      "id": "L12.03.01",
@@ -4283,8 +4283,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 17564,
-     "to": 17684
+     "from": 17767,
+     "to": 17863
     },
     {
      "id": "L12.03.02",
@@ -4294,8 +4294,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 17699,
-     "to": 17723
+     "from": 17878,
+     "to": 17898
     },
     {
      "id": "L12.03.03",
@@ -4305,8 +4305,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 17738,
-     "to": 17768
+     "from": 17913,
+     "to": 17957
     },
     {
      "id": "L12.03.04",
@@ -4316,8 +4316,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 17783,
-     "to": 17836
+     "from": 17972,
+     "to": 18014
     },
     {
      "id": "L12.03.05",
@@ -4327,8 +4327,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 17851,
-     "to": 17881
+     "from": 18029,
+     "to": 18071
     }
    ]
   },
@@ -4414,8 +4414,8 @@
     "mood": "unease under success: pulled two ways",
     "day": false
    },
-   "from": 17896,
-   "to": 18334,
+   "from": 18086,
+   "to": 18641,
    "lines": [
     {
      "id": "L12.04.01",
@@ -4429,8 +4429,8 @@
      "facts": [
       "F053"
      ],
-     "from": 17896,
-     "to": 18072
+     "from": 18086,
+     "to": 18323
     },
     {
      "id": "L12.04.02",
@@ -4442,8 +4442,8 @@
      "facts": [
       "F053"
      ],
-     "from": 18087,
-     "to": 18117
+     "from": 18338,
+     "to": 18390
     },
     {
      "id": "L12.04.03",
@@ -4455,8 +4455,8 @@
      "facts": [
       "F011"
      ],
-     "from": 18132,
-     "to": 18241
+     "from": 18405,
+     "to": 18554
     },
     {
      "id": "L12.04.04",
@@ -4466,8 +4466,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 18256,
-     "to": 18320
+     "from": 18569,
+     "to": 18626
     }
    ]
   },
@@ -4506,8 +4506,8 @@
     "mood": "a reunion on a bright arcade stage, then back to the opening lamp; open ending",
     "day": false
    },
-   "from": 18334,
-   "to": 18424,
+   "from": 18641,
+   "to": 18731,
    "lines": []
   },
   {
@@ -4589,8 +4589,8 @@
     "mood": "a reunion on a bright arcade stage, then back to the opening lamp; open ending",
     "day": false
    },
-   "from": 18424,
-   "to": 18987,
+   "from": 18731,
+   "to": 19278,
    "lines": [
     {
      "id": "L13.02.01",
@@ -4602,8 +4602,8 @@
      "facts": [
       "F071"
      ],
-     "from": 18424,
-     "to": 18578
+     "from": 18731,
+     "to": 18894
     },
     {
      "id": "L13.02.02",
@@ -4615,8 +4615,8 @@
      "facts": [
       "F071"
      ],
-     "from": 18593,
-     "to": 18713
+     "from": 18909,
+     "to": 19006
     },
     {
      "id": "L13.02.03",
@@ -4628,8 +4628,8 @@
      "facts": [
       "F007"
      ],
-     "from": 18728,
-     "to": 18972
+     "from": 19021,
+     "to": 19263
     }
    ]
   },
@@ -4729,8 +4729,8 @@
     "mood": "a reunion on a bright arcade stage, then back to the opening lamp; open ending",
     "day": false
    },
-   "from": 18987,
-   "to": 20416,
+   "from": 19278,
+   "to": 20568,
    "lines": [
     {
      "id": "L13.03.01",
@@ -4740,8 +4740,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 18987,
-     "to": 19084
+     "from": 19278,
+     "to": 19356
     },
     {
      "id": "L13.03.02",
@@ -4754,8 +4754,8 @@
       "F004",
       "F008"
      ],
-     "from": 19100,
-     "to": 19264
+     "from": 19371,
+     "to": 19503
     },
     {
      "id": "L13.03.03",
@@ -4767,8 +4767,8 @@
      "facts": [
       "F062"
      ],
-     "from": 19280,
-     "to": 19467
+     "from": 19518,
+     "to": 19670
     },
     {
      "id": "L13.03.04",
@@ -4780,8 +4780,8 @@
      "facts": [
       "F029"
      ],
-     "from": 19482,
-     "to": 19613
+     "from": 19685,
+     "to": 19806
     },
     {
      "id": "L13.03.05",
@@ -4795,8 +4795,8 @@
      "facts": [
       "F050"
      ],
-     "from": 19628,
-     "to": 19737
+     "from": 19821,
+     "to": 19985
     },
     {
      "id": "L13.03.06",
@@ -4808,8 +4808,8 @@
      "facts": [
       "F052"
      ],
-     "from": 19752,
-     "to": 19917
+     "from": 20000,
+     "to": 20158
     },
     {
      "id": "L13.03.07",
@@ -4819,8 +4819,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19932,
-     "to": 20142
+     "from": 20173,
+     "to": 20342
     },
     {
      "id": "L13.03.08",
@@ -4834,8 +4834,8 @@
       "F041",
       "F053"
      ],
-     "from": 20157,
-     "to": 20300
+     "from": 20357,
+     "to": 20475
     },
     {
      "id": "L13.03.09",
@@ -4845,8 +4845,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 20314,
-     "to": 20401
+     "from": 20490,
+     "to": 20553
     }
    ]
   },
@@ -4905,8 +4905,8 @@
     "mood": "a reunion on a bright arcade stage, then back to the opening lamp; open ending",
     "day": false
    },
-   "from": 20416,
-   "to": 20506,
+   "from": 20568,
+   "to": 20658,
    "lines": []
   }
  ]
