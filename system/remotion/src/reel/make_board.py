@@ -84,11 +84,12 @@ def main():
                     "set": b["set"], **({"sensitive": b["sensitive"]} if b["sensitive"] else {})})
 
     total = reel["total"] / fps
-    page = f"""<!DOCTYPE html><html lang=fr><head><meta charset=utf-8><title>Story reel v{a.version} — {reel['video']}</title>
+    page = f"""<!DOCTYPE html><html lang=fr><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Story reel v{a.version} — {reel['video']}</title>
 <style>body{{font:15px/1.4 Inter,system-ui,sans-serif;margin:24px;background:#f4f1ea;color:#1d1d1d}}h1{{margin:0 0 4px}}
 table{{border-collapse:collapse;width:100%}}td{{border-top:1px solid #ccc;padding:10px;vertical-align:top}}td.id{{width:90px}}td.img{{width:480px}}
 img{{width:480px;border:1px solid #999}}.t{{color:#666;font-variant-numeric:tabular-nums}}.f{{color:#555;font-size:13px}}.s{{color:#b3261e}}
-.r{{color:#5b3b1a}}.q{{color:#1f6f7a}}.w{{font-weight:600}}ul{{margin:6px 0;padding-left:18px}}ul.show{{color:#333;font-size:14px}}</style></head><body>
+.r{{color:#5b3b1a}}.q{{color:#1f6f7a}}.w{{font-weight:600}}ul{{margin:6px 0;padding-left:18px}}ul.show{{color:#333;font-size:14px}}
+@media(max-width:900px){{body{{margin:12px}}tr{{display:block;border-top:1px solid #ccc}}td{{display:block;border:0;padding:6px 0;width:auto!important}}img{{width:100%}}}}</style></head><body>
 <h1>Story reel v{a.version} — {reel['video']} (script v{reel['scriptVersion']})</h1>
 <p>Look {reel['look']} (D-58) · minutage : {html.escape(reel['timing'])} · durée {mmss(total)} · {len(reel['blocks'])} blocs ·
 voix de travail (jamais publiées) · décors provisoires dessinés en code, remplacés à l'étape 08 · le crochet est une image provisoire (D-55).</p>

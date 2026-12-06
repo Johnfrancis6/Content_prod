@@ -215,7 +215,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "facts v3"
   },
   {
@@ -225,7 +225,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "facts v3"
   },
   {
@@ -235,7 +235,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "facts v3"
   },
   {
@@ -245,7 +245,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "facts v3"
   },
   {
@@ -255,7 +255,7 @@
    "threshold": "0 reads",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   },
   {
    "id": "CA1",
@@ -264,7 +264,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "note": "not locked yet: CH01, CH02, CH03, CH04, CH05, CH06, CH07, CH08, CH09, CH10, CH11, CH12, CH13, CH14, CH15, CH16, CH17"
   },
   {
@@ -274,7 +274,7 @@
    "threshold": "100 %; Franco ≥ 4 / 5",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "note": "auto count only; Franco scores the sheets at V1"
   },
   {
@@ -284,7 +284,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   },
   {
    "id": "S1",
@@ -293,7 +293,7 @@
    "threshold": "0",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "script v5"
   },
   {
@@ -303,7 +303,7 @@
    "threshold": "0",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   },
   {
    "id": "P1",
@@ -312,7 +312,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   },
   {
    "id": "P2",
@@ -321,7 +321,7 @@
    "threshold": "≥ 3 of 8 (information only, D-13)",
    "pass": null,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "note": "no earlier video in channel/fingerprints.jsonl"
   },
   {
@@ -331,7 +331,7 @@
    "threshold": "≥ 3 notes, 100 % in that form",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "note": "19 notes, 19 as problem → effect → cause"
   },
   {
@@ -341,7 +341,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   },
   {
    "id": "P6",
@@ -350,7 +350,7 @@
    "threshold": "100 %",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "note": "cut-off 2026-07-26"
   },
   {
@@ -360,7 +360,7 @@
    "threshold": "10–25 % (pilot target ≈ 20 %, D-49)",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "note": "344 dialogue words of 1728 spoken, 37 lines in 9 sections (estimate; S-stage measures)"
   },
   {
@@ -370,7 +370,7 @@
    "threshold": "10–25 % of running time",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "script v5",
    "note": "19.6% of 1759 words; at 160 wpm"
   },
@@ -381,7 +381,7 @@
    "threshold": "tipping point ≤ 15 s; hook block ≤ 40 s",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "script v5",
    "note": "tipping point 4.9 s (≤ 15); hook ends 34.1 s (≤ 40); at 160 wpm"
   },
@@ -392,7 +392,7 @@
    "threshold": "≤ 90 s estimated",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "script v5",
    "note": "longest 69.4 s (610–680 s), 13 relaunches; at 160 wpm"
   },
@@ -403,9 +403,31 @@
    "threshold": "0 / ≤ 20 words (starting guess)",
    "pass": true,
    "method": "auto",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "version": "script v5",
    "note": "0 sentence(s) with more than one figure; mean sentence 9.6 words over 184"
+  },
+  {
+   "id": "T1r",
+   "stage": "06",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "story reel v1",
+   "note": "45 of 45 blocks of script v5"
+  },
+  {
+   "id": "T2r",
+   "stage": "06",
+   "value": 688.59,
+   "threshold": "600–720 s",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "table read, script v5",
+   "note": "measured on the table read (2026-12-06, scratch voices, 0.5 s between lines, D-40 silences)"
   }
  ]
 }

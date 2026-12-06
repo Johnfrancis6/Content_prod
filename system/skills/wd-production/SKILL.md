@@ -69,3 +69,4 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 ## Lessons from 001-nvidia (2026-12-05)
 - A daylight key (`#5b7a86`) gave amber figures a contrast of 2.6: daylight sections need a panel behind figures.
 - Five primary documents fell out naturally once each crisis was anchored to its filing.
+- Stage 06 (session 06c): story reel v1 of 688.6 s rendered at 540p in **369 s** (4 CPU, concurrency 3; 36.6 MB, too big for `docs/previews/`); the 45 board stills in one `ReelStills --sequence` render in 6 s. The contact sheet caught what the code did not: people standing on a stage set 'below the stage', the counter pair placed on the GTC stage of a two-place block, a bubble over a head on a stage, figures spilling over the narration, one fact shown twice, a source label adding words the fact's source does not have.

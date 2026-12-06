@@ -7,6 +7,8 @@ Voix de travail (clones Qwen des 8 échantillons ElevenLabs), **jamais publiées
 - **Vérifié par Whisper** (transcription automatique) sur les 149 répliques : 120 au-dessus de 0,95 de correspondance mot à mot. Les 29 autres sont presque toutes des orthographes (le mot est dit, Whisper l'écrit autrement : Krizhevsky → « Krzyzewski », Nvidia → « in video », licence → « license », 14% → « 14 percent »). Chaque cas est expliqué dans `04_audio/table_read.json` > `flags`.
 - **Corrigé pendant la session** : dans « $215.9 billion » et « $17.1 million », Whisper n'entendait jamais le « point » de la décimale. La voix l'avait peut-être sauté, ce qui fausserait le chiffre. Les 8 répliques à décimale ont été refaites, en écrivant « 215 point 9 billion dollars » dans le texte envoyé à la voix seulement (le script ne change pas) ; elles sont maintenant entendues correctement. Les anciennes prises sont dans `takes_replaced/`.
 
+- **Story reel v1** (image + cette lecture) : Drive `storyreel/v1/story_reel_v1.mp4` → https://drive.google.com/file/d/1ZLBjMpXHR-05OnT2dhBPbBOWQGBZs1qW/view ; tableau bloc par bloc : https://claude.ai/artifact/2q2HYUawXpF2ACsJMqc6Ei (page privée).
+
 ## Ce qu'il faut écouter (minutage dans le MP3)
 
 | # | Où | Quoi | Ce qu'on cherche |
