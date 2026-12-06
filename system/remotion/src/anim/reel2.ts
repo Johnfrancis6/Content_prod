@@ -3,6 +3,7 @@
 // rules below), steady light, bubble placement away from faces. No React here, so a Node script can run it.
 import {REEL} from '../reel/StoryReel';
 import {FactView} from '../reel/BlockFrame';
+import factsJson from '../../../../videos/001-nvidia/01_research/facts.json';
 import {makeActor, poseOf, Actor, Voice, currentLine, ActorSpec} from './actor';
 import {solve, evaluate, standPose, P2, clamp, ease, lerp, Joints, Pose} from './rig';
 import {Furniture} from './Sets2';
@@ -26,7 +27,12 @@ REEL.blocks.forEach((b) => b.lines.forEach((l) => (TONES[l.id] = l.tone)));
 export const blockOf = (id: string) => REEL.blocks.find((b) => b.id === id)!;
 export const factOf = (id: string): FactView => {
   for (const b of REEL.blocks) for (const s of b.show) for (const f of s.facts) if (f.id === id) return f;
-  throw new Error(`fact ${id} not in the reel data`);
+  // 06e: a fact spoken in a line (not in a `show`) comes straight from facts.json (PI1: never a typed number)
+  const fj = factsJson as any;
+  const f = fj.facts.find((x: any) => x.id === id);
+  if (!f) throw new Error(`fact ${id} not in facts.json`);
+  const src = fj.sources.find((x: any) => x.id === f.source) ?? {};
+  return {id, value: f.value, unit: f.unit, as_of: f.as_of, claim: f.claim, risk: f.risk, type: f.type, status: f.status, source: src.title, publisher: src.publisher} as FactView;
 };
 
 // camera easing: sine in-out (peak speed 1.57 × the mean, softer than the cubic of 06d, which peaked at 3 ×)

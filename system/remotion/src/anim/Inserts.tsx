@@ -86,13 +86,18 @@ export const DocPage: React.FC<{t: number; fact: FactView; lines: number; highli
 };
 
 // the ledger: one row per bet, a stamp lands on the row at the spoken word
-export const Ledger: React.FC<{t: number; rows: {label: string}[]; stamps: {row: number; text: string; t: number; tone: string}[]; dim?: number}> = ({t, rows, stamps, dim}) => {
+// 06e: up to 5 rows (tighter spacing), a row can be written in at `t`, carry a small `flag` note (written at flag.t),
+// and a stamp's lettering shrinks to fit its text
+type LedgerRow = {label: string; t?: number; flag?: {text: string; t: number}};
+export const Ledger: React.FC<{t: number; rows: LedgerRow[]; stamps: {row: number; text: string; t: number; tone: string}[]; dim?: number}> = ({t, rows, stamps, dim}) => {
   const s = useStyle();
   const x = 360;
   const y = 150;
   const w = 1200;
   const h = 780;
   const dk = dim ? ease((t - dim) / 1.2) : 0;
+  const dense = rows.length > 3;
+  const step = dense ? 140 : 220;
   return (
     <g>
       <rect x={-500} y={-300} width={2920} height={1680} fill={mix(s.prop, '#000000', 0.4)} />
@@ -108,11 +113,15 @@ export const Ledger: React.FC<{t: number; rows: {label: string}[]; stamps: {row:
       ))}
       <path d={`M ${x + 150} ${y + 30} L ${x + 150} ${y + h - 30}`} stroke="#d98b8b" strokeWidth={2} />
       {rows.map((r, i) => {
-        const ry = y + 170 + i * 220;
+        const ry = y + 170 + i * step;
+        const wk = r.t !== undefined ? clamp((t - r.t) / 0.8) : 1;
+        if (wk <= 0) return null;
+        const fk = r.flag ? clamp((t - r.flag.t) / 0.6) : 0;
         return (
           <g key={i}>
-            <text x={x + 70} y={ry} fontSize={64} fontFamily="Caveat Brush" fill="#2b1a12">{r.label}</text>
-            {Array.from({length: 3}).map((_, j) => <path key={j} d={handLine(x + 70, ry + 40 + j * 36, x + 470 - j * 60, ry + 40 + j * 36, 2, i * 10 + j)} stroke="#55514a" strokeWidth={4} opacity={0.45} />)}
+            <text x={x + 70} y={ry} fontSize={rows.length > 3 ? 54 : 64} fontFamily="Caveat Brush" fill="#2b1a12" opacity={wk}>{r.label}</text>
+            {Array.from({length: dense ? 1 : 3}).map((_, j) => <path key={j} d={handLine(x + 70, ry + 40 + j * 36, x + 70 + (400 - j * 60) * wk, ry + 40 + j * 36, 2, i * 10 + j)} stroke="#55514a" strokeWidth={4} opacity={0.45} />)}
+            {fk > 0 && <text x={x + 74} y={ry + (dense ? 78 : 150)} fontSize={34} fontFamily="Caveat Brush" fill="#b0392b" opacity={fk} transform={`rotate(-1.5 ${x + 74} ${ry + 80})`}>{r.flag!.text}</text>}
           </g>
         );
       })}
@@ -121,14 +130,17 @@ export const Ledger: React.FC<{t: number; rows: {label: string}[]; stamps: {row:
         if (d < -0.05) return null;
         const k = clamp(d / 0.18);
         const sc = lerp(1.9, 1, easeInOut(k));
-        const col = st.tone === 'down' ? '#b0392b' : '#d98a00';
+        const col = st.tone === 'down' ? '#b0392b' : st.tone === 'up' ? '#d98a00' : '#3d4a5c';
         const cx = x + w / 2 + 300;
-        const cy = y + 150 + st.row * 220;
+        const cy = y + 150 + st.row * step;
+        const fs = Math.min(dense ? 70 : 88, 560 / Math.max(st.text.length, 1) * 1.9);
+        const bw = Math.max(dense ? 300 : 340, st.text.length * fs * 0.48 + 70);
+        const bh = dense ? 104 : 130;
         return (
-          <g key={i} transform={`translate(${cx} ${cy}) rotate(${-8 + i * 5}) scale(${sc})`} opacity={clamp(k * 1.5)}>
-            <path d={handRect(-170, -70, 340, 130, 4, 970 + i)} fill="none" stroke={col} strokeWidth={10} />
-            <text x={0} y={28} textAnchor="middle" fontSize={88} fontFamily="Caveat Brush" fill={col}>{st.text}</text>
-            {k >= 1 && Array.from({length: 18}).map((_, j) => <circle key={j} cx={-160 + rand(j + i * 40) * 320} cy={-60 + rand(j * 3 + i) * 110} r={2 + rand(j) * 3} fill={col} opacity={0.5} />)}
+          <g key={i} transform={`translate(${cx} ${cy}) rotate(${-8 + (i % 4) * 4}) scale(${sc})`} opacity={clamp(k * 1.5)}>
+            <path d={handRect(-bw / 2, -bh * 0.54, bw, bh, 4, 970 + i)} fill="none" stroke={col} strokeWidth={10} />
+            <text x={0} y={fs * 0.32} textAnchor="middle" fontSize={fs} fontFamily="Caveat Brush" fill={col}>{st.text}</text>
+            {k >= 1 && Array.from({length: 18}).map((_, j) => <circle key={j} cx={-bw / 2 + 10 + rand(j + i * 40) * (bw - 20)} cy={-bh * 0.46 + rand(j * 3 + i) * bh * 0.85} r={2 + rand(j) * 3} fill={col} opacity={0.5} />)}
           </g>
         );
       })}

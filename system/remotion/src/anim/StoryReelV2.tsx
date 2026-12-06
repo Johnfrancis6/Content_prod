@@ -14,9 +14,13 @@ import {makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, speechBox, FPS} fr
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
 import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
+import {SET4, NO_FLOOR4, SetBack4, SetFront4, Furniture4, Prop4, Curve, NetMap, WorldMap, ShareBars} from './Sets4';
 
 const SET2_PROPS = ['sheet', 'cup', 'board', 'card', 'box', 'ledger-closed'];
-const AnyProp: React.FC<{kind: string; x: number; y: number; rot: number; f: number}> = (p) => (SET2_PROPS.includes(p.kind) ? <Prop {...p} /> : <Prop3 {...p} />);
+const PROPS4 = ['laptop', 'folder', 'letter', 'coin'];
+const AnyProp: React.FC<{kind: string; x: number; y: number; rot: number; f: number; state?: number}> = (p) =>
+  SET2_PROPS.includes(p.kind) ? <Prop {...p} /> : PROPS4.includes(p.kind) ? <Prop4 {...p} /> : <Prop3 {...p} />;
+const INSERT_SETS = ['standard', 'document', 'ledger', 'flow', 'insert', 'curve', 'netmap', 'worldmap', 'bars'];
 
 // Story reel v2 (session 06e, D-62): the whole of 001-nvidia from shots.json with rig v2, the action library and
 // the table read (scratch voices, never published). Logic shared with the checks lives in reel2.ts.
@@ -85,18 +89,25 @@ export const StoryReelV2: React.FC = () => {
   posed.forEach((p) => (byId[p.a.spec.id] = p));
 
   // props: at rest, or in a hand (key `by: "CH01:R"`)
+  // 06e: a key may carry `state` (a laptop's lid) and `glide` (seconds to slide there from the previous resting place)
   const props = sc.props.map((pr) => {
     const keys = pr.keys.filter((k) => fr(k.t) <= f);
-    const k = keys[keys.length - 1] ?? pr.keys[0];
+    const k = (keys[keys.length - 1] ?? pr.keys[0]) as any;
+    const state = [...keys].reverse().find((q: any) => q.state !== undefined)?.state ?? 0;
     if (k.by) {
       const [id, side] = k.by.split(':');
       const p = byId[id];
       if (p) {
         const h = side === 'L' ? p.joints.haL : p.joints.haR;
-        return {pr, x: h[0], y: h[1] + 10 * p.a.build.scale, rot: p.pose.lean * 0.5};
+        return {pr, x: h[0], y: h[1] + 10 * p.a.build.scale, rot: p.pose.lean * 0.5, state};
       }
     }
-    return {pr, x: k.x ?? 0, y: k.y ?? 0, rot: 0};
+    const prev = keys.length > 1 ? (keys[keys.length - 2] as any) : null;
+    if (k.glide && prev && prev.x !== undefined) {
+      const g = easeInOut((t - k.t) / k.glide);
+      return {pr, x: lerp(prev.x, k.x ?? 0, g), y: lerp(prev.y, k.y ?? 0, g), rot: 0, state};
+    }
+    return {pr, x: k.x ?? 0, y: k.y ?? 0, rot: 0, state};
   });
 
   const furniture: Furniture[] = [...(sc.furniture ?? []), ...(sc.set === 'workshop' ? [{kind: 'bench'}] : [])];
@@ -168,8 +179,12 @@ export const StoryReelV2: React.FC = () => {
     <StyleCtx.Provider value={style}>
       <AbsoluteFill style={{background: style.wall, overflow: 'hidden'}}>
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
-          {['standard', 'document', 'ledger', 'flow', 'insert'].includes(sc.set) ? (
+          {INSERT_SETS.includes(sc.set) ? (
             <g transform={layerT(cam, 1)}>
+              {sc.set === 'curve' && item('curve') && <Curve t={t} {...item('curve')} points={item('curve').points.map((p: any) => ({...p, fact: factOf(p.fact)}))} tag={item('curve').tag && {...item('curve').tag, fact: factOf(item('curve').tag.fact)}} />}
+              {sc.set === 'netmap' && item('netmap') && <NetMap t={t} nodes={item('netmap').nodes.map((n: any) => ({...n, fact: n.fact && factOf(n.fact)}))} />}
+              {sc.set === 'worldmap' && <WorldMap t={t} t0={item('worldmap')?.t0 ?? sc.start} />}
+              {sc.set === 'bars' && item('bars') && <ShareBars t={t} bars={item('bars').bars} />}
               {sc.set === 'standard' && <Standard t={t} f={f} mode={sc.mode as any} tJoin={sc.t_join} />}
               {sc.set === 'document' && doc && <DocPage t={t} fact={factOf(doc.fact)} lines={doc.lines} highlights={doc.highlights} />}
               {sc.set === 'ledger' && ledger && <Ledger t={t} rows={ledger.rows} stamps={ledger.stamps} dim={sc.dim} />}
@@ -178,24 +193,27 @@ export const StoryReelV2: React.FC = () => {
           ) : (
             <>
               <g transform={layerT(cam, 0.9)}>
-                {SET3.includes(sc.set) ? <SetBack3 kind={sc.set} f={f} lamp={lamp} day={day} /> : <SetBack kind={sc.set} f={f} lamp={lamp} day={day} furniture={furniture} />}
+                {SET4.includes(sc.set) ? <SetBack4 kind={sc.set} f={f} lamp={lamp} day={day} t={t} sc={sc} /> : SET3.includes(sc.set) ? <SetBack3 kind={sc.set} f={f} lamp={lamp} day={day} /> : <SetBack kind={sc.set} f={f} lamp={lamp} day={day} furniture={furniture} />}
               </g>
               <g transform={layerT(cam, 1)}>
-                {!['stage', 'keynote', ...NO_FLOOR3].includes(sc.set) && <Floor />}
+                {!['stage', 'keynote', ...NO_FLOOR3, ...NO_FLOOR4].includes(sc.set) && <Floor />}
                 <FurnitureBack items={furniture} />
                 <Furniture3 kind={sc.set} />
+                <Furniture4 kind={sc.set} />
                 {sc.set === 'stage' && <StageCard t={t} f={f} tSpot={item('spot')?.t ?? 0} tDraw={item('screen-draw')?.t ?? 1e9} />}
                 {inBack.map(fig)}
                 <FurnitureFront items={furniture} />
                 <Furniture3 kind={sc.set} front />
-                {props.filter((p) => !p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} />)}
+                <Furniture4 kind={sc.set} front />
+                {props.filter((p) => !p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} state={p.state} />)}
                 {inFront.map(fig)}
-                {props.filter((p) => p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} />)}
+                {props.filter((p) => p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} state={p.state} />)}
                 {audience.map(fig)}
               </g>
               <g transform={layerT(cam, 1.12)}>
                 <SetFront kind={sc.set} f={f} benchFront={sc.bench_front} />
                 <SetFront3 kind={sc.set} f={f} />
+                <SetFront4 kind={sc.set} f={f} />
               </g>
             </>
           )}
@@ -208,9 +226,9 @@ export const StoryReelV2: React.FC = () => {
             </radialGradient>
           </defs>
           <rect x={0} y={0} width={1920} height={1080} fill="url(#vig)" />
-          {night && !['document', 'ledger', 'standard'].includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(0.32 - lamp * 0.32, 0, 0.5)} />}
+          {night && !INSERT_SETS.includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(0.32 - lamp * 0.32, 0, 0.5)} />}
           {dawn > 0 && <rect x={0} y={0} width={1920} height={1080} fill="#0b0f12" opacity={0.7 * dawn} />}
-          {counter && <Counter fact={factOf(counter.fact)} t={t} t0={counter.t0} t1={counter.t1} x={counter.pos[0]} y={counter.pos[1]} label={counter.label} />}
+          {counter && !(counter.t2 && t > counter.t2) && <Counter fact={factOf(counter.fact)} t={t} t0={counter.t0} t1={counter.t1} x={counter.pos[0]} y={counter.pos[1]} label={counter.label} />}
           {item('sharebar') && <ShareBar t={t} {...item('sharebar')} />}
           {item('coin') && <Coin t={t} {...item('coin')} />}
           {item('card') && <TextCard t={t} {...item('card')} />}

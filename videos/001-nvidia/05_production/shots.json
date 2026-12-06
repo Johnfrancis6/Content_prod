@@ -2,14 +2,14 @@
  "video": "001-nvidia",
  "fps": 30,
  "version": "reel_v2",
- "scope": "story reel v2 (session 06e), 0.0-308.3 s",
+ "scope": "story reel v2 (session 06e), 0.0-449.2 s",
  "excerpt": [
   0.0,
   688.592
  ],
  "covered": [
   0.0,
-  308.276
+  449.168
  ],
  "scenes": [
   {
@@ -2260,6 +2260,985 @@
     }
    ],
    "dim": 305.97
+  },
+  {
+   "id": "B07.01",
+   "block": "B07.01",
+   "start": 308.276,
+   "end": 325.216,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1: our own way"
+      },
+      {
+       "label": "Bet 2: their standard"
+      },
+      {
+       "label": "Bet 3: CUDA",
+       "t": 309.236
+      }
+     ],
+     "stamps": [
+      {
+       "row": 0,
+       "text": "lost",
+       "t": 248.276,
+       "tone": "down"
+      },
+      {
+       "row": 1,
+       "text": "won",
+       "t": 248.276,
+       "tone": "up"
+      }
+     ]
+    },
+    {
+     "kind": "coin",
+     "t0": 309.636,
+     "x": 1350,
+     "y": 640
+    }
+   ]
+  },
+  {
+   "id": "B07.01b",
+   "block": "B07.01",
+   "start": 308.276,
+   "end": 325.216,
+   "set": "workshop",
+   "cast": [],
+   "props": [
+    {
+     "id": "card",
+     "kind": "card",
+     "keys": [
+      {
+       "t": 308.276,
+       "x": 960,
+       "y": 698
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "day": true,
+   "lamp": "off"
+  },
+  {
+   "id": "B07.02",
+   "block": "B07.02",
+   "start": 325.216,
+   "end": 336.892,
+   "set": "counter",
+   "cast": [
+    {
+     "id": "CH02",
+     "cast": "CH02",
+     "look": "2008 laptop",
+     "x": 860,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.65,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1010,
+        684
+       ],
+       "d": 16,
+       "hand": "R",
+       "t": 324.916
+      },
+      {
+       "do": "open",
+       "hand": "L",
+       "d": 24,
+       "t": 325.836
+      },
+      {
+       "do": "shrug",
+       "d": 28,
+       "t": 328.156
+      },
+      {
+       "do": "face",
+       "set": "worried",
+       "amount": 0.6,
+       "d": 40,
+       "t": 328.316
+      },
+      {
+       "do": "look-down",
+       "d": 40,
+       "t": 330.516
+      },
+      {
+       "do": "face",
+       "set": "skeptic",
+       "amount": 0.5,
+       "d": 40,
+       "t": 334.658
+      },
+      {
+       "do": "open",
+       "hand": "R",
+       "d": 28,
+       "t": 336.018
+      }
+     ]
+    },
+    {
+     "id": "CH17",
+     "cast": "CH17",
+     "look": "1999–2008",
+     "x": 1150,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.7,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 40,
+       "t": 325.836
+      },
+      {
+       "do": "reach",
+       "at": [
+        1030,
+        680
+       ],
+       "d": 22,
+       "hand": "L",
+       "t": 329.276
+      },
+      {
+       "do": "point",
+       "at": [
+        1012,
+        676
+       ],
+       "d": 40,
+       "hand": "L",
+       "t": 330.516
+      },
+      {
+       "do": "shake",
+       "n": 1,
+       "d": 24,
+       "t": 332.118
+      },
+      {
+       "do": "open",
+       "hand": "L",
+       "d": 26,
+       "t": 333.698
+      },
+      {
+       "do": "face",
+       "set": "soft",
+       "amount": 0.3,
+       "d": 40,
+       "t": 336.018
+      }
+     ],
+     "behind": "counter"
+    }
+   ],
+   "props": [
+    {
+     "id": "laptop",
+     "kind": "laptop",
+     "keys": [
+      {
+       "t": 324.216,
+       "by": "CH02:R"
+      },
+      {
+       "t": 325.416,
+       "x": 1010,
+       "y": 690,
+       "state": 0
+      },
+      {
+       "t": 329.776,
+       "x": 1010,
+       "y": 690,
+       "state": 1
+      },
+      {
+       "t": 330.516,
+       "x": 1010,
+       "y": 690,
+       "state": 2
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "recon": true,
+   "day": true,
+   "lamp": "off",
+   "furniture": [
+    {
+     "kind": "counter",
+     "x0": 960,
+     "x1": 1560,
+     "top": 690
+    }
+   ]
+  },
+  {
+   "id": "B07.03",
+   "block": "B07.03",
+   "start": 336.892,
+   "end": 367.229,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F021",
+     "lines": 10,
+     "highlights": [
+      {
+       "rows": [
+        2,
+        3
+       ],
+       "t": 341.092
+      },
+      {
+       "rows": [
+        5,
+        6
+       ],
+       "t": 344.362
+      }
+     ]
+    },
+    {
+     "kind": "counter",
+     "fact": "F022",
+     "t0": 342.142,
+     "t1": 342.862,
+     "pos": [
+      1380,
+      760
+     ],
+     "label": "charge recorded, July 2008"
+    }
+   ]
+  },
+  {
+   "id": "B07.03b",
+   "block": "B07.03",
+   "start": 336.892,
+   "end": 367.229,
+   "set": "curve",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "curve",
+     "style": "bars",
+     "title": "Nvidia's revenue",
+     "points": [
+      {
+       "fact": "F023",
+       "t": 347.38300000000004,
+       "label": "fiscal 2008"
+      },
+      {
+       "fact": "F024",
+       "t": 350.343,
+       "label": "fiscal 2009"
+      }
+     ]
+    },
+    {
+     "kind": "counter",
+     "fact": "F026",
+     "t0": 352.81,
+     "t1": 354.35,
+     "pos": [
+      1420,
+      260
+     ],
+     "label": "net loss, fiscal 2009"
+    }
+   ]
+  },
+  {
+   "id": "B07.03c",
+   "block": "B07.03",
+   "start": 336.892,
+   "end": 367.229,
+   "set": "workshop",
+   "cast": [
+    {
+     "id": "CH11",
+     "cast": "CH11",
+     "look": "1996",
+     "x": 1200,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.7,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1040,
+        694
+       ],
+       "d": 30,
+       "hand": "L",
+       "t": 356.235
+      },
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 356.235
+      },
+      {
+       "do": "reach",
+       "at": [
+        1080,
+        694
+       ],
+       "d": 30,
+       "hand": "L",
+       "t": 357.955
+      },
+      {
+       "do": "chin",
+       "d": 80,
+       "t": 361.604
+      }
+     ],
+     "seated": true,
+     "seat": 120
+    },
+    {
+     "id": "CH01",
+     "cast": "CH01",
+     "look": "1995–1999",
+     "x": 760,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 50,
+       "t": 360.095
+      },
+      {
+       "do": "shrug",
+       "d": 30,
+       "t": 363.724
+      },
+      {
+       "do": "face",
+       "set": "skeptic",
+       "amount": 0.4,
+       "d": 40,
+       "t": 364.671
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "card",
+     "kind": "card",
+     "keys": [
+      {
+       "t": 336.892,
+       "x": 960,
+       "y": 698
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "counter",
+     "fact": "F057",
+     "t0": 356.875,
+     "t1": 358.515,
+     "pos": [
+      960,
+      230
+     ],
+     "t2": 364.671,
+     "label": "research and development, fiscal 2009"
+    }
+   ],
+   "day": true,
+   "lamp": "off",
+   "furniture": [
+    {
+     "kind": "stool",
+     "x": 1200,
+     "seat": 805.6
+    }
+   ]
+  },
+  {
+   "id": "B08.01",
+   "block": "B08.01",
+   "start": 367.229,
+   "end": 370.248,
+   "set": "workshop",
+   "cast": [],
+   "props": [
+    {
+     "id": "card",
+     "kind": "card",
+     "keys": [
+      {
+       "t": 367.229,
+       "x": 960,
+       "y": 698
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "lamp": "low"
+  },
+  {
+   "id": "B08.02",
+   "block": "B08.02",
+   "start": 370.248,
+   "end": 401.431,
+   "set": "bedroom",
+   "cast": [
+    {
+     "id": "CH09",
+     "cast": "CH09",
+     "look": "2012",
+     "x": 330,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.7,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": 6,
+       "d": 90,
+       "t": 370.748
+      },
+      {
+       "do": "reach",
+       "at": [
+        560,
+        696
+       ],
+       "d": 40,
+       "hand": "R",
+       "hold": true,
+       "t": 374.228
+      },
+      {
+       "do": "look-down",
+       "d": 50,
+       "t": 381.271
+      },
+      {
+       "do": "nod",
+       "amount": 7,
+       "d": 24,
+       "t": 390.768
+      },
+      {
+       "do": "lean",
+       "amount": 10,
+       "d": 90,
+       "t": 394.855
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.6,
+       "d": 60,
+       "t": 397.455
+      }
+     ],
+     "seated": true,
+     "seat": 112,
+     "silent": true
+    },
+    {
+     "id": "CH10",
+     "cast": "CH10",
+     "look": "2012",
+     "x": 1240,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.6,
+     "actions": [
+      {
+       "do": "cross",
+       "d": 200,
+       "t": 371.248
+      },
+      {
+       "do": "chin",
+       "d": 120,
+       "t": 381.271
+      },
+      {
+       "do": "lean",
+       "amount": 8,
+       "d": 90,
+       "t": 392.536
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.5,
+       "d": 60,
+       "t": 397.695
+      },
+      {
+       "do": "nod",
+       "amount": 6,
+       "d": 26,
+       "t": 399.431
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "lamp": "dim",
+   "train": [
+    370.248,
+    401.431
+   ],
+   "furniture": [
+    {
+     "kind": "chair",
+     "x": 330,
+     "seat": 810.56,
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "id": "B08.02b",
+   "block": "B08.02",
+   "start": 370.248,
+   "end": 401.431,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F029",
+     "lines": 12,
+     "highlights": [
+      {
+       "rows": [
+        6,
+        7
+       ],
+       "t": 390.768
+      },
+      {
+       "rows": [
+        8
+       ],
+       "t": 393.096
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B08.03",
+   "block": "B08.03",
+   "start": 401.431,
+   "end": 414.24,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1: our own way"
+      },
+      {
+       "label": "Bet 2: their standard"
+      },
+      {
+       "label": "Bet 3: CUDA",
+       "flag": {
+        "text": "Nvidia's own account, not ours (yet)",
+        "t": 407.531
+       }
+      }
+     ],
+     "stamps": [
+      {
+       "row": 0,
+       "text": "lost",
+       "t": 248.276,
+       "tone": "down"
+      },
+      {
+       "row": 1,
+       "text": "won",
+       "t": 248.276,
+       "tone": "up"
+      },
+      {
+       "row": 2,
+       "text": "Nvidia's score",
+       "t": 403.791,
+       "tone": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B08.03b",
+   "block": "B08.03",
+   "start": 401.431,
+   "end": 414.24,
+   "set": "counter",
+   "cast": [],
+   "props": [
+    {
+     "id": "box0",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 401.431,
+       "x": 1060,
+       "y": 690
+      }
+     ]
+    },
+    {
+     "id": "box1",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 401.431,
+       "x": 1150,
+       "y": 690
+      }
+     ]
+    },
+    {
+     "id": "box2",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 401.431,
+       "x": 1240,
+       "y": 690
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "lamp": "dim",
+   "furniture": [
+    {
+     "kind": "counter",
+     "x0": 960,
+     "x1": 1560,
+     "top": 690
+    }
+   ]
+  },
+  {
+   "id": "B09.01",
+   "block": "B09.01",
+   "start": 414.24,
+   "end": 422.373,
+   "set": "counter",
+   "cast": [
+    {
+     "id": "CH02",
+     "cast": "CH02",
+     "look": "2017 miner",
+     "x": 900,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.65,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1160,
+        684
+       ],
+       "d": 24,
+       "hand": "R",
+       "amount": 24,
+       "t": 413.94
+      },
+      {
+       "do": "reach",
+       "at": [
+        1240,
+        684
+       ],
+       "d": 40,
+       "hand": "R",
+       "amount": 26,
+       "t": 415.38
+      },
+      {
+       "do": "shake",
+       "n": 1,
+       "d": 24,
+       "t": 419.156
+      },
+      {
+       "do": "face",
+       "set": "soft",
+       "amount": 0.3,
+       "d": 40,
+       "t": 418.976
+      }
+     ]
+    },
+    {
+     "id": "CH17",
+     "cast": "CH17",
+     "look": "2017",
+     "x": 1430,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.7,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 50,
+       "t": 414.24
+      },
+      {
+       "do": "face",
+       "set": "skeptic",
+       "amount": 0.6,
+       "d": 40,
+       "t": 416.82
+      },
+      {
+       "do": "open",
+       "hand": "R",
+       "d": 26,
+       "t": 417.5
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.7,
+       "d": 40,
+       "t": 420.832
+      },
+      {
+       "do": "lean",
+       "amount": 6,
+       "d": 50,
+       "t": 420.832
+      }
+     ],
+     "behind": "counter"
+    }
+   ],
+   "props": [
+    {
+     "id": "box0",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 414.24,
+       "x": 1000,
+       "y": 690
+      }
+     ]
+    },
+    {
+     "id": "box1",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 414.24,
+       "x": 1080,
+       "y": 690
+      }
+     ]
+    },
+    {
+     "id": "box2",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 413.24,
+       "by": "CH02:R"
+      },
+      {
+       "t": 414.64,
+       "x": 1160,
+       "y": 690
+      }
+     ]
+    },
+    {
+     "id": "box3",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 413.24,
+       "x": 1240,
+       "y": -3310
+      },
+      {
+       "t": 415.48,
+       "by": "CH02:R"
+      },
+      {
+       "t": 416.08,
+       "x": 1240,
+       "y": 690
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "recon": true,
+   "lamp": "dim",
+   "furniture": [
+    {
+     "kind": "counter",
+     "x0": 960,
+     "x1": 1560,
+     "top": 690
+    }
+   ]
+  },
+  {
+   "id": "B09.02",
+   "block": "B09.02",
+   "start": 422.373,
+   "end": 449.168,
+   "set": "rigs",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "lamp": "off"
+  },
+  {
+   "id": "B09.02b",
+   "block": "B09.02",
+   "start": 422.373,
+   "end": 449.168,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F030",
+     "lines": 11,
+     "highlights": [
+      {
+       "rows": [
+        2,
+        3,
+        4
+       ],
+       "t": 429.493
+      },
+      {
+       "rows": [
+        7
+       ],
+       "t": 433.788
+      }
+     ]
+    },
+    {
+     "kind": "counter",
+     "fact": "F031",
+     "t0": 436.348,
+     "t1": 436.688,
+     "pos": [
+      1380,
+      780
+     ],
+     "label": "SEC penalty"
+    }
+   ]
+  },
+  {
+   "id": "B09.02c",
+   "block": "B09.02",
+   "start": 422.373,
+   "end": 449.168,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F061",
+     "lines": 9,
+     "highlights": [
+      {
+       "rows": [
+        4,
+        5
+       ],
+       "t": 441.688
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B09.02d",
+   "block": "B09.02",
+   "start": 422.373,
+   "end": 449.168,
+   "set": "netmap",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "netmap",
+     "nodes": [
+      {
+       "id": "nv",
+       "label": "Nvidia",
+       "x": 760,
+       "y": 540,
+       "t": 446.948
+      }
+     ]
+    }
+   ]
   }
  ],
  "shots": [
@@ -4151,6 +5130,860 @@
      960,
      540,
      1.42
+    ]
+   }
+  },
+  {
+   "id": "SH07.01.01",
+   "block": "B07.01",
+   "start": 308.276,
+   "end": 316.426,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "camera": {
+    "move": "slow push-in",
+    "why": "a third bet, written in; a coin in the air",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     600,
+     1.12
+    ]
+   },
+   "scene": "B07.01"
+  },
+  {
+   "id": "SH07.01.02",
+   "block": "B07.01",
+   "start": 316.426,
+   "end": 321.122,
+   "size": "wide",
+   "layers": [],
+   "scene": "B07.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the same card, now able to crunch data",
+    "from": [
+     960,
+     650,
+     1.6
+    ],
+    "to": [
+     960,
+     660,
+     1.8
+    ]
+   }
+  },
+  {
+   "id": "SH07.01.03",
+   "block": "B07.01",
+   "start": 321.122,
+   "end": 325.216,
+   "size": "wide",
+   "layers": [],
+   "scene": "B07.01b",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "a costly bet nobody cheers",
+    "from": [
+     960,
+     650,
+     1.6
+    ],
+    "to": [
+     960,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.01",
+   "block": "B07.02",
+   "start": 325.216,
+   "end": 329.276,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH02",
+     "CH17"
+    ],
+    "move": "push-in",
+    "why": "a black screen on the counter"
+   },
+   "scene": "B07.02"
+  },
+  {
+   "id": "SH07.02.02",
+   "block": "B07.02",
+   "start": 329.276,
+   "end": 331.918,
+   "size": "over-the-shoulder",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "fg": {
+    "actor": "CH02",
+    "x": 330,
+    "ground": 1500,
+    "scale": 1.45
+   },
+   "frame": {
+    "size": "over-the-shoulder",
+    "on": [
+     "CH17"
+    ],
+    "move": "hold",
+    "why": "the lid opens: the graphics chip"
+   },
+   "scene": "B07.02"
+  },
+  {
+   "id": "SH07.02.03",
+   "block": "B07.02",
+   "start": 331.918,
+   "end": 334.658,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH17"
+    ],
+    "move": "push-in",
+    "why": "not yours, not mine"
+   },
+   "scene": "B07.02"
+  },
+  {
+   "id": "SH07.02.04",
+   "block": "B07.02",
+   "start": 334.658,
+   "end": 336.892,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH02"
+    ],
+    "move": "push-in",
+    "why": "the customer's side of the failure"
+   },
+   "scene": "B07.02"
+  },
+  {
+   "id": "SH07.03.01",
+   "block": "B07.03",
+   "start": 336.892,
+   "end": 342.142,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F021"
+     }
+    }
+   ],
+   "source_on_screen": "F021 · SEC EDGAR, 8-K 2008-07-02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the company's own filing: chips failing",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     930,
+     500,
+     1.15
+    ]
+   },
+   "scene": "B07.03"
+  },
+  {
+   "id": "SH07.03.02",
+   "block": "B07.03",
+   "start": 342.142,
+   "end": 347.583,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F022"
+     }
+    }
+   ],
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F022 · SEC EDGAR, 10-K fiscal 2009",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the charge lands",
+    "from": [
+     1100,
+     600,
+     1.1
+    ],
+    "to": [
+     1150,
+     620,
+     1.25
+    ]
+   },
+   "scene": "B07.03"
+  },
+  {
+   "id": "SH07.03.03",
+   "block": "B07.03",
+   "start": 347.583,
+   "end": 352.81,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Curve",
+     "props": {
+      "facts": [
+       "F023",
+       "F024"
+      ]
+     }
+    }
+   ],
+   "scene": "B07.03b",
+   "source_on_screen": "F023 F024 · SEC EDGAR, XBRL company facts",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the revenue falls",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     580,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH07.03.04",
+   "block": "B07.03",
+   "start": 352.81,
+   "end": 356.235,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F026"
+     }
+    }
+   ],
+   "scene": "B07.03b",
+   "hold_after_impact_s": 1.0,
+   "camera": {
+    "move": "slow push-in",
+    "why": "a year in the red",
+    "from": [
+     960,
+     560,
+     1.08
+    ],
+    "to": [
+     1080,
+     480,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "SH07.03.05",
+   "block": "B07.03",
+   "start": 356.235,
+   "end": 364.671,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B07.03c",
+   "source_on_screen": "F057 · SEC EDGAR, XBRL company facts",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH01",
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "the bench keeps working: research kept up"
+   }
+  },
+  {
+   "id": "SH07.03.06",
+   "block": "B07.03",
+   "start": 364.671,
+   "end": 367.229,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B07.03c",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH01"
+    ],
+    "move": "push-in",
+    "why": "who was it for?"
+   }
+  },
+  {
+   "id": "SH08.01.01",
+   "block": "B08.01",
+   "start": 367.229,
+   "end": 370.248,
+   "size": "wide",
+   "layers": [],
+   "camera": {
+    "move": "slow push-in",
+    "why": "remember CUDA",
+    "from": [
+     960,
+     620,
+     1.35
+    ],
+    "to": [
+     960,
+     640,
+     1.5
+    ]
+   },
+   "scene": "B08.01"
+  },
+  {
+   "id": "SH08.02.01",
+   "block": "B08.02",
+   "start": 370.248,
+   "end": 377.491,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH09",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH10",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "source_on_screen": "F079 · Computer History Museum",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH09",
+     "CH10"
+    ],
+    "move": "push-in",
+    "why": "two students, one screen, late at night"
+   },
+   "scene": "B08.02"
+  },
+  {
+   "id": "SH08.02.02",
+   "block": "B08.02",
+   "start": 377.491,
+   "end": 381.271,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH09",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH10",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH09",
+     "CH10"
+    ],
+    "move": "push-in",
+    "why": "their names"
+   },
+   "scene": "B08.02"
+  },
+  {
+   "id": "SH08.02.03",
+   "block": "B08.02",
+   "start": 381.271,
+   "end": 388.188,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH09",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH10",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "source_on_screen": "F080 · Computer History Museum",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH09",
+     "CH10"
+    ],
+    "move": "pull-back",
+    "why": "not a lab: a bedroom"
+   },
+   "scene": "B08.02"
+  },
+  {
+   "id": "SH08.02.04",
+   "block": "B08.02",
+   "start": 388.188,
+   "end": 394.855,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F029"
+     }
+    }
+   ],
+   "scene": "B08.02b",
+   "source_on_screen": "F029 · NeurIPS proceedings, NIPS 2012",
+   "camera": {
+    "move": "slow push-in",
+    "why": "their paper names the hardware",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     940,
+     560,
+     1.14
+    ]
+   }
+  },
+  {
+   "id": "SH08.02.05",
+   "block": "B08.02",
+   "start": 394.855,
+   "end": 401.431,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH09",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH10",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH09",
+     "CH10"
+    ],
+    "move": "hold",
+    "why": "they watch it learn; only the fans hum"
+   },
+   "scene": "B08.02"
+  },
+  {
+   "id": "SH08.03.01",
+   "block": "B08.03",
+   "start": 401.431,
+   "end": 410.388,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "camera": {
+    "move": "slow push-in",
+    "why": "a score, but whose?",
+    "from": [
+     960,
+     600,
+     1.05
+    ],
+    "to": [
+     1000,
+     620,
+     1.22
+    ]
+   },
+   "scene": "B08.03"
+  },
+  {
+   "id": "SH08.03.02",
+   "block": "B08.03",
+   "start": 410.388,
+   "end": 414.24,
+   "size": "wide",
+   "layers": [],
+   "scene": "B08.03b",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "the same cards, waiting for another buyer",
+    "from": [
+     1150,
+     600,
+     1.4
+    ],
+    "to": [
+     1150,
+     600,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "SH09.01.01",
+   "block": "B09.01",
+   "start": 414.24,
+   "end": 416.82,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH02",
+     "CH17"
+    ],
+    "move": "push-in",
+    "why": "the same box, again and again"
+   },
+   "scene": "B09.01"
+  },
+  {
+   "id": "SH09.01.02",
+   "block": "B09.01",
+   "start": 416.82,
+   "end": 418.976,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH17"
+    ],
+    "move": "push-in",
+    "why": "the clerk knows his customer"
+   },
+   "scene": "B09.01"
+  },
+  {
+   "id": "SH09.01.03",
+   "block": "B09.01",
+   "start": 418.976,
+   "end": 420.832,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH02"
+    ],
+    "move": "push-in",
+    "why": "not for games"
+   },
+   "scene": "B09.01"
+  },
+  {
+   "id": "SH09.01.04",
+   "block": "B09.01",
+   "start": 420.832,
+   "end": 422.373,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH17"
+    ],
+    "move": "hold",
+    "why": "then what for?"
+   },
+   "scene": "B09.01"
+  },
+  {
+   "id": "SH09.02.01",
+   "block": "B09.02",
+   "start": 422.373,
+   "end": 425.593,
+   "size": "wide",
+   "layers": [],
+   "camera": {
+    "move": "slow pan right",
+    "why": "rows of the same cards, mining",
+    "from": [
+     900,
+     520,
+     1.15
+    ],
+    "to": [
+     1060,
+     520,
+     1.15
+    ]
+   },
+   "scene": "B09.02"
+  },
+  {
+   "id": "SH09.02.02",
+   "block": "B09.02",
+   "start": 425.593,
+   "end": 433.028,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F030"
+     }
+    }
+   ],
+   "scene": "B09.02b",
+   "source_on_screen": "F030 · SEC press release 2022-79",
+   "camera": {
+    "move": "slow push-in",
+    "why": "what the SEC found",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     930,
+     510,
+     1.14
+    ]
+   }
+  },
+  {
+   "id": "SH09.02.03",
+   "block": "B09.02",
+   "start": 433.028,
+   "end": 439.368,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F031"
+     }
+    }
+   ],
+   "scene": "B09.02b",
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F031 · SEC press release 2022-79",
+   "camera": {
+    "move": "slow push-in",
+    "why": "settled: the penalty",
+    "from": [
+     1100,
+     600,
+     1.1
+    ],
+    "to": [
+     1150,
+     640,
+     1.24
+    ]
+   }
+  },
+  {
+   "id": "SH09.02.04",
+   "block": "B09.02",
+   "start": 439.368,
+   "end": 444.188,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F061"
+     }
+    }
+   ],
+   "scene": "B09.02c",
+   "source_on_screen": "F061 · SEC EDGAR, 10-Q Q2 fiscal 2027",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a lawsuit still open",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "SH09.02.05",
+   "block": "B09.02",
+   "start": 444.188,
+   "end": 449.168,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "NetMap"
+    }
+   ],
+   "scene": "B09.02d",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "the roads between the chips",
+    "from": [
+     960,
+     540,
+     1.1
+    ],
+    "to": [
+     900,
+     540,
+     1.0
     ]
    }
   }

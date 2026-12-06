@@ -26,7 +26,8 @@ export type ReelBlock = {
 const BUBBLE_FONT = 'Shantell Sans';
 
 // ---------- figures (values only from facts, PI1) ----------
-const trim = (x: number) => x.toFixed(1).replace(/\.0$/, '');
+// 06e: a value given to two decimals keeps them (1.25 billion), else one (215.9 billion)
+const trim = (x: number) => (Math.abs(x * 100 - Math.round(x * 100)) < 1e-6 && Math.round(x * 100) % 10 !== 0 ? x.toFixed(2) : x.toFixed(1).replace(/\.0$/, ''));
 export const formatFact = (f: FactView): string | null => {
   if (f.value === null || f.value === undefined) return null;
   const v = f.value;
@@ -37,10 +38,11 @@ export const formatFact = (f: FactView): string | null => {
     return base && `${base} (${q[1]})`;
   }
   const u = (f.unit ?? '').trim();
-  const money = (usd: number) => (usd >= 1e12 ? `$${trim(usd / 1e12)} trillion` : usd >= 1e9 ? `$${trim(usd / 1e9)} billion` : usd >= 1e6 ? `$${trim(usd / 1e6)} million` : `$${usd.toLocaleString('en-US')}`);
+  const money = (usd: number): string => (usd < 0 ? `−${money(-usd)}` : usd >= 1e12 ? `$${trim(usd / 1e12)} trillion` : usd >= 1e9 ? `$${trim(usd / 1e9)} billion` : usd >= 1e6 ? `$${trim(usd / 1e6)} million` : `$${usd.toLocaleString('en-US')}`);
   if (u === 'USD') return money(v);
   if (u === 'USD m') return money(v * 1e6);
   if (u === 'USD bn') return money(v * 1e9);
+  if (u === 'USD tn') return money(v * 1e12);
   if (u === 'USD per share') return `$${trim(v)} a share`;
   if (u === '%') return `${trim(v)}%`;
   if (u === 'x' || u === 'times') return `×${trim(v)}`;
