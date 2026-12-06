@@ -1,7 +1,623 @@
 {
  "video": "001-nvidia",
  "music": [],
- "sfx": [],
+ "sfx": [
+  {
+   "event": "E0002",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0003",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0007",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0008",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0012",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0013",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0014",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0016",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0017",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0023",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0024",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0028",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0029",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0030",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0035",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0038",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0043",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0045",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0047",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0049",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0051",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0056",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0059",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0060",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0064",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0066",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0071",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0072",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0073",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0074",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0076",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0077",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0080",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0081",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0086",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0088",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0089",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0090",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0092",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0093",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0095",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0097",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0098",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0100",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0101",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0104",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0106",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0107",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0108",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0109",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0112",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0113",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0114",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0116",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0117",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0119",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0121",
+   "sound": "LIC-WD-0001",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0124",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0125",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0127",
+   "sound": "LIC-WD-0001",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0129",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0130",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0131",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0135",
+   "sound": "LIC-WD-0001",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0137",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0138",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0140",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0141",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0143",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0144",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0146",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0148",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0149",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0151",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0153",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0154",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0155",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0157",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0158",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0159",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0164",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0166",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0168",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0169",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0170",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0172",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0173",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0174",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0176",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0177",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0178",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0179",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0180",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0182",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0184",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0187",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0188",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0192",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0193",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0195",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0196",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0198",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0200",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0201",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0204",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0205",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0206",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0207",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0211",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0212",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0213",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0215",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0216",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0219",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0220",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0221",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0229",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0231",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0233",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0234",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0236",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0239",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0240",
+   "sound": "LIC-WD-0001",
+   "gain_db": -6.0
+  }
+ ],
  "skipped": [
   {
    "event": "E0004",

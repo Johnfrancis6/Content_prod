@@ -6,6 +6,7 @@
    - the `mood` events (carried by the music cues).
 2. Every other event gets a sound code: ambience by state of the moment (STATES) or by place (PLACES), SFX from RULES. A code is resolved to a licence entry in
    channel/licences.json whose `item` starts with the code (e.g. "SFX_07 rubber stamp ...") and whose status is ok.
+   Codes made by code (sfx_synth.RECIPES) resolve to LIC-WD-0001 (channel-made) without a file from Franco.
    `silence` events (D-40) take the ambience code that runs under them: no sound is added, the mixer keeps ambience only.
 3. Music cues M1-M4 (session 09, docs/previews/stage09_music.png) resolve the same way ("M1 ..." items).
    Gains are starting guesses, tuned by ear with Franco (D-63).
@@ -107,11 +108,14 @@ def code_of(e, events):
 
 def registered():
     lic = json.loads((ROOT / "channel" / "licences.json").read_text(encoding="utf-8"))["entries"]
-    out = {}
+    sys.path.insert(0, str(Path(__file__).parent))
+    import sfx_synth
+    wd = next((x["id"] for x in lic if x["id"] == "LIC-WD-0001" and x["status"] == "ok"), None)
+    out = {code: wd for code in sfx_synth.RECIPES} if wd else {}
     for x in lic:
         m = re.match(r"^((?:AMB|SFX)_\d\d|M\d)\b", x["item"])
         if m and x["status"] in ("ok", "grey_zone_accepted") and x["kind"] in ("sfx", "music"):
-            out.setdefault(m.group(1), x["id"])
+            out[m.group(1)] = x["id"]   # a file from Franco wins over the code-made sound
     return out
 
 
