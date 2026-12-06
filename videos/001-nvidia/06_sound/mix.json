@@ -1,7 +1,658 @@
 {
  "video": "001-nvidia",
  "music": [],
- "sfx": [],
+ "sfx": [
+  {
+   "event": "E0001",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0005",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0006",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0007",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0010",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0011",
+   "sound": "LIC-OV-0018",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0014",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0015",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0016",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0017",
+   "sound": "LIC-OV-0004",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0018",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0019",
+   "sound": "LIC-OV-0010",
+   "gain_db": 0.0
+  },
+  {
+   "event": "E0020",
+   "sound": "LIC-OV-0016",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0021",
+   "sound": "LIC-OV-0016",
+   "gain_db": 0.0
+  },
+  {
+   "event": "E0022",
+   "sound": "LIC-OV-0016",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0025",
+   "sound": "LIC-OV-0015",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0026",
+   "sound": "LIC-OV-0015",
+   "gain_db": 0.0
+  },
+  {
+   "event": "E0027",
+   "sound": "LIC-OV-0015",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0031",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0034",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0035",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0036",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0042",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0044",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0046",
+   "sound": "LIC-OV-0020",
+   "gain_db": -10.0
+  },
+  {
+   "event": "E0046",
+   "sound": "LIC-OV-0017",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0053",
+   "sound": "LIC-OV-0017",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0054",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0055",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0056",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0060",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0061",
+   "sound": "LIC-OV-0020",
+   "gain_db": -10.0
+  },
+  {
+   "event": "E0061",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0062",
+   "sound": "LIC-OV-0010",
+   "gain_db": 0.0
+  },
+  {
+   "event": "E0063",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0064",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0065",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0067",
+   "sound": "LIC-OV-0017",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0068",
+   "sound": "LIC-OV-0017",
+   "gain_db": 0.0
+  },
+  {
+   "event": "E0069",
+   "sound": "LIC-OV-0017",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0074",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0075",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0079",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0080",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0081",
+   "sound": "LIC-OV-0004",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0082",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0083",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0084",
+   "sound": "LIC-OV-0018",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0085",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0087",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0094",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0096",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0097",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0098",
+   "sound": "LIC-OV-0004",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0099",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0100",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0102",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0103",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0105",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0106",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0109",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0111",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0114",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0115",
+   "sound": "LIC-OV-0011",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0119",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0120",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0121",
+   "sound": "LIC-OV-0014",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0123",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0124",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0127",
+   "sound": "LIC-OV-0014",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0128",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0129",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0130",
+   "sound": "LIC-OV-0004",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0132",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0133",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0135",
+   "sound": "LIC-OV-0014",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0136",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0137",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0141",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0142",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0143",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0145",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0147",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0150",
+   "sound": "LIC-OV-0017",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0160",
+   "sound": "LIC-OV-0017",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0166",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0167",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0170",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0171",
+   "sound": "LIC-OV-0010",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0172",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0174",
+   "sound": "LIC-OV-0004",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0175",
+   "sound": "LIC-OV-0021",
+   "gain_db": -10.0
+  },
+  {
+   "event": "E0175",
+   "sound": "LIC-OV-0012",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0180",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0181",
+   "sound": "LIC-OV-0012",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0183",
+   "sound": "LIC-OV-0018",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0186",
+   "sound": "LIC-OV-0012",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0188",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0189",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0191",
+   "sound": "LIC-OV-0022",
+   "gain_db": -10.0
+  },
+  {
+   "event": "E0193",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0194",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0196",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0197",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0198",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0199",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0200",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0203",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0204",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0207",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0208",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0209",
+   "sound": "LIC-OV-0017",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0214",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0215",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0218",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0222",
+   "sound": "LIC-OV-0019",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0223",
+   "sound": "LIC-OV-0019",
+   "gain_db": 0.0
+  },
+  {
+   "event": "E0224",
+   "sound": "LIC-OV-0019",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0227",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0228",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0229",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0230",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0232",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0234",
+   "sound": "LIC-OV-0001",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0235",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0237",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0238",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0239",
+   "sound": "LIC-OV-0007",
+   "gain_db": -6.0
+  },
+  {
+   "event": "E0241",
+   "sound": "LIC-OV-0013",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0242",
+   "sound": "LIC-OV-0013",
+   "gain_db": 0.0
+  }
+ ],
  "skipped": [
   {
    "event": "E0002",
@@ -377,10 +1028,6 @@
   },
   {
    "event": "E0190",
-   "why": "mood change carried by the music cue (D-69)"
-  },
-  {
-   "event": "E0191",
    "why": "mood change carried by the music cue (D-69)"
   },
   {

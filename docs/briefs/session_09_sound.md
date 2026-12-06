@@ -31,3 +31,12 @@ Commit and push after each step. If the context grows large (or the conversation
 
 ## Constraints
 4 CPU, no GPU; long work in the background. rclone static binary from downloads.rclone.org into the scratchpad (Franco's OK, session 08); never print `RCLONE_CONFIG_WDDRIVE_*` values. A new npm package may be refused by the session's permission check: prefer ffmpeg and Python already installed. List any new sound, track or package in `channel/licences.json`. Talk to Franco in French, short answers, one image per presentation. System files in English. Branch `claude/zealous-hopper-deag6z` (`git pull --rebase` before each push).
+
+## Final generation (09c), opened 2026-12-06 after D-74
+State: every sound chosen and registered except the music (see STATE "Handover 09b"). Do, in order, with Franco (D-63):
+1. Music: check Drive `inbox/` for `M1_…`–`M4_…` (+ `sources.txt`). If none, ask Franco (one question): wait for his tracks, or a first mix without music. Register each track (`licences.json`, item starting with its cue code) before use; `mix_plan.py --write` then fills `music`.
+2. Build `system/sound/mix_render.py` (ffmpeg + numpy, no new package): voice stem = `audio/voice.wav` unchanged (sha 6da732a4…); ambience runs looped with 0.5 s crossfades at run edges (silence events: ambience only, D-40); SFX at event times (`offset_s`, `gain_db`); light sounds; music with ducking under the voice (sidechain or the voice-activity spans of `mix_plan.silences`); stems written separately.
+3. Listening excerpt ≈ 1 min (0:00–0:36 and 8:20–9:20) for Franco before the full mix; adjust gains by ear.
+4. Full mix: `loudnorm` two-pass to −14 LUFS ± 0.5, true peak < −1 dBTP (SO1); SO2 per-stem `ebur128` (music ≥ 12 LU below voice during speech); write `measured` in `mix.json`; `wd-validate video` SO1–SO4.
+5. Final video: `renders/picture_lock.mp4` picture (sha c6ec432d…) + final mix → Drive `final/` (sha in `media.json`).
+6. V3b: video sent in the conversation, short French guide with timecodes, one French summary image; STATE, commit, push; stop for Franco's SO5 score.

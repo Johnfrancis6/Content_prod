@@ -78,6 +78,23 @@ def silences(voice_wav):
     return spans
 
 
+# Light sounds (session 09, D-74): layered on existing events.
+# LGT_01 lamp buzz on ambience runs whose light flickers; LGT_02 riser on the curve run that opens M3 (8:26);
+# LGT_03 tape stop on the mood event where the story steps back in time (9:07).
+LIGHT_MOOD = r"steps back in time"
+GAIN["LGT"] = -10.0
+
+
+def light_code(e):
+    if e["kind"] == "ambience" and "flicker" in e["what"]:
+        return "LGT_01"
+    if e["kind"] == "ambience" and e["what"].startswith("curve ") and 505.0 <= e["t"] <= 507.0:
+        return "LGT_02"
+    if e["kind"] == "mood" and re.search(LIGHT_MOOD, e["what"]):
+        return "LGT_03"
+    return None
+
+
 # D-73 (Franco, 2026-12-06): "too many sounds": 3 punctual sounds at most for the whole video.
 ESSENTIAL_SFX = {"SFX_09": "a figure lands (the verdict)", "SFX_07": "the stamp (the judgment)", "SFX_12": "paper (a document or the ledger opens)"}
 
@@ -93,7 +110,7 @@ def skips(events, spans):
             if e["what"] in seen:
                 out[e["id"]] = "same quote already marked: one marker sound per quote (D-69)"
             seen.add(e["what"])
-        elif e["kind"] == "mood":
+        elif e["kind"] == "mood" and not re.search(LIGHT_MOOD, e["what"]):
             out[e["id"]] = "mood change carried by the music cue (D-69)"
     return out
 
@@ -117,7 +134,7 @@ def registered():
     wd = next((x["id"] for x in lic if x["id"] == "LIC-WD-0001" and x["status"] == "ok"), None)
     out = {code: wd for code in sfx_synth.RECIPES} if wd else {}
     for x in lic:
-        m = re.match(r"^((?:AMB|SFX)_\d\d|M\d)\b", x["item"])
+        m = re.match(r"^((?:AMB|SFX|LGT)_\d\d|M\d)\b", x["item"])
         if m and x["status"] in ("ok", "grey_zone_accepted") and x["kind"] in ("sfx", "music"):
             out[m.group(1)] = x["id"]   # a file from Franco wins over the code-made sound
     return out
@@ -132,6 +149,15 @@ def plan(video_dir, voice_wav):
     for e in events:
         if e["id"] in skipped:
             continue
+        light = light_code(e)
+        if light:
+            codes[light] += 1
+            if light in reg:
+                sfx.append({"event": e["id"], "sound": reg[light], "gain_db": GAIN["LGT"]})
+            else:
+                pending[light].append(e["id"])
+            if e["kind"] == "mood":
+                continue
         code = code_of(e, events)
         if code is None:
             raise SystemExit(f"no sound rule for {e['id']} {e['kind']} '{e['what']}'")
