@@ -1,0 +1,2534 @@
+{
+ "video": "001-nvidia",
+ "fps": 30,
+ "version": "anim_test_v1",
+ "scope": "animation test S04-S06 (session 06d), not the full video",
+ "excerpt": [
+  137.314,
+  308.276
+ ],
+ "scenes": [
+  {
+   "id": "B04.01",
+   "block": "B04.01",
+   "start": 137.314,
+   "end": 151.711,
+   "set": "meeting",
+   "cast": [
+    {
+     "id": "CH01",
+     "cast": "CH01",
+     "look": "1995–1999",
+     "x": 760,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.7,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        870,
+        700
+       ],
+       "d": 16,
+       "hand": "R",
+       "amount": 6,
+       "t": 137.314
+      },
+      {
+       "do": "look-down",
+       "d": 40,
+       "t": 137.314
+      },
+      {
+       "do": "shake",
+       "n": 2,
+       "d": 24,
+       "t": 140.619
+      },
+      {
+       "do": "open",
+       "d": 26,
+       "hand": "R",
+       "t": 142.899
+      },
+      {
+       "do": "cross",
+       "d": 70,
+       "t": 144.385
+      },
+      {
+       "do": "shrug",
+       "d": 28,
+       "t": 147.155
+      },
+      {
+       "do": "look-down",
+       "d": 30,
+       "t": 147.455
+      },
+      {
+       "do": "look-down",
+       "d": 40,
+       "t": 149.819
+      },
+      {
+       "do": "nod",
+       "amount": 8,
+       "d": 20,
+       "t": 151.111
+      }
+     ]
+    },
+    {
+     "id": "CH11",
+     "cast": "CH11",
+     "look": "1996",
+     "x": 1330,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.75,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 26,
+       "t": 137.514
+      },
+      {
+       "do": "reach",
+       "at": [
+        880,
+        698
+       ],
+       "d": 40,
+       "hand": "L",
+       "hold": true,
+       "t": 137.534
+      },
+      {
+       "do": "carry",
+       "d": 62,
+       "hand": "L",
+       "t": 138.629
+      },
+      {
+       "do": "look-down",
+       "d": 40,
+       "t": 138.829
+      },
+      {
+       "do": "reach",
+       "at": [
+        1110,
+        700
+       ],
+       "d": 12,
+       "hand": "L",
+       "t": 142.499
+      },
+      {
+       "do": "lean",
+       "amount": 10,
+       "d": 70,
+       "t": 144.085
+      },
+      {
+       "do": "open",
+       "d": 24,
+       "hand": "L",
+       "t": 146.085
+      },
+      {
+       "do": "reach",
+       "at": [
+        1110,
+        700
+       ],
+       "d": 10,
+       "hand": "L",
+       "amount": 6,
+       "t": 148.199
+      },
+      {
+       "do": "reach",
+       "at": [
+        905,
+        700
+       ],
+       "d": 26,
+       "hand": "L",
+       "amount": 4,
+       "t": 149.099
+      },
+      {
+       "do": "lean",
+       "amount": 14,
+       "d": 30,
+       "t": 149.099
+      }
+     ],
+     "seated": true,
+     "seat": 112
+    }
+   ],
+   "props": [
+    {
+     "id": "sheet",
+     "kind": "sheet",
+     "keys": [
+      {
+       "t": 136.314,
+       "by": "CH01:R"
+      },
+      {
+       "t": 137.814,
+       "x": 870,
+       "y": 702
+      },
+      {
+       "t": 137.884,
+       "by": "CH11:L"
+      },
+      {
+       "t": 142.899,
+       "x": 1110,
+       "y": 702
+      },
+      {
+       "t": 149.099,
+       "by": "CH11:L"
+      },
+      {
+       "t": 149.949,
+       "x": 905,
+       "y": 702
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "recon": true,
+   "lamp": "flicker",
+   "furniture": [
+    {
+     "kind": "table",
+     "x0": 830,
+     "x1": 1230,
+     "top": 704
+    },
+    {
+     "kind": "chair",
+     "x": 1330,
+     "seat": 810.56,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "id": "B04.02",
+   "block": "B04.02",
+   "start": 151.711,
+   "end": 182.819,
+   "set": "meeting",
+   "cast": [],
+   "props": [
+    {
+     "id": "sheet",
+     "kind": "sheet",
+     "keys": [
+      {
+       "t": 151.711,
+       "x": 905,
+       "y": 702
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "lamp": "dim",
+   "furniture": [
+    {
+     "kind": "table",
+     "x0": 830,
+     "x1": 1230,
+     "top": 704
+    },
+    {
+     "kind": "chair",
+     "x": 1330,
+     "seat": 810.56,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "id": "B04.02b",
+   "block": "B04.02",
+   "start": 151.711,
+   "end": 182.819,
+   "set": "standard",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "mode": "lost"
+  },
+  {
+   "id": "B04.02c",
+   "block": "B04.02",
+   "start": 151.711,
+   "end": 182.819,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F009",
+     "lines": 11,
+     "highlights": [
+      {
+       "rows": [
+        3,
+        4
+       ],
+       "t": 165.083
+      },
+      {
+       "rows": [
+        6,
+        7
+       ],
+       "t": 166.867
+      }
+     ]
+    },
+    {
+     "kind": "counter",
+     "fact": "F010",
+     "t0": 172.227,
+     "t1": 175.707,
+     "pos": [
+      1340,
+      640
+     ],
+     "label": "accumulated deficit, 25 October 1998"
+    }
+   ]
+  },
+  {
+   "id": "B04.03",
+   "block": "B04.03",
+   "start": 182.819,
+   "end": 186.819,
+   "set": "workshop",
+   "cast": [],
+   "props": [
+    {
+     "id": "ledger",
+     "kind": "ledger-closed",
+     "keys": [
+      {
+       "t": 182.819,
+       "x": 1060,
+       "y": 698
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "lamp": "flicker-hard"
+  },
+  {
+   "id": "B04.04",
+   "block": "B04.04",
+   "start": 186.819,
+   "end": 192.996,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1"
+      }
+     ],
+     "stamps": []
+    }
+   ]
+  },
+  {
+   "id": "B05.01",
+   "block": "B05.01",
+   "start": 192.996,
+   "end": 201.04,
+   "set": "workshop",
+   "cast": [
+    {
+     "id": "CH13a",
+     "cast": "CH13",
+     "look": "CH13 staff",
+     "x": 540,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.35,
+     "actions": [
+      {
+       "do": "cross",
+       "d": 400,
+       "hold": true,
+       "t": 192.996
+      }
+     ],
+     "silent": true,
+     "extraLook": 0
+    },
+    {
+     "id": "CH13b",
+     "cast": "CH13",
+     "look": "CH13 staff",
+     "x": 735,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.2,
+     "actions": [
+      {
+       "do": "chin",
+       "d": 120,
+       "t": 193.496
+      },
+      {
+       "do": "look-down",
+       "d": 40,
+       "t": 199.933
+      }
+     ],
+     "silent": true,
+     "extraLook": 1
+    },
+    {
+     "id": "CH13c",
+     "cast": "CH13",
+     "look": "CH13 staff",
+     "x": 925,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.1,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": -3,
+       "d": 300,
+       "t": 192.996
+      },
+      {
+       "do": "nod",
+       "amount": 9,
+       "d": 24,
+       "t": 200.133
+      }
+     ],
+     "silent": true,
+     "extraLook": 2
+    },
+    {
+     "id": "CH05",
+     "cast": "CH05",
+     "look": "1993–99",
+     "x": 1760,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 1250,
+       "tw": -0.55,
+       "t": 193.296
+      },
+      {
+       "do": "beat",
+       "hand": "L",
+       "d": 16,
+       "t": 198.533
+      },
+      {
+       "do": "open",
+       "hand": "L",
+       "d": 26,
+       "t": 199.933
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "lamp": "low",
+   "recon": true,
+   "bench_front": true
+  },
+  {
+   "id": "B05.02",
+   "block": "B05.02",
+   "start": 201.04,
+   "end": 204.54,
+   "set": "corridor",
+   "cast": [],
+   "props": [],
+   "items": []
+  },
+  {
+   "id": "B05.03",
+   "block": "B05.03",
+   "start": 204.54,
+   "end": 232.229,
+   "set": "lowtable",
+   "cast": [
+    {
+     "id": "CH05",
+     "cast": "CH05",
+     "look": "1993–99",
+     "x": 690,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.8,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 96,
+       "t": 215.021
+      },
+      {
+       "do": "reach",
+       "at": [
+        850,
+        766
+       ],
+       "d": 150,
+       "hand": "R",
+       "shape": "relax",
+       "t": 215.021
+      },
+      {
+       "do": "look-down",
+       "d": 50,
+       "t": 223.869
+      },
+      {
+       "do": "face",
+       "set": "soft",
+       "amount": 0.5,
+       "d": 80,
+       "t": 226.829
+      },
+      {
+       "do": "lean",
+       "amount": -4,
+       "d": 60,
+       "t": 226.729
+      }
+     ],
+     "seated": true,
+     "seat": 112,
+     "voiceover": [
+      "L05.03.03",
+      "L05.03.04"
+     ]
+    },
+    {
+     "id": "CH08",
+     "cast": "CH08",
+     "look": "Sega meeting",
+     "x": 1250,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.8,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1090,
+        744
+       ],
+       "d": 110,
+       "hand": "L",
+       "hold": false,
+       "t": 205.14
+      },
+      {
+       "do": "drink",
+       "d": 70,
+       "hand": "L",
+       "t": 211.008
+      },
+      {
+       "do": "nod",
+       "amount": 11,
+       "d": 30,
+       "t": 226.529
+      }
+     ],
+     "seated": true,
+     "seat": 112,
+     "silent": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cupL",
+     "kind": "cup",
+     "keys": [
+      {
+       "t": 204.54,
+       "x": 852,
+       "y": 770
+      }
+     ]
+    },
+    {
+     "id": "cupR",
+     "kind": "cup",
+     "keys": [
+      {
+       "t": 204.54,
+       "x": 1090,
+       "y": 770
+      },
+      {
+       "t": 211.208,
+       "by": "CH08:L"
+      },
+      {
+       "t": 213.008,
+       "x": 1090,
+       "y": 770
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "counter",
+     "fact": "F069",
+     "t0": 227.581,
+     "t1": 228.121,
+     "pos": [
+      960,
+      250
+     ],
+     "label": "Sega's investment, as Huang and Sega tell it"
+    }
+   ],
+   "recon": true,
+   "furniture": [
+    {
+     "kind": "lowtable",
+     "x0": 790,
+     "x1": 1150,
+     "top": 770
+    },
+    {
+     "kind": "armchair",
+     "x": 690,
+     "seat": 810.56,
+     "facing": 1
+    },
+    {
+     "kind": "armchair",
+     "x": 1250,
+     "seat": 810.56,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "id": "B05.04",
+   "block": "B05.04",
+   "start": 232.229,
+   "end": 241.619,
+   "set": "workshop",
+   "cast": [
+    {
+     "id": "CH01",
+     "cast": "CH01",
+     "look": "1995–1999",
+     "x": 790,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "chin",
+       "d": 80,
+       "t": 232.229
+      },
+      {
+       "do": "beat",
+       "hand": "R",
+       "d": 16,
+       "t": 237.27
+      },
+      {
+       "do": "point",
+       "at": [
+        300,
+        260
+       ],
+       "d": 36,
+       "hand": "L",
+       "t": 236.53
+      },
+      {
+       "do": "face",
+       "set": "soft",
+       "amount": 0.3,
+       "d": 40,
+       "t": 240.203
+      }
+     ]
+    },
+    {
+     "id": "CH11",
+     "cast": "CH11",
+     "look": "1996",
+     "x": 1240,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.7,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": -6,
+       "d": 90,
+       "t": 232.229
+      },
+      {
+       "do": "shake",
+       "n": 1,
+       "d": 22,
+       "t": 234.809
+      },
+      {
+       "do": "reach",
+       "at": [
+        1060,
+        690
+       ],
+       "d": 26,
+       "hand": "L",
+       "hold": true,
+       "t": 238.203
+      },
+      {
+       "do": "carry",
+       "d": 50,
+       "hand": "L",
+       "t": 239.103
+      },
+      {
+       "do": "look-down",
+       "d": 40,
+       "t": 239.103
+      },
+      {
+       "do": "reach",
+       "at": [
+        1150,
+        692
+       ],
+       "d": 30,
+       "hand": "L",
+       "t": 240.203
+      }
+     ],
+     "seated": true,
+     "seat": 120
+    }
+   ],
+   "props": [
+    {
+     "id": "nv1",
+     "kind": "board",
+     "keys": [
+      {
+       "t": 232.229,
+       "x": 1060,
+       "y": 696
+      },
+      {
+       "t": 239.003,
+       "by": "CH11:L"
+      },
+      {
+       "t": 241.153,
+       "x": 1150,
+       "y": 696
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "lamp": "low",
+   "recon": true,
+   "furniture": [
+    {
+     "kind": "stool",
+     "x": 1240,
+     "seat": 805.6
+    }
+   ]
+  },
+  {
+   "id": "B05.05",
+   "block": "B05.05",
+   "start": 241.619,
+   "end": 248.49,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1"
+      }
+     ],
+     "stamps": [
+      {
+       "row": 0,
+       "text": "lost",
+       "t": 242.359,
+       "tone": "down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B06.01",
+   "block": "B06.01",
+   "start": 248.49,
+   "end": 261.442,
+   "set": "workshop",
+   "cast": [],
+   "props": [
+    {
+     "id": "riva",
+     "kind": "card",
+     "keys": [
+      {
+       "t": 248.49,
+       "x": 960,
+       "y": 698
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "timeline",
+     "events": [
+      {
+       "fact": "F008",
+       "t": 249.55,
+       "label": "RIVA128"
+      },
+      {
+       "fact": "F012",
+       "t": 259.903,
+       "label": "IPO price"
+      }
+     ]
+    }
+   ],
+   "lamp": "off",
+   "day": true,
+   "dawn": 248.49
+  },
+  {
+   "id": "B06.01b",
+   "block": "B06.01",
+   "start": 248.49,
+   "end": 261.442,
+   "set": "standard",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "mode": "joined",
+   "t_join": 259.723
+  },
+  {
+   "id": "B06.02",
+   "block": "B06.02",
+   "start": 261.442,
+   "end": 271.891,
+   "set": "stage",
+   "cast": [
+    {
+     "id": "CH14a",
+     "cast": "CH14",
+     "look": "CH14 audience",
+     "x": 180,
+     "ground": 1240,
+     "scale": 0.95,
+     "tw": 0,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": 7,
+       "d": 200,
+       "hold": true,
+       "t": 263.382
+      }
+     ],
+     "back": true,
+     "silent": true
+    },
+    {
+     "id": "CH14b",
+     "cast": "CH14",
+     "look": "CH14 audience",
+     "x": 560,
+     "ground": 1240,
+     "scale": 0.95,
+     "tw": 0,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": 7,
+       "d": 200,
+       "hold": true,
+       "t": 263.382
+      }
+     ],
+     "back": true,
+     "silent": true
+    },
+    {
+     "id": "CH14c",
+     "cast": "CH14",
+     "look": "CH14 audience",
+     "x": 960,
+     "ground": 1240,
+     "scale": 0.95,
+     "tw": 0,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": -7,
+       "d": 200,
+       "hold": true,
+       "t": 263.382
+      }
+     ],
+     "back": true,
+     "silent": true
+    },
+    {
+     "id": "CH14d",
+     "cast": "CH14",
+     "look": "CH14 audience",
+     "x": 1360,
+     "ground": 1240,
+     "scale": 0.95,
+     "tw": 0,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": -7,
+       "d": 200,
+       "hold": true,
+       "t": 263.382
+      }
+     ],
+     "back": true,
+     "silent": true
+    },
+    {
+     "id": "CH14e",
+     "cast": "CH14",
+     "look": "CH14 audience",
+     "x": 1740,
+     "ground": 1240,
+     "scale": 0.95,
+     "tw": 0,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": -7,
+       "d": 200,
+       "hold": true,
+       "t": 263.382
+      }
+     ],
+     "back": true,
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "spot",
+     "t": 261.442
+    },
+    {
+     "kind": "screen-draw",
+     "t": 269.907
+    }
+   ]
+  },
+  {
+   "id": "B06.03",
+   "block": "B06.03",
+   "start": 271.891,
+   "end": 281.848,
+   "set": "below",
+   "cast": [
+    {
+     "id": "CH01",
+     "cast": "CH01",
+     "look": "1995–1999",
+     "x": 760,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "cross",
+       "d": 150,
+       "t": 271.891
+      },
+      {
+       "do": "open",
+       "hand": "R",
+       "d": 30,
+       "t": 274.985
+      },
+      {
+       "do": "face",
+       "set": "skeptic",
+       "amount": 0.5,
+       "d": 60,
+       "t": 276.165
+      },
+      {
+       "do": "nod",
+       "amount": 8,
+       "d": 22,
+       "t": 280.962
+      }
+     ]
+    },
+    {
+     "id": "CH03",
+     "cast": "CH03",
+     "look": "1995–1999",
+     "x": 1700,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 1130,
+       "tw": -0.6,
+       "d": 60,
+       "t": 271.891
+      },
+      {
+       "do": "point",
+       "at": [
+        700,
+        120
+       ],
+       "d": 40,
+       "hand": "R",
+       "t": 273.291
+      },
+      {
+       "do": "beat",
+       "hand": "L",
+       "d": 16,
+       "t": 279.622
+      },
+      {
+       "do": "beat",
+       "hand": "L",
+       "d": 18,
+       "shape": "fist",
+       "t": 280.962
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.8,
+       "d": 40,
+       "t": 280.682
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true
+  },
+  {
+   "id": "B06.04",
+   "block": "B06.04",
+   "start": 281.848,
+   "end": 291.212,
+   "set": "counter",
+   "cast": [
+    {
+     "id": "CH02",
+     "cast": "CH02",
+     "look": "1999 gamer",
+     "x": 830,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.65,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        960,
+        684
+       ],
+       "d": 14,
+       "hand": "R",
+       "t": 281.648
+      },
+      {
+       "do": "shrug",
+       "d": 28,
+       "t": 284.61
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.6,
+       "d": 40,
+       "t": 286.37
+      },
+      {
+       "do": "reach",
+       "at": [
+        975,
+        660
+       ],
+       "d": 40,
+       "hand": "R",
+       "hold": true,
+       "t": 288.547
+      },
+      {
+       "do": "carry",
+       "d": 200,
+       "hand": "R",
+       "hold": true,
+       "t": 289.547
+      },
+      {
+       "do": "walk",
+       "to": 120,
+       "tw": -0.7,
+       "d": 96,
+       "t": 289.807
+      }
+     ]
+    },
+    {
+     "id": "CH17",
+     "cast": "CH17",
+     "look": "1999–2008",
+     "x": 1150,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.7,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        962,
+        684
+       ],
+       "d": 10,
+       "hand": "L",
+       "hold": true,
+       "t": 281.848
+      },
+      {
+       "do": "carry",
+       "d": 60,
+       "hand": "L",
+       "t": 282.298
+      },
+      {
+       "do": "look-down",
+       "d": 30,
+       "t": 282.348
+      },
+      {
+       "do": "face",
+       "set": "skeptic",
+       "amount": 0.4,
+       "d": 50,
+       "t": 282.848
+      },
+      {
+       "do": "reach",
+       "at": [
+        975,
+        660
+       ],
+       "d": 40,
+       "hand": "L",
+       "t": 287.327
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.7,
+       "d": 50,
+       "t": 287.587
+      }
+     ],
+     "behind": "counter"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "kind": "box",
+     "keys": [
+      {
+       "t": 280.848,
+       "by": "CH02:R"
+      },
+      {
+       "t": 282.098,
+       "x": 960,
+       "y": 690
+      },
+      {
+       "t": 282.148,
+       "by": "CH17:L"
+      },
+      {
+       "t": 288.747,
+       "by": "CH02:R"
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "recon": true,
+   "bell": 281.848,
+   "furniture": [
+    {
+     "kind": "counter",
+     "x0": 900,
+     "x1": 1520,
+     "top": 690
+    }
+   ]
+  },
+  {
+   "id": "B06.05",
+   "block": "B06.05",
+   "start": 291.212,
+   "end": 308.276,
+   "set": "flow",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "flow",
+     "from": "Microsoft",
+     "to": "Nvidia",
+     "fact": "F017",
+     "t0": 291.612,
+     "t1": 298.024,
+     "label": "advance on future Xbox chip purchases"
+    }
+   ]
+  },
+  {
+   "id": "B06.05b",
+   "block": "B06.05",
+   "start": 291.212,
+   "end": 308.276,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1"
+      },
+      {
+       "label": "Bet 2"
+      }
+     ],
+     "stamps": [
+      {
+       "row": 0,
+       "text": "lost",
+       "t": 261.212,
+       "tone": "down"
+      },
+      {
+       "row": 1,
+       "text": "won",
+       "t": 303.031,
+       "tone": "up"
+      }
+     ]
+    }
+   ],
+   "dim": 305.97
+  }
+ ],
+ "shots": [
+  {
+   "id": "SH04.01.01",
+   "block": "B04.01",
+   "start": 137.314,
+   "end": 140.619,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the sheet lands; we enter the room",
+    "from": [
+     1040,
+     560,
+     1.0
+    ],
+    "to": [
+     1040,
+     560,
+     1.1
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B04.01"
+  },
+  {
+   "id": "SH04.01.02",
+   "block": "B04.01",
+   "start": 140.619,
+   "end": 144.085,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the answer nobody wants",
+    "from": [
+     800,
+     500,
+     1.75
+    ],
+    "to": [
+     800,
+     500,
+     1.85
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B04.01"
+  },
+  {
+   "id": "SH04.01.03",
+   "block": "B04.01",
+   "start": 144.085,
+   "end": 147.155,
+   "size": "over-the-shoulder",
+   "camera": {
+    "move": "hold",
+    "why": "the question lands on CH11's face",
+    "from": [
+     1270,
+     520,
+     1.75
+    ],
+    "to": [
+     1265,
+     520,
+     1.82
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "fg": {
+    "actor": "CH01",
+    "x": 330,
+    "ground": 1500,
+    "scale": 1.45
+   },
+   "scene": "B04.01"
+  },
+  {
+   "id": "SH04.01.04",
+   "block": "B04.01",
+   "start": 147.155,
+   "end": 148.199,
+   "size": "close-up",
+   "camera": {
+    "move": "slow push-in",
+    "why": "'I don't know' on her face",
+    "from": [
+     772,
+     440,
+     2.6
+    ],
+    "to": [
+     772,
+     445,
+     2.75
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B04.01"
+  },
+  {
+   "id": "SH04.01.05",
+   "block": "B04.01",
+   "start": 148.199,
+   "end": 151.711,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the sheet pushed back: the deadline",
+    "from": [
+     1040,
+     590,
+     1.32
+    ],
+    "to": [
+     1040,
+     600,
+     1.42
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B04.01"
+  },
+  {
+   "id": "SH04.02.01",
+   "block": "B04.02",
+   "start": 151.711,
+   "end": 153.051,
+   "size": "wide",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "the room empties: that scene was ours",
+    "from": [
+     1010,
+     560,
+     1.35
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   },
+   "layers": [],
+   "scene": "B04.02"
+  },
+  {
+   "id": "SH04.02.02",
+   "block": "B04.02",
+   "start": 153.051,
+   "end": 160.183,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "what a standard is, in one picture",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.06
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Standard",
+     "props": {
+      "mode": "lost"
+     }
+    }
+   ],
+   "scene": "B04.02b"
+  },
+  {
+   "id": "SH04.02.03",
+   "block": "B04.02",
+   "start": 160.183,
+   "end": 172.227,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the filing: the highlighter draws",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     930,
+     500,
+     1.18
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F009"
+     }
+    }
+   ],
+   "scene": "B04.02c",
+   "source_on_screen": "F009 · SEC EDGAR, prospectus 424B4"
+  },
+  {
+   "id": "SH04.02.04",
+   "block": "B04.02",
+   "start": 172.227,
+   "end": 182.819,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the deficit counts up to the figure",
+    "from": [
+     1120,
+     560,
+     1.12
+    ],
+    "to": [
+     1160,
+     580,
+     1.3
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F010"
+     }
+    }
+   ],
+   "scene": "B04.02c",
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F010 · SEC EDGAR, prospectus 424B4"
+  },
+  {
+   "id": "SH04.03.01",
+   "block": "B04.03",
+   "start": 182.819,
+   "end": 186.819,
+   "size": "wide",
+   "camera": {
+    "move": "slow pan right",
+    "why": "the company goes quiet",
+    "from": [
+     880,
+     540,
+     1.18
+    ],
+    "to": [
+     1040,
+     540,
+     1.18
+    ]
+   },
+   "layers": [],
+   "scene": "B04.03"
+  },
+  {
+   "id": "SH04.04.01",
+   "block": "B04.04",
+   "start": 186.819,
+   "end": 192.996,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "who could possibly help",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.25
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B04.04"
+  },
+  {
+   "id": "SH05.01.01",
+   "block": "B05.01",
+   "start": 192.996,
+   "end": 198.533,
+   "size": "wide",
+   "camera": {
+    "move": "slow pan left with Huang",
+    "why": "he walks into a tired room",
+    "from": [
+     1060,
+     560,
+     1.12
+    ],
+    "to": [
+     960,
+     560,
+     1.12
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH13",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.01"
+  },
+  {
+   "id": "SH05.01.02",
+   "block": "B05.01",
+   "start": 198.533,
+   "end": 201.04,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "his own words",
+    "from": [
+     1150,
+     500,
+     1.6
+    ],
+    "to": [
+     1170,
+     495,
+     1.78
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.01"
+  },
+  {
+   "id": "SH05.02.01",
+   "block": "B05.02",
+   "start": 201.04,
+   "end": 204.54,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the wait",
+    "from": [
+     900,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.12
+    ]
+   },
+   "layers": [],
+   "scene": "B05.02"
+  },
+  {
+   "id": "SH05.03.01",
+   "block": "B05.03",
+   "start": 204.54,
+   "end": 211.008,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "two men, one decision",
+    "from": [
+     970,
+     560,
+     1.04
+    ],
+    "to": [
+     970,
+     575,
+     1.12
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    },
+    {
+     "kind": "character",
+     "id": "CH08",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    }
+   ],
+   "scene": "B05.03"
+  },
+  {
+   "id": "SH05.03.02",
+   "block": "B05.03",
+   "start": 211.008,
+   "end": 215.021,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Irimajiri, a hand on the cup",
+    "from": [
+     1150,
+     520,
+     1.6
+    ],
+    "to": [
+     1140,
+     525,
+     1.68
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH08",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    }
+   ],
+   "scene": "B05.03"
+  },
+  {
+   "id": "SH05.03.03",
+   "block": "B05.03",
+   "start": 215.021,
+   "end": 219.441,
+   "size": "over-the-shoulder",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Huang's memory over the silent scene",
+    "from": [
+     760,
+     520,
+     1.6
+    ],
+    "to": [
+     760,
+     515,
+     1.7
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    }
+   ],
+   "fg": {
+    "actor": "CH08",
+    "x": 1600,
+    "ground": 1520,
+    "scale": 1.5
+   },
+   "scene": "B05.03"
+  },
+  {
+   "id": "SH05.03.04",
+   "block": "B05.03",
+   "start": 219.441,
+   "end": 223.709,
+   "size": "close-up",
+   "camera": {
+    "move": "slow push-in",
+    "why": "what was at stake, on his face",
+    "from": [
+     700,
+     445,
+     2.5
+    ],
+    "to": [
+     700,
+     450,
+     2.7
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    }
+   ],
+   "scene": "B05.03"
+  },
+  {
+   "id": "SH05.03.05",
+   "block": "B05.03",
+   "start": 223.709,
+   "end": 227.581,
+   "size": "close-up",
+   "camera": {
+    "move": "hold",
+    "why": "the yes: a single nod",
+    "from": [
+     1250,
+     450,
+     2.4
+    ],
+    "to": [
+     1250,
+     455,
+     2.5
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH08",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    }
+   ],
+   "scene": "B05.03"
+  },
+  {
+   "id": "SH05.03.06",
+   "block": "B05.03",
+   "start": 227.581,
+   "end": 232.229,
+   "size": "wide",
+   "camera": {
+    "move": "hold",
+    "why": "the figure lands",
+    "from": [
+     970,
+     520,
+     1.0
+    ],
+    "to": [
+     970,
+     520,
+     1.05
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    },
+    {
+     "kind": "character",
+     "id": "CH08",
+     "pose": "acted (see scene actions)",
+     "mouth": "closed"
+    },
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F069"
+     }
+    }
+   ],
+   "hold_after_impact_s": 1.0,
+   "scene": "B05.03"
+  },
+  {
+   "id": "SH05.04.01",
+   "block": "B05.04",
+   "start": 232.229,
+   "end": 235.59,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "time cut: alone at the bench",
+    "from": [
+     1000,
+     560,
+     1.15
+    ],
+    "to": [
+     1000,
+     560,
+     1.22
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.04"
+  },
+  {
+   "id": "SH05.04.02",
+   "block": "B05.04",
+   "start": 235.59,
+   "end": 238.203,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the turn: build what people buy",
+    "from": [
+     830,
+     500,
+     1.75
+    ],
+    "to": [
+     830,
+     500,
+     1.82
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.04"
+  },
+  {
+   "id": "SH05.04.03",
+   "block": "B05.04",
+   "start": 238.203,
+   "end": 241.619,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the old chip put down",
+    "from": [
+     1150,
+     520,
+     1.65
+    ],
+    "to": [
+     1130,
+     520,
+     1.75
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.04"
+  },
+  {
+   "id": "SH05.05.01",
+   "block": "B05.05",
+   "start": 241.619,
+   "end": 248.49,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the first score",
+    "from": [
+     960,
+     540,
+     1.1
+    ],
+    "to": [
+     960,
+     520,
+     1.32
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B05.05"
+  },
+  {
+   "id": "SH06.01.01",
+   "block": "B06.01",
+   "start": 248.49,
+   "end": 256.883,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "first daylight; the new chip on the bench",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     620,
+     1.55
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Timeline"
+    }
+   ],
+   "source_on_screen": "F008 · SEC EDGAR, prospectus 424B4",
+   "scene": "B06.01"
+  },
+  {
+   "id": "SH06.01.02",
+   "block": "B06.01",
+   "start": 256.883,
+   "end": 261.442,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "it learns everyone else's language",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.06
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Standard",
+     "props": {
+      "mode": "joined"
+     }
+    }
+   ],
+   "scene": "B06.01b"
+  },
+  {
+   "id": "SH06.02.01",
+   "block": "B06.02",
+   "start": 261.442,
+   "end": 267.807,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a card turns in the light: a new kind of chip",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     480,
+     1.14
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "StageCard"
+    }
+   ],
+   "scene": "B06.02"
+  },
+  {
+   "id": "SH06.02.02",
+   "block": "B06.02",
+   "start": 267.807,
+   "end": 271.891,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a chip whose job is drawing pictures, fast",
+    "from": [
+     960,
+     360,
+     1.7
+    ],
+    "to": [
+     960,
+     350,
+     1.8
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "ScreenDraw"
+    }
+   ],
+   "scene": "B06.02"
+  },
+  {
+   "id": "SH06.03.01",
+   "block": "B06.03",
+   "start": 271.891,
+   "end": 274.985,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the customer comes back",
+    "from": [
+     1000,
+     560,
+     1.12
+    ],
+    "to": [
+     960,
+     560,
+     1.18
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B06.03"
+  },
+  {
+   "id": "SH06.03.02",
+   "block": "B06.03",
+   "start": 274.985,
+   "end": 278.382,
+   "size": "over-the-shoulder",
+   "camera": {
+    "move": "hold",
+    "why": "her answer, a small smile",
+    "from": [
+     790,
+     510,
+     1.7
+    ],
+    "to": [
+     790,
+     510,
+     1.78
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH01",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "fg": {
+    "actor": "CH03",
+    "x": 1650,
+    "ground": 1520,
+    "scale": 1.45
+   },
+   "scene": "B06.03"
+  },
+  {
+   "id": "SH06.03.03",
+   "block": "B06.03",
+   "start": 278.382,
+   "end": 281.848,
+   "size": "medium",
+   "camera": {
+    "move": "slow push-in",
+    "why": "'a lot more'",
+    "from": [
+     1120,
+     500,
+     1.65
+    ],
+    "to": [
+     1110,
+     500,
+     1.75
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B06.03"
+  },
+  {
+   "id": "SH06.04.01",
+   "block": "B06.04",
+   "start": 281.848,
+   "end": 282.848,
+   "size": "wide",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a first card on the counter",
+    "from": [
+     1080,
+     560,
+     1.12
+    ],
+    "to": [
+     1080,
+     560,
+     1.18
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B06.04"
+  },
+  {
+   "id": "SH06.04.02",
+   "block": "B06.04",
+   "start": 282.848,
+   "end": 284.61,
+   "size": "medium",
+   "camera": {
+    "move": "hold",
+    "why": "the clerk's eyebrow",
+    "from": [
+     1120,
+     490,
+     1.75
+    ],
+    "to": [
+     1120,
+     490,
+     1.82
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B06.04"
+  },
+  {
+   "id": "SH06.04.03",
+   "block": "B06.04",
+   "start": 284.61,
+   "end": 287.327,
+   "size": "over-the-shoulder",
+   "camera": {
+    "move": "hold",
+    "why": "the buyer's shrug",
+    "from": [
+     850,
+     500,
+     1.7
+    ],
+    "to": [
+     850,
+     500,
+     1.76
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "fg": {
+    "actor": "CH17",
+    "x": 1640,
+    "ground": 1560,
+    "scale": 1.5
+   },
+   "scene": "B06.04"
+  },
+  {
+   "id": "SH06.04.04",
+   "block": "B06.04",
+   "start": 287.327,
+   "end": 291.212,
+   "size": "wide",
+   "camera": {
+    "move": "slow pan left with the buyer",
+    "why": "he takes it and leaves: he'll be back",
+    "from": [
+     1000,
+     560,
+     1.12
+    ],
+    "to": [
+     700,
+     560,
+     1.12
+    ]
+   },
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B06.04"
+  },
+  {
+   "id": "SH06.05.01",
+   "block": "B06.05",
+   "start": 291.212,
+   "end": 295.744,
+   "size": "insert",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "the enemy of bet one",
+    "from": [
+     960,
+     540,
+     1.08
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "MoneyFlow",
+     "props": {
+      "from": "Microsoft",
+      "to": "Nvidia",
+      "amount_fact": "F017",
+      "direction": "ltr"
+     }
+    }
+   ],
+   "scene": "B06.05"
+  },
+  {
+   "id": "SH06.05.02",
+   "block": "B06.05",
+   "start": 295.744,
+   "end": 302.051,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the money moves left to right",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     500,
+     1.12
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "MoneyFlow",
+     "props": {
+      "amount_fact": "F017"
+     }
+    }
+   ],
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F017 · SEC EDGAR, 10-K405 fiscal 2001",
+   "scene": "B06.05"
+  },
+  {
+   "id": "SH06.05.03",
+   "block": "B06.05",
+   "start": 302.051,
+   "end": 304.07,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "bet two scored",
+    "from": [
+     960,
+     560,
+     1.15
+    ],
+    "to": [
+     960,
+     540,
+     1.3
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B06.05b"
+  },
+  {
+   "id": "SH06.05.04",
+   "block": "B06.05",
+   "start": 304.07,
+   "end": 308.276,
+   "size": "insert",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a shadow over the win",
+    "from": [
+     960,
+     540,
+     1.3
+    ],
+    "to": [
+     960,
+     540,
+     1.42
+    ]
+   },
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B06.05b"
+  }
+ ]
+}
