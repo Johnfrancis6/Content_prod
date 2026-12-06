@@ -30,203 +30,232 @@
    "speaker": "NARRATOR",
    "match": 0.667,
    "heard": "That company was in video.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Nvidia written \"in video\" by Whisper"
   },
   {
    "id": "L01.01.06",
    "speaker": "NARRATOR",
    "match": 0.919,
    "heard": "So how did a graphics chip startup that nearly failed become the company the AI industry depends on?",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "graphics-chip start-up / graphics chip startup"
   },
   {
    "id": "L02.04.02",
    "speaker": "NARRATOR",
    "match": 0.9,
    "heard": "In 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowski and Curtis Priam.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "name spellings (Malachowsky, Priem)"
   },
   {
    "id": "L03.01.02",
    "speaker": "NARRATOR",
    "match": 0.903,
    "heard": "Its first chip, the NV-1, came out in May 1995, aimed mostly at game consoles.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "NV1 / NV-1; board maker / boardmaker"
   },
   {
    "id": "L03.03.02",
    "speaker": "NARRATOR",
    "match": 0.87,
    "heard": "In 1995, one boardmaker, Diamond, brought in 86% of NVIDIA's revenue.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "board maker / boardmaker; Nvidia / NVIDIA"
   },
   {
    "id": "L04.01.02",
    "speaker": "CH11",
    "match": 0.833,
    "heard": "Who's still running for our chip?",
-   "verdict": "open"
+   "verdict": "open",
+   "why": "\"writing\" heard \"running\" on two seeds (1234, 1235): to hear (CH11 accent or a misread)"
   },
   {
    "id": "L04.02.05",
    "speaker": "NARRATOR",
    "match": 0.929,
    "heard": "By late 1998, its losses added up to a whole of about $17.1 million.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "hole / whole (spoken decimals, remade)"
   },
   {
    "id": "L05.03.01",
    "speaker": "NARRATOR",
    "match": 0.923,
    "heard": "The customer was Sega. Across the table sat a Sega executive, Shoichiro Iramajiri.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Irimajiri spelling"
   },
   {
    "id": "L05.04.01",
    "speaker": "CH11",
    "match": 0.889,
    "heard": "So that's it, we stopped building what we like.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "\"stop building\" heard \"stopped building\" (the t joins); punctuation"
   },
   {
    "id": "L06.01.01",
    "speaker": "NARRATOR",
    "match": 0.909,
    "heard": "It did. In August 1997, NVIDIA began shipping the Riva 128, built to work with Microsoft's Direct3D.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "RIVA128 / Riva 128; Nvidia / NVIDIA"
   },
   {
    "id": "L06.05.03",
    "speaker": "NARRATOR",
    "match": 0.286,
    "heard": "Bet2 scored 1.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "\"scored: won\" written \"scored 1\": said right, but a viewer may hear \"one\" (note for A2)"
   },
   {
    "id": "L07.01.02",
    "speaker": "NARRATOR",
    "match": 0.917,
    "heard": "Kuda let a graphics chip crunch data, not only draw 3D graphics.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "CUDA / Kuda"
   },
   {
    "id": "L07.02.03",
    "speaker": "CH17",
    "match": 0.833,
    "heard": "Not yours, not mine. The chips.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "chip's / chips (homophones); punctuation"
   },
   {
    "id": "L08.02.02",
    "speaker": "NARRATOR",
    "match": 0.875,
    "heard": "Their names were Alex Krzyzewski and Ilya Sutskever.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Krizhevsky spelling"
   },
   {
    "id": "L08.02.03",
    "speaker": "NARRATOR",
    "match": 0.923,
    "heard": "They trained it on a computer in Krzyzewski's bedroom at his parents' house.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Krizhevsky spelling"
   },
   {
    "id": "L08.03.01",
    "speaker": "NARRATOR",
    "match": 0.919,
    "heard": "Bet3 gets a score, but it's Nvidia's score, this, the company says, is when CUDA finally paid off.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Bet three / Bet3"
   },
   {
    "id": "L09.01.01",
    "speaker": "CH02",
    "match": 0.857,
    "heard": "more of those, all the same models?",
-   "verdict": "open"
+   "verdict": "open",
+   "why": "\"model\" heard \"models\": to hear"
   },
   {
    "id": "L09.01.02",
    "speaker": "CH17",
    "match": 0.769,
    "heard": "You don't even play games anymore.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "any more / anymore"
   },
   {
    "id": "L09.02.04",
    "speaker": "NARRATOR",
    "match": 0.917,
    "heard": "An investor's lawsuit over those sales is still open, with nothing decided.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "investors' / investor's (homophones)"
   },
   {
    "id": "L10.03.01",
    "speaker": "NARRATOR",
    "match": 0.897,
    "heard": "In February 2022, Nvidia and arms owner called it off, citing significant regulatory challenges.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Arm's / arms (homophones); quotes"
   },
   {
    "id": "L10.03.03",
    "speaker": "NARRATOR",
    "match": 0.933,
    "heard": "Bet 4 scored as far as the documents go, one company bought, one deal lost.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Bet four / Bet 4"
   },
   {
    "id": "L10.03.04",
    "speaker": "NARRATOR",
    "match": 0.941,
    "heard": "Then, in the year a chatbot called ChatGPT came out, the bill came due in NVIDIA's favor.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "favour / favor; Nvidia / NVIDIA"
   },
   {
    "id": "L12.01.01",
    "speaker": "NARRATOR",
    "match": 0.909,
    "heard": "It became known as the Deep Seek sell-off, and the exact figure depends on who counted.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "DeepSeek / Deep Seek"
   },
   {
    "id": "L12.02.01",
    "speaker": "NARRATOR",
    "match": 0.905,
    "heard": "In August 2022, Nvidia said the U.S. government now required a license to export its A100 and H100 chips to China.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "US / U.S.; licence / license"
   },
   {
    "id": "L12.03.01",
    "speaker": "CH04",
    "match": 0.917,
    "heard": "From today, some of your chips need a license before they ship.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "licence / license"
   },
   {
    "id": "L12.04.02",
    "speaker": "NARRATOR",
    "match": 0.667,
    "heard": "Another made up 14 percent.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "14% / 14 percent"
   },
   {
    "id": "L13.02.01",
    "speaker": "NARRATOR",
    "match": 0.903,
    "heard": "In July, 2026, Huang and Ira Majiri stood together on a stage in a Tokyo arcade.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "Irimajiri spelling"
   },
   {
    "id": "L13.02.03",
    "speaker": "NARRATOR",
    "match": 0.917,
    "heard": "Huang's lesson from that first bet, as he put it in 2023, confronting our mistake and with humility, asking for help saved in video.",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "NVIDIA written \"in video\""
   },
   {
    "id": "L13.03.01",
    "speaker": "NARRATOR",
    "match": 0.857,
    "heard": "So how did a startup that nearly failed get here?",
-   "verdict": "open"
+   "verdict": "spelling",
+   "why": "start-up / startup"
   }
  ],
  "blocks": [

@@ -903,5 +903,18 @@
   "resolution": "Archetype now says 'speaks five lines from four documented quotes'.",
   "evidence": "script.json v4: L02.02.06, L05.01.02, L05.03.03, L05.03.04, L11.02.02",
   "closed_by": "validator"
+ },
+ {
+  "id": "N0061",
+  "stage": "table_read",
+  "author": "A4",
+  "to": "A2",
+  "target": "L06.05.03",
+  "severity": "minor",
+  "problem": "'Bet two, scored: won.' is heard as 'Bet two scored one': Whisper wrote 'Bet2 scored 1' from a take that says the line right.",
+  "effect": "A viewer may hear a count ('one') instead of the result ('won'), on the line that scores the bet.",
+  "suspected_cause": "'won' and 'one' are homophones, and the scoring formula puts a number word ('two') just before it.",
+  "status": "open",
+  "evidence": "04_audio/table_read.json > flags L06.05.03 (match 0.286); table read on Drive audio/table_read/table_read.mp3"
  }
 ]
