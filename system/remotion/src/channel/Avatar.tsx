@@ -1,6 +1,7 @@
 // Channel profile picture (Franco, 2026-12-06): a young "nerdy student", black hair with a
 // cowlick, round glasses (one lens hidden by a reflection with a small dime, the other clear),
-// right hand scratching his head, puzzled and curious, hoodie, Lamp palette (dark + amber).
+// right hand scratching his head, smiling and curious, tweed jacket, shirt and tie, body at the charter's proportions,
+// one strand of hair (Franco v2, 2026-12-06), Lamp palette (dark + amber).
 // Drawn in the cast's grammar (D-30, D-41): black #141414 clean line, white face, dot eyes,
 // expressive brows. 800x800, read in a 98 px circle: everything sits inside the circle.
 import React from 'react';
@@ -30,19 +31,23 @@ export const AvatarArt: React.FC = () => {
       <rect width={800} height={800} fill="#120e0b" />
       <rect width={800} height={800} fill="url(#lamp)" />
 
-      {/* hoodie: shoulders, hood collar, strings */}
-      <path d="M 180 800 C 190 640, 260 575, 425 572 C 590 575, 660 640, 672 800 Z" fill="#3b4a5e" stroke={INK} strokeWidth={W} />
-      <path d="M 300 600 C 330 660, 520 660, 552 600" fill="#2c384a" stroke={INK} strokeWidth={D} />
-      <path d="M 392 640 L 382 735 M 462 640 L 470 735" stroke={INK} strokeWidth={D} fill="none" />
+      {/* body at the charter's proportions (cast v2: body width 0.92 x head width = 309 px):
+          tweed jacket, white shirt collar, burgundy tie, like a university student */}
+      <path d="M 272 800 C 268 670, 300 596, 425 590 C 550 596, 582 670, 578 800 Z" fill="#6b5240" stroke={INK} strokeWidth={W} />
+      <path d="M 372 594 L 425 700 L 478 594 Z" fill="#ffffff" stroke={INK} strokeWidth={D} />
+      <path d="M 372 594 L 398 640 L 425 612 L 452 640 L 478 594" fill="#ffffff" stroke={INK} strokeWidth={D} />
+      <path d="M 413 618 L 437 618 L 432 640 L 446 720 L 425 748 L 404 720 L 418 640 Z" fill="#7a2230" stroke={INK} strokeWidth={D} />
+      <path d="M 340 600 L 425 760 L 372 800 M 510 600 L 425 760 L 478 800" fill="none" stroke={INK} strokeWidth={D} />
+      <path d="M 345 602 L 392 690 L 360 700 Z M 505 602 L 458 690 L 490 700 Z" fill="#5a4334" stroke={INK} strokeWidth={D - 2} />
 
-      {/* raised right arm (his right = viewer's left): sleeve from shoulder up beside the head */}
-      <path d="M 250 640 C 175 600, 150 520, 190 430 L 250 455 C 228 515, 245 565, 300 600 Z" fill="#3b4a5e" stroke={INK} strokeWidth={W} />
-      {/* forearm up to the hand */}
-      <path d="M 188 438 C 186 395, 196 360, 212 322 L 270 336 C 258 370, 252 410, 252 458 Z" fill="#3b4a5e" stroke={INK} strokeWidth={W} />
-      <path d="M 212 322 L 270 336" stroke={INK} strokeWidth={D} />
+      {/* raised right arm (his right = viewer's left): jacket sleeve, shirt cuff */}
+      <path d="M 300 650 C 245 615, 205 545, 192 472 L 250 458 C 258 520, 280 565, 318 600 Z" fill="#6b5240" stroke={INK} strokeWidth={W} />
+      <path d="M 190 476 C 188 420, 198 372, 214 336 L 268 350 C 258 384, 252 425, 250 464 Z" fill="#6b5240" stroke={INK} strokeWidth={W} />
+      <path d="M 214 336 L 268 350 L 272 328 L 220 314 Z" fill="#ffffff" stroke={INK} strokeWidth={D} />
+      <path d="M 192 472 L 250 458" stroke={INK} strokeWidth={D} />
 
       {/* neck */}
-      <path d="M 392 540 L 392 585 Q 425 600 458 585 L 458 540" fill="#ffffff" stroke={INK} strokeWidth={D} />
+      <path d="M 398 540 L 398 592 Q 425 602 452 592 L 452 540" fill="#ffffff" stroke={INK} strokeWidth={D} />
 
       {/* head */}
       <ellipse cx={cx} cy={cy} rx={168} ry={162} fill="#ffffff" stroke={INK} strokeWidth={W} />
@@ -52,8 +57,8 @@ export const AvatarArt: React.FC = () => {
         <path d="M 250 380 C 240 250, 330 205, 430 210 C 540 212, 610 270, 600 365 C 560 330, 520 300, 470 292 C 440 318, 380 330, 330 322 C 300 335, 270 355, 250 380 Z" fill="#151515" />
       </g>
       <ellipse cx={cx} cy={cy} rx={168} ry={162} fill="none" stroke={INK} strokeWidth={W} />
-      {/* cowlick */}
-      <path d="M 455 232 C 445 185, 480 160, 512 172 C 488 180, 478 200, 482 232 Z" fill="#151515" stroke={INK} strokeWidth={D} />
+      {/* a single strand of hair, thin as a twig */}
+      <path d="M 452 222 C 446 196, 452 176, 470 166 C 484 158, 498 164, 500 176" stroke={INK} strokeWidth={6} fill="none" />
       {/* ears */}
       <path d="M 594 395 C 625 385, 632 440, 596 445" fill="#ffffff" stroke={INK} strokeWidth={D} />
 
@@ -77,18 +82,20 @@ export const AvatarArt: React.FC = () => {
       <circle cx={358} cy={410} r={50} fill="none" stroke={INK} strokeWidth={D + 1} />
       {/* the reflection: hides the other eye, a small dime in the glare */}
       <g clipPath="url(#lensR)">
-        <circle cx={492} cy={410} r={50} fill="#dfeef5" />
-        <path d="M 440 440 L 490 358 L 520 358 L 466 460 Z" fill="#ffffff" />
-        <path d="M 498 470 L 538 400 L 548 412 L 512 470 Z" fill="#ffffff" />
-        <circle cx={515} cy={432} r={15} fill={AMBER} stroke={INK} strokeWidth={3} />
-        <circle cx={515} cy={432} r={9} fill="none" stroke={INK} strokeWidth={1.5} opacity={0.6} />
+        <circle cx={492} cy={410} r={50} fill={AMBER} />
+        <circle cx={492} cy={410} r={38} fill="none" stroke={INK} strokeWidth={3} opacity={0.55} />
+        <circle cx={492} cy={410} r={46} fill="none" stroke="#d9961a" strokeWidth={6} strokeDasharray="3 5" />
+        <path d="M 474 396 Q 492 384 510 396 M 470 424 Q 492 436 514 424" stroke="#b5760f" strokeWidth={5} fill="none" />
+        <path d="M 448 436 L 486 360 L 506 360 L 466 448 Z" fill="#ffffff" opacity={0.75} />
+        <path d="M 500 462 L 530 404 L 538 412 L 512 464 Z" fill="#ffffff" opacity={0.6} />
       </g>
       <circle cx={492} cy={410} r={50} fill="none" stroke={INK} strokeWidth={D + 1} />
       <path d="M 408 404 Q 425 392 442 404" stroke={INK} strokeWidth={D} fill="none" />
       <path d="M 308 400 L 262 388 M 542 400 L 594 392" stroke={INK} strokeWidth={D} fill="none" />
 
-      {/* mouth: small, pulled to one side (hmm) */}
-      <path d="M 398 496 Q 420 488 440 494 Q 458 500 470 488" stroke={INK} strokeWidth={D + 1} fill="none" />
+      {/* mouth: a curious smile */}
+      <path d="M 382 482 Q 428 530 476 478" stroke={INK} strokeWidth={D + 1} fill="none" />
+      <path d="M 376 476 Q 382 482 388 488 M 470 472 Q 476 478 482 484" stroke={INK} strokeWidth={D - 2} fill="none" />
     </g>
   );
 };
