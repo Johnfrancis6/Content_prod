@@ -575,6 +575,45 @@
    "decision": "D-74",
    "video": "001-nvidia",
    "notes": "chosen by Franco (2026-12-06, 'les A partout'); Drive sound/LGT_03_A_ov.mp3, sha256 814d3a6e62f7fc95…, 5 s; raw clips can be matched by Content ID (sound_sources.md), disputable under CC0"
+  },
+  {
+   "kind": "image",
+   "source": "Cloudflare Workers AI, model @cf/black-forest-labs/flux-1-schnell (account connected through the session proxy)",
+   "licence": "FLUX.1 [schnell] weights: Apache-2.0 (commercial use allowed); Workers AI model terms link: https://bfl.ai/legal/terms-of-service (not read in full, 2026-12-06)",
+   "url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-75",
+   "video": "001-nvidia",
+   "id": "LIC-CF-0001",
+   "item": "Thumbnail background F: cartoon city street at night (no text, no logo, no person), cropped 16:9",
+   "notes": "system/remotion/public/thumb/gen/city_flux1schnell.jpg; used in thumbnail option F"
+  },
+  {
+   "kind": "image",
+   "source": "Cloudflare Workers AI, model @cf/black-forest-labs/flux-1-schnell (account connected through the session proxy)",
+   "licence": "FLUX.1 [schnell] weights: Apache-2.0 (commercial use allowed); Workers AI model terms link: https://bfl.ai/legal/terms-of-service (not read in full, 2026-12-06)",
+   "url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-75",
+   "video": "001-nvidia",
+   "id": "LIC-CF-0002",
+   "item": "Thumbnail background G: cartoon workshop with a graphics card on the bench (no readable text, no logo, no person), cropped 16:9",
+   "notes": "system/remotion/public/thumb/gen/workshop_flux1schnell.jpg; used in option G; the card carries tiny illegible scribbles"
+  },
+  {
+   "id": "LIC-NV-0001",
+   "item": "Nvidia mark (eye in a green box) and name, drawn by hand in the channel's line and placed in code",
+   "kind": "logo",
+   "source": "drawn by A5 in system/remotion/src/publish/Thumbnail.tsx (NvMark), not a copy of the official file",
+   "licence": "trademark of NVIDIA Corporation; nominative use to identify the subject of the video only, no partnership suggested (D-55, D-75)",
+   "url": "",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-75",
+   "video": "001-nvidia",
+   "notes": "thumbnail options E2, F, G"
   }
  ]
 }
