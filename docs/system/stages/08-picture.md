@@ -1,6 +1,8 @@
 # 08 Picture → V3a
 **Owner**: A3 (`wd-production`) · **Franco**: generates the Gemini images from prompt batches · **Gate**: ✋ V3a · **Practice**: P7, P13, dailies
 
+> **D-64 (2026-12-06): no generated (Gemini) backgrounds for now.** Stage 08 builds on the coded sets of story reel v2 (`system/remotion/src/anim/Sets2–Sets4.tsx`) and rig v2; the Gemini flow below stays described but unused until Franco reopens it.
+
 ## Goal
 Turn the locked script and voice into the locked picture:
 - shot breakdown and camera, with a reason for each move;
