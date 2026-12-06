@@ -627,6 +627,58 @@
    "id": "LIC-CF-0003",
    "item": "Thumbnail background H: worm's-eye view of skyscrapers leaning in, one dominant tower with a blank glowing green panel (no text, no logo, no person), cropped 16:9",
    "notes": "system/remotion/public/thumb/gen/tower_flux1schnell.jpg; option H, chosen among 4 generations; Nvidia mark placed on the panel in code"
+  },
+  {
+   "id": "LIC-OV-0023",
+   "item": "M1 B: 'Thriller Ambient' by unfa (Freesound, found via Openverse), music cue M1 (inquiétude, on retient son souffle)",
+   "kind": "music",
+   "source": "Openverse API (openverse id ef6aadad-d455-4102-ba48-99703d736ddb), file from Freesound preview https://cdn.freesound.org/previews/157/157133_1038806-hq.mp3",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/unfa/sounds/157133",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-76",
+   "video": "001-nvidia",
+   "notes": "chosen by Franco (2026-12-06, session 09d); Drive sound/music_candidates/M1_B_ov.mp3, sha256 14c7f35bd361b0c3…, 580 s; a CC0 track on Freesound can be re-registered in Content ID by a third party, claim disputable under CC0"
+  },
+  {
+   "id": "LIC-OV-0024",
+   "item": "M2 A: 'Sparkling Morning Sun Rays Through Fast-Moving Clouds' by CraigHodges (Freesound, found via Openverse), music cue M2 (soulagement, ça repart)",
+   "kind": "music",
+   "source": "Openverse API (openverse id b9fb20f6-3673-4cae-b03b-47ef9f872bc3), file from Freesound preview https://cdn.freesound.org/previews/663/663685_13159150-hq.mp3",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/CraigHodges/sounds/663685",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-76",
+   "video": "001-nvidia",
+   "notes": "chosen by Franco (2026-12-06, session 09d); Drive sound/music_candidates/M2_A_ov.mp3, sha256 0c28f68456199346…, 193 s; a CC0 track on Freesound can be re-registered in Content ID by a third party, claim disputable under CC0"
+  },
+  {
+   "id": "LIC-OV-0025",
+   "item": "M3 A: 'Cinematic Dramatic Buildup' by BurghRecords (Freesound, found via Openverse), music cue M3 (l'élan, presque trop)",
+   "kind": "music",
+   "source": "Openverse API (openverse id 93aae8a0-c969-4f73-920d-a6cf77c4019d), file from Freesound preview https://cdn.freesound.org/previews/456/456102_7241289-hq.mp3",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/BurghRecords/sounds/456102",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-76",
+   "video": "001-nvidia",
+   "notes": "chosen by Franco (2026-12-06, session 09d); Drive sound/music_candidates/M3_A_ov.mp3, sha256 51acde3c5c1d3425…, 59 s; a CC0 track on Freesound can be re-registered in Content ID by a third party, claim disputable under CC0"
+  },
+  {
+   "id": "LIC-OV-0026",
+   "item": "M4 A: 'Meandering Piano' by CraigHodges (Freesound, found via Openverse), music cue M4 (malaise doux, sans réponse)",
+   "kind": "music",
+   "source": "Openverse API (openverse id 17ba1f8b-d0e1-4986-849b-4a7b30d4c066), file from Freesound preview https://cdn.freesound.org/previews/663/663688_13159150-hq.mp3",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/CraigHodges/sounds/663688",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-76",
+   "video": "001-nvidia",
+   "notes": "chosen by Franco (2026-12-06, session 09d); Drive sound/music_candidates/M4_A_ov.mp3, sha256 c571de8539f6d721…, 338 s; a CC0 track on Freesound can be re-registered in Content ID by a third party, claim disputable under CC0"
   }
  ]
 }

@@ -1,6 +1,42 @@
 {
  "video": "001-nvidia",
- "music": [],
+ "music": [
+  {
+   "track": "LIC-OV-0023",
+   "from": 0.0,
+   "to": 246.0,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -4.0
+  },
+  {
+   "track": "LIC-OV-0024",
+   "from": 246.0,
+   "to": 363.0,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -4.0
+  },
+  {
+   "track": "LIC-OV-0023",
+   "from": 363.0,
+   "to": 506.0,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -4.0
+  },
+  {
+   "track": "LIC-OV-0025",
+   "from": 506.0,
+   "to": 547.0,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -4.0
+  },
+  {
+   "track": "LIC-OV-0026",
+   "from": 556.0,
+   "to": 686.95,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -4.0
+  }
+ ],
  "sfx": [
   {
    "event": "E0001",
@@ -1120,7 +1156,7 @@
   "true_peak_max_dbtp": -1.0
  },
  "measured": {
-  "lufs_integrated": -14.2,
-  "true_peak_dbtp": -2.0
+  "lufs_integrated": -14.3,
+  "true_peak_dbtp": -1.4
  }
 }

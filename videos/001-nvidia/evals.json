@@ -676,6 +676,50 @@
    "date": "2026-12-06",
    "version": "final mix v1 (no music, D-74 sounds, mix_render.py)",
    "note": "16 sounds, all LIC-OV CC0 entries with status ok"
+  },
+  {
+   "id": "SO1",
+   "stage": "09",
+   "value": -14.3,
+   "threshold": "−14 LUFS ± 0.5; true peak < −1 dBTP",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v2 (music M1 B, M2 A, M3 A, M4 A per D-76; D-74 sounds; mix_render.py)",
+   "note": "measured with ffmpeg ebur128 on the AAC 320k track of final.mp4: -14.3 LUFS, true peak -1.4 dBTP (WAV before encode -3.0 dBTP); final gain +2.8 dB"
+  },
+  {
+   "id": "SO2",
+   "stage": "09",
+   "value": 15.4,
+   "threshold": "≥ 12 LU",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v2 (music M1 B, M2 A, M3 A, M4 A per D-76; D-74 sounds; mix_render.py)",
+   "note": "during speech: voice -16.2, music -31.6, ambience -32.9, SFX/light -32.5 LUFS; music gain -3 dB, duck -4 dB under the voice (first guess -18/-8 measured 34.1 LU below: inaudible, raised)"
+  },
+  {
+   "id": "SO3",
+   "stage": "09",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v2 (music M1 B, M2 A, M3 A, M4 A per D-76; D-74 sounds; mix_render.py)",
+   "note": "242 events: 127 used, 115 skipped with a reason, 0 missing"
+  },
+  {
+   "id": "SO4",
+   "stage": "09",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v2 (music M1 B, M2 A, M3 A, M4 A per D-76; D-74 sounds; mix_render.py)",
+   "note": "16 sounds, all LIC-OV CC0 entries with status ok; plus 4 music tracks LIC-OV-0023..0026 (CC0, D-76)"
   }
  ]
 }

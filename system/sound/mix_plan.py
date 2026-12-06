@@ -60,7 +60,7 @@ def ambience_code(e):
 # Starting gains (dB on the source file, normalised to -20 LUFS before the mix); tuned by ear with Franco.
 GAIN = {"AMB": -12.0, "SFX": -6.0}
 MUSIC = [("M1", 0.0, 246.0), ("M2", 246.0, 363.0), ("M1", 363.0, 506.0), ("M3", 506.0, 547.0), ("M4", 556.0, None)]
-MUSIC_GAIN, MUSIC_DUCK = -18.0, -8.0   # SO2 asks music >= 12 LU below the voice during speech (starting guess)
+MUSIC_GAIN, MUSIC_DUCK = -3.0, -4.0   # SO2 asks music >= 12 LU below the voice during speech. -18/-8 (first guess) measured 34 LU below (inaudible, 2026-12-06); -3/-4 aims at ~15 LU, near the ambience level
 
 
 def silences(voice_wav):
