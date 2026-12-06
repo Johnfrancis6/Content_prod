@@ -1,4 +1,5 @@
 import React from 'react';
+import {Thumbnail} from './publish/Thumbnail';
 import {Composition, continueRender, delayRender} from 'remotion';
 import {StyleBoardMotion, StyleBoardSheet, BOARD_FRAMES} from './boards/StyleBoard';
 import {Reference} from './boards/Reference';
@@ -36,6 +37,7 @@ export const Root: React.FC = () => (
     <Composition id="LookFrame" component={LookFrame} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{block: 'B03.02', line: 'L03.02.04', option: 'A' as const}} />
     <Composition id="HookPreview150" component={HookPreview150} durationInFrames={HOOK_150_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="StoryReelV2" component={StoryReelV2AV} durationInFrames={REEL2_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{variant: 'A' as const}} />
     <Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1920} height={1080} />
   </>
 );
