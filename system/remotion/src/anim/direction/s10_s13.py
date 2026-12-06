@@ -56,7 +56,7 @@ CURVE = [{"fact": "F042", "t": T("L11.01.02:$27"), "label": "fiscal 2023"}, {"fa
          {"fact": "F044", "t": T("L11.01.03:in"), "label": "fiscal 2025"}, {"fact": "F045", "t": T("L11.01.03:$215.9"), "label": "fiscal 2026"}]
 TAG8 = {"fact": "F051", "t": T("L11.01.04:eight"), "label": "fiscal 2026 against fiscal 2023"}
 scene("B11.01", "curve", items=[{"kind": "curve", "points": CURVE, "tag": TAG8, "title": "Nvidia's revenue"}])
-scene("B11.01b", "insert", block="B11.01", items=[{"kind": "sharebar", "t0": T("L11.01.05:data"), "t1": T("L11.01.05:centers") + 1.2, "pct": 89.7, "who": "Data center", "label": "share of Nvidia's revenue, fiscal 2026"}])
+scene("B11.01b", "insert", block="B11.01", items=[{"kind": "sharebar", "t0": T("L11.01.05:data"), "t1": T("L11.01.05:centers") + 1.2, "fact": "F050", "who": "Data center", "label": "share of Nvidia's revenue, fiscal 2026"}])
 shot("SH11.01.01", "B11.01", "B11.01", "L11.01.03", "insert", cam([960, 600, 1.0], [900, 640, 1.08], "slow push-in", "the starting point: fiscal 2023"), [{"kind": "component", "name": "Curve"}],
      source_on_screen="F042 · SEC EDGAR, XBRL company facts")
 shot("SH11.01.02", "B11.01", "L11.01.03", "L11.01.05", "insert", cam([960, 560, 1.0], [1080, 480, 1.1], "slow push-in", "the curve climbs: eight times"), [{"kind": "component", "name": "Curve"}],
@@ -90,17 +90,18 @@ fshot("SH11.02.03", "B11.02", "L11.02.03", "B11.02:end", "wide", ["CH02", "CH17"
 
 # ---------------- B11.03 nine months earlier: the curve freezes, cold ----------------
 CURVE_ALL = [{**p, "t": T("B11.01")} for p in CURVE]
-scene("B11.03", "curve", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue"},
-                                {"kind": "counter", "fact": "F059", "t0": T("L11.03.02:lost"), "t1": T("L11.03.02:$600"), "pos": [960, 560], "label": "value lost in one day, January 2025"}])
+BACK = {"at": 2, "fact": "F059", "t": T("L11.03.01:nine")}  # session 08: step back to January 2025 (the end of fiscal 2025)
+scene("B11.03", "curve", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue", "back": BACK},
+                                {"kind": "counter", "fact": "F059", "t0": T("L11.03.02:lost"), "t1": T("L11.03.02:$600"), "pos": [600, 320], "label": "value lost in one day, January 2025"}])
 shot("SH11.03.01", "B11.03", "B11.03", "L11.03.02", "insert", cam([1080, 480, 1.1], [960, 560, 1.0], "slow pull-back", "the light turns cold"), [{"kind": "component", "name": "Curve"}])
 shot("SH11.03.02", "B11.03", "L11.03.02", "B11.03:end", "insert", cam([960, 560, 1.0], [960, 560, 1.1], "slow push-in", "a very different Monday"), [{"kind": "component", "name": "Counter", "props": {"amount_fact": "F059"}}],
      hold_after_impact_s=1.0, source_on_screen="F059 · Reuters")
 
 # ---------------- B12.01 the sell-off: who counted ----------------
-scene("B12.01", "curve", lamp="off", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue"},
-                                {"kind": "counter", "fact": "F060", "t0": T("L12.01.01:figure") - 0.6, "t1": T("L12.01.01:counted"), "pos": [960, 560], "label": "the same day, as Tom's Hardware counted"}])
-scene("B12.01b", "curve", block="B12.01", lamp="off", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue"},
-                                                  {"kind": "counter", "fact": "F059", "t0": T("L12.01.02") - 0.4, "t1": T("L12.01.02:record"), "pos": [960, 560], "label": "as Reuters counted: a record one-day loss"}])
+scene("B12.01", "curve", lamp="off", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue", "back": {**BACK, "t": T("B11.03")}},
+                                {"kind": "counter", "fact": "F060", "t0": T("L12.01.01:figure") - 0.6, "t1": T("L12.01.01:counted"), "pos": [600, 320], "label": "the same day, as Tom's Hardware counted"}])
+scene("B12.01b", "curve", block="B12.01", lamp="off", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue", "back": {**BACK, "t": T("B11.03")}},
+                                                  {"kind": "counter", "fact": "F059", "t0": T("L12.01.02") - 0.4, "t1": T("L12.01.02:record"), "pos": [600, 320], "label": "as Reuters counted: a record one-day loss"}])
 shot("SH12.01.01", "B12.01", "B12.01", "L12.01.02", "insert", cam([960, 560, 1.1], [960, 560, 1.18], "hold", "the figure depends on who counted"), [{"kind": "component", "name": "Counter", "props": {"amount_fact": "F060"}}],
      source_on_screen="F060 · Tom's Hardware")
 shot("SH12.01.02", "B12.01", "L12.01.02", "B12.01:end", "insert", cam([960, 560, 1.1], [960, 560, 1.2], "slow push-in", "a Wall Street record"), [{"kind": "component", "name": "Counter", "props": {"amount_fact": "F059"}}],
@@ -145,9 +146,9 @@ fshot("SH12.03.04", "B12.03", "L12.03.05", "B12.03:end", "two-shot", ["CH03", "C
 # ---------------- B12.04 the customers ----------------
 scene("B12.04", "document", items=[{"kind": "doc", "fact": "F053", "lines": 11, "highlights": [{"rows": [3, 4], "t": T("L12.04.01:single")}, {"rows": [5], "t": T("L12.04.01:22%")}]}])
 scene("B12.04b", "bars", block="B12.04", items=[{"kind": "bars", "bars": [
-    {"who": "Customer A", "pct": 22, "fact": "F053", "label": "fiscal 2026, one direct customer, unnamed", "t": T("L12.04.02") - 0.3},
-    {"who": "Customer B", "pct": 14, "fact": "F053", "label": "fiscal 2026, another", "t": T("L12.04.02:14%")},
-    {"who": "Diamond", "pct": 86, "fact": "F011", "label": "1995, one buyer", "t": T("L12.04.03:86%")}]}])
+    {"who": "Customer A", "fact": "F053", "label": "fiscal 2026, one direct customer, unnamed", "t": T("L12.04.02") - 0.3},
+    {"who": "Customer B", "fact": "F082", "label": "fiscal 2026, another", "t": T("L12.04.02:14%")},
+    {"who": "Diamond", "fact": "F011", "label": "1995, one buyer", "t": T("L12.04.03:86%")}]}])
 shot("SH12.04.01", "B12.04", "B12.04", "L12.04.02", "insert", cam([960, 540, 1.0], [930, 500, 1.14], "slow push-in", "a single customer, unnamed"), [{"kind": "component", "name": "DocHighlight", "props": {"fact": "F053"}}],
      source_on_screen="F053 · SEC EDGAR, 10-K fiscal 2026")
 shot("SH12.04.02", "B12.04", "L12.04.02", "B12.04:end", "insert", cam([960, 520, 1.0], [960, 560, 1.08], "slow push-in", "one big buyer, again"), [{"kind": "component", "name": "ShareBars"}],
@@ -178,7 +179,7 @@ STAMPS_4 = STAMPS_3 + [{"row": 3, "text": "1 bought, 1 lost", "t": T("B10.03"), 
 ROWS_FLAG = LEDGER_12 + [{"label": "Bet 3: CUDA", "flag": {"text": "CUDA to AI: our reading", "t": T("L13.03.07:reading")}}, {"label": "Bet 4: buy the roads"}]
 scene("B13.03", "workshop", lamp="low", props=[{"id": "ledger", "kind": "ledger-closed", "keys": [{"t": T("B13.03"), "x": 1060, "y": 698}]}])
 scene("B13.03b", "ledger", block="B13.03", items=[{"kind": "ledger", "rows": ROWS_FLAG, "stamps": STAMPS_4}])
-scene("B13.03c", "insert", block="B13.03", items=[{"kind": "sharebar", "t0": T("L13.03.05") + 0.4, "t1": T("L13.03.05:89.7%"), "pct": 89.7, "who": "Data center", "label": "share of Nvidia's revenue, fiscal 2026"}])
+scene("B13.03c", "insert", block="B13.03", items=[{"kind": "sharebar", "t0": T("L13.03.05") + 0.4, "t1": T("L13.03.05:89.7%"), "fact": "F050", "who": "Data center", "label": "share of Nvidia's revenue, fiscal 2026"}])
 scene("B13.03d", "curve", block="B13.03", items=[{"kind": "curve", "style": "bars", "title": "Nvidia's revenue",
                                                    "points": [{"fact": "F024", "t": T("L13.03.06") - 0.3, "label": "fiscal 2009"}, {"fact": "F045", "t": T("L13.03.06:63"), "label": "fiscal 2026"}],
                                                    "tag": {"fact": "F052", "t": T("L13.03.06:times"), "label": "fiscal 2026 against fiscal 2009"}}])

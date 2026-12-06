@@ -41,8 +41,8 @@ Prompt batch → Franco generates in the Gemini app → drops `Annnn_*.png` in `
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
 | PI1 | On-screen figures linked to a fact (component props `fact`, `facts`, `*_fact`; no digits in free text) | 100 % | auto — blocking |
-| PI2 | Camera intent: moves with a `why`; hold after each impact | 100 %; hold ≥ 0.8 s | auto (`shots.json`) |
-| PI3 | Primary documents shown on screen, highlighted, source named | ≥ 3 moments | auto (`source_on_screen`) |
+| PI2 | Camera intent: moves with a `why`; hold after each impact | 100 %; hold ≥ 0.8 s | auto (`shots.json`: a `why` on every camera or frame; hold measured from each impact, counter landing, ledger stamp or bar filled, to the cut) |
+| PI3 | Primary documents shown on screen, highlighted, source named | ≥ 3 moments | auto (`source_on_screen` on a shot with a document layer; the page shows the fact's own `quote`, its source and locator, session 08) |
 | PI4 | Dailies: after each render batch, the judge rates each block against its `intent` and the colour script | median ≥ 3.5 / 5; blocks scored ≤ 2 are redone | judge, rubric J-V (sampled frames + shots) |
 | PI5 | Render cost: wall time for 12 min | ≤ 1 h (target from T3) | log |
 | PI6 | Picture quality and consistency (style, characters on model, figures and graphics readable at first view) | Franco ≥ 4 / 5 | Franco at V3a |

@@ -46,14 +46,48 @@ export const Counter: React.FC<{fact: FactView; t: number; t0: number; t1: numbe
   );
 };
 
-// a real page in production (captured document); here ruled lines, the passage highlighted as it is read
-export const DocPage: React.FC<{t: number; fact: FactView; lines: number; highlights: {rows: number[]; t: number}[]}> = ({t, fact, lines, highlights}) => {
+// session 08: the page shows the source's own words (facts.json `quote`), typeset, never invented. Grey ruled lines
+// stand for the text around the passage (not readable, not made up). The passage is highlighted as the voice reads it:
+// the highlight entries share the quote's lines in order. Header: the document, its publisher and the locator.
+const wrap = (text: string, max: number): string[] => {
+  const out: string[] = [];
+  let line = '';
+  for (const w of text.split(/\s+/)) {
+    if (line && (line + ' ' + w).length > max) {
+      out.push(line);
+      line = w;
+    } else line = line ? line + ' ' + w : w;
+  }
+  if (line) out.push(line);
+  return out;
+};
+export const DocPage: React.FC<{t: number; fact: FactView; doc: {quote: string | null; locator: string; title: string; publisher: string}; lines: number; highlights: {rows: number[]; t: number}[]}> = ({t, fact, doc, lines, highlights}) => {
   const s = useStyle();
-  const x = 520;
-  const y = 110;
-  const w = 880;
-  const h = 860;
-  const lh = (h - 220) / lines;
+  const x = 470;
+  const y = 90;
+  const w = 980;
+  const h = 900;
+  const q = (doc.quote ?? '').trim();
+  const lead = q && /^[a-z]/.test(q) ? '\u2026' : '';
+  const tail = q && !/[.!?]$/.test(q) ? '\u2026' : '';
+  const qLines = wrap(`${lead}${q}${tail}`, 46);
+  const fs = 34;
+  const lh = 52;
+  const before = 3;
+  const after = Math.max(2, Math.min(4, lines - qLines.length - before));
+  const textX = x + 70;
+  const textW = w - 140;
+  const top = y + 230;
+  const qTop = top + before * lh;
+  const nH = Math.max(highlights.length, 1);
+  const startOf = (i: number) => {
+    const k = Math.min(nH - 1, Math.floor((i * nH) / Math.max(qLines.length, 1)));
+    const group = Array.from({length: qLines.length}, (_, j) => j).filter((j) => Math.min(nH - 1, Math.floor((j * nH) / qLines.length)) === k);
+    return {t0: highlights[k]?.t ?? Infinity, order: group.indexOf(i)};
+  };
+  const ruled = (ly: number, i: number, frac: number) => (
+    <path key={`r${i}`} d={handLine(textX, ly, textX + textW * frac, ly, 1.5, i + 90)} stroke="#55514a" strokeWidth={6} strokeLinecap="round" opacity={0.35} />
+  );
   return (
     <g>
       <rect x={-500} y={-300} width={2920} height={1680} fill={mix(s.prop, '#000000', 0.45)} />
@@ -61,25 +95,25 @@ export const DocPage: React.FC<{t: number; fact: FactView; lines: number; highli
       <path d={handRect(x + 18, y + 22, w, h, 3, 80)} fill="#000" opacity={0.3} />
       <g transform={`rotate(-1.2 ${x + w / 2} ${y + h / 2})`}>
         <path d={handRect(x, y, w, h, 3, 81)} fill="#fbfaf6" stroke={s.ink} strokeWidth={5} />
-        <rect x={x + 60} y={y + 50} width={360} height={20} fill="#55514a" opacity={0.6} />
-        <rect x={x + 60} y={y + 84} width={220} height={12} fill="#55514a" opacity={0.4} />
-        {Array.from({length: lines}).map((_, i) => {
-          const ly = y + 160 + i * lh;
-          const lw = (w - 120) * (i % 4 === 3 ? 0.62 : 0.96);
-          const hl = highlights.find((hh) => hh.rows.includes(i));
-          let p = 0;
-          if (hl) {
-            const order = hl.rows.indexOf(i);
-            p = clamp((t - hl.t) / 0.55 - order);
-          }
+        <text x={textX} y={y + 78} fontSize={30} fontFamily="Inter" fontWeight={400} fill="#1d1b18">{doc.title.length > 50 ? doc.title.slice(0, 48).replace(/\s+\S*$/, '') + '\u2026' : doc.title}</text>
+        <text x={textX} y={y + 118} fontSize={22} fontFamily="Inter" fill="#55514a">{doc.publisher}</text>
+        <text x={textX} y={y + 150} fontSize={20} fontFamily="Inter" fill="#7a756c">{doc.locator.length > 70 ? doc.locator.slice(0, 68) + '\u2026' : doc.locator}</text>
+        <path d={handLine(textX, y + 176, textX + textW, y + 176, 1, 85)} stroke="#55514a" strokeWidth={2} opacity={0.6} />
+        {Array.from({length: before}).map((_, i) => ruled(top + i * lh - 10, i, i % 3 === 2 ? 0.7 : 0.98))}
+        {qLines.map((ln, i) => {
+          const ly = qTop + i * lh;
+          const {t0, order} = startOf(i);
+          const p = clamp((t - t0) / 0.55 - order);
+          const lw = Math.min(textW, ln.length * fs * 0.49);
           return (
-            <g key={i}>
-              {p > 0 && <path d={`M ${x + 52} ${ly - lh * 0.36} L ${x + 52 + lw * easeInOut(p)} ${ly - lh * 0.4} L ${x + 52 + lw * easeInOut(p)} ${ly + lh * 0.3} L ${x + 52} ${ly + lh * 0.34} Z`} fill="#ffb627" opacity={0.78} />}
-              <path d={handLine(x + 60, ly, x + 60 + lw, ly, 1.5, i + 90)} stroke="#55514a" strokeWidth={6} strokeLinecap="round" opacity={0.6} />
+            <g key={`q${i}`}>
+              {p > 0 && <path d={`M ${textX - 10} ${ly - fs * 0.95} L ${textX - 10 + (lw + 20) * easeInOut(p)} ${ly - fs * 1.0} L ${textX - 10 + (lw + 20) * easeInOut(p)} ${ly + fs * 0.32} L ${textX - 10} ${ly + fs * 0.36} Z`} fill="#ffb627" opacity={0.78} />}
+              <text x={textX} y={ly} fontSize={fs} fontFamily="Inter" fill="#141414" data-fact={fact.id}>{ln}</text>
             </g>
           );
         })}
-        <text x={x + w - 30} y={y + 40} textAnchor="end" fontSize={22} fontFamily="Shantell Sans" fill="#333">Source: {fact.publisher}, {fact.source}</text>
+        {Array.from({length: after}).map((_, i) => ruled(qTop + (qLines.length + i) * lh - 10, i + 20, i % 3 === 2 ? 0.62 : 0.97))}
+        <text x={x + w - 40} y={y + 40} textAnchor="end" fontSize={18} fontFamily="Inter" fill="#7a756c">excerpt, in the source's own words</text>
       </g>
     </g>
   );

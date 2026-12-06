@@ -25,6 +25,14 @@ export type Cam = {cx: number; cy: number; z: number};
 export const TONES: Record<string, string> = {};
 REEL.blocks.forEach((b) => b.lines.forEach((l) => (TONES[l.id] = l.tone)));
 export const blockOf = (id: string) => REEL.blocks.find((b) => b.id === id)!;
+// the quote and its locator, straight from facts.json (session 08: documents show the source's own words)
+export const quoteOf = (id: string): {quote: string | null; locator: string; title: string; publisher: string} => {
+  const fj = factsJson as any;
+  const f = fj.facts.find((x: any) => x.id === id);
+  if (!f) throw new Error(`fact ${id} not in facts.json`);
+  const src = fj.sources.find((x: any) => x.id === f.source) ?? {};
+  return {quote: f.quote ?? null, locator: f.locator ?? '', title: src.title ?? '', publisher: src.publisher ?? ''};
+};
 export const factOf = (id: string): FactView => {
   for (const b of REEL.blocks) for (const s of b.show) for (const f of s.facts) if (f.id === id) return f;
   // 06e: a fact spoken in a line (not in a `show`) comes straight from facts.json (PI1: never a typed number)

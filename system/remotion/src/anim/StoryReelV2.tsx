@@ -10,7 +10,7 @@ import {Voice, currentLine} from './actor';
 import {Figure} from './Figure';
 import {CAST} from '../cast/nvidia001';
 import {solve, P2, clamp, ease, easeInOut, lerp} from './rig';
-import {makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, speechBox, FPS} from './reel2';
+import {makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
 import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
@@ -181,12 +181,12 @@ export const StoryReelV2: React.FC = () => {
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
           {INSERT_SETS.includes(sc.set) ? (
             <g transform={layerT(cam, 1)}>
-              {sc.set === 'curve' && item('curve') && <Curve t={t} {...item('curve')} points={item('curve').points.map((p: any) => ({...p, fact: factOf(p.fact)}))} tag={item('curve').tag && {...item('curve').tag, fact: factOf(item('curve').tag.fact)}} />}
+              {sc.set === 'curve' && item('curve') && <Curve t={t} {...item('curve')} points={item('curve').points.map((p: any) => ({...p, fact: factOf(p.fact)}))} tag={item('curve').tag && {...item('curve').tag, fact: factOf(item('curve').tag.fact)}} back={item('curve').back && {...item('curve').back, fact: factOf(item('curve').back.fact)}} />}
               {sc.set === 'netmap' && item('netmap') && <NetMap t={t} nodes={item('netmap').nodes.map((n: any) => ({...n, fact: n.fact && factOf(n.fact)}))} />}
               {sc.set === 'worldmap' && <WorldMap t={t} t0={item('worldmap')?.t0 ?? sc.start} />}
-              {sc.set === 'bars' && item('bars') && <ShareBars t={t} bars={item('bars').bars} />}
+              {sc.set === 'bars' && item('bars') && <ShareBars t={t} bars={item('bars').bars.map((b: any) => ({...b, pct: factOf(b.fact).value ?? 0}))} source={[...new Set(item('bars').bars.map((b: any) => `${quoteOf(b.fact).publisher}, ${quoteOf(b.fact).title}`))].join(' · ')} />}
               {sc.set === 'standard' && <Standard t={t} f={f} mode={sc.mode as any} tJoin={sc.t_join} />}
-              {sc.set === 'document' && doc && <DocPage t={t} fact={factOf(doc.fact)} lines={doc.lines} highlights={doc.highlights} />}
+              {sc.set === 'document' && doc && <DocPage t={t} fact={factOf(doc.fact)} doc={quoteOf(doc.fact)} lines={doc.lines} highlights={doc.highlights} />}
               {sc.set === 'ledger' && ledger && <Ledger t={t} rows={ledger.rows} stamps={ledger.stamps} dim={sc.dim} />}
               {sc.set === 'flow' && flow && <MoneyFlow t={t} f={f} from={flow.from} to={flow.to} fact={factOf(flow.fact)} t0={flow.t0} t1={flow.t1} label={flow.label} />}
             </g>
@@ -229,7 +229,7 @@ export const StoryReelV2: React.FC = () => {
           {night && !INSERT_SETS.includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(0.32 - lamp * 0.32, 0, 0.5)} />}
           {dawn > 0 && <rect x={0} y={0} width={1920} height={1080} fill="#0b0f12" opacity={0.7 * dawn} />}
           {counter && !(counter.t2 && t > counter.t2) && <Counter fact={factOf(counter.fact)} t={t} t0={counter.t0} t1={counter.t1} x={counter.pos[0]} y={counter.pos[1]} label={counter.label} />}
-          {item('sharebar') && <ShareBar t={t} {...item('sharebar')} />}
+          {item('sharebar') && <ShareBar t={t} {...item('sharebar')} pct={factOf(item('sharebar').fact).value ?? 0} />}
           {item('coin') && <Coin t={t} {...item('coin')} />}
           {item('card') && <TextCard t={t} {...item('card')} />}
           {timeline && <TimelineStrip t={t} events={timeline.events.map((e: any) => ({...e, fact: factOf(e.fact)}))} />}

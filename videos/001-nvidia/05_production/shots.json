@@ -971,7 +971,7 @@
      "kind": "sharebar",
      "t0": 128.634,
      "t1": 129.534,
-     "pct": 86,
+     "fact": "F011",
      "who": "Diamond",
      "label": "share of Nvidia's revenue, 1995"
     }
@@ -3765,7 +3765,7 @@
      "kind": "sharebar",
      "t0": 524.045,
      "t1": 525.465,
-     "pct": 89.7,
+     "fact": "F050",
      "who": "Data center",
      "label": "share of Nvidia's revenue, fiscal 2026"
     }
@@ -3975,7 +3975,12 @@
       }
      ],
      "cold": 547.092,
-     "title": "Nvidia's revenue"
+     "title": "Nvidia's revenue",
+     "back": {
+      "at": 2,
+      "fact": "F059",
+      "t": 547.212
+     }
     },
     {
      "kind": "counter",
@@ -3983,8 +3988,8 @@
      "t0": 553.138,
      "t1": 553.818,
      "pos": [
-      960,
-      560
+      720,
+      330
      ],
      "label": "value lost in one day, January 2025"
     }
@@ -4024,7 +4029,12 @@
       }
      ],
      "cold": 547.092,
-     "title": "Nvidia's revenue"
+     "title": "Nvidia's revenue",
+     "back": {
+      "at": 2,
+      "fact": "F059",
+      "t": 547.092
+     }
     },
     {
      "kind": "counter",
@@ -4032,8 +4042,8 @@
      "t0": 559.483,
      "t1": 561.223,
      "pos": [
-      960,
-      560
+      720,
+      330
      ],
      "label": "the same day, as Tom's Hardware counted"
     }
@@ -4074,7 +4084,12 @@
       }
      ],
      "cold": 547.092,
-     "title": "Nvidia's revenue"
+     "title": "Nvidia's revenue",
+     "back": {
+      "at": 2,
+      "fact": "F059",
+      "t": 547.092
+     }
     },
     {
      "kind": "counter",
@@ -4082,8 +4097,8 @@
      "t0": 561.7710000000001,
      "t1": 563.091,
      "pos": [
-      960,
-      560
+      720,
+      330
      ],
      "label": "as Reuters counted: a record one-day loss"
     }
@@ -4345,21 +4360,18 @@
      "bars": [
       {
        "who": "Customer A",
-       "pct": 22,
        "fact": "F053",
        "label": "fiscal 2026, one direct customer, unnamed",
        "t": 608.4200000000001
       },
       {
        "who": "Customer B",
-       "pct": 14,
-       "fact": "F053",
+       "fact": "F082",
        "label": "fiscal 2026, another",
        "t": 609.44
       },
       {
        "who": "Diamond",
-       "pct": 86,
        "fact": "F011",
        "label": "1995, one buyer",
        "t": 612.203
@@ -4551,7 +4563,7 @@
      "kind": "sharebar",
      "t0": 658.877,
      "t1": 661.337,
-     "pct": 89.7,
+     "fact": "F050",
      "who": "Data center",
      "label": "share of Nvidia's revenue, fiscal 2026"
     }

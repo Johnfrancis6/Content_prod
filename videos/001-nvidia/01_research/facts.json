@@ -1651,6 +1651,22 @@
    "calc": null,
    "quote": "In 2016, NVIDIA CEO Jensen Huang donated the first NVIDIA DGX-1 AI supercomputer — a system packed with eight cutting-edge GPUs — to OpenAI,",
    "counter_check": "contested"
+  },
+  {
+   "id": "F082",
+   "type": "fact",
+   "value": 14,
+   "unit": "%",
+   "as_of": "2026-01-25",
+   "quote": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "another direct customer, also unnamed, made 14% of revenue",
+   "calc": null,
+   "claim": "Fiscal 2026: a second direct customer made 14% of revenue (same sentence as F053)",
+   "source": "SRC05",
+   "locator": "Item 1A. Risk Factors (¶487); also Notes (¶933)",
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],

@@ -456,7 +456,50 @@ def _blocking(folder, report, gate):
                         bad.append(f"{s['id']} {layer['name']}.{k}: number {v} hard-coded (use a *_fact prop)")
                     elif isinstance(v, str) and re.search(r"\d", v):
                         bad.append(f"{s['id']} {layer['name']}.{k}: digits in free text '{v}'")
+        # 06e/08: the staged scenes draw the figures (counters, bars, curves, documents): a figure key holds a fact id,
+        # never a typed number
+        FIGURE_KEYS = ("pct", "value", "amount", "number")
+
+        def _items(node, where):
+            nonlocal total
+            if isinstance(node, dict):
+                for k, v in node.items():
+                    if k in FIGURE_KEYS:
+                        total += 1
+                        bad.append(f"{where} {k}: typed figure {v!r} (use a fact id)")
+                    elif k in ("fact", "facts") or k.endswith("_fact"):
+                        for f in (v if isinstance(v, list) else [v]):
+                            total += 1
+                            if f not in fact_ids:
+                                bad.append(f"{where} {k}: {f} is not a fact")
+                    else:
+                        _items(v, where)
+            elif isinstance(node, list):
+                for v in node:
+                    _items(v, where)
+        for sc in shots.get("scenes", []):
+            _items(sc.get("items", []), f"scene {sc['id']}")
         res.append(_result("PI1", round(1 - len(bad) / total, 3) if total else 1.0, not bad, evidence=bad or None))
+        # PI2: every move has a why; hold after each impact (counter landing, stamp, bar filled) measured to the cut
+        moves = [x for x in shots["shots"]]
+        nowhy = [x["id"] for x in moves if not ((x.get("camera") or {}).get("why") or (x.get("frame") or {}).get("why"))]
+        scenes = {x["id"]: x for x in shots.get("scenes", [])}
+        holds = []
+        for x in moves:
+            for it in scenes.get(x.get("scene"), {}).get("items", []):
+                imps = [it["t1"]] if it.get("kind") == "counter" and "t1" in it else []
+                imps += [st["t"] for st in it.get("stamps") or []]
+                imps += [b["t"] + 1.0 for b in it.get("bars") or []]
+                holds += [(x["id"], round(x["end"] - ti, 2)) for ti in imps if x["start"] <= ti < x["end"]]
+        short = [f"{sid} hold {h} s" for sid, h in holds if h < 0.8]
+        ok2 = not nowhy and not short
+        res.append(_result("PI2", round(1 - len(nowhy) / len(moves), 3) if moves else 1.0, ok2,
+                           note=f"{len(moves) - len(nowhy)}/{len(moves)} moves with a why; {len(holds)} impacts, shortest hold "
+                                f"{min((h for _, h in holds), default=0)} s (≥ 0.8)", evidence=(nowhy + short) or None))
+        # PI3: primary documents shown, highlighted, with their source named
+        docs = [x["id"] for x in moves if x.get("source_on_screen")
+                and any(l.get("kind") == "document" or l.get("name") == "DocHighlight" for l in x["layers"])]
+        res.append(_result("PI3", len(docs), len(docs) >= 3, note=f"{len(docs)} shots: {', '.join(docs)}"))
     mix = d.get("mix.json")
     if mix:
         m, t = mix.get("measured"), mix["target"]

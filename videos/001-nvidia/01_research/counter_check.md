@@ -115,6 +115,11 @@ Web searches: US web search tool, 2026-12-04. EDGAR reads: `wd-research` fetcher
 - search: (web) "Nvidia fiscal 2026 10-K customer concentration 22% 14% direct customers" → TradingView, Daloopa and Motley Fool repeat 22 %/14 % from the 10-K; no contradiction
 - note: N0005 (minor). Do not name or guess the customer.
 
+## F082 · confirmed
+- reread: split out of F053 in session 08 (stage 08, PI1: the 14 % bar of B12.04 needs its own fact). Same sentence, SRC05 ¶487 and ¶933, already reread under F053 above: "another direct customer represented 14%".
+- search: (web, under F053) "Nvidia fiscal 2026 10-K customer concentration 22% 14% direct customers" → TradingView, Daloopa and Motley Fool repeat 14 % from the 10-K; no contradiction (not searched again)
+- note: N0005 applies (do not name or guess the customer).
+
 ## F058 · confirmed
 - reread: SRC08 (AP via ABC7) ¶6/¶8: "Nvidia has become the first $5 trillion company, just three months after … $4 trillion". Matches. The copy's page date is Thursday 30 Oct 2025; the claim dates the event 29 Oct.
 - search: (web) "Nvidia first company $5 trillion market value October 29 2025 close" → Fortune, Boston Globe, OPB, Semafor (all 29 Oct 2025): closed at $207.04, ≈ $5.03 tn. The date is right; no contradiction

@@ -6,7 +6,7 @@ import {Ink} from '../components/Ink';
 import {Wall, Window, Lamp, Door, FLOOR} from './Sets2';
 import {clamp, ease, easeInOut, lerp} from './rig';
 import {FactView, formatFact} from '../reel/BlockFrame';
-import {countedText} from './Inserts';
+import {asOfText, countedText} from './Inserts';
 
 // Sets, props and inserts for S07-S13 of story reel v2 (session 06e). Same line, depths and slight deformation as
 // Sets2/Sets3 (D-30, D-41, D-50, D-53). Light is steady (D-62): screens, LEDs and signs glow at a fixed level; only
@@ -275,9 +275,14 @@ export const Prop4: React.FC<{kind: string; x: number; y: number; rot?: number; 
 // ---------- inserts ----------
 // growth curve / revenue bars: points from facts, each lands at its spoken time; `cold` freezes it in cold light (B11.03)
 type Pt = {fact: FactView; t: number; label: string};
-export const Curve: React.FC<{t: number; points: Pt[]; style?: 'curve' | 'bars'; cold?: number; tag?: {fact: FactView; t: number; label: string}; title?: string}> = ({t, points, style = 'curve', cold, tag, title}) => {
+export const Curve: React.FC<{t: number; points: Pt[]; style?: 'curve' | 'bars'; cold?: number; tag?: {fact: FactView; t: number; label: string}; title?: string;
+  back?: {at: number; t: number; fact: FactView}}> = ({t, points, style = 'curve', cold, tag, title, back}) => {
   const s = useStyle();
   const ck = cold !== undefined ? ease((t - cold) / 2.5) : 0;
+  // session 08 (B11.03 'nine months before'): the story steps back in time; the curve after point `back.at` fades to
+  // a ghost and a marker stands at that point with the fact's date (the sell-off came the day after fiscal 2025 closed)
+  const gk = back ? ease((t - back.t) / 1.5) : 0;
+  const later = (i: number) => (back && i > back.at ? 1 - 0.8 * gk : 1);
   const max = Math.max(...points.map((p) => p.fact.value ?? 0));
   const x0 = 300;
   const x1 = 1620;
@@ -290,6 +295,7 @@ export const Curve: React.FC<{t: number; points: Pt[]; style?: 'curve' | 'bars';
   const shown = points.map((p, i) => ({...p, i, k: ease((t - p.t + 0.5) / 0.7)}));
   // the line grows from one landed point to the next
   let d = '';
+  let dLater = '';
   shown.forEach((p, i) => {
     if (i === 0 || p.k <= 0) return;
     const a = shown[i - 1];
@@ -297,8 +303,12 @@ export const Curve: React.FC<{t: number; points: Pt[]; style?: 'curve' | 'bars';
     const ay = Y(a.fact.value ?? 0);
     const bx = lerp(ax, X(i), p.k);
     const by = lerp(ay, Y(p.fact.value ?? 0), p.k);
-    d += `M ${ax} ${ay} C ${ax + (bx - ax) * 0.5} ${ay} ${ax + (bx - ax) * 0.5} ${by} ${bx} ${by} `;
+    const seg = `M ${ax} ${ay} C ${ax + (bx - ax) * 0.5} ${ay} ${ax + (bx - ax) * 0.5} ${by} ${bx} ${by} `;
+    if (back && i > back.at) dLater += seg;
+    else d += seg;
   });
+  const bx = back ? X(back.at) : 0;
+  const byv = back ? Y(points[back.at]?.fact.value ?? 0) : 0;
   return (
     <g>
       <rect x={BIG.x} y={BIG.y} width={BIG.w} height={BIG.h} fill={mix(mix('#3b2a12', s.wall, 0.4), '#1c2a33', ck)} />
@@ -307,6 +317,14 @@ export const Curve: React.FC<{t: number; points: Pt[]; style?: 'curve' | 'bars';
       <path d={handLine(x0, yb, x0, yt - 40, 2, 1701)} stroke="#f3ede4" strokeWidth={5} />
       {title && <text x={x0 + 20} y={150} fontFamily="Shantell Sans" fontWeight={500} fontSize={34} fill="#f3ede4" opacity={0.85}>{title}</text>}
       {style === 'curve' && <path d={d} fill="none" stroke={col} strokeWidth={12} strokeLinecap="round" />}
+      {style === 'curve' && dLater && <path d={dLater} fill="none" stroke={col} strokeWidth={12} strokeLinecap="round" opacity={1 - 0.8 * gk} strokeDasharray={gk > 0 ? `${40 - 14 * gk} ${14 * gk}` : undefined} />}
+      {back && gk > 0 && (
+        <g opacity={gk}>
+          <path d={`M ${bx} ${yb} L ${bx} ${byv + 30}`} stroke="#f3ede4" strokeWidth={4} strokeDasharray="14 12" />
+          <path d={`M ${bx} ${byv - 120} L ${bx} ${yt - 40}`} stroke="#f3ede4" strokeWidth={4} strokeDasharray="14 12" />
+          <text x={bx} y={yt - 60} textAnchor="middle" fontFamily="Shantell Sans" fontWeight={800} fontSize={36} fill="#f3ede4">{asOfText(back.fact)}</text>
+        </g>
+      )}
       {shown.map((p) => {
         if (p.k <= 0) return null;
         const v = p.fact.value ?? 0;
@@ -314,7 +332,7 @@ export const Curve: React.FC<{t: number; points: Pt[]; style?: 'curve' | 'bars';
         const y = Y(v);
         const txt = p.k < 1 ? countedText(p.fact, t, p.t - 0.5, p.t) : formatFact(p.fact);
         return (
-          <g key={p.i} opacity={p.k}>
+          <g key={p.i} opacity={p.k * later(p.i)}>
             {style === 'bars' ? <path d={handRect(x - 110, lerp(yb, y, p.k), 220, (yb - y) * p.k, 2, 1710 + p.i)} fill={p.i === 0 ? mix(col, '#f3ede4', 0.4) : col} stroke="#141414" strokeWidth={5} /> : <circle cx={x} cy={y} r={16} fill={col} stroke="#141414" strokeWidth={5} />}
             <text x={x} y={y - 36} textAnchor="middle" fontFamily="Caveat Brush" fontSize={66} fill={col}>{txt}</text>
             <text x={x} y={yb + 54} textAnchor="middle" fontFamily="Shantell Sans" fontWeight={500} fontSize={32} fill="#f3ede4">{p.label}</text>
@@ -398,7 +416,7 @@ export const WorldMap: React.FC<{t: number; t0: number}> = ({t, t0}) => {
 };
 
 // customer-share bars, one per row (B12.04: Diamond 1995 against two unnamed customers, fiscal 2026)
-export const ShareBars: React.FC<{t: number; bars: {who: string; pct: number; label: string; t: number}[]}> = ({t, bars}) => {
+export const ShareBars: React.FC<{t: number; bars: {who: string; pct: number; label: string; t: number}[]; source?: string}> = ({t, bars, source}) => {
   const s = useStyle();
   const x = 360;
   const w = 1200;
@@ -414,10 +432,11 @@ export const ShareBars: React.FC<{t: number; bars: {who: string; pct: number; la
             <text x={x} y={y - 18} fontFamily="Shantell Sans" fontWeight={500} fontSize={32} fill="#f3ede4">{b.label}</text>
             <path d={handRect(x, y, w, 110, s.wobble, 1950 + i)} fill="#d9d2c0" stroke="#141414" strokeWidth={5} />
             <path d={`M ${x + 6} ${y + 6} L ${x + 6 + (w - 12) * (b.pct / 100) * k} ${y + 6} L ${x + 6 + (w - 12) * (b.pct / 100) * k} ${y + 104} L ${x + 6} ${y + 104} Z`} fill={i === 0 ? '#c9a24a' : '#ffb627'} />
-            <text x={x + 30} y={y + 76} fontFamily="Shantell Sans" fontWeight={800} fontSize={50} fill="#000">{b.who} {k >= 1 ? b.pct : Math.round(b.pct * k)}%</text>
+            <text x={x + 30} y={y + 76} fontFamily="Shantell Sans" fontWeight={800} fontSize={50} fill="#000">{b.who}{k > 0.02 ? ` ${k >= 1 ? b.pct : Math.round(b.pct * k)}%` : ''}</text>
           </g>
         );
       })}
+      {source && <text x={x} y={900} fontFamily="Inter" fontSize={22} fill="#f3ede4" opacity={0.7}>Source: {source}</text>}
     </g>
   );
 };

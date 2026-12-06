@@ -153,7 +153,7 @@ scene("B03.03", "workshop", lamp="low",
       cast=[actor("CH01", "1995–1999", 820, 0.7, [A("look-down", "L03.03.01:dependence", d=50)]),
             actor("CH03", "1995–1999", 1160, 0.6, [A("walk", "B03.03+0.2", to=1990, tw=0.6)])],
       props=[{"id": "nv1", "kind": "board", "keys": [{"t": T("B03.03"), "x": 960, "y": 696}]}])
-scene("B03.03b", "insert", block="B03.03", items=[{"kind": "sharebar", "t0": T("L03.03.02:Diamond"), "t1": T("L03.03.02:86%"), "pct": 86, "who": "Diamond", "label": "share of Nvidia's revenue, 1995"}])
+scene("B03.03b", "insert", block="B03.03", items=[{"kind": "sharebar", "t0": T("L03.03.02:Diamond"), "t1": T("L03.03.02:86%"), "fact": "F011", "who": "Diamond", "label": "share of Nvidia's revenue, 1995"}])
 fshot("SH03.03.01", "B03.03", "B03.03", "L03.03.02", "wide", ["CH01"], move="hold", why="the buyer is made up; he walks out")
 shot("SH03.03.02", "B03.03", "L03.03.02", "B03.03:end", "insert", cam([960, 540, 1.0], [960, 540, 1.08], "slow push-in", "one buyer, 86 %"), [{"kind": "component", "name": "ShareBar", "props": {"fact": "F011"}}],
      scene="B03.03b", source_on_screen="F011 · SEC EDGAR, prospectus 424B4")
