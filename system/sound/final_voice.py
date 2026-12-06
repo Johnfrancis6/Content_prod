@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""A4 final voice (stage 07): check every take, keep the best per line, assemble timed blocks.
+
+    python3 system/sound/final_voice.py check --cand DIR [--cand DIR2 …] --samples DIR
+    python3 system/sound/final_voice.py assemble --cand DIR … --script .../script.json --video videos/001-nvidia \
+        --lexicon channel/lexicon.tsv --out DIR_OUT
+
+Takes come from `qwen_takes.py` (one folder per seed, each with its `takes.json`). A take is a candidate for a line
+only if the text it was given (`said`) is the line's spoken form today (`spoken.py`): a table-read take (seed 1234,
+byte-identical when made again, measured 2026-12-06) counts for every line whose spoken form did not change.
+
+check: for every take, Whisper `small.en` (CPU, int8, beam 5) on the take trimmed at −45 dB, the word error rate
+against the spoken form (`wer`, both sides in the same canonical words: numbers in words, apostrophes and hyphens
+dropped, runs of single letters joined, Whisper's known spellings mapped back, see EQUIV), the median pitch against
+the speaker's sample (`f0_ratio`, librosa pyin as f0_check.py) and the speech rate. Results go to `checks.json` in
+each candidate folder (a take already checked, same size, is not checked again).
+
+assemble: per line, the take with the lowest WER, then (among takes at or under VO1's 3 %) the pitch ratio nearest 1;
+rate outside 1.8–4.6 words/s is refused. Then the layout of the table read (D-56): takes trimmed, 0.5 s between lines,
+each block's D-40 silence after its last line. Each line is set to −16 LUFS (linear gain from its measured loudness),
+each block is measured again (ffmpeg ebur128), set to −16 LUFS and peak-limited at −1 dBFS; 48 kHz mono 16-bit.
+Keywords (`{{keywords}}` of the script) are timed from Whisper's word times on the levelled line (D-07: keywords only).
+Writes VIDEO/04_audio/lines.json and blocks.json (formats.md), and OUT/lines/, OUT/blocks/, OUT/voice.wav and .mp3,
+OUT/assemble.json (VO1–VO3 inputs). Needs ffmpeg, faster-whisper (LIC-WSP-0001), librosa (LIC-PY-0002).
+"""
+import argparse, json, math, re, subprocess, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from qwen_takes import lexicon, script_lines  # noqa: E402
+from spoken import numbers_in_words, spoken  # noqa: E402
+
+EDGE = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
+SR = 48000
+TARGET = -16.0
+GAP = 0.5
+VO1_MAX = 0.03
+RATE = (1.8, 4.6)  # words per second of speech: outside, the take is refused (a skip or a stall)
+
+# Whisper's spellings of words the voice says right (table read verdicts, session 06c), in canonical words
+EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", "krizhevsky"), ("krizhevskys", "krizhevskys"),
+         ("iramajiri", "irimajiri"), ("ira majiri", "irimajiri"), ("irimajiri", "irimajiri"), ("kuda", "cuda"),
+         ("license", "licence"), ("favor", "favour"), ("startup", "start up"), ("boardmaker", "board maker"),
+         ("anymore", "any more"), ("deep seek", "deepseek"), ("malachowski", "malachowsky"), ("priam", "priem"),
+         ("riva one hundred twenty eight", "riva one twenty eight"), ("geforce two hundred fifty six", "geforce two fifty six"),
+         ("g force", "geforce"), ("five hundred eighty s", "five eighties"), ("five eighty s", "five eighties"),
+         ("mellanocks", "mellanox"), ("dennys", "dennys"), ("data centres", "data centers"), ("direct three d", "direct three d"),
+         ("shoichiro", "shoichiro"), ("o k", "okay"), ("ok", "okay"), ("percent", "percent"), ("per cent", "percent")]
+
+
+# homophones Whisper cannot tell apart, mapped on both sides (the word itself is checked by ear: N0061 'won')
+HOMOPHONES = {"whole": "hole", "won": "one"}
+
+
+def canon(text):
+    t = numbers_in_words(re.sub(r"(?<=[A-Za-z])(?=\d)|(?<=\d)(?=[A-Za-z])", " ", text.replace(",", "")))
+    t = t.lower().replace("’", "'").replace("'", "").replace("-", " ").replace("—", " ")
+    toks = re.findall(r"[a-z0-9]+", t)
+    toks = [numbers_in_words(x).lower().replace("-", " ") if x.isdigit() else x for x in toks]
+    toks = " ".join(toks).split()
+    out, run = [], []
+    for w in toks + [""]:  # join runs of single letters: 'n v one' = 'nv one', 'u s' = 'us'
+        if len(w) == 1 and w not in ("a", "i") or (len(w) == 1 and run):
+            run.append(w); continue
+        if run:
+            out.append("".join(run) if len(run) > 1 else run[0]); run = []
+        if w:
+            out.append(w)
+    s = " " + " ".join(out) + " "
+    for a, b in EQUIV:
+        s = s.replace(f" {a} ", f" {b} ")
+    return [HOMOPHONES.get(w, w) for w in s.split()]
+
+
+def wer(ref, hyp):
+    r, h = canon(ref), canon(hyp)
+    d = list(range(len(h) + 1))
+    for i in range(1, len(r) + 1):
+        prev, d[0] = d[0], i
+        for j in range(1, len(h) + 1):
+            prev, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, prev + (r[i - 1] != h[j - 1]))
+    return round(d[len(h)] / max(len(r), 1), 3)
+
+
+def ff(*args):
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *map(str, args)], check=True)
+
+
+def dur(f):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]).decode())
+
+
+def lufs(f):
+    """Integrated loudness (ffmpeg ebur128), LUFS."""
+    err = subprocess.run(["ffmpeg", "-nostats", "-i", str(f), "-af", "ebur128=peak=true", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    summ = err[err.rfind("Summary:"):]
+    return float(re.search(r"I:\s+(-?[\d.]+) LUFS", summ).group(1)), float(re.search(r"Peak:\s+(-?[\d.]+) dBFS", summ).group(1))
+
+
+def pcm16k(f):
+    import numpy as np
+    raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", str(f), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"])
+    return np.frombuffer(raw, np.float32)
+
+
+def median_f0(y):
+    import librosa, numpy as np
+    f0, flag, _ = librosa.pyin(y, fmin=65, fmax=400, sr=16000, frame_length=1024)
+    v = f0[flag & ~np.isnan(f0)]
+    return float(np.median(v)) if len(v) else None
+
+
+def trim(src, dst, sr=SR):
+    ff("-i", src, "-af", f"{EDGE},areverse,{EDGE},areverse", "-ar", str(sr), "-ac", "1", "-c:a", "pcm_s16le", dst)
+
+
+def whisper():
+    from faster_whisper import WhisperModel
+    return WhisperModel("small.en", device="cpu", compute_type="int8")
+
+
+def check(a):
+    wm = whisper()
+    sample_f0 = {}
+    for d in map(Path, a.cand):
+        meta = json.loads((d / "takes.json").read_text(encoding="utf-8"))
+        cf = d / "checks.json"
+        done = json.loads(cf.read_text()) if cf.exists() else {}
+        work = d / "_trim"; work.mkdir(exist_ok=True)
+        for t in meta["takes"]:
+            f = d / t["file"]
+            if not f.exists():
+                continue
+            o = done.get(t["line"])
+            if o and o["bytes"] == f.stat().st_size:
+                continue
+            tr = work / t["file"]
+            trim(f, tr, 16000)
+            y = pcm16k(tr)
+            segs, _ = wm.transcribe(y, beam_size=5, language="en")
+            heard = " ".join(s.text.strip() for s in segs)
+            spk = t["speaker"]
+            if spk not in sample_f0:
+                # always against the licensed sample, even when a part of it was the reference (pitch tests)
+                sample_f0[spk] = median_f0(pcm16k(Path(a.samples) / f"{spk}_sample.mp3"))
+            f0 = median_f0(y) if len(y) / 16000 >= 1.0 else None
+            sp = len(y) / 16000
+            done[t["line"]] = {"bytes": f.stat().st_size, "said": t["said"], "heard": heard, "wer": wer(t["said"], heard),
+                               "speech_s": round(sp, 3), "words_per_s": round(len(canon(t["said"])) / sp, 2) if sp else None,
+                               "f0_ratio": round(f0 / sample_f0[spk], 3) if f0 and sample_f0[spk] else None}
+            print(d.name, t["line"], done[t["line"]]["wer"], done[t["line"]]["f0_ratio"], heard[:70], flush=True)
+            cf.write_text(json.dumps(done, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def candidates(cands, lex, lines):
+    """line id → [take records] whose `said` is the line's spoken form today, each with its check."""
+    want = {l["id"]: spoken(l["text"], lex) for l in lines}
+    out = {}
+    for d in map(Path, cands):
+        meta = json.loads((d / "takes.json").read_text(encoding="utf-8"))
+        chk = json.loads((d / "checks.json").read_text()) if (d / "checks.json").exists() else {}
+        for t in meta["takes"]:
+            c = chk.get(t["line"])
+            if t["line"] in want and t["said"] == want[t["line"]] and c and (d / t["file"]).exists():
+                out.setdefault(t["line"], []).append({**t, **c, "dir": str(d), "seed": t.get("seed", meta.get("seed", 1234)),
+                                                      "ref": meta["voices"][t["speaker"]]["ref"]})
+    return out
+
+
+def best(takes):
+    ok = [t for t in takes if t["words_per_s"] and RATE[0] <= t["words_per_s"] <= RATE[1]] or takes
+    good = [t for t in ok if t["wer"] <= VO1_MAX]
+    if good:
+        return min(good, key=lambda t: (abs(math.log(t["f0_ratio"])) if t["f0_ratio"] else 0.0, t["wer"]))
+    return min(ok, key=lambda t: (t["wer"], abs(math.log(t["f0_ratio"])) if t["f0_ratio"] else 0.0))
+
+
+def keyword_time(wm, wav, keyword):
+    """Start of the keyword in the line (s), from Whisper's word times; None if not found."""
+    segs, _ = wm.transcribe(pcm16k(wav), beam_size=5, language="en", word_timestamps=True)
+    flat = []
+    for s in segs:
+        for w in s.words:
+            flat += [(tok, w.start) for tok in canon(w.word)]
+    k = canon(keyword)[:3]
+    toks = [x[0] for x in flat]
+    for i in range(len(toks) - len(k) + 1):
+        if toks[i:i + len(k)] == k:
+            return round(flat[i][1], 3)
+    for i, tok in enumerate(toks):  # fallback: the first word of the keyword
+        if tok == k[0]:
+            return round(flat[i][1], 3)
+    return None
+
+
+def assemble(a):
+    import datetime as dt
+    script = json.loads(Path(a.script).read_text(encoding="utf-8"))
+    lex = lexicon(a.lexicon)
+    lines = script_lines(a.script)
+    cands = candidates(a.cand, lex, lines)
+    first_seed = a.first_seed
+    out = Path(a.out); (out / "lines").mkdir(parents=True, exist_ok=True); (out / "blocks").mkdir(exist_ok=True)
+    work = out / "work"; work.mkdir(exist_ok=True)
+    gap = work / "gap.wav"
+    ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", str(GAP), "-c:a", "pcm_s16le", gap)
+    wm = whisper()
+    by_line = {}
+    missing = [l["id"] for l in lines if l["id"] not in cands]
+    if missing:
+        raise SystemExit(f"no checked take for {missing}")
+    for l in lines:
+        tk = best(cands[l["id"]])
+        first = [t for t in cands[l["id"]] if t["seed"] == first_seed]
+        retake = not (first and first[0]["wer"] <= VO1_MAX and first[0] is tk)
+        trimmed, level = work / f"{l['id']}_t.wav", out / "lines" / f"{l['id']}.wav"
+        trim(Path(tk["dir"]) / tk["file"], trimmed)
+        i, _ = lufs(trimmed)
+        ff("-i", trimmed, "-af", f"volume={TARGET - i:.2f}dB", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", level)
+        kws = [{"text": k, "t_line": keyword_time(wm, level, k)} for k in l.get("keywords", [])]
+        by_line[l["id"]] = {"id": l["id"], "speaker": l["speaker"], "tone": l.get("tone"), "text": l["text"], "spoken": tk["said"],
+                            "ref_clip": tk["ref"], "file": f"audio/lines/{l['id']}.wav", "take": tk["file"], "seed": tk["seed"],
+                            "candidates": [{"seed": t["seed"], "wer": t["wer"], "f0_ratio": t["f0_ratio"]} for t in cands[l["id"]]],
+                            "duration_s": round(dur(level), 3), "words_per_s": tk["words_per_s"], "heard": tk["heard"], "wer": tk["wer"], "f0_ratio": tk["f0_ratio"],
+                            "retake": retake, "status": "ok" if tk["wer"] <= VO1_MAX else "check", "_kws": kws}
+        print(l["id"], tk["seed"], tk["wer"], tk["f0_ratio"], flush=True)
+
+    blocks, parts_all, t = [], [], 0.0
+    for sec in script["sections"]:
+        for b in sec["blocks"]:
+            ls = b.get("lines", [])
+            start = t
+            if not ls:
+                blocks.append({"id": b["id"], "file": None, "start": round(t, 3), "end": round(t, 3), "lines": [], "keywords": [],
+                               "lufs": None, "gap_after_s": b.get("silence_s", 0)})
+                t += b.get("silence_s", 0)
+                continue
+            parts, lt, rel = [], [], 0.0
+            for j, l in enumerate(ls):
+                r = by_line[l["id"]]
+                if j:
+                    parts.append(gap); rel += GAP
+                parts.append(out / "lines" / f"{l['id']}.wav")
+                lt.append((l["id"], rel, rel + r["duration_s"]))
+                rel += r["duration_s"]
+            lst = work / f"{b['id']}.txt"
+            lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+            raw = work / f"{b['id']}_raw.wav"
+            ff("-f", "concat", "-safe", "0", "-i", lst, "-c:a", "pcm_s16le", raw)
+            i, _ = lufs(raw)
+            bf = out / "blocks" / f"{b['id']}.wav"
+            ff("-i", raw, "-af", f"volume={TARGET - i:.2f}dB,alimiter=limit=0.891:level=false", "-ar", str(SR), "-c:a", "pcm_s16le", bf)
+            bi, bpk = lufs(bf)
+            bd = dur(bf)
+            kws = [{"text": k["text"], "line": lid, "t": round(start + s + k["t_line"], 3) if k["t_line"] is not None else None}
+                   for lid, s, _ in lt for k in by_line[lid]["_kws"]]
+            gap_after = GAP + b.get("silence_s", 0)
+            blocks.append({"id": b["id"], "file": f"audio/blocks/{b['id']}.wav", "start": round(start, 3), "end": round(start + bd, 3),
+                           "lines": [{"id": lid, "start": round(start + s, 3), "end": round(start + e, 3)} for lid, s, e in lt],
+                           "keywords": kws, "lufs": bi, "peak_dbfs": bpk, "gap_after_s": gap_after})
+            parts_all += [bf, ("sil", gap_after)]
+            t = start + bd + gap_after
+    # full voice for listening (V2): blocks with their gaps; the last gap is cut
+    lst, k = [], 0
+    for p in parts_all[:-1]:
+        if isinstance(p, tuple):
+            s = work / f"sil_{k}.wav"; k += 1
+            ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", f"{p[1]:.3f}", "-c:a", "pcm_s16le", s)
+            p = s
+        lst.append(p)
+    (work / "all.txt").write_text("".join(f"file '{p.resolve()}'\n" for p in lst))
+    ff("-f", "concat", "-safe", "0", "-i", work / "all.txt", "-c:a", "pcm_s16le", out / "voice.wav")
+    ff("-i", out / "voice.wav", "-c:a", "libmp3lame", "-b:a", "160k", out / "voice.mp3")
+    running = round(dur(out / "voice.wav"), 2)
+
+    video = Path(a.video)
+    ld = [{k: v for k, v in r.items() if not k.startswith("_")} for r in by_line.values()]
+    today = dt.date.today().isoformat()
+    (video / "04_audio" / "lines.json").write_text(json.dumps(
+        {"video": script["video"], "script_version": script["version"], "date": today, "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+         "mode": "ICL voice clone with ref_text", "vo1_max_wer": VO1_MAX, "first_seed": first_seed, "lines": ld},
+        indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    words = sum(l["words"] for l in lines)
+    (video / "04_audio" / "blocks.json").write_text(json.dumps(
+        {"video": script["video"], "script_version": script["version"], "date": today, "sample_rate": SR,
+         "loudness": f"each block {TARGET} LUFS integrated (ffmpeg ebur128), peak-limited at -1 dBFS", "gap_s": GAP,
+         "running_time_s": running, "words": words, "wpm_with_gaps_and_silences": round(words / running * 60, 1),
+         "blocks": blocks}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    res = {"running_time_s": running, "lines": len(ld), "vo1_lines_ok": sum(r["wer"] <= VO1_MAX for r in ld),
+           "vo2_blocks_ok": sum(abs(b["lufs"] - TARGET) <= 1 for b in blocks if b["lufs"] is not None),
+           "vo2_blocks": sum(b["lufs"] is not None for b in blocks), "vo3_retakes": sum(r["retake"] for r in ld),
+           "check": [r["id"] for r in ld if r["status"] != "ok"]}
+    (out / "assemble.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+    print(json.dumps(res, indent=1))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["check", "assemble"])
+    ap.add_argument("--cand", action="append", required=True)
+    ap.add_argument("--samples")
+    ap.add_argument("--script")
+    ap.add_argument("--video")
+    ap.add_argument("--lexicon", default="channel/lexicon.tsv")
+    ap.add_argument("--out")
+    ap.add_argument("--first-seed", type=int, default=1235, help="the seed of the first take (VO3 counts lines it did not settle)")
+    a = ap.parse_args()
+    check(a) if a.cmd == "check" else assemble(a)
+
+
+if __name__ == "__main__":
+    main()

@@ -26,6 +26,15 @@ def read_wav(p):
     return x, sr
 
 
+def final_timing(audio_dir):
+    """The final voice's lines and blocks in the table read's shape (block end = next block's start)."""
+    bl = json.loads((audio_dir / "blocks.json").read_text())["blocks"]
+    spk = {l["id"]: l["speaker"] for l in json.loads((audio_dir / "lines.json").read_text())["lines"]}
+    lines = [{**l, "speaker": spk[l["id"]]} for b in bl for l in b["lines"]]
+    blocks = [{"id": b["id"], "start": b["start"], "end": round(b["end"] + b["gap_after_s"], 3), "silence_s": 0} for b in bl]
+    return {"lines": lines, "blocks": blocks}
+
+
 def norm(w):
     return re.sub(r"[^a-z0-9$.%]", "", w.lower().replace("’", "'")).strip(".")
 
@@ -38,9 +47,13 @@ def main():
     ap.add_argument("--wav", default="public/anim/excerpt.wav")
     ap.add_argument("--repo", default="../..")
     ap.add_argument("--out", default="src/anim/voice_001-nvidia.json")
+    ap.add_argument("--final", action="store_true", help="stage 07: line times from 04_audio/blocks.json and lines.json "
+                    "(final voice, --wav = the final voice.wav) instead of the table read")
     a = ap.parse_args()
 
     tr = json.loads(Path(a.repo, "videos", a.video, "04_audio", "table_read.json").read_text())
+    if a.final:
+        tr = final_timing(Path(a.repo, "videos", a.video, "04_audio"))
     script = json.loads(Path(a.repo, "videos", a.video, "02_story", "script.json").read_text())
     text = {}
     for s in script["sections"]:
@@ -99,7 +112,7 @@ def main():
         print(l["id"], l["speaker"], f"{matched:.2f}", flush=True)
 
     Path(a.out).write_text(json.dumps({"video": a.video, "fps": FPS, "excerpt": [a.start, a.end], "frames": nf,
-                                       "audio": "anim/excerpt.wav (table read, scratch voices, never published)",
+                                       "audio": "final voice (stage 07, 04_audio/blocks.json)" if a.final else "anim/excerpt.wav (table read, scratch voices, never published)",
                                        "word_times": "faster-whisper small.en, int8 CPU",
                                        "amp": [round(float(v), 2) for v in amp], "lines": out_lines}, separators=(",", ":")))
     print("wrote", a.out, nf, "frames")

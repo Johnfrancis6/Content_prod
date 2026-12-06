@@ -23,6 +23,11 @@ VIDEO = "001-nvidia"
 HERE = Path(__file__).parent
 voice = json.loads((HERE / f"voice_{VIDEO}.json").read_text())
 tr = json.loads((ROOT / "videos" / VIDEO / "04_audio" / "table_read.json").read_text())
+if voice.get("audio", "").startswith("final voice"):  # stage 07: blocks of the final voice (block end = next start)
+    import importlib.util
+    _spec = importlib.util.spec_from_file_location("mad", HERE / "make_anim_data.py")
+    _mad = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_mad)
+    tr = _mad.final_timing(ROOT / "videos" / VIDEO / "04_audio")
 X0 = voice["excerpt"][0]
 LINES = {l["id"]: l for l in voice["lines"]}
 BLOCKS = {b["id"]: b for b in tr["blocks"]}
