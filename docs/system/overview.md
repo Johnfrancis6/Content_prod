@@ -76,6 +76,7 @@ Feasibility probes run in parallel (phase-4 tests, D-29, D-31):
 | Remotion 4.0.548 | remotion.dev | Free for individuals and companies of up to 3 people, commercial use included | read 2026-12-04 |
 | Qwen3-TTS 12Hz 1.7B Base + `qwen-tts` 0.1.1 | Hugging Face (Qwen), PyPI | Apache-2.0 (model card and package) | read 2026-12-05 |
 | faster-whisper 1.2.1 + Whisper small.en (tool, never published) | PyPI, Hugging Face (Systran) | MIT | read 2026-12-05 |
+| torch 2.15 (CPU), soundfile, librosa (tools of the scratch voices, never published) | PyPI | Apache-2.0 and BSD/MIT mix; BSD-3-Clause; ISC | read 2026-12-06 |
 | ElevenLabs (paid plan) | elevenlabs.io | Commercial use and ownership of outputs (Terms §1(c), §4(c)); grey zone of Prohibited Use §12 accepted (D-18) | read 2026-12-04 |
 | Gemini images (app) | gemini.google.com | Google terms; watermark never removed | read before the pilot |
 | Gemini TTS (scratch voices) | Gemini API | Free-tier terms to read; scratch voices never published | no |

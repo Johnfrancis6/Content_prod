@@ -236,6 +236,16 @@
    "checked": "2026-12-05",
    "status": "ok",
    "notes": "used by A4 to confirm sample texts and check Qwen takes (word error), stage 05 session"
+  },
+  {
+   "id": "LIC-PY-0002",
+   "item": "torch 2.15.0 (CPU), soundfile 0.14.0, librosa 1.0.1: Python libraries used by A4's scratch-voice tools (Qwen takes, pitch check), never published",
+   "kind": "tool",
+   "source": "PyPI (download.pytorch.org for torch CPU wheels)",
+   "licence": "torch: Apache-2.0 AND BSD-2/3-Clause AND MIT and others (package metadata License-Expression); soundfile: BSD-3-Clause; librosa: ISC (package metadata, read 2026-12-06)",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "notes": "stage 06 table read (qwen_takes.py, f0_check.py); session 06c"
   }
  ]
 }
