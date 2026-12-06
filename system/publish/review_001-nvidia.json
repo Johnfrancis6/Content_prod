@@ -1,0 +1,26 @@
+{
+ "video": "001-nvidia",
+ "by": "A5, session 10, 2026-12-06 (read by hand in script.md v6)",
+ "note": "Lines that cite an allegation, a dispute or one party's own account without an attribution word in the line itself; each is attributed by its context.",
+ "lines": {
+  "Before the chips, there was a boy": "F067: on-screen card 'Reconstruction — from Huang, NPR (2012)' (B02.02) and 'he told NPR' two lines later",
+  "His name was Jensen Huang, and the school gave him": "F067: same card and spoken attribution as above",
+  "Their idea: a chip that could put realistic 3D": "F064: previous line 'as Nvidia tells it' (L02.04.02)",
+  "The next move took nerve": "F006: Nvidia's account is attributed in S01 ('By the company's own later account') and in S05",
+  "30 days from going out of business": "F072: Huang's own words, spoken by CH05 and flagged on screen (D-48)",
+  "I told him that if they invested that money": "F070: Huang's own words, quoted, flagged on screen (D-48)",
+  "CUDA let a graphics chip crunch data": "F062: technical description, not an allegation; the outcome is scored 'Nvidia's score' in S08",
+  "Remember CUDA, the data-crunching feature": "F062: as above",
+  "Some of those cards were going into cryptocurrency mining": "F030: next line 'According to an SEC order'",
+  "Nvidia settled without admitting or denying the findings": "F031: the settlement's own terms (SEC order), stated as such",
+  "An investors' lawsuit over those sales is still open": "F061: Nvidia's 10-Q, a fact about the case's status, 'nothing decided'",
+  "The same year, it agreed to buy Arm": "F073: the deal and its value (8-K F035), not an allegation",
+  "In December 2021, the Federal Trade Commission voted to sue": "F073/F074: the FTC's own action, named",
+  "But nine months before that record": "F059: the figures are attributed two lines later ('depends on who counted', 'Reuters called it')",
+  "In January 2025, it lost nearly": "F059/F060: contested amount in its agreed wording 'nearly $600 billion' (N0003)",
+  "It became known as the DeepSeek sell-off": "F059/F060: says the figure depends on who counted",
+  "Reuters called it a record one-day loss": "F059: attributed to Reuters",
+  "Its annual report adds that Beijing": "F041: attributed to the annual report",
+  "And the giant now depends on a few customers": "F037/F041/F053: summary of facts attributed earlier in S12"
+ }
+}

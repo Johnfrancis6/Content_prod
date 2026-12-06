@@ -764,6 +764,59 @@
    "date": "2026-12-06",
    "version": "final mix v3 (music D-76, night rain AMB_01 removed D-77; mix_render.py)",
    "note": "15 sounds (AMB_01 no longer used) + 4 music tracks LIC-OV-0023..0026, all CC0 entries with status ok"
+  },
+  {
+   "id": "PU4",
+   "stage": "10",
+   "version": "publish v1",
+   "value": 3,
+   "threshold": "judge ≥ 3.5 / 5",
+   "pass": null,
+   "method": "judge",
+   "evidence": [
+    "self-score by A5, rubric J-U"
+   ],
+   "note": "not independent (same session); title 'Nvidia explained in 10 min' announces 10 min for 11:27, and the dominant-tower thumbnail promises Nvidia's power more than the near-death story the hook opens with; an independent judge pass is still to do",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "PU1",
+   "stage": "10",
+   "version": "publish v1 (session 10)",
+   "value": 0,
+   "threshold": "0 `fail`",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "07_publish/clearance.json, system/publish/*.py"
+   ],
+   "date": "2026-12-06"
+  },
+  {
+   "id": "PU2",
+   "stage": "10",
+   "version": "publish v1 (session 10)",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "07_publish/clearance.json, system/publish/*.py"
+   ],
+   "date": "2026-12-06"
+  },
+  {
+   "id": "PU3",
+   "stage": "10",
+   "version": "publish v1 (session 10)",
+   "value": 1.0,
+   "threshold": "within ± 0.2 s",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "07_publish/clearance.json, system/publish/*.py"
+   ],
+   "date": "2026-12-06"
   }
  ]
 }

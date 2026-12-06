@@ -605,15 +605,15 @@
   {
    "id": "LIC-NV-0001",
    "item": "Nvidia mark (eye in a green box) and name, drawn by hand in the channel's line and placed in code",
-   "kind": "logo",
+   "kind": "image",
    "source": "drawn by A5 in system/remotion/src/publish/Thumbnail.tsx (NvMark), not a copy of the official file",
    "licence": "trademark of NVIDIA Corporation; nominative use to identify the subject of the video only, no partnership suggested (D-55, D-75)",
-   "url": "",
+   "url": "https://www.nvidia.com/",
    "checked": "2026-12-06",
    "status": "ok",
    "decision": "D-75",
    "video": "001-nvidia",
-   "notes": "thumbnail options E2, F, G"
+   "notes": "thumbnail options E2, F, G; kind image (the register has no logo kind)"
   },
   {
    "kind": "image",

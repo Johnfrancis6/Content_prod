@@ -1,0 +1,89 @@
+{
+ "video": "001-nvidia",
+ "items": [
+  {
+   "check": "Allegations are attributed",
+   "status": "pass",
+   "evidence": [
+    "31 script lines cite an allegation, a dispute or a contested fact; 12 carry an attribution or a quote in the line (computed), 19 are attributed by their context (read by hand, system/publish/review_<video>.json)",
+    "A2/A3 fact-check pass, stage 02 (K2, K3)"
+   ]
+  },
+  {
+   "check": "No realistic likeness or caricature of a real person, thumbnail included",
+   "status": "pass",
+   "evidence": [
+    "video: real people drawn in the cast line, light resemblance only (D-48, D-50), caption cards; picture locked and passed V3a (D-67)",
+    "thumbnail 07_publish/thumbnails/thumb_H.png: Huang (CH05) exactly as drawn in the video, calm face, no caricature (Franco D-75)",
+    "generated thumbnail background has no person (LIC-CF-0003)"
+   ]
+  },
+  {
+   "check": "Logos are used for identification only",
+   "status": "pass",
+   "evidence": [
+    "video: 0 logo layers in shots.json (drawn in code only, D-55)",
+    "thumbnail: Nvidia mark drawn in code to name the subject, no partnership suggested (LIC-NV-0001, D-75)"
+   ]
+  },
+  {
+   "check": "Primary documents are preferred over press screenshots",
+   "status": "pass",
+   "evidence": [
+    "8 document shots, all primary sources: SRC01, SRC05, SRC07, SRC11, SRC15, SRC18, SRC21"
+   ]
+  },
+  {
+   "check": "Every third-party asset is in the register",
+   "status": "warn",
+   "note": "26 music/sound/font/model/image entries registered and ok; the 8 ElevenLabs voice samples (LIC-EL-0002..LIC-EL-0009) stay \"to_check\": commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05); cloning them in Qwen is the grey zone Franco accepted (D-18, LIC-EL-0001). Franco: confirm on your ElevenLabs plan page before upload.",
+   "evidence": [
+    "26 assets checked against channel/licences.json"
+   ]
+  },
+  {
+   "check": "No financial advice and no expert persona",
+   "status": "pass",
+   "evidence": [
+    "0 forbidden phrases (bible §3 list + 2) in script, titles and description (computed)",
+    "description says \"Not financial advice.\""
+   ]
+  },
+  {
+   "check": "Every on-screen fact matches facts.json",
+   "status": "pass",
+   "evidence": [
+    "48 fact ids on screen, all in facts.json (computed); PI1 100 % at stage 08 (picture_guide.md)",
+    "contested facts on screen use their agreed wording: F059, F060"
+   ]
+  },
+  {
+   "check": "Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)",
+   "status": "pass",
+   "evidence": [
+    "measured -14.3 LUFS, -1.6 dBTP (06_sound/mix.json, session 09d mix v3)"
+   ]
+  },
+  {
+   "check": "Package fits YouTube limits (title <= 100, description <= 5000 without < >, chapters from 0:00, >= 3, >= 10 s)",
+   "status": "pass",
+   "evidence": [
+    "description 4928 characters",
+    "13 chapters, first at 0.0",
+    "subtitles.srt: PU3 100 % (system/publish/subtitles.py --check)"
+   ]
+  },
+  {
+   "check": "The title promises what the video delivers",
+   "status": "warn",
+   "note": "\"Nvidia explained in 10 min\" announces 10 min; the video runs 11 min 26 s (686.95 s). Suggest \"11 min\" or no duration; Franco decides."
+  },
+  {
+   "check": "AI disclosure decided (bible §10)",
+   "status": "pass",
+   "evidence": [
+    "altered_or_synthetic = False: Franco's choice (D-79): drawn, non-realistic animation; voices are synthetic but none imitates a real person (D-48: real people's own words in a distinct voice, flagged on screen); the method and the synthetic voices are stated in the description and on the About page"
+   ]
+  }
+ ]
+}

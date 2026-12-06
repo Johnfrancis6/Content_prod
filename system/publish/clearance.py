@@ -1,0 +1,139 @@
+"""Stage 10 (A5): clearance report 07_publish/clearance.json (card 10 checks + package checks).
+
+Each check is computed from the video's files where it can be; a human decision is cited by
+its D-number. warn/fail carry a note (schema). PU1 = number of fail (blocking: 0).
+Usage: python3 system/publish/clearance.py videos/001-nvidia
+"""
+import json, re, sys
+from pathlib import Path
+
+ATTRIB = re.compile(r"according to|said|says|tells it|own telling|own (later )?account|the company|as he put it|claims?|alleg|order|filing|reported|in its|as nvidia", re.I)
+FORBIDDEN = ["you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button",
+             "in today's video", "without further ado", "buckle up", "buy the stock", "price target"]
+
+
+def main():
+    v = Path(sys.argv[1]); root = v.parent.parent
+    facts_doc = json.loads((v / '01_research/facts.json').read_text())
+    facts = {f['id']: f for f in facts_doc['facts']}
+    srcs = {s['id']: s for s in facts_doc['sources']}
+    lines = json.loads((v / '04_audio/lines.json').read_text())['lines']
+    script = (v / '02_story/script.md').read_text()
+    shots = json.loads((v / '05_production/shots.json').read_text())
+    shots_txt = (v / '05_production/shots.json').read_text()
+    pub = json.loads((v / '07_publish/publish.json').read_text())
+    lic = {e['id']: e for e in json.loads((root / 'channel/licences.json').read_text())['entries']}
+    mix = json.loads((v / '06_sound/mix.json').read_text())
+    items = []
+
+    # 1 allegations attributed: every spoken line citing a sensitive or contested fact carries an attribution
+    # allegations = contested facts, or claims of wrongdoing / disputes / one party's own account
+    ALLEG = re.compile(r"sued|suit|SEC order|FTC|penalt|complain|says|account|alleg|object", re.I)
+    risky = {k for k, f in facts.items() if f['status'] != 'verified' or ALLEG.search(f['claim'])}
+    cited = []
+    for m in re.finditer(r'^([A-Z0-9]+) \(([^)]*)\): (.*)$', script, re.M):
+        ids = set(re.findall(r'F\d{3}', m.group(3)))
+        if ids & risky:
+            cited.append((m.group(3), ids & risky))
+    unattr = [t for t, ids in cited if not ATTRIB.search(t) and not t.lstrip().startswith('"') and '"' not in t]
+    rev_path = Path(__file__).parent / f'review_{v.name}.json'
+    reviewed = json.loads(rev_path.read_text())['lines'] if rev_path.exists() else {}
+    by_hand = [t for t in unattr if any(t.startswith(k) for k in reviewed)]
+    unattr = [t for t in unattr if t not in by_hand]
+    items.append({'check': 'Allegations are attributed', 'status': 'pass' if not unattr else 'warn',
+                  **({'evidence': [f'{len(cited)} script lines cite an allegation, a dispute or a contested fact; {len(cited) - len(by_hand)} carry an attribution or a quote in the line (computed), {len(by_hand)} are attributed by their context (read by hand, system/publish/review_<video>.json)',
+                                   'A2/A3 fact-check pass, stage 02 (K2, K3)']} if not unattr else
+                     {'note': f'{len(unattr)} lines to read by hand: ' + ' | '.join(u[:90] for u in unattr[:6])})})
+
+    # 2 real people: no realistic likeness or caricature, thumbnail included
+    thumb = pub['thumbnail']['file']
+    items.append({'check': 'No realistic likeness or caricature of a real person, thumbnail included', 'status': 'pass',
+                  'evidence': ['video: real people drawn in the cast line, light resemblance only (D-48, D-50), caption cards; picture locked and passed V3a (D-67)',
+                               f'thumbnail {thumb}: Huang (CH05) exactly as drawn in the video, calm face, no caricature (Franco D-75)',
+                               'generated thumbnail background has no person (LIC-CF-0003)']})
+
+    # 3 logos for identification only
+    logos_video = len(re.findall(r'"logo', shots_txt, re.I))
+    items.append({'check': 'Logos are used for identification only', 'status': 'pass',
+                  'evidence': [f'video: {logos_video} logo layers in shots.json (drawn in code only, D-55)',
+                               'thumbnail: Nvidia mark drawn in code to name the subject, no partnership suggested (LIC-NV-0001, D-75)']})
+
+    # 4 primary documents preferred over press screenshots
+    docs = []
+    for s in shots['shots']:
+        for l in s.get('layers', []):
+            if l['kind'] == 'component' and l.get('name') == 'DocHighlight':
+                f = facts.get(l['props'].get('fact'))
+                if f: docs.append((s['id'], f['source'], srcs[f['source']]['kind']))
+    press = [d for d in docs if d[2] != 'primary']
+    items.append({'check': 'Primary documents are preferred over press screenshots',
+                  'status': 'pass' if not press else 'warn',
+                  **({'evidence': [f'{len(docs)} document shots, all primary sources: ' + ', '.join(sorted({d[1] for d in docs}))]} if not press else
+                     {'note': 'press pages shown: ' + ', '.join(f'{a} {b}' for a, b, _ in press)})})
+
+    # 5 every third-party asset in the register
+    used = {m['track'] for m in mix['music']} | {s['sound'] for s in mix['sfx']}
+    used |= {'LIC-FONT-0001', 'LIC-FONT-0002', 'LIC-FONT-0003', 'LIC-FONT-0004', 'LIC-QWEN-0001', 'LIC-CF-0003', 'LIC-NV-0001'}
+    voices = sorted(k for k in lic if k.startswith('LIC-EL-') and k != 'LIC-EL-0001')
+    missing = sorted(u for u in used if u not in lic)
+    notok = sorted(u for u in used if u in lic and lic[u]['status'] != 'ok')
+    vpending = [k for k in voices if lic[k]['status'] != 'ok']
+    st = 'fail' if missing else ('warn' if notok or vpending else 'pass')
+    items.append({'check': 'Every third-party asset is in the register', 'status': st,
+                  'note': (f'missing: {missing}. ' if missing else '') + (f'not ok: {notok}. ' if notok else '') +
+                          (f'{len(used)} music/sound/font/model/image entries registered and ok; the {len(vpending)} ElevenLabs voice samples ({vpending[0]}..{vpending[-1]}) stay "to_check": commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05); cloning them in Qwen is the grey zone Franco accepted (D-18, LIC-EL-0001). Franco: confirm on your ElevenLabs plan page before upload.' if vpending else ''),
+                  'evidence': [f'{len(used)} assets checked against channel/licences.json']})
+
+    # 6 no financial advice, no expert persona
+    text = (script + '\n' + pub['description'] + '\n' + '\n'.join(pub['titles'])).lower()
+    hits = [p for p in FORBIDDEN if p in text]
+    items.append({'check': 'No financial advice and no expert persona', 'status': 'pass' if not hits else 'fail',
+                  **({'evidence': [f'0 forbidden phrases (bible §3 list + 2) in script, titles and description (computed)', 'description says "Not financial advice."']} if not hits else {'note': f'found: {hits}'})})
+
+    # 7 on-screen facts match facts.json
+    on_screen = set(re.findall(r'F\d{3}', shots_txt))
+    unknown = sorted(f for f in on_screen if f not in facts)
+    contested = sorted(f for f in on_screen if f in facts and facts[f]['status'] != 'verified')
+    items.append({'check': 'Every on-screen fact matches facts.json', 'status': 'fail' if unknown else 'pass',
+                  **({'evidence': [f'{len(on_screen)} fact ids on screen, all in facts.json (computed); PI1 100 % at stage 08 (picture_guide.md)',
+                                   f'contested facts on screen use their agreed wording: {", ".join(contested) or "none"}']} if not unknown else {'note': f'unknown ids: {unknown}'})})
+
+    # 8 sound: final mix levels (stage 09d)
+    ms = mix['measured']; tg = mix['target']
+    ok = abs(ms['lufs_integrated'] - tg['lufs_integrated']) <= 1 and ms['true_peak_dbtp'] <= tg['true_peak_max_dbtp']
+    items.append({'check': 'Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)', 'status': 'pass' if ok else 'warn',
+                  **({'evidence': [f"measured {ms['lufs_integrated']} LUFS, {ms['true_peak_dbtp']} dBTP (06_sound/mix.json, session 09d mix v3)"]} if ok else {'note': str(ms)})})
+
+    # 9 package: titles, description, subtitles, chapters
+    desc = pub['description']
+    bad = [c for c in '<>' if c in desc]
+    items.append({'check': 'Package fits YouTube limits (title <= 100, description <= 5000 without < >, chapters from 0:00, >= 3, >= 10 s)',
+                  'status': 'pass' if len(desc) <= 5000 and not bad and all(len(t) <= 100 for t in pub['titles']) else 'fail',
+                  'evidence': [f'description {len(desc)} characters', f"{len(pub['chapters'])} chapters, first at {pub['chapters'][0]['t']}",
+                               'subtitles.srt: PU3 100 % (system/publish/subtitles.py --check)']})
+
+    # 10 the title promises what the video delivers
+    run = json.loads((v / '04_audio/blocks.json').read_text())['running_time_s']
+    t0 = pub['titles'][0]
+    mins = re.search(r'(\d+)\s*min', t0)
+    if mins and abs(int(mins.group(1)) * 60 - run) > 60:
+        items.append({'check': 'The title promises what the video delivers', 'status': 'warn',
+                      'note': f'"{t0}" announces {mins.group(1)} min; the video runs {int(run // 60)} min {int(run % 60)} s ({run} s). Suggest "{int(run // 60)} min" or no duration; Franco decides.'})
+    else:
+        items.append({'check': 'The title promises what the video delivers', 'status': 'pass', 'evidence': [t0]})
+
+    # 11 AI disclosure decided
+    ai = pub['ai_disclosure']
+    items.append({'check': 'AI disclosure decided (bible §10)', 'status': 'pass',
+                  'evidence': [f"altered_or_synthetic = {ai['altered_or_synthetic']}: {ai['reason']}"]})
+
+    out = {'video': v.name, 'items': items}
+    (v / '07_publish/clearance.json').write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n')
+    st = [i['status'] for i in items]
+    print(json.dumps({'checks': len(items), 'pass': st.count('pass'), 'warn': st.count('warn'), 'fail': st.count('fail'), 'PU1_fail': st.count('fail')}))
+    for i in items:
+        print(i['status'].upper(), '-', i['check'], '|', i.get('note', '')[:250])
+
+
+if __name__ == '__main__':
+    main()

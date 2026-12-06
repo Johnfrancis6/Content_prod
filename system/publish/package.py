@@ -1,7 +1,7 @@
 """Stage 10 (A5): chapters, description with the numbered source sheet, PU2.
 
 Chapters = first block start of each script section (04_audio/blocks.json),
-titles from 07_publish/package_input.json. Sources = every source behind a
+titles from system/publish/input_<video>.json. Sources = every source behind a
 fact id cited in 02_story/script.md or 05_production/shots.json.
 Usage: python3 system/publish/package.py videos/001-nvidia
 Writes 07_publish/description.txt and prints chapters + PU2 as JSON.
@@ -17,7 +17,7 @@ def mmss(t):
 
 def main():
     v = Path(sys.argv[1])
-    inp = json.loads((v / '07_publish/package_input.json').read_text())
+    inp = json.loads((Path(__file__).parent / f'input_{v.name}.json').read_text())
     facts = json.loads((v / '01_research/facts.json').read_text())
     by_id = {f['id']: f for f in facts['facts']}
     srcs = {s['id']: s for s in facts['sources']}
