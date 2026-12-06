@@ -17,3 +17,5 @@ Profile picture v2 (Franco, 2026-12-06): smiling; body at the charter's proporti
 Profile picture v3 (Franco, 2026-12-06, new pose): he holds the dime up in front of him and looks at it; both lenses normal; the arm is a thin black twig with a small hand. Smile, jacket and tie, one strand of hair kept.
 
 No third-party asset: the drawing is original code.
+
+v2 (Franco, 2026-12-06): profile picture on a **white** background; banner = **black background with the word SUBSCRIBE only** (Caveat Brush, white, inside the safe area).

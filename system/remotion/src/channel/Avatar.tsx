@@ -1,7 +1,7 @@
 // Channel profile picture (Franco, 2026-12-06): a young "nerdy student", black hair with a
 // cowlick, round glasses (one lens hidden by a reflection with a small dime, the other clear),
 // holding the dime up and looking at it (Franco v3: both lenses normal, the arm a thin black twig, small hand), smiling and curious, tweed jacket, shirt and tie, body at the charter's proportions,
-// one strand of hair (Franco v2, 2026-12-06), Lamp palette (dark + amber).
+// one strand of hair (Franco v2, 2026-12-06); white background (Franco v4, 2026-12-06).
 // Drawn in the cast's grammar (D-30, D-41): black #141414 clean line, white face, dot eyes,
 // expressive brows. 800x800, read in a 98 px circle: everything sits inside the circle.
 import React from 'react';
@@ -27,8 +27,7 @@ export const AvatarArt: React.FC<{bg?: boolean}> = ({bg = true}) => {
         </radialGradient>
         <clipPath id="head"><ellipse cx={cx} cy={cy} rx={168} ry={162} /></clipPath>
       </defs>
-      {bg && <rect width={800} height={800} fill="#120e0b" />}
-      {bg && <rect width={800} height={800} fill="url(#lamp)" />}
+      {bg && <rect width={800} height={800} fill="#ffffff" />}
 
       {/* body at the charter's proportions (cast v2: body width 0.92 x head width = 309 px):
           tweed jacket, white shirt collar, burgundy tie, like a university student */}
@@ -92,7 +91,7 @@ export const AvatarArt: React.FC<{bg?: boolean}> = ({bg = true}) => {
 };
 
 export const Avatar: React.FC<AvatarProps> = ({variant}) => (
-  <AbsoluteFill style={{background: variant === 'circle' ? 'transparent' : '#120e0b'}}>
+  <AbsoluteFill style={{background: variant === 'circle' ? 'transparent' : '#ffffff'}}>
     <svg viewBox="0 0 800 800" width={800} height={800}>
       {variant === 'circle' ? (
         <g>
