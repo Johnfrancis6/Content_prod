@@ -191,7 +191,7 @@ export const MoneyFlow: React.FC<{t: number; f: number; from: string; to: string
     <g transform={`translate(${p[0]} ${p[1]})`}>
       <Ink d={handRect(-170, -140, 340, 280, s.wobble, seed)} fill={mix(s.wall, '#ffffff', 0.55)} />
       {[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => <rect key={`${r}${c}`} x={-130 + c * 66} y={-100 + r * 62} width={40} height={36} fill={s.window} stroke={s.ink} strokeWidth={3} />))}
-      <text x={0} y={200} textAnchor="middle" fontSize={64} fontFamily="Caveat Brush" fill={s.text}>{name}</text>
+      <text x={0} y={205} textAnchor="middle" fontSize={68} fontFamily="Caveat Brush" fill="#141414">{name}</text>
       {k > 0 && <ellipse cx={0} cy={0} rx={190 + 20 * k} ry={160 + 20 * k} fill="none" stroke="#ffb627" strokeWidth={6} opacity={k} />}
     </g>
   );
@@ -224,7 +224,7 @@ export const MoneyFlow: React.FC<{t: number; f: number; from: string; to: string
           <text x={0} y={70} textAnchor="middle" fontSize={26} fontFamily="Shantell Sans" fill="#f3ede4">{label}</text>
         </g>
       )}
-      <text x={1880} y={1050} textAnchor="end" fontSize={22} fontFamily="Shantell Sans" fill={s.text} opacity={0.8}>Source: {fact.publisher}, {fact.source}</text>
+      <text x={1880} y={1050} textAnchor="end" fontSize={22} fontFamily="Shantell Sans" fill="#141414" opacity={0.8}>Source: {fact.publisher}, {fact.source}</text>
     </g>
   );
 };

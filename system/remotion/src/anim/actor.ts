@@ -136,7 +136,7 @@ export const poseOf = (a: Actor, f: number, ctx: Ctx): {pose: Pose; joints: Join
     const w = line!.words.find((x) => t >= x.s - 0.03 && t <= x.e + 0.02);
     const inWord = w ? 1 : 0.15;
     const jitter = 0.85 + 0.15 * Math.sin(f * 1.7 + sd);
-    p.open = clamp(amp * inWord * jitter * 1.1, 0, 1);
+    p.open = clamp(Math.pow(amp, 0.8) * inWord * jitter * 1.45, 0, 1);
     p.round = w ? voweliness(w.w) * clamp(p.open * 2, 0, 1) : 0;
     // head moves a little with the voice
     p.nod += (ctx.voice.amp[f] ?? 0) * 3 - (ctx.voice.amp[f - 3] ?? 0) * 1.5;

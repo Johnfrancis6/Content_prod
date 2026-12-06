@@ -131,8 +131,8 @@ shot("SH04.01.01", "B04.01", "B04.01", "L04.01.03", "wide", cam([1040, 560, 1.0]
 shot("SH04.01.02", "B04.01", "L04.01.03", "L04.01.04", "medium", cam([800, 500, 1.75], [800, 500, 1.85], "slow push-in", "the answer nobody wants"), chars("CH01"))
 shot("SH04.01.03", "B04.01", "L04.01.04", "L04.01.05", "over-the-shoulder", cam([1270, 520, 1.75], [1265, 520, 1.82], "hold", "the question lands on CH11's face"), chars("CH11"),
      fg={"actor": "CH01", "x": 330, "ground": 1500, "scale": 1.45})
-shot("SH04.01.04", "B04.01", "L04.01.05", "L04.01.06", "close-up", cam([772, 440, 2.6], [772, 445, 2.75], "slow push-in", "'I don't know' on her face"), chars("CH01"))
-shot("SH04.01.05", "B04.01", "L04.01.06", "B04.01:end", "medium", cam([1040, 590, 1.32], [1040, 600, 1.42], "slow push-in", "the sheet pushed back: the deadline"), chars("CH01", "CH11"))
+shot("SH04.01.04", "B04.01", "L04.01.05", "L04.01.06:better", "close-up", cam([772, 440, 2.6], [772, 445, 2.75], "slow push-in", "'I don't know' on her face"), chars("CH01"))
+shot("SH04.01.05", "B04.01", "L04.01.06:better", "B04.01:end", "medium", cam([1040, 590, 1.32], [1040, 600, 1.42], "slow push-in", "the sheet pushed back: the deadline"), chars("CH01", "CH11"))
 
 # ---------------- B04.02 the filing ----------------
 scene("B04.02", "meeting", lamp="dim",
@@ -246,7 +246,7 @@ shot("SH06.01.02", "B06.01", "L06.01.02", "B06.01:end", "insert", cam([960, 540,
 
 # ---------------- B06.02 the empty stage ----------------
 scene("B06.02", "stage", items=[{"kind": "spot", "t": T("B06.02")}, {"kind": "screen-draw", "t": T("L06.02.02:drawing")}],
-      cast=[actor(f"CH14{k}", "CH14 audience", x, 0, [A("lean", "L06.02.01:GeForce", amount=7 * (1 if x < 960 else -1), d=200, hold=True)], cast="CH14", back=True, silent=True, ground=1240, scale=0.95)
+      cast=[actor(f"CH14{k}", "CH14 audience", x, 0, [A("lean", "L06.02.01:GeForce", amount=7 * (1 if x < 960 else -1), d=200, hold=True)], cast="CH14", back=True, silent=True, ground=1530, scale=0.78)
             for k, x in zip("abcde", [180, 560, 960, 1360, 1740])])
 shot("SH06.02.01", "B06.02", "B06.02", "L06.02.02", "wide", cam([960, 520, 1.0], [960, 480, 1.14], "slow push-in", "a card turns in the light: a new kind of chip"), [{"kind": "component", "name": "StageCard"}])
 shot("SH06.02.02", "B06.02", "L06.02.02", "B06.02:end", "medium", cam([960, 360, 1.7], [960, 350, 1.8], "slow push-in", "a chip whose job is drawing pictures, fast"), [{"kind": "component", "name": "ScreenDraw"}])
@@ -276,28 +276,28 @@ shot("SH06.03.03", "B06.03", "L06.03.03", "B06.03:end", "medium", cam([1120, 500
 # ---------------- B06.04 the shop counter ----------------
 CT = 690
 scene("B06.04", "counter", recon=True, bell=T("B06.04"),
-      furniture=[{"kind": "counter", "x0": 900, "x1": 1520, "top": CT}],
+      furniture=[{"kind": "counter", "x0": 960, "x1": 1560, "top": CT}],
       cast=[
-          actor("CH02", "1999 gamer", 830, 0.65, [
-              A("reach", "B06.04-0.2", at=[960, CT - 6], d=14, hand="R"),
+          actor("CH02", "1999 gamer", 880, 0.65, [
+              A("reach", "B06.04-0.2", at=[1000, CT - 6], d=14, hand="R"),
               A("shrug", "L06.04.02:Not", d=28),
               A("face", "L06.04.02:tonight", set="raised", amount=0.6, d=40),
-              A("reach", "L06.04.03:Enjoy", at=[975, CT - 30], d=40, hand="R", hold=True),
+              A("reach", "L06.04.03:Enjoy", at=[1000, CT - 30], d=40, hand="R", hold=True),
               A("carry", "L06.04.04", d=200, hand="R", hold=True),
               A("walk", "L06.04.04:back", to=120, tw=-0.7, d=96),
           ]),
-          actor("CH17", "1999–2008", 1150, -0.7, [
-              A("reach", "L06.04.01", at=[962, CT - 6], d=10, hand="L", hold=True),
+          actor("CH17", "1999–2008", 1120, -0.7, [
+              A("reach", "L06.04.01", at=[1002, CT - 6], d=10, hand="L", hold=True),
               A("carry", "L06.04.01+0.45", d=60, hand="L"),
               A("look-down", "L06.04.01+0.5", d=30),
               A("face", "L06.04.01:Do", set="skeptic", amount=0.4, d=50),
-              A("reach", "L06.04.03", at=[975, CT - 30], d=40, hand="L"),
+              A("reach", "L06.04.03", at=[1000, CT - 30], d=40, hand="L"),
               A("face", "L06.04.03:last", set="raised", amount=0.7, d=50),
           ], behind="counter"),
       ],
       props=[{"id": "box", "kind": "box", "keys": [
           {"t": T("B06.04-1"), "by": "CH02:R"},
-          {"t": T("B06.04+0.25"), "x": 960, "y": CT},
+          {"t": T("B06.04+0.25"), "x": 1000, "y": CT},
           {"t": T("L06.04.01+0.3"), "by": "CH17:L"},
           {"t": T("L06.04.03:Enjoy+0.2"), "by": "CH02:R"},
       ]}])

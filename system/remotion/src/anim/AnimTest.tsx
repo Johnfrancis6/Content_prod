@@ -162,8 +162,8 @@ export const AnimTest: React.FC = () => {
   });
 
   const furniture: Furniture[] = [...(sc.furniture ?? []), ...(sc.set === 'workshop' ? [{kind: 'bench'}] : [])];
-  const inBack = posed.filter((p) => (p.a.spec as any).behind === 'counter');
-  const inFront = posed.filter((p) => (p.a.spec as any).behind !== 'counter' && !p.a.spec.back);
+  const inBack = posed.filter((p) => (p.a.spec as any).behind === 'counter' && p.a.spec.id !== sh.fg?.actor);
+  const inFront = posed.filter((p) => (p.a.spec as any).behind !== 'counter' && !p.a.spec.back && p.a.spec.id !== sh.fg?.actor);
   const audience = posed.filter((p) => p.a.spec.back);
   const fig = (p: (typeof posed)[number]) => <Figure key={p.a.spec.id} id={`${sc.id}-${p.a.spec.id}`} pose={p.pose} j={p.joints} b={p.a.build} look={p.a.look} hairLag={p.hairLag} back={p.a.spec.back} />;
   const night = !day;
@@ -206,8 +206,8 @@ export const AnimTest: React.FC = () => {
       const r = 140 * speaker.a.build.scale * cam.z;
       const font = 38;
       const box = placeBubble(head, r, chars, font);
-      if (vo) bubbles.push({kind: 'memory', ...box, y: 36, x: clamp(head[0] - box.w / 2, 30, 1890 - box.w), tail: [head[0] + 10, head[1] - r - 20], font, seed: 17, pop, words, keywords});
-      else bubbles.push({kind: 'speech', ...box, tail: [head[0] + (head[0] < 960 ? 1 : -1) * r * 0.2, head[1] - r * 0.15], font, seed: line.id.charCodeAt(line.id.length - 1) + line.id.length, pop, words, keywords});
+      if (vo) bubbles.push({kind: 'memory', ...box, y: 110, x: 960 - box.w / 2, tail: [clamp(head[0] + 10, 80, 1840), clamp(head[1] - r - 20, 120 + box.h, 1000)], font, seed: 17, pop, words, keywords});
+      else bubbles.push({kind: 'speech', ...box, tail: [head[0] + (head[0] < 960 ? 1 : -1) * r * 0.25, head[1] - r * 1.12], font, seed: line.id.charCodeAt(line.id.length - 1) + line.id.length, pop, words, keywords});
     }
   }
   const captions = block.captions ?? [];
@@ -217,7 +217,7 @@ export const AnimTest: React.FC = () => {
     const head = toScreen(cam, p.joints.head);
     const feet = toScreen(cam, [p.pose.x, p.a.build.ground]);
     if (head[0] < 60 || head[0] > 1860) return null;
-    return {label, x: clamp(head[0], 200, 1720), y: clamp(feet[1] + 16, 120, 990)};
+    return {label, x: clamp(head[0], 200, 1720), y: clamp(feet[1] + 16, 120, 905)};
   }).filter(Boolean) as {label: string; x: number; y: number}[];
   const recon = sc.recon ? block.reconCard : null;
   const stageCaption = sc.set === 'stage' ? captions[0] : null;

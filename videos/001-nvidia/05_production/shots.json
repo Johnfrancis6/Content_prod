@@ -871,8 +871,8 @@
      "cast": "CH14",
      "look": "CH14 audience",
      "x": 180,
-     "ground": 1240,
-     "scale": 0.95,
+     "ground": 1530,
+     "scale": 0.78,
      "tw": 0,
      "actions": [
       {
@@ -891,8 +891,8 @@
      "cast": "CH14",
      "look": "CH14 audience",
      "x": 560,
-     "ground": 1240,
-     "scale": 0.95,
+     "ground": 1530,
+     "scale": 0.78,
      "tw": 0,
      "actions": [
       {
@@ -911,8 +911,8 @@
      "cast": "CH14",
      "look": "CH14 audience",
      "x": 960,
-     "ground": 1240,
-     "scale": 0.95,
+     "ground": 1530,
+     "scale": 0.78,
      "tw": 0,
      "actions": [
       {
@@ -931,8 +931,8 @@
      "cast": "CH14",
      "look": "CH14 audience",
      "x": 1360,
-     "ground": 1240,
-     "scale": 0.95,
+     "ground": 1530,
+     "scale": 0.78,
      "tw": 0,
      "actions": [
       {
@@ -951,8 +951,8 @@
      "cast": "CH14",
      "look": "CH14 audience",
      "x": 1740,
-     "ground": 1240,
-     "scale": 0.95,
+     "ground": 1530,
+     "scale": 0.78,
      "tw": 0,
      "actions": [
       {
@@ -1085,7 +1085,7 @@
      "id": "CH02",
      "cast": "CH02",
      "look": "1999 gamer",
-     "x": 830,
+     "x": 880,
      "ground": 880,
      "scale": 0.62,
      "tw": 0.65,
@@ -1093,7 +1093,7 @@
       {
        "do": "reach",
        "at": [
-        960,
+        1000,
         684
        ],
        "d": 14,
@@ -1115,7 +1115,7 @@
       {
        "do": "reach",
        "at": [
-        975,
+        1000,
         660
        ],
        "d": 40,
@@ -1143,7 +1143,7 @@
      "id": "CH17",
      "cast": "CH17",
      "look": "1999–2008",
-     "x": 1150,
+     "x": 1120,
      "ground": 880,
      "scale": 0.62,
      "tw": -0.7,
@@ -1151,7 +1151,7 @@
       {
        "do": "reach",
        "at": [
-        962,
+        1002,
         684
        ],
        "d": 10,
@@ -1180,7 +1180,7 @@
       {
        "do": "reach",
        "at": [
-        975,
+        1000,
         660
        ],
        "d": 40,
@@ -1209,7 +1209,7 @@
       },
       {
        "t": 282.098,
-       "x": 960,
+       "x": 1000,
        "y": 690
       },
       {
@@ -1229,8 +1229,8 @@
    "furniture": [
     {
      "kind": "counter",
-     "x0": 900,
-     "x1": 1520,
+     "x0": 960,
+     "x1": 1560,
      "top": 690
     }
    ]
@@ -1400,7 +1400,7 @@
    "id": "SH04.01.04",
    "block": "B04.01",
    "start": 147.155,
-   "end": 148.199,
+   "end": 148.939,
    "size": "close-up",
    "camera": {
     "move": "slow push-in",
@@ -1429,7 +1429,7 @@
   {
    "id": "SH04.01.05",
    "block": "B04.01",
-   "start": 148.199,
+   "start": 148.939,
    "end": 151.711,
    "size": "medium",
    "camera": {
