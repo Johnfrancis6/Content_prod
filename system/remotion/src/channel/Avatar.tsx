@@ -15,7 +15,7 @@ const D = 7; // detail line
 export type AvatarProps = {variant: 'full' | 'circle'};
 export const AVATAR_DEFAULT: AvatarProps = {variant: 'full'};
 
-export const AvatarArt: React.FC = () => {
+export const AvatarArt: React.FC<{bg?: boolean}> = ({bg = true}) => {
   const cx = 425, cy = 390; // head centre
   return (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -27,8 +27,8 @@ export const AvatarArt: React.FC = () => {
         </radialGradient>
         <clipPath id="head"><ellipse cx={cx} cy={cy} rx={168} ry={162} /></clipPath>
       </defs>
-      <rect width={800} height={800} fill="#120e0b" />
-      <rect width={800} height={800} fill="url(#lamp)" />
+      {bg && <rect width={800} height={800} fill="#120e0b" />}
+      {bg && <rect width={800} height={800} fill="url(#lamp)" />}
 
       {/* body at the charter's proportions (cast v2: body width 0.92 x head width = 309 px):
           tweed jacket, white shirt collar, burgundy tie, like a university student */}

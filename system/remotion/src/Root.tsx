@@ -1,6 +1,7 @@
 import React from 'react';
 import {Thumbnail} from './publish/Thumbnail';
 import {Avatar, AVATAR_DEFAULT} from './channel/Avatar';
+import {Banner} from './channel/Banner';
 import {Composition, continueRender, delayRender} from 'remotion';
 import {StyleBoardMotion, StyleBoardSheet, BOARD_FRAMES} from './boards/StyleBoard';
 import {Reference} from './boards/Reference';
@@ -40,6 +41,7 @@ export const Root: React.FC = () => (
     <Composition id="StoryReelV2" component={StoryReelV2AV} durationInFrames={REEL2_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{variant: 'A' as const}} />
     <Composition id="ChannelAvatar" component={Avatar} durationInFrames={60} fps={30} width={800} height={800} defaultProps={AVATAR_DEFAULT} />
+    <Composition id="ChannelBanner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} defaultProps={{guides: false}} />
     <Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1920} height={1080} />
   </>
 );

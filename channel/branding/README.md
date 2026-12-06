@@ -5,6 +5,9 @@ Owner: Franco (choices), drawn in code (`system/remotion/src/channel/`). Started
 | File | Use on YouTube | Size | Source |
 |---|---|---|---|
 | `profile_800.png` | Profile picture | 800 × 800 (shown as a 98 px circle) | composition `ChannelAvatar`, `src/channel/Avatar.tsx` |
+| `banner_2560x1440.png` | Banner | 2560 × 1440; name and character inside the centre 1546 × 423 (YouTube's 1235 × 338 safe area at 2048 × 1152, ×1.25) | composition `ChannelBanner`, `src/channel/Banner.tsx` |
+
+Banner v1 (Franco, 2026-12-06): name only (WHOSE DIME), plain Lamp background, the student of D-78, all in code. Specs read 2026-12-06: Google help 12950272 (safe area 1235 × 338 at the 2048 × 1152 minimum); 2560 × 1440 recommended and 6 MB max from third-party guides.
 
 Profile picture v1 (Franco's brief, 2026-12-06): a young nerdy student, black hair with a cowlick, round glasses (one lens clear, the other hidden by a reflection with a small dime), right hand scratching his head, puzzled and curious, hoodie, Lamp palette. Franco's answers: same line as the video, Lamp background, puzzled expression, hoodie + dime in the reflection.
 
