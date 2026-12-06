@@ -95,6 +95,8 @@ export type Clip = {
   fout?: number;
   hold?: boolean;
   layer?: 'body' | 'arms' | 'head' | 'face';
+  // additive: numbers are added (× weight) to the pose so far, so a nod rides on a look-down instead of fighting it
+  additive?: boolean;
   pose: (f: number) => Partial2;
 };
 
@@ -195,13 +197,19 @@ export const evaluate = (base: Pose, clips: Clip[], f: number, b: Build): Pose =
     const w = weight(c, f);
     if (w <= 0) continue;
     const q = c.pose(Math.min(f, c.hold ? Math.max(f, c.end) : f));
+    if (c.additive) {
+      const o: any = {...p};
+      for (const k of NUM_KEYS) if ((q as any)[k] !== undefined) o[k] = (p as any)[k] + (q as any)[k] * w;
+      p = o;
+      continue;
+    }
     const part: Partial<Pose> = {...q};
     // reaching: if the point is beyond the arm, the torso leans towards it (up to 28°)
     const reach = (side: 'L' | 'R', at: P2) => {
       let h = reachTarget(p, b, side, at);
       const d = Math.hypot(h[0], h[1]);
       if (d > L.upper + L.fore - 8) {
-        const extra = clamp((d - (L.upper + L.fore - 8)) * 0.22, 0, 28) * (h[0] >= 0 ? 1 : -1);
+        const extra = clamp((d - (L.upper + L.fore - 8)) * 0.18, 0, 18) * (h[0] >= 0 ? 1 : -1);
         part.lean = (part.lean ?? p.lean) + extra;
         h = reachTarget({...p, lean: part.lean}, b, side, at);
       }

@@ -332,7 +332,7 @@ export const SetBack: React.FC<SetProps> = ({kind, f, lamp, day, furniture}) => 
               <Ink d={handRect(x, 480, 160, 380, W, 95 + i)} fill={mix(s.ink, s.wall, 0.15)} />
               <Ink d={ellipsePath(x + 80, 610, 46, 46, 1.5, 97 + i)} fill={mix(s.wallShade, '#000000', 0.5)} w={s.detailW * 0.6} />
               <Ink d={ellipsePath(x + 80, 765, 60, 60, 1.5, 99 + i)} fill={mix(s.wallShade, '#000000', 0.5)} w={s.detailW * 0.6} />
-              <circle cx={x + 80} cy={765} r={20 + 3 * Math.abs(Math.sin(f / 3.1 + i))} fill={mix(s.wallShade, '#000000', 0.7)} />
+              <circle cx={x + 80} cy={765} r={21} fill={mix(s.wallShade, '#000000', 0.7)} />
             </g>
           ))}
         </g>

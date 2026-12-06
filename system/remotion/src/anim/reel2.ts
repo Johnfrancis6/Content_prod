@@ -1,0 +1,223 @@
+// Story reel v2 (session 06e, D-61, D-62): the pure logic shared by the composition `StoryReelV2` and the
+// automatic checks (`check_reel.ts`): scenes and actors from shots.json, the camera (explicit or framed by the
+// rules below), steady light, bubble placement away from faces. No React here, so a Node script can run it.
+import {REEL} from '../reel/StoryReel';
+import {FactView} from '../reel/BlockFrame';
+import {makeActor, poseOf, Actor, Voice, currentLine, ActorSpec} from './actor';
+import {solve, evaluate, standPose, P2, clamp, ease, lerp, Joints, Pose} from './rig';
+import {Furniture} from './Sets2';
+import {Action} from './actions';
+
+export const FPS = 30;
+export const W = 1920;
+export const H = 1080;
+
+export type Frame = {size: 'wide' | 'medium' | 'close-up' | 'over-the-shoulder' | 'two-shot'; on: string[]; move?: string; side?: number; pan?: [number, number]; at?: number};
+export type Shot = {id: string; block: string; scene: string; start: number; end: number; size: string; camera?: {from: number[]; to: number[]; move: string; why?: string};
+  frame?: Frame; fg?: {actor: string; x: number; ground: number; scale: number}; layers?: any[]};
+export type Scene = {id: string; block: string; start: number; end: number; set: string; cast: (ActorSpec & {actions: (Action & {t: number})[]; extraLook?: number; behind?: string})[];
+  props: {id: string; kind: string; keys: {t: number; x?: number; y?: number; by?: string}[]}[]; items: any[];
+  furniture?: Furniture[]; recon?: boolean; lamp?: string; lampKeys?: {t: number; level: number}[]; day?: boolean; dawn?: number; bench_front?: boolean; mode?: string; t_join?: number; dim?: number; bell?: number; [k: string]: any};
+export type ReelV2Data = {fps: number; excerpt: [number, number]; scenes: Scene[]; shots: Shot[]};
+export type Cam = {cx: number; cy: number; z: number};
+
+export const TONES: Record<string, string> = {};
+REEL.blocks.forEach((b) => b.lines.forEach((l) => (TONES[l.id] = l.tone)));
+export const blockOf = (id: string) => REEL.blocks.find((b) => b.id === id)!;
+export const factOf = (id: string): FactView => {
+  for (const b of REEL.blocks) for (const s of b.show) for (const f of s.facts) if (f.id === id) return f;
+  throw new Error(`fact ${id} not in the reel data`);
+};
+
+// camera easing: sine in-out (peak speed 1.57 × the mean, softer than the cubic of 06d, which peaked at 3 ×)
+export const easeSine = (t: number) => 0.5 - 0.5 * Math.cos(Math.PI * clamp(t));
+
+// ---------- framing rules (D-62) ----------
+// zoom range per size; the shot builder only names the size and who is on screen, the camera is computed here
+export const ZOOM: Record<string, [number, number]> = {
+  wide: [1.0, 1.2], 'two-shot': [1.2, 1.5], medium: [1.5, 1.9], 'over-the-shoulder': [1.5, 1.9], 'close-up': [2.3, 2.8],
+};
+export const SAFE = {x0: W * 0.05, x1: W * 0.95, y0: H * 0.05, y1: H * 0.95}; // 90 % safe area
+export const MIN_SHOT_S = 1.5;
+// how far a move travels over a shot (relative zoom), kept slow: the checks hold it under 0.12 × / s
+const MOVE_Z: Record<string, number> = {'push-in': 0.06, 'pull-back': -0.06, hold: 0.015, drift: 0.015};
+
+const LAMP_BASE: Record<string, number> = {flicker: 0.78, 'flicker-hard': 0.66, low: 0.62, dim: 0.45};
+export const LAMP_RAMP_S = 2.5;
+// D-62: no flicker. A mood is a steady level; a change is a slow ramp (2.5 s) ending at each key's time.
+// `from` = the level the light had at the end of the previous scene in the same place (light continuous across a cut)
+export const lampLevel = (sc: Scene, t: number, day: boolean, from?: number) => {
+  if (day || sc.lamp === 'off') return 0;
+  const base = LAMP_BASE[sc.lamp ?? ''] ?? 0.8;
+  const keys = [...(from !== undefined && Math.abs(from - base) > 0.01 ? [{t: sc.start + LAMP_RAMP_S, level: base, from}] : []), ...(sc.lampKeys ?? [])];
+  let lv = keys.length && (keys[0] as any).from !== undefined ? (keys[0] as any).from : base;
+  for (const k of keys) {
+    if (t >= k.t) lv = k.level;
+    else if (t > k.t - LAMP_RAMP_S) return lerp(lv, k.level, easeSine((t - (k.t - LAMP_RAMP_S)) / LAMP_RAMP_S));
+    else return lv;
+  }
+  return lv;
+};
+
+export const toScreen = (c: Cam, p: P2): P2 => [(p[0] - c.cx) * c.z + W / 2, (p[1] - c.cy) * c.z + H / 2];
+
+export type Body = {id: string; head: P2; r: number; headTop: number; eyes: number; shoulders: number; pelvis: number; knees: number; ankles: number; feet: number; x: number; facing: number; hands: P2[]; neck: number};
+export const bodyOf = (a: Actor, j: Joints, p: Pose): Body => {
+  const r = a.build.headRY * a.build.scale;
+  return {
+    id: a.spec.id, head: j.head, r, headTop: j.head[1] - r * 1.08, eyes: j.head[1] + r * 0.05, neck: j.neck[1],
+    shoulders: (j.shL[1] + j.shR[1]) / 2, pelvis: j.pelvis[1], knees: (j.kneeL[1] + j.kneeR[1]) / 2,
+    ankles: (j.ankleL[1] + j.ankleR[1]) / 2, feet: a.build.ground, x: j.head[0], facing: p.tw >= 0 ? 1 : -1, hands: [j.haL, j.haR],
+  };
+};
+
+export const makeReel = (DATA: ReelV2Data, VOICE: Voice & {frames: number}) => {
+  const X0 = DATA.excerpt[0];
+  const fr = (t: number) => Math.round((t - X0) * FPS);
+  const EXTRA_LABELS = ['CH13 staff', 'CH13 staff', 'CH13 staff'];
+  const STAFF_TINT = [{wardrobe: '#5a6a72', hair: '#6a5038', hairStyle: 'bun'}, {wardrobe: '#6b5a4a', hair: '#2a2420', hairStyle: 'short'}, {wardrobe: '#4f6475', hair: '#8a6a44', hairStyle: 'side'}];
+  const ACTORS: Record<string, Actor[]> = {};
+  DATA.scenes.forEach((sc) => {
+    ACTORS[sc.id] = sc.cast.map((c) => {
+      const a = makeActor({...c, look: c.extraLook !== undefined ? EXTRA_LABELS[c.extraLook % 3] : c.look, actions: c.actions.map((x) => ({...x, f: fr(x.t)}))});
+      if (c.extraLook !== undefined) a.look = {...a.look, ...(STAFF_TINT[c.extraLook % 3] as any), wardrobeShade: a.look.wardrobeShade, head: [{w: 0.95, h: 1.05, square: 2.2}, {w: 1.08, h: 0.95, square: 2.6}, {w: 0.92, h: 1.0, square: 2}][c.extraLook % 3]};
+      if (c.cast === 'CH14') a.look = {...a.look, faceless: true};
+      return a;
+    });
+  });
+  const sceneOf = (id: string) => DATA.scenes.find((s) => s.id === id)!;
+  const shotAt = (t: number) => DATA.shots.find((s) => t >= s.start && t < s.end) ?? DATA.shots[DATA.shots.length - 1];
+
+  // positions of the heads (pass 1) and full poses (pass 2) of a scene at frame f
+  const poseScene = (sc: Scene, f: number) => {
+    const actors = ACTORS[sc.id];
+    const positions: Record<string, P2> = {};
+    actors.forEach((a) => (positions[a.spec.id] = solve(evaluate(standPose(a.spec.x, a.spec.tw), a.clips, f, a.build), a.build).head));
+    return actors.map((a) => ({a, ...poseOf(a, f, {voice: VOICE, positions, tones: TONES})}));
+  };
+
+  // ---------- auto framing: camera from the size and the subjects' real poses ----------
+  const camCache: Record<string, {from: Cam; to: Cam}> = {};
+  const fitView = (c: Cam): Cam => {
+    // never show outside the set: the view stays inside the 1920 x 1080 world
+    const hw = W / 2 / c.z;
+    const hh = H / 2 / c.z;
+    return {z: c.z, cx: clamp(c.cx, hw, W - hw), cy: clamp(c.cy, hh, H - hh)};
+  };
+  const frameFor = (sh: Shot): {from: Cam; to: Cam} => {
+    if (camCache[sh.id]) return camCache[sh.id];
+    const fr0 = sh.frame!;
+    const sc = sceneOf(sh.scene);
+    const samples = [0, 0.25, 0.5, 0.75, 1].map((k) => fr(lerp(sh.start, sh.end - 1 / FPS, k)));
+    const bodies: Body[] = [];
+    for (const f of samples) for (const p of poseScene(sc, f)) if (fr0.on.includes(p.a.spec.id)) bodies.push(bodyOf(p.a, p.joints, p.pose));
+    if (!bodies.length) throw new Error(`shot ${sh.id}: no subject ${fr0.on} in scene ${sc.id}`);
+    const top = Math.min(...bodies.map((b) => b.headTop));
+    const x0 = Math.min(...bodies.map((b) => b.head[0] - b.r * 1.6));
+    const x1 = Math.max(...bodies.map((b) => b.head[0] + b.r * 1.6));
+    const mid = bodies[Math.floor(bodies.length / 2)];
+    const facing = fr0.side ?? (bodies.length && fr0.on.length === 1 ? mid.facing : 0);
+    const [zl, zh] = ZOOM[fr0.size] ?? [1, 1.2];
+    let c: Cam;
+    if (fr0.size === 'wide' || fr0.size === 'two-shot') {
+      // whole bodies and the floor under them, with head room
+      const bot = Math.max(...bodies.map((b) => b.feet)) + 60;
+      const t0 = top - 50;
+      const z = clamp(Math.min((H * 0.9) / (bot - t0), (W * 0.86) / (x1 - x0 + 200)), zl, zh);
+      c = {z, cx: (x0 + x1) / 2, cy: (t0 + bot) / 2};
+      if (fr0.size === 'two-shot') c.cy = (t0 + Math.max(...bodies.map((b) => b.pelvis))) / 2 + 40 / z;
+    } else if (fr0.size === 'close-up') {
+      // head and shoulders, the eyes near the upper third
+      const eyes = mid.eyes;
+      const sh2 = Math.max(...bodies.map((b) => b.shoulders));
+      const z = clamp((H * 0.86 - H * 0.36) / (sh2 + mid.r * 0.9 - eyes), zl, zh);
+      c = {z, cx: mid.head[0] + (facing * W * 0.1) / z, cy: eyes + (H * 0.5 - H * 0.36) / z};
+    } else {
+      // medium / over-the-shoulder: from the waist up, head room ≈ 10 %
+      const pel = Math.max(...bodies.map((b) => b.pelvis));
+      const z = clamp((H * 1.04 - H * 0.1) / (pel - top), zl, zh);
+      const cx = fr0.on.length > 1 ? (x0 + x1) / 2 : mid.head[0] + (facing * W * 0.12) / z;
+      c = {z, cx, cy: top + (H * 0.5 - H * 0.1) / z};
+      if (fr0.size === 'over-the-shoulder') c.cx = mid.head[0] + ((sh.fg && sh.fg.x > W / 2 ? 1 : -1) * W * 0.16) / z;
+    }
+    const mv = fr0.move ?? 'push-in';
+    const dz = MOVE_Z[mv] ?? 0;
+    let from: Cam = fitView(c);
+    let to: Cam = fitView({...c, z: c.z * (1 + Math.abs(dz))});
+    if (dz < 0) [from, to] = [to, from];
+    if (fr0.pan) {
+      from = fitView({...from, cx: fr0.pan[0]});
+      to = fitView({...to, cx: fr0.pan[1]});
+    }
+    if (fr0.at !== undefined) {
+      from = fitView({...from, cy: from.cy + fr0.at});
+      to = fitView({...to, cy: to.cy + fr0.at});
+    }
+    return (camCache[sh.id] = {from, to});
+  };
+  const camAt = (sh: Shot, t: number): Cam => {
+    const k = easeSine((t - sh.start) / Math.max(sh.end - sh.start, 0.1));
+    let a: Cam;
+    let b: Cam;
+    if (sh.frame) ({from: a, to: b} = frameFor(sh));
+    else {
+      const [x0, y0, z0] = sh.camera!.from;
+      const [x1, y1, z1] = sh.camera!.to;
+      a = {cx: x0, cy: y0, z: z0};
+      b = {cx: x1, cy: y1, z: z1};
+    }
+    return {cx: lerp(a.cx, b.cx, k), cy: lerp(a.cy, b.cy, k), z: lerp(a.z, b.z, k)};
+  };
+
+  // the light at time t in a scene, continuous with the previous scene when it is the same place
+  const lampAt = (sc: Scene, t: number): number => {
+    const day = !!blockOf(sc.block).palette.day;
+    const i = DATA.scenes.indexOf(sc);
+    const before = DATA.scenes.filter((s, k) => k < i && s.end <= sc.start + 0.01).sort((p, q) => q.end - p.end)[0];
+    const from = before && before.set === sc.set && Math.abs(before.end - sc.start) < 0.05 ? lampLevel(before, before.end, !!blockOf(before.block).palette.day) : undefined;
+    return lampLevel(sc, t, day, from);
+  };
+  return {DATA, VOICE, X0, fr, ACTORS, sceneOf, shotAt, poseScene, camAt, frameFor, lampAt};
+};
+export type Reel2 = ReturnType<typeof makeReel>;
+
+// ---------- bubbles: placed where they cover no face ----------
+export type Box = {x: number; y: number; w: number; h: number};
+export const overlaps = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+export const faceBox = (head: P2, r: number): Box => ({x: head[0] - r * 1.05, y: head[1] - r * 1.1, w: r * 2.1, h: r * 2.25});
+
+export const bubbleSize = (chars: number, font: number) => {
+  const w = Math.min(760, Math.max(300, chars * font * 0.5 + 90));
+  const lines = Math.ceil((chars * font * 0.52) / (w - 80));
+  return {w, h: lines * font * 1.3 + 70};
+};
+
+// candidates in order: above the head, beside it (the open side first), high on the opposite side, top centre;
+// the first that covers no face (on screen) and stays above the narration band wins
+export const placeBubble = (head: P2, r: number, chars: number, font: number, faces: Box[]): Box => {
+  const {w, h} = bubbleSize(chars, font);
+  const right = head[0] < W / 2;
+  const cands: Box[] = [
+    {x: head[0] - w / 2, y: head[1] - r * 1.15 - 50 - h, w, h},
+    {x: right ? head[0] + r * 1.2 + 50 : head[0] - r * 1.2 - 50 - w, y: head[1] - r - h * 0.35, w, h},
+    {x: right ? head[0] - r * 1.2 - 50 - w : head[0] + r * 1.2 + 50, y: head[1] - r - h * 0.35, w, h},
+    {x: right ? W - 40 - w : 40, y: 30, w, h},
+    {x: right ? 40 : W - 40 - w, y: 30, w, h},
+    {x: W / 2 - w / 2, y: 30, w, h},
+  ].map((b) => ({...b, x: clamp(b.x, 30, W - 30 - w), y: clamp(b.y, 24, 900 - h)}));
+  return cands.find((b) => !faces.some((f) => overlaps(b, f))) ?? cands[0];
+};
+
+// the speech bubble of a line on screen (same code for the picture and the checks); null for narration / no speaker
+export type Posed = {a: Actor; pose: Pose; joints: Joints}[];
+export const speechBox = (posed: Posed, cam: Cam, line: {id: string; speaker: string; words: {w: string}[]}) => {
+  const speaker = posed.find((p) => p.a.spec.cast === line.speaker && !p.a.spec.back);
+  if (line.speaker === 'NARRATOR' || !speaker) return null;
+  const chars = line.words.map((w) => w.w).join(' ').length;
+  const head = toScreen(cam, speaker.joints.head);
+  const r = speaker.a.build.headRY * speaker.a.build.scale * cam.z;
+  const faces: Box[] = posed.filter((p) => !p.a.spec.back).map((p) => faceBox(toScreen(cam, p.joints.head), p.a.build.headRY * p.a.build.scale * cam.z));
+  const vo = (speaker.a.spec.voiceover ?? []).includes(line.id);
+  const box = placeBubble(head, r, chars, 38, faces);
+  return {box: vo ? {...box, y: 110, x: W / 2 - box.w / 2} : box, head, r, vo, faces, speaker};
+};

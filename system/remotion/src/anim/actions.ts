@@ -22,21 +22,24 @@ export type Action = {
 
 export type CharState = {x: number; tw: number; seated: boolean; seat: number; scale: number};
 
-const STEP = 13; // frames per step (≈ 2.3 steps a second)
+// D-61 (session 06e): motion slowed and floored. Minimum frames for each kind of move, calibrated with check_reel
+const STEP = 18; // frames per step (≈ 1.7 steps a second; brief floor 15)
+export const MIN = {reach: 16, in: 12, out: 14, nod: 22, swing: 15, turn: 22, sit: 36, stand: 34, beat: 18};
+const atLeast = (v: number | undefined, dflt: number, floor: number) => Math.max(v ?? dflt, floor);
 
 const sideOf = (st: CharState, hand?: 'L' | 'R') => hand ?? (st.tw >= 0 ? 'R' : 'L');
 const handKey = (h: 'L' | 'R') => (h === 'L' ? 'hL' : 'hR') as 'hL' | 'hR';
 const shapeKey = (h: 'L' | 'R') => (h === 'L' ? 'handL' : 'handR') as 'handL' | 'handR';
 
 // one walk: feet planted on the floor in turn, the root follows the feet, pelvis bobs, arms swing
-const walkClip = (st: CharState, a: Action): Clip => {
+const walkClip = (st: CharState, a: Action): Clip & {T: number} => {
   const x0 = st.x;
   const x1 = a.to ?? x0;
   const D = x1 - x0;
   const dir = D >= 0 ? 1 : -1;
   const sc = st.scale;
   const n = Math.max(2, Math.ceil(Math.abs(D) / (105 * sc)) + 1);
-  const T = a.d ? a.d / n : STEP;
+  const T = Math.max(a.d ? a.d / n : STEP, 17);
   const start = a.f;
   const end = start + n * T;
   const off = (foot: 'L' | 'R') => (foot === 'L' ? -40 : 40) * sc;
@@ -55,7 +58,7 @@ const walkClip = (st: CharState, a: Action): Clip => {
   st.x = x1;
   st.tw = twTo;
   return {
-    start, end, fin: 0, hold: true, layer: 'body',
+    start, end, fin: 0, hold: true, layer: 'body', T,
     pose: (f) => {
       const t = f - start;
       const k = clamp(Math.floor(t / T), 0, n - 1);
@@ -64,22 +67,35 @@ const walkClip = (st: CharState, a: Action): Clip => {
       for (let i = 0; i < n; i++) {
         const pl = plants[i];
         if (i < k || (i === k && u >= 1) || t >= n * T) feet[pl.foot] = [pl.to, 0];
-        else if (i === k) feet[pl.foot] = [lerp(pl.from, pl.to, easeInOut(u)), -Math.sin(Math.PI * u) * 26 * sc];
+        else if (i === k) feet[pl.foot] = [lerp(pl.from, pl.to, 0.5 - 0.5 * Math.cos(Math.PI * u)), -Math.sin(Math.PI * u) * 22 * sc];
       }
       const rx = (feet.L[0] + feet.R[0]) / 2;
       const moving = t < n * T;
-      const tIn = ease(t / 8);
-      const tOut = ease((t - (n * T - 8)) / 8);
+      const tTurn = Math.max(12, 16 * Math.abs(dir * 0.9 - twFrom)); // turning round takes time
+      const tIn = ease(t / tTurn);
+      const tOut = ease((t - (n * T - 12)) / 12);
       const tw = lerp(lerp(twFrom, dir * 0.9, tIn), twTo, tOut);
       const sw = moving ? Math.sin(Math.PI * (k + u)) * (k % 2 ? -1 : 1) : 0;
       const bob = moving ? Math.sin(Math.PI * u) : 0;
       return {
         x: rx, tw, fL: [(feet.L[0] - rx) / sc, feet.L[1] / sc], fR: [(feet.R[0] - rx) / sc, feet.R[1] / sc],
-        pelvis: STAND_PELVIS - 5 + bob * 5, lean: moving ? dir * 4 * (1 - tOut) : 0,
-        hL: [sw * 34 * dir, 164], hR: [-sw * 34 * dir, 164], tilt: moving ? -dir * 1.5 * bob : 0,
+        pelvis: STAND_PELVIS - 5 + bob * 5, lean: moving ? dir * 4 * (1 - tOut) * tIn : 0, tilt: moving ? -dir * 1.5 * bob : 0,
       };
     },
   };
+};
+
+// the arms of a walk, as their own clip: it fades in and out and sits under every other arm clip, so a hand
+// that carries something keeps it (06e: in 06d the walk replaced the arms in one frame)
+const walkArms = (w: Clip): Clip => {
+  const T = (w as any).T as number;
+  return {start: w.start, end: w.end, fin: 12, fout: 14, layer: 'arms', pose: (f) => {
+    const t = f - w.start;
+    const k = Math.floor(t / T);
+    const u = clamp((t - k * T) / T);
+    const sw = t < w.end - w.start ? Math.sin(Math.PI * (k + u)) * (k % 2 ? -1 : 1) : 0;
+    return {hL: [sw * 30, 164], hR: [-sw * 30, 164]};
+  }};
 };
 
 const SEATED = (st: CharState): Partial2 => {
@@ -95,19 +111,22 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
     const f = a.f;
     const dir = st.tw >= 0 ? 1 : -1;
     switch (a.do) {
-      case 'walk':
-        clips.push(walkClip(st, a));
+      case 'walk': {
+        const w = walkClip(st, a);
+        clips.push(w);
+        clips.unshift(walkArms(w));
         break;
+      }
       case 'turn': {
         const from = st.tw;
         const to = a.tw ?? -from;
-        const d = a.d ?? 12;
+        const d = atLeast(a.d, MIN.turn, MIN.turn);
         st.tw = to;
         clips.push({start: f, end: f + d, fin: 0, hold: true, layer: 'body', pose: (g) => ({tw: lerp(from, to, easeInOut((g - f) / d)), pelvis: STAND_PELVIS - 4 * Math.sin(Math.PI * clamp((g - f) / d))})});
         break;
       }
       case 'sit': {
-        const d = a.d ?? 26;
+        const d = atLeast(a.d, MIN.sit, MIN.sit);
         const seat = a.seat ?? 112;
         st.seat = seat;
         st.seated = true;
@@ -122,7 +141,7 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
         break;
       }
       case 'stand': {
-        const d = a.d ?? 24;
+        const d = atLeast(a.d, MIN.stand, MIN.stand);
         const seat = st.seat;
         const from = SEATED(st);
         st.seated = false;
@@ -139,7 +158,7 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
         const h = sideOf(st, a.hand);
         const d = a.d ?? 24;
         const at = a.at!;
-        clips.push({start: f, end: f + d, fin: a.amount ?? 10, fout: 12, hold: !!a.hold, layer: 'arms',
+        clips.push({start: f, end: f + d, fin: Math.max(a.amount ?? MIN.reach, MIN.reach), fout: MIN.out + 2, hold: !!a.hold, layer: 'arms',
           pose: () => ({[h === 'L' ? 'reachL' : 'reachR']: at, [shapeKey(h)]: (a.shape as any) ?? 'hold', lean: (a.hold ? 0 : 0)} as Partial2)});
         break;
       }
@@ -147,74 +166,76 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
         // hold an object in front of the chest
         const h = sideOf(st, a.hand);
         const d = a.d ?? 30;
-        clips.push({start: f, end: f + d, fin: 10, fout: 12, hold: !!a.hold, layer: 'arms', pose: () => ({[handKey(h)]: [dir * 46 * (h === 'R' ? 1 : 0.4), 92], [shapeKey(h)]: 'hold'} as Partial2)});
+        clips.push({start: f, end: f + d, fin: MIN.reach, fout: MIN.out + 2, hold: !!a.hold, layer: 'arms', pose: () => ({[handKey(h)]: [dir * 46 * (h === 'R' ? 1 : 0.4), 92], [shapeKey(h)]: 'hold'} as Partial2)});
         break;
       }
       case 'point': {
         const h = sideOf(st, a.hand);
         const d = a.d ?? 30;
-        clips.push({start: f, end: f + d, fin: 7, fout: 12, layer: 'arms', pose: () => ({[h === 'L' ? 'pointL' : 'pointR']: a.at!, [shapeKey(h)]: 'point', lean: dir * 3} as Partial2)});
+        clips.push({start: f, end: f + d, fin: MIN.in + 2, fout: MIN.out, layer: 'arms', pose: () => ({[h === 'L' ? 'pointL' : 'pointR']: a.at!, [shapeKey(h)]: 'point', lean: dir * 3} as Partial2)});
         break;
       }
       case 'cross':
-        clips.push({start: f, end: f + (a.d ?? 60), fin: 12, fout: 14, hold: !!a.hold, layer: 'arms', pose: () => ({hR: [-112, 62], hL: [112, 70], handL: 'fist', handR: 'fist'})});
+        clips.push({start: f, end: f + (a.d ?? 60), fin: MIN.in + 4, fout: MIN.out + 2, hold: !!a.hold, layer: 'arms', pose: () => ({hR: [-112, 62], hL: [112, 70], handL: 'fist', handR: 'fist'})});
         break;
       case 'chin': {
         const h = sideOf(st, a.hand);
-        clips.push({start: f, end: f + (a.d ?? 50), fin: 12, fout: 14, layer: 'arms', pose: () => ({[handKey(h)]: [h === 'R' ? -86 : 86, -112], [shapeKey(h)]: 'fist', tilt: (h === 'R' ? -1 : 1) * 3} as Partial2)});
+        clips.push({start: f, end: f + (a.d ?? 50), fin: MIN.in + 4, fout: MIN.out + 2, layer: 'arms', pose: () => ({[handKey(h)]: [h === 'R' ? -86 : 86, -112], [shapeKey(h)]: 'fist', tilt: (h === 'R' ? -1 : 1) * 3} as Partial2)});
         break;
       }
       case 'shrug': {
-        const d = a.d ?? 26;
-        clips.push({start: f, end: f + d, fin: 8, fout: 12, layer: 'arms', pose: (g) => {
+        const d = atLeast(a.d, 34, 30);
+        clips.push({start: f, end: f + d, fin: MIN.in, fout: MIN.out, layer: 'arms', pose: (g) => {
           const u = clamp((g - f) / d);
-          const up = Math.sin(Math.PI * Math.min(1, u * 1.4));
-          return {hL: [-96, 70 - 20 * up], hR: [96, 70 - 20 * up], handL: 'open', handR: 'open', tilt: dir * 5 * up, nod: -6 * up, pelvis: STAND_PELVIS + 0};
+          const up = Math.sin(Math.PI * Math.min(1, u * 1.2));
+          return {hL: [-90, 74 - 16 * up], hR: [90, 74 - 16 * up], handL: 'open', handR: 'open', tilt: dir * 4 * up, nod: -4 * up};
         }});
         break;
       }
       case 'open': {
         // palm up towards the listener
         const h = sideOf(st, a.hand);
-        const d = a.d ?? 30;
-        clips.push({start: f, end: f + d, fin: 8, fout: 12, layer: 'arms', pose: (g) => ({[handKey(h)]: [dir * (86 + 8 * easeBack((g - f) / 10)), 66], [shapeKey(h)]: 'open', lean: dir * 2} as Partial2)});
+        const d = atLeast(a.d, 32, 24);
+        clips.push({start: f, end: f + d, fin: MIN.in, fout: MIN.out, layer: 'arms', pose: (g) => ({[handKey(h)]: [dir * (86 + 3 * easeBack((g - f) / 16, 0.8)), 66], [shapeKey(h)]: 'open', lean: dir * 2} as Partial2)});
         break;
       }
       case 'beat': {
         // a short emphatic hand on a stressed word (keyword, figure)
         const h = sideOf(st, a.hand);
-        const d = a.d ?? 14;
-        clips.push({start: f - 4, end: f + d, fin: 4, fout: 10, layer: 'arms', pose: (g) => {
-          const u = clamp((g - f + 4) / (d + 4));
-          return {[handKey(h)]: [dir * 64, 92 - 34 * Math.sin(Math.PI * u)], [shapeKey(h)]: (a.shape as any) ?? 'open', nod: 5 * Math.sin(Math.PI * u)} as Partial2;
+        // the hand rises before the word and lands on it (lead-in 8 frames), softer than 06d
+        const d = atLeast(a.d, MIN.beat, MIN.beat);
+        clips.push({start: f - 8, end: f + d, fin: 10, fout: MIN.out, layer: 'arms', pose: (g) => {
+          const u = clamp((g - f + 8) / (d + 8));
+          return {[handKey(h)]: [dir * 64, 94 - 22 * Math.sin(Math.PI * u)], [shapeKey(h)]: (a.shape as any) ?? 'open', nod: 3 * Math.sin(Math.PI * u)} as Partial2;
         }});
         break;
       }
       case 'nod': {
-        const d = a.d ?? 22;
         const n = a.n ?? 1;
-        const amt = a.amount ?? 12;
-        clips.push({start: f, end: f + d, fin: 3, fout: 6, layer: 'head', pose: (g) => ({nod: amt * Math.sin(Math.PI * n * clamp((g - f) / d)) ** 2})});
+        const d = Math.max(a.d ?? 26 * n, MIN.nod * n);
+        const amt = Math.min(a.amount ?? 10, 11);
+        clips.push({start: f, end: f + d, fin: 4, fout: 8, layer: 'head', additive: true, pose: (g) => ({nod: amt * Math.sin(Math.PI * n * clamp((g - f) / d)) ** 2})});
         break;
       }
       case 'shake': {
-        const d = a.d ?? 26;
-        const n = a.n ?? 2;
-        clips.push({start: f, end: f + d, fin: 4, fout: 6, layer: 'head', pose: (g) => ({turn: 0.32 * Math.sin(2 * Math.PI * n * clamp((g - f) / d)) * (1 - clamp((g - f) / d) * 0.5)})});
+        // one cycle = two swings of ≥ MIN.swing frames each (≈ 0.5 s)
+        const n = a.n ?? 1;
+        const d = Math.max(a.d ?? 2 * MIN.swing * n, 2 * MIN.swing * n);
+        clips.push({start: f, end: f + d, fin: 6, fout: 8, layer: 'head', additive: true, pose: (g) => ({turn: 0.24 * Math.sin(2 * Math.PI * n * clamp((g - f) / d)) * (1 - clamp((g - f) / d) * 0.5)})});
         break;
       }
       case 'lean': {
         const d = a.d ?? 40;
-        clips.push({start: f, end: f + d, fin: 14, fout: 16, hold: !!a.hold, layer: 'body', pose: () => ({lean: dir * (a.amount ?? 8)})});
+        clips.push({start: f, end: f + d, fin: 18, fout: 20, hold: !!a.hold, layer: 'body', pose: () => ({lean: dir * (a.amount ?? 8)})});
         break;
       }
       case 'look-down':
-        clips.push({start: f, end: f + (a.d ?? 40), fin: 10, fout: 12, layer: 'head', pose: () => ({nod: 10, ey: 0.9, tilt: dir * 2})});
+        clips.push({start: f, end: f + (a.d ?? 40), fin: 14, fout: 16, layer: 'head', pose: () => ({nod: 10, ey: 0.9, tilt: dir * 2})});
         break;
       case 'face': {
         // brows and mouth set for a while (reaction): a preset from BROWS plus a smile value
         const [bl, br] = BROWS[a.set ?? 'neutral'] ?? BROWS.neutral;
-        clips.push({start: f, end: f + (a.d ?? 45), fin: 6, fout: 12, hold: !!a.hold, layer: 'face', pose: () => ({bL: bl, bR: br, smile: a.amount ?? 0})});
+        clips.push({start: f, end: f + (a.d ?? 45), fin: 10, fout: 14, hold: !!a.hold, layer: 'face', pose: () => ({bL: bl, bR: br, smile: a.amount ?? 0})});
         break;
       }
       case 'enter':
@@ -226,8 +247,8 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
       case 'drink': {
         // cup to the mouth and back (hand R): the scene attaches the cup prop to the hand
         const h = sideOf(st, a.hand);
-        const d = a.d ?? 60;
-        clips.push({start: f, end: f + d, fin: 14, fout: 14, layer: 'arms', pose: (g) => {
+        const d = atLeast(a.d, 66, 60);
+        clips.push({start: f, end: f + d, fin: 16, fout: 16, layer: 'arms', pose: (g) => {
           const u = clamp((g - f) / d);
           const up = Math.sin(Math.PI * u);
           return {[handKey(h)]: [h === 'R' ? -40 : 40, -40 * up + 60 * (1 - up)], [shapeKey(h)]: 'hold', nod: -6 * up} as Partial2;

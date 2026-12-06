@@ -4,80 +4,30 @@ import {StyleCtx, Style} from '../lib/style';
 import {lookStyle} from '../lib/look';
 import {handRect, rand, smoothClosed} from '../lib/geom';
 import {REEL} from '../reel/StoryReel';
-import {FactView} from '../reel/BlockFrame';
 import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
 import voiceData from './voice_001-nvidia.json';
-import {makeActor, poseOf, Actor, Voice, currentLine, ActorSpec} from './actor';
+import {Voice, currentLine} from './actor';
 import {Figure} from './Figure';
-import {solve, evaluate, standPose, P2, clamp, ease, easeInOut, lerp} from './rig';
+import {solve, P2, clamp, ease, easeInOut, lerp} from './rig';
+import {makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, speechBox} from './reel2';
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
-import {Action} from './actions';
 
-// Animation test (session 06d, D-60): S04–S06 of 001-nvidia (2:17.3 → 5:08.3) rendered from shots.json with
-// rig v2, the action library and the table read (scratch voices, never published).
+// Story reel v2 (session 06e, D-62): the whole of 001-nvidia from shots.json with rig v2, the action library and
+// the table read (scratch voices, never published). Logic shared with the checks lives in reel2.ts.
 
-type Shot = {id: string; block: string; scene: string; start: number; end: number; size: string; camera: {from: number[]; to: number[]; move: string}; fg?: {actor: string; x: number; ground: number; scale: number}};
-type Scene = {id: string; block: string; start: number; end: number; set: string; cast: (ActorSpec & {actions: (Action & {t: number})[]; extraLook?: number})[]; props: {id: string; kind: string; keys: {t: number; x?: number; y?: number; by?: string}[]}[]; items: any[];
-  furniture?: Furniture[]; recon?: boolean; lamp?: string; day?: boolean; dawn?: number; bench_front?: boolean; mode?: string; t_join?: number; dim?: number; bell?: number};
-
-const DATA = shotsData as unknown as {fps: number; excerpt: [number, number]; scenes: Scene[]; shots: Shot[]};
-const VOICE = voiceData as unknown as Voice & {frames: number};
-const FPS = 30;
-const X0 = DATA.excerpt[0];
-export const ANIM_FRAMES = VOICE.frames;
-const fr = (t: number) => Math.round((t - X0) * FPS);
-
-const TONES: Record<string, string> = {};
-REEL.blocks.forEach((b) => b.lines.forEach((l) => (TONES[l.id] = l.tone)));
-const blockOf = (id: string) => REEL.blocks.find((b) => b.id === id)!;
-const factOf = (id: string): FactView => {
-  for (const b of REEL.blocks) for (const s of b.show) for (const f of s.facts) if (f.id === id) return f;
-  throw new Error(`fact ${id} not in the reel data`);
-};
-
-// actors are built once per scene (clips are pure functions of the frame)
-const EXTRA_LABELS = ['CH13 staff', 'CH13 staff', 'CH13 staff'];
-const STAFF_TINT = [{wardrobe: '#5a6a72', hair: '#6a5038', hairStyle: 'bun'}, {wardrobe: '#6b5a4a', hair: '#2a2420', hairStyle: 'short'}, {wardrobe: '#4f6475', hair: '#8a6a44', hairStyle: 'side'}];
-const ACTORS: Record<string, Actor[]> = {};
-DATA.scenes.forEach((sc) => {
-  ACTORS[sc.id] = sc.cast.map((c) => {
-    const a = makeActor({...c, look: c.extraLook !== undefined ? EXTRA_LABELS[c.extraLook] : c.look, actions: c.actions.map((x) => ({...x, f: fr(x.t)}))});
-    if (c.extraLook !== undefined) a.look = {...a.look, ...(STAFF_TINT[c.extraLook] as any), wardrobeShade: a.look.wardrobeShade, head: [{w: 0.95, h: 1.05, square: 2.2}, {w: 1.08, h: 0.95, square: 2.6}, {w: 0.92, h: 1.0, square: 2}][c.extraLook]};
-    if (c.cast === 'CH14') a.look = {...a.look, faceless: true};
-    return a;
-  });
-});
-
-const camAt = (sh: Shot, t: number) => {
-  const k = easeInOut((t - sh.start) / Math.max(sh.end - sh.start, 0.1));
-  const [x0, y0, z0] = sh.camera.from;
-  const [x1, y1, z1] = sh.camera.to;
-  return {cx: lerp(x0, x1, k), cy: lerp(y0, y1, k), z: lerp(z0, z1, k)};
-};
+const R = makeReel(shotsData as unknown as ReelV2Data, voiceData as unknown as Voice & {frames: number});
+const DATA = R.DATA;
+const VOICE = R.VOICE;
+const X0 = R.X0;
+const fr = R.fr;
+export const REEL2_FRAMES = VOICE.frames;
 // depth: the back moves less than the actors' plane, the front more
-const layerT = (c: {cx: number; cy: number; z: number}, k: number) => {
+const layerT = (c: Cam, k: number) => {
   const z = 1 + (c.z - 1) * k;
   const cx = 960 + (c.cx - 960) * k;
   const cy = 540 + (c.cy - 540) * k;
   return `translate(960 540) scale(${z}) translate(${-cx} ${-cy})`;
-};
-const toScreen = (c: {cx: number; cy: number; z: number}, p: P2): P2 => [(p[0] - c.cx) * c.z + 960, (p[1] - c.cy) * c.z + 540];
-
-const lampLevel = (mode: string | undefined, f: number, day: boolean) => {
-  if (day || mode === 'off') return 0;
-  const n = (k: number) => rand(Math.floor(f / k));
-  switch (mode) {
-    case 'flicker':
-      return 0.85 - (n(3) > 0.93 ? 0.45 : 0) - 0.08 * Math.sin(f / 7);
-    case 'flicker-hard':
-      return n(2) > 0.8 ? 0.15 : n(5) > 0.7 ? 0.5 : 0.75;
-    case 'low':
-      return 0.62 + 0.04 * Math.sin(f / 9);
-    case 'dim':
-      return 0.45;
-  }
-  return 0.8;
 };
 
 // ---------- bubbles (D-54: white, slightly deformed, black text, words written with the voice) ----------
@@ -109,40 +59,21 @@ const Words: React.FC<{words: {w: string; s: number}[]; t: number; keywords: str
 
 type BubbleSpec = {kind: 'speech' | 'memory' | 'narration'; x: number; y: number; w: number; h: number; tail?: P2; font: number; seed: number; pop: number};
 
-const placeBubble = (head: P2, r: number, chars: number, font: number): {x: number; y: number; w: number; h: number} => {
-  const w = Math.min(760, Math.max(300, chars * font * 0.5 + 90));
-  const lines = Math.ceil((chars * font * 0.52) / (w - 80));
-  const h = lines * font * 1.3 + 70;
-  let x = head[0] - w / 2;
-  let y = head[1] - r - 60 - h;
-  if (y < 24) {
-    const right = head[0] < 960;
-    x = right ? head[0] + r + 70 : head[0] - r - 70 - w;
-    y = head[1] - r - h * 0.3;
-  }
-  x = clamp(x, 30, 1890 - w);
-  y = clamp(y, 24, 900 - h);
-  return {x, y, w, h};
-};
-
-export const AnimTest: React.FC = () => {
+export const StoryReelV2: React.FC = () => {
   const f = useCurrentFrame();
   const t = X0 + f / FPS;
-  const sh = DATA.shots.find((s) => t >= s.start && t < s.end) ?? DATA.shots[DATA.shots.length - 1];
-  const sc = DATA.scenes.find((s) => s.id === sh.scene)!;
+  const sh = R.shotAt(t);
+  const sc = R.sceneOf(sh.scene);
   const block = blockOf(sc.block);
   const day = !!block.palette.day;
   const style: Style = lookStyle('AB', block.palette, REEL.moneyColour);
-  const lamp = lampLevel(sc.lamp, f, day);
-  const cam = camAt(sh, t);
-  const actors = ACTORS[sc.id];
+  const lamp = R.lampAt(sc, t);
+  const cam = R.camAt(sh, t);
   const voice = VOICE;
   const line = currentLine(voice, f);
 
   // pass 1: where every head is (for the eyes); pass 2: full poses with the face layers
-  const positions: Record<string, P2> = {};
-  actors.forEach((a) => (positions[a.spec.id] = solve(evaluate(standPose(a.spec.x, a.spec.tw), a.clips, f, a.build), a.build).head));
-  const posed = actors.map((a) => ({a, ...poseOf(a, f, {voice, positions, tones: TONES})}));
+  const posed = R.poseScene(sc, f);
   const byId: Record<string, (typeof posed)[number]> = {};
   posed.forEach((p) => (byId[p.a.spec.id] = p));
 
@@ -167,7 +98,7 @@ export const AnimTest: React.FC = () => {
   const audience = posed.filter((p) => p.a.spec.back);
   const fig = (p: (typeof posed)[number]) => <Figure key={p.a.spec.id} id={`${sc.id}-${p.a.spec.id}`} pose={p.pose} j={p.joints} b={p.a.build} look={p.a.look} hairLag={p.hairLag} back={p.a.spec.back} />;
   const night = !day;
-  const dawn = sc.dawn !== undefined ? 1 - ease((t - sc.dawn) / 1.0) : 0;
+  const dawn = sc.dawn !== undefined ? 1 - ease((t - sc.dawn) / 2.5) : 0; // D-62: first daylight over 2.5 s
 
   // over-the-shoulder: the foreground actor seen from behind, in screen space
   let fgEl: React.ReactNode = null;
@@ -202,11 +133,10 @@ export const AnimTest: React.FC = () => {
       const w = Math.min(1500, chars * 17 + 120);
       bubbles.push({kind: 'narration', x: 960 - w / 2, y: 1080 - 30 - (chars > 90 ? 128 : 88), w, h: chars > 90 ? 110 : 72, font: 32, seed: line.id.length * 7, pop, words, keywords});
     } else {
-      const head = toScreen(cam, speaker.joints.head);
-      const r = 140 * speaker.a.build.scale * cam.z;
+      const sb = speechBox(posed, cam, line)!;
+      const {head, r, box} = sb;
       const font = 38;
-      const box = placeBubble(head, r, chars, font);
-      if (vo) bubbles.push({kind: 'memory', ...box, y: 110, x: 960 - box.w / 2, tail: [clamp(head[0] + 10, 80, 1840), clamp(head[1] - r - 20, 120 + box.h, 1000)], font, seed: 17, pop, words, keywords});
+      if (vo) bubbles.push({kind: 'memory', ...box, tail: [clamp(head[0] + 10, 80, 1840), clamp(head[1] - r - 20, 120 + box.h, 1000)], font, seed: 17, pop, words, keywords});
       else bubbles.push({kind: 'speech', ...box, tail: [head[0] + (head[0] < 960 ? 1 : -1) * r * 0.25, head[1] - r * 1.12], font, seed: line.id.charCodeAt(line.id.length - 1) + line.id.length, pop, words, keywords});
     }
   }
@@ -313,12 +243,12 @@ export const AnimTest: React.FC = () => {
   );
 };
 
-export const AnimTestAV: React.FC = () => {
-  const audio = getStaticFiles().some((x) => x.name === 'anim/excerpt.wav');
+export const StoryReelV2AV: React.FC = () => {
+  const audio = getStaticFiles().some((x) => x.name === 'reel/table_read.wav');
   return (
     <AbsoluteFill>
-      <AnimTest />
-      {audio && <Audio src={staticFile('anim/excerpt.wav')} />}
+      <StoryReelV2 />
+      {audio && <Audio src={staticFile('reel/table_read.wav')} />}
     </AbsoluteFill>
   );
 };

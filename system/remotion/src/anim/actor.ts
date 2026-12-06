@@ -105,30 +105,46 @@ export const poseOf = (a: Actor, f: number, ctx: Ctx): {pose: Pose; joints: Join
   const line = currentLine(ctx.voice, f);
   const me = a.spec.cast;
   const speaking = line && line.speaker === me && !a.spec.silent && !(a.spec.voiceover ?? []).includes(line.id);
-  // eyes and head towards whoever speaks (or the speaker towards the listener)
+  // eyes and head towards whoever speaks (or the speaker towards the listener). D-61: the target changes at every
+  // line, so the turn is averaged over the last 0.6 s (no snap of the head at a change of speaker)
   const self = ctx.positions[a.spec.id];
-  let target: P2 | undefined;
-  if (line && line.speaker !== me) {
-    const sp = Object.entries(ctx.positions).find(([id]) => id === line.speaker || id.startsWith(line.speaker + ':'));
-    if (sp) target = sp[1];
-  } else if (speaking) {
-    const other = Object.entries(ctx.positions).find(([id]) => id !== a.spec.id && !id.startsWith('CH13') && !id.startsWith('CH14'));
-    if (other) target = other[1];
+  const lookAt = (g: number): [number, number] | null => {
+    const ln = currentLine(ctx.voice, g);
+    let target: P2 | undefined;
+    if (ln && ln.speaker !== me) {
+      const sp = Object.entries(ctx.positions).find(([id]) => id === ln.speaker || id.startsWith(ln.speaker + ':'));
+      if (sp) target = sp[1];
+    } else if (ln && ln.speaker === me) {
+      const other = Object.entries(ctx.positions).find(([id]) => id !== a.spec.id && !id.startsWith('CH13') && !id.startsWith('CH14'));
+      if (other) target = other[1];
+    }
+    if (!target || !self) return null;
+    return [clamp((target[0] - self[0]) / 500, -1, 1), clamp((target[1] - self[1]) / 400, -0.6, 0.8)];
+  };
+  let kx = 0;
+  let ky = 0;
+  let kn = 0;
+  for (let g = f - 18; g <= f; g += 2) {
+    const w = 1 - (f - g) / 22;
+    const l = lookAt(g);
+    kn += w;
+    if (l) {
+      kx += l[0] * w;
+      ky += l[1] * w;
+    }
   }
-  if (target && self) {
-    const dx = target[0] - self[0];
-    const dy = target[1] - self[1];
-    const k = clamp(dx / 500, -1, 1);
-    p.ex = lerp(p.ex, k, 0.9);
-    p.ey = lerp(p.ey, clamp(dy / 400, -0.6, 0.8), 0.6);
-    p.turn += k * 0.18;
-  }
+  kx /= kn;
+  ky /= kn;
+  const target = lookAt(f) ? true : undefined;
+  p.ex = lerp(p.ex, kx, 0.9);
+  p.ey = lerp(p.ey, ky, 0.6);
+  p.turn += kx * 0.18;
   // brows and mouth on the tone of the line
   const tone = line ? ctx.tones[line.id] ?? 'calm' : 'calm';
   if (speaking) {
     const tf = TONE_FACE[tone] ?? TONE_FACE.calm;
     const [bl, br] = BROWS[tf.brows];
-    const k = ease((t - line!.start) * 4);
+    const k = ease((t - line!.start) * 2.5) * (1 - ease((t - line!.end) * 3));
     p.bL = p.bL.map((v, i) => v + bl[i] * k) as any;
     p.bR = p.bR.map((v, i) => v + br[i] * k) as any;
     p.smile = lerp(p.smile, tf.smile, 0.7);
@@ -139,7 +155,10 @@ export const poseOf = (a: Actor, f: number, ctx: Ctx): {pose: Pose; joints: Join
     p.open = clamp(Math.pow(amp, 0.8) * inWord * jitter * 1.45, 0, 1);
     p.round = w ? voweliness(w.w) * clamp(p.open * 2, 0, 1) : 0;
     // head moves a little with the voice
-    p.nod += (ctx.voice.amp[f] ?? 0) * 3 - (ctx.voice.amp[f - 3] ?? 0) * 1.5;
+    // head moves a little with the voice (amplitude smoothed over 7 frames, so it sways, never jitters)
+    let am = 0;
+    for (let g = f - 6; g <= f; g++) am += ctx.voice.amp[g] ?? 0;
+    p.nod += (am / 7) * 2.2;
   } else if (line && line.speaker !== 'NARRATOR' && target) {
     // listening: a small reaction to the other's tone, a little late
     const react = ease((t - line.start - 0.5) * 2);

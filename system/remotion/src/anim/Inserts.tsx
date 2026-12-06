@@ -166,7 +166,7 @@ export const Standard: React.FC<{t: number; mode: 'lost' | 'joined'; tJoin?: num
       <Ink d={ellipsePath(hub[0], hub[1], 88, 88, s.wobble, 995)} fill={day ? '#ffffff' : '#f3ede4'} />
       {[0, 1, 2].map((i) => <rect key={i} x={hub[0] - 36 + i * 28} y={hub[1] - 30} width={14} height={60} rx={4} fill={s.ink} />)}
       {/* the chip: alone (lost) or plugged in (joined) */}
-      <path d={`M ${hub[0] + 88} ${hub[1]} L ${chip[0] - 90} ${chip[1]}`} stroke={join > 0.98 ? (day ? '#2b5c6b' : '#ffd9a0') : '#777'} strokeWidth={6} strokeDasharray={join > 0.98 ? '18 22' : '6 18'} strokeDashoffset={join > 0.98 ? -((f * 3) % 40) : 0} opacity={mode === 'lost' ? 0.35 + 0.2 * Math.sin(f / 12) : 0.9} />
+      <path d={`M ${hub[0] + 88} ${hub[1]} L ${chip[0] - 90} ${chip[1]}`} stroke={join > 0.98 ? (day ? '#2b5c6b' : '#ffd9a0') : '#777'} strokeWidth={6} strokeDasharray={join > 0.98 ? '18 22' : '6 18'} strokeDashoffset={join > 0.98 ? -((f * 3) % 40) : 0} opacity={mode === 'lost' ? 0.4 : 0.9} />
       <g transform={`translate(${chip[0]} ${chip[1]})`}>
         <Ink d={handRect(-90, -90, 180, 180, s.wobble, 996)} fill="#1d1d1f" />
         <Ink d={handRect(-52, -52, 104, 104, s.wobble, 997)} fill="#3a3a3f" w={s.detailW * 0.6} />
@@ -177,7 +177,7 @@ export const Standard: React.FC<{t: number; mode: 'lost' | 'joined'; tJoin?: num
           </g>
         ))}
       </g>
-      {mode === 'lost' && <rect x={1250} y={300} width={420} height={480} fill={mix(s.wall, '#000000', 0.6)} opacity={0.25 + 0.15 * ease((t % 100) / 3)} />}
+      {mode === 'lost' && <rect x={1250} y={300} width={420} height={480} fill={mix(s.wall, '#000000', 0.6)} opacity={0.3} />}
     </g>
   );
 };
@@ -259,7 +259,8 @@ export const TimelineStrip: React.FC<{t: number; events: {fact: FactView; t: num
 
 // the trade-show card turning under the spotlight; the screen behind draws pictures fast
 export const StageCard: React.FC<{t: number; f: number; tSpot: number; tDraw: number}> = ({t, f, tSpot, tDraw}) => {
-  const on = clamp((t - tSpot) / 0.5) * (0.85 + 0.15 * (t - tSpot < 0.5 ? Math.abs(Math.sin(f * 1.3)) : 1));
+  // D-62: the spotlight comes up smoothly over 1.5 s (no switch-on flicker)
+  const on = ease((t - tSpot) / 1.5);
   const ang = (f / FPS) * 0.9;
   const sx = Math.cos(ang);
   const draw = clamp((t - tDraw) / 3.2);
@@ -289,7 +290,7 @@ export const StageCard: React.FC<{t: number; f: number; tSpot: number; tDraw: nu
       </g>
       {on > 0.5 && [0, 1, 2, 3].map((i) => {
         const a = (i / 4) * Math.PI * 2 + f / 20;
-        return <path key={i} d={`M ${960 + Math.cos(a) * 200} ${600 + Math.sin(a) * 90} l 8 0`} stroke="#ffffff" strokeWidth={5} strokeLinecap="round" opacity={0.6 * Math.abs(Math.sin(f / 7 + i))} />;
+        return <path key={i} d={`M ${960 + Math.cos(a) * 200} ${600 + Math.sin(a) * 90} l 8 0`} stroke="#ffffff" strokeWidth={5} strokeLinecap="round" opacity={0.45} />;
       })}
     </g>
   );
