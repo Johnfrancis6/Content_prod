@@ -27,7 +27,7 @@ export const Floor: React.FC<{y?: number}> = ({y = FLOOR}) => {
   );
 };
 
-const Wall: React.FC = () => {
+export const Wall: React.FC = () => {
   const s = useStyle();
   return (
     <g>
@@ -38,7 +38,7 @@ const Wall: React.FC = () => {
   );
 };
 
-const Window: React.FC<{x: number; y: number; w: number; h: number; light?: string; lightK?: number; to?: number}> = ({x, y, w, h, light, lightK = 0.18, to = 1400}) => {
+export const Window: React.FC<{x: number; y: number; w: number; h: number; light?: string; lightK?: number; to?: number}> = ({x, y, w, h, light, lightK = 0.18, to = 1400}) => {
   const s = useStyle();
   const W = s.wobble;
   return (
@@ -72,7 +72,7 @@ const Clock: React.FC<{x: number; y: number; f: number; r?: number}> = ({x, y, f
   );
 };
 
-const Door: React.FC<{x: number; w?: number; open?: number}> = ({x, w = 230, open = 0}) => {
+export const Door: React.FC<{x: number; w?: number; open?: number}> = ({x, w = 230, open = 0}) => {
   const s = useStyle();
   const W = s.wobble;
   const top = 360;
@@ -87,7 +87,7 @@ const Door: React.FC<{x: number; w?: number; open?: number}> = ({x, w = 230, ope
   );
 };
 
-const Shelf: React.FC<{x: number; y: number; w: number; seed: number; items?: number}> = ({x, y, w, seed, items = 5}) => {
+export const Shelf: React.FC<{x: number; y: number; w: number; seed: number; items?: number}> = ({x, y, w, seed, items = 5}) => {
   const s = useStyle();
   const W = s.wobble;
   return (
@@ -103,7 +103,7 @@ const Shelf: React.FC<{x: number; y: number; w: number; seed: number; items?: nu
   );
 };
 
-const Lamp: React.FC<{x: number; lamp: number; low?: number; reach?: number}> = ({x, lamp, low = 220, reach = 360}) => {
+export const Lamp: React.FC<{x: number; lamp: number; low?: number; reach?: number}> = ({x, lamp, low = 220, reach = 360}) => {
   const s = useStyle();
   const id = `lampcone${x}`;
   return (

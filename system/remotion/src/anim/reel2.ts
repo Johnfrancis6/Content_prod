@@ -35,7 +35,9 @@ export const easeSine = (t: number) => 0.5 - 0.5 * Math.cos(Math.PI * clamp(t));
 // ---------- framing rules (D-62) ----------
 // zoom range per size; the shot builder only names the size and who is on screen, the camera is computed here
 export const ZOOM: Record<string, [number, number]> = {
-  wide: [1.0, 1.2], 'two-shot': [1.2, 1.5], medium: [1.5, 1.9], 'over-the-shoulder': [1.5, 1.9], 'close-up': [2.3, 2.8],
+  // calibrated in 06e: the brief's starting ranges (medium 1.5–1.9, close-up 2.3–2.8) assumed larger figures; at the
+  // wide-shot scale 0.62, "waist up" needs ≈ 2.2–2.4 and "head and shoulders" ≈ 2.8–3.1. The rule wins over the range.
+  wide: [1.0, 1.2], 'two-shot': [1.3, 1.8], medium: [1.9, 2.5], 'over-the-shoulder': [1.9, 2.5], 'close-up': [2.6, 3.2],
 };
 export const SAFE = {x0: W * 0.05, x1: W * 0.95, y0: H * 0.05, y1: H * 0.95}; // 90 % safe area
 export const MIN_SHOT_S = 1.5;
@@ -110,7 +112,7 @@ export const makeReel = (DATA: ReelV2Data, VOICE: Voice & {frames: number}) => {
     const sc = sceneOf(sh.scene);
     const samples = [0, 0.25, 0.5, 0.75, 1].map((k) => fr(lerp(sh.start, sh.end - 1 / FPS, k)));
     const bodies: Body[] = [];
-    for (const f of samples) for (const p of poseScene(sc, f)) if (fr0.on.includes(p.a.spec.id)) bodies.push(bodyOf(p.a, p.joints, p.pose));
+    for (const f of samples) for (const p of poseScene(sc, f)) if ((fr0.on.includes(p.a.spec.id) || fr0.on.includes(p.a.spec.cast)) && p.a.spec.id !== sh.fg?.actor) bodies.push(bodyOf(p.a, p.joints, p.pose));
     if (!bodies.length) throw new Error(`shot ${sh.id}: no subject ${fr0.on} in scene ${sc.id}`);
     const top = Math.min(...bodies.map((b) => b.headTop));
     const x0 = Math.min(...bodies.map((b) => b.head[0] - b.r * 1.6));
@@ -204,20 +206,30 @@ export const placeBubble = (head: P2, r: number, chars: number, font: number, fa
     {x: right ? W - 40 - w : 40, y: 30, w, h},
     {x: right ? 40 : W - 40 - w, y: 30, w, h},
     {x: W / 2 - w / 2, y: 30, w, h},
-  ].map((b) => ({...b, x: clamp(b.x, 30, W - 30 - w), y: clamp(b.y, 24, 900 - h)}));
+    {x: right ? W - 40 - w : 40, y: H - 40 - h, w, h},
+    {x: right ? 40 : W - 40 - w, y: H - 40 - h, w, h},
+  ].map((b) => ({...b, x: clamp(b.x, 30, W - 30 - w), y: clamp(b.y, 24, H - 30 - h)}));
   return cands.find((b) => !faces.some((f) => overlaps(b, f))) ?? cands[0];
 };
 
 // the speech bubble of a line on screen (same code for the picture and the checks); null for narration / no speaker
 export type Posed = {a: Actor; pose: Pose; joints: Joints}[];
-export const speechBox = (posed: Posed, cam: Cam, line: {id: string; speaker: string; words: {w: string}[]}) => {
+export const speechBox = (posed: Posed, cam: Cam, line: {id: string; speaker: string; words: {w: string}[]}, fgId?: string) => {
   const speaker = posed.find((p) => p.a.spec.cast === line.speaker && !p.a.spec.back);
   if (line.speaker === 'NARRATOR' || !speaker) return null;
   const chars = line.words.map((w) => w.w).join(' ').length;
   const head = toScreen(cam, speaker.joints.head);
   const r = speaker.a.build.headRY * speaker.a.build.scale * cam.z;
-  const faces: Box[] = posed.filter((p) => !p.a.spec.back).map((p) => faceBox(toScreen(cam, p.joints.head), p.a.build.headRY * p.a.build.scale * cam.z));
+  const faces: Box[] = posed.filter((p) => !p.a.spec.back && p.a.spec.id !== fgId).map((p) => faceBox(toScreen(cam, p.joints.head), p.a.build.headRY * p.a.build.scale * cam.z));
   const vo = (speaker.a.spec.voiceover ?? []).includes(line.id);
+  if (vo) {
+    // a memory (a real person's own words over a silent scene): wide and low, top band first, else the bottom band
+    const w = Math.min(1240, Math.max(520, chars * 32 * 0.52 + 100));
+    const h = Math.ceil((chars * 32 * 0.53) / (w - 90)) * 32 * 1.3 + 64;
+    const cands: Box[] = [{x: W / 2 - w / 2, y: 40, w, h}, {x: W / 2 - w / 2, y: H - 36 - h, w, h}, {x: 40, y: 40, w, h}, {x: W - 40 - w, y: 40, w, h}, {x: 40, y: H - 36 - h, w, h}, {x: W - 40 - w, y: H - 36 - h, w, h}];
+    const box = cands.find((b) => !faces.some((f) => overlaps(b, f))) ?? cands[0];
+    return {box, head, r, vo, faces, speaker, font: 32};
+  }
   const box = placeBubble(head, r, chars, 38, faces);
-  return {box: vo ? {...box, y: 110, x: W / 2 - box.w / 2} : box, head, r, vo, faces, speaker};
+  return {box, head, r, vo, faces, speaker, font: 38};
 };

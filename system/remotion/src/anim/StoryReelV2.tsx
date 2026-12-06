@@ -8,10 +8,15 @@ import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
 import voiceData from './voice_001-nvidia.json';
 import {Voice, currentLine} from './actor';
 import {Figure} from './Figure';
+import {CAST} from '../cast/nvidia001';
 import {solve, P2, clamp, ease, easeInOut, lerp} from './rig';
-import {makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, speechBox} from './reel2';
+import {makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, speechBox, FPS} from './reel2';
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
+import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
+
+const SET2_PROPS = ['sheet', 'cup', 'board', 'card', 'box', 'ledger-closed'];
+const AnyProp: React.FC<{kind: string; x: number; y: number; rot: number; f: number}> = (p) => (SET2_PROPS.includes(p.kind) ? <Prop {...p} /> : <Prop3 {...p} />);
 
 // Story reel v2 (session 06e, D-62): the whole of 001-nvidia from shots.json with rig v2, the action library and
 // the table read (scratch voices, never published). Logic shared with the checks lives in reel2.ts.
@@ -22,6 +27,8 @@ const VOICE = R.VOICE;
 const X0 = R.X0;
 const fr = R.fr;
 export const REEL2_FRAMES = VOICE.frames;
+// real people (D-48): a name card from the block's captions
+const REAL: Record<string, string> = Object.fromEntries(CAST.filter((c) => c.kind.startsWith('real')).map((c) => [c.id, c.name]));
 // depth: the back moves less than the actors' plane, the front more
 const layerT = (c: Cam, k: number) => {
   const z = 1 + (c.z - 1) * k;
@@ -133,22 +140,27 @@ export const StoryReelV2: React.FC = () => {
       const w = Math.min(1500, chars * 17 + 120);
       bubbles.push({kind: 'narration', x: 960 - w / 2, y: 1080 - 30 - (chars > 90 ? 128 : 88), w, h: chars > 90 ? 110 : 72, font: 32, seed: line.id.length * 7, pop, words, keywords});
     } else {
-      const sb = speechBox(posed, cam, line)!;
-      const {head, r, box} = sb;
-      const font = 38;
-      if (vo) bubbles.push({kind: 'memory', ...box, tail: [clamp(head[0] + 10, 80, 1840), clamp(head[1] - r - 20, 120 + box.h, 1000)], font, seed: 17, pop, words, keywords});
+      const sb = speechBox(posed, cam, line, sh.fg?.actor)!;
+      const {head, r, box, font} = sb;
+      if (vo) bubbles.push({kind: 'memory', ...box, tail: [clamp(head[0] + 10, 80, 1840), clamp(head[1] - r * 1.15, 40, 1040)], font, seed: 17, pop, words, keywords});
       else bubbles.push({kind: 'speech', ...box, tail: [head[0] + (head[0] < 960 ? 1 : -1) * r * 0.25, head[1] - r * 1.12], font, seed: line.id.charCodeAt(line.id.length - 1) + line.id.length, pop, words, keywords});
     }
   }
   const captions = block.captions ?? [];
-  const nameCards = posed.filter((p) => ['CH05', 'CH08'].includes(p.a.spec.cast)).map((p) => {
-    const label = captions.find((c) => c.startsWith(p.a.spec.cast === 'CH05' ? 'Jensen' : 'Shoichiro')) ?? (p.a.spec.cast === 'CH05' ? 'Jensen Huang' : null);
+  const nameCards = posed.filter((p) => REAL[p.a.spec.cast] && !p.a.spec.back).map((p) => {
+    const first = REAL[p.a.spec.cast].split(' ')[0];
+    const label = captions.find((c) => c.startsWith(first)) ?? (p.a.spec.cast === 'CH05' ? 'Jensen Huang' : null);
     if (!label) return null;
     const head = toScreen(cam, p.joints.head);
     const feet = toScreen(cam, [p.pose.x, p.a.build.ground]);
     if (head[0] < 60 || head[0] > 1860) return null;
     return {label, x: clamp(head[0], 200, 1720), y: clamp(feet[1] + 16, 120, 905)};
-  }).filter(Boolean) as {label: string; x: number; y: number}[];
+  }).filter(Boolean).map((c: any, i: number) => {
+    // 06e: a name card never touches a bubble or the narration; else it goes to the top band, under the recon card
+    const box = {x: c.x - 190, y: c.y, w: 380, h: 50};
+    const hit = bubbles.some((b) => box.x < b.x + b.w && b.x < box.x + box.w && box.y < b.y + b.h + 10 && b.y < box.y + box.h + 10);
+    return hit ? {...c, x: 230 + i * 400, y: 112} : c;
+  }) as {label: string; x: number; y: number}[];
   const recon = sc.recon ? block.reconCard : null;
   const stageCaption = sc.set === 'stage' ? captions[0] : null;
 
@@ -156,7 +168,7 @@ export const StoryReelV2: React.FC = () => {
     <StyleCtx.Provider value={style}>
       <AbsoluteFill style={{background: style.wall, overflow: 'hidden'}}>
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
-          {['standard', 'document', 'ledger', 'flow'].includes(sc.set) ? (
+          {['standard', 'document', 'ledger', 'flow', 'insert'].includes(sc.set) ? (
             <g transform={layerT(cam, 1)}>
               {sc.set === 'standard' && <Standard t={t} f={f} mode={sc.mode as any} tJoin={sc.t_join} />}
               {sc.set === 'document' && doc && <DocPage t={t} fact={factOf(doc.fact)} lines={doc.lines} highlights={doc.highlights} />}
@@ -166,21 +178,24 @@ export const StoryReelV2: React.FC = () => {
           ) : (
             <>
               <g transform={layerT(cam, 0.9)}>
-                <SetBack kind={sc.set} f={f} lamp={lamp} day={day} furniture={furniture} />
+                {SET3.includes(sc.set) ? <SetBack3 kind={sc.set} f={f} lamp={lamp} day={day} /> : <SetBack kind={sc.set} f={f} lamp={lamp} day={day} furniture={furniture} />}
               </g>
               <g transform={layerT(cam, 1)}>
-                {sc.set !== 'stage' && <Floor />}
+                {!['stage', 'keynote', ...NO_FLOOR3].includes(sc.set) && <Floor />}
                 <FurnitureBack items={furniture} />
+                <Furniture3 kind={sc.set} />
                 {sc.set === 'stage' && <StageCard t={t} f={f} tSpot={item('spot')?.t ?? 0} tDraw={item('screen-draw')?.t ?? 1e9} />}
                 {inBack.map(fig)}
                 <FurnitureFront items={furniture} />
-                {props.filter((p) => !p.pr.keys.some((k) => k.by)).map((p) => <Prop key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} />)}
+                <Furniture3 kind={sc.set} front />
+                {props.filter((p) => !p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} />)}
                 {inFront.map(fig)}
-                {props.filter((p) => p.pr.keys.some((k) => k.by)).map((p) => <Prop key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} />)}
+                {props.filter((p) => p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} />)}
                 {audience.map(fig)}
               </g>
               <g transform={layerT(cam, 1.12)}>
                 <SetFront kind={sc.set} f={f} benchFront={sc.bench_front} />
+                <SetFront3 kind={sc.set} f={f} />
               </g>
             </>
           )}
@@ -196,6 +211,9 @@ export const StoryReelV2: React.FC = () => {
           {night && !['document', 'ledger', 'standard'].includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(0.32 - lamp * 0.32, 0, 0.5)} />}
           {dawn > 0 && <rect x={0} y={0} width={1920} height={1080} fill="#0b0f12" opacity={0.7 * dawn} />}
           {counter && <Counter fact={factOf(counter.fact)} t={t} t0={counter.t0} t1={counter.t1} x={counter.pos[0]} y={counter.pos[1]} label={counter.label} />}
+          {item('sharebar') && <ShareBar t={t} {...item('sharebar')} />}
+          {item('coin') && <Coin t={t} {...item('coin')} />}
+          {item('card') && <TextCard t={t} {...item('card')} />}
           {timeline && <TimelineStrip t={t} events={timeline.events.map((e: any) => ({...e, fact: factOf(e.fact)}))} />}
           {/* bubble shapes */}
           {bubbles.map((b, i) => {
@@ -215,7 +233,7 @@ export const StoryReelV2: React.FC = () => {
                 })()}
                 {b.kind === 'memory' && b.tail && [0.35, 0.6, 0.82].map((k, j) => {
                   const px = lerp(cx, b.tail![0], k);
-                  const py = lerp(b.y + b.h, b.tail![1], k);
+                  const py = lerp(b.tail![1] < b.y ? b.y : b.y + b.h, b.tail![1], k);
                   return <ellipse key={j} cx={px} cy={py} rx={18 - j * 5} ry={14 - j * 4} fill="#fff" stroke="#000" strokeWidth={5} />;
                 })}
                 <path d={blob(b.x, b.y, b.w, b.h, b.seed)} fill="#fff" stroke="#000" strokeWidth={b.kind === 'narration' ? 5 : 6} />

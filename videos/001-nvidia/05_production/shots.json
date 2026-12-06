@@ -1,9 +1,13 @@
 {
  "video": "001-nvidia",
  "fps": 30,
- "version": "anim_test_v1",
- "scope": "animation test S04-S06 (session 06d), not the full video",
+ "version": "reel_v2",
+ "scope": "story reel v2 (session 06e), 137.3-308.3 s",
  "excerpt": [
+  0.0,
+  688.592
+ ],
+ "covered": [
   137.314,
   308.276
  ],
@@ -122,7 +126,7 @@
         1110,
         700
        ],
-       "d": 12,
+       "d": 20,
        "hand": "L",
        "t": 142.499
       },
@@ -158,13 +162,13 @@
        "d": 26,
        "hand": "L",
        "amount": 4,
-       "t": 149.099
+       "t": 149.119
       },
       {
        "do": "lean",
        "amount": 14,
        "d": 30,
-       "t": 149.099
+       "t": 149.119
       }
      ],
      "seated": true,
@@ -195,11 +199,11 @@
        "y": 702
       },
       {
-       "t": 149.099,
+       "t": 149.119,
        "by": "CH11:L"
       },
       {
-       "t": 149.949,
+       "t": 149.969,
        "x": 905,
        "y": 702
       }
@@ -436,7 +440,7 @@
      "id": "CH05",
      "cast": "CH05",
      "look": "1993–99",
-     "x": 1760,
+     "x": 1700,
      "ground": 880,
      "scale": 0.62,
      "tw": -0.6,
@@ -799,7 +803,7 @@
       {
        "row": 0,
        "text": "lost",
-       "t": 242.359,
+       "t": 242.379,
        "tone": "down"
       }
      ]
@@ -832,7 +836,7 @@
      "events": [
       {
        "fact": "F008",
-       "t": 249.55,
+       "t": 249.57,
        "label": "RIVA128"
       },
       {
@@ -880,7 +884,7 @@
        "amount": 7,
        "d": 200,
        "hold": true,
-       "t": 263.382
+       "t": 263.362
       }
      ],
      "back": true,
@@ -900,7 +904,7 @@
        "amount": 7,
        "d": 200,
        "hold": true,
-       "t": 263.382
+       "t": 263.362
       }
      ],
      "back": true,
@@ -920,7 +924,7 @@
        "amount": -7,
        "d": 200,
        "hold": true,
-       "t": 263.382
+       "t": 263.362
       }
      ],
      "back": true,
@@ -940,7 +944,7 @@
        "amount": -7,
        "d": 200,
        "hold": true,
-       "t": 263.382
+       "t": 263.362
       }
      ],
      "back": true,
@@ -960,7 +964,7 @@
        "amount": -7,
        "d": 200,
        "hold": true,
-       "t": 263.382
+       "t": 263.362
       }
      ],
      "back": true,
@@ -1175,7 +1179,7 @@
        "set": "skeptic",
        "amount": 0.4,
        "d": 50,
-       "t": 282.848
+       "t": 282.828
       },
       {
        "do": "reach",
@@ -1300,20 +1304,6 @@
    "start": 137.314,
    "end": 140.619,
    "size": "wide",
-   "camera": {
-    "move": "slow push-in",
-    "why": "the sheet lands; we enter the room",
-    "from": [
-     1040,
-     560,
-     1.0
-    ],
-    "to": [
-     1040,
-     560,
-     1.1
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1328,6 +1318,15 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH01",
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "the sheet lands; we enter the room"
+   },
    "scene": "B04.01"
   },
   {
@@ -1336,20 +1335,6 @@
    "start": 140.619,
    "end": 144.085,
    "size": "medium",
-   "camera": {
-    "move": "slow push-in",
-    "why": "the answer nobody wants",
-    "from": [
-     800,
-     500,
-     1.75
-    ],
-    "to": [
-     800,
-     500,
-     1.85
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1358,6 +1343,14 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH01"
+    ],
+    "move": "push-in",
+    "why": "the answer nobody wants"
+   },
    "scene": "B04.01"
   },
   {
@@ -1366,20 +1359,6 @@
    "start": 144.085,
    "end": 147.155,
    "size": "over-the-shoulder",
-   "camera": {
-    "move": "hold",
-    "why": "the question lands on CH11's face",
-    "from": [
-     1270,
-     520,
-     1.75
-    ],
-    "to": [
-     1265,
-     520,
-     1.82
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1394,28 +1373,22 @@
     "ground": 1500,
     "scale": 1.45
    },
+   "frame": {
+    "size": "over-the-shoulder",
+    "on": [
+     "CH11"
+    ],
+    "move": "hold",
+    "why": "the question lands on CH11's face"
+   },
    "scene": "B04.01"
   },
   {
    "id": "SH04.01.04",
    "block": "B04.01",
    "start": 147.155,
-   "end": 148.939,
+   "end": 148.959,
    "size": "close-up",
-   "camera": {
-    "move": "slow push-in",
-    "why": "'I don't know' on her face",
-    "from": [
-     772,
-     440,
-     2.6
-    ],
-    "to": [
-     772,
-     445,
-     2.75
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1424,28 +1397,22 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH01"
+    ],
+    "move": "push-in",
+    "why": "'I don't know' on her face"
+   },
    "scene": "B04.01"
   },
   {
    "id": "SH04.01.05",
    "block": "B04.01",
-   "start": 148.939,
+   "start": 148.959,
    "end": 151.711,
-   "size": "medium",
-   "camera": {
-    "move": "slow push-in",
-    "why": "the sheet pushed back: the deadline",
-    "from": [
-     1040,
-     590,
-     1.32
-    ],
-    "to": [
-     1040,
-     600,
-     1.42
-    ]
-   },
+   "size": "two-shot",
    "layers": [
     {
      "kind": "character",
@@ -1460,14 +1427,25 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH01",
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "the sheet pushed back: the deadline"
+   },
    "scene": "B04.01"
   },
   {
    "id": "SH04.02.01",
    "block": "B04.02",
    "start": 151.711,
-   "end": 153.051,
+   "end": 153.531,
    "size": "wide",
+   "layers": [],
+   "scene": "B04.02",
    "camera": {
     "move": "slow pull-back",
     "why": "the room empties: that scene was ours",
@@ -1479,18 +1457,27 @@
     "to": [
      960,
      540,
-     1.0
-    ]
-   },
-   "layers": [],
-   "scene": "B04.02"
+     1.175
+    ],
+    "capped": "zoom 1.0 → 1.175 (≤ 0.12 ×/s)"
+   }
   },
   {
    "id": "SH04.02.02",
    "block": "B04.02",
-   "start": 153.051,
+   "start": 153.531,
    "end": 160.183,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Standard",
+     "props": {
+      "mode": "lost"
+     }
+    }
+   ],
+   "scene": "B04.02b",
    "camera": {
     "move": "slow push-in",
     "why": "what a standard is, in one picture",
@@ -1504,17 +1491,7 @@
      540,
      1.06
     ]
-   },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Standard",
-     "props": {
-      "mode": "lost"
-     }
-    }
-   ],
-   "scene": "B04.02b"
+   }
   },
   {
    "id": "SH04.02.03",
@@ -1522,6 +1499,17 @@
    "start": 160.183,
    "end": 172.227,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F009"
+     }
+    }
+   ],
+   "scene": "B04.02c",
+   "source_on_screen": "F009 · SEC EDGAR, prospectus 424B4",
    "camera": {
     "move": "slow push-in",
     "why": "the filing: the highlighter draws",
@@ -1535,18 +1523,7 @@
      500,
      1.18
     ]
-   },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "DocHighlight",
-     "props": {
-      "fact": "F009"
-     }
-    }
-   ],
-   "scene": "B04.02c",
-   "source_on_screen": "F009 · SEC EDGAR, prospectus 424B4"
+   }
   },
   {
    "id": "SH04.02.04",
@@ -1554,6 +1531,18 @@
    "start": 172.227,
    "end": 182.819,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F010"
+     }
+    }
+   ],
+   "scene": "B04.02c",
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F010 · SEC EDGAR, prospectus 424B4",
    "camera": {
     "move": "slow push-in",
     "why": "the deficit counts up to the figure",
@@ -1567,19 +1556,7 @@
      580,
      1.3
     ]
-   },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Counter",
-     "props": {
-      "amount_fact": "F010"
-     }
-    }
-   ],
-   "scene": "B04.02c",
-   "hold_after_impact_s": 1.0,
-   "source_on_screen": "F010 · SEC EDGAR, prospectus 424B4"
+   }
   },
   {
    "id": "SH04.03.01",
@@ -1587,6 +1564,7 @@
    "start": 182.819,
    "end": 186.819,
    "size": "wide",
+   "layers": [],
    "camera": {
     "move": "slow pan right",
     "why": "the company goes quiet",
@@ -1601,7 +1579,6 @@
      1.18
     ]
    },
-   "layers": [],
    "scene": "B04.03"
   },
   {
@@ -1610,6 +1587,12 @@
    "start": 186.819,
    "end": 192.996,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "who could possibly help",
@@ -1624,12 +1607,6 @@
      1.25
     ]
    },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Ledger"
-    }
-   ],
    "scene": "B04.04"
   },
   {
@@ -1638,20 +1615,6 @@
    "start": 192.996,
    "end": 198.533,
    "size": "wide",
-   "camera": {
-    "move": "slow pan left with Huang",
-    "why": "he walks into a tired room",
-    "from": [
-     1060,
-     560,
-     1.12
-    ],
-    "to": [
-     960,
-     560,
-     1.12
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1666,6 +1629,15 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH05",
+     "CH13"
+    ],
+    "move": "push-in",
+    "why": "he walks into a tired room"
+   },
    "scene": "B05.01"
   },
   {
@@ -1674,20 +1646,6 @@
    "start": 198.533,
    "end": 201.04,
    "size": "medium",
-   "camera": {
-    "move": "slow push-in",
-    "why": "his own words",
-    "from": [
-     1150,
-     500,
-     1.6
-    ],
-    "to": [
-     1170,
-     495,
-     1.78
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1696,6 +1654,14 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH05"
+    ],
+    "move": "push-in",
+    "why": "his own words"
+   },
    "scene": "B05.01"
   },
   {
@@ -1704,6 +1670,7 @@
    "start": 201.04,
    "end": 204.54,
    "size": "wide",
+   "layers": [],
    "camera": {
     "move": "slow push-in",
     "why": "the wait",
@@ -1718,7 +1685,6 @@
      1.12
     ]
    },
-   "layers": [],
    "scene": "B05.02"
   },
   {
@@ -1727,20 +1693,6 @@
    "start": 204.54,
    "end": 211.008,
    "size": "wide",
-   "camera": {
-    "move": "slow push-in",
-    "why": "two men, one decision",
-    "from": [
-     970,
-     560,
-     1.04
-    ],
-    "to": [
-     970,
-     575,
-     1.12
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1755,6 +1707,15 @@
      "mouth": "closed"
     }
    ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH05",
+     "CH08"
+    ],
+    "move": "push-in",
+    "why": "two men, one decision"
+   },
    "scene": "B05.03"
   },
   {
@@ -1763,20 +1724,6 @@
    "start": 211.008,
    "end": 215.021,
    "size": "medium",
-   "camera": {
-    "move": "slow push-in",
-    "why": "Irimajiri, a hand on the cup",
-    "from": [
-     1150,
-     520,
-     1.6
-    ],
-    "to": [
-     1140,
-     525,
-     1.68
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1785,6 +1732,14 @@
      "mouth": "closed"
     }
    ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH08"
+    ],
+    "move": "push-in",
+    "why": "Irimajiri, a hand on the cup"
+   },
    "scene": "B05.03"
   },
   {
@@ -1793,20 +1748,6 @@
    "start": 215.021,
    "end": 219.441,
    "size": "over-the-shoulder",
-   "camera": {
-    "move": "slow push-in",
-    "why": "Huang's memory over the silent scene",
-    "from": [
-     760,
-     520,
-     1.6
-    ],
-    "to": [
-     760,
-     515,
-     1.7
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1821,6 +1762,14 @@
     "ground": 1520,
     "scale": 1.5
    },
+   "frame": {
+    "size": "over-the-shoulder",
+    "on": [
+     "CH05"
+    ],
+    "move": "push-in",
+    "why": "Huang's memory over the silent scene"
+   },
    "scene": "B05.03"
   },
   {
@@ -1829,20 +1778,6 @@
    "start": 219.441,
    "end": 223.709,
    "size": "close-up",
-   "camera": {
-    "move": "slow push-in",
-    "why": "what was at stake, on his face",
-    "from": [
-     700,
-     445,
-     2.5
-    ],
-    "to": [
-     700,
-     450,
-     2.7
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1851,6 +1786,14 @@
      "mouth": "closed"
     }
    ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH05"
+    ],
+    "move": "push-in",
+    "why": "what was at stake, on his face"
+   },
    "scene": "B05.03"
   },
   {
@@ -1859,20 +1802,6 @@
    "start": 223.709,
    "end": 227.581,
    "size": "close-up",
-   "camera": {
-    "move": "hold",
-    "why": "the yes: a single nod",
-    "from": [
-     1250,
-     450,
-     2.4
-    ],
-    "to": [
-     1250,
-     455,
-     2.5
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1881,6 +1810,14 @@
      "mouth": "closed"
     }
    ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH08"
+    ],
+    "move": "hold",
+    "why": "the yes: a single nod"
+   },
    "scene": "B05.03"
   },
   {
@@ -1889,20 +1826,6 @@
    "start": 227.581,
    "end": 232.229,
    "size": "wide",
-   "camera": {
-    "move": "hold",
-    "why": "the figure lands",
-    "from": [
-     970,
-     520,
-     1.0
-    ],
-    "to": [
-     970,
-     520,
-     1.05
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1925,6 +1848,15 @@
     }
    ],
    "hold_after_impact_s": 1.0,
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH05",
+     "CH08"
+    ],
+    "move": "hold",
+    "why": "the figure lands"
+   },
    "scene": "B05.03"
   },
   {
@@ -1933,20 +1865,6 @@
    "start": 232.229,
    "end": 235.59,
    "size": "wide",
-   "camera": {
-    "move": "slow push-in",
-    "why": "time cut: alone at the bench",
-    "from": [
-     1000,
-     560,
-     1.15
-    ],
-    "to": [
-     1000,
-     560,
-     1.22
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1961,6 +1879,15 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH01",
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "time cut: alone at the bench"
+   },
    "scene": "B05.04"
   },
   {
@@ -1969,20 +1896,6 @@
    "start": 235.59,
    "end": 238.203,
    "size": "medium",
-   "camera": {
-    "move": "slow push-in",
-    "why": "the turn: build what people buy",
-    "from": [
-     830,
-     500,
-     1.75
-    ],
-    "to": [
-     830,
-     500,
-     1.82
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -1991,6 +1904,14 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH01"
+    ],
+    "move": "push-in",
+    "why": "the turn: build what people buy"
+   },
    "scene": "B05.04"
   },
   {
@@ -1999,20 +1920,6 @@
    "start": 238.203,
    "end": 241.619,
    "size": "medium",
-   "camera": {
-    "move": "slow push-in",
-    "why": "the old chip put down",
-    "from": [
-     1150,
-     520,
-     1.65
-    ],
-    "to": [
-     1130,
-     520,
-     1.75
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -2021,6 +1928,14 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "the old chip put down"
+   },
    "scene": "B05.04"
   },
   {
@@ -2029,6 +1944,12 @@
    "start": 241.619,
    "end": 248.49,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "the first score",
@@ -2043,12 +1964,6 @@
      1.32
     ]
    },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Ledger"
-    }
-   ],
    "scene": "B05.05"
   },
   {
@@ -2057,6 +1972,13 @@
    "start": 248.49,
    "end": 256.883,
    "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Timeline"
+    }
+   ],
+   "source_on_screen": "F008 · SEC EDGAR, prospectus 424B4",
    "camera": {
     "move": "slow push-in",
     "why": "first daylight; the new chip on the bench",
@@ -2071,13 +1993,6 @@
      1.55
     ]
    },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Timeline"
-    }
-   ],
-   "source_on_screen": "F008 · SEC EDGAR, prospectus 424B4",
    "scene": "B06.01"
   },
   {
@@ -2086,6 +2001,16 @@
    "start": 256.883,
    "end": 261.442,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Standard",
+     "props": {
+      "mode": "joined"
+     }
+    }
+   ],
+   "scene": "B06.01b",
    "camera": {
     "move": "slow push-in",
     "why": "it learns everyone else's language",
@@ -2099,17 +2024,7 @@
      540,
      1.06
     ]
-   },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Standard",
-     "props": {
-      "mode": "joined"
-     }
-    }
-   ],
-   "scene": "B06.01b"
+   }
   },
   {
    "id": "SH06.02.01",
@@ -2117,6 +2032,12 @@
    "start": 261.442,
    "end": 267.807,
    "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "StageCard"
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "a card turns in the light: a new kind of chip",
@@ -2131,12 +2052,6 @@
      1.14
     ]
    },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "StageCard"
-    }
-   ],
    "scene": "B06.02"
   },
   {
@@ -2145,6 +2060,12 @@
    "start": 267.807,
    "end": 271.891,
    "size": "medium",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "ScreenDraw"
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "a chip whose job is drawing pictures, fast",
@@ -2159,12 +2080,6 @@
      1.8
     ]
    },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "ScreenDraw"
-    }
-   ],
    "scene": "B06.02"
   },
   {
@@ -2173,20 +2088,6 @@
    "start": 271.891,
    "end": 274.985,
    "size": "wide",
-   "camera": {
-    "move": "slow push-in",
-    "why": "the customer comes back",
-    "from": [
-     1000,
-     560,
-     1.12
-    ],
-    "to": [
-     960,
-     560,
-     1.18
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -2201,6 +2102,15 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH01",
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "the customer comes back"
+   },
    "scene": "B06.03"
   },
   {
@@ -2209,20 +2119,6 @@
    "start": 274.985,
    "end": 278.382,
    "size": "over-the-shoulder",
-   "camera": {
-    "move": "hold",
-    "why": "her answer, a small smile",
-    "from": [
-     790,
-     510,
-     1.7
-    ],
-    "to": [
-     790,
-     510,
-     1.78
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -2237,6 +2133,14 @@
     "ground": 1520,
     "scale": 1.45
    },
+   "frame": {
+    "size": "over-the-shoulder",
+    "on": [
+     "CH01"
+    ],
+    "move": "hold",
+    "why": "her answer, a small smile"
+   },
    "scene": "B06.03"
   },
   {
@@ -2245,20 +2149,6 @@
    "start": 278.382,
    "end": 281.848,
    "size": "medium",
-   "camera": {
-    "move": "slow push-in",
-    "why": "'a lot more'",
-    "from": [
-     1120,
-     500,
-     1.65
-    ],
-    "to": [
-     1110,
-     500,
-     1.75
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -2267,28 +2157,22 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "'a lot more'"
+   },
    "scene": "B06.03"
   },
   {
    "id": "SH06.04.01",
    "block": "B06.04",
    "start": 281.848,
-   "end": 282.848,
+   "end": 284.61,
    "size": "wide",
-   "camera": {
-    "move": "slow push-in",
-    "why": "a first card on the counter",
-    "from": [
-     1080,
-     560,
-     1.12
-    ],
-    "to": [
-     1080,
-     560,
-     1.18
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -2303,36 +2187,15 @@
      "mouth": "audio-driven"
     }
    ],
-   "scene": "B06.04"
-  },
-  {
-   "id": "SH06.04.02",
-   "block": "B06.04",
-   "start": 282.848,
-   "end": 284.61,
-   "size": "medium",
-   "camera": {
-    "move": "hold",
-    "why": "the clerk's eyebrow",
-    "from": [
-     1120,
-     490,
-     1.75
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH02",
+     "CH17"
     ],
-    "to": [
-     1120,
-     490,
-     1.82
-    ]
+    "move": "push-in",
+    "why": "a first card on the counter; the clerk's eyebrow"
    },
-   "layers": [
-    {
-     "kind": "character",
-     "id": "CH17",
-     "pose": "acted (see scene actions)",
-     "mouth": "audio-driven"
-    }
-   ],
    "scene": "B06.04"
   },
   {
@@ -2341,20 +2204,6 @@
    "start": 284.61,
    "end": 287.327,
    "size": "over-the-shoulder",
-   "camera": {
-    "move": "hold",
-    "why": "the buyer's shrug",
-    "from": [
-     850,
-     500,
-     1.7
-    ],
-    "to": [
-     850,
-     500,
-     1.76
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -2369,6 +2218,14 @@
     "ground": 1560,
     "scale": 1.5
    },
+   "frame": {
+    "size": "over-the-shoulder",
+    "on": [
+     "CH02"
+    ],
+    "move": "hold",
+    "why": "the buyer's shrug"
+   },
    "scene": "B06.04"
   },
   {
@@ -2377,20 +2234,6 @@
    "start": 287.327,
    "end": 291.212,
    "size": "wide",
-   "camera": {
-    "move": "slow pan left with the buyer",
-    "why": "he takes it and leaves: he'll be back",
-    "from": [
-     1000,
-     560,
-     1.12
-    ],
-    "to": [
-     700,
-     560,
-     1.12
-    ]
-   },
    "layers": [
     {
      "kind": "character",
@@ -2405,6 +2248,15 @@
      "mouth": "audio-driven"
     }
    ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH02",
+     "CH17"
+    ],
+    "move": "push-in",
+    "why": "he takes it and leaves: he'll be back"
+   },
    "scene": "B06.04"
   },
   {
@@ -2413,6 +2265,18 @@
    "start": 291.212,
    "end": 295.744,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "MoneyFlow",
+     "props": {
+      "from": "Microsoft",
+      "to": "Nvidia",
+      "amount_fact": "F017",
+      "direction": "ltr"
+     }
+    }
+   ],
    "camera": {
     "move": "slow pull-back",
     "why": "the enemy of bet one",
@@ -2427,18 +2291,6 @@
      1.0
     ]
    },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "MoneyFlow",
-     "props": {
-      "from": "Microsoft",
-      "to": "Nvidia",
-      "amount_fact": "F017",
-      "direction": "ltr"
-     }
-    }
-   ],
    "scene": "B06.05"
   },
   {
@@ -2447,6 +2299,17 @@
    "start": 295.744,
    "end": 302.051,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "MoneyFlow",
+     "props": {
+      "amount_fact": "F017"
+     }
+    }
+   ],
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F017 · SEC EDGAR, 10-K405 fiscal 2001",
    "camera": {
     "move": "slow push-in",
     "why": "the money moves left to right",
@@ -2461,17 +2324,6 @@
      1.12
     ]
    },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "MoneyFlow",
-     "props": {
-      "amount_fact": "F017"
-     }
-    }
-   ],
-   "hold_after_impact_s": 1.0,
-   "source_on_screen": "F017 · SEC EDGAR, 10-K405 fiscal 2001",
    "scene": "B06.05"
   },
   {
@@ -2480,6 +2332,13 @@
    "start": 302.051,
    "end": 304.07,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B06.05b",
    "camera": {
     "move": "slow push-in",
     "why": "bet two scored",
@@ -2493,14 +2352,7 @@
      540,
      1.3
     ]
-   },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Ledger"
-    }
-   ],
-   "scene": "B06.05b"
+   }
   },
   {
    "id": "SH06.05.04",
@@ -2508,6 +2360,13 @@
    "start": 304.07,
    "end": 308.276,
    "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B06.05b",
    "camera": {
     "move": "slow push-in",
     "why": "a shadow over the win",
@@ -2521,14 +2380,7 @@
      540,
      1.42
     ]
-   },
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Ledger"
-    }
-   ],
-   "scene": "B06.05b"
+   }
   }
  ]
 }

@@ -166,7 +166,7 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
         // hold an object in front of the chest
         const h = sideOf(st, a.hand);
         const d = a.d ?? 30;
-        clips.push({start: f, end: f + d, fin: MIN.reach, fout: MIN.out + 2, hold: !!a.hold, layer: 'arms', pose: () => ({[handKey(h)]: [dir * 46 * (h === 'R' ? 1 : 0.4), 92], [shapeKey(h)]: 'hold'} as Partial2)});
+        clips.push({start: f, end: f + d, fin: MIN.reach + 6, fout: MIN.out + 4, hold: !!a.hold, layer: 'arms', pose: () => ({[handKey(h)]: [dir * 46 * (h === 'R' ? 1 : 0.4), 92], [shapeKey(h)]: 'hold'} as Partial2)});
         break;
       }
       case 'point': {
@@ -244,6 +244,15 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
       case 'exit':
         clips.push({start: f, end: f + (a.d ?? 10), fin: 0, hold: true, layer: 'body', pose: (g) => ({alpha: 1 - clamp((g - f) / (a.d ?? 10))})});
         break;
+      case 'mop': {
+        // both hands on a mop handle, a slow sway left and right (one sway ≈ 1.8 s), the head down
+        const d = a.d ?? 150;
+        clips.push({start: f, end: f + d, fin: 16, fout: 16, layer: 'arms', pose: (g) => {
+          const sw = Math.sin(((g - f) / 54) * Math.PI * 2);
+          return {hR: [dir * (40 + 34 * sw), 120], hL: [dir * (70 + 34 * sw), 150], handL: 'hold', handR: 'hold', lean: dir * (6 + 3 * sw), nod: 6};
+        }});
+        break;
+      }
       case 'drink': {
         // cup to the mouth and back (hand R): the scene attaches the cup prop to the hand
         const h = sideOf(st, a.hand);

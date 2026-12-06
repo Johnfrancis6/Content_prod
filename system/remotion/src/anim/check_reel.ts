@@ -112,7 +112,7 @@ for (const sh of shots) {
     }
     const line = currentLine(R.VOICE, f);
     if (line) {
-      const sb = speechBox(posed, cam, line);
+      const sb = speechBox(posed, cam, line, sh.fg?.actor);
       if (sb) {
         const hits = sb.faces.filter((fc) => overlaps(sb.box, fc)).length;
         fail(sh.id, 'bubble-clear-of-faces', `${line.id} ${tag} covers ${hits} face(s)`, hits === 0);
