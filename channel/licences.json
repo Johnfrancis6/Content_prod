@@ -256,6 +256,28 @@
    "checked": "2026-12-06",
    "status": "ok",
    "notes": "session 06d; @remotion/media-utils was considered (brief) but not used: the amplitude is computed once in Python, same measure, no audio decoding in each render tab"
+  },
+  {
+   "id": "LIC-SON-0001",
+   "item": "Sonniss GameAudioGDC bundles (library terms; each sound used gets its own LIC-SON-nnnn entry)",
+   "kind": "sfx",
+   "source": "sonniss.com/gameaudiogdc (downloaded by Franco: site refuses the container)",
+   "licence": "Sonniss GDC Bundle License v2.0 (effective 2026-08-27): personal and commercial use, no attribution, monetized YouTube listed in the FAQ; no redistribution as sound effects; no AI/ML training",
+   "url": "https://sonniss.com/gdc-bundle-license/",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-68"
+  },
+  {
+   "id": "LIC-PIX-0001",
+   "item": "Pixabay sound effects (library terms; each sound used gets its own LIC-PIX-nnnn entry)",
+   "kind": "sfx",
+   "source": "pixabay.com/sound-effects (downloaded by Franco: site refuses the container)",
+   "licence": "Pixabay Content License (terms updated 2026-10-20): commercial use (§5), no credit needed (§6), no standalone redistribution; Pixabay does not warrant third-party clearance: note the uploader and page URL per sound",
+   "url": "https://pixabay.com/service/terms/",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "decision": "D-68"
   }
  ]
 }
