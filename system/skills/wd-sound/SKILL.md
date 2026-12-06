@@ -3,7 +3,7 @@ name: wd-sound
 description: A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3-TTS on Colab, run by Franco), mix.
 ---
 # wd-sound
-**Status: stage 04, 05 and 06 parts working** (stage 04, 05 and 06 sessions, 2026-12-05, first runs on 001-nvidia). Stage 07 and 09 parts are still stubs. The stage cards win over this file.
+**Status: stage 04, 05, 06 and 07 parts working** (stage 04–06 sessions 2026-12-05, stage 07 session 2026-12-06, first runs on 001-nvidia). The stage 09 part is still a stub. The stage cards win over this file.
 
 ## Purpose
 A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3-TTS on Colab, run by Franco), mix. Every voice is found by Franco (D-24) and must be clearly distinct, and never a real person's.
@@ -40,6 +40,15 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 4. **Flags (match < 0.95)**: listen, then write a `verdict` in `table_read.json`: `spelling` (every word said, Whisper writes it otherwise: licence/license, names), `misread` (a word skipped, added or wrong) → remake that take with another seed (`--seed`, note it) and re-run step 3, then `remade`. Never remake for a spelling.
 5. **Listening guide for Franco** (`videos/VIDEO/04_audio/table_read_guide.md`, French): the Drive link, the running time, then what to listen for with timecodes from `timeline.json`: the hook, long quotes split at `…`, passages dense in figures, the lexicon's names, acted voices against the narrator, clones whose pitch moved. His remarks become notes (`notes.json`) for A2 (text) or A4 (voice, rate).
 6. Copy the mix to `system/remotion/public/reel/table_read.mp3` (git-ignored) for A3's story reel.
+
+## Stage 07 logic: the final voice (after V1 only)
+1. **Where**: the session container's CPU, in the background (≈ 7.3× real time on 4 CPU; 001-nvidia: 378 takes in 3.1 h, measured 2026-12-06). Check first with a few lines; Colab only if a container is much slower. Torch and torchaudio must be a matching CPU pair (`torch==2.11.*`, `torchaudio==2.11.1+cpu` from download.pytorch.org/whl/cpu).
+2. **Takes**: `qwen_takes.py --lines all --cast … --spoken-numbers --resume --seed N --out final/sN` for 2 seeds (1235, 1236). `--spoken-numbers` (`spoken.py`): lexicon, then every number in words (`$215.9 billion` → `two hundred fifteen point nine billion dollars`; `a $200 million advance` → `dollar`). Seed 1234 makes the table read's take again byte for byte, so the table read's takes count as a third candidate for every line whose spoken form did not change; make seed 1234 again for the others. Push every folder to Drive `audio/lines/takes/` every ~10 min.
+3. **Check**: `final_voice.py check --cand DIR …` (Whisper WER in canonical words, pitch vs the **licensed** sample, words per second). Lines with no take ≤ 3 %: more seeds (`r1237`…) on those lines only; after 3 failed takes the cause is usually the text (a homophone, two sounds that join): propose a rewording to A2, which needs Franco.
+4. **Pitch**: a clone far from its sample usually comes back with other seeds (CH02 1.29 → 1.04). Parts of the sample as the reference were tried (session 07): less steady, not used. Keep one reference per character.
+5. **Assemble**: `final_voice.py assemble --cand … --generated … --script … --video videos/VIDEO --out OUT` → `lines.json`, `blocks.json` (blocks at −16 LUFS, 48 kHz, silent D-40 blocks as WAVs of silence, keywords timed by Whisper word times), `voice.wav/.mp3`. Upload `OUT/lines/*.wav`, `OUT/blocks/`, `voice.*` to Drive `audio/`, record them in `media.json`, then `wd-validate video --write-evals` (VO1 VO2 VO3 VO5).
+6. **Reel**: `make_anim_data.py --final --start 0 --end RUNNING --wav OUT/voice.wav`, `make_shots.py`, `node src/anim/check_reel.mjs` (from `system/remotion`, after `npm ci`).
+7. **V2 for Franco**: the MP3 sent in the conversation, `04_audio/voice_guide.md` (French: flagged lines first, timecodes from `blocks.json`), one summary image.
 
 ## Franco's standing sound rules (D-53, D-54, bible §7)
 - **Rate (D-54, D-56)**: Franco found the hook too fast (≈ 167 wpm with gaps); he chose **160 wpm** by ear among 170/160/150/140 versions of one passage (session 05d). The basis is measured as script words ÷ (speech + 0.5 s between lines) × 60, the rate `est_duration_s` assumes; a speech-only rate inside a long take reads ≈ 10 % faster (190 vs ≈ 163 for the same voice).

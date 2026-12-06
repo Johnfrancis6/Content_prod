@@ -239,13 +239,13 @@
   },
   {
    "id": "LIC-PY-0002",
-   "item": "torch 2.15.0 (CPU), soundfile 0.14.0, librosa 1.0.1: Python libraries used by A4's scratch-voice tools (Qwen takes, pitch check), never published",
+   "item": "torch 2.15.0 / 2.11.0 (CPU), torchaudio 2.11.1 (CPU), soundfile 0.14.0, librosa 1.0.1: Python libraries used by A4's voice tools (Qwen takes, pitch check), never published",
    "kind": "tool",
    "source": "PyPI (download.pytorch.org for torch CPU wheels)",
-   "licence": "torch: Apache-2.0 AND BSD-2/3-Clause AND MIT and others (package metadata License-Expression); soundfile: BSD-3-Clause; librosa: ISC (package metadata, read 2026-12-06)",
+   "licence": "torch: Apache-2.0 AND BSD-2/3-Clause AND MIT and others (package metadata License-Expression); soundfile: BSD-3-Clause; librosa: ISC (package metadata, read 2026-12-06); torchaudio: BSD-2-Clause (dist-info LICENSE, read 2026-12-06)",
    "checked": "2026-12-06",
    "status": "ok",
-   "notes": "stage 06 table read (qwen_takes.py, f0_check.py); session 06c"
+   "notes": "stage 06 table read (qwen_takes.py, f0_check.py); session 06c; stage 07 final voice (session 07, 2026-12-06): torch 2.11.0+cpu with torchaudio 2.11.1+cpu, a matching pair (no torchaudio build for torch 2.15); a seed-1234 take came out byte for byte as in the table read"
   },
   {
    "id": "LIC-PY-0003",
