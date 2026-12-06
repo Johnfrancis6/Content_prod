@@ -75,8 +75,10 @@
   },
   {
    "check": "The title promises what the video delivers",
-   "status": "warn",
-   "note": "\"Nvidia explained in 10 min\" announces 10 min; the video runs 11 min 26 s (686.95 s). Suggest \"11 min\" or no duration; Franco decides."
+   "status": "pass",
+   "evidence": [
+    "Nvidia explained in 11 minutes"
+   ]
   },
   {
    "check": "AI disclosure decided (bible §10)",
