@@ -1454,5 +1454,40 @@
   "drive_id": "1RxU2C8V75elbfXWkcP5uv2r-Bfz2LC3t",
   "added": "2026-12-06",
   "by": "A3 (session 08, picture lock 1080p30, coded sets, locked voice)"
+ },
+ {
+  "path": "final/final.mp4",
+  "sha256": "203d65573007676004a1a979a3935f1348f79a424a57d52aa43973f91126e91e",
+  "drive_id": "1X64PCW4DBnMSYU4-BZI9VsZ5BdZy_H_K",
+  "added": "2026-12-06",
+  "by": "A4 (session 09c, final mix without music by Franco's choice, mix_render.py, -14.2 LUFS / -2.0 dBTP on AAC 320k)"
+ },
+ {
+  "path": "sound/stems/mix_final.flac",
+  "sha256": "48888acc1b18236fb5a9ff1c4fd7aa4f013b7d29f807658955b0eefb12138707",
+  "drive_id": "1DZd_M7F-Ek_CkZSDb2IyEWNu6DLAyK6Z",
+  "added": "2026-12-06",
+  "by": "A4 (session 09c, final mix without music by Franco's choice, mix_render.py, -14.2 LUFS / -2.0 dBTP on AAC 320k)"
+ },
+ {
+  "path": "sound/stems/stem_voice.flac",
+  "sha256": "038a048880e8a51b85115cc8eee5db423b1186652a7182c36b1633bce6a4c2a6",
+  "drive_id": "1a8iTGI8H3kSOuIqk7wft6K0V7nJd_6DB",
+  "added": "2026-12-06",
+  "by": "A4 (session 09c, final mix without music by Franco's choice, mix_render.py, -14.2 LUFS / -2.0 dBTP on AAC 320k)"
+ },
+ {
+  "path": "sound/stems/stem_ambience.flac",
+  "sha256": "bbfe3a0938b4ae7b4f384dcfce78c284edb0d374665450402f2a5274943af91b",
+  "drive_id": "1zhzSy4XLu-HXazBXsEvXUgHDintB_SPn",
+  "added": "2026-12-06",
+  "by": "A4 (session 09c, final mix without music by Franco's choice, mix_render.py, -14.2 LUFS / -2.0 dBTP on AAC 320k)"
+ },
+ {
+  "path": "sound/stems/stem_sfx.flac",
+  "sha256": "059f67b4a1d37513aed9ac1dff7bb1085ea56d62bf7999303ade9170b0a1e4e4",
+  "drive_id": "1mPbi_9iNg5zQh2T43qmzrdUEbvnoFqt1",
+  "added": "2026-12-06",
+  "by": "A4 (session 09c, final mix without music by Franco's choice, mix_render.py, -14.2 LUFS / -2.0 dBTP on AAC 320k)"
  }
 ]

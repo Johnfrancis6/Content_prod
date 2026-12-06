@@ -1118,5 +1118,9 @@
  "target": {
   "lufs_integrated": -14.0,
   "true_peak_max_dbtp": -1.0
+ },
+ "measured": {
+  "lufs_integrated": -14.2,
+  "true_peak_dbtp": -2.0
  }
 }

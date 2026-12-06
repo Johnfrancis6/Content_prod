@@ -632,6 +632,50 @@
    "method": "franco",
    "note": "Franco 2026-12-06 (D-67): 4/5, documents readable; no remark on the curve's step back or the fast gestures",
    "date": "2026-12-06"
+  },
+  {
+   "id": "SO1",
+   "stage": "09",
+   "value": -14.2,
+   "threshold": "−14 LUFS ± 0.5; true peak < −1 dBTP",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v1 (no music, D-74 sounds, mix_render.py)",
+   "note": "measured with ffmpeg ebur128 on the AAC 320k track of final.mp4: -14.2 LUFS, true peak -2.0 dBTP (WAV before encode -3.0 dBTP)"
+  },
+  {
+   "id": "SO2",
+   "stage": "09",
+   "value": null,
+   "threshold": "≥ 12 LU",
+   "pass": null,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v1 (no music, D-74 sounds, mix_render.py)",
+   "note": "no music in this mix (Franco's choice 2026-12-06); for reference during speech: voice -16.2, ambience -32.9 (16.7 LU below), SFX/light stem -32.5 LUFS"
+  },
+  {
+   "id": "SO3",
+   "stage": "09",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v1 (no music, D-74 sounds, mix_render.py)",
+   "note": "242 events: 127 used, 115 skipped with a reason, 0 missing"
+  },
+  {
+   "id": "SO4",
+   "stage": "09",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "final mix v1 (no music, D-74 sounds, mix_render.py)",
+   "note": "16 sounds, all LIC-OV CC0 entries with status ok"
   }
  ]
 }
