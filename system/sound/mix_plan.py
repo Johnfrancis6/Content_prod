@@ -6,7 +6,7 @@
    - the `mood` events (carried by the music cues).
 2. Every other event gets a sound code: ambience by state of the moment (STATES) or by place (PLACES), SFX from RULES. A code is resolved to a licence entry in
    channel/licences.json whose `item` starts with the code (e.g. "SFX_07 rubber stamp ...") and whose status is ok.
-   Codes made by code (sfx_synth.RECIPES) resolve to LIC-WD-0001 (channel-made) without a file from Franco.
+   Code-made sounds (sfx_synth.py, LIC-WD-0001) resolve only while that entry is ok; Franco refused them for 001-nvidia (D-70).
    `silence` events (D-40) take the ambience code that runs under them: no sound is added, the mixer keeps ambience only.
 3. Music cues M1-M4 (session 09, docs/previews/stage09_music.png) resolve the same way ("M1 ..." items).
    Gains are starting guesses, tuned by ear with Franco (D-63).

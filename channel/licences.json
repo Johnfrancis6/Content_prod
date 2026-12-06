@@ -286,9 +286,9 @@
    "source": "Whose Dime, synthesised in numpy (noise and damped sines), no sample or third-party recording",
    "licence": "Owned by the channel; no third-party licence",
    "checked": "2026-12-06",
-   "status": "ok",
+   "status": "refused",
    "decision": "D-68",
-   "notes": "session 09: Franco brings the 5 main sounds, the light details are made by code; each use is reproducible by code + seed"
+   "notes": "session 09: Franco brings the 5 main sounds, the light details are made by code; each use is reproducible by code + seed; 2026-12-06: Franco declined all code-made detail sounds for 001-nvidia after the demo (D-70): not used"
   }
  ]
 }
