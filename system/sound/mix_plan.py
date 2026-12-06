@@ -43,7 +43,7 @@ RULES = [
     ("impact", r"^(curve point|share bar|bar filled|node drawn)", "SFX_10"),
     ("impact", r"^link erased", "SFX_11"),
     ("paper", r"^document page in", "SFX_12"),
-    ("paper", r"^ledger opens", "SFX_13"),
+    ("paper", r"^ledger opens", "SFX_12"),   # D-73: one paper sound for pages and the ledger
     ("paper", r"^(row|note) written", "SFX_14"),
     ("highlight", r"^marker", "SFX_15"),
     ("flow", r"", "SFX_16"),
@@ -76,6 +76,10 @@ def silences(voice_wav):
     if start is not None:
         spans.append((start, float("inf")))
     return spans
+
+
+# D-73 (Franco, 2026-12-06): "too many sounds": 3 punctual sounds at most for the whole video.
+ESSENTIAL_SFX = {"SFX_09": "a figure lands (the verdict)", "SFX_07": "the stamp (the judgment)", "SFX_12": "paper (a document or the ledger opens)"}
 
 
 def skips(events, spans):
@@ -131,6 +135,9 @@ def plan(video_dir, voice_wav):
         code = code_of(e, events)
         if code is None:
             raise SystemExit(f"no sound rule for {e['id']} {e['kind']} '{e['what']}'")
+        if code.startswith("SFX") and code not in ESSENTIAL_SFX:
+            skipped[e["id"]] = "not one of the 3 essential sounds (D-73)"
+            continue
         codes[code] += 1
         if code in reg:
             item = {"event": e["id"], "sound": reg[code], "gain_db": GAIN[code[:3]]}

@@ -4,12 +4,52 @@
  "sfx": [],
  "skipped": [
   {
+   "event": "E0002",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0003",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0004",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0008",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0009",
    "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0012",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0013",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0023",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0024",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0028",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0029",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0030",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0032",
@@ -24,6 +64,10 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0038",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0039",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
@@ -36,12 +80,32 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0043",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0045",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0047",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0048",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0049",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0050",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0051",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0052",
@@ -56,20 +120,108 @@
    "why": "same quote already marked: one marker sound per quote (D-69)"
   },
   {
+   "event": "E0059",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0066",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0070",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0071",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0072",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0073",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0076",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0077",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0078",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0086",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0088",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0089",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0090",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0091",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0092",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0093",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0095",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0101",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0104",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0107",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0108",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0110",
    "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0112",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0113",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0116",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0117",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0118",
@@ -80,24 +232,84 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0125",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0126",
    "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0131",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0134",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0138",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0139",
    "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0140",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0144",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0146",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0148",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0149",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0151",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0152",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0153",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0154",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0155",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0156",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0157",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0158",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0159",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0161",
@@ -112,12 +324,56 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0164",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0165",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0168",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0169",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0173",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0176",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0177",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0178",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0179",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0182",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0184",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0185",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0187",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0190",
@@ -128,16 +384,64 @@
    "why": "mood change carried by the music cue (D-69)"
   },
   {
+   "event": "E0192",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0195",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0201",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0202",
    "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0205",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0206",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0210",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0211",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0212",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0213",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0216",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
    "event": "E0217",
    "why": "same quote already marked: one marker sound per quote (D-69)"
+  },
+  {
+   "event": "E0219",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0220",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0221",
+   "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0225",
@@ -146,6 +450,22 @@
   {
    "event": "E0226",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0231",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0233",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0236",
+   "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0240",
+   "why": "not one of the 3 essential sounds (D-73)"
   }
  ],
  "target": {
