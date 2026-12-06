@@ -143,6 +143,9 @@ for f in sorted((HERE / "direction").glob("s*.py")):
 
 for sh in shots:
     sh.setdefault("scene", sh["block"])
+    if not sh["layers"]:  # nobody on screen: the coded set is the picture (schema: at least one layer)
+        st = next((s["set"] for s in scenes if s["id"] == sh["scene"]), None)
+        sh["layers"] = [{"kind": "component", "name": "Set", "props": {"set": st}}]
 # checks: shots tile the covered time without gaps or overlaps; every scene used exists
 shots.sort(key=lambda s: s["start"])
 for a, b in zip(shots, shots[1:]):

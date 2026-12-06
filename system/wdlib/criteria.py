@@ -28,7 +28,7 @@ def _parse(text, stage):
         if m and m.group(1) != "ID":
             cid, crit, thr, method = m.groups()
             out[cid] = {"id": cid, "stage": stage, "criterion": crit, "threshold": thr, "method_text": method,
-                        "method": _method_kind(method), "blocking": "blocking" in method.lower()}
+                        "method": _method_kind(method), "blocking": bool(re.search(r"(?<!non-)blocking", method.lower()))}
     return out
 
 

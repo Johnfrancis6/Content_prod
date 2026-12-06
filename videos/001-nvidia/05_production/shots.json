@@ -4905,7 +4905,15 @@
    "start": 34.58,
    "end": 36.58,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "workshop"
+     }
+    }
+   ],
    "camera": {
     "move": "hold",
     "why": "the story has an end date",
@@ -4928,7 +4936,15 @@
    "start": 36.58,
    "end": 39.58,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "road"
+     }
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "far from any chip",
@@ -5061,7 +5077,15 @@
    "start": 58.251,
    "end": 60.251,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "dinersign"
+     }
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "years pass; a sign in the rain",
@@ -5652,7 +5676,15 @@
    "start": 150.58,
    "end": 152.4,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "meeting"
+     }
+    }
+   ],
    "scene": "B04.02",
    "camera": {
     "move": "slow pull-back",
@@ -5772,7 +5804,15 @@
    "start": 181.388,
    "end": 185.388,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "workshop"
+     }
+    }
+   ],
    "camera": {
     "move": "slow pan right",
     "why": "the company goes quiet",
@@ -5878,7 +5918,15 @@
    "start": 199.252,
    "end": 202.752,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "corridor"
+     }
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "the wait",
@@ -6624,7 +6672,15 @@
    "start": 314.486,
    "end": 319.25,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "workshop"
+     }
+    }
+   ],
    "scene": "B07.01b",
    "camera": {
     "move": "slow push-in",
@@ -6647,7 +6703,15 @@
    "start": 319.25,
    "end": 323.333,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "workshop"
+     }
+    }
+   ],
    "scene": "B07.01b",
    "camera": {
     "move": "slow pull-back",
@@ -6967,7 +7031,15 @@
    "start": 363.994,
    "end": 366.656,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "workshop"
+     }
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "remember CUDA",
@@ -7176,7 +7248,15 @@
    "start": 406.689,
    "end": 410.541,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "counter"
+     }
+    }
+   ],
    "scene": "B08.03b",
    "camera": {
     "move": "slow pull-back",
@@ -7302,7 +7382,15 @@
    "start": 418.819,
    "end": 421.949,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "rigs"
+     }
+    }
+   ],
    "camera": {
     "move": "slow pan right",
     "why": "rows of the same cards, mining",
@@ -8289,7 +8377,15 @@
    "start": 619.086,
    "end": 622.086,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "arcadestreet"
+     }
+    }
+   ],
    "camera": {
     "move": "slow pan right",
     "why": "the last room of the story",
@@ -8431,7 +8527,15 @@
    "start": 640.235,
    "end": 643.329,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "workshop"
+     }
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "back under the opening lamp",
@@ -8628,7 +8732,15 @@
    "start": 683.957,
    "end": 686.957,
    "size": "wide",
-   "layers": [],
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "workshop"
+     }
+    }
+   ],
    "camera": {
     "move": "slow push-in",
     "why": "the coin spins on",

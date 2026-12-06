@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/check_report.schema.json",
+  "title": "05_production/reports/*.json (check_reel output: FR1 framing, MO1 motion)",
+  "type": "object",
+  "required": ["check", "range", "fails", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "check": {"type": "string", "pattern": "^(FR1|MO1) "},
+    "thresholds": {"type": "object", "additionalProperties": {"type": "number"}},
+    "range": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+    "fails": {"type": "integer", "minimum": 0},
+    "rows": {"type": "array", "items": {"type": "object", "required": ["shot", "ok"],
+      "properties": {"shot": {"$ref": "common.schema.json#/$defs/shotId"}, "ok": {"type": "boolean"}, "why": {"type": "string", "description": "explanation of an accepted fail"}}}}
+  }
+}

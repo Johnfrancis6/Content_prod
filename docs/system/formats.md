@@ -16,7 +16,7 @@ Content_prod/ (Git)
     ├── 02_story/ plan.md · script.md · script.json (A2) · ear_proposals.json (A4/A2) · colour_script.json (A3)
     ├── 03_cast/ cast.json (A2 story · A4 voice · A3 look) · voice_briefs.md (A4)
     ├── 04_audio/ table_read.json (A4, stage 06) · lines.json · blocks.json (A4)
-    ├── 05_production/ storyreel.json (A3, stage 06) · shots.json · assets.json · prompts/batch_NN.md (A3)
+    ├── 05_production/ storyreel.json (A3, stage 06) · shots.json · assets.json · prompts/batch_NN.md · reports/ (A3)
     ├── 06_sound/ events.json (A3) · mix.json (A4)
     └── 07_publish/ clearance.json · publish.json · fingerprint.json · subtitles.srt (A5)
 Drive WhoseDime/videos/NNN-slug/: inbox/ · sources/ · cast/ · images/ · audio/{lines,blocks,table_read}/ ·
@@ -199,7 +199,9 @@ The table read and the story reel live on Drive (scratch voices, never published
              {"kind": "component", "name": "MoneyFlow", "props": {"from": "Consortium", "to": "Company", "amount_fact": "F012", "direction": "ltr"}}],
   "hold_after_impact_s": 1.0, "source_on_screen": "SRC01 p.142"}]}
 ```
-*Extension tested in session 06d (D-60, animation test, not yet approved by Franco)*: a top-level `scenes[]` holds the staging each shot films (`shot.scene`): `set`, `furniture[]`, `cast[]` (id, look, x, ground, scale, facing `tw`, `seated`, `actions[]` with `do` and `t` in seconds: walk, turn, sit, stand, reach, carry, point, cross, chin, shrug, open, beat, nod, shake, lean, look-down, face, drink; `voiceover` line ids keep the mouth closed), `props[]` (`keys[]`: at rest `x, y` or in a hand `by: "CH01:R"`) and `items[]` (doc, counter, ledger, flow, timeline). `camera.from` / `camera.to` are `[centre x, centre y, zoom]` in the wide frame; `fg` places an actor seen from behind for an over-the-shoulder. Code: `system/remotion/src/anim/` (README).
+*Animation extension (06d D-60, 06e D-62; in the schema since session 08)*: a top-level `scenes[]` holds the staging each shot films (`shot.scene`): `set`, `furniture[]`, `cast[]` (id, look, x, ground, scale, facing `tw`, `seated`, `actions[]` with `do` and `t` in seconds: walk, turn, sit, stand, reach, carry, point, cross, chin, shrug, open, beat, nod, shake, lean, look-down, face, drink; `voiceover` line ids keep the mouth closed), `props[]` (`keys[]`: at rest `x, y` or in a hand `by: "CH01:R"`) and `items[]` (doc, counter, ledger, flow, timeline, curve, maps, bars); other keys of a scene (`lamp`, `day`, `recon`, ...) are switches read by its set. A shot has either a `camera` (`from` / `to` = `[centre x, centre y, zoom]` in the wide frame; `capped` when the zoom was shortened for MO1) or a `frame` (automatic framing: `size`, `on` = actors on screen, `move` push-in / pull-back / hold, `why`, optional `pan`, `side`, `at`); `fg` places an actor seen from behind for an over-the-shoulder. Actor ids may carry a letter (`CH15a`) for several faceless copies of one cast entry (D-48). A shot with nobody on screen has the layer `{"kind": "component", "name": "Set"}`. Top-level `version`, `scope`, `excerpt`, `covered` say which cut wrote the file. Code: `system/remotion/src/anim/` (README, `direction/README.md`).
+
+`05_production/reports/*.json` (schema `check_report`): the output of `check_reel.mjs`, `framing.json` (FR1) and `motion.json` (MO1): `check`, `thresholds`, `range`, `fails`, `rows[]` (`shot`, `ok`, measures, and `why` for an accepted fail).
 
 ## `assets.json` and prompt batches (A3)
 ```json

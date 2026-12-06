@@ -17,7 +17,8 @@ class SchemaTests(unittest.TestCase):
         for kind in set(schemas.FILE_KINDS.values()) | set(schemas.JSONL_KINDS.values()):
             with self.subTest(kind=kind):
                 self.assertTrue((SCHEMAS / f"{kind}.schema.json").exists())
-        self.assertEqual(set(schemas.kinds()), set(schemas.FILE_KINDS.values()) | set(schemas.JSONL_KINDS.values()))
+        self.assertEqual(set(schemas.kinds()), set(schemas.FILE_KINDS.values()) | set(schemas.JSONL_KINDS.values())
+                         | set(schemas.DIR_KINDS.values()))
 
     def test_every_formats_md_example_passes_its_schema(self):
         for kind, doc in formats_examples().items():

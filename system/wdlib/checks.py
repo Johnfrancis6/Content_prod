@@ -138,6 +138,10 @@ def validate_video(folder, gate=None):
         if path.name in IGNORED_NAMES or rel.parts[0] == "views" or "calc" in rel.parts[:-1]:
             continue
         if path.suffix in (".json", ".jsonl"):
+            dir_kind = schemas.DIR_KINDS.get(rel.parent.as_posix())
+            if dir_kind and path.suffix == ".json":
+                check_file(path, report, kind=dir_kind)  # e.g. check_reel output (formats.md > shots.json)
+                continue
             expected = schemas.VIDEO_LAYOUT.get(path.name)
             if expected is None:
                 report.error(report.rel(path), "no schema for this file in a video folder (formats.md > Tree)")
@@ -294,7 +298,7 @@ def _links(folder, report):
             for j, layer in enumerate(s["layers"]):
                 if layer["kind"] == "image" and "assets.json" in d and layer["asset"] not in assets:
                     report.error(w, f"$.shots[{i}].layers[{j}].asset: {layer['asset']} is not in assets.json")
-                if layer["kind"] == "character" and cast and layer["id"] not in speakers:
+                if layer["kind"] == "character" and cast and re.sub(r"[a-z]$", "", layer["id"]) not in speakers:
                     report.error(w, f"$.shots[{i}].layers[{j}].id: {layer['id']} is not in cast.json")
     if "events.json" in d and shots:
         shot_ids = _ids(shots["shots"])
@@ -444,7 +448,7 @@ def _blocking(folder, report, gate):
                     continue
                 for k, v in (layer.get("props") or {}).items():
                     total += 1
-                    if k.endswith("_fact") or k.endswith("_facts"):
+                    if k in ("fact", "facts") or k.endswith("_fact") or k.endswith("_facts"):
                         for f in (v if isinstance(v, list) else [v]):
                             if f not in fact_ids:
                                 bad.append(f"{s['id']} {layer['name']}.{k}: {f} is not a fact")
