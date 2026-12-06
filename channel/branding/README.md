@@ -19,3 +19,5 @@ Profile picture v3 (Franco, 2026-12-06, new pose): he holds the dime up in front
 No third-party asset: the drawing is original code.
 
 v2 (Franco, 2026-12-06): profile picture on a **white** background; banner = **black background with the word SUBSCRIBE only** (Caveat Brush, white, inside the safe area).
+
+Watermark v1 (2026-12-06): `watermark_300.png`, 300 × 300 PNG with transparent corners, 42 KB; head and dime of the D-78 student on a white disc with a black ring (composition `ChannelWatermark`). YouTube help 10456525 (read 2026-12-06): square, at least 150 × 150, under 1 MB; set in YouTube Studio > Customisation > Branding. Checked by eye at about 60 px on a frame of 001-nvidia.

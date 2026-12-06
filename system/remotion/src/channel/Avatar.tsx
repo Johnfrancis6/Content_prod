@@ -102,3 +102,16 @@ export const Avatar: React.FC<AvatarProps> = ({variant}) => (
     </svg>
   </AbsoluteFill>
 );
+
+// Video watermark (Franco, 2026-12-06): head and dime only, tight crop, white disc, transparent
+// corners; square >= 150 px and < 1 MB (YouTube help 10456525, read 2026-12-06).
+export const Watermark: React.FC = () => (
+  <AbsoluteFill style={{background: 'transparent'}}>
+    <svg viewBox="95 120 560 560" width={300} height={300}>
+      <defs><clipPath id="wdisc"><circle cx={375} cy={400} r={280} /></clipPath></defs>
+      <circle cx={375} cy={400} r={278} fill="#ffffff" stroke="#141414" strokeWidth={12} />
+      <g clipPath="url(#wdisc)"><AvatarArt bg={false} /></g>
+      <circle cx={375} cy={400} r={278} fill="none" stroke="#141414" strokeWidth={12} />
+    </svg>
+  </AbsoluteFill>
+);
