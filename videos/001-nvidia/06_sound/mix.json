@@ -39,29 +39,9 @@
  ],
  "sfx": [
   {
-   "event": "E0001",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0005",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0006",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0007",
    "sound": "LIC-OV-0007",
    "gain_db": -6.0
-  },
-  {
-   "event": "E0010",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
   },
   {
    "event": "E0011",
@@ -74,11 +54,6 @@
    "gain_db": -6.0
   },
   {
-   "event": "E0015",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0016",
    "sound": "LIC-OV-0007",
    "gain_db": -6.0
@@ -87,16 +62,6 @@
    "event": "E0017",
    "sound": "LIC-OV-0004",
    "gain_db": -6.0
-  },
-  {
-   "event": "E0018",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0019",
-   "sound": "LIC-OV-0010",
-   "gain_db": 0.0
   },
   {
    "event": "E0020",
@@ -129,34 +94,9 @@
    "gain_db": -12.0
   },
   {
-   "event": "E0031",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0034",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0035",
    "sound": "LIC-OV-0007",
    "gain_db": -6.0
-  },
-  {
-   "event": "E0036",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0042",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0044",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
   },
   {
    "event": "E0046",
@@ -171,16 +111,6 @@
   {
    "event": "E0053",
    "sound": "LIC-OV-0017",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0054",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0055",
-   "sound": "LIC-OV-0010",
    "gain_db": -12.0
   },
   {
@@ -199,29 +129,9 @@
    "gain_db": -10.0
   },
   {
-   "event": "E0061",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0062",
-   "sound": "LIC-OV-0010",
-   "gain_db": 0.0
-  },
-  {
-   "event": "E0063",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0064",
    "sound": "LIC-OV-0007",
    "gain_db": -6.0
-  },
-  {
-   "event": "E0065",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
   },
   {
    "event": "E0067",
@@ -242,16 +152,6 @@
    "event": "E0074",
    "sound": "LIC-OV-0001",
    "gain_db": -6.0
-  },
-  {
-   "event": "E0075",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0079",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
   },
   {
    "event": "E0080",
@@ -364,18 +264,8 @@
    "gain_db": -6.0
   },
   {
-   "event": "E0120",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0121",
    "sound": "LIC-OV-0014",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0123",
-   "sound": "LIC-OV-0010",
    "gain_db": -12.0
   },
   {
@@ -389,11 +279,6 @@
    "gain_db": -12.0
   },
   {
-   "event": "E0128",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0129",
    "sound": "LIC-OV-0007",
    "gain_db": -6.0
@@ -404,23 +289,8 @@
    "gain_db": -6.0
   },
   {
-   "event": "E0132",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0133",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0135",
    "sound": "LIC-OV-0014",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0136",
-   "sound": "LIC-OV-0010",
    "gain_db": -12.0
   },
   {
@@ -434,24 +304,9 @@
    "gain_db": -6.0
   },
   {
-   "event": "E0142",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0143",
    "sound": "LIC-OV-0007",
    "gain_db": -6.0
-  },
-  {
-   "event": "E0145",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
-   "event": "E0147",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
   },
   {
    "event": "E0150",
@@ -469,19 +324,9 @@
    "gain_db": -6.0
   },
   {
-   "event": "E0167",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
-  },
-  {
    "event": "E0170",
    "sound": "LIC-OV-0001",
    "gain_db": -6.0
-  },
-  {
-   "event": "E0171",
-   "sound": "LIC-OV-0010",
-   "gain_db": -12.0
   },
   {
    "event": "E0172",
@@ -691,6 +536,10 @@
  ],
  "skipped": [
   {
+   "event": "E0001",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0002",
    "why": "not one of the 3 essential sounds (D-73)"
   },
@@ -703,6 +552,14 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0005",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0006",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0008",
    "why": "not one of the 3 essential sounds (D-73)"
   },
@@ -711,12 +568,28 @@
    "why": "same quote already marked: one marker sound per quote (D-69)"
   },
   {
+   "event": "E0010",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0012",
    "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0013",
    "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0015",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0018",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0019",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0023",
@@ -739,12 +612,24 @@
    "why": "not one of the 3 essential sounds (D-73)"
   },
   {
+   "event": "E0031",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0032",
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
    "event": "E0033",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0034",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0036",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0037",
@@ -767,8 +652,16 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0042",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0043",
    "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0044",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0045",
@@ -799,6 +692,14 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0054",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0055",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0057",
    "why": "same quote already marked: one marker sound per quote (D-69)"
   },
@@ -809,6 +710,22 @@
   {
    "event": "E0059",
    "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0061",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0062",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0063",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0065",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0066",
@@ -831,6 +748,10 @@
    "why": "not one of the 3 essential sounds (D-73)"
   },
   {
+   "event": "E0075",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0076",
    "why": "not one of the 3 essential sounds (D-73)"
   },
@@ -841,6 +762,10 @@
   {
    "event": "E0078",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0079",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0086",
@@ -915,8 +840,16 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0120",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0122",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0123",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0125",
@@ -927,12 +860,28 @@
    "why": "same quote already marked: one marker sound per quote (D-69)"
   },
   {
+   "event": "E0128",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0131",
    "why": "not one of the 3 essential sounds (D-73)"
   },
   {
+   "event": "E0132",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
+   "event": "E0133",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0134",
    "why": "hand on the table under the voice: masks the line (D-69)"
+  },
+  {
+   "event": "E0136",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0138",
@@ -947,12 +896,24 @@
    "why": "not one of the 3 essential sounds (D-73)"
   },
   {
+   "event": "E0142",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0144",
    "why": "not one of the 3 essential sounds (D-73)"
   },
   {
+   "event": "E0145",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0146",
    "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0147",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0148",
@@ -1019,12 +980,20 @@
    "why": "hand on the table under the voice: masks the line (D-69)"
   },
   {
+   "event": "E0167",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
+  },
+  {
    "event": "E0168",
    "why": "not one of the 3 essential sounds (D-73)"
   },
   {
    "event": "E0169",
    "why": "not one of the 3 essential sounds (D-73)"
+  },
+  {
+   "event": "E0171",
+   "why": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"
   },
   {
    "event": "E0173",
@@ -1157,6 +1126,6 @@
  },
  "measured": {
   "lufs_integrated": -14.3,
-  "true_peak_dbtp": -1.4
+  "true_peak_dbtp": -1.6
  }
 }

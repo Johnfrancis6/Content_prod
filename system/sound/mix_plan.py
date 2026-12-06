@@ -28,6 +28,8 @@ ROOT = Path(__file__).resolve().parents[2]
 STATES = [(0.0, 246.0, "AMB_01"), (246.0, 363.0, "AMB_02"), (363.0, 506.0, "AMB_01"), (506.0, 547.0, "AMB_03"), (547.0, 1e9, "AMB_04")]
 PLACES = [(r"^(bedroom|rigs) ", "AMB_05"), (r"^diner", "AMB_06"), (r"^(school|road) ", "AMB_07"),
           (r"^(meeting|lowtable|hearing|letters|corridor) ", "AMB_08"), (r"^(keynote|stage) ", "AMB_09"), (r"^arcade", "AMB_10")]
+# Sounds taken out of the whole video by Franco, with the reason written into `skipped`.
+DROPPED = {"AMB_01": "night rain removed from the whole video: audible hiss (33 % of its energy above 4 kHz, measured), Franco D-77"}
 
 # (kind, regex on `what`) -> code; first match wins.
 RULES = [
@@ -161,6 +163,9 @@ def plan(video_dir, voice_wav):
         code = code_of(e, events)
         if code is None:
             raise SystemExit(f"no sound rule for {e['id']} {e['kind']} '{e['what']}'")
+        if code in DROPPED:
+            skipped[e["id"]] = DROPPED[code]
+            continue
         if code.startswith("SFX") and code not in ESSENTIAL_SFX:
             skipped[e["id"]] = "not one of the 3 essential sounds (D-73)"
             continue
