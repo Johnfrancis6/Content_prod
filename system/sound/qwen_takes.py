@@ -25,8 +25,10 @@ seed is reset per line, so a resumed take is the take a full run makes).
 Needs `qwen-tts` (Apache-2.0, LIC-QWEN-0001), torch, soundfile. CPU works (≈ 8–10× real time
 with one short take per line on 4 cores, measured 2026-12-05).
 """
-import argparse, csv, hashlib, json, re, time
+import argparse, csv, hashlib, json, re, sys, time
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
 
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 
@@ -114,6 +116,8 @@ def main():
     ap.add_argument("--seed", type=int, default=1234)
     ap.add_argument("--note", default="")
     ap.add_argument("--spoken-decimals", action="store_true", help="say decimals in full (see spoken_decimals)")
+    ap.add_argument("--spoken-numbers", action="store_true", help="stage 07: every number in words (spoken.py), after the lexicon")
+    ap.add_argument("--voice", action="append", default=[], help="SPEAKER=FILE|TEXT: another reference clip for a speaker (pitch tests)")
     ap.add_argument("--remake", default="", help="A,B,C: make these lines again even if their WAV exists (with --resume)")
     a = ap.parse_args()
 
@@ -126,7 +130,13 @@ def main():
         voices = voices_from_cast(a.cast, a.narrator, a.samples)
     else:
         voices = {"*": (Path(a.ref), Path(a.ref_text_file).read_text(encoding="utf-8").strip())}
+    for v in a.voice:
+        spk, rest = v.split("=", 1)
+        f, t = rest.split("|", 1)
+        voices[spk] = (Path(f), t.strip())
     lex = lexicon(a.lexicon) if a.lexicon else []
+    if a.spoken_numbers:
+        from spoken import spoken as say_numbers
     missing = {l["speaker"] for l in lines} - set(voices) if a.cast else set()
     if missing:
         raise SystemExit(f"no sample for {sorted(missing)}")
@@ -169,14 +179,14 @@ def main():
         f = out / f"{l['id']}.wav"
         if a.resume and f.exists() and l["id"] in old and l["id"] not in remake:
             takes.append(old[l["id"]]); continue
-        said = speak(l["text"], lex, a.spoken_decimals)
+        said = say_numbers(l["text"], lex) if a.spoken_numbers else speak(l["text"], lex, a.spoken_decimals)
         torch.manual_seed(a.seed)
         t1 = time.time()
         wavs, sr = tts.generate_voice_clone(text=said, language="English", voice_clone_prompt=prompt_for(l["speaker"]))
         sf.write(f, wavs[0], sr)
         takes.append({"line": l["id"], "speaker": l["speaker"], "text": l["text"], "said": said, "file": f.name,
                       "audio_s": round(len(wavs[0]) / sr, 3), "compute_s": round(time.time() - t1, 1),
-                      **({"seed": a.seed} if a.seed != 1234 else {}), **({"spoken_decimals": True} if said != speak(l["text"], lex) else {}),
+                      **({"seed": a.seed} if a.seed != 1234 else {}), **({"spoken_decimals": True} if (said != speak(l["text"], lex) and not a.spoken_numbers) else {}),
                       **({"remade": True} if l["id"] in remake else {})})
         print(takes[-1], flush=True)
         write_meta(all_takes())  # after every take: a stopped run resumes from here
