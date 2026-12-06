@@ -1,9 +1,9 @@
 # Session 06b: Braintrust round 2 and A5's early legal review (001-nvidia)
 
-A session that wrote none of stage 06's work reviews it, so the review is independent (D-28, P3). It opens **after Franco's feedback on the table read and story reel v1** (session 06c stops for it); his remarks are notes already, or the first thing to write.
+A session that wrote none of stage 06's work reviews it, so the review is independent (D-28, P3). Franco accepted the table read and story reel v1 without remarks (**D-59**, 2026-12-06); the open listening points (L04.01.02 'writing'/'running', L09.01.01 'model'/'models') and note N0061 are for this session to weigh.
 
 ## Read first
-- `CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-58; most relevant: **D-18** ElevenLabs grey zone, **D-33** music shortlist from V1, **D-48**/**D-50** real people, **D-54**/**D-55** bubbles and hook, **D-56** 160 wpm, **D-58** look AB).
+- `CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-59; most relevant: **D-18** ElevenLabs grey zone, **D-33** music shortlist from V1, **D-48**/**D-50** real people, **D-54**/**D-55** bubbles and hook, **D-56** 160 wpm, **D-58** look AB).
 - Card `docs/system/stages/06-table-read-story-reel.md` (T1r–T5r, V1), `formats.md` > `notes.json`, bible (`docs/system/bible.en.md`) §1–§9 and §9 above all for the legal part.
 - Skills `wd-braintrust` (round 1 logic written; **write round 2's logic** from this session), `wd-publish` (A5: **write the early legal review's logic**), `wd-judge` rubrics J-P and J-S as lenses only.
 - What to review (and only this, not the authors' reasoning, STATE's narrative or the dossier's prose):
