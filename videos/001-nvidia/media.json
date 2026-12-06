@@ -1419,5 +1419,40 @@
   "drive_id": "1BEz2Y1wnNs_DjSwbq7o9arYiLmotkdvw",
   "added": "2026-12-06",
   "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "renders/blocks/part_0-5249.mp4",
+  "sha256": "7f4d4c787b4227cd3a691513fb9335f0c5dcb0c09eed3100ea16696cc62bc511",
+  "drive_id": "10gCQnBTFIycw0r-HJWmQaMNUoZIrzR_G",
+  "added": "2026-12-06",
+  "by": "A3 (session 08, silent 1080p30 render part, frames 0-5249)"
+ },
+ {
+  "path": "renders/blocks/part_10500-15749.mp4",
+  "sha256": "d3d706d328a69d01d2e5e95923ef4a679f02d45ea3f3a05d262a3c8cfa34c1a0",
+  "drive_id": "1PSTTrW4AJ0VhilhmfsjYncny8HZx9AIE",
+  "added": "2026-12-06",
+  "by": "A3 (session 08, silent 1080p30 render part, frames 10500-15749)"
+ },
+ {
+  "path": "renders/blocks/part_15750-20607.mp4",
+  "sha256": "dba82098b4438070db30c5ed733e84ddcc8e7edc629b875efa40a18df0816110",
+  "drive_id": "1NMnX-nxiB7Y2S1-zS7MTLhrxRYC0qoyh",
+  "added": "2026-12-06",
+  "by": "A3 (session 08, silent 1080p30 render part, frames 15750-20607)"
+ },
+ {
+  "path": "renders/blocks/part_5250-10499.mp4",
+  "sha256": "4b5afc66084fd3fa5ef8ee51c7b24dcff4a492debf9538dd95a3a0d6dd356f93",
+  "drive_id": "179qK_HffliJ9ooaSWBHUN47UyW6II-Of",
+  "added": "2026-12-06",
+  "by": "A3 (session 08, silent 1080p30 render part, frames 5250-10499)"
+ },
+ {
+  "path": "renders/picture_lock.mp4",
+  "sha256": "c6ec432daea91e909e90735bbeeccdf37b37747ada41a52751118aad1ea22c42",
+  "drive_id": "1RxU2C8V75elbfXWkcP5uv2r-Bfz2LC3t",
+  "added": "2026-12-06",
+  "by": "A3 (session 08, picture lock 1080p30, coded sets, locked voice)"
  }
 ]

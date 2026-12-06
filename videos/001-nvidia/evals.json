@@ -610,6 +610,17 @@
    "method": "franco",
    "note": "Franco 2026-12-06 (D-66): 4/5 on second listen, prefers this rhythm (the final voice of session 07, v5 then v6 with the two rewordings); audio locked",
    "date": "2026-12-06"
+  },
+  {
+   "id": "PI5",
+   "stage": "08",
+   "value": 651,
+   "threshold": "≤ 1 h for 12 min (target from T3)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-06",
+   "version": "picture lock v1 (script v6, locked voice)",
+   "note": "wall time 651 s (10 min 51 s) for 686.9 s at 1080p30, 4 parts of about 5,250 frames, concurrency 4, 4 CPU, no GPU; assembly (stream copy + AAC) a few seconds; measured"
   }
  ]
 }

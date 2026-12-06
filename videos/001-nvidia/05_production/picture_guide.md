@@ -26,7 +26,7 @@ Session 08, 2026-12-06. Image en 1080p30 sur la voix verrouillée (script v6, 68
 | PI3 documents montrés avec leur source | 8 plans | ≥ 3 |
 | FR1 cadrage | 0 échec sur 1 366 contrôles | 0 |
 | MO1 vitesse des gestes | 20 petits dépassements, tous ≤ 1,35 × la limite (mains et têtes, liste dans `reports/motion.json`) | non bloquant tant que vous n'avez pas calibré |
-| PI5 temps de rendu | voir le résumé de la session (mesuré) | ≤ 1 h |
+| PI5 temps de rendu | **10 min 51 s** (651 s pour 686,9 s, 4 CPU, mesuré) | ≤ 1 h |
 
 ## À regarder en particulier
 1. **Les pages de documents** (0:06, 5:35, 6:25, 7:02, 9:26, 10:00) : lisibles en 1080p ? La police est Inter (déjà sous licence) ; une police à empattements, plus « document officiel », demanderait un nouveau paquet.
