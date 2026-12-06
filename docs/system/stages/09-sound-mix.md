@@ -1,4 +1,6 @@
 # 09 Sound and mix → V3b
+
+> **[decided D-63]** This stage is run **with Franco**: the session calls on him for the sound, music and mix choices and the listening checks, instead of working alone.
 **Owner**: A4 (`wd-sound`) · **Gate**: ✋ V3b · **Practice**: P13 (picture lock, then spotting, then sound)
 
 ## Goal

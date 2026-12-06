@@ -1,5 +1,7 @@
 # Session 06b: Braintrust round 2 and A5's early legal review (001-nvidia)
 
+> **Skipped by Franco (D-63, 2026-12-06).** Not to run. Legal review stays at stage 10; the open listening points go to stage 07.
+
 A session that wrote none of stage 06's work reviews it, so the review is independent (D-28, P3). Franco accepted the table read and story reel v1 without remarks (**D-59**, 2026-12-06); the open listening points (L04.01.02 'writing'/'running', L09.01.01 'model'/'models') and note N0061 are for this session to weigh.
 
 ## Read first
