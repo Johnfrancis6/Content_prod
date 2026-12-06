@@ -599,6 +599,17 @@
    "method": "franco",
    "note": "Franco 2026-12-06: 3/5; yes to the two rewordings (D-65); what is missing for 4 not said yet",
    "date": "2026-12-06"
+  },
+  {
+   "id": "VO4",
+   "stage": "07",
+   "version": "final voice, script v6 (session 07)",
+   "value": 4,
+   "threshold": "Franco ≥ 4 / 5; ≤ 5 lines flagged",
+   "pass": true,
+   "method": "franco",
+   "note": "Franco 2026-12-06 (D-66): 4/5 on second listen, prefers this rhythm (the final voice of session 07, v5 then v6 with the two rewordings); audio locked",
+   "date": "2026-12-06"
   }
  ]
 }
