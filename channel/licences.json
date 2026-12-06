@@ -235,7 +235,7 @@
    "url": "https://huggingface.co/Systran/faster-whisper-small.en",
    "checked": "2026-12-05",
    "status": "ok",
-   "notes": "used by A4 to confirm sample texts and check Qwen takes (word error), stage 05 session"
+   "notes": "used by A4 to confirm sample texts and check Qwen takes (word error), stage 05 session; session 06d (2026-12-06): word times of the table read for the animation test (src/anim/make_anim_data.py)"
   },
   {
    "id": "LIC-PY-0002",
@@ -246,6 +246,16 @@
    "checked": "2026-12-06",
    "status": "ok",
    "notes": "stage 06 table read (qwen_takes.py, f0_check.py); session 06c"
+  },
+  {
+   "id": "LIC-PY-0003",
+   "item": "numpy 2.5.3: Python library used by src/anim/make_anim_data.py (mouth amplitude per frame from the table read), never published",
+   "kind": "tool",
+   "source": "PyPI",
+   "licence": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 (package metadata License-Expression, read 2026-12-06)",
+   "checked": "2026-12-06",
+   "status": "ok",
+   "notes": "session 06d; @remotion/media-utils was considered (brief) but not used: the amplitude is computed once in Python, same measure, no audio decoding in each render tab"
   }
  ]
 }

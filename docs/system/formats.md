@@ -199,6 +199,7 @@ The table read and the story reel live on Drive (scratch voices, never published
              {"kind": "component", "name": "MoneyFlow", "props": {"from": "Consortium", "to": "Company", "amount_fact": "F012", "direction": "ltr"}}],
   "hold_after_impact_s": 1.0, "source_on_screen": "SRC01 p.142"}]}
 ```
+*Extension tested in session 06d (D-60, animation test, not yet approved by Franco)*: a top-level `scenes[]` holds the staging each shot films (`shot.scene`): `set`, `furniture[]`, `cast[]` (id, look, x, ground, scale, facing `tw`, `seated`, `actions[]` with `do` and `t` in seconds: walk, turn, sit, stand, reach, carry, point, cross, chin, shrug, open, beat, nod, shake, lean, look-down, face, drink; `voiceover` line ids keep the mouth closed), `props[]` (`keys[]`: at rest `x, y` or in a hand `by: "CH01:R"`) and `items[]` (doc, counter, ledger, flow, timeline). `camera.from` / `camera.to` are `[centre x, centre y, zoom]` in the wide frame; `fg` places an actor seen from behind for an over-the-shoulder. Code: `system/remotion/src/anim/` (README).
 
 ## `assets.json` and prompt batches (A3)
 ```json
