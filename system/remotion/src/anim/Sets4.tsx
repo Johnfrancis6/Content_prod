@@ -243,10 +243,11 @@ export const Prop4: React.FC<{kind: string; x: number; y: number; rot?: number; 
         {open > 0.05 ? (
           <g>
             <path d={`M -76 -12 L -70 ${-12 - lid} L 70 ${-12 - lid} L 76 -12 Z`} fill="#2a2e33" stroke={s.ink} strokeWidth={4} />
-            <path d={`M -62 -18 L -58 ${-6 - lid} L 58 ${-6 - lid} L 62 -18 Z`} fill="#050607" />
+            <path d={`M -62 -18 L -58 ${-6 - lid} L 58 ${-6 - lid} L 62 -18 Z`} fill={state >= 3 ? '#1d3a2a' : '#050607'} />
+            {state >= 3 && <circle cx={0} cy={-12 - lid * 0.55} r={9} fill="#d9d2c0" />}
           </g>
         ) : <Ink d={handRect(-80, -20, 160, 9, W, 1601)} fill="#9aa1a8" w={s.detailW * 0.5} />}
-        {state >= 2 && <g><Ink d={handRect(-20, -11, 40, 8, 1, 1602)} fill="#3a3f45" w={2.5} /><circle cx={0} cy={-7} r={18} fill="none" stroke="#ffb627" strokeWidth={4} /></g>}
+        {state >= 2 && state < 3 && <g><Ink d={handRect(-20, -11, 40, 8, 1, 1602)} fill="#3a3f45" w={2.5} /><circle cx={0} cy={-7} r={18} fill="none" stroke="#ffb627" strokeWidth={4} /></g>}
       </>);
     }
     case 'folder':
@@ -322,9 +323,9 @@ export const Curve: React.FC<{t: number; points: Pt[]; style?: 'curve' | 'bars';
       })}
       {tag && t > tag.t - 0.3 && (
         <g opacity={ease((t - tag.t + 0.3) / 0.5)}>
-          <path d={handRect(1180, 330, 360, 150, 3, 1720)} fill="rgba(16,22,25,0.84)" stroke="#141414" strokeWidth={5} />
-          <text x={1360} y={420} textAnchor="middle" fontFamily="Caveat Brush" fontSize={84} fill={col}>{formatFact(tag.fact)}</text>
-          <text x={1360} y={462} textAnchor="middle" fontFamily="Shantell Sans" fontSize={26} fill="#f3ede4">{tag.label}</text>
+          <path d={handRect(460, 250, 360, 150, 3, 1720)} fill="rgba(16,22,25,0.84)" stroke="#141414" strokeWidth={5} />
+          <text x={640} y={340} textAnchor="middle" fontFamily="Caveat Brush" fontSize={84} fill={col}>{formatFact(tag.fact)}</text>
+          <text x={640} y={382} textAnchor="middle" fontFamily="Shantell Sans" fontSize={26} fill="#f3ede4">{tag.label}</text>
         </g>
       )}
     </g>
@@ -378,7 +379,7 @@ export const WorldMap: React.FC<{t: number; t0: number}> = ({t, t0}) => {
   return (
     <g opacity={k}>
       <rect x={BIG.x} y={BIG.y} width={BIG.w} height={BIG.h} fill="#2b2f36" />
-      <rect x={BIG.x} y={BIG.y} width={BIG.w / 2 + 500} height={BIG.h} fill="#ffcf7a" opacity={0.05} />
+      <rect x={BIG.x} y={BIG.y} width={1460} height={BIG.h} fill="#ffcf7a" opacity={0.05} />
       <rect x={960} y={BIG.y} width={BIG.w / 2} height={BIG.h} fill="#8fb3c4" opacity={0.06} />
       <path d="M 120 300 Q 260 180 420 240 Q 560 300 520 430 Q 480 560 560 700 Q 520 820 420 780 Q 330 640 250 560 Q 120 470 120 300 Z" fill="#59636e" stroke="#141414" strokeWidth={5} />
       <path d="M 1160 260 Q 1400 160 1650 230 Q 1820 300 1790 440 Q 1740 560 1600 600 Q 1450 640 1360 560 Q 1220 480 1160 260 Z" fill="#59636e" stroke="#141414" strokeWidth={5} />
@@ -413,7 +414,7 @@ export const ShareBars: React.FC<{t: number; bars: {who: string; pct: number; la
             <text x={x} y={y - 18} fontFamily="Shantell Sans" fontWeight={500} fontSize={32} fill="#f3ede4">{b.label}</text>
             <path d={handRect(x, y, w, 110, s.wobble, 1950 + i)} fill="#d9d2c0" stroke="#141414" strokeWidth={5} />
             <path d={`M ${x + 6} ${y + 6} L ${x + 6 + (w - 12) * (b.pct / 100) * k} ${y + 6} L ${x + 6 + (w - 12) * (b.pct / 100) * k} ${y + 104} L ${x + 6} ${y + 104} Z`} fill={i === 0 ? '#c9a24a' : '#ffb627'} />
-            <text x={x + 30} y={y + 76} fontFamily="Shantell Sans" fontWeight={800} fontSize={50} fill="#000">{b.who} {Math.round(b.pct * k)}%</text>
+            <text x={x + 30} y={y + 76} fontFamily="Shantell Sans" fontWeight={800} fontSize={50} fill="#000">{b.who} {k >= 1 ? b.pct : Math.round(b.pct * k)}%</text>
           </g>
         );
       })}

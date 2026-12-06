@@ -236,7 +236,7 @@ export const ShareBar: React.FC<{t: number; t0: number; t1: number; pct: number;
       <rect x={BIG.x} y={BIG.y} width={BIG.w} height={BIG.h} fill={mix(s.wall, '#000000', 0.25)} />
       <Ink d={handRect(x, 470, w, 140, s.wobble, 1100)} fill="#d9d2c0" w={s.lineW} />
       <path d={`M ${x + 6} 476 L ${x + 6 + (w - 12) * (pct / 100) * k} 476 L ${x + 6 + (w - 12) * (pct / 100) * k} 604 L ${x + 6} 604 Z`} fill="#ffb627" />
-      <text x={x + 30} y={560} fontFamily="Shantell Sans" fontWeight={800} fontSize={54} fill="#000" opacity={clamp(k * 2)}>{who} {Math.round(pct * k)}%</text>
+      <text x={x + 30} y={560} fontFamily="Shantell Sans" fontWeight={800} fontSize={54} fill="#000" opacity={clamp(k * 2)}>{who} {k >= 1 ? pct : Math.round(pct * k)}%</text>
       <text x={x + w - 20} y={560} textAnchor="end" fontFamily="Shantell Sans" fontWeight={500} fontSize={40} fill="#3a3a3a" opacity={clamp((k - 0.8) * 5)}>everyone else</text>
       <text x={960} y={690} textAnchor="middle" fontFamily="Shantell Sans" fontWeight={500} fontSize={34} fill="#f3ede4">{label}</text>
     </g>

@@ -2,14 +2,14 @@
  "video": "001-nvidia",
  "fps": 30,
  "version": "reel_v2",
- "scope": "story reel v2 (session 06e), 0.0-449.2 s",
+ "scope": "story reel v2 (session 06e), 0.0-688.6 s",
  "excerpt": [
   0.0,
   688.592
  ],
  "covered": [
   0.0,
-  449.168
+  688.592
  ],
  "scenes": [
   {
@@ -3239,6 +3239,1463 @@
      ]
     }
    ]
+  },
+  {
+   "id": "B10.01",
+   "block": "B10.01",
+   "start": 449.168,
+   "end": 462.772,
+   "set": "netmap",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "netmap",
+     "nodes": [
+      {
+       "id": "nv",
+       "label": "Nvidia",
+       "x": 620,
+       "y": 540,
+       "t": 444.168
+      },
+      {
+       "id": "mel",
+       "label": "Mellanox",
+       "x": 1420,
+       "y": 300,
+       "t": 450.928,
+       "fact": "F034"
+      },
+      {
+       "id": "arm",
+       "label": "Arm",
+       "x": 1420,
+       "y": 760,
+       "t": 457.348,
+       "fact": "F035"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B10.02",
+   "block": "B10.02",
+   "start": 462.772,
+   "end": 484.982,
+   "set": "letters",
+   "cast": [
+    {
+     "id": "CH15a",
+     "cast": "CH15",
+     "look": "CH15 executive, faceless",
+     "x": 300,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        640,
+        698
+       ],
+       "d": 34,
+       "hand": "R",
+       "amount": 28,
+       "t": 466.472
+      },
+      {
+       "do": "cross",
+       "d": 200,
+       "t": 468.272
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH15b",
+     "cast": "CH15",
+     "look": "CH15 executive, faceless",
+     "x": 460,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        680,
+        698
+       ],
+       "d": 34,
+       "hand": "R",
+       "amount": 28,
+       "t": 466.852
+      },
+      {
+       "do": "cross",
+       "d": 200,
+       "t": 468.652
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH15c",
+     "cast": "CH15",
+     "look": "CH15 executive, faceless",
+     "x": 1620,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.6,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1280,
+        698
+       ],
+       "d": 34,
+       "hand": "L",
+       "amount": 28,
+       "t": 467.612
+      },
+      {
+       "do": "cross",
+       "d": 200,
+       "t": 469.412
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [
+    {
+     "id": "letter0",
+     "kind": "letter",
+     "keys": [
+      {
+       "t": 461.772,
+       "by": "CH15a:R"
+      },
+      {
+       "t": 467.172,
+       "x": 640,
+       "y": 704
+      },
+      {
+       "t": 467.672,
+       "x": 940,
+       "y": 704,
+       "glide": 1.2
+      }
+     ]
+    },
+    {
+     "id": "letter1",
+     "kind": "letter",
+     "keys": [
+      {
+       "t": 461.772,
+       "by": "CH15b:R"
+      },
+      {
+       "t": 467.552,
+       "x": 680,
+       "y": 704
+      },
+      {
+       "t": 468.052,
+       "x": 970,
+       "y": 698,
+       "glide": 1.2
+      }
+     ]
+    },
+    {
+     "id": "letter2",
+     "kind": "letter",
+     "keys": [
+      {
+       "t": 461.772,
+       "by": "CH15c:L"
+      },
+      {
+       "t": 468.312,
+       "x": 1280,
+       "y": 704
+      },
+      {
+       "t": 468.812,
+       "x": 1000,
+       "y": 692,
+       "glide": 1.2
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "recon": true,
+   "day": true,
+   "lamp": "off",
+   "furniture": [
+    {
+     "kind": "table",
+     "x0": 560,
+     "x1": 1360,
+     "top": 704
+    }
+   ]
+  },
+  {
+   "id": "B10.02b",
+   "block": "B10.02",
+   "start": 462.772,
+   "end": 484.982,
+   "set": "hearing",
+   "cast": [
+    {
+     "id": "CH16a",
+     "cast": "CH16",
+     "look": "CH16 commissioner, faceless",
+     "x": 520,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.05,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        580,
+        190
+       ],
+       "d": 330,
+       "hand": "R",
+       "hold": true,
+       "amount": 42,
+       "t": 475.708
+      },
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 477.922
+      }
+     ],
+     "silent": true,
+     "behind": "counter"
+    },
+    {
+     "id": "CH16b",
+     "cast": "CH16",
+     "look": "CH16 commissioner, faceless",
+     "x": 820,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.05,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        880,
+        190
+       ],
+       "d": 330,
+       "hand": "R",
+       "hold": true,
+       "amount": 42,
+       "t": 475.958
+      },
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 477.922
+      }
+     ],
+     "silent": true,
+     "behind": "counter"
+    },
+    {
+     "id": "CH16c",
+     "cast": "CH16",
+     "look": "CH16 commissioner, faceless",
+     "x": 1120,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.05,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1180,
+        190
+       ],
+       "d": 330,
+       "hand": "R",
+       "hold": true,
+       "amount": 42,
+       "t": 476.208
+      },
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 477.922
+      }
+     ],
+     "silent": true,
+     "behind": "counter"
+    },
+    {
+     "id": "CH16d",
+     "cast": "CH16",
+     "look": "CH16 commissioner, faceless",
+     "x": 1420,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.05,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1480,
+        190
+       ],
+       "d": 330,
+       "hand": "R",
+       "hold": true,
+       "amount": 42,
+       "t": 476.458
+      },
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 477.922
+      }
+     ],
+     "silent": true,
+     "behind": "counter"
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "counter",
+     "fact": "F074",
+     "t0": 476.308,
+     "t1": 476.948,
+     "t2": 477.922,
+     "pos": [
+      960,
+      170
+     ],
+     "label": "the FTC commissioners' vote"
+    }
+   ],
+   "recon": true,
+   "day": true,
+   "lamp": "off",
+   "furniture": [
+    {
+     "kind": "counter",
+     "x0": 260,
+     "x1": 1680,
+     "top": 700
+    }
+   ]
+  },
+  {
+   "id": "B10.03",
+   "block": "B10.03",
+   "start": 484.982,
+   "end": 508.482,
+   "set": "netmap",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "netmap",
+     "nodes": [
+      {
+       "id": "nv",
+       "label": "Nvidia",
+       "x": 620,
+       "y": 540,
+       "t": 444.168
+      },
+      {
+       "id": "mel",
+       "label": "Mellanox",
+       "x": 1420,
+       "y": 300,
+       "t": 450.928,
+       "fact": "F034"
+      },
+      {
+       "id": "arm",
+       "label": "Arm",
+       "x": 1420,
+       "y": 760,
+       "t": 457.348,
+       "fact": "F035",
+       "erase": 488.602
+      }
+     ]
+    },
+    {
+     "kind": "counter",
+     "fact": "F063",
+     "t0": 492.416,
+     "t1": 493.396,
+     "pos": [
+      700,
+      820
+     ],
+     "label": "paid in advance, kept by Arm's owner"
+    }
+   ]
+  },
+  {
+   "id": "B10.03b",
+   "block": "B10.03",
+   "start": 484.982,
+   "end": 508.482,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1: our own way"
+      },
+      {
+       "label": "Bet 2: their standard"
+      },
+      {
+       "label": "Bet 3: CUDA"
+      },
+      {
+       "label": "Bet 4: buy the roads",
+       "t": 497.05
+      }
+     ],
+     "stamps": [
+      {
+       "row": 0,
+       "text": "lost",
+       "t": 248.276,
+       "tone": "down"
+      },
+      {
+       "row": 1,
+       "text": "won",
+       "t": 248.276,
+       "tone": "up"
+      },
+      {
+       "row": 2,
+       "text": "Nvidia's score",
+       "t": 401.431,
+       "tone": "up"
+      },
+      {
+       "row": 3,
+       "text": "1 bought, 1 lost",
+       "t": 501.37,
+       "tone": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B11.01",
+   "block": "B11.01",
+   "start": 508.482,
+   "end": 531.136,
+   "set": "curve",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "curve",
+     "points": [
+      {
+       "fact": "F042",
+       "t": 514.648,
+       "label": "fiscal 2023"
+      },
+      {
+       "fact": "F043",
+       "t": 517.385,
+       "label": "fiscal 2024"
+      },
+      {
+       "fact": "F044",
+       "t": 517.965,
+       "label": "fiscal 2025"
+      },
+      {
+       "fact": "F045",
+       "t": 519.485,
+       "label": "fiscal 2026"
+      }
+     ],
+     "tag": {
+      "fact": "F051",
+      "t": 522.711,
+      "label": "fiscal 2026 against fiscal 2023"
+     },
+     "title": "Nvidia's revenue"
+    }
+   ]
+  },
+  {
+   "id": "B11.01b",
+   "block": "B11.01",
+   "start": 508.482,
+   "end": 531.136,
+   "set": "insert",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "sharebar",
+     "t0": 526.42,
+     "t1": 527.82,
+     "pct": 89.7,
+     "who": "Data center",
+     "label": "share of Nvidia's revenue, fiscal 2026"
+    }
+   ]
+  },
+  {
+   "id": "B11.02",
+   "block": "B11.02",
+   "start": 531.136,
+   "end": 548.596,
+   "set": "keynote",
+   "cast": [
+    {
+     "id": "CH05",
+     "cast": "CH05",
+     "look": "2024–26",
+     "x": 920,
+     "ground": 705,
+     "scale": 0.5,
+     "tw": 0.15,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 980,
+       "tw": 0.1,
+       "t": 531.436
+      },
+      {
+       "do": "open",
+       "hand": "L",
+       "d": 40,
+       "t": 534.516
+      },
+      {
+       "do": "reach",
+       "at": [
+        1040,
+        520
+       ],
+       "d": 150,
+       "hand": "R",
+       "hold": true,
+       "amount": 26,
+       "t": 535.067
+      },
+      {
+       "do": "beat",
+       "hand": "L",
+       "d": 20,
+       "t": 536.667
+      },
+      {
+       "do": "beat",
+       "hand": "L",
+       "d": 20,
+       "t": 539.427
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "board",
+     "kind": "board",
+     "keys": [
+      {
+       "t": 530.136,
+       "x": 3000,
+       "y": 0
+      },
+      {
+       "t": 535.067,
+       "by": "CH05:R"
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "recon": true,
+   "lamp": "off"
+  },
+  {
+   "id": "B11.02b",
+   "block": "B11.02",
+   "start": 531.136,
+   "end": 548.596,
+   "set": "counter",
+   "cast": [
+    {
+     "id": "CH02",
+     "cast": "CH02",
+     "look": "2017 miner",
+     "x": 900,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": 6,
+       "d": 80,
+       "t": 541.03
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.6,
+       "d": 50,
+       "t": 545.35
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH17",
+     "cast": "CH17",
+     "look": "2017",
+     "x": 1300,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.6,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 541.03
+      },
+      {
+       "do": "chin",
+       "d": 60,
+       "t": 547.11
+      }
+     ],
+     "behind": "counter",
+     "silent": true
+    }
+   ],
+   "props": [
+    {
+     "id": "laptop",
+     "kind": "laptop",
+     "keys": [
+      {
+       "t": 531.136,
+       "x": 1100,
+       "y": 690,
+       "state": 3
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "counter",
+     "fact": "F058",
+     "t0": 544.65,
+     "t1": 544.99,
+     "pos": [
+      960,
+      200
+     ],
+     "label": "market value, October 2025"
+    }
+   ],
+   "recon": true,
+   "lamp": "dim",
+   "furniture": [
+    {
+     "kind": "counter",
+     "x0": 960,
+     "x1": 1560,
+     "top": 690
+    }
+   ]
+  },
+  {
+   "id": "B11.03",
+   "block": "B11.03",
+   "start": 548.596,
+   "end": 559.026,
+   "set": "curve",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "curve",
+     "points": [
+      {
+       "fact": "F042",
+       "t": 508.482,
+       "label": "fiscal 2023"
+      },
+      {
+       "fact": "F043",
+       "t": 508.482,
+       "label": "fiscal 2024"
+      },
+      {
+       "fact": "F044",
+       "t": 508.482,
+       "label": "fiscal 2025"
+      },
+      {
+       "fact": "F045",
+       "t": 508.482,
+       "label": "fiscal 2026"
+      }
+     ],
+     "cold": 548.596,
+     "title": "Nvidia's revenue"
+    },
+    {
+     "kind": "counter",
+     "fact": "F059",
+     "t0": 554.881,
+     "t1": 555.521,
+     "pos": [
+      960,
+      560
+     ],
+     "label": "value lost in one day, January 2025"
+    }
+   ]
+  },
+  {
+   "id": "B12.01",
+   "block": "B12.01",
+   "start": 559.026,
+   "end": 568.266,
+   "set": "curve",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "curve",
+     "points": [
+      {
+       "fact": "F042",
+       "t": 508.482,
+       "label": "fiscal 2023"
+      },
+      {
+       "fact": "F043",
+       "t": 508.482,
+       "label": "fiscal 2024"
+      },
+      {
+       "fact": "F044",
+       "t": 508.482,
+       "label": "fiscal 2025"
+      },
+      {
+       "fact": "F045",
+       "t": 508.482,
+       "label": "fiscal 2026"
+      }
+     ],
+     "cold": 548.596,
+     "title": "Nvidia's revenue"
+    },
+    {
+     "kind": "counter",
+     "fact": "F060",
+     "t0": 561.486,
+     "t1": 563.126,
+     "pos": [
+      960,
+      560
+     ],
+     "label": "the same day, as Tom's Hardware counted"
+    }
+   ],
+   "lamp": "off"
+  },
+  {
+   "id": "B12.01b",
+   "block": "B12.01",
+   "start": 559.026,
+   "end": 568.266,
+   "set": "curve",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "curve",
+     "points": [
+      {
+       "fact": "F042",
+       "t": 508.482,
+       "label": "fiscal 2023"
+      },
+      {
+       "fact": "F043",
+       "t": 508.482,
+       "label": "fiscal 2024"
+      },
+      {
+       "fact": "F044",
+       "t": 508.482,
+       "label": "fiscal 2025"
+      },
+      {
+       "fact": "F045",
+       "t": 508.482,
+       "label": "fiscal 2026"
+      }
+     ],
+     "cold": 548.596,
+     "title": "Nvidia's revenue"
+    },
+    {
+     "kind": "counter",
+     "fact": "F059",
+     "t0": 563.686,
+     "t1": 565.006,
+     "pos": [
+      960,
+      560
+     ],
+     "label": "as Reuters counted: a record one-day loss"
+    }
+   ],
+   "lamp": "off"
+  },
+  {
+   "id": "B12.02",
+   "block": "B12.02",
+   "start": 568.266,
+   "end": 592.231,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F037",
+     "lines": 10,
+     "highlights": [
+      {
+       "rows": [
+        3,
+        4
+       ],
+       "t": 572.586
+      },
+      {
+       "rows": [
+        5
+       ],
+       "t": 576.006
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B12.02b",
+   "block": "B12.02",
+   "start": 568.266,
+   "end": 592.231,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F039",
+     "lines": 11,
+     "highlights": [
+      {
+       "rows": [
+        4,
+        5
+       ],
+       "t": 580.31
+      }
+     ]
+    },
+    {
+     "kind": "counter",
+     "fact": "F039",
+     "t0": 581.682,
+     "t1": 582.182,
+     "pos": [
+      1380,
+      760
+     ],
+     "label": "charge on the H20, fiscal 2026"
+    }
+   ]
+  },
+  {
+   "id": "B12.02c",
+   "block": "B12.02",
+   "start": 568.266,
+   "end": 592.231,
+   "set": "worldmap",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "worldmap",
+     "t0": 586.356
+    }
+   ]
+  },
+  {
+   "id": "B12.03",
+   "block": "B12.03",
+   "start": 592.231,
+   "end": 602.877,
+   "set": "meeting",
+   "cast": [
+    {
+     "id": "CH04",
+     "cast": "CH04",
+     "look": "2022",
+     "x": 470,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.7,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        700,
+        698
+       ],
+       "d": 40,
+       "hand": "R",
+       "amount": 20,
+       "t": 592.331
+      },
+      {
+       "do": "open",
+       "hand": "L",
+       "d": 30,
+       "t": 597.505
+      },
+      {
+       "do": "nod",
+       "amount": 7,
+       "d": 24,
+       "t": 601.671
+      }
+     ]
+    },
+    {
+     "id": "CH11",
+     "cast": "CH11",
+     "look": "2022",
+     "x": 1540,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.7,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 594.311
+      },
+      {
+       "do": "reach",
+       "at": [
+        1330,
+        698
+       ],
+       "d": 50,
+       "hand": "L",
+       "amount": 22,
+       "t": 595.621
+      },
+      {
+       "do": "face",
+       "set": "worried",
+       "amount": 0.6,
+       "d": 60,
+       "t": 599.073
+      },
+      {
+       "do": "look-down",
+       "d": 80,
+       "t": 602.011
+      }
+     ]
+    },
+    {
+     "id": "CH03",
+     "cast": "CH03",
+     "look": "2026, faceless",
+     "x": 1000,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.1,
+     "actions": [],
+     "behind": "counter",
+     "silent": true
+    }
+   ],
+   "props": [
+    {
+     "id": "folder",
+     "kind": "folder",
+     "keys": [
+      {
+       "t": 591.231,
+       "by": "CH04:R"
+      },
+      {
+       "t": 593.131,
+       "x": 700,
+       "y": 704
+      },
+      {
+       "t": 594.311,
+       "x": 1300,
+       "y": 704,
+       "glide": 1.4
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "recon": true,
+   "lamp": "low",
+   "furniture": [
+    {
+     "kind": "counter",
+     "x0": 640,
+     "x1": 1360,
+     "top": 704
+    }
+   ]
+  },
+  {
+   "id": "B12.04",
+   "block": "B12.04",
+   "start": 602.877,
+   "end": 621.374,
+   "set": "document",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "doc",
+     "fact": "F053",
+     "lines": 11,
+     "highlights": [
+      {
+       "rows": [
+        3,
+        4
+       ],
+       "t": 605.957
+      },
+      {
+       "rows": [
+        5
+       ],
+       "t": 608.617
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B12.04b",
+   "block": "B12.04",
+   "start": 602.877,
+   "end": 621.374,
+   "set": "bars",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "bars",
+     "bars": [
+      {
+       "who": "Customer A",
+       "pct": 22,
+       "fact": "F053",
+       "label": "fiscal 2026, one direct customer, unnamed",
+       "t": 610.98
+      },
+      {
+       "who": "Customer B",
+       "pct": 14,
+       "fact": "F053",
+       "label": "fiscal 2026, another",
+       "t": 611.92
+      },
+      {
+       "who": "Diamond",
+       "pct": 86,
+       "fact": "F011",
+       "label": "1995, one buyer",
+       "t": 614.654
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B13.01",
+   "block": "B13.01",
+   "start": 621.374,
+   "end": 624.374,
+   "set": "arcadestreet",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "lamp": "off"
+  },
+  {
+   "id": "B13.02",
+   "block": "B13.02",
+   "start": 624.374,
+   "end": 642.601,
+   "set": "arcade",
+   "cast": [
+    {
+     "id": "CH05",
+     "cast": "CH05",
+     "look": "2024–26",
+     "x": 820,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.35,
+     "actions": [
+      {
+       "do": "nod",
+       "amount": 6,
+       "d": 26,
+       "t": 627.574
+      },
+      {
+       "do": "reach",
+       "at": [
+        960,
+        640
+       ],
+       "d": 60,
+       "hand": "R",
+       "amount": 24,
+       "t": 630.813
+      },
+      {
+       "do": "face",
+       "set": "soft",
+       "amount": 0.5,
+       "d": 80,
+       "t": 639.559
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH08",
+     "cast": "CH08",
+     "look": "Tokyo 2026",
+     "x": 1100,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.35,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        965,
+        640
+       ],
+       "d": 60,
+       "hand": "L",
+       "amount": 24,
+       "t": 630.813
+      },
+      {
+       "do": "nod",
+       "amount": 6,
+       "d": 26,
+       "t": 631.353
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "lamp": "off"
+  },
+  {
+   "id": "B13.03",
+   "block": "B13.03",
+   "start": 642.601,
+   "end": 685.592,
+   "set": "workshop",
+   "cast": [],
+   "props": [
+    {
+     "id": "ledger",
+     "kind": "ledger-closed",
+     "keys": [
+      {
+       "t": 642.601,
+       "x": 1060,
+       "y": 698
+      }
+     ]
+    }
+   ],
+   "items": [],
+   "lamp": "low"
+  },
+  {
+   "id": "B13.03b",
+   "block": "B13.03",
+   "start": 642.601,
+   "end": 685.592,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1: our own way"
+      },
+      {
+       "label": "Bet 2: their standard"
+      },
+      {
+       "label": "Bet 3: CUDA",
+       "flag": {
+        "text": "CUDA to AI: our reading",
+        "t": 675.479
+       }
+      },
+      {
+       "label": "Bet 4: buy the roads"
+      }
+     ],
+     "stamps": [
+      {
+       "row": 0,
+       "text": "lost",
+       "t": 248.276,
+       "tone": "down"
+      },
+      {
+       "row": 1,
+       "text": "won",
+       "t": 248.276,
+       "tone": "up"
+      },
+      {
+       "row": 2,
+       "text": "Nvidia's score",
+       "t": 401.431,
+       "tone": "up"
+      },
+      {
+       "row": 3,
+       "text": "1 bought, 1 lost",
+       "t": 484.982,
+       "tone": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B13.03c",
+   "block": "B13.03",
+   "start": 642.601,
+   "end": 685.592,
+   "set": "insert",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "sharebar",
+     "t0": 661.0889999999999,
+     "t1": 663.449,
+     "pct": 89.7,
+     "who": "Data center",
+     "label": "share of Nvidia's revenue, fiscal 2026"
+    }
+   ]
+  },
+  {
+   "id": "B13.03d",
+   "block": "B13.03",
+   "start": 642.601,
+   "end": 685.592,
+   "set": "curve",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "curve",
+     "style": "bars",
+     "title": "Nvidia's revenue",
+     "points": [
+      {
+       "fact": "F024",
+       "t": 666.3570000000001,
+       "label": "fiscal 2009"
+      },
+      {
+       "fact": "F045",
+       "t": 667.677,
+       "label": "fiscal 2026"
+      }
+     ],
+     "tag": {
+      "fact": "F052",
+      "t": 668.117,
+      "label": "fiscal 2026 against fiscal 2009"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B13.03e",
+   "block": "B13.03",
+   "start": 642.601,
+   "end": 685.592,
+   "set": "worldmap",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "worldmap",
+     "t0": 677.968
+    }
+   ]
+  },
+  {
+   "id": "B13.03f",
+   "block": "B13.03",
+   "start": 642.601,
+   "end": 685.592,
+   "set": "ledger",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "ledger",
+     "rows": [
+      {
+       "label": "Bet 1: our own way"
+      },
+      {
+       "label": "Bet 2: their standard"
+      },
+      {
+       "label": "Bet 3: CUDA",
+       "flag": {
+        "text": "CUDA to AI: our reading",
+        "t": 675.479
+       }
+      },
+      {
+       "label": "Bet 4: buy the roads"
+      },
+      {
+       "label": "Next line: still open",
+       "t": 683.136
+      }
+     ],
+     "stamps": [
+      {
+       "row": 0,
+       "text": "lost",
+       "t": 248.276,
+       "tone": "down"
+      },
+      {
+       "row": 1,
+       "text": "won",
+       "t": 248.276,
+       "tone": "up"
+      },
+      {
+       "row": 2,
+       "text": "Nvidia's score",
+       "t": 401.431,
+       "tone": "up"
+      },
+      {
+       "row": 3,
+       "text": "1 bought, 1 lost",
+       "t": 484.982,
+       "tone": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B13.04",
+   "block": "B13.04",
+   "start": 685.592,
+   "end": 688.592,
+   "set": "workshop",
+   "cast": [],
+   "props": [
+    {
+     "id": "coin",
+     "kind": "coin",
+     "keys": [
+      {
+       "t": 685.592,
+       "x": 960,
+       "y": 698
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "card",
+     "text": "This story stops in July 2026.",
+     "t0": 685.892,
+     "y": 160
+    }
+   ],
+   "lamp": "low"
   }
  ],
  "shots": [
@@ -5986,6 +7443,1207 @@
      1.0
     ]
    }
+  },
+  {
+   "id": "SH10.01.01",
+   "block": "B10.01",
+   "start": 449.168,
+   "end": 455.808,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "NetMap"
+    }
+   ],
+   "source_on_screen": "F034 · SEC EDGAR, 8-K 2020-04-27 Mellanox closing",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Mellanox: the network bought",
+    "from": [
+     900,
+     480,
+     1.0
+    ],
+    "to": [
+     1000,
+     420,
+     1.1
+    ]
+   },
+   "scene": "B10.01"
+  },
+  {
+   "id": "SH10.01.02",
+   "block": "B10.01",
+   "start": 455.808,
+   "end": 462.772,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "NetMap"
+    }
+   ],
+   "source_on_screen": "F035 · SEC EDGAR, 8-K 2020-09-14 Arm agreement",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Arm: a far bigger deal",
+    "from": [
+     1000,
+     560,
+     1.05
+    ],
+    "to": [
+     1040,
+     620,
+     1.15
+    ]
+   },
+   "scene": "B10.01"
+  },
+  {
+   "id": "SH10.02.01",
+   "block": "B10.02",
+   "start": 462.772,
+   "end": 471.508,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH15a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH15b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH15c",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "source_on_screen": "F075 · Fortune/Bloomberg (unnamed sources)",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH15a",
+     "CH15b",
+     "CH15c"
+    ],
+    "move": "push-in",
+    "why": "the rivals' letters slide in"
+   },
+   "scene": "B10.02"
+  },
+  {
+   "id": "SH10.02.02",
+   "block": "B10.02",
+   "start": 471.508,
+   "end": 477.922,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH16a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH16b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH16c",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH16d",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B10.02b",
+   "source_on_screen": "F074 · FTC press release",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH16a",
+     "CH16b",
+     "CH16c",
+     "CH16d"
+    ],
+    "move": "hold",
+    "why": "four hands go up"
+   }
+  },
+  {
+   "id": "SH10.02.03",
+   "block": "B10.02",
+   "start": 477.922,
+   "end": 484.982,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH16b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH16c",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B10.02b",
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH16b",
+     "CH16c"
+    ],
+    "move": "push-in",
+    "why": "a claim no court ever ruled on"
+   }
+  },
+  {
+   "id": "SH10.03.01",
+   "block": "B10.03",
+   "start": 484.982,
+   "end": 492.416,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "NetMap"
+    }
+   ],
+   "source_on_screen": "F036 · SEC EDGAR, 8-K 2022-02-08 Arm termination",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the Arm link erased",
+    "from": [
+     1000,
+     600,
+     1.05
+    ],
+    "to": [
+     1150,
+     680,
+     1.2
+    ]
+   },
+   "scene": "B10.03"
+  },
+  {
+   "id": "SH10.03.02",
+   "block": "B10.03",
+   "start": 492.416,
+   "end": 496.87,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F063"
+     }
+    }
+   ],
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F063 · SEC EDGAR, 8-K 2022-02-08",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the advance, lost",
+    "from": [
+     900,
+     640,
+     1.1
+    ],
+    "to": [
+     860,
+     680,
+     1.22
+    ]
+   },
+   "scene": "B10.03"
+  },
+  {
+   "id": "SH10.03.03",
+   "block": "B10.03",
+   "start": 496.87,
+   "end": 508.482,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B10.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "bet four, scored as far as the documents go",
+    "from": [
+     960,
+     600,
+     1.0
+    ],
+    "to": [
+     960,
+     640,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.01",
+   "block": "B11.01",
+   "start": 508.482,
+   "end": 516.885,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Curve"
+    }
+   ],
+   "source_on_screen": "F042 · SEC EDGAR, XBRL company facts",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the starting point: fiscal 2023",
+    "from": [
+     960,
+     600,
+     1.0
+    ],
+    "to": [
+     900,
+     640,
+     1.08
+    ]
+   },
+   "scene": "B11.01"
+  },
+  {
+   "id": "SH11.01.02",
+   "block": "B11.01",
+   "start": 516.885,
+   "end": 525.16,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Curve"
+    }
+   ],
+   "source_on_screen": "F045 F051 · SEC EDGAR, XBRL company facts",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the curve climbs: eight times",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     1080,
+     480,
+     1.1
+    ]
+   },
+   "scene": "B11.01"
+  },
+  {
+   "id": "SH11.01.03",
+   "block": "B11.01",
+   "start": 525.16,
+   "end": 531.136,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "ShareBar",
+     "props": {
+      "fact": "F050"
+     }
+    }
+   ],
+   "scene": "B11.01b",
+   "source_on_screen": "F050 · SEC EDGAR, 10-K fiscal 2026",
+   "camera": {
+    "move": "slow push-in",
+    "why": "most of it from data centers",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH11.02.01",
+   "block": "B11.02",
+   "start": 531.136,
+   "end": 535.667,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "source_on_screen": "F076 · NVIDIA blog, GTC 2024",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the man in the jacket, at the top of the curve",
+    "from": [
+     960,
+     500,
+     1.15
+    ],
+    "to": [
+     980,
+     480,
+     1.25
+    ]
+   },
+   "scene": "B11.02"
+  },
+  {
+   "id": "SH11.02.02",
+   "block": "B11.02",
+   "start": 535.667,
+   "end": 541.03,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "source_on_screen": "F077 · NVIDIA blog, GTC 2024",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH05"
+    ],
+    "move": "push-in",
+    "why": "his own words, the board held up"
+   },
+   "scene": "B11.02"
+  },
+  {
+   "id": "SH11.02.03",
+   "block": "B11.02",
+   "start": 541.03,
+   "end": 548.596,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH17",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B11.02b",
+   "source_on_screen": "F058 · AP",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH02",
+     "CH17"
+    ],
+    "move": "push-in",
+    "why": "the old customers watch it on a laptop"
+   }
+  },
+  {
+   "id": "SH11.03.01",
+   "block": "B11.03",
+   "start": 548.596,
+   "end": 553.041,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Curve"
+    }
+   ],
+   "camera": {
+    "move": "slow pull-back",
+    "why": "the light turns cold",
+    "from": [
+     1080,
+     480,
+     1.1
+    ],
+    "to": [
+     960,
+     560,
+     1.0
+    ]
+   },
+   "scene": "B11.03"
+  },
+  {
+   "id": "SH11.03.02",
+   "block": "B11.03",
+   "start": 553.041,
+   "end": 559.026,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F059"
+     }
+    }
+   ],
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F059 · Reuters",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a very different Monday",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     560,
+     1.1
+    ]
+   },
+   "scene": "B11.03"
+  },
+  {
+   "id": "SH12.01.01",
+   "block": "B12.01",
+   "start": 559.026,
+   "end": 564.086,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F060"
+     }
+    }
+   ],
+   "source_on_screen": "F060 · Tom's Hardware",
+   "camera": {
+    "move": "hold",
+    "why": "the figure depends on who counted",
+    "from": [
+     960,
+     560,
+     1.1
+    ],
+    "to": [
+     960,
+     560,
+     1.18
+    ]
+   },
+   "scene": "B12.01"
+  },
+  {
+   "id": "SH12.01.02",
+   "block": "B12.01",
+   "start": 564.086,
+   "end": 568.266,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F059"
+     }
+    }
+   ],
+   "scene": "B12.01b",
+   "source_on_screen": "F059 · Reuters",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a Wall Street record",
+    "from": [
+     960,
+     560,
+     1.1
+    ],
+    "to": [
+     960,
+     560,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "SH12.02.01",
+   "block": "B12.02",
+   "start": 568.266,
+   "end": 577.03,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F037"
+     }
+    }
+   ],
+   "source_on_screen": "F037 · SEC EDGAR, 8-K 2022-08-31",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a licence to export",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     930,
+     500,
+     1.14
+    ]
+   },
+   "scene": "B12.02"
+  },
+  {
+   "id": "SH12.02.02",
+   "block": "B12.02",
+   "start": 577.03,
+   "end": 586.956,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Counter",
+     "props": {
+      "amount_fact": "F039"
+     }
+    }
+   ],
+   "scene": "B12.02b",
+   "hold_after_impact_s": 1.0,
+   "source_on_screen": "F039 · SEC EDGAR, 10-K fiscal 2026",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the H20 charge",
+    "from": [
+     1000,
+     560,
+     1.05
+    ],
+    "to": [
+     1120,
+     620,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "SH12.02.03",
+   "block": "B12.02",
+   "start": 586.956,
+   "end": 592.231,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "WorldMap"
+    }
+   ],
+   "scene": "B12.02c",
+   "source_on_screen": "F041 · SEC EDGAR, 10-K fiscal 2026",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a chip pulled two ways",
+    "from": [
+     960,
+     500,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.01",
+   "block": "B12.03",
+   "start": 592.231,
+   "end": 597.085,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH04",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH04",
+     "CH11",
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "the rules slide down the table"
+   },
+   "scene": "B12.03"
+  },
+  {
+   "id": "SH12.03.02",
+   "block": "B12.03",
+   "start": 597.085,
+   "end": 599.073,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH04",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH04"
+    ],
+    "move": "push-in",
+    "why": "the ones everyone wants"
+   },
+   "scene": "B12.03"
+  },
+  {
+   "id": "SH12.03.03",
+   "block": "B12.03",
+   "start": 599.073,
+   "end": 600.951,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "and if the answer is no?"
+   },
+   "scene": "B12.03"
+  },
+  {
+   "id": "SH12.03.04",
+   "block": "B12.03",
+   "start": 600.951,
+   "end": 602.877,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH03",
+     "CH11"
+    ],
+    "move": "hold",
+    "why": "he looks down the table at the customer"
+   },
+   "scene": "B12.03"
+  },
+  {
+   "id": "SH12.04.01",
+   "block": "B12.04",
+   "start": 602.877,
+   "end": 611.28,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "DocHighlight",
+     "props": {
+      "fact": "F053"
+     }
+    }
+   ],
+   "source_on_screen": "F053 · SEC EDGAR, 10-K fiscal 2026",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a single customer, unnamed",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     930,
+     500,
+     1.14
+    ]
+   },
+   "scene": "B12.04"
+  },
+  {
+   "id": "SH12.04.02",
+   "block": "B12.04",
+   "start": 611.28,
+   "end": 621.374,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "ShareBars"
+    }
+   ],
+   "scene": "B12.04b",
+   "source_on_screen": "F053 F011 · SEC EDGAR",
+   "camera": {
+    "move": "slow push-in",
+    "why": "one big buyer, again",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     560,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH13.01.01",
+   "block": "B13.01",
+   "start": 621.374,
+   "end": 624.374,
+   "size": "wide",
+   "layers": [],
+   "camera": {
+    "move": "slow pan right",
+    "why": "the last room of the story",
+    "from": [
+     900,
+     500,
+     1.1
+    ],
+    "to": [
+     1000,
+     500,
+     1.14
+    ]
+   },
+   "scene": "B13.01"
+  },
+  {
+   "id": "SH13.02.01",
+   "block": "B13.02",
+   "start": 624.374,
+   "end": 630.313,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH08",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "source_on_screen": "F071 · VGC",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH05",
+     "CH08"
+    ],
+    "move": "push-in",
+    "why": "the two men from the low table, again"
+   },
+   "scene": "B13.02"
+  },
+  {
+   "id": "SH13.02.02",
+   "block": "B13.02",
+   "start": 630.313,
+   "end": 634.039,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH08",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH05",
+     "CH08"
+    ],
+    "move": "push-in",
+    "why": "a handshake: a new partnership"
+   },
+   "scene": "B13.02"
+  },
+  {
+   "id": "SH13.02.03",
+   "block": "B13.02",
+   "start": 634.039,
+   "end": 640.519,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "source_on_screen": "F007 · NVIDIA blog",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH05"
+    ],
+    "move": "push-in",
+    "why": "his lesson, in his words (2023)"
+   },
+   "scene": "B13.02"
+  },
+  {
+   "id": "SH13.02.04",
+   "block": "B13.02",
+   "start": 640.519,
+   "end": 642.601,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH05",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH08",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH05",
+     "CH08"
+    ],
+    "move": "pull-back",
+    "why": "asking for help saved it"
+   },
+   "scene": "B13.02"
+  },
+  {
+   "id": "SH13.03.01",
+   "block": "B13.03",
+   "start": 642.601,
+   "end": 645.71,
+   "size": "wide",
+   "layers": [],
+   "camera": {
+    "move": "slow push-in",
+    "why": "back under the opening lamp",
+    "from": [
+     1000,
+     600,
+     1.1
+    ],
+    "to": [
+     1040,
+     640,
+     1.3
+    ]
+   },
+   "scene": "B13.03"
+  },
+  {
+   "id": "SH13.03.02",
+   "block": "B13.03",
+   "start": 645.71,
+   "end": 660.689,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B13.03b",
+   "source_on_screen": "F004 F008 F062 F029 · SEC EDGAR, NVIDIA blog, NeurIPS",
+   "camera": {
+    "move": "slow push-in",
+    "why": "each bet with its document",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "SH13.03.03",
+   "block": "B13.03",
+   "start": 660.689,
+   "end": 666.657,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "ShareBar",
+     "props": {
+      "fact": "F050"
+     }
+    }
+   ],
+   "scene": "B13.03c",
+   "source_on_screen": "F050 · SEC EDGAR, 10-K fiscal 2026",
+   "camera": {
+    "move": "slow push-in",
+    "why": "data centers",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH13.03.04",
+   "block": "B13.03",
+   "start": 666.657,
+   "end": 672.419,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Curve"
+    }
+   ],
+   "scene": "B13.03d",
+   "source_on_screen": "F052 · SEC EDGAR, XBRL company facts",
+   "camera": {
+    "move": "slow push-in",
+    "why": "63 times the crisis year",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     560,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH13.03.05",
+   "block": "B13.03",
+   "start": 672.419,
+   "end": 678.568,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B13.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "our reading, flagged",
+    "from": [
+     960,
+     560,
+     1.05
+    ],
+    "to": [
+     880,
+     520,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "SH13.03.06",
+   "block": "B13.03",
+   "start": 678.568,
+   "end": 682.996,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "WorldMap"
+    }
+   ],
+   "scene": "B13.03e",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a few customers, two capitals",
+    "from": [
+     960,
+     500,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH13.03.07",
+   "block": "B13.03",
+   "start": 682.996,
+   "end": 685.592,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Ledger"
+    }
+   ],
+   "scene": "B13.03f",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the last line, open",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     880,
+     640,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "SH13.04.01",
+   "block": "B13.04",
+   "start": 685.592,
+   "end": 688.592,
+   "size": "wide",
+   "layers": [],
+   "camera": {
+    "move": "slow push-in",
+    "why": "the coin spins on",
+    "from": [
+     960,
+     620,
+     1.3
+    ],
+    "to": [
+     960,
+     640,
+     1.4
+    ]
+   },
+   "scene": "B13.04"
   }
  ]
 }
