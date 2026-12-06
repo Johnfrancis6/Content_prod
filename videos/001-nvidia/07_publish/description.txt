@@ -1,0 +1,50 @@
+Early in 1996, a young chip company stopped selling its very first chip. By its own later account, Nvidia came close to bankruptcy. In fiscal 2026, it brought in $215.9 billion. So how did a graphics-chip start-up that nearly failed become the company the AI industry depends on?
+
+We follow it bet by bet, from SEC filings, a research paper and the people's own words, scoring each bet only when a document allows it. Where only Nvidia tells the outcome, we say so. This story stops in July 2026.
+
+Chapters
+0:00 Two dates
+0:36 Before the booth
+1:23 Bet one: a standard of their own
+2:15 The sheet of bad news
+3:11 Asking Sega for help
+4:06 Giving in: the first GPU
+5:06 Bet three: CUDA, and the laptops fail
+6:03 The bedroom: AlexNet
+6:50 Another buyer: crypto miners
+7:25 The rivals object: Arm
+8:26 The bill comes due
+9:17 What the giant depends on
+10:19 The coin in the air
+
+How this video is made: research from the sources below, a script checked fact by fact, human validation at every stage. Voices are synthetic; none imitates a real person. Real people speak only their own documented words, flagged on screen. Scenes marked "Reconstruction" are drawn re-enactments. Not financial advice.
+
+Sources (accessed December 2026)
+1. Nvidia IPO prospectus, 1999 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000101287099000192/0001012870-99-000192.txt
+2. Nvidia XBRL company facts (SEC): https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json
+3. Nvidia 10-K405, fiscal 2001 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000101287001500492/d10k405.txt
+4. Nvidia 10-K, fiscal 2009 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581009000013/fy2009form10k.htm
+5. Nvidia 10-K, fiscal 2026 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+6. Nvidia blog, Huang NTU commencement speech: https://blogs.nvidia.com/blog/huang-ntu-commencement/
+7. SEC press release 2022-79 (cryptomining disclosures): https://www.sec.gov/news/press-release/2022-79
+8. AP via ABC7, Nvidia first $5 trillion company: https://abc7news.com/post/nvidia-silicon-valley-based-artificial-intelligence-chipmaker-is-first-5-trillion-company/18086644/
+9. Tom's Hardware, Nvidia loses $589B (DeepSeek): https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-loses-usd589-billion-in-market-cap-broad-stock-plunge-triggered-by-deepseek-ai-release
+10. Reuters via Khaleej Times, DeepSeek selloff: https://www.khaleejtimes.com/business/tech/nvidia-stock-plunges-as-deepseek-sparks-ai-stock-selloff-sends-shockwaves
+11. Nvidia 8-K, 2 July 2008 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000119312508145974/d8k.htm
+12. Nvidia 8-K, 11 March 2019, Mellanox (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581019000031/mellanoxform8-k.htm
+13. Nvidia 8-K, 14 Sept 2020, Arm (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000119312520244601/d13958d8k.htm
+14. Nvidia 8-K, 8 Feb 2022, Arm termination (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581022000005/nvda-20220208.htm
+15. Nvidia 8-K, 31 Aug 2022, China export licence (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm
+16. Nvidia 8-K, 27 April 2020, Mellanox closing (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581020000052/form8-kmellanoxclosing.htm
+17. Krizhevsky, Sutskever, Hinton, NIPS 2012 paper: https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf
+18. Nvidia 10-Q, Q2 fiscal 2027 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm
+19. Nvidia blog, Huang returns to Denny's: https://blogs.nvidia.com/blog/nvidia-dennys-trillion/
+20. Nvidia newsroom, Jensen Huang biography: https://nvidianews.nvidia.com/bios/jensen-huang
+21. VGC, Huang reunites with Sega exec: https://www.videogameschronicle.com/news/nvidias-jensen-huang-reunites-with-sega-exec-who-saved-the-company-with-5m-investment/
+22. FTC press release, suit to block the Arm deal: https://www.ftc.gov/news-events/news/press-releases/2021/12/ftc-sues-block-40-billion-semiconductor-chip-merger
+23. Fortune/Bloomberg, rivals protest the Arm deal: https://fortune.com/2021/02/12/google-microsoft-qualcomm-protest-nvidia-arm-acquisition/
+24. Nvidia blog, GTC 2024 keynote: https://blogs.nvidia.com/blog/2024-gtc-keynote/
+25. Fortune, Huang on the Rogan podcast (2025): https://fortune.com/2025/12/04/nvidia-ceo-admits-he-works-7-days-a-week-including-holidays-in-a-constant-state-of-anxiety-out-of-fear-of-going-bankrupt/
+26. NPR via KUNC, 2012 profile of Huang: https://www.kunc.org/npr-news/2012-02-20/tech-pioneer-channels-hard-lessons-into-silicon-valley-success
+27. Computer History Museum, AlexNet source code: https://computerhistory.org/blog/chm-releases-alexnet-source-code/
+28. Nvidia blog, the first GPU: https://blogs.nvidia.com/blog/first-gpu-gaming-ai/

@@ -1,0 +1,873 @@
+1
+00:00:00,000 --> 00:00:04,381
+Early in 1996, a young chip company
+stopped selling its very first chip.
+
+2
+00:00:04,881 --> 00:00:05,901
+That company was Nvidia.
+
+3
+00:00:06,401 --> 00:00:11,057
+Its own prospectus admits it lost
+money every year until late 1997.
+
+4
+00:00:11,557 --> 00:00:14,908
+By the company's own later account,
+it came close to bankruptcy.
+
+5
+00:00:15,408 --> 00:00:22,002
+Now jump to fiscal 2026, when the same
+company brought in $215.9 billion in revenue.
+
+6
+00:00:22,502 --> 00:00:25,227
+So how did a graphics-chip
+start-up that nearly
+
+7
+00:00:25,227 --> 00:00:28,299
+failed become the company
+the AI industry depends on?
+
+8
+00:00:28,799 --> 00:00:31,411
+We'll keep score the way
+the paperwork allows:
+
+9
+00:00:31,411 --> 00:00:34,079
+one bet at a time. And
+bet one is already lost.
+
+10
+00:00:39,580 --> 00:00:41,652
+Before the chips, there
+was a boy at a tiny
+
+11
+00:00:41,652 --> 00:00:44,205
+boarding school in the
+mountains of eastern Kentucky.
+
+12
+00:00:44,705 --> 00:00:48,374
+His name was Jensen Huang, and the
+school gave him the bathrooms to clean.
+
+13
+00:00:48,874 --> 00:00:49,914
+Not the start you'd expect.
+
+14
+00:00:50,414 --> 00:00:53,475
+Decades later, he told
+NPR about the other boys.
+
+15
+00:00:53,975 --> 00:00:57,749
+They all had pocket knives — and when
+they get in fights, it's not pretty.
+
+16
+00:01:00,251 --> 00:01:04,728
+Years later, he was working in
+chips, at AMD and at LSI Logic.
+
+17
+00:01:05,228 --> 00:01:09,702
+In 1993, as Nvidia tells it, he sat
+down at a Denny's with two friends,
+
+18
+00:01:09,702 --> 00:01:11,907
+Chris Malachowsky and Curtis Priem.
+
+19
+00:01:12,407 --> 00:01:14,784
+Their idea: a chip that
+could put realistic
+
+20
+00:01:14,784 --> 00:01:17,272
+3D graphics on an ordinary
+personal computer.
+
+21
+00:01:17,772 --> 00:01:21,242
+Nearly every room after this
+one turns on the same question:
+
+22
+00:01:21,242 --> 00:01:23,035
+who will actually use the chip?
+
+23
+00:01:23,536 --> 00:01:27,374
+The three founded Nvidia that April,
+with Huang as chief executive.
+
+24
+00:01:27,874 --> 00:01:33,975
+Its first chip, the NV1, came out in
+May 1995, aimed mostly at game consoles.
+
+25
+00:01:34,475 --> 00:01:36,855
+It used a standard of Nvidia's own design,
+
+26
+00:01:36,855 --> 00:01:39,801
+so games would have to be
+written especially for it.
+
+27
+00:01:40,301 --> 00:01:41,433
+That's bet number one.
+
+28
+00:01:41,933 --> 00:01:44,927
+Look at it. Every part
+designed in this room.
+
+29
+00:01:45,427 --> 00:01:48,647
+It's lovely work. And it only
+speaks your own language?
+
+30
+00:01:49,147 --> 00:01:51,453
+Our own standard. It doesn't copy anybody.
+
+31
+00:01:51,953 --> 00:01:54,904
+And if the game makers decide
+to write for something else?
+
+32
+00:01:55,404 --> 00:01:58,518
+They'll come to us. Once they
+see it run, they'll come.
+
+33
+00:01:59,018 --> 00:02:02,348
+I surely hope so. I've
+got a warehouse to fill.
+
+34
+00:02:02,848 --> 00:02:05,694
+That buyer is made up.
+The dependence is not.
+
+35
+00:02:06,194 --> 00:02:11,586
+In 1995, one board maker, Diamond,
+brought in 86% of Nvidia's revenue.
+
+36
+00:02:12,086 --> 00:02:15,206
+So what happens when the industry
+picks somebody else's standard?
+
+37
+00:02:15,706 --> 00:02:16,672
+What is this?
+
+38
+00:02:17,172 --> 00:02:18,586
+Who's still writing for our chip?
+
+39
+00:02:19,086 --> 00:02:21,982
+Nobody. The whole industry
+went the other way.
+
+40
+00:02:22,482 --> 00:02:25,073
+Then what do we tell
+our customer on Monday?
+
+41
+00:02:25,573 --> 00:02:26,251
+I don't know.
+
+42
+00:02:26,751 --> 00:02:30,080
+Then we'd better find
+out before Monday does.
+
+43
+00:02:30,580 --> 00:02:32,879
+That scene is ours. The filing is not.
+
+44
+00:02:33,379 --> 00:02:36,059
+A standard is the shared
+language games are written in.
+
+45
+00:02:36,059 --> 00:02:38,300
+Pick the wrong one, and
+nobody writes for you.
+
+46
+00:02:38,800 --> 00:02:44,504
+As the PC industry moved to Microsoft's
+and SGI's standards, NV1 sales collapsed.
+
+47
+00:02:45,004 --> 00:02:48,173
+It also dropped its next chip,
+built for a game console,
+
+48
+00:02:48,173 --> 00:02:50,211
+and started one for the ordinary PC.
+
+49
+00:02:50,711 --> 00:02:56,051
+By late 1998, its losses added up
+to a hole of about $17.1 million.
+
+50
+00:02:56,551 --> 00:03:00,887
+In other words, its losses still
+outweighed every profit it had ever made.
+
+51
+00:03:05,388 --> 00:03:08,056
+The next move took nerve:
+asking for help from the
+
+52
+00:03:08,056 --> 00:03:10,723
+very customer whose contract
+Nvidia was giving up.
+
+53
+00:03:11,223 --> 00:03:13,444
+Huang has a phrase for moments like this,
+
+54
+00:03:13,444 --> 00:03:16,260
+one he says he has used for
+more than three decades.
+
+55
+00:03:16,760 --> 00:03:18,752
+30 days from going out of business.
+
+56
+00:03:22,752 --> 00:03:28,780
+The customer was Sega. Across the table
+sat a Sega executive, Shoichiro Irimajiri.
+
+57
+00:03:29,280 --> 00:03:32,793
+What was said, we only know
+from Huang himself, years later.
+
+58
+00:03:33,293 --> 00:03:37,257
+I told him that if they invested that
+money in us, it was likely to be lost.
+
+59
+00:03:37,257 --> 00:03:41,481
+But if they didn't invest that money, we'd
+be out of business and have no chance…
+
+60
+00:03:41,981 --> 00:03:45,685
+…he thought about it for a couple
+of days and said, 'We'll do it'.
+
+61
+00:03:46,185 --> 00:03:50,306
+Sega put $5 million into Nvidia,
+as Huang and Sega tell it.
+
+62
+00:03:50,806 --> 00:03:53,539
+So that's it. No more
+building what we like.
+
+63
+00:03:54,039 --> 00:03:56,160
+And start building what
+people actually buy.
+
+64
+00:03:56,660 --> 00:03:59,216
+Our own standard. It was a lovely idea.
+
+65
+00:03:59,716 --> 00:04:01,005
+Bet one, scored: lost.
+
+66
+00:04:01,505 --> 00:04:06,177
+Nvidia was still alive. Now it had to
+build for the standard it had bet against.
+
+67
+00:04:06,677 --> 00:04:11,548
+It did. In August 1997, Nvidia
+began shipping the RIVA128,
+
+68
+00:04:11,548 --> 00:04:14,907
+built to work with Microsoft's Direct3D.
+
+69
+00:04:15,407 --> 00:04:19,466
+In plain terms, Nvidia gave up its own
+language and learned everyone else's.
+
+70
+00:04:19,966 --> 00:04:23,232
+Later that year, Nvidia
+released the GeForce 256,
+
+71
+00:04:23,232 --> 00:04:25,831
+what it called "the world's first GPU".
+
+72
+00:04:26,331 --> 00:04:29,738
+A GPU is a chip whose whole
+job is drawing pictures, fast.
+
+73
+00:04:30,238 --> 00:04:32,738
+Does this one run what
+the games are written for?
+
+74
+00:04:33,238 --> 00:04:36,181
+Everything they write. Last
+time, you asked who would.
+
+75
+00:04:36,681 --> 00:04:39,494
+Then put me down for more. A lot more.
+
+76
+00:04:39,994 --> 00:04:42,430
+First card? Do you even know what it does?
+
+77
+00:04:42,930 --> 00:04:44,582
+Not really. I'll find out tonight.
+
+78
+00:04:45,082 --> 00:04:46,802
+Famous last words. Enjoy it.
+
+79
+00:04:47,302 --> 00:04:48,525
+I'll be back for the next one.
+
+80
+00:04:49,025 --> 00:04:53,083
+Then came Microsoft, the company
+whose standard had beaten the NV1.
+
+81
+00:04:53,583 --> 00:04:59,805
+In April 2000, it paid Nvidia a $200 million
+advance on future Xbox chip purchases.
+
+82
+00:05:00,305 --> 00:05:01,905
+Bet two, scored: a win.
+
+83
+00:05:02,405 --> 00:05:06,286
+Years later, Nvidia chips started
+dying inside people's laptops.
+
+84
+00:05:06,786 --> 00:05:09,398
+But first, bet three. As Nvidia tells it,
+
+85
+00:05:09,398 --> 00:05:13,986
+from 2007 it put a feature called
+CUDA into every graphics chip it made.
+
+86
+00:05:14,486 --> 00:05:18,750
+CUDA let a graphics chip crunch
+data, not only draw 3D graphics.
+
+87
+00:05:19,250 --> 00:05:22,833
+The company calls it a costly bet
+that did not pay off for years.
+
+88
+00:05:23,333 --> 00:05:26,443
+It just went black. Fans
+still running. Did I break it?
+
+89
+00:05:26,943 --> 00:05:29,085
+Let me look. It's the graphics chip.
+
+90
+00:05:29,585 --> 00:05:31,825
+Not yours. Not mine. The chip's.
+
+91
+00:05:32,325 --> 00:05:34,052
+Great. Tell that to my homework.
+
+92
+00:05:34,552 --> 00:05:39,512
+In July 2008, Nvidia told investors that
+some of its laptop chips were failing.
+
+93
+00:05:40,012 --> 00:05:44,445
+It recorded a $196 million charge
+to cover repairs and replacements.
+
+94
+00:05:44,945 --> 00:05:49,514
+In fiscal 2009, revenue
+fell to $3.4 billion.
+
+95
+00:05:50,014 --> 00:05:53,051
+For the year, Nvidia lost $30 million.
+
+96
+00:05:53,551 --> 00:05:57,966
+And yet it kept spending on research:
+about $856 million that year.
+
+97
+00:05:58,466 --> 00:06:00,936
+No filing says how much
+of that went to CUDA.
+
+98
+00:06:01,436 --> 00:06:03,494
+So who was this expensive feature for?
+
+99
+00:06:03,994 --> 00:06:06,156
+Remember CUDA, the data-crunching feature?
+
+100
+00:06:06,656 --> 00:06:11,379
+In 2012, two graduate students at the
+University of Toronto built a neural network,
+
+101
+00:06:11,379 --> 00:06:13,427
+a program that learns from examples.
+
+102
+00:06:13,927 --> 00:06:17,207
+Their names were Alex
+Krizhevsky and Ilya Sutskever.
+
+103
+00:06:17,707 --> 00:06:21,453
+They trained it on a computer in
+Krizhevsky's bedroom, at his parents' house.
+
+104
+00:06:21,953 --> 00:06:24,070
+Not a university lab. A bedroom.
+
+105
+00:06:24,570 --> 00:06:28,163
+Inside were two Nvidia
+graphics cards, GTX 580s.
+
+106
+00:06:28,663 --> 00:06:30,482
+The training took five to six days.
+
+107
+00:06:30,982 --> 00:06:34,558
+Chips designed to draw pictures had
+just done something else entirely.
+
+108
+00:06:37,558 --> 00:06:40,275
+Bet three gets a score,
+but it's Nvidia's score:
+
+109
+00:06:40,275 --> 00:06:43,332
+this, the company says, is
+when CUDA finally paid off.
+
+110
+00:06:43,832 --> 00:06:46,189
+Not ours, yet. We'll come back to it.
+
+111
+00:06:46,689 --> 00:06:50,041
+Meanwhile, the same cards were about
+to find a very different buyer.
+
+112
+00:06:50,541 --> 00:06:52,698
+More of those. All the same model.
+
+113
+00:06:53,198 --> 00:06:54,860
+You don't even play games any more.
+
+114
+00:06:55,360 --> 00:06:56,696
+They're not for games now.
+
+115
+00:06:57,196 --> 00:06:58,319
+Then what are they for?
+
+116
+00:06:58,819 --> 00:07:01,449
+Some of those cards were going
+into cryptocurrency mining.
+
+117
+00:07:01,949 --> 00:07:05,425
+According to an SEC order,
+Nvidia did not tell investors
+
+118
+00:07:05,425 --> 00:07:09,149
+how much mining was driving its
+gaming sales in fiscal 2018.
+
+119
+00:07:09,649 --> 00:07:13,014
+Nvidia settled without admitting
+or denying the findings,
+
+120
+00:07:13,014 --> 00:07:14,903
+and paid a $5.5 million penalty.
+
+121
+00:07:15,403 --> 00:07:19,728
+An investors' lawsuit over those sales
+is still open, with nothing decided.
+
+122
+00:07:20,228 --> 00:07:22,575
+By then, Nvidia wasn't only selling chips.
+
+123
+00:07:22,575 --> 00:07:25,034
+It was trying to buy
+the roads between them.
+
+124
+00:07:25,535 --> 00:07:27,854
+In 2020, Nvidia bought Mellanox,
+
+125
+00:07:27,854 --> 00:07:31,623
+an Israeli networking
+company, for about $7 billion.
+
+126
+00:07:32,123 --> 00:07:34,762
+The same year, it agreed to buy Arm,
+
+127
+00:07:34,762 --> 00:07:38,941
+a British chip designer, in
+a deal valued at $40 billion.
+
+128
+00:07:39,441 --> 00:07:43,395
+Rivals objected. According to
+people familiar with the process,
+
+129
+00:07:43,395 --> 00:07:47,851
+Google, Microsoft and Qualcomm asked
+competition regulators to step in.
+
+130
+00:07:48,351 --> 00:07:51,369
+In December 2021, the
+Federal Trade Commission
+
+131
+00:07:51,369 --> 00:07:54,716
+voted to sue to block the
+deal, four votes to zero.
+
+132
+00:07:55,216 --> 00:07:59,611
+The FTC said the deal would let
+Nvidia unfairly undermine its rivals;
+
+133
+00:07:59,611 --> 00:08:01,776
+no court ever ruled on that claim.
+
+134
+00:08:02,276 --> 00:08:06,101
+In February 2022, Nvidia and
+Arm's owner called it off,
+
+135
+00:08:06,101 --> 00:08:09,091
+citing "significant
+regulatory challenges".
+
+136
+00:08:09,591 --> 00:08:13,671
+Nvidia lost the $1.25 billion
+it had paid in advance.
+
+137
+00:08:14,171 --> 00:08:19,632
+Bet four, scored as far as the documents
+go: one company bought, one deal lost.
+
+138
+00:08:20,132 --> 00:08:23,321
+Then, in the year a chatbot
+called ChatGPT came out,
+
+139
+00:08:23,321 --> 00:08:25,652
+the bill came due, in Nvidia's favour.
+
+140
+00:08:26,152 --> 00:08:29,752
+Nvidia's fiscal 2023 is
+mostly the year 2022.
+
+141
+00:08:30,252 --> 00:08:33,625
+That year, Nvidia's
+revenue was $27 billion.
+
+142
+00:08:34,125 --> 00:08:39,529
+Three years later, in fiscal
+2026, it was $215.9 billion.
+
+143
+00:08:40,029 --> 00:08:42,245
+That's eight times as
+much, in three years.
+
+144
+00:08:42,745 --> 00:08:45,155
+And most of it now came from data centers,
+
+145
+00:08:45,155 --> 00:08:48,425
+the big halls of servers that
+companies run and rent out.
+
+146
+00:08:48,926 --> 00:08:52,842
+In March 2024, Huang introduced
+a new platform called Blackwell.
+
+147
+00:08:53,342 --> 00:08:56,031
+This computer is the first
+of its kind where this
+
+148
+00:08:56,031 --> 00:08:58,611
+much computing fits into
+this small of a space.
+
+149
+00:08:59,111 --> 00:09:02,960
+In October 2025, Nvidia
+became the first company ever
+
+150
+00:09:02,960 --> 00:09:06,592
+worth $5 trillion: all its
+shares, added together.
+
+151
+00:09:07,092 --> 00:09:11,038
+But nine months before that record,
+Nvidia had a very different Monday.
+
+152
+00:09:11,538 --> 00:09:16,623
+In January 2025, it lost nearly $600
+billion of value in a single day.
+
+153
+00:09:17,123 --> 00:09:19,317
+It became known as the DeepSeek sell-off,
+
+154
+00:09:19,317 --> 00:09:21,671
+and the exact figure
+depends on who counted.
+
+155
+00:09:22,171 --> 00:09:25,851
+Reuters called it a record one-day
+loss for any company on Wall Street.
+
+156
+00:09:26,351 --> 00:09:30,531
+In August 2022, Nvidia said
+the US government now required
+
+157
+00:09:30,531 --> 00:09:34,351
+a licence to export its A100
+and H100 chips to China.
+
+158
+00:09:34,851 --> 00:09:38,678
+Later, new export rules hit a
+chip made for China, the H20.
+
+159
+00:09:39,178 --> 00:09:44,138
+Nvidia took a $4.5 billion charge for
+stock and orders it no longer needed.
+
+160
+00:09:44,638 --> 00:09:47,019
+Its annual report adds
+that Beijing has been
+
+161
+00:09:47,019 --> 00:09:49,509
+pushing Chinese customers
+toward local rivals.
+
+162
+00:09:50,009 --> 00:09:53,198
+From today, some of your chips
+need a licence before they ship.
+
+163
+00:09:53,698 --> 00:09:54,480
+Which ones?
+
+164
+00:09:54,980 --> 00:09:56,198
+The ones everyone wants.
+
+165
+00:09:56,698 --> 00:09:58,050
+And if the answer is no?
+
+166
+00:09:58,550 --> 00:09:59,976
+Then they don't ship.
+
+167
+00:10:00,477 --> 00:10:05,138
+The last dependency: in fiscal
+2026, a single direct customer,
+
+168
+00:10:05,138 --> 00:10:08,220
+unnamed, made up 22% of Nvidia's revenue.
+
+169
+00:10:08,720 --> 00:10:10,483
+Another made up 14%.
+
+170
+00:10:10,983 --> 00:10:16,318
+Remember Diamond, at 86% back
+in 1995? One big buyer, again.
+
+171
+00:10:16,818 --> 00:10:18,586
+So who is really holding the coin?
+
+172
+00:10:22,086 --> 00:10:27,315
+In July 2026, Huang and Irimajiri stood
+together on a stage in a Tokyo arcade.
+
+173
+00:10:27,815 --> 00:10:31,260
+They were there to mark a new
+partnership between Nvidia and Sega.
+
+174
+00:10:31,760 --> 00:10:35,204
+Huang's lesson from that first
+bet, as he put it in 2023:
+
+175
+00:10:35,204 --> 00:10:39,735
+"Confronting our mistake and, with
+humility, asking for help saved NVIDIA".
+
+176
+00:10:40,235 --> 00:10:42,829
+So how did a start-up that
+nearly failed get here?
+
+177
+00:10:43,329 --> 00:10:47,484
+It lost its first bet, and survived by
+building for the standard it had bet against.
+
+178
+00:10:47,984 --> 00:10:51,364
+It kept CUDA in every graphics
+chip through years when,
+
+179
+00:10:51,364 --> 00:10:53,637
+the company says, it did not pay off.
+
+180
+00:10:54,137 --> 00:10:57,977
+Then two students trained a landmark
+AI network on two of its cards.
+
+181
+00:10:58,477 --> 00:11:04,252
+By fiscal 2026, data centers brought
+in 89.7% of Nvidia's revenue.
+
+182
+00:11:04,752 --> 00:11:10,063
+Its total revenue was 63 times what it
+had been in fiscal 2009, its crisis year.
+
+183
+00:11:10,563 --> 00:11:13,455
+The line from CUDA to
+Nvidia's grip on AI is our
+
+184
+00:11:13,455 --> 00:11:16,527
+reading of these documents.
+None of them proves it.
+
+185
+00:11:17,027 --> 00:11:20,955
+And the giant now depends on a few
+customers, and on Washington and Beijing.
+
+186
+00:11:21,455 --> 00:11:23,455
+The last line of the ledger is still open.
