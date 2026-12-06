@@ -1,51 +1,62 @@
-# 001-nvidia — sons à chercher (session 09, pour Franco)
+# 001-nvidia — sons à chercher, par état (session 09, v2 pour Franco)
 
-Généré à partir de `events.json` par `system/sound/mix_plan.py` (206 événements gardés, D-69). Chaque code couvre plusieurs événements : **un seul fichier par code** suffit.
-Où chercher : YouTube Audio Library → Effets sonores (D-68) ; sinon Sonniss ou Pixabay. Les mots de recherche sont en anglais (la bibliothèque est en anglais).
+v2 après la remarque de Franco (2026-12-06) : la v1 nommait des styles et des lieux (« room tone », genres), donc des fichiers parfois **muets** et des choix peu cohérents entre eux.
+Ici, chaque son part de **l'état à faire ressentir**, puis des **sons qu'on entend vraiment** pour le créer. Le code (`AMB_01`, `SFX_07`, `M1`…) sert seulement à nommer le fichier.
 
-**Comment déposer** : dans Drive `videos/001-nvidia/inbox/`, nomme le fichier en commençant par le code, par exemple `SFX_07_stamp.wav` ou `AMB_02_workshop.mp3`.
-Ajoute un fichier `sources.txt` avec une ligne par son : `code ; plateforme ; titre ou lien de la page ; auteur (Pixabay et Sonniss)`.
-Un son de 3 à 10 s suffit pour les bruitages ; 30 s ou plus pour les ambiances (je les boucle).
+**Règle d'écoute pour tout fichier** : on doit entendre quelque chose dès les 3 premières secondes (une forme d'onde plate = on écarte).
+**Dépôt** : Drive `videos/001-nvidia/inbox/`, nom qui commence par le code (`AMB_01_pluie.mp3`), plus `sources.txt` : `code ; plateforme ; titre ou lien ; auteur`.
+Plateformes (D-68) : YouTube Audio Library, sinon Sonniss ou Pixabay. Les mots à taper sont en anglais.
 
-## Priorité A — ils couvrent 151 événements sur 206
+## 1. La musique (l'état d'abord, pas le genre)
 
-| Code | Événements | Ce que c'est | Chercher |
-|---|---|---|---|
-| AMB_01 | 38 | fond presque silencieux sous les documents, le registre, la courbe, les cartes | `room tone`, `quiet room` |
-| AMB_02 | 21 | l'atelier la nuit, sous la lampe : petit local calme, léger bourdonnement | `room tone night`, `hum`, `workshop` |
-| SFX_09 | 16 | un compteur s'arrête sur son chiffre : petit clic net | `click`, `tick`, `switch` |
-| SFX_10 | 15 | un point de la courbe, une barre ou un nœud apparaît : petit « pop » doux | `pop`, `bubble`, `blip` |
-| SFX_08 | 13 | un compteur défile : cliquetis de chiffres | `counter`, `ticking`, `slot` |
-| SFX_01 | 11 | pas à l'intérieur | `footsteps indoor`, `footsteps wood` |
-| SFX_02 | 11 | une main pose un objet sur la table | `put down`, `object on table`, `thud` |
-| SFX_13 | 10 | le registre s'ouvre | `book open`, `book` |
-| SFX_12 | 9 | une page de document glisse à l'écran | `paper`, `page turn`, `paper slide` |
-| AMB_09 | 7 | bureau, salle de réunion, couloir : ventilation, calme | `office ambience`, `air conditioning` |
+| Code | Quand | État à ressentir | Ce qu'on entend | Mots à taper | On écarte si… |
+|---|---|---|---|---|---|
+| M1 | 0:00–4:06, 6:03–8:26 | inquiétude, on retient son souffle, l'argent fond | une note grave répétée lentement comme un cœur (piano, violoncelle ou synthé sourd), presque pas de mélodie | `tension`, `suspense`, `pulse`, `heartbeat` | batterie, mélodie joyeuse, épique |
+| M2 | 4:06–6:03 | soulagement, ça repart, sans fanfare | piano ou guitare légère qui avance, un peu de lumière, tempo moyen | `hopeful`, `morning`, `new beginning` | triomphal, trop sucré |
+| M3 | 8:26–9:07 | l'élan, la réussite, presque trop | une montée qui s'épaissit (cordes, percussions qui arrivent), qui monte encore à la fin | `rise`, `build up`, `crescendo`, `uplifting` | montée finie avant 40 s, calme plat |
+| M4 | 9:16–11:27 | malaise doux, question sans réponse | quelques notes espacées qui ne concluent pas, des silences entre elles | `unresolved`, `reflective`, `melancholy` | fin triomphale, morceau qui « conclut » |
 
-## Priorité B — le reste (55 événements)
+2 ou 3 morceaux par code (`M1_a`, `M1_b`…). Je les pose sous la voix et tu choisis à l'oreille.
 
-| Code | Événements | Ce que c'est | Chercher |
-|---|---|---|---|
-| SFX_15 | 8 | le surligneur passe sur une citation | `marker`, `highlighter`, `pen` |
-| SFX_03 | 6 | un personnage prend un objet et le porte (tissu, objet) | `pick up`, `cloth`, `rustle` |
-| SFX_04 | 6 | une lettre glisse sur une table | `paper slide`, `envelope` |
-| SFX_07 | 5 | tampon encreur (« lost », « won », le score) | `stamp`, `rubber stamp` |
-| SFX_14 | 5 | on écrit une ligne au stylo | `writing`, `pencil` |
-| AMB_03 | 4 | l'atelier en plein jour (rue lointaine, oiseaux) | `room tone day`, `distant traffic` |
-| AMB_06 | 3 | le diner la nuit (cuisine, voix lointaines) | `diner`, `restaurant`, `cafe` |
-| AMB_11 | 3 | la keynote, la scène (salle pleine, murmure) | `audience`, `crowd murmur`, `auditorium` |
-| AMB_12 | 3 | la salle d'arcade et sa rue la nuit | `arcade`, `video game room` |
-| AMB_04 | 2 | la chambre, ventilateurs d'ordinateur | `computer fan`, `fan` |
-| AMB_07 | 2 | la route de montagne en plein jour | `road`, `wind`, `countryside` |
-| SFX_05 | 2 | un dossier posé | `folder`, `cardboard` |
-| AMB_05 | 1 | le garage des machines de minage (ventilateurs, bourdonnement) | `server room`, `fans` |
-| AMB_08 | 1 | l'école en plein jour | `school`, `playground` |
-| AMB_10 | 1 | la salle d'audience (grand volume, silence tendu) | `hall`, `large room tone` |
-| SFX_06 | 1 | une tasse levée, une gorgée | `cup`, `sip`, `tea` |
-| SFX_11 | 1 | un lien effacé sur la carte (Arm) | `erase`, `eraser`, `scratch` |
-| SFX_16 | 1 | l'argent passe de Microsoft à Nvidia | `coins`, `cash`, `money` |
+## 2. Les ambiances : un fond qui porte l'état du moment
 
-Si un son de priorité B manque, je le remplace par le plus proche de la liste A (par exemple AMB_09 pour AMB_10) et je te le dis.
+| Code | Quand | État | Ce qu'on entend | Mots à taper |
+|---|---|---|---|---|
+| AMB_01 | 0:00–4:06, 6:03–8:26 (31 moments) | nuit d'inquiétude | pluie fine contre une vitre, une horloge qui tictaque, le bourdonnement d'une lampe | `rain on window`, `clock ticking`, `electric hum` |
+| AMB_02 | 4:06–6:03 (12) | le jour revient | oiseaux du matin, une rue au loin, une fenêtre ouverte | `morning birds`, `distant street`, `window open` |
+| AMB_03 | 8:26–9:07 (3) | l'élan | une ville qui vit, de la circulation, du monde | `busy city`, `downtown traffic` |
+| AMB_04 | 9:07–11:27 (17) | malaise, fin ouverte | vent léger, ville la nuit très loin, un grondement sourd | `night wind`, `city at night distant`, `low rumble` |
 
-## Musique (rappel, `docs/previews/stage09_music.png`)
-`M1_…` lampe de crise · `M2_…` jour qui se lève · `M3_…` la courbe (montée qui se coupe à 9:07) · `M4_…` fin ouverte. 2 ou 3 morceaux par ambiance, filtre « attribution non requise » ; je les pose sous la voix et tu choisis à l'oreille.
+## 3. Les lieux qui ont leur propre son (ils remplacent le fond quand on y est)
+
+| Code | Quand | Lieu → état | Ce qu'on entend | Mots à taper |
+|---|---|---|---|---|
+| AMB_05 | 6:06–7:01 (3) | la chambre et le garage des machines → l'obsession | ventilateurs d'ordinateurs qui soufflent, ronronnement | `computer fans`, `server room` |
+| AMB_06 | 0:58–1:23 (3) | le diner la nuit → l'idée naît, intimité | vaisselle, café, voix lointaines | `diner`, `coffee shop`, `restaurant ambience` |
+| AMB_07 | 0:36–0:58 (3) | la route et l'école → l'enfance, le dehors | vent, une voiture qui passe, des enfants dans une cour | `countryside wind`, `children playground` |
+| AMB_08 | 2:15, 3:22, 7:39–8:02, 9:50 (8) | réunions, audience → tension, on juge | murmures retenus, papiers qu'on remue, une toux, la clim | `office murmur`, `courtroom`, `paper shuffle` |
+| AMB_09 | 0:15, 4:19, 8:48 (3) | la keynote → la foule, l'attente | une salle pleine qui murmure, applaudissements | `audience murmur`, `applause` |
+| AMB_10 | 10:19–10:40 (3) | la salle d'arcade → souvenir, lumière | bips et musiques de jeux, rue de nuit | `arcade`, `video game room` |
+
+## 4. Les bruitages : courts, nets, sérieux (pas de « pop » de dessin animé)
+
+| Code | Moments | Ce qui se passe → l'effet voulu | Ce qu'on entend | Mots à taper |
+|---|---|---|---|---|
+| SFX_09 | 16 | un chiffre tombe → le verdict | un coup sec et grave (touche de machine à écrire, caisse) | `typewriter key`, `cash register`, `thud` |
+| SFX_10 | 15 | un point, une barre, un nœud apparaît → le chiffre s'installe | une note brève de piano ou un tic de crayon | `pencil tap`, `soft tick`, `piano note` |
+| SFX_08 | 13 | un compteur défile → ça s'emballe | cliquetis rapide de roues chiffrées | `mechanical counter`, `ratchet`, `clicking` |
+| SFX_01 | 11 | quelqu'un entre → la présence | pas à l'intérieur, chaussures sur bois | `footsteps wood` |
+| SFX_02 | 11 | on pose un objet → le geste | un objet posé sur une table en bois | `put down object`, `wood table` |
+| SFX_13 | 10 | le registre s'ouvre → on fait les comptes | un gros livre qui s'ouvre | `book open`, `heavy book` |
+| SFX_12 | 9 | une page de document arrive → la preuve | une feuille qui glisse | `paper slide`, `paper` |
+| SFX_15 | 8 | le surligneur → on souligne la phrase | un marqueur qui crisse sur le papier | `marker on paper`, `highlighter` |
+| SFX_03 | 6 | on prend un objet → l'action | tissu, objet qu'on soulève | `cloth rustle`, `pick up` |
+| SFX_04 | 6 | une lettre glisse sur la table → la nouvelle arrive | enveloppe sur bois | `envelope`, `paper slide table` |
+| SFX_07 | 5 | tampon « lost », « won » → le jugement | tampon encreur, lourd et sec | `rubber stamp` |
+| SFX_14 | 5 | on écrit une ligne → on note | stylo ou crayon qui écrit | `pencil writing` |
+| SFX_05 | 2 | dossier posé | carton posé | `folder`, `cardboard` |
+| SFX_06 | 1 | une tasse, une gorgée → le calme avant | tasse posée, gorgée | `cup`, `sip` |
+| SFX_11 | 1 | Arm effacé de la carte → la perte | gomme ou rayure sur papier | `eraser`, `scratch paper` |
+| SFX_16 | 1 | l'argent de Microsoft → Nvidia | pièces ou billets | `coins`, `cash` |
+
+Priorité si tu manques de temps : M1–M4, AMB_01, AMB_02, AMB_04, puis SFX_09, SFX_10, SFX_08, SFX_13, SFX_12. Ils couvrent la plus grande partie de la vidéo.

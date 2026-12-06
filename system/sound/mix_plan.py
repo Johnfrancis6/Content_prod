@@ -4,7 +4,7 @@
    - foley 'hand on the table / prop' while the voice speaks (voice activity = ffmpeg silencedetect -45 dB / 0.35 s on voice.wav);
    - a highlight 'marker on the quote' whose `what` was already marked earlier;
    - the `mood` events (carried by the music cues).
-2. Every other event gets a sound code (AMB_nn, SFX_nn) from RULES. A code is resolved to a licence entry in
+2. Every other event gets a sound code: ambience by state of the moment (STATES) or by place (PLACES), SFX from RULES. A code is resolved to a licence entry in
    channel/licences.json whose `item` starts with the code (e.g. "SFX_07 rubber stamp ...") and whose status is ok.
    `silence` events (D-40) take the ambience code that runs under them: no sound is added, the mixer keeps ambience only.
 3. Music cues M1-M4 (session 09, docs/previews/stage09_music.png) resolve the same way ("M1 ..." items).
@@ -22,20 +22,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
-# (kind, regex on `what`) -> code; first match wins. Ambience by place word.
+# Ambience follows the STATE of the moment (Franco, session 09: audible sounds that give the wanted state, not style names),
+# except a few places with their own audible sound. State spans follow the music cues M1-M4.
+STATES = [(0.0, 246.0, "AMB_01"), (246.0, 363.0, "AMB_02"), (363.0, 506.0, "AMB_01"), (506.0, 547.0, "AMB_03"), (547.0, 1e9, "AMB_04")]
+PLACES = [(r"^(bedroom|rigs) ", "AMB_05"), (r"^diner", "AMB_06"), (r"^(school|road) ", "AMB_07"),
+          (r"^(meeting|lowtable|hearing|letters|corridor) ", "AMB_08"), (r"^(keynote|stage) ", "AMB_09"), (r"^arcade", "AMB_10")]
+
+# (kind, regex on `what`) -> code; first match wins.
 RULES = [
-    ("ambience", r"^(ledger|document|curve|insert|netmap|worldmap|flow|bars|standard) ", "AMB_01"),  # graphic inserts: near-silent tone
-    ("ambience", r"^(workshop|shelf|counter|below) .*daylight", "AMB_03"),
-    ("ambience", r"^(workshop|shelf|counter|below) ", "AMB_02"),
-    ("ambience", r"^bedroom ", "AMB_04"),
-    ("ambience", r"^rigs ", "AMB_05"),
-    ("ambience", r"^diner", "AMB_06"),
-    ("ambience", r"^road ", "AMB_07"),
-    ("ambience", r"^school ", "AMB_08"),
-    ("ambience", r"^(meeting|lowtable|corridor|letters) ", "AMB_09"),
-    ("ambience", r"^hearing ", "AMB_10"),
-    ("ambience", r"^(keynote|stage) ", "AMB_11"),
-    ("ambience", r"^arcade", "AMB_12"),
     ("foley", r"footsteps", "SFX_01"),
     ("foley", r"hand on the table", "SFX_02"),
     ("foley", r"picks up and carries", "SFX_03"),
@@ -53,6 +47,14 @@ RULES = [
     ("highlight", r"^marker", "SFX_15"),
     ("flow", r"", "SFX_16"),
 ]
+
+
+def ambience_code(e):
+    for rx, code in PLACES:
+        if re.search(rx, e["what"]):
+            return code
+    return next(code for a, b, code in STATES if a <= e["t"] < b)
+
 
 # Starting gains (dB on the source file, normalised to -20 LUFS before the mix); tuned by ear with Franco.
 GAIN = {"AMB": -12.0, "SFX": -6.0}
@@ -95,6 +97,8 @@ def code_of(e, events):
     if e["kind"] == "silence":
         under = [a for a in events if a["kind"] == "ambience" and a["t"] <= e["t"] < a.get("t_end", a["t"])]
         return code_of(under[0], events) if under else None
+    if e["kind"] == "ambience":
+        return ambience_code(e)
     for kind, rx, code in RULES:
         if e["kind"] == kind and re.search(rx, re.sub(r"^CH\w+ ", "", e["what"])):
             return code
