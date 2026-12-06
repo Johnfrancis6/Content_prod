@@ -258,13 +258,14 @@ export const Coin: React.FC<{t: number; t0: number; x: number; y: number}> = ({t
 };
 
 // a paper card in the middle of the frame (B01.02 "This story stops in July 2026.")
-export const TextCard: React.FC<{t: number; t0: number; text: string}> = ({t, t0, text}) => {
-  const k = ease((t - t0) / 0.6);
+export const TextCard: React.FC<{t: number; t0: number; t1?: number; text: string; y?: number}> = ({t, t0, t1 = 1e9, text, y = 470}) => {
+  const k = ease((t - t0) / 0.6) * (1 - ease((t - t1) / 0.6));
+  if (k <= 0) return null;
   const w = Math.min(1300, text.length * 30 + 160);
   return (
     <g opacity={k} transform={`translate(0 ${(1 - k) * 20})`}>
-      <path d={handRect(960 - w / 2, 470, w, 140, 2, 1110)} fill="#f6f0e2" stroke="#2b1a12" strokeWidth={5} />
-      <text x={960} y={562} textAnchor="middle" fontFamily="Caveat Brush" fontSize={64} fill="#2b1a12">{text}</text>
+      <path d={handRect(960 - w / 2, y, w, 140, 2, 1110)} fill="#f6f0e2" stroke="#2b1a12" strokeWidth={5} />
+      <text x={960} y={y + 92} textAnchor="middle" fontFamily="Caveat Brush" fontSize={64} fill="#2b1a12">{text}</text>
     </g>
   );
 };

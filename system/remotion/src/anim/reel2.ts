@@ -39,6 +39,13 @@ export const ZOOM: Record<string, [number, number]> = {
   // wide-shot scale 0.62, "waist up" needs ≈ 2.2–2.4 and "head and shoulders" ≈ 2.8–3.1. The rule wins over the range.
   wide: [1.0, 1.2], 'two-shot': [1.3, 1.8], medium: [1.9, 2.5], 'over-the-shoulder': [1.9, 2.5], 'close-up': [2.6, 3.2],
 };
+// a smaller figure (a child, a far stage) needs proportionally more zoom for the same size of shot
+export const REF_SCALE = 0.62;
+export const zoomRange = (size: string, scale: number): [number, number] => {
+  const [a, b] = ZOOM[size] ?? [1, 1.2];
+  const k = size === 'wide' ? 1 : Math.max(1, REF_SCALE / Math.max(scale, 0.2));
+  return [a * k, b * k];
+};
 export const SAFE = {x0: W * 0.05, x1: W * 0.95, y0: H * 0.05, y1: H * 0.95}; // 90 % safe area
 export const MIN_SHOT_S = 1.5;
 // how far a move travels over a shot (relative zoom), kept slow: the checks hold it under 0.12 × / s
@@ -119,7 +126,7 @@ export const makeReel = (DATA: ReelV2Data, VOICE: Voice & {frames: number}) => {
     const x1 = Math.max(...bodies.map((b) => b.head[0] + b.r * 1.6));
     const mid = bodies[Math.floor(bodies.length / 2)];
     const facing = fr0.side ?? (bodies.length && fr0.on.length === 1 ? mid.facing : 0);
-    const [zl, zh] = ZOOM[fr0.size] ?? [1, 1.2];
+    const [zl, zh] = zoomRange(fr0.size, Math.min(9, ...poseScene(sc, samples[0]).filter((p) => fr0.on.includes(p.a.spec.id) || fr0.on.includes(p.a.spec.cast)).map((p) => p.a.build.scale)));
     let c: Cam;
     if (fr0.size === 'wide' || fr0.size === 'two-shot') {
       // whole bodies and the floor under them, with head room

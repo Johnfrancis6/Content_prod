@@ -6,7 +6,7 @@ import fs from 'fs';
 import path from 'path';
 import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
 import voiceData from './voice_001-nvidia.json';
-import {makeReel, ReelV2Data, toScreen, Body, bodyOf, ZOOM, SAFE, MIN_SHOT_S, W, H, FPS, faceBox, overlaps, speechBox, Cam, lampLevel} from './reel2';
+import {zoomRange, makeReel, ReelV2Data, toScreen, Body, bodyOf, ZOOM, SAFE, MIN_SHOT_S, W, H, FPS, faceBox, overlaps, speechBox, Cam, lampLevel} from './reel2';
 import {Voice, currentLine} from './actor';
 import {P2} from './rig';
 
@@ -83,7 +83,8 @@ for (const sh of shots) {
   const size = sh.frame?.size ?? sh.size;
   const subjects = sh.frame?.on ?? (sh.layers ?? []).filter((l: any) => l.kind === 'character').map((l: any) => l.id);
   if (!ZOOM[size] || !subjects.length) continue;
-  const [zl, zh] = ZOOM[size];
+  const subjScale = Math.min(...R.poseScene(sc, f0).filter((p) => subjects.some((id: string) => p.a.spec.id === id || p.a.spec.cast === id) && p.a.spec.id !== sh.fg?.actor).map((p) => p.a.build.scale), 9);
+  const [zl, zh] = zoomRange(size, subjScale);
   for (const k of [0.1, 0.5, 0.9]) {
     const t = sh.start + dur * k;
     const f = R.fr(t);

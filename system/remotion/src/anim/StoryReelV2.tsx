@@ -223,7 +223,13 @@ export const StoryReelV2: React.FC = () => {
             return (
               <g key={i} opacity={b.pop} transform={`translate(${cx} ${cy}) scale(${sx}) translate(${-cx} ${-cy})`}>
                 {b.kind === 'speech' && b.tail && (() => {
-                  const [tx, ty] = b.tail!;
+                  // 06e: a tail never runs across the frame (and over another face): at most 110 px towards the speaker
+                  const [hx, hy] = b.tail!;
+                  const ex = clamp(hx, b.x + 60, b.x + b.w - 60);
+                  const ey = hy > b.y + b.h ? b.y + b.h : hy < b.y ? b.y : hy;
+                  const dl = Math.hypot(hx - ex, hy - ey);
+                  const kk = dl > 110 ? 110 / dl : 1;
+                  const [tx, ty] = [ex + (hx - ex) * kk, ey + (hy - ey) * kk];
                   const bx = clamp(tx, b.x + 60, b.x + b.w - 60);
                   const by = ty > b.y + b.h ? b.y + b.h - 10 : ty < b.y ? b.y + 10 : b.y + b.h / 2;
                   const sideTail = ty >= b.y && ty <= b.y + b.h;

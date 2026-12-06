@@ -71,9 +71,10 @@ const walkClip = (st: CharState, a: Action): Clip & {T: number} => {
       }
       const rx = (feet.L[0] + feet.R[0]) / 2;
       const moving = t < n * T;
-      const tTurn = Math.max(12, 16 * Math.abs(dir * 0.9 - twFrom)); // turning round takes time
+      const tTurn = Math.max(18, 20 * Math.abs(dir * 0.9 - twFrom)); // turning round takes time
       const tIn = ease(t / tTurn);
-      const tOut = ease((t - (n * T - 12)) / 12);
+      const tOutF = Math.max(18, 20 * Math.abs(dir * 0.9 - twTo));
+      const tOut = ease((t - (n * T - tOutF)) / tOutF);
       const tw = lerp(lerp(twFrom, dir * 0.9, tIn), twTo, tOut);
       const sw = moving ? Math.sin(Math.PI * (k + u)) * (k % 2 ? -1 : 1) : 0;
       const bob = moving ? Math.sin(Math.PI * u) : 0;
