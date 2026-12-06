@@ -1,0 +1,5571 @@
+{
+ "video": "001-nvidia",
+ "script_version": 5,
+ "date": "2026-12-06",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "throughput": {
+  "takes": 378,
+  "compute_s": 11184,
+  "audio_s": 1526,
+  "x_real_time": 7.33,
+  "where": "session container, 4 CPU, no GPU, in the background"
+ },
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Early in 1996, a young chip company stopped selling its very first chip.",
+   "spoken": "Early in nineteen ninety-six, a young chip company stopped selling its very first chip.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 3,
+   "take_file": "s1234n/L01.01.01.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 4.381,
+   "words_per_s": 3.42,
+   "heard": "Early in 1996, a young chip company stopped selling its very first chip.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -26.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "That company was Nvidia.",
+   "spoken": "That company was Nvidia.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.01.02.wav",
+   "take": 3,
+   "take_file": "takes/L01.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.5,
+     "f0_ratio": 0.933
+    },
+    {
+     "seed": 1236,
+     "wer": 0.25,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.366
+    }
+   ],
+   "duration_s": 1.02,
+   "words_per_s": 3.92,
+   "heard": "That company was in video.",
+   "wer": 0.0,
+   "f0_ratio": 1.366,
+   "end_db": -21.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Its own prospectus admits it lost money every year until late 1997.",
+   "spoken": "Its own prospectus admits it lost money every year until late nineteen ninety-seven.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L01.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 4.656,
+   "words_per_s": 3.01,
+   "heard": "Its own prospectus admits it lost money every year until late 1997.",
+   "wer": 0.0,
+   "f0_ratio": 1.032,
+   "end_db": -39.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By the company's own later account, it came close to bankruptcy.",
+   "spoken": "By the company's own later account, it came close to bankruptcy.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.01.04.wav",
+   "take": 3,
+   "take_file": "takes/L01.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 3.351,
+   "words_per_s": 3.28,
+   "heard": "by the company's own later account, it came close to bankruptcy.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -26.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Now jump to fiscal 2026, when the same company brought in $215.9 billion in revenue.",
+   "spoken": "Now jump to fiscal twenty twenty-six, when the same company brought in two hundred fifteen point nine billion dollars in revenue.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.01.05.wav",
+   "take": 3,
+   "take_file": "s1234n/L01.01.05.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 6.594,
+   "words_per_s": 3.34,
+   "heard": "Now jump to fiscal 2026, when the same company brought in $215.9 billion in revenue.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -39.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.06",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So how did a graphics-chip start-up that nearly failed become the company the AI industry depends on?",
+   "spoken": "So how did a graphics-chip start-up that nearly failed become the company the AI industry depends on?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.01.06.wav",
+   "take": 3,
+   "take_file": "takes/L01.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 5.797,
+   "words_per_s": 3.28,
+   "heard": "So how did a graphics chip startup that nearly failed become the company the AI industry depends on?",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -38.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.07",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "We'll keep score the way the paperwork allows: one bet at a time. And bet one is already lost.",
+   "spoken": "We'll keep score the way the paperwork allows: one bet at a time. And bet one is already lost.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.01.07.wav",
+   "take": 1,
+   "take_file": "s1235/L01.01.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.592
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 5.28,
+   "words_per_s": 3.6,
+   "heard": "We'll keep score the way the paperwork allows, one bet at a time and bet one is already lost.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -20.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Before the chips, there was a boy at a tiny boarding school in the mountains of eastern Kentucky.",
+   "spoken": "Before the chips, there was a boy at a tiny boarding school in the mountains of eastern Kentucky.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 3,
+   "take_file": "takes/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.925
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 4.625,
+   "words_per_s": 3.89,
+   "heard": "Before the chips, there was a boy at a tiny boarding school in the mountains of eastern Kentucky.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -25.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "His name was Jensen Huang, and the school gave him the bathrooms to clean.",
+   "spoken": "His name was Jensen Huang, and the school gave him the bathrooms to clean.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 3,
+   "take_file": "takes/L02.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.003
+    }
+   ],
+   "duration_s": 3.669,
+   "words_per_s": 3.82,
+   "heard": "His name was Jensen Huang, and the school gave him the bathrooms to clean.",
+   "wer": 0.0,
+   "f0_ratio": 1.003,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Not the start you'd expect.",
+   "spoken": "Not the start you'd expect.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 3,
+   "take_file": "takes/L02.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.2,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.2,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.132
+    }
+   ],
+   "duration_s": 1.04,
+   "words_per_s": 4.81,
+   "heard": "Not the start you'd expect.",
+   "wer": 0.0,
+   "f0_ratio": 1.132,
+   "end_db": -0.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Decades later, he told NPR about the other boys.",
+   "spoken": "Decades later, he told N P R about the other boys.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L02.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.947
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 3.061,
+   "words_per_s": 2.94,
+   "heard": "Decades later, he told NPR about the other boys.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -100.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.05",
+   "speaker": "CH05",
+   "tone": "calm",
+   "text": "They all had pocket knives — and when they get in fights, it's not pretty.",
+   "spoken": "They all had pocket knives — and when they get in fights, it's not pretty.",
+   "ref_clip": "CH05_sample.mp3",
+   "file": "audio/lines/L02.02.05.wav",
+   "take": 3,
+   "take_file": "takes/L02.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.056
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 3.774,
+   "words_per_s": 3.71,
+   "heard": "They all had pocket knives, and when they get in fights, it's not pretty.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -68.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Years later, he was working in chips, at AMD and at LSI Logic.",
+   "spoken": "Years later, he was working in chips, at A M D and at L S I Logic.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.04.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.075
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 4.478,
+   "words_per_s": 3.13,
+   "heard": "Years later, he was working in chips at AMD and at LSI Logic.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -19.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "In 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem.",
+   "spoken": "In nineteen ninety-three, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowsky and Curtis Priem.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.04.02.wav",
+   "take": 2,
+   "take_file": "s1236/L02.04.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1234,
+     "wer": 0.045,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 6.679,
+   "words_per_s": 3.29,
+   "heard": "In 1993, as Nvidia tells it, he sat down at a Denny's with two friends, Chris Malachowski and Curtis Priam.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -40.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Their idea: a chip that could put realistic 3D graphics on an ordinary personal computer.",
+   "spoken": "Their idea: a chip that could put realistic three D graphics on an ordinary personal computer.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.04.03.wav",
+   "take": 2,
+   "take_file": "s1236/L02.04.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.876
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 4.864,
+   "words_per_s": 3.29,
+   "heard": "their idea, a chip that could put realistic 3D graphics on an ordinary personal computer.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -45.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Nearly every room after this one turns on the same question: who will actually use the chip?",
+   "spoken": "Nearly every room after this one turns on the same question: who will actually use the chip?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.04.04.wav",
+   "take": 3,
+   "take_file": "takes/L02.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.264,
+   "words_per_s": 3.23,
+   "heard": "Nearly every room after this one turns on the same question. Who will actually use the chip?",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -42.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The three founded Nvidia that April, with Huang as chief executive.",
+   "spoken": "The three founded Nvidia that April, with Huang as chief executive.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 2,
+   "take_file": "s1236/L03.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 3.838,
+   "words_per_s": 2.87,
+   "heard": "The three founded NVIDIA that April with Huang as chief executive",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -33.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Its first chip, the NV1, came out in May 1995, aimed mostly at game consoles.",
+   "spoken": "Its first chip, the N V one, came out in May nineteen ninety-five, aimed mostly at game consoles.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 2,
+   "take_file": "s1236/L03.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    }
+   ],
+   "duration_s": 6.101,
+   "words_per_s": 2.95,
+   "heard": "Its first chip, the NV-1, came out in May 1995, aimed mostly at game consoles.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -21.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "It used a standard of Nvidia's own design, so games would have to be written especially for it.",
+   "spoken": "It used a standard of Nvidia's own design, so games would have to be written especially for it.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 3,
+   "take_file": "takes/L03.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 5.326,
+   "words_per_s": 3.38,
+   "heard": "It used a standard of Nvidia's own design, so games would have to be written especially for it.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -36.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "That's bet number one.",
+   "spoken": "That's bet number one.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.01.04.wav",
+   "take": 2,
+   "take_file": "s1236/L03.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.888
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 1.132,
+   "words_per_s": 3.53,
+   "heard": "That's bet number one.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -18.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "CH01",
+   "tone": "calm",
+   "text": "Look at it. Every part designed in this room.",
+   "spoken": "Look at it. Every part designed in this room.",
+   "ref_clip": "CH01_sample.mp3",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L03.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.947
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 2.994,
+   "words_per_s": 3.01,
+   "heard": "Look at it. Every part designed in this room.",
+   "wer": 0.0,
+   "f0_ratio": 0.947,
+   "end_db": -66.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "CH03",
+   "tone": "calm",
+   "text": "It's lovely work. And it only speaks your own language?",
+   "spoken": "It's lovely work. And it only speaks your own language?",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 3,
+   "take_file": "takes/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.207
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 3.22,
+   "words_per_s": 3.11,
+   "heard": "It's lovely work, and it only speaks your own language.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -28.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "CH01",
+   "tone": "reveal",
+   "text": "Our own standard. It doesn't copy anybody.",
+   "spoken": "Our own standard. It doesn't copy anybody.",
+   "ref_clip": "CH01_sample.mp3",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L03.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    }
+   ],
+   "duration_s": 2.306,
+   "words_per_s": 3.04,
+   "heard": "Our own standard, it doesn't copy anybody.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -9.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "CH03",
+   "tone": "question",
+   "text": "And if the game makers decide to write for something else?",
+   "spoken": "And if the game makers decide to write for something else?",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L03.02.04.wav",
+   "take": 3,
+   "take_file": "takes/L03.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.087
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 2.951,
+   "words_per_s": 3.73,
+   "heard": "And if the game makers decide to write for something else...",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -24.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.05",
+   "speaker": "CH01",
+   "tone": "tension",
+   "text": "They'll come to us. Once they see it run, they'll come.",
+   "spoken": "They'll come to us. Once they see it run, they'll come.",
+   "ref_clip": "CH01_sample.mp3",
+   "file": "audio/lines/L03.02.05.wav",
+   "take": 2,
+   "take_file": "s1236/L03.02.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 3.114,
+   "words_per_s": 3.53,
+   "heard": "they'll come to us. Once they see it run, they'll come.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -18.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.06",
+   "speaker": "CH03",
+   "tone": "irony",
+   "text": "I surely hope so. I've got a warehouse to fill.",
+   "spoken": "I surely hope so. I've got a warehouse to fill.",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L03.02.06.wav",
+   "take": 3,
+   "take_file": "takes/L03.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 3.33,
+   "words_per_s": 3.0,
+   "heard": "I surely hope so. I've got a warehouse to fill.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -20.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "That buyer is made up. The dependence is not.",
+   "spoken": "That buyer is made up. The dependence is not.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L03.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.871
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.826
+    }
+   ],
+   "duration_s": 2.846,
+   "words_per_s": 3.16,
+   "heard": "That buyer is made up, the dependence is not.",
+   "wer": 0.0,
+   "f0_ratio": 0.871,
+   "end_db": -31.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In 1995, one board maker, Diamond, brought in 86% of Nvidia's revenue.",
+   "spoken": "In nineteen ninety-five, one board maker, Diamond, brought in eighty-six percent of Nvidia's revenue.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.03.02.wav",
+   "take": 2,
+   "take_file": "s1236/L03.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 5.392,
+   "words_per_s": 2.97,
+   "heard": "In 1995, one boardmaker, Diamond, brought in 86% of NVIDIA's revenue.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -48.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So what happens when the industry picks somebody else's standard?",
+   "spoken": "So what happens when the industry picks somebody else's standard?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.03.03.wav",
+   "take": 3,
+   "take_file": "takes/L03.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.038
+    }
+   ],
+   "duration_s": 3.12,
+   "words_per_s": 3.2,
+   "heard": "So what happens when the industry picks somebody else's standard?",
+   "wer": 0.0,
+   "f0_ratio": 1.038,
+   "end_db": -15.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "CH11",
+   "tone": "question",
+   "text": "What is this?",
+   "spoken": "What is this?",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.966,
+   "words_per_s": 3.1,
+   "heard": "What is this?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -23.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "CH11",
+   "tone": "question",
+   "text": "Who's still writing for our chip?",
+   "spoken": "Who's still writing for our chip?",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 5,
+   "take_file": "r1239/L04.01.02.wav",
+   "seed": 1239,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.167,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    },
+    {
+     "seed": 1237,
+     "wer": 0.167,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1238,
+     "wer": 0.167,
+     "f0_ratio": 1.327
+    },
+    {
+     "seed": 1239,
+     "wer": 0.0,
+     "f0_ratio": 1.231
+    },
+    {
+     "seed": 1240,
+     "wer": 0.333,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1235,
+     "wer": 0.167,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 1.414,
+   "words_per_s": 4.24,
+   "heard": "Who's still writing for our chip?",
+   "wer": 0.0,
+   "f0_ratio": 1.231,
+   "end_db": -60.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "CH01",
+   "tone": "calm",
+   "text": "Nobody. The whole industry went the other way.",
+   "spoken": "Nobody. The whole industry went the other way.",
+   "ref_clip": "CH01_sample.mp3",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 2,
+   "take_file": "s1236/L04.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.015
+    }
+   ],
+   "duration_s": 2.896,
+   "words_per_s": 2.76,
+   "heard": "Nobody. The whole industry went the other way.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -21.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "CH11",
+   "tone": "question",
+   "text": "Then what do we tell our customer on Monday?",
+   "spoken": "Then what do we tell our customer on Monday?",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 2,
+   "take_file": "s1236/L04.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.914
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.826
+    }
+   ],
+   "duration_s": 2.591,
+   "words_per_s": 3.47,
+   "heard": "Then, what do we tell our customer on Monday?",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -85.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.05",
+   "speaker": "CH01",
+   "tone": "tension",
+   "text": "I don't know.",
+   "spoken": "I don't know.",
+   "ref_clip": "CH01_sample.mp3",
+   "file": "audio/lines/L04.01.05.wav",
+   "take": 2,
+   "take_file": "s1236/L04.01.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.678,
+   "words_per_s": 4.42,
+   "heard": "I don't know.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -37.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.06",
+   "speaker": "CH11",
+   "tone": "calm",
+   "text": "Then we'd better find out before Monday does.",
+   "spoken": "Then we'd better find out before Monday does.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L04.01.06.wav",
+   "take": 2,
+   "take_file": "s1236/L04.01.06.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.963
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.841
+    }
+   ],
+   "duration_s": 3.329,
+   "words_per_s": 2.4,
+   "heard": "then we'd better find out before Monday does.",
+   "wer": 0.0,
+   "f0_ratio": 0.963,
+   "end_db": -75.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "That scene is ours. The filing is not.",
+   "spoken": "That scene is ours. The filing is not.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 3,
+   "take_file": "takes/L04.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.375,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.822
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 2.299,
+   "words_per_s": 3.48,
+   "heard": "That scene is ours. The filing is not.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -29.1,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A standard is the shared language games are written in. Pick the wrong one, and nobody writes for you.",
+   "spoken": "A standard is the shared language games are written in. Pick the wrong one, and nobody writes for you.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L04.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 4.921,
+   "words_per_s": 3.86,
+   "heard": "A standard is the shared language games are written in. Pick the wrong one and nobody writes for you.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -39.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "As the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed.",
+   "spoken": "As the PC industry moved to Microsoft's and S G I's standards, N V one sales collapsed.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.03.wav",
+   "take": 3,
+   "take_file": "takes/L04.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 5.704,
+   "words_per_s": 2.45,
+   "heard": "As the PC industry moved to Microsoft's and SGI's standards, NV1 sales collapsed.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -34.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It also dropped its next chip, built for a game console, and started one for the ordinary PC.",
+   "spoken": "It also dropped its next chip, built for a game console, and started one for the ordinary PC.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.04.wav",
+   "take": 2,
+   "take_file": "s1236/L04.02.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 5.207,
+   "words_per_s": 3.46,
+   "heard": "It also dropped its next chip, built for a game console and started one for the ordinary PC.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -48.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "By late 1998, its losses added up to a hole of about $17.1 million.",
+   "spoken": "By late nineteen ninety-eight, its losses added up to a hole of about seventeen point one million dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.05.wav",
+   "take": 2,
+   "take_file": "s1236/L04.02.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 5.34,
+   "words_per_s": 3.56,
+   "heard": "By late 1998, its losses added up to a whole of about $17.1 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -75.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In other words, its losses still outweighed every profit it had ever made.",
+   "spoken": "In other words, its losses still outweighed every profit it had ever made.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.06.wav",
+   "take": 1,
+   "take_file": "s1235/L04.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.909
+    }
+   ],
+   "duration_s": 4.336,
+   "words_per_s": 3.0,
+   "heard": "In other words, its losses still outweighed every profit it had ever made.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -39.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "The next move took nerve: asking for help from the very customer whose contract Nvidia was giving up.",
+   "spoken": "The next move took nerve: asking for help from the very customer whose contract Nvidia was giving up.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.04.01.wav",
+   "take": 2,
+   "take_file": "s1236/L04.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.93
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1235,
+     "wer": 0.056,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 5.335,
+   "words_per_s": 3.37,
+   "heard": "The next move took nerve, asking for help from the very customer whose contract Nvidia was giving up.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -34.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Huang has a phrase for moments like this, one he says he has used for more than three decades.",
+   "spoken": "Huang has a phrase for moments like this, one he says he has used for more than three decades.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 3,
+   "take_file": "takes/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 5.037,
+   "words_per_s": 3.77,
+   "heard": "Huang has a phrase for moments like this, one he says he has used for more than three decades.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -41.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "CH05",
+   "tone": "tension",
+   "text": "30 days from going out of business.",
+   "spoken": "Thirty days from going out of business.",
+   "ref_clip": "CH05_sample.mp3",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 2,
+   "take_file": "s1236/L05.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.891
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.841
+    }
+   ],
+   "duration_s": 1.992,
+   "words_per_s": 3.51,
+   "heard": "30 days from going out of business.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -17.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The customer was Sega. Across the table sat a Sega executive, Shoichiro Irimajiri.",
+   "spoken": "The customer was Sega. Across the table sat a Sega executive, Shoichiro Irimajiri.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L05.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.069
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1235,
+     "wer": 0.077,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 6.028,
+   "words_per_s": 2.16,
+   "heard": "The customer was Sega. Across the table sat a Sega executive, Shoichiro Iramajiri.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -44.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "What was said, we only know from Huang himself, years later.",
+   "spoken": "What was said, we only know from Huang himself, years later.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.03.02.wav",
+   "take": 3,
+   "take_file": "takes/L05.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.139
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 3.513,
+   "words_per_s": 3.13,
+   "heard": "What was said, we only know from Huang himself years later.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -47.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "CH05",
+   "tone": "calm",
+   "text": "I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance…",
+   "spoken": "I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance…",
+   "ref_clip": "CH05_sample.mp3",
+   "file": "audio/lines/L05.03.03.wav",
+   "take": 3,
+   "take_file": "takes/L05.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 8.188,
+   "words_per_s": 4.03,
+   "heard": "I told him that if they invested that money in us, it was likely to be lost. But if they didn't invest that money, we'd be out of business and have no chance.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -44.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.04",
+   "speaker": "CH05",
+   "tone": "reveal",
+   "text": "…he thought about it for a couple of days and said, 'We'll do it'.",
+   "spoken": "…he thought about it for a couple of days and said, 'We'll do it'.",
+   "ref_clip": "CH05_sample.mp3",
+   "file": "audio/lines/L05.03.04.wav",
+   "take": 2,
+   "take_file": "s1236/L05.03.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.069
+    }
+   ],
+   "duration_s": 3.704,
+   "words_per_s": 3.78,
+   "heard": "He thought about it for a couple of days and said, we'll do it.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -66.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Sega put $5 million into Nvidia, as Huang and Sega tell it.",
+   "spoken": "Sega put five million dollars into Nvidia, as Huang and Sega tell it.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.03.05.wav",
+   "take": 2,
+   "take_file": "s1236/L05.03.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.997
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 4.121,
+   "words_per_s": 3.15,
+   "heard": "Sega put $5 million into Nvidia, as Huang and Sega tell it.",
+   "wer": 0.0,
+   "f0_ratio": 0.997,
+   "end_db": -32.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.04.01",
+   "speaker": "CH11",
+   "tone": "calm",
+   "text": "So that's it. We stop building what we like.",
+   "spoken": "So that's it. We stop building what we like.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L05.04.01.wav",
+   "take": 6,
+   "take_file": "r1240/L05.04.01.wav",
+   "seed": 1240,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.111,
+     "f0_ratio": 0.853
+    },
+    {
+     "seed": 1236,
+     "wer": 0.111,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1237,
+     "wer": 0.111,
+     "f0_ratio": 1.253
+    },
+    {
+     "seed": 1238,
+     "wer": 0.111,
+     "f0_ratio": 0.909
+    },
+    {
+     "seed": 1239,
+     "wer": 0.111,
+     "f0_ratio": 0.841
+    },
+    {
+     "seed": 1240,
+     "wer": 0.111,
+     "f0_ratio": 1.056
+    },
+    {
+     "seed": 1235,
+     "wer": 0.111,
+     "f0_ratio": 0.656
+    }
+   ],
+   "duration_s": 3.038,
+   "words_per_s": 2.96,
+   "heard": "So, that's it, we stopped building what we like.",
+   "wer": 0.111,
+   "f0_ratio": 1.056,
+   "end_db": -20.5,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.04.02",
+   "speaker": "CH01",
+   "tone": "reveal",
+   "text": "And start building what people actually buy.",
+   "spoken": "And start building what people actually buy.",
+   "ref_clip": "CH01_sample.mp3",
+   "file": "audio/lines/L05.04.02.wav",
+   "take": 2,
+   "take_file": "s1236/L05.04.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.871
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 2.121,
+   "words_per_s": 3.3,
+   "heard": "and start building what people actually buy.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -31.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.04.03",
+   "speaker": "CH11",
+   "tone": "irony",
+   "text": "Our own standard. It was a lovely idea.",
+   "spoken": "Our own standard. It was a lovely idea.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L05.04.03.wav",
+   "take": 1,
+   "take_file": "s1235/L05.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.871
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.836
+    }
+   ],
+   "duration_s": 2.556,
+   "words_per_s": 3.13,
+   "heard": "Our own standard. It was a lovely idea.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -77.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.05.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Bet one, scored: lost.",
+   "spoken": "Bet one, scored: lost.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.05.01.wav",
+   "take": 3,
+   "take_file": "takes/L05.05.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.98
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 1.289,
+   "words_per_s": 3.1,
+   "heard": "Bet one scored lost.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -38.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.05.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Nvidia was still alive. Now it had to build for the standard it had bet against.",
+   "spoken": "Nvidia was still alive. Now it had to build for the standard it had bet against.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.05.02.wav",
+   "take": 1,
+   "take_file": "s1235/L05.05.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 4.672,
+   "words_per_s": 3.42,
+   "heard": "NVIDIA was still alive. Now it had to build for the standard it had bet against.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -53.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It did. In August 1997, Nvidia began shipping the RIVA128, built to work with Microsoft's Direct3D.",
+   "spoken": "It did. In August nineteen ninety-seven, Nvidia began shipping the Riva one twenty-eight, built to work with Microsoft's Direct three D.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.087,
+     "f0_ratio": 1.081
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 8.23,
+   "words_per_s": 2.79,
+   "heard": "It did. In August 1997, NVIDIA began shipping the Reva 128, built to work with Microsoft's Direct3D.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -40.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In plain terms, Nvidia gave up its own language and learned everyone else's.",
+   "spoken": "In plain terms, Nvidia gave up its own language and learned everyone else's.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 3,
+   "take_file": "takes/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 4.059,
+   "words_per_s": 3.2,
+   "heard": "In plain terms, NVIDIA gave up its own language and learned everyone else's.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -27.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Later that year, Nvidia released the GeForce 256, what it called \"the world's first GPU\".",
+   "spoken": "Later that year, Nvidia released the GeForce two fifty-six, what it called \"the world's first GPU\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 3,
+   "take_file": "takes/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.087
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.038
+    }
+   ],
+   "duration_s": 5.865,
+   "words_per_s": 2.9,
+   "heard": "Later that year, Nvidia released the GeForce 256, what it called the world's first GPU.",
+   "wer": 0.0,
+   "f0_ratio": 1.038,
+   "end_db": -33.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A GPU is a chip whose whole job is drawing pictures, fast.",
+   "spoken": "A GPU is a chip whose whole job is drawing pictures, fast.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L06.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 3.407,
+   "words_per_s": 3.52,
+   "heard": "A GPU is a chip whose whole job is drawing pictures fast.",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -52.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.01",
+   "speaker": "CH03",
+   "tone": "question",
+   "text": "Does this one run what the games are written for?",
+   "spoken": "Does this one run what the games are written for?",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L06.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L06.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.113
+    }
+   ],
+   "duration_s": 2.5,
+   "words_per_s": 4.0,
+   "heard": "Does this one run what the games are written for?",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -58.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.02",
+   "speaker": "CH01",
+   "tone": "irony",
+   "text": "Everything they write. Last time, you asked who would.",
+   "spoken": "Everything they write. Last time, you asked who would.",
+   "ref_clip": "CH01_sample.mp3",
+   "file": "audio/lines/L06.03.02.wav",
+   "take": 2,
+   "take_file": "s1236/L06.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.32
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 2.943,
+   "words_per_s": 3.06,
+   "heard": "Everything they write, last time, you asked who would",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -15.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.03",
+   "speaker": "CH03",
+   "tone": "calm",
+   "text": "Then put me down for more. A lot more.",
+   "spoken": "Then put me down for more. A lot more.",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L06.03.03.wav",
+   "take": 2,
+   "take_file": "s1236/L06.03.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 2.813,
+   "words_per_s": 3.2,
+   "heard": "then put me down for more, a lot more.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -21.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.01",
+   "speaker": "CH17",
+   "tone": "question",
+   "text": "First card? Do you even know what it does?",
+   "spoken": "First card? Do you even know what it does?",
+   "ref_clip": "CH17_sample.mp3",
+   "file": "audio/lines/L06.04.01.wav",
+   "take": 2,
+   "take_file": "s1236/L06.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.382
+    }
+   ],
+   "duration_s": 2.436,
+   "words_per_s": 3.7,
+   "heard": "First card, do you even know what it does?",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -33.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.02",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Not really. I'll find out tonight.",
+   "spoken": "Not really. I'll find out tonight.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L06.04.02.wav",
+   "take": 2,
+   "take_file": "s1236/L06.04.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.081
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.574
+    }
+   ],
+   "duration_s": 1.652,
+   "words_per_s": 3.63,
+   "heard": "Not really, I'll find out tonight.",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -44.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.03",
+   "speaker": "CH17",
+   "tone": "irony",
+   "text": "Famous last words. Enjoy it.",
+   "spoken": "Famous last words. Enjoy it.",
+   "ref_clip": "CH17_sample.mp3",
+   "file": "audio/lines/L06.04.03.wav",
+   "take": 3,
+   "take_file": "takes/L06.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.831
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.881
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.936
+    }
+   ],
+   "duration_s": 1.72,
+   "words_per_s": 2.91,
+   "heard": "famous last words, enjoy it.",
+   "wer": 0.0,
+   "f0_ratio": 0.936,
+   "end_db": -50.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.04",
+   "speaker": "CH02",
+   "tone": "calm",
+   "text": "I'll be back for the next one.",
+   "spoken": "I'll be back for the next one.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L06.04.04.wav",
+   "take": 1,
+   "take_file": "s1235/L06.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.165
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 1.223,
+   "words_per_s": 5.72,
+   "heard": "I'll be back for the next one.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -103.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.05.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Then came Microsoft, the company whose standard had beaten the NV1.",
+   "spoken": "Then came Microsoft, the company whose standard had beaten the N V one.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.05.01.wav",
+   "take": 1,
+   "take_file": "s1235/L06.05.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 4.058,
+   "words_per_s": 2.96,
+   "heard": "Then came Microsoft, the company whose standard had beaten the NV1.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -49.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.05.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "In April 2000, it paid Nvidia a $200 million advance on future Xbox chip purchases.",
+   "spoken": "In April two thousand, it paid Nvidia a two hundred million dollar advance on future Xbox chip purchases.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.05.02.wav",
+   "take": 1,
+   "take_file": "s1235/L06.05.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 6.222,
+   "words_per_s": 2.89,
+   "heard": "In April 2000, it paid Nvidia a $200 million advance on future Xbox chip purchases.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -100.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.05.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Bet two, scored: won.",
+   "spoken": "Bet two, scored: won.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.05.03.wav",
+   "take": 1,
+   "take_file": "s1235/L06.05.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.939
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 1.455,
+   "words_per_s": 2.75,
+   "heard": "Bet 2 scored 1.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -37.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.05.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Years later, Nvidia chips started dying inside people's laptops.",
+   "spoken": "Years later, Nvidia chips started dying inside people's laptops.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.05.04.wav",
+   "take": 2,
+   "take_file": "s1236/L06.05.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.93
+    }
+   ],
+   "duration_s": 3.881,
+   "words_per_s": 2.32,
+   "heard": "Years later, Nvidia chips started dying inside people's laptops.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -58.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But first, bet three. As Nvidia tells it, from 2007 it put a feature called CUDA into every graphics chip it made.",
+   "spoken": "But first, bet three. As Nvidia tells it, from two thousand seven it put a feature called CUDA into every graphics chip it made.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 3,
+   "take_file": "s1234n/L07.01.01.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 7.2,
+   "words_per_s": 3.33,
+   "heard": "But first, bet three. As Nvidia tells it, from 2007, it put a feature called CUDA into every graphics chip it made.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -13.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "CUDA let a graphics chip crunch data, not only draw 3D graphics.",
+   "spoken": "CUDA let a graphics chip crunch data, not only draw three D graphics.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 3,
+   "take_file": "s1234n/L07.01.02.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 4.264,
+   "words_per_s": 3.05,
+   "heard": "Kuda let a graphics chip crunch data not only draw 3D graphics.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -58.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The company calls it a costly bet that did not pay off for years.",
+   "spoken": "The company calls it a costly bet that did not pay off for years.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L07.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 3.583,
+   "words_per_s": 3.91,
+   "heard": "The company calls it a costly bet that did not pay off for years.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -25.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "CH02",
+   "tone": "question",
+   "text": "It just went black. Fans still running. Did I break it?",
+   "spoken": "It just went black. Fans still running. Did I break it?",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.427
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.331
+    }
+   ],
+   "duration_s": 3.11,
+   "words_per_s": 3.54,
+   "heard": "It just went black. Fans still running, did I break it?",
+   "wer": 0.0,
+   "f0_ratio": 1.1,
+   "end_db": -56.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "CH17",
+   "tone": "calm",
+   "text": "Let me look. It's the graphics chip.",
+   "spoken": "Let me look. It's the graphics chip.",
+   "ref_clip": "CH17_sample.mp3",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 3,
+   "take_file": "takes/L07.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 2.142,
+   "words_per_s": 3.27,
+   "heard": "Let me look, it's the graphics chip.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -47.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "CH17",
+   "tone": "irony",
+   "text": "Not yours. Not mine. The chip's.",
+   "spoken": "Not yours. Not mine. The chip's.",
+   "ref_clip": "CH17_sample.mp3",
+   "file": "audio/lines/L07.02.03.wav",
+   "take": 3,
+   "take_file": "takes/L07.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 2.24,
+   "words_per_s": 2.68,
+   "heard": "Not yours, not mine. The chips.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -16.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Great. Tell that to my homework.",
+   "spoken": "Great. Tell that to my homework.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L07.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.468
+    }
+   ],
+   "duration_s": 1.727,
+   "words_per_s": 3.47,
+   "heard": "Great, tell that to my homework.",
+   "wer": 0.0,
+   "f0_ratio": 1.1,
+   "end_db": -25.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In July 2008, Nvidia told investors that some of its laptop chips were failing.",
+   "spoken": "In July two thousand eight, Nvidia told investors that some of its laptop chips were failing.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L07.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 4.96,
+   "words_per_s": 3.23,
+   "heard": "In July 2008, Nvidia told investors that some of its laptop chips were failing.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -15.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "It recorded a $196 million charge to cover repairs and replacements.",
+   "spoken": "It recorded a one hundred ninety-six million dollar charge to cover repairs and replacements.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.03.02.wav",
+   "take": 2,
+   "take_file": "s1236/L07.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 4.433,
+   "words_per_s": 3.38,
+   "heard": "It recorded a $196 million charge to cover repairs and replacements.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -61.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In fiscal 2009, revenue fell to $3.4 billion.",
+   "spoken": "In fiscal two thousand nine, revenue fell to three point four billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.03.03.wav",
+   "take": 2,
+   "take_file": "s1236/L07.03.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 4.569,
+   "words_per_s": 2.85,
+   "heard": "In fiscal 2009, revenue fell to $3.4 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -16.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "For the year, Nvidia lost $30 million.",
+   "spoken": "For the year, Nvidia lost thirty million dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.03.04.wav",
+   "take": 3,
+   "take_file": "s1234n/L07.03.04.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.044
+    }
+   ],
+   "duration_s": 3.037,
+   "words_per_s": 2.63,
+   "heard": "For the year, Nvidia lost $30 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.044,
+   "end_db": -62.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And yet it kept spending on research: about $856 million that year.",
+   "spoken": "And yet it kept spending on research: about eight hundred fifty-six million dollars that year.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.03.05.wav",
+   "take": 2,
+   "take_file": "s1236/L07.03.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 4.415,
+   "words_per_s": 3.62,
+   "heard": "And yet it kept spending on research about $856 million that year.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -24.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "No filing says how much of that went to CUDA.",
+   "spoken": "No filing says how much of that went to CUDA.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.03.06.wav",
+   "take": 1,
+   "take_file": "s1235/L07.03.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 2.47,
+   "words_per_s": 4.05,
+   "heard": "No filing says how much of that went to Kuda.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -24.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.07",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So who was this expensive feature for?",
+   "spoken": "So who was this expensive feature for?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.03.07.wav",
+   "take": 3,
+   "take_file": "takes/L07.03.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.297
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.634
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.26
+    }
+   ],
+   "duration_s": 2.058,
+   "words_per_s": 3.4,
+   "heard": "So who was this expensive feature for?",
+   "wer": 0.0,
+   "f0_ratio": 1.26,
+   "end_db": -44.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Remember CUDA, the data-crunching feature?",
+   "spoken": "Remember CUDA, the data-crunching feature?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.139
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.182
+    }
+   ],
+   "duration_s": 2.162,
+   "words_per_s": 2.78,
+   "heard": "Remember CUDA, the data crunching feature?",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -48.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "In 2012, two graduate students at the University of Toronto built a neural network, a program that learns from examples.",
+   "spoken": "In twenty twelve, two graduate students at the University of Toronto built a neural network, a program that learns from examples.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L08.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1234,
+     "wer": 0.19,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 6.771,
+   "words_per_s": 3.1,
+   "heard": "In 2012, two graduate students at the University of Toronto built a neural network, a program that learns from examples.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -57.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Their names were Alex Krizhevsky and Ilya Sutskever.",
+   "spoken": "Their names were Alex Krizhevsky and Ilya Sutskever.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.02.02.wav",
+   "take": 3,
+   "take_file": "takes/L08.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.235
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 3.28,
+   "words_per_s": 2.44,
+   "heard": "Their names were Alex Krzyzewski and Ilya Sutskever.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -39.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "They trained it on a computer in Krizhevsky's bedroom, at his parents' house.",
+   "spoken": "They trained it on a computer in Krizhevsky's bedroom, at his parents' house.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.02.03.wav",
+   "take": 2,
+   "take_file": "s1236/L08.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 3.746,
+   "words_per_s": 3.47,
+   "heard": "They trained it on a computer in Krzyzewski's bedroom at his parents' house.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -30.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Not a university lab. A bedroom.",
+   "spoken": "Not a university lab. A bedroom.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.02.04.wav",
+   "take": 3,
+   "take_file": "takes/L08.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.876
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 2.117,
+   "words_per_s": 2.83,
+   "heard": "not a university lab, a bedroom.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -56.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Inside were two Nvidia graphics cards, GTX 580s.",
+   "spoken": "Inside were two Nvidia graphics cards, G T X five-eighties.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.02.05.wav",
+   "take": 2,
+   "take_file": "s1236/L08.02.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.075
+    }
+   ],
+   "duration_s": 3.593,
+   "words_per_s": 2.5,
+   "heard": "Inside were two NVIDIA graphics cards, GTX 580s.",
+   "wer": 0.0,
+   "f0_ratio": 1.063,
+   "end_db": -48.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The training took five to six days.",
+   "spoken": "The training took five to six days.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.02.06.wav",
+   "take": 3,
+   "take_file": "takes/L08.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.323
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.569
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.21
+    }
+   ],
+   "duration_s": 1.819,
+   "words_per_s": 3.85,
+   "heard": "The training took five to six days.",
+   "wer": 0.0,
+   "f0_ratio": 1.21,
+   "end_db": -48.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.07",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Chips designed to draw pictures had just done something else entirely.",
+   "spoken": "Chips designed to draw pictures had just done something else entirely.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.02.07.wav",
+   "take": 3,
+   "take_file": "takes/L08.02.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.091,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 3.576,
+   "words_per_s": 3.08,
+   "heard": "Chips designed to draw pictures had just done something else entirely.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -29.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Bet three gets a score, but it's Nvidia's score: this, the company says, is when CUDA finally paid off.",
+   "spoken": "Bet three gets a score, but it's Nvidia's score: this, the company says, is when CUDA finally paid off.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L08.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 5.774,
+   "words_per_s": 3.29,
+   "heard": "Bet3 gets a score, but it's Nvidia's score. This, the company says, is when CUDA finally paid off.",
+   "wer": 0.0,
+   "f0_ratio": 1.063,
+   "end_db": -22.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Not ours, yet. We'll come back to it.",
+   "spoken": "Not ours, yet. We'll come back to it.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.03.02.wav",
+   "take": 3,
+   "take_file": "takes/L08.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.826
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.798
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.866
+    }
+   ],
+   "duration_s": 2.357,
+   "words_per_s": 3.39,
+   "heard": "Not ours, yet. We'll come back to it.",
+   "wer": 0.0,
+   "f0_ratio": 0.866,
+   "end_db": -40.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Meanwhile, the same cards were about to find a very different buyer.",
+   "spoken": "Meanwhile, the same cards were about to find a very different buyer.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.03.03.wav",
+   "take": 3,
+   "take_file": "takes/L08.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 3.352,
+   "words_per_s": 3.58,
+   "heard": "Meanwhile, the same cards were about to find a very different buyer.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -45.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "CH02",
+   "tone": "calm",
+   "text": "More of those. All the same model.",
+   "spoken": "More of those. All the same model.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.044
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    },
+    {
+     "seed": 1235,
+     "wer": 0.143,
+     "f0_ratio": 1.186
+    }
+   ],
+   "duration_s": 2.157,
+   "words_per_s": 3.25,
+   "heard": "More of those, all the same model.",
+   "wer": 0.0,
+   "f0_ratio": 1.044,
+   "end_db": -50.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "CH17",
+   "tone": "irony",
+   "text": "You don't even play games any more.",
+   "spoken": "You don't even play games any more.",
+   "ref_clip": "CH17_sample.mp3",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.876
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 1.662,
+   "words_per_s": 4.21,
+   "heard": "You don't even play games anymore.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -78.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "CH02",
+   "tone": "reveal",
+   "text": "They're not for games now.",
+   "spoken": "They're not for games now.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L09.01.03.wav",
+   "take": 2,
+   "take_file": "s1236/L09.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.26
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 1.336,
+   "words_per_s": 3.74,
+   "heard": "They're not for games now.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -77.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.04",
+   "speaker": "CH17",
+   "tone": "question",
+   "text": "Then what are they for?",
+   "spoken": "Then what are they for?",
+   "ref_clip": "CH17_sample.mp3",
+   "file": "audio/lines/L09.01.04.wav",
+   "take": 2,
+   "take_file": "s1236/L09.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.094
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 1.123,
+   "words_per_s": 4.45,
+   "heard": "Then what are they for?",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -13.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Some of those cards were going into cryptocurrency mining.",
+   "spoken": "Some of those cards were going into cryptocurrency mining.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L09.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.861
+    }
+   ],
+   "duration_s": 2.63,
+   "words_per_s": 3.42,
+   "heard": "Some of those cards were going into cryptocurrency mining.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -47.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "According to an SEC order, Nvidia did not tell investors how much mining was driving its gaming sales in fiscal 2018.",
+   "spoken": "According to an S E C order, Nvidia did not tell investors how much mining was driving its gaming sales in fiscal twenty eighteen.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 3,
+   "take_file": "s1234n/L09.02.02.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 7.2,
+   "words_per_s": 3.06,
+   "heard": "According to an SEC order, NVIDIA did not tell investors how much mining was driving its gaming sales in fiscal 2018.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -17.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Nvidia settled without admitting or denying the findings, and paid a $5.5 million penalty.",
+   "spoken": "Nvidia settled without admitting or denying the findings, and paid a five point five million dollar penalty.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L09.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.986
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 5.254,
+   "words_per_s": 3.24,
+   "heard": "NVIDIA settled without admitting or denying the findings and paid a $5.5 million penalty.",
+   "wer": 0.0,
+   "f0_ratio": 0.986,
+   "end_db": -45.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "An investors' lawsuit over those sales is still open, with nothing decided.",
+   "spoken": "An investors' lawsuit over those sales is still open, with nothing decided.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L09.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.094
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 4.325,
+   "words_per_s": 2.77,
+   "heard": "An investor's lawsuit over those sales is still open, with nothing decided.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -38.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "By then, Nvidia wasn't only selling chips. It was trying to buy the roads between them.",
+   "spoken": "By then, Nvidia wasn't only selling chips. It was trying to buy the roads between them.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.02.05.wav",
+   "take": 2,
+   "take_file": "s1236/L09.02.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.947
+    }
+   ],
+   "duration_s": 4.806,
+   "words_per_s": 3.33,
+   "heard": "By then, Nvidia wasn't only selling chips, it was trying to buy the roads between them.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -28.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2020, Nvidia bought Mellanox, an Israeli networking company, for about $7 billion.",
+   "spoken": "In twenty twenty, Nvidia bought Mellanox, an Israeli networking company, for about seven billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.936
+    }
+   ],
+   "duration_s": 6.088,
+   "words_per_s": 2.46,
+   "heard": "In 2020, Nvidia bought Mellanox, an Israeli networking company, for about $7 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -48.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The same year, it agreed to buy Arm, a British chip designer, in a deal valued at $40 billion.",
+   "spoken": "The same year, it agreed to buy Arm, a British chip designer, in a deal valued at forty billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.05,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 6.818,
+   "words_per_s": 2.93,
+   "heard": "The same year, it agreed to buy ARM, a British chip designer, in a deal valued at $40 billion.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -66.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Rivals objected. According to people familiar with the process, Google, Microsoft and Qualcomm asked competition regulators to step in.",
+   "spoken": "Rivals objected. According to people familiar with the process, Google, Microsoft and Qualcomm asked competition regulators to step in.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L10.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.958
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 8.41,
+   "words_per_s": 2.26,
+   "heard": "Rivals objected, according to people familiar with the process. Google, Microsoft, and Qualcomm asked competition regulators to step in.",
+   "wer": 0.0,
+   "f0_ratio": 0.958,
+   "end_db": -21.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In December 2021, the Federal Trade Commission voted to sue to block the deal, four votes to zero.",
+   "spoken": "In December twenty twenty-one, the Federal Trade Commission voted to sue to block the deal, four votes to zero.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L10.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 6.365,
+   "words_per_s": 3.14,
+   "heard": "In December 2021, the Federal Trade Commission voted to sue to block the deal, four votes to zero.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -47.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The FTC said the deal would let Nvidia unfairly undermine its rivals; no court ever ruled on that claim.",
+   "spoken": "The F T C said the deal would let Nvidia unfairly undermine its rivals; no court ever ruled on that claim.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.02.03.wav",
+   "take": 3,
+   "take_file": "takes/L10.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.119
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 6.56,
+   "words_per_s": 2.9,
+   "heard": "The FTC said the deal would let Nvidia unfairly undermine its rivals. No court ever ruled on that claim.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -17.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In February 2022, Nvidia and Arm's owner called it off, citing \"significant regulatory challenges\".",
+   "spoken": "In February twenty twenty-two, Nvidia and Arm's owner called it off, citing \"significant regulatory challenges\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L10.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.997
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.069
+    }
+   ],
+   "duration_s": 6.815,
+   "words_per_s": 2.35,
+   "heard": "In February 2022, Nvidia and arms owner called it off, citing significant regulatory challenges.",
+   "wer": 0.0,
+   "f0_ratio": 0.997,
+   "end_db": -43.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Nvidia lost the $1.25 billion it had paid in advance.",
+   "spoken": "Nvidia lost the one point two five billion dollars it had paid in advance.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L10.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.003
+    },
+    {
+     "seed": 1236,
+     "wer": 0.143,
+     "f0_ratio": 1.059
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    }
+   ],
+   "duration_s": 4.08,
+   "words_per_s": 3.43,
+   "heard": "NVIDIA lost the $1.25 billion it had paid in advance.",
+   "wer": 0.0,
+   "f0_ratio": 1.003,
+   "end_db": -17.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Bet four, scored as far as the documents go: one company bought, one deal lost.",
+   "spoken": "Bet four, scored as far as the documents go: one company bought, one deal lost.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.03.03.wav",
+   "take": 1,
+   "take_file": "s1235/L10.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 5.461,
+   "words_per_s": 2.75,
+   "heard": "Bet 4, scored as far as the documents go, one company bought, one deal lost.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -63.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Then, in the year a chatbot called ChatGPT came out, the bill came due, in Nvidia's favour.",
+   "spoken": "Then, in the year a chatbot called ChatGPT came out, the bill came due, in Nvidia's favour.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.03.04.wav",
+   "take": 3,
+   "take_file": "takes/L10.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.094
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 5.52,
+   "words_per_s": 3.08,
+   "heard": "Then, in the year a chatbot called ChatGPT came out, the bill came due in NVIDIA's favor.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -12.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Nvidia's fiscal 2023 is mostly the year 2022.",
+   "spoken": "Nvidia's fiscal twenty twenty-three is mostly the year twenty twenty-two.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.01.wav",
+   "take": 3,
+   "take_file": "s1234n/L11.01.01.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.207
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 3.6,
+   "words_per_s": 3.33,
+   "heard": "NVIDIA's fiscal 2023 is mostly the year 2022.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -21.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That year, Nvidia's revenue was $27 billion.",
+   "spoken": "That year, Nvidia's revenue was twenty-seven billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.02.wav",
+   "take": 2,
+   "take_file": "s1236/L11.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.941
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 3.373,
+   "words_per_s": 2.67,
+   "heard": "That year, Nvidia's revenue was $27 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -22.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Three years later, in fiscal 2026, it was $215.9 billion.",
+   "spoken": "Three years later, in fiscal twenty twenty-six, it was two hundred fifteen point nine billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.03.wav",
+   "take": 2,
+   "take_file": "s1236/L11.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 5.404,
+   "words_per_s": 3.15,
+   "heard": "Three years later, in fiscal 2026, it was $215.9 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -42.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "That's eight times as much, in three years.",
+   "spoken": "That's eight times as much, in three years.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L11.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 2.216,
+   "words_per_s": 3.61,
+   "heard": "That's eight times as much in three years.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -27.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And most of it now came from data centers, the big halls of servers that companies run and rent out.",
+   "spoken": "And most of it now came from data centers, the big halls of servers that companies run and rent out.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L11.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 5.68,
+   "words_per_s": 3.52,
+   "heard": "And most of it now came from data centers, the big halls of servers that companies run and rent out.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -18.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In March 2024, Huang introduced a new platform called Blackwell.",
+   "spoken": "In March twenty twenty-four, Huang introduced a new platform called Blackwell.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.02.01.wav",
+   "take": 3,
+   "take_file": "s1234n/L11.02.01.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 3.916,
+   "words_per_s": 3.06,
+   "heard": "In March 2024, Huang introduced a new platform called Blackwell.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -15.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.02",
+   "speaker": "CH05",
+   "tone": "reveal",
+   "text": "This computer is the first of its kind where this much computing fits into this small of a space.",
+   "spoken": "This computer is the first of its kind where this much computing fits into this small of a space.",
+   "ref_clip": "CH05_sample.mp3",
+   "file": "audio/lines/L11.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L11.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 5.269,
+   "words_per_s": 3.61,
+   "heard": "This computer is the first of its kind where this much computing fits into this small of a space.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -78.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "In October 2025, Nvidia became the first company ever worth $5 trillion: all its shares, added together.",
+   "spoken": "In October twenty twenty-five, Nvidia became the first company ever worth five trillion dollars: all its shares, added together.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.02.03.wav",
+   "take": 2,
+   "take_file": "s1236/L11.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 7.481,
+   "words_per_s": 2.67,
+   "heard": "In October 2025, Nvidia became the first company ever worth $5 trillion, all its shares added together.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -33.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But nine months before that record, Nvidia had a very different Monday.",
+   "spoken": "But nine months before that record, Nvidia had a very different Monday.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.03.01.wav",
+   "take": 3,
+   "take_file": "takes/L11.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.986
+    }
+   ],
+   "duration_s": 3.946,
+   "words_per_s": 3.04,
+   "heard": "But nine months before that record, NVIDIA had a very different Monday.",
+   "wer": 0.0,
+   "f0_ratio": 0.986,
+   "end_db": -38.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In January 2025, it lost nearly $600 billion of value in a single day.",
+   "spoken": "In January twenty twenty-five, it lost nearly six hundred billion dollars of value in a single day.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.03.02.wav",
+   "take": 2,
+   "take_file": "s1236/L11.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 5.085,
+   "words_per_s": 3.54,
+   "heard": "In January 2025, it lost nearly $600 billion of value in a single day.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -53.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It became known as the DeepSeek sell-off, and the exact figure depends on who counted.",
+   "spoken": "It became known as the DeepSeek sell-off, and the exact figure depends on who counted.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L12.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.991
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.094
+    }
+   ],
+   "duration_s": 4.548,
+   "words_per_s": 3.52,
+   "heard": "It became known as the Deep Seek sell-off, and the exact figure depends on who counted.",
+   "wer": 0.0,
+   "f0_ratio": 0.991,
+   "end_db": -23.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Reuters called it a record one-day loss for any company on Wall Street.",
+   "spoken": "Reuters called it a record one-day loss for any company on Wall Street.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.01.02.wav",
+   "take": 3,
+   "take_file": "takes/L12.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 3.68,
+   "words_per_s": 3.8,
+   "heard": "Reuters called it a record one day loss for any company on Wall Street.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -17.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In August 2022, Nvidia said the US government now required a licence to export its A100 and H100 chips to China.",
+   "spoken": "In August twenty twenty-two, Nvidia said the US government now required a licence to export its A one hundred and H one hundred chips to China.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L12.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 8.0,
+   "words_per_s": 3.37,
+   "heard": "In August 2022, Nvidia said the US government now required a license to export its A100 and H100 chips to China.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -16.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Later, new export rules hit a chip made for China, the H20.",
+   "spoken": "Later, new export rules hit a chip made for China, the H twenty.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L12.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.909
+    }
+   ],
+   "duration_s": 3.827,
+   "words_per_s": 3.4,
+   "heard": "Later, new export rules hit a chip made for China, the H20.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -32.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Nvidia took a $4.5 billion charge for stock and orders it no longer needed.",
+   "spoken": "Nvidia took a four point five billion dollar charge for stock and orders it no longer needed.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L12.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.087
+    }
+   ],
+   "duration_s": 4.96,
+   "words_per_s": 3.43,
+   "heard": "NVIDIA took a $4.5 billion charge for stock and orders it no longer needed.",
+   "wer": 0.0,
+   "f0_ratio": 1.032,
+   "end_db": -21.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Its annual report adds that Beijing has been pushing Chinese customers toward local rivals.",
+   "spoken": "Its annual report adds that Beijing has been pushing Chinese customers toward local rivals.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L12.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.986
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 4.871,
+   "words_per_s": 2.87,
+   "heard": "Its annual report adds that Beijing has been pushing Chinese customers toward local rivals.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -24.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.01",
+   "speaker": "CH04",
+   "tone": "calm",
+   "text": "From today, some of your chips need a licence before they ship.",
+   "spoken": "From today, some of your chips need a licence before they ship.",
+   "ref_clip": "CH04_sample.mp3",
+   "file": "audio/lines/L12.03.01.wav",
+   "take": 3,
+   "take_file": "takes/L12.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 3.189,
+   "words_per_s": 3.76,
+   "heard": "From today, some of your chips need a license before they ship.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -63.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.02",
+   "speaker": "CH11",
+   "tone": "question",
+   "text": "Which ones?",
+   "spoken": "Which ones?",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L12.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.782,
+   "words_per_s": 2.56,
+   "heard": "Which ones?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -16.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.03",
+   "speaker": "CH04",
+   "tone": "calm",
+   "text": "The ones everyone wants.",
+   "spoken": "The ones everyone wants.",
+   "ref_clip": "CH04_sample.mp3",
+   "file": "audio/lines/L12.03.03.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 1.218,
+   "words_per_s": 3.28,
+   "heard": "the ones everyone wants.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -79.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.04",
+   "speaker": "CH11",
+   "tone": "question",
+   "text": "And if the answer is no?",
+   "spoken": "And if the answer is no?",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L12.03.04.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.843
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 1.352,
+   "words_per_s": 4.44,
+   "heard": "And if the answer is no...",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -11.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.05",
+   "speaker": "CH04",
+   "tone": "calm",
+   "text": "Then they don't ship.",
+   "spoken": "Then they don't ship.",
+   "ref_clip": "CH04_sample.mp3",
+   "file": "audio/lines/L12.03.05.wav",
+   "take": 3,
+   "take_file": "takes/L12.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.464
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 1.426,
+   "words_per_s": 2.81,
+   "heard": "Then, they don't ship.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -73.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The last dependency: in fiscal 2026, a single direct customer, unnamed, made up 22% of Nvidia's revenue.",
+   "spoken": "The last dependency: in fiscal twenty twenty-six, a single direct customer, unnamed, made up twenty-two percent of Nvidia's revenue.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.01.wav",
+   "take": 3,
+   "take_file": "s1234n/L12.04.01.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.936
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 7.743,
+   "words_per_s": 2.71,
+   "heard": "The last dependency, in fiscal 2026, a single direct customer unnamed made up 22% of NVIDIA's revenue.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -21.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Another made up 14%.",
+   "spoken": "Another made up fourteen percent.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.02.wav",
+   "take": 1,
+   "take_file": "s1235/L12.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.169
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 1.763,
+   "words_per_s": 2.84,
+   "heard": "Another made up 14%.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -41.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Remember Diamond, at 86% back in 1995? One big buyer, again.",
+   "spoken": "Remember Diamond, at eighty-six percent back in nineteen ninety-five? One big buyer, again.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.03.wav",
+   "take": 3,
+   "take_file": "s1234n/L12.04.03.wav",
+   "seed": 1234,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 5.335,
+   "words_per_s": 2.81,
+   "heard": "Remember Diamond, at 86% back in 1995, one big buyer again.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -35.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So who is really holding the coin?",
+   "spoken": "So who is really holding the coin?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.04.wav",
+   "take": 2,
+   "take_file": "s1236/L12.04.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.327
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.119
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.402
+    }
+   ],
+   "duration_s": 1.768,
+   "words_per_s": 3.96,
+   "heard": "So who is really holding the coin?",
+   "wer": 0.0,
+   "f0_ratio": 1.119,
+   "end_db": -21.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In July 2026, Huang and Irimajiri stood together on a stage in a Tokyo arcade.",
+   "spoken": "In July twenty twenty-six, Huang and Irimajiri stood together on a stage in a Tokyo arcade.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L13.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    },
+    {
+     "seed": 1236,
+     "wer": 0.118,
+     "f0_ratio": 1.069
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 5.229,
+   "words_per_s": 3.25,
+   "heard": "In July, 2026, Hwang and Iramajiri stood together on a stage in a Tokyo arcade.",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -44.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "They were there to mark a new partnership between Nvidia and Sega.",
+   "spoken": "They were there to mark a new partnership between Nvidia and Sega.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L13.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.094
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.217
+    }
+   ],
+   "duration_s": 3.445,
+   "words_per_s": 3.48,
+   "heard": "They were there to mark a new partnership between NVIDIA and Sega.",
+   "wer": 0.0,
+   "f0_ratio": 1.094,
+   "end_db": -38.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Huang's lesson from that first bet, as he put it in 2023: \"Confronting our mistake and, with humility, asking for help saved NVIDIA\".",
+   "spoken": "Huang's lesson from that first bet, as he put it in twenty twenty-three: \"Confronting our mistake and, with humility, asking for help saved NVIDIA\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L13.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.952
+    }
+   ],
+   "duration_s": 7.975,
+   "words_per_s": 3.13,
+   "heard": "Huang's lesson from that first bet, as he put it in 2023, confronting our mistake and with humility, asking for help saved Nvidia.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -49.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So how did a start-up that nearly failed get here?",
+   "spoken": "So how did a start-up that nearly failed get here?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L13.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.402
+    }
+   ],
+   "duration_s": 2.594,
+   "words_per_s": 4.24,
+   "heard": "So how did a startup that nearly failed get here?",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -24.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It lost its first bet, and survived by building for the standard it had bet against.",
+   "spoken": "It lost its first bet, and survived by building for the standard it had bet against.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.02.wav",
+   "take": 2,
+   "take_file": "s1236/L13.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 4.155,
+   "words_per_s": 3.85,
+   "heard": "It lost its first bet and survived by building for the standard it had bet against.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -34.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It kept CUDA in every graphics chip through years when, the company says, it did not pay off.",
+   "spoken": "It kept CUDA in every graphics chip through years when, the company says, it did not pay off.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.03.wav",
+   "take": 2,
+   "take_file": "s1236/L13.03.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.899
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    }
+   ],
+   "duration_s": 5.653,
+   "words_per_s": 3.18,
+   "heard": "It kept CUDA in every graphics chip through years when the company says it did not pay off.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -63.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Then two students trained a landmark AI network on two of its cards.",
+   "spoken": "Then two students trained a landmark AI network on two of its cards.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.04.wav",
+   "take": 1,
+   "take_file": "s1235/L13.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.991
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.069
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 3.84,
+   "words_per_s": 3.39,
+   "heard": "Then two students trained a landmark AI network on two of its cards.",
+   "wer": 0.0,
+   "f0_ratio": 0.991,
+   "end_db": -17.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By fiscal 2026, data centers brought in 89.7% of Nvidia's revenue.",
+   "spoken": "By fiscal twenty twenty-six, data centers brought in eighty-nine point seven percent of Nvidia's revenue.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.05.wav",
+   "take": 2,
+   "take_file": "s1236/L13.03.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.119
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 1.075
+    }
+   ],
+   "duration_s": 5.775,
+   "words_per_s": 2.94,
+   "heard": "By fiscal 2026, data centers brought in 89.7% of NVIDIA's revenue.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -24.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Its total revenue was 63 times what it had been in fiscal 2009, its crisis year.",
+   "spoken": "Its total revenue was sixty-three times what it had been in fiscal two thousand nine, its crisis year.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.06.wav",
+   "take": 2,
+   "take_file": "s1236/L13.03.06.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1234,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 5.311,
+   "words_per_s": 3.58,
+   "heard": "Its total revenue was 63 times what it had been in fiscal 2009, its crisis year.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -45.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.07",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The line from CUDA to Nvidia's grip on AI is our reading of these documents. None of them proves it.",
+   "spoken": "The line from CUDA to Nvidia's grip on AI is our reading of these documents. None of them proves it.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.07.wav",
+   "take": 1,
+   "take_file": "s1235/L13.03.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.015
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 5.964,
+   "words_per_s": 3.35,
+   "heard": "The line from CUDA to NVIDIA's grip on AI is our reading of these documents. None of them proves it.",
+   "wer": 0.0,
+   "f0_ratio": 1.015,
+   "end_db": -30.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.08",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And the giant now depends on a few customers, and on Washington and Beijing.",
+   "spoken": "And the giant now depends on a few customers, and on Washington and Beijing.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.08.wav",
+   "take": 3,
+   "take_file": "takes/L13.03.08.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.221
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 3.928,
+   "words_per_s": 3.56,
+   "heard": "And the giant now depends on a few customers and on Washington and Beijing.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -35.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.09",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "The last line of the ledger is still open.",
+   "spoken": "The last line of the ledger is still open.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.09.wav",
+   "take": 1,
+   "take_file": "s1235/L13.03.09.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.974
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 2.0,
+   "words_per_s": 4.5,
+   "heard": "The last line of the ledger is still open.",
+   "wer": 0.0,
+   "f0_ratio": 0.974,
+   "end_db": -13.6,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}

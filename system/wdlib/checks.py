@@ -5,7 +5,8 @@ Three layers, all reported with the file and the JSON path or line number:
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
 3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
    plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 P7 (stage 03, plan.py), CA4 CA5 (stage 04, D-48)
-   and S2 S3 S4 S5 (stage 05, script_eval.py), T1r T2r (stage 06, table_read.json and storyreel.json).
+   and S2 S3 S4 S5 (stage 05, script_eval.py), T1r T2r (stage 06, table_read.json and storyreel.json),
+   VO1 VO2 VO3 VO5 (stage 07, lines.json and blocks.json).
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -158,6 +159,7 @@ def validate_video(folder, gate=None):
     _plan_criteria(folder, report)
     _script_criteria(report)
     _reel_criteria(report)
+    _voice_criteria(report)
     if gate:
         limit = stage_of(gate)
         for r in report.results:
@@ -512,6 +514,39 @@ def _script_criteria(report):
         report.results.append(_result(cid, value, passed, version, note=f"{note}; at {script['stats']['wpm_used']} wpm"))
     value, passed, note, bad = _script.s5(script)
     report.results.append(_result("S5", value, passed, version, note=note, evidence=bad or None))
+
+
+def _voice_criteria(report):
+    """VO1 VO2 VO3 VO5 (stage card 07), from lines.json and blocks.json once they exist; never blocking (D-34)."""
+    d = report.docs
+    lines, blocks = d.get("lines.json"), d.get("blocks.json")
+    if lines and lines["lines"] and "wer" in lines["lines"][0]:
+        ls = lines["lines"]
+        mx = lines.get("vo1_max_wer", 0.03)
+        over = [l["id"] for l in ls if l.get("wer", 1) > mx]
+        version = f"final voice, script v{lines.get('script_version', '?')}"
+        report.results.append(_result("VO1", round(1 - len(over) / len(ls), 3), not over, version,
+                                      note=f"{len(ls) - len(over)} of {len(ls)} lines at or under {mx:.0%} WER (Whisper small.en, canonical words)",
+                                      evidence=[f"{i}: {next(l['heard'] for l in ls if l['id'] == i)!r}" for i in over] or None))
+        if all("retake" in l for l in ls):
+            re_ = [l["id"] for l in ls if l["retake"]]
+            share = round(len(re_) / len(ls), 3)
+            report.results.append(_result("VO3", share, share <= 0.10, version,
+                                          note=f"{len(re_)} of {len(ls)} lines: the first take (seed {lines.get('first_seed')}) did not pass VO1",
+                                          evidence=re_ or None))
+        tp = lines.get("throughput")
+        if tp:
+            h = round(tp["compute_s"] / 3600, 2)
+            report.results.append(_result("VO5", h, h <= 4, version,
+                                          note=f"{tp['takes']} takes, {tp['audio_s']} s of audio in {tp['compute_s']} s of compute "
+                                               f"({tp['x_real_time']}x real time), {tp['where']}"))
+    if blocks:
+        lv = [b for b in blocks["blocks"] if b.get("lufs") is not None]
+        off = [f"{b['id']}: {b['lufs']}" for b in lv if abs(b["lufs"] + 16) > 1]
+        if lv:
+            report.results.append(_result("VO2", round(1 - len(off) / len(lv), 3), not off, f"final voice, script v{blocks.get('script_version', '?')}",
+                                          note=f"{len(lv) - len(off)} of {len(lv)} voiced blocks at -16 LUFS ± 1 (ffmpeg ebur128); "
+                                               f"{min(b['lufs'] for b in lv)} to {max(b['lufs'] for b in lv)}", evidence=off or None))
 
 
 def _reel_criteria(report):

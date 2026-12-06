@@ -3,17 +3,192 @@
   "$id": "https://whosedime.invalid/schemas/lines.schema.json",
   "title": "04_audio/lines.json (owner A4)",
   "type": "object",
-  "required": ["lines"],
+  "required": [
+    "lines"
+  ],
   "additionalProperties": false,
   "properties": {
-    "video": {"$ref": "common.schema.json#/$defs/videoId"},
-    "lines": {"type": "array", "items": {"type": "object", "required": ["id", "speaker", "tone", "spoken", "status"], "additionalProperties": false,
-      "properties": {"id": {"$ref": "common.schema.json#/$defs/lineId"}, "speaker": {"$ref": "common.schema.json#/$defs/characterId"},
-        "tone": {"type": "string", "pattern": "^[a-z]+$"},
-        "spoken": {"$ref": "common.schema.json#/$defs/text", "description": "numbers in words, lexicon applied"},
-        "ref_clip": {"$ref": "common.schema.json#/$defs/relPath"}, "file": {"$ref": "common.schema.json#/$defs/relPath"},
-        "take": {"type": "integer", "minimum": 1}, "duration_s": {"type": "number", "exclusiveMinimum": 0},
-        "wer": {"type": "number", "minimum": 0}, "status": {"enum": ["pending", "ok", "failed", "flagged"]}},
-      "if": {"properties": {"status": {"const": "ok"}}}, "then": {"required": ["file", "take", "duration_s", "wer"]}}}
+    "video": {
+      "$ref": "common.schema.json#/$defs/videoId"
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "speaker",
+          "tone",
+          "spoken",
+          "status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/lineId"
+          },
+          "speaker": {
+            "$ref": "common.schema.json#/$defs/characterId"
+          },
+          "tone": {
+            "type": "string",
+            "pattern": "^[a-z]+$"
+          },
+          "spoken": {
+            "$ref": "common.schema.json#/$defs/text",
+            "description": "numbers in words, lexicon applied"
+          },
+          "ref_clip": {
+            "$ref": "common.schema.json#/$defs/relPath"
+          },
+          "file": {
+            "$ref": "common.schema.json#/$defs/relPath"
+          },
+          "take": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "1-based position of the chosen take in candidates"
+          },
+          "duration_s": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "wer": {
+            "type": "number",
+            "minimum": 0
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "ok",
+              "failed",
+              "flagged"
+            ]
+          },
+          "text": {
+            "$ref": "common.schema.json#/$defs/text",
+            "description": "the script line as written"
+          },
+          "take_file": {
+            "type": "string",
+            "description": "the chosen take's file in its seed folder"
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "heard": {
+            "type": "string",
+            "description": "Whisper small.en on the chosen take"
+          },
+          "f0_ratio": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "median pitch / the licensed sample's"
+          },
+          "words_per_s": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "end_db": {
+            "type": "number"
+          },
+          "retake": {
+            "type": "boolean",
+            "description": "VO3: the first take did not pass VO1"
+          },
+          "candidates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "seed",
+                "wer"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "seed": {
+                  "type": "integer"
+                },
+                "wer": {
+                  "type": "number"
+                },
+                "f0_ratio": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "if": {
+          "properties": {
+            "status": {
+              "const": "ok"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "file",
+            "take",
+            "duration_s",
+            "wer"
+          ]
+        }
+      }
+    },
+    "script_version": {
+      "type": "integer"
+    },
+    "date": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "mode": {
+      "type": "string"
+    },
+    "vo1_max_wer": {
+      "type": "number"
+    },
+    "first_seed": {
+      "type": "integer"
+    },
+    "throughput": {
+      "type": "object",
+      "required": [
+        "takes",
+        "compute_s",
+        "audio_s"
+      ],
+      "properties": {
+        "takes": {
+          "type": "integer"
+        },
+        "compute_s": {
+          "type": "number"
+        },
+        "audio_s": {
+          "type": "number"
+        },
+        "x_real_time": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "where": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
   }
 }

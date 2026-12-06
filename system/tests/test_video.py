@@ -214,3 +214,30 @@ class ReelCriteriaTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class VoiceCriteriaTests(unittest.TestCase):
+    """VO1 VO2 VO3 VO5 (card 07): from lines.json and blocks.json (session 07)."""
+
+    def test_vo_criteria(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = valid_video(tmp)
+            line = {"id": "L02.03.01", "speaker": "NARRATOR", "tone": "tension", "spoken": "The council voted.", "file": "audio/lines/L02.03.01.wav",
+                    "take": 1, "duration_s": 1.2, "wer": 0.0, "heard": "The council voted.", "retake": False, "status": "ok"}
+            bad = dict(line, id="L02.03.02", wer=0.2, heard="The council voter.", retake=True, status="flagged")
+            write(folder, "04_audio/lines.json", {"video": "001-example", "script_version": 7, "vo1_max_wer": 0.03, "first_seed": 1235,
+                                                  "throughput": {"takes": 6, "compute_s": 7200, "audio_s": 900, "x_real_time": 8.0, "where": "test"},
+                                                  "lines": [line, bad]})
+            write(folder, "04_audio/blocks.json", {"video": "001-example", "sample_rate": 48000, "blocks": [
+                {"id": "B02.03", "file": "audio/blocks/B02.03.wav", "start": 0.0, "end": 3.0,
+                 "lines": [{"id": "L02.03.01", "start": 0.0, "end": 1.2}, {"id": "L02.03.02", "start": 1.7, "end": 3.0}], "lufs": -17.2, "gap_after_s": 0.5}]})
+            r = {x["id"]: x for x in checks.validate_video(folder).results}
+            self.assertEqual(r["VO1"]["value"], 0.5)
+            self.assertFalse(r["VO1"]["pass"])
+            self.assertIn("L02.03.02", r["VO1"]["evidence"][0])
+            self.assertEqual(r["VO3"]["value"], 0.5)
+            self.assertFalse(r["VO3"]["pass"])
+            self.assertEqual(r["VO5"]["value"], 2.0)
+            self.assertTrue(r["VO5"]["pass"])
+            self.assertEqual(r["VO2"]["value"], 0.0)
+            self.assertFalse(r["VO2"]["pass"])

@@ -3,18 +3,131 @@
   "$id": "https://whosedime.invalid/schemas/blocks.schema.json",
   "title": "04_audio/blocks.json (owner A4; blocks and lines timed, words not, D-07)",
   "type": "object",
-  "required": ["video", "sample_rate", "blocks"],
+  "required": [
+    "video",
+    "sample_rate",
+    "blocks"
+  ],
   "additionalProperties": false,
   "properties": {
-    "video": {"$ref": "common.schema.json#/$defs/videoId"},
-    "sample_rate": {"type": "integer", "enum": [44100, 48000]},
-    "blocks": {"type": "array", "items": {"type": "object", "required": ["id", "file", "start", "end", "lines"], "additionalProperties": false,
-      "properties": {"id": {"$ref": "common.schema.json#/$defs/blockId"}, "file": {"$ref": "common.schema.json#/$defs/relPath"},
-        "start": {"$ref": "common.schema.json#/$defs/seconds"}, "end": {"$ref": "common.schema.json#/$defs/seconds"},
-        "lines": {"type": "array", "items": {"type": "object", "required": ["id", "start", "end"], "additionalProperties": false,
-          "properties": {"id": {"$ref": "common.schema.json#/$defs/lineId"}, "start": {"$ref": "common.schema.json#/$defs/seconds"}, "end": {"$ref": "common.schema.json#/$defs/seconds"}}}},
-        "keywords": {"type": "array", "items": {"type": "object", "required": ["text", "line", "t"], "additionalProperties": false,
-          "properties": {"text": {"$ref": "common.schema.json#/$defs/text"}, "line": {"$ref": "common.schema.json#/$defs/lineId"}, "t": {"$ref": "common.schema.json#/$defs/seconds"}}}},
-        "silence": {"type": "boolean", "description": "D-40: no voice in this block"}, "lufs": {"type": "number"}, "gap_after_s": {"type": "number", "minimum": 0}}}}
+    "video": {
+      "$ref": "common.schema.json#/$defs/videoId"
+    },
+    "sample_rate": {
+      "type": "integer",
+      "enum": [
+        44100,
+        48000
+      ]
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "file",
+          "start",
+          "end",
+          "lines"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/blockId"
+          },
+          "file": {
+            "$ref": "common.schema.json#/$defs/relPath"
+          },
+          "start": {
+            "$ref": "common.schema.json#/$defs/seconds"
+          },
+          "end": {
+            "$ref": "common.schema.json#/$defs/seconds"
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "start",
+                "end"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "$ref": "common.schema.json#/$defs/lineId"
+                },
+                "start": {
+                  "$ref": "common.schema.json#/$defs/seconds"
+                },
+                "end": {
+                  "$ref": "common.schema.json#/$defs/seconds"
+                }
+              }
+            }
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "text",
+                "line",
+                "t"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "$ref": "common.schema.json#/$defs/text"
+                },
+                "line": {
+                  "$ref": "common.schema.json#/$defs/lineId"
+                },
+                "t": {
+                  "$ref": "common.schema.json#/$defs/seconds"
+                }
+              }
+            }
+          },
+          "silence": {
+            "type": "boolean",
+            "description": "D-40: no voice in this block"
+          },
+          "lufs": {
+            "type": "number"
+          },
+          "gap_after_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "peak_dbfs": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "script_version": {
+      "type": "integer"
+    },
+    "date": {
+      "type": "string"
+    },
+    "loudness": {
+      "type": "string"
+    },
+    "gap_s": {
+      "type": "number"
+    },
+    "running_time_s": {
+      "type": "number"
+    },
+    "words": {
+      "type": "integer"
+    },
+    "wpm_with_gaps_and_silences": {
+      "type": "number"
+    }
   }
 }

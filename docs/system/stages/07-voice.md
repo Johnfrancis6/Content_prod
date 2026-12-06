@@ -1,5 +1,5 @@
 # 07 Voice → V2
-**Owner**: A4 (`wd-sound`) · **Franco**: runs the Colab notebook · **Gate**: ✋ V2 · **Practice**: P9 (voice first, then picture)
+**Owner**: A4 (`wd-sound`) · **Franco**: listens at V2 (no Colab: measured 2026-12-06, session 07) · **Gate**: ✋ V2 · **Practice**: P9 (voice first, then picture)
 
 ## Goal
 Generate the final voice, line by line, from the locked script, then assemble it into timed blocks (D-07). Blocks are timed; words are not (no forced alignment).
@@ -13,8 +13,8 @@ Generate the final voice, line by line, from the locked script, then assemble it
 - WAV files in Drive `audio/lines/` and `audio/blocks/`, recorded in `media.json`.
 
 ## Tools
-- Qwen3-TTS Base in in-context cloning (ICL) with `ref_text`, on free Colab, launched by Franco (validated by T1).
-- Whisper, to check each line and to time the keywords.
+- Qwen3-TTS 12Hz 1.7B Base in in-context cloning (ICL) with `ref_text`, **on the session container's CPU in the background** (4 CPU, ≈ 7.3× real time; the whole voice of 001-nvidia with 2–3 takes per line in 3.1 h of compute, measured 2026-12-06). Free Colab stays the fallback if a container gets slower. Code: `system/sound/qwen_takes.py --spoken-numbers` (one folder per seed; the seed is set per line, so a take is made again byte for byte, measured), `spoken.py` (lexicon, then numbers in words), `final_voice.py check|assemble`.
+- Whisper (`small.en`, CPU int8), to check each take (WER in canonical words: numbers in words, spelled letters joined, Whisper's known name spellings mapped back) and to time the keywords. Pitch of each take against the licensed sample (librosa pyin): among takes that pass VO1, the nearest to 1 is kept.
 - ffmpeg with `loudnorm` / `ebur128` (measured available on 2026-12-04).
 
 ## Prohibited
@@ -25,7 +25,7 @@ Generate the final voice, line by line, from the locked script, then assemble it
 ## On failure
 - A failed line is regenerated alone (new take or new seed).
 - After 3 failures, A4 proposes a rewording to A2.
-- The notebook resumes where it stopped.
+- A stopped run resumes where it stopped (`--resume`).
 
 ## V2: what Franco sees and decides
 The full voice, block by block, with the flagged lines first. Outcome: audio is **locked**.
@@ -33,8 +33,8 @@ The full voice, block by block, with the flagged lines first. Outcome: audio is 
 ## Evaluation
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| VO1 | Text accuracy: Whisper word error rate per line | ≤ 3 % (starting guess) | auto — line regenerated if above |
+| VO1 | Text accuracy: Whisper word error rate per line | ≤ 3 % (starting guess) | auto (`lines.json` > `wer`, canonical words, `final_voice.py`) — line regenerated if above; value = share of lines at or under |
 | VO2 | Voice level per block | −16 LUFS ± 1 | auto (ffmpeg `ebur128`) |
-| VO3 | Retakes: lines that needed more than 1 take | ≤ 10 % (starting guess) | auto (`lines.json`) |
+| VO3 | Retakes: lines that needed more than 1 take | ≤ 10 % (starting guess) | auto (`lines.json` > `retake`: the first seed's take did not pass VO1; 2–3 takes per line are made by design) |
 | VO4 | Performance: tone matches the tagged tone; no audible artefacts | Franco ≥ 4 / 5; ≤ 5 lines flagged | Franco at V2 |
-| VO5 | Throughput: full voice of a 12-min video | ≤ 1 Colab session (assumed until T1) | log |
+| VO5 | Throughput: full voice of a 12-min video | ≤ 4 h of CPU compute in one session (starting guess; was 1 Colab session) | auto (`lines.json` > `throughput`: every take made, compute vs audio) |

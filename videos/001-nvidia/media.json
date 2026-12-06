@@ -47,5 +47,1328 @@
   "drive_id": "1KXc3TbUe9aK29bbxfZtSinXcekJEMtUw",
   "added": "2026-12-05",
   "by": "Franco (ElevenLabs); moved from inbox/ by the session"
+ },
+ {
+  "path": "audio/lines/L01.01.01.wav",
+  "sha256": "191472a9284ae131618d7886925ed3b3b661adef1cb039860272706fb64e4039",
+  "drive_id": "1KSEcXA6L7mUM5AvaY8tzzX_8CiAJayDO",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L01.01.02.wav",
+  "sha256": "34c6d5849115b8a2c4ec14a330f679351be1ed142a58d88bad6c357fcf42f456",
+  "drive_id": "1YRZClwTuWIPRpDNrx9cXETJkGMhBCuJ2",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L01.01.03.wav",
+  "sha256": "d5b4bccd8b9724f642e0c9e174fc32fed183d386e73f960937f6e205bb406fb1",
+  "drive_id": "1An8c_V_wffATpFvCczzzrEcmg0PMCopA",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L01.01.04.wav",
+  "sha256": "8e66963499ce32c11009de455b4672cc905b38f230121917a502f2b8aab8f8cc",
+  "drive_id": "1XdvzA9ar9eGV0an8deykKgPP9gCVfo2J",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L01.01.05.wav",
+  "sha256": "e4e10a59f241456a831b1aa9344b5ac42535c64f0bc33d816a49401c4926bf6b",
+  "drive_id": "19ODgO_TxjYGJFxnHhC6qJMKFNs7mc-mB",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L01.01.06.wav",
+  "sha256": "4b0fc2664ce81ee02dfb0adba56179394243a9e317864e98fd0eab2b75cb3399",
+  "drive_id": "1Rp4S1ak2BJkCFBzXL9AGB-xmGY5zs3zy",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L01.01.07.wav",
+  "sha256": "10d5605febf9d67cfafe605c293a72b3d98ab3bfa80d71f3511fcaa46a7ddea8",
+  "drive_id": "12LxXNWZ2IVIS6bwCIb1eVB6-pj3BDh55",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.02.01.wav",
+  "sha256": "a9e423454166421370e840921cbac23a553f6c68b4ae76c74e79f27e3b7ca9b6",
+  "drive_id": "1h5FOeGbd7bcepd-muMyQcIdNBsGHFyRq",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.02.02.wav",
+  "sha256": "8e42464ce6c6fb02672a270b25e591d926dbe1e201eee625d96beee2e3a21d6f",
+  "drive_id": "1TnLwlhtqcTBVMfTvEJtQz_f2MdThEDtZ",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.02.03.wav",
+  "sha256": "277192ee02c77cf4dbe530c63c87aeb7482c132ca86369977fe79292e842e008",
+  "drive_id": "1jaATtQJ85ByzJWCfk1I8a51wfPOKlIRC",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.02.04.wav",
+  "sha256": "ae7cd2ad17616752be8e9e49a7ececcdeb33efb042b14e19153878e786e7b7c8",
+  "drive_id": "1556yFW1dfrOwrbyzteYErPe97g_u7lOs",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.02.05.wav",
+  "sha256": "09130208671b126411b519d794b4b504f05f2d09f10bc3380a325248ebb04e22",
+  "drive_id": "1734vxoAjzLBXzfWEUAA5NOU5qflQF_g3",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.04.01.wav",
+  "sha256": "370e39a8d10f09d30907988c323742f789409bc92dddb3b625ffff1be533e024",
+  "drive_id": "1PkSEb6spYjA-mHUihutRk9iKQC_rbUsg",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.04.02.wav",
+  "sha256": "0550d406a0d49d86ec085c927c392703b10bd2e76127bed459735b5371f7ab7b",
+  "drive_id": "1_tMWwrZ0UcupUt5ovUeTmig41wtGIR7x",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.04.03.wav",
+  "sha256": "b49cf411c573026def515854352a65579d8fc78028291bc0e6616808aa44d182",
+  "drive_id": "1XmN9u-8OIxfGGkDYugWJnao-lODZB4IN",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L02.04.04.wav",
+  "sha256": "9c75e02d2e8e2457c05652c7a99c4229b31e132ecfeba637515319cc54fabdf5",
+  "drive_id": "1G9uxplkG9IXIBJ7IvfDr6rCV7qJOjtRG",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.01.01.wav",
+  "sha256": "e0c81fbeff66a273557aab59e18dd8609818d0f749fda5824c9fefe4692036eb",
+  "drive_id": "1-JYJWVEnY3zmf6HMFn1JmB-7YlSfAZy3",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.01.02.wav",
+  "sha256": "f837fd7611c33f0d88f045b256f615e0ac856aac28285a52a8841749f786f47d",
+  "drive_id": "1TuXvjBa13ghj_EojJfS6hY9JEtkvAOXm",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.01.03.wav",
+  "sha256": "e0b15e49f2b2af852ef7940292b3587b91092d0c839f79ad40b6b4795ca142c2",
+  "drive_id": "1N6jrDjG7vCRxe2nGbB7ni1KT9UYqQVeI",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.01.04.wav",
+  "sha256": "f6c1b6b34f0d51c939fa055631d1a51239d1f00ddeec35253cf3f8e60efd7ec9",
+  "drive_id": "1FGVwhHkfF0_z9PkuIjhYw7yL3AYqZn7L",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.02.01.wav",
+  "sha256": "eb0779b220e462ab8067de56408164ebafe5b432b0b4c10bd742e0adb9b71170",
+  "drive_id": "13cg8yQcb8r2gEVRXG2GedSoMp1_Rp6br",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.02.02.wav",
+  "sha256": "34c8f6a30937c05e05768a15ad23b85df1d89c3dd0f599b68c93980e02852347",
+  "drive_id": "17kZmR1xAA9jSm4JwYuz6RTqtNZUCkELl",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.02.03.wav",
+  "sha256": "851461dceb60f4bd7a7bf9faa0e776bb9b2339d821219191ce5f7ac09b41356c",
+  "drive_id": "1w8wIkhTj6IYguejAM7KcC1DrD1BZNgP3",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.02.04.wav",
+  "sha256": "050bc1e199e9398c2ece9c3f0b6d166788a5736855561e14d4ccfddd1c72262d",
+  "drive_id": "1ifsUWoAApRV9qbzXs3yUSPq9tqicInWM",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.02.05.wav",
+  "sha256": "06f44343d8ffdaa0a382804f7234d47781cc5a806cb15b1778fdec3c3a71de59",
+  "drive_id": "1vbgEiMCuLHaRE2pD1WPRHSZyuCL3ALKx",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.02.06.wav",
+  "sha256": "029dda4ae5f617963cff7ae790fcccf928e598be61d045f66a14cef6509e12ba",
+  "drive_id": "1ZSKSq4IevDKpFoVdzTvhCbU3_1Ishr1A",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.03.01.wav",
+  "sha256": "ae88ac35096e0daeb0e5dfa7847ba3087fe95cc0642327b2ae5356c5f5c34216",
+  "drive_id": "1uyNXcDXxhzSMpTdm7qq6qKrtGLKfJTSx",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.03.02.wav",
+  "sha256": "939595a934fa5ceb0d5a369729a39227ddf2033a3e96da1991efa643eecaba82",
+  "drive_id": "1xe70n6RYoeJwe435E0372oYGGiOudDjU",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L03.03.03.wav",
+  "sha256": "fa881f58a70427a2471892167d6fa346e5b3caa94dd591645a6e131629dd0b5c",
+  "drive_id": "1JcViQlkIKspAmkLjaPFQu9g_1QilW5Jq",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.01.01.wav",
+  "sha256": "df8e629ff16ed9f96223fa77eaf3f515def3f3d508b2efe374fb4d253293f230",
+  "drive_id": "1wr3foMhYgKS05GiCJVvXShqTuO1pnhlr",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.01.02.wav",
+  "sha256": "c0dd29eb0eb8c554fc2d54e3d658af2f99b6383ee9d71ffd0b648d90debbb12d",
+  "drive_id": "1URY_cNBY3TmsiqM1jNs7TJLjQmmfn0fv",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.01.03.wav",
+  "sha256": "9b9fe6fd917b6f1d74fcbeb76c53b048dde96428255b4318ba6e26c449c83985",
+  "drive_id": "1ZVq8YPohTbOWKRFlIpo17Vr-55uhC7Qr",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.01.04.wav",
+  "sha256": "d560f32caea392eef6519146d20d437564cbb52268e0b7be720a8d2398266e24",
+  "drive_id": "1eDH49IUIQUPrP6ECiLmdfX-pmrF6azb-",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.01.05.wav",
+  "sha256": "144fe843a8b08d8d4e577bbdd57ef2d1063e4d7105bf5339c9c535b10c038e0c",
+  "drive_id": "114S07hFkBcEbPh2IkVB9N_WNJtFHiWec",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.01.06.wav",
+  "sha256": "b8d4f0c96ff6845d6b161c63ca54bab8fa08c49e0ed9f58892e1aa348abfaf79",
+  "drive_id": "14T-J6bdAbCKUC_PU7-MIKlyjUfKUJNjH",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.02.01.wav",
+  "sha256": "b1b5bfa092f4b40e785b278f8c6a12a2f5488c64de6a6d948bd0bb8384a9dd7f",
+  "drive_id": "1y4jsVzPZ6v1ePMf89VdfFlfsNZyy4ppW",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.02.02.wav",
+  "sha256": "c3ba28ef1ad1632c10417fe39ee40cd1e62cea998dc80b2e5d07d85eaef33ea7",
+  "drive_id": "1XsuADx_xqZreLwvk9BM1ibWlRd2zRGSh",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.02.03.wav",
+  "sha256": "a187660e002bd1d66754d0f518662353607538539fab5739e4caf9cd49f03b57",
+  "drive_id": "1dSRV49ncK_SKPeA4LdB9wkPwnQvICu6B",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.02.04.wav",
+  "sha256": "7db71d274f1aef21bf6c62b79b5a3636b0f95afddcf67973f8401af1de07d30c",
+  "drive_id": "13b-qUCZ-JRlccvpu0sNKWF9jKl34x8sQ",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.02.05.wav",
+  "sha256": "34b1720a8379eb48efc823ea0ea82fd787b5e14b58482ef46d1aa119dfcae5e9",
+  "drive_id": "1aaN1t-Zdb2jB6o7uM522bncPj9O2icwC",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.02.06.wav",
+  "sha256": "2985d68d5533c7c42d86fa5bfbf490ff618939f23df467812f3a56903a962e0b",
+  "drive_id": "1dlUyHx20QnaLbbZgsfUIhESbDzkd3vlj",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L04.04.01.wav",
+  "sha256": "ce00193910fb93178a2d312c2444ac072e2ac52a0e86aea91430815227c4d78d",
+  "drive_id": "1bdCV7TsTssRqPJQUrEH9xo5DFb3XiQcc",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.01.01.wav",
+  "sha256": "158cde31c79ef7e823fafbe2299eb1e71c2801e969b33c6dc2ca86f6301c4ff0",
+  "drive_id": "1vryt1-ZVAxeBWhy-ONZWQTKM0yTUYu_d",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.01.02.wav",
+  "sha256": "64c7af3149a18ed6308c9c6d327cdf98e9a1e413e9bd09310b45f4a0d5c78d87",
+  "drive_id": "17kCP4VpPQnIID6R0zak6Dg1IgytPhKVH",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.03.01.wav",
+  "sha256": "2dd3f2f70495dc9917880fb3ec19417c812d7a0f7f06fbb4d8b479b04323da88",
+  "drive_id": "1ckw9praNkcMNS3Y4uXjGGMQNVp9OWtOt",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.03.02.wav",
+  "sha256": "cc685821b9e0d7da505b46c623fb279576d62859884875a69a90d053f18e1184",
+  "drive_id": "1GIO3nK1gFe8G4VJiSKv0VYCQPsCy22Ev",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.03.03.wav",
+  "sha256": "6977d59bd09a9f6783a801db407a73cccf81931ca23477a08a599cbb31fc2a5d",
+  "drive_id": "1XWSKJZo17ba91mY_yxekxW71UbTpt0OB",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.03.04.wav",
+  "sha256": "0b2341cd5435b33bbf7b675003a288ebe60d5aaf8e22ad5a5409c7c5c290a342",
+  "drive_id": "1kL3hEgec8GG1_xYG0AJDSak2u4AvdgrC",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.03.05.wav",
+  "sha256": "38819ebdf826af072559b1c042fc090e421d03b9863a911246fe5e07df560769",
+  "drive_id": "1ltDD7VMmyCZogju6o2m06pPmiYMX9CI-",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.04.01.wav",
+  "sha256": "f7b6f12b8be2d51b18e537eae7831b0545c4b1399aa5004779fb67912f2cfab0",
+  "drive_id": "1KicrglxK4h_psvMb3XhnE-rgA3NR8Ij9",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.04.02.wav",
+  "sha256": "cd9a8645c75a06c4d5fbed2f257eff66a5699deb8a4f628c1eecd0027ad41764",
+  "drive_id": "1tpbfcIoUndWXTxLYPVD_m7lQ3G3u8CTO",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.04.03.wav",
+  "sha256": "fa8c57bf8e3c23668dc191ea23321888887f2e9c9327ef812b5f49da8117f58d",
+  "drive_id": "1lmBv0W0hno788wGklHjjNO3hW7wYyfYc",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.05.01.wav",
+  "sha256": "ea566f3f677cf4317e2ddad6f8201a3d1a8e3018a44c471ccd1c479b10f9e0c1",
+  "drive_id": "1VwLXLoBKq6dJnSnEzilz26kFDAZ9ogco",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L05.05.02.wav",
+  "sha256": "4fdeea5ed79256017d176c6f193cc3c9115dd4f1aa52c95ee1195b3ea284f3c0",
+  "drive_id": "1FMH7_pGHBQty8lcAqRs9W_fq4tEtI21U",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.01.01.wav",
+  "sha256": "bc39813a9deb996d121e185595be6b82bf206d6f00493af379f60313af958d73",
+  "drive_id": "1fU3lc49cl82T3Ozuz1mAiKYXVEdrxQTw",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.01.02.wav",
+  "sha256": "aa3e229b22bbb578f9fcd5a7752f1352fa602f22bcf767636988247ad74f363e",
+  "drive_id": "1XooO_TYTMdrZ4GGC1ETeYOx5YwyHm8ie",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.02.01.wav",
+  "sha256": "34408db7c28d75fafb788bbd0c9d5b0d6257b01ea226ed64c6254f33606924e0",
+  "drive_id": "1mJD_XRqRf9W-FQIkgxDPUQa8aFyCW69q",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.02.02.wav",
+  "sha256": "4b05de8ffa5fed8b2955f33fc1f5a0deb1968b27f3c1c81ab9b922e3709065fd",
+  "drive_id": "1az7hghvoZtOmjAYOt7iUUIxSaum6IVli",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.03.01.wav",
+  "sha256": "447e93ba5ad8225eb2b0b48f09e4386c8f9f1ba873d86daa2d633105341f516a",
+  "drive_id": "10vz1fZtj5vpmciubZcrFVtuP7m5DZgqG",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.03.02.wav",
+  "sha256": "a7912af2aa325938cfc22e126ffe2493516b98bd5374b7599345ec5469e37e6e",
+  "drive_id": "1ymzA8mJtMHb9pnWWOrMEy3x1DY6jnpTf",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.03.03.wav",
+  "sha256": "d2c762b465209d384cbfaae96ce989ab86656d3c4e4429557e80b5c22af6a5a4",
+  "drive_id": "1GA9ZESl1n2NyOwx2XPt04U-L5GUEWhwh",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.04.01.wav",
+  "sha256": "3c4c1645fde09c7d8c5feb5f95bd140dcc61958b150287914919d84a7fcbb90b",
+  "drive_id": "1qFbR8pPiVLeGAphphhlD08GxYf-Fe6pz",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.04.02.wav",
+  "sha256": "2fa2226872dc1a15b11439c39c0db136ee23d63f1518d2f44b8568ee827c0add",
+  "drive_id": "1ABWG4Nwuy2G2hbE0KwWW03Rr2CgnOEQZ",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.04.03.wav",
+  "sha256": "7ed1ab560b9dd5752e9ea4dc43a55bdf973e14e5ab81b9046ece855e0e9b4b88",
+  "drive_id": "1M_Bvc-wUQ3OCCK-S7xC0c5BM8TgTQ1rN",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.04.04.wav",
+  "sha256": "d04d059eebb6ae614a13914ac5b47ce71f502276d6807858e753250abe1d7ebe",
+  "drive_id": "1VUVM5jH65_PfEjc-UQEilxRRfNJNc0q8",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.05.01.wav",
+  "sha256": "6250edb63a653d72b218bff3ee95653c9ee8852e5790a7fb9dc0047279454540",
+  "drive_id": "1YiguBUdb-uworGS4_NLpBRsS1Nojx-EG",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.05.02.wav",
+  "sha256": "d27f7cbb3aa4caebfcf517e76bcec4b370763ca35d582ef0619fe1a648435e6c",
+  "drive_id": "1QkyEHeqW-Hia88q1dn8nwqPBkcTvVI1L",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.05.03.wav",
+  "sha256": "c5a8660ef68786a05290660908638f983e7096a0065d0eedbfedb1bd200e378d",
+  "drive_id": "1Ms1JCHJOXaWDWqgVjTTTm9lXs-jrppDg",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L06.05.04.wav",
+  "sha256": "fe9139fcc84a866036e20b26f107e69bb486a76a9e32517591a943a40e07c27e",
+  "drive_id": "1ccXlrWeaYmdNCrOGWUYgA1dPlWJ85gHE",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.01.01.wav",
+  "sha256": "f0f4a75d531da01673e19fb64f5014619ab1e497f3f8f54285c12a930b456f4d",
+  "drive_id": "1eRkXnOCzE9EVsGStyi04Y7BYfN5KxFZp",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.01.02.wav",
+  "sha256": "d44d7bf9152f60162d4c8dcaf9fe9ab3e1ba6a7a90992283563501533ead325f",
+  "drive_id": "1PnlQz-AGxfsrR0s5tF5BpURLyP9-47q9",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.01.03.wav",
+  "sha256": "86ea5e4001fbcb18410593ab8d720505b3fd9eb8ff3b2cdb83d3f3b717ddef74",
+  "drive_id": "1sOPXZcYdAh7Q97e6y14htG9mzzOyUza4",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.02.01.wav",
+  "sha256": "3724c81b3e7f38f28ded1964eff10eeeac206f8c1346b65f3301a67e0b996197",
+  "drive_id": "1YIy-nSLaocKmZj0Y1QLAQVnb6VrZfR7k",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.02.02.wav",
+  "sha256": "c840e88cd45d6dae427cb9c9a95b8b60d21fd0a413779a2d8b18ed09ab3dd431",
+  "drive_id": "1nZP8UO1m6KE0g_Udz7iICxbfODc0qHQG",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.02.03.wav",
+  "sha256": "ebdcc2b9e78fcd9b2bb4fcfe68832d2eea00e5f5a6a55c6c646c71380e591374",
+  "drive_id": "1AEnvnfEI-Y3ToP5R238pABI8mugnT45g",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.02.04.wav",
+  "sha256": "ad5e2f177410972aed0e4236e2dd5d9c4745a127ad2ecadad943a84e1a97b202",
+  "drive_id": "1L8XkTg-N1Hc-OxqTk8qvopNITUQq3Uop",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.03.01.wav",
+  "sha256": "5563b8f0fd952853853e13c5907d8317ee5565b7ec9b7cba573bc9f038144d5f",
+  "drive_id": "1rOvxM491BsyMAeoSdQZgo2AHf03jBKTx",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.03.02.wav",
+  "sha256": "9f0086c07e72bd27da50c4d04477dabf4afe968836ca941797af4d80205b2940",
+  "drive_id": "1JZlXBBtaf12sX0P9BftoDWLo4YC-Mflk",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.03.03.wav",
+  "sha256": "a344caa97b1206f6cb27f793f095e35490b47e40d9b85082bb2e4a81ad182902",
+  "drive_id": "1tvvPrtvfjeFu_G83CVxbZ2CXO_V3fRiO",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.03.04.wav",
+  "sha256": "799c82717ddf54a7fb4bea3f05adee661e44f47d137e2fcb54f4e6472d66e787",
+  "drive_id": "1h2jejI9HQKTlR5cgDJKqooPKrNrTt2L8",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.03.05.wav",
+  "sha256": "a18ab871ae073d80de243e4f1a7f2f229121b27229effdd973cc836ffadf299c",
+  "drive_id": "13nHTYQc5Va1dQbHiJbR7Tnw4oy0J-Ytp",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.03.06.wav",
+  "sha256": "80b749e9db979784a10d0e543b0cced8c4427e9919e2795766d013650ec20a36",
+  "drive_id": "1YLgMrmnahtVp613PWeSnuIzBZH9kHQC4",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L07.03.07.wav",
+  "sha256": "0c6305abe2a02fde1e9c87681704b84ffc1c5a3aad225df9ad182816c03f8f45",
+  "drive_id": "1dcw_hoIQT1kKwi2zGsuaoBXfxP2dZHeF",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.01.01.wav",
+  "sha256": "6ac9635a04f91c8519478c651fa0003089e8f43f24a3c972d159f0f80c434e2d",
+  "drive_id": "197R3VRp8oK3eCKpxxWjMOQ11XXS756yb",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.02.01.wav",
+  "sha256": "0787191b9845080c10f8c1e163e99e54da9c7e10069a6c1bdacb85b3e80b4057",
+  "drive_id": "1ZmMkV_yB2lRUGufq5Y9oeENi12W5q7Rz",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.02.02.wav",
+  "sha256": "029009b3ce5ad34e0cf5661503624852f83d298c1bc16ced25d9406d6006b4af",
+  "drive_id": "1I3_xxXNj9r6rxM6sMfLqdaKdlrzjc7_0",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.02.03.wav",
+  "sha256": "2f2eab915298e09033cd2a7002791ace521b5147caa4f88de67fb5cd82f0acd6",
+  "drive_id": "1aYpwwQypnKJrOvQYQ4Py12d0nOEezE7q",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.02.04.wav",
+  "sha256": "51e6bf9d5d0369d1dac3b085137f1dd837e758b470cf04e39cfb63e17ea6499a",
+  "drive_id": "1e7BWE57zLEUT8tVMUDGsEbtjHs2AJ1Oa",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.02.05.wav",
+  "sha256": "46254591ff8c11b51036588ea80f3247e887ef5f106b9651a6e63024ae590f41",
+  "drive_id": "1KaRrPqUylzT_Kpvvy4Y1pXPZ130m1gNl",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.02.06.wav",
+  "sha256": "938a61ce0ded1836391f26fbc5ffac422b2ae2574a9ac19502b504dce6570d86",
+  "drive_id": "1JpHddiCkv8DAUjnWxpl-n99QWEJ12o82",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.02.07.wav",
+  "sha256": "2497202e54f5e9bb7e914ebd0525e68f12403b1b2af79e0d481c98c0ba0a24fd",
+  "drive_id": "1wPIWbUIV1hXrkh45iz03roojNcDLpJFm",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.03.01.wav",
+  "sha256": "9060d61092abd765d414837d547cfcdd82f36ca2b79436294e3c4e070dd44a3e",
+  "drive_id": "1aNixpCiKWY7SzukHVSHWoAxu5O6N_GRf",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.03.02.wav",
+  "sha256": "9de54bffd1e51d0922edf40561387d9dc6d49ff8bab8bc83fec9142e2fe58fe7",
+  "drive_id": "1Ppaund8zXyg07SF_mJsB4h9skGW78cpX",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L08.03.03.wav",
+  "sha256": "7c1e82e64284c2e343180132359947f80580b9860a0c866701f6cb18fbe1c204",
+  "drive_id": "11O_87pAVI9syLa4oQIJC41G_xN9oIygu",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.01.01.wav",
+  "sha256": "12c58683c2804cb62ffd51613e39e2926f700fdf0a7149b41dd771ce5ed02bd0",
+  "drive_id": "1b0sfZQefkWts4cRV51pCHbSVlrfV_qc0",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.01.02.wav",
+  "sha256": "5a5e729e59ba44f1b227f414bd75dd4fb70e792d9e52fb9e7c6344056011fe8a",
+  "drive_id": "1WP3s8AQmrw02cT8LVQLWdCgdaR1tXbJ8",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.01.03.wav",
+  "sha256": "6d6a9f6b64038f5674753154685d1804f4471e9ed98b66a7d570015f05aeca2c",
+  "drive_id": "1kqceYxc5ovK3rHUjyuaYNaK0KxAHaVPl",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.01.04.wav",
+  "sha256": "a4c1219fc0e611f3223c1b5b5a2c767c744bb09691e7bc2932b63a5ac7ce1adb",
+  "drive_id": "160gq7DV-nPI9kL2cXYeJ4eOvzsg8wuoX",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.02.01.wav",
+  "sha256": "3ac81b8944674ccad880ceaeb2b8945fc0fb3e9433fd3c2c1e8bcef362e00d8e",
+  "drive_id": "1biuA5SUhuu3_GkFYYVo1SspBAAXsZMoj",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.02.02.wav",
+  "sha256": "ead069f658586865a0fda91895af7cbdaa8f08b85990b0173452faeba573f281",
+  "drive_id": "1OcaBp4U8wktFaW9FJ-XOeKVffxJ_2Oi7",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.02.03.wav",
+  "sha256": "f4c498dbdd8278d3ffb97c6c576bcd3b03e5b3991b762eb88410018dba269680",
+  "drive_id": "16HaagKYBC4vzfl3coeku_ruEc3FSqsvi",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.02.04.wav",
+  "sha256": "a3f03bb443843c1102b22a18e752407aec505ec9dc2a8622f38574fbec359d84",
+  "drive_id": "1f9uFs_hAnyOov2cdpcmhM3B6X62HFS6m",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.02.05.wav",
+  "sha256": "4bdd36b47746df5dd5a5d20e0b871295bd9e9f73d7d4bdc83e318f0f1caed8df",
+  "drive_id": "1TC7GQdLPxRRu8buKhuH4diTp6b0Jl1uh",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.01.01.wav",
+  "sha256": "b57acd294c768a8d0e9a1a7d014c52f40391e23fadbecb0082448bb1090f538a",
+  "drive_id": "1W3AYtP9fs4gbzXFFCvyNZKu2b30z3DSc",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.01.02.wav",
+  "sha256": "0fc6cfff4be52a852b700e7d5ed64c140a9f41880ccaa481a88469ac8f4938cf",
+  "drive_id": "1DQ2NwG4U-5T3lroW-KTSlts5V5F3Y6qs",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.02.01.wav",
+  "sha256": "87c67fe03e905ffd339d7be1dff233c33bceed6debae43314178e8154b5aa82f",
+  "drive_id": "1Bl_OXM48NV4Hw49a87I_uD4Sn0xsvuuD",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.02.02.wav",
+  "sha256": "e2bf4779630ee9c3a0127bd399f95c843e78895f07e485058705787f4daccf08",
+  "drive_id": "1OYfRuxASgC-CzD1k8fryQRWC43Xwzb7O",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.02.03.wav",
+  "sha256": "c6e6ed52158f91713ef9cba3bf710b018353a8ad24cc429bb4177d2b421575b0",
+  "drive_id": "1JD_VmRSkgY7E6Lcsh-EubGev1lUkVxfc",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.03.01.wav",
+  "sha256": "d8b0e9f59743499b144c8eeb05fb027613bbdfa44cbfaf04e5062fe298359ebc",
+  "drive_id": "1OS6CL5XniEiyl0YqXNszbhMZD8h6McS2",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.03.02.wav",
+  "sha256": "81ffa13786acab7e0df02f4f7e3dce63669372acae3e57244eed9c894a573614",
+  "drive_id": "1aI3F5AstIvoXsG5i-KdT8qIdci6l15h2",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.03.03.wav",
+  "sha256": "021cb88ff4752c488f19aae8172d7adde4ec8aac7aed419ca380034f7b2777a1",
+  "drive_id": "1qD70hf3OeG95dYXf_txif5pEv5EjN3u8",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L10.03.04.wav",
+  "sha256": "5489d7ded87266c027bedc7219184aaac1b6099211aaf1ee17fac57f511b597d",
+  "drive_id": "1gcUbaQHChBDGKRrqC8YNjVCxsoK4C0bd",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.01.01.wav",
+  "sha256": "827d6724fda7f1931e8f54aa10e0cb8aff52e2c2725d89434061d43835fb6cc8",
+  "drive_id": "1jGYfM7xzbcLH8xpKO-WI0ac9xujjsldW",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.01.02.wav",
+  "sha256": "433ded7a8095ec590264bc6163c19a4163ebe6e0a40c25d3fc7946607a1d3505",
+  "drive_id": "1U8bGq9DWekfF6XMrqiqlxt5UgFlkl4bl",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.01.03.wav",
+  "sha256": "155695a1c8a7280d44daf440487254fd5d83c1df8d42fd1339185140f40b8d51",
+  "drive_id": "1tCVlhxs7LYZBeBiodRrPD44fGysU4VYs",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.01.04.wav",
+  "sha256": "44ab6e2a49f70ded365b442221fb0f05fc474a36e41a629cd00c1b62bdd4466d",
+  "drive_id": "1j5mPgA-kMhM64fkzRI9tCgHWa5EzrWQF",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.01.05.wav",
+  "sha256": "c432e46829524e068d74eb6c61596faa63d3cb5cb361cad686a1c4a238cea49d",
+  "drive_id": "1i6aNJMRIYNGqRUNs_rLUedR-RIexswtP",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.02.01.wav",
+  "sha256": "f1874da037ef38beb8f72916d6ff330d7a366bc080dee559f645bba0e5ab90b0",
+  "drive_id": "1BAE1RKdb27A6qc5iegd4LCMj52CJ5FE7",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.02.02.wav",
+  "sha256": "060c7deb35882cf72d3b71292cb7c42272ac723376b5d8a0d86b3f8797b916c4",
+  "drive_id": "1sz9jEP9OHB1Bhz-KpYLP4SiW3MHoduI1",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.02.03.wav",
+  "sha256": "9830696d1428ebb3ff3acfbcb612c32e5d23885ee7f40e3dc7172140dd92cc4d",
+  "drive_id": "1Z-H4msvmGFOMwS6x90-kGfk1W7e92fAs",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.03.01.wav",
+  "sha256": "c43722f152e91a36da27092ea23b6aeb8cfcda71047047b903887c4c24db395e",
+  "drive_id": "1IWSNbIwjUDTbwdOTI87IcQVfPjmmvtag",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L11.03.02.wav",
+  "sha256": "c18df2f669ec586a19db0173f09fc38794b52b1c4a09dc2ada14db09092cc2bd",
+  "drive_id": "1w5MTq_GKyNM6ctFmt0-1lzuR8J1OMJAf",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.01.01.wav",
+  "sha256": "1f7546e4783d80455062887c6223780ca2f0f89a0dc36a3bf3e1f991402952be",
+  "drive_id": "1sK__hPmPKIurl-GFjjIYR2FVdsvDrWmn",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.01.02.wav",
+  "sha256": "b1a51ba36a44b323cf4ce2f85a1d23e873b9ddf583f9694b3be0616c514e118d",
+  "drive_id": "1LXIWUKe1Uz68Dfv0Hx-iWKFLdukgXzlz",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.02.01.wav",
+  "sha256": "7bef2fcaaf8b25cab80a10d7fb72faf3955875bfae5ff032fb79c0537dc6ccc2",
+  "drive_id": "16DlO1hK22gYoVoLTKNbEy1hw_ntfLvfr",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.02.02.wav",
+  "sha256": "b51bc39cab620aa6bb8b7c845aab7540826f395d6c352a9c6799e59c9c936505",
+  "drive_id": "1Mc82tcctPc9zlwfFoeOvshhM-7u81H7B",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.02.03.wav",
+  "sha256": "8f6683638c8624982afc847e75289fbf3fefe91525c57af9bf97c7fb85605189",
+  "drive_id": "1Aw59KJXEM3XLssI_cS9dDOhObzWanI-x",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.02.04.wav",
+  "sha256": "653a48d600554e4586062cdd412b7a1e7ddea09ae008d907bd47d143d1bae4cc",
+  "drive_id": "15Bz1xtJpYu2xHESp5dtnrj8SN2LtUPNt",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.03.01.wav",
+  "sha256": "5b0cb5979d7676d11367cedb77239b282e9b1558e2733e4f241d29034f6a2fab",
+  "drive_id": "1iZY3tanOjw2I0-2xBN8IhH0OTGPNj8XP",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.03.02.wav",
+  "sha256": "68175312812bf7ea9f50a2e13f5d9825ba51c0465c862c5e78461f2cb4d7e269",
+  "drive_id": "1tIkEMg2btN-8rzt-g4AQCrnBsFp9WUtv",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.03.03.wav",
+  "sha256": "3a16fb55e5a520274c1fd3f12b39ebdc133d13e542da379e68d1862a773b6998",
+  "drive_id": "1gSEK1nJzRGFyeuNzenNm16gxjTYCn3FW",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.03.04.wav",
+  "sha256": "fc84409bbf04589163f0da9d89bf74faa7e88b9c56b12af377077c94b2c9e28d",
+  "drive_id": "12E7eaeTOVM8wvw-IlMFuKvRrukbeeA_F",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.03.05.wav",
+  "sha256": "82240a22396b1525a716ceb1244aed757866420ec6dd37d5468a2e0fbb24ecb9",
+  "drive_id": "1VWEX0jem36KS_3FkETgFtka24AzWGQUG",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.04.01.wav",
+  "sha256": "f9e131faf8ddd10ca3ddfe5bfbe7216ec5b7d15ab45ee710277ef90593f57fbc",
+  "drive_id": "1qied0kZiz2HyxnjFI4YiwgqIyErUHDtf",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.04.02.wav",
+  "sha256": "586ad7b84fbb4b2ec41e4b3294f4601744e6af2182ae2de4c101d2b6512517dd",
+  "drive_id": "1BknP23p1iWMqwatG8R7tzV7DvDo3JKor",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.04.03.wav",
+  "sha256": "e6015345e488632bb06feaa8f2f54b0d73ca16e14e20b165f1cd03e8a747699c",
+  "drive_id": "1YqsLKEkJY_V2sjvVuJGRzggAGWa0WnYR",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L12.04.04.wav",
+  "sha256": "cddbe6e9d2586ebda407c6b6106340c0606eceba54fd777d4c94bb87bf57a306",
+  "drive_id": "1DBZzKqueM8zM0S1ayzYXLWlz9PxAM0KX",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.02.01.wav",
+  "sha256": "8b77495551dacdf6f5c16e551da849e9b4c3cae815f6659f3bdc4d5ea99cf3f3",
+  "drive_id": "1FonJW1g6P6JL6isXqzSDM5G74AO-SGck",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.02.02.wav",
+  "sha256": "eb248f06a0a7d3a023bbfa623e14bfe3b500109d91488216ae64545605b72c46",
+  "drive_id": "12u822wH4drJeaA679n0cWh7vrVYU5JJc",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.02.03.wav",
+  "sha256": "4c3fde9316dc363a1a94835a27c1ae885c74802ba68dc367d13f10b3e2bd37ab",
+  "drive_id": "1_YdreNdqwe9hpQdRpsCbjtYryuVRMYOi",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.01.wav",
+  "sha256": "2ebe3f3cca2dd304075a420932a1e5f03b028f13b427acc421cc55cbb2ab972b",
+  "drive_id": "1UW5QfRctxSv-Dgc_oi3Eb3jBn4meH5vr",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.02.wav",
+  "sha256": "09c85550c0a919285d61def1cae7e01585c6738c4a0b05becff109989248a42e",
+  "drive_id": "1jcZM8LIPSG7RkJZFHrWsOH2_SvgdYzNE",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.03.wav",
+  "sha256": "93bfb03eef6054055e6b3167b520af4de5177159ba45f49267cf7bf133beec99",
+  "drive_id": "150rZLlTNNn2tMlt8bg5s1SM9wSYju6Dt",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.04.wav",
+  "sha256": "90e74b131d8b005aa8bd63c7a68c6dd56f958aa583adb59cd1b678cfacf2aaab",
+  "drive_id": "1P7V_A8NWXOpKuiRyiq4nWy9CAG7RdC_3",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.05.wav",
+  "sha256": "934232cc9b089182d5d189a210f1b26997a47171342cab5fa5387f17d405b522",
+  "drive_id": "1ndqgJbrZy8zN53kdXN5eeTKjJl5ELr4c",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.06.wav",
+  "sha256": "c1c8241f164c7312060dc483f82e23b467d8818091e1c52148e56d0c8c66eaf5",
+  "drive_id": "1q_xQVYhSMD2ByJ2bzcnr7rEGY5X5d8Ej",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.07.wav",
+  "sha256": "d9d2573a08baac8c39a32440d1eaa24cb6fff5e5d1aa68e482e5567b97cbd557",
+  "drive_id": "1LCm6mkrmfW4MjOkBueONg2i5IZLPQPLM",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.08.wav",
+  "sha256": "11f26a9cd7a2d4dfd5e64bf155b44e1dacb988fd7d1869a8c818bd3954e08a04",
+  "drive_id": "1mOlOn5-RySovZu7Ao2ptEjRZafU33JRY",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L13.03.09.wav",
+  "sha256": "23995245f01af27f9436e3e8dd6a101c9ae13f27f4dd5ad92f6c09d4970bb687",
+  "drive_id": "1pIqLSWioowZx0RM1vMfwalbrLBJ1jXPN",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B01.01.wav",
+  "sha256": "c77af4674b1282f18ee0177487b45643e79ed16a7507400f1980765427c50d37",
+  "drive_id": "1eQrCHZMwIpvxSqWchiqg73Lvcu2nsvbq",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B02.02.wav",
+  "sha256": "1f95bf160b6a43fe80e75c6f2457515d747afba8b22a44e8833a4c32ac267ceb",
+  "drive_id": "1oYwlRtRW0A3xA8x_eTaxvrox_9avR_-p",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B02.04.wav",
+  "sha256": "4b03275ca7155807de8c67a87c1bce8f6ee5b9c0335cd326ae251eb96bc997d6",
+  "drive_id": "1GN8Mn5eXVjvVzJZ98DOeb89UHdw9nEHW",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B03.01.wav",
+  "sha256": "93abe6efc7ff8500bea54cfba0cf021f17fbda1e2324cf1ce76bc7307df7bc99",
+  "drive_id": "12zVGTXlIdRkJDK2u3gYzrI8LwgXm4SUv",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B03.02.wav",
+  "sha256": "80b842c7f25472076d93f6c96cfaff8ecc217b5833bfba8d6e961a55f01f9c65",
+  "drive_id": "1PMXsGYWwcB3By1TDFeuNdfDHNvLeRA5k",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B03.03.wav",
+  "sha256": "bcbb4ec02331bc674c3dea70b088ddee11dd059167fc2da6921d99b7fa17777f",
+  "drive_id": "1o-YKbapUwHYWl9Pz4cMovInR-_CQt75R",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B04.01.wav",
+  "sha256": "804fe23418dc183dbf59bccc54476672710c76d7f3ba48ca9a055f3b60a590ad",
+  "drive_id": "1dajgpGZCjVUtT4zXDxqpVXymrN792EtI",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B04.02.wav",
+  "sha256": "46a16dd1085a9f4f3ca6031166a35b77ebd9f2f56a47a3ff52eb3fd1f3d83c50",
+  "drive_id": "1RrMe0NnGrXGgEivbHtqLtC4srfpPw-5R",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B04.04.wav",
+  "sha256": "b29c6696e8559e883d4fdd4e9afba73daed1392e7f2244a7442f32b7e90bf91d",
+  "drive_id": "18qhckYMBPY6IhbesiT4iZxh1dOCYQ5VA",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B05.01.wav",
+  "sha256": "2fdaea114dc929435fd2696b8d87235a306e720e70dc528a39ee4956ee18088c",
+  "drive_id": "18gjAnuLrzmJzH2CemllckxAvV_7IkAI1",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B05.03.wav",
+  "sha256": "b5d021f34f6aca541deec77a40dabb7303a5f05ba1098d112d59f56bdc4c2f39",
+  "drive_id": "1CkjXnFJpQ_Z_AABN3so8ibaabd2Am6JG",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B05.04.wav",
+  "sha256": "3dc9ae81cb4360309fa95947662d6fb63b6aabc8238a8380026b047093edc75d",
+  "drive_id": "1WVF5-4m6pImUI6OQTWNfn0Z25839rDf3",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B05.05.wav",
+  "sha256": "05fd1dbf601fc0380f0b84ad620487784ce4e89f955e1f7f51deaf2ab571ff26",
+  "drive_id": "1H06_WuyuzL-6_1oZWm37vsApnIP2HvE2",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B06.01.wav",
+  "sha256": "474da6c5497f7f477b56b3bbc0b558ed8fb710759784f0e3f7ed898656f203b2",
+  "drive_id": "1uflhhmLbjXbXj3yiaRQO69JMHvCYtoEZ",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B06.02.wav",
+  "sha256": "4ce6941739a17b2c2d04524258e08b23a0c95de4ab8e20ab208cc223185e6878",
+  "drive_id": "1NLhDbjL2ael7BngsKE2OQU8aWBXxf789",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B06.03.wav",
+  "sha256": "0c158865a8058c5c4f2de562a3e0224284171c2ba249b6ef51f30e07c0fa12b6",
+  "drive_id": "1xgYqTsaMKXavxIC3s-3dLxFfjz_pSx1Z",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B06.04.wav",
+  "sha256": "b40f7ed849923122d4f23ca4508095807f88e1a665a301ddec6de7f0e5d249bb",
+  "drive_id": "1n2WLdC6zWyYGIo3fMRBantFBJw2qhaLB",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B06.05.wav",
+  "sha256": "54b22c0698ce51de83039dad021a5a73ff028966ecd3b78ff093835014825fe3",
+  "drive_id": "1f5p3CKTel5ryJbKjE1KbWHCo_r1ZaUlB",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B07.01.wav",
+  "sha256": "8096b04ef3da9580461b83464c969b61fc7bc31d49b467b361636f0ee2c03543",
+  "drive_id": "1W37pEM_pNBQWDmTl2mcDsS7kom-62mUg",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B07.02.wav",
+  "sha256": "95e4ee7ef1d4b910bb0a7703ab6e16a99e8e4003ec3525638b80086220ac0b1f",
+  "drive_id": "1h54KzqI2MhOvugIhol60zBFmCx1vkLtj",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B07.03.wav",
+  "sha256": "abe04ab07ac0e9294262e82cd11c9e71ce361ad87e8e07485512e69d600e22c8",
+  "drive_id": "1LqCNff-mhIvRY5_jWDpWBz9vkPIbTkv0",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B08.01.wav",
+  "sha256": "07e5bc55f0668ac48a4bd1b9f75188c3715bc6145b88878c1b88052b11cd3bff",
+  "drive_id": "18AikqJwIxqHgVdMOork1gFHy-_aRl0hV",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B08.02.wav",
+  "sha256": "d12a91a4b4a960258fdc0c065c6e28dba55d763e0f60ddce1279fc0e2d628db3",
+  "drive_id": "1u1717xtHZjMC3HxJWyThZRoG38XJGwZR",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B08.03.wav",
+  "sha256": "3f7a6e68bbb1535c4d36a204596f9b834ea7b55cb1c5a61725bda6b3f507bf1b",
+  "drive_id": "1Qvrb946Ps05SP440B-tRspdVuUIBrd3e",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B09.01.wav",
+  "sha256": "1d602479ce41015fd8f8c96ae3e8127444cb23ee32476ae31d4853b9cad8bb0e",
+  "drive_id": "1_lppbCgCg0zt0JV8Zy8NLm0LnoYYQx82",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B09.02.wav",
+  "sha256": "419f292d11f54f228bbba44ff0bc9b8d0593e916a8efca81861f1ad9bd7a699e",
+  "drive_id": "1M6rtpwHBvuOoxeU4v6CJRitDGtSkoVlN",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B10.01.wav",
+  "sha256": "5cfcf186bd00822c1b54eb4e240af677d9710352402aad6b468616ee1eb1ed43",
+  "drive_id": "1NetHwJpyIqF8Vhpy4-lH4K1asm-7E7x5",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B10.02.wav",
+  "sha256": "15bd5d5d9ec751dc042614a8061179743d4ef79850308d22a4ca2040e872e93c",
+  "drive_id": "1Fzv-wP_htkJojoI_APQqfa_KqxDwATip",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B10.03.wav",
+  "sha256": "095309a984b1cce3b0743015ef8d888aeb3add859debec2299591e058bdc3e70",
+  "drive_id": "1H-4ntySsBeXw9e8fg6J8cP6F-aiiTe62",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B11.01.wav",
+  "sha256": "1a3344fb443cc7badf7f0ff75a43b8eaf03798ad9eaf72e7f2991f391ecb4997",
+  "drive_id": "1ATaz0lMpfybgNQL-ghV7ANWGFJynmWFV",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B11.02.wav",
+  "sha256": "cde67393bc4a094ed8924a84ad2a8200e779c795cf8921354f25f95d6aa22162",
+  "drive_id": "1c0ocPwkbmQuYX3_dqsKOz5ovctQTesqI",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B11.03.wav",
+  "sha256": "dbd81182a0706d98c111fef39c932bd62873600e9da13eb1356dbe979532c6dd",
+  "drive_id": "1qApA3LEbd1JUCLK4VyWDpCd2q4i552yk",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B12.01.wav",
+  "sha256": "4580450ed17e21d2c43940d876732900cec653322f5b2f2091bbb059aee21192",
+  "drive_id": "17D6a0Iv9UFtvz525jhaFDPwvuKAdVJMb",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B12.02.wav",
+  "sha256": "a54875eeaaeb3124dd127f8835557c09d645500af8dc9b76fa830a8dbcd31673",
+  "drive_id": "1869jTczwBcTdofO2rBaoUXEgc6uoEAGH",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B12.03.wav",
+  "sha256": "d49dfd5559359d9bab774fcb6cac99db29881108b7c2ac0d7aa5cf863af2799c",
+  "drive_id": "1h-FMOPYzTNvslKHluKUP7NkpnlMjpe7z",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B12.04.wav",
+  "sha256": "eb2b7cb47912562a2dd4552d4c72f244dc9299a48dcd6222ffe0251eb038ae88",
+  "drive_id": "1pHnYPz7gF7gv70Q-kgLdtweL-JhIOtd9",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B13.02.wav",
+  "sha256": "19a5448dab8b3d936dc2eae7b16c2f351a911d990c6c928c3a75aa67e97cbe6a",
+  "drive_id": "1Q9hrWuGq9zkRmzFpd8M579w8UiFO_s9N",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B13.03.wav",
+  "sha256": "97eb2ce7a604e2e58d65cde5303c3264b040b544a07977a739451ab7ff7e964e",
+  "drive_id": "1oB8UcWJz2UwMfEyYplVPykjbUHY-TyDJ",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/voice.mp3",
+  "sha256": "bd7d6cfa177e9ca3d627e520a52fd217de7055ba19505a8c11028f0ff924d5d8",
+  "drive_id": "1gcwxNVTEsPGctBhOxZlwgaFNL5z12bPN",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/voice.wav",
+  "sha256": "d0fd533ec8551d4b018960822b8cbd9491a3a46ae7890bced5499daaafed5efd",
+  "drive_id": "1BEz2Y1wnNs_DjSwbq7o9arYiLmotkdvw",
+  "added": "2026-12-06",
+  "by": "A4 (session 07, final voice, Qwen3-TTS clone)"
  }
 ]

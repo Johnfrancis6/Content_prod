@@ -210,6 +210,16 @@ def keyword_time(wm, wav, keyword):
     return None
 
 
+def throughput(dirs):
+    """VO5: every take made for this voice (takes.json of each folder generated in the session), compute vs audio."""
+    n = comp = aud = 0.0
+    for d in map(Path, dirs):
+        m = json.loads((d / "takes.json").read_text(encoding="utf-8"))
+        n += len(m["takes"]); comp += sum(t["compute_s"] for t in m["takes"]) + m.get("load_s", 0); aud += sum(t["audio_s"] for t in m["takes"])
+    return {"takes": int(n), "compute_s": round(comp), "audio_s": round(aud), "x_real_time": round(comp / aud, 2) if aud else None,
+            "where": "session container, 4 CPU, no GPU, in the background"}
+
+
 def assemble(a):
     import datetime as dt
     script = json.loads(Path(a.script).read_text(encoding="utf-8"))
@@ -229,7 +239,7 @@ def assemble(a):
     for l in lines:
         tk = best(cands[l["id"]])
         first = [t for t in cands[l["id"]] if t["seed"] == first_seed]
-        retake = not (first and first[0]["wer"] <= VO1_MAX and first[0] is tk)
+        retake = not (first and first[0]["wer"] <= VO1_MAX)  # VO3: the first take (first seed) did not pass VO1
         trimmed, level = work / f"{l['id']}_t.wav", out / "lines" / f"{l['id']}.wav"
         trim(Path(tk["dir"]) / tk["file"], trimmed)
         i, _ = lufs(trimmed)
@@ -237,11 +247,12 @@ def assemble(a):
         ff("-i", trimmed, "-af", f"volume={TARGET - i:.2f}dB,afade=t=out:st={max(d0 - 0.02, 0):.3f}:d=0.02", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", level)
         kws = [{"text": k, "t_line": keyword_time(wm, level, k)} for k in l.get("keywords", [])]
         by_line[l["id"]] = {"id": l["id"], "speaker": l["speaker"], "tone": l.get("tone"), "text": l["text"], "spoken": tk["said"],
-                            "ref_clip": tk["ref"], "file": f"audio/lines/{l['id']}.wav", "take": tk["file"], "seed": tk["seed"],
+                            "ref_clip": tk["ref"], "file": f"audio/lines/{l['id']}.wav", "take": cands[l["id"]].index(tk) + 1,
+                            "take_file": f"{Path(tk['dir']).name}/{tk['file']}", "seed": tk["seed"],
                             "candidates": [{"seed": t["seed"], "wer": t["wer"], "f0_ratio": t["f0_ratio"]} for t in cands[l["id"]]],
                             "duration_s": round(dur(level), 3), "words_per_s": tk["words_per_s"], "heard": tk["heard"], "wer": tk["wer"], "f0_ratio": tk["f0_ratio"],
                             "end_db": tk["end_db"], "retake": retake,
-                            "status": "ok" if tk["wer"] <= VO1_MAX else "check", "_kws": kws}
+                            "status": "ok" if tk["wer"] <= VO1_MAX else "flagged", "_kws": kws}
         print(l["id"], tk["seed"], tk["wer"], tk["f0_ratio"], flush=True)
 
     blocks, parts_all, t = [], [], 0.0
@@ -249,10 +260,14 @@ def assemble(a):
         for b in sec["blocks"]:
             ls = b.get("lines", [])
             start = t
-            if not ls:
-                blocks.append({"id": b["id"], "file": None, "start": round(t, 3), "end": round(t, 3), "lines": [], "keywords": [],
-                               "lufs": None, "gap_after_s": b.get("silence_s", 0)})
-                t += b.get("silence_s", 0)
+            if not ls:  # D-40 silent block: a WAV of silence, its length the block's silence
+                sd = b.get("silence_s", 0)
+                bf = out / "blocks" / f"{b['id']}.wav"
+                ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", f"{sd:.3f}", "-c:a", "pcm_s16le", bf)
+                blocks.append({"id": b["id"], "file": f"audio/blocks/{b['id']}.wav", "start": round(t, 3), "end": round(t + sd, 3),
+                               "lines": [], "keywords": [], "silence": True, "gap_after_s": 0})
+                parts_all.append(bf)
+                t += sd
                 continue
             parts, lt, rel = [], [], 0.0
             for j, l in enumerate(ls):
@@ -270,7 +285,7 @@ def assemble(a):
             bf = out / "blocks" / f"{b['id']}.wav"
             ff("-i", raw, "-af", f"volume={TARGET - i:.2f}dB,alimiter=limit=0.891:level=false", "-ar", str(SR), "-c:a", "pcm_s16le", bf)
             bi, bpk = lufs(bf)
-            bd = dur(bf)
+            bd = max(dur(bf), rel)  # the concat can be a few samples shorter than the sum of the lines
             kws = [{"text": k["text"], "line": lid, "t": round(start + s + k["t_line"], 3) if k["t_line"] is not None else None}
                    for lid, s, _ in lt for k in by_line[lid]["_kws"]]
             gap_after = GAP + b.get("silence_s", 0)
@@ -279,10 +294,14 @@ def assemble(a):
                            "keywords": kws, "lufs": bi, "peak_dbfs": bpk, "gap_after_s": gap_after})
             parts_all += [bf, ("sil", gap_after)]
             t = start + bd + gap_after
-    # full voice for listening (V2): blocks with their gaps; the last gap is cut
+    # full voice for listening (V2): blocks with their gaps (silent blocks included); a gap after the last block is cut
+    while parts_all and isinstance(parts_all[-1], tuple):
+        parts_all.pop()
     lst, k = [], 0
-    for p in parts_all[:-1]:
+    for p in parts_all:
         if isinstance(p, tuple):
+            if p[1] <= 0:
+                continue
             s = work / f"sil_{k}.wav"; k += 1
             ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", f"{p[1]:.3f}", "-c:a", "pcm_s16le", s)
             p = s
@@ -297,7 +316,8 @@ def assemble(a):
     today = dt.date.today().isoformat()
     (video / "04_audio" / "lines.json").write_text(json.dumps(
         {"video": script["video"], "script_version": script["version"], "date": today, "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-         "mode": "ICL voice clone with ref_text", "vo1_max_wer": VO1_MAX, "first_seed": first_seed, "lines": ld},
+         "mode": "ICL voice clone with ref_text", "vo1_max_wer": VO1_MAX, "first_seed": first_seed,
+         **({"throughput": throughput(a.generated)} if a.generated else {}), "lines": ld},
         indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     words = sum(l["words"] for l in lines)
     (video / "04_audio" / "blocks.json").write_text(json.dumps(
@@ -306,8 +326,8 @@ def assemble(a):
          "running_time_s": running, "words": words, "wpm_with_gaps_and_silences": round(words / running * 60, 1),
          "blocks": blocks}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     res = {"running_time_s": running, "lines": len(ld), "vo1_lines_ok": sum(r["wer"] <= VO1_MAX for r in ld),
-           "vo2_blocks_ok": sum(abs(b["lufs"] - TARGET) <= 1 for b in blocks if b["lufs"] is not None),
-           "vo2_blocks": sum(b["lufs"] is not None for b in blocks), "vo3_retakes": sum(r["retake"] for r in ld),
+           "vo2_blocks_ok": sum(abs(b["lufs"] - TARGET) <= 1 for b in blocks if b.get("lufs") is not None),
+           "vo2_blocks": sum(b.get("lufs") is not None for b in blocks), "vo3_retakes": sum(r["retake"] for r in ld),
            "check": [r["id"] for r in ld if r["status"] != "ok"]}
     (out / "assemble.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print(json.dumps(res, indent=1))
@@ -322,6 +342,7 @@ def main():
     ap.add_argument("--video")
     ap.add_argument("--lexicon", default="channel/lexicon.tsv")
     ap.add_argument("--out")
+    ap.add_argument("--generated", action="append", default=[], help="folders of takes made for this voice (VO5 throughput)")
     ap.add_argument("--first-seed", type=int, default=1235, help="the seed of the first take (VO3 counts lines it did not settle)")
     a = ap.parse_args()
     check(a) if a.cmd == "check" else assemble(a)
