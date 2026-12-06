@@ -31,3 +31,9 @@ python3 src/anim/make_anim_data.py --start 137.314 --end 308.276
 python3 src/anim/make_shots.py
 npx remotion render src/index.ts AnimTest out/anim_test_1080p.mp4 --concurrency=4 --crf=20
 ```
+
+Session 08 (stage 08, picture): `make_events.py` writes the spotting sheet `06_sound/events.json` from `shots.json`
+(+ `blocks.json` silences): ambience per run of shots on a scene, impacts (counters landing, stamps, bars, curve
+points, links erased), highlights, paper, counts, foley from actions, moods. Events exist only while their scene is on
+screen. Run after `make_shots.py`; once the picture lock exists, again with `--sha <sha256 of renders/picture_lock.mp4>`.
+Documents (`Inserts.tsx` `DocPage`) now show the fact's own `quote`, the source title, publisher and locator.

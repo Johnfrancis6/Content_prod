@@ -1,0 +1,1781 @@
+{
+ "video": "001-nvidia",
+ "picture_lock": "renders/picture_lock.mp4",
+ "lock_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+ "events": [
+  {
+   "id": "E0001",
+   "t": 0.0,
+   "t_end": 4.881,
+   "kind": "ambience",
+   "what": "shelf room tone (lamp dim)",
+   "shot": "SH01.01.01"
+  },
+  {
+   "id": "E0002",
+   "t": 0.0,
+   "kind": "foley",
+   "what": "CH01 picks up and carries",
+   "shot": "SH01.01.01"
+  },
+  {
+   "id": "E0003",
+   "t": 0.3,
+   "kind": "foley",
+   "what": "CH01 footsteps",
+   "shot": "SH01.01.01"
+  },
+  {
+   "id": "E0004",
+   "t": 2.72,
+   "kind": "foley",
+   "what": "CH01 hand on the table / prop",
+   "shot": "SH01.01.01"
+  },
+  {
+   "id": "E0005",
+   "t": 4.881,
+   "t_end": 6.401,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH01.01.02"
+  },
+  {
+   "id": "E0006",
+   "t": 6.401,
+   "t_end": 11.557,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH01.01.03"
+  },
+  {
+   "id": "E0007",
+   "t": 6.401,
+   "kind": "paper",
+   "what": "document page in (F009)",
+   "shot": "SH01.01.03"
+  },
+  {
+   "id": "E0008",
+   "t": 7.981,
+   "kind": "highlight",
+   "what": "marker on the quote (F009)",
+   "shot": "SH01.01.03"
+  },
+  {
+   "id": "E0009",
+   "t": 9.661,
+   "kind": "highlight",
+   "what": "marker on the quote (F009)",
+   "shot": "SH01.01.03"
+  },
+  {
+   "id": "E0010",
+   "t": 11.557,
+   "t_end": 15.408,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH01.01.04"
+  },
+  {
+   "id": "E0011",
+   "t": 15.408,
+   "t_end": 28.799,
+   "kind": "ambience",
+   "what": "keynote room tone (lamp off)",
+   "shot": "SH01.01.05"
+  },
+  {
+   "id": "E0012",
+   "t": 15.408,
+   "kind": "foley",
+   "what": "CH05 footsteps",
+   "shot": "SH01.01.05"
+  },
+  {
+   "id": "E0013",
+   "t": 18.428,
+   "kind": "count",
+   "what": "counter starts (F045)",
+   "shot": "SH01.01.05"
+  },
+  {
+   "id": "E0014",
+   "t": 18.968,
+   "kind": "impact",
+   "what": "counter lands on F045: revenue, fiscal 2026",
+   "shot": "SH01.01.05"
+  },
+  {
+   "id": "E0015",
+   "t": 28.799,
+   "t_end": 34.58,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH01.01.07"
+  },
+  {
+   "id": "E0016",
+   "t": 28.799,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH01.01.07"
+  },
+  {
+   "id": "E0017",
+   "t": 33.499,
+   "kind": "impact",
+   "what": "stamp 'lost'",
+   "shot": "SH01.01.07"
+  },
+  {
+   "id": "E0018",
+   "t": 34.58,
+   "t_end": 36.58,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH01.02.01"
+  },
+  {
+   "id": "E0019",
+   "t": 34.58,
+   "t_end": 36.58,
+   "kind": "silence",
+   "what": "B01.02 silent block (D-40)"
+  },
+  {
+   "id": "E0020",
+   "t": 36.58,
+   "t_end": 39.58,
+   "kind": "ambience",
+   "what": "road room tone (daylight)",
+   "shot": "SH02.01.01"
+  },
+  {
+   "id": "E0021",
+   "t": 36.58,
+   "t_end": 39.58,
+   "kind": "silence",
+   "what": "B02.01 silent block (D-40)"
+  },
+  {
+   "id": "E0022",
+   "t": 39.58,
+   "t_end": 58.251,
+   "kind": "ambience",
+   "what": "school room tone (daylight, reconstruction)",
+   "shot": "SH02.02.01"
+  },
+  {
+   "id": "E0023",
+   "t": 51.614,
+   "kind": "foley",
+   "what": "CH12a footsteps",
+   "shot": "SH02.02.03"
+  },
+  {
+   "id": "E0024",
+   "t": 52.014,
+   "kind": "foley",
+   "what": "CH12b footsteps",
+   "shot": "SH02.02.03"
+  },
+  {
+   "id": "E0025",
+   "t": 58.251,
+   "t_end": 60.251,
+   "kind": "ambience",
+   "what": "dinersign room tone (lamp off)",
+   "shot": "SH02.03.01"
+  },
+  {
+   "id": "E0026",
+   "t": 58.251,
+   "t_end": 60.251,
+   "kind": "silence",
+   "what": "B02.03 silent block (D-40)"
+  },
+  {
+   "id": "E0027",
+   "t": 60.251,
+   "t_end": 83.536,
+   "kind": "ambience",
+   "what": "diner room tone (lamp low, reconstruction)",
+   "shot": "SH02.04.01"
+  },
+  {
+   "id": "E0028",
+   "t": 60.651,
+   "kind": "foley",
+   "what": "CH12w footsteps",
+   "shot": "SH02.04.01"
+  },
+  {
+   "id": "E0029",
+   "t": 65.228,
+   "kind": "foley",
+   "what": "CH05 hand on the table / prop",
+   "shot": "SH02.04.02"
+  },
+  {
+   "id": "E0030",
+   "t": 70.188,
+   "kind": "foley",
+   "what": "CH12w footsteps",
+   "shot": "SH02.04.02"
+  },
+  {
+   "id": "E0031",
+   "t": 83.536,
+   "t_end": 100.301,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH03.01.01"
+  },
+  {
+   "id": "E0032",
+   "t": 83.836,
+   "kind": "foley",
+   "what": "CH01 hand on the table / prop",
+   "shot": "SH03.01.01"
+  },
+  {
+   "id": "E0033",
+   "t": 97.435,
+   "kind": "foley",
+   "what": "CH01 hand on the table / prop",
+   "shot": "SH03.01.02"
+  },
+  {
+   "id": "E0034",
+   "t": 100.301,
+   "t_end": 101.933,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH03.01.03"
+  },
+  {
+   "id": "E0035",
+   "t": 100.301,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH03.01.03"
+  },
+  {
+   "id": "E0036",
+   "t": 101.933,
+   "t_end": 122.848,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low, reconstruction)",
+   "shot": "SH03.02.01"
+  },
+  {
+   "id": "E0037",
+   "t": 102.033,
+   "kind": "foley",
+   "what": "CH01 hand on the table / prop",
+   "shot": "SH03.02.01"
+  },
+  {
+   "id": "E0038",
+   "t": 102.273,
+   "kind": "foley",
+   "what": "CH01 picks up and carries",
+   "shot": "SH03.02.01"
+  },
+  {
+   "id": "E0039",
+   "t": 105.647,
+   "kind": "foley",
+   "what": "CH01 hand on the table / prop",
+   "shot": "SH03.02.02"
+  },
+  {
+   "id": "E0040",
+   "t": 112.093,
+   "kind": "foley",
+   "what": "CH03 hand on the table / prop",
+   "shot": "SH03.02.04"
+  },
+  {
+   "id": "E0041",
+   "t": 113.633,
+   "kind": "foley",
+   "what": "CH03 hand on the table / prop",
+   "shot": "SH03.02.04"
+  },
+  {
+   "id": "E0042",
+   "t": 122.848,
+   "t_end": 126.194,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH03.03.01"
+  },
+  {
+   "id": "E0043",
+   "t": 123.048,
+   "kind": "foley",
+   "what": "CH03 footsteps",
+   "shot": "SH03.03.01"
+  },
+  {
+   "id": "E0044",
+   "t": 126.194,
+   "t_end": 135.706,
+   "kind": "ambience",
+   "what": "insert room tone (neutral)",
+   "shot": "SH03.03.02"
+  },
+  {
+   "id": "E0045",
+   "t": 129.534,
+   "kind": "impact",
+   "what": "share bar filled: Diamond (F011)",
+   "shot": "SH03.03.02"
+  },
+  {
+   "id": "E0046",
+   "t": 135.706,
+   "t_end": 150.58,
+   "kind": "ambience",
+   "what": "meeting room tone (lamp flicker, reconstruction)",
+   "shot": "SH04.01.01"
+  },
+  {
+   "id": "E0047",
+   "t": 135.706,
+   "kind": "foley",
+   "what": "CH01 hand on the table / prop",
+   "shot": "SH04.01.01"
+  },
+  {
+   "id": "E0048",
+   "t": 136.006,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH04.01.01"
+  },
+  {
+   "id": "E0049",
+   "t": 137.172,
+   "kind": "foley",
+   "what": "CH11 picks up and carries",
+   "shot": "SH04.01.01"
+  },
+  {
+   "id": "E0050",
+   "t": 140.986,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH04.01.02"
+  },
+  {
+   "id": "E0051",
+   "t": 146.751,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH04.01.04"
+  },
+  {
+   "id": "E0052",
+   "t": 147.431,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH04.01.05"
+  },
+  {
+   "id": "E0053",
+   "t": 150.58,
+   "t_end": 152.4,
+   "kind": "ambience",
+   "what": "meeting room tone (lamp dim)",
+   "shot": "SH04.02.01"
+  },
+  {
+   "id": "E0054",
+   "t": 152.4,
+   "t_end": 158.8,
+   "kind": "ambience",
+   "what": "standard room tone (neutral)",
+   "shot": "SH04.02.02"
+  },
+  {
+   "id": "E0055",
+   "t": 158.8,
+   "t_end": 181.388,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH04.02.03"
+  },
+  {
+   "id": "E0056",
+   "t": 158.8,
+   "kind": "paper",
+   "what": "document page in (F009)",
+   "shot": "SH04.02.03"
+  },
+  {
+   "id": "E0057",
+   "t": 163.72,
+   "kind": "highlight",
+   "what": "marker on the quote (F009)",
+   "shot": "SH04.02.03"
+  },
+  {
+   "id": "E0058",
+   "t": 165.384,
+   "kind": "highlight",
+   "what": "marker on the quote (F009)",
+   "shot": "SH04.02.03"
+  },
+  {
+   "id": "E0059",
+   "t": 170.711,
+   "kind": "count",
+   "what": "counter starts (F010)",
+   "shot": "SH04.02.04"
+  },
+  {
+   "id": "E0060",
+   "t": 173.891,
+   "kind": "impact",
+   "what": "counter lands on F010: accumulated deficit, 25 October 1998",
+   "shot": "SH04.02.04"
+  },
+  {
+   "id": "E0061",
+   "t": 181.388,
+   "t_end": 185.388,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp flicker-hard)",
+   "shot": "SH04.03.01"
+  },
+  {
+   "id": "E0062",
+   "t": 181.388,
+   "t_end": 185.388,
+   "kind": "silence",
+   "what": "B04.03 silent block (D-40)"
+  },
+  {
+   "id": "E0063",
+   "t": 185.388,
+   "t_end": 191.223,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH04.04.01"
+  },
+  {
+   "id": "E0064",
+   "t": 185.388,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH04.04.01"
+  },
+  {
+   "id": "E0065",
+   "t": 191.223,
+   "t_end": 199.252,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low, reconstruction)",
+   "shot": "SH05.01.01"
+  },
+  {
+   "id": "E0066",
+   "t": 191.523,
+   "kind": "foley",
+   "what": "CH05 footsteps",
+   "shot": "SH05.01.01"
+  },
+  {
+   "id": "E0067",
+   "t": 199.252,
+   "t_end": 202.752,
+   "kind": "ambience",
+   "what": "corridor room tone (neutral)",
+   "shot": "SH05.02.01"
+  },
+  {
+   "id": "E0068",
+   "t": 199.252,
+   "t_end": 202.752,
+   "kind": "silence",
+   "what": "B05.02 silent block (D-40)"
+  },
+  {
+   "id": "E0069",
+   "t": 202.752,
+   "t_end": 230.806,
+   "kind": "ambience",
+   "what": "lowtable room tone (neutral, reconstruction)",
+   "shot": "SH05.03.01"
+  },
+  {
+   "id": "E0070",
+   "t": 203.352,
+   "kind": "foley",
+   "what": "CH08 hand on the table / prop",
+   "shot": "SH05.03.01"
+  },
+  {
+   "id": "E0071",
+   "t": 209.28,
+   "kind": "foley",
+   "what": "CH08 cup lifted, sip",
+   "shot": "SH05.03.02"
+  },
+  {
+   "id": "E0072",
+   "t": 213.293,
+   "kind": "foley",
+   "what": "CH05 hand on the table / prop",
+   "shot": "SH05.03.03"
+  },
+  {
+   "id": "E0073",
+   "t": 226.185,
+   "kind": "count",
+   "what": "counter starts (F069)",
+   "shot": "SH05.03.06"
+  },
+  {
+   "id": "E0074",
+   "t": 226.745,
+   "kind": "impact",
+   "what": "counter lands on F069: Sega's investment, as Huang and Sega tell it",
+   "shot": "SH05.03.06"
+  },
+  {
+   "id": "E0075",
+   "t": 230.806,
+   "t_end": 239.716,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low, reconstruction)",
+   "shot": "SH05.04.01"
+  },
+  {
+   "id": "E0076",
+   "t": 236.66,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH05.04.03"
+  },
+  {
+   "id": "E0077",
+   "t": 237.56,
+   "kind": "foley",
+   "what": "CH11 picks up and carries",
+   "shot": "SH05.04.03"
+  },
+  {
+   "id": "E0078",
+   "t": 238.32,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH05.04.03"
+  },
+  {
+   "id": "E0079",
+   "t": 239.716,
+   "t_end": 246.677,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH05.05.01"
+  },
+  {
+   "id": "E0080",
+   "t": 239.716,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH05.05.01"
+  },
+  {
+   "id": "E0081",
+   "t": 240.476,
+   "kind": "impact",
+   "what": "stamp 'lost'",
+   "shot": "SH05.05.01"
+  },
+  {
+   "id": "E0082",
+   "t": 246.677,
+   "t_end": 255.407,
+   "kind": "ambience",
+   "what": "workshop room tone (daylight)",
+   "shot": "SH06.01.01"
+  },
+  {
+   "id": "E0083",
+   "t": 255.407,
+   "t_end": 259.966,
+   "kind": "ambience",
+   "what": "standard room tone (neutral)",
+   "shot": "SH06.01.02"
+  },
+  {
+   "id": "E0084",
+   "t": 259.966,
+   "t_end": 270.238,
+   "kind": "ambience",
+   "what": "stage room tone (neutral)",
+   "shot": "SH06.02.01"
+  },
+  {
+   "id": "E0085",
+   "t": 270.238,
+   "t_end": 279.994,
+   "kind": "ambience",
+   "what": "below room tone (neutral, reconstruction)",
+   "shot": "SH06.03.01"
+  },
+  {
+   "id": "E0086",
+   "t": 270.238,
+   "kind": "foley",
+   "what": "CH03 footsteps",
+   "shot": "SH06.03.01"
+  },
+  {
+   "id": "E0087",
+   "t": 279.994,
+   "t_end": 289.025,
+   "kind": "ambience",
+   "what": "counter room tone (neutral, reconstruction)",
+   "shot": "SH06.04.01"
+  },
+  {
+   "id": "E0088",
+   "t": 279.994,
+   "kind": "foley",
+   "what": "CH17 hand on the table / prop",
+   "shot": "SH06.04.01"
+  },
+  {
+   "id": "E0089",
+   "t": 280.444,
+   "kind": "foley",
+   "what": "CH17 picks up and carries",
+   "shot": "SH06.04.01"
+  },
+  {
+   "id": "E0090",
+   "t": 285.082,
+   "kind": "foley",
+   "what": "CH17 hand on the table / prop",
+   "shot": "SH06.04.04"
+  },
+  {
+   "id": "E0091",
+   "t": 286.322,
+   "kind": "foley",
+   "what": "CH02 hand on the table / prop",
+   "shot": "SH06.04.04"
+  },
+  {
+   "id": "E0092",
+   "t": 287.302,
+   "kind": "foley",
+   "what": "CH02 picks up and carries",
+   "shot": "SH06.04.04"
+  },
+  {
+   "id": "E0093",
+   "t": 287.562,
+   "kind": "foley",
+   "what": "CH02 footsteps",
+   "shot": "SH06.04.04"
+  },
+  {
+   "id": "E0094",
+   "t": 289.025,
+   "t_end": 300.305,
+   "kind": "ambience",
+   "what": "flow room tone (neutral)",
+   "shot": "SH06.05.01"
+  },
+  {
+   "id": "E0095",
+   "t": 289.405,
+   "t_end": 296.023,
+   "kind": "flow",
+   "what": "money moves Microsoft to Nvidia (F017)",
+   "shot": "SH06.05.01"
+  },
+  {
+   "id": "E0096",
+   "t": 300.305,
+   "t_end": 306.786,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH06.05.03"
+  },
+  {
+   "id": "E0097",
+   "t": 300.305,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH06.05.03"
+  },
+  {
+   "id": "E0098",
+   "t": 301.545,
+   "kind": "impact",
+   "what": "stamp 'won'",
+   "shot": "SH06.05.03"
+  },
+  {
+   "id": "E0099",
+   "t": 306.786,
+   "t_end": 314.486,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH07.01.01"
+  },
+  {
+   "id": "E0100",
+   "t": 306.786,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH07.01.01"
+  },
+  {
+   "id": "E0101",
+   "t": 307.746,
+   "kind": "paper",
+   "what": "row written: Bet 3: CUDA",
+   "shot": "SH07.01.01"
+  },
+  {
+   "id": "E0102",
+   "t": 314.486,
+   "t_end": 323.333,
+   "kind": "ambience",
+   "what": "workshop room tone (daylight)",
+   "shot": "SH07.01.02"
+  },
+  {
+   "id": "E0103",
+   "t": 323.333,
+   "t_end": 334.552,
+   "kind": "ambience",
+   "what": "counter room tone (daylight, reconstruction)",
+   "shot": "SH07.02.01"
+  },
+  {
+   "id": "E0104",
+   "t": 326.943,
+   "kind": "foley",
+   "what": "CH17 hand on the table / prop",
+   "shot": "SH07.02.02"
+  },
+  {
+   "id": "E0105",
+   "t": 334.552,
+   "t_end": 344.945,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH07.03.01"
+  },
+  {
+   "id": "E0106",
+   "t": 334.552,
+   "kind": "paper",
+   "what": "document page in (F021)",
+   "shot": "SH07.03.01"
+  },
+  {
+   "id": "E0107",
+   "t": 339.092,
+   "kind": "highlight",
+   "what": "marker on the quote (F021)",
+   "shot": "SH07.03.01"
+  },
+  {
+   "id": "E0108",
+   "t": 340.012,
+   "kind": "count",
+   "what": "counter starts (F022)",
+   "shot": "SH07.03.02"
+  },
+  {
+   "id": "E0109",
+   "t": 340.692,
+   "kind": "impact",
+   "what": "counter lands on F022: charge recorded, July 2008",
+   "shot": "SH07.03.02"
+  },
+  {
+   "id": "E0110",
+   "t": 342.032,
+   "kind": "highlight",
+   "what": "marker on the quote (F021)",
+   "shot": "SH07.03.02"
+  },
+  {
+   "id": "E0111",
+   "t": 344.945,
+   "t_end": 353.551,
+   "kind": "ambience",
+   "what": "curve room tone (neutral)",
+   "shot": "SH07.03.03"
+  },
+  {
+   "id": "E0112",
+   "t": 347.565,
+   "kind": "impact",
+   "what": "curve point lands: fiscal 2009 (F024)",
+   "shot": "SH07.03.03"
+  },
+  {
+   "id": "E0113",
+   "t": 350.014,
+   "kind": "count",
+   "what": "counter starts (F026)",
+   "shot": "SH07.03.04"
+  },
+  {
+   "id": "E0114",
+   "t": 351.554,
+   "kind": "impact",
+   "what": "counter lands on F026: net loss, fiscal 2009",
+   "shot": "SH07.03.04"
+  },
+  {
+   "id": "E0115",
+   "t": 353.551,
+   "t_end": 363.994,
+   "kind": "ambience",
+   "what": "workshop room tone (daylight)",
+   "shot": "SH07.03.05"
+  },
+  {
+   "id": "E0116",
+   "t": 353.551,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH07.03.05"
+  },
+  {
+   "id": "E0117",
+   "t": 354.251,
+   "kind": "count",
+   "what": "counter starts (F057)",
+   "shot": "SH07.03.05"
+  },
+  {
+   "id": "E0118",
+   "t": 355.311,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH07.03.05"
+  },
+  {
+   "id": "E0119",
+   "t": 355.531,
+   "kind": "impact",
+   "what": "counter lands on F057: research and development, fiscal 2009",
+   "shot": "SH07.03.05"
+  },
+  {
+   "id": "E0120",
+   "t": 363.994,
+   "t_end": 366.656,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH08.01.01"
+  },
+  {
+   "id": "E0121",
+   "t": 366.656,
+   "t_end": 384.57,
+   "kind": "ambience",
+   "what": "bedroom room tone (lamp dim, reconstruction)",
+   "shot": "SH08.02.01"
+  },
+  {
+   "id": "E0122",
+   "t": 370.556,
+   "kind": "foley",
+   "what": "CH09 hand on the table / prop",
+   "shot": "SH08.02.01"
+  },
+  {
+   "id": "E0123",
+   "t": 384.57,
+   "t_end": 390.982,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH08.02.04"
+  },
+  {
+   "id": "E0124",
+   "t": 384.57,
+   "kind": "paper",
+   "what": "document page in (F029)",
+   "shot": "SH08.02.04"
+  },
+  {
+   "id": "E0125",
+   "t": 386.91,
+   "kind": "highlight",
+   "what": "marker on the quote (F029)",
+   "shot": "SH08.02.04"
+  },
+  {
+   "id": "E0126",
+   "t": 389.203,
+   "kind": "highlight",
+   "what": "marker on the quote (F029)",
+   "shot": "SH08.02.04"
+  },
+  {
+   "id": "E0127",
+   "t": 390.982,
+   "t_end": 397.558,
+   "kind": "ambience",
+   "what": "bedroom room tone (lamp dim, reconstruction)",
+   "shot": "SH08.02.05"
+  },
+  {
+   "id": "E0128",
+   "t": 397.558,
+   "t_end": 406.689,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH08.03.01"
+  },
+  {
+   "id": "E0129",
+   "t": 397.558,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH08.03.01"
+  },
+  {
+   "id": "E0130",
+   "t": 399.898,
+   "kind": "impact",
+   "what": "stamp 'Nvidia's score'",
+   "shot": "SH08.03.01"
+  },
+  {
+   "id": "E0131",
+   "t": 403.832,
+   "kind": "paper",
+   "what": "note written: Nvidia's own account, not ours (yet)",
+   "shot": "SH08.03.01"
+  },
+  {
+   "id": "E0132",
+   "t": 406.689,
+   "t_end": 410.541,
+   "kind": "ambience",
+   "what": "counter room tone (lamp dim)",
+   "shot": "SH08.03.02"
+  },
+  {
+   "id": "E0133",
+   "t": 410.541,
+   "t_end": 418.819,
+   "kind": "ambience",
+   "what": "counter room tone (lamp dim, reconstruction)",
+   "shot": "SH09.01.01"
+  },
+  {
+   "id": "E0134",
+   "t": 411.721,
+   "kind": "foley",
+   "what": "CH02 hand on the table / prop",
+   "shot": "SH09.01.01"
+  },
+  {
+   "id": "E0135",
+   "t": 418.819,
+   "t_end": 421.949,
+   "kind": "ambience",
+   "what": "rigs room tone (lamp off)",
+   "shot": "SH09.02.01"
+  },
+  {
+   "id": "E0136",
+   "t": 421.949,
+   "t_end": 435.403,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH09.02.02"
+  },
+  {
+   "id": "E0137",
+   "t": 421.949,
+   "kind": "paper",
+   "what": "document page in (F030)",
+   "shot": "SH09.02.02"
+  },
+  {
+   "id": "E0138",
+   "t": 425.929,
+   "kind": "highlight",
+   "what": "marker on the quote (F030)",
+   "shot": "SH09.02.02"
+  },
+  {
+   "id": "E0139",
+   "t": 430.409,
+   "kind": "highlight",
+   "what": "marker on the quote (F030)",
+   "shot": "SH09.02.03"
+  },
+  {
+   "id": "E0140",
+   "t": 432.609,
+   "kind": "count",
+   "what": "counter starts (F031)",
+   "shot": "SH09.02.03"
+  },
+  {
+   "id": "E0141",
+   "t": 432.949,
+   "kind": "impact",
+   "what": "counter lands on F031: SEC penalty",
+   "shot": "SH09.02.03"
+  },
+  {
+   "id": "E0142",
+   "t": 435.403,
+   "t_end": 440.228,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH09.02.04"
+  },
+  {
+   "id": "E0143",
+   "t": 435.403,
+   "kind": "paper",
+   "what": "document page in (F061)",
+   "shot": "SH09.02.04"
+  },
+  {
+   "id": "E0144",
+   "t": 437.843,
+   "kind": "highlight",
+   "what": "marker on the quote (F061)",
+   "shot": "SH09.02.04"
+  },
+  {
+   "id": "E0145",
+   "t": 440.228,
+   "t_end": 445.535,
+   "kind": "ambience",
+   "what": "netmap room tone (neutral)",
+   "shot": "SH09.02.05"
+  },
+  {
+   "id": "E0146",
+   "t": 443.168,
+   "kind": "impact",
+   "what": "node drawn: Nvidia",
+   "shot": "SH09.02.05"
+  },
+  {
+   "id": "E0147",
+   "t": 445.535,
+   "t_end": 459.441,
+   "kind": "ambience",
+   "what": "netmap room tone (neutral)",
+   "shot": "SH10.01.01"
+  },
+  {
+   "id": "E0148",
+   "t": 447.355,
+   "kind": "impact",
+   "what": "node drawn: Mellanox",
+   "shot": "SH10.01.01"
+  },
+  {
+   "id": "E0149",
+   "t": 454.123,
+   "kind": "impact",
+   "what": "node drawn: Arm",
+   "shot": "SH10.01.02"
+  },
+  {
+   "id": "E0150",
+   "t": 459.441,
+   "t_end": 468.351,
+   "kind": "ambience",
+   "what": "letters room tone (daylight, reconstruction)",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0151",
+   "t": 463.261,
+   "kind": "foley",
+   "what": "CH15a hand on the table / prop",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0152",
+   "t": 463.701,
+   "kind": "foley",
+   "what": "CH15b hand on the table / prop",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0153",
+   "t": 463.961,
+   "kind": "foley",
+   "what": "letter moves",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0154",
+   "t": 464.401,
+   "kind": "foley",
+   "what": "letter moves",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0155",
+   "t": 464.461,
+   "kind": "foley",
+   "what": "letter moves",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0156",
+   "t": 464.521,
+   "kind": "foley",
+   "what": "CH15c hand on the table / prop",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0157",
+   "t": 464.901,
+   "kind": "foley",
+   "what": "letter moves",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0158",
+   "t": 465.221,
+   "kind": "foley",
+   "what": "letter moves",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0159",
+   "t": 465.721,
+   "kind": "foley",
+   "what": "letter moves",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0160",
+   "t": 468.351,
+   "t_end": 482.276,
+   "kind": "ambience",
+   "what": "hearing room tone (daylight, reconstruction)",
+   "shot": "SH10.02.02"
+  },
+  {
+   "id": "E0161",
+   "t": 473.051,
+   "kind": "foley",
+   "what": "CH16a hand on the table / prop",
+   "shot": "SH10.02.02"
+  },
+  {
+   "id": "E0162",
+   "t": 473.301,
+   "kind": "foley",
+   "what": "CH16b hand on the table / prop",
+   "shot": "SH10.02.02"
+  },
+  {
+   "id": "E0163",
+   "t": 473.551,
+   "kind": "foley",
+   "what": "CH16c hand on the table / prop",
+   "shot": "SH10.02.02"
+  },
+  {
+   "id": "E0164",
+   "t": 473.651,
+   "kind": "count",
+   "what": "counter starts (F074)",
+   "shot": "SH10.02.02"
+  },
+  {
+   "id": "E0165",
+   "t": 473.801,
+   "kind": "foley",
+   "what": "CH16d hand on the table / prop",
+   "shot": "SH10.02.02"
+  },
+  {
+   "id": "E0166",
+   "t": 474.251,
+   "kind": "impact",
+   "what": "counter lands on F074: the FTC commissioners' vote",
+   "shot": "SH10.02.02"
+  },
+  {
+   "id": "E0167",
+   "t": 482.276,
+   "t_end": 494.171,
+   "kind": "ambience",
+   "what": "netmap room tone (neutral)",
+   "shot": "SH10.03.01"
+  },
+  {
+   "id": "E0168",
+   "t": 485.816,
+   "kind": "impact",
+   "what": "link erased: Arm",
+   "shot": "SH10.03.01"
+  },
+  {
+   "id": "E0169",
+   "t": 489.591,
+   "kind": "count",
+   "what": "counter starts (F063)",
+   "shot": "SH10.03.02"
+  },
+  {
+   "id": "E0170",
+   "t": 490.511,
+   "kind": "impact",
+   "what": "counter lands on F063: paid in advance, kept by Arm's owner",
+   "shot": "SH10.03.02"
+  },
+  {
+   "id": "E0171",
+   "t": 494.171,
+   "t_end": 506.152,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH10.03.03"
+  },
+  {
+   "id": "E0172",
+   "t": 494.171,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH10.03.03"
+  },
+  {
+   "id": "E0173",
+   "t": 494.331,
+   "kind": "paper",
+   "what": "row written: Bet 4: buy the roads",
+   "shot": "SH10.03.03"
+  },
+  {
+   "id": "E0174",
+   "t": 499.111,
+   "kind": "impact",
+   "what": "stamp '1 bought, 1 lost'",
+   "shot": "SH10.03.03"
+  },
+  {
+   "id": "E0175",
+   "t": 506.152,
+   "t_end": 522.745,
+   "kind": "ambience",
+   "what": "curve room tone (neutral)",
+   "shot": "SH11.01.01"
+  },
+  {
+   "id": "E0176",
+   "t": 511.932,
+   "kind": "impact",
+   "what": "curve point lands: fiscal 2023 (F042)",
+   "shot": "SH11.01.01"
+  },
+  {
+   "id": "E0177",
+   "t": 514.565,
+   "kind": "impact",
+   "what": "curve point lands: fiscal 2024 (F043)",
+   "shot": "SH11.01.02"
+  },
+  {
+   "id": "E0178",
+   "t": 514.945,
+   "kind": "impact",
+   "what": "curve point lands: fiscal 2025 (F044)",
+   "shot": "SH11.01.02"
+  },
+  {
+   "id": "E0179",
+   "t": 516.945,
+   "kind": "impact",
+   "what": "curve point lands: fiscal 2026 (F045)",
+   "shot": "SH11.01.02"
+  },
+  {
+   "id": "E0180",
+   "t": 520.309,
+   "kind": "impact",
+   "what": "tag F051",
+   "shot": "SH11.01.02"
+  },
+  {
+   "id": "E0181",
+   "t": 522.745,
+   "t_end": 528.926,
+   "kind": "ambience",
+   "what": "insert room tone (neutral)",
+   "shot": "SH11.01.03"
+  },
+  {
+   "id": "E0182",
+   "t": 525.465,
+   "kind": "impact",
+   "what": "share bar filled: Data center (F050)",
+   "shot": "SH11.01.03"
+  },
+  {
+   "id": "E0183",
+   "t": 528.926,
+   "t_end": 539.111,
+   "kind": "ambience",
+   "what": "keynote room tone (lamp off, reconstruction)",
+   "shot": "SH11.02.01"
+  },
+  {
+   "id": "E0184",
+   "t": 529.226,
+   "kind": "foley",
+   "what": "CH05 footsteps",
+   "shot": "SH11.02.01"
+  },
+  {
+   "id": "E0185",
+   "t": 532.742,
+   "kind": "foley",
+   "what": "CH05 hand on the table / prop",
+   "shot": "SH11.02.01"
+  },
+  {
+   "id": "E0186",
+   "t": 539.111,
+   "t_end": 547.092,
+   "kind": "ambience",
+   "what": "counter room tone (lamp dim, reconstruction)",
+   "shot": "SH11.02.03"
+  },
+  {
+   "id": "E0187",
+   "t": 542.931,
+   "kind": "count",
+   "what": "counter starts (F058)",
+   "shot": "SH11.02.03"
+  },
+  {
+   "id": "E0188",
+   "t": 543.311,
+   "kind": "impact",
+   "what": "counter lands on F058: market value, October 2025",
+   "shot": "SH11.02.03"
+  },
+  {
+   "id": "E0189",
+   "t": 547.092,
+   "t_end": 557.123,
+   "kind": "ambience",
+   "what": "curve room tone (neutral)",
+   "shot": "SH11.03.01"
+  },
+  {
+   "id": "E0190",
+   "t": 547.092,
+   "kind": "mood",
+   "what": "the light turns cold",
+   "shot": "SH11.03.01"
+  },
+  {
+   "id": "E0191",
+   "t": 547.212,
+   "kind": "mood",
+   "what": "the story steps back in time (curve fades after January 2025)",
+   "shot": "SH11.03.01"
+  },
+  {
+   "id": "E0192",
+   "t": 553.138,
+   "kind": "count",
+   "what": "counter starts (F059)",
+   "shot": "SH11.03.02"
+  },
+  {
+   "id": "E0193",
+   "t": 553.818,
+   "kind": "impact",
+   "what": "counter lands on F059: value lost in one day, January 2025",
+   "shot": "SH11.03.02"
+  },
+  {
+   "id": "E0194",
+   "t": 557.123,
+   "t_end": 562.171,
+   "kind": "ambience",
+   "what": "curve room tone (lamp off)",
+   "shot": "SH12.01.01"
+  },
+  {
+   "id": "E0195",
+   "t": 559.483,
+   "kind": "count",
+   "what": "counter starts (F060)",
+   "shot": "SH12.01.01"
+  },
+  {
+   "id": "E0196",
+   "t": 561.223,
+   "kind": "impact",
+   "what": "counter lands on F060: the same day, as Tom's Hardware counted",
+   "shot": "SH12.01.01"
+  },
+  {
+   "id": "E0197",
+   "t": 562.171,
+   "t_end": 566.351,
+   "kind": "ambience",
+   "what": "curve room tone (lamp off)",
+   "shot": "SH12.01.02"
+  },
+  {
+   "id": "E0198",
+   "t": 563.091,
+   "kind": "impact",
+   "what": "counter lands on F059: as Reuters counted: a record one-day loss",
+   "shot": "SH12.01.02"
+  },
+  {
+   "id": "E0199",
+   "t": 566.351,
+   "t_end": 574.851,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH12.02.01"
+  },
+  {
+   "id": "E0200",
+   "t": 566.351,
+   "kind": "paper",
+   "what": "document page in (F037)",
+   "shot": "SH12.02.01"
+  },
+  {
+   "id": "E0201",
+   "t": 570.611,
+   "kind": "highlight",
+   "what": "marker on the quote (F037)",
+   "shot": "SH12.02.01"
+  },
+  {
+   "id": "E0202",
+   "t": 573.911,
+   "kind": "highlight",
+   "what": "marker on the quote (F037)",
+   "shot": "SH12.02.01"
+  },
+  {
+   "id": "E0203",
+   "t": 574.851,
+   "t_end": 584.638,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH12.02.02"
+  },
+  {
+   "id": "E0204",
+   "t": 574.851,
+   "kind": "paper",
+   "what": "document page in (F039)",
+   "shot": "SH12.02.02"
+  },
+  {
+   "id": "E0205",
+   "t": 577.911,
+   "kind": "highlight",
+   "what": "marker on the quote (F039)",
+   "shot": "SH12.02.02"
+  },
+  {
+   "id": "E0206",
+   "t": 579.518,
+   "kind": "count",
+   "what": "counter starts (F039)",
+   "shot": "SH12.02.02"
+  },
+  {
+   "id": "E0207",
+   "t": 580.058,
+   "kind": "impact",
+   "what": "counter lands on F039: charge on the H20, fiscal 2026",
+   "shot": "SH12.02.02"
+  },
+  {
+   "id": "E0208",
+   "t": 584.638,
+   "t_end": 590.009,
+   "kind": "ambience",
+   "what": "worldmap room tone (neutral)",
+   "shot": "SH12.02.03"
+  },
+  {
+   "id": "E0209",
+   "t": 590.009,
+   "t_end": 600.477,
+   "kind": "ambience",
+   "what": "meeting room tone (lamp low, reconstruction)",
+   "shot": "SH12.03.01"
+  },
+  {
+   "id": "E0210",
+   "t": 590.109,
+   "kind": "foley",
+   "what": "CH04 hand on the table / prop",
+   "shot": "SH12.03.01"
+  },
+  {
+   "id": "E0211",
+   "t": 590.909,
+   "kind": "foley",
+   "what": "folder moves",
+   "shot": "SH12.03.01"
+  },
+  {
+   "id": "E0212",
+   "t": 592.069,
+   "kind": "foley",
+   "what": "folder moves",
+   "shot": "SH12.03.01"
+  },
+  {
+   "id": "E0213",
+   "t": 593.398,
+   "kind": "foley",
+   "what": "CH11 hand on the table / prop",
+   "shot": "SH12.03.01"
+  },
+  {
+   "id": "E0214",
+   "t": 600.477,
+   "t_end": 608.72,
+   "kind": "ambience",
+   "what": "document room tone (neutral)",
+   "shot": "SH12.04.01"
+  },
+  {
+   "id": "E0215",
+   "t": 600.477,
+   "kind": "paper",
+   "what": "document page in (F053)",
+   "shot": "SH12.04.01"
+  },
+  {
+   "id": "E0216",
+   "t": 603.757,
+   "kind": "highlight",
+   "what": "marker on the quote (F053)",
+   "shot": "SH12.04.01"
+  },
+  {
+   "id": "E0217",
+   "t": 606.197,
+   "kind": "highlight",
+   "what": "marker on the quote (F053)",
+   "shot": "SH12.04.01"
+  },
+  {
+   "id": "E0218",
+   "t": 608.72,
+   "t_end": 619.086,
+   "kind": "ambience",
+   "what": "bars room tone (neutral)",
+   "shot": "SH12.04.02"
+  },
+  {
+   "id": "E0219",
+   "t": 609.42,
+   "kind": "impact",
+   "what": "bar filled: Customer A (F053)",
+   "shot": "SH12.04.02"
+  },
+  {
+   "id": "E0220",
+   "t": 610.44,
+   "kind": "impact",
+   "what": "bar filled: Customer B (F082)",
+   "shot": "SH12.04.02"
+  },
+  {
+   "id": "E0221",
+   "t": 613.203,
+   "kind": "impact",
+   "what": "bar filled: Diamond (F011)",
+   "shot": "SH12.04.02"
+  },
+  {
+   "id": "E0222",
+   "t": 619.086,
+   "t_end": 622.086,
+   "kind": "ambience",
+   "what": "arcadestreet room tone (lamp off)",
+   "shot": "SH13.01.01"
+  },
+  {
+   "id": "E0223",
+   "t": 619.086,
+   "t_end": 622.086,
+   "kind": "silence",
+   "what": "B13.01 silent block (D-40)"
+  },
+  {
+   "id": "E0224",
+   "t": 622.086,
+   "t_end": 640.235,
+   "kind": "ambience",
+   "what": "arcade room tone (lamp off, reconstruction)",
+   "shot": "SH13.02.01"
+  },
+  {
+   "id": "E0225",
+   "t": 628.435,
+   "kind": "foley",
+   "what": "CH05 hand on the table / prop",
+   "shot": "SH13.02.02"
+  },
+  {
+   "id": "E0226",
+   "t": 628.435,
+   "kind": "foley",
+   "what": "CH08 hand on the table / prop",
+   "shot": "SH13.02.02"
+  },
+  {
+   "id": "E0227",
+   "t": 640.235,
+   "t_end": 643.329,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH13.03.01"
+  },
+  {
+   "id": "E0228",
+   "t": 643.329,
+   "t_end": 658.477,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH13.03.02"
+  },
+  {
+   "id": "E0229",
+   "t": 643.329,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH13.03.02"
+  },
+  {
+   "id": "E0230",
+   "t": 658.477,
+   "t_end": 664.752,
+   "kind": "ambience",
+   "what": "insert room tone (neutral)",
+   "shot": "SH13.03.03"
+  },
+  {
+   "id": "E0231",
+   "t": 661.337,
+   "kind": "impact",
+   "what": "share bar filled: Data center (F050)",
+   "shot": "SH13.03.03"
+  },
+  {
+   "id": "E0232",
+   "t": 664.752,
+   "t_end": 670.563,
+   "kind": "ambience",
+   "what": "curve room tone (neutral)",
+   "shot": "SH13.03.04"
+  },
+  {
+   "id": "E0233",
+   "t": 665.752,
+   "kind": "impact",
+   "what": "curve point lands: fiscal 2026 (F045)",
+   "shot": "SH13.03.04"
+  },
+  {
+   "id": "E0234",
+   "t": 666.192,
+   "kind": "impact",
+   "what": "tag F052",
+   "shot": "SH13.03.04"
+  },
+  {
+   "id": "E0235",
+   "t": 670.563,
+   "t_end": 677.027,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH13.03.05"
+  },
+  {
+   "id": "E0236",
+   "t": 673.983,
+   "kind": "paper",
+   "what": "note written: CUDA to AI: our reading",
+   "shot": "SH13.03.05"
+  },
+  {
+   "id": "E0237",
+   "t": 677.027,
+   "t_end": 681.455,
+   "kind": "ambience",
+   "what": "worldmap room tone (neutral)",
+   "shot": "SH13.03.06"
+  },
+  {
+   "id": "E0238",
+   "t": 681.455,
+   "t_end": 683.957,
+   "kind": "ambience",
+   "what": "ledger room tone (neutral)",
+   "shot": "SH13.03.07"
+  },
+  {
+   "id": "E0239",
+   "t": 681.455,
+   "kind": "paper",
+   "what": "ledger opens",
+   "shot": "SH13.03.07"
+  },
+  {
+   "id": "E0240",
+   "t": 681.615,
+   "kind": "paper",
+   "what": "row written: Next line: still open",
+   "shot": "SH13.03.07"
+  },
+  {
+   "id": "E0241",
+   "t": 683.957,
+   "t_end": 686.957,
+   "kind": "ambience",
+   "what": "workshop room tone (lamp low)",
+   "shot": "SH13.04.01"
+  },
+  {
+   "id": "E0242",
+   "t": 683.957,
+   "t_end": 686.957,
+   "kind": "silence",
+   "what": "B13.04 silent block (D-40)"
+  }
+ ]
+}
