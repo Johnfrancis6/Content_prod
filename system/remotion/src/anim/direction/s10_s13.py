@@ -92,16 +92,16 @@ fshot("SH11.02.03", "B11.02", "L11.02.03", "B11.02:end", "wide", ["CH02", "CH17"
 CURVE_ALL = [{**p, "t": T("B11.01")} for p in CURVE]
 BACK = {"at": 2, "fact": "F059", "t": T("L11.03.01:nine")}  # session 08: step back to January 2025 (the end of fiscal 2025)
 scene("B11.03", "curve", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue", "back": BACK},
-                                {"kind": "counter", "fact": "F059", "t0": T("L11.03.02:lost"), "t1": T("L11.03.02:$600"), "pos": [600, 320], "label": "value lost in one day, January 2025"}])
+                                {"kind": "counter", "fact": "F059", "t0": T("L11.03.02:lost"), "t1": T("L11.03.02:$600"), "pos": [560, 300], "label": "value lost in one day, January 2025"}])
 shot("SH11.03.01", "B11.03", "B11.03", "L11.03.02", "insert", cam([1080, 480, 1.1], [960, 560, 1.0], "slow pull-back", "the light turns cold"), [{"kind": "component", "name": "Curve"}])
 shot("SH11.03.02", "B11.03", "L11.03.02", "B11.03:end", "insert", cam([960, 560, 1.0], [960, 560, 1.1], "slow push-in", "a very different Monday"), [{"kind": "component", "name": "Counter", "props": {"amount_fact": "F059"}}],
      hold_after_impact_s=1.0, source_on_screen="F059 · Reuters")
 
 # ---------------- B12.01 the sell-off: who counted ----------------
 scene("B12.01", "curve", lamp="off", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue", "back": {**BACK, "t": T("B11.03")}},
-                                {"kind": "counter", "fact": "F060", "t0": T("L12.01.01:figure") - 0.6, "t1": T("L12.01.01:counted"), "pos": [600, 320], "label": "the same day, as Tom's Hardware counted"}])
+                                {"kind": "counter", "fact": "F060", "t0": T("L12.01.01:figure") - 0.6, "t1": T("L12.01.01:counted"), "pos": [560, 300], "label": "the same day, as Tom's Hardware counted"}])
 scene("B12.01b", "curve", block="B12.01", lamp="off", items=[{"kind": "curve", "points": CURVE_ALL, "cold": T("B11.03"), "title": "Nvidia's revenue", "back": {**BACK, "t": T("B11.03")}},
-                                                  {"kind": "counter", "fact": "F059", "t0": T("L12.01.02") - 0.4, "t1": T("L12.01.02:record"), "pos": [600, 320], "label": "as Reuters counted: a record one-day loss"}])
+                                                  {"kind": "counter", "fact": "F059", "t0": T("L12.01.02") - 0.4, "t1": T("L12.01.02:record"), "pos": [560, 300], "label": "as Reuters counted: a record one-day loss"}])
 shot("SH12.01.01", "B12.01", "B12.01", "L12.01.02", "insert", cam([960, 560, 1.1], [960, 560, 1.18], "hold", "the figure depends on who counted"), [{"kind": "component", "name": "Counter", "props": {"amount_fact": "F060"}}],
      source_on_screen="F060 · Tom's Hardware")
 shot("SH12.01.02", "B12.01", "L12.01.02", "B12.01:end", "insert", cam([960, 560, 1.1], [960, 560, 1.2], "slow push-in", "a Wall Street record"), [{"kind": "component", "name": "Counter", "props": {"amount_fact": "F059"}}],
