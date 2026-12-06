@@ -621,6 +621,17 @@
    "date": "2026-12-06",
    "version": "picture lock v1 (script v6, locked voice)",
    "note": "wall time 651 s (10 min 51 s) for 686.9 s at 1080p30, 4 parts of about 5,250 frames, concurrency 4, 4 CPU, no GPU; assembly (stream copy + AAC) a few seconds; measured"
+  },
+  {
+   "id": "PI6",
+   "stage": "08",
+   "version": "picture lock v1 (script v6, locked voice, sha c6ec432d)",
+   "value": 4,
+   "threshold": "Franco ≥ 4 / 5",
+   "pass": true,
+   "method": "franco",
+   "note": "Franco 2026-12-06 (D-67): 4/5, documents readable; no remark on the curve's step back or the fast gestures",
+   "date": "2026-12-06"
   }
  ]
 }
