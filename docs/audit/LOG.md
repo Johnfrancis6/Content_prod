@@ -9,3 +9,5 @@ Kept by the coordinator session (`session_01Cw13LfHqURVSgQPbbqEcBU`). One line p
 | 2026-12-07 20:45 | session_01Cw13LdtC9b8Mp4rmNxuThL | L1 | fbbf0d5 (start) | Worker 2 started: finish L1, then L2 |
 | 2026-12-07 20:48 | session_01Cw13LdtC9b8Mp4rmNxuThL | L1 | 8a9edc6 | LOT L1 DONE (L1 file §0–§8, French summary image, STATE line) |
 | 2026-12-07 20:48 | session_01Cw13LfKYQo7CvHdGnGC8Xp | L2 | 8a9edc6 (start) | Worker 3 started: L2 verification |
+| 2026-12-07 20:52 | session_01Cw13LfKYQo7CvHdGnGC8Xp | L2 | dae68f0 | LOT L2 DONE (L2 file, French summary image, STATE line) |
+| 2026-12-07 20:52 | session_01Cw13LddUN5um4fMVkQfw8W | L3 | dae68f0 (start) | Worker 4 started: L3 art direction |
