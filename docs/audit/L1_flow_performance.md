@@ -1,6 +1,6 @@
 # L1 — Evidence base, flow, administrative weight, performance (session 11 audit)
 
-Status: **part 1 of L1** (worker 1, 2026-12-07). Report only (D-81): nothing in the system was changed.
+Status: **L1 done** (worker 1 part 1, worker 2 part 2, 2026-12-07). Report only (D-81): nothing in the system was changed.
 Legend: **M** = measured here (source given), **A** = assumed / my reading, to confirm.
 
 ## 0. Sources and access (tested 2026-12-07)
@@ -109,7 +109,7 @@ Kind: **C** creative/editorial, **T** technical, **L** legal/rights, **P** proce
 | D-35, D-36 | P | admin only (notes, archive) |
 | D-44, D-45, D-46, D-47, D-48 | C/L | · and + (real people rules, cut-off date) |
 | D-52, D-56 | T | + (rate set by the sound agent, 160 wpm) |
-| D-53 → D-54 → D-55 | C | **R, R** (hook form changed twice), D-55 also L (drawn logos) |
+| D-53 → D-54 → D-55 | C | **+, +, +** (three successive rounds of Franco feedback on the hook preview: centred text + digital noise, then rate too fast 190 → 160 wpm, then drawn logos; layered, not reversed — corrected by worker 2 from the full text), D-55 also L |
 | D-58, D-61, D-62 | C/T | · and + (rig v2 becomes base) |
 | D-59 → D-60 | P/C | **R** (accepted, then judged very bad) |
 | D-63 | P | **−** (Braintrust round 2 and early legal review skipped) |
@@ -121,12 +121,12 @@ Kind: **C** creative/editorial, **T** technical, **L** legal/rights, **P** proce
 | D-79 → D-80 | C | R (title corrected) |
 | D-81, D-82 | P | + (audit rules) |
 
-**Counts (A)**: about 25 P, 35 C, 12 T, 8 L (some double). Rules **added** ≈ 30; **removed/simplified** ≈ 9; **reversals/corrections ≈ 15** (D-11, 15, 38, 54, 55, 60, 64, 66, 70, 71, 72, 77, 80, and D-02, D-13 by later notes). 37 decisions were taken **during** the production of one video.
+**Counts (A)**: about 25 P, 35 C, 12 T, 8 L (some double). Rules **added** ≈ 30; **removed/simplified** ≈ 9; **reversals/corrections ≈ 13** (D-11, 15, 38, 60, 64, 66, 70, 71, 72, 77, 80, and D-02, D-13 by later notes). 37 decisions were taken **during** the production of one video.
 
 **Findings**
 - **F3.1 (A, major)** — Process rules were added ≈ 3× more often than removed. The system grew as it ran: every surprise became a rule or a decision row.
 - **F3.2 (M, major)** — **37 Franco decisions for one video** (D-44–D-80), i.e. one every ≈ 70 min of wall clock. Many are micro-choices (A/B/C picks: D-74, D-76; scores: D-65/66). Recommendation: **simplify** — keep the DECISIONS log for *system* rules; record per-video picks in the video folder (`notes.json` / `publish.json`), not as D-xx. Gain: smaller log to read, clearer authority (§4).
-- **F3.3 (M, major)** — **Reversals cluster where no default existed**: sound sources, hook form, thumbnail. A default written before production (policy + example) would have avoided most of them.
+- **F3.3 (M, major)** — **Reversals and repeated rounds cluster where no default existed**: sound sources (reversed 3×), hook (3 feedback rounds), thumbnail (12 options). A default written before production (policy + example) would have avoided most of them.
 
 ## 4. Administrative weight (M)
 
@@ -173,7 +173,30 @@ Machine time measured: picture render 651 s for 686.9 s of video (4 CPU); mix �
 | Franco rounds | ≈ 40 (A, from decisions + approvals) | 5 gates, each "watch/listen, then one verdict" |
 | Thumbnail options | 12 | 3, from one written promise (L4) |
 
-## 7. Not done yet in L1 (next worker)
-- Round trips with Franco **per session from transcripts** (only one transcript sampled; cost too high to read all in one worker — read only `user` events, `limit` 20, newest pages, one session at a time, and stop at 27 %).
-- Cost per session (one sample: USD 11.57 for *Session 09 suite*).
-- Cross-check §3 tags with Franco's French text of each decision (I read the first 230 characters only).
+## 7. Franco round trips per stage (worker 2)
+
+**Method.** Reading Franco's messages from the transcripts was tested on *Session 04 casting* (`list_events`, `kinds: ["user"]`, limit 20): the `user` kind also carries every **tool result** (full diffs), so 3 events cost ≈ 10 k tokens and only 1 of them was Franco's own message. Mining 22 sessions this way does not fit a worker (M, 2026-12-07). **Proxy used**: one round = one Franco verdict logged as a D-xx row or a gate approval, by stage. This **under-counts** (unlogged replies such as "laisse l'agent son se charger du débit", which did become D-52, are counted; pure chat questions are not).
+
+| Stage | Rounds (proxy, M from DECISIONS) | Of which corrections of an earlier verdict |
+|---|---|---|
+| Style | 3 (D-41–D-43) | — |
+| 01 Research | 2 | — |
+| 02 Fact-check | 1 | — |
+| 03 Plan | 3 | — |
+| 04 Casting | 2 (+ offline voice search ≈ 14 h) | — |
+| 05 Script | 6 (D-52–D-57; 3 of them on the hook preview) | 0 |
+| 06 Table read + reel | 7 | 1 (D-59 → D-60) |
+| 07 Voice | 2 | 1 (D-65 → D-66, own score) |
+| 08 Picture | 1 | — |
+| 09 Sound + mix | 10 | 4 (D-68 → D-70 → D-71 → D-72; D-74 → D-77) |
+| 10 Publish | 4 | 1 (D-79 → D-80 title) |
+| **Total** | **≈ 41** | **7** |
+
+**Findings**
+- **F7.1 (M, major)** — Rounds concentrate where Franco judges **by ear or eye** (05 hook, 06 reel, 09 sound, 10 thumbnail): 27 of 41. Rounds on text artefacts (01–04) are few and fast. The gain is in giving Franco **one finished thing to watch/listen to** at a few gates, not in more intermediate images.
+- **F7.2 (M, minor)** — Corrections of an earlier verdict: 7 of 41 (17 %); 5 of 7 happened **after** Franco heard or saw the real output (reel, voice, rain, title). Same lesson as F2.3.
+- **F7.3 (M, minor, for L4)** — Title chosen as "Nvidia explained in 10 min" (D-79), corrected to "… in 11 minutes" (D-80); the live title carries a double space (D-80). This title is a generic "explained" promise, not the video's central question (D-38). Passed to L4.
+
+## 8. Limits of L1
+- Franco rounds are a proxy (§7); cost per session sampled once (USD 11.57, *Session 09 suite*).
+- §3 tags: cross-checked on the full French text for every row marked R or reversal-candidate (D-02, D-13, D-53–D-55, D-59/60, D-64–66, D-68–72, D-77, D-79/80); one correction (D-53–D-55). Other rows: first 230 characters only (A).
