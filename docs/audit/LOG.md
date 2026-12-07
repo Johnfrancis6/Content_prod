@@ -7,3 +7,5 @@ Kept by the coordinator session (`session_01Cw13LfHqURVSgQPbbqEcBU`). One line p
 | 2026-12-07 20:42 | session_01Cw13LeZ4VKGe8BDChf2m1L | L1 | 8fbefb3 (start) | Worker 1 started by the coordinator |
 | 2026-12-07 20:45 | session_01Cw13LeZ4VKGe8BDChf2m1L | L1 | fbbf0d5 | RELAY (L1 part 1: inventory, timeline, decisions tagged, admin weight) |
 | 2026-12-07 20:45 | session_01Cw13LdtC9b8Mp4rmNxuThL | L1 | fbbf0d5 (start) | Worker 2 started: finish L1, then L2 |
+| 2026-12-07 20:48 | session_01Cw13LdtC9b8Mp4rmNxuThL | L1 | 8a9edc6 | LOT L1 DONE (L1 file §0–§8, French summary image, STATE line) |
+| 2026-12-07 20:48 | session_01Cw13LfKYQo7CvHdGnGC8Xp | L2 | 8a9edc6 (start) | Worker 3 started: L2 verification |
