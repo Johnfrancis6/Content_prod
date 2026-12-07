@@ -7,7 +7,7 @@ import '../fonts';
 import {StyleCtx, STYLES} from '../lib/style';
 import {makeActor, poseOf, Voice} from '../anim/actor';
 import {Figure} from '../anim/Figure';
-import {solve, evaluate, standPose} from '../anim/rig';
+import {solve, evaluate, standPose, BROWS} from '../anim/rig';
 
 const AMBER = '#ffb627';
 const INK = '#141414';
@@ -317,5 +317,81 @@ const Gen: React.FC<{v: 'F' | 'G' | 'H'}> = ({v}) => {
   );
 };
 
-export const Thumbnail: React.FC<{variant: 'A' | 'B' | 'C' | 'D' | 'E' | 'E2' | 'F' | 'G' | 'H'}> = ({variant}) =>
-  variant === 'A' ? <A /> : variant === 'B' ? <B /> : variant === 'C' ? <C /> : variant === 'D' ? <D /> : variant === 'E2' ? <E2 /> : variant === 'F' || variant === 'G' || variant === 'H' ? <Gen v={variant} /> : <E />;
+
+// R1-R3 (Franco 2026-12-07, after 342 impressions / 4 views on H): "Huang smiling, holding a graphics
+// card on top of a tower, in front of the other builders", text "THE RISE OF NVIDIA". Backgrounds: Cloudflare
+// Workers AI flux-1-schnell (D-75: no person, text or logo in the generation); Huang (CH05 as drawn in the video,
+// smile and raised arm set in code), the card (generic, drawn in the channel's line), the mark and the words in code.
+const GpuCard: React.FC<{x: number; y: number; s: number; rot: number; flip?: boolean}> = ({x, y, s, rot, flip}) => (
+  <g transform={`translate(${x} ${y}) rotate(${flip ? -rot : rot}) scale(${flip ? -s : s} ${s})`}>
+    <ellipse cx={210} cy={-60} rx={330} ry={200} fill={NV_GREEN} opacity={0.28} />
+    {/* bracket and PCB edge */}
+    <path d="M -24 -118 L -2 -118 L -2 26 L -24 26 Z" fill="#b8bec6" stroke={INK} strokeWidth={8} />
+    <path d="M 30 14 L 380 14 L 380 34 L 30 34 Z" fill="#1f6f3a" stroke={INK} strokeWidth={7} />
+    {Array.from({length: 12}).map((_, k) => <rect key={k} x={60 + k * 22} y={30} width={12} height={14} fill="#e0b84a" stroke={INK} strokeWidth={3} />)}
+    {/* shroud */}
+    <rect x={0} y={-130} width={420} height={148} rx={22} fill="#2b3038" stroke={INK} strokeWidth={10} />
+    <path d="M 14 -16 L 406 -16" stroke={NV_GREEN} strokeWidth={12} strokeLinecap="round" />
+    {[110, 300].map((cx) => (
+      <g key={cx}>
+        <circle cx={cx} cy={-62} r={56} fill="#15181d" stroke={INK} strokeWidth={8} />
+        {Array.from({length: 7}).map((_, k) => <path key={k} d={`M ${cx} ${-62} q 30 -20 44 ${-8}`} transform={`rotate(${k * 51} ${cx} ${-62})`} stroke="#8b939e" strokeWidth={7} fill="none" strokeLinecap="round" />)}
+        <circle cx={cx} cy={-62} r={14} fill={NV_GREEN} stroke={INK} strokeWidth={5} />
+      </g>
+    ))}
+    <path d="M 30 -112 L 170 -116" stroke="#fff" strokeWidth={8} strokeLinecap="round" opacity={0.5} />
+  </g>
+);
+const Sparks: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
+  <g stroke="#fff" strokeWidth={9} strokeLinecap="round">
+    {[-150, -110, -70, -30, 10].map((a, k) => {
+      const t = (a * Math.PI) / 180;
+      return <path key={k} d={`M ${x + Math.cos(t) * r} ${y + Math.sin(t) * r} L ${x + Math.cos(t) * (r + 55)} ${y + Math.sin(t) * (r + 55)}`} />;
+    })}
+  </g>
+);
+type RiseV = 'R1' | 'R2' | 'R3';
+const RISE: Record<RiseV, {bg: string; dim: string; x: number; ground: number; scale: number; text: 'right' | 'top'}> = {
+  R1: {bg: 'thumb/gen/rise_night_flux1schnell.jpg', dim: 'rgba(5,10,20,0.25)', x: 520, ground: 1330, scale: 1.0, text: 'right'},
+  R2: {bg: 'thumb/gen/rise_dawn_flux1schnell.jpg', dim: 'rgba(20,10,0,0.12)', x: 560, ground: 1330, scale: 1.0, text: 'right'},
+  R3: {bg: 'thumb/gen/rise_clouds_flux1schnell.jpg', dim: 'rgba(0,10,30,0.05)', x: 1400, ground: 1330, scale: 1.0, text: 'right'},
+};
+const Rise: React.FC<{v: RiseV}> = ({v}) => {
+  const g = RISE[v];
+  const flip = v === 'R3';
+  const a = makeActor({id: 'CH05', cast: 'CH05', look: '2024–26', x: g.x, ground: g.ground, scale: g.scale, tw: 0, actions: []});
+  const positions: Record<string, [number, number]> = {CH05: solve(evaluate(standPose(a.spec.x, a.spec.tw), a.clips, 0, a.build), a.build).head};
+  const {pose} = poseOf(a, 0, {voice, positions, tones: {}});
+  // the face and the raised arm (set here: a still, no clip)
+  const [bl, br] = BROWS.raised;
+  pose.bL = bl; pose.bR = br; pose.smile = 1; pose.open = 0.22; pose.round = 0; pose.blink = 0; pose.ex = flip ? -0.3 : 0.3; pose.ey = -0.2;
+  pose.tilt = flip ? 4 : -4; pose.lean = flip ? 2 : -2;
+  if (flip) { pose.hL = [-130, -135]; pose.handL = 'hold'; } else { pose.hR = [130, -135]; pose.handR = 'hold'; }
+  pose.hL = flip ? pose.hL : [-40, 150];
+  pose.hR = flip ? [40, 150] : pose.hR;
+  const joints = solve(pose, a.build);
+  const hand = flip ? joints.haL : joints.haR;
+  const words = flip ? {x: 70, anchor: 'start' as const} : {x: 1880, anchor: 'end' as const};
+  return (
+    <AbsoluteFill>
+      <Img src={staticFile(g.bg)} style={{position: 'absolute', width: 1280, height: 720}} />
+      <AbsoluteFill style={{background: g.dim}} />
+      <svg viewBox="0 0 1920 1080" width={1280} height={720} style={{position: 'absolute'}}>
+        <Sparks x={hand[0] + (flip ? -260 : 260)} y={hand[1] - 200} r={210} />
+        <GpuCard x={hand[0] + (flip ? 12 : -12)} y={hand[1] + 40} s={flip ? 1.0 : 1.15} rot={-28} flip={flip} />
+        <StyleCtx.Provider value={STYLES.A}>
+          <Figure id="CH05" pose={pose} j={joints} b={a.build} look={a.look} hairLag={0} />
+        </StyleCtx.Provider>
+        <g transform={`translate(0 ${flip ? -50 : 0}) rotate(-3 ${words.x} 400)`}>
+          <text x={words.x} y={470} textAnchor={words.anchor} fontFamily="Caveat Brush" fontSize={150} fill="#fff" stroke={INK} strokeWidth={22} paintOrder="stroke" strokeLinejoin="round">THE RISE</text>
+          <text x={words.x} y={600} textAnchor={words.anchor} fontFamily="Caveat Brush" fontSize={110} fill="#fff" stroke={INK} strokeWidth={18} paintOrder="stroke" strokeLinejoin="round">OF</text>
+          <text x={words.x} y={800} textAnchor={words.anchor} fontFamily="Caveat Brush" fontSize={230} fill={NV_GREEN} stroke={INK} strokeWidth={28} paintOrder="stroke" strokeLinejoin="round">NVIDIA</text>
+        </g>
+        <NvMark x={flip ? 90 : 1580} y={80} s={0.9} />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+export const Thumbnail: React.FC<{variant: 'A' | 'B' | 'C' | 'D' | 'E' | 'E2' | 'F' | 'G' | 'H' | RiseV}> = ({variant}) =>
+  variant === 'R1' || variant === 'R2' || variant === 'R3' ? <Rise v={variant} /> : variant === 'A' ? <A /> : variant === 'B' ? <B /> : variant === 'C' ? <C /> : variant === 'D' ? <D /> : variant === 'E2' ? <E2 /> : variant === 'F' || variant === 'G' || variant === 'H' ? <Gen v={variant} /> : <E />;

@@ -679,6 +679,45 @@
    "decision": "D-76",
    "video": "001-nvidia",
    "notes": "chosen by Franco (2026-12-06, session 09d); Drive sound/music_candidates/M4_A_ov.mp3, sha256 c571de8539f6d721…, 338 s; a CC0 track on Freesound can be re-registered in Content ID by a third party, claim disputable under CC0"
+  },
+  {
+   "kind": "image",
+   "source": "Cloudflare Workers AI, model @cf/black-forest-labs/flux-1-schnell (account connected through the session proxy)",
+   "licence": "FLUX.1 [schnell] weights: Apache-2.0 (commercial use allowed); Workers AI model terms link: https://bfl.ai/legal/terms-of-service (not read in full, 2026-12-06)",
+   "url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+   "status": "ok",
+   "decision": "D-75",
+   "video": "001-nvidia",
+   "id": "LIC-CF-0004",
+   "item": "Thumbnail background R1: view from a skyscraper's flat rooftop at night, a city far below with a glass tower, a domed capitol and a red pagoda, a green light beam (no text, no logo, no person), cropped 16:9",
+   "checked": "2026-12-07",
+   "notes": "system/remotion/public/thumb/gen/rise_night_flux1schnell.jpg; thumbnail option R1, 1 of 3 generations kept (Franco 2026-12-07: Huang smiling with a graphics card on top of a tower, 'the rise of Nvidia'); Huang, card, mark and words placed in code"
+  },
+  {
+   "kind": "image",
+   "source": "Cloudflare Workers AI, model @cf/black-forest-labs/flux-1-schnell (account connected through the session proxy)",
+   "licence": "FLUX.1 [schnell] weights: Apache-2.0 (commercial use allowed); Workers AI model terms link: https://bfl.ai/legal/terms-of-service (not read in full, 2026-12-06)",
+   "url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+   "status": "ok",
+   "decision": "D-75",
+   "video": "001-nvidia",
+   "id": "LIC-CF-0005",
+   "item": "Thumbnail background R2: view from a skyscraper's rooftop at sunrise, a city below with a glass tower, a domed capitol and a red pagoda (no text, no logo, no person), cropped 16:9",
+   "checked": "2026-12-07",
+   "notes": "system/remotion/public/thumb/gen/rise_dawn_flux1schnell.jpg; thumbnail option R2, 1 of 3 generations kept (Franco 2026-12-07: Huang smiling with a graphics card on top of a tower, 'the rise of Nvidia'); Huang, card, mark and words placed in code"
+  },
+  {
+   "kind": "image",
+   "source": "Cloudflare Workers AI, model @cf/black-forest-labs/flux-1-schnell (account connected through the session proxy)",
+   "licence": "FLUX.1 [schnell] weights: Apache-2.0 (commercial use allowed); Workers AI model terms link: https://bfl.ai/legal/terms-of-service (not read in full, 2026-12-06)",
+   "url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+   "status": "ok",
+   "decision": "D-75",
+   "video": "001-nvidia",
+   "id": "LIC-CF-0006",
+   "item": "Thumbnail background R3: view from a skyscraper's rooftop above the clouds, a green sun, a capitol and a pagoda far below (no text, no logo, no person), cropped 16:9",
+   "checked": "2026-12-07",
+   "notes": "system/remotion/public/thumb/gen/rise_clouds_flux1schnell.jpg; thumbnail option R3, 1 of 3 generations kept (Franco 2026-12-07: Huang smiling with a graphics card on top of a tower, 'the rise of Nvidia'); Huang, card, mark and words placed in code"
   }
  ]
 }
