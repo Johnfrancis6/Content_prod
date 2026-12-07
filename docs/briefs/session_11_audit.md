@@ -1,7 +1,7 @@
 # Session 11 — Full audit of the Whose Dime pipeline (report only)
 
 ## Read first
-`CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-81; D-81 sets the rules of this audit), `docs/system/overview.md`, the 10 stage cards in `docs/system/stages/`, `docs/system/evaluation.md`, `orchestration.md`, `formats.md`, `docs/bible.md` (Franco's French version wins) and `docs/system/bible.en.md`. Talk to Franco **in French**; write audit files in English.
+`CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-82; D-81 and D-82 set the rules of this audit), `docs/system/overview.md`, the 10 stage cards in `docs/system/stages/`, `docs/system/evaluation.md`, `orchestration.md`, `formats.md`, `docs/bible.md` (Franco's French version wins) and `docs/system/bible.en.md`. Talk to Franco **in French**; write audit files in English.
 
 ## Goal
 The system made one video, 001-nvidia (published 2026-12-06, https://youtu.be/wxtdeFH8ETw, D-80). Before video 002, Franco wants a complete, evidence-based review: what slows production down, what is useless, incoherent or overloaded, and what limits the quality and the creativity of the content. The audit **observes and proposes; it changes nothing** in the system (D-81).
@@ -48,8 +48,19 @@ Each finding: **evidence** (file, commit, measurement or D-xx), **measured / ass
 - **Report only**: no change to the system, code, skills or bible. Proposals go to L5 for Franco to decide.
 - **Hook = live workshop**: before producing anything, the session explains in French what it wants to set up (concept, why it holds the viewer, what is seen and heard second by second, how it matches title and thumbnail). Franco validates or adds. One concept at a time; nothing is drawn or written in full before his OK.
 - **Thumbnails**: before any generation request (Cloudflare or other tool), tell Franco what will appear (composition, people, objects, text, logos, colours) and wait for his OK.
-- **Relay**: when the context window is about **27 % used**, stop starting new work, write a handover (`docs/audit/HANDOVER.md`: done, findings so far, next step, open questions) and a ready-to-paste prompt for the next session, commit, push, and tell Franco. **Franco opens the next session himself**; do not call `create_session`.
+- **Relay**: when the context window is about **27 % used**, stop starting new work, write a handover (`docs/audit/HANDOVER.md`: done, findings so far, next step, open questions, the exact prompt for the next worker), commit, push. Relays and lot changes are **automatic** (D-82, see "Automatic chain" below).
 - No target time per video is fixed yet: the audit proposes realistic targets from its measurements, and Franco decides.
+
+## Automatic chain (D-82): coordinator + workers
+A session cannot start sessions beyond a lineage depth of 8 (measured 2026-12-06), and a 27 % relay needs ≈ 10 sessions in all, so the audit runs as **one coordinator and short-lived workers**, never as a chain of sessions opening each other.
+- **The session Franco opens is the coordinator.** It does no audit work itself. It reads this brief, starts worker 1 with `create_session` (same repository, `source_revision` and `outcome_branch` = `claude/zealous-hopper-deag6z`, prompt: "You are an audit worker of session 11. Read CLAUDE.md, docs/briefs/session_11_audit.md and docs/audit/HANDOVER.md if it exists, then do the next step it names. Talk to Franco in French."), then ends its turn and waits.
+- **A worker** does the work, and at 27 % context or at the end of a lot it writes `docs/audit/HANDOVER.md`, commits, pushes, then sends **one message to `@parent`** (`send_message`): `RELAY` or `LOT Lx DONE`, the commit, the next step, and any question for Franco. Then it stops. Workers never call `create_session`.
+- **On each message** the coordinator checks the commit is on the branch, writes one line in `docs/audit/LOG.md` (time, worker session id, lot, commit), tells Franco in French in 3 lines what was done, and starts the next worker with the same prompt. If a worker's turn fails or it stays silent for more than 2 h, the coordinator reads its transcript (`list_events`), writes the handover from it if needed and starts a new worker.
+- **Lots follow each other without waiting for Franco's approval** (D-82). Franco can stop or redirect the chain at any time by writing to the coordinator.
+- **Exceptions where the chain waits for Franco**: the live hook workshop (L4: the worker talks to Franco in its own session and waits for each validation; the coordinator tells Franco which session to open), and any thumbnail generation (description first, Franco's OK). A worker that needs Franco puts `WAITING FRANCO: <question>` in its message; the coordinator relays the question and does not start another worker meanwhile.
+- If `create_session` is refused, the coordinator says so to Franco with the ready-to-paste worker prompt, so he can open it himself.
+- If the coordinator itself reaches 27 % context, it writes `docs/audit/COORDINATOR.md` (state of the chain, running worker id) and starts its own successor coordinator, then stops.
+- The chain ends after L5: the coordinator sends Franco the L5 summary and the list of decisions to take.
 
 ## Out of scope (→ open points in STATE)
 Fixing anything; producing video 002; changing the live thumbnail or title on YouTube; new sound or music searches.
@@ -58,4 +69,4 @@ Fixing anything; producing video 002; changing the live thumbnail or title on Yo
 Branch `claude/zealous-hopper-deag6z`; `git pull --rebase` before each push (parallel sessions write to `docs/STATE.md`; keep audit work in `docs/audit/`). 4 CPU, no GPU, ≈ 15 GB RAM (an ffmpeg `trim` over the full video ran out of memory: cut by segment with `-ss/-t`). rclone must be re-downloaded into the scratchpad. Third-party content keeps its source and licence.
 
 ## Deliver, then stop
-Each lot: its file, a short French summary for Franco (≤ 10 lines + one summary image in French), a line in `docs/STATE.md`, commit and push; then stop and wait for Franco's approval before the next lot. After L5: Franco decides which proposals become decisions.
+Each lot: its file, a short French summary for Franco (≤ 10 lines + one summary image in French), a line in `docs/STATE.md`, commit and push; the chain then goes on to the next lot (D-82). After L5 the chain stops: Franco decides which proposals become decisions.
