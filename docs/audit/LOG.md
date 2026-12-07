@@ -13,3 +13,4 @@ Kept by the coordinator session (`session_01Cw13LfHqURVSgQPbbqEcBU`). One line p
 | 2026-12-07 20:52 | session_01Cw13LddUN5um4fMVkQfw8W | L3 | dae68f0 (start) | Worker 4 started: L3 art direction |
 | 2026-12-07 20:57 | session_01Cw13LddUN5um4fMVkQfw8W | L3 | 6b6ba95 | LOT L3 DONE (L3 file, contact sheets, close-ups, French summary image, STATE line) |
 | 2026-12-07 20:57 | session_01Cw13Le8bpZUiTmpxJeyvFT | L4 | 6b6ba95 (start) | Worker 5 started: L4 packaging + live hook workshop (needs Franco in that session) |
+| 2026-12-07 20:59 | session_01Cw13Le8bpZUiTmpxJeyvFT | L4 | aa25165 | WAITING FRANCO: live hook workshop (concept 1 explained in the worker session); chain paused |
