@@ -8,12 +8,11 @@ Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of
   - **U2 Pipeline v2: done (2026-12-08)** — 5 blocks A–E, gates G1–G4 in overview, orchestration and all 10 cards; one generic prompt `docs/system/block_prompt.md`; hook workshop (Franco owns the hook), promise sentence first, breather after the first bet; code accepts `--gate G1…G4`.
   - **U3 Evaluation v2: done (2026-12-08)** — 57 → 34 rows (9 gate, 16 lint, 6 eye and ear, 2 audience, SY1); one independent judge row (PU4); MO1 a tool; P8, S7 computed; `--gate` refuses a missing `facts.json` and open blocking notes. Evidence `docs/upgrade/U3.md`.
   - **U4 Look and camera: done, gate U4 approved by Franco (2026-12-08)** — look v2 (Lamp floor, narration bubble hook + key lines, deformation pass, shot vocabulary with `snap-zoom`), FR1 safe-area/overlap check; proof `reviews/gate_U4_proof.mp4` in Drive. Evidence `docs/upgrade/U4.md`.
-  - **U5 Characters and sound kit: waiting for Franco at gate U5** — 4 model sheets v3, sound kit (26 files, listening file in Drive `channel/sound_kit/`), rules in bible §6–§7 and cards 04/09. Evidence `docs/upgrade/U5.md`.
+  - **U5 Characters and sound kit: done, gate U5 passed (D-86)** — sheets v3 and sound kit approved (A default, B alternate), « ≤ 3 sounds at once » replaces D-73. **Video 001 is not redone**: look v2, rig v3, sheets and kit apply from 002. Evidence `docs/upgrade/U5.md`.
   - Next: U6 Packaging, U7 Closeout (**gate U7**: Franco says "go 002").
 - `docs/next_video_improvements.md` (D-83) lists what 002 must change that is not yet in the system.
 
 ## Open points
-- **D-73** ("3 SFX types per video" → "≤ 3 sounds at once"): ask Franco at gate U5.
 - **PU5 for 001**: Franco reads "average percentage viewed" on day 7 (2026-12-13). Analytics screenshots: later (D-84 Q16).
 - 001 clearance: ElevenLabs voices still `to_check` (warn, not fail).
 - D-84 rules not yet in the system files: Q6 (contrast/bet titles) → U6; Q15 (AI box unticked, Franco's choice) → U6.

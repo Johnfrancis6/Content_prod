@@ -10,6 +10,7 @@
     "updated": {"$ref": "common.schema.json#/$defs/date"},
     "drive_folder": {"type": "string"},
     "rules": {"type": "string"},
+    "approved": {"type": "string"},
     "listening_file": {"type": "object", "required": ["file", "sha256"], "additionalProperties": false,
       "properties": {"file": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "order": {"type": "array", "items": {"type": "string"}}}},
     "sounds": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["code", "role", "file", "sha256", "licence", "status"], "additionalProperties": false,

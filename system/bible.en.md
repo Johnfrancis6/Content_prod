@@ -95,6 +95,7 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 - **Spotting by dramatic moment** (at the spotting session): 1–3 spot effects per scene, on the moments that carry the story (a door, a stamp, a cup set down in silence), never a sound on every gesture.
 - **Ambience in every scene** (room tone or atmos, from the kit); a bed removed at a note is replaced in the same round, never left empty.
 - **Music by scene turn**: 6–8 cues for a 10–12 min video; a cue starts, stops or swells on a turn of the story (a bet, a verdict, a reveal), never as one bed under the whole video; it stops or swells at verdicts.
+- **[decided D-86, replaces D-73 as a system rule]** **≤ 3 sounds at once** (spot effects, ambience and music counted together, the voice apart); D-73's "3 SFX types" stays 001's own choice.
 - **2–4 voice-free moments ≥ 3 s** per video (with D-40 and D-53 below): ambience and the picture carry them.
 - **[decided D-33]** A shortlist of 3–5 tracks is allowed from the story lock (V1/G1); placement and mixing come after picture lock.
 - **[decided D-40]** **Moments of silence**: no voice, only the background sound (ambience, atmos) is heard; the picture carries the moment.
@@ -169,7 +170,7 @@ New and edited text uses the standard term; the house name is kept only where no
 | **CTR**, **impressions**, **average view duration**, **retention curve** | YouTube Analytics measures (day 7 and after) | "day-7 figures" |
 
 ## Bible log
-- 2026-12-08 — v2.2 (session 12, U5): §6 characters on screen (Q11, model sheet v3); §7 sound sources (Q8), channel sound kit, dime signature, spotting by dramatic moment, ambience in every scene, music by scene turn, voice-free moments.
+- 2026-12-08 — v2.2 (session 12, U5): §6 characters on screen (Q11, model sheet v3); §7 sound sources (Q8), channel sound kit (approved at gate U5, D-86), ≤ 3 sounds at once (D-86), dime signature, spotting by dramatic moment, ambience in every scene, music by scene turn, voice-free moments.
 - 2026-12-08 — v2.1 (lot U2): hook workshop, Franco owns the hook (D-84 Q4, §4); promise sentence first (Q1, §4); date card and breather after the first bet from 002 (Q5, §7); pipeline v2 with gates G1–G4 (Q1, §11).
 - 2026-12-08 — v2.0: English bible becomes the single source (D-84 Q13); every rule of the French v1.7 merged (trace `docs/upgrade/U1_bible_trace.md`); glossary §12 (L5 §6); speaking rate 160 wpm (D-56) recorded in §4.
 - 2026-12-08 — look v2 (D-84 Q9, Q10, Q12): Lamp floor, narration bubble hook + key lines, deformation pass, shot vocabulary (§6).
