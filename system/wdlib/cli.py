@@ -2,7 +2,7 @@
 
   wd-validate schema FILE…                 check files against their schema (kind from the file name, or --kind)
   wd-validate convert VIDEO_DIR            script.md -> script.json (refuses on any error; S1 fact check included)
-  wd-validate video VIDEO_DIR [--gate G]   schemas + links + blocking criteria; --gate 01…10|V1…V3b makes them fatal
+  wd-validate video VIDEO_DIR [--gate G]   schemas + links + blocking criteria; --gate 01…10|G1…G4 (V1…V3b for 001) makes them fatal
                          [--write-evals]   …and record the automatic results in evals.json
   wd-validate record VIDEO_DIR --id ID --value V [--method judge|franco|auto] [--version …] [--evidence …] [--note …]
   wd-validate scorecard VIDEO_DIR          write views/scorecard.md

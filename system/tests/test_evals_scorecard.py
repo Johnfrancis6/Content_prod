@@ -53,8 +53,8 @@ class ScorecardTests(unittest.TestCase):
         self.assertEqual(lines[1].split(), ["Stage", "criteria", "pass", "below", "worst", "item"])
         self.assertEqual(lines[2].split()[:5], ["01", "Research", "6", "5", "0"])
         script = next(l for l in lines if l.startswith("05 Script"))
-        self.assertEqual(script.split()[2:5], ["6", "5", "1"])
-        self.assertTrue(script.endswith("S5 mean sentence 23 words (≤ 20)"))
+        self.assertEqual(script.split()[2:5], ["7", "5", "1"])  # S7 hook workshop added by lot U2 (no result yet)
+        self.assertIn("S5 mean sentence 23 words (≤ 20)", script)  # followed by "(1 not measured)" since S7
         self.assertIn("Franco scores: V1 4·4  V2 4  V3a 3  V3b 4", text)
         self.assertIn("Judge vs Franco gap: 0.5", text)
         self.assertIn("System: Franco 5h40 (target ≤ 6h) · 3/4 gates first pass · 4 days brief→upload", text)

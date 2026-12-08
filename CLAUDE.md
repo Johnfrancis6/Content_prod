@@ -6,7 +6,7 @@ This repo holds the design of its new production system (D-27): a chain of AI ag
 ## Read next, in this order
 1. `docs/STATE.md`: where we are, what is open, what to do now.
 2. `docs/DECISIONS.md`: Franco's decisions (D-01…), which **override every other file**. System rules only; Franco's picks for one video live in `videos/<id>/notes.json` (`stage: "franco_pick"`, D-84 Q3).
-3. `docs/system/overview.md`, then the stage card you work on in `docs/system/stages/`. Also `formats.md`, `orchestration.md` and `evaluation.md` as needed.
+3. `docs/system/overview.md` (pipeline v2: blocks A–E, gates G1–G4, D-84 Q1), then the stage card you work on in `docs/system/stages/`. **A production session of a video (block A–E) follows `docs/system/block_prompt.md`.** Also `formats.md`, `orchestration.md` and `evaluation.md` as needed.
 4. `docs/system/bible.en.md`: the channel bible, in English, the **single source** (D-84 Q13; no French version, no French summary). Its glossary (§12) gives the standard production terms to use.
 5. The current session brief in `docs/briefs/`.
 6. History only: `docs/archive/` (phases 0–4, studio research, French bible v1.7, the full STATE log to 2026-12-08), `docs/cleanup/register.md`, `inputs/` (the original stage briefs).

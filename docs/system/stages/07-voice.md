@@ -1,8 +1,8 @@
-# 07 Voice → V2
-**Owner**: A4 (`wd-sound`) · **Franco**: listens at V2 (no Colab: measured 2026-12-06, session 07) · **Gate**: ✋ V2 · **Practice**: P9 (voice first, then picture)
+# 07 Voice (first stage of block C)
+**Block**: C (runs first, in the background; stage 06 builds the animatic on its timing) · **Gate**: ◆ G2 voice lock (Franco hears the voice inside the full animatic) · **Owner**: A4 (`wd-sound`) · **Franco**: no Colab (measured 2026-12-06, session 07) · **Practice**: P9 (voice first, then picture)
 
 ## Goal
-Generate the final voice, line by line, from the locked script, then assemble it into timed blocks (D-07). Blocks are timed; words are not (no forced alignment).
+Generate the final voice, line by line, from the script locked at G1, then assemble it into timed blocks (D-07). Blocks are timed; words are not (no forced alignment).
 
 ## Inputs
 `script.json` (locked) · `cast.json` (voice section, reference clips) · `channel/lexicon.tsv` · `channel/narrator/`.
@@ -18,17 +18,17 @@ Generate the final voice, line by line, from the locked script, then assemble it
 - ffmpeg with `loudnorm` / `ebur128` (measured available on 2026-12-04).
 
 ## Prohibited
-- Generating before V1.
+- Generating before G1.
 - Using a voice that is not in the licence register.
 - Forced alignment or word timing beyond the keywords (D-07).
 
 ## On failure
 - A failed line is regenerated alone (new take or new seed).
-- After 3 failures, A4 proposes a rewording to A2.
+- After 3 failures, A4 proposes a rewording to A2 (a hook line goes back to Franco, D-84 Q4).
 - A stopped run resumes where it stopped (`--resume`).
 
-## V2: what Franco sees and decides
-The full voice, block by block, with the flagged lines first. Outcome: audio is **locked**.
+## G2: what Franco hears and decides
+The full voice **inside the full animatic** (stage 06), with the flagged lines listed first. Outcome: audio is **locked**.
 
 ## Evaluation
 | ID | Criterion | Threshold | Method |
@@ -36,5 +36,5 @@ The full voice, block by block, with the flagged lines first. Outcome: audio is 
 | VO1 | Text accuracy: Whisper word error rate per line | ≤ 3 % (starting guess) | auto (`lines.json` > `wer`, canonical words, `final_voice.py`) — line regenerated if above; value = share of lines at or under |
 | VO2 | Voice level per block | −16 LUFS ± 1 | auto (ffmpeg `ebur128`) |
 | VO3 | Retakes: lines that needed more than 1 take | ≤ 10 % (starting guess) | auto (`lines.json` > `retake`: the first seed's take did not pass VO1; 2–3 takes per line are made by design) |
-| VO4 | Performance: tone matches the tagged tone; no audible artefacts | Franco ≥ 4 / 5; ≤ 5 lines flagged | Franco at V2 |
+| VO4 | Performance: tone matches the tagged tone; no audible artefacts | Franco ≥ 4 / 5; ≤ 5 lines flagged | Franco at G2 |
 | VO5 | Throughput: full voice of a 12-min video | ≤ 4 h of CPU compute in one session (starting guess; was 1 Colab session) | auto (`lines.json` > `throughput`: every take made, compute vs audio) |

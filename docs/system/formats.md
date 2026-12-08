@@ -233,8 +233,8 @@ The table read and the story reel live on Drive (scratch voices, never published
 
 ## Producer files
 ```json
-{"video": "001-example", "stage": "V1_pending", "locks": {"facts": 3, "script": null, "audio": null, "picture": null, "mix": null},
- "waiting_for": "Franco: V1", "blocked": [], "open_notes": {"blocking": 0, "major": 1}, "updated": "2026-12-09T10:12:00Z"}
+{"video": "001-example", "stage": "G1_pending", "locks": {"facts": 3, "script": null, "audio": null, "picture": null, "mix": null},
+ "waiting_for": "Franco: G1", "blocked": [], "open_notes": {"blocking": 0, "major": 1}, "updated": "2026-12-09T10:12:00Z"}
 ```
 - `validations.json`: `[{gate, date, verdict, versions, franco_notes, notes_decided, scores}]`.
 - `media.json`: `[{path, sha256, drive_id, added, by}]`.

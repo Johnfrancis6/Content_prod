@@ -125,7 +125,7 @@ def _dupes(items, where, report, key="id"):
 
 
 def validate_video(folder, gate=None):
-    """Validate one videos/NNN-slug folder. gate (01…10, V1…V3b) makes blocking criteria up to that stage fatal."""
+    """Validate one videos/NNN-slug folder. gate (01…10, G1…G4; V1…V3b for 001) makes blocking criteria up to that stage fatal."""
     folder = Path(folder)
     report = Report(folder)
     name = folder.name

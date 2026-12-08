@@ -7,7 +7,7 @@
   "additionalProperties": false,
   "properties": {
     "video": {"$ref": "common.schema.json#/$defs/videoId"},
-    "stage": {"type": "string", "pattern": "^(0[0-9]|10|V1|V2|V3a|V3b)(_[a-z_]+)?$|^published$", "description": "e.g. 01_running, V1_pending, published"},
+    "stage": {"type": "string", "pattern": "^(0[0-9]|10|G[1-4]|V1|V2|V3a|V3b|block_[A-E])(_[a-z_]+)?$|^published$", "description": "e.g. block_B_running, G1_pending, published (V1…V3b: pipeline v1, 001)"},
     "locks": {"type": "object", "required": ["facts", "script", "audio", "picture", "mix"], "additionalProperties": false,
       "properties": {"facts": {"type": ["integer", "null"], "minimum": 1}, "script": {"type": ["integer", "null"], "minimum": 1},
         "audio": {"type": ["integer", "null"], "minimum": 1}, "picture": {"type": ["integer", "null"], "minimum": 1}, "mix": {"type": ["integer", "null"], "minimum": 1}}},

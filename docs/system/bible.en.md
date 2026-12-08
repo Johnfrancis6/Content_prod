@@ -1,4 +1,4 @@
-# Whose Dime channel bible — v2.0 (2026-12-08; living document, D-20)
+# Whose Dime channel bible — v2.1 (2026-12-08; living document, D-20)
 **Single source (D-84 Q13).** This English bible is the only channel bible: there is no French version and no French summary. The former French bible v1.7 is archived in `docs/archive/bible_fr_v1.7.md`; every one of its rules is carried here (trace: `docs/upgrade/U1_bible_trace.md`). `system/bible.en.md` is an exact copy, checked by `wd-ci`. Franco's decisions (`docs/DECISIONS.md`) override this file.
 **Principle (D-20)**: the bible sets the **rules** (sources, prohibitions, YouTube policy, narrator). Its lists and banks are **starting points**, not templates: style, components and wording change from one video to the next, following the story, and the bible is adjusted over time.
 Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over time (D-20) · **[to define]** on a coming video. Standard production terms are used throughout (glossary §12).
@@ -34,6 +34,8 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 - **Write for the ear**: the video must make sense without the picture. One figure per sentence, made concrete ("enough to pay every teacher in Ohio for a year").
 - **[to define]** Sentence length and figure budget per video. Speaking rate: **[decided D-56]** narrator at 160 words per minute (set by A4, D-52).
 - **Hook** (first 30–40 s; a **cold open** when it starts inside a scene): the **hook payoff** (inciting moment, the first surprising fact) before 15 s; full hook in ≤ 40 s; no greeting; a different hook type each video; it keeps the **promise** of the title and thumbnail (**packaging** = title + thumbnail + hook as one promise).
+- **[decided D-84 Q4] Franco owns the hook, in every detail.** It is made in a **hook workshop** before any hook line is written or drawn: the team presents its intentions (concept, why it holds, second by second, match with the promise sentence, title and thumbnail) → Franco decides and retouches → only then writing and drawing (card 05). Starting defaults: contrast and open loop in the first 5 s, straight into the first event, no opening on a date.
+- **[decided D-84 Q1] The promise sentence comes first**: one sentence written at the start of the plan; title, thumbnail and first 5 s derive from it (card 03).
 - **Re-hooks** (pattern interrupts): one every 60–90 s (a new question, a twist, a reveal, a change of point of view).
 - **The central question** is set up in the hook as an **open loop**, fed by the re-hooks and resolved at the end (the **payoff**). The answer may be a surprise.
 - **Dialogue** **[decided D-19]**: 10–25 % of running time, adjustable to the story. It is given to **archetypes** (the founder, the banker, the retiree whose pension fund paid…), carries no sourced figure, and every reconstructed scene is flagged on screen.
@@ -89,7 +91,7 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 - **[starting point]** Music: YouTube Audio Library, "attribution not required", chosen for each story; the same track is never the main one two videos in a row.
 - **[decided D-33]** A shortlist of 3–5 tracks is allowed from the story lock (V1/G1); placement and mixing come after picture lock.
 - **[decided D-40]** **Moments of silence**: no voice, only the background sound (ambience, atmos) is heard; the picture carries the moment.
-- **[decided D-53]** **Calm ambience breathers**: from time to time the script leaves short moments without voice where a light, calm ambient sound is heard (for example a journey, a short silence, arriving somewhere). They are marked in `script.md` (`> silence:` and `> sound:`) and mixed at stage 09.
+- **[decided D-53]** **Calm ambience breathers**: from time to time the script leaves short moments without voice where a light, calm ambient sound is heard (for example a journey, a short silence, arriving somewhere). They are marked in `script.md` (`> silence:` and `> sound:`) and mixed at stage 09. **[decided D-84 Q5]** From 002 on, the date card and the first calm breather come **after the first bet** (the first event that sets the stakes), never inside the hook; 001 stays as published.
 - **[decided D-53, D-54]** **Hook digital noise**: it follows the writing (one light grain per word, plus a breath as the bubble opens); light, under the voice, never a trailer effect; synthesized by the channel or taken from a library listed in the licence register.
 - **Levels**: voice around −16 LUFS; final mix −14 LUFS integrated, true peak < −1 dBTP. The mix is delivered as **stems** (dialogue, music, effects).
 
@@ -126,7 +128,8 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 
 ## 11. Method (D-23, studio practice)
 - Franco is the **showrunner**; the orchestrator is the **producer**, who tracks.
-- Heavy pre-production before anything is made: plan, casting, colour script, sheets, **table read**, two-round **animatic** (story reel).
+- Heavy pre-production before anything is made: promise, plan, hook workshop, casting, colour script, sheets, then the **animatic** (story reel) on the final voice; the **table read** is optional.
+- **[decided D-84 Q1] Pipeline v2**: 5 blocks A–E, 6–8 sessions, 4 gates where Franco watches, hears or reads the real thing and gives one score and one sentence: **G1 story lock** · **G2 voice lock** (full animatic with voice) · **G3 picture lock + final mix approval** · **G4 packaging** (`docs/system/overview.md`, `block_prompt.md`).
 - **Braintrust** (house name for a **story notes session**): an independent critical read that describes problems without imposing fixes.
 - Legal review (**clearance**) starts at the animatic, then a final check.
 - Every note is tracked until it is closed (`notes.json`); picture is locked before sound.
@@ -147,7 +150,7 @@ New and edited text uses the standard term; the house name is kept only where no
 | **table read** | the whole script read aloud with working voices | — |
 | **story notes session** | independent critical read | house name "Braintrust", kept |
 | **spotting session** / **cue sheet** | placing sound and music on picture | "spotting list" |
-| **story lock · voice lock · picture lock · final mix approval** | Franco's gates (old V1 · V2 · V3a · V3b; G1–G4 in pipeline v2) | — |
+| **story lock · voice lock · picture lock · final mix approval · packaging** | Franco's gates in pipeline v2: G1 story lock · G2 voice lock · G3 picture lock + final mix approval · G4 packaging (001 used V1 · V2 · V3a · V3b) | — |
 | **packaging** / **promise** | title + thumbnail + hook as one promise | — |
 | **clearance** / legal review | rights and policy check before publishing | — |
 | **lower third** / **name super** | a caption card naming a character or person | "name tag", "sticker" caption |
@@ -159,6 +162,7 @@ New and edited text uses the standard term; the house name is kept only where no
 | **CTR**, **impressions**, **average view duration**, **retention curve** | YouTube Analytics measures (day 7 and after) | "day-7 figures" |
 
 ## Bible log
+- 2026-12-08 — v2.1 (lot U2): hook workshop, Franco owns the hook (D-84 Q4, §4); promise sentence first (Q1, §4); date card and breather after the first bet from 002 (Q5, §7); pipeline v2 with gates G1–G4 (Q1, §11).
 - 2026-12-08 — v2.0: English bible becomes the single source (D-84 Q13); every rule of the French v1.7 merged (trace `docs/upgrade/U1_bible_trace.md`); glossary §12 (L5 §6); speaking rate 160 wpm (D-56) recorded in §4.
 - 2026-12-05 — v1.7: needed logos drawn and placed in code; hook as animated company scenes, narration text only at the bottom (D-55, §6, §9).
 - 2026-12-05 — v1.6: every text that shows speech in a slightly deformed bubble, white fill, black text; hook written word by word with the voice, digital grain per word; rate judged too fast (D-54, §6, §7).

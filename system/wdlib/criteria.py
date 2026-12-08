@@ -5,10 +5,12 @@ from functools import lru_cache
 from .paths import EVALUATION_MD, STAGE_CARDS
 
 STAGE_NAMES = {"01": "01 Research", "02": "02 Fact-check", "03": "03 Plan & art", "04": "04 Casting",
-               "05": "05 Script", "06": "06 Table read/V1", "07": "07 Voice", "08": "08 Picture",
+               "05": "05 Script", "06": "06 Animatic/G2", "07": "07 Voice", "08": "08 Picture",
                "09": "09 Sound & mix", "10": "10 Publish", "SY": "System"}
-# Gates map onto the stage that ends with them (overview.md > Pipeline and gates).
-GATE_STAGE = {"V1": "06", "V2": "07", "V3a": "08", "V3b": "09"}
+# Gates map onto the stage that ends with them (overview.md > Pipeline v2 and gates).
+# G1–G4: pipeline v2 (D-84 Q1, from 002). V1–V3b: pipeline v1, kept for 001-nvidia.
+GATE_STAGE = {"G1": "05", "G2": "07", "G3": "09", "G4": "10",
+              "V1": "06", "V2": "07", "V3a": "08", "V3b": "09"}
 RE_ROW = re.compile(r"^\| *([A-Z]{1,2}[0-9]+[a-z]?) *\| *(.+?) *\| *(.+?) *\| *(.+?) *\|$")
 
 
@@ -46,12 +48,12 @@ def blocking_ids():
 
 
 def stage_of(gate_or_stage):
-    """'V1' -> '06', '05' -> '05', '5' -> '05'."""
+    """'G1' -> '05', 'V1' -> '06', '05' -> '05', '5' -> '05'."""
     if gate_or_stage in GATE_STAGE:
         return GATE_STAGE[gate_or_stage]
     if gate_or_stage.isdigit():
         return f"{int(gate_or_stage):02d}"
-    raise ValueError(f"unknown gate or stage '{gate_or_stage}' (use 01…10 or V1, V2, V3a, V3b)")
+    raise ValueError(f"unknown gate or stage '{gate_or_stage}' (use 01…10, G1…G4, or V1, V2, V3a, V3b for 001)")
 
 
 def parse_threshold(text):

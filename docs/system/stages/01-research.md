@@ -1,5 +1,5 @@
 # 01 Research
-**Owner**: A1 (`wd-research`) · **Feeds**: 02, 03 · **Practice**: P10 (primary sources, public source sheet)
+**Block**: A (research + fact-check, 1 session) · **Gate**: automatic facts gate (R1, R2, K1), then block B · **Owner**: A1 (`wd-research`) · **Feeds**: 02, 03 · **Practice**: P10 (primary sources, public source sheet)
 
 ## Goal
 Build the video's fact base and story dossier: timeline, actors, key figures (growth, money flows when they matter), turning points, disputed points, and a documented answer to the video's central question from the brief ("unknown" is a valid answer).

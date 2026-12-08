@@ -11,7 +11,7 @@ The system is new and built from scratch (D-27). It is a chain of AI agents, and
 ## Principles
 1. **Franco is the showrunner** and has the last word on every creative choice. Agents propose, flag problems and build.
 2. **The producer (orchestrator) tracks; it never creates.** It owns state, versions, notes and gates.
-3. **Pre-production is heavy; production is frozen.** Everything that is cheap to change (plan, script, casting, colour script, story reel) loops before V1. After V1, the system only builds.
+3. **Pre-production is heavy; production is frozen.** Everything that is cheap to change (promise, plan, hook, script, casting) loops before G1; the animatic and the voice loop before G2. After G2, the system only builds.
 4. **One file, one owner.** Every exchanged file is checked against its schema before handoff.
 5. **Checks are independent of the authors**: fact-check, Braintrust and legal review run in separate sessions.
 6. **Blocking rigour applies to facts and technique only; creation stays free** (phase-0 lesson; D-34). Quality scores inform and calibrate the system; they never block a gate.
@@ -34,25 +34,35 @@ The system is new and built from scratch (D-27). It is a chain of AI agents, and
 
 Studio practices P1–P14 (research of 2026-12-04, sources listed) are in `docs/archive/research_studio_practices.md`.
 
-## Pipeline and gates
+## Pipeline v2 and gates (decided D-84 Q1, 2026-12-08)
+The 10 stages and their cards stay (each agent keeps its role); stages are grouped into **5 blocks A–E**, one work session (sometimes two) per block, and **4 Franco gates G1–G4**. At each gate Franco watches, hears or reads **the real thing** (never a summary image alone), then gives **one score (1–5) and one sentence**; the session records them in `validations.json`. Target for 002: 6–8 sessions, ≈ 12–16 h (assumed, L5 §4; measured on 001: 22 sessions, ≈ 44 h).
 ```
-Franco: brief (subject + angle, 5 lines)
- 01 Research ──► 02 Fact-check (independent) ──► facts locked
- 03 Plan + art direction (A2+A3) ──► Braintrust round 1
- 04 Casting: story (A2) · voice briefs (A4) → Franco's ElevenLabs samples · look (A3)
- 05 Script vN ⇄ ear proposals (A4) ⇄ staging notes (A3); automatic fact check on every version
- 06 Table read (A4) + story reel v1→v2 (A3) ──► Braintrust round 2 + early legal review (A5)
-✋ V1  plan, script, cast, colour script, story reel, refused notes  → script + cast LOCKED
- 07 Voice: spoken text → Colab (Franco runs it) → Whisper check → blocks
-    (in parallel: 08 prompt batches → Franco's Gemini images; coded scenes on estimated timing)
-✋ V2  full voice, block by block  → audio LOCKED
- 08 Picture: shots on real timing → render block by block → assembly
-✋ V3a picture + voice  → picture LOCKED, events.json (spotting sheet)
- 09 Sound: SFX, ambience, music on events.json → mix
-✋ V3b final mix
- 10 Final check + clearance + publish package ──► Franco uploads
+Franco: brief (subject + angle, 5 lines)               → videos/NNN-slug/00_brief/brief.md
+[A] 01 Research + 02 Fact-check (independent sub-session)      1 session
+    gate: facts (automatic: R1, R2, K1 blocking)
+[B] 03 Promise sentence → plan + art direction                 1–2 sessions
+    04 Casting of NEW characters only
+    05 Hook workshop WITH Franco (he owns the hook) → script
+ ◆ G1 story lock   Franco reads: promise, hook (already his), script, cast, look choice
+[C] 07 Voice (final, from the locked script)                    1–2 sessions
+    06 Animatic (story reel) on the real voice timing + story notes session + early clearance
+ ◆ G2 voice lock   Franco watches the animatic IN FULL with the voice
+[D] 08 Picture (shot vocabulary, sets, characters) → internal picture lock → events.json
+    09 Sound on the channel sound kit, music by scene turn, mix (with Franco, D-63)   1–2 sessions
+ ◆ G3 picture lock + final mix approval   Franco watches the final cut, one note list
+[E] 10 Clearance + packaging (title and 2–3 thumbnails from the promise) + publish package   1 session
+ ◆ G4 packaging    Franco picks title + thumbnail (PU4, judged independently, shown first)
+After: day 7 — PU5, CTR, retention (Franco's screenshots, later: D-84 Q16)
 ```
-The gates are Franco's three validations (D-04): script = V1, audio = V2, production = V3a + V3b. The subject and angle are inputs, not a gate.
+| Gate | Locks | Old gate (001) | Stage it closes (`--gate`) |
+|---|---|---|---|
+| G1 story lock | promise, plan, hook, script, cast, look | V1 (moved before the animatic) | 05 |
+| G2 voice lock | voice, animatic | V2 (+ the animatic part of V1) | 07 |
+| G3 picture lock + final mix approval | picture and sound | V3a + V3b | 09 |
+| G4 packaging | title, thumbnail, description | new | 10 |
+
+The three human validations of D-04 (script, audio, production) are G1, G2 and G3; G4 adds the packaging. Franco is also asked **inside** a block, without a gate, in three places only: the brief (A), the hook workshop and the voice samples of new characters (B), the music shortlist (D, D-63). Any image or thumbnail **generation** is described to him first and waits for his OK (D-84 Q7).
+How a block session starts, works and hands off: `block_prompt.md`. Triggers and failures: `orchestration.md`.
 
 ## Where files live (D-17, D-25)
 - **Git** (this repo): all text (JSON, Markdown, TSV) and code. Each video has a folder `videos/NNN-slug/`.
@@ -60,15 +70,10 @@ The gates are Franco's three validations (D-04): script = V1, audio = V2, produc
 - **The link between the two**: `media.json` in Git, which records the path, sha256, Drive id and date of every heavy file.
 - File tree and naming rules: `formats.md`.
 
-## Sessions (D-29, D-32)
-1. Cleanup & coherence (this one) → 2. Restructuring (repo and system skeleton) → 3. **Visual style session**, before the first video (D-32) → 4. One session per stage, starting with 01 Research, then 02, and so on.
-Feasibility probes run in parallel (phase-4 tests, D-29, D-31):
-
-| Probe | Pass if | Fallback |
-|---|---|---|
-| T1 Voice: ElevenLabs narrator sample → Qwen3-TTS Base 1.7B (ICL) on a free Colab T4 → 2 min of script in 6 tones → blind listening by Franco | Franco tells Qwen from ElevenLabs in ≤ 50 % of pairs, or judges the gap acceptable; words per minute measured; 12 min generated in ≤ 1 Colab session | 0.6B model, then Seed-VC on a TTS voice, then ElevenLabs directly within the paid quota |
-| T2 Drive transfer (rclone) | A 50 MB WAV makes a round trip with the same sha256 in < 2 min | Drive connector for small files; Franco uploads large files by hand |
-| T3 Mixed image block (after the style session) | 20–30 s block in 1080p; Franco score ≥ 4/5; render time extrapolated to 12 min ≤ 1 h | More images and less code, or the reverse |
+## Sessions
+- **Production of a video** (from 002): one session per block A–E, started with the generic prompt in `block_prompt.md`; a brief in `docs/briefs/` only for an exception. Per-video picks go to `videos/<id>/notes.json` as `franco_pick` notes, not to DECISIONS (D-84 Q3).
+- **System sessions** (upgrade, audit): a brief in `docs/briefs/`, handoff at 35 % of context (D-85).
+- History: the build sessions of D-29 / D-32 (cleanup → restructuring → style → one session per stage) and the feasibility probes T1–T3 are done; their record is in `docs/archive/` (pipeline v1, sessions and probes T1–T3: `docs/archive/overview_pipeline_v1.md`).
 
 ## Third-party register (summary; the register in force is `channel/licences.json`, seeded 2026-12-04, which also lists the validator's Python libraries)
 | Item | Source | Licence / terms | Checked |

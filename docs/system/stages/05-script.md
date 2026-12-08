@@ -1,8 +1,19 @@
-# 05 Script
-**Owner**: A2 (`wd-script`); A4 proposes changes for the ear, A3 sends staging notes · **Feeds**: 06, V1 · **Practice**: P4, P10 (about a dozen versions)
+# 05 Script (hook workshop with Franco) → G1
+**Block**: B · **Gate**: ◆ G1 story lock (promise, plan, hook, script, cast, look) · **Owner**: A2 (`wd-script`), **except the hook, which Franco owns** (D-84 Q4); A4 proposes changes for the ear, A3 sends staging notes · **Feeds**: 07, 06 · **Practice**: P4, P10 (about a dozen versions)
 
 ## Goal
 Write the master file `script.md`, write for the ear, and fold in A4's ear proposals and the notes from A3, the Braintrust and legal.
+
+## Hook workshop (decided D-84 Q4: the standing rule; Franco handles the hook himself in every detail)
+The hook (first 30–40 s, bible §4) is made **with Franco, before any hook line is written or drawn**:
+1. **Intentions** — A2 (with A3 for the picture and A4 for the sound) presents, in French: the concept of the hook; why it holds (the contrast, the open loop, the question it plants); a **second-by-second** outline of the first 30–40 s (what is heard, what is seen); how it matches the promise sentence, the title idea and the thumbnail idea (stage 03). Two options at most, with a recommendation.
+2. **Franco decides and retouches** every detail he wants (words, order, images, sounds, timing). Nothing goes on until he says OK; his OK and his changes are recorded as a `franco_pick` note (`stage: "franco_pick"`, topic hook).
+3. **Only then** A2 writes the hook lines (and A3 sketches its frames), exactly as agreed; any later change to a hook line goes back to Franco, including a rewording asked by the voice stage.
+Defaults the intentions start from (D-83 list; Franco may override): contrast and open loop in the first 5 s, the story's key object or ledger on screen, straight into the first event, no opening on a date, no greeting. A2 drafts the body of the script meanwhile.
+
+## Placement rules from 002 (decided D-84 Q5)
+- The **date card** (the "facts up to <date>" limit card) and the **calm breather** (bible §7, D-53) come **after the first bet** — the first event that sets the story's stakes (in 001, the first bet of the ledger) — never inside the hook. Video 001 stays as published (reference only).
+- 2–4 moments where the voice stops ≥ 3 s and picture and sound carry the beat (verdicts, stamp, coin), marked `> silence:` (D-40, D-83 list).
 
 ## Inputs
 `plan.md` · `facts.json` · `cast.json` · bible §3–§5, §8–§9 · `ear_proposals.json` · `notes.json`.
@@ -28,16 +39,18 @@ The `script.md` → `script.json` converter, and the automatic fact check (`wd-v
 ## Done when (blocking)
 - `script.json` converts with no errors.
 - The automatic fact check passes.
-- Ear proposals are decided; disagreements go to Franco after 2 rounds.
+- Ear proposals are decided; disagreements go to Franco at G1 after 2 rounds.
 - All notes addressed to the script are closed or refused.
-- The table read (stage 06) is done.
+- The hook is the one Franco approved (its `franco_pick` note exists and no hook line changed since).
+- Franco has recorded his **G1** verdict in `validations.json` (one score, one sentence): script and cast are **locked**. A table read with scratch voices is optional (the final voice of block C replaces it).
 
 ## Evaluation
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
 | S1 | Fact links: numbers, names and dates without a valid `[F]` / `[C]` | 0 | auto — blocking |
 | S2 | Dialogue share (D-19) | 10–25 % of running time | auto (`script.json` stats: words of every speaker but the narrator ÷ all spoken words, equal to running time at one rate) |
-| S3 | Hook timing, at the rate basis (`wpm_used`) | tipping point ≤ 15 s; hook block ≤ 40 s | auto (tipping point = end of the first line with tone `hook`; hook = blocks `hook: yes`) |
+| S3 | Hook timing, at the rate basis (`wpm_used`) | hook payoff ≤ 15 s; hook block ≤ 40 s | auto (hook payoff = end of the first line with tone `hook`; hook = blocks `hook: yes`) |
 | S4 | Relaunch rhythm: longest stretch without a relaunch line | ≤ 90 s estimated | auto (lines tagged `relaunch`, from 0 s to the end, silences counted) |
 | S5 | Ear: sentences with more than one figure / mean sentence length | 0 / ≤ 20 words (starting guess) | auto (a figure = digits not glued to letters, years excluded) |
+| S7 | Hook workshop (D-84 Q4, added by lot U2): a `franco_pick` note on the hook intentions is dated on or before the first `script.md` version holding hook lines, and no hook line changed after Franco's last OK | yes | auto (`notes.json` + script versions), information only; from 002 |
 | S6 | Story pull: would a viewer with no finance background follow the company's story and want the answer (D-39)? | judge ≥ 3.5 / 5 | judge, rubric J-S |

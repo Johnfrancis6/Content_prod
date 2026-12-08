@@ -1,5 +1,5 @@
 # 02 Fact-check (independent pass)
-**Owner**: `wd-factcheck`, in a separate session that has never seen A1's reasoning · **Feeds**: 01 (corrections), V1 · **Practice**: P11 (checker working from a master document)
+**Block**: A, as an **independent sub-session** (a subagent or separate session started by the block A session) · **Gate**: automatic facts gate · **Owner**: `wd-factcheck`, in a session that has never seen A1's reasoning · **Feeds**: 01 (corrections), G1 · **Practice**: P11 (checker working from a master document)
 
 ## Goal
 Re-verify every **key fact** from its source and look for the source that contradicts it. Key facts are all facts with `risk: sensitive`, plus every fact listed in `central_question`.
@@ -20,8 +20,8 @@ The same as stage 01.
 
 ## Done when (blocking)
 - Every key fact is marked `confirmed`, `corrected` or `contested`.
-- A1 has closed or refused every note; Franco settles refused notes at V1.
-- The producer locks `facts.json` at version N.
+- A1 has closed or refused every note; Franco settles refused notes at G1.
+- The producer locks `facts.json` at version N; this closes block A (automatic gate: R1, R2, K1 pass, no `blocking` note open).
 
 ## Evaluation
 | ID | Criterion | Threshold | Method |

@@ -1,5 +1,5 @@
 # 10 Final check and publish package
-**Owner**: A5 (`wd-publish`) · **Franco**: uploads (A5 never publishes) · **Practice**: P11 (clearance report)
+**Block**: E (1 session) · **Gate**: ◆ G4 packaging: Franco picks the title and the thumbnail, after seeing PU4 judged independently · **Owner**: A5 (`wd-publish`) · **Franco**: uploads (A5 never publishes) · **Practice**: P11 (clearance report)
 
 ## Goal
 Check the finished video against facts, rights and YouTube policy, then hand Franco a complete upload package.
@@ -9,7 +9,7 @@ All of the video's files and renders · `channel/licences.json` · bible §9–�
 
 ## Outputs
 - `07_publish/clearance.json`: one line per check, `pass` / `warn` / `fail`, with evidence.
-- `07_publish/publish.json`: 2–3 titles, thumbnail (text set by code), description with the source sheet, chapters, AI disclosure.
+- `07_publish/publish.json` (title and thumbnail rules: lot U6, D-84 Q6, Q7, Q15): 2–3 titles derived from the promise sentence (stage 03), thumbnail (text set by code), description with the source sheet, chapters, AI disclosure.
 - `07_publish/subtitles.srt`, built from the exact line text and timing.
 - `07_publish/fingerprint.json`, then one line appended to `channel/fingerprints.jsonl`.
 
@@ -30,7 +30,7 @@ All of the video's files and renders · `channel/licences.json` · bible §9–�
 ## Done when (blocking)
 - `clearance.json` has no `fail`.
 - `publish.json` passes its schema.
-- Franco has the package.
+- Franco has recorded his G4 verdict (title and thumbnail picked) and has the package.
 
 ## After upload
 - A correction is made publicly (pinned comment and description) and logged in `channel/errors.jsonl` with the lesson learned, which becomes a trap rule for stage 01.

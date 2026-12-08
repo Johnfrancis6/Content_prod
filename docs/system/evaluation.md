@@ -17,7 +17,7 @@ Goal: to know, video after video, how good each stage and the whole system are. 
 |---|---|---|
 | **auto** | Schemas, counts, timings, loudness, sha256, links between files | Code in `wd-validate` or ffmpeg; it writes its result to `evals.json` and never hand-edits it |
 | **judge** | Qualities that need reading or watching (story pull, hook, dossier usefulness, dailies, packaging) | A **separate session** (`wd-judge`) that has never seen the author's reasoning. It scores 1–5 against the rubric below, quotes the evidence for each score (line ids, timestamps), and never proposes a rewrite. |
-| **Franco** | Creative verdicts at the gates (D-34) | A 1–5 score plus one sentence, given at V1, V2, V3a and V3b: about 6 scores per video, ≤ 2 min per gate |
+| **Franco** | Creative verdicts at the gates (D-34) | A 1–5 score plus one sentence, given at G1, G2, G3 and G4 (V1, V2, V3a, V3b for 001): about 4–6 scores per video, ≤ 2 min per gate |
 
 **Franco's scale** (the same for every score):
 - 1 = unusable

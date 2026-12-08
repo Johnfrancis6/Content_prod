@@ -6,7 +6,7 @@ from pathlib import Path
 from .criteria import STAGE_NAMES, registry
 from .evals import latest, load
 
-GATES = ["V1", "V2", "V3a", "V3b"]
+GATES = ["V1", "V2", "V3a", "V3b", "G1", "G2", "G3", "G4"]  # v1 (001) then v2 (D-84 Q1)
 
 
 def _fmt(v):
