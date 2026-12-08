@@ -1,11 +1,14 @@
 # Session 12 upgrade — handover
 
-## Last worker: worker 4, lot U4 Look and camera — BUILT, WAITING FRANCO at gate U4 (2026-12-08)
+## Last worker: worker 4, lot U4 Look and camera — DONE, gate U4 approved by Franco (« Je valide », 2026-12-08)
 - Done: look v2 in Remotion (`lib/look.ts` `LOOK_V2_DEFAULT`; `StoryReelV2` prop `v2`; comp `StoryReelLookV2`): Lamp floor (walls ≥ luma 58, lamp ≥ 0.55, lighter vignette/overlay), narration bubble only in hook blocks and `key: true` lines, deformation pass (SVG `#deform` on sets, not figures), shot vocabulary (`snap-zoom` in `reel2.ts` `CAMERA_MOVES`), bubbles moved below the reconstruction card. FR1 extended in `check_reel.ts` (`no-half-character`, `bubble-in-safe-area`, `bubble-clear-of-cards`, `close-up-per-dialogue-scene`, `hold-on-impact`, cutting rate). Bible §6 look v2 line (+ copy), card 08, `evaluation.md` line 26, `next_video_improvements.md` items ticked.
 - Evidence: `docs/upgrade/U4.md` (items 1–9 ✓, item 10 pending). Proof `gate_U4_proof.mp4` (60.6 s) in Drive `videos/001-nvidia/reviews/`: Lamp opening 0–15.4 s and dialogue B04.01 135.7–150.6 s, before (published final.mp4 + its mix) / after side by side, then after full screen. Opening luma min 33 → 45, 13/31 → 0/31 frames < 40.
 - wd-ci: 80 tests OK. `check_reel` is node (not in wd-ci); run it with `node src/anim/check_reel.mjs [--proof 1]` from `system/remotion` after `npm ci`.
 
-## Next step: gate U4 — Franco watches the proof
+## Next step: lot U5 Characters and sound kit (gate U4 passed)
+Start U5 (brief U5 row; L3b; `next_video_improvements.md` "Before production"); create `docs/upgrade/U5.md` first. Gate U5: Franco sees the sheets, hears the kit, answers D-73.
+
+### Gate U4 record (done)
 Question for Franco: « OK pour le look v2, ou que changer (lumière, déformation des décors, gros plans, snap zoom, bulle) ? »
 - If OK: record his answer in `docs/upgrade/U4.md` item 10 (and in DECISIONS only if he adds a new rule), then start lot **U5 Characters and sound kit** (brief U5 row; L3b; `next_video_improvements.md` "Before production"). Create `docs/upgrade/U5.md` first.
 - If changes: the knobs are `V2` in `lib/look.ts` (vignette, darkMax, lampMin, deform), `LAMP_FLOOR`, `SNAP_Z`/`SNAP_S` in `reel2.ts`, `proof_u4_shots.json`; re-render with `npx remotion render src/index.ts StoryReelLookV2 out.mp4 --frames=0-461` (≈ 25 s) and `--frames=4071-4517`, then rebuild the side by side (ffmpeg commands in the U4 worker transcript: `-ss/-t` on final.mp4, scale 944x531, overlay on 1920x1080, drawtext without colons).
