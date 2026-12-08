@@ -10,8 +10,8 @@ Items marked **⚑ confirm** touch one of Franco's earlier decisions: the sessio
 - [ ] **Channel sound kit**, approved once by Franco and reused: workshop tone, one tone per recurring set, body foley (steps on wood, cloth, object down, chair, cup), stamp, paper, counter tick, **dime spin/fall** (sonic signature). Licences in `channel/licences.json`. (L3b SD1, SD4, SD7; L3 F5.2)
 - [ ] ⚑ confirm L3b / D-73: "3 SFX types for the whole video" → "≤ 3 sounds at once".
 - [ ] **Model sheet per key character**: turnaround, 12+ expressions, readable hands, one strong silhouette mark (hair shape, colour block, prop); characters take the set's light (shade and rim from the lamp cone). Validated by Franco before animation. (L3b C1–C3)
-- [ ] **Lamp look floor lifted** (background ≥ ~40/255, brighter cone), especially the opening. (L3 F4.1)
-- [ ] **Decided D-84 (Q9)**: deformation pass on coded sets first (D-53 style); reopen D-64 only if not enough.
+- [x] (in the system, U4) **Lamp look floor lifted** (background ≥ ~40/255, brighter cone), especially the opening. (L3 F4.1)
+- [x] (in the system, U4) **Decided D-84 (Q9)**: deformation pass on coded sets first (D-53 style); reopen D-64 only if not enough.
 
 ## Stage 03 Plan
 - [ ] **One promise sentence written first**; title, thumbnail and first 5 s are derived from it. (L4 F1.1)
@@ -28,9 +28,9 @@ Items marked **⚑ confirm** touch one of Franco's earlier decisions: the sessio
 ## Stage 06 Story reel
 - [ ] **Franco watches the reel in full with voice before any verdict** (no approval on a summary image). (L1 F2.3, L2 F1.2)
 - [ ] **Acting pass per scene**: what the character wants, 3 key poses, one reaction; **anticipation** and contrasted timing (fast/slow). **Decided D-84 (Q14)**: MO1 / D-61 is a non-blocking tool, used only against jerky moves. (L3b C5–C6)
-- [ ] **Camera vocabulary with variety**: cut on action, match cut between eras, rack to document, snap zoom on a reaction, hold on impact; ≥ 1 close-up per dialogue scene; target ≈ 2× the 001 cutting rate (001: 12 shots/min). (L3 F2.2, F1.3; L3c)
+- [x] (in the system, U4) **Camera vocabulary with variety**: cut on action, match cut between eras, rack to document, snap zoom on a reaction, hold on impact; ≥ 1 close-up per dialogue scene; target ≈ 2× the 001 cutting rate (001: 12 shots/min). (L3 F2.2, F1.3; L3c)
 - [ ] **No empty set** longer than 1.5 s; each shot has a moving subject or a changing figure. (L3 F2.3)
-- [ ] Automatic **safe-area / overlap check** on rendered frames (half characters, bubble out of frame). (L3 F1.4)
+- [x] (in the system, U4) Automatic **safe-area / overlap check** on rendered frames (half characters, bubble out of frame). (L3 F1.4)
 
 ## Stage 09 Sound and mix
 - [ ] **Spot by dramatic moment**: 1–3 sound events per scene, chosen with the picture (scene event, verdict, reaction, gestures that matter), 15–30 per video. (L3b SD2)
@@ -44,7 +44,7 @@ Items marked **⚑ confirm** touch one of Franco's earlier decisions: the sessio
 - [ ] **Decided D-84 (Q6)**: no more "X explained"; a contrast/bet title derived from the promise (L4 §3).
 - [ ] **Decided D-84 (Q15)**: AI disclosure box stays unticked (D-79 confirmed).
 - [ ] Check whether YouTube **Test & compare** is available on the channel; if yes, test 2 thumbnails. (L4 F1.6)
-- [ ] **Decided D-84 (Q10)**: narration bubble only for hook and key lines (D-55 amended).
+- [x] (in the system, U4) **Decided D-84 (Q10)**: narration bubble only for hook and key lines (D-55 amended).
 
 ## Process (lighter, for 002)
 - [ ] Per-video picks go to the video folder (`notes.json` / `publish.json`), not to DECISIONS. (L1 F3.2) — **decided D-84 (Q3)**.

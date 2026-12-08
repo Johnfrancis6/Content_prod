@@ -1,16 +1,17 @@
 import React from 'react';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, getStaticFiles} from 'remotion';
 import {StyleCtx, Style} from '../lib/style';
-import {lookStyle} from '../lib/look';
+import {lookStyle, LOOK_V2_DEFAULT, V1, V2} from '../lib/look';
 import {handRect, rand, smoothClosed} from '../lib/geom';
 import {REEL} from '../reel/StoryReel';
 import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
 import voiceData from './voice_001-nvidia.json';
+import proofShots from './proof_u4_shots.json';
 import {Voice, currentLine} from './actor';
 import {Figure} from './Figure';
 import {CAST} from '../cast/nvidia001';
 import {solve, P2, clamp, ease, easeInOut, lerp} from './rig';
-import {makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
+import {reconBoxOf, belowCard, makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
 import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
@@ -25,11 +26,14 @@ const INSERT_SETS = ['standard', 'document', 'ledger', 'flow', 'insert', 'curve'
 // Story reel v2 (session 06e, D-62): the whole of 001-nvidia from shots.json with rig v2, the action library and
 // the table read (scratch voices, never published). Logic shared with the checks lives in reel2.ts.
 
-const R = makeReel(shotsData as unknown as ReelV2Data, voiceData as unknown as Voice & {frames: number});
-const DATA = R.DATA;
-const VOICE = R.VOICE;
-const X0 = R.X0;
-const fr = R.fr;
+const R1 = makeReel(shotsData as unknown as ReelV2Data, voiceData as unknown as Voice & {frames: number});
+// gate U4 proof (session 12): 001's shots with B04.01 re-cut in the v2 shot vocabulary (proof only; 001's shots.json is locked)
+const PROOF = proofShots as unknown as ReelV2Data['shots'];
+const RP = makeReel({...(shotsData as unknown as ReelV2Data), shots: [...(shotsData as unknown as ReelV2Data).shots.filter((x) => !PROOF.some((p) => p.scene === x.scene)), ...PROOF].sort((a, b) => a.start - b.start)}, voiceData as unknown as Voice & {frames: number});
+const DATA = R1.DATA;
+const VOICE = R1.VOICE;
+const X0 = R1.X0;
+const fr = R1.fr;
 export const REEL2_FRAMES = VOICE.frames;
 // real people (D-48): a name card from the block's captions
 const REAL: Record<string, string> = Object.fromEntries(CAST.filter((c) => c.kind.startsWith('real')).map((c) => [c.id, c.name]));
@@ -70,15 +74,19 @@ const Words: React.FC<{words: {w: string; s: number}[]; t: number; keywords: str
 
 type BubbleSpec = {kind: 'speech' | 'memory' | 'narration'; x: number; y: number; w: number; h: number; tail?: P2; font: number; seed: number; pop: number};
 
-export const StoryReelV2: React.FC = () => {
-  const f = useCurrentFrame();
+export type ReelProps = {v2?: boolean; proof?: boolean; offset?: number};
+export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, offset = 0}) => {
+  const f = useCurrentFrame() + offset;
+  const R = proof ? RP : R1;
+  const LK = v2 ? V2 : V1;
   const t = X0 + f / FPS;
   const sh = R.shotAt(t);
   const sc = R.sceneOf(sh.scene);
   const block = blockOf(sc.block);
   const day = !!block.palette.day;
-  const style: Style = lookStyle('AB', block.palette, REEL.moneyColour);
-  const lamp = R.lampAt(sc, t);
+  const style: Style = lookStyle('AB', block.palette, REEL.moneyColour, v2);
+  const lamp0 = R.lampAt(sc, t);
+  const lamp = lamp0 > 0 ? LK.lampMin + (1 - LK.lampMin) * lamp0 : 0;
   const cam = R.camAt(sh, t);
   const voice = VOICE;
   const line = currentLine(voice, f);
@@ -147,9 +155,14 @@ export const StoryReelV2: React.FC = () => {
     const chars = line.words.map((w) => w.w).join(' ').length;
     const speaker = posed.find((p) => p.a.spec.cast === line.speaker && !p.a.spec.back);
     const vo = speaker && (speaker.a.spec.voiceover ?? []).includes(line.id);
+    const spec = block.lines.find((l) => l.id === line.id) as {key?: boolean} | undefined;
+    // D-84 Q10 (v2): the narration bubble only in hook blocks and on lines marked `key`; YouTube captions carry the rest
+    const narrationShown = !v2 || !!block.hook || !!spec?.key;
     if (line.speaker === 'NARRATOR' || !speaker) {
+      if (narrationShown) {
       const w = Math.min(1500, chars * 17 + 120);
       bubbles.push({kind: 'narration', x: 960 - w / 2, y: 1080 - 30 - (chars > 90 ? 128 : 88), w, h: chars > 90 ? 110 : 72, font: 32, seed: line.id.length * 7, pop, words, keywords});
+      }
     } else {
       const sb = speechBox(posed, cam, line, sh.fg?.actor)!;
       const {head, r, box, font} = sb;
@@ -157,6 +170,9 @@ export const StoryReelV2: React.FC = () => {
       else bubbles.push({kind: 'speech', ...box, tail: [head[0] + (head[0] < 960 ? 1 : -1) * r * 0.25, head[1] - r * 1.12], font, seed: line.id.charCodeAt(line.id.length - 1) + line.id.length, pop, words, keywords});
     }
   }
+  // v2: a bubble never runs under the reconstruction card (top-left band); it moves down below the card
+  const reconBox = sc.recon && block.reconCard ? reconBoxOf(block.reconCard) : null;
+  if (v2) bubbles.forEach((b, i) => (bubbles[i] = belowCard(b, reconBox)));
   const captions = block.captions ?? [];
   const nameCards = posed.filter((p) => REAL[p.a.spec.cast] && !p.a.spec.back).map((p) => {
     const first = REAL[p.a.spec.cast].split(' ')[0];
@@ -179,6 +195,15 @@ export const StoryReelV2: React.FC = () => {
     <StyleCtx.Provider value={style}>
       <AbsoluteFill style={{background: style.wall, overflow: 'hidden'}}>
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+          {/* D-84 Q9 (v2): deformation pass on the coded sets (D-53 hand-made look); one fixed noise per scene, no boil */}
+          {v2 && (
+            <defs>
+              <filter id="deform" x="-3%" y="-3%" width="106%" height="106%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.008 0.011" numOctaves={2} seed={[...sc.id].reduce((a, c) => a + c.charCodeAt(0), 0) % 97} />
+                <feDisplacementMap in="SourceGraphic" scale={LK.deform} xChannelSelector="R" yChannelSelector="G" />
+              </filter>
+            </defs>
+          )}
           {INSERT_SETS.includes(sc.set) ? (
             <g transform={layerT(cam, 1)}>
               {sc.set === 'curve' && item('curve') && <Curve t={t} {...item('curve')} points={item('curve').points.map((p: any) => ({...p, fact: factOf(p.fact)}))} tag={item('curve').tag && {...item('curve').tag, fact: factOf(item('curve').tag.fact)}} back={item('curve').back && {...item('curve').back, fact: factOf(item('curve').back.fact)}} />}
@@ -192,25 +217,29 @@ export const StoryReelV2: React.FC = () => {
             </g>
           ) : (
             <>
-              <g transform={layerT(cam, 0.9)}>
+              <g transform={layerT(cam, 0.9)} filter={v2 ? 'url(#deform)' : undefined}>
                 {SET4.includes(sc.set) ? <SetBack4 kind={sc.set} f={f} lamp={lamp} day={day} t={t} sc={sc} /> : SET3.includes(sc.set) ? <SetBack3 kind={sc.set} f={f} lamp={lamp} day={day} /> : <SetBack kind={sc.set} f={f} lamp={lamp} day={day} furniture={furniture} />}
               </g>
               <g transform={layerT(cam, 1)}>
+                <g filter={v2 ? 'url(#deform)' : undefined}>
                 {!['stage', 'keynote', ...NO_FLOOR3, ...NO_FLOOR4].includes(sc.set) && <Floor />}
                 <FurnitureBack items={furniture} />
                 <Furniture3 kind={sc.set} />
                 <Furniture4 kind={sc.set} />
+                </g>
                 {sc.set === 'stage' && <StageCard t={t} f={f} tSpot={item('spot')?.t ?? 0} tDraw={item('screen-draw')?.t ?? 1e9} />}
                 {inBack.map(fig)}
+                <g filter={v2 ? 'url(#deform)' : undefined}>
                 <FurnitureFront items={furniture} />
                 <Furniture3 kind={sc.set} front />
                 <Furniture4 kind={sc.set} front />
+                </g>
                 {props.filter((p) => !p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} state={p.state} />)}
                 {inFront.map(fig)}
                 {props.filter((p) => p.pr.keys.some((k) => k.by)).map((p) => <AnyProp key={p.pr.id} kind={p.pr.kind} x={p.x} y={p.y} rot={p.rot} f={f} state={p.state} />)}
                 {audience.map(fig)}
               </g>
-              <g transform={layerT(cam, 1.12)}>
+              <g transform={layerT(cam, 1.12)} filter={v2 ? 'url(#deform)' : undefined}>
                 <SetFront kind={sc.set} f={f} benchFront={sc.bench_front} />
                 <SetFront3 kind={sc.set} f={f} />
                 <SetFront4 kind={sc.set} f={f} />
@@ -222,11 +251,11 @@ export const StoryReelV2: React.FC = () => {
           <defs>
             <radialGradient id="vig" cx="50%" cy="45%" r="75%">
               <stop offset="0.55" stopColor="#000" stopOpacity={0} />
-              <stop offset="1" stopColor="#000" stopOpacity={night ? 0.55 : 0.18} />
+              <stop offset="1" stopColor="#000" stopOpacity={night ? LK.vignette : 0.18} />
             </radialGradient>
           </defs>
           <rect x={0} y={0} width={1920} height={1080} fill="url(#vig)" />
-          {night && !INSERT_SETS.includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(0.32 - lamp * 0.32, 0, 0.5)} />}
+          {night && !INSERT_SETS.includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(LK.darkMax - lamp * LK.darkMax, 0, 0.5)} />}
           {dawn > 0 && <rect x={0} y={0} width={1920} height={1080} fill="#0b0f12" opacity={0.7 * dawn} />}
           {counter && !(counter.t2 && t > counter.t2) && <Counter fact={factOf(counter.fact)} t={t} t0={counter.t0} t1={counter.t1} x={counter.pos[0]} y={counter.pos[1]} label={counter.label} />}
           {item('sharebar') && <ShareBar t={t} {...item('sharebar')} pct={factOf(item('sharebar').fact).value ?? 0} />}
@@ -285,11 +314,11 @@ export const StoryReelV2: React.FC = () => {
   );
 };
 
-export const StoryReelV2AV: React.FC = () => {
-  const audio = getStaticFiles().some((x) => x.name === 'reel/table_read.wav');
+export const StoryReelV2AV: React.FC<ReelProps> = (props) => {
+  const audio = !props.proof && getStaticFiles().some((x) => x.name === 'reel/table_read.wav');
   return (
     <AbsoluteFill>
-      <StoryReelV2 />
+      <StoryReelV2 {...props} />
       {audio && <Audio src={staticFile('reel/table_read.wav')} />}
     </AbsoluteFill>
   );

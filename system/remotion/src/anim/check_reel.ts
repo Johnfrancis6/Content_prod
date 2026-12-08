@@ -6,7 +6,7 @@ import fs from 'fs';
 import path from 'path';
 import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
 import voiceData from './voice_001-nvidia.json';
-import {zoomRange, makeReel, ReelV2Data, toScreen, Body, bodyOf, ZOOM, SAFE, MIN_SHOT_S, W, H, FPS, faceBox, overlaps, speechBox, Cam, lampLevel} from './reel2';
+import {blockOf, reconBoxOf, belowCard, zoomRange, makeReel, ReelV2Data, toScreen, Body, bodyOf, ZOOM, SAFE, MIN_SHOT_S, W, H, FPS, faceBox, overlaps, speechBox, Cam, lampLevel} from './reel2';
 import {Voice, currentLine} from './actor';
 import {P2} from './rig';
 
@@ -14,7 +14,12 @@ const arg = (k: string, d: string) => {
   const i = process.argv.indexOf(`--${k}`);
   return i > 0 ? process.argv[i + 1] : d;
 };
-const R = makeReel(shotsData as unknown as ReelV2Data, voiceData as unknown as Voice & {frames: number});
+import proofShots from './proof_u4_shots.json';
+// --proof 1: 001's shots with the gate U4 re-cut of B04.01 (session 12)
+const PROOF = process.argv.includes('--proof') ? (proofShots as unknown as ReelV2Data['shots']) : [];
+const V2 = process.argv.includes('--v2') || process.argv.includes('--proof');
+const BASE = shotsData as unknown as ReelV2Data;
+const R = makeReel({...BASE, shots: [...BASE.shots.filter((x) => !PROOF.some((q) => q.scene === x.scene)), ...PROOF].sort((x, y) => x.start - y.start)}, voiceData as unknown as Voice & {frames: number});
 const FROM = parseFloat(arg('from', '0'));
 const TO = parseFloat(arg('to', '1e9'));
 const OUT = arg('out', '../../videos/001-nvidia/05_production/reports');
@@ -74,7 +79,7 @@ for (const sh of shots) {
   const cv = cams.slice(1, -1).map((_, i) => Math.hypot(cams[i + 2].cx - cams[i].cx, cams[i + 2].cy - cams[i].cy) / 2 * FPS * cams[i + 1].z);
   const zv = cams.slice(1, -1).map((_, i) => Math.abs(cams[i + 2].z - cams[i].z) / 2 * FPS / cams[i + 1].z);
   peak('camera', 'pan', cv, MO.pan);
-  peak('camera', 'zoom', zv, MO.zoom);
+  if (sh.frame?.move !== 'snap-zoom') peak('camera', 'zoom', zv, MO.zoom); // a snap zoom is fast on purpose (v2 vocabulary)
   peak('light', 'lamp', lamps.slice(1).map((l, i) => Math.abs(l - lamps[i]) * FPS), MO.light);
 
   // ---------- framing ----------
@@ -111,17 +116,45 @@ for (const sh of shots) {
         fail(sh.id, 'look-room', `${b.id} ${tag} facing ${b.facing > 0 ? 'right' : 'left'} head x=${hx.toFixed(0)}`, room);
       }
     }
+    // safe area and overlaps on the rendered frame (session 12, L5 #20): no half character at a frame edge
+    // (a face 15–85 % inside the frame), every speech bubble inside the frame with a 1.5 % margin (the 90 % face rule stays head-in-safe-area)
+    for (const p of posed) {
+      if (p.a.spec.id === sh.fg?.actor || p.a.spec.back) continue;
+      const b = bodyOf(p.a, p.joints, p.pose);
+      const fb = faceBox(toScreen(cam, b.head), b.r * cam.z);
+      const vis = (Math.max(0, Math.min(fb.x + fb.w, W) - Math.max(fb.x, 0)) * Math.max(0, Math.min(fb.y + fb.h, H) - Math.max(fb.y, 0))) / (fb.w * fb.h);
+      if (vis > 0) fail(sh.id, 'no-half-character', `${b.id} ${tag} face ${(vis * 100).toFixed(0)} % in frame`, vis <= 0.15 || vis >= 0.85);
+    }
     const line = currentLine(R.VOICE, f);
     if (line) {
-      const sb = speechBox(posed, cam, line, sh.fg?.actor);
+      const sb0 = speechBox(posed, cam, line, sh.fg?.actor);
+      const rc0 = blockOf(sc.block).reconCard;
+      // --v2 1: the look v2 layout (bubble moved below the reconstruction card), as rendered
+      const sb = sb0 && V2 ? {...sb0, box: belowCard(sb0.box, sc.recon && rc0 ? reconBoxOf(rc0) : null)} : sb0;
       if (sb) {
         const hits = sb.faces.filter((fc) => overlaps(sb.box, fc)).length;
         fail(sh.id, 'bubble-clear-of-faces', `${line.id} ${tag} covers ${hits} face(s)`, hits === 0);
+        const bx = sb.box;
+        const rc = blockOf(sc.block).reconCard;
+        if (sc.recon && rc) fail(sh.id, 'bubble-clear-of-cards', `${line.id} ${tag} vs reconstruction card`, !overlaps(bx, reconBoxOf(rc)));
+        fail(sh.id, 'bubble-in-safe-area', `${line.id} ${tag} box ${bx.x.toFixed(0)},${bx.y.toFixed(0)} ${bx.w.toFixed(0)}x${bx.h.toFixed(0)}`, bx.x >= W * 0.015 && bx.x + bx.w <= W * 0.985 && bx.y >= H * 0.015 && bx.y + bx.h <= H * 0.985);
       }
     }
   }
 }
 
+// shot vocabulary (session 12, D-84 Q12): ≥ 1 close-up per dialogue scene (≥ 2 character lines); impact held ≥ 0.8 s
+for (const sc of R.DATA.scenes) {
+  if (sc.end <= FROM || sc.start >= TO) continue;
+  const lines = R.VOICE.lines.filter((l: any) => l.speaker !== 'NARRATOR' && l.start + R.X0 >= sc.start - 0.01 && l.end + R.X0 <= sc.end + 0.01);
+  const own = shots.filter((x) => x.scene === sc.id);
+  if (lines.length >= 2 && own.length) fail(sc.id, 'close-up-per-dialogue-scene', `${lines.length} lines, ${own.filter((x) => (x.frame?.size ?? x.size) === 'close-up').length} close-up(s)`, own.some((x) => (x.frame?.size ?? x.size) === 'close-up'));
+  // after the last word of a scene's last line, the picture holds ≥ 0.8 s before the scene ends (hold on impact)
+  const last = lines[lines.length - 1];
+  if (last) fail(sc.id, 'hold-on-impact', `${(sc.end - (last.end + R.X0)).toFixed(2)} s after ${last.id}`, sc.end - (last.end + R.X0) >= 0.8 - 0.01 || sc.end >= TO);
+}
+const mins = Math.max(1e-6, (Math.min(TO, R.DATA.excerpt[1]) - Math.max(FROM, R.DATA.excerpt[0])) / 60);
+console.log(`cutting rate: ${(shots.length / mins).toFixed(1)} shots/min (001: 12; target for 002 ≈ 2×, L3c)`);
 fs.mkdirSync(OUT, {recursive: true});
 const bad = motion.filter((m) => !m.ok);
 const fbad = framing.filter((m) => !m.ok);

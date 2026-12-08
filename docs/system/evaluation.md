@@ -23,7 +23,7 @@ Goal: to know, video after video, how good each stage and the whole system are. 
 | **Audience** | PU5 day-7 retention · K4 escaped errors (2) | no | Franco (YouTube Studio), `errors.jsonl` |
 | **System** | SY1 Franco's time (1) | no | below |
 
-Safe-area / overlap check on rendered frames (L5 #20) is added to FR1 by lot U4.
+Safe-area / overlap check (L5 #20) is part of FR1 since lot U4 (2026-12-08): no half character at a frame edge, bubbles inside the frame and clear of cards, ≥ 1 close-up per dialogue scene, hold on impact, Lamp median luma ≥ 40/255; still lint, non-blocking (card 08).
 
 ## Three methods
 | Method | Used for | How |

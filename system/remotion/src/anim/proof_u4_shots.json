@@ -1,0 +1,201 @@
+[
+ {
+  "id": "SH04.01.01v2",
+  "block": "B04.01",
+  "scene": "B04.01",
+  "start": 135.706,
+  "end": 137.206,
+  "size": "wide",
+  "layers": [
+   {
+    "kind": "character",
+    "id": "CH01",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   },
+   {
+    "kind": "character",
+    "id": "CH11",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   }
+  ],
+  "frame": {
+   "size": "wide",
+   "on": [
+    "CH01",
+    "CH11"
+   ],
+   "move": "hold",
+   "why": "the sheet lands on the table; we see both (cut on CH11's carry)"
+  }
+ },
+ {
+  "id": "SH04.01.02v2",
+  "block": "B04.01",
+  "scene": "B04.01",
+  "start": 137.206,
+  "end": 139.086,
+  "size": "close-up",
+  "layers": [
+   {
+    "kind": "character",
+    "id": "CH11",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   }
+  ],
+  "frame": {
+   "size": "close-up",
+   "on": [
+    "CH11"
+   ],
+   "move": "snap-zoom",
+   "why": "reaction: who is still writing for our chip?",
+   "snap_at": 0.05,
+   "side": -0.6
+  }
+ },
+ {
+  "id": "SH04.01.03v2",
+  "block": "B04.01",
+  "scene": "B04.01",
+  "start": 139.086,
+  "end": 142.482,
+  "size": "medium",
+  "layers": [
+   {
+    "kind": "character",
+    "id": "CH01",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   }
+  ],
+  "frame": {
+   "size": "medium",
+   "on": [
+    "CH01"
+   ],
+   "move": "push-in",
+   "why": "the answer nobody wants",
+   "side": -0.6
+  }
+ },
+ {
+  "id": "SH04.01.04v2",
+  "block": "B04.01",
+  "scene": "B04.01",
+  "start": 142.482,
+  "end": 145.573,
+  "size": "over-the-shoulder",
+  "layers": [
+   {
+    "kind": "character",
+    "id": "CH11",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   }
+  ],
+  "frame": {
+   "size": "over-the-shoulder",
+   "on": [
+    "CH11"
+   ],
+   "move": "hold",
+   "why": "cut on CH11's lean: the question lands on his face"
+  },
+  "fg": {
+   "actor": "CH01",
+   "x": 330,
+   "ground": 1500,
+   "scale": 1.45
+  }
+ },
+ {
+  "id": "SH04.01.05v2",
+  "block": "B04.01",
+  "scene": "B04.01",
+  "start": 145.573,
+  "end": 147.431,
+  "size": "close-up",
+  "layers": [
+   {
+    "kind": "character",
+    "id": "CH01",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   }
+  ],
+  "frame": {
+   "size": "close-up",
+   "on": [
+    "CH01"
+   ],
+   "move": "hold",
+   "why": "'I don't know' held on her face (impact, \u2265 0.8 s after the line)",
+   "side": -0.9
+  }
+ },
+ {
+  "id": "SH04.01.06v2",
+  "block": "B04.01",
+  "scene": "B04.01",
+  "start": 147.431,
+  "end": 149.0,
+  "size": "over-the-shoulder",
+  "layers": [
+   {
+    "kind": "character",
+    "id": "CH11",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   }
+  ],
+  "frame": {
+   "size": "over-the-shoulder",
+   "on": [
+    "CH11"
+   ],
+   "move": "push-in",
+   "why": "cut on CH11's reach: 'then we'd better find out', over her shoulder",
+   "at": -30
+  },
+  "fg": {
+   "actor": "CH01",
+   "x": 330,
+   "ground": 1500,
+   "scale": 1.45
+  }
+ },
+ {
+  "id": "SH04.01.07v2",
+  "block": "B04.01",
+  "scene": "B04.01",
+  "start": 149.0,
+  "end": 150.58,
+  "size": "two-shot",
+  "layers": [
+   {
+    "kind": "character",
+    "id": "CH01",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   },
+   {
+    "kind": "character",
+    "id": "CH11",
+    "pose": "acted (see scene actions)",
+    "mouth": "audio-driven"
+   }
+  ],
+  "frame": {
+   "size": "two-shot",
+   "on": [
+    "CH01",
+    "CH11"
+   ],
+   "move": "pull-back",
+   "why": "the sheet between them; the room again"
+  }
+ }
+]

@@ -13,7 +13,7 @@ export const FPS = 30;
 export const W = 1920;
 export const H = 1080;
 
-export type Frame = {size: 'wide' | 'medium' | 'close-up' | 'over-the-shoulder' | 'two-shot'; on: string[]; move?: string; side?: number; pan?: [number, number]; at?: number};
+export type Frame = {size: 'wide' | 'medium' | 'close-up' | 'over-the-shoulder' | 'two-shot'; on: string[]; move?: string; side?: number; pan?: [number, number]; at?: number; snap_at?: number};
 export type Shot = {id: string; block: string; scene: string; start: number; end: number; size: string; camera?: {from: number[]; to: number[]; move: string; why?: string};
   frame?: Frame; fg?: {actor: string; x: number; ground: number; scale: number}; layers?: any[]};
 export type Scene = {id: string; block: string; start: number; end: number; set: string; cast: (ActorSpec & {actions: (Action & {t: number})[]; extraLook?: number; behind?: string})[];
@@ -64,6 +64,12 @@ export const SAFE = {x0: W * 0.05, x1: W * 0.95, y0: H * 0.05, y1: H * 0.95}; //
 export const MIN_SHOT_S = 1.5;
 // how far a move travels over a shot (relative zoom), kept slow: the checks hold it under 0.12 × / s
 const MOVE_Z: Record<string, number> = {'push-in': 0.06, 'pull-back': -0.06, hold: 0.015, drift: 0.015};
+// shot vocabulary v2 (session 12, D-84 Q12): `snap-zoom` = from 1/SNAP_Z of the framed size to the size in SNAP_S, at
+// `snap_at` seconds into the shot (default 0.3), then a hold. A reaction or an impact; the motion check (MO1) skips it.
+// `hold` = a still frame (an impact held ≥ 0.8 s). Cut on action and hold on impact are checked in check_reel (FR1).
+export const SNAP_Z = 1.35;
+export const SNAP_S = 0.22;
+export const CAMERA_MOVES = ['push-in', 'pull-back', 'hold', 'drift', 'snap-zoom'];
 
 const LAMP_BASE: Record<string, number> = {flicker: 0.78, 'flicker-hard': 0.66, low: 0.62, dim: 0.45};
 export const LAMP_RAMP_S = 2.5;
@@ -165,6 +171,10 @@ export const makeReel = (DATA: ReelV2Data, VOICE: Voice & {frames: number}) => {
     }
     const mv = fr0.move ?? 'push-in';
     const dz = MOVE_Z[mv] ?? 0;
+    if (mv === 'snap-zoom') {
+      const to = fitView(c);
+      return (camCache[sh.id] = {from: fitView({...c, z: c.z / SNAP_Z}), to});
+    }
     let from: Cam = fitView(c);
     let to: Cam = fitView({...c, z: c.z * (1 + Math.abs(dz))});
     if (dz < 0) [from, to] = [to, from];
@@ -179,7 +189,11 @@ export const makeReel = (DATA: ReelV2Data, VOICE: Voice & {frames: number}) => {
     return (camCache[sh.id] = {from, to});
   };
   const camAt = (sh: Shot, t: number): Cam => {
-    const k = easeSine((t - sh.start) / Math.max(sh.end - sh.start, 0.1));
+    let k = easeSine((t - sh.start) / Math.max(sh.end - sh.start, 0.1));
+    if (sh.frame?.move === 'snap-zoom') {
+      const u = clamp((t - sh.start - (sh.frame.snap_at ?? 0.3)) / SNAP_S);
+      k = 1 - Math.pow(1 - u, 3); // fast out, settles
+    }
     let a: Cam;
     let b: Cam;
     if (sh.frame) ({from: a, to: b} = frameFor(sh));
@@ -206,6 +220,10 @@ export type Reel2 = ReturnType<typeof makeReel>;
 
 // ---------- bubbles: placed where they cover no face ----------
 export type Box = {x: number; y: number; w: number; h: number};
+// the reconstruction card (top-left band) and, in look v2, a bubble moved below it (session 12)
+export const reconBoxOf = (text: string): Box => ({x: 36, y: 30, w: Math.min(90 + text.length * 15.5, 1150), h: 64});
+export const belowCard = <T extends Box>(b: T, card: Box | null): T =>
+  card && b.x < card.x + card.w && card.x < b.x + b.w && b.y < card.y + card.h + 8 && card.y < b.y + b.h ? {...b, y: card.y + card.h + 14} : b;
 export const overlaps = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 export const faceBox = (head: P2, r: number): Box => ({x: head[0] - r * 1.05, y: head[1] - r * 1.1, w: r * 2.1, h: r * 2.25});
 

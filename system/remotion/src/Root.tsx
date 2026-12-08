@@ -38,7 +38,9 @@ export const Root: React.FC = () => (
     <Composition id="ReelStills" component={ReelStills} durationInFrames={REEL.blocks.length} fps={30} width={1920} height={1080} defaultProps={{option: REEL.look}} />
     <Composition id="LookFrame" component={LookFrame} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{block: 'B03.02', line: 'L03.02.04', option: 'A' as const}} />
     <Composition id="HookPreview150" component={HookPreview150} durationInFrames={HOOK_150_FRAMES} fps={30} width={1920} height={1080} />
-    <Composition id="StoryReelV2" component={StoryReelV2AV} durationInFrames={REEL2_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="StoryReelV2" component={StoryReelV2AV} durationInFrames={REEL2_FRAMES} fps={30} width={1920} height={1080} defaultProps={{v2: false}} />
+    {/* look v2 (session 12, D-84 Q9 Q10 Q12): the default for new videos; on 001 only for the gate U4 proof */}
+    <Composition id="StoryReelLookV2" component={StoryReelV2AV} durationInFrames={REEL2_FRAMES} fps={30} width={1920} height={1080} defaultProps={{v2: true, proof: true}} />
     <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{variant: 'A' as const}} />
     <Composition id="ChannelAvatar" component={Avatar} durationInFrames={60} fps={30} width={800} height={800} defaultProps={AVATAR_DEFAULT} />
     <Composition id="ChannelBanner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} defaultProps={{guides: false}} />

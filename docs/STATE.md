@@ -7,14 +7,15 @@ Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of
   - **U1 Foundations: done (2026-12-08)** — English bible v2.0 is the single source (French v1.7 archived, 108 rules traced, 0 lost); glossary in bible §12; DECISIONS takes system rules only (18 per-video picks moved to `notes.json`); this page replaces the old 13,000-word STATE.
   - **U2 Pipeline v2: done (2026-12-08)** — 5 blocks A–E, gates G1–G4 in overview, orchestration and all 10 cards; one generic prompt `docs/system/block_prompt.md`; hook workshop (Franco owns the hook), promise sentence first, breather after the first bet; code accepts `--gate G1…G4`.
   - **U3 Evaluation v2: done (2026-12-08)** — 57 → 34 rows (9 gate, 16 lint, 6 eye and ear, 2 audience, SY1); one independent judge row (PU4); MO1 a tool; P8, S7 computed; `--gate` refuses a missing `facts.json` and open blocking notes. Evidence `docs/upgrade/U3.md`.
-  - Next: U4 Look and camera (**gate U4**: Franco watches a before/after proof), U5 Characters and sound kit (**gate U5**), U6 Packaging, U7 Closeout (**gate U7**: Franco says "go 002").
+  - **U4 Look and camera: built, waiting for Franco at gate U4 (2026-12-08)** — look v2 (Lamp floor, narration bubble hook + key lines, deformation pass, shot vocabulary with `snap-zoom`), FR1 safe-area/overlap check; proof `reviews/gate_U4_proof.mp4` in Drive. Evidence `docs/upgrade/U4.md`.
+  - Next: U5 Characters and sound kit (**gate U5**), U6 Packaging, U7 Closeout (**gate U7**: Franco says "go 002").
 - `docs/next_video_improvements.md` (D-83) lists what 002 must change that is not yet in the system.
 
 ## Open points
 - **D-73** ("3 SFX types per video" → "≤ 3 sounds at once"): ask Franco at gate U5.
 - **PU5 for 001**: Franco reads "average percentage viewed" on day 7 (2026-12-13). Analytics screenshots: later (D-84 Q16).
 - 001 clearance: ElevenLabs voices still `to_check` (warn, not fail).
-- D-84 rules not yet in the system files: Q6 (contrast/bet titles) → U6; Q8 (music from YouTube Audio Library and Freesound CC0) → U5; Q10–Q12 (narration bubble for hook and key lines only, 3–4 named characters, Lamp floor, close-ups) → U4/U5; Q15 (AI box unticked, Franco's choice) → U6.
+- D-84 rules not yet in the system files: Q6 (contrast/bet titles) → U6; Q8 (music from YouTube Audio Library and Freesound CC0) → U5; Q11 (3–4 named characters) → U5; Q15 (AI box unticked, Franco's choice) → U6.
 
 ## Measured
 - `system/bin/wd-ci`: 80 tests OK (2026-12-08, after U3).

@@ -23,7 +23,27 @@ export const mix = (a: string, b: string, k: number) => {
 
 const DARK_PANEL = 'rgba(16,22,25,0.78)';
 
-export const lookStyle = (option: LookOption, p: SectionPalette, money: string): Style => {
+// ---------- look v2 (session 12, D-84 Q12; L3 F4.1) ----------
+// 001 stays on v1 (reference). New videos default to v2: Lamp backgrounds never fall under LAMP_FLOOR luma
+// (≈ 40/255 after the night overlays), a brighter lamp cone and lighter night overlays.
+export const LOOK_V2_DEFAULT = true;
+export const LAMP_FLOOR = 58; // luma 0–255 of the wall before overlays; the overlays below keep the frame ≥ ~40
+export const V2 = {vignette: 0.32, darkMax: 0.12, lampMin: 0.55, deform: 11};
+export const V1 = {vignette: 0.55, darkMax: 0.32, lampMin: 0, deform: 0};
+export const luma = (c: string) => {
+  const [r, g, b] = hex(c);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+// raise a colour to a minimum luma, keeping its hue (mix towards a warm light grey)
+export const lift = (c: string, min: number) => {
+  const l = luma(c);
+  if (l >= min) return c;
+  const target = '#d8cbb8';
+  const k = (min - l) / (luma(target) - l);
+  return mix(c, target, Math.min(1, k));
+};
+
+export const lookStyle = (option: LookOption, p: SectionPalette, money: string, v2 = false): Style => {
   if (option === 'C') {
     const s = STYLES.C;
     return {...s, wall: mix(s.wall, p.key, 0.28), wallShade: mix(s.wallShade, p.key, 0.36), floor: mix(s.floor, p.key, 0.12)};
@@ -38,8 +58,10 @@ export const lookStyle = (option: LookOption, p: SectionPalette, money: string):
     };
   }
   const s = STYLES.A;
+  const key = v2 ? lift(p.key, LAMP_FLOOR) : p.key;
+  const L = (c: string, k: number) => (v2 ? lift(c, LAMP_FLOOR * k) : c);
   return {
-    ...s, wall: p.key, wallShade: mix(p.key, '#000000', 0.25), floor: mix(s.floor, p.key, 0.35), floorShade: mix(s.floorShade, p.key, 0.3),
-    window: mix(p.key, '#ffffff', 0.15), light: p.accent, accent: money,
+    ...s, wall: key, wallShade: L(mix(key, '#000000', 0.25), 0.8), floor: L(mix(s.floor, key, 0.35), 0.85), floorShade: L(mix(s.floorShade, key, 0.3), 0.7),
+    window: mix(key, '#ffffff', 0.15), light: v2 ? mix(p.accent, '#fff3d6', 0.35) : p.accent, accent: money,
   };
 };
