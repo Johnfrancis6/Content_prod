@@ -30,6 +30,9 @@ export type Pose = {
   open: number; // mouth opening 0 … 1
   smile: number; // -1 frown … 1 smile
   round: number; // 0 wide … 1 rounded ('o', 'oo')
+  lid: number; // upper eyelids, 0 open … 1 half shut (tired, sly, angry); rig v3 (U5), 0 = rig v2 look
+  pupil: number; // eye size, 0.6 narrow … 1 normal … 1.5 wide (shock, fear)
+  skew: number; // mouth asymmetry, -1 … 1 (smirk, doubt); 0 = symmetric
   alpha: number;
 };
 
@@ -46,10 +49,33 @@ export const BROWS: Record<string, [Brow, Brow]> = {
   down: [[6, 4, 4], [6, 4, 4]],
 };
 
+// ---------- expressions (rig v3, U5; L3b C3) ----------
+// 14 named faces for model sheets and the acting pass (card 06). Each is a partial pose: brows, eyes, lids, mouth.
+const br = (k: string) => ({bL: BROWS[k][0], bR: BROWS[k][1]});
+export const EXPRESSIONS: Record<string, Partial<Pose>> = {
+  neutral: {...br('neutral'), smile: 0.1, open: 0, round: 0, lid: 0, pupil: 1, skew: 0},
+  happy: {...br('soft'), smile: 0.9, open: 0, lid: 0.15, pupil: 1, skew: 0},
+  laugh: {...br('raised'), smile: 1, open: 0.7, round: 0, lid: 0.55, pupil: 0.9, skew: 0},
+  proud: {...br('down'), smile: 0.6, open: 0, lid: 0.35, pupil: 1, skew: 0.25, nod: -8},
+  smug: {...br('skeptic'), smile: 0.45, open: 0, lid: 0.5, pupil: 0.9, skew: 0.8},
+  surprised: {...br('raised'), smile: 0, open: 0.45, round: 0.9, lid: 0, pupil: 1.25, skew: 0},
+  shocked: {bL: [-22, -8, -6], bR: [-22, -8, -6], smile: -0.3, open: 0.85, round: 0.6, lid: 0, pupil: 1.5, skew: 0},
+  afraid: {bL: [-10, -22, 6], bR: [-10, -22, 6], smile: -0.6, open: 0.35, round: 0.2, lid: 0, pupil: 1.35, skew: 0},
+  worried: {...br('worried'), smile: -0.45, open: 0, lid: 0.1, pupil: 1.05, skew: -0.2},
+  sad: {bL: [2, -14, 10], bR: [2, -14, 10], smile: -0.8, open: 0, lid: 0.45, pupil: 1, skew: 0, nod: 10},
+  angry: {...br('angry'), smile: -0.7, open: 0.15, round: 0, lid: 0.35, pupil: 0.85, skew: 0},
+  furious: {bL: [8, 18, -14], bR: [8, 18, -14], smile: -1, open: 0.6, round: 0, lid: 0.25, pupil: 0.7, skew: 0},
+  skeptical: {...br('skeptic'), smile: -0.15, open: 0, lid: 0.4, pupil: 1, skew: -0.7},
+  determined: {bL: [4, 8, -2], bR: [4, 8, -2], smile: -0.1, open: 0, lid: 0.3, pupil: 0.95, skew: 0},
+  tired: {...br('down'), smile: -0.2, open: 0.05, lid: 0.75, pupil: 1, skew: 0, nod: 8},
+  thinking: {bL: [0, 0, 0], bR: [-14, -4, -4], smile: 0, open: 0, round: 0.3, lid: 0.2, pupil: 1, skew: 0.5, ex: 0.6, ey: -0.8},
+};
+export const EXPRESSION_IDS = Object.keys(EXPRESSIONS);
+
 export const standPose = (x: number, tw = 0): Pose => ({
   x, px: 0, pelvis: STAND_PELVIS, lean: 0, tw, turn: 0, tilt: 0, nod: 0,
   hL: [-14, 168], hR: [14, 168], fL: [-40, 0], fR: [40, 0], handL: 'relax', handR: 'relax',
-  ex: 0, ey: 0, blink: 0, bL: [0, 0, 0], bR: [0, 0, 0], open: 0, smile: 0.25, round: 0, alpha: 1,
+  ex: 0, ey: 0, blink: 0, bL: [0, 0, 0], bR: [0, 0, 0], open: 0, smile: 0.25, round: 0, lid: 0, pupil: 1, skew: 0, alpha: 1,
 });
 
 // ---------- easing ----------
@@ -70,7 +96,7 @@ export const easeBack = (t: number, k = 1.4) => {
 export const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 
 // ---------- blending ----------
-const NUM_KEYS = ['x', 'px', 'pelvis', 'lean', 'tw', 'turn', 'tilt', 'nod', 'ex', 'ey', 'blink', 'open', 'smile', 'round', 'alpha'] as const;
+const NUM_KEYS = ['x', 'px', 'pelvis', 'lean', 'tw', 'turn', 'tilt', 'nod', 'ex', 'ey', 'blink', 'open', 'smile', 'round', 'lid', 'pupil', 'skew', 'alpha'] as const;
 const VEC_KEYS = ['hL', 'hR', 'fL', 'fR', 'bL', 'bR'] as const;
 
 export type Partial2 = Partial<Pose> & {reachL?: P2; reachR?: P2; pointL?: P2; pointR?: P2};

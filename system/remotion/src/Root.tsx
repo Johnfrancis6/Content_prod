@@ -6,6 +6,7 @@ import {Composition, continueRender, delayRender} from 'remotion';
 import {StyleBoardMotion, StyleBoardSheet, BOARD_FRAMES} from './boards/StyleBoard';
 import {Reference} from './boards/Reference';
 import {ModelSheet, SHEET_IDS} from './cast/ModelSheet';
+import {ModelSheetV3, SHEET_V3_IDS} from './anim/ModelSheetV3';
 import {HookPreview160, HookPreview150, HOOK_160_FRAMES, HOOK_150_FRAMES} from './preview/HookPreview';
 import {StoryReel, ReelStill, ReelStills, LookFrame, REEL} from './reel/StoryReel';
 import {RigTest, RIGTEST_FRAMES} from './anim/RigTest';
@@ -31,6 +32,9 @@ export const Root: React.FC = () => (
     ))}
     {SHEET_IDS.map((id) => (
       <Composition key={`sheet-${id}`} id={`Sheet-${id}`} component={ModelSheet} defaultProps={{id}} durationInFrames={1} fps={30} width={1920} height={1080} />
+    ))}
+    {SHEET_V3_IDS.map((id) => (
+      <Composition key={`sheetv3-${id}`} id={`SheetV3-${id}`} component={ModelSheetV3} defaultProps={{id}} durationInFrames={1} fps={30} width={1920} height={1080} />
     ))}
     <Composition id="HookPreview160" component={HookPreview160} durationInFrames={HOOK_160_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="StoryReel" component={StoryReel} durationInFrames={REEL.total} fps={30} width={1920} height={1080} defaultProps={{option: REEL.look}} />

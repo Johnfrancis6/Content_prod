@@ -11,6 +11,32 @@ import {Pose, Joints, Build, L, lerp, clamp} from './rig';
 export type FigLook = {
   outfit: Outfit; wardrobe: string; wardrobeShade: string; hair: string; hairStyle: HairStyle;
   glasses?: boolean | 'round' | 'rect'; faceless?: boolean; head?: HeadShape; bodyW: number;
+  hands?: number; // hand size factor (rig v3 default 1.3 via HANDS_V3; 001 keeps 1)
+  mark?: string; // the silhouette mark, in words (hair shape, colour block, prop); shown on the model sheet
+};
+
+// Set light on characters (rig v3, U5; L3b C2): the side the light comes from, a shade on the far side
+// and a warm rim on the near side, both clipped to the body and the head. Absent = rig v2 look (001).
+export type FigLight = {side: -1 | 1; shade: number; rim: string; rimA: number};
+export const LIGHT_LAMP: FigLight = {side: -1, shade: 0.34, rim: '#ffd9a0', rimA: 0.55};
+export const LIGHT_DAY: FigLight = {side: 1, shade: 0.14, rim: '#ffffff', rimA: 0.3};
+export const HANDS_V3 = 1.3;
+const LightOverlay: React.FC<{id: string; light: FigLight; x0: number; x1: number; y0: number; y1: number}> = ({id, light, x0, x1, y0, y1}) => {
+  const g = `lg-${id}`;
+  const lit = light.side < 0 ? 0 : 1;
+  return (
+    <>
+      <defs>
+        <linearGradient id={g} x1={lit} y1={0} x2={1 - lit} y2={0}>
+          <stop offset={0} stopColor={light.rim} stopOpacity={light.rimA} />
+          <stop offset={0.14} stopColor={light.rim} stopOpacity={0} />
+          <stop offset={0.55} stopColor="#1b1020" stopOpacity={0} />
+          <stop offset={1} stopColor="#1b1020" stopOpacity={light.shade} />
+        </linearGradient>
+      </defs>
+      <rect x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill={`url(#${g})`} />
+    </>
+  );
 };
 
 export const headRY = (h?: HeadShape) => (PROPORTIONS.headH / 2) * (h?.h ?? 1);
@@ -31,7 +57,7 @@ const eggPath = (top: number, bot: number, w: number) => {
   return smoothClosed(pts);
 };
 
-const Hand: React.FC<{at: [number, number]; from: [number, number]; shape: string; s: number; ink: string; skin: string}> = ({at, from, shape, s, ink, skin}) => {
+export const Hand: React.FC<{at: [number, number]; from: [number, number]; shape: string; s: number; ink: string; skin: string}> = ({at, from, shape, s, ink, skin}) => {
   const a = Math.atan2(at[1] - from[1], at[0] - from[0]);
   const deg = (a * 180) / Math.PI;
   const lw = 7 * s;
@@ -61,7 +87,7 @@ const Hand: React.FC<{at: [number, number]; from: [number, number]; shape: strin
   }
 };
 
-export const Figure: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: FigLook; back?: boolean; hairLag?: number}> = (props) => {
+export const Figure: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: FigLook; back?: boolean; hairLag?: number; light?: FigLight}> = (props) => {
   const base = useStyle();
   const s: Style = {...base, ...CHARACTER_LINE};
   return (
@@ -71,7 +97,7 @@ export const Figure: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look
   );
 };
 
-const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: FigLook; back?: boolean; hairLag?: number}> = ({id, pose: p, j, b, look, back, hairLag = 0}) => {
+const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: FigLook; back?: boolean; hairLag?: number; light?: FigLight}> = ({id, pose: p, j, b, look, back, hairLag = 0, light}) => {
   const s = useStyle();
   const S = b.scale;
   const lw = s.lineW * S;
@@ -97,7 +123,7 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
     return (
       <g key={side}>
         <path d={smoothOpen([sh, el, ha], 0, 1)} stroke={s.ink} strokeWidth={dw + S} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <Hand at={ha} from={el} shape={side === 'L' ? p.handL : p.handR} s={S} ink={s.ink} skin={s.face} />
+        <Hand at={ha} from={el} shape={side === 'L' ? p.handL : p.handR} s={S * (look.hands ?? 1)} ink={s.ink} skin={s.face} />
       </g>
     );
   };
@@ -139,13 +165,20 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
           <path d={`M ${42 + tx} ${-bodyH + 4} L ${82 + tx} ${-bodyH + 62} L ${62 + tx} ${-bodyH + 80} L ${76 + tx} ${-bodyH + 104} L ${tx} ${-bodyH + 130}`} />
         </g>
       )}
+      {light && (
+        <g clipPath={`url(#${bclip})`}>
+          <LightOverlay id={bclip} light={light} x0={-bodyW - 10} x1={bodyW + 10} y0={-bodyH - 10} y1={10} />
+        </g>
+      )}
       <Ink d={body} />
     </g>
   );
 
   // ---------- head (local: centre 0,0; rotated by headRot) ----------
   const headD = headPath(0, 0, RX, RY, hs.square ?? 2, hs.taper ?? 0);
-  const eyeRY = lerp(17, 2.5, p.blink);
+  const pup = p.pupil ?? 1;
+  const eyeRY = lerp(17 * pup, 2.5, p.blink);
+  const lid = clamp(p.lid ?? 0, 0, 1);
   const ex = fx + p.ex * 10;
   const ey = p.ey * 6 + p.nod * 0.6;
   const brow = (side: number, [lift, inner, outer]: [number, number, number]) => {
@@ -158,11 +191,12 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
   const my = 66 + p.nod * 0.7;
   const mw = 42 * (1 - 0.45 * p.round) * (1 + 0.08 * p.smile) * (1 - 0.25 * prof);
   const mx = fx * 1.15;
+  const sk = (p.skew ?? 0) * 10;
   const corner = my - p.smile * 9;
   const mouth = p.open < 0.06 ? (
-    <path d={`M ${mx - mw} ${corner} Q ${mx} ${my + p.smile * 16} ${mx + mw} ${corner}`} fill="none" stroke={s.ink} strokeWidth={s.detailW} strokeLinecap="round" />
+    <path d={`M ${mx - mw} ${corner + sk} Q ${mx} ${my + p.smile * 16} ${mx + mw} ${corner - sk}`} fill="none" stroke={s.ink} strokeWidth={s.detailW} strokeLinecap="round" />
   ) : (
-    <path d={`M ${mx - mw} ${corner} Q ${mx} ${my - 4 + p.smile * 8} ${mx + mw} ${corner} Q ${mx} ${my + 6 + p.open * 44 + p.smile * 6} ${mx - mw} ${corner} Z`} fill={s.ink} stroke={s.ink} strokeWidth={s.detailW * 0.6} strokeLinejoin="round" />
+    <path d={`M ${mx - mw} ${corner + sk} Q ${mx} ${my - 4 + p.smile * 8} ${mx + mw} ${corner - sk} Q ${mx} ${my + 6 + p.open * 44 + p.smile * 6} ${mx - mw} ${corner + sk} Z`} fill={s.ink} stroke={s.ink} strokeWidth={s.detailW * 0.6} strokeLinejoin="round" />
   );
   const hairShift = clamp(hairLag, -14, 14);
   const head = (
@@ -215,10 +249,21 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
           </g>
         </g>
       )}
+      {light && (
+        <g clipPath={`url(#${clip})`}>
+          <LightOverlay id={clip} light={light} x0={-RX - 10} x1={RX + 10} y0={-RY - 10} y1={RY + 10} />
+        </g>
+      )}
       {!back && !look.faceless && (
         <>
-          <ellipse cx={-46 + ex} cy={6 + ey} rx={9 * (1 - 0.2 * prof)} ry={eyeRY} fill={s.ink} />
-          <ellipse cx={46 + ex} cy={6 + ey} rx={9 * (1 - 0.2 * prof)} ry={eyeRY} fill={s.ink} />
+          <ellipse cx={-46 + ex} cy={6 + ey} rx={9 * pup * (1 - 0.2 * prof)} ry={eyeRY} fill={s.ink} />
+          <ellipse cx={46 + ex} cy={6 + ey} rx={9 * pup * (1 - 0.2 * prof)} ry={eyeRY} fill={s.ink} />
+          {lid > 0.02 && p.blink < 0.5 && [-46, 46].map((cx) => (
+            <g key={cx}>
+              <path d={`M ${cx + ex - 16} ${6 + ey - 18 * pup + lid * 22} Q ${cx + ex} ${6 + ey - 22 * pup + lid * 20} ${cx + ex + 16} ${6 + ey - 18 * pup + lid * 22} L ${cx + ex + 16} ${-16 + ey - 18 * pup} L ${cx + ex - 16} ${-16 + ey - 18 * pup} Z`} fill={s.face} />
+              <path d={`M ${cx + ex - 16} ${6 + ey - 18 * pup + lid * 22} Q ${cx + ex} ${6 + ey - 22 * pup + lid * 20} ${cx + ex + 16} ${6 + ey - 18 * pup + lid * 22}`} fill="none" stroke={s.ink} strokeWidth={s.detailW * 0.8} strokeLinecap="round" />
+            </g>
+          ))}
           {p.blink < 0.5 && (
             <>
               <circle cx={-43 + ex} cy={-2 + ey} r={3} fill="#fff" />
