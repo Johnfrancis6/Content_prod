@@ -20,3 +20,4 @@ Kept by the coordinator session (`session_01Cw13LfHqURVSgQPbbqEcBU`). One line p
 | 2026-12-08 05:07 | session_01Cw13LhPijsiMWSHF1LdRRZ | L5 | c144934 (start) | Worker 6 started: L5 synthesis |
 | 2026-12-08 05:10 | session_01Cw13LhPijsiMWSHF1LdRRZ | L5 | b20f014 | LOT L5 DONE (synthesis, decisions Q1–Q16, glossary, French summary image). Chain ended (D-82); Franco decides. |
 | 2026-12-08 05:47 | session_01Cw13LhPijsiMWSHF1LdRRZ | after L5 | 2337ac7, b7e1089, 6bc5256 | Extra work at Franco's direct request in worker 6: L3b (characters, sound per scene), L3c (Crayon Capital benchmark via Gemini), D-83 (docs/next_video_improvements.md for 002). No new worker. |
+| 2026-12-08 | coordinator | L5 | — | Franco answered Q1–Q16 live in the coordinator session → D-84 recorded (DECISIONS, L5 §10, next_video_improvements, STATE) |
