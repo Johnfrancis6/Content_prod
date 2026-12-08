@@ -1,6 +1,6 @@
 # Audit session 11 — L4 Packaging and hook (001-nvidia)
 
-Worker 5, 2026-12-07. Status: **analysis done, live hook workshop in progress (waiting for Franco on concept 1)**.
+Worker 5, 2026-12-07. Status: **closed 2026-12-08** — analysis done; live hook workshop skipped by Franco ("on saute cette étape, va à la synthèse", relayed by the coordinator).
 Rules: D-81 (report only; hook concepts one at a time, Franco's OK before writing in full; any thumbnail generation described first), D-82.
 
 ## 1. Sources
@@ -34,11 +34,27 @@ Pattern: the competing titles state the **contrast** (bankruptcy/zero → trilli
 ## 4. Live hook workshop (D-81)
 Concepts are proposed one at a time in French to Franco; nothing is written in full before his OK.
 
-**Method validated by Franco (2026-12-08, in this session)**: "je valide cette méthodologie (m'expliquer les intentions du hook, attendre ma validation et mes retouches avant de concevoir)". For L5: proposed as the standing method for the hook at stage 02 (intentions explained first: concept, why it holds, second by second, match with title and thumbnail; Franco validates or retouches; only then is it written and drawn). Still open: Franco's answer on concept 1 itself and on moving the July 2026 card and the Kentucky childhood after bet one (touches D-53).
+**Method validated by Franco (2026-12-08, in this session)**: "je valide cette méthodologie (m'expliquer les intentions du hook, attendre ma validation et mes retouches avant de concevoir)". For L5: proposed as the standing method for the hook at stage 02 (intentions explained first: concept, why it holds, second by second, match with title and thumbnail; Franco validates or retouches; only then is it written and drawn). Not validated, workshop skipped by Franco 2026-12-08 → open points for L5: concept 1 itself, and moving the July 2026 card and the Kentucky childhood after bet one (touches D-53).
 | # | Concept | Status |
 |---|---|---|
-| 1 | "The ledger opens on a lost bet" (cold open on the crossed-out bet, contrast in 5 s, open loop on the coin still in the air) | proposed 2026-12-07; content not yet answered by Franco |
+| 1 | "The ledger opens on a lost bet" (cold open on the crossed-out bet, contrast in 5 s, open loop on the coin still in the air) | proposed 2026-12-07; **not validated, workshop skipped by Franco 2026-12-08 → open point for L5** |
 
-## 5. Not verified
+## 5. For L5 (open points and proposals)
+- **Adopt the hook method Franco validated** (intentions first, his OK and retouches, then writing/drawing) as the stage 02 rule.
+- **One promise first**: write the promise in one sentence at stage 02 (plan > Promise); derive the title, thumbnail and first 5 s from it (F1.1).
+- **Concept 1 and the D-53 question**: not validated; reopen with Franco at video 002's hook.
+- **Title**: keep the "explained" format (D-79, Franco's choice) or move to a contrast/bet title? Ask Franco (F1.2).
+- **Thumbnail**: one conflict image (crossed-out bet, a readable emotion); test 2 options live if YouTube Test & compare is available (F1.3, F1.6). No thumbnail was described or generated in L4.
+- **Data**: ask Franco for Analytics screenshots (CTR by source, retention at 0:30 and 1:00) before ranking the packaging findings.
+
+## 6. Résumé pour Franco (FR)
+- Le titre, la miniature et le hook de 001 font trois promesses différentes (résumé / taille / quasi-faillite + paris). La plus forte n'arrive qu'après le clic.
+- La miniature H n'a ni tension ni émotion, et le registre des paris, notre meilleur atout, en est absent.
+- Le hook s'ouvre dans le noir, sur une date, puis l'énergie retombe avant le pari n°1 (1:23).
+- Tes chiffres : 342 impressions pour 4 vues, environ 1,2 %.
+- Benchmark : les concurrents mettent le contraste « faillite → milliers de milliards » dans le titre. Aucun n'a notre angle du tableau des paris vérifié sur documents.
+- Tu as validé la méthode du hook en atelier. Le concept 1 et la question D-53 restent ouverts pour L5.
+
+## 7. Not verified
 - 342/4: Franco's figure. CTR, impressions by source and audience retention at 0:30/1:00: need Franco's YouTube Analytics screenshots.
 - Benchmark thumbnails and openings: not viewed.
