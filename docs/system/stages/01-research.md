@@ -2,7 +2,7 @@
 **Block**: A (research + fact-check, 1 session) · **Gate**: automatic facts gate (R1, R2, K1), then block B · **Owner**: A1 (`wd-research`) · **Feeds**: 02, 03 · **Practice**: P10 (primary sources, public source sheet)
 
 ## Goal
-Build the video's fact base and story dossier: timeline, actors, key figures (growth, money flows when they matter), turning points, disputed points, and a documented answer to the video's central question from the brief ("unknown" is a valid answer).
+Build the video's fact base and story dossier: timeline, actors, key figures (growth, money flows when they matter), turning points, disputed points, and a documented answer to the video's **working central question** — proposed by A1 from the brief's angle (the brief holds only subject and angle) and confirmed or changed in the plan, block B (D-38) ("unknown" is a valid answer).
 
 ## Inputs
 `00_brief/brief.md` (Franco: subject and angle) · bible §8 (source rules) · `channel/errors.jsonl` (known traps).

@@ -35,7 +35,7 @@ An independent pass so that the writer never builds on a wrong or unattributed k
    - `corrected`: the claim, value, date, type or attribution must change; the fix goes in a note.
    - `contested`: a serious source disagrees and the disagreement cannot be settled; the script must attribute both or use a safe range.
 4. **Note** (`notes.json`, author `factcheck`, stage `factcheck`, to `A1`, or to `franco` for a story-level decision). Severity:
-   - `blocking`: the fact is **wrong**, or an **allegation is stated as fact**. It holds gate 02 until A1 closes it.
+   - `blocking`: the fact is **wrong**, or an **allegation is stated as fact**. It holds the facts gate (stage 02, end of block A) until A1 closes it.
    - `major`: unsourced part of a sensitive claim, wrong attribution, contested figure, weak support for the central question, or a new event that may change the story.
    - `minor`: wording risk, estimate vs recorded figure, a suggested new fact.
    New facts are only **suggested** in notes, never added (no re-research in stage 02).
@@ -43,7 +43,7 @@ An independent pass so that the writer never builds on a wrong or unattributed k
 ## Outputs (each must pass `wd-validate`)
 - `01_research/counter_check.md` (formats.md): one `## Fnnn · verdict` entry per key fact with `- reread:`, `- search:` (`query → found`) and `- note:` lines, then `## Files read`.
 - Notes in `notes.json`.
-- Then A1, in a **separate step**, applies or refuses each note, writes `counter_check` on each key fact and bumps `facts.json` to version N+1 with `changes`. Franco settles refused notes at V1.
+- Then A1, in a **separate step**, applies or refuses each note, writes `counter_check` on each key fact and bumps `facts.json` to version N+1 with `changes`. Franco settles refused notes at G1 (pipeline v2; V1 for 001).
 
 ## Checks
 - `wd-validate video videos/VIDEO --gate 02 --write-evals`: K1 (blocking, from `facts.json`), K2 (structure of `counter_check.md`, verdict equal to `facts.json` once written), K3 (file-read log).

@@ -7,10 +7,11 @@ Franco starts each production session by pasting this prompt, with the two value
 A brief in `docs/briefs/` is written only for an exception (a new tool, a reopened decision). Everything a block session needs is below or in the files it names.
 
 ## 1. Start (every block)
-1. `git pull --rebase` on the session branch. Run `system/bin/wd-ci` (needs `pip install jsonschema` if missing); it must be green before you change anything.
-2. Read, in order: `docs/STATE.md`; `docs/DECISIONS.md` (system rules, they override everything); `docs/system/overview.md` (pipeline v2); `docs/system/orchestration.md` (the row of your block); the stage cards of your block (table below); `docs/system/bible.en.md` sections named by those cards; `docs/next_video_improvements.md` (D-83: apply its items for your stages, say which in your summary).
-3. Read the video folder `videos/NNN-slug/`: `state.json`, `notes.json` (open notes and `franco_pick` notes), `validations.json`, and `HANDOVER.md` if it exists — it overrides step 4 (resume where it says).
-4. Check the previous gate is approved in `validations.json` (block A: no gate before; block B: `facts.json` locked by block A). If not, stop and tell Franco which session to open.
+1. **Readiness**: production of a new video starts only after Franco's "go" at the end of the system upgrade (gate U7, D-85); `docs/STATE.md` says so. If STATE still shows the upgrade running, stop and tell Franco.
+2. `git pull --rebase` on the session branch. Run `system/bin/wd-ci` (needs `pip install jsonschema` if missing); it must be green before you change anything.
+3. Read, in order: `docs/STATE.md`; `docs/DECISIONS.md` (system rules, they override everything); `docs/system/overview.md` (pipeline v2); `docs/system/orchestration.md` (the row of your block); the stage cards of your block (table below); `docs/system/bible.en.md` sections named by those cards; `docs/next_video_improvements.md` (D-83: apply its items for your stages, say which in your summary).
+4. Read the video folder `videos/NNN-slug/`: `state.json`, `notes.json` (open notes and `franco_pick` notes), `validations.json`, and `HANDOVER.md` if it exists — it overrides step 5 (resume where it says).
+5. Check the previous gate: block A has none; block B needs `state.json` > `locks.facts` set (the facts gate of block A); blocks C, D, E need G1, G2, G3 approved in `validations.json`. If not, stop and tell Franco which session to open.
 
 | Block | Stage cards | Ends with | Franco is asked inside the block |
 |---|---|---|---|
@@ -21,10 +22,11 @@ A brief in `docs/briefs/` is written only for an exception (a new tool, a reopen
 | **Block E** | `10-publish.md` | **G4** packaging | thumbnail descriptions before any image |
 
 ## 2. Block A only: create the video
-- No folder yet: copy `videos/_template/` to `videos/NNN-slug/` (NNN = next free number after the highest in `videos/`; slug = company name, lowercase, hyphens), then write `state.json` with `stage: "block_A_running"`.
-- No `00_brief/brief.md`: ask Franco **one** question, in French — the subject (company) and the angle, in 5 lines — and write his answer into `00_brief/brief.md` unchanged. This is the only question of block A.
-- Fact-check (stage 02) runs in an **independent sub-session**: start a subagent (or a separate session) whose prompt gives it only `facts.json`, the source copies and `02-factcheck.md`, and forbids reading `dossier.md` (K3). Its notes go to `notes.json`; A1 closes or refuses them.
-- Source copies: `wd-research drive push NNN-slug` (rclone is downloaded into the scratchpad; the remote comes only from the `RCLONE_CONFIG_WDDRIVE_*` variables — check their names, never print their values).
+- No folder yet: copy `videos/_template/` to `videos/NNN-slug/` (NNN = next free number after the highest in `videos/`; slug = company name, lowercase, hyphens), then write the root files: `state.json` (fields in `system/schemas/state.schema.json`, example in `formats.md` > Producer files; `stage: "block_A_running"`, all locks `null`), and `notes.json`, `validations.json`, `media.json` as empty arrays `[]`. `evals.json` is written by `wd-validate video … --write-evals`.
+- No `00_brief/brief.md`: ask Franco **one** question, in French — the subject (company) and the angle, in 5 lines — and write his answer into `00_brief/brief.md` unchanged. This is the only question of block A. The brief does not hold the central question: A1 proposes a **working central question** in `facts.json` > `central_question` (and to `wd-research init`), from the brief's angle; it is confirmed or changed in the plan, block B (D-38).
+- Fact-check (stage 02) runs in an **independent sub-session**: start a subagent (or a separate session) told to follow `system/skills/wd-factcheck/SKILL.md` and `02-factcheck.md` (its read-first list: DECISIONS, bible §4 and §8, formats.md, `facts.json`, the source copies) and **never to read `dossier.md`** or A1's reasoning (K3). Its notes go to `notes.json`; A1 closes or refuses them (wd-factcheck, last steps).
+- End of block A (facts gate): `wd-validate video videos/NNN-slug --gate 02 --write-evals` passes (R1, R2, K1), `facts.json` exists, and **no note with severity `blocking` is open** (the validator only warns on it today: read the warnings). Then set `state.json` > `locks.facts` to the version of `facts.json` and `stage: "block_B_ready"`.
+- Source copies: `wd-research drive push NNN-slug` (source copies are tracked by their sha256 in `facts.json`, not in `media.json`; rclone is downloaded into the scratchpad, version in `overview.md`; the remote comes only from the `RCLONE_CONFIG_WDDRIVE_*` variables — check their names, never print their values).
 
 ## 3. Work
 - Do the work of each stage card of your block, in the card's order, as the agent the card names (A1…A5); the independent reviews (fact-check, Braintrust rounds, judge, clearance) run as subagents that do not see the author's reasoning.
@@ -42,5 +44,5 @@ A brief in `docs/briefs/` is written only for an exception (a new tool, a reopen
 ## 5. End of block, or handoff at 35 % of context (D-85)
 - Stop starting new work when the block is done, or when the context is about 35 % used (≈ 140 k of 400 k tokens: check `get_session` if it reports usage, otherwise estimate).
 - Write `videos/NNN-slug/HANDOVER.md`: done (with evidence: file + line, command output, commit), next step, open questions for Franco, and the prompt of the next session (this file's prompt, with the same or the next block letter).
-- Update `state.json` (`block_X_running` → `G1_pending`, `block_C_running`, … or `published`), add one line to `docs/STATE.md` (≤ 450 words; history goes to `docs/archive/`), run `system/bin/wd-ci`, commit, `git pull --rebase`, push.
+- Update `state.json` (block A → `block_B_ready`; B → `G1_pending`; C → `G2_pending`; D → `G3_pending`; E → `G4_pending`, then `published` after upload; while working: `block_X_running`), add one line to `docs/STATE.md` (≤ 450 words; history goes to `docs/archive/`), run `system/bin/wd-ci`, commit, `git pull --rebase`, push.
 - Tell Franco in French, in 3 lines: what was done, what changed, which session to open next (with its prompt).

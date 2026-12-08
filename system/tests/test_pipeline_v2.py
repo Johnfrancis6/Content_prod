@@ -15,7 +15,7 @@ class PipelineV2(unittest.TestCase):
         rec = {"gate": "G2", "date": "2026-12-08", "verdict": "approved", "versions": {"script": 1},
                "franco_notes": ["one sentence"], "notes_decided": [], "scores": []}
         self.assertEqual(list(schemas.validate("validations", [rec])), [])
-        for stage in ("block_B_running", "G1_pending", "V1_pending", "published"):
+        for stage in ("block_B_running", "block_B_ready", "G1_pending", "V1_pending", "published"):
             with self.subTest(stage=stage):
                 pattern = schemas.validator("state").schema["properties"]["stage"]["pattern"]
                 self.assertRegex(stage, pattern)

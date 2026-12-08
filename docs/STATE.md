@@ -5,17 +5,18 @@ Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of
 - **Video 001-nvidia is published** (2026-12-06): https://youtu.be/wxtdeFH8ETw. Franco's picks for it: `videos/001-nvidia/notes.json` (`franco_pick` notes).
 - **Session 12 — system upgrade (D-84, D-85)** runs as an automatic chain: brief `docs/briefs/session_12_upgrade.md`, lots U1–U7, one checklist per lot in `docs/upgrade/Ux.md`, handover in `docs/upgrade/HANDOVER.md`.
   - **U1 Foundations: done (2026-12-08)** — English bible v2.0 is the single source (French v1.7 archived, 108 rules traced, 0 lost); glossary in bible §12; DECISIONS takes system rules only (18 per-video picks moved to `notes.json`); this page replaces the old 13,000-word STATE.
-  - Next: **U2 Pipeline v2**, then U3 Evaluation v2, U4 Look and camera (**gate U4**: Franco watches a before/after proof), U5 Characters and sound kit (**gate U5**), U6 Packaging, U7 Closeout (**gate U7**: Franco says "go 002").
-- Until U2 lands, the stage cards in `docs/system/stages/` still describe the 10-stage pipeline of 001; `docs/next_video_improvements.md` (D-83) lists what 002 must change.
+  - **U2 Pipeline v2: done (2026-12-08)** — 5 blocks A–E, gates G1–G4 in overview, orchestration and all 10 cards; one generic prompt `docs/system/block_prompt.md`; hook workshop (Franco owns the hook), promise sentence first, breather after the first bet; code accepts `--gate G1…G4`.
+  - Next: U3 Evaluation v2, U4 Look and camera (**gate U4**: Franco watches a before/after proof), U5 Characters and sound kit (**gate U5**), U6 Packaging, U7 Closeout (**gate U7**: Franco says "go 002").
+- `docs/next_video_improvements.md` (D-83) lists what 002 must change that is not yet in the system.
 
 ## Open points
 - **D-73** ("3 SFX types per video" → "≤ 3 sounds at once"): ask Franco at gate U5.
 - **PU5 for 001**: Franco reads "average percentage viewed" on day 7 (2026-12-13). Analytics screenshots: later (D-84 Q16).
 - 001 clearance: ElevenLabs voices still `to_check` (warn, not fail).
-- D-84 rules not yet in the system files: Q4–Q6 (hook workshop with Franco, breather after the first bet, contrast/bet titles) → U2/U6; Q8 (music from YouTube Audio Library and Freesound CC0) → U5; Q10–Q12 (narration bubble for hook and key lines only, 3–4 named characters, Lamp floor, close-ups) → U4/U5; Q15 (AI box unticked, Franco's choice) → U6.
+- D-84 rules not yet in the system files: Q6 (contrast/bet titles) → U6; Q8 (music from YouTube Audio Library and Freesound CC0) → U5; Q10–Q12 (narration bubble for hook and key lines only, 3–4 named characters, Lamp floor, close-ups) → U4/U5; Q15 (AI box unticked, Franco's choice) → U6.
 
 ## Measured
-- `system/bin/wd-ci`: 71 tests OK (2026-12-08, after U1).
+- `system/bin/wd-ci`: 75 tests OK (2026-12-08, after U2).
 - Environment: 4 CPU, no GPU, ≈ 15 GB RAM. Picture render 651 s for 686.9 s of video; mix ≈ 3–6 min. Render and ffmpeg by segment (`-ss/-t`); a full-length `trim` ran out of memory.
 - Cloudflare Workers AI `flux-1-schnell` works through the proxy and rejects `seed` (2026-12-07).
 
