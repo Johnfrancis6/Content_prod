@@ -1,6 +1,7 @@
 # State — 2026-12-06
 
 ## Where we are
+- **Session 12 Upgrade prepared (2026-12-08, D-85)**: brief `docs/briefs/session_12_upgrade.md` — coordinator + automatic workers, handoff at 35 % context, lots U1–U7 apply D-84 to the system; gates for Franco at U4, U5, U7. *Next*: Franco opens the coordinator session on branch `claude/zealous-hopper-deag6z`.
 - **Audit decisions taken (2026-12-08, D-84)**: Franco answered L5 Q1–Q16 (pipeline v2, evaluation v2, lighter admin, hook by Franco himself, contrast titles, both music sources, English bible only, AI box unticked…). Recorded, **not yet applied** to the system. *Next*: a session that applies D-84 (stage cards, bible, CLAUDE.md), then video 002. Open: D-73, Analytics screenshots.
 - **Next video (002): read `docs/next_video_improvements.md` (D-83, 2026-12-08)** — audit improvements to apply stage by stage; ⚑ items to confirm with Franco first.
 - **Session 11 Audit prepared (2026-12-07)**: brief `docs/briefs/session_11_audit.md` (D-81: report only, 5 lots L1–L5 in `docs/audit/`, live hook workshop with Franco, thumbnails described before any generation, relay at 27 % context; D-82: automatic chain, one coordinator session starts workers). *Next*: Franco opens the coordinator session (prompt in the reply).
