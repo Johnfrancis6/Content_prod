@@ -149,3 +149,6 @@ Grep 2026-12-08 over `docs/system`, `docs/bible.md`, `system/skills` (M): "croch
 - À l'image : caméra monotone, peu de gros plans, actes trop sombres ; le « carnet des paris » est notre meilleur atout.
 - Proposition : 5 blocs, 6–8 sessions, 4 portes où tu regardes la vraie chose, ≈ 30 critères au lieu de 57.
 - 16 décisions à prendre avant 002 (§5), dont 9 touchent tes choix antérieurs : rien n'est changé sans ton accord.
+
+## 9. Addendum (2026-12-08, at Franco's request)
+`docs/audit/L3b_characters_sound.md`: causes of the unfinished look of the characters and the unrefined acting (C1–C8: code primitives, no set lighting, 7 brow presets, one easing curve and no anticipation, shots cut by sentence) and sound against the scenes (SD1–SD8: 63 foley events spotted, 0 used; night scenes without ambience after the rain removal, 2 % audible in S03; one music track for 57 % of the film; voice never pauses more than 5.6 s; no coin sound). Adds to findings #8, #13–#15 and to Q8 / D-73 (⚑ "3 SFX types" → "≤ 3 at once"?).
