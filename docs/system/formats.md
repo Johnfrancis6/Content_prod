@@ -7,7 +7,7 @@ All examples below are **invented** to show the shape; they are not facts, and t
 ```
 Content_prod/ (Git)
 ├── system/  skills/wd-*/ · schemas/ · remotion/ · colab/qwen_tts.ipynb · bible.en.md (copy of docs/system/bible.en.md)
-├── channel/ narrator/narrator.json (A4) · lexicon.tsv (A4) · licences.json (A5) · fingerprints.jsonl (A5) · errors.jsonl (producer)
+├── channel/ narrator/narrator.json (A4) · lexicon.tsv (A4) · licences.json (A5) · sound_kit.json (A4, kit manifest, lot U5) · fingerprints.jsonl (A5) · errors.jsonl (producer)
 └── videos/NNN-slug/
     ├── state.json · notes.json · validations.json · media.json · evals.json   (producer)
     ├── views/scorecard.md                                           (generated: wd-validate scorecard)

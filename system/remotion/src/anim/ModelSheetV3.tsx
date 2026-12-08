@@ -61,13 +61,13 @@ export const ModelSheetV3: React.FC<{id: string}> = ({id}) => {
           </g>
           <Label x={1010} y={G + 34} t="silhouette" />
           {/* set light */}
-          <rect x={1110} y={110} width={380} height={400} fill={LAMP_BG} />
-          <rect x={1500} y={110} width={380} height={400} fill={DAY_BG} />
+          <rect x={1110} y={110} width={380} height={432} fill={LAMP_BG} />
+          <rect x={1500} y={110} width={380} height={432} fill={DAY_BG} />
           <circle cx={1170} cy={170} r={60} fill="#ffd9a0" opacity={0.35} />
           {fig(`${id}-l0`, look, 1300, G, S, {tw: 0.3}, LIGHT_LAMP).el}
           {fig(`${id}-l1`, look, 1690, G, S, {tw: -0.3}, LIGHT_DAY).el}
-          <Label x={1300} y={G + 34} t="Lamp (light from the lamp side)" />
-          <Label x={1690} y={G + 34} t="Daylight" />
+          <Label x={1300} y={G + 56} t="Lamp (light from the lamp side)" fill="#f4e6d2" />
+          <Label x={1690} y={G + 56} t="Daylight" />
           {/* expressions */}
           {EXPRESSION_IDS.map((e, i) => {
             const col = i % 8;

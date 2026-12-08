@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whosedime.invalid/schemas/sound_kit.schema.json",
+  "title": "channel/sound_kit.json: the channel sound kit (bible §7, lot U5, D-84 Q8); files in Drive channel/sound_kit/",
+  "type": "object",
+  "required": ["version", "updated", "drive_folder", "sounds"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {"type": "integer", "minimum": 1},
+    "updated": {"$ref": "common.schema.json#/$defs/date"},
+    "drive_folder": {"type": "string"},
+    "rules": {"type": "string"},
+    "listening_file": {"type": "object", "required": ["file", "sha256"], "additionalProperties": false,
+      "properties": {"file": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "order": {"type": "array", "items": {"type": "string"}}}},
+    "sounds": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["code", "role", "file", "sha256", "licence", "status"], "additionalProperties": false,
+      "properties": {
+        "code": {"type": "string", "pattern": "^KIT_[A-Z]{3}$"},
+        "role": {"type": "string", "minLength": 1},
+        "candidate": {"enum": ["A", "B", null]},
+        "file": {"type": "string", "pattern": "^channel/sound_kit/"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "licence": {"type": "string", "pattern": "^LIC-"},
+        "status": {"enum": ["candidate", "approved", "rejected"]},
+        "notes": {"type": "string"}}}}
+  }
+}

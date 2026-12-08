@@ -1,0 +1,282 @@
+{
+ "version": 1,
+ "updated": "2026-12-08",
+ "drive_folder": "channel/sound_kit/",
+ "rules": "bible §7 (kit first, dime = sonic signature); card 09",
+ "listening_file": {
+  "file": "channel/sound_kit/u5_sound_kit_listening.mp4",
+  "sha256": "16d57973245187291430d473367868fadc7d370978128ba03666431fb94c36d7",
+  "order": [
+   "1. ambiance d'atelier — A (KIT_WRK; nouveau, à choisir)",
+   "2. ambiance d'atelier — B (KIT_WRK; nouveau, à choisir)",
+   "3. pas sur bois — A (KIT_STP; nouveau, à choisir)",
+   "4. pas sur bois — B (KIT_STP; nouveau, à choisir)",
+   "5. vêtement (froissement) — A (KIT_CLO; nouveau, à choisir)",
+   "6. vêtement (froissement) — B (KIT_CLO; nouveau, à choisir)",
+   "7. objet posé sur bois — A (KIT_OBJ; nouveau, à choisir)",
+   "8. objet posé sur bois — B (KIT_OBJ; nouveau, à choisir)",
+   "9. chaise qui grince — A (KIT_CHR; nouveau, à choisir)",
+   "10. chaise qui grince — B (KIT_CHR; nouveau, à choisir)",
+   "11. tasse posée — A (KIT_CUP; nouveau, à choisir)",
+   "12. tasse posée — B (KIT_CUP; nouveau, à choisir)",
+   "13. tic de compteur — A (KIT_TCK; nouveau, à choisir)",
+   "14. tic de compteur — B (KIT_TCK; nouveau, à choisir)",
+   "15. pièce qui tourne (signature) — A (KIT_DSP; nouveau, à choisir)",
+   "16. pièce qui tourne (signature) — B (KIT_DSP; nouveau, à choisir)",
+   "17. pièce qui tombe (signature) — A (KIT_DFL; nouveau, à choisir)",
+   "18. pièce qui tombe (signature) — B (KIT_DFL; nouveau, à choisir)",
+   "19. tampon (KIT_STM; déjà validé pour 001)",
+   "20. papier (KIT_PAP; déjà validé pour 001)",
+   "21. ambiance bureau (KIT_OFF; déjà validé pour 001)",
+   "22. ville la nuit (KIT_NGT; déjà validé pour 001)",
+   "23. oiseaux le jour (KIT_BRD; déjà validé pour 001)",
+   "24. grésillement de lampe (KIT_BUZ; déjà validé pour 001)",
+   "25. montée (tension) (KIT_RSR; déjà validé pour 001)",
+   "26. arrêt net (bande) (KIT_TST; déjà validé pour 001)"
+  ]
+ },
+ "sounds": [
+  {
+   "code": "KIT_WRK",
+   "role": "workshop room tone",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_WRK_A_ov.mp3",
+   "sha256": "01dc6551b9b694b0ba67d36d6926a7a8d70e1de6209b9260a6624f38774b28af",
+   "licence": "LIC-OV-0027",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_WRK",
+   "role": "workshop room tone",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_WRK_B_ov.mp3",
+   "sha256": "0fef513bbd892725a6830eda63ca51a8a7bddeaa7379e31c4888f9736facf0b3",
+   "licence": "LIC-OV-0028",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_STP",
+   "role": "footsteps on wood",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_STP_A_ov.mp3",
+   "sha256": "c050f6db19a6cf6747e228700d84628ec687a90ccf764623abad30d434b4ab7e",
+   "licence": "LIC-OV-0029",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_STP",
+   "role": "footsteps on wood",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_STP_B_ov.mp3",
+   "sha256": "5699f50d7d4ab41735f0df603b6685c3717350baa7e7549ae6d7196265df846a",
+   "licence": "LIC-OV-0030",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_CLO",
+   "role": "cloth movement",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_CLO_A_ov.mp3",
+   "sha256": "4d049e7a3621a701d513fe454932cb6ff4023bd51791d89aec9577d33ee1cb1b",
+   "licence": "LIC-OV-0031",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_CLO",
+   "role": "cloth movement",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_CLO_B_ov.mp3",
+   "sha256": "864ba07f3747d7f4c2d932d7510f94ed83f01d994bd4494f23eb65e23974beaf",
+   "licence": "LIC-OV-0032",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_OBJ",
+   "role": "object set down on wood",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_OBJ_A_ov.mp3",
+   "sha256": "dbd7934b9ce9e906def88e1080a6c9ccc03141c52f22b8263f2168d80072a1c9",
+   "licence": "LIC-OV-0033",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_OBJ",
+   "role": "object set down on wood",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_OBJ_B_ov.mp3",
+   "sha256": "934b36f89f6c183689fd3acaae64bbfb40b58ea0dbf45603f7bee87642b02613",
+   "licence": "LIC-OV-0034",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_CHR",
+   "role": "chair creak",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_CHR_A_ov.mp3",
+   "sha256": "8f49e446c4b4bf81c8433f4ad5cdb0bfeab69afec4b424a88b4ec22370a7042c",
+   "licence": "LIC-OV-0035",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_CHR",
+   "role": "chair creak",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_CHR_B_ov.mp3",
+   "sha256": "e7652d394e6ef808f31590181a49ae3134bf170468ef3072cdcfc21ec295cb04",
+   "licence": "LIC-OV-0036",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_CUP",
+   "role": "cup set down",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_CUP_A_ov.mp3",
+   "sha256": "a623cc3aac1712bf2ebce292a0e652cd17c06590552dd5273a8197e7bfd51cc0",
+   "licence": "LIC-OV-0037",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_CUP",
+   "role": "cup set down",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_CUP_B_ov.mp3",
+   "sha256": "981884be7b8d3ecebc698cc74968406813c69f680d209972d456370dfc5121b8",
+   "licence": "LIC-OV-0038",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_TCK",
+   "role": "counter tick",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_TCK_A_ov.mp3",
+   "sha256": "bc4a1dff5243e5dfd305f8d3d399435ba948077e5eec81a5c02058ff3c2f2229",
+   "licence": "LIC-OV-0039",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_TCK",
+   "role": "counter tick",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_TCK_B_ov.mp3",
+   "sha256": "fb12da1aa2e9db9ffed7b84df4eb8d541b44de51361f820c760308d48bbf02f2",
+   "licence": "LIC-OV-0040",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_DSP",
+   "role": "dime spin",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_DSP_A_ov.mp3",
+   "sha256": "8904bf1549768fdae97623b9339a06dfc72c2436cbdfb9ffd6f6a30d7c3ad048",
+   "licence": "LIC-OV-0041",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_DSP",
+   "role": "dime spin",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_DSP_B_ov.mp3",
+   "sha256": "39ee070aa23cda3fe336f5776cb10c40a0990e2847047643260f8d3dff8ab9c7",
+   "licence": "LIC-OV-0042",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_DFL",
+   "role": "dime fall",
+   "candidate": "A",
+   "file": "channel/sound_kit/KIT_DFL_A_ov.mp3",
+   "sha256": "03e2b23d62ad27d71a92b2acc041abc699e50143fe50c0f7e293f024d0dedd11",
+   "licence": "LIC-OV-0043",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_DFL",
+   "role": "dime fall",
+   "candidate": "B",
+   "file": "channel/sound_kit/KIT_DFL_B_ov.mp3",
+   "sha256": "b6469346e2327e91b7d986365fbfba8c9e2cba90706586026d049bade947e734",
+   "licence": "LIC-OV-0044",
+   "status": "candidate"
+  },
+  {
+   "code": "KIT_STM",
+   "role": "stamp",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_STM_ov.mp3",
+   "sha256": "daaad886f71a57dca4b097550c1ecb4cc99d4fe3d7dd383841091c000cd6ab26",
+   "licence": "LIC-OV-0004",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  },
+  {
+   "code": "KIT_PAP",
+   "role": "paper",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_PAP_ov.mp3",
+   "sha256": "87adc8b85c0b51fefc43280186d5e0fb455eb75dc6e521dd87c3352b7b8aed92",
+   "licence": "LIC-OV-0007",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  },
+  {
+   "code": "KIT_OFF",
+   "role": "office room tone (AMB_08)",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_OFF_ov.mp3",
+   "sha256": "d349a080c913587f74b81fa7701f0442eab360538667fc2b4eb0b3ef5d81c67d",
+   "licence": "LIC-OV-0017",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  },
+  {
+   "code": "KIT_NGT",
+   "role": "night city (AMB_04)",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_NGT_ov.mp3",
+   "sha256": "343bb1a8518418758ed789ad3e414d333690867db4379ce3322ccdf1ee5c0ce8",
+   "licence": "LIC-OV-0013",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  },
+  {
+   "code": "KIT_BRD",
+   "role": "day birds (AMB_02)",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_BRD_ov.mp3",
+   "sha256": "1425fa3f8ab78b606b477c3dfb2a30827e2acab94c6b29fa981b623c1c52cd1a",
+   "licence": "LIC-OV-0011",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  },
+  {
+   "code": "KIT_BUZ",
+   "role": "lamp buzz (LGT_01)",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_BUZ_ov.mp3",
+   "sha256": "34711c9901b0b80a74759c3ee00184e7d74ff630c1e063e6129de5f75310566f",
+   "licence": "LIC-OV-0020",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  },
+  {
+   "code": "KIT_RSR",
+   "role": "riser (LGT_02)",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_RSR_ov.mp3",
+   "sha256": "6611fd78a2d0838d23b058e0b5209e9aa6445a414fd87a2b352e47490cff28e7",
+   "licence": "LIC-OV-0021",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  },
+  {
+   "code": "KIT_TST",
+   "role": "tape stop (LGT_03)",
+   "candidate": null,
+   "file": "channel/sound_kit/KIT_TST_ov.mp3",
+   "sha256": "814d3a6e62f7fc9527f7c2f7eb4593e9fec39d5564d4707b7cf22ccae56161b2",
+   "licence": "LIC-OV-0022",
+   "status": "approved",
+   "notes": "approved by Franco for 001 (same file, sha256 checked 2026-12-08)"
+  }
+ ]
+}

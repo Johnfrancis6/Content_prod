@@ -21,3 +21,12 @@ Each sound actually used still gets its own entry in `licences.json` (SO4). "Rea
 | Envato Elements | paid | unverified | unverified | unverified | — | 403 |
 | BBC Sound Effects (RemArc) | free | **no**: personal/educational only; commercial via Pro Sound Effects (paid) | yes | — | — | search only (site blocked) |
 | Freesound CC BY-NC | — | **no** (non-commercial) | — | — | — | read |
+
+## Re-read 2026-12-08 (session 12, lot U5; D-84 Q8: YouTube Audio Library **and** Freesound CC0)
+Read with curl, HTTP 200, 2026-12-08:
+- **Freesound FAQ** (CC0): "you can do pretty much what you want … even sell the sound"; raw sounds can be matched by Content ID through third-party songs that use them; the claim is disputable.
+- **CC0 1.0 deed**: "copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission".
+- **Freesound web terms**: the *site* may not be used for commercial purposes unless agreed; the sound licences govern the files.
+- **YouTube help 3376882** (Audio Library): music and SFX "won't be claimed … through the Content ID system"; CC tracks need credit in the description.
+- **Route**: the Freesound API key is refused (HTTP 401 "Invalid token", 2026-12-08), so search goes through the **Openverse API** (`license=cc0&source=freesound`, with curl because Python urllib gets 403/429, ≥ 4 s between calls), files are the Freesound HQ previews, and **CC0 is read on each sound's own Freesound page** before it enters `licences.json` (18 kit candidates checked 2026-12-08).
+- Channel sound kit: `channel/sound_kit.json` (files in Drive `channel/sound_kit/`).

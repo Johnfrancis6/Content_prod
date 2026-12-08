@@ -8,7 +8,7 @@ import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
 import voiceData from './voice_001-nvidia.json';
 import proofShots from './proof_u4_shots.json';
 import {Voice, currentLine} from './actor';
-import {Figure} from './Figure';
+import {Figure, HANDS_V3, LIGHT_DAY, LIGHT_LAMP} from './Figure';
 import {CAST} from '../cast/nvidia001';
 import {solve, P2, clamp, ease, easeInOut, lerp} from './rig';
 import {reconBoxOf, belowCard, makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
@@ -122,7 +122,10 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
   const inBack = posed.filter((p) => (p.a.spec as any).behind === 'counter' && p.a.spec.id !== sh.fg?.actor);
   const inFront = posed.filter((p) => (p.a.spec as any).behind !== 'counter' && !p.a.spec.back && p.a.spec.id !== sh.fg?.actor);
   const audience = posed.filter((p) => p.a.spec.back);
-  const fig = (p: (typeof posed)[number]) => <Figure key={p.a.spec.id} id={`${sc.id}-${p.a.spec.id}`} pose={p.pose} j={p.joints} b={p.a.build} look={p.a.look} hairLag={p.hairLag} back={p.a.spec.back} />;
+  // U5 (v2 only): rig v3 set light on characters (Lamp sections: lamp side; daylight: soft day light) and hands ×1.3; 001 (v1) unchanged
+  const figLight = v2 ? (day ? LIGHT_DAY : lamp > 0 ? LIGHT_LAMP : undefined) : undefined;
+  const figLook = (l: (typeof posed)[number]['a']['look']) => (v2 ? {...l, hands: HANDS_V3} : l);
+  const fig = (p: (typeof posed)[number]) => <Figure key={p.a.spec.id} id={`${sc.id}-${p.a.spec.id}`} pose={p.pose} j={p.joints} b={p.a.build} look={figLook(p.a.look)} hairLag={p.hairLag} back={p.a.spec.back} light={figLight} />;
   const night = !day;
   const dawn = sc.dawn !== undefined ? 1 - ease((t - sc.dawn) / 2.5) : 0; // D-62: first daylight over 2.5 s
 

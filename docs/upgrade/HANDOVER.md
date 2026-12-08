@@ -1,16 +1,13 @@
 # Session 12 upgrade — handover
 
-## Last worker: worker 5, lot U5 Characters and sound kit — HANDOFF (part 1 done, context budget)
-- Done: rig v3 (backward compatible, 001 unchanged): `lid`, `pupil`, `skew` in `Pose`; 16 named `EXPRESSIONS` (`rig.ts`); set light `FigLight` / `LIGHT_LAMP` / `LIGHT_DAY` and `HANDS_V3 = 1.3` (`Figure.tsx`); model sheet v3 `anim/ModelSheetV3.tsx`, comps `SheetV3-<id>` for key characters; sheets rendered for CH01, CH02, CH05, CH08 in `docs/previews/u5_sheet_v3_*.png`. Licence pages re-read 2026-12-08 (U5 item 1). Checklist `docs/upgrade/U5.md` (items 1, 6, 7 filled).
-- Evidence: commit 4745d62 (+ this handover commit); wd-ci 80 tests OK.
-- **Freesound API key still refused** (2026-12-08: proxy injects `Authorization: Bearer`, Freesound answers "Invalid token", same as D-72) → use **Openverse** (CC0, `source=freesound`, previews `cdn.freesound.org/...-hq.mp3`). **Use curl, not Python urllib**: urllib got HTTP 403 (user agent), then 429; curl worked (2026-12-08). Space calls ≥ 4 s; if 429, wait, do not hammer.
+## Last worker: worker 6, lot U5 part 2 — WAITING FRANCO (gate U5)
+- Done: back-view fix of the model sheets (front details hidden on back views, Lamp label inside its panel; 4 sheets re-rendered `docs/previews/u5_sheet_v3_*.png`); rig v3 wired into the v2 render path (`StoryReelV2.tsx` `figLight`, `HANDS_V3`; preview `docs/previews/u5_reel_v2_light.png`; 001 v1 unchanged); channel sound kit: 9 new sounds × A/B (18 CC0 candidates, CC0 read on each Freesound page) + 8 reused 001 sounds, all in Drive `channel/sound_kit/` with the listening file `u5_sound_kit_listening.mp4`; manifest `channel/sound_kit.json` + schema; `licences.json` LIC-OV-0027…0044; `sound_sources.md` dated reading; rules in bible §6–§7 (v2.2) and cards 04, 09.
+- Evidence: `docs/upgrade/U5.md` items 1–9 ✓; wd-ci CI OK, 80 tests.
+- Drive: rclone download was refused by the session's auto-mode check (2026-12-08); the **Google Drive connector** works for uploads (`create_file` with a `sha256:<hex>:<path>` file reference).
 
-## Next step: finish lot U5 (items 2–5, 8–10), then gate U5
-1. Sound kit search with curl via Openverse, 2 CC0 candidates (A/B) per **new** sound: workshop room tone, footsteps on wood, cloth, object down on wood, chair, cup, counter tick, dime spin, dime fall (query list in the U5 worker transcript; also fine to redo). **Reuse** the sounds Franco already approved for 001 as kit items, no new search: stamp LIC-OV-0004, paper LIC-OV-0007, office tone AMB_08 LIC-OV-0017, night city AMB_04 LIC-OV-0013, day birds AMB_02 LIC-OV-0011, lamp buzz LGT_01 LIC-OV-0020, riser LGT_02 LIC-OV-0021 + tape stop LGT_03 LIC-OV-0022 (the build → hard stop device). Files to Drive `channel/sound_kit/` (rclone re-downloaded into the scratchpad); manifest `channel/sound_kit.json` (code, role, file, licence id); each new file in `channel/licences.json`; copy the dated licence reading (U5 item 1) into `channel/sound_sources.md`.
-2. One listening file (each sound announced in order, A then B; spoken labels can be a tone + on-screen list, or narrator TTS if available), on Drive `channel/sound_kit/` + a short French list.
-3. Rules: bible (+ `system/bible.en.md` copy) and card 09 + Evaluation table: kit first; spot by dramatic moment 1–3 per scene; ambience in every scene, a removed bed replaced in the same round; music by scene turn (6–8 cues); 2–4 voice-free moments ≥ 3 s; dime = sonic signature; Q8 both sources. Card 04 (+ 06): model sheet v3 per key character, Franco validates before animation; 3–4 named characters on screen (Q11); give each key character a `mark` in its cast look.
-4. Wire rig v3 into the v2 render path: `StoryReelV2` when `v2`: `light={LIGHT_LAMP}` in Lamp sections (`LIGHT_DAY` in daylight), `hands: HANDS_V3`; 001 (v1) stays as is.
-5. wd-ci, STATE, commit, push; send `WAITING FRANCO` for gate U5: sheets (`docs/previews/u5_sheet_v3_*.png`), the listening file, and D-73 (« 3 types de bruitages pour toute la vidéo » → « ≤ 3 sons en même temps » ?).
+## Next step: gate U5 (Franco), then close U5
+Franco answers: (1) the 4 model sheets OK or changes; (2) A or B for each of the 9 new kit sounds (listening file order 1–18); (3) D-73 « 3 types de bruitages pour toute la vidéo » → « ≤ 3 sons en même temps » ?
+Then the worker for U5 closure: set `status` approved/rejected per candidate in `channel/sound_kit.json` (and « Not chosen: » prefix in the `licences.json` item of rejected ones, as for 001), record D-73 in `docs/DECISIONS.md` (+ bible §7 / card 09 if changed), tick U5 item 10, STATE, wd-ci, commit, push, `LOT U5 DONE` → U6.
 
 ## Notes for later lots
 - U7: card 06 does not yet name the shot vocabulary (only card 08 + bible §6); add one line pointing to bible §6 if the story reel should use it too. `check_reel` and the luma measurement are not in wd-ci (node + rendered video).
@@ -25,6 +22,6 @@
 ## Worker prompt
 "You are an upgrade worker of session 12. Read CLAUDE.md, docs/briefs/session_12_upgrade.md and docs/upgrade/HANDOVER.md if it exists, then do the next step it names. Talk to Franco in French."
 
-## Coordinator note (2026-12-08 13:15 UTC, after worker 5's handoff)
+## Coordinator note (2026-12-08 13:15 UTC, after worker 5's handoff) — done by worker 6
 - Seen on `docs/previews/u5_sheet_v3_CH01.png`: the **back and 3/4-back views still draw the hoodie pocket and strings** (front details), and the "Lamp (light from the lamp side)" label sits on the panel's bottom edge. Fix both in `ModelSheetV3.tsx` / the rig (check the other 3 sheets too) and re-render before gate U5.
 - Freesound: `curl https://freesound.org/apiv2/search/text/?query=paper` → HTTP 401 `{"detail":"Invalid token"}` (2026-12-08 13:14 UTC, coordinator). Openverse stays the route; for each Freesound sound, the licence must still be read on the sound's own Freesound page (CC0 only) and recorded in `channel/licences.json`.

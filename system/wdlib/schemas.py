@@ -18,7 +18,7 @@ FILE_KINDS = {
     "shots.json": "shots", "assets.json": "assets",
     "events.json": "events", "mix.json": "mix", "clearance.json": "clearance", "publish.json": "publish",
     "fingerprint.json": "fingerprint", "state.json": "state", "validations.json": "validations",
-    "media.json": "media", "evals.json": "evals", "narrator.json": "narrator", "licences.json": "licences",
+    "media.json": "media", "evals.json": "evals", "narrator.json": "narrator", "licences.json": "licences", "sound_kit.json": "sound_kit",
 }
 # JSON Lines files: one schema per line.
 JSONL_KINDS = {"fingerprints.jsonl": "fingerprint", "errors.jsonl": "errors"}

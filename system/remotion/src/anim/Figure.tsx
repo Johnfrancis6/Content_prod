@@ -146,11 +146,12 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
       <Ink d={body} fill={look.wardrobe} line={false} />
       <g clipPath={`url(#${bclip})`}>
         <ellipse cx={-bodyW * 0.68 + tx * 0.5} cy={-bodyH * 0.4} rx={bodyW * 0.36} ry={bodyH * 0.8} fill={look.wardrobeShade} />
-        {outfit === 'hoodie' && <path d={`M ${-96 + tx} ${-bodyH + 6} L ${-60 + tx} ${-bodyH + 70} Q ${tx} ${-bodyH + 98} ${60 + tx} ${-bodyH + 70} L ${96 + tx} ${-bodyH + 6} Z`} fill={look.wardrobeShade} />}
-        {outfit === 'jacket' && <path d={`M ${-56 + tx} ${-bodyH - 6} L ${tx} ${-bodyH + 130} L ${56 + tx} ${-bodyH - 6} Z`} fill={s.face} />}
-        {outfit === 'leather' && <path d={`M ${-56 + tx} ${-bodyH - 6} L ${tx} ${-bodyH + 130} L ${56 + tx} ${-bodyH - 6} Z`} fill="#3a3a3f" />}
+        {!back && outfit === 'hoodie' && <path d={`M ${-96 + tx} ${-bodyH + 6} L ${-60 + tx} ${-bodyH + 70} Q ${tx} ${-bodyH + 98} ${60 + tx} ${-bodyH + 70} L ${96 + tx} ${-bodyH + 6} Z`} fill={look.wardrobeShade} />}
+        {!back && outfit === 'jacket' && <path d={`M ${-56 + tx} ${-bodyH - 6} L ${tx} ${-bodyH + 130} L ${56 + tx} ${-bodyH - 6} Z`} fill={s.face} />}
+        {!back && outfit === 'leather' && <path d={`M ${-56 + tx} ${-bodyH - 6} L ${tx} ${-bodyH + 130} L ${56 + tx} ${-bodyH - 6} Z`} fill="#3a3a3f" />}
       </g>
-      {outfit === 'hoodie' && (
+      {/* front details (neckline, strings, pocket, lapels) are hidden on back views (U5 fix) */}
+      {!back && outfit === 'hoodie' && (
         <g>
           <path d={`M ${-64 + tx} ${-bodyH + 70} Q ${tx} ${-bodyH + 100} ${64 + tx} ${-bodyH + 70}`} fill="none" stroke={s.ink} strokeWidth={s.detailW} strokeLinecap="round" />
           <path d={`M ${-22 + tx} ${-bodyH + 88} L ${-28 + tx} ${-bodyH + 160} M ${22 + tx} ${-bodyH + 88} L ${28 + tx} ${-bodyH + 160}`} stroke={s.ink} strokeWidth={s.detailW * 0.8} strokeLinecap="round" />
@@ -159,7 +160,7 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
           </g>
         </g>
       )}
-      {(outfit === 'jacket' || outfit === 'leather') && (
+      {!back && (outfit === 'jacket' || outfit === 'leather') && (
         <g fill="none" stroke={s.ink} strokeWidth={s.detailW} strokeLinejoin="round" strokeLinecap="round" clipPath={`url(#${bclip})`}>
           <path d={`M ${-42 + tx} ${-bodyH + 4} L ${-82 + tx} ${-bodyH + 62} L ${-62 + tx} ${-bodyH + 80} L ${-76 + tx} ${-bodyH + 104} L ${tx} ${-bodyH + 130}`} />
           <path d={`M ${42 + tx} ${-bodyH + 4} L ${82 + tx} ${-bodyH + 62} L ${62 + tx} ${-bodyH + 80} L ${76 + tx} ${-bodyH + 104} L ${tx} ${-bodyH + 130}`} />

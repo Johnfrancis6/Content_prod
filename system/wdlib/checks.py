@@ -681,7 +681,7 @@ def _rerun_calc(research_dir, fact):
 def validate_channel(root=CHANNEL):
     root = Path(root)
     report = Report(root)
-    known = {"narrator.json": "narrator", "licences.json": "licences", "fingerprints.jsonl": "fingerprint", "errors.jsonl": "errors"}
+    known = {"narrator.json": "narrator", "licences.json": "licences", "sound_kit.json": "sound_kit", "fingerprints.jsonl": "fingerprint", "errors.jsonl": "errors"}
     for path in sorted(p for p in root.rglob("*") if p.is_file()):
         if path.name in IGNORED_NAMES:
             continue
