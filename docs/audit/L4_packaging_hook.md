@@ -33,9 +33,11 @@ Pattern: the competing titles state the **contrast** (bankruptcy/zero → trilli
 
 ## 4. Live hook workshop (D-81)
 Concepts are proposed one at a time in French to Franco; nothing is written in full before his OK.
+
+**Method validated by Franco (2026-12-08, in this session)**: "je valide cette méthodologie (m'expliquer les intentions du hook, attendre ma validation et mes retouches avant de concevoir)". For L5: proposed as the standing method for the hook at stage 02 (intentions explained first: concept, why it holds, second by second, match with title and thumbnail; Franco validates or retouches; only then is it written and drawn). Still open: Franco's answer on concept 1 itself and on moving the July 2026 card and the Kentucky childhood after bet one (touches D-53).
 | # | Concept | Status |
 |---|---|---|
-| 1 | "The ledger opens on a lost bet" (cold open on the crossed-out bet, contrast in 5 s, open loop on the coin still in the air) | proposed 2026-12-07, waiting for Franco |
+| 1 | "The ledger opens on a lost bet" (cold open on the crossed-out bet, contrast in 5 s, open loop on the coin still in the air) | proposed 2026-12-07; content not yet answered by Franco |
 
 ## 5. Not verified
 - 342/4: Franco's figure. CTR, impressions by source and audience retention at 0:30/1:00: need Franco's YouTube Analytics screenshots.
