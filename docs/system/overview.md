@@ -39,7 +39,7 @@ The 10 stages and their cards stay (each agent keeps its role); stages are group
 ```
 Franco: brief (subject + angle, 5 lines)               → videos/NNN-slug/00_brief/brief.md
 [A] 01 Research + 02 Fact-check (independent sub-session)      1 session
-    gate: facts (automatic: R1, R2, K1 blocking)
+    gate: facts (automatic: R1, K1 blocking)
 [B] 03 Promise sentence → plan + art direction                 1–2 sessions
     04 Casting of NEW characters only
     05 Hook workshop WITH Franco (he owns the hook) → script

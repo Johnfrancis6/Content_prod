@@ -1,22 +1,26 @@
 # Session 12 upgrade — handover
 
-## Last worker: worker 2, lot U2 Pipeline v2 — DONE (2026-12-08)
-- Done: pipeline v2 (5 blocks A–E, gates G1 story lock · G2 voice lock · G3 picture lock + final mix approval · G4 packaging) in `docs/system/overview.md`, `orchestration.md` and the header of all 10 stage cards; generic prompt `docs/system/block_prompt.md` (pointed from CLAUDE.md); card 03 promise sentence first (+ row P8); card 04 casting of new characters only; card 05 hook workshop, Franco owns the hook (+ row S7) and date card / breather after the first bet from 002; card 06 = animatic on the final voice, judged in full at G2 (voice stage 07 runs first in block C); bible v2.1 (§4, §7, §11, glossary, log) + copy; code: `--gate G1…G4`, schemas accept G1–G4 and `block_X_*` states; `wd-script`, `wd-producer`, `wd-factcheck` skills aligned. Old pipeline archived (`docs/archive/overview_pipeline_v1.md`, `orchestration_v1.md`).
-- Evidence: `docs/upgrade/U2.md` (13 items, each with file + line; cold-read table: 9 gaps found by an independent subagent, all fixed in the files).
-- wd-ci: 75 tests OK (4 new in `system/tests/test_pipeline_v2.py`).
+## Last worker: worker 3, lot U3 Evaluation v2 — DONE (2026-12-08)
+- Done: evaluation v2 (D-84 Q2, Q14). `docs/system/evaluation.md` rewritten (4 layers + system, principles, logs, retired rows); Evaluation tables of the 10 cards → **34 rows** (9 gate: R1 K1 CA1 CA5 S1 PI1 SO1 SO4 PU1 · 16 lint · 6 eye and ear: P3 T5r VO4 PI6 SO5 PU4 · 2 audience: PU5 K4 · SY1). One judge row (PU4, independent, shown before Franco's pick); v1 rubrics archived to `docs/archive/rubrics_v1/`. MO1 = non-blocking tool.
+- Code: `wd-validate` merges R2→R1, K2/K3→K1, P6→P1, T4r→PU1; CA4 → warning; VO1/2/3/5 and T1r → `LOG` lines; P8 (`plan.p8`) and S7 (`script_eval.s7`, `hook_sha256` in the hook `franco_pick` note) computed; `--gate` now refuses a missing `facts.json` and any open blocking note; CA1 is `pass: null` "provisional until G1"; scorecard skips retired ids, SY1 from `validations.json` minutes.
+- Evidence: `docs/upgrade/U3.md` (14 items with file + line; all 34 rows run on 001; 23 retired rows with reasons).
+- wd-ci: **80 tests OK** (5 new in `system/tests/test_evaluation_v2.py`).
 
-## Next step: lot U3 Evaluation v2
-Read the brief's U3 row, `docs/audit/L5_synthesis.md` §3, `docs/audit/L2*` §5, `docs/system/evaluation.md` and the Evaluation tables of the 10 cards. Create `docs/upgrade/U3.md` (checklist) first.
-Notes for U3:
-- Rows now: 64 from `wd-validate criteria` (57 + P8, S7 added by U2 + system rows). P8 (promise first) and S7 (hook workshop) are information only and **not yet computed** — implement or merge them; keep them in the ≈ 30.
-- Gate enforcement gaps (cold read): `wd-validate --gate 01/02` passes when `facts.json` is missing, and an open `blocking` note only warns (`system/wdlib/checks.py` ≈ 315). Make both fatal at the facts gate if the row stays.
-- `wd-judge` skill is still a stub (judge rows R5, P3, S6, PI4, PU4).
-- Table parser (`criteria.py` RE_ROW) reads any card table row whose first cell looks like an ID (`G1`, `P8`): don't put gate tables in cards.
-For U7: `wd-research` SKILL lines 13, 33 (central question "from the brief"; now a working question by A1, block_prompt §2); V1–V3b wording in `wd-production`, `wd-sound`, `wd-publish`, `wd-braintrust` skills; CLAUDE.md line "Nothing is built yet" is stale.
+## Next step: lot U4 Look and camera (ends at **gate U4**, Franco watches)
+Read the brief's U4 row, `docs/audit/L5_synthesis.md` §1 and §10 (Q9, Q10, Q12), `docs/audit/L3_art.md`, `docs/audit/L3c_benchmark_crayon.md`, `docs/next_video_improvements.md` (stages 06 and 08), card 08 and `system/remotion/`. Create `docs/upgrade/U4.md` (checklist) first.
+Notes for U4:
+- Add the safe-area / overlap check on rendered frames to **FR1** (lint, non-blocking; L5 #20) and update card 08's FR1 row + `evaluation.md` if its text changes (D-28).
+- Proof render: 2 scenes of 001 (one Lamp, one dialogue), before/after side by side, rendered by segment (`-ss/-t`; 4 CPU, ≈ 15 GB RAM). Then send `WAITING FRANCO: <question>` — the chain waits at gate U4.
+- Any image generation: describe it to Franco first and wait for his OK.
+
+## Notes for later lots
+- U6: clearance item "The title promises what the video delivers" duplicates PU4 (L2 F1.3): drop it or point it at PU4 in `system/publish/clearance.py`.
+- U7: V1–V3b wording in skills (`wd-sound`, `wd-production`, `wd-publish`, `wd-braintrust`); `wd-research` SKILL lines 13, 33 (central question "from the brief"; now a working question by A1); CLAUDE.md "Nothing is built yet" is stale.
 
 ## Open questions (for Franco, via the coordinator; none blocks the chain)
-- D-43 ("one dedicated visual session per video") is kept as a step: A3 prepares the look in block B, Franco picks it at G1 from real frames; a dedicated session is added only if he asks (card 03). Confirm at gate U7.
+- D-43 ("one dedicated visual session per video") kept as a step; confirm at gate U7.
 - D-73 stays for gate U5.
+- SY1 target: L2 asked whether Franco wants his time measured at all; v2 keeps SY1 (≤ 16 h for 002, L5 §4) from the gate records. Confirm at gate U7.
 
 ## Worker prompt
 "You are an upgrade worker of session 12. Read CLAUDE.md, docs/briefs/session_12_upgrade.md and docs/upgrade/HANDOVER.md if it exists, then do the next step it names. Talk to Franco in French."

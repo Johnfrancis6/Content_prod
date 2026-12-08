@@ -1,5 +1,5 @@
 # 01 Research
-**Block**: A (research + fact-check, 1 session) · **Gate**: automatic facts gate (R1, R2, K1), then block B · **Owner**: A1 (`wd-research`) · **Feeds**: 02, 03 · **Practice**: P10 (primary sources, public source sheet)
+**Block**: A (research + fact-check, 1 session) · **Gate**: automatic facts gate (R1, K1), then block B · **Owner**: A1 (`wd-research`) · **Feeds**: 02, 03 · **Practice**: P10 (primary sources, public source sheet)
 
 ## Goal
 Build the video's fact base and story dossier: timeline, actors, key figures (growth, money flows when they matter), turning points, disputed points, and a documented answer to the video's **working central question** — proposed by A1 from the brief's angle (the brief holds only subject and angle) and confirmed or changed in the plan, block B (D-38) ("unknown" is a valid answer).
@@ -29,12 +29,7 @@ Build the video's fact base and story dossier: timeline, actors, key figures (gr
 - `central_question` holds an answer backed by fact ids, or `confidence: "unknown"`.
 - Stage 02 has left no `blocking` note open.
 
-## Evaluation (method details in `evaluation.md`)
+## Evaluation (evaluation v2, D-84 Q2; method details in `evaluation.md`)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| R1 | Traceability: facts with source + locator; sensitive facts also with an exact quote | 100 % | auto (schema) — blocking |
-| R2 | Calculations reproduce: each `calc` script re-run gives the stored value | 100 % | auto — blocking |
-| R3 | Primary sources: share of the facts used in the script that come from a primary source | ≥ 60 % (starting guess) | auto, after stage 05 |
-| R4 | Fact-check correction rate: key facts marked `corrected` or `contested` by stage 02 | ≤ 10 % (starting guess) | auto, from `notes.json` |
-| R5 | Dossier usefulness for the writer (central question answered, turning points, disputed points: all present and clear) | judge ≥ 3.5 / 5 | judge, rubric J-R |
-| R6 | Quote fidelity: every stored quote is found in its hashed source copy, and every copy matches its sha256 (added 2026-12-04, stage 01 session) | 100 % | auto (`wd-research verify`) |
+| R1 | Traceability: every fact has a source and a locator; sensitive facts also an exact quote and a hashed source copy; each `calc` script, re-run, gives the stored value (includes ex R2). Quote fidelity (ex R6) is the `wd-research verify` step, run before hand-off | 100 % | auto (schema + calc re-run) — **gate, blocking** |

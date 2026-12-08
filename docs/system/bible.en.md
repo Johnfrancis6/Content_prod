@@ -62,7 +62,7 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 - **[decided]** YouTube allows the same intro or outro on every video. **[starting point]** No fixed intro; a short end sound motif is enough.
 
 ## 6. Visual charter
-- **[decided D-14]** **Mixed system**: Gemini images (made by hand by Franco) and Remotion code, mixed scene by scene with production, provided the quality is there (measured by `evaluation.md`, criteria PI4 and PI6). Examples: a set as an image with an interface animated in code; an image used as the base of drawings animated in code; characters in code.
+- **[decided D-14]** **Mixed system**: Gemini images (made by hand by Franco) and Remotion code, mixed scene by scene with production, provided the quality is there (measured by `evaluation.md`, criterion PI6). Examples: a set as an image with an interface animated in code; an image used as the base of drawings animated in code; characters in code.
 - **[decided D-10, D-11]** **Sticker** characters: cut-outs placed on backgrounds; a hand-drawn cartoon look, big round head, small dot eyes, scribbled documents. A white-bordered die-cut sticker look is rejected.
 - **[decided D-30]** **Base style**:
   - `inputs/style/standing_reference_02.png`, with the proportions of cast v2 (head = 1; body 0.92 × 1.18; legs 0.64), preview `docs/previews/compare_cast_v2.png`;

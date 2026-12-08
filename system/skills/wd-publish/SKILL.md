@@ -29,4 +29,4 @@ A5 Check & publish: early legal review from the story reel, then final clearance
 - caricaturing a real person
 
 ## Checks
-Blocking: T4r (`--gate V1`), PU1 (`--gate 10`).
+Blocking: PU1 (`--gate G4`), which includes the open blocking legal notes (ex T4r). PU4: an independent judge session (rubric J-U), shown to Franco before he picks.

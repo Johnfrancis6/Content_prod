@@ -9,6 +9,7 @@ from .evals import latest, load
 GATES = ["V1", "V2", "V3a", "V3b", "G1", "G2", "G3", "G4"]  # v1 (001) then v2 (D-84 Q1)
 
 
+
 def _fmt(v):
     if isinstance(v, float):
         return f"{v:g}"
@@ -43,7 +44,7 @@ def _trend(video_dir, current):
     parts = []
     for cid in sorted(series):
         s = series[cid]
-        if len(s) >= 2 and cid in current:
+        if len(s) >= 2 and cid in current and cid in registry():
             arrow = "↑" if s[-1] > s[0] else "↓" if s[-1] < s[0] else "→"
             parts.append(f"{cid} {_fmt(s[0])}→{_fmt(s[-1])} {arrow}")
     return "Trend (last 5 videos): " + ("   ".join(parts) if parts else "no criterion measured twice yet")
@@ -53,7 +54,7 @@ def render(video_dir, today=None):
     video_dir = Path(video_dir)
     doc = load(video_dir)
     reg = registry()
-    cur = latest(doc)
+    cur = {k: v for k, v in latest(doc).items() if k in reg}  # retired v1 ids (evaluation.md > Retired rows) are skipped
     today = today or _dt.date.today().isoformat()
     number = video_dir.name.split("-")[0]
 
@@ -82,7 +83,7 @@ def render(video_dir, today=None):
             worst += f" ({', '.join(extra)})"
         lines.append(f"{name:<16}{total:>8}{npass:>6}{nbelow:>7}   {worst}")
 
-    vpath = video_dir / "validations.json"
+    vpath = video_dir / "validations.json"  # the gate records (formats.md), one entry per gate
     gates = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else []
     scores = []
     for g in GATES:
@@ -99,8 +100,9 @@ def render(video_dir, today=None):
 
     sysd = doc.get("system", {})
     parts = []
-    if "franco_minutes" in sysd:
-        parts.append(f"Franco {_hours(sysd['franco_minutes'])} (target ≤ 6h)")
+    minutes = sysd.get("franco_minutes", sum(v.get("minutes", 0) for v in gates))  # SY1 (evaluation.md)
+    if minutes:
+        parts.append(f"Franco {_hours(minutes)} (SY1 target ≤ 16h for 002)")
     if "gates_first_pass" in sysd and "gates_total" in sysd:
         parts.append(f"{sysd['gates_first_pass']}/{sysd['gates_total']} gates first pass")
     if "days_brief_to_upload" in sysd:

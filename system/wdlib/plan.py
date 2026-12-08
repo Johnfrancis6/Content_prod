@@ -195,3 +195,27 @@ def p6(text, parsed, facts):
                 bad.append(f"line {n}: figure without a fact id: {s[:70]}")
     total = lines + 1
     return round(max(0.0, 1 - len(bad) / total), 3), bad
+
+
+PROMISE_LINES = ["Title idea", "Thumbnail idea", "First 5 s"]
+PROMISE_MAX_WORDS = 30
+
+
+def p8(text):
+    """P8 promise first (card 03, D-84 Q1): the Promise section opens with one promise sentence (≤ 30 words, alone on
+    its line, not a list item), then `- Title idea:`, `- Thumbnail idea:` and `- First 5 s:` lines. (value, failures)."""
+    body = _section_text(text, "## Promise")
+    if body is None:
+        return 0.0, ["no '## Promise' heading"]
+    lines = [l.strip() for l in body.splitlines() if l.strip()]
+    bad, items = [], 1 + len(PROMISE_LINES)
+    first = lines[0] if lines else ""
+    if not first or first.startswith(("- ", "* ", "#")):
+        bad.append("the Promise section does not open with the promise sentence (a plain line before the list)")
+    elif len(first.split()) > PROMISE_MAX_WORDS:
+        bad.append(f"promise sentence has {len(first.split())} words (> {PROMISE_MAX_WORDS})")
+    labels = [re.sub(r"[*_]", "", l[2:]).split(":")[0].strip().lower() for l in lines[1:] if l.startswith("- ")]
+    for name in PROMISE_LINES:
+        if name.lower() not in labels:
+            bad.append(f"no '- {name}:' line after the promise sentence")
+    return round(1 - len(bad) / items, 3), bad

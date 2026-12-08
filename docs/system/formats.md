@@ -53,7 +53,7 @@ Times are in **seconds**, with 3 decimals, counted from the start of the video. 
  "money_flows": [{"id": "M01", "from": "Consortium", "to": "Shareholders", "amount_fact": "F012"}],
  "central_question": {"question": "How did a cheap ride become a $9bn bet?", "answer": "…", "facts": ["F012", "F031"], "confidence": "documented"}}
 ```
-Each `calc/Fnnn.py` uses the standard library only and prints the value as the **last line of stdout**; R2 reruns it and compares with `value` at the stored precision.
+Each `calc/Fnnn.py` uses the standard library only and prints the value as the **last line of stdout**; R1 reruns it (ex R2) and compares with `value` at the stored precision.
 `type`: fact · estimate · allegation · opinion. `status`: verified · contested. `risk`: normal · sensitive. Colour levels A–D: bible §4. `confidence`: documented · partial · unknown. `money_flows` is optional (only when money moving is part of the story, D-37).
 
 ## `script.md` (A2, master) → `script.json` (generated)
@@ -95,7 +95,7 @@ CH01 (irony): Sure. Cheap for who?
 
 ## `plan.md` (A2 + A3): free text under four mandatory headings
 `## Promise` (title idea · thumbnail idea · what the viewer will understand) · `## Shape` (device and why · hook type · point of view · ending · the cut-off line `- Cut-off: YYYY-MM-DD — on screen: "…"` · a `### Planned fingerprint` list with the 8 fields of `fingerprint.json`, `- hook: …` · a `### Dialogue budget` subsection (since stage 04, D-49): `- Spoken words: N` and a table `| Snn | who | lines | words |`, words may be a sum `47 + 6 + 14`; P7 computes the planned share, P6 skips these counts) · `## Sections` (one list line each, with its estimated time and the relaunch it carries: `- S02 · The cheap ride [0:40–1:55] — relaunch: …`) · `## Art direction` (style notes · image/code mix · colour-script summary · cast needs).
-Every figure or date in `plan.md` cites its fact (`[F012]`). Checked by P1, P2, P5, P6, P7 (stage card 03).
+Every figure or date in `plan.md` cites its fact (`[F012]`). Checked by P1 (with ex P6), P2, P5, P8 (stage card 03); the `### Dialogue budget` subsection is kept as a writing aid (ex P7, S2 measures the script).
 
 ## `colour_script.json` (A3)
 ```json
@@ -116,7 +116,7 @@ Optional: `direction` (A Lamp, B Daylight, C Print or a mix, D-43) and `status` 
            "sheet": "cast/CH01_sheet.png", "component": "system/remotion/characters/Egg.tsx", "status": "locked"}}]}
 ```
 Story fields added by D-48: `tier` (`key` · `tertiary` · `extra`; an extra never speaks), `speech` (`none` · `quotes_only` · `free`; a real person is `none` or `quotes_only`, never `free`), `quote_facts` (the facts whose quotes hold a real person's own words), `identified_by` (caption card and one documented attribute, never exaggerated features), `silent_scenes` (documented situations where a real person acts silently, with fact ids). Example of a real person (story only): `"real_person": true, "tier": "key", "speech": "quotes_only", "quote_facts": ["F007"], "identified_by": "caption card with his name; black leather jacket in scenes after 2010", "silent_scenes": ["Denny's booth, 1993"]`.
-Look fields added at stage 04 (2026-12-05): `poses`, `mouths`, `brows` (the shapes drawn on the sheet, from the bible §6 lists; CA4 counts ≥ 4 poses and ≥ 3 mouths for key and tertiary characters). `sheet` is a path in the video folder (`03_cast/sheets/CH01_sheet.png`, rendered from `system/remotion/src/cast/`) or in Drive (`cast/…`). Voice `status` may be `not_needed` for a character that never speaks (`speech: none`): CA1 then needs no voice lock.
+Look fields added at stage 04 (2026-12-05): `poses`, `mouths`, `brows` (the shapes drawn on the sheet, from the bible §6 lists; `wd-validate` warns below 4 poses or 3 mouths for key and tertiary characters, ex CA4). `sheet` is a path in the video folder (`03_cast/sheets/CH01_sheet.png`, rendered from `system/remotion/src/cast/`) or in Drive (`cast/…`). Voice `status` may be `not_needed` for a character that never speaks (`speech: none`): CA1 then needs no voice lock.
 `voice_briefs.md` gives each brief in French for Franco: the character, the voice style (gender, age, accent, timbre, pace), the Voice Library filters and search words, what to avoid (for a real person: anything that would sound like them), a Voice Design prompt as plan B, and a 15–25 s sample sentence in English.
 
 ## `ear_proposals.json` (A4 proposes, A2 decides)
@@ -153,8 +153,8 @@ One entry per key fact (every `sensitive` fact + every fact of `central_question
 ```
 - Heading `## Fnnn · verdict`; verdict: `confirmed` · `corrected` (the fact needed a change, sent as a note) · `contested` (a serious source disagrees; the script must attribute both).
 - `- reread:` at least one (the source, the locator, what matches or not).
-- `- search:` at least one, written `query → what was found` (web, or another source copy named in brackets). **K2** counts the key facts with a verdict, a re-read and such a search, and checks the verdict matches `counter_check` in `facts.json` once A1 has written it.
-- `## Files read`: every file the checker opened in the session. **K3** = number of lines naming `dossier.md` (must be 0).
+- `- search:` at least one, written `query → what was found` (web, or another source copy named in brackets). **K1** (ex K2) counts the key facts with a verdict, a re-read and such a search, and checks the verdict matches `counter_check` in `facts.json` once A1 has written it.
+- `## Files read`: every file the checker opened in the session. K1 (ex K3) also requires 0 lines naming `dossier.md`.
 
 ## `lines.json` and `blocks.json` (A4)
 ```json
@@ -182,7 +182,7 @@ The table read and the story reel live on Drive (scratch voices, never published
   {"id": "L02.03.02", "speaker": "NARRATOR", "start": 135.5, "end": 140.4, "match": 0.917, "heard": "The license was cheap."}],
  "scratch": "never published"}
 ```
-`storyreel.json` is written by `system/remotion/src/reel/make_board.py`: one entry per block with its time on the reel and its still on the board. **T1r** = blocks of `script.json` with an entry whose `to_s` is after `from_s` and which has a still.
+`storyreel.json` is written by `system/remotion/src/reel/make_board.py`: one entry per block with its time on the reel and its still on the board. The coverage log (ex T1r, `LOG` line of `wd-validate`) = blocks of `script.json` with an entry whose `to_s` is after `from_s` and which has a still.
 ```json
 {"video": "001-example", "version": 1, "script_version": 3, "look": "A", "timing": "measured (table read)",
  "render": {"file": "storyreel/v1/story_reel_v1.mp4", "width": 960, "height": 540, "fps": 30, "seconds": 655.2, "size_bytes": 41000000, "render_s": 900, "date": "2026-11-02"},

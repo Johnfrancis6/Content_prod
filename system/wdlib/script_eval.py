@@ -84,3 +84,26 @@ def s5(script):
     mean = sum(lengths) / len(lengths) if lengths else 0.0
     ok = not multi and mean <= SENTENCE_MAX_WORDS
     return len(multi), ok, f"{len(multi)} sentence(s) with more than one figure; mean sentence {mean:.1f} words over {len(lengths)}", multi
+
+
+def hook_text(script):
+    """The words of every line in a block marked `hook: yes`, one line per row (the text Franco approves, D-84 Q4)."""
+    return "\n".join(line["text"] for s in script["sections"] for b in s["blocks"] if b.get("hook") for line in b["lines"])
+
+
+def s7(script, notes, video_number):
+    """S7 hook workshop (card 05, D-84 Q4). Franco's OK is a closed `franco_pick` note with target `hook` whose
+    evidence holds `hook_sha256=<hex>` of hook_text() at the time of the OK. (value 'yes'/'no', pass, note)."""
+    import hashlib
+    current = hashlib.sha256(hook_text(script).encode("utf-8")).hexdigest()
+    picks = [n for n in notes if n.get("stage") == "franco_pick" and n.get("target") == "hook" and n.get("status") == "closed"]
+    if not picks:
+        if video_number < 2:
+            return None, None, "no hook franco_pick note; the hook workshop applies from 002 (D-84 Q4)"
+        return "no", False, "no closed franco_pick note with target 'hook' (Franco's OK of the hook)"
+    m = re.search(r"hook_sha256=([0-9a-f]{64})", picks[-1].get("evidence") or "")
+    if not m:
+        return "no", False, f"{picks[-1]['id']}: evidence has no hook_sha256=<hex> (record it when Franco says OK)"
+    if m.group(1) != current:
+        return "no", False, f"hook lines changed after Franco's OK ({picks[-1]['id']}); show him the new hook"
+    return "yes", True, f"hook = Franco's OK ({picks[-1]['id']})"

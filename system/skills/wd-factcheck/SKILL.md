@@ -14,18 +14,18 @@ An independent pass so that the writer never builds on a wrong or unattributed k
 ## Inputs
 `01_research/facts.json` and the hashed source copies (Drive `videos/VIDEO/sources/`), plus any source found during the contradiction search.
 
-## Prohibited (independence, K3)
+## Prohibited (independence, part of K1)
 - Opening, grepping or catting `dossier.md`, or reading A1's session. Exclude it from every search (`--glob '!**/dossier.md'`).
 - Editing `facts.json`: corrections go to A1 as notes.
-- Log every file you open in `## Files read` of `counter_check.md` as you go (K3 counts lines naming `dossier.md`; it must be 0).
+- Log every file you open in `## Files read` of `counter_check.md` as you go (K1 counts lines naming `dossier.md`; it must be 0).
 
 ## Tools
-- `system/bin/wd-research drive pull VIDEO --rclone PATH`: fetch the source copies first. It must end with "R6 clean" (same hashed copies as A1). rclone goes in the scratchpad, never in the repo.
+- `system/bin/wd-research drive pull VIDEO --rclone PATH`: fetch the source copies first. It must end with "R6 clean" (quote fidelity check) (same hashed copies as A1). rclone goes in the scratchpad, never in the repo.
 - `system/bin/wd-factcheck keys VIDEO`: the key facts (all `sensitive` + every `central_question.facts`).
 - `system/bin/wd-factcheck reread VIDEO Fnnn`: the paragraph holding the fact's quote, with its neighbours.
 - `system/bin/wd-research find VIDEO SRCnn "phrase"`, `filings CIK`, `xbrl CIK CONCEPT`: search other source copies and EDGAR.
 - Web search: for press accounts and later events. A press site that blocks fetches is logged as such.
-- `system/bin/wd-factcheck check VIDEO`: K1, K2, K3.
+- `system/bin/wd-factcheck check VIDEO`: K1 (verdicts, contradiction search, independence).
 
 ## Stage logic, for each key fact
 1. **Re-read** the locator in the copy and check, one by one: claim · value · unit · date (`as_of`) · type (fact / estimate / allegation / opinion) · wording. Check also that the quote is the words of whoever it is attributed to. For a calc fact: re-read each input and redo the arithmetic.
@@ -46,7 +46,7 @@ An independent pass so that the writer never builds on a wrong or unattributed k
 - Then A1, in a **separate step**, applies or refuses each note, writes `counter_check` on each key fact and bumps `facts.json` to version N+1 with `changes`. Franco settles refused notes at G1 (pipeline v2; V1 for 001).
 
 ## Checks
-- `wd-validate video videos/VIDEO --gate 02 --write-evals`: K1 (blocking, from `facts.json`), K2 (structure of `counter_check.md`, verdict equal to `facts.json` once written), K3 (file-read log).
+- `wd-validate video videos/VIDEO --gate 02 --write-evals`: K1 (blocking: verdicts from `facts.json`, structure of `counter_check.md` with verdicts equal to `facts.json`, and the file-read log; ex K2, K3).
 - Self-check before handing over: every quote you cite exists in its copy; every "→" names a real result; nothing in `## Files read` names the dossier.
 
 ## Lessons from 001-nvidia (2026-12-04)

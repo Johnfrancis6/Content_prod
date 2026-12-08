@@ -27,14 +27,11 @@ Choose how this story will be told and shown, **in this order**:
 - Every Braintrust round-1 note (independent subagent, inside block B) is closed or refused with a reason.
 - The promise sentence is written and the title idea, thumbnail idea and first 5 s derive from it.
 
-## Evaluation
+## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| P1 | Structure: the 4 headings are present; every section names its relaunch and its estimated time; times run from 0:00 without gaps; no section is longer than 90 s (a relaunch at least every 90 s, bible §4); planned runtime 10–12 min | 100 % | auto (`wdlib/plan.py`, since stage 03 session) |
-| P2 | Variety: fields of the planned fingerprint (`### Planned fingerprint` in `plan.md`) that differ from each of the last 4 videos; value = the smallest count | ≥ 3 of 8 (information only, D-13) | auto vs `fingerprints.jsonl` (recorded, never pass/fail) |
-| P3 | Hook and promise strength: does the promise create a question the viewer wants answered, and does the hook pay it within 40 s? | judge ≥ 3.5 / 5 | judge, rubric J-P |
-| P8 | Promise first (D-84 Q1, added by lot U2): the Promise section opens with one promise sentence (≤ 30 words) and its `Title idea`, `Thumbnail idea` and `First 5 s` lines follow it | present, 100 % | auto (`plan.md`), information only; from 002 |
-| P4 | Braintrust round 1: notes of stage `braintrust_1` with `problem`, `effect` and `suspected_cause` filled in | ≥ 3 notes, 100 % in that form | auto |
-| P5 | Colour script: sections of the plan (then of the script) that have a colour entry with mood, key colour, accent and light | 100 % | auto (schema + coverage) |
-| P6 | Facts in the plan: every line holding a figure or date cites an `F` id of `facts.json`; no cited fact is dated after the plan's cut-off (D-46) | 100 % | auto (informs; at the script, S1 holds the gate) |
-| P7 | Dialogue budget (D-19, D-49): planned dialogue words ÷ spoken words, from the `### Dialogue budget` subsection of `plan.md` (`- Spoken words: N` and one row per section with lines and words); P6 skips that subsection | 10–25 % (pilot target ≈ 20 %, D-49) | auto (`wdlib/plan.py`, since stage 04 session), information only; the converter measures the real share at stage 05 |
+| P1 | Plan lint: the 4 headings; every section names its relaunch and its estimated time; times run from 0:00 without gaps; no section longer than 90 s; planned runtime 10–12 min; every line holding a figure or date cites an `F` id, none dated after the cut-off (D-46; includes ex P6) | 100 % | lint (`wdlib/plan.py`), non-blocking |
+| P2 | Variety: fields of the planned fingerprint (`### Planned fingerprint`) that differ from each of the last 4 videos; value = the smallest count | ≥ 3 of 8 (information only, D-13) | lint vs `fingerprints.jsonl` (recorded, never pass/fail) |
+| P8 | Promise first (D-84 Q1): the Promise section opens with one promise sentence (≤ 30 words, alone on its line), then `- Title idea:`, `- Thumbnail idea:` and `- First 5 s:` | 100 % | lint (`wdlib/plan.py` p8), non-blocking; pass/fail from 002 |
+| P5 | Colour script: sections of the plan (then of the script) with a colour entry (mood, key colour, accent, light) | 100 % | lint (schema + coverage), non-blocking |
+| P3 | Hook workshop (D-84 Q4): Franco OKs the hook intentions before any hook line is written, then the written hook; his score of the hook and promise | Franco ≥ 4 / 5 | Franco, eye and ear (workshop in block B, score at G1), one score + one sentence |

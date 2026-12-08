@@ -28,11 +28,10 @@ Add sound effects, ambience and music on top of the locked picture (D-08), then 
 - Every event is either used or marked `skipped` with a reason.
 - Franco has recorded his G3 verdict (picture and mix together) in `validations.json`.
 
-## Evaluation
+## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| SO1 | Loudness of the final mix | −14 LUFS ± 0.5 integrated; true peak < −1 dBTP | auto (ffmpeg) — blocking |
-| SO2 | Voice clarity: music stem loudness below the voice stem during speech | ≥ 12 LU (starting guess) | auto (per-stem `ebur128`) |
-| SO3 | Spotting coverage: events used or skipped with a reason | 100 % | auto (`mix.json` vs `events.json`) |
-| SO4 | Licences: sounds in the register | 100 % | auto — blocking |
-| SO5 | Mix: emotion supports the picture; nothing masks the voice | Franco ≥ 4 / 5 | Franco at G3 |
+| SO1 | Loudness of the final mix | −14 LUFS ± 0.5 integrated; true peak < −1 dBTP | auto (ffmpeg) — **gate, blocking** |
+| SO2 | Voice clarity: music stem loudness below the voice stem during speech | ≥ 12 LU (starting guess) | lint (per-stem `ebur128`), non-blocking |
+| SO4 | Licences: every sound and track used is in `channel/licences.json` | 100 % | auto — **gate, blocking** |
+| SO5 | Mix: emotion supports the picture; nothing masks the voice | Franco ≥ 4 / 5 | Franco, eye and ear at G3 (final mix approval) |

@@ -44,13 +44,12 @@ The `script.md` → `script.json` converter, and the automatic fact check (`wd-v
 - The hook is the one Franco approved (its `franco_pick` note exists and no hook line changed since).
 - Franco has recorded his **G1** verdict in `validations.json` (one score, one sentence): script and cast are **locked**. A table read with scratch voices is optional (the final voice of block C replaces it).
 
-## Evaluation
+## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| S1 | Fact links: numbers, names and dates without a valid `[F]` / `[C]` | 0 | auto — blocking |
-| S2 | Dialogue share (D-19) | 10–25 % of running time | auto (`script.json` stats: words of every speaker but the narrator ÷ all spoken words, equal to running time at one rate) |
-| S3 | Hook timing, at the rate basis (`wpm_used`) | hook payoff ≤ 15 s; hook block ≤ 40 s | auto (hook payoff = end of the first line with tone `hook`; hook = blocks `hook: yes`) |
-| S4 | Relaunch rhythm: longest stretch without a relaunch line | ≤ 90 s estimated | auto (lines tagged `relaunch`, from 0 s to the end, silences counted) |
-| S5 | Ear: sentences with more than one figure / mean sentence length | 0 / ≤ 20 words (starting guess) | auto (a figure = digits not glued to letters, years excluded) |
-| S7 | Hook workshop (D-84 Q4, added by lot U2): a `franco_pick` note on the hook intentions is dated on or before the first `script.md` version holding hook lines, and no hook line changed after Franco's last OK | yes | auto (`notes.json` + script versions), information only; from 002 |
-| S6 | Story pull: would a viewer with no finance background follow the company's story and want the answer (D-39)? | judge ≥ 3.5 / 5 | judge, rubric J-S |
+| S1 | Fact links: numbers, names and dates without a valid `[F]` / `[C]` | 0 | auto — **gate, blocking** |
+| S2 | Dialogue share (D-19, D-49; includes ex P7) | 10–25 % of running time | lint (`script.json` stats: words of every speaker but the narrator ÷ all spoken words), non-blocking |
+| S3 | Hook timing, at the rate basis (`wpm_used`): it times the hook, Franco judges it (P3) | hook payoff ≤ 15 s; hook block ≤ 40 s | lint (payoff = end of the first line with tone `hook`; hook = blocks `hook: yes`), non-blocking |
+| S4 | Relaunch rhythm: longest stretch without a relaunch line | ≤ 90 s estimated | lint (lines tagged `relaunch`, silences counted), non-blocking |
+| S5 | Ear: sentences with more than one figure / mean sentence length | 0 / ≤ 20 words (starting guess) | lint (a figure = digits not glued to letters, years excluded), non-blocking |
+| S7 | Hook = Franco's OK (D-84 Q4): a closed `franco_pick` note with `target: "hook"` holds `hook_sha256=<hex>` of the hook lines he approved, and the current hook lines hash to it | yes | lint (`notes.json` + `script.json`, `script_eval.s7`), non-blocking; from 002 |

@@ -92,10 +92,11 @@ class PlanTests(unittest.TestCase):
             write(folder, "02_story/colour_script.json", ex["colour_script"])
             report = checks.validate_video(folder)
             r = {x["id"]: x for x in report.results}
-            self.assertTrue(r["P1"]["pass"])
             self.assertIsNone(r["P2"]["pass"])
             self.assertFalse(r["P5"]["pass"])           # the example colours S01 only
-            self.assertFalse(r["P6"]["pass"])           # no facts.json in the template: F012 unknown
+            self.assertFalse(r["P1"]["pass"])           # P1 includes ex P6: no facts.json in the template, F012 unknown
+            self.assertIn("structure 1.0", r["P1"]["note"])
+            self.assertIsNone(r["P8"]["pass"])          # information only on 001 (from 002)
             self.assertFalse(any(x["blocking"] for x in r.values() if x["id"].startswith("P")))
 
     def test_p7_dialogue_budget(self):
@@ -138,9 +139,10 @@ class PlanTests(unittest.TestCase):
                 {"id": "CH02", "label": "b", "story": silent, "voice": {"brief": "no voice", "status": "not_needed"},
                  "look": dict(look, poses=["idle", "think"], sheet="cast/CH02_sheet.png")}]}
             write(folder, "03_cast/cast.json", cast)
-            r = {x["id"]: x for x in checks.validate_video(folder, gate="06").results}
-            self.assertEqual(r["CA4"]["value"], 0.5)
-            self.assertIn("CH02: 2 poses", r["CA4"]["evidence"][0])
+            report = checks.validate_video(folder, gate="06")
+            r = {x["id"]: x for x in report.results}
+            self.assertNotIn("CA4", r)                                # ex CA4: a lint warning (evaluation v2)
+            self.assertTrue(any("model sheet: CH02: 2 poses" in w for w in report.warnings))
             self.assertTrue(r["CA1"]["pass"])                         # CH02 never speaks: no voice to lock
             cast["characters"][1]["story"] = dict(silent, speech="free")
             write(folder, "03_cast/cast.json", cast)

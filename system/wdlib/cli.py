@@ -28,6 +28,9 @@ def _print_report(report, quiet=False):
         tag = " (blocking)" if r.get("blocking") else ""
         detail = r.get("note") or (r.get("evidence") or [""])[0]
         print(f"{mark}    {r['id']}{tag} = {r['value']}  [{r['threshold']}] {detail}".rstrip())
+    for r in getattr(report, "logs", []):
+        mark = {True: "ok", False: "over", None: "-"}[r["pass"]]
+        print(f"LOG     {r['id']} {mark} = {r['value']}  {r.get('note') or ''}".rstrip())
     if not quiet:
         status = "OK" if not report.errors else f"{len(report.errors)} error(s)"
         print(f"--      {report.rel(report.root)}: {len(report.checked)} file(s) checked, {status}")

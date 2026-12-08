@@ -12,14 +12,14 @@ The producer (`wd-producer`) runs the chain. It reads every file, writes only `s
 ## Blocks, triggers and stops
 | Block | Starts when | Stages, in order | Stops for Franco (inside the block) | Ends with |
 |---|---|---|---|---|
-| A | `00_brief/brief.md` is committed (if missing: ask Franco for subject + angle, 5 lines) | 01 Research → 02 Fact-check in an **independent sub-session** (a subagent or session that never reads `dossier.md`) → A1 answers the notes | none | automatic gate: R1, R2, K1 pass, no `blocking` note open; `facts.json` locked at vN |
+| A | `00_brief/brief.md` is committed (if missing: ask Franco for subject + angle, 5 lines) | 01 Research → 02 Fact-check in an **independent sub-session** (a subagent or session that never reads `dossier.md`) → A1 answers the notes | none | automatic gate: R1, K1 pass, no `blocking` note open; `facts.json` locked at vN |
 | B | block A ended | 03 **promise sentence first**, then plan + art direction (Braintrust round 1 as an independent subagent) → 04 casting of **new** characters only → 05 hook workshop → script | (1) hook workshop: intentions → Franco's OK and retouches → then writing (card 05); (2) voice samples of new characters (card 04) | **G1 story lock** |
 | C | G1 approved | 07 final voice (background CPU job) → 06 animatic on the real voice timing → story notes session (Braintrust round 2) + early clearance, as independent subagents | none | **G2 voice lock**: Franco watches the animatic in full with the voice |
 | D | G2 approved | 08 picture → internal picture lock (`picture_lock.mp4`, `events.json` + lock hash) → 09 sound on the channel sound kit → mix | music shortlist (D-63: stage 09 works with Franco) | **G3 picture lock + final mix approval** |
 | E | G3 approved | 10 clearance → title from the promise, 2–3 thumbnail **descriptions** → PU4 judged independently → images only after Franco's OK → publish package | thumbnail descriptions (D-84 Q7) | **G4 packaging**; Franco uploads |
 | After | day 7 | PU5, CTR, retention from Franco's screenshots (D-84 Q16: later) | — | `evals.json` |
 
-Dailies: after each render batch of block D, judge rubric J-V on the new blocks (PI4).
+Dailies: after each render batch of block D, A3 reviews the new blocks against their `intent` on a contact sheet; Franco judges the picture once, at G3 (PI6). The judge dailies row PI4 was retired by evaluation v2 (D-84 Q2).
 
 ## At a gate (G1–G4)
 1. The session prepares **the real thing**: G1 the promise, the plan, the hook (already Franco's), the full script and the cast; G2 the animatic MP4 with the final voice, full length; G3 the final cut with the mix, full length; G4 2–3 titles, the thumbnail options and the description. A summary image may help, never replace (D-84 Q1).

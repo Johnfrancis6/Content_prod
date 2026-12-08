@@ -62,9 +62,9 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 
 ## Checks
 - Stage 03: P5 (every section coloured), PI6 contrast computed for the money colour (recorded in the plan).
-- Stage 04: CA4 (auto count; Franco ≥ 4/5 at V1).
-- Stage 06: T1r (every block has a still and a time on the reel, 100 %).
-- Stage 08: PI1 blocking (`--gate 08`). Visual grammar from the style session (D-32, D-41).
+- Stage 04: model-sheet counts are lint warnings (ex CA4); Franco judges the sheets at G1 (T5r).
+- Stage 06: reel coverage log (ex T1r); Franco watches the animatic in full at G2 (T5r).
+- Stage 08: PI1 blocking (`--gate G3`); PI2, PI3, FR1 lint; MO1 is a tool (D-84 Q14), overruns listed for Franco at G3. Visual grammar from the style session (D-32, D-41).
 
 ## Lessons from 001-nvidia (2026-12-05)
 - A daylight key (`#5b7a86`) gave amber figures a contrast of 2.6: daylight sections need a panel behind figures.

@@ -26,11 +26,8 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 
 **Assumed**: one sample per tone used. Test T1 measures how many reference clips Qwen needs.
 
-## Evaluation
+## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| CA1 | Completeness: characters with `story`, `voice` and `look` filled in; at G1 all locked (a voice with `status: not_needed` counts as done for a character with `speech: none`) | 100 % | auto (schema) — blocking at G1 |
-| CA2 | Brief usability: Franco's search time per voice | ≤ 15 min (starting guess) | Franco logs the minutes |
-| CA3 | Distinct voices: pairs of cast voices (narrator included) that Franco confuses on a blind A/B of the samples | 0 | Franco, at G1 (yes / no per pair; new voices only) |
-| CA5 | Real people (D-48): every `real_person` character has `speech` `none` or `quotes_only`, `identified_by`, and each of its `quote_facts` is a verified fact with a quote that went through fact-check (`counter_check` confirmed or corrected); extras have `speech: none` | 100 % | auto (`wd-validate video`), information only (D-34); the converter refuses any other real-person line |
-| CA4 | Model sheet: each key or tertiary character's sheet has ≥ 4 poses and ≥ 3 mouth shapes, and matches the base style | 100 %; Franco ≥ 4 / 5 | auto count from `cast.json` > `look` (`poses`, `mouths`, `sheet`; since stage 04 session, information only) + Franco at G1 |
+| CA1 | Completeness: characters with `story`, `voice` and `look` filled in; at G1 all locked (a voice with `status: not_needed` counts as done for a character with `speech: none`). Model-sheet counts (ex CA4) are lint warnings; Franco judges the sheets at G1 (T5r) | 100 % | auto (schema) — **gate, blocking** at G1 |
+| CA5 | Real people (D-48): every `real_person` character has `speech` `none` or `quotes_only`, `identified_by`, and each `quote_facts` is a verified, fact-checked quote; extras have `speech: none` | 100 % | auto (`wd-validate video`) — **gate, blocking** (legal; the converter also refuses any other real-person line) |

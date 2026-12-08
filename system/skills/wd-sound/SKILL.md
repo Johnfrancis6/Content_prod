@@ -18,12 +18,12 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 
 ## Stage 04 logic: voice briefs (no audition, D-24)
 1. **Who needs a voice.** Every character with lines > 0 and `speech` `free` or `quotes_only`, plus the narrator if `narrator.json` is `pending`. Characters with `speech: none` (extras, silent real people) get `voice: {brief: "no voice…", status: "not_needed"}`.
-2. **Voice map first, briefs second (CA3).** Lay out all voices in one table before writing any brief: gender, age band, accent, pitch/timbre, pace. Two voices may share at most two of these five, and no character has both the narrator's gender and accent (bible §3: distinct from every character). Check the pairs in code before writing. Recurring characters who age on screen keep one voice.
+2. **Voice map first, briefs second (distinct voices: a casting step, ex CA3).** Lay out all voices in one table before writing any brief: gender, age band, accent, pitch/timbre, pace. Two voices may share at most two of these five, and no character has both the narrator's gender and accent (bible §3: distinct from every character). Check the pairs in code before writing. Recurring characters who age on screen keep one voice.
 3. **Real people (D-48, bible §9.7).** The voice must be **clearly not theirs**: change at least accent and timbre, write it in the brief ("deliberately not X's voice: …"), list the words never to search (their name, "CEO", their nationality or accent), never clone from a recording of them. Their sample text is neutral, third-person, never their words or invented first-person memories.
 4. **Each brief** (`cast.json` > `voice`, English, `status: proposed`): `brief` (gender, age, accent, timbre, pace, what sets it apart), `elevenlabs_search` (filter values + 2–4 keywords), `sample` (`cast/CHnn_sample.mp3`), `sample_text` (English, 40–60 words ≈ 15–25 s at the character's pace; no fact, no figure), `fallback`.
 5. **`03_cast/voice_briefs.md` in French for Franco**, one block per voice: who, the voice in one line, the Voice Library filters to set (Language, Accent, Gender, Age, Category), keywords, what to avoid, a **Voice Design** prompt as plan B (when 15 min of search finds nothing), the sample sentence, and the file name to drop in Drive `inbox/`. Start with a 5-line "how to" and a time log line for CA2.
 6. **Verify the tool before writing the how-to**: reread ElevenLabs' Voice Library guide, pricing and Prohibited Use Policy and date them in the brief; never rely on an earlier session's reading.
-7. **After Franco's samples**: move `CHnn_sample.mp3` from `inbox/` to `cast/`, set `status: sample_received`, add the licence entry (`channel/licences.json`), run the blind A/B pairs for CA3 at V1; lock at V1.
+7. **After Franco's samples**: move `CHnn_sample.mp3` from `inbox/` to `cast/`, set `status: sample_received`, add the licence entry (`channel/licences.json`), run the blind A/B pairs (new voices only) before G1; lock at G1.
 
 ## Stage 05 logic: the rate basis, then ear proposals (D-52)
 1. **Measure the rate before A2 writes.** Pull the samples from Drive (`rclone copy wddrive:videos/VIDEO/cast …`, `wddrive:channel/narrator …`) into the scratchpad; check each sha256 against `media.json`. Transcribe each sample (faster-whisper `small.en`, CPU) and compare with its `sample_text` (word match ≥ 0.95, else the sample read something else); rate = words of the sample text ÷ clip seconds × 60.
@@ -70,7 +70,7 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 - the same main track as the previous video
 
 ## Checks
-- Stage 04: CA1 (completeness, blocking at V1), CA2 (Franco's minutes per voice, ≤ 15), CA3 (blind A/B at V1), CA5 (real people, auto).
+- Stage 04: CA1 (completeness, blocking at G1), CA5 (real people, blocking); blind A/B of new voices is a casting step (ex CA3).
 - Stage 06: T2r (running time 600–720 s, measured on the table read).
 - Stage 09: SO1, SO4 blocking (`--gate 09`).
 

@@ -55,7 +55,7 @@ class ParseTests(unittest.TestCase):
         self.assertFalse(fc.search_ok('"q" → '))
 
 
-class K2K3Tests(unittest.TestCase):
+class K1CounterCheckTests(unittest.TestCase):
     def results(self, folder):
         report = checks.validate_video(folder)
         return report, {r["id"]: r for r in report.results}
@@ -65,10 +65,10 @@ class K2K3Tests(unittest.TestCase):
             folder = valid_video(tmp)
             write(folder, "01_research/counter_check.md", GOOD)
             report, r = self.results(folder)
-            self.assertTrue(r["K2"]["pass"], r["K2"].get("note"))
-            self.assertEqual(r["K2"]["value"], 1.0)
-            self.assertEqual(r["K3"]["value"], 0)
-            self.assertTrue(r["K3"]["pass"])
+            note = r["K1"].get("note") or ""            # K1 includes ex K2 and ex K3 (evaluation v2)
+            self.assertNotIn("ex K2", note)
+            self.assertNotIn("ex K3", note)
+            self.assertNotIn("K2", r)
             self.assertEqual(report.errors, [])
 
     def test_missing_search_missing_entry_and_dossier_read(self):
@@ -79,20 +79,19 @@ class K2K3Tests(unittest.TestCase):
             text += "- videos/001-example/01_research/dossier.md\n"
             write(folder, "01_research/counter_check.md", text)
             _, r = self.results(folder)
-            self.assertFalse(r["K2"]["pass"])
-            self.assertIn("F020: no '- search:", r["K2"]["note"])
-            self.assertIn("F031: no entry", r["K2"]["note"])
-            self.assertAlmostEqual(r["K2"]["value"], 0.333)
-            self.assertEqual(r["K3"]["value"], 1)
-            self.assertFalse(r["K3"]["pass"])
+            self.assertFalse(r["K1"]["pass"])
+            self.assertIn("F020: no '- search:", r["K1"]["note"])
+            self.assertIn("F031: no entry", r["K1"]["note"])
+            self.assertIn("contradiction search (ex K2) 0.333", r["K1"]["note"])
+            self.assertIn("independence (ex K3)", r["K1"]["note"])
 
     def test_verdict_must_match_facts_json(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = valid_video(tmp)
             write(folder, "01_research/counter_check.md", GOOD.replace("## F012 · confirmed", "## F012 · contested"))
             _, r = self.results(folder)          # F012 carries counter_check "confirmed" in the formats.md example
-            self.assertFalse(r["K2"]["pass"])
-            self.assertIn("F012: facts.json says confirmed", r["K2"]["note"])
+            self.assertFalse(r["K1"]["pass"])
+            self.assertIn("F012: facts.json says confirmed", r["K1"]["note"])
 
     def test_no_file_log_fails_k3_and_unknown_fact_is_an_error(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -100,8 +99,8 @@ class K2K3Tests(unittest.TestCase):
             text = GOOD.split("## Files read")[0] + "## F999 · confirmed\n- reread: x\n- search: q → y\n"
             write(folder, "01_research/counter_check.md", text)
             report, r = self.results(folder)
-            self.assertIsNone(r["K3"]["value"])
-            self.assertFalse(r["K3"]["pass"])
+            self.assertFalse(r["K1"]["pass"])
+            self.assertIn("independence (ex K3)", r["K1"]["note"])
             self.assertTrue(any("F999 is not a fact" in e for e in report.errors))
 
     def test_gate_02_without_counter_check(self):
@@ -109,8 +108,8 @@ class K2K3Tests(unittest.TestCase):
             folder = valid_video(tmp)
             report = checks.validate_video(folder, gate="02")
             r = {x["id"]: x for x in report.results}
-            self.assertFalse(r["K2"]["pass"])
-            self.assertIn("missing", r["K2"]["note"])
+            self.assertFalse(r["K1"]["pass"])
+            self.assertIn("counter_check.md is missing", r["K1"]["note"])
 
     def test_key_facts(self):
         with tempfile.TemporaryDirectory() as tmp:

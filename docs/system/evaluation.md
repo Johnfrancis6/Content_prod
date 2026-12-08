@@ -2,22 +2,35 @@
 
 Goal: to know, video after video, how good each stage and the whole system are. The criteria for each stage are in its stage card (`stages/NN-*.md`, "Evaluation" table). This file defines the methods, the storage and the scorecard.
 
+**Evaluation v2** (D-84 Q2, lot U3, 2026-12-08): 57 rows on 001 → **34 rows** in 4 layers. The 001 audit (`docs/audit/L2_verification.md`) measured that every rework of 001 was caught by Franco's eye and ear, never by an automatic check: the automatic layer protects **facts, rights and delivery**; quality is judged by Franco at the gates. Style rules are **defaults + non-blocking lint**, none deleted without Franco's OK.
+
 ## Principles
-- **Only facts and technique block** (D-34). Criteria marked "blocking" hold the gate; every other criterion informs and is calibrated.
-- **Studio grounding**:
-  - dailies: each render batch is reviewed against its intent (P12);
-  - notes are tracked until closed (P12);
-  - the Braintrust and the judge describe problems and never impose fixes (P3);
-  - the showrunner scores at the gates (P4).
-- **Every threshold has a status.** It is either **decided** (D-xx), **measured**, or a **starting guess**. A starting guess is recalibrated after the pilot, and again after 5 videos.
-- No criterion may say "good", "clean" or "natural" without a number, a rubric anchor, or a pass/fail test.
+- **Only facts, rights and technical delivery block** (D-34). Gate rows hold the gate (`wd-validate video --gate G1…G4`); every other row informs.
+- **Lint never blocks.** It is recomputed on demand (`wd-validate video`); its value is stored in `evals.json` only at a gate (`--write-evals` at the gate), not at every version.
+- **Franco's verdict = one 1–5 score + one sentence per gate**, recorded by the session with `wd-validate record … --method franco`. No other creative row.
+- **One judge row (PU4)**, run by an **independent** session and shown to Franco before he chooses. No self-scoring: a score written by the author is recorded as `--record-only`.
+- **Tools are not criteria.** A tool loop (voice WER, voice level, MO1 motion speed) runs inside its step; `wd-validate video` prints its logs as `LOG` lines.
+- **Every threshold has a status**: decided (D-xx), measured, or starting guess; recalibrated after 5 videos.
+- **Studio grounding**: notes are tracked until closed; the Braintrust and the judge describe problems and never impose fixes (P3); the showrunner scores at the gates (P4).
+- Before a gate, a row not yet measured is recorded as `pass: null` (not run / provisional), never as `pass` (L2 F1.4).
+
+## The 34 rows (the cards hold the full text; `wd-validate criteria` lists them)
+| Layer | Rows | Blocking | Who |
+|---|---|---|---|
+| **Gate** (facts, real people, licences, delivery, clearance) | R1, K1, CA1, CA5, S1, PI1, SO1, SO4, PU1 (9) | yes | auto (`wd-validate`, `wd-ci`) |
+| **Lint** (structure, promise, variety, colour, dialogue, hook timing, relaunch, ear, hook OK trace, runtime, camera, documents, framing, music level, source sheet, subtitles) | P1, P2, P5, P8, S2, S3, S4, S5, S7, T2r, PI2, PI3, FR1, SO2, PU2, PU3 (16) | no | auto |
+| **Eye and ear** | P3 hook workshop · T5r story at G1/G2 · VO4 voice at G2 · PI6 picture at G3 · SO5 mix at G3 · PU4 packaging (judge, independent) at G4 (6) | Franco's verdict | Franco (PU4: judge, then Franco) |
+| **Audience** | PU5 day-7 retention · K4 escaped errors (2) | no | Franco (YouTube Studio), `errors.jsonl` |
+| **System** | SY1 Franco's time (1) | no | below |
+
+Safe-area / overlap check on rendered frames (L5 #20) is added to FR1 by lot U4.
 
 ## Three methods
 | Method | Used for | How |
 |---|---|---|
-| **auto** | Schemas, counts, timings, loudness, sha256, links between files | Code in `wd-validate` or ffmpeg; it writes its result to `evals.json` and never hand-edits it |
-| **judge** | Qualities that need reading or watching (story pull, hook, dossier usefulness, dailies, packaging) | A **separate session** (`wd-judge`) that has never seen the author's reasoning. It scores 1–5 against the rubric below, quotes the evidence for each score (line ids, timestamps), and never proposes a rewrite. |
-| **Franco** | Creative verdicts at the gates (D-34) | A 1–5 score plus one sentence, given at G1, G2, G3 and G4 (V1, V2, V3a, V3b for 001): about 4–6 scores per video, ≤ 2 min per gate |
+| **auto** | Gate and lint rows: schemas, counts, timings, loudness, sha256, links between files | Code in `wd-validate` or ffmpeg; it writes to `evals.json` only through `wd-validate video --write-evals` |
+| **judge** | PU4 only (packaging) | A **separate session** (`wd-judge`) that has never seen the author's reasoning. It scores 1–5 against rubric J-U, quotes the evidence, and never proposes a rewrite. Its score is shown to Franco **before** he picks the title and thumbnail. |
+| **Franco** | P3, T5r, VO4, PI6, SO5 (and his pick after PU4) | A 1–5 score plus one sentence at G1, G2, G3, G4: ≤ 2 min per gate |
 
 **Franco's scale** (the same for every score):
 - 1 = unusable
@@ -26,36 +39,26 @@ Goal: to know, video after video, how good each stage and the whole system are. 
 - 4 = publishable
 - 5 = would show it as an example
 
-## Judge rubrics (anchors for 1 / 3 / 5; the judge loads them from `system/skills/wd-judge/rubrics/`, a test keeps the anchors identical)
-- **J-R, dossier** (R5):
-  - 1: the answer to the central question is missing or unsourced;
-  - 3: present, but the turning point or the disputed points are missing;
-  - 5: the answer, the turning points and the disputes are all there, each with fact ids, readable in 5 min.
-- **J-P, hook and promise** (P3):
-  - 1: no question raised;
-  - 3: a question exists, but is generic ("how did X fail?");
-  - 5: a specific, surprising question that the first 40 s pay off with a concrete stake.
-- **J-S, story pull** (S6), read as a viewer with no finance background:
-  - 1: lost by S02;
-  - 3: follows, but at least one section has no reason to keep watching;
-  - 5: every section ends on a question; the company's story can be retold in 3 sentences (D-39).
-- **J-V, dailies** (PI4), per block, from sampled frames, `shots.json` and the block `intent`:
-  - 1: the image contradicts the intent or the colour script;
-  - 3: neutral illustration;
-  - 5: the image carries the intent (framing, move and colour serve the emotion), characters on model.
+## Judge rubric (anchors for 1 / 3 / 5; the judge loads it from `system/skills/wd-judge/rubrics/`, a test keeps the anchors identical)
 - **J-U, packaging** (PU4):
   - 1: the title promises something the video does not show;
   - 3: accurate but flat;
   - 5: accurate, specific, and raises the same question as the hook.
 
-**Judge calibration (on the pilot):** Franco scores the same items blind. The judge is accepted if its score is within ±1 of Franco's on ≥ 80 % of items. Otherwise the rubric is rewritten and the test repeated.
+**Judge calibration:** Franco scores the same item blind once per video for the first 5 videos (`--method franco` on PU4, kept beside the judge's). The judge is trusted if it is within ±1 of Franco on ≥ 80 % of items (ex SY5); otherwise the rubric is rewritten. The four v1 rubrics (J-R, J-P, J-S, J-V) are in `docs/archive/rubrics_v1/`.
+
+## Logs (not criteria; printed by `wd-validate video` as `LOG`)
+Voice WER per line ≤ 3 % (regeneration loop, ex VO1) · voice level −16 LUFS ± 1 per block (ex VO2) · retakes (ex VO3) · voice CPU throughput (ex VO5) · story-reel coverage (ex T1r) · render wall time (ex PI5) · MO1 motion speed (`check_reel`, D-84 Q14, overruns listed for Franco at G3).
+
+## Retired rows (v1 → v2; reasons in `docs/upgrade/U3.md`)
+R2, R6 → R1 · K2, K3 → K1 · PU6, SY4 → K4 · P6 → P1 · P7 → S2 · T4r → PU1 · R5, S6, CA4, T1r → T5r (Franco) · CA3 → casting step (card 04) · VO1, VO2, VO3, VO5, PI5, MO1 → logs and tools · removed: R3, R4, P4, CA2, T3r, PI4, SO3, SY2, SY3, SY5 (into the judge calibration). Old ids stay readable in 001's `evals.json`; `wd-validate` no longer writes them and the scorecard skips them.
 
 ## Storage: `videos/NNN-slug/evals.json`
 ```json
 {"video": "001-example", "results": [
   {"id": "S2", "stage": "05", "version": "script v7", "value": 0.17, "threshold": "0.10-0.25", "pass": true, "method": "auto", "date": "2026-12-08"},
-  {"id": "S6", "stage": "05", "version": "script v7", "value": 4, "threshold": ">=3.5", "pass": true, "method": "judge",
-   "evidence": ["L03.02.04: the relaunch lands", "S04 has no question at its end"], "date": "2026-12-08"},
+  {"id": "PU4", "stage": "10", "version": "publish v1", "value": 4, "threshold": ">=3.5", "pass": true, "method": "judge",
+   "evidence": ["title: names the bet", "L01.01.02: the hook asks the same question"], "date": "2026-12-08"},
   {"id": "T5r", "stage": "06", "value": 4, "threshold": ">=4", "pass": true, "method": "franco", "note": "clear answer, S04 slow", "date": "2026-12-09"}],
  "system": {"franco_minutes": 340, "gates_first_pass": 3, "gates_total": 4, "notes_open_at_gates": 0, "days_brief_to_upload": 4}}
 ```
@@ -70,21 +73,19 @@ Stage           criteria  pass  below   worst item
 05 Script           6       5     1     S5 mean sentence 23 words (≤ 20)
 08 Picture          6       6     0     —
 ...
-Franco scores: V1 4·4  V2 4  V3a 3  V3b 4      Judge vs Franco gap: 0.5
+Franco scores: G1 4·4  G2 4  G3 3·4  G4 4      Judge vs Franco gap: 0.5
 System: Franco 5h40 (target ≤ 6h) · 3/4 gates first pass · 4 days brief→upload
-Trend (last 5 videos): S6 3.6→4.0 ↑   PU5 31 %→38 % ↑
+Trend (last 5 videos): PI6 3.6→4.0 ↑   PU5 31 %→38 % ↑
 ```
 
 ## System-level criteria
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| SY1 | Franco's time per video | ≤ 6 h (starting guess, from the orchestration estimates) | Franco logs minutes per moment |
-| SY2 | Cadence | 2 videos per week (decided, BRIEF) | dates in `validations.json` |
-| SY3 | Gates passed first time | ≥ 3 of 4 (starting guess) | `validations.json` |
-| SY4 | Escaped errors: public corrections | 0 per video | `errors.jsonl` |
-| SY5 | Judge reliability | ±1 of Franco on ≥ 80 % of items | calibration above |
+| SY1 | Franco's time per video: the sum of `minutes` of the gate records in `validations.json` (written by the session at each gate) | ≤ 16 h for 002 (target, L5 §4; then ≤ 6 h, starting guess) | Franco, minutes given at each gate |
+
+Cadence and gates passed first time are read from the same gate records (`validations.json`, dates and verdicts), not separate rows (ex SY2, SY3). 001 has no gate records (pipeline v1); they start with 002.
 
 ## Calibration plan
-1. **Pilot**: run every criterion and record the values. Starting guesses are **not** applied as pass/fail during the pilot, only recorded. The exception is blocking criteria, which always apply.
+1. **Pilot (001, done)**: every row was run and recorded; L2 measured which ones changed a decision (2–3 of 57) and evaluation v2 followed (D-84 Q2).
 2. **After the pilot**: Franco and the architect set each threshold from the pilot values. Each change is logged as a decision.
 3. **Every 5 videos**: look at the trends. A criterion that never fails, or never moves, is removed or tightened.

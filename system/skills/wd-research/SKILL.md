@@ -26,7 +26,7 @@ The stage card [01-research.md](../../../docs/system/stages/01-research.md) is t
 | `source VIDEO URL --kind primary\|press\|other --title … --publisher … [--partial] [--file PATH]` | fetch → cache `.cache/sources/VIDEO/sources/SRCnn_*` → sha256 → upsert the source entry |
 | `find VIDEO SRCnn "phrase"` | exact sentence plus locator (heading, page marker, paragraph) |
 | `calc VIDEO Fnnn --formula … --inputs … --expr … --ndigits N` | write `calc/Fnnn.py` (reads its inputs from `facts.json`), run it, store the value |
-| `verify VIDEO` | self-check R6: copies match their sha256, every quote is found in its copy |
+| `verify VIDEO` | quote fidelity (ex R6, a step before hand-off): copies match their sha256, every quote is found in its copy |
 | `drive push\|pull VIDEO [--rclone PATH]` | copy the source copies to / from Drive `videos/VIDEO/sources/`, then verify |
 
 ## Steps
@@ -61,9 +61,9 @@ The stage card [01-research.md](../../../docs/system/stages/01-research.md) is t
    - Gaps: what was searched and not found, unreachable tools.
    Every sentence that states a fact cites its id. Nothing in the dossier may go beyond `facts.json`.
 10. **Check, then hand off:**
-    - run `wd-research verify VIDEO` (R6) and `wd-validate video videos/VIDEO --gate 01` (R1, R2);
+    - run `wd-research verify VIDEO` (quote fidelity, ex R6) and `wd-validate video videos/VIDEO --gate 01` (R1, which includes the calc re-run);
     - K1 stays red until stage 02 has given its verdicts: that is expected;
-    - ask `wd-judge` (rubric J-R) for R5.
+    - no judge pass: the dossier is judged through Franco's G1 score (T5r, evaluation v2).
     Then hand off to stage 02 (`facts.json` and the source copies only, never the dossier).
 
 ## Source copies

@@ -6,8 +6,8 @@ description: Braintrust: peer review of the plan (round 1, stage 03) and of the 
 **Status: round 1 working** (stage 03 session, 2026-12-05, first run on 001-nvidia). Round 2 is written at the stage 06 session. The stage cards win over this file.
 
 ## Read first
-- Stage cards [03-plan-art-direction.md](../../../docs/system/stages/03-plan-art-direction.md) (P4), [06-table-read-story-reel.md](../../../docs/system/stages/06-table-read-story-reel.md).
-- [DECISIONS](../../../docs/DECISIONS.md), [bible](../../bible.en.md) §1–§6, [formats](../../../docs/system/formats.md) > `notes.json`, rubrics J-P and J-S in `system/skills/wd-judge/rubrics/` (as lenses, not to score).
+- Stage cards [03-plan-art-direction.md](../../../docs/system/stages/03-plan-art-direction.md), [06-table-read-story-reel.md](../../../docs/system/stages/06-table-read-story-reel.md).
+- [DECISIONS](../../../docs/DECISIONS.md), [bible](../../bible.en.md) §1–§6, [formats](../../../docs/system/formats.md) > `notes.json`, rubrics J-P and J-S in `docs/archive/rubrics_v1/` (as lenses, not to score).
 
 ## Purpose
 Pixar-style peer review (P3): people who did not write the plan say where a viewer will be lost, bored, misled or unconvinced, and why they think it happens. The authors decide what to do.
@@ -33,7 +33,7 @@ Notes in `notes.json`, one per problem, ids continuing the file's numbering:
 - **problem**: what is on the page (quote the section id or the line).
 - **effect**: what happens to the viewer, as concretely as possible ("lost at 4:00", "believes Nvidia caused X").
 - **suspected_cause**: why the plan produces it. A cause, never a solution.
-- At least 3 notes (P4); `major` when the effect hits the central question, the truth or a whole section; `minor` otherwise.
+- At least 3 notes; `major` when the effect hits the central question, the truth or a whole section; `minor` otherwise.
 
 ## Prohibited
 - imposing a solution ("move S05 before S04" is a solution; "S05's stake arrives after its figures" is a cause)
@@ -42,10 +42,10 @@ Notes in `notes.json`, one per problem, ids continuing the file's numbering:
 - editing `plan.md`, `colour_script.json` or `cast.json`
 
 ## Then (authors, not the Braintrust)
-A2 and A3 close each note with a resolution and a proof (`evidence`: the plan diff or version), or refuse it with a `reason`. P4 then reads the notes (`wd-validate video`). Refused notes go to Franco at V1.
+A2 and A3 close each note with a resolution and a proof (`evidence`: the plan diff or version), or refuse it with a `reason`. Refused notes go to Franco at V1.
 
 ## Checks
-Measured by P4 (round 1, auto) and T3r (notes loop, stage 06).
+Not a row since evaluation v2 (ex P4, T3r retired, D-84 Q2): the notes loop is closed before each gate (`--gate` refuses open blocking notes).
 
 ## Lessons from 001-nvidia (2026-12-05)
 - On the pilot, round 1 ran in the same session as the authors, with only the files above re-read: independence was by discipline, not by separation. Run round 2 in a separate session.

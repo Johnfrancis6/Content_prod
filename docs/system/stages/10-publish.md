@@ -36,15 +36,14 @@ All of the video's files and renders · `channel/licences.json` · bible §9–�
 - A correction is made publicly (pinned comment and description) and logged in `channel/errors.jsonl` with the lesson learned, which becomes a trap rule for stage 01.
 - At day 7, Franco records the YouTube Studio figures in `evals.json`.
 
-## Evaluation
+## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| PU1 | Clearance | 0 `fail` | auto — blocking (`system/publish/clearance.py`; lines attributed by context listed in `review_<video>.json`) |
-| PU2 | Source sheet: sources cited on screen or in the script that appear in the description | 100 % | auto (`system/publish/package.py`) |
-| PU3 | Subtitles: cue start vs line start | within ± 0.2 s | auto (`.srt` vs `blocks.json`, `system/publish/subtitles.py --check`) |
-| PU4 | Packaging: the title and thumbnail promise what the hook delivers, with no clickbait beyond the facts | judge ≥ 3.5 / 5 | judge, rubric J-U |
-| PU5 | Audience at day 7: average percentage viewed | ≥ 35 % (starting guess, recalibrate after 5 videos) | Franco copies it from YouTube Studio |
-| PU6 | Published corrections within 30 days | 0 | `errors.jsonl` |
+| PU1 | Clearance, including the blocking legal notes still open (ex T4r) and the AI-disclosure decision | 0 `fail` | auto — **gate, blocking** (`system/publish/clearance.py`; lines attributed by context listed in `review_<video>.json`) |
+| PU2 | Source sheet: sources cited on screen or in the script that appear in the description | 100 % | lint (`system/publish/package.py`), non-blocking |
+| PU3 | Subtitles: cue start vs line start | within ± 0.2 s | lint (`.srt` vs `blocks.json`, `system/publish/subtitles.py --check`), non-blocking |
+| PU4 | Packaging: the title and thumbnail promise what the hook delivers, with no clickbait beyond the facts | judge ≥ 3.5 / 5 | judge, rubric J-U, **independent** session, shown to Franco **before** he picks at G4 |
+| PU5 | Audience at day 7: average percentage viewed | ≥ 35 % (starting guess, recalibrate after 5 videos) | audience, Franco copies it from YouTube Studio |
 
 ## Pilot 001-nvidia (session 10, 2026-12-06)
 PU1 = 0 fail (9 pass, 2 warn: ElevenLabs voice samples still `to_check`; title duration '10 min' for 11:27), PU2 = 100 % (28 sources), PU3 = 100 % (149/149, 186 cues), PU4 = 3/5 self-score, record-only (not independent). Thumbnails built in code (`Thumbnail` composition), backgrounds optionally from Cloudflare flux-1-schnell (D-75). Franco uploads with `07_publish/guide_publication.md`.

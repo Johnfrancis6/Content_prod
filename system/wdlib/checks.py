@@ -3,10 +3,9 @@
 Three layers, all reported with the file and the JSON path or line number:
 1. schemas (every JSON file has one, and sits where formats.md > Tree puts it);
 2. links between files (ids that must exist elsewhere, script.json generated from script.md, plan.md headings);
-3. blocking criteria (R1 R2 K1 CA1 S1 T4r PI1 SO1 SO4 PU1), computed when their input files exist,
-   plus the non-blocking automatic K2 K3 (counter_check.md), P1 P2 P4 P5 P6 P7 (stage 03, plan.py), CA4 CA5 (stage 04, D-48)
-   and S2 S3 S4 S5 (stage 05, script_eval.py), T1r T2r (stage 06, table_read.json and storyreel.json),
-   VO1 VO2 VO3 VO5 (stage 07, lines.json and blocks.json).
+3. gate criteria, blocking (R1 K1 CA1 CA5 S1 PI1 SO1 SO4 PU1; evaluation v2, D-84 Q2), computed when their input files exist,
+   plus the lint, never blocking: P1 P2 P5 P8 (stage 03, plan.py), S2 S3 S4 S5 S7 (stage 05, script_eval.py), T2r (stage 06),
+   PI2 PI3 (stage 08); and the logs (ex VO1 VO2 VO3 VO5, ex T1r), printed but not criteria.
 No stage logic lives here: only the contracts written in docs/system/.
 """
 import csv
@@ -36,6 +35,7 @@ class Report:
         self.root = Path(root)
         self.errors, self.warnings, self.results, self.docs, self.checked = [], [], [], {}, []
         self.script_errors = []
+        self.logs = []  # tool loops and logs (evaluation.md > Logs): printed, never criteria, never written to evals.json
 
     def error(self, where, msg):
         self.errors.append(f"{where}: {msg}")
@@ -111,6 +111,18 @@ def _result(cid, value, passed, version=None, note=None, evidence=None):
     return r
 
 
+def _log(cid, value, passed, version=None, note=None, evidence=None):
+    """A tool-loop or log line (ex VO1, VO2, VO3, VO5, T1r; evaluation.md > Logs): same shape as a result, not a criterion."""
+    r = {"id": cid, "value": value, "pass": passed, "method": "log"}
+    if version:
+        r["version"] = version
+    if note:
+        r["note"] = note
+    if evidence:
+        r["evidence"] = evidence[:10]
+    return r
+
+
 def _ids(items, key="id"):
     return {i[key] for i in items if isinstance(i, dict) and key in i}
 
@@ -166,6 +178,12 @@ def validate_video(folder, gate=None):
     _voice_criteria(report)
     if gate:
         limit = stage_of(gate)
+        if not (folder / "01_research" / "facts.json").exists() and name != "_template":
+            report.error(report.rel(folder), f"gate {gate}: 01_research/facts.json is missing (R1, K1 cannot pass)")
+        if "notes.json" in report.docs:
+            held = [n["id"] for n in report.docs["notes.json"] if n["severity"] == "blocking" and n["status"] == "open"]
+            if held:
+                report.error("notes.json", f"gate {gate}: open blocking notes hold it: {', '.join(held)}")
         for r in report.results:
             if r["blocking"] and r["pass"] is False and r["stage"] <= limit:
                 report.error(report.rel(folder), f"blocking criterion {r['id']} fails at gate {gate}: {r.get('note', r['value'])}")
@@ -330,26 +348,24 @@ def _blocking(folder, report, gate):
             bad = [f["id"] for f in facts["facts"] if f["risk"] == "sensitive"
                    and not (src.get(f["source"], {}).get("file") and src.get(f["source"], {}).get("sha256"))]
             n = len(facts["facts"]) or 1
-            res.append(_result("R1", round(1 - len(bad) / n, 3), not bad, fv,
-                               note=f"sensitive facts without a hashed source copy: {', '.join(bad)}" if bad else None))
-            # R2: each calc script, re-run, prints the stored value (last line of stdout)
+            # R1 includes ex R2 (evaluation v2): each calc script, re-run, prints the stored value (last line of stdout)
             calc = [f for f in facts["facts"] if f.get("calc")]
             failed = []
             for f in calc:
                 ok, why = _rerun_calc(folder / "01_research", f)
                 if not ok:
                     failed.append(f"{f['id']}: {why}")
-            if calc:
-                res.append(_result("R2", round(1 - len(failed) / len(calc), 3), not failed, fv,
-                                   note="; ".join(failed) if failed else None))
+            note = ([f"sensitive facts without a hashed source copy: {', '.join(bad)}"] if bad else []) + \
+                   ([f"calc does not reproduce: {'; '.join(failed)}"] if failed else []) + \
+                   [f"{len(calc)} calc script(s) re-run"]
+            res.append(_result("R1", round(1 - len(set(bad) | {x.split(':')[0] for x in failed}) / n, 3), not bad and not failed, fv,
+                               note="; ".join(note)))
             # K1: key facts (sensitive + central question) carry a stage-02 verdict
             key = {f["id"] for f in facts["facts"] if f["risk"] == "sensitive"} | set(facts["central_question"]["facts"])
             fact_map = {f["id"]: f for f in facts["facts"]}
             missing = sorted(k for k in key if k in fact_map and fact_map[k].get("counter_check") not in ("confirmed", "corrected", "contested"))
-            if key:
-                res.append(_result("K1", round(1 - len(missing) / len(key), 3), not missing, fv,
-                                   note=f"key facts without a verdict: {', '.join(missing)}" if missing else None))
-            # K2, K3: structure of counter_check.md (formats.md > counter_check.md)
+            # K1 includes ex K2 (contradiction search) and ex K3 (independence) from counter_check.md (evaluation v2)
+            k_notes, k_ok = ([f"key facts without a verdict: {', '.join(missing)}"] if missing else []), not missing
             cc = folder / "01_research" / "counter_check.md"
             if cc.exists():
                 report.checked.append(report.rel(cc))
@@ -360,11 +376,18 @@ def _blocking(folder, report, gate):
                     if fid not in fact_map:
                         report.error(f"{report.rel(cc)}:{e['line']}", f"{fid} is not a fact of facts.json")
                 value, bad = _factcheck.k2(facts, parsed)
-                res.append(_result("K2", value, not bad, fv, note="; ".join(bad) if bad else None))
+                if bad:
+                    k_ok = False
+                    k_notes.append(f"contradiction search (ex K2) {value}: {'; '.join(bad)}")
                 reads, note = _factcheck.k3(parsed)
-                res.append(_result("K3", reads, reads == 0, note=note))
+                if reads != 0:
+                    k_ok = False
+                    k_notes.append(f"independence (ex K3): {note}")
             elif gate is not None and stage_of(gate) >= "02" and key:
-                res.append(_result("K2", 0.0, False, fv, note="01_research/counter_check.md is missing"))
+                k_ok = False
+                k_notes.append("01_research/counter_check.md is missing")
+            if key:
+                res.append(_result("K1", round(1 - len(missing) / len(key), 3), k_ok, fv, note="; ".join(k_notes) or None))
     cast = d.get("cast.json")
     if cast:
         incomplete = [c["id"] for c in cast["characters"] if not all(k in c for k in ("story", "voice", "look"))]
@@ -372,7 +395,7 @@ def _blocking(folder, report, gate):
         done = lambda c, k: c.get(k, {}).get("status") == "locked" or (
             k == "voice" and c.get(k, {}).get("status") == "not_needed" and c.get("story", {}).get("speech", "free") == "none")
         unlocked = [c["id"] for c in cast["characters"] if not all(done(c, k) for k in ("voice", "look"))]
-        at_v1 = gate is not None and stage_of(gate) >= "06"
+        at_v1 = gate is not None and stage_of(gate) >= "05"  # G1 (story lock) ends stage 05; V1 (001) mapped to 06
         n = len(cast["characters"]) or 1
         bad = incomplete + (unlocked if at_v1 else [])
         note = []
@@ -384,7 +407,11 @@ def _blocking(folder, report, gate):
         due = (stage_of(gate) >= "04") if gate is not None else (folder / "02_story" / "script.md").exists()
         if not due and incomplete:
             note.append("casting not due yet (stage 04)")
-        res.append(_result("CA1", round(1 - len(incomplete) / n, 3), (not bad) if (due or not bad) else None,
+        passed = (not bad) if (due or not bad) else None
+        if passed and unlocked and not at_v1:  # L2 F1.4: never a green row before the work is done
+            passed = None
+            note.append("provisional until G1")
+        res.append(_result("CA1", round(1 - len(incomplete) / n, 3), passed,
                            note="; ".join(note) or None))
         # CA5 (card 04, D-48): real people are silent or speak only their own documented, fact-checked words; extras never speak.
         fmap = {f["id"]: f for f in facts["facts"]} if facts else {}
@@ -427,17 +454,15 @@ def _blocking(folder, report, gate):
                     why.append(f"{lk['sheet']} missing")
                 if why:
                     ca4_bad.append(f"{c['id']}: {', '.join(why)}")
-            res.append(_result("CA4", round(1 - len(ca4_bad) / len(sheeted), 3), not ca4_bad, evidence=ca4_bad or None,
-                               note="auto count only; Franco scores the sheets at V1"))
+            for b in ca4_bad:  # ex CA4: a lint warning; Franco judges the sheets at G1 (T5r)
+                report.warn("cast.json", f"model sheet: {b}")
         if ca5_n:
             res.append(_result("CA5", round(1 - len(ca5_bad) / ca5_n, 3), not ca5_bad, evidence=ca5_bad or None))
     if (folder / "02_story" / "script.md").exists():
         s1 = [e for e in report.script_errors if e.code == "S1"]
         version = f"script v{d['script.json']['version']}" if "script.json" in d else None
         res.append(_result("S1", len(s1), not s1, version, evidence=[str(e) for e in s1] or None))
-    if "notes.json" in d:
-        legal = [n["id"] for n in d["notes.json"] if n["author"] == "legal" and n["severity"] == "blocking" and n["status"] == "open"]
-        res.append(_result("T4r", len(legal), not legal, note=f"open: {', '.join(legal)}" if legal else None))
+    legal = [n["id"] for n in d.get("notes.json", []) if n["author"] == "legal" and n["severity"] == "blocking" and n["status"] == "open"]
     shots = d.get("shots.json")
     if shots:
         fact_ids = _ids(facts["facts"]) if facts else set()
@@ -516,13 +541,15 @@ def _blocking(folder, report, gate):
         missing = sorted({u for u in used if u not in known})
         res.append(_result("SO4", round(1 - len(missing) / len(used), 3) if used else 1.0, not missing,
                            note=f"not in channel/licences.json (or not cleared): {', '.join(missing)}" if missing else None))
-    if "clearance.json" in d:
-        fails = [i["check"] for i in d["clearance.json"]["items"] if i["status"] == "fail"]
+    if "clearance.json" in d:  # PU1 includes ex T4r (open blocking legal notes), evaluation v2
+        fails = [i["check"] for i in d["clearance.json"]["items"] if i["status"] == "fail"] + [f"legal note {x} open" for x in legal]
         res.append(_result("PU1", len(fails), not fails, note=f"fail: {'; '.join(fails)}" if fails else None))
+    elif legal:
+        report.warn("notes.json", f"blocking legal notes open (PU1 at G4): {', '.join(legal)}")
 
 
 def _plan_criteria(folder, report):
-    """P1 P2 P4 P5 P6 P7 (stage card 03). Computed once plan.md exists; never blocking (D-34)."""
+    """P1 (with ex P6) P2 P5 P8 (stage card 03). Computed once plan.md exists; never blocking (D-34)."""
     d, res = report.docs, report.results
     path = folder / "02_story" / "plan.md"
     if not path.exists():
@@ -530,24 +557,22 @@ def _plan_criteria(folder, report):
     text = path.read_text(encoding="utf-8")
     parsed = _plan.parse(text)
     value, bad = _plan.p1(parsed)
-    res.append(_result("P1", value, not bad, evidence=bad or None))
+    v6, bad6 = _plan.p6(text, parsed, d.get("facts.json"))  # P1 includes ex P6 (facts in the plan, cut-off D-46)
+    res.append(_result("P1", round(min(value, v6), 3), not bad and not bad6, evidence=(bad + bad6) or None,
+                       note=f"structure {value}, facts {v6}" + (f", cut-off {parsed['cutoff']}" if parsed["cutoff"] else "")))
+    value, bad = _plan.p8(text)
+    number = int(folder.name[:3]) if folder.name[:3].isdigit() else 0
+    res.append(_result("P8", value, (not bad) if number >= 2 else None, evidence=bad or None,
+                       note=None if number >= 2 else "information only; the promise-first rule applies from 002 (D-84 Q1)"))
     hist_path = CHANNEL / "fingerprints.jsonl"
     history = [json.loads(l) for l in hist_path.read_text(encoding="utf-8").splitlines() if l.strip()] if hist_path.exists() else []
     history = [h for h in history if h.get("video") != folder.name]
     value, note = _plan.p2(parsed, history)
     res.append(_result("P2", value, None, note=note))
-    if "notes.json" in d:
-        value, passed, note = _plan.p4(d["notes.json"])
-        res.append(_result("P4", value, passed, note=note))
     if "colour_script.json" in d:
         script_sections = [s["id"] for s in d["script.json"]["sections"]] if "script.json" in d else []
         value, missing = _plan.p5(parsed, d["colour_script.json"], script_sections)
         res.append(_result("P5", value, not missing, note=f"sections without colour: {', '.join(missing)}" if missing else None))
-    value, bad = _plan.p6(text, parsed, d.get("facts.json"))
-    res.append(_result("P6", value, not bad, evidence=bad or None,
-                       note=f"cut-off {parsed['cutoff']}" if parsed["cutoff"] else None))
-    value, passed, note = _plan.p7(text)
-    res.append(_result("P7", value, passed, note=note))
 
 
 def _script_criteria(report):
@@ -561,10 +586,14 @@ def _script_criteria(report):
         report.results.append(_result(cid, value, passed, version, note=f"{note}; at {script['stats']['wpm_used']} wpm"))
     value, passed, note, bad = _script.s5(script)
     report.results.append(_result("S5", value, passed, version, note=note, evidence=bad or None))
+    if any(b.get("hook") for s in script["sections"] for b in s["blocks"]):
+        number = int(report.root.name[:3]) if report.root.name[:3].isdigit() else 0
+        value, passed, note = _script.s7(script, report.docs.get("notes.json", []), number)
+        report.results.append(_result("S7", value, passed, version, note=note))
 
 
 def _voice_criteria(report):
-    """VO1 VO2 VO3 VO5 (stage card 07), from lines.json and blocks.json once they exist; never blocking (D-34)."""
+    """Voice tool loops and logs (ex VO1 VO2 VO3 VO5, card 07), from lines.json and blocks.json; not criteria (evaluation v2)."""
     d = report.docs
     lines, blocks = d.get("lines.json"), d.get("blocks.json")
     if lines and lines["lines"] and "wer" in lines["lines"][0]:
@@ -572,32 +601,32 @@ def _voice_criteria(report):
         mx = lines.get("vo1_max_wer", 0.03)
         over = [l["id"] for l in ls if l.get("wer", 1) > mx]
         version = f"final voice, script v{lines.get('script_version', '?')}"
-        report.results.append(_result("VO1", round(1 - len(over) / len(ls), 3), not over, version,
+        report.logs.append(_log("VO1", round(1 - len(over) / len(ls), 3), not over, version,
                                       note=f"{len(ls) - len(over)} of {len(ls)} lines at or under {mx:.0%} WER (Whisper small.en, canonical words)",
                                       evidence=[f"{i}: {next(l['heard'] for l in ls if l['id'] == i)!r}" for i in over] or None))
         if all("retake" in l for l in ls):
             re_ = [l["id"] for l in ls if l["retake"]]
             share = round(len(re_) / len(ls), 3)
-            report.results.append(_result("VO3", share, share <= 0.10, version,
+            report.logs.append(_log("VO3", share, share <= 0.10, version,
                                           note=f"{len(re_)} of {len(ls)} lines: the first take (seed {lines.get('first_seed')}) did not pass VO1",
                                           evidence=re_ or None))
         tp = lines.get("throughput")
         if tp:
             h = round(tp["compute_s"] / 3600, 2)
-            report.results.append(_result("VO5", h, h <= 4, version,
+            report.logs.append(_log("VO5", h, h <= 4, version,
                                           note=f"{tp['takes']} takes, {tp['audio_s']} s of audio in {tp['compute_s']} s of compute "
                                                f"({tp['x_real_time']}x real time), {tp['where']}"))
     if blocks:
         lv = [b for b in blocks["blocks"] if b.get("lufs") is not None]
         off = [f"{b['id']}: {b['lufs']}" for b in lv if abs(b["lufs"] + 16) > 1]
         if lv:
-            report.results.append(_result("VO2", round(1 - len(off) / len(lv), 3), not off, f"final voice, script v{blocks.get('script_version', '?')}",
+            report.logs.append(_log("VO2", round(1 - len(off) / len(lv), 3), not off, f"final voice, script v{blocks.get('script_version', '?')}",
                                           note=f"{len(lv) - len(off)} of {len(lv)} voiced blocks at -16 LUFS ± 1 (ffmpeg ebur128); "
                                                f"{min(b['lufs'] for b in lv)} to {max(b['lufs'] for b in lv)}", evidence=off or None))
 
 
 def _reel_criteria(report):
-    """T1r T2r (stage card 06), from storyreel.json and table_read.json once they exist; never blocking (D-34)."""
+    """T2r (stage card 06) and the reel coverage log (ex T1r), from storyreel.json and table_read.json once they exist; never blocking (D-34)."""
     d, script = report.docs, report.docs.get("script.json")
     reel, tr = d.get("storyreel.json"), d.get("table_read.json")
     if reel and script:
@@ -605,7 +634,7 @@ def _reel_criteria(report):
         ids = [b["id"] for s in script["sections"] for b in s["blocks"]]
         missing = [i for i in ids if i not in have]
         value = round(1 - len(missing) / len(ids), 3) if ids else 0.0
-        report.results.append(_result("T1r", value, not missing, f"story reel v{reel['version']}",
+        report.logs.append(_log("T1r", value, not missing, f"story reel v{reel['version']}",
                                       note=f"{len(ids) - len(missing)} of {len(ids)} blocks of script v{script['version']}"
                                       + ("" if reel["script_version"] == script["version"] else f"; the reel is built on script v{reel['script_version']}"),
                                       evidence=missing or None))

@@ -21,12 +21,10 @@ The same as stage 01.
 ## Done when (blocking)
 - Every key fact is marked `confirmed`, `corrected` or `contested`.
 - A1 has closed or refused every note; Franco settles refused notes at G1.
-- The producer locks `facts.json` at version N; this closes block A (automatic gate: R1, R2, K1 pass, no `blocking` note open).
+- The producer locks `facts.json` at version N; this closes block A (automatic gate: R1, K1 pass, no `blocking` note open).
 
-## Evaluation
+## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| K1 | Coverage: key facts with a verdict | 100 % | auto — blocking |
-| K2 | Contradiction search: key facts with a verdict, a source re-read and at least one logged search for a contradicting source | 100 % | auto (structure of `counter_check.md`, formats.md) |
-| K3 | Independence: the session's file-read log does not include `dossier.md` | 0 reads | auto (`## Files read` in `counter_check.md`) |
-| K4 | Escaped errors: published corrections traced to a key fact, per video | 0 | `errors.jsonl`, after publication |
+| K1 | Fact-check: every key fact has a verdict; each has a source re-read and a logged contradiction search (ex K2); the session's read log does not include `dossier.md` (ex K3) | 100 % | auto (`facts.json` + `counter_check.md`) — **gate, blocking** |
+| K4 | Escaped errors: public corrections traced to a key fact, within 30 days of publication (includes ex PU6, ex SY4) | 0 | audience, `errors.jsonl` after publication |

@@ -27,11 +27,8 @@ See and hear the whole video, with its final voice, before anything is built for
 - No `blocking` note is open (legal or fact).
 - Franco has recorded his G2 verdict in `validations.json`.
 
-## Evaluation
+## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| T1r | Story reel coverage: blocks with a frame and a time | 100 % | auto (`05_production/storyreel.json`: blocks of `script.json` with a still and `to_s` after `from_s`) |
-| T2r | Running time | 600–720 s | auto (`04_audio/table_read.json` > `running_time_s`, measured on the table read; before it exists, `script.json` > `est_duration_s`) |
-| T3r | Notes loop: Braintrust and legal notes closed or refused before G2 | 100 % | auto (`notes.json`) |
-| T4r | Legal: `blocking` legal notes open at G2 | 0 | auto — blocking |
-| T5r | Gate scores: clarity of the central question and its answer; pull of the story | Franco ≥ 4 / 5 on each | Franco: clarity at G1, pull at G2 (one score per gate) |
+| T2r | Running time (one runtime row: the plan's estimate is in P1) | 600–720 s | lint (`04_audio/table_read.json` > `running_time_s`; before it exists, `script.json` > `est_duration_s`), non-blocking |
+| T5r | Story at the gates: G1 = clarity of the central question and its answer, model sheets, colour (ex R5, S6, CA4); G2 = Franco watched the animatic in full on the final voice (yes / no, ex T1r) and its pull | Franco ≥ 4 / 5 at each gate | Franco, eye and ear at G1 and G2, one score + one sentence each |

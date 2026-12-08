@@ -19,7 +19,7 @@ class RepoTests(unittest.TestCase):
     def test_criteria_registry_reads_every_stage_card(self):
         reg = criteria.registry()
         self.assertEqual(sorted({c["stage"] for c in reg.values()}), [f"{i:02d}" for i in range(1, 11)] + ["SY"])
-        self.assertEqual(criteria.blocking_ids(), sorted(["R1", "R2", "K1", "CA1", "S1", "T4r", "PI1", "SO1", "SO4", "PU1"]))
+        self.assertEqual(criteria.blocking_ids(), sorted(["R1", "K1", "CA1", "CA5", "S1", "PI1", "SO1", "SO4", "PU1"]))
 
     def test_skill_stubs(self):
         for name in SKILLS:
@@ -37,7 +37,7 @@ class RepoTests(unittest.TestCase):
 
     def test_judge_rubrics_copy_the_anchors_of_evaluation_md(self):
         ev = EVALUATION_MD.read_text(encoding="utf-8")
-        for rid in ("J-R", "J-P", "J-S", "J-V", "J-U"):
+        for rid in ("J-U",):  # evaluation v2 (D-84 Q2): one judge row, PU4
             with self.subTest(rubric=rid):
                 rubric = (RUBRICS / f"{rid}.md").read_text(encoding="utf-8")
                 block = re.search(rf"- \*\*{rid}, .*?(?=\n- \*\*J-|\n\n)", ev, re.S).group(0)

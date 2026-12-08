@@ -24,4 +24,4 @@ Evaluation judge: scores the judge criteria against a written rubric, with evide
 - scoring without quoting evidence (line ids, timestamps)
 
 ## Checks
-Rubrics: J-R (R5), J-P (P3), J-S (S6), J-V (PI4), J-U (PU4). Calibrated on the pilot against Franco (SY5).
+One rubric since evaluation v2 (D-84 Q2): J-U (PU4, packaging), run in a separate session and shown to Franco before he picks at G4. Calibrated against Franco's blind score of PU4 on the first 5 videos (evaluation.md > Judge calibration). The v1 rubrics J-R, J-P, J-S, J-V are in `docs/archive/rubrics_v1/`.

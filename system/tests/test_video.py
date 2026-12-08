@@ -108,13 +108,13 @@ class BlockingCriteriaTests(unittest.TestCase):
         report = checks.validate_video(folder, gate=gate)
         return report, {r["id"]: r for r in report.results}
 
-    def test_the_ten_blocking_criteria_on_the_examples(self):
+    def test_the_gate_criteria_on_the_examples(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = valid_video(tmp)
             report, r = self.results(folder)
             self.assertEqual(sorted(k for k, v in r.items() if v["blocking"]),
-                             sorted(["R1", "R2", "K1", "CA1", "S1", "T4r", "PI1", "SO1", "SO4", "PU1"]))
-            for cid in ("R1", "R2", "S1", "T4r", "PI1", "SO1", "PU1"):
+                             sorted(["R1", "K1", "CA1", "S1", "PI1", "SO1", "SO4", "PU1"]))  # + CA5 when a real person is cast
+            for cid in ("R1", "S1", "PI1", "SO1", "PU1"):
                 self.assertTrue(r[cid]["pass"], cid)
             self.assertFalse(r["K1"]["pass"])        # F031 is in the central question but has no verdict
             self.assertIn("F031", r["K1"]["note"])
@@ -130,13 +130,13 @@ class BlockingCriteriaTests(unittest.TestCase):
             report, _ = self.results(folder, gate="02")
             self.assertTrue(any("K1 fails at gate 02" in e for e in report.errors))
 
-    def test_r2_detects_a_wrong_stored_value(self):
+    def test_r1_detects_a_wrong_stored_calc_value(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = valid_video(tmp)
             write(folder, "01_research/calc/F031.py", "print(0.61)\n")
             _, r = self.results(folder)
-            self.assertFalse(r["R2"]["pass"])
-            self.assertIn("computed 0.61, stored 0.58", r["R2"]["note"])
+            self.assertFalse(r["R1"]["pass"])           # R1 includes ex R2 (evaluation v2)
+            self.assertIn("computed 0.61, stored 0.58", r["R1"]["note"])
 
     def test_pi1_refuses_hard_coded_numbers(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -153,18 +153,19 @@ class BlockingCriteriaTests(unittest.TestCase):
             rc, out = cli_out("video", str(folder), "--write-evals")
             doc = json.loads((folder / "evals.json").read_text())
             ids = [x["id"] for x in doc["results"]]
-            self.assertIn("R2", ids)
+            self.assertIn("R1", ids)
+            self.assertNotIn("R2", ids)
             self.assertIn("S2", ids)                 # the example result is kept
             rc, out = cli_out("video", str(folder), "--write-evals")
             self.assertEqual(len(json.loads((folder / "evals.json").read_text())["results"]), len(doc["results"]))
 
 
 class ReelCriteriaTests(unittest.TestCase):
-    """T1r T2r (card 06): from storyreel.json and table_read.json, else T2r from script.json's estimate."""
+    """T2r (card 06) and the reel coverage log (ex T1r): from storyreel.json and table_read.json, else T2r from script.json's estimate."""
 
     def results(self, folder):
         report = checks.validate_video(folder)
-        return report, {r["id"]: r for r in report.results}
+        return report, {r["id"]: r for r in report.results + report.logs}
 
     def test_t1r_t2r_on_the_examples(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -217,7 +218,7 @@ if __name__ == "__main__":
 
 
 class VoiceCriteriaTests(unittest.TestCase):
-    """VO1 VO2 VO3 VO5 (card 07): from lines.json and blocks.json (session 07)."""
+    """Voice logs, ex VO1 VO2 VO3 VO5 (card 07): from lines.json and blocks.json (session 07)."""
 
     def test_vo_criteria(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -231,7 +232,9 @@ class VoiceCriteriaTests(unittest.TestCase):
             write(folder, "04_audio/blocks.json", {"video": "001-example", "sample_rate": 48000, "blocks": [
                 {"id": "B02.03", "file": "audio/blocks/B02.03.wav", "start": 0.0, "end": 3.0,
                  "lines": [{"id": "L02.03.01", "start": 0.0, "end": 1.2}, {"id": "L02.03.02", "start": 1.7, "end": 3.0}], "lufs": -17.2, "gap_after_s": 0.5}]})
-            r = {x["id"]: x for x in checks.validate_video(folder).results}
+            report = checks.validate_video(folder)
+            self.assertFalse(any(x["id"].startswith("VO") for x in report.results))  # tool loops and logs (evaluation v2)
+            r = {x["id"]: x for x in report.logs}
             self.assertEqual(r["VO1"]["value"], 0.5)
             self.assertFalse(r["VO1"]["pass"])
             self.assertIn("L02.03.02", r["VO1"]["evidence"][0])
