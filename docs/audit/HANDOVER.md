@@ -1,8 +1,9 @@
 # Audit session 11 — handover
 
-Last update: 2026-12-08, worker 5 (`session_01Cw13Le8bpZUiTmpxJeyvFT`), reason: **LOT L4 DONE**.
+Last update: 2026-12-08, worker 6 (`session_01Cw13LhPijsiMWSHF1LdRRZ`), reason: **LOT L5 DONE — audit chain complete**.
 
 ## Done
+- **L5 complete** (worker 6): `docs/audit/L5_synthesis.md` (22 findings ranked, pipeline v2 before/after, evaluation v2, targets for 002, decisions Q1–Q16 for Franco, glossary), `docs/audit/img/L5_summary.png`; line in STATE.
 - **L1 complete** (workers 1–2): `docs/audit/L1_flow_performance.md`, `docs/audit/img/L1_summary.png`.
 - **L2 complete** (worker 3): `docs/audit/L2_verification.md` (table of the 57 criteria on 001, findings, legitimate vs style constraints, cost, evaluation v2 proposal, French summary) and `docs/audit/img/L2_summary.png`; line in `docs/STATE.md`.
 - **L4 complete** (worker 5): `docs/audit/L4_packaging_hook.md`, `docs/audit/img/L4_summary.png`; workshop skipped by Franco 2026-12-08.
@@ -17,10 +18,10 @@ L2: F1.1 every rework caught by Franco, none by auto checks · F1.2 T1r 100 % on
 
 L3: F1.1 cast consistent, keep · F1.2 characters need name tags · F1.3 lip-sync OK but 6 close-ups / 137 shots · F1.4 frame-edge cuts, bubble out of frame 9:55, label overlap 5:40 · F2.2 90 % static or slow push-in · F2.3 ≈ 13/138 empty-set frames · F3.1 D-53 deformed sets not visible · F3.2 bare full-screen graphics, blob map · F3.3 Bet ledger = best device, keep · F4.1 39/138 very dark frames, opening included · F4.2 burned-in narration + YouTube captions · F5.1 mix flat LRA 2.4 LU · F5.2 SFX cut to 3 after rework → channel sound kit.
 
-## Next step (worker 6): lot L5 — synthesis
-File `docs/audit/L5_synthesis.md` (brief: findings ranked, pipeline v2 before/after diagram, list of decisions for Franco, glossary from brief question 6). Read L1–L4 files and their findings; rank by severity and gain; each proposal that touches a Franco choice is flagged as a question for him. Then French summary + `docs/audit/img/L5_summary.png`, line in STATE, update this handover, send `LOT L5 DONE` to `@parent`. The chain ends after L5.
+## Next step
+None in the audit chain (it ends after L5, D-82). Franco decides Q1–Q16 in `L5_synthesis.md` §5; the session that applies them is a new session, not an audit worker.
 
-## Open questions for Franco (none blocking)
+## Open questions for Franco (none blocking; all collected as Q1–Q16 in L5 §5)
 - L4: hook concept 1 ("ledger opens on a lost bet") and moving the July 2026 card / Kentucky after bet one (D-53): not validated, workshop skipped. Title format "explained" (D-79) vs contrast/bet title. Analytics screenshots (CTR by source, retention).
 - L3 F3.1: reopen D-64 (generated/hand-made backgrounds) or deform the coded sets? F4.2: narration bubble all the way through or only hook/key lines? F1.2: fewer named characters on screen? (for L5)
 - F4.2 (L1): may the English bible become the single source, with a French summary for you? (for L5)
