@@ -50,4 +50,4 @@ Write the JSON Schemas for every format in `formats.md` (`system/schemas/*.schem
 - Never write a secret into the repo.
 
 ## Deliver, then stop
-Deliver the skeleton, the schemas, the validator with its tests, the evaluation plumbing, the stubs, an updated STATE, and a short self-critique. Ask Franco to approve. After his explicit approval, open the **visual style session** (D-32) with `create_session` on this repo and branch. Use a brief in this same format, also written to `docs/briefs/session_visual_style.md`.
+Deliver the skeleton, the schemas, the validator with its tests, the evaluation plumbing, the stubs, an updated STATE, and a short self-critique. Ask Franco to approve. After his explicit approval, open the **visual style session** (D-32) with `create_session` on this repo and branch. Use a brief in this same format, also written to `docs/archive/briefs/session_visual_style.md`.

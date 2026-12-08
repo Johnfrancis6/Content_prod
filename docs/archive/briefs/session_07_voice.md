@@ -26,7 +26,7 @@ Script v5 and its timing (D-57); rate 160 wpm (D-56); the 8 voice samples and th
 6. **V2 for Franco**: the full voice as one MP3 sent in the conversation (SendUserFile; he cannot always open Drive links), flagged lines first, a listening guide in French with timecodes, one summary image in French (D-42). STATE, commit, push. **Stop for Franco's verdict (VO4).**
 
 ## Context handover
-Commit and push after each step. If the context grows large (or the conversation has been summarised once), write a short "Handover 07" entry in `docs/STATE.md` (done, last commit, next, open issues), commit and push, then create a new session on the same repository and branch with the prompt: "Lis docs/briefs/session_07_voice.md et la section Handover 07 de docs/STATE.md, puis continue la session 07. Parle à Franco en français."
+Commit and push after each step. If the context grows large (or the conversation has been summarised once), write a short "Handover 07" entry in `docs/STATE.md` (done, last commit, next, open issues), commit and push, then create a new session on the same repository and branch with the prompt: "Lis docs/archive/briefs/session_07_voice.md et la section Handover 07 de docs/STATE.md, puis continue la session 07. Parle à Franco en français."
 
 ## Constraints
 4 CPU, no GPU; long runs in the background; never print `RCLONE_CONFIG_WDDRIVE_*` values (rclone static binary from downloads.rclone.org into the scratchpad). Scratch voices are never published; only voices in the licence register. List any new package or model in `channel/licences.json`. Talk to Franco in French, short answers, one image per presentation. System files in English. Branch `claude/zealous-hopper-deag6z` (`git pull --rebase` before each push).

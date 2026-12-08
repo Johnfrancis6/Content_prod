@@ -2,7 +2,7 @@
 
 ## Read first
 - `CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-53 override everything; most relevant here: D-19, D-28, D-34, D-40, D-41, D-48, D-49, D-52, **D-53**).
-- Brief of the session being checked: `docs/briefs/session_05_script.md`.
+- Brief of the session being checked: `docs/archive/briefs/session_05_script.md`.
 - Bible `docs/bible.md` v1.5 (French, wins), `docs/system/bible.en.md` v1.5 and its copy `system/bible.en.md`.
 - Stage card `docs/system/stages/05-script.md`; `formats.md` > `script.md`, `ear_proposals.json`; skills `wd-script`, `wd-sound`, `wd-production`, `wd-braintrust`.
 - Pilot: `videos/001-nvidia/02_story/script.md` **v4**, `script.json`, `ear_proposals.json`, `plan.md` v4, `01_research/facts.json` v3, `03_cast/cast.json`, `notes.json`, `evals.json`.

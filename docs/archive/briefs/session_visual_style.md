@@ -45,4 +45,4 @@ Show Franco **2–3 contrasting style boards** (drawing grammar + palette + acce
 - Never write a secret into the repo.
 
 ## Deliver, then stop
-Deliver the boards, the chosen base style written into the bible, the first components, the licences, an updated STATE, and a short self-critique. Ask Franco to approve. After his explicit approval, open the **01 Research stage session** (D-29) with `create_session` on this repo and branch, with a brief in this same format written to `docs/briefs/session_01_research.md`.
+Deliver the boards, the chosen base style written into the bible, the first components, the licences, an updated STATE, and a short self-critique. Ask Franco to approve. After his explicit approval, open the **01 Research stage session** (D-29) with `create_session` on this repo and branch, with a brief in this same format written to `docs/archive/briefs/session_01_research.md`.

@@ -10,7 +10,7 @@ Build the video's fact base and story dossier from primary sources: every figure
 The stage card [01-research.md](../../../docs/system/stages/01-research.md) is the reference and wins over this file. The [DECISIONS](../../../docs/DECISIONS.md) override everything. Also read the [bible](../../bible.en.md) §4 and §8 and [formats](../../../docs/system/formats.md) > `facts.json`.
 
 ## Inputs
-`videos/NNN-slug/00_brief/brief.md` (Franco: subject, angle, central question) · bible §8 · `channel/errors.jsonl` (known traps: read each one and check that it does not apply).
+`videos/NNN-slug/00_brief/brief.md` (Franco: subject and angle; card 01, block A) · bible §8 · `channel/errors.jsonl` (known traps: read each one and check that it does not apply).
 
 ## Outputs
 `01_research/facts.json` · `01_research/dossier.md` · `01_research/calc/Fnnn.py` · hashed source copies (see Source copies).
@@ -20,7 +20,7 @@ The stage card [01-research.md](../../../docs/system/stages/01-research.md) is t
 
 | Command | Use |
 |---|---|
-| `init VIDEO "question"` | create `facts.json` with the brief's central question (`confidence: unknown`) |
+| `init VIDEO "question"` | create `facts.json` with the working central question (`confidence: unknown`) |
 | `filings CIK --form 10-K 8-K S-1 424B4` | list EDGAR filings |
 | `xbrl CIK CONCEPT` | annual 10-K values (latest filing wins on restatements) with accession numbers |
 | `source VIDEO URL --kind primary\|press\|other --title … --publisher … [--partial] [--file PATH]` | fetch → cache `.cache/sources/VIDEO/sources/SRCnn_*` → sha256 → upsert the source entry |
@@ -30,7 +30,7 @@ The stage card [01-research.md](../../../docs/system/stages/01-research.md) is t
 | `drive push\|pull VIDEO [--rclone PATH]` | copy the source copies to / from Drive `videos/VIDEO/sources/`, then verify |
 
 ## Steps
-1. **Read the brief.** Take the central question as written (D-38). If it is missing, propose one in `brief.md`, marked "proposed, to confirm by Franco". Then run `init`.
+1. **Read the brief** (subject and angle). Propose the **working central question** from the angle (card 01, D-38); it is confirmed or changed in the plan (block B), so do not wait for Franco. Then run `init`.
 2. **Map the story before collecting facts.** List the founding, the bets, the crises, the turning points, growth, disputes and lawsuits, regulators and the latest results. For each one, name the primary source that should hold it.
 3. **Collect primary sources first** (bible §8 order):
    - SEC (IPO prospectus `424B4`/`S-1`, `10-K`, `8-K` for dated events, XBRL company facts for financials);

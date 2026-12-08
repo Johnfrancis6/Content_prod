@@ -223,7 +223,7 @@ Web searches: US web search tool, 2026-12-04. EDGAR reads: `wd-research` fetcher
 
 ## Files read
 - CLAUDE.md
-- docs/briefs/session_02_factcheck.md
+- docs/archive/briefs/session_02_factcheck.md
 - docs/system/stages/02-factcheck.md
 - docs/DECISIONS.md (lines D-28, D-34, D-38, D-42, D-44, D-45, via grep)
 - docs/system/formats.md

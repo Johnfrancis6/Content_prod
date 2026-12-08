@@ -1,20 +1,16 @@
 # Session 12 upgrade — handover
 
-## Last worker: worker 7, lot U6 — LOT U6 DONE
-- Done: card 10 packaging method (promise → contrast/bet titles → 2–3 thumbnail options described before generation → PU4 first → AI box as Franco decided → Test & compare); bible v2.3 §4 (Q6, Q7), §10 (Q15); `publish.schema.json` optional `promise`, `thumbnail_options[]`, `test_compare`; `formats.md:231`; `clearance.py` title-form lint replaces the PU4-duplicate item, AI item needs Franco's decision cited; `wd-publish` skill v2; dry run on 001 text only (`docs/upgrade/U6_dry_run.md`). **No image generated.**
-- Evidence: `docs/upgrade/U6.md` items 1–10 ✓; wd-ci 82 tests OK.
+## Last worker: worker 8, lot U7 — WAITING FRANCO (gate U7)
+- Done: sweep (old briefs → `docs/archive/briefs/`, V1–V3b → G1–G4 in skills, `wd-research` working central question, CLAUDE.md line 4, card 06 shot vocabulary pointer); `next_video_improvements.md` reduced to 5 items; block A prompt for 002; French summary `docs/upgrade/U7_resume_fr.md` + image `docs/previews/u7_resume_fr.png` (coded diagram, not AI).
+- Evidence: `docs/upgrade/U7.md` items 1–7 ✓; wd-ci 82 tests OK.
 
-## Next step: lot U7 Closeout (brief, lot table) — ends at gate U7
-Consistency sweep (dead references to old stages, V1–V3b, old briefs), `next_video_improvements.md` reduced to what is not yet in the system, the block A prompt for 002, a French summary + one summary image in French for Franco (describe the image before generating it). Then WAITING FRANCO (gate U7). Questions to put to Franco at U7 are listed below.
+## Next step: gate U7
+The coordinator relays `docs/upgrade/U7_resume_fr.md` and the image to Franco and records his answer. On "go 002": add a D-number in DECISIONS only if he changes a rule (D-43 step, SY1); record the Test & compare answer in STATE; set STATE "Where we are" to "upgrade done, 002 may start" (block_prompt §1.1 readiness check reads it); give Franco the block A prompt (in the summary). If he names gaps: one worker per gap, then gate U7 again.
 
-## Notes for later lots
-- U7: card 06 does not yet name the shot vocabulary (only card 08 + bible §6); add one line pointing to bible §6 if the story reel should use it too. `check_reel` and the luma measurement are not in wd-ci (node + rendered video).
-- U7: V1–V3b wording in skills (`wd-sound`, `wd-production`, `wd-braintrust`; `wd-publish` done in U6); `wd-research` SKILL lines 13, 33 (central question "from the brief"; now a working question by A1); CLAUDE.md "Nothing is built yet" is stale.
-
-## Open questions (for Franco, via the coordinator; none blocks the chain)
-- D-43 ("one dedicated visual session per video") kept as a step; confirm at gate U7.
-- Test & compare: does the channel have « Advanced features » enabled (Studio > Settings > Channel > Feature eligibility)? Ask at U7.
-- SY1 target: L2 asked whether Franco wants his time measured at all; v2 keeps SY1 (≤ 16 h for 002, L5 §4) from the gate records. Confirm at gate U7.
+## Open questions (gate U7, in the summary)
+- D-43 kept as a step inside block B (card 03:10, picked at G1) — confirm.
+- Test & compare: « Advanced features » enabled in Studio?
+- SY1: measure Franco's time from gate minutes (≤ 16 h for 002) — confirm.
 
 ## Worker prompt
 "You are an upgrade worker of session 12. Read CLAUDE.md, docs/briefs/session_12_upgrade.md and docs/upgrade/HANDOVER.md if it exists, then do the next step it names. Talk to Franco in French."

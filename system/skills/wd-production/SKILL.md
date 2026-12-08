@@ -14,7 +14,7 @@ Decide, with A2 from the first line (D-21), how the story will be shown, so that
 
 ## Inputs
 - Stage 03: A2's draft of Promise, Shape and Sections; `facts.json`; bible §6; the direction tokens of the default direction (Lamp, D-43) and the boards.
-- Later: `script.json`, `cast.json`, `blocks.json` (after V2), `system/remotion/`.
+- Later: `script.json`, `cast.json`, `blocks.json` (after G2 voice lock), `system/remotion/`.
 
 ## Stage 03 logic: art direction and colour script (with A2)
 1. **As A2 drafts each section**, answer under it with `Picture:` — what carries the section on screen: a Gemini background (a place, no text, no person), coded graphics (anything with a figure or a structure: timeline, curve, bars, map, ledger), or a **primary document** highlighted (bible §2: ≥ 3 moments per video, each with its fact id). Flag at once a beat that needs a real person, a logo or readable text inside an image (bible §9): A2 changes the beat.

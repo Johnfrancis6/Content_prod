@@ -42,7 +42,7 @@ Notes in `notes.json`, one per problem, ids continuing the file's numbering:
 - editing `plan.md`, `colour_script.json` or `cast.json`
 
 ## Then (authors, not the Braintrust)
-A2 and A3 close each note with a resolution and a proof (`evidence`: the plan diff or version), or refuse it with a `reason`. Refused notes go to Franco at V1.
+A2 and A3 close each note with a resolution and a proof (`evidence`: the plan diff or version), or refuse it with a `reason`. Refused notes go to Franco at G1 story lock (V1 for 001).
 
 ## Checks
 Not a row since evaluation v2 (ex P4, T3r retired, D-84 Q2): the notes loop is closed before each gate (`--gate` refuses open blocking notes).

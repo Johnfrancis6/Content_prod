@@ -4,7 +4,7 @@ Continues session 06 (brief `session_06_table_read.md`, which stays the referenc
 
 ## Read first
 - `CLAUDE.md`, `docs/STATE.md`, `docs/DECISIONS.md` (D-01…D-58; new: **D-58** look of 001 = option AB "Lamp, then daylight").
-- `docs/briefs/session_06_table_read.md` (goal, acceptance criteria, constraints: they all still apply).
+- `docs/archive/briefs/session_06_table_read.md` (goal, acceptance criteria, constraints: they all still apply).
 - Card `docs/system/stages/06-table-read-story-reel.md`; skills `wd-sound`, `wd-production`.
 - Code written in session 06: `system/sound/qwen_takes.py` (whole cast, `--resume`, lexicon), `system/sound/table_read.py` (Whisper check, layout, mix, `timeline.json`), `system/remotion/src/reel/` (README there), `system/remotion/src/lib/look.ts`.
 

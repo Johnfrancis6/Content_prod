@@ -24,7 +24,7 @@ Franco judged the 06d animation test (S04–S06, 3 min) **better** (D-61), with 
 The work is long. Commit and push after each section (S01, S02…). When the context gets large (as a rule: after about 3–4 sections, or as soon as the conversation is heavy or has been summarised once), stop starting new work and hand over:
 1. write in `docs/STATE.md` a short "Handover 06e" entry: sections done, the last commit, what is next, open issues, thresholds chosen so far;
 2. commit and push (`git pull --rebase` first);
-3. create a new session on the same repository and branch (`mcp__claude-code-remote__create_session`, `source_url` https://github.com/Johnfrancis6/Content_prod, `source_revision` and `outcome_branch` = the branch in use) with the prompt: "Lis docs/briefs/session_06e_reel_v2.md et la section Handover 06e de docs/STATE.md, puis continue la session 06e. Parle à Franco en français."; tell Franco in one French sentence that the work continues there, then stop.
+3. create a new session on the same repository and branch (`mcp__claude-code-remote__create_session`, `source_url` https://github.com/Johnfrancis6/Content_prod, `source_revision` and `outcome_branch` = the branch in use) with the prompt: "Lis docs/archive/briefs/session_06e_reel_v2.md et la section Handover 06e de docs/STATE.md, puis continue la session 06e. Parle à Franco en français."; tell Franco in one French sentence that the work continues there, then stop.
 
 ## Decided (do not reopen)
 Script v5, its timing and the table read (D-57, D-59); characters coded, never from an image generator (bible §9.1); D-30/D-41/D-50 style; look AB (D-58); rig v2 as the animation base (D-61).

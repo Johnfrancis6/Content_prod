@@ -28,7 +28,7 @@ Script v6, voice, picture locked: never change them (send a note in `notes.json`
 7. Package for Franco: a short French guide (what to paste where in YouTube Studio, settings to tick), the thumbnail file(s) sent in the conversation; Drive copies in `videos/001-nvidia/final/` next to the final video. STATE, commit, push. **Stop for Franco's approval.**
 
 ## Context handover
-Commit and push after each step; `git pull --rebase` first (session 09c writes `docs/STATE.md` too). If the context grows large, write a short "Handover 10" entry in `docs/STATE.md`, commit, push, then open a new session on the same repository and branch with: "Lis docs/briefs/session_10_publish.md et la section Handover 10 de docs/STATE.md, puis continue la session 10. Parle à Franco en français."
+Commit and push after each step; `git pull --rebase` first (session 09c writes `docs/STATE.md` too). If the context grows large, write a short "Handover 10" entry in `docs/STATE.md`, commit, push, then open a new session on the same repository and branch with: "Lis docs/archive/briefs/session_10_publish.md et la section Handover 10 de docs/STATE.md, puis continue la session 10. Parle à Franco en français."
 
 ## Constraints
 4 CPU, no GPU. rclone static binary from downloads.rclone.org into the scratchpad; never print `RCLONE_CONFIG_WDDRIVE_*` values. Prefer Python/PIL, ffmpeg and the repo's Remotion setup already installed; any new font, image or package goes in `channel/licences.json`. Talk to Franco in French, short answers, one image per presentation. System files in English. Branch `claude/zealous-hopper-deag6z`.

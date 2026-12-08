@@ -29,4 +29,4 @@ None in the audit chain (it ends after L5, D-82). Franco decides Q1–Q16 in `L5
 - L2: AI disclosure box left unticked (D-79) while the bible says "tick whenever in doubt" and clearance lists ElevenLabs voices `to_check` — to confirm in L5.
 
 ## Prompt for the next worker
-"You are an audit worker of session 11. Read CLAUDE.md, docs/briefs/session_11_audit.md and docs/audit/HANDOVER.md if it exists, then do the next step it names. Talk to Franco in French."
+"You are an audit worker of session 11. Read CLAUDE.md, docs/archive/briefs/session_11_audit.md and docs/audit/HANDOVER.md if it exists, then do the next step it names. Talk to Franco in French."
