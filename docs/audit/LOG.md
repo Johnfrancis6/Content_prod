@@ -15,3 +15,4 @@ Kept by the coordinator session (`session_01Cw13LfHqURVSgQPbbqEcBU`). One line p
 | 2026-12-07 20:57 | session_01Cw13Le8bpZUiTmpxJeyvFT | L4 | 6b6ba95 (start) | Worker 5 started: L4 packaging + live hook workshop (needs Franco in that session) |
 | 2026-12-07 20:59 | session_01Cw13Le8bpZUiTmpxJeyvFT | L4 | aa25165 | WAITING FRANCO: live hook workshop (concept 1 explained in the worker session); chain paused |
 | 2026-12-08 05:05 | session_01Cw13Le8bpZUiTmpxJeyvFT | L4 | ed1670a | Franco validates the hook workshop method; still WAITING FRANCO on concept 1 content and on moving the July 2026 card / Kentucky (D-53) |
+| 2026-12-08 | session_01Cw13Le8bpZUiTmpxJeyvFT | L4 | — | Franco: "on saute cette étape, va à la synthèse" → worker 5 asked to close L4 as is and hand over to L5 |
