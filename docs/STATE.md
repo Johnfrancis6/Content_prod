@@ -8,7 +8,8 @@ Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of
   - **U2 Pipeline v2: done (2026-12-08)** — 5 blocks A–E, gates G1–G4 in overview, orchestration and all 10 cards; one generic prompt `docs/system/block_prompt.md`; hook workshop (Franco owns the hook), promise sentence first, breather after the first bet; code accepts `--gate G1…G4`.
   - **U3 Evaluation v2: done (2026-12-08)** — 57 → 34 rows (9 gate, 16 lint, 6 eye and ear, 2 audience, SY1); one independent judge row (PU4); MO1 a tool; P8, S7 computed; `--gate` refuses a missing `facts.json` and open blocking notes. Evidence `docs/upgrade/U3.md`.
   - **U4 Look and camera: done, gate U4 approved by Franco (2026-12-08)** — look v2 (Lamp floor, narration bubble hook + key lines, deformation pass, shot vocabulary with `snap-zoom`), FR1 safe-area/overlap check; proof `reviews/gate_U4_proof.mp4` in Drive. Evidence `docs/upgrade/U4.md`.
-  - Next: U5 Characters and sound kit (**gate U5**), U6 Packaging, U7 Closeout (**gate U7**: Franco says "go 002").
+  - **U5 Characters and sound kit: in progress** — rig v3 and model sheet v3 done; sound kit, rules, **gate U5** next. Evidence `docs/upgrade/U5.md`.
+  - Next: U6 Packaging, U7 Closeout (**gate U7**: Franco says "go 002").
 - `docs/next_video_improvements.md` (D-83) lists what 002 must change that is not yet in the system.
 
 ## Open points
