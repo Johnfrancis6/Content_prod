@@ -228,7 +228,7 @@ The table read and the story reel live on Drive (scratch voices, never published
 {"items": [{"check": "allegations attributed", "status": "pass", "evidence": ["F020 → L04.02.03"]},
            {"check": "logos: identification only", "status": "warn", "note": "logo on SH01.01.02 for 2 s"}]}
 ```
-- `publish.json`: `titles[]`, `thumbnail {file, text}`, `description` (ending with the numbered source sheet), `chapters[]`, `srt`, `ai_disclosure {altered_or_synthetic, reason}`.
+- `publish.json`: `titles[]` (2–3 contrast/bet titles from the promise, D-84 Q6), `thumbnail {file, text}` (the option Franco picked), `description` (ending with the numbered source sheet), `chapters[]`, `srt`, `ai_disclosure {altered_or_synthetic, reason}` (Franco's decision cited, D-84 Q15); optional `promise` (the plan's promise sentence, verbatim), `thumbnail_options[]` (2–3, `{id T1–T3, conflict, image, emotion, text ≤ 30 chars, status described → franco_ok → generated | rejected, file?}`, D-84 Q7), `test_compare {available true/false/null, checked, plan?}`.
 - `fingerprint.json`: `hook, device, pov, ending, palette, music_main, thumbnail_pattern, title_form`.
 
 ## Producer files

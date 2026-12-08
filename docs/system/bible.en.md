@@ -1,4 +1,4 @@
-# Whose Dime channel bible — v2.2 (2026-12-08; living document, D-20)
+# Whose Dime channel bible — v2.3 (2026-12-08; living document, D-20)
 **Single source (D-84 Q13).** This English bible is the only channel bible: there is no French version and no French summary. The former French bible v1.7 is archived in `docs/archive/bible_fr_v1.7.md`; every one of its rules is carried here (trace: `docs/upgrade/U1_bible_trace.md`). `system/bible.en.md` is an exact copy, checked by `wd-ci`. Franco's decisions (`docs/DECISIONS.md`) override this file.
 **Principle (D-20)**: the bible sets the **rules** (sources, prohibitions, YouTube policy, narrator). Its lists and banks are **starting points**, not templates: style, components and wording change from one video to the next, following the story, and the bible is adjusted over time.
 Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over time (D-20) · **[to define]** on a coming video. Standard production terms are used throughout (glossary §12).
@@ -36,6 +36,8 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 - **Hook** (first 30–40 s; a **cold open** when it starts inside a scene): the **hook payoff** (inciting moment, the first surprising fact) before 15 s; full hook in ≤ 40 s; no greeting; a different hook type each video; it keeps the **promise** of the title and thumbnail (**packaging** = title + thumbnail + hook as one promise).
 - **[decided D-84 Q4] Franco owns the hook, in every detail.** It is made in a **hook workshop** before any hook line is written or drawn: the team presents its intentions (concept, why it holds, second by second, match with the promise sentence, title and thumbnail) → Franco decides and retouches → only then writing and drawing (card 05). Starting defaults: contrast and open loop in the first 5 s, straight into the first event, no opening on a date.
 - **[decided D-84 Q1] The promise sentence comes first**: one sentence written at the start of the plan; title, thumbnail and first 5 s derive from it (card 03).
+- **[decided D-84 Q6] Title**: a **contrast** or a **bet** taken from the promise sentence (e.g. "nearly bankrupt → $215.9 billion", "lost its first bet, then kept betting"); never "X explained", "in N minutes" or another title that names the format. 2–3 titles proposed; Franco picks at G4 (card 10).
+- **[decided D-84 Q7] Thumbnail**: **one conflict image** (the bet at stake or crossed out, a readable emotion on a cast character, ≤ 4 words set by code), readable at 320×180, telling the same promise as the title and the first 5 s. 2–3 options are **described to Franco in text before any generation**; nothing is generated without his OK. PU4 (independent judge) is shown to him before he picks. If YouTube Test & compare is available on the channel, two options are tested live after upload.
 - **Re-hooks** (pattern interrupts): one every 60–90 s (a new question, a twist, a reveal, a change of point of view).
 - **The central question** is set up in the hook as an **open loop**, fed by the re-hooks and resolved at the end (the **payoff**). The answer may be a surprise.
 - **Dialogue** **[decided D-19]**: 10–25 % of running time, adjustable to the story. It is given to **archetypes** (the founder, the banker, the retiree whose pension fund paid…), carries no sourced figure, and every reconstructed scene is flagged on screen.
@@ -131,7 +133,7 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 ## 10. AI disclosure
 - Disclosure is required for realistic content showing an event that did not happen, or a real person. Both are excluded by §9.
 - Sticker characters are not realistic and need no disclosure.
-- **[starting point]** Tick "altered or synthetic content" in YouTube Studio whenever in doubt. The official policy says this does not limit reach or monetization.
+- **[decided D-79, confirmed D-84 Q15] The "altered or synthetic content" box stays unticked.** This is **Franco's choice**; A5 records it in `publish.json` (`ai_disclosure.reason` cites D-84 Q15) and never decides it. YouTube's help page (read 2026-12-08 through a web search summary, not re-read in full) says animated, non-realistic content needs no disclosure and that a label does not change reach or monetization. If a video ever contains photorealistic generated content, ask Franco again.
 - The channel's About page explains how each video is made: documentary research, script, human validation, generated voices and images.
 
 ## 11. Method (D-23, studio practice)
@@ -170,6 +172,7 @@ New and edited text uses the standard term; the house name is kept only where no
 | **CTR**, **impressions**, **average view duration**, **retention curve** | YouTube Analytics measures (day 7 and after) | "day-7 figures" |
 
 ## Bible log
+- 2026-12-08 — v2.3 (session 12, U6): title from the promise, no format title (D-84 Q6, §4); thumbnail method (Q7, §4); AI box unticked as Franco's decision (Q15, §10).
 - 2026-12-08 — v2.2 (session 12, U5): §6 characters on screen (Q11, model sheet v3); §7 sound sources (Q8), channel sound kit (approved at gate U5, D-86), ≤ 3 sounds at once (D-86), dime signature, spotting by dramatic moment, ambience in every scene, music by scene turn, voice-free moments.
 - 2026-12-08 — v2.1 (lot U2): hook workshop, Franco owns the hook (D-84 Q4, §4); promise sentence first (Q1, §4); date card and breather after the first bet from 002 (Q5, §7); pipeline v2 with gates G1–G4 (Q1, §11).
 - 2026-12-08 — v2.0: English bible becomes the single source (D-84 Q13); every rule of the French v1.7 merged (trace `docs/upgrade/U1_bible_trace.md`); glossary §12 (L5 §6); speaking rate 160 wpm (D-56) recorded in §4.

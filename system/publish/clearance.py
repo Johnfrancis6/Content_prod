@@ -12,6 +12,21 @@ FORBIDDEN = ["you should invest", "this stock will", "guaranteed", "as a financi
              "in today's video", "without further ado", "buckle up", "buy the stock", "price target"]
 
 
+FORMAT_TITLE = re.compile(r"\bexplained\b|\bin \d+ min(ute)?s?\b|\beverything you need to know\b|\bthe story of\b", re.I)
+
+
+def title_issues(titles, running_time_s):
+    """D-84 Q6 lint (warn only): a format title ("X explained", "in N minutes") or a wrong stated duration."""
+    out = []
+    for t in titles:
+        if FORMAT_TITLE.search(t):
+            out.append(f'"{t}" names the format, not the story (D-84 Q6: contrast/bet title from the promise)')
+        m = re.search(r'(\d+)\s*min', t)
+        if m and abs(int(m.group(1)) * 60 - running_time_s) > 60:
+            out.append(f'"{t}" announces {m.group(1)} min; the video runs {int(running_time_s // 60)} min {int(running_time_s % 60)} s')
+    return out
+
+
 def main():
     v = Path(sys.argv[1]); root = v.parent.parent
     facts_doc = json.loads((v / '01_research/facts.json').read_text())
@@ -112,20 +127,23 @@ def main():
                   'evidence': [f'description {len(desc)} characters', f"{len(pub['chapters'])} chapters, first at {pub['chapters'][0]['t']}",
                                'subtitles.srt: PU3 100 % (system/publish/subtitles.py --check)']})
 
-    # 10 the title promises what the video delivers
+    # 10 title form (D-84 Q6). Whether title + thumbnail promise what the hook delivers is PU4 (independent
+    # judge, J-U), not a clearance item (L2 F1.3: the old item duplicated PU4 and said "pass" on a weak title).
     run = json.loads((v / '04_audio/blocks.json').read_text())['running_time_s']
-    t0 = pub['titles'][0]
-    mins = re.search(r'(\d+)\s*min', t0)
-    if mins and abs(int(mins.group(1)) * 60 - run) > 60:
-        items.append({'check': 'The title promises what the video delivers', 'status': 'warn',
-                      'note': f'"{t0}" announces {mins.group(1)} min; the video runs {int(run // 60)} min {int(run % 60)} s ({run} s). Suggest "{int(run // 60)} min" or no duration; Franco decides.'})
-    else:
-        items.append({'check': 'The title promises what the video delivers', 'status': 'pass', 'evidence': [t0]})
+    for issue in title_issues(pub['titles'], run):
+        items.append({'check': 'Title form (D-84 Q6: contrast/bet title from the promise, no "X explained", duration right if stated)',
+                      'status': 'warn', 'note': issue})
+    if not title_issues(pub['titles'], run):
+        items.append({'check': 'Title form (D-84 Q6: contrast/bet title from the promise, no "X explained", duration right if stated)',
+                      'status': 'pass', 'evidence': pub['titles']})
 
-    # 11 AI disclosure decided
+    # 11 AI disclosure: Franco's decision (D-79, D-84 Q15: box unticked), cited, never decided by A5
     ai = pub['ai_disclosure']
-    items.append({'check': 'AI disclosure decided (bible §10)', 'status': 'pass',
-                  'evidence': [f"altered_or_synthetic = {ai['altered_or_synthetic']}: {ai['reason']}"]})
+    cited = bool(re.search(r'D-\d+', ai['reason']))
+    items.append({'check': 'AI disclosure as Franco decided (bible §10; D-84 Q15: unticked)',
+                  'status': 'pass' if cited else 'warn',
+                  **({'evidence': [f"altered_or_synthetic = {ai['altered_or_synthetic']}: {ai['reason']}"]} if cited
+                     else {'note': 'the reason does not cite Franco\'s decision (D-84 Q15); ask him, A5 never decides it'})})
 
     out = {'video': v.name, 'items': items}
     (v / '07_publish/clearance.json').write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n')

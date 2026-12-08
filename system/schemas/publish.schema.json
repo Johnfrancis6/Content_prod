@@ -3,18 +3,171 @@
   "$id": "https://whosedime.invalid/schemas/publish.schema.json",
   "title": "07_publish/publish.json (owner A5; Franco uploads)",
   "type": "object",
-  "required": ["titles", "thumbnail", "description", "chapters", "srt", "ai_disclosure"],
+  "required": [
+    "titles",
+    "thumbnail",
+    "description",
+    "chapters",
+    "srt",
+    "ai_disclosure"
+  ],
   "additionalProperties": false,
   "properties": {
-    "video": {"$ref": "common.schema.json#/$defs/videoId"},
-    "titles": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "string", "minLength": 1, "maxLength": 100}},
-    "thumbnail": {"type": "object", "required": ["file", "text"], "additionalProperties": false,
-      "properties": {"file": {"$ref": "common.schema.json#/$defs/relPath"}, "text": {"type": "string"}}},
-    "description": {"type": "string", "minLength": 1, "maxLength": 5000, "description": "ends with the numbered source sheet"},
-    "chapters": {"type": "array", "items": {"type": "object", "required": ["t", "title"], "additionalProperties": false,
-      "properties": {"t": {"$ref": "common.schema.json#/$defs/seconds"}, "title": {"$ref": "common.schema.json#/$defs/text"}}}},
-    "srt": {"$ref": "common.schema.json#/$defs/relPath"},
-    "ai_disclosure": {"type": "object", "required": ["altered_or_synthetic", "reason"], "additionalProperties": false,
-      "properties": {"altered_or_synthetic": {"type": "boolean"}, "reason": {"$ref": "common.schema.json#/$defs/text"}}}
+    "video": {
+      "$ref": "common.schema.json#/$defs/videoId"
+    },
+    "titles": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+      },
+      "description": "2–3 contrast/bet titles derived from the promise sentence (D-84 Q6); never 'X explained' or a format title"
+    },
+    "thumbnail": {
+      "type": "object",
+      "required": [
+        "file",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "$ref": "common.schema.json#/$defs/relPath"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000,
+      "description": "ends with the numbered source sheet"
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "t",
+          "title"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "t": {
+            "$ref": "common.schema.json#/$defs/seconds"
+          },
+          "title": {
+            "$ref": "common.schema.json#/$defs/text"
+          }
+        }
+      }
+    },
+    "srt": {
+      "$ref": "common.schema.json#/$defs/relPath"
+    },
+    "ai_disclosure": {
+      "type": "object",
+      "required": [
+        "altered_or_synthetic",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "altered_or_synthetic": {
+          "type": "boolean"
+        },
+        "reason": {
+          "$ref": "common.schema.json#/$defs/text",
+          "description": "cite Franco's decision (D-79, D-84 Q15: unticked); A5 never decides it"
+        }
+      }
+    },
+    "promise": {
+      "$ref": "common.schema.json#/$defs/text",
+      "description": "the promise sentence from plan.md > Promise (card 03), copied verbatim; titles and thumbnail derive from it"
+    },
+    "thumbnail_options": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "description": "D-84 Q7: one conflict image each, described to Franco in text BEFORE any generation",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "conflict",
+          "image",
+          "emotion",
+          "text",
+          "status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^T[1-3]$"
+          },
+          "conflict": {
+            "$ref": "common.schema.json#/$defs/text",
+            "description": "the one conflict the image shows (e.g. the crossed-out bet), tied to the promise"
+          },
+          "image": {
+            "$ref": "common.schema.json#/$defs/text",
+            "description": "what is drawn, read at 320×180"
+          },
+          "emotion": {
+            "$ref": "common.schema.json#/$defs/text",
+            "description": "the readable emotion (a cast character; real people never caricatured, bible §9.2)"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 30,
+            "description": "≤ 4 words, set by code, never inside a generated image (bible §9.3)"
+          },
+          "status": {
+            "enum": [
+              "described",
+              "franco_ok",
+              "generated",
+              "rejected"
+            ]
+          },
+          "file": {
+            "$ref": "common.schema.json#/$defs/relPath"
+          }
+        }
+      }
+    },
+    "test_compare": {
+      "type": "object",
+      "required": [
+        "available",
+        "checked"
+      ],
+      "additionalProperties": false,
+      "description": "YouTube Studio Test & compare (A/B of up to 3 titles/thumbnails, desktop, advanced features on)",
+      "properties": {
+        "available": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "null = not checked on the channel yet (Franco checks Studio > Settings > Channel > Feature eligibility)"
+        },
+        "checked": {
+          "$ref": "common.schema.json#/$defs/date"
+        },
+        "plan": {
+          "type": "string",
+          "description": "what is tested after upload, e.g. 'T1 vs T2'"
+        }
+      }
+    }
   }
 }
