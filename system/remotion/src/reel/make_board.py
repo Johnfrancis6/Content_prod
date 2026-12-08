@@ -15,7 +15,7 @@ Writes OUT/board.html, OUT/stills/ and VIDEO/05_production/storyreel.json (forma
 import argparse, datetime as dt, html, json, re, shutil, subprocess
 from pathlib import Path
 
-SET_FR = {"hook": "crochet (provisoire)", "workshop": "atelier", "room": "pièce", "lowtable": "table basse", "longtable": "longue table",
+SET_FR = {"hook": "hook (provisoire)", "workshop": "atelier", "room": "pièce", "lowtable": "table basse", "longtable": "longue table",
           "diner": "diner", "bedroom": "chambre", "counter": "comptoir", "stage": "scène", "street": "rue", "document": "document",
           "curve": "courbe", "figure": "compteur", "bars": "barres", "flow": "flux d'argent", "map": "carte"}
 
@@ -92,7 +92,7 @@ img{{width:480px;border:1px solid #999}}.t{{color:#666;font-variant-numeric:tabu
 @media(max-width:900px){{body{{margin:12px}}tr{{display:block;border-top:1px solid #ccc}}td{{display:block;border:0;padding:6px 0;width:auto!important}}img{{width:100%}}}}</style></head><body>
 <h1>Story reel v{a.version} — {reel['video']} (script v{reel['scriptVersion']})</h1>
 <p>Look {reel['look']} (D-58) · minutage : {html.escape(reel['timing'])} · durée {mmss(total)} · {len(reel['blocks'])} blocs ·
-voix de travail (jamais publiées) · décors provisoires dessinés en code, remplacés à l'étape 08 · le crochet est une image provisoire (D-55).</p>
+voix de travail (jamais publiées) · décors provisoires dessinés en code, remplacés à l'étape 08 · le hook est une image provisoire (D-55).</p>
 <table>{''.join(rows)}</table></body></html>"""
     (out / "board.html").write_text(page, encoding="utf-8")
 

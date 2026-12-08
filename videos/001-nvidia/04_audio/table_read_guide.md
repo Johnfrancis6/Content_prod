@@ -13,7 +13,7 @@ Voix de travail (clones Qwen des 8 échantillons ElevenLabs), **jamais publiées
 
 | # | Où | Quoi | Ce qu'on cherche |
 |---|---|---|---|
-| 1 | **0:00 – 0:34** (+ 2 s de silence jusqu'à 0:36,7) | **Le crochet** (S01, 7 répliques) | Le rythme à 160 mots/min vous convient-il toujours ? Le chiffre « $215.9 billion » à **0:15** (refait) est-il clair ? Le basculement « bet one is already lost » à **0:28**. |
+| 1 | **0:00 – 0:34** (+ 2 s de silence jusqu'à 0:36,7) | **Le hook** (S01, 7 répliques) | Le rythme à 160 mots/min vous convient-il toujours ? Le chiffre « $215.9 billion » à **0:15** (refait) est-il clair ? Le basculement « bet one is already lost » à **0:28**. |
 | 2 | **3:35 – 3:47** | **La citation de Huang (47 mots)**, coupée au « … » : L05.03.03 (3:35–3:43) puis L05.03.04 (3:43,7–3:47) | Voix britannique, volontairement pas la sienne (D-48). La coupure au « … » s'entend-elle naturellement ? La citation reste-t-elle compréhensible d'une traite ? |
 | 3 | **5:42 – 6:01** | **Les 4 montants de S07** : $196 million (5:42), $3.4 billion (5:47, refait), $30 million (5:52), $856 million (5:56) | Quatre montants en 19 s : est-ce qu'on les retient, ou est-ce qu'ils se mélangent ? |
 | 4 | voir à droite | **Les noms du lexique** | **Jensen Huang** 0:44,9 · **Malachowsky** 1:05,8 · **Irimajiri** 3:24,5 et 10:24,4 · **Krizhevsky** et **Sutskever** 6:17,5 et 6:21,3 · **Mellanox** 7:29,2 · **Huang** 1:25,4, 3:13,0, 8:51,1, 10:34,0. Prononciation acceptable ? |

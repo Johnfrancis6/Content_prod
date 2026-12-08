@@ -1,4 +1,6 @@
-# Bible de la chaîne Whose Dime — v1.7 (2026-12-05 ; document vivant, D-20)
+# Bible de la chaîne Whose Dime — v1.7 (2026-12-05) — ARCHIVÉE
+
+> **Archivée le 2026-12-08 (D-84 Q13)** : la bible anglaise `docs/system/bible.en.md` (v2.0) est la **source unique** ; chaque règle d'ici y est reportée (traçabilité : `docs/upgrade/U1_bible_trace.md`). Ce fichier n'est plus tenu à jour et ne fait plus foi.
 
 Version de Franco, en français. **Elle fait foi** : la version anglaise pour les agents, `docs/system/bible.en.md`, en est la traduction et se met à jour à chaque changement d'ici.
 **Principe (D-20)** : cette bible fixe les règles (sources, interdits, politique YouTube, narrateur). Les listes et banques qu'elle contient sont des **points de départ**, pas des modèles : le style, les composants et les formulations changent d'une vidéo à l'autre selon l'histoire, et la bible est réajustée en continu.

@@ -5,11 +5,11 @@ This repo holds the design of its new production system (D-27): a chain of AI ag
 
 ## Read next, in this order
 1. `docs/STATE.md`: where we are, what is open, what to do now.
-2. `docs/DECISIONS.md`: Franco's decisions (D-01…), which **override every other file**.
+2. `docs/DECISIONS.md`: Franco's decisions (D-01…), which **override every other file**. System rules only; Franco's picks for one video live in `videos/<id>/notes.json` (`stage: "franco_pick"`, D-84 Q3).
 3. `docs/system/overview.md`, then the stage card you work on in `docs/system/stages/`. Also `formats.md`, `orchestration.md` and `evaluation.md` as needed.
-4. `docs/bible.md` (Franco's version, in French, which wins in a conflict) or `docs/system/bible.en.md` (for agents).
+4. `docs/system/bible.en.md`: the channel bible, in English, the **single source** (D-84 Q13; no French version, no French summary). Its glossary (§12) gives the standard production terms to use.
 5. The current session brief in `docs/briefs/`.
-6. History only: `docs/archive/` (phases 0–4, studio research), `docs/cleanup/register.md`, `inputs/` (the original stage briefs).
+6. History only: `docs/archive/` (phases 0–4, studio research, French bible v1.7, the full STATE log to 2026-12-08), `docs/cleanup/register.md`, `inputs/` (the original stage briefs).
 
 ## Rules for every session
 - Talk to Franco **in French**. System files for agents are in English; channel content is in English.
@@ -20,3 +20,6 @@ This repo holds the design of its new production system (D-27): a chain of AI ag
 - Never write a key or secret into the repo. The `RCLONE_CONFIG_WDDRIVE_*` variables live in the environment: check their names only, never print their values.
 - List any third-party content (model, sound, music, font, image) with its source and licence (`docs/system/overview.md`, later `channel/licences.json`).
 - Commit and push to the session branch after each meaningful change; the container is temporary. Run `git pull --rebase` first, because parallel sessions also write to `docs/STATE.md`.
+- `docs/STATE.md` stays **≤ 1 page (≤ 450 words)**: where we are, open points, measured, not verified. History goes to `docs/archive/`, never into STATE.
+- A rule change goes into `docs/system/bible.en.md` and its copy `system/bible.en.md` (identical, checked by `system/bin/wd-ci`).
+- **Handoff at 35 % context (D-85)**: a working session that reaches about 35 % of its context (≈ 140 k of 400 k tokens; check `get_session` if it reports usage, otherwise estimate) starts no new work, writes its handover file (done, evidence, next step, open questions, the prompt for the next session), runs `system/bin/wd-ci`, commits, pushes, and stops.

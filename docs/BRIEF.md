@@ -16,7 +16,7 @@ YouTube's "inauthentic content" policy: no templated content, no AI financial-ex
 
 ## What the mission produced
 - Phases 0–4 (review, synthesis, inconsistencies, solutions, specification): done and approved (D-23, D-26), archived in `docs/archive/`.
-- Cleanup (D-29): the living reference is `docs/system/` plus `docs/bible.md`.
+- Cleanup (D-29): the living reference is `docs/system/` (the English bible `docs/system/bible.en.md` is the single source since D-84 Q13; the French bible is archived).
 - Next: the sessions listed in `docs/STATE.md` (D-29, D-32).
 
 ## Rules
