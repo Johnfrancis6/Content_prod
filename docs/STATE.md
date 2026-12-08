@@ -1,6 +1,7 @@
 # State — 2026-12-06
 
 ## Where we are
+- **Next video (002): read `docs/next_video_improvements.md` (D-83, 2026-12-08)** — audit improvements to apply stage by stage; ⚑ items to confirm with Franco first.
 - **Session 11 Audit prepared (2026-12-07)**: brief `docs/briefs/session_11_audit.md` (D-81: report only, 5 lots L1–L5 in `docs/audit/`, live hook workshop with Franco, thumbnails described before any generation, relay at 27 % context; D-82: automatic chain, one coordinator session starts workers). *Next*: Franco opens the coordinator session (prompt in the reply).
 - **Audit L1 done (2026-12-07, workers 1–2)**: `docs/audit/L1_flow_performance.md` + `docs/audit/img/L1_summary.png` — 001 took ≈ 44 h wall clock (≈ 22 h active), 22 sessions, ≈ 41 Franco verdicts (7 corrected later), 37 D-xx; bottlenecks: sound sources (09), waiting (04), admin weight (STATE 12 668 words). *Next*: L2 verification.
 - **Audit L2 done (2026-12-07, worker 3)**: `docs/audit/L2_verification.md` + `docs/audit/img/L2_summary.png` — 39 of 57 criteria recorded on 001, 3 ever failed, 2–3 changed a decision; every rework of 001 was caught by Franco, none by an auto check; the 10 blocking checks are all legitimate (facts, real people, licences, delivery); judge layer never ran independently (PU4 3/5 on the title ignored); duplicates (fact links ×6, hook ×4); proposal 57 → ≈ 30 rows (gates / lint / 4 Franco gates), for Franco in L5. Next: L3 art direction.
