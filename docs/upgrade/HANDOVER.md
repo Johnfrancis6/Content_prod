@@ -24,3 +24,8 @@ The coordinator relays `docs/upgrade/U7_resume_fr.md` and the image to Franco an
 ## Coordinator note (2026-12-08 13:15 UTC, after worker 5's handoff) — done by worker 6
 - Seen on `docs/previews/u5_sheet_v3_CH01.png`: the **back and 3/4-back views still draw the hoodie pocket and strings** (front details), and the "Lamp (light from the lamp side)" label sits on the panel's bottom edge. Fix both in `ModelSheetV3.tsx` / the rig (check the other 3 sheets too) and re-render before gate U5.
 - Freesound: `curl https://freesound.org/apiv2/search/text/?query=paper` → HTTP 401 `{"detail":"Invalid token"}` (2026-12-08 13:14 UTC, coordinator). Openverse stays the route; for each Freesound sound, the licence must still be read on the sound's own Freesound page (CC0 only) and recorded in `channel/licences.json`.
+
+## Franco's brief for video 002 (verbatim, given in the coordinator session, 2026-12-09)
+> I want to make a video about the anthropic IPO. The main question is : How they raise 81billions . l’lle talk a Little bit about the story ( before creation ( Dario story) , the creation of antropic , Claude code event, and their fight again competitors
+
+Block A of 002 writes this text **unchanged** into `videos/002-<slug>/00_brief/brief.md` (block_prompt §2) instead of asking the brief question again. Facts in it (IPO, "81 billions") are Franco's words, not verified: block A checks them. Production starts only after the readiness line is in STATE (gate U7 "go").
