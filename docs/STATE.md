@@ -1,4 +1,4 @@
-# State — 2026-12-09 (≤ 1 page, D-84 Q3)
+# State — 2026-12-09 (≤ 1 page)
 Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of the upgrade: `docs/upgrade/LOG.md`.
 
 ## Where we are
