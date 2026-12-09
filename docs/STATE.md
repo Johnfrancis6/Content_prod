@@ -1,4 +1,4 @@
-# State — 2026-12-08 (≤ 1 page, D-84 Q3)
+# State — 2026-12-09 (≤ 1 page, D-84 Q3)
 Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of the upgrade: `docs/upgrade/LOG.md`.
 
 ## Where we are
@@ -11,6 +11,7 @@ Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of
   - **U5 Characters and sound kit: done, gate U5 passed (D-86)** — sheets v3 and sound kit approved (A default, B alternate), « ≤ 3 sounds at once » replaces D-73. **Video 001 is not redone**: look v2, rig v3, sheets and kit apply from 002. Evidence `docs/upgrade/U5.md`.
   - **U6 Packaging: done (2026-12-08)** — contrast/bet titles, thumbnail options described before generation, AI box unticked (Franco's choice); 001 dry run text only. Evidence `docs/upgrade/U6.md`.
   - **U7 Closeout: done, waiting for Franco at gate U7** — sweep (old briefs → `docs/archive/briefs/`, V1–V3b → G1–G4 in skills), D-83 list reduced to 5 items, block A prompt for 002, French summary `docs/upgrade/U7_resume_fr.md`. **Production of 002 starts only after Franco's "go".**
+  - **U7b Launch skill: done (2026-12-09)** — `/wd-video 002` picks the next block; on "go", STATE must say "upgrade done". Evidence `docs/upgrade/U7b.md`.
 - `docs/next_video_improvements.md` (D-83): the 5 items for 002 not yet in the system.
 
 ## Open points
@@ -19,8 +20,8 @@ Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of
 - Test & compare: Franco checks « Advanced features » in Studio (asked at U7).
 
 ## Measured
-- `system/bin/wd-ci`: 82 tests OK (2026-12-08, after U6).
-- Environment: 4 CPU, no GPU, ≈ 15 GB RAM. Picture render 651 s for 686.9 s of video; mix ≈ 3–6 min. Render and ffmpeg by segment (`-ss/-t`); a full-length `trim` ran out of memory.
+- `system/bin/wd-ci`: 87 tests OK (2026-12-09, after U7b).
+- Environment: 4 CPU, no GPU, ≈ 15 GB RAM. Render 651 s for 686.9 s; mix ≈ 3–6 min. Render and ffmpeg by segment (`-ss/-t`): a full-length `trim` ran out of memory.
 - Cloudflare Workers AI `flux-1-schnell` works through the proxy and rejects `seed` (2026-12-07).
 
 ## Not verified

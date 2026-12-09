@@ -10,6 +10,7 @@ Producer (orchestrator): runs the chain, tracks state, versions, notes and gates
 
 ## Stage cards (stage the whole chain) — the reference; it wins over this file
 - [block_prompt.md](../../../docs/system/block_prompt.md) — pipeline v2 (D-84 Q1): each block session holds the producer role at its block's end (state, gate G1–G4, handoff at 35 %)
+- Launch point: the project skill [`/wd-video`](../../../.claude/skills/wd-video/SKILL.md) + `system/bin/wd-next` (lot U7b) pick the next block of a video; this stub is not a Claude Code skill (instruction file only)
 - [orchestration.md](../../../docs/system/orchestration.md)
 - [evaluation.md](../../../docs/system/evaluation.md)
 - Always also: [DECISIONS](../../../docs/DECISIONS.md) (override everything), [bible](../../bible.en.md), [formats](../../../docs/system/formats.md)

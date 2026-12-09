@@ -71,7 +71,7 @@ How a block session starts, works and hands off: `block_prompt.md`. Triggers and
 - File tree and naming rules: `formats.md`.
 
 ## Sessions
-- **Production of a video** (from 002): one session per block A–E, started with the generic prompt in `block_prompt.md`; a brief in `docs/briefs/` only for an exception. Per-video picks go to `videos/<id>/notes.json` as `franco_pick` notes, not to DECISIONS (D-84 Q3).
+- **Production of a video** (from 002): one session per block A–E, started with the project skill `/wd-video NNN` (`.claude/skills/wd-video/SKILL.md`, it picks the next block with `system/bin/wd-next`) or, as fallback, the generic prompt in `block_prompt.md`; a brief in `docs/briefs/` only for an exception. Per-video picks go to `videos/<id>/notes.json` as `franco_pick` notes, not to DECISIONS (D-84 Q3).
 - **System sessions** (upgrade, audit): a brief in `docs/briefs/`, handoff at 35 % of context (D-85).
 - History: the build sessions of D-29 / D-32 (cleanup → restructuring → style → one session per stage) and the feasibility probes T1–T3 are done; their record is in `docs/archive/` (pipeline v1, sessions and probes T1–T3: `docs/archive/overview_pipeline_v1.md`).
 

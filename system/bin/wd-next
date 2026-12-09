@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""Entry point: system/bin/wd-next <video> [block] — which block starts next (lot U7b, read only)."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from wdlib.launch import main  # noqa: E402
+
+sys.exit(main(sys.argv[1:]))

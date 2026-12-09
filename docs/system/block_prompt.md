@@ -1,13 +1,15 @@
 # Block prompt (pipeline v2, D-84 Q1) — one prompt for every block of every video
 
-Franco starts each production session by pasting this prompt, with the two values filled in:
+**Launch point (lot U7b)**: Franco starts each production session with the project skill **`/wd-video NNN`** (`.claude/skills/wd-video/SKILL.md`), e.g. `/wd-video 002`, or `/wd-video 002 B` to name the block. It runs `system/bin/wd-next`, which picks the next block from the video folder (rules of §1.1 and §1.5 below), says it to Franco in one line, then follows this file.
+
+Fallback (no skill loaded): Franco pastes this prompt, with the two values filled in:
 
 > You are the **block X** session of video **NNN-slug** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in French.
 
 A brief in `docs/briefs/` is written only for an exception (a new tool, a reopened decision). Everything a block session needs is below or in the files it names.
 
 ## 1. Start (every block)
-1. **Readiness**: production of a new video starts only after Franco's "go" at the end of the system upgrade (gate U7, D-85); `docs/STATE.md` says so. If STATE still shows the upgrade running, stop and tell Franco.
+1. **Readiness**: production of a new video starts only after Franco's "go" at the end of the system upgrade (gate U7, D-85); `docs/STATE.md` says so with the words **"upgrade done"** under "Where we are" (`wd-next` reads them: `ready`). If STATE still shows the upgrade running, stop and tell Franco.
 2. `git pull --rebase` on the session branch. Run `system/bin/wd-ci` (needs `pip install jsonschema` if missing); it must be green before you change anything.
 3. Read, in order: `docs/STATE.md`; `docs/DECISIONS.md` (system rules, they override everything); `docs/system/overview.md` (pipeline v2); `docs/system/orchestration.md` (the row of your block); the stage cards of your block (table below); `docs/system/bible.en.md` sections named by those cards; `docs/next_video_improvements.md` (D-83: apply its items for your stages, say which in your summary).
 4. Read the video folder `videos/NNN-slug/`: `state.json`, `notes.json` (open notes and `franco_pick` notes), `validations.json`, and `HANDOVER.md` if it exists — it overrides step 5 (resume where it says).
