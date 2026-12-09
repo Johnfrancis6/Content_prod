@@ -1,5 +1,16 @@
 # Session 12 upgrade — handover
 
+## NEXT STEP NOW: record gate U7 "go" (Franco, coordinator session, 2026-12-09: « Go »)
+Franco answered « Go » to the coordinator's question, which bundled the "go 002" with four proposed answers. Record (coordinator's reading, say so):
+1. **Readiness line** in `docs/STATE.md`, alone, under "Where we are": `Readiness: production may start (gate U7 signed off by Franco, 2026-12-09)`; mark U7 and U7b done; STATE ≤ 450 words. Check `system/bin/wd-next 002` → ready:true.
+2. **One new decision D-87** in DECISIONS (system rules only), with Franco's word verbatim and the proposals he accepted:
+   - D-43: the visual-style step is a step **inside block B**; Franco picks the look at G1 from real frames (no separate session unless he asks).
+   - SY1: Franco's time per video is measured from the minutes noted at each gate (target ≤ 16 h for 002).
+   - Test & compare: "advanced features" not checked yet; Franco checks in YouTube Studio before G4; non-blocking until then.
+   - **Language: every session talks to Franco in English from now on** (he asked the coordinator « desormais tu t'addressera a moi en anglais », then accepted English for all sessions). Change "Talk to Franco in French" → English in `CLAUDE.md`, `docs/system/block_prompt.md`, `.claude/skills/wd-video/SKILL.md`, the system skills and cards that say French for Franco (grep "French" / "en français"; keep "channel content is in English"); the French summary `U7_resume_fr.md` stays as history. Franco-facing files written from now on (guides, summaries) are in English.
+3. **Video 002 folder, setup only (block_prompt §2), no production:** slug `anthropic` → `videos/002-anthropic/` from `videos/_template/` with its root files, and `00_brief/brief.md` = Franco's brief below, **unchanged**. Then `wd-next 002` must say block A (brief present: no question to ask). The balanced-sources suggestion (competitors' and critics' sources weighed like Anthropic's own; Claude/Anthropic conflict of interest) was **not** answered by Franco: do not add it to the brief; add one open note in `videos/002-anthropic/notes.json` (severity minor, stage 01) so block A sees it and Franco can decide at G1.
+4. Tick U7 item 8 (Franco's answer) in `docs/upgrade/U7.md`; wd-ci; commit, pull --rebase, push; `send_message` @parent: `LOT U7 DONE`.
+
 ## NEXT STEP NOW: gate U7 again, with U7b included (coordinator)
 Lot U7b is **done** (worker 9, 2026-12-09): launch skill `/wd-video` — evidence `docs/upgrade/U7b.md` items 1–6 ✓, wd-ci 87 tests OK.
 - Files: `.claude/skills/wd-video/SKILL.md`, `system/bin/wd-next` + `system/wdlib/launch.py` (read only: picks the next block), `system/tests/test_launch.py`; launch point named in `block_prompt.md:5-7` and §1.1, `overview.md:74`, `CLAUDE.md:9`, `wd-producer/SKILL.md`, `U7_resume_fr.md` § « Pour lancer la 002 ».
