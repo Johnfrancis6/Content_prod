@@ -7,6 +7,7 @@ from pathlib import Path
 from wdlib.launch import next_block
 from wdlib.paths import REPO
 
+READY_LINE = "Readiness: production may start (gate U7 signed off by Franco, 2026-12-10)"
 SKILL = REPO / ".claude" / "skills" / "wd-video" / "SKILL.md"
 GATE = {"date": "2026-12-09", "verdict": "approved", "versions": {"script": 1},
         "franco_notes": [], "notes_decided": [], "scores": []}
@@ -35,8 +36,8 @@ class LaunchSkill(unittest.TestCase):
     def _repo(self, tmp, ready=True):
         root = Path(tmp)
         (root / "docs").mkdir()
-        mark = "upgrade done, 002 may start" if ready else "upgrade running"
-        (root / "docs" / "STATE.md").write_text(f"# State\n## Where we are\n- {mark}\n## Open points\n- x\n")
+        mark = READY_LINE if ready else "- upgrade running"
+        (root / "docs" / "STATE.md").write_text(f"# State\n## Where we are\n{mark}\n## Open points\n- x\n")
         (root / "videos").mkdir()
         return root
 
@@ -71,10 +72,28 @@ class LaunchSkill(unittest.TestCase):
             res = next_block("002", repo=root)
             self.assertEqual(res["block"], "A")
             self.assertFalse(res["ready"])
-            self.assertTrue(any("upgrade done" in w for w in res["warnings"]))
+            self.assertTrue(any("readiness line" in w for w in res["warnings"]))
             res = next_block("002", "c", repo=root)
             self.assertEqual(res["block"], "C")
             self.assertTrue(any("G1 not approved" in w for w in res["warnings"]))
+
+    def test_readiness_needs_the_exact_line(self):
+        mentions = [
+            '- U7b: on "go", STATE must say "upgrade done, 002 may start".',
+            f'- On "go", the coordinator writes `{READY_LINE}`.',
+            f'  {READY_LINE}', "Readiness: production may start (gate U7 signed off by Franco, <date>)",
+        ]
+        for text in mentions:
+            with self.subTest(text=text), tempfile.TemporaryDirectory() as tmp:
+                root = self._repo(tmp, ready=False)
+                (root / "docs" / "STATE.md").write_text(f"# State\n## Where we are\n{text}\n")
+                self.assertFalse(next_block("002", repo=root)["ready"])
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertTrue(next_block("002", repo=self._repo(tmp))["ready"])
+
+    def test_repository_is_not_ready_before_gate_u7(self):
+        if "U7 Closeout: done, waiting for Franco" in (REPO / "docs" / "STATE.md").read_text(encoding="utf-8"):
+            self.assertFalse(next_block("002")["ready"])
 
     def test_rejected_gate_does_not_count(self):
         with tempfile.TemporaryDirectory() as tmp:

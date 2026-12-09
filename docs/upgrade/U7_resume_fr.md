@@ -28,7 +28,7 @@ Vraies cartes géographiques · pas de décor vide plus d'1,5 s · musique coup�
 4. Ton temps par vidéo (SY1, objectif ≤ 16 h pour la 002) : on le mesure à partir des minutes notées à chaque porte — d'accord, ou tu préfères ne pas être mesuré ?
 
 ## Pour lancer la 002 (après ton « go »)
-Ouvre une nouvelle session sur la branche `claude/zealous-hopper-deag6z` et tape **`/wd-video 002`** (skill de lancement, lot U7b) : elle trouve toute seule le bloc à lancer et te le dit en une ligne. Les sessions suivantes : `/wd-video 002` à nouveau (ou `/wd-video 002 B` pour forcer un bloc).
+Ouvre une nouvelle session sur la branche `claude/zealous-hopper-deag6z` et tape **`/wd-video 002`** (elle ne démarre qu'une fois la ligne « Readiness: production may start … » ajoutée à STATE après ton « go ») (skill de lancement, lot U7b) : elle trouve toute seule le bloc à lancer et te le dit en une ligne. Les sessions suivantes : `/wd-video 002` à nouveau (ou `/wd-video 002 B` pour forcer un bloc).
 
 Si la skill n'apparaît pas, colle à la place :
 

@@ -3,7 +3,7 @@
 ## NEXT STEP NOW: gate U7 again, with U7b included (coordinator)
 Lot U7b is **done** (worker 9, 2026-12-09): launch skill `/wd-video` — evidence `docs/upgrade/U7b.md` items 1–6 ✓, wd-ci 87 tests OK.
 - Files: `.claude/skills/wd-video/SKILL.md`, `system/bin/wd-next` + `system/wdlib/launch.py` (read only: picks the next block), `system/tests/test_launch.py`; launch point named in `block_prompt.md:5-7` and §1.1, `overview.md:74`, `CLAUDE.md:9`, `wd-producer/SKILL.md`, `U7_resume_fr.md` § « Pour lancer la 002 ».
-- **On Franco's "go 002"**: write the words **"upgrade done, 002 may start"** under "Where we are" in `docs/STATE.md` (read by `wd-next` and block_prompt §1.1), then tell Franco to open a session on `claude/zealous-hopper-deag6z` and type `/wd-video 002` (fallback: the pasted prompt).
+- **On Franco's "go 002"**: add the line `Readiness: production may start (gate U7 signed off by Franco, YYYY-MM-DD)` (alone, at line start, real date) under "Where we are" in `docs/STATE.md` (read by `wd-next` and block_prompt §1.1), then tell Franco to open a session on `claude/zealous-hopper-deag6z` and type `/wd-video 002` (fallback: the pasted prompt).
 - Not verified: that `/wd-video` appears in a fresh cloud session (docs say committed `.claude/skills/` load in cloud sessions, 2026-12-09). Option for later, not built: automatic chaining of blocks / event triggers (Franco decides).
 
 ## Last worker: worker 8, lot U7 — WAITING FRANCO (gate U7)
@@ -11,7 +11,7 @@ Lot U7b is **done** (worker 9, 2026-12-09): launch skill `/wd-video` — evidenc
 - Evidence: `docs/upgrade/U7.md` items 1–7 ✓; wd-ci 82 tests OK.
 
 ## Next step: gate U7
-The coordinator relays `docs/upgrade/U7_resume_fr.md` and the image to Franco and records his answer. On "go 002": add a D-number in DECISIONS only if he changes a rule (D-43 step, SY1); record the Test & compare answer in STATE; set STATE "Where we are" to "upgrade done, 002 may start" (block_prompt §1.1 readiness check reads it); give Franco the block A prompt (in the summary). If he names gaps: one worker per gap, then gate U7 again.
+The coordinator relays `docs/upgrade/U7_resume_fr.md` and the image to Franco and records his answer. On "go 002": add a D-number in DECISIONS only if he changes a rule (D-43 step, SY1); record the Test & compare answer in STATE; add the readiness line of block_prompt §1.1 to STATE "Where we are"; give Franco the block A prompt (in the summary). If he names gaps: one worker per gap, then gate U7 again.
 
 ## Open questions (gate U7, in the summary)
 - D-43 kept as a step inside block B (card 03:10, picked at G1) — confirm.

@@ -15,7 +15,9 @@ BLOCKS = "ABCDE"
 # Gate that must be approved before each block may start (block_prompt.md §1.5).
 NEEDS_GATE = {"C": "G1", "D": "G2", "E": "G3"}
 APPROVED = {"approved", "approved_with_notes"}
-READY_MARK = re.compile(r"upgrade done", re.IGNORECASE)
+# A whole line of STATE.md, at line start, written only by the coordinator on Franco's "go" at gate U7.
+# Prose that merely quotes it (inside backticks or quotes, mid-line) does not match.
+READY_MARK = re.compile(r"^Readiness: production may start \(gate U7 signed off by Franco, \d{4}-\d{2}-\d{2}\)\s*$", re.MULTILINE)
 
 
 def _load(path):
@@ -26,11 +28,10 @@ def _load(path):
 
 
 def upgrade_signed_off(repo=REPO):
-    """block_prompt.md §1.1: STATE says the upgrade is done (Franco's "go" at gate U7)."""
+    """block_prompt.md §1.1: STATE holds the readiness line (Franco's "go" at gate U7)."""
     state = repo / "docs" / "STATE.md"
     text = state.read_text(encoding="utf-8") if state.exists() else ""
-    where = text.split("## Where we are", 1)[-1].split("\n## ", 1)[0]
-    return bool(READY_MARK.search(where))
+    return bool(READY_MARK.search(text))
 
 
 def find_folder(video, repo=REPO):
@@ -98,7 +99,7 @@ def next_block(video, block=None, repo=REPO):
         if need and (folder is None or need not in approved_gates(folder)):
             out["warnings"].append(f"{need} not approved: block_prompt.md §1.5 will stop")
     if not out["ready"]:
-        out["warnings"].append("STATE.md does not say 'upgrade done': block_prompt.md §1.1 refuses to start")
+        out["warnings"].append("STATE.md has no readiness line (gate U7 not signed off): block_prompt.md §1.1 refuses to start")
     return out
 
 
