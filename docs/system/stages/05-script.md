@@ -6,7 +6,7 @@ Write the master file `script.md`, write for the ear, and fold in A4's ear propo
 
 ## Hook workshop (decided D-84 Q4: the standing rule; Franco handles the hook himself in every detail)
 The hook (first 30–40 s, bible §4) is made **with Franco, before any hook line is written or drawn**:
-1. **Intentions** — A2 (with A3 for the picture and A4 for the sound) presents, in French: the concept of the hook; why it holds (the contrast, the open loop, the question it plants); a **second-by-second** outline of the first 30–40 s (what is heard, what is seen); how it matches the promise sentence, the title idea and the thumbnail idea (stage 03). Two options at most, with a recommendation.
+1. **Intentions** — A2 (with A3 for the picture and A4 for the sound) presents, in English: the concept of the hook; why it holds (the contrast, the open loop, the question it plants); a **second-by-second** outline of the first 30–40 s (what is heard, what is seen); how it matches the promise sentence, the title idea and the thumbnail idea (stage 03). Two options at most, with a recommendation.
 2. **Franco decides and retouches** every detail he wants (words, order, images, sounds, timing). Nothing goes on until he says OK; his OK and his changes are recorded as a `franco_pick` note (`stage: "franco_pick"`, topic hook).
 3. **Only then** A2 writes the hook lines (and A3 sketches its frames), exactly as agreed; any later change to a hook line goes back to Franco, including a rewording asked by the voice stage.
 Defaults the intentions start from (D-83 list; Franco may override): contrast and open loop in the first 5 s, the story's key object or ledger on screen, straight into the first event, no opening on a date, no greeting. A2 drafts the body of the script meanwhile.

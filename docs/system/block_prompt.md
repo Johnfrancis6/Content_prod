@@ -4,7 +4,7 @@
 
 Fallback (no skill loaded): Franco pastes this prompt, with the two values filled in:
 
-> You are the **block X** session of video **NNN-slug** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in French.
+> You are the **block X** session of video **NNN-slug** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.
 
 A brief in `docs/briefs/` is written only for an exception (a new tool, a reopened decision). Everything a block session needs is below or in the files it names.
 
@@ -25,7 +25,7 @@ A brief in `docs/briefs/` is written only for an exception (a new tool, a reopen
 
 ## 2. Block A only: create the video
 - No folder yet: copy `videos/_template/` to `videos/NNN-slug/` (NNN = next free number after the highest in `videos/`; slug = company name, lowercase, hyphens; for block A, Franco's prompt may give only the number, e.g. **002**: the slug then comes from his brief), then write the root files: `state.json` (fields in `system/schemas/state.schema.json`, example in `formats.md` > Producer files; `stage: "block_A_running"`, all locks `null`), and `notes.json`, `validations.json`, `media.json` as empty arrays `[]`. `evals.json` is written by `wd-validate video … --write-evals`.
-- No `00_brief/brief.md`: ask Franco **one** question, in French — the subject (company) and the angle, in 5 lines — and write his answer into `00_brief/brief.md` unchanged. This is the only question of block A. The brief does not hold the central question: A1 proposes a **working central question** in `facts.json` > `central_question` (and to `wd-research init`), from the brief's angle; it is confirmed or changed in the plan, block B (D-38).
+- No `00_brief/brief.md`: ask Franco **one** question, in English — the subject (company) and the angle, in 5 lines — and write his answer into `00_brief/brief.md` unchanged. This is the only question of block A. The brief does not hold the central question: A1 proposes a **working central question** in `facts.json` > `central_question` (and to `wd-research init`), from the brief's angle; it is confirmed or changed in the plan, block B (D-38).
 - Fact-check (stage 02) runs in an **independent sub-session**: start a subagent (or a separate session) told to follow `system/skills/wd-factcheck/SKILL.md` and `02-factcheck.md` (its read-first list: DECISIONS, bible §4 and §8, formats.md, `facts.json`, the source copies) and **never to read `dossier.md`** or A1's reasoning (checked in K1). Its notes go to `notes.json`; A1 closes or refuses them (wd-factcheck, last steps).
 - End of block A (facts gate): `wd-validate video videos/NNN-slug --gate 02 --write-evals` passes (R1, K1), `facts.json` exists, and **no note with severity `blocking` is open** (with `--gate`, the validator refuses an open blocking note and a missing `facts.json`, evaluation v2). Then set `state.json` > `locks.facts` to the version of `facts.json` and `stage: "block_B_ready"`.
 - Source copies: `wd-research drive push NNN-slug` (source copies are tracked by their sha256 in `facts.json`, not in `media.json`; rclone is downloaded into the scratchpad, version in `overview.md`; the remote comes only from the `RCLONE_CONFIG_WDDRIVE_*` variables — check their names, never print their values).
@@ -39,7 +39,7 @@ A brief in `docs/briefs/` is written only for an exception (a new tool, a reopen
 
 ## 4. Asking Franco
 - Ask only at the stops of your block (table above) and at its gate. Everything else uses the defaults in the cards, the bible and `next_video_improvements.md`.
-- In French, short: what he looks at (a file, a link, a listening file), what you need from him (a choice, an OK, a score), and your recommendation.
+- In English, short: what he looks at (a file, a link, a listening file), what you need from him (a choice, an OK, a score), and your recommendation.
 - At the gate, show **the real thing** (G1: promise, plan, hook, full script, cast, look; G2: the animatic MP4 at full length with the voice; G3: the final cut at full length with the mix; G4: 2–3 titles, thumbnail options, description), plus the refused notes, the `major` notes closed with proof, the diff since his last look, and the block scorecard (`wd-validate scorecard`).
 - Record his answer: `validations.json` (`gate: "G1"…"G4"`, verdict, **one score 1–5 and one sentence**, minutes spent), and his picks as `franco_pick` notes. Rejected: one note per point he raised; reopen only the stages concerned, then show the gate again.
 
@@ -47,4 +47,4 @@ A brief in `docs/briefs/` is written only for an exception (a new tool, a reopen
 - Stop starting new work when the block is done, or when the context is about 35 % used (≈ 140 k of 400 k tokens: check `get_session` if it reports usage, otherwise estimate).
 - Write `videos/NNN-slug/HANDOVER.md`: done (with evidence: file + line, command output, commit), next step, open questions for Franco, and the prompt of the next session (this file's prompt, with the same or the next block letter).
 - Update `state.json` (block A → `block_B_ready`; B → `G1_pending`; C → `G2_pending`; D → `G3_pending`; E → `G4_pending`, then `published` after upload; while working: `block_X_running`), add one line to `docs/STATE.md` (≤ 450 words; history goes to `docs/archive/`), run `system/bin/wd-ci`, commit, `git pull --rebase`, push.
-- Tell Franco in French, in 3 lines: what was done, what changed, which session to open next (with its prompt).
+- Tell Franco in English, in 3 lines: what was done, what changed, which session to open next (with its prompt).

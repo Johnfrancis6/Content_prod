@@ -1,0 +1,1 @@
+I want to make a video about the anthropic IPO. The main question is : How they raise 81billions . l’lle talk a Little bit about the story ( before creation ( Dario story) , the creation of antropic , Claude code event, and their fight again competitors

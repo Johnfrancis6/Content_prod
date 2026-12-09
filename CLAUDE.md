@@ -12,7 +12,7 @@ This repo holds the design of its new production system (D-27): a chain of AI ag
 6. History only: `docs/archive/` (phases 0–4, studio research, French bible v1.7, the full STATE log to 2026-12-08), `docs/cleanup/register.md`, `inputs/` (the original stage briefs).
 
 ## Rules for every session
-- Talk to Franco **in French**. System files for agents are in English; channel content is in English.
+- Talk to Franco **in English** (D-87, 2026-12-09; before that, French). System files for agents and channel content are in English.
 - Sessions follow D-29 and D-32: cleanup → restructuring → visual style → one session per stage, starting with research. Each session ends with Franco's explicit approval, then opens the next one.
 - Before stating that a tool, model, quota or API works, verify it (official docs or a test here) and date it. Keep **decided / measured / assumed / starting point** apart.
 - Never propose dropping one of Franco's choices without asking him.

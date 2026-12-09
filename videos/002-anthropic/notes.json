@@ -1,0 +1,14 @@
+[
+ {
+  "id": "N0001",
+  "stage": "01",
+  "author": "producer",
+  "to": "franco",
+  "target": "00_brief/brief.md",
+  "severity": "minor",
+  "problem": "Suggestion not answered by Franco at gate U7 (2026-12-09): weigh competitors' and critics' sources like Anthropic's own (this channel is made with Claude, an Anthropic product: possible conflict of interest). Not part of the brief.",
+  "effect": "Without a rule, block A could lean on Anthropic's own sources for a story about Anthropic.",
+  "suspected_cause": "Raised by the coordinator with the 'go 002' question; Franco answered 'Go' without ruling on it.",
+  "status": "open"
+ }
+]

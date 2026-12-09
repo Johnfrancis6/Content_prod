@@ -2,22 +2,21 @@
 Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of the upgrade: `docs/upgrade/LOG.md`.
 
 ## Where we are
+Readiness: production may start (gate U7 signed off by Franco, 2026-12-09)
+
 - **Video 001-nvidia is published** (2026-12-06): https://youtu.be/wxtdeFH8ETw. Franco's picks for it: `videos/001-nvidia/notes.json` (`franco_pick` notes).
 - **Session 12 — system upgrade (D-84, D-85)** runs as an automatic chain: brief `docs/briefs/session_12_upgrade.md`, lots U1–U7, one checklist per lot in `docs/upgrade/Ux.md`, handover in `docs/upgrade/HANDOVER.md`.
-  - **U1 Foundations: done (2026-12-08)** — English bible v2.0 is the single source (108 rules traced, 0 lost); DECISIONS = system rules only; STATE one page.
-  - **U2 Pipeline v2: done (2026-12-08)** — 5 blocks A–E, gates G1–G4 in overview, orchestration and all 10 cards; one generic prompt `docs/system/block_prompt.md`; hook workshop (Franco owns the hook), promise sentence first, breather after the first bet.
-  - **U3 Evaluation v2: done (2026-12-08)** — 57 → 34 rows (9 gate, 16 lint, 6 eye and ear, 2 audience, SY1). Evidence `docs/upgrade/U3.md`.
-  - **U4 Look and camera: done, gate U4 approved by Franco (2026-12-08)** — look v2 (Lamp floor, narration bubble hook + key lines, deformation pass, shot vocabulary with `snap-zoom`), FR1 safe-area/overlap check; proof `reviews/gate_U4_proof.mp4` in Drive. Evidence `docs/upgrade/U4.md`.
-  - **U5 Characters and sound kit: done, gate U5 passed (D-86)** — sheets v3 and sound kit approved (A default, B alternate), « ≤ 3 sounds at once » replaces D-73. **Video 001 is not redone**: look v2, rig v3, sheets and kit apply from 002. Evidence `docs/upgrade/U5.md`.
-  - **U6 Packaging: done (2026-12-08)** — contrast/bet titles, thumbnail options described before generation, AI box unticked (Franco's choice); 001 dry run text only. Evidence `docs/upgrade/U6.md`.
-  - **U7 Closeout: done, waiting for Franco at gate U7** — sweep (old briefs → `docs/archive/briefs/`, V1–V3b → G1–G4 in skills), D-83 list reduced to 5 items, block A prompt for 002, French summary `docs/upgrade/U7_resume_fr.md`. **Production of 002 starts only after Franco's "go".**
-  - **U7b Launch skill: done (2026-12-09)** — `/wd-video 002` picks the next block; on "go", STATE gets the readiness line (block_prompt §1.1). Evidence `docs/upgrade/U7b.md`.
+  - **U1–U6: done (2026-12-08)** — English bible v2.0 single source; DECISIONS = system rules; pipeline v2 (blocks A–E, gates G1–G4, `block_prompt.md`); evaluation v2 (34 rows); look v2 (gate U4 approved); character sheets v3 and sound kit (gate U5, D-86, 001 not redone); packaging (contrast/bet titles, thumbnails described first). Evidence `docs/upgrade/U1.md`…`U6.md`.
+  - **U7 Closeout: done, gate U7 signed off (D-87, 2026-12-09)** — sweep, D-83 list reduced to 5 items, summary `docs/upgrade/U7_resume_fr.md`. D-43 look = step in block B; SY1 from gate minutes; sessions talk to Franco in English.
+  - **U7b Launch skill: done (2026-12-09)** — `/wd-video 002` picks the next block. Evidence `docs/upgrade/U7b.md`.
+- **Video 002-anthropic**: folder set up, Franco's brief in `00_brief/brief.md` (unchanged); next: **block A** — open a session on `claude/zealous-hopper-deag6z` and type `/wd-video 002`.
 - `docs/next_video_improvements.md` (D-83): the 5 items for 002 not yet in the system.
 
 ## Open points
 - **PU5 for 001**: Franco reads "average percentage viewed" on day 7 (2026-12-13). Analytics screenshots: later (D-84 Q16).
 - 001 clearance: ElevenLabs voices still `to_check` (warn, not fail).
-- Test & compare: Franco checks « Advanced features » in Studio (asked at U7).
+- Test & compare: Franco checks « Advanced features » in Studio before G4 of 002 (D-87).
+- 002: balanced sources (competitors, critics vs Anthropic's own) not ruled on: note N0001, Franco decides at G1.
 
 ## Measured
 - `system/bin/wd-ci`: 89 tests OK (2026-12-09, after U7b).

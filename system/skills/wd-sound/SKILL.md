@@ -21,7 +21,7 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 2. **Voice map first, briefs second (distinct voices: a casting step, ex CA3).** Lay out all voices in one table before writing any brief: gender, age band, accent, pitch/timbre, pace. Two voices may share at most two of these five, and no character has both the narrator's gender and accent (bible §3: distinct from every character). Check the pairs in code before writing. Recurring characters who age on screen keep one voice.
 3. **Real people (D-48, bible §9.7).** The voice must be **clearly not theirs**: change at least accent and timbre, write it in the brief ("deliberately not X's voice: …"), list the words never to search (their name, "CEO", their nationality or accent), never clone from a recording of them. Their sample text is neutral, third-person, never their words or invented first-person memories.
 4. **Each brief** (`cast.json` > `voice`, English, `status: proposed`): `brief` (gender, age, accent, timbre, pace, what sets it apart), `elevenlabs_search` (filter values + 2–4 keywords), `sample` (`cast/CHnn_sample.mp3`), `sample_text` (English, 40–60 words ≈ 15–25 s at the character's pace; no fact, no figure), `fallback`.
-5. **`03_cast/voice_briefs.md` in French for Franco**, one block per voice: who, the voice in one line, the Voice Library filters to set (Language, Accent, Gender, Age, Category), keywords, what to avoid, a **Voice Design** prompt as plan B (when 15 min of search finds nothing), the sample sentence, and the file name to drop in Drive `inbox/`. Start with a 5-line "how to" and a time log line for CA2.
+5. **`03_cast/voice_briefs.md` in English for Franco**, one block per voice: who, the voice in one line, the Voice Library filters to set (Language, Accent, Gender, Age, Category), keywords, what to avoid, a **Voice Design** prompt as plan B (when 15 min of search finds nothing), the sample sentence, and the file name to drop in Drive `inbox/`. Start with a 5-line "how to" and a time log line for CA2.
 6. **Verify the tool before writing the how-to**: reread ElevenLabs' Voice Library guide, pricing and Prohibited Use Policy and date them in the brief; never rely on an earlier session's reading.
 7. **After Franco's samples**: move `CHnn_sample.mp3` from `inbox/` to `cast/`, set `status: sample_received`, add the licence entry (`channel/licences.json`), run the blind A/B pairs (new voices only) before G1; lock at G1.
 
@@ -38,7 +38,7 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 2. **Full run in the background**: `system/sound/qwen_takes.py --lines all --cast … --narrator … --samples … --lexicon channel/lexicon.tsv --resume --out TAKES` (seed reset per line, so a resumed take is the take a full run makes; `takes.json` written after every take). Push the takes to Drive `videos/VIDEO/audio/table_read/takes/` every ~10 min: the container is temporary. Cost measured on 001 (4 CPU): ≈ 7× real time per take.
 3. **Mix and check**: `system/sound/table_read.py --takes TAKES --script … --out OUT --record videos/VIDEO`: takes trimmed at −45 dB, levelled to −18 LUFS, 0.5 s between lines, each block's D-40 silence after its last line; every take transcribed (faster-whisper `small.en`, decoded audio, not a path); `timeline.json` on Drive and `04_audio/table_read.json` in Git (T2r reads `running_time_s`).
 4. **Flags (match < 0.95)**: listen, then write a `verdict` in `table_read.json`: `spelling` (every word said, Whisper writes it otherwise: licence/license, names), `misread` (a word skipped, added or wrong) → remake that take with another seed (`--seed`, note it) and re-run step 3, then `remade`. Never remake for a spelling.
-5. **Listening guide for Franco** (`videos/VIDEO/04_audio/table_read_guide.md`, French): the Drive link, the running time, then what to listen for with timecodes from `timeline.json`: the hook, long quotes split at `…`, passages dense in figures, the lexicon's names, acted voices against the narrator, clones whose pitch moved. His remarks become notes (`notes.json`) for A2 (text) or A4 (voice, rate).
+5. **Listening guide for Franco** (`videos/VIDEO/04_audio/table_read_guide.md`, English): the Drive link, the running time, then what to listen for with timecodes from `timeline.json`: the hook, long quotes split at `…`, passages dense in figures, the lexicon's names, acted voices against the narrator, clones whose pitch moved. His remarks become notes (`notes.json`) for A2 (text) or A4 (voice, rate).
 6. Copy the mix to `system/remotion/public/reel/table_read.mp3` (git-ignored) for A3's story reel.
 
 ## Stage 07 logic: the final voice (after G1 story lock only; V1 for 001)
@@ -48,7 +48,7 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 4. **Pitch**: a clone far from its sample usually comes back with other seeds (CH02 1.29 → 1.04). Parts of the sample as the reference were tried (session 07): less steady, not used. Keep one reference per character.
 5. **Assemble**: `final_voice.py assemble --cand … --generated … --script … --video videos/VIDEO --out OUT` → `lines.json`, `blocks.json` (blocks at −16 LUFS, 48 kHz, silent D-40 blocks as WAVs of silence, keywords timed by Whisper word times), `voice.wav/.mp3`. Upload `OUT/lines/*.wav`, `OUT/blocks/`, `voice.*` to Drive `audio/`, record them in `media.json`, then `wd-validate video --write-evals` (VO1 VO2 VO3 VO5).
 6. **Reel**: `make_anim_data.py --final --start 0 --end RUNNING --wav OUT/voice.wav`, `make_shots.py`, `node src/anim/check_reel.mjs` (from `system/remotion`, after `npm ci`).
-7. **G2 voice lock for Franco** (V2 for 001): the MP3 sent in the conversation, `04_audio/voice_guide.md` (French: flagged lines first, timecodes from `blocks.json`), one summary image.
+7. **G2 voice lock for Franco** (V2 for 001): the MP3 sent in the conversation, `04_audio/voice_guide.md` (English: flagged lines first, timecodes from `blocks.json`), one summary image.
 
 ## Franco's standing sound rules (D-53, D-54, bible §7)
 - **Rate (D-54, D-56)**: Franco found the hook too fast (≈ 167 wpm with gaps); he chose **160 wpm** by ear among 170/160/150/140 versions of one passage (session 05d). The basis is measured as script words ÷ (speech + 0.5 s between lines) × 60, the rate `est_duration_s` assumes; a speech-only rate inside a long take reads ≈ 10 % faster (190 vs ≈ 163 for the same voice).
@@ -56,9 +56,9 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 - **Calm ambience breaths**: at stage 05, A4 checks that the script leaves a few (on 001: five, 2–3.5 s, plus the D-40 silences) at journeys, arrivals and pauses, each with a `> sound:` line; they are mixed at stage 09 (D-08).
 
 ## Outputs (each must pass `wd-validate`)
-- Stage 04: `cast.json` > `voice`, `03_cast/voice_briefs.md` (French), `channel/narrator/narrator.json` > `voice.brief`
+- Stage 04: `cast.json` > `voice`, `03_cast/voice_briefs.md` (English), `channel/narrator/narrator.json` > `voice.brief`
 - Stage 05: the rate basis (`script_rules.json` > `wpm`), `ear_proposals.json` (proposals), `channel/lexicon.tsv`
-- Stage 06: takes and mix on Drive `audio/table_read/`, `04_audio/table_read.json`, `04_audio/table_read_guide.md` (French)
+- Stage 06: takes and mix on Drive `audio/table_read/`, `04_audio/table_read.json`, `04_audio/table_read_guide.md` (English)
 - Later: `lines.json`, `blocks.json`, `mix.json`; WAV in Drive
 
 ## Prohibited

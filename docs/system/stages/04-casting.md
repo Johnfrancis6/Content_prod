@@ -12,7 +12,7 @@ Give every character of this video (there is no fixed troupe, D-15) a role, a vo
 
 ## Outputs
 - `03_cast/cast.json`.
-- `03_cast/voice_briefs.md`, in French for Franco. For each character: gender, age, accent, timbre, pace, ElevenLabs search words, and a sample sentence of 15–25 s.
+- `03_cast/voice_briefs.md`, in English for Franco. For each character: gender, age, accent, timbre, pace, ElevenLabs search words, and a sample sentence of 15–25 s.
 - From Franco: `CHnn_sample.mp3` in Drive `inbox/`, then moved to `cast/`.
 - From A3: one model sheet per key and tertiary character (poses, mouths, eyebrows, looks by era) and one shared extras sheet, as a **coded component** rendered by Remotion (`system/remotion/src/cast/`, PNG in `03_cast/sheets/`). Chosen at the stage 04 session (2026-12-05): the base style is the coded cast v2 line (D-30, D-41), real people must not come from an image generator (bible §9.1), and Gemini image models still returned 429 on the free quota (measured 2026-12-05).
 
