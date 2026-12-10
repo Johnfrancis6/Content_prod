@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "SRC01",
@@ -199,7 +199,7 @@
    "locator": "cover page; calc/F003.py",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "the IPO sold $81.3 billion of stock (about $1.9 billion of it by existing shareholders, the rest new shares from Anthropic); not 'Anthropic pocketed $81bn'",
    "calc": {
     "formula": "base_shares * ipo_price",
     "inputs": [
@@ -259,7 +259,7 @@
    "locator": "Item 3.02",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "seven chip and cloud partners bought $26.0 billion of non-voting shares at the IPO price; part of Google's share settled an investment it had already committed",
    "calc": null
   },
   {
@@ -326,7 +326,7 @@
    "locator": "standfirst",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "Al Jazeera reported it as the largest IPO in US history",
+   "wording": "Al Jazeera reported it as the largest IPO in US history; compare like with like (base deal vs base deal, or with options vs with options); SpaceX figures need their own sourced fact before use",
    "calc": null
   },
   {
@@ -341,7 +341,7 @@
    "locator": "body, para 3",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "it first traded at $111.50, just before noon in New York",
    "calc": null
   },
   {
@@ -356,7 +356,7 @@
    "locator": "body, para 3",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "it closed the first day at $97.17, about 17% above the IPO price",
    "calc": null
   },
   {
@@ -401,19 +401,19 @@
    "locator": "body, para 2",
    "status": "contested",
    "risk": "sensitive",
-   "wording": "one outlet put the valuation at $2 trillion; other outlets give other figures",
+   "wording": "valuations differ by method: about $1.1 trillion at the $83 IPO price counting shares outstanding (F018); one outlet put it at $2 trillion, a figure that matches the price at the first trade, not the IPO price",
    "calc": null
   },
   {
    "id": "F016",
    "type": "fact",
-   "claim": "Class A shares outstanding after the offering and placement (no option exercise)",
-   "value": 6626752642,
+   "claim": "Class A shares outstanding after the offering and placement (no option exercise; 7,730,103,996 with the option)",
+   "value": 7583103996,
    "unit": "shares",
    "as_of": "2026-09-30",
-   "quote": "6,626,752,642 shares of our Class A common stock, 5,323,285,271 shares of our Class N common stock",
+   "quote": "total of 7,583,103,996 shares of Class A common stock outstanding and 5,636,538,278 shares of Class N",
    "source": "SRC01",
-   "locator": "Prospectus Summary, The Offering",
+   "locator": "Shares eligible / dilution paragraph after p. 121 (text copy ¶6566); same counts in The Offering, pp. 19-20",
    "status": "verified",
    "risk": "normal",
    "wording": null,
@@ -422,13 +422,13 @@
   {
    "id": "F017",
    "type": "fact",
-   "claim": "Class N shares outstanding after the offering and placement (no option exercise)",
-   "value": 5323285271,
+   "claim": "Class N shares outstanding after the offering and placement",
+   "value": 5636538278,
    "unit": "shares",
    "as_of": "2026-09-30",
-   "quote": "6,626,752,642 shares of our Class A common stock, 5,323,285,271 shares of our Class N common stock",
+   "quote": "total of 7,583,103,996 shares of Class A common stock outstanding and 5,636,538,278 shares of Class N",
    "source": "SRC01",
-   "locator": "Prospectus Summary, The Offering",
+   "locator": "Shares eligible / dilution paragraph after p. 121 (text copy ¶6566); same counts in The Offering, pp. 19-20",
    "status": "verified",
    "risk": "normal",
    "wording": null,
@@ -437,15 +437,15 @@
   {
    "id": "F018",
    "type": "estimate",
-   "claim": "Basic market value at the IPO price: (Class A + Class N shares) x $83, excluding options, RSUs and the underwriters' option",
-   "value": 991.9,
+   "claim": "Basic market value at the IPO price: (Class A + Class N shares outstanding after the offering and placement) x $83, excluding options and RSUs; $1,109.4bn counting the 147m option shares (option exercised, SRC02)",
+   "value": 1097.2,
    "unit": "USD bn",
    "as_of": "2026-11-18",
    "source": "SRC01",
    "locator": "calc/F018.py",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "about $1.1 trillion at the IPO price, counting shares outstanding (not options or awards)",
    "calc": {
     "formula": "(class_A + class_N shares) * ipo_price / 1e9",
     "inputs": [
@@ -455,7 +455,7 @@
     ],
     "code": "calc/F018.py"
    },
-   "quote": "6,626,752,642 shares of our Class A common stock, 5,323,285,271 shares of our Class N common stock"
+   "quote": "total of 7,583,103,996 shares of Class A common stock outstanding and 5,636,538,278 shares of Class N"
   },
   {
    "id": "F019",
@@ -469,7 +469,7 @@
    "locator": "Use of Proceeds",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "about $117 billion after fees, by the company's own estimate, counting the underwriters' option (exercised); $104.8bn was the base-deal estimate",
    "calc": null
   },
   {
@@ -499,7 +499,7 @@
    "locator": "Prospectus Summary, Overview, p. 7",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "according to its prospectus, revenue went from zero in early 2023 to $17 billion in one quarter of 2026 (marketplace sales booked gross)",
    "calc": null
   },
   {
@@ -625,16 +625,16 @@
   {
    "id": "F030",
    "type": "fact",
-   "claim": "Accumulated deficit $156.2bn, of which $135.1bn from fair-value changes of convertible notes (non-cash)",
+   "claim": "Accumulated deficit $156.2bn, of which $135.1bn from changes in the fair value of convertible notes and derivative liabilities since 2023, driven by the rising valuation (an accounting charge, not cash spent)",
    "value": 156.2,
    "unit": "USD bn",
    "as_of": "2026-09-30",
-   "quote": "accumulated deficit of $156.2 billion, which includes $135.1 billion related to changes in the fair value of our convertible notes driven by increases in our enterprise valuation",
+   "quote": "$135.1 billion related to changes in the fair value of our convertible notes driven by increases in our enterprise valuation and derivative liabilities since 2023",
    "source": "SRC01",
-   "locator": "MD&A, Liquidity and Capital Resources, p. 169",
+   "locator": "MD&A, Liquidity and Capital Resources (text copy ¶9486)",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "most of the losses on paper come from re-marking its convertible notes as the company's value rose: an accounting charge, not cash spent",
    "calc": null
   },
   {
@@ -649,7 +649,7 @@
    "locator": "MD&A, Liquidity and Capital Resources, p. 169",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "in the first nine months of 2026, its operations brought in $6.6 billion more cash than they used; the company expects heavy net cash use ahead",
    "calc": null
   },
   {
@@ -670,7 +670,7 @@
   {
    "id": "F033",
    "type": "fact",
-   "claim": "Committed spend of about $900.9bn, mostly compute and infrastructure, through 2045",
+   "claim": "Committed spend of about $900.9bn, substantially all compute and infrastructure, through 2045 (about $186bn subject to termination rights or conditions)",
    "value": 900.9,
    "unit": "USD bn",
    "as_of": "2026-09-30",
@@ -679,7 +679,7 @@
    "locator": "Prospectus Summary, Our Approach to Compute, p. 8",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "about $900 billion of commitments, mostly for computing power, running to 2045",
    "calc": null
   },
   {
@@ -767,13 +767,13 @@
   {
    "id": "F039",
    "type": "opinion",
-   "claim": "Anthropic believes the Claude Code launch was comparable in impact to the first widely adopted conversational assistants",
+   "claim": "For enterprise use cases, Anthropic believes the Claude Code launch was comparable in impact to the first widely adopted conversational AI assistants",
    "value": null,
    "unit": null,
    "as_of": null,
-   "quote": "we believe the launch of Claude Code was comparable in its impact to the introduction of the first widely adopted conversational SI assistants",
+   "quote": "Code was comparable in its impact to the introduction of the first widely adopted conversational AI assistants.",
    "source": "SRC01",
-   "locator": "Prospectus Summary, Claude Code, p. 10",
+   "locator": "Business, Claude Code (text copy ¶11078)",
    "status": "verified",
    "risk": "sensitive",
    "wording": "Anthropic's prospectus claims…",
@@ -881,13 +881,13 @@
    "locator": "release, para 3",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "the $65 billion included $15 billion already committed by cloud giants, Amazon's $5 billion among them; say 'raised', not 'new money'",
    "calc": null
   },
   {
    "id": "F047",
    "type": "fact",
-   "claim": "Series G gross proceeds $30.2bn (Q1 2026), audited notes",
+   "claim": "Series G gross proceeds $30.2bn (Q1 2026), per the notes to the financial statements (unaudited)",
    "value": 30.2,
    "unit": "USD bn",
    "as_of": "2026-03-31",
@@ -917,7 +917,7 @@
   {
    "id": "F049",
    "type": "fact",
-   "claim": "Series A original issue price $2.57 per preferred share (pre-conversion basis)",
+   "claim": "Series A original issue price $2.57 per preferred share (pre-conversion basis); each preferred share converts into about 10 common shares, so not comparable with the $83 IPO price",
    "value": 2.57,
    "unit": "USD",
    "as_of": null,
@@ -932,7 +932,7 @@
   {
    "id": "F050",
    "type": "fact",
-   "claim": "Series H original issue price $589.01 per preferred share (same pre-conversion basis)",
+   "claim": "Series H original issue price $589.01 per preferred share (same pre-conversion basis); each preferred share converts into about 10 common shares, so not comparable with the $83 IPO price",
    "value": 589.01,
    "unit": "USD",
    "as_of": null,
@@ -955,7 +955,7 @@
    "locator": "calc/F051.py",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Series H investors paid about 229 times the Series A price per preferred share (both before conversion)",
    "calc": {
     "formula": "series_H_price / series_A_price",
     "inputs": [
@@ -978,7 +978,7 @@
    "locator": "MD&A, Convertible Notes, Overview",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "about $6.2 billion as of September 2026, part of which converted into shares at the IPO",
    "calc": null
   },
   {
@@ -1007,7 +1007,7 @@
    "locator": "calc/F054.py",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Amazon's 2023 notes convert at about $2.09 a share, roughly one-fortieth of the $83 IPO price, up to a 12% ownership cap; no '40x gain' claim",
    "calc": {
     "formula": "ipo_price / amazon_2023_conversion_price",
     "inputs": [
@@ -1030,7 +1030,7 @@
    "locator": "Prospectus Summary, ownership paragraph",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "about 15% and 13% of the shares after the IPO, all non-voting",
    "calc": null
   },
   {
@@ -1051,13 +1051,13 @@
   {
    "id": "F057",
    "type": "fact",
-   "claim": "Google 2026 note facility: $20bn available until December 2030",
-   "value": 20,
+   "claim": "Google 2026 note facility: $20bn as of 30 Sep 2026, reduced to $10bn when the concurrent private placement closed (20 Nov 2026, F006); requests possible until December 2030, subject to conditions",
+   "value": 10,
    "unit": "USD bn",
-   "as_of": "2026-09-30",
-   "quote": "Google 2026 NPA $ 20,000(1)",
+   "as_of": "2026-11-20",
+   "quote": "Will be reduced from $20.0 billion to $10.0 billion upon the closing of the concurrent private placement",
    "source": "SRC01",
-   "locator": "MD&A, Convertible Notes, Note Purchase Agreements table",
+   "locator": "MD&A, Convertible Notes, Note Purchase Agreements table, note (1) (text copy ¶9759)",
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
@@ -1216,7 +1216,7 @@
   {
    "id": "F068",
    "type": "fact",
-   "claim": "Founder LLC's single Class F share carries 50.1% of total voting power",
+   "claim": "Founder LLC's single Class F share carries 50.1% of the votes on general matters, including the election of all directors except the Class T directors",
    "value": 50.1,
    "unit": "%",
    "as_of": "2026-11-20",
@@ -1276,7 +1276,7 @@
   {
    "id": "F072",
    "type": "fact",
-   "claim": "OpenAI filed confidentially for an IPO a little over a week after Anthropic; last valued at $852bn post-money",
+   "claim": "OpenAI filed confidentially for an IPO after Anthropic (TechCrunch: 'a little more than a week'; announcements 1 Jun and 8 Jun 2026); last valued at $852bn post-money",
    "value": 852,
    "unit": "USD bn",
    "as_of": "2026-06-08",
@@ -1285,7 +1285,7 @@
    "locator": "body, para 1-2",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "a week later, OpenAI filed too",
    "calc": null
   },
   {
@@ -1306,7 +1306,7 @@
   {
    "id": "F074",
    "type": "fact",
-   "claim": "Feb 2026: the President directed agencies to stop using Anthropic; the Secretary of War designated it a supply-chain risk, after its stance on surveillance and autonomous weapons (company account)",
+   "claim": "Feb 2026: the President directed agencies to stop using Anthropic and the Secretary of War ordered it designated a supply-chain risk (formal designations in early March), after its stance on surveillance and autonomous weapons (company account)",
    "value": null,
    "unit": null,
    "as_of": "2026-02",
@@ -1330,7 +1330,7 @@
    "locator": "AP story, para 1",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "a federal judge ruled the Pentagon acted illegally in punishing Anthropic; the government has appealed (F081)",
    "calc": null
   },
   {
@@ -1351,7 +1351,7 @@
   {
    "id": "F077",
    "type": "opinion",
-   "claim": "D.C. Circuit 2-1 upheld the Pentagon's supply-chain risk label; Judge Katsas cited Claude refusing government tasks",
+   "claim": "Judge Katsas, for the D.C. Circuit majority (2-1) upholding the §4713 supply-chain designation, cited Claude refusing government tasks",
    "value": null,
    "unit": null,
    "as_of": "2026-09-25",
@@ -1360,7 +1360,7 @@
    "locator": "body",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "the appeals court majority wrote…",
+   "wording": "the appeals court majority wrote… (on the §4713 designation only; one judge dissented)",
    "calc": null
   },
   {
@@ -1390,7 +1390,7 @@
    "locator": "Risk Factors, intellectual property",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Anthropic agreed to pay $1.5 billion to settle the authors' class action; the court approved it in July 2026",
    "calc": null
   },
   {
@@ -1406,6 +1406,36 @@
    "status": "contested",
    "risk": "sensitive",
    "wording": "music publishers allege in court that…",
+   "calc": null
+  },
+  {
+   "id": "F081",
+   "type": "fact",
+   "claim": "The government appealed Judge Lin's preliminary injunction and her final judgment (company account, prospectus of 18 Nov 2026)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "The defendants filed notices of appeal of the preliminary injunction order and of the court’s",
+   "source": "SRC01",
+   "locator": "Risk Factors, Other Matters (text copy ¶12590)",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "the government has appealed",
+   "calc": null
+  },
+  {
+   "id": "F082",
+   "type": "fact",
+   "claim": "The D.C. Circuit ruled that the Department of War's Section 4713 supply-chain risk designation was proper (company account; Sep 2026)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-09-25",
+   "quote": "ruling that the Department of War’s Section 4713 supply-chain risk designation was proper",
+   "source": "SRC01",
+   "locator": "Risk Factors (text copy ¶4191); also Other Matters ¶12594",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "an appeals court upheld one of the two designations",
    "calc": null
   }
  ],
@@ -1563,7 +1593,7 @@
  ],
  "central_question": {
   "question": "How did a company founded by seven people who left OpenAI raise $81 billion in the largest stock-market debut on record?",
-  "answer": "Partly documented. The $81.34bn is the base deal only: 980 million Class A shares at $83 (F001, F002, F003), reported as the largest US IPO, ahead of SpaceX (F010). With the underwriters' option the IPO sold 1,127 million shares, $93.5bn (F004, F005), and seven chip and cloud partners bought $26.0bn more in a private placement at the same price (F006), about $119.5bn gross in all (F007, F008). What made the price possible is documented as growth: revenue went from $0 in Q1 2023 to $4.6bn in 2025 and $17.0bn in one quarter of 2026 (F021-F025, F034), led by enterprise customers (F035) and coding (Claude Code, F037, F038, F039); private rounds stepped from $183bn to $380bn to $965bn post-money in nine months (F040, F042, F044), and operations turned cash-positive in 2026 (F031) while the headline net loss is mostly non-cash note revaluation (F027, F030). The money goes mainly to compute: about $900.9bn of commitments (F020, F033). Missing link: no source states why IPO buyers paid $83; 'growth explains the price' stays an interpretation. Valuation figures in the press disagree (F015 vs F018).",
+  "answer": "Partly documented. The $81.34bn is the base deal only: 980 million Class A shares at $83 (F001, F002, F003), reported as the largest US IPO, ahead of SpaceX (F010). With the underwriters' option the IPO sold 1,127 million shares, $93.5bn (F004, F005), and seven chip and cloud partners bought $26.0bn more in a private placement at the same price (F006), about $119.5bn gross in all (F007, F008). What made the price possible is documented as growth: revenue went from $0 in Q1 2023 to $4.6bn in 2025 and $17.0bn in one quarter of 2026 (F021-F025, F034), led by enterprise customers (F035) and coding (Claude Code, F037, F038, F039); private rounds stepped from $183bn to $380bn to $965bn post-money in nine months (F040, F042, F044), and operations turned cash-positive in 2026 (F031) while the headline net loss is mostly an accounting charge from re-marking convertible notes and derivatives as the valuation rose (F027, F030). The money goes mainly to compute: about $900.9bn of commitments (F020, F033; the IPO-cash-to-compute link is our reading). Missing link: no source states why IPO buyers paid $83; 'growth explains the price' stays an interpretation. Valuation figures differ by method: about $1.1 trillion at $83 on shares outstanding (F018), more fully diluted, and one outlet's $2 trillion matches the first-trade price (F015, contested). Of the $81.34bn base, about $1.95bn went to selling stockholders (F003 wording).",
   "facts": [
    "F001",
    "F002",
@@ -1626,6 +1656,136 @@
    "from": "Anthropic",
    "to": "Compute and infrastructure commitments",
    "amount_fact": "F033"
+  }
+ ],
+ "changes": [
+  {
+   "fact": "F016",
+   "why": "N0002: wrong basis; the 6,626,752,642 count is the pre-offering base. Now the post-offering, post-placement count (no option)"
+  },
+  {
+   "fact": "F017",
+   "why": "N0002: wrong basis; now the post-offering Class N count"
+  },
+  {
+   "fact": "F018",
+   "why": "N0002 (blocking): re-run calc on the post-offering counts: $1,097.2bn (not $991.9bn); $1,109.4bn with the option, exercised in full"
+  },
+  {
+   "fact": "F015",
+   "why": "N0003: contested kept; the $2tn is the fully diluted value at the $111.50 first trade, not at the IPO price"
+  },
+  {
+   "fact": "F003",
+   "why": "N0004: about $1.95bn of the $81.34bn went to selling stockholders"
+  },
+  {
+   "fact": "F006",
+   "why": "N0005: part of Google's purchase funds a commitment from March 2026"
+  },
+  {
+   "fact": "F010",
+   "why": "N0006: compare like with like with SpaceX"
+  },
+  {
+   "fact": "F011",
+   "why": "N0007: first-trade time differs by two minutes between reports"
+  },
+  {
+   "fact": "F012",
+   "why": "N0008: 97.17/83 = +17.07%"
+  },
+  {
+   "fact": "F019",
+   "why": "N0010: option exercised; the operative company estimate is ~$117.0bn"
+  },
+  {
+   "fact": "F021",
+   "why": "N0011: superlative and gross revenue booking attributed to the company"
+  },
+  {
+   "fact": "F030",
+   "why": "N0012: quote completed; 'non-cash' replaced by the source's accounting reading"
+  },
+  {
+   "fact": "F031",
+   "why": "N0013: nine months only; company expects net cash use ahead"
+  },
+  {
+   "fact": "F033",
+   "why": "N0014: caveats on the commitments; proceeds→compute link is our reading"
+  },
+  {
+   "fact": "F039",
+   "why": "N0050: qualifier 'for enterprise use cases' restored; quote taken from the Business section (copy reads 'AI')"
+  },
+  {
+   "fact": "F046",
+   "why": "N0051: the $15bn includes Google's $10bn; Series G also included earlier Microsoft/NVIDIA money"
+  },
+  {
+   "fact": "F047",
+   "why": "N0052: the source paragraph is unaudited"
+  },
+  {
+   "fact": "F049",
+   "why": "N0053: preferred shares convert ~10:1 into common; not comparable with the $83 IPO price"
+  },
+  {
+   "fact": "F050",
+   "why": "N0053: preferred shares convert ~10:1 into common; not comparable with the $83 IPO price"
+  },
+  {
+   "fact": "F051",
+   "why": "N0053: ratio right on the preferred basis; not comparable with the IPO price"
+  },
+  {
+   "fact": "F052",
+   "why": "N0054: $612.7m converted at the IPO"
+  },
+  {
+   "fact": "F054",
+   "why": "N0055: conversion capped at 12% ownership"
+  },
+  {
+   "fact": "F055",
+   "why": "N0056: stakes are pro forma and non-voting"
+  },
+  {
+   "fact": "F057",
+   "why": "N0057 (major): facility cut to $10bn when the placement closed on 20 Nov 2026 (SRC02)"
+  },
+  {
+   "fact": "F068",
+   "why": "N0058: Class T director exception"
+  },
+  {
+   "fact": "F072",
+   "why": "N0059: Anthropic 1 Jun, OpenAI 8 Jun 2026"
+  },
+  {
+   "fact": "F074",
+   "why": "N0060: ordered in February, formally designated in early March"
+  },
+  {
+   "fact": "F075",
+   "why": "N0061 (major): the ruling is under appeal; status now in F081"
+  },
+  {
+   "fact": "F077",
+   "why": "N0062 (major): ruling limited to the §4713 designation, 2-1 with a dissent; fact split into F082, this stays the opinion quote"
+  },
+  {
+   "fact": "F079",
+   "why": "N0063: do not say authors have been paid"
+  },
+  {
+   "fact": "F081",
+   "why": "N0061: new fact, appeal of the N.D. Cal. rulings (SRC01)"
+  },
+  {
+   "fact": "F082",
+   "why": "N0062: new fact, the D.C. Circuit holding as a fact, limited to §4713 (SRC01)"
   }
  ]
 }
