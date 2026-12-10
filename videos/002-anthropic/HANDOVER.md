@@ -1,22 +1,26 @@
-# HANDOVER · 002-anthropic · block A (handoff at ≈ 35 % context, D-85) · 2026-12-10
+# HANDOVER · 002-anthropic · end of block A (facts gate passed) · 2026-12-10
 
-## Done (stage 01, A1)
-- `01_research/facts.json` v1: 14 sources (SRC07 Bloomberg dropped, paywall), 80 facts, 7 calc scripts (`calc/F003…F054.py`), timeline 19 events, 6 money flows, central question (confidence `partial`).
-- `01_research/dossier.md`: answer, turning points, key figures, disputed points, money flows, people, gaps.
-- Evidence: `wd-research verify 002-anthropic` → "R6 self-check: clean"; `wd-validate video videos/002-anthropic --gate 01` → R1 pass (7 calcs re-run), K1 fail (expected: no verdicts yet).
-- Source copies pushed to Drive `videos/002-anthropic/sources/` (`drive push` → R6 clean). rclone v1.76.0 from downloads.rclone.org into the scratchpad.
-- Key finding for Franco: "$81 billion" = base IPO (980m × $83, F003); with option $93.5bn (F005); + $26.0bn placement by 7 chip/cloud partners (F006) → ≈ $119.5bn (F007).
+## Done
+- **Stage 01 (A1)**, previous session: `01_research/facts.json` v1 (80 facts, 14 sources), `dossier.md`, calc scripts, sources on Drive (commit 325176e).
+- **Stage 02 fact-check**: run as independent subagents that never read `dossier.md` or this file (two in parallel for F001–F034 and F037–F080, a third for the new F081–F082). `01_research/counter_check.md`: 60 key facts → 55 confirmed, 4 corrected (F018, F030, F047, F057), 1 contested (F015). Notes N0002–N0014, N0050–N0063 in `notes.json` (1 blocking, 3 major, 23 minor).
+- **A1 answers** (commit 23f6e63, then the lock commit): `facts.json` v2, 32 `changes`, 27 notes closed with resolution. Main fixes:
+  - **F018 (blocking N0002)**: v1 used the pre-offering share count. Market value at $83 is now **$1,097.2bn ≈ $1.1tn** ($1,109.4bn with the option shares), not $991.9bn (F016/F017 corrected).
+  - F057: the Google note facility is **$10bn** since the placement closed (20 Nov 2026), not $20bn.
+  - F075/F077: neither court ruling is final. New facts **F081** (government appealed Judge Lin's rulings) and **F082** (the D.C. Circuit upheld only the §4713 designation, 2-1).
+  - F003: about $1.95bn of the $81.34bn went to selling stockholders. F015: the "$2 trillion" matches the first-trade price, not $83.
+- Evidence: `wd-research verify 002-anthropic` → R6 clean; `wd-validate video videos/002-anthropic --gate 02 --write-evals` → R1 pass (7 calcs), K1 pass 1.0; `evals.json` written. `state.json`: `locks.facts = 2`, `stage: block_B_ready`.
 
-## Next step (same session type: block A, stage 02 then the facts gate)
-1. `git pull --rebase`; `system/bin/wd-ci`; `wd-research drive pull 002-anthropic --rclone <path>` (re-download rclone v1.76.0 to the scratchpad) — the cache is not in Git.
-2. Start the **independent fact-check subagent** (block_prompt §2): follow `system/skills/wd-factcheck/SKILL.md` and `docs/system/stages/02-factcheck.md`; read DECISIONS, bible §4 and §8, formats.md, `facts.json`, the source copies; **never** `dossier.md` or this file's "Done" reasoning. Key facts = all `sensitive` + central_question facts (58 listed by K1). It writes `01_research/counter_check.md` and notes in `notes.json`.
-3. As A1: answer each note (correct `facts.json`, re-run `verify` and calcs, write `counter_check` verdicts into facts), close or refuse notes.
-4. Facts gate: `wd-validate video videos/002-anthropic --gate 02 --write-evals` green, no open `blocking` note → `state.json` `locks.facts` = facts version, `stage: "block_B_ready"`; update HANDOVER, STATE line, wd-ci, commit, push.
+## Open notes (none blocking)
+- N0001 (minor, to Franco, at G1): balance of sources (Anthropic's own vs competitors/critics).
+- N0064 (minor, to A2): re-check the litigation status (Ninth Circuit appeal, D.C. Circuit en banc petition, Bartz fee appeal) before the script lock.
 
-## Open questions for Franco (at G1, not now)
-- N0001 (open): balance of sources. Working default applied: Anthropic claims worded as its account; adverse/outside sources sought for each thread (AP, Al Jazeera, Courthouse News, CNBC, TechCrunch, Fortune). Conflict of interest stated in the dossier.
-- Which perimeter the title uses: $81bn (base, the brief's figure), $93.5bn or $119.5bn.
-- Dario's backstory: only the CV (F060–F062) and his 2023 words (F065, F066) are sourced; no source found for a personal-motive story.
+## Open questions for Franco (at G1)
+- N0001, as above.
+- Which figure the title uses: $81bn (base, the brief's), $93.5bn (with the option) or $119.5bn (with the placement).
+- Dario's backstory: only his CV and his own 2023 words are sourced.
+
+## Next step
+Block B (stages 03 plan + art direction, 04 casting, 05 script → G1). Franco is needed for the hook workshop and for samples of new characters.
 
 ## Prompt for the next session
-> /wd-video 002   (fallback: "You are the **block A** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English." — resume at HANDOVER.md "Next step" 1: stage 02 fact-check.)
+> /wd-video 002   (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.")

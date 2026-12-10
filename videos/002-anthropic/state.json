@@ -1,8 +1,8 @@
 {
  "video": "002-anthropic",
- "stage": "block_A_running",
+ "stage": "block_B_ready",
  "locks": {
-  "facts": null,
+  "facts": 2,
   "script": null,
   "audio": null,
   "picture": null,
@@ -13,7 +13,7 @@
  "open_notes": {
   "blocking": 0,
   "major": 0,
-  "minor": 1
+  "minor": 2
  },
- "updated": "2026-12-10T22:09:34Z"
+ "updated": "2026-12-10T22:29:36Z"
 }

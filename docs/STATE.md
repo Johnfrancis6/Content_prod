@@ -9,14 +9,14 @@ Readiness: production may start (gate U7 signed off by Franco, 2026-12-09)
   - **U1–U6: done (2026-12-08)** — English bible v2.0 single source; DECISIONS = system rules; pipeline v2 (blocks A–E, gates G1–G4, `block_prompt.md`); evaluation v2 (34 rows); look v2 (gate U4 approved); character sheets v3 and sound kit (gate U5, D-86, 001 not redone); packaging (contrast/bet titles, thumbnails described first). Evidence `docs/upgrade/U1.md`…`U6.md`.
   - **U7 Closeout: done, gate U7 signed off (D-87, 2026-12-09)** — sweep, D-83 list reduced to 5 items, summary `docs/upgrade/U7_resume_fr.md`. D-43 look = step in block B; SY1 from gate minutes; sessions talk to Franco in English.
   - **U7b Launch skill: done (2026-12-09)** — `/wd-video 002` picks the next block. Evidence `docs/upgrade/U7b.md`.
-- **Video 002-anthropic**: block A running — stage 01 done (2026-12-10: `facts.json` v1, 80 facts, R1 pass, sources on Drive); next: stage 02 fact-check + facts gate, per `videos/002-anthropic/HANDOVER.md` (`/wd-video 002`).
+- **Video 002-anthropic**: **block A done, facts gate passed (2026-12-10)**: facts v2 locked (82 facts, 60 key facts checked independently, R1 + K1 pass, 0 blocking notes; F018 corrected to ≈ $1.1tn). Next: block B → G1 (`/wd-video 002`), handover in `videos/002-anthropic/HANDOVER.md`.
 - `docs/next_video_improvements.md` (D-83): the 5 items for 002 not yet in the system.
 
 ## Open points
 - **PU5 for 001**: Franco reads "average percentage viewed" on day 7 (2026-12-13). Analytics screenshots: later (D-84 Q16).
 - 001 clearance: ElevenLabs voices still `to_check` (warn, not fail).
 - Test & compare: Franco checks « Advanced features » in Studio before G4 of 002 (D-87).
-- 002: balanced sources (competitors, critics vs Anthropic's own) not ruled on: note N0001, Franco decides at G1.
+- 002: balanced sources (competitors, critics vs Anthropic's own) not ruled on: note N0001, Franco decides at G1. N0064: re-check the appeals before G1.
 
 ## Measured
 - `system/bin/wd-ci`: 89 tests OK (2026-12-09, after U7b).

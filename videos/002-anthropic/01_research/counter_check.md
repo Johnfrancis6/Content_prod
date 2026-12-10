@@ -1,7 +1,7 @@
 # Counter-check · 002-anthropic · facts v1
-> checker: wd-factcheck (two independent subagent sessions in parallel, part 1 = F001–F034, part 2 = F037–F080; neither saw A1's session or dossier.md) · date: 2026-12-10 · copies: `wd-research drive pull 002-anthropic`, R6 clean · 58 key facts (sensitive + central question)
+> checker: wd-factcheck (two independent subagent sessions in parallel, part 1 = F001–F034, part 2 = F037–F080; neither saw A1's session or dossier.md) · date: 2026-12-10 · copies: `wd-research drive pull 002-anthropic`, R6 clean · 60 key facts (sensitive + central question)
 
-Verdicts on the 58 key facts of v1: 53 confirmed · 4 corrected (F018, F030, F047, F057) · 1 contested (F015). One blocking note (N0002, F018). Notes N0002–N0014 (part 1) and N0050–N0063 (part 2) in `notes.json`.
+Verdicts on the 58 key facts of v1: 53 confirmed · 4 corrected (F018, F030, F047, F057) · 1 contested (F015). One blocking note (N0002, F018). Notes N0002–N0014 (part 1) and N0050–N0063 (part 2) in `notes.json`. v2 adds two key facts, F081 and F082 (checked 2026-12-10 by a third independent session): both confirmed, no new note.
 Web searches: web search tool, 2026-12-10. EDGAR reads: `wd-research` fetcher and direct downloads to the checkers' scratchpad, 2026-12-10.
 
 ## F001 · confirmed
@@ -293,6 +293,19 @@ Web searches: web search tool, 2026-12-10. EDGAR reads: `wd-research` fetcher an
 - search: (web) "Concord Music v. Anthropic lyrics lawsuit 2026 ruling settlement" → Gizmodo / CDP Institute: Jan 2025 stipulation on lyric guardrails (partial, the suit continues); Complete Music Update: claims revived in the amended complaint; April 2026 stay order while cross-motions for summary judgment are briefed
 - search: (web) "Anthropic music publishers summary judgment fair use lyrics decision Judge Eumi Lee" → cross-motions argued (hearing listed 15 Jul 2026), no summary-judgment ruling found up to 2026-12-10; still pending
 
+## F081 · confirmed
+- reread: SRC01 Other Matters ¶12589–12591 (prospectus, 18 Nov 2026): "The court entered final judgment largely in our favor. The defendants filed notices of appeal of the preliminary injunction order and of the court’s final judgment." Quote, date and attribution (company account of the case) match; type fact is right for the filing of the appeals. The Risk Factors copy of the same passage (¶4187–4188) only says "The defendants filed a notice of appeal of the preliminary injunction"; the fuller Other Matters text, chosen as locator, is consistent with it and adds the final judgment.
+- search: (SRC01) "Ninth Circuit" → 0 hits; the prospectus does not name the appeals court or give a date for either notice
+- search: (web) "Anthropic v. Department of War Ninth Circuit appeal final judgment Judge Rita Lin" → AP via WTOP (2 Apr 2026): appeal of the preliminary injunction; National Law Review: that appeal (No. 26-2011) held in abeyance on 27 Apr 2026; AI Weekly and National Law Review: notice of appeal to the Ninth Circuit against the 27 Aug judgment; Clearinghouse (case 47876): district case closed 27 Aug 2026, Ninth Circuit case ongoing as of Oct 2026. No contradiction
+- search: (web) "Anthropic Pentagon appeal court December 2026" → nothing dated after Nov 2026; no Ninth Circuit ruling found up to 2026-12-10
+- note: no new note; the appeals are pending, as N0061 (F075) already says. Keep "the government has appealed", not "the government lost".
+
+## F082 · confirmed
+- reread: SRC01 Risk Factors ¶4190–4193 and Other Matters ¶12592–12596: "On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review, ruling that the Department of War’s Section 4713 supply-chain risk designation was proper"; "We filed a petition for rehearing and rehearing en banc". Quote, date (`as_of` 2026-09-25) and attribution (company account) match. Same ruling as F077 (SRC13, Courthouse News: 2-1, Katsas for the majority, Henderson dissenting).
+- search: (web) "Anthropic D.C. Circuit rehearing en banc Section 4713 supply chain risk decision" → National Law Review, Holland & Knight (29 Sep 2026), Taft, Bloomberg Law, The Hill: panel upheld the §4713 (FASCSA) designation 2-1 on 25 Sep 2026; the §3252 designation is a separate one, vacated and under the N.D. Cal. permanent injunction; MLex and Lawfare (15 Oct 2026): rehearing en banc petition filed 13 Oct 2026; Clearinghouse (case 47887, updated Nov 2026): case ongoing. No order on rehearing found up to 2026-12-10. No contradiction
+- search: (web) "Anthropic Pentagon appeal court December 2026" → Al Jazeera, AP (PBS, CTV), Fast Company, The Next Web: same 25 Sep ruling; nothing dated December 2026
+- note: no new note; wording "upheld one of the two designations" is right; the pending rehearing is already in N0062 (F077).
+
 ## Files read
 - system/skills/wd-factcheck/SKILL.md
 - docs/system/stages/02-factcheck.md
@@ -347,3 +360,12 @@ Web searches: web search tool, 2026-12-10. EDGAR reads: `wd-research` fetcher an
 - .cache/sources/002-anthropic/sources/SRC14_ftx_estate_selling_majority_stake_in_ai_.html
 - .cache/sources/002-anthropic/sources/SRC15_following_anthropic_openai_files_confide.html
 - (web) clearinghouse.net/case/47887 (Anthropic PBC v. United States Department of War, case summary)
+- CLAUDE.md (third session, F081–F082)
+- system/skills/wd-factcheck/SKILL.md
+- docs/system/formats.md (section counter_check.md)
+- videos/002-anthropic/01_research/facts.json (F075, F077, F081, F082; SRC01, SRC11, SRC13)
+- videos/002-anthropic/01_research/counter_check.md
+- system/bin/wd-factcheck (help only)
+- system/wdlib/factcheck.py (reread function only)
+- .cache/sources/002-anthropic/sources/SRC01_anthropic_pbc_final_prospectus_form_424b.htm (sha256 checked; text paragraphs ¶4181–4200 and ¶12577–12602 via wdlib.research)
+- (web) search results only, 2026-12-10: wtop.com, natlawreview.com, joneswalker.com, aiweekly.co, clearinghouse.net/case/47876, clearinghouse.net/case/47887, lawfaremedia.org, mlex.com, hklaw.com, taftlaw.com, news.bloomberglaw.com, thehill.com, breakingdefense.com, aljazeera.com, pbs.org, fastcompany.com, thenextweb.com

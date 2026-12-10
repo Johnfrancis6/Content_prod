@@ -171,7 +171,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F002",
@@ -186,7 +187,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F003",
@@ -208,7 +210,8 @@
     ],
     "code": "calc/F003.py"
    },
-   "quote": "To the extent that the underwriters sell more than 980,000,000 shares of Class A common stock, the underwriters have the option to purchase up to an additional 147,000,000 shares"
+   "quote": "To the extent that the underwriters sell more than 980,000,000 shares of Class A common stock, the underwriters have the option to purchase up to an additional 147,000,000 shares",
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
@@ -223,7 +226,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F005",
@@ -245,7 +249,8 @@
     ],
     "code": "calc/F005.py"
    },
-   "quote": "the Company completed its IPO of 1,127,000,000 shares of Class A Common Stock, consisting of 1,103,351,354 shares sold by the Company and 23,648,646 shares sold by certain selling stockholders"
+   "quote": "the Company completed its IPO of 1,127,000,000 shares of Class A Common Stock, consisting of 1,103,351,354 shares sold by the Company and 23,648,646 shares sold by certain selling stockholders",
+   "counter_check": "confirmed"
   },
   {
    "id": "F006",
@@ -260,7 +265,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "seven chip and cloud partners bought $26.0 billion of non-voting shares at the IPO price; part of Google's share settled an investment it had already committed",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F007",
@@ -275,7 +281,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -297,7 +304,8 @@
     ],
     "code": "calc/F008.py"
    },
-   "quote": "The aggregate gross proceeds from the IPO, including proceeds from the shares sold by the selling stockholders, and the Concurrent Private Placement were approximately $119.5 billion"
+   "quote": "The aggregate gross proceeds from the IPO, including proceeds from the shares sold by the selling stockholders, and the Concurrent Private Placement were approximately $119.5 billion",
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
@@ -327,7 +335,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "Al Jazeera reported it as the largest IPO in US history; compare like with like (base deal vs base deal, or with options vs with options); SpaceX figures need their own sourced fact before use",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F011",
@@ -342,7 +351,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "it first traded at $111.50, just before noon in New York",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F012",
@@ -357,7 +367,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "it closed the first day at $97.17, about 17% above the IPO price",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F013",
@@ -387,7 +398,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -402,7 +414,8 @@
    "status": "contested",
    "risk": "sensitive",
    "wording": "valuations differ by method: about $1.1 trillion at the $83 IPO price counting shares outstanding (F018); one outlet put it at $2 trillion, a figure that matches the price at the first trade, not the IPO price",
-   "calc": null
+   "calc": null,
+   "counter_check": "contested"
   },
   {
    "id": "F016",
@@ -455,7 +468,8 @@
     ],
     "code": "calc/F018.py"
    },
-   "quote": "total of 7,583,103,996 shares of Class A common stock outstanding and 5,636,538,278 shares of Class N"
+   "quote": "total of 7,583,103,996 shares of Class A common stock outstanding and 5,636,538,278 shares of Class N",
+   "counter_check": "corrected"
   },
   {
    "id": "F019",
@@ -470,7 +484,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "about $117 billion after fees, by the company's own estimate, counting the underwriters' option (exercised); $104.8bn was the base-deal estimate",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F020",
@@ -500,7 +515,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "according to its prospectus, revenue went from zero in early 2023 to $17 billion in one quarter of 2026 (marketplace sales booked gross)",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F022",
@@ -515,7 +531,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F023",
@@ -530,7 +547,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F024",
@@ -545,7 +563,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F025",
@@ -560,7 +579,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F026",
@@ -575,7 +595,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F027",
@@ -590,7 +611,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F028",
@@ -605,7 +627,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F029",
@@ -620,7 +643,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -635,7 +659,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "most of the losses on paper come from re-marking its convertible notes as the company's value rose: an accounting charge, not cash spent",
-   "calc": null
+   "calc": null,
+   "counter_check": "corrected"
   },
   {
    "id": "F031",
@@ -650,7 +675,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "in the first nine months of 2026, its operations brought in $6.6 billion more cash than they used; the company expects heavy net cash use ahead",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F032",
@@ -665,7 +691,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F033",
@@ -680,7 +707,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "about $900 billion of commitments, mostly for computing power, running to 2045",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F034",
@@ -702,7 +730,8 @@
     ],
     "code": "calc/F034.py"
    },
-   "quote": "Revenue $41 $386 $4,585 $2,545 $33,242"
+   "quote": "Revenue $41 $386 $4,585 $2,545 $33,242",
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -747,7 +776,8 @@
    "status": "verified",
    "risk": "normal",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F038",
@@ -762,7 +792,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "Anthropic said Claude Code was already generating over $500 million in run-rate revenue",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F039",
@@ -777,7 +808,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "Anthropic's prospectus claims…",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F040",
@@ -792,7 +824,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F041",
@@ -807,7 +840,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "Anthropic said its run-rate revenue…",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -822,7 +856,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F043",
@@ -837,7 +872,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "Anthropic said its run-rate revenue was…",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F044",
@@ -852,7 +888,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F045",
@@ -867,7 +904,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "Anthropic said its run-rate revenue crossed…",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F046",
@@ -882,7 +920,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "the $65 billion included $15 billion already committed by cloud giants, Amazon's $5 billion among them; say 'raised', not 'new money'",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F047",
@@ -897,7 +936,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "corrected"
   },
   {
    "id": "F048",
@@ -912,7 +952,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F049",
@@ -964,7 +1005,8 @@
     ],
     "code": "calc/F051.py"
    },
-   "quote": "Series H-1 78,942 77,638 $589.01"
+   "quote": "Series H-1 78,942 77,638 $589.01",
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -979,7 +1021,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "about $6.2 billion as of September 2026, part of which converted into shares at the IPO",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -994,7 +1037,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1016,7 +1060,8 @@
     ],
     "code": "calc/F054.py"
    },
-   "quote": "Amazon 2023 NPA(3) $2,186 $2.0928 1,044,716,970"
+   "quote": "Amazon 2023 NPA(3) $2,186 $2.0928 1,044,716,970",
+   "counter_check": "confirmed"
   },
   {
    "id": "F055",
@@ -1031,7 +1076,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "about 15% and 13% of the shares after the IPO, all non-voting",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F056",
@@ -1061,7 +1107,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "corrected"
   },
   {
    "id": "F058",
@@ -1076,7 +1123,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F059",
@@ -1166,7 +1214,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "according to Anthropic's prospectus",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F065",
@@ -1226,7 +1275,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F069",
@@ -1286,7 +1336,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "a week later, OpenAI filed too",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F073",
@@ -1316,7 +1367,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "according to Anthropic's prospectus",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F075",
@@ -1331,7 +1383,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "a federal judge ruled the Pentagon acted illegally in punishing Anthropic; the government has appealed (F081)",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F076",
@@ -1346,7 +1399,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "the judge wrote…",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F077",
@@ -1361,7 +1415,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "the appeals court majority wrote… (on the §4713 designation only; one judge dissented)",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F078",
@@ -1376,7 +1431,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F079",
@@ -1391,7 +1447,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "Anthropic agreed to pay $1.5 billion to settle the authors' class action; the court approved it in July 2026",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F080",
@@ -1406,7 +1463,8 @@
    "status": "contested",
    "risk": "sensitive",
    "wording": "music publishers allege in court that…",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F081",
@@ -1421,7 +1479,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "the government has appealed",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F082",
@@ -1436,7 +1495,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "an appeals court upheld one of the two designations",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
