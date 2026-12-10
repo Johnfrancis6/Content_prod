@@ -9,7 +9,7 @@ Readiness: production may start (gate U7 signed off by Franco, 2026-12-09)
   - **U1–U6: done (2026-12-08)** — English bible v2.0 single source; DECISIONS = system rules; pipeline v2 (blocks A–E, gates G1–G4, `block_prompt.md`); evaluation v2 (34 rows); look v2 (gate U4 approved); character sheets v3 and sound kit (gate U5, D-86, 001 not redone); packaging (contrast/bet titles, thumbnails described first). Evidence `docs/upgrade/U1.md`…`U6.md`.
   - **U7 Closeout: done, gate U7 signed off (D-87, 2026-12-09)** — sweep, D-83 list reduced to 5 items, summary `docs/upgrade/U7_resume_fr.md`. D-43 look = step in block B; SY1 from gate minutes; sessions talk to Franco in English.
   - **U7b Launch skill: done (2026-12-09)** — `/wd-video 002` picks the next block. Evidence `docs/upgrade/U7b.md`.
-- **Video 002-anthropic**: folder set up, Franco's brief in `00_brief/brief.md` (unchanged); next: **block A** — open a session on `claude/zealous-hopper-deag6z` and type `/wd-video 002`.
+- **Video 002-anthropic**: block A running — stage 01 done (2026-12-10: `facts.json` v1, 80 facts, R1 pass, sources on Drive); next: stage 02 fact-check + facts gate, per `videos/002-anthropic/HANDOVER.md` (`/wd-video 002`).
 - `docs/next_video_improvements.md` (D-83): the 5 items for 002 not yet in the system.
 
 ## Open points
