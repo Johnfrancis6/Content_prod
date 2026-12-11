@@ -1,6 +1,22 @@
-# HANDOVER · 002-anthropic · block B session 7 done (G1 frames + ear pass 2; waiting for Franco's voice samples) · 2026-12-11
+# HANDOVER · 002-anthropic · block B done, G1 approved (session 8) · 2026-12-11
 
-## UPDATE 2026-12-11, session 7 (overrides everything below)
+## UPDATE 2026-12-11, session 8 (overrides everything below)
+**Done (evidence):**
+- **Voice samples CH41/CH43/CH44**: Drive `inbox/CHnn_sample.mp3.mp3` → `cast/CHnn_sample.mp3` (rclone moveto); media.json +3 (sha256, Drive ids); `channel/licences.json` LIC-EL-0011..0013; transcribed (faster-whisper base.en): all say the 001 shop-clerk sentence (= CH20's `sample_text`); median F0 measured CH41 111 Hz (m), CH43 257 Hz (f), CH44 221 Hz (f). Franco OK by ear, labels party_colleague_voice / teen_voice / boss_voice → **voices locked** (N0152). Commits 26811d4 and the next one.
+- **Extras sheet** (Franco OK to draw, N0153): `03_cast/sheets/extras_sheet.png`, composition `Extras002` (`system/remotion/src/anim/ExtrasSheet002.tsx`, data `EXTRAS002` in `src/cast/anthropic002.ts`): CH30 five silhouettes in folding chairs, CH31 floor/desk staff with blank badges, CH40 teacher (grey hair, glasses, warm-brown knit jacket, chalk dust).
+- **G1 review pack**: `views/G1_review.md`, `views/G1_script_readthrough.md` (spoken lines from script.json v14).
+- **G1 approved** (validations.json: T5r = 3, no sentence given): look **option 1** (colour_script `franco_chosen`), all sheets validated → every cast look `locked`; script.json v14 `locked: true` (`wd-validate convert --version 14 --locked`), `state.json` locks.script = 14, stage `block_C_ready`; **N0001 closed** (balanced sources: yes, for 002 only); FS1/FS2 Dario silent OK (N0154). `--gate G1` passes; evals.json written; `wd-next 002` → block C.
+
+**Open questions for Franco:** none. Things to know in block C: HookOpen002 still ticks the price; change it to the $83 → $111.50 jump (N0151) in block C/D. The voice clones use the shop-clerk sentence as `sample_text` (exact transcript).
+
+**Next session (block C session 1):** stage cards `07-voice.md`, `06-table-read-story-reel.md` → G2 (animatic MP4 at full length with the voice).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002." (fallback: "You are the **block C** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English."). Opened automatically (D-89).
+
+---
+## Earlier (session 7)
+
+
 **Done (evidence):**
 - **A3 G1 look frames** (N0150), commit 0c4cf56: `02_story/frames/` S01 (hook's frozen grey print, same in both options), S03-1/-2 (empty workbench, card 2006), S09-1/-2 (CH02, test turns green), S12-1/-2 (loss tower in a mirror: $104.0bn F027, $94.3bn F145, +$6.6bn F031 on screen), `contact_G1_frames.jpg`. Code `system/remotion/src/videos/002/Frames.tsx`, compositions `Frame002-<S>-<1|2>` (Root.tsx). Option 1 = Print for the life (S03, S09), Lamp desk (S01, S12); option 2 = 001's arc (Lamp to S05, Daylight from S06).
 - **A4 ear pass round 2** on the 25 lines new in v5, commit 265b9a3: EP019–EP024 accepted and applied (FTX estate, convertible-note order, F119 'in the company's words' → 'By its account' (the quote is only the capability list), run-rate, 'ordered the company designated', 'used that right in full'); EP025, EP026 refused (reasons in the file). `script.json` v14: 1,952 words, ≈ 756 s; S1 0, S2–S5 pass, S7 yes (hook untouched), T2r pass. Only CA1 fails.

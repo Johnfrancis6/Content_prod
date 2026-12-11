@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "gate": "G1",
+  "date": "2026-12-11",
+  "verdict": "approved",
+  "versions": {
+   "script": 14,
+   "facts": 6
+  },
+  "franco_notes": [
+   "Approved as shown (no sentence given). Look option 1. Sheets validated. N0001: yes, for 002 only. FS1/FS2 Dario silent: OK."
+  ],
+  "notes_decided": [
+   "N0001",
+   "N0154"
+  ],
+  "scores": [
+   {
+    "criterion": "T5r",
+    "value": 3,
+    "note": "Franco's G1 score; no sentence given"
+   }
+  ]
+ }
+]

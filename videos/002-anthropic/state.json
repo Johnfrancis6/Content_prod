@@ -1,19 +1,19 @@
 {
  "video": "002-anthropic",
- "stage": "block_B_running",
+ "stage": "block_C_ready",
  "locks": {
   "facts": 6,
-  "script": null,
+  "script": 14,
   "audio": null,
   "picture": null,
   "mix": null
  },
- "waiting_for": "Franco: ElevenLabs samples for CH41/CH43/CH44 in Drive videos/002-anthropic/inbox/; N0001 at G1. Done s7: G1 frames, ear pass 2. Next: lock voices, G1",
+ "waiting_for": "Nothing from Franco: block C (voice, G2) may start.",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
-  "minor": 1
+  "minor": 0
  },
- "updated": "2026-12-11T10:50:00Z"
+ "updated": "2026-12-11T11:40:00Z"
 }

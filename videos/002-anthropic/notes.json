@@ -9,7 +9,10 @@
   "problem": "Suggestion not answered by Franco at gate U7 (2026-12-09): weigh competitors' and critics' sources like Anthropic's own (this channel is made with Claude, an Anthropic product: possible conflict of interest). Not part of the brief.",
   "effect": "Without a rule, block A could lean on Anthropic's own sources for a story about Anthropic.",
   "suspected_cause": "Raised by the coordinator with the 'go 002' question; Franco answered 'Go' without ruling on it.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "producer",
+  "resolution": "Franco at G1 (2026-12-11): yes, for 002 only (not a channel rule): competitors' and critics' sources are weighed like Anthropic's own; block A already gives both accounts at the walk-out (F098, F102, F104) and at the Pentagon (F142, F076, F077).",
+  "evidence": "notes.json N0154; facts.json v6"
  },
  {
   "id": "N0002",
@@ -1766,5 +1769,20 @@
   "closed_by": "A3",
   "resolution": "Franco (2026-12-11, session 8): yes, draw all three. Rendered: 03_cast/sheets/extras_sheet.png (composition Extras002); to validate at G1.",
   "evidence": "03_cast/sheets/extras_sheet.png"
+ },
+ {
+  "id": "N0154",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "G1: colour_script, cast, N0001, FS1/FS2",
+  "severity": "minor",
+  "problem": "G1 choices: look option, sheets, N0001, Dario silent in FS1/FS2.",
+  "effect": "Locks look and cast for blocks C-D.",
+  "suspected_cause": "G1 review pack (views/G1_review.md).",
+  "status": "closed",
+  "closed_by": "producer",
+  "resolution": "Franco (2026-12-11): look option 1 (Print for the life, Lamp for the desk); all model sheets incl. extras validated; N0001 yes for 002 only; Dario silent and flagged 'Illustration' in FS1 (school) and FS2 (party) OK as drawn.",
+  "evidence": "validations.json G1; colour_script.json status franco_chosen; cast.json looks locked"
  }
 ]

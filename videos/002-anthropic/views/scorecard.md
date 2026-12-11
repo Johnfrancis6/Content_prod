@@ -7,10 +7,11 @@ Stage           criteria  pass  below   worst item
 01 Research            1     1      0   —
 02 Fact-check          2     1      0   — (1 not measured)
 03 Plan & art          5     3      0   — (1 not measured, 1 recorded only)
-04 Casting             2     1      0   — (1 recorded only)
+04 Casting             2     2      0   —
 05 Script              6     6      0   —
 06 Animatic/G2         2     1      0   — (1 not measured)
-Franco scores: —                                 Judge vs Franco gap: —
+Franco scores: G1 3                              Judge vs Franco gap: —
 System: —
 Trend (last 5 videos): no criterion measured twice yet
 ```
+

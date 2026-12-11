@@ -55,9 +55,9 @@
     "licence_ref": "LIC-EL-0010"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH20); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH20); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "Mark: dark curly hair, a tall rounded mass + round-rimmed glasses (light resemblance from public photos, no caricature, D-50; traits to check on 2-3 dated photos before drawing). Adult (S04 on): plain mid-blue sweater or open-collar shirt, no tie. Student (S03, Princeton 2006): same hair, thinner, grey hoodie, backpack. Boy/teen (S02): smaller, same curls, striped tee, a physics book. Always with his caption card. · Hair: curly and brown (#6b4528), Franco 2026-12-11 (N0149).",
-    "status": "proposed",
+    "status": "locked",
     "poses": [
      "idle",
      "point",
@@ -105,9 +105,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH21); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH21); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "Mark: long dark hair worn down + a single colour block coat (deep green, kept off brand colours). Silent: idle, walking, a box of belongings (S05). Light resemblance, no caricature (D-50); traits to check on dated photos. Always with her caption card.",
-    "status": "proposed",
+    "status": "locked",
     "poses": [
      "idle",
      "point",
@@ -157,9 +157,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH22); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH22); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "Mark: laptop always open on one arm + short dark hair; casual tee under an unzipped hoodie. Silent at a desk with a terminal on screen (S09) and as a drawn interview still in the hook (S01, no lip movement). Light resemblance, traits to check on dated photos (D-50). Always with his caption card.",
-    "status": "proposed",
+    "status": "locked",
     "poses": [
      "idle",
      "point",
@@ -432,9 +432,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0132); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0132); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "Five unnamed co-founders as flat dark silhouettes in folding chairs (S05 park), no faces, no caption; varied heights and hair outlines so they read as five people. Drawn on the shared extras sheet.",
-    "status": "proposed",
+    "status": "locked",
     "sheet": "03_cast/sheets/extras_sheet.png",
     "component": "system/remotion/src/anim/ExtrasSheet002.tsx"
    }
@@ -455,9 +455,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0132); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0132); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "Fictional extras: Nasdaq floor staff and bank desk staff in generic dark suits / lanyards, simplified faces (dot eyes), no logos on clothing. Drawn on the shared extras sheet (reuse 001's extras_sheet where it fits).",
-    "status": "proposed",
+    "status": "locked",
     "sheet": "03_cast/sheets/extras_sheet.png",
     "component": "system/remotion/src/anim/ExtrasSheet002.tsx"
    }
@@ -478,9 +478,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0153); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0153); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "1990s teacher: woman in her 50s, grey bob, cardigan, chalk on her fingers, reading glasses on a cord (drawn as an open warm-brown knit jacket; glasses cord and chalk dust are scene props)",
-    "status": "proposed",
+    "status": "locked",
     "sheet": "03_cast/sheets/extras_sheet.png",
     "component": "system/remotion/src/anim/ExtrasSheet002.tsx"
    }
@@ -517,9 +517,9 @@
     "fallback": "ElevenLabs direct, same voice, within the paid quota | Franco's ElevenLabs label: party_colleague_voice (2026-12-11)"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH41); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH41); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "man in his late 30s, open-collar light-blue shirt, sleeves rolled, wine glass in hand, short sandy hair; no resemblance to any real person",
-    "status": "proposed",
+    "status": "locked",
     "sheet": "03_cast/sheets/CH41_sheet.png",
     "component": "system/remotion/src/cast/anthropic002.ts",
     "poses": [
@@ -578,9 +578,9 @@
     "fallback": "ElevenLabs direct, same voice, within the paid quota | Franco's ElevenLabs label: teen_voice (2026-12-11)"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH43); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH43); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "teenage girl, oversized lilac hoodie (not yellow: amber is reserved for figures), dark hair in a bun, headphones round her neck in scenes, laptop with plain stickers (no real logos)",
-    "status": "proposed",
+    "status": "locked",
     "sheet": "03_cast/sheets/CH43_sheet.png",
     "component": "system/remotion/src/cast/anthropic002.ts",
     "poses": [
@@ -638,9 +638,9 @@
     "fallback": "ElevenLabs direct, same voice, within the paid quota | Franco's ElevenLabs label: boss_voice (2026-12-11)"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH44); Franco validates it at G1 before animation.",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH44); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
     "outfit": "woman in her 40s, short red hair, brown cardigan (not green: Daniela wears the deep-green coat), clipboard; her robots: small rounded drawn robots unbranded, no mark (Franco, N0149)",
-    "status": "proposed",
+    "status": "locked",
     "sheet": "03_cast/sheets/CH44_sheet.png",
     "component": "system/remotion/src/cast/anthropic002.ts",
     "poses": [
