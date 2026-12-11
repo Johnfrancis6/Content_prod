@@ -156,7 +156,7 @@ def main():
             show = [{"text": s["text"], "facts": [fact_view(f) for f in s["facts"]]} for s in b.get("show", [])]
             sens = sorted({f for f in ids if facts.get(f, {}).get("risk") == "sensitive"})
             recon_card = next((re.search(r'card "([^"]+)"', s["text"]).group(1) for s in b.get("show", [])
-                               if re.search(r'card "Reconstruction[^"]*"', s["text"])), None)
+                               if re.search(r'card "(?:Reconstruction|Illustration)[^"]*"', s["text"])), None)
             captions = [m for s in b.get("show", []) for m in re.findall(r'caption cards? ((?:"[^"]+",? ?)+)', s["text"])]
             caption_names = [n for c in captions for n in re.findall(r'"([^"]+)"', c)]
             p = pal[sec["id"]]

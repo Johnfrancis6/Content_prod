@@ -1,5 +1,35 @@
-# HANDOVER · 002-anthropic · block C session 3: animatic directed at full length (S01–S13); fixes, render and G2 next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 4: check_reel green, animatic v1 rendered, 17 review notes; fixes and G2 next · 2026-12-11
 
+## UPDATE 2026-12-11, block C session 4 (overrides everything below)
+**Done (evidence):**
+- **check_reel green on the full length**: `WD_VIDEO=002-anthropic node system/remotion/src/anim/check_reel.mjs` → shots 260, **motion 0 over, framing 0 fails**, **cutting 21.2 shots/min** (was 16.2; target ≈ 24). Reports in `05_production/reports/`. Commits 1fe87d1, 70d9328.
+  - Crowd framings: a scene may have **several stagings of the same place** (`B05.02c` corridor wide, `B05.05t`/`B05.05u` park tight shots): nobody crosses a frame edge on camera, and neighbours sit out of frame instead of half in it. Park seats respaced.
+  - Gestures: `point`, `chin`, `open` now take `amount` (fade-in frames) and `point` takes `out` (fade-out), as `reach` already did (`actions.ts`; defaults unchanged, so 001 is unchanged: its shots.json regenerates identically).
+  - **One day/lamp rule**: `reel2.ts` `lookOptOf()`/`dayOf()` are used by the renderer, `lampAt` and check_reel (the lamp used to ramp in Print daylight scenes, e.g. 5:20).
+  - check_reel uses the v2 bubble layout by default for every video except 001 (StoryReel002 renders v2).
+  - `ins()` (s05_s08.py) splits a desk insert > 3.6 s into two (a cut closer, or to the whole page when already tight): +62 shots.
+- **Animatic v1**: 540p, 735.4 s, final voice, 685 s render (muted segments + one voice mux: `scratchpad render.sh` pattern = `--muted` per segment, concat, mux `public/reel/voice_002.wav`). Drive `videos/002-anthropic/storyreel/v1/` (story_reel_v1.mp4 id 16LKizo2I6AXHYAcwLGMiMkKhERJr104R, board.html, stills/); media.json +2; `05_production/storyreel.json` (make_board.py, labels now English, D-87). Stills = one frame at each block's midpoint from the MP4.
+- `04_audio/voice_guide.md` (flagged lines with animatic timecodes; VO3 is 22/150 = 14.7 %, over the 10 % mark: say so at G2).
+- **Braintrust round 2 + A5 early clearance** (independent subagents, contact sheets + stills + board): notes **N0156–N0164** (braintrust_2) and **N0165–N0172** (clearance_early), none blocking, all open.
+- **Card fix (N0165, N0166, N0167)**: `make_reel_data.py` read only `card "Reconstruction…"`; it now also reads `card "Illustration…"`. Only the `reconCard` values were patched into `src/reel/reel_002-anthropic.json` (the measured timing is kept: **do not rerun make_reel_data without the final timeline**, it falls back to the 160 wpm estimate). Visible only after a re-render: close the three notes with the new frames as proof.
+
+**Next session (block C session 5), in order:**
+1. Container: `npm ci` in system/remotion; `pip install jsonschema`; rclone v1.76.0 zip; pull voice.wav → `public/reel/voice_002.wav` (sha256 07fda7a8…); `mkdir -p system/remotion/out`.
+2. A3 fixes (`direction/002-anthropic/*.py`, `Sets002*.tsx`), then check_reel green again:
+   - N0168: name cards for every drawn real person (Daniela in B05.02, Dario and Daniela in B05.05, the chair names in B13.03, which are hidden behind the bodies: N0159).
+   - N0159/N0169: Boris (CH22) is not a 2021 co-founder: take him out of the B13.03 circle or stage him apart with his card; co-founders unnamed = faceless silhouettes (N0162 at 2:42: the CH30 extras show faces in the corridor).
+   - N0171: the highlight stroke runs over the quoted words (B05.04 WSJ, B06.01 paper): it reads as crossed out. Move it under or behind the text.
+   - N0172: document headers use 'Georgia, serif' (`Sets002b.tsx:271`), which is not in licences.json: use a licensed font.
+   - N0158/N0164: empty frames (blank cards, empty terminal at 4:06–4:09, 5:39, 5:48; a black frame at 0:12): start the content at the cut.
+   - N0163: the "story stops on 8 December 2026" card in the 2021 park: judge; N0160/N0161 minor (figures shown but not said, straight revenue line, small labels).
+3. A2 notes, for Franco at G2, not to be fixed alone (script locked v14; the hook is his): **N0156** (the central question is worded three ways, "who paid / what did they get" is not answered on screen), **N0157** (2 minutes of biography with no link back to the money), **N0170** (the district ruling quote is credited to the ruling but only AP was read: read the ruling or credit AP on the card: a card change, A2 decides).
+4. Re-render 540p (≈ 12 min), contact sheets, close the fixed notes with frames as proof, refuse the others with a reason; upload v2 (`storyreel/v2`), board, storyreel.json; then **G2**: `views/G2_review.md` (MP4 link, voice_guide, refused notes, major notes closed with proof, the diff since G1, scorecard), the choices listed below (block C s3), N0151 jump, N0155 'queue'.
+
+**Open questions for Franco:** at G2 (N0156, N0157, N0170, N0155, VO3).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 5 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 4)." Opened automatically (D-89).
+
+---
 ## UPDATE 2026-12-11, block C session 3 (overrides everything below)
 **Done (evidence):**
 - **Direction S05–S13** `system/remotion/src/anim/direction/002-anthropic/s05_s08.py`, `s09_s13.py` → `05_production/shots.json`: **199 shots, 81 scenes, 0–735.4 s** (whole video). Helpers `sid/ins/fs/paper/desk/HOLD` (defined in s05_s08.py, reused by s09_s13.py).
