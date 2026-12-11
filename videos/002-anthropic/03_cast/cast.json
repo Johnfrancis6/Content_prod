@@ -5,7 +5,7 @@
    "id": "CH20",
    "label": "Dario Amodei",
    "story": {
-    "archetype": "co-founder and CEO of Anthropic (real person), new for 002. Seen in documented rooms only; speaks two documented quotes as voice-over memories, each flagged 'Reconstruction — from Fortune, July 2023'",
+    "archetype": "co-founder and CEO of Anthropic (real person), new for 002. Seen in documented rooms only; speaks two documented quotes as voice-over memories, each flagged 'Reconstruction — from Fortune (interview of July 2023)'",
     "temperament": "as documented only; no invented trait, mood or motive (D-48)",
     "real_person": true,
     "tier": "key",
@@ -71,12 +71,12 @@
    "id": "CH11",
    "label": "the banker",
    "story": {
-    "archetype": "senior banker on the IPO desk on the pricing night (fictional, reconstruction flagged); must sell the price to a doubtful investor; reuses 001's CH11 voice and look as they are",
+    "archetype": "senior banker at an illustrated IPO desk (fictional, flagged from its first frame); answers a doubtful investor, does not win every doubt; reuses 001's CH11 voice and look as they are",
     "temperament": "tired, blunt, sure of his book",
     "real_person": false,
     "tier": "key",
     "speech": "free",
-    "lines": 12,
+    "lines": 8,
     "tones_used": [
      "calm",
      "irony",
@@ -147,7 +147,7 @@
    "id": "CH02",
    "label": "the developer",
    "story": {
-    "archetype": "everyday developer at a software company who tries Claude Code on a stubborn bug (fictional); the forgotten customer whose habit becomes the revenue; reuses 001's CH02 voice and look as they are",
+    "archetype": "everyday developer who tries the coding tool on a stubborn bug (fictional); reuses 001's CH02 voice and look as they are",
     "temperament": "curious, practical, self-mocking; the viewer's stand-in",
     "real_person": false,
     "tier": "key",
@@ -222,7 +222,7 @@
    "id": "CH01",
    "label": "the engineer",
    "story": {
-    "archetype": "senior engineer who watches the developer's screen, sceptical then won over (fictional); reuses 001's CH01 voice and look as they are",
+    "archetype": "senior engineer who watches the developer's screen and stays sceptical (fictional); reuses 001's CH01 voice and look as they are",
     "temperament": "quick, certain, hard to impress",
     "real_person": false,
     "tier": "tertiary",
@@ -296,7 +296,7 @@
    "id": "CH03",
    "label": "the investor on the line",
    "story": {
-    "archetype": "big fund investor on the phone and at the desk on the pricing night (fictional); asks 'why would I pay that?'; reuses 001's CH03 voice and look as they are",
+    "archetype": "big fund investor at the illustrated desk (fictional); keeps asking 'why would I pay that?' and keeps the last word; reuses 001's CH03 voice and look as they are",
     "temperament": "polite, slow, never convinced too early",
     "real_person": false,
     "tier": "tertiary",

@@ -1,26 +1,29 @@
-# HANDOVER · 002-anthropic · end of block A (facts gate passed) · 2026-12-10
+# HANDOVER · 002-anthropic · block B, paused for Franco (hook workshop + one voice sample) · 2026-12-11
 
-## Done
-- **Stage 01 (A1)**, previous session: `01_research/facts.json` v1 (80 facts, 14 sources), `dossier.md`, calc scripts, sources on Drive (commit 325176e).
-- **Stage 02 fact-check**: run as independent subagents that never read `dossier.md` or this file (two in parallel for F001–F034 and F037–F080, a third for the new F081–F082). `01_research/counter_check.md`: 60 key facts → 55 confirmed, 4 corrected (F018, F030, F047, F057), 1 contested (F015). Notes N0002–N0014, N0050–N0063 in `notes.json` (1 blocking, 3 major, 23 minor).
-- **A1 answers** (commit 23f6e63, then the lock commit): `facts.json` v2, 32 `changes`, 27 notes closed with resolution. Main fixes:
-  - **F018 (blocking N0002)**: v1 used the pre-offering share count. Market value at $83 is now **$1,097.2bn ≈ $1.1tn** ($1,109.4bn with the option shares), not $991.9bn (F016/F017 corrected).
-  - F057: the Google note facility is **$10bn** since the placement closed (20 Nov 2026), not $20bn.
-  - F075/F077: neither court ruling is final. New facts **F081** (government appealed Judge Lin's rulings) and **F082** (the D.C. Circuit upheld only the §4713 designation, 2-1).
-  - F003: about $1.95bn of the $81.34bn went to selling stockholders. F015: the "$2 trillion" matches the first-trade price, not $83.
-- Evidence: `wd-research verify 002-anthropic` → R6 clean; `wd-validate video videos/002-anthropic --gate 02 --write-evals` → R1 pass (7 calcs), K1 pass 1.0; `evals.json` written. `state.json`: `locks.facts = 2`, `stage: block_B_ready`.
+## Done (block B session 1)
+- **Stage 03, plan v2** `02_story/plan.md`: promise sentence first, title / thumbnail / first-5-s ideas, story in three sentences, device "two clocks" (an illustrated IPO desk + the past opened page by page from the prospectus), 11 sections [0:00–11:20], dialogue budget ≈ 15 %, cut-off 2026-11-20. `wd-validate video`: P1 1.0, P5 1.0, P8 1.0, P2 8/8 (information).
+- `02_story/colour_script.json` (draft): look proposal "Print for the past, Lamp for the desk" (option one) vs 001's arc (option two); Franco picks at G1 from real frames (D-43, D-87).
+- **Braintrust round 1** (independent subagent): N0066–N0078 (7 major, 6 minor); all closed against plan v2, N0075 partly refused (date card stays right after the first bet: D-84 Q5).
+- **Quote check** (independent subagent, `01_research/counter_check.md` last section): F065, F066, F076, F077, F078 confirmed; A1 wrote `facts.json` **v3** (counter_check on F065/F066, F078 locator, N0065 closed), `state.json` locks.facts = 3. CA5 passes.
+- **Stage 04 draft** `03_cast/cast.json` + `voice_briefs.md`: reuses 001's CH01, CH02, CH03, CH11 (voice + look as they are, status locked; new roles: engineer, developer, investor, banker); new CH20 Dario Amodei (quotes_only F065, F066; Irish voice brief, never a soundalike), CH21 Daniela Amodei (silent), extras CH30, CH31.
+- **Hook workshop step 1** `02_story/hook_workshop.md`: option A v2 "The box and the amount" (recommended), option B "The loss that sold"; three questions for Franco.
+- System: `system/wdlib/plan.py` P6 now skips pipeline v2 ids (G1–G4, Q-numbers, A1–A5, U-lots, 00N) + test.
+- Commits on `claude/zealous-hopper-deag6z`: b364f38, d4194dc, 59fcffc, and the closing commit of this session.
 
-## Open notes (none blocking)
-- N0001 (minor, to Franco, at G1): balance of sources (Anthropic's own vs competitors/critics).
-- N0064 (minor, to A2): re-check the litigation status (Ninth Circuit appeal, D.C. Circuit en banc petition, Bartz fee appeal) before the script lock.
+## Waiting for Franco
+1. Hook workshop: A or B, retouches, investor line in the hook yes/no, narration bubble yes/no → record a `franco_pick` note (target `hook`).
+2. `CH20_sample.mp3` (Dario's voice, brief in `03_cast/voice_briefs.md`) in Drive `inbox/`.
+3. Confirm the reuse of 001's four characters in new roles (card 04 says "same archetype"; the roles differ, the assets do not).
+
+## Next step (block B session 2)
+- Record Franco's hook pick; write the hook lines exactly as agreed (card 05) and the body of `script.md` (160 wpm, ≈ 1,776 spoken words), convert, S1–S5, S7.
+- A1 notes before the script lock: N0079 (government's own statement on the Pentagon dispute), N0080 (nine-month fair-value charge), N0064 (litigation status).
+- A3: model sheets v3 for CH20, CH21 and v3 renders of CH03, CH11; real frames of S01, S05, S07, S10 in both look options for G1.
+- Braintrust round 1b on the full script, then G1 (promise, plan, hook, script, cast, look; N0001 to Franco).
 
 ## Open questions for Franco (at G1)
-- N0001, as above.
-- Which figure the title uses: $81bn (base, the brief's), $93.5bn (with the option) or $119.5bn (with the placement).
-- Dario's backstory: only his CV and his own 2023 words are sourced.
-
-## Next step
-Block B (stages 03 plan + art direction, 04 casting, 05 script → G1). Franco is needed for the hook workshop and for samples of new characters.
+- N0001: balance of sources (Anthropic's own vs others); the plan applies "Anthropic's claims as its account" meanwhile.
+- Title figure perimeter: $81bn (base) is used; $93.5bn / $119.5bn are said in the video.
 
 ## Prompt for the next session
 > /wd-video 002   (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.")

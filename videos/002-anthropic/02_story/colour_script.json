@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "direction": "proposal for G1 (D-43, D-87): option 1 'Print by day, Lamp by night' — C Print for the past years (S02–S06, S08, S09, S11), A Lamp with the look v2 floor for the pricing-night desk (S01, S10, desk interludes) and the Pentagon chapter (S07); one figure colour, cobalt, on a paper panel in Lamp frames. Option 2 (baseline): 001's Lamp then Daylight. Franco picks from real frames at G1.",
+ "direction": "proposal for G1 (D-43, D-87): option 1 'Print for the past, Lamp for the desk' — C Print for every past section (S02–S09, S11), cooled to grey paper for S07–S09; A Lamp with the look v2 floor only for the illustrated desk night (S01 desk, desk interludes, S10) so the light says which clock the viewer is in (N0077); one figure colour, cobalt, on a paper panel in Lamp frames. Option 2 (baseline): 001's Lamp then Daylight. Franco picks from real frames at G1.",
  "status": "draft",
  "base_palette": [
   "#dfe3d3",
@@ -15,7 +15,7 @@
  "sections": [
   {
    "id": "S01",
-   "mood": "cold open: the walk-out box in the dark, then the jolt of the first trade",
+   "mood": "cold open: the walk-out box in the dark, then the amount stamped; the desk glimpsed in Lamp",
    "key": "#1f2a30",
    "accent": "#ffd9a0",
    "light": "Lamp cone on the desk, cold blue ticker light from the board"
@@ -58,9 +58,9 @@
   {
    "id": "S07",
    "mood": "the clash: cold, tense, two verdicts",
-   "key": "#18222a",
-   "accent": "#ffd9a0",
-   "light": "Lamp at its coldest, a hard single source; figures on a paper panel"
+   "key": "#c4c8c4",
+   "accent": "#b8613f",
+   "light": "Print in a cold grey paper key, hard even light; no Lamp (the past)"
   },
   {
    "id": "S08",
