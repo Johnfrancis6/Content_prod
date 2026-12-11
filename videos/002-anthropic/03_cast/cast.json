@@ -103,7 +103,7 @@
     "real_person": false,
     "tier": "key",
     "speech": "free",
-    "lines": 8,
+    "lines": 4,
     "tones_used": [
      "calm",
      "irony",
@@ -174,12 +174,12 @@
    "id": "CH02",
    "label": "the developer",
    "story": {
-    "archetype": "everyday developer who tries the coding tool on a stubborn bug (fictional); reuses 001's CH02 voice and look as they are",
+    "archetype": "everyday developer who tries the coding tool on a stubborn bug, alone (plan v3.1, S09) (fictional); reuses 001's CH02 voice and look as they are",
     "temperament": "curious, practical, self-mocking; the viewer's stand-in",
     "real_person": false,
     "tier": "key",
     "speech": "free",
-    "lines": 3,
+    "lines": 2,
     "tones_used": [
      "question",
      "irony",
@@ -246,80 +246,6 @@
    }
   },
   {
-   "id": "CH01",
-   "label": "the engineer",
-   "story": {
-    "archetype": "senior engineer who watches the developer's screen and stays sceptical (fictional); reuses 001's CH01 voice and look as they are",
-    "temperament": "quick, certain, hard to impress",
-    "real_person": false,
-    "tier": "tertiary",
-    "speech": "free",
-    "lines": 3,
-    "tones_used": [
-     "irony",
-     "calm"
-    ]
-   },
-   "voice": {
-    "brief": "female, 25–30, General American, bright clear mid-high voice, quick and confident; no rasp; the youngest-sounding woman of the cast. Voice Design prompt (plan B): A young female engineer in her late twenties, General American accent, bright, clear mid-high voice, quick confident delivery, proud of her work, natural conversational tone, studio quality.",
-    "elevenlabs_search": [
-     "Language: English",
-     "Accent: American",
-     "Gender: Female",
-     "Age: Young",
-     "Category: Conversational",
-     "confident",
-     "bright",
-     "energetic"
-    ],
-    "sample": "cast/CH01_sample.mp3",
-    "sample_text": "Look at this board. Every part of it was designed in this room, by people who barely sleep. It doesn't copy anybody. If the game makers write for it, nothing on the market will run their games better. That's the whole idea. Now we just need them to believe it as much as we do.",
-    "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "locked",
-    "licence_ref": "LIC-EL-0003"
-   },
-   "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), Lamp direction until Franco's visual session (D-43)",
-    "build": {
-     "body_w": 0.88,
-     "body_h": 1.14,
-     "legs": 0.64
-    },
-    "outfit": "hoodie, rust; hair in a bun, dark brown; round glasses (1995–1999)",
-    "sheet": "03_cast/sheets/CH01_sheet.png",
-    "component": "system/remotion/src/cast/nvidia001.ts",
-    "poses": [
-     "idle",
-     "point",
-     "shrug",
-     "hips",
-     "think"
-    ],
-    "mouths": [
-     "smile",
-     "grin",
-     "o",
-     "flat",
-     "frown",
-     "talk"
-    ],
-    "brows": [
-     "neutral",
-     "raised",
-     "worried",
-     "angry",
-     "skeptic"
-    ],
-    "status": "locked",
-    "head": {
-     "w": 0.94,
-     "h": 1.04,
-     "square": 2.2,
-     "taper": 0.04
-    }
-   }
-  },
-  {
    "id": "CH03",
    "label": "the investor on the line",
    "story": {
@@ -328,7 +254,7 @@
     "real_person": false,
     "tier": "tertiary",
     "speech": "free",
-    "lines": 8,
+    "lines": 5,
     "tones_used": [
      "question",
      "calm",
@@ -405,7 +331,7 @@
     "speech": "none",
     "identified_by": "not identified: silhouettes only, no caption",
     "silent_scenes": [
-     "S03 the founding [F059]"
+     "S05 the founding [F059] [F105]"
     ],
     "lines": 0
    },

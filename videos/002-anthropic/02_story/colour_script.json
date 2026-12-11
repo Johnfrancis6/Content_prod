@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "direction": "proposal for G1 (D-43, D-87), plan v3: option 1 'Print for the life, Lamp for the desk': C Print for every chapter of the life (S02-S11), muted for the father's chapter (S03), cold grey for the Pentagon (S11); A Lamp with the look v2 floor only for the illustrated desk (S01 desk, desk interludes in S10, S12, S13); one figure colour, cobalt. Option 2 (baseline): 001's Lamp then Daylight. Franco picks from real frames at G1.",
+ "direction": "proposal for G1 (D-43, D-87), plan v3: option 1 'Print for the life, Lamp for the desk': C Print for every chapter of the life (S02-S11), muted for the father's chapter (S03), cold grey for the Pentagon (S11); A Lamp with the look v2 floor only for the illustrated desk (S01 desk, desk interludes in S10, S12, S13); one figure colour, cobalt #3f6dff (v3.1, N0108: contrast 3.38 on Lamp #1f2a30, 3.78 on #f4efe2, 3.32 on #dfe3d3; on the muted S03 key #c9cfb6 (2.70) figures sit on a paper card; cobalt is never a non-figure accent). Option 2 (baseline): 001's Lamp then Daylight. Franco picks from real frames at G1.",
  "status": "draft",
  "base_palette": [
   "#dfe3d3",
@@ -11,7 +11,7 @@
   "#1f2a30",
   "#ffd9a0"
  ],
- "money_colour": "#2c5bff",
+ "money_colour": "#3f6dff",
  "sections": [
   {
    "id": "S01",
@@ -38,7 +38,7 @@
    "id": "S04",
    "mood": "inside OpenAI: big machines, a man who leads but does not decide",
    "key": "#dfe3d3",
-   "accent": "#2c5bff",
+   "accent": "#262626",
    "light": "flat Print daylight, cool server glow"
   },
   {
@@ -59,14 +59,14 @@
    "id": "S07",
    "mood": "three sizes: playful cut-outs, brightening",
    "key": "#f4efe2",
-   "accent": "#2c5bff",
+   "accent": "#262626",
    "light": "bright Print paper"
   },
   {
    "id": "S08",
    "mood": "hands on the computer: a cursor that moves by itself",
    "key": "#dfe3d3",
-   "accent": "#2c5bff",
+   "accent": "#262626",
    "light": "Print with the screen as the one bright source"
   },
   {
@@ -80,7 +80,7 @@
    "id": "S10",
    "mood": "the money follows: staircase of rounds, falling software tickers",
    "key": "#f4efe2",
-   "accent": "#2c5bff",
+   "accent": "#262626",
    "light": "bright Print; desk interlude in Lamp"
   },
   {
