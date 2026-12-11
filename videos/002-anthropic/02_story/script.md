@@ -15,7 +15,7 @@
 > silence: 4.0
 > show: card "Illustration" from the first frame; a crowd of generic extras, no identifiable real person [F009]
 > show: the ticker ANT on the big board, hand-lettered, no logo file (D-55) [F009]
-> show: the price on the board: $83.00, then the first trade, $111.50 (ticking or a jump: Franco decides at G1) [F001] [F011]
+> show: the price on the board: $83.00, then a straight jump to the first trade, $111.50, no values in between (Franco, N0151) [F001] [F011]
 > show: confetti
 > sound: crowd cheering, applause, a bell
 

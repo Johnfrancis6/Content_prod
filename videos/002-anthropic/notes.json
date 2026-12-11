@@ -1356,10 +1356,11 @@
   "problem": "Hook (Franco's text, N0111; this note goes to Franco): \"Who could have guessed that a company this young would grow this fast [F059]?\" is rhetorical; the black card then asks two questions only (\"So: how did they raise $81 billion?\" / \"And who is behind it?\"). The ending answers three: B13.01 shows 'the three questions of the hook come back' and B13.02 opens \"Why so fast?\". No growth figure is heard before the line ([F059] is the founding date).",
   "effect": "At 0:10 the viewer hears praise, not a question, and carries two open loops; at about 9:55 \"Why so fast?\" arrives as an answer to a question he does not remember being asked. A sceptical viewer hears 'who could have guessed' as admiration for the company in the first ten seconds.",
   "suspected_cause": "Franco's third question was turned into a rhetorical line over the interview stills, while the ending was built on the three-question form of the central question (N0083).",
-  "status": "refused",
+  "status": "closed",
   "closed_by": "A2",
   "evidence": "script v4 (script.json v4, 2026-12-11)",
-  "reason": "The hook is Franco's own text (N0111, D-84 Q4); A2 does not change it. To Franco at G1: the rhetorical third question vs the two on the black card."
+  "reason": "The hook is Franco's own text (N0111, D-84 Q4); A2 does not change it. To Franco at G1: the rhetorical third question vs the two on the black card.",
+  "resolution": "Franco keeps the hook as it is (N0151)"
  },
  {
   "id": "N0127",
@@ -1720,5 +1721,20 @@
   "resolution": "applied: line removed in script v5; voices status proposed; frames next session",
   "closed_by": "A2",
   "evidence": "script.md B09.03; cast.json"
+ },
+ {
+  "id": "N0151",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "hook",
+  "severity": "minor",
+  "problem": "Franco: 'jump the price, keep the hook as it is' (his text as written).",
+  "effect": "B01.01: the board jumps from $83.00 to $111.50 (no in-between values, which were not facts). N0126 settled: the hook's rhetorical third line stays; hook lines unchanged (S7 holds with N0111).",
+  "suspected_cause": "Answer to the session 6 questions.",
+  "status": "closed",
+  "resolution": "applied in script v5 B01.01 show line; N0126 closed",
+  "closed_by": "A2",
+  "evidence": "script.md B01.01"
  }
 ]

@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 12,
+ "version": 13,
  "locked": false,
  "sections": [
   {
@@ -33,7 +33,7 @@
        ]
       },
       {
-       "text": "the price on the board: $83.00, then the first trade, $111.50 (ticking or a jump: Franco decides at G1)",
+       "text": "the price on the board: $83.00, then a straight jump to the first trade, $111.50, no values in between (Franco, N0151)",
        "facts": [
         "F001",
         "F011"
