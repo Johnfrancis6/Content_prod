@@ -504,7 +504,10 @@
      "warm",
      "upbeat"
     ],
-    "status": "proposed"
+    "status": "sample_received",
+    "sample": "cast/CH41_sample.mp3",
+    "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
+    "licence_ref": "LIC-EL-0011"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH41); Franco validates it at G1 before animation.",
@@ -561,7 +564,10 @@
      "bright",
      "teen"
     ],
-    "status": "proposed"
+    "status": "sample_received",
+    "sample": "cast/CH43_sample.mp3",
+    "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
+    "licence_ref": "LIC-EL-0012"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH43); Franco validates it at G1 before animation.",
@@ -617,7 +623,10 @@
      "Category: Conversational",
      "brisk"
     ],
-    "status": "proposed"
+    "status": "sample_received",
+    "sample": "cast/CH44_sample.mp3",
+    "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
+    "licence_ref": "LIC-EL-0013"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH44); Franco validates it at G1 before animation.",

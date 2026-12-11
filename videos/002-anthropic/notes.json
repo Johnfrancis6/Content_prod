@@ -1736,5 +1736,17 @@
   "resolution": "applied in script v5 B01.01 show line; N0126 closed",
   "closed_by": "A2",
   "evidence": "script.md B01.01; hook lines unchanged: hook_sha256=09ef2547a6929c6f6e5e7f6044eca1199b4124689f274117405294a0c520ea4a"
+ },
+ {
+  "id": "N0152",
+  "stage": "04",
+  "author": "A4",
+  "to": "franco",
+  "target": "cast.json CH41, CH43, CH44",
+  "severity": "minor",
+  "problem": "Voice samples for CH41, CH43, CH44 received 2026-12-11 (Drive inbox/ → cast/CHnn_sample.mp3; files were named .mp3.mp3). Measured: CH41 16.7 s male, median F0 ≈ 111 Hz; CH43 16.3 s female, F0 ≈ 257 Hz; CH44 16.6 s female, F0 ≈ 221 Hz. All three say the 001 shop-clerk sentence (same as CH20), confirmed by transcription; ElevenLabs voice names not given.",
+  "effect": "Cloning works with any sentence as long as the transcript is exact (sample_text = CH20's). Not checked by ear here: the accents of the briefs (London, Midwest teen, light Glasgow), the ages, and that CH41 does not sound like a real tech executive (D-48).",
+  "suspected_cause": "Sample sentence reused from 001 on purpose (works for cloning).",
+  "status": "open"
  }
 ]

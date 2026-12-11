@@ -1005,6 +1005,42 @@
    "checked": "2026-12-11",
    "status": "ok",
    "notes": "used only to check a sample's transcript (card 05 tools: transcription to confirm the text); nothing it outputs is published; model licence taken from the upstream release, not re-read on the model card today"
+  },
+  {
+   "id": "LIC-EL-0011",
+   "item": "ElevenLabs voice sample: CH41 the colleague at the party (002-anthropic)",
+   "kind": "voice",
+   "source": "elevenlabs.io (voice name not yet given by Franco; identified by file, sha256 and Drive id)",
+   "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
+   "checked": "2026-12-11",
+   "status": "to_check",
+   "decision": "D-18",
+   "video": "002-anthropic",
+   "notes": "sample 16.7 s, mp3 44.1 kHz mono, sha256 fdce3e1df9cfed13…, Drive id 1HV6sAOXNAyF5QZbSDlestHgwLBWv8hmW; male (median F0 ≈ 111 Hz, measured); text = the 001 shop-clerk sentence (same as CH20), confirmed by transcription (faster-whisper base.en, LIC-FW-0001); accent and age not checked by ear here"
+  },
+  {
+   "id": "LIC-EL-0012",
+   "item": "ElevenLabs voice sample: CH43 the teenager (002-anthropic)",
+   "kind": "voice",
+   "source": "elevenlabs.io (voice name not yet given by Franco; identified by file, sha256 and Drive id)",
+   "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
+   "checked": "2026-12-11",
+   "status": "to_check",
+   "decision": "D-18",
+   "video": "002-anthropic",
+   "notes": "sample 16.3 s, mp3 44.1 kHz mono, sha256 bdbc3d7dcce565a3…, Drive id 1nymj-JGHDV0SvH8NmK3hRzlVIIEeAv79; female (median F0 ≈ 257 Hz, measured); text = the 001 shop-clerk sentence (same as CH20), confirmed by transcription (faster-whisper base.en, LIC-FW-0001); accent and age not checked by ear here"
+  },
+  {
+   "id": "LIC-EL-0013",
+   "item": "ElevenLabs voice sample: CH44 the small-business boss (002-anthropic)",
+   "kind": "voice",
+   "source": "elevenlabs.io (voice name not yet given by Franco; identified by file, sha256 and Drive id)",
+   "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
+   "checked": "2026-12-11",
+   "status": "to_check",
+   "decision": "D-18",
+   "video": "002-anthropic",
+   "notes": "sample 16.6 s, mp3 44.1 kHz mono, sha256 c6c6e8bfd021b016…, Drive id 17j06CC7r-gcX0RiPjKk8wxh230m5IIKa; female (median F0 ≈ 221 Hz, measured); text = the 001 shop-clerk sentence (same as CH20), confirmed by transcription (faster-whisper base.en, LIC-FW-0001); accent and age not checked by ear here"
   }
  ]
 }
