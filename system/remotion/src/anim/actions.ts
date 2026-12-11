@@ -173,7 +173,7 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
       case 'point': {
         const h = sideOf(st, a.hand);
         const d = a.d ?? 30;
-        clips.push({start: f, end: f + d, fin: MIN.in + 2, fout: MIN.out, layer: 'arms', pose: () => ({[h === 'L' ? 'pointL' : 'pointR']: a.at!, [shapeKey(h)]: 'point', lean: dir * 3} as Partial2)});
+        clips.push({start: f, end: f + d, fin: Math.max(a.amount ?? MIN.in + 2, MIN.in + 2), fout: Math.max(a.out ?? MIN.out, MIN.out), layer: 'arms', pose: () => ({[h === 'L' ? 'pointL' : 'pointR']: a.at!, [shapeKey(h)]: 'point', lean: dir * 3} as Partial2)});
         break;
       }
       case 'cross':
@@ -181,7 +181,7 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
         break;
       case 'chin': {
         const h = sideOf(st, a.hand);
-        clips.push({start: f, end: f + (a.d ?? 50), fin: MIN.in + 4, fout: MIN.out + 2, layer: 'arms', pose: () => ({[handKey(h)]: [h === 'R' ? -86 : 86, -112], [shapeKey(h)]: 'fist', tilt: (h === 'R' ? -1 : 1) * 3} as Partial2)});
+        clips.push({start: f, end: f + (a.d ?? 50), fin: Math.max(a.amount ?? MIN.in + 4, MIN.in + 4), fout: MIN.out + 2, layer: 'arms', pose: () => ({[handKey(h)]: [h === 'R' ? -86 : 86, -112], [shapeKey(h)]: 'fist', tilt: (h === 'R' ? -1 : 1) * 3} as Partial2)});
         break;
       }
       case 'shrug': {
@@ -197,7 +197,7 @@ export const buildClips = (init: CharState, actions: Action[]): {clips: Clip[]; 
         // palm up towards the listener
         const h = sideOf(st, a.hand);
         const d = atLeast(a.d, 32, 24);
-        clips.push({start: f, end: f + d, fin: MIN.in, fout: MIN.out, layer: 'arms', pose: (g) => ({[handKey(h)]: [dir * (86 + 3 * easeBack((g - f) / 16, 0.8)), 66], [shapeKey(h)]: 'open', lean: dir * 2} as Partial2)});
+        clips.push({start: f, end: f + d, fin: Math.max(a.amount ?? MIN.in, MIN.in), fout: MIN.out, layer: 'arms', pose: (g) => ({[handKey(h)]: [dir * (86 + 3 * easeBack((g - f) / 16, 0.8)), 66], [shapeKey(h)]: 'open', lean: dir * 2} as Partial2)});
         break;
       }
       case 'beat': {

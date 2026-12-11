@@ -17,7 +17,8 @@ const arg = (k: string, d: string) => {
 import proofShots from './proof_u4_shots.json';
 // --proof 1: 001's shots with the gate U4 re-cut of B04.01 (session 12)
 const PROOF = process.argv.includes('--proof') ? (proofShots as unknown as ReelV2Data['shots']) : [];
-const V2 = process.argv.includes('--v2') || process.argv.includes('--proof');
+// look v2 is the default for every video but 001 (StoryReel002 renders with v2: true)
+const V2 = process.argv.includes('--v2') || process.argv.includes('--proof') || (process.env.WD_VIDEO ?? '001-nvidia') !== '001-nvidia';
 const BASE = shotsData as unknown as ReelV2Data;
 const R = makeReel({...BASE, shots: [...BASE.shots.filter((x) => !PROOF.some((q) => q.scene === x.scene)), ...PROOF].sort((x, y) => x.start - y.start)}, voiceData as unknown as Voice & {frames: number});
 const FROM = parseFloat(arg('from', '0'));

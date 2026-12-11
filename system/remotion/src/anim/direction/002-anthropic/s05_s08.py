@@ -12,10 +12,26 @@ def sid(block):
     return "SH%s.%02d" % (block[1:], _n[block])
 
 
-def ins(block, start, end, a, b, why, scene=None, size="insert", move=None):
-    """a shot on a flat set (explicit camera): a = [cx, cy, zoom] at the start, b at the end"""
+SPLIT_S = 3.6  # an insert longer than this is cut in two (cutting rate ≈ 24 shots/min, L3c; block C session 4)
+
+
+def ins(block, start, end, a, b, why, scene=None, size="insert", move=None, split=True):
+    """a shot on a flat set (explicit camera): a = [cx, cy, zoom] at the start, b at the end.
+    Longer than SPLIT_S (inserts only): two shots on the same paper, the second a cut to a closer framing
+    (a pull-back to the whole page when the first is already tight); each half keeps the first's camera speed."""
+    t0, t1 = T(start), T(end)
+    if split and size == "insert" and t1 - t0 > SPLIT_S and move != "hold":
+        tm = t0 + (t1 - t0) * 0.5
+        m = [a[0] + (b[0] - a[0]) * 0.5, a[1] + (b[1] - a[1]) * 0.5, a[2] + (b[2] - a[2]) * 0.5]
+        ins(block, t0, tm, a, m, why, scene=scene, size=size, move=move, split=False)
+        tight = b[2] >= 1.3
+        k = (1.0 / b[2]) if tight else 1.22  # second framing: the whole page, or 22 % closer
+        c = [b[0] if not tight else 960, b[1] if not tight else 540, round(b[2] * k, 3)]
+        d = [c[0] + (b[0] - m[0]) * (0 if tight else 1), c[1] + (b[1] - m[1]) * (0 if tight else 1), round(c[2] + (b[2] - m[2]), 3)]
+        ins(block, tm, t1, c, d, why + " (closer)" if not tight else why + " (the whole page)", scene=scene, size=size, move=move, split=False)
+        return
     mv = move or ("hold" if a == b else "slow push-in" if b[2] > a[2] else "slow pull-back" if b[2] < a[2] else "slow pan")
-    shot(sid(block), block, start, end, size, cam(a, b, mv, why), [], scene=scene or block)
+    shot(sid(block), block, t0, t1, size, cam(a, b, mv, why), [], scene=scene or block)
 
 
 def fs(block, start, end, size, on, why, scene=None, move="push-in", **kw):
@@ -36,28 +52,32 @@ HOLD = 0.35  # a dialogue scene's last shot runs this far into the next block (h
 # B05.01 FS2 the party (Franco's scene): the colleague toasts the room (N0133), Dario silent at the edge
 E1 = T("B05.01:end") + HOLD
 scene("B05.01", "party", block="B05.01", recon=True, day=False, end=E1,
-      cast=[actor("CH41", "party 2020", 1180, -0.4, [A("reach", "B05.01+0.2", at=[1180, 330], d=110, hand="R", hold=True), A("face", "L05.01.01", set="raised", amount=0.4, d=60)]),
-            actor("CH31a", "CH31 desk staff", 880, 0.3, [A("nod", "L05.01.01+1.0", amount=5)], cast="CH31", silent=True),
+      cast=[actor("CH41", "party 2020", 1180, -0.4, [A("reach", "B05.01+0.2", at=[1180, 330], d=110, hand="R", hold=True, amount=40), A("face", "L05.01.01", set="raised", amount=0.4, d=60)]),
+            actor("CH31a", "CH31 desk staff", 940, 0.3, [A("nod", "L05.01.01+1.0", amount=5)], cast="CH31", silent=True),
             actor("CH31b", "CH31 floor staff", 1480, -0.5, [A("nod", "L05.01.01+1.4", amount=5)], cast="CH31", silent=True),
             actor("CH20", "adult 2016–2026", 330, 0.5, [A("look-down", "L05.01.01+1.6", d=90)], silent=True)])
-fs("B05.01", "B05.01", "L05.01.01+1.8", "wide", ["CH41", "CH31a", "CH31b"], "a party at night; the toast to the room")
+fs("B05.01", "B05.01", "L05.01.01+1.8", "wide", ["CH41", "CH31a", "CH31b", "CH20"], "a party at night; the toast to the room")
 fs("B05.01", "L05.01.01+1.8", E1, "medium", ["CH20"], "Dario apart, silent: hold on him")
 
 # B05.02 December 2020: the corridor, boxes; OpenAI's own note on the file (F102, F103, F063)
 E2 = T("B05.02:end")
 scene("B05.02", "corridor", block="B05.02", start=E1, recon=True,
       cast=[actor("CH20", "adult 2016–2026", 420, 0.6, [A("carry", "B05.02", d=330, hold=True), A("walk", "B05.02+0.4", to=1100, tw=0.5)], silent=True),
-            actor("CH21", "2020–2021", 160, 0.6, [A("walk", "L05.02.02", to=820, tw=0.5)], silent=True),
-            actor("CH30a", "CH30 co-founder A", 100, 0.6, [A("walk", "L05.02.02+0.4", to=560, tw=0.5)], cast="CH30", silent=True),
-            actor("CH30b", "CH30 co-founder B", 0, 0.6, [A("walk", "L05.02.02+0.8", to=340, tw=0.5)], cast="CH30", silent=True)],
+            actor("CH21", "2020–2021", 160, 0.6, [A("walk", "L05.02.02", to=640, tw=0.5)], silent=True)],
       items=[{"kind": "card", "text": "December 2020", "t0": E1 + 0.2, "t1": T("L05.02.02"), "y": 120}])
+# the others: a second staging of the same corridor from the wide on (no one crosses a frame edge on camera)
+scene("B05.02c", "corridor", block="B05.02", recon=True,
+      cast=[actor("CH20", "adult 2016–2026", 1100, 0.6, [A("carry", "B05.02", d=330, hold=True)], silent=True),
+            actor("CH21", "2020–2021", 640, 0.6, [], silent=True),
+            actor("CH30a", "CH30 co-founder A", 420, 0.6, [A("walk", "L05.02.02+2.4", to=540, tw=0.5)], cast="CH30", silent=True),
+            actor("CH30b", "CH30 co-founder B", 220, 0.6, [A("walk", "L05.02.02+2.6", to=330, tw=0.5)], cast="CH30", silent=True)])
 desk("B05.02b", "B05.02", [paper("doc", "L05.02.01+2.2", 960, 540, w=980, h=600, title="OpenAI · company update, 29 Dec 2020", rows=6, hl={"row": 1, "t": T("L05.02.01+2.8")},
                                   quote="Dario Amodei, VP of Research, is leaving OpenAI after nearly five years with the company.", source="OpenAI (F103)", qt="L05.02.01+2.6")], file=True)
 fs("B05.02", E1, "L05.02.01+2.4", "wide", ["CH20"], "December 2020: he walks out with a box")
 ins("B05.02", "L05.02.01+2.4", "L05.02.02", [960, 540, 1.0], [960, 560, 1.1], "OpenAI's own note: VP of research leaves", scene="B05.02b")
 fs("B05.02", "L05.02.02", "L05.02.02+2.4", "two-shot", ["CH20", "CH21"], "his sister Daniela follows")
-fs("B05.02", "L05.02.02+2.4", "L05.02.03", "wide", ["CH20", "CH21", "CH30a", "CH30b"], "a handful of others, unnamed silhouettes", move="pull-back")
-fs("B05.02", "L05.02.03", E2, "medium", ["CH20"], "why they left depends on who tells it", move="hold")
+fs("B05.02", "L05.02.02+2.4", "L05.02.03", "wide", ["CH20", "CH21", "CH30a", "CH30b"], "a handful of others, unnamed silhouettes", move="pull-back", scene="B05.02c")
+fs("B05.02", "L05.02.03", E2, "medium", ["CH20"], "why they left depends on who tells it", move="hold", scene="B05.02c")
 
 # B05.03 the founders' account (recon card from the block: Fortune 2023, F065): Dario's words as a memory
 E3 = T("B05.03:end") + HOLD
@@ -77,25 +97,32 @@ ins("B05.04", "L05.04.01+2.0", "B05.04:end", [960, 700, 1.35], [960, 700, 1.42],
 
 # B05.05 chairs in the park: January 2021, seven co-founders, the name from a list (F059, F107, F106, F108)
 scene("B05.05", "park", block="B05.05", recon=True, day=True,
-      cast=[actor("CH20", "adult 2016–2026", 640, 0.3, [], silent=True, seated=True, seat=118),
-            actor("CH21", "2020–2021", 1160, -0.3, [], silent=True, seated=True, seat=118),
-            actor("CH30a", "CH30 co-founder A", 300, 0.4, [], cast="CH30", silent=True, seated=True, seat=118),
-            actor("CH30b", "CH30 co-founder B", 900, 0.1, [A("nod", "L05.05.03+2.0", amount=5)], cast="CH30", silent=True, seated=True, seat=118),
-            actor("CH30c", "CH30 co-founder C", 1500, -0.4, [], cast="CH30", silent=True, seated=True, seat=118)],
+      cast=[actor("CH20", "adult 2016–2026", 720, 0.3, [], silent=True, seated=True, seat=118),
+            actor("CH21", "2020–2021", 1000, -0.3, [], silent=True, seated=True, seat=118),
+            actor("CH30a", "CH30 co-founder A", 400, 0.4, [], cast="CH30", silent=True, seated=True, seat=118),
+            actor("CH30b", "CH30 co-founder B", 1340, -0.2, [A("nod", "L05.05.03+2.0", amount=5)], cast="CH30", silent=True, seated=True, seat=118),
+            actor("CH30c", "CH30 co-founder C", 1640, -0.4, [], cast="CH30", silent=True, seated=True, seat=118)],
       items=[{"kind": "card", "text": "January 2021", "t0": T("B05.05") + 0.2, "t1": T("L05.05.02"), "y": 120}])
+# tight shots of the circle: a staging with only the people in the shot (neighbours sit out of frame, never half in)
+scene("B05.05t", "park", block="B05.05", recon=True, day=True,
+      cast=[actor("CH20", "adult 2016–2026", 720, 0.3, [], silent=True, seated=True, seat=118),
+            actor("CH21", "2020–2021", 1000, -0.3, [], silent=True, seated=True, seat=118)])
+scene("B05.05u", "park", block="B05.05", recon=True, day=True,
+      cast=[actor("CH21", "2020–2021", 1000, -0.3, [], silent=True, seated=True, seat=118),
+            actor("CH30b", "CH30 co-founder B", 1340, -0.2, [A("nod", "L05.05.03+2.0", amount=5)], cast="CH30", silent=True, seated=True, seat=118)])
 desk("B05.05b", "B05.05", [paper("list", "L05.05.02", 960, 520, w=760, h=520, items=["—————", "————————", "Anthropic", "——————", "—————————", "————", "———————", "——————"], circle=2, tCircle="L05.05.02+1.6"),
                            paper("note", "L05.05.02+2.8", 1380, 860, w=560, h=150, font=40, lines=[{"text": "human-centred · domain free"}], rot=3)], file=True)
 desk("B05.05c", "B05.05", [paper("note", "L05.05.04", 960, 520, w=1100, h=520, font=50, lines=[{"text": "1. build leading models"}, {"text": "2. safe practices others follow", "t": T("L05.05.04+2.2")}, {"text": "3. publish what we learn", "t": T("L05.05.04+4.6")}])], file=True)
 fs("B05.05", "B05.05", "L05.05.01+2.0", "wide", ["CH20", "CH21", "CH30a", "CH30b", "CH30c"], "January 2021: seven co-founders, a circle of folding chairs", move="pull-back")
-fs("B05.05", "L05.05.01+2.0", "L05.05.02", "two-shot", ["CH20", "CH21"], "Dario and Daniela, side by side")
+fs("B05.05", "L05.05.01+2.0", "L05.05.02", "two-shot", ["CH20", "CH21"], "Dario and Daniela, side by side", move="hold", scene="B05.05t")
 ins("B05.05", "L05.05.02", "L05.05.02+2.4", [960, 520, 1.0], [960, 500, 1.1], "a list of names, one circled (the other names are not documented: blank lines)", scene="B05.05b")
 ins("B05.05", "L05.05.02+2.4", "L05.05.03", [1100, 640, 1.2], [1180, 700, 1.3], "human-centred, and the domain was free", scene="B05.05b")
 fs("B05.05", "L05.05.03", "L05.05.03+3.2", "wide", ["CH20", "CH21", "CH30a", "CH30b", "CH30c"], "during Covid: lunch in the park every week")
-fs("B05.05", "L05.05.03+3.2", "L05.05.04", "close-up", ["CH30b"], "they brought their own chairs")
+fs("B05.05", "L05.05.03+3.2", "L05.05.04", "close-up", ["CH30b"], "they brought their own chairs", scene="B05.05u")
 ins("B05.05", "L05.05.04", "L05.05.04+3.4", [960, 520, 1.0], [960, 480, 1.08], "the plan, written down: build, be careful, publish", scene="B05.05c")
 ins("B05.05", "L05.05.04+3.4", "L05.05.05", [960, 600, 1.2], [960, 640, 1.26], "publish what they learned", scene="B05.05c")
 fs("B05.05", "L05.05.05", "L05.05.05+2.2", "wide", ["CH20", "CH21", "CH30a", "CH30b", "CH30c"], "a lab with no product", move="hold")
-fs("B05.05", "L05.05.05+2.2", "B05.05:end", "two-shot", ["CH20", "CH30b"], "who would pay for that?")
+fs("B05.05", "L05.05.05+2.2", "B05.05:end", "two-shot", ["CH21", "CH30b"], "who would pay for that?", scene="B05.05u")
 
 # B05.06 where the story stops (F138): a card pinned to a chair; B05.07 the empty park (silence)
 scene("B05.06", "park", block="B05.06", day=True, pinned=True, chairs=7,
@@ -172,8 +199,8 @@ desk("B08.01", "B08.01", [paper("screen", "B08.01+0.1", 960, 500, w=1200, h=720,
 desk("B08.01b", "B08.01", [paper("note", "L08.01.04", 960, 520, w=1100, h=480, font=60, lines=[{"text": "+ tools"}, {"text": "+ memory", "t": T("L08.01.04+0.8")}, {"text": "+ extended thinking", "t": T("L08.01.04+1.8")}, {"text": "(the company's account)", "t": T("L08.01.04+4.0")}])], file=True)
 desk("B08.01c", "B08.01", [paper("screen", "L08.01.05", 960, 520, w=1200, h=700, mode="terminal", lines=[{"text": "_", "t": T("L08.01.05+1.5")}])])
 ins("B08.01", "B08.01", "L08.01.02", [960, 520, 1.0], [960, 500, 1.06], "October 2024: a new skill in public beta")
-ins("B08.01", "L08.01.02", "L08.01.02+2.2", [960, 500, 1.06], [860, 420, 1.3], "look at a screen, move a cursor")
-ins("B08.01", "L08.01.02+2.2", "L08.01.03", [860, 420, 1.3], [960, 520, 1.12], "click and type: the form fills itself")
+ins("B08.01", "L08.01.02", "L08.01.02+2.2", [960, 500, 1.06], [860, 420, 1.23], "look at a screen, move a cursor")
+ins("B08.01", "L08.01.02+2.2", "L08.01.03", [860, 420, 1.23], [960, 520, 1.12], "click and type: the form fills itself")
 ins("B08.01", "L08.01.03", "L08.01.04", [1280, 780, 1.5], [1300, 790, 1.56], "the company itself: still experimental")
 ins("B08.01", "L08.01.04", "L08.01.04+3.6", [960, 520, 1.0], [960, 500, 1.06], "tools, memory, extended thinking", scene="B08.01b")
 ins("B08.01", "L08.01.04+3.6", "L08.01.05", [960, 600, 1.2], [960, 640, 1.26], "the pieces that let a model work on its own, by its account", scene="B08.01b")

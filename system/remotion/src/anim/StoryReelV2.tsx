@@ -11,7 +11,7 @@ import {Figure, HANDS_V3, LIGHT_DAY, LIGHT_LAMP} from './Figure';
 import {CAST as CAST001} from '../cast/nvidia001';
 import {CAST002} from '../cast/anthropic002';
 import {solve, P2, clamp, ease, easeInOut, lerp} from './rig';
-import {REEL, reconBoxOf, belowCard, makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
+import {REEL, lookOptOf, dayOf, reconBoxOf, belowCard, makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
 import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
@@ -89,8 +89,8 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
   const block = blockOf(sc.block);
   // 002 (colour_script option 1, N0154): Print (C) for the life, Lamp (A) for the desk (S01, S12, S13; a scene may say look: 'A')
   const is002 = REEL.video === '002-anthropic';
-  const lookOpt = is002 ? ((sc as any).look ?? (['S01', 'S12', 'S13'].includes(block.section) ? 'A' : 'C')) : 'AB';
-  const day = is002 ? (sc as any).day ?? lookOpt === 'C' : !!block.palette.day; // 002: Print reads as daylight paper
+  const lookOpt = lookOptOf(sc, block.section);
+  const day = dayOf(sc, block); // 002: Print reads as daylight paper
   const style: Style = lookStyle(lookOpt, {...block.palette, day}, REEL.moneyColour, v2 || is002);
   const lamp0 = R.lampAt(sc, t);
   const lamp = lamp0 > 0 ? LK.lampMin + (1 - LK.lampMin) * lamp0 : 0;

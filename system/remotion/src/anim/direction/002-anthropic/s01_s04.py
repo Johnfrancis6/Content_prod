@@ -53,7 +53,7 @@ fshot("SH02.02.02", "B02.02", "L02.02.01:wrong", T("B02.02:end") + 0.35, "close-
 
 # B02.03 school door, hand up, the equation on the board; the teacher turns (CH40), pupils CH31 walk in
 scene("B02.03", "classroom", block="B02.03", start=T("B02.03") + 0.35, equation={"text": "E = mc²   ∫ F·dx", "t": T("L02.03.01:physics") - 0.6}, doorOpen=1,
-      cast=[actor("CH20", "boy 1990s", 360, 0.6, [A("walk", "B02.03+0.2", to=820, tw=0.4), A("reach", "L02.03.01:math", at=[900, 420], d=170, hand="R")], silent=True),
+      cast=[actor("CH20", "boy 1990s", 360, 0.6, [A("walk", "B02.03+0.2", to=820, tw=0.4), A("reach", "L02.03.01:math", at=[900, 420], d=170, hand="R", amount=64)], silent=True),
             actor("CH40", "CH40 teacher", 1340, -0.6, [A("face", "L02.03.01:physics", set="raised", amount=0.4, d=60), A("nod", "B02.03:end-0.8", amount=6)]),
             actor("CH31a", "CH31 floor staff", 160, 0.6, [A("walk", "B02.03", to=520, tw=0.5)], cast="CH31", scale=S * 0.86, silent=True)])
 fshot("SH02.03.01", "B02.03", T("B02.03") + 0.35, "L02.03.01:math", "wide", ["CH20", "CH40"], move="push-in", why="the boy walks in; the board waits")
@@ -85,7 +85,7 @@ scene("B03.03", "familytable", block="B03.03", noParents=True, lamp="low", start
 shot("SH03.03.01", "B03.03", T("B03.03") + 0.35, "B03.03:end", "close-up", cam([760, 640, 1.6], [760, 640, 1.66], "hold", "the tools put away: hold on the silence"), [], scene="B03.03")
 
 scene("B03.04", "lab", block="B03.04",
-      cast=[actor("CH20", "Princeton 2006", 1260, -0.5, [A("point", "L03.04.02:proteins", at=[1040, 400], hand="R", d=130), A("chin", "L03.04.03", d=90)], silent=True)],
+      cast=[actor("CH20", "Princeton 2006", 1260, -0.5, [A("point", "L03.04.02:proteins", at=[1040, 400], hand="R", d=130, amount=24, out=26), A("chin", "L03.04.03", d=90, amount=24)], silent=True)],
       items=[{"kind": "filecards", "cards": [{"text": "PhD, biophysics, Princeton", "t0": T("L03.04.01:doctorate") - 0.3, "t1": T("L03.04.01:postdoc") - 0.2},
                                              {"text": "postdoc, Stanford School of Medicine", "t0": T("L03.04.01:postdoc") - 0.2, "t1": T("L03.04.02")}]}])
 fshot("SH03.04.01", "B03.04", "B03.04", "L03.04.02", "wide", ["CH20"], move="push-in", why="a medical-school lab")

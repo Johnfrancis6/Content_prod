@@ -27,8 +27,7 @@ fs("B09.01", "L09.01.05+2.6", "B09.01:end", "close-up", ["CH22"], "the side proj
 E92 = T("B09.02:end") + HOLD
 scene("B09.02", "flat", block="B09.02", recon=True, day=False, lamp="low", screen="green", screenT=T("L09.02.02") - 0.2, end=E92,
       cast=[actor("CH02", "2017 miner", 760, 0.4, [A("lean", "L09.02.01", amount=6, d=60), A("face", "L09.02.02", set="raised", amount=0.5, d=60), A("chin", "L09.02.03", d=90)], seated=True, seat=118)])
-fs("B09.02", "B09.02", "L09.02.01+1.8", "wide", ["CH02"], "a developer's flat at night, one lamp, a terminal")
-fs("B09.02", "L09.02.01+1.8", "L09.02.02", "medium", ["CH02"], "find the bug I've been chasing all week")
+fs("B09.02", "B09.02", "L09.02.02", "medium", ["CH02"], "a developer's flat at night, one lamp, a terminal: find the bug I've been chasing all week", move="pull-back")
 fs("B09.02", "L09.02.02", "L09.02.03", "close-up", ["CH02"], "the test turns green: his face")
 fs("B09.02", "L09.02.03", E92, "medium", ["CH02"], "now I have to check the test: hold", move="hold")
 
@@ -88,7 +87,7 @@ ins("B10.01", "L10.01.09+2.0", "B10.01:end", [960, 540, 1.0], [960, 540, 0.96], 
 # B10.02 the desk (fictional banker CH11 and investor CH03, recon card): close-up on the investor at "That's a queue"
 E102 = T("B10.02:end") + HOLD
 scene("B10.02", "ipodesk", block="B10.02", recon=True, day=False, lamp="low", end=E102,
-      cast=[actor("CH11", "2022", 1120, -0.4, [A("open", "L10.02.02", hand="R", d=60), A("point", "L10.02.04", at=[1500, 420], hand="R", d=60)], seated=True, seat=118),
+      cast=[actor("CH11", "2022", 1120, -0.4, [A("open", "L10.02.02", hand="R", d=60), A("point", "L10.02.04", at=[1500, 420], hand="R", d=60, amount=20, out=24)], seated=True, seat=118),
             actor("CH03", "1995–1999", 560, 0.5, [A("cross", "L10.02.01+1.0", d=120), A("shake", "L10.02.03", d=40)])])
 fs("B10.02", "B10.02", "L10.02.01+3.2", "wide", ["CH03", "CH11"], "the IPO desk at night; the investor wants an explanation")
 fs("B10.02", "L10.02.01+3.2", "L10.02.02", "close-up", ["CH03"], "a company that was sitting in a park")
@@ -244,7 +243,7 @@ scene("B13.03", "park", block="B13.03", recon=True, day=True, names=[{"text": "D
             actor("CH30c", "CH30 co-founder C", 1680, -0.4, [], cast="CH30", silent=True, seated=True, seat=118)])
 desk("B13.03b", "B13.03", [paper("note", "L13.03.02", 960, 520, w=1400, h=400, font=46, lines=[{"text": "founders' share: 50.1 % of the general vote"}, {"text": "a trust elects most of the board", "t": T("L13.03.02+1.6")}])], file=True)
 fs("B13.03", "B13.03", "L13.03.01+3.4", "wide", ["CH20", "CH21", "CH22", "CH30a", "CH30b", "CH30c"], "who is behind it: the park again", move="pull-back")
-fs("B13.03", "L13.03.01+3.4", "L13.03.02", "two-shot", ["CH20", "CH21"], "not one man: seven co-founders, names on cards")
+fs("B13.03", "L13.03.01+3.4", "L13.03.02", "two-shot", ["CH20", "CH21"], "not one man: seven co-founders, names on cards", move="hold")
 ins("B13.03", "L13.03.02", "B13.03:end", [960, 520, 1.1], [960, 520, 1.16], "and who controls it, on screen only", scene="B13.03b")
 
 # B13.04 what no document says (CH03, fictional investor; recon card)

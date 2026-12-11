@@ -7,6 +7,12 @@ import factsJson from '@video/facts.json';
 import type {ReelData} from '../reel/StoryReel';
 // the selected video's reel data (WD_VIDEO, video_alias.mjs; default 001-nvidia)
 export const REEL = reelJson as unknown as ReelData;
+// 002 (colour_script option 1, N0154): Print (C) for the life, Lamp (A) for the desk (S01, S12, S13; a scene may say look: 'A').
+// One rule for the renderer, the light and check_reel: a Print scene reads as daylight paper unless it says day: false.
+export const lookOptOf = (sc: any, section: string): string =>
+  REEL.video === '002-anthropic' ? sc.look ?? (['S01', 'S12', 'S13'].includes(section) ? 'A' : 'C') : 'AB';
+export const dayOf = (sc: any, block: {section: string; palette: {day?: boolean}}): boolean =>
+  REEL.video === '002-anthropic' ? sc.day ?? lookOptOf(sc, block.section) === 'C' : !!block.palette.day;
 import {makeActor, poseOf, Actor, Voice, currentLine, ActorSpec} from './actor';
 import {solve, evaluate, standPose, P2, clamp, ease, lerp, Joints, Pose} from './rig';
 import {Furniture} from './Sets2';
@@ -211,10 +217,10 @@ export const makeReel = (DATA: ReelV2Data, VOICE: Voice & {frames: number}) => {
 
   // the light at time t in a scene, continuous with the previous scene when it is the same place
   const lampAt = (sc: Scene, t: number): number => {
-    const day = !!blockOf(sc.block).palette.day;
+    const day = dayOf(sc, blockOf(sc.block));
     const i = DATA.scenes.indexOf(sc);
     const before = DATA.scenes.filter((s, k) => k < i && s.end <= sc.start + 0.01).sort((p, q) => q.end - p.end)[0];
-    const from = before && before.set === sc.set && Math.abs(before.end - sc.start) < 0.05 ? lampLevel(before, before.end, !!blockOf(before.block).palette.day) : undefined;
+    const from = before && before.set === sc.set && Math.abs(before.end - sc.start) < 0.05 ? lampLevel(before, before.end, dayOf(before, blockOf(before.block))) : undefined;
     return lampLevel(sc, t, day, from);
   };
   return {DATA, VOICE, X0, fr, ACTORS, sceneOf, shotAt, poseScene, camAt, frameFor, lampAt};
