@@ -165,7 +165,9 @@ def add_source(video, url, kind, title, publisher, accessed, read_in_full=True, 
     doc = load_facts(video)
     if sid is None:
         same = [s for s in doc["sources"] if s.get("url") == url]
-        sid = same[0]["id"] if same else f"SRC{len(doc['sources']) + 1:02d}"
+        nums = [int(m.group(1)) for s in doc["sources"] if (m := re.fullmatch(r"SRC(\d+)", s.get("id", "")))]
+        # next free number after the highest (ids can have gaps: count + 1 could reuse an existing id)
+        sid = same[0]["id"] if same else f"SRC{max(nums, default=0) + 1:02d}"
     if local_file:
         data, ctype = Path(local_file).read_bytes(), None
         ext = Path(local_file).suffix.lower() or ".bin"

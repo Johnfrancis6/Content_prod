@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 3,
+ "version": 4,
  "sources": [
   {
    "id": "SRC01",
@@ -154,6 +154,237 @@
    "accessed": "2026-12-10",
    "file": "sources/SRC15_following_anthropic_openai_files_confide.html",
    "sha256": "d567669ffbeea60c57c8879ad632a43f77070b5628ff8a65c3731c5f72435ea4",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC16",
+   "kind": "press",
+   "title": "The Making of Dario Amodei",
+   "publisher": "Big Technology (Alex Kantrowitz)",
+   "url": "https://www.bigtechnology.com/p/the-making-of-dario-amodei",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC16_the_making_of_dario_amodei.html",
+   "sha256": "976c54483b19ac1c5186a4809041953ed3ce9bf83aa20557ac7d1145540f8480",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC17",
+   "kind": "primary",
+   "title": "Organizational update (OpenAI, 29 Dec 2020)",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/organizational-update/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC17_organizational_update_openai_29_dec_2020.html",
+   "sha256": "235f2af8e64e85b6446fa2a413378d30160addbba8b144fa8d21e450aaa24581",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC18",
+   "kind": "primary",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "publisher": "arXiv (Anthropic)",
+   "url": "https://arxiv.org/abs/2212.08073",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC18_constitutional_ai_harmlessness_from_ai_f.html",
+   "sha256": "30adee383cf5513bea6204a435c878f11c6ea4ece3b0d9affb2c74a2b9cdd8f7",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC19",
+   "kind": "primary",
+   "title": "Introducing the next generation of Claude",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/claude-3-family",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC19_introducing_the_next_generation_of_claud.html",
+   "sha256": "597810510547471801cd5b6cd485a16bf5fdb48c44b08df2b1b5e1f1beb4646a",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC20",
+   "kind": "primary",
+   "title": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC20_introducing_computer_use_a_new_claude_3_.html",
+   "sha256": "852c12d255277be16432766f822a0c0a4a17dcc95aa55a251891b8b6751e1979",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC21",
+   "kind": "primary",
+   "title": "Introducing Claude",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/introducing-claude",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC21_introducing_claude.html",
+   "sha256": "b229802b43cd7d11917c76a49851a54c4f2edb29fcaca0ab0f380a288cfaa5dc",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC22",
+   "kind": "other",
+   "title": "Dario Amodei (Hertz Fellow profile)",
+   "publisher": "Fannie and John Hertz Foundation",
+   "url": "https://www.hertzfoundation.org/people/dario-amodei/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC22_dario_amodei_hertz_fellow_profile.html",
+   "sha256": "bea3cb9e834bd7733a811cde103ff0e3aebdda1c54908eaf49e6b1107a0fbd6b",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC23",
+   "kind": "press",
+   "title": "Anthropic shares rise 9.3% to record high of $122.18 after IPO slump",
+   "publisher": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-shares-record-high-after-ipo-slump/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC23_anthropic_shares_rise_9_3_to_record_high.html",
+   "sha256": "540c1b4768681021081b24d186229de0925d89635c6067aef7375ae1c9d8df67",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC24",
+   "kind": "press",
+   "title": "Anthropic Stock Is Up 40% Since Its IPO",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/08/anthropic-stock-up-40-since-ipo-what-happens-next/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC24_anthropic_stock_is_up_40_since_its_ipo.html",
+   "sha256": "59abcdf9e9e60d7908c0cd5654d9f1755644772dc25facf6f278ff6a90075c5b",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC25",
+   "kind": "press",
+   "title": "Boris Cherny, creator of Claude Code",
+   "publisher": "The Developing Dev",
+   "url": "https://www.developing.dev/p/boris-cherny-creator-of-claude-code",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC25_boris_cherny_creator_of_claude_code.html",
+   "sha256": "63507fb51af3434afd65383d02f0e8dcd4b851d4fe5d6df4097d44dd187657f6",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC26",
+   "kind": "press",
+   "title": "Building Claude Code with Boris Cherny",
+   "publisher": "The Pragmatic Engineer",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-claude-code-with-boris-cherny",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC26_building_claude_code_with_boris_cherny.html",
+   "sha256": "df7d4c807df4c673427d05325d67a09954d4e3adacae1108696a0f02dcaa01d1",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC27",
+   "kind": "press",
+   "title": "The Decadelong Feud Shaping the Future of AI",
+   "publisher": "The Wall Street Journal (via To Vima)",
+   "url": "https://www.tovima.com/wsj/the-decadelong-feud-shaping-the-future-of-ai/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC27_the_decadelong_feud_shaping_the_future_o.html",
+   "sha256": "43a3137796dbdf165d3d68c52940e7056a6fabc3a54a1f356fb29bcb1863a263",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC28",
+   "kind": "press",
+   "title": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+   "publisher": "Latent Space",
+   "url": "https://www.latent.space/p/claude-code",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC28_claude_code_anthropic_s_agent_in_your_te.html",
+   "sha256": "b2ef1b6da7c0f0df81848c90e504836046d9428b54b9f72385a21787143e22b8",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC29",
+   "kind": "press",
+   "title": "AI coding agent adoption in 2026",
+   "publisher": "JetBrains Research",
+   "url": "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC29_ai_coding_agent_adoption_in_2026.html",
+   "sha256": "b9a4c1f15f0d0f5b85c715703e0e6330724cfcdb20a55481257ecfc8b228409a",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC30",
+   "kind": "press",
+   "title": "Economists hyperventilating over AI bubble",
+   "publisher": "Futurism",
+   "url": "https://futurism.com/future-society/economists-hyperventilating-ai-bubble",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC30_economists_hyperventilating_over_ai_bubb.html",
+   "sha256": "e1ba8a2b6ad6d18659827905ad148a26a5bc87594435a645e525d2b8533f3265",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC31",
+   "kind": "press",
+   "title": "Anthropic IPO, OpenAI valuation and the AI bubble",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/06/02/anthropic-ipo-openai-valuation-ai-bubble/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC31_anthropic_ipo_openai_valuation_and_the_a.html",
+   "sha256": "a7dbfd7e7dad44891f530f9d8ccda678e99d9020acce7efa00809bba8a6be534",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC32",
+   "kind": "press",
+   "title": "The AI bubble question: is Anthropic justified at $1tn?",
+   "publisher": "The Irish Times",
+   "url": "https://www.irishtimes.com/your-money/2026/06/13/the-ai-bubble-question-is-anthropic-justified-at-1tn/",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC32_the_ai_bubble_question_is_anthropic_just.html",
+   "sha256": "541d319cca4670df62e25516e35afd2213eb2019882a106aed4fc14fd866fa70",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC33",
+   "kind": "press",
+   "title": "Hegseth declares Anthropic a supply chain risk to national security",
+   "publisher": "Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/hegseth-declares-anthropic-supply-chain-000300350.html",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC33_hegseth_declares_anthropic_a_supply_chai.html",
+   "sha256": "94f28b1cabdcef38594a2535aa52dc2b970bee2ec9e538ca81ecea66ac2eb793",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC34",
+   "kind": "press",
+   "title": "Anthropic Seeks Full Appeals Court Review of Pentagon Ban",
+   "publisher": "BankInfoSecurity (ISMG)",
+   "url": "https://www.bankinfosecurity.com/anthropic-seeks-full-appeals-court-review-pentagon-ban-a-33105",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC34_anthropic_seeks_full_appeals_court_revie.html",
+   "sha256": "4e769f0f4deacdf6823164fb569f4ea923f4f823cca177494f45d990398b7028",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC35",
+   "kind": "press",
+   "title": "New AI tool hammered software stocks this week",
+   "publisher": "ABC News (Good Morning America)",
+   "url": "https://www.goodmorningamerica.com/news/story/new-ai-tool-hammered-software-stocks-week-129845251",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC35_new_ai_tool_hammered_software_stocks_thi.html",
+   "sha256": "9dce726345331af9155429f55faa98e795d6910a2b8f58ba94b78dd2f20ca550",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC36",
+   "kind": "press",
+   "title": "Why Anthropic sent software stocks into freefall",
+   "publisher": "ITPro",
+   "url": "https://www.itpro.com/technology/artificial-intelligence/why-anthropic-sent-software-stocks-into-freefall",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC36_why_anthropic_sent_software_stocks_into_.html",
+   "sha256": "b595f682793b230163ac2e885271226ae96393879e69c1ce4220210651a30021",
    "read_in_full": true
   }
  ],
@@ -1499,10 +1730,1049 @@
    "wording": "an appeals court upheld one of the two designations",
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F083",
+   "type": "fact",
+   "claim": "Dario Amodei was born in San Francisco in 1983 to a Jewish mother and an Italian father",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "Born in San Francisco in 1983 to a Jewish mother and an Italian father",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 23 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F084",
+   "type": "fact",
+   "claim": "His mother Elena Engel ran renovation and construction projects for libraries in Berkeley and San Francisco",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "His mother Elena Engel ran renovation and construction projects for libraries in Berkeley and San Francisco",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 24 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F085",
+   "type": "fact",
+   "claim": "His father Riccardo Amodei was a trained leathersmith",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "His father Riccardo Amodei was a trained leathersmith",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 24 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F086",
+   "type": "opinion",
+   "claim": "Dario Amodei on his parents: they gave him a sense of right and wrong",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "They gave me a sense of right and wrong and what was important in the world",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 24 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Amodei has said of his parents",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F087",
+   "type": "fact",
+   "claim": "As a teenager he was interested almost entirely in math and physics; the dot-com boom barely registered",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "he was interested almost entirely in math and physics",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 23 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F088",
+   "type": "fact",
+   "claim": "He began his undergraduate years at Caltech (BS in Physics later from Stanford, F062)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "That sense of responsibility showed up in Amodei’s undergrad years at Caltech",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 25 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F089",
+   "type": "fact",
+   "claim": "His Princeton graduate thesis studied the collective behaviour of neural circuits (Biophysics, Physics)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-11",
+   "quote": "Network-Scale Electrophysiology: Measuring and Understanding the Collective Behavior of Neural Circuits",
+   "source": "SRC22",
+   "locator": "Graduate Thesis, paragraph 22 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F090",
+   "type": "fact",
+   "claim": "His father Riccardo died in 2006 after a long illness (Big Technology: 'a rare illness')",
+   "value": null,
+   "unit": null,
+   "as_of": "2006",
+   "quote": "His father Riccardo, who’d long fought a rare illness, lost the battle in 2006.",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 26 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Big Technology reports that his father died in 2006 after a long illness",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F091",
+   "type": "fact",
+   "claim": "After his father's death he shifted his Princeton graduate studies from theoretical physics to biology",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "he shifted his graduate studies at Princeton from theoretical physics to biology to address human illness and biological problems",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 26 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F092",
+   "type": "fact",
+   "claim": "Within four years of the father's death, a breakthrough turned the illness from 50% fatal to 95% curable (Big Technology's account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "within four years, a new breakthrough turned the illness from something that was 50% fatal to 95% curable",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 27 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Big Technology reports that within four years a new treatment made the illness 95% curable",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F093",
+   "type": "opinion",
+   "claim": "Dario Amodei on the cure that came after his father's death: it saved many lives but could have saved even more",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "There was someone who worked on the cure to this disease, that managed to cure it, and save a bunch of people's lives,” Amodei says, “but could have saved even more.",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 27 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Amodei told Big Technology",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F094",
+   "type": "opinion",
+   "claim": "Dario Amodei: his father died because of cures that could have happened a few years earlier; he understands the benefit of the technology",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "my father died because of cures that could have happened a few years [earlier]. I understand the benefit of this technology.",
+   "source": "SRC16",
+   "locator": "A Curable Illness, after page 36, paragraph 30 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Amodei told Big Technology",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F095",
+   "type": "fact",
+   "claim": "At Princeton he began studying the retina to decode human biology",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "Amodei began his quest to decode human biology by studying the retina",
+   "source": "SRC16",
+   "locator": "AI Emerges As The Solution, after page 36, paragraph 32 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F096",
+   "type": "fact",
+   "claim": "Stanford postdoc: studied proteins in and around tumours to detect metastatic cancer cells",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "studying proteins in and around tumors to detect metastatic cancer cells",
+   "source": "SRC16",
+   "locator": "AI Emerges As The Solution, after page 36, paragraph 38 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F097",
+   "type": "fact",
+   "claim": "OpenAI gave Amodei the leadership of the GPT-3 project and 50-60% of the company's compute (Big Technology's account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "OpenAI still entrusted Amodei with the leadership of the GPT-3 project, handing him 50-60% of the entire company’s compute",
+   "source": "SRC16",
+   "locator": "AI Scaling Laws Emerge, after page 36, paragraph 54 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Big Technology reports",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F098",
+   "type": "fact",
+   "claim": "At OpenAI, release timing, personnel, deployment and external representation were outside Amodei's control",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "This included deciding when to release models, personnel matters, how the company deploys its technology, and how it represents itself externally.",
+   "source": "SRC16",
+   "locator": "The Split, after page 36, paragraph 60 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Big Technology reports",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F099",
+   "type": "opinion",
+   "claim": "Dario Amodei: many of those decisions are not things you control just by training the models",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "are not things that you control just by training the models",
+   "source": "SRC16",
+   "locator": "The Split, after page 36, paragraph 61 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Amodei told Big Technology",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F100",
+   "type": "opinion",
+   "claim": "Dario Amodei: the leaders of a company have to be trustworthy people (said about why he left; no one named)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "The leaders of a company, they have to be trustworthy people,",
+   "source": "SRC16",
+   "locator": "The Split, after page 36, paragraph 64 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Amodei told Big Technology, without naming anyone",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F101",
+   "type": "opinion",
+   "claim": "Jack Clark on the last period at OpenAI: half the time convincing others, half working",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-07-29",
+   "quote": "Fifty percent of our time was spent trying to convince other people of views that we held, and fifty percent was spent working",
+   "source": "SRC16",
+   "locator": "The Split, after page 36, paragraph 70 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Jack Clark told Big Technology",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F102",
+   "type": "fact",
+   "claim": "In December 2020 Amodei, Clark, Daniela Amodei, Chris Olah and a handful of others left OpenAI",
+   "value": null,
+   "unit": null,
+   "as_of": "2020-12",
+   "quote": "So in December 2020, Amodei, Clark, Amodei’s sister Daniela, researcher Chris Olah, and a handful of others departed OpenAI to start something new.",
+   "source": "SRC16",
+   "locator": "The Split, after page 36, paragraph 71 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F103",
+   "type": "fact",
+   "claim": "OpenAI announced Dario Amodei, VP of Research, was leaving after nearly five years",
+   "value": null,
+   "unit": null,
+   "as_of": "2020-12-29",
+   "quote": "Today we’re announcing that Dario Amodei, VP of Research, is leaving OpenAI after nearly five years with the company.",
+   "source": "SRC17",
+   "locator": "Share, paragraph 23 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F104",
+   "type": "opinion",
+   "claim": "WSJ: the founders left OpenAI over safety concerns, but the reasons also include personal wounds over power and credit",
+   "value": null,
+   "unit": null,
+   "as_of": "2026",
+   "quote": "But the reasons for their departure also include personal wounds that have never healed, including jockeying over more classic corporate issues such as power and credit.",
+   "source": "SRC27",
+   "locator": "Share, paragraph 62 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "The Wall Street Journal reported that",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F105",
+   "type": "fact",
+   "claim": "The seven co-founders: Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, Christopher Olah",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "Jared Kaplan, Sam McCandlish, and Christopher Olah, as a group, are distinctly equipped to be stewards of our mission",
+   "source": "SRC01",
+   "locator": "Founder Voting Structure, after page 14, paragraph 733 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F106",
+   "type": "fact",
+   "claim": "In the Covid period the 15-20 early employees met for weekly lunches in Precita Park, San Francisco, bringing their own chairs",
+   "value": null,
+   "unit": null,
+   "as_of": "2021",
+   "quote": "Eventually, its 15 to 20 employees would meet for weekly lunches in San Francisco’s Precita Park, pulling up their own chairs to talk business.",
+   "source": "SRC16",
+   "locator": "Anthropic is Born, after page 36, paragraph 74 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F107",
+   "type": "fact",
+   "claim": "The name Anthropic was picked from a list; it means human-centred and the domain was available in early 2021",
+   "value": null,
+   "unit": null,
+   "as_of": "2021",
+   "quote": "Anthropic, a word that connotes being human centered and human oriented, is also there, and it also happened to be an available domain name in early 2021.",
+   "source": "SRC16",
+   "locator": "Anthropic is Born, after page 36, paragraph 73 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F108",
+   "type": "fact",
+   "claim": "Early mission: build leading LLMs, implement safe practices to pressure others to follow, publish what it learned",
+   "value": null,
+   "unit": null,
+   "as_of": "2021",
+   "quote": "Build leading large language models, implement safe practices to pressure others to follow, and publish what it learned",
+   "source": "SRC16",
+   "locator": "Anthropic is Born, after page 36, paragraph 75 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F109",
+   "type": "fact",
+   "claim": "Constitutional AI paper: the only human oversight is a list of rules or principles",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-12-15",
+   "quote": "The only human oversight is provided through a list of rules or principles, and so we refer to the method as 'Constitutional AI'.",
+   "source": "SRC18",
+   "locator": "Search arXiv, paragraph 15 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F110",
+   "type": "fact",
+   "claim": "Constitutional AI method: the model generates self-critiques and revisions, then is fine-tuned on the revised responses",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-12-15",
+   "quote": "In the supervised phase we sample from an initial model, then generate self-critiques and revisions, and then finetune the original model on revised responses.",
+   "source": "SRC18",
+   "locator": "Search arXiv, paragraph 15 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F111",
+   "type": "fact",
+   "claim": "Under Constitutional AI the models evaluate, critique and revise their own responses against written principles (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "Under Constitutional AI, our models evaluate, critique, and revise their own responses against these principles",
+   "source": "SRC01",
+   "locator": "Select Defined Terms, after page 1, paragraph 215 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic describes",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F112",
+   "type": "fact",
+   "claim": "Claude introduced on 14 March 2023, after months of work with partners Notion, Quora and DuckDuckGo",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-03-14",
+   "quote": "After working for the past few months with key partners like Notion, Quora, and DuckDuckGo",
+   "source": "SRC21",
+   "locator": "View more, paragraph 18 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F113",
+   "type": "fact",
+   "claim": "Claude 3 family: Haiku, Sonnet and Opus, in ascending order of capability",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-03-04",
+   "quote": "The family includes three state-of-the-art models in ascending order of capability: Claude 3 Haiku, Claude 3 Sonnet, and Claude 3 Opus.",
+   "source": "SRC19",
+   "locator": "View more, paragraph 21 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F114",
+   "type": "fact",
+   "claim": "The three Claude 3 models let users choose the balance of intelligence, speed and cost",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-03-04",
+   "quote": "allowing users to select the optimal balance of intelligence, speed, and cost for their specific application",
+   "source": "SRC19",
+   "locator": "View more, paragraph 21 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F115",
+   "type": "fact",
+   "claim": "The Claude 3 launch in 2024 broadened commercial availability and drove adoption (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "following the launch of the Claude 3 family of Opus, Sonnet, and Haiku models in 2024",
+   "source": "SRC01",
+   "locator": "Table of Contents, after page 160, paragraph 8531 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic says",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F116",
+   "type": "fact",
+   "claim": "Today's model family: four classes, Mythos (incl. Fable), Opus, Sonnet, Haiku",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "our family of four Claude model classes—Mythos (including Fable), Opus, Sonnet, and Haiku",
+   "source": "SRC01",
+   "locator": "How We Generate Revenue, after page 143, paragraph 7425 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F117",
+   "type": "fact",
+   "claim": "Computer use (public beta, 22 Oct 2024): Claude uses computers by looking at a screen, moving a cursor, clicking and typing",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-10-22",
+   "quote": "developers can direct Claude to use computers the way people do—by looking at a screen, moving a cursor, clicking buttons, and typing text",
+   "source": "SRC20",
+   "locator": "View more, paragraph 27 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F118",
+   "type": "fact",
+   "claim": "Anthropic called computer use still experimental at launch",
+   "value": null,
+   "unit": null,
+   "as_of": "2024-10-22",
+   "quote": "At this stage, it is still experimental",
+   "source": "SRC20",
+   "locator": "View more, paragraph 27 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F119",
+   "type": "fact",
+   "claim": "Capabilities behind Claude's autonomy: native tool use, computer use, memory, extended thinking (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "native tool use, computer use for desktop control, memory, and extended thinking",
+   "source": "SRC01",
+   "locator": "Table of Contents, after page 200, paragraph 11155 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F120",
+   "type": "opinion",
+   "claim": "Boris Cherny: Claude Code had no master plan; after joining Anthropic he experimented with the model through the public API",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-05",
+   "quote": "When I joined Anthropic, I was experimenting with different ways to use the model",
+   "source": "SRC28",
+   "locator": "Transcript, paragraph 61 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Boris Cherny told Latent Space",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F121",
+   "type": "opinion",
+   "claim": "Cherny's early terminal experiment looked at the music he was listening to and reacted to it (it did not make music)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-05",
+   "quote": "I was using it to, like, look at what music I was listening to and react to that.",
+   "source": "SRC28",
+   "locator": "Transcript, paragraph 61 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Boris Cherny told Latent Space",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F122",
+   "type": "opinion",
+   "claim": "Cherny then gave it access to the terminal and the ability to code",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-05",
+   "quote": "And then at some point, I gave it access to the terminal and the ability to code.",
+   "source": "SRC28",
+   "locator": "Transcript, paragraph 61 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Boris Cherny told Latent Space",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F123",
+   "type": "opinion",
+   "claim": "Internal daily-user chart for the tool went vertical for days",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-05",
+   "quote": "I remember we had this DAU chart for internal users. And I was just watching it, and it was vertical, like, for days.",
+   "source": "SRC28",
+   "locator": "Transcript, paragraph 61 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Boris Cherny told Latent Space",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F124",
+   "type": "opinion",
+   "claim": "Cat Wu: the original Claude Code team was Boris, Sid and Ben",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-05",
+   "quote": "the original team was Boris, Sid. And Ben.",
+   "source": "SRC28",
+   "locator": "Transcript, paragraph 65 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Cat Wu told Latent Space",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F125",
+   "type": "fact",
+   "claim": "Claude Code evolved from a side project into a core internal tool at Anthropic",
+   "value": null,
+   "unit": null,
+   "as_of": "2026",
+   "quote": "Claude Code evolved from a side project into a core internal tool at Anthropic",
+   "source": "SRC26",
+   "locator": "In this episode, after page 22, paragraph 32 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F126",
+   "type": "fact",
+   "claim": "Claude Code plans, writes, tests and debugs code (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "the model suggests the next line of code and goes further by planning, writing, testing, and debugging",
+   "source": "SRC01",
+   "locator": "Claude as a Virtual Collaborator, after page 9, paragraph 494 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic describes",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F127",
+   "type": "fact",
+   "claim": "NASA engineers used Claude Code to plan navigation commands for the Mars Perseverance rover (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "NASA engineers used Claude Code to plan and write navigation commands for the Mars Perseverance rover",
+   "source": "SRC01",
+   "locator": "Claude Code, after page 198, paragraph 11082 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic says",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F128",
+   "type": "fact",
+   "claim": "JetBrains survey: about 39% of professional developers used Claude Code at work in May-July 2026, up from 18% in January (47% in the US)",
+   "value": 0.39,
+   "unit": "ratio",
+   "as_of": "2026-08",
+   "quote": "around 39% of professional developers worldwide were using Claude Code at work",
+   "source": "SRC29",
+   "locator": "Mikhail Bogdanov, paragraph 67 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "a JetBrains survey found",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F129",
+   "type": "fact",
+   "claim": "JetBrains survey: Claude Code is the most used AI coding tool for 31% of developers",
+   "value": 0.31,
+   "unit": "ratio",
+   "as_of": "2026-08",
+   "quote": "Claude Code is the most used AI coding tool for 31% of developers",
+   "source": "SRC29",
+   "locator": "Mikhail Bogdanov, paragraph 67 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "a JetBrains survey found",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F130",
+   "type": "fact",
+   "claim": "Non-technical teams increasingly adopt Claude Code and Claude Cowork (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "We are already seeing this pattern play out with non-technical teams increasingly adopting Claude Code and Claude Cowork to manage their own workflows.",
+   "source": "SRC01",
+   "locator": "Claude as a Virtual Collaborator, after page 9, paragraph 507 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic says",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F131",
+   "type": "fact",
+   "claim": "Much of Claude's spread has been organic (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "Much of the diffusion of Claude has been organic.",
+   "source": "SRC01",
+   "locator": "Table of Contents, after page 11, paragraph 579 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic says",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F132",
+   "type": "fact",
+   "claim": "Feb 2026: Claude Cowork plugins (legal, finance, data marketing) were seen by some investors as a potential replacement for enterprise products",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-02-05",
+   "quote": "viewed by some investors as a potential replacement for widely-used enterprise products",
+   "source": "SRC35",
+   "locator": "ByMax Zahn, paragraph 32 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "ABC News reported",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F133",
+   "type": "fact",
+   "claim": "Thomson Reuters and LegalZoom each fell more than 15% in one day of the selloff",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-02-03",
+   "quote": "each fell more than 15% on Tuesday",
+   "source": "SRC35",
+   "locator": "ByMax Zahn, paragraph 34 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F134",
+   "type": "fact",
+   "claim": "The S&P 500 software and services index lost about $830bn of market value in a week (Reuters, via ITPro)",
+   "value": 830000000000.0,
+   "unit": "USD",
+   "as_of": "2026-02-05",
+   "quote": "losing $830 billion in market value",
+   "source": "SRC36",
+   "locator": "Subscribe to our newsletter, paragraph 88 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "ITPro, citing Reuters, reported",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F135",
+   "type": "fact",
+   "claim": "Post-IPO low: $73.85 intraday on 25 Nov 2026, below the $83 IPO price",
+   "value": 73.85,
+   "unit": "USD",
+   "as_of": "2026-11-25",
+   "quote": "dragged the shares down to an intraday low of $73.85 on November 25, below the $83 price that institutional buyers paid",
+   "source": "SRC23",
+   "locator": "Subscribe free, paragraph 44 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F136",
+   "type": "fact",
+   "claim": "Record close $122.18 on 3 Dec 2026 after a six-session rally",
+   "value": 122.18,
+   "unit": "USD",
+   "as_of": "2026-12-03",
+   "quote": "to a record high of $122.18",
+   "source": "SRC23",
+   "locator": "Follow on Google, paragraph 29 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F137",
+   "type": "fact",
+   "claim": "Market capitalisation about $1.63 trillion on 3 Dec 2026 (Crypto Briefing)",
+   "value": 1630000000000.0,
+   "unit": "USD",
+   "as_of": "2026-12-03",
+   "quote": "Anthropic’s market capitalization is about $1.63 trillion.",
+   "source": "SRC23",
+   "locator": "Follow on Google, paragraph 30 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Crypto Briefing put its market value at",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F138",
+   "type": "fact",
+   "claim": "About $116 on 8 Dec 2026, 40% above the IPO price; range so far $74-$128 (Motley Fool)",
+   "value": 116.0,
+   "unit": "USD",
+   "as_of": "2026-12-08",
+   "quote": "It currently trades at $116, representing a 40% premium to the IPO price of $83.",
+   "source": "SRC24",
+   "locator": "Key Points, paragraph 222 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F139",
+   "type": "opinion",
+   "claim": "Gary Gensler, former SEC chair, told CNN AI is 'already a bubble'",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11",
+   "quote": "It’s already a bubble,",
+   "source": "SRC30",
+   "locator": "Sign Up, paragraph 95 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Gary Gensler, former head of the SEC, told CNN",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F140",
+   "type": "opinion",
+   "claim": "Irish Times: on the face of it, a $1tn Anthropic IPO screams 'AI bubble' (column weighs it against revenue growth)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-06-13",
+   "quote": "On the face of it, a $1tn Anthropic IPO screams 'AI bubble'.",
+   "source": "SRC32",
+   "locator": "Proinsias O'Mahony, paragraph 143 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "an Irish Times columnist wrote",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F141",
+   "type": "fact",
+   "claim": "Prospectus risk factor: even minor degradations could cause customers to reduce usage or switch to competitors",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "Even minor degradations in model performance or increases in response latency could cause customers to reduce usage or switch to competitors.",
+   "source": "SRC01",
+   "locator": "Table of Contents, after page 50, paragraph 2822 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "the prospectus warns",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F142",
+   "type": "opinion",
+   "claim": "Hegseth (government's stated reason): warfighters will never be held hostage by the ideological whims of Big Tech",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-02-27",
+   "quote": "America's warfighters will never be held hostage by the ideological whims of Big Tech. This decision is final,",
+   "source": "SRC33",
+   "locator": "Joe Walsh, paragraph 44 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Defense Secretary Pete Hegseth wrote on X",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F143",
+   "type": "fact",
+   "claim": "Hegseth declared that no contractor, supplier or partner of the US military may do any commercial activity with Anthropic",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-02-27",
+   "quote": "no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity with Anthropic",
+   "source": "SRC33",
+   "locator": "Joe Walsh, paragraph 43 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Hegseth declared",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F144",
+   "type": "fact",
+   "claim": "Anthropic asked the full D.C. Circuit to rehear the supply-chain case (Oct 2026); no decision found by 11 Dec 2026",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-10-14",
+   "quote": "Anthropic filed an anticipated appeal in its ongoing fight against a blacklisting by the U.S. Department of Defense",
+   "source": "SRC34",
+   "locator": "Get Permission, paragraph 486 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "still under appeal",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F145",
+   "type": "fact",
+   "claim": "Change in fair value of convertible notes, derivative liabilities and SAFEs: $94.3bn in the nine months to 30 Sep 2026 (vs $104.0bn net loss, F027)",
+   "value": 94300000000.0,
+   "unit": "USD",
+   "as_of": "2026-11-18",
+   "quote": "$20.1 billion and $94.3 billion for the nine months ended September 30, 2025 and 2026, respectively",
+   "source": "SRC01",
+   "locator": "outstanding, basic and diluted, after page 417, paragraph 1625 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F146",
+   "type": "fact",
+   "claim": "Claude Cowork, a knowledge-work agent, has computer use and works on end-to-end business tasks (company account)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "Claude Cowork, our knowledge work agent, has computer use capability",
+   "source": "SRC01",
+   "locator": "Enterprise Adoption of Claude, after page 10, paragraph 574 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic describes",
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
  "timeline": [
+  {
+   "date": "1983",
+   "event": "Dario Amodei born in San Francisco",
+   "facts": [
+    "F083"
+   ]
+  },
+  {
+   "date": "2006",
+   "event": "His father Riccardo dies after a long illness; Dario moves from physics to biology at Princeton",
+   "facts": [
+    "F090",
+    "F091"
+   ]
+  },
   {
    "date": "2015-10",
    "event": "Dario Amodei joins Google Brain",
@@ -1526,10 +2796,33 @@
    ]
   },
   {
+   "date": "2020-12",
+   "event": "Amodei and colleagues leave OpenAI (announced 29 Dec)",
+   "facts": [
+    "F102",
+    "F103"
+   ]
+  },
+  {
+   "date": "2021",
+   "event": "Anthropic's first team meets in Precita Park",
+   "facts": [
+    "F106"
+   ]
+  },
+  {
    "date": "2021-01",
    "event": "Seven co-founders start Anthropic",
    "facts": [
     "F059"
+   ]
+  },
+  {
+   "date": "2022-12",
+   "event": "Constitutional AI paper",
+   "facts": [
+    "F109",
+    "F110"
    ]
   },
   {
@@ -1541,6 +2834,20 @@
    ]
   },
   {
+   "date": "2023-03-14",
+   "event": "Claude introduced",
+   "facts": [
+    "F112"
+   ]
+  },
+  {
+   "date": "2024-03-04",
+   "event": "Claude 3 family: Haiku, Sonnet, Opus",
+   "facts": [
+    "F113"
+   ]
+  },
+  {
    "date": "2024-03-22",
    "event": "Bankrupt FTX sells most of its Anthropic stake for $884m",
    "facts": [
@@ -1548,10 +2855,24 @@
    ]
   },
   {
+   "date": "2024-10-22",
+   "event": "Computer use in public beta",
+   "facts": [
+    "F117"
+   ]
+  },
+  {
    "date": "2025-02-24",
    "event": "Claude Code research preview",
    "facts": [
     "F037"
+   ]
+  },
+  {
+   "date": "2025-09",
+   "event": "Bartz settlement, $1.5bn",
+   "facts": [
+    "F079"
    ]
   },
   {
@@ -1564,13 +2885,6 @@
    ]
   },
   {
-   "date": "2025-09",
-   "event": "Bartz settlement, $1.5bn",
-   "facts": [
-    "F079"
-   ]
-  },
-  {
    "date": "2026-02",
    "event": "Pentagon supply-chain risk designation",
    "facts": [
@@ -1579,11 +2893,28 @@
    ]
   },
   {
+   "date": "2026-02-03",
+   "event": "Software stocks fall after Claude Cowork plugins",
+   "facts": [
+    "F132",
+    "F133",
+    "F134"
+   ]
+  },
+  {
    "date": "2026-02-12",
    "event": "Series G: $30bn at $380bn",
    "facts": [
     "F042",
     "F043"
+   ]
+  },
+  {
+   "date": "2026-02-27",
+   "event": "Hegseth declares Anthropic a supply-chain risk",
+   "facts": [
+    "F142",
+    "F143"
    ]
   },
   {
@@ -1603,6 +2934,13 @@
    ]
   },
   {
+   "date": "2026-08",
+   "event": "JetBrains: 39% of developers use Claude Code at work",
+   "facts": [
+    "F128"
+   ]
+  },
+  {
    "date": "2026-08-27",
    "event": "District court rules for Anthropic against the Pentagon",
    "facts": [
@@ -1615,6 +2953,13 @@
    "event": "D.C. Circuit upholds the supply-chain risk label 2-1",
    "facts": [
     "F077"
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "event": "Anthropic asks the full D.C. Circuit for rehearing",
+   "facts": [
+    "F144"
    ]
   },
   {
@@ -1651,11 +2996,25 @@
     "F006",
     "F007"
    ]
+  },
+  {
+   "date": "2026-11-25",
+   "event": "Post-IPO low $73.85",
+   "facts": [
+    "F135"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "event": "Record close $122.18",
+   "facts": [
+    "F136"
+   ]
   }
  ],
  "central_question": {
-  "question": "How did a company founded by seven people who left OpenAI raise $81 billion in the largest stock-market debut on record?",
-  "answer": "Partly documented. The $81.34bn is the base deal only: 980 million Class A shares at $83 (F001, F002, F003), reported as the largest US IPO, ahead of SpaceX (F010). With the underwriters' option the IPO sold 1,127 million shares, $93.5bn (F004, F005), and seven chip and cloud partners bought $26.0bn more in a private placement at the same price (F006), about $119.5bn gross in all (F007, F008). What made the price possible is documented as growth: revenue went from $0 in Q1 2023 to $4.6bn in 2025 and $17.0bn in one quarter of 2026 (F021-F025, F034), led by enterprise customers (F035) and coding (Claude Code, F037, F038, F039); private rounds stepped from $183bn to $380bn to $965bn post-money in nine months (F040, F042, F044), and operations turned cash-positive in 2026 (F031) while the headline net loss is mostly an accounting charge from re-marking convertible notes and derivatives as the valuation rose (F027, F030). The money goes mainly to compute: about $900.9bn of commitments (F020, F033; the IPO-cash-to-compute link is our reading). Missing link: no source states why IPO buyers paid $83; 'growth explains the price' stays an interpretation. Valuation figures differ by method: about $1.1 trillion at $83 on shares outstanding (F018), more fully diluted, and one outlet's $2 trillion matches the first-trade price (F015, contested). Of the $81.34bn base, about $1.95bn went to selling stockholders (F003 wording).",
+  "question": "How did they raise $81 billion? Why did such a small company grow so fast, and who is behind it?",
+  "answer": "Partly documented. HOW: the $81.34bn is the base IPO deal, 980 million Class A shares at $83 (F001-F003), reported as the largest US IPO (F010); with the option $93.5bn (F004, F005), plus $26.0bn from seven chip and cloud partners (F006), about $119.5bn gross (F007, F008). WHY SO FAST: revenue from $0 in Q1 2023 to $17.0bn in one quarter of 2026 (F021-F025), led by enterprise customers (F035) and coding: Claude Code began as an engineer's side experiment (F120-F125), and by mid-2026 39% of professional developers used it at work (F128, JetBrains); private rounds stepped from $183bn to $965bn in nine months (F040, F042, F044). WHO: seven co-founders who left OpenAI in December 2020 (F059, F102, F105), led by Dario Amodei, a physicist turned biologist after his father's death in 2006 (F083-F096), with his sister Daniela (F063). Missing links: no source states why IPO buyers paid $83; 'growth explains the price' and 'the father's death drives the mission' are interpretations (the second is Big Technology's reading, F092-F094); the departure reasons are contested (safety per the founders, also power and credit per WSJ, F104).",
   "facts": [
    "F001",
    "F002",
@@ -1678,7 +3037,16 @@
    "F038",
    "F040",
    "F042",
-   "F044"
+   "F044",
+   "F083",
+   "F090",
+   "F094",
+   "F102",
+   "F104",
+   "F105",
+   "F120",
+   "F123",
+   "F128"
   ],
   "confidence": "partial"
  },
@@ -1860,6 +3228,10 @@
   {
    "fact": "F078",
    "why": "N0065: locator para 3; 'autonomous armed drones' is AP's wording, attribution kept"
+  },
+  {
+   "fact": "F083",
+   "why": "v4: F083-F146 added. N0082 (Franco's outline N0081), N0079, N0080, N0064: new facts for the biography-led plan v3; central question changed to Franco's (N0083)"
   }
  ]
 }

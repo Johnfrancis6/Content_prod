@@ -43,6 +43,15 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(self.e1["sha256"], r.sha256_file(self.p1))
         self.assertTrue(self.e1["file"].startswith("sources/SRC01_"))
 
+    def test_new_source_id_skips_gaps_and_never_reuses_an_id(self):
+        # 002-anthropic, 2026-12-11: with SRC07 missing, count + 1 reused SRC15 and overwrote it
+        doc = r.load_facts(self.v)
+        doc["sources"] = [s for s in doc["sources"] if s["id"] != "SRC01"]
+        (r.VIDEOS / self.v / "01_research" / "facts.json").write_text(json.dumps(doc))
+        e3, _ = r.add_source(self.v, "https://example.invalid/c.html", "press", "Profile", "Press",
+                             "2026-12-11", local_file=self.p1)
+        self.assertEqual(e3["id"], "SRC03")
+
     def test_find_joins_wrapped_lines_and_gives_a_locator(self):
         hits = r.find(self.p2, "accumulated deficit was approximately")
         self.assertEqual(len(hits), 1)
