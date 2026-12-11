@@ -46,17 +46,17 @@ shot("SH02.01.03", "B02.01", "L02.01.03", "L02.01.04", "medium", cam([720, 600, 
 shot("SH02.01.04", "B02.01", "L02.01.04", "B02.01:end", "wide", cam([960, 560, 1.12], [960, 540, 1.0], "slow pull-back", "what they gave him: the whole table"), [], scene="B02.01")
 
 # B02.02 the boy watches his father's hands (recon, his own words as a memory)
-scene("B02.02", "familytable", block="B02.02", recon=True,
+scene("B02.02", "familytable", block="B02.02", recon=True, end=T("B02.02:end") + 0.35,
       cast=[actor("CH20", "boy 1990s", 860, 0.5, [A("lean", "B02.02", amount=6, d=60), A("look-down", "B02.02+0.6", d=80), A("nod", "L02.02.01:right", amount=5)], silent=True, voiceover=["L02.02.01"])])
 fshot("SH02.02.01", "B02.02", "B02.02", "L02.02.01:wrong", "medium", ["CH20"], move="push-in", why="the boy and the leather work")
-fshot("SH02.02.02", "B02.02", "L02.02.01:wrong", "B02.02:end", "close-up", ["CH20"], move="push-in", why="right and wrong: his memory over the boy's face")
+fshot("SH02.02.02", "B02.02", "L02.02.01:wrong", T("B02.02:end") + 0.35, "close-up", ["CH20"], move="push-in", why="right and wrong: his memory over the boy's face")
 
 # B02.03 school door, hand up, the equation on the board; the teacher turns (CH40), pupils CH31 walk in
-scene("B02.03", "classroom", block="B02.03", equation={"text": "E = mc²   ∫ F·dx", "t": T("L02.03.01:physics") - 0.6}, doorOpen=1,
+scene("B02.03", "classroom", block="B02.03", start=T("B02.03") + 0.35, equation={"text": "E = mc²   ∫ F·dx", "t": T("L02.03.01:physics") - 0.6}, doorOpen=1,
       cast=[actor("CH20", "boy 1990s", 360, 0.6, [A("walk", "B02.03+0.2", to=820, tw=0.4), A("reach", "L02.03.01:math", at=[900, 420], d=170, hand="R")], silent=True),
             actor("CH40", "CH40 teacher", 1340, -0.6, [A("face", "L02.03.01:physics", set="raised", amount=0.4, d=60), A("nod", "B02.03:end-0.8", amount=6)]),
             actor("CH31a", "CH31 floor staff", 160, 0.6, [A("walk", "B02.03", to=520, tw=0.5)], cast="CH31", scale=S * 0.86, silent=True)])
-fshot("SH02.03.01", "B02.03", "B02.03", "L02.03.01:math", "wide", ["CH20", "CH40"], move="push-in", why="the boy walks in; the board waits")
+fshot("SH02.03.01", "B02.03", T("B02.03") + 0.35, "L02.03.01:math", "wide", ["CH20", "CH40"], move="push-in", why="the boy walks in; the board waits")
 fshot("SH02.03.02", "B02.03", "L02.03.01:math", "B02.03:end", "close-up", ["CH40"], move="push-in", why="the teacher sees what he wrote: hold on the reaction")
 
 # B02.04 the teenager's desk, the boom outside; file cards Caltech then Stanford
@@ -77,12 +77,12 @@ shot("SH03.01.01", "B03.01", "B03.01", "L03.01.02", "wide", cam([960, 540, 1.0],
 fshot("SH03.01.02", "B03.01", "L03.01.02", "L03.01.03", "medium", ["CH20"], move="push-in", why="physics, then biology", scene="B03.01a")
 shot("SH03.01.03", "B03.01", "L03.01.03", "B03.01:end", "wide", cam([960, 600, 1.25], [960, 620, 1.32], "slow push-in", "a cure, a few years late: the tools stay on the table"), [], scene="B03.01b")
 
-scene("B03.02", "familytable", block="B03.02", recon=True, noParents=True, lamp="low",
+scene("B03.02", "familytable", block="B03.02", recon=True, noParents=True, lamp="low", end=T("B03.02:end") + 0.35,
       cast=[actor("CH20", "Princeton 2006", 960, 0.0, [A("look-down", "B03.02", d=300)], silent=True, back=True, voiceover=["L03.02.01"])])
-fshot("SH03.02.01", "B03.02", "B03.02", "B03.02:end", "medium", ["CH20"], move="push-in", why="his words over his back, at the empty bench")
+fshot("SH03.02.01", "B03.02", "B03.02", T("B03.02:end") + 0.35, "medium", ["CH20"], move="push-in", why="his words over his back, at the empty bench")
 
-scene("B03.03", "familytable", block="B03.03", noParents=True, lamp="low")
-shot("SH03.03.01", "B03.03", "B03.03", "B03.03:end", "close-up", cam([760, 640, 1.6], [760, 640, 1.66], "hold", "the tools put away: hold on the silence"), [], scene="B03.03")
+scene("B03.03", "familytable", block="B03.03", noParents=True, lamp="low", start=T("B03.03") + 0.35)
+shot("SH03.03.01", "B03.03", T("B03.03") + 0.35, "B03.03:end", "close-up", cam([760, 640, 1.6], [760, 640, 1.66], "hold", "the tools put away: hold on the silence"), [], scene="B03.03")
 
 scene("B03.04", "lab", block="B03.04",
       cast=[actor("CH20", "Princeton 2006", 1260, -0.5, [A("point", "L03.04.02:proteins", at=[1040, 400], hand="R", d=130), A("chin", "L03.04.03", d=90)], silent=True)],
@@ -106,15 +106,15 @@ fshot("SH04.01.02", "B04.01", "L04.01.01:next", "L04.01.02", "wide", ["CH20"], m
 shot("SH04.01.03", "B04.01", "L04.01.02", "L04.01.04", "wide", cam([960, 520, 1.0], [960, 520, 1.12], "slow push-in", "the GPT-3 project and its share of the machines"), [], scene="B04.01c")
 fshot("SH04.01.04", "B04.01", "L04.01.04", "B04.01:end", "medium", ["CH20"], move="push-in", why="but the big calls were not his", scene="B04.01b")
 
-scene("B04.02", "nightroom", block="B04.02", recon=True, day=False,
+scene("B04.02", "nightroom", block="B04.02", recon=True, day=False, end=T("B04.02:end") + 0.35,
       cast=[actor("CH20", "adult 2016–2026", 900, 0.5, [A("cross", "B04.02", d=200), A("look-down", "L04.02.03", d=100), A("chin", "L04.02.04", d=120)], silent=True,
                   voiceover=["L04.02.02", "L04.02.04"])])
 fshot("SH04.02.01", "B04.02", "B04.02", "L04.02.02", "wide", ["CH20"], move="push-in", why="alone by the window at night")
 fshot("SH04.02.02", "B04.02", "L04.02.02", "L04.02.03", "medium", ["CH20"], move="push-in", why="not things you control by training models")
 fshot("SH04.02.03", "B04.02", "L04.02.03", "L04.02.04", "wide", ["CH20"], move="hold", why="why he left, naming no one")
-fshot("SH04.02.04", "B04.02", "L04.02.04", "B04.02:end", "close-up", ["CH20"], move="push-in", why="trustworthy people: hold on his face")
+fshot("SH04.02.04", "B04.02", "L04.02.04", T("B04.02:end") + 0.35, "close-up", ["CH20"], move="push-in", why="trustworthy people: hold on his face")
 
-scene("B04.03", "whiteboard", block="B04.03",
+scene("B04.03", "whiteboard", block="B04.03", start=T("B04.03") + 0.35,
       items=[{"kind": "board", "left": "convincing", "right": "working", "tl": T("L04.03.02:convincing") - 0.2, "tr": T("L04.03.02:work") - 0.3, "ttally": T("L04.03.02:Half#2")}])
-shot("SH04.03.01", "B04.03", "B04.03", "L04.03.03", "insert", cam([960, 520, 1.0], [960, 520, 1.08], "slow push-in", "half and half: the board fills both sides"), [], scene="B04.03")
+shot("SH04.03.01", "B04.03", T("B04.03") + 0.35, "L04.03.03", "insert", cam([960, 520, 1.0], [960, 520, 1.08], "slow push-in", "half and half: the board fills both sides"), [], scene="B04.03")
 shot("SH04.03.02", "B04.03", "L04.03.03", "B04.03:end", "insert", cam([960, 520, 1.08], [960, 540, 1.0], "slow pull-back", "most of the power, none of the decisions"), [], scene="B04.03")

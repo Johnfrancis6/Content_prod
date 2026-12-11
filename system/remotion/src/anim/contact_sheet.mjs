@@ -7,6 +7,7 @@ import {spawnSync} from 'child_process';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
+import {videoAliases} from '../../video_alias.mjs';
 
 const arg = (k, d) => {
   const i = process.argv.indexOf(`--${k}`);
@@ -18,17 +19,20 @@ const every = parseFloat(arg('every', '2'));
 const scale = parseFloat(arg('scale', '0.25'));
 const out = arg('out', 'out/sheet.png');
 const times = arg('times', '') ? arg('times', '').split(',').map(Number) : null;
-const shots = JSON.parse(fs.readFileSync('../../videos/001-nvidia/05_production/shots.json', 'utf8')).shots;
+const VIDEO = process.env.WD_VIDEO ?? '001-nvidia'; // block C 002: WD_VIDEO=002-anthropic --comp StoryReel002
+const comp = arg('comp', VIDEO === '001-nvidia' ? 'StoryReelV2' : 'StoryReel002');
+const browserExecutable = arg('browser', process.env.WD_BROWSER ?? null);
+const shots = JSON.parse(fs.readFileSync(`../../videos/${VIDEO}/05_production/shots.json`, 'utf8')).shots;
 
-const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts')});
-const composition = await selectComposition({serveUrl, id: 'StoryReelV2'});
+const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts'), webpackOverride: (c) => ({...c, resolve: {...c.resolve, alias: {...(c.resolve && c.resolve.alias), ...videoAliases()}}})});
+const composition = await selectComposition({serveUrl, id: comp, browserExecutable});
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sheet-'));
 const list = times ?? Array.from({length: Math.floor((to - from) / every) + 1}, (_, i) => from + i * every + every / 2).filter((t) => t < to);
 const items = [];
 for (const t of list) {
   const frame = Math.min(composition.durationInFrames - 1, Math.round(t * 30));
   const file = path.join(dir, `${String(frame).padStart(6, '0')}.png`);
-  await renderStill({composition, serveUrl, output: file, frame, scale});
+  await renderStill({composition, serveUrl, output: file, frame, scale, browserExecutable});
   const sh = shots.find((s) => t >= s.start && t < s.end);
   items.push({file, label: `${t.toFixed(1)} s ${sh ? sh.id + ' ' + (sh.frame?.size ?? sh.size) : ''}`});
 }

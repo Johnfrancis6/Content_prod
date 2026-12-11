@@ -2,14 +2,14 @@
  "video": "002-anthropic",
  "fps": 30,
  "version": "reel_v2",
- "scope": "story reel v2 (session 06e), 0.0-150.8 s",
+ "scope": "story reel v2 (session 06e), 0.0-735.4 s",
  "excerpt": [
   0.0,
   735.43
  ],
  "covered": [
   0.0,
-  150.796
+  735.438
  ],
  "scenes": [
   {
@@ -243,7 +243,7 @@
    "id": "B02.02",
    "block": "B02.02",
    "start": 41.069,
-   "end": 45.124,
+   "end": 45.474000000000004,
    "set": "familytable",
    "cast": [
     {
@@ -285,7 +285,7 @@
   {
    "id": "B02.03",
    "block": "B02.03",
-   "start": 45.124,
+   "start": 45.474000000000004,
    "end": 49.16,
    "set": "classroom",
    "cast": [
@@ -484,7 +484,7 @@
    "id": "B03.02",
    "block": "B03.02",
    "start": 76.566,
-   "end": 83.875,
+   "end": 84.225,
    "set": "familytable",
    "cast": [
     {
@@ -518,7 +518,7 @@
   {
    "id": "B03.03",
    "block": "B03.03",
-   "start": 83.875,
+   "start": 84.225,
    "end": 87.875,
    "set": "familytable",
    "cast": [],
@@ -689,7 +689,7 @@
    "id": "B04.02",
    "block": "B04.02",
    "start": 122.798,
-   "end": 137.009,
+   "end": 137.35899999999998,
    "set": "nightroom",
    "cast": [
     {
@@ -732,7 +732,7 @@
   {
    "id": "B04.03",
    "block": "B04.03",
-   "start": 137.009,
+   "start": 137.35899999999998,
    "end": 150.796,
    "set": "whiteboard",
    "cast": [],
@@ -747,6 +747,3242 @@
      "ttally": 143.215
     }
    ]
+  },
+  {
+   "id": "B05.01",
+   "block": "B05.01",
+   "start": 150.796,
+   "end": 154.641,
+   "set": "party",
+   "cast": [
+    {
+     "id": "CH41",
+     "cast": "CH41",
+     "look": "party 2020",
+     "x": 1180,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.4,
+     "actions": [
+      {
+       "do": "reach",
+       "at": [
+        1180,
+        330
+       ],
+       "d": 110,
+       "hand": "R",
+       "hold": true,
+       "t": 150.996
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.4,
+       "d": 60,
+       "t": 150.796
+      }
+     ]
+    },
+    {
+     "id": "CH31a",
+     "cast": "CH31",
+     "look": "CH31 desk staff",
+     "x": 880,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.3,
+     "actions": [
+      {
+       "do": "nod",
+       "amount": 5,
+       "t": 151.796
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH31b",
+     "cast": "CH31",
+     "look": "CH31 floor staff",
+     "x": 1480,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.5,
+     "actions": [
+      {
+       "do": "nod",
+       "amount": 5,
+       "t": 152.196
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 330,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 90,
+       "t": 152.396
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": false
+  },
+  {
+   "id": "B05.02",
+   "block": "B05.02",
+   "start": 154.641,
+   "end": 165.952,
+   "set": "corridor",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 420,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "carry",
+       "d": 330,
+       "hold": true,
+       "t": 154.291
+      },
+      {
+       "do": "walk",
+       "to": 1100,
+       "tw": 0.5,
+       "t": 154.691
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH21",
+     "cast": "CH21",
+     "look": "2020–2021",
+     "x": 160,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 820,
+       "tw": 0.5,
+       "t": 158.32
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH30a",
+     "cast": "CH30",
+     "look": "CH30 co-founder A",
+     "x": 100,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 560,
+       "tw": 0.5,
+       "t": 158.72
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH30b",
+     "cast": "CH30",
+     "look": "CH30 co-founder B",
+     "x": 0,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 340,
+       "tw": 0.5,
+       "t": 159.12
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "December 2020",
+     "t0": 154.84099999999998,
+     "t1": 158.32,
+     "y": 120
+    }
+   ],
+   "recon": true
+  },
+  {
+   "id": "B05.02b",
+   "block": "B05.02",
+   "start": 154.291,
+   "end": 165.952,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 156.491,
+       "x": 960,
+       "y": 540,
+       "w": 980,
+       "h": 600,
+       "title": "OpenAI · company update, 29 Dec 2020",
+       "rows": 6,
+       "hl": {
+        "row": 1,
+        "t": 157.091
+       },
+       "quote": "Dario Amodei, VP of Research, is leaving OpenAI after nearly five years with the company.",
+       "source": "OpenAI (F103)",
+       "qt": 156.891
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B05.03",
+   "block": "B05.03",
+   "start": 165.952,
+   "end": 180.506,
+   "set": "corridor",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 960,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.2,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 90,
+       "t": 172.56
+      },
+      {
+       "do": "nod",
+       "amount": 5,
+       "t": 176.56
+      }
+     ],
+     "silent": true,
+     "voiceover": [
+      "L05.03.02"
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true
+  },
+  {
+   "id": "B05.03b",
+   "block": "B05.03",
+   "start": 165.952,
+   "end": 180.156,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 167.952,
+       "x": 960,
+       "y": 520,
+       "w": 900,
+       "h": 420,
+       "lines": [
+        {
+         "text": "two beliefs:"
+        },
+        {
+         "text": "scaling up the models",
+         "t": 168.152
+        },
+        {
+         "text": "safety",
+         "t": 169.952
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B05.04",
+   "block": "B05.04",
+   "start": 180.506,
+   "end": 185.995,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 180.356,
+       "x": 960,
+       "y": 540,
+       "w": 1000,
+       "h": 620,
+       "title": "The Wall Street Journal",
+       "rows": 7,
+       "hl": {
+        "row": 3,
+        "t": 182.156
+       },
+       "quote": "personal wounds that have never healed, including jockeying over more classic corporate issues such as power and credit",
+       "source": "The Wall Street Journal (F104)",
+       "qt": 182.156,
+       "qfont": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B05.05",
+   "block": "B05.05",
+   "start": 185.995,
+   "end": 213.988,
+   "set": "park",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 640,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.3,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH21",
+     "cast": "CH21",
+     "look": "2020–2021",
+     "x": 1160,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.3,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30a",
+     "cast": "CH30",
+     "look": "CH30 co-founder A",
+     "x": 300,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.4,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30b",
+     "cast": "CH30",
+     "look": "CH30 co-founder B",
+     "x": 900,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.1,
+     "actions": [
+      {
+       "do": "nod",
+       "amount": 5,
+       "t": 197.003
+      }
+     ],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30c",
+     "cast": "CH30",
+     "look": "CH30 co-founder C",
+     "x": 1500,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.4,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "January 2021",
+     "t0": 186.195,
+     "t1": 190.35,
+     "y": 120
+    }
+   ],
+   "recon": true,
+   "day": true
+  },
+  {
+   "id": "B05.05b",
+   "block": "B05.05",
+   "start": 185.995,
+   "end": 213.988,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "list",
+       "t0": 190.35,
+       "x": 960,
+       "y": 520,
+       "w": 760,
+       "h": 520,
+       "items": [
+        "—————",
+        "————————",
+        "Anthropic",
+        "——————",
+        "—————————",
+        "————",
+        "———————",
+        "——————"
+       ],
+       "circle": 2,
+       "tCircle": 191.95
+      },
+      {
+       "k": "note",
+       "t0": 193.15,
+       "x": 1380,
+       "y": 860,
+       "w": 560,
+       "h": 150,
+       "font": 40,
+       "lines": [
+        {
+         "text": "human-centred · domain free"
+        }
+       ],
+       "rot": 3
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B05.05c",
+   "block": "B05.05",
+   "start": 185.995,
+   "end": 213.988,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 201.93,
+       "x": 960,
+       "y": 520,
+       "w": 1100,
+       "h": 520,
+       "font": 50,
+       "lines": [
+        {
+         "text": "1. build leading models"
+        },
+        {
+         "text": "2. safe practices others follow",
+         "t": 204.13
+        },
+        {
+         "text": "3. publish what we learn",
+         "t": 206.53
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B05.06",
+   "block": "B05.06",
+   "start": 213.988,
+   "end": 215.988,
+   "set": "park",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "This story stops on 8 December 2026",
+     "t0": 214.188,
+     "t1": 215.888,
+     "y": 200
+    }
+   ],
+   "day": true,
+   "pinned": true,
+   "chairs": 7
+  },
+  {
+   "id": "B05.07",
+   "block": "B05.07",
+   "start": 215.988,
+   "end": 219.988,
+   "set": "park",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "day": true,
+   "chairs": 7,
+   "folded": 216.588
+  },
+  {
+   "id": "B06.01a",
+   "block": "B06.01",
+   "start": 219.988,
+   "end": 242.95,
+   "set": "office",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 1060,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.3,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 60,
+       "t": 220.288
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "filecards",
+     "cards": [
+      {
+       "text": "Dario Amodei · CEO",
+       "t0": 220.088,
+       "t1": 221.954
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B06.01b",
+   "block": "B06.01",
+   "start": 219.988,
+   "end": 242.95,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 221.954,
+       "x": 960,
+       "y": 540,
+       "w": 1000,
+       "h": 640,
+       "title": "Constitutional AI: Harmlessness from AI Feedback",
+       "rows": 8,
+       "hl": {
+        "row": 4,
+        "t": 226.534
+       },
+       "quote": "the only human oversight is provided through a list of rules or principles",
+       "source": "arXiv, Dec 2022 (F109)",
+       "qt": 226.534,
+       "qfont": 28
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B06.01c",
+   "block": "B06.01",
+   "start": 219.988,
+   "end": 242.95,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "loop",
+       "t0": 230.638,
+       "x": 960,
+       "y": 520,
+       "w": 1000,
+       "h": 700,
+       "labels": [
+        "answer",
+        "critique",
+        "revise",
+        "learn"
+       ],
+       "ts": [
+        230.638,
+        232.238,
+        233.838,
+        235.438
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 239.17,
+       "x": 1460,
+       "y": 860,
+       "w": 560,
+       "h": 160,
+       "font": 40,
+       "rot": -3,
+       "lines": [
+        {
+         "text": "the rulebook open"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B06.02",
+   "block": "B06.02",
+   "start": 242.95,
+   "end": 254.555,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "screen",
+       "t0": 243.05,
+       "x": 960,
+       "y": 470,
+       "w": 1000,
+       "h": 600,
+       "mode": "terminal",
+       "lines": [
+        {
+         "text": "Introducing Claude",
+         "t": 243.35
+        },
+        {
+         "text": "14 March 2023",
+         "t": 244.15
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 248.077,
+       "x": 520,
+       "y": 860,
+       "w": 300,
+       "h": 140,
+       "font": 40,
+       "rot": -4,
+       "lines": [
+        {
+         "text": "Notion"
+        }
+       ],
+       "paper": "#fff3a8"
+      },
+      {
+       "k": "note",
+       "t0": 248.777,
+       "x": 900,
+       "y": 880,
+       "w": 300,
+       "h": 140,
+       "font": 40,
+       "rot": 3,
+       "lines": [
+        {
+         "text": "Quora"
+        }
+       ],
+       "paper": "#fff3a8"
+      },
+      {
+       "k": "note",
+       "t0": 249.477,
+       "x": 1300,
+       "y": 860,
+       "w": 360,
+       "h": 140,
+       "font": 40,
+       "rot": -2,
+       "lines": [
+        {
+         "text": "DuckDuckGo"
+        }
+       ],
+       "paper": "#fff3a8"
+      },
+      {
+       "k": "note",
+       "t0": 252.138,
+       "x": 1500,
+       "y": 300,
+       "w": 420,
+       "h": 200,
+       "font": 72,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "revenue $0",
+         "fig": "$0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B06.03a",
+   "block": "B06.03",
+   "start": 254.555,
+   "end": 285.411,
+   "set": "engdesk",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "day": false,
+   "lamp": "low"
+  },
+  {
+   "id": "B06.03b",
+   "block": "B06.03",
+   "start": 254.555,
+   "end": 285.411,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 254.555,
+       "x": 640,
+       "y": 470,
+       "w": 560,
+       "h": 300,
+       "rot": -3,
+       "lines": [
+        {
+         "text": "FTX"
+        },
+        {
+         "text": "investor",
+         "t": 255.155
+        }
+       ]
+      },
+      {
+       "k": "stamp",
+       "t0": 258.955,
+       "x": 640,
+       "y": 520,
+       "w": 520,
+       "text": "estate sale, 2024",
+       "font": 52
+      },
+      {
+       "k": "note",
+       "t0": 262.615,
+       "x": 1300,
+       "y": 470,
+       "w": 620,
+       "h": 300,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "Amazon"
+        },
+        {
+         "text": "convertible notes, 2023",
+         "t": 263.815
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B06.03c",
+   "block": "B06.03",
+   "start": 254.555,
+   "end": 285.411,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 267.309,
+       "x": 960,
+       "y": 500,
+       "w": 1200,
+       "h": 520,
+       "font": 58,
+       "lines": [
+        {
+         "text": "a loan"
+        },
+        {
+         "text": "→ can turn into shares later",
+         "t": 268.909
+        },
+        {
+         "text": "instead of cash back",
+         "t": 270.909
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B06.03d",
+   "block": "B06.03",
+   "start": 254.555,
+   "end": 285.411,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 277.111,
+       "x": 960,
+       "y": 520,
+       "w": 1100,
+       "h": 360,
+       "font": 60,
+       "lines": [
+        {
+         "text": "a loss every year since founding"
+        },
+        {
+         "text": "(company's own account)",
+         "t": 278.711
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B07.01",
+   "block": "B07.01",
+   "start": 285.411,
+   "end": 288.543,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 285.511,
+       "x": 960,
+       "y": 520,
+       "w": 760,
+       "h": 320,
+       "font": 88,
+       "lines": [
+        {
+         "text": "2023: $41 million",
+         "fig": "$41 million"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B07.02",
+   "block": "B07.02",
+   "start": 288.543,
+   "end": 319.017,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "cutouts",
+       "t0": 288.543,
+       "x": 960,
+       "y": 500,
+       "w": 1300,
+       "h": 640,
+       "items": [
+        {
+         "label": "Haiku",
+         "t": 291.543
+        },
+        {
+         "label": "Sonnet",
+         "t": 292.343
+        },
+        {
+         "label": "Opus",
+         "t": 293.343
+        }
+       ],
+       "tArrows": 296.833
+      },
+      {
+       "k": "note",
+       "t0": 288.643,
+       "x": 1500,
+       "y": 150,
+       "w": 460,
+       "h": 140,
+       "font": 44,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "March 2024"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 301.535,
+       "x": 480,
+       "y": 920,
+       "w": 780,
+       "h": 140,
+       "font": 40,
+       "rot": -2,
+       "lines": [
+        {
+         "text": "intelligence · speed · cost"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 310.916,
+       "x": 1440,
+       "y": 900,
+       "w": 640,
+       "h": 180,
+       "font": 64,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "2024: $386 million",
+         "fig": "$386 million"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 315.016,
+       "x": 960,
+       "y": 160,
+       "w": 1000,
+       "h": 140,
+       "font": 40,
+       "lines": [
+        {
+         "text": "today: Mythos · Opus · Sonnet · Haiku"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B08.01",
+   "block": "B08.01",
+   "start": 319.017,
+   "end": 344.406,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "screen",
+       "t0": 319.117,
+       "x": 960,
+       "y": 500,
+       "w": 1200,
+       "h": 720,
+       "tag": "still experimental",
+       "tagT": 329.075
+      },
+      {
+       "k": "note",
+       "t0": 319.217,
+       "x": 1560,
+       "y": 130,
+       "w": 600,
+       "h": 130,
+       "font": 40,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "October 2024 · public beta"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B08.01b",
+   "block": "B08.01",
+   "start": 319.017,
+   "end": 344.406,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 332.184,
+       "x": 960,
+       "y": 520,
+       "w": 1100,
+       "h": 480,
+       "font": 60,
+       "lines": [
+        {
+         "text": "+ tools"
+        },
+        {
+         "text": "+ memory",
+         "t": 332.984
+        },
+        {
+         "text": "+ extended thinking",
+         "t": 333.984
+        },
+        {
+         "text": "(the company's account)",
+         "t": 336.184
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B08.01c",
+   "block": "B08.01",
+   "start": 319.017,
+   "end": 344.406,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "screen",
+       "t0": 340.03,
+       "x": 960,
+       "y": 520,
+       "w": 1200,
+       "h": 700,
+       "mode": "terminal",
+       "lines": [
+        {
+         "text": "_",
+         "t": 341.53
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B09.01",
+   "block": "B09.01",
+   "start": 344.406,
+   "end": 372.995,
+   "set": "engdesk",
+   "cast": [
+    {
+     "id": "CH22",
+     "cast": "CH22",
+     "look": "2024–2025",
+     "x": 760,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.3,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 120,
+       "t": 344.806
+      },
+      {
+       "do": "nod",
+       "amount": 5,
+       "t": 362.78
+      }
+     ],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": true
+  },
+  {
+   "id": "B09.01b",
+   "block": "B09.01",
+   "start": 344.406,
+   "end": 372.995,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "screen",
+       "t0": 348.746,
+       "x": 960,
+       "y": 520,
+       "w": 1400,
+       "h": 640,
+       "mode": "terminal",
+       "lines": [
+        {
+         "text": "\"look at what music I was listening to",
+         "t": 351.346
+        },
+        {
+         "text": " and react to that\"",
+         "t": 353.746
+        },
+        {
+         "text": "\"I gave it access to the terminal",
+         "t": 357.319
+        },
+        {
+         "text": " and the ability to code\"",
+         "t": 358.919
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B09.01c",
+   "block": "B09.01",
+   "start": 344.406,
+   "end": 372.995,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "chart",
+       "t0": 360.78,
+       "x": 960,
+       "y": 520,
+       "w": 1100,
+       "h": 640,
+       "title": "internal users (his memory, not a published chart)",
+       "colour": "#2f6f4f",
+       "pts": [
+        [
+         0,
+         0.04
+        ],
+        [
+         0.3,
+         0.06
+        ],
+        [
+         0.5,
+         0.1
+        ],
+        [
+         0.55,
+         0.5
+        ],
+        [
+         0.6,
+         0.95
+        ]
+       ],
+       "tDraw0": 361.18,
+       "tDraw1": 364.38,
+       "labels": [
+        {
+         "i": 4,
+         "text": "\"vertical, like, for days\"",
+         "t": 364.58,
+         "dy": 40
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 367.336,
+       "x": 1420,
+       "y": 880,
+       "w": 640,
+       "h": 140,
+       "font": 40,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "the first team: Boris, Sid, Ben"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B09.02",
+   "block": "B09.02",
+   "start": 372.995,
+   "end": 381.576,
+   "set": "flat",
+   "cast": [
+    {
+     "id": "CH02",
+     "cast": "CH02",
+     "look": "2017 miner",
+     "x": 760,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.4,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": 6,
+       "d": 60,
+       "t": 372.995
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.5,
+       "d": 60,
+       "t": 376.163
+      },
+      {
+       "do": "chin",
+       "d": 90,
+       "t": 378.966
+      }
+     ],
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": false,
+   "lamp": "low",
+   "screen": "green",
+   "screenT": 375.963
+  },
+  {
+   "id": "B09.03",
+   "block": "B09.03",
+   "start": 381.576,
+   "end": 383.35,
+   "set": "bedroom",
+   "cast": [
+    {
+     "id": "CH43",
+     "cast": "CH43",
+     "look": "2025",
+     "x": 960,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.2,
+     "actions": [
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.6,
+       "d": 60,
+       "t": 381.226
+      },
+      {
+       "do": "point",
+       "at": [
+        700,
+        600
+       ],
+       "hand": "R",
+       "d": 60,
+       "t": 381.526
+      }
+     ],
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": true
+  },
+  {
+   "id": "B09.04a",
+   "block": "B09.04",
+   "start": 383.35,
+   "end": 420.956,
+   "set": "flat",
+   "cast": [
+    {
+     "id": "CH02",
+     "cast": "CH02",
+     "look": "2017 miner",
+     "x": 1300,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.4,
+     "actions": [
+      {
+       "do": "drink",
+       "hand": "R",
+       "t": 383.6
+      }
+     ],
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "Illustration — fictional developer",
+     "t0": 383.45000000000005,
+     "t1": 386.4,
+     "y": 120
+    }
+   ],
+   "day": true,
+   "tea": true
+  },
+  {
+   "id": "B09.04b",
+   "block": "B09.04",
+   "start": 383.0,
+   "end": 420.956,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 386.4,
+       "x": 700,
+       "y": 400,
+       "w": 720,
+       "h": 180,
+       "font": 44,
+       "rot": -2,
+       "lines": [
+        {
+         "text": "February 2025 · research preview"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 387.8,
+       "x": 1260,
+       "y": 640,
+       "w": 560,
+       "h": 180,
+       "font": 48,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "May 2025 · launch"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B09.04c",
+   "block": "B09.04",
+   "start": 383.0,
+   "end": 420.956,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 389.725,
+       "x": 960,
+       "y": 420,
+       "w": 1200,
+       "h": 300,
+       "font": 62,
+       "lines": [
+        {
+         "text": "Sept 2025: over $500 million",
+         "fig": "$500 million"
+        },
+        {
+         "text": "run-rate (company figure)",
+         "t": 392.725
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 398.349,
+       "x": 960,
+       "y": 820,
+       "w": 1300,
+       "h": 200,
+       "font": 46,
+       "rot": 1,
+       "lines": [
+        {
+         "text": "a recent stretch × scaled to a full year"
+        }
+       ]
+      },
+      {
+       "k": "stamp",
+       "t0": 402.726,
+       "x": 1400,
+       "y": 300,
+       "w": 620,
+       "text": "a speed, not cash",
+       "font": 56
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B09.04d",
+   "block": "B09.04",
+   "start": 383.0,
+   "end": 420.956,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 405.714,
+       "x": 700,
+       "y": 520,
+       "w": 760,
+       "h": 560,
+       "title": "JetBrains developer survey, mid-2026",
+       "rows": 7,
+       "foot": "≈ 15,000 developers (F128)"
+      },
+      {
+       "k": "note",
+       "t0": 409.514,
+       "x": 1400,
+       "y": 300,
+       "w": 600,
+       "h": 200,
+       "font": 40,
+       "rot": 3,
+       "lines": [
+        {
+         "text": "JetBrains sells"
+        },
+        {
+         "text": "its own AI coding tools"
+        }
+       ]
+      },
+      {
+       "k": "chart",
+       "t0": 413.006,
+       "x": 1360,
+       "y": 700,
+       "w": 760,
+       "h": 460,
+       "title": "use Claude Code at work",
+       "pts": [
+        [
+         0.1,
+         0.36
+        ],
+        [
+         0.9,
+         0.78
+        ]
+       ],
+       "tDraw0": 413.006,
+       "tDraw1": 414.606,
+       "labels": [
+        {
+         "i": 0,
+         "text": "Jan 2026: 18 %",
+         "t": 413.206,
+         "dy": -24,
+         "size": 30
+        },
+        {
+         "i": 1,
+         "text": "≈ 39 %",
+         "t": 414.606,
+         "fig": true
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 415.406,
+       "x": 1520,
+       "y": 980,
+       "w": 360,
+       "h": 110,
+       "font": 36,
+       "lines": [
+        {
+         "text": "US: 47 %"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B10.01a",
+   "block": "B10.01",
+   "start": 420.956,
+   "end": 457.248,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 421.056,
+       "x": 960,
+       "y": 500,
+       "w": 900,
+       "h": 300,
+       "font": 80,
+       "lines": [
+        {
+         "text": "2025: $4.6 billion",
+         "fig": "$4.6 billion"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 425.249,
+       "x": 960,
+       "y": 860,
+       "w": 1100,
+       "h": 160,
+       "font": 44,
+       "rot": -1,
+       "lines": [
+        {
+         "text": "private investors: a higher price each time"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B10.01b",
+   "block": "B10.01",
+   "start": 420.956,
+   "end": 457.248,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 428.865,
+       "x": 960,
+       "y": 160,
+       "w": 900,
+       "h": 140,
+       "font": 48,
+       "lines": [
+        {
+         "text": "a funding round"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 431.007,
+       "x": 960,
+       "y": 500,
+       "w": 1300,
+       "h": 380,
+       "font": 54,
+       "lines": [
+        {
+         "text": "money → into the company"
+        },
+        {
+         "text": "shares → to the investors",
+         "t": 432.607
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 434.888,
+       "x": 960,
+       "y": 860,
+       "w": 1400,
+       "h": 200,
+       "font": 48,
+       "rot": 1,
+       "lines": [
+        {
+         "text": "price per share × all the shares = valuation"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B10.01c",
+   "block": "B10.01",
+   "start": 420.956,
+   "end": 457.248,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "rounds",
+       "t0": 441.148,
+       "x": 960,
+       "y": 540,
+       "w": 1500,
+       "h": 820,
+       "cards": [
+        {
+         "date": "Sept 2025",
+         "val": "$183bn",
+         "t": 444.106
+        },
+        {
+         "date": "Feb 2026",
+         "val": "$380bn",
+         "t": 449.226
+        },
+        {
+         "date": "May 2026",
+         "val": "$965bn",
+         "t": 453.071
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B10.02",
+   "block": "B10.02",
+   "start": 457.248,
+   "end": 473.98600000000005,
+   "set": "ipodesk",
+   "cast": [
+    {
+     "id": "CH11",
+     "cast": "CH11",
+     "look": "2022",
+     "x": 1120,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.4,
+     "actions": [
+      {
+       "do": "open",
+       "hand": "R",
+       "d": 60,
+       "t": 463.882
+      },
+      {
+       "do": "point",
+       "at": [
+        1500,
+        420
+       ],
+       "hand": "R",
+       "d": 60,
+       "t": 470.234
+      }
+     ],
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH03",
+     "cast": "CH03",
+     "look": "1995–1999",
+     "x": 560,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
+     "actions": [
+      {
+       "do": "cross",
+       "d": 120,
+       "t": 458.248
+      },
+      {
+       "do": "shake",
+       "d": 40,
+       "t": 467.643
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": false,
+   "lamp": "low"
+  },
+  {
+   "id": "B10.03",
+   "block": "B10.03",
+   "start": 473.98600000000005,
+   "end": 476.497,
+   "set": "robots",
+   "cast": [
+    {
+     "id": "CH44",
+     "cast": "CH44",
+     "look": "2026",
+     "x": 200,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
+     "actions": [
+      {
+       "do": "point",
+       "at": [
+        700,
+        560
+       ],
+       "hand": "R",
+       "d": 50,
+       "t": 473.636
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": true
+  },
+  {
+   "id": "B10.04a",
+   "block": "B10.04",
+   "start": 476.497,
+   "end": 500.016,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 476.547,
+       "x": 960,
+       "y": 200,
+       "w": 1100,
+       "h": 160,
+       "font": 48,
+       "lines": [
+        {
+         "text": "30 January 2026 · Claude Cowork plugins"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 478.747,
+       "x": 960,
+       "y": 560,
+       "w": 1200,
+       "h": 300,
+       "font": 60,
+       "lines": [
+        {
+         "text": "legal · finance · marketing"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 482.826,
+       "x": 960,
+       "y": 880,
+       "w": 1500,
+       "h": 170,
+       "font": 38,
+       "rot": -1,
+       "lines": [
+        {
+         "text": "ABC News: some investors saw a possible replacement for business software"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B10.04b",
+   "block": "B10.04",
+   "start": 476.147,
+   "end": 500.016,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "tickers",
+       "t0": 489.404,
+       "x": 960,
+       "y": 520,
+       "w": 1300,
+       "h": 460,
+       "rows": [
+        {
+         "name": "Thomson Reuters",
+         "pct": "▼ more than 15 %",
+         "t": 492.004
+        },
+        {
+         "name": "LegalZoom",
+         "pct": "▼ more than 15 %",
+         "t": 493.404
+        },
+        {
+         "name": "software · · ·",
+         "pct": "▼",
+         "t": 490.604
+        },
+        {
+         "name": "software · · ·",
+         "pct": "▼",
+         "t": 491.004
+        },
+        {
+         "name": "software · · ·",
+         "pct": "▼",
+         "t": 491.404
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B10.04c",
+   "block": "B10.04",
+   "start": 476.147,
+   "end": 500.016,
+   "set": "govcorridor",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "orderT": 1000000000.0
+  },
+  {
+   "id": "B11.01a",
+   "block": "B11.01",
+   "start": 500.016,
+   "end": 534.775,
+   "set": "govcorridor",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "February 2026",
+     "t0": 510.16,
+     "t1": 515.61,
+     "y": 120
+    }
+   ],
+   "orderT": 510.16
+  },
+  {
+   "id": "B11.01b",
+   "block": "B11.01",
+   "start": 500.016,
+   "end": 534.775,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 500.116,
+       "x": 960,
+       "y": 260,
+       "w": 1100,
+       "h": 150,
+       "font": 44,
+       "lines": [
+        {
+         "text": "two lines, by the prospectus's account"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 504.19,
+       "x": 620,
+       "y": 640,
+       "w": 700,
+       "h": 300,
+       "font": 46,
+       "rot": -2,
+       "lines": [
+        {
+         "text": "no mass domestic"
+        },
+        {
+         "text": "surveillance"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 506.79,
+       "x": 1320,
+       "y": 640,
+       "w": 700,
+       "h": 300,
+       "font": 46,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "no fully autonomous"
+        },
+        {
+         "text": "weapons"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "key": "grey",
+   "file": true
+  },
+  {
+   "id": "B11.01c",
+   "block": "B11.01",
+   "start": 500.016,
+   "end": 534.775,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 520.01,
+       "x": 960,
+       "y": 520,
+       "w": 1200,
+       "h": 560,
+       "title": "Pete Hegseth, post on X",
+       "rows": 3,
+       "quote": "America's warfighters will never be held hostage by the ideological whims of Big Tech.",
+       "source": "Pete Hegseth on X (F142)",
+       "qt": 523.188,
+       "qfont": 40
+      },
+      {
+       "k": "note",
+       "t0": 528.521,
+       "x": 960,
+       "y": 900,
+       "w": 1500,
+       "h": 150,
+       "font": 36,
+       "rot": -1,
+       "lines": [
+        {
+         "text": "and: no contractor, supplier or partner of the military may do business with Anthropic"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "key": "grey"
+  },
+  {
+   "id": "B11.02",
+   "block": "B11.02",
+   "start": 534.775,
+   "end": 551.021,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 534.975,
+       "x": 540,
+       "y": 520,
+       "w": 760,
+       "h": 720,
+       "title": "District court · Judge Rita Lin",
+       "rows": 6,
+       "rot": -2,
+       "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
+       "source": "N.D. Cal. ruling (F076)",
+       "qt": 536.555,
+       "qfont": 28
+      },
+      {
+       "k": "doc",
+       "t0": 544.632,
+       "x": 1380,
+       "y": 520,
+       "w": 760,
+       "h": 720,
+       "title": "Appeals court, D.C. · 2 to 1",
+       "rows": 6,
+       "rot": 2,
+       "quote": "these restrictions have stopped Claude from performing tasks requested by government users",
+       "source": "D.C. Circuit majority (F077)",
+       "qt": 546.032,
+       "qfont": 28
+      }
+     ]
+    }
+   ],
+   "key": "grey"
+  },
+  {
+   "id": "B11.03",
+   "block": "B11.03",
+   "start": 551.021,
+   "end": 554.021,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 534.975,
+       "x": 540,
+       "y": 520,
+       "w": 760,
+       "h": 720,
+       "title": "District court · Judge Rita Lin",
+       "rows": 6,
+       "rot": -2,
+       "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
+       "source": "N.D. Cal. ruling (F076)",
+       "qt": 536.555,
+       "qfont": 28
+      },
+      {
+       "k": "doc",
+       "t0": 544.632,
+       "x": 1380,
+       "y": 520,
+       "w": 760,
+       "h": 720,
+       "title": "Appeals court, D.C. · 2 to 1",
+       "rows": 6,
+       "rot": 2,
+       "quote": "these restrictions have stopped Claude from performing tasks requested by government users",
+       "source": "D.C. Circuit majority (F077)",
+       "qt": 546.032,
+       "qfont": 28
+      }
+     ]
+    }
+   ],
+   "key": "grey"
+  },
+  {
+   "id": "B11.04",
+   "block": "B11.04",
+   "start": 554.021,
+   "end": 570.9,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "doc",
+       "t0": 534.975,
+       "x": 540,
+       "y": 520,
+       "w": 760,
+       "h": 720,
+       "title": "District court · Judge Rita Lin",
+       "rows": 6,
+       "rot": -2,
+       "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
+       "source": "N.D. Cal. ruling (F076)",
+       "qt": 536.555,
+       "qfont": 28
+      },
+      {
+       "k": "doc",
+       "t0": 544.632,
+       "x": 1380,
+       "y": 520,
+       "w": 760,
+       "h": 720,
+       "title": "Appeals court, D.C. · 2 to 1",
+       "rows": 6,
+       "rot": 2,
+       "quote": "these restrictions have stopped Claude from performing tasks requested by government users",
+       "source": "D.C. Circuit majority (F077)",
+       "qt": 546.032,
+       "qfont": 28
+      },
+      {
+       "k": "stamp",
+       "t0": 554.321,
+       "x": 960,
+       "y": 540,
+       "w": 760,
+       "text": "under appeal · not final",
+       "font": 64,
+       "rot": -6
+      },
+      {
+       "k": "note",
+       "t0": 557.606,
+       "x": 960,
+       "y": 900,
+       "w": 1300,
+       "h": 150,
+       "font": 40,
+       "lines": [
+        {
+         "text": "the whole court, not a panel of three"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "key": "grey"
+  },
+  {
+   "id": "B12.01a",
+   "block": "B12.01",
+   "start": 570.9,
+   "end": 600.142,
+   "set": "ipodesk",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "day": false,
+   "lamp": "high"
+  },
+  {
+   "id": "B12.01b",
+   "block": "B12.01",
+   "start": 570.9,
+   "end": 600.142,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 570.9,
+       "x": 960,
+       "y": 480,
+       "w": 1400,
+       "h": 420,
+       "font": 54,
+       "lines": [
+        {
+         "text": "IPO: first sale of shares to the public"
+        },
+        {
+         "text": "then anyone can buy and sell them",
+         "t": 574.5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B12.01c",
+   "block": "B12.01",
+   "start": 570.9,
+   "end": 600.142,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 578.696,
+       "x": 640,
+       "y": 420,
+       "w": 760,
+       "h": 260,
+       "font": 48,
+       "rot": -2,
+       "lines": [
+        {
+         "text": "first plan: 825 million"
+        },
+        {
+         "text": "at $70–78",
+         "fig": "$70–78"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 580.496,
+       "x": 1320,
+       "y": 420,
+       "w": 760,
+       "h": 260,
+       "font": 48,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "raised: 980 million"
+        },
+        {
+         "text": "at $83 a share",
+         "fig": "$83"
+        }
+       ]
+      },
+      {
+       "k": "stamp",
+       "t0": 584.16,
+       "x": 960,
+       "y": 780,
+       "w": 760,
+       "text": "$81.34 billion · base deal",
+       "font": 60,
+       "colour": "#3f6dff",
+       "rot": -3
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 560
+   }
+  },
+  {
+   "id": "B12.01d",
+   "block": "B12.01",
+   "start": 570.9,
+   "end": 600.142,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 588.26,
+       "x": 960,
+       "y": 360,
+       "w": 1300,
+       "h": 220,
+       "font": 48,
+       "lines": [
+        {
+         "text": "the banks' extra shares"
+        },
+        {
+         "text": "used in full",
+         "t": 591.26
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 593.406,
+       "x": 960,
+       "y": 760,
+       "w": 1400,
+       "h": 280,
+       "font": 48,
+       "rot": 1,
+       "lines": [
+        {
+         "text": "+ $26.0 billion, same price",
+         "fig": "$26.0 billion"
+        },
+        {
+         "text": "7 chip and cloud partners · no vote",
+         "t": 596.006
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 560
+   }
+  },
+  {
+   "id": "B12.02",
+   "block": "B12.02",
+   "start": 600.142,
+   "end": 603.142,
+   "set": "hookopen",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "19 November 2026 · Nasdaq",
+     "t0": 600.3420000000001,
+     "y": 980
+    }
+   ]
+  },
+  {
+   "id": "B12.03",
+   "block": "B12.03",
+   "start": 603.142,
+   "end": 645.226,
+   "set": "ipodesk",
+   "cast": [
+    {
+     "id": "CH11",
+     "cast": "CH11",
+     "look": "2022",
+     "x": 1260,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.4,
+     "actions": [
+      {
+       "do": "point",
+       "at": [
+        1000,
+        680
+       ],
+       "hand": "R",
+       "d": 50,
+       "t": 613.888
+      },
+      {
+       "do": "chin",
+       "d": 60,
+       "t": 635.937
+      },
+      {
+       "do": "nod",
+       "amount": 5,
+       "t": 642.565
+      }
+     ],
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH03",
+     "cast": "CH03",
+     "look": "1995–1999",
+     "x": 560,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": 8,
+       "d": 50,
+       "t": 611.081
+      },
+      {
+       "do": "look-down",
+       "d": 90,
+       "t": 615.723
+      },
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.4,
+       "d": 40,
+       "t": 639.121
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": false,
+   "lamp": "high"
+  },
+  {
+   "id": "B12.03b",
+   "block": "B12.03",
+   "start": 603.142,
+   "end": 644.876,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "tower",
+       "t0": 603.542,
+       "x": 960,
+       "y": 520,
+       "w": 1100,
+       "h": 820,
+       "label": "net loss $104.0bn",
+       "share": 0.9067307692307692,
+       "tMirror": 616.323,
+       "mirrorLabel": "$94.3bn: an accounting charge",
+       "cash": "cash from operations: +$6.6bn, nine months",
+       "cashT": 641.765
+      },
+      {
+       "k": "note",
+       "t0": 603.342,
+       "x": 1500,
+       "y": 120,
+       "w": 560,
+       "h": 120,
+       "font": 36,
+       "rot": 2,
+       "lines": [
+        {
+         "text": "first nine months of 2026"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B12.03c",
+   "block": "B12.03",
+   "start": 603.142,
+   "end": 644.876,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 620.084,
+       "x": 960,
+       "y": 500,
+       "w": 1400,
+       "h": 560,
+       "font": 50,
+       "lines": [
+        {
+         "text": "loans that can turn into shares"
+        },
+        {
+         "text": "company value ↑ → those shares worth more",
+         "t": 626.73
+        },
+        {
+         "text": "notes marked up = a loss on paper",
+         "t": 630.927
+        },
+        {
+         "text": "no cash went out",
+         "t": 633.727
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B12.04",
+   "block": "B12.04",
+   "start": 645.226,
+   "end": 670.974,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "chart",
+       "t0": 644.976,
+       "x": 960,
+       "y": 470,
+       "w": 1400,
+       "h": 700,
+       "title": "sketch: only the marked points are documented",
+       "ref": 0.329,
+       "refLabel": "IPO price $83",
+       "pts": [
+        [
+         0.02,
+         0.736
+        ],
+        [
+         0.15,
+         0.457
+        ],
+        [
+         0.3,
+         0.198
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.7,
+         0.714
+        ],
+        [
+         0.92,
+         0.888
+        ]
+       ],
+       "tDraw0": 645.276,
+       "tDraw1": 653.856,
+       "labels": [
+        {
+         "i": 0,
+         "text": "$111.50 first trade",
+         "t": 645.276,
+         "dy": -24,
+         "size": 30
+        },
+        {
+         "i": 2,
+         "text": "$73.85",
+         "t": 648.876,
+         "dy": 50,
+         "fig": true
+        },
+        {
+         "i": 5,
+         "text": "$122.18 record close",
+         "t": 653.256,
+         "dy": -24,
+         "size": 30,
+         "fig": true
+        }
+       ]
+      },
+      {
+       "k": "doc",
+       "t0": 655.3,
+       "x": 1500,
+       "y": 860,
+       "w": 620,
+       "h": 300,
+       "title": "Gary Gensler, CNN",
+       "rows": 1,
+       "quote": "It's already a bubble",
+       "source": "former SEC chair",
+       "qt": 658.3,
+       "qfont": 34,
+       "rot": 3
+      },
+      {
+       "k": "note",
+       "t0": 660.454,
+       "x": 520,
+       "y": 860,
+       "w": 760,
+       "h": 330,
+       "font": 38,
+       "rot": -2,
+       "lines": [
+        {
+         "text": "prospectus, risk factors:"
+        },
+        {
+         "text": "small drops in performance"
+        },
+        {
+         "text": "→ customers could switch"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 667.034,
+       "x": 960,
+       "y": 200,
+       "w": 1300,
+       "h": 160,
+       "font": 52,
+       "lines": [
+        {
+         "text": "who paid the $81 billion?",
+         "fig": "$81 billion"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B13.01",
+   "block": "B13.01",
+   "start": 670.974,
+   "end": 684.128,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 671.074,
+       "x": 960,
+       "y": 300,
+       "w": 1500,
+       "h": 420,
+       "font": 56,
+       "lines": [
+        {
+         "text": "How did they raise $81 billion?",
+         "fig": "$81 billion",
+         "tick": 680.846
+        },
+        {
+         "text": "Why so fast?",
+         "t": 671.574
+        },
+        {
+         "text": "Who is behind it?",
+         "t": 671.974
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 673.174,
+       "x": 960,
+       "y": 760,
+       "w": 1400,
+       "h": 300,
+       "font": 48,
+       "rot": 1,
+       "lines": [
+        {
+         "text": "980 million shares at $83",
+         "fig": "$83"
+        },
+        {
+         "text": "mostly new shares · a few sold by holders",
+         "t": 677.846
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B13.02",
+   "block": "B13.02",
+   "start": 684.128,
+   "end": 699.499,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "chart",
+       "t0": 684.328,
+       "x": 960,
+       "y": 440,
+       "w": 1300,
+       "h": 640,
+       "title": "quarterly revenue (prospectus)",
+       "pts": [
+        [
+         0.05,
+         0.0
+        ],
+        [
+         0.95,
+         0.95
+        ]
+       ],
+       "tDraw0": 686.128,
+       "tDraw1": 692.089,
+       "labels": [
+        {
+         "i": 0,
+         "text": "$0 · early 2023",
+         "t": 686.128,
+         "dy": -30,
+         "fig": true
+        },
+        {
+         "i": 1,
+         "text": "$17.0 billion · Q3 2026",
+         "t": 691.689,
+         "dy": 50,
+         "fig": true
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 694.766,
+       "x": 960,
+       "y": 900,
+       "w": 1300,
+       "h": 160,
+       "font": 40,
+       "rot": -1,
+       "lines": [
+        {
+         "text": "JetBrains survey: Claude Code in many developers' working day"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true,
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B13.03",
+   "block": "B13.03",
+   "start": 699.499,
+   "end": 710.148,
+   "set": "park",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 640,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.2,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH21",
+     "cast": "CH21",
+     "look": "2020–2021",
+     "x": 1160,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.2,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH22",
+     "cast": "CH22",
+     "look": "2024–2025",
+     "x": 1420,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.3,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30a",
+     "cast": "CH30",
+     "look": "CH30 co-founder A",
+     "x": 380,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.4,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30b",
+     "cast": "CH30",
+     "look": "CH30 co-founder B",
+     "x": 900,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.1,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30c",
+     "cast": "CH30",
+     "look": "CH30 co-founder C",
+     "x": 1680,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.4,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": true,
+   "names": [
+    {
+     "text": "Dario Amodei",
+     "i": 1
+    },
+    {
+     "text": "Daniela Amodei",
+     "i": 3
+    },
+    {
+     "text": "Boris Cherny",
+     "i": 4
+    }
+   ],
+   "namesT": 702.899
+  },
+  {
+   "id": "B13.03b",
+   "block": "B13.03",
+   "start": 699.499,
+   "end": 710.148,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "note",
+       "t0": 705.823,
+       "x": 960,
+       "y": 520,
+       "w": 1400,
+       "h": 400,
+       "font": 46,
+       "lines": [
+        {
+         "text": "founders' share: 50.1 % of the general vote"
+        },
+        {
+         "text": "a trust elects most of the board",
+         "t": 707.423
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "file": true
+  },
+  {
+   "id": "B13.04",
+   "block": "B13.04",
+   "start": 710.148,
+   "end": 722.897,
+   "set": "ipodesk",
+   "cast": [
+    {
+     "id": "CH03",
+     "cast": "CH03",
+     "look": "1995–1999",
+     "x": 900,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.1,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 90,
+       "t": 713.148
+      },
+      {
+       "do": "shrug",
+       "d": 50,
+       "t": 719.918
+      }
+     ],
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": false,
+   "lamp": "low"
+  },
+  {
+   "id": "B13.05",
+   "block": "B13.05",
+   "start": 722.897,
+   "end": 732.438,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "dime",
+       "t0": 722.547,
+       "x": 960,
+       "y": 520,
+       "slow": 5
+      },
+      {
+       "k": "note",
+       "t0": 723.547,
+       "x": 960,
+       "y": 860,
+       "w": 1400,
+       "h": 200,
+       "font": 44,
+       "lines": [
+        {
+         "text": "≈ $900 billion of commitments · mostly computing power · to 2045",
+         "fig": "$900 billion"
+        }
+       ]
+      },
+      {
+       "k": "note",
+       "t0": 730.338,
+       "x": 960,
+       "y": 180,
+       "w": 900,
+       "h": 140,
+       "font": 48,
+       "lines": [
+        {
+         "text": "customers can still switch"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lampCone": {
+    "x": 960,
+    "y": 520
+   }
+  },
+  {
+   "id": "B13.06",
+   "block": "B13.06",
+   "start": 732.438,
+   "end": 735.438,
+   "set": "desk",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "papers",
+     "papers": [
+      {
+       "k": "dime",
+       "t0": 722.547,
+       "x": 960,
+       "y": 520,
+       "slow": 6
+      }
+     ]
+    }
+   ],
+   "lampCone": {
+    "x": 960,
+    "y": 520,
+    "fade": 732.438
+   }
   }
  ],
  "shots": [
@@ -1082,7 +4318,7 @@
    "id": "SH02.02.02",
    "block": "B02.02",
    "start": 42.649,
-   "end": 45.124,
+   "end": 45.474000000000004,
    "size": "close-up",
    "layers": [
     {
@@ -1105,7 +4341,7 @@
   {
    "id": "SH02.03.01",
    "block": "B02.03",
-   "start": 45.124,
+   "start": 45.474000000000004,
    "end": 47.544,
    "size": "wide",
    "layers": [
@@ -1319,7 +4555,7 @@
    "id": "SH03.02.01",
    "block": "B03.02",
    "start": 76.566,
-   "end": 83.875,
+   "end": 84.225,
    "size": "medium",
    "layers": [
     {
@@ -1342,7 +4578,7 @@
   {
    "id": "SH03.03.01",
    "block": "B03.03",
-   "start": 83.875,
+   "start": 84.225,
    "end": 87.875,
    "size": "close-up",
    "layers": [
@@ -1621,7 +4857,7 @@
    "id": "SH04.02.04",
    "block": "B04.02",
    "start": 133.745,
-   "end": 137.009,
+   "end": 137.35899999999998,
    "size": "close-up",
    "layers": [
     {
@@ -1644,7 +4880,7 @@
   {
    "id": "SH04.03.01",
    "block": "B04.03",
-   "start": 137.009,
+   "start": 137.35899999999998,
    "end": 144.479,
    "size": "insert",
    "layers": [
@@ -1700,6 +4936,5018 @@
      960,
      540,
      1.0
+    ]
+   }
+  },
+  {
+   "id": "SH05.01.01",
+   "block": "B05.01",
+   "start": 150.796,
+   "end": 152.596,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH41",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH31a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH31b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.01",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH41",
+     "CH31a",
+     "CH31b"
+    ],
+    "move": "push-in",
+    "why": "a party at night; the toast to the room"
+   }
+  },
+  {
+   "id": "SH05.01.02",
+   "block": "B05.01",
+   "start": 152.596,
+   "end": 154.641,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.01",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "Dario apart, silent: hold on him"
+   }
+  },
+  {
+   "id": "SH05.02.01",
+   "block": "B05.02",
+   "start": 154.641,
+   "end": 156.691,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.02",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "December 2020: he walks out with a box"
+   }
+  },
+  {
+   "id": "SH05.02.02",
+   "block": "B05.02",
+   "start": 156.691,
+   "end": 158.32,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.02b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "OpenAI's own note: VP of research leaves",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "SH05.02.03",
+   "block": "B05.02",
+   "start": 158.32,
+   "end": 160.72,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.02",
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH20",
+     "CH21"
+    ],
+    "move": "push-in",
+    "why": "his sister Daniela follows"
+   }
+  },
+  {
+   "id": "SH05.02.04",
+   "block": "B05.02",
+   "start": 160.72,
+   "end": 163.616,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.02",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20",
+     "CH21",
+     "CH30a",
+     "CH30b"
+    ],
+    "move": "pull-back",
+    "why": "a handful of others, unnamed silhouettes"
+   }
+  },
+  {
+   "id": "SH05.02.05",
+   "block": "B05.02",
+   "start": 163.616,
+   "end": 165.952,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.02",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "hold",
+    "why": "why they left depends on who tells it"
+   }
+  },
+  {
+   "id": "SH05.03.01",
+   "block": "B05.03",
+   "start": 165.952,
+   "end": 168.152,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "corridor"
+     }
+    }
+   ],
+   "scene": "B05.03",
+   "camera": {
+    "move": "hold",
+    "why": "the same corridor, empty now",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH05.03.02",
+   "block": "B05.03",
+   "start": 168.152,
+   "end": 172.56,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "what Dario told Fortune: two beliefs",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH05.03.03",
+   "block": "B05.03",
+   "start": 172.56,
+   "end": 176.06,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.03",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "we really trusted each other"
+   }
+  },
+  {
+   "id": "SH05.03.04",
+   "block": "B05.03",
+   "start": 176.06,
+   "end": 180.506,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.03",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "our own company: hold on his face"
+   }
+  },
+  {
+   "id": "SH05.04.01",
+   "block": "B05.04",
+   "start": 180.506,
+   "end": 182.156,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "another side: the Journal's report",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH05.04.02",
+   "block": "B05.04",
+   "start": 182.156,
+   "end": 185.995,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "power and credit: the quoted line",
+    "from": [
+     960,
+     700,
+     1.35
+    ],
+    "to": [
+     960,
+     700,
+     1.42
+    ]
+   }
+  },
+  {
+   "id": "SH05.05.01",
+   "block": "B05.05",
+   "start": 185.995,
+   "end": 187.995,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30c",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.05",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20",
+     "CH21",
+     "CH30a",
+     "CH30b",
+     "CH30c"
+    ],
+    "move": "pull-back",
+    "why": "January 2021: seven co-founders, a circle of folding chairs"
+   }
+  },
+  {
+   "id": "SH05.05.02",
+   "block": "B05.05",
+   "start": 187.995,
+   "end": 190.35,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.05",
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH20",
+     "CH21"
+    ],
+    "move": "push-in",
+    "why": "Dario and Daniela, side by side"
+   }
+  },
+  {
+   "id": "SH05.05.03",
+   "block": "B05.05",
+   "start": 190.35,
+   "end": 192.75,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.05b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a list of names, one circled (the other names are not documented: blank lines)",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     500,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "SH05.05.04",
+   "block": "B05.05",
+   "start": 192.75,
+   "end": 195.003,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.05b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "human-centred, and the domain was free",
+    "from": [
+     1100,
+     640,
+     1.2
+    ],
+    "to": [
+     1180,
+     700,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH05.05.05",
+   "block": "B05.05",
+   "start": 195.003,
+   "end": 198.203,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30c",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.05",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20",
+     "CH21",
+     "CH30a",
+     "CH30b",
+     "CH30c"
+    ],
+    "move": "push-in",
+    "why": "during Covid: lunch in the park every week"
+   }
+  },
+  {
+   "id": "SH05.05.06",
+   "block": "B05.05",
+   "start": 198.203,
+   "end": 201.93,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH30b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.05",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH30b"
+    ],
+    "move": "push-in",
+    "why": "they brought their own chairs"
+   }
+  },
+  {
+   "id": "SH05.05.07",
+   "block": "B05.05",
+   "start": 201.93,
+   "end": 205.33,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.05c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the plan, written down: build, be careful, publish",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     480,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH05.05.08",
+   "block": "B05.05",
+   "start": 205.33,
+   "end": 209.17,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B05.05c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "publish what they learned",
+    "from": [
+     960,
+     600,
+     1.2
+    ],
+    "to": [
+     960,
+     640,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH05.05.09",
+   "block": "B05.05",
+   "start": 209.17,
+   "end": 211.37,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30c",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.05",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20",
+     "CH21",
+     "CH30a",
+     "CH30b",
+     "CH30c"
+    ],
+    "move": "hold",
+    "why": "a lab with no product"
+   }
+  },
+  {
+   "id": "SH05.05.10",
+   "block": "B05.05",
+   "start": 211.37,
+   "end": 213.988,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B05.05",
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH20",
+     "CH30b"
+    ],
+    "move": "push-in",
+    "why": "who would pay for that?"
+   }
+  },
+  {
+   "id": "SH05.06.01",
+   "block": "B05.06",
+   "start": 213.988,
+   "end": 215.988,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "park"
+     }
+    }
+   ],
+   "scene": "B05.06",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a card pinned to a chair: where the story stops",
+    "from": [
+     960,
+     600,
+     1.1
+    ],
+    "to": [
+     960,
+     640,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "SH05.07.01",
+   "block": "B05.07",
+   "start": 215.988,
+   "end": 219.988,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "park"
+     }
+    }
+   ],
+   "scene": "B05.07",
+   "camera": {
+    "move": "slow pan",
+    "why": "the chairs folded and gone; the empty park",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH06.01.01",
+   "block": "B06.01",
+   "start": 219.988,
+   "end": 221.954,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B06.01a",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "the CEO; their first answer was a method"
+   }
+  },
+  {
+   "id": "SH06.01.02",
+   "block": "B06.01",
+   "start": 221.954,
+   "end": 226.534,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "December 2022: the paper",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH06.01.03",
+   "block": "B06.01",
+   "start": 226.534,
+   "end": 230.638,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "only a list of rules, or principles",
+    "from": [
+     960,
+     620,
+     1.3
+    ],
+    "to": [
+     960,
+     640,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH06.01.04",
+   "block": "B06.01",
+   "start": 230.638,
+   "end": 233.838,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "answer, critique...",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH06.01.05",
+   "block": "B06.01",
+   "start": 233.838,
+   "end": 237.57,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.01c",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "...revise, learn",
+    "from": [
+     960,
+     560,
+     1.12
+    ],
+    "to": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH06.01.06",
+   "block": "B06.01",
+   "start": 237.57,
+   "end": 242.95,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "marking its own homework with the rulebook open",
+    "from": [
+     1200,
+     700,
+     1.2
+    ],
+    "to": [
+     1300,
+     760,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "SH06.02.01",
+   "block": "B06.02",
+   "start": 242.95,
+   "end": 246.877,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "14 March 2023: the company introduced Claude",
+    "from": [
+     960,
+     500,
+     1.0
+    ],
+    "to": [
+     960,
+     470,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "SH06.02.02",
+   "block": "B06.02",
+   "start": 246.877,
+   "end": 252.138,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "months of work with partners",
+    "from": [
+     920,
+     760,
+     1.2
+    ],
+    "to": [
+     960,
+     780,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH06.02.03",
+   "block": "B06.02",
+   "start": 252.138,
+   "end": 254.555,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "revenue until then: zero",
+    "from": [
+     1460,
+     330,
+     1.5
+    ],
+    "to": [
+     1480,
+     320,
+     1.55
+    ]
+   }
+  },
+  {
+   "id": "SH06.03.01",
+   "block": "B06.03",
+   "start": 254.555,
+   "end": 257.155,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "engdesk"
+     }
+    }
+   ],
+   "scene": "B06.03a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the office late at night, most desks empty (mood only)",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "SH06.03.02",
+   "block": "B06.03",
+   "start": 257.155,
+   "end": 262.615,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "FTX: the estate agreed to sell most of the stake",
+    "from": [
+     640,
+     500,
+     1.4
+    ],
+    "to": [
+     640,
+     520,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "SH06.03.03",
+   "block": "B06.03",
+   "start": 262.615,
+   "end": 267.309,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Amazon lent money through convertible notes",
+    "from": [
+     1300,
+     480,
+     1.4
+    ],
+    "to": [
+     1300,
+     500,
+     1.48
+    ]
+   }
+  },
+  {
+   "id": "SH06.03.04",
+   "block": "B06.03",
+   "start": 267.309,
+   "end": 273.166,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.03c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "what a convertible note is",
+    "from": [
+     960,
+     500,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH06.03.05",
+   "block": "B06.03",
+   "start": 273.166,
+   "end": 277.111,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.03b",
+   "camera": {
+    "move": "hold",
+    "why": "keep that in mind: the two cards on the file",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH06.03.06",
+   "block": "B06.03",
+   "start": 277.111,
+   "end": 281.634,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B06.03d",
+   "camera": {
+    "move": "slow push-in",
+    "why": "lost money every year, by its own account",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH06.03.07",
+   "block": "B06.03",
+   "start": 281.634,
+   "end": 285.411,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "engdesk"
+     }
+    }
+   ],
+   "scene": "B06.03a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "would anyone pay for a careful model?",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH07.01.01",
+   "block": "B07.01",
+   "start": 285.411,
+   "end": 288.543,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the first year's revenue, under a lamp",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.01",
+   "block": "B07.02",
+   "start": 288.543,
+   "end": 291.543,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "March 2024: the Claude 3 family",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.02",
+   "block": "B07.02",
+   "start": 291.543,
+   "end": 295.833,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Haiku, Sonnet and Opus, smallest to biggest",
+    "from": [
+     960,
+     520,
+     1.05
+    ],
+    "to": [
+     960,
+     500,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.03",
+   "block": "B07.02",
+   "start": 295.833,
+   "end": 298.433,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the smallest is the fastest",
+    "from": [
+     620,
+     600,
+     1.4
+    ],
+    "to": [
+     620,
+     620,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.04",
+   "block": "B07.02",
+   "start": 298.433,
+   "end": 301.535,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the biggest is the most capable",
+    "from": [
+     1300,
+     520,
+     1.3
+    ],
+    "to": [
+     1300,
+     500,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.05",
+   "block": "B07.02",
+   "start": 301.535,
+   "end": 305.826,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "pick the balance: intelligence, speed, cost",
+    "from": [
+     700,
+     820,
+     1.25
+    ],
+    "to": [
+     760,
+     840,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.06",
+   "block": "B07.02",
+   "start": 305.826,
+   "end": 310.916,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "hold",
+    "why": "by the company's account, adoption followed",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.07",
+   "block": "B07.02",
+   "start": 310.916,
+   "end": 315.016,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "revenue in 2024",
+    "from": [
+     1440,
+     880,
+     1.5
+    ],
+    "to": [
+     1440,
+     890,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "SH07.02.08",
+   "block": "B07.02",
+   "start": 315.016,
+   "end": 319.017,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B07.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "but so far, Claude mostly talked",
+    "from": [
+     960,
+     300,
+     1.2
+    ],
+    "to": [
+     960,
+     260,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH08.01.01",
+   "block": "B08.01",
+   "start": 319.017,
+   "end": 324.557,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B08.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "October 2024: a new skill in public beta",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     500,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH08.01.02",
+   "block": "B08.01",
+   "start": 324.557,
+   "end": 326.757,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B08.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "look at a screen, move a cursor",
+    "from": [
+     960,
+     500,
+     1.06
+    ],
+    "to": [
+     860,
+     420,
+     1.254
+    ],
+    "capped": "zoom 1.3 → 1.254 (≤ 0.12 ×/s)"
+   }
+  },
+  {
+   "id": "SH08.01.03",
+   "block": "B08.01",
+   "start": 326.757,
+   "end": 329.075,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B08.01",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "click and type: the form fills itself",
+    "from": [
+     860,
+     420,
+     1.3
+    ],
+    "to": [
+     960,
+     520,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH08.01.04",
+   "block": "B08.01",
+   "start": 329.075,
+   "end": 332.184,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B08.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the company itself: still experimental",
+    "from": [
+     1280,
+     780,
+     1.5
+    ],
+    "to": [
+     1300,
+     790,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "SH08.01.05",
+   "block": "B08.01",
+   "start": 332.184,
+   "end": 335.784,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B08.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "tools, memory, extended thinking",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     500,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH08.01.06",
+   "block": "B08.01",
+   "start": 335.784,
+   "end": 340.03,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B08.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the pieces that let a model work on its own, by its account",
+    "from": [
+     960,
+     600,
+     1.2
+    ],
+    "to": [
+     960,
+     640,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH08.01.07",
+   "block": "B08.01",
+   "start": 340.03,
+   "end": 344.406,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B08.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "one engineer let it type in his terminal",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH09.01.01",
+   "block": "B09.01",
+   "start": 344.406,
+   "end": 348.746,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH22",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.01",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH22"
+    ],
+    "move": "push-in",
+    "why": "Boris Cherny at his desk; no master plan"
+   }
+  },
+  {
+   "id": "SH09.01.02",
+   "block": "B09.01",
+   "start": 348.746,
+   "end": 352.346,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "his first tool: the terminal reacts to music",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     840,
+     470,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "SH09.01.03",
+   "block": "B09.01",
+   "start": 352.346,
+   "end": 356.119,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH22",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.01",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH22"
+    ],
+    "move": "push-in",
+    "why": "something odd, in his words"
+   }
+  },
+  {
+   "id": "SH09.01.04",
+   "block": "B09.01",
+   "start": 356.119,
+   "end": 360.78,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "access to the terminal and the ability to code",
+    "from": [
+     700,
+     520,
+     1.25
+    ],
+    "to": [
+     760,
+     540,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "SH09.01.05",
+   "block": "B09.01",
+   "start": 360.78,
+   "end": 364.18,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "colleagues started using it: the chart",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH09.01.06",
+   "block": "B09.01",
+   "start": 364.18,
+   "end": 367.336,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "vertical, like, for days",
+    "from": [
+     1100,
+     400,
+     1.35
+    ],
+    "to": [
+     1120,
+     380,
+     1.42
+    ]
+   }
+  },
+  {
+   "id": "SH09.01.07",
+   "block": "B09.01",
+   "start": 367.336,
+   "end": 369.936,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a small team formed around it",
+    "from": [
+     1400,
+     860,
+     1.5
+    ],
+    "to": [
+     1420,
+     870,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "SH09.01.08",
+   "block": "B09.01",
+   "start": 369.936,
+   "end": 372.995,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH22",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.01",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH22"
+    ],
+    "move": "push-in",
+    "why": "the side project became a core tool"
+   }
+  },
+  {
+   "id": "SH09.02.01",
+   "block": "B09.02",
+   "start": 372.995,
+   "end": 374.795,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.02",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH02"
+    ],
+    "move": "push-in",
+    "why": "a developer's flat at night, one lamp, a terminal"
+   }
+  },
+  {
+   "id": "SH09.02.02",
+   "block": "B09.02",
+   "start": 374.795,
+   "end": 376.163,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.02",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH02"
+    ],
+    "move": "push-in",
+    "why": "find the bug I've been chasing all week"
+   }
+  },
+  {
+   "id": "SH09.02.03",
+   "block": "B09.02",
+   "start": 376.163,
+   "end": 378.966,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.02",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH02"
+    ],
+    "move": "push-in",
+    "why": "the test turns green: his face"
+   }
+  },
+  {
+   "id": "SH09.02.04",
+   "block": "B09.02",
+   "start": 378.966,
+   "end": 381.576,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.02",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH02"
+    ],
+    "move": "hold",
+    "why": "now I have to check the test: hold"
+   }
+  },
+  {
+   "id": "SH09.03.01",
+   "block": "B09.03",
+   "start": 381.576,
+   "end": 383.35,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH43",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.03",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH43"
+    ],
+    "move": "push-in",
+    "why": "a teenager in front of the simple website she made: wait... I made that?"
+   }
+  },
+  {
+   "id": "SH09.04.01",
+   "block": "B09.04",
+   "start": 383.35,
+   "end": 386.4,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH02",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B09.04a",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH02"
+    ],
+    "move": "push-in",
+    "why": "the next afternoon: feet on the table, tea, the laptop writes by itself"
+   }
+  },
+  {
+   "id": "SH09.04.02",
+   "block": "B09.04",
+   "start": 386.4,
+   "end": 389.725,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "research preview, then the launch",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.03",
+   "block": "B09.04",
+   "start": 389.725,
+   "end": 393.125,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "over $500 million in run-rate revenue, the company said",
+    "from": [
+     960,
+     420,
+     1.2
+    ],
+    "to": [
+     960,
+     420,
+     1.28
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.04",
+   "block": "B09.04",
+   "start": 393.125,
+   "end": 398.349,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "run-rate is the company's own measure",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.05",
+   "block": "B09.04",
+   "start": 398.349,
+   "end": 402.726,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a recent stretch, scaled up to a full year",
+    "from": [
+     960,
+     800,
+     1.35
+    ],
+    "to": [
+     960,
+     810,
+     1.42
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.06",
+   "block": "B09.04",
+   "start": 402.726,
+   "end": 405.714,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a speed, not money already in the bank",
+    "from": [
+     1300,
+     320,
+     1.4
+    ],
+    "to": [
+     1340,
+     310,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.07",
+   "block": "B09.04",
+   "start": 405.714,
+   "end": 409.514,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04d",
+   "camera": {
+    "move": "slow push-in",
+    "why": "JetBrains surveyed about fifteen thousand developers",
+    "from": [
+     700,
+     520,
+     1.25
+    ],
+    "to": [
+     700,
+     500,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.08",
+   "block": "B09.04",
+   "start": 409.514,
+   "end": 413.006,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04d",
+   "camera": {
+    "move": "slow push-in",
+    "why": "and JetBrains sells its own AI coding tools",
+    "from": [
+     1400,
+     320,
+     1.5
+    ],
+    "to": [
+     1400,
+     310,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.09",
+   "block": "B09.04",
+   "start": 413.006,
+   "end": 417.785,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04d",
+   "camera": {
+    "move": "slow push-in",
+    "why": "around 39 percent used it at work",
+    "from": [
+     1360,
+     720,
+     1.3
+    ],
+    "to": [
+     1380,
+     740,
+     1.38
+    ]
+   }
+  },
+  {
+   "id": "SH09.04.10",
+   "block": "B09.04",
+   "start": 417.785,
+   "end": 420.956,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B09.04d",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "developers took it up; then the money came",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     0.94
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.01",
+   "block": "B10.01",
+   "start": 420.956,
+   "end": 425.249,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "2025 revenue: $4.6 billion",
+    "from": [
+     960,
+     500,
+     1.1
+    ],
+    "to": [
+     960,
+     500,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.02",
+   "block": "B10.01",
+   "start": 425.249,
+   "end": 428.865,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "investors kept paying a higher price",
+    "from": [
+     960,
+     820,
+     1.25
+    ],
+    "to": [
+     960,
+     840,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.03",
+   "block": "B10.01",
+   "start": 428.865,
+   "end": 431.007,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "how a funding round works",
+    "from": [
+     960,
+     300,
+     1.2
+    ],
+    "to": [
+     960,
+     280,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.04",
+   "block": "B10.01",
+   "start": 431.007,
+   "end": 434.888,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "money in, shares out",
+    "from": [
+     960,
+     500,
+     1.15
+    ],
+    "to": [
+     960,
+     500,
+     1.22
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.05",
+   "block": "B10.01",
+   "start": 434.888,
+   "end": 437.888,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the price puts a value on the whole company",
+    "from": [
+     960,
+     860,
+     1.3
+    ],
+    "to": [
+     960,
+     860,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.06",
+   "block": "B10.01",
+   "start": 437.888,
+   "end": 441.148,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "new money included: the valuation",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.07",
+   "block": "B10.01",
+   "start": 441.148,
+   "end": 444.106,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01c",
+   "camera": {
+    "move": "hold",
+    "why": "each round higher than the last",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.08",
+   "block": "B10.01",
+   "start": 444.106,
+   "end": 449.226,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "September 2025: $183 billion",
+    "from": [
+     500,
+     760,
+     1.4
+    ],
+    "to": [
+     520,
+     740,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.09",
+   "block": "B10.01",
+   "start": 449.226,
+   "end": 453.071,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "February 2026: $380 billion",
+    "from": [
+     960,
+     540,
+     1.3
+    ],
+    "to": [
+     980,
+     520,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.10",
+   "block": "B10.01",
+   "start": 453.071,
+   "end": 455.071,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "May 2026: $965 billion",
+    "from": [
+     1400,
+     320,
+     1.4
+    ],
+    "to": [
+     1400,
+     310,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH10.01.11",
+   "block": "B10.01",
+   "start": 455.071,
+   "end": 457.248,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.01c",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "the whole staircase",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     0.96
+    ]
+   }
+  },
+  {
+   "id": "SH10.02.01",
+   "block": "B10.02",
+   "start": 457.248,
+   "end": 460.448,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B10.02",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH03",
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "the IPO desk at night; the investor wants an explanation"
+   }
+  },
+  {
+   "id": "SH10.02.02",
+   "block": "B10.02",
+   "start": 460.448,
+   "end": 463.882,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B10.02",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "a company that was sitting in a park"
+   }
+  },
+  {
+   "id": "SH10.02.03",
+   "block": "B10.02",
+   "start": 463.882,
+   "end": 467.643,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B10.02",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "somebody paid more than the last one"
+   }
+  },
+  {
+   "id": "SH10.02.04",
+   "block": "B10.02",
+   "start": 467.643,
+   "end": 470.234,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B10.02",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "that's not a reason, that's a queue"
+   }
+  },
+  {
+   "id": "SH10.02.05",
+   "block": "B10.02",
+   "start": 470.234,
+   "end": 473.98600000000005,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B10.02",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "who's using it, and who's scared of it: hold"
+   }
+  },
+  {
+   "id": "SH10.03.01",
+   "block": "B10.03",
+   "start": 473.98600000000005,
+   "end": 476.497,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "robots"
+     }
+    }
+   ],
+   "scene": "B10.03",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a small office in the morning; the boss and a row of drawn robots: who's on the invoices today?",
+    "from": [
+     960,
+     560,
+     1.0
+    ],
+    "to": [
+     960,
+     560,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH10.04.01",
+   "block": "B10.04",
+   "start": 476.497,
+   "end": 478.747,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.04a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "late January 2026: plugins for office work",
+    "from": [
+     960,
+     300,
+     1.2
+    ],
+    "to": [
+     960,
+     280,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH10.04.02",
+   "block": "B10.04",
+   "start": 478.747,
+   "end": 482.826,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.04a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "legal, finance and marketing",
+    "from": [
+     960,
+     560,
+     1.15
+    ],
+    "to": [
+     960,
+     560,
+     1.22
+    ]
+   }
+  },
+  {
+   "id": "SH10.04.03",
+   "block": "B10.04",
+   "start": 482.826,
+   "end": 489.404,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.04a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "what ABC News reported some investors saw",
+    "from": [
+     960,
+     860,
+     1.25
+    ],
+    "to": [
+     960,
+     870,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH10.04.04",
+   "block": "B10.04",
+   "start": 489.404,
+   "end": 491.804,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.04b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "days later, software stocks fell",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH10.04.05",
+   "block": "B10.04",
+   "start": 491.804,
+   "end": 496.89,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B10.04b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Thomson Reuters and LegalZoom, more than 15 % each",
+    "from": [
+     960,
+     400,
+     1.3
+    ],
+    "to": [
+     980,
+     400,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH10.04.06",
+   "block": "B10.04",
+   "start": 496.89,
+   "end": 500.016,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "govcorridor"
+     }
+    }
+   ],
+   "scene": "B10.04c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "weeks later, the government moved",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.01",
+   "block": "B11.01",
+   "start": 500.016,
+   "end": 504.19,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "two lines drawn in public",
+    "from": [
+     960,
+     300,
+     1.2
+    ],
+    "to": [
+     960,
+     280,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.02",
+   "block": "B11.01",
+   "start": 504.19,
+   "end": 506.79,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "not mass domestic surveillance",
+    "from": [
+     620,
+     640,
+     1.4
+    ],
+    "to": [
+     620,
+     640,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.03",
+   "block": "B11.01",
+   "start": 506.79,
+   "end": 510.16,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "not fully autonomous weapons",
+    "from": [
+     1320,
+     640,
+     1.4
+    ],
+    "to": [
+     1320,
+     640,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.04",
+   "block": "B11.01",
+   "start": 510.16,
+   "end": 515.61,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "govcorridor"
+     }
+    }
+   ],
+   "scene": "B11.01a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "February 2026: an order on the board",
+    "from": [
+     1100,
+     480,
+     1.1
+    ],
+    "to": [
+     1180,
+     440,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.05",
+   "block": "B11.01",
+   "start": 515.61,
+   "end": 520.01,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "govcorridor"
+     }
+    }
+   ],
+   "scene": "B11.01a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a supply-chain risk, ordered by the Pentagon's chief",
+    "from": [
+     1430,
+     380,
+     1.5
+    ],
+    "to": [
+     1430,
+     380,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.06",
+   "block": "B11.01",
+   "start": 520.01,
+   "end": 523.188,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "his reason, as he wrote on X",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.07",
+   "block": "B11.01",
+   "start": 523.188,
+   "end": 528.521,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the quoted post",
+    "from": [
+     960,
+     620,
+     1.3
+    ],
+    "to": [
+     960,
+     640,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH11.01.08",
+   "block": "B11.01",
+   "start": 528.521,
+   "end": 534.775,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "no business with Anthropic at all",
+    "from": [
+     960,
+     880,
+     1.25
+    ],
+    "to": [
+     960,
+     880,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH11.02.01",
+   "block": "B11.02",
+   "start": 534.775,
+   "end": 536.555,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Anthropic went to court",
+    "from": [
+     540,
+     540,
+     1.0
+    ],
+    "to": [
+     540,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH11.02.02",
+   "block": "B11.02",
+   "start": 536.555,
+   "end": 541.034,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Judge Rita Lin: a public example",
+    "from": [
+     540,
+     500,
+     1.3
+    ],
+    "to": [
+     540,
+     520,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH11.02.03",
+   "block": "B11.02",
+   "start": 541.034,
+   "end": 544.632,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "'arrogance', her word",
+    "from": [
+     540,
+     740,
+     1.6
+    ],
+    "to": [
+     540,
+     760,
+     1.66
+    ]
+   }
+  },
+  {
+   "id": "SH11.02.04",
+   "block": "B11.02",
+   "start": 544.632,
+   "end": 547.632,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the appeals court, two judges to one",
+    "from": [
+     1380,
+     520,
+     1.3
+    ],
+    "to": [
+     1380,
+     500,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH11.02.05",
+   "block": "B11.02",
+   "start": 547.632,
+   "end": 551.021,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "one designation upheld as proper",
+    "from": [
+     1380,
+     740,
+     1.6
+    ],
+    "to": [
+     1380,
+     760,
+     1.66
+    ]
+   }
+  },
+  {
+   "id": "SH11.03.01",
+   "block": "B11.03",
+   "start": 551.021,
+   "end": 554.021,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.03",
+   "camera": {
+    "move": "hold",
+    "why": "the two rulings side by side, still",
+    "from": [
+     960,
+     540,
+     0.92
+    ],
+    "to": [
+     960,
+     540,
+     0.92
+    ]
+   }
+  },
+  {
+   "id": "SH11.04.01",
+   "block": "B11.04",
+   "start": 554.021,
+   "end": 557.606,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Anthropic asked the full court to hear it again",
+    "from": [
+     960,
+     540,
+     0.92
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH11.04.02",
+   "block": "B11.04",
+   "start": 557.606,
+   "end": 561.338,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "not three judges, the whole court",
+    "from": [
+     960,
+     860,
+     1.3
+    ],
+    "to": [
+     960,
+     880,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH11.04.03",
+   "block": "B11.04",
+   "start": 561.338,
+   "end": 564.972,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the government appealed the other ruling: nothing is final",
+    "from": [
+     960,
+     540,
+     1.2
+    ],
+    "to": [
+     960,
+     540,
+     1.28
+    ]
+   }
+  },
+  {
+   "id": "SH11.04.04",
+   "block": "B11.04",
+   "start": 564.972,
+   "end": 570.9,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B11.04",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "punished, upheld; and the market weeks away",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     0.92
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.01",
+   "block": "B12.01",
+   "start": 570.9,
+   "end": 574.5,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "ipodesk"
+     }
+    }
+   ],
+   "scene": "B12.01a",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the IPO desk, Lamp: what an IPO is",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.02",
+   "block": "B12.01",
+   "start": 574.5,
+   "end": 578.696,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "after that, anyone can buy and sell",
+    "from": [
+     960,
+     480,
+     1.1
+    ],
+    "to": [
+     960,
+     520,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.03",
+   "block": "B12.01",
+   "start": 578.696,
+   "end": 580.496,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the first plan",
+    "from": [
+     640,
+     420,
+     1.4
+    ],
+    "to": [
+     640,
+     420,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.04",
+   "block": "B12.01",
+   "start": 580.496,
+   "end": 584.16,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "raised: more shares, higher price",
+    "from": [
+     1320,
+     420,
+     1.4
+    ],
+    "to": [
+     1320,
+     420,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.05",
+   "block": "B12.01",
+   "start": 584.16,
+   "end": 588.26,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the base deal: $81.3 billion",
+    "from": [
+     960,
+     760,
+     1.3
+    ],
+    "to": [
+     960,
+     780,
+     1.38
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.06",
+   "block": "B12.01",
+   "start": 588.26,
+   "end": 593.406,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.01d",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the banks used their right in full",
+    "from": [
+     960,
+     380,
+     1.25
+    ],
+    "to": [
+     960,
+     360,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.07",
+   "block": "B12.01",
+   "start": 593.406,
+   "end": 596.406,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.01d",
+   "camera": {
+    "move": "slow push-in",
+    "why": "another $26.0 billion at the same price",
+    "from": [
+     960,
+     760,
+     1.25
+    ],
+    "to": [
+     960,
+     760,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "SH12.01.08",
+   "block": "B12.01",
+   "start": 596.406,
+   "end": 600.142,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.01d",
+   "camera": {
+    "move": "slow push-in",
+    "why": "shares that carry no vote",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH12.02.01",
+   "block": "B12.02",
+   "start": 600.142,
+   "end": 603.142,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "HookOpen002"
+    }
+   ],
+   "scene": "B12.02",
+   "camera": {
+    "move": "hold",
+    "why": "the bell: the hook's moment, alive and in colour",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.01",
+   "block": "B12.03",
+   "start": 603.142,
+   "end": 606.742,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the number that scares people",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.02",
+   "block": "B12.03",
+   "start": 606.742,
+   "end": 611.081,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a net loss of $104.0 billion in nine months",
+    "from": [
+     960,
+     500,
+     1.1
+    ],
+    "to": [
+     820,
+     480,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.03",
+   "block": "B12.03",
+   "start": 611.081,
+   "end": 613.888,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B12.03",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "hold on: they lost that much?"
+   }
+  },
+  {
+   "id": "SH12.03.04",
+   "block": "B12.03",
+   "start": 613.888,
+   "end": 615.723,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B12.03",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "read the note under it"
+   }
+  },
+  {
+   "id": "SH12.03.05",
+   "block": "B12.03",
+   "start": 615.723,
+   "end": 620.084,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "most of the tower is a reflection: $94.3 billion",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     1100,
+     440,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.06",
+   "block": "B12.03",
+   "start": 620.084,
+   "end": 626.73,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.03c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "remember the loans that can turn into shares",
+    "from": [
+     960,
+     360,
+     1.25
+    ],
+    "to": [
+     960,
+     380,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.07",
+   "block": "B12.03",
+   "start": 626.73,
+   "end": 630.927,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.03c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the company's value rose",
+    "from": [
+     960,
+     500,
+     1.1
+    ],
+    "to": [
+     960,
+     500,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.08",
+   "block": "B12.03",
+   "start": 630.927,
+   "end": 635.937,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.03c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a loss on paper; no cash went out",
+    "from": [
+     960,
+     640,
+     1.25
+    ],
+    "to": [
+     960,
+     660,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH12.03.09",
+   "block": "B12.03",
+   "start": 635.937,
+   "end": 638.621,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B12.03",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "the more they're worth, the more they lose"
+   }
+  },
+  {
+   "id": "SH12.03.10",
+   "block": "B12.03",
+   "start": 638.621,
+   "end": 640.565,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B12.03",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "and the cash?"
+   }
+  },
+  {
+   "id": "SH12.03.11",
+   "block": "B12.03",
+   "start": 640.565,
+   "end": 642.565,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH11",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B12.03",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH11"
+    ],
+    "move": "push-in",
+    "why": "more cash in than out"
+   }
+  },
+  {
+   "id": "SH12.03.12",
+   "block": "B12.03",
+   "start": 642.565,
+   "end": 645.226,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "for now: the cash line under the tower, hold",
+    "from": [
+     960,
+     900,
+     1.3
+    ],
+    "to": [
+     960,
+     900,
+     1.34
+    ]
+   }
+  },
+  {
+   "id": "SH12.04.01",
+   "block": "B12.04",
+   "start": 645.226,
+   "end": 648.076,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "below the IPO price within a week",
+    "from": [
+     960,
+     470,
+     1.0
+    ],
+    "to": [
+     860,
+     500,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH12.04.02",
+   "block": "B12.04",
+   "start": 648.076,
+   "end": 651.256,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "$73.85, the low",
+    "from": [
+     700,
+     600,
+     1.3
+    ],
+    "to": [
+     700,
+     600,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH12.04.03",
+   "block": "B12.04",
+   "start": 651.256,
+   "end": 655.3,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "then records above $120",
+    "from": [
+     1300,
+     330,
+     1.25
+    ],
+    "to": [
+     1320,
+     320,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH12.04.04",
+   "block": "B12.04",
+   "start": 655.3,
+   "end": 660.454,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "Gensler: it's already a bubble",
+    "from": [
+     1500,
+     860,
+     1.5
+    ],
+    "to": [
+     1500,
+     870,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "SH12.04.05",
+   "block": "B12.04",
+   "start": 660.454,
+   "end": 667.034,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the prospectus warns: customers can switch",
+    "from": [
+     520,
+     860,
+     1.4
+    ],
+    "to": [
+     520,
+     870,
+     1.46
+    ]
+   }
+  },
+  {
+   "id": "SH12.04.06",
+   "block": "B12.04",
+   "start": 667.034,
+   "end": 670.974,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B12.04",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "who paid, and what did they get?",
+    "from": [
+     960,
+     300,
+     1.15
+    ],
+    "to": [
+     960,
+     320,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "SH13.01.01",
+   "block": "B13.01",
+   "start": 670.974,
+   "end": 673.174,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the hook's questions come back",
+    "from": [
+     960,
+     300,
+     1.2
+    ],
+    "to": [
+     960,
+     300,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH13.01.02",
+   "block": "B13.01",
+   "start": 673.174,
+   "end": 677.846,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "980 million shares at the IPO price",
+    "from": [
+     960,
+     760,
+     1.3
+    ],
+    "to": [
+     960,
+     760,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH13.01.03",
+   "block": "B13.01",
+   "start": 677.846,
+   "end": 680.846,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "mostly new shares from the company",
+    "from": [
+     960,
+     800,
+     1.3
+    ],
+    "to": [
+     960,
+     800,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH13.01.04",
+   "block": "B13.01",
+   "start": 680.846,
+   "end": 684.128,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "first question: ticked",
+    "from": [
+     960,
+     300,
+     1.2
+    ],
+    "to": [
+     960,
+     280,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH13.02.01",
+   "block": "B13.02",
+   "start": 684.128,
+   "end": 690.089,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "why so fast: zero in early 2023",
+    "from": [
+     960,
+     460,
+     1.0
+    ],
+    "to": [
+     800,
+     520,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH13.02.02",
+   "block": "B13.02",
+   "start": 690.089,
+   "end": 694.766,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "$17.0 billion in a single quarter",
+    "from": [
+     1300,
+     330,
+     1.25
+    ],
+    "to": [
+     1320,
+     320,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH13.02.03",
+   "block": "B13.02",
+   "start": 694.766,
+   "end": 699.499,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.02",
+   "camera": {
+    "move": "slow push-in",
+    "why": "developers made it part of their day",
+    "from": [
+     960,
+     880,
+     1.25
+    ],
+    "to": [
+     960,
+     880,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "SH13.03.01",
+   "block": "B13.03",
+   "start": 699.499,
+   "end": 702.899,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH22",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30a",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30b",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30c",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B13.03",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20",
+     "CH21",
+     "CH22",
+     "CH30a",
+     "CH30b",
+     "CH30c"
+    ],
+    "move": "pull-back",
+    "why": "who is behind it: the park again"
+   }
+  },
+  {
+   "id": "SH13.03.02",
+   "block": "B13.03",
+   "start": 702.899,
+   "end": 705.823,
+   "size": "two-shot",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH21",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B13.03",
+   "frame": {
+    "size": "two-shot",
+    "on": [
+     "CH20",
+     "CH21"
+    ],
+    "move": "push-in",
+    "why": "not one man: seven co-founders, names on cards"
+   }
+  },
+  {
+   "id": "SH13.03.03",
+   "block": "B13.03",
+   "start": 705.823,
+   "end": 710.148,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.03b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "and who controls it, on screen only",
+    "from": [
+     960,
+     520,
+     1.1
+    ],
+    "to": [
+     960,
+     520,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "SH13.04.01",
+   "block": "B13.04",
+   "start": 710.148,
+   "end": 717.318,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "ipodesk"
+     }
+    }
+   ],
+   "scene": "B13.04",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the desk, the lamp low: why each buyer paid $83, no document says",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "SH13.04.02",
+   "block": "B13.04",
+   "start": 717.318,
+   "end": 722.897,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH03",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B13.04",
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH03"
+    ],
+    "move": "push-in",
+    "why": "ask me again next year: hold"
+   }
+  },
+  {
+   "id": "SH13.05.01",
+   "block": "B13.05",
+   "start": 722.897,
+   "end": 724.947,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.05",
+   "camera": {
+    "move": "slow push-in",
+    "why": "one lamp cone on the dime, spinning",
+    "from": [
+     960,
+     520,
+     1.3
+    ],
+    "to": [
+     960,
+     520,
+     1.36
+    ]
+   }
+  },
+  {
+   "id": "SH13.05.02",
+   "block": "B13.05",
+   "start": 724.947,
+   "end": 730.338,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.05",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the bill is still open: to 2045",
+    "from": [
+     960,
+     800,
+     1.2
+    ],
+    "to": [
+     960,
+     820,
+     1.26
+    ]
+   }
+  },
+  {
+   "id": "SH13.05.03",
+   "block": "B13.05",
+   "start": 730.338,
+   "end": 732.438,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.05",
+   "camera": {
+    "move": "slow push-in",
+    "why": "and the customers can still switch",
+    "from": [
+     960,
+     360,
+     1.1
+    ],
+    "to": [
+     960,
+     340,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "SH13.06.01",
+   "block": "B13.06",
+   "start": 732.438,
+   "end": 735.438,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "desk"
+     }
+    }
+   ],
+   "scene": "B13.06",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the dime still spinning; the lamp fades",
+    "from": [
+     960,
+     520,
+     1.3
+    ],
+    "to": [
+     960,
+     520,
+     1.45
     ]
    }
   }

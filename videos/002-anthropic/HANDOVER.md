@@ -1,6 +1,28 @@
-# HANDOVER · 002-anthropic · block C session 2: animatic S01–S04 directed and rendered; S05–S13 next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 3: animatic directed at full length (S01–S13); fixes, render and G2 next · 2026-12-11
 
-## UPDATE 2026-12-11, block C session 2 (overrides everything below)
+## UPDATE 2026-12-11, block C session 3 (overrides everything below)
+**Done (evidence):**
+- **Direction S05–S13** `system/remotion/src/anim/direction/002-anthropic/s05_s08.py`, `s09_s13.py` → `05_production/shots.json`: **199 shots, 81 scenes, 0–735.4 s** (whole video). Helpers `sid/ins/fs/paper/desk/HOLD` (defined in s05_s08.py, reused by s09_s13.py).
+- **New sets** `src/anim/Sets002b.tsx` (wired through Sets002.tsx, StoryReelV2.tsx): stage sets party, park (folding chairs, names on cards, fold-away), flat (laptop, test turns green), engdesk, ipodesk (Lamp), robots (unbranded, N0137), govcorridor (order on the board); flat set **desk** (the file) with papers: note, doc (+quote), chart, cutouts, screen (self-moving cursor / terminal), tickers, rounds, tower (loss + mirror), list, loop, stamp, dime; lamp cone + fade.
+- **Hold-on-impact**: dialogue scenes hold 0.35 s into the next block (J-cut: the next line starts under the held shot); S02–S04's 3 fails fixed the same way.
+- `check_reel.ts`: a dialogue line counts for a scene only if its speaker is in that scene's cast (desk inserts no longer collect the close-up/hold rows). `contact_sheet.mjs`: per video (`WD_VIDEO`, `--comp`, `WD_BROWSER`, @video alias).
+- Contact sheet S05–S13 checked by eye (`system/remotion/out/sheet_s05_s13.png`, local): sets, cards, bubbles, figures OK; lamp overlay no longer greys the papers; tower mirror on the top $94.3bn.
+- `check_reel.mjs` full length: **cutting 16.2 shots/min** (target ≈ 24), **motion 9 over** (S02–S04 CH20 hand/head ×4, CH41 reach hand 2.0 @151.2, CH11 hand 1.2 @470.5, look-change lamp 0.50 @320.3, zoom at limit SH08.01.02), **framing 36** (no-half-character in party/corridor/park crowd shots SH05.01–SH05.05, SH13.03.02; bubble-clear-of-cards ×13 in B09.02, B10.02, B12.03 — speech bubble vs recon card, check whether the checker's card box matches `belowCard`; min-duration SH09.02.02 1.4 s).
+
+**Choices to show Franco at G2:** FS3 order — the teenager (B09.03) comes first, the developer with feet up and tea opens B09.04 (B09.03 is only 1.3 s and starts on CH43's line); the stock line in B12.04 is a sketch, only $111.50 / $73.85 / $122.18 and the $83 line are documented; the name list in B05.05 shows only "Anthropic" (other names undocumented: blank lines); the prospectus risk factor is paraphrased on a note, not quoted.
+
+**Next session (block C session 4), in order:**
+1. Container: `npm ci` in system/remotion; rclone v1.76.0 zip; pull voice.wav → `public/reel/voice_002.wav` (sha256 07fda7a8…). `pip install jsonschema` for wd-ci.
+2. Fix the check_reel fails above (crowd framings: move extras apart or use two-shot/close-up; slow CH41's reach and the S02–S04 hands; bubble vs card); raise the cutting rate toward ≈ 24/min on long desk shots (split > 4 s inserts).
+3. Render 540p by segments (`WD_VIDEO=002-anthropic npx remotion render src/index.ts StoryReel002 out/seg.mp4 --frames=A-B --scale=0.5 --concurrency=4 --crf=26 --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`), concat, MP4 to Drive + media.json; HTML board (`src/reel/make_board.py`), `05_production/storyreel.json`; Braintrust round 2 + A5 early clearance as independent subagents; `04_audio/voice_guide.md`; then **G2** with the full MP4 (+ N0151 jump, N0155 'queue', the choices above).
+
+**Open questions for Franco:** none now (all at G2).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 4 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 3)." Opened automatically (D-89).
+
+---
+## Earlier (block C session 2)
+
 **Done (evidence):**
 - **Data on the final voice**: `voice.wav` pulled from Drive (sha256 07fda7a8… = media.json) → `system/remotion/public/reel/voice_002.wav` (git-ignored); `src/anim/voice_002-anthropic.json` (make_anim_data `--final`, 22,063 frames, Whisper small.en); `src/reel/reel_002-anthropic.json` (53 blocks, 150 lines, 735.4 s, timing "measured (final voice)"; timeline built from blocks.json with `final_timing()`, make_reel_data reads an optional `source` label).
 - **Reel plumbing for 002** (`StoryReelV2.tsx`): composition **`StoryReel002`** (look v2, Root.tsx); look per section from colour_script option 1 (S01/S12/S13 Lamp 'A', S02–S11 Print 'C'; a scene may set `look`/`day`); audio `reel/voice_002.wav`; hook = `HookOpen002` drawn under the reel's text layers (set `hookopen`); `actor.ts` finds the 002 extras (CH30/CH31/CH40).

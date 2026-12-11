@@ -146,7 +146,7 @@ for (const sh of shots) {
 // shot vocabulary (session 12, D-84 Q12): ≥ 1 close-up per dialogue scene (≥ 2 character lines); impact held ≥ 0.8 s
 for (const sc of R.DATA.scenes) {
   if (sc.end <= FROM || sc.start >= TO) continue;
-  const lines = R.VOICE.lines.filter((l: any) => l.speaker !== 'NARRATOR' && l.start + R.X0 >= sc.start - 0.01 && l.end + R.X0 <= sc.end + 0.01);
+  const lines = R.VOICE.lines.filter((l: any) => l.speaker !== 'NARRATOR' && (sc.cast ?? []).some((c: any) => (c.cast ?? c.id) === l.speaker) && l.start + R.X0 >= sc.start - 0.01 && l.end + R.X0 <= sc.end + 0.01);
   const own = shots.filter((x) => x.scene === sc.id);
   // rows name a shot (framing schema: SHnn.nn.nn): the scene's last shot, which holds its end
   const sid = own.length ? own.reduce((a, b) => (b.end > a.end ? b : a)).id : sc.id;

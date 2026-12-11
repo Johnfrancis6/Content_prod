@@ -5,12 +5,13 @@ import {ellipsePath, handLine, handRect, rand} from '../lib/geom';
 import {Ink} from '../components/Ink';
 import {FLOOR, Window, Door, Shelf, Lamp} from './Sets2';
 import {clamp, ease, easeInOut, lerp} from './rig';
+import {SET002B, FLAT002B, SetBack002b, Furniture002b, DeskFlat} from './Sets002b';
 
 // 002-anthropic sets (block C session 2, A3): coded stand-ins in the channel's line (D-53), generic places only
 // (no real school, home, office or logo; plan > art direction). Same three depths as Sets2 (back, furniture, front).
 // Card-like sets (`prints`, `blackcard`, `whiteboard`, `filewall`) are flat pictures: the camera moves, no floor.
-export const SET002 = ['familytable', 'classroom', 'teendesk', 'office', 'lab', 'lobby', 'serverroom', 'nightroom', 'prints', 'blackcard', 'whiteboard'];
-export const FLAT002 = ['prints', 'blackcard', 'whiteboard', 'hookopen'];
+export const SET002 = ['familytable', 'classroom', 'teendesk', 'office', 'lab', 'lobby', 'serverroom', 'nightroom', 'prints', 'blackcard', 'whiteboard', ...SET002B];
+export const FLAT002 = ['prints', 'blackcard', 'whiteboard', 'hookopen', ...FLAT002B];
 
 const INK = '#2b1a12';
 const PAPER = '#f6f0e2';
@@ -58,7 +59,7 @@ const Silhouette: React.FC<{x: number; h: number; seed: number}> = ({x, h, seed}
   </g>
 );
 
-export const SetBack002: React.FC<{kind: string; f: number; lamp: number; day: boolean; t: number; sc: any}> = ({kind, f, lamp, day, sc}) => {
+export const SetBack002: React.FC<{kind: string; f: number; lamp: number; day: boolean; t: number; sc: any}> = ({kind, f, lamp, day, t, sc}) => {
   const s = useStyle();
   const W = s.wobble;
   switch (kind) {
@@ -177,11 +178,11 @@ export const SetBack002: React.FC<{kind: string; f: number; lamp: number; day: b
         </g>
       );
     default:
-      return null;
+      return <SetBack002b kind={kind} f={f} lamp={lamp} day={day} t={t} sc={sc} />;
   }
 };
 
-export const Furniture002: React.FC<{kind: string; front?: boolean; sc?: any}> = ({kind, front}) => {
+export const Furniture002: React.FC<{kind: string; front?: boolean; sc?: any; t?: number; f?: number}> = ({kind, front, sc, t = 0, f = 0}) => {
   const s = useStyle();
   const W = s.wobble;
   if (front) return null;
@@ -212,7 +213,7 @@ export const Furniture002: React.FC<{kind: string; front?: boolean; sc?: any}> =
     case 'lobby':
       return <Table x0={700} x1={1220} top={690} seed={751} />;
     default:
-      return null;
+      return <Furniture002b kind={kind} sc={sc} t={t} f={f} />;
   }
 };
 
@@ -257,6 +258,7 @@ const PrintCard: React.FC<{p: Print; t: number; f: number; i: number}> = ({p, t,
 export const Flat002: React.FC<{kind: string; t: number; f: number; sc: any}> = ({kind, t, f, sc}) => {
   const s = useStyle();
   const item = (k: string) => (sc.items ?? []).find((i: any) => i.kind === k);
+  if (kind === 'desk') return <DeskFlat t={t} f={f} sc={sc} />;
   if (kind === 'prints') {
     const prints: Print[] = item('prints')?.prints ?? [];
     return (

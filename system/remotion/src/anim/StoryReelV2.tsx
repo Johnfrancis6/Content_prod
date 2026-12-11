@@ -16,6 +16,7 @@ import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
 import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
 import {SET002, FLAT002, SetBack002, Furniture002, Flat002, FileCards} from './Sets002';
+import {NO_FLOOR002} from './Sets002b';
 import {HookOpen, HOOK_OPEN_FRAMES} from '../videos/002/HookOpen';
 import {SET4, NO_FLOOR4, SetBack4, SetFront4, Furniture4, Prop4, Curve, NetMap, WorldMap, ShareBars} from './Sets4';
 
@@ -234,11 +235,11 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
               </g>
               <g transform={layerT(cam, 1)}>
                 <g filter={v2 ? 'url(#deform)' : undefined}>
-                {!['stage', 'keynote', ...NO_FLOOR3, ...NO_FLOOR4].includes(sc.set) && <Floor />}
+                {!['stage', 'keynote', ...NO_FLOOR3, ...NO_FLOOR4, ...NO_FLOOR002].includes(sc.set) && <Floor />}
                 <FurnitureBack items={furniture} />
                 <Furniture3 kind={sc.set} />
                 <Furniture4 kind={sc.set} />
-                <Furniture002 kind={sc.set} sc={sc} />
+                <Furniture002 kind={sc.set} sc={sc} t={t} f={f} />
                 </g>
                 {sc.set === 'stage' && <StageCard t={t} f={f} tSpot={item('spot')?.t ?? 0} tDraw={item('screen-draw')?.t ?? 1e9} />}
                 {inBack.map(fig)}
