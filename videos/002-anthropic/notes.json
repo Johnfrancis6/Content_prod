@@ -1735,6 +1735,6 @@
   "status": "closed",
   "resolution": "applied in script v5 B01.01 show line; N0126 closed",
   "closed_by": "A2",
-  "evidence": "script.md B01.01"
+  "evidence": "script.md B01.01; hook lines unchanged: hook_sha256=09ef2547a6929c6f6e5e7f6044eca1199b4124689f274117405294a0c520ea4a"
  }
 ]
