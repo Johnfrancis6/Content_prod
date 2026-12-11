@@ -1,6 +1,27 @@
-# HANDOVER · 002-anthropic · block B session 3 done (Braintrust on v3, Franco's hook, 5 s test) · 2026-12-11
+# HANDOVER · 002-anthropic · block B session 4 done (script v2 from Franco's hook) · 2026-12-11
 
-## UPDATE 2026-12-11, session 3 (overrides everything below)
+## UPDATE 2026-12-11, session 4 (overrides everything below)
+**Done (evidence):**
+- **Script v2** `02_story/script.md` → `script.json` v2 (converter OK): 13 sections, 1,646 words, ≈ 642 s (10:42) at 160 wpm, dialogue 14.7 %. Lints at `--gate 05`: S1 0, S2 pass, S3 payoff 5.1 s / hook 24.6 s (estimate; picture runs to ≈ 40 s), S4 78 s, S5 0 multi-figure sentences (mean 9.8 words), **S7 yes**, T2r 642 s, P1 = P5 = P8 = 1.0. Commit 178c2c0.
+- **Hook**: the six heard lines are hook_workshop.md v4 word for word with its 7 changes (OK'd in N0110); recorded as **N0111** (franco_pick, `hook_sha256=09ef2547…ea4a`). Any hook change goes back to Franco and breaks S7.
+- **Room for Franco's scenes (N0112)**: v1 ran 688 s; v2 cut 123 words (moved to on-screen text: OpenAI's note, the constitution, the D.C. Circuit line, the IPO date, the founders' vote; cut: retina, Cherny's API line, Cowork in S08) → ≈ 75 s left inside 12 min. Five marked slots `▶ SLOT FS1…FS5` (S02, S05, S09, S10, S12; HTML comments, ignored by the converter); rules + block template in `02_story/franco_scenes.md` (D-48/D-49: fictional characters or silent real people, no invented words for real people, no figure/date/real company in acted lines, flagged, no Altman scene).
+- **plan.md v3.2**: S01 = Franco's hook (second by second), hook type, fingerprint, thumbnail note for G4; the desk now first appears in S10.
+- **cast.json**: CH20 and CH22 silent interview stills added to `silent_scenes` (hook change 3).
+- **Licences**: the 4 hook-test sounds as LIC-OV-0045…0048, **CC0 read today on each sound's Freesound page** (Freesound API still 401 through the proxy; the HTML pages work). Files are git-ignored and not in this container.
+- Script facts I checked while writing: Daniela = Dario's sister (F102 quote); the founders' vote vs the trust (F068 vs F069: the plan's "founders keep control of the board vote" was too strong; v2 shows both on screen only).
+
+**Not done / open:**
+- **CA1 (blocking at G1) fails**: CH20, CH21, CH22, CH30, CH31 cast entries incomplete / not locked (voice sample for CH20 waits on Franco; model sheets missing for CH20–CH22, and CH02/CH03/CH11 sheet PNGs not in the repo). Needed before G1.
+- Waiting for Franco: (1) his added scenes in FS1–FS5 (plain words are fine; A2 converts and sends back); (2) price on the board ticking vs jump $83.00 → $111.50 (B01.01 show line); (3) N0001 balance of sources; (4) CH20 voice sample. Narration bubble: kept per D-84 Q10 (hook + key lines), he can drop it at G1.
+- Not run yet: Braintrust round 1b on the script (better on the version with Franco's scenes), A4 ear proposals (`ear_proposals.json` does not exist yet), A3 frames for G1 (S01, S03, S09, S12, both look options), N0064 appeals re-check before G1.
+
+**Next session (block B session 5), in order:** add Franco's scenes (new CH4x in cast.json if needed, sketches described before drawing); A4 ear pass; Braintrust round 1b (independent subagent) and close its notes; CA1 (cast sheets/voices); A3 frames; G1 with the real thing (block_prompt §4).
+
+**Prompt for the next session:** `/wd-video 002` (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.")
+
+---
+## Earlier (session 3)
+## UPDATE 2026-12-11, session 3
 **Done (evidence):**
 - Braintrust round 1 on plan v3 (independent subagent): N0099–N0108 (8 major, 2 minor), all closed by A2/A3; N0102 partly refused (Dario off screen S06–S10 follows Franco's outline → Franco at G1). **Plan v3.1** (`02_story/plan.md`): promise reworded, no motive from the father's death, S12 seven heard figures, S13 "who" = co-founders + builders, hook ≤ 40 s. P1, P5, P8 = 1.0. Commit 4686c1d.
 - Quote check 2 (independent subagent): F086, F099 confirmed (F099 only with its ¶60 context: OpenAI decisions he did not control; "things", never "decisions", inside quotes). **facts v5**, locks.facts = 5, CA5 1.0. Commits 4f974e4, 52f042f.
