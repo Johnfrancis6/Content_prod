@@ -148,10 +148,12 @@ for (const sc of R.DATA.scenes) {
   if (sc.end <= FROM || sc.start >= TO) continue;
   const lines = R.VOICE.lines.filter((l: any) => l.speaker !== 'NARRATOR' && l.start + R.X0 >= sc.start - 0.01 && l.end + R.X0 <= sc.end + 0.01);
   const own = shots.filter((x) => x.scene === sc.id);
-  if (lines.length >= 2 && own.length) fail(sc.id, 'close-up-per-dialogue-scene', `${lines.length} lines, ${own.filter((x) => (x.frame?.size ?? x.size) === 'close-up').length} close-up(s)`, own.some((x) => (x.frame?.size ?? x.size) === 'close-up'));
+  // rows name a shot (framing schema: SHnn.nn.nn): the scene's last shot, which holds its end
+  const sid = own.length ? own.reduce((a, b) => (b.end > a.end ? b : a)).id : sc.id;
+  if (lines.length >= 2 && own.length) fail(sid, 'close-up-per-dialogue-scene', `${lines.length} lines, ${own.filter((x) => (x.frame?.size ?? x.size) === 'close-up').length} close-up(s)`, own.some((x) => (x.frame?.size ?? x.size) === 'close-up'));
   // after the last word of a scene's last line, the picture holds ≥ 0.8 s before the scene ends (hold on impact)
   const last = lines[lines.length - 1];
-  if (last) fail(sc.id, 'hold-on-impact', `${(sc.end - (last.end + R.X0)).toFixed(2)} s after ${last.id}`, sc.end - (last.end + R.X0) >= 0.8 - 0.01 || sc.end >= TO);
+  if (last) fail(sid, 'hold-on-impact', `${sc.id}: ${(sc.end - (last.end + R.X0)).toFixed(2)} s after ${last.id}`, sc.end - (last.end + R.X0) >= 0.8 - 0.01 || sc.end >= TO);
 }
 const mins = Math.max(1e-6, (Math.min(TO, R.DATA.excerpt[1]) - Math.max(FROM, R.DATA.excerpt[0])) / 60);
 console.log(`cutting rate: ${(shots.length / mins).toFixed(1)} shots/min (001: 12; target for 002 ≈ 2×, L3c)`);
