@@ -661,5 +661,31 @@
   "effect": "Without it S09 can only say 'most of the deficit since 2023', a weaker explanation of the nine-month loss.",
   "suspected_cause": "Block A read the deficit note, not the nine-month statement of operations line. Wanted before the script lock: the nine-month change in fair value of convertible notes and derivatives (424B4, statement of operations), with a calc if summed.",
   "status": "open"
+ },
+ {
+  "id": "N0081",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "plan.md",
+  "severity": "minor",
+  "problem": "Franco's story outline for 002 (2026-12-11, in chat, after plan v2), as he wrote it (accents dropped): Pour le hook j'ajoute 02 autres questions : Pourquoi une si petite entreprise a connu un croissance rapide ? qui sont a l'origine de cette reussite? S02 enfance de Dario (statut et emploi des parents, Dario a l'ecole). S03 ses etudes (biologie, neuroscience...). S04 la mort de son pere et le regret que la puissance de l'IA n'ait pu l'aider. S05 il travaille a OpenAI, fait des experiences, remarque que la puissance de l'outil devient dangereuse et en parle a Sam Altman. S06 il quitte OpenAI avec des partisans. S07 recherches, fonde Claude, une entreprise qui respecte l'ethique, la morale. S08 les recherches permettent aux modeles d'apprendre de leurs erreurs. S09 une vague de modeles (Sonnet, Haiku, Opus). S10 Dario veut donner plus de capacites au modele (au-dela du simple chatbot). S11 Boris arrive et rejoint l'equipe des outils IA. S12 le modele manipule des fichiers, accomplit des taches, cree de la musique, decide puis agit. S13 l'outil plait aux developpeurs (logiciels complexes, bugs). S14 Claude Code de plus en plus utilise, on en parle sur YouTube, TikTok. S15 tout le monde veut son Claude ; PME et grandes entreprises reduisent leurs depenses (design, analyse de marche, publicite, sites web, logiciels). S16 entree en bourse et montee spectaculaire, mais rumeurs de bulle de l'IA et risque eleve que les clients passent d'un concurrent a l'autre. Voici l'idee generale : inspire-toi en pour reformuler le script, fais les recherches necessaires sur les infos manquantes, corrige les erreurs et harmonise la coherence.",
+  "effect": "Replaces the plan v2 section list as the starting idea: a biography-led story (childhood → studies → father's death → OpenAI → founding → research → models → Claude Code → adoption → IPO and risks). Two hook questions added by Franco: 'Why did such a small company grow so fast?' and 'Who is behind this success?'.",
+  "suspected_cause": "Franco's direction as showrunner. To apply: research the missing facts (block A reopened for new facts, independent fact-check), correct errors, then plan v3.",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "recorded 2026-12-11; applied in plan v3 (next session)"
+ },
+ {
+  "id": "N0082",
+  "stage": "03",
+  "author": "A2",
+  "to": "A1",
+  "target": "facts.json",
+  "severity": "major",
+  "problem": "Franco's outline (N0081) needs facts not in facts.json v3: Dario Amodei's childhood (parents' jobs, school), his studies before the physics PhD (biology, neuroscience?), his father's illness and death and Dario's own public words about it; any documented account of him raising safety concerns with Sam Altman at OpenAI; the founders who left with him; Constitutional AI / training methods (the 'learn from mistakes' idea, worded exactly as the papers say); the Claude model families (Haiku, Sonnet, Opus: first release and what each is for); the move beyond chat (tool use, computer use, files, agents); Boris Cherny's arrival and role in Claude Code; developers' adoption and public attention (measurable, not 'everyone talks about it'); business adoption and cost savings (sourced customer cases, attributed); post-IPO stock path to the cut-off; AI-bubble commentary (attributed press, colour B/C) and the prospectus's risk factors on customers switching to competitors.",
+  "effect": "Without these facts plan v3 cannot follow Franco's outline: every figure, name, date and quote needs an F id (bible §8).",
+  "suspected_cause": "Block A searched the IPO first; the dossier lists Dario's family story as searched but not found. Fix: stage 01 research for new facts + stage 02 independent fact-check, then facts v4 locked.",
+  "status": "open"
  }
 ]
