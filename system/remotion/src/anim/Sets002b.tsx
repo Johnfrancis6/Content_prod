@@ -372,7 +372,7 @@ const PaperBody: React.FC<{p: Paper; t: number; f: number; w: number; h: number}
       );
     }
     case 'tickers': { // a wall of tickers; each falls to red at its time
-      const rows: {name: string; pct: string; t: number}[] = p.rows;
+      const rows: {name: string; pct?: string; label?: string; fact?: string; t: number}[] = p.rows;
       return (
         <g>
           <rect x={10} y={10} width={w - 20} height={h - 20} fill="#15191c" />
@@ -381,7 +381,7 @@ const PaperBody: React.FC<{p: Paper; t: number; f: number; w: number; h: number}
             return (
               <g key={i}>
                 <text x={40} y={80 + i * 74} fontFamily="monospace" fontSize={40} fill="#e9ece8">{r.name}</text>
-                <text x={w - 40} y={80 + i * 74} textAnchor="end" fontFamily="monospace" fontSize={40} fill={k > 0 ? mix('#9fe3c9', '#ff5a4f', k) : '#9fe3c9'}>{k > 0 ? r.pct : '·'}</text>
+                <text x={w - 40} y={80 + i * 74} textAnchor="end" fontFamily="monospace" fontSize={40} fill={k > 0 ? mix('#9fe3c9', '#ff5a4f', k) : '#9fe3c9'}>{k > 0 ? (r.label ?? r.pct) : '·'}</text>
               </g>
             );
           })}
@@ -498,6 +498,12 @@ const PaperCard: React.FC<{p: Paper; t: number; f: number}> = ({p, t, f}) => {
       {p.caption && <text x={w / 2} y={h + 46} textAnchor="middle" fontFamily={HAND} fontSize={32} fill="#f6f0e2">{p.caption}</text>}
     </g>
   );
+};
+
+// papers shown inside a place (a screen on the wall, a sheet on the table): A3 v3, N0174 'illustrate at the place'
+export const PlacePapers: React.FC<{t: number; f: number; sc: any}> = ({t, f, sc}) => {
+  const papers: Paper[] = (sc.items ?? []).find((i: any) => i.kind === 'papers')?.papers ?? [];
+  return <g>{papers.map((p, i) => <PaperCard key={i} p={p} t={t} f={f} />)}</g>;
 };
 
 export const DeskFlat: React.FC<{t: number; f: number; sc: any}> = ({t, f, sc}) => {

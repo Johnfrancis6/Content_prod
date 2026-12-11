@@ -4,49 +4,7 @@
 # Papers on the `desk` flat set show only what the script's `show` lists, each figure from its fact (ids in comments).
 # Cutting: ~1 shot per 2.5-4 s on the file (target ≈ 24 shots/min, L3c); hold ≥ 0.8 s after a scene's last spoken line.
 
-_n = {}
-
-
-def sid(block):
-    _n[block] = _n.get(block, 0) + 1
-    return "SH%s.%02d" % (block[1:], _n[block])
-
-
-SPLIT_S = 3.6  # an insert longer than this is cut in two (cutting rate ≈ 24 shots/min, L3c; block C session 4)
-
-
-def ins(block, start, end, a, b, why, scene=None, size="insert", move=None, split=True):
-    """a shot on a flat set (explicit camera): a = [cx, cy, zoom] at the start, b at the end.
-    Longer than SPLIT_S (inserts only): two shots on the same paper, the second a cut to a closer framing
-    (a pull-back to the whole page when the first is already tight); each half keeps the first's camera speed."""
-    t0, t1 = T(start), T(end)
-    if split and size == "insert" and t1 - t0 > SPLIT_S and move != "hold":
-        tm = t0 + (t1 - t0) * 0.5
-        m = [a[0] + (b[0] - a[0]) * 0.5, a[1] + (b[1] - a[1]) * 0.5, a[2] + (b[2] - a[2]) * 0.5]
-        ins(block, t0, tm, a, m, why, scene=scene, size=size, move=move, split=False)
-        tight = b[2] >= 1.3
-        k = (1.0 / b[2]) if tight else 1.22  # second framing: the whole page, or 22 % closer
-        c = [b[0] if not tight else 960, b[1] if not tight else 540, round(b[2] * k, 3)]
-        d = [c[0] + (b[0] - m[0]) * (0 if tight else 1), c[1] + (b[1] - m[1]) * (0 if tight else 1), round(c[2] + (b[2] - m[2]), 3)]
-        ins(block, tm, t1, c, d, why + " (closer)" if not tight else why + " (the whole page)", scene=scene, size=size, move=move, split=False)
-        return
-    mv = move or ("hold" if a == b else "slow push-in" if b[2] > a[2] else "slow pull-back" if b[2] < a[2] else "slow pan")
-    shot(sid(block), block, t0, t1, size, cam(a, b, mv, why), [], scene=scene or block)
-
-
-def fs(block, start, end, size, on, why, scene=None, move="push-in", **kw):
-    fshot(sid(block), block, start, end, size, on, move=move, why=why, scene=scene or block, **kw)
-
-
-def paper(k, t0, x, y, **kw):
-    return {"k": k, "t0": T(t0), "x": x, "y": y, **{a: (T(v) if a in ("t1", "qt", "tDraw0", "tDraw1", "tArrows", "tCircle", "tMirror", "cashT", "tagT") else v) for a, v in kw.items()}}
-
-
-def desk(sc_id, block, papers, **kw):
-    scene(sc_id, "desk", block=block, items=[{"kind": "papers", "papers": papers}], **kw)
-
-
-HOLD = 0.35  # a dialogue scene's last shot runs this far into the next block (hold on impact ≥ 0.8 s; the block gap is 0.5 s)
+# helpers sid/ins/fs/paper/desk/HOLD: defined in s01_s04.py (v15, used from S04 on)
 
 # ---------------- S05 they walk out ----------------
 # B05.01 FS2 the party (Franco's scene): the colleague toasts the room (N0133), Dario silent at the edge
@@ -56,8 +14,8 @@ scene("B05.01", "party", block="B05.01", recon=True, day=False, end=E1,
             actor("CH31a", "CH31 desk staff", 940, 0.3, [A("nod", "L05.01.01+1.0", amount=5)], cast="CH31", silent=True),
             actor("CH31b", "CH31 floor staff", 1480, -0.5, [A("nod", "L05.01.01+1.4", amount=5)], cast="CH31", silent=True),
             actor("CH20", "adult 2016–2026", 330, 0.5, [A("look-down", "L05.01.01+1.6", d=90)], silent=True)])
-fs("B05.01", "B05.01", "L05.01.01+1.8", "wide", ["CH41", "CH31a", "CH31b", "CH20"], "a party at night; the toast to the room")
-fs("B05.01", "L05.01.01+1.8", E1, "medium", ["CH20"], "Dario apart, silent: hold on him")
+fs("B05.01", E044, "L05.01.01+2.2", "wide", ["CH41", "CH31a", "CH31b", "CH20"], "a party at night; the toast to the room")
+fs("B05.01", "L05.01.01+2.2", E1, "medium", ["CH20"], "Dario apart, silent: hold on him")
 
 # B05.02 December 2020: the corridor, boxes; OpenAI's own note on the file (F102, F103, F063)
 E2 = T("B05.02:end")
@@ -79,15 +37,14 @@ fs("B05.02", "L05.02.02", "L05.02.02+2.4", "two-shot", ["CH20", "CH21"], "his si
 fs("B05.02", "L05.02.02+2.4", "L05.02.03", "wide", ["CH20", "CH21", "CH30a", "CH30b"], "a handful of others, unnamed silhouettes", move="pull-back", scene="B05.02c")
 fs("B05.02", "L05.02.03", E2, "medium", ["CH20"], "why they left depends on who tells it", move="hold", scene="B05.02c")
 
-# B05.03 the founders' account (recon card from the block: Fortune 2023, F065): Dario's words as a memory
+# B05.03 (v15) the same corridor; Dario speaks his own words (F065, F066; Reconstruction card from the block)
 E3 = T("B05.03:end") + HOLD
-scene("B05.03", "corridor", block="B05.03", recon=True, end=E3,
-      cast=[actor("CH20", "adult 2016–2026", 960, -0.2, [A("look-down", "L05.03.02", d=90), A("nod", "L05.03.02+4.0", amount=5)], silent=True, voiceover=["L05.03.02"])])
-desk("B05.03b", "B05.03", [paper("note", "L05.03.01+2.0", 960, 520, w=900, h=420, lines=[{"text": "two beliefs:"}, {"text": "scaling up the models", "t": T("L05.03.01+2.2")}, {"text": "safety", "t": T("L05.03.01+4.0")}])], file=True)
-ins("B05.03", "B05.03", "L05.03.01+2.2", [960, 540, 1.0], [960, 540, 1.0], "the same corridor, empty now", scene="B05.03", size="wide")
-ins("B05.03", "L05.03.01+2.2", "L05.03.02", [960, 520, 1.0], [960, 520, 1.12], "what Dario told Fortune: two beliefs", scene="B05.03b")
-fs("B05.03", "L05.03.02", "L05.03.02+3.5", "medium", ["CH20"], "we really trusted each other")
-fs("B05.03", "L05.03.02+3.5", E3, "close-up", ["CH20"], "our own company: hold on his face")
+scene("B05.03", "corridor", block="B05.03", recon=True, end=E3, captions=["Dario Amodei"],
+      cast=[actor("CH20", "adult 2016–2026", 960, -0.2, [A("look-down", "L05.03.03", d=90), A("nod", "L05.03.04+3.0", amount=5)])])
+fs("B05.03", "B05.03", "L05.03.02", "wide", ["CH20"], "the corridor, empty now; he stays", move="push-in")
+fs("B05.03", "L05.03.02", "L05.03.03", "medium", ["CH20"], "pour more compute in: they get better")
+fs("B05.03", "L05.03.03", "L05.03.04", "wide", ["CH20"], "the other was safety", move="hold")
+fs("B05.03", "L05.03.04", E3, "close-up", ["CH20"], "we really trusted each other: hold on his face")
 
 # B05.04 the Journal's account (F104): the newspaper on the file
 desk("B05.04", "B05.04", [paper("doc", "B05.04+0.2", 960, 540, w=1000, h=620, title="The Wall Street Journal", rows=7, hl={"row": 3, "t": T("L05.04.01+2.0")},
@@ -137,15 +94,17 @@ scene("B06.01a", "office", block="B06.01", items=[{"kind": "filecards", "cards":
       cast=[actor("CH20", "adult 2016–2026", 1060, -0.3, [A("look-down", "B06.01+0.3", d=60)], silent=True)])
 desk("B06.01b", "B06.01", [paper("doc", "L06.01.02", 960, 540, w=1000, h=640, title="Constitutional AI: Harmlessness from AI Feedback", rows=8, hl={"row": 4, "t": T("L06.01.03")},
                                  quote="the only human oversight is provided through a list of rules or principles", source="arXiv, Dec 2022 (F109)", qt="L06.01.03", qfont=28)], file=True)
-desk("B06.01c", "B06.01", [paper("loop", "L06.01.04", 960, 520, w=1000, h=700, labels=["answer", "critique", "revise", "learn"],
-                                 ts=[T("L06.01.04"), T("L06.01.04+1.6"), T("L06.01.04+3.2"), T("L06.01.04+4.8")]),
-                           paper("note", "L06.01.05+1.6", 1460, 860, w=560, h=160, font=40, rot=-3, lines=[{"text": "the rulebook open"}])], file=True)
+scene("B06.01c", "office", block="B06.01", recon=True, day=True,
+      cast=[actor("CH31a", "CH31 desk staff", 520, 0.5, [A("point", "L06.01.04+0.4", at=[1200, 380], hand="R", d=60)], cast="CH31", silent=True),
+            actor("CH31b", "CH31 floor staff", 860, 0.4, [A("nod", "L06.01.05+0.6", amount=5)], cast="CH31", silent=True)],
+      items=[{"kind": "papers", "papers": [paper("loop", "L06.01.04", 1400, 400, w=620, h=440, labels=["answer", "critique", "revise", "learn"],
+                                                 ts=[T("L06.01.04"), T("L06.01.04+1.6"), T("L06.01.04+3.2"), T("L06.01.04+4.8")])]}])
 fs("B06.01", "B06.01", "L06.01.02", "medium", ["CH20"], "the CEO; their first answer was a method", scene="B06.01a")
 ins("B06.01", "L06.01.02", "L06.01.03", [960, 540, 1.0], [960, 520, 1.06], "December 2022: the paper", scene="B06.01b")
 ins("B06.01", "L06.01.03", "L06.01.04", [960, 620, 1.3], [960, 640, 1.36], "only a list of rules, or principles", scene="B06.01b")
-ins("B06.01", "L06.01.04", "L06.01.04+3.2", [960, 520, 1.0], [960, 520, 1.06], "answer, critique...", scene="B06.01c")
-ins("B06.01", "L06.01.04+3.2", "L06.01.05", [960, 560, 1.12], [960, 560, 1.06], "...revise, learn", scene="B06.01c")
-ins("B06.01", "L06.01.05", "B06.01:end", [1200, 700, 1.2], [1300, 760, 1.32], "marking its own homework with the rulebook open", scene="B06.01c")
+fs("B06.01", "L06.01.04", "L06.01.04+2.4", "wide", ["CH31a", "CH31b"], "2022: two researchers draw the loop on the whiteboard", scene="B06.01c")
+ins("B06.01", "L06.01.04+2.4", "L06.01.05", [1400, 400, 1.6], [1400, 400, 1.68], "answer, critique, revise, learn", scene="B06.01c", size="insert")
+fs("B06.01", "L06.01.05", "B06.01:end", "medium", ["CH31a"], "marking its own homework with the rulebook open", scene="B06.01c", move="hold")
 
 # B06.02 Claude, 14 March 2023 (F112); partners on sticky notes; revenue counter $0 (F021)
 desk("B06.02", "B06.02", [paper("screen", "B06.02+0.1", 960, 470, w=1000, h=600, mode="terminal", lines=[{"text": "Introducing Claude", "t": T("B06.02+0.4")}, {"text": "14 March 2023", "t": T("L06.02.01+1.2")}]),
@@ -157,51 +116,62 @@ ins("B06.02", "B06.02", "L06.02.02", [960, 500, 1.0], [960, 470, 1.1], "14 March
 ins("B06.02", "L06.02.02", "L06.02.03", [960, 600, 1.0], [960, 620, 1.06], "months of work with partners: the launch text stays in frame (N0158)")
 ins("B06.02", "L06.02.03", "B06.02:end", [1460, 330, 1.5], [1480, 320, 1.55], "revenue until then: zero")
 
-# B06.03 the lean years (Franco's addition): empty office at night (mood only, F153), then the file (F058, F053, F150)
+# B06.03 (v15) the office late at night (mood only, F153); two investor cards pinned on the office board (F058, F150, F053)
 scene("B06.03a", "engdesk", block="B06.03", day=False, lamp="low")
-desk("B06.03b", "B06.03", [paper("note", "L06.03.01", 640, 470, w=560, h=300, rot=-3, lines=[{"text": "FTX"}, {"text": "investor", "t": T("L06.03.01+0.6")}]),
-                           paper("stamp", "L06.03.01+4.4", 640, 520, w=520, text="estate sale, 2024", font=52),
-                           paper("note", "L06.03.02", 1300, 470, w=620, h=300, rot=2, lines=[{"text": "Amazon"}, {"text": "convertible notes, 2023", "t": T("L06.03.02+1.2")}])], file=True)
-desk("B06.03c", "B06.03", [paper("note", "L06.03.03", 960, 500, w=1200, h=520, font=58, lines=[{"text": "a loan"}, {"text": "→ can turn into shares later", "t": T("L06.03.03+1.6")}, {"text": "instead of cash back", "t": T("L06.03.03+3.6")}])], file=True)
-desk("B06.03d", "B06.03", [paper("note", "L06.03.05", 960, 520, w=1100, h=360, font=60, lines=[{"text": "a loss every year since founding"}, {"text": "(company's own account)", "t": T("L06.03.05+1.6")}])], file=True)
-ins("B06.03", "B06.03", "L06.03.01+2.6", [960, 540, 1.0], [960, 540, 1.05], "the office late at night, most desks empty (mood only)", scene="B06.03a", size="wide")
-ins("B06.03", "L06.03.01+2.6", "L06.03.02", [640, 500, 1.4], [640, 520, 1.5], "FTX: the estate agreed to sell most of the stake", scene="B06.03b")
-ins("B06.03", "L06.03.02", "L06.03.03", [1300, 480, 1.4], [1300, 500, 1.48], "Amazon lent money through convertible notes", scene="B06.03b")
-ins("B06.03", "L06.03.03", "L06.03.04", [960, 500, 1.0], [960, 520, 1.08], "what a convertible note is", scene="B06.03c")
-ins("B06.03", "L06.03.04", "L06.03.05", [960, 540, 1.0], [960, 540, 1.0], "keep that in mind: the two cards on the file", scene="B06.03b", move="hold")
-ins("B06.03", "L06.03.05", "L06.03.06", [960, 520, 1.0], [960, 520, 1.06], "lost money every year, by its own account", scene="B06.03d")
-ins("B06.03", "L06.03.06", "B06.03:end", [960, 540, 1.0], [960, 540, 1.04], "would anyone pay for a careful model?", scene="B06.03a", size="wide")
+scene("B06.03b", "engdesk", block="B06.03", day=False, lamp="low",
+      items=[{"kind": "papers", "papers": [paper("note", "B06.03+0.1", 1380, 330, w=520, h=230, font=44, rot=-2, lines=[{"text": "FTX"}, {"text": "estate sale, 2024", "t": T("L06.03.01+3.0")}]),
+                                           paper("note", "L06.03.02", 560, 330, w=620, h=200, font=40, rot=2, lines=[{"text": "a loss every year since 2021"}]),
+                                           paper("note", "L06.03.03", 1380, 640, w=600, h=230, font=44, rot=1, lines=[{"text": "Amazon"}, {"text": "convertible notes, 2023", "t": T("L06.03.03+1.2")}])]}])
+ins("B06.03", "B06.03", "L06.03.01+2.0", [960, 540, 1.0], [960, 540, 1.06], "the office late at night, most desks empty, one lamp on", scene="B06.03a", size="wide")
+ins("B06.03", "L06.03.01+2.0", "L06.03.02", [1380, 340, 1.5], [1380, 330, 1.56], "a backer: FTX, then its estate sells", scene="B06.03b", size="insert")
+ins("B06.03", "L06.03.02", "L06.03.03", [560, 340, 1.5], [580, 340, 1.56], "a loss every year, by its own account", scene="B06.03b", size="insert")
+ins("B06.03", "L06.03.03", "B06.03:end", [960, 500, 1.1], [1200, 520, 1.3], "2023: Amazon lends, through convertible notes", scene="B06.03b", size="insert")
+
+# B06.04 (v15) the IPO desk: what a convertible note is (CH03, CH11; illustration card)
+scene("B06.04", "ipodesk", block="B06.04", recon=True, day=False, lamp="low",
+      cast=[actor("CH11", "2022", 1120, -0.4, [A("open", "L06.04.02", hand="R", d=60), A("point", "L06.04.03", at=[1500, 420], hand="R", d=60, amount=20, out=24)], seated=True, seat=118),
+            actor("CH03", "1995–1999", 560, 0.5, [A("cross", "L06.04.01+0.8", d=120)])])
+fs("B06.04", "B06.04", "L06.04.02", "medium", ["CH03"], "a loan they never pay back in cash?")
+fs("B06.04", "L06.04.02", "L06.04.03", "close-up", ["CH11"], "it can turn into shares: the lender becomes an owner")
+fs("B06.04", "L06.04.03", "L06.04.04", "medium", ["CH11"], "keep that in mind", move="hold")
+fs("B06.04", "L06.04.04", "B06.04:end", "wide", ["CH03", "CH11"], "would anyone pay for a careful model?", move="pull-back")
 
 # ---------------- S07 three sizes ----------------
 # B07.01 the first dollars: the revenue counter on the file (F024: $41m in 2023)
 desk("B07.01", "B07.01", [paper("note", "B07.01+0.1", 960, 520, w=760, h=320, font=88, lines=[{"text": "2023: $41 million", "fig": "$41 million"}])], file=True, lampCone={"x": 960, "y": 520})
 ins("B07.01", "B07.01", "B07.01:end", [960, 520, 1.0], [960, 520, 1.1], "the first year's revenue, under a lamp")
 
-# B07.02 Haiku, Sonnet, Opus (F113, F114, F116); revenue 2024 (F024)
-desk("B07.02", "B07.02", [paper("cutouts", "B07.02", 960, 500, w=1300, h=640, items=[{"label": "Haiku", "t": T("L07.02.01+3.0")}, {"label": "Sonnet", "t": T("L07.02.01+3.8")}, {"label": "Opus", "t": T("L07.02.01+4.8")}], tArrows="L07.02.02+1.0"),
-                          paper("note", "B07.02+0.1", 1500, 150, w=460, h=140, font=44, rot=2, lines=[{"text": "March 2024"}]),
-                          paper("note", "L07.02.03", 480, 920, w=780, h=140, font=40, rot=-2, lines=[{"text": "intelligence · speed · cost"}]),
-                          paper("note", "L07.02.05", 1440, 900, w=640, h=180, font=64, rot=2, lines=[{"text": "2024: $386 million", "fig": "$386 million"}]),
-                          paper("note", "L07.02.06", 960, 160, w=1000, h=140, font=40, lines=[{"text": "today: Mythos · Opus · Sonnet · Haiku"}])])
-ins("B07.02", "B07.02", "L07.02.01+3.0", [960, 540, 1.0], [960, 520, 1.05], "March 2024: the Claude 3 family")
-ins("B07.02", "L07.02.01+3.0", "L07.02.02", [960, 520, 1.05], [960, 500, 1.12], "Haiku, Sonnet and Opus, smallest to biggest")
-ins("B07.02", "L07.02.02", "L07.02.02+2.6", [620, 600, 1.4], [620, 620, 1.46], "the smallest is the fastest")
-ins("B07.02", "L07.02.02+2.6", "L07.02.03", [1300, 520, 1.3], [1300, 500, 1.36], "the biggest is the most capable")
-ins("B07.02", "L07.02.03", "L07.02.04", [700, 820, 1.25], [760, 840, 1.3], "pick the balance: intelligence, speed, cost")
-ins("B07.02", "L07.02.04", "L07.02.05", [960, 540, 1.0], [960, 540, 1.0], "by the company's account, adoption followed", move="hold")
-ins("B07.02", "L07.02.05", "L07.02.06", [1440, 880, 1.5], [1440, 890, 1.56], "revenue in 2024")
-ins("B07.02", "L07.02.06", "B07.02:end", [960, 300, 1.2], [960, 260, 1.26], "but so far, Claude mostly talked")
+# B07.02 (v15) the customer's small office (FS4's company, fictional CH44 boss and CH02 developer): three sizes on her screen (F113, F114, F116, F024)
+CUT = [{"label": "Haiku", "t": T("L07.02.01+3.0")}, {"label": "Sonnet", "t": T("L07.02.01+3.8")}, {"label": "Opus", "t": T("L07.02.01+4.8")}]
+scene("B07.02", "robots", block="B07.02", recon=True, day=True,
+      cast=[actor("CH44", "2026", 300, 0.5, [A("point", "L07.02.02+0.3", at=[1300, 420], hand="R", d=50), A("nod", "L07.02.04+1.0", amount=5)]),
+            actor("CH02", "2017 miner", 940, 0.4, [A("open", "L07.02.03", hand="R", d=60)])],
+      items=[{"kind": "card", "text": "March 2024", "t0": T("B07.02") + 0.2, "t1": T("L07.02.02"), "y": 120},
+             {"kind": "papers", "papers": [paper("cutouts", "B07.02", 1400, 420, w=760, h=380, items=CUT, tArrows="L07.02.03+0.6")]}])
+desk("B07.02b", "B07.02", [paper("note", "L07.02.06+2.0", 960, 500, w=900, h=320, font=80, lines=[{"text": "2024: $386 million", "fig": "$386 million"}])], file=True)
+fs("B07.02", "B07.02", "L07.02.01+3.0", "wide", ["CH44", "CH02"], "March 2024: the boss and her developer at one screen", move="push-in")
+ins("B07.02", "L07.02.01+3.0", "L07.02.02", [1400, 420, 1.6], [1400, 420, 1.68], "Haiku, Sonnet and Opus on her screen", size="insert")
+fs("B07.02", "L07.02.02", "L07.02.03", "close-up", ["CH44"], "which one am I paying for?")
+fs("B07.02", "L07.02.03", "L07.02.04", "medium", ["CH02"], "fast and cheap, or the clever one")
+fs("B07.02", "L07.02.04", "L07.02.05", "medium", ["CH44"], "the small one for the customers, the big one for the contracts", move="hold")
+ins("B07.02", "L07.02.05", "L07.02.06+2.0", [1400, 440, 1.4], [1400, 440, 1.3], "intelligence, speed, cost: they pick their balance", size="insert")
+ins("B07.02", "L07.02.06+2.0", "L07.02.08", [960, 500, 1.0], [960, 500, 1.08], "revenue in 2024: $386 million", scene="B07.02b")
+fs("B07.02", "L07.02.08", "B07.02:end", "wide", ["CH44", "CH02"], "but could it do the work itself?", move="hold")
 
 # ---------------- S08 hands on the computer ----------------
-# B08.01 computer use (F117, F118, F119): a cursor moves by itself; "still experimental"; tools, memory, extended thinking
-desk("B08.01", "B08.01", [paper("screen", "B08.01+0.1", 960, 500, w=1200, h=720, tag="still experimental", tagT="L08.01.03"),
-                          paper("note", "B08.01+0.2", 1560, 130, w=600, h=130, font=40, rot=2, lines=[{"text": "October 2024 · public beta"}])])
-desk("B08.01b", "B08.01", [paper("note", "L08.01.04", 960, 520, w=1100, h=480, font=60, lines=[{"text": "+ tools"}, {"text": "+ memory", "t": T("L08.01.04+0.8")}, {"text": "+ extended thinking", "t": T("L08.01.04+1.8")}, {"text": "(the company's account)", "t": T("L08.01.04+4.0")}])], file=True)
-desk("B08.01c", "B08.01", [paper("screen", "L08.01.05", 960, 520, w=1200, h=700, mode="terminal", lines=[{"text": "_", "t": T("L08.01.05+1.5")}])])
-ins("B08.01", "B08.01", "L08.01.02", [960, 520, 1.0], [960, 500, 1.06], "October 2024: a new skill in public beta")
-ins("B08.01", "L08.01.02", "L08.01.02+2.2", [960, 500, 1.06], [860, 420, 1.23], "look at a screen, move a cursor")
-ins("B08.01", "L08.01.02+2.2", "L08.01.03", [860, 420, 1.23], [960, 520, 1.12], "click and type: the form fills itself")
-ins("B08.01", "L08.01.03", "L08.01.04", [1280, 780, 1.5], [1300, 790, 1.56], "the company itself: still experimental")
-ins("B08.01", "L08.01.04", "L08.01.04+3.6", [960, 520, 1.0], [960, 500, 1.06], "tools, memory, extended thinking", scene="B08.01b")
-ins("B08.01", "L08.01.04+3.6", "L08.01.05", [960, 600, 1.2], [960, 640, 1.26], "the pieces that let a model work on its own, by its account", scene="B08.01b")
-ins("B08.01", "L08.01.05", "B08.01:end", [960, 520, 1.0], [960, 520, 1.12], "one engineer let it type in his terminal", scene="B08.01c")
+# B08.01 (v15) the same office: a cursor moves on its own on the boss's screen (F117, F118, F119; fictional CH44, CH02)
+scene("B08.01", "robots", block="B08.01", recon=True, day=True,
+      cast=[actor("CH44", "2026", 300, 0.5, [A("face", "L08.01.02", set="raised", amount=0.5, d=60), A("point", "L08.01.04+0.4", at=[1300, 420], hand="R", d=50)]),
+            actor("CH02", "2017 miner", 940, 0.4, [A("open", "L08.01.03", hand="R", d=60), A("nod", "L08.01.05+1.0", amount=5)])],
+      items=[{"kind": "card", "text": "October 2024 · public beta", "t0": T("B08.01") + 0.2, "t1": T("L08.01.02"), "y": 120},
+             {"kind": "papers", "papers": [paper("screen", "B08.01+0.1", 1400, 420, w=760, h=440, tag="still experimental", tagT="L08.01.05")]}])
+scene("B08.01c", "engdesk", block="B08.01", day=False, lamp="low",
+      items=[{"kind": "papers", "papers": [paper("screen", "L08.01.07", 1380, 380, w=620, h=380, mode="terminal", lines=[{"text": "_", "t": T("L08.01.07+1.5")}])]}])
+fs("B08.01", "B08.01", "L08.01.01+2.6", "wide", ["CH44", "CH02"], "October 2024, the same office", move="push-in")
+ins("B08.01", "L08.01.01+2.6", "L08.01.02", [1400, 420, 1.6], [1380, 400, 1.7], "on her screen, the cursor moves on its own", size="insert")
+fs("B08.01", "L08.01.02", "L08.01.03", "close-up", ["CH44"], "who's moving my mouse?")
+fs("B08.01", "L08.01.03", "L08.01.04", "medium", ["CH02"], "it reads the screen, clicks and types")
+fs("B08.01", "L08.01.04", "L08.01.05", "close-up", ["CH44"], "and if it clicks the wrong thing?")
+ins("B08.01", "L08.01.05", "L08.01.06", [1400, 560, 1.7], [1420, 580, 1.76], "the company's own label: still experimental", size="insert")
+fs("B08.01", "L08.01.06", "L08.01.07", "two-shot", ["CH44", "CH02"], "tools, memory, extended thinking: they watch it work", move="hold")
+ins("B08.01", "L08.01.07", "B08.01:end", [1340, 400, 1.2], [1360, 390, 1.26], "one engineer lets the model type in his terminal", scene="B08.01c", size="wide")

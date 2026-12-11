@@ -6,6 +6,50 @@
 
 FLAT = [960, 540, 1.0]
 
+_n = {}
+
+
+def sid(block):
+    _n[block] = _n.get(block, 0) + 1
+    return "SH%s.%02d" % (block[1:], _n[block])
+
+
+SPLIT_S = 3.6  # an insert longer than this is cut in two (cutting rate ≈ 24 shots/min, L3c; block C session 4)
+
+
+def ins(block, start, end, a, b, why, scene=None, size="insert", move=None, split=True):
+    """a shot on a flat set (explicit camera): a = [cx, cy, zoom] at the start, b at the end.
+    Longer than SPLIT_S (inserts only): two shots on the same paper, the second a cut to a closer framing
+    (a pull-back to the whole page when the first is already tight); each half keeps the first's camera speed."""
+    t0, t1 = T(start), T(end)
+    if split and size == "insert" and t1 - t0 > SPLIT_S and move != "hold":
+        tm = t0 + (t1 - t0) * 0.5
+        m = [a[0] + (b[0] - a[0]) * 0.5, a[1] + (b[1] - a[1]) * 0.5, a[2] + (b[2] - a[2]) * 0.5]
+        ins(block, t0, tm, a, m, why, scene=scene, size=size, move=move, split=False)
+        tight = b[2] >= 1.3
+        k = (1.0 / b[2]) if tight else 1.22  # second framing: the whole page, or 22 % closer
+        c = [b[0] if not tight else 960, b[1] if not tight else 540, round(b[2] * k, 3)]
+        d = [c[0] + (b[0] - m[0]) * (0 if tight else 1), c[1] + (b[1] - m[1]) * (0 if tight else 1), round(c[2] + (b[2] - m[2]), 3)]
+        ins(block, tm, t1, c, d, why + " (closer)" if not tight else why + " (the whole page)", scene=scene, size=size, move=move, split=False)
+        return
+    mv = move or ("hold" if a == b else "slow push-in" if b[2] > a[2] else "slow pull-back" if b[2] < a[2] else "slow pan")
+    shot(sid(block), block, t0, t1, size, cam(a, b, mv, why), [], scene=scene or block)
+
+
+def fs(block, start, end, size, on, why, scene=None, move="push-in", **kw):
+    fshot(sid(block), block, start, end, size, on, move=move, why=why, scene=scene or block, **kw)
+
+
+def paper(k, t0, x, y, **kw):
+    return {"k": k, "t0": T(t0), "x": x, "y": y, **{a: (T(v) if a in ("t1", "qt", "tDraw0", "tDraw1", "tArrows", "tCircle", "tMirror", "cashT", "tagT") else v) for a, v in kw.items()}}
+
+
+def desk(sc_id, block, papers, **kw):
+    scene(sc_id, "desk", block=block, items=[{"kind": "papers", "papers": papers}], **kw)
+
+
+HOLD = 0.35  # a dialogue scene's last shot runs this far into the next block (hold on impact ≥ 0.8 s; the block gap is 0.5 s)
+
 # ---------------- S01 the hook (Franco's hook, D-84 Q4: kept as approved at G1) ----------------
 # B01.01 + B01.02: IPO day, freeze, the print turns grey (HookOpen002; price jumps $83 -> $111.50, N0151)
 scene("B01.01", "hookopen", block="B01.01")  # HookOpen draws its own "Illustration" flag
@@ -114,7 +158,21 @@ fshot("SH04.02.02", "B04.02", "L04.02.02", "L04.02.03", "medium", ["CH20"], move
 fshot("SH04.02.03", "B04.02", "L04.02.03", "L04.02.04", "wide", ["CH20"], move="hold", why="why he left, naming no one")
 fshot("SH04.02.04", "B04.02", "L04.02.04", T("B04.02:end") + 0.35, "close-up", ["CH20"], move="push-in", why="trustworthy people: hold on his face")
 
-scene("B04.03", "whiteboard", block="B04.03", start=T("B04.03") + 0.35,
-      items=[{"kind": "board", "left": "convincing", "right": "working", "tl": T("L04.03.02:convincing") - 0.2, "tr": T("L04.03.02:work") - 0.3, "ttally": T("L04.03.02:Half#2")}])
-shot("SH04.03.01", "B04.03", T("B04.03") + 0.35, "L04.03.03", "insert", cam([960, 520, 1.0], [960, 520, 1.08], "slow push-in", "half and half: the board fills both sides"), [], scene="B04.03")
-shot("SH04.03.02", "B04.03", "L04.03.03", "B04.03:end", "insert", cam([960, 520, 1.08], [960, 540, 1.0], "slow pull-back", "most of the power, none of the decisions"), [], scene="B04.03")
+# B04.03 (v15) the meeting room at night, the team round the table; the split board on the wall (F101)
+scene("B04.03", "nightroom", block="B04.03", recon=True, day=False,
+      cast=[actor("CH20", "adult 2016–2026", 760, 0.5, [A("look-down", "L04.03.02", d=100)], silent=True),
+            actor("CH31a", "CH31 desk staff", 200, 0.4, [A("nod", "L04.03.01+1.0", amount=5)], cast="CH31", silent=True),
+            actor("CH31b", "CH31 floor staff", 1160, -0.4, [A("nod", "L04.03.02+1.2", amount=5)], cast="CH31", silent=True)],
+      items=[{"kind": "papers", "papers": [paper("note", "B04.03+0.2", 1500, 330, w=560, h=300, font=46, lines=[{"text": "convincing ½", "t": T("L04.03.02:convincing") - 0.2}, {"text": "working ½", "t": T("L04.03.02:work") - 0.3}])]}])
+fs("B04.03", "B04.03+0.35", "L04.03.02", "wide", ["CH20", "CH31a", "CH31b"], "the meeting room at night, the team round the table", move="push-in")
+ins("B04.03", "L04.03.02", "L04.03.02+2.4", [1500, 360, 1.5], [1500, 350, 1.56], "the board: half convincing, half working", scene="B04.03", size="insert")
+fs("B04.03", "L04.03.02+2.4", "B04.03:end", "medium", ["CH20"], "Dario silent at the table", move="push-in")
+
+# B04.04 (v15) the IPO desk at night (fictional banker CH11 and investor CH03, illustration card)
+E044 = T("B04.04:end") + HOLD
+scene("B04.04", "ipodesk", block="B04.04", recon=True, day=False, lamp="low", end=E044,
+      cast=[actor("CH11", "2022", 1120, -0.4, [A("open", "L04.04.02", hand="R", d=60)], seated=True, seat=118),
+            actor("CH03", "1995–1999", 560, 0.5, [A("cross", "L04.04.01+0.6", d=120)])])
+fs("B04.04", "B04.04", "L04.04.01+1.6", "wide", ["CH03", "CH11"], "the IPO desk at night: the investor's question")
+fs("B04.04", "L04.04.01+1.6", "L04.04.02", "close-up", ["CH03"], "and still didn't make the big calls?")
+fs("B04.04", "L04.04.02", E044, "medium", ["CH11"], "that's how this company starts: hold")

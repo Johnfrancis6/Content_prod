@@ -524,6 +524,15 @@ def _blocking(folder, report, gate):
         # PI3: primary documents shown, highlighted, with their source named
         docs = [x["id"] for x in moves if x.get("source_on_screen")
                 and any(l.get("kind") == "document" or l.get("name") == "DocHighlight" for l in x["layers"])]
+
+        # look v2 (002 on): a quoted document drawn as a paper in the shot's scene, with its source named on it
+        def _doc_paper(sc):
+            for it in sc.get("items", []):
+                for p in (it.get("papers") or []) if it.get("kind") == "papers" else []:
+                    if p.get("k") == "doc" and p.get("source") and p.get("quote"):
+                        return True
+            return False
+        docs += [x["id"] for x in moves if x["id"] not in docs and _doc_paper(scenes.get(x.get("scene"), {}))]
         res.append(_result("PI3", len(docs), len(docs) >= 3, note=f"{len(docs)} shots: {', '.join(docs)}"))
     mix = d.get("mix.json")
     if mix:
