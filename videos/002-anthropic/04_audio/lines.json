@@ -2037,38 +2037,6 @@
    "status": "ok"
   },
   {
-   "id": "L08.01.07",
-   "speaker": "NARRATOR",
-   "tone": "tension",
-   "text": "And inside the company, one engineer was already letting it type in his terminal.",
-   "spoken": "And inside the company, one engineer was already letting it type in his terminal.",
-   "ref_clip": "NARRATOR_sample.mp3",
-   "file": "audio/lines/L08.01.05.wav",
-   "take": 1,
-   "take_file": "s1235/L08.01.05.wav",
-   "seed": 1235,
-   "candidates": [
-    {
-     "seed": 1235,
-     "wer": 0.0,
-     "f0_ratio": 0.966
-    },
-    {
-     "seed": 1236,
-     "wer": 0.0,
-     "f0_ratio": 1.078
-    }
-   ],
-   "duration_s": 3.876,
-   "words_per_s": 3.61,
-   "heard": "And inside the company, one engineer was already letting it type in his terminal.",
-   "wer": 0.0,
-   "f0_ratio": 0.966,
-   "end_db": -50.9,
-   "retake": false,
-   "status": "ok"
-  },
-  {
    "id": "L09.01.01",
    "speaker": "NARRATOR",
    "tone": "calm",
@@ -3059,38 +3027,6 @@
    "end_db": -12.9,
    "retake": false,
    "status": "ok"
-  },
-  {
-   "id": "L11.02.03",
-   "speaker": "NARRATOR",
-   "tone": "reveal",
-   "text": "For what she called its \"arrogance\" in criticising the government.",
-   "spoken": "For what she called its \"arrogance\" in criticising the government.",
-   "ref_clip": "NARRATOR_sample.mp3",
-   "file": "audio/lines/L11.02.03.wav",
-   "take": 1,
-   "take_file": "s1235/L11.02.03.wav",
-   "seed": 1235,
-   "candidates": [
-    {
-     "seed": 1235,
-     "wer": 0.1,
-     "f0_ratio": 1.035
-    },
-    {
-     "seed": 1236,
-     "wer": 0.1,
-     "f0_ratio": 0.949
-    }
-   ],
-   "duration_s": 3.098,
-   "words_per_s": 3.23,
-   "heard": "for what she called its arrogance in criticizing the government.",
-   "wer": 0.1,
-   "f0_ratio": 1.035,
-   "end_db": -30.2,
-   "retake": true,
-   "status": "flagged"
   },
   {
    "id": "L11.02.04",

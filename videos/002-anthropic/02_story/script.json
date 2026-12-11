@@ -1999,7 +1999,7 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "And inside the company, one engineer was already letting it type in his terminal.",
+       "text": "And inside the company, one engineer was letting the model type in his terminal.",
        "facts": [
         "F120",
         "F122"
@@ -2481,12 +2481,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Investors put money in and get shares back. The price they agree on sets a value on the whole company. That's the valuation.",
+       "text": "Investors put money in and get shares back. The price they agree on sets a value on the whole company, new money included. That's the valuation.",
        "facts": [
         "F149"
        ],
        "keywords": [],
-       "words": 23
+       "words": 26
       },
       {
        "id": "L10.01.05",
@@ -2887,12 +2887,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "The Associated Press reported the ruling: Judge Rita Lin found the measures were meant to make a public example of Anthropic.",
+       "text": "The Associated Press reported the ruling: Judge Rita Lin wrote that the measures were meant to make a public example of Anthropic.",
        "facts": [
         "F076"
        ],
        "keywords": [],
-       "words": 21
+       "words": 22
       },
       {
        "id": "L11.02.03",
@@ -2900,12 +2900,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "For what she called its \"arrogance\" in criticising the government.",
+       "text": "Punished, she wrote, for what the government called its \"arrogance\" in criticising it.",
        "facts": [
         "F076"
        ],
        "keywords": [],
-       "words": 10
+       "words": 13
       },
       {
        "id": "L11.02.04",
@@ -3688,9 +3688,9 @@
   }
  ],
  "stats": {
-  "words": 2012,
+  "words": 2019,
   "dialogue_share": 0.271,
-  "est_duration_s": 779.0,
+  "est_duration_s": 781.625,
   "wpm_used": 160
  }
 }

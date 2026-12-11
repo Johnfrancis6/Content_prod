@@ -1,10 +1,22 @@
-# HANDOVER · 002-anthropic · block C session 6: script v15 proposal waiting for Franco's OK · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 6: script v15 locked (Franco OK), voice next · 2026-12-11
 
 ## UPDATE 2026-12-11, block C session 6 (overrides everything below)
-**Done:** A2 script v15 proposal (N0173/N0174 + N0155/N0156/N0157/N0170): `02_story/script_v15_proposal.md` (master `script.md` v14 untouched, still locked), review `views/G2b_script_proposal.md`. Measured with `wd-validate convert` on a scratch copy: 2,003 words, narrator 1,505 (−195), dialogue 498 = 24.9 % (42 lines; v14 12.8 %, 21 lines), ≈ 776 s at 160 wpm; S2–S5, S7 pass; 28 lines new/changed (23 cast, 5 narrator). Applying it needs `"F066"` added to CH20 `quote_facts` in `03_cast/cast.json`. PI1/PI3 fails are picture-stage and already on v14 (B10.04b typed '15 %'; no silence shots).
-**Waiting for Franco:** OK or edits of the proposal; Boris voice yes/no (recommended no).
-**Next (after his OK):** copy the proposal to `script.md` (fix header), CH20 F066 in cast, `wd-validate convert --version 15 --locked`, state locks.script 15; fact-check new lines (independent subagent); then steps 3–4 of the s5 UPDATE below (voice for the 28 lines only, timing, A3 re-direction at places, pages ≤ 30 %, render v3, G2).
-**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 7 of video 002-anthropic; record Franco's answer on views/G2b_script_proposal.md (pasted below) and resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 6)." Not opened automatically (waits for Franco, D-89).
+**Done (evidence):**
+- Franco OK'd the v15 proposal (`views/G2b_script_proposal.md`) and asked for **a voice for Boris** (**N0175**). `02_story/script.md` **v15 locked** (`wd-validate convert --version 15 --locked`: 2,019 words, dialogue 27.1 % of words, ≈ 782 s at 160 wpm), `state.json` locks.script = 15. Commits 560282f, 947ca8a, b142f4e and this one.
+- Cast: CH20 + F066 in quote_facts; **CH22 Boris speaks F121–F123** (quotes_only, B09.01, Reconstruction card), voice brief in `03_cast/voice_briefs.md` (light South African, never a soundalike), voice status `proposed`: **Franco must put `CH22_sample.mp3` in Drive `inbox/`**.
+- Independent fact-check (subagent): F121/F122 confirmed (counter_check), F123 re-confirmed; script claims checked (`01_research/counter_check.md`, "Quote check 3"). N0176 (Judge Lin's 'arrogance' was the government's word) and N0177 (two wording fixes) applied and closed. N0155/N0156/N0157/N0170 closed (applied in v15).
+- `04_audio/lines.json` re-keyed to v15 by text: **125 takes kept, 35 lines to record** (32 now, 3 CH22 after the sample). `blocks.json` is still the v14 timing: rebuild it after the new takes. wd-ci green. `wd-validate video`: PI1 (B10.04b typed '15 %') and PI3 (no silence shots) are picture-stage fails already on v14, for A3; S2 27.1 % of words (see below).
+- **D-19 counts running time**: measure dialogue share by seconds once the voice is assembled (v2: 12.8 % of words = 10.6 % of time; expected ≈ 22–23 %). If > 25 % of time, propose to Franco one played line to cut.
+
+**Next session (block C session 7), in order:**
+1. Container as in s5 + Qwen3-TTS setup of block C s1 (sox 1.4.1 first, qwen-tts 0.1.1, faster-whisper 1.2.1, torch 2.11 cpu; rclone v1.76.0; cast samples from Drive `cast/`).
+2. Stage 07: generate takes for the 32 lines with no take in lines.json (seeds 1235/1236 as before, `qwen_takes.py --spoken-numbers`, only those ids), check (WER, pitch), assemble → new `blocks.json`, voice.wav, lines/blocks to Drive + media.json. Check Drive `inbox/` for `CH22_sample.mp3`: if there, move to `cast/`, licence register (LIC-EL-…), CH22 voice locked, generate L09.01.03/.04/.06; if not, leave a 2.5 s gap per line and ask Franco.
+3. Measure dialogue share by time; make_anim_data `--final`, make_reel_data on the final timing.
+4. A3 (N0174): re-direct each block at its `where` (v15 places), pages ≤ 30 % of the running time; cards: AP credit + inner quote marks (N0170/N0176), Reconstruction card for Boris, no 28-day formula next to the 2025 run-rate figure (N0177); fix PI1/PI3; check_reel green; render v3; close N0173/N0174 with the measures; G2 again (`views/G2_review.md` v3).
+
+**Open questions for Franco:** the CH22 sample (brief: `03_cast/voice_briefs.md` > CH22).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 7 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 6)."
 
 ---
 

@@ -437,7 +437,7 @@ CH02 (calm): It is. It reads the screen, clicks and types, like we do [F117].
 CH44 (tension): And if it clicks the wrong thing?
 CH02 (irony): They call it experimental. So we watch it [F118].
 NARRATOR (calm): Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own [F119].
-NARRATOR (tension, relaunch): And inside the company, one engineer was already letting it type in his terminal [F120] [F122].
+NARRATOR (tension, relaunch): And inside the company, one engineer was letting the model type in his terminal [F120] [F122].
 
 ## S09 · The side project
 ### B09.01 · Boris
@@ -519,7 +519,7 @@ NARRATOR (tension, relaunch): Developers took it up. Then the money came running
 NARRATOR (calm): In 2025, revenue reached {{$4.6 billion}} [F024].
 NARRATOR (calm): And private investors kept paying a higher price for the company [F040].
 CH03 (question): Explain it to me. How does a funding round work?
-CH11 (calm): Investors put money in and get shares back. The price they agree on sets a value on the whole company. That's the valuation [F149].
+CH11 (calm): Investors put money in and get shares back. The price they agree on sets a value on the whole company, new money included. That's the valuation [F149].
 NARRATOR (calm): Each new round set a higher price than the last [F040] [F042] [F044].
 NARRATOR (calm): September 2025: valued at $183 billion [F040].
 NARRATOR (calm): February 2026: $380 billion [F042].
@@ -591,8 +591,8 @@ NARRATOR (calm): He also wrote that no contractor, supplier or partner of the mi
 > show: the district ruling as reported by the AP (card credit "Associated Press, on the N.D. Cal. ruling") and the appeals court opinion, side by side; the majority's line: "these restrictions have stopped Claude from performing tasks requested by government users" [F076] [F077]
 
 NARRATOR (tension, relaunch): Anthropic went to court [F075].
-NARRATOR (reveal): The Associated Press reported the ruling: Judge Rita Lin found the measures were meant to make a public example of Anthropic [F076].
-NARRATOR (reveal): For what she called its "arrogance" in criticising the government [F076].
+NARRATOR (reveal): The Associated Press reported the ruling: Judge Rita Lin wrote that the measures were meant to make a public example of Anthropic [F076].
+NARRATOR (reveal): Punished, she wrote, for what the government called its "arrogance" in criticising it [F076].
 NARRATOR (tension): But an appeals court in Washington, two judges to one, upheld one of the two designations as proper [F077] [F082].
 
 ### B11.03 · Side by side

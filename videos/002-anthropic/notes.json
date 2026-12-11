@@ -2089,5 +2089,35 @@
   "closed_by": "A2",
   "resolution": "script.md v15 locked (wd-validate convert --version 15 --locked); cast.json CH20 +F066, CH22 quotes_only F121-F123, voice proposed",
   "evidence": "02_story/script.md v15; 03_cast/cast.json; 03_cast/voice_briefs.md"
+ },
+ {
+  "id": "N0176",
+  "stage": "02",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "02_story/script.md v15, B11.02 lines 594-595 [F076]",
+  "severity": "major",
+  "problem": "Line 595 'For what she called its \"arrogance\" in criticising the government' attributes the word to Judge Lin. In SRC11 ¶87 'arrogance' sits in inner quotation marks inside her sentence: she is quoting the government's charge (Hegseth called Anthropic 'sanctimonious' and arrogant, SRC33), not giving her own label. Line 594 'found' is stronger than the source: AP writes 'Lin wrote that…' and F076's wording is 'the judge wrote…' (SRC01: a preliminary injunction, then a final judgment largely in Anthropic's favour, both under appeal).",
+  "effect": "Misattributed word on a sensitive, under-appeal ruling (F081). Fix: 594 'The Associated Press reported the ruling: Judge Rita Lin wrote that the measures were meant to make a public example of Anthropic.' 595 'For its \"arrogance\" in criticising the government: the government's charge, in her quotation marks.' (or quote her whole phrase verbatim on screen with the inner quote marks).",
+  "suspected_cause": "Compression of the AP sentence into two narrator lines.",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "02_story/script.md v15 B11.02",
+  "resolution": "Applied: 'Judge Rita Lin wrote that the measures were meant to make a public example of Anthropic.' / 'Punished, she wrote, for what the government called its \"arrogance\" in criticising it.' A3: the card keeps her phrase verbatim with the inner quote marks, credited to the AP report."
+ },
+ {
+  "id": "N0177",
+  "stage": "02",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "02_story/script.md v15, lines 440 [F120][F122] and 522 [F149]",
+  "severity": "minor",
+  "problem": "(a) Line 440 'one engineer was already letting it type in his terminal': no fact dates Cherny's terminal experiment against October 2024 (F120/F122, SRC28 ¶61 give only 'when I joined Anthropic'), so 'already' is unsupported; 'it' also reads as computer use, while he used the model through the public API. (b) Line 522 is a fair lay explanation, but F149 defines post-money valuation (includes the new money), and the round valuations shown next ($183bn etc., F040) are post-money.",
+  "effect": "Fix (a): 'And inside the company, one engineer was letting the model type in his terminal.' Fix (b): 'Investors put money in and get shares back. The price they agree on sets a value on the whole company, new money included. That's the valuation.'",
+  "suspected_cause": "v15 rework of dialogue lines.",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "02_story/script.md v15 B08.01, B10.01",
+  "resolution": "Applied both fixes as proposed ('letting the model type in his terminal'; 'new money included'). F148: A3 shows no 28-day formula next to the 2025 figure."
  }
 ]
