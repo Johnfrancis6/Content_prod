@@ -1747,6 +1747,9 @@
   "problem": "Voice samples for CH41, CH43, CH44 received 2026-12-11 (Drive inbox/ → cast/CHnn_sample.mp3; files were named .mp3.mp3). Measured: CH41 16.7 s male, median F0 ≈ 111 Hz; CH43 16.3 s female, F0 ≈ 257 Hz; CH44 16.6 s female, F0 ≈ 221 Hz. All three say the 001 shop-clerk sentence (same as CH20), confirmed by transcription; ElevenLabs voice names not given.",
   "effect": "Cloning works with any sentence as long as the transcript is exact (sample_text = CH20's). Not checked by ear here: the accents of the briefs (London, Midwest teen, light Glasgow), the ages, and that CH41 does not sound like a real tech executive (D-48).",
   "suspected_cause": "Sample sentence reused from 001 on purpose (works for cloning).",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A4",
+  "resolution": "Franco: all three OK by ear (accent, age, CH41 not a soundalike of a real executive, D-48); names not known, labels party_colleague_voice, teen_voice, boss_voice (2026-12-11). Voices locked.",
+  "evidence": "cast.json CH41/CH43/CH44 voice, LIC-EL-0011..0013"
  }
 ]
