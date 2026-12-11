@@ -26,6 +26,23 @@
      "calm",
      "reveal"
     ]
+   },
+   "voice": {
+    "brief": "male, 40–45, light Irish (Dublin, soft) accent, warm mid-baritone, thoughtful, measured pace with small pauses, never pushy. Deliberately NOT Dario Amodei's voice: he speaks American English; ours is Irish, lower and slower. Never a soundalike (D-48, bible §9.7). Voice Design prompt (plan B): A man in his early forties with a soft Dublin Irish accent, warm mid-baritone voice, thoughtful and measured delivery with small pauses, calm and sincere, studio quality.",
+    "elevenlabs_search": [
+     "Language: English",
+     "Accent: Irish",
+     "Gender: Male",
+     "Age: Middle Aged",
+     "Category: Conversational or Narration",
+     "warm",
+     "calm",
+     "thoughtful"
+    ],
+    "sample": "cast/CH20_sample.mp3",
+    "sample_text": "When you start something new, most of the work is invisible. You sit in a small room with people you trust, and you argue about ideas that nobody outside that room cares about yet. Some days it feels obvious. Other days it feels like a mistake. You keep going because the idea will not leave you alone.",
+    "fallback": "ElevenLabs direct, same voice, within the paid quota",
+    "status": "proposed"
    }
   },
   {
