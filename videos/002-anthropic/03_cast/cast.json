@@ -47,9 +47,10 @@
      "thoughtful"
     ],
     "sample": "cast/CH20_sample.mp3",
-    "sample_text": "When you start something new, most of the work is invisible. You sit in a small room with people you trust, and you argue about ideas that nobody outside that room cares about yet. Some days it feels obvious. Other days it feels like a mistake. You keep going because the idea will not leave you alone.",
+    "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "proposed"
+    "status": "sample_received",
+    "licence_ref": "LIC-EL-0010"
    }
   },
   {

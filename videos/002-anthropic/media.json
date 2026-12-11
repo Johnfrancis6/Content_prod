@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "path": "cast/CH20_sample.mp3",
+  "sha256": "5966df030ca51b1bb346a9c329170a661da99e4c8ef49a4b49ce05bff7a9ae44",
+  "drive_id": "1IxFhTluufitpx8anJ-tJtBuz4crmadiE",
+  "added": "2026-12-11",
+  "by": "Franco (ElevenLabs); filed by A4"
+ },
+ {
+  "path": "cast/CH20_sample.txt",
+  "sha256": "8f1bd4ba9ec3028cfc62b0eb87399307e744fc8f5f0bb3824f5ea97b53f451a1",
+  "drive_id": "159KDdBlDfz6nL-_VJGH27Ow-8Fxmucfg",
+  "added": "2026-12-11",
+  "by": "Franco (transcript of the sample); filed by A4"
+ }
+]

@@ -982,6 +982,18 @@
    "status": "ok",
    "decision": "D-84",
    "notes": "used in the 5 s hook test HookOpen002 as system/remotion/public/hook002/pen.wav (the callout arrow), git-ignored (re-made from the preview with ffmpeg); CC0 link read on the sound's own Freesound page 2026-12-11; not yet checked by ear; raw clips can be matched by Content ID, disputable under CC0"
+  },
+  {
+   "id": "LIC-EL-0010",
+   "item": "ElevenLabs voice sample: CH20 Dario Amodei (002-anthropic)",
+   "kind": "voice",
+   "source": "elevenlabs.io (voice name: asked of Franco 2026-12-11; identified by file, sha256 and Drive id)",
+   "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
+   "checked": "2026-12-11",
+   "status": "to_check",
+   "decision": "D-18",
+   "video": "002-anthropic",
+   "notes": "sample 16.2 s, mp3 44.1 kHz mono, sha256 5966df030ca51b1b…, Drive id 1IxFhTluufitpx8anJ-tJtBuz4crmadiE; male (median F0 ≈ 112 Hz, measured); accent and 'not a soundalike of Dario Amodei' (D-48) not checked by ear here"
   }
  ]
 }

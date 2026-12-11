@@ -1150,5 +1150,17 @@
   "closed_by": "A2",
   "evidence": "script.json v2: 1,646 words, ≈ 642 s; five marked slots FS1-FS5 in script.md; rules and template in 02_story/franco_scenes.md",
   "resolution": "v2 cut by 123 words (lines moved to on-screen text: OpenAI's note, the constitution, the D.C. Circuit's line, the IPO date, the founders' vote; cut: retina, Cherny's API line, Cowork in S08). About 78 s left for Franco's scenes inside 12 min. Slots at S02, S05, S09, S10, S12, each ≤ 15-20 s, under D-48/D-49."
+ },
+ {
+  "id": "N0113",
+  "stage": "04",
+  "author": "A4",
+  "to": "franco",
+  "target": "cast.json CH20",
+  "severity": "minor",
+  "problem": "CH20 voice sample received 2026-12-11 (Drive cast/CH20_sample.mp3, 16.2 s, male, median F0 ≈ 112 Hz measured). Franco recorded the 001 shop-clerk sentence (CH17) instead of the CH20 brief sentence; ElevenLabs voice name not given.",
+  "effect": "Cloning works with any sentence as long as the transcript is exact (cast/CH20_sample.txt, copied into sample_text). Not checked by ear here: the soft Irish accent of the brief, and that it does not sound like Dario Amodei (D-48).",
+  "suspected_cause": "Sample sentence reused from 001.",
+  "status": "open"
  }
 ]
