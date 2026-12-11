@@ -14,4 +14,3 @@ Franco scores: G1 3                              Judge vs Franco gap: —
 System: —
 Trend (last 5 videos): no criterion measured twice yet
 ```
-
