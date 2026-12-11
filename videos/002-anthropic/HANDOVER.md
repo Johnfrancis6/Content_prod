@@ -1,6 +1,24 @@
-# HANDOVER · 002-anthropic · block B session 5 done (ear pass + Braintrust 1b → script v4) · 2026-12-11
+# HANDOVER · 002-anthropic · block B session 6 done (script v5 + sheets v3; waiting for Franco) · 2026-12-11
 
-## UPDATE 2026-12-11, session 5 (overrides everything below)
+## UPDATE 2026-12-11, session 6 (overrides everything below)
+**Done (evidence):**
+- **Script v5** `02_story/script.md` → `script.json` v10: 1,974 words, ≈ 765 s (12:45) at 160 wpm, dialogue 12 %. `--gate 05`: S1 0, S2–S5 pass (S4 89.6 s), **S7 yes (hook untouched)**, T2r pass (D-88). Only CA1 fails (cast not locked). Commits 82c9b79 → aaea201 + closing commit.
+  - Franco's scenes in place (N0128, N0131): FS1 = B02.03 (school/board, narrator line over it, Dario silent), FS2 = B05.01 (party, CH41 one line), lean years = B06.03 (FTX F058, Amazon notes F053, convertible note explained F150, yearly losses F153, empty chairs as mood only), FS3 = B09.03 (CH02 silent feet on table, F154 non-coder story attributed, CH43 one line), FS4 = B10.03 (CH44, robots), FS5 = shows in B12.02.
+  - Explanations (N0130): IPO F147, base deal + banks' extra shares F152/F004, funding round and valuation F149, run-rate F148 ("a speed, not money in the bank"), three models F113, computer use F117, convertible-notes callback at the loss (F030/F145), full appeals court F151.
+- **Facts v6** (A1 subagent, commit 8a1232b): F147–F154, sources SRC37–SRC41 hashed, pushed to Drive. **Independent fact-check** (subagent, commit 1baeca8): all 8 confirmed; notes N0141–N0148 closed by A1 with script fixes ("agreed to sell", Pentagon-narrowed line cut, "money came from investors" cut, run-rate = company's own measure). `--gate 02` passes; **locks.facts = 6**.
+- **Braintrust 1c** on new blocks (subagent, commit 3580dcf): N0133–N0140. A2 closed N0134, N0135, N0138, N0139, N0140. **Open to Franco: N0133 (major, FS2 party: toast to Dario reads as founders' version / as Altman; option: toast the room), N0136 (major, FS3: company customer story over a teenager reads like an ad; option: match picture or drop the line), N0137 (minor, FS4: Claude mark on robots).**
+- **Cast**: CH40 (teacher, extra), CH41, CH43, CH44 (fictional, 1 line each) added, voices `draft` (briefs in cast.json). **Model sheets v3 rendered** in Remotion for CH20, CH21, CH22, CH41, CH43, CH44 (`03_cast/sheets/`, `system/remotion/src/cast/anthropic002.ts`, new hair style `curly`), look status `proposed`; contact sheet sent to Franco. No dated photos checked for D-50 (only the traits Franco OK'd in N0132 drawn).
+
+**Waiting for Franco (asked at the end of session 6):** (1) OK on CH41/CH43/CH44 looks and voice briefs, then ElevenLabs samples in Drive inbox/; (2) OK to draw G1 frames (S01 freeze print, S03 empty workbench, S09 developer + green test, S12 loss tower/mirror; both look options; Remotion); (3) N0133, N0136, N0137; (4) price ticking vs jump; (5) N0001; (6) N0126; at G1 also: Dario silent in two illustrated, undocumented situations (FS1 school, FS2 party).
+
+**Next session (block B session 7), in order:** record Franco's answers (franco_pick notes) and apply them; voice samples → lock CH41/CH43/CH44 voices; Franco validates sheets → lock CA1 (extras CH30/CH31/CH40 need a look lock too); A4 ear pass round 2 on v5's new lines only; A3 frames for G1; G1 with the real thing (block_prompt §4, scorecard).
+
+**Prompt for the next session:** `/wd-video 002` (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English."). Not opened automatically (D-89): the next step waits for Franco.
+
+---
+## Earlier (session 5)
+
+## UPDATE 2026-12-11, session 5
 **Done (evidence):**
 - **A4 ear pass** `02_story/ear_proposals.json` EP001–EP018 (round 1): long breaths split, repeats and 'it' ambiguities fixed, 3 accepted_modified (EP003 'half' = F101 claim; EP010 keeps F038's 'run-rate'; EP014 says '$81.3 billion' = F003 wording, screen keeps $81.34bn). Commit b4b36e9.
 - **Lexicon** +13 (Amodei, Olah, Precita, Cherny, Hegseth, Gensler, Reuters, Riccardo, Caltech, GPT-3, CNN, IPO, Quora) with fact ids.

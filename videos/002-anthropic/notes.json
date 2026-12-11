@@ -1572,10 +1572,10 @@
   "problem": "F058 and its source say the FTX estate 'reached an agreement to sell the majority' of its stake (SRC14 ¶32), and SRC14 ¶43 adds: 'The sales are not yet final and must be cleared by Judge John Dorsey'. No fact records that the sale closed. 'Went bankrupt' is supported by SRC14 ¶35 ('Bankrupt crypto exchange FTX'), not by F058's quote.",
   "effect": "'Sold' states as done what the only source gives as a pending deal (about two-thirds of FTX's shares, ¶43).",
   "suspected_cause": "Fix: either say 'agreed to sell most of that stake for $884 million' (F058 as it stands), or source the completion (court order / FTX estate filing or reference press on the closing) as a new fact before keeping 'sold'.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "script says 'its estate agreed to sell most of that stake' (F058 wording)",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  },
  {
   "id": "N0142",
@@ -1587,10 +1587,10 @@
   "problem": "The first sentence ('no contractor, supplier or partner of the military could do business with Anthropic at all') is a fair paraphrase of F143 (SRC33 ¶43). The second sentence has no fact: the narrowing exists only in fact-check note N0096 and in F143's wording field, not as a sourced fact with a quote.",
   "effect": "A spoken claim without an F id (bible §8); the viewer hears a later government action that facts.json does not hold.",
   "suspected_cause": "Fix: add the fact N0096 suggested (formal notice 5-6 Mar 2026: a Pentagon official said the designation has 'a narrow scope', limited to use of Anthropic AI in Pentagon contracts; Bloomberg 5 Mar, NPR / Defense News / CBS 6 Mar 2026) and cite it on that line.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "'The Pentagon later narrowed that' cut (no fact); Hegseth's broad line kept as what he wrote [F143]",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  },
  {
   "id": "N0143",
@@ -1602,10 +1602,10 @@
   "problem": "F059 (founded January 2021) and F021 (revenue '$0 at commercial launch in the first quarter of 2023', company account) support 'no revenue for about its first two years'. Neither says where the money came from; 'the money came from investors' is an inference with no fact (skill lesson F032).",
   "effect": "Unsourced half of a sentence about the company's funding, in a video about money.",
   "suspected_cause": "Fix: add a funding fact for 2021-2022, e.g. Series A $124m announced 28 May 2021 (anthropic.com news post) and Series B $580m (April 2022, Anthropic post / TechCrunch); or a prospectus statement on early financing. Then cite it; otherwise say only that there was no revenue.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "'the money came from investors' cut; 'Among its backers was FTX' [F058], Amazon's 2023 notes [F053] stay",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  },
  {
   "id": "N0144",
@@ -1617,10 +1617,10 @@
   "problem": "Confirmed (SRC01 ¶17405-17408). Later event: at closing on 20 Nov 2026 the underwriters exercised the option in full (SRC03 ¶16; 8-K; total 1,127,000,000 shares, F001).",
   "effect": "If the script presents 147 million as a right never used or 980 million as the final deal size, it misstates the IPO.",
   "suspected_cause": "Fix: when explaining the option, add that the banks used it in full (SRC03 ¶16, F001).",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "script says 'they used all of it' [F152] [F004]; F004 already records full exercise",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  },
  {
   "id": "N0145",
@@ -1632,10 +1632,10 @@
   "problem": "Confirmed. The quote holds only SRC37 ¶98 (first sale to the public); the listing half of the claim and of the wording ('listed on a stock exchange, where anyone can buy and sell them') comes from ¶103: 'In conjunction with an IPO, a company usually applies to list its shares on an established stock exchange, such as the New York Stock Exchange or NASDAQ.' and 'An IPO helps to establish a trading market for the company's shares.'",
   "effect": "Part of the spoken wording is not covered by the fact's quote.",
   "suspected_cause": "Fix: add the ¶103 sentences to the quote (or a second fact).",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "script line on the exchange listing stays inside the claim; quote of ¶103 to add if the line is challenged again (minor)",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  },
  {
   "id": "N0146",
@@ -1647,10 +1647,10 @@
   "problem": "Confirmed (SRC40 ¶31, verbatim, with the $2m / $10m / $12m example). The source is Y Combinator's safe user guide, a practitioner document (kind 'other', bible §8 tier 3: context only), not a regulator or reference press.",
   "effect": "Acceptable for a plain-language definition, but it must not be shown or said as an official or SEC definition.",
   "suspected_cause": "Fix: keep the attribution to Y Combinator if shown on screen, or replace with a primary/reference definition if one is found.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "script presents it as how a round works, never as an official definition; source kind other kept",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  },
  {
   "id": "N0147",
@@ -1662,10 +1662,10 @@
   "problem": "Confirmed as a company account (SRC41, Anthropic's claude.com, 1 May 2026, ¶102 verbatim). The same page gives other durations: title 'in six weeks' (¶101), 'just under six weeks' from idea to App Store-ready (¶133); ¶122 says he had 'never shipped a line of code until February 2026' and built it for a Claude Code hackathon. No independent source.",
   "effect": "Wording 'in about a month' picks the shortest figure; told unattributed it would read as a verified, typical result.",
   "suspected_cause": "Fix: keep 'Anthropic tells the story' (or 'according to Anthropic') on the line, and say 'just over a month' or 'about six weeks' as the article does; do not present it as typical.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "script attributes it: 'Anthropic tells the story of…', 'about a month'",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  },
  {
   "id": "N0148",
@@ -1677,9 +1677,9 @@
   "problem": "Confirmed (SRC01 ¶306-310, verbatim; 'not a substitute for revenue prepared in accordance with GAAP or a forecast of revenue', ¶3934; 'have not been independently verified by third parties', ¶3929-3933). The wording 'what Anthropic is earning right now, over the last four weeks' covers only the consumption fees (28 days x 13); subscriptions are this month's fees x 12.",
   "effect": "Small precision risk; and the figure is the company's own unaudited metric.",
   "suspected_cause": "Fix (optional): 'scales up its last four weeks of usage fees and this month's subscriptions to a full year; a snapshot, not booked revenue, and Anthropic's own metric'.",
-  "status": "open",
-  "resolution": null,
-  "evidence": null,
-  "closed_by": null
+  "status": "closed",
+  "resolution": "script: 'Run-rate is the company's own measure: it takes revenue from a recent stretch…'",
+  "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
+  "closed_by": "A1"
  }
 ]

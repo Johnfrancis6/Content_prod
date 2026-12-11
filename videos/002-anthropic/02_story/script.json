@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 9,
+ "version": 10,
  "locked": false,
  "sections": [
   {
@@ -1540,30 +1540,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So in those early years, the money came from investors.",
-       "facts": [
-        "F021",
-        "F058",
-        "F053"
-       ],
-       "keywords": [],
-       "words": 10
-      },
-      {
-       "id": "L06.03.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "One investor was FTX, the crypto exchange. After FTX went bankrupt, its estate sold most of that stake.",
+       "text": "Among its backers was FTX, the crypto exchange. After FTX went bankrupt, its estate agreed to sell most of that stake.",
        "facts": [
         "F058"
        ],
        "keywords": [],
-       "words": 18
+       "words": 21
       },
       {
-       "id": "L06.03.03",
+       "id": "L06.03.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1576,7 +1561,7 @@
        "words": 10
       },
       {
-       "id": "L06.03.04",
+       "id": "L06.03.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1589,7 +1574,7 @@
        "words": 19
       },
       {
-       "id": "L06.03.05",
+       "id": "L06.03.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1600,7 +1585,7 @@
        "words": 14
       },
       {
-       "id": "L06.03.06",
+       "id": "L06.03.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1613,7 +1598,7 @@
        "words": 16
       },
       {
-       "id": "L06.03.07",
+       "id": "L06.03.06",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2168,12 +2153,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Run-rate means taking the revenue of a recent stretch and scaling it up to a full year.",
+       "text": "Run-rate is the company's own measure: it takes revenue from a recent stretch and scales it up to a full year.",
        "facts": [
         "F148"
        ],
        "keywords": [],
-       "words": 17
+       "words": 21
       },
       {
        "id": "L09.04.04",
@@ -2672,25 +2657,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "At first, he also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
+       "text": "He also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
        "facts": [
         "F143"
        ],
        "keywords": [],
-       "words": 21
-      },
-      {
-       "id": "L11.01.07",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The Pentagon later narrowed that.",
-       "facts": [
-        "F143"
-       ],
-       "keywords": [],
-       "words": 5
+       "words": 19
       }
      ]
     },
@@ -3530,9 +3502,9 @@
   }
  ],
  "stats": {
-  "words": 1984,
-  "dialogue_share": 0.124,
-  "est_duration_s": 768.5,
+  "words": 1974,
+  "dialogue_share": 0.125,
+  "est_duration_s": 764.75,
   "wpm_used": 160
  }
 }

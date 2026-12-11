@@ -2824,7 +2824,7 @@
    "risk": "normal",
    "wording": "An IPO is the first time a company sells its shares to the public; the shares are usually then listed on a stock exchange, where anyone can buy and sell them.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F148",
@@ -2840,7 +2840,7 @@
    "risk": "sensitive",
    "wording": "Run-rate revenue takes what Anthropic is earning right now, over the last four weeks, and scales it up to a full year. It is a snapshot, not money already booked.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F149",
@@ -2856,7 +2856,7 @@
    "risk": "normal",
    "wording": "A post-money valuation is what investors say the company is worth right after their new money goes in, so it includes that money.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F150",
@@ -2872,7 +2872,7 @@
    "risk": "normal",
    "wording": "A convertible note is a loan that can later turn into shares instead of being paid back.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F151",
@@ -2888,7 +2888,7 @@
    "risk": "normal",
    "wording": "Normally three judges hear an appeal. 'En banc' means asking the whole court, every judge, to hear it again.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F152",
@@ -2904,7 +2904,7 @@
    "risk": "sensitive",
    "wording": "On top of the main deal, the banks got the right, for 30 days, to buy up to 147 million extra shares at the IPO price, to cover extra orders.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F153",
@@ -2920,7 +2920,7 @@
    "risk": "sensitive",
    "wording": "Anthropic says it has lost money every year since it was founded; part of those losses is an accounting charge on its convertible notes, not cash spent.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F154",
@@ -2936,7 +2936,7 @@
    "risk": "normal",
    "wording": "Anthropic tells the story of a project manager who had never written code and shipped an iPhone app with Claude Code in about a month.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -3459,6 +3459,38 @@
   {
    "fact": "F154",
    "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F147",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
+  },
+  {
+   "fact": "F148",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
+  },
+  {
+   "fact": "F149",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
+  },
+  {
+   "fact": "F150",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
+  },
+  {
+   "fact": "F151",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
+  },
+  {
+   "fact": "F152",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
+  },
+  {
+   "fact": "F153",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
+  },
+  {
+   "fact": "F154",
+   "why": "v6: independent fact-check confirmed (counter_check.md, N0141-N0148); counter_check written by A1, block B s6"
   }
  ]
 }

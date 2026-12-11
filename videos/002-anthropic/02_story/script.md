@@ -359,8 +359,7 @@ NARRATOR (irony): Revenue until then: zero [F021].
 > show: empty chairs at night (mood only: no source describes the team's morale) [F153]
 > show: investor card "FTX" stamped "estate sale, 2024" [F058]; investor card "Amazon · convertible notes, 2023" [F053]
 
-NARRATOR (calm): So in those early years, the money came from investors [F021] [F058] [F053].
-NARRATOR (calm): One investor was FTX, the crypto exchange [F058]. After FTX went bankrupt, its estate sold most of that stake [F058].
+NARRATOR (calm): Among its backers was FTX, the crypto exchange [F058]. After FTX went bankrupt, its estate agreed to sell most of that stake [F058].
 NARRATOR (calm): In 2023, Amazon lent the company money through convertible notes [F053].
 NARRATOR (calm): A convertible note is a loan that, instead of being paid back in cash, can turn into shares later [F150].
 NARRATOR (irony): Keep that in mind. Those loans come back at the end of this story.
@@ -467,7 +466,7 @@ CH43 (reveal): Wait… I made that?
 
 NARRATOR (calm): In February 2025, Anthropic opened Claude Code as a research preview [F037]. The full launch came in May [F038].
 NARRATOR (calm): By September, the company said, Claude Code was already generating over {{$500 million}} in run-rate revenue [F038].
-NARRATOR (calm): Run-rate means taking the revenue of a recent stretch and scaling it up to a full year [F148].
+NARRATOR (calm): Run-rate is the company's own measure: it takes revenue from a recent stretch and scales it up to a full year [F148].
 NARRATOR (irony): It's a speed, not money already in the bank.
 NARRATOR (calm): In mid-2026, JetBrains surveyed about fifteen thousand developers [F128]. JetBrains sells its own AI coding tools [F128].
 NARRATOR (reveal): Around {{39 percent}} of professional developers said they used Claude Code at work [F128].
@@ -547,8 +546,7 @@ NARRATOR (calm): Its technology should not be used for mass domestic surveillanc
 NARRATOR (tension): In February 2026, the President directed federal agencies to stop using Anthropic [F074].
 NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk [F074]. His reason, as he wrote on X [F142]:
 NARRATOR (tension): "America's warfighters will never be held hostage by the ideological whims of Big Tech" [F142].
-NARRATOR (calm): At first, he also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all [F143].
-NARRATOR (calm): The Pentagon later narrowed that [F143].
+NARRATOR (calm): He also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all [F143].
 
 ### B11.02 · Two courts
 > where: two court rulings side by side on a grey table
