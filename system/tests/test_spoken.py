@@ -1,0 +1,28 @@
+"""spoken.py: numbers as the narrator says them (stage 07 --spoken-numbers). Offline."""
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sound"))
+import spoken  # noqa: E402
+
+
+class SpokenNumbers(unittest.TestCase):
+    def test_trailing_zero_decimal_is_dropped(self):
+        self.assertEqual(spoken.numbers_in_words("another $26.0 billion of shares"),
+                         "Another twenty-six billion dollars of shares")
+
+    def test_other_decimals_kept(self):
+        self.assertEqual(spoken.numbers_in_words("sold $81.34 billion"),
+                         "Sold eighty-one point three four billion dollars")
+
+    def test_share_price_in_dollars_and_cents(self):
+        self.assertEqual(spoken.numbers_in_words("it touched $73.85."),
+                         "It touched seventy-three dollars and eighty-five cents.")
+
+    def test_singular_advance(self):
+        self.assertEqual(spoken.numbers_in_words("a $200 million advance"), "A two hundred million dollar advance")
+
+
+if __name__ == "__main__":
+    unittest.main()

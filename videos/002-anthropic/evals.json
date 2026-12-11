@@ -44,14 +44,35 @@
    "version": "facts v4"
   },
   {
-   "id": "CA1",
-   "stage": "04",
-   "value": 0.5,
+   "id": "R1",
+   "stage": "01",
+   "value": 1.0,
    "threshold": "100 %",
-   "pass": null,
+   "pass": true,
    "method": "auto",
    "date": "2026-12-11",
-   "note": "incomplete: CH20, CH21, CH30, CH31; not locked yet: CH20, CH21, CH30, CH31; casting not due yet (stage 04)"
+   "version": "facts v5",
+   "note": "7 calc script(s) re-run"
+  },
+  {
+   "id": "K1",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "facts v5"
+  },
+  {
+   "id": "CA1",
+   "stage": "04",
+   "value": 0.375,
+   "threshold": "100 %",
+   "pass": false,
+   "method": "auto",
+   "date": "2026-12-11",
+   "note": "incomplete: CH20, CH21, CH22, CH30, CH31; not locked yet: CH20, CH21, CH22, CH30, CH31"
   },
   {
    "id": "CA5",
@@ -61,6 +82,16 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-11"
+  },
+  {
+   "id": "S1",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "script v3"
   },
   {
    "id": "P1",
@@ -99,6 +130,72 @@
    "pass": true,
    "method": "auto",
    "date": "2026-12-11"
+  },
+  {
+   "id": "S2",
+   "stage": "05",
+   "value": 0.147,
+   "threshold": "10–25 % of running time",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "script v3",
+   "note": "14.7% of 1645 words; at 160 wpm"
+  },
+  {
+   "id": "S3",
+   "stage": "05",
+   "value": 5.1,
+   "threshold": "hook payoff ≤ 15 s; hook block ≤ 40 s",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "script v3",
+   "note": "tipping point 5.1 s (≤ 15); hook ends 24.6 s (≤ 40); at 160 wpm"
+  },
+  {
+   "id": "S4",
+   "stage": "05",
+   "value": 77.6,
+   "threshold": "≤ 90 s estimated",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "script v3",
+   "note": "longest 77.6 s (502–580 s), 12 relaunches; at 160 wpm"
+  },
+  {
+   "id": "S5",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0 / ≤ 20 words (starting guess)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "script v3",
+   "note": "0 sentence(s) with more than one figure; mean sentence 9.1 words over 181"
+  },
+  {
+   "id": "S7",
+   "stage": "05",
+   "value": "yes",
+   "threshold": "yes",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "script v3",
+   "note": "hook = Franco's OK (N0111)"
+  },
+  {
+   "id": "T2r",
+   "stage": "06",
+   "value": 641.375,
+   "threshold": "600–720 s",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "script v3",
+   "note": "estimated from script.json at 160 wpm (no table read yet)"
   }
  ]
 }

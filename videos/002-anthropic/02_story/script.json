@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 2,
+ "version": 3,
  "locked": false,
  "sections": [
   {
@@ -351,12 +351,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Dario Amodei was born in San Francisco in 1983, to a Jewish mother and an Italian father.",
+       "text": "Dario Amodei was born there, to a Jewish mother and an Italian father.",
        "facts": [
         "F083"
        ],
        "keywords": [],
-       "words": 17
+       "words": 13
       },
       {
        "id": "L02.01.02",
@@ -777,15 +777,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "By Big Technology's account, he was given the lead of the GPT-3 project, with fifty to sixty percent of the company's computing power.",
+       "text": "By Big Technology's account, he was given the lead of the GPT-3 project.",
        "facts": [
         "F097"
        ],
        "keywords": [],
-       "words": 23
+       "words": 13
       },
       {
        "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "With it came fifty to sixty percent of the company's computing power.",
+       "facts": [
+        "F097"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L04.01.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -903,15 +916,28 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "His colleague Jack Clark described their last stretch there: fifty percent of their time trying to convince other people, fifty percent working.",
+       "text": "His colleague Jack Clark described their last stretch there.",
        "facts": [
         "F101"
        ],
        "keywords": [],
-       "words": 22
+       "words": 9
       },
       {
        "id": "L04.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Half their time went to convincing other people. Half went to the work.",
+       "facts": [
+        "F101"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L04.03.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -979,15 +1005,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In December 2020, Dario Amodei left OpenAI, with his sister Daniela, Jack Clark, Chris Olah and a handful of others.",
+       "text": "In December 2020, Dario Amodei left OpenAI.",
        "facts": [
         "F102"
        ],
        "keywords": [],
-       "words": 20
+       "words": 7
       },
       {
        "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others.",
+       "facts": [
+        "F102"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L05.01.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1028,12 +1067,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Dario told Fortune the group shared two beliefs, in scaling up the models and in safety, and something simpler:",
+       "text": "Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler:",
        "facts": [
         "F065"
        ],
        "keywords": [],
-       "words": 19
+       "words": 17
       },
       {
        "id": "L05.02.02",
@@ -1363,15 +1402,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "On 14 March 2023, the company introduced Claude, after months of work with partners such as Notion, Quora and DuckDuckGo.",
+       "text": "On 14 March 2023, the company introduced Claude.",
        "facts": [
         "F112"
        ],
        "keywords": [],
-       "words": 20
+       "words": 8
       },
       {
        "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Behind it: months of work with partners such as Notion, Quora and DuckDuckGo.",
+       "facts": [
+        "F112"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.02.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1384,7 +1436,7 @@
        "words": 4
       },
       {
-       "id": "L06.02.03",
+       "id": "L06.02.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1468,12 +1520,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In March 2024 came Claude 3, in three sizes: Haiku, Sonnet and Opus, from fastest to most capable.",
+       "text": "In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable.",
        "facts": [
         "F113"
        ],
        "keywords": [],
-       "words": 18
+       "words": 17
       },
       {
        "id": "L07.02.02",
@@ -1606,12 +1658,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Then came tools, memory, and what it calls extended thinking: the pieces that let a model work on its own.",
+       "text": "Then came tools, memory, and what the company calls extended thinking: the pieces that let a model work on its own.",
        "facts": [
         "F119"
        ],
        "keywords": [],
-       "words": 20
+       "words": 21
       },
       {
        "id": "L08.01.05",
@@ -1777,10 +1829,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Okay. You find the bug I've been chasing all week.",
+       "text": "Okay. Find the bug I've been chasing all week.",
        "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 9
       },
       {
        "id": "L09.02.02",
@@ -1841,14 +1893,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "By September, the company said, it was bringing in over $500 million a year in run-rate revenue.",
+       "text": "By September, the company said, Claude Code was already generating over $500 million in run-rate revenue.",
        "facts": [
         "F038"
        ],
        "keywords": [
         "$500 million"
        ],
-       "words": 17
+       "words": 16
       },
       {
        "id": "L09.03.03",
@@ -2175,15 +2227,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "By the prospectus's account, Anthropic had said publicly that its technology should not be used for mass domestic surveillance or fully autonomous weapons.",
+       "text": "By the prospectus's account, Anthropic had drawn two lines in public.",
        "facts": [
         "F074"
        ],
        "keywords": [],
-       "words": 23
+       "words": 11
       },
       {
        "id": "L11.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons.",
+       "facts": [
+        "F074"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L11.01.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2196,7 +2261,7 @@
        "words": 12
       },
       {
-       "id": "L11.01.03",
+       "id": "L11.01.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2210,7 +2275,7 @@
        "words": 15
       },
       {
-       "id": "L11.01.04",
+       "id": "L11.01.05",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2263,15 +2328,28 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Judge Rita Lin found the measures were meant to make a public example of Anthropic, for its \"arrogance\" in criticising the government.",
+       "text": "Judge Rita Lin found the measures were meant to make a public example of Anthropic.",
        "facts": [
         "F076"
        ],
        "keywords": [],
-       "words": 22
+       "words": 15
       },
       {
        "id": "L11.02.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "For its \"arrogance\" in criticising the government.",
+       "facts": [
+        "F076"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L11.02.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2328,16 +2406,29 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Anthropic asked the full appeals court to hear the case again, and the government appealed the other ruling. Nothing is final.",
+       "text": "Anthropic asked the full appeals court to hear the case again.",
        "facts": [
-        "F144",
-        "F081"
+        "F144"
        ],
        "keywords": [],
-       "words": 21
+       "words": 11
       },
       {
        "id": "L11.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The government appealed the other ruling. Nothing is final.",
+       "facts": [
+        "F081",
+        "F144"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L11.04.03",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2405,12 +2496,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "The base deal sold $81.34 billion of stock.",
+       "text": "The base deal sold $81.3 billion of stock.",
        "facts": [
         "F003"
        ],
        "keywords": [
-        "$81.34 billion"
+        "$81.3 billion"
        ],
        "words": 8
       },
@@ -2554,12 +2645,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "As the company's value rose, its convertible notes were marked up, and that counts as a loss on paper. No cash went out for it.",
+       "text": "As the company's value rose, its convertible notes were marked up. On paper, that counts as a loss. No cash went out for it.",
        "facts": [
         "F030"
        ],
        "keywords": [],
-       "words": 25
+       "words": 24
       },
       {
        "id": "L12.03.06",
@@ -2732,7 +2823,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Most of the money was new shares from the company; about $1.9 billion came from existing shareholders who sold.",
+       "text": "Most of the money was new shares from the company. About $1.9 billion came from existing shareholders who sold.",
        "facts": [
         "F003"
        ],
@@ -2758,15 +2849,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Why so fast? By the prospectus's count, revenue went from zero in early 2023 to $17.0 billion in a single quarter of 2026.",
+       "text": "Why so fast? By the prospectus's count, revenue was zero in early 2023.",
        "facts": [
         "F021"
        ],
        "keywords": [],
-       "words": 23
+       "words": 13
       },
       {
        "id": "L13.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In a single quarter of 2026, it reached $17.0 billion.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L13.02.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2909,12 +3013,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "The bill is still open: about $900 billion of commitments, mostly for computing power, running to 2045.",
+       "text": "The bill is still open: about $900 billion of commitments, mostly for computing power. They run to 2045.",
        "facts": [
         "F033"
        ],
        "keywords": [],
-       "words": 17
+       "words": 18
       },
       {
        "id": "L13.05.02",
@@ -2951,9 +3055,9 @@
   }
  ],
  "stats": {
-  "words": 1646,
+  "words": 1645,
   "dialogue_share": 0.147,
-  "est_duration_s": 641.75,
+  "est_duration_s": 641.375,
   "wpm_used": 160
  }
 }

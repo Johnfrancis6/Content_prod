@@ -1,4 +1,4 @@
-# 002-anthropic — Script v2 (A2, block B session 4, 2026-12-11; v2 = v1 cut by 123 words to leave room for Franco's scenes)
+# 002-anthropic — Script v3 (A2, block B session 5, 2026-12-11; v3 = v2 + A4's ear proposals EP001–EP018 round 1, hook untouched; v2 = v1 cut by 123 words to leave room for Franco's scenes)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. -->
 <!-- Built on plan.md v3.1, facts.json v5, cast.json v3.1. Hook = hook_workshop.md v4 with its 7 proposed changes, OK'd by Franco in N0110 (he can change any line at G1). Every hook line is written exactly as in v4. -->
 <!-- Rate basis (D-56): 160 wpm, script words ÷ (speech + 0.5 s between lines). Target for v1: about 10 min 30 of scripted voice and silences, so that Franco's added scenes (slots FS1–FS5, about 60–90 s in all) keep the video inside 10–12 min. -->
@@ -104,7 +104,7 @@ NARRATOR (calm, relaunch): To find out, let's go back to the beginning: San Fran
 > show: card "San Francisco, 1983" [F083]
 > show: parents as silhouettes only, never faces (plan, art direction)
 
-NARRATOR (calm): Dario Amodei was born in San Francisco in 1983, to a Jewish mother and an Italian father [F083].
+NARRATOR (calm): Dario Amodei was born there, to a Jewish mother and an Italian father [F083].
 NARRATOR (calm): His mother, Elena Engel, ran renovation projects for libraries in Berkeley and San Francisco [F084].
 NARRATOR (calm): His father, Riccardo, was a trained leathersmith [F085].
 NARRATOR (calm): Years later, Dario said what they gave him [F086].
@@ -196,7 +196,8 @@ NARRATOR (tension, relaunch): Then the biologist went to work on computers that 
 > show: Dario as an adult, silent, walking in
 
 NARRATOR (calm): In 2015 he joined Google Brain [F061]. The next year, he moved to OpenAI [F060].
-NARRATOR (calm): By Big Technology's account, he was given the lead of the GPT-3 project, with fifty to sixty percent of the company's computing power [F097].
+NARRATOR (calm): By Big Technology's account, he was given the lead of the GPT-3 project [F097].
+NARRATOR (calm): With it came fifty to sixty percent of the company's computing power [F097].
 NARRATOR (tension): But the big calls were not his. When to release a model. Staff matters. How to deploy it. How the company spoke to the world [F098].
 
 ### B04.02 · Not things you control
@@ -221,7 +222,8 @@ CH20 (tension): The leaders of a company, they have to be trustworthy people [F1
 > hook: no
 > show: the whiteboard: "convincing" on one side, "working" on the other [F101]
 
-NARRATOR (irony): His colleague Jack Clark described their last stretch there: fifty percent of their time trying to convince other people, fifty percent working [F101].
+NARRATOR (irony): His colleague Jack Clark described their last stretch there [F101].
+NARRATOR (calm): Half their time went to convincing other people. Half went to the work [F101].
 NARRATOR (tension, relaunch): He had led the project that used most of the building's computing power, and he still did not decide how it was used [F097] [F098].
 
 ## S05 · They walk out
@@ -236,7 +238,8 @@ NARRATOR (tension, relaunch): He had led the project that used most of the build
 > show: OpenAI's note of 29 December 2020 as a document on screen: its vice president of research leaves after nearly five years [F103]
 > beat L05.01.01: CH20 and CH21 walk out, silent
 
-NARRATOR (calm): In December 2020, Dario Amodei left OpenAI, with his sister Daniela, Jack Clark, Chris Olah and a handful of others [F102].
+NARRATOR (calm): In December 2020, Dario Amodei left OpenAI [F102].
+NARRATOR (calm): With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others [F102].
 NARRATOR (tension): Why they left depends on who tells it [F065] [F104].
 
 ### B05.02 · The founders' account
@@ -247,7 +250,7 @@ NARRATOR (tension): Why they left depends on who tells it [F065] [F104].
 > hook: no
 > show: card "Reconstruction — from Dario Amodei, Fortune (2023)" [F065]
 
-NARRATOR (calm): Dario told Fortune the group shared two beliefs, in scaling up the models and in safety, and something simpler [F065]:
+NARRATOR (calm): Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler [F065]:
 CH20 (calm): We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind [F065].
 
 ### B05.03 · The Journal's account
@@ -324,7 +327,8 @@ NARRATOR (irony): Not quite learning from its mistakes. More like marking its ow
 > show: card "14 March 2023" [F112]
 > show: revenue counter at $0 [F021]
 
-NARRATOR (calm): On 14 March 2023, the company introduced Claude, after months of work with partners such as Notion, Quora and DuckDuckGo [F112].
+NARRATOR (calm): On 14 March 2023, the company introduced Claude [F112].
+NARRATOR (calm): Behind it: months of work with partners such as Notion, Quora and DuckDuckGo [F112].
 NARRATOR (irony): Revenue until then: zero [F021].
 NARRATOR (tension, relaunch): The method was ready. Now it needed buyers.
 
@@ -348,7 +352,7 @@ NARRATOR (calm): The first year brought in {{$41 million}} [F022].
 > show: three cut-outs labelled Haiku, Sonnet, Opus, with arrows "faster, cheaper" and "more capable" [F113] [F114]
 > show: today, four classes: Mythos, Opus, Sonnet, Haiku [F116]
 
-NARRATOR (calm): In March 2024 came Claude 3, in three sizes: Haiku, Sonnet and Opus, from fastest to most capable [F113].
+NARRATOR (calm): In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable [F113].
 NARRATOR (calm): Customers could pick their balance of intelligence, speed and cost [F114].
 NARRATOR (calm): By the company's account, that launch widened who could buy it, and adoption followed [F115].
 NARRATOR (reveal): Revenue in 2024: {{$386 million}} [F023].
@@ -367,7 +371,7 @@ NARRATOR (tension, relaunch): But so far, Claude mostly talked. The next dollars
 NARRATOR (calm): In October 2024, Anthropic put a new skill in public beta: computer use [F117].
 NARRATOR (calm): Claude could look at a screen, move a cursor, click and type [F117].
 NARRATOR (irony): The company itself called it still experimental [F118].
-NARRATOR (calm): Then came tools, memory, and what it calls extended thinking: the pieces that let a model work on its own [F119].
+NARRATOR (calm): Then came tools, memory, and what the company calls extended thinking: the pieces that let a model work on its own [F119].
 NARRATOR (tension, relaunch): And inside the company, one engineer was already letting it type in his terminal [F120] [F122].
 
 ## S09 · The side project
@@ -398,7 +402,7 @@ NARRATOR (calm): A small team formed around it, and the side project became a co
 > show: close-up on the developer's face when the test turns green
 > beat L09.02.02: the terminal scrolls by itself; a test turns green
 
-CH02 (irony): Okay. You find the bug I've been chasing all week.
+CH02 (irony): Okay. Find the bug I've been chasing all week.
 CH02 (reveal): Oh. It fixed it. And it wrote the test.
 
 <!-- ▶ SLOT FS3 · Franco's scene (optional, ≤ 15 s): developers spread the word (a team room, a group chat, a video on a phone). Fictional characters only; no figure; no real channel, creator or video shown. -->
@@ -413,7 +417,7 @@ CH02 (reveal): Oh. It fixed it. And it wrote the test.
 > show: on screen only: 47% in the US; 18% in January 2026 [F128]
 
 NARRATOR (calm): In February 2025, Anthropic opened Claude Code as a research preview [F037]. The full launch came in May [F038].
-NARRATOR (calm): By September, the company said, it was bringing in over {{$500 million}} a year in run-rate revenue [F038].
+NARRATOR (calm): By September, the company said, Claude Code was already generating over {{$500 million}} in run-rate revenue [F038].
 NARRATOR (calm): In mid-2026, JetBrains surveyed about fifteen thousand developers [F128]. JetBrains sells its own AI coding tools [F128].
 NARRATOR (reveal): Around {{39 percent}} of professional developers said they used Claude Code at work [F128].
 NARRATOR (tension, relaunch): Developers loved it. Then the money came running.
@@ -473,7 +477,8 @@ NARRATOR (tension, relaunch): That same month, the government turned on Anthropi
 > show: card "February 2026" [F074]
 > show: the post on X, quoted and attributed to Pete Hegseth [F142]
 
-NARRATOR (calm): By the prospectus's account, Anthropic had said publicly that its technology should not be used for mass domestic surveillance or fully autonomous weapons [F074].
+NARRATOR (calm): By the prospectus's account, Anthropic had drawn two lines in public [F074].
+NARRATOR (calm): Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons [F074].
 NARRATOR (tension): In February 2026, the President directed federal agencies to stop using Anthropic [F074].
 NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk [F074]. He wrote on X [F142]:
 NARRATOR (tension): "America's warfighters will never be held hostage by the ideological whims of Big Tech" [F142].
@@ -487,7 +492,8 @@ NARRATOR (tension): "America's warfighters will never be held hostage by the ide
 > show: the district court ruling and the appeals court opinion, side by side, each quoted; the majority's line: "these restrictions have stopped Claude from performing tasks requested by government users" [F076] [F077]
 
 NARRATOR (calm): Anthropic went to court [F075].
-NARRATOR (reveal): Judge Rita Lin found the measures were meant to make a public example of Anthropic, for its "arrogance" in criticising the government [F076].
+NARRATOR (reveal): Judge Rita Lin found the measures were meant to make a public example of Anthropic [F076].
+NARRATOR (reveal): For its "arrogance" in criticising the government [F076].
 NARRATOR (tension): But an appeals court in Washington, two judges to one, ruled that the supply-chain designation was proper [F077] [F082].
 
 ### B11.03 · Side by side
@@ -507,7 +513,8 @@ NARRATOR (tension): But an appeals court in Washington, two judges to one, ruled
 > hook: no
 > show: stamp "under appeal, not final" [F081] [F144]
 
-NARRATOR (calm): Anthropic asked the full appeals court to hear the case again, and the government appealed the other ruling [F144] [F081]. Nothing is final [F144].
+NARRATOR (calm): Anthropic asked the full appeals court to hear the case again [F144].
+NARRATOR (calm): The government appealed the other ruling [F081]. Nothing is final [F144].
 NARRATOR (question, relaunch): One court said punished. Another said proper. And the stock market was only weeks away [F073].
 
 ## S12 · The bell, the loss and the bubble
@@ -521,7 +528,7 @@ NARRATOR (question, relaunch): One court said punished. Another said proper. And
 > show: the stamped amount: $81.34 billion [F003]
 
 NARRATOR (calm): Demand had pushed the price above the first plan, to {{$83}} a share [F014] [F001].
-NARRATOR (reveal): The base deal sold {{$81.34 billion}} of stock [F003].
+NARRATOR (reveal): The base deal sold {{$81.3 billion}} of stock [F003].
 NARRATOR (calm): At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote [F006].
 
 ### B12.02 · The bell
@@ -552,7 +559,7 @@ NARRATOR (tension): Then the number that scares people. In the first nine months
 CH03 (tension): Hold on. They lost that much? In a few months?
 CH11 (calm): Read the note under it.
 NARRATOR (reveal): Of that loss, {{$94.3 billion}} is an accounting charge [F145].
-NARRATOR (calm): As the company's value rose, its convertible notes were marked up, and that counts as a loss on paper. No cash went out for it [F030].
+NARRATOR (calm): As the company's value rose, its convertible notes were marked up. On paper, that counts as a loss. No cash went out for it [F030].
 CH11 (irony): The more they're worth, the more they lose.
 CH03 (question): And the cash?
 CH11 (calm): For now, the business brings in more cash than it uses. For now.
@@ -581,7 +588,7 @@ NARRATOR (question, relaunch): So who paid the {{$81 billion}} [F003], and what 
 > show: the three questions of the hook come back, one by one, each ticked as it is answered [F003]
 
 NARRATOR (calm): How did they raise it? Public investors bought 980 million shares at the IPO price [F002] [F001].
-NARRATOR (calm): Most of the money was new shares from the company; about $1.9 billion came from existing shareholders who sold [F003].
+NARRATOR (calm): Most of the money was new shares from the company. About $1.9 billion came from existing shareholders who sold [F003].
 
 ### B13.02 · Why so fast
 > where: the revenue line, the terminal print, the survey chart
@@ -590,7 +597,8 @@ NARRATOR (calm): Most of the money was new shares from the company; about $1.9 b
 > recon: no
 > hook: no
 
-NARRATOR (calm): Why so fast? By the prospectus's count, revenue went from zero in early 2023 to $17.0 billion in a single quarter of 2026 [F021].
+NARRATOR (calm): Why so fast? By the prospectus's count, revenue was zero in early 2023 [F021].
+NARRATOR (calm): In a single quarter of 2026, it reached $17.0 billion [F021].
 NARRATOR (calm): And developers made Claude Code part of their working day [F128].
 
 ### B13.03 · Who
@@ -624,7 +632,7 @@ CH03 (irony): So I paid for the people, the product, and a promise. Ask me again
 > hook: no
 > show: the dime still spinning [F033]
 
-NARRATOR (tension): The bill is still open: about $900 billion of commitments, mostly for computing power, running to 2045 [F033].
+NARRATOR (tension): The bill is still open: about $900 billion of commitments, mostly for computing power [F033]. They run to 2045 [F033].
 NARRATOR (calm): And the customers can still switch [F141].
 
 ### B13.06 · The dime

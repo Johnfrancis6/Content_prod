@@ -50,9 +50,15 @@ def decimal(intpart, frac):
 
 def numbers_in_words(text):
     def money(m):
-        num = decimal(m.group(1), m.group(2)) if m.group(2) else cardinal(m.group(1).replace(",", ""))
-        unit = "dollar" if m.group(0) and text[max(0, m.start() - 2):m.start()] == "a " else "dollars"
-        return f"{num}{(' ' + m.group(3)) if m.group(3) else ''} {unit}"
+        whole, frac, scale = m.group(1).replace(",", ""), m.group(2), m.group(3)
+        if frac and set(frac) == {"0"}:
+            frac = None  # "$26.0 billion" is said "twenty-six billion dollars"; the screen keeps the written form
+        unit = "dollar" if text[max(0, m.start() - 2):m.start()] == "a " else "dollars"
+        if frac and len(frac) == 2 and not scale:
+            # a price: "$73.85" -> "seventy-three dollars and eighty-five cents"
+            return f"{cardinal(whole)} {unit} and {cardinal(str(int(frac)))} cents"
+        num = decimal(whole, frac) if frac else cardinal(whole)
+        return f"{num}{(' ' + scale) if scale else ''} {unit}"
     text = re.sub(r"\$(\d[\d,]*)(?:\.(\d+))?(?:\s(million|billion|trillion))?", money, text)
     text = re.sub(r"(\d+)(?:\.(\d+))?\s?%", lambda m: (decimal(m.group(1), m.group(2)) if m.group(2) else cardinal(m.group(1))) + " percent", text)
     text = re.sub(r"\b3D\b", "three D", text)

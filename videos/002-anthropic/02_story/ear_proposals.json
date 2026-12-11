@@ -1,0 +1,182 @@
+[
+ {
+  "id": "EP001",
+  "line": "L02.01.01",
+  "issue": "'San Francisco, 1983' is heard in L01.07.01 and again, word for word, in the next line: the ear hears a repeat, not new information.",
+  "proposal": "Dario Amodei was born there, to a Jewish mother and an Italian father.",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP002",
+  "line": "L04.01.02",
+  "issue": "26 words in one breath, with an attribution, a project name and a share ('fifty to sixty percent').",
+  "proposal": "Split: 'By Big Technology's account, he was given the lead of the GPT-3 project. With it came fifty to sixty percent of the company's computing power.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP003",
+  "line": "L04.03.01",
+  "issue": "24 words, two 'fifty percent' in one breath after an attribution; the second figure is lost.",
+  "proposal": "Split: 'His colleague Jack Clark described their last stretch there. Half their time went to convincing other people. Half went to the work.' (same split, said as 'half')",
+  "decision": "accepted_modified",
+  "round": 1,
+  "note": "'half' is the fact's own claim (F101: 'half the time convincing others, half working'); the quote's 'fifty percent' is not shown as a quote, so nothing is lost.",
+  "by": "A2"
+ },
+ {
+  "id": "EP004",
+  "line": "L05.01.01",
+  "issue": "A date and five names in one sentence (Dario Amodei, OpenAI, Daniela, Jack Clark, Chris Olah).",
+  "proposal": "Split: 'In December 2020, Dario Amodei left OpenAI. With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP005",
+  "line": "L05.02.01",
+  "issue": "'two beliefs, in scaling up the models and in safety, and something simpler' reads as three beliefs to the ear.",
+  "proposal": "'Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler:'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP006",
+  "line": "L06.02.01",
+  "issue": "A full date and three company names in one 20-word breath.",
+  "proposal": "Split: 'On 14 March 2023, the company introduced Claude. Behind it: months of work with partners such as Notion, Quora and DuckDuckGo.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP007",
+  "line": "L07.02.01",
+  "issue": "'Claude 3, in three sizes' says 'three' twice in a row; the ear hears a stutter.",
+  "proposal": "'In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable.' (the count of three is in the list itself)",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP008",
+  "line": "L08.01.04",
+  "issue": "'what it calls extended thinking': 'it' could be Claude or the company.",
+  "proposal": "'Then came tools, memory, and what the company calls extended thinking: the pieces that let a model work on its own.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP009",
+  "line": "L09.02.01",
+  "issue": "'You find the bug I've been chasing all week' sounds like a statement or a slip; TTS gives it a falling, flat read.",
+  "proposal": "'Okay. Find the bug I've been chasing all week.' (an order to the tool, then the surprise in L09.02.02)",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP010",
+  "line": "L09.03.02",
+  "issue": "'it was bringing in over $500 million a year in run-rate revenue': 'it' could be the company, and 'run-rate revenue' is jargon said after the figure.",
+  "proposal": "'By September, the company said, Claude Code was on pace to bring in over $500 million a year.' (same fact: an annualised run rate; A2 checks the wording against the fact)",
+  "decision": "accepted_modified",
+  "round": 1,
+  "note": "Kept the fact's own term (F038 wording: 'generating over $500 million in run-rate revenue') instead of 'on pace'; 'it' becomes 'Claude Code'. Screen can gloss 'run rate = yearly pace'.",
+  "by": "A2"
+ },
+ {
+  "id": "EP011",
+  "line": "L11.01.01",
+  "issue": "26 words: an attribution with a hard possessive ('prospectus's'), then two long limits in one breath.",
+  "proposal": "Split: 'By the prospectus's account, Anthropic had drawn two lines in public. Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP012",
+  "line": "L11.02.02",
+  "issue": "23 words with a one-word quote in the middle: the quote ('arrogance') loses its stress.",
+  "proposal": "Split: 'Judge Rita Lin found the measures were meant to make a public example of Anthropic. For its \"arrogance\" in criticising the government.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP013",
+  "line": "L11.04.01",
+  "issue": "Two separate legal steps in one breath, then 'Nothing is final.'",
+  "proposal": "Split at 'and': 'Anthropic asked the full appeals court to hear the case again. The government appealed the other ruling. Nothing is final.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP014",
+  "line": "L12.01.02",
+  "issue": "'$81.34 billion' is said 'eighty-one point three four billion dollars': heavy, and the hook said '$81 billion'.",
+  "proposal": "Keep the exact figure on screen; the narrator could say 'just over $81 billion' (rounding of the same fact: needs A1's OK).",
+  "decision": "accepted_modified",
+  "round": 1,
+  "note": "'just over' refused: F003's own wording is '$81.3 billion', so the narrator says that (A1's wording, no new rounding); the stamp on screen keeps $81.34 billion.",
+  "by": "A2"
+ },
+ {
+  "id": "EP015",
+  "line": "L12.03.05",
+  "issue": "24 words, three ideas (value rose, notes marked up, paper loss) before the punch 'No cash went out for it.'",
+  "proposal": "Split: 'As the company's value rose, its convertible notes were marked up. On paper, that counts as a loss. No cash went out for it.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP016",
+  "line": "L13.01.02",
+  "issue": "22 words, two ideas joined by a semicolon the ear cannot hear.",
+  "proposal": "Split: 'Most of the money was new shares from the company. About $1.9 billion came from existing shareholders who sold.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP017",
+  "line": "L13.02.01",
+  "issue": "25 words: attribution, two dates and a figure in one breath.",
+  "proposal": "Split: 'Why so fast? By the prospectus's count, revenue was zero in early 2023. In a single quarter of 2026, it reached $17.0 billion.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ },
+ {
+  "id": "EP018",
+  "line": "L13.05.01",
+  "issue": "A figure and a year fight for stress at the end of the breath ('$900 billion … 2045').",
+  "proposal": "Split: 'The bill is still open: about $900 billion of commitments, mostly for computing power. They run to 2045.'",
+  "decision": "accepted",
+  "round": 1,
+  "note": "applied in script v3",
+  "by": "A2"
+ }
+]
