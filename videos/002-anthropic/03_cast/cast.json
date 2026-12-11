@@ -26,7 +26,9 @@
      "S05 leaving OpenAI, December 2020 [F102]",
      "S05 the park lunches, own chairs [F106]",
      "S11 refusing two uses [F078]",
-     "S01 hook: drawn interview still, silent, no lip movement, caption card (hook v4 change 3) [F086]"
+     "S01 hook: drawn interview still, silent, no lip movement, caption card (hook v4 change 3) [F086]",
+     "S02 FS1 at school, writes an equation, silent (Franco's scene, illustration) [F087]",
+     "S05 FS2 at an office party, glass untouched, silent (Franco's scene, illustration)"
     ],
     "lines": 7,
     "tones_used": [
@@ -238,7 +240,7 @@
    "id": "CH02",
    "label": "the developer",
    "story": {
-    "archetype": "everyday developer who tries the coding tool on a stubborn bug, alone (plan v3.1, S09) (fictional); reuses 001's CH02 voice and look as they are",
+    "archetype": "everyday developer who tries the coding tool on a stubborn bug, alone (plan v3.1, S09) (fictional); reuses 001's CH02 voice and look as they are; v5: also silent in FS3 (feet on the table)",
     "temperament": "curious, practical, self-mocking; the viewer's stand-in",
     "real_person": false,
     "tier": "key",
@@ -428,6 +430,125 @@
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
     "outfit": "Fictional extras: Nasdaq floor staff and bank desk staff in generic dark suits / lanyards, simplified faces (dot eyes), no logos on clothing. Drawn on the shared extras sheet (reuse 001's extras_sheet where it fits).",
     "status": "proposed"
+   }
+  },
+  {
+   "id": "CH40",
+   "label": "the teacher",
+   "story": {
+    "archetype": "school teacher in Franco's scene FS1 (fictional), silent; looks twice at the boy's equation",
+    "temperament": "tired, then surprised",
+    "real_person": false,
+    "tier": "extra",
+    "speech": "none",
+    "lines": 0
+   },
+   "voice": {
+    "brief": "no voice",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
+    "outfit": "1990s teacher: woman in her 50s, grey bob, cardigan, chalk on her fingers, reading glasses on a cord",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH41",
+   "label": "the colleague at the party",
+   "story": {
+    "archetype": "cheerful colleague at an office party in Franco's scene FS2 (fictional, replaces Sam Altman: no source, D-48); raises his glass, gets no answer",
+    "temperament": "upbeat, sure of himself",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free",
+    "lines": 1,
+    "tones_used": [
+     "calm"
+    ]
+   },
+   "voice": {
+    "brief": "male, 35-40, warm London English accent, mid-pitch, upbeat and a little loud from the party, medium pace; must not sound like any real tech executive. Voice Design prompt (plan B): A man in his late thirties, warm London English accent, upbeat and friendly, slightly raised voice as at a party, natural conversational tone, studio quality.",
+    "elevenlabs_search": [
+     "Language: English",
+     "Accent: British",
+     "Gender: Male",
+     "Age: Middle Aged",
+     "Category: Conversational",
+     "warm",
+     "upbeat"
+    ],
+    "status": "draft"
+   },
+   "look": {
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
+    "outfit": "man in his late 30s, open-collar light-blue shirt, sleeves rolled, wine glass in hand, short sandy hair; no resemblance to any real person",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH43",
+   "label": "the teenager",
+   "story": {
+    "archetype": "teenager with no coding experience who builds a simple website in Franco's scene FS3 (fictional)",
+    "temperament": "amazed, a bit proud",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free",
+    "lines": 1,
+    "tones_used": [
+     "reveal"
+    ]
+   },
+   "voice": {
+    "brief": "female, 15-17, American (Midwest), bright mid-high, quick and amazed, half laughing. Voice Design prompt (plan B): A teenage girl around sixteen, neutral Midwest American accent, bright and quick, amazed and half laughing, everyday conversational tone, studio quality.",
+    "elevenlabs_search": [
+     "Language: English",
+     "Accent: American",
+     "Gender: Female",
+     "Age: Young",
+     "Category: Conversational",
+     "bright",
+     "teen"
+    ],
+    "status": "draft"
+   },
+   "look": {
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
+    "outfit": "teenage girl, oversized yellow hoodie, dark ponytail, headphones round her neck, laptop with stickers (no real logos)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH44",
+   "label": "the small-business boss",
+   "story": {
+    "archetype": "owner of a small fictional company who directs a row of drawn robot helpers in Franco's scene FS4 (a metaphor, flagged)",
+    "temperament": "brisk, practical, amused",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free",
+    "lines": 1,
+    "tones_used": [
+     "question"
+    ]
+   },
+   "voice": {
+    "brief": "female, 40-50, Scottish (Glasgow, light) accent, mid-low, brisk and amused, fast. Voice Design prompt (plan B): A woman in her forties, light Scottish accent, brisk and practical, amused, mid-low voice, conversational, studio quality.",
+    "elevenlabs_search": [
+     "Language: English",
+     "Accent: Scottish",
+     "Gender: Female",
+     "Age: Middle Aged",
+     "Category: Conversational",
+     "brisk"
+    ],
+    "status": "draft"
+   },
+   "look": {
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
+    "outfit": "woman in her 40s, short red hair, green cardigan over a white shirt, clipboard; her robots: small rounded drawn robots with a simple drawn Claude mark on the chest (identification only, D-55)",
+    "status": "draft"
    }
   }
  ]

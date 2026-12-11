@@ -1,9 +1,9 @@
-# 002-anthropic — Script v4 (A2, block B session 5, 2026-12-11; v4 = v3 + Braintrust round 1b N0114–N0127; v3 = v2 + A4's ear proposals EP001–EP018 round 1, hook untouched; v2 = v1 cut by 123 words to leave room for Franco's scenes)
+# 002-anthropic — Script v5 (A2, block B session 6, 2026-12-11; v5 = v4 + Franco's scenes FS1–FS5 and the lean years as approved in N0128/N0131, + plain explanations asked in N0130 (definitions F147–F152, facts v6), hook untouched; v4 = v3 + Braintrust round 1b N0114–N0127; v3 = v2 + A4's ear proposals EP001–EP018 round 1, hook untouched; v2 = v1 cut by 123 words to leave room for Franco's scenes)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. -->
 <!-- Built on plan.md v3.1, facts.json v5, cast.json v3.1. Hook = hook_workshop.md v4 with its 7 proposed changes, OK'd by Franco in N0110 (he can change any line at G1). Every hook line is written exactly as in v4. -->
-<!-- Rate basis (D-56): 160 wpm, script words ÷ (speech + 0.5 s between lines). Target for v1: about 10 min 30 of scripted voice and silences, so that Franco's added scenes (slots FS1–FS5, about 60–90 s in all) keep the video inside 10–12 min. -->
+<!-- Rate basis (D-56): 160 wpm, script words ÷ (speech + 0.5 s between lines). Length: 10–17 min (D-88); Franco asks for time to explain, no rush (N0130). -->
 <!-- Acted lines (CH02, CH03, CH11) carry no figure, no date, no real name and never answer a real person. Real people speak only their own documented words, in blocks with recon: yes (D-48, D-49). -->
-<!-- FRANCO'S SCENES: the lines starting with "<!-- ▶ SLOT FSn" mark where Franco's unofficial scenes can go. Rules and a block template: 02_story/franco_scenes.md. A slot left empty costs nothing. -->
+<!-- FRANCO'S SCENES (v5): FS1 = B02.03, FS2 = B05.01, lean years = B06.03, FS3 = B09.03, FS4 = B10.03, FS5 = inside B12.02. Drafts approved by Franco (N0131); rules in 02_story/franco_scenes.md. -->
 
 ## S01 · This is Anthropic
 ### B01.01 · Cheering on the floor
@@ -121,21 +121,30 @@ NARRATOR (calm): Years later, Dario said what they gave him [F086].
 
 CH20 (calm): They gave me a sense of right and wrong and what was important in the world [F086].
 
-### B02.03 · Math and physics
+### B02.03 · The kid at the board (Franco's scene FS1)
+> where: a school entrance in the 1990s, then a classroom (generic, not his real school)
+> who: NARRATOR, CH20, CH40, CH31
+> intent: the viewer sees a kid whose mind lives in equations
+> recon: yes
+> hook: no
+> show: card "Illustration"
+> show: the boy with his bag stops at the school door while other pupils walk in; later his hand goes up; then he writes an equation on the board and the teacher looks at it twice; his question stays silent (no invented words for a real person, D-48) [F087]
+> beat L02.03.01: the teacher looks at the board a second time
+
+NARRATOR (calm): As a teenager, he cared almost only about math and physics [F087].
+
+### B02.04 · The boom outside the window
 > where: a teenager's desk covered in physics problems; through the window, a city busy with the dot-com boom
-> who: NARRATOR
+> who: NARRATOR, CH20
 > intent: the viewer sees a kid who looks at equations, not at money
 > recon: no
 > hook: no
 > show: CH20 as a teenager, silent, at the desk [F087]
 > show: file cards "Caltech" then "Stanford, physics" [F088] [F062]
 
-NARRATOR (calm): As a teenager, he cared almost only about math and physics [F087].
 NARRATOR (irony): The dot-com boom was going on all around him. It barely registered [F087].
 NARRATOR (calm): He started college at Caltech, then finished a physics degree at Stanford [F088] [F062].
 NARRATOR (tension, relaunch): Then, in graduate school at Princeton, his life changed [F090] [F091].
-
-<!-- ▶ SLOT FS1 · Franco's scene (optional, ≤ 15 s): the boy and the world around him. Fictional characters only (a classmate, a teacher); Dario silent if present; no words for his parents; no figure, no date. -->
 
 ## S03 · The cure that came a few years late
 ### B03.01 · 2006
@@ -226,7 +235,19 @@ NARRATOR (calm): Half their time went to convincing other people. Half went to t
 NARRATOR (tension, relaunch): He had led the project that used most of the building's computing power, and he still did not decide how it was used [F097] [F098].
 
 ## S05 · They walk out
-### B05.01 · December 2020
+### B05.01 · The party (Franco's scene FS2)
+> where: an office party at night (generic, no logo), glasses raised; Dario apart, his glass untouched
+> who: NARRATOR, CH20, CH41, CH31
+> intent: the viewer feels a man out of step with the celebration around him
+> recon: yes
+> hook: no
+> show: card "Illustration — fictional colleague"
+> show: Dario silent; his glass stays full
+> beat L05.01.01: the colleague walks away; Dario looks at his full glass
+
+CH41 (calm): Come on. This is the opportunity of a lifetime.
+
+### B05.02 · December 2020
 > where: an office corridor at dusk; a handful of people with boxes walk out together
 > who: NARRATOR, CH20, CH21, CH30
 > intent: the viewer sees a small group leave something big
@@ -235,13 +256,14 @@ NARRATOR (tension, relaunch): He had led the project that used most of the build
 > show: card "December 2020" [F102]
 > show: caption cards "Dario Amodei" and "Daniela Amodei"; the others as unnamed silhouettes [F102] [F063]
 > show: OpenAI's note of 29 December 2020 as a document on screen: its vice president of research leaves after nearly five years [F103]
-> beat L05.01.01: CH20 and CH21 walk out, silent
+> show: a box on his desk; one by one, others pick up their things and follow [F102]
+> beat L05.02.01: CH20 and CH21 walk out, silent
 
 NARRATOR (calm): In December 2020, Dario Amodei left OpenAI [F102].
 NARRATOR (calm): With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others [F102].
 NARRATOR (tension): Why they left depends on who tells it [F065] [F104].
 
-### B05.02 · The founders' account
+### B05.03 · The founders' account
 > where: the same corridor, empty now
 > who: NARRATOR, CH20
 > intent: the viewer hears the founders' version in his words
@@ -252,7 +274,7 @@ NARRATOR (tension): Why they left depends on who tells it [F065] [F104].
 NARRATOR (calm): Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler [F065]:
 CH20 (calm): We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind [F065].
 
-### B05.03 · The Journal's account
+### B05.04 · The Journal's account
 > where: a newspaper page on the table
 > who: NARRATOR
 > intent: the viewer hears the other version, with its source named
@@ -262,9 +284,7 @@ CH20 (calm): We really trusted each other and wanted to work together. And so we
 
 NARRATOR (tension): The Wall Street Journal reported another side: personal wounds over power and credit that never healed [F104].
 
-<!-- ▶ SLOT FS2 · Franco's scene (optional, ≤ 15 s): the night of the walk-out, or the first days without an office. Fictional characters or silent real people only; no invented words for Dario, Daniela or anyone real; no scene with Sam Altman (no source). -->
-
-### B05.04 · Chairs in the park
+### B05.05 · Chairs in the park
 > where: Precita Park, San Francisco, during Covid; a small circle of folding chairs
 > who: NARRATOR, CH20, CH21, CH30
 > intent: the viewer sees how small it was
@@ -280,7 +300,7 @@ NARRATOR (calm): During Covid, the first fifteen to twenty employees met for lun
 NARRATOR (calm): The plan: build leading models, use safe practices that would pressure others to follow, and publish what they learned [F108].
 NARRATOR (question, relaunch): A lab with no product, and a plan to be careful. Who would pay for that?
 
-### B05.05 · Where the story stops
+### B05.06 · Where the story stops
 > where: the park, a paper card pinned to a chair
 > who: NARRATOR
 > intent: the viewer knows from here where the story ends (D-84 Q5: after the first bet)
@@ -290,7 +310,7 @@ NARRATOR (question, relaunch): A lab with no product, and a plan to be careful. 
 > show: card "This story stops on 8 December 2026" [F138]
 > sound: wind in the trees
 
-### B05.06 · The empty park
+### B05.07 · The empty park
 > where: the park, the chairs folded and gone
 > who: NARRATOR
 > intent: a calm breather before the products start (D-53)
@@ -329,6 +349,21 @@ NARRATOR (irony): Not quite learning from its mistakes. More like marking its ow
 NARRATOR (calm): On 14 March 2023, the company introduced Claude [F112].
 NARRATOR (calm): Behind it: months of work with partners such as Notion, Quora and DuckDuckGo [F112].
 NARRATOR (irony): Revenue until then: zero [F021].
+
+### B06.03 · The lean years (Franco's addition)
+> where: the office late at night, most desks empty, one lamp on; then the file, two investor cards pinned to it
+> who: NARRATOR
+> intent: the viewer understands that a company with no revenue lives on other people's money
+> recon: no
+> hook: no
+> show: empty chairs at night (mood only: no source describes the team's morale)
+> show: investor card "FTX" stamped "estate sale, 2024" [F058]; investor card "Amazon · convertible notes, 2023" [F053]
+
+NARRATOR (calm): So for its first two years, the money came from investors [F021] [F058] [F053].
+NARRATOR (calm): One of them was FTX, the crypto exchange [F058]. After FTX went bankrupt, its estate sold most of that stake [F058].
+NARRATOR (calm): In 2023, Amazon lent the company money through convertible notes [F053].
+NARRATOR (calm): A convertible note is a loan that, instead of being paid back in cash, can turn into shares later [F150].
+NARRATOR (irony): Keep that in mind. Those loans come back at the end of this story.
 NARRATOR (tension, relaunch): The method was ready. But would anyone pay for a careful model?
 
 ## S07 · Three sizes
@@ -352,6 +387,8 @@ NARRATOR (calm): The first year brought in {{$41 million}} [F022].
 > show: today, four classes: Mythos, Opus, Sonnet, Haiku [F116]
 
 NARRATOR (calm): In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable [F113].
+NARRATOR (calm): Think of it as one model in three sizes [F113].
+NARRATOR (calm): The small one answers quickly and costs little. The big one thinks harder and costs more [F114].
 NARRATOR (calm): Customers could pick their balance of intelligence, speed and cost [F114].
 NARRATOR (calm): By the company's account, that launch widened who could buy it, and adoption followed [F115].
 NARRATOR (reveal): Revenue in 2024: {{$386 million}} [F023].
@@ -368,7 +405,8 @@ NARRATOR (tension, relaunch): But so far, Claude mostly talked. Could it do the 
 > show: the cursor clicks, a form fills itself, a label "still experimental" [F117] [F118]
 
 NARRATOR (calm): In October 2024, Anthropic put a new skill in public beta: computer use [F117].
-NARRATOR (calm): Claude could look at a screen, move a cursor, click and type [F117].
+NARRATOR (calm): Until then, Claude could only write answers back in a chat window [F117].
+NARRATOR (calm): Now it could look at a screen, move a cursor, click and type, the way a person uses a computer [F117].
 NARRATOR (irony): The company itself called it still experimental [F118].
 NARRATOR (calm): Then came tools, memory, and what the company calls extended thinking: the pieces, in the company's words, that let a model work on its own [F119].
 NARRATOR (tension, relaunch): And inside the company, one engineer was already letting it type in his terminal [F120] [F122].
@@ -405,9 +443,20 @@ CH02 (irony): Okay. Find the bug I've been chasing all week.
 CH02 (reveal): Oh. It fixed it. And it wrote the test.
 CH02 (irony): Now I have to check the test.
 
-<!-- ▶ SLOT FS3 · Franco's scene (optional, ≤ 15 s): developers spread the word (a team room, a group chat, a video on a phone). Fictional characters only; no figure; no real channel, creator or video shown. -->
+### B09.03 · Feet on the table (Franco's scene FS3)
+> where: the same developer's flat, the next afternoon; then a teenager's bedroom
+> who: NARRATOR, CH02, CH43
+> intent: the viewer sees the tool change how a working day feels, and who can build
+> recon: yes
+> hook: no
+> show: card "Illustration — fictional people"
+> show: the developer drinks tea, feet on the table, while the laptop writes code by itself
+> show: cut to a teenager in front of a simple website on a laptop
+> beat L09.03.01: the teenager scrolls the page, then stops
 
-### B09.03 · The launch and the survey
+CH43 (reveal): Wait… I made that?
+
+### B09.04 · The launch and the survey
 > where: the file, a launch card, then a survey chart drawn by hand
 > who: NARRATOR
 > intent: the viewer sees a side project become a business
@@ -418,6 +467,8 @@ CH02 (irony): Now I have to check the test.
 
 NARRATOR (calm): In February 2025, Anthropic opened Claude Code as a research preview [F037]. The full launch came in May [F038].
 NARRATOR (calm): By September, the company said, Claude Code was already generating over {{$500 million}} in run-rate revenue [F038].
+NARRATOR (calm): Run-rate means taking the revenue of a recent stretch and scaling it up to a full year [F148].
+NARRATOR (irony): It's a speed, not money already in the bank.
 NARRATOR (calm): In mid-2026, JetBrains surveyed about fifteen thousand developers [F128]. JetBrains sells its own AI coding tools [F128].
 NARRATOR (reveal): Around {{39 percent}} of professional developers said they used Claude Code at work [F128].
 NARRATOR (tension, relaunch): Developers took it up. Then the money came running.
@@ -433,6 +484,10 @@ NARRATOR (tension, relaunch): Developers took it up. Then the money came running
 
 NARRATOR (calm): In 2025, revenue reached {{$4.6 billion}} [F024].
 NARRATOR (calm): And private investors kept paying a higher price for the company [F040].
+NARRATOR (calm): Here is how a funding round works [F149].
+NARRATOR (calm): Investors put money in and get shares at an agreed price [F149].
+NARRATOR (calm): That price, applied to the whole company, is its valuation [F149].
+NARRATOR (calm): Each new round set a higher price than the last [F040] [F042] [F044].
 NARRATOR (calm): September 2025: valued at $183 billion [F040].
 NARRATOR (calm): February 2026: $380 billion [F042].
 NARRATOR (reveal): May 2026: {{$965 billion}} [F044].
@@ -451,9 +506,19 @@ CH11 (calm): Because at every round, somebody paid more than the last one.
 CH03 (irony): That's not a reason. That's a queue.
 CH11 (tension): Then look at who's using it. And who's scared of it.
 
-<!-- ▶ SLOT FS4 · Franco's scene (optional, ≤ 20 s): a business that starts using Claude instead of paying for other software or services (his S15 idea). Fictional people and a fictional company; no figure; no real company named or shown as a client. -->
+### B10.03 · The robot team (Franco's scene FS4)
+> where: a small office of a fictional company, morning
+> who: NARRATOR, CH44
+> intent: the viewer pictures what a business might hand over to software
+> recon: yes
+> hook: no
+> show: card "Illustration — a picture, not how Claude works"
+> show: the boss directs a row of small drawn robots, each with a simple drawn Claude mark used only to identify it: some write code, some answer customers, one reads market reports
+> beat L10.03.01: three robots raise a hand at once
 
-### B10.03 · The selloff
+CH44 (question): Right. Who's on the invoices today?
+
+### B10.04 · The selloff
 > where: a wall of stock tickers turning red
 > who: NARRATOR
 > intent: the viewer sees that the market was scared of what Claude could replace
@@ -480,7 +545,9 @@ NARRATOR (tension, relaunch): Weeks later, the government moved against Anthropi
 NARRATOR (calm): By the prospectus's account, Anthropic had drawn two lines in public [F074].
 NARRATOR (calm): Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons [F074].
 NARRATOR (tension): In February 2026, the President directed federal agencies to stop using Anthropic [F074].
-NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk [F074]. He wrote on X [F142]:
+NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk [F074].
+NARRATOR (calm): That label is meant to cut a company off from the military's suppliers. At first, Hegseth wrote that no contractor, supplier or partner of the military could do business with Anthropic at all [F143].
+NARRATOR (calm): The Pentagon later narrowed that [F143]. His reason, as he wrote on X [F142]:
 NARRATOR (tension): "America's warfighters will never be held hostage by the ideological whims of Big Tech" [F142].
 
 ### B11.02 · Two courts
@@ -514,6 +581,7 @@ NARRATOR (tension): But an appeals court in Washington, two judges to one, uphel
 > show: stamp "under appeal, not final" [F081] [F144]
 
 NARRATOR (calm): Anthropic asked the full appeals court to hear the case again [F144].
+NARRATOR (calm): Not a panel of three judges this time, but the whole court [F151].
 NARRATOR (calm): The government appealed the other ruling [F081]. Nothing is final [F144].
 NARRATOR (question, relaunch): One court said punished. Another upheld one designation. And the stock market was only weeks away [F073].
 
@@ -527,8 +595,10 @@ NARRATOR (question, relaunch): One court said punished. Another upheld one desig
 > show: on screen only: 980 million shares; first plan 825 million at $70–78 [F002] [F014]
 > show: the stamped amount: $81.34 billion [F003]
 
+NARRATOR (calm): An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange [F147].
 NARRATOR (calm): The first plan was raised: more shares, at a higher price, {{$83}} a share [F014] [F001].
 NARRATOR (reveal): The base deal sold {{$81.3 billion}} of stock [F003].
+NARRATOR (calm): The banks also had the right to sell extra shares on top, and they used all of it [F152] [F004].
 NARRATOR (calm): At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote [F006].
 
 ### B12.02 · The bell
@@ -540,9 +610,8 @@ NARRATOR (calm): At the same price, seven chip and cloud partners bought another
 > silence: 3.0
 > show: card "Illustration"; the frozen print of the hook comes back to life, in colour; card "19 November 2026 · Nasdaq" [F009]
 > show: on screen only: first trade $111.50 [F011]
+> show: Franco's floor scene: the floor in the first minutes of trading, fictional traders shouting and pointing at screens, no identifiable real person, no figure in any mouth
 > sound: the bell, the crowd, then the room drops away
-
-<!-- ▶ SLOT FS5 · Franco's scene (optional, ≤ 15 s): the floor, the traders, the first minutes of trading. Fictional extras and traders only; no figure in their lines; no identifiable real person. -->
 
 ### B12.03 · The loss
 > where: the desk, the prospectus open at the income statement
@@ -559,7 +628,8 @@ NARRATOR (tension): Then the number that scares people. In the first nine months
 CH03 (tension): Hold on. They lost that much? In a few months?
 CH11 (calm): Read the note under it.
 NARRATOR (reveal): Of that loss, {{$94.3 billion}} is an accounting charge [F145].
-NARRATOR (calm): As the company's value rose, its convertible notes were marked up. On paper, that counts as a loss. No cash went out for it [F030].
+NARRATOR (calm): Remember the loans that can turn into shares? As the company's value rose, those shares became worth more [F030].
+NARRATOR (calm): So the notes were marked up. On paper, that counts as a loss. No cash went out for it [F030].
 CH11 (irony): The more they're worth, the more they lose.
 CH03 (question): And the cash?
 CH11 (calm): For now, the business brings in more cash than it uses. For now.
