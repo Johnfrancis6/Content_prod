@@ -1751,5 +1751,20 @@
   "closed_by": "A4",
   "resolution": "Franco: all three OK by ear (accent, age, CH41 not a soundalike of a real executive, D-48); names not known, labels party_colleague_voice, teen_voice, boss_voice (2026-12-11). Voices locked.",
   "evidence": "cast.json CH41/CH43/CH44 voice, LIC-EL-0011..0013"
+ },
+ {
+  "id": "N0153",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A3",
+  "target": "cast.json CH30, CH31, CH40",
+  "severity": "minor",
+  "problem": "May A3 draw the 002 extras sheet: CH30 silhouettes in folding chairs, CH31 staff, and CH40 the 1990s teacher (description not yet OK'd)?",
+  "effect": "D-84 Q7: no drawing before Franco's OK on the description.",
+  "suspected_cause": "CH40 added in script v5 (FS1).",
+  "status": "closed",
+  "closed_by": "A3",
+  "resolution": "Franco (2026-12-11, session 8): yes, draw all three. Rendered: 03_cast/sheets/extras_sheet.png (composition Extras002); to validate at G1.",
+  "evidence": "03_cast/sheets/extras_sheet.png"
  }
 ]

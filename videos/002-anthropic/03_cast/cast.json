@@ -432,9 +432,11 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0132); Franco validates it at G1 before animation.",
     "outfit": "Five unnamed co-founders as flat dark silhouettes in folding chairs (S05 park), no faces, no caption; varied heights and hair outlines so they read as five people. Drawn on the shared extras sheet.",
-    "status": "proposed"
+    "status": "proposed",
+    "sheet": "03_cast/sheets/extras_sheet.png",
+    "component": "system/remotion/src/anim/ExtrasSheet002.tsx"
    }
   },
   {
@@ -453,9 +455,11 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0132); Franco validates it at G1 before animation.",
     "outfit": "Fictional extras: Nasdaq floor staff and bank desk staff in generic dark suits / lanyards, simplified faces (dot eyes), no logos on clothing. Drawn on the shared extras sheet (reuse 001's extras_sheet where it fits).",
-    "status": "proposed"
+    "status": "proposed",
+    "sheet": "03_cast/sheets/extras_sheet.png",
+    "component": "system/remotion/src/anim/ExtrasSheet002.tsx"
    }
   },
   {
@@ -474,9 +478,11 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
-    "outfit": "1990s teacher: woman in her 50s, grey bob, cardigan, chalk on her fingers, reading glasses on a cord",
-    "status": "draft"
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Shared extras sheet rendered 2026-12-11 (session 8, composition Extras002; description OK'd by Franco: N0153); Franco validates it at G1 before animation.",
+    "outfit": "1990s teacher: woman in her 50s, grey bob, cardigan, chalk on her fingers, reading glasses on a cord (drawn as an open warm-brown knit jacket; glasses cord and chalk dust are scene props)",
+    "status": "proposed",
+    "sheet": "03_cast/sheets/extras_sheet.png",
+    "component": "system/remotion/src/anim/ExtrasSheet002.tsx"
    }
   },
   {
