@@ -69,8 +69,8 @@ scene("B05.02", "corridor", block="B05.02", start=E1, recon=True,
 scene("B05.02c", "corridor", block="B05.02", recon=True,
       cast=[actor("CH20", "adult 2016–2026", 1100, 0.6, [A("carry", "B05.02", d=330, hold=True)], silent=True),
             actor("CH21", "2020–2021", 640, 0.6, [], silent=True),
-            actor("CH30a", "CH30 co-founder A", 420, 0.6, [A("walk", "L05.02.02+2.4", to=540, tw=0.5)], cast="CH30", silent=True),
-            actor("CH30b", "CH30 co-founder B", 220, 0.6, [A("walk", "L05.02.02+2.6", to=330, tw=0.5)], cast="CH30", silent=True)])
+            actor("CH30a", "CH30 co-founder A", 400, 0.6, [A("walk", "L05.02.02+2.4", to=430, tw=0.5)], cast="CH30", silent=True),
+            actor("CH30b", "CH30 co-founder B", 190, 0.6, [A("walk", "L05.02.02+2.6", to=220, tw=0.5)], cast="CH30", silent=True)])
 desk("B05.02b", "B05.02", [paper("doc", "L05.02.01+2.2", 960, 540, w=980, h=600, title="OpenAI · company update, 29 Dec 2020", rows=6, hl={"row": 1, "t": T("L05.02.01+2.8")},
                                   quote="Dario Amodei, VP of Research, is leaving OpenAI after nearly five years with the company.", source="OpenAI (F103)", qt="L05.02.01+2.6")], file=True)
 fs("B05.02", E1, "L05.02.01+2.4", "wide", ["CH20"], "December 2020: he walks out with a box")

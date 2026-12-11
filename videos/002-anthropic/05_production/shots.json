@@ -948,14 +948,14 @@
      "id": "CH30a",
      "cast": "CH30",
      "look": "CH30 co-founder A",
-     "x": 420,
+     "x": 400,
      "ground": 880,
      "scale": 0.62,
      "tw": 0.6,
      "actions": [
       {
        "do": "walk",
-       "to": 540,
+       "to": 430,
        "tw": 0.5,
        "t": 160.72
       }
@@ -966,14 +966,14 @@
      "id": "CH30b",
      "cast": "CH30",
      "look": "CH30 co-founder B",
-     "x": 220,
+     "x": 190,
      "ground": 880,
      "scale": 0.62,
      "tw": 0.6,
      "actions": [
       {
        "do": "walk",
-       "to": 330,
+       "to": 220,
        "tw": 0.5,
        "t": 160.92
       }
