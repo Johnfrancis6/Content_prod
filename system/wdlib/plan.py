@@ -25,7 +25,7 @@ RE_FP = re.compile(r"^- (" + "|".join(FINGERPRINT_FIELDS) + r"):\s*(.+)$")
 RE_NOT_FIGURE = re.compile(
     r"\[\d+:\d{2}\s*[–-]\s*\d+:\d{2}\]"          # section times
     r"|\b(?:S|B|L|SH|CH|SRC|C|F|N|E|A|M)[0-9]{2,4}(?:\.[0-9]{2})*\b"  # ids
-    r"|\bV[1-3][ab]?\b|\bD-[0-9]{2}\b|\b(?:P|R|K|S|T|PI|PU|SO|VO|CA)[0-9]r?\b|\bJ-[A-Z]\b"  # decisions, criteria, rubrics
+    r"|\bV[1-3][ab]?\b|\bG[1-4]\b|\bU[1-7]b?\b|\bA[1-5]\b|\bQ[0-9]{1,2}\b|\b00[0-9]\b|\bD-[0-9]{2}\b|\b(?:P|R|K|S|T|PI|PU|SO|VO|CA)[0-9]r?\b|\bJ-[A-Z]\b"  # decisions, criteria, rubrics
     r"|#[0-9a-fA-F]{6}\b"                          # colours
     r"|§\s*[0-9]+"                                 # bible sections
     r"|\b(?:1080p|16:9)\b|\b[0-9]+\s?px\b|\bv[0-9]+\b"          # layout, versions

@@ -1,0 +1,95 @@
+{
+ "video": "002-anthropic",
+ "direction": "proposal for G1 (D-43, D-87): option 1 'Print by day, Lamp by night' — C Print for the past years (S02–S06, S08, S09, S11), A Lamp with the look v2 floor for the pricing-night desk (S01, S10, desk interludes) and the Pentagon chapter (S07); one figure colour, cobalt, on a paper panel in Lamp frames. Option 2 (baseline): 001's Lamp then Daylight. Franco picks from real frames at G1.",
+ "status": "draft",
+ "base_palette": [
+  "#dfe3d3",
+  "#c9cfb6",
+  "#b8613f",
+  "#262626",
+  "#f4efe2",
+  "#1f2a30",
+  "#ffd9a0"
+ ],
+ "money_colour": "#2c5bff",
+ "sections": [
+  {
+   "id": "S01",
+   "mood": "cold open: the walk-out box in the dark, then the jolt of the first trade",
+   "key": "#1f2a30",
+   "accent": "#ffd9a0",
+   "light": "Lamp cone on the desk, cold blue ticker light from the board"
+  },
+  {
+   "id": "S02",
+   "mood": "lab years: quiet conviction, a curve that keeps rising",
+   "key": "#dfe3d3",
+   "accent": "#b8613f",
+   "light": "flat Print daylight, pale sage paper"
+  },
+  {
+   "id": "S03",
+   "mood": "the walk-out, then an empty new office: risk and calm",
+   "key": "#c9cfb6",
+   "accent": "#b8613f",
+   "light": "Print, late-afternoon warmth; breather in soft even light"
+  },
+  {
+   "id": "S04",
+   "mood": "first product, small numbers, a wry FTX beat",
+   "key": "#e6e1cf",
+   "accent": "#b8613f",
+   "light": "Print, brighter paper"
+  },
+  {
+   "id": "S05",
+   "mood": "the developers' room: curiosity, then surprise",
+   "key": "#f4efe2",
+   "accent": "#2c5bff",
+   "light": "Print office light, the dark terminal as the only deep tone"
+  },
+  {
+   "id": "S06",
+   "mood": "the staircase: speed, vertigo",
+   "key": "#f1e3cf",
+   "accent": "#b8613f",
+   "light": "Print, warm terracotta highlights rising with each step"
+  },
+  {
+   "id": "S07",
+   "mood": "the clash: cold, tense, two verdicts",
+   "key": "#18222a",
+   "accent": "#ffd9a0",
+   "light": "Lamp at its coldest, a hard single source; figures on a paper panel"
+  },
+  {
+   "id": "S08",
+   "mood": "the race: pressure, rivals side by side",
+   "key": "#d6d8cf",
+   "accent": "#b8613f",
+   "light": "Print, cooler grey paper"
+  },
+  {
+   "id": "S09",
+   "mood": "the scary loss, then relief at the footnote",
+   "key": "#cfd2c8",
+   "accent": "#b8613f",
+   "light": "Print, grey to warm as the footnote resolves it"
+  },
+  {
+   "id": "S10",
+   "mood": "the pricing night to the bell: tension, then release",
+   "key": "#1f2a30",
+   "accent": "#ffd9a0",
+   "light": "Lamp desk, then the bright drawn board at the open"
+  },
+  {
+   "id": "S11",
+   "mood": "the answer and the bill: settled, then open",
+   "key": "#c9cfb6",
+   "accent": "#ffd9a0",
+   "light": "Print fading into a single Lamp cone on the spinning dime"
+  }
+ ],
+ "boards": "storyreel/colour_script.png"
+}

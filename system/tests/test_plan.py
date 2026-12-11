@@ -81,6 +81,8 @@ class PlanTests(unittest.TestCase):
         value, bad = plan.p6(bad_text, plan.parse(bad_text), FACTS)
         self.assertTrue(any("figure without a fact id" in b for b in bad))
         self.assertTrue(any("F099 is dated 2021-02, after the cut-off 2020-12-31" in b for b in bad))
+        ids_text = text + "\nFranco picks the look at G1 (D-84 Q4), as on 001; A3 drafts it.\n"   # pipeline v2 ids
+        self.assertEqual(plan.p6(ids_text, plan.parse(ids_text), FACTS), (1.0, []))
         no_cut = text.replace("- Cut-off:", "- Cutoff")
         self.assertTrue(any("Cut-off" in b for b in plan.p6(no_cut, plan.parse(no_cut), FACTS)[1]))
 
