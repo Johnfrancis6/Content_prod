@@ -1450,5 +1450,101 @@
   "resolution": "descriptions approved; sheets next session",
   "closed_by": "A3",
   "evidence": "cast.json looks status proposed"
+ },
+ {
+  "id": "N0133",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "franco",
+  "target": "script.md B05.01 (FS2 party), line CH41",
+  "severity": "major",
+  "problem": "The fictional colleague speaks to Dario ('Come on. This is the opportunity of a lifetime.') while Dario stands apart with his glass untouched; cast.json says CH41 'replaces Sam Altman'. The intent line is 'a man out of step with the celebration'. Nothing in the facts documents a party, someone urging him to stay, or his mood.",
+  "effect": "Just before the narrator says 'Why they left depends on who tells it', the viewer has already been shown one answer: the principled man who would not drink to the opportunity. That is the founders' account told as fact (F065), and it weakens the WSJ's power-and-credit account (F104). Some viewers will also take the colleague for Altman.",
+  "suspected_cause": "The acted line is aimed at a real person, which the script header itself rules out ('never answer a real person'). The scene also turns an undocumented inner state (an untouched glass, apartness) into the picture of a real person's motive.",
+  "status": "open"
+ },
+ {
+  "id": "N0134",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "script.md B06.03, lines 2-3 ('By its own account…' / 'One of them was FTX')",
+  "severity": "major",
+  "problem": "The loss line [F153] now sits between 'the money came from investors' and 'One of them was FTX', so 'them' points to the nearest plural, the years. Also, 'For its first two years' is followed by a 2023 Amazon loan, which comes after Claude's launch (B06.02, March 2023), and F058 gives no date for FTX's investment.",
+  "effect": "By ear, the viewer hears 'lost money every year… One of them was FTX' and is briefly lost: FTX is a year? The 'first two years' frame then quietly turns into 2023 without saying so.",
+  "suspected_cause": "A sentence was added (F153) inside a sequence written as one chain of thought. The block mixes a time frame (first two years) with examples taken from outside it.",
+  "status": "open"
+ },
+ {
+  "id": "N0135",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "script.md B08.01, lines 2 and 5 ('Until then, Claude could only write answers back in a chat window' / 'Then came tools, memory…')",
+  "severity": "major",
+  "problem": "F117 describes what computer use does. It does not say what Claude could or could not do before it, and Claude was also sold to developers through an API, not only in a chat window. F119 lists tool use, memory and extended thinking with no dates, yet 'Then came' places them after October 2024.",
+  "effect": "The viewer learns a 'before' and an order of events that no fact supports. If tool use came first, the order is a checkable error that a sceptical viewer will find.",
+  "suspected_cause": "The explanation adds a contrast (chat only, then action) to make the step clear, and that contrast goes beyond its fact. 'Then came' is a narrative link standing in for a date.",
+  "status": "open"
+ },
+ {
+  "id": "N0136",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "franco",
+  "target": "script.md B09.03 (FS3), narrator line + CH43 line",
+  "severity": "major",
+  "problem": "The narrator tells Anthropic's own customer story (a project manager's app live in about a month, F154), while the picture cuts to a teenager who says 'Wait… I made that?'. Before that, the developer has his feet on the table while the laptop 'writes code by itself'. Nothing in the block weighs this: no limit, no cost, no other source.",
+  "effect": "The viewer takes the teenager to be the project manager, so the company's marketing anecdote becomes a scene that looks witnessed. The block plays like a testimonial ad for Claude Code, on a channel the plan says is made with Claude (the conflict of interest is stated in plan.md).",
+  "suspected_cause": "Picture and voice tell two different people's stories, and the only fact is the company's own promotional article. The fictional reaction adds an amazement the fact does not carry.",
+  "status": "open"
+ },
+ {
+  "id": "N0137",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "franco",
+  "target": "script.md B10.03 (FS4 robot team)",
+  "severity": "minor",
+  "problem": "A boss directs a row of robots, each wearing the drawn Claude mark, doing a company's jobs (code, customers, market reports), with a cheerful 'Who's on the invoices today?'. The card says 'a picture, not how Claude works'.",
+  "effect": "Right after B10.02 ('look at who's using it'), with the brand mark on every worker, the shot reads as a product ad and as proof that firms are replacing staff with Claude. The card's disclaimer is not heard, and the narration gives no counterweight.",
+  "suspected_cause": "D-55 allows a drawn logo to identify the company, but here the mark sits on the product doing the work in a fictional customer's office, which suggests use and endorsement rather than identification.",
+  "status": "open"
+ },
+ {
+  "id": "N0138",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "script.md B11.01, lines 5-6 ('That label is meant to cut a company off from the military's suppliers…' / 'His reason, as he wrote on X')",
+  "severity": "major",
+  "problem": "The explanation of 'supply-chain risk' has no definition fact. F143 is Hegseth's first, broad statement, which the Pentagon later narrowed. The script gives his broad version as what the label is 'meant' to do. Then 'His reason' directly follows 'The Pentagon later narrowed that'.",
+  "effect": "The viewer understands the designation as a ban on every military supplier dealing with Anthropic, which is the very scope the next sentence says was narrowed. By ear, the viewer also hears Hegseth's 'warfighters' line as the reason for the narrowing.",
+  "suspected_cause": "Unlike the other v5 explanations (F147-F152), this one was written without a sourced definition and was built from one party's words. The inserted sentences broke the link between the order and its stated reason.",
+  "status": "open"
+ },
+ {
+  "id": "N0139",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "script.md B06.03 last explanation line → B12.03 ('Remember the loans that can turn into shares?… So the notes were marked up')",
+  "severity": "major",
+  "problem": "B06.03 names one lender, Amazon in 2023, then says 'Those loans come back at the end of this story'. B12.03 calls back to 'the loans that can turn into shares' to explain the $94.3bn charge. F145 covers convertible notes, derivative liabilities and SAFEs, and F030 covers all the convertible notes, not Amazon's alone.",
+  "effect": "The viewer comes away believing that Amazon's loan alone produced a $94bn paper loss, or that Amazon gained about that much. No fact says either.",
+  "suspected_cause": "The setup and payoff were built as a callback pair, so the one named example (Amazon) becomes the whole category in the viewer's memory.",
+  "status": "open"
+ },
+ {
+  "id": "N0140",
+  "stage": "braintrust_1c",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "script.md B07.02, line 2 ('Think of it as one model in three sizes') and line 3 ('The big one thinks harder')",
+  "severity": "minor",
+  "problem": "F113 says three models in ascending order of capability. F114 says users choose a balance of intelligence, speed and cost. 'One model in three sizes' and 'thinks harder' say more than that.",
+  "effect": "The image is clear, but a viewer who knows AI hears a technical claim (the same model scaled). 'Thinks harder' also blurs into 'extended thinking', which B08.01 introduces as something that came later.",
+  "suspected_cause": "The plain-words analogy was chosen for the ear and then cited to a fact that does not state it.",
+  "status": "open"
  }
 ]
