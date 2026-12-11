@@ -1,37 +1,36 @@
-# 002-anthropic — Hook workshop v3: intentions (A2 with A3 and A4, 2026-12-11, block B session 3)
-**Franco owns the hook (D-84 Q4).** Nothing below is a written hook line: narration is given as its *gist* only, except Franco's own three questions (N0081, N0083), quoted as he wrote them. Franco picks an option, changes anything (words, order, images, sounds, timing), and only then does A2 write the lines exactly as agreed. His OK and his changes are recorded as a `franco_pick` note (target `hook`).
-Built on plan v3 (biography-led, Franco's outline). v2 (the box and the amount / the loss that sold) stays in git history; the box became the park chairs because v3's source for the first team is the Precita Park lunches [F106].
-Promise (plan v3): *A physicist whose father died of an illness curable a few years later left OpenAI with six others; five years on, their IPO sold $81 billion.*
-Central question (Franco, N0083): *How did they raise $81 billion? Why did such a small company grow so fast, and who is behind it?*
-Whole hook ≤ 40 s (bible §4). Defaults applied: contrast and open loop in the first 5 s; the key object on screen; straight into the first event; no date opening; no greeting; date card and first breather after the first bet (S05, D-84 Q5); question on screen by 40 s (J-P).
+# 002-anthropic — Hook workshop v4: Franco's hook (2026-12-11, block B session 3)
+**Franco owns the hook (D-84 Q4).** v4 is Franco's own hook (note N0109, his text kept as written), with the precise animation terms he asked for and the changes A2/A3/A4 propose for coherence and truth, each marked **[proposed]**. Lines in quotes are Franco's, corrected for English and facts where marked; they go into `script.md` only after his OK on the marked changes.
+Options A and B of v3 (park chairs → the amount) are replaced; they stay in git history.
+Central question (N0083): *How did they raise $81 billion? Why did such a small company grow so fast, and who is behind it?* All three parts stay: the first and third as the questions on black, the second as the line over the interview frames.
 
-## Option A — "Park chairs → the amount → three questions" (recommended)
-**Concept**: small to huge in five seconds: a handful of folding chairs in a park, then the amount stamped. Franco's three questions follow, one per beat of the film (how → the money, why so fast → the products, who → the man).
-**Why it holds**: the contrast *is* the central question ("so small" vs "$81 billion"); it is the thumbnail in motion (park chairs vs a stamped amount), so packaging = one promise; each question is answered by a part of the film, so the viewer knows what they will get.
+## Terms for the animation (Franco asked for the exact words)
+- **Freeze frame**: the moving scene stops on one image.
+- **Photo-print frame**: the frozen image gets a white paper border and a soft drop shadow, like a printed photo laid on a table.
+- **Dutch tilt (slight)**: the print is turned a few degrees (here about 4°) off straight.
+- **Punch-in**: a quick, short zoom from wide to a closer shot (a close-up of the print).
+- **Callout arrow**: a hand-drawn, slightly curved arrow with a short hand-lettered label, pointing at one thing in the picture.
+- **Photo-stack montage** (also called a *photo drop* or *scrapbook stack*): prints fall one on top of another, each at a slightly different angle, each with its own small "drop" sound; with newspaper-style clippings mixed in, it is a **clippings collage**.
+- **Black card**: text alone on a black screen (a title card on black).
+- **Flashback transition**: the move back in time; here a **rewind**: the stack of prints flies back off the table in reverse, and the last print to leave shows 1983.
 
-| Time | Heard (gist, not lines) | Seen |
-|---|---|---|
-| 0–4 s | Birds, park ambience. Gist: five years ago, about fifteen people met in a San Francisco park, each with their own chair. [F106] | Print: Precita-like park (generic), folding chairs in a small circle, no faces. |
-| 4–10 s | Hard cut, the stamp (sound kit). Gist: this year their company's IPO sold $81 billion of shares. [F003] | Bright: one order ticket stamped with the amount; the chairs shrink to a dot in a corner. |
-| 10–16 s | **Hook payoff**. Gist: the largest IPO in US history, by Al Jazeera's count. [F010] | The ticket pinned on a drawn board among older listings (no other company named). |
-| 16–33 s | Franco's three questions, as he wrote them: "How did they raise $81 billion?" · "Why did such a small company grow so fast?" · "Who is behind it?" Under each, one flash. | Three Print flashes: the desk with the prospectus (how) · a terminal cursor and three model cut-outs (why so fast) · a silhouette of a boy at a workbench (who; no face). Questions hand-lettered. Under the last question, a two-frame flash of the risk to come (a government letter with a stamp; the stock line dipping below the price), so the stake is not only scale (Braintrust N0106). |
-| 33–40 s | The desk, first frame flagged "illustrated". Optional investor line, gist: "Why would anyone pay that?"; dime spin. | Lamp, the desk; banker (CH11) with the prospectus; the dime spins on its cover. Then S02 opens on 1983. |
+## Second by second (≤ 40 s, bible §4)
+| Time | Heard | Seen | Sound (≤ 3 at once, D-86) |
+|---|---|---|---|
+| 0–4 s | (no voice) | IPO day at Nasdaq, 19 November 2026 [F009]: drawn trading floor, cheering crowd, confetti, the ticker **ANT** on the big board. **[proposed]** Drawn in the channel's line and flagged "illustration" from the first frame; crowd of generic extras (CH31), no identifiable real person, no real logo file (the name hand-lettered, D-55). | crowd cheering, applause, a bell |
+| 4–7 s | "This is Anthropic." | **Freeze frame** → **photo-print frame**, **Dutch tilt** ~4°, **punch-in** to a close-up; the **callout arrow** curves in and points at the name on the board. | crowd cut dead on the freeze; a camera-shutter click; a pen scratch for the arrow |
+| 7–15 s | **[proposed]** "The company behind one of the biggest stock-market debuts in history." (Franco's "who raised millions of dollars in one IPO": *millions* is wrong, it is $81 billion [F003]; the figure is kept for the question on black so it lands once, at full strength; "one of the biggest": Al Jazeera called it the largest in US history [F010].) | **Photo-stack montage** on the table, five prints, each tilted differently: the park with folding chairs [F106] · a page of the Constitutional AI paper [F109] · a terminal with a blinking cursor (Claude Code) [F037] · **[proposed]** a court ruling with a stamp (the Pentagon fight [F076] [F077]: it keeps a hint of risk, Braintrust N0106) · a revenue line climbing [F021]. All drawn, no real press photo. | one soft "drop" per print, a paper-rustle bed |
+| 15–24 s | **[proposed]** "Who could have guessed that a company this young would grow this fast?" (Franco's line, English corrected: "Who could expect that this company can grow as faster as in short time".) | **Interview frames** (Franco: company members in interview): two drawn prints join the stack, **Dario Amodei** (CH20) and **Boris Cherny** (CH22), each in a documented interview setting with a caption card (name, outlet, year: Big Technology 2025 [F086]; Cherny's interview, source of F120). **[proposed]** Still images, silent, no lip movement: real people never say words that are not theirs (D-48). | the drops continue, quieter |
+| 24–33 s | "So: how did they raise $81 billion?" — beat — "And who is behind it?" [F003] | **Black card**: each question hand-lettered in white, one at a time; the figure in the figure colour. | one low hit on each question, then silence (≈ 1.5 s) |
+| 33–40 s | **[proposed]** "To find out, let's go back to the beginning: San Francisco, 1983." (Franco's "let's make a backward of a few years when Dario was young": not *a few* years, it is over forty [F083]; "flashback" is the word.) | **Flashback transition (rewind)**: the stack flies back off the table in reverse; the last print turns to Print paper: a San Francisco street, 1983. S02 starts. | reverse whoosh, then the first music cue of S02 |
 
-Sound (A4): ≤ 3 sounds at once (D-86): park ambience → stamp → dime spin; no music bed until S02.
-Cost (A3): all coded; the park set is reused in S05 (breather) and S13; the desk is reused in S10, S12, S13.
+## Changes proposed for coherence and quality (Franco: OK or change each)
+1. **"millions" → no figure in that line**: the IPO sold $81.34 billion [F003]; the $81 billion is said once, on the black card, where it hits hardest.
+2. **English of the second line**: "Who could have guessed that a company this young would grow this fast?" (Anthropic is under six years old at the IPO [F059]).
+3. **Interview frames are drawn stills, silent**: no real footage (rights, bible §9), and real people only in their own documented words (D-48). If Franco wants a real quote heard here, it can be one of Dario's checked quotes, in the CH20 voice, flagged with its source.
+4. **One print shows the court ruling**: the Braintrust found the hook had no risk, only scale (N0106); one print in the stack fixes it without changing Franco's structure.
+5. **The flashback says "1983", not "a few years"**: over forty years back [F083].
+6. **IPO-day scene drawn and flagged as illustration**: no identifiable real person in the crowd, the name hand-lettered (D-55).
+7. **Packaging follows the hook (later, G4)**: the thumbnail idea of plan v3 (park chairs vs the amount) no longer matches the first frame; at G4, a thumbnail built on the tilted photo-print with the callout arrow "THIS IS ANTHROPIC" may match better. Nothing is drawn before Franco's OK (D-84 Q7).
 
-## Option B — "The amount → park chairs → three questions"
-**Concept**: same parts, payoff first: the stamped amount opens the film, then "five years earlier" the chairs in the park.
-**For**: the biggest figure in the first second; strongest stop-the-scroll. **Against**: the "earlier" flashback costs a line, and the surprise (small → huge) is told backwards, so the contrast lands softer.
-
-| Time | Heard (gist) | Seen |
-|---|---|---|
-| 0–5 s | Stamp. Gist: $81 billion — the largest IPO in US history, by Al Jazeera's count. [F003] [F010] | The stamped ticket on the board. |
-| 5–14 s | Gist: five years earlier, the company was about fifteen people on folding chairs in a park. [F106] | Print: the park, chairs. |
-| 14–40 s | Franco's three questions with the three flashes; the desk and the dime, as in A. | As in A. |
-
-## What we need from Franco
-1. **A or B** (or a mix), and every retouch: words, order, images, sounds, timing.
-2. Your three questions: keep all three in the hook, word for word? (They are long for the ear; option: on screen in full, narrator says them shorter.)
-3. The investor's line at the end of the hook (a fictional voice inside the hook): yes or no.
-4. Narration bubble at the bottom during the hook (D-84 Q10): yes or no.
+## Still open from v3 (Franco)
+- Narration bubble at the bottom during the hook (D-84 Q10): yes or no.

@@ -1090,5 +1090,20 @@
   "closed_by": "A3",
   "evidence": "02_story/colour_script.json money_colour #3f6dff",
   "resolution": "fixed: figure colour #3f6dff: contrast 3.38 on Lamp #1f2a30, 3.78 on #f4efe2, 3.32 on #dfe3d3 (computed, WCAG formula); on the muted S03 key (2.70) figures sit on a paper card; cobalt removed as a non-figure accent (S04 and others now ink #262626)."
+ },
+ {
+  "id": "N0109",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "hook",
+  "severity": "minor",
+  "problem": "Franco's hook for 002 (2026-12-11, chat, in French, his text as written): je change le hook : au debut mon montre antropic en bourse  en train d'etres acclamer en bourse.  en suite la secen est sectionner dans un cadre comme une photo  , un plan rapprocher : et avec une legere inclinaison . et il dit this is antropic ( avec une fleche legerement recourber qui pointe vers la marque . ensuite en effectue un empilement de photo de differents scene sur antropic ( comme un journal )  { j'ai pas les termes exactes pour decrire cette animation tu peux me donner plus de precision}.  pendant que la voix dis the company who raise millio of dollar in one IPO.  Who could expect that this company can grow as faster as in short time   ( les memenbre de l'emtreprise en interview ) .  So \"How did they raise $81 billion?\"  \"Who is behind it?\"  (   question sur fond noir ).    apres hook intro : to know that let's make an backward  of few year when Dario was young ( etc )...  tu peux apportr les modifications necessaire pour la coherence et la qualite de l'animation",
+  "effect": "Replaces hook options A and B: IPO-day celebration → freeze frame in a tilted photo print, 'This is Anthropic' with a curved arrow → photo-stack montage → interview frames → two questions on black → flashback to Dario's youth.",
+  "suspected_cause": "Franco's direction as showrunner (D-84 Q4).",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "02_story/hook_workshop.md v4",
+  "resolution": "Written into hook_workshop.md v4 with the animation terms he asked for and seven [proposed] changes for coherence and truth (no 'millions', English of line 2, interview frames as silent drawn stills, a court-ruling print for risk, '1983' not 'a few years', IPO scene flagged as illustration, packaging at G4). Hook lines go to script.md only after his OK on those changes."
  }
 ]
