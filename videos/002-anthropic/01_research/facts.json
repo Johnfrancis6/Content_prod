@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 4,
+ "version": 5,
  "sources": [
   {
    "id": "SRC01",
@@ -1793,7 +1793,7 @@
    "risk": "normal",
    "wording": "Amodei has said of his parents",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F087",
@@ -1994,14 +1994,14 @@
    "value": null,
    "unit": null,
    "as_of": "2025-07-29",
-   "quote": "are not things that you control just by training the models",
+   "quote": "Many of those things,” Amodei says, “are not things that you control just by training the models.",
    "source": "SRC16",
    "locator": "The Split, after page 36, paragraph 61 of text copy",
    "status": "verified",
    "risk": "normal",
-   "wording": "Amodei told Big Technology",
+   "wording": "Amodei told Big Technology, about OpenAI decisions he did not control (release timing, personnel, deployment, how the company presented itself, ¶60); quote in full: \"Many of those things are not things that you control just by training the models\" (\"things\", never \"decisions\", inside quote marks)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F100",
@@ -3236,6 +3236,14 @@
   {
    "fact": "F092",
    "why": "stage 02 v4 (N0084-N0097): verdicts written; F090 'rare' dropped from claim, F092/F134/F136/F137 contested, F138 corrected to 7 Dec, F104/F132 dates, F105 locator, attributions F128/F129/F143"
+  },
+  {
+   "fact": "F086",
+   "why": "v5, block B s3 quote check 2 (counter_check.md, 2026-12-11): confirmed verbatim in SRC16 ¶24"
+  },
+  {
+   "fact": "F099",
+   "why": "v5, quote check 2: confirmed in SRC16 ¶61 only with its context (¶60: OpenAI decisions out of his hands); quote widened to 'Many of those things…'; 'things', never 'decisions', inside quote marks"
   }
  ]
 }
