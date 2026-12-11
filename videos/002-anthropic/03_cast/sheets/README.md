@@ -1,0 +1,2 @@
+# 002-anthropic · model sheets
+Model sheets of 002's cast (stage 04, A3). CH02, CH03 and CH11 are reused from 001-nvidia as they are (card 04, D-84 Q1; copied from `videos/001-nvidia/03_cast/sheets/`). New characters (CH20, CH21, CH22, extras CH30, CH31) get their sheets here once Franco has OK'd their described look (`cast.json` > look, D-84 Q7); rendered by Remotion, never by an image generator (bible §9.1).

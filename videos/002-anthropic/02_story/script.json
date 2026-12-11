@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 3,
+ "version": 4,
  "locked": false,
  "sections": [
   {
@@ -635,19 +635,6 @@
        ],
        "keywords": [],
        "words": 29
-      },
-      {
-       "id": "L03.02.02",
-       "speaker": "CH20",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "My father died because of cures that could have happened a few years earlier. I understand the benefit of this technology.",
-       "facts": [
-        "F094"
-       ],
-       "keywords": [],
-       "words": 21
       }
      ]
     },
@@ -815,7 +802,7 @@
     {
      "id": "B04.02",
      "context": "Not things you control",
-     "where": "a meeting room at night, an empty chair at the head of the table",
+     "where": "a meeting room at night, Dario alone by the window; no other chair or figure in frame",
      "who": [
       "NARRATOR",
       "CH20"
@@ -832,7 +819,7 @@
        ]
       },
       {
-       "text": "Dario alone at the table, his own words heard as a voice-over",
+       "text": "Dario alone by the window, his own words heard as a voice-over (no empty seat that could point at a person)",
        "facts": []
       }
      ],
@@ -1441,10 +1428,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "The method was ready. Now it needed buyers.",
+       "text": "The method was ready. But would anyone pay for a careful model?",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 12
       }
      ]
     }
@@ -1574,10 +1561,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "But so far, Claude mostly talked. The next dollars would come from action.",
+       "text": "But so far, Claude mostly talked. Could it do the work itself?",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 12
       }
      ]
     }
@@ -1658,12 +1645,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Then came tools, memory, and what the company calls extended thinking: the pieces that let a model work on its own.",
+       "text": "Then came tools, memory, and what the company calls extended thinking: the pieces, in the company's words, that let a model work on its own.",
        "facts": [
         "F119"
        ],
        "keywords": [],
-       "words": 21
+       "words": 25
       },
       {
        "id": "L08.01.05",
@@ -1844,6 +1831,17 @@
        "facts": [],
        "keywords": [],
        "words": 9
+      },
+      {
+       "id": "L09.02.03",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now I have to check the test.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
       }
      ]
     },
@@ -1936,10 +1934,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "Developers loved it. Then the money came running.",
+       "text": "Developers took it up. Then the money came running.",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 9
       }
      ]
     }
@@ -2181,12 +2179,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "That same month, the government turned on Anthropic.",
+       "text": "Weeks later, the government moved against Anthropic.",
        "facts": [
         "F074"
        ],
        "keywords": [],
-       "words": 8
+       "words": 7
       }
      ]
     }
@@ -2341,12 +2339,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "For its \"arrogance\" in criticising the government.",
+       "text": "For what she called its \"arrogance\" in criticising the government.",
        "facts": [
         "F076"
        ],
        "keywords": [],
-       "words": 7
+       "words": 10
       },
       {
        "id": "L11.02.04",
@@ -2354,13 +2352,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "But an appeals court in Washington, two judges to one, ruled that the supply-chain designation was proper.",
+       "text": "But an appeals court in Washington, two judges to one, upheld one of the two designations as proper.",
        "facts": [
         "F077",
         "F082"
        ],
        "keywords": [],
-       "words": 17
+       "words": 18
       }
      ]
     },
@@ -2433,12 +2431,12 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "One court said punished. Another said proper. And the stock market was only weeks away.",
+       "text": "One court said punished. Another upheld one designation. And the stock market was only weeks away.",
        "facts": [
         "F073"
        ],
        "keywords": [],
-       "words": 15
+       "words": 16
       }
      ]
     }
@@ -2480,7 +2478,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Demand had pushed the price above the first plan, to $83 a share.",
+       "text": "The first plan was raised: more shares, at a higher price, $83 a share.",
        "facts": [
         "F014",
         "F001"
@@ -2488,7 +2486,7 @@
        "keywords": [
         "$83"
        ],
-       "words": 13
+       "words": 14
       },
       {
        "id": "L12.01.02",
@@ -2809,13 +2807,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "How did they raise it? Public investors bought 980 million shares at the IPO price.",
+       "text": "How did they raise it? In the base deal, public investors bought 980 million shares at the IPO price.",
        "facts": [
         "F002",
         "F001"
        ],
        "keywords": [],
-       "words": 15
+       "words": 19
       },
       {
        "id": "L13.01.02",
@@ -2823,7 +2821,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Most of the money was new shares from the company. About $1.9 billion came from existing shareholders who sold.",
+       "text": "Most of the money was new shares from the company. A small part came from existing shareholders who sold.",
        "facts": [
         "F003"
        ],
@@ -2875,12 +2873,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And developers made Claude Code part of their working day.",
+       "text": "And, by JetBrains' survey, many developers made Claude Code part of their working day.",
        "facts": [
         "F128"
        ],
        "keywords": [],
-       "words": 10
+       "words": 14
       }
      ]
     },
@@ -2981,10 +2979,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "So I paid for the people, the product, and a promise. Ask me again next year.",
+       "text": "So I own a piece of it. Whether it was worth it… ask me again next year.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 17
       }
      ]
     },
@@ -3055,9 +3053,9 @@
   }
  ],
  "stats": {
-  "words": 1645,
-  "dialogue_share": 0.147,
-  "est_duration_s": 641.375,
+  "words": 1653,
+  "dialogue_share": 0.138,
+  "est_duration_s": 644.375,
   "wpm_used": 160
  }
 }

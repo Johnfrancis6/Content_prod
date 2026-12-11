@@ -1,4 +1,4 @@
-# 002-anthropic — Script v3 (A2, block B session 5, 2026-12-11; v3 = v2 + A4's ear proposals EP001–EP018 round 1, hook untouched; v2 = v1 cut by 123 words to leave room for Franco's scenes)
+# 002-anthropic — Script v4 (A2, block B session 5, 2026-12-11; v4 = v3 + Braintrust round 1b N0114–N0127; v3 = v2 + A4's ear proposals EP001–EP018 round 1, hook untouched; v2 = v1 cut by 123 words to leave room for Franco's scenes)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. -->
 <!-- Built on plan.md v3.1, facts.json v5, cast.json v3.1. Hook = hook_workshop.md v4 with its 7 proposed changes, OK'd by Franco in N0110 (he can change any line at G1). Every hook line is written exactly as in v4. -->
 <!-- Rate basis (D-56): 160 wpm, script words ÷ (speech + 0.5 s between lines). Target for v1: about 10 min 30 of scripted voice and silences, so that Franco's added scenes (slots FS1–FS5, about 60–90 s in all) keep the video inside 10–12 min. -->
@@ -162,7 +162,6 @@ NARRATOR (tension): A few years later, by his own account, a cure came for the i
 > show: narration bubble (key line)
 
 CH20 (calm): There was someone who worked on the cure to this disease, that managed to cure it, and save a bunch of people's lives … but could have saved even more [F093].
-CH20 (calm): My father died because of cures that could have happened a few years earlier. I understand the benefit of this technology [F094].
 
 ### B03.03 · The empty workbench
 > where: the workbench, the leather tools put away
@@ -201,13 +200,13 @@ NARRATOR (calm): With it came fifty to sixty percent of the company's computing 
 NARRATOR (tension): But the big calls were not his. When to release a model. Staff matters. How to deploy it. How the company spoke to the world [F098].
 
 ### B04.02 · Not things you control
-> where: a meeting room at night, an empty chair at the head of the table
+> where: a meeting room at night, Dario alone by the window; no other chair or figure in frame
 > who: NARRATOR, CH20
 > intent: the viewer hears his frustration in his own words, with no one blamed by name
 > recon: yes
 > hook: no
 > show: card "Reconstruction — from Dario Amodei, Big Technology" [F099] [F100]
-> show: Dario alone at the table, his own words heard as a voice-over
+> show: Dario alone by the window, his own words heard as a voice-over (no empty seat that could point at a person)
 
 NARRATOR (calm): About those calls, he later told Big Technology [F099]:
 CH20 (calm): Many of those things … are not things that you control just by training the models [F099].
@@ -330,7 +329,7 @@ NARRATOR (irony): Not quite learning from its mistakes. More like marking its ow
 NARRATOR (calm): On 14 March 2023, the company introduced Claude [F112].
 NARRATOR (calm): Behind it: months of work with partners such as Notion, Quora and DuckDuckGo [F112].
 NARRATOR (irony): Revenue until then: zero [F021].
-NARRATOR (tension, relaunch): The method was ready. Now it needed buyers.
+NARRATOR (tension, relaunch): The method was ready. But would anyone pay for a careful model?
 
 ## S07 · Three sizes
 ### B07.01 · The first dollars
@@ -356,7 +355,7 @@ NARRATOR (calm): In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus,
 NARRATOR (calm): Customers could pick their balance of intelligence, speed and cost [F114].
 NARRATOR (calm): By the company's account, that launch widened who could buy it, and adoption followed [F115].
 NARRATOR (reveal): Revenue in 2024: {{$386 million}} [F023].
-NARRATOR (tension, relaunch): But so far, Claude mostly talked. The next dollars would come from action.
+NARRATOR (tension, relaunch): But so far, Claude mostly talked. Could it do the work itself?
 
 ## S08 · Hands on the computer
 ### B08.01 · Computer use
@@ -371,7 +370,7 @@ NARRATOR (tension, relaunch): But so far, Claude mostly talked. The next dollars
 NARRATOR (calm): In October 2024, Anthropic put a new skill in public beta: computer use [F117].
 NARRATOR (calm): Claude could look at a screen, move a cursor, click and type [F117].
 NARRATOR (irony): The company itself called it still experimental [F118].
-NARRATOR (calm): Then came tools, memory, and what the company calls extended thinking: the pieces that let a model work on its own [F119].
+NARRATOR (calm): Then came tools, memory, and what the company calls extended thinking: the pieces, in the company's words, that let a model work on its own [F119].
 NARRATOR (tension, relaunch): And inside the company, one engineer was already letting it type in his terminal [F120] [F122].
 
 ## S09 · The side project
@@ -404,6 +403,7 @@ NARRATOR (calm): A small team formed around it, and the side project became a co
 
 CH02 (irony): Okay. Find the bug I've been chasing all week.
 CH02 (reveal): Oh. It fixed it. And it wrote the test.
+CH02 (irony): Now I have to check the test.
 
 <!-- ▶ SLOT FS3 · Franco's scene (optional, ≤ 15 s): developers spread the word (a team room, a group chat, a video on a phone). Fictional characters only; no figure; no real channel, creator or video shown. -->
 
@@ -420,7 +420,7 @@ NARRATOR (calm): In February 2025, Anthropic opened Claude Code as a research pr
 NARRATOR (calm): By September, the company said, Claude Code was already generating over {{$500 million}} in run-rate revenue [F038].
 NARRATOR (calm): In mid-2026, JetBrains surveyed about fifteen thousand developers [F128]. JetBrains sells its own AI coding tools [F128].
 NARRATOR (reveal): Around {{39 percent}} of professional developers said they used Claude Code at work [F128].
-NARRATOR (tension, relaunch): Developers loved it. Then the money came running.
+NARRATOR (tension, relaunch): Developers took it up. Then the money came running.
 
 ## S10 · The money follows
 ### B10.01 · The rounds
@@ -465,7 +465,7 @@ CH11 (tension): Then look at who's using it. And who's scared of it.
 NARRATOR (calm): In late January 2026, Anthropic released Claude Cowork plugins for legal, finance and marketing work [F132].
 NARRATOR (tension): ABC News reported that some investors saw them as a possible replacement for widely used business software [F132].
 NARRATOR (reveal): Days later, software stocks fell. Thomson Reuters and LegalZoom each lost more than 15 percent in one day [F133].
-NARRATOR (tension, relaunch): That same month, the government turned on Anthropic [F074].
+NARRATOR (tension, relaunch): Weeks later, the government moved against Anthropic [F074].
 
 ## S11 · No to the Pentagon
 ### B11.01 · The order
@@ -493,8 +493,8 @@ NARRATOR (tension): "America's warfighters will never be held hostage by the ide
 
 NARRATOR (calm): Anthropic went to court [F075].
 NARRATOR (reveal): Judge Rita Lin found the measures were meant to make a public example of Anthropic [F076].
-NARRATOR (reveal): For its "arrogance" in criticising the government [F076].
-NARRATOR (tension): But an appeals court in Washington, two judges to one, ruled that the supply-chain designation was proper [F077] [F082].
+NARRATOR (reveal): For what she called its "arrogance" in criticising the government [F076].
+NARRATOR (tension): But an appeals court in Washington, two judges to one, upheld one of the two designations as proper [F077] [F082].
 
 ### B11.03 · Side by side
 > where: the two rulings, a stamp between them, still
@@ -515,7 +515,7 @@ NARRATOR (tension): But an appeals court in Washington, two judges to one, ruled
 
 NARRATOR (calm): Anthropic asked the full appeals court to hear the case again [F144].
 NARRATOR (calm): The government appealed the other ruling [F081]. Nothing is final [F144].
-NARRATOR (question, relaunch): One court said punished. Another said proper. And the stock market was only weeks away [F073].
+NARRATOR (question, relaunch): One court said punished. Another upheld one designation. And the stock market was only weeks away [F073].
 
 ## S12 · The bell, the loss and the bubble
 ### B12.01 · The price
@@ -527,7 +527,7 @@ NARRATOR (question, relaunch): One court said punished. Another said proper. And
 > show: on screen only: 980 million shares; first plan 825 million at $70–78 [F002] [F014]
 > show: the stamped amount: $81.34 billion [F003]
 
-NARRATOR (calm): Demand had pushed the price above the first plan, to {{$83}} a share [F014] [F001].
+NARRATOR (calm): The first plan was raised: more shares, at a higher price, {{$83}} a share [F014] [F001].
 NARRATOR (reveal): The base deal sold {{$81.3 billion}} of stock [F003].
 NARRATOR (calm): At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote [F006].
 
@@ -587,8 +587,8 @@ NARRATOR (question, relaunch): So who paid the {{$81 billion}} [F003], and what 
 > hook: no
 > show: the three questions of the hook come back, one by one, each ticked as it is answered [F003]
 
-NARRATOR (calm): How did they raise it? Public investors bought 980 million shares at the IPO price [F002] [F001].
-NARRATOR (calm): Most of the money was new shares from the company. About $1.9 billion came from existing shareholders who sold [F003].
+NARRATOR (calm): How did they raise it? In the base deal, public investors bought 980 million shares at the IPO price [F002] [F001].
+NARRATOR (calm): Most of the money was new shares from the company. A small part came from existing shareholders who sold [F003].
 
 ### B13.02 · Why so fast
 > where: the revenue line, the terminal print, the survey chart
@@ -599,7 +599,7 @@ NARRATOR (calm): Most of the money was new shares from the company. About $1.9 b
 
 NARRATOR (calm): Why so fast? By the prospectus's count, revenue was zero in early 2023 [F021].
 NARRATOR (calm): In a single quarter of 2026, it reached $17.0 billion [F021].
-NARRATOR (calm): And developers made Claude Code part of their working day [F128].
+NARRATOR (calm): And, by JetBrains' survey, many developers made Claude Code part of their working day [F128].
 
 ### B13.03 · Who
 > where: the park chairs again, now with names on cards
@@ -622,7 +622,7 @@ NARRATOR (calm): And the people who built the products, starting with one engine
 > show: card "Illustration — fictional investor"
 
 NARRATOR (calm): What no document says is why each buyer paid $83 [F001]. This video takes no view on whether that price was right.
-CH03 (irony): So I paid for the people, the product, and a promise. Ask me again next year.
+CH03 (irony): So I own a piece of it. Whether it was worth it… ask me again next year.
 
 ### B13.05 · The bill
 > where: one Lamp cone on the dime, spinning on the file
