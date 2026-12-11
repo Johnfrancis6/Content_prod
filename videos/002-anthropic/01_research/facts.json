@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 5,
+ "version": 6,
  "sources": [
   {
    "id": "SRC01",
@@ -385,6 +385,61 @@
    "accessed": "2026-12-11",
    "file": "sources/SRC36_why_anthropic_sent_software_stocks_into_.html",
    "sha256": "b595f682793b230163ac2e885271226ae96393879e69c1ce4220210651a30021",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC37",
+   "kind": "primary",
+   "title": "Investor Bulletin: Investing in an IPO",
+   "publisher": "U.S. SEC Office of Investor Education and Advocacy (Investor.gov)",
+   "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC37_investor_bulletin_investing_in_an_ipo.html",
+   "sha256": "0e75f51c9326c09d4fec66497006a9d0d930f6aec2255d64692902f6a55ad038",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC38",
+   "kind": "primary",
+   "title": "Capital-raising building blocks: common startup securities",
+   "publisher": "U.S. SEC Office of the Advocate for Small Business Capital Formation",
+   "url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/common-startup-securities",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC38_capital_raising_building_blocks_common_s.html",
+   "sha256": "f60b69cfa341b7d88b23deb6ae4f8ea64e0c076cdb1923c247ce9dc3369001e3",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC39",
+   "kind": "primary",
+   "title": "Glossary of legal terms",
+   "publisher": "United States Courts (uscourts.gov)",
+   "url": "https://www.uscourts.gov/glossary",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC39_glossary_of_legal_terms.html",
+   "sha256": "8b4733af16b3fbd0c34b20bbcbc3eb0e9b47f9efbdd2ebd471c5158d877fae50",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC40",
+   "kind": "other",
+   "title": "Post-Money Safe User Guide",
+   "publisher": "Y Combinator",
+   "url": "https://bookface-static.ycombinator.com/assets/ycdc/SAFE%20User%20Guide-a47c6588327d73aa2799e61ed7c2cae9f1a0ee9acfa9c43b62039dc06e715832.pdf",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC40_post_money_safe_user_guide.pdf",
+   "sha256": "415e4d6051ba7687edaded2f7913f22901cdeb0f593818b8c29d62848d4158ca",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC41",
+   "kind": "primary",
+   "title": "How a non-technical project manager built and shipped a stress management app with Claude Code in six weeks",
+   "publisher": "Anthropic (claude.com, company account)",
+   "url": "https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks",
+   "accessed": "2026-12-11",
+   "file": "sources/SRC41_how_a_non_technical_project_manager_buil.html",
+   "sha256": "5d4f6eb597c031d9e62da4281bfc93fdb2ba11af19243d1f8093f9e82fb3125e",
    "read_in_full": true
   }
  ],
@@ -2754,6 +2809,134 @@
    "wording": "Anthropic describes",
    "calc": null,
    "counter_check": null
+  },
+  {
+   "id": "F147",
+   "type": "fact",
+   "claim": "Definition: an IPO (initial public offering) is the first time a company offers its shares to the general public; with an IPO a company usually lists its shares on a stock exchange such as the NYSE or Nasdaq (SEC investor bulletin)",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-10-14",
+   "quote": "Historically, an initial public offering, or IPO, has referred to the first time a company offers its shares of capital stock to the general public.",
+   "source": "SRC37",
+   "locator": "Investor Bulletin: Investing in an IPO, 'What is an IPO?', paragraphs 98 and 103 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "An IPO is the first time a company sells its shares to the public; the shares are usually then listed on a stock exchange, where anyone can buy and sell them.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F148",
+   "type": "fact",
+   "claim": "Definition (Anthropic's prospectus): Run-Rate Revenue is an operating metric, the estimated annualized value of revenue-generating activity at a measurement date: consumption fees of the trailing 28 days x 13, plus monthly subscription fees x 12; not a substitute for GAAP revenue or a forecast",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-18",
+   "quote": "calculated as the sum of (i) our consumption-based fees during the trailing 28-day period ended on the measurement date, multiplied by 13, and (ii) our aggregate monthly subscription fees as of the measurement date, multiplied by 12",
+   "source": "SRC01",
+   "locator": "Definitions, after page 3, paragraphs 306-310 of text copy (also 'not a substitute', paragraph 3934)",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Run-rate revenue takes what Anthropic is earning right now, over the last four weeks, and scales it up to a full year. It is a snapshot, not money already booked.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F149",
+   "type": "fact",
+   "claim": "Definition: a post-money valuation is the company's valuation immediately after the new investment is made (pre-money is just before); e.g. raising $2m at a $10m pre-money valuation is generally raising $2m at a $12m post-money valuation (Y Combinator safe guide)",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "A post-money valuation is just the valuation immediately after the investment is made.",
+   "source": "SRC40",
+   "locator": "Post-Money Safe User Guide, 'What do we mean by post-money safe', p. 1-2, paragraph 31 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "A post-money valuation is what investors say the company is worth right after their new money goes in, so it includes that money.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F150",
+   "type": "fact",
+   "claim": "Definition: a convertible note is a loan made by an investor to a company that can be converted into a different security, typically converting automatically from debt into preferred stock at the next funding round (SEC small-business guide)",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "A convertible note is a loan made by an investor to a company that can be converted into a different security.",
+   "source": "SRC38",
+   "locator": "Common startup securities, 'Convertible Instruments', paragraph 201 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "A convertible note is a loan that can later turn into shares instead of being paid back.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F151",
+   "type": "fact",
+   "claim": "Definition: en banc means the entire membership of a court sits; US circuit courts of appeals usually decide in three-judge panels, but all the judges may decide certain matters together or review panel decisions en banc (US Courts glossary)",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "Refers to court sessions with the entire membership of a court participating. U.S. circuit courts of appeals usually decide matters sitting in panels of three judges.",
+   "source": "SRC39",
+   "locator": "Glossary of legal terms, entry 'En banc', paragraph 499 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Normally three judges hear an appeal. 'En banc' means asking the whole court, every judge, to hear it again.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F152",
+   "type": "fact",
+   "claim": "Underwriters' option (over-allotment, 'greenshoe') in Anthropic's IPO: Anthropic granted the underwriters a 30-day option to buy up to 147,000,000 additional Class A shares at the IPO price, solely to cover over-allotments, beyond the 980,000,000-share base deal",
+   "value": 147000000,
+   "unit": "shares",
+   "as_of": "2026-11-18",
+   "quote": "We have granted to the underwriters an option, exercisable for 30 days from the date of this prospectus, to purchase up to an additional 147,000,000 shares of Class A common stock at the initial public offering price",
+   "source": "SRC01",
+   "locator": "Underwriting, after page 328, paragraphs 17405-17408 of text copy (cover page, paragraph 57)",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "On top of the main deal, the banks got the right, for 30 days, to buy up to 147 million extra shares at the IPO price, to cover extra orders.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F153",
+   "type": "fact",
+   "claim": "Anthropic has had a net loss in every year since its 2021 founding; net loss 2023 $1.5bn (Claude launched Q1 2023, F067), 2024 $8.3bn, 2025 $42.0bn; these include fair-value changes on convertible notes etc. of $1.0bn, $5.4bn and $34.3bn (no 2021-2022 figures disclosed)",
+   "value": 1500000000,
+   "unit": "USD",
+   "as_of": "2026-11-18",
+   "quote": "We have incurred net losses in each year since our founding, including net losses of $1.5 billion, $8.3 billion, and $42.0 billion for the years ended December 31, 2023, 2024, and 2025, respectively",
+   "source": "SRC01",
+   "locator": "Risk Factors, 'We have a history of net losses', after page 68, paragraphs 3775-3781 of text copy",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Anthropic says it has lost money every year since it was founded; part of those losses is an accounting charge on its convertible notes, not cash spent.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F154",
+   "type": "fact",
+   "claim": "Anthropic profiles a project manager who had never written a line of code and, using Claude Code, shipped an iOS app (Respiro) to the App Store in just over a month (company account, May 2026)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-05-01",
+   "quote": "had never written a line of code when he set out to build Respiro. Just over a month later, his product was live on the App Store.",
+   "source": "SRC41",
+   "locator": "claude.com article (1 May 2026), intro, paragraph 102 of text copy",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Anthropic tells the story of a project manager who had never written code and shipped an iPhone app with Claude Code in about a month.",
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -3244,6 +3427,38 @@
   {
    "fact": "F099",
    "why": "v5, quote check 2: confirmed in SRC16 ¶61 only with its context (¶60: OpenAI decisions out of his hands); quote widened to 'Many of those things…'; 'things', never 'decisions', inside quote marks"
+  },
+  {
+   "fact": "F147",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F148",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F149",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F150",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F151",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F152",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F153",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
+  },
+  {
+   "fact": "F154",
+   "why": "v6, N0130 (script v5 explains terms for a viewer with no finance or AI background): new plain-English definition/context fact, A1 2026-12-11"
   }
  ]
 }
