@@ -14,7 +14,7 @@
 2. Hook workshop with Franco (he owns the hook, D-84 Q4): rewrite `02_story/hook_workshop.md` for v3 (option: park chairs → the amount → his three questions; his two questions from N0081 inside); record his pick as a `franco_pick` note.
 3. Cast: new CH22 Boris Cherny (real, silent), CH20 age variant (young Dario); update `03_cast/cast.json`. Then script (card 05), A3 frames for G1 (S01, S03, S09, S12).
 
-**Open for Franco:** N0001 (balance of sources); OK on the cut-off move to 8 Dec 2026; the hook; CH20 voice sample (below).
+**Open for Franco:** N0001 (balance of sources); cut-off 8 Dec 2026 confirmed by Franco (franco_pick note); the hook; CH20 voice sample (below).
 
 **Prompt for the next session:** `/wd-video 002` (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.")
 

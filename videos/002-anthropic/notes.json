@@ -925,5 +925,20 @@
   "resolution": "plan S12 says $94.3bn of the $104.0bn is an accounting charge from the notes' fair value, not cash",
   "evidence": "facts.json v4 (2026-12-11)",
   "closed_by": "A1"
+ },
+ {
+  "id": "N0098",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "plan.md",
+  "severity": "minor",
+  "problem": "Franco (2026-12-11, chat): 'ok for the cut-off at 8 December'",
+  "effect": "The story stops on 8 December 2026 (plan v3 cut-off 2026-12-08; date card 'This story stops on 8 December 2026'), so the stock path after the bell is told.",
+  "suspected_cause": "Franco's direction as showrunner, answering the plan v3 proposal.",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "plan.md v3, Cut-off line",
+  "resolution": "Cut-off 2026-12-08 confirmed by Franco."
  }
 ]
