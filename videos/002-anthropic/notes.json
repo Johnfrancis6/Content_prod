@@ -1120,5 +1120,35 @@
   "closed_by": "A2",
   "evidence": "system/remotion/src/videos/002/HookOpen.tsx (grey print); 5 s test v2 sent to Franco",
   "resolution": "Grey print done and sent; next session writes the hook lines from hook_workshop.md v4 and the script (card 05), leaving room for Franco's added scenes."
+ },
+ {
+  "id": "N0111",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "hook",
+  "severity": "minor",
+  "problem": "Franco's OK of the hook lines (N0110, 2026-12-11: go-ahead to the script, read as an OK on hook_workshop.md v4 and its 7 proposed changes). A2 wrote the six heard hook lines into script.md exactly as in v4, no word changed.",
+  "effect": "Hook of 002 = hook_workshop.md v4 (IPO floor → grey photo print 'This is Anthropic' → photo-stack montage with the court-ruling print → silent interview stills → two questions on black → rewind to San Francisco, 1983). Franco can still change any line at G1; any change goes back to him and changes this hash.",
+  "suspected_cause": "Franco's direction as showrunner (D-84 Q4).",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "02_story/script.md blocks B01.01-B01.07 (script.json v2); hook_sha256=09ef2547a6929c6f6e5e7f6044eca1199b4124689f274117405294a0c520ea4a",
+  "resolution": "Hook lines written exactly as approved; S7 passes. To show Franco at G1 as written."
+ },
+ {
+  "id": "N0112",
+  "stage": "05",
+  "author": "A2",
+  "to": "franco",
+  "target": "script.md",
+  "severity": "minor",
+  "problem": "Franco will add unofficial scenes to captivate viewers (N0110). Script v1 ran ≈ 688 s, which would push the video past 12 min once his scenes are added.",
+  "effect": "Without room, his scenes would force cuts to sourced sections later, or a video over 12 min.",
+  "suspected_cause": "Plan v3.1 budgeted 1,776 spoken words for 680 s before Franco's scenes were announced.",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "script.json v2: 1,646 words, ≈ 642 s; five marked slots FS1-FS5 in script.md; rules and template in 02_story/franco_scenes.md",
+  "resolution": "v2 cut by 123 words (lines moved to on-screen text: OpenAI's note, the constitution, the D.C. Circuit's line, the IPO date, the founders' vote; cut: retina, Cherny's API line, Cowork in S08). About 78 s left for Franco's scenes inside 12 min. Slots at S02, S05, S09, S10, S12, each ≤ 15-20 s, under D-48/D-49."
  }
 ]

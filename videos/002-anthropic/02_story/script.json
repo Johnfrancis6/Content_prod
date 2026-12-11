@@ -1,0 +1,2959 @@
+{
+ "video": "002-anthropic",
+ "version": 2,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "This is Anthropic",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "Cheering on the floor",
+     "where": "the Nasdaq trading floor on IPO day, drawn in the channel's line",
+     "who": [
+      "NARRATOR",
+      "CH31"
+     ],
+     "intent": "the viewer lands inside a celebration before knowing whose it is",
+     "recon": true,
+     "hook": true,
+     "silence_s": 4.0,
+     "show": [
+      {
+       "text": "card \"Illustration\" from the first frame; a crowd of generic extras, no identifiable real person",
+       "facts": [
+        "F009"
+       ]
+      },
+      {
+       "text": "the ticker ANT on the big board, hand-lettered, no logo file (D-55)",
+       "facts": [
+        "F009"
+       ]
+      },
+      {
+       "text": "the price on the board: $83.00, then the first trade, $111.50 (ticking or a jump: Franco decides at G1)",
+       "facts": [
+        "F001",
+        "F011"
+       ]
+      },
+      {
+       "text": "confetti",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "crowd cheering, applause, a bell"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B01.02",
+     "context": "Freeze",
+     "where": "the same moment, frozen into a photo print on a table",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the name lands on a moment that is already the past",
+     "recon": false,
+     "hook": true,
+     "show": [
+      {
+       "text": "freeze frame, then a photo-print frame with a white border and soft shadow, slight Dutch tilt, punch-in to a close-up",
+       "facts": []
+      },
+      {
+       "text": "the print turns grey (an old moment, Franco's note); the callout arrow and its hand-lettered label stay in colour and point at the name on the board",
+       "facts": []
+      },
+      {
+       "text": "narration bubble at the bottom (hook and key lines only)",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "the crowd cut dead on the freeze; a camera-shutter click; a pen scratch for the arrow"
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "This is Anthropic.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      }
+     ]
+    },
+    {
+     "id": "B01.03",
+     "context": "The stack of prints",
+     "where": "the table, prints falling one on another",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "in a few seconds the viewer sees how much happened between a park and the stock market",
+     "recon": false,
+     "hook": true,
+     "show": [
+      {
+       "text": "photo-stack montage, five drawn prints, each tilted differently, no real press photo",
+       "facts": []
+      },
+      {
+       "text": "print 1, the park with folding chairs",
+       "facts": [
+        "F106"
+       ]
+      },
+      {
+       "text": "print 2, a page of the Constitutional AI paper",
+       "facts": [
+        "F109"
+       ]
+      },
+      {
+       "text": "print 3, a terminal with a blinking cursor, Claude Code",
+       "facts": [
+        "F037"
+       ]
+      },
+      {
+       "text": "print 4, a court ruling with a stamp, the Pentagon fight",
+       "facts": [
+        "F076",
+        "F077"
+       ]
+      },
+      {
+       "text": "print 5, a revenue line climbing",
+       "facts": [
+        "F021"
+       ]
+      }
+     ],
+     "sound": [
+      "one soft drop per print, a paper-rustle bed"
+     ],
+     "lines": [
+      {
+       "id": "L01.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The company behind one of the biggest stock-market debuts in history.",
+       "facts": [
+        "F010"
+       ],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B01.04",
+     "context": "Interview frames",
+     "where": "the table; two more prints join the stack",
+     "who": [
+      "NARRATOR",
+      "CH20",
+      "CH22"
+     ],
+     "intent": "the viewer sees there are people behind the price, without hearing them yet",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "drawn interview still of Dario Amodei, silent, no lip movement, caption card \"Dario Amodei · interview, Big Technology\"",
+       "facts": [
+        "F086"
+       ]
+      },
+      {
+       "text": "drawn interview still of Boris Cherny, silent, no lip movement, caption card \"Boris Cherny · interview, Latent Space\"",
+       "facts": [
+        "F120"
+       ]
+      }
+     ],
+     "sound": [
+      "the drops continue, quieter"
+     ],
+     "lines": [
+      {
+       "id": "L01.04.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Who could have guessed that a company this young would grow this fast?",
+       "facts": [
+        "F059"
+       ],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B01.05",
+     "context": "Two questions on black",
+     "where": "a black card",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the central question is planted as an open loop",
+     "recon": false,
+     "hook": true,
+     "show": [
+      {
+       "text": "black card, each question hand-lettered in white, one at a time; the figure in the figure colour #3f6dff",
+       "facts": [
+        "F003"
+       ]
+      }
+     ],
+     "sound": [
+      "one low hit on each question"
+     ],
+     "beats": [
+      {
+       "line": "L01.05.02",
+       "action": "the first question fades; the second appears alone"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L01.05.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So: how did they raise $81 billion?",
+       "facts": [
+        "F003"
+       ],
+       "keywords": [
+        "$81 billion"
+       ],
+       "words": 7
+      },
+      {
+       "id": "L01.05.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And who is behind it?",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B01.06",
+     "context": "Black",
+     "where": "the black card, empty",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the two questions sink in",
+     "recon": false,
+     "hook": true,
+     "silence_s": 1.5,
+     "sound": [
+      "silence after the second hit"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B01.07",
+     "context": "Rewind",
+     "where": "the table; the stack flies back off it in reverse",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer is taken back to where the answer starts",
+     "recon": false,
+     "hook": true,
+     "show": [
+      {
+       "text": "flashback transition (rewind): the prints fly back off the table in reverse; the last print turns to Print paper: a San Francisco street, 1983",
+       "facts": [
+        "F083"
+       ]
+      }
+     ],
+     "sound": [
+      "a reverse whoosh, then the first music cue of S02"
+     ],
+     "lines": [
+      {
+       "id": "L01.07.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": true,
+       "text": "To find out, let's go back to the beginning: San Francisco, 1983.",
+       "facts": [
+        "F083"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "A science kid in San Francisco",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "Leather and library plans",
+     "where": "a family table in San Francisco in the 1980s: leather tools on one side, library floor plans on the other (generic, not their real home)",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer meets an ordinary family that works with its hands and with plans",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "chapter card pinned on the prospectus cover, the stamped $81bn in the corner (N0101)",
+       "facts": [
+        "F003"
+       ]
+      },
+      {
+       "text": "card \"San Francisco, 1983\"",
+       "facts": [
+        "F083"
+       ]
+      },
+      {
+       "text": "parents as silhouettes only, never faces (plan, art direction)",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Dario Amodei was born in San Francisco in 1983, to a Jewish mother and an Italian father.",
+       "facts": [
+        "F083"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "His mother, Elena Engel, ran renovation projects for libraries in Berkeley and San Francisco.",
+       "facts": [
+        "F084"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "His father, Riccardo, was a trained leathersmith.",
+       "facts": [
+        "F085"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L02.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Years later, Dario said what they gave him.",
+       "facts": [
+        "F086"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "What they gave him",
+     "where": "the same table; the boy watches his father's hands on the leather",
+     "who": [
+      "NARRATOR",
+      "CH20"
+     ],
+     "intent": "the viewer hears the man remember, over the boy",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "Dario as a boy, silent; his own words heard as a voice-over memory",
+       "facts": []
+      },
+      {
+       "text": "card \"Reconstruction — from Dario Amodei, Big Technology\"",
+       "facts": [
+        "F086"
+       ]
+      },
+      {
+       "text": "narration bubble (key line)",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "CH20",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "They gave me a sense of right and wrong and what was important in the world.",
+       "facts": [
+        "F086"
+       ],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B02.03",
+     "context": "Math and physics",
+     "where": "a teenager's desk covered in physics problems; through the window, a city busy with the dot-com boom",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees a kid who looks at equations, not at money",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "CH20 as a teenager, silent, at the desk",
+       "facts": [
+        "F087"
+       ]
+      },
+      {
+       "text": "file cards \"Caltech\" then \"Stanford, physics\"",
+       "facts": [
+        "F088",
+        "F062"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "As a teenager, he cared almost only about math and physics.",
+       "facts": [
+        "F087"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L02.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "The dot-com boom was going on all around him. It barely registered.",
+       "facts": [
+        "F087"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L02.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He started college at Caltech, then finished a physics degree at Stanford.",
+       "facts": [
+        "F088",
+        "F062"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L02.03.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Then, in graduate school at Princeton, his life changed.",
+       "facts": [
+        "F090",
+        "F091"
+       ],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "The cure that came a few years late",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "2006",
+     "where": "a Princeton physics office, then the empty family workbench",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer feels the loss without being told what to feel",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"2006\"",
+       "facts": [
+        "F090"
+       ]
+      },
+      {
+       "text": "key muted (colour_script: the father's chapter); no image of the father's face (care rule of the plan)",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "His father had been ill for a long time. He died in 2006.",
+       "facts": [
+        "F090"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Dario was studying theoretical physics at Princeton. After his father's death, he moved to biology.",
+       "facts": [
+        "F091"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "A few years later, by his own account, a cure came for the illness that took his father.",
+       "facts": [
+        "F092"
+       ],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "His own words",
+     "where": "the empty workbench, late light",
+     "who": [
+      "NARRATOR",
+      "CH20"
+     ],
+     "intent": "the viewer hears it in his words, and only his",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — from Dario Amodei, Big Technology\"",
+       "facts": [
+        "F093",
+        "F094"
+       ]
+      },
+      {
+       "text": "Dario as a Princeton student, silent, seen from behind; his own words as a voice-over memory",
+       "facts": []
+      },
+      {
+       "text": "narration bubble (key line)",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "CH20",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "There was someone who worked on the cure to this disease, that managed to cure it, and save a bunch of people's lives… but could have saved even more.",
+       "facts": [
+        "F093"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "CH20",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "My father died because of cures that could have happened a few years earlier. I understand the benefit of this technology.",
+       "facts": [
+        "F094"
+       ],
+       "keywords": [],
+       "words": 21
+      }
+     ]
+    },
+    {
+     "id": "B03.03",
+     "context": "The empty workbench",
+     "where": "the workbench, the leather tools put away",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer is left alone with it for a moment",
+     "recon": false,
+     "hook": false,
+     "silence_s": 4.0,
+     "sound": [
+      "a clock, the street outside, no music"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B03.04",
+     "context": "Tumour cells",
+     "where": "a Stanford lab, protein maps on a screen",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer follows a scientist who looks for patterns in data",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "file card \"PhD, biophysics, Princeton · postdoc, Stanford School of Medicine\"",
+       "facts": [
+        "F062"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He finished a doctorate in biophysics, then took a postdoc at Stanford's medical school.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L03.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "There, he studied proteins in and around tumours, to detect cancer cells that spread.",
+       "facts": [
+        "F096"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L03.04.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Then the biologist went to work on computers that learn.",
+       "facts": [
+        "F061"
+       ],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "Inside OpenAI",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "Google, then OpenAI",
+     "where": "two office lobbies, one after the other, then a server room",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees him climb fast, into the room where the biggest bets were made",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "file cards \"Google Brain, 2015\" then \"OpenAI, 2016\"",
+       "facts": [
+        "F061",
+        "F060"
+       ]
+      },
+      {
+       "text": "Dario as an adult, silent, walking in",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2015 he joined Google Brain. The next year, he moved to OpenAI.",
+       "facts": [
+        "F061",
+        "F060"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By Big Technology's account, he was given the lead of the GPT-3 project, with fifty to sixty percent of the company's computing power.",
+       "facts": [
+        "F097"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "But the big calls were not his. When to release a model. Staff matters. How to deploy it. How the company spoke to the world.",
+       "facts": [
+        "F098"
+       ],
+       "keywords": [],
+       "words": 25
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "Not things you control",
+     "where": "a meeting room at night, an empty chair at the head of the table",
+     "who": [
+      "NARRATOR",
+      "CH20"
+     ],
+     "intent": "the viewer hears his frustration in his own words, with no one blamed by name",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — from Dario Amodei, Big Technology\"",
+       "facts": [
+        "F099",
+        "F100"
+       ]
+      },
+      {
+       "text": "Dario alone at the table, his own words heard as a voice-over",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "About those calls, he later told Big Technology:",
+       "facts": [
+        "F099"
+       ],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "CH20",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Many of those things… are not things that you control just by training the models.",
+       "facts": [
+        "F099"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L04.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And on why he left, without naming anyone:",
+       "facts": [
+        "F100"
+       ],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L04.02.04",
+       "speaker": "CH20",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The leaders of a company, they have to be trustworthy people.",
+       "facts": [
+        "F100"
+       ],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B04.03",
+     "context": "Half the time",
+     "where": "a whiteboard split down the middle",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer feels how much energy went into arguing",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the whiteboard: \"convincing\" on one side, \"working\" on the other",
+       "facts": [
+        "F101"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.03.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "His colleague Jack Clark described their last stretch there: fifty percent of their time trying to convince other people, fifty percent working.",
+       "facts": [
+        "F101"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L04.03.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "He had led the project that used most of the building's computing power, and he still did not decide how it was used.",
+       "facts": [
+        "F097",
+        "F098"
+       ],
+       "keywords": [],
+       "words": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "They walk out",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "December 2020",
+     "where": "an office corridor at dusk; a handful of people with boxes walk out together",
+     "who": [
+      "NARRATOR",
+      "CH20",
+      "CH21",
+      "CH30"
+     ],
+     "intent": "the viewer sees a small group leave something big",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"December 2020\"",
+       "facts": [
+        "F102"
+       ]
+      },
+      {
+       "text": "caption cards \"Dario Amodei\" and \"Daniela Amodei\"; the others as unnamed silhouettes",
+       "facts": [
+        "F102",
+        "F063"
+       ]
+      },
+      {
+       "text": "OpenAI's note of 29 December 2020 as a document on screen: its vice president of research leaves after nearly five years",
+       "facts": [
+        "F103"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L05.01.01",
+       "action": "CH20 and CH21 walk out, silent"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In December 2020, Dario Amodei left OpenAI, with his sister Daniela, Jack Clark, Chris Olah and a handful of others.",
+       "facts": [
+        "F102"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Why they left depends on who tells it.",
+       "facts": [
+        "F065",
+        "F104"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "The founders' account",
+     "where": "the same corridor, empty now",
+     "who": [
+      "NARRATOR",
+      "CH20"
+     ],
+     "intent": "the viewer hears the founders' version in his words",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — from Dario Amodei, Fortune (2023)\"",
+       "facts": [
+        "F065"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Dario told Fortune the group shared two beliefs, in scaling up the models and in safety, and something simpler:",
+       "facts": [
+        "F065"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "CH20",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind.",
+       "facts": [
+        "F065"
+       ],
+       "keywords": [],
+       "words": 25
+      }
+     ]
+    },
+    {
+     "id": "B05.03",
+     "context": "The Journal's account",
+     "where": "a newspaper page on the table",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer hears the other version, with its source named",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the Wall Street Journal's line, quoted and attributed",
+       "facts": [
+        "F104"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The Wall Street Journal reported another side: personal wounds over power and credit that never healed.",
+       "facts": [
+        "F104"
+       ],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B05.04",
+     "context": "Chairs in the park",
+     "where": "Precita Park, San Francisco, during Covid; a small circle of folding chairs",
+     "who": [
+      "NARRATOR",
+      "CH20",
+      "CH21",
+      "CH30"
+     ],
+     "intent": "the viewer sees how small it was",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"January 2021\"",
+       "facts": [
+        "F059"
+       ]
+      },
+      {
+       "text": "the dime spins on a folding chair (the first bet)",
+       "facts": []
+      },
+      {
+       "text": "a list of names, one circled: \"Anthropic\"",
+       "facts": [
+        "F107"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In January 2021, seven co-founders started Anthropic.",
+       "facts": [
+        "F059",
+        "F105"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L05.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The name came from a list. It means human-centred, and the domain was free.",
+       "facts": [
+        "F107"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L05.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "During Covid, the first fifteen to twenty employees met for lunch every week in Precita Park. They brought their own chairs.",
+       "facts": [
+        "F106"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L05.04.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The plan: build leading models, use safe practices that would pressure others to follow, and publish what they learned.",
+       "facts": [
+        "F108"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L05.04.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "A lab with no product, and a plan to be careful. Who would pay for that?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B05.05",
+     "context": "Where the story stops",
+     "where": "the park, a paper card pinned to a chair",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer knows from here where the story ends (D-84 Q5: after the first bet)",
+     "recon": false,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "card \"This story stops on 8 December 2026\"",
+       "facts": [
+        "F138"
+       ]
+      }
+     ],
+     "sound": [
+      "wind in the trees"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B05.06",
+     "context": "The empty park",
+     "where": "the park, the chairs folded and gone",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "a calm breather before the products start (D-53)",
+     "recon": false,
+     "hook": false,
+     "silence_s": 4.0,
+     "sound": [
+      "birds, a distant street, the first music cue fades"
+     ],
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "Rules written down",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "The paper",
+     "where": "a desk with a printed research paper, pages turning",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer understands the method in one picture",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "chapter card with CH20 pinned, silent, \"CEO\" (N0102)",
+       "facts": [
+        "F059"
+       ]
+      },
+      {
+       "text": "the Constitutional AI paper on screen, the rules line highlighted",
+       "facts": [
+        "F109"
+       ]
+      },
+      {
+       "text": "today: the company's written constitution for its models",
+       "facts": [
+        "F111"
+       ]
+      },
+      {
+       "text": "a loop drawn by hand: answer → critique against the rules → revision → learn",
+       "facts": [
+        "F110"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Their first answer was a method.",
+       "facts": [
+        "F109"
+       ],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In December 2022, they published a paper called Constitutional AI.",
+       "facts": [
+        "F109"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In it, the only human oversight is a list of rules, or principles.",
+       "facts": [
+        "F109"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The model writes an answer, critiques it against those rules, revises it, and then learns from the revised answers.",
+       "facts": [
+        "F110"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L06.01.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not quite learning from its mistakes. More like marking its own homework with the rulebook open.",
+       "facts": [
+        "F110"
+       ],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "Claude",
+     "where": "a launch page on a laptop, three partner names on sticky notes",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the product arrive, from nothing",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"14 March 2023\"",
+       "facts": [
+        "F112"
+       ]
+      },
+      {
+       "text": "revenue counter at $0",
+       "facts": [
+        "F021"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "On 14 March 2023, the company introduced Claude, after months of work with partners such as Notion, Quora and DuckDuckGo.",
+       "facts": [
+        "F112"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Revenue until then: zero.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L06.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "The method was ready. Now it needed buyers.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "Three sizes",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "The first dollars",
+     "where": "the revenue counter on the file, a few bills under a lamp",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the first real money",
+     "recon": false,
+     "hook": false,
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The first year brought in $41 million.",
+       "facts": [
+        "F022"
+       ],
+       "keywords": [
+        "$41 million"
+       ],
+       "words": 7
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "Haiku, Sonnet, Opus",
+     "where": "three paper cut-outs of increasing size on the table",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer understands the three sizes at a glance",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"March 2024\"",
+       "facts": [
+        "F113"
+       ]
+      },
+      {
+       "text": "three cut-outs labelled Haiku, Sonnet, Opus, with arrows \"faster, cheaper\" and \"more capable\"",
+       "facts": [
+        "F113",
+        "F114"
+       ]
+      },
+      {
+       "text": "today, four classes: Mythos, Opus, Sonnet, Haiku",
+       "facts": [
+        "F116"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In March 2024 came Claude 3, in three sizes: Haiku, Sonnet and Opus, from fastest to most capable.",
+       "facts": [
+        "F113"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Customers could pick their balance of intelligence, speed and cost.",
+       "facts": [
+        "F114"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By the company's account, that launch widened who could buy it, and adoption followed.",
+       "facts": [
+        "F115"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L07.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Revenue in 2024: $386 million.",
+       "facts": [
+        "F023"
+       ],
+       "keywords": [
+        "$386 million"
+       ],
+       "words": 5
+      },
+      {
+       "id": "L07.02.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "But so far, Claude mostly talked. The next dollars would come from action.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "Hands on the computer",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "Computer use",
+     "where": "a computer screen; a cursor moves on its own",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the step from talking to doing",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"October 2024 · public beta\"",
+       "facts": [
+        "F117"
+       ]
+      },
+      {
+       "text": "the cursor clicks, a form fills itself, a label \"still experimental\"",
+       "facts": [
+        "F117",
+        "F118"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In October 2024, Anthropic put a new skill in public beta: computer use.",
+       "facts": [
+        "F117"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Claude could look at a screen, move a cursor, click and type.",
+       "facts": [
+        "F117"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "The company itself called it still experimental.",
+       "facts": [
+        "F118"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L08.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then came tools, memory, and what it calls extended thinking: the pieces that let a model work on its own.",
+       "facts": [
+        "F119"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L08.01.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "And inside the company, one engineer was already letting it type in his terminal.",
+       "facts": [
+        "F120",
+        "F122"
+       ],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "The side project",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "Boris",
+     "where": "an engineer's desk, a terminal window, headphones on the desk",
+     "who": [
+      "NARRATOR",
+      "CH22"
+     ],
+     "intent": "the viewer meets the builder through his own words, read by the narrator",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption card \"Boris Cherny, engineer at Anthropic\"",
+       "facts": [
+        "F120"
+       ]
+      },
+      {
+       "text": "CH22 silent at his desk; his quotes appear as typed lines in the terminal",
+       "facts": [
+        "F121",
+        "F122",
+        "F123"
+       ]
+      },
+      {
+       "text": "an internal chart line going straight up",
+       "facts": [
+        "F123"
+       ]
+      },
+      {
+       "text": "file card \"the first team: Boris, Sid, Ben\" (F123 and F124 merged into one card, plan S09)",
+       "facts": [
+        "F124"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "His name is Boris Cherny. He says Claude Code had no master plan.",
+       "facts": [
+        "F120"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "His first terminal tool did something odd. In his words, it would \"look at what music I was listening to and react to that\".",
+       "facts": [
+        "F121"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L09.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then, he says, \"I gave it access to the terminal and the ability to code\".",
+       "facts": [
+        "F122"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L09.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Colleagues started using it. He remembers the chart of internal users: \"it was vertical, like, for days\".",
+       "facts": [
+        "F123"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L09.01.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A small team formed around it, and the side project became a core tool inside the company.",
+       "facts": [
+        "F124",
+        "F125"
+       ],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "The stubborn bug",
+     "where": "a developer's flat at night, one desk lamp, a terminal",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "the viewer feels what developers felt the first time",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Reconstruction — illustration, fictional developer\"",
+       "facts": []
+      },
+      {
+       "text": "close-up on the developer's face when the test turns green",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L09.02.02",
+       "action": "the terminal scrolls by itself; a test turns green"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Okay. You find the bug I've been chasing all week.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "CH02",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Oh. It fixed it. And it wrote the test.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B09.03",
+     "context": "The launch and the survey",
+     "where": "the file, a launch card, then a survey chart drawn by hand",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees a side project become a business",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"February 2025 · research preview\" then \"May 2025 · launch\"",
+       "facts": [
+        "F037",
+        "F038"
+       ]
+      },
+      {
+       "text": "on screen only: 47% in the US; 18% in January 2026",
+       "facts": [
+        "F128"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In February 2025, Anthropic opened Claude Code as a research preview. The full launch came in May.",
+       "facts": [
+        "F037",
+        "F038"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L09.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By September, the company said, it was bringing in over $500 million a year in run-rate revenue.",
+       "facts": [
+        "F038"
+       ],
+       "keywords": [
+        "$500 million"
+       ],
+       "words": 17
+      },
+      {
+       "id": "L09.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In mid-2026, JetBrains surveyed about fifteen thousand developers. JetBrains sells its own AI coding tools.",
+       "facts": [
+        "F128"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L09.03.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Around 39 percent of professional developers said they used Claude Code at work.",
+       "facts": [
+        "F128"
+       ],
+       "keywords": [
+        "39 percent"
+       ],
+       "words": 13
+      },
+      {
+       "id": "L09.03.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Developers loved it. Then the money came running.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "The money follows",
+   "blocks": [
+    {
+     "id": "B10.01",
+     "context": "The rounds",
+     "where": "the file; three funding-round cards pinned one above the other, each higher",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the price of the company climb in steps",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the three round cards with their dates and valuations, the stamped amount in the corner",
+       "facts": [
+        "F040",
+        "F042",
+        "F044"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2025, revenue reached $4.6 billion.",
+       "facts": [
+        "F024"
+       ],
+       "keywords": [
+        "$4.6 billion"
+       ],
+       "words": 6
+      },
+      {
+       "id": "L10.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And private investors kept paying a higher price for the company.",
+       "facts": [
+        "F040"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L10.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "September 2025: valued at $183 billion.",
+       "facts": [
+        "F040"
+       ],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L10.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "February 2026: $380 billion.",
+       "facts": [
+        "F042"
+       ],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L10.01.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "May 2026: $965 billion.",
+       "facts": [
+        "F044"
+       ],
+       "keywords": [
+        "$965 billion"
+       ],
+       "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B10.02",
+     "context": "The desk",
+     "where": "the illustrated IPO desk at night, Lamp key; the banker at the desk, the investor on the line",
+     "who": [
+      "NARRATOR",
+      "CH11",
+      "CH03",
+      "CH31"
+     ],
+     "intent": "the viewer hears the doubt they are feeling, said out loud",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Illustration — fictional banker and investor\"",
+       "facts": []
+      },
+      {
+       "text": "close-up on the investor at \"That's a queue\"",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.02.01",
+       "speaker": "CH03",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Explain it to me. Why would anyone pay that much for a company that was sitting in a park not long ago?",
+       "facts": [],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L10.02.02",
+       "speaker": "CH11",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Because at every round, somebody paid more than the last one.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L10.02.03",
+       "speaker": "CH03",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's not a reason. That's a queue.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L10.02.04",
+       "speaker": "CH11",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then look at who's using it. And who's scared of it.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B10.03",
+     "context": "The selloff",
+     "where": "a wall of stock tickers turning red",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees that the market was scared of what Claude could replace",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"30 January 2026 · Claude Cowork plugins\"",
+       "facts": [
+        "F132"
+       ]
+      },
+      {
+       "text": "two tickers falling, Thomson Reuters and LegalZoom",
+       "facts": [
+        "F133"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In late January 2026, Anthropic released Claude Cowork plugins for legal, finance and marketing work.",
+       "facts": [
+        "F132"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L10.03.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "ABC News reported that some investors saw them as a possible replacement for widely used business software.",
+       "facts": [
+        "F132"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L10.03.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Days later, software stocks fell. Thomson Reuters and LegalZoom each lost more than 15 percent in one day.",
+       "facts": [
+        "F133"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L10.03.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "That same month, the government turned on Anthropic.",
+       "facts": [
+        "F074"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "title": "No to the Pentagon",
+   "blocks": [
+    {
+     "id": "B11.01",
+     "context": "The order",
+     "where": "a cold grey government corridor, an order on paper",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer understands the clash and hears both sides in their own words",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"February 2026\"",
+       "facts": [
+        "F074"
+       ]
+      },
+      {
+       "text": "the post on X, quoted and attributed to Pete Hegseth",
+       "facts": [
+        "F142"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L11.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By the prospectus's account, Anthropic had said publicly that its technology should not be used for mass domestic surveillance or fully autonomous weapons.",
+       "facts": [
+        "F074"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L11.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In February 2026, the President directed federal agencies to stop using Anthropic.",
+       "facts": [
+        "F074"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L11.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk. He wrote on X:",
+       "facts": [
+        "F074",
+        "F142"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L11.01.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"America's warfighters will never be held hostage by the ideological whims of Big Tech\".",
+       "facts": [
+        "F142"
+       ],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B11.02",
+     "context": "Two courts",
+     "where": "two court rulings side by side on a grey table",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees that the courts disagree",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the district court ruling and the appeals court opinion, side by side, each quoted; the majority's line: \"these restrictions have stopped Claude from performing tasks requested by government users\"",
+       "facts": [
+        "F076",
+        "F077"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L11.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Anthropic went to court.",
+       "facts": [
+        "F075"
+       ],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L11.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Judge Rita Lin found the measures were meant to make a public example of Anthropic, for its \"arrogance\" in criticising the government.",
+       "facts": [
+        "F076"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L11.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "But an appeals court in Washington, two judges to one, ruled that the supply-chain designation was proper.",
+       "facts": [
+        "F077",
+        "F082"
+       ],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    },
+    {
+     "id": "B11.03",
+     "context": "Side by side",
+     "where": "the two rulings, a stamp between them, still",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer weighs it alone for a moment",
+     "recon": false,
+     "hook": false,
+     "silence_s": 3.0,
+     "sound": [
+      "a cold room tone, no music"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B11.04",
+     "context": "Not final",
+     "where": "the rulings slide into the file",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer knows the fight is still open",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "stamp \"under appeal, not final\"",
+       "facts": [
+        "F081",
+        "F144"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L11.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Anthropic asked the full appeals court to hear the case again, and the government appealed the other ruling. Nothing is final.",
+       "facts": [
+        "F144",
+        "F081"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L11.04.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "One court said punished. Another said proper. And the stock market was only weeks away.",
+       "facts": [
+        "F073"
+       ],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "The bell, the loss and the bubble",
+   "blocks": [
+    {
+     "id": "B12.01",
+     "context": "The price",
+     "where": "the illustrated IPO desk, Lamp; then the bright big board",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the deal get bigger than planned",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "on screen only: 980 million shares; first plan 825 million at $70–78",
+       "facts": [
+        "F002",
+        "F014"
+       ]
+      },
+      {
+       "text": "the stamped amount: $81.34 billion",
+       "facts": [
+        "F003"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Demand had pushed the price above the first plan, to $83 a share.",
+       "facts": [
+        "F014",
+        "F001"
+       ],
+       "keywords": [
+        "$83"
+       ],
+       "words": 13
+      },
+      {
+       "id": "L12.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The base deal sold $81.34 billion of stock.",
+       "facts": [
+        "F003"
+       ],
+       "keywords": [
+        "$81.34 billion"
+       ],
+       "words": 8
+      },
+      {
+       "id": "L12.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote.",
+       "facts": [
+        "F006"
+       ],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B12.02",
+     "context": "The bell",
+     "where": "the big board, bright",
+     "who": [
+      "NARRATOR",
+      "CH31"
+     ],
+     "intent": "the viewer is back at the moment of the opening, now knowing the story",
+     "recon": true,
+     "hook": false,
+     "silence_s": 3.0,
+     "show": [
+      {
+       "text": "card \"Illustration\"; the frozen print of the hook comes back to life, in colour; card \"19 November 2026 · Nasdaq\"",
+       "facts": [
+        "F009"
+       ]
+      },
+      {
+       "text": "on screen only: first trade $111.50",
+       "facts": [
+        "F011"
+       ]
+      }
+     ],
+     "sound": [
+      "the bell, the crowd, then the room drops away"
+     ],
+     "lines": []
+    },
+    {
+     "id": "B12.03",
+     "context": "The loss",
+     "where": "the desk, the prospectus open at the income statement",
+     "who": [
+      "NARRATOR",
+      "CH11",
+      "CH03"
+     ],
+     "intent": "the viewer is scared by a number, then understands it",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Illustration — fictional banker and investor\"",
+       "facts": []
+      },
+      {
+       "text": "the loss as a paper tower; most of it turns out to be a reflection in a mirror",
+       "facts": [
+        "F027",
+        "F145"
+       ]
+      },
+      {
+       "text": "on screen only: operating cash flow +$6.6 billion, nine months",
+       "facts": [
+        "F031"
+       ]
+      },
+      {
+       "text": "close-up on the banker at \"lose\"",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then the number that scares people. In the first nine months of 2026, the company reported a net loss of $104.0 billion.",
+       "facts": [
+        "F027"
+       ],
+       "keywords": [
+        "$104.0 billion"
+       ],
+       "words": 22
+      },
+      {
+       "id": "L12.03.02",
+       "speaker": "CH03",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Hold on. They lost that much? In a few months?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L12.03.03",
+       "speaker": "CH11",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Read the note under it.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L12.03.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Of that loss, $94.3 billion is an accounting charge.",
+       "facts": [
+        "F145"
+       ],
+       "keywords": [
+        "$94.3 billion"
+       ],
+       "words": 9
+      },
+      {
+       "id": "L12.03.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "As the company's value rose, its convertible notes were marked up, and that counts as a loss on paper. No cash went out for it.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L12.03.06",
+       "speaker": "CH11",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "The more they're worth, the more they lose.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L12.03.07",
+       "speaker": "CH03",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the cash?",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L12.03.08",
+       "speaker": "CH11",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "For now, the business brings in more cash than it uses. For now.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B12.04",
+     "context": "After the bell",
+     "where": "a stock line drawn by hand on the file",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer sees the price wobble, then fly, and hears the warning",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the stock line drawn by hand: down below the $83 line, then up to records",
+       "facts": [
+        "F135",
+        "F136"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.04.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then the stock fell below its IPO price. Within a week, it touched $73.85.",
+       "facts": [
+        "F135"
+       ],
+       "keywords": [
+        "$73.85"
+       ],
+       "words": 14
+      },
+      {
+       "id": "L12.04.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "By early December, it was setting records above $120.",
+       "facts": [
+        "F136"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L12.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Gary Gensler, former head of the SEC, told CNN: \"It's already a bubble\".",
+       "facts": [
+        "F139"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L12.04.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the prospectus itself warns that even small drops in model performance could make customers switch to competitors.",
+       "facts": [
+        "F141"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L12.04.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So who paid the $81 billion, and what did they get?",
+       "facts": [
+        "F003"
+       ],
+       "keywords": [
+        "$81 billion"
+       ],
+       "words": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "The answer, and the bill",
+   "blocks": [
+    {
+     "id": "B13.01",
+     "context": "How",
+     "where": "the file closed, the stamped amount on its cover",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer gets the first answer, plainly",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the three questions of the hook come back, one by one, each ticked as it is answered",
+       "facts": [
+        "F003"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "How did they raise it? Public investors bought 980 million shares at the IPO price.",
+       "facts": [
+        "F002",
+        "F001"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L13.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Most of the money was new shares from the company; about $1.9 billion came from existing shareholders who sold.",
+       "facts": [
+        "F003"
+       ],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B13.02",
+     "context": "Why so fast",
+     "where": "the revenue line, the terminal print, the survey chart",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer gets the second answer",
+     "recon": false,
+     "hook": false,
+     "lines": [
+      {
+       "id": "L13.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Why so fast? By the prospectus's count, revenue went from zero in early 2023 to $17.0 billion in a single quarter of 2026.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L13.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And developers made Claude Code part of their working day.",
+       "facts": [
+        "F128"
+       ],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B13.03",
+     "context": "Who",
+     "where": "the park chairs again, now with names on cards",
+     "who": [
+      "NARRATOR",
+      "CH20",
+      "CH21",
+      "CH22",
+      "CH30"
+     ],
+     "intent": "the viewer gets the third answer: not one man",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "caption cards on the chairs: Dario Amodei, Daniela Amodei, Boris Cherny; the other co-founders as silhouettes",
+       "facts": [
+        "F105",
+        "F120"
+       ]
+      },
+      {
+       "text": "on screen only: the founders' share carries 50.1% of the general vote; a trust elects most of the board",
+       "facts": [
+        "F068",
+        "F069"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Who is behind it? Not one man. Seven co-founders, Dario and Daniela Amodei among them.",
+       "facts": [
+        "F105"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L13.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the people who built the products, starting with one engineer's side project.",
+       "facts": [
+        "F120",
+        "F124"
+       ],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B13.04",
+     "context": "What no document says",
+     "where": "the desk, the lamp low",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "the viewer is left with the honest limit of the story",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Illustration — fictional investor\"",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "What no document says is why each buyer paid $83. This video takes no view on whether that price was right.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L13.04.02",
+       "speaker": "CH03",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So I paid for the people, the product, and a promise. Ask me again next year.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B13.05",
+     "context": "The bill",
+     "where": "one Lamp cone on the dime, spinning on the file",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer leaves with the open bill",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "the dime still spinning",
+       "facts": [
+        "F033"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.05.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The bill is still open: about $900 billion of commitments, mostly for computing power, running to 2045.",
+       "facts": [
+        "F033"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L13.05.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the customers can still switch.",
+       "facts": [
+        "F141"
+       ],
+       "keywords": [],
+       "words": 6
+      }
+     ]
+    },
+    {
+     "id": "B13.06",
+     "context": "The dime",
+     "where": "the dime, still spinning, the lamp fades",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the story ends without closing the question of the price",
+     "recon": false,
+     "hook": false,
+     "silence_s": 3.0,
+     "sound": [
+      "the dime spinning, then nothing"
+     ],
+     "lines": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1646,
+  "dialogue_share": 0.147,
+  "est_duration_s": 641.75,
+  "wpm_used": 160
+ }
+}

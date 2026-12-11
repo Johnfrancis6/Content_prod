@@ -934,6 +934,54 @@
    "status": "ok",
    "decision": "D-84",
    "notes": "channel sound kit candidate (lot U5); CC0 read on the sound's own Freesound page (2026-12-08); Drive channel/sound_kit/KIT_DFL_B_ov.mp3, sha256 b6469346e2327e91…; kit approved at gate U5 (D-86): candidate B = alternate, Franco picks by ear at G3 of 002; raw clips can be matched by Content ID (sound_sources.md), disputable under CC0"
+  },
+  {
+   "id": "LIC-OV-0045",
+   "item": "002 hook: 'Crowd Cheering and Applause' by Ev-Dawg (Freesound)",
+   "kind": "sfx",
+   "source": "Freesound preview of sound 360620, found via Openverse (block B session 3)",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/Ev-Dawg/sounds/360620/",
+   "checked": "2026-12-11",
+   "status": "ok",
+   "decision": "D-84",
+   "notes": "used in the 5 s hook test HookOpen002 as system/remotion/public/hook002/crowd.wav (cheering on the IPO floor), git-ignored (re-made from the preview with ffmpeg); CC0 link read on the sound's own Freesound page 2026-12-11; not yet checked by ear; raw clips can be matched by Content ID, disputable under CC0"
+  },
+  {
+   "id": "LIC-OV-0046",
+   "item": "002 hook: 'Bell ringing loudly.wav' by Fenodyrie (Freesound)",
+   "kind": "sfx",
+   "source": "Freesound preview of sound 583950, found via Openverse (block B session 3)",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/Fenodyrie/sounds/583950/",
+   "checked": "2026-12-11",
+   "status": "ok",
+   "decision": "D-84",
+   "notes": "used in the 5 s hook test HookOpen002 as system/remotion/public/hook002/bell.wav (the bell), git-ignored (re-made from the preview with ffmpeg); CC0 link read on the sound's own Freesound page 2026-12-11; not yet checked by ear; raw clips can be matched by Content ID, disputable under CC0"
+  },
+  {
+   "id": "LIC-OV-0047",
+   "item": "002 hook: 'Camera shutter analogue film SLR 1/4 01' by cabled_mess (Freesound)",
+   "kind": "sfx",
+   "source": "Freesound preview of sound 338220, found via Openverse (block B session 3)",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/cabled_mess/sounds/338220/",
+   "checked": "2026-12-11",
+   "status": "ok",
+   "decision": "D-84",
+   "notes": "used in the 5 s hook test HookOpen002 as system/remotion/public/hook002/shutter.wav (the freeze), git-ignored (re-made from the preview with ffmpeg); CC0 link read on the sound's own Freesound page 2026-12-11; not yet checked by ear; raw clips can be matched by Content ID, disputable under CC0"
+  },
+  {
+   "id": "LIC-OV-0048",
+   "item": "002 hook: 'Marker Lines.WAV' by TubbsMedia (Freesound)",
+   "kind": "sfx",
+   "source": "Freesound preview of sound 377124, found via Openverse (block B session 3)",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "url": "https://freesound.org/people/TubbsMedia/sounds/377124/",
+   "checked": "2026-12-11",
+   "status": "ok",
+   "decision": "D-84",
+   "notes": "used in the 5 s hook test HookOpen002 as system/remotion/public/hook002/pen.wav (the callout arrow), git-ignored (re-made from the preview with ffmpeg); CC0 link read on the sound's own Freesound page 2026-12-11; not yet checked by ear; raw clips can be matched by Content ID, disputable under CC0"
   }
  ]
 }
