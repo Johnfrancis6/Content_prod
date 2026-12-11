@@ -603,12 +603,13 @@ def _voice_criteria(report):
         version = f"final voice, script v{lines.get('script_version', '?')}"
         report.logs.append(_log("VO1", round(1 - len(over) / len(ls), 3), not over, version,
                                       note=f"{len(ls) - len(over)} of {len(ls)} lines at or under {mx:.0%} WER (Whisper small.en, canonical words)",
-                                      evidence=[f"{i}: {next(l['heard'] for l in ls if l['id'] == i)!r}" for i in over] or None))
-        if all("retake" in l for l in ls):
-            re_ = [l["id"] for l in ls if l["retake"]]
-            share = round(len(re_) / len(ls), 3)
+                                      evidence=[f"{i}: {next(l.get('heard', 'no voice yet (status pending)') for l in ls if l['id'] == i)!r}" for i in over] or None))
+        vs = [l for l in ls if l.get("status") != "pending"]  # a pending line (voice waiting for its sample) has no take yet
+        if vs and all("retake" in l for l in vs):
+            re_ = [l["id"] for l in vs if l["retake"]]
+            share = round(len(re_) / len(vs), 3)
             report.logs.append(_log("VO3", share, share <= 0.10, version,
-                                          note=f"{len(re_)} of {len(ls)} lines: the first take (seed {lines.get('first_seed')}) did not pass VO1",
+                                          note=f"{len(re_)} of {len(vs)} lines: the first take (seed {lines.get('first_seed')}) did not pass VO1",
                                           evidence=re_ or None))
         tp = lines.get("throughput")
         if tp:

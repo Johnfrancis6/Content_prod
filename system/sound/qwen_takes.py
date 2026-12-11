@@ -148,7 +148,7 @@ def main():
     load_s = time.time() - t0
     prompts = {}
     refs = {k: {"ref": f.name, "ref_sha256": hashlib.sha256(f.read_bytes()).hexdigest(), "ref_text": t}
-            for k, (f, t) in voices.items()}
+            for k, (f, t) in voices.items() if not a.cast or k in {l["speaker"] for l in lines}}  # only the speakers of these lines (a cast voice may still wait for its sample)
 
     def prompt_for(speaker):
         k = speaker if a.cast else "*"

@@ -233,10 +233,19 @@ def assemble(a):
     ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", str(GAP), "-c:a", "pcm_s16le", gap)
     wm = whisper()
     by_line = {}
-    missing = [l["id"] for l in lines if l["id"] not in cands]
+    hold = dict(x.split("=") for x in a.placeholder)  # line id → seconds of silence (a voice still waiting for its sample)
+    missing = [l["id"] for l in lines if l["id"] not in cands and l["id"] not in hold]
     if missing:
         raise SystemExit(f"no checked take for {missing}")
     for l in lines:
+        if l["id"] in hold and l["id"] not in cands:  # placeholder: silence in the timeline, status pending, re-assemble once voiced
+            level = out / "lines" / f"{l['id']}.wav"
+            ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", hold[l["id"]], "-c:a", "pcm_s16le", level)
+            by_line[l["id"]] = {"id": l["id"], "speaker": l["speaker"], "tone": l.get("tone"), "text": l["text"],
+                                "spoken": spoken(l["text"], lex), "file": f"audio/lines/{l['id']}.wav",
+                                "duration_s": round(dur(level), 3), "status": "pending", "_kws": []}
+            print(l["id"], "placeholder", hold[l["id"]], "s", flush=True)
+            continue
         tk = best(cands[l["id"]])
         first = [t for t in cands[l["id"]] if t["seed"] == first_seed]
         retake = not (first and first[0]["wer"] <= VO1_MAX)  # VO3: the first take (first seed) did not pass VO1
@@ -325,9 +334,9 @@ def assemble(a):
          "loudness": f"each block {TARGET} LUFS integrated (ffmpeg ebur128), peak-limited at -1 dBFS", "gap_s": GAP,
          "running_time_s": running, "words": words, "wpm_with_gaps_and_silences": round(words / running * 60, 1),
          "blocks": blocks}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    res = {"running_time_s": running, "lines": len(ld), "vo1_lines_ok": sum(r["wer"] <= VO1_MAX for r in ld),
+    res = {"running_time_s": running, "lines": len(ld), "vo1_lines_ok": sum(r.get("wer", 1) <= VO1_MAX for r in ld),
            "vo2_blocks_ok": sum(abs(b["lufs"] - TARGET) <= 1 for b in blocks if b.get("lufs") is not None),
-           "vo2_blocks": sum(b.get("lufs") is not None for b in blocks), "vo3_retakes": sum(r["retake"] for r in ld),
+           "vo2_blocks": sum(b.get("lufs") is not None for b in blocks), "vo3_retakes": sum(r.get("retake", False) for r in ld),
            "check": [r["id"] for r in ld if r["status"] != "ok"]}
     (out / "assemble.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print(json.dumps(res, indent=1))
@@ -343,6 +352,7 @@ def main():
     ap.add_argument("--lexicon", default="channel/lexicon.tsv")
     ap.add_argument("--out")
     ap.add_argument("--generated", action="append", default=[], help="folders of takes made for this voice (VO5 throughput)")
+    ap.add_argument("--placeholder", action="append", default=[], help="LINE=SECONDS: silence for a line whose voice waits for its sample (status pending)")
     ap.add_argument("--first-seed", type=int, default=1235, help="the seed of the first take (VO3 counts lines it did not settle)")
     a = ap.parse_args()
     check(a) if a.cmd == "check" else assemble(a)
