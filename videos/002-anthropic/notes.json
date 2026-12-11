@@ -1857,7 +1857,9 @@
   "problem": "The drawn curves look like data. The quarterly revenue line at 11:24–11:36 is a straight line from '$0 · early 2023' to '$17.0 billion · Q3 2026', with nothing between. The internal-users chart at 6:00 and the stock line at 10:45 carry their 'not a published chart' and 'only the marked points are documented' labels in type too small to read at viewing size.",
   "effect": "The viewer takes the straight line as steady, linear growth, whereas the figures said earlier ($41 million, $386 million, $4.6 billion) describe a sharply accelerating curve. The sketches may also be taken for real published charts.",
   "suspected_cause": "Two endpoints are joined directly, without the yearly points already in the script, and the caveat labels are sized like footnotes.",
-  "status": "open"
+  "status": "refused",
+  "reason": "The revenue line joins the only two documented points (F027 early 2023 $0, F145 Q3 2026 $17.0bn); drawing points in between would invent data. The chart titles ('his memory, not a published chart', 'sketch: only the marked points are documented') are 34 px on the 1080p frame, readable at full size; the review read them on reduced stills. Franco can ask for bigger labels at G2.",
+  "closed_by": "A3"
  },
  {
   "id": "N0161",
@@ -1869,7 +1871,9 @@
   "problem": "Figures and claims appear on screen without being said. At 5:15: 'today: Mythos · Opus · Sonnet · Haiku', where Mythos is never mentioned. At 6:54–7:00: 'Jan 2026: 18%' and 'US: 47%' beside the spoken 39%. At 11:45–11:50: 'founders' share: 50.1% of the general vote · a trust elects most of the board'. At 10:42: '+$6.6bn' cash from operations.",
   "effect": "The ear and the eye compete. The 50.1% control card is the only concrete answer to 'who is behind it?', and it is on screen for about 5 s and never voiced, so most viewers miss it. 'Mythos' raises a question the video never answers.",
   "suspected_cause": "The show lists carry facts that the locked lines do not voice. The control structure sits in the picture layer only.",
-  "status": "open"
+  "status": "refused",
+  "reason": "Each of these is an on-screen-only item in the G1-approved script v14 (B07.02 show: Mythos, Opus, Sonnet, Haiku [F116]; B09.04 show: 47 % US, 18 % Jan 2026 [F128]; B12.03 show: +$6.6bn cash from operations [F031]; B13.03 show: 50.1 % of the general vote, trust elects most of the board [F068][F069]). All are sourced; the script is locked (G1).",
+  "closed_by": "A2"
  },
  {
   "id": "N0162",
@@ -1893,7 +1897,9 @@
   "problem": "The card 'This story stops on 8 December 2026' appears for 2 s in the 2021 park, pinned to a chair, with no voice line.",
   "effect": "In the middle of the founding story, the viewer sees a 2026 date on the park chairs and may read it as an event of that scene. Most will not have time to read it at all.",
   "suspected_cause": "The cut-off notice is placed inside the S05 chronology and its set, rather than where the timeline jumps to the present.",
-  "status": "open"
+  "status": "refused",
+  "reason": "The card is scripted (B05.06 show, F138; D-84 Q5: the story stops after the first bet) and approved at G1; the 2 s silence is the script's 'silence: 2.0'. Shown to Franco at G2 among the choices.",
+  "closed_by": "A3"
  },
  {
   "id": "N0164",
@@ -1905,7 +1911,9 @@
   "problem": "The hook montage shows five prints and two interview stills in about 7 s, at about a quarter of the frame. Their labels ('Claude Code', 'the Pentagon fight', the interview captions) are too small to read, and the Boris Cherny still is never clearly visible. By 0:12 the frame is already black, with an empty bubble, while 'would grow this fast?' is still being spoken.",
   "effect": "The hook's promise montage reads as a pile of generic papers instead of five teased stories. The 'grow this fast' question, which S13 later presents as one of the questions, has no picture.",
   "suspected_cause": "Seven items are packed into one table-top shot of fixed scale, and the black card of B01.05 comes in before B01.04's line ends.",
-  "status": "open"
+  "status": "refused",
+  "reason": "The black frame at 0:12 does not occur in v2 (frames at 12.0, 12.5, 12.8 and 13.2 s show the prints and the full bubble 'Who could have guessed that a company this young would grow this fast?'). The montage's size and pace belong to the hook, which is Franco's (D-84 Q4): shown to him at G2, not changed alone.",
+  "closed_by": "A3"
  },
  {
   "id": "N0165",
