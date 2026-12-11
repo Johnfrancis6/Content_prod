@@ -56,7 +56,7 @@
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH20); Franco validates it at G1 before animation.",
-    "outfit": "Mark: dark curly hair, a tall rounded mass + round-rimmed glasses (light resemblance from public photos, no caricature, D-50; traits to check on 2-3 dated photos before drawing). Adult (S04 on): plain mid-blue sweater or open-collar shirt, no tie. Student (S03, Princeton 2006): same hair, thinner, grey hoodie, backpack. Boy/teen (S02): smaller, same curls, striped tee, a physics book. Always with his caption card.",
+    "outfit": "Mark: dark curly hair, a tall rounded mass + round-rimmed glasses (light resemblance from public photos, no caricature, D-50; traits to check on 2-3 dated photos before drawing). Adult (S04 on): plain mid-blue sweater or open-collar shirt, no tie. Student (S03, Princeton 2006): same hair, thinner, grey hoodie, backpack. Boy/teen (S02): smaller, same curls, striped tee, a physics book. Always with his caption card. · Hair: curly and brown (#6b4528), Franco 2026-12-11 (N0149).",
     "status": "proposed",
     "poses": [
      "idle",
@@ -483,7 +483,7 @@
    "id": "CH41",
    "label": "the colleague at the party",
    "story": {
-    "archetype": "cheerful colleague at an office party in Franco's scene FS2 (fictional; no real person is shown or implied, D-48); raises his glass",
+    "archetype": "cheerful colleague at an office party in Franco's scene FS2 (fictional; no real person is shown or implied, D-48); raises his glass to the room (N0149)",
     "temperament": "upbeat, sure of himself",
     "real_person": false,
     "tier": "tertiary",
@@ -621,7 +621,7 @@
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH44); Franco validates it at G1 before animation.",
-    "outfit": "woman in her 40s, short red hair, brown cardigan (not green: Daniela wears the deep-green coat), clipboard; her robots: small rounded drawn robots with a simple drawn Claude mark on the chest (identification only, D-55)",
+    "outfit": "woman in her 40s, short red hair, brown cardigan (not green: Daniela wears the deep-green coat), clipboard; her robots: small rounded drawn robots unbranded, no mark (Franco, N0149)",
     "status": "proposed",
     "sheet": "03_cast/sheets/CH44_sheet.png",
     "component": "system/remotion/src/cast/anthropic002.ts",

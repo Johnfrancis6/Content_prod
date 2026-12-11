@@ -1461,7 +1461,10 @@
   "problem": "The fictional colleague speaks to Dario ('Come on. This is the opportunity of a lifetime.') while Dario stands apart with his glass untouched; cast.json says CH41 'replaces Sam Altman'. The intent line is 'a man out of step with the celebration'. Nothing in the facts documents a party, someone urging him to stay, or his mood.",
   "effect": "Just before the narrator says 'Why they left depends on who tells it', the viewer has already been shown one answer: the principled man who would not drink to the opportunity. That is the founders' account told as fact (F065), and it weakens the WSJ's power-and-credit account (F104). Some viewers will also take the colleague for Altman.",
   "suspected_cause": "The acted line is aimed at a real person, which the script header itself rules out ('never answer a real person'). The scene also turns an undocumented inner state (an untouched glass, apartness) into the picture of a real person's motive.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "Franco's pick N0149 applied",
+  "evidence": "script.md v5"
  },
  {
   "id": "N0134",
@@ -1515,7 +1518,10 @@
   "problem": "A boss directs a row of robots, each wearing the drawn Claude mark, doing a company's jobs (code, customers, market reports), with a cheerful 'Who's on the invoices today?'. The card says 'a picture, not how Claude works'.",
   "effect": "Right after B10.02 ('look at who's using it'), with the brand mark on every worker, the shot reads as a product ad and as proof that firms are replacing staff with Claude. The card's disclaimer is not heard, and the narration gives no counterweight.",
   "suspected_cause": "D-55 allows a drawn logo to identify the company, but here the mark sits on the product doing the work in a fictional customer's office, which suggests use and endorsement rather than identification.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "Franco's pick N0149 applied",
+  "evidence": "script.md v5"
  },
  {
   "id": "N0138",
@@ -1681,5 +1687,20 @@
   "resolution": "script: 'Run-rate is the company's own measure: it takes revenue from a recent stretch…'",
   "evidence": "script.md v5 + facts.json v6 counter_check, block B s6",
   "closed_by": "A1"
+ },
+ {
+  "id": "N0149",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "cast looks; B05.01 (FS2); B10.03 (FS4)",
+  "severity": "minor",
+  "problem": "Franco: 'ok for the looks, toast the room, unbranded robots. But you must change Dario hair it must be brunt' (his text as written; 'brunt' read as brown, French 'brun').",
+  "effect": "Looks of CH20-CH22, CH41, CH43, CH44 approved (sheets still validated at G1); FS2: CH41 toasts the room, Dario apart (N0133); FS4 robots unbranded (N0137); CH20 hair brown #6b4528, sheet re-rendered.",
+  "suspected_cause": "Answer to the session 6 questions.",
+  "status": "closed",
+  "resolution": "applied in script v5 and cast.json; CH20 sheet re-rendered",
+  "closed_by": "A2",
+  "evidence": "script.md B05.01, B10.03; 03_cast/sheets/CH20_sheet.png"
  }
 ]

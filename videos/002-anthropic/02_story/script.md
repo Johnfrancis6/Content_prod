@@ -236,16 +236,16 @@ NARRATOR (tension, relaunch): He had led the project that used most of the build
 
 ## S05 · They walk out
 ### B05.01 · The party (Franco's scene FS2)
-> where: an office party at night (generic, no logo), glasses raised; Dario apart, his glass untouched
+> where: an office party at night (generic, no logo), glasses raised to the room; Dario stands apart
 > who: NARRATOR, CH20, CH41, CH31
-> intent: the viewer feels a man out of step with the celebration around him
+> intent: the viewer sees a big company celebrating, and one man a little apart from it
 > recon: yes
 > hook: no
 > show: card "Illustration — fictional colleague"
-> show: Dario silent; his glass stays full
-> beat L05.01.01: the colleague walks away; Dario looks at his full glass
+> show: Dario silent, at the edge of the room
+> beat L05.01.01: the room cheers; Dario looks on from the edge
 
-CH41 (calm): Come on. This is the opportunity of a lifetime.
+CH41 (calm): To all of us! This is the opportunity of a lifetime.
 
 ### B05.02 · December 2020
 > where: an office corridor at dusk; a handful of people with boxes walk out together
@@ -512,7 +512,7 @@ CH11 (tension): Then look at who's using it. And who's scared of it.
 > recon: yes
 > hook: no
 > show: card "Illustration — a picture, not how Claude works"
-> show: the boss directs a row of small drawn robots, each with a simple drawn Claude mark used only to identify it: some write code, some answer customers, one reads market reports
+> show: the boss directs a row of small drawn robots, unbranded (no mark, no logo): some write code, some answer customers, one reads market reports
 > beat L10.03.01: three robots raise a hand at once
 
 CH44 (question): Right. Who's on the invoices today?
