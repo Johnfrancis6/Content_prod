@@ -1387,5 +1387,20 @@
   "resolution": "recorded; drafts waiting for Franco's OK",
   "closed_by": "A2",
   "evidence": "franco_scenes.md, 2026-12-11 section"
+ },
+ {
+  "id": "N0129",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "script length (D-37, T2r)",
+  "severity": "minor",
+  "problem": "Franco, answering the ≈ 30 s cut proposal for his added scenes: 'even througth the video will tend to 17min' (his text as written).",
+  "effect": "For 002: no cut to make room for FS1-FS5 and the lean years; running time may exceed D-37's 10–12 min (up to ≈ 17 min). T2r (600–720 s) will fail and goes to Franco at G1 as his choice. Whether this changes D-37 for the channel is not ruled (asked).",
+  "suspected_cause": "Franco wants his scenes in full.",
+  "status": "closed",
+  "resolution": "recorded as a per-video pick for 002; D-37 unchanged until Franco rules",
+  "closed_by": "A2",
+  "evidence": "notes.json N0129"
  }
 ]
