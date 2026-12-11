@@ -71,7 +71,7 @@ A4 Sound: voice briefs (stage 04), ear proposals, table read, final voice (Qwen3
 
 ## Checks
 - Stage 04: CA1 (completeness, blocking at G1), CA5 (real people, blocking); blind A/B of new voices is a casting step (ex CA3).
-- Stage 06: T2r (running time 600–720 s, measured on the table read).
+- Stage 06: T2r (running time 600–1020 s, D-88, measured on the table read).
 - Stage 09: SO1, SO4 blocking (`--gate 09`).
 
 ## Lessons from 001-nvidia (2026-12-05)

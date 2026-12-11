@@ -6,7 +6,7 @@ Tags: **[decided]** by Franco · **[starting point]** kept and adjusted over tim
 ## 1. Mission
 - **[decided D-37]** Documented stories of **what companies live through**: their failures, their successes and their financial growth. The channel is not limited to money flows; most stories are not told mainly through cash.
 - **[decided D-38]** Each video has **its own central question**, chosen in the plan. "Who paid?" belongs to the channel name only; it is not a tagline in the content.
-- **[decided]** 10–12 min, 16:9, English. No Shorts for now.
+- **[decided]** 10–17 min (D-88, 2026-12-11: take the time to explain), 16:9, English. No Shorts for now.
 - **[starting point]** Promise: "you will understand what this company really went through, and it will be true, with documents to prove it".
 - **[starting point]** Audience: curious English speakers with no finance training. Every technical term is explained the first time it appears.
 
@@ -96,7 +96,7 @@ Why: YouTube judges the whole channel, and content that is "interchangeable from
 - **The dime is the channel's sonic signature**: the dime spin / dime fall marks the bets and the resolution of the central question (it replaces the "falling coin" starting point); nothing else uses that sound.
 - **Spotting by dramatic moment** (at the spotting session): 1–3 spot effects per scene, on the moments that carry the story (a door, a stamp, a cup set down in silence), never a sound on every gesture.
 - **Ambience in every scene** (room tone or atmos, from the kit); a bed removed at a note is replaced in the same round, never left empty.
-- **Music by scene turn**: 6–8 cues for a 10–12 min video; a cue starts, stops or swells on a turn of the story (a bet, a verdict, a reveal), never as one bed under the whole video; it stops or swells at verdicts.
+- **Music by scene turn**: 6–8 cues for a 10–12 min video (about one more per extra 2–3 min); a cue starts, stops or swells on a turn of the story (a bet, a verdict, a reveal), never as one bed under the whole video; it stops or swells at verdicts.
 - **[decided D-86, replaces D-73 as a system rule]** **≤ 3 sounds at once** (spot effects, ambience and music counted together, the voice apart); D-73's "3 SFX types" stays 001's own choice.
 - **2–4 voice-free moments ≥ 3 s** per video (with D-40 and D-53 below): ambience and the picture carry them.
 - **[decided D-33]** A shortlist of 3–5 tracks is allowed from the story lock (V1/G1); placement and mixing come after picture lock.

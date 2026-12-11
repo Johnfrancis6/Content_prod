@@ -1396,7 +1396,7 @@
   "target": "script length (D-37, T2r)",
   "severity": "minor",
   "problem": "Franco, answering the ≈ 30 s cut proposal for his added scenes: 'even througth the video will tend to 17min' (his text as written).",
-  "effect": "For 002: no cut to make room for FS1-FS5 and the lean years; running time may exceed D-37's 10–12 min (up to ≈ 17 min). T2r (600–720 s) will fail and goes to Franco at G1 as his choice. Whether this changes D-37 for the channel is not ruled (asked).",
+  "effect": "For 002: no cut to make room for FS1-FS5 and the lean years; running time may exceed D-37's 10–12 min (up to ≈ 17 min). T2r (600–720 s) will fail and goes to Franco at G1 as his choice. Whether this changes D-37 for the channel is not ruled (asked). UPDATE 2026-12-11: Franco made it a channel rule: D-88, 10–17 min for every video (T2r 600–1020 s, P1 RUNTIME_S).",
   "suspected_cause": "Franco wants his scenes in full.",
   "status": "closed",
   "resolution": "recorded as a per-video pick for 002; D-37 unchanged until Franco rules",
@@ -1417,5 +1417,20 @@
   "resolution": "recorded; applied in script v5 (next session)",
   "closed_by": "A2",
   "evidence": "notes.json N0130"
+ },
+ {
+  "id": "N0131",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/franco_scenes.md FS2, FS2b, FS4",
+  "severity": "minor",
+  "problem": "Franco: 'yes I approve the 3 changes' — FS2 with a fictional colleague instead of Sam Altman; the lean years told only from sourced facts (F021, F058, F053; 'burnt cash' and 'discouraged employees' only if A1 finds a source, else shown as mood, never said); FS4 robot reads market reports instead of investing.",
+  "effect": "A2 writes FS1–FS5 and FS2b into script v5 as drafted.",
+  "suspected_cause": "Answer to the session 5 question.",
+  "status": "closed",
+  "resolution": "approved; applied in script v5 (next session)",
+  "closed_by": "A2",
+  "evidence": "notes.json N0131"
  }
 ]

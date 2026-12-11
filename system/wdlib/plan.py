@@ -2,7 +2,7 @@
 
 Standard library only. Contract: formats.md > plan.md. The criteria (stage card 03, Evaluation):
 - P1 structure: the 4 headings; every section line names its relaunch and its estimated time; times run from 0:00
-  without gaps; no section longer than MAX_GAP_S (a relaunch at least every 90 s, bible §4); total 10–12 min.
+  without gaps; no section longer than MAX_GAP_S (a relaunch at least every 90 s, bible §4); total 10–17 min (D-88).
 - P2 variety: fingerprint fields of the plan that differ from each of the last 4 videos (information only, D-13).
 - P4 Braintrust round 1: notes of stage braintrust_1 written as problem → effect → suspected cause.
 - P5 colour script: every section of the plan has a colour entry (mood, key, accent, light: the schema checks fields).
@@ -16,7 +16,7 @@ import re
 HEADINGS = ["## Promise", "## Shape", "## Sections", "## Art direction"]
 FINGERPRINT_FIELDS = ["hook", "device", "pov", "ending", "palette", "music_main", "thumbnail_pattern", "title_form"]
 MAX_GAP_S = 90          # bible §4: one relaunch every 60–90 s; a shorter gap (hook, ending) is allowed
-RUNTIME_S = (600, 720)  # bible §1: 10–12 min
+RUNTIME_S = (600, 1020)  # bible §1: 10–17 min (D-88)
 RE_SECTION = re.compile(r"^- (S[0-9]{2})\s*·\s*(.+?)\s*(?:\[(\d+):(\d{2})\s*[–-]\s*(\d+):(\d{2})\])?\s*—\s*relaunch:\s*(.*)$")
 RE_FACT = re.compile(r"\bF[0-9]{3}\b")
 RE_CUTOFF = re.compile(r"^- [Cc]ut-off:\s*([0-9]{4}(?:-[0-9]{2}(?:-[0-9]{2})?)?)")

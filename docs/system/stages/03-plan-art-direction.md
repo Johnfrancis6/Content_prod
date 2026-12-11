@@ -30,7 +30,7 @@ Choose how this story will be told and shown, **in this order**:
 ## Evaluation (evaluation v2, D-84 Q2)
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
-| P1 | Plan lint: the 4 headings; every section names its relaunch and its estimated time; times run from 0:00 without gaps; no section longer than 90 s; planned runtime 10–12 min; every line holding a figure or date cites an `F` id, none dated after the cut-off (D-46; includes ex P6) | 100 % | lint (`wdlib/plan.py`), non-blocking |
+| P1 | Plan lint: the 4 headings; every section names its relaunch and its estimated time; times run from 0:00 without gaps; no section longer than 90 s; planned runtime 10–17 min (D-88); every line holding a figure or date cites an `F` id, none dated after the cut-off (D-46; includes ex P6) | 100 % | lint (`wdlib/plan.py`), non-blocking |
 | P2 | Variety: fields of the planned fingerprint (`### Planned fingerprint`) that differ from each of the last 4 videos; value = the smallest count | ≥ 3 of 8 (information only, D-13) | lint vs `fingerprints.jsonl` (recorded, never pass/fail) |
 | P8 | Promise first (D-84 Q1): the Promise section opens with one promise sentence (≤ 30 words, alone on its line), then `- Title idea:`, `- Thumbnail idea:` and `- First 5 s:` | 100 % | lint (`wdlib/plan.py` p8), non-blocking; pass/fail from 002 |
 | P5 | Colour script: sections of the plan (then of the script) with a colour entry (mood, key colour, accent, light) | 100 % | lint (schema + coverage), non-blocking |

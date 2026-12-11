@@ -26,7 +26,7 @@ Defaults the intentions start from (D-83 list; Franco may override): contrast an
 ## Tools
 The `script.md` → `script.json` converter, and the automatic fact check (`wd-validate`). Both run on every version.
 - `wd-validate video` computes S2–S5 from `script.json` (`system/wdlib/script_eval.py`), at the rate basis A4 sets in `system/config/script_rules.json` (D-52, D-56; 160 wpm chosen by Franco by ear on 2026-12-05, measured with 0.5 s between lines; was 190 speech only).
-- A4 measures the rate on the voice samples and on Qwen (transcription to confirm the text, then words ÷ seconds) before A2 writes; A2 writes to the word budget that gives 10–12 min at that rate.
+- A4 measures the rate on the voice samples and on Qwen (transcription to confirm the text, then words ÷ seconds) before A2 writes; A2 writes to the word budget that gives 10–17 min (D-88) at that rate.
 
 ## Prohibited
 - A number, name or date without `[Fnnn]`.

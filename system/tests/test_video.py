@@ -194,7 +194,7 @@ class ReelCriteriaTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             folder = valid_video(tmp)
             tr = json.loads((folder / "04_audio/table_read.json").read_text())
-            tr["running_time_s"] = 760.0
+            tr["running_time_s"] = 1060.0  # above 17 min (D-88)
             write(folder, "04_audio/table_read.json", tr)
             _, r = self.results(folder)
             self.assertFalse(r["T2r"]["pass"])
