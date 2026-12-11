@@ -1,4 +1,25 @@
-# HANDOVER · 002-anthropic · block C session 6: script v15 locked (Franco OK), voice next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 7: voice v15 done (Boris pending), re-direction next · 2026-12-11
+
+## UPDATE 2026-12-11, block C session 7 (overrides everything below)
+**Done (evidence):**
+- **Voice v15** (stage 07): 32 new lines × seeds 1235/1236 (`qwen_takes.py --spoken-numbers`, 64 takes, 6.45× real time); checked (`final_voice.py check`): all 32 at ≤ 3 % WER on at least one seed except two spelling-only flags (L02.01.01 'Amadei', L11.02.03 'criticizing', like v14's known ones). Assembled with every seed folder: **running time 758.1 s (12:38)**, 160 lines, VO1 145/160 (the 15: 12 spellings + 3 pending), VO2 47/47 (−16.5…−16.0 LUFS), VO3 19/157. The 125 kept lines use the very same takes as v14 (checked: 0 changed). Commits 8c3f0eb, 641f8ef, 282c36e.
+- **CH22 Boris: no sample** (Drive `videos/002-anthropic/inbox/` empty, no CH22 file anywhere on Drive, checked 17:44). L09.01.03/.04/.06 are **2.5 s silences**, `status: "pending"` in lines.json (`assemble --placeholder LINE=SECONDS`).
+- **Dialogue share measured by time (D-19)**: characters' lines 147.8 s of 758.1 s running time = **19.5 %** (22.6 % of speech time; 7.5 s of it are the placeholders). Under 25 %: no cut to propose. S2 now uses the measured voice when its script version matches (`script_eval.s2`, card 05 row updated): pass.
+- Drive: v14 voice moved to `audio/v14/` (lines, blocks, voice.wav/.mp3; drive ids kept, media.json paths updated); v15 lines/, blocks/, voice.wav/.mp3 and takes `lines/takes/v15_s1235|v15_s1236` uploaded; media.json +285 (sha256 checked against Drive: 490/490 match).
+- Tool fixes: `qwen_takes.py` hashes only the speakers of the chosen lines; `final_voice.py` matches old takes by speaker + spoken text (lines renumbered in v15), `--placeholder`; VO logs skip pending lines.
+- Data on the v15 voice: `src/anim/voice_002-anthropic.json` (make_anim_data `--final`, 22,742 frames), `src/reel/reel_002-anthropic.json` (make_reel_data `--video videos/002-anthropic --timeline` built from `final_timing()` with source "measured (final voice, 04_audio/blocks.json)": 55 blocks, 160 lines, 758.1 s, scriptVersion 15). **`05_production/shots.json` is still the v14 direction** (735.4 s, old block ids): A3 rebuilds it.
+
+**Next session (block C session 8), in order:**
+1. Container: `npm ci` in system/remotion; `pip install jsonschema`; rclone v1.76.0 zip; pull `wddrive:videos/002-anthropic/audio/voice.wav` (sha256 in media.json) → `system/remotion/public/reel/voice_002.wav`; `mkdir -p system/remotion/out`.
+2. If Franco has put `CH22_sample.mp3` in Drive `videos/002-anthropic/inbox/`: move to `cast/`, sha256 → media.json, licence LIC-EL-… in `channel/licences.json`, transcribe it, measure F0, CH22 voice `locked` in cast.json (check `sample_text` = what he recorded); Qwen3-TTS setup of block C s1 (sox 1.4.1 first); generate L09.01.03/.04/.06 (seeds 1235/1236), check, re-assemble with every seed folder incl. `v15_s1235/6` (no `--placeholder`), Drive + media.json, then rerun make_anim_data `--final` and make_reel_data as above.
+3. **A3 (N0174)**: re-direct each block at its `where` (v15 places) in `direction/002-anthropic/*.py` on the v15 timing; pages ≤ 30 % of the running time; cards: AP credit + inner quote marks (N0170/N0176), Reconstruction card for Boris (B09.01), no 28-day formula next to the 2025 run-rate figure (N0177); fix PI1 (B10.04b typed '15 %' → a fact id) and PI3 (≥ 3 silence moments); check_reel green; render v3 (540p by segments), Drive `storyreel/v3` + media.json, storyreel.json; close N0173/N0174 with measures; Braintrust/clearance subagents if the cut changed a lot; `views/G2_review.md` v3; state `G2_pending`.
+
+**Open questions for Franco:** the CH22 (Boris) voice sample: `CH22_sample.mp3` in Drive `videos/002-anthropic/inbox/`, reading CH22's `sample_text` (brief: `03_cast/voice_briefs.md` > CH22). Without it, the animatic v3 can still be made with the 3 silences, but G2 needs his voice.
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 8 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 7). Talk to Franco in English." Opened automatically (D-89).
+
+---
+
 
 ## UPDATE 2026-12-11, block C session 6 (overrides everything below)
 **Done (evidence):**
