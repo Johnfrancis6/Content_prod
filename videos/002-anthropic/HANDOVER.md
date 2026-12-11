@@ -14,7 +14,7 @@ Franco gave a 16-section, biography-led outline (note **N0081**, franco_pick, hi
    - "everyone talks about it on YouTube/TikTok", "everyone wants their Claude", "companies cut their costs": only with sources, attributed;
    - the father's death and regret: only Dario's own public words, with care (a real family's grief).
    16 sections in 10–12 min ≈ 40 s each: merge where the facts are thin.
-4. Questions for Franco before plan v3 is final (ask in the next session): (a) keep the IPO money thread (rounds, the desk, the $104bn loss) and the Pentagon chapter, which his outline does not mention? (b) does the central question become "why did such a small company grow so fast, and who is behind it?" instead of "how did they raise $81bn"?
+4. **Answered by Franco (N0083)**: keep the funding rounds, the Pentagon chapter and the 'loss' scene inside his outline; central question = "How did they raise $81 billion? Why did such a small company grow so fast, and who is behind it?" (update `facts.json` > `central_question` at facts v4).
 5. Then the hook workshop again (Franco's two questions inside), script, G1.
 
 ## Done (block B session 1)

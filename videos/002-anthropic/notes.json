@@ -688,5 +688,20 @@
   "effect": "Without these facts plan v3 cannot follow Franco's outline: every figure, name, date and quote needs an F id (bible §8).",
   "suspected_cause": "Block A searched the IPO first; the dossier lists Dario's family story as searched but not found. Fix: stage 01 research for new facts + stage 02 independent fact-check, then facts v4 locked.",
   "status": "open"
+ },
+ {
+  "id": "N0083",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "plan.md",
+  "severity": "minor",
+  "problem": "Franco (2026-12-11, chat), answering the two questions of N0081: '1. add theirs scene, 2 \"How did they raise $81 billion?\" Why did such a small company grow so fast, and who is behind it?'",
+  "effect": "(1) Plan v3 keeps the funding rounds, the Pentagon chapter and the prospectus 'loss' scene, added to his biography-led outline. (2) Central question: 'How did they raise $81 billion? Why did such a small company grow so fast, and who is behind it?' (all three asked; facts.json > central_question to update at facts v4).",
+  "suspected_cause": "Franco's direction as showrunner.",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "recorded 2026-12-11; applied in plan v3 (next session)",
+  "resolution": "Recorded; HANDOVER.md step 4 answered."
  }
 ]
