@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 4,
+ "version": 6,
  "locked": false,
  "sections": [
   {
@@ -444,10 +444,58 @@
     },
     {
      "id": "B02.03",
-     "context": "Math and physics",
+     "context": "The kid at the board (Franco's scene FS1)",
+     "where": "a school entrance in the 1990s, then a classroom (generic, not his real school)",
+     "who": [
+      "NARRATOR",
+      "CH20",
+      "CH40",
+      "CH31"
+     ],
+     "intent": "the viewer sees a kid whose mind lives in equations",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Illustration\"",
+       "facts": []
+      },
+      {
+       "text": "the boy with his bag stops at the school door while other pupils walk in; later his hand goes up; then he writes an equation on the board and the teacher looks at it twice; his question stays silent (no invented words for a real person, D-48)",
+       "facts": [
+        "F087"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L02.03.01",
+       "action": "the teacher looks at the board a second time"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "As a teenager, he cared almost only about math and physics.",
+       "facts": [
+        "F087"
+       ],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B02.04",
+     "context": "The boom outside the window",
      "where": "a teenager's desk covered in physics problems; through the window, a city busy with the dot-com boom",
      "who": [
-      "NARRATOR"
+      "NARRATOR",
+      "CH20"
      ],
      "intent": "the viewer sees a kid who looks at equations, not at money",
      "recon": false,
@@ -469,20 +517,7 @@
      ],
      "lines": [
       {
-       "id": "L02.03.01",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "As a teenager, he cared almost only about math and physics.",
-       "facts": [
-        "F087"
-       ],
-       "keywords": [],
-       "words": 11
-      },
-      {
-       "id": "L02.03.02",
+       "id": "L02.04.01",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -495,7 +530,7 @@
        "words": 12
       },
       {
-       "id": "L02.03.03",
+       "id": "L02.04.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -509,7 +544,7 @@
        "words": 12
       },
       {
-       "id": "L02.03.04",
+       "id": "L02.04.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -947,6 +982,49 @@
    "blocks": [
     {
      "id": "B05.01",
+     "context": "The party (Franco's scene FS2)",
+     "where": "an office party at night (generic, no logo), glasses raised; Dario apart, his glass untouched",
+     "who": [
+      "NARRATOR",
+      "CH20",
+      "CH41",
+      "CH31"
+     ],
+     "intent": "the viewer feels a man out of step with the celebration around him",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Illustration — fictional colleague\"",
+       "facts": []
+      },
+      {
+       "text": "Dario silent; his glass stays full",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L05.01.01",
+       "action": "the colleague walks away; Dario looks at his full glass"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "CH41",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Come on. This is the opportunity of a lifetime.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
      "context": "December 2020",
      "where": "an office corridor at dusk; a handful of people with boxes walk out together",
      "who": [
@@ -977,17 +1055,23 @@
        "facts": [
         "F103"
        ]
+      },
+      {
+       "text": "a box on his desk; one by one, others pick up their things and follow",
+       "facts": [
+        "F102"
+       ]
       }
      ],
      "beats": [
       {
-       "line": "L05.01.01",
+       "line": "L05.02.01",
        "action": "CH20 and CH21 walk out, silent"
       }
      ],
      "lines": [
       {
-       "id": "L05.01.01",
+       "id": "L05.02.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1000,7 +1084,7 @@
        "words": 7
       },
       {
-       "id": "L05.01.02",
+       "id": "L05.02.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1013,7 +1097,7 @@
        "words": 15
       },
       {
-       "id": "L05.01.03",
+       "id": "L05.02.03",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1029,7 +1113,7 @@
      ]
     },
     {
-     "id": "B05.02",
+     "id": "B05.03",
      "context": "The founders' account",
      "where": "the same corridor, empty now",
      "who": [
@@ -1049,7 +1133,7 @@
      ],
      "lines": [
       {
-       "id": "L05.02.01",
+       "id": "L05.03.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1062,7 +1146,7 @@
        "words": 17
       },
       {
-       "id": "L05.02.02",
+       "id": "L05.03.02",
        "speaker": "CH20",
        "tone": "calm",
        "thought": false,
@@ -1077,7 +1161,7 @@
      ]
     },
     {
-     "id": "B05.03",
+     "id": "B05.04",
      "context": "The Journal's account",
      "where": "a newspaper page on the table",
      "who": [
@@ -1096,7 +1180,7 @@
      ],
      "lines": [
       {
-       "id": "L05.03.01",
+       "id": "L05.04.01",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1111,7 +1195,7 @@
      ]
     },
     {
-     "id": "B05.04",
+     "id": "B05.05",
      "context": "Chairs in the park",
      "where": "Precita Park, San Francisco, during Covid; a small circle of folding chairs",
      "who": [
@@ -1143,7 +1227,7 @@
      ],
      "lines": [
       {
-       "id": "L05.04.01",
+       "id": "L05.05.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1157,7 +1241,7 @@
        "words": 7
       },
       {
-       "id": "L05.04.02",
+       "id": "L05.05.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1170,7 +1254,7 @@
        "words": 14
       },
       {
-       "id": "L05.04.03",
+       "id": "L05.05.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1183,7 +1267,7 @@
        "words": 21
       },
       {
-       "id": "L05.04.04",
+       "id": "L05.05.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1196,7 +1280,7 @@
        "words": 19
       },
       {
-       "id": "L05.04.05",
+       "id": "L05.05.05",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -1209,7 +1293,7 @@
      ]
     },
     {
-     "id": "B05.05",
+     "id": "B05.06",
      "context": "Where the story stops",
      "where": "the park, a paper card pinned to a chair",
      "who": [
@@ -1233,7 +1317,7 @@
      "lines": []
     },
     {
-     "id": "B05.06",
+     "id": "B05.07",
      "context": "The empty park",
      "where": "the park, the chairs folded and gone",
      "who": [
@@ -1421,9 +1505,115 @@
        ],
        "keywords": [],
        "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B06.03",
+     "context": "The lean years (Franco's addition)",
+     "where": "the office late at night, most desks empty, one lamp on; then the file, two investor cards pinned to it",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer understands that a company with no revenue lives on other people's money",
+     "recon": false,
+     "hook": false,
+     "show": [
+      {
+       "text": "empty chairs at night (mood only: no source describes the team's morale)",
+       "facts": [
+        "F153"
+       ]
       },
       {
-       "id": "L06.02.04",
+       "text": "investor card \"FTX\" stamped \"estate sale, 2024\"; investor card \"Amazon · convertible notes, 2023\"",
+       "facts": [
+        "F058",
+        "F053"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So for its first two years, the money came from investors.",
+       "facts": [
+        "F021",
+        "F058",
+        "F053"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L06.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By its own account, the company has lost money every year since it was founded.",
+       "facts": [
+        "F153"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L06.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "One of them was FTX, the crypto exchange. After FTX went bankrupt, its estate sold most of that stake.",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L06.03.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2023, Amazon lent the company money through convertible notes.",
+       "facts": [
+        "F053"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L06.03.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A convertible note is a loan that, instead of being paid back in cash, can turn into shares later.",
+       "facts": [
+        "F150"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L06.03.06",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Keep that in mind. Those loans come back at the end of this story.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L06.03.07",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1520,6 +1710,32 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
+       "text": "Think of it as one model in three sizes.",
+       "facts": [
+        "F113"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The small one answers quickly and costs little. The big one thinks harder and costs more.",
+       "facts": [
+        "F114"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L07.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
        "text": "Customers could pick their balance of intelligence, speed and cost.",
        "facts": [
         "F114"
@@ -1528,7 +1744,7 @@
        "words": 10
       },
       {
-       "id": "L07.02.03",
+       "id": "L07.02.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1541,7 +1757,7 @@
        "words": 14
       },
       {
-       "id": "L07.02.04",
+       "id": "L07.02.06",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1556,7 +1772,7 @@
        "words": 5
       },
       {
-       "id": "L07.02.05",
+       "id": "L07.02.07",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1619,7 +1835,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Claude could look at a screen, move a cursor, click and type.",
+       "text": "Until then, Claude could only write answers back in a chat window.",
        "facts": [
         "F117"
        ],
@@ -1628,6 +1844,19 @@
       },
       {
        "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now it could look at a screen, move a cursor, click and type, the way a person uses a computer.",
+       "facts": [
+        "F117"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L08.01.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1640,7 +1869,7 @@
        "words": 7
       },
       {
-       "id": "L08.01.04",
+       "id": "L08.01.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1653,7 +1882,7 @@
        "words": 25
       },
       {
-       "id": "L08.01.05",
+       "id": "L08.01.06",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1847,6 +2076,65 @@
     },
     {
      "id": "B09.03",
+     "context": "Feet on the table (Franco's scene FS3)",
+     "where": "the same developer's flat, the next afternoon; then a teenager's bedroom",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH43"
+     ],
+     "intent": "the viewer sees the tool change how a working day feels, and who can build",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Illustration — fictional people\"",
+       "facts": []
+      },
+      {
+       "text": "the developer drinks tea, feet on the table, while the laptop writes code by itself",
+       "facts": []
+      },
+      {
+       "text": "cut to a teenager in front of a simple website on a laptop",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L09.03.01",
+       "action": "the teenager scrolls the page, then stops"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Anthropic tells the story of a project manager who had never written a line of code. About a month later, his app was live.",
+       "facts": [
+        "F154"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L09.03.02",
+       "speaker": "CH43",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Wait… I made that?",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B09.04",
      "context": "The launch and the survey",
      "where": "the file, a launch card, then a survey chart drawn by hand",
      "who": [
@@ -1872,7 +2160,7 @@
      ],
      "lines": [
       {
-       "id": "L09.03.01",
+       "id": "L09.04.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1886,7 +2174,7 @@
        "words": 17
       },
       {
-       "id": "L09.03.02",
+       "id": "L09.04.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1901,7 +2189,31 @@
        "words": 16
       },
       {
-       "id": "L09.03.03",
+       "id": "L09.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Run-rate means taking the revenue of a recent stretch and scaling it up to a full year.",
+       "facts": [
+        "F148"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L09.04.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's a speed, not money already in the bank.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L09.04.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1914,7 +2226,7 @@
        "words": 15
       },
       {
-       "id": "L09.03.04",
+       "id": "L09.04.06",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1929,7 +2241,7 @@
        "words": 13
       },
       {
-       "id": "L09.03.05",
+       "id": "L09.04.07",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2002,6 +2314,60 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
+       "text": "Here is how a funding round works.",
+       "facts": [
+        "F149"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L10.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Investors put money into the company and get shares in return.",
+       "facts": [
+        "F149"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L10.01.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The price they agree on puts a value on the whole company, new money included. That is its valuation.",
+       "facts": [
+        "F149"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L10.01.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Each new round set a higher price than the last.",
+       "facts": [
+        "F040",
+        "F042",
+        "F044"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L10.01.07",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
        "text": "September 2025: valued at $183 billion.",
        "facts": [
         "F040"
@@ -2010,7 +2376,7 @@
        "words": 6
       },
       {
-       "id": "L10.01.04",
+       "id": "L10.01.08",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2023,7 +2389,7 @@
        "words": 4
       },
       {
-       "id": "L10.01.05",
+       "id": "L10.01.09",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2111,6 +2477,47 @@
     },
     {
      "id": "B10.03",
+     "context": "The robot team (Franco's scene FS4)",
+     "where": "a small office of a fictional company, morning",
+     "who": [
+      "NARRATOR",
+      "CH44"
+     ],
+     "intent": "the viewer pictures what a business might hand over to software",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "card \"Illustration — a picture, not how Claude works\"",
+       "facts": []
+      },
+      {
+       "text": "the boss directs a row of small drawn robots, each with a simple drawn Claude mark used only to identify it: some write code, some answer customers, one reads market reports",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L10.03.01",
+       "action": "three robots raise a hand at once"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.03.01",
+       "speaker": "CH44",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Right. Who's on the invoices today?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      }
+     ]
+    },
+    {
+     "id": "B10.04",
      "context": "The selloff",
      "where": "a wall of stock tickers turning red",
      "who": [
@@ -2135,7 +2542,7 @@
      ],
      "lines": [
       {
-       "id": "L10.03.01",
+       "id": "L10.04.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2148,7 +2555,7 @@
        "words": 15
       },
       {
-       "id": "L10.03.02",
+       "id": "L10.04.02",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2161,7 +2568,7 @@
        "words": 17
       },
       {
-       "id": "L10.03.03",
+       "id": "L10.04.03",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2174,7 +2581,7 @@
        "words": 18
       },
       {
-       "id": "L10.03.04",
+       "id": "L10.04.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2264,16 +2671,42 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk. He wrote on X:",
+       "text": "The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk.",
        "facts": [
-        "F074",
-        "F142"
+        "F074"
        ],
        "keywords": [],
-       "words": 15
+       "words": 11
       },
       {
        "id": "L11.01.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "That label is meant to cut a company off from the military's suppliers. At first, Hegseth wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
+       "facts": [
+        "F143"
+       ],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L11.01.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The Pentagon later narrowed that. His reason, as he wrote on X:",
+       "facts": [
+        "F143",
+        "F142"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L11.01.07",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2310,9 +2743,9 @@
       {
        "id": "L11.02.01",
        "speaker": "NARRATOR",
-       "tone": "calm",
+       "tone": "tension",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "Anthropic went to court.",
        "facts": [
         "F075"
@@ -2417,6 +2850,19 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
+       "text": "Not a panel of three judges this time, but the whole court.",
+       "facts": [
+        "F151"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L11.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
        "text": "The government appealed the other ruling. Nothing is final.",
        "facts": [
         "F081",
@@ -2426,7 +2872,7 @@
        "words": 9
       },
       {
-       "id": "L11.04.03",
+       "id": "L11.04.04",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2478,6 +2924,19 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
+       "text": "An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange.",
+       "facts": [
+        "F147"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L12.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
        "text": "The first plan was raised: more shares, at a higher price, $83 a share.",
        "facts": [
         "F014",
@@ -2489,7 +2948,7 @@
        "words": 14
       },
       {
-       "id": "L12.01.02",
+       "id": "L12.01.03",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2504,7 +2963,21 @@
        "words": 8
       },
       {
-       "id": "L12.01.03",
+       "id": "L12.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The banks also had the right to sell extra shares on top, and they used all of it.",
+       "facts": [
+        "F152",
+        "F004"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L12.01.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2542,6 +3015,10 @@
        "facts": [
         "F011"
        ]
+      },
+      {
+       "text": "Franco's floor scene: the floor in the first minutes of trading, fictional traders shouting and pointing at screens, no identifiable real person, no figure in any mouth",
+       "facts": []
       }
      ],
      "sound": [
@@ -2643,15 +3120,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "As the company's value rose, its convertible notes were marked up. On paper, that counts as a loss. No cash went out for it.",
+       "text": "Remember the loans that can turn into shares? As the company's value rose, those shares became worth more.",
        "facts": [
         "F030"
        ],
        "keywords": [],
-       "words": 24
+       "words": 18
       },
       {
        "id": "L12.03.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So the notes were marked up. On paper, that counts as a loss. No cash went out for it.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L12.03.07",
        "speaker": "CH11",
        "tone": "irony",
        "thought": false,
@@ -2662,7 +3152,7 @@
        "words": 8
       },
       {
-       "id": "L12.03.07",
+       "id": "L12.03.08",
        "speaker": "CH03",
        "tone": "question",
        "thought": false,
@@ -2673,7 +3163,7 @@
        "words": 3
       },
       {
-       "id": "L12.03.08",
+       "id": "L12.03.09",
        "speaker": "CH11",
        "tone": "calm",
        "thought": false,
@@ -3053,9 +3543,9 @@
   }
  ],
  "stats": {
-  "words": 1653,
-  "dialogue_share": 0.138,
-  "est_duration_s": 644.375,
+  "words": 2012,
+  "dialogue_share": 0.123,
+  "est_duration_s": 779.0,
   "wpm_used": 160
  }
 }

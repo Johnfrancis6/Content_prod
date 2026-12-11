@@ -356,10 +356,11 @@ NARRATOR (irony): Revenue until then: zero [F021].
 > intent: the viewer understands that a company with no revenue lives on other people's money
 > recon: no
 > hook: no
-> show: empty chairs at night (mood only: no source describes the team's morale)
+> show: empty chairs at night (mood only: no source describes the team's morale) [F153]
 > show: investor card "FTX" stamped "estate sale, 2024" [F058]; investor card "Amazon · convertible notes, 2023" [F053]
 
 NARRATOR (calm): So for its first two years, the money came from investors [F021] [F058] [F053].
+NARRATOR (calm): By its own account, the company has lost money every year since it was founded [F153].
 NARRATOR (calm): One of them was FTX, the crypto exchange [F058]. After FTX went bankrupt, its estate sold most of that stake [F058].
 NARRATOR (calm): In 2023, Amazon lent the company money through convertible notes [F053].
 NARRATOR (calm): A convertible note is a loan that, instead of being paid back in cash, can turn into shares later [F150].
@@ -454,6 +455,7 @@ CH02 (irony): Now I have to check the test.
 > show: cut to a teenager in front of a simple website on a laptop
 > beat L09.03.01: the teenager scrolls the page, then stops
 
+NARRATOR (calm): Anthropic tells the story of a project manager who had never written a line of code. About a month later, his app was live [F154].
 CH43 (reveal): Wait… I made that?
 
 ### B09.04 · The launch and the survey
@@ -485,8 +487,8 @@ NARRATOR (tension, relaunch): Developers took it up. Then the money came running
 NARRATOR (calm): In 2025, revenue reached {{$4.6 billion}} [F024].
 NARRATOR (calm): And private investors kept paying a higher price for the company [F040].
 NARRATOR (calm): Here is how a funding round works [F149].
-NARRATOR (calm): Investors put money in and get shares at an agreed price [F149].
-NARRATOR (calm): That price, applied to the whole company, is its valuation [F149].
+NARRATOR (calm): Investors put money into the company and get shares in return [F149].
+NARRATOR (calm): The price they agree on puts a value on the whole company, new money included. That is its valuation [F149].
 NARRATOR (calm): Each new round set a higher price than the last [F040] [F042] [F044].
 NARRATOR (calm): September 2025: valued at $183 billion [F040].
 NARRATOR (calm): February 2026: $380 billion [F042].
@@ -558,7 +560,7 @@ NARRATOR (tension): "America's warfighters will never be held hostage by the ide
 > hook: no
 > show: the district court ruling and the appeals court opinion, side by side, each quoted; the majority's line: "these restrictions have stopped Claude from performing tasks requested by government users" [F076] [F077]
 
-NARRATOR (calm): Anthropic went to court [F075].
+NARRATOR (tension, relaunch): Anthropic went to court [F075].
 NARRATOR (reveal): Judge Rita Lin found the measures were meant to make a public example of Anthropic [F076].
 NARRATOR (reveal): For what she called its "arrogance" in criticising the government [F076].
 NARRATOR (tension): But an appeals court in Washington, two judges to one, upheld one of the two designations as proper [F077] [F082].
