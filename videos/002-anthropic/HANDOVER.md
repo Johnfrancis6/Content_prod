@@ -1,4 +1,12 @@
-# HANDOVER · 002-anthropic · block C session 5: G2 rejected by Franco (more dialogue, fewer pages); rework next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 6: script v15 proposal waiting for Franco's OK · 2026-12-11
+
+## UPDATE 2026-12-11, block C session 6 (overrides everything below)
+**Done:** A2 script v15 proposal (N0173/N0174 + N0155/N0156/N0157/N0170): `02_story/script_v15_proposal.md` (master `script.md` v14 untouched, still locked), review `views/G2b_script_proposal.md`. Measured with `wd-validate convert` on a scratch copy: 2,003 words, narrator 1,505 (−195), dialogue 498 = 24.9 % (42 lines; v14 12.8 %, 21 lines), ≈ 776 s at 160 wpm; S2–S5, S7 pass; 28 lines new/changed (23 cast, 5 narrator). Applying it needs `"F066"` added to CH20 `quote_facts` in `03_cast/cast.json`. PI1/PI3 fails are picture-stage and already on v14 (B10.04b typed '15 %'; no silence shots).
+**Waiting for Franco:** OK or edits of the proposal; Boris voice yes/no (recommended no).
+**Next (after his OK):** copy the proposal to `script.md` (fix header), CH20 F066 in cast, `wd-validate convert --version 15 --locked`, state locks.script 15; fact-check new lines (independent subagent); then steps 3–4 of the s5 UPDATE below (voice for the 28 lines only, timing, A3 re-direction at places, pages ≤ 30 %, render v3, G2).
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 7 of video 002-anthropic; record Franco's answer on views/G2b_script_proposal.md (pasted below) and resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 6)." Not opened automatically (waits for Franco, D-89).
+
+---
 
 
 
