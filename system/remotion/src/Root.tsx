@@ -11,6 +11,7 @@ import {HookPreview160, HookPreview150, HOOK_160_FRAMES, HOOK_150_FRAMES} from '
 import {StoryReel, ReelStill, ReelStills, LookFrame, REEL} from './reel/StoryReel';
 import {RigTest, RIGTEST_FRAMES} from './anim/RigTest';
 import {StoryReelV2AV, REEL2_FRAMES} from './anim/StoryReelV2';
+import {HookOpen, HOOK_OPEN_FRAMES} from './videos/002/HookOpen';
 import './fonts';
 
 // Wait for the embedded fonts before any frame is captured
@@ -49,6 +50,8 @@ export const Root: React.FC = () => (
     <Composition id="ChannelAvatar" component={Avatar} durationInFrames={60} fps={30} width={800} height={800} defaultProps={AVATAR_DEFAULT} />
     <Composition id="ChannelBanner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} defaultProps={{guides: false}} />
     <Composition id="ChannelWatermark" component={Watermark} durationInFrames={1} fps={30} width={300} height={300} />
+    {/* 002-anthropic: hook 0–5 s animation test (2026-12-11) */}
+    <Composition id="HookOpen002" component={HookOpen} durationInFrames={HOOK_OPEN_FRAMES} fps={30} width={1920} height={1080} defaultProps={{audio: true}} />
     <Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1920} height={1080} />
   </>
 );
