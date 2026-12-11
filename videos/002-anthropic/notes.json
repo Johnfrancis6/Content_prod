@@ -1402,5 +1402,20 @@
   "resolution": "recorded as a per-video pick for 002; D-37 unchanged until Franco rules",
   "closed_by": "A2",
   "evidence": "notes.json N0129"
+ },
+ {
+  "id": "N0130",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "script v5 (whole video)",
+  "severity": "minor",
+  "problem": "Franco: 'I want you to take time to explain the video to make people anderstand. Not need to make quickly' (his text as written).",
+  "effect": "For 002: A2 adds plain explanations where a viewer with no finance or AI background gets lost, instead of compressing; length may grow (N0129, up to ≈ 17 min). Candidates: what an IPO is and base deal vs extra shares; what a valuation round is; run-rate revenue; Constitutional AI step by step; what a model 'family' and computer use are; the convertible-notes paper loss; what a supply-chain-risk designation does; en banc. Every explanation from facts or A1 sources; rate basis stays 160 wpm (D-56) unless Franco asks for a slower voice.",
+  "suspected_cause": "Franco wants understanding over speed.",
+  "status": "closed",
+  "resolution": "recorded; applied in script v5 (next session)",
+  "closed_by": "A2",
+  "evidence": "notes.json N0130"
  }
 ]
