@@ -15,6 +15,8 @@ import {REEL, reconBoxOf, belowCard, makeReel, ReelV2Data, Cam, toScreen, blockO
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
 import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
+import {SET002, FLAT002, SetBack002, Furniture002, Flat002, FileCards} from './Sets002';
+import {HookOpen, HOOK_OPEN_FRAMES} from '../videos/002/HookOpen';
 import {SET4, NO_FLOOR4, SetBack4, SetFront4, Furniture4, Prop4, Curve, NetMap, WorldMap, ShareBars} from './Sets4';
 
 const SET2_PROPS = ['sheet', 'cup', 'board', 'card', 'box', 'ledger-closed'];
@@ -84,8 +86,11 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
   const sh = R.shotAt(t);
   const sc = R.sceneOf(sh.scene);
   const block = blockOf(sc.block);
-  const day = !!block.palette.day;
-  const style: Style = lookStyle('AB', block.palette, REEL.moneyColour, v2);
+  // 002 (colour_script option 1, N0154): Print (C) for the life, Lamp (A) for the desk (S01, S12, S13; a scene may say look: 'A')
+  const is002 = REEL.video === '002-anthropic';
+  const lookOpt = is002 ? ((sc as any).look ?? (['S01', 'S12', 'S13'].includes(block.section) ? 'A' : 'C')) : 'AB';
+  const day = is002 ? (sc as any).day ?? lookOpt === 'C' : !!block.palette.day; // 002: Print reads as daylight paper
+  const style: Style = lookStyle(lookOpt, {...block.palette, day}, REEL.moneyColour, v2 || is002);
   const lamp0 = R.lampAt(sc, t);
   const lamp = lamp0 > 0 ? LK.lampMin + (1 - LK.lampMin) * lamp0 : 0;
   const cam = R.camAt(sh, t);
@@ -198,6 +203,8 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
   return (
     <StyleCtx.Provider value={style}>
       <AbsoluteFill style={{background: style.wall, overflow: 'hidden'}}>
+        {/* 002 hook: the IPO-day animation (HookOpen002) under the reel's text layers */}
+        {sc.set === 'hookopen' && <HookOpen audio={false} frame={Math.min(f - Math.round(sc.start * FPS), HOOK_OPEN_FRAMES + 30)} />}
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
           {/* D-84 Q9 (v2): deformation pass on the coded sets (D-53 hand-made look); one fixed noise per scene, no boil */}
           {v2 && (
@@ -208,8 +215,9 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
               </filter>
             </defs>
           )}
-          {INSERT_SETS.includes(sc.set) ? (
+          {INSERT_SETS.includes(sc.set) || FLAT002.includes(sc.set) ? (
             <g transform={layerT(cam, 1)}>
+              {FLAT002.includes(sc.set) && <Flat002 kind={sc.set} t={t} f={f} sc={sc} />}
               {sc.set === 'curve' && item('curve') && <Curve t={t} {...item('curve')} points={item('curve').points.map((p: any) => ({...p, fact: factOf(p.fact)}))} tag={item('curve').tag && {...item('curve').tag, fact: factOf(item('curve').tag.fact)}} back={item('curve').back && {...item('curve').back, fact: factOf(item('curve').back.fact)}} />}
               {sc.set === 'netmap' && item('netmap') && <NetMap t={t} nodes={item('netmap').nodes.map((n: any) => ({...n, fact: n.fact && factOf(n.fact)}))} />}
               {sc.set === 'worldmap' && <WorldMap t={t} t0={item('worldmap')?.t0 ?? sc.start} />}
@@ -222,7 +230,7 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
           ) : (
             <>
               <g transform={layerT(cam, 0.9)} filter={v2 ? 'url(#deform)' : undefined}>
-                {SET4.includes(sc.set) ? <SetBack4 kind={sc.set} f={f} lamp={lamp} day={day} t={t} sc={sc} /> : SET3.includes(sc.set) ? <SetBack3 kind={sc.set} f={f} lamp={lamp} day={day} /> : <SetBack kind={sc.set} f={f} lamp={lamp} day={day} furniture={furniture} />}
+                {SET002.includes(sc.set) ? <SetBack002 kind={sc.set} f={f} lamp={lamp} day={day} t={t} sc={sc} /> : SET4.includes(sc.set) ? <SetBack4 kind={sc.set} f={f} lamp={lamp} day={day} t={t} sc={sc} /> : SET3.includes(sc.set) ? <SetBack3 kind={sc.set} f={f} lamp={lamp} day={day} /> : <SetBack kind={sc.set} f={f} lamp={lamp} day={day} furniture={furniture} />}
               </g>
               <g transform={layerT(cam, 1)}>
                 <g filter={v2 ? 'url(#deform)' : undefined}>
@@ -230,6 +238,7 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
                 <FurnitureBack items={furniture} />
                 <Furniture3 kind={sc.set} />
                 <Furniture4 kind={sc.set} />
+                <Furniture002 kind={sc.set} sc={sc} />
                 </g>
                 {sc.set === 'stage' && <StageCard t={t} f={f} tSpot={item('spot')?.t ?? 0} tDraw={item('screen-draw')?.t ?? 1e9} />}
                 {inBack.map(fig)}
@@ -259,12 +268,13 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
             </radialGradient>
           </defs>
           <rect x={0} y={0} width={1920} height={1080} fill="url(#vig)" />
-          {night && !INSERT_SETS.includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(LK.darkMax - lamp * LK.darkMax, 0, 0.5)} />}
+          {night && !INSERT_SETS.includes(sc.set) && !FLAT002.includes(sc.set) && <rect x={0} y={0} width={1920} height={1080} fill="#05080a" opacity={clamp(LK.darkMax - lamp * LK.darkMax, 0, 0.5)} />}
           {dawn > 0 && <rect x={0} y={0} width={1920} height={1080} fill="#0b0f12" opacity={0.7 * dawn} />}
           {counter && !(counter.t2 && t > counter.t2) && <Counter fact={factOf(counter.fact)} t={t} t0={counter.t0} t1={counter.t1} x={counter.pos[0]} y={counter.pos[1]} label={counter.label} />}
           {item('sharebar') && <ShareBar t={t} {...item('sharebar')} pct={factOf(item('sharebar').fact).value ?? 0} />}
           {item('coin') && <Coin t={t} {...item('coin')} />}
           {item('card') && <TextCard t={t} {...item('card')} />}
+          {item('filecards') && <FileCards t={t} cards={item('filecards').cards} />}
           {timeline && <TimelineStrip t={t} events={timeline.events.map((e: any) => ({...e, fact: factOf(e.fact)}))} />}
           {/* bubble shapes */}
           {bubbles.map((b, i) => {
@@ -319,11 +329,13 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
 };
 
 export const StoryReelV2AV: React.FC<ReelProps> = (props) => {
-  const audio = !props.proof && getStaticFiles().some((x) => x.name === 'reel/table_read.wav');
+  // 002 on: the final voice (stage 07, Drive audio/voice.wav, git-ignored copy); 001: its table read
+  const wav = REEL.video === '002-anthropic' ? 'reel/voice_002.wav' : 'reel/table_read.wav';
+  const audio = !props.proof && getStaticFiles().some((x) => x.name === wav);
   return (
     <AbsoluteFill>
       <StoryReelV2 {...props} />
-      {audio && <Audio src={staticFile('reel/table_read.wav')} />}
+      {audio && <Audio src={staticFile(wav)} />}
     </AbsoluteFill>
   );
 };

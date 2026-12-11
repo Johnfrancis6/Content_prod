@@ -1,0 +1,6052 @@
+{
+ "video": "002-anthropic",
+ "scriptVersion": 14,
+ "fps": 30,
+ "look": "A",
+ "timing": "measured (final voice, 04_audio/blocks.json)",
+ "total": 22063,
+ "moneyColour": "#3f6dff",
+ "blocks": [
+  {
+   "id": "B01.01",
+   "section": "S01",
+   "sectionTitle": "This is Anthropic",
+   "context": "Cheering on the floor",
+   "where": "the Nasdaq trading floor on IPO day, drawn in the channel's line",
+   "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the Nasdaq trading floor on IPO day, drawn in the channel's line",
+     "set": "hook",
+     "who": [
+      "CH31"
+     ]
+    }
+   ],
+   "year": 1983,
+   "recon": true,
+   "hook": true,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer lands inside a celebration before knowing whose it is",
+   "who": [
+    {
+     "id": "CH31",
+     "label": "desk staff and floor traders",
+     "real": false,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration\" from the first frame; a crowd of generic extras, no identifiable real person",
+     "facts": [
+      {
+       "id": "F009",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-11-19",
+       "claim": "Class A shares began trading on Nasdaq under ANT on 19 November 2026",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic announces closing of initial public offering",
+       "publisher": "Anthropic (company release)"
+      }
+     ]
+    },
+    {
+     "text": "the ticker ANT on the big board, hand-lettered, no logo file (D-55)",
+     "facts": [
+      {
+       "id": "F009",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-11-19",
+       "claim": "Class A shares began trading on Nasdaq under ANT on 19 November 2026",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic announces closing of initial public offering",
+       "publisher": "Anthropic (company release)"
+      }
+     ]
+    },
+    {
+     "text": "the price on the board: $83.00, then a straight jump to the first trade, $111.50, no values in between (Franco, N0151)",
+     "facts": [
+      {
+       "id": "F001",
+       "value": 83.0,
+       "unit": "USD",
+       "as_of": "2026-11-20",
+       "claim": "IPO price per share of Anthropic Class A stock",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic announces closing of initial public offering",
+       "publisher": "Anthropic (company release)"
+      },
+      {
+       "id": "F011",
+       "value": 111.5,
+       "unit": "USD",
+       "as_of": "2026-11-19",
+       "claim": "First trade at $111.50 (11:50am New York), close $97.17 on day one",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic starts trading in the US after blockbuster IPO",
+       "publisher": "Al Jazeera"
+      }
+     ]
+    },
+    {
+     "text": "confetti",
+     "facts": []
+    }
+   ],
+   "sound": [
+    "crowd cheering, applause, a bell"
+   ],
+   "silence_s": 4.0,
+   "sensitive": [
+    "F001",
+    "F011"
+   ],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp cone on the desk; soft park daylight in Print",
+    "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
+    "day": false
+   },
+   "from": 0,
+   "to": 120,
+   "lines": []
+  },
+  {
+   "id": "B01.02",
+   "section": "S01",
+   "sectionTitle": "This is Anthropic",
+   "context": "Freeze",
+   "where": "the same moment, frozen into a photo print on a table",
+   "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the same moment, frozen into a photo print on a table",
+     "set": "hook",
+     "who": []
+    }
+   ],
+   "year": 1983,
+   "recon": false,
+   "hook": true,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the name lands on a moment that is already the past",
+   "who": [],
+   "show": [
+    {
+     "text": "freeze frame, then a photo-print frame with a white border and soft shadow, slight Dutch tilt, punch-in to a close-up",
+     "facts": []
+    },
+    {
+     "text": "the print turns grey (an old moment, Franco's note); the callout arrow and its hand-lettered label stay in colour and point at the name on the board",
+     "facts": []
+    },
+    {
+     "text": "narration bubble at the bottom (hook and key lines only)",
+     "facts": []
+    }
+   ],
+   "sound": [
+    "the crowd cut dead on the freeze; a camera-shutter click; a pen scratch for the arrow"
+   ],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp cone on the desk; soft park daylight in Print",
+    "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
+    "day": false
+   },
+   "from": 120,
+   "to": 165,
+   "lines": [
+    {
+     "id": "L01.02.01",
+     "speaker": "NARRATOR",
+     "text": "This is Anthropic.",
+     "tone": "hook",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 120,
+     "to": 150
+    }
+   ]
+  },
+  {
+   "id": "B01.03",
+   "section": "S01",
+   "sectionTitle": "This is Anthropic",
+   "context": "The stack of prints",
+   "where": "the table, prints falling one on another",
+   "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the table, prints falling one on another",
+     "set": "hook",
+     "who": []
+    }
+   ],
+   "year": 1983,
+   "recon": false,
+   "hook": true,
+   "reconCard": null,
+   "captions": [],
+   "intent": "in a few seconds the viewer sees how much happened between a park and the stock market",
+   "who": [],
+   "show": [
+    {
+     "text": "photo-stack montage, five drawn prints, each tilted differently, no real press photo",
+     "facts": []
+    },
+    {
+     "text": "print 1, the park with folding chairs",
+     "facts": [
+      {
+       "id": "F106",
+       "value": null,
+       "unit": null,
+       "as_of": "2021",
+       "claim": "In the Covid period the 15-20 early employees met for weekly lunches in Precita Park, San Francisco, bringing their own chairs",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "print 2, a page of the Constitutional AI paper",
+     "facts": [
+      {
+       "id": "F109",
+       "value": null,
+       "unit": null,
+       "as_of": "2022-12-15",
+       "claim": "Constitutional AI paper: the only human oversight is a list of rules or principles",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Constitutional AI: Harmlessness from AI Feedback",
+       "publisher": "arXiv (Anthropic)"
+      }
+     ]
+    },
+    {
+     "text": "print 3, a terminal with a blinking cursor, Claude Code",
+     "facts": [
+      {
+       "id": "F037",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-02-24",
+       "claim": "Claude Code introduced on 24 Feb 2025 as a limited research preview, alongside Claude 3.7 Sonnet",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Claude 3.7 Sonnet and Claude Code",
+       "publisher": "Anthropic (company release)"
+      }
+     ]
+    },
+    {
+     "text": "print 4, a court ruling with a stamp, the Pentagon fight",
+     "facts": [
+      {
+       "id": "F076",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-08-27",
+       "claim": "Judge Lin: the actions aimed to make a public example of Anthropic for its 'arrogance'",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Judge says Pentagon's measures against Anthropic were 'illegal and baseless'",
+       "publisher": "Associated Press (via PBS NewsHour)"
+      },
+      {
+       "id": "F077",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-09-25",
+       "claim": "Judge Katsas, for the D.C. Circuit majority (2-1) upholding the §4713 supply-chain designation, cited Claude refusing government tasks",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "DC Circuit finds Pentagon justified in labeling Anthropic supply chain risk",
+       "publisher": "Courthouse News Service"
+      }
+     ]
+    },
+    {
+     "text": "print 5, a revenue line climbing",
+     "facts": [
+      {
+       "id": "F021",
+       "value": 17.0,
+       "unit": "USD bn",
+       "as_of": "2026-09-30",
+       "claim": "Revenue from $0 at commercial launch (Q1 2023) to $17.0bn in the quarter to 30 Sep 2026 (company account)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [
+    "one soft drop per print, a paper-rustle bed"
+   ],
+   "silence_s": 0,
+   "sensitive": [
+    "F010",
+    "F021",
+    "F076",
+    "F077"
+   ],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp cone on the desk; soft park daylight in Print",
+    "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
+    "day": false
+   },
+   "from": 165,
+   "to": 286,
+   "lines": [
+    {
+     "id": "L01.03.01",
+     "speaker": "NARRATOR",
+     "text": "The company behind one of the biggest stock-market debuts in history.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F010"
+     ],
+     "from": 165,
+     "to": 271
+    }
+   ]
+  },
+  {
+   "id": "B01.04",
+   "section": "S01",
+   "sectionTitle": "This is Anthropic",
+   "context": "Interview frames",
+   "where": "the table; two more prints join the stack",
+   "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the table; two more prints join the stack",
+     "set": "hook",
+     "who": [
+      "CH20",
+      "CH22"
+     ]
+    }
+   ],
+   "year": 1983,
+   "recon": true,
+   "hook": true,
+   "reconCard": "Reconstruction",
+   "captions": [
+    "Dario Amodei · interview, Big Technology",
+    "Boris Cherny · interview, Latent Space"
+   ],
+   "intent": "the viewer sees there are people behind the price, without hearing them yet",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH22",
+     "label": "Boris Cherny",
+     "real": true,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "drawn interview still of Dario Amodei, silent, no lip movement, caption card \"Dario Amodei · interview, Big Technology\"",
+     "facts": [
+      {
+       "id": "F086",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei on his parents: they gave him a sense of right and wrong",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "drawn interview still of Boris Cherny, silent, no lip movement, caption card \"Boris Cherny · interview, Latent Space\"",
+     "facts": [
+      {
+       "id": "F120",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Boris Cherny: Claude Code had no master plan; after joining Anthropic he experimented with the model through the public API",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      }
+     ]
+    }
+   ],
+   "sound": [
+    "the drops continue, quieter"
+   ],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp cone on the desk; soft park daylight in Print",
+    "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
+    "day": false
+   },
+   "from": 286,
+   "to": 402,
+   "lines": [
+    {
+     "id": "L01.04.01",
+     "speaker": "NARRATOR",
+     "text": "Who could have guessed that a company this young would grow this fast?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F059"
+     ],
+     "from": 286,
+     "to": 387
+    }
+   ]
+  },
+  {
+   "id": "B01.05",
+   "section": "S01",
+   "sectionTitle": "This is Anthropic",
+   "context": "Two questions on black",
+   "where": "a black card",
+   "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a black card",
+     "set": "hook",
+     "who": []
+    }
+   ],
+   "year": 1983,
+   "recon": false,
+   "hook": true,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the central question is planted as an open loop",
+   "who": [],
+   "show": [
+    {
+     "text": "black card, each question hand-lettered in white, one at a time; the figure in the figure colour #3f6dff",
+     "facts": [
+      {
+       "id": "F003",
+       "value": 81340000000,
+       "unit": "USD",
+       "as_of": "2026-11-18",
+       "claim": "Base IPO gross proceeds (980 million shares at $83)",
+       "risk": "sensitive",
+       "type": "estimate",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [
+    "one low hit on each question"
+   ],
+   "silence_s": 0,
+   "sensitive": [
+    "F003"
+   ],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp cone on the desk; soft park daylight in Print",
+    "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
+    "day": false
+   },
+   "from": 402,
+   "to": 540,
+   "lines": [
+    {
+     "id": "L01.05.01",
+     "speaker": "NARRATOR",
+     "text": "So: how did they raise $81 billion?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [
+      "$81 billion"
+     ],
+     "facts": [
+      "F003"
+     ],
+     "from": 402,
+     "to": 483
+    },
+    {
+     "id": "L01.05.02",
+     "speaker": "NARRATOR",
+     "text": "And who is behind it?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 498,
+     "to": 525
+    }
+   ]
+  },
+  {
+   "id": "B01.06",
+   "section": "S01",
+   "sectionTitle": "This is Anthropic",
+   "context": "Black",
+   "where": "the black card, empty",
+   "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the black card, empty",
+     "set": "hook",
+     "who": []
+    }
+   ],
+   "year": 1983,
+   "recon": false,
+   "hook": true,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the two questions sink in",
+   "who": [],
+   "show": [],
+   "sound": [
+    "silence after the second hit"
+   ],
+   "silence_s": 1.5,
+   "sensitive": [],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp cone on the desk; soft park daylight in Print",
+    "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
+    "day": false
+   },
+   "from": 540,
+   "to": 585,
+   "lines": []
+  },
+  {
+   "id": "B01.07",
+   "section": "S01",
+   "sectionTitle": "This is Anthropic",
+   "context": "Rewind",
+   "where": "the table; the stack flies back off it in reverse",
+   "set": "hook",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the table; the stack flies back off it in reverse",
+     "set": "hook",
+     "who": []
+    }
+   ],
+   "year": 1983,
+   "recon": false,
+   "hook": true,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer is taken back to where the answer starts",
+   "who": [],
+   "show": [
+    {
+     "text": "flashback transition (rewind): the prints fly back off the table in reverse; the last print turns to Print paper: a San Francisco street, 1983",
+     "facts": [
+      {
+       "id": "F083",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei was born in San Francisco in 1983 to a Jewish mother and an Italian father",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    }
+   ],
+   "sound": [
+    "a reverse whoosh, then the first music cue of S02"
+   ],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp cone on the desk; soft park daylight in Print",
+    "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
+    "day": false
+   },
+   "from": 585,
+   "to": 728,
+   "lines": [
+    {
+     "id": "L01.07.01",
+     "speaker": "NARRATOR",
+     "text": "To find out, let's go back to the beginning: San Francisco, 1983.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F083"
+     ],
+     "from": 585,
+     "to": 713
+    }
+   ]
+  },
+  {
+   "id": "B02.01",
+   "section": "S02",
+   "sectionTitle": "A science kid in San Francisco",
+   "context": "Leather and library plans",
+   "where": "a family table in San Francisco in the 1980s: leather tools on one side, library floor plans on the other (generic, not their real home)",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a family table in San Francisco in the 1980s: leather tools on one side, library floor plans on the other (generic, not their real home)",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 1983,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer meets an ordinary family that works with its hands and with plans",
+   "who": [],
+   "show": [
+    {
+     "text": "chapter card pinned on the prospectus cover, the stamped $81bn in the corner (N0101)",
+     "facts": [
+      {
+       "id": "F003",
+       "value": 81340000000,
+       "unit": "USD",
+       "as_of": "2026-11-18",
+       "claim": "Base IPO gross proceeds (980 million shares at $83)",
+       "risk": "sensitive",
+       "type": "estimate",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "card \"San Francisco, 1983\"",
+     "facts": [
+      {
+       "id": "F083",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei was born in San Francisco in 1983 to a Jewish mother and an Italian father",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "parents as silhouettes only, never faces (plan, art direction)",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F003"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "warm Print paper, afternoon light",
+    "mood": "a science kid: warm workshop and library plans, curiosity",
+    "day": false
+   },
+   "from": 728,
+   "to": 1232,
+   "lines": [
+    {
+     "id": "L02.01.01",
+     "speaker": "NARRATOR",
+     "text": "Dario Amodei was born there, to a Jewish mother and an Italian father.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F083"
+     ],
+     "from": 728,
+     "to": 844
+    },
+    {
+     "id": "L02.01.02",
+     "speaker": "NARRATOR",
+     "text": "His mother, Elena Engel, ran renovation projects for libraries in Berkeley and San Francisco.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F084"
+     ],
+     "from": 859,
+     "to": 1017
+    },
+    {
+     "id": "L02.01.03",
+     "speaker": "NARRATOR",
+     "text": "His father, Riccardo, was a trained leathersmith.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F085"
+     ],
+     "from": 1032,
+     "to": 1123
+    },
+    {
+     "id": "L02.01.04",
+     "speaker": "NARRATOR",
+     "text": "Years later, Dario said what they gave him.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F086"
+     ],
+     "from": 1138,
+     "to": 1217
+    }
+   ]
+  },
+  {
+   "id": "B02.02",
+   "section": "S02",
+   "sectionTitle": "A science kid in San Francisco",
+   "context": "What they gave him",
+   "where": "the same table; the boy watches his father's hands on the leather",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the same table; the boy watches his father's hands on the leather",
+     "set": "workshop",
+     "who": [
+      "CH20"
+     ]
+    }
+   ],
+   "year": 1983,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction — from Dario Amodei, Big Technology",
+   "captions": [],
+   "intent": "the viewer hears the man remember, over the boy",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "Dario as a boy, silent; his own words heard as a voice-over memory",
+     "facts": []
+    },
+    {
+     "text": "card \"Reconstruction — from Dario Amodei, Big Technology\"",
+     "facts": [
+      {
+       "id": "F086",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei on his parents: they gave him a sense of right and wrong",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "narration bubble (key line)",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "warm Print paper, afternoon light",
+    "mood": "a science kid: warm workshop and library plans, curiosity",
+    "day": false
+   },
+   "from": 1232,
+   "to": 1354,
+   "lines": [
+    {
+     "id": "L02.02.01",
+     "speaker": "CH20",
+     "text": "They gave me a sense of right and wrong and what was important in the world.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F086"
+     ],
+     "from": 1232,
+     "to": 1339
+    }
+   ]
+  },
+  {
+   "id": "B02.03",
+   "section": "S02",
+   "sectionTitle": "A science kid in San Francisco",
+   "context": "The kid at the board (Franco's scene FS1)",
+   "where": "a school entrance in the 1990s, then a classroom (generic, not his real school)",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a school entrance in the 1990s",
+     "set": "room",
+     "who": [
+      "CH20",
+      "CH40",
+      "CH31"
+     ]
+    },
+    {
+     "line": 0,
+     "where": "a classroom (generic, not his real school)",
+     "set": "room",
+     "who": []
+    }
+   ],
+   "year": 1983,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer sees a kid whose mind lives in equations",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH40",
+     "label": "the teacher",
+     "real": false,
+     "speaks": false
+    },
+    {
+     "id": "CH31",
+     "label": "desk staff and floor traders",
+     "real": false,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration\"",
+     "facts": []
+    },
+    {
+     "text": "the boy with his bag stops at the school door while other pupils walk in; later his hand goes up; then he writes an equation on the board and the teacher looks at it twice; his question stays silent (no invented words for a real person, D-48)",
+     "facts": [
+      {
+       "id": "F087",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "As a teenager he was interested almost entirely in math and physics; the dot-com boom barely registered",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "warm Print paper, afternoon light",
+    "mood": "a science kid: warm workshop and library plans, curiosity",
+    "day": false
+   },
+   "from": 1354,
+   "to": 1475,
+   "lines": [
+    {
+     "id": "L02.03.01",
+     "speaker": "NARRATOR",
+     "text": "As a teenager, he cared almost only about math and physics.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F087"
+     ],
+     "from": 1354,
+     "to": 1460
+    }
+   ]
+  },
+  {
+   "id": "B02.04",
+   "section": "S02",
+   "sectionTitle": "A science kid in San Francisco",
+   "context": "The boom outside the window",
+   "where": "a teenager's desk covered in physics problems; through the window, a city busy with the dot-com boom",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a teenager's desk covered in physics problems; through the window, a city busy with the dot-com boom",
+     "set": "workshop",
+     "who": [
+      "CH20"
+     ]
+    }
+   ],
+   "year": 1983,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees a kid who looks at equations, not at money",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "CH20 as a teenager, silent, at the desk",
+     "facts": [
+      {
+       "id": "F087",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "As a teenager he was interested almost entirely in math and physics; the dot-com boom barely registered",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "file cards \"Caltech\" then \"Stanford, physics\"",
+     "facts": [
+      {
+       "id": "F088",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "He began his undergraduate years at Caltech (BS in Physics later from Stanford, F062)",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      },
+      {
+       "id": "F062",
+       "value": null,
+       "unit": null,
+       "as_of": null,
+       "claim": "Dario Amodei holds a PhD in Biophysics from Princeton and a BS in Physics from Stanford; postdoc at Stanford School of Medicine",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F090"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "warm Print paper, afternoon light",
+    "mood": "a science kid: warm workshop and library plans, curiosity",
+    "day": false
+   },
+   "from": 1475,
+   "to": 1845,
+   "lines": [
+    {
+     "id": "L02.04.01",
+     "speaker": "NARRATOR",
+     "text": "The dot-com boom was going on all around him. It barely registered.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F087"
+     ],
+     "from": 1475,
+     "to": 1590
+    },
+    {
+     "id": "L02.04.02",
+     "speaker": "NARRATOR",
+     "text": "He started college at Caltech, then finished a physics degree at Stanford.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F088",
+      "F062"
+     ],
+     "from": 1605,
+     "to": 1719
+    },
+    {
+     "id": "L02.04.03",
+     "speaker": "NARRATOR",
+     "text": "Then, in graduate school at Princeton, his life changed.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F090",
+      "F091"
+     ],
+     "from": 1734,
+     "to": 1830
+    }
+   ]
+  },
+  {
+   "id": "B03.01",
+   "section": "S03",
+   "sectionTitle": "The cure that came a few years late",
+   "context": "2006",
+   "where": "a Princeton physics office, then the empty family workbench",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a Princeton physics office",
+     "set": "room",
+     "who": []
+    },
+    {
+     "line": 1,
+     "where": "the empty family workbench",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2006,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer feels the loss without being told what to feel",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"2006\"",
+     "facts": [
+      {
+       "id": "F090",
+       "value": null,
+       "unit": null,
+       "as_of": "2006",
+       "claim": "His father Riccardo died in 2006 after a long illness",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "key muted (colour_script: the father's chapter); no image of the father's face (care rule of the plan)",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F090",
+    "F092"
+   ],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "muted grey-sage Print, low contrast",
+    "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
+    "day": false
+   },
+   "from": 1845,
+   "to": 2297,
+   "lines": [
+    {
+     "id": "L03.01.01",
+     "speaker": "NARRATOR",
+     "text": "His father had been ill for a long time. He died in 2006.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F090"
+     ],
+     "from": 1845,
+     "to": 1970
+    },
+    {
+     "id": "L03.01.02",
+     "speaker": "NARRATOR",
+     "text": "Dario was studying theoretical physics at Princeton. After his father's death, he moved to biology.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F091"
+     ],
+     "from": 1985,
+     "to": 2132
+    },
+    {
+     "id": "L03.01.03",
+     "speaker": "NARRATOR",
+     "text": "A few years later, by his own account, a cure came for the illness that took his father.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F092"
+     ],
+     "from": 2147,
+     "to": 2282
+    }
+   ]
+  },
+  {
+   "id": "B03.02",
+   "section": "S03",
+   "sectionTitle": "The cure that came a few years late",
+   "context": "His own words",
+   "where": "the empty workbench, late light",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the empty workbench, late light",
+     "set": "workshop",
+     "who": [
+      "CH20"
+     ]
+    }
+   ],
+   "year": 2006,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction — from Dario Amodei, Big Technology",
+   "captions": [],
+   "intent": "the viewer hears it in his words, and only his",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Reconstruction — from Dario Amodei, Big Technology\"",
+     "facts": [
+      {
+       "id": "F093",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei on the cure that came after his father's death: it saved many lives but could have saved even more",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      },
+      {
+       "id": "F094",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei: his father died because of cures that could have happened a few years earlier; he understands the benefit of the technology",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "Dario as a Princeton student, silent, seen from behind; his own words as a voice-over memory",
+     "facts": []
+    },
+    {
+     "text": "narration bubble (key line)",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F093",
+    "F094"
+   ],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "muted grey-sage Print, low contrast",
+    "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
+    "day": false
+   },
+   "from": 2297,
+   "to": 2516,
+   "lines": [
+    {
+     "id": "L03.02.01",
+     "speaker": "CH20",
+     "text": "There was someone who worked on the cure to this disease, that managed to cure it, and save a bunch of people's lives… but could have saved even more.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F093"
+     ],
+     "from": 2297,
+     "to": 2501
+    }
+   ]
+  },
+  {
+   "id": "B03.03",
+   "section": "S03",
+   "sectionTitle": "The cure that came a few years late",
+   "context": "The empty workbench",
+   "where": "the workbench, the leather tools put away",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the workbench, the leather tools put away",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2006,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer is left alone with it for a moment",
+   "who": [],
+   "show": [],
+   "sound": [
+    "a clock, the street outside, no music"
+   ],
+   "silence_s": 4.0,
+   "sensitive": [],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "muted grey-sage Print, low contrast",
+    "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
+    "day": false
+   },
+   "from": 2516,
+   "to": 2636,
+   "lines": []
+  },
+  {
+   "id": "B03.04",
+   "section": "S03",
+   "sectionTitle": "The cure that came a few years late",
+   "context": "Tumour cells",
+   "where": "a Stanford lab, protein maps on a screen",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a Stanford lab, protein maps on a screen",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2006,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer follows a scientist who looks for patterns in data",
+   "who": [],
+   "show": [
+    {
+     "text": "file card \"PhD, biophysics, Princeton · postdoc, Stanford School of Medicine\"",
+     "facts": [
+      {
+       "id": "F062",
+       "value": null,
+       "unit": null,
+       "as_of": null,
+       "claim": "Dario Amodei holds a PhD in Biophysics from Princeton and a BS in Physics from Stanford; postdoc at Stanford School of Medicine",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "muted grey-sage Print, low contrast",
+    "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
+    "day": false
+   },
+   "from": 2636,
+   "to": 3052,
+   "lines": [
+    {
+     "id": "L03.04.01",
+     "speaker": "NARRATOR",
+     "text": "He finished a doctorate in biophysics, then took a postdoc at Stanford's medical school.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F062"
+     ],
+     "from": 2636,
+     "to": 2781
+    },
+    {
+     "id": "L03.04.02",
+     "speaker": "NARRATOR",
+     "text": "There, he studied proteins in and around tumours, to detect cancer cells that spread.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F096"
+     ],
+     "from": 2796,
+     "to": 2943
+    },
+    {
+     "id": "L03.04.03",
+     "speaker": "NARRATOR",
+     "text": "Then the biologist went to work on computers that learn.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F061"
+     ],
+     "from": 2958,
+     "to": 3037
+    }
+   ]
+  },
+  {
+   "id": "B04.01",
+   "section": "S04",
+   "sectionTitle": "Inside OpenAI",
+   "context": "Google, then OpenAI",
+   "where": "two office lobbies, one after the other, then a server room",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "two office lobbies, one after the other",
+     "set": "room",
+     "who": []
+    },
+    {
+     "line": 2,
+     "where": "a server room",
+     "set": "room",
+     "who": []
+    }
+   ],
+   "year": 2015,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees him climb fast, into the room where the biggest bets were made",
+   "who": [],
+   "show": [
+    {
+     "text": "file cards \"Google Brain, 2015\" then \"OpenAI, 2016\"",
+     "facts": [
+      {
+       "id": "F061",
+       "value": null,
+       "unit": null,
+       "as_of": null,
+       "claim": "Dario Amodei was a Senior Research Scientist at Google Brain, Oct 2015 - June 2016",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      },
+      {
+       "id": "F060",
+       "value": null,
+       "unit": null,
+       "as_of": null,
+       "claim": "Dario Amodei was VP of Research (among other roles) at OpenAI, July 2016 - December 2020",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "Dario as an adult, silent, walking in",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F097"
+   ],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#262626",
+    "light": "flat Print daylight, cool server glow",
+    "mood": "inside OpenAI: big machines, a man who leads but does not decide",
+    "day": false
+   },
+   "from": 3052,
+   "to": 3684,
+   "lines": [
+    {
+     "id": "L04.01.01",
+     "speaker": "NARRATOR",
+     "text": "In 2015 he joined Google Brain. The next year, he moved to OpenAI.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F061",
+      "F060"
+     ],
+     "from": 3052,
+     "to": 3186
+    },
+    {
+     "id": "L04.01.02",
+     "speaker": "NARRATOR",
+     "text": "By Big Technology's account, he was given the lead of the GPT-3 project.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F097"
+     ],
+     "from": 3201,
+     "to": 3337
+    },
+    {
+     "id": "L04.01.03",
+     "speaker": "NARRATOR",
+     "text": "With it came fifty to sixty percent of the company's computing power.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F097"
+     ],
+     "from": 3352,
+     "to": 3452
+    },
+    {
+     "id": "L04.01.04",
+     "speaker": "NARRATOR",
+     "text": "But the big calls were not his. When to release a model. Staff matters. How to deploy it. How the company spoke to the world.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F098"
+     ],
+     "from": 3467,
+     "to": 3669
+    }
+   ]
+  },
+  {
+   "id": "B04.02",
+   "section": "S04",
+   "sectionTitle": "Inside OpenAI",
+   "context": "Not things you control",
+   "where": "a meeting room at night, Dario alone by the window; no other chair or figure in frame",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a meeting room at night, Dario alone by the window; no other chair or figure in frame",
+     "set": "room",
+     "who": [
+      "CH20"
+     ]
+    }
+   ],
+   "year": 2015,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction — from Dario Amodei, Big Technology",
+   "captions": [],
+   "intent": "the viewer hears his frustration in his own words, with no one blamed by name",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Reconstruction — from Dario Amodei, Big Technology\"",
+     "facts": [
+      {
+       "id": "F099",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei: many of those decisions are not things you control just by training the models",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      },
+      {
+       "id": "F100",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Dario Amodei: the leaders of a company have to be trustworthy people (said about why he left; no one named)",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "Dario alone by the window, his own words heard as a voice-over (no empty seat that could point at a person)",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F100"
+   ],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#262626",
+    "light": "flat Print daylight, cool server glow",
+    "mood": "inside OpenAI: big machines, a man who leads but does not decide",
+    "day": false
+   },
+   "from": 3684,
+   "to": 4110,
+   "lines": [
+    {
+     "id": "L04.02.01",
+     "speaker": "NARRATOR",
+     "text": "About those calls, he later told Big Technology:",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F099"
+     ],
+     "from": 3684,
+     "to": 3783
+    },
+    {
+     "id": "L04.02.02",
+     "speaker": "CH20",
+     "text": "Many of those things… are not things that you control just by training the models.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F099"
+     ],
+     "from": 3798,
+     "to": 3916
+    },
+    {
+     "id": "L04.02.03",
+     "speaker": "NARRATOR",
+     "text": "And on why he left, without naming anyone:",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F100"
+     ],
+     "from": 3931,
+     "to": 3997
+    },
+    {
+     "id": "L04.02.04",
+     "speaker": "CH20",
+     "text": "The leaders of a company, they have to be trustworthy people.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F100"
+     ],
+     "from": 4012,
+     "to": 4095
+    }
+   ]
+  },
+  {
+   "id": "B04.03",
+   "section": "S04",
+   "sectionTitle": "Inside OpenAI",
+   "context": "Half the time",
+   "where": "a whiteboard split down the middle",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a whiteboard split down the middle",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2015,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer feels how much energy went into arguing",
+   "who": [],
+   "show": [
+    {
+     "text": "the whiteboard: \"convincing\" on one side, \"working\" on the other",
+     "facts": [
+      {
+       "id": "F101",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-07-29",
+       "claim": "Jack Clark on the last period at OpenAI: half the time convincing others, half working",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F097"
+   ],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#262626",
+    "light": "flat Print daylight, cool server glow",
+    "mood": "inside OpenAI: big machines, a man who leads but does not decide",
+    "day": false
+   },
+   "from": 4110,
+   "to": 4524,
+   "lines": [
+    {
+     "id": "L04.03.01",
+     "speaker": "NARRATOR",
+     "text": "His colleague Jack Clark described their last stretch there.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F101"
+     ],
+     "from": 4110,
+     "to": 4202
+    },
+    {
+     "id": "L04.03.02",
+     "speaker": "NARRATOR",
+     "text": "Half their time went to convincing other people. Half went to the work.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F101"
+     ],
+     "from": 4217,
+     "to": 4319
+    },
+    {
+     "id": "L04.03.03",
+     "speaker": "NARRATOR",
+     "text": "He had led the project that used most of the building's computing power, and he still did not decide how it was used.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F097",
+      "F098"
+     ],
+     "from": 4334,
+     "to": 4509
+    }
+   ]
+  },
+  {
+   "id": "B05.01",
+   "section": "S05",
+   "sectionTitle": "They walk out",
+   "context": "The party (Franco's scene FS2)",
+   "where": "an office party at night (generic, no logo), glasses raised to the room; Dario stands apart",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "an office party at night (generic, no logo), glasses raised to the room; Dario stands apart",
+     "set": "room",
+     "who": [
+      "CH20",
+      "CH41",
+      "CH31"
+     ]
+    }
+   ],
+   "year": 2020,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer sees a big company celebrating, and one man a little apart from it",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH41",
+     "label": "the colleague at the party",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH31",
+     "label": "desk staff and floor traders",
+     "real": false,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — fictional colleague\"",
+     "facts": []
+    },
+    {
+     "text": "Dario silent, at the edge of the room",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "open Print daylight, the breather",
+    "mood": "the walk-out, then the park: relief, open air, folding chairs",
+    "day": false
+   },
+   "from": 4524,
+   "to": 4629,
+   "lines": [
+    {
+     "id": "L05.01.01",
+     "speaker": "CH41",
+     "text": "To all of us! This is the opportunity of a lifetime.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 4524,
+     "to": 4614
+    }
+   ]
+  },
+  {
+   "id": "B05.02",
+   "section": "S05",
+   "sectionTitle": "They walk out",
+   "context": "December 2020",
+   "where": "an office corridor at dusk; a handful of people with boxes walk out together",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "an office corridor at dusk; a handful of people with boxes walk out together",
+     "set": "room",
+     "who": [
+      "CH20",
+      "CH21",
+      "CH30"
+     ]
+    }
+   ],
+   "year": 2020,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [
+    "Dario Amodei"
+   ],
+   "intent": "the viewer sees a small group leave something big",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH21",
+     "label": "Daniela Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH30",
+     "label": "the other co-founders",
+     "real": true,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"December 2020\"",
+     "facts": [
+      {
+       "id": "F102",
+       "value": null,
+       "unit": null,
+       "as_of": "2020-12",
+       "claim": "In December 2020 Amodei, Clark, Daniela Amodei, Chris Olah and a handful of others left OpenAI",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    },
+    {
+     "text": "caption cards \"Dario Amodei\" and \"Daniela Amodei\"; the others as unnamed silhouettes",
+     "facts": [
+      {
+       "id": "F102",
+       "value": null,
+       "unit": null,
+       "as_of": "2020-12",
+       "claim": "In December 2020 Amodei, Clark, Daniela Amodei, Chris Olah and a handful of others left OpenAI",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      },
+      {
+       "id": "F063",
+       "value": null,
+       "unit": null,
+       "as_of": null,
+       "claim": "Daniela Amodei held roles at OpenAI incl. VP of Safety and Policy (Oct 2018 - Dec 2020); earlier risk manager at Stripe",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "OpenAI's note of 29 December 2020 as a document on screen: its vice president of research leaves after nearly five years",
+     "facts": [
+      {
+       "id": "F103",
+       "value": null,
+       "unit": null,
+       "as_of": "2020-12-29",
+       "claim": "OpenAI announced Dario Amodei, VP of Research, was leaving after nearly five years",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Organizational update (OpenAI, 29 Dec 2020)",
+       "publisher": "OpenAI"
+      }
+     ]
+    },
+    {
+     "text": "a box on his desk; one by one, others pick up their things and follow",
+     "facts": [
+      {
+       "id": "F102",
+       "value": null,
+       "unit": null,
+       "as_of": "2020-12",
+       "claim": "In December 2020 Amodei, Clark, Daniela Amodei, Chris Olah and a handful of others left OpenAI",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F104"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "open Print daylight, the breather",
+    "mood": "the walk-out, then the park: relief, open air, folding chairs",
+    "day": false
+   },
+   "from": 4629,
+   "to": 4979,
+   "lines": [
+    {
+     "id": "L05.02.01",
+     "speaker": "NARRATOR",
+     "text": "In December 2020, Dario Amodei left OpenAI.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F102"
+     ],
+     "from": 4629,
+     "to": 4735
+    },
+    {
+     "id": "L05.02.02",
+     "speaker": "NARRATOR",
+     "text": "With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F102"
+     ],
+     "from": 4750,
+     "to": 4893
+    },
+    {
+     "id": "L05.02.03",
+     "speaker": "NARRATOR",
+     "text": "Why they left depends on who tells it.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F065",
+      "F104"
+     ],
+     "from": 4908,
+     "to": 4964
+    }
+   ]
+  },
+  {
+   "id": "B05.03",
+   "section": "S05",
+   "sectionTitle": "They walk out",
+   "context": "The founders' account",
+   "where": "the same corridor, empty now",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the same corridor, empty now",
+     "set": "room",
+     "who": [
+      "CH20"
+     ]
+    }
+   ],
+   "year": 2021,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction — from Dario Amodei, Fortune (2023)",
+   "captions": [],
+   "intent": "the viewer hears the founders' version in his words",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Reconstruction — from Dario Amodei, Fortune (2023)\"",
+     "facts": [
+      {
+       "id": "F065",
+       "value": null,
+       "unit": null,
+       "as_of": "2023-07",
+       "claim": "Dario Amodei on leaving OpenAI: a group believed in scaling plus safety and trusted each other (Fortune, July 2023 interview)",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Anthropic CEO interview: why he quit OpenAI",
+       "publisher": "Fortune"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "open Print daylight, the breather",
+    "mood": "the walk-out, then the park: relief, open air, folding chairs",
+    "day": false
+   },
+   "from": 4979,
+   "to": 5405,
+   "lines": [
+    {
+     "id": "L05.03.01",
+     "speaker": "NARRATOR",
+     "text": "Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler:",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F065"
+     ],
+     "from": 4979,
+     "to": 5162
+    },
+    {
+     "id": "L05.03.02",
+     "speaker": "CH20",
+     "text": "We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F065"
+     ],
+     "from": 5177,
+     "to": 5390
+    }
+   ]
+  },
+  {
+   "id": "B05.04",
+   "section": "S05",
+   "sectionTitle": "They walk out",
+   "context": "The Journal's account",
+   "where": "a newspaper page on the table",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a newspaper page on the table",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2021,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer hears the other version, with its source named",
+   "who": [],
+   "show": [
+    {
+     "text": "the Wall Street Journal's line, quoted and attributed",
+     "facts": [
+      {
+       "id": "F104",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-03-28",
+       "claim": "WSJ: the founders left OpenAI over safety concerns, but the reasons also include personal wounds over power and credit",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "The Decadelong Feud Shaping the Future of AI",
+       "publisher": "The Wall Street Journal (via To Vima)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F104"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "open Print daylight, the breather",
+    "mood": "the walk-out, then the park: relief, open air, folding chairs",
+    "day": false
+   },
+   "from": 5405,
+   "to": 5580,
+   "lines": [
+    {
+     "id": "L05.04.01",
+     "speaker": "NARRATOR",
+     "text": "The Wall Street Journal reported another side: personal wounds over power and credit that never healed.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F104"
+     ],
+     "from": 5405,
+     "to": 5565
+    }
+   ]
+  },
+  {
+   "id": "B05.05",
+   "section": "S05",
+   "sectionTitle": "They walk out",
+   "context": "Chairs in the park",
+   "where": "Precita Park, San Francisco, during Covid; a small circle of folding chairs",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "Precita Park, San Francisco, during Covid; a small circle of folding chairs",
+     "set": "workshop",
+     "who": [
+      "CH20",
+      "CH21",
+      "CH30"
+     ]
+    }
+   ],
+   "year": 2021,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer sees how small it was",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH21",
+     "label": "Daniela Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH30",
+     "label": "the other co-founders",
+     "real": true,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"January 2021\"",
+     "facts": [
+      {
+       "id": "F059",
+       "value": null,
+       "unit": null,
+       "as_of": "2021-01",
+       "claim": "Seven co-founders founded Anthropic in January 2021",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "the dime spins on a folding chair (the first bet)",
+     "facts": []
+    },
+    {
+     "text": "a list of names, one circled: \"Anthropic\"",
+     "facts": [
+      {
+       "id": "F107",
+       "value": null,
+       "unit": null,
+       "as_of": "2021",
+       "claim": "The name Anthropic was picked from a list; it means human-centred and the domain was available in early 2021",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "The Making of Dario Amodei",
+       "publisher": "Big Technology (Alex Kantrowitz)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "open Print daylight, the breather",
+    "mood": "the walk-out, then the park: relief, open air, folding chairs",
+    "day": false
+   },
+   "from": 5580,
+   "to": 6420,
+   "lines": [
+    {
+     "id": "L05.05.01",
+     "speaker": "NARRATOR",
+     "text": "In January 2021, seven co-founders started Anthropic.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F059",
+      "F105"
+     ],
+     "from": 5580,
+     "to": 5696
+    },
+    {
+     "id": "L05.05.02",
+     "speaker": "NARRATOR",
+     "text": "The name came from a list. It means human-centred, and the domain was free.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F107"
+     ],
+     "from": 5710,
+     "to": 5835
+    },
+    {
+     "id": "L05.05.03",
+     "speaker": "NARRATOR",
+     "text": "During Covid, the first fifteen to twenty employees met for lunch every week in Precita Park. They brought their own chairs.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F106"
+     ],
+     "from": 5850,
+     "to": 6043
+    },
+    {
+     "id": "L05.05.04",
+     "speaker": "NARRATOR",
+     "text": "The plan: build leading models, use safe practices that would pressure others to follow, and publish what they learned.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F108"
+     ],
+     "from": 6058,
+     "to": 6260
+    },
+    {
+     "id": "L05.05.05",
+     "speaker": "NARRATOR",
+     "text": "A lab with no product, and a plan to be careful. Who would pay for that?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 6275,
+     "to": 6405
+    }
+   ]
+  },
+  {
+   "id": "B05.06",
+   "section": "S05",
+   "sectionTitle": "They walk out",
+   "context": "Where the story stops",
+   "where": "the park, a paper card pinned to a chair",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the park, a paper card pinned to a chair",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2021,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer knows from here where the story ends (D-84 Q5: after the first bet)",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"This story stops on 8 December 2026\"",
+     "facts": [
+      {
+       "id": "F138",
+       "value": 116.0,
+       "unit": "USD",
+       "as_of": "2026-12-07",
+       "claim": "About $116 on 7 Dec 2026, 40% above the IPO price; range so far $74-$128 (Motley Fool)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic Stock Is Up 40% Since Its IPO",
+       "publisher": "The Motley Fool"
+      }
+     ]
+    }
+   ],
+   "sound": [
+    "wind in the trees"
+   ],
+   "silence_s": 2.0,
+   "sensitive": [
+    "F138"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "open Print daylight, the breather",
+    "mood": "the walk-out, then the park: relief, open air, folding chairs",
+    "day": false
+   },
+   "from": 6420,
+   "to": 6480,
+   "lines": []
+  },
+  {
+   "id": "B05.07",
+   "section": "S05",
+   "sectionTitle": "They walk out",
+   "context": "The empty park",
+   "where": "the park, the chairs folded and gone",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the park, the chairs folded and gone",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2021,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "a calm breather before the products start (D-53)",
+   "who": [],
+   "show": [],
+   "sound": [
+    "birds, a distant street, the first music cue fades"
+   ],
+   "silence_s": 4.0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#b8613f",
+    "light": "open Print daylight, the breather",
+    "mood": "the walk-out, then the park: relief, open air, folding chairs",
+    "day": false
+   },
+   "from": 6480,
+   "to": 6600,
+   "lines": []
+  },
+  {
+   "id": "B06.01",
+   "section": "S06",
+   "sectionTitle": "Rules written down",
+   "context": "The paper",
+   "where": "a desk with a printed research paper, pages turning",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a desk with a printed research paper, pages turning",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2022,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer understands the method in one picture",
+   "who": [],
+   "show": [
+    {
+     "text": "chapter card with CH20 pinned, silent, \"CEO\" (N0102)",
+     "facts": [
+      {
+       "id": "F059",
+       "value": null,
+       "unit": null,
+       "as_of": "2021-01",
+       "claim": "Seven co-founders founded Anthropic in January 2021",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "the Constitutional AI paper on screen, the rules line highlighted",
+     "facts": [
+      {
+       "id": "F109",
+       "value": null,
+       "unit": null,
+       "as_of": "2022-12-15",
+       "claim": "Constitutional AI paper: the only human oversight is a list of rules or principles",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Constitutional AI: Harmlessness from AI Feedback",
+       "publisher": "arXiv (Anthropic)"
+      }
+     ]
+    },
+    {
+     "text": "today: the company's written constitution for its models",
+     "facts": [
+      {
+       "id": "F111",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-11-18",
+       "claim": "Under Constitutional AI the models evaluate, critique and revise their own responses against written principles (company account)",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "a loop drawn by hand: answer → critique against the rules → revision → learn",
+     "facts": [
+      {
+       "id": "F110",
+       "value": null,
+       "unit": null,
+       "as_of": "2022-12-15",
+       "claim": "Constitutional AI method: the model generates self-critiques and revisions, then is fine-tuned on the revised responses",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Constitutional AI: Harmlessness from AI Feedback",
+       "publisher": "arXiv (Anthropic)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#b8613f",
+    "light": "flat Print daylight, pale sage paper",
+    "mood": "rules written down: paper, pen, a model correcting itself",
+    "day": true
+   },
+   "from": 6600,
+   "to": 7288,
+   "lines": [
+    {
+     "id": "L06.01.01",
+     "speaker": "NARRATOR",
+     "text": "Their first answer was a method.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F109"
+     ],
+     "from": 6600,
+     "to": 6644
+    },
+    {
+     "id": "L06.01.02",
+     "speaker": "NARRATOR",
+     "text": "In December 2022, they published a paper called Constitutional AI.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F109"
+     ],
+     "from": 6659,
+     "to": 6781
+    },
+    {
+     "id": "L06.01.03",
+     "speaker": "NARRATOR",
+     "text": "In it, the only human oversight is a list of rules, or principles.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F109"
+     ],
+     "from": 6796,
+     "to": 6904
+    },
+    {
+     "id": "L06.01.04",
+     "speaker": "NARRATOR",
+     "text": "The model writes an answer, critiques it against those rules, revises it, and then learns from the revised answers.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F110"
+     ],
+     "from": 6919,
+     "to": 7112
+    },
+    {
+     "id": "L06.01.05",
+     "speaker": "NARRATOR",
+     "text": "Not quite learning from its mistakes. More like marking its own homework with the rulebook open.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F110"
+     ],
+     "from": 7127,
+     "to": 7274
+    }
+   ]
+  },
+  {
+   "id": "B06.02",
+   "section": "S06",
+   "sectionTitle": "Rules written down",
+   "context": "Claude",
+   "where": "a launch page on a laptop, three partner names on sticky notes",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a launch page on a laptop, three partner names on sticky notes",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2023,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees the product arrive, from nothing",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"14 March 2023\"",
+     "facts": [
+      {
+       "id": "F112",
+       "value": null,
+       "unit": null,
+       "as_of": "2023-03-14",
+       "claim": "Claude introduced on 14 March 2023, after months of work with partners Notion, Quora and DuckDuckGo",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Introducing Claude",
+       "publisher": "Anthropic"
+      }
+     ]
+    },
+    {
+     "text": "revenue counter at $0",
+     "facts": [
+      {
+       "id": "F021",
+       "value": 17.0,
+       "unit": "USD bn",
+       "as_of": "2026-09-30",
+       "claim": "Revenue from $0 at commercial launch (Q1 2023) to $17.0bn in the quarter to 30 Sep 2026 (company account)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F021"
+   ],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#b8613f",
+    "light": "flat Print daylight, pale sage paper",
+    "mood": "rules written down: paper, pen, a model correcting itself",
+    "day": true
+   },
+   "from": 7288,
+   "to": 7637,
+   "lines": [
+    {
+     "id": "L06.02.01",
+     "speaker": "NARRATOR",
+     "text": "On 14 March 2023, the company introduced Claude.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F112"
+     ],
+     "from": 7288,
+     "to": 7391
+    },
+    {
+     "id": "L06.02.02",
+     "speaker": "NARRATOR",
+     "text": "Behind it: months of work with partners such as Notion, Quora and DuckDuckGo.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F112"
+     ],
+     "from": 7406,
+     "to": 7549
+    },
+    {
+     "id": "L06.02.03",
+     "speaker": "NARRATOR",
+     "text": "Revenue until then: zero.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F021"
+     ],
+     "from": 7564,
+     "to": 7622
+    }
+   ]
+  },
+  {
+   "id": "B06.03",
+   "section": "S06",
+   "sectionTitle": "Rules written down",
+   "context": "The lean years (Franco's addition)",
+   "where": "the office late at night, most desks empty, one lamp on; then the file, two investor cards pinned to it",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the office late at night, most desks empty, one lamp on",
+     "set": "room",
+     "who": []
+    },
+    {
+     "line": 3,
+     "where": "the file, two investor cards pinned to it",
+     "set": "room",
+     "who": []
+    }
+   ],
+   "year": 2023,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer understands that a company with no revenue lives on other people's money",
+   "who": [],
+   "show": [
+    {
+     "text": "empty chairs at night (mood only: no source describes the team's morale)",
+     "facts": [
+      {
+       "id": "F153",
+       "value": 1500000000,
+       "unit": "USD",
+       "as_of": "2026-11-18",
+       "claim": "Anthropic has had a net loss in every year since its 2021 founding; net loss 2023 $1.5bn (Claude launched Q1 2023, F067), 2024 $8.3bn, 2025 $42.0bn; these include fair-value changes on convertible notes etc. of $1.0bn, $5.4bn and $34.3bn (no 2021-2022 figures disclosed)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "investor card \"FTX\" stamped \"estate sale, 2024\"; investor card \"Amazon · convertible notes, 2023\"",
+     "facts": [
+      {
+       "id": "F058",
+       "value": 884,
+       "unit": "USD m",
+       "as_of": "2024-03-22",
+       "claim": "FTX estate agreed to sell most of its Anthropic stake for $884m (March 2024)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "FTX estate selling majority stake in AI startup Anthropic for $884 million",
+       "publisher": "CNBC (via NBC San Diego)"
+      },
+      {
+       "id": "F053",
+       "value": 2.0928,
+       "unit": "USD",
+       "as_of": "2026-09-30",
+       "claim": "Amazon 2023 notes convert at $2.0928 per share (or the IPO price if lower)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F053",
+    "F058",
+    "F153"
+   ],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#b8613f",
+    "light": "flat Print daylight, pale sage paper",
+    "mood": "rules written down: paper, pen, a model correcting itself",
+    "day": true
+   },
+   "from": 7637,
+   "to": 8562,
+   "lines": [
+    {
+     "id": "L06.03.01",
+     "speaker": "NARRATOR",
+     "text": "Among its backers was FTX, the crypto exchange. After FTX went bankrupt, the FTX estate agreed to sell most of that stake.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F058"
+     ],
+     "from": 7637,
+     "to": 7863
+    },
+    {
+     "id": "L06.03.02",
+     "speaker": "NARRATOR",
+     "text": "In 2023, Amazon lent the company money through convertible notes.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F053"
+     ],
+     "from": 7878,
+     "to": 8004
+    },
+    {
+     "id": "L06.03.03",
+     "speaker": "NARRATOR",
+     "text": "A convertible note is a loan that can turn into shares later, instead of being paid back in cash.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F150"
+     ],
+     "from": 8019,
+     "to": 8180
+    },
+    {
+     "id": "L06.03.04",
+     "speaker": "NARRATOR",
+     "text": "Keep that in mind. Those loans come back at the end of this story.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 8195,
+     "to": 8298
+    },
+    {
+     "id": "L06.03.05",
+     "speaker": "NARRATOR",
+     "text": "And by its own account, the company has lost money every year since it was founded.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F153"
+     ],
+     "from": 8313,
+     "to": 8434
+    },
+    {
+     "id": "L06.03.06",
+     "speaker": "NARRATOR",
+     "text": "The method was ready. But would anyone pay for a careful model?",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 8449,
+     "to": 8547
+    }
+   ]
+  },
+  {
+   "id": "B07.01",
+   "section": "S07",
+   "sectionTitle": "Three sizes",
+   "context": "The first dollars",
+   "where": "the revenue counter on the file, a few bills under a lamp",
+   "set": "counter",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the revenue counter on the file, a few bills under a lamp",
+     "set": "counter",
+     "who": []
+    }
+   ],
+   "year": 2024,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees the first real money",
+   "who": [],
+   "show": [],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F022"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#262626",
+    "light": "bright Print paper",
+    "mood": "three sizes: playful cut-outs, brightening",
+    "day": true
+   },
+   "from": 8562,
+   "to": 8656,
+   "lines": [
+    {
+     "id": "L07.01.01",
+     "speaker": "NARRATOR",
+     "text": "The first year brought in $41 million.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [
+      "$41 million"
+     ],
+     "facts": [
+      "F022"
+     ],
+     "from": 8562,
+     "to": 8641
+    }
+   ]
+  },
+  {
+   "id": "B07.02",
+   "section": "S07",
+   "sectionTitle": "Three sizes",
+   "context": "Haiku, Sonnet, Opus",
+   "where": "three paper cut-outs of increasing size on the table",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "three paper cut-outs of increasing size on the table",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2024,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer understands the three sizes at a glance",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"March 2024\"",
+     "facts": [
+      {
+       "id": "F113",
+       "value": null,
+       "unit": null,
+       "as_of": "2024-03-04",
+       "claim": "Claude 3 family: Haiku, Sonnet and Opus, in ascending order of capability",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Introducing the next generation of Claude",
+       "publisher": "Anthropic"
+      }
+     ]
+    },
+    {
+     "text": "three cut-outs labelled Haiku, Sonnet, Opus, with arrows \"faster, cheaper\" and \"more capable\"",
+     "facts": [
+      {
+       "id": "F113",
+       "value": null,
+       "unit": null,
+       "as_of": "2024-03-04",
+       "claim": "Claude 3 family: Haiku, Sonnet and Opus, in ascending order of capability",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Introducing the next generation of Claude",
+       "publisher": "Anthropic"
+      },
+      {
+       "id": "F114",
+       "value": null,
+       "unit": null,
+       "as_of": "2024-03-04",
+       "claim": "The three Claude 3 models let users choose the balance of intelligence, speed and cost",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Introducing the next generation of Claude",
+       "publisher": "Anthropic"
+      }
+     ]
+    },
+    {
+     "text": "today, four classes: Mythos, Opus, Sonnet, Haiku",
+     "facts": [
+      {
+       "id": "F116",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-11-18",
+       "claim": "Today's model family: four classes, Mythos (incl. Fable), Opus, Sonnet, Haiku",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F023"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#262626",
+    "light": "bright Print paper",
+    "mood": "three sizes: playful cut-outs, brightening",
+    "day": true
+   },
+   "from": 8656,
+   "to": 9571,
+   "lines": [
+    {
+     "id": "L07.02.01",
+     "speaker": "NARRATOR",
+     "text": "In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F113"
+     ],
+     "from": 8656,
+     "to": 8860
+    },
+    {
+     "id": "L07.02.02",
+     "speaker": "NARRATOR",
+     "text": "Three models, one family. The smallest is the fastest. The biggest is the most capable.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F113"
+     ],
+     "from": 8875,
+     "to": 9031
+    },
+    {
+     "id": "L07.02.03",
+     "speaker": "NARRATOR",
+     "text": "Customers could pick their balance of intelligence, speed and cost.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F114"
+     ],
+     "from": 9046,
+     "to": 9160
+    },
+    {
+     "id": "L07.02.04",
+     "speaker": "NARRATOR",
+     "text": "By the company's account, that launch widened who could buy it, and adoption followed.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F115"
+     ],
+     "from": 9175,
+     "to": 9312
+    },
+    {
+     "id": "L07.02.05",
+     "speaker": "NARRATOR",
+     "text": "Revenue in 2024: $386 million.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [
+      "$386 million"
+     ],
+     "facts": [
+      "F023"
+     ],
+     "from": 9327,
+     "to": 9435
+    },
+    {
+     "id": "L07.02.06",
+     "speaker": "NARRATOR",
+     "text": "But so far, Claude mostly talked. Could it do the work itself?",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 9450,
+     "to": 9556
+    }
+   ]
+  },
+  {
+   "id": "B08.01",
+   "section": "S08",
+   "sectionTitle": "Hands on the computer",
+   "context": "Computer use",
+   "where": "a computer screen; a cursor moves on its own",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a computer screen; a cursor moves on its own",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2024,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees the step from talking to doing",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"October 2024 · public beta\"",
+     "facts": [
+      {
+       "id": "F117",
+       "value": null,
+       "unit": null,
+       "as_of": "2024-10-22",
+       "claim": "Computer use (public beta, 22 Oct 2024): Claude uses computers by looking at a screen, moving a cursor, clicking and typing",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+       "publisher": "Anthropic"
+      }
+     ]
+    },
+    {
+     "text": "the cursor clicks, a form fills itself, a label \"still experimental\"",
+     "facts": [
+      {
+       "id": "F117",
+       "value": null,
+       "unit": null,
+       "as_of": "2024-10-22",
+       "claim": "Computer use (public beta, 22 Oct 2024): Claude uses computers by looking at a screen, moving a cursor, clicking and typing",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+       "publisher": "Anthropic"
+      },
+      {
+       "id": "F118",
+       "value": null,
+       "unit": null,
+       "as_of": "2024-10-22",
+       "claim": "Anthropic called computer use still experimental at launch",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+       "publisher": "Anthropic"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#262626",
+    "light": "Print with the screen as the one bright source",
+    "mood": "hands on the computer: a cursor that moves by itself",
+    "day": false
+   },
+   "from": 9571,
+   "to": 10332,
+   "lines": [
+    {
+     "id": "L08.01.01",
+     "speaker": "NARRATOR",
+     "text": "In October 2024, Anthropic put a new skill in public beta: computer use.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F117"
+     ],
+     "from": 9571,
+     "to": 9722
+    },
+    {
+     "id": "L08.01.02",
+     "speaker": "NARRATOR",
+     "text": "It could use a computer: look at a screen, move a cursor, click and type.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F117"
+     ],
+     "from": 9737,
+     "to": 9857
+    },
+    {
+     "id": "L08.01.03",
+     "speaker": "NARRATOR",
+     "text": "The company itself called it still experimental.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F118"
+     ],
+     "from": 9872,
+     "to": 9951
+    },
+    {
+     "id": "L08.01.04",
+     "speaker": "NARRATOR",
+     "text": "Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F119"
+     ],
+     "from": 9966,
+     "to": 10186
+    },
+    {
+     "id": "L08.01.05",
+     "speaker": "NARRATOR",
+     "text": "And inside the company, one engineer was already letting it type in his terminal.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F120",
+      "F122"
+     ],
+     "from": 10201,
+     "to": 10317
+    }
+   ]
+  },
+  {
+   "id": "B09.01",
+   "section": "S09",
+   "sectionTitle": "The side project",
+   "context": "Boris",
+   "where": "an engineer's desk, a terminal window, headphones on the desk",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "an engineer's desk, a terminal window, headphones on the desk",
+     "set": "workshop",
+     "who": [
+      "CH22"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [
+    "Boris Cherny, engineer at Anthropic"
+   ],
+   "intent": "the viewer meets the builder through his own words, read by the narrator",
+   "who": [
+    {
+     "id": "CH22",
+     "label": "Boris Cherny",
+     "real": true,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "caption card \"Boris Cherny, engineer at Anthropic\"",
+     "facts": [
+      {
+       "id": "F120",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Boris Cherny: Claude Code had no master plan; after joining Anthropic he experimented with the model through the public API",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      }
+     ]
+    },
+    {
+     "text": "CH22 silent at his desk; his quotes appear as typed lines in the terminal",
+     "facts": [
+      {
+       "id": "F121",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Cherny's early terminal experiment looked at the music he was listening to and reacted to it (it did not make music)",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      },
+      {
+       "id": "F122",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Cherny then gave it access to the terminal and the ability to code",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      },
+      {
+       "id": "F123",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Internal daily-user chart for the tool went vertical for days",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      }
+     ]
+    },
+    {
+     "text": "an internal chart line going straight up",
+     "facts": [
+      {
+       "id": "F123",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Internal daily-user chart for the tool went vertical for days",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      }
+     ]
+    },
+    {
+     "text": "file card \"the first team: Boris, Sid, Ben\" (F123 and F124 merged into one card, plan S09)",
+     "facts": [
+      {
+       "id": "F124",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Cat Wu: the original Claude Code team was Boris, Sid and Ben",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#1f2a30",
+    "light": "Print office, terminal as the one deep tone",
+    "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
+    "day": false
+   },
+   "from": 10332,
+   "to": 11190,
+   "lines": [
+    {
+     "id": "L09.01.01",
+     "speaker": "NARRATOR",
+     "text": "His name is Boris Cherny. He says Claude Code had no master plan.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F120"
+     ],
+     "from": 10332,
+     "to": 10447
+    },
+    {
+     "id": "L09.01.02",
+     "speaker": "NARRATOR",
+     "text": "His first terminal tool did something odd. In his words, it would \"look at what music I was listening to and react to that\".",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F121"
+     ],
+     "from": 10462,
+     "to": 10669
+    },
+    {
+     "id": "L09.01.03",
+     "speaker": "NARRATOR",
+     "text": "Then, he says, \"I gave it access to the terminal and the ability to code\".",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F122"
+     ],
+     "from": 10684,
+     "to": 10808
+    },
+    {
+     "id": "L09.01.04",
+     "speaker": "NARRATOR",
+     "text": "Colleagues started using it. He remembers the chart of internal users: \"it was vertical, like, for days\".",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F123"
+     ],
+     "from": 10823,
+     "to": 11005
+    },
+    {
+     "id": "L09.01.05",
+     "speaker": "NARRATOR",
+     "text": "A small team formed around it, and the side project became a core tool inside the company.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F124",
+      "F125"
+     ],
+     "from": 11020,
+     "to": 11175
+    }
+   ]
+  },
+  {
+   "id": "B09.02",
+   "section": "S09",
+   "sectionTitle": "The side project",
+   "context": "The stubborn bug",
+   "where": "a developer's flat at night, one desk lamp, a terminal",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a developer's flat at night, one desk lamp, a terminal",
+     "set": "workshop",
+     "who": [
+      "CH02"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction — illustration, fictional developer",
+   "captions": [],
+   "intent": "the viewer feels what developers felt the first time",
+   "who": [
+    {
+     "id": "CH02",
+     "label": "the developer",
+     "real": false,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Reconstruction — illustration, fictional developer\"",
+     "facts": []
+    },
+    {
+     "text": "close-up on the developer's face when the test turns green",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#1f2a30",
+    "light": "Print office, terminal as the one deep tone",
+    "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
+    "day": false
+   },
+   "from": 11190,
+   "to": 11437,
+   "lines": [
+    {
+     "id": "L09.02.01",
+     "speaker": "CH02",
+     "text": "Okay. Find the bug I've been chasing all week.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 11190,
+     "to": 11270
+    },
+    {
+     "id": "L09.02.02",
+     "speaker": "CH02",
+     "text": "Oh. It fixed it. And it wrote the test.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 11285,
+     "to": 11354
+    },
+    {
+     "id": "L09.02.03",
+     "speaker": "CH02",
+     "text": "Now I have to check the test.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 11369,
+     "to": 11422
+    }
+   ]
+  },
+  {
+   "id": "B09.03",
+   "section": "S09",
+   "sectionTitle": "The side project",
+   "context": "Feet on the table (Franco's scene FS3)",
+   "where": "the same developer's flat, the next afternoon; then a teenager's bedroom",
+   "set": "bedroom",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the same developer's flat, the next afternoon",
+     "set": "bedroom",
+     "who": [
+      "CH02",
+      "CH43"
+     ]
+    },
+    {
+     "line": 0,
+     "where": "a teenager's bedroom",
+     "set": "bedroom",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer sees the tool change how a working day feels, and who can build",
+   "who": [
+    {
+     "id": "CH02",
+     "label": "the developer",
+     "real": false,
+     "speaks": false
+    },
+    {
+     "id": "CH43",
+     "label": "the teenager",
+     "real": false,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — fictional people\"",
+     "facts": []
+    },
+    {
+     "text": "the developer drinks tea, feet on the table, while the laptop writes code by itself",
+     "facts": []
+    },
+    {
+     "text": "cut to a teenager in front of a simple website on a laptop",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#1f2a30",
+    "light": "Print office, terminal as the one deep tone",
+    "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
+    "day": false
+   },
+   "from": 11437,
+   "to": 11490,
+   "lines": [
+    {
+     "id": "L09.03.01",
+     "speaker": "CH43",
+     "text": "Wait… I made that?",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 11437,
+     "to": 11475
+    }
+   ]
+  },
+  {
+   "id": "B09.04",
+   "section": "S09",
+   "sectionTitle": "The side project",
+   "context": "The launch and the survey",
+   "where": "the file, a launch card, then a survey chart drawn by hand",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the file, a launch card",
+     "set": "workshop",
+     "who": []
+    },
+    {
+     "line": 3,
+     "where": "a survey chart drawn by hand",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees a side project become a business",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"February 2025 · research preview\" then \"May 2025 · launch\"",
+     "facts": [
+      {
+       "id": "F037",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-02-24",
+       "claim": "Claude Code introduced on 24 Feb 2025 as a limited research preview, alongside Claude 3.7 Sonnet",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Claude 3.7 Sonnet and Claude Code",
+       "publisher": "Anthropic (company release)"
+      },
+      {
+       "id": "F038",
+       "value": 500,
+       "unit": "USD m",
+       "as_of": "2025-09-02",
+       "claim": "Claude Code full launch in May 2025 and over $500m run-rate revenue by Sep 2025 (company account)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic raises Series F at $183B post-money valuation",
+       "publisher": "Anthropic (company release)"
+      }
+     ]
+    },
+    {
+     "text": "on screen only: 47% in the US; 18% in January 2026",
+     "facts": [
+      {
+       "id": "F128",
+       "value": 0.39,
+       "unit": "ratio",
+       "as_of": "2026-08",
+       "claim": "JetBrains survey: about 39% of professional developers used Claude Code at work in May-July 2026, up from 18% in January (47% in the US)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "AI coding agent adoption in 2026",
+       "publisher": "JetBrains Research"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F038",
+    "F128",
+    "F148"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#1f2a30",
+    "light": "Print office, terminal as the one deep tone",
+    "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
+    "day": false
+   },
+   "from": 11490,
+   "to": 12629,
+   "lines": [
+    {
+     "id": "L09.04.01",
+     "speaker": "NARRATOR",
+     "text": "In February 2025, Anthropic opened Claude Code as a research preview. The full launch came in May.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F037",
+      "F038"
+     ],
+     "from": 11490,
+     "to": 11677
+    },
+    {
+     "id": "L09.04.02",
+     "speaker": "NARRATOR",
+     "text": "By September, the company said, Claude Code was already generating over $500 million in run-rate revenue.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [
+      "$500 million"
+     ],
+     "facts": [
+      "F038"
+     ],
+     "from": 11692,
+     "to": 11887
+    },
+    {
+     "id": "L09.04.03",
+     "speaker": "NARRATOR",
+     "text": "Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F148"
+     ],
+     "from": 11902,
+     "to": 12067
+    },
+    {
+     "id": "L09.04.04",
+     "speaker": "NARRATOR",
+     "text": "It's a speed, not money already in the bank.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 12082,
+     "to": 12156
+    },
+    {
+     "id": "L09.04.05",
+     "speaker": "NARRATOR",
+     "text": "In mid-2026, JetBrains surveyed about fifteen thousand developers. JetBrains sells its own AI coding tools.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F128"
+     ],
+     "from": 12171,
+     "to": 12375
+    },
+    {
+     "id": "L09.04.06",
+     "speaker": "NARRATOR",
+     "text": "Around 39 percent of professional developers said they used Claude Code at work.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [
+      "39 percent"
+     ],
+     "facts": [
+      "F128"
+     ],
+     "from": 12390,
+     "to": 12519
+    },
+    {
+     "id": "L09.04.07",
+     "speaker": "NARRATOR",
+     "text": "Developers took it up. Then the money came running.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 12534,
+     "to": 12614
+    }
+   ]
+  },
+  {
+   "id": "B10.01",
+   "section": "S10",
+   "sectionTitle": "The money follows",
+   "context": "The rounds",
+   "where": "the file; three funding-round cards pinned one above the other, each higher",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the file; three funding-round cards pinned one above the other, each higher",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees the price of the company climb in steps",
+   "who": [],
+   "show": [
+    {
+     "text": "the three round cards with their dates and valuations, the stamped amount in the corner",
+     "facts": [
+      {
+       "id": "F040",
+       "value": 183,
+       "unit": "USD bn",
+       "as_of": "2025-09-02",
+       "claim": "Series F: $13bn at $183bn post-money, led by ICONIQ (2 Sep 2025)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic raises Series F at $183B post-money valuation",
+       "publisher": "Anthropic (company release)"
+      },
+      {
+       "id": "F042",
+       "value": 380,
+       "unit": "USD bn",
+       "as_of": "2026-02-12",
+       "claim": "Series G: $30bn at $380bn post-money, led by GIC and Coatue (12 Feb 2026)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
+       "publisher": "Anthropic (company release)"
+      },
+      {
+       "id": "F044",
+       "value": 965,
+       "unit": "USD bn",
+       "as_of": "2026-05-28",
+       "claim": "Series H: $65bn at $965bn post-money (28 May 2026)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+       "publisher": "Anthropic (company release)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F024",
+    "F040",
+    "F042",
+    "F044"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#262626",
+    "light": "bright Print; desk interlude in Lamp",
+    "mood": "the money follows: staircase of rounds, falling software tickers",
+    "day": true
+   },
+   "from": 12629,
+   "to": 13717,
+   "lines": [
+    {
+     "id": "L10.01.01",
+     "speaker": "NARRATOR",
+     "text": "In 2025, revenue reached $4.6 billion.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [
+      "$4.6 billion"
+     ],
+     "facts": [
+      "F024"
+     ],
+     "from": 12629,
+     "to": 12742
+    },
+    {
+     "id": "L10.01.02",
+     "speaker": "NARRATOR",
+     "text": "And private investors kept paying a higher price for the company.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F040"
+     ],
+     "from": 12757,
+     "to": 12851
+    },
+    {
+     "id": "L10.01.03",
+     "speaker": "NARRATOR",
+     "text": "Here is how a funding round works.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F149"
+     ],
+     "from": 12866,
+     "to": 12915
+    },
+    {
+     "id": "L10.01.04",
+     "speaker": "NARRATOR",
+     "text": "Investors put money into the company and get shares in return.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F149"
+     ],
+     "from": 12930,
+     "to": 13032
+    },
+    {
+     "id": "L10.01.05",
+     "speaker": "NARRATOR",
+     "text": "The price they agree on puts a value on the whole company, new money included. That is its valuation.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F149"
+     ],
+     "from": 13047,
+     "to": 13219
+    },
+    {
+     "id": "L10.01.06",
+     "speaker": "NARRATOR",
+     "text": "Each new round set a higher price than the last.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F040",
+      "F042",
+      "F044"
+     ],
+     "from": 13234,
+     "to": 13308
+    },
+    {
+     "id": "L10.01.07",
+     "speaker": "NARRATOR",
+     "text": "September 2025: valued at $183 billion.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F040"
+     ],
+     "from": 13323,
+     "to": 13462
+    },
+    {
+     "id": "L10.01.08",
+     "speaker": "NARRATOR",
+     "text": "February 2026: $380 billion.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F042"
+     ],
+     "from": 13477,
+     "to": 13577
+    },
+    {
+     "id": "L10.01.09",
+     "speaker": "NARRATOR",
+     "text": "May 2026: $965 billion.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [
+      "$965 billion"
+     ],
+     "facts": [
+      "F044"
+     ],
+     "from": 13592,
+     "to": 13702
+    }
+   ]
+  },
+  {
+   "id": "B10.02",
+   "section": "S10",
+   "sectionTitle": "The money follows",
+   "context": "The desk",
+   "where": "the illustrated IPO desk at night, Lamp key; the banker at the desk, the investor on the line",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the illustrated IPO desk at night, Lamp key; the banker at the desk, the investor on the line",
+     "set": "workshop",
+     "who": [
+      "CH11",
+      "CH03",
+      "CH31"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer hears the doubt they are feeling, said out loud",
+   "who": [
+    {
+     "id": "CH11",
+     "label": "the banker",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH31",
+     "label": "desk staff and floor traders",
+     "real": false,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — fictional banker and investor\"",
+     "facts": []
+    },
+    {
+     "text": "close-up on the investor at \"That's a queue\"",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#262626",
+    "light": "bright Print; desk interlude in Lamp",
+    "mood": "the money follows: staircase of rounds, falling software tickers",
+    "day": true
+   },
+   "from": 13717,
+   "to": 14209,
+   "lines": [
+    {
+     "id": "L10.02.01",
+     "speaker": "CH03",
+     "text": "Explain it to me. Why would anyone pay that much for a company that was sitting in a park not long ago?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 13717,
+     "to": 13901
+    },
+    {
+     "id": "L10.02.02",
+     "speaker": "CH11",
+     "text": "Because at every round, somebody paid more than the last one.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 13916,
+     "to": 14014
+    },
+    {
+     "id": "L10.02.03",
+     "speaker": "CH03",
+     "text": "That's not a reason. That's a queue.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 14029,
+     "to": 14092
+    },
+    {
+     "id": "L10.02.04",
+     "speaker": "CH11",
+     "text": "Then look at who's using it. And who's scared of it.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 14107,
+     "to": 14194
+    }
+   ]
+  },
+  {
+   "id": "B10.03",
+   "section": "S10",
+   "sectionTitle": "The money follows",
+   "context": "The robot team (Franco's scene FS4)",
+   "where": "a small office of a fictional company, morning",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a small office of a fictional company, morning",
+     "set": "room",
+     "who": [
+      "CH44"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer pictures what a business might hand over to software",
+   "who": [
+    {
+     "id": "CH44",
+     "label": "the small-business boss",
+     "real": false,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — a picture, not how Claude works\"",
+     "facts": []
+    },
+    {
+     "text": "the boss directs a row of small drawn robots, unbranded (no mark, no logo): some write code, some answer customers, one reads market reports",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#262626",
+    "light": "bright Print; desk interlude in Lamp",
+    "mood": "the money follows: staircase of rounds, falling software tickers",
+    "day": true
+   },
+   "from": 14209,
+   "to": 14284,
+   "lines": [
+    {
+     "id": "L10.03.01",
+     "speaker": "CH44",
+     "text": "Right. Who's on the invoices today?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 14209,
+     "to": 14269
+    }
+   ]
+  },
+  {
+   "id": "B10.04",
+   "section": "S10",
+   "sectionTitle": "The money follows",
+   "context": "The selloff",
+   "where": "a wall of stock tickers turning red",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a wall of stock tickers turning red",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees that the market was scared of what Claude could replace",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"30 January 2026 · Claude Cowork plugins\"",
+     "facts": [
+      {
+       "id": "F132",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-01-30",
+       "claim": "Claude Cowork plugins (legal, finance, data marketing), released 30 Jan 2026, were seen by some investors as a potential replacement for enterprise products; software stocks fell in early February",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "New AI tool hammered software stocks this week",
+       "publisher": "ABC News (Good Morning America)"
+      }
+     ]
+    },
+    {
+     "text": "two tickers falling, Thomson Reuters and LegalZoom",
+     "facts": [
+      {
+       "id": "F133",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-02-03",
+       "claim": "Thomson Reuters and LegalZoom each fell more than 15% in one day of the selloff",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "New AI tool hammered software stocks this week",
+       "publisher": "ABC News (Good Morning America)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F074",
+    "F132",
+    "F133"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#262626",
+    "light": "bright Print; desk interlude in Lamp",
+    "mood": "the money follows: staircase of rounds, falling software tickers",
+    "day": true
+   },
+   "from": 14284,
+   "to": 15000,
+   "lines": [
+    {
+     "id": "L10.04.01",
+     "speaker": "NARRATOR",
+     "text": "In late January 2026, Anthropic released Claude Cowork plugins for legal, finance and marketing work.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F132"
+     ],
+     "from": 14284,
+     "to": 14470
+    },
+    {
+     "id": "L10.04.02",
+     "speaker": "NARRATOR",
+     "text": "ABC News reported that some investors saw them as a possible replacement for widely used business software.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F132"
+     ],
+     "from": 14485,
+     "to": 14667
+    },
+    {
+     "id": "L10.04.03",
+     "speaker": "NARRATOR",
+     "text": "Days later, software stocks fell. Thomson Reuters and LegalZoom each lost more than 15 percent in one day.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F133"
+     ],
+     "from": 14682,
+     "to": 14892
+    },
+    {
+     "id": "L10.04.04",
+     "speaker": "NARRATOR",
+     "text": "Weeks later, the government moved against Anthropic.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F074"
+     ],
+     "from": 14907,
+     "to": 14985
+    }
+   ]
+  },
+  {
+   "id": "B11.01",
+   "section": "S11",
+   "sectionTitle": "No to the Pentagon",
+   "context": "The order",
+   "where": "a cold grey government corridor, an order on paper",
+   "set": "room",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a cold grey government corridor, an order on paper",
+     "set": "room",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer understands the clash and hears both sides in their own words",
+   "who": [],
+   "show": [
+    {
+     "text": "card \"February 2026\"",
+     "facts": [
+      {
+       "id": "F074",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-02",
+       "claim": "Feb 2026: the President directed agencies to stop using Anthropic and the Secretary of War ordered it designated a supply-chain risk (formal designations in early March), after its stance on surveillance and autonomous weapons (company account)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "the post on X, quoted and attributed to Pete Hegseth",
+     "facts": [
+      {
+       "id": "F142",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-02-27",
+       "claim": "Hegseth (government's stated reason): warfighters will never be held hostage by the ideological whims of Big Tech",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Hegseth declares Anthropic a supply chain risk to national security",
+       "publisher": "Yahoo News"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F074",
+    "F142",
+    "F143"
+   ],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "cold grey Print",
+    "mood": "no to the Pentagon: cold, formal, rulings side by side",
+    "day": true
+   },
+   "from": 15000,
+   "to": 16043,
+   "lines": [
+    {
+     "id": "L11.01.01",
+     "speaker": "NARRATOR",
+     "text": "By the prospectus's account, Anthropic had drawn two lines in public.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F074"
+     ],
+     "from": 15000,
+     "to": 15111
+    },
+    {
+     "id": "L11.01.02",
+     "speaker": "NARRATOR",
+     "text": "Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F074"
+     ],
+     "from": 15126,
+     "to": 15290
+    },
+    {
+     "id": "L11.01.03",
+     "speaker": "NARRATOR",
+     "text": "In February 2026, the President directed federal agencies to stop using Anthropic.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F074"
+     ],
+     "from": 15305,
+     "to": 15453
+    },
+    {
+     "id": "L11.01.04",
+     "speaker": "NARRATOR",
+     "text": "The Pentagon's chief, Pete Hegseth, ordered the company designated a supply-chain risk. His reason, as he wrote on X:",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F074",
+      "F142"
+     ],
+     "from": 15468,
+     "to": 15681
+    },
+    {
+     "id": "L11.01.05",
+     "speaker": "NARRATOR",
+     "text": "\"America's warfighters will never be held hostage by the ideological whims of Big Tech\".",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F142"
+     ],
+     "from": 15696,
+     "to": 15841
+    },
+    {
+     "id": "L11.01.06",
+     "speaker": "NARRATOR",
+     "text": "He also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F143"
+     ],
+     "from": 15856,
+     "to": 16028
+    }
+   ]
+  },
+  {
+   "id": "B11.02",
+   "section": "S11",
+   "sectionTitle": "No to the Pentagon",
+   "context": "Two courts",
+   "where": "two court rulings side by side on a grey table",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "two court rulings side by side on a grey table",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees that the courts disagree",
+   "who": [],
+   "show": [
+    {
+     "text": "the district court ruling and the appeals court opinion, side by side, each quoted; the majority's line: \"these restrictions have stopped Claude from performing tasks requested by government users\"",
+     "facts": [
+      {
+       "id": "F076",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-08-27",
+       "claim": "Judge Lin: the actions aimed to make a public example of Anthropic for its 'arrogance'",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Judge says Pentagon's measures against Anthropic were 'illegal and baseless'",
+       "publisher": "Associated Press (via PBS NewsHour)"
+      },
+      {
+       "id": "F077",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-09-25",
+       "claim": "Judge Katsas, for the D.C. Circuit majority (2-1) upholding the §4713 supply-chain designation, cited Claude refusing government tasks",
+       "risk": "sensitive",
+       "type": "opinion",
+       "status": "verified",
+       "source": "DC Circuit finds Pentagon justified in labeling Anthropic supply chain risk",
+       "publisher": "Courthouse News Service"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F075",
+    "F076",
+    "F077",
+    "F082"
+   ],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "cold grey Print",
+    "mood": "no to the Pentagon: cold, formal, rulings side by side",
+    "day": true
+   },
+   "from": 16043,
+   "to": 16531,
+   "lines": [
+    {
+     "id": "L11.02.01",
+     "speaker": "NARRATOR",
+     "text": "Anthropic went to court.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F075"
+     ],
+     "from": 16043,
+     "to": 16082
+    },
+    {
+     "id": "L11.02.02",
+     "speaker": "NARRATOR",
+     "text": "Judge Rita Lin found the measures were meant to make a public example of Anthropic.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F076"
+     ],
+     "from": 16097,
+     "to": 16216
+    },
+    {
+     "id": "L11.02.03",
+     "speaker": "NARRATOR",
+     "text": "For what she called its \"arrogance\" in criticising the government.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F076"
+     ],
+     "from": 16231,
+     "to": 16324
+    },
+    {
+     "id": "L11.02.04",
+     "speaker": "NARRATOR",
+     "text": "But an appeals court in Washington, two judges to one, upheld one of the two designations as proper.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F077",
+      "F082"
+     ],
+     "from": 16339,
+     "to": 16516
+    }
+   ]
+  },
+  {
+   "id": "B11.03",
+   "section": "S11",
+   "sectionTitle": "No to the Pentagon",
+   "context": "Side by side",
+   "where": "the two rulings, a stamp between them, still",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the two rulings, a stamp between them, still",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer weighs it alone for a moment",
+   "who": [],
+   "show": [],
+   "sound": [
+    "a cold room tone, no music"
+   ],
+   "silence_s": 3.0,
+   "sensitive": [],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "cold grey Print",
+    "mood": "no to the Pentagon: cold, formal, rulings side by side",
+    "day": true
+   },
+   "from": 16531,
+   "to": 16621,
+   "lines": []
+  },
+  {
+   "id": "B11.04",
+   "section": "S11",
+   "sectionTitle": "No to the Pentagon",
+   "context": "Not final",
+   "where": "the rulings slide into the file",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the rulings slide into the file",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer knows the fight is still open",
+   "who": [],
+   "show": [
+    {
+     "text": "stamp \"under appeal, not final\"",
+     "facts": [
+      {
+       "id": "F081",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-11-18",
+       "claim": "The government appealed Judge Lin's preliminary injunction and her final judgment (company account, prospectus of 18 Nov 2026)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      },
+      {
+       "id": "F144",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-10-14",
+       "claim": "Anthropic asked the full D.C. Circuit to rehear the supply-chain case (Oct 2026); no decision found by 11 Dec 2026",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic Seeks Full Appeals Court Review of Pentagon Ban",
+       "publisher": "BankInfoSecurity (ISMG)"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F081",
+    "F144"
+   ],
+   "palette": {
+    "key": "#c9cfb6",
+    "accent": "#262626",
+    "light": "cold grey Print",
+    "mood": "no to the Pentagon: cold, formal, rulings side by side",
+    "day": true
+   },
+   "from": 16621,
+   "to": 17127,
+   "lines": [
+    {
+     "id": "L11.04.01",
+     "speaker": "NARRATOR",
+     "text": "Anthropic asked the full appeals court to hear the case again.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F144"
+     ],
+     "from": 16621,
+     "to": 16713
+    },
+    {
+     "id": "L11.04.02",
+     "speaker": "NARRATOR",
+     "text": "Not a panel of three judges this time, but the whole court.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F151"
+     ],
+     "from": 16728,
+     "to": 16825
+    },
+    {
+     "id": "L11.04.03",
+     "speaker": "NARRATOR",
+     "text": "The government appealed the other ruling. Nothing is final.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F081",
+      "F144"
+     ],
+     "from": 16840,
+     "to": 16934
+    },
+    {
+     "id": "L11.04.04",
+     "speaker": "NARRATOR",
+     "text": "One court said punished. Another upheld one designation. And the stock market was only weeks away.",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F073"
+     ],
+     "from": 16949,
+     "to": 17112
+    }
+   ]
+  },
+  {
+   "id": "B12.01",
+   "section": "S12",
+   "sectionTitle": "The bell, the loss and the bubble",
+   "context": "The price",
+   "where": "the illustrated IPO desk, Lamp; then the bright big board",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the illustrated IPO desk, Lamp",
+     "set": "workshop",
+     "who": []
+    },
+    {
+     "line": 2,
+     "where": "the bright big board",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees the deal get bigger than planned",
+   "who": [],
+   "show": [
+    {
+     "text": "on screen only: 980 million shares; first plan 825 million at $70–78",
+     "facts": [
+      {
+       "id": "F002",
+       "value": 980000000,
+       "unit": "shares",
+       "as_of": "2026-11-18",
+       "claim": "Base IPO size before the underwriters' option: shares sold",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      },
+      {
+       "id": "F014",
+       "value": 825000000,
+       "unit": "shares",
+       "as_of": "2026-11",
+       "claim": "Initial plan: 825 million shares at $70-78; raised to 980 million at $83",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic starts trading in the US after blockbuster IPO",
+       "publisher": "Al Jazeera"
+      }
+     ]
+    },
+    {
+     "text": "the stamped amount: $81.34 billion",
+     "facts": [
+      {
+       "id": "F003",
+       "value": 81340000000,
+       "unit": "USD",
+       "as_of": "2026-11-18",
+       "claim": "Base IPO gross proceeds (980 million shares at $83)",
+       "risk": "sensitive",
+       "type": "estimate",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F006",
+    "F014",
+    "F152"
+   ],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp desk, then the bright board at the bell",
+    "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
+    "day": false
+   },
+   "from": 17127,
+   "to": 18004,
+   "lines": [
+    {
+     "id": "L12.01.01",
+     "speaker": "NARRATOR",
+     "text": "An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F147"
+     ],
+     "from": 17127,
+     "to": 17346
+    },
+    {
+     "id": "L12.01.02",
+     "speaker": "NARRATOR",
+     "text": "The first plan was raised: more shares, at a higher price, $83 a share.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [
+      "$83"
+     ],
+     "facts": [
+      "F014",
+      "F001"
+     ],
+     "from": 17361,
+     "to": 17510
+    },
+    {
+     "id": "L12.01.03",
+     "speaker": "NARRATOR",
+     "text": "The base deal sold $81.3 billion of stock.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [
+      "$81.3 billion"
+     ],
+     "facts": [
+      "F003"
+     ],
+     "from": 17525,
+     "to": 17633
+    },
+    {
+     "id": "L12.01.04",
+     "speaker": "NARRATOR",
+     "text": "The banks also had the right to sell extra shares on top. They used that right in full.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F152",
+      "F004"
+     ],
+     "from": 17648,
+     "to": 17787
+    },
+    {
+     "id": "L12.01.05",
+     "speaker": "NARRATOR",
+     "text": "At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F006"
+     ],
+     "from": 17802,
+     "to": 17989
+    }
+   ]
+  },
+  {
+   "id": "B12.02",
+   "section": "S12",
+   "sectionTitle": "The bell, the loss and the bubble",
+   "context": "The bell",
+   "where": "the big board, bright",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the big board, bright",
+     "set": "workshop",
+     "who": [
+      "CH31"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer is back at the moment of the opening, now knowing the story",
+   "who": [
+    {
+     "id": "CH31",
+     "label": "desk staff and floor traders",
+     "real": false,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration\"; the frozen print of the hook comes back to life, in colour; card \"19 November 2026 · Nasdaq\"",
+     "facts": [
+      {
+       "id": "F009",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-11-19",
+       "claim": "Class A shares began trading on Nasdaq under ANT on 19 November 2026",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic announces closing of initial public offering",
+       "publisher": "Anthropic (company release)"
+      }
+     ]
+    },
+    {
+     "text": "on screen only: first trade $111.50",
+     "facts": [
+      {
+       "id": "F011",
+       "value": 111.5,
+       "unit": "USD",
+       "as_of": "2026-11-19",
+       "claim": "First trade at $111.50 (11:50am New York), close $97.17 on day one",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic starts trading in the US after blockbuster IPO",
+       "publisher": "Al Jazeera"
+      }
+     ]
+    },
+    {
+     "text": "Franco's floor scene: the floor in the first minutes of trading, fictional traders shouting and pointing at screens, no identifiable real person, no figure in any mouth",
+     "facts": []
+    }
+   ],
+   "sound": [
+    "the bell, the crowd, then the room drops away"
+   ],
+   "silence_s": 3.0,
+   "sensitive": [
+    "F011"
+   ],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp desk, then the bright board at the bell",
+    "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
+    "day": false
+   },
+   "from": 18004,
+   "to": 18094,
+   "lines": []
+  },
+  {
+   "id": "B12.03",
+   "section": "S12",
+   "sectionTitle": "The bell, the loss and the bubble",
+   "context": "The loss",
+   "where": "the desk, the prospectus open at the income statement",
+   "set": "document",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the desk, the prospectus open at the income statement",
+     "set": "document",
+     "who": [
+      "CH11",
+      "CH03"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer is scared by a number, then understands it",
+   "who": [
+    {
+     "id": "CH11",
+     "label": "the banker",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — fictional banker and investor\"",
+     "facts": []
+    },
+    {
+     "text": "the loss as a paper tower; most of it turns out to be a reflection in a mirror",
+     "facts": [
+      {
+       "id": "F027",
+       "value": -104039,
+       "unit": "USD m",
+       "as_of": "2026-09-30",
+       "claim": "Net loss, nine months to 30 Sep 2026",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      },
+      {
+       "id": "F145",
+       "value": 94300000000.0,
+       "unit": "USD",
+       "as_of": "2026-11-18",
+       "claim": "Change in fair value of convertible notes, derivative liabilities and SAFEs: $94.3bn in the nine months to 30 Sep 2026 (vs $104.0bn net loss, F027)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "on screen only: operating cash flow +$6.6 billion, nine months",
+     "facts": [
+      {
+       "id": "F031",
+       "value": 6.6,
+       "unit": "USD bn",
+       "as_of": "2026-09-30",
+       "claim": "Positive operating cash flow of $6.6bn in the nine months to 30 Sep 2026",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    },
+    {
+     "text": "close-up on the banker at \"lose\"",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F027",
+    "F030",
+    "F031",
+    "F145"
+   ],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp desk, then the bright board at the bell",
+    "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
+    "day": false
+   },
+   "from": 18094,
+   "to": 19346,
+   "lines": [
+    {
+     "id": "L12.03.01",
+     "speaker": "NARRATOR",
+     "text": "Then the number that scares people. In the first nine months of 2026, the company reported a net loss of $104.0 billion.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [
+      "$104.0 billion"
+     ],
+     "facts": [
+      "F027"
+     ],
+     "from": 18094,
+     "to": 18317
+    },
+    {
+     "id": "L12.03.02",
+     "speaker": "CH03",
+     "text": "Hold on. They lost that much? In a few months?",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 18332,
+     "to": 18402
+    },
+    {
+     "id": "L12.03.03",
+     "speaker": "CH11",
+     "text": "Read the note under it.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 18417,
+     "to": 18457
+    },
+    {
+     "id": "L12.03.04",
+     "speaker": "NARRATOR",
+     "text": "Of that loss, $94.3 billion is an accounting charge.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [
+      "$94.3 billion"
+     ],
+     "facts": [
+      "F145"
+     ],
+     "from": 18472,
+     "to": 18588
+    },
+    {
+     "id": "L12.03.05",
+     "speaker": "NARRATOR",
+     "text": "Remember the loans that can turn into shares? The company had several such instruments, not only Amazon's notes.",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F145"
+     ],
+     "from": 18603,
+     "to": 18787
+    },
+    {
+     "id": "L12.03.06",
+     "speaker": "NARRATOR",
+     "text": "As the company's value rose, those shares became worth more.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F030"
+     ],
+     "from": 18802,
+     "to": 18913
+    },
+    {
+     "id": "L12.03.07",
+     "speaker": "NARRATOR",
+     "text": "So the notes were marked up. On paper, that counts as a loss. No cash went out for it.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F030"
+     ],
+     "from": 18928,
+     "to": 19063
+    },
+    {
+     "id": "L12.03.08",
+     "speaker": "CH11",
+     "text": "The more they're worth, the more they lose.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 19078,
+     "to": 19159
+    },
+    {
+     "id": "L12.03.09",
+     "speaker": "CH03",
+     "text": "And the cash?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 19174,
+     "to": 19202
+    },
+    {
+     "id": "L12.03.10",
+     "speaker": "CH11",
+     "text": "For now, the business brings in more cash than it uses. For now.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 19217,
+     "to": 19331
+    }
+   ]
+  },
+  {
+   "id": "B12.04",
+   "section": "S12",
+   "sectionTitle": "The bell, the loss and the bubble",
+   "context": "After the bell",
+   "where": "a stock line drawn by hand on the file",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "a stock line drawn by hand on the file",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer sees the price wobble, then fly, and hears the warning",
+   "who": [],
+   "show": [
+    {
+     "text": "the stock line drawn by hand: down below the $83 line, then up to records",
+     "facts": [
+      {
+       "id": "F135",
+       "value": 73.85,
+       "unit": "USD",
+       "as_of": "2026-11-25",
+       "claim": "Post-IPO low: $73.85 intraday on 25 Nov 2026, below the $83 IPO price",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic shares rise 9.3% to record high of $122.18 after IPO slump",
+       "publisher": "Crypto Briefing"
+      },
+      {
+       "id": "F136",
+       "value": 122.18,
+       "unit": "USD",
+       "as_of": "2026-12-03",
+       "claim": "Record close $122.18 on 3 Dec 2026 after a six-session rally",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "contested",
+       "source": "Anthropic shares rise 9.3% to record high of $122.18 after IPO slump",
+       "publisher": "Crypto Briefing"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F003",
+    "F135",
+    "F136",
+    "F139",
+    "F141"
+   ],
+   "palette": {
+    "key": "#1f2a30",
+    "accent": "#ffd9a0",
+    "light": "Lamp desk, then the bright board at the bell",
+    "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
+    "day": false
+   },
+   "from": 19346,
+   "to": 20129,
+   "lines": [
+    {
+     "id": "L12.04.01",
+     "speaker": "NARRATOR",
+     "text": "Then the stock fell below its IPO price. Within a week, it touched $73.85.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [
+      "$73.85"
+     ],
+     "facts": [
+      "F135"
+     ],
+     "from": 19346,
+     "to": 19523
+    },
+    {
+     "id": "L12.04.02",
+     "speaker": "NARRATOR",
+     "text": "By early December, it was setting records above $120.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F136"
+     ],
+     "from": 19538,
+     "to": 19644
+    },
+    {
+     "id": "L12.04.03",
+     "speaker": "NARRATOR",
+     "text": "Gary Gensler, former head of the SEC, told CNN: \"It's already a bubble\".",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F139"
+     ],
+     "from": 19659,
+     "to": 19799
+    },
+    {
+     "id": "L12.04.04",
+     "speaker": "NARRATOR",
+     "text": "And the prospectus itself warns that even small drops in model performance could make customers switch to competitors.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F141"
+     ],
+     "from": 19814,
+     "to": 19996
+    },
+    {
+     "id": "L12.04.05",
+     "speaker": "NARRATOR",
+     "text": "So who paid the $81 billion, and what did they get?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [
+      "$81 billion"
+     ],
+     "facts": [
+      "F003"
+     ],
+     "from": 20011,
+     "to": 20114
+    }
+   ]
+  },
+  {
+   "id": "B13.01",
+   "section": "S13",
+   "sectionTitle": "The answer, and the bill",
+   "context": "How",
+   "where": "the file closed, the stamped amount on its cover",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the file closed, the stamped amount on its cover",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer gets the first answer, plainly",
+   "who": [],
+   "show": [
+    {
+     "text": "the three questions of the hook come back, one by one, each ticked as it is answered",
+     "facts": [
+      {
+       "id": "F003",
+       "value": 81340000000,
+       "unit": "USD",
+       "as_of": "2026-11-18",
+       "claim": "Base IPO gross proceeds (980 million shares at $83)",
+       "risk": "sensitive",
+       "type": "estimate",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F001",
+    "F002",
+    "F003"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#ffd9a0",
+    "light": "Print fading into one Lamp cone on the dime",
+    "mood": "the answer and the bill: the file closes, the dime keeps spinning",
+    "day": false
+   },
+   "from": 20129,
+   "to": 20524,
+   "lines": [
+    {
+     "id": "L13.01.01",
+     "speaker": "NARRATOR",
+     "text": "How did they raise it? In the base deal, public investors bought 980 million shares at the IPO price.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F002",
+      "F001"
+     ],
+     "from": 20129,
+     "to": 20320
+    },
+    {
+     "id": "L13.01.02",
+     "speaker": "NARRATOR",
+     "text": "Most of the money was new shares from the company. A small part came from existing shareholders who sold.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F003"
+     ],
+     "from": 20335,
+     "to": 20509
+    }
+   ]
+  },
+  {
+   "id": "B13.02",
+   "section": "S13",
+   "sectionTitle": "The answer, and the bill",
+   "context": "Why so fast",
+   "where": "the revenue line, the terminal print, the survey chart",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the revenue line, the terminal print, the survey chart",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer gets the second answer",
+   "who": [],
+   "show": [],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F021",
+    "F128"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#ffd9a0",
+    "light": "Print fading into one Lamp cone on the dime",
+    "mood": "the answer and the bill: the file closes, the dime keeps spinning",
+    "day": false
+   },
+   "from": 20524,
+   "to": 20985,
+   "lines": [
+    {
+     "id": "L13.02.01",
+     "speaker": "NARRATOR",
+     "text": "Why so fast? By the prospectus's count, revenue was zero in early 2023.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F021"
+     ],
+     "from": 20524,
+     "to": 20688
+    },
+    {
+     "id": "L13.02.02",
+     "speaker": "NARRATOR",
+     "text": "In a single quarter of 2026, it reached $17.0 billion.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F021"
+     ],
+     "from": 20703,
+     "to": 20828
+    },
+    {
+     "id": "L13.02.03",
+     "speaker": "NARRATOR",
+     "text": "And, by JetBrains' survey, many developers made Claude Code part of their working day.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F128"
+     ],
+     "from": 20843,
+     "to": 20970
+    }
+   ]
+  },
+  {
+   "id": "B13.03",
+   "section": "S13",
+   "sectionTitle": "The answer, and the bill",
+   "context": "Who",
+   "where": "the park chairs again, now with names on cards",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the park chairs again, now with names on cards",
+     "set": "workshop",
+     "who": [
+      "CH20",
+      "CH21",
+      "CH22",
+      "CH30"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer gets the third answer: not one man",
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH21",
+     "label": "Daniela Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH22",
+     "label": "Boris Cherny",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH30",
+     "label": "the other co-founders",
+     "real": true,
+     "speaks": false
+    }
+   ],
+   "show": [
+    {
+     "text": "caption cards on the chairs: Dario Amodei, Daniela Amodei, Boris Cherny; the other co-founders as silhouettes",
+     "facts": [
+      {
+       "id": "F105",
+       "value": null,
+       "unit": null,
+       "as_of": "2026-11-18",
+       "claim": "The seven co-founders: Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, Christopher Olah",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      },
+      {
+       "id": "F120",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Boris Cherny: Claude Code had no master plan; after joining Anthropic he experimented with the model through the public API",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      }
+     ]
+    },
+    {
+     "text": "on screen only: the founders' share carries 50.1% of the general vote; a trust elects most of the board",
+     "facts": [
+      {
+       "id": "F068",
+       "value": 50.1,
+       "unit": "%",
+       "as_of": "2026-11-20",
+       "claim": "Founder LLC's single Class F share carries 50.1% of the votes on general matters, including the election of all directors except the Class T directors",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC Form 8-K (IPO closing)",
+       "publisher": "SEC EDGAR"
+      },
+      {
+       "id": "F069",
+       "value": null,
+       "unit": null,
+       "as_of": null,
+       "claim": "The Long-Term Benefit Trust elects the Class T directors, a majority of the board",
+       "risk": "normal",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F068"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#ffd9a0",
+    "light": "Print fading into one Lamp cone on the dime",
+    "mood": "the answer and the bill: the file closes, the dime keeps spinning",
+    "day": false
+   },
+   "from": 20985,
+   "to": 21304,
+   "lines": [
+    {
+     "id": "L13.03.01",
+     "speaker": "NARRATOR",
+     "text": "Who is behind it? Not one man. Seven co-founders, Dario and Daniela Amodei among them.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F105"
+     ],
+     "from": 20985,
+     "to": 21160
+    },
+    {
+     "id": "L13.03.02",
+     "speaker": "NARRATOR",
+     "text": "And the people who built the products, starting with one engineer's side project.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F120",
+      "F124"
+     ],
+     "from": 21175,
+     "to": 21289
+    }
+   ]
+  },
+  {
+   "id": "B13.04",
+   "section": "S13",
+   "sectionTitle": "The answer, and the bill",
+   "context": "What no document says",
+   "where": "the desk, the lamp low",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the desk, the lamp low",
+     "set": "workshop",
+     "who": [
+      "CH03"
+     ]
+    }
+   ],
+   "year": 2026,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Reconstruction",
+   "captions": [],
+   "intent": "the viewer is left with the honest limit of the story",
+   "who": [
+    {
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — fictional investor\"",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F001"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#ffd9a0",
+    "light": "Print fading into one Lamp cone on the dime",
+    "mood": "the answer and the bill: the file closes, the dime keeps spinning",
+    "day": false
+   },
+   "from": 21304,
+   "to": 21676,
+   "lines": [
+    {
+     "id": "L13.04.01",
+     "speaker": "NARRATOR",
+     "text": "What no document says is why each buyer paid $83. This video takes no view on whether that price was right.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F001"
+     ],
+     "from": 21304,
+     "to": 21505
+    },
+    {
+     "id": "L13.04.02",
+     "speaker": "CH03",
+     "text": "So I own a piece of it. Whether it was worth it… ask me again next year.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 21520,
+     "to": 21661
+    }
+   ]
+  },
+  {
+   "id": "B13.05",
+   "section": "S13",
+   "sectionTitle": "The answer, and the bill",
+   "context": "The bill",
+   "where": "one Lamp cone on the dime, spinning on the file",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "one Lamp cone on the dime, spinning on the file",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the viewer leaves with the open bill",
+   "who": [],
+   "show": [
+    {
+     "text": "the dime still spinning",
+     "facts": [
+      {
+       "id": "F033",
+       "value": 900.9,
+       "unit": "USD bn",
+       "as_of": "2026-09-30",
+       "claim": "Committed spend of about $900.9bn, substantially all compute and infrastructure, through 2045 (about $186bn subject to termination rights or conditions)",
+       "risk": "sensitive",
+       "type": "fact",
+       "status": "verified",
+       "source": "Anthropic, PBC final prospectus (Form 424B4)",
+       "publisher": "SEC EDGAR"
+      }
+     ]
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [
+    "F033",
+    "F141"
+   ],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#ffd9a0",
+    "light": "Print fading into one Lamp cone on the dime",
+    "mood": "the answer and the bill: the file closes, the dime keeps spinning",
+    "day": false
+   },
+   "from": 21676,
+   "to": 21973,
+   "lines": [
+    {
+     "id": "L13.05.01",
+     "speaker": "NARRATOR",
+     "text": "The bill is still open: about $900 billion of commitments, mostly for computing power. They run to 2045.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F033"
+     ],
+     "from": 21676,
+     "to": 21895
+    },
+    {
+     "id": "L13.05.02",
+     "speaker": "NARRATOR",
+     "text": "And the customers can still switch.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F141"
+     ],
+     "from": 21910,
+     "to": 21958
+    }
+   ]
+  },
+  {
+   "id": "B13.06",
+   "section": "S13",
+   "sectionTitle": "The answer, and the bill",
+   "context": "The dime",
+   "where": "the dime, still spinning, the lamp fades",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the dime, still spinning, the lamp fades",
+     "set": "workshop",
+     "who": []
+    }
+   ],
+   "year": 2026,
+   "recon": false,
+   "hook": false,
+   "reconCard": null,
+   "captions": [],
+   "intent": "the story ends without closing the question of the price",
+   "who": [],
+   "show": [],
+   "sound": [
+    "the dime spinning, then nothing"
+   ],
+   "silence_s": 3.0,
+   "sensitive": [],
+   "palette": {
+    "key": "#f4efe2",
+    "accent": "#ffd9a0",
+    "light": "Print fading into one Lamp cone on the dime",
+    "mood": "the answer and the bill: the file closes, the dime keeps spinning",
+    "day": false
+   },
+   "from": 21973,
+   "to": 22063,
+   "lines": []
+  }
+ ]
+}

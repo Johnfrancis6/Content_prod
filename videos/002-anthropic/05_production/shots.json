@@ -1,0 +1,1707 @@
+{
+ "video": "002-anthropic",
+ "fps": 30,
+ "version": "reel_v2",
+ "scope": "story reel v2 (session 06e), 0.0-150.8 s",
+ "excerpt": [
+  0.0,
+  735.43
+ ],
+ "covered": [
+  0.0,
+  150.796
+ ],
+ "scenes": [
+  {
+   "id": "B01.01",
+   "block": "B01.01",
+   "start": 0.0,
+   "end": 4.0,
+   "set": "hookopen",
+   "cast": [],
+   "props": [],
+   "items": []
+  },
+  {
+   "id": "B01.03",
+   "block": "B01.03",
+   "start": 5.514,
+   "end": 9.524,
+   "set": "prints",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "prints",
+     "prints": [
+      {
+       "art": "park",
+       "label": "the park chairs",
+       "t": 5.664000000000001,
+       "x": 760,
+       "y": 470,
+       "rot": -6
+      },
+      {
+       "art": "paper",
+       "label": "Constitutional AI",
+       "t": 6.414000000000001,
+       "x": 1180,
+       "y": 420,
+       "rot": 5
+      },
+      {
+       "art": "terminal",
+       "label": "Claude Code",
+       "t": 7.164000000000001,
+       "x": 820,
+       "y": 640,
+       "rot": 4
+      },
+      {
+       "art": "ruling",
+       "label": "the Pentagon fight",
+       "t": 7.914000000000001,
+       "x": 1220,
+       "y": 660,
+       "rot": -3
+      },
+      {
+       "art": "revenue",
+       "label": "revenue",
+       "t": 8.664000000000001,
+       "x": 990,
+       "y": 540,
+       "rot": -1
+      },
+      {
+       "art": "face",
+       "label": "Dario Amodei · interview, Big Technology",
+       "t": 9.723999999999998,
+       "x": 700,
+       "y": 520,
+       "rot": -4
+      },
+      {
+       "art": "face",
+       "label": "Boris Cherny · interview, Latent Space",
+       "t": 11.304,
+       "x": 1240,
+       "y": 560,
+       "rot": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B01.05",
+   "block": "B01.05",
+   "start": 13.39,
+   "end": 17.991,
+   "set": "blackcard",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "questions",
+     "lines": [
+      {
+       "text": "How did they raise $81 billion?",
+       "fig": "$81 billion",
+       "t": 13.49
+      },
+      {
+       "text": "And who is behind it?",
+       "t": 16.611
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B01.07",
+   "block": "B01.07",
+   "start": 19.491,
+   "end": 24.254,
+   "set": "prints",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "prints",
+     "prints": [
+      {
+       "art": "park",
+       "label": "the park chairs",
+       "t": 19.480999999999998,
+       "x": 760,
+       "y": 470,
+       "rot": -6,
+       "tOut": 21.471
+      },
+      {
+       "art": "paper",
+       "label": "Constitutional AI",
+       "t": 19.480999999999998,
+       "x": 1180,
+       "y": 420,
+       "rot": 5,
+       "tOut": 21.191
+      },
+      {
+       "art": "terminal",
+       "label": "Claude Code",
+       "t": 19.480999999999998,
+       "x": 820,
+       "y": 640,
+       "rot": 4,
+       "tOut": 20.911
+      },
+      {
+       "art": "ruling",
+       "label": "the Pentagon fight",
+       "t": 19.480999999999998,
+       "x": 1220,
+       "y": 660,
+       "rot": -3,
+       "tOut": 20.631
+      },
+      {
+       "art": "revenue",
+       "label": "revenue",
+       "t": 19.480999999999998,
+       "x": 990,
+       "y": 540,
+       "rot": -1,
+       "tOut": 20.351
+      },
+      {
+       "art": "face",
+       "label": "Dario Amodei · interview, Big Technology",
+       "t": 19.480999999999998,
+       "x": 700,
+       "y": 520,
+       "rot": -4,
+       "tOut": 20.071
+      },
+      {
+       "art": "face",
+       "label": "Boris Cherny · interview, Latent Space",
+       "t": 19.480999999999998,
+       "x": 1240,
+       "y": 560,
+       "rot": 5,
+       "tOut": 19.791
+      },
+      {
+       "art": "street",
+       "label": "San Francisco, 1983",
+       "t": 22.151,
+       "x": 960,
+       "y": 520,
+       "rot": -2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B02.01",
+   "block": "B02.01",
+   "start": 24.254,
+   "end": 41.069,
+   "set": "familytable",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "San Francisco, 1983",
+     "t0": 24.554000000000002,
+     "t1": 28.632,
+     "y": 120
+    },
+    {
+     "kind": "filecards",
+     "cards": [
+      {
+       "text": "Elena Engel · library projects",
+       "t0": 28.632,
+       "t1": 34.415
+      },
+      {
+       "text": "Riccardo · leathersmith",
+       "t0": 34.415,
+       "t1": 37.943
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B02.02",
+   "block": "B02.02",
+   "start": 41.069,
+   "end": 45.124,
+   "set": "familytable",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "boy 1990s",
+     "x": 860,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
+     "actions": [
+      {
+       "do": "lean",
+       "amount": 6,
+       "d": 60,
+       "t": 41.069
+      },
+      {
+       "do": "look-down",
+       "d": 80,
+       "t": 41.669
+      },
+      {
+       "do": "nod",
+       "amount": 5,
+       "t": 42.169
+      }
+     ],
+     "silent": true,
+     "voiceover": [
+      "L02.02.01"
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true
+  },
+  {
+   "id": "B02.03",
+   "block": "B02.03",
+   "start": 45.124,
+   "end": 49.16,
+   "set": "classroom",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "boy 1990s",
+     "x": 360,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 820,
+       "tw": 0.4,
+       "t": 45.324
+      },
+      {
+       "do": "reach",
+       "at": [
+        900,
+        420
+       ],
+       "d": 170,
+       "hand": "R",
+       "t": 47.544
+      }
+     ],
+     "silent": true
+    },
+    {
+     "id": "CH40",
+     "cast": "CH40",
+     "look": "CH40 teacher",
+     "x": 1340,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.6,
+     "actions": [
+      {
+       "do": "face",
+       "set": "raised",
+       "amount": 0.4,
+       "d": 60,
+       "t": 48.084
+      },
+      {
+       "do": "nod",
+       "amount": 6,
+       "t": 48.36
+      }
+     ]
+    },
+    {
+     "id": "CH31a",
+     "cast": "CH31",
+     "look": "CH31 floor staff",
+     "x": 160,
+     "ground": 880,
+     "scale": 0.5332,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 520,
+       "tw": 0.5,
+       "t": 45.124
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [],
+   "equation": {
+    "text": "E = mc²   ∫ F·dx",
+    "t": 47.484
+   },
+   "doorOpen": 1
+  },
+  {
+   "id": "B02.04",
+   "block": "B02.04",
+   "start": 49.16,
+   "end": 61.513,
+   "set": "teendesk",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "teen 1990s",
+     "x": 960,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.2,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 400,
+       "t": 49.16
+      },
+      {
+       "do": "chin",
+       "d": 90,
+       "t": 51.98
+      },
+      {
+       "do": "look-down",
+       "d": 300,
+       "t": 53.5
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "filecards",
+     "cards": [
+      {
+       "text": "Caltech",
+       "t0": 54.18,
+       "t1": 56.48
+      },
+      {
+       "text": "Stanford, physics",
+       "t0": 56.48,
+       "t1": 57.805
+      },
+      {
+       "text": "Princeton, graduate school",
+       "t0": 58.985
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B03.01a",
+   "block": "B03.01",
+   "start": 61.513,
+   "end": 76.566,
+   "set": "office",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "Princeton 2006",
+     "x": 1060,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.3,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 200,
+       "t": 61.513
+      },
+      {
+       "do": "look-down",
+       "d": 120,
+       "t": 70.432
+      }
+     ],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "2006",
+     "t0": 64.273,
+     "t1": 66.152,
+     "y": 120
+    }
+   ]
+  },
+  {
+   "id": "B03.01b",
+   "block": "B03.01",
+   "start": 61.513,
+   "end": 76.566,
+   "set": "familytable",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "noParents": true,
+   "lamp": "low"
+  },
+  {
+   "id": "B03.02",
+   "block": "B03.02",
+   "start": 76.566,
+   "end": 83.875,
+   "set": "familytable",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "Princeton 2006",
+     "x": 960,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.0,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 300,
+       "t": 76.566
+      }
+     ],
+     "silent": true,
+     "back": true,
+     "voiceover": [
+      "L03.02.01"
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "noParents": true,
+   "lamp": "low"
+  },
+  {
+   "id": "B03.03",
+   "block": "B03.03",
+   "start": 83.875,
+   "end": 87.875,
+   "set": "familytable",
+   "cast": [],
+   "props": [],
+   "items": [],
+   "noParents": true,
+   "lamp": "low"
+  },
+  {
+   "id": "B03.04",
+   "block": "B03.04",
+   "start": 87.875,
+   "end": 101.718,
+   "set": "lab",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "Princeton 2006",
+     "x": 1260,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.5,
+     "actions": [
+      {
+       "do": "point",
+       "at": [
+        1040,
+        400
+       ],
+       "hand": "R",
+       "d": 130,
+       "t": 94.192
+      },
+      {
+       "do": "chin",
+       "d": 90,
+       "t": 98.593
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "filecards",
+     "cards": [
+      {
+       "text": "PhD, biophysics, Princeton",
+       "t0": 88.175,
+       "t1": 90.595
+      },
+      {
+       "text": "postdoc, Stanford School of Medicine",
+       "t0": 90.595,
+       "t1": 93.192
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B04.01a",
+   "block": "B04.01",
+   "start": 101.718,
+   "end": 122.798,
+   "set": "lobby",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 300,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 820,
+       "tw": 0.4,
+       "t": 101.918
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "filecards",
+     "cards": [
+      {
+       "text": "Google Brain, 2015",
+       "t0": 101.818,
+       "t1": 104.13799999999999
+      }
+     ]
+    }
+   ],
+   "sign": "Google Brain"
+  },
+  {
+   "id": "B04.01b",
+   "block": "B04.01",
+   "start": 101.718,
+   "end": 122.798,
+   "set": "lobby",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 1500,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.6,
+     "actions": [
+      {
+       "do": "walk",
+       "to": 1040,
+       "tw": -0.4,
+       "t": 104.338
+      },
+      {
+       "do": "chin",
+       "d": 100,
+       "t": 116.522
+      }
+     ],
+     "silent": true
+    }
+   ],
+   "props": [],
+   "items": [
+    {
+     "kind": "filecards",
+     "cards": [
+      {
+       "text": "OpenAI, 2016",
+       "t0": 104.13799999999999
+      }
+     ]
+    }
+   ],
+   "sign": "OpenAI"
+  },
+  {
+   "id": "B04.01c",
+   "block": "B04.01",
+   "start": 101.718,
+   "end": 122.798,
+   "set": "serverroom",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "card",
+     "text": "GPT-3 · 50–60 % of the computing power",
+     "t0": 111.52199999999999,
+     "t1": 115.582,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "id": "B04.02",
+   "block": "B04.02",
+   "start": 122.798,
+   "end": 137.009,
+   "set": "nightroom",
+   "cast": [
+    {
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 900,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
+     "actions": [
+      {
+       "do": "cross",
+       "d": 200,
+       "t": 122.798
+      },
+      {
+       "do": "look-down",
+       "d": 100,
+       "t": 131.029
+      },
+      {
+       "do": "chin",
+       "d": 120,
+       "t": 133.745
+      }
+     ],
+     "silent": true,
+     "voiceover": [
+      "L04.02.02",
+      "L04.02.04"
+     ]
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": false
+  },
+  {
+   "id": "B04.03",
+   "block": "B04.03",
+   "start": 137.009,
+   "end": 150.796,
+   "set": "whiteboard",
+   "cast": [],
+   "props": [],
+   "items": [
+    {
+     "kind": "board",
+     "left": "convincing",
+     "right": "working",
+     "tl": 141.35500000000002,
+     "tr": 143.39499999999998,
+     "ttally": 143.215
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "SH01.01.01",
+   "block": "B01.01",
+   "start": 0.0,
+   "end": 4.0,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "HookOpen002"
+    }
+   ],
+   "scene": "B01.01",
+   "camera": {
+    "move": "hold",
+    "why": "IPO day on the floor; the price jumps",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH01.02.01",
+   "block": "B01.02",
+   "start": 4.0,
+   "end": 5.514,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "HookOpen002"
+    }
+   ],
+   "scene": "B01.01",
+   "camera": {
+    "move": "hold",
+    "why": "the moment frozen into a print: this is Anthropic",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH01.03.01",
+   "block": "B01.03",
+   "start": 5.514,
+   "end": 9.524,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "prints"
+     }
+    }
+   ],
+   "scene": "B01.03",
+   "camera": {
+    "move": "slow push-in",
+    "why": "one print per chapter, falling on the stack",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "SH01.04.01",
+   "block": "B01.04",
+   "start": 9.524,
+   "end": 13.39,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "prints"
+     }
+    }
+   ],
+   "scene": "B01.03",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "the two people we will hear: silent stills, caption on each",
+    "from": [
+     960,
+     540,
+     1.06
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH01.05.01",
+   "block": "B01.05",
+   "start": 13.39,
+   "end": 19.491,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "blackcard"
+     }
+    }
+   ],
+   "scene": "B01.05",
+   "camera": {
+    "move": "hold",
+    "why": "the central question, alone on black; hold on it",
+    "from": [
+     960,
+     500,
+     1.0
+    ],
+    "to": [
+     960,
+     500,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH01.07.01",
+   "block": "B01.07",
+   "start": 19.491,
+   "end": 24.254,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "prints"
+     }
+    }
+   ],
+   "scene": "B01.07",
+   "camera": {
+    "move": "slow push-in",
+    "why": "rewind to the start: the street print",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "SH02.01.01",
+   "block": "B02.01",
+   "start": 24.254,
+   "end": 28.632,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "familytable"
+     }
+    }
+   ],
+   "scene": "B02.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a family table in 1980s San Francisco",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "SH02.01.02",
+   "block": "B02.01",
+   "start": 28.632,
+   "end": 34.415,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "familytable"
+     }
+    }
+   ],
+   "scene": "B02.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the mother's side: library floor plans",
+    "from": [
+     1250,
+     560,
+     1.35
+    ],
+    "to": [
+     1210,
+     560,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "SH02.01.03",
+   "block": "B02.01",
+   "start": 34.415,
+   "end": 37.943,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "familytable"
+     }
+    }
+   ],
+   "scene": "B02.01",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the father's side: leather and tools",
+    "from": [
+     720,
+     600,
+     1.4
+    ],
+    "to": [
+     760,
+     600,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "SH02.01.04",
+   "block": "B02.01",
+   "start": 37.943,
+   "end": 41.069,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "familytable"
+     }
+    }
+   ],
+   "scene": "B02.01",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "what they gave him: the whole table",
+    "from": [
+     960,
+     560,
+     1.12
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "SH02.02.01",
+   "block": "B02.02",
+   "start": 41.069,
+   "end": 42.649,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "the boy and the leather work"
+   },
+   "scene": "B02.02"
+  },
+  {
+   "id": "SH02.02.02",
+   "block": "B02.02",
+   "start": 42.649,
+   "end": 45.124,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "right and wrong: his memory over the boy's face"
+   },
+   "scene": "B02.02"
+  },
+  {
+   "id": "SH02.03.01",
+   "block": "B02.03",
+   "start": 45.124,
+   "end": 47.544,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH40",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20",
+     "CH40"
+    ],
+    "move": "push-in",
+    "why": "the boy walks in; the board waits"
+   },
+   "scene": "B02.03"
+  },
+  {
+   "id": "SH02.03.02",
+   "block": "B02.03",
+   "start": 47.544,
+   "end": 49.16,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH40",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH40"
+    ],
+    "move": "push-in",
+    "why": "the teacher sees what he wrote: hold on the reaction"
+   },
+   "scene": "B02.03"
+  },
+  {
+   "id": "SH02.04.01",
+   "block": "B02.04",
+   "start": 49.16,
+   "end": 53.5,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20"
+    ],
+    "move": "pull-back",
+    "why": "the boom outside the window; his back to it"
+   },
+   "scene": "B02.04"
+  },
+  {
+   "id": "SH02.04.02",
+   "block": "B02.04",
+   "start": 53.5,
+   "end": 57.805,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "the schools, one card each"
+   },
+   "scene": "B02.04"
+  },
+  {
+   "id": "SH02.04.03",
+   "block": "B02.04",
+   "start": 57.805,
+   "end": 61.513,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "then his life changed"
+   },
+   "scene": "B02.04"
+  },
+  {
+   "id": "SH03.01.01",
+   "block": "B03.01",
+   "start": 61.513,
+   "end": 66.152,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "familytable"
+     }
+    }
+   ],
+   "scene": "B03.01b",
+   "camera": {
+    "move": "hold",
+    "why": "the empty family table: he died in 2006",
+    "from": [
+     960,
+     540,
+     1.0
+    ],
+    "to": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "SH03.01.02",
+   "block": "B03.01",
+   "start": 66.152,
+   "end": 71.567,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B03.01a",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "physics, then biology"
+   }
+  },
+  {
+   "id": "SH03.01.03",
+   "block": "B03.01",
+   "start": 71.567,
+   "end": 76.566,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "familytable"
+     }
+    }
+   ],
+   "scene": "B03.01b",
+   "camera": {
+    "move": "slow push-in",
+    "why": "a cure, a few years late: the tools stay on the table",
+    "from": [
+     960,
+     600,
+     1.25
+    ],
+    "to": [
+     960,
+     620,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "SH03.02.01",
+   "block": "B03.02",
+   "start": 76.566,
+   "end": 83.875,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "his words over his back, at the empty bench"
+   },
+   "scene": "B03.02"
+  },
+  {
+   "id": "SH03.03.01",
+   "block": "B03.03",
+   "start": 83.875,
+   "end": 87.875,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "familytable"
+     }
+    }
+   ],
+   "scene": "B03.03",
+   "camera": {
+    "move": "hold",
+    "why": "the tools put away: hold on the silence",
+    "from": [
+     760,
+     640,
+     1.6
+    ],
+    "to": [
+     760,
+     640,
+     1.66
+    ]
+   }
+  },
+  {
+   "id": "SH03.04.01",
+   "block": "B03.04",
+   "start": 87.875,
+   "end": 93.192,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "a medical-school lab"
+   },
+   "scene": "B03.04"
+  },
+  {
+   "id": "SH03.04.02",
+   "block": "B03.04",
+   "start": 93.192,
+   "end": 98.593,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "proteins around tumours, on the screen"
+   },
+   "scene": "B03.04"
+  },
+  {
+   "id": "SH03.04.03",
+   "block": "B03.04",
+   "start": 98.593,
+   "end": 101.718,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "the biologist turns to computers that learn"
+   },
+   "scene": "B03.04"
+  },
+  {
+   "id": "SH04.01.01",
+   "block": "B04.01",
+   "start": 101.718,
+   "end": 104.338,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B04.01a",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "first lobby: Google Brain"
+   }
+  },
+  {
+   "id": "SH04.01.02",
+   "block": "B04.01",
+   "start": 104.338,
+   "end": 106.698,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B04.01b",
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "second lobby: OpenAI"
+   }
+  },
+  {
+   "id": "SH04.01.03",
+   "block": "B04.01",
+   "start": 106.698,
+   "end": 115.582,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "serverroom"
+     }
+    }
+   ],
+   "scene": "B04.01c",
+   "camera": {
+    "move": "slow push-in",
+    "why": "the GPT-3 project and its share of the machines",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "SH04.01.04",
+   "block": "B04.01",
+   "start": 115.582,
+   "end": 122.798,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B04.01b",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "but the big calls were not his"
+   }
+  },
+  {
+   "id": "SH04.02.01",
+   "block": "B04.02",
+   "start": 122.798,
+   "end": 126.588,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "alone by the window at night"
+   },
+   "scene": "B04.02"
+  },
+  {
+   "id": "SH04.02.02",
+   "block": "B04.02",
+   "start": 126.588,
+   "end": 131.029,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "not things you control by training models"
+   },
+   "scene": "B04.02"
+  },
+  {
+   "id": "SH04.02.03",
+   "block": "B04.02",
+   "start": 131.029,
+   "end": 133.745,
+   "size": "wide",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "wide",
+    "on": [
+     "CH20"
+    ],
+    "move": "hold",
+    "why": "why he left, naming no one"
+   },
+   "scene": "B04.02"
+  },
+  {
+   "id": "SH04.02.04",
+   "block": "B04.02",
+   "start": 133.745,
+   "end": 137.009,
+   "size": "close-up",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH20",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "frame": {
+    "size": "close-up",
+    "on": [
+     "CH20"
+    ],
+    "move": "push-in",
+    "why": "trustworthy people: hold on his face"
+   },
+   "scene": "B04.02"
+  },
+  {
+   "id": "SH04.03.01",
+   "block": "B04.03",
+   "start": 137.009,
+   "end": 144.479,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "whiteboard"
+     }
+    }
+   ],
+   "scene": "B04.03",
+   "camera": {
+    "move": "slow push-in",
+    "why": "half and half: the board fills both sides",
+    "from": [
+     960,
+     520,
+     1.0
+    ],
+    "to": [
+     960,
+     520,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "SH04.03.02",
+   "block": "B04.03",
+   "start": 144.479,
+   "end": 150.796,
+   "size": "insert",
+   "layers": [
+    {
+     "kind": "component",
+     "name": "Set",
+     "props": {
+      "set": "whiteboard"
+     }
+    }
+   ],
+   "scene": "B04.03",
+   "camera": {
+    "move": "slow pull-back",
+    "why": "most of the power, none of the decisions",
+    "from": [
+     960,
+     520,
+     1.08
+    ],
+    "to": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  }
+ ]
+}

@@ -177,7 +177,7 @@ def main():
             b["year"] = nxt or (blocks[i - 1]["year"] if i else None)
     # looks are resolved in TSX against cast/nvidia001.ts from the block's year and section
     out = {"video": script["video"], "scriptVersion": script["version"], "fps": FPS, "look": look,
-           "timing": "measured (table read)" if tl else f"estimated at {wpm} wpm + {GAP} s between lines",
+           "timing": tl.get("source", "measured (table read)") if tl else f"estimated at {wpm} wpm + {GAP} s between lines",
            "total": blocks[-1]["to"], "moneyColour": colour["money_colour"], "blocks": blocks}
     Path(a.out).write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{len(blocks)} blocks, {sum(len(b['lines']) for b in blocks)} lines, {out['total'] / FPS:.1f} s ({out['timing']})")

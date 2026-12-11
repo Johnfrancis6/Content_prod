@@ -1,6 +1,28 @@
-# HANDOVER · 002-anthropic · block C session 1: final voice done; animatic next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 2: animatic S01–S04 directed and rendered; S05–S13 next · 2026-12-11
 
-## UPDATE 2026-12-11, block C session 1 (overrides everything below)
+## UPDATE 2026-12-11, block C session 2 (overrides everything below)
+**Done (evidence):**
+- **Data on the final voice**: `voice.wav` pulled from Drive (sha256 07fda7a8… = media.json) → `system/remotion/public/reel/voice_002.wav` (git-ignored); `src/anim/voice_002-anthropic.json` (make_anim_data `--final`, 22,063 frames, Whisper small.en); `src/reel/reel_002-anthropic.json` (53 blocks, 150 lines, 735.4 s, timing "measured (final voice)"; timeline built from blocks.json with `final_timing()`, make_reel_data reads an optional `source` label).
+- **Reel plumbing for 002** (`StoryReelV2.tsx`): composition **`StoryReel002`** (look v2, Root.tsx); look per section from colour_script option 1 (S01/S12/S13 Lamp 'A', S02–S11 Print 'C'; a scene may set `look`/`day`); audio `reel/voice_002.wav`; hook = `HookOpen002` drawn under the reel's text layers (set `hookopen`); `actor.ts` finds the 002 extras (CH30/CH31/CH40).
+- **N0151 done in code**: `HookOpen.tsx` price is $83.00 then jumps straight to $111.50 at 1.8 s (pop, no values between). Not yet shown to Franco.
+- **New sets** `src/anim/Sets002.tsx`: familytable (parents as silhouettes, `noParents`), classroom (equation), teendesk (boom city, crane), office, lab (protein screen), lobby (hand-lettered sign, no logo), serverroom, nightroom; flat sets prints (photo stack, grey, rewind), blackcard (questions, figure in cobalt), whiteboard (convincing/working tallies); `FileCards` overlay.
+- **Direction S01–S04** `src/anim/direction/002-anthropic/s01_s04.py` → `05_production/shots.json`: 35 shots, 18 scenes, 0–150.8 s. Rendered 540p: `out/reel002_seg1.mp4` (local only, 3.5 min render), contact sheet checked by eye: sets, looks, recon cards, voice-over bubbles OK.
+- `check_reel.mjs` (0–150.8 s): framing 3 fails = **hold-on-impact 0.50 s** after L02.02.01, L03.02.01, L04.02.04 (the block ends 0.5 s after the line: needs a held tail or a cut on the next block's first frame); motion 4 over: CH20 hand/head in SH02.03.02 (walk + reach in a close-up), hand in SH03.04.02/03 (point). **Cutting rate ≈ 14 shots/min on the covered part** (tool reports 2.9 over the full 735 s); target for 002 ≈ 24 (L3c): cut more in later sections and re-cut S02–S04 if time allows.
+- Not re-verified: 001's StoryReelV2 still renders byte-identical after the StoryReelV2/actor.ts edits (the 001 code paths are unchanged by design: `is002` false, extras ids do not overlap).
+
+**Next session (block C session 3), in order:**
+1. Container: `npm ci` in system/remotion; `pip install faster-whisper==1.2.1`; rclone v1.76.0 zip; pull voice.wav → `public/reel/voice_002.wav` (only needed to render with sound). Renders: `WD_VIDEO=002-anthropic npx remotion render src/index.ts StoryReel002 out/x.mp4 --frames=A-B --scale=0.5 --concurrency=4 --crf=26 --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`.
+2. Direction **S05–S13** (B05.01 → B13.06, 150.8–735.4 s) in new files `s05_s08.py`, `s09_s13.py`; new sets needed: party (CH41 line, toast to the room, N0133), corridor with boxes (Sets2 'corridor' exists), park with folding chairs (CH30 silhouettes, names on cards in B13.03), newspaper, paper/launch page desks, office late night + file with investor cards, revenue counter (Inserts Counter), paper cut-outs (three models), screen with self-moving cursor, engineer desk/terminal (CH22 silent), developer flat (CH02), teen bedroom (Sets4 'bedroom', CH43 line), funding-round cards, IPO desk (CH11 banker, CH03 investor; Lamp), small office + robots (CH44 line, flagged metaphor), tickers turning red, grey government corridor (S11 cold grey key), two court rulings + stamp, big board, prospectus income statement (DocPage F027/F145/F031), stock line, dime spinning. Keep ≥ 1 close-up per dialogue scene, ~24 shots/min, real map outlines if a map appears.
+3. Fix the check_reel fails above; render all segments at 540p, concat, `check_reel.mjs` full, HTML board (`src/reel/make_board.py`), `05_production/storyreel.json`; Braintrust round 2 + A5 early clearance as independent subagents; `04_audio/voice_guide.md`; G2 with the full MP4 (+ N0155).
+
+**Open questions for Franco:** none now (N0151 jump and N0155 shown at G2).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 3 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 2)." Opened automatically (D-89).
+
+---
+## Earlier (block C session 1)
+
+
 **Done (evidence):**
 - **Stage 07 final voice** (Qwen3-TTS 1.7B Base ICL, container CPU, 7.2x real time): seeds 1235 and 1236 for all 150 lines (≈ 1.5 h each), retakes r1237–r1240 on L03.04.03 ('learned' for 'learn'), L04.02.04 (CH20 dropped 'people') and L01.02.01 (pitch 1.30 → 1.21, seed 1239). r1237's L01.02.01 take (pitch unmeasurable) removed from its takes.json by hand so the assembler kept seed 1239. Assembled: **running time 735.4 s (12:15)**, VO1 135/150 ≤ 3 % (the 15 others are spellings: Amodei, Riccardo, tumours, human-centred, Claude 3/III, prospectus's, Lin, criticising, Claude heard 'cloud', 'Here is' heard 'Here's', 'queue' heard 'cue'), VO2 45/45 blocks −16.5…−16.0 LUFS, integrated −16.3 LUFS, LRA 2.2 LU, all chosen pitches 0.8–1.25. Files: `04_audio/lines.json`, `04_audio/blocks.json`; Drive `videos/002-anthropic/audio/` (lines/, blocks/, voice.wav, voice.mp3, lines/takes/ all seeds); media.json +205.
 - **N0155** (minor, A2, open): CH03 'That's a queue' sounds like 'cue' (homophone, like 001 N0061); the bubble writes 'queue'. For Franco at G2.

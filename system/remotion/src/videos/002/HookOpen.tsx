@@ -18,6 +18,7 @@ import factsJson from '../../../../../videos/002-anthropic/01_research/facts.jso
 
 export const HOOK_OPEN_FRAMES = 150; // 5.0 s at 30 fps
 const FREEZE = 90; // 3.0 s
+const JUMP = 54; // 1.8 s: the price jumps (N0151)
 const W = 1920;
 const H = 1080;
 
@@ -120,17 +121,16 @@ const SetBack: React.FC<{f: number}> = ({f}) => {
 
 // text on the board and the ticker band, kept out of the deformation pass so it stays crisp
 const BoardText: React.FC<{f: number}> = ({f}) => {
-  // price ticks up from the IPO price (F001) to the first trade (F011), lands at 2.6 s, then holds
-  const k = easeOut(seg(Math.floor(f / 3) * 3, 6, 78), 2);
-  const jitter = k < 1 ? (rand(Math.floor(f / 3)) - 0.5) * 0.6 : 0;
-  const price = Math.min(FIRST_TRADE, lerp(IPO_PRICE, FIRST_TRADE, k) + jitter);
+  // N0151 (Franco): the IPO price (F001), then a straight jump to the first trade (F011) at 1.8 s, no values in between
+  const price = f < JUMP ? IPO_PRICE : FIRST_TRADE;
+  const pop = f >= JUMP ? 1 + 0.25 * (1 - seg(f, JUMP, JUMP + 8)) : 1;
   const scroll = (f * 9) % 520;
   return (
     <g>
       <text x={960} y={160} textAnchor="middle" fontFamily="Shantell Sans" fontWeight={800} fontSize={34} fill="#dfe3d3" letterSpacing={6}>NEW LISTING</text>
       <text x={960} y={335} textAnchor="middle" fontFamily="Caveat Brush" fontSize={200} fill={PAPER}>ANT</text>
       <text x={NAME_AT[0]} y={NAME_AT[1] + 12} textAnchor="middle" fontFamily="Kalam" fontWeight={700} fontSize={76} fill={ACCENT}>Anthropic</text>
-      <text x={1075} y={492} textAnchor="end" fontFamily="Shantell Sans" fontWeight={800} fontSize={58} fill={FIGURE}>${price.toFixed(2)}</text>
+      <text x={1075} y={492} textAnchor="end" fontFamily="Shantell Sans" fontWeight={800} fontSize={58} fill={FIGURE} transform={`translate(1075 475) scale(${pop}) translate(-1075 -475)`}>${price.toFixed(2)}</text>
       <path d="M 1092 486 L 1132 486 L 1112 450 Z" fill={FIGURE} />
       <g>
         {Array.from({length: 6}).map((_, i) => (
@@ -348,8 +348,9 @@ const Flag: React.FC = () => (
 
 // ---------- composition ----------
 const BORDER = 46;
-export const HookOpen: React.FC<{audio?: boolean}> = ({audio = true}) => {
-  const real = useCurrentFrame();
+export const HookOpen: React.FC<{audio?: boolean; frame?: number}> = ({audio = true, frame}) => {
+  const cur = useCurrentFrame();
+  const real = frame ?? cur; // the story reel passes its own frame (002 block C)
   const f = Math.min(real, FREEZE - 1); // freeze frame: the scene stops dead
   const frozen = real >= FREEZE;
   // print move: reveal (scale down + tilt), then punch-in to the board name
