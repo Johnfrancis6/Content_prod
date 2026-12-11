@@ -12,6 +12,7 @@ import {StoryReel, ReelStill, ReelStills, LookFrame, REEL} from './reel/StoryRee
 import {RigTest, RIGTEST_FRAMES} from './anim/RigTest';
 import {StoryReelV2AV, REEL2_FRAMES} from './anim/StoryReelV2';
 import {HookOpen, HOOK_OPEN_FRAMES} from './videos/002/HookOpen';
+import {Frame002, FRAME002_IDS} from './videos/002/Frames';
 import './fonts';
 
 // Wait for the embedded fonts before any frame is captured
@@ -51,6 +52,9 @@ export const Root: React.FC = () => (
     <Composition id="ChannelBanner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} defaultProps={{guides: false}} />
     <Composition id="ChannelWatermark" component={Watermark} durationInFrames={1} fps={30} width={300} height={300} />
     {/* 002-anthropic: hook 0–5 s animation test (2026-12-11) */}
+    {FRAME002_IDS.flatMap((sc) => ([1, 2] as const).map((o) => (
+      <Composition key={`f002-${sc}-${o}`} id={`Frame002-${sc}-${o}`} component={Frame002} defaultProps={{scene: sc, opt: o}} durationInFrames={sc === 'S01' ? HOOK_OPEN_FRAMES : 1} fps={30} width={1920} height={1080} />
+    )))}
     <Composition id="HookOpen002" component={HookOpen} durationInFrames={HOOK_OPEN_FRAMES} fps={30} width={1920} height={1080} defaultProps={{audio: true}} />
     <Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1920} height={1080} />
   </>
