@@ -1,10 +1,10 @@
 {
  "video": "002-anthropic",
- "scriptVersion": 14,
+ "scriptVersion": 15,
  "fps": 30,
  "look": "A",
  "timing": "measured (final voice, 04_audio/blocks.json)",
- "total": 22063,
+ "total": 22743,
  "moneyColour": "#3f6dff",
  "blocks": [
   {
@@ -718,7 +718,8 @@
    "sound": [],
    "silence_s": 0,
    "sensitive": [
-    "F003"
+    "F003",
+    "F078"
    ],
    "palette": {
     "key": "#f4efe2",
@@ -728,20 +729,21 @@
     "day": false
    },
    "from": 728,
-   "to": 1232,
+   "to": 1308,
    "lines": [
     {
      "id": "L02.01.01",
      "speaker": "NARRATOR",
-     "text": "Dario Amodei was born there, to a Jewish mother and an Italian father.",
+     "text": "Anthropic's future chief executive, Dario Amodei, was born there, to a Jewish mother and an Italian father.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
-      "F083"
+      "F083",
+      "F078"
      ],
      "from": 728,
-     "to": 844
+     "to": 919
     },
     {
      "id": "L02.01.02",
@@ -753,8 +755,8 @@
      "facts": [
       "F084"
      ],
-     "from": 859,
-     "to": 1017
+     "from": 934,
+     "to": 1093
     },
     {
      "id": "L02.01.03",
@@ -766,8 +768,8 @@
      "facts": [
       "F085"
      ],
-     "from": 1032,
-     "to": 1123
+     "from": 1108,
+     "to": 1199
     },
     {
      "id": "L02.01.04",
@@ -779,8 +781,8 @@
      "facts": [
       "F086"
      ],
-     "from": 1138,
-     "to": 1217
+     "from": 1214,
+     "to": 1293
     }
    ]
   },
@@ -852,8 +854,8 @@
     "mood": "a science kid: warm workshop and library plans, curiosity",
     "day": false
    },
-   "from": 1232,
-   "to": 1354,
+   "from": 1308,
+   "to": 1429,
    "lines": [
     {
      "id": "L02.02.01",
@@ -865,8 +867,8 @@
      "facts": [
       "F086"
      ],
-     "from": 1232,
-     "to": 1339
+     "from": 1308,
+     "to": 1414
     }
    ]
   },
@@ -954,8 +956,8 @@
     "mood": "a science kid: warm workshop and library plans, curiosity",
     "day": false
    },
-   "from": 1354,
-   "to": 1475,
+   "from": 1429,
+   "to": 1550,
    "lines": [
     {
      "id": "L02.03.01",
@@ -967,8 +969,8 @@
      "facts": [
       "F087"
      ],
-     "from": 1354,
-     "to": 1460
+     "from": 1429,
+     "to": 1535
     }
    ]
   },
@@ -1063,8 +1065,8 @@
     "mood": "a science kid: warm workshop and library plans, curiosity",
     "day": false
    },
-   "from": 1475,
-   "to": 1845,
+   "from": 1550,
+   "to": 1921,
    "lines": [
     {
      "id": "L02.04.01",
@@ -1076,8 +1078,8 @@
      "facts": [
       "F087"
      ],
-     "from": 1475,
-     "to": 1590
+     "from": 1550,
+     "to": 1665
     },
     {
      "id": "L02.04.02",
@@ -1090,8 +1092,8 @@
       "F088",
       "F062"
      ],
-     "from": 1605,
-     "to": 1719
+     "from": 1680,
+     "to": 1795
     },
     {
      "id": "L02.04.03",
@@ -1104,8 +1106,8 @@
       "F090",
       "F091"
      ],
-     "from": 1734,
-     "to": 1830
+     "from": 1810,
+     "to": 1906
     }
    ]
   },
@@ -1173,8 +1175,8 @@
     "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
     "day": false
    },
-   "from": 1845,
-   "to": 2297,
+   "from": 1921,
+   "to": 2372,
    "lines": [
     {
      "id": "L03.01.01",
@@ -1186,8 +1188,8 @@
      "facts": [
       "F090"
      ],
-     "from": 1845,
-     "to": 1970
+     "from": 1921,
+     "to": 2045
     },
     {
      "id": "L03.01.02",
@@ -1199,8 +1201,8 @@
      "facts": [
       "F091"
      ],
-     "from": 1985,
-     "to": 2132
+     "from": 2060,
+     "to": 2207
     },
     {
      "id": "L03.01.03",
@@ -1212,8 +1214,8 @@
      "facts": [
       "F092"
      ],
-     "from": 2147,
-     "to": 2282
+     "from": 2222,
+     "to": 2357
     }
    ]
   },
@@ -1300,8 +1302,8 @@
     "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
     "day": false
    },
-   "from": 2297,
-   "to": 2516,
+   "from": 2372,
+   "to": 2592,
    "lines": [
     {
      "id": "L03.02.01",
@@ -1313,8 +1315,8 @@
      "facts": [
       "F093"
      ],
-     "from": 2297,
-     "to": 2501
+     "from": 2372,
+     "to": 2577
     }
    ]
   },
@@ -1353,8 +1355,8 @@
     "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
     "day": false
    },
-   "from": 2516,
-   "to": 2636,
+   "from": 2592,
+   "to": 2712,
    "lines": []
   },
   {
@@ -1408,8 +1410,8 @@
     "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
     "day": false
    },
-   "from": 2636,
-   "to": 3052,
+   "from": 2712,
+   "to": 3127,
    "lines": [
     {
      "id": "L03.04.01",
@@ -1421,8 +1423,8 @@
      "facts": [
       "F062"
      ],
-     "from": 2636,
-     "to": 2781
+     "from": 2712,
+     "to": 2856
     },
     {
      "id": "L03.04.02",
@@ -1434,8 +1436,8 @@
      "facts": [
       "F096"
      ],
-     "from": 2796,
-     "to": 2943
+     "from": 2871,
+     "to": 3018
     },
     {
      "id": "L03.04.03",
@@ -1447,8 +1449,8 @@
      "facts": [
       "F061"
      ],
-     "from": 2958,
-     "to": 3037
+     "from": 3033,
+     "to": 3112
     }
    ]
   },
@@ -1527,8 +1529,8 @@
     "mood": "inside OpenAI: big machines, a man who leads but does not decide",
     "day": false
    },
-   "from": 3052,
-   "to": 3684,
+   "from": 3127,
+   "to": 3759,
    "lines": [
     {
      "id": "L04.01.01",
@@ -1541,8 +1543,8 @@
       "F061",
       "F060"
      ],
-     "from": 3052,
-     "to": 3186
+     "from": 3127,
+     "to": 3261
     },
     {
      "id": "L04.01.02",
@@ -1554,8 +1556,8 @@
      "facts": [
       "F097"
      ],
-     "from": 3201,
-     "to": 3337
+     "from": 3276,
+     "to": 3412
     },
     {
      "id": "L04.01.03",
@@ -1567,8 +1569,8 @@
      "facts": [
       "F097"
      ],
-     "from": 3352,
-     "to": 3452
+     "from": 3427,
+     "to": 3528
     },
     {
      "id": "L04.01.04",
@@ -1580,8 +1582,8 @@
      "facts": [
       "F098"
      ],
-     "from": 3467,
-     "to": 3669
+     "from": 3543,
+     "to": 3744
     }
    ]
   },
@@ -1663,8 +1665,8 @@
     "mood": "inside OpenAI: big machines, a man who leads but does not decide",
     "day": false
    },
-   "from": 3684,
-   "to": 4110,
+   "from": 3759,
+   "to": 4186,
    "lines": [
     {
      "id": "L04.02.01",
@@ -1676,8 +1678,8 @@
      "facts": [
       "F099"
      ],
-     "from": 3684,
-     "to": 3783
+     "from": 3759,
+     "to": 3858
     },
     {
      "id": "L04.02.02",
@@ -1689,8 +1691,8 @@
      "facts": [
       "F099"
      ],
-     "from": 3798,
-     "to": 3916
+     "from": 3873,
+     "to": 3991
     },
     {
      "id": "L04.02.03",
@@ -1702,8 +1704,8 @@
      "facts": [
       "F100"
      ],
-     "from": 3931,
-     "to": 3997
+     "from": 4006,
+     "to": 4073
     },
     {
      "id": "L04.02.04",
@@ -1715,8 +1717,8 @@
      "facts": [
       "F100"
      ],
-     "from": 4012,
-     "to": 4095
+     "from": 4088,
+     "to": 4171
     }
    ]
   },
@@ -1725,24 +1727,44 @@
    "section": "S04",
    "sectionTitle": "Inside OpenAI",
    "context": "Half the time",
-   "where": "a whiteboard split down the middle",
-   "set": "workshop",
+   "where": "a meeting room at night, a whiteboard split down the middle, Dario's team round the table (generic, no logo)",
+   "set": "room",
    "scenes": [
     {
      "line": 0,
-     "where": "a whiteboard split down the middle",
-     "set": "workshop",
-     "who": []
+     "where": "a meeting room at night, a whiteboard split down the middle, Dario's team round the table (generic, no logo)",
+     "set": "room",
+     "who": [
+      "CH20",
+      "CH31"
+     ]
     }
    ],
    "year": 2015,
-   "recon": false,
+   "recon": true,
    "hook": false,
-   "reconCard": null,
+   "reconCard": "Illustration",
    "captions": [],
    "intent": "the viewer feels how much energy went into arguing",
-   "who": [],
+   "who": [
+    {
+     "id": "CH20",
+     "label": "Dario Amodei",
+     "real": true,
+     "speaks": false
+    },
+    {
+     "id": "CH31",
+     "label": "desk staff and floor traders",
+     "real": false,
+     "speaks": false
+    }
+   ],
    "show": [
+    {
+     "text": "card \"Illustration\"",
+     "facts": []
+    },
     {
      "text": "the whiteboard: \"convincing\" on one side, \"working\" on the other",
      "facts": [
@@ -1759,13 +1781,15 @@
        "publisher": "Big Technology (Alex Kantrowitz)"
       }
      ]
+    },
+    {
+     "text": "Dario silent at the table",
+     "facts": []
     }
    ],
    "sound": [],
    "silence_s": 0,
-   "sensitive": [
-    "F097"
-   ],
+   "sensitive": [],
    "palette": {
     "key": "#dfe3d3",
     "accent": "#262626",
@@ -1773,8 +1797,8 @@
     "mood": "inside OpenAI: big machines, a man who leads but does not decide",
     "day": false
    },
-   "from": 4110,
-   "to": 4524,
+   "from": 4186,
+   "to": 4410,
    "lines": [
     {
      "id": "L04.03.01",
@@ -1786,8 +1810,8 @@
      "facts": [
       "F101"
      ],
-     "from": 4110,
-     "to": 4202
+     "from": 4186,
+     "to": 4277
     },
     {
      "id": "L04.03.02",
@@ -1799,22 +1823,89 @@
      "facts": [
       "F101"
      ],
-     "from": 4217,
-     "to": 4319
+     "from": 4292,
+     "to": 4395
+    }
+   ]
+  },
+  {
+   "id": "B04.04",
+   "section": "S04",
+   "sectionTitle": "Inside OpenAI",
+   "context": "Back at the desk",
+   "where": "the illustrated IPO desk at night, Lamp: the banker at the desk, the investor on the line",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the illustrated IPO desk at night, Lamp: the banker at the desk, the investor on the line",
+     "set": "workshop",
+     "who": [
+      "CH11",
+      "CH03"
+     ]
+    }
+   ],
+   "year": 2015,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Illustration — fictional banker and investor",
+   "captions": [],
+   "intent": "the viewer is reminded why this life matters to the money on the desk",
+   "who": [
+    {
+     "id": "CH11",
+     "label": "the banker",
+     "real": false,
+     "speaks": true
     },
     {
-     "id": "L04.03.03",
-     "speaker": "NARRATOR",
-     "text": "He had led the project that used most of the building's computing power, and he still did not decide how it was used.",
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — fictional banker and investor\"",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#262626",
+    "light": "flat Print daylight, cool server glow",
+    "mood": "inside OpenAI: big machines, a man who leads but does not decide",
+    "day": false
+   },
+   "from": 4410,
+   "to": 4647,
+   "lines": [
+    {
+     "id": "L04.04.01",
+     "speaker": "CH03",
+     "text": "So he ran the biggest project there, and still didn't make the big calls?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 4410,
+     "to": 4527
+    },
+    {
+     "id": "L04.04.02",
+     "speaker": "CH11",
+     "text": "Not there. That's how this company starts.",
      "tone": "tension",
      "thought": false,
      "keywords": [],
-     "facts": [
-      "F097",
-      "F098"
-     ],
-     "from": 4334,
-     "to": 4509
+     "facts": [],
+     "from": 4542,
+     "to": 4632
     }
    ]
   },
@@ -1883,8 +1974,8 @@
     "mood": "the walk-out, then the park: relief, open air, folding chairs",
     "day": false
    },
-   "from": 4524,
-   "to": 4629,
+   "from": 4647,
+   "to": 4751,
    "lines": [
     {
      "id": "L05.01.01",
@@ -1894,8 +1985,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 4524,
-     "to": 4614
+     "from": 4647,
+     "to": 4736
     }
    ]
   },
@@ -2040,8 +2131,8 @@
     "mood": "the walk-out, then the park: relief, open air, folding chairs",
     "day": false
    },
-   "from": 4629,
-   "to": 4979,
+   "from": 4751,
+   "to": 5101,
    "lines": [
     {
      "id": "L05.02.01",
@@ -2053,8 +2144,8 @@
      "facts": [
       "F102"
      ],
-     "from": 4629,
-     "to": 4735
+     "from": 4751,
+     "to": 4857
     },
     {
      "id": "L05.02.02",
@@ -2066,8 +2157,8 @@
      "facts": [
       "F102"
      ],
-     "from": 4750,
-     "to": 4893
+     "from": 4872,
+     "to": 5016
     },
     {
      "id": "L05.02.03",
@@ -2080,8 +2171,8 @@
       "F065",
       "F104"
      ],
-     "from": 4908,
-     "to": 4964
+     "from": 5031,
+     "to": 5086
     }
    ]
   },
@@ -2131,6 +2222,18 @@
        "status": "verified",
        "source": "Anthropic CEO interview: why he quit OpenAI",
        "publisher": "Fortune"
+      },
+      {
+       "id": "F066",
+       "value": null,
+       "unit": null,
+       "as_of": "2023-07",
+       "claim": "Dario Amodei: belief that more compute makes models better with almost no end",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Anthropic CEO interview: why he quit OpenAI",
+       "publisher": "Fortune"
       }
      ]
     }
@@ -2145,24 +2248,50 @@
     "mood": "the walk-out, then the park: relief, open air, folding chairs",
     "day": false
    },
-   "from": 4979,
-   "to": 5405,
+   "from": 5101,
+   "to": 5786,
    "lines": [
     {
      "id": "L05.03.01",
      "speaker": "NARRATOR",
-     "text": "Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler:",
+     "text": "Dario told Fortune the group shared beliefs. The first was about scale:",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F066"
+     ],
+     "from": 5101,
+     "to": 5220
+    },
+    {
+     "id": "L05.03.02",
+     "speaker": "CH20",
+     "text": "One was the idea that if you pour more compute into these models, they'll get better and better and that there's almost no end to this.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F066"
+     ],
+     "from": 5235,
+     "to": 5444
+    },
+    {
+     "id": "L05.03.03",
+     "speaker": "NARRATOR",
+     "text": "The other was safety. And then, something simpler:",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
       "F065"
      ],
-     "from": 4979,
-     "to": 5162
+     "from": 5459,
+     "to": 5543
     },
     {
-     "id": "L05.03.02",
+     "id": "L05.03.04",
      "speaker": "CH20",
      "text": "We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind.",
      "tone": "calm",
@@ -2171,8 +2300,8 @@
      "facts": [
       "F065"
      ],
-     "from": 5177,
-     "to": 5390
+     "from": 5558,
+     "to": 5771
     }
    ]
   },
@@ -2229,8 +2358,8 @@
     "mood": "the walk-out, then the park: relief, open air, folding chairs",
     "day": false
    },
-   "from": 5405,
-   "to": 5580,
+   "from": 5786,
+   "to": 5961,
    "lines": [
     {
      "id": "L05.04.01",
@@ -2242,8 +2371,8 @@
      "facts": [
       "F104"
      ],
-     "from": 5405,
-     "to": 5565
+     "from": 5786,
+     "to": 5946
     }
    ]
   },
@@ -2342,8 +2471,8 @@
     "mood": "the walk-out, then the park: relief, open air, folding chairs",
     "day": false
    },
-   "from": 5580,
-   "to": 6420,
+   "from": 5961,
+   "to": 6801,
    "lines": [
     {
      "id": "L05.05.01",
@@ -2356,8 +2485,8 @@
       "F059",
       "F105"
      ],
-     "from": 5580,
-     "to": 5696
+     "from": 5961,
+     "to": 6077
     },
     {
      "id": "L05.05.02",
@@ -2369,8 +2498,8 @@
      "facts": [
       "F107"
      ],
-     "from": 5710,
-     "to": 5835
+     "from": 6092,
+     "to": 6217
     },
     {
      "id": "L05.05.03",
@@ -2382,8 +2511,8 @@
      "facts": [
       "F106"
      ],
-     "from": 5850,
-     "to": 6043
+     "from": 6232,
+     "to": 6425
     },
     {
      "id": "L05.05.04",
@@ -2395,8 +2524,8 @@
      "facts": [
       "F108"
      ],
-     "from": 6058,
-     "to": 6260
+     "from": 6440,
+     "to": 6642
     },
     {
      "id": "L05.05.05",
@@ -2406,8 +2535,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 6275,
-     "to": 6405
+     "from": 6657,
+     "to": 6786
     }
    ]
   },
@@ -2466,8 +2595,8 @@
     "mood": "the walk-out, then the park: relief, open air, folding chairs",
     "day": false
    },
-   "from": 6420,
-   "to": 6480,
+   "from": 6801,
+   "to": 6861,
    "lines": []
   },
   {
@@ -2505,8 +2634,8 @@
     "mood": "the walk-out, then the park: relief, open air, folding chairs",
     "day": false
    },
-   "from": 6480,
-   "to": 6600,
+   "from": 6861,
+   "to": 6981,
    "lines": []
   },
   {
@@ -2514,13 +2643,13 @@
    "section": "S06",
    "sectionTitle": "Rules written down",
    "context": "The paper",
-   "where": "a desk with a printed research paper, pages turning",
-   "set": "workshop",
+   "where": "a small office, 2022: two fictional researchers draw the loop on a whiteboard; the printed paper on the desk",
+   "set": "room",
    "scenes": [
     {
      "line": 0,
-     "where": "a desk with a printed research paper, pages turning",
-     "set": "workshop",
+     "where": "a small office, 2022: two fictional researchers draw the loop on a whiteboard; the printed paper on the desk",
+     "set": "room",
      "who": []
     }
    ],
@@ -2611,8 +2740,8 @@
     "mood": "rules written down: paper, pen, a model correcting itself",
     "day": true
    },
-   "from": 6600,
-   "to": 7288,
+   "from": 6981,
+   "to": 7670,
    "lines": [
     {
      "id": "L06.01.01",
@@ -2624,8 +2753,8 @@
      "facts": [
       "F109"
      ],
-     "from": 6600,
-     "to": 6644
+     "from": 6981,
+     "to": 7025
     },
     {
      "id": "L06.01.02",
@@ -2637,8 +2766,8 @@
      "facts": [
       "F109"
      ],
-     "from": 6659,
-     "to": 6781
+     "from": 7040,
+     "to": 7163
     },
     {
      "id": "L06.01.03",
@@ -2650,8 +2779,8 @@
      "facts": [
       "F109"
      ],
-     "from": 6796,
-     "to": 6904
+     "from": 7178,
+     "to": 7286
     },
     {
      "id": "L06.01.04",
@@ -2663,8 +2792,8 @@
      "facts": [
       "F110"
      ],
-     "from": 6919,
-     "to": 7112
+     "from": 7301,
+     "to": 7494
     },
     {
      "id": "L06.01.05",
@@ -2676,8 +2805,8 @@
      "facts": [
       "F110"
      ],
-     "from": 7127,
-     "to": 7274
+     "from": 7509,
+     "to": 7655
     }
    ]
   },
@@ -2686,13 +2815,13 @@
    "section": "S06",
    "sectionTitle": "Rules written down",
    "context": "Claude",
-   "where": "a launch page on a laptop, three partner names on sticky notes",
-   "set": "workshop",
+   "where": "the office on launch day: people gathered round a laptop with the launch page, three partner names on sticky notes",
+   "set": "room",
    "scenes": [
     {
      "line": 0,
-     "where": "a launch page on a laptop, three partner names on sticky notes",
-     "set": "workshop",
+     "where": "the office on launch day: people gathered round a laptop with the launch page, three partner names on sticky notes",
+     "set": "room",
      "who": []
     }
    ],
@@ -2751,8 +2880,8 @@
     "mood": "rules written down: paper, pen, a model correcting itself",
     "day": true
    },
-   "from": 7288,
-   "to": 7637,
+   "from": 7670,
+   "to": 8018,
    "lines": [
     {
      "id": "L06.02.01",
@@ -2764,8 +2893,8 @@
      "facts": [
       "F112"
      ],
-     "from": 7288,
-     "to": 7391
+     "from": 7670,
+     "to": 7773
     },
     {
      "id": "L06.02.02",
@@ -2777,8 +2906,8 @@
      "facts": [
       "F112"
      ],
-     "from": 7406,
-     "to": 7549
+     "from": 7788,
+     "to": 7931
     },
     {
      "id": "L06.02.03",
@@ -2790,8 +2919,8 @@
      "facts": [
       "F021"
      ],
-     "from": 7564,
-     "to": 7622
+     "from": 7946,
+     "to": 8003
     }
    ]
   },
@@ -2810,7 +2939,7 @@
      "who": []
     },
     {
-     "line": 3,
+     "line": 1,
      "where": "the file, two investor cards pinned to it",
      "set": "room",
      "who": []
@@ -2885,8 +3014,8 @@
     "mood": "rules written down: paper, pen, a model correcting itself",
     "day": true
    },
-   "from": 7637,
-   "to": 8562,
+   "from": 8018,
+   "to": 8537,
    "lines": [
     {
      "id": "L06.03.01",
@@ -2898,48 +3027,11 @@
      "facts": [
       "F058"
      ],
-     "from": 7637,
-     "to": 7863
+     "from": 8018,
+     "to": 8245
     },
     {
      "id": "L06.03.02",
-     "speaker": "NARRATOR",
-     "text": "In 2023, Amazon lent the company money through convertible notes.",
-     "tone": "calm",
-     "thought": false,
-     "keywords": [],
-     "facts": [
-      "F053"
-     ],
-     "from": 7878,
-     "to": 8004
-    },
-    {
-     "id": "L06.03.03",
-     "speaker": "NARRATOR",
-     "text": "A convertible note is a loan that can turn into shares later, instead of being paid back in cash.",
-     "tone": "calm",
-     "thought": false,
-     "keywords": [],
-     "facts": [
-      "F150"
-     ],
-     "from": 8019,
-     "to": 8180
-    },
-    {
-     "id": "L06.03.04",
-     "speaker": "NARRATOR",
-     "text": "Keep that in mind. Those loans come back at the end of this story.",
-     "tone": "irony",
-     "thought": false,
-     "keywords": [],
-     "facts": [],
-     "from": 8195,
-     "to": 8298
-    },
-    {
-     "id": "L06.03.05",
      "speaker": "NARRATOR",
      "text": "And by its own account, the company has lost money every year since it was founded.",
      "tone": "calm",
@@ -2948,19 +3040,126 @@
      "facts": [
       "F153"
      ],
-     "from": 8313,
-     "to": 8434
+     "from": 8260,
+     "to": 8381
     },
     {
-     "id": "L06.03.06",
+     "id": "L06.03.03",
+     "speaker": "NARRATOR",
+     "text": "In 2023, Amazon lent the company money through convertible notes.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F053"
+     ],
+     "from": 8396,
+     "to": 8522
+    }
+   ]
+  },
+  {
+   "id": "B06.04",
+   "section": "S06",
+   "sectionTitle": "Rules written down",
+   "context": "A loan that turns into shares",
+   "where": "the illustrated IPO desk at night, Lamp",
+   "set": "workshop",
+   "scenes": [
+    {
+     "line": 0,
+     "where": "the illustrated IPO desk at night, Lamp",
+     "set": "workshop",
+     "who": [
+      "CH11",
+      "CH03"
+     ]
+    }
+   ],
+   "year": 2023,
+   "recon": true,
+   "hook": false,
+   "reconCard": "Illustration — fictional banker and investor",
+   "captions": [],
+   "intent": "the viewer understands the convertible note from two people, and is told to remember it",
+   "who": [
+    {
+     "id": "CH11",
+     "label": "the banker",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    }
+   ],
+   "show": [
+    {
+     "text": "card \"Illustration — fictional banker and investor\"",
+     "facts": []
+    }
+   ],
+   "sound": [],
+   "silence_s": 0,
+   "sensitive": [],
+   "palette": {
+    "key": "#dfe3d3",
+    "accent": "#b8613f",
+    "light": "flat Print daylight, pale sage paper",
+    "mood": "rules written down: paper, pen, a model correcting itself",
+    "day": true
+   },
+   "from": 8537,
+   "to": 8935,
+   "lines": [
+    {
+     "id": "L06.04.01",
+     "speaker": "CH03",
+     "text": "A loan they never pay back in cash?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 8537,
+     "to": 8606
+    },
+    {
+     "id": "L06.04.02",
+     "speaker": "CH11",
+     "text": "It can turn into shares instead. The lender becomes an owner.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F150"
+     ],
+     "from": 8621,
+     "to": 8713
+    },
+    {
+     "id": "L06.04.03",
+     "speaker": "CH11",
+     "text": "Keep that in mind. It comes back at the end.",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 8728,
+     "to": 8807
+    },
+    {
+     "id": "L06.04.04",
      "speaker": "NARRATOR",
      "text": "The method was ready. But would anyone pay for a careful model?",
      "tone": "tension",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 8449,
-     "to": 8547
+     "from": 8822,
+     "to": 8920
     }
    ]
   },
@@ -2969,12 +3168,12 @@
    "section": "S07",
    "sectionTitle": "Three sizes",
    "context": "The first dollars",
-   "where": "the revenue counter on the file, a few bills under a lamp",
+   "where": "the office: the first invoices come off a printer, a revenue counter on the wall",
    "set": "counter",
    "scenes": [
     {
      "line": 0,
-     "where": "the revenue counter on the file, a few bills under a lamp",
+     "where": "the office: the first invoices come off a printer, a revenue counter on the wall",
      "set": "counter",
      "who": []
     }
@@ -2999,8 +3198,8 @@
     "mood": "three sizes: playful cut-outs, brightening",
     "day": true
    },
-   "from": 8562,
-   "to": 8656,
+   "from": 8935,
+   "to": 9029,
    "lines": [
     {
      "id": "L07.01.01",
@@ -3014,8 +3213,8 @@
      "facts": [
       "F022"
      ],
-     "from": 8562,
-     "to": 8641
+     "from": 8935,
+     "to": 9014
     }
    ]
   },
@@ -3024,24 +3223,44 @@
    "section": "S07",
    "sectionTitle": "Three sizes",
    "context": "Haiku, Sonnet, Opus",
-   "where": "three paper cut-outs of increasing size on the table",
-   "set": "workshop",
+   "where": "a small office of a fictional company (the same as FS4), morning; the boss and her developer at one screen",
+   "set": "room",
    "scenes": [
     {
      "line": 0,
-     "where": "three paper cut-outs of increasing size on the table",
-     "set": "workshop",
-     "who": []
+     "where": "a small office of a fictional company (the same as FS4), morning; the boss and her developer at one screen",
+     "set": "room",
+     "who": [
+      "CH44",
+      "CH02"
+     ]
     }
    ],
    "year": 2024,
-   "recon": false,
+   "recon": true,
    "hook": false,
-   "reconCard": null,
+   "reconCard": "Illustration — fictional people",
    "captions": [],
-   "intent": "the viewer understands the three sizes at a glance",
-   "who": [],
+   "intent": "the viewer understands the three sizes through a customer choosing",
+   "who": [
+    {
+     "id": "CH44",
+     "label": "the small-business boss",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH02",
+     "label": "the developer",
+     "real": false,
+     "speaks": true
+    }
+   ],
    "show": [
+    {
+     "text": "card \"Illustration — fictional people\"",
+     "facts": []
+    },
     {
      "text": "card \"March 2024\"",
      "facts": [
@@ -3118,8 +3337,8 @@
     "mood": "three sizes: playful cut-outs, brightening",
     "day": true
    },
-   "from": 8656,
-   "to": 9571,
+   "from": 9029,
+   "to": 10090,
    "lines": [
     {
      "id": "L07.02.01",
@@ -3131,24 +3350,44 @@
      "facts": [
       "F113"
      ],
-     "from": 8656,
-     "to": 8860
+     "from": 9029,
+     "to": 9233
     },
     {
      "id": "L07.02.02",
-     "speaker": "NARRATOR",
-     "text": "Three models, one family. The smallest is the fastest. The biggest is the most capable.",
-     "tone": "calm",
+     "speaker": "CH44",
+     "text": "Three of them? Which one am I paying for?",
+     "tone": "question",
      "thought": false,
      "keywords": [],
-     "facts": [
-      "F113"
-     ],
-     "from": 8875,
-     "to": 9031
+     "facts": [],
+     "from": 9248,
+     "to": 9318
     },
     {
      "id": "L07.02.03",
+     "speaker": "CH02",
+     "text": "The small one is fast and cheap. The big one is the clever one.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 9333,
+     "to": 9440
+    },
+    {
+     "id": "L07.02.04",
+     "speaker": "CH44",
+     "text": "Then the small one for the customers, the big one for the contracts.",
+     "tone": "calm",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 9455,
+     "to": 9551
+    },
+    {
+     "id": "L07.02.05",
      "speaker": "NARRATOR",
      "text": "Customers could pick their balance of intelligence, speed and cost.",
      "tone": "calm",
@@ -3157,11 +3396,11 @@
      "facts": [
       "F114"
      ],
-     "from": 9046,
-     "to": 9160
+     "from": 9566,
+     "to": 9680
     },
     {
-     "id": "L07.02.04",
+     "id": "L07.02.06",
      "speaker": "NARRATOR",
      "text": "By the company's account, that launch widened who could buy it, and adoption followed.",
      "tone": "calm",
@@ -3170,11 +3409,11 @@
      "facts": [
       "F115"
      ],
-     "from": 9175,
-     "to": 9312
+     "from": 9695,
+     "to": 9832
     },
     {
-     "id": "L07.02.05",
+     "id": "L07.02.07",
      "speaker": "NARRATOR",
      "text": "Revenue in 2024: $386 million.",
      "tone": "reveal",
@@ -3185,19 +3424,19 @@
      "facts": [
       "F023"
      ],
-     "from": 9327,
-     "to": 9435
+     "from": 9847,
+     "to": 9955
     },
     {
-     "id": "L07.02.06",
+     "id": "L07.02.08",
      "speaker": "NARRATOR",
      "text": "But so far, Claude mostly talked. Could it do the work itself?",
      "tone": "tension",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 9450,
-     "to": 9556
+     "from": 9970,
+     "to": 10076
     }
    ]
   },
@@ -3206,24 +3445,44 @@
    "section": "S08",
    "sectionTitle": "Hands on the computer",
    "context": "Computer use",
-   "where": "a computer screen; a cursor moves on its own",
-   "set": "workshop",
+   "where": "the same small office; on the boss's screen a cursor moves on its own",
+   "set": "room",
    "scenes": [
     {
      "line": 0,
-     "where": "a computer screen; a cursor moves on its own",
-     "set": "workshop",
-     "who": []
+     "where": "the same small office; on the boss's screen a cursor moves on its own",
+     "set": "room",
+     "who": [
+      "CH44",
+      "CH02"
+     ]
     }
    ],
    "year": 2024,
-   "recon": false,
+   "recon": true,
    "hook": false,
-   "reconCard": null,
+   "reconCard": "Illustration — fictional people",
    "captions": [],
-   "intent": "the viewer sees the step from talking to doing",
-   "who": [],
+   "intent": "the viewer sees the step from talking to doing, and the doubt that comes with it",
+   "who": [
+    {
+     "id": "CH44",
+     "label": "the small-business boss",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH02",
+     "label": "the developer",
+     "real": false,
+     "speaks": true
+    }
+   ],
    "show": [
+    {
+     "text": "card \"Illustration — fictional people\"",
+     "facts": []
+    },
     {
      "text": "card \"October 2024 · public beta\"",
      "facts": [
@@ -3281,8 +3540,8 @@
     "mood": "hands on the computer: a cursor that moves by itself",
     "day": false
    },
-   "from": 9571,
-   "to": 10332,
+   "from": 10090,
+   "to": 10943,
    "lines": [
     {
      "id": "L08.01.01",
@@ -3294,37 +3553,59 @@
      "facts": [
       "F117"
      ],
-     "from": 9571,
-     "to": 9722
+     "from": 10090,
+     "to": 10242
     },
     {
      "id": "L08.01.02",
-     "speaker": "NARRATOR",
-     "text": "It could use a computer: look at a screen, move a cursor, click and type.",
+     "speaker": "CH44",
+     "text": "Who's moving my mouse?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 10257,
+     "to": 10288
+    },
+    {
+     "id": "L08.01.03",
+     "speaker": "CH02",
+     "text": "It is. It reads the screen, clicks and types, like we do.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
       "F117"
      ],
-     "from": 9737,
-     "to": 9857
+     "from": 10303,
+     "to": 10403
     },
     {
-     "id": "L08.01.03",
-     "speaker": "NARRATOR",
-     "text": "The company itself called it still experimental.",
+     "id": "L08.01.04",
+     "speaker": "CH44",
+     "text": "And if it clicks the wrong thing?",
+     "tone": "tension",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 10418,
+     "to": 10463
+    },
+    {
+     "id": "L08.01.05",
+     "speaker": "CH02",
+     "text": "They call it experimental. So we watch it.",
      "tone": "irony",
      "thought": false,
      "keywords": [],
      "facts": [
       "F118"
      ],
-     "from": 9872,
-     "to": 9951
+     "from": 10478,
+     "to": 10566
     },
     {
-     "id": "L08.01.04",
+     "id": "L08.01.06",
      "speaker": "NARRATOR",
      "text": "Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own.",
      "tone": "calm",
@@ -3333,13 +3614,13 @@
      "facts": [
       "F119"
      ],
-     "from": 9966,
-     "to": 10186
+     "from": 10581,
+     "to": 10802
     },
     {
-     "id": "L08.01.05",
+     "id": "L08.01.07",
      "speaker": "NARRATOR",
-     "text": "And inside the company, one engineer was already letting it type in his terminal.",
+     "text": "And inside the company, one engineer was letting the model type in his terminal.",
      "tone": "tension",
      "thought": false,
      "keywords": [],
@@ -3347,8 +3628,8 @@
       "F120",
       "F122"
      ],
-     "from": 10201,
-     "to": 10317
+     "from": 10817,
+     "to": 10928
     }
    ]
   },
@@ -3372,17 +3653,17 @@
    "year": 2026,
    "recon": true,
    "hook": false,
-   "reconCard": "Reconstruction",
+   "reconCard": "Reconstruction — from Boris Cherny, Latent Space",
    "captions": [
     "Boris Cherny, engineer at Anthropic"
    ],
-   "intent": "the viewer meets the builder through his own words, read by the narrator",
+   "intent": "the viewer meets the builder through his own words, in his own (never imitated) voice (Franco, N0175)",
    "who": [
     {
      "id": "CH22",
      "label": "Boris Cherny",
      "real": true,
-     "speaks": false
+     "speaks": true
     }
    ],
    "show": [
@@ -3404,7 +3685,7 @@
      ]
     },
     {
-     "text": "CH22 silent at his desk; his quotes appear as typed lines in the terminal",
+     "text": "card \"Reconstruction — from Boris Cherny, Latent Space\"",
      "facts": [
       {
        "id": "F121",
@@ -3436,6 +3717,35 @@
        "unit": null,
        "as_of": "2025-05",
        "claim": "Internal daily-user chart for the tool went vertical for days",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      }
+     ]
+    },
+    {
+     "text": "CH22 at his desk, speaking his own words; the terminal reacts to the music, then types code",
+     "facts": [
+      {
+       "id": "F121",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Cherny's early terminal experiment looked at the music he was listening to and reacted to it (it did not make music)",
+       "risk": "normal",
+       "type": "opinion",
+       "status": "verified",
+       "source": "Claude Code: Anthropic's Agent in Your Terminal (podcast transcript)",
+       "publisher": "Latent Space"
+      },
+      {
+       "id": "F122",
+       "value": null,
+       "unit": null,
+       "as_of": "2025-05",
+       "claim": "Cherny then gave it access to the terminal and the ability to code",
        "risk": "normal",
        "type": "opinion",
        "status": "verified",
@@ -3489,8 +3799,8 @@
     "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
     "day": false
    },
-   "from": 10332,
-   "to": 11190,
+   "from": 10943,
+   "to": 11718,
    "lines": [
     {
      "id": "L09.01.01",
@@ -3502,50 +3812,76 @@
      "facts": [
       "F120"
      ],
-     "from": 10332,
-     "to": 10447
+     "from": 10943,
+     "to": 11058
     },
     {
      "id": "L09.01.02",
      "speaker": "NARRATOR",
-     "text": "His first terminal tool did something odd. In his words, it would \"look at what music I was listening to and react to that\".",
+     "text": "His first terminal tool did something odd:",
      "tone": "irony",
      "thought": false,
      "keywords": [],
      "facts": [
       "F121"
      ],
-     "from": 10462,
-     "to": 10669
+     "from": 11073,
+     "to": 11138
     },
     {
      "id": "L09.01.03",
-     "speaker": "NARRATOR",
-     "text": "Then, he says, \"I gave it access to the terminal and the ability to code\".",
+     "speaker": "CH22",
+     "text": "I was using it to, like, look at what music I was listening to and react to that.",
+     "tone": "irony",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F121"
+     ],
+     "from": 11153,
+     "to": 11228
+    },
+    {
+     "id": "L09.01.04",
+     "speaker": "CH22",
+     "text": "And then at some point, I gave it access to the terminal and the ability to code.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
       "F122"
      ],
-     "from": 10684,
-     "to": 10808
+     "from": 11243,
+     "to": 11318
     },
     {
-     "id": "L09.01.04",
+     "id": "L09.01.05",
      "speaker": "NARRATOR",
-     "text": "Colleagues started using it. He remembers the chart of internal users: \"it was vertical, like, for days\".",
+     "text": "Colleagues started using it. He watched the chart of internal users:",
      "tone": "reveal",
      "thought": false,
      "keywords": [],
      "facts": [
       "F123"
      ],
-     "from": 10823,
-     "to": 11005
+     "from": 11333,
+     "to": 11443
     },
     {
-     "id": "L09.01.05",
+     "id": "L09.01.06",
+     "speaker": "CH22",
+     "text": "I was just watching it, and it was vertical, like, for days.",
+     "tone": "reveal",
+     "thought": false,
+     "keywords": [],
+     "facts": [
+      "F123"
+     ],
+     "from": 11458,
+     "to": 11533
+    },
+    {
+     "id": "L09.01.07",
      "speaker": "NARRATOR",
      "text": "A small team formed around it, and the side project became a core tool inside the company.",
      "tone": "calm",
@@ -3555,8 +3891,8 @@
       "F124",
       "F125"
      ],
-     "from": 11020,
-     "to": 11175
+     "from": 11548,
+     "to": 11703
     }
    ]
   },
@@ -3611,8 +3947,8 @@
     "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
     "day": false
    },
-   "from": 11190,
-   "to": 11437,
+   "from": 11718,
+   "to": 11965,
    "lines": [
     {
      "id": "L09.02.01",
@@ -3622,8 +3958,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11190,
-     "to": 11270
+     "from": 11718,
+     "to": 11798
     },
     {
      "id": "L09.02.02",
@@ -3633,8 +3969,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11285,
-     "to": 11354
+     "from": 11813,
+     "to": 11882
     },
     {
      "id": "L09.02.03",
@@ -3644,8 +3980,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11369,
-     "to": 11422
+     "from": 11897,
+     "to": 11950
     }
    ]
   },
@@ -3717,8 +4053,8 @@
     "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
     "day": false
    },
-   "from": 11437,
-   "to": 11490,
+   "from": 11965,
+   "to": 12018,
    "lines": [
     {
      "id": "L09.03.01",
@@ -3728,8 +4064,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11437,
-     "to": 11475
+     "from": 11965,
+     "to": 12003
     }
    ]
   },
@@ -3738,30 +4074,44 @@
    "section": "S09",
    "sectionTitle": "The side project",
    "context": "The launch and the survey",
-   "where": "the file, a launch card, then a survey chart drawn by hand",
-   "set": "workshop",
+   "where": "an open-plan office of developers, Claude Code in many terminals; a cut to the IPO desk for the run-rate exchange",
+   "set": "room",
    "scenes": [
     {
      "line": 0,
-     "where": "the file, a launch card",
-     "set": "workshop",
-     "who": []
-    },
-    {
-     "line": 3,
-     "where": "a survey chart drawn by hand",
-     "set": "workshop",
-     "who": []
+     "where": "an open-plan office of developers, Claude Code in many terminals; a cut to the IPO desk for the run-rate exchange",
+     "set": "room",
+     "who": [
+      "CH11",
+      "CH03"
+     ]
     }
    ],
    "year": 2026,
-   "recon": false,
+   "recon": true,
    "hook": false,
-   "reconCard": null,
+   "reconCard": "Illustration — fictional banker and investor",
    "captions": [],
    "intent": "the viewer sees a side project become a business",
-   "who": [],
+   "who": [
+    {
+     "id": "CH11",
+     "label": "the banker",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    }
+   ],
    "show": [
+    {
+     "text": "card \"Illustration — fictional banker and investor\" on the desk cut",
+     "facts": []
+    },
     {
      "text": "card \"February 2025 · research preview\" then \"May 2025 · launch\"",
      "facts": [
@@ -3823,8 +4173,8 @@
     "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
     "day": false
    },
-   "from": 11490,
-   "to": 12629,
+   "from": 12018,
+   "to": 13234,
    "lines": [
     {
      "id": "L09.04.01",
@@ -3837,8 +4187,8 @@
       "F037",
       "F038"
      ],
-     "from": 11490,
-     "to": 11677
+     "from": 12018,
+     "to": 12205
     },
     {
      "id": "L09.04.02",
@@ -3852,35 +4202,46 @@
      "facts": [
       "F038"
      ],
-     "from": 11692,
-     "to": 11887
+     "from": 12220,
+     "to": 12416
     },
     {
      "id": "L09.04.03",
-     "speaker": "NARRATOR",
-     "text": "Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year.",
+     "speaker": "CH03",
+     "text": "Run-rate. Is that money in the bank?",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 12431,
+     "to": 12494
+    },
+    {
+     "id": "L09.04.04",
+     "speaker": "CH11",
+     "text": "No. It's the company's own measure: a recent stretch of sales, scaled up to a year.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
       "F148"
      ],
-     "from": 11902,
-     "to": 12067
+     "from": 12509,
+     "to": 12680
     },
     {
-     "id": "L09.04.04",
-     "speaker": "NARRATOR",
-     "text": "It's a speed, not money already in the bank.",
+     "id": "L09.04.05",
+     "speaker": "CH03",
+     "text": "So it's a speed. Not savings.",
      "tone": "irony",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12082,
-     "to": 12156
+     "from": 12695,
+     "to": 12762
     },
     {
-     "id": "L09.04.05",
+     "id": "L09.04.06",
      "speaker": "NARRATOR",
      "text": "In mid-2026, JetBrains surveyed about fifteen thousand developers. JetBrains sells its own AI coding tools.",
      "tone": "calm",
@@ -3889,11 +4250,11 @@
      "facts": [
       "F128"
      ],
-     "from": 12171,
-     "to": 12375
+     "from": 12777,
+     "to": 12981
     },
     {
-     "id": "L09.04.06",
+     "id": "L09.04.07",
      "speaker": "NARRATOR",
      "text": "Around 39 percent of professional developers said they used Claude Code at work.",
      "tone": "reveal",
@@ -3904,19 +4265,19 @@
      "facts": [
       "F128"
      ],
-     "from": 12390,
-     "to": 12519
+     "from": 12996,
+     "to": 13124
     },
     {
-     "id": "L09.04.07",
+     "id": "L09.04.08",
      "speaker": "NARRATOR",
      "text": "Developers took it up. Then the money came running.",
      "tone": "tension",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12534,
-     "to": 12614
+     "from": 13139,
+     "to": 13219
     }
    ]
   },
@@ -3925,24 +4286,57 @@
    "section": "S10",
    "sectionTitle": "The money follows",
    "context": "The rounds",
-   "where": "the file; three funding-round cards pinned one above the other, each higher",
-   "set": "workshop",
+   "where": "the IPO desk at night, then a glass meeting room where a round is signed, three times, each time with more people at the table",
+   "set": "room",
    "scenes": [
     {
      "line": 0,
-     "where": "the file; three funding-round cards pinned one above the other, each higher",
-     "set": "workshop",
+     "where": "the IPO desk at night",
+     "set": "room",
+     "who": [
+      "CH11",
+      "CH03",
+      "CH31"
+     ]
+    },
+    {
+     "line": 4,
+     "where": "a glass meeting room where a round is signed, three times, each time with more people at the table",
+     "set": "room",
      "who": []
     }
    ],
    "year": 2026,
-   "recon": false,
+   "recon": true,
    "hook": false,
-   "reconCard": null,
+   "reconCard": "Illustration — fictional banker and investor",
    "captions": [],
    "intent": "the viewer sees the price of the company climb in steps",
-   "who": [],
+   "who": [
+    {
+     "id": "CH11",
+     "label": "the banker",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH31",
+     "label": "desk staff and floor traders",
+     "real": false,
+     "speaks": false
+    }
+   ],
    "show": [
+    {
+     "text": "card \"Illustration — fictional banker and investor\"",
+     "facts": []
+    },
     {
      "text": "the three round cards with their dates and valuations, the stamped amount in the corner",
      "facts": [
@@ -4000,8 +4394,8 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 12629,
-   "to": 13717,
+   "from": 13234,
+   "to": 14325,
    "lines": [
     {
      "id": "L10.01.01",
@@ -4015,8 +4409,8 @@
      "facts": [
       "F024"
      ],
-     "from": 12629,
-     "to": 12742
+     "from": 13234,
+     "to": 13348
     },
     {
      "id": "L10.01.02",
@@ -4028,50 +4422,35 @@
      "facts": [
       "F040"
      ],
-     "from": 12757,
-     "to": 12851
+     "from": 13363,
+     "to": 13457
     },
     {
      "id": "L10.01.03",
-     "speaker": "NARRATOR",
-     "text": "Here is how a funding round works.",
-     "tone": "calm",
+     "speaker": "CH03",
+     "text": "Explain it to me. How does a funding round work?",
+     "tone": "question",
      "thought": false,
      "keywords": [],
-     "facts": [
-      "F149"
-     ],
-     "from": 12866,
-     "to": 12915
+     "facts": [],
+     "from": 13472,
+     "to": 13567
     },
     {
      "id": "L10.01.04",
-     "speaker": "NARRATOR",
-     "text": "Investors put money into the company and get shares in return.",
+     "speaker": "CH11",
+     "text": "Investors put money in and get shares back. The price they agree on sets a value on the whole company, new money included. That's the valuation.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
       "F149"
      ],
-     "from": 12930,
-     "to": 13032
+     "from": 13582,
+     "to": 13827
     },
     {
      "id": "L10.01.05",
-     "speaker": "NARRATOR",
-     "text": "The price they agree on puts a value on the whole company, new money included. That is its valuation.",
-     "tone": "calm",
-     "thought": false,
-     "keywords": [],
-     "facts": [
-      "F149"
-     ],
-     "from": 13047,
-     "to": 13219
-    },
-    {
-     "id": "L10.01.06",
      "speaker": "NARRATOR",
      "text": "Each new round set a higher price than the last.",
      "tone": "calm",
@@ -4082,11 +4461,11 @@
       "F042",
       "F044"
      ],
-     "from": 13234,
-     "to": 13308
+     "from": 13842,
+     "to": 13915
     },
     {
-     "id": "L10.01.07",
+     "id": "L10.01.06",
      "speaker": "NARRATOR",
      "text": "September 2025: valued at $183 billion.",
      "tone": "calm",
@@ -4095,11 +4474,11 @@
      "facts": [
       "F040"
      ],
-     "from": 13323,
-     "to": 13462
+     "from": 13930,
+     "to": 14069
     },
     {
-     "id": "L10.01.08",
+     "id": "L10.01.07",
      "speaker": "NARRATOR",
      "text": "February 2026: $380 billion.",
      "tone": "calm",
@@ -4108,11 +4487,11 @@
      "facts": [
       "F042"
      ],
-     "from": 13477,
-     "to": 13577
+     "from": 14084,
+     "to": 14184
     },
     {
-     "id": "L10.01.09",
+     "id": "L10.01.08",
      "speaker": "NARRATOR",
      "text": "May 2026: $965 billion.",
      "tone": "reveal",
@@ -4123,8 +4502,8 @@
      "facts": [
       "F044"
      ],
-     "from": 13592,
-     "to": 13702
+     "from": 14199,
+     "to": 14310
     }
    ]
   },
@@ -4179,7 +4558,7 @@
      "facts": []
     },
     {
-     "text": "close-up on the investor at \"That's a queue\"",
+     "text": "close-up on the investor at \"a line at the door\"",
      "facts": []
     }
    ],
@@ -4193,19 +4572,19 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 13717,
-   "to": 14209,
+   "from": 14325,
+   "to": 14759,
    "lines": [
     {
      "id": "L10.02.01",
      "speaker": "CH03",
-     "text": "Explain it to me. Why would anyone pay that much for a company that was sitting in a park not long ago?",
+     "text": "So why pay that much for a company that was sitting in a park not long ago?",
      "tone": "question",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 13717,
-     "to": 13901
+     "from": 14325,
+     "to": 14440
     },
     {
      "id": "L10.02.02",
@@ -4215,19 +4594,19 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 13916,
-     "to": 14014
+     "from": 14455,
+     "to": 14553
     },
     {
      "id": "L10.02.03",
      "speaker": "CH03",
-     "text": "That's not a reason. That's a queue.",
+     "text": "That's not a reason. That's a line at the door.",
      "tone": "irony",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14029,
-     "to": 14092
+     "from": 14568,
+     "to": 14642
     },
     {
      "id": "L10.02.04",
@@ -4237,8 +4616,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14107,
-     "to": 14194
+     "from": 14657,
+     "to": 14744
     }
    ]
   },
@@ -4293,8 +4672,8 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 14209,
-   "to": 14284,
+   "from": 14759,
+   "to": 14834,
    "lines": [
     {
      "id": "L10.03.01",
@@ -4304,8 +4683,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14209,
-     "to": 14269
+     "from": 14759,
+     "to": 14819
     }
    ]
   },
@@ -4314,12 +4693,12 @@
    "section": "S10",
    "sectionTitle": "The money follows",
    "context": "The selloff",
-   "where": "a wall of stock tickers turning red",
+   "where": "a trading floor, screens turning red, fictional traders",
    "set": "workshop",
    "scenes": [
     {
      "line": 0,
-     "where": "a wall of stock tickers turning red",
+     "where": "a trading floor, screens turning red, fictional traders",
      "set": "workshop",
      "who": []
     }
@@ -4381,8 +4760,8 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 14284,
-   "to": 15000,
+   "from": 14834,
+   "to": 15550,
    "lines": [
     {
      "id": "L10.04.01",
@@ -4394,8 +4773,8 @@
      "facts": [
       "F132"
      ],
-     "from": 14284,
-     "to": 14470
+     "from": 14834,
+     "to": 15020
     },
     {
      "id": "L10.04.02",
@@ -4407,8 +4786,8 @@
      "facts": [
       "F132"
      ],
-     "from": 14485,
-     "to": 14667
+     "from": 15035,
+     "to": 15217
     },
     {
      "id": "L10.04.03",
@@ -4420,8 +4799,8 @@
      "facts": [
       "F133"
      ],
-     "from": 14682,
-     "to": 14892
+     "from": 15232,
+     "to": 15441
     },
     {
      "id": "L10.04.04",
@@ -4433,8 +4812,8 @@
      "facts": [
       "F074"
      ],
-     "from": 14907,
-     "to": 14985
+     "from": 15456,
+     "to": 15535
     }
    ]
   },
@@ -4510,8 +4889,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 15000,
-   "to": 16043,
+   "from": 15550,
+   "to": 16593,
    "lines": [
     {
      "id": "L11.01.01",
@@ -4523,8 +4902,8 @@
      "facts": [
       "F074"
      ],
-     "from": 15000,
-     "to": 15111
+     "from": 15550,
+     "to": 15660
     },
     {
      "id": "L11.01.02",
@@ -4536,8 +4915,8 @@
      "facts": [
       "F074"
      ],
-     "from": 15126,
-     "to": 15290
+     "from": 15675,
+     "to": 15840
     },
     {
      "id": "L11.01.03",
@@ -4549,8 +4928,8 @@
      "facts": [
       "F074"
      ],
-     "from": 15305,
-     "to": 15453
+     "from": 15855,
+     "to": 16003
     },
     {
      "id": "L11.01.04",
@@ -4563,8 +4942,8 @@
       "F074",
       "F142"
      ],
-     "from": 15468,
-     "to": 15681
+     "from": 16018,
+     "to": 16230
     },
     {
      "id": "L11.01.05",
@@ -4576,8 +4955,8 @@
      "facts": [
       "F142"
      ],
-     "from": 15696,
-     "to": 15841
+     "from": 16245,
+     "to": 16390
     },
     {
      "id": "L11.01.06",
@@ -4589,8 +4968,8 @@
      "facts": [
       "F143"
      ],
-     "from": 15856,
-     "to": 16028
+     "from": 16405,
+     "to": 16578
     }
    ]
   },
@@ -4599,12 +4978,18 @@
    "section": "S11",
    "sectionTitle": "No to the Pentagon",
    "context": "Two courts",
-   "where": "two court rulings side by side on a grey table",
+   "where": "a federal courtroom in San Francisco, then a courtroom in Washington (generic, no judge's face); the two rulings side by side",
    "set": "workshop",
    "scenes": [
     {
      "line": 0,
-     "where": "two court rulings side by side on a grey table",
+     "where": "a federal courtroom in San Francisco",
+     "set": "workshop",
+     "who": []
+    },
+    {
+     "line": 2,
+     "where": "a courtroom in Washington (generic, no judge's face); the two rulings side by side",
      "set": "workshop",
      "who": []
     }
@@ -4618,7 +5003,7 @@
    "who": [],
    "show": [
     {
-     "text": "the district court ruling and the appeals court opinion, side by side, each quoted; the majority's line: \"these restrictions have stopped Claude from performing tasks requested by government users\"",
+     "text": "the district ruling as reported by the AP (card credit \"Associated Press, on the N.D. Cal. ruling\") and the appeals court opinion, side by side; the majority's line: \"these restrictions have stopped Claude from performing tasks requested by government users\"",
      "facts": [
       {
        "id": "F076",
@@ -4662,8 +5047,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 16043,
-   "to": 16531,
+   "from": 16593,
+   "to": 17220,
    "lines": [
     {
      "id": "L11.02.01",
@@ -4675,34 +5060,34 @@
      "facts": [
       "F075"
      ],
-     "from": 16043,
-     "to": 16082
+     "from": 16593,
+     "to": 16631
     },
     {
      "id": "L11.02.02",
      "speaker": "NARRATOR",
-     "text": "Judge Rita Lin found the measures were meant to make a public example of Anthropic.",
+     "text": "The Associated Press reported the ruling: Judge Rita Lin wrote that the measures were meant to make a public example of Anthropic.",
      "tone": "reveal",
      "thought": false,
      "keywords": [],
      "facts": [
       "F076"
      ],
-     "from": 16097,
-     "to": 16216
+     "from": 16646,
+     "to": 16854
     },
     {
      "id": "L11.02.03",
      "speaker": "NARRATOR",
-     "text": "For what she called its \"arrogance\" in criticising the government.",
+     "text": "Punished, she wrote, for what the government called its \"arrogance\" in criticising it.",
      "tone": "reveal",
      "thought": false,
      "keywords": [],
      "facts": [
       "F076"
      ],
-     "from": 16231,
-     "to": 16324
+     "from": 16869,
+     "to": 17013
     },
     {
      "id": "L11.02.04",
@@ -4715,8 +5100,8 @@
       "F077",
       "F082"
      ],
-     "from": 16339,
-     "to": 16516
+     "from": 17028,
+     "to": 17205
     }
    ]
   },
@@ -4755,8 +5140,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 16531,
-   "to": 16621,
+   "from": 17220,
+   "to": 17310,
    "lines": []
   },
   {
@@ -4825,8 +5210,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 16621,
-   "to": 17127,
+   "from": 17310,
+   "to": 17816,
    "lines": [
     {
      "id": "L11.04.01",
@@ -4838,8 +5223,8 @@
      "facts": [
       "F144"
      ],
-     "from": 16621,
-     "to": 16713
+     "from": 17310,
+     "to": 17403
     },
     {
      "id": "L11.04.02",
@@ -4851,8 +5236,8 @@
      "facts": [
       "F151"
      ],
-     "from": 16728,
-     "to": 16825
+     "from": 17418,
+     "to": 17515
     },
     {
      "id": "L11.04.03",
@@ -4865,8 +5250,8 @@
       "F081",
       "F144"
      ],
-     "from": 16840,
-     "to": 16934
+     "from": 17530,
+     "to": 17624
     },
     {
      "id": "L11.04.04",
@@ -4878,8 +5263,8 @@
      "facts": [
       "F073"
      ],
-     "from": 16949,
-     "to": 17112
+     "from": 17639,
+     "to": 17801
     }
    ]
   },
@@ -4888,30 +5273,50 @@
    "section": "S12",
    "sectionTitle": "The bell, the loss and the bubble",
    "context": "The price",
-   "where": "the illustrated IPO desk, Lamp; then the bright big board",
+   "where": "the illustrated IPO desk, Lamp, the night before the listing; then the bright big board",
    "set": "workshop",
    "scenes": [
     {
      "line": 0,
-     "where": "the illustrated IPO desk, Lamp",
+     "where": "the illustrated IPO desk, Lamp, the night before the listing",
      "set": "workshop",
-     "who": []
+     "who": [
+      "CH11",
+      "CH03"
+     ]
     },
     {
-     "line": 2,
+     "line": 3,
      "where": "the bright big board",
      "set": "workshop",
      "who": []
     }
    ],
    "year": 2026,
-   "recon": false,
+   "recon": true,
    "hook": false,
-   "reconCard": null,
+   "reconCard": "Illustration — fictional banker and investor",
    "captions": [],
    "intent": "the viewer sees the deal get bigger than planned",
-   "who": [],
+   "who": [
+    {
+     "id": "CH11",
+     "label": "the banker",
+     "real": false,
+     "speaks": true
+    },
+    {
+     "id": "CH03",
+     "label": "the investor on the line",
+     "real": false,
+     "speaks": true
+    }
+   ],
    "show": [
+    {
+     "text": "card \"Illustration — fictional banker and investor\"",
+     "facts": []
+    },
     {
      "text": "on screen only: 980 million shares; first plan 825 million at $70–78",
      "facts": [
@@ -4977,24 +5382,35 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 17127,
-   "to": 18004,
+   "from": 17816,
+   "to": 18702,
    "lines": [
     {
      "id": "L12.01.01",
-     "speaker": "NARRATOR",
-     "text": "An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange.",
+     "speaker": "CH03",
+     "text": "Remind me what happens tomorrow.",
+     "tone": "question",
+     "thought": false,
+     "keywords": [],
+     "facts": [],
+     "from": 17816,
+     "to": 17868
+    },
+    {
+     "id": "L12.01.02",
+     "speaker": "CH11",
+     "text": "The company sells its shares to the public for the first time. After that, anyone can buy and sell them.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
       "F147"
      ],
-     "from": 17127,
-     "to": 17346
+     "from": 17883,
+     "to": 18044
     },
     {
-     "id": "L12.01.02",
+     "id": "L12.01.03",
      "speaker": "NARRATOR",
      "text": "The first plan was raised: more shares, at a higher price, $83 a share.",
      "tone": "calm",
@@ -5006,11 +5422,11 @@
       "F014",
       "F001"
      ],
-     "from": 17361,
-     "to": 17510
+     "from": 18059,
+     "to": 18208
     },
     {
-     "id": "L12.01.03",
+     "id": "L12.01.04",
      "speaker": "NARRATOR",
      "text": "The base deal sold $81.3 billion of stock.",
      "tone": "reveal",
@@ -5021,11 +5437,11 @@
      "facts": [
       "F003"
      ],
-     "from": 17525,
-     "to": 17633
+     "from": 18223,
+     "to": 18331
     },
     {
-     "id": "L12.01.04",
+     "id": "L12.01.05",
      "speaker": "NARRATOR",
      "text": "The banks also had the right to sell extra shares on top. They used that right in full.",
      "tone": "calm",
@@ -5035,11 +5451,11 @@
       "F152",
       "F004"
      ],
-     "from": 17648,
-     "to": 17787
+     "from": 18346,
+     "to": 18485
     },
     {
-     "id": "L12.01.05",
+     "id": "L12.01.06",
      "speaker": "NARRATOR",
      "text": "At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote.",
      "tone": "calm",
@@ -5048,8 +5464,8 @@
      "facts": [
       "F006"
      ],
-     "from": 17802,
-     "to": 17989
+     "from": 18500,
+     "to": 18687
     }
    ]
   },
@@ -5138,8 +5554,8 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 18004,
-   "to": 18094,
+   "from": 18702,
+   "to": 18792,
    "lines": []
   },
   {
@@ -5251,8 +5667,8 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 18094,
-   "to": 19346,
+   "from": 18792,
+   "to": 19981,
    "lines": [
     {
      "id": "L12.03.01",
@@ -5266,8 +5682,8 @@
      "facts": [
       "F027"
      ],
-     "from": 18094,
-     "to": 18317
+     "from": 18792,
+     "to": 19015
     },
     {
      "id": "L12.03.02",
@@ -5277,8 +5693,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 18332,
-     "to": 18402
+     "from": 19030,
+     "to": 19099
     },
     {
      "id": "L12.03.03",
@@ -5288,8 +5704,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 18417,
-     "to": 18457
+     "from": 19114,
+     "to": 19155
     },
     {
      "id": "L12.03.04",
@@ -5303,8 +5719,8 @@
      "facts": [
       "F145"
      ],
-     "from": 18472,
-     "to": 18588
+     "from": 19170,
+     "to": 19285
     },
     {
      "id": "L12.03.05",
@@ -5316,67 +5732,54 @@
      "facts": [
       "F145"
      ],
-     "from": 18603,
-     "to": 18787
+     "from": 19300,
+     "to": 19485
     },
     {
      "id": "L12.03.06",
-     "speaker": "NARRATOR",
-     "text": "As the company's value rose, those shares became worth more.",
+     "speaker": "CH11",
+     "text": "As the company's value rose, the notes became worth more. On paper, that counts as a loss. No cash went out.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [
       "F030"
      ],
-     "from": 18802,
-     "to": 18913
+     "from": 19500,
+     "to": 19698
     },
     {
      "id": "L12.03.07",
-     "speaker": "NARRATOR",
-     "text": "So the notes were marked up. On paper, that counts as a loss. No cash went out for it.",
-     "tone": "calm",
-     "thought": false,
-     "keywords": [],
-     "facts": [
-      "F030"
-     ],
-     "from": 18928,
-     "to": 19063
-    },
-    {
-     "id": "L12.03.08",
      "speaker": "CH11",
      "text": "The more they're worth, the more they lose.",
      "tone": "irony",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19078,
-     "to": 19159
+     "from": 19713,
+     "to": 19793
     },
     {
-     "id": "L12.03.09",
+     "id": "L12.03.08",
      "speaker": "CH03",
      "text": "And the cash?",
      "tone": "question",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19174,
-     "to": 19202
+     "from": 19808,
+     "to": 19836
     },
     {
-     "id": "L12.03.10",
+     "id": "L12.03.09",
      "speaker": "CH11",
      "text": "For now, the business brings in more cash than it uses. For now.",
      "tone": "calm",
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19217,
-     "to": 19331
+     "from": 19851,
+     "to": 19966
     }
    ]
   },
@@ -5385,12 +5788,12 @@
    "section": "S12",
    "sectionTitle": "The bell, the loss and the bubble",
    "context": "After the bell",
-   "where": "a stock line drawn by hand on the file",
+   "where": "the trading floor in the days after the listing; the stock line drawn on a screen",
    "set": "workshop",
    "scenes": [
     {
      "line": 0,
-     "where": "a stock line drawn by hand on the file",
+     "where": "the trading floor in the days after the listing; the stock line drawn on a screen",
      "set": "workshop",
      "who": []
     }
@@ -5449,8 +5852,8 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 19346,
-   "to": 20129,
+   "from": 19981,
+   "to": 20809,
    "lines": [
     {
      "id": "L12.04.01",
@@ -5464,8 +5867,8 @@
      "facts": [
       "F135"
      ],
-     "from": 19346,
-     "to": 19523
+     "from": 19981,
+     "to": 20157
     },
     {
      "id": "L12.04.02",
@@ -5477,8 +5880,8 @@
      "facts": [
       "F136"
      ],
-     "from": 19538,
-     "to": 19644
+     "from": 20172,
+     "to": 20278
     },
     {
      "id": "L12.04.03",
@@ -5490,8 +5893,8 @@
      "facts": [
       "F139"
      ],
-     "from": 19659,
-     "to": 19799
+     "from": 20293,
+     "to": 20433
     },
     {
      "id": "L12.04.04",
@@ -5503,13 +5906,13 @@
      "facts": [
       "F141"
      ],
-     "from": 19814,
-     "to": 19996
+     "from": 20448,
+     "to": 20630
     },
     {
      "id": "L12.04.05",
      "speaker": "NARRATOR",
-     "text": "So who paid the $81 billion, and what did they get?",
+     "text": "So: how did they raise $81 billion? Why so fast? And who is behind it?",
      "tone": "question",
      "thought": false,
      "keywords": [
@@ -5518,8 +5921,8 @@
      "facts": [
       "F003"
      ],
-     "from": 20011,
-     "to": 20114
+     "from": 20645,
+     "to": 20794
     }
    ]
   },
@@ -5547,7 +5950,7 @@
    "who": [],
    "show": [
     {
-     "text": "the three questions of the hook come back, one by one, each ticked as it is answered",
+     "text": "the three questions of the central question (N0083) come back, worded as at the end of S12, each ticked as it is answered",
      "facts": [
       {
        "id": "F003",
@@ -5578,8 +5981,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 20129,
-   "to": 20524,
+   "from": 20809,
+   "to": 21203,
    "lines": [
     {
      "id": "L13.01.01",
@@ -5592,8 +5995,8 @@
       "F002",
       "F001"
      ],
-     "from": 20129,
-     "to": 20320
+     "from": 20809,
+     "to": 21000
     },
     {
      "id": "L13.01.02",
@@ -5605,8 +6008,8 @@
      "facts": [
       "F003"
      ],
-     "from": 20335,
-     "to": 20509
+     "from": 21015,
+     "to": 21188
     }
    ]
   },
@@ -5646,8 +6049,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 20524,
-   "to": 20985,
+   "from": 21203,
+   "to": 21664,
    "lines": [
     {
      "id": "L13.02.01",
@@ -5659,8 +6062,8 @@
      "facts": [
       "F021"
      ],
-     "from": 20524,
-     "to": 20688
+     "from": 21203,
+     "to": 21367
     },
     {
      "id": "L13.02.02",
@@ -5672,8 +6075,8 @@
      "facts": [
       "F021"
      ],
-     "from": 20703,
-     "to": 20828
+     "from": 21382,
+     "to": 21507
     },
     {
      "id": "L13.02.03",
@@ -5685,8 +6088,8 @@
      "facts": [
       "F128"
      ],
-     "from": 20843,
-     "to": 20970
+     "from": 21522,
+     "to": 21649
     }
    ]
   },
@@ -5814,8 +6217,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 20985,
-   "to": 21304,
+   "from": 21664,
+   "to": 21984,
    "lines": [
     {
      "id": "L13.03.01",
@@ -5827,8 +6230,8 @@
      "facts": [
       "F105"
      ],
-     "from": 20985,
-     "to": 21160
+     "from": 21664,
+     "to": 21839
     },
     {
      "id": "L13.03.02",
@@ -5841,8 +6244,8 @@
       "F120",
       "F124"
      ],
-     "from": 21175,
-     "to": 21289
+     "from": 21854,
+     "to": 21969
     }
    ]
   },
@@ -5895,8 +6298,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 21304,
-   "to": 21676,
+   "from": 21984,
+   "to": 22356,
    "lines": [
     {
      "id": "L13.04.01",
@@ -5908,8 +6311,8 @@
      "facts": [
       "F001"
      ],
-     "from": 21304,
-     "to": 21505
+     "from": 21984,
+     "to": 22184
     },
     {
      "id": "L13.04.02",
@@ -5919,8 +6322,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 21520,
-     "to": 21661
+     "from": 22199,
+     "to": 22341
     }
    ]
   },
@@ -5978,8 +6381,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 21676,
-   "to": 21973,
+   "from": 22356,
+   "to": 22653,
    "lines": [
     {
      "id": "L13.05.01",
@@ -5991,8 +6394,8 @@
      "facts": [
       "F033"
      ],
-     "from": 21676,
-     "to": 21895
+     "from": 22356,
+     "to": 22575
     },
     {
      "id": "L13.05.02",
@@ -6004,8 +6407,8 @@
      "facts": [
       "F141"
      ],
-     "from": 21910,
-     "to": 21958
+     "from": 22590,
+     "to": 22638
     }
    ]
   },
@@ -6044,8 +6447,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 21973,
-   "to": 22063,
+   "from": 22653,
+   "to": 22743,
    "lines": []
   }
  ]
