@@ -6,8 +6,8 @@
         --render FILE.mp4 --render-s 900 --out DIR
 
 Stills: one PNG per block, in block order (`remotion render src/index.ts ReelStills DIR --sequence`), named
-element-NN.png by Remotion; they are copied to OUT/stills/<block>.png. The board (board.html, French labels
-for Franco, script text in English) shows per block: time on the reel, the still, where and set, every line
+element-NN.png by Remotion; they are copied to OUT/stills/<block>.png. The board (board.html, English labels,
+D-87) shows per block: time on the reel, the still, where and set, every line
 with its speaker and facts, the figures on screen with their values and sources, sensitive facts, the
 reconstruction card. Everything comes from the reel data (script.json, facts.json): nothing is authored here.
 Writes OUT/board.html, OUT/stills/ and VIDEO/05_production/storyreel.json (formats.md; T1r reads it).
@@ -15,9 +15,7 @@ Writes OUT/board.html, OUT/stills/ and VIDEO/05_production/storyreel.json (forma
 import argparse, datetime as dt, html, json, re, shutil, subprocess
 from pathlib import Path
 
-SET_FR = {"hook": "hook (provisoire)", "workshop": "atelier", "room": "pièce", "lowtable": "table basse", "longtable": "longue table",
-          "diner": "diner", "bedroom": "chambre", "counter": "comptoir", "stage": "scène", "street": "rue", "document": "document",
-          "curve": "courbe", "figure": "compteur", "bars": "barres", "flow": "flux d'argent", "map": "carte"}
+SET_FR = {"figure": "counter", "flow": "money flow"}  # set names shown as they are, except these (D-87: English labels)
 
 
 def mmss(s):
@@ -64,35 +62,35 @@ def main():
             "<li>" + html.escape(x["text"]) + "".join(
                 f"<br><span class=f>{f['id']}: {html.escape(str(f.get('value')))} {html.escape(f.get('unit') or '')} · "
                 f"{html.escape((f.get('claim') or '')[:90])} · {html.escape(f.get('publisher') or '')}"
-                + (" · <b class=s>sensible</b>" if f.get("risk") == "sensitive" else "") + "</span>"
+                + (" · <b class=s>sensitive</b>" if f.get("risk") == "sensitive" else "") + "</span>"
                 for f in x["facts"]) + "</li>" for x in b["show"])
-        scenes = " → ".join(f"{SET_FR.get(sc['set'], sc['set'])} ({', '.join(sc['who']) or 'personne'})" for sc in b.get("scenes", []))
+        scenes = " → ".join(f"{SET_FR.get(sc['set'], sc['set'])} ({', '.join(sc['who']) or 'nobody'})" for sc in b.get("scenes", []))
         flags = []
         if b["sensitive"]:
-            flags.append(f"<span class=s>⚠ faits sensibles : {', '.join(b['sensitive'])}</span>")
+            flags.append(f"<span class=s>⚠ sensitive facts: {', '.join(b['sensitive'])}</span>")
         if b["reconCard"]:
-            flags.append(f"<span class=r>carte : {html.escape(b['reconCard'])}</span>")
+            flags.append(f"<span class=r>card: {html.escape(b['reconCard'])}</span>")
         if b["silence_s"]:
             flags.append(f"<span class=q>silence {b['silence_s']} s · {html.escape(' · '.join(b['sound']))}</span>")
         rows.append(f"""<tr id="{b['id']}"><td class=id><b>{b['id']}</b><br>{b['section']}<br><span class=t>{mmss(f0)}–{mmss(f1)}</span>
 <br><small>{f1 - f0:.1f} s</small></td>
 <td class=img><a href="stills/{b['id']}.png"><img src="stills/{b['id']}.png" loading=lazy></a></td>
 <td><div class=w>{html.escape(b['sectionTitle'])} — {html.escape(b['context'])}</div>
-<div><i>où :</i> {html.escape(b['where'])}<br><i>décor provisoire :</i> {scenes} · <i>année des looks :</i> {b['year']}</div>
+<div><i>where:</i> {html.escape(b['where'])}<br><i>sets:</i> {scenes} · <i>looks year:</i> {b['year']}</div>
 <div>{' · '.join(flags)}</div><ul>{lines}</ul>{f'<ul class=show>{shows}</ul>' if shows else ''}</td></tr>""")
         rec.append({"id": b["id"], "from_s": round(f0, 3), "to_s": round(f1, 3), "still": f"{drive}/stills/{b['id']}.png",
                     "set": b["set"], **({"sensitive": b["sensitive"]} if b["sensitive"] else {})})
 
     total = reel["total"] / fps
-    page = f"""<!DOCTYPE html><html lang=fr><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Story reel v{a.version} — {reel['video']}</title>
+    page = f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Story reel v{a.version} — {reel['video']}</title>
 <style>body{{font:15px/1.4 Inter,system-ui,sans-serif;margin:24px;background:#f4f1ea;color:#1d1d1d}}h1{{margin:0 0 4px}}
 table{{border-collapse:collapse;width:100%}}td{{border-top:1px solid #ccc;padding:10px;vertical-align:top}}td.id{{width:90px}}td.img{{width:480px}}
 img{{width:480px;border:1px solid #999}}.t{{color:#666;font-variant-numeric:tabular-nums}}.f{{color:#555;font-size:13px}}.s{{color:#b3261e}}
 .r{{color:#5b3b1a}}.q{{color:#1f6f7a}}.w{{font-weight:600}}ul{{margin:6px 0;padding-left:18px}}ul.show{{color:#333;font-size:14px}}
 @media(max-width:900px){{body{{margin:12px}}tr{{display:block;border-top:1px solid #ccc}}td{{display:block;border:0;padding:6px 0;width:auto!important}}img{{width:100%}}}}</style></head><body>
 <h1>Story reel v{a.version} — {reel['video']} (script v{reel['scriptVersion']})</h1>
-<p>Look {reel['look']} (D-58) · minutage : {html.escape(reel['timing'])} · durée {mmss(total)} · {len(reel['blocks'])} blocs ·
-voix de travail (jamais publiées) · décors provisoires dessinés en code, remplacés à l'étape 08 · le hook est une image provisoire (D-55).</p>
+<p>Look {reel['look']} · timing: {html.escape(reel['timing'])} · running time {mmss(total)} · {len(reel['blocks'])} blocks ·
+{'final voice' if 'final' in reel['timing'] else 'working voices (never published)'} · sets drawn in code at animatic quality (540p); the picture is made at stage 08.</p>
 <table>{''.join(rows)}</table></body></html>"""
     (out / "board.html").write_text(page, encoding="utf-8")
 
