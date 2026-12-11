@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "direction": "proposal for G1 (D-43, D-87): option 1 'Print for the past, Lamp for the desk' — C Print for every past section (S02–S09, S11), cooled to grey paper for S07–S09; A Lamp with the look v2 floor only for the illustrated desk night (S01 desk, desk interludes, S10) so the light says which clock the viewer is in (N0077); one figure colour, cobalt, on a paper panel in Lamp frames. Option 2 (baseline): 001's Lamp then Daylight. Franco picks from real frames at G1.",
+ "direction": "proposal for G1 (D-43, D-87), plan v3: option 1 'Print for the life, Lamp for the desk': C Print for every chapter of the life (S02-S11), muted for the father's chapter (S03), cold grey for the Pentagon (S11); A Lamp with the look v2 floor only for the illustrated desk (S01 desk, desk interludes in S10, S12, S13); one figure colour, cobalt. Option 2 (baseline): 001's Lamp then Daylight. Franco picks from real frames at G1.",
  "status": "draft",
  "base_palette": [
   "#dfe3d3",
@@ -15,80 +15,94 @@
  "sections": [
   {
    "id": "S01",
-   "mood": "cold open: the walk-out box in the dark, then the amount stamped; the desk glimpsed in Lamp",
+   "mood": "cold open: the stamped amount, then tiny park chairs; the desk glimpsed in Lamp",
    "key": "#1f2a30",
    "accent": "#ffd9a0",
-   "light": "Lamp cone on the desk, cold blue ticker light from the board"
+   "light": "Lamp cone on the desk; soft park daylight in Print"
   },
   {
    "id": "S02",
-   "mood": "lab years: quiet conviction, a curve that keeps rising",
+   "mood": "a science kid: warm workshop and library plans, curiosity",
+   "key": "#f4efe2",
+   "accent": "#b8613f",
+   "light": "warm Print paper, afternoon light"
+  },
+  {
+   "id": "S03",
+   "mood": "the loss: muted, quiet, an empty workbench; then the retina, a first cold-blue microscope glow",
+   "key": "#c9cfb6",
+   "accent": "#262626",
+   "light": "muted grey-sage Print, low contrast"
+  },
+  {
+   "id": "S04",
+   "mood": "inside OpenAI: big machines, a man who leads but does not decide",
+   "key": "#dfe3d3",
+   "accent": "#2c5bff",
+   "light": "flat Print daylight, cool server glow"
+  },
+  {
+   "id": "S05",
+   "mood": "the walk-out, then the park: relief, open air, folding chairs",
+   "key": "#f4efe2",
+   "accent": "#b8613f",
+   "light": "open Print daylight, the breather"
+  },
+  {
+   "id": "S06",
+   "mood": "rules written down: paper, pen, a model correcting itself",
    "key": "#dfe3d3",
    "accent": "#b8613f",
    "light": "flat Print daylight, pale sage paper"
   },
   {
-   "id": "S03",
-   "mood": "the walk-out, then an empty new office: risk and calm",
-   "key": "#c9cfb6",
-   "accent": "#b8613f",
-   "light": "Print, late-afternoon warmth; breather in soft even light"
-  },
-  {
-   "id": "S04",
-   "mood": "first product, small numbers, a wry FTX beat",
-   "key": "#e6e1cf",
-   "accent": "#b8613f",
-   "light": "Print, brighter paper"
-  },
-  {
-   "id": "S05",
-   "mood": "the developers' room: curiosity, then surprise",
+   "id": "S07",
+   "mood": "three sizes: playful cut-outs, brightening",
    "key": "#f4efe2",
    "accent": "#2c5bff",
-   "light": "Print office light, the dark terminal as the only deep tone"
-  },
-  {
-   "id": "S06",
-   "mood": "the staircase: speed, vertigo",
-   "key": "#f1e3cf",
-   "accent": "#b8613f",
-   "light": "Print, warm terracotta highlights rising with each step"
-  },
-  {
-   "id": "S07",
-   "mood": "the clash: cold, tense, two verdicts",
-   "key": "#c4c8c4",
-   "accent": "#b8613f",
-   "light": "Print in a cold grey paper key, hard even light; no Lamp (the past)"
+   "light": "bright Print paper"
   },
   {
    "id": "S08",
-   "mood": "the race: pressure, rivals side by side",
-   "key": "#d6d8cf",
-   "accent": "#b8613f",
-   "light": "Print, cooler grey paper"
+   "mood": "hands on the computer: a cursor that moves by itself",
+   "key": "#dfe3d3",
+   "accent": "#2c5bff",
+   "light": "Print with the screen as the one bright source"
   },
   {
    "id": "S09",
-   "mood": "the scary loss, then relief at the footnote",
-   "key": "#cfd2c8",
-   "accent": "#b8613f",
-   "light": "Print, grey to warm as the footnote resolves it"
+   "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
+   "key": "#f4efe2",
+   "accent": "#1f2a30",
+   "light": "Print office, terminal as the one deep tone"
   },
   {
    "id": "S10",
-   "mood": "the pricing night to the bell: tension, then release",
-   "key": "#1f2a30",
-   "accent": "#ffd9a0",
-   "light": "Lamp desk, then the bright drawn board at the open"
+   "mood": "the money follows: staircase of rounds, falling software tickers",
+   "key": "#f4efe2",
+   "accent": "#2c5bff",
+   "light": "bright Print; desk interlude in Lamp"
   },
   {
    "id": "S11",
-   "mood": "the answer and the bill: settled, then open",
+   "mood": "no to the Pentagon: cold, formal, rulings side by side",
    "key": "#c9cfb6",
+   "accent": "#262626",
+   "light": "cold grey Print"
+  },
+  {
+   "id": "S12",
+   "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
+   "key": "#1f2a30",
    "accent": "#ffd9a0",
-   "light": "Print fading into a single Lamp cone on the spinning dime"
+   "light": "Lamp desk, then the bright board at the bell"
+  },
+  {
+   "id": "S13",
+   "mood": "the answer and the bill: the file closes, the dime keeps spinning",
+   "key": "#f4efe2",
+   "accent": "#ffd9a0",
+   "light": "Print fading into one Lamp cone on the dime"
   }
  ],
  "boards": "storyreel/colour_script.png"
