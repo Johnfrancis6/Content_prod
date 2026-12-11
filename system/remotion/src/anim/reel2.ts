@@ -1,9 +1,12 @@
 // Story reel v2 (session 06e, D-61, D-62): the pure logic shared by the composition `StoryReelV2` and the
 // automatic checks (`check_reel.ts`): scenes and actors from shots.json, the camera (explicit or framed by the
 // rules below), steady light, bubble placement away from faces. No React here, so a Node script can run it.
-import {REEL} from '../reel/StoryReel';
+import reelJson from '@video/reel.json';
 import {FactView} from '../reel/BlockFrame';
-import factsJson from '../../../../videos/001-nvidia/01_research/facts.json';
+import factsJson from '@video/facts.json';
+import type {ReelData} from '../reel/StoryReel';
+// the selected video's reel data (WD_VIDEO, video_alias.mjs; default 001-nvidia)
+export const REEL = reelJson as unknown as ReelData;
 import {makeActor, poseOf, Actor, Voice, currentLine, ActorSpec} from './actor';
 import {solve, evaluate, standPose, P2, clamp, ease, lerp, Joints, Pose} from './rig';
 import {Furniture} from './Sets2';

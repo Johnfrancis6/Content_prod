@@ -4,8 +4,8 @@
 // (check_reel.mjs bundles this file with esbuild and runs it.) Prints the failures and writes motion.json, framing.json.
 import fs from 'fs';
 import path from 'path';
-import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
-import voiceData from './voice_001-nvidia.json';
+import shotsData from '@video/shots.json';
+import voiceData from '@video/voice.json';
 import {blockOf, reconBoxOf, belowCard, zoomRange, makeReel, ReelV2Data, toScreen, Body, bodyOf, ZOOM, SAFE, MIN_SHOT_S, W, H, FPS, faceBox, overlaps, speechBox, Cam, lampLevel} from './reel2';
 import {Voice, currentLine} from './actor';
 import {P2} from './rig';
@@ -22,7 +22,7 @@ const BASE = shotsData as unknown as ReelV2Data;
 const R = makeReel({...BASE, shots: [...BASE.shots.filter((x) => !PROOF.some((q) => q.scene === x.scene)), ...PROOF].sort((x, y) => x.start - y.start)}, voiceData as unknown as Voice & {frames: number});
 const FROM = parseFloat(arg('from', '0'));
 const TO = parseFloat(arg('to', '1e9'));
-const OUT = arg('out', '../../videos/001-nvidia/05_production/reports');
+const OUT = arg('out', `../../videos/${(shotsData as any).video}/05_production/reports`);
 
 // thresholds (starting points, calibrated on 06d and by eye; Franco calibrates; MO1 non-blocking until then)
 export const MO = {hand: 1.1, foot: 1.25, head: 0.5, nod: 60, turn: 2.4, body_turn: 3.6, pan: 120, zoom: 0.12, light: 0.4};

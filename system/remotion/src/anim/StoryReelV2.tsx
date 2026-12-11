@@ -3,15 +3,15 @@ import {AbsoluteFill, Audio, staticFile, useCurrentFrame, getStaticFiles} from '
 import {StyleCtx, Style} from '../lib/style';
 import {lookStyle, LOOK_V2_DEFAULT, V1, V2} from '../lib/look';
 import {handRect, rand, smoothClosed} from '../lib/geom';
-import {REEL} from '../reel/StoryReel';
-import shotsData from '../../../../videos/001-nvidia/05_production/shots.json';
-import voiceData from './voice_001-nvidia.json';
+import shotsData from '@video/shots.json';
+import voiceData from '@video/voice.json';
 import proofShots from './proof_u4_shots.json';
 import {Voice, currentLine} from './actor';
 import {Figure, HANDS_V3, LIGHT_DAY, LIGHT_LAMP} from './Figure';
-import {CAST} from '../cast/nvidia001';
+import {CAST as CAST001} from '../cast/nvidia001';
+import {CAST002} from '../cast/anthropic002';
 import {solve, P2, clamp, ease, easeInOut, lerp} from './rig';
-import {reconBoxOf, belowCard, makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
+import {REEL, reconBoxOf, belowCard, makeReel, ReelV2Data, Cam, toScreen, blockOf, factOf, quoteOf, speechBox, FPS} from './reel2';
 import {SetBack, SetFront, FurnitureBack, FurnitureFront, Floor, Prop, Furniture} from './Sets2';
 import {Counter, DocPage, Ledger, Standard, MoneyFlow, TimelineStrip, StageCard} from './Inserts';
 import {SET3, NO_FLOOR3, SetBack3, SetFront3, Furniture3, Prop3, ShareBar, Coin, TextCard} from './Sets3';
@@ -36,6 +36,7 @@ const X0 = R1.X0;
 const fr = R1.fr;
 export const REEL2_FRAMES = VOICE.frames;
 // real people (D-48): a name card from the block's captions
+const CAST = [...CAST001, ...CAST002];
 const REAL: Record<string, string> = Object.fromEntries(CAST.filter((c) => c.kind.startsWith('real')).map((c) => [c.id, c.name]));
 // depth: the back moves less than the actors' plane, the front more
 const layerT = (c: Cam, k: number) => {
