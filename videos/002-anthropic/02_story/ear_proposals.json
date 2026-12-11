@@ -178,5 +178,85 @@
   "round": 1,
   "note": "applied in script v3",
   "by": "A2"
+ },
+ {
+  "id": "EP019",
+  "line": "L06.03.01",
+  "issue": "Two 'its' in a row point at two owners: 'Among its backers' (the company), then 'its estate' (FTX). The ear can attach the second to the company.",
+  "proposal": "After FTX went bankrupt, the FTX estate agreed",
+  "decision": "accepted",
+  "round": 2,
+  "note": "applied in script.json v14 (block B session 7)",
+  "by": "A2"
+ },
+ {
+  "id": "EP020",
+  "line": "L06.03.03",
+  "issue": "The clause cut into the middle ('that, instead of being paid back in cash, can turn') makes the listener hold the subject; the key idea comes last.",
+  "proposal": "A convertible note is a loan that can turn into shares later, instead of being paid back in cash",
+  "decision": "accepted",
+  "round": 2,
+  "note": "applied in script.json v14 (block B session 7)",
+  "by": "A2"
+ },
+ {
+  "id": "EP021",
+  "line": "L08.01.04",
+  "issue": "One 27-word breath with two attributions ('the company calls', 'in the company's words'); also, F119's quote is only the list of capabilities, so 'in the company's words' wraps a paraphrase as a quote.",
+  "proposal": "Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own",
+  "decision": "accepted",
+  "round": 2,
+  "note": "applied in script.json v14 (block B session 7)",
+  "by": "A2"
+ },
+ {
+  "id": "EP022",
+  "line": "L09.04.03",
+  "issue": "The colon is not heard and the 'it' that follows can be read as the company.",
+  "proposal": "Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year",
+  "decision": "accepted",
+  "round": 2,
+  "note": "applied in script.json v14 (block B session 7)",
+  "by": "A2"
+ },
+ {
+  "id": "EP023",
+  "line": "L11.01.04",
+  "issue": "'ordered it designated' is hard to say and hear; 'it' comes after 'federal agencies' in the line before.",
+  "proposal": "ordered the company designated a supply-chain risk",
+  "decision": "accepted",
+  "round": 2,
+  "note": "applied in script.json v14 (block B session 7)",
+  "by": "A2"
+ },
+ {
+  "id": "EP024",
+  "line": "L12.01.04",
+  "issue": "'they used all of it': 'it' points back at 'the right' across 'extra shares'; the ear hears 'all of the shares'.",
+  "proposal": "The banks also had the right to sell extra shares on top. They used that right in full",
+  "decision": "accepted",
+  "round": 2,
+  "note": "applied in script.json v14 (block B session 7)",
+  "by": "A2"
+ },
+ {
+  "id": "EP025",
+  "line": "L12.03.07",
+  "issue": "'marked up' is trade jargon.",
+  "proposal": "So the notes were valued higher.",
+  "decision": "refused",
+  "round": 2,
+  "note": "rejected: the next two sentences say what it means ('On paper, that counts as a loss. No cash went out for it').",
+  "by": "A2"
+ },
+ {
+  "id": "EP026",
+  "line": "L05.01.01",
+  "issue": "'the opportunity of a lifetime' is a cliché.",
+  "proposal": "To all of us! A chance like this comes once.",
+  "decision": "refused",
+  "round": 2,
+  "note": "rejected: it is the fictional colleague's party toast in Franco's scene FS2 (toast to the room, N0133/N0149); a cliché fits a toast.",
+  "by": "A2"
  }
 ]

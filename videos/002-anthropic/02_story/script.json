@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 13,
+ "version": 14,
  "locked": false,
  "sections": [
   {
@@ -1540,12 +1540,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Among its backers was FTX, the crypto exchange. After FTX went bankrupt, its estate agreed to sell most of that stake.",
+       "text": "Among its backers was FTX, the crypto exchange. After FTX went bankrupt, the FTX estate agreed to sell most of that stake.",
        "facts": [
         "F058"
        ],
        "keywords": [],
-       "words": 21
+       "words": 22
       },
       {
        "id": "L06.03.02",
@@ -1566,7 +1566,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A convertible note is a loan that, instead of being paid back in cash, can turn into shares later.",
+       "text": "A convertible note is a loan that can turn into shares later, instead of being paid back in cash.",
        "facts": [
         "F150"
        ],
@@ -1833,12 +1833,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Add tools, memory, and what the company calls extended thinking, and you have, in the company's words, the pieces that let a model work on its own.",
+       "text": "Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own.",
        "facts": [
         "F119"
        ],
        "keywords": [],
-       "words": 27
+       "words": 25
       },
       {
        "id": "L08.01.05",
@@ -2140,7 +2140,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Run-rate is the company's own measure: it takes revenue from a recent stretch and scales it up to a full year.",
+       "text": "Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year.",
        "facts": [
         "F148"
        ],
@@ -2617,13 +2617,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk. His reason, as he wrote on X:",
+       "text": "The Pentagon's chief, Pete Hegseth, ordered the company designated a supply-chain risk. His reason, as he wrote on X:",
        "facts": [
         "F074",
         "F142"
        ],
        "keywords": [],
-       "words": 18
+       "words": 19
       },
       {
        "id": "L11.01.05",
@@ -2901,7 +2901,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The banks also had the right to sell extra shares on top, and they used all of it.",
+       "text": "The banks also had the right to sell extra shares on top. They used that right in full.",
        "facts": [
         "F152",
         "F004"

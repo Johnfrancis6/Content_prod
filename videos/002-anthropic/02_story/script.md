@@ -359,9 +359,9 @@ NARRATOR (irony): Revenue until then: zero [F021].
 > show: empty chairs at night (mood only: no source describes the team's morale) [F153]
 > show: investor card "FTX" stamped "estate sale, 2024" [F058]; investor card "Amazon · convertible notes, 2023" [F053]
 
-NARRATOR (calm): Among its backers was FTX, the crypto exchange [F058]. After FTX went bankrupt, its estate agreed to sell most of that stake [F058].
+NARRATOR (calm): Among its backers was FTX, the crypto exchange [F058]. After FTX went bankrupt, the FTX estate agreed to sell most of that stake [F058].
 NARRATOR (calm): In 2023, Amazon lent the company money through convertible notes [F053].
-NARRATOR (calm): A convertible note is a loan that, instead of being paid back in cash, can turn into shares later [F150].
+NARRATOR (calm): A convertible note is a loan that can turn into shares later, instead of being paid back in cash [F150].
 NARRATOR (irony): Keep that in mind. Those loans come back at the end of this story.
 NARRATOR (calm): And by its own account, the company has lost money every year since it was founded [F153].
 NARRATOR (tension, relaunch): The method was ready. But would anyone pay for a careful model?
@@ -406,7 +406,7 @@ NARRATOR (tension, relaunch): But so far, Claude mostly talked. Could it do the 
 NARRATOR (calm): In October 2024, Anthropic put a new skill in public beta: computer use [F117].
 NARRATOR (calm): It could use a computer: look at a screen, move a cursor, click and type [F117].
 NARRATOR (irony): The company itself called it still experimental [F118].
-NARRATOR (calm): Add tools, memory, and what the company calls extended thinking, and you have, in the company's words, the pieces that let a model work on its own [F119].
+NARRATOR (calm): Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own [F119].
 NARRATOR (tension, relaunch): And inside the company, one engineer was already letting it type in his terminal [F120] [F122].
 
 ## S09 · The side project
@@ -465,7 +465,7 @@ CH43 (reveal): Wait… I made that?
 
 NARRATOR (calm): In February 2025, Anthropic opened Claude Code as a research preview [F037]. The full launch came in May [F038].
 NARRATOR (calm): By September, the company said, Claude Code was already generating over {{$500 million}} in run-rate revenue [F038].
-NARRATOR (calm): Run-rate is the company's own measure: it takes revenue from a recent stretch and scales it up to a full year [F148].
+NARRATOR (calm): Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year [F148].
 NARRATOR (irony): It's a speed, not money already in the bank.
 NARRATOR (calm): In mid-2026, JetBrains surveyed about fifteen thousand developers [F128]. JetBrains sells its own AI coding tools [F128].
 NARRATOR (reveal): Around {{39 percent}} of professional developers said they used Claude Code at work [F128].
@@ -543,7 +543,7 @@ NARRATOR (tension, relaunch): Weeks later, the government moved against Anthropi
 NARRATOR (calm): By the prospectus's account, Anthropic had drawn two lines in public [F074].
 NARRATOR (calm): Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons [F074].
 NARRATOR (tension): In February 2026, the President directed federal agencies to stop using Anthropic [F074].
-NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk [F074]. His reason, as he wrote on X [F142]:
+NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered the company designated a supply-chain risk [F074]. His reason, as he wrote on X [F142]:
 NARRATOR (tension): "America's warfighters will never be held hostage by the ideological whims of Big Tech" [F142].
 NARRATOR (calm): He also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all [F143].
 
@@ -595,7 +595,7 @@ NARRATOR (question, relaunch): One court said punished. Another upheld one desig
 NARRATOR (calm): An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange [F147].
 NARRATOR (calm): The first plan was raised: more shares, at a higher price, {{$83}} a share [F014] [F001].
 NARRATOR (reveal): The base deal sold {{$81.3 billion}} of stock [F003].
-NARRATOR (calm): The banks also had the right to sell extra shares on top, and they used all of it [F152] [F004].
+NARRATOR (calm): The banks also had the right to sell extra shares on top. They used that right in full [F152] [F004].
 NARRATOR (calm): At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote [F006].
 
 ### B12.02 · The bell
