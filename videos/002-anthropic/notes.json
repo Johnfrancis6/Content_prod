@@ -1372,5 +1372,20 @@
   "closed_by": "A2",
   "evidence": "script v4 (script.json v4, 2026-12-11)",
   "resolution": "Partly: two heard figures removed in S13 ($1.9bn → 'a small part'; option shares not told). S12 keeps its seven (N0104). S5 = 0 multi-figure sentences."
+ },
+ {
+  "id": "N0128",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/franco_scenes.md FS1-FS5",
+  "severity": "minor",
+  "problem": "Franco's added scenes, his text as written: FS1: we show dorio with a bag stay in frot of the school door. And other people who  walk to go in the school . a few moment we show him asking a  question to the teacher , writing equation to the board   that show he was brillant .   FS2: When Open  Ai begin has grow , he   ( dario ) was   worri about the ai dangerous. Sam (holding  a glass with wine )during the feast  come and try to  boost dario moral say  him  that the is a great opportunity.   The next day Dario decide to leave  Open Ai  and some people decide to follow him.  { You must add some part of the story (  anthropic not make enought benefit on the first moments , the company burnt cash to make experience   and some of employes was discourages  )  an  investor decide to invest on them then come boris chermy    who work on the model  and by making more experience he build something name claude code).  The FS3:   Develloper build more faster , efficiency , some no experience personne like ( young people or others personne start using claude code to build software wedsite, buggs fix, etc)  , show a developper drinking some tea , legs on the table and his laptop wrinting the code .  FS4:   show an ceo ( of a small business ) managing a team of claude ( robot with claude mark on their body)  . these robot are wrinting code , other responde to client , other invest in the market.  FS5: ok",
+  "effect": "A2 drafts them as script blocks (franco_scenes.md, 2026-12-11 section); Sam Altman's words (FS2), 'burnt cash' and 'discouraged employees' cannot be stated without a source (D-48, bible §9.7): changes proposed to Franco.",
+  "suspected_cause": "Franco's own scenes (N0110, N0112).",
+  "status": "closed",
+  "resolution": "recorded; drafts waiting for Franco's OK",
+  "closed_by": "A2",
+  "evidence": "franco_scenes.md, 2026-12-11 section"
  }
 ]

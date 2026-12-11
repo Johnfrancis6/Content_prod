@@ -36,3 +36,45 @@ CH40 (question): Have you tried the thing in the terminal?
 CH41 (irony): Tried it? It's been doing my job since lunch.
 ```
 New fictional characters (CH40, CH41…) are added to `03_cast/cast.json` with a short look and voice line; a sketch is shown to you before it's used (D-84 Q7). You can also just write the scene in plain words, in English or French: A2 will turn it into this form and send it back to you for an OK.
+
+---
+## Franco's scenes, 2026-12-11 (his text: note N0128) → A2 drafts, waiting for his OK
+Not yet in `script.md`. Each draft keeps his idea and changes only what a rule forbids (said to him, with the rule).
+
+### FS1 · The kid at the board (≤ 15 s) — kept
+> where: a school entrance in the 1990s, then a classroom (generic, not his real school)
+> who: CH20 (boy, silent), CH40 (teacher, fictional), CH31 extras (pupils)
+> recon: yes · show: card "Illustration"
+Picture only: the boy with his bag stops at the school door while other pupils walk in; later, his hand up; then he writes an equation on the board and the teacher looks at it twice. No line heard (his question stays silent: no invented words for a real person, D-48). Supported by F087 (math and physics); "brilliant" is shown by the teacher's look, never said.
+
+### FS2 · The party and the walk-out (≤ 15 s) — changed: no Sam Altman
+> where: an office party at night (generic, no OpenAI logo), then the next morning
+> who: CH20 (silent), CH41 (a colleague, fictional, wine glass), CH21 and CH30 (silent)
+> recon: yes · show: card "Illustration"
+CH41 (raising his glass): Come on. This is the opportunity of a lifetime.
+Dario stays silent, glass untouched. Next morning: a box on his desk; one by one, others pick up their things and follow (F102: he left with Daniela, Jack Clark, Chris Olah and others).
+**Why changed**: Sam Altman cannot be shown saying words he never said, and no source documents such a talk (D-48, bible §9.7; already ruled in N0082/plan v3). The same beat works with a fictional colleague. "The next day" is not stated aloud (the narrator says December 2020).
+
+### FS2b · The lean years (Franco's added story, ≈ 20 s, narrator) — partly possible
+Proposed between S06 and S07, narrator only:
+NARRATOR: Until 2023, Claude earned nothing [F021]. The money came from investors.
+NARRATOR: One of the early ones was FTX, the crypto exchange; after its collapse, its estate sold most of the stake [F058].
+NARRATOR: In 2023, Amazon lent the company money that could later turn into shares [F053].
+Then Boris Cherny's story (S09) follows as it is. **Not possible as asked**: "the company burnt cash" and "employees were discouraged" have no source in facts v5 (no early loss figures, no account of morale). A1 can search for them next session; if nothing is found, they are shown as a fictional mood (empty chairs at night), never stated.
+
+### FS3 · Feet on the table (≤ 15 s) — kept, one claim held back
+> where: a small flat, afternoon · who: CH42 (developer, fictional), CH43 (a teenager, fictional) · recon: yes · show: card "Illustration"
+Picture: the developer drinks tea, feet on the table, while the laptop writes code by itself; cut to a teenager building a simple website.
+CH43: Wait… I made that?
+"People with no experience build software" is shown as one fictional case, not said by the narrator (no source on non-developers in facts v5; A1 can look).
+
+### FS4 · The robot team (≤ 20 s) — kept, one task changed
+> where: a small office (fictional company, no real name) · who: CH44 (small-business boss, fictional), robot helpers · recon: yes · show: card "Illustration — a picture, not how Claude works"
+Picture: the boss directs a row of small robots, each with a drawn Claude mark (identification only, D-55): some write code, some answer customers, one reads market reports.
+CH44: Right. Who's on the invoices today?
+**Changed**: "invest in the market" → "read market reports": a robot trading money would suggest Claude invests on its own, which no fact supports. The robots are a metaphor (Claude is software), so the card says so.
+
+### FS5 · The floor — kept as proposed (fictional traders and extras, first minutes of trading, no figure in their lines)
+
+### Time
+Scenes ≈ 80 s + lean years ≈ 20 s = ≈ 100 s; script v4 is ≈ 644 s → ≈ 744 s (12:24), above 12 min. ≈ 25–30 s must go: A2 proposes cuts in S07–S08 and S12 once Franco OKs the drafts.
