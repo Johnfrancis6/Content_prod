@@ -1158,7 +1158,7 @@
   "to": "franco",
   "target": "cast.json CH20",
   "severity": "minor",
-  "problem": "CH20 voice sample received 2026-12-11 (Drive cast/CH20_sample.mp3, 16.2 s, male, median F0 ≈ 112 Hz measured). Franco recorded the 001 shop-clerk sentence (CH17) instead of the CH20 brief sentence; ElevenLabs voice name not given.",
+  "problem": "CH20 voice sample received 2026-12-11 (Drive cast/CH20_sample.mp3, 16.2 s, male, median F0 ≈ 112 Hz measured). Franco recorded the 001 shop-clerk sentence (CH17) instead of the CH20 brief sentence; ElevenLabs voice name not given. UPDATE same day: Franco sent a new voice (v2, inbox/new.mp3 → cast/CH20_sample.mp3, 17.2 s, male, F0 ≈ 116 Hz); transcription shows the same shop-clerk sentence again; v1 kept as cast/CH20_sample_v1.mp3.",
   "effect": "Cloning works with any sentence as long as the transcript is exact (cast/CH20_sample.txt, copied into sample_text). Not checked by ear here: the soft Irish accent of the brief, and that it does not sound like Dario Amodei (D-48).",
   "suspected_cause": "Sample sentence reused from 001.",
   "status": "open"

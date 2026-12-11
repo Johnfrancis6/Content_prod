@@ -12,7 +12,7 @@
 
 **Not done / open:**
 - **CA1 (blocking at G1) fails**: CH20, CH21, CH22, CH30, CH31 cast entries incomplete / not locked (voice sample for CH20 waits on Franco; model sheets missing for CH20–CH22, and CH02/CH03/CH11 sheet PNGs not in the repo). Needed before G1.
-- **CH20 voice sample received** (Drive cast/CH20_sample.mp3 + .txt transcript, media.json, LIC-EL-0010, cast.json status sample_received, N0113): male, 16.2 s, but recorded with the 001 shop-clerk sentence; voice name and an OK by ear still needed.
+- **CH20 voice sample received, then replaced by a new voice (v2)** (Drive cast/CH20_sample.mp3, v1 kept as CH20_sample_v1.mp3; .txt transcript; media.json, LIC-EL-0010, cast.json status sample_received, N0113): male, 17.2 s, again the 001 shop-clerk sentence (confirmed by faster-whisper transcription, LIC-FW-0001); voice name and an OK by ear still needed.
 - Waiting for Franco: (1) his added scenes in FS1–FS5 (plain words are fine; A2 converts and sends back); (2) price on the board ticking vs jump $83.00 → $111.50 (B01.01 show line); (3) N0001 balance of sources; (4) CH20: ElevenLabs voice name, accent OK, not a soundalike (N0113). Narration bubble: kept per D-84 Q10 (hook + key lines), he can drop it at G1.
 - Not run yet: Braintrust round 1b on the script (better on the version with Franco's scenes), A4 ear proposals (`ear_proposals.json` does not exist yet), A3 frames for G1 (S01, S03, S09, S12, both look options), N0064 appeals re-check before G1.
 

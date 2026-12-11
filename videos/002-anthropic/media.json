@@ -1,10 +1,10 @@
 [
  {
-  "path": "cast/CH20_sample.mp3",
+  "path": "cast/CH20_sample_v1.mp3",
   "sha256": "5966df030ca51b1bb346a9c329170a661da99e4c8ef49a4b49ce05bff7a9ae44",
   "drive_id": "1IxFhTluufitpx8anJ-tJtBuz4crmadiE",
   "added": "2026-12-11",
-  "by": "Franco (ElevenLabs); filed by A4"
+  "by": "Franco (ElevenLabs); filed by A4; replaced by a new voice the same day"
  },
  {
   "path": "cast/CH20_sample.txt",
@@ -12,5 +12,12 @@
   "drive_id": "159KDdBlDfz6nL-_VJGH27Ow-8Fxmucfg",
   "added": "2026-12-11",
   "by": "Franco (transcript of the sample); filed by A4"
+ },
+ {
+  "path": "cast/CH20_sample.mp3",
+  "sha256": "8bdcdd2f3753cb66fd9df6c15996d68b0f2ce0aa9532d34a03f5e65751ac85af",
+  "drive_id": "14zLxQZeMwyxF9bubiRmknJqdenK5YDW_",
+  "added": "2026-12-11",
+  "by": "Franco (ElevenLabs, new voice); filed by A4"
  }
 ]
