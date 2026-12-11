@@ -1833,7 +1833,10 @@
   "problem": "Whole sections are carried by white index cards on a manila folder, with no place and no character: about 2 min in S06–S08, about 70 s in S11, 25 s in B12.01. Several frames are empty or nearly empty. 3:09 is a blank sheet. 4:06–4:09 shows an empty black rectangle while Claude's launch is announced. 4:48 is a blank sheet. 5:39–5:48 are empty terminals. 7:21 is a blank sheet. 8:18 shows doors with a blank grey panel.",
   "effect": "The middle of the video plays like a slideshow, and the eye has nothing to follow for minutes at a time. The launch of Claude, a turning point of the story, has no picture at all. Boredom is likely from about 4:00 and again in S11.",
   "suspected_cause": "The file-and-card grammar is the default for every explanatory beat. Shots whose content is a screen (launch page, terminal) are rendered as bare placeholders at animatic stage.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "The empty frames are filled: the launch terminal stays in frame with its text while the partners' notes arrive (SH06.02.03, camera on the whole desk); a hand-lettered 'each round higher than the last' opens the funding-round sheet before the first card; the notice board in the government corridor appears with the order. The file-card sections themselves are the G1-approved look (S06–S08 on the file).",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 4:07 / 4:08 terminal with 'Introducing Claude · 14 March 2023'; 7:21.5 round sheet with its title; 8:17 corridor without the empty panel, 8:38 board with ORDER. check_reel 0 fails.",
+  "closed_by": "A3"
  },
  {
   "id": "N0159",
@@ -1845,7 +1848,10 @@
   "problem": "The 'Who is behind it?' answer shows six characters on folding chairs in the park. One of them has Boris Cherny's design (bowl cut, dark hoodie, as at 5:45 and 6:09). The name cards are hidden behind the bodies (only 'D…ei' is visible on the still). Co-founders who should be silhouettes are drawn with faces, under a 'Reconstruction' card.",
   "effect": "The viewer reads Boris Cherny as one of the co-founders sitting in Precita Park in 2021, which F105 and F106 do not support. Unnamed real co-founders appear as recognisable faces without captions. This is the moment that answers the central question, so the wrong reading lands exactly there.",
   "suspected_cause": "The S05 park staging and cast are reused for a summary shot that mixes founders and later staff. The caption cards are staged on a layer behind the characters.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Boris (CH22) is out of the co-founders' circle: the park shows Dario and Daniela with name cards and four faceless dark silhouettes; Boris gets his own shot at his desk with his name card on 'the people who built the products' (L13.03.02). The names now sit on cards under the people, not on the chairs.",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 11:39.7 park (Dario Amodei, Daniela Amodei cards, 4 silhouettes); 11:46 Boris at his desk with 'Boris Cherny'. s09_s13.py B13.03.",
+  "closed_by": "A3"
  },
  {
   "id": "N0160",
@@ -1885,7 +1891,10 @@
   "problem": "As the group walks out of OpenAI, Daniela Amodei is captioned. Of the three followers at 2:42, two are drawn with faces and only one as a silhouette, while the voice names Jack Clark and Chris Olah.",
   "effect": "The viewer attaches the named real people to uncaptioned faces, or wonders who they are. Real people appear drawn without the caption card the channel promises.",
   "suspected_cause": "The cast is shared between the walk-out and the park scenes without a silhouette pass on the unnamed co-founders.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "The unnamed co-founders (CH30) are flat dark silhouettes (face and hands in the wardrobe colour: Figure look 'silhouette'), as the extras sheet says; only Dario and Daniela show faces, each with a name card.",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 2:42 corridor (two dark silhouettes, Daniela and Dario carded); 3:09 and 11:39 park.",
+  "closed_by": "A3"
  },
  {
   "id": "N0163",
@@ -1925,7 +1934,10 @@
   "problem": "Dario Amodei as a boy is shown in an undocumented scene (stops at the school door, sits in class, equation on the board) with no on-screen card at all. Script B02.03 and Franco's G1 approval (N0154) require the card \"Illustration\"; frames at 0:46 and 0:48.5 show none, and the previous block's \"Reconstruction — from Dario Amodei, Big Technology\" card disappears at 0:45.",
   "effect": "A real person is shown in a scene that no source documents, with nothing marking it as invented. That breaks D-48 (a real person acts silently only in a documented situation, otherwise flagged) and bible §4. Viewers would take the school scene as documented biography.",
   "suspected_cause": "The recon card component only draws a card when the block has a source line; the 'Illustration' card from the script's show[] was not carried into the animatic.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "The school scene (B02.03) now carries the block's 'Illustration' card (scene recon on).",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 0:46.5 and 0:48.5 show 'Illustration' top left.",
+  "closed_by": "A3"
  },
  {
   "id": "N0166",
@@ -1937,7 +1949,10 @@
   "problem": "The party scene shows the card \"Reconstruction\" (frames 2:31, 2:33), where the script and Franco's approval (N0131, N0149, N0154) call for \"Illustration — fictional colleague\". The toast \"To all of us! This is the opportunity of a lifetime.\" is spoken by a colleague who is never named or marked as fictional, while Dario stands apart.",
   "effect": "The word 'Reconstruction' tells viewers that this OpenAI party and toast happened. No source documents them. A viewer can read the toasting colleague as a real OpenAI executive (the scene was first written for Sam Altman, N0128). The picture also hints at why Dario left just before the narration says the reasons depend on who tells it (F065 vs F104). This is a risk of invented speech and a misleading portrayal involving real people.",
   "suspected_cause": "A generic 'Reconstruction' label is applied to every recon:true block, not the card text the script asks for.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "The party carries 'Illustration — fictional colleague' (make_reel_data reads Illustration cards, block C s4).",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 2:31.5 'Illustration — fictional colleague'.",
+  "closed_by": "A3"
  },
  {
   "id": "N0167",
@@ -1949,7 +1964,10 @@
   "problem": "The fictional dialogue scenes show the same generic card \"Reconstruction\" (frames 6:22, 7:37, 7:42, 7:54, 10:12, 10:37, 11:54). The script asks for \"Illustration — fictional people\", \"Illustration — fictional banker and investor\", \"Illustration — a picture, not how Claude works\" and \"Illustration — fictional investor\". B09.02 gets it right (\"Reconstruction — illustration, fictional developer\"), and B09.03's correct card appears only later (6:24).",
   "effect": "Invented lines from archetypes, such as 'That's not a reason. That's a queue.' and 'Hold on. They lost that much?', are labelled as reconstructions of real conversations, against bible §4 (every reconstructed scene is flagged) and the D-19 split between fiction and fact. Without its disclaimer, the B10.03 robot office reads as a factual claim about how companies use Claude (see N0137).",
   "suspected_cause": "Same generic card text as B05.01: the card text from the script's show[] is not used.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "The fictional scenes carry their script cards: 'Illustration — fictional banker and investor', 'Illustration — fictional investor', 'Reconstruction — illustration, fictional developer'.",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 6:21.5 'Reconstruction — illustration, fictional developer' (B09.02); 6:22.6 'Illustration — fictional people' (B09.03); 7:37.5 and 10:12 'Illustration — fictional banker and investor'; 7:56 'Illustration — a picture, not how Claude works'; 11:52 'Illustration — fictional investor'.",
+  "closed_by": "A3"
  },
  {
   "id": "N0168",
@@ -1961,7 +1979,10 @@
   "problem": "Real people are drawn and recognisable (Dario: curly brown hair and round glasses; Daniela: long dark hair and green coat; Boris: short dark hair) but have no name super. In B05.02 only \"Dario Amodei\" has a card; the script's \"Daniela Amodei\" card is missing (frames 2:35, 2:41). B05.05 (park, January 2021) shows Dario and Daniela with no name card. B13.03 was scripted with caption cards on the chairs (Dario Amodei, Daniela Amodei, Boris Cherny), but none appear (frames 11:39.7, 11:43).",
   "effect": "D-48 and bible §4 require that a drawn real person always carries a caption card (name super). Without one, the drawing stands for the person with no attribution, and viewers may guess the wrong person or read the unnamed faces as other real co-founders.",
   "suspected_cause": "Caption cards are wired per block only for the first named character; the B13.03 chair cards were not built.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Name cards under every drawn real person: Daniela in the corridor (B05.02), Dario and Daniela in the 2021 park (B05.05) and at B13.03, Boris at his desk (B13.03); scene-level captions in shots.json (StoryReelV2 merges them with the block's).",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 2:42 'Daniela Amodei' + 'Dario Amodei'; 3:09.5 park two-shot both carded; 11:39.7 and 11:46.",
+  "closed_by": "A3"
  },
  {
   "id": "N0169",
@@ -1973,7 +1994,10 @@
   "problem": "Boris Cherny (short dark hair, dark hoodie, his model sheet CH22) sits in the folding-chair circle in Precita Park with the co-founders while the narration says 'Seven co-founders, Dario and Daniela Amodei among them.' He is not a co-founder (F105), and the park is the 2021 founding-lunch setting (F106).",
   "effect": "The picture suggests a real person had a founding role he did not have. This is a small accuracy and trust issue, made worse because no caption card separates him from the founders.",
   "suspected_cause": "The script places 'the people who built the products' in the same park shot as the founders.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Same fix as N0159: Boris is no longer in the co-founder circle; he is shown apart, at his desk, on the products line.",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4, Drive 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV): 11:39.7 (no CH22 in the park), 11:46 (Boris at his desk).",
+  "closed_by": "A3"
  },
  {
   "id": "N0170",
@@ -1997,7 +2021,10 @@
   "problem": "The quoted lines on the document props are drawn with a line struck through the words. On the Wall Street Journal quote, 'personal wounds that have never healed, including jockeying' is crossed out. On the Constitutional AI paper, 'the only human oversight is provided through' is crossed out. The highlighter or underline stroke is drawn at text height, not under or behind the text.",
   "effect": "Struck-through words in a quote read as deleted or disowned by the channel. On the WSJ line, which is the attributed allegation balancing the founders' account (F104), it looks as if the channel is crossing out the Journal's reporting. That misrepresents the source and undermines the 'depends on who tells it' balance.",
   "suspected_cause": "The highlight-sweep animation's y offset lands on the quote's baseline instead of an earlier line or behind the text.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Document rows and their highlight now stay above the quote (rows that would reach it are not drawn), so no grey line crosses a quoted word.",
+  "evidence": "v2 frames (storyreel/v2/story_reel_v2.mp4): 2:37 OpenAI note, 3:03 WSJ quote, 3:47 Constitutional AI quote: no line crosses a quoted word.",
+  "closed_by": "A3"
  },
  {
   "id": "N0172",
@@ -2009,6 +2036,9 @@
   "problem": "The headers on the document props (e.g. 'OpenAI · company update', 'The Wall Street Journal', 'Constitutional AI…', 'Pete Hegseth, post on X', 'Appeals court, D.C. · 2 to 1', 'Gary Gensler, CNN') are set in a serif face from `fontFamily: 'Georgia, serif'` (system/remotion/src/anim/Sets002b.tsx:271). Neither Georgia nor any serif font is in channel/licences.json.",
   "effect": "A font is on screen that is not in the licence register (bible §9.10). Georgia is a Microsoft font. What actually renders depends on the machine's fallback, so the published font may be unlicensed or unknown.",
   "suspected_cause": "A document-prop style was added in Sets002b without a registered font.",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Document headers use Inter (LIC-FONT-0001, OFL 1.1, embedded via @fontsource) instead of 'Georgia, serif'.",
+  "evidence": "system/remotion/src/anim/Sets002b.tsx:271 fontFamily=\"Inter\"; v2 2:36 'OpenAI · company update' in Inter.",
+  "closed_by": "A3"
  }
 ]

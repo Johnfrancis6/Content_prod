@@ -362,11 +362,7 @@
    ],
    "props": [],
    "items": [],
-   "equation": {
-    "text": "E = mc²   ∫ F·dx",
-    "t": 47.484
-   },
-   "doorOpen": 1
+   "recon": true
   },
   {
    "id": "B02.04",
@@ -6471,16 +6467,16 @@
    "scene": "B06.02",
    "camera": {
     "move": "slow push-in",
-    "why": "months of work with partners",
+    "why": "months of work with partners: the launch text stays in frame (N0158)",
     "from": [
-     920,
-     760,
-     1.2
+     960,
+     600,
+     1.0
     ],
     "to": [
-     940.0,
-     770.0,
-     1.23
+     960.0,
+     610.0,
+     1.03
     ]
    }
   },
@@ -6502,16 +6498,16 @@
    "scene": "B06.02",
    "camera": {
     "move": "slow push-in",
-    "why": "months of work with partners (closer)",
+    "why": "months of work with partners: the launch text stays in frame (N0158) (closer)",
     "from": [
      960,
-     780,
-     1.537
+     620,
+     1.293
     ],
     "to": [
-     980.0,
-     790.0,
-     1.567
+     960.0,
+     630.0,
+     1.323
     ]
    }
   },

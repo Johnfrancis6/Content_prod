@@ -1,5 +1,20 @@
-# HANDOVER · 002-anthropic · block C session 4: check_reel green, animatic v1 rendered, 17 review notes; fixes and G2 next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 5: A3 fixes done, animatic v2 on Drive, G2 pending (Franco) · 2026-12-11
 
+
+## UPDATE 2026-12-11, block C session 5 (overrides everything below)
+**Done (evidence):**
+- A3 fixes (commits 1213052 and the s5 G2 commit): scene-level `captions` (StoryReelV2 merges them with the block's) → name cards for Daniela (B05.02), Dario and Daniela (B05.05, B13.03), Boris (B13.03 own shot at his desk, `B13.03e`; no longer in the co-founder circle); CH30 flat dark silhouettes (Figure look `silhouette`, `cast/anthropic002.ts`); doc rows never reach the quote (`Sets002b.tsx` doc); headers in Inter; B02.03 recon on (Illustration card); B06.02 partners shot framed on the whole desk; 'each round higher than the last' on the rounds sheet; govcorridor board appears with the order. check_reel: 260 shots, motion 0 over, framing 0 fails, 21.2 shots/min.
+- **Animatic v2**: 540p, 735.4 s, final voice; Drive `storyreel/v2/` (story_reel_v2.mp4 id 1txS4kVBqRxSMxa3iZHfBfg8dGWOzyYwV, board.html, stills/); media.json +2; storyreel.json v2. Render ≈ 15 min (4 muted segments of 5600 frames, concat, voice mux).
+- Notes: **closed with v2 frames** N0158, N0159, N0162, N0165–N0169, N0171, N0172; **refused** N0160, N0161, N0163, N0164 (reasons in notes.json). Open for Franco: N0155, N0156, N0157, N0170.
+- `views/G2_review.md` (link, choices, closed/refused tables, diff since G1, scorecard); voice_guide points to v2 (timecodes unchanged). state.json → `G2_pending`.
+
+**Next:** Franco answers G2. Then a session records his verdict in `validations.json` (gate G2, score, sentence, minutes), his picks as `franco_pick` notes; if he OKs the card changes for N0156/N0157/N0170, A3 applies them in the direction files (cards only; script v14 stays locked) and re-renders the affected segments; then block D.
+
+**Open questions for Franco:** the 7 points of `views/G2_review.md` > "What I need from you".
+
+**Prompt for the next session (after Franco's G2 answer):** "Run the project skill wd-video with argument 002. You are the block C session 6 of video 002-anthropic; record Franco's G2 answer (pasted below) and resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 5)." Not opened automatically: it waits for Franco (D-89).
+
+---
 ## UPDATE 2026-12-11, block C session 4 (overrides everything below)
 **Done (evidence):**
 - **check_reel green on the full length**: `WD_VIDEO=002-anthropic node system/remotion/src/anim/check_reel.mjs` → shots 260, **motion 0 over, framing 0 fails**, **cutting 21.2 shots/min** (was 16.2; target ≈ 24). Reports in `05_production/reports/`. Commits 1fe87d1, 70d9328.

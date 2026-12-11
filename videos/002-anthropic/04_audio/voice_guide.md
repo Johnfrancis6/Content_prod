@@ -2,7 +2,7 @@
 
 The final voice uses Qwen3-TTS 1.7B Base clones of the cast samples (licences in `channel/licences.json`), made in this container on CPU (block C session 1, 2026-12-11). It is heard **inside the animatic** at G2. After your verdict, the audio is **locked**.
 
-- **Listen**: the animatic MP4 (`storyreel/v1/story_reel_v1.mp4` on Drive). The voice alone is on Drive at `WhoseDime/videos/002-anthropic/audio/voice.mp3` (`voice.wav`, blocks in `audio/blocks/`, lines in `audio/lines/`, every take in `audio/lines/takes/`).
+- **Listen**: the animatic MP4 (`storyreel/v2/story_reel_v2.mp4` on Drive; timecodes are unchanged from v1). The voice alone is on Drive at `WhoseDime/videos/002-anthropic/audio/voice.mp3` (`voice.wav`, blocks in `audio/blocks/`, lines in `audio/lines/`, every take in `audio/lines/takes/`).
 - **Measured running time: 12 min 15 s (735.4 s)**, 1,952 words, 159 words/min including gaps and silences.
 - **How a take was picked**: two seeds per line (1235, 1236), plus retakes r1237–r1240 for 3 lines. The kept take is the one Whisper hears best, then the one whose pitch is closest to the sample. Each block is levelled to −16 LUFS.
 

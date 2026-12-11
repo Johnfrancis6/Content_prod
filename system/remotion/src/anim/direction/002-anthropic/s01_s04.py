@@ -52,7 +52,7 @@ fshot("SH02.02.01", "B02.02", "B02.02", "L02.02.01:wrong", "medium", ["CH20"], m
 fshot("SH02.02.02", "B02.02", "L02.02.01:wrong", T("B02.02:end") + 0.35, "close-up", ["CH20"], move="push-in", why="right and wrong: his memory over the boy's face")
 
 # B02.03 school door, hand up, the equation on the board; the teacher turns (CH40), pupils CH31 walk in
-scene("B02.03", "classroom", block="B02.03", start=T("B02.03") + 0.35, equation={"text": "E = mc²   ∫ F·dx", "t": T("L02.03.01:physics") - 0.6}, doorOpen=1,
+scene("B02.03", "classroom", block="B02.03", recon=True, start=T("B02.03") + 0.35,  # "Illustration" card (N0165) equation={"text": "E = mc²   ∫ F·dx", "t": T("L02.03.01:physics") - 0.6}, doorOpen=1,
       cast=[actor("CH20", "boy 1990s", 360, 0.6, [A("walk", "B02.03+0.2", to=820, tw=0.4), A("reach", "L02.03.01:math", at=[900, 420], d=170, hand="R", amount=64)], silent=True),
             actor("CH40", "CH40 teacher", 1340, -0.6, [A("face", "L02.03.01:physics", set="raised", amount=0.4, d=60), A("nod", "B02.03:end-0.8", amount=6)]),
             actor("CH31a", "CH31 floor staff", 160, 0.6, [A("walk", "B02.03", to=520, tw=0.5)], cast="CH31", scale=S * 0.86, silent=True)])

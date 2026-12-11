@@ -154,7 +154,7 @@ desk("B06.02", "B06.02", [paper("screen", "B06.02+0.1", 960, 470, w=1000, h=600,
                           paper("note", "L06.02.02+2.6", 1300, 860, w=360, h=140, font=40, rot=-2, lines=[{"text": "DuckDuckGo"}], paper="#fff3a8"),
                           paper("note", "L06.02.03", 1500, 300, w=420, h=200, font=72, rot=2, lines=[{"text": "revenue $0", "fig": "$0"}])])
 ins("B06.02", "B06.02", "L06.02.02", [960, 500, 1.0], [960, 470, 1.1], "14 March 2023: the company introduced Claude")
-ins("B06.02", "L06.02.02", "L06.02.03", [920, 760, 1.2], [960, 780, 1.26], "months of work with partners")
+ins("B06.02", "L06.02.02", "L06.02.03", [960, 600, 1.0], [960, 620, 1.06], "months of work with partners: the launch text stays in frame (N0158)")
 ins("B06.02", "L06.02.03", "B06.02:end", [1460, 330, 1.5], [1480, 320, 1.55], "revenue until then: zero")
 
 # B06.03 the lean years (Franco's addition): empty office at night (mood only, F153), then the file (F058, F053, F150)
