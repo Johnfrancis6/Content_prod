@@ -1,6 +1,22 @@
-# HANDOVER · 002-anthropic · block B session 6 done (script v5 + sheets v3; waiting for Franco) · 2026-12-11
+# HANDOVER · 002-anthropic · block B session 7 done (G1 frames + ear pass 2; waiting for Franco's voice samples) · 2026-12-11
 
-## UPDATE 2026-12-11, session 6 (overrides everything below)
+## UPDATE 2026-12-11, session 7 (overrides everything below)
+**Done (evidence):**
+- **A3 G1 look frames** (N0150), commit 0c4cf56: `02_story/frames/` S01 (hook's frozen grey print, same in both options), S03-1/-2 (empty workbench, card 2006), S09-1/-2 (CH02, test turns green), S12-1/-2 (loss tower in a mirror: $104.0bn F027, $94.3bn F145, +$6.6bn F031 on screen), `contact_G1_frames.jpg`. Code `system/remotion/src/videos/002/Frames.tsx`, compositions `Frame002-<S>-<1|2>` (Root.tsx). Option 1 = Print for the life (S03, S09), Lamp desk (S01, S12); option 2 = 001's arc (Lamp to S05, Daylight from S06).
+- **A4 ear pass round 2** on the 25 lines new in v5, commit 265b9a3: EP019–EP024 accepted and applied (FTX estate, convertible-note order, F119 'in the company's words' → 'By its account' (the quote is only the capability list), run-rate, 'ordered the company designated', 'used that right in full'); EP025, EP026 refused (reasons in the file). `script.json` v14: 1,952 words, ≈ 756 s; S1 0, S2–S5 pass, S7 yes (hook untouched), T2r pass. Only CA1 fails.
+- Noted from session 6's last commit: **N0151** price jumps $83 → $111.50, hook kept, N0126 closed. (HookOpen002 still ticks; S01 frame shows the landed $111.50; change the tick to a jump in block C/D.)
+- Drive `videos/002-anthropic/inbox/` checked at 10:45 UTC: empty (no CH41/CH43/CH44 samples yet).
+
+**Waiting for Franco:** (1) ElevenLabs samples for CH41, CH43, CH44 in Drive `videos/002-anthropic/inbox/` (briefs in `03_cast/voice_briefs.md`); (2) N0001 at G1. Then CA1: voices locked + sheets validated at G1 (CH20–22, CH41, CH43, CH44; extras CH30/CH31/CH40 on the shared extras look).
+
+**Next session (block B session 8), in order:** move the samples to `cast/`, media.json + licences (LIC-EL), cast.json voices `sample_received` → Franco's OK by ear → lock; G1 with the real thing (block_prompt §4: promise, plan, hook, full script, cast sheets, the frames above for the look pick, refused notes incl. EP025/EP026, diff since his last look, `wd-validate scorecard`); record his verdict in validations.json; on approval set looks/locks, `state.json` → `G1_pending`/approved, block C.
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002." (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English."). Not opened automatically (D-89): waits for Franco's samples.
+
+---
+## Earlier (session 6)
+
+## UPDATE 2026-12-11, session 6
 **Done (evidence):**
 - **Script v5** `02_story/script.md` → `script.json` v10: 1,974 words, ≈ 765 s (12:45) at 160 wpm, dialogue 12 %. `--gate 05`: S1 0, S2–S5 pass (S4 89.6 s), **S7 yes (hook untouched)**, T2r pass (D-88). Only CA1 fails (cast not locked). Commits 82c9b79 → aaea201 + closing commit.
   - Franco's scenes in place (N0128, N0131): FS1 = B02.03 (school/board, narrator line over it, Dario silent), FS2 = B05.01 (party, CH41 one line), lean years = B06.03 (FTX F058, Amazon notes F053, convertible note explained F150, yearly losses F153, empty chairs as mood only), FS3 = B09.03 (CH02 silent feet on table, F154 non-coder story attributed, CH43 one line), FS4 = B10.03 (CH44, robots), FS5 = shows in B12.02.
