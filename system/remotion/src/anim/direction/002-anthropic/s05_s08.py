@@ -61,12 +61,12 @@ fs("B05.01", "L05.01.01+1.8", E1, "medium", ["CH20"], "Dario apart, silent: hold
 
 # B05.02 December 2020: the corridor, boxes; OpenAI's own note on the file (F102, F103, F063)
 E2 = T("B05.02:end")
-scene("B05.02", "corridor", block="B05.02", start=E1, recon=True,
+scene("B05.02", "corridor", block="B05.02", start=E1, recon=True, captions=["Daniela Amodei"],  # N0168
       cast=[actor("CH20", "adult 2016–2026", 420, 0.6, [A("carry", "B05.02", d=330, hold=True), A("walk", "B05.02+0.4", to=1100, tw=0.5)], silent=True),
             actor("CH21", "2020–2021", 160, 0.6, [A("walk", "L05.02.02", to=640, tw=0.5)], silent=True)],
       items=[{"kind": "card", "text": "December 2020", "t0": E1 + 0.2, "t1": T("L05.02.02"), "y": 120}])
 # the others: a second staging of the same corridor from the wide on (no one crosses a frame edge on camera)
-scene("B05.02c", "corridor", block="B05.02", recon=True,
+scene("B05.02c", "corridor", block="B05.02", recon=True, captions=["Daniela Amodei"],
       cast=[actor("CH20", "adult 2016–2026", 1100, 0.6, [A("carry", "B05.02", d=330, hold=True)], silent=True),
             actor("CH21", "2020–2021", 640, 0.6, [], silent=True),
             actor("CH30a", "CH30 co-founder A", 400, 0.6, [A("walk", "L05.02.02+2.4", to=430, tw=0.5)], cast="CH30", silent=True),
@@ -96,7 +96,7 @@ ins("B05.04", E3, "L05.04.01+2.0", [960, 540, 1.0], [960, 520, 1.06], "another s
 ins("B05.04", "L05.04.01+2.0", "B05.04:end", [960, 700, 1.35], [960, 700, 1.42], "power and credit: the quoted line")
 
 # B05.05 chairs in the park: January 2021, seven co-founders, the name from a list (F059, F107, F106, F108)
-scene("B05.05", "park", block="B05.05", recon=True, day=True,
+scene("B05.05", "park", block="B05.05", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],
       cast=[actor("CH20", "adult 2016–2026", 720, 0.3, [], silent=True, seated=True, seat=118),
             actor("CH21", "2020–2021", 1000, -0.3, [], silent=True, seated=True, seat=118),
             actor("CH30a", "CH30 co-founder A", 400, 0.4, [], cast="CH30", silent=True, seated=True, seat=118),
@@ -104,10 +104,10 @@ scene("B05.05", "park", block="B05.05", recon=True, day=True,
             actor("CH30c", "CH30 co-founder C", 1640, -0.4, [], cast="CH30", silent=True, seated=True, seat=118)],
       items=[{"kind": "card", "text": "January 2021", "t0": T("B05.05") + 0.2, "t1": T("L05.05.02"), "y": 120}])
 # tight shots of the circle: a staging with only the people in the shot (neighbours sit out of frame, never half in)
-scene("B05.05t", "park", block="B05.05", recon=True, day=True,
+scene("B05.05t", "park", block="B05.05", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],
       cast=[actor("CH20", "adult 2016–2026", 720, 0.3, [], silent=True, seated=True, seat=118),
             actor("CH21", "2020–2021", 1000, -0.3, [], silent=True, seated=True, seat=118)])
-scene("B05.05u", "park", block="B05.05", recon=True, day=True,
+scene("B05.05u", "park", block="B05.05", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],
       cast=[actor("CH21", "2020–2021", 1000, -0.3, [], silent=True, seated=True, seat=118),
             actor("CH30b", "CH30 co-founder B", 1340, -0.2, [A("nod", "L05.05.03+2.0", amount=5)], cast="CH30", silent=True, seated=True, seat=118)])
 desk("B05.05b", "B05.05", [paper("list", "L05.05.02", 960, 520, w=760, h=520, items=["—————", "————————", "Anthropic", "——————", "—————————", "————", "———————", "——————"], circle=2, tCircle="L05.05.02+1.6"),

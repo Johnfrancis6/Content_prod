@@ -906,7 +906,10 @@
      "y": 120
     }
    ],
-   "recon": true
+   "recon": true,
+   "captions": [
+    "Daniela Amodei"
+   ]
   },
   {
    "id": "B05.02c",
@@ -983,7 +986,10 @@
    ],
    "props": [],
    "items": [],
-   "recon": true
+   "recon": true,
+   "captions": [
+    "Daniela Amodei"
+   ]
   },
   {
    "id": "B05.02b",
@@ -1218,7 +1224,11 @@
     }
    ],
    "recon": true,
-   "day": true
+   "day": true,
+   "captions": [
+    "Dario Amodei",
+    "Daniela Amodei"
+   ]
   },
   {
    "id": "B05.05t",
@@ -1257,7 +1267,11 @@
    "props": [],
    "items": [],
    "recon": true,
-   "day": true
+   "day": true,
+   "captions": [
+    "Dario Amodei",
+    "Daniela Amodei"
+   ]
   },
   {
    "id": "B05.05u",
@@ -1302,7 +1316,11 @@
    "props": [],
    "items": [],
    "recon": true,
-   "day": true
+   "day": true,
+   "captions": [
+    "Dario Amodei",
+    "Daniela Amodei"
+   ]
   },
   {
    "id": "B05.05b",
@@ -2685,6 +2703,21 @@
          "t": 453.071
         }
        ]
+      },
+      {
+       "k": "note",
+       "t0": 441.248,
+       "x": 960,
+       "y": 170,
+       "w": 1100,
+       "h": 130,
+       "font": 50,
+       "rot": -1,
+       "lines": [
+        {
+         "text": "each round higher than the last"
+        }
+       ]
       }
      ]
     }
@@ -3888,19 +3921,6 @@
      "seat": 118
     },
     {
-     "id": "CH22",
-     "cast": "CH22",
-     "look": "2024–2025",
-     "x": 1420,
-     "ground": 880,
-     "scale": 0.62,
-     "tw": -0.3,
-     "actions": [],
-     "silent": true,
-     "seated": true,
-     "seat": 118
-    },
-    {
      "id": "CH30a",
      "cast": "CH30",
      "look": "CH30 co-founder A",
@@ -3930,6 +3950,19 @@
      "id": "CH30c",
      "cast": "CH30",
      "look": "CH30 co-founder C",
+     "x": 1420,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.3,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30d",
+     "cast": "CH30",
+     "look": "CH30 co-founder D",
      "x": 1680,
      "ground": 880,
      "scale": 0.62,
@@ -3944,21 +3977,88 @@
    "items": [],
    "recon": true,
    "day": true,
-   "names": [
+   "captions": [
+    "Dario Amodei",
+    "Daniela Amodei"
+   ]
+  },
+  {
+   "id": "B13.03t",
+   "block": "B13.03",
+   "start": 699.499,
+   "end": 710.148,
+   "set": "park",
+   "cast": [
     {
-     "text": "Dario Amodei",
-     "i": 1
+     "id": "CH20",
+     "cast": "CH20",
+     "look": "adult 2016–2026",
+     "x": 640,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.2,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
     },
     {
-     "text": "Daniela Amodei",
-     "i": 3
-    },
-    {
-     "text": "Boris Cherny",
-     "i": 4
+     "id": "CH21",
+     "cast": "CH21",
+     "look": "2020–2021",
+     "x": 1160,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.2,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
     }
    ],
-   "namesT": 702.899
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": true,
+   "captions": [
+    "Dario Amodei",
+    "Daniela Amodei"
+   ]
+  },
+  {
+   "id": "B13.03e",
+   "block": "B13.03",
+   "start": 699.499,
+   "end": 710.148,
+   "set": "engdesk",
+   "cast": [
+    {
+     "id": "CH22",
+     "cast": "CH22",
+     "look": "2024–2025",
+     "x": 760,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.3,
+     "actions": [
+      {
+       "do": "look-down",
+       "d": 90,
+       "t": 705.823
+      }
+     ],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    }
+   ],
+   "props": [],
+   "items": [],
+   "recon": true,
+   "day": true,
+   "captions": [
+    "Boris Cherny"
+   ]
   },
   {
    "id": "B13.03b",
@@ -3974,7 +4074,7 @@
      "papers": [
       {
        "k": "note",
-       "t0": 705.823,
+       "t0": 707.723,
        "x": 960,
        "y": 520,
        "w": 1400,
@@ -3986,7 +4086,7 @@
         },
         {
          "text": "a trust elects most of the board",
-         "t": 707.423
+         "t": 708.323
         }
        ]
       }
@@ -11646,12 +11746,6 @@
     },
     {
      "kind": "character",
-     "id": "CH22",
-     "pose": "acted (see scene actions)",
-     "mouth": "audio-driven"
-    },
-    {
-     "kind": "character",
      "id": "CH30a",
      "pose": "acted (see scene actions)",
      "mouth": "audio-driven"
@@ -11667,6 +11761,12 @@
      "id": "CH30c",
      "pose": "acted (see scene actions)",
      "mouth": "audio-driven"
+    },
+    {
+     "kind": "character",
+     "id": "CH30d",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
     }
    ],
    "scene": "B13.03",
@@ -11675,10 +11775,10 @@
     "on": [
      "CH20",
      "CH21",
-     "CH22",
      "CH30a",
      "CH30b",
-     "CH30c"
+     "CH30c",
+     "CH30d"
     ],
     "move": "pull-back",
     "why": "who is behind it: the park again"
@@ -11704,7 +11804,7 @@
      "mouth": "audio-driven"
     }
    ],
-   "scene": "B13.03",
+   "scene": "B13.03t",
    "frame": {
     "size": "two-shot",
     "on": [
@@ -11712,14 +11812,38 @@
      "CH21"
     ],
     "move": "hold",
-    "why": "not one man: seven co-founders, names on cards"
+    "why": "not one man: seven co-founders, Dario and Daniela named"
    }
   },
   {
    "id": "SH13.03.03",
    "block": "B13.03",
    "start": 705.823,
-   "end": 707.9855,
+   "end": 707.723,
+   "size": "medium",
+   "layers": [
+    {
+     "kind": "character",
+     "id": "CH22",
+     "pose": "acted (see scene actions)",
+     "mouth": "audio-driven"
+    }
+   ],
+   "scene": "B13.03e",
+   "frame": {
+    "size": "medium",
+    "on": [
+     "CH22"
+    ],
+    "move": "push-in",
+    "why": "the people who built the products: Boris at his desk"
+   }
+  },
+  {
+   "id": "SH13.03.04",
+   "block": "B13.03",
+   "start": 707.723,
+   "end": 710.148,
    "size": "insert",
    "layers": [
     {
@@ -11740,40 +11864,9 @@
      1.1
     ],
     "to": [
-     960.0,
-     520.0,
-     1.13
-    ]
-   }
-  },
-  {
-   "id": "SH13.03.04",
-   "block": "B13.03",
-   "start": 707.9855,
-   "end": 710.148,
-   "size": "insert",
-   "layers": [
-    {
-     "kind": "component",
-     "name": "Set",
-     "props": {
-      "set": "desk"
-     }
-    }
-   ],
-   "scene": "B13.03b",
-   "camera": {
-    "move": "slow push-in",
-    "why": "and who controls it, on screen only (closer)",
-    "from": [
      960,
      520,
-     1.415
-    ],
-    "to": [
-     960.0,
-     520.0,
-     1.445
+     1.16
     ]
    }
   },

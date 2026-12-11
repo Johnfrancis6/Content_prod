@@ -11,6 +11,7 @@ import {Pose, Joints, Build, L, lerp, clamp} from './rig';
 export type FigLook = {
   outfit: Outfit; wardrobe: string; wardrobeShade: string; hair: string; hairStyle: HairStyle;
   glasses?: boolean | 'round' | 'rect'; faceless?: boolean; head?: HeadShape; bodyW: number;
+  silhouette?: string; // flat dark silhouette (D-48 unnamed real people, 002 CH30): face and hands in this colour
   hands?: number; // hand size factor (rig v3 default 1.3 via HANDS_V3; 001 keeps 1)
   mark?: string; // the silhouette mark, in words (hair shape, colour block, prop); shown on the model sheet
 };
@@ -119,7 +120,8 @@ export const Figure: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look
 };
 
 const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: FigLook; back?: boolean; hairLag?: number; light?: FigLight}> = ({id, pose: p, j, b, look, back, hairLag = 0, light}) => {
-  const s = useStyle();
+  const s0 = useStyle();
+  const s = look.silhouette ? {...s0, face: look.silhouette, faceShade: look.silhouette} : s0; // 002 N0162
   const S = b.scale;
   const lw = s.lineW * S;
   const dw = s.detailW * S;

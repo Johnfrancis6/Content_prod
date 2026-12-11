@@ -183,7 +183,8 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
   // v2: a bubble never runs under the reconstruction card (top-left band); it moves down below the card
   const reconBox = sc.recon && block.reconCard ? reconBoxOf(block.reconCard) : null;
   if (v2) bubbles.forEach((b, i) => (bubbles[i] = belowCard(b, reconBox)));
-  const captions = block.captions ?? [];
+  // a scene may add name cards the block's captions lack (real people drawn there, D-48; 002 N0168)
+  const captions = [...(block.captions ?? []), ...((sc as any).captions ?? [])];
   const nameCards = posed.filter((p) => REAL[p.a.spec.cast] && !p.a.spec.back).map((p) => {
     const first = REAL[p.a.spec.cast].split(' ')[0];
     const label = captions.find((c) => c.startsWith(first)) ?? (p.a.spec.cast === 'CH05' ? 'Jensen Huang' : null);

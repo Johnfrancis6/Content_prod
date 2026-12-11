@@ -71,7 +71,8 @@ desk("B10.01b", "B10.01", [paper("note", "L10.01.03", 960, 160, w=900, h=140, fo
                            paper("note", "L10.01.05", 960, 860, w=1400, h=200, font=48, rot=1, lines=[{"text": "price per share × all the shares = valuation"}])], file=True)
 desk("B10.01c", "B10.01", [paper("rounds", "L10.01.06", 960, 540, w=1500, h=820, cards=[{"date": "Sept 2025", "val": "$183bn", "t": T("L10.01.07")},
                                                                                      {"date": "Feb 2026", "val": "$380bn", "t": T("L10.01.08")},
-                                                                                     {"date": "May 2026", "val": "$965bn", "t": T("L10.01.09")}])], file=True)
+                                                                                     {"date": "May 2026", "val": "$965bn", "t": T("L10.01.09")}]),
+                           paper("note", "L10.01.06+0.1", 960, 170, w=1100, h=130, font=50, rot=-1, lines=[{"text": "each round higher than the last"}])], file=True)  # no blank sheet before the first card (N0158)
 ins("B10.01", "B10.01", "L10.01.02", [960, 500, 1.1], [960, 500, 1.18], "2025 revenue: $4.6 billion", scene="B10.01a")
 ins("B10.01", "L10.01.02", "L10.01.03", [960, 820, 1.25], [960, 840, 1.3], "investors kept paying a higher price", scene="B10.01a")
 ins("B10.01", "L10.01.03", "L10.01.04", [960, 300, 1.2], [960, 280, 1.26], "how a funding round works", scene="B10.01b")
@@ -235,16 +236,22 @@ ins("B13.02", "B13.02", "L13.02.02", [960, 460, 1.0], [800, 520, 1.12], "why so 
 ins("B13.02", "L13.02.02", "L13.02.03", [1300, 330, 1.25], [1320, 320, 1.3], "$17.0 billion in a single quarter")
 ins("B13.02", "L13.02.03", "B13.02:end", [960, 880, 1.25], [960, 880, 1.3], "developers made it part of their day")
 
-# B13.03 who (F105, F120, F068, F069): the park chairs again, now with names on cards
-scene("B13.03", "park", block="B13.03", recon=True, day=True, names=[{"text": "Dario Amodei", "i": 1}, {"text": "Daniela Amodei", "i": 3}, {"text": "Boris Cherny", "i": 4}], namesT=T("L13.03.01+3.4"),
+# B13.03 who (F105, F120, F068, F069): the park chairs again. Seven co-founders: Dario and Daniela with name cards, the others
+# faceless silhouettes (D-48); Boris (CH22) is not a co-founder (F105): he gets his own shot at his desk on the products line (N0159, N0168, N0169)
+scene("B13.03", "park", block="B13.03", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],
       cast=[actor("CH20", "adult 2016–2026", 640, 0.2, [], silent=True, seated=True, seat=118), actor("CH21", "2020–2021", 1160, -0.2, [], silent=True, seated=True, seat=118),
-            actor("CH22", "2024–2025", 1420, -0.3, [], silent=True, seated=True, seat=118),
             actor("CH30a", "CH30 co-founder A", 380, 0.4, [], cast="CH30", silent=True, seated=True, seat=118), actor("CH30b", "CH30 co-founder B", 900, 0.1, [], cast="CH30", silent=True, seated=True, seat=118),
-            actor("CH30c", "CH30 co-founder C", 1680, -0.4, [], cast="CH30", silent=True, seated=True, seat=118)])
-desk("B13.03b", "B13.03", [paper("note", "L13.03.02", 960, 520, w=1400, h=400, font=46, lines=[{"text": "founders' share: 50.1 % of the general vote"}, {"text": "a trust elects most of the board", "t": T("L13.03.02+1.6")}])], file=True)
-fs("B13.03", "B13.03", "L13.03.01+3.4", "wide", ["CH20", "CH21", "CH22", "CH30a", "CH30b", "CH30c"], "who is behind it: the park again", move="pull-back")
-fs("B13.03", "L13.03.01+3.4", "L13.03.02", "two-shot", ["CH20", "CH21"], "not one man: seven co-founders, names on cards", move="hold")
-ins("B13.03", "L13.03.02", "B13.03:end", [960, 520, 1.1], [960, 520, 1.16], "and who controls it, on screen only", scene="B13.03b")
+            actor("CH30c", "CH30 co-founder C", 1420, -0.3, [], cast="CH30", silent=True, seated=True, seat=118),
+            actor("CH30d", "CH30 co-founder D", 1680, -0.4, [], cast="CH30", silent=True, seated=True, seat=118)])
+scene("B13.03t", "park", block="B13.03", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],
+      cast=[actor("CH20", "adult 2016–2026", 640, 0.2, [], silent=True, seated=True, seat=118), actor("CH21", "2020–2021", 1160, -0.2, [], silent=True, seated=True, seat=118)])
+scene("B13.03e", "engdesk", block="B13.03", recon=True, day=True, captions=["Boris Cherny"],
+      cast=[actor("CH22", "2024–2025", 760, 0.3, [A("look-down", "L13.03.02", d=90)], silent=True, seated=True, seat=118)])
+desk("B13.03b", "B13.03", [paper("note", "L13.03.02+1.9", 960, 520, w=1400, h=400, font=46, lines=[{"text": "founders' share: 50.1 % of the general vote"}, {"text": "a trust elects most of the board", "t": T("L13.03.02+2.5")}])], file=True)
+fs("B13.03", "B13.03", "L13.03.01+3.4", "wide", ["CH20", "CH21", "CH30a", "CH30b", "CH30c", "CH30d"], "who is behind it: the park again", move="pull-back")
+fs("B13.03", "L13.03.01+3.4", "L13.03.02", "two-shot", ["CH20", "CH21"], "not one man: seven co-founders, Dario and Daniela named", move="hold", scene="B13.03t")
+fs("B13.03", "L13.03.02", "L13.03.02+1.9", "medium", ["CH22"], "the people who built the products: Boris at his desk", scene="B13.03e")
+ins("B13.03", "L13.03.02+1.9", "B13.03:end", [960, 520, 1.1], [960, 520, 1.16], "and who controls it, on screen only", scene="B13.03b")
 
 # B13.04 what no document says (CH03, fictional investor; recon card)
 E134 = T("B13.04:end") + HOLD

@@ -153,7 +153,7 @@ export const SetBack002b: React.FC<{kind: string; f: number; lamp: number; day: 
         <g>
           <Wall fill="#8e959a" />
           {[0, 1, 2, 3].map((i) => <Door key={i} x={120 + i * 480} w={200} open={0} />)}
-          <path d={handRect(1300, 220, 260, 330, 2, 2201)} fill="#6d7479" stroke={INK} strokeWidth={5} />
+          <path d={handRect(1300, 220, 260, 330, 2, 2201)} fill="#6d7479" stroke={INK} strokeWidth={5} opacity={clamp((t - (sc?.orderT ?? 0) + 0.6) / 0.6)} />{/* the board comes with the order: no blank panel (N0158) */}
           <path d={handRect(1330, 250, 200, 260, 2, 2202)} fill="#f1efe9" stroke={INK} strokeWidth={3} opacity={clamp((t - (sc?.orderT ?? 0)) / 0.6)} />
           {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={1350} y={300 + i * 30} width={150 * (0.5 + 0.5 * rand(2210 + i))} height={7} fill="#8c8579" opacity={clamp((t - (sc?.orderT ?? 0)) / 0.6)} />)}
           <text x={1430} y={285} textAnchor="middle" fontFamily={HAND} fontSize={30} fill={INK} opacity={clamp((t - (sc?.orderT ?? 0)) / 0.6)}>ORDER</text>
@@ -268,9 +268,10 @@ const PaperBody: React.FC<{p: Paper; t: number; f: number; w: number; h: number}
       const hl = p.hl;
       return (
         <g>
-          {p.title && <text x={36} y={58} fontFamily="Georgia, serif" fontSize={30} fill={INK}>{p.title}</text>}
+          {p.title && <text x={36} y={58} fontFamily="Inter" fontWeight={400} fontSize={30} fill={INK}>{p.title}</text>}
           {Array.from({length: rows}).map((_, i) => {
-            const y = 96 + i * ((h - (p.quote ? 230 : 130)) / rows);
+            const y = p.quote ? 96 + i * Math.max(0, (h - 96 - 230) / Math.max(1, rows - 1)) : 96 + i * ((h - 130) / rows);
+            if (p.quote && y > h - 226) return null; // with a quote, every row and its highlight stay above it (N0171)
             const on = hl && hl.row === i ? clamp((t - hl.t) / 0.6) : 0;
             return (
               <g key={i}>

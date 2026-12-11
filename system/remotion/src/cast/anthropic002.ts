@@ -35,12 +35,12 @@ export const CAST002: CastEntry[] = [
 // Extras (CH30, CH31, CH40): one shared sheet (session 8, 2026-12-11; descriptions OK'd by Franco, N0132 and N0153).
 // CH30 co-founders: flat dark silhouettes, no faces, no caption (D-48). CH31 staff: dark suits, dot eyes, no logos.
 export const EXTRAS002: {id: string; label: string; outfit: 'jacket' | 'hoodie'; wardrobe: string; wardrobeShade: string; hair: string;
-  hairStyle: 'side' | 'bun' | 'long' | 'short' | 'bald' | 'swept' | 'curly'; glasses?: 'round' | 'rect'; faceless?: boolean; scale?: number}[] = [
-  {id: 'CH30', label: 'CH30 co-founder A', outfit: 'jacket', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'curly', faceless: true, scale: 1},
-  {id: 'CH30', label: 'CH30 co-founder B', outfit: 'hoodie', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'long', faceless: true, scale: 0.94},
-  {id: 'CH30', label: 'CH30 co-founder C', outfit: 'jacket', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'short', faceless: true, scale: 1.06},
-  {id: 'CH30', label: 'CH30 co-founder D', outfit: 'hoodie', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'swept', faceless: true, scale: 0.98},
-  {id: 'CH30', label: 'CH30 co-founder E', outfit: 'jacket', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'bald', faceless: true, scale: 1.02},
+  hairStyle: 'side' | 'bun' | 'long' | 'short' | 'bald' | 'swept' | 'curly'; glasses?: 'round' | 'rect'; faceless?: boolean; silhouette?: string; scale?: number}[] = [
+  {id: 'CH30', label: 'CH30 co-founder A', outfit: 'jacket', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'curly', faceless: true, silhouette: '#3a3a42', scale: 1},
+  {id: 'CH30', label: 'CH30 co-founder B', outfit: 'hoodie', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'long', faceless: true, silhouette: '#3a3a42', scale: 0.94},
+  {id: 'CH30', label: 'CH30 co-founder C', outfit: 'jacket', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'short', faceless: true, silhouette: '#3a3a42', scale: 1.06},
+  {id: 'CH30', label: 'CH30 co-founder D', outfit: 'hoodie', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'swept', faceless: true, silhouette: '#3a3a42', scale: 0.98},
+  {id: 'CH30', label: 'CH30 co-founder E', outfit: 'jacket', wardrobe: '#2b2b30', wardrobeShade: '#222226', hair: '#2b2b30', hairStyle: 'bald', faceless: true, silhouette: '#3a3a42', scale: 1.02},
   {id: 'CH31', label: 'CH31 floor staff', outfit: 'jacket', wardrobe: '#33384a', wardrobeShade: '#272b39', hair: '#3a2e26', hairStyle: 'short'},
   {id: 'CH31', label: 'CH31 desk staff', outfit: 'jacket', wardrobe: '#3a3a40', wardrobeShade: '#2c2c31', hair: '#5a4632', hairStyle: 'bun'},
   {id: 'CH40', label: 'CH40 teacher 1990s', outfit: 'jacket', wardrobe: '#8a6f5a', wardrobeShade: '#6f5847', hair: '#a7a39c', hairStyle: 'side', glasses: 'round'},
