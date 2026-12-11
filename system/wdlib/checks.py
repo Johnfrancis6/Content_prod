@@ -581,9 +581,10 @@ def _script_criteria(report):
     if not script:
         return
     version = f"script v{script['version']}"
-    for cid, fn in (("S2", _script.s2), ("S3", _script.s3), ("S4", _script.s4)):
+    for cid, fn in (("S2", lambda sc: _script.s2(sc, report.docs.get("blocks.json"), report.docs.get("lines.json"))),
+                    ("S3", _script.s3), ("S4", _script.s4)):
         value, passed, note = fn(script)
-        report.results.append(_result(cid, value, passed, version, note=f"{note}; at {script['stats']['wpm_used']} wpm"))
+        report.results.append(_result(cid, value, passed, version, note=note if "measured" in note else f"{note}; at {script['stats']['wpm_used']} wpm"))
     value, passed, note, bad = _script.s5(script)
     report.results.append(_result("S5", value, passed, version, note=note, evidence=bad or None))
     if any(b.get("hook") for s in script["sections"] for b in s["blocks"]):

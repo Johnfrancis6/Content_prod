@@ -48,7 +48,7 @@ The `script.md` → `script.json` converter, and the automatic fact check (`wd-v
 | ID | Criterion | Threshold | Method |
 |---|---|---|---|
 | S1 | Fact links: numbers, names and dates without a valid `[F]` / `[C]` | 0 | auto — **gate, blocking** |
-| S2 | Dialogue share (D-19, D-49; includes ex P7) | 10–25 % of running time | lint (`script.json` stats: words of every speaker but the narrator ÷ all spoken words), non-blocking |
+| S2 | Dialogue share (D-19, D-49; includes ex P7) | 10–25 % of running time | lint (`script.json` stats: words of every speaker but the narrator ÷ all spoken words; once the final voice of the same script version exists, the measured seconds of the characters' lines ÷ the voice's running time, `blocks.json`/`lines.json`, 2026-12-11), non-blocking |
 | S3 | Hook timing, at the rate basis (`wpm_used`): it times the hook, Franco judges it (P3) | hook payoff ≤ 15 s; hook block ≤ 40 s | lint (payoff = end of the first line with tone `hook`; hook = blocks `hook: yes`), non-blocking |
 | S4 | Relaunch rhythm: longest stretch without a relaunch line | ≤ 90 s estimated | lint (lines tagged `relaunch`, silences counted), non-blocking |
 | S5 | Ear: sentences with more than one figure / mean sentence length | 0 / ≤ 20 words (starting guess) | lint (a figure = digits not glued to letters, years excluded), non-blocking |

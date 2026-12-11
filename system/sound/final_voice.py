@@ -171,16 +171,21 @@ def check(a):
 def candidates(cands, lex, lines):
     """line id → [take records] whose `said` is the line's spoken form today, each with its check."""
     want = {l["id"]: spoken(l["text"], lex) for l in lines}
+    by_said = {}  # (speaker, spoken form) → today's line ids: a take made under an older id counts for the line it still says
+    for l in lines:
+        by_said.setdefault((l["speaker"], want[l["id"]]), []).append(l["id"])
     out = {}
     for d in map(Path, cands):
         meta = json.loads((d / "takes.json").read_text(encoding="utf-8"))
         chk = json.loads((d / "checks.json").read_text()) if (d / "checks.json").exists() else {}
         for t in meta["takes"]:
             c = chk.get(t["line"])
-            if t["line"] in want and t["said"] == want[t["line"]] and c and (d / t["file"]).exists():
-                c = {**c, "wer": wer(t["said"], c["heard"]), "end_db": end_db(d / t["file"])}  # rescored with today's canonical words
-                out.setdefault(t["line"], []).append({**t, **c, "dir": str(d), "seed": t.get("seed", meta.get("seed", 1234)),
-                                                      "ref": meta["voices"][t["speaker"]]["ref"]})
+            if not (c and (d / t["file"]).exists()):
+                continue
+            c = {**c, "wer": wer(t["said"], c["heard"]), "end_db": end_db(d / t["file"])}  # rescored with today's canonical words
+            for lid in by_said.get((t["speaker"], t["said"]), []):
+                out.setdefault(lid, []).append({**t, **c, "dir": str(d), "seed": t.get("seed", meta.get("seed", 1234)),
+                                                "ref": meta["voices"][t["speaker"]]["ref"]})
     return out
 
 

@@ -45,9 +45,17 @@ def figures(sentence):
     return [m.group(0) for m in RE_NUMBER.finditer(sentence) if not RE_YEAR.match(m.group(0))]  # "$2000" is an amount, not a year
 
 
-def s2(script):
-    share = script["stats"]["dialogue_share"]
+def s2(script, blocks=None, lines=None):
+    """Dialogue share. D-19 counts running time: once the final voice of this script version exists (blocks.json and
+    lines.json), the measured seconds of the characters' lines over the voice's running time; before that, words."""
     lo, hi = DIALOGUE_RANGE
+    if blocks and lines and blocks.get("script_version") == script.get("version") == lines.get("script_version"):
+        spk = {l["id"]: l["speaker"] for l in lines["lines"]}
+        d = sum(l["end"] - l["start"] for b in blocks["blocks"] for l in b["lines"] if spk.get(l["id"], "NARRATOR") != "NARRATOR")
+        run = blocks["running_time_s"]
+        share = d / run
+        return round(share, 3), lo <= share <= hi, f"{share:.1%} of the running time measured on the final voice ({d:.1f} of {run:.1f} s)"
+    share = script["stats"]["dialogue_share"]
     return round(share, 3), lo <= share <= hi, f"{share:.1%} of {script['stats']['words']} words"
 
 
