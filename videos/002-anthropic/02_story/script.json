@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 7,
+ "version": 9,
  "locked": false,
  "sections": [
   {
@@ -1540,14 +1540,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So for its first two years, the money came from investors.",
+       "text": "So in those early years, the money came from investors.",
        "facts": [
         "F021",
         "F058",
         "F053"
        ],
        "keywords": [],
-       "words": 11
+       "words": 10
       },
       {
        "id": "L06.03.02",
@@ -1555,28 +1555,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "By its own account, the company has lost money every year since it was founded.",
-       "facts": [
-        "F153"
-       ],
-       "keywords": [],
-       "words": 15
-      },
-      {
-       "id": "L06.03.03",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "One of them was FTX, the crypto exchange. After FTX went bankrupt, its estate sold most of that stake.",
+       "text": "One investor was FTX, the crypto exchange. After FTX went bankrupt, its estate sold most of that stake.",
        "facts": [
         "F058"
        ],
        "keywords": [],
-       "words": 19
+       "words": 18
       },
       {
-       "id": "L06.03.04",
+       "id": "L06.03.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1589,7 +1576,7 @@
        "words": 10
       },
       {
-       "id": "L06.03.05",
+       "id": "L06.03.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1602,7 +1589,7 @@
        "words": 19
       },
       {
-       "id": "L06.03.06",
+       "id": "L06.03.05",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1611,6 +1598,19 @@
        "facts": [],
        "keywords": [],
        "words": 14
+      },
+      {
+       "id": "L06.03.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And by its own account, the company has lost money every year since it was founded.",
+       "facts": [
+        "F153"
+       ],
+       "keywords": [],
+       "words": 16
       },
       {
        "id": "L06.03.07",
@@ -1710,28 +1710,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Think of it as one model in three sizes.",
+       "text": "Three models, one family. The smallest is the fastest. The biggest is the most capable.",
        "facts": [
         "F113"
        ],
        "keywords": [],
-       "words": 9
+       "words": 15
       },
       {
        "id": "L07.02.03",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The small one answers quickly and costs little. The big one thinks harder and costs more.",
-       "facts": [
-        "F114"
-       ],
-       "keywords": [],
-       "words": 16
-      },
-      {
-       "id": "L07.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1744,7 +1731,7 @@
        "words": 10
       },
       {
-       "id": "L07.02.05",
+       "id": "L07.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1757,7 +1744,7 @@
        "words": 14
       },
       {
-       "id": "L07.02.06",
+       "id": "L07.02.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1772,7 +1759,7 @@
        "words": 5
       },
       {
-       "id": "L07.02.07",
+       "id": "L07.02.06",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -1835,28 +1822,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Until then, Claude could only write answers back in a chat window.",
+       "text": "It could use a computer: look at a screen, move a cursor, click and type.",
        "facts": [
         "F117"
        ],
        "keywords": [],
-       "words": 12
+       "words": 15
       },
       {
        "id": "L08.01.03",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Now it could look at a screen, move a cursor, click and type, the way a person uses a computer.",
-       "facts": [
-        "F117"
-       ],
-       "keywords": [],
-       "words": 20
-      },
-      {
-       "id": "L08.01.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1869,20 +1843,20 @@
        "words": 7
       },
       {
-       "id": "L08.01.05",
+       "id": "L08.01.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Then came tools, memory, and what the company calls extended thinking: the pieces, in the company's words, that let a model work on its own.",
+       "text": "Add tools, memory, and what the company calls extended thinking, and you have, in the company's words, the pieces that let a model work on its own.",
        "facts": [
         "F119"
        ],
        "keywords": [],
-       "words": 25
+       "words": 27
       },
       {
-       "id": "L08.01.06",
+       "id": "L08.01.05",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2671,42 +2645,16 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk.",
+       "text": "The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk. His reason, as he wrote on X:",
        "facts": [
-        "F074"
-       ],
-       "keywords": [],
-       "words": 11
-      },
-      {
-       "id": "L11.01.05",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "That label is meant to cut a company off from the military's suppliers. At first, Hegseth wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
-       "facts": [
-        "F143"
-       ],
-       "keywords": [],
-       "words": 33
-      },
-      {
-       "id": "L11.01.06",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The Pentagon later narrowed that. His reason, as he wrote on X:",
-       "facts": [
-        "F143",
+        "F074",
         "F142"
        ],
        "keywords": [],
-       "words": 12
+       "words": 18
       },
       {
-       "id": "L11.01.07",
+       "id": "L11.01.05",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2717,6 +2665,32 @@
        ],
        "keywords": [],
        "words": 14
+      },
+      {
+       "id": "L11.01.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "At first, he also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
+       "facts": [
+        "F143"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L11.01.07",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The Pentagon later narrowed that.",
+       "facts": [
+        "F143"
+       ],
+       "keywords": [],
+       "words": 5
       }
      ]
     },
@@ -3120,15 +3094,28 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "Remember the loans that can turn into shares? As the company's value rose, those shares became worth more.",
+       "text": "Remember the loans that can turn into shares? The company had several such instruments, not only Amazon's notes.",
        "facts": [
-        "F030"
+        "F145"
        ],
        "keywords": [],
        "words": 18
       },
       {
        "id": "L12.03.06",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "As the company's value rose, those shares became worth more.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L12.03.07",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3141,7 +3128,7 @@
        "words": 19
       },
       {
-       "id": "L12.03.07",
+       "id": "L12.03.08",
        "speaker": "CH11",
        "tone": "irony",
        "thought": false,
@@ -3152,7 +3139,7 @@
        "words": 8
       },
       {
-       "id": "L12.03.08",
+       "id": "L12.03.09",
        "speaker": "CH03",
        "tone": "question",
        "thought": false,
@@ -3163,7 +3150,7 @@
        "words": 3
       },
       {
-       "id": "L12.03.09",
+       "id": "L12.03.10",
        "speaker": "CH11",
        "tone": "calm",
        "thought": false,
@@ -3543,9 +3530,9 @@
   }
  ],
  "stats": {
-  "words": 2012,
-  "dialogue_share": 0.123,
-  "est_duration_s": 779.0,
+  "words": 1984,
+  "dialogue_share": 0.124,
+  "est_duration_s": 768.5,
   "wpm_used": 160
  }
 }

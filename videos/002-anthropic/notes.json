@@ -1473,7 +1473,10 @@
   "problem": "The loss line [F153] now sits between 'the money came from investors' and 'One of them was FTX', so 'them' points to the nearest plural, the years. Also, 'For its first two years' is followed by a 2023 Amazon loan, which comes after Claude's launch (B06.02, March 2023), and F058 gives no date for FTX's investment.",
   "effect": "By ear, the viewer hears 'lost money every year… One of them was FTX' and is briefly lost: FTX is a year? The 'first two years' frame then quietly turns into 2023 without saying so.",
   "suspected_cause": "A sentence was added (F153) inside a sequence written as one chain of thought. The block mixes a time frame (first two years) with examples taken from outside it.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "B06.03 reordered: 'in those early years', 'One investor was FTX'; the F153 loss line moved after the convertible-note explanation",
+  "evidence": "script.md v5 (session 6, after Braintrust 1c)"
  },
  {
   "id": "N0135",
@@ -1485,7 +1488,10 @@
   "problem": "F117 describes what computer use does. It does not say what Claude could or could not do before it, and Claude was also sold to developers through an API, not only in a chat window. F119 lists tool use, memory and extended thinking with no dates, yet 'Then came' places them after October 2024.",
   "effect": "The viewer learns a 'before' and an order of events that no fact supports. If tool use came first, the order is a checkable error that a sceptical viewer will find.",
   "suspected_cause": "The explanation adds a contrast (chat only, then action) to make the step clear, and that contrast goes beyond its fact. 'Then came' is a narrative link standing in for a date.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "'only a chat window' cut; 'Then came' reworded to 'Add tools, memory… and you have, in the company's words…' (no order claimed)",
+  "evidence": "script.md v5 (session 6, after Braintrust 1c)"
  },
  {
   "id": "N0136",
@@ -1521,7 +1527,10 @@
   "problem": "The explanation of 'supply-chain risk' has no definition fact. F143 is Hegseth's first, broad statement, which the Pentagon later narrowed. The script gives his broad version as what the label is 'meant' to do. Then 'His reason' directly follows 'The Pentagon later narrowed that'.",
   "effect": "The viewer understands the designation as a ban on every military supplier dealing with Anthropic, which is the very scope the next sentence says was narrowed. By ear, the viewer also hears Hegseth's 'warfighters' line as the reason for the narrowing.",
   "suspected_cause": "Unlike the other v5 explanations (F147-F152), this one was written without a sourced definition and was built from one party's words. The inserted sentences broke the link between the order and its stated reason.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "definition line cut (no fact); Hegseth's reason now follows the designation directly; his broad first version and the narrowing come after, both F143",
+  "evidence": "script.md v5 (session 6, after Braintrust 1c)"
  },
  {
   "id": "N0139",
@@ -1533,7 +1542,10 @@
   "problem": "B06.03 names one lender, Amazon in 2023, then says 'Those loans come back at the end of this story'. B12.03 calls back to 'the loans that can turn into shares' to explain the $94.3bn charge. F145 covers convertible notes, derivative liabilities and SAFEs, and F030 covers all the convertible notes, not Amazon's alone.",
   "effect": "The viewer comes away believing that Amazon's loan alone produced a $94bn paper loss, or that Amazon gained about that much. No fact says either.",
   "suspected_cause": "The setup and payoff were built as a callback pair, so the one named example (Amazon) becomes the whole category in the viewer's memory.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "callback now says 'The company had a number of them, not only Amazon's' [F030] [F052]",
+  "evidence": "script.md v5 (session 6, after Braintrust 1c)"
  },
  {
   "id": "N0140",
@@ -1545,6 +1557,9 @@
   "problem": "F113 says three models in ascending order of capability. F114 says users choose a balance of intelligence, speed and cost. 'One model in three sizes' and 'thinks harder' say more than that.",
   "effect": "The image is clear, but a viewer who knows AI hears a technical claim (the same model scaled). 'Thinks harder' also blurs into 'extended thinking', which B08.01 introduces as something that came later.",
   "suspected_cause": "The plain-words analogy was chosen for the ear and then cited to a fact that does not state it.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "'Three models, one family. The smallest is the fastest. The biggest is the most capable' [F113]",
+  "evidence": "script.md v5 (session 6, after Braintrust 1c)"
  }
 ]

@@ -359,12 +359,12 @@ NARRATOR (irony): Revenue until then: zero [F021].
 > show: empty chairs at night (mood only: no source describes the team's morale) [F153]
 > show: investor card "FTX" stamped "estate sale, 2024" [F058]; investor card "Amazon · convertible notes, 2023" [F053]
 
-NARRATOR (calm): So for its first two years, the money came from investors [F021] [F058] [F053].
-NARRATOR (calm): By its own account, the company has lost money every year since it was founded [F153].
-NARRATOR (calm): One of them was FTX, the crypto exchange [F058]. After FTX went bankrupt, its estate sold most of that stake [F058].
+NARRATOR (calm): So in those early years, the money came from investors [F021] [F058] [F053].
+NARRATOR (calm): One investor was FTX, the crypto exchange [F058]. After FTX went bankrupt, its estate sold most of that stake [F058].
 NARRATOR (calm): In 2023, Amazon lent the company money through convertible notes [F053].
 NARRATOR (calm): A convertible note is a loan that, instead of being paid back in cash, can turn into shares later [F150].
 NARRATOR (irony): Keep that in mind. Those loans come back at the end of this story.
+NARRATOR (calm): And by its own account, the company has lost money every year since it was founded [F153].
 NARRATOR (tension, relaunch): The method was ready. But would anyone pay for a careful model?
 
 ## S07 · Three sizes
@@ -388,8 +388,7 @@ NARRATOR (calm): The first year brought in {{$41 million}} [F022].
 > show: today, four classes: Mythos, Opus, Sonnet, Haiku [F116]
 
 NARRATOR (calm): In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable [F113].
-NARRATOR (calm): Think of it as one model in three sizes [F113].
-NARRATOR (calm): The small one answers quickly and costs little. The big one thinks harder and costs more [F114].
+NARRATOR (calm): Three models, one family [F113]. The smallest is the fastest. The biggest is the most capable [F113].
 NARRATOR (calm): Customers could pick their balance of intelligence, speed and cost [F114].
 NARRATOR (calm): By the company's account, that launch widened who could buy it, and adoption followed [F115].
 NARRATOR (reveal): Revenue in 2024: {{$386 million}} [F023].
@@ -406,10 +405,9 @@ NARRATOR (tension, relaunch): But so far, Claude mostly talked. Could it do the 
 > show: the cursor clicks, a form fills itself, a label "still experimental" [F117] [F118]
 
 NARRATOR (calm): In October 2024, Anthropic put a new skill in public beta: computer use [F117].
-NARRATOR (calm): Until then, Claude could only write answers back in a chat window [F117].
-NARRATOR (calm): Now it could look at a screen, move a cursor, click and type, the way a person uses a computer [F117].
+NARRATOR (calm): It could use a computer: look at a screen, move a cursor, click and type [F117].
 NARRATOR (irony): The company itself called it still experimental [F118].
-NARRATOR (calm): Then came tools, memory, and what the company calls extended thinking: the pieces, in the company's words, that let a model work on its own [F119].
+NARRATOR (calm): Add tools, memory, and what the company calls extended thinking, and you have, in the company's words, the pieces that let a model work on its own [F119].
 NARRATOR (tension, relaunch): And inside the company, one engineer was already letting it type in his terminal [F120] [F122].
 
 ## S09 · The side project
@@ -547,10 +545,10 @@ NARRATOR (tension, relaunch): Weeks later, the government moved against Anthropi
 NARRATOR (calm): By the prospectus's account, Anthropic had drawn two lines in public [F074].
 NARRATOR (calm): Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons [F074].
 NARRATOR (tension): In February 2026, the President directed federal agencies to stop using Anthropic [F074].
-NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk [F074].
-NARRATOR (calm): That label is meant to cut a company off from the military's suppliers. At first, Hegseth wrote that no contractor, supplier or partner of the military could do business with Anthropic at all [F143].
-NARRATOR (calm): The Pentagon later narrowed that [F143]. His reason, as he wrote on X [F142]:
+NARRATOR (tension): The Pentagon's chief, Pete Hegseth, ordered it designated a supply-chain risk [F074]. His reason, as he wrote on X [F142]:
 NARRATOR (tension): "America's warfighters will never be held hostage by the ideological whims of Big Tech" [F142].
+NARRATOR (calm): At first, he also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all [F143].
+NARRATOR (calm): The Pentagon later narrowed that [F143].
 
 ### B11.02 · Two courts
 > where: two court rulings side by side on a grey table
@@ -630,7 +628,8 @@ NARRATOR (tension): Then the number that scares people. In the first nine months
 CH03 (tension): Hold on. They lost that much? In a few months?
 CH11 (calm): Read the note under it.
 NARRATOR (reveal): Of that loss, {{$94.3 billion}} is an accounting charge [F145].
-NARRATOR (question, relaunch): Remember the loans that can turn into shares? As the company's value rose, those shares became worth more [F030].
+NARRATOR (question, relaunch): Remember the loans that can turn into shares? The company had several such instruments, not only Amazon's notes [F145].
+NARRATOR (calm): As the company's value rose, those shares became worth more [F030].
 NARRATOR (calm): So the notes were marked up. On paper, that counts as a loss. No cash went out for it [F030].
 CH11 (irony): The more they're worth, the more they lose.
 CH03 (question): And the cash?
