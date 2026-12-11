@@ -5,23 +5,29 @@
    "id": "CH20",
    "label": "Dario Amodei",
    "story": {
-    "archetype": "co-founder and CEO of Anthropic (real person), new for 002. Seen in documented rooms only; speaks two documented quotes as voice-over memories, each flagged 'Reconstruction — from Fortune (interview of July 2023)'",
+    "archetype": "co-founder and CEO of Anthropic (real person), new for 002. Seen in documented situations only, at three ages (plan v3: child/teen S02, Princeton student S03, adult S04 onward); speaks only his own documented words as voice-over memories, each flagged with its source",
     "temperament": "as documented only; no invented trait, mood or motive (D-48)",
     "real_person": true,
     "tier": "key",
     "speech": "quotes_only",
     "quote_facts": [
      "F065",
-     "F066"
+     "F086",
+     "F093",
+     "F094",
+     "F099",
+     "F100"
     ],
-    "identified_by": "hand-lettered caption card (name, role), always; light resemblance from public, era-correct traits set by A3 at casting (D-50), no caricature",
+    "identified_by": "hand-lettered caption card (name, role, year), always; light resemblance from public, era-correct traits set by A3 at casting (D-50), no caricature. Age variant (plan v3): the same CH20 drawn younger for S02-S03 (teen in San Francisco, 1990s; graduate student at Princeton, mid-2000s) on the same model sheet, same face construction, younger proportions; never a photo likeness of his younger self",
     "silent_scenes": [
-     "S02 his years at OpenAI [F060]",
-     "S03 leaving OpenAI, December 2020 [F060]",
-     "S03 the founding, January 2021 [F059]",
-     "S07 refusing to back down [F078]"
+     "S02 a teenager drawn to math and physics in San Francisco [F083] [F087] (age variant)",
+     "S03 changing his Princeton studies to biology after his father's death in 2006 [F090] [F091] (age variant)",
+     "S04 leading GPT-3 at OpenAI [F060] [F097]",
+     "S05 leaving OpenAI, December 2020 [F102]",
+     "S05 the park lunches, own chairs [F106]",
+     "S11 refusing two uses [F078]"
     ],
-    "lines": 3,
+    "lines": 7,
     "tones_used": [
      "calm",
      "reveal"
@@ -56,14 +62,35 @@
     "speech": "none",
     "identified_by": "caption card (name, role); light resemblance from public, era-correct traits (D-50)",
     "silent_scenes": [
-     "S02 VP of Safety and Policy at OpenAI [F063]",
-     "S03 leaving OpenAI, December 2020 [F063]",
-     "S03 the founding [F059]"
+     "S05 leaving OpenAI with Dario, December 2020 [F063] [F102]",
+     "S05 the founding, January 2021 [F059] [F105]"
     ],
     "lines": 0
    },
    "voice": {
     "brief": "no voice: never speaks in this video (speech none)",
+    "status": "not_needed"
+   }
+  },
+  {
+   "id": "CH22",
+   "label": "Boris Cherny",
+   "story": {
+    "archetype": "engineer at Anthropic who started Claude Code (real person), new for 002, silent; his own words are read by the narrator as quotes (F120-F123), never spoken by him on screen",
+    "temperament": "as documented only (D-48)",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "caption card (name, role); light resemblance from public, era-correct traits (D-50), no caricature",
+    "silent_scenes": [
+     "S09 experimenting with the model through the public API [F120]",
+     "S09 the terminal tool that reacted to the music he was listening to [F121]",
+     "S09 the first Claude Code team: Boris, Sid and Ben [F124]"
+    ],
+    "lines": 0
+   },
+   "voice": {
+    "brief": "no voice: never speaks in this video (speech none); his quotes are read by the narrator",
     "status": "not_needed"
    }
   },

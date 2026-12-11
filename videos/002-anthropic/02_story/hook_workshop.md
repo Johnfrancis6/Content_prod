@@ -1,36 +1,37 @@
-# 002-anthropic — Hook workshop, step 1: intentions (A2 with A3 and A4, 2026-12-11; v2 after Braintrust round 1)
-**Franco owns the hook (D-84 Q4).** Nothing below is a written hook line: the narration is given as its *gist* only. Franco picks an option, changes anything (words, order, images, sounds, timing), and only then does A2 write the lines exactly as agreed. His OK and his changes are recorded as a `franco_pick` note (target `hook`).
-Promise sentence (plan.md): *Seven people walked out of OpenAI with an idea and no product; in November 2026, their company's stock-market debut sold $81 billion of shares.*
-Defaults applied: contrast and open loop in the first 5 s; the key object on screen; straight into the first event; no date opening; no greeting; the date card and first breather come later, after the first bet (S03, D-84 Q5).
+# 002-anthropic — Hook workshop v3: intentions (A2 with A3 and A4, 2026-12-11, block B session 3)
+**Franco owns the hook (D-84 Q4).** Nothing below is a written hook line: narration is given as its *gist* only, except Franco's own three questions (N0081, N0083), quoted as he wrote them. Franco picks an option, changes anything (words, order, images, sounds, timing), and only then does A2 write the lines exactly as agreed. His OK and his changes are recorded as a `franco_pick` note (target `hook`).
+Built on plan v3 (biography-led, Franco's outline). v2 (the box and the amount / the loss that sold) stays in git history; the box became the park chairs because v3's source for the first team is the Precita Park lunches [F106].
+Promise (plan v3): *A physicist whose father died of an illness curable a few years later left OpenAI with six others; five years on, their IPO sold $81 billion.*
+Central question (Franco, N0083): *How did they raise $81 billion? Why did such a small company grow so fast, and who is behind it?*
+Defaults applied: contrast and open loop in the first 5 s; the key object on screen; straight into the first event; no date opening; no greeting; date card and first breather after the first bet (S05, D-84 Q5); question on screen by 40 s (J-P).
 
-## Option A — "The box and the amount" (recommended; v2 after Braintrust note N0073)
-**Concept**: the two ends of the promise collide in five seconds: a cardboard box walking out of a dark door, then the amount the IPO sold, stamped on an order ticket. Everything in between is the film.
-**Why it holds**: an immediate contrast (people leaving with a box vs the largest US IPO by one count); the stake is the central question's own figure ($81bn), not the first-day jump (that moves to S10); an open loop the viewer can say in one breath: *how did people who walked out with no product sell that much?*; it is the title and the thumbnail in motion, so packaging = one promise.
+## Option A — "Park chairs → the amount → three questions" (recommended)
+**Concept**: small to huge in five seconds: a handful of folding chairs in a park, then the amount stamped. Franco's three questions follow, one per beat of the film (how → the money, why so fast → the products, who → the man).
+**Why it holds**: the contrast *is* the central question ("so small" vs "$81 billion"); it is the thumbnail in motion (park chairs vs a stamped amount), so packaging = one promise; each question is answered by a part of the film, so the viewer knows what they will get.
 
 | Time | Heard (gist, not lines) | Seen |
 |---|---|---|
-| 0–3 s | Room tone, footsteps. Gist: seven people walked out of OpenAI. [F059] | Dark corridor; a door; a hand carries a cardboard box (a lamp, notebooks) out of frame. No face. |
-| 3–8 s | Hard cut, the stamp (sound kit). Gist: their company's IPO sold $81 billion of shares. [F003] | Bright; a wall of order tickets; one big ticket stamped with the amount (cobalt figure). |
-| 8–13 s | **Hook payoff (≈ 12 s)**. Gist: the largest IPO in US history, according to Al Jazeera. [F010] | The ticket pinned on a drawn board among older listings (no other company named). |
-| 13–24 s | Gist: and when they left, they had no product. Then: how? (the central question, ≈ 24 s) [F021] | Print: the empty room; the box set down; the question in a hand-drawn bubble at the bottom (D-55, D-84 Q10). |
-| 24–34 s | Gist: in between, a coding tool that took off, a fight with the Pentagon, a race against the company they had left. [F037] [F074] [F072] | Three quick Print flashes: a terminal cursor; a government letter with a stamp; two runners towards a bell. |
-| 34–40 s | The desk, first frame flagged "illustrated" (N0074). One line from the investor, gist: "Why would anyone pay that?"; dime spin. | Lamp, the desk; the banker (CH11) with the prospectus; the dime spins on its cover. |
+| 0–4 s | Birds, park ambience. Gist: five years ago, about fifteen people met in a San Francisco park, each with their own chair. [F106] | Print: Precita-like park (generic), folding chairs in a small circle, no faces. |
+| 4–10 s | Hard cut, the stamp (sound kit). Gist: this year their company's IPO sold $81 billion of shares. [F003] | Bright: one order ticket stamped with the amount; the chairs shrink to a dot in a corner. |
+| 10–16 s | **Hook payoff**. Gist: the largest IPO in US history, by Al Jazeera's count. [F010] | The ticket pinned on a drawn board among older listings (no other company named). |
+| 16–34 s | Franco's three questions, as he wrote them: "How did they raise $81 billion?" · "Why did such a small company grow so fast?" · "Who is behind it?" Under each, one flash. | Three Print flashes: the desk with the prospectus (how) · a terminal cursor and three model cut-outs (why so fast) · a silhouette of a boy at a workbench (who; no face). Questions hand-lettered. |
+| 34–42 s | The desk, first frame flagged "illustrated". Optional investor line, gist: "Why would anyone pay that?"; dime spin. | Lamp, the desk; banker (CH11) with the prospectus; the dime spins on its cover. Then S02 opens on 1983. |
 
-Sound (A4): ≤ 3 sounds at once (D-86): room tone → footsteps → stamp → dime spin; no music bed until after the hook (a cue may start on the first page of S02). Hook digital noise only if Franco keeps the narration bubble.
-Cost on screen (A3): all coded; one new set (the desk), reused in S04, S06, S09, S10, S11.
+Sound (A4): ≤ 3 sounds at once (D-86): park ambience → stamp → dime spin; no music bed until S02.
+Cost (A3): all coded; the park set is reused in S05 (breather) and S13; the desk is reused in S10, S12, S13.
 
-## Option B — "The loss that sold"
-**Concept**: open on a paradox from the prospectus: a loss of $104.0bn in nine months [F027], and the same company raising $81.34bn [F003]. The loop: why would anyone buy a company that lost that much? (Answer in S09: mostly an accounting charge [F030].)
-**Why it could hold**: a very strong "that can't be right" reaction in the first 5 s, with a primary document on screen at once. **Why it is not recommended**: it does not match the promise sentence, the title or the thumbnail (the walk-out bet), so the packaging would need a new promise; and it spends the S09 reveal early.
+## Option B — "The amount → park chairs → three questions"
+**Concept**: same parts, payoff first: the stamped amount opens the film, then "five years earlier" the chairs in the park.
+**For**: the biggest figure in the first second; strongest stop-the-scroll. **Against**: the "earlier" flashback costs a line, and the surprise (small → huge) is told backwards, so the contrast lands softer.
 
 | Time | Heard (gist) | Seen |
 |---|---|---|
-| 0–5 s | Gist: in nine months this company reported a loss of $104 billion. [F027] | A prospectus page; one red line highlighted. |
-| 5–12 s | **Payoff**: gist: investors then paid $81 billion for its shares. [F003] | The bell; the ticker; tickets fill a wall. |
-| 12–30 s | Gist: a lab founded by people who left OpenAI, a coding tool, a fight with the Pentagon. [F059] [F037] [F074] | Print flashes, as in A. |
-| 30–40 s | Central question on screen. | The dime on the red line. |
+| 0–5 s | Stamp. Gist: $81 billion — the largest IPO in US history, by Al Jazeera's count. [F003] [F010] | The stamped ticket on the board. |
+| 5–14 s | Gist: five years earlier, the company was about fifteen people on folding chairs in a park. [F106] | Print: the park, chairs. |
+| 14–40 s | Franco's three questions with the three flashes; the desk and the dime, as in A. | As in A. |
 
 ## What we need from Franco
-1. **A or B** (or a mix), and every retouch you want: words, order, images, sounds, timing.
-2. Keep the investor's line at 34–40 s (a fictional voice inside the hook), or keep the hook narrator only?
-3. Narration bubble at the bottom during the hook: yes or no (D-84 Q10 allows it in hook blocks).
+1. **A or B** (or a mix), and every retouch: words, order, images, sounds, timing.
+2. Your three questions: keep all three in the hook, word for word? (They are long for the ear; option: on screen in full, narrator says them shorter.)
+3. The investor's line at the end of the hook (a fictional voice inside the hook): yes or no.
+4. Narration bubble at the bottom during the hook (D-84 Q10): yes or no.
