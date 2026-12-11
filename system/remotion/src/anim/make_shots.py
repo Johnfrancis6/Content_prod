@@ -19,10 +19,14 @@ import json, math, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
-VIDEO = "001-nvidia"
+import os
+VIDEO = os.environ.get("WD_VIDEO", "001-nvidia")  # block C 002: the video (video_alias.mjs)
 HERE = Path(__file__).parent
+# direction files: direction/ for 001 (kept as made), direction/<video>/ for later videos
+DIRECTION = HERE / "direction" if VIDEO == "001-nvidia" else HERE / "direction" / VIDEO
 voice = json.loads((HERE / f"voice_{VIDEO}.json").read_text())
-tr = json.loads((ROOT / "videos" / VIDEO / "04_audio" / "table_read.json").read_text())
+_trp = ROOT / "videos" / VIDEO / "04_audio" / "table_read.json"  # 002 has no table read (optional in pipeline v2)
+tr = json.loads(_trp.read_text()) if _trp.exists() else None
 if voice.get("audio", "").startswith("final voice"):  # stage 07: blocks of the final voice (block end = next start)
     import importlib.util
     _spec = importlib.util.spec_from_file_location("mad", HERE / "make_anim_data.py")
@@ -138,7 +142,7 @@ def chars(*ids, mouth="audio-driven"):
     return [{"kind": "character", "id": i, "pose": "acted (see scene actions)", "mouth": mouth} for i in ids]
 
 
-for f in sorted((HERE / "direction").glob("s*.py")):
+for f in sorted(DIRECTION.glob("s*.py")):
     exec(compile(f.read_text(), str(f), "exec"), globals())
 
 for sh in shots:

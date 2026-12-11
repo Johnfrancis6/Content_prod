@@ -51,9 +51,10 @@ def main():
                     "(final voice, --wav = the final voice.wav) instead of the table read")
     a = ap.parse_args()
 
-    tr = json.loads(Path(a.repo, "videos", a.video, "04_audio", "table_read.json").read_text())
-    if a.final:
+    if a.final:  # 002 has no table read (optional in pipeline v2)
         tr = final_timing(Path(a.repo, "videos", a.video, "04_audio"))
+    else:
+        tr = json.loads(Path(a.repo, "videos", a.video, "04_audio", "table_read.json").read_text())
     script = json.loads(Path(a.repo, "videos", a.video, "02_story", "script.json").read_text())
     text = {}
     for s in script["sections"]:
