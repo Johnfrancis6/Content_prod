@@ -1,6 +1,26 @@
-# HANDOVER · 002-anthropic · block B session 4 done (script v2 from Franco's hook) · 2026-12-11
+# HANDOVER · 002-anthropic · block B session 5 done (ear pass + Braintrust 1b → script v4) · 2026-12-11
 
-## UPDATE 2026-12-11, session 4 (overrides everything below)
+## UPDATE 2026-12-11, session 5 (overrides everything below)
+**Done (evidence):**
+- **A4 ear pass** `02_story/ear_proposals.json` EP001–EP018 (round 1): long breaths split, repeats and 'it' ambiguities fixed, 3 accepted_modified (EP003 'half' = F101 claim; EP010 keeps F038's 'run-rate'; EP014 says '$81.3 billion' = F003 wording, screen keeps $81.34bn). Commit b4b36e9.
+- **Lexicon** +13 (Amodei, Olah, Precita, Cherny, Hegseth, Gensler, Reuters, Riccardo, Caltech, GPT-3, CNN, IPO, Quora) with fact ids.
+- **Tool**: `system/sound/spoken.py` says '$26.0 billion' as 'twenty-six billion dollars' and '$73.85' as 'seventy-three dollars and eighty-five cents' (`system/tests/test_spoken.py`).
+- **Braintrust round 1b** (independent subagent, no dossier/handover): N0114–N0127 (8 major). 13 closed in **script v4**, N0126 (hook's rhetorical third question) **refused → Franco at G1**. Key fixes: no 'demand pushed the price' (N0114), '[earlier]' no longer voiced and Dario's 'benefit' line removed (N0117, N0124), 'upheld one of the two designations' (N0118), CH02 scene ends sceptical (N0119), CH03 no buyer motive (N0116), questions at S06/S07 relaunches (N0120). Commit 1acfcdc.
+- **Script v4**: 1,653 words, ≈ 644 s (10:44) at 160 wpm, dialogue 13.8 %; S1 0, S2–S5 pass, S7 yes; ≈ 75 s still free for FS1–FS5.
+- **Cast**: CH02/CH03/CH11 sheets copied from 001 (`03_cast/sheets/`). Looks **described, not drawn** (status draft) for CH20, CH21, CH22, CH30, CH31 — waiting for Franco's OK (D-84 Q7). Traits of real people to check on 2–3 dated photos before drawing (D-50).
+
+**Still blocking G1:** CA1 (CH20 voice not locked; CH20–22, CH30–31 looks not locked / no sheet).
+
+**Waiting for Franco** (asked at the end of session 5): (1) scenes for FS1–FS5; (2) CH20 voice: ElevenLabs name + OK by ear (N0113); (3) OK on the described looks; (4) price ticking vs jump; (5) N0001; (6) N0126 (his hook's third question).
+
+**Next session (block B session 6), in order:** record Franco's answers (franco_pick notes); add his scenes (A2 converts, new CH4x if needed, quick Braintrust look at those blocks); render model sheets v3 for CH20–CH22 + extras (`ModelSheetV3.tsx`, `SheetV3-<id>`), lock CH20 voice; A4 ear pass round 2 on new lines only; A3 frames for G1 (S01, S03, S09, S12 in both look options — describe to Franco first); G1 with the real thing (block_prompt §4).
+
+**Prompt for the next session:** `/wd-video 002` (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.")
+
+---
+## Earlier (session 4)
+
+## UPDATE 2026-12-11, session 4
 **Done (evidence):**
 - **Script v2** `02_story/script.md` → `script.json` v2 (converter OK): 13 sections, 1,646 words, ≈ 642 s (10:42) at 160 wpm, dialogue 14.7 %. Lints at `--gate 05`: S1 0, S2 pass, S3 payoff 5.1 s / hook 24.6 s (estimate; picture runs to ≈ 40 s), S4 78 s, S5 0 multi-figure sentences (mean 9.8 words), **S7 yes**, T2r 642 s, P1 = P5 = P8 = 1.0. Commit 178c2c0.
 - **Hook**: the six heard lines are hook_workshop.md v4 word for word with its 7 changes (OK'd in N0110); recorded as **N0111** (franco_pick, `hook_sha256=09ef2547…ea4a`). Any hook change goes back to Franco and breaks S7.
