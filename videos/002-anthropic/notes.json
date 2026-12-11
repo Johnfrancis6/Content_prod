@@ -1506,7 +1506,10 @@
   "problem": "The narrator tells Anthropic's own customer story (a project manager's app live in about a month, F154), while the picture cuts to a teenager who says 'Wait… I made that?'. Before that, the developer has his feet on the table while the laptop 'writes code by itself'. Nothing in the block weighs this: no limit, no cost, no other source.",
   "effect": "The viewer takes the teenager to be the project manager, so the company's marketing anecdote becomes a scene that looks witnessed. The block plays like a testimonial ad for Claude Code, on a channel the plan says is made with Claude (the conflict of interest is stated in plan.md).",
   "suspected_cause": "Picture and voice tell two different people's stories, and the only fact is the company's own promotional article. The fictional reaction adds an amazement the fact does not carry.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "Franco's pick N0150: line dropped",
+  "evidence": "script.md v5"
  },
  {
   "id": "N0137",
@@ -1702,5 +1705,20 @@
   "resolution": "applied in script v5 and cast.json; CH20 sheet re-rendered",
   "closed_by": "A2",
   "evidence": "script.md B05.01, B10.03; 03_cast/sheets/CH20_sheet.png"
+ },
+ {
+  "id": "N0150",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "CH41/CH43/CH44 voices; G1 frames; B09.03 (FS3)",
+  "severity": "minor",
+  "problem": "Franco: 'ok for the voices and frames, drop the line' (his text as written).",
+  "effect": "Voice briefs of CH41, CH43, CH44 approved (samples still to come in Drive inbox/); A3 may draw the four G1 frames (S01, S03, S09, S12, both look options); FS3 narrator line on Anthropic's customer story (F154) removed, the teenager stays a pure illustration (N0136).",
+  "suspected_cause": "Answer to the session 6 questions.",
+  "status": "closed",
+  "resolution": "applied: line removed in script v5; voices status proposed; frames next session",
+  "closed_by": "A2",
+  "evidence": "script.md B09.03; cast.json"
  }
 ]

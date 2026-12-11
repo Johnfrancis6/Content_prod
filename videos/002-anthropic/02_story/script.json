@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 11,
+ "version": 12,
  "locked": false,
  "sections": [
   {
@@ -2068,19 +2068,6 @@
      "lines": [
       {
        "id": "L09.03.01",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Anthropic tells the story of a project manager who had never written a line of code. About a month later, his app was live.",
-       "facts": [
-        "F154"
-       ],
-       "keywords": [],
-       "words": 24
-      },
-      {
-       "id": "L09.03.02",
        "speaker": "CH43",
        "tone": "reveal",
        "thought": false,
@@ -3502,9 +3489,9 @@
   }
  ],
  "stats": {
-  "words": 1976,
-  "dialogue_share": 0.126,
-  "est_duration_s": 765.5,
+  "words": 1952,
+  "dialogue_share": 0.128,
+  "est_duration_s": 756.5,
   "wpm_used": 160
  }
 }

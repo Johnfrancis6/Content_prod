@@ -452,7 +452,6 @@ CH02 (irony): Now I have to check the test.
 > show: cut to a teenager in front of a simple website on a laptop
 > beat L09.03.01: the teenager scrolls the page, then stops
 
-NARRATOR (calm): Anthropic tells the story of a project manager who had never written a line of code. About a month later, his app was live [F154].
 CH43 (reveal): Wait… I made that?
 
 ### B09.04 · The launch and the survey
