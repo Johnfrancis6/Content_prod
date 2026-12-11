@@ -1105,5 +1105,20 @@
   "closed_by": "A2",
   "evidence": "02_story/hook_workshop.md v4",
   "resolution": "Written into hook_workshop.md v4 with the animation terms he asked for and seven [proposed] changes for coherence and truth (no 'millions', English of line 2, interview frames as silent drawn stills, a court-ruling print for risk, '1983' not 'a few years', IPO scene flagged as illustration, packaging at G4). Hook lines go to script.md only after his OK on those changes."
+ },
+ {
+  "id": "N0110",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "hook",
+  "severity": "minor",
+  "problem": "Franco (2026-12-11, chat, after the 5 s test, his text as written): la photo doit se griser ( ancien moment ) . apres cette correction continu le reste du processus jusqu'a la redaction du scipt je vais ajouter des scene  non officiel mais qui participeront a captiver les viewers",
+  "effect": "(1) At the freeze the print turns grey (an old moment); the callout arrow and label stay in colour. (2) Go-ahead to continue the process up to the script; read as an OK on hook_workshop.md v4 with its 7 proposed changes (he can still change any line at G1). (3) Franco will add unofficial scenes (not from official sources) to captivate viewers: they enter as acted or illustrative scenes under D-48/D-49 (flagged, fictional characters or silent real people, no invented words for real people, no figure or date in acted lines).",
+  "suspected_cause": "Franco's direction as showrunner.",
+  "status": "closed",
+  "closed_by": "A2",
+  "evidence": "system/remotion/src/videos/002/HookOpen.tsx (grey print); 5 s test v2 sent to Franco",
+  "resolution": "Grey print done and sent; next session writes the hook lines from hook_workshop.md v4 and the script (card 05), leaving room for Franco's added scenes."
  }
 ]

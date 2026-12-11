@@ -310,7 +310,6 @@ const Scene: React.FC<{f: number; real: number}> = ({f, real}) => (
       <CrowdRow row={BACK_ROW} f={f} />
       <CrowdRow row={FRONT_ROW} f={f} />
       <Confetti f={f} n={95} seed={1} size={1.15} />
-      <Callout f={real} />
     </g>
   </svg>
 );
@@ -363,7 +362,8 @@ export const HookOpen: React.FC<{audio?: boolean}> = ({audio = true}) => {
   const R = -4 * rv;
   const P: [number, number] = [lerp(W / 2, target[0], pi), lerp(H / 2, target[1], pi)];
   const flash = frozen ? 1 - seg(real, FREEZE, FREEZE + 6) : 0;
-  const printLook = rv; // the image settles into a print: slightly warmer, a touch less saturated
+  // Franco (2026-12-11): the print turns grey, an old moment; the arrow and label stay in colour (drawn today)
+  const grey = frozen ? easeOut(seg(real, FREEZE + 4, FREEZE + 20), 2) : 0;
   const files = getStaticFiles().map((x) => x.name);
   const has = (n: string) => audio && files.includes(`hook002/${n}`);
   return (
@@ -376,10 +376,13 @@ export const HookOpen: React.FC<{audio?: boolean}> = ({audio = true}) => {
             <div style={{position: 'absolute', left: -BORDER, top: -BORDER, width: W + 2 * BORDER, height: H + 2 * BORDER, background: '#f7f3ea',
               boxShadow: `0 ${26 * rv}px ${60 * rv}px rgba(0,0,0,${0.6 * rv})`, borderRadius: 3}} />
           )}
-          <div style={{position: 'absolute', inset: 0, overflow: 'hidden', filter: printLook ? `saturate(${1 - 0.1 * printLook}) sepia(${0.08 * printLook})` : undefined}}>
+          <div style={{position: 'absolute', inset: 0, overflow: 'hidden', filter: grey ? `grayscale(${grey}) sepia(${0.18 * grey}) contrast(${1 - 0.08 * grey}) brightness(${1 - 0.04 * grey})` : undefined}}>
             <Scene f={f} real={real} />
             {frozen && <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(125deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 40%)', opacity: rv}} />}
           </div>
+          <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0, overflow: 'visible'}}>
+            <g transform={camTransform(f)}><Callout f={real} /></g>
+          </svg>
         </div>
         {flash > 0 && <AbsoluteFill style={{background: '#fffaf0', opacity: 0.8 * flash}} />}
         <Flag />
