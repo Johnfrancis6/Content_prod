@@ -1,6 +1,23 @@
-# HANDOVER · 002-anthropic · block B session 2 done (research + facts v4 + plan v3) · 2026-12-11
+# HANDOVER · 002-anthropic · block B session 3 done (Braintrust on v3, Franco's hook, 5 s test) · 2026-12-11
 
-## UPDATE 2026-12-11, session 2 (overrides everything below)
+## UPDATE 2026-12-11, session 3 (overrides everything below)
+**Done (evidence):**
+- Braintrust round 1 on plan v3 (independent subagent): N0099–N0108 (8 major, 2 minor), all closed by A2/A3; N0102 partly refused (Dario off screen S06–S10 follows Franco's outline → Franco at G1). **Plan v3.1** (`02_story/plan.md`): promise reworded, no motive from the father's death, S12 seven heard figures, S13 "who" = co-founders + builders, hook ≤ 40 s. P1, P5, P8 = 1.0. Commit 4686c1d.
+- Quote check 2 (independent subagent): F086, F099 confirmed (F099 only with its ¶60 context: OpenAI decisions he did not control; "things", never "decisions", inside quotes). **facts v5**, locks.facts = 5, CA5 1.0. Commits 4f974e4, 52f042f.
+- Cast v3.1: CH20 age variant + v3 quotes, new CH22 Boris Cherny (silent), CH01 cut, CH03 5 / CH11 4 / CH02 2 lines; figure colour #3f6dff (contrast ≥ 3 on Lamp and Print keys). Commits bf99720, 4686c1d.
+- Cut-off 2026-12-08 confirmed by Franco (N0098).
+- **Franco rewrote the hook (N0109, his text as written)**: IPO-day cheering → freeze frame in a tilted photo print, punch-in, "This is Anthropic" with a curved callout arrow → photo-stack montage → interview stills → "How did they raise $81 billion?" / "Who is behind it?" on a black card → flashback to Dario's youth. `02_story/hook_workshop.md` v4: second by second, the animation terms he asked for, **7 [proposed] changes** (no "millions"; English of line 2; interview frames as silent drawn stills; a court-ruling print for risk; "1983" not "a few years"; IPO scene flagged illustration; thumbnail at G4). Commit e90e8c3.
+- **5 s test of the hook opening**, sent to Franco: Remotion composition `HookOpen002` (`system/remotion/src/videos/002/HookOpen.tsx`, commit b6c6318; render ≈ 28 s: `npx remotion render src/index.ts HookOpen002 out.mp4 --browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`). 4 Freesound CC0 sounds, git-ignored in `system/remotion/public/hook002/`: Ev-Dawg 360620 (crowd), Fenodyrie 583950 (hand bell), cabled_mess 338220 (shutter), TubbsMedia 377124 (marker). **Not yet in `channel/licences.json`** (add as LIC-OV). MP4 only in the session scratchpad (re-render from code). Freesound API gave 401 through the proxy; sounds found via Openverse. Not checked by ear.
+
+**Waiting for Franco:** his reaction to the 5 s test; OK or changes on the 7 proposed hook changes; narration bubble in the hook yes/no; the ticking price ($83.00 → $111.50 shows in-between values that are not facts; alternative: jump from $83 to $111.50); N0001 at G1; CH20 voice sample.
+
+**Next session (block B session 4), in order:** record Franco's answers (franco_pick notes); write the hook lines exactly as agreed into `script.md` (card 05), then the body (≈ 1,776 spoken words, 160 wpm), S1–S5, S7; update plan.md S01 to his hook; licences for the 4 sounds; A3 frames for G1 (S01, S03, S09, S12, both look options); Braintrust round 1b on the script; G1.
+
+**Prompt for the next session:** `/wd-video 002` (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.")
+
+---
+## Earlier (session 2)
+### UPDATE 2026-12-11, session 2
 **Done (evidence):**
 - Stage 01 for Franco's outline (N0081, N0082): 21 new sources SRC16-SRC36 (hashed, pushed to Drive), facts F083-F146; `dossier.md` "v4 addendum". Central question = Franco's (N0083). Commit 3d34aa7.
 - Tool fix: `wd-research source` gave new ids as count+1 and overwrote SRC15 (ids have a gap at SRC07); now highest+1, test in `system/tests/test_research.py`. Same commit.
