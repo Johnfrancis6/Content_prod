@@ -1,4 +1,4 @@
-# 002-anthropic — Script v5 (A2, block B session 6, 2026-12-11; v5 = v4 + Franco's scenes FS1–FS5 and the lean years as approved in N0128/N0131, + plain explanations asked in N0130 (definitions F147–F152, facts v6), hook untouched; v4 = v3 + Braintrust round 1b N0114–N0127; v3 = v2 + A4's ear proposals EP001–EP018 round 1, hook untouched; v2 = v1 cut by 123 words to leave room for Franco's scenes)
+# 002-anthropic — Script v15 (A2, block C session 6, 2026-12-11; OK'd by Franco (N0175) with Boris Cherny speaking his own quotes; v15 = v14 + G2 rework: more played dialogue (N0173), scenes at their place (N0174), N0155/N0156/N0157/N0170 recommendations; hook untouched. History: v5 (A2, block B session 6, 2026-12-11; v5 = v4 + Franco's scenes FS1–FS5 and the lean years as approved in N0128/N0131, + plain explanations asked in N0130 (definitions F147–F152, facts v6), hook untouched; v4 = v3 + Braintrust round 1b N0114–N0127; v3 = v2 + A4's ear proposals EP001–EP018 round 1, hook untouched; v2 = v1 cut by 123 words to leave room for Franco's scenes)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. -->
 <!-- Built on plan.md v3.1, facts.json v5, cast.json v3.1. Hook = hook_workshop.md v4 with its 7 proposed changes, OK'd by Franco in N0110 (he can change any line at G1). Every hook line is written exactly as in v4. -->
 <!-- Rate basis (D-56): 160 wpm, script words ÷ (speech + 0.5 s between lines). Length: 10–17 min (D-88); Franco asks for time to explain, no rush (N0130). -->
@@ -104,7 +104,7 @@ NARRATOR (calm, relaunch): To find out, let's go back to the beginning: San Fran
 > show: card "San Francisco, 1983" [F083]
 > show: parents as silhouettes only, never faces (plan, art direction)
 
-NARRATOR (calm): Dario Amodei was born there, to a Jewish mother and an Italian father [F083].
+NARRATOR (calm): Anthropic's future chief executive, Dario Amodei, was born there, to a Jewish mother and an Italian father [F083] [F078].
 NARRATOR (calm): His mother, Elena Engel, ran renovation projects for libraries in Berkeley and San Francisco [F084].
 NARRATOR (calm): His father, Riccardo, was a trained leathersmith [F085].
 NARRATOR (calm): Years later, Dario said what they gave him [F086].
@@ -223,16 +223,28 @@ NARRATOR (calm): And on why he left, without naming anyone [F100]:
 CH20 (tension): The leaders of a company, they have to be trustworthy people [F100].
 
 ### B04.03 · Half the time
-> where: a whiteboard split down the middle
-> who: NARRATOR
+> where: a meeting room at night, a whiteboard split down the middle, Dario's team round the table (generic, no logo)
+> who: NARRATOR, CH20, CH31
 > intent: the viewer feels how much energy went into arguing
-> recon: no
+> recon: yes
 > hook: no
+> show: card "Illustration"
 > show: the whiteboard: "convincing" on one side, "working" on the other [F101]
+> show: Dario silent at the table
 
 NARRATOR (irony): His colleague Jack Clark described their last stretch there [F101].
 NARRATOR (calm): Half their time went to convincing other people. Half went to the work [F101].
-NARRATOR (tension, relaunch): He had led the project that used most of the building's computing power, and he still did not decide how it was used [F097] [F098].
+
+### B04.04 · Back at the desk
+> where: the illustrated IPO desk at night, Lamp: the banker at the desk, the investor on the line
+> who: NARRATOR, CH11, CH03
+> intent: the viewer is reminded why this life matters to the money on the desk
+> recon: yes
+> hook: no
+> show: card "Illustration — fictional banker and investor"
+
+CH03 (question): So he ran the biggest project there, and still didn't make the big calls?
+CH11 (tension, relaunch): Not there. That's how this company starts.
 
 ## S05 · They walk out
 ### B05.01 · The party (Franco's scene FS2)
@@ -269,9 +281,11 @@ NARRATOR (tension): Why they left depends on who tells it [F065] [F104].
 > intent: the viewer hears the founders' version in his words
 > recon: yes
 > hook: no
-> show: card "Reconstruction — from Dario Amodei, Fortune (2023)" [F065]
+> show: card "Reconstruction — from Dario Amodei, Fortune (2023)" [F065] [F066]
 
-NARRATOR (calm): Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler [F065]:
+NARRATOR (calm): Dario told Fortune the group shared beliefs. The first was about scale [F066]:
+CH20 (calm): One was the idea that if you pour more compute into these models, they'll get better and better and that there's almost no end to this [F066].
+NARRATOR (calm): The other was safety. And then, something simpler [F065]:
 CH20 (calm): We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind [F065].
 
 ### B05.04 · The Journal's account
@@ -321,7 +335,7 @@ NARRATOR (question, relaunch): A lab with no product, and a plan to be careful. 
 
 ## S06 · Rules written down
 ### B06.01 · The paper
-> where: a desk with a printed research paper, pages turning
+> where: a small office, 2022: two fictional researchers draw the loop on a whiteboard; the printed paper on the desk
 > who: NARRATOR
 > intent: the viewer understands the method in one picture
 > recon: no
@@ -338,7 +352,7 @@ NARRATOR (calm): The model writes an answer, critiques it against those rules, r
 NARRATOR (irony): Not quite learning from its mistakes. More like marking its own homework with the rulebook open [F110].
 
 ### B06.02 · Claude
-> where: a launch page on a laptop, three partner names on sticky notes
+> where: the office on launch day: people gathered round a laptop with the launch page, three partner names on sticky notes
 > who: NARRATOR
 > intent: the viewer sees the product arrive, from nothing
 > recon: no
@@ -360,15 +374,25 @@ NARRATOR (irony): Revenue until then: zero [F021].
 > show: investor card "FTX" stamped "estate sale, 2024" [F058]; investor card "Amazon · convertible notes, 2023" [F053]
 
 NARRATOR (calm): Among its backers was FTX, the crypto exchange [F058]. After FTX went bankrupt, the FTX estate agreed to sell most of that stake [F058].
-NARRATOR (calm): In 2023, Amazon lent the company money through convertible notes [F053].
-NARRATOR (calm): A convertible note is a loan that can turn into shares later, instead of being paid back in cash [F150].
-NARRATOR (irony): Keep that in mind. Those loans come back at the end of this story.
 NARRATOR (calm): And by its own account, the company has lost money every year since it was founded [F153].
+NARRATOR (calm): In 2023, Amazon lent the company money through convertible notes [F053].
+
+### B06.04 · A loan that turns into shares
+> where: the illustrated IPO desk at night, Lamp
+> who: NARRATOR, CH11, CH03
+> intent: the viewer understands the convertible note from two people, and is told to remember it
+> recon: yes
+> hook: no
+> show: card "Illustration — fictional banker and investor"
+
+CH03 (question): A loan they never pay back in cash?
+CH11 (calm): It can turn into shares instead. The lender becomes an owner [F150].
+CH11 (tension): Keep that in mind. It comes back at the end.
 NARRATOR (tension, relaunch): The method was ready. But would anyone pay for a careful model?
 
 ## S07 · Three sizes
 ### B07.01 · The first dollars
-> where: the revenue counter on the file, a few bills under a lamp
+> where: the office: the first invoices come off a printer, a revenue counter on the wall
 > who: NARRATOR
 > intent: the viewer sees the first real money
 > recon: no
@@ -377,17 +401,20 @@ NARRATOR (tension, relaunch): The method was ready. But would anyone pay for a c
 NARRATOR (calm): The first year brought in {{$41 million}} [F022].
 
 ### B07.02 · Haiku, Sonnet, Opus
-> where: three paper cut-outs of increasing size on the table
-> who: NARRATOR
-> intent: the viewer understands the three sizes at a glance
-> recon: no
+> where: a small office of a fictional company (the same as FS4), morning; the boss and her developer at one screen
+> who: NARRATOR, CH44, CH02
+> intent: the viewer understands the three sizes through a customer choosing
+> recon: yes
 > hook: no
+> show: card "Illustration — fictional people"
 > show: card "March 2024" [F113]
 > show: three cut-outs labelled Haiku, Sonnet, Opus, with arrows "faster, cheaper" and "more capable" [F113] [F114]
 > show: today, four classes: Mythos, Opus, Sonnet, Haiku [F116]
 
 NARRATOR (calm): In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable [F113].
-NARRATOR (calm): Three models, one family [F113]. The smallest is the fastest. The biggest is the most capable [F113].
+CH44 (question): Three of them? Which one am I paying for?
+CH02 (calm): The small one is fast and cheap. The big one is the clever one.
+CH44 (calm): Then the small one for the customers, the big one for the contracts.
 NARRATOR (calm): Customers could pick their balance of intelligence, speed and cost [F114].
 NARRATOR (calm): By the company's account, that launch widened who could buy it, and adoption followed [F115].
 NARRATOR (reveal): Revenue in 2024: {{$386 million}} [F023].
@@ -395,17 +422,20 @@ NARRATOR (tension, relaunch): But so far, Claude mostly talked. Could it do the 
 
 ## S08 · Hands on the computer
 ### B08.01 · Computer use
-> where: a computer screen; a cursor moves on its own
-> who: NARRATOR
-> intent: the viewer sees the step from talking to doing
-> recon: no
+> where: the same small office; on the boss's screen a cursor moves on its own
+> who: NARRATOR, CH44, CH02
+> intent: the viewer sees the step from talking to doing, and the doubt that comes with it
+> recon: yes
 > hook: no
+> show: card "Illustration — fictional people"
 > show: card "October 2024 · public beta" [F117]
 > show: the cursor clicks, a form fills itself, a label "still experimental" [F117] [F118]
 
 NARRATOR (calm): In October 2024, Anthropic put a new skill in public beta: computer use [F117].
-NARRATOR (calm): It could use a computer: look at a screen, move a cursor, click and type [F117].
-NARRATOR (irony): The company itself called it still experimental [F118].
+CH44 (question): Who's moving my mouse?
+CH02 (calm): It is. It reads the screen, clicks and types, like we do [F117].
+CH44 (tension): And if it clicks the wrong thing?
+CH02 (irony): They call it experimental. So we watch it [F118].
 NARRATOR (calm): Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own [F119].
 NARRATOR (tension, relaunch): And inside the company, one engineer was already letting it type in his terminal [F120] [F122].
 
@@ -413,18 +443,21 @@ NARRATOR (tension, relaunch): And inside the company, one engineer was already l
 ### B09.01 · Boris
 > where: an engineer's desk, a terminal window, headphones on the desk
 > who: NARRATOR, CH22
-> intent: the viewer meets the builder through his own words, read by the narrator
+> intent: the viewer meets the builder through his own words, in his own (never imitated) voice (Franco, N0175)
 > recon: yes
 > hook: no
 > show: caption card "Boris Cherny, engineer at Anthropic" [F120]
-> show: CH22 silent at his desk; his quotes appear as typed lines in the terminal [F121] [F122] [F123]
+> show: card "Reconstruction — from Boris Cherny, Latent Space" [F121] [F122] [F123]
+> show: CH22 at his desk, speaking his own words; the terminal reacts to the music, then types code [F121] [F122]
 > show: an internal chart line going straight up [F123]
 > show: file card "the first team: Boris, Sid, Ben" (F123 and F124 merged into one card, plan S09) [F124]
 
 NARRATOR (calm): His name is Boris Cherny. He says Claude Code had no master plan [F120].
-NARRATOR (irony): His first terminal tool did something odd. In his words, it would "look at what music I was listening to and react to that" [F121].
-NARRATOR (calm): Then, he says, "I gave it access to the terminal and the ability to code" [F122].
-NARRATOR (reveal): Colleagues started using it. He remembers the chart of internal users: "it was vertical, like, for days" [F123].
+NARRATOR (irony): His first terminal tool did something odd [F121]:
+CH22 (irony): I was using it to, like, look at what music I was listening to and react to that [F121].
+CH22 (calm): And then at some point, I gave it access to the terminal and the ability to code [F122].
+NARRATOR (reveal): Colleagues started using it. He watched the chart of internal users [F123]:
+CH22 (reveal): I was just watching it, and it was vertical, like, for days [F123].
 NARRATOR (calm): A small team formed around it, and the side project became a core tool inside the company [F124] [F125].
 
 ### B09.02 · The stubborn bug
@@ -455,36 +488,38 @@ CH02 (irony): Now I have to check the test.
 CH43 (reveal): Wait… I made that?
 
 ### B09.04 · The launch and the survey
-> where: the file, a launch card, then a survey chart drawn by hand
-> who: NARRATOR
+> where: an open-plan office of developers, Claude Code in many terminals; a cut to the IPO desk for the run-rate exchange
+> who: NARRATOR, CH11, CH03
 > intent: the viewer sees a side project become a business
-> recon: no
+> recon: yes
+> show: card "Illustration — fictional banker and investor" on the desk cut
 > hook: no
 > show: card "February 2025 · research preview" then "May 2025 · launch" [F037] [F038]
 > show: on screen only: 47% in the US; 18% in January 2026 [F128]
 
 NARRATOR (calm): In February 2025, Anthropic opened Claude Code as a research preview [F037]. The full launch came in May [F038].
 NARRATOR (calm): By September, the company said, Claude Code was already generating over {{$500 million}} in run-rate revenue [F038].
-NARRATOR (calm): Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year [F148].
-NARRATOR (irony): It's a speed, not money already in the bank.
+CH03 (question): Run-rate. Is that money in the bank?
+CH11 (calm): No. It's the company's own measure: a recent stretch of sales, scaled up to a year [F148].
+CH03 (irony): So it's a speed. Not savings.
 NARRATOR (calm): In mid-2026, JetBrains surveyed about fifteen thousand developers [F128]. JetBrains sells its own AI coding tools [F128].
 NARRATOR (reveal): Around {{39 percent}} of professional developers said they used Claude Code at work [F128].
 NARRATOR (tension, relaunch): Developers took it up. Then the money came running.
 
 ## S10 · The money follows
 ### B10.01 · The rounds
-> where: the file; three funding-round cards pinned one above the other, each higher
-> who: NARRATOR
+> where: the IPO desk at night, then a glass meeting room where a round is signed, three times, each time with more people at the table
+> who: NARRATOR, CH11, CH03, CH31
 > intent: the viewer sees the price of the company climb in steps
-> recon: no
+> recon: yes
 > hook: no
+> show: card "Illustration — fictional banker and investor"
 > show: the three round cards with their dates and valuations, the stamped amount in the corner [F040] [F042] [F044]
 
 NARRATOR (calm): In 2025, revenue reached {{$4.6 billion}} [F024].
 NARRATOR (calm): And private investors kept paying a higher price for the company [F040].
-NARRATOR (calm): Here is how a funding round works [F149].
-NARRATOR (calm): Investors put money into the company and get shares in return [F149].
-NARRATOR (calm): The price they agree on puts a value on the whole company, new money included. That is its valuation [F149].
+CH03 (question): Explain it to me. How does a funding round work?
+CH11 (calm): Investors put money in and get shares back. The price they agree on sets a value on the whole company. That's the valuation [F149].
 NARRATOR (calm): Each new round set a higher price than the last [F040] [F042] [F044].
 NARRATOR (calm): September 2025: valued at $183 billion [F040].
 NARRATOR (calm): February 2026: $380 billion [F042].
@@ -497,11 +532,11 @@ NARRATOR (reveal): May 2026: {{$965 billion}} [F044].
 > recon: yes
 > hook: no
 > show: card "Illustration — fictional banker and investor"
-> show: close-up on the investor at "That's a queue"
+> show: close-up on the investor at "a line at the door"
 
-CH03 (question): Explain it to me. Why would anyone pay that much for a company that was sitting in a park not long ago?
+CH03 (question): So why pay that much for a company that was sitting in a park not long ago?
 CH11 (calm): Because at every round, somebody paid more than the last one.
-CH03 (irony): That's not a reason. That's a queue.
+CH03 (irony): That's not a reason. That's a line at the door.
 CH11 (tension): Then look at who's using it. And who's scared of it.
 
 ### B10.03 · The robot team (Franco's scene FS4)
@@ -517,7 +552,7 @@ CH11 (tension): Then look at who's using it. And who's scared of it.
 CH44 (question): Right. Who's on the invoices today?
 
 ### B10.04 · The selloff
-> where: a wall of stock tickers turning red
+> where: a trading floor, screens turning red, fictional traders
 > who: NARRATOR
 > intent: the viewer sees that the market was scared of what Claude could replace
 > recon: no
@@ -548,15 +583,15 @@ NARRATOR (tension): "America's warfighters will never be held hostage by the ide
 NARRATOR (calm): He also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all [F143].
 
 ### B11.02 · Two courts
-> where: two court rulings side by side on a grey table
+> where: a federal courtroom in San Francisco, then a courtroom in Washington (generic, no judge's face); the two rulings side by side
 > who: NARRATOR
 > intent: the viewer sees that the courts disagree
 > recon: no
 > hook: no
-> show: the district court ruling and the appeals court opinion, side by side, each quoted; the majority's line: "these restrictions have stopped Claude from performing tasks requested by government users" [F076] [F077]
+> show: the district ruling as reported by the AP (card credit "Associated Press, on the N.D. Cal. ruling") and the appeals court opinion, side by side; the majority's line: "these restrictions have stopped Claude from performing tasks requested by government users" [F076] [F077]
 
 NARRATOR (tension, relaunch): Anthropic went to court [F075].
-NARRATOR (reveal): Judge Rita Lin found the measures were meant to make a public example of Anthropic [F076].
+NARRATOR (reveal): The Associated Press reported the ruling: Judge Rita Lin found the measures were meant to make a public example of Anthropic [F076].
 NARRATOR (reveal): For what she called its "arrogance" in criticising the government [F076].
 NARRATOR (tension): But an appeals court in Washington, two judges to one, upheld one of the two designations as proper [F077] [F082].
 
@@ -584,15 +619,17 @@ NARRATOR (question, relaunch): One court said punished. Another upheld one desig
 
 ## S12 · The bell, the loss and the bubble
 ### B12.01 · The price
-> where: the illustrated IPO desk, Lamp; then the bright big board
-> who: NARRATOR
+> where: the illustrated IPO desk, Lamp, the night before the listing; then the bright big board
+> who: NARRATOR, CH11, CH03
 > intent: the viewer sees the deal get bigger than planned
-> recon: no
+> recon: yes
+> show: card "Illustration — fictional banker and investor"
 > hook: no
 > show: on screen only: 980 million shares; first plan 825 million at $70–78 [F002] [F014]
 > show: the stamped amount: $81.34 billion [F003]
 
-NARRATOR (calm): An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange [F147].
+CH03 (question): Remind me what happens tomorrow.
+CH11 (calm): The company sells its shares to the public for the first time. After that, anyone can buy and sell them [F147].
 NARRATOR (calm): The first plan was raised: more shares, at a higher price, {{$83}} a share [F014] [F001].
 NARRATOR (reveal): The base deal sold {{$81.3 billion}} of stock [F003].
 NARRATOR (calm): The banks also had the right to sell extra shares on top. They used that right in full [F152] [F004].
@@ -626,14 +663,13 @@ CH03 (tension): Hold on. They lost that much? In a few months?
 CH11 (calm): Read the note under it.
 NARRATOR (reveal): Of that loss, {{$94.3 billion}} is an accounting charge [F145].
 NARRATOR (question, relaunch): Remember the loans that can turn into shares? The company had several such instruments, not only Amazon's notes [F145].
-NARRATOR (calm): As the company's value rose, those shares became worth more [F030].
-NARRATOR (calm): So the notes were marked up. On paper, that counts as a loss. No cash went out for it [F030].
+CH11 (calm): As the company's value rose, the notes became worth more. On paper, that counts as a loss. No cash went out [F030].
 CH11 (irony): The more they're worth, the more they lose.
 CH03 (question): And the cash?
 CH11 (calm): For now, the business brings in more cash than it uses. For now.
 
 ### B12.04 · After the bell
-> where: a stock line drawn by hand on the file
+> where: the trading floor in the days after the listing; the stock line drawn on a screen
 > who: NARRATOR
 > intent: the viewer sees the price wobble, then fly, and hears the warning
 > recon: no
@@ -644,7 +680,7 @@ NARRATOR (tension): Then the stock fell below its IPO price. Within a week, it t
 NARRATOR (reveal): By early December, it was setting records above $120 [F136].
 NARRATOR (calm): Gary Gensler, former head of the SEC, told CNN: "It's already a bubble" [F139].
 NARRATOR (calm): And the prospectus itself warns that even small drops in model performance could make customers switch to competitors [F141].
-NARRATOR (question, relaunch): So who paid the {{$81 billion}} [F003], and what did they get?
+NARRATOR (question, relaunch): So: how did they raise {{$81 billion}} [F003]? Why so fast? And who is behind it?
 
 ## S13 · The answer, and the bill
 ### B13.01 · How
@@ -653,7 +689,7 @@ NARRATOR (question, relaunch): So who paid the {{$81 billion}} [F003], and what 
 > intent: the viewer gets the first answer, plainly
 > recon: no
 > hook: no
-> show: the three questions of the hook come back, one by one, each ticked as it is answered [F003]
+> show: the three questions of the central question (N0083) come back, worded as at the end of S12, each ticked as it is answered [F003]
 
 NARRATOR (calm): How did they raise it? In the base deal, public investors bought 980 million shares at the IPO price [F002] [F001].
 NARRATOR (calm): Most of the money was new shares from the company. A small part came from existing shareholders who sold [F003].

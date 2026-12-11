@@ -12,6 +12,7 @@
     "speech": "quotes_only",
     "quote_facts": [
      "F065",
+     "F066",
      "F086",
      "F093",
      "F094",
@@ -30,7 +31,7 @@
      "S02 FS1 at school, writes an equation, silent (Franco's scene, illustration) [F087]",
      "S05 FS2 at an office party, glass untouched, silent (Franco's scene, illustration)"
     ],
-    "lines": 7,
+    "lines": 8,
     "tones_used": [
      "calm",
      "reveal"
@@ -138,23 +139,39 @@
    "id": "CH22",
    "label": "Boris Cherny",
    "story": {
-    "archetype": "engineer at Anthropic who started Claude Code (real person), new for 002, silent; his own words are read by the narrator as quotes (F120-F123), never spoken by him on screen",
+    "archetype": "engineer at Anthropic who started Claude Code (real person), new for 002; speaks only his own documented words (F121-F123, Latent Space), with a Reconstruction card (D-48 c); voice added by Franco at G2 (N0175)",
     "temperament": "as documented only (D-48)",
     "real_person": true,
     "tier": "tertiary",
-    "speech": "none",
+    "speech": "quotes_only",
     "identified_by": "caption card (name, role); light resemblance from public, era-correct traits (D-50), no caricature",
     "silent_scenes": [
      "S09 experimenting with the model through the public API [F120]",
-     "S09 the terminal tool that reacted to the music he was listening to [F121]",
      "S09 the first Claude Code team: Boris, Sid and Ben [F124]",
      "S01 hook: drawn interview still, silent, no lip movement, caption card (hook v4 change 3) [F120]"
     ],
-    "lines": 0
+    "lines": 3,
+    "quote_facts": [
+     "F121",
+     "F122",
+     "F123"
+    ]
    },
    "voice": {
-    "brief": "no voice: never speaks in this video (speech none); his quotes are read by the narrator",
-    "status": "not_needed"
+    "brief": "male, 30-35, light South African English accent, bright mid-tenor, quick and friendly, curious, a little amused at his own story; conversational, small 'like' fillers kept as written. Deliberately NOT Boris Cherny's voice: he speaks American English; ours is South African, never a soundalike (D-48, bible §9.7). Voice Design prompt (plan B): A man in his early thirties with a light South African English accent, bright mid-tenor voice, quick, friendly and curious, conversational podcast tone, studio quality.",
+    "elevenlabs_search": [
+     "Language: English",
+     "Accent: South African",
+     "Gender: Male",
+     "Age: Young",
+     "Category: Conversational",
+     "friendly",
+     "curious"
+    ],
+    "sample": "cast/CH22_sample.mp3",
+    "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
+    "status": "proposed",
+    "fallback": "ElevenLabs direct, same voice, within the paid quota"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH22); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",

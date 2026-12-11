@@ -1795,9 +1795,10 @@
   "problem": "'That's a queue.' is heard as 'That's a cue.' on every take (Whisper writes 'cue' on seeds 1235 and 1236); the voice says the word right, the two words sound the same.",
   "effect": "Without the bubble a listener may hear 'cue' (a signal), not 'queue' (people lining up to pay), and lose the joke.",
   "suspected_cause": "Homophone in the script, not a voice fault (same case as 001 N0061 'won/one').",
-  "status": "open",
-  "resolution": null,
-  "evidence": "final takes s1235/s1236 checks.json (Drive audio/lines/takes/); the bubble writes 'queue' (D-54), close-up at the line (script show)."
+  "status": "closed",
+  "resolution": "Applied in script v15 (Franco OK, N0175): CH03 says 'That's not a reason. That's a line at the door.' (no homophone).",
+  "evidence": "02_story/script.md v15",
+  "closed_by": "A2"
  },
  {
   "id": "N0156",
@@ -1809,7 +1810,10 @@
   "problem": "The central question is put to the viewer in three different forms. The hook shows two questions on black at 0:13–0:18 ('How did they raise $81 billion?', 'And who is behind it?'). At 11:06 a new card and line ask 'who paid the $81 billion, and what did they get?'. At 11:15 a three-question card adds 'Why so fast?', which was never on screen in the hook, only implied by the 0:10 line. Nothing in S13 is ticked against 'who paid' or 'what did they get'.",
   "effect": "At 11:10, one minute before the end, the viewer meets a question they were not asked to follow. The checklist at 11:21 does not match what they just heard, so they cannot tell whether the video answered its own question. The payoff reads as a recap of cards rather than an answer.",
   "suspected_cause": "The central question is reworded at each pass (hook, S12 closing line, S13 card) instead of being one fixed wording, and the S12 closing line reintroduces 'who paid' framing that the hook never set up.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "Applied in script v15 (Franco OK, N0175): the S12 closing line is Franco's N0083 wording 'So: how did they raise $81 billion? Why so fast? And who is behind it?'; S13 ticks the same three questions.",
+  "evidence": "02_story/script.md v15"
  },
  {
   "id": "N0157",
@@ -1821,7 +1825,10 @@
   "problem": "The hook stakes everything on money ($81 billion, the IPO floor, 'how did they raise'). It is followed by about 2 min 10 s of biography: parents as silhouettes, school, father's death, postdoc, Google, OpenAI. Neither words nor picture return to the IPO or the money until 7:01, apart from the small chapter card at 0:24. The opening of S02 (0:24–0:41) is 17 s of two static silhouettes and an empty table.",
   "effect": "A viewer who clicked for the IPO story is not told why a 1983 childhood answers 'how did they raise $81 billion'. Drop-off is likely between 0:30 and 1:30, before the first real turn ('his life changed', 0:58) lands.",
   "suspected_cause": "The bridge from 'who is behind it?' to the biography stays implicit. The first section's stake is personal while the hook's stake is financial, and the opening shot of S02 has no action to carry the voice.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "Applied in script v15 (Franco OK, N0175): S02 opens with 'Anthropic's future chief executive, Dario Amodei, was born there…' (F078) and the IPO-desk cutaway B04.04 at ≈ 2:30 brings the money back during the biography.",
+  "evidence": "02_story/script.md v15"
  },
  {
   "id": "N0158",
@@ -2009,7 +2016,10 @@
   "problem": "The on-screen card quotes, in double quotation marks, \"a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government\" and attributes it to \"N.D. Cal. ruling (F076)\". F076's only source is SRC11, the Associated Press via PBS NewsHour, which writes that the measures 'were based on a desire to make a public example…'. The single quotation marks around 'arrogance' show that AP quotes the judge for that one word only. Nobody read the ruling itself, so the rest of the sentence may be AP's paraphrase.",
   "effect": "Words are put in a federal judge's mouth and credited to a court document that was never checked. This is a misattributed quote in the most sensitive dispute of the video (the government and the courts). The D.C. Circuit card next to it is a direct quote (F077), so the two read as equivalent.",
   "suspected_cause": "The card copies F076's quote field and labels it with the court, not with the publisher that was read.",
-  "status": "open"
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "Applied in script v15 (Franco OK, N0175): the line credits the Associated Press report of the ruling; the card is credited to the AP report, quote marks only around 'arrogance' (A3 applies the card).",
+  "evidence": "02_story/script.md v15"
  },
  {
   "id": "N0171",
@@ -2064,5 +2074,20 @@
   "effect": "Too many pages on the file; the viewer rarely sees the place where things happen.",
   "suspected_cause": "Direction S05–S13 used the desk set for most figures and documents (block C s3).",
   "status": "open"
+ },
+ {
+  "id": "N0175",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/script.md v15; cast CH22 voice",
+  "severity": "minor",
+  "problem": "Franco (2026-12-11, chat), on views/G2b_script_proposal.md: 'ok for v15, use a voice for Boris' (his text as written).",
+  "effect": "Script v15 adopted as proposed (dialogue played by CH03/CH11 at the IPO desk and CH44/CH02 at the customer's office, Dario's F066 in his voice, places instead of pages, N0155/N0156/N0157/N0170 applied). Boris Cherny (CH22) speaks his own three quotes F121-F123 in B09.01 with a Reconstruction card (D-48 c), in a distinct, never-imitating voice: CH22 voice brief written, sample needed from Franco. Dialogue becomes 27.1 % of words (S2 lint over 25 %); D-19 counts running time: measured by time after the voice (v2: 12.8 % of words = 10.6 % of time), cut a played line only if over 25 % of time.",
+  "suspected_cause": "Answer to the v15 proposal (block C session 6).",
+  "status": "closed",
+  "closed_by": "A2",
+  "resolution": "script.md v15 locked (wd-validate convert --version 15 --locked); cast.json CH20 +F066, CH22 quotes_only F121-F123, voice proposed",
+  "evidence": "02_story/script.md v15; 03_cast/cast.json; 03_cast/voice_briefs.md"
  }
 ]
