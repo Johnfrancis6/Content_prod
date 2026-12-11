@@ -1,6 +1,22 @@
-# HANDOVER · 002-anthropic · block C session 5: A3 fixes done, animatic v2 on Drive, G2 pending (Franco) · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 5: G2 rejected by Franco (more dialogue, fewer pages); rework next · 2026-12-11
 
 
+
+## UPDATE 2026-12-11, block C session 5, after Franco's G2 answer (overrides everything below)
+**Franco at G2 (rejected, no score):** "the narrator speak a lot and the is no ingouh dialogue. reduce the number of pages and illustrate at the place". Recorded: `validations.json` (G2 rejected), **N0173** (A2: more dialogue) and **N0174** (A3: fewer pages, show the place), state `block_C_running`.
+**Measured on v2:** dialogue = 67 s of 636 s of speech (**10.6 %**, 21 of 150 lines; D-49 aims ≈ 20 %); shots on pages (desk, prints, black card, whiteboard) = 467 s of 735 s (**64 %**).
+
+**Next session (block C session 6), in order:**
+1. Container as in s5 (npm ci, rclone v1.76.0, voice_002.wav, pip jsonschema; Qwen3-TTS setup of block C s1 for new lines).
+2. **A2, script v15 proposal (N0173)**: turn narrated beats into played scenes at their place, target dialogue ≥ 20 % of speech, running time 10–17 min (D-88). D-48/D-49: fictional characters speak freely (existing CH02, CH03, CH11, CH41, CH43, CH44, or new fictional ones with the cast voices); real people (Dario, Daniela, Boris) only say their own documented words (a fact with the quote), with the "Reconstruction — from <source>" card. Keep the hook (Franco's, D-84 Q4) and his picks (notes `franco_pick`). Write the diff (narration lines cut or moved → new scenes and lines, with facts) to `views/G2b_script_proposal.md`, and show it to Franco **before** any voice is generated (a stop: he OKs or edits). Fold in N0156/N0157/N0170 recommendations from `views/G2_review.md` and ask them again there.
+3. After his OK: script v15 (script.md/script.json, wd-validate), fact-check of new lines if they carry facts, voice for new/changed lines only (stage 07), new timing (blocks.json, voice json, reel json with `--final`).
+4. **A3 (N0174)**: re-direct with each block shown at its place (the `where` of the block), pages only where a document or a figure is the point; target pages ≤ 30 % of the running time; check_reel green; render v3; close N0173/N0174 with the measures; G2 again.
+
+**Open questions for Franco:** the script proposal (step 2), plus N0155, N0156, N0157, N0170 still unanswered.
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 6 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 5, after Franco's G2 answer)." Opened automatically (D-89): step 2 starts without Franco and stops at his OK.
+
+---
 ## UPDATE 2026-12-11, block C session 5 (overrides everything below)
 **Done (evidence):**
 - A3 fixes (commits 1213052 and the s5 G2 commit): scene-level `captions` (StoryReelV2 merges them with the block's) → name cards for Daniela (B05.02), Dario and Daniela (B05.05, B13.03), Boris (B13.03 own shot at his desk, `B13.03e`; no longer in the co-founder circle); CH30 flat dark silhouettes (Figure look `silhouette`, `cast/anthropic002.ts`); doc rows never reach the quote (`Sets002b.tsx` doc); headers in Inter; B02.03 recon on (Illustration card); B06.02 partners shot framed on the whole desk; 'each round higher than the last' on the rounds sheet; govcorridor board appears with the order. check_reel: 260 shots, motion 0 over, framing 0 fails, 21.2 shots/min.

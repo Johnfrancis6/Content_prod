@@ -21,5 +21,23 @@
     "note": "Franco's G1 score; no sentence given"
    }
   ]
+ },
+ {
+  "gate": "G2",
+  "date": "2026-12-11",
+  "verdict": "rejected",
+  "versions": {
+   "script": 14,
+   "facts": 6,
+   "storyreel": 2
+  },
+  "franco_notes": [
+   "the narrator speak a lot and the is no ingouh dialogue. reduce the number of pages and illustrate at the place (no score, no sentence, no minutes given)"
+  ],
+  "notes_decided": [
+   "N0173",
+   "N0174"
+  ],
+  "scores": []
  }
 ]
