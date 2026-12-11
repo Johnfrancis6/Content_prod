@@ -3498,5 +3498,19 @@
   "drive_id": "1n0dJjgl9WCNQbf0VJfakE9DIQqWw8PvT",
   "added": "2026-12-11",
   "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
+ },
+ {
+  "path": "storyreel/v3/story_reel_v3.mp4",
+  "sha256": "047f5a51e0fc65f8f5aab2ac4437927c1d84f51e5d34f023f924ce6a8babee7f",
+  "drive_id": "1LgqRlRIsEJ0_H72lyj0n-Dqb0zMotlj0",
+  "added": "2026-12-11",
+  "by": "A3 (block C s8, animatic v3 540p, final voice v15, re-direction N0174)"
+ },
+ {
+  "path": "storyreel/v3/board.html",
+  "sha256": "28ed2dc13e9708c38bc3f49bb6e78474871c27717565dc570a86770dd2c5a9e1",
+  "drive_id": "10-8g_FQnS3u1wy_re6-3QjY4hXW3zDH6",
+  "added": "2026-12-11",
+  "by": "A3 (block C s8, board v3, one still per block)"
  }
 ]

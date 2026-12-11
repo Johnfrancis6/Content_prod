@@ -1,26 +1,26 @@
 {
  "video": "002-anthropic",
- "version": 2,
- "script_version": 14,
+ "version": 3,
+ "script_version": 15,
  "look": "A",
  "timing": "measured (final voice, 04_audio/blocks.json)",
  "render": {
-  "file": "storyreel/v2/story_reel_v2.mp4",
+  "file": "storyreel/v3/story_reel_v3.mp4",
   "width": 960,
   "height": 540,
   "fps": 30,
-  "seconds": 735.427,
+  "seconds": 758.067,
   "date": "2026-12-11",
-  "size_bytes": 47579697,
-  "render_s": 900.0
+  "size_bytes": 55575418,
+  "render_s": 2900.0
  },
- "board": "storyreel/v2/board.html",
+ "board": "storyreel/v3/board.html",
  "blocks": [
   {
    "id": "B01.01",
    "from_s": 0.0,
    "to_s": 4.0,
-   "still": "storyreel/v2/stills/B01.01.png",
+   "still": "storyreel/v3/stills/B01.01.png",
    "set": "hook",
    "sensitive": [
     "F001",
@@ -31,14 +31,14 @@
    "id": "B01.02",
    "from_s": 4.0,
    "to_s": 5.5,
-   "still": "storyreel/v2/stills/B01.02.png",
+   "still": "storyreel/v3/stills/B01.02.png",
    "set": "hook"
   },
   {
    "id": "B01.03",
    "from_s": 5.5,
    "to_s": 9.533,
-   "still": "storyreel/v2/stills/B01.03.png",
+   "still": "storyreel/v3/stills/B01.03.png",
    "set": "hook",
    "sensitive": [
     "F010",
@@ -51,14 +51,14 @@
    "id": "B01.04",
    "from_s": 9.533,
    "to_s": 13.4,
-   "still": "storyreel/v2/stills/B01.04.png",
+   "still": "storyreel/v3/stills/B01.04.png",
    "set": "hook"
   },
   {
    "id": "B01.05",
    "from_s": 13.4,
    "to_s": 18.0,
-   "still": "storyreel/v2/stills/B01.05.png",
+   "still": "storyreel/v3/stills/B01.05.png",
    "set": "hook",
    "sensitive": [
     "F003"
@@ -68,45 +68,46 @@
    "id": "B01.06",
    "from_s": 18.0,
    "to_s": 19.5,
-   "still": "storyreel/v2/stills/B01.06.png",
+   "still": "storyreel/v3/stills/B01.06.png",
    "set": "hook"
   },
   {
    "id": "B01.07",
    "from_s": 19.5,
    "to_s": 24.267,
-   "still": "storyreel/v2/stills/B01.07.png",
+   "still": "storyreel/v3/stills/B01.07.png",
    "set": "hook"
   },
   {
    "id": "B02.01",
    "from_s": 24.267,
-   "to_s": 41.067,
-   "still": "storyreel/v2/stills/B02.01.png",
+   "to_s": 43.6,
+   "still": "storyreel/v3/stills/B02.01.png",
    "set": "workshop",
    "sensitive": [
-    "F003"
+    "F003",
+    "F078"
    ]
   },
   {
    "id": "B02.02",
-   "from_s": 41.067,
-   "to_s": 45.133,
-   "still": "storyreel/v2/stills/B02.02.png",
+   "from_s": 43.6,
+   "to_s": 47.633,
+   "still": "storyreel/v3/stills/B02.02.png",
    "set": "workshop"
   },
   {
    "id": "B02.03",
-   "from_s": 45.133,
-   "to_s": 49.167,
-   "still": "storyreel/v2/stills/B02.03.png",
+   "from_s": 47.633,
+   "to_s": 51.667,
+   "still": "storyreel/v3/stills/B02.03.png",
    "set": "room"
   },
   {
    "id": "B02.04",
-   "from_s": 49.167,
-   "to_s": 61.5,
-   "still": "storyreel/v2/stills/B02.04.png",
+   "from_s": 51.667,
+   "to_s": 64.033,
+   "still": "storyreel/v3/stills/B02.04.png",
    "set": "workshop",
    "sensitive": [
     "F090"
@@ -114,9 +115,9 @@
   },
   {
    "id": "B03.01",
-   "from_s": 61.5,
-   "to_s": 76.567,
-   "still": "storyreel/v2/stills/B03.01.png",
+   "from_s": 64.033,
+   "to_s": 79.067,
+   "still": "storyreel/v3/stills/B03.01.png",
    "set": "room",
    "sensitive": [
     "F090",
@@ -125,9 +126,9 @@
   },
   {
    "id": "B03.02",
-   "from_s": 76.567,
-   "to_s": 83.867,
-   "still": "storyreel/v2/stills/B03.02.png",
+   "from_s": 79.067,
+   "to_s": 86.4,
+   "still": "storyreel/v3/stills/B03.02.png",
    "set": "workshop",
    "sensitive": [
     "F093",
@@ -136,23 +137,23 @@
   },
   {
    "id": "B03.03",
-   "from_s": 83.867,
-   "to_s": 87.867,
-   "still": "storyreel/v2/stills/B03.03.png",
+   "from_s": 86.4,
+   "to_s": 90.4,
+   "still": "storyreel/v3/stills/B03.03.png",
    "set": "workshop"
   },
   {
    "id": "B03.04",
-   "from_s": 87.867,
-   "to_s": 101.733,
-   "still": "storyreel/v2/stills/B03.04.png",
+   "from_s": 90.4,
+   "to_s": 104.233,
+   "still": "storyreel/v3/stills/B03.04.png",
    "set": "workshop"
   },
   {
    "id": "B04.01",
-   "from_s": 101.733,
-   "to_s": 122.8,
-   "still": "storyreel/v2/stills/B04.01.png",
+   "from_s": 104.233,
+   "to_s": 125.3,
+   "still": "storyreel/v3/stills/B04.01.png",
    "set": "room",
    "sensitive": [
     "F097"
@@ -160,9 +161,9 @@
   },
   {
    "id": "B04.02",
-   "from_s": 122.8,
-   "to_s": 137.0,
-   "still": "storyreel/v2/stills/B04.02.png",
+   "from_s": 125.3,
+   "to_s": 139.533,
+   "still": "storyreel/v3/stills/B04.02.png",
    "set": "room",
    "sensitive": [
     "F100"
@@ -170,26 +171,30 @@
   },
   {
    "id": "B04.03",
-   "from_s": 137.0,
-   "to_s": 150.8,
-   "still": "storyreel/v2/stills/B04.03.png",
-   "set": "workshop",
-   "sensitive": [
-    "F097"
-   ]
+   "from_s": 139.533,
+   "to_s": 147.0,
+   "still": "storyreel/v3/stills/B04.03.png",
+   "set": "room"
+  },
+  {
+   "id": "B04.04",
+   "from_s": 147.0,
+   "to_s": 154.9,
+   "still": "storyreel/v3/stills/B04.04.png",
+   "set": "workshop"
   },
   {
    "id": "B05.01",
-   "from_s": 150.8,
-   "to_s": 154.3,
-   "still": "storyreel/v2/stills/B05.01.png",
+   "from_s": 154.9,
+   "to_s": 158.367,
+   "still": "storyreel/v3/stills/B05.01.png",
    "set": "room"
   },
   {
    "id": "B05.02",
-   "from_s": 154.3,
-   "to_s": 165.967,
-   "still": "storyreel/v2/stills/B05.02.png",
+   "from_s": 158.367,
+   "to_s": 170.033,
+   "still": "storyreel/v3/stills/B05.02.png",
    "set": "room",
    "sensitive": [
     "F104"
@@ -197,16 +202,16 @@
   },
   {
    "id": "B05.03",
-   "from_s": 165.967,
-   "to_s": 180.167,
-   "still": "storyreel/v2/stills/B05.03.png",
+   "from_s": 170.033,
+   "to_s": 192.867,
+   "still": "storyreel/v3/stills/B05.03.png",
    "set": "room"
   },
   {
    "id": "B05.04",
-   "from_s": 180.167,
-   "to_s": 186.0,
-   "still": "storyreel/v2/stills/B05.04.png",
+   "from_s": 192.867,
+   "to_s": 198.7,
+   "still": "storyreel/v3/stills/B05.04.png",
    "set": "workshop",
    "sensitive": [
     "F104"
@@ -214,16 +219,16 @@
   },
   {
    "id": "B05.05",
-   "from_s": 186.0,
-   "to_s": 214.0,
-   "still": "storyreel/v2/stills/B05.05.png",
+   "from_s": 198.7,
+   "to_s": 226.7,
+   "still": "storyreel/v3/stills/B05.05.png",
    "set": "workshop"
   },
   {
    "id": "B05.06",
-   "from_s": 214.0,
-   "to_s": 216.0,
-   "still": "storyreel/v2/stills/B05.06.png",
+   "from_s": 226.7,
+   "to_s": 228.7,
+   "still": "storyreel/v3/stills/B05.06.png",
    "set": "workshop",
    "sensitive": [
     "F138"
@@ -231,33 +236,33 @@
   },
   {
    "id": "B05.07",
-   "from_s": 216.0,
-   "to_s": 220.0,
-   "still": "storyreel/v2/stills/B05.07.png",
+   "from_s": 228.7,
+   "to_s": 232.7,
+   "still": "storyreel/v3/stills/B05.07.png",
    "set": "workshop"
   },
   {
    "id": "B06.01",
-   "from_s": 220.0,
-   "to_s": 242.933,
-   "still": "storyreel/v2/stills/B06.01.png",
-   "set": "workshop"
+   "from_s": 232.7,
+   "to_s": 255.667,
+   "still": "storyreel/v3/stills/B06.01.png",
+   "set": "room"
   },
   {
    "id": "B06.02",
-   "from_s": 242.933,
-   "to_s": 254.567,
-   "still": "storyreel/v2/stills/B06.02.png",
-   "set": "workshop",
+   "from_s": 255.667,
+   "to_s": 267.267,
+   "still": "storyreel/v3/stills/B06.02.png",
+   "set": "room",
    "sensitive": [
     "F021"
    ]
   },
   {
    "id": "B06.03",
-   "from_s": 254.567,
-   "to_s": 285.4,
-   "still": "storyreel/v2/stills/B06.03.png",
+   "from_s": 267.267,
+   "to_s": 284.567,
+   "still": "storyreel/v3/stills/B06.03.png",
    "set": "room",
    "sensitive": [
     "F053",
@@ -266,10 +271,17 @@
    ]
   },
   {
+   "id": "B06.04",
+   "from_s": 284.567,
+   "to_s": 297.833,
+   "still": "storyreel/v3/stills/B06.04.png",
+   "set": "workshop"
+  },
+  {
    "id": "B07.01",
-   "from_s": 285.4,
-   "to_s": 288.533,
-   "still": "storyreel/v2/stills/B07.01.png",
+   "from_s": 297.833,
+   "to_s": 300.967,
+   "still": "storyreel/v3/stills/B07.01.png",
    "set": "counter",
    "sensitive": [
     "F022"
@@ -277,48 +289,48 @@
   },
   {
    "id": "B07.02",
-   "from_s": 288.533,
-   "to_s": 319.033,
-   "still": "storyreel/v2/stills/B07.02.png",
-   "set": "workshop",
+   "from_s": 300.967,
+   "to_s": 336.333,
+   "still": "storyreel/v3/stills/B07.02.png",
+   "set": "room",
    "sensitive": [
     "F023"
    ]
   },
   {
    "id": "B08.01",
-   "from_s": 319.033,
-   "to_s": 344.4,
-   "still": "storyreel/v2/stills/B08.01.png",
-   "set": "workshop"
+   "from_s": 336.333,
+   "to_s": 364.767,
+   "still": "storyreel/v3/stills/B08.01.png",
+   "set": "room"
   },
   {
    "id": "B09.01",
-   "from_s": 344.4,
-   "to_s": 373.0,
-   "still": "storyreel/v2/stills/B09.01.png",
+   "from_s": 364.767,
+   "to_s": 390.6,
+   "still": "storyreel/v3/stills/B09.01.png",
    "set": "workshop"
   },
   {
    "id": "B09.02",
-   "from_s": 373.0,
-   "to_s": 381.233,
-   "still": "storyreel/v2/stills/B09.02.png",
+   "from_s": 390.6,
+   "to_s": 398.833,
+   "still": "storyreel/v3/stills/B09.02.png",
    "set": "workshop"
   },
   {
    "id": "B09.03",
-   "from_s": 381.233,
-   "to_s": 383.0,
-   "still": "storyreel/v2/stills/B09.03.png",
+   "from_s": 398.833,
+   "to_s": 400.6,
+   "still": "storyreel/v3/stills/B09.03.png",
    "set": "bedroom"
   },
   {
    "id": "B09.04",
-   "from_s": 383.0,
-   "to_s": 420.967,
-   "still": "storyreel/v2/stills/B09.04.png",
-   "set": "workshop",
+   "from_s": 400.6,
+   "to_s": 441.133,
+   "still": "storyreel/v3/stills/B09.04.png",
+   "set": "room",
    "sensitive": [
     "F038",
     "F128",
@@ -327,10 +339,10 @@
   },
   {
    "id": "B10.01",
-   "from_s": 420.967,
-   "to_s": 457.233,
-   "still": "storyreel/v2/stills/B10.01.png",
-   "set": "workshop",
+   "from_s": 441.133,
+   "to_s": 477.5,
+   "still": "storyreel/v3/stills/B10.01.png",
+   "set": "room",
    "sensitive": [
     "F024",
     "F040",
@@ -340,23 +352,23 @@
   },
   {
    "id": "B10.02",
-   "from_s": 457.233,
-   "to_s": 473.633,
-   "still": "storyreel/v2/stills/B10.02.png",
+   "from_s": 477.5,
+   "to_s": 491.967,
+   "still": "storyreel/v3/stills/B10.02.png",
    "set": "workshop"
   },
   {
    "id": "B10.03",
-   "from_s": 473.633,
-   "to_s": 476.133,
-   "still": "storyreel/v2/stills/B10.03.png",
+   "from_s": 491.967,
+   "to_s": 494.467,
+   "still": "storyreel/v3/stills/B10.03.png",
    "set": "room"
   },
   {
    "id": "B10.04",
-   "from_s": 476.133,
-   "to_s": 500.0,
-   "still": "storyreel/v2/stills/B10.04.png",
+   "from_s": 494.467,
+   "to_s": 518.333,
+   "still": "storyreel/v3/stills/B10.04.png",
    "set": "workshop",
    "sensitive": [
     "F074",
@@ -366,9 +378,9 @@
   },
   {
    "id": "B11.01",
-   "from_s": 500.0,
-   "to_s": 534.767,
-   "still": "storyreel/v2/stills/B11.01.png",
+   "from_s": 518.333,
+   "to_s": 553.1,
+   "still": "storyreel/v3/stills/B11.01.png",
    "set": "room",
    "sensitive": [
     "F074",
@@ -378,9 +390,9 @@
   },
   {
    "id": "B11.02",
-   "from_s": 534.767,
-   "to_s": 551.033,
-   "still": "storyreel/v2/stills/B11.02.png",
+   "from_s": 553.1,
+   "to_s": 574.0,
+   "still": "storyreel/v3/stills/B11.02.png",
    "set": "workshop",
    "sensitive": [
     "F075",
@@ -391,16 +403,16 @@
   },
   {
    "id": "B11.03",
-   "from_s": 551.033,
-   "to_s": 554.033,
-   "still": "storyreel/v2/stills/B11.03.png",
+   "from_s": 574.0,
+   "to_s": 577.0,
+   "still": "storyreel/v3/stills/B11.03.png",
    "set": "workshop"
   },
   {
    "id": "B11.04",
-   "from_s": 554.033,
-   "to_s": 570.9,
-   "still": "storyreel/v2/stills/B11.04.png",
+   "from_s": 577.0,
+   "to_s": 593.867,
+   "still": "storyreel/v3/stills/B11.04.png",
    "set": "workshop",
    "sensitive": [
     "F081",
@@ -409,9 +421,9 @@
   },
   {
    "id": "B12.01",
-   "from_s": 570.9,
-   "to_s": 600.133,
-   "still": "storyreel/v2/stills/B12.01.png",
+   "from_s": 593.867,
+   "to_s": 623.4,
+   "still": "storyreel/v3/stills/B12.01.png",
    "set": "workshop",
    "sensitive": [
     "F001",
@@ -425,9 +437,9 @@
   },
   {
    "id": "B12.02",
-   "from_s": 600.133,
-   "to_s": 603.133,
-   "still": "storyreel/v2/stills/B12.02.png",
+   "from_s": 623.4,
+   "to_s": 626.4,
+   "still": "storyreel/v3/stills/B12.02.png",
    "set": "workshop",
    "sensitive": [
     "F011"
@@ -435,9 +447,9 @@
   },
   {
    "id": "B12.03",
-   "from_s": 603.133,
-   "to_s": 644.867,
-   "still": "storyreel/v2/stills/B12.03.png",
+   "from_s": 626.4,
+   "to_s": 666.033,
+   "still": "storyreel/v3/stills/B12.03.png",
    "set": "document",
    "sensitive": [
     "F027",
@@ -448,9 +460,9 @@
   },
   {
    "id": "B12.04",
-   "from_s": 644.867,
-   "to_s": 670.967,
-   "still": "storyreel/v2/stills/B12.04.png",
+   "from_s": 666.033,
+   "to_s": 693.633,
+   "still": "storyreel/v3/stills/B12.04.png",
    "set": "workshop",
    "sensitive": [
     "F003",
@@ -462,9 +474,9 @@
   },
   {
    "id": "B13.01",
-   "from_s": 670.967,
-   "to_s": 684.133,
-   "still": "storyreel/v2/stills/B13.01.png",
+   "from_s": 693.633,
+   "to_s": 706.767,
+   "still": "storyreel/v3/stills/B13.01.png",
    "set": "workshop",
    "sensitive": [
     "F001",
@@ -474,9 +486,9 @@
   },
   {
    "id": "B13.02",
-   "from_s": 684.133,
-   "to_s": 699.5,
-   "still": "storyreel/v2/stills/B13.02.png",
+   "from_s": 706.767,
+   "to_s": 722.133,
+   "still": "storyreel/v3/stills/B13.02.png",
    "set": "workshop",
    "sensitive": [
     "F021",
@@ -485,9 +497,9 @@
   },
   {
    "id": "B13.03",
-   "from_s": 699.5,
-   "to_s": 710.133,
-   "still": "storyreel/v2/stills/B13.03.png",
+   "from_s": 722.133,
+   "to_s": 732.8,
+   "still": "storyreel/v3/stills/B13.03.png",
    "set": "workshop",
    "sensitive": [
     "F068"
@@ -495,9 +507,9 @@
   },
   {
    "id": "B13.04",
-   "from_s": 710.133,
-   "to_s": 722.533,
-   "still": "storyreel/v2/stills/B13.04.png",
+   "from_s": 732.8,
+   "to_s": 745.2,
+   "still": "storyreel/v3/stills/B13.04.png",
    "set": "workshop",
    "sensitive": [
     "F001"
@@ -505,9 +517,9 @@
   },
   {
    "id": "B13.05",
-   "from_s": 722.533,
-   "to_s": 732.433,
-   "still": "storyreel/v2/stills/B13.05.png",
+   "from_s": 745.2,
+   "to_s": 755.1,
+   "still": "storyreel/v3/stills/B13.05.png",
    "set": "workshop",
    "sensitive": [
     "F033",
@@ -516,9 +528,9 @@
   },
   {
    "id": "B13.06",
-   "from_s": 732.433,
-   "to_s": 735.433,
-   "still": "storyreel/v2/stills/B13.06.png",
+   "from_s": 755.1,
+   "to_s": 758.1,
+   "still": "storyreel/v3/stills/B13.06.png",
    "set": "workshop"
   }
  ]

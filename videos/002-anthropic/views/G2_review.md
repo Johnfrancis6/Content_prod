@@ -3,7 +3,7 @@
 G2 locks the voice and the animatic (cards 06 and 07). Your G2 on v2 was "rejected": the narrator spoke a lot, not enough dialogue, too many pages, show the place (N0173, N0174). v3 answers both.
 
 ## Watch
-- **Animatic v3, full length with the final voice (script v15)** (540p, 12 min 38 s): Drive `WhoseDime/videos/002-anthropic/storyreel/v3/story_reel_v3.mp4` (https://drive.google.com/file/d/DRIVE_ID/view). v2 stays in `storyreel/v2/` for comparison.
+- **Animatic v3, full length with the final voice (script v15)** (540p, 12 min 38 s): Drive `WhoseDime/videos/002-anthropic/storyreel/v3/story_reel_v3.mp4` (https://drive.google.com/file/d/1LgqRlRIsEJ0_H72lyj0n-Dqb0zMotlj0/view). Board with one still per block: `storyreel/v3/board.html`. v2 stays in `storyreel/v2/` for comparison.
 
 ## What changed since v2 (measured)
 | | v2 | v3 |

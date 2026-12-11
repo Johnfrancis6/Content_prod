@@ -2061,7 +2061,10 @@
   "problem": "Franco at G2 (2026-12-11, his words): 'the narrator speak a lot and the is no ingouh dialogue. reduce the number of pages and illustrate at the place'. Measured on the animatic v2: dialogue is 67 s of 636 s of speech (10.6 %, 21 of 150 lines); the narrator carries the rest.",
   "effect": "The story is told, not played; D-49 asks for scenes played in dialogue, about 20 % of the speech.",
   "suspected_cause": "Script v14 gives most beats to the narrator over documents; few fictional scenes; real people mostly silent (D-48).",
-  "status": "open"
+  "status": "closed",
+  "resolution": "Script v15 (Franco OK, N0175) turns narrated beats into played scenes: the IPO desk (CH03/CH11), the customer office (CH44/CH02), Dario and Boris in their own sourced words; voice v15 assembled.",
+  "evidence": "Measured on the final voice v15 (04_audio/blocks.json, wd-validate S2): dialogue 147.8 s of 758.1 s running time = 19.5 % (v2: 10.6 %); animatic v3 storyreel/v3/story_reel_v3.mp4 (Drive 1LgqRlRIsEJ0_H72lyj0n-Dqb0zMotlj0).",
+  "closed_by": "A3"
  },
  {
   "id": "N0174",
@@ -2073,7 +2076,10 @@
   "problem": "Franco at G2 (2026-12-11, his words): 'the narrator speak a lot and the is no ingouh dialogue. reduce the number of pages and illustrate at the place'. Measured on v2: shots on pages (desk, prints, black card, whiteboard) last 467 s of 735 s (64 %).",
   "effect": "Too many pages on the file; the viewer rarely sees the place where things happen.",
   "suspected_cause": "Direction S05–S13 used the desk set for most figures and documents (block C s3).",
-  "status": "open"
+  "status": "closed",
+  "resolution": "A3 re-direction on v15: every block staged at its where; documents shown inside the place (PlacePapers) where the script puts them there; full-frame pages kept for the hook and the quoted documents.",
+  "evidence": "shots.json v15: time on pages (desk, prints, black card, whiteboard) 224.2 s of 758.1 s = 29.6 % (v2: 467 of 735 s = 64 %); check_reel 0 motion, 0 framing fails; animatic v3 (Drive 1LgqRlRIsEJ0_H72lyj0n-Dqb0zMotlj0), contact sheets checked by eye.",
+  "closed_by": "A3"
  },
  {
   "id": "N0175",

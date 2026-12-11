@@ -1,4 +1,21 @@
-# HANDOVER · 002-anthropic · block C session 7: voice v15 done (Boris pending), re-direction next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 8: animatic v3 done, G2 pending (Franco) · 2026-12-11
+
+## UPDATE 2026-12-11, block C session 8 (overrides everything below)
+**Done (evidence):**
+- CH22 Boris: still **no sample** (Drive `inbox/` empty, no CH22 file on Drive, checked 18:29 UTC). His 3 lines stay 2.5 s silences (bubbles carry his words).
+- **A3 re-direction on v15 (N0174)**: v14 line ids mapped to v15 by text (125 kept); blocks B04.03, B04.04 (new), B05.03, B06.01, B06.03, B06.04 (new), B07.02, B08.01, B09.01, B09.04, B10.01, B10.04, B11.01, B12.01, B12.03, B12.04 re-staged at their `where` (IPO desk dialogues, customer office = FS4's robot company, Dario speaking his F066 in the corridor, Boris at his desk, meeting room, traders' office on `engdesk`, government corridor). New: `PlacePapers` (Sets002b.tsx, StoryReelV2.tsx) draws papers inside a place; helpers moved to `s01_s04.py`. **Pages 224.2 s of 758.1 s = 29.6 %** (v2: 64 %); 239 shots, 18.9/min; check_reel 0 motion, 0 framing fails; contact sheets checked by eye (`system/remotion/out/sheet_v3*.png`, local).
+- PI1 fixed (ticker rows `label` + `fact: F133`); PI3 now also counts quoted `doc` papers with a source (`system/wdlib/checks.py`); AP credit on the district ruling card (N0170/N0176); hook question card = the v15 question (L12.04.05). `wd-validate video`: 0 FAIL; wd-ci green.
+- **Animatic v3**: 540p, 758.1 s, voice v15 → Drive `storyreel/v3/story_reel_v3.mp4` (1LgqRlRIsEJ0_H72lyj0n-Dqb0zMotlj0, sha256 047f5a51…) + `board.html`; media.json +2; storyreel.json v3 (script 15). Render ≈ 48 min (4 segments; mind the last frame: N−1).
+- N0173 and N0174 closed with measures. `views/G2_review.md` = v3 pack (v2 pack kept as `G2_review_v2.md`). state `G2_pending`.
+- Not re-run on v3: Braintrust round 2 / A5 early clearance (said in the G2 pack; Franco decides).
+
+**Next step (waits for Franco):** G2 verdict on v3 (score + sentence, minutes) → `validations.json`; and `CH22_sample.mp3` in Drive `inbox/`. With the sample: step 2 of the session 7 list below (CH22 locked, 3 lines generated, re-assembled, make_anim_data `--final`, make_reel_data; rerun make_shots: timings move) and re-render only the changed segment.
+
+**Open questions for Franco:** the G2 verdict on v3; Boris's voice sample; the 3 choices in `views/G2_review.md`.
+
+**Prompt for the next session (after Franco answers):** "Run the project skill wd-video with argument 002. You are the block C session 9 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 8). Franco's G2 answer: <his words>." Not opened automatically: it waits for Franco (D-89).
+
+---
 
 ## UPDATE 2026-12-11, block C session 7 (overrides everything below)
 **Done (evidence):**
