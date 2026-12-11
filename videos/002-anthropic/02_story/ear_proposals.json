@@ -31,22 +31,22 @@
  },
  {
   "id": "EP004",
-  "line": "L05.01.01",
+  "line": "L05.02.01",
   "issue": "A date and five names in one sentence (Dario Amodei, OpenAI, Daniela, Jack Clark, Chris Olah).",
   "proposal": "Split: 'In December 2020, Dario Amodei left OpenAI. With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others.'",
   "decision": "accepted",
   "round": 1,
-  "note": "applied in script v3",
+  "note": "applied in script v3 [line id L05.01.01 → L05.02.01 after script v5 renumbering, session 6]",
   "by": "A2"
  },
  {
   "id": "EP005",
-  "line": "L05.02.01",
+  "line": "L05.03.01",
   "issue": "'two beliefs, in scaling up the models and in safety, and something simpler' reads as three beliefs to the ear.",
   "proposal": "'Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler:'",
   "decision": "accepted",
   "round": 1,
-  "note": "applied in script v3",
+  "note": "applied in script v3 [line id L05.02.01 → L05.03.01 after script v5 renumbering, session 6]",
   "by": "A2"
  },
  {
@@ -91,12 +91,12 @@
  },
  {
   "id": "EP010",
-  "line": "L09.03.02",
+  "line": "L09.04.02",
   "issue": "'it was bringing in over $500 million a year in run-rate revenue': 'it' could be the company, and 'run-rate revenue' is jargon said after the figure.",
   "proposal": "'By September, the company said, Claude Code was on pace to bring in over $500 million a year.' (same fact: an annualised run rate; A2 checks the wording against the fact)",
   "decision": "accepted_modified",
   "round": 1,
-  "note": "Kept the fact's own term (F038 wording: 'generating over $500 million in run-rate revenue') instead of 'on pace'; 'it' becomes 'Claude Code'. Screen can gloss 'run rate = yearly pace'.",
+  "note": "Kept the fact's own term (F038 wording: 'generating over $500 million in run-rate revenue') instead of 'on pace'; 'it' becomes 'Claude Code'. Screen can gloss 'run rate = yearly pace'. [line id L09.03.02 → L09.04.02 after script v5 renumbering, session 6]",
   "by": "A2"
  },
  {
@@ -131,22 +131,22 @@
  },
  {
   "id": "EP014",
-  "line": "L12.01.02",
+  "line": "L12.01.03",
   "issue": "'$81.34 billion' is said 'eighty-one point three four billion dollars': heavy, and the hook said '$81 billion'.",
   "proposal": "Keep the exact figure on screen; the narrator could say 'just over $81 billion' (rounding of the same fact: needs A1's OK).",
   "decision": "accepted_modified",
   "round": 1,
-  "note": "'just over' refused: F003's own wording is '$81.3 billion', so the narrator says that (A1's wording, no new rounding); the stamp on screen keeps $81.34 billion.",
+  "note": "'just over' refused: F003's own wording is '$81.3 billion', so the narrator says that (A1's wording, no new rounding); the stamp on screen keeps $81.34 billion. [line id L12.01.02 → L12.01.03 after script v5 renumbering, session 6]",
   "by": "A2"
  },
  {
   "id": "EP015",
-  "line": "L12.03.05",
+  "line": "L12.03.07",
   "issue": "24 words, three ideas (value rose, notes marked up, paper loss) before the punch 'No cash went out for it.'",
   "proposal": "Split: 'As the company's value rose, its convertible notes were marked up. On paper, that counts as a loss. No cash went out for it.'",
   "decision": "accepted",
   "round": 1,
-  "note": "applied in script v3",
+  "note": "applied in script v3 [line id L12.03.05 → L12.03.07 after script v5 renumbering, session 6]",
   "by": "A2"
  },
  {
