@@ -439,6 +439,47 @@ Web searches: web search tool, 2026-12-10. EDGAR reads: `wd-research` fetcher an
 - search: (SRC01) statement of operations ¶1568–1574 "Change in fair value of convertible notes, derivative liabilities, and SAFEs" → (20,107) and (94,324) $m; net loss ¶1599–1604 (104,039) $m for the nine months 2026, so $94.3bn of a $104.0bn net loss (F027); MD&A ¶8269–8278 same $94,324m, +$74.2bn, +369%; no contradiction
 - note: N0097 (minor) explain it is a fair-value accounting charge, not cash
 
+## F147 · confirmed
+- reread: (v6 check, 2026-12-11) SRC37 (Investor.gov bulletin, dated Oct. 14, 2022, ¶95) ¶98: "Historically, an initial public offering, or IPO, has referred to the first time a company offers its shares of capital stock to the general public." Verbatim. ¶103: "In conjunction with an IPO, a company usually applies to list its shares on an established stock exchange, such as the New York Stock Exchange or NASDAQ." The listing half of the claim is from ¶103, not from the quote
+- search: (SRC01) "under the symbol" → cover ¶11–12: Anthropic's IPO came with a listing of its Class A stock on the Nasdaq Global Select Market under "ANT", the pattern ¶103 describes; no contradiction
+- note: N0145 (minor) add the ¶103 sentence to the quote; "where anyone can buy and sell" rests on ¶103 "trading market"
+
+## F148 · confirmed
+- reread: SRC01 Definitions ¶306–310: "“Run-Rate Revenue” is an operating metric that refers to the estimated annualized value of our revenue-generating activity as of a measurement date, calculated as the sum of (i) our consumption-based fees during the trailing 28-day period ended on the measurement date, multiplied by 13, and (ii) our aggregate monthly subscription fees as of the measurement date, multiplied by 12." Quote verbatim (spans three lines of the copy, so `reread` misses it; `wd-research find` hits ¶306, ¶308). ¶3934: "Run-Rate Revenue is not a substitute for revenue prepared in accordance with GAAP or a forecast of revenue." ¶3929–3933: the metric "ha[s] not been independently verified by third parties"
+- search: (SRC01) "Run-Rate Revenue" → ¶3935–3940 same definition (28-day consumption, single month of subscriptions, seasonal swings); no other definition in the copy
+- search: (web) "Anthropic S-1 run-rate revenue definition trailing 28 days multiplied by 13" → HackerNoon, FourWeekMBA, Simon Willison, AlphaSense primer give the same formula and the "not a substitute for GAAP revenue" caveat; no contradiction
+- note: N0148 (minor) wording: "last four weeks" covers only the consumption fees; company's own unaudited metric
+
+## F149 · confirmed
+- reread: SRC40 (Y Combinator, Post-Money Safe User Guide) ¶31: "A post-money valuation is just the valuation immediately after the investment is made. For example, if a company is raising $2 million at a $10 million pre-money valuation, generally that’s the same as saying that it is raising $2 million at a $12 million post-money valuation." Verbatim; claim and example match
+- search: (SRC38, SEC small-business guide) "valuation" → no post-money definition there; the standard sense (pre-money + new money) is not contradicted by any source read
+- note: N0146 (minor) YC is a practitioner guide (bible §8 tier 3, context only), not a regulator
+
+## F150 · confirmed
+- reread: SRC38 ¶201: "A convertible note is a loan made by an investor to a company that can be converted into a different security. ... Typically, the note will automatically convert from debt into preferred stock of the company upon the closing of the next funding round or other agreed upon conditions." Verbatim; claim matches. Wording "instead of being paid back" is a fair reading of "convert from debt"
+- search: (SRC01) "convertible promissory notes" → the prospectus uses the term in the same sense (notes whose fair value rises with the valuation, ¶3780–3781); no contradiction
+
+## F151 · confirmed
+- reread: SRC39 ¶499: "Refers to court sessions with the entire membership of a court participating. U.S. circuit courts of appeals usually decide matters sitting in panels of three judges. However, all the judges in the court may decide certain matters together or review panel decisions sitting “en banc”". Verbatim; claim and wording match
+- search: (facts.json F144, SRC34 ¶488) "full D.C. Circuit" → rehearing by the full court "of 11 judges"; consistent with the definition
+
+## F152 · confirmed
+- reread: SRC01 Underwriting ¶17405–17408: "We have granted to the underwriters an option, exercisable for 30 days from the date of this prospectus, to purchase up to an additional 147,000,000 shares of Class A common stock at the initial public offering price ... The underwriters may exercise this option solely for the purpose of covering over-allotments". Verbatim. Base deal 980,000,000 (¶17402 total; cover ¶57–58). Value, unit, date and wording match
+- search: (SRC03 ¶16) "1,127,000,000" → closing release 20 Nov 2026: "including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares"
+- search: (web) "Anthropic IPO underwriters exercise option 147 million additional shares greenshoe" → 8-K (ant-20261119.htm), Newsquawk, FourWeekMBA: option fully exercised, IPO about $93.5bn gross; no contradiction
+- note: N0144 (minor) the option was exercised in full at closing
+
+## F153 · confirmed
+- reread: SRC01 Risk Factors ¶3775–3781: "We have incurred net losses in each year since our founding, including net losses of $1.5 billion, $8.3 billion, and $42.0 billion for the years ended December 31, 2023, 2024, and 2025 ... These net losses included changes in fair value of convertible notes, derivative liabilities, and SAFEs of $1.0 billion, $5.4 billion, and $34.3 billion". Verbatim; Anthropic's own statement (wording "Anthropic says" keeps it attributed)
+- search: (SRC01 statement of operations ¶18823–18862) "Net loss" → $(1,531)m, $(8,309)m, $(41,965)m for 2023–2025; fair-value change (1,045), (5,434), (34,308); rounding matches. Cash-flow statement ¶19694–19720 adds the fair-value change back under "Adjustments to reconcile net loss to net cash", so "not cash spent" in the wording is supported
+- search: (web) "Anthropic prospectus net loss 2025 $42.0 billion 2024 $8.3 billion convertible notes fair value" → Reuters-based coverage (Decrypt, Business Today, Korea Times): nearly $42bn loss in 2025, about $34bn non-cash charge; no contradiction
+- note: none (no 2021–2022 figure disclosed, as the claim says)
+
+## F154 · confirmed
+- reread: SRC41 (claude.com, Anthropic, dated May 1, 2026, ¶105) ¶102: "Kostiantyn Vlasenko had never written a line of code when he set out to build Respiro. Just over a month later, his product was live on the App Store." Verbatim; company account. Same page: title "... in six weeks" (¶101), ¶133 "just under six weeks" from idea to App Store-ready, ¶122 "never shipped a line of code until February 2026", built for a Claude Code hackathon
+- search: (SRC41) "six weeks" → the article gives "just over a month" and "just under six weeks"; no independent source checked (company case study)
+- note: N0147 (minor) keep attributed; "about a month" vs the article's own "six weeks"
+
 ## Files read
 - system/skills/wd-factcheck/SKILL.md
 - docs/system/stages/02-factcheck.md
@@ -513,6 +554,9 @@ Web searches: web search tool, 2026-12-10. EDGAR reads: `wd-research` fetcher an
 - (quote check 2, block B session 3, 2026-12-11) system/skills/wd-factcheck/SKILL.md; videos/002-anthropic/01_research/facts.json (F086, F099; SRC16); videos/002-anthropic/01_research/counter_check.md
 - (quote check 2) .cache/sources/002-anthropic/sources/SRC16_the_making_of_dario_amodei.html (pulled from Drive with wd-research drive pull, R6 clean; sha256 equal to facts.json); read through wd-factcheck reread and wd-research find
 - (quote check 2, web) search results only for both exact phrases: aiwiki.ai (attributes F086 to an interview with Alex Kantrowitz), no other hit for F099
+- (v6 check, F147–F154, 2026-12-11) system/skills/wd-factcheck/SKILL.md; docs/system/stages/02-factcheck.md; docs/DECISIONS.md (grep); system/bible.en.md §4, §8; docs/system/formats.md (facts.json, notes.json, counter_check.md); system/schemas/notes.schema.json; system/wdlib/factcheck.py, system/wdlib/checks.py (K1 lines); videos/002-anthropic/01_research/facts.json (v6: F021, F058, F059, F143, F147–F154, sources); videos/002-anthropic/notes.json; videos/002-anthropic/01_research/counter_check.md
+- (v6 check) .cache/sources/002-anthropic/sources/ SRC01, SRC03 (find only), SRC14, SRC33, SRC37, SRC38, SRC39, SRC40, SRC41 (sha256 equal to facts.json; text copies in the scratchpad)
+- (v6 check, web) search results only: finimize.com, decrypt.co, businesstoday.in, koreatimes.co.kr, hackernoon.com, fourweekmba.com, simonwillison.net, alpha-sense.com, sec.gov (8-K ant-20261119), newsquawk.com, theblock.co, blockworks.co, cointelegraph.com, pymnts.com, anthropic.com (Series A post), dealroom.co, techcrunch.com
 
 ## Quote check for block B (2026-12-11)
 Scope: the five quotes to be spoken or shown on screen. Source copies pulled from Drive (`wd-research drive pull`, "R6 clean"); sha256 of SRC06, SRC11, SRC13 equal to `facts.json`. Each `quote` was found verbatim in its copy with `wd-factcheck reread`.
@@ -532,3 +576,10 @@ Source: SRC16, Alex Kantrowitz, "The Making of Dario Amodei", Big Technology, pu
 |---|---|---|---|
 | F086 | confirmed | SRC16, section "A Curable Illness", ¶24: "His father Riccardo Amodei was a trained leathersmith. “They gave me a sense of right and wrong and what was important in the world,” he says, “imbuing a strong sense of responsibility.”" | Verbatim; speaker Dario Amodei; "they" = his parents, Elena Engel and Riccardo Amodei (same paragraph). The sentence continues with "imbuing a strong sense of responsibility" (also his words); cutting it changes nothing. Wording "Amodei has said of his parents" is fair; "told Big Technology (2025)" also fair. Web: an aiwiki.ai biography repeats the same words, attributed to Kantrowitz; no other wording found. |
 | F099 | confirmed, with a context condition | SRC16, section "The Split", ¶61: "“Many of those things,” Amodei says, “are not things that you control just by training the models.”" Preceding ¶60 (author's narration): "Though Amodei led OpenAI’s model development, and directed a good chunk of its compute, parts of the company were out of his hands. This included deciding when to release models, personnel matters, how the company deploys its technology, and how it represents itself externally." | Verbatim fragment; speaker Dario Amodei, to Big Technology. Out of context the fragment is misleading: on its own it reads as a remark about AI models being hard to steer by training (alignment), but "those things" are OpenAI's corporate decisions he did not control while there (release timing, personnel, deployment, external representation). Minimum faithful form: narration first states what was out of his hands at OpenAI, then the full quote with its opening, "Many of those things are not things that you control just by training the models." The source says "things", not "decisions": "decisions" (facts.json claim) is acceptable only outside quotation marks. Web: no other source carries the phrase. |
+
+## Script claims check (v6 check, 2026-12-11): three lines of script v5, against facts.json only
+| Claim | Verdict | Evidence | Note |
+|---|---|---|---|
+| (a) "After FTX went bankrupt, its estate sold most of that stake" | not supported as written | F058 / SRC14 ¶32: the estate "reached an agreement to sell the majority"; ¶43: "The sales are not yet final and must be cleared by Judge John Dorsey"; ¶35 "Bankrupt crypto exchange FTX" supports "went bankrupt". No fact records that the sale closed. Web: court approval of the sale process 22 Feb 2024 (The Block, Blockworks); completion not found | N0141 (major) |
+| (b) "At first, Hegseth wrote that no contractor, supplier or partner of the military could do business with Anthropic at all. The Pentagon later narrowed that." | first sentence supported; second unsourced | F143 / SRC33 ¶43 "may conduct any commercial activity with Anthropic" (fair paraphrase). The narrowing is only in N0096 and F143's wording; no fact carries it | N0142 (major) |
+| (c) "So for its first two years, the money came from investors" | half supported | F059 (founded Jan 2021) + F021 (revenue $0 at commercial launch, Q1 2023) support "no revenue for about two years". Neither says where the money came from. Web: Series A $124m, May 2021 (anthropic.com); Series B $580m, Apr 2022 (TechCrunch) | N0143 (major) |
