@@ -987,13 +987,13 @@
    "id": "LIC-EL-0010",
    "item": "ElevenLabs voice sample: CH20 Dario Amodei (002-anthropic)",
    "kind": "voice",
-   "source": "elevenlabs.io (voice name: asked of Franco 2026-12-11; identified by file, sha256 and Drive id)",
+   "source": "elevenlabs.io (Franco's label for the voice: 'dario_voice'; Library name not remembered, 2026-12-11; identified by file, sha256 and Drive id)",
    "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
    "checked": "2026-12-11",
    "status": "to_check",
    "decision": "D-18",
    "video": "002-anthropic",
-   "notes": "current sample (v2, new voice, 2026-12-11): 17.2 s, mp3 44.1 kHz mono, sha256 8bdcdd2f3753cb66…, Drive id 14zLxQZeMwyxF9bubiRmknJqdenK5YDW_; male (median F0 ≈ 116 Hz, measured); text = the 001 shop-clerk sentence, confirmed by transcription (faster-whisper base.en); first take v1 kept as cast/CH20_sample_v1.mp3 (sha256 5966df030ca51b1b…, not used); accent and 'not a soundalike of Dario Amodei' (D-48) not checked by ear here"
+   "notes": "current sample (v2, new voice, 2026-12-11): 17.2 s, mp3 44.1 kHz mono, sha256 8bdcdd2f3753cb66…, Drive id 14zLxQZeMwyxF9bubiRmknJqdenK5YDW_; male (median F0 ≈ 116 Hz, measured); text = the 001 shop-clerk sentence, confirmed by transcription (faster-whisper base.en); first take v1 kept as cast/CH20_sample_v1.mp3 (sha256 5966df030ca51b1b…, not used); accent and 'not a soundalike of Dario Amodei' (D-48) not checked by ear here; 2026-12-11: Franco OK'd it by ear (accent, not a soundalike of Dario Amodei, D-48), N0113"
   },
   {
    "id": "LIC-FW-0001",

@@ -9,7 +9,7 @@
 - **Script v4**: 1,653 words, ≈ 644 s (10:44) at 160 wpm, dialogue 13.8 %; S1 0, S2–S5 pass, S7 yes; ≈ 75 s still free for FS1–FS5.
 - **Cast**: CH02/CH03/CH11 sheets copied from 001 (`03_cast/sheets/`). Looks **described, not drawn** (status draft) for CH20, CH21, CH22, CH30, CH31 — waiting for Franco's OK (D-84 Q7). Traits of real people to check on 2–3 dated photos before drawing (D-50).
 
-**Still blocking G1:** CA1 (CH20 voice not locked; CH20–22, CH30–31 looks not locked / no sheet).
+**Still blocking G1:** CA1 (CH20–22, CH30–31 looks: descriptions OK'd by Franco (N0132), sheets not rendered/locked). **CH20 voice locked** (Franco OK by ear, label 'dario_voice', N0113 closed).
 
 **Franco's scenes received (N0128)**: drafted in `02_story/franco_scenes.md` (section 2026-12-11), not yet in script.md; FS2 without Sam Altman (fictional colleague), 'lean years' narration from F021/F058/F053 only, FS4 robots read reports instead of investing; ≈ 744 s; **no cut: Franco accepts up to ≈ 17 min for 002 (N0129)**, T2r will fail → his choice at G1; D-37 for the channel not ruled. **The 3 changed drafts are approved (N0131)**; length is now a channel rule, **D-88: 10–17 min** (T2r 600–1020 s).
 **Franco (N0130): take time to explain so people understand, no rush.** Script v5 adds plain explanations (IPO and base deal, valuation rounds, run-rate, Constitutional AI, computer use, the paper loss, supply-chain designation, en banc), each from facts/A1; Braintrust looks at the new blocks; rate stays 160 wpm.

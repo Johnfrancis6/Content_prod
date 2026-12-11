@@ -48,14 +48,14 @@
     ],
     "sample": "cast/CH20_sample.mp3",
     "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
-    "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "status": "sample_received",
+    "fallback": "ElevenLabs direct, same voice, within the paid quota | Franco's ElevenLabs label: dario_voice (2026-12-11)",
+    "status": "locked",
     "licence_ref": "LIC-EL-0010"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). DESCRIBED ONLY, not drawn: sheet waits for Franco's OK (D-84 Q7)",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
     "outfit": "Mark: dark curly hair, a tall rounded mass + round-rimmed glasses (light resemblance from public photos, no caricature, D-50; traits to check on 2-3 dated photos before drawing). Adult (S04 on): plain mid-blue sweater or open-collar shirt, no tie. Student (S03, Princeton 2006): same hair, thinner, grey hoodie, backpack. Boy/teen (S02): smaller, same curls, striped tee, a physics book. Always with his caption card.",
-    "status": "draft",
+    "status": "proposed",
     "poses": [
      "idle",
      "point",
@@ -95,9 +95,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). DESCRIBED ONLY, not drawn: sheet waits for Franco's OK (D-84 Q7)",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
     "outfit": "Mark: long dark hair worn down + a single colour block coat (deep green, kept off brand colours). Silent: idle, walking, a box of belongings (S05). Light resemblance, no caricature (D-50); traits to check on dated photos. Always with her caption card.",
-    "status": "draft",
+    "status": "proposed",
     "poses": [
      "idle",
      "point",
@@ -138,9 +138,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). DESCRIBED ONLY, not drawn: sheet waits for Franco's OK (D-84 Q7)",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
     "outfit": "Mark: laptop always open on one arm + short dark hair; casual tee under an unzipped hoodie. Silent at a desk with a terminal on screen (S09) and as a drawn interview still in the hook (S01, no lip movement). Light resemblance, traits to check on dated photos (D-50). Always with his caption card.",
-    "status": "draft",
+    "status": "proposed",
     "poses": [
      "idle",
      "point",
@@ -404,9 +404,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). DESCRIBED ONLY, not drawn: sheet waits for Franco's OK (D-84 Q7)",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
     "outfit": "Five unnamed co-founders as flat dark silhouettes in folding chairs (S05 park), no faces, no caption; varied heights and hair outlines so they read as five people. Drawn on the shared extras sheet.",
-    "status": "draft"
+    "status": "proposed"
    }
   },
   {
@@ -425,9 +425,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). DESCRIBED ONLY, not drawn: sheet waits for Franco's OK (D-84 Q7)",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
     "outfit": "Fictional extras: Nasdaq floor staff and bank desk staff in generic dark suits / lanyards, simplified faces (dot eyes), no logos on clothing. Drawn on the shared extras sheet (reuse 001's extras_sheet where it fits).",
-    "status": "draft"
+    "status": "proposed"
    }
   }
  ]
