@@ -1745,7 +1745,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F084",
@@ -1846,7 +1846,7 @@
   {
    "id": "F090",
    "type": "fact",
-   "claim": "His father Riccardo died in 2006 after a long illness (Big Technology: 'a rare illness')",
+   "claim": "His father Riccardo died in 2006 after a long illness",
    "value": null,
    "unit": null,
    "as_of": "2006",
@@ -1857,7 +1857,7 @@
    "risk": "sensitive",
    "wording": "Big Technology reports that his father died in 2006 after a long illness",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F091",
@@ -1878,18 +1878,18 @@
   {
    "id": "F092",
    "type": "fact",
-   "claim": "Within four years of the father's death, a breakthrough turned the illness from 50% fatal to 95% curable (Big Technology's account)",
+   "claim": "Big Technology reports that a later breakthrough turned the illness from 50% fatal to 95% curable; Amodei's own figures and timing vary (N0085)",
    "value": null,
    "unit": null,
    "as_of": "2025-07-29",
    "quote": "within four years, a new breakthrough turned the illness from something that was 50% fatal to 95% curable",
    "source": "SRC16",
    "locator": "A Curable Illness, after page 36, paragraph 27 of text copy",
-   "status": "verified",
+   "status": "contested",
    "risk": "sensitive",
-   "wording": "Big Technology reports that within four years a new treatment made the illness 95% curable",
+   "wording": "by Amodei's account, a cure came a few years later (no exact percentages or years)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F093",
@@ -1905,7 +1905,7 @@
    "risk": "sensitive",
    "wording": "Amodei told Big Technology",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F094",
@@ -1921,7 +1921,7 @@
    "risk": "sensitive",
    "wording": "Amodei told Big Technology",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F095",
@@ -1969,7 +1969,7 @@
    "risk": "sensitive",
    "wording": "Big Technology reports",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F098",
@@ -2017,7 +2017,7 @@
    "risk": "sensitive",
    "wording": "Amodei told Big Technology, without naming anyone",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F101",
@@ -2047,9 +2047,9 @@
    "locator": "The Split, after page 36, paragraph 71 of text copy",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "at the end of 2020",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F103",
@@ -2073,7 +2073,7 @@
    "claim": "WSJ: the founders left OpenAI over safety concerns, but the reasons also include personal wounds over power and credit",
    "value": null,
    "unit": null,
-   "as_of": "2026",
+   "as_of": "2026-03-28",
    "quote": "But the reasons for their departure also include personal wounds that have never healed, including jockeying over more classic corporate issues such as power and credit.",
    "source": "SRC27",
    "locator": "Share, paragraph 62 of text copy",
@@ -2081,7 +2081,7 @@
    "risk": "sensitive",
    "wording": "The Wall Street Journal reported that",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F105",
@@ -2092,12 +2092,12 @@
    "as_of": "2026-11-18",
    "quote": "Jared Kaplan, Sam McCandlish, and Christopher Olah, as a group, are distinctly equipped to be stewards of our mission",
    "source": "SRC01",
-   "locator": "Founder Voting Structure, after page 14, paragraph 733 of text copy",
+   "locator": "Founder Voting Structure, after page 14, paragraphs 733-734 of text copy",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F106",
@@ -2337,7 +2337,7 @@
    "risk": "normal",
    "wording": "Boris Cherny told Latent Space",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F121",
@@ -2385,7 +2385,7 @@
    "risk": "normal",
    "wording": "Boris Cherny told Latent Space",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F124",
@@ -2463,9 +2463,9 @@
    "locator": "Mikhail Bogdanov, paragraph 67 of text copy",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "a JetBrains survey found",
+   "wording": "a survey of about 15,000 developers by JetBrains, which sells its own AI coding tools, found",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F129",
@@ -2479,9 +2479,9 @@
    "locator": "Mikhail Bogdanov, paragraph 67 of text copy",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "a JetBrains survey found",
+   "wording": "a survey of about 15,000 developers by JetBrains, which sells its own AI coding tools, found",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F130",
@@ -2518,10 +2518,10 @@
   {
    "id": "F132",
    "type": "fact",
-   "claim": "Feb 2026: Claude Cowork plugins (legal, finance, data marketing) were seen by some investors as a potential replacement for enterprise products",
+   "claim": "Claude Cowork plugins (legal, finance, data marketing), released 30 Jan 2026, were seen by some investors as a potential replacement for enterprise products; software stocks fell in early February",
    "value": null,
    "unit": null,
-   "as_of": "2026-02-05",
+   "as_of": "2026-01-30",
    "quote": "viewed by some investors as a potential replacement for widely-used enterprise products",
    "source": "SRC35",
    "locator": "ByMax Zahn, paragraph 32 of text copy",
@@ -2529,7 +2529,7 @@
    "risk": "sensitive",
    "wording": "ABC News reported",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F133",
@@ -2545,7 +2545,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F134",
@@ -2557,11 +2557,11 @@
    "quote": "losing $830 billion in market value",
    "source": "SRC36",
    "locator": "Subscribe to our newsletter, paragraph 88 of text copy",
-   "status": "verified",
+   "status": "contested",
    "risk": "sensitive",
-   "wording": "ITPro, citing Reuters, reported",
+   "wording": "ITPro, citing Reuters, reported (no second source)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F135",
@@ -2577,7 +2577,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F136",
@@ -2589,11 +2589,11 @@
    "quote": "to a record high of $122.18",
    "source": "SRC23",
    "locator": "Follow on Google, paragraph 29 of text copy",
-   "status": "verified",
+   "status": "contested",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "a record above $120 in early December (sources differ on the close: $122.18 vs $121.04; beaten on 4 Dec)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F137",
@@ -2605,19 +2605,19 @@
    "quote": "Anthropic’s market capitalization is about $1.63 trillion.",
    "source": "SRC23",
    "locator": "Follow on Google, paragraph 30 of text copy",
-   "status": "verified",
+   "status": "contested",
    "risk": "sensitive",
-   "wording": "Crypto Briefing put its market value at",
+   "wording": "about $1.6 trillion",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F138",
    "type": "fact",
-   "claim": "About $116 on 8 Dec 2026, 40% above the IPO price; range so far $74-$128 (Motley Fool)",
+   "claim": "About $116 on 7 Dec 2026, 40% above the IPO price; range so far $74-$128 (Motley Fool)",
    "value": 116.0,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-07",
    "quote": "It currently trades at $116, representing a 40% premium to the IPO price of $83.",
    "source": "SRC24",
    "locator": "Key Points, paragraph 222 of text copy",
@@ -2625,7 +2625,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F139",
@@ -2641,7 +2641,7 @@
    "risk": "sensitive",
    "wording": "Gary Gensler, former head of the SEC, told CNN",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F140",
@@ -2673,7 +2673,7 @@
    "risk": "sensitive",
    "wording": "the prospectus warns",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F142",
@@ -2689,7 +2689,7 @@
    "risk": "sensitive",
    "wording": "Defense Secretary Pete Hegseth wrote on X",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F143",
@@ -2703,9 +2703,9 @@
    "locator": "Joe Walsh, paragraph 43 of text copy",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "Hegseth declared",
+   "wording": "Hegseth wrote at first (the Pentagon later narrowed the designation's scope, N0096)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F144",
@@ -2721,7 +2721,7 @@
    "risk": "sensitive",
    "wording": "still under appeal",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F145",
@@ -2737,7 +2737,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F146",
@@ -3232,6 +3232,10 @@
   {
    "fact": "F083",
    "why": "v4: F083-F146 added. N0082 (Franco's outline N0081), N0079, N0080, N0064: new facts for the biography-led plan v3; central question changed to Franco's (N0083)"
+  },
+  {
+   "fact": "F092",
+   "why": "stage 02 v4 (N0084-N0097): verdicts written; F090 'rare' dropped from claim, F092/F134/F136/F137 contested, F138 corrected to 7 Dec, F104/F132 dates, F105 locator, attributions F128/F129/F143"
   }
  ]
 }

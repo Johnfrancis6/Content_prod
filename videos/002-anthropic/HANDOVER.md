@@ -1,4 +1,25 @@
-# HANDOVER · 002-anthropic · block B, paused for Franco (hook workshop + one voice sample) · 2026-12-11
+# HANDOVER · 002-anthropic · block B session 2 done (research + facts v4 + plan v3) · 2026-12-11
+
+## UPDATE 2026-12-11, session 2 (overrides everything below)
+**Done (evidence):**
+- Stage 01 for Franco's outline (N0081, N0082): 21 new sources SRC16-SRC36 (hashed, pushed to Drive), facts F083-F146; `dossier.md` "v4 addendum". Central question = Franco's (N0083). Commit 3d34aa7.
+- Tool fix: `wd-research source` gave new ids as count+1 and overwrote SRC15 (ids have a gap at SRC07); now highest+1, test in `system/tests/test_research.py`. Same commit.
+- Stage 02 (independent subagent, no dossier): 27 key facts, 22 confirmed, 1 corrected (F138), 4 contested (F092, F134, F136, F137); notes N0084-N0097 all closed by A1 with fixes; N0079, N0080, N0064, N0082 closed. `--gate 02`: R1 1.0, K1 1.0. **facts v4 locked** (`state.json` locks.facts = 4). Log in `01_research/counter_check.md`.
+- **Plan v3** `02_story/plan.md` on Franco's outline: 13 sections [0:00-11:20], mapping table of his 16 points at the end, cut-off moved to **2026-12-08** (to tell the stock after the bell), corrections written in the sections; `colour_script.json` v3. P1, P5, P8 = 1.0. Commit 66f4fa4 + closing commit.
+
+**Corrections to tell Franco (all in plan v3):** company = Anthropic, Claude = its assistant (S05); "ethics, morals" = company's account; "learn from mistakes" = Constitutional AI as the paper says (self-critique against written rules, S06); **no source for a safety talk with Sam Altman** → shown through Dario's and Jack Clark's own words (S04); "creates music" → Boris Cherny's first experiment *reacted to the music he was listening to* (S09); "everyone on YouTube/TikTok", "everyone wants their Claude" → JetBrains survey (39% of developers) and the Jan-Feb 2026 software selloff (S09, S10); father's death: only Dario's words, disease not named, cure timing "a few years later, by his account" (F092 contested).
+
+**Next session (block B session 3), in order:**
+1. Braintrust round 1 on plan v3 (independent subagent, `system/skills/wd-braintrust/`); close or refuse its notes.
+2. Hook workshop with Franco (he owns the hook, D-84 Q4): rewrite `02_story/hook_workshop.md` for v3 (option: park chairs → the amount → his three questions; his two questions from N0081 inside); record his pick as a `franco_pick` note.
+3. Cast: new CH22 Boris Cherny (real, silent), CH20 age variant (young Dario); update `03_cast/cast.json`. Then script (card 05), A3 frames for G1 (S01, S03, S09, S12).
+
+**Open for Franco:** N0001 (balance of sources); OK on the cut-off move to 8 Dec 2026; the hook; CH20 voice sample (below).
+
+**Prompt for the next session:** `/wd-video 002` (fallback: "You are the **block B** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English.")
+
+---
+## Earlier (session 1)
 
 ## UPDATE 2026-12-11 (end of session): Franco's new outline — this overrides "Next step" below
 Franco gave a 16-section, biography-led outline (note **N0081**, franco_pick, his text kept as written) and two questions for the hook: "Why did such a small company grow so fast?" and "Who is behind this success?". He asks: reformulate the script from it, research the missing facts, correct errors, harmonise. Plan v2 stays as history; plan v3 follows his outline.

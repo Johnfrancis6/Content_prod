@@ -306,6 +306,139 @@ Web searches: web search tool, 2026-12-10. EDGAR reads: `wd-research` fetcher an
 - search: (web) "Anthropic Pentagon appeal court December 2026" → Al Jazeera, AP (PBS, CTV), Fast Company, The Next Web: same 25 Sep ruling; nothing dated December 2026
 - note: no new note; wording "upheld one of the two designations" is right; the pending rehearing is already in N0062 (F077).
 
+## Facts v4: new key facts F083–F146 (fourth independent session, 2026-12-11)
+> checker: wd-factcheck subagent, never saw A1's session, `dossier.md`, `02_story/` or `HANDOVER.md` · copies: `.cache/sources/002-anthropic/sources/`, sha256 of all 35 copies re-computed and equal to facts.json v4 · web search tool, 2026-12-11 · 27 key facts in F083–F146: 22 confirmed · 1 corrected (F138) · 4 contested (F092, F134, F136, F137) · notes N0084–N0097 (5 major, 9 minor, no blocking)
+
+## F083 · confirmed
+- reread: SRC16 ¶23: "Born in San Francisco in 1983 to a Jewish mother and an Italian father". Matches; ¶24 names the parents (Elena Engel, Riccardo Amodei).
+- search: (web) en.wikipedia.org/wiki/Dario_Amodei → "born on January 13, 1983 in San Francisco"; father Riccardo, Italian leather craftsman from Massa Marittima; mother Elena Engel, Jewish American born in Chicago; no contradiction
+
+## F090 · confirmed
+- reread: SRC16 ¶26: "His father Riccardo, who’d long fought a rare illness, lost the battle in 2006." Year and attribution (wording "Big Technology reports") match.
+- search: (web) "Dario Amodei father hepatitis C Wired Levy" → Wikipedia (citing Wired 2025-05-28) says he "died of hepatitis C when Dario was 23" (Jan 1983 + 23 = 2006); Fortune 2025-08-01 also gives 2006; hepatitis C is not usually called rare
+- search: (web) "Dario Amodei father died 2006 illness cure" → only unrelated namesakes; no other date found
+- note: N0084 (minor) drop "rare"; the illness is named elsewhere as hepatitis C
+
+## F092 · contested
+- reread: SRC16 ¶27: "within four years, a new breakthrough turned the illness from something that was 50% fatal to 95% curable". Quote matches; it is the author's narration, not an Amodei quote.
+- search: (web) "Dario Amodei father died rare illness became curable Princeton switched to biology" → Moneywise: Amodei wrote that his father died of a disease "cured only a few years after his death"
+- search: (web) "Dario Amodei father hepatitis C Wired Levy" → Amodei quoted: "something like 40% curable when he died ... A few years after, a medicine was invented that made it 95% curable"; Fortune 2025-08-01: "from 50% to roughly 95% just three or four years later". Versions differ (40% curable vs 50% fatal; three, four or "a few" years). For hepatitis C, ~95% cure rates came with direct-acting antivirals approved 2013–2014, seven to eight years after 2006 (general medical history, not re-sourced here)
+- note: N0085 (major) attribute to Amodei, drop "within four years" and the exact percentages
+
+## F093 · confirmed
+- reread: SRC16 ¶27: "“There was someone who worked on the cure to this disease, that managed to cure it, and save a bunch of people's lives,” Amodei says, “but could have saved even more.”" Verbatim, said by Amodei to the author (Alex Kantrowitz); type opinion and wording "Amodei told Big Technology" match.
+- search: (web) "Dario Amodei father hepatitis C Wired Levy" → Fortune and other coverage report the same idea (a cure that came a few years too late) in other words; no contradiction of the quote
+
+## F094 · confirmed
+- reread: SRC16 ¶30: "“You heard what I just said, my father died because of cures that could have happened a few years [earlier]. I understand the benefit of this technology.”" Verbatim; "[earlier]" is the outlet's bracketed insertion.
+- search: (web) "Dario Amodei father died rare illness became curable" → Moneywise: Amodei wrote "I feel the urgency personally"; same theme, no contradiction
+- note: N0086 (minor) keep the brackets or voice it as indirect speech
+
+## F097 · confirmed
+- reread: SRC16 ¶54: "OpenAI still entrusted Amodei with the leadership of the GPT-3 project, handing him 50-60% of the entire company’s compute". Author's narration; wording "Big Technology reports" matches.
+- search: (SRC17) "GPT" → OpenAI's own post (29 Dec 2020) credits Dario with building GPT-2 and GPT-3 and co-leading research direction with Ilya Sutskever; consistent
+- search: (web) "Dario Amodei GPT-3 led project compute share OpenAI" → Stanford profile: "led the efforts to build GPT-2 and GPT-3"; no source found for or against the 50–60% compute share. Single-source figure, attributed
+
+## F100 · confirmed
+- reread: SRC16 ¶64: "“The leaders of a company, they have to be trustworthy people,” he says." Verbatim, Amodei to the author; the paragraph names no one; wording "without naming anyone" matches.
+- search: (SRC27) "trust" → the WSJ (¶77) reports Dario said he "couldn't work with Brockman" at his exit; it is a separate statement, it does not change the quote or show who it was about
+
+## F102 · confirmed
+- reread: SRC16 ¶71: "So in December 2020, Amodei, Clark, Amodei’s sister Daniela, researcher Chris Olah, and a handful of others departed OpenAI to start something new." Matches.
+- search: (SRC17) "leaving OpenAI" → "December 29, 2020 ... Today we’re announcing that Dario Amodei, VP of Research, is leaving OpenAI"; departure announced at an employee meeting "earlier this month"
+- search: (SRC27) "end of 2020" → WSJ ¶77: "Toward the end of 2020 ... Weeks later, Dario, Daniela and nearly a dozen other employees had left OpenAI"; (SRC01) "co-founded Anthropic in January 2021"; (web) Wikipedia: "In 2020, they left OpenAI along with nine other employees". December 2020 holds for Dario; the group's exits run to about January 2021
+- note: N0087 (minor) say "at the end of 2020"
+
+## F104 · confirmed
+- reread: SRC27 ¶62: "which he and his co-founders left in late 2020 over concerns about safety. But the reasons for their departure also include personal wounds that have never healed, including jockeying over more classic corporate issues such as power and credit." Matches; the article is by Keach Hagey and Berber Jin, WSJ, dated 28.03.2026 (¶48–50), reprinted by To Vima.
+- search: (web) "Dario Amodei GPT-3 led project compute share OpenAI left December 2020 Daniela Chris Olah" → reporting (Kevin Roose via secondary sites, NewsBytes "over vision and trust") also mixes safety and trust/governance; the tovima.com page appears as the WSJ text; no contradiction
+- note: N0088 (minor) as_of 2026-03-28 and WSJ byline
+
+## F105 · confirmed
+- reread: SRC01 ¶733–734 (Founder Voting Structure, after p. 14): "We believe that our seven co-founders, Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, / Sam McCandlish, and Christopher Olah, as a group, are distinctly equipped to be stewards of our mission." Same text at ¶12820–12821. `wd-factcheck reread` reports "quote not found" because the quote crosses a line break of the copy.
+- search: (SRC01) "co-founded Anthropic in January 2021" → each of the seven has a "co-founded Anthropic in January 2021" biography (¶12898–12935)
+- search: (web) "Anthropic seven co-founders Tom Brown Jared Kaplan Sam McCandlish" → The Week, SF Standard, Anthropic leadership page list the same seven; no contradiction
+- note: N0089 (minor) locator / quote across two lines
+
+## F120 · confirmed
+- reread: SRC28 ¶61 (Boris Cherny, 00:02:04): "There was no master plan. When I joined Anthropic, I was experimenting with different ways to use the model ... through the public API". Matches; Latent Space episode dated 7 May 2025; wording "Boris Cherny told Latent Space".
+- search: (web) "Boris Cherny Claude Code started side project terminal internal DAU chart vertical" → Pragmatic Engineer and others: side project begun in September 2024, first used Claude in the terminal, then spread to the core team; no contradiction
+
+## F123 · confirmed
+- reread: SRC28 ¶61: "I remember we had this DAU chart for internal users. And I was just watching it, and it was vertical, like, for days." Verbatim, Cherny's own account; type opinion and attribution match.
+- search: (web) "Boris Cherny Claude Code ... internal DAU chart vertical" → no other source shows the chart; self-reported, unverifiable; attributed as such
+
+## F128 · confirmed
+- reread: SRC29 ¶67: "In May–July 2026, around 39% of professional developers worldwide were using Claude Code at work, up from 18% in January 2026. In the United States, its adoption is even higher at 47%". All three figures match; ¶61–63: Developer Ecosystem Survey 2026, more than 15,000 professional developers.
+- search: (web) "JetBrains Developer Ecosystem Survey 2026 Claude Code 39% developers at work" → JetBrains blog (2026-08-18), ITmedia @IT (2026-09-21, incl. US 47%), Gigazine, Digital Today give the same 39% / 18%; no contradiction
+- note: N0090 (minor) vendor survey, keep the attribution and the sample size
+
+## F129 · confirmed
+- reread: SRC29 ¶67: "Claude Code is the most used AI coding tool for 31% of developers". Matches.
+- search: (web) same search as F128 → Digital Today "Claude Code overtakes GitHub Copilot"; no other figure found; see N0090
+
+## F132 · confirmed
+- reread: SRC35 ¶32–33 (ABC News, 5 Feb 2026): "viewed by some investors as a potential replacement for widely-used enterprise products"; plugins "released on Friday" for "legal, finance or data marketing". Matches; investors' view, attributed.
+- search: (web) "LegalZoom Thomson Reuters shares fell February 3 2026 Anthropic plugins percent" → Anthropic announced 11 open-source plugins for Claude Cowork on 30 January 2026; selloff from 3 Feb
+- note: N0091 (minor) plugins released 30 Jan, not February
+
+## F133 · confirmed
+- reread: SRC35 ¶34: "Thomson Reuters, a data and services firm, and legal-tech company Legalzoom.com each fell more than 15% on Tuesday" (Tuesday = 3 Feb 2026). Matches.
+- search: (SRC36) "Thomson Reuters" → ¶89: "legal giant Thomson Reuters slipped 18%"
+- search: (web) "LegalZoom Thomson Reuters shares fell February 3 2026" → Reuters-based: LegalZoom −19.7%; Thomson Reuters −16% (Morningstar) to nearly −18%; both above 15%; no contradiction
+
+## F134 · contested
+- reread: SRC36 ¶88 (ITPro, 5 Feb 2026): "the S&P 500 software and services index slipped nearly 5%, according to Reuters, losing $830 billion in market value in a week that saw six straight days of losses." Matches; ITPro citing Reuters.
+- search: (web) "Reuters S&P 500 software and services index $830 billion market value week" → only ITPro carries $830bn; the Reuters original not found; other coverage: more than $285bn wiped out in a single session; about $1 trillion since 28 January (different windows)
+- note: N0092 (major) one outlet only; attribute or use a range
+
+## F135 · confirmed
+- reread: SRC23 ¶44: "dragged the shares down to an intraday low of $73.85 on November 25, below the $83 price that institutional buyers paid". Matches.
+- search: (web) "Anthropic stock ANT intraday low $73.85 November 25 IPO" → Stocktwits and Coinpaper: low of $73.85 intraday on Wednesday 25 Nov, about 11% under $83; Seeking Alpha 52-week range 73.85–128.27; Motley Fool (SRC24 ¶222) "as low as $74"; no contradiction
+
+## F136 · contested
+- reread: SRC23 ¶29: "jumped 9.3% on Thursday, December 3, to a record high of $122.18"; ¶45: "ending with Thursday’s close at $122.18"; ¶46: "may have briefly reached an intraday peak of $123.20". Quote matches.
+- search: (web) "Anthropic ANT closed December 3 2026 close price record $121.04 OR $122.18" → Yahoo Finance data (Seeking Alpha "previous close", FourWeekMBA daily closes) give $121.04 for 3 Dec; InsiderFinance calls $122.18 an intraday record; Aiera says close $122.18 (citing Reuters)
+- search: (web) "Anthropic shares December 8 2026 stock price record high $128" → close $126.00 on 4 Dec (Seeking Alpha), 52-week high $128.27; so $122.18 was not the record after 4 Dec
+- note: N0093 (major) close disputed and record superseded
+
+## F137 · contested
+- reread: SRC23 ¶30: "Anthropic’s market capitalization is about $1.63 trillion." Matches; Crypto Briefing's figure.
+- search: (web) "Anthropic shares December 8 2026 stock price record high $128" → Equiti "valuation to $1.62 trillion"; FourWeekMBA "worth about $1.6 trillion"; vendors differ (share count, price)
+- note: N0094 (major) say "about $1.6 trillion"
+
+## F138 · corrected
+- reread: SRC24 ¶213, ¶222: "By Trevor Jennewine – Dec 8, 2026 at 4:48AM EST"; "It currently trades at $116, representing a 40% premium to the IPO price of $83. But the stock has fallen as low as $74 and surged as high as $128." Price, premium and range match; the article went out before the 8 Dec open, so $116 is the 7 Dec price.
+- search: (web) "Anthropic stock closes December 7 2026 ANT shares Monday" → Motley Fool 7 Dec 11:19 AM: "down 6.8%" at 10:55 a.m. from the 4 Dec close of $126.00 (≈ $117); no exact 7 Dec close found
+- search: (web) fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today → the price box on the page ($116.20, −1.92%) is labelled "As of 4:00 PM ET 12/10/26", the live quote, not 7 Dec
+- note: N0095 (minor) as_of 2026-12-07
+
+## F139 · confirmed
+- reread: SRC30 ¶95 (Futurism, 21 Nov 2026): "“It’s already a bubble,” Gary Gensler, an MIT economist and the former head of the US Securities and Exchange Commission, told CNN this week." Matches; Gensler's words to CNN, relayed by Futurism.
+- search: (web) "Gensler CNN \"already a bubble\" AI November 2026" → Inc., Anadolu Agency, Tom's Guide, Saudi Gazette report the same CNN interview (about 16 Nov 2026), "It's already a bubble", bust expected before the 2028 election; no contradiction (CNN original not opened)
+
+## F141 · confirmed
+- reread: SRC01 ¶2820–2823 (Risk Factors, p. 50): "Even minor degradations in model performance or increases in response latency could cause customers to reduce usage or switch to competitors." Verbatim; it is a risk factor; wording "the prospectus warns" matches.
+- search: (SRC01) "switch to competitors" → same risk-factor context (customer retention, rapid AI change); risk factors are standard disclosures, not a report of an event; no contradiction
+
+## F142 · confirmed
+- reread: SRC33 ¶44 (CBS/Joe Walsh via Yahoo, 27–28 Feb 2026): "\"America's warfighters will never be held hostage by the ideological whims of Big Tech. This decision is final,\" Hegseth wrote." Verbatim; Hegseth's post on X.
+- search: (web) "Hegseth \"held hostage by the ideological whims of Big Tech\" Anthropic supply chain risk" → Washington Times (27 Feb), Axios, AOL and PBS/AP quote the same two sentences; no contradiction
+
+## F143 · confirmed
+- reread: SRC33 ¶43: "Hegseth declared on X that effective immediately, \"no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity with Anthropic.\"" Verbatim, Hegseth's words.
+- search: (web) "Pentagon clarifies Anthropic supply chain risk designation scope ..." → at the formal notice (Bloomberg 5 Mar, NPR/Defense News/CBS 6 Mar 2026) a Pentagon official said the designation has "a narrow scope", restricting only use of Anthropic AI in Pentagon contracts; Microsoft and Lockheed said they could keep Claude outside Defense work. The quote stands; what applied was narrower
+- note: N0096 (major) later event narrows the ban
+
+## F144 · confirmed
+- reread: SRC34 ¶482–490 (BankInfoSecurity/ISMG, Emilia David, 14 Oct 2026): "Anthropic filed an anticipated appeal ... arguing that the case's far-reaching implications demand a larger panel of judges"; ¶488: rehearing by the full D.C. Circuit "of 11 judges". Matches; claim "Oct 2026".
+- search: (web) "Anthropic en banc petition D.C. Circuit supply chain risk rehearing denied OR granted December 2026" → MLex, Lawfare, unite.ai, Clearinghouse: petition filed 13 Oct 2026 (No. 26-1049); government opposition filed 18 Nov 2026; no report of a ruling found up to 11 Dec 2026; "still under appeal" holds
+
+## F145 · confirmed
+- reread: SRC01 ¶1623–1627 (summary data, note 2, p. 28): "$20.1 billion and $94.3 billion for the nine months ended September 30, 2025 and 2026, respectively"; cause "an increase in the fair value of our outstanding convertible promissory notes resulting from an increase in our enterprise valuation".
+- search: (SRC01) statement of operations ¶1568–1574 "Change in fair value of convertible notes, derivative liabilities, and SAFEs" → (20,107) and (94,324) $m; net loss ¶1599–1604 (104,039) $m for the nine months 2026, so $94.3bn of a $104.0bn net loss (F027); MD&A ¶8269–8278 same $94,324m, +$74.2bn, +369%; no contradiction
+- note: N0097 (minor) explain it is a fair-value accounting charge, not cash
+
 ## Files read
 - system/skills/wd-factcheck/SKILL.md
 - docs/system/stages/02-factcheck.md
@@ -373,6 +506,10 @@ Web searches: web search tool, 2026-12-10. EDGAR reads: `wd-research` fetcher an
 - (block B quote check, 2026-12-11) videos/002-anthropic/01_research/facts.json (F065, F066, F076, F077, F078; SRC06, SRC11, SRC13)
 - (block B quote check, 2026-12-11) .cache/sources/002-anthropic/sources/SRC06_anthropic_ceo_interview_why_he_quit_open.html, SRC11_judge_says_pentagon_s_measures_against_a.html, SRC13_dc_circuit_finds_pentagon_justified_in_l.html (pulled from Drive with wd-research drive pull, R6 clean; sha256 equal to facts.json)
 - (block B quote check, 2026-12-11, web) pbs.org live page of SRC11; courthousenews.com live page of SRC13 (HTTP 403, copy used); techcrunch.com 2026/08/28 Lin ruling; lawfaremedia.org en banc article (2026-10-15); search results only: aol.com, businesstoday.in, npr.org, fortune.com, mlex.com, thenextweb.com, unite.ai, hklaw.com
+- (v4 check, 2026-12-11, fourth session) CLAUDE.md; system/skills/wd-factcheck/SKILL.md; docs/system/stages/02-factcheck.md; docs/system/formats.md (facts.json, notes.json, counter_check.md sections); system/schemas/notes.schema.json; system/wdlib/factcheck.py (parse); system/wdlib/checks.py (K1 lines); system/wdlib/research.py (function list)
+- (v4 check) videos/002-anthropic/01_research/facts.json (v4: central_question, key facts F083–F145, sources); videos/002-anthropic/notes.json; videos/002-anthropic/01_research/counter_check.md
+- (v4 check) .cache/sources/002-anthropic/sources/ all 35 copies (sha256 re-computed; text copies made in the scratchpad); read: SRC01, SRC16, SRC17, SRC23, SRC24, SRC27, SRC28, SRC29, SRC30, SRC33, SRC34, SRC35, SRC36
+- (v4 check, web) en.wikipedia.org/wiki/Dario_Amodei; fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today; search results only: stocktwits.com, coinpaper.com, seekingalpha.com, fourweekmba.com, insiderfinance.io, aiera.blog, equiti.com, blog.jetbrains.com, atmarkit.itmedia.co.jp, digitaltoday.co.kr, washingtontimes.com, axios.com, pbs.org, npr.org, bloomberg.com, defensenews.com, cbsnews.com, itpro.com, deeplearning.ai, morningstar.com, eweek.com, mlex.com, lawfaremedia.org, unite.ai, clearinghouse.net, inc.com, aa.com.tr, tomsguide.com, moneywise.com, fortune.com, theweek.com, sfstandard.com, newsletter.pragmaticengineer.com, openai.com
 
 ## Quote check for block B (2026-12-11)
 Scope: the five quotes to be spoken or shown on screen. Source copies pulled from Drive (`wd-research drive pull`, "R6 clean"); sha256 of SRC06, SRC11, SRC13 equal to `facts.json`. Each `quote` was found verbatim in its copy with `wd-factcheck reread`.

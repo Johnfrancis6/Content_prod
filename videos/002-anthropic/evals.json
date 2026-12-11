@@ -21,6 +21,84 @@
    "method": "auto",
    "date": "2026-12-10",
    "version": "facts v2"
+  },
+  {
+   "id": "R1",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "facts v4",
+   "note": "7 calc script(s) re-run"
+  },
+  {
+   "id": "K1",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "version": "facts v4"
+  },
+  {
+   "id": "CA1",
+   "stage": "04",
+   "value": 0.5,
+   "threshold": "100 %",
+   "pass": null,
+   "method": "auto",
+   "date": "2026-12-11",
+   "note": "incomplete: CH20, CH21, CH30, CH31; not locked yet: CH20, CH21, CH30, CH31; casting not due yet (stage 04)"
+  },
+  {
+   "id": "CA5",
+   "stage": "04",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "P1",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11",
+   "note": "structure 1.0, facts 1.0, cut-off 2026-12-08"
+  },
+  {
+   "id": "P8",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "P2",
+   "stage": "03",
+   "value": 8,
+   "threshold": "≥ 3 of 8 (information only, D-13)",
+   "pass": null,
+   "method": "auto",
+   "date": "2026-12-11",
+   "note": "differences vs last 1: [8]"
+  },
+  {
+   "id": "P5",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-11"
   }
  ]
 }
