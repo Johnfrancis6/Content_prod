@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -1229,8 +1229,9 @@
    "locator": "interview transcript, first answer",
    "status": "verified",
    "risk": "normal",
-   "wording": "Amodei told Fortune…",
-   "calc": null
+   "wording": "Amodei told Fortune in July 2023 (Brainstorm Tech interview; article dated 26 Sep 2023)…",
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F066",
@@ -1244,8 +1245,9 @@
    "locator": "interview transcript, first answer",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
-   "calc": null
+   "wording": "Amodei told Fortune in July 2023 (Brainstorm Tech interview; article dated 26 Sep 2023)…",
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F067",
@@ -1427,10 +1429,10 @@
    "as_of": "2026-02",
    "quote": "Anthropic CEO Dario Amodei refused to back down over concerns the company's products could be used for mass surveillance or autonomous armed drones.",
    "source": "SRC11",
-   "locator": "AP story, para 2",
+   "locator": "AP story, para 3",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "AP reported that Amodei refused to back down… ('autonomous armed drones' is AP's wording; keep the AP attribution)",
    "calc": null,
    "counter_check": "confirmed"
   },
@@ -1846,6 +1848,18 @@
   {
    "fact": "F082",
    "why": "N0062: new fact, the D.C. Circuit holding as a fact, limited to §4713 (SRC01)"
+  },
+  {
+   "fact": "F065",
+   "why": "block B quote check (counter_check.md, 2026-12-11): confirmed verbatim in SRC06 ¶34; wording dates the interview (July 2023), not the article (26 Sep 2023)"
+  },
+  {
+   "fact": "F066",
+   "why": "block B quote check: confirmed verbatim in SRC06 ¶34 (first of 'two things')"
+  },
+  {
+   "fact": "F078",
+   "why": "N0065: locator para 3; 'autonomous armed drones' is AP's wording, attribution kept"
   }
  ]
 }
