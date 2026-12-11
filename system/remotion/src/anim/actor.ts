@@ -1,7 +1,11 @@
 // An actor in a scene: rig v2 + action clips + the automatic layers that make a still body alive:
 // breathing and weight shifts, blinks at natural intervals, eyes on whoever speaks, brows on the line's tone,
 // a mouth that follows the voice (amplitude per frame + the word being said), listeners reacting.
-import {CAST, EXTRAS} from '../cast/nvidia001';
+import {CAST as CAST001, EXTRAS} from '../cast/nvidia001';
+import {CAST002} from '../cast/anthropic002';
+
+// every cast the rig can draw (ids do not overlap between videos: 001 = CH01–CH11, 002 adds CH20+)
+const CAST = [...CAST001, ...CAST002.filter((c) => !CAST001.some((x) => x.id === c.id))];
 import {buildClips, Action, CharState} from './actions';
 import {Pose, Build, Clip, standPose, evaluate, solve, Joints, BROWS, P2, clamp, lerp, ease} from './rig';
 import {FigLook, headRY} from './Figure';

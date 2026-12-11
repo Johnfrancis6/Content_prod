@@ -55,25 +55,33 @@
     "licence_ref": "LIC-EL-0010"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH20); Franco validates it at G1 before animation.",
     "outfit": "Mark: dark curly hair, a tall rounded mass + round-rimmed glasses (light resemblance from public photos, no caricature, D-50; traits to check on 2-3 dated photos before drawing). Adult (S04 on): plain mid-blue sweater or open-collar shirt, no tie. Student (S03, Princeton 2006): same hair, thinner, grey hoodie, backpack. Boy/teen (S02): smaller, same curls, striped tee, a physics book. Always with his caption card.",
     "status": "proposed",
     "poses": [
      "idle",
      "point",
      "shrug",
+     "hips",
      "think"
     ],
     "mouths": [
      "smile",
+     "grin",
+     "o",
      "flat",
-     "o"
+     "frown",
+     "talk"
     ],
     "brows": [
      "neutral",
      "raised",
-     "worried"
-    ]
+     "worried",
+     "angry",
+     "skeptic"
+    ],
+    "sheet": "03_cast/sheets/CH20_sheet.png",
+    "component": "system/remotion/src/cast/anthropic002.ts"
    }
   },
   {
@@ -97,24 +105,33 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH21); Franco validates it at G1 before animation.",
     "outfit": "Mark: long dark hair worn down + a single colour block coat (deep green, kept off brand colours). Silent: idle, walking, a box of belongings (S05). Light resemblance, no caricature (D-50); traits to check on dated photos. Always with her caption card.",
     "status": "proposed",
     "poses": [
      "idle",
      "point",
-     "think",
-     "hips"
+     "shrug",
+     "hips",
+     "think"
     ],
     "mouths": [
      "smile",
+     "grin",
+     "o",
      "flat",
-     "o"
+     "frown",
+     "talk"
     ],
     "brows": [
      "neutral",
-     "raised"
-    ]
+     "raised",
+     "worried",
+     "angry",
+     "skeptic"
+    ],
+    "sheet": "03_cast/sheets/CH21_sheet.png",
+    "component": "system/remotion/src/cast/anthropic002.ts"
    }
   },
   {
@@ -140,24 +157,33 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH22); Franco validates it at G1 before animation.",
     "outfit": "Mark: laptop always open on one arm + short dark hair; casual tee under an unzipped hoodie. Silent at a desk with a terminal on screen (S09) and as a drawn interview still in the hook (S01, no lip movement). Light resemblance, traits to check on dated photos (D-50). Always with his caption card.",
     "status": "proposed",
     "poses": [
      "idle",
      "point",
-     "think",
-     "shrug"
+     "shrug",
+     "hips",
+     "think"
     ],
     "mouths": [
      "smile",
+     "grin",
+     "o",
      "flat",
-     "o"
+     "frown",
+     "talk"
     ],
     "brows": [
      "neutral",
-     "raised"
-    ]
+     "raised",
+     "worried",
+     "angry",
+     "skeptic"
+    ],
+    "sheet": "03_cast/sheets/CH22_sheet.png",
+    "component": "system/remotion/src/cast/anthropic002.ts"
    }
   },
   {
@@ -481,9 +507,33 @@
     "status": "draft"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH41); Franco validates it at G1 before animation.",
     "outfit": "man in his late 30s, open-collar light-blue shirt, sleeves rolled, wine glass in hand, short sandy hair; no resemblance to any real person",
-    "status": "draft"
+    "status": "proposed",
+    "sheet": "03_cast/sheets/CH41_sheet.png",
+    "component": "system/remotion/src/cast/anthropic002.ts",
+    "poses": [
+     "idle",
+     "point",
+     "shrug",
+     "hips",
+     "think"
+    ],
+    "mouths": [
+     "smile",
+     "grin",
+     "o",
+     "flat",
+     "frown",
+     "talk"
+    ],
+    "brows": [
+     "neutral",
+     "raised",
+     "worried",
+     "angry",
+     "skeptic"
+    ]
    }
   },
   {
@@ -514,9 +564,33 @@
     "status": "draft"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
-    "outfit": "teenage girl, oversized yellow hoodie, dark ponytail, headphones round her neck, laptop with stickers (no real logos)",
-    "status": "draft"
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH43); Franco validates it at G1 before animation.",
+    "outfit": "teenage girl, oversized lilac hoodie (not yellow: amber is reserved for figures), dark hair in a bun, headphones round her neck in scenes, laptop with plain stickers (no real logos)",
+    "status": "proposed",
+    "sheet": "03_cast/sheets/CH43_sheet.png",
+    "component": "system/remotion/src/cast/anthropic002.ts",
+    "poses": [
+     "idle",
+     "point",
+     "shrug",
+     "hips",
+     "think"
+    ],
+    "mouths": [
+     "smile",
+     "grin",
+     "o",
+     "flat",
+     "frown",
+     "talk"
+    ],
+    "brows": [
+     "neutral",
+     "raised",
+     "worried",
+     "angry",
+     "skeptic"
+    ]
    }
   },
   {
@@ -546,9 +620,33 @@
     "status": "draft"
    },
    "look": {
-    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Described in script v5 (session 6), waiting for Franco's OK before any drawing (D-84 Q7)",
-    "outfit": "woman in her 40s, short red hair, green cardigan over a white shirt, clipboard; her robots: small rounded drawn robots with a simple drawn Claude mark on the chest (identification only, D-55)",
-    "status": "draft"
+    "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH44); Franco validates it at G1 before animation.",
+    "outfit": "woman in her 40s, short red hair, brown cardigan (not green: Daniela wears the deep-green coat), clipboard; her robots: small rounded drawn robots with a simple drawn Claude mark on the chest (identification only, D-55)",
+    "status": "proposed",
+    "sheet": "03_cast/sheets/CH44_sheet.png",
+    "component": "system/remotion/src/cast/anthropic002.ts",
+    "poses": [
+     "idle",
+     "point",
+     "shrug",
+     "hips",
+     "think"
+    ],
+    "mouths": [
+     "smile",
+     "grin",
+     "o",
+     "flat",
+     "frown",
+     "talk"
+    ],
+    "brows": [
+     "neutral",
+     "raised",
+     "worried",
+     "angry",
+     "skeptic"
+    ]
    }
   }
  ]

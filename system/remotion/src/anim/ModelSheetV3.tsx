@@ -4,7 +4,10 @@ import {StyleCtx, STYLES} from '../lib/style';
 import {Figure, FigLook, FigLight, Hand, HANDS_V3, LIGHT_DAY, LIGHT_LAMP, headRY} from './Figure';
 import {lookOf} from './actor';
 import {Build, EXPRESSIONS, EXPRESSION_IDS, HandShape, Pose, solve, standPose} from './rig';
-import {CAST} from '../cast/nvidia001';
+import {CAST as CAST001} from '../cast/nvidia001';
+import {CAST002} from '../cast/anthropic002';
+
+const CAST = [...CAST001, ...CAST002];
 
 // Model sheet v3 (session 12, U5; L3b C1–C3; D-84 Q11): one sheet per key character, validated by Franco
 // before animation (card 04). Turnaround, silhouette test, set light (Lamp / Daylight), 16 expressions, hands.
@@ -102,4 +105,5 @@ export const ModelSheetV3: React.FC<{id: string}> = ({id}) => {
     </StyleCtx.Provider>
   );
 };
-export const SHEET_V3_IDS = CAST.filter((c) => c.tier === 'key').map((c) => c.id);
+// 001: key characters only (as rendered in U5); 002: key and tertiary new characters (card 04, CA4)
+export const SHEET_V3_IDS = [...CAST001.filter((c) => c.tier === 'key').map((c) => c.id), ...CAST002.map((c) => c.id)];

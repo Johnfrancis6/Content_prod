@@ -41,6 +41,27 @@ const LightOverlay: React.FC<{id: string; light: FigLight; x0: number; x1: numbe
 
 export const headRY = (h?: HeadShape) => (PROPORTIONS.headH / 2) * (h?.h ?? 1);
 
+// curly crown (002, CH20): a ring of bumps over the top of the head, from ear to ear
+const curlyPath = (RX: number, RY: number, dx: number) => {
+  const n = 9;
+  const a0 = Math.PI * 1.02;
+  const a1 = Math.PI * 1.98;
+  const pt = (a: number, k: number) => [dx + Math.cos(a) * RX * k, -12 + Math.sin(a) * RY * k] as const;
+  let d = '';
+  for (let i = 0; i <= n; i++) {
+    const a = a0 + ((a1 - a0) * i) / n;
+    const [x, y] = pt(a, 1.1);
+    if (i === 0) d += `M ${x} ${y}`;
+    else d += ` A ${RX * 0.2} ${RX * 0.2} 0 0 1 ${x} ${y}`;
+  }
+  for (let i = n; i >= 0; i--) {
+    const a = a0 + ((a1 - a0) * i) / n;
+    const [x, y] = pt(a, 0.86);
+    d += ` L ${x} ${y - (i > 0 && i < n ? 6 : 0)}`;
+  }
+  return d + ' Z';
+};
+
 const eggPath = (top: number, bot: number, w: number) => {
   const h = bot - top;
   const cy = top + h / 2;
@@ -221,6 +242,7 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
             <path transform={`translate(${fx * 0.5} 0)`} d={`M -260 -200 L 260 -200 L 260 -52 C 120 -40, 60 -78, 10 -70 C -40 -62, -70 -40, -105 -50 C -130 -30, -145 10, -260 20 Z`} fill={hair} />
           )}
           {hairStyle === 'short' && <path d={`M -200 -200 L 200 -200 L 200 -58 C 120 -70, -120 -70, -200 -58 Z`} fill={hair} />}
+          {hairStyle === 'curly' && <path d={`M -200 -200 L 200 -200 L 200 -46 C 120 -62, -120 -62, -200 -46 Z`} fill={hair} />}
           {hairStyle === 'bald' && (
             <g fill={hair}>
               <ellipse cx={-RX + 14 + Math.max(0, fx)} cy={-8} rx={22} ry={46} />
@@ -237,6 +259,7 @@ const FigureInner: React.FC<{id: string; pose: Pose; j: Joints; b: Build; look: 
       )}
       {!back && hairStyle === 'short' && <path d={`M ${-RX + 4} -58 C -120 -70, 120 -70, ${RX - 4} -58`} stroke={s.ink} strokeWidth={s.detailW} fill="none" strokeLinecap="round" />}
       <Ink d={headD} />
+      {hairStyle === 'curly' && <Ink d={curlyPath(RX, RY, fx * 0.4 - hairShift * 0.4)} fill={hair} w={s.detailW} />}
       {hairStyle === 'swept' && (
         <g transform={`translate(${fx * 0.4 - hairShift * 0.4} 0)`}>
           <Ink d={`M ${-RX + 2} -44 C ${-RX - 24} ${-RY - 34}, ${-RX * 0.72} ${-RY - 96}, ${-RX * 0.16} ${-RY - 90} C ${RX * 0.36} ${-RY - 84}, ${RX + 4} ${-RY - 40}, ${RX - 4} -40 C ${RX * 0.62} -92, ${RX * 0.25} -86, ${-RX * 0.05} -84 C ${-RX * 0.4} -82, ${-RX * 0.72} -74, ${-RX + 4} -40 Z`} fill={hair} w={s.detailW} />

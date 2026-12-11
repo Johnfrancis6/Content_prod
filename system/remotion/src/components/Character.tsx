@@ -11,7 +11,7 @@ export type Mouth = 'smile' | 'grin' | 'o' | 'flat' | 'frown' | 'talk';
 export type Brows = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic';
 export type Pose = 'idle' | 'point' | 'shrug' | 'hips' | 'think';
 export type Outfit = 'hoodie' | 'jacket' | 'leather';
-export type HairStyle = 'side' | 'bun' | 'long' | 'short' | 'bald' | 'swept';
+export type HairStyle = 'side' | 'bun' | 'long' | 'short' | 'bald' | 'swept' | 'curly';
 // Head shape (D-50): w, h scale the head; square 2 = ellipse, higher = squarer; taper > 0 widens the top, < 0 the jaw.
 export type HeadShape = {w?: number; h?: number; square?: number; taper?: number};
 

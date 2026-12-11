@@ -1,2 +1,5 @@
 # 002-anthropic · model sheets
 Model sheets of 002's cast (stage 04, A3). CH02, CH03 and CH11 are reused from 001-nvidia as they are (card 04, D-84 Q1; copied from `videos/001-nvidia/03_cast/sheets/`). New characters (CH20, CH21, CH22, extras CH30, CH31) get their sheets here once Franco has OK'd their described look (`cast.json` > look, D-84 Q7); rendered by Remotion, never by an image generator (bible §9.1).
+
+## Session 6 (2026-12-11): sheets v3 rendered
+`CH20_sheet.png` (main look adult 2016–2026; Princeton, teen and boy looks are in `system/remotion/src/cast/anthropic002.ts`), `CH21`, `CH22`, `CH41`, `CH43`, `CH44`. Render: `cd system/remotion && npx remotion still src/index.ts SheetV3-CH20 out.png --browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`. New hair style `curly` (Figure.tsx) for CH20. Status `proposed`: Franco validates them at G1. Extras (CH30 silhouettes, CH31, CH40 teacher) use the shared extras look, no sheet of their own. Photo check of real people's traits (D-50): only the traits Franco OK'd in N0132 are drawn (hair, glasses, coat); no dated photos were looked at in this session.
