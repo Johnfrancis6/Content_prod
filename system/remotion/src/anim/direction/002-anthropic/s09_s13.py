@@ -7,14 +7,14 @@
 # B09.01 (v15) Boris (F120-F124) speaks his own words at his desk (Reconstruction card from the block); the terminal and the chart on his screen
 scene("B09.01", "engdesk", block="B09.01", recon=True, day=True, captions=["Boris Cherny"],
       cast=[actor("CH22", "2024–2025", 760, 0.3, [A("look-down", "B09.01+0.4", d=120), A("nod", "L09.01.06+1.0", amount=5)], seated=True, seat=118)],
-      items=[{"kind": "papers", "papers": [paper("screen", "L09.01.02", 1380, 380, w=620, h=380, mode="terminal", lines=[{"text": "♪ now playing …", "t": T("L09.01.03")}, {"text": "$ claude edit", "t": T("L09.01.04+0.6")}]),
-                                           paper("chart", "L09.01.05", 1380, 380, w=620, h=380, title="internal users (his memory)", colour="#2f6f4f",
+      items=[{"kind": "papers", "papers": [paper("screen", "L09.01.02", 1300, 440, w=620, h=380, mode="terminal", lines=[{"text": "♪ now playing …", "t": T("L09.01.03")}, {"text": "$ claude edit", "t": T("L09.01.04+0.6")}]),
+                                           paper("chart", "L09.01.05", 1300, 440, w=620, h=380, title="internal users (his memory)", colour="#2f6f4f",
                                                  pts=[[0, 0.04], [0.3, 0.06], [0.5, 0.1], [0.55, 0.5], [0.6, 0.95]], tDraw0="L09.01.05+0.6", tDraw1="L09.01.06+2.0")]}])
 fs("B09.01", "B09.01", "L09.01.02", "wide", ["CH22"], "Boris Cherny at his desk; no master plan", move="push-in")
-ins("B09.01", "L09.01.02", "L09.01.03", [1380, 380, 1.6], [1380, 380, 1.66], "his first terminal tool", size="insert")
+ins("B09.01", "L09.01.02", "L09.01.03", [1300, 440, 1.6], [1300, 440, 1.66], "his first terminal tool", size="insert")
 fs("B09.01", "L09.01.03", "L09.01.04", "medium", ["CH22"], "it reacted to the music he played")
 fs("B09.01", "L09.01.04", "L09.01.05", "close-up", ["CH22"], "then the terminal, and the ability to code")
-ins("B09.01", "L09.01.05", "L09.01.06", [1380, 380, 1.6], [1380, 360, 1.7], "colleagues start using it: the chart", size="insert")
+ins("B09.01", "L09.01.05", "L09.01.06", [1300, 440, 1.6], [1300, 420, 1.7], "colleagues start using it: the chart", size="insert")
 fs("B09.01", "L09.01.06", "L09.01.07", "close-up", ["CH22"], "vertical, like, for days", move="hold")
 fs("B09.01", "L09.01.07", "B09.01:end", "wide", ["CH22"], "a side project becomes a core tool", move="pull-back")
 
@@ -63,8 +63,8 @@ scene("B10.01a", "ipodesk", block="B10.01", recon=True, day=False, lamp="low",
       items=[{"kind": "papers", "papers": [paper("note", "B10.01+0.1", 960, 300, w=700, h=200, font=60, lines=[{"text": "2025: $4.6 billion", "fig": "$4.6 billion"}])]}])
 def _room(sid, n, date, val, t0):
     staff = [actor("CH31%s" % "abc"[i], "CH31 desk staff", 520 + 340 * i, 0.4 if i % 2 == 0 else -0.4, [A("nod", t0 + "+0.8", amount=5)], cast="CH31", silent=True) for i in range(n)]
-    scene(sid, "office", block="B10.01", recon=True, day=True, cast=staff,
-          items=[{"kind": "papers", "papers": [paper("note", t0, 1560, 300, w=460, h=220, font=52, rot=2, lines=[{"text": date}, {"text": val, "fig": val}])]}])
+    scene(sid, "nightroom", block="B10.01", recon=True, day=True, cast=staff,
+          items=[{"kind": "papers", "papers": [paper("note", t0, 1300, 330, w=420, h=210, font=50, rot=2, lines=[{"text": date}, {"text": val, "fig": val}])]}])
 _room("B10.01c", 1, "Sept 2025", "$183bn", "L10.01.06")
 _room("B10.01d", 2, "Feb 2026", "$380bn", "L10.01.07")
 _room("B10.01e", 3, "May 2026", "$965bn", "L10.01.08")
@@ -96,18 +96,18 @@ ins("B10.03", E102, E103, [960, 560, 1.0], [960, 560, 1.04], "a small office in 
 # B10.04 the selloff (F132, F133, ABC News); then the government corridor
 TICK = [{"name": "Thomson Reuters", "label": "▼ more than 15 %", "fact": "F133", "t": T("L10.04.03+2.6")}, {"name": "LegalZoom", "label": "▼ more than 15 %", "fact": "F133", "t": T("L10.04.03+4.0")},
         {"name": "software · · ·", "label": "▼", "t": T("L10.04.03+1.2")}, {"name": "software · · ·", "label": "▼", "t": T("L10.04.03+1.6")}, {"name": "software · · ·", "label": "▼", "t": T("L10.04.03+2.0")}]
-scene("B10.04a", "office", block="B10.04", recon=True, day=True, start=E103,
+scene("B10.04a", "engdesk", block="B10.04", recon=True, day=True, start=E103,
       cast=[actor("CH31a", "CH31 desk staff", 420, 0.5, [A("look-down", "L10.04.03+1.0", d=90)], cast="CH31", silent=True),
             actor("CH31b", "CH31 floor staff", 820, 0.4, [A("cross", "L10.04.03+2.4", d=120)], cast="CH31", silent=True)],
       items=[{"kind": "card", "text": "30 January 2026 · Claude Cowork plugins", "t0": E103 + 0.2, "t1": T("L10.04.02"), "y": 120},
              {"kind": "papers", "papers": [paper("note", "L10.04.01+2.6", 1400, 330, w=600, h=200, font=44, lines=[{"text": "legal · finance · marketing"}]),
-                                           paper("tickers", "L10.04.03", 1400, 400, w=640, h=360, rows=TICK)]}])
+                                           paper("tickers", "L10.04.03", 1400, 420, w=900, h=380, rows=TICK)]}])
 scene("B10.04c", "govcorridor", block="B10.04", orderT=1e9)
 fs("B10.04", E103, "L10.04.01+2.6", "wide", ["CH31a", "CH31b"], "late January 2026: an office of traders, plugins for office work", scene="B10.04a")
 ins("B10.04", "L10.04.01+2.6", "L10.04.02", [1400, 330, 1.6], [1400, 330, 1.66], "legal, finance and marketing", scene="B10.04a", size="insert")
 fs("B10.04", "L10.04.02", "L10.04.03", "medium", ["CH31a"], "some investors saw a replacement for business software (ABC News)", scene="B10.04a")
 ins("B10.04", "L10.04.03", "L10.04.03+2.4", [1400, 400, 1.5], [1400, 400, 1.56], "days later, the screens turn red", scene="B10.04a", size="insert")
-ins("B10.04", "L10.04.03+2.4", "L10.04.04", [1400, 380, 1.7], [1400, 360, 1.76], "Thomson Reuters and LegalZoom, more than 15 % each", scene="B10.04a", size="insert")
+ins("B10.04", "L10.04.03+2.4", "L10.04.04", [1400, 380, 1.5], [1400, 370, 1.56], "Thomson Reuters and LegalZoom, more than 15 % each", scene="B10.04a", size="insert")
 ins("B10.04", "L10.04.04", "B10.04:end", [960, 540, 1.0], [960, 540, 1.06], "weeks later, the government moved", scene="B10.04c", size="wide")
 
 # ---------------- S11 no to the Pentagon (cold grey key) ----------------
@@ -157,17 +157,17 @@ desk("B12.01c", "B12.01", [paper("note", "L12.01.03", 640, 420, w=760, h=260, fo
                            paper("note", "L12.01.03+1.8", 1320, 420, w=760, h=260, font=48, rot=2, lines=[{"text": "raised: 980 million"}, {"text": "at $83 a share", "fig": "$83"}]),
                            paper("stamp", "L12.01.04", 960, 780, w=760, text="$81.34 billion · base deal", font=60, colour="#3f6dff", rot=-3)], file=True, lampCone={"x": 960, "y": 560})
 scene("B12.01d", "ipodesk", block="B12.01", recon=True, day=False, lamp="high",
-      cast=[actor("CH11", "2022", 1120, -0.4, [A("point", "L12.01.06", at=[960, 300], hand="R", d=60, amount=20, out=24)], seated=True, seat=118),
+      cast=[actor("CH11", "2022", 1120, -0.4, [A("point", "L12.01.06", at=[1500, 500], hand="R", d=60, amount=20, out=24)], seated=True, seat=118),
             actor("CH03", "1995–1999", 560, 0.5, [A("look-down", "L12.01.06+2.0", d=90)])],
-      items=[{"kind": "papers", "papers": [paper("note", "L12.01.05", 960, 230, w=720, h=170, font=40, lines=[{"text": "the banks' extra shares"}, {"text": "used in full", "t": T("L12.01.05+3.0")}]),
-                                           paper("note", "L12.01.06", 960, 420, w=760, h=190, font=40, rot=1, lines=[{"text": "+ $26.0 billion, same price", "fig": "$26.0 billion"}, {"text": "7 chip and cloud partners · no vote", "t": T("L12.01.06+2.6")}])]}])
+      items=[{"kind": "papers", "papers": [paper("note", "L12.01.05", 1560, 330, w=560, h=170, font=36, lines=[{"text": "the banks' extra shares"}, {"text": "used in full", "t": T("L12.01.05+3.0")}]),
+                                           paper("note", "L12.01.06", 1560, 540, w=600, h=190, font=34, rot=1, lines=[{"text": "+ $26.0 billion, same price", "fig": "$26.0 billion"}, {"text": "7 chip and cloud partners · no vote", "t": T("L12.01.06+2.6")}])]}])
 fs("B12.01", "B12.01", "L12.01.02", "close-up", ["CH03"], "the night before the listing: remind me what happens", scene="B12.01a")
 fs("B12.01", "L12.01.02", "L12.01.03", "medium", ["CH11"], "the first sale to the public; then anyone can trade", scene="B12.01a")
 ins("B12.01", "L12.01.03", "L12.01.03+1.8", [640, 420, 1.4], [640, 420, 1.46], "the first plan", scene="B12.01c")
 ins("B12.01", "L12.01.03+1.8", "L12.01.04", [1320, 420, 1.4], [1320, 420, 1.46], "raised: more shares, higher price", scene="B12.01c")
 ins("B12.01", "L12.01.04", "L12.01.05", [960, 760, 1.3], [960, 780, 1.38], "the base deal: $81.3 billion", scene="B12.01c")
 fs("B12.01", "L12.01.05", "L12.01.06", "wide", ["CH03", "CH11"], "the banks used their right in full", scene="B12.01d")
-ins("B12.01", "L12.01.06", "L12.01.06+3.0", [960, 330, 1.6], [960, 340, 1.66], "another $26.0 billion at the same price", scene="B12.01d", size="insert")
+ins("B12.01", "L12.01.06", "L12.01.06+3.0", [1560, 470, 1.6], [1560, 480, 1.66], "another $26.0 billion at the same price", scene="B12.01d", size="insert")
 fs("B12.01", "L12.01.06+3.0", "B12.01:end", "close-up", ["CH03"], "shares that carry no vote", scene="B12.01d", move="hold")
 
 # B12.02 the bell: the hook's frozen floor comes back to life (HookOpen002 replays: $83.00 → $111.50, N0151)
@@ -198,7 +198,7 @@ ins("B12.03", "L12.03.09+2.0", E123, [960, 900, 1.3], [960, 900, 1.34], "for now
 
 # B12.04 after the bell (F135, F136, Gensler/CNN, prospectus risk factor): the stock line by hand; price axis 60-130
 V = lambda p: round((p - 60) / 70, 3)
-scene("B12.04a", "office", block="B12.04", day=True, start=E123,
+scene("B12.04a", "engdesk", block="B12.04", day=True, start=E123,
       cast=[actor("CH31a", "CH31 desk staff", 420, 0.5, [A("look-down", "L12.04.01+2.0", d=90)], cast="CH31", silent=True),
             actor("CH31b", "CH31 floor staff", 820, 0.4, [A("nod", "L12.04.02+1.0", amount=5)], cast="CH31", silent=True)],
       items=[{"kind": "papers", "papers": [paper("chart", E123 + 0.1, 1380, 400, w=760, h=440, title="sketch: only the marked points are documented", ref=V(83), refLabel="IPO price $83",

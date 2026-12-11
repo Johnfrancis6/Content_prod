@@ -1602,7 +1602,7 @@
    "block": "B06.01",
    "start": 232.709,
    "end": 255.672,
-   "set": "office",
+   "set": "engdesk",
    "cast": [
     {
      "id": "CH31a",
@@ -1616,8 +1616,8 @@
       {
        "do": "point",
        "at": [
-        1200,
-        380
+        1100,
+        400
        ],
        "hand": "R",
        "d": 60,
@@ -1630,7 +1630,7 @@
      "id": "CH31b",
      "cast": "CH31",
      "look": "CH31 floor staff",
-     "x": 860,
+     "x": 760,
      "ground": 880,
      "scale": 0.62,
      "tw": 0.4,
@@ -1652,10 +1652,10 @@
       {
        "k": "loop",
        "t0": 243.359,
-       "x": 1400,
-       "y": 400,
-       "w": 620,
-       "h": 440,
+       "x": 1250,
+       "y": 420,
+       "w": 560,
+       "h": 400,
        "labels": [
         "answer",
         "critique",
@@ -2021,7 +2021,7 @@
        "k": "cutouts",
        "t0": 300.981,
        "x": 1400,
-       "y": 420,
+       "y": 480,
        "w": 760,
        "h": 380,
        "items": [
@@ -2236,8 +2236,8 @@
       {
        "k": "screen",
        "t0": 369.108,
-       "x": 1380,
-       "y": 380,
+       "x": 1300,
+       "y": 440,
        "w": 620,
        "h": 380,
        "mode": "terminal",
@@ -2255,8 +2255,8 @@
       {
        "k": "chart",
        "t0": 377.768,
-       "x": 1380,
-       "y": 380,
+       "x": 1300,
+       "y": 440,
        "w": 620,
        "h": 380,
        "title": "internal users (his memory)",
@@ -2676,7 +2676,7 @@
    "block": "B10.01",
    "start": 441.148,
    "end": 477.489,
-   "set": "office",
+   "set": "nightroom",
    "cast": [
     {
      "id": "CH31a",
@@ -2704,11 +2704,11 @@
       {
        "k": "note",
        "t0": 464.347,
-       "x": 1560,
-       "y": 300,
-       "w": 460,
-       "h": 220,
-       "font": 52,
+       "x": 1300,
+       "y": 330,
+       "w": 420,
+       "h": 210,
+       "font": 50,
        "rot": 2,
        "lines": [
         {
@@ -2731,7 +2731,7 @@
    "block": "B10.01",
    "start": 441.148,
    "end": 477.489,
-   "set": "office",
+   "set": "nightroom",
    "cast": [
     {
      "id": "CH31a",
@@ -2776,11 +2776,11 @@
       {
        "k": "note",
        "t0": 469.467,
-       "x": 1560,
-       "y": 300,
-       "w": 460,
-       "h": 220,
-       "font": 52,
+       "x": 1300,
+       "y": 330,
+       "w": 420,
+       "h": 210,
+       "font": 50,
        "rot": 2,
        "lines": [
         {
@@ -2803,7 +2803,7 @@
    "block": "B10.01",
    "start": 441.148,
    "end": 477.489,
-   "set": "office",
+   "set": "nightroom",
    "cast": [
     {
      "id": "CH31a",
@@ -2865,11 +2865,11 @@
       {
        "k": "note",
        "t0": 473.312,
-       "x": 1560,
-       "y": 300,
-       "w": 460,
-       "h": 220,
-       "font": 52,
+       "x": 1300,
+       "y": 330,
+       "w": 420,
+       "h": 210,
+       "font": 50,
        "rot": 2,
        "lines": [
         {
@@ -2992,7 +2992,7 @@
    "block": "B10.04",
    "start": 494.82300000000004,
    "end": 518.342,
-   "set": "office",
+   "set": "engdesk",
    "cast": [
     {
      "id": "CH31a",
@@ -3059,9 +3059,9 @@
        "k": "tickers",
        "t0": 507.73,
        "x": 1400,
-       "y": 400,
-       "w": 640,
-       "h": 360,
+       "y": 420,
+       "w": 900,
+       "h": 380,
        "rows": [
         {
          "name": "Thomson Reuters",
@@ -3544,8 +3544,8 @@
       {
        "do": "point",
        "at": [
-        960,
-        300
+        1500,
+        500
        ],
        "hand": "R",
        "d": 60,
@@ -3582,11 +3582,11 @@
       {
        "k": "note",
        "t0": 611.521,
-       "x": 960,
-       "y": 230,
-       "w": 720,
+       "x": 1560,
+       "y": 330,
+       "w": 560,
        "h": 170,
-       "font": 40,
+       "font": 36,
        "lines": [
         {
          "text": "the banks' extra shares"
@@ -3600,11 +3600,11 @@
       {
        "k": "note",
        "t0": 616.667,
-       "x": 960,
-       "y": 420,
-       "w": 760,
+       "x": 1560,
+       "y": 540,
+       "w": 600,
        "h": 190,
-       "font": 40,
+       "font": 34,
        "rot": 1,
        "lines": [
         {
@@ -3819,7 +3819,7 @@
    "block": "B12.04",
    "start": 666.375,
    "end": 693.621,
-   "set": "office",
+   "set": "engdesk",
    "cast": [
     {
      "id": "CH31a",
@@ -6595,7 +6595,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -6604,13 +6604,13 @@
     "move": "slow push-in",
     "why": "answer, critique, revise, learn",
     "from": [
-     1400,
-     400,
+     1250,
+     420,
      1.6
     ],
     "to": [
-     1400.0,
-     400.0,
+     1250.0,
+     420.0,
      1.6400000000000001
     ]
    }
@@ -6626,7 +6626,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -7767,13 +7767,13 @@
     "move": "slow push-in",
     "why": "his first terminal tool",
     "from": [
-     1380,
-     380,
+     1300,
+     440,
      1.6
     ],
     "to": [
-     1380,
-     380,
+     1300,
+     440,
      1.66
     ]
    }
@@ -7846,13 +7846,13 @@
     "move": "slow push-in",
     "why": "colleagues start using it: the chart",
     "from": [
-     1380,
-     380,
+     1300,
+     440,
      1.6
     ],
     "to": [
-     1380.0,
-     370.0,
+     1300.0,
+     430.0,
      1.65
     ]
    }
@@ -8772,7 +8772,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -8803,7 +8803,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -8858,7 +8858,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -8889,7 +8889,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -8900,12 +8900,12 @@
     "from": [
      1400,
      380,
-     1.7
+     1.5
     ],
     "to": [
      1400.0,
-     370.0,
-     1.73
+     375.0,
+     1.53
     ]
    }
   },
@@ -8920,7 +8920,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -10031,13 +10031,13 @@
     "move": "slow push-in",
     "why": "another $26.0 billion at the same price",
     "from": [
-     960,
-     330,
+     1560,
+     470,
      1.6
     ],
     "to": [
-     960,
-     340,
+     1560,
+     480,
      1.66
     ]
    }
@@ -10528,7 +10528,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -10559,7 +10559,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],
@@ -10590,7 +10590,7 @@
      "kind": "component",
      "name": "Set",
      "props": {
-      "set": "office"
+      "set": "engdesk"
      }
     }
    ],

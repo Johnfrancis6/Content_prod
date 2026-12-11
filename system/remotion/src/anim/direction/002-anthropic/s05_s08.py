@@ -94,16 +94,16 @@ scene("B06.01a", "office", block="B06.01", items=[{"kind": "filecards", "cards":
       cast=[actor("CH20", "adult 2016–2026", 1060, -0.3, [A("look-down", "B06.01+0.3", d=60)], silent=True)])
 desk("B06.01b", "B06.01", [paper("doc", "L06.01.02", 960, 540, w=1000, h=640, title="Constitutional AI: Harmlessness from AI Feedback", rows=8, hl={"row": 4, "t": T("L06.01.03")},
                                  quote="the only human oversight is provided through a list of rules or principles", source="arXiv, Dec 2022 (F109)", qt="L06.01.03", qfont=28)], file=True)
-scene("B06.01c", "office", block="B06.01", recon=True, day=True,
-      cast=[actor("CH31a", "CH31 desk staff", 520, 0.5, [A("point", "L06.01.04+0.4", at=[1200, 380], hand="R", d=60)], cast="CH31", silent=True),
-            actor("CH31b", "CH31 floor staff", 860, 0.4, [A("nod", "L06.01.05+0.6", amount=5)], cast="CH31", silent=True)],
-      items=[{"kind": "papers", "papers": [paper("loop", "L06.01.04", 1400, 400, w=620, h=440, labels=["answer", "critique", "revise", "learn"],
+scene("B06.01c", "engdesk", block="B06.01", recon=True, day=True,
+      cast=[actor("CH31a", "CH31 desk staff", 520, 0.5, [A("point", "L06.01.04+0.4", at=[1100, 400], hand="R", d=60)], cast="CH31", silent=True),
+            actor("CH31b", "CH31 floor staff", 760, 0.4, [A("nod", "L06.01.05+0.6", amount=5)], cast="CH31", silent=True)],
+      items=[{"kind": "papers", "papers": [paper("loop", "L06.01.04", 1250, 420, w=560, h=400, labels=["answer", "critique", "revise", "learn"],
                                                  ts=[T("L06.01.04"), T("L06.01.04+1.6"), T("L06.01.04+3.2"), T("L06.01.04+4.8")])]}])
 fs("B06.01", "B06.01", "L06.01.02", "medium", ["CH20"], "the CEO; their first answer was a method", scene="B06.01a")
 ins("B06.01", "L06.01.02", "L06.01.03", [960, 540, 1.0], [960, 520, 1.06], "December 2022: the paper", scene="B06.01b")
 ins("B06.01", "L06.01.03", "L06.01.04", [960, 620, 1.3], [960, 640, 1.36], "only a list of rules, or principles", scene="B06.01b")
 fs("B06.01", "L06.01.04", "L06.01.04+2.4", "wide", ["CH31a", "CH31b"], "2022: two researchers draw the loop on the whiteboard", scene="B06.01c")
-ins("B06.01", "L06.01.04+2.4", "L06.01.05", [1400, 400, 1.6], [1400, 400, 1.68], "answer, critique, revise, learn", scene="B06.01c", size="insert")
+ins("B06.01", "L06.01.04+2.4", "L06.01.05", [1250, 420, 1.6], [1250, 420, 1.68], "answer, critique, revise, learn", scene="B06.01c", size="insert")
 fs("B06.01", "L06.01.05", "B06.01:end", "medium", ["CH31a"], "marking its own homework with the rulebook open", scene="B06.01c", move="hold")
 
 # B06.02 Claude, 14 March 2023 (F112); partners on sticky notes; revenue counter $0 (F021)
@@ -147,7 +147,7 @@ scene("B07.02", "robots", block="B07.02", recon=True, day=True,
       cast=[actor("CH44", "2026", 300, 0.5, [A("point", "L07.02.02+0.3", at=[1300, 420], hand="R", d=50), A("nod", "L07.02.04+1.0", amount=5)]),
             actor("CH02", "2017 miner", 940, 0.4, [A("open", "L07.02.03", hand="R", d=60)])],
       items=[{"kind": "card", "text": "March 2024", "t0": T("B07.02") + 0.2, "t1": T("L07.02.02"), "y": 120},
-             {"kind": "papers", "papers": [paper("cutouts", "B07.02", 1400, 420, w=760, h=380, items=CUT, tArrows="L07.02.03+0.6")]}])
+             {"kind": "papers", "papers": [paper("cutouts", "B07.02", 1400, 480, w=760, h=380, items=CUT, tArrows="L07.02.03+0.6")]}])
 desk("B07.02b", "B07.02", [paper("note", "L07.02.06+2.0", 960, 500, w=900, h=320, font=80, lines=[{"text": "2024: $386 million", "fig": "$386 million"}])], file=True)
 fs("B07.02", "B07.02", "L07.02.01+3.0", "wide", ["CH44", "CH02"], "March 2024: the boss and her developer at one screen", move="push-in")
 ins("B07.02", "L07.02.01+3.0", "L07.02.02", [1400, 420, 1.6], [1400, 420, 1.68], "Haiku, Sonnet and Opus on her screen", size="insert")
