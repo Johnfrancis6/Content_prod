@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "version": 6,
+ "version": 7,
  "locked": false,
  "sections": [
   {
@@ -3117,9 +3117,9 @@
       {
        "id": "L12.03.05",
        "speaker": "NARRATOR",
-       "tone": "calm",
+       "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "Remember the loans that can turn into shares? As the company's value rose, those shares became worth more.",
        "facts": [
         "F030"

@@ -630,7 +630,7 @@ NARRATOR (tension): Then the number that scares people. In the first nine months
 CH03 (tension): Hold on. They lost that much? In a few months?
 CH11 (calm): Read the note under it.
 NARRATOR (reveal): Of that loss, {{$94.3 billion}} is an accounting charge [F145].
-NARRATOR (calm): Remember the loans that can turn into shares? As the company's value rose, those shares became worth more [F030].
+NARRATOR (question, relaunch): Remember the loans that can turn into shares? As the company's value rose, those shares became worth more [F030].
 NARRATOR (calm): So the notes were marked up. On paper, that counts as a loss. No cash went out for it [F030].
 CH11 (irony): The more they're worth, the more they lose.
 CH03 (question): And the cash?
