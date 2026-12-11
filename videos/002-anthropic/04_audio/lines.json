@@ -1,0 +1,4856 @@
+{
+ "video": "002-anthropic",
+ "script_version": 14,
+ "date": "2026-12-11",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "lines": [
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "This is Anthropic.",
+   "spoken": "This is Anthropic.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 4,
+   "take_file": "r1239/L01.02.01.wav",
+   "seed": 1239,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.304
+    },
+    {
+     "seed": 1236,
+     "wer": 0.333,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1238,
+     "wer": 0.0,
+     "f0_ratio": 1.358
+    },
+    {
+     "seed": 1239,
+     "wer": 0.0,
+     "f0_ratio": 1.214
+    },
+    {
+     "seed": 1240,
+     "wer": 0.333,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 1.014,
+   "words_per_s": 2.96,
+   "heard": "This is Anthropic.",
+   "wer": 0.0,
+   "f0_ratio": 1.214,
+   "end_db": -13.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The company behind one of the biggest stock-market debuts in history.",
+   "spoken": "The company behind one of the biggest stock-market debuts in history.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L01.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 3.51,
+   "words_per_s": 3.42,
+   "heard": "The company behind one of the biggest stock market debuts in history.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -59.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.04.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Who could have guessed that a company this young would grow this fast?",
+   "spoken": "Who could have guessed that a company this young would grow this fast?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.04.01.wav",
+   "take": 2,
+   "take_file": "s1236/L01.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 3.366,
+   "words_per_s": 3.86,
+   "heard": "Who could have guessed that a company this young would grow this fast?",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -49.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.05.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So: how did they raise $81 billion?",
+   "spoken": "So: how did they raise eighty-one billion dollars?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.05.01.wav",
+   "take": 2,
+   "take_file": "s1236/L01.05.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 2.721,
+   "words_per_s": 3.31,
+   "heard": "So how did they raise $81 billion?",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -62.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.05.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And who is behind it?",
+   "spoken": "And who is behind it?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.05.02.wav",
+   "take": 1,
+   "take_file": "s1235/L01.05.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.88,
+   "words_per_s": 5.68,
+   "heard": "and who is behind it.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -18.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.07.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "To find out, let's go back to the beginning: San Francisco, 1983.",
+   "spoken": "To find out, let's go back to the beginning: San Francisco, nineteen eighty-three.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L01.07.01.wav",
+   "take": 1,
+   "take_file": "s1235/L01.07.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.863
+    }
+   ],
+   "duration_s": 4.263,
+   "words_per_s": 3.28,
+   "heard": "To find out, let's go back to the beginning. San Francisco, 1983.",
+   "wer": 0.0,
+   "f0_ratio": 1.063,
+   "end_db": -33.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Dario Amodei was born there, to a Jewish mother and an Italian father.",
+   "spoken": "Dario Amodei was born there, to a Jewish mother and an Italian father.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.077,
+     "f0_ratio": 0.963
+    },
+    {
+     "seed": 1236,
+     "wer": 0.077,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 3.878,
+   "words_per_s": 3.35,
+   "heard": "Dario Amadei was born there to a Jewish mother and an Italian father.",
+   "wer": 0.077,
+   "f0_ratio": 0.963,
+   "end_db": -33.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "His mother, Elena Engel, ran renovation projects for libraries in Berkeley and San Francisco.",
+   "spoken": "His mother, Elena Engel, ran renovation projects for libraries in Berkeley and San Francisco.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 2,
+   "take_file": "s1236/L02.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.986
+    }
+   ],
+   "duration_s": 5.283,
+   "words_per_s": 2.65,
+   "heard": "His mother, Elena Engel, ran renovation projects for libraries in Berkeley and San Francisco.",
+   "wer": 0.0,
+   "f0_ratio": 0.986,
+   "end_db": -46.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "His father, Riccardo, was a trained leathersmith.",
+   "spoken": "His father, Riccardo, was a trained leathersmith.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.01.03.wav",
+   "take": 2,
+   "take_file": "s1236/L02.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.143,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1236,
+     "wer": 0.143,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 3.028,
+   "words_per_s": 2.31,
+   "heard": "His father, Ricardo, was a trained leathersmith.",
+   "wer": 0.143,
+   "f0_ratio": 0.983,
+   "end_db": -23.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Years later, Dario said what they gave him.",
+   "spoken": "Years later, Dario said what they gave him.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L02.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 2.626,
+   "words_per_s": 3.05,
+   "heard": "Years later, Dario said what they gave him.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -35.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "CH20",
+   "tone": "calm",
+   "text": "They gave me a sense of right and wrong and what was important in the world.",
+   "spoken": "They gave me a sense of right and wrong and what was important in the world.",
+   "ref_clip": "CH20_sample.mp3",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.878
+    }
+   ],
+   "duration_s": 3.555,
+   "words_per_s": 4.5,
+   "heard": "They gave me a sense of right and wrong and what was important in the world.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -24.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "As a teenager, he cared almost only about math and physics.",
+   "spoken": "As a teenager, he cared almost only about math and physics.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 3.536,
+   "words_per_s": 3.11,
+   "heard": "As a teenager, he cared almost only about math and physics.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -45.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "The dot-com boom was going on all around him. It barely registered.",
+   "spoken": "The dot-com boom was going on all around him. It barely registered.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.04.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    },
+    {
+     "seed": 1236,
+     "wer": 0.077,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 3.84,
+   "words_per_s": 3.39,
+   "heard": "The dot-com boom was going on all around him. It barely registered.",
+   "wer": 0.0,
+   "f0_ratio": 1.149,
+   "end_db": -18.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He started college at Caltech, then finished a physics degree at Stanford.",
+   "spoken": "He started college at Caltech, then finished a physics degree at Stanford.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.04.02.wav",
+   "take": 1,
+   "take_file": "s1235/L02.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 3.805,
+   "words_per_s": 3.15,
+   "heard": "He started college at Caltech, then finished a physics degree at Stanford.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -57.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Then, in graduate school at Princeton, his life changed.",
+   "spoken": "Then, in graduate school at Princeton, his life changed.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L02.04.03.wav",
+   "take": 1,
+   "take_file": "s1235/L02.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 3.207,
+   "words_per_s": 2.81,
+   "heard": "Then in graduate school at Princeton, his life changed.",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -57.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "His father had been ill for a long time. He died in 2006.",
+   "spoken": "His father had been ill for a long time. He died in two thousand six.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 2,
+   "take_file": "s1236/L03.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 4.139,
+   "words_per_s": 3.62,
+   "heard": "His father had been ill for a long time. He died in 2006.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -19.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Dario was studying theoretical physics at Princeton. After his father's death, he moved to biology.",
+   "spoken": "Dario was studying theoretical physics at Princeton. After his father's death, he moved to biology.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L03.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.958
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 4.915,
+   "words_per_s": 3.05,
+   "heard": "Dario was studying theoretical physics at Princeton after his father's death. He moved to biology.",
+   "wer": 0.0,
+   "f0_ratio": 0.958,
+   "end_db": -34.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "A few years later, by his own account, a cure came for the illness that took his father.",
+   "spoken": "A few years later, by his own account, a cure came for the illness that took his father.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 2,
+   "take_file": "s1236/L03.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 4.499,
+   "words_per_s": 4.0,
+   "heard": "A few years later, by his own account, a cure came for the illness that took his father.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -27.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "CH20",
+   "tone": "calm",
+   "text": "There was someone who worked on the cure to this disease, that managed to cure it, and save a bunch of people's lives… but could have saved even more.",
+   "spoken": "There was someone who worked on the cure to this disease, that managed to cure it, and save a bunch of people's lives… but could have saved even more.",
+   "ref_clip": "CH20_sample.mp3",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L03.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 6.809,
+   "words_per_s": 4.26,
+   "heard": "There was someone who worked on the cure to this disease that managed to cure it and save a bunch of people's lives but could have saved even more.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -24.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He finished a doctorate in biophysics, then took a postdoc at Stanford's medical school.",
+   "spoken": "He finished a doctorate in biophysics, then took a postdoc at Stanford's medical school.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.04.01.wav",
+   "take": 2,
+   "take_file": "s1236/L03.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 4.817,
+   "words_per_s": 2.91,
+   "heard": "He finished a doctorate in biophysics, then took a postdoc at Stanford's medical school.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -44.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "There, he studied proteins in and around tumours, to detect cancer cells that spread.",
+   "spoken": "There, he studied proteins in and around tumours, to detect cancer cells that spread.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.04.02.wav",
+   "take": 1,
+   "take_file": "s1235/L03.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.071,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.071,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 4.901,
+   "words_per_s": 2.86,
+   "heard": "There, he studied proteins in and around tumors to detect cancer cells that spread.",
+   "wer": 0.071,
+   "f0_ratio": 0.983,
+   "end_db": -39.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L03.04.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Then the biologist went to work on computers that learn.",
+   "spoken": "Then the biologist went to work on computers that learn.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L03.04.03.wav",
+   "take": 4,
+   "take_file": "r1238/L03.04.03.wav",
+   "seed": 1238,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.1,
+     "f0_ratio": 1.072
+    },
+    {
+     "seed": 1236,
+     "wer": 0.1,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1237,
+     "wer": 0.1,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1238,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    },
+    {
+     "seed": 1239,
+     "wer": 0.2,
+     "f0_ratio": 1.473
+    }
+   ],
+   "duration_s": 2.625,
+   "words_per_s": 3.81,
+   "heard": "Then the biologist went to work on computers that learn.",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -25.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2015 he joined Google Brain. The next year, he moved to OpenAI.",
+   "spoken": "In twenty fifteen he joined Google Brain. The next year, he moved to OpenAI.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 4.48,
+   "words_per_s": 3.12,
+   "heard": "In 2015, he joined Google Brain. The next year, he moved to OpenAI.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -10.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By Big Technology's account, he was given the lead of the GPT-3 project.",
+   "spoken": "By Big Technology's account, he was given the lead of the G P T three project.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 4.524,
+   "words_per_s": 3.09,
+   "heard": "by Big Technology's account, he was given the lead of the GPT-3 project.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -39.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "With it came fifty to sixty percent of the company's computing power.",
+   "spoken": "With it came fifty to sixty percent of the company's computing power.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    }
+   ],
+   "duration_s": 3.36,
+   "words_per_s": 3.57,
+   "heard": "With it came 50 to 60% of the company's computing power.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -16.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But the big calls were not his. When to release a model. Staff matters. How to deploy it. How the company spoke to the world.",
+   "spoken": "But the big calls were not his. When to release a model. Staff matters. How to deploy it. How the company spoke to the world.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 6.716,
+   "words_per_s": 3.72,
+   "heard": "but the big calls were not his. When to release a model, staff matters, how to deploy it, how the company spoke to the world.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -48.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "About those calls, he later told Big Technology:",
+   "spoken": "About those calls, he later told Big Technology:",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L04.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 3.29,
+   "words_per_s": 2.43,
+   "heard": "about those calls. He later told BIG TECHNOLOGY",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -41.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "CH20",
+   "tone": "calm",
+   "text": "Many of those things… are not things that you control just by training the models.",
+   "spoken": "Many of those things… are not things that you control just by training the models.",
+   "ref_clip": "CH20_sample.mp3",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L04.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 3.941,
+   "words_per_s": 3.81,
+   "heard": "Many of those things are not things that you control just by training the models.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -22.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And on why he left, without naming anyone:",
+   "spoken": "And on why he left, without naming anyone:",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L04.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 2.216,
+   "words_per_s": 3.61,
+   "heard": "and on why he left without naming anyone.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -43.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.04",
+   "speaker": "CH20",
+   "tone": "tension",
+   "text": "The leaders of a company, they have to be trustworthy people.",
+   "spoken": "The leaders of a company, they have to be trustworthy people.",
+   "ref_clip": "CH20_sample.mp3",
+   "file": "audio/lines/L04.02.04.wav",
+   "take": 5,
+   "take_file": "r1239/L04.02.04.wav",
+   "seed": 1239,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.091,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1236,
+     "wer": 0.091,
+     "f0_ratio": 1.003
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.893
+    },
+    {
+     "seed": 1238,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    },
+    {
+     "seed": 1239,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 2.764,
+   "words_per_s": 3.98,
+   "heard": "The leaders of a company, they have to be trustworthy people.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -11.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "His colleague Jack Clark described their last stretch there.",
+   "spoken": "His colleague Jack Clark described their last stretch there.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L04.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 3.046,
+   "words_per_s": 2.95,
+   "heard": "His colleague, Jack Clark, described their last stretch there.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -34.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Half their time went to convincing other people. Half went to the work.",
+   "spoken": "Half their time went to convincing other people. Half went to the work.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L04.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 3.424,
+   "words_per_s": 3.8,
+   "heard": "Half their time went to convincing other people, half went to the work.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -49.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "He had led the project that used most of the building's computing power, and he still did not decide how it was used.",
+   "spoken": "He had led the project that used most of the building's computing power, and he still did not decide how it was used.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L04.03.03.wav",
+   "take": 1,
+   "take_file": "s1235/L04.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 5.817,
+   "words_per_s": 3.95,
+   "heard": "He had led the project that used most of the building's computing power, and he still did not decide how it was used.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -49.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "CH41",
+   "tone": "calm",
+   "text": "To all of us! This is the opportunity of a lifetime.",
+   "spoken": "To all of us! This is the opportunity of a lifetime.",
+   "ref_clip": "CH41_sample.mp3",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 2,
+   "take_file": "s1236/L05.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.805
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.986
+    }
+   ],
+   "duration_s": 2.995,
+   "words_per_s": 3.67,
+   "heard": "To all of us, this is the opportunity of a lifetime.",
+   "wer": 0.0,
+   "f0_ratio": 0.986,
+   "end_db": -14.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In December 2020, Dario Amodei left OpenAI.",
+   "spoken": "In December twenty twenty, Dario Amodei left OpenAI.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L05.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.375,
+     "f0_ratio": 1.142
+    },
+    {
+     "seed": 1236,
+     "wer": 0.125,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 3.529,
+   "words_per_s": 2.27,
+   "heard": "In December 2020, Dario Amadei left OpenAI.",
+   "wer": 0.125,
+   "f0_ratio": 1.103,
+   "end_db": -19.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others.",
+   "spoken": "With him went his sister Daniela, Jack Clark, Chris Olah and a handful of others.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L05.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 4.796,
+   "words_per_s": 3.13,
+   "heard": "With him went his sister, Daniela, Jack Clark, Chris Olah, and a handful of others.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -20.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Why they left depends on who tells it.",
+   "spoken": "Why they left depends on who tells it.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L05.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 1.836,
+   "words_per_s": 4.36,
+   "heard": "Why they left depends on who tells it.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -44.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler:",
+   "spoken": "Dario told Fortune the group shared two beliefs: scaling up the models, and safety. And something simpler:",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L05.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 6.108,
+   "words_per_s": 2.78,
+   "heard": "Dario told Fortune the group shared two beliefs, scaling up the models and safety, and something simpler.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -16.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "CH20",
+   "tone": "calm",
+   "text": "We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind.",
+   "spoken": "We really trusted each other and wanted to work together. And so we went off and started our own company with that idea in mind.",
+   "ref_clip": "CH20_sample.mp3",
+   "file": "audio/lines/L05.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L05.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    }
+   ],
+   "duration_s": 7.096,
+   "words_per_s": 3.52,
+   "heard": "We really trusted each other and wanted to work together, and so we went off and started our own company with that idea in mind.",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -44.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.04.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The Wall Street Journal reported another side: personal wounds over power and credit that never healed.",
+   "spoken": "The Wall Street Journal reported another side: personal wounds over power and credit that never healed.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.04.01.wav",
+   "take": 2,
+   "take_file": "s1236/L05.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 5.339,
+   "words_per_s": 3.0,
+   "heard": "The Wall Street Journal reported another side, personal wounds over power and credit that never healed.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -33.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.05.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In January 2021, seven co-founders started Anthropic.",
+   "spoken": "In January twenty twenty-one, seven co-founders started Anthropic.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.05.01.wav",
+   "take": 1,
+   "take_file": "s1235/L05.05.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 3.855,
+   "words_per_s": 2.59,
+   "heard": "In January 2021, seven co-founders started Anthropic.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -52.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.05.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The name came from a list. It means human-centred, and the domain was free.",
+   "spoken": "The name came from a list. It means human-centred, and the domain was free.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.05.02.wav",
+   "take": 1,
+   "take_file": "s1235/L05.05.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.067,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1236,
+     "wer": 0.067,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 4.153,
+   "words_per_s": 3.61,
+   "heard": "The name came from a list. It means human centered and the domain was free.",
+   "wer": 0.067,
+   "f0_ratio": 1.023,
+   "end_db": -39.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.05.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "During Covid, the first fifteen to twenty employees met for lunch every week in Precita Park. They brought their own chairs.",
+   "spoken": "During Covid, the first fifteen to twenty employees met for lunch every week in Precita Park. They brought their own chairs.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.05.03.wav",
+   "take": 2,
+   "take_file": "s1236/L05.05.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.286,
+     "f0_ratio": 0.974
+    },
+    {
+     "seed": 1236,
+     "wer": 0.048,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 6.427,
+   "words_per_s": 3.27,
+   "heard": "During COVID, the first 15 to 20 employees met for lunch every week in Preseta Park. They brought their own chairs.",
+   "wer": 0.048,
+   "f0_ratio": 1.084,
+   "end_db": -19.3,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.05.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The plan: build leading models, use safe practices that would pressure others to follow, and publish what they learned.",
+   "spoken": "The plan: build leading models, use safe practices that would pressure others to follow, and publish what they learned.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.05.04.wav",
+   "take": 2,
+   "take_file": "s1236/L05.05.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 6.74,
+   "words_per_s": 2.82,
+   "heard": "The plan, build leading models, use safe practices that would pressure others to follow and publish what they learned.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -10.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.05.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "A lab with no product, and a plan to be careful. Who would pay for that?",
+   "spoken": "A lab with no product, and a plan to be careful. Who would pay for that?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L05.05.05.wav",
+   "take": 2,
+   "take_file": "s1236/L05.05.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 4.318,
+   "words_per_s": 3.71,
+   "heard": "a lab with no product, and a plan to be careful, who would pay for that?",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -28.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Their first answer was a method.",
+   "spoken": "Their first answer was a method.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 2,
+   "take_file": "s1236/L06.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.267
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 1.466,
+   "words_per_s": 4.09,
+   "heard": "Their first answer was a method.",
+   "wer": 0.0,
+   "f0_ratio": 1.189,
+   "end_db": -12.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In December 2022, they published a paper called Constitutional AI.",
+   "spoken": "In December twenty twenty-two, they published a paper called Constitutional AI.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 4.08,
+   "words_per_s": 2.94,
+   "heard": "In December, 2022, they published a paper called constitutional AI.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -13.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In it, the only human oversight is a list of rules, or principles.",
+   "spoken": "In it, the only human oversight is a list of rules, or principles.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 3.604,
+   "words_per_s": 3.61,
+   "heard": "In it, the only human oversight is a list of rules or principles.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -66.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The model writes an answer, critiques it against those rules, revises it, and then learns from the revised answers.",
+   "spoken": "The model writes an answer, critiques it against those rules, revises it, and then learns from the revised answers.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 6.432,
+   "words_per_s": 2.95,
+   "heard": "The model writes an answer, critiques it against those rules, revises it, and then learns from the revised answers.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -44.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Not quite learning from its mistakes. More like marking its own homework with the rulebook open.",
+   "spoken": "Not quite learning from its mistakes. More like marking its own homework with the rulebook open.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.062,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 4.88,
+   "words_per_s": 3.28,
+   "heard": "not quite learning from its mistakes. More like marking its own homework with the rulebook open.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -15.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "On 14 March 2023, the company introduced Claude.",
+   "spoken": "On fourteen March twenty twenty-three, the company introduced Claude.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L06.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 3.427,
+   "words_per_s": 2.92,
+   "heard": "On 14 March, 2023, the company introduced Claude.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -33.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Behind it: months of work with partners such as Notion, Quora and DuckDuckGo.",
+   "spoken": "Behind it: months of work with partners such as Notion, Quora and DuckDuckGo.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L06.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 4.761,
+   "words_per_s": 2.73,
+   "heard": "Behind it, months of work with partners such as Notion, Quora, and DuckDuckGo.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -33.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Revenue until then: zero.",
+   "spoken": "Revenue until then: zero.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 2,
+   "take_file": "s1236/L06.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.958
+    }
+   ],
+   "duration_s": 1.916,
+   "words_per_s": 2.09,
+   "heard": "revenue until then, zero.",
+   "wer": 0.0,
+   "f0_ratio": 0.958,
+   "end_db": -62.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Among its backers was FTX, the crypto exchange. After FTX went bankrupt, the FTX estate agreed to sell most of that stake.",
+   "spoken": "Among its backers was FTX, the crypto exchange. After FTX went bankrupt, the FTX estate agreed to sell most of that stake.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L06.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 7.56,
+   "words_per_s": 2.91,
+   "heard": "Among its backers was FTX. The crypto exchange after FTX went bankrupt, the FTX estate agreed to sell most of that stake.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -21.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2023, Amazon lent the company money through convertible notes.",
+   "spoken": "In twenty twenty-three, Amazon lent the company money through convertible notes.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.03.02.wav",
+   "take": 2,
+   "take_file": "s1236/L06.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.941
+    }
+   ],
+   "duration_s": 4.194,
+   "words_per_s": 2.86,
+   "heard": "In 2023, Amazon lent the company money through convertible notes.",
+   "wer": 0.0,
+   "f0_ratio": 0.941,
+   "end_db": -53.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A convertible note is a loan that can turn into shares later, instead of being paid back in cash.",
+   "spoken": "A convertible note is a loan that can turn into shares later, instead of being paid back in cash.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.03.03.wav",
+   "take": 1,
+   "take_file": "s1235/L06.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 5.357,
+   "words_per_s": 3.55,
+   "heard": "A convertible note is a loan that can turn into shares later, instead of being paid back in cash.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -18.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Keep that in mind. Those loans come back at the end of this story.",
+   "spoken": "Keep that in mind. Those loans come back at the end of this story.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.03.04.wav",
+   "take": 1,
+   "take_file": "s1235/L06.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 3.445,
+   "words_per_s": 4.06,
+   "heard": "Keep that in mind, those loans come back at the end of this story.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -40.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And by its own account, the company has lost money every year since it was founded.",
+   "spoken": "And by its own account, the company has lost money every year since it was founded.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.03.05.wav",
+   "take": 2,
+   "take_file": "s1236/L06.03.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.152
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 4.023,
+   "words_per_s": 3.98,
+   "heard": "And by its own account, the company has lost money every year since it was founded.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -19.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.06",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The method was ready. But would anyone pay for a careful model?",
+   "spoken": "The method was ready. But would anyone pay for a careful model?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L06.03.06.wav",
+   "take": 2,
+   "take_file": "s1236/L06.03.06.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 3.277,
+   "words_per_s": 3.66,
+   "heard": "The method was ready, but would anyone pay for a careful model?",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -22.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The first year brought in $41 million.",
+   "spoken": "The first year brought in forty-one million dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L07.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 2.632,
+   "words_per_s": 3.42,
+   "heard": "The first year brought in $41 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -44.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In March 2024 came the Claude 3 family: Haiku, Sonnet and Opus, from fastest to most capable.",
+   "spoken": "In March twenty twenty-four came the Claude three family: Haiku, Sonnet and Opus, from fastest to most capable.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L07.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.053,
+     "f0_ratio": 1.078
+    },
+    {
+     "seed": 1236,
+     "wer": 0.053,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 6.79,
+   "words_per_s": 2.8,
+   "heard": "In March 2024 came the Claude III family, Haiku, Sonnet, and Opus, from fastest to most capable.",
+   "wer": 0.053,
+   "f0_ratio": 1.017,
+   "end_db": -26.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Three models, one family. The smallest is the fastest. The biggest is the most capable.",
+   "spoken": "Three models, one family. The smallest is the fastest. The biggest is the most capable.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L07.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.094
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 5.202,
+   "words_per_s": 2.88,
+   "heard": "Three models, one family, the smallest is the fastest, the biggest is the most capable.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -29.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Customers could pick their balance of intelligence, speed and cost.",
+   "spoken": "Customers could pick their balance of intelligence, speed and cost.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.159
+    }
+   ],
+   "duration_s": 3.791,
+   "words_per_s": 2.64,
+   "heard": "Customers could pick their balance of intelligence, speed, and cost.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -39.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By the company's account, that launch widened who could buy it, and adoption followed.",
+   "spoken": "By the company's account, that launch widened who could buy it, and adoption followed.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.02.04.wav",
+   "take": 2,
+   "take_file": "s1236/L07.02.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 4.59,
+   "words_per_s": 3.05,
+   "heard": "By the company's account, that launch widened who could buy it, and adoption followed.",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -15.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Revenue in 2024: $386 million.",
+   "spoken": "Revenue in twenty twenty-four: three hundred eighty-six million dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.02.05.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.221
+    }
+   ],
+   "duration_s": 3.6,
+   "words_per_s": 3.06,
+   "heard": "Revenue in 2024, $386 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -17.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.06",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But so far, Claude mostly talked. Could it do the work itself?",
+   "spoken": "But so far, Claude mostly talked. Could it do the work itself?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L07.02.06.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 3.501,
+   "words_per_s": 3.43,
+   "heard": "But so far, Claude mostly talked. Could it do the work itself?",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -57.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In October 2024, Anthropic put a new skill in public beta: computer use.",
+   "spoken": "In October twenty twenty-four, Anthropic put a new skill in public beta: computer use.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 5.04,
+   "words_per_s": 2.98,
+   "heard": "In October 2024, Anthropic put a new skill in public beta, computer use.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -18.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It could use a computer: look at a screen, move a cursor, click and type.",
+   "spoken": "It could use a computer: look at a screen, move a cursor, click and type.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.354
+    }
+   ],
+   "duration_s": 4.018,
+   "words_per_s": 3.73,
+   "heard": "It could use a computer, look at a screen, move a cursor, click and type.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -40.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "The company itself called it still experimental.",
+   "spoken": "The company itself called it still experimental.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.01.03.wav",
+   "take": 2,
+   "take_file": "s1236/L08.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.986
+    }
+   ],
+   "duration_s": 2.609,
+   "words_per_s": 2.68,
+   "heard": "The company itself called it still experimental.",
+   "wer": 0.0,
+   "f0_ratio": 0.986,
+   "end_db": -42.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own.",
+   "spoken": "Add tools, memory and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.01.04.wav",
+   "take": 2,
+   "take_file": "s1236/L08.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.04,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 7.346,
+   "words_per_s": 3.4,
+   "heard": "add tools, memory, and what the company calls extended thinking. By its account, those are the pieces that let a model work on its own.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -28.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And inside the company, one engineer was already letting it type in his terminal.",
+   "spoken": "And inside the company, one engineer was already letting it type in his terminal.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L08.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 3.876,
+   "words_per_s": 3.61,
+   "heard": "And inside the company, one engineer was already letting it type in his terminal.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -50.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "His name is Boris Cherny. He says Claude Code had no master plan.",
+   "spoken": "His name is Boris Cherny. He says Claude Code had no master plan.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.952
+    },
+    {
+     "seed": 1236,
+     "wer": 0.154,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 3.84,
+   "words_per_s": 3.39,
+   "heard": "His name is Boris Cherny. He says Claude Code had no master plan.",
+   "wer": 0.0,
+   "f0_ratio": 0.952,
+   "end_db": -12.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "His first terminal tool did something odd. In his words, it would \"look at what music I was listening to and react to that\".",
+   "spoken": "His first terminal tool did something odd. In his words, it would \"look at what music I was listening to and react to that\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 6.873,
+   "words_per_s": 3.49,
+   "heard": "His first terminal tool did something odd. In his words, it would look at what music I was listening to and react to that.",
+   "wer": 0.0,
+   "f0_ratio": 0.922,
+   "end_db": -52.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then, he says, \"I gave it access to the terminal and the ability to code\".",
+   "spoken": "Then, he says, \"I gave it access to the terminal and the ability to code\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.01.03.wav",
+   "take": 2,
+   "take_file": "s1236/L09.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 4.161,
+   "words_per_s": 3.6,
+   "heard": "Then he says I gave it access to the terminal and the ability to code.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -21.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Colleagues started using it. He remembers the chart of internal users: \"it was vertical, like, for days\".",
+   "spoken": "Colleagues started using it. He remembers the chart of internal users: \"it was vertical, like, for days\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.01.04.wav",
+   "take": 2,
+   "take_file": "s1236/L09.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.941
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 6.056,
+   "words_per_s": 2.81,
+   "heard": "Colleagues started using it. He remembers the chart of internal users. It was vertical like for days",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -26.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A small team formed around it, and the side project became a core tool inside the company.",
+   "spoken": "A small team formed around it, and the side project became a core tool inside the company.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 5.158,
+   "words_per_s": 3.3,
+   "heard": "A small team formed around it, and the side project became a core tool inside the company.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -33.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Okay. Find the bug I've been chasing all week.",
+   "spoken": "Okay. Find the bug I've been chasing all week.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L09.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.798
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.974
+    }
+   ],
+   "duration_s": 2.668,
+   "words_per_s": 3.37,
+   "heard": "Okay, find the bug I've been chasing all week.",
+   "wer": 0.0,
+   "f0_ratio": 0.974,
+   "end_db": -23.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "CH02",
+   "tone": "reveal",
+   "text": "Oh. It fixed it. And it wrote the test.",
+   "spoken": "Oh. It fixed it. And it wrote the test.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L09.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.435
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.974
+    }
+   ],
+   "duration_s": 2.303,
+   "words_per_s": 3.91,
+   "heard": "Oh, it fixed it, and it wrote the test.",
+   "wer": 0.0,
+   "f0_ratio": 0.974,
+   "end_db": -27.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "Now I have to check the test.",
+   "spoken": "Now I have to check the test.",
+   "ref_clip": "CH02_sample.mp3",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L09.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.93
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.829
+    }
+   ],
+   "duration_s": 1.76,
+   "words_per_s": 3.98,
+   "heard": "Now I have to check the test.",
+   "wer": 0.0,
+   "f0_ratio": 0.93,
+   "end_db": -11.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.03.01",
+   "speaker": "CH43",
+   "tone": "reveal",
+   "text": "Wait… I made that?",
+   "spoken": "Wait… I made that?",
+   "ref_clip": "CH43_sample.mp3",
+   "file": "audio/lines/L09.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L09.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.056
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 1.274,
+   "words_per_s": 3.14,
+   "heard": "Wait, I made that?",
+   "wer": 0.0,
+   "f0_ratio": 1.056,
+   "end_db": -50.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In February 2025, Anthropic opened Claude Code as a research preview. The full launch came in May.",
+   "spoken": "In February twenty twenty-five, Anthropic opened Claude Code as a research preview. The full launch came in May.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.04.01.wav",
+   "take": 1,
+   "take_file": "s1235/L09.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 6.225,
+   "words_per_s": 3.05,
+   "heard": "In February 2025, Anthropic opened Claude Code as a research preview. The full launch came in May.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -29.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By September, the company said, Claude Code was already generating over $500 million in run-rate revenue.",
+   "spoken": "By September, the company said, Claude Code was already generating over five hundred million dollars in run-rate revenue.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.04.02.wav",
+   "take": 1,
+   "take_file": "s1235/L09.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.991
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 6.524,
+   "words_per_s": 2.91,
+   "heard": "By September, the company said Claude Code was already generating over $500 million in run rate revenue.",
+   "wer": 0.0,
+   "f0_ratio": 0.991,
+   "end_db": -30.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year.",
+   "spoken": "Run-rate is the company's own measure. Take the revenue of a recent stretch, and scale it up to a full year.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.04.03.wav",
+   "take": 1,
+   "take_file": "s1235/L09.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 5.477,
+   "words_per_s": 4.02,
+   "heard": "Run rate is the company's own measure. Take the revenue of a recent stretch and scale it up to a full year.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -38.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's a speed, not money already in the bank.",
+   "spoken": "It's a speed, not money already in the bank.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.04.04.wav",
+   "take": 1,
+   "take_file": "s1235/L09.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.881
+    }
+   ],
+   "duration_s": 2.488,
+   "words_per_s": 3.62,
+   "heard": "It's a speed, not money, already in the bank.",
+   "wer": 0.0,
+   "f0_ratio": 1.1,
+   "end_db": -48.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In mid-2026, JetBrains surveyed about fifteen thousand developers. JetBrains sells its own AI coding tools.",
+   "spoken": "In mid-twenty twenty-six, JetBrains surveyed about fifteen thousand developers. JetBrains sells its own AI coding tools.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.04.05.wav",
+   "take": 1,
+   "take_file": "s1235/L09.04.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.169
+    }
+   ],
+   "duration_s": 6.792,
+   "words_per_s": 2.65,
+   "heard": "In mid-2026, JetBrains surveyed about 15,000 developers. JetBrains sells its own AI coding tools.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -22.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.06",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Around 39 percent of professional developers said they used Claude Code at work.",
+   "spoken": "Around thirty-nine percent of professional developers said they used Claude Code at work.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.04.06.wav",
+   "take": 2,
+   "take_file": "s1236/L09.04.06.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 4.279,
+   "words_per_s": 3.27,
+   "heard": "Around 39% of professional developers said they used Claude code at work.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -87.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.07",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Developers took it up. Then the money came running.",
+   "spoken": "Developers took it up. Then the money came running.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L09.04.07.wav",
+   "take": 2,
+   "take_file": "s1236/L09.04.07.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.866
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 2.671,
+   "words_per_s": 3.37,
+   "heard": "Developers took it up, then the money came running.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -39.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2025, revenue reached $4.6 billion.",
+   "spoken": "In twenty twenty-five, revenue reached four point six billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.01.wav",
+   "take": 2,
+   "take_file": "s1236/L10.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 3.793,
+   "words_per_s": 2.9,
+   "heard": "In 2025, revenue reached $4.6 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -40.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And private investors kept paying a higher price for the company.",
+   "spoken": "And private investors kept paying a higher price for the company.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.02.wav",
+   "take": 2,
+   "take_file": "s1236/L10.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 3.116,
+   "words_per_s": 3.53,
+   "heard": "and private investors kept paying a higher price for the company.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -30.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Here is how a funding round works.",
+   "spoken": "Here is how a funding round works.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.286,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1236,
+     "wer": 0.286,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 1.642,
+   "words_per_s": 4.26,
+   "heard": "Here's how a funding round works.",
+   "wer": 0.286,
+   "f0_ratio": 1.0,
+   "end_db": -35.7,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L10.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Investors put money into the company and get shares in return.",
+   "spoken": "Investors put money into the company and get shares in return.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.04.wav",
+   "take": 2,
+   "take_file": "s1236/L10.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 3.381,
+   "words_per_s": 3.25,
+   "heard": "Investors put money into the company and get shares in return.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -33.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The price they agree on puts a value on the whole company, new money included. That is its valuation.",
+   "spoken": "The price they agree on puts a value on the whole company, new money included. That is its valuation.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 5.76,
+   "words_per_s": 3.3,
+   "heard": "The price they agree on puts a value on the whole company, new money included. That is its valuation.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -18.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Each new round set a higher price than the last.",
+   "spoken": "Each new round set a higher price than the last.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.06.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 2.458,
+   "words_per_s": 4.07,
+   "heard": "Each new round set a higher price than the last.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -62.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.07",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "September 2025: valued at $183 billion.",
+   "spoken": "September twenty twenty-five: valued at one hundred eighty-three billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.07.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.152
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.152
+    }
+   ],
+   "duration_s": 4.62,
+   "words_per_s": 2.6,
+   "heard": "September 2025, valued at $183 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.152,
+   "end_db": -26.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.08",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "February 2026: $380 billion.",
+   "spoken": "February twenty twenty-six: three hundred eighty billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.08.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.08.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    }
+   ],
+   "duration_s": 3.345,
+   "words_per_s": 2.69,
+   "heard": "February 2026, $380 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -26.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.09",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "May 2026: $965 billion.",
+   "spoken": "May twenty twenty-six: nine hundred sixty-five billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.01.09.wav",
+   "take": 2,
+   "take_file": "s1236/L10.01.09.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 3.675,
+   "words_per_s": 2.72,
+   "heard": "May 2026, $965 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -26.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "CH03",
+   "tone": "question",
+   "text": "Explain it to me. Why would anyone pay that much for a company that was sitting in a park not long ago?",
+   "spoken": "Explain it to me. Why would anyone pay that much for a company that was sitting in a park not long ago?",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L10.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L10.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.952
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    }
+   ],
+   "duration_s": 6.134,
+   "words_per_s": 3.59,
+   "heard": "Explain it to me. Why would anyone pay that much for a company that was sitting in a park not long ago?",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -21.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "CH11",
+   "tone": "calm",
+   "text": "Because at every round, somebody paid more than the last one.",
+   "spoken": "Because at every round, somebody paid more than the last one.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L10.02.02.wav",
+   "take": 2,
+   "take_file": "s1236/L10.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.091,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.836
+    }
+   ],
+   "duration_s": 3.261,
+   "words_per_s": 3.37,
+   "heard": "Because at every round, somebody paid more than the last one.",
+   "wer": 0.0,
+   "f0_ratio": 0.836,
+   "end_db": -18.7,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.03",
+   "speaker": "CH03",
+   "tone": "irony",
+   "text": "That's not a reason. That's a queue.",
+   "spoken": "That's not a reason. That's a queue.",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L10.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L10.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.143,
+     "f0_ratio": 0.901
+    },
+    {
+     "seed": 1236,
+     "wer": 0.143,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 2.091,
+   "words_per_s": 3.35,
+   "heard": "That's not a reason, that's a cue.",
+   "wer": 0.143,
+   "f0_ratio": 0.901,
+   "end_db": -20.2,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L10.02.04",
+   "speaker": "CH11",
+   "tone": "tension",
+   "text": "Then look at who's using it. And who's scared of it.",
+   "spoken": "Then look at who's using it. And who's scared of it.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L10.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L10.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.182
+    }
+   ],
+   "duration_s": 2.902,
+   "words_per_s": 3.79,
+   "heard": "Then look at who's using it, and who's scared of it.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -52.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.01",
+   "speaker": "CH44",
+   "tone": "question",
+   "text": "Right. Who's on the invoices today?",
+   "spoken": "Right. Who's on the invoices today?",
+   "ref_clip": "CH44_sample.mp3",
+   "file": "audio/lines/L10.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L10.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.473
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.081
+    }
+   ],
+   "duration_s": 2.011,
+   "words_per_s": 2.98,
+   "heard": "Right? Who's on the invoices today?",
+   "wer": 0.0,
+   "f0_ratio": 1.081,
+   "end_db": -22.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In late January 2026, Anthropic released Claude Cowork plugins for legal, finance and marketing work.",
+   "spoken": "In late January twenty twenty-six, Anthropic released Claude Cowork plugins for legal, finance and marketing work.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.04.01.wav",
+   "take": 2,
+   "take_file": "s1236/L10.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.353,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.05
+    }
+   ],
+   "duration_s": 6.179,
+   "words_per_s": 2.75,
+   "heard": "In late January, 2026, Anthropic released Claude Cowork plugins for legal finance and marketing work.",
+   "wer": 0.0,
+   "f0_ratio": 1.05,
+   "end_db": -52.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "ABC News reported that some investors saw them as a possible replacement for widely used business software.",
+   "spoken": "ABC News reported that some investors saw them as a possible replacement for widely used business software.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.04.02.wav",
+   "take": 1,
+   "take_file": "s1235/L10.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.003
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 6.078,
+   "words_per_s": 2.8,
+   "heard": "ABC News reported that some investors saw them as a possible replacement for widely used business software.",
+   "wer": 0.0,
+   "f0_ratio": 1.003,
+   "end_db": -23.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Days later, software stocks fell. Thomson Reuters and LegalZoom each lost more than 15 percent in one day.",
+   "spoken": "Days later, software stocks fell. Thomson Reuters and LegalZoom each lost more than fifteen percent in one day.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.04.03.wav",
+   "take": 2,
+   "take_file": "s1236/L10.04.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 6.986,
+   "words_per_s": 2.58,
+   "heard": "Days later, software stocks fell. Thomson Reuters and LegalZoom each lost more than 15% in one day.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -51.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Weeks later, the government moved against Anthropic.",
+   "spoken": "Weeks later, the government moved against Anthropic.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L10.04.04.wav",
+   "take": 2,
+   "take_file": "s1236/L10.04.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 2.626,
+   "words_per_s": 2.67,
+   "heard": "Weeks later, the government moved against anthropic.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -29.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By the prospectus's account, Anthropic had drawn two lines in public.",
+   "spoken": "By the prospectus's account, Anthropic had drawn two lines in public.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L11.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.091,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1236,
+     "wer": 0.091,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 3.674,
+   "words_per_s": 2.99,
+   "heard": "By the prospectus' account, Anthropic had drawn two lines in public.",
+   "wer": 0.091,
+   "f0_ratio": 0.955,
+   "end_db": -24.5,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L11.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons.",
+   "spoken": "Its technology should not be used for mass domestic surveillance, or for fully autonomous weapons.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.02.wav",
+   "take": 2,
+   "take_file": "s1236/L11.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.169
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 5.47,
+   "words_per_s": 2.74,
+   "heard": "Its technology should not be used for mass domestic surveillance or for fully autonomous weapons.",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -21.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In February 2026, the President directed federal agencies to stop using Anthropic.",
+   "spoken": "In February twenty twenty-six, the President directed federal agencies to stop using Anthropic.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L11.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 4.95,
+   "words_per_s": 2.83,
+   "heard": "In February, 2026, the president directed federal agencies to stop using anthropic.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -24.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The Pentagon's chief, Pete Hegseth, ordered the company designated a supply-chain risk. His reason, as he wrote on X:",
+   "spoken": "The Pentagon's chief, Pete Hegseth, ordered the company designated a supply-chain risk. His reason, as he wrote on X:",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L11.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 7.078,
+   "words_per_s": 2.83,
+   "heard": "The Pentagon's chief, Pete Hegseth, ordered the company designated a supply chain risk. His reason, as he wrote on X,",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -47.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"America's warfighters will never be held hostage by the ideological whims of Big Tech\".",
+   "spoken": "\"America's warfighters will never be held hostage by the ideological whims of Big Tech\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L11.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 4.833,
+   "words_per_s": 2.9,
+   "heard": "America's warfighters will never be held hostage by the ideological whims of big tech.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -36.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
+   "spoken": "He also wrote that no contractor, supplier or partner of the military could do business with Anthropic at all.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.01.06.wav",
+   "take": 2,
+   "take_file": "s1236/L11.01.06.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.856
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 5.754,
+   "words_per_s": 3.3,
+   "heard": "He also wrote that no contractor, supplier, or partner of the military could do business with Anthropic at all.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -13.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Anthropic went to court.",
+   "spoken": "Anthropic went to court.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L11.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 1.28,
+   "words_per_s": 3.12,
+   "heard": "Anthropic went to court.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -12.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Judge Rita Lin found the measures were meant to make a public example of Anthropic.",
+   "spoken": "Judge Rita Lin found the measures were meant to make a public example of Anthropic.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L11.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.067,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.067,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 3.979,
+   "words_per_s": 3.77,
+   "heard": "Judge Rita Lynn found the measures were meant to make a public example of anthropic.",
+   "wer": 0.067,
+   "f0_ratio": 1.035,
+   "end_db": -40.0,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L11.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "For what she called its \"arrogance\" in criticising the government.",
+   "spoken": "For what she called its \"arrogance\" in criticising the government.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L11.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.1,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.1,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 3.098,
+   "words_per_s": 3.23,
+   "heard": "for what she called its arrogance in criticizing the government.",
+   "wer": 0.1,
+   "f0_ratio": 1.035,
+   "end_db": -30.2,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L11.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But an appeals court in Washington, two judges to one, upheld one of the two designations as proper.",
+   "spoken": "But an appeals court in Washington, two judges to one, upheld one of the two designations as proper.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L11.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 5.888,
+   "words_per_s": 3.06,
+   "heard": "But an appeals court in Washington, two judges to one, upheld one of the two designations as proper.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -25.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Anthropic asked the full appeals court to hear the case again.",
+   "spoken": "Anthropic asked the full appeals court to hear the case again.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.04.01.wav",
+   "take": 1,
+   "take_file": "s1235/L11.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 3.085,
+   "words_per_s": 3.57,
+   "heard": "Anthropic asked the full appeals court to hear the case again.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -34.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Not a panel of three judges this time, but the whole court.",
+   "spoken": "Not a panel of three judges this time, but the whole court.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.04.02.wav",
+   "take": 1,
+   "take_file": "s1235/L11.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 3.232,
+   "words_per_s": 3.71,
+   "heard": "Not a panel of three judges this time, but the whole court.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -52.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.04.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The government appealed the other ruling. Nothing is final.",
+   "spoken": "The government appealed the other ruling. Nothing is final.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.04.03.wav",
+   "take": 2,
+   "take_file": "s1236/L11.04.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 3.134,
+   "words_per_s": 2.87,
+   "heard": "The government appealed the other ruling. Nothing is final.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -15.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.04.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "One court said punished. Another upheld one designation. And the stock market was only weeks away.",
+   "spoken": "One court said punished. Another upheld one designation. And the stock market was only weeks away.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L11.04.04.wav",
+   "take": 2,
+   "take_file": "s1236/L11.04.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.087
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 5.428,
+   "words_per_s": 2.95,
+   "heard": "One court said punished, another upheld one designation, and the stock market was only weeks away.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -48.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange.",
+   "spoken": "An I P O is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.01.01.wav",
+   "take": 2,
+   "take_file": "s1236/L12.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.038,
+     "f0_ratio": 0.997
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 7.296,
+   "words_per_s": 3.56,
+   "heard": "An IPO is the day a company first sells its shares to the public. After that, anyone can buy and sell them on a stock exchange.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -19.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The first plan was raised: more shares, at a higher price, $83 a share.",
+   "spoken": "The first plan was raised: more shares, at a higher price, eighty-three dollars a share.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.01.02.wav",
+   "take": 2,
+   "take_file": "s1236/L12.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.822
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 4.964,
+   "words_per_s": 3.22,
+   "heard": "The first plan was raised, more shares at a higher price, $83 a share.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -45.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The base deal sold $81.3 billion of stock.",
+   "spoken": "The base deal sold eighty-one point three billion dollars of stock.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L12.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.346
+    }
+   ],
+   "duration_s": 3.6,
+   "words_per_s": 3.33,
+   "heard": "The base deal sold $81.3 billion of stock.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -15.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The banks also had the right to sell extra shares on top. They used that right in full.",
+   "spoken": "The banks also had the right to sell extra shares on top. They used that right in full.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.01.04.wav",
+   "take": 2,
+   "take_file": "s1236/L12.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 4.646,
+   "words_per_s": 3.87,
+   "heard": "The banks also had the right to sell extra shares on top. They used that right in full.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -20.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "At the same price, seven chip and cloud partners bought another $26.0 billion of shares that carry no vote.",
+   "spoken": "At the same price, seven chip and cloud partners bought another twenty-six billion dollars of shares that carry no vote.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.01.05.wav",
+   "take": 2,
+   "take_file": "s1236/L12.01.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.048,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 6.236,
+   "words_per_s": 3.37,
+   "heard": "At the same price, 7CHIP and Cloud Partners bought another $26 billion of shares that carry no vote.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -25.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Then the number that scares people. In the first nine months of 2026, the company reported a net loss of $104.0 billion.",
+   "spoken": "Then the number that scares people. In the first nine months of twenty twenty-six, the company reported a net loss of one hundred four billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 7.439,
+   "words_per_s": 3.63,
+   "heard": "Then the number that scares people. In the first nine months of 2026, the company reported a net loss of $104 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -15.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.02",
+   "speaker": "CH03",
+   "tone": "tension",
+   "text": "Hold on. They lost that much? In a few months?",
+   "spoken": "Hold on. They lost that much? In a few months?",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L12.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.249
+    }
+   ],
+   "duration_s": 2.307,
+   "words_per_s": 4.33,
+   "heard": "Hold on, they lost that much in a few months.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -27.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.03",
+   "speaker": "CH11",
+   "tone": "calm",
+   "text": "Read the note under it.",
+   "spoken": "Read the note under it.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L12.03.03.wav",
+   "take": 2,
+   "take_file": "s1236/L12.03.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.941
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.057
+    }
+   ],
+   "duration_s": 1.335,
+   "words_per_s": 3.75,
+   "heard": "Read the note under it.",
+   "wer": 0.0,
+   "f0_ratio": 1.057,
+   "end_db": -26.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Of that loss, $94.3 billion is an accounting charge.",
+   "spoken": "Of that loss, ninety-four point three billion dollars is an accounting charge.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.03.04.wav",
+   "take": 2,
+   "take_file": "s1236/L12.03.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    }
+   ],
+   "duration_s": 3.861,
+   "words_per_s": 3.37,
+   "heard": "Of that loss, $94.3 billion is an accounting charge.",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -39.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Remember the loans that can turn into shares? The company had several such instruments, not only Amazon's notes.",
+   "spoken": "Remember the loans that can turn into shares? The company had several such instruments, not only Amazon's notes.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.03.05.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 6.146,
+   "words_per_s": 2.93,
+   "heard": "Remember the loans that can turn into shares? The company had several such instruments, not only Amazon's notes.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -19.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "As the company's value rose, those shares became worth more.",
+   "spoken": "As the company's value rose, those shares became worth more.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.03.06.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 3.697,
+   "words_per_s": 2.71,
+   "heard": "As the company's value rose, those shares became worth more.",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -48.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.07",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So the notes were marked up. On paper, that counts as a loss. No cash went out for it.",
+   "spoken": "So the notes were marked up. On paper, that counts as a loss. No cash went out for it.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.03.07.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.93
+    }
+   ],
+   "duration_s": 4.51,
+   "words_per_s": 4.21,
+   "heard": "So the notes were marked up on paper that counts as a loss. No cash went out for it.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -39.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.08",
+   "speaker": "CH11",
+   "tone": "irony",
+   "text": "The more they're worth, the more they lose.",
+   "spoken": "The more they're worth, the more they lose.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L12.03.08.wav",
+   "take": 2,
+   "take_file": "s1236/L12.03.08.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.817
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.861
+    }
+   ],
+   "duration_s": 2.684,
+   "words_per_s": 2.98,
+   "heard": "The more they're worth, the more they lose.",
+   "wer": 0.0,
+   "f0_ratio": 0.861,
+   "end_db": -24.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.09",
+   "speaker": "CH03",
+   "tone": "question",
+   "text": "And the cash?",
+   "spoken": "And the cash?",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L12.03.09.wav",
+   "take": 1,
+   "take_file": "s1235/L12.03.09.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.944,
+   "words_per_s": 3.18,
+   "heard": "and the cash.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -38.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.10",
+   "speaker": "CH11",
+   "tone": "calm",
+   "text": "For now, the business brings in more cash than it uses. For now.",
+   "spoken": "For now, the business brings in more cash than it uses. For now.",
+   "ref_clip": "CH11_sample.mp3",
+   "file": "audio/lines/L12.03.10.wav",
+   "take": 2,
+   "take_file": "s1236/L12.03.10.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.808
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 3.811,
+   "words_per_s": 3.41,
+   "heard": "For now, the business brings in more cash than it uses. For now.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -31.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Then the stock fell below its IPO price. Within a week, it touched $73.85.",
+   "spoken": "Then the stock fell below its I P O price. Within a week, it touched seventy-three dollars and eighty-five cents.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.01.wav",
+   "take": 2,
+   "take_file": "s1236/L12.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 5.88,
+   "words_per_s": 3.4,
+   "heard": "Then the stock fell below its IPO price. Within a week, it touched $73.85.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -49.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "By early December, it was setting records above $120.",
+   "spoken": "By early December, it was setting records above one hundred twenty dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.02.wav",
+   "take": 2,
+   "take_file": "s1236/L12.04.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 3.544,
+   "words_per_s": 3.39,
+   "heard": "By early December, it was setting records above $120.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -21.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Gary Gensler, former head of the SEC, told CNN: \"It's already a bubble\".",
+   "spoken": "Gary Gensler, former head of the S E C, told C N N: \"It's already a bubble\".",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.03.wav",
+   "take": 1,
+   "take_file": "s1235/L12.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 4.654,
+   "words_per_s": 2.79,
+   "heard": "Gary Gensler, former head of the SEC, told CNN it's already a bubble.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -33.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And the prospectus itself warns that even small drops in model performance could make customers switch to competitors.",
+   "spoken": "And the prospectus itself warns that even small drops in model performance could make customers switch to competitors.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.04.wav",
+   "take": 2,
+   "take_file": "s1236/L12.04.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 6.08,
+   "words_per_s": 2.96,
+   "heard": "And the prospectus itself warns that even small drops in model performance could make customers switch to competitors.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -22.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.04.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So who paid the $81 billion, and what did they get?",
+   "spoken": "So who paid the eighty-one billion dollars, and what did they get?",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L12.04.05.wav",
+   "take": 1,
+   "take_file": "s1235/L12.04.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    }
+   ],
+   "duration_s": 3.439,
+   "words_per_s": 3.78,
+   "heard": "So who paid the $81 billion and what did they get?",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -101.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "How did they raise it? In the base deal, public investors bought 980 million shares at the IPO price.",
+   "spoken": "How did they raise it? In the base deal, public investors bought nine hundred eighty million shares at the I P O price.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L13.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 6.372,
+   "words_per_s": 3.3,
+   "heard": "How did they raise it? In the base deal, public investors bought 980 million shares at the IPO price.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -30.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Most of the money was new shares from the company. A small part came from existing shareholders who sold.",
+   "spoken": "Most of the money was new shares from the company. A small part came from existing shareholders who sold.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L13.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 5.782,
+   "words_per_s": 3.29,
+   "heard": "Most of the money was new shares from the company. A small part came from existing shareholders who sold",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -40.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Why so fast? By the prospectus's count, revenue was zero in early 2023.",
+   "spoken": "Why so fast? By the prospectus's count, revenue was zero in early twenty twenty-three.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.02.01.wav",
+   "take": 2,
+   "take_file": "s1236/L13.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.067,
+     "f0_ratio": 0.969
+    },
+    {
+     "seed": 1236,
+     "wer": 0.067,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 5.461,
+   "words_per_s": 2.75,
+   "heard": "Why so fast? By the prospectus' count, revenue was zero in early 2023.",
+   "wer": 0.067,
+   "f0_ratio": 1.0,
+   "end_db": -55.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L13.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In a single quarter of 2026, it reached $17.0 billion.",
+   "spoken": "In a single quarter of twenty twenty-six, it reached seventeen billion dollars.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L13.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.119
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 4.177,
+   "words_per_s": 3.11,
+   "heard": "In a single quarter of 2026, it reached $17 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.119,
+   "end_db": -52.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And, by JetBrains' survey, many developers made Claude Code part of their working day.",
+   "spoken": "And, by JetBrains' survey, many developers made Claude Code part of their working day.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.02.03.wav",
+   "take": 2,
+   "take_file": "s1236/L13.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.071,
+     "f0_ratio": 0.891
+    },
+    {
+     "seed": 1236,
+     "wer": 0.071,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 4.233,
+   "words_per_s": 3.31,
+   "heard": "And by JetBrains' survey, many developers made cloud code part of their working day.",
+   "wer": 0.071,
+   "f0_ratio": 0.949,
+   "end_db": -53.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L13.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Who is behind it? Not one man. Seven co-founders, Dario and Daniela Amodei among them.",
+   "spoken": "Who is behind it? Not one man. Seven co-founders, Dario and Daniela Amodei among them.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.01.wav",
+   "take": 2,
+   "take_file": "s1236/L13.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.062,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.062,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 5.824,
+   "words_per_s": 2.75,
+   "heard": "Who is behind it? Not one man. Seven co-founders, Dario and Daniela Amade among them.",
+   "wer": 0.062,
+   "f0_ratio": 0.994,
+   "end_db": -24.0,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L13.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And the people who built the products, starting with one engineer's side project.",
+   "spoken": "And the people who built the products, starting with one engineer's side project.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.03.02.wav",
+   "take": 2,
+   "take_file": "s1236/L13.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 3.824,
+   "words_per_s": 3.4,
+   "heard": "and the people who built the products, starting with one engineer's side project.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -35.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "What no document says is why each buyer paid $83. This video takes no view on whether that price was right.",
+   "spoken": "What no document says is why each buyer paid eighty-three dollars. This video takes no view on whether that price was right.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.04.01.wav",
+   "take": 1,
+   "take_file": "s1235/L13.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 6.67,
+   "words_per_s": 3.45,
+   "heard": "What no document says is why each buyer paid $83. This video takes no view on whether that price was right.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -63.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.04.02",
+   "speaker": "CH03",
+   "tone": "irony",
+   "text": "So I own a piece of it. Whether it was worth it… ask me again next year.",
+   "spoken": "So I own a piece of it. Whether it was worth it… ask me again next year.",
+   "ref_clip": "CH03_sample.mp3",
+   "file": "audio/lines/L13.04.02.wav",
+   "take": 2,
+   "take_file": "s1236/L13.04.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 4.729,
+   "words_per_s": 3.59,
+   "heard": "so I own a piece of it. Whether it was worth it, ask me again next year.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -29.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.05.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The bill is still open: about $900 billion of commitments, mostly for computing power. They run to 2045.",
+   "spoken": "The bill is still open: about nine hundred billion dollars of commitments, mostly for computing power. They run to twenty forty-five.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.05.01.wav",
+   "take": 2,
+   "take_file": "s1236/L13.05.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.952
+    }
+   ],
+   "duration_s": 7.291,
+   "words_per_s": 3.02,
+   "heard": "The bill is still open about $900 billion of commitments, mostly for computing power. They run to 2045.",
+   "wer": 0.0,
+   "f0_ratio": 0.952,
+   "end_db": -21.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.05.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And the customers can still switch.",
+   "spoken": "And the customers can still switch.",
+   "ref_clip": "NARRATOR_sample.mp3",
+   "file": "audio/lines/L13.05.02.wav",
+   "take": 1,
+   "take_file": "s1235/L13.05.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1236,
+     "wer": 0.333,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 1.6,
+   "words_per_s": 3.75,
+   "heard": "and the customers can still switch.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -17.6,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}

@@ -1,4 +1,23 @@
-# HANDOVER · 002-anthropic · block B done, G1 approved (session 8) · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 1: final voice done; animatic next · 2026-12-11
+
+## UPDATE 2026-12-11, block C session 1 (overrides everything below)
+**Done (evidence):**
+- **Stage 07 final voice** (Qwen3-TTS 1.7B Base ICL, container CPU, 7.2x real time): seeds 1235 and 1236 for all 150 lines (≈ 1.5 h each), retakes r1237–r1240 on L03.04.03 ('learned' for 'learn'), L04.02.04 (CH20 dropped 'people') and L01.02.01 (pitch 1.30 → 1.21, seed 1239). r1237's L01.02.01 take (pitch unmeasurable) removed from its takes.json by hand so the assembler kept seed 1239. Assembled: **running time 735.4 s (12:15)**, VO1 135/150 ≤ 3 % (the 15 others are spellings: Amodei, Riccardo, tumours, human-centred, Claude 3/III, prospectus's, Lin, criticising, Claude heard 'cloud', 'Here is' heard 'Here's', 'queue' heard 'cue'), VO2 45/45 blocks −16.5…−16.0 LUFS, integrated −16.3 LUFS, LRA 2.2 LU, all chosen pitches 0.8–1.25. Files: `04_audio/lines.json`, `04_audio/blocks.json`; Drive `videos/002-anthropic/audio/` (lines/, blocks/, voice.wav, voice.mp3, lines/takes/ all seeds); media.json +205.
+- **N0155** (minor, A2, open): CH03 'That's a queue' sounds like 'cue' (homophone, like 001 N0061); the bubble writes 'queue'. For Franco at G2.
+- **Reel tools pick their video** (commits aa543aa, dd6abe2): `WD_VIDEO=002-anthropic` → `@video/shots.json|facts.json|voice.json|reel.json` (`system/remotion/video_alias.mjs`, `remotion.config.js` — JS, a .ts config needs a tsconfig the project lacks), `check_reel.mjs` alias, `make_shots.py` reads `direction/<video>/` and needs no table read, `make_anim_data.py --final` needs no table read. 001 still renders byte-identical (StoryReelV2 frame 3000) and its shots.json regenerates unchanged.
+- Container setup that worked: `pip install sox==1.4.1` first (1.5.0 fails to build), then `qwen-tts==0.1.1 faster-whisper==1.2.1 librosa soundfile`, then `torch==2.11.* torchaudio==2.11.1+cpu` from download.pytorch.org/whl/cpu; rclone v1.76.0 zip; Remotion renders need `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`.
+
+**Next session (block C session 2), in order:**
+1. Pull `wddrive:videos/002-anthropic/audio/voice.wav` (check sha256 in media.json) → `system/remotion/public/reel/voice_002.wav`; `python3 src/anim/make_anim_data.py --video 002-anthropic --final --start 0 --end 735.43 --wav … --out src/anim/voice_002-anthropic.json`; `make_reel_data.py` → `src/reel/reel_002-anthropic.json` (on the final timing; check its args).
+2. A3 direction for 002 in `system/remotion/src/anim/direction/002-anthropic/s01_….py` (53 blocks; colour_script option 1: Print for the life S03/S09, Lamp for the desk S01/S12; cast `src/cast/anthropic002.ts`; new sets needed — 001's Sets2–4 are Nvidia places; hook = HookOpen002, change its price tick to the $83 → $111.50 jump, N0151). Look v2 shot vocabulary (card 08), ≥ 1 close-up per dialogue scene, no empty set > 1.5 s (next_video_improvements), real map outlines. Several sessions likely: hand off at 35 %.
+3. Render 540p by segment (`-ss/-t`), `check_reel.mjs`, HTML board, `05_production/storyreel.json`; Braintrust round 2 + A5 early clearance as independent subagents; `04_audio/voice_guide.md` (flagged lines first, timecodes from blocks.json); G2 with the full MP4.
+
+**Open questions for Franco:** none now (N0155 at G2).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002." (fallback: "You are the **block C** session of video **002-anthropic** for Whose Dime. Read `CLAUDE.md`, then `docs/system/block_prompt.md`, and follow it. Talk to Franco in English."). Opened automatically (D-89).
+
+---
+## Earlier (session 8)
 
 ## UPDATE 2026-12-11, session 8 (overrides everything below)
 **Done (evidence):**

@@ -1784,5 +1784,19 @@
   "closed_by": "producer",
   "resolution": "Franco (2026-12-11): look option 1 (Print for the life, Lamp for the desk); all model sheets incl. extras validated; N0001 yes for 002 only; Dario silent and flagged 'Illustration' in FS1 (school) and FS2 (party) OK as drawn.",
   "evidence": "validations.json G1; colour_script.json status franco_chosen; cast.json looks locked"
+ },
+ {
+  "id": "N0155",
+  "stage": "07",
+  "author": "A4",
+  "to": "A2",
+  "target": "L10.02.03 (CH03, B10.02)",
+  "severity": "minor",
+  "problem": "'That's a queue.' is heard as 'That's a cue.' on every take (Whisper writes 'cue' on seeds 1235 and 1236); the voice says the word right, the two words sound the same.",
+  "effect": "Without the bubble a listener may hear 'cue' (a signal), not 'queue' (people lining up to pay), and lose the joke.",
+  "suspected_cause": "Homophone in the script, not a voice fault (same case as 001 N0061 'won/one').",
+  "status": "open",
+  "resolution": null,
+  "evidence": "final takes s1235/s1236 checks.json (Drive audio/lines/takes/); the bubble writes 'queue' (D-54), close-up at the line (script show)."
  }
 ]

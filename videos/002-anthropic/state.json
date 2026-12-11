@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "stage": "block_C_ready",
+ "stage": "block_C_running",
  "locks": {
   "facts": 6,
   "script": 14,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "Nothing from Franco: block C (voice, G2) may start.",
+ "waiting_for": "Nothing from Franco: block C session 2 builds the animatic on the final voice (G2 after it).",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
-  "minor": 0
+  "minor": 1
  },
  "updated": "2026-12-11T11:40:00Z"
 }
