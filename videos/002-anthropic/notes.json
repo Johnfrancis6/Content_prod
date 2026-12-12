@@ -2135,6 +2135,9 @@
   "severity": "minor",
   "problem": "Franco (2026-12-12, chat): 'use a man voice for Boris's voice. Choose between existing voices' (his words).",
   "effect": "No new sample for CH22: Boris reuses an existing locked male voice. A4 picked CH41 (party colleague: warm London, mid-pitch, upbeat, age close; speaks once, in B05.01, four minutes before B09.01). Not CH02 (speaks right after in B09.02), not CH03/CH11 (the IPO desk pair), not CH20 (Dario, another real person). CH22 voice locked on CH41's sample (LIC-EL-0011); lines.json ref_clip set for the 3 CH22 lines.",
-  "status": "closed"
+  "status": "closed",
+  "resolution": "CH22 voice locked on CH41's sample (cast/CH41_sample.mp3, LIC-EL-0011); the 3 CH22 lines get ref_clip CH41_sample.mp3; generation in block C s9.",
+  "evidence": "03_cast/cast.json CH22 voice (status locked, sample cast/CH41_sample.mp3); 04_audio/lines.json L09.01.03/.04/.06 ref_clip.",
+  "closed_by": "A4"
  }
 ]

@@ -172,8 +172,7 @@
     "sample_text": "You again? What did you break this time? No, let me guess. Screen went black, fan's still running, and you swear you didn't drop it. Put it on the counter. It's not your fault, it's not mine either. I've got a whole shelf of these back there, and they all have the same problem.",
     "status": "locked",
     "fallback": "ElevenLabs direct, same voice, within the paid quota",
-    "licence_ref": "LIC-EL-0011",
-    "shared_with": "CH41"
+    "licence_ref": "LIC-EL-0011"
    },
    "look": {
     "style": "base D-30 (cast v2 line, black 10 px), rig v3; Print / Lamp per colour_script until Franco picks the look at G1 (D-43). description OK'd by Franco 2026-12-11 (N0132); sheet to render, then Franco validates the sheet at G1 before animation Model sheet v3 rendered 2026-12-11 (session 6, SheetV3-CH22); Franco validates it at G1 before animation. Locked at G1 (Franco, 2026-12-11), look option 1.",
