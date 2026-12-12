@@ -3708,5 +3708,19 @@
   "drive_id": "1R5i3-d8i-ohc3bvcMEnVV-ZEuwuMwtWn",
   "added": "2026-12-12",
   "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "storyreel/v4/story_reel_v4.mp4",
+  "sha256": "e1aa73f0bb81c3ab292e19c78f02a6dd143b440292c16b09078af9f33faf9327",
+  "drive_id": "17Kfa04HptT5-2Bvw0e73TGA1l7PmjQtd",
+  "added": "2026-12-12",
+  "by": "A3 (block C s9, animatic v4 540p, voice v15b: Boris speaks on CH41's voice, N0178; full re-render with the stale-frame fix)"
+ },
+ {
+  "path": "storyreel/v4/board.html",
+  "sha256": "a4ff2710710ec8ab2e15761776bc94ed9012ae87a4774e70e754fbb819ada013",
+  "drive_id": "1GsfF7X6zUgse6AnrDMG-E5dIereGTEi_",
+  "added": "2026-12-12",
+  "by": "A3 (block C s9, animatic v4 540p, voice v15b: Boris speaks on CH41's voice, N0178; full re-render with the stale-frame fix)"
  }
 ]

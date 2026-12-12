@@ -1,4 +1,21 @@
-# HANDOVER · 002-anthropic · block C session 8: animatic v3 done; Boris on CH41's voice (N0178), v4 next · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 9: Boris voiced (N0178), animatic v4 on Drive; G2 pending · 2026-12-12
+
+## UPDATE 2026-12-12, block C session 9 (overrides everything below)
+**Done (evidence):**
+- **Voice v15b** (stage 07): L09.01.03/.04/.06 (CH22) generated on CH41's sample (`qwen_takes.py --spoken-numbers`, seeds 1235/1236; L09.01.03 dropped "like" on 1235/1236/1238/1240, 1237 too fast at 4.72 w/s → **seed 1239**, 0 % WER); .04 = 1236, .06 = 1235, all 0 % WER. Assembled with every seed folder, no placeholder: **761.9 s**, VO1 148/160, VO2 47/47, **S2 19.9 %**; the 157 other lines and 54 other blocks byte-identical to v15 (sha256 vs media.json). Drive: v15 voice + B09.01 + 3 placeholder lines → `audio/v15/`; v15b in `audio/`; takes `audio/lines/takes/v15b_s1235|s1236|r1237…r1240`; media.json +28. Commit 3418753.
+- `final_voice.py check` takes a speaker's licensed sample from its takes.json `ref` (CH22 reuses CH41_sample.mp3).
+- Data: make_anim_data `--final` (22,857 frames; first changed frame 11153), make_reel_data on `final_timing()` (only from/to changed), make_shots; SH12.03.12 `at=-15` (no-cut-at-joint after the 3.8 s shift); check_reel **0 motion, 0 framing fails**, 239 shots, 18.8/min; pages 29.4 %.
+- **Render bug found and fixed**: renders (not stills) kept stale pixels of earlier frames (v3: a second Boris + name card at 6:13; ~31 dB vs stills). `StoryReelV2.tsx` remounts the frame tree each frame (`key={f}`): frames now match stills (39–53 dB, 11 spot checks across the film). v3's first half has the same bug, so **v4 is a full re-render** (4 segments, 935 s).
+- **Animatic v4** on Drive `storyreel/v4/story_reel_v4.mp4` (17Kfa04HptT5-2Bvw0e73TGA1l7PmjQtd) + `board.html`; media.json +2; storyreel.json v4. `views/G2_review.md` = v4 pack (v3 kept as `G2_review_v3.md`). state `G2_pending`.
+- **Incident**: a duplicate s9 session (opened by hand) moved my v15b Drive files and trashed the v15 originals at 07:00–07:05 UTC; repaired (files moved back with their ids, originals untrashed, takes.json re-uploaded, its extra r1241/r1242 removed) and verified against media.json (all ids, md5/sha256 match).
+
+**Next:** Franco answers G2 (views/G2_review.md > "What I need from you"). Then a session records the verdict in `validations.json` (G2, score, sentence, minutes), picks as `franco_pick` notes; approved → `locks.audio` = 15 (voice v15b), state `block_D_ready`, block D; rejected → one note per point, reopen the stages concerned.
+
+**Open questions for Franco:** G2 verdict; Boris on CH41's voice OK; the 3 choices (customer office = FS4's company, round cards in the meeting room, sketched stock line; AP credit on the ruling card); Braintrust/clearance re-run before G3?
+
+**Prompt for the next session (after Franco's G2 answer):** "Run the project skill wd-video with argument 002. You are the block C session 10 of video 002-anthropic; record Franco's G2 answer (pasted below) and resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 9). Talk to Franco in English." Not opened automatically: it waits for Franco (D-89).
+
+---
 
 ## UPDATE 2026-12-11, block C session 8 (overrides everything below)
 **Done (evidence):**
