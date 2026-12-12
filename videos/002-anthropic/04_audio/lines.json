@@ -1,16 +1,16 @@
 {
  "video": "002-anthropic",
  "script_version": 15,
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
  "mode": "ICL voice clone with ref_text",
  "vo1_max_wer": 0.03,
  "first_seed": 1235,
  "throughput": {
-  "takes": 64,
-  "compute_s": 1646,
-  "audio_s": 255,
-  "x_real_time": 6.45,
+  "takes": 10,
+  "compute_s": 334,
+  "audio_s": 41,
+  "x_real_time": 8.15,
   "where": "session container, 4 CPU, no GPU, in the background"
  },
  "lines": [
@@ -230,7 +230,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L02.01.01.wav",
    "take": 2,
-   "take_file": "s1236/L02.01.01.wav",
+   "take_file": "v15_s1236/L02.01.01.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -1092,7 +1092,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L04.04.01.wav",
    "take": 2,
-   "take_file": "s1236/L04.04.01.wav",
+   "take_file": "v15_s1236/L04.04.01.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -1124,7 +1124,7 @@
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L04.04.02.wav",
    "take": 1,
-   "take_file": "s1235/L04.04.02.wav",
+   "take_file": "v15_s1235/L04.04.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1284,7 +1284,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L05.03.01.wav",
    "take": 2,
-   "take_file": "s1236/L05.03.01.wav",
+   "take_file": "v15_s1236/L05.03.01.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -1316,7 +1316,7 @@
    "ref_clip": "CH20_sample.mp3",
    "file": "audio/lines/L05.03.02.wav",
    "take": 2,
-   "take_file": "s1236/L05.03.02.wav",
+   "take_file": "v15_s1236/L05.03.02.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -1348,7 +1348,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L05.03.03.wav",
    "take": 2,
-   "take_file": "s1236/L05.03.03.wav",
+   "take_file": "v15_s1236/L05.03.03.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -1956,7 +1956,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L06.04.01.wav",
    "take": 2,
-   "take_file": "s1236/L06.04.01.wav",
+   "take_file": "v15_s1236/L06.04.01.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -1988,7 +1988,7 @@
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L06.04.02.wav",
    "take": 1,
-   "take_file": "s1235/L06.04.02.wav",
+   "take_file": "v15_s1235/L06.04.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2020,7 +2020,7 @@
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L06.04.03.wav",
    "take": 2,
-   "take_file": "s1236/L06.04.03.wav",
+   "take_file": "v15_s1236/L06.04.03.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2148,7 +2148,7 @@
    "ref_clip": "CH44_sample.mp3",
    "file": "audio/lines/L07.02.02.wav",
    "take": 1,
-   "take_file": "s1235/L07.02.02.wav",
+   "take_file": "v15_s1235/L07.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2180,7 +2180,7 @@
    "ref_clip": "CH02_sample.mp3",
    "file": "audio/lines/L07.02.03.wav",
    "take": 1,
-   "take_file": "s1235/L07.02.03.wav",
+   "take_file": "v15_s1235/L07.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2212,7 +2212,7 @@
    "ref_clip": "CH44_sample.mp3",
    "file": "audio/lines/L07.02.04.wav",
    "take": 2,
-   "take_file": "s1236/L07.02.04.wav",
+   "take_file": "v15_s1236/L07.02.04.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2404,7 +2404,7 @@
    "ref_clip": "CH44_sample.mp3",
    "file": "audio/lines/L08.01.02.wav",
    "take": 2,
-   "take_file": "s1236/L08.01.02.wav",
+   "take_file": "v15_s1236/L08.01.02.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2436,7 +2436,7 @@
    "ref_clip": "CH02_sample.mp3",
    "file": "audio/lines/L08.01.03.wav",
    "take": 1,
-   "take_file": "s1235/L08.01.03.wav",
+   "take_file": "v15_s1235/L08.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2468,7 +2468,7 @@
    "ref_clip": "CH44_sample.mp3",
    "file": "audio/lines/L08.01.04.wav",
    "take": 1,
-   "take_file": "s1235/L08.01.04.wav",
+   "take_file": "v15_s1235/L08.01.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2500,7 +2500,7 @@
    "ref_clip": "CH02_sample.mp3",
    "file": "audio/lines/L08.01.05.wav",
    "take": 1,
-   "take_file": "s1235/L08.01.05.wav",
+   "take_file": "v15_s1235/L08.01.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2564,7 +2564,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L08.01.07.wav",
    "take": 2,
-   "take_file": "s1236/L08.01.07.wav",
+   "take_file": "v15_s1236/L08.01.07.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2628,7 +2628,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L09.01.02.wav",
    "take": 1,
-   "take_file": "s1235/L09.01.02.wav",
+   "take_file": "v15_s1235/L09.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2657,10 +2657,51 @@
    "tone": "irony",
    "text": "I was using it to, like, look at what music I was listening to and react to that.",
    "spoken": "I was using it to, like, look at what music I was listening to and react to that.",
+   "ref_clip": "CH41_sample.mp3",
    "file": "audio/lines/L09.01.03.wav",
-   "duration_s": 2.5,
-   "status": "pending",
-   "ref_clip": "CH41_sample.mp3"
+   "take": 5,
+   "take_file": "v15b_r1239/L09.01.03.wav",
+   "seed": 1239,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.056,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1236,
+     "wer": 0.056,
+     "f0_ratio": 0.952
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.936
+    },
+    {
+     "seed": 1238,
+     "wer": 0.056,
+     "f0_ratio": 1.026
+    },
+    {
+     "seed": 1239,
+     "wer": 0.0,
+     "f0_ratio": 0.883
+    },
+    {
+     "seed": 1240,
+     "wer": 0.056,
+     "f0_ratio": 1.2
+    }
+   ],
+   "duration_s": 4.207,
+   "words_per_s": 4.28,
+   "heard": "I was using it to like look at what music I was listening to and react to that.",
+   "wer": 0.0,
+   "f0_ratio": 0.883,
+   "end_db": -58.1,
+   "retake": true,
+   "status": "ok"
   },
   {
    "id": "L09.01.04",
@@ -2668,10 +2709,31 @@
    "tone": "calm",
    "text": "And then at some point, I gave it access to the terminal and the ability to code.",
    "spoken": "And then at some point, I gave it access to the terminal and the ability to code.",
+   "ref_clip": "CH41_sample.mp3",
    "file": "audio/lines/L09.01.04.wav",
-   "duration_s": 2.5,
-   "status": "pending",
-   "ref_clip": "CH41_sample.mp3"
+   "take": 2,
+   "take_file": "v15b_s1236/L09.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.888
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.044
+    }
+   ],
+   "duration_s": 4.068,
+   "words_per_s": 4.18,
+   "heard": "and then at some point I gave it access to the terminal and the ability to code",
+   "wer": 0.0,
+   "f0_ratio": 1.044,
+   "end_db": -19.4,
+   "retake": false,
+   "status": "ok"
   },
   {
    "id": "L09.01.05",
@@ -2682,7 +2744,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L09.01.05.wav",
    "take": 2,
-   "take_file": "s1236/L09.01.05.wav",
+   "take_file": "v15_s1236/L09.01.05.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2711,10 +2773,31 @@
    "tone": "reveal",
    "text": "I was just watching it, and it was vertical, like, for days.",
    "spoken": "I was just watching it, and it was vertical, like, for days.",
+   "ref_clip": "CH41_sample.mp3",
    "file": "audio/lines/L09.01.06.wav",
-   "duration_s": 2.5,
-   "status": "pending",
-   "ref_clip": "CH41_sample.mp3"
+   "take": 1,
+   "take_file": "v15b_s1235/L09.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.986
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.92
+    }
+   ],
+   "duration_s": 3.03,
+   "words_per_s": 3.96,
+   "heard": "I was just watching it and it was vertical like for days.",
+   "wer": 0.0,
+   "f0_ratio": 0.986,
+   "end_db": -25.5,
+   "retake": false,
+   "status": "ok"
   },
   {
    "id": "L09.01.07",
@@ -2949,7 +3032,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L09.04.03.wav",
    "take": 2,
-   "take_file": "s1236/L09.04.03.wav",
+   "take_file": "v15_s1236/L09.04.03.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2981,7 +3064,7 @@
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L09.04.04.wav",
    "take": 2,
-   "take_file": "s1236/L09.04.04.wav",
+   "take_file": "v15_s1236/L09.04.04.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3013,7 +3096,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L09.04.05.wav",
    "take": 2,
-   "take_file": "s1236/L09.04.05.wav",
+   "take_file": "v15_s1236/L09.04.05.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3205,7 +3288,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L10.01.03.wav",
    "take": 2,
-   "take_file": "s1236/L10.01.03.wav",
+   "take_file": "v15_s1236/L10.01.03.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3237,7 +3320,7 @@
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L10.01.04.wav",
    "take": 1,
-   "take_file": "s1235/L10.01.04.wav",
+   "take_file": "v15_s1235/L10.01.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3397,7 +3480,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L10.02.01.wav",
    "take": 1,
-   "take_file": "s1235/L10.02.01.wav",
+   "take_file": "v15_s1235/L10.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3461,7 +3544,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L10.02.03.wav",
    "take": 2,
-   "take_file": "s1236/L10.02.03.wav",
+   "take_file": "v15_s1236/L10.02.03.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3909,7 +3992,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L11.02.02.wav",
    "take": 1,
-   "take_file": "s1235/L11.02.02.wav",
+   "take_file": "v15_s1235/L11.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3941,7 +4024,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L11.02.03.wav",
    "take": 1,
-   "take_file": "s1235/L11.02.03.wav",
+   "take_file": "v15_s1235/L11.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4133,7 +4216,7 @@
    "ref_clip": "CH03_sample.mp3",
    "file": "audio/lines/L12.01.01.wav",
    "take": 1,
-   "take_file": "s1235/L12.01.01.wav",
+   "take_file": "v15_s1235/L12.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4165,7 +4248,7 @@
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L12.01.02.wav",
    "take": 2,
-   "take_file": "s1236/L12.01.02.wav",
+   "take_file": "v15_s1236/L12.01.02.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -4485,7 +4568,7 @@
    "ref_clip": "CH11_sample.mp3",
    "file": "audio/lines/L12.03.06.wav",
    "take": 1,
-   "take_file": "s1235/L12.03.06.wav",
+   "take_file": "v15_s1235/L12.03.06.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4741,7 +4824,7 @@
    "ref_clip": "NARRATOR_sample.mp3",
    "file": "audio/lines/L12.04.05.wav",
    "take": 1,
-   "take_file": "s1235/L12.04.05.wav",
+   "take_file": "v15_s1235/L12.04.05.wav",
    "seed": 1235,
    "candidates": [
     {

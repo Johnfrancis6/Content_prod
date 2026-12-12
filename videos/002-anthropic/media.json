@@ -2072,18 +2072,18 @@
   "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
  },
  {
-  "path": "audio/lines/L09.01.03.wav",
+  "path": "audio/v15/lines/L09.01.03.wav",
   "sha256": "968b8d207235c93718013e252f5c50fd4c96c45038cd63f4f6101ab0413b024e",
   "drive_id": "1ddKYsSYjQpWyGlNWQYvNKnO3GU1tImh9",
   "added": "2026-12-11",
-  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
+  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone); script v15 voice (Boris placeholders), archived to audio/v15/ 2026-12-12 (block C s9)"
  },
  {
-  "path": "audio/lines/L09.01.04.wav",
+  "path": "audio/v15/lines/L09.01.04.wav",
   "sha256": "968b8d207235c93718013e252f5c50fd4c96c45038cd63f4f6101ab0413b024e",
   "drive_id": "18iMdvQ_sby41Mu-rlvSSoCBJcz1jWgbV",
   "added": "2026-12-11",
-  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
+  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone); script v15 voice (Boris placeholders), archived to audio/v15/ 2026-12-12 (block C s9)"
  },
  {
   "path": "audio/lines/L09.01.05.wav",
@@ -2093,11 +2093,11 @@
   "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
  },
  {
-  "path": "audio/lines/L09.01.06.wav",
+  "path": "audio/v15/lines/L09.01.06.wav",
   "sha256": "968b8d207235c93718013e252f5c50fd4c96c45038cd63f4f6101ab0413b024e",
   "drive_id": "10C2O_j8u33ZjOjaF5ZHU4D7BUoCKF6JJ",
   "added": "2026-12-11",
-  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
+  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone); script v15 voice (Boris placeholders), archived to audio/v15/ 2026-12-12 (block C s9)"
  },
  {
   "path": "audio/lines/L09.01.07.wav",
@@ -2856,11 +2856,11 @@
   "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
  },
  {
-  "path": "audio/blocks/B09.01.wav",
+  "path": "audio/v15/blocks/B09.01.wav",
   "sha256": "851800c2e92151f69bf21cd12f1887f14b5283b57544338a0552efb26099f63a",
   "drive_id": "1Q5jgGxZPc_Q3FYBT6lT5-amdUhgVphe8",
   "added": "2026-12-11",
-  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
+  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone); script v15 voice (Boris placeholders), archived to audio/v15/ 2026-12-12 (block C s9)"
  },
  {
   "path": "audio/blocks/B09.02.wav",
@@ -3486,18 +3486,18 @@
   "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
  },
  {
-  "path": "audio/voice.mp3",
+  "path": "audio/v15/voice.mp3",
   "sha256": "8008a9f770b9cd869f22502ed587202a12915bf51604e57cdc234c2beaebc5ea",
   "drive_id": "1QKBFdHiPHMSRrZyqbag8ut5XmroUyd02",
   "added": "2026-12-11",
-  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
+  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone); script v15 voice (Boris placeholders), archived to audio/v15/ 2026-12-12 (block C s9)"
  },
  {
-  "path": "audio/voice.wav",
+  "path": "audio/v15/voice.wav",
   "sha256": "de2dec79f4937697b4b5275472564f4bc06cb160fa82363f076092b18a618625",
   "drive_id": "1n0dJjgl9WCNQbf0VJfakE9DIQqWw8PvT",
   "added": "2026-12-11",
-  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone)"
+  "by": "A4 (block C s7, final voice v15, Qwen3-TTS clone); script v15 voice (Boris placeholders), archived to audio/v15/ 2026-12-12 (block C s9)"
  },
  {
   "path": "storyreel/v3/story_reel_v3.mp4",
@@ -3512,5 +3512,201 @@
   "drive_id": "10-8g_FQnS3u1wy_re6-3QjY4hXW3zDH6",
   "added": "2026-12-11",
   "by": "A3 (block C s8, board v3, one still per block)"
+ },
+ {
+  "path": "audio/voice.wav",
+  "sha256": "50725fdc98f803964d7a5bed94f4314ad41bf6a495b0171939c9dd81cb5a75c1",
+  "drive_id": "1oMv6geH2wucmVChLjHn6OCgSxj1dcgEY",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/voice.mp3",
+  "sha256": "1a39851b56ccbcfc8bc176b205acd493141d65ab6cc63b38018afe05bd0f8c34",
+  "drive_id": "1Jkfw81TXVhhGO4wlm2-FaFBwDgVSyCNG",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/blocks/B09.01.wav",
+  "sha256": "7e0be966420d60c9aa182df86838229b57f0b26bdff83b756322a82506fc6541",
+  "drive_id": "10uiQhg_cwmTeTIQ0oWO7P_LfvUcw2v4C",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.01.03.wav",
+  "sha256": "dd63482b7a7b626179b89469c4104ba7cf4d45bfc79d2016582c9b5a88ce7b8b",
+  "drive_id": "19Uo77dwPffMYX5k1S24Lvgr-D9a1BAcj",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.01.04.wav",
+  "sha256": "493fddc3c0777bd98ecaa383eb9a62a189bfed944ceed89f75dfc11544f3e57e",
+  "drive_id": "1sQ5hZFlRE3ok9cTmbV007PUAOYRnu7IE",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/L09.01.06.wav",
+  "sha256": "d217bfe131a8a191bcf9af79c25ba9f245f3f2280f81e7d0ca7ac4de5581b525",
+  "drive_id": "19ZHVtWvscm5iBzU-Gv9h1bt_ku64l2Rv",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1235/L09.01.03.wav",
+  "sha256": "3ddec4264fb4de3f3eda43a84e09bfe53a02145b88e08a794b2eac6736b347b2",
+  "drive_id": "1lcGboJ0r8fBPeET8gPOwIB0Zyu9_8IvQ",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1235/L09.01.04.wav",
+  "sha256": "aa56db63e817cf55b1b8b42d5dd4e0ef16fce103662a7244a10f85c27d57de8d",
+  "drive_id": "1rbZtxipDjaGpqIv1y-vFjsES3VYFPFaI",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1235/L09.01.06.wav",
+  "sha256": "a864f2fd9d71e32ffa65b495900fdb89edb287d697189b4395c80ebf60a79860",
+  "drive_id": "1oQ1l2RX3r4Uu_ImF52romvopklt-I-wp",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1235/checks.json",
+  "sha256": "8e3bd1e82c3cd38df93edf46f045180ad520543c31ca73d3b8c12d08c7134f51",
+  "drive_id": "1waHVwv2BzyW7DOup2xkXgutbfy1P1Ycx",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1235/takes.json",
+  "sha256": "24cebfc52e2cdf58c37420ea6a540f0f6342e20833c2dfecc3a387906f2d1d40",
+  "drive_id": "1qOpAqheEgXXIpOrhudHf1jHC0AjjJqmM",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1236/L09.01.03.wav",
+  "sha256": "7bc3b7f84efd625affcbb25b46aa1186688116cb729f71d028a1d7f2bb23eb58",
+  "drive_id": "1tixfBzV3l_fY80EoAM8HIENu6h6HFj87",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1236/L09.01.04.wav",
+  "sha256": "cb0314b14bfed9f3ae5a76dfbd13cb7c7e0abf2c819f26a2e6642eb59133a888",
+  "drive_id": "1pygFKEJJ66uZ58ndRayRoPuvWKauHw_Q",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1236/L09.01.06.wav",
+  "sha256": "d6e52e84f75cb01c1e4efa340a1e20e87ea0c13db914f010be3f40955969fdf0",
+  "drive_id": "13nzPsBeMpEAjD2Pxae_7n_TLv0X8dSKL",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1236/checks.json",
+  "sha256": "80923262614c137e6b8ec5f48605dcac2b10e89896ac0a8c8ecc1a26072aebaa",
+  "drive_id": "1xrNlOccVFddSu58cIkd8Zs5VXop0FR_F",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_s1236/takes.json",
+  "sha256": "cfca5a5b8941373c1378ddc3bb1ced5a3277f86b7f135b25322707095a145f38",
+  "drive_id": "1fydqSj43kVuuVq0xIlfUVxfE0eYfy7tJ",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1237/L09.01.03.wav",
+  "sha256": "0c040bd69f4c5e1c14b601ba824f1abbd5662cf85b78c465cf08208c1cd5a7e3",
+  "drive_id": "1-ZkazS7rBaQm8jNVc40HdoGCuSTkS3nh",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1237/checks.json",
+  "sha256": "5c0a7690e594adeed8021fa7828cbb08eba9149a0f051b6d3660ca92c58921f6",
+  "drive_id": "1vZ9gJ50Lnn2ltFylCQUmq73STsDMyFGj",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1237/takes.json",
+  "sha256": "1f3e3a92322d35b2a5560c4272c1cc3f73f656ceaedf759b3b4f47d45ed5a71a",
+  "drive_id": "1If3gdToC08f4345EDZy6-6ngnSIOizH9",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1238/L09.01.03.wav",
+  "sha256": "99b87ebbfe6963f7006b5c553ee01869d6209a2c5f2a49e7c0fd544f8167825b",
+  "drive_id": "1wUMAaGP1IJvKT6XWuE_t6nLgI62Jd1Sz",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1238/checks.json",
+  "sha256": "f1b3444d48551fca3b7f6a1ede698937bada95668fbde71da12266f809d269fe",
+  "drive_id": "10zRM_XCd61y3a7l6Yt70or3nXsS2CDFF",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1238/takes.json",
+  "sha256": "d09ce93a83157dbbf505aaf9e5971df6ea121cab28e92c4e96c7ceea5c5cabe5",
+  "drive_id": "1E1ISaA1kazJPNc4VDk3gUFOculwpKqZD",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1239/L09.01.03.wav",
+  "sha256": "b7c1e38eb5df5ec8d169a45ace9143b9196359e7e3e72eb424189c73962e610d",
+  "drive_id": "1jTmK4qFclkZp65tZY681wCh8Q6LjkfDP",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1239/checks.json",
+  "sha256": "742bc1ade11a347318419ad2da6da0555a0209340e21ab9129f24e3caf834a8c",
+  "drive_id": "1dmBxQMLz5aiy6K2kqe7b71tpEHqE0PLS",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1239/takes.json",
+  "sha256": "1297161cd2913b9f24143133a51802176f8ea93a7fd6f2f1dcb89bd87b3c6895",
+  "drive_id": "1lOU7yPJ8swo_bbu5OLLwUWa9dq_woQhJ",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1240/L09.01.03.wav",
+  "sha256": "3195ab6401df15884b46eff9cb0b6426adf193be8934cfbbd54d60814b10eaf2",
+  "drive_id": "1xWeJSCb1dNwmIeruzRexEv5uDha12It-",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1240/checks.json",
+  "sha256": "8f12bfeb867a75a4447d588d537208ab255b0c546dc82f092c274dfa0afd2508",
+  "drive_id": "1COO4H83rhnknbkioNxiYPbo-qGxQuk3I",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
+ },
+ {
+  "path": "audio/lines/takes/v15b_r1240/takes.json",
+  "sha256": "424fddbeac518490b080339ccf93e7b09bc284463544a5a568027fe7c083b8b4",
+  "drive_id": "1R5i3-d8i-ohc3bvcMEnVV-ZEuwuMwtWn",
+  "added": "2026-12-12",
+  "by": "A4 (block C s9, final voice v15b: CH22 Boris on CH41's voice, N0178; Qwen3-TTS clone)"
  }
 ]

@@ -157,8 +157,11 @@ def check(a):
             heard = " ".join(s.text.strip() for s in segs)
             spk = t["speaker"]
             if spk not in sample_f0:
-                # always against the licensed sample, even when a part of it was the reference (pitch tests)
-                sample_f0[spk] = median_f0(pcm16k(Path(a.samples) / f"{spk}_sample.mp3"))
+                # always against the licensed sample, even when a part of it was the reference (pitch tests);
+                # a speaker may reuse another character's sample (002 CH22 on CH41's voice, N0178)
+                ref = meta.get("voices", {}).get(spk, {}).get("ref", "")
+                sample = ref if ref.endswith("_sample.mp3") else f"{spk}_sample.mp3"
+                sample_f0[spk] = median_f0(pcm16k(Path(a.samples) / sample))
             f0 = median_f0(y) if len(y) / 16000 >= 1.0 else None
             sp = len(y) / 16000
             done[t["line"]] = {"bytes": f.stat().st_size, "said": t["said"], "heard": heard, "wer": wer(t["said"], heard),
