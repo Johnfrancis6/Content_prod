@@ -1,4 +1,4 @@
-# HANDOVER · 002-anthropic · block C session 8: animatic v3 done, G2 pending (Franco) · 2026-12-11
+# HANDOVER · 002-anthropic · block C session 8: animatic v3 done; Boris on CH41's voice (N0178), v4 next · 2026-12-11
 
 ## UPDATE 2026-12-11, block C session 8 (overrides everything below)
 **Done (evidence):**
@@ -9,11 +9,17 @@
 - N0173 and N0174 closed with measures. `views/G2_review.md` = v3 pack (v2 pack kept as `G2_review_v2.md`). state `G2_pending`.
 - Not re-run on v3: Braintrust round 2 / A5 early clearance (said in the G2 pack; Franco decides).
 
-**Next step (waits for Franco):** G2 verdict on v3 (score + sentence, minutes) → `validations.json`; and `CH22_sample.mp3` in Drive `inbox/`. With the sample: step 2 of the session 7 list below (CH22 locked, 3 lines generated, re-assembled, make_anim_data `--final`, make_reel_data; rerun make_shots: timings move) and re-render only the changed segment.
+**Franco after v3 (2026-12-12): "use a man voice for Boris's voice. Choose between existing voices"** → **N0178**: CH22 reuses **CH41's** locked voice (cast.json CH22 `locked`, sample `cast/CH41_sample.mp3`, LIC-EL-0011; lines.json `ref_clip` CH41_sample.mp3 for L09.01.03/.04/.06). No G2 verdict yet on v3: he will judge it once Boris speaks.
 
-**Open questions for Franco:** the G2 verdict on v3; Boris's voice sample; the 3 choices in `views/G2_review.md`.
+**Next session (block C session 9), in order:**
+1. Container: `npm ci` in system/remotion; `pip install jsonschema`; rclone v1.76.0 zip; Qwen3-TTS setup of block C s1 (sox 1.4.1 first, qwen-tts 0.1.1, faster-whisper 1.2.1, torch 2.11 cpu); cast samples from Drive `cast/` (CH41_sample.mp3); pull v15 lines/takes as needed.
+2. Stage 07: generate L09.01.03/.04/.06 with speaker CH22 on CH41's reference (seeds 1235/1236, `qwen_takes.py --spoken-numbers`, only those ids; check `qwen_takes.py` takes the ref from lines.json `ref_clip` or cast.json `sample`), check (WER, pitch), assemble with every seed folder incl. `v15_s1235/6`, **no `--placeholder`** → voice v15b (blocks.json, voice.wav/.mp3, Drive + media.json; v15 voice to `audio/v15/`). Measure S2 again.
+3. make_anim_data `--final`, make_reel_data (`--timeline` from `final_timing()`), make_shots (`WD_VIDEO=002-anthropic`), check_reel green, pages share still ≤ 30 %.
+4. Re-render 540p (from the first changed frame ≈ 6:11 if earlier frames are identical, else full; last frame = N−1), mux, Drive `storyreel/v4/` + board + media.json + storyreel.json; update `views/G2_review.md` (v4: Boris speaks, the diff); state `G2_pending`; ask Franco for the G2 verdict (score + sentence + minutes) and the 3 choices.
 
-**Prompt for the next session (after Franco answers):** "Run the project skill wd-video with argument 002. You are the block C session 9 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 8). Franco's G2 answer: <his words>." Not opened automatically: it waits for Franco (D-89).
+**Open questions for Franco:** the G2 verdict (after v4); the 3 choices in `views/G2_review.md`.
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block C session 9 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block C session 8): generate Boris's 3 lines on CH41's voice (N0178), re-assemble, re-render as animatic v4, then G2. Talk to Franco in English." Opened automatically (D-89).
 
 ---
 

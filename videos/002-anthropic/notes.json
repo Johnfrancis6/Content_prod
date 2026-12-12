@@ -2125,5 +2125,16 @@
   "closed_by": "A2",
   "evidence": "02_story/script.md v15 B08.01, B10.01",
   "resolution": "Applied both fixes as proposed ('letting the model type in his terminal'; 'new money included'). F148: A3 shows no 28-day formula next to the 2025 figure."
+ },
+ {
+  "id": "N0178",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A4",
+  "target": "03_cast/cast.json CH22 voice; 04_audio L09.01.03/.04/.06",
+  "severity": "minor",
+  "problem": "Franco (2026-12-12, chat): 'use a man voice for Boris's voice. Choose between existing voices' (his words).",
+  "effect": "No new sample for CH22: Boris reuses an existing locked male voice. A4 picked CH41 (party colleague: warm London, mid-pitch, upbeat, age close; speaks once, in B05.01, four minutes before B09.01). Not CH02 (speaks right after in B09.02), not CH03/CH11 (the IPO desk pair), not CH20 (Dario, another real person). CH22 voice locked on CH41's sample (LIC-EL-0011); lines.json ref_clip set for the 3 CH22 lines.",
+  "status": "closed"
  }
 ]

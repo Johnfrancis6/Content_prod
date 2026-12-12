@@ -2659,7 +2659,8 @@
    "spoken": "I was using it to, like, look at what music I was listening to and react to that.",
    "file": "audio/lines/L09.01.03.wav",
    "duration_s": 2.5,
-   "status": "pending"
+   "status": "pending",
+   "ref_clip": "CH41_sample.mp3"
   },
   {
    "id": "L09.01.04",
@@ -2669,7 +2670,8 @@
    "spoken": "And then at some point, I gave it access to the terminal and the ability to code.",
    "file": "audio/lines/L09.01.04.wav",
    "duration_s": 2.5,
-   "status": "pending"
+   "status": "pending",
+   "ref_clip": "CH41_sample.mp3"
   },
   {
    "id": "L09.01.05",
@@ -2711,7 +2713,8 @@
    "spoken": "I was just watching it, and it was vertical, like, for days.",
    "file": "audio/lines/L09.01.06.wav",
    "duration_s": 2.5,
-   "status": "pending"
+   "status": "pending",
+   "ref_clip": "CH41_sample.mp3"
   },
   {
    "id": "L09.01.07",
