@@ -204,7 +204,8 @@ export const StoryReelV2: React.FC<ReelProps> = ({v2 = false, proof = false, off
 
   return (
     <StyleCtx.Provider value={style}>
-      <AbsoluteFill style={{background: style.wall, overflow: 'hidden'}}>
+      {/* s9 (002 v4): key={f} remounts the frame tree every frame: a reused DOM left stale pixels of earlier frames in renders (a 2nd Boris and name card at 6:13 in v3), never in stills */}
+      <AbsoluteFill key={f} style={{background: style.wall, overflow: 'hidden'}}>
         {/* 002 hook: the IPO-day animation (HookOpen002) under the reel's text layers */}
         {sc.set === 'hookopen' && <HookOpen audio={false} frame={Math.min(f - Math.round(sc.start * FPS), HOOK_OPEN_FRAMES + 30)} />}
         <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
