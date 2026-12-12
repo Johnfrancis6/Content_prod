@@ -4,7 +4,7 @@
  "fps": 30,
  "look": "A",
  "timing": "measured (final voice, 04_audio/blocks.json)",
- "total": 22743,
+ "total": 22857,
  "moneyColour": "#3f6dff",
  "blocks": [
   {
@@ -3800,7 +3800,7 @@
     "day": false
    },
    "from": 10943,
-   "to": 11718,
+   "to": 11832,
    "lines": [
     {
      "id": "L09.01.01",
@@ -3839,7 +3839,7 @@
       "F121"
      ],
      "from": 11153,
-     "to": 11228
+     "to": 11279
     },
     {
      "id": "L09.01.04",
@@ -3851,8 +3851,8 @@
      "facts": [
       "F122"
      ],
-     "from": 11243,
-     "to": 11318
+     "from": 11294,
+     "to": 11416
     },
     {
      "id": "L09.01.05",
@@ -3864,8 +3864,8 @@
      "facts": [
       "F123"
      ],
-     "from": 11333,
-     "to": 11443
+     "from": 11431,
+     "to": 11542
     },
     {
      "id": "L09.01.06",
@@ -3877,8 +3877,8 @@
      "facts": [
       "F123"
      ],
-     "from": 11458,
-     "to": 11533
+     "from": 11557,
+     "to": 11648
     },
     {
      "id": "L09.01.07",
@@ -3891,8 +3891,8 @@
       "F124",
       "F125"
      ],
-     "from": 11548,
-     "to": 11703
+     "from": 11663,
+     "to": 11817
     }
    ]
   },
@@ -3947,8 +3947,8 @@
     "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
     "day": false
    },
-   "from": 11718,
-   "to": 11965,
+   "from": 11832,
+   "to": 12079,
    "lines": [
     {
      "id": "L09.02.01",
@@ -3958,8 +3958,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11718,
-     "to": 11798
+     "from": 11832,
+     "to": 11912
     },
     {
      "id": "L09.02.02",
@@ -3969,8 +3969,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11813,
-     "to": 11882
+     "from": 11927,
+     "to": 11996
     },
     {
      "id": "L09.02.03",
@@ -3980,8 +3980,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11897,
-     "to": 11950
+     "from": 12011,
+     "to": 12064
     }
    ]
   },
@@ -4053,8 +4053,8 @@
     "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
     "day": false
    },
-   "from": 11965,
-   "to": 12018,
+   "from": 12079,
+   "to": 12132,
    "lines": [
     {
      "id": "L09.03.01",
@@ -4064,8 +4064,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 11965,
-     "to": 12003
+     "from": 12079,
+     "to": 12117
     }
    ]
   },
@@ -4173,8 +4173,8 @@
     "mood": "the side project: a dark terminal in a bright office, a chart going vertical",
     "day": false
    },
-   "from": 12018,
-   "to": 13234,
+   "from": 12132,
+   "to": 13349,
    "lines": [
     {
      "id": "L09.04.01",
@@ -4187,8 +4187,8 @@
       "F037",
       "F038"
      ],
-     "from": 12018,
-     "to": 12205
+     "from": 12132,
+     "to": 12319
     },
     {
      "id": "L09.04.02",
@@ -4202,8 +4202,8 @@
      "facts": [
       "F038"
      ],
-     "from": 12220,
-     "to": 12416
+     "from": 12334,
+     "to": 12530
     },
     {
      "id": "L09.04.03",
@@ -4213,8 +4213,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12431,
-     "to": 12494
+     "from": 12545,
+     "to": 12608
     },
     {
      "id": "L09.04.04",
@@ -4226,8 +4226,8 @@
      "facts": [
       "F148"
      ],
-     "from": 12509,
-     "to": 12680
+     "from": 12623,
+     "to": 12794
     },
     {
      "id": "L09.04.05",
@@ -4237,8 +4237,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 12695,
-     "to": 12762
+     "from": 12809,
+     "to": 12876
     },
     {
      "id": "L09.04.06",
@@ -4250,8 +4250,8 @@
      "facts": [
       "F128"
      ],
-     "from": 12777,
-     "to": 12981
+     "from": 12891,
+     "to": 13095
     },
     {
      "id": "L09.04.07",
@@ -4265,8 +4265,8 @@
      "facts": [
       "F128"
      ],
-     "from": 12996,
-     "to": 13124
+     "from": 13110,
+     "to": 13238
     },
     {
      "id": "L09.04.08",
@@ -4276,8 +4276,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 13139,
-     "to": 13219
+     "from": 13253,
+     "to": 13334
     }
    ]
   },
@@ -4394,8 +4394,8 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 13234,
-   "to": 14325,
+   "from": 13349,
+   "to": 14439,
    "lines": [
     {
      "id": "L10.01.01",
@@ -4409,8 +4409,8 @@
      "facts": [
       "F024"
      ],
-     "from": 13234,
-     "to": 13348
+     "from": 13349,
+     "to": 13462
     },
     {
      "id": "L10.01.02",
@@ -4422,8 +4422,8 @@
      "facts": [
       "F040"
      ],
-     "from": 13363,
-     "to": 13457
+     "from": 13477,
+     "to": 13571
     },
     {
      "id": "L10.01.03",
@@ -4433,8 +4433,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 13472,
-     "to": 13567
+     "from": 13586,
+     "to": 13681
     },
     {
      "id": "L10.01.04",
@@ -4446,8 +4446,8 @@
      "facts": [
       "F149"
      ],
-     "from": 13582,
-     "to": 13827
+     "from": 13696,
+     "to": 13941
     },
     {
      "id": "L10.01.05",
@@ -4461,8 +4461,8 @@
       "F042",
       "F044"
      ],
-     "from": 13842,
-     "to": 13915
+     "from": 13956,
+     "to": 14030
     },
     {
      "id": "L10.01.06",
@@ -4474,8 +4474,8 @@
      "facts": [
       "F040"
      ],
-     "from": 13930,
-     "to": 14069
+     "from": 14045,
+     "to": 14183
     },
     {
      "id": "L10.01.07",
@@ -4487,8 +4487,8 @@
      "facts": [
       "F042"
      ],
-     "from": 14084,
-     "to": 14184
+     "from": 14198,
+     "to": 14299
     },
     {
      "id": "L10.01.08",
@@ -4502,8 +4502,8 @@
      "facts": [
       "F044"
      ],
-     "from": 14199,
-     "to": 14310
+     "from": 14314,
+     "to": 14424
     }
    ]
   },
@@ -4572,8 +4572,8 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 14325,
-   "to": 14759,
+   "from": 14439,
+   "to": 14873,
    "lines": [
     {
      "id": "L10.02.01",
@@ -4583,8 +4583,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14325,
-     "to": 14440
+     "from": 14439,
+     "to": 14554
     },
     {
      "id": "L10.02.02",
@@ -4594,8 +4594,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14455,
-     "to": 14553
+     "from": 14569,
+     "to": 14667
     },
     {
      "id": "L10.02.03",
@@ -4605,8 +4605,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14568,
-     "to": 14642
+     "from": 14682,
+     "to": 14756
     },
     {
      "id": "L10.02.04",
@@ -4616,8 +4616,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14657,
-     "to": 14744
+     "from": 14771,
+     "to": 14858
     }
    ]
   },
@@ -4672,8 +4672,8 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 14759,
-   "to": 14834,
+   "from": 14873,
+   "to": 14948,
    "lines": [
     {
      "id": "L10.03.01",
@@ -4683,8 +4683,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 14759,
-     "to": 14819
+     "from": 14873,
+     "to": 14933
     }
    ]
   },
@@ -4760,8 +4760,8 @@
     "mood": "the money follows: staircase of rounds, falling software tickers",
     "day": true
    },
-   "from": 14834,
-   "to": 15550,
+   "from": 14948,
+   "to": 15664,
    "lines": [
     {
      "id": "L10.04.01",
@@ -4773,8 +4773,8 @@
      "facts": [
       "F132"
      ],
-     "from": 14834,
-     "to": 15020
+     "from": 14948,
+     "to": 15134
     },
     {
      "id": "L10.04.02",
@@ -4786,8 +4786,8 @@
      "facts": [
       "F132"
      ],
-     "from": 15035,
-     "to": 15217
+     "from": 15149,
+     "to": 15331
     },
     {
      "id": "L10.04.03",
@@ -4799,8 +4799,8 @@
      "facts": [
       "F133"
      ],
-     "from": 15232,
-     "to": 15441
+     "from": 15346,
+     "to": 15556
     },
     {
      "id": "L10.04.04",
@@ -4812,8 +4812,8 @@
      "facts": [
       "F074"
      ],
-     "from": 15456,
-     "to": 15535
+     "from": 15571,
+     "to": 15649
     }
    ]
   },
@@ -4889,8 +4889,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 15550,
-   "to": 16593,
+   "from": 15664,
+   "to": 16707,
    "lines": [
     {
      "id": "L11.01.01",
@@ -4902,8 +4902,8 @@
      "facts": [
       "F074"
      ],
-     "from": 15550,
-     "to": 15660
+     "from": 15664,
+     "to": 15775
     },
     {
      "id": "L11.01.02",
@@ -4915,8 +4915,8 @@
      "facts": [
       "F074"
      ],
-     "from": 15675,
-     "to": 15840
+     "from": 15790,
+     "to": 15954
     },
     {
      "id": "L11.01.03",
@@ -4928,8 +4928,8 @@
      "facts": [
       "F074"
      ],
-     "from": 15855,
-     "to": 16003
+     "from": 15969,
+     "to": 16117
     },
     {
      "id": "L11.01.04",
@@ -4942,8 +4942,8 @@
       "F074",
       "F142"
      ],
-     "from": 16018,
-     "to": 16230
+     "from": 16132,
+     "to": 16345
     },
     {
      "id": "L11.01.05",
@@ -4955,8 +4955,8 @@
      "facts": [
       "F142"
      ],
-     "from": 16245,
-     "to": 16390
+     "from": 16360,
+     "to": 16505
     },
     {
      "id": "L11.01.06",
@@ -4968,8 +4968,8 @@
      "facts": [
       "F143"
      ],
-     "from": 16405,
-     "to": 16578
+     "from": 16520,
+     "to": 16692
     }
    ]
   },
@@ -5047,8 +5047,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 16593,
-   "to": 17220,
+   "from": 16707,
+   "to": 17334,
    "lines": [
     {
      "id": "L11.02.01",
@@ -5060,8 +5060,8 @@
      "facts": [
       "F075"
      ],
-     "from": 16593,
-     "to": 16631
+     "from": 16707,
+     "to": 16746
     },
     {
      "id": "L11.02.02",
@@ -5073,8 +5073,8 @@
      "facts": [
       "F076"
      ],
-     "from": 16646,
-     "to": 16854
+     "from": 16761,
+     "to": 16969
     },
     {
      "id": "L11.02.03",
@@ -5086,8 +5086,8 @@
      "facts": [
       "F076"
      ],
-     "from": 16869,
-     "to": 17013
+     "from": 16984,
+     "to": 17128
     },
     {
      "id": "L11.02.04",
@@ -5100,8 +5100,8 @@
       "F077",
       "F082"
      ],
-     "from": 17028,
-     "to": 17205
+     "from": 17143,
+     "to": 17319
     }
    ]
   },
@@ -5140,8 +5140,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 17220,
-   "to": 17310,
+   "from": 17334,
+   "to": 17424,
    "lines": []
   },
   {
@@ -5210,8 +5210,8 @@
     "mood": "no to the Pentagon: cold, formal, rulings side by side",
     "day": true
    },
-   "from": 17310,
-   "to": 17816,
+   "from": 17424,
+   "to": 17931,
    "lines": [
     {
      "id": "L11.04.01",
@@ -5223,8 +5223,8 @@
      "facts": [
       "F144"
      ],
-     "from": 17310,
-     "to": 17403
+     "from": 17424,
+     "to": 17517
     },
     {
      "id": "L11.04.02",
@@ -5236,8 +5236,8 @@
      "facts": [
       "F151"
      ],
-     "from": 17418,
-     "to": 17515
+     "from": 17532,
+     "to": 17629
     },
     {
      "id": "L11.04.03",
@@ -5250,8 +5250,8 @@
       "F081",
       "F144"
      ],
-     "from": 17530,
-     "to": 17624
+     "from": 17644,
+     "to": 17738
     },
     {
      "id": "L11.04.04",
@@ -5263,8 +5263,8 @@
      "facts": [
       "F073"
      ],
-     "from": 17639,
-     "to": 17801
+     "from": 17753,
+     "to": 17916
     }
    ]
   },
@@ -5382,8 +5382,8 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 17816,
-   "to": 18702,
+   "from": 17931,
+   "to": 18816,
    "lines": [
     {
      "id": "L12.01.01",
@@ -5393,8 +5393,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 17816,
-     "to": 17868
+     "from": 17931,
+     "to": 17982
     },
     {
      "id": "L12.01.02",
@@ -5406,8 +5406,8 @@
      "facts": [
       "F147"
      ],
-     "from": 17883,
-     "to": 18044
+     "from": 17997,
+     "to": 18158
     },
     {
      "id": "L12.01.03",
@@ -5422,8 +5422,8 @@
       "F014",
       "F001"
      ],
-     "from": 18059,
-     "to": 18208
+     "from": 18173,
+     "to": 18322
     },
     {
      "id": "L12.01.04",
@@ -5437,8 +5437,8 @@
      "facts": [
       "F003"
      ],
-     "from": 18223,
-     "to": 18331
+     "from": 18337,
+     "to": 18445
     },
     {
      "id": "L12.01.05",
@@ -5451,8 +5451,8 @@
       "F152",
       "F004"
      ],
-     "from": 18346,
-     "to": 18485
+     "from": 18460,
+     "to": 18599
     },
     {
      "id": "L12.01.06",
@@ -5464,8 +5464,8 @@
      "facts": [
       "F006"
      ],
-     "from": 18500,
-     "to": 18687
+     "from": 18614,
+     "to": 18801
     }
    ]
   },
@@ -5554,8 +5554,8 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 18702,
-   "to": 18792,
+   "from": 18816,
+   "to": 18906,
    "lines": []
   },
   {
@@ -5667,8 +5667,8 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 18792,
-   "to": 19981,
+   "from": 18906,
+   "to": 20095,
    "lines": [
     {
      "id": "L12.03.01",
@@ -5682,8 +5682,8 @@
      "facts": [
       "F027"
      ],
-     "from": 18792,
-     "to": 19015
+     "from": 18906,
+     "to": 19129
     },
     {
      "id": "L12.03.02",
@@ -5693,8 +5693,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19030,
-     "to": 19099
+     "from": 19144,
+     "to": 19214
     },
     {
      "id": "L12.03.03",
@@ -5704,8 +5704,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19114,
-     "to": 19155
+     "from": 19229,
+     "to": 19269
     },
     {
      "id": "L12.03.04",
@@ -5719,8 +5719,8 @@
      "facts": [
       "F145"
      ],
-     "from": 19170,
-     "to": 19285
+     "from": 19284,
+     "to": 19400
     },
     {
      "id": "L12.03.05",
@@ -5732,8 +5732,8 @@
      "facts": [
       "F145"
      ],
-     "from": 19300,
-     "to": 19485
+     "from": 19415,
+     "to": 19599
     },
     {
      "id": "L12.03.06",
@@ -5745,8 +5745,8 @@
      "facts": [
       "F030"
      ],
-     "from": 19500,
-     "to": 19698
+     "from": 19614,
+     "to": 19812
     },
     {
      "id": "L12.03.07",
@@ -5756,8 +5756,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19713,
-     "to": 19793
+     "from": 19827,
+     "to": 19907
     },
     {
      "id": "L12.03.08",
@@ -5767,8 +5767,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19808,
-     "to": 19836
+     "from": 19922,
+     "to": 19951
     },
     {
      "id": "L12.03.09",
@@ -5778,8 +5778,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 19851,
-     "to": 19966
+     "from": 19966,
+     "to": 20080
     }
    ]
   },
@@ -5852,8 +5852,8 @@
     "mood": "the bell, the loss, the bubble: Lamp desk to bright board, then a jagged hand-drawn stock line",
     "day": false
    },
-   "from": 19981,
-   "to": 20809,
+   "from": 20095,
+   "to": 20923,
    "lines": [
     {
      "id": "L12.04.01",
@@ -5867,8 +5867,8 @@
      "facts": [
       "F135"
      ],
-     "from": 19981,
-     "to": 20157
+     "from": 20095,
+     "to": 20271
     },
     {
      "id": "L12.04.02",
@@ -5880,8 +5880,8 @@
      "facts": [
       "F136"
      ],
-     "from": 20172,
-     "to": 20278
+     "from": 20286,
+     "to": 20393
     },
     {
      "id": "L12.04.03",
@@ -5893,8 +5893,8 @@
      "facts": [
       "F139"
      ],
-     "from": 20293,
-     "to": 20433
+     "from": 20408,
+     "to": 20547
     },
     {
      "id": "L12.04.04",
@@ -5906,8 +5906,8 @@
      "facts": [
       "F141"
      ],
-     "from": 20448,
-     "to": 20630
+     "from": 20562,
+     "to": 20745
     },
     {
      "id": "L12.04.05",
@@ -5921,8 +5921,8 @@
      "facts": [
       "F003"
      ],
-     "from": 20645,
-     "to": 20794
+     "from": 20760,
+     "to": 20908
     }
    ]
   },
@@ -5981,8 +5981,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 20809,
-   "to": 21203,
+   "from": 20923,
+   "to": 21317,
    "lines": [
     {
      "id": "L13.01.01",
@@ -5995,8 +5995,8 @@
       "F002",
       "F001"
      ],
-     "from": 20809,
-     "to": 21000
+     "from": 20923,
+     "to": 21114
     },
     {
      "id": "L13.01.02",
@@ -6008,8 +6008,8 @@
      "facts": [
       "F003"
      ],
-     "from": 21015,
-     "to": 21188
+     "from": 21129,
+     "to": 21302
     }
    ]
   },
@@ -6049,8 +6049,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 21203,
-   "to": 21664,
+   "from": 21317,
+   "to": 21779,
    "lines": [
     {
      "id": "L13.02.01",
@@ -6062,8 +6062,8 @@
      "facts": [
       "F021"
      ],
-     "from": 21203,
-     "to": 21367
+     "from": 21317,
+     "to": 21481
     },
     {
      "id": "L13.02.02",
@@ -6075,8 +6075,8 @@
      "facts": [
       "F021"
      ],
-     "from": 21382,
-     "to": 21507
+     "from": 21496,
+     "to": 21622
     },
     {
      "id": "L13.02.03",
@@ -6088,8 +6088,8 @@
      "facts": [
       "F128"
      ],
-     "from": 21522,
-     "to": 21649
+     "from": 21637,
+     "to": 21764
     }
    ]
   },
@@ -6217,8 +6217,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 21664,
-   "to": 21984,
+   "from": 21779,
+   "to": 22098,
    "lines": [
     {
      "id": "L13.03.01",
@@ -6230,8 +6230,8 @@
      "facts": [
       "F105"
      ],
-     "from": 21664,
-     "to": 21839
+     "from": 21779,
+     "to": 21953
     },
     {
      "id": "L13.03.02",
@@ -6244,8 +6244,8 @@
       "F120",
       "F124"
      ],
-     "from": 21854,
-     "to": 21969
+     "from": 21968,
+     "to": 22083
     }
    ]
   },
@@ -6298,8 +6298,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 21984,
-   "to": 22356,
+   "from": 22098,
+   "to": 22470,
    "lines": [
     {
      "id": "L13.04.01",
@@ -6311,8 +6311,8 @@
      "facts": [
       "F001"
      ],
-     "from": 21984,
-     "to": 22184
+     "from": 22098,
+     "to": 22298
     },
     {
      "id": "L13.04.02",
@@ -6322,8 +6322,8 @@
      "thought": false,
      "keywords": [],
      "facts": [],
-     "from": 22199,
-     "to": 22341
+     "from": 22313,
+     "to": 22455
     }
    ]
   },
@@ -6381,8 +6381,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 22356,
-   "to": 22653,
+   "from": 22470,
+   "to": 22767,
    "lines": [
     {
      "id": "L13.05.01",
@@ -6394,8 +6394,8 @@
      "facts": [
       "F033"
      ],
-     "from": 22356,
-     "to": 22575
+     "from": 22470,
+     "to": 22689
     },
     {
      "id": "L13.05.02",
@@ -6407,8 +6407,8 @@
      "facts": [
       "F141"
      ],
-     "from": 22590,
-     "to": 22638
+     "from": 22704,
+     "to": 22752
     }
    ]
   },
@@ -6447,8 +6447,8 @@
     "mood": "the answer and the bill: the file closes, the dime keeps spinning",
     "day": false
    },
-   "from": 22653,
-   "to": 22743,
+   "from": 22767,
+   "to": 22857,
    "lines": []
   }
  ]

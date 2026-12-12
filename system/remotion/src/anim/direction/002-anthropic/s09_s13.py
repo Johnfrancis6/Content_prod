@@ -192,7 +192,7 @@ ins("B12.03", "L12.03.04", "L12.03.05", [960, 520, 1.0], [1100, 440, 1.2], "most
 ins("B12.03", "L12.03.05", "L12.03.06", [960, 360, 1.25], [960, 380, 1.3], "remember the loans that can turn into shares", scene="B12.03c")
 fs("B12.03", "L12.03.06", "L12.03.07", "medium", ["CH11"], "the notes became worth more: a loss on paper")
 fs("B12.03", "L12.03.07", "L12.03.07:end", "close-up", ["CH11"], "the more they're worth, the more they lose")
-fs("B12.03", "L12.03.07:end", "L12.03.09", "medium", ["CH03"], "and the cash?")
+fs("B12.03", "L12.03.07:end", "L12.03.09", "medium", ["CH03"], "and the cash?", at=-15)  # s9 (voice v15b timing): the hips sat on the bottom edge (no-cut-at-joint); 15 px higher clears it and keeps the bubble off the face
 fs("B12.03", "L12.03.09", "L12.03.09+2.0", "medium", ["CH11"], "more cash in than out")
 ins("B12.03", "L12.03.09+2.0", E123, [960, 900, 1.3], [960, 900, 1.34], "for now: the cash line under the tower, hold", scene="B12.03b")
 
