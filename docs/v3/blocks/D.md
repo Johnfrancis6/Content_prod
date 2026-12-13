@@ -1,0 +1,21 @@
+# Block D — Picture, sound, packaging, publish (4 sessions) → V4
+
+**Goal**: the final cut and its packaging, approved by Franco, published.
+
+**Inputs**: V3 approved (script, voice, animatic locked: no timing change after V3); `channel/sound_lessons.md`.
+
+**Outputs**
+- `05_production/`: final picture, 1080p, on Drive.
+- `06_sound/sound_plan_fr.md` (proposals), stems, mix; `final/final.mp4` on Drive.
+- `07_publish/publish.json`: 3 titles, 2–3 thumbnails, description with sources and chapters, subtitles, AI disclosure.
+- `views/V4_review_fr.md`.
+
+**Steps**
+1. **Sessions 1–2 — picture**: build from the animatic; images per overview rule 4 (describe first; key images: prompt + folder + file name for Franco); `check_reel` (E7); frame check of on-screen text (E3).
+2. **Session 3 — sound**: read `sound_lessons.md`; write `sound_plan_fr.md` (music per turn, effects, ambience, Franco's sounds from Drive `inbox/sounds/`); Franco accepts or refuses each line; every answer becomes a line in `sound_lessons.md`. Mix; E8.
+3. **Session 4 — packaging**: titles, thumbnails described first then built after his OK; description, chapters, subtitles; clearance (E9).
+4. Publish after V4 (Franco uploads or confirms the upload); `state.json` `published`; session count in `validations.json`.
+
+**Done when**: E3, E7, E8, E9 pass; V4 recorded; video published.
+
+**Ask Franco**: the sound plan (accept/refuse per line); thumbnail descriptions before any image; V4 in French: the final cut link (full length), titles, thumbnails, description; verdict, pick, score 1–5, one sentence, minutes.

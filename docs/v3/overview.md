@@ -1,0 +1,57 @@
+# Whose Dime production system v3 — overview (D-90)
+
+Status: **draft, phase 1** (2026-12-13). Applies from video 003; 002 finishes on `docs/system/`.
+
+## The channel
+Faceless English YouTube channel. Each video (10–17 min, 16:9) tells the documented story of what one company lived through: failures, successes, money. Each video has its own central question. Franco is the showrunner: agents propose and build, he decides.
+
+## The pipeline
+```
+Franco: subject + angle (5 lines)
+[A] Research ──► fact-check (independent) ──► story file (HTML, French) + summary
+      ◆ V1  Franco validates the research
+[B] Synopsis + characters (from the channel base)
+      ◆ V2  Franco validates synopsis + characters
+      ✎ Franco writes the scenes in French (inspiration)
+[C] Script (English, adapted from his scenes) ──► fact-check of the text ──► Braintrust (once)
+      ──► voice ──► animatic (full length, with voice)
+      ◆ V3  Franco validates script + animatic
+[D] Picture ──► sound plan (Franco accepts/refuses) ──► mix ──► packaging
+      ◆ V4  Franco validates final cut + packaging ──► publish
+```
+Franco is asked at **V1–V4** and at the stops named in a block card. Everything else uses the cards' defaults.
+
+## Rules (each written once, here)
+1. **Language**: French for everything Franco reads or writes (story file, summaries, questions, review packs); English for the video and system files.
+2. **Facts**: every figure, date and quote in the video traces to `facts.json`; the fact-checker never reads the researcher's reasoning.
+3. **Real people** may speak invented lines (like Crayon Capital), never an invented fact or accusation; such a scene carries the "Illustration" flag (safeguards to confirm with Franco).
+4. **Images**: sharp and bright unless a scene needs dark. Generators allowed: describe first; backgrounds and simple supports by API; for a key image give Franco the prompt, the folder and the file name. If the API fails, ask Franco.
+5. **Franco's picks for one video** go to `videos/<id>/notes.json` (`stage: "franco_pick"`); system rules go to `docs/DECISIONS.md`.
+6. **Files**: text and code in Git; heavy files on Drive (rclone, `RCLONE_CONFIG_WDDRIVE_*`, never print values), linked by `media.json`.
+7. **Third-party content** (model, sound, music, font, image): source + licence in `channel/licences.json`.
+8. **Never**: drop one of Franco's choices without asking; claim a tool works without testing it here (date it).
+
+## Where things are
+| Need | File |
+|---|---|
+| Session rules (start, handover, count) | `docs/v3/sessions.md` |
+| Your block | `docs/v3/blocks/A.md` … `D.md` |
+| Criteria | `docs/v3/evaluation.md` |
+| Look-up only (search, never read whole) | `docs/system/bible.en.md`, `docs/DECISIONS.md`, `docs/system/formats.md` |
+| Where we are | `videos/<id>/HANDOVER.md` |
+
+## Reading budget at start (≤ 3,000 words)
+CLAUDE.md (≈ 300 in v3) + this file (≈ 600) + `sessions.md` (≈ 450) + one block card (≤ 700) + HANDOVER (≤ 600) ≈ 2,650.
+
+## Session budget per video (target ≤ 12)
+| Block | Sessions |
+|---|---|
+| A | 1–2 |
+| B | 1 |
+| C | 4 (script + reviews · voice · animatic ×2) |
+| D | 4 (picture ×2 · sound + mix · packaging + publish) |
+| Reserve | 1 |
+How a session is counted: `sessions.md`.
+
+## Channel sessions with Franco (phase 2, before 003, not counted per video)
+Characters (new cut-out base) · Animation (camera, timing, speed) · Sound (studio practice first, Franco's sounds, lessons file).

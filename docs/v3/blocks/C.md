@@ -1,0 +1,21 @@
+# Block C — Script, voice, animatic (4 sessions) → V3
+
+**Goal**: a full-length animatic with the final voice that Franco approves.
+
+**Inputs**: V2 approved; Franco's scenes (`02_story/scenes_franco_fr.md`); `synopsis_fr.md`; `cast.json`; `facts.json`.
+
+**Outputs**
+- `02_story/script.md` (English): Franco's scenes adapted for story and production (keep his intent, his lines when they work; say what you changed and why in `script_changes_fr.md`).
+- `04_audio/`: final voice per line + `lines.json`; Drive + `media.json`.
+- `05_production/`: shot list, animatic MP4 at full length (540p) on Drive.
+- `views/V3_review_fr.md`: what to watch, changes since V2, open notes.
+
+**Steps**
+1. **Session 1 — script**: adapt the scenes; real people may speak invented lines (overview rule 3). Then, as subagents: fact-check of the full text (every figure, name, date, quote, and the planned on-screen text: E1, E2, E3); **Braintrust once** (story, clarity, pace; notes to `notes.json`). Apply or refuse each note with a reason. Length check (E4).
+2. **Session 2 — voice**: generate the voice from the script; Whisper check (E6); regenerate failing lines.
+3. **Sessions 3–4 — animatic**: direct on the real voice timing; `check_reel` (E7); render at full length.
+4. Write the review pack in French.
+
+**Done when**: E1–E4, E6, E7 pass; animatic on Drive; `state.json` stage `V3_pending`.
+
+**Ask Franco (V3, in French)**: the animatic link (full length, with voice), the script, `script_changes_fr.md`; verdict, score 1–5, one sentence, minutes; E5 (hook clear in 30 s). Rejected: one note per point; change only what he named, then show again.
