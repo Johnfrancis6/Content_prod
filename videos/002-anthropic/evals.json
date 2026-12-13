@@ -586,6 +586,45 @@
     "T3: 'THEY WALKED OUT' with boxes past an OPENAI sign dramatizes F102 ('left OpenAI'); four figures vs the named group plus others; real person (CH20) on thumbnail flagged as needing Franco's OK"
    ],
    "date": "2026-12-13"
+  },
+  {
+   "id": "PU1",
+   "stage": "10",
+   "version": "clearance v1",
+   "value": 0,
+   "threshold": "0 `fail`",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "07_publish/clearance.json: 12 checks, 10 pass, 2 warn (thumbnail not built yet; ElevenLabs samples to_check), 0 fail"
+   ],
+   "date": "2026-12-13"
+  },
+  {
+   "id": "PU2",
+   "stage": "10",
+   "version": "description v1",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "package.py: 33 of 33 cited sources listed in the description (101 fact ids), 4960 characters"
+   ],
+   "date": "2026-12-13"
+  },
+  {
+   "id": "PU3",
+   "stage": "10",
+   "version": "subtitles v1",
+   "value": 1.0,
+   "threshold": "within ± 0.2 s",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "subtitles.py --check: 160 of 160 lines within 0.2 s, 210 cues, text exact 160/160"
+   ],
+   "date": "2026-12-13"
   }
  ]
 }

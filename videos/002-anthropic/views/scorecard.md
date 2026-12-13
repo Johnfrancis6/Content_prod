@@ -12,7 +12,8 @@ Stage           criteria  pass  below   worst item
 06 Animatic/G2         2     1      0   — (1 not measured)
 08 Picture             5     3      0   — (2 not measured)
 09 Sound & mix         4     2      0   — (2 not measured)
-Franco scores: G1 3  G2 4·4                      Judge vs Franco gap: —
-System: —
-Trend (last 5 videos): no criterion measured twice yet
+10 Publish             5     4      0   — (1 not measured)
+Franco scores: G1 3  G2 4·4  G3 4·4              Judge vs Franco gap: —
+System: Franco 0h15 (SY1 target ≤ 16h for 002)
+Trend (last 5 videos): PU4 3→4 ↑
 ```
