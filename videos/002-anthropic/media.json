@@ -3722,5 +3722,47 @@
   "drive_id": "1GsfF7X6zUgse6AnrDMG-E5dIereGTEi_",
   "added": "2026-12-12",
   "by": "A3 (block C s9, animatic v4 540p, voice v15b: Boris speaks on CH41's voice, N0178; full re-render with the stale-frame fix)"
+ },
+ {
+  "path": "renders/picture_lock.mp4",
+  "sha256": "a59fe457f439144dcd231b11e61dc862bf9414563baf106fb541486a00a40c47",
+  "drive_id": "15M0txW9Sz1F2gT9DCt-VH-a5OIlOwXGy",
+  "added": "2026-12-13",
+  "by": "A3 (block D s1, picture lock 1080p30 with voice v15b (AAC 320k), animatic v4 direction, coded sets, look v2; 22,857 frames, 761.9 s)"
+ },
+ {
+  "path": "renders/picture_lock_silent.mp4",
+  "sha256": "f69b95e8a9654d603890ccaf66cbc55dfa115081389e47ef88d331be018a5011",
+  "drive_id": "1Ijss2dWxtF7wKhbx13JGa-Wnl3lPTH9R",
+  "added": "2026-12-13",
+  "by": "A3 (block D s1, picture lock 1080p30, silent master (crf 18) for the mix)"
+ },
+ {
+  "path": "renders/blocks/part_0-5714.mp4",
+  "sha256": "553b9b5ae48e7387194e03f7f6e0fa0a634a1c6a6bb6cf06d79172e58b3d3589",
+  "drive_id": "1YV2q2N0m4VImHMaAC-YcuW-ZbpemNJ1x",
+  "added": "2026-12-13",
+  "by": "A3 (block D s1, silent 1080p30 render part, frames 0-5714)"
+ },
+ {
+  "path": "renders/blocks/part_5715-11429.mp4",
+  "sha256": "19afabb4b4a5dde833f1b53459e6bc0cd83a7ed900556118c335596ac4e22ac4",
+  "drive_id": "1v7AXQ-JaMRNe-hgI7i2m7Gsf8pJQcZhF",
+  "added": "2026-12-13",
+  "by": "A3 (block D s1, silent 1080p30 render part, frames 5715-11429)"
+ },
+ {
+  "path": "renders/blocks/part_11430-17144.mp4",
+  "sha256": "914c54b6ce6b066c70db1af212cc123c02c7201e128ae0fea54a5d83b73b8c0b",
+  "drive_id": "1xFkdrBOoim4y12R-khyL0Yx6g5rOvcM1",
+  "added": "2026-12-13",
+  "by": "A3 (block D s1, silent 1080p30 render part, frames 11430-17144)"
+ },
+ {
+  "path": "renders/blocks/part_17145-22856.mp4",
+  "sha256": "b41105091ca9040a67374b48709d4762810634b65792bdefa05450489bbd943d",
+  "drive_id": "1aJd04cmkaWL-0-oMUHBLlvQEi5q87x_M",
+  "added": "2026-12-13",
+  "by": "A3 (block D s1, silent 1080p30 render part, frames 17145-22856)"
  }
 ]

@@ -5,15 +5,15 @@
   "facts": 6,
   "script": 15,
   "audio": 15,
-  "picture": null,
+  "picture": 1,
   "mix": null
  },
- "waiting_for": "Block D s1 running: picture lock render 1080p; music shortlist for Franco (D-63).",
+ "waiting_for": "Franco: music shortlist (D-63), one track per cue M1-M8 (views/G3_music_shortlist.md).",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-13T17:00:00Z"
+ "updated": "2026-12-13T18:00:00Z"
 }
