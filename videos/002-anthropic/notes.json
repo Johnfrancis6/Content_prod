@@ -2139,5 +2139,19 @@
   "resolution": "CH22 voice locked on CH41's sample (cast/CH41_sample.mp3, LIC-EL-0011); the 3 CH22 lines get ref_clip CH41_sample.mp3; generation in block C s9. Generated in block C s9 (2026-12-12): L09.01.03 seed 1239 (retake: seeds 1235/1236/1238 dropped 'like', 1237 too fast), L09.01.04 seed 1236, L09.01.06 seed 1235, all 0 % WER; voice v15b 761.9 s.",
   "evidence": "03_cast/cast.json CH22 voice (status locked, sample cast/CH41_sample.mp3); 04_audio/lines.json L09.01.03/.04/.06 ref_clip. 04_audio/lines.json (status ok); Drive audio/lines/takes/v15b_*; animatic v4 6:11-6:28.",
   "closed_by": "A4"
+ },
+ {
+  "id": "N0179",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A4",
+  "target": "04_audio voice v15b; CH22 voice; animatic v4",
+  "severity": "minor",
+  "problem": "Franco (2026-12-13, chat), G2 on animatic v4: 'approved, 4, Boris's voice works now' (his words).",
+  "effect": "G2 approved: voice v15b locked (locks.audio = 15), Boris (CH22) keeps CH41's voice; the animatic v4 choices stand as shown (customer office = FS4's company, round cards in the meeting room, sketched stock line, AP credit on the ruling card). Block D next.",
+  "status": "closed",
+  "resolution": "Recorded in validations.json (G2 approved, score 4); state.json locks.audio = 15, stage block_D_ready.",
+  "evidence": "validations.json G2 2026-12-13; state.json.",
+  "closed_by": "A4"
  }
 ]

@@ -1,3 +1,14 @@
+# HANDOVER · 002-anthropic · G2 approved (score 4); block D next · 2026-12-13
+
+## UPDATE 2026-12-13, after Franco's G2 answer (overrides everything below)
+**Franco at G2 on animatic v4:** "approved, 4, Boris's voice works now". Recorded: `validations.json` (G2 approved, T5r 4 and VO4 4, no minutes given), **N0179** (franco_pick: voice v15b locked, Boris keeps CH41's voice, the v4 choices stand as shown), `state.json` locks.audio = 15, stage `block_D_ready`. `wd-next 002` → block D.
+
+**Next session (block D session 1):** follow `docs/system/block_prompt.md` for block D (cards `08-picture.md`, `09-sound-mix.md`; G3). Starting point: the animatic v4 direction (`05_production/shots.json`, 239 shots, check_reel green), voice v15b (Drive `audio/voice.wav`, sha256 in media.json), the renderer fix `key={f}` in `StoryReelV2.tsx` (renders now match stills). Container: `npm ci` in system/remotion, `pip install jsonschema`, rclone v1.76.0, Chromium headless shell path as in the s9 notes below. Ask Franco only for the music shortlist (D-63). Not re-run since v2: Braintrust round 2 and A5 clearance (Franco did not ask; run them as the cards of block D require).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block D session 1 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, after Franco's G2 answer). Talk to Franco in English." Opened automatically (D-89).
+
+---
+
 # HANDOVER · 002-anthropic · block C session 9: Boris voiced (N0178), animatic v4 on Drive; G2 pending · 2026-12-12
 
 ## UPDATE 2026-12-12, block C session 9 (overrides everything below)

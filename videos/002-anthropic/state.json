@@ -1,19 +1,19 @@
 {
  "video": "002-anthropic",
- "stage": "G2_pending",
+ "stage": "block_D_ready",
  "locks": {
   "facts": 6,
   "script": 15,
-  "audio": null,
+  "audio": 15,
   "picture": null,
   "mix": null
  },
- "waiting_for": "Franco: G2 verdict on animatic v4 (views/G2_review.md): score, sentence, minutes; Boris's voice OK; the 3 choices.",
+ "waiting_for": "Nothing from Franco to start block D (picture + sound mix); inside block D: the music shortlist (D-63).",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-12T07:45:00Z"
+ "updated": "2026-12-13T00:00:00Z"
 }

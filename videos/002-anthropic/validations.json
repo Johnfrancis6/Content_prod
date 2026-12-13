@@ -39,5 +39,34 @@
    "N0174"
   ],
   "scores": []
+ },
+ {
+  "gate": "G2",
+  "date": "2026-12-13",
+  "verdict": "approved",
+  "versions": {
+   "script": 15,
+   "facts": 6,
+   "audio": 15,
+   "storyreel": 4
+  },
+  "franco_notes": [
+   "approved, 4, Boris's voice works now (his words; no minutes given). The 3 choices of views/G2_review.md (customer office = FS4's company, round cards in the meeting room, sketched stock line; AP credit on the ruling card) were not answered: approved as shown."
+  ],
+  "notes_decided": [
+   "N0179"
+  ],
+  "scores": [
+   {
+    "criterion": "T5r",
+    "value": 4,
+    "note": "Franco's single G2 score: 'Boris's voice works now'"
+   },
+   {
+    "criterion": "VO4",
+    "value": 4,
+    "note": "same single G2 score, voice v15b (Boris on CH41's voice)"
+   }
+  ]
  }
 ]
