@@ -8,12 +8,15 @@
   "picture": 1,
   "mix": 1
  },
- "waiting_for": null,
- "blocked": [],
+ "waiting_for": "Franco: G4 step 1 (thumbnail descriptions, Test & compare); picture fix N0182-N0187 in block E s2",
+ "blocked": [
+  "N0182 district ruling card (PU1 fail)",
+  "N0183 contested figure on screen"
+ ],
  "open_notes": {
-  "blocking": 0,
-  "major": 0,
-  "minor": 1
+  "blocking": 1,
+  "major": 1,
+  "minor": 5
  },
- "updated": "2026-12-13T19:10:00Z"
+ "updated": "2026-12-13T19:40:00Z"
 }

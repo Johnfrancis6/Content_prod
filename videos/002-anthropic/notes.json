@@ -2183,5 +2183,83 @@
   "resolution": "mix v1 locked (state.json locks.mix = 1); final/final_v1.mp4 is the master for block E",
   "closed_by": "A4",
   "evidence": "videos/002-anthropic/validations.json (G3)"
+ },
+ {
+  "id": "N0182",
+  "stage": "clearance",
+  "author": "legal",
+  "to": "A3",
+  "target": "B11.02 9:00-9:28 and B11.04 9:41-9:57 (district ruling card; shots.json 'District court · Judge Rita Lin')",
+  "severity": "blocking",
+  "problem": "N0170 is only half applied. The credit line now reads 'Associated Press, on the N.D. Cal. ruling (F076)', but the whole AP sentence is still in double quotes ('\"a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government\"') on a page headed 'District court · Judge Rita Lin' (frames 9:20, 9:30, 9:52).",
+  "effect": "The AP's paraphrase reads as the judge's own written words: a misattributed quote of a real person (bible §9, clearance 'allegations attributed'). PU1 fails until fixed.",
+  "suspected_cause": "found on the final cut; Fix as N0170 asked: the page header credits the AP report (e.g. 'Associated Press · on the ruling'), no double quotes around the sentence, single quote marks only around 'arrogance'.",
+  "status": "open",
+  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+ },
+ {
+  "id": "N0183",
+  "stage": "clearance",
+  "author": "legal",
+  "to": "A3",
+  "target": "B12.04 11:30-11:37 (stock sketch label '$122.18 record close', shots.json)",
+  "severity": "major",
+  "problem": "The chart label states '$122.18 record close' as exact. F136 is contested (sources differ: $122.18 vs $121.04) and its agreed wording is 'a record above $120 in early December'; the narration already uses that wording.",
+  "effect": "A contested figure is shown as exact on screen (clearance 'every on-screen fact matches facts.json', agreed wording).",
+  "suspected_cause": "found on the final cut; Label 'record above $120 · early Dec' (no exact close).",
+  "status": "open",
+  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+ },
+ {
+  "id": "N0184",
+  "stage": "clearance",
+  "author": "legal",
+  "to": "A3",
+  "target": "B02.04 0:56 and 1:00, B04.03 2:23-2:25.5, B05.01 2:36.4 (Dario Amodei, CH20)",
+  "severity": "minor",
+  "problem": "Dario is drawn recognisably with no name card in these shots (the N0168 rule: a name card under every drawn real person).",
+  "effect": "The viewer may not know a real person is shown; D-48 asks for a card.",
+  "suspected_cause": "found on the final cut; Add the 'Dario Amodei' name card in these shots (first appearance per scene at least).",
+  "status": "open",
+  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+ },
+ {
+  "id": "N0185",
+  "stage": "clearance",
+  "author": "legal",
+  "to": "A3",
+  "target": "B13.02 12:01 (revenue chart label '$17.0 billion · Q3 2026')",
+  "severity": "minor",
+  "problem": "The chart line runs through the label and the label spills off the card edge.",
+  "effect": "Cosmetic; the figure is hard to read for a moment.",
+  "suspected_cause": "found on the final cut; Move the label above the line end, inside the card.",
+  "status": "open",
+  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+ },
+ {
+  "id": "N0186",
+  "stage": "clearance",
+  "author": "legal",
+  "to": "A3",
+  "target": "B12.01 10:12 (card 'raised: 980 million')",
+  "severity": "minor",
+  "problem": "'raised: 980 million' leaves out 'shares' next to '$81.34bn'.",
+  "effect": "Can read as $980 million.",
+  "suspected_cause": "found on the final cut; '980 million shares' as at 11:43.",
+  "status": "open",
+  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+ },
+ {
+  "id": "N0187",
+  "stage": "clearance",
+  "author": "legal",
+  "to": "A3",
+  "target": "B13.03 12:09 (co-founder circle in the park)",
+  "severity": "minor",
+  "problem": "The narration says 'Seven co-founders' (F105) but the circle shows six figures and an empty chair.",
+  "effect": "Picture and line disagree on a count the viewer can check.",
+  "suspected_cause": "found on the final cut; Seven figures in the circle (or no visible count).",
+  "status": "open",
+  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
  }
 ]

@@ -1,3 +1,27 @@
+# HANDOVER · 002-anthropic · block E session 1: package drafted, PU4 4; final-cut clearance found 2 fails → picture fix · 2026-12-13
+
+## UPDATE 2026-12-13, block E session 1 (overrides everything below)
+**Done (evidence):**
+- `07_publish/subtitles.srt` (210 cues; PU3 160/160 within 0.2 s, text exact); `description.txt` + chapters (13, from 0:00; PU2 33/33 sources, 4,960 chars, short source labels in `system/publish/input_002-anthropic.json`).
+- `07_publish/publish.json` (schema OK): promise verbatim, 3 titles, T1–T3 **described only**, ai_disclosure (D-79/D-84 Q15), test_compare null. `thumbnail.file` = placeholder `thumb_T2.png` until Franco picks.
+- `clearance.py` generalized: per-video evidence from `system/publish/review_<video>.json` (lines read by hand, assets, real_people, logos, final_cut_check), legal/A5 notes check; 001 output unchanged (9 pass, 2 warn).
+- **PU4 independent judge: 4/5** (evals.json). Wording points fixed after it (titles 2–3, T1 'folding', T2 arrow, T3 figures).
+- **Independent final-cut clearance** (88 frames of final_v1, sha 913edfcb…): 3 pass, 3 warn, **1 fail** → notes **N0182 blocking** (district card: AP sentence in quotes under 'District court · Judge Rita Lin', shots.json ~l.3263/3310/3357), **N0183 major** ('$122.18 record close' label, shots.json ~l.3919; F136 contested → 'record above $120 · early Dec'), N0184–N0187 minor (Dario name cards B02.04/B04.03/B05.01; revenue label B13.02 12:01; 'raised: 980 million' → shares, B12.01; 7 figures in the co-founder circle, B13.03). PU1 = 2 fail now (correct). Report copied into `review_002-anthropic.json` > final_cut_check.
+- `views/G4_review.md` = G4 step 1 (titles, T1–T3 descriptions, PU4, clearance status, questions). state `block_E_running`, blocked by N0182/N0183.
+
+**Next session (block E session 2 · picture fix), in order:**
+1. Container: `npm ci` in system/remotion, `pip install jsonschema`, rclone v1.76.0 zip; Drive → scratchpad `renders/picture_lock_silent.mp4`, `sound/stems_v1/mix_final.wav` (sha in media.json).
+2. As A3, fix N0182–N0187 in `05_production/shots.json` / the reel data (text and layout only: no timing change, so the voice and mix stay locked). Find each by the targets above; check stills at those times (`npx remotion still`).
+3. Re-render at 1080p only the segments holding changed shots (same settings as picture lock 1: crf 18, concurrency 4, Chromium headless shell path in the block D notes); splice into the silent master (re-encode at segment joins or re-render the 4 parts, ≈ 49 min), mux `mix_final.wav` (AAC 320k, `-c:v copy`) → Drive `renders/picture_lock_v2_silent.mp4`, `final/final_v2.mp4`; frame count must stay 22,857; media.json; `locks.picture` = 2 (mix unchanged, lock 1).
+4. Re-check the changed frames (independent subagent, same brief as the s1 frame check, only N0182–N0187 targets), close the notes with frame times, re-run `clearance.py` → PU1 0 fail, record PU1; `wd-validate video --gate G4`.
+5. If Franco has answered G4 step 1 (thumbnails): build the OK'd options in code (`Thumbnail` composition, a 002 variant; optional flux-1-schnell background, no seed, licence entry), status `generated`, re-run clearance (thumbnail line); then G4 step 2: `views/G4_review.md` step 2 (thumbnails PNG, titles, diff frames of final_v2, PU4 shown again), ask Franco for pick + score + sentence + minutes. Then fingerprint.json + channel/fingerprints.jsonl, upload guide (as 001 `guide_publication.md`), state `G4_pending`.
+
+**Open questions for Franco (asked in chat, views/G4_review.md):** OK per thumbnail T1–T3 and Dario on T3; Test & compare available ("Advanced features")?
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block E session 2 of video 002-anthropic (picture fix N0182–N0187, then thumbnails if Franco has answered); resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block E session 1). Talk to Franco in English." Opened automatically (D-89): the picture fix does not wait for Franco.
+
+---
+
 # HANDOVER · 002-anthropic · G3 approved (score 4); block E next · 2026-12-13
 
 ## UPDATE 2026-12-13, after Franco's G3 answer (overrides everything below)

@@ -625,6 +625,19 @@
     "subtitles.py --check: 160 of 160 lines within 0.2 s, 210 cues, text exact 160/160"
    ],
    "date": "2026-12-13"
+  },
+  {
+   "id": "PU1",
+   "stage": "10",
+   "version": "clearance v2 (final-cut frames)",
+   "value": 2,
+   "threshold": "0 `fail`",
+   "pass": null,
+   "method": "auto",
+   "evidence": [
+    "07_publish/clearance.json: 19 checks, 12 pass, 5 warn, 2 fail: N0182 district ruling card quotes AP's sentence as the judge's words; legal notes open (N0182 blocking, N0183 major)"
+   ],
+   "date": "2026-12-13"
   }
  ]
 }
