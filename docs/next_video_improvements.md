@@ -10,8 +10,8 @@ Franco's request, 2026-12-08 (D-83). Source: audit session 11 (`docs/audit/L1`�
 - [ ] **No empty set longer than 1.5 s**: each shot has a moving subject or a changing figure. Not computed yet (would need a per-shot motion measure on the render). (L3 F2.3)
 
 ## Stage 09 Sound and mix (block D)
-- [ ] **Music cut just before a shock**; reuse the build → hard stop device (001 S11, 9:07). (L3b SD5; L3c)
-- [ ] **A mix that breathes**: beds dip and swell around silence beats; target loudness range LRA ≈ 4–6 LU (assumed, to validate on 002; measure with `ffmpeg -af ebur128`). (L3 F5.1)
+- [x] **Music cut just before a shock**; reuse the build → hard stop device (001 S11, 9:07). (L3b SD5; L3c) — applied on 002 (2026-12-13): M5 hard stop 0.2 s before the tickers turn red, M3 before the walk-out, M7 at the answer (`06_sound/mix_rules.json`).
+- [ ] **A mix that breathes**: beds dip and swell around silence beats; target loudness range LRA ≈ 4–6 LU (assumed, to validate on 002; measure with `ffmpeg -af ebur128`). (L3 F5.1) — measured on 002 (2026-12-13): mix 2.4 LU = the locked voice stem alone (2.4 LU), so the 4–6 LU target is out of reach for the mix with this voice; music now ducks 8 dB under speech and rises in pauses. Open: judge by ear at G3.
 
 ## Stage 10 Packaging (block E)
 - [ ] **Test & compare**: Franco checks whether « Advanced features » is enabled on the channel (Studio > Settings > Channel > Feature eligibility); if yes, test 2 thumbnails (card 10 already records `test_compare.available`). (L4 F1.6)

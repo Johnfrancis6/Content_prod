@@ -59,9 +59,22 @@ class PlanRules(unittest.TestCase):
     def test_spots_per_scene_by_priority_and_gap(self):
         # scene 01: figure (80) wins; note at 1.0 s is inside the 2 s gap; card (5, t=8) and note (5, t=6): cap 2 -> note at 6
         self.assertIn("E0003", self.used)
-        self.assertIn("within", self.skipped["E0002"])
+        self.assertIn("stronger spot still sounds", self.skipped["E0002"])
         self.assertIn("E0004", self.used)
         self.assertIn("not among the 2 spots of scene 01", self.skipped["E0005"])
+
+    def test_one_spot_at_a_time_and_max_length(self):
+        rules = dict(RULES, spot_max_s={"default": 2.0, "KIT_TCK": 5.0})
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "06_sound").mkdir()
+            (Path(d) / "06_sound" / "events.json").write_text(json.dumps({"video": "002-anthropic", "events": EVENTS}))
+            mix = mix_plan.plan_rules(Path(d), None, rules)[0]
+        used = {i["event"]: i for i in mix["sfx"]}
+        skipped = {s["event"]: s["why"] for s in mix["skipped"]}
+        self.assertEqual(used["E0003"]["max_s"], 5.0)
+        self.assertIn("stronger spot still sounds", skipped["E0004"])   # 6.0 s < 1.5 + 5.0
+        self.assertEqual(used["E0005"]["max_s"], 2.0)
+        self.assertNotIn("max_s", used["E0001"])                        # beds are never cut
 
     def test_unspotted_kinds_and_prefixes(self):
         self.assertEqual(self.skipped["E0006"], "no marker sound in the kit")

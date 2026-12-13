@@ -26,6 +26,7 @@ Add sound effects, ambience and music on top of the locked picture (D-08), then 
 
 ## Tools
 - ffmpeg: assembly, `loudnorm`, `ebur128`.
+- `system/sound/mix_plan.py` (events → `mix.json`) reads the per-video rules in `06_sound/mix_rules.json` (ambience by place, spots per scene by priority, spot lengths, music cues with licence and fades; 002 on); `mix_render.py` renders stems + final and reports sounds at once, voice-free moments, LRA and SO2.
 - The channel sound kit (`channel/sound_kit.json`).
 - YouTube Audio Library ("attribution not required"); the track is downloaded by Franco.
 - Freesound CC0 through the Openverse API (`curl`, ≥ 4 s between calls; the Freesound API key is refused, 2026-12-08).

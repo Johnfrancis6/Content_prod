@@ -1,0 +1,1429 @@
+{
+ "video": "002-anthropic",
+ "rules": "06_sound/mix_rules.json",
+ "music": [
+  {
+   "cue": "M1",
+   "track": "LIC-OV-0049",
+   "from": 0.0,
+   "to": 13.39,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 1.0,
+   "fade_out_s": 0.1,
+   "why": "cold open, hard stop on the question card"
+  },
+  {
+   "cue": "M2",
+   "track": "LIC-OV-0050",
+   "from": 24.254,
+   "to": 64.0,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 1.0,
+   "fade_out_s": 2.0,
+   "why": "a science kid; out before the loss (a breath on ambience)"
+  },
+  {
+   "cue": "M3",
+   "track": "LIC-OV-0051",
+   "from": 104.3,
+   "to": 158.6,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "inside OpenAI; cut just before the walk-out (first bet, footsteps 158.8 s)"
+  },
+  {
+   "cue": "M4",
+   "track": "LIC-OV-0052",
+   "from": 160.0,
+   "to": 336.2,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 2.0,
+   "fade_out_s": 1.5,
+   "why": "the park and the rules; out before the self-moving cursor (screen on 336.4 s)"
+  },
+  {
+   "cue": "M5",
+   "track": "LIC-OV-0053",
+   "from": 365.0,
+   "to": 511.3,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "the side project takes off; hard stop just before the tickers turn red (511.5 s, the shock)"
+  },
+  {
+   "cue": "M6",
+   "track": "LIC-OV-0054",
+   "from": 522.0,
+   "to": 581.1,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "no to the Pentagon; stops on the stamp 'under appeal · not final'"
+  },
+  {
+   "cue": "M7",
+   "track": "LIC-OV-0055",
+   "from": 597.0,
+   "to": 697.4,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "the bell, the loss, the bubble; stops dead at the answer ($81 billion, 697.5 s)"
+  },
+  {
+   "cue": "M8",
+   "track": "LIC-OV-0056",
+   "from": 698.5,
+   "to": 761.9,
+   "gain_db": -3.0,
+   "duck_under_voice_db": -8.0,
+   "fade_in_s": 3.0,
+   "fade_out_s": 3.0,
+   "why": "the answer and the bill; under the dime, fades with the last spin"
+  }
+ ],
+ "sfx": [
+  {
+   "event": "E0001",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0003",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0004",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0006",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0007",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0008",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0009",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0011",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0012",
+   "sound": "LIC-OV-0016",
+   "code": "AMB_07",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0013",
+   "sound": "LIC-OV-0033",
+   "code": "KIT_OBJ",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0014",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0018",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0019",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0020",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0021",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0023",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0024",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0025",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0027",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0029",
+   "sound": "LIC-OV-0029",
+   "code": "KIT_STP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.5
+  },
+  {
+   "event": "E0030",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0032",
+   "sound": "LIC-OV-0014",
+   "code": "AMB_05",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0033",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0034",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0035",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0036",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0037",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0038",
+   "sound": "LIC-OV-0018",
+   "code": "AMB_09",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0039",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0041",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0042",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0044",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0046",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0049",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0050",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0052",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0053",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0054",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0055",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0059",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0060",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0061",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0063",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0064",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0065",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0067",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0068",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0070",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0073",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0072",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0075",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0076",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0079",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0084",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0086",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0087",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0090",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0091",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0092",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0094",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0096",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0098",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0097",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0100",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0101",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0103",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0104",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0106",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0108",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0109",
+   "sound": "LIC-OV-0013",
+   "code": "KIT_NGT",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0110",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0111",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0116",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0115",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0119",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0118",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0123",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0124",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0125",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0127",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0128",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0131",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0130",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0133",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0136",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0137",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0138",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0142",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0143",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0147",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0150",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0149",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0152",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0153",
+   "sound": "LIC-OV-0007",
+   "code": "KIT_PAP",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0155",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0157",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0158",
+   "sound": "LIC-OV-0004",
+   "code": "KIT_STM",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0160",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0162",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0161",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0166",
+   "sound": "LIC-OV-0004",
+   "code": "KIT_STM",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 2.0
+  },
+  {
+   "event": "E0167",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0169",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0171",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0174",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0175",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0176",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0177",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0179",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0181",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0182",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0183",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0185",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0190",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0191",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0195",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0196",
+   "sound": "LIC-OV-0039",
+   "code": "KIT_TCK",
+   "stem": "sfx",
+   "gain_db": -6.0,
+   "max_s": 1.5
+  },
+  {
+   "event": "E0198",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0199",
+   "sound": "LIC-OV-0011",
+   "code": "KIT_BRD",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0200",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0201",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0203",
+   "sound": "LIC-OV-0017",
+   "code": "KIT_OFF",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0205",
+   "sound": "LIC-OV-0041",
+   "code": "KIT_DSP",
+   "stem": "sfx",
+   "gain_db": -3.0,
+   "max_s": 13.7
+  },
+  {
+   "event": "E0204",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  },
+  {
+   "event": "E0209",
+   "sound": "LIC-OV-0027",
+   "code": "KIT_WRK",
+   "stem": "ambience",
+   "gain_db": -12.0
+  }
+ ],
+ "skipped": [
+  {
+   "event": "E0002",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  },
+  {
+   "event": "E0005",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  },
+  {
+   "event": "E0010",
+   "why": "not among the 3 spots of scene 02 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0015",
+   "why": "not among the 3 spots of scene 02 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0016",
+   "why": "not among the 3 spots of scene 02 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0017",
+   "why": "not among the 3 spots of scene 02 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0022",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  },
+  {
+   "event": "E0026",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0028",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0031",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0040",
+   "why": "not among the 3 spots of scene 05 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0043",
+   "why": "no marker sound in the kit; the picture carries the highlight (kit first, card 09)"
+  },
+  {
+   "event": "E0045",
+   "why": "not among the 3 spots of scene 05 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0047",
+   "why": "not among the 3 spots of scene 05 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0048",
+   "why": "not among the 3 spots of scene 05 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0051",
+   "why": "no marker sound in the kit; the picture carries the highlight (kit first, card 09)"
+  },
+  {
+   "event": "E0056",
+   "why": "not among the 3 spots of scene 05 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0057",
+   "why": "no marker sound in the kit; the picture carries the highlight (kit first, card 09)"
+  },
+  {
+   "event": "E0058",
+   "why": "not among the 3 spots of scene 05 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0062",
+   "why": "not among the 3 spots of scene 05 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0066",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  },
+  {
+   "event": "E0069",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  },
+  {
+   "event": "E0071",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0074",
+   "why": "no marker sound in the kit; the picture carries the highlight (kit first, card 09)"
+  },
+  {
+   "event": "E0077",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0078",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0080",
+   "why": "no screen sound in the kit; not a dramatic moment"
+  },
+  {
+   "event": "E0081",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0082",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0083",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0085",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0088",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0089",
+   "why": "not among the 3 spots of scene 06 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0093",
+   "why": "not among the 3 spots of scene 07 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0095",
+   "why": "not among the 3 spots of scene 07 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0099",
+   "why": "not among the 3 spots of scene 07 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0102",
+   "why": "no screen sound in the kit; not a dramatic moment"
+  },
+  {
+   "event": "E0105",
+   "why": "no screen sound in the kit; not a dramatic moment"
+  },
+  {
+   "event": "E0107",
+   "why": "no screen sound in the kit; not a dramatic moment"
+  },
+  {
+   "event": "E0112",
+   "why": "not among the 3 spots of scene 09 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0113",
+   "why": "not among the 3 spots of scene 09 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0114",
+   "why": "not among the 3 spots of scene 09 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0117",
+   "why": "not among the 3 spots of scene 09 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0120",
+   "why": "not among the 3 spots of scene 09 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0121",
+   "why": "not among the 3 spots of scene 09 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0122",
+   "why": "not among the 3 spots of scene 09 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0126",
+   "why": "not among the 3 spots of scene 10 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0129",
+   "why": "not among the 3 spots of scene 10 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0132",
+   "why": "not among the 3 spots of scene 10 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0134",
+   "why": "not among the 3 spots of scene 10 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0135",
+   "why": "not among the 3 spots of scene 10 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0139",
+   "why": "not among the 3 spots of scene 10 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0140",
+   "why": "not among the 3 spots of scene 10 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0141",
+   "why": "mood change carried by the music cue (D-69)"
+  },
+  {
+   "event": "E0144",
+   "why": "not among the 3 spots of scene 11 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0145",
+   "why": "not among the 3 spots of scene 11 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0146",
+   "why": "not among the 3 spots of scene 11 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0148",
+   "why": "not among the 3 spots of scene 11 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0151",
+   "why": "not among the 3 spots of scene 11 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0154",
+   "why": "not among the 3 spots of scene 11 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0156",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  },
+  {
+   "event": "E0159",
+   "why": "not among the 3 spots of scene 11 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0163",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0164",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0165",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0168",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0170",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0172",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  },
+  {
+   "event": "E0173",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0178",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0180",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0184",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0186",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0187",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0188",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0189",
+   "why": "not among the 3 spots of scene 12 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0192",
+   "why": "not among the 3 spots of scene 13 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0193",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0194",
+   "why": "not among the 3 spots of scene 13 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0197",
+   "why": "not among the 3 spots of scene 13 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0202",
+   "why": "not among the 3 spots of scene 13 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0206",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0207",
+   "why": "not among the 3 spots of scene 13 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0208",
+   "why": "not among the 3 spots of scene 13 (dramatic moments first, card 09)"
+  },
+  {
+   "event": "E0210",
+   "why": "while a stronger spot still sounds (min gap 2.5 s; one spot at a time, D-86)"
+  },
+  {
+   "event": "E0211",
+   "why": "silent block (D-40): the ambience under it carries it, no sound added"
+  }
+ ],
+ "target": {
+  "lufs_integrated": -14.0,
+  "true_peak_max_dbtp": -1.0
+ },
+ "measured": {
+  "lufs_integrated": -14.3,
+  "true_peak_dbtp": -2.3
+ },
+ "checks": {
+  "measured_on": "mix_final.m4a (AAC 320k, the audio of final/final_v1.mp4)",
+  "stems_lufs": {
+   "ambience": -33.1,
+   "sfx": -37.3,
+   "music": -30.1,
+   "voice": -16.3
+  },
+  "during_speech_lufs": {
+   "ambience": -33.1,
+   "sfx": -37.1,
+   "music": -31.1,
+   "voice": -16.2
+  },
+  "SO2_music_below_voice_LU": 14.9,
+  "max_sounds_at_once": 3,
+  "voice_free_3s": [
+   [
+    0.0,
+    4.05
+   ],
+   [
+    85.87,
+    90.42
+   ],
+   [
+    226.19,
+    232.75
+   ],
+   [
+    577.29,
+    580.82
+   ],
+   [
+    626.68,
+    630.25
+   ],
+   [
+    758.36,
+    761.88
+   ]
+  ],
+  "LRA_LU": 2.4,
+  "voice_stem_LRA_LU": 2.4,
+  "spots": 31,
+  "music_cues": 8
+ },
+ "exceptions": [
+  {
+   "rule": "2-4 voice-free moments >= 3 s (D-40, D-53)",
+   "what": "6 measured: 0.0-4.1 (cold open), 85.9-90.4, 226.2-232.8, 577.3-580.8, 626.7-630.3, 758.4-761.9 (closing); they are the silent blocks of the locked script v15 and voice v15b (G1, G2): 4 inside the story, plus the open and the close"
+  },
+  {
+   "rule": "1-3 spots per scene",
+   "what": "scene 01 (cold open, 0-24 s) has no spot: its spotting sheet holds only ambience and two silent blocks; M1 and the held breath carry it"
+  },
+  {
+   "rule": "the dime on bets and the resolution",
+   "what": "used once, on the resolution (749.3 s, KIT_DSP 13.7 s, sounds through the last spin at 758.9 s, which is skipped as inside its length); the spotting sheet has no dime event on a bet"
+  },
+  {
+   "rule": "LRA 4-6 LU (handover target, a starting guess)",
+   "what": "2.4 LU, equal to the locked voice stem's own LRA (2.4 LU): the voice sets it; beds and music do not compress it further"
+  },
+  {
+   "rule": "music M5 candidate A by default",
+   "what": "M5 A 'Triumphant' (GoodBMusic) is deleted on Freesound, its licence cannot be read again: the draft uses M5 B 'Orchestral Score 1' (CC0 read 2026-12-13), looped once over 146 s with a 0.5 s crossfade"
+  },
+  {
+   "rule": "music cue times of the shortlist",
+   "what": "ends moved onto the named turns: M1 stops at the question card (13.4 s), M5 stops just before the tickers turn red (511.3 s, the shock), M6 stops on the 'under appeal' stamp (581.1 s); 511-522 and 581-597 s run on ambience only"
+  }
+ ]
+}

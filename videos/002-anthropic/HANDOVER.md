@@ -1,3 +1,21 @@
+# HANDOVER · 002-anthropic · block D session 2: final cut v1 with the full mix; G3 pending · 2026-12-13
+
+## UPDATE 2026-12-13, block D session 2 (overrides everything below)
+**Done (evidence):**
+- **Per-video mix tooling**: `mix_plan.py` reads `videos/<id>/06_sound/mix_rules.json` (`plan_rules()`; without the file, 001's behaviour): ambience by place regex, spots chosen per scene (≤ `spots_per_scene`, priority = dramatic weight, min gap, one spot at a time incl. `spot_max_s` lengths), KIT codes → `channel/sound_kit.json` (A unless `kit_picks` says B), music cues with own licence id and fades. `mix_render.py`: kit files + "Drive …/sound/" notes, `stem` per item, per-cue fades, looped cues crossfaded, one-shots cut at `max_s`, report `max_sounds_at_once`, `voice_free_3s`, `LRA_LU`. Schemas: `mix_rules.schema.json` (new), `mix.schema.json` (+cue, fades, why, code, stem, max_s, rules, checks, exceptions); formats.md; card 09 Tools. Tests `system/tests/test_mix.py` (13). wd-ci 107 tests OK.
+- **Music licences**: 8 Freesound pages read 2026-12-13 (all "Creative Commons 0"), except **M5 A 'Triumphant' deleted on Freesound** → draft uses M5 B (CC0 read). LIC-OV-0049…0056 (`video: 002-anthropic`, status ok, draft default pending Franco's picks). Files on Drive `videos/002-anthropic/sound/M*_ov.mp3`.
+- **Mix v1** (`06_sound/mix.json`): 94 ambience items (13/13 scenes), 31 spots (≤ 3 per scene), 8 cues, 86 skipped with reasons. Measured on the AAC of the final: **−14.3 LUFS, −2.3 dBTP** (SO1 pass), SO4 pass, **SO2 14.9 LU** (duck −8 dB), **max 3 sounds at once**, LRA 2.4 LU (= voice stem 2.4). 6 exceptions listed in `mix.json` (voice-free 6, scene 01 no spot, dime only at resolution, LRA, M5 B, cue ends on turns). Render 206 s.
+- **Final cut v1**: Drive `final/final_v1.mp4` (1TPkrRescVa61hA85mw7FFifkBxHVQv7e, sha256 913edfcb…; 22,857 frames, video stream copied from `picture_lock_silent.mp4`); stems `sound/stems_v1/`; media.json +14 (Drive hashes checked).
+- `views/G3_review.md` (G3 pack); state `G3_pending`; next_video_improvements: "music cut before a shock" applied, LRA measured.
+
+**Next:** Franco answers G3 (views/G3_review.md > "What I need from you"). Then a session: records verdict in `validations.json` (G3, score, sentence, minutes), picks as `franco_pick` notes; music picks → licence entries for B choices (read the page again), `mix_rules.json` `licence`; kit B picks → `kit_picks`; re-run `mix_plan.py --write` and `mix_render.py … --final` (sound dir = kit + 001 `AMB_05/07/09` + music; ≈ 4 min), mux (`ffmpeg -c copy`), `final_v2.mp4`, update `mix.json` measured/checks. Approved → `locks.mix`, state `block_E_ready`. Rejected → one note per point.
+
+**Open questions for Franco:** G3 verdict; music picks (M5 only B or a YAL track); kit A/B by ear; a dime on a bet?
+
+**Prompt for the next session (after Franco's G3 answer):** "Run the project skill wd-video with argument 002. You are the block D session 3 of video 002-anthropic; record Franco's G3 answer (pasted below) and resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block D session 2). Talk to Franco in English." Not opened automatically: it waits for Franco (D-89).
+
+---
+
 # HANDOVER · 002-anthropic · block D session 1: picture locked; music shortlist with Franco; mix next · 2026-12-13
 
 ## UPDATE 2026-12-13, block D session 1 (overrides everything below)

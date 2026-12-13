@@ -221,12 +221,18 @@ def render(video_dir, sound_dir, voice_wav):
     for it in once:
         t = events[it["event"]]["t"] + it.get("offset_s", 0.0)
         x = src(it["sound"])[0]
+        if it.get("max_s") and len(x) > it["max_s"] * SR:   # a long kit file used as a one-shot: cut with a 0.3 s fade
+            x = x[:int(it["max_s"] * SR)].copy()
+            f = min(int(0.3 * SR), len(x) // 2)
+            x[-f:] *= ramp(f, False)
         add(stems["sfx"], int(round(t * SR)), x * db(it.get("gain_db", 0.0)))
         layers.append((t, t + audible_s(x), it.get("code", it["event"])))
     for m in mix["music"]:
         x = src(m["track"], True)[0]
         a, b = m["from"], min(m["to"], total)
         k = int((b - a) * SR)
+        if k > len(x):
+            x = loopable(x)                            # a cue longer than its track loops with a 0.5 s crossfade
         seg = np.tile(x, (int(np.ceil(k / len(x))), 1))[:k] * db(m["gain_db"])
         fi = min(int(m.get("fade_in_s", MUSIC_FADE) * SR), k // 2)
         fo = min(int(m.get("fade_out_s", MUSIC_FADE) * SR), k // 2)

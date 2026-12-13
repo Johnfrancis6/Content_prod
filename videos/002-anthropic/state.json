@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "stage": "block_D_running",
+ "stage": "G3_pending",
  "locks": {
   "facts": 6,
   "script": 15,
@@ -8,12 +8,12 @@
   "picture": 1,
   "mix": null
  },
- "waiting_for": "Franco: music shortlist (D-63), one track per cue M1-M8 (views/G3_music_shortlist.md).",
+ "waiting_for": "Franco: G3 verdict on final/final_v1.mp4 (views/G3_review.md): score + sentence + minutes; music picks M1-M8; kit A/B picks.",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-13T18:00:00Z"
+ "updated": "2026-12-13T18:30:00Z"
 }

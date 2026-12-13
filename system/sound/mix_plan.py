@@ -180,10 +180,18 @@ def plan_rules(video_dir, voice_wav, rules):
                 return r["code"]
         raise SystemExit(f"no ambience rule for {e['id']} '{e['what']}'")
 
+    max_s = rules.get("spot_max_s", {})
+
+    def dur(r):
+        return max_s.get(r["code"], max_s.get("default", rules["min_gap_s"]))
+
     def put(e, code, gain, stem):
         codes[code] += 1
         if code in reg:
-            sfx.append({"event": e["id"], "sound": reg[code], "code": code, "stem": stem, "gain_db": gain})
+            item = {"event": e["id"], "sound": reg[code], "code": code, "stem": stem, "gain_db": gain}
+            if stem == "sfx" and code in max_s or (stem == "sfx" and "default" in max_s):
+                item["max_s"] = max_s.get(code, max_s.get("default"))
+            sfx.append(item)
         else:
             pending[code].append(e["id"])
 
@@ -213,12 +221,25 @@ def plan_rules(video_dir, voice_wav, rules):
         for e, r in sorted(lst, key=lambda x: (-x[1]["priority"], x[0]["t"])):
             if len(keep) >= rules["spots_per_scene"]:
                 skipped[e["id"]] = f"not among the {rules['spots_per_scene']} spots of scene {sc} (dramatic moments first, card 09)"
-            elif any(abs(e["t"] - k["t"]) < rules["min_gap_s"] for k, _ in keep):
-                skipped[e["id"]] = f"within {rules['min_gap_s']} s of a stronger spot (one sound per moment)"
+            elif any(k["t"] - max(rules["min_gap_s"], dur(r)) < e["t"] < k["t"] + max(rules["min_gap_s"], dur(kr))
+                     or k["t"] == e["t"] for k, kr in keep):
+                skipped[e["id"]] = f"while a stronger spot still sounds (min gap {rules['min_gap_s']} s; one spot at a time, D-86)"
             else:
                 keep.append((e, r))
         chosen += keep
-    for e, r in sorted(chosen, key=lambda x: x[0]["t"]):
+    # one spot at a time across scene edges too: a later spot inside the previous one's length gives way to the stronger one
+    chosen.sort(key=lambda x: x[0]["t"])
+    out = []
+    for e, r in chosen:
+        if out and e["t"] < out[-1][0]["t"] + dur(out[-1][1]):
+            loser = (e, r) if r["priority"] <= out[-1][1]["priority"] else out[-1]
+            skipped[loser[0]["id"]] = f"inside the length of a stronger spot ({loser[0]['t']:.1f} s; one spot at a time, D-86)"
+            if loser is out[-1]:
+                out[-1] = (e, r)
+            continue
+        out.append((e, r))
+    chosen = out
+    for e, r in chosen:
         put(e, r["code"], gains.get(r["code"], gains["spot"]), "sfx")
     # 3. ambience in every scene; silences keep the ambience under them (nothing added)
     for e in events:

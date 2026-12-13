@@ -3764,5 +3764,103 @@
   "drive_id": "1aJd04cmkaWL-0-oMUHBLlvQEi5q87x_M",
   "added": "2026-12-13",
   "by": "A3 (block D s1, silent 1080p30 render part, frames 17145-22856)"
+ },
+ {
+  "path": "sound/M1_A_ov.mp3",
+  "sha256": "375c999b2c2996ab8f700703a47da1ea0bfe55c019981298aa5f7ae1ad705bbc",
+  "drive_id": "1N5Y3NyvZ8jdmt2Gov4_nueLISznXkFwd",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "sound/M2_A_ov.mp3",
+  "sha256": "abf8df1a6bbd0e8d51c51a8bde5de1924b2b7602c0f25660491afda6bcc8bb36",
+  "drive_id": "157oRpfW5o3qWtHgsK_YYiHy2Xdc-aHkJ",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "sound/M3_A_ov.mp3",
+  "sha256": "2e3a11b835c49e3d198ea240f92fc928d06049ab89e52a42b50704ec67e146f8",
+  "drive_id": "1Nw_h1lHZeJgw3rAEP3aaYSI2cezRom3r",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "sound/M4_A_ov.mp3",
+  "sha256": "d9dbc2f60b151294996797367fe9e22ae7395f59b4c4f4f188e3a2ef21ac0b95",
+  "drive_id": "1ob7HOueiqHID_swYyceW7aQ8qFQ6dGUt",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "sound/M5_B_ov.mp3",
+  "sha256": "1a15f716935561f0f1c8ce507a3a6fecf0ae70ab55714984f85114f55b159dda",
+  "drive_id": "1gMOU11Kdsq4HvxS2fPoCZjn6uREOLDeM",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "sound/M6_A_ov.mp3",
+  "sha256": "330a6e5540094ceb168da79e1788bb90b1a721eb83e2970eb24a1b925a5eff91",
+  "drive_id": "1dbDAzGoxJLGKSBImPPgnL9Fz3sKABV1P",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "sound/M7_A_ov.mp3",
+  "sha256": "5b8353ad3a18d1fd10ab3748d913a5d4e95ccaec04e9e16fb91010710e80d698",
+  "drive_id": "1Xig5x23QxT5jwP2fzH_b-4snW8mhuRi4",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "sound/M8_A_ov.mp3",
+  "sha256": "8f97879e7bb9088cb32c923a138201cfe8a0cfbd05f9d979354a27ecc91a5aa8",
+  "drive_id": "17n7AOF8reGrSsrig4tikeOSOpdbYzDQ5",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, music cue file, CC0, licence in channel/licences.json)"
+ },
+ {
+  "path": "final/final_v1.mp4",
+  "sha256": "913edfcb6c4e94decb6b1f099f505d257649530294fcc563912de59f2f64ce21",
+  "drive_id": "1TPkrRescVa61hA85mw7FFifkBxHVQv7e",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, final cut v1: picture lock 1 + draft mix v1, music A everywhere except M5 B; -14.3 LUFS, -2.3 dBTP)"
+ },
+ {
+  "path": "sound/stems_v1/mix_final.wav",
+  "sha256": "98a86f62117be94056d534047d6eccbb3ed0d4e97b76ac3d888c3f5ae09ddc41",
+  "drive_id": "1oPhYds3yF8YzzaysMsJp0GIKN8hhBCdA",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, mix v1 stem, 48 kHz 24-bit)"
+ },
+ {
+  "path": "sound/stems_v1/stem_ambience.wav",
+  "sha256": "e9325ba978e5925aad3015499565cd9f19f6b54365a88431aff85a17deb4dd96",
+  "drive_id": "1HMQjXPa_Hn9uMiNn7wIhn_DJdmtA2M1n",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, mix v1 stem, 48 kHz 24-bit)"
+ },
+ {
+  "path": "sound/stems_v1/stem_music.wav",
+  "sha256": "def9ad4d41ddbe1540346a4519ade8499574c493a3f91e8f4b3a35a73df346ea",
+  "drive_id": "1cKKSrkrjMQgC2Imh9-fV23KlMce4kufk",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, mix v1 stem, 48 kHz 24-bit)"
+ },
+ {
+  "path": "sound/stems_v1/stem_sfx.wav",
+  "sha256": "87d9c34876e4007a02ffedd8418b71eeb081bb0d3d97ae4dd591b1cdef9ce68c",
+  "drive_id": "1RCRVUi1tPzNDyNO0SIYoOUf02skVfl_a",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, mix v1 stem, 48 kHz 24-bit)"
+ },
+ {
+  "path": "sound/stems_v1/stem_voice.wav",
+  "sha256": "91d740766c01159f4245d634b2f7cdec32a8e7c11be168cb6e624c3ac7bf4b19",
+  "drive_id": "100w79lTTGBosXSccofHODrXWl4gc6F4Q",
+  "added": "2026-12-13",
+  "by": "A4 (block D s2, mix v1 stem, 48 kHz 24-bit)"
  }
 ]

@@ -19,7 +19,7 @@
     "sfx": {"type": "array", "items": {"type": "object", "required": ["event", "sound"], "additionalProperties": false,
       "properties": {"event": {"$ref": "common.schema.json#/$defs/eventId"}, "sound": {"$ref": "common.schema.json#/$defs/licenceRef"},
         "offset_s": {"type": "number"}, "gain_db": {"type": "number"},
-        "code": {"type": "string", "pattern": "^(KIT|AMB|SFX|LGT)_[A-Z0-9]+$"}, "stem": {"enum": ["ambience", "sfx"]}}}},
+        "code": {"type": "string", "pattern": "^(KIT|AMB|SFX|LGT)_[A-Z0-9]+$"}, "stem": {"enum": ["ambience", "sfx"]}, "max_s": {"type": "number", "exclusiveMinimum": 0}}}},
     "skipped": {"type": "array", "items": {"type": "object", "required": ["event", "why"], "additionalProperties": false,
       "properties": {"event": {"$ref": "common.schema.json#/$defs/eventId"}, "why": {"$ref": "common.schema.json#/$defs/text"}}}},
     "target": {"type": "object", "required": ["lufs_integrated", "true_peak_max_dbtp"], "additionalProperties": false,

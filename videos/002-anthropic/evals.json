@@ -293,45 +293,6 @@
    "note": "estimated from script.json at 160 wpm (no table read yet)"
   },
   {
-   "id": "R1",
-   "stage": "01",
-   "value": 1.0,
-   "threshold": "100 %",
-   "pass": true,
-   "method": "auto",
-   "date": "2026-12-11",
-   "version": "facts v6",
-   "note": "7 calc script(s) re-run"
-  },
-  {
-   "id": "K1",
-   "stage": "02",
-   "value": 1.0,
-   "threshold": "100 %",
-   "pass": true,
-   "method": "auto",
-   "date": "2026-12-11",
-   "version": "facts v6"
-  },
-  {
-   "id": "CA1",
-   "stage": "04",
-   "value": 1.0,
-   "threshold": "100 %",
-   "pass": true,
-   "method": "auto",
-   "date": "2026-12-11"
-  },
-  {
-   "id": "CA5",
-   "stage": "04",
-   "value": 1.0,
-   "threshold": "100 %",
-   "pass": true,
-   "method": "auto",
-   "date": "2026-12-11"
-  },
-  {
    "id": "S1",
    "stage": "05",
    "value": 0,
@@ -340,44 +301,6 @@
    "method": "auto",
    "date": "2026-12-11",
    "version": "script v14"
-  },
-  {
-   "id": "P1",
-   "stage": "03",
-   "value": 1.0,
-   "threshold": "100 %",
-   "pass": true,
-   "method": "auto",
-   "date": "2026-12-11",
-   "note": "structure 1.0, facts 1.0, cut-off 2026-12-08"
-  },
-  {
-   "id": "P8",
-   "stage": "03",
-   "value": 1.0,
-   "threshold": "100 %",
-   "pass": true,
-   "method": "auto",
-   "date": "2026-12-11"
-  },
-  {
-   "id": "P2",
-   "stage": "03",
-   "value": 8,
-   "threshold": "≥ 3 of 8 (information only, D-13)",
-   "pass": null,
-   "method": "auto",
-   "date": "2026-12-11",
-   "note": "differences vs last 1: [8]"
-  },
-  {
-   "id": "P5",
-   "stage": "03",
-   "value": 1.0,
-   "threshold": "100 %",
-   "pass": true,
-   "method": "auto",
-   "date": "2026-12-11"
   },
   {
    "id": "S2",
@@ -443,6 +366,207 @@
    "method": "auto",
    "date": "2026-12-11",
    "version": "script v14",
+   "note": "estimated from script.json at 160 wpm (no table read yet)"
+  },
+  {
+   "id": "R1",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "facts v6",
+   "note": "7 calc script(s) re-run"
+  },
+  {
+   "id": "K1",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "facts v6"
+  },
+  {
+   "id": "CA1",
+   "stage": "04",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "CA5",
+   "stage": "04",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S1",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "script v15"
+  },
+  {
+   "id": "PI1",
+   "stage": "08",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "PI2",
+   "stage": "08",
+   "value": 1.0,
+   "threshold": "100 %; hold ≥ 0.8 s",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "note": "239/239 moves with a why; 0 impacts, shortest hold 0 s (≥ 0.8)"
+  },
+  {
+   "id": "PI3",
+   "stage": "08",
+   "value": 34,
+   "threshold": "≥ 3 moments",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "note": "34 shots: SH05.02.02, SH05.04.01, SH05.04.02, SH05.04.03, SH06.01.02, SH06.01.03, SH06.01.04, SH06.01.05, SH11.01.07, SH11.01.08, SH11.01.09, SH11.01.10, SH11.01.11, SH11.02.01, SH11.02.02, SH11.02.03, SH11.02.04, SH11.02.05, SH11.02.06, SH11.02.07, SH11.03.01, SH11.04.01, SH11.04.02, SH11.04.03, SH11.04.04, SH11.04.05, SH11.04.06, SH11.04.07, SH12.04.05, SH12.04.06, SH12.04.07, SH12.04.08, SH12.04.09, SH12.04.10"
+  },
+  {
+   "id": "SO1",
+   "stage": "09",
+   "value": -14.3,
+   "threshold": "−14 LUFS ± 0.5 integrated; true peak < −1 dBTP",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "note": "-14.3 LUFS, true peak -2.3 dBTP"
+  },
+  {
+   "id": "SO4",
+   "stage": "09",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "P1",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "note": "structure 1.0, facts 1.0, cut-off 2026-12-08"
+  },
+  {
+   "id": "P8",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "P2",
+   "stage": "03",
+   "value": 8,
+   "threshold": "≥ 3 of 8 (information only, D-13)",
+   "pass": null,
+   "method": "auto",
+   "date": "2026-12-13",
+   "note": "differences vs last 1: [8]"
+  },
+  {
+   "id": "P5",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S2",
+   "stage": "05",
+   "value": 0.199,
+   "threshold": "10–25 % of running time",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "script v15",
+   "note": "19.9% of the running time measured on the final voice (151.6 of 761.9 s)"
+  },
+  {
+   "id": "S3",
+   "stage": "05",
+   "value": 5.1,
+   "threshold": "hook payoff ≤ 15 s; hook block ≤ 40 s",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "script v15",
+   "note": "tipping point 5.1 s (≤ 15); hook ends 24.6 s (≤ 40); at 160 wpm"
+  },
+  {
+   "id": "S4",
+   "stage": "05",
+   "value": 83.6,
+   "threshold": "≤ 90 s estimated",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "script v15",
+   "note": "longest 83.6 s (385–468 s), 14 relaunches; at 160 wpm"
+  },
+  {
+   "id": "S5",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0 / ≤ 20 words (starting guess)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "script v15",
+   "note": "0 sentence(s) with more than one figure; mean sentence 8.6 words over 234"
+  },
+  {
+   "id": "S7",
+   "stage": "05",
+   "value": "yes",
+   "threshold": "yes",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "script v15",
+   "note": "hook = Franco's OK (N0151)"
+  },
+  {
+   "id": "T2r",
+   "stage": "06",
+   "value": 781.625,
+   "threshold": "600–1020 s (D-88)",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-13",
+   "version": "script v15",
    "note": "estimated from script.json at 160 wpm (no table read yet)"
   }
  ]

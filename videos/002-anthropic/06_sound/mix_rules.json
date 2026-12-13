@@ -3,46 +3,200 @@
  "about": "Per-video rules for system/sound/mix_plan.py (block D s2, 2026-12-13). Kit first (bible §7, D-86): KIT codes resolve through channel/sound_kit.json to candidate A unless kit_picks says B. Gains are starting guesses, tuned by ear with Franco at G3 (D-63).",
  "kit_picks": {},
  "ambience": [
-  {"match": "^(desk|prints|hookopen|blackcard|robots|familytable room tone \\(neutral)", "code": "KIT_WRK"},
-  {"match": "^(ipodesk|engdesk room tone \\(lamp|office|lobby|corridor|govcorridor|lab) ", "code": "KIT_OFF"},
-  {"match": "^engdesk room tone \\(daylight", "code": "KIT_OFF"},
-  {"match": "^serverroom ", "code": "AMB_05"},
-  {"match": "^classroom ", "code": "AMB_07"},
-  {"match": "^party ", "code": "AMB_09"},
-  {"match": "^park ", "code": "KIT_BRD"},
-  {"match": "^(familytable|flat|nightroom|teendesk|bedroom) room tone \\((lamp|neutral)", "code": "KIT_NGT"},
-  {"match": "^(familytable|flat|nightroom|teendesk|bedroom) room tone \\(daylight", "code": "KIT_BRD"}
+  {
+   "match": "^(desk|prints|hookopen|blackcard|robots|familytable room tone \\(neutral)",
+   "code": "KIT_WRK"
+  },
+  {
+   "match": "^(ipodesk|engdesk room tone \\(lamp|office|lobby|corridor|govcorridor|lab) ",
+   "code": "KIT_OFF"
+  },
+  {
+   "match": "^engdesk room tone \\(daylight",
+   "code": "KIT_OFF"
+  },
+  {
+   "match": "^serverroom ",
+   "code": "AMB_05"
+  },
+  {
+   "match": "^classroom ",
+   "code": "AMB_07"
+  },
+  {
+   "match": "^party ",
+   "code": "AMB_09"
+  },
+  {
+   "match": "^park ",
+   "code": "KIT_BRD"
+  },
+  {
+   "match": "^(familytable|flat|nightroom|teendesk|bedroom) room tone \\((lamp|neutral)",
+   "code": "KIT_NGT"
+  },
+  {
+   "match": "^(familytable|flat|nightroom|teendesk|bedroom) room tone \\(daylight",
+   "code": "KIT_BRD"
+  }
  ],
  "spots": [
-  {"kind": "dime", "match": "spins \\(resolution\\)$", "code": "KIT_DSP", "priority": 100},
-  {"kind": "impact", "match": "^stamp ", "code": "KIT_STM", "priority": 90},
-  {"kind": "impact", "match": "^(figure lands|mirror:)", "code": "KIT_TCK", "priority": 80},
-  {"kind": "paper", "match": "^document page in", "code": "KIT_PAP", "priority": 55},
-  {"kind": "count", "match": "", "code": "KIT_TCK", "priority": 50},
-  {"kind": "paper", "match": "^card in: ", "code": "KIT_PAP", "priority": 40},
-  {"kind": "foley", "match": "footsteps", "code": "KIT_STP", "priority": 30},
-  {"kind": "foley", "match": "cup lifted", "code": "KIT_CUP", "priority": 30},
-  {"kind": "foley", "match": "hand on the table", "code": "KIT_OBJ", "priority": 10},
-  {"kind": "paper", "match": "^(file card in|loop step|list in|paper cut-outs|note in)", "code": "KIT_PAP", "priority": 5}
+  {
+   "kind": "dime",
+   "match": "spins \\(resolution\\)$",
+   "code": "KIT_DSP",
+   "priority": 100
+  },
+  {
+   "kind": "impact",
+   "match": "^stamp ",
+   "code": "KIT_STM",
+   "priority": 90
+  },
+  {
+   "kind": "impact",
+   "match": "^(figure lands|mirror:)",
+   "code": "KIT_TCK",
+   "priority": 80
+  },
+  {
+   "kind": "paper",
+   "match": "^document page in",
+   "code": "KIT_PAP",
+   "priority": 55
+  },
+  {
+   "kind": "count",
+   "match": "",
+   "code": "KIT_TCK",
+   "priority": 50
+  },
+  {
+   "kind": "paper",
+   "match": "^card in: ",
+   "code": "KIT_PAP",
+   "priority": 40
+  },
+  {
+   "kind": "foley",
+   "match": "footsteps",
+   "code": "KIT_STP",
+   "priority": 30
+  },
+  {
+   "kind": "foley",
+   "match": "cup lifted",
+   "code": "KIT_CUP",
+   "priority": 30
+  },
+  {
+   "kind": "foley",
+   "match": "hand on the table",
+   "code": "KIT_OBJ",
+   "priority": 10
+  },
+  {
+   "kind": "paper",
+   "match": "^(file card in|loop step|list in|paper cut-outs|note in)",
+   "code": "KIT_PAP",
+   "priority": 5
+  }
  ],
  "spots_per_scene": 3,
  "min_gap_s": 2.5,
+ "spot_max_s": {
+  "default": 2.0,
+  "KIT_TCK": 1.5,
+  "KIT_STP": 2.5,
+  "KIT_DSP": 13.7,
+  "KIT_CUP": 1.5,
+  "KIT_OBJ": 1.5
+ },
  "unspotted": {
   "highlight": "no marker sound in the kit; the picture carries the highlight (kit first, card 09)",
   "foley:screen on": "no screen sound in the kit; not a dramatic moment",
   "mood": "mood change carried by the music cue (D-69)"
  },
- "gains": {"ambience": -12.0, "spot": -6.0, "KIT_DSP": -3.0, "KIT_DFL": -3.0},
+ "gains": {
+  "ambience": -12.0,
+  "spot": -6.0,
+  "KIT_DSP": -3.0,
+  "KIT_DFL": -3.0
+ },
  "music_gain_db": -3.0,
- "music_duck_db": -4.0,
+ "music_duck_db": -8.0,
  "music": [
-  {"cue": "M1", "licence": "LIC-OV-0049", "from": 0.0, "to": 13.39, "fade_in_s": 1.0, "fade_out_s": 0.1, "why": "cold open, hard stop on the question card"},
-  {"cue": "M2", "licence": "LIC-OV-0050", "from": 24.254, "to": 64.0, "fade_in_s": 1.0, "fade_out_s": 2.0, "why": "a science kid; out before the loss (a breath on ambience)"},
-  {"cue": "M3", "licence": "LIC-OV-0051", "from": 104.3, "to": 158.6, "fade_in_s": 2.0, "fade_out_s": 0.1, "why": "inside OpenAI; cut just before the walk-out (first bet, footsteps 158.8 s)"},
-  {"cue": "M4", "licence": "LIC-OV-0052", "from": 160.0, "to": 336.2, "fade_in_s": 2.0, "fade_out_s": 1.5, "why": "the park and the rules; out before the self-moving cursor (screen on 336.4 s)"},
-  {"cue": "M5", "licence": "LIC-OV-0053", "from": 365.0, "to": 511.3, "fade_in_s": 2.0, "fade_out_s": 0.1, "why": "the side project takes off; hard stop just before the tickers turn red (511.5 s, the shock)"},
-  {"cue": "M6", "licence": "LIC-OV-0054", "from": 522.0, "to": 581.1, "fade_in_s": 2.0, "fade_out_s": 0.1, "why": "no to the Pentagon; stops on the stamp 'under appeal · not final'"},
-  {"cue": "M7", "licence": "LIC-OV-0055", "from": 597.0, "to": 697.4, "fade_in_s": 2.0, "fade_out_s": 0.1, "why": "the bell, the loss, the bubble; stops dead at the answer ($81 billion, 697.5 s)"},
-  {"cue": "M8", "licence": "LIC-OV-0056", "from": 698.5, "to": 761.9, "fade_in_s": 3.0, "fade_out_s": 3.0, "why": "the answer and the bill; under the dime, fades with the last spin"}
+  {
+   "cue": "M1",
+   "licence": "LIC-OV-0049",
+   "from": 0.0,
+   "to": 13.39,
+   "fade_in_s": 1.0,
+   "fade_out_s": 0.1,
+   "why": "cold open, hard stop on the question card"
+  },
+  {
+   "cue": "M2",
+   "licence": "LIC-OV-0050",
+   "from": 24.254,
+   "to": 64.0,
+   "fade_in_s": 1.0,
+   "fade_out_s": 2.0,
+   "why": "a science kid; out before the loss (a breath on ambience)"
+  },
+  {
+   "cue": "M3",
+   "licence": "LIC-OV-0051",
+   "from": 104.3,
+   "to": 158.6,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "inside OpenAI; cut just before the walk-out (first bet, footsteps 158.8 s)"
+  },
+  {
+   "cue": "M4",
+   "licence": "LIC-OV-0052",
+   "from": 160.0,
+   "to": 336.2,
+   "fade_in_s": 2.0,
+   "fade_out_s": 1.5,
+   "why": "the park and the rules; out before the self-moving cursor (screen on 336.4 s)"
+  },
+  {
+   "cue": "M5",
+   "licence": "LIC-OV-0053",
+   "from": 365.0,
+   "to": 511.3,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "the side project takes off; hard stop just before the tickers turn red (511.5 s, the shock)"
+  },
+  {
+   "cue": "M6",
+   "licence": "LIC-OV-0054",
+   "from": 522.0,
+   "to": 581.1,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "no to the Pentagon; stops on the stamp 'under appeal · not final'"
+  },
+  {
+   "cue": "M7",
+   "licence": "LIC-OV-0055",
+   "from": 597.0,
+   "to": 697.4,
+   "fade_in_s": 2.0,
+   "fade_out_s": 0.1,
+   "why": "the bell, the loss, the bubble; stops dead at the answer ($81 billion, 697.5 s)"
+  },
+  {
+   "cue": "M8",
+   "licence": "LIC-OV-0056",
+   "from": 698.5,
+   "to": 761.9,
+   "fade_in_s": 3.0,
+   "fade_out_s": 3.0,
+   "why": "the answer and the bill; under the dime, fades with the last spin"
+  }
  ]
 }
