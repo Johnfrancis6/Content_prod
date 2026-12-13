@@ -9,7 +9,7 @@
 # ---------------- S05 they walk out ----------------
 # B05.01 FS2 the party (Franco's scene): the colleague toasts the room (N0133), Dario silent at the edge
 E1 = T("B05.01:end") + HOLD
-scene("B05.01", "party", block="B05.01", recon=True, day=False, end=E1,
+scene("B05.01", "party", block="B05.01", recon=True, day=False, end=E1, captions=["Dario Amodei"],  # N0184
       cast=[actor("CH41", "party 2020", 1180, -0.4, [A("reach", "B05.01+0.2", at=[1180, 330], d=110, hand="R", hold=True, amount=40), A("face", "L05.01.01", set="raised", amount=0.4, d=60)]),
             actor("CH31a", "CH31 desk staff", 940, 0.3, [A("nod", "L05.01.01+1.0", amount=5)], cast="CH31", silent=True),
             actor("CH31b", "CH31 floor staff", 1480, -0.5, [A("nod", "L05.01.01+1.4", amount=5)], cast="CH31", silent=True),

@@ -129,13 +129,13 @@ ins("B11.01", "L11.01.05", "L11.01.06", [960, 620, 1.3], [960, 640, 1.36], "the 
 ins("B11.01", "L11.01.06", "B11.01:end", [960, 880, 1.25], [960, 880, 1.3], "no business with Anthropic at all", scene="B11.01c")
 
 # B11.02-B11.03 two courts (F076, F077), side by side, then still
-RUL = [paper("doc", "B11.02+0.2", 540, 520, w=760, h=720, title="District court · Judge Rita Lin", rows=6, rot=-2, quote="a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government", source="Associated Press, on the N.D. Cal. ruling (F076)", qt="L11.02.02", qfont=28),
+RUL = [paper("doc", "B11.02+0.2", 540, 520, w=760, h=720, title="Associated Press · on the ruling", rows=6, rot=-2, plain=True, quote="a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government", source="AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words", qt="L11.02.02", qfont=28),
        paper("doc", "L11.02.04", 1380, 520, w=760, h=720, title="Appeals court, D.C. · 2 to 1", rows=6, rot=2, quote="these restrictions have stopped Claude from performing tasks requested by government users", source="D.C. Circuit majority (F077)", qt="L11.02.04+1.4", qfont=28)]
 desk("B11.02", "B11.02", RUL, key="grey")
 desk("B11.03", "B11.03", RUL, key="grey")
 ins("B11.02", "B11.02", "L11.02.02", [540, 540, 1.0], [540, 540, 1.04], "Anthropic went to court", size="insert")
-ins("B11.02", "L11.02.02", "L11.02.03", [540, 500, 1.3], [540, 520, 1.36], "Judge Rita Lin: a public example")
-ins("B11.02", "L11.02.03", "L11.02.04", [540, 740, 1.6], [540, 760, 1.66], "'arrogance', her word")
+ins("B11.02", "L11.02.02", "L11.02.03", [540, 500, 1.3], [540, 520, 1.36], "the AP on Judge Lin's ruling: a public example")
+ins("B11.02", "L11.02.03", "L11.02.04", [540, 740, 1.6], [540, 760, 1.66], "'arrogance', her word, as the AP reports it")
 ins("B11.02", "L11.02.04", "L11.02.04+3.0", [1380, 520, 1.3], [1380, 500, 1.36], "the appeals court, two judges to one")
 ins("B11.02", "L11.02.04+3.0", "B11.02:end", [1380, 740, 1.6], [1380, 760, 1.66], "one designation upheld as proper")
 ins("B11.03", "B11.03", "B11.03:end", [960, 540, 0.92], [960, 540, 0.92], "the two rulings side by side, still", move="hold")
@@ -154,7 +154,7 @@ scene("B12.01a", "ipodesk", block="B12.01", recon=True, day=False, lamp="high",
       cast=[actor("CH11", "2022", 1120, -0.4, [A("open", "L12.01.02", hand="R", d=60)], seated=True, seat=118),
             actor("CH03", "1995–1999", 560, 0.5, [A("look-down", "L12.01.02+2.0", d=90)])])
 desk("B12.01c", "B12.01", [paper("note", "L12.01.03", 640, 420, w=760, h=260, font=48, rot=-2, lines=[{"text": "first plan: 825 million"}, {"text": "at $70–78", "fig": "$70–78"}]),
-                           paper("note", "L12.01.03+1.8", 1320, 420, w=760, h=260, font=48, rot=2, lines=[{"text": "raised: 980 million"}, {"text": "at $83 a share", "fig": "$83"}]),
+                           paper("note", "L12.01.03+1.8", 1320, 420, w=760, h=260, font=48, rot=2, lines=[{"text": "raised: 980 million shares"}, {"text": "at $83 a share", "fig": "$83"}]),
                            paper("stamp", "L12.01.04", 960, 780, w=760, text="$81.34 billion · base deal", font=60, colour="#3f6dff", rot=-3)], file=True, lampCone={"x": 960, "y": 560})
 scene("B12.01d", "ipodesk", block="B12.01", recon=True, day=False, lamp="high",
       cast=[actor("CH11", "2022", 1120, -0.4, [A("point", "L12.01.06", at=[1500, 500], hand="R", d=60, amount=20, out=24)], seated=True, seat=118),
@@ -203,8 +203,8 @@ scene("B12.04a", "engdesk", block="B12.04", day=True, start=E123,
             actor("CH31b", "CH31 floor staff", 820, 0.4, [A("nod", "L12.04.02+1.0", amount=5)], cast="CH31", silent=True)],
       items=[{"kind": "papers", "papers": [paper("chart", E123 + 0.1, 1380, 400, w=760, h=440, title="sketch: only the marked points are documented", ref=V(83), refLabel="IPO price $83",
                                 pts=[[0.02, V(111.5)], [0.15, V(92)], [0.3, V(73.85)], [0.5, V(95)], [0.7, V(110)], [0.92, V(122.18)]], tDraw0=E123 + 0.4, tDraw1="L12.04.02+2.6",
-                                labels=[{"i": 0, "text": "$111.50 first trade", "t": T("B12.04+0.4"), "dy": -24, "size": 30}, {"i": 2, "text": "$73.85", "t": T("L12.04.01+4.0"), "dy": 50, "fig": True},
-                                        {"i": 5, "text": "$122.18 record close", "t": T("L12.04.02+2.0"), "dy": -24, "size": 30, "fig": True}])]}])
+                                labels=[{"i": 0, "text": "$111.50 first trade", "t": T("B12.04+0.4"), "dy": -24, "size": 30, "anchor": "start"}, {"i": 2, "text": "$73.85", "t": T("L12.04.01+4.0"), "dy": 50, "fig": True},
+                                        {"i": 5, "text": "record above $120 · early Dec", "t": T("L12.04.02+2.0"), "dx": -60, "dy": -6, "size": 28, "fig": True, "anchor": "end"}])]}])
 desk("B12.04", "B12.04", [paper("doc", "L12.04.03", 1500, 860, w=620, h=300, title="Gary Gensler, CNN", rows=1, quote="It's already a bubble", source="former SEC chair", qt="L12.04.03+3.0", qfont=34, rot=3),
                           paper("note", "L12.04.04", 520, 860, w=760, h=330, font=38, rot=-2, lines=[{"text": "prospectus, risk factors:"}, {"text": "small drops in performance"}, {"text": "→ customers could switch"}]),
                           paper("note", "L12.04.05", 960, 200, w=1300, h=160, font=52, lines=[{"text": "how $81 billion? why so fast? who?", "fig": "$81 billion"}])], file=True, lampCone={"x": 960, "y": 520}, start=E123)
@@ -228,7 +228,7 @@ ins("B13.01", "L13.01.02+3.0", "B13.01:end", [960, 300, 1.2], [960, 280, 1.26], 
 
 # B13.02 why so fast (F021, F128)
 desk("B13.02", "B13.02", [paper("chart", "B13.02+0.2", 960, 440, w=1300, h=640, title="quarterly revenue (prospectus)", pts=[[0.05, 0.0], [0.95, 0.95]], tDraw0="L13.02.01+2.0", tDraw1="L13.02.02+2.0",
-                                labels=[{"i": 0, "text": "$0 · early 2023", "t": T("L13.02.01+2.0"), "dy": -30, "fig": True}, {"i": 1, "text": "$17.0 billion · Q3 2026", "t": T("L13.02.02+1.6"), "dy": 50, "fig": True}]),
+                                labels=[{"i": 0, "text": "$0 · early 2023", "t": T("L13.02.01+2.0"), "dy": -30, "fig": True}, {"i": 1, "text": "$17.0 billion · Q3 2026", "t": T("L13.02.02+1.6"), "dy": -28, "fig": True, "anchor": "end"}]),
                           paper("note", "L13.02.03", 960, 900, w=1300, h=160, font=40, rot=-1, lines=[{"text": "JetBrains survey: Claude Code in many developers' working day"}])], file=True, lampCone={"x": 960, "y": 520})
 ins("B13.02", "B13.02", "L13.02.02", [960, 460, 1.0], [800, 520, 1.12], "why so fast: zero in early 2023")
 ins("B13.02", "L13.02.02", "L13.02.03", [1300, 330, 1.25], [1320, 320, 1.3], "$17.0 billion in a single quarter")
@@ -240,7 +240,8 @@ scene("B13.03", "park", block="B13.03", recon=True, day=True, captions=["Dario A
       cast=[actor("CH20", "adult 2016–2026", 640, 0.2, [], silent=True, seated=True, seat=118), actor("CH21", "2020–2021", 1160, -0.2, [], silent=True, seated=True, seat=118),
             actor("CH30a", "CH30 co-founder A", 380, 0.4, [], cast="CH30", silent=True, seated=True, seat=118), actor("CH30b", "CH30 co-founder B", 900, 0.1, [], cast="CH30", silent=True, seated=True, seat=118),
             actor("CH30c", "CH30 co-founder C", 1420, -0.3, [], cast="CH30", silent=True, seated=True, seat=118),
-            actor("CH30d", "CH30 co-founder D", 1680, -0.4, [], cast="CH30", silent=True, seated=True, seat=118)])
+            actor("CH30d", "CH30 co-founder D", 1680, -0.4, [], cast="CH30", silent=True, seated=True, seat=118),
+            actor("CH30e", "CH30 co-founder E", 185, 0.5, [], cast="CH30", silent=True, seated=True, seat=118)])  # N0187: seven in the circle, no empty chair
 scene("B13.03t", "park", block="B13.03", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],
       cast=[actor("CH20", "adult 2016–2026", 640, 0.2, [], silent=True, seated=True, seat=118), actor("CH21", "2020–2021", 1160, -0.2, [], silent=True, seated=True, seat=118)])
 scene("B13.03e", "engdesk", block="B13.03", recon=True, day=True, captions=["Boris Cherny"],

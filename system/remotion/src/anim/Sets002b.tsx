@@ -283,7 +283,7 @@ const PaperBody: React.FC<{p: Paper; t: number; f: number; w: number; h: number}
           {p.quote && (
             <g opacity={ease((t - (p.qt ?? p.t0)) / 0.5)}>
               <foreignObject x={30} y={h - 200} width={w - 60} height={190}>
-                <div style={{fontFamily: 'Shantell Sans', fontSize: p.qfont ?? 28, lineHeight: 1.2, color: INK}}>“{p.quote}”<div style={{fontSize: 20, opacity: 0.7, marginTop: 6}}>{p.source}</div></div>
+                <div style={{fontFamily: 'Shantell Sans', fontSize: p.qfont ?? 28, lineHeight: 1.2, color: INK}}>{p.plain ? p.quote : `“${p.quote}”`}<div style={{fontSize: 20, opacity: 0.7, marginTop: 6}}>{p.source}</div></div>
               </foreignObject>
             </g>
           )}
@@ -303,7 +303,7 @@ const PaperBody: React.FC<{p: Paper; t: number; f: number; w: number; h: number}
           <path d={`M 40 ${h - 50} L ${w - 40} ${h - 50}`} stroke={INK} strokeWidth={3} />
           {p.ref !== undefined && <g><path d={`M 40 ${Y(p.ref)} L ${w - 40} ${Y(p.ref)}`} stroke={MONEY} strokeWidth={3} strokeDasharray="10 8" /><text x={w - 40} y={Y(p.ref) - 10} textAnchor="end" fontFamily={HAND} fontSize={30} fill={MONEY}>{p.refLabel}</text></g>}
           <path d={d} stroke={p.colour ?? MONEY} strokeWidth={7} fill="none" strokeLinejoin="round" />
-          {(p.labels ?? []).map((l: any, i: number) => t > l.t ? <text key={i} x={X(pts[l.i][0])} y={Y(pts[l.i][1]) + (l.dy ?? -18)} textAnchor="middle" fontFamily={HAND} fontSize={l.size ?? 34} fill={l.fig ? MONEY : INK} opacity={ease((t - l.t) / 0.4)}>{l.text}</text> : null)}
+          {(p.labels ?? []).map((l: any, i: number) => t > l.t ? <text key={i} x={X(pts[l.i][0]) + (l.dx ?? 0)} y={Y(pts[l.i][1]) + (l.dy ?? -18)} textAnchor={l.anchor ?? 'middle'} fontFamily={HAND} fontSize={l.size ?? 34} fill={l.fig ? MONEY : INK} opacity={ease((t - l.t) / 0.4)}>{l.text}</text> : null)}
           {p.title && <text x={40} y={44} fontFamily={HAND} fontSize={34} fill={INK}>{p.title}</text>}
         </g>
       );

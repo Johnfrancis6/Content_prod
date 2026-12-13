@@ -104,7 +104,7 @@ fshot("SH02.03.01", "B02.03", T("B02.03") + 0.35, "L02.03.01:math", "wide", ["CH
 fshot("SH02.03.02", "B02.03", "L02.03.01:math", "B02.03:end", "close-up", ["CH40"], move="push-in", why="the teacher sees what he wrote: hold on the reaction")
 
 # B02.04 the teenager's desk, the boom outside; file cards Caltech then Stanford
-scene("B02.04", "teendesk", block="B02.04",
+scene("B02.04", "teendesk", block="B02.04", captions=["Dario Amodei"],  # N0184
       cast=[actor("CH20", "teen 1990s", 960, -0.2, [A("look-down", "B02.04", d=400), A("chin", "L02.04.01:barely", d=90), A("look-down", "L02.04.02", d=300)], silent=True)],
       items=[{"kind": "filecards", "cards": [{"text": "Caltech", "t0": T("L02.04.02:Caltech") - 0.3, "t1": T("L02.04.02:Stanford") - 0.2},
                                              {"text": "Stanford, physics", "t0": T("L02.04.02:Stanford") - 0.2, "t1": T("L02.04.03")},
@@ -159,7 +159,7 @@ fshot("SH04.02.03", "B04.02", "L04.02.03", "L04.02.04", "wide", ["CH20"], move="
 fshot("SH04.02.04", "B04.02", "L04.02.04", T("B04.02:end") + 0.35, "close-up", ["CH20"], move="push-in", why="trustworthy people: hold on his face")
 
 # B04.03 (v15) the meeting room at night, the team round the table; the split board on the wall (F101)
-scene("B04.03", "nightroom", block="B04.03", recon=True, day=False,
+scene("B04.03", "nightroom", block="B04.03", recon=True, day=False, captions=["Dario Amodei"],  # N0184
       cast=[actor("CH20", "adult 2016–2026", 760, 0.5, [A("look-down", "L04.03.02", d=100)], silent=True),
             actor("CH31a", "CH31 desk staff", 200, 0.4, [A("nod", "L04.03.01+1.0", amount=5)], cast="CH31", silent=True),
             actor("CH31b", "CH31 floor staff", 1160, -0.4, [A("nod", "L04.03.02+1.2", amount=5)], cast="CH31", silent=True)],

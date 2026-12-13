@@ -420,6 +420,9 @@
       }
      ]
     }
+   ],
+   "captions": [
+    "Dario Amodei"
    ]
   },
   {
@@ -816,7 +819,10 @@
     }
    ],
    "recon": true,
-   "day": false
+   "day": false,
+   "captions": [
+    "Dario Amodei"
+   ]
   },
   {
    "id": "B04.04",
@@ -959,7 +965,10 @@
    "props": [],
    "items": [],
    "recon": true,
-   "day": false
+   "day": false,
+   "captions": [
+    "Dario Amodei"
+   ]
   },
   {
    "id": "B05.02",
@@ -3260,11 +3269,12 @@
        "y": 520,
        "w": 760,
        "h": 720,
-       "title": "District court · Judge Rita Lin",
+       "title": "Associated Press · on the ruling",
        "rows": 6,
        "rot": -2,
+       "plain": true,
        "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
-       "source": "Associated Press, on the N.D. Cal. ruling (F076)",
+       "source": "AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words",
        "qt": 558.687,
        "qfont": 28
       },
@@ -3307,11 +3317,12 @@
        "y": 520,
        "w": 760,
        "h": 720,
-       "title": "District court · Judge Rita Lin",
+       "title": "Associated Press · on the ruling",
        "rows": 6,
        "rot": -2,
+       "plain": true,
        "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
-       "source": "Associated Press, on the N.D. Cal. ruling (F076)",
+       "source": "AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words",
        "qt": 558.687,
        "qfont": 28
       },
@@ -3354,11 +3365,12 @@
        "y": 520,
        "w": 760,
        "h": 720,
-       "title": "District court · Judge Rita Lin",
+       "title": "Associated Press · on the ruling",
        "rows": 6,
        "rot": -2,
+       "plain": true,
        "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
-       "source": "Associated Press, on the N.D. Cal. ruling (F076)",
+       "source": "AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words",
        "qt": 558.687,
        "qfont": 28
       },
@@ -3497,7 +3509,7 @@
        "rot": 2,
        "lines": [
         {
-         "text": "raised: 980 million"
+         "text": "raised: 980 million shares"
         },
         {
          "text": "at $83 a share",
@@ -3905,7 +3917,8 @@
          "text": "$111.50 first trade",
          "t": 670.231,
          "dy": -24,
-         "size": 30
+         "size": 30,
+         "anchor": "start"
         },
         {
          "i": 2,
@@ -3916,11 +3929,13 @@
         },
         {
          "i": 5,
-         "text": "$122.18 record close",
+         "text": "record above $120 · early Dec",
          "t": 678.211,
-         "dy": -24,
-         "size": 30,
-         "fig": true
+         "dx": -60,
+         "dy": -6,
+         "size": 28,
+         "fig": true,
+         "anchor": "end"
         }
        ]
       }
@@ -4110,8 +4125,9 @@
          "i": 1,
          "text": "$17.0 billion · Q3 2026",
          "t": 718.142,
-         "dy": 50,
-         "fig": true
+         "dy": -28,
+         "fig": true,
+         "anchor": "end"
         }
        ]
       },
@@ -4219,6 +4235,19 @@
      "ground": 880,
      "scale": 0.62,
      "tw": -0.4,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30e",
+     "cast": "CH30",
+     "look": "CH30 co-founder E",
+     "x": 185,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
      "actions": [],
      "silent": true,
      "seated": true,
@@ -9361,7 +9390,7 @@
    "scene": "B11.02",
    "camera": {
     "move": "slow push-in",
-    "why": "Judge Rita Lin: a public example",
+    "why": "the AP on Judge Lin's ruling: a public example",
     "from": [
      540,
      500,
@@ -9392,7 +9421,7 @@
    "scene": "B11.02",
    "camera": {
     "move": "slow push-in",
-    "why": "Judge Rita Lin: a public example (the whole page)",
+    "why": "the AP on Judge Lin's ruling: a public example (the whole page)",
     "from": [
      960,
      540,
@@ -9423,7 +9452,7 @@
    "scene": "B11.02",
    "camera": {
     "move": "slow push-in",
-    "why": "'arrogance', her word",
+    "why": "'arrogance', her word, as the AP reports it",
     "from": [
      540,
      740,
@@ -9454,7 +9483,7 @@
    "scene": "B11.02",
    "camera": {
     "move": "slow push-in",
-    "why": "'arrogance', her word (the whole page)",
+    "why": "'arrogance', her word, as the AP reports it (the whole page)",
     "from": [
      960,
      540,
