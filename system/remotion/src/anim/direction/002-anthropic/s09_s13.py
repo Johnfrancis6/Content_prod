@@ -129,8 +129,8 @@ ins("B11.01", "L11.01.05", "L11.01.06", [960, 620, 1.3], [960, 640, 1.36], "the 
 ins("B11.01", "L11.01.06", "B11.01:end", [960, 880, 1.25], [960, 880, 1.3], "no business with Anthropic at all", scene="B11.01c")
 
 # B11.02-B11.03 two courts (F076, F077), side by side, then still
-RUL = [paper("doc", "B11.02+0.2", 540, 520, w=760, h=720, title="Associated Press · on the ruling", rows=6, rot=-2, plain=True, quote="a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government", source="AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words", qt="L11.02.02", qfont=28),
-       paper("doc", "L11.02.04", 1380, 520, w=760, h=720, title="Appeals court, D.C. · 2 to 1", rows=6, rot=2, quote="these restrictions have stopped Claude from performing tasks requested by government users", source="D.C. Circuit majority (F077)", qt="L11.02.04+1.4", qfont=28)]
+RUL = [paper("doc", "B11.02+0.2", 540, 520, w=760, h=720, title="Associated Press · on the ruling", rows=6, rot=-2, plain=True, quote="a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government", source="as reported by the Associated Press, on Judge Rita Lin's ruling (N.D. Cal.)", qt="L11.02.02", qfont=28),
+       paper("doc", "L11.02.04", 1380, 520, w=760, h=720, title="Appeals court, D.C. · 2 to 1", rows=6, rot=2, quote="these restrictions have stopped Claude from performing tasks requested by government users", source="D.C. Circuit majority", qt="L11.02.04+1.4", qfont=28)]
 desk("B11.02", "B11.02", RUL, key="grey")
 desk("B11.03", "B11.03", RUL, key="grey")
 ins("B11.02", "B11.02", "L11.02.02", [540, 540, 1.0], [540, 540, 1.04], "Anthropic went to court", size="insert")
@@ -227,8 +227,8 @@ ins("B13.01", "L13.01.02", "L13.01.02+3.0", [960, 800, 1.3], [960, 800, 1.36], "
 ins("B13.01", "L13.01.02+3.0", "B13.01:end", [960, 300, 1.2], [960, 280, 1.26], "first question: ticked")
 
 # B13.02 why so fast (F021, F128)
-desk("B13.02", "B13.02", [paper("chart", "B13.02+0.2", 960, 440, w=1300, h=640, title="quarterly revenue (prospectus)", pts=[[0.05, 0.0], [0.95, 0.95]], tDraw0="L13.02.01+2.0", tDraw1="L13.02.02+2.0",
-                                labels=[{"i": 0, "text": "$0 · early 2023", "t": T("L13.02.01+2.0"), "dy": -30, "fig": True}, {"i": 1, "text": "$17.0 billion · Q3 2026", "t": T("L13.02.02+1.6"), "dy": -28, "fig": True, "anchor": "end"}]),
+desk("B13.02", "B13.02", [paper("chart", "B13.02+0.2", 960, 440, w=1300, h=640, title="quarterly revenue (prospectus) · a sketch", pts=[[0.05, 0.0], [0.95, 0.95]], tDraw0="L13.02.01+2.0", tDraw1="L13.02.02+2.0",
+                                labels=[{"i": 0, "text": "$0 · early 2023", "t": T("L13.02.01+2.0"), "dx": 40, "dy": 44, "anchor": "start", "fig": True}, {"i": 1, "text": "$17.0 billion · Q3 2026", "t": T("L13.02.02+1.6"), "dy": -28, "fig": True, "anchor": "end"}]),
                           paper("note", "L13.02.03", 960, 900, w=1300, h=160, font=40, rot=-1, lines=[{"text": "JetBrains survey: Claude Code in many developers' working day"}])], file=True, lampCone={"x": 960, "y": 520})
 ins("B13.02", "B13.02", "L13.02.02", [960, 460, 1.0], [800, 520, 1.12], "why so fast: zero in early 2023")
 ins("B13.02", "L13.02.02", "L13.02.03", [1300, 330, 1.25], [1320, 320, 1.3], "$17.0 billion in a single quarter")
@@ -242,8 +242,12 @@ scene("B13.03", "park", block="B13.03", recon=True, day=True, captions=["Dario A
             actor("CH30c", "CH30 co-founder C", 1420, -0.3, [], cast="CH30", silent=True, seated=True, seat=118),
             actor("CH30d", "CH30 co-founder D", 1680, -0.4, [], cast="CH30", silent=True, seated=True, seat=118),
             actor("CH30e", "CH30 co-founder E", 185, 0.5, [], cast="CH30", silent=True, seated=True, seat=118)])  # N0187: seven in the circle, no empty chair
-scene("B13.03t", "park", block="B13.03", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],
-      cast=[actor("CH20", "adult 2016–2026", 640, 0.2, [], silent=True, seated=True, seat=118), actor("CH21", "2020–2021", 1160, -0.2, [], silent=True, seated=True, seat=118)])
+scene("B13.03t", "park", block="B13.03", recon=True, day=True, captions=["Dario Amodei", "Daniela Amodei"],  # N0187: the five others stay in the close-up, no empty chair
+      cast=[actor("CH20", "adult 2016–2026", 640, 0.2, [], silent=True, seated=True, seat=118), actor("CH21", "2020–2021", 1160, -0.2, [], silent=True, seated=True, seat=118),
+            actor("CH30a", "CH30 co-founder A", 380, 0.4, [], cast="CH30", silent=True, seated=True, seat=118), actor("CH30b", "CH30 co-founder B", 900, 0.1, [], cast="CH30", silent=True, seated=True, seat=118),
+            actor("CH30c", "CH30 co-founder C", 1420, -0.3, [], cast="CH30", silent=True, seated=True, seat=118),
+            actor("CH30d", "CH30 co-founder D", 1680, -0.4, [], cast="CH30", silent=True, seated=True, seat=118),
+            actor("CH30e", "CH30 co-founder E", 185, 0.5, [], cast="CH30", silent=True, seated=True, seat=118)])
 scene("B13.03e", "engdesk", block="B13.03", recon=True, day=True, captions=["Boris Cherny"],
       cast=[actor("CH22", "2024–2025", 760, 0.3, [A("look-down", "L13.03.02", d=90)], silent=True, seated=True, seat=118)])
 desk("B13.03b", "B13.03", [paper("note", "L13.03.02+1.9", 960, 520, w=1400, h=400, font=46, lines=[{"text": "founders' share: 50.1 % of the general vote"}, {"text": "a trust elects most of the board", "t": T("L13.03.02+2.5")}])], file=True)

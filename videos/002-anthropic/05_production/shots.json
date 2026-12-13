@@ -3274,7 +3274,7 @@
        "rot": -2,
        "plain": true,
        "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
-       "source": "AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words",
+       "source": "as reported by the Associated Press, on Judge Rita Lin's ruling (N.D. Cal.)",
        "qt": 558.687,
        "qfont": 28
       },
@@ -3289,7 +3289,7 @@
        "rows": 6,
        "rot": 2,
        "quote": "these restrictions have stopped Claude from performing tasks requested by government users",
-       "source": "D.C. Circuit majority (F077)",
+       "source": "D.C. Circuit majority",
        "qt": 572.819,
        "qfont": 28
       }
@@ -3322,7 +3322,7 @@
        "rot": -2,
        "plain": true,
        "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
-       "source": "AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words",
+       "source": "as reported by the Associated Press, on Judge Rita Lin's ruling (N.D. Cal.)",
        "qt": 558.687,
        "qfont": 28
       },
@@ -3337,7 +3337,7 @@
        "rows": 6,
        "rot": 2,
        "quote": "these restrictions have stopped Claude from performing tasks requested by government users",
-       "source": "D.C. Circuit majority (F077)",
+       "source": "D.C. Circuit majority",
        "qt": 572.819,
        "qfont": 28
       }
@@ -3370,7 +3370,7 @@
        "rot": -2,
        "plain": true,
        "quote": "a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government",
-       "source": "AP report on Judge Rita Lin's ruling, N.D. Cal. (F076) · not her words",
+       "source": "as reported by the Associated Press, on Judge Rita Lin's ruling (N.D. Cal.)",
        "qt": 558.687,
        "qfont": 28
       },
@@ -3385,7 +3385,7 @@
        "rows": 6,
        "rot": 2,
        "quote": "these restrictions have stopped Claude from performing tasks requested by government users",
-       "source": "D.C. Circuit majority (F077)",
+       "source": "D.C. Circuit majority",
        "qt": 572.819,
        "qfont": 28
       },
@@ -4100,7 +4100,7 @@
        "y": 440,
        "w": 1300,
        "h": 640,
-       "title": "quarterly revenue (prospectus)",
+       "title": "quarterly revenue (prospectus) · a sketch",
        "pts": [
         [
          0.05,
@@ -4118,7 +4118,9 @@
          "i": 0,
          "text": "$0 · early 2023",
          "t": 712.581,
-         "dy": -30,
+         "dx": 40,
+         "dy": 44,
+         "anchor": "start",
          "fig": true
         },
         {
@@ -4291,6 +4293,71 @@
      "ground": 880,
      "scale": 0.62,
      "tw": -0.2,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30a",
+     "cast": "CH30",
+     "look": "CH30 co-founder A",
+     "x": 380,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.4,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30b",
+     "cast": "CH30",
+     "look": "CH30 co-founder B",
+     "x": 900,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.1,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30c",
+     "cast": "CH30",
+     "look": "CH30 co-founder C",
+     "x": 1420,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.3,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30d",
+     "cast": "CH30",
+     "look": "CH30 co-founder D",
+     "x": 1680,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": -0.4,
+     "actions": [],
+     "silent": true,
+     "seated": true,
+     "seat": 118
+    },
+    {
+     "id": "CH30e",
+     "cast": "CH30",
+     "look": "CH30 co-founder E",
+     "x": 185,
+     "ground": 880,
+     "scale": 0.62,
+     "tw": 0.5,
      "actions": [],
      "silent": true,
      "seated": true,
