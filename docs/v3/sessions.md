@@ -1,7 +1,7 @@
 # Session rules v3 (D-90)
 
 ## Start
-1. `bash docs/v3/setup.sh` (or the environment's setup script did it). Then `git pull --rebase`, `system/bin/wd-ci` green.
+1. `bash docs/v3/setup.sh`. Then `git pull --rebase`, `system/bin/wd-ci` green.
 2. Read: CLAUDE.md, `docs/v3/overview.md`, this file, your block card, `videos/<id>/HANDOVER.md`. Nothing else in full: search the bible, DECISIONS and formats only for what a step needs.
 3. Check the previous validation in `validations.json` (block B needs V1, C needs V2 + Franco's scenes, D needs V3). Missing: tell Franco which one, stop.
 
@@ -26,4 +26,4 @@ Only one session works on a video at a time. Before starting, `list_sessions`: i
 - At V4 the session writes the count in `validations.json` (`sessions`, `false_starts`) from `list_sessions`.
 
 ## Environment
-Setup: `docs/v3/setup.sh` (jsonschema, Remotion `npm ci`, rclone v1.76.0; ≈ 11 s measured 2026-12-13), proposed as the environment's setup script. Heavy tools (voice models, torch) install only in the block that needs them.
+Setup: `docs/v3/setup.sh` (jsonschema, Remotion `npm ci`, rclone v1.76.0; ≈ 11 s measured 2026-12-13), run as the first step of every session (D-91: not in the shared Default environment). Heavy tools (voice models, torch) install only in the block that needs them.
