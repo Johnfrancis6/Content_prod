@@ -2153,5 +2153,20 @@
   "resolution": "Recorded in validations.json (G2 approved, score 4); state.json locks.audio = 15, stage block_D_ready.",
   "evidence": "validations.json G2 2026-12-13; state.json.",
   "closed_by": "A4"
+ },
+ {
+  "id": "N0180",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A3",
+  "target": "B12.03 (animation test)",
+  "severity": "minor",
+  "problem": "Franco (2026-12-13, chat): 'oui lance le test avec les trois versions' (his words), answering the proposal: B12.03 in three versions, V1 current animatic, V2 generated backgrounds + our characters, V3 pure motion design.",
+  "effect": "A side test, not part of the picture lock. V2 is an exception to bible §9.1 (no image generator) for this test only; each background is described to Franco and OK'd before generation (D-84 Q7).",
+  "suspected_cause": "Franco finds the animations and the script flat; test of directions before the next videos.",
+  "status": "closed",
+  "resolution": "V1 and V3 rendered; V2 backgrounds described, waiting for Franco's OK",
+  "closed_by": "A3",
+  "evidence": "system/remotion/src/videos/002/LossTest.tsx"
  }
 ]
