@@ -11,7 +11,7 @@
 - `views/V3_review_fr.md`: what to watch, changes since V2, open notes.
 
 **Steps**
-1. **Session 1 — script**: adapt the scenes; real people may speak invented lines (overview rule 3). Then, as subagents: fact-check of the full text (every figure, name, date, quote, and the planned on-screen text: E1, E2, E3); **Braintrust once** (story, clarity, pace; notes to `notes.json`). Apply or refuse each note with a reason. Length check (E4).
+1. **Session 1 — script**: adapt the scenes; Franco's first scene is the hook (keep its intent; list every change); real people may speak invented lines (overview rule 3). Then, as subagents: fact-check of the full text (every figure, name, date, quote, and the planned on-screen text: E1, E2, E3); **Braintrust once** (story, clarity, pace; notes to `notes.json`). Apply or refuse each note with a reason. Length check (E4).
 2. **Session 2 — voice**: generate the voice from the script; Whisper check (E6); regenerate failing lines.
 3. **Sessions 3–4 — animatic**: direct on the real voice timing; `check_reel` (E7); render at full length.
 4. Write the review pack in French.

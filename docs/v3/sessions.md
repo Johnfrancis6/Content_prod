@@ -19,7 +19,7 @@ Only one session works on a video at a time. Before starting, `list_sessions`: i
 3. If the next step does not wait for Franco, open the next session yourself (`create_session`, same repo and branch, title `NNN-slug · X n`). If it waits for Franco, stop and ask him.
 4. Tell Franco in French, in 3 lines: done, changed, next session.
 
-## How sessions are counted (target ≤ 12 per video)
+## How sessions are counted (target ≤ 12 per video; A 1–2 · B 1 · C 4 · D 4 · reserve 1; D-91)
 - **Counts**: every cloud session created for the video (title starts with `NNN`) or that commits under `videos/NNN-slug/`, from block A's first session to publication.
 - **Does not count**: subagents inside a session; channel sessions (characters, animation, sound base); system sessions.
 - **False start**: a session under 5 minutes with no commit; listed apart, not counted, but its cause is noted.

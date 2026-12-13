@@ -19,12 +19,12 @@ Franco: subject + angle (5 lines)
 [D] Picture ──► sound plan (Franco accepts/refuses) ──► mix ──► packaging
       ◆ V4  Franco validates final cut + packaging ──► publish
 ```
-Franco is asked at **V1–V4** and at the stops named in a block card. Everything else uses the cards' defaults.
+The **hook is Franco's first scene**: the agent adapts it and says what it changed (D-91). Franco is asked at **V1–V4** and at the stops named in a block card. Everything else uses the cards' defaults.
 
 ## Rules (each written once, here)
 1. **Language**: French for everything Franco reads or writes (story file, summaries, questions, review packs); English for the video and system files.
 2. **Facts**: every figure, date and quote in the video traces to `facts.json`; the fact-checker never reads the researcher's reasoning.
-3. **Real people** may speak invented lines (like Crayon Capital), never an invented fact or accusation; such a scene carries the "Illustration" flag (safeguards to confirm with Franco).
+3. **Real people** may speak invented lines freely, like Crayon Capital (D-90, D-91: no extra safeguard). The facts the video states as facts still follow rule 2.
 4. **Images**: sharp and bright unless a scene needs dark. Generators allowed: describe first; backgrounds and simple supports by API; for a key image give Franco the prompt, the folder and the file name. If the API fails, ask Franco.
 5. **Franco's picks for one video** go to `videos/<id>/notes.json` (`stage: "franco_pick"`); system rules go to `docs/DECISIONS.md`.
 6. **Files**: text and code in Git; heavy files on Drive (rclone, `RCLONE_CONFIG_WDDRIVE_*`, never print values), linked by `media.json`.
