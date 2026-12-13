@@ -10,3 +10,7 @@
 
 Also listed on Cloudflare (not tested): `flux-2-klein-4b`, `@cf/leonardo/phoenix-1.0`, `@cf/leonardo/lucid-origin`.
 Price per call: not returned by the Cloudflare models API (unverified). Licences: BFL terms (https://bfl.ai/legal/terms-of-service), to record in `channel/licences.json` when images are kept.
+
+## 2026-12-13 evening: Franco's sticker as reference
+- Six flux-2-dev calls with the sticker as reference: all refused, `4006` "daily free allocation of 10,000 neurons" used up (the day's earlier tests used it). The allocation resets at 00:00 UTC (Cloudflare's own message; reset time not yet checked here).
+- Meanwhile: six variants **drawn in code** (SVG, same grammar: round head, thick outline, flat fills, stick limbs, mitten hands): `explore/sticker_variants_code_v1.html`, rendered with Chromium.
