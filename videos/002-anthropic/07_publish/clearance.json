@@ -1,0 +1,99 @@
+{
+ "video": "002-anthropic",
+ "items": [
+  {
+   "check": "Allegations are attributed",
+   "status": "pass",
+   "evidence": [
+    "19 script lines cite an allegation, a dispute or a contested fact; 11 carry an attribution or a quote in the line (computed), 8 are attributed by their context (read by hand, system/publish/review_<video>.json)",
+    "A2/A3 fact-check pass, stage 02 (K2, K3)"
+   ]
+  },
+  {
+   "check": "No realistic likeness or caricature of a real person, thumbnail included",
+   "status": "warn",
+   "evidence": [
+    "video: Dario Amodei (CH20), Daniela Amodei (CH21), Boris Cherny (CH22) drawn in the cast line, light resemblance only, name cards (D-48, D-50); they speak only their own documented words, card 'Reconstruction — from <source>'; early clearance N0165-N0169 closed"
+   ],
+   "note": "thumbnail not built yet (07_publish/thumbnails/thumb_T2.png); options described only (D-84 Q7): re-run clearance after Franco's OK and the build"
+  },
+  {
+   "check": "Logos are used for identification only",
+   "status": "pass",
+   "evidence": [
+    "video: 0 logo layers in shots.json (drawn in code only, D-55)",
+    "video: ANT ticker and company names hand-lettered by code (D-55), no logo file; thumbnail options: names set by code, no logo file"
+   ]
+  },
+  {
+   "check": "Primary documents are preferred over press screenshots",
+   "status": "pass",
+   "evidence": [
+    "0 document shots, all primary sources: "
+   ]
+  },
+  {
+   "check": "Every third-party asset is in the register",
+   "status": "warn",
+   "note": "27 music/sound/font/model/image entries registered and ok; the 5 ElevenLabs voice samples (LIC-EL-0002..LIC-EL-0013) stay \"to_check\": commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05); cloning them in Qwen is the grey zone Franco accepted (D-18, LIC-EL-0001). Franco: confirm on your ElevenLabs plan page before upload.",
+   "evidence": [
+    "27 assets checked against channel/licences.json"
+   ]
+  },
+  {
+   "check": "No financial advice and no expert persona",
+   "status": "pass",
+   "evidence": [
+    "0 forbidden phrases (bible §3 list + 2) in script, titles and description (computed)",
+    "description says \"Not financial advice.\""
+   ]
+  },
+  {
+   "check": "Every on-screen fact matches facts.json",
+   "status": "pass",
+   "evidence": [
+    "8 fact ids on screen, all in facts.json (computed); PI1 100 % at stage 08 (picture_guide.md)",
+    "contested facts on screen use their agreed wording: none"
+   ]
+  },
+  {
+   "check": "Legal / early clearance notes closed (ex T4r)",
+   "status": "pass",
+   "evidence": [
+    "8 notes (N0165..N0172) closed with proof"
+   ]
+  },
+  {
+   "check": "Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)",
+   "status": "pass",
+   "evidence": [
+    "measured -14.3 LUFS, -2.3 dBTP (06_sound/mix.json)"
+   ]
+  },
+  {
+   "check": "Package fits YouTube limits (title <= 100, description <= 5000 without < >, chapters from 0:00, >= 3, >= 10 s)",
+   "status": "pass",
+   "evidence": [
+    "description 4960 characters",
+    "13 chapters, first at 0.0",
+    "subtitles.srt: PU3 100 % (system/publish/subtitles.py --check)"
+   ]
+  },
+  {
+   "check": "Title form (D-84 Q6: contrast/bet title from the promise, no \"X explained\", duration right if stated)",
+   "status": "pass",
+   "evidence": [
+    "They Left OpenAI. Their IPO Sold $81 Billion.",
+    "From Park Chairs to an $81 Billion IPO",
+    "A Physicist Turned Biologist Left OpenAI. Then an $81 Billion IPO."
+   ]
+  },
+  {
+   "check": "AI disclosure as Franco decided (bible §10; D-84 Q15: unticked)",
+   "status": "pass",
+   "evidence": [
+    "altered_or_synthetic = False: Franco's decision (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic animation; voices are synthetic and none imitates a real person (D-48: real people speak only their own documented words, flagged on screen); method and synthetic voices stated in the description. No photorealistic generated content in this video."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "video": "002-anthropic",
+ "by": "A5, block E session 1, 2026-12-13 (read by hand in script.md v15)",
+ "note": "Lines that cite a contested fact or one party's own account without an attribution word in the line itself; each is attributed by its context.",
+ "lines": {
+  "Revenue until then: zero": "F021: the company's figures from its SEC prospectus; the revenue counter is credited by 'By the prospectus's count' in S13 (L13) and the description cites SRC01",
+  "In February 2025, Anthropic opened Claude Code": "F037/F038: dated product launches from Anthropic's own releases, not allegations",
+  "Weeks later, the government moved against Anthropic": "F074: the government's own public action, named in the next lines (the President, the Secretary of War)",
+  "Its technology should not be used for mass domestic surveillance": "F074: previous line 'By the prospectus's account, Anthropic had drawn two lines in public'",
+  "In February 2026, the President directed federal agencies": "F074: the President's directive, a public act, named",
+  "But an appeals court in Washington": "F077/F082: the court's own ruling, named (D.C. Circuit, 2 to 1)",
+  "By early December, it was setting records above $120": "F136 contested: the agreed wording 'a record above $120 in early December' is used (sources differ on the close); no exact close figure said",
+  "In a single quarter of 2026, it reached $17.0 billion": "F021: previous line 'By the prospectus's count, revenue was zero in early 2023'"
+ },
+ "assets": [
+  "LIC-FONT-0001",
+  "LIC-FONT-0002",
+  "LIC-FONT-0003",
+  "LIC-FONT-0004",
+  "LIC-QWEN-0001",
+  "LIC-REM-0001"
+ ],
+ "real_people": {
+  "video": [
+   "video: Dario Amodei (CH20), Daniela Amodei (CH21), Boris Cherny (CH22) drawn in the cast line, light resemblance only, name cards (D-48, D-50); they speak only their own documented words, card 'Reconstruction — from <source>'; early clearance N0165-N0169 closed"
+  ]
+ },
+ "logos": [
+  "video: ANT ticker and company names hand-lettered by code (D-55), no logo file; thumbnail options: names set by code, no logo file"
+ ]
+}

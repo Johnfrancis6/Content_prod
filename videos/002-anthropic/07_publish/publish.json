@@ -1,0 +1,103 @@
+{
+ "video": "002-anthropic",
+ "promise": "A physicist turned biologist left OpenAI with a small group in December 2020; almost six years later, their company's IPO sold $81 billion [F091] [F102] [F105] [F003].",
+ "titles": [
+  "They Left OpenAI. Their IPO Sold $81 Billion.",
+  "From Park Chairs to an $81 Billion IPO",
+  "A Physicist Turned Biologist Left OpenAI. Then an $81 Billion IPO."
+ ],
+ "thumbnail": {
+  "file": "07_publish/thumbnails/thumb_T2.png",
+  "text": "pending: Franco picks at G4; options T1-T3 described only, nothing generated (D-84 Q7)"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "conflict": "how small it started vs how big it sold: a park lunch of folding chairs against the $81 billion IPO [F106] [F003]",
+   "image": "split frame, Print paper look of the video: left, a small circle of empty chairs the early team brought themselves on park grass, drawn small; right, the same kind of chair dwarfed under a huge hand-stamped amount '$81B' on a paper print; the dime spinning on the seam between the two halves",
+   "emotion": "the investor on the line (CH03, fictional) at the right edge, looking up at the stamp, eyebrows raised, half-smiling: disbelief",
+   "text": "FROM PARK CHAIRS",
+   "status": "described"
+  },
+  {
+   "id": "T2",
+   "conflict": "the celebration already frozen into the past: the IPO-day cheer printed and gone grey, the name pointed out in colour [F009] [F001]",
+   "image": "the hook's own frame: the tilted grey photo print of the cheering Nasdaq floor (drawn extras, no real person, card 'Illustration'), the hand-lettered ticker ANT and '$111.50' on the board, a bright amber callout arrow pointing at the name 'Anthropic' on the board, as in the cut; soft shadow on a dark table",
+   "emotion": "one floor trader (CH31, generic extra) in the front of the print, arms up, mouth open: euphoria, caught a split second before the freeze",
+   "text": "THIS IS ANTHROPIC",
+   "status": "described"
+  },
+  {
+   "id": "T3",
+   "conflict": "the walk-out as the bet: a small group leaves a big lab with boxes, the price board waiting far ahead [F102] [F003]",
+   "image": "a corridor drawn in the video's line: a door with a plain hand-lettered sign 'OPENAI' (text by code, no logo file), a small group of figures walking out, seen from behind; at the far end, a glowing board with '$81B'",
+   "emotion": "Dario Amodei (CH20) exactly as drawn in the video, turned three-quarters back toward the door, calm and set jaw: resolve; no caricature (bible §9.2), needs Franco's OK to show a real person on a thumbnail (plan note)",
+   "text": "THEY WALKED OUT",
+   "status": "described"
+  }
+ ],
+ "description": "On 19 November 2026, Anthropic's shares began trading on Nasdaq. Its IPO sold $81.3 billion of stock, which Al Jazeera reported as the largest IPO in US history. At the end of 2020, a physicist turned biologist had left OpenAI with a small group. So how did they raise $81 billion, and who is behind it?\n\nWe follow it from the company's SEC filings and releases, court rulings and the people's own words. Where only Anthropic tells it, we say so. This story stops on 8 December 2026.\n\nChapters\n0:00 This is Anthropic\n0:24 A science kid in San Francisco\n1:04 The cure that came a few years late\n1:44 Inside OpenAI\n2:34 They walk out\n3:52 Rules written down\n4:57 Three sizes\n5:36 Hands on the computer\n6:04 The side project\n7:24 The money follows\n8:42 No to the Pentagon\n9:57 The bell, the loss and the bubble\n11:37 The answer, and the bill\n\nHow this video is made: research from the sources below, a script checked fact by fact, human validation at every stage. Voices are synthetic; none imitates a real person. Real people speak only their own documented words, flagged on screen. Scenes marked \"Reconstruction\" or \"Illustration\" are drawn scenes, not footage. Not financial advice.\n\nSources (accessed December 2026)\n1. Anthropic prospectus, 424B4 (SEC): https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm\n2. Anthropic 8-K, IPO closing (SEC): https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm\n3. Anthropic, IPO closing release: https://www.anthropic.com/news/ipo-close\n4. Anthropic, S-1 filing release: https://www.anthropic.com/news/s1-sec\n5. Al Jazeera, IPO day: https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo\n6. Fortune, why Amodei quit OpenAI: https://fortune.com/2023/09/26/anthropic-ceo-interview-quit-open-ai-amazon-investment\n7. Anthropic, Claude 3.7 Sonnet and Claude Code: https://www.anthropic.com/news/claude-3-7-sonnet\n8. Anthropic, Series F: https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation\n9. Anthropic, Series G: https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation\n10. AP via PBS, district court ruling: https://www.pbs.org/newshour/politics/judge-says-pentagons-measures-against-anthropic-were-illegal-and-baseless\n11. Anthropic, Series H: https://www.anthropic.com/news/series-h\n12. Courthouse News, D.C. Circuit ruling: https://courthousenews.com/dc-circuit-finds-pentagon-justified-in-labeling-anthropic-supply-chain-risk/\n13. CNBC, FTX stake sale: https://www.nbcsandiego.com/news/business/money-report/ftx-estate-selling-majority-stake-in-ai-startup-anthropic-for-884-million-with-bulk-going-to-uae/3470880/\n14. Big Technology, The Making of Dario Amodei: https://www.bigtechnology.com/p/the-making-of-dario-amodei\n15. OpenAI, organizational update (Dec 2020): https://openai.com/index/organizational-update/\n16. Constitutional AI paper (arXiv): https://arxiv.org/abs/2212.08073\n17. Anthropic, Claude 3 family: https://www.anthropic.com/news/claude-3-family\n18. Anthropic, computer use: https://www.anthropic.com/news/3-5-models-and-computer-use\n19. Anthropic, Introducing Claude: https://www.anthropic.com/news/introducing-claude\n20. Crypto Briefing, record high: https://cryptobriefing.com/anthropic-shares-record-high-after-ipo-slump/\n21. The Motley Fool, up 40% since IPO: https://www.fool.com/investing/2026/12/08/anthropic-stock-up-40-since-ipo-what-happens-next/\n22. The Pragmatic Engineer, Boris Cherny: https://newsletter.pragmaticengineer.com/p/building-claude-code-with-boris-cherny\n23. WSJ via To Vima, the decadelong feud: https://www.tovima.com/wsj/the-decadelong-feud-shaping-the-future-of-ai/\n24. Latent Space, Claude Code podcast: https://www.latent.space/p/claude-code\n25. JetBrains Research, coding agents 2026: https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/\n26. Futurism, AI bubble: https://futurism.com/future-society/economists-hyperventilating-ai-bubble\n27. Yahoo News, supply chain risk: https://www.yahoo.com/news/articles/hegseth-declares-anthropic-supply-chain-000300350.html\n28. BankInfoSecurity, appeal: https://www.bankinfosecurity.com/anthropic-seeks-full-appeals-court-review-pentagon-ban-a-33105\n29. ABC News, software stocks: https://www.goodmorningamerica.com/news/story/new-ai-tool-hammered-software-stocks-week-129845251\n30. Investor.gov, investing in an IPO: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17\n31. SEC, common startup securities: https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/common-startup-securities\n32. US Courts, glossary: https://www.uscourts.gov/glossary\n33. Y Combinator, SAFE guide: https://bookface-static.ycombinator.com/assets/ycdc/SAFE%20User%20Guide-a47c6588327d73aa2799e61ed7c2cae9f1a0ee9acfa9c43b62039dc06e715832.pdf",
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "This is Anthropic"
+  },
+  {
+   "t": 24.254,
+   "title": "A science kid in San Francisco"
+  },
+  {
+   "t": 64.029,
+   "title": "The cure that came a few years late"
+  },
+  {
+   "t": 104.234,
+   "title": "Inside OpenAI"
+  },
+  {
+   "t": 154.884,
+   "title": "They walk out"
+  },
+  {
+   "t": 232.709,
+   "title": "Rules written down"
+  },
+  {
+   "t": 297.849,
+   "title": "Three sizes"
+  },
+  {
+   "t": 336.35,
+   "title": "Hands on the computer"
+  },
+  {
+   "t": 364.768,
+   "title": "The side project"
+  },
+  {
+   "t": 444.954,
+   "title": "The money follows"
+  },
+  {
+   "t": 522.148,
+   "title": "No to the Pentagon"
+  },
+  {
+   "t": 597.686,
+   "title": "The bell, the loss and the bubble"
+  },
+  {
+   "t": 697.427,
+   "title": "The answer, and the bill"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic animation; voices are synthetic and none imitates a real person (D-48: real people speak only their own documented words, flagged on screen); method and synthetic voices stated in the description. No photorealistic generated content in this video."
+ },
+ "test_compare": {
+  "available": null,
+  "checked": "2026-12-13"
+ }
+}

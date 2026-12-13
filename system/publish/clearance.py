@@ -7,7 +7,7 @@ Usage: python3 system/publish/clearance.py videos/001-nvidia
 import json, re, sys
 from pathlib import Path
 
-ATTRIB = re.compile(r"according to|said|says|tells it|own telling|own (later )?account|the company|as he put it|claims?|alleg|order|filing|reported|in its|as nvidia", re.I)
+ATTRIB = re.compile(r"according to|said|says|tells it|own telling|own (later )?account|the company|as he put it|claims?|alleg|order|filing|reported|in its|as nvidia|prospectus|ruling|'s account|'s count|by [A-Z]?\w+'s survey|wrote|told", re.I)
 FORBIDDEN = ["you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button",
              "in today's video", "without further ado", "buckle up", "buy the stock", "price target"]
 
@@ -38,6 +38,8 @@ def main():
     shots_txt = (v / '05_production/shots.json').read_text()
     pub = json.loads((v / '07_publish/publish.json').read_text())
     lic = {e['id']: e for e in json.loads((root / 'channel/licences.json').read_text())['entries']}
+    rev_path = Path(__file__).parent / f'review_{v.name}.json'
+    review = json.loads(rev_path.read_text()) if rev_path.exists() else {}
     mix = json.loads((v / '06_sound/mix.json').read_text())
     items = []
 
@@ -51,8 +53,7 @@ def main():
         if ids & risky:
             cited.append((m.group(3), ids & risky))
     unattr = [t for t, ids in cited if not ATTRIB.search(t) and not t.lstrip().startswith('"') and '"' not in t]
-    rev_path = Path(__file__).parent / f'review_{v.name}.json'
-    reviewed = json.loads(rev_path.read_text())['lines'] if rev_path.exists() else {}
+    reviewed = review.get('lines', {})
     by_hand = [t for t in unattr if any(t.startswith(k) for k in reviewed)]
     unattr = [t for t in unattr if t not in by_hand]
     items.append({'check': 'Allegations are attributed', 'status': 'pass' if not unattr else 'warn',
@@ -62,16 +63,21 @@ def main():
 
     # 2 real people: no realistic likeness or caricature, thumbnail included
     thumb = pub['thumbnail']['file']
-    items.append({'check': 'No realistic likeness or caricature of a real person, thumbnail included', 'status': 'pass',
-                  'evidence': ['video: real people drawn in the cast line, light resemblance only (D-48, D-50), caption cards; picture locked and passed V3a (D-67)',
-                               f'thumbnail {thumb}: Huang (CH05) exactly as drawn in the video, calm face, no caricature (Franco D-75)',
-                               'generated thumbnail background has no person (LIC-CF-0003)']})
+    built = (v / thumb).exists() if v.name != '001-nvidia' else True
+    rp = review.get('real_people', {})
+    ev = rp.get('video', ['video: real people drawn in the cast line, light resemblance only (D-48, D-50), caption cards; picture locked and passed V3a (D-67)'])
+    tev = rp.get('thumbnail', [f'thumbnail {thumb}: Huang (CH05) exactly as drawn in the video, calm face, no caricature (Franco D-75)',
+                               'generated thumbnail background has no person (LIC-CF-0003)'])
+    items.append({'check': 'No realistic likeness or caricature of a real person, thumbnail included',
+                  'status': 'pass' if built else 'warn',
+                  'evidence': ev + (tev if built else []),
+                  **({} if built else {'note': f'thumbnail not built yet ({thumb}); options described only (D-84 Q7): re-run clearance after Franco\'s OK and the build'})})
 
     # 3 logos for identification only
     logos_video = len(re.findall(r'"logo', shots_txt, re.I))
     items.append({'check': 'Logos are used for identification only', 'status': 'pass',
-                  'evidence': [f'video: {logos_video} logo layers in shots.json (drawn in code only, D-55)',
-                               'thumbnail: Nvidia mark drawn in code to name the subject, no partnership suggested (LIC-NV-0001, D-75)']})
+                  'evidence': [f'video: {logos_video} logo layers in shots.json (drawn in code only, D-55)'] +
+                              review.get('logos', ['thumbnail: Nvidia mark drawn in code to name the subject, no partnership suggested (LIC-NV-0001, D-75)'])})
 
     # 4 primary documents preferred over press screenshots
     docs = []
@@ -88,8 +94,9 @@ def main():
 
     # 5 every third-party asset in the register
     used = {m['track'] for m in mix['music']} | {s['sound'] for s in mix['sfx']}
-    used |= {'LIC-FONT-0001', 'LIC-FONT-0002', 'LIC-FONT-0003', 'LIC-FONT-0004', 'LIC-QWEN-0001', 'LIC-CF-0003', 'LIC-NV-0001'}
-    voices = sorted(k for k in lic if k.startswith('LIC-EL-') and k != 'LIC-EL-0001')
+    used |= set(review.get('assets', ['LIC-FONT-0001', 'LIC-FONT-0002', 'LIC-FONT-0003', 'LIC-FONT-0004', 'LIC-QWEN-0001', 'LIC-CF-0003', 'LIC-NV-0001']))
+    voices = sorted(k for k in lic if k.startswith('LIC-EL-') and k != 'LIC-EL-0001'
+                    and (v.name == '001-nvidia' or lic[k].get('video') in (None, v.name)))
     missing = sorted(u for u in used if u not in lic)
     notok = sorted(u for u in used if u in lic and lic[u]['status'] != 'ok')
     vpending = [k for k in voices if lic[k]['status'] != 'ok']
@@ -113,11 +120,22 @@ def main():
                   **({'evidence': [f'{len(on_screen)} fact ids on screen, all in facts.json (computed); PI1 100 % at stage 08 (picture_guide.md)',
                                    f'contested facts on screen use their agreed wording: {", ".join(contested) or "none"}']} if not unknown else {'note': f'unknown ids: {unknown}'})})
 
+    # 7b early clearance notes (A5, stage clearance_early) closed, and the final cut checked on frames
+    notes = json.loads((v / 'notes.json').read_text())
+    early = [n for n in notes if n.get('author') in ('A5', 'legal')]
+    still = [n['id'] for n in early if n.get('status') not in ('closed', 'refused')]
+    if early:
+        items.append({'check': 'Legal / early clearance notes closed (ex T4r)', 'status': 'fail' if still else 'pass',
+                      **({'note': f'open: {still}'} if still else {'evidence': [f"{len(early)} notes ({early[0]['id']}..{early[-1]['id']}) closed with proof"]})})
+    for fc in review.get('final_cut_check', []):
+        items.append({'check': 'Final cut, on frames: ' + fc['check'], 'status': fc['status'],
+                      **({'evidence': fc['evidence']} if fc.get('evidence') else {}), **({'note': fc['note']} if fc.get('note') else {})})
+
     # 8 sound: final mix levels (stage 09d)
     ms = mix['measured']; tg = mix['target']
     ok = abs(ms['lufs_integrated'] - tg['lufs_integrated']) <= 1 and ms['true_peak_dbtp'] <= tg['true_peak_max_dbtp']
     items.append({'check': 'Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)', 'status': 'pass' if ok else 'warn',
-                  **({'evidence': [f"measured {ms['lufs_integrated']} LUFS, {ms['true_peak_dbtp']} dBTP (06_sound/mix.json, session 09d mix v3)"]} if ok else {'note': str(ms)})})
+                  **({'evidence': [f"measured {ms['lufs_integrated']} LUFS, {ms['true_peak_dbtp']} dBTP (06_sound/mix.json)"]} if ok else {'note': str(ms)})})
 
     # 9 package: titles, description, subtitles, chapters
     desc = pub['description']

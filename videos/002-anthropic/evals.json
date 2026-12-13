@@ -568,6 +568,24 @@
    "date": "2026-12-13",
    "version": "script v15",
    "note": "estimated from script.json at 160 wpm (no table read yet)"
+  },
+  {
+   "id": "PU4",
+   "stage": "10",
+   "version": "publish v1 (described options)",
+   "value": 4,
+   "threshold": "judge ≥ 3.5 / 5",
+   "pass": true,
+   "method": "judge",
+   "evidence": [
+    "title 1: 'They Left OpenAI. Their IPO Sold $81 Billion.' carries the promise sentence and raises the hook's L01.05.01/L01.05.02 questions (how $81 billion, who is behind it); 'sold' matches F003 wording",
+    "first 5 s (B01.01-B01.02, frames 0.5-4.8 s): IPO floor, ANT $83.00 -> $111.50, grey freeze, 'This is Anthropic.'; neither leaving OpenAI nor $81B is on screen before 5 s, and only T2 shows this moment, so titles/T1/T3 and the opening read as two halves of one promise rather than one",
+    "title 3: 'Then Came $81 Billion.' can read as money Anthropic received, which F003 wording rules out ('not Anthropic pocketed $81bn'); no IPO word ties it to the opening",
+    "title 2 / T1: 'Folding Chairs in a Park' rests on F106 ('bringing their own chairs'); 'folding' is not in the fact; the park is not in the first 5 s (print 1 of B01.03 comes later)",
+    "T2: 'THIS IS ANTHROPIC' replicates the hook frame (L01.02.01) exactly but carries neither the departure nor $81B; names the answer instead of raising the question",
+    "T3: 'THEY WALKED OUT' with boxes past an OPENAI sign dramatizes F102 ('left OpenAI'); four figures vs the named group plus others; real person (CH20) on thumbnail flagged as needing Franco's OK"
+   ],
+   "date": "2026-12-13"
   }
  ]
 }
