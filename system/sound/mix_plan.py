@@ -11,6 +11,11 @@
 3. Music cues M1-M4 (session 09, docs/previews/stage09_music.png) resolve the same way ("M1 ..." items).
    Gains are starting guesses, tuned by ear with Franco (D-63).
 
+Per video (block D s2 of 002, 2026-12-13): when VIDEO_DIR/06_sound/mix_rules.json exists, plan_rules() is used instead of the
+001 rules above: ambience codes by regex on the place, spot effects chosen per scene (1-3, by priority = dramatic weight,
+min gap), music cues with their own licence id and fades. KIT_ codes resolve through channel/sound_kit.json (candidate A
+unless `kit_picks` says B, D-86); other codes through channel/licences.json as before. Without the file: 001 behaviour.
+
 mix.json gets only the events and cues whose code is registered; the rest is printed as pending (never written as used).
 Usage: python3 mix_plan.py VIDEO_DIR VOICE_WAV [--write] [--list]
 """
@@ -142,7 +147,106 @@ def registered():
     return out
 
 
+def kit_resolver(picks):
+    """KIT code -> licence id: candidate A unless picks[code] == 'B'; single-candidate sounds as they are (D-86)."""
+    kit = json.loads((ROOT / "channel" / "sound_kit.json").read_text(encoding="utf-8"))["sounds"]
+    out = {}
+    for s in kit:
+        if s.get("status") != "approved":
+            continue
+        want = picks.get(s["code"], "A")
+        if s.get("candidate") in (None, want):
+            out[s["code"]] = s["licence"]
+    return out
+
+
+def scene_of(e):
+    m = re.match(r"SH(\d+)\.", e.get("shot", ""))
+    return m.group(1) if m else None
+
+
+def plan_rules(video_dir, voice_wav, rules):
+    ev_doc = json.loads((video_dir / "06_sound" / "events.json").read_text(encoding="utf-8"))
+    events = ev_doc["events"]
+    reg = {**registered(), **kit_resolver(rules.get("kit_picks", {}))}
+    lic_ok = {x["id"] for x in json.loads((ROOT / "channel" / "licences.json").read_text(encoding="utf-8"))["entries"]
+              if x["status"] in ("ok", "grey_zone_accepted")}
+    gains = rules["gains"]
+    skipped, sfx, pending, codes = {}, [], defaultdict(list), Counter()
+
+    def amb_code(e):
+        for r in rules["ambience"]:
+            if re.search(r["match"], e["what"]):
+                return r["code"]
+        raise SystemExit(f"no ambience rule for {e['id']} '{e['what']}'")
+
+    def put(e, code, gain, stem):
+        codes[code] += 1
+        if code in reg:
+            sfx.append({"event": e["id"], "sound": reg[code], "code": code, "stem": stem, "gain_db": gain})
+        else:
+            pending[code].append(e["id"])
+
+    # 1. spot candidates
+    cands = []
+    for e in events:
+        if e["kind"] in ("ambience", "silence"):
+            continue
+        what = re.sub(r"^CH\w+ ", "", e["what"])
+        un = rules.get("unspotted", {})
+        key = next((k for k in un if k == e["kind"] or (":" in k and k.split(":", 1)[0] == e["kind"]
+                                                       and what.startswith(k.split(":", 1)[1]))), None)
+        if key:
+            skipped[e["id"]] = un[key]
+            continue
+        r = next((r for r in rules["spots"] if r["kind"] == e["kind"] and re.search(r["match"], what)), None)
+        if r is None:
+            raise SystemExit(f"no spot rule for {e['id']} {e['kind']} '{e['what']}'")
+        cands.append((e, r))
+    # 2. 1-3 spots per scene: highest priority first, then earliest; min gap between chosen spots
+    by_scene = defaultdict(list)
+    for e, r in cands:
+        by_scene[scene_of(e)].append((e, r))
+    chosen = []
+    for sc, lst in sorted(by_scene.items(), key=lambda x: x[0] or ""):
+        keep = []
+        for e, r in sorted(lst, key=lambda x: (-x[1]["priority"], x[0]["t"])):
+            if len(keep) >= rules["spots_per_scene"]:
+                skipped[e["id"]] = f"not among the {rules['spots_per_scene']} spots of scene {sc} (dramatic moments first, card 09)"
+            elif any(abs(e["t"] - k["t"]) < rules["min_gap_s"] for k, _ in keep):
+                skipped[e["id"]] = f"within {rules['min_gap_s']} s of a stronger spot (one sound per moment)"
+            else:
+                keep.append((e, r))
+        chosen += keep
+    for e, r in sorted(chosen, key=lambda x: x[0]["t"]):
+        put(e, r["code"], gains.get(r["code"], gains["spot"]), "sfx")
+    # 3. ambience in every scene; silences keep the ambience under them (nothing added)
+    for e in events:
+        if e["kind"] == "ambience":
+            put(e, amb_code(e), gains["ambience"], "ambience")
+    for e in events:
+        if e["kind"] == "silence":
+            skipped[e["id"]] = "silent block (D-40): the ambience under it carries it, no sound added"
+    # 4. music
+    music = []
+    for m in rules["music"]:
+        if m["licence"] in lic_ok:
+            music.append({"cue": m["cue"], "track": m["licence"], "from": m["from"], "to": m["to"],
+                          "gain_db": m.get("gain_db", rules["music_gain_db"]), "duck_under_voice_db": rules["music_duck_db"],
+                          "fade_in_s": m.get("fade_in_s", 1.0), "fade_out_s": m.get("fade_out_s", 1.0), "why": m.get("why", "")})
+        else:
+            pending[m["cue"]].append(f"{m['from']}-{m['to']} s ({m['licence']} not registered)")
+    sfx.sort(key=lambda i: next(e["t"] for e in events if e["id"] == i["event"]))
+    mix = {"video": ev_doc["video"], "rules": "06_sound/mix_rules.json", "music": music, "sfx": sfx,
+           "skipped": [{"event": k, "why": v} for k, v in sorted(skipped.items())],
+           "target": {"lufs_integrated": -14.0, "true_peak_max_dbtp": -1.0}}
+    return mix, codes, pending
+
+
 def plan(video_dir, voice_wav):
+    rules_path = video_dir / "06_sound" / "mix_rules.json"
+    if rules_path.exists():
+        return plan_rules(video_dir, voice_wav, json.loads(rules_path.read_text(encoding="utf-8")))
     ev_doc = json.loads((video_dir / "06_sound" / "events.json").read_text(encoding="utf-8"))
     events = ev_doc["events"]
     skipped = skips(events, silences(voice_wav))
@@ -205,8 +309,9 @@ def main():
     if "--write" in sys.argv:
         out = video_dir / "06_sound" / "mix.json"
         old = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
-        if "measured" in old:
-            mix["measured"] = old["measured"]
+        for k in ("measured", "exceptions"):
+            if k in old:
+                mix[k] = old[k]
         out.write_text(json.dumps(mix, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"wrote {out}")
 

@@ -95,13 +95,22 @@ def add(buf, i0, seg):
 
 
 def sound_files(sound_dir):
+    """Licence id -> (local file, code). Files named in the licence notes ("Drive sound/<file>" or
+    "Drive channel/sound_kit/<file>", basename looked up in sound_dir) and the kit files of channel/sound_kit.json."""
     lic = json.loads((ROOT / "channel" / "licences.json").read_text(encoding="utf-8"))["entries"]
     out = {}
     for x in lic:
-        m = re.search(r"Drive sound/(\S+\.(?:mp3|wav|flac|ogg))", x.get("notes", ""))
+        m = re.search(r"Drive (?:sound|channel/sound_kit|videos/[\w-]+/sound)/(?:[\w-]+/)*?(\S+\.(?:mp3|wav|flac|ogg))", x.get("notes", ""))
         if m:
-            out[x["id"]] = (sound_dir / m.group(1), x["item"].split()[0])
+            out[x["id"]] = (sound_dir / m.group(1), x["item"].split()[0].rstrip(":"))
+    for s in json.loads((ROOT / "channel" / "sound_kit.json").read_text(encoding="utf-8"))["sounds"]:
+        out[s["licence"]] = (sound_dir / Path(s["file"]).name, s["code"])
     return out
+
+
+def stem_of(item, code):
+    """'ambience' or 'sfx': mix.json `stem` when given (per-video plans), else the 001 code prefix."""
+    return item.get("stem") or ("ambience" if code.startswith("AMB") else "sfx")
 
 
 def runs(items, events):
@@ -135,6 +144,31 @@ def voice_activity_gain(voice_mono, duck_db):
 
 
 VOICE_PATH = None
+LAYERS = []
+
+
+def audible_s(x, floor_db=-40.0):
+    """Length of a one-shot sound until its last sample above floor_db relative to its own peak."""
+    m = np.abs(x).max(1)
+    idx = np.nonzero(m > m.max() * db(floor_db))[0]
+    return (idx[-1] + 1) / SR if len(idx) else 0.0
+
+
+def max_concurrent(layers):
+    """Most sources sounding at once (voice not counted, D-86) and the moments above 3."""
+    pts = sorted([(a, 1) for a, b, _ in layers] + [(b, -1) for a, b, _ in layers], key=lambda p: (p[0], p[1]))
+    n, best, over = 0, 0, []
+    for t, d in pts:
+        n += d
+        best = max(best, n)
+        if n > 3:
+            over.append(round(t, 2))
+    return best, over
+
+
+def voice_free(spans, total, min_s=3.0):
+    """Voice-free moments of at least min_s inside the video (D-40, D-53)."""
+    return [(round(a, 2), round(min(b, total), 2)) for a, b in spans if min(b, total) - a >= min_s]
 
 
 def render(video_dir, sound_dir, voice_wav):
@@ -149,47 +183,58 @@ def render(video_dir, sound_dir, voice_wav):
     stems = {k: np.zeros((n, 2), np.float32) for k in ("ambience", "sfx", "music")}
     cache = {}
 
-    def src(sound_id):
+    def src(sound_id, bed_like=False):
         if sound_id not in cache:
             path, code = files[sound_id]
             x = decode(path)
             lufs, _ = loudness(x)
             peak = 20 * np.log10(np.abs(x).max() + 1e-12)
-            g = REF_LUFS - lufs if code.startswith("AMB") else min(REF_LUFS - lufs, PEAK_CEIL - peak)
+            g = REF_LUFS - lufs if bed_like else min(REF_LUFS - lufs, PEAK_CEIL - peak)
             cache[sound_id] = (x * db(g), code)
         return cache[sound_id]
+
+    def beds(item):
+        return stem_of(item, files[item["sound"]][1]) == "ambience"
 
     amb, light_spans, once = [], [], []
     for it in mix["sfx"]:
         e = events[it["event"]]
-        code = src(it["sound"])[1]
+        code = src(it["sound"], beds(it))[1]
         if e["kind"] == "silence":
             continue                                   # D-40: the ambience under it carries the silence
-        if code.startswith("AMB"):
+        if beds(it):
             amb.append(it)
         elif code.startswith("LGT") and e["kind"] == "ambience" and "flicker" in e["what"]:
             light_spans.append(it)
         else:
             once.append(it)
     for s, g, a, b in runs(amb, events):
-        i0, seg = bed(loopable(src(s)[0]), a, b, total)
+        i0, seg = bed(loopable(src(s, True)[0]), a, b, total)
         add(stems["ambience"], i0, seg * db(g))
     stems["ambience"] = limit(stems["ambience"], db(AMB_CEIL))
     for s, g, a, b in runs(light_spans, events):
         i0, seg = bed(loopable(src(s)[0]), a, b, total)
         add(stems["sfx"], i0, seg * db(g))
+    layers = []          # (a, b, what) of every source, for the "<= 3 sounds at once" check (D-86)
+    for s, g, a, b in runs(amb, events):
+        layers.append((a, b, "ambience"))
     for it in once:
         t = events[it["event"]]["t"] + it.get("offset_s", 0.0)
-        add(stems["sfx"], int(round(t * SR)), src(it["sound"])[0] * db(it.get("gain_db", 0.0)))
+        x = src(it["sound"])[0]
+        add(stems["sfx"], int(round(t * SR)), x * db(it.get("gain_db", 0.0)))
+        layers.append((t, t + audible_s(x), it.get("code", it["event"])))
     for m in mix["music"]:
-        x = src(m["track"])[0]
+        x = src(m["track"], True)[0]
         a, b = m["from"], min(m["to"], total)
         k = int((b - a) * SR)
         seg = np.tile(x, (int(np.ceil(k / len(x))), 1))[:k] * db(m["gain_db"])
-        f = min(int(MUSIC_FADE * SR), k // 2)
-        seg[:f] *= ramp(f, True)
-        seg[-f:] *= ramp(f, False)
+        fi = min(int(m.get("fade_in_s", MUSIC_FADE) * SR), k // 2)
+        fo = min(int(m.get("fade_out_s", MUSIC_FADE) * SR), k // 2)
+        seg[:fi] *= ramp(fi, True)
+        seg[-fo:] *= ramp(fo, False)
         add(stems["music"], int(a * SR), seg)
+        layers.append((a, b, m.get("cue", "music")))
+    LAYERS[:] = layers
     if mix["music"]:
         duck = min(m.get("duck_under_voice_db", 0.0) for m in mix["music"])
         stems["music"] *= voice_activity_gain(voice[:, 0], duck)
@@ -240,6 +285,12 @@ def measure(wav):
             "true_peak_dbtp": float(re.search(r"Peak:\s+(-?[0-9.]+) dBFS", summ).group(1))}
 
 
+def lra(wav):
+    out = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(wav), "-af", "ebur128", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    return float(re.search(r"LRA:\s+([0-9.]+) LU", out[out.rfind("Summary:"):]).group(1))
+
+
 def speech_loudness(stem, spans, total):
     """Loudness of a stem over the voice-activity spans only (for SO2)."""
     keep = np.zeros(len(stem), bool)
@@ -278,6 +329,12 @@ def main():
             mix["measured"] = report["measured"]
             (video_dir / "06_sound" / "mix.json").write_text(json.dumps(mix, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     v, mu = report["during_speech_lufs"]["voice"], report["during_speech_lufs"]["music"]
+    best, over = max_concurrent(LAYERS)
+    report["max_sounds_at_once"] = best
+    report["over_3_at"] = over[:20]
+    report["voice_free_3s"] = voice_free(spans, total)
+    if (out_dir / "mix_final.wav").exists():
+        report["LRA_LU"] = lra(out_dir / "mix_final.wav")
     report["SO2_music_below_voice_LU"] = round(v - mu, 1) if mu is not None else "no music"
     (out_dir / "mix_report.json").write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=1))

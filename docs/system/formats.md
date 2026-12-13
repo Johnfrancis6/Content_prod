@@ -17,7 +17,7 @@ Content_prod/ (Git)
     ├── 03_cast/ cast.json (A2 story · A4 voice · A3 look) · voice_briefs.md (A4)
     ├── 04_audio/ table_read.json (A4, stage 06) · lines.json · blocks.json (A4)
     ├── 05_production/ storyreel.json (A3, stage 06) · shots.json · assets.json · prompts/batch_NN.md · reports/ (A3)
-    ├── 06_sound/ events.json (A3) · mix.json (A4)
+    ├── 06_sound/ events.json (A3) · mix_rules.json · mix.json (A4)
     └── 07_publish/ clearance.json · publish.json · fingerprint.json · subtitles.srt (A5)
 Drive WhoseDime/videos/NNN-slug/: inbox/ · sources/ · cast/ · images/ · audio/{lines,blocks,table_read}/ ·
     storyreel/ · renders/blocks/ · renders/picture_lock.mp4 · sound/ · final/ · views/
@@ -222,6 +222,7 @@ The table read and the story reel live on Drive (scratch voices, never published
  "sfx": [{"event": "E0112", "sound": "LIC-SFX-0004", "offset_s": -0.04, "gain_db": -12}], "skipped": [{"event": "E0113", "why": "masks the line"}],
  "target": {"lufs_integrated": -14.0, "true_peak_max_dbtp": -1.0}, "measured": {"lufs_integrated": -14.1, "true_peak_dbtp": -1.4}}
 ```
+- `mix.json` optional fields (per-video plans, block D of 002): `rules` (path of `06_sound/mix_rules.json`, the per-video rules read by `mix_plan.py`), music `cue` (M1…), `fade_in_s`, `fade_out_s`, `why`; sfx `code` (KIT_/AMB_/SFX_/LGT_) and `stem` (`ambience` | `sfx`); `checks` (render report: stems, SO2, LRA, sounds at once, voice-free moments); `exceptions[]` `{rule, what}` (card 09 rules not met, listed before G3).
 
 ## Publish files (A5)
 ```json
