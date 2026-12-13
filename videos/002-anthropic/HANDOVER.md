@@ -1,3 +1,27 @@
+# HANDOVER · 002-anthropic · block D session 1: picture locked; music shortlist with Franco; mix next · 2026-12-13
+
+## UPDATE 2026-12-13, block D session 1 (overrides everything below)
+**Done (evidence):**
+- **Picture lock v1** (stage 08): `StoryReel002` at 1080p30, 4 silent segments (crf 18, concurrency 4; 952 + 664 + 1014 + 321 s = **49 min** for 761.9 s), concat, voice v15b muxed (AAC 320k). **22,857 frames** counted (= voice frames). Drive `renders/picture_lock.mp4` (15M0txW9Sz1F2gT9DCt-VH-a5OIlOwXGy, sha256 a59fe457…), `renders/picture_lock_silent.mp4` (master for the mix, sha256 f69b95e8…), `renders/blocks/part_*.mp4`; media.json +6. `state.json` locks.picture = 1. Commit 7f0a937.
+- Checks: `wd-validate --gate 08`: PI1 100 %, PI2 239/239, PI3 34 shots; check_reel was green on v4 (same shots.json). FR1 luma (1 frame/s): median 160.5; 9 s under 40 = the hook question card on black (13–19 s) and the closing fade (760–761 s): intended, listed as exceptions. 12 stills checked by eye (`scratchpad pl_sheet.png`): match animatic v4.
+- **Spotting sheet**: `make_events.py` now reads 002's item kinds (card, filecards, papers: doc+highlight, note+figure, list circle, loop, screen, chart draw, tickers, stamp, tower, dime). `06_sound/events.json`: **211 events** (94 ambience, 68 paper, 18 impact, 12 foley, 8 silence, 4 highlight, 4 count, 1 mood, 2 dime), `lock_sha256` = the picture lock. Commit d22b809.
+- **Music shortlist (D-63)**: 8 cues on story turns, `views/G3_music_shortlist.md`; listening file `docs/previews/002_music_candidates.mp3` + Drive `sound/music_candidates/`. Openverse: 1st search ok for M1 only; then **daily limit** (HTTP 429, Retry-After 28,248 s, 2026-12-13 ≈ 17:50 UTC). Freesound API: `Invalid token` with the proxy key (as 2026-12-08). Pool = 5 new CC0 finds + 001's 8 unused candidates (none of 001's chosen 4).
+
+**Not done:** `mix_plan.py` is still 001-only (hard-coded STATES/PLACES/MUSIC M1–M4, D-73 "3 essential SFX" = 001's pick, codes AMB_/SFX_/LGT_, not KIT_). `mix_render.py` `sound_files()` only reads notes "Drive sound/<file>": the kit's notes say "Drive channel/sound_kit/<file>". Braintrust round 2 / A5 clearance: not required by cards 08–09 (clearance runs at stage 10); not run.
+
+**Next session (block D session 2), in order:**
+1. Container: `pip install jsonschema`; rclone v1.76.0 zip; Drive → scratchpad: `renders/picture_lock_silent.mp4`, `audio/voice.wav` (sha in media.json), `channel/sound_kit/` (all), 001 `sound/` files still used.
+2. Make `mix_plan.py` per video: rules in `videos/<id>/06_sound/mix_rules.json` (states/places → KIT codes, event rules, music cues M1–M8 with times from `views/G3_music_shortlist.md`, gains); keep 001's behaviour as the default when the file is missing (tests). Kit codes resolve to candidate **A** (D-86) unless a franco_pick says B. Rules: ≤ 3 sounds at once (D-86), 1–3 spots per scene by dramatic moment, ambience in every scene, dime (KIT_DSP/KIT_DFL) only on bets + resolution, 2–4 voice-free moments ≥ 3 s, music cut just before a shock (M5 → M6), beds dip around silences (LRA 4–6 LU target, measure). `mix_render.py`: read "Drive channel/sound_kit/<file>" too. Unit tests in `system/tests/`.
+3. If Franco has answered the shortlist: read the CC0 licence on each chosen track's own Freesound page (web-fetch), register LIC-OV-… entries (kind music, `M1 …` items), copy to Drive `videos/002-anthropic/sound/`; a YAL file from him in `inbox/` → LIC-YTA-… entry. If not yet: draft mix with A everywhere (registered the same way), swapped later.
+4. `mix_render.py … --final --write-measured`: SO1 −14 ± 0.5 LUFS, TP < −1; SO2 per stem; SO4; mux onto `picture_lock_silent.mp4` → Drive `final/final_v1.mp4`, stems to `sound/stems_v1/`; media.json; `06_sound/mix.json` lists exceptions.
+5. G3 pack `views/G3_review.md` (final cut link, diff since v4, PI6/SO5 asks, A/B kit picks to judge by ear, MO1 overruns, FR1 exceptions, scorecard); state `G3_pending`; ask Franco.
+
+**Open questions for Franco:** the music picks (one per cue, or YAL files in `inbox/`).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block D session 2 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block D session 1). Talk to Franco in English." Opened automatically (D-89): the mix tooling does not wait for Franco; his music picks are applied when they arrive.
+
+---
+
 # HANDOVER · 002-anthropic · G2 approved (score 4); block D next · 2026-12-13
 
 ## UPDATE 2026-12-13, after Franco's G2 answer (overrides everything below)
