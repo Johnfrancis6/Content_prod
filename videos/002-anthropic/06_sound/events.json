@@ -1,0 +1,1582 @@
+{
+ "video": "002-anthropic",
+ "picture_lock": "renders/picture_lock.mp4",
+ "lock_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+ "events": [
+  {
+   "id": "E0001",
+   "t": 0.0,
+   "t_end": 5.514,
+   "kind": "ambience",
+   "what": "hookopen room tone (neutral)",
+   "shot": "SH01.01.01"
+  },
+  {
+   "id": "E0002",
+   "t": 0.0,
+   "t_end": 4.0,
+   "kind": "silence",
+   "what": "B01.01 silent block (D-40)"
+  },
+  {
+   "id": "E0003",
+   "t": 5.514,
+   "t_end": 13.39,
+   "kind": "ambience",
+   "what": "prints room tone (neutral)",
+   "shot": "SH01.03.01"
+  },
+  {
+   "id": "E0004",
+   "t": 13.39,
+   "t_end": 19.491,
+   "kind": "ambience",
+   "what": "blackcard room tone (neutral)",
+   "shot": "SH01.05.01"
+  },
+  {
+   "id": "E0005",
+   "t": 17.991,
+   "t_end": 19.491,
+   "kind": "silence",
+   "what": "B01.06 silent block (D-40)"
+  },
+  {
+   "id": "E0006",
+   "t": 19.491,
+   "t_end": 24.254,
+   "kind": "ambience",
+   "what": "prints room tone (neutral)",
+   "shot": "SH01.07.01"
+  },
+  {
+   "id": "E0007",
+   "t": 24.254,
+   "t_end": 43.585,
+   "kind": "ambience",
+   "what": "familytable room tone (neutral)",
+   "shot": "SH02.01.01"
+  },
+  {
+   "id": "E0008",
+   "t": 24.554,
+   "kind": "paper",
+   "what": "card in: San Francisco, 1983",
+   "shot": "SH02.01.01"
+  },
+  {
+   "id": "E0009",
+   "t": 31.148,
+   "kind": "paper",
+   "what": "file card in: Elena Engel · library projects",
+   "shot": "SH02.01.02"
+  },
+  {
+   "id": "E0010",
+   "t": 36.931,
+   "kind": "paper",
+   "what": "file card in: Riccardo · leathersmith",
+   "shot": "SH02.01.03"
+  },
+  {
+   "id": "E0011",
+   "t": 43.585,
+   "t_end": 47.99,
+   "kind": "ambience",
+   "what": "familytable room tone (neutral, reconstruction)",
+   "shot": "SH02.02.01"
+  },
+  {
+   "id": "E0012",
+   "t": 47.99,
+   "t_end": 51.676,
+   "kind": "ambience",
+   "what": "classroom room tone (neutral, reconstruction)",
+   "shot": "SH02.03.01"
+  },
+  {
+   "id": "E0013",
+   "t": 50.06,
+   "kind": "foley",
+   "what": "CH20 hand on the table / prop",
+   "shot": "SH02.03.02"
+  },
+  {
+   "id": "E0014",
+   "t": 51.676,
+   "t_end": 64.029,
+   "kind": "ambience",
+   "what": "teendesk room tone (neutral)",
+   "shot": "SH02.04.01"
+  },
+  {
+   "id": "E0015",
+   "t": 56.696,
+   "kind": "paper",
+   "what": "file card in: Caltech",
+   "shot": "SH02.04.02"
+  },
+  {
+   "id": "E0016",
+   "t": 58.996,
+   "kind": "paper",
+   "what": "file card in: Stanford, physics",
+   "shot": "SH02.04.02"
+  },
+  {
+   "id": "E0017",
+   "t": 61.501,
+   "kind": "paper",
+   "what": "file card in: Princeton, graduate school",
+   "shot": "SH02.04.03"
+  },
+  {
+   "id": "E0018",
+   "t": 64.029,
+   "t_end": 68.668,
+   "kind": "ambience",
+   "what": "familytable room tone (lamp low)",
+   "shot": "SH03.01.01"
+  },
+  {
+   "id": "E0019",
+   "t": 68.668,
+   "t_end": 74.083,
+   "kind": "ambience",
+   "what": "office room tone (neutral)",
+   "shot": "SH03.01.02"
+  },
+  {
+   "id": "E0020",
+   "t": 74.083,
+   "t_end": 79.082,
+   "kind": "ambience",
+   "what": "familytable room tone (lamp low)",
+   "shot": "SH03.01.03"
+  },
+  {
+   "id": "E0021",
+   "t": 79.082,
+   "t_end": 86.741,
+   "kind": "ambience",
+   "what": "familytable room tone (lamp low, reconstruction)",
+   "shot": "SH03.02.01"
+  },
+  {
+   "id": "E0022",
+   "t": 86.391,
+   "t_end": 90.391,
+   "kind": "silence",
+   "what": "B03.03 silent block (D-40)"
+  },
+  {
+   "id": "E0023",
+   "t": 86.741,
+   "t_end": 90.391,
+   "kind": "ambience",
+   "what": "familytable room tone (lamp low)",
+   "shot": "SH03.03.01"
+  },
+  {
+   "id": "E0024",
+   "t": 90.391,
+   "t_end": 104.234,
+   "kind": "ambience",
+   "what": "lab room tone (neutral)",
+   "shot": "SH03.04.01"
+  },
+  {
+   "id": "E0025",
+   "t": 90.691,
+   "kind": "paper",
+   "what": "file card in: PhD, biophysics, Princeton",
+   "shot": "SH03.04.01"
+  },
+  {
+   "id": "E0026",
+   "t": 93.111,
+   "kind": "paper",
+   "what": "file card in: postdoc, Stanford School of Medicine",
+   "shot": "SH03.04.01"
+  },
+  {
+   "id": "E0027",
+   "t": 104.234,
+   "t_end": 106.854,
+   "kind": "ambience",
+   "what": "lobby room tone (neutral)",
+   "shot": "SH04.01.01"
+  },
+  {
+   "id": "E0028",
+   "t": 104.334,
+   "kind": "paper",
+   "what": "file card in: Google Brain, 2015",
+   "shot": "SH04.01.01"
+  },
+  {
+   "id": "E0029",
+   "t": 104.434,
+   "kind": "foley",
+   "what": "CH20 footsteps",
+   "shot": "SH04.01.01"
+  },
+  {
+   "id": "E0030",
+   "t": 106.854,
+   "t_end": 109.214,
+   "kind": "ambience",
+   "what": "lobby room tone (neutral)",
+   "shot": "SH04.01.02"
+  },
+  {
+   "id": "E0031",
+   "t": 106.854,
+   "kind": "foley",
+   "what": "CH20 footsteps",
+   "shot": "SH04.01.02"
+  },
+  {
+   "id": "E0032",
+   "t": 109.214,
+   "t_end": 118.098,
+   "kind": "ambience",
+   "what": "serverroom room tone (neutral)",
+   "shot": "SH04.01.03"
+  },
+  {
+   "id": "E0033",
+   "t": 114.038,
+   "kind": "paper",
+   "what": "card in: GPT-3 · 50–60 % of the computing power",
+   "shot": "SH04.01.03"
+  },
+  {
+   "id": "E0034",
+   "t": 118.098,
+   "t_end": 125.314,
+   "kind": "ambience",
+   "what": "lobby room tone (neutral)",
+   "shot": "SH04.01.04"
+  },
+  {
+   "id": "E0035",
+   "t": 125.314,
+   "t_end": 139.875,
+   "kind": "ambience",
+   "what": "nightroom room tone (neutral, reconstruction)",
+   "shot": "SH04.02.01"
+  },
+  {
+   "id": "E0036",
+   "t": 139.875,
+   "t_end": 146.995,
+   "kind": "ambience",
+   "what": "nightroom room tone (neutral, reconstruction)",
+   "shot": "SH04.03.01"
+  },
+  {
+   "id": "E0037",
+   "t": 146.995,
+   "t_end": 155.234,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp low, reconstruction)",
+   "shot": "SH04.04.01"
+  },
+  {
+   "id": "E0038",
+   "t": 155.234,
+   "t_end": 158.729,
+   "kind": "ambience",
+   "what": "party room tone (neutral, reconstruction)",
+   "shot": "SH05.01.01"
+  },
+  {
+   "id": "E0039",
+   "t": 158.729,
+   "t_end": 160.779,
+   "kind": "ambience",
+   "what": "corridor room tone (neutral, reconstruction)",
+   "shot": "SH05.02.01"
+  },
+  {
+   "id": "E0040",
+   "t": 158.779,
+   "kind": "foley",
+   "what": "CH20 footsteps",
+   "shot": "SH05.02.01"
+  },
+  {
+   "id": "E0041",
+   "t": 158.929,
+   "kind": "paper",
+   "what": "card in: December 2020",
+   "shot": "SH05.02.01"
+  },
+  {
+   "id": "E0042",
+   "t": 160.779,
+   "t_end": 162.408,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH05.02.02"
+  },
+  {
+   "id": "E0043",
+   "t": 161.179,
+   "kind": "highlight",
+   "what": "marker on the quote: OpenAI · company update, 29 Dec 2020",
+   "shot": "SH05.02.02"
+  },
+  {
+   "id": "E0044",
+   "t": 162.408,
+   "t_end": 164.808,
+   "kind": "ambience",
+   "what": "corridor room tone (neutral, reconstruction)",
+   "shot": "SH05.02.03"
+  },
+  {
+   "id": "E0045",
+   "t": 162.408,
+   "kind": "foley",
+   "what": "CH21 footsteps",
+   "shot": "SH05.02.03"
+  },
+  {
+   "id": "E0046",
+   "t": 164.808,
+   "t_end": 170.04,
+   "kind": "ambience",
+   "what": "corridor room tone (neutral, reconstruction)",
+   "shot": "SH05.02.04"
+  },
+  {
+   "id": "E0047",
+   "t": 164.808,
+   "kind": "foley",
+   "what": "CH30a footsteps",
+   "shot": "SH05.02.04"
+  },
+  {
+   "id": "E0048",
+   "t": 165.008,
+   "kind": "foley",
+   "what": "CH30b footsteps",
+   "shot": "SH05.02.04"
+  },
+  {
+   "id": "E0049",
+   "t": 170.04,
+   "t_end": 193.227,
+   "kind": "ambience",
+   "what": "corridor room tone (neutral, reconstruction)",
+   "shot": "SH05.03.01"
+  },
+  {
+   "id": "E0050",
+   "t": 193.227,
+   "t_end": 198.716,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH05.04.01"
+  },
+  {
+   "id": "E0051",
+   "t": 194.877,
+   "kind": "highlight",
+   "what": "marker on the quote: The Wall Street Journal",
+   "shot": "SH05.04.02"
+  },
+  {
+   "id": "E0052",
+   "t": 198.716,
+   "t_end": 200.716,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH05.05.01"
+  },
+  {
+   "id": "E0053",
+   "t": 198.916,
+   "kind": "paper",
+   "what": "card in: January 2021",
+   "shot": "SH05.05.01"
+  },
+  {
+   "id": "E0054",
+   "t": 200.716,
+   "t_end": 203.071,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH05.05.02"
+  },
+  {
+   "id": "E0055",
+   "t": 203.071,
+   "t_end": 207.724,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH05.05.03"
+  },
+  {
+   "id": "E0056",
+   "t": 203.071,
+   "kind": "paper",
+   "what": "list in",
+   "shot": "SH05.05.03"
+  },
+  {
+   "id": "E0057",
+   "t": 204.671,
+   "kind": "highlight",
+   "what": "pen circles a name",
+   "shot": "SH05.05.03"
+  },
+  {
+   "id": "E0058",
+   "t": 205.871,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH05.05.04"
+  },
+  {
+   "id": "E0059",
+   "t": 207.724,
+   "t_end": 210.924,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH05.05.05"
+  },
+  {
+   "id": "E0060",
+   "t": 210.924,
+   "t_end": 214.651,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH05.05.06"
+  },
+  {
+   "id": "E0061",
+   "t": 214.651,
+   "t_end": 221.891,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH05.05.07"
+  },
+  {
+   "id": "E0062",
+   "t": 214.651,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH05.05.07"
+  },
+  {
+   "id": "E0063",
+   "t": 221.891,
+   "t_end": 224.091,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH05.05.10"
+  },
+  {
+   "id": "E0064",
+   "t": 224.091,
+   "t_end": 226.709,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH05.05.11"
+  },
+  {
+   "id": "E0065",
+   "t": 226.709,
+   "t_end": 228.709,
+   "kind": "ambience",
+   "what": "park room tone (daylight)",
+   "shot": "SH05.06.01"
+  },
+  {
+   "id": "E0066",
+   "t": 226.709,
+   "t_end": 228.709,
+   "kind": "silence",
+   "what": "B05.06 silent block (D-40)"
+  },
+  {
+   "id": "E0067",
+   "t": 226.909,
+   "kind": "paper",
+   "what": "card in: This story stops on 8 December 2026",
+   "shot": "SH05.06.01"
+  },
+  {
+   "id": "E0068",
+   "t": 228.709,
+   "t_end": 232.709,
+   "kind": "ambience",
+   "what": "park room tone (daylight)",
+   "shot": "SH05.07.01"
+  },
+  {
+   "id": "E0069",
+   "t": 228.709,
+   "t_end": 232.709,
+   "kind": "silence",
+   "what": "B05.07 silent block (D-40)"
+  },
+  {
+   "id": "E0070",
+   "t": 232.709,
+   "t_end": 234.675,
+   "kind": "ambience",
+   "what": "office room tone (neutral)",
+   "shot": "SH06.01.01"
+  },
+  {
+   "id": "E0071",
+   "t": 232.809,
+   "kind": "paper",
+   "what": "file card in: Dario Amodei · CEO",
+   "shot": "SH06.01.01"
+  },
+  {
+   "id": "E0072",
+   "t": 234.675,
+   "t_end": 243.359,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH06.01.02"
+  },
+  {
+   "id": "E0073",
+   "t": 234.675,
+   "kind": "paper",
+   "what": "document page in: Constitutional AI: Harmlessness from AI Feedback",
+   "shot": "SH06.01.02"
+  },
+  {
+   "id": "E0074",
+   "t": 239.255,
+   "kind": "highlight",
+   "what": "marker on the quote: Constitutional AI: Harmlessness from AI Feedback",
+   "shot": "SH06.01.04"
+  },
+  {
+   "id": "E0075",
+   "t": 243.359,
+   "t_end": 255.672,
+   "kind": "ambience",
+   "what": "engdesk room tone (daylight, reconstruction)",
+   "shot": "SH06.01.06"
+  },
+  {
+   "id": "E0076",
+   "t": 244.959,
+   "kind": "paper",
+   "what": "loop step drawn",
+   "shot": "SH06.01.06"
+  },
+  {
+   "id": "E0077",
+   "t": 246.559,
+   "kind": "paper",
+   "what": "loop step drawn",
+   "shot": "SH06.01.07"
+  },
+  {
+   "id": "E0078",
+   "t": 248.159,
+   "kind": "paper",
+   "what": "loop step drawn",
+   "shot": "SH06.01.08"
+  },
+  {
+   "id": "E0079",
+   "t": 255.672,
+   "t_end": 267.276,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH06.02.01"
+  },
+  {
+   "id": "E0080",
+   "t": 255.772,
+   "kind": "foley",
+   "what": "screen on (terminal)",
+   "shot": "SH06.02.01"
+  },
+  {
+   "id": "E0081",
+   "t": 260.799,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH06.02.03"
+  },
+  {
+   "id": "E0082",
+   "t": 261.499,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH06.02.03"
+  },
+  {
+   "id": "E0083",
+   "t": 262.199,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH06.02.03"
+  },
+  {
+   "id": "E0084",
+   "t": 264.86,
+   "kind": "impact",
+   "what": "figure lands: $0",
+   "shot": "SH06.02.05"
+  },
+  {
+   "id": "E0085",
+   "t": 264.86,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH06.02.05"
+  },
+  {
+   "id": "E0086",
+   "t": 267.276,
+   "t_end": 269.276,
+   "kind": "ambience",
+   "what": "engdesk room tone (lamp low)",
+   "shot": "SH06.03.01"
+  },
+  {
+   "id": "E0087",
+   "t": 269.276,
+   "t_end": 284.553,
+   "kind": "ambience",
+   "what": "engdesk room tone (lamp low)",
+   "shot": "SH06.03.02"
+  },
+  {
+   "id": "E0088",
+   "t": 275.336,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH06.03.04"
+  },
+  {
+   "id": "E0089",
+   "t": 279.859,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH06.03.06"
+  },
+  {
+   "id": "E0090",
+   "t": 284.553,
+   "t_end": 297.849,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp low, reconstruction)",
+   "shot": "SH06.04.01"
+  },
+  {
+   "id": "E0091",
+   "t": 297.849,
+   "t_end": 300.981,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH07.01.01"
+  },
+  {
+   "id": "E0092",
+   "t": 297.949,
+   "kind": "impact",
+   "what": "figure lands: $41 million",
+   "shot": "SH07.01.01"
+  },
+  {
+   "id": "E0093",
+   "t": 297.949,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH07.01.01"
+  },
+  {
+   "id": "E0094",
+   "t": 300.981,
+   "t_end": 325.159,
+   "kind": "ambience",
+   "what": "robots room tone (daylight, reconstruction)",
+   "shot": "SH07.02.01"
+  },
+  {
+   "id": "E0095",
+   "t": 300.981,
+   "kind": "paper",
+   "what": "paper cut-outs in",
+   "shot": "SH07.02.01"
+  },
+  {
+   "id": "E0096",
+   "t": 301.181,
+   "kind": "paper",
+   "what": "card in: March 2024",
+   "shot": "SH07.02.01"
+  },
+  {
+   "id": "E0097",
+   "t": 325.159,
+   "t_end": 332.349,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH07.02.09"
+  },
+  {
+   "id": "E0098",
+   "t": 325.159,
+   "kind": "impact",
+   "what": "figure lands: $386 million",
+   "shot": "SH07.02.09"
+  },
+  {
+   "id": "E0099",
+   "t": 325.159,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH07.02.09"
+  },
+  {
+   "id": "E0100",
+   "t": 332.349,
+   "t_end": 336.35,
+   "kind": "ambience",
+   "what": "robots room tone (daylight, reconstruction)",
+   "shot": "SH07.02.11"
+  },
+  {
+   "id": "E0101",
+   "t": 336.35,
+   "t_end": 360.558,
+   "kind": "ambience",
+   "what": "robots room tone (daylight, reconstruction)",
+   "shot": "SH08.01.01"
+  },
+  {
+   "id": "E0102",
+   "t": 336.45,
+   "kind": "foley",
+   "what": "screen on (app)",
+   "shot": "SH08.01.01"
+  },
+  {
+   "id": "E0103",
+   "t": 336.55,
+   "kind": "paper",
+   "what": "card in: October 2024 · public beta",
+   "shot": "SH08.01.01"
+  },
+  {
+   "id": "E0104",
+   "t": 360.558,
+   "t_end": 364.768,
+   "kind": "ambience",
+   "what": "engdesk room tone (lamp low)",
+   "shot": "SH08.01.08"
+  },
+  {
+   "id": "E0105",
+   "t": 360.558,
+   "kind": "foley",
+   "what": "screen on (terminal)",
+   "shot": "SH08.01.08"
+  },
+  {
+   "id": "E0106",
+   "t": 364.768,
+   "t_end": 394.41,
+   "kind": "ambience",
+   "what": "engdesk room tone (daylight, reconstruction)",
+   "shot": "SH09.01.01"
+  },
+  {
+   "id": "E0107",
+   "t": 369.108,
+   "kind": "foley",
+   "what": "screen on (terminal)",
+   "shot": "SH09.01.02"
+  },
+  {
+   "id": "E0108",
+   "t": 381.643,
+   "t_end": 387.221,
+   "kind": "count",
+   "what": "line draws: internal users (his memory)",
+   "shot": "SH09.01.05"
+  },
+  {
+   "id": "E0109",
+   "t": 394.41,
+   "t_end": 402.991,
+   "kind": "ambience",
+   "what": "flat room tone (lamp low, reconstruction)",
+   "shot": "SH09.02.01"
+  },
+  {
+   "id": "E0110",
+   "t": 402.991,
+   "t_end": 404.765,
+   "kind": "ambience",
+   "what": "bedroom room tone (daylight, reconstruction)",
+   "shot": "SH09.03.01"
+  },
+  {
+   "id": "E0111",
+   "t": 404.765,
+   "t_end": 411.14,
+   "kind": "ambience",
+   "what": "flat room tone (daylight)",
+   "shot": "SH09.04.01"
+  },
+  {
+   "id": "E0112",
+   "t": 404.865,
+   "kind": "paper",
+   "what": "card in: February 2025 · research preview",
+   "shot": "SH09.04.01"
+  },
+  {
+   "id": "E0113",
+   "t": 405.015,
+   "kind": "foley",
+   "what": "CH02 cup lifted, sip",
+   "shot": "SH09.04.01"
+  },
+  {
+   "id": "E0114",
+   "t": 408.015,
+   "kind": "paper",
+   "what": "card in: May 2025 · launch",
+   "shot": "SH09.04.01"
+  },
+  {
+   "id": "E0115",
+   "t": 411.14,
+   "t_end": 429.712,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp low, reconstruction)",
+   "shot": "SH09.04.02"
+  },
+  {
+   "id": "E0116",
+   "t": 411.14,
+   "kind": "impact",
+   "what": "figure lands: $500 million",
+   "shot": "SH09.04.02"
+  },
+  {
+   "id": "E0117",
+   "t": 411.14,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH09.04.02"
+  },
+  {
+   "id": "E0118",
+   "t": 429.712,
+   "t_end": 441.783,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH09.04.07"
+  },
+  {
+   "id": "E0119",
+   "t": 429.712,
+   "kind": "paper",
+   "what": "document page in: JetBrains developer survey, mid-2026",
+   "shot": "SH09.04.07"
+  },
+  {
+   "id": "E0120",
+   "t": 433.512,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH09.04.08"
+  },
+  {
+   "id": "E0121",
+   "t": 437.004,
+   "t_end": 438.604,
+   "kind": "count",
+   "what": "line draws: use Claude Code at work",
+   "shot": "SH09.04.09"
+  },
+  {
+   "id": "E0122",
+   "t": 439.404,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH09.04.10"
+  },
+  {
+   "id": "E0123",
+   "t": 441.783,
+   "t_end": 444.954,
+   "kind": "ambience",
+   "what": "flat room tone (daylight)",
+   "shot": "SH09.04.11"
+  },
+  {
+   "id": "E0124",
+   "t": 444.954,
+   "t_end": 465.195,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp low, reconstruction)",
+   "shot": "SH10.01.01"
+  },
+  {
+   "id": "E0125",
+   "t": 445.054,
+   "kind": "impact",
+   "what": "figure lands: $4.6 billion",
+   "shot": "SH10.01.01"
+  },
+  {
+   "id": "E0126",
+   "t": 445.054,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH10.01.01"
+  },
+  {
+   "id": "E0127",
+   "t": 465.195,
+   "t_end": 473.273,
+   "kind": "ambience",
+   "what": "nightroom room tone (daylight, reconstruction)",
+   "shot": "SH10.01.06"
+  },
+  {
+   "id": "E0128",
+   "t": 468.153,
+   "kind": "impact",
+   "what": "figure lands: $183bn",
+   "shot": "SH10.01.06"
+  },
+  {
+   "id": "E0129",
+   "t": 468.153,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH10.01.06"
+  },
+  {
+   "id": "E0130",
+   "t": 473.273,
+   "t_end": 477.118,
+   "kind": "ambience",
+   "what": "nightroom room tone (daylight, reconstruction)",
+   "shot": "SH10.01.07"
+  },
+  {
+   "id": "E0131",
+   "t": 473.273,
+   "kind": "impact",
+   "what": "figure lands: $380bn",
+   "shot": "SH10.01.07"
+  },
+  {
+   "id": "E0132",
+   "t": 473.273,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH10.01.07"
+  },
+  {
+   "id": "E0133",
+   "t": 477.118,
+   "t_end": 481.295,
+   "kind": "ambience",
+   "what": "nightroom room tone (daylight, reconstruction)",
+   "shot": "SH10.01.08"
+  },
+  {
+   "id": "E0134",
+   "t": 477.118,
+   "kind": "impact",
+   "what": "figure lands: $965bn",
+   "shot": "SH10.01.08"
+  },
+  {
+   "id": "E0135",
+   "t": 477.118,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH10.01.08"
+  },
+  {
+   "id": "E0136",
+   "t": 481.295,
+   "t_end": 496.117,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp low, reconstruction)",
+   "shot": "SH10.02.01"
+  },
+  {
+   "id": "E0137",
+   "t": 496.117,
+   "t_end": 498.629,
+   "kind": "ambience",
+   "what": "robots room tone (daylight, reconstruction)",
+   "shot": "SH10.03.01"
+  },
+  {
+   "id": "E0138",
+   "t": 498.629,
+   "t_end": 519.022,
+   "kind": "ambience",
+   "what": "engdesk room tone (daylight, reconstruction)",
+   "shot": "SH10.04.01"
+  },
+  {
+   "id": "E0139",
+   "t": 498.829,
+   "kind": "paper",
+   "what": "card in: 30 January 2026 · Claude Cowork plugins",
+   "shot": "SH10.04.01"
+  },
+  {
+   "id": "E0140",
+   "t": 500.879,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH10.04.02"
+  },
+  {
+   "id": "E0141",
+   "t": 511.536,
+   "kind": "mood",
+   "what": "tickers turn red",
+   "shot": "SH10.04.05"
+  },
+  {
+   "id": "E0142",
+   "t": 519.022,
+   "t_end": 522.148,
+   "kind": "ambience",
+   "what": "govcorridor room tone (neutral)",
+   "shot": "SH10.04.08"
+  },
+  {
+   "id": "E0143",
+   "t": 522.148,
+   "t_end": 532.292,
+   "kind": "ambience",
+   "what": "govcorridor room tone (neutral)",
+   "shot": "SH11.01.01"
+  },
+  {
+   "id": "E0144",
+   "t": 522.248,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH11.01.01"
+  },
+  {
+   "id": "E0145",
+   "t": 526.322,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH11.01.02"
+  },
+  {
+   "id": "E0146",
+   "t": 528.922,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH11.01.03"
+  },
+  {
+   "id": "E0147",
+   "t": 532.292,
+   "t_end": 542.142,
+   "kind": "ambience",
+   "what": "govcorridor room tone (neutral)",
+   "shot": "SH11.01.04"
+  },
+  {
+   "id": "E0148",
+   "t": 532.292,
+   "kind": "paper",
+   "what": "card in: February 2026",
+   "shot": "SH11.01.04"
+  },
+  {
+   "id": "E0149",
+   "t": 542.142,
+   "t_end": 556.907,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH11.01.07"
+  },
+  {
+   "id": "E0150",
+   "t": 542.142,
+   "kind": "paper",
+   "what": "document page in: Pete Hegseth, post on X",
+   "shot": "SH11.01.07"
+  },
+  {
+   "id": "E0151",
+   "t": 550.653,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH11.01.10"
+  },
+  {
+   "id": "E0152",
+   "t": 556.907,
+   "t_end": 577.807,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH11.02.01"
+  },
+  {
+   "id": "E0153",
+   "t": 557.107,
+   "kind": "paper",
+   "what": "document page in: District court · Judge Rita Lin",
+   "shot": "SH11.02.01"
+  },
+  {
+   "id": "E0154",
+   "t": 571.419,
+   "kind": "paper",
+   "what": "document page in: Appeals court, D.C. · 2 to 1",
+   "shot": "SH11.02.06"
+  },
+  {
+   "id": "E0155",
+   "t": 577.807,
+   "t_end": 580.807,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH11.03.01"
+  },
+  {
+   "id": "E0156",
+   "t": 577.807,
+   "t_end": 580.807,
+   "kind": "silence",
+   "what": "B11.03 silent block (D-40)"
+  },
+  {
+   "id": "E0157",
+   "t": 580.807,
+   "t_end": 597.686,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH11.04.01"
+  },
+  {
+   "id": "E0158",
+   "t": 581.107,
+   "kind": "impact",
+   "what": "stamp 'under appeal · not final'",
+   "shot": "SH11.04.01"
+  },
+  {
+   "id": "E0159",
+   "t": 584.392,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH11.04.02"
+  },
+  {
+   "id": "E0160",
+   "t": 597.686,
+   "t_end": 605.763,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp high, reconstruction)",
+   "shot": "SH12.01.01"
+  },
+  {
+   "id": "E0161",
+   "t": 605.763,
+   "t_end": 615.327,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH12.01.03"
+  },
+  {
+   "id": "E0162",
+   "t": 605.763,
+   "kind": "impact",
+   "what": "figure lands: $70–78",
+   "shot": "SH12.01.03"
+  },
+  {
+   "id": "E0163",
+   "t": 605.763,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH12.01.03"
+  },
+  {
+   "id": "E0164",
+   "t": 607.563,
+   "kind": "impact",
+   "what": "figure lands: $83",
+   "shot": "SH12.01.04"
+  },
+  {
+   "id": "E0165",
+   "t": 607.563,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH12.01.04"
+  },
+  {
+   "id": "E0166",
+   "t": 611.227,
+   "kind": "impact",
+   "what": "stamp '$81.34 billion · base deal'",
+   "shot": "SH12.01.06"
+  },
+  {
+   "id": "E0167",
+   "t": 615.327,
+   "t_end": 627.209,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp high, reconstruction)",
+   "shot": "SH12.01.08"
+  },
+  {
+   "id": "E0168",
+   "t": 615.327,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH12.01.08"
+  },
+  {
+   "id": "E0169",
+   "t": 620.473,
+   "kind": "impact",
+   "what": "figure lands: $26.0 billion",
+   "shot": "SH12.01.09"
+  },
+  {
+   "id": "E0170",
+   "t": 620.473,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH12.01.09"
+  },
+  {
+   "id": "E0171",
+   "t": 627.209,
+   "t_end": 630.209,
+   "kind": "ambience",
+   "what": "hookopen room tone (neutral)",
+   "shot": "SH12.02.01"
+  },
+  {
+   "id": "E0172",
+   "t": 627.209,
+   "t_end": 630.209,
+   "kind": "silence",
+   "what": "B12.02 silent block (D-40)"
+  },
+  {
+   "id": "E0173",
+   "t": 627.409,
+   "kind": "paper",
+   "what": "card in: 19 November 2026 · Nasdaq",
+   "shot": "SH12.02.01"
+  },
+  {
+   "id": "E0174",
+   "t": 630.209,
+   "t_end": 633.809,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp high, reconstruction)",
+   "shot": "SH12.03.01"
+  },
+  {
+   "id": "E0175",
+   "t": 633.809,
+   "t_end": 638.148,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH12.03.02"
+  },
+  {
+   "id": "E0176",
+   "t": 638.148,
+   "t_end": 642.79,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp high, reconstruction)",
+   "shot": "SH12.03.04"
+  },
+  {
+   "id": "E0177",
+   "t": 642.79,
+   "t_end": 647.151,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH12.03.06"
+  },
+  {
+   "id": "E0178",
+   "t": 643.39,
+   "kind": "impact",
+   "what": "mirror: $94.3bn: an accounting charge",
+   "shot": "SH12.03.06"
+  },
+  {
+   "id": "E0179",
+   "t": 647.151,
+   "t_end": 653.797,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH12.03.08"
+  },
+  {
+   "id": "E0180",
+   "t": 647.151,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH12.03.08"
+  },
+  {
+   "id": "E0181",
+   "t": 653.797,
+   "t_end": 667.52,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp high, reconstruction)",
+   "shot": "SH12.03.10"
+  },
+  {
+   "id": "E0182",
+   "t": 667.52,
+   "t_end": 670.181,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH12.03.14"
+  },
+  {
+   "id": "E0183",
+   "t": 670.181,
+   "t_end": 680.255,
+   "kind": "ambience",
+   "what": "engdesk room tone (daylight)",
+   "shot": "SH12.04.01"
+  },
+  {
+   "id": "E0184",
+   "t": 670.581,
+   "t_end": 678.811,
+   "kind": "count",
+   "what": "line draws: sketch: only the marked points are documented",
+   "shot": "SH12.04.01"
+  },
+  {
+   "id": "E0185",
+   "t": 680.255,
+   "t_end": 697.427,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH12.04.05"
+  },
+  {
+   "id": "E0186",
+   "t": 680.255,
+   "kind": "paper",
+   "what": "document page in: Gary Gensler, CNN",
+   "shot": "SH12.04.05"
+  },
+  {
+   "id": "E0187",
+   "t": 685.409,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH12.04.07"
+  },
+  {
+   "id": "E0188",
+   "t": 691.989,
+   "kind": "impact",
+   "what": "figure lands: $81 billion",
+   "shot": "SH12.04.09"
+  },
+  {
+   "id": "E0189",
+   "t": 691.989,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH12.04.09"
+  },
+  {
+   "id": "E0190",
+   "t": 697.427,
+   "t_end": 710.581,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH13.01.01"
+  },
+  {
+   "id": "E0191",
+   "t": 697.527,
+   "kind": "impact",
+   "what": "figure lands: $81 billion",
+   "shot": "SH13.01.01"
+  },
+  {
+   "id": "E0192",
+   "t": 697.527,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH13.01.01"
+  },
+  {
+   "id": "E0193",
+   "t": 699.627,
+   "kind": "impact",
+   "what": "figure lands: $83",
+   "shot": "SH13.01.02"
+  },
+  {
+   "id": "E0194",
+   "t": 699.627,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH13.01.02"
+  },
+  {
+   "id": "E0195",
+   "t": 710.581,
+   "t_end": 725.952,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH13.02.01"
+  },
+  {
+   "id": "E0196",
+   "t": 712.581,
+   "t_end": 718.542,
+   "kind": "count",
+   "what": "line draws: quarterly revenue (prospectus)",
+   "shot": "SH13.02.01"
+  },
+  {
+   "id": "E0197",
+   "t": 721.219,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH13.02.05"
+  },
+  {
+   "id": "E0198",
+   "t": 725.952,
+   "t_end": 729.352,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH13.03.01"
+  },
+  {
+   "id": "E0199",
+   "t": 729.352,
+   "t_end": 732.276,
+   "kind": "ambience",
+   "what": "park room tone (daylight, reconstruction)",
+   "shot": "SH13.03.02"
+  },
+  {
+   "id": "E0200",
+   "t": 732.276,
+   "t_end": 734.176,
+   "kind": "ambience",
+   "what": "engdesk room tone (daylight, reconstruction)",
+   "shot": "SH13.03.03"
+  },
+  {
+   "id": "E0201",
+   "t": 734.176,
+   "t_end": 736.6,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH13.03.04"
+  },
+  {
+   "id": "E0202",
+   "t": 734.176,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH13.03.04"
+  },
+  {
+   "id": "E0203",
+   "t": 736.6,
+   "t_end": 749.349,
+   "kind": "ambience",
+   "what": "ipodesk room tone (lamp low, reconstruction)",
+   "shot": "SH13.04.01"
+  },
+  {
+   "id": "E0204",
+   "t": 749.349,
+   "t_end": 758.89,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH13.05.01"
+  },
+  {
+   "id": "E0205",
+   "t": 749.349,
+   "kind": "dime",
+   "what": "the dime spins (resolution)",
+   "shot": "SH13.05.01"
+  },
+  {
+   "id": "E0206",
+   "t": 749.999,
+   "kind": "impact",
+   "what": "figure lands: $900 billion",
+   "shot": "SH13.05.01"
+  },
+  {
+   "id": "E0207",
+   "t": 749.999,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH13.05.01"
+  },
+  {
+   "id": "E0208",
+   "t": 756.79,
+   "kind": "paper",
+   "what": "note in",
+   "shot": "SH13.05.04"
+  },
+  {
+   "id": "E0209",
+   "t": 758.89,
+   "t_end": 761.89,
+   "kind": "ambience",
+   "what": "desk room tone (neutral)",
+   "shot": "SH13.06.01"
+  },
+  {
+   "id": "E0210",
+   "t": 758.89,
+   "kind": "dime",
+   "what": "the dime spins (resolution)",
+   "shot": "SH13.06.01"
+  },
+  {
+   "id": "E0211",
+   "t": 758.89,
+   "t_end": 761.89,
+   "kind": "silence",
+   "what": "B13.06 silent block (D-40)"
+  }
+ ]
+}

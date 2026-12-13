@@ -114,6 +114,53 @@ for sc in shots_doc["scenes"]:
         elif k == "worldmap":
             add(sc["id"], it["t0"], "mood", "the chip pulled two ways (Washington, Beijing)")
 
+# 002 item kinds (block D s1, 2026-12-13): cards, file cards and the papers of PlacePapers (Sets002b.tsx)
+for sc in shots_doc["scenes"]:
+    for it in sc.get("items", []):
+        k = it["kind"]
+        if k == "card":
+            add(sc["id"], it["t0"], "paper", f"card in: {it['text']}")
+        elif k == "filecards":
+            for c in it.get("cards", []):
+                add(sc["id"], c["t0"], "paper", f"file card in: {c['text']}")
+        elif k == "papers":
+            for pp in it.get("papers", []):
+                pk, t0 = pp["k"], pp["t0"]
+                if pk == "doc":
+                    add(sc["id"], t0, "paper", f"document page in: {pp.get('title', '')}")
+                    hl = pp.get("hl")
+                    if hl and hl.get("t") is not None:
+                        add(sc["id"], hl["t"], "highlight", f"marker on the quote: {pp.get('title', '')}")
+                elif pk == "note":
+                    add(sc["id"], t0, "paper", "note in")
+                    for ln in pp.get("lines", []):
+                        if ln.get("fig"):
+                            add(sc["id"], ln.get("t", t0), "impact", f"figure lands: {ln['fig']}")
+                elif pk == "list":
+                    add(sc["id"], t0, "paper", "list in")
+                    if pp.get("tCircle") is not None:
+                        add(sc["id"], pp["tCircle"], "highlight", "pen circles a name")
+                elif pk == "loop":
+                    for t in pp.get("ts", [])[1:]:
+                        add(sc["id"], t, "paper", "loop step drawn")
+                elif pk == "screen":
+                    add(sc["id"], t0, "foley", "screen on (" + pp.get("mode", "app") + ")")
+                elif pk == "chart":
+                    add(sc["id"], pp.get("tDraw0", t0), "count", f"line draws: {pp.get('title', '')}", pp.get("tDraw1"))
+                elif pk == "tickers":
+                    add(sc["id"], t0, "mood", "tickers turn red")
+                elif pk == "stamp":
+                    add(sc["id"], t0, "impact", f"stamp '{pp['text']}'")
+                elif pk == "tower":
+                    add(sc["id"], t0, "impact", f"loss tower rises: {pp.get('label', '')}")
+                    if pp.get("tMirror") is not None:
+                        add(sc["id"], pp["tMirror"], "impact", f"mirror: {pp.get('mirrorLabel', '')}")
+                elif pk == "dime":
+                    t = min((sh["start"] for sh in shots if sh["scene"] == sc["id"] and sh["end"] > t0), default=t0)
+                    add(sc["id"], max(t0, t), "dime", "the dime spins (resolution)")
+                elif pk == "cutouts":
+                    add(sc["id"], t0, "paper", "paper cut-outs in")
+
 # silences of the voice (D-40): blocks with no voiced line
 for b in blocks["blocks"]:
     if not b.get("lines"):
