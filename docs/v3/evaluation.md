@@ -4,7 +4,7 @@ Approved by Franco (D-91, 2026-12-13). Kept: the checks that caught real errors 
 
 | ID | Criterion | Threshold | How | Block | Blocking | Old IDs |
 |---|---|---|---|---|---|---|
-| E1 | Facts traced: every figure, date, quote of the research and script maps to `facts.json` with a source | 100 % | `wd-validate` | A, C | yes | R1 |
+| E1 | Facts traced: every figure, date, quote the video states as true maps to `facts.json` with a source (facts added late included; dramatized details exempt, overview rule 2) | 100 % | `wd-validate` | A, C | yes | R1 |
 | E2 | Independent fact-check: no open `blocking` or `major` note | 0 open | subagent, `notes.json` | A, C | yes | K1 |
 | E3 | On-screen text: every card, label, name, date on screen matches `facts.json`; no unquoted claim shown as a quote | 0 fail | subagent on the shot list before render, frame check after | C, D | yes | PU1 (frame part) |
 | E4 | Length | 10–17 min | duration of voice / animatic | C | yes | S1 |

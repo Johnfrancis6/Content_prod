@@ -23,7 +23,7 @@ The **hook is Franco's first scene**: the agent adapts it and says what it chang
 
 ## Rules (each written once, here)
 1. **Language**: French for everything Franco reads or writes (story file, summaries, questions, review packs); English for the video and system files.
-2. **Facts**: every figure, date and quote in the video traces to `facts.json`; the fact-checker never reads the researcher's reasoning.
+2. **Facts serve the story, they never block it** (D-91). (a) New facts can be added **at any block** to refine the story or make it more gripping: research them, add them to `facts.json`, run a quick independent check of those facts only; V1 is not reopened. (b) Dramatized details (setting, gestures, mood, invented dialogue, a plausible scene that shows what the facts say) are free and are not fact-checked. (c) What the video **states as true** (figures, dates, who did what, real quotes) traces to `facts.json`; the fact-checker never reads the researcher's reasoning.
 3. **Real people** may speak invented lines freely, like Crayon Capital (D-90, D-91: no extra safeguard). The facts the video states as facts still follow rule 2.
 4. **Images**: sharp and bright unless a scene needs dark. Generators allowed: describe first; backgrounds and simple supports by API; for a key image give Franco the prompt, the folder and the file name. If the API fails, ask Franco.
 5. **Franco's picks for one video** go to `videos/<id>/notes.json` (`stage: "franco_pick"`); system rules go to `docs/DECISIONS.md`.
