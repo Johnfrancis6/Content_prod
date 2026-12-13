@@ -68,5 +68,36 @@
     "note": "same single G2 score, voice v15b (Boris on CH41's voice)"
    }
   ]
+ },
+ {
+  "gate": "G3",
+  "date": "2026-12-13",
+  "verdict": "approved",
+  "versions": {
+   "script": 15,
+   "facts": 6,
+   "audio": 15,
+   "picture": 1,
+   "mix": 1
+  },
+  "franco_notes": [
+   "G3 approved, 4, the mix works, 15 min, keep as is (his words), on final/final_v1.mp4 (views/G3_review.md): music as drafted (A everywhere, M5 B), kit A everywhere, the 6 listed exceptions accepted, no dime added on a bet."
+  ],
+  "notes_decided": [
+   "N0181"
+  ],
+  "scores": [
+   {
+    "criterion": "PI6",
+    "value": 4,
+    "note": "Franco's single G3 score (picture and mix together)"
+   },
+   {
+    "criterion": "SO5",
+    "value": 4,
+    "note": "same single G3 score: 'the mix works'"
+   }
+  ],
+  "minutes": 15
  }
 ]

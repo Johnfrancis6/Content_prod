@@ -1,3 +1,14 @@
+# HANDOVER · 002-anthropic · G3 approved (score 4); block E next · 2026-12-13
+
+## UPDATE 2026-12-13, after Franco's G3 answer (overrides everything below)
+**Franco at G3 on final/final_v1.mp4:** "G3 approved, 4, the mix works, 15 min, keep as is". Recorded: `validations.json` (G3 approved, PI6 4, SO5 4, 15 min), **N0181** (franco_pick: music A everywhere + M5 B, kit A everywhere, the 6 exceptions accepted, no dime on a bet), licences LIC-OV-0049…0056 notes updated, `state.json` locks.mix = 1, stage `block_E_ready`.
+
+**Next session (block E session 1):** follow `docs/system/block_prompt.md` for block E (card `10-publish.md`; G4). Master: Drive `final/final_v1.mp4` (1TPkrRescVa61hA85mw7FFifkBxHVQv7e, sha256 913edfcb…). A5 clearance runs here (not re-run since v2). Franco is asked for thumbnail descriptions before any image (D-84 Q7) and at G4. Test & compare: Franco checks "Advanced features" in Studio before G4 (D-87).
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block E session 1 of video 002-anthropic; resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, after Franco's G3 answer). Talk to Franco in English." Opened automatically (D-89).
+
+---
+
 # HANDOVER · 002-anthropic · block D session 2: final cut v1 with the full mix; G3 pending · 2026-12-13
 
 ## UPDATE 2026-12-13, block D session 2 (overrides everything below)

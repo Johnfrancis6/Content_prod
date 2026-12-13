@@ -2168,5 +2168,20 @@
   "resolution": "V1 and V3 rendered; V2 backgrounds described, waiting for Franco's OK",
   "closed_by": "A3",
   "evidence": "system/remotion/src/videos/002/LossTest.tsx"
+ },
+ {
+  "id": "N0181",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A4",
+  "target": "06_sound/mix.json (mix v1)",
+  "severity": "minor",
+  "problem": "Franco at G3 (2026-12-13, chat): 'G3 approved, 4, the mix works, 15 min, keep as is' (his words).",
+  "effect": "Music picks: M1 A, M2 A, M3 A, M4 A, M5 B (A deleted on Freesound), M6 A, M7 A, M8 A. Kit pairs: A everywhere (KIT_WRK, KIT_STP, KIT_OBJ, KIT_TCK, KIT_DSP). Dime on the resolution only. The 6 exceptions of mix.json accepted.",
+  "suspected_cause": "G3 final mix approval (D-63, D-86)",
+  "status": "closed",
+  "resolution": "mix v1 locked (state.json locks.mix = 1); final/final_v1.mp4 is the master for block E",
+  "closed_by": "A4",
+  "evidence": "videos/002-anthropic/validations.json (G3)"
  }
 ]
