@@ -5,7 +5,7 @@ System v3 (`docs/v3/`, CLAUDE.md). Older history: Git log (v2 history and pipeli
 - **001-nvidia**: published 2026-12-06, https://youtu.be/wxtdeFH8ETw.
 - **002-anthropic**: published 2026-12-14, https://youtu.be/xZJdzIk9I0A (upload folder Drive `videos/002-anthropic/00_PUBLISH/`). G4 score not given.
 - **v3 ready** (D-90–D-94): characters drawn in code (D-92), animation grammar (D-93), sound (D-94: Franco brings sounds and voices, the agent spots and mixes; light sound; expressive narrator; few voices; length follows the story, no upper limit). Phase 2 closed (session 16, `docs/v3/HANDOVER_sound.md`).
-- **Next: video 003, block A** (`docs/v3/blocks/A.md`), when Franco gives subject + angle (5 lines).
+- **003-nvidia** (le retour de Jensen Huang): block A done 2026-12-14, waiting for Franco's V1 (`videos/003-nvidia/HANDOVER.md`).
 
 ## Open points
 - v3 voice: a tool that picks the narrator's reference clip by tone (Franco makes one clip per tone) — first job of 003 block C session 2.

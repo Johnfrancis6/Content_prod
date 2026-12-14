@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "SRC01",
@@ -359,7 +359,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F002",
@@ -375,7 +375,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F003",
@@ -391,23 +391,23 @@
    "risk": "sensitive",
    "wording": "According to CBS News and a readout of Teter's testimony, Rep. John Moolenaar called it a 'secret agreement'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
    "type": "fact",
-   "claim": "Nvidia's July 2026 10-Q said Chinese regulators had preliminarily found it violated the Mellanox approval terms",
+   "claim": "On Sept 15, 2025, China's antitrust regulator published a preliminary finding that Nvidia, by offering export-control-compliant downgraded products, had violated the terms of China's approval of the Mellanox deal (per Nvidia filings, as reported)",
    "value": null,
    "unit": null,
    "as_of": "2026-07",
-   "quote": "Nvidia said in its July 2026 10-Q that Chinese regulators had preliminarily found that the company violated the terms of the Mellanox approval",
+   "quote": "Chinese regulators had preliminarily found that the company violated the terms of the Mellanox approval",
    "source": "SRC25",
    "locator": "para 8",
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F005",
@@ -423,12 +423,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F006",
    "type": "allegation",
-   "claim": "The Information reported that Nvidia's sales team twice introduced Alibaba to Alice Huang in 2022, helping her chip-renting business that became Megaspeed",
+   "claim": "According to The Information (Nov 17, 2026), citing people with direct knowledge, Nvidia's sales team twice introduced Alibaba to Alice Huang in 2022; two of them said this helped her win Alibaba as a customer for the chip-renting business that became Megaspeed. Nvidia said it complies with evolving rules.",
    "value": null,
    "unit": null,
    "as_of": "2022",
@@ -439,7 +439,7 @@
    "risk": "sensitive",
    "wording": "According to The Information, citing three people with direct knowledge",
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F007",
@@ -455,7 +455,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -471,12 +471,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
    "type": "allegation",
-   "claim": "Commerce Department sources told CBS that Huang's clout with Trump led the agency to move slowly on export probes involving Nvidia",
+   "claim": "According to current and former Commerce officials cited by CBS News, Huang's clout with Trump led the agency to move slowly and cautiously on export probes touching Nvidia; the Commerce Department rejected any suggestion of special treatment and Lutnick denied interference",
    "value": null,
    "unit": null,
    "as_of": null,
@@ -487,12 +487,12 @@
    "risk": "sensitive",
    "wording": "According to Commerce Department sources cited by CBS News",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F010",
    "type": "allegation",
-   "claim": "US intelligence officials told the administration that Alice Huang was working for a Chinese spy agency that recruited her to collect information on Jensen Huang (NYT, reported late Oct 2026)",
+   "claim": "The New York Times reported on Oct 29, 2026, citing people briefed on US surveillance, that US officials had concluded Alice Huang was a Chinese intelligence asset; on Nov 6 it reported that US intelligence officials had told the administration she was working for a Chinese spy agency that recruited her to collect information on Jensen Huang (unnamed sources; not confirmed by the government)",
    "value": null,
    "unit": null,
    "as_of": "2026-10-29",
@@ -501,14 +501,14 @@
    "locator": "para 1",
    "status": "contested",
    "risk": "sensitive",
-   "wording": "The New York Times reported, citing unnamed sources; not confirmed by the government. Exact date: Oct 29 per Wikipedia, 'Friday' (Oct 30) per Bloomberg Government",
+   "wording": "The New York Times, citing unnamed people briefed on US surveillance (Oct 29) and intelligence officials (Nov 6); not confirmed by the government",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F011",
    "type": "allegation",
-   "claim": "Alice Huang was in contact with an officer of China's Ministry of State Security from spring 2025 to fall 2026, overlapping the affair",
+   "claim": "According to people with knowledge of US intelligence reports cited by The New York Times, Alice Huang was in contact with an officer of China's Ministry of State Security from spring 2025 to fall 2026, a period overlapping at least part of her relationship with Jensen Huang; other outlets reported the intelligence did not show what, if anything, she passed on",
    "value": null,
    "unit": null,
    "as_of": null,
@@ -519,23 +519,23 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of US intelligence reports cited by The New York Times",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F012",
-   "type": "fact",
-   "claim": "US intelligence officials disagreed on what the intelligence on Alice Huang meant (CNN, Reuters reporting)",
+   "type": "opinion",
+   "claim": "The House Intelligence Committee's top Democrat, Jim Himes, said it is still unclear who Alice Huang is; she apparently had contact with China's Ministry of State Security but nobody knows the full answer",
    "value": null,
    "unit": null,
    "as_of": null,
-   "quote": "U.S. officials disagreed about the strength of the evidence that she had been recruited by the MSS",
-   "source": "SRC04",
-   "locator": "Espionage allegations section",
+   "quote": "Jim Himes, the committee’s top Democrat, said it is still unclear who Alice Huang is.",
+   "source": "SRC29",
+   "locator": "body",
    "status": "contested",
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F013",
@@ -551,7 +551,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F014",
@@ -567,7 +567,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -583,7 +583,7 @@
    "risk": "sensitive",
    "wording": "According to The New York Times, citing Nvidia employees",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F016",
@@ -599,7 +599,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F017",
@@ -615,12 +615,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F018",
    "type": "fact",
-   "claim": "Huang resigned because of violations of Nvidia's Code of Conduct and Conflict of Interest Policy (company filing)",
+   "claim": "According to Nvidia's Dec 9 filing, Huang resigned because of his violations of the company's Code of Conduct and Conflict of Interest Policy",
    "value": null,
    "unit": null,
    "as_of": "2026-12-09",
@@ -631,7 +631,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F019",
@@ -647,7 +647,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F020",
@@ -663,12 +663,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F021",
    "type": "fact",
-   "claim": "The board's statement credited Huang with building Nvidia over 33 years",
+   "claim": "In the announcement, interim CEO Colette Kress credited Huang with building Nvidia's foundation over 33 years",
    "value": 33,
    "unit": "years",
    "as_of": null,
@@ -679,12 +679,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F022",
    "type": "fact",
-   "claim": "Huang forfeited unvested equity awards worth about $189 million on resigning",
+   "claim": "Huang forfeited all unvested equity awards, valued by Nvidia at about $189 million (at the Nov 11 close, assuming maximum performance achievement)",
    "value": 189,
    "unit": "USD million",
    "as_of": null,
@@ -695,12 +695,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F023",
-   "type": "opinion",
-   "claim": "Huang told the Senate Banking Committee on Dec 3 that the board did not ask him to leave",
+   "type": "fact",
+   "claim": "Huang told the Senate Banking Committee on Dec 3 that he resigned and the board did not ask him to leave",
    "value": null,
    "unit": null,
    "as_of": "2026-12-03",
@@ -711,7 +711,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F024",
@@ -727,7 +727,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F025",
@@ -743,7 +743,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F026",
@@ -759,23 +759,23 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F027",
    "type": "fact",
-   "claim": "On resignation day the stock dove as much as 16% and closed down 4.3%",
+   "claim": "On announcement day the stock fell as much as about 14% before closing down 4.3%",
    "value": null,
    "unit": null,
    "as_of": "2026-11-12",
-   "quote": "After diving as much as 16%, Nvidia’s stock ended the day down by 4.3%",
-   "source": "SRC12",
-   "locator": "para 2",
+   "quote": "Nvidia shares plunged more as much as 16%",
+   "source": "SRC19",
+   "locator": "body; intraday low 148.80 vs prior close 173.73 = -14.3% (SRC26)",
    "status": "verified",
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F028",
@@ -791,7 +791,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F029",
@@ -807,7 +807,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -823,7 +823,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F031",
@@ -839,7 +839,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F032",
@@ -855,7 +855,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F033",
@@ -871,7 +871,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F034",
@@ -887,12 +887,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
    "type": "estimate",
-   "claim": "Nvidia lost $1.16 trillion in market value while Huang was out (FT analysis)",
+   "claim": "According to a Financial Times analysis cited by Al Jazeera, Nvidia lost $1.16 trillion in market value after Huang resigned, and recovered $952 billion of it on the day he returned",
    "value": 1.16,
    "unit": "USD trillion",
    "as_of": null,
@@ -903,7 +903,7 @@
    "risk": "sensitive",
    "wording": "According to a Financial Times analysis cited by Al Jazeera",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F036",
@@ -919,12 +919,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F037",
    "type": "fact",
-   "claim": "Vance, Lutnick and Bessent helped persuade the board (AP)",
+   "claim": "According to the Associated Press, Vice President JD Vance, Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent helped persuade the board",
    "value": null,
    "unit": null,
    "as_of": null,
@@ -935,7 +935,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F038",
@@ -951,23 +951,23 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F039",
    "type": "fact",
-   "claim": "A petition for Huang's return drew more than 200,000 signatures, including over 10,000 current Nvidia employees (self-reported)",
+   "claim": "An online petition (standwithjensen.com) drew more than 200,000 signatures, including, by the site's own count, more than 10,000 current Nvidia employees",
    "value": null,
    "unit": null,
    "as_of": null,
-   "quote": "More than 200,000 people signed a petition for him to return, including over 10,000 current Nvidia employees.",
+   "quote": "More than 200,000 people signed a petition for him to return",
    "source": "SRC17",
    "locator": "body",
    "status": "contested",
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F040",
@@ -983,7 +983,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F041",
@@ -999,7 +999,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -1015,7 +1015,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F043",
@@ -1031,7 +1031,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F044",
@@ -1047,7 +1047,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F045",
@@ -1063,7 +1063,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F046",
@@ -1079,7 +1079,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F047",
@@ -1095,7 +1095,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F048",
@@ -1111,7 +1111,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F049",
@@ -1127,12 +1127,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F050",
    "type": "fact",
-   "claim": "Kress received a $250,000 stipend and $20 million of RSUs for her interim tenure; four executives got $15 million retention awards",
+   "claim": "For her interim tenure Kress received a $250,000 cash stipend and $20 million of RSUs; she and three other executive officers (Parker, Shoquist, Teter) also each received $15 million retention RSUs vesting over two years",
    "value": null,
    "unit": null,
    "as_of": "2026-12-07",
@@ -1143,7 +1143,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F051",
@@ -1159,7 +1159,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -1175,7 +1175,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -1191,7 +1191,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1207,7 +1207,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F055",
@@ -1223,12 +1223,12 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F056",
    "type": "allegation",
-   "claim": "Dec 8: a superseding indictment charged Shuwei 'Sam' Shao with diverting Nvidia-chip servers to China for Megaspeed and its customers; Megaspeed was not charged",
+   "claim": "On Dec 8 a superseding indictment (SDNY) charged Shuwei 'Sam' Shao with conspiring to procure servers with Nvidia chips and divert them to China on behalf of, among others, Megaspeed and its customers; these are allegations and Shao is presumed innocent",
    "value": null,
    "unit": null,
    "as_of": "2026-12-08",
@@ -1239,7 +1239,7 @@
    "risk": "sensitive",
    "wording": "As alleged by the US Attorney's Office (SDNY); the defendant is presumed innocent",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F057",
@@ -1255,7 +1255,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F058",
@@ -1271,7 +1271,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F059",
@@ -1287,7 +1287,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F060",
@@ -1303,7 +1303,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F061",
@@ -1319,7 +1319,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F062",
@@ -1335,7 +1335,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F063",
@@ -1351,7 +1351,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F064",
@@ -1367,7 +1367,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F065",
@@ -1383,7 +1383,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F066",
@@ -1399,7 +1399,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F067",
@@ -1415,7 +1415,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F068",
@@ -1431,7 +1431,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F069",
@@ -1454,7 +1454,7 @@
     ],
     "code": "calc/F069.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F070",
@@ -1477,7 +1477,7 @@
     ],
     "code": "calc/F070.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F071",
@@ -1500,7 +1500,7 @@
     ],
     "code": "calc/F071.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1518,5 +1518,75 @@
    "F069"
   ],
   "confidence": "partial"
- }
+ },
+ "changes": [
+  {
+   "fact": "F004",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F006",
+   "why": "independent fact-check 2026-12-14: contested"
+  },
+  {
+   "fact": "F009",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F010",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F011",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F018",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F021",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F022",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F027",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F035",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F037",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F039",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F050",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F056",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F005",
+   "why": "independent fact-check 2026-12-14: contested"
+  },
+  {
+   "fact": "F012",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F023",
+   "why": "independent fact-check 2026-12-14: reworded/attributed"
+  }
+ ]
 }

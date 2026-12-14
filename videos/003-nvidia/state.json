@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "block_A_running",
+ "stage": "V1_pending",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": null,
+ "waiting_for": "Franco: V1 verdict on story_fr.html + summary_fr.md (angle, score 1-5, one sentence, minutes)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-14T13:00:00Z"
+ "updated": "2026-12-14T13:10:00Z"
 }

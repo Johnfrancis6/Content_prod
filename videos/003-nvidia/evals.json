@@ -1,1 +1,26 @@
-{"video":"003-nvidia","results":[]}
+{
+ "video": "003-nvidia",
+ "results": [
+  {
+   "id": "R1",
+   "stage": "01",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-14",
+   "version": "facts v2",
+   "note": "3 calc script(s) re-run"
+  },
+  {
+   "id": "K1",
+   "stage": "02",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-14",
+   "version": "facts v2"
+  }
+ ]
+}
