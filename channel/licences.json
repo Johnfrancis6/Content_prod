@@ -1155,6 +1155,94 @@
    "url": "https://github.com/johnfrancis6/content_prod/tree/claude/zealous-hopper-deag6z/system/remotion/src/characters",
    "checked": "2026-12-14",
    "status": "ok"
+  },
+  {
+   "id": "LIC-OV-0057",
+   "item": "'Swipe Whoosh' by qubodup (Freesound, found via Openverse), v3 sound base: whip pan whoosh",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id b7ae7822-8ec5-4a82-b6f8-d539b51caa61), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/qubodup/sounds/60007",
+   "checked": "2026-12-14",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "session 16 (sound base v3, test scene); licence 'publicdomain/zero/1.0' read on the sound's own Freesound page 2026-12-14; file in Drive channel/sound_v3/"
+  },
+  {
+   "id": "LIC-OV-0058",
+   "item": "'Bass Impact - Ki_01.mp3' by Kievinay (Freesound, found via Openverse), v3 sound base: impact under a shake",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id d946174b), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/Kievinay/sounds/512389",
+   "checked": "2026-12-14",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "session 16 (sound base v3, test scene); licence 'publicdomain/zero/1.0' read on the sound's own Freesound page 2026-12-14; file in Drive channel/sound_v3/"
+  },
+  {
+   "id": "LIC-OV-0059",
+   "item": "'Keyboard Typing' by fennelliott (Freesound, found via Openverse), v3 sound base: typing gesture",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id 4bfd99d0), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/fennelliott/sounds/379418",
+   "checked": "2026-12-14",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "session 16 (sound base v3, test scene); licence 'publicdomain/zero/1.0' read on the sound's own Freesound page 2026-12-14; file in Drive channel/sound_v3/"
+  },
+  {
+   "id": "LIC-OV-0060",
+   "item": "'G28-10-Indoor Crowd Murmur - Constant.wav' by craigsmith (Freesound, found via Openverse), v3 sound base: ambience: audience in a hall",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id 9783c4b5), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/craigsmith/sounds/438369",
+   "checked": "2026-12-14",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "session 16 (sound base v3, test scene); licence 'publicdomain/zero/1.0' read on the sound's own Freesound page 2026-12-14; file in Drive channel/sound_v3/"
+  },
+  {
+   "id": "LIC-OV-0061",
+   "item": "'bell ding 1.wav' by 5ro4 (Freesound, found via Openverse), v3 sound base: idea symbol (light bulb)",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id 252fc88e), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/5ro4/sounds/611113",
+   "checked": "2026-12-14",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "session 16 (sound base v3, test scene); licence 'publicdomain/zero/1.0' read on the sound's own Freesound page 2026-12-14; file in Drive channel/sound_v3/"
+  },
+  {
+   "id": "LIC-OV-0062",
+   "item": "'Pop 2' by greenvwbeetle (Freesound, found via Openverse), v3 sound base: comic symbol pop (question, anger)",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id 7b1f829e), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/greenvwbeetle/sounds/244654",
+   "checked": "2026-12-14",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "session 16 (sound base v3, test scene); licence 'publicdomain/zero/1.0' read on the sound's own Freesound page 2026-12-14; file in Drive channel/sound_v3/"
+  },
+  {
+   "id": "LIC-OV-0063",
+   "item": "'cartoon pop or drip' by AlaskaRobotics (Freesound, found via Openverse), v3 sound base: sweat drop symbol",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id 784e2334), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/AlaskaRobotics/sounds/221091",
+   "checked": "2026-12-14",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "session 16 (sound base v3, test scene); licence 'publicdomain/zero/1.0' read on the sound's own Freesound page 2026-12-14; file in Drive channel/sound_v3/"
+  },
+  {
+   "id": "LIC-OV-0064",
+   "item": "'Impact' by chriskalos (Freesound, found via Openverse), v3 sound base: impact candidate",
+   "kind": "sfx",
+   "source": "Openverse API (openverse id 210a2965), file = Freesound HQ preview",
+   "url": "https://freesound.org/people/chriskalos/sounds/172779",
+   "checked": "2026-12-14",
+   "status": "refused",
+   "licence": "CC BY 4.0 on its Freesound page (Openverse listed it as CC0)",
+   "notes": "refused, session 16: Openverse's licence label was wrong; credit would be required. Lesson: always read the Freesound page"
   }
  ]
 }

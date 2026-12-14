@@ -1,0 +1,10 @@
+# Sound lessons (v3) — one line per answer from Franco
+
+Read by block D session 3 before writing `sound_plan_fr.md`. Newest last. Format: date · source · lesson.
+
+- 2026-12-14 · session 16, Q1 · Effects are **mixed**: realistic, quiet foley for gestures (handshake, signing, typing, stamp); small soft cartoon sounds only on comic symbols (pop, drip, ding).
+- 2026-12-14 · session 16, Q2 · Music: **one cue per story turn**, under the voice, rising in the gaps, and **cut** on reveals and impacts (silence during the 0.6–1 s hold, D-93).
+- 2026-12-14 · session 16, Q3 · Sources: **Freesound CC0 via Openverse** and **Franco's sounds** (Drive `inbox/sounds/`). **No code-made sounds** in v3 (D-53's hook noise stays a 001/002 exception).
+- 2026-12-14 · session 16, Q4 · **No sonic signature** for now (the dime coin sounds stay in the kit, unused by default); ask again later, like the visual signature (D-93).
+- 2026-12-14 · session 16, check · Openverse's licence label can be wrong (an "Impact" listed CC0 was CC BY 4.0 on Freesound): **always read the licence on the sound's own Freesound page**.
+- 2026-12-14 · session 16, check · Kit ambiences can hide loud one-off noises (KIT_OFF peaks at −3 dBFS over a −40 dB bed): **pick a steady segment** before setting the level.
