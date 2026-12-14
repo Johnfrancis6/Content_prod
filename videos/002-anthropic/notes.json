@@ -2303,5 +2303,18 @@
   "closed_by": "A5",
   "evidence": "07_publish/thumbnails/thumb_A_orange.png (media.json); licence LIC-GEM-0002",
   "resolution": "Applied. Bible points he set aside for this thumbnail: the Claude mark is drawn by the image model (not in code) and the thumbnail shows a scene that is not in the video (the video's palette and characters are not used)."
+ },
+ {
+  "id": "N0190",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "publication (G4)",
+  "severity": "minor",
+  "problem": "Franco uploaded 002 to YouTube (2026-12-14, chat): https://youtu.be/xZJdzIk9I0A.",
+  "status": "closed",
+  "closed_by": "franco",
+  "evidence": "chat 2026-12-14 (session 16); upload folder Drive videos/002-anthropic/00_PUBLISH/",
+  "resolution": "Published: https://youtu.be/xZJdzIk9I0A. Title used, G4 score and minutes not given in chat (not recorded)."
  }
 ]

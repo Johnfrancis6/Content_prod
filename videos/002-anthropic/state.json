@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "stage": "G4_pending",
+ "stage": "published",
  "locks": {
   "facts": 6,
   "script": 15,
@@ -8,12 +8,12 @@
   "picture": 2,
   "mix": 1
  },
- "waiting_for": "Franco: G4 (title pick, score 1-5 + sentence + minutes), then upload; link back",
+ "waiting_for": "Franco (optional): title used, G4 score 1-5 + sentence",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-14T11:45:00Z"
+ "updated": "2026-12-14T12:00:00Z"
 }

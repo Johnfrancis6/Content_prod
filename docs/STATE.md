@@ -3,14 +3,14 @@ System v3 (`docs/v3/`, CLAUDE.md). Older history: Git log (v2 history and pipeli
 
 ## Where we are
 - **001-nvidia**: published 2026-12-06, https://youtu.be/wxtdeFH8ETw.
-- **002-anthropic**: production done (final_v2, −14.3 LUFS). Upload folder on Drive `videos/002-anthropic/00_PUBLISH/` (video, thumbnail, subtitles, description, titles, upload guide). Waiting for Franco: title pick, G4 score, upload, link back → `state.json` `published`.
+- **002-anthropic**: published 2026-12-14, https://youtu.be/xZJdzIk9I0A (upload folder Drive `videos/002-anthropic/00_PUBLISH/`). G4 score not given.
 - **v3 ready** (D-90–D-94): characters drawn in code (D-92), animation grammar (D-93), sound (D-94: Franco brings sounds and voices, the agent spots and mixes; light sound; expressive narrator; few voices; length follows the story, no upper limit). Phase 2 closed (session 16, `docs/v3/HANDOVER_sound.md`).
 - **Next: video 003, block A** (`docs/v3/blocks/A.md`), when Franco gives subject + angle (5 lines).
 
 ## Open points
 - v3 voice: a tool that picks the narrator's reference clip by tone (Franco makes one clip per tone) — first job of 003 block C session 2.
 - Session target ≤ 12 was set for ≈ 15 min; longer videos: re-measure on 003.
-- Ideas proposed to Franco, not decided: merge animatic and picture sessions; write the sound table at V3 so Franco gathers sounds during the picture; a library of Franco's sounds reused across videos.
+- Animatic (C) and picture (D) stay **separate sessions** (Franco, 2026-12-14). Not decided: write the sound table at V3 so Franco gathers sounds during the picture; a library of Franco's sounds reused across videos.
 - Sound test scene with Franco's sounds: table `docs/v3/channel/sound_test_plan_fr.md`, Drive `inbox/sounds/scene_test/` (empty).
 - PU5 for 001 (average percentage viewed) and Test & compare on the channel: not checked.
 
