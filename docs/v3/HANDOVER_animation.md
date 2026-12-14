@@ -15,12 +15,15 @@ Render 40 s scene: 46 s per version (≈ 1.1 s per second of video, incl. ≈ 5 
 ## Franco's score
 **5/5** on the test scene (2026-12-14).
 
+## Closed
+Franco approved session 15 ("Oui, j'approuve", 2026-12-14, score 5/5).
+
 ## Open for Franco
 - A channel signature detail (point 10): later.
 - Real-person variants (era, evening) must be described first and OK'd, like a new character.
 
 ## Next step
-Session 16 — sound base (D-91 order): brief `docs/briefs/session_16_sound.md`. Waits for Franco's approval of session 15.
+Session 16 — sound base (D-91 order): brief `docs/briefs/session_16_sound.md`. Session 15 approved; session 16 starts when Franco opens it.
 
 ## Prompt for the next session
 "You are session 16 of Whose Dime: sound base v3. Read CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/HANDOVER_animation.md and docs/v3/channel/animation.md, then the brief docs/briefs/session_16_sound.md. Talk to Franco in French. Do not touch the files video 002's sessions still use."

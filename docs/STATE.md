@@ -10,7 +10,7 @@ Readiness: production may start (gate U7 signed off by Franco, 2026-12-09)
   - **U7 Closeout: done, gate U7 signed off (D-87, 2026-12-09)** — sweep, D-83 list reduced to 5 items, summary `docs/upgrade/U7_resume_fr.md`. D-43 look = step in block B; SY1 from gate minutes; sessions talk to Franco in English.
   - **U7b Launch skill: done (2026-12-09)** — `/wd-video 002` picks the next block. Evidence `docs/upgrade/U7b.md`.
 - **Video 002-anthropic**: G1 approved (2026-12-11, score 3), G2 approved (2026-12-13, score 4, animatic v4), G3 approved (score 4, final_v1 −14.3 LUFS). **Block E s2 (2026-12-14)**: picture lock 2, final_v2 (N0182–N0188 fixed, independent re-check, PU1 0 fail); waiting for Franco's thumbnail OK (`views/G4_review.md`). See `videos/002-anthropic/HANDOVER.md`.
-- **v3 redesign (D-90, D-91), applies from 003**: phase 1 drafts in `docs/v3/`; session 14 characters done (D-92, 4.5/5); **session 15 animation done** (D-93, test scene 5/5; `docs/v3/HANDOVER_animation.md`), waiting for Franco's approval. Next: session 16 sound (`docs/briefs/session_16_sound.md`).
+- **v3 redesign (D-90, D-91), applies from 003**: phase 1 drafts in `docs/v3/`; session 14 characters done (D-92, 4.5/5); **session 15 animation done** (D-93, test scene 5/5; `docs/v3/HANDOVER_animation.md`), approved by Franco. Next: session 16 sound (`docs/briefs/session_16_sound.md`).
 - `docs/next_video_improvements.md` (D-83): the 5 items for 002 not yet in the system.
 
 ## Open points
