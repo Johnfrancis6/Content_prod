@@ -54,4 +54,4 @@ CLAUDE.md (≈ 300 in v3) + this file (≈ 600) + `sessions.md` (≈ 450) + one 
 How a session is counted: `sessions.md`.
 
 ## Channel sessions with Franco (phase 2, before 003, not counted per video)
-In this order (D-91): **Characters** (new cut-out base: generator drawings, described first, cut into layers) → **Animation** (camera, timing, speed) → **Sound** (studio practice first, Franco's sounds, lessons file).
+In this order (D-91): **Characters** (done, D-92: "sticker" style drawn in code, card `docs/v3/channel/characters.md`) → **Animation** (camera, timing, speed) → **Sound** (studio practice first, Franco's sounds, lessons file).
