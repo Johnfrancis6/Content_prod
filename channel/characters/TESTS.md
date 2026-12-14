@@ -14,3 +14,5 @@ Price per call: not returned by the Cloudflare models API (unverified). Licences
 ## 2026-12-13 evening: Franco's sticker as reference
 - Six flux-2-dev calls with the sticker as reference: all refused, `4006` "daily free allocation of 10,000 neurons" used up (the day's earlier tests used it). The allocation resets at 00:00 UTC (Cloudflare's own message; reset time not yet checked here).
 - Meanwhile: six variants **drawn in code** (SVG, same grammar: round head, thick outline, flat fills, stick limbs, mitten hands): `explore/sticker_variants_code_v1.html`, rendered with Chromium.
+- 2026-12-14 00:10 UTC: six flux-2-klein-4b calls, still `4006` (allocation not yet back; reset time unverified, maybe shared with other sessions on the account).
+- Coded variants v2 (`explore/sticker_variants_code_v2.html`): half-lidded eyes, spiky hair, curved arms, mitten hands with thumb or pointing finger, darker lapels, 7 eye sets and 6 mouths in code, props (cocktail, laptop, cheque, mug, notepad).
