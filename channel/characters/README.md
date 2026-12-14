@@ -18,13 +18,16 @@ Code: `system/remotion/src/characters/`. Data: `system/remotion/src/characters/c
 | face | beard (full, stubble, moustache), glasses (round, square), nose line, chin cleft | `turn` (−1…1), `look` |
 | eyes | open, lid, smug, happy, worried, squint, wide, closed | `blink` (0…1) |
 | brows | neutral, raised, worried, angry, skeptic, flat (thick option) | expression |
-| mouth | line, smirk, smile, grin, frown, wavy, o, shout + **speech** | `talk` (0…1, over any mouth) |
+| mouth | line, smirk, smile, grin, frown, wavy, o, shout + **speech** in 4 shapes (open, wide, round, closed) | `talk` (0…1) + `lip` (from `lipsync.py` data via `useLips`/`lipsAt`) |
 | arms over head | for hand-to-face poses (`over`) | pose |
 
 **Vocabulary** (`library.ts`): 15 poses (wide, stop, idea, idle, point, present, wave, shrug, cheer, think, hips, crossed, hold, explain, facepalm) and 12 expressions (neutral, happy, laugh, smug, blase, skeptic, worried, angry, surprised, sad, suspicious, shout).
 **Acting helpers** (`anim.ts`): `keys()` keyframes, `blink()` natural blinks, `breath()`, `talk()` syllables from line times (or `talkFromEnvelope()` from the voice), `mixPose()` pose blends, and two engines:
 - **`walkPath(t, t0, steps)`**: walk with **planted feet**. Each foot is planted 60 % of the cycle and does not slide (the body moves at stride × steps/s); the other swings in an arc; knees bend (IK); legs close in to a near-profile while walking (`narrow`); the body bobs (highest when the legs pass), the head follows a little late, slight forward lean, opposite arm swing with the forward elbow bent, and a settle when it stops. Default 1.9 steps/s, stride 80 units (`WALK`). `walkDistance(steps, scale)` tells where the walk ends. Check: `WalkTest` (ground ticks).
 - **`perform(t, beats)`**: gestures that read. Anticipation 0.15 s → eased move 0.45 s with a 6 % overshoot → settle 0.25 s → **hold ≥ 0.8 s** (living hold, small drift) → return 0.5 s; the head nods and the body leans with each move. `checkBeats()` lists beats held less than 0.8 s. One gesture per idea, ≥ 0.3 s between two.
+
+**Line weight**: every stroke is `n × --lk`; the character sets `--lk` from `scale × zoom` (`LINE`: ref 1.15, exponent 0.8), so pass the camera `zoom`; sheets use `lineK={1}`. Measured: at 2.2× zoom the outline is ≈ 17 % thicker on screen instead of 120 %.
+**Version** 1.1 (`BASE_VERSION`); regression: `system/characters/check_sheets.py` (refs in `system/characters/ref/`). **Voice** per recurring character: `voice` in `characters.json`.
 
 ## Use in a scene
 ```tsx
@@ -39,7 +42,7 @@ import {blink, talk, mixPose, seg} from '../characters/anim';
 `x, y` = feet in the scene; `scale` 1 = 600 px tall. `extra(seed)` gives stable background extras.
 
 ## Renders
-`cd system/remotion && npx remotion still src/characters/index.ts CastSheet-<id> out.png` (sheet: 8 expressions + 8 poses), `CastLineup`, `npx remotion render src/characters/index.ts CharDemo out.mp4` (13 s acting test), `WalkTest` (walk check). This entry does not touch 002's `src/Root.tsx`.
+`cd system/remotion && npx remotion still src/characters/index.ts CastSheet-<id> out.png` (sheet: 8 expressions + 8 poses), `CastLineup`, `npx remotion render src/characters/index.ts CharDemo out.mp4` (13 s acting test), `WalkTest` (walk check), `LipTest` (real voice lip-sync + camera push-in; needs the git-ignored audio in `public/chartest/`). This entry does not touch 002's `src/Root.tsx`.
 
 ## Files here
 `MEDIA.md` (Drive renders), `TESTS.md` (generator tests, 2026-12-13/14), `explore/` (HTML drafts v1, v2, Musk).

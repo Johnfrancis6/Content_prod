@@ -24,6 +24,9 @@ export type CharacterDef = {
   accent?: string; // small accessory colour (hair tie, badge)
   default_expr?: ExprName;
   default_prop?: PropName;
+  // the character's voice, kept for every video it appears in (null until its first speaking video sets it)
+  voice?: {ref_clip: string; drive: string; engine: string; licence_id: string; first_video: string} | null;
+  base_version?: string;
 };
 
 export type ArmPose = {a: number; b: number; hand?: HandKind; behind?: boolean; over?: boolean}; // over: drawn in front of the head (hand at the face); a: upper arm from straight down, outward +; b: elbow bend

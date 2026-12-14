@@ -4,10 +4,13 @@ import {ARM, FACE, HIP, INK, LEG, LIMB, LW, NECK, SHOULDER, shade} from './style
 import {ArmPose, BrowKind, CharacterDef, EyeKind, HairStyle, HandKind, HeadShape, MouthKind, PropName} from './types';
 
 const P = (d: string, fill: string, sw = 0, extra: React.SVGProps<SVGPathElement> = {}) => (
-  <path d={d} fill={fill} stroke={sw ? INK : 'none'} strokeWidth={sw} strokeLinejoin="round" strokeLinecap="round" {...extra} />
+  <path d={d} fill={fill} stroke={sw ? INK : 'none'} style={{strokeWidth: lw(sw)}} strokeLinejoin="round" strokeLinecap="round" {...extra} />
 );
-const L = (d: string, w = 5, color = INK) => <path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
+const L = (d: string, w = 5, color = INK) => <path d={d} fill="none" stroke={color} style={{strokeWidth: lw(w)}} strokeLinecap="round" strokeLinejoin="round" />;
 const rad = (d: number) => (d * Math.PI) / 180;
+// line weight: every stroke is n × --lk (set on the character's root from scale × camera zoom), so lines keep
+// the same thickness on screen in a wide shot and in a close-up
+export const lw = (n: number) => `calc(${n}px * var(--lk, 1))`;
 
 // ---------- head ----------
 const HEADS: Record<HeadShape, string> = {
@@ -25,7 +28,7 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
     case 'ponytail':
       return {
         back: P('M300 110 Q356 96 352 168 Q346 214 322 226 Q338 170 300 150Z', c, 6),
-        front: <>{P('M80 168 Q72 60 200 54 Q330 52 322 168 Q300 112 236 104 Q244 120 230 128 Q200 100 150 108 Q104 118 80 168Z', c, 6)}<circle cx={314} cy={118} r={12} fill={accent} stroke={INK} strokeWidth={4} /></>,
+        front: <>{P('M80 168 Q72 60 200 54 Q330 52 322 168 Q300 112 236 104 Q244 120 230 128 Q200 100 150 108 Q104 118 80 168Z', c, 6)}<circle cx={314} cy={118} r={12} fill={accent} stroke={INK} style={{strokeWidth: lw(4)}} /></>,
       };
     case 'slick':
       return {front: <>{P('M84 150 Q90 54 210 50 Q318 54 318 150 Q296 98 238 92 Q170 86 128 104 Q100 120 84 150Z', c, 6)}{L('M130 82 Q200 64 270 80 M118 100 Q200 80 290 96', 4, shade(c, 0.8))}</>};
@@ -45,14 +48,14 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
     case 'short':
       return {front: P('M82 160 Q80 56 200 52 Q320 56 318 160 Q300 104 240 98 Q200 108 160 98 Q100 104 82 160Z', c, 6)};
     case 'bun':
-      return {back: <circle cx={200} cy={44} r={36} fill={c} stroke={INK} strokeWidth={6} />, front: P('M80 168 Q76 58 200 54 Q324 58 320 168 Q300 110 200 104 Q100 110 80 168Z', c, 6)};
+      return {back: <circle cx={200} cy={44} r={36} fill={c} stroke={INK} style={{strokeWidth: lw(6)}} />, front: P('M80 168 Q76 58 200 54 Q324 58 320 168 Q300 110 200 104 Q100 110 80 168Z', c, 6)};
     case 'buzz':
       return {front: P('M84 150 Q90 60 200 58 Q310 60 316 150 Q290 104 200 100 Q110 104 84 150Z', c, 0, {opacity: 0.85})};
   }
 };
 
 // ---------- face ----------
-export type FaceState = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind; blink: number; talk: number; turn: number; look: number};
+export type FaceState = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind; blink: number; talk: number; turn: number; look: number; lip?: LipShape};
 const eyePos = (turn: number, look = 0): [[number, number], [number, number]] => {
   const g = FACE.eyeGap * (1 - 0.22 * Math.abs(turn));
   const cx = FACE.cx + 24 * turn + 5 * look;
@@ -65,7 +68,7 @@ const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number}> = ({k, at:
   const dot = (r: number) => <ellipse cx={x} cy={y} rx={r} ry={r * 1.3 * open} fill={INK} />;
   switch (k) {
     case 'open': return dot(8);
-    case 'wide': return <><ellipse cx={x} cy={y} rx={15} ry={18 * open} fill="#fff" stroke={INK} strokeWidth={5} /><ellipse cx={x} cy={y + 2} rx={6} ry={8 * open} fill={INK} /></>;
+    case 'wide': return <><ellipse cx={x} cy={y} rx={15} ry={18 * open} fill="#fff" stroke={INK} style={{strokeWidth: lw(5)}} /><ellipse cx={x} cy={y + 2} rx={6} ry={8 * open} fill={INK} /></>;
     case 'lid': return lid(10);
     case 'smug': return lid(7);
     case 'squint': return lid(5);
@@ -89,10 +92,17 @@ const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; we
   return <>{one(at[0], tl, ll)}{one(at[1], -tr, lr)}</>;
 };
 
-const Mouth: React.FC<{k: MouthKind; talk: number; x: number; y: number}> = ({k, talk, x, y}) => {
+export type LipShape = 'o' | 'w' | 'r' | 'c';
+const Mouth: React.FC<{k: MouthKind; talk: number; x: number; y: number; shape?: LipShape}> = ({k, talk, x, y, shape = 'o'}) => {
   const tongue = (w: number, yy: number) => P(`M${x - w} ${yy} Q${x} ${yy - 7} ${x + w} ${yy} Q${x} ${yy + 6} ${x - w} ${yy}Z`, '#e0606a');
   if (talk > 0.04 || k === 'talk') {
     const o = k === 'talk' ? Math.max(talk, 0.6) : talk;
+    if (shape === 'c') return L(`M${x - 18} ${y} L${x + 18} ${y}`); // lips pressed (m, b, p)
+    if (shape === 'r') return <ellipse cx={x} cy={y + 4} rx={9 + 3 * o} ry={6 + 12 * o} fill={INK} />; // o, u
+    if (shape === 'w') { // e, i: wide, teeth showing
+      const ww = 26 + 4 * o, hh = 3 + 13 * o;
+      return <>{P(`M${x - ww} ${y - 4} Q${x} ${y - 7} ${x + ww} ${y - 4} Q${x + ww * 0.8} ${y - 4 + hh} ${x} ${y - 4 + hh} Q${x - ww * 0.8} ${y - 4 + hh} ${x - ww} ${y - 4}Z`, INK)}{hh > 7 ? P(`M${x - ww * 0.8} ${y - 3} Q${x} ${y - 5} ${x + ww * 0.8} ${y - 3} L${x + ww * 0.75} ${y + 1} Q${x} ${y} ${x - ww * 0.75} ${y + 1}Z`, '#fff') : null}</>;
+    }
     const w = 22 - 6 * o, h = 4 + 24 * o;
     return <>{P(`M${x - w} ${y - 6} Q${x} ${y - 9} ${x + w} ${y - 6} Q${x + w * 0.9} ${y - 6 + h} ${x} ${y - 6 + h} Q${x - w * 0.9} ${y - 6 + h} ${x - w} ${y - 6}Z`, INK)}{o > 0.45 ? tongue(w * 0.5, y - 6 + h * 0.75) : null}</>;
   }
@@ -124,9 +134,9 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
       <Eye k={s.eyes} at={at[0]} open={s.blink} />
       <Eye k={s.eyes} at={at[1]} open={s.blink} />
       <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
-      {def.glasses === 'round' && <>{at.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={31} fill="rgba(255,255,255,0.2)" stroke={INK} strokeWidth={6} />)}{L(`M${at[0][0] + 31} ${at[0][1]} L${at[1][0] - 31} ${at[1][1]}`, 6)}</>}
-      {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} strokeWidth={6} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
-      <Mouth k={s.mouth} talk={s.talk} x={mx} y={FACE.mouthY + (def.beard === 'full' ? 22 : 0)} />
+      {def.glasses === 'round' && <>{at.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={31} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 31} ${at[0][1]} L${at[1][0] - 31} ${at[1][1]}`, 6)}</>}
+      {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
+      <Mouth k={s.mouth} talk={s.talk} shape={s.lip} x={mx} y={FACE.mouthY + (def.beard === 'full' ? 22 : 0)} />
     </>
   );
 };
@@ -153,12 +163,12 @@ export const Outfit: React.FC<{o: CharacterDef['outfit']; accent?: string}> = ({
       {o.kind === 'trench' && <>
         {P('M156 268 L200 316 L244 268', shade(c, 0.8), 4.5)}
         {P('M140 380 L262 380 L262 398 L140 398Z', shade(c, 0.7), 4)}
-        <rect x={192} y={378} width={18} height={22} fill="none" stroke={INK} strokeWidth={4} />
+        <rect x={192} y={378} width={18} height={22} fill="none" stroke={INK} style={{strokeWidth: lw(4)}} />
         <circle cx={182} cy={340} r={4} fill={INK} /><circle cx={218} cy={340} r={4} fill={INK} />
       </>}
       {o.kind === 'dress' && L('M168 268 Q200 296 232 268', 4.5)}
-      {o.detail === 'chip' && <><rect x={182} y={330} width={36} height={36} rx={3} fill="#b8f2c9" stroke={INK} strokeWidth={4} />{L('M190 330 v-8 M200 330 v-8 M210 330 v-8 M190 366 v8 M200 366 v8 M210 366 v8', 3)}</>}
-      {o.detail === 'badge' && <g transform="rotate(-8 200 300)"><rect x={186} y={292} width={40} height={22} rx={3} fill="#fff" stroke={INK} strokeWidth={3.5} /><rect x={192} y={300} width={28} height={6} fill={accent} /></g>}
+      {o.detail === 'chip' && <><rect x={182} y={330} width={36} height={36} rx={3} fill="#b8f2c9" stroke={INK} style={{strokeWidth: lw(4)}} />{L('M190 330 v-8 M200 330 v-8 M210 330 v-8 M190 366 v8 M200 366 v8 M210 366 v8', 3)}</>}
+      {o.detail === 'badge' && <g transform="rotate(-8 200 300)"><rect x={186} y={292} width={40} height={22} rx={3} fill="#fff" stroke={INK} style={{strokeWidth: lw(3.5)}} /><rect x={192} y={300} width={28} height={6} fill={accent} /></g>}
       {o.detail === 'pocket' && P('M218 300 L246 300 L244 322 L220 322Z', shade(c, 0.8), 3.5)}
     </>
   );
@@ -245,15 +255,15 @@ export const Legs: React.FC<{lift?: number; feet?: FeetState; angles?: [number, 
 
 // ---------- props: drawn with the grip point at the origin ----------
 export const PROPS: Record<PropName, React.ReactNode> = {
-  cocktail: <g transform="translate(-20 -8)"><path d="M0 0 L42 0 L24 34 L18 34 Z" fill="#ff8c42" stroke={INK} strokeWidth={4} strokeLinejoin="round" /><path d="M4 0 L38 0 L33 9 L9 9Z" fill="#ffd166" /><path d="M21 34 L21 50 M10 52 L32 52" stroke={INK} strokeWidth={4} strokeLinecap="round" /><circle cx={40} cy={-2} r={9} fill="#ffd166" stroke={INK} strokeWidth={3} /><path d="M30 0 L44 -24" stroke="#d62828" strokeWidth={4} /></g>,
-  laptop: <g transform="translate(-44 -20) rotate(-12 43 28)"><rect x={0} y={0} width={86} height={56} rx={6} fill="#c9d1d9" stroke={INK} strokeWidth={5} /><circle cx={43} cy={28} r={7} fill="#fff" /></g>,
-  cheque: <g transform="translate(-10 -46) rotate(-14 46 22)"><rect x={0} y={0} width={92} height={44} fill="#e8f5e0" stroke={INK} strokeWidth={4.5} /><path d="M10 14 H50 M10 28 H72" stroke="#6a8f5c" strokeWidth={3.5} /><circle cx={74} cy={14} r={6} fill="#2d6a4f" /></g>,
-  mug: <g transform="translate(-18 -28)"><path d="M0 0 L44 0 L40 48 L4 48 Z" fill="#fff" stroke={INK} strokeWidth={5} strokeLinejoin="round" /><path d="M44 10 q16 2 12 16 q-4 10 -14 8" stroke={INK} strokeWidth={5} fill="none" /><path d="M14 -12 q-6 -10 0 -18 M28 -12 q-6 -10 0 -18" stroke="#999" strokeWidth={3} fill="none" /></g>,
-  notepad: <g transform="translate(-28 -60) rotate(-6 28 37)"><rect x={0} y={0} width={56} height={74} rx={3} fill="#fffdf2" stroke={INK} strokeWidth={5} /><path d="M10 20 H46 M10 34 H46 M10 48 H34" stroke="#9aa" strokeWidth={3} /></g>,
-  pen: <path d="M-14 14 L28 -30" stroke="#1d3557" strokeWidth={8} strokeLinecap="round" />,
-  phone: <g transform="translate(-14 -50)"><rect x={0} y={0} width={30} height={54} rx={6} fill="#2b2d42" stroke={INK} strokeWidth={4} /><rect x={5} y={7} width={20} height={36} rx={2} fill="#8ecae6" /></g>,
-  mic: <g transform="translate(-6 -64)"><rect x={2} y={22} width={10} height={50} rx={4} fill="#333" stroke={INK} strokeWidth={3} /><circle cx={7} cy={14} r={16} fill="#888" stroke={INK} strokeWidth={4} /></g>,
-  briefcase: <g transform="translate(-40 6)"><rect x={0} y={10} width={80} height={56} rx={6} fill="#7b4b2a" stroke={INK} strokeWidth={5} /><path d="M28 10 V0 H52 V10" fill="none" stroke={INK} strokeWidth={5} /></g>,
-  paper: <g transform="translate(-30 -70) rotate(4 30 40)"><rect x={0} y={0} width={60} height={80} fill="#fff" stroke={INK} strokeWidth={4.5} /><path d="M10 16 H50 M10 28 H50 M10 40 H50 M10 52 H38" stroke="#bbb" strokeWidth={3} /></g>,
-  banknotes: <g transform="translate(-36 -30) rotate(-10 36 18)"><rect x={0} y={0} width={72} height={36} fill="#9bd29b" stroke={INK} strokeWidth={4} /><rect x={6} y={-8} width={72} height={36} fill="#b7e4b7" stroke={INK} strokeWidth={4} /><circle cx={42} cy={10} r={8} fill="none" stroke="#2d6a4f" strokeWidth={3} /></g>,
+  cocktail: <g transform="translate(-20 -8)"><path d="M0 0 L42 0 L24 34 L18 34 Z" fill="#ff8c42" stroke={INK} style={{strokeWidth: lw(4)}} strokeLinejoin="round" /><path d="M4 0 L38 0 L33 9 L9 9Z" fill="#ffd166" /><path d="M21 34 L21 50 M10 52 L32 52" stroke={INK} style={{strokeWidth: lw(4)}} strokeLinecap="round" /><circle cx={40} cy={-2} r={9} fill="#ffd166" stroke={INK} style={{strokeWidth: lw(3)}} /><path d="M30 0 L44 -24" stroke="#d62828" style={{strokeWidth: lw(4)}} /></g>,
+  laptop: <g transform="translate(-44 -20) rotate(-12 43 28)"><rect x={0} y={0} width={86} height={56} rx={6} fill="#c9d1d9" stroke={INK} style={{strokeWidth: lw(5)}} /><circle cx={43} cy={28} r={7} fill="#fff" /></g>,
+  cheque: <g transform="translate(-10 -46) rotate(-14 46 22)"><rect x={0} y={0} width={92} height={44} fill="#e8f5e0" stroke={INK} style={{strokeWidth: lw(4.5)}} /><path d="M10 14 H50 M10 28 H72" stroke="#6a8f5c" style={{strokeWidth: lw(3.5)}} /><circle cx={74} cy={14} r={6} fill="#2d6a4f" /></g>,
+  mug: <g transform="translate(-18 -28)"><path d="M0 0 L44 0 L40 48 L4 48 Z" fill="#fff" stroke={INK} style={{strokeWidth: lw(5)}} strokeLinejoin="round" /><path d="M44 10 q16 2 12 16 q-4 10 -14 8" stroke={INK} style={{strokeWidth: lw(5)}} fill="none" /><path d="M14 -12 q-6 -10 0 -18 M28 -12 q-6 -10 0 -18" stroke="#999" style={{strokeWidth: lw(3)}} fill="none" /></g>,
+  notepad: <g transform="translate(-28 -60) rotate(-6 28 37)"><rect x={0} y={0} width={56} height={74} rx={3} fill="#fffdf2" stroke={INK} style={{strokeWidth: lw(5)}} /><path d="M10 20 H46 M10 34 H46 M10 48 H34" stroke="#9aa" style={{strokeWidth: lw(3)}} /></g>,
+  pen: <path d="M-14 14 L28 -30" stroke="#1d3557" style={{strokeWidth: lw(8)}} strokeLinecap="round" />,
+  phone: <g transform="translate(-14 -50)"><rect x={0} y={0} width={30} height={54} rx={6} fill="#2b2d42" stroke={INK} style={{strokeWidth: lw(4)}} /><rect x={5} y={7} width={20} height={36} rx={2} fill="#8ecae6" /></g>,
+  mic: <g transform="translate(-6 -64)"><rect x={2} y={22} width={10} height={50} rx={4} fill="#333" stroke={INK} style={{strokeWidth: lw(3)}} /><circle cx={7} cy={14} r={16} fill="#888" stroke={INK} style={{strokeWidth: lw(4)}} /></g>,
+  briefcase: <g transform="translate(-40 6)"><rect x={0} y={10} width={80} height={56} rx={6} fill="#7b4b2a" stroke={INK} style={{strokeWidth: lw(5)}} /><path d="M28 10 V0 H52 V10" fill="none" stroke={INK} style={{strokeWidth: lw(5)}} /></g>,
+  paper: <g transform="translate(-30 -70) rotate(4 30 40)"><rect x={0} y={0} width={60} height={80} fill="#fff" stroke={INK} style={{strokeWidth: lw(4.5)}} /><path d="M10 16 H50 M10 28 H50 M10 40 H50 M10 52 H38" stroke="#bbb" style={{strokeWidth: lw(3)}} /></g>,
+  banknotes: <g transform="translate(-36 -30) rotate(-10 36 18)"><rect x={0} y={0} width={72} height={36} fill="#9bd29b" stroke={INK} style={{strokeWidth: lw(4)}} /><rect x={6} y={-8} width={72} height={36} fill="#b7e4b7" stroke={INK} style={{strokeWidth: lw(4)}} /><circle cx={42} cy={10} r={8} fill="none" stroke="#2d6a4f" style={{strokeWidth: lw(3)}} /></g>,
 };

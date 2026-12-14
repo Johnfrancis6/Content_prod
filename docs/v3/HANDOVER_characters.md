@@ -11,6 +11,13 @@
 ## v2 (Franco: walk properly, readable gestures)
 - `walkPath()`: planted feet, IK knees, feet, near-profile legs; `perform()` gesture timing (antic 0.15, move 0.45, settle 0.25, hold ≥ 0.8, back 0.5); poses wide, stop, idea; `WalkTest`; `CharDemo` v2, 13 s (render ≈ 19 s). Drive `channel/characters/v2/`, listed in `MEDIA.md`.
 
+## v3 (Franco: OK on points 1–4)
+- Lip-sync from the real voice: `system/characters/lipsync.py` (per-voice percentile shapes), `useLips`, `lipsAt`, 4 mouth shapes; `LipTest` on two 002 lines.
+- Constant line weight under camera zoom (`--lk`, `lineFactor`).
+- Base version 1.1 + visual regression `system/characters/check_sheets.py` (refs; catches a 1-unit outline change: 40 dB < 50).
+- `voice` field per character (null until its first speaking video).
+- Points 5–9 (true profile/back views, sitting and other body positions, two-hand props and small actions, era/outfit variants, comic symbols) → session 15. Points 10–11 (a channel signature detail, characters in dark looks) wait for Franco.
+
 ## Franco's score
 4.5/5 on v2 (2026-12-14). Session cost so far: $8.44 (get_session `usage.cost_usd`, whole session 14: tests, 3 drafts, package, v2); context 31 %.
 

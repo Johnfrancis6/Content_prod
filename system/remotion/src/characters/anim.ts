@@ -164,3 +164,14 @@ export const checkBeats = (beats: Beat[]) => {
   });
   return w;
 };
+
+// ======================= lip-sync from the real voice =======================
+// Data: system/characters/lipsync.py voice.wav → voice.lips.json (per frame: open 0..1, shape o/w/r/c).
+export type Lips = {fps: number; open: number[]; shape: string; duration_s: number};
+/** Mouth state at time t (seconds from the start of that audio): {talk, lip}. */
+export const lipsAt = (lips: Lips | null, t: number) => {
+  if (!lips || t < 0) return {talk: 0, lip: 'c' as const};
+  const i = Math.floor(t * lips.fps);
+  if (i >= lips.open.length) return {talk: 0, lip: 'c' as const};
+  return {talk: lips.open[i], lip: (lips.shape[i] || 'c') as 'o' | 'w' | 'r' | 'c'};
+};

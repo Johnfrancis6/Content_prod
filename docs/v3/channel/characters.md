@@ -21,11 +21,16 @@
 - Each shot gives per character: `pose` (or a `mixPose` between two), `expr`, `talk` from the line times (`talk(t, segments)`; later `talkFromEnvelope` from the voice), `blink(t, seed)`, `breath(t)`, `turn` toward the partner, `flip` to face left.
 - **Walks** (Franco, 2026-12-14: they must walk properly): always `walkPath()`, planted feet; never slide a character across the ground; place the end with `walkDistance()`; whole steps (≈ 1.9/s); the stop has its settle.
 - **Gestures** (Franco: not too fast, illustrative): always `perform()` with beats; one gesture per idea, held ≥ 0.8 s (`checkBeats()` returns nothing), clear silhouettes with arms away from the body (present, wide, point, stop, idea, shrug, crossed). A reaction = expression change + one gesture, not a flurry.
+- **Lip-sync**: once the voice is final, `system/characters/lipsync.py <line>.wav` → `.lips.json`; in the shot, `useLips()` + `lipsAt(lips, t - lineStart)` give `talk` and `lip` (4 shapes: open, wide, round, closed). `talk()` from line times is for the animatic before the voice exists.
+- **Camera**: pass the shot's zoom to each character (`zoom`): the outline keeps its on-screen weight from wide shot to close-up.
 - Demo: `CharDemo` v2 (13 s: walk-in, wave, pitch, "it's huge"; Musk crosses his arms, says stop, laughs and shrugs); `WalkTest`.
 
 ## Ask Franco
 - New character: the description (before drawing), then the sheet (after).
-- A real person: the description must name only visible traits; real people may speak invented lines (D-90, D-91).
+
+## Voices and versions
+- A recurring character keeps **its voice**: `voice` in `characters.json` (ref clip on Drive, engine, licence id, first video). The first video where it speaks fills it (after Franco's OK on the sample); later videos reuse it.
+- The base has a **version** (`characters.json` `version`, `BASE_VERSION`). The video's `cast.json` records `base_version` and the commit. Before committing any change to the characters' code, run `system/characters/check_sheets.py`: it must say `ok` for every sheet (an unchanged render gives 99 dB). A deliberate change of look: Franco's OK, version bump, `--update`.
 
 ## Done when
 The video's `cast.json` lists each character with its base id; every new id is `franco_ok` in `characters.json`; sheets on Drive and in `channel/characters/MEDIA.md`.

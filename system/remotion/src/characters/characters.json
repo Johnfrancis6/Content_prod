@@ -1,56 +1,157 @@
 {
-  "version": 1,
+  "version": "1.1",
   "style": "sticker v3 (Franco's pick, 2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands; coded in system/remotion/src/characters/",
   "updated": "2026-12-14",
   "characters": [
     {
-      "id": "blase", "name": "The Blasé", "role": "commentator",
+      "id": "blase",
+      "name": "The Blasé",
+      "role": "commentator",
       "description": "Franco's reference sticker: dark brown skin, black spiky hair swept over one side, half-lidded eyes, smirk, grey jacket with darker lapels over a purple shirt, often holds a cocktail.",
-      "skin": "#8b4a2b", "head": "round", "hair": {"style": "spiky", "color": "#161616"},
-      "outfit": {"kind": "suit", "color": "#5e5e5e", "shirt": "#9b5de5"},
-      "default_expr": "blase", "default_prop": "cocktail", "status": "franco_ok"
+      "skin": "#8b4a2b",
+      "head": "round",
+      "hair": {
+        "style": "spiky",
+        "color": "#161616"
+      },
+      "outfit": {
+        "kind": "suit",
+        "color": "#5e5e5e",
+        "shirt": "#9b5de5"
+      },
+      "default_expr": "blase",
+      "default_prop": "cocktail",
+      "status": "franco_ok",
+      "voice": null
     },
     {
-      "id": "founder", "name": "The Founder", "role": "founder",
+      "id": "founder",
+      "name": "The Founder",
+      "role": "founder",
       "description": "Young woman founder: light skin, brown ponytail with a red hair tie, purple hoodie with white strings, excited, carries a laptop.",
-      "skin": "#f3c9a2", "head": "round", "hair": {"style": "ponytail", "color": "#6b3b1f"}, "accent": "#e63946",
-      "outfit": {"kind": "hoodie", "color": "#7b3fd1"},
-      "default_expr": "happy", "status": "franco_ok"
+      "skin": "#f3c9a2",
+      "head": "round",
+      "hair": {
+        "style": "ponytail",
+        "color": "#6b3b1f"
+      },
+      "accent": "#e63946",
+      "outfit": {
+        "kind": "hoodie",
+        "color": "#7b3fd1"
+      },
+      "default_expr": "happy",
+      "status": "franco_ok",
+      "voice": null
     },
     {
-      "id": "ceo", "name": "The CEO", "role": "ceo",
+      "id": "ceo",
+      "name": "The CEO",
+      "role": "ceo",
       "description": "Middle-aged man CEO: light skin, grey slicked-back hair, navy suit, white shirt, red tie, smug.",
-      "skin": "#f0c6a4", "head": "wide", "hair": {"style": "slick", "color": "#a3a8ae"},
-      "outfit": {"kind": "suit", "color": "#1f2d5c", "shirt": "#ffffff", "tie": "#d62828"},
-      "default_expr": "smug", "status": "franco_ok"
+      "skin": "#f0c6a4",
+      "head": "wide",
+      "hair": {
+        "style": "slick",
+        "color": "#a3a8ae"
+      },
+      "outfit": {
+        "kind": "suit",
+        "color": "#1f2d5c",
+        "shirt": "#ffffff",
+        "tie": "#d62828"
+      },
+      "default_expr": "smug",
+      "status": "franco_ok",
+      "voice": null
     },
     {
-      "id": "investor", "name": "The Investor", "role": "investor",
+      "id": "investor",
+      "name": "The Investor",
+      "role": "investor",
       "description": "Older bald investor: tan skin, full white beard, beige blazer over a black t-shirt, skeptical, holds a cheque.",
-      "skin": "#e7b48b", "head": "round", "hair": {"style": "bald", "color": "#a3a8ae"}, "beard": "full",
-      "outfit": {"kind": "suit", "color": "#c8b089", "shirt": "#222222"},
-      "default_expr": "skeptic", "status": "franco_ok"
+      "skin": "#e7b48b",
+      "head": "round",
+      "hair": {
+        "style": "bald",
+        "color": "#a3a8ae"
+      },
+      "beard": "full",
+      "outfit": {
+        "kind": "suit",
+        "color": "#c8b089",
+        "shirt": "#222222"
+      },
+      "default_expr": "skeptic",
+      "status": "franco_ok",
+      "voice": null
     },
     {
-      "id": "engineer", "name": "The Engineer", "role": "engineer",
+      "id": "engineer",
+      "name": "The Engineer",
+      "role": "engineer",
       "description": "Young engineer: brown skin, black curly hair, big round glasses, green t-shirt with a chip patch, worried, holds a coffee mug.",
-      "skin": "#c68a5d", "head": "round", "hair": {"style": "curly", "color": "#161616"}, "glasses": "round",
-      "outfit": {"kind": "tee", "color": "#2f9e5a", "detail": "chip"},
-      "default_expr": "worried", "status": "franco_ok"
+      "skin": "#c68a5d",
+      "head": "round",
+      "hair": {
+        "style": "curly",
+        "color": "#161616"
+      },
+      "glasses": "round",
+      "outfit": {
+        "kind": "tee",
+        "color": "#2f9e5a",
+        "detail": "chip"
+      },
+      "default_expr": "worried",
+      "status": "franco_ok",
+      "voice": null
     },
     {
-      "id": "journalist", "name": "The Journalist", "role": "journalist",
+      "id": "journalist",
+      "name": "The Journalist",
+      "role": "journalist",
       "description": "Woman journalist: fair skin, short blonde bob, beige trench coat with belt and press badge, suspicious, notepad.",
-      "skin": "#f5d3b6", "head": "round", "hair": {"style": "bob", "color": "#f4d35e"}, "accent": "#d62828",
-      "outfit": {"kind": "trench", "color": "#c9a35f", "detail": "badge"},
-      "default_expr": "suspicious", "status": "franco_ok"
+      "skin": "#f5d3b6",
+      "head": "round",
+      "hair": {
+        "style": "bob",
+        "color": "#f4d35e"
+      },
+      "accent": "#d62828",
+      "outfit": {
+        "kind": "trench",
+        "color": "#c9a35f",
+        "detail": "badge"
+      },
+      "default_expr": "suspicious",
+      "status": "franco_ok",
+      "voice": null
     },
     {
-      "id": "elon-musk", "name": "Elon Musk", "role": "real", "real_person": true,
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "role": "real",
+      "real_person": true,
       "description": "Elon Musk, cartoon in the channel style: light skin, dark brown hair swept up and back with receding temples, long face with a strong cleft chin, thick straight brows, black suit over a white shirt (or black t-shirt). No brand logo.",
-      "skin": "#f3c4a2", "head": "long", "hair": {"style": "swept", "color": "#4a2e1a"}, "brows": {"weight": 7},
-      "outfit": {"kind": "suit", "color": "#1b1b1b", "shirt": "#f4f4f4"},
-      "default_expr": "smug", "status": "franco_ok"
+      "skin": "#f3c4a2",
+      "head": "long",
+      "hair": {
+        "style": "swept",
+        "color": "#4a2e1a"
+      },
+      "brows": {
+        "weight": 7
+      },
+      "outfit": {
+        "kind": "suit",
+        "color": "#1b1b1b",
+        "shirt": "#f4f4f4"
+      },
+      "default_expr": "smug",
+      "status": "franco_ok",
+      "voice": null
     }
-  ]
+  ],
+  "version_rule": "Changes to parts must keep every existing character identical (check: system/characters/check_sheets.py). A deliberate visual change bumps the minor version, needs Franco's OK, and the videos record the version they used (cast.json base_version + commit)."
 }

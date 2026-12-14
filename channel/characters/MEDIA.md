@@ -22,3 +22,11 @@ Remake: `cd system/remotion && npx remotion still src/characters/index.ts <CastS
 |---|---|---|
 | `v2/CharDemo_v2.mp4` | 1,024,440 | `a6813343e90321fc…` |
 | `v2/WalkTest_v1.mp4` | 605,414 | `6753dd955d0f9927…` |
+
+## v3 (2026-12-14): lip-sync from the real voice and line weight under zoom (`wddrive:channel/characters/v3/`)
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `v3/LipTest_v1.mp4` | 1,154,428 | `4a09c5d2b6dbf431…` |
+
+LipTest carries two 002 voice lines (CH41, CH11): internal test, not for publication.
