@@ -1,6 +1,6 @@
 {
  "video": "002-anthropic",
- "stage": "block_E_running",
+ "stage": "G4_pending",
  "locks": {
   "facts": 6,
   "script": 15,
@@ -8,12 +8,12 @@
   "picture": 2,
   "mix": 1
  },
- "waiting_for": "Franco: G4 step 1 (OK per thumbnail T1-T3, Dario on T3, Test & compare available?)",
+ "waiting_for": "Franco: G4 (title pick, score 1-5 + sentence + minutes), then upload; link back",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-14T00:20:00Z"
+ "updated": "2026-12-14T11:45:00Z"
 }

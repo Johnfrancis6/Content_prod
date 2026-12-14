@@ -11,11 +11,12 @@
   },
   {
    "check": "No realistic likeness or caricature of a real person, thumbnail included",
-   "status": "warn",
+   "status": "pass",
    "evidence": [
-    "video: Dario Amodei (CH20), Daniela Amodei (CH21), Boris Cherny (CH22) drawn in the cast line, light resemblance only, name cards (D-48, D-50); they speak only their own documented words, card 'Reconstruction — from <source>'; early clearance N0165-N0169 closed"
-   ],
-   "note": "thumbnail not built yet (07_publish/thumbnails/thumb_T2.png); options described only (D-84 Q7): re-run clearance after Franco's OK and the build"
+    "video: Dario Amodei (CH20), Daniela Amodei (CH21), Boris Cherny (CH22) drawn in the cast line, light resemblance only, name cards (D-48, D-50); they speak only their own documented words, card 'Reconstruction — from <source>'; early clearance N0165-N0169 closed",
+    "thumbnail 07_publish/thumbnails/thumb_A_orange.png: Huang (CH05) exactly as drawn in the video, calm face, no caricature (Franco D-75)",
+    "generated thumbnail background has no person (LIC-CF-0003)"
+   ]
   },
   {
    "check": "Logos are used for identification only",

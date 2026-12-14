@@ -2288,5 +2288,20 @@
   "evidence": "final/final_v2.mp4 sha256 1bf31050…, frame 09:55.0",
   "closed_by": "A3",
   "resolution": "Banner lowered (y 965) and its insert re-aimed; the full AP credit stays visible above it. Part 4 re-rendered; frame 09:55.0 of final_v2 checked."
+ },
+ {
+  "id": "N0189",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A5",
+  "target": "thumbnail (G4)",
+  "severity": "minor",
+  "problem": "Franco's thumbnail for 002 (2026-12-14, chat): replaces T1-T3. A fictional mad scientist with round goggle glasses (not Dario), the Claude logo recognisable in a lab containment chamber, a small 'Opus 5.5' sign, a few lightning bolts, title \"Claude's history\"; he generated it with Gemini from views/thumbnail_gemini_kit.md, said 'oublie les règles de la bible' for this thumbnail, and picked version 1 (title re-set in code, 'Claude' in orange).",
+  "effect": "publish.json thumbnail = 07_publish/thumbnails/thumb_A_orange.png; T1-T3 dropped.",
+  "suspected_cause": "Franco's call as showrunner (G4 packaging).",
+  "status": "closed",
+  "closed_by": "A5",
+  "evidence": "07_publish/thumbnails/thumb_A_orange.png (media.json); licence LIC-GEM-0002",
+  "resolution": "Applied. Bible points he set aside for this thumbnail: the Claude mark is drawn by the image model (not in code) and the thumbnail shows a scene that is not in the video (the video's palette and characters are not used)."
  }
 ]
