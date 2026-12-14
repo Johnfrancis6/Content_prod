@@ -1,0 +1,33 @@
+// Data that describes one character (lives in system/remotion/src/characters/characters.json) and one moment of acting.
+export type HeadShape = 'round' | 'long' | 'wide';
+export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz';
+export type OutfitKind = 'suit' | 'hoodie' | 'tee' | 'trench' | 'dress';
+export type EyeKind = 'open' | 'lid' | 'smug' | 'happy' | 'worried' | 'squint' | 'wide' | 'closed';
+export type BrowKind = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic' | 'flat' | 'none';
+export type MouthKind = 'line' | 'smirk' | 'smile' | 'grin' | 'frown' | 'wavy' | 'o' | 'talk' | 'shout';
+export type HandKind = 'fist' | 'point' | 'open' | 'thumb' | 'none';
+export type PropName = 'cocktail' | 'laptop' | 'cheque' | 'mug' | 'notepad' | 'pen' | 'phone' | 'mic' | 'briefcase' | 'paper' | 'banknotes';
+
+export type CharacterDef = {
+  id: string;
+  name: string; // shown on sheets, never in the video unless a name card is asked for
+  role: string; // founder, ceo, investor, engineer, journalist, extra, real…
+  real_person?: boolean;
+  description: string; // in English, what Franco approved
+  skin: string;
+  head: HeadShape;
+  hair: {style: HairStyle; color: string};
+  beard?: 'full' | 'stubble' | 'moustache';
+  glasses?: 'round' | 'square';
+  brows?: {weight?: number; color?: string}; // thick, straight brows for some people
+  outfit: {kind: OutfitKind; color: string; shirt?: string; tie?: string; detail?: 'chip' | 'badge' | 'pocket'};
+  accent?: string; // small accessory colour (hair tie, badge)
+  default_expr?: ExprName;
+  default_prop?: PropName;
+};
+
+export type ArmPose = {a: number; b: number; hand?: HandKind; behind?: boolean; over?: boolean}; // over: drawn in front of the head (hand at the face); a: upper arm from straight down, outward +; b: elbow bend
+export type Pose = {L: ArmPose; R: ArmPose; crossed?: boolean; lean?: number};
+export type Expr = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind};
+export type PoseName = 'idle' | 'point' | 'present' | 'wave' | 'shrug' | 'cheer' | 'think' | 'hips' | 'crossed' | 'hold' | 'explain' | 'facepalm';
+export type ExprName = 'neutral' | 'happy' | 'laugh' | 'smug' | 'blase' | 'skeptic' | 'worried' | 'angry' | 'surprised' | 'sad' | 'suspicious' | 'shout';

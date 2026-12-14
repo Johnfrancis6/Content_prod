@@ -1,0 +1,231 @@
+// Drawn parts of a character, in local units (400 × 600, see style.ts). Pure SVG, no raster.
+import React from 'react';
+import {ARM, FACE, HIP, INK, LEG, LIMB, LW, NECK, SHOULDER, shade} from './style';
+import {ArmPose, BrowKind, CharacterDef, EyeKind, HairStyle, HandKind, HeadShape, MouthKind, PropName} from './types';
+
+const P = (d: string, fill: string, sw = 0, extra: React.SVGProps<SVGPathElement> = {}) => (
+  <path d={d} fill={fill} stroke={sw ? INK : 'none'} strokeWidth={sw} strokeLinejoin="round" strokeLinecap="round" {...extra} />
+);
+const L = (d: string, w = 5, color = INK) => <path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
+const rad = (d: number) => (d * Math.PI) / 180;
+
+// ---------- head ----------
+const HEADS: Record<HeadShape, string> = {
+  round: 'M78 172 A122 110 0 1 1 322 172 A122 110 0 1 1 78 172 Z',
+  wide: 'M70 172 A130 104 0 1 1 330 172 A130 104 0 1 1 70 172 Z',
+  long: 'M84 168 Q82 58 200 56 Q318 58 316 168 Q318 236 288 276 Q252 308 200 308 Q148 308 112 276 Q82 236 84 168 Z',
+};
+export const Head: React.FC<{shape: HeadShape; skin: string}> = ({shape, skin}) => P(HEADS[shape], skin, LW);
+
+// ---------- hair: back layer (behind the head) and front layer ----------
+export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {back?: React.ReactNode; front?: React.ReactNode} => {
+  switch (style) {
+    case 'spiky':
+      return {front: <>{P('M66 176 L46 160 L80 128 L58 112 L100 92 L88 70 L140 66 Q200 40 255 56 Q322 78 322 165 Q324 214 300 250 Q290 196 266 154 L246 126 L228 146 L210 120 L190 140 L172 116 L152 136 L132 112 L114 146 L96 132 Z', c)}{L('M270 80 Q306 110 310 170', 6, shade(c === INK ? '#4a4a4a' : c, 1.25))}</>};
+    case 'ponytail':
+      return {
+        back: P('M300 110 Q356 96 352 168 Q346 214 322 226 Q338 170 300 150Z', c, 6),
+        front: <>{P('M80 168 Q72 60 200 54 Q330 52 322 168 Q300 112 236 104 Q244 120 230 128 Q200 100 150 108 Q104 118 80 168Z', c, 6)}<circle cx={314} cy={118} r={12} fill={accent} stroke={INK} strokeWidth={4} /></>,
+      };
+    case 'slick':
+      return {front: <>{P('M84 150 Q90 54 210 50 Q318 54 318 150 Q296 98 238 92 Q170 86 128 104 Q100 120 84 150Z', c, 6)}{L('M130 82 Q200 64 270 80 M118 100 Q200 80 290 96', 4, shade(c, 0.8))}</>};
+    case 'bald':
+      return {front: L('M118 92 Q150 74 182 76', 9, 'rgba(255,255,255,0.5)')};
+    case 'curly': {
+      const b: [number, number, number][] = [[96, 118, 30], [126, 84, 32], [166, 66, 32], [208, 60, 33], [250, 68, 32], [288, 92, 30], [306, 128, 26], [80, 152, 22], [146, 96, 24], [230, 92, 24]];
+      return {front: <g fill={c}>{b.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} />)}</g>};
+    }
+    case 'bob':
+      return {
+        back: P('M66 190 Q50 46 200 50 Q350 46 334 190 L338 262 L280 262 L276 190 L124 190 L120 262 L62 262 Z', c, 6),
+        front: P('M80 176 Q74 62 200 58 Q326 62 320 176 Q302 120 250 110 Q236 134 214 112 Q160 106 120 130 Q94 148 80 176Z', c, 6),
+      };
+    case 'swept':
+      return {front: <>{P('M96 150 Q88 104 108 74 Q132 34 196 22 Q264 14 300 56 Q322 86 308 150 Q302 118 284 106 Q276 92 262 86 Q244 80 228 96 Q214 104 200 104 Q186 104 172 96 Q156 80 138 86 Q124 92 116 106 Q100 118 96 150 Z', c, 6)}{L('M150 70 Q196 36 262 52 M134 90 Q180 56 236 62 M210 84 Q250 60 290 82', 4.5, shade(c, 1.6))}</>};
+    case 'short':
+      return {front: P('M82 160 Q80 56 200 52 Q320 56 318 160 Q300 104 240 98 Q200 108 160 98 Q100 104 82 160Z', c, 6)};
+    case 'bun':
+      return {back: <circle cx={200} cy={44} r={36} fill={c} stroke={INK} strokeWidth={6} />, front: P('M80 168 Q76 58 200 54 Q324 58 320 168 Q300 110 200 104 Q100 110 80 168Z', c, 6)};
+    case 'buzz':
+      return {front: P('M84 150 Q90 60 200 58 Q310 60 316 150 Q290 104 200 100 Q110 104 84 150Z', c, 0, {opacity: 0.85})};
+  }
+};
+
+// ---------- face ----------
+export type FaceState = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind; blink: number; talk: number; turn: number; look: number};
+const eyePos = (turn: number, look = 0): [[number, number], [number, number]] => {
+  const g = FACE.eyeGap * (1 - 0.22 * Math.abs(turn));
+  const cx = FACE.cx + 24 * turn + 5 * look;
+  return [[cx - g, FACE.eyeY + 1], [cx + g, FACE.eyeY - 2]];
+};
+
+const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number}> = ({k, at: [x, y], open}) => {
+  if (k === 'closed' || open < 0.18) return L(`M${x - 15} ${y} Q${x} ${y + 6} ${x + 15} ${y}`, 6);
+  const lid = (h: number) => <>{L(`M${x - 19} ${y} Q${x} ${y - 5} ${x + 19} ${y}`, 5.5)}{P(`M${x - 15} ${y - 1} A15 ${h * open} 0 0 0 ${x + 15} ${y - 1} Z`, INK)}</>;
+  const dot = (r: number) => <ellipse cx={x} cy={y} rx={r} ry={r * 1.3 * open} fill={INK} />;
+  switch (k) {
+    case 'open': return dot(8);
+    case 'wide': return <><ellipse cx={x} cy={y} rx={15} ry={18 * open} fill="#fff" stroke={INK} strokeWidth={5} /><ellipse cx={x} cy={y + 2} rx={6} ry={8 * open} fill={INK} /></>;
+    case 'lid': return lid(10);
+    case 'smug': return lid(7);
+    case 'squint': return lid(5);
+    case 'worried': return dot(7);
+    case 'happy': return L(`M${x - 14} ${y + 4} Q${x} ${y - 14} ${x + 14} ${y + 4}`, 7);
+  }
+  return null;
+};
+
+const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; weight: number; color: string}> = ({k, at, weight, color}) => {
+  if (k === 'none') return null;
+  const one = ([x, y]: [number, number], tilt: number, lift: number) =>
+    k === 'flat'
+      ? L(`M${x - 22} ${y - 30 - lift + tilt} L${x + 22} ${y - 30 - lift - tilt}`, weight + 2, color)
+      : L(`M${x - 17} ${y - 26 - lift + tilt} Q${x} ${y - 32 - lift} ${x + 17} ${y - 26 - lift - tilt}`, weight, color);
+  const t: Record<Exclude<BrowKind, 'none'>, [number, number, number, number]> = {
+    neutral: [0, 0, 0, 0], flat: [0, -2, 0, -2], raised: [0, 10, 0, 10], worried: [-7, 4, 7, 4], angry: [8, -6, -8, -6], skeptic: [4, -6, -3, 10],
+  };
+  const [tl, ll, tr, lr] = t[k];
+  // mirrored tilt so "angry" and "worried" point the right way on both sides
+  return <>{one(at[0], tl, ll)}{one(at[1], -tr, lr)}</>;
+};
+
+const Mouth: React.FC<{k: MouthKind; talk: number; x: number; y: number}> = ({k, talk, x, y}) => {
+  const tongue = (w: number, yy: number) => P(`M${x - w} ${yy} Q${x} ${yy - 7} ${x + w} ${yy} Q${x} ${yy + 6} ${x - w} ${yy}Z`, '#e0606a');
+  if (talk > 0.04 || k === 'talk') {
+    const o = k === 'talk' ? Math.max(talk, 0.6) : talk;
+    const w = 22 - 6 * o, h = 4 + 24 * o;
+    return <>{P(`M${x - w} ${y - 6} Q${x} ${y - 9} ${x + w} ${y - 6} Q${x + w * 0.9} ${y - 6 + h} ${x} ${y - 6 + h} Q${x - w * 0.9} ${y - 6 + h} ${x - w} ${y - 6}Z`, INK)}{o > 0.45 ? tongue(w * 0.5, y - 6 + h * 0.75) : null}</>;
+  }
+  switch (k) {
+    case 'line': return L(`M${x - 22} ${y} L${x + 22} ${y}`);
+    case 'smirk': return L(`M${x - 28} ${y} Q${x} ${y + 5} ${x + 26} ${y - 7}`);
+    case 'smile': return L(`M${x - 26} ${y - 4} Q${x} ${y + 16} ${x + 26} ${y - 4}`);
+    case 'frown': return L(`M${x - 22} ${y + 6} Q${x} ${y - 8} ${x + 22} ${y + 6}`);
+    case 'wavy': return L(`M${x - 24} ${y + 2} q8 -7 16 0 t16 0 t16 0`);
+    case 'o': return <ellipse cx={x} cy={y + 4} rx={11} ry={14} fill={INK} />;
+    case 'grin':
+      return <>{P(`M${x - 34} ${y - 8} Q${x} ${y - 4} ${x + 34} ${y - 8} Q${x + 26} ${y + 28} ${x} ${y + 28} Q${x - 26} ${y + 28} ${x - 34} ${y - 8} Z`, INK)}{P(`M${x - 28} ${y - 5} Q${x} ${y - 1} ${x + 28} ${y - 5} L${x + 25} ${y + 2} Q${x} ${y + 5} ${x - 25} ${y + 2}Z`, '#fff')}{tongue(14, y + 20)}</>;
+    case 'shout':
+      return <>{P(`M${x - 26} ${y - 10} Q${x} ${y - 16} ${x + 26} ${y - 10} Q${x + 22} ${y + 34} ${x} ${y + 34} Q${x - 22} ${y + 34} ${x - 26} ${y - 10}Z`, INK)}{tongue(13, y + 26)}</>;
+  }
+  return null;
+};
+
+export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
+  const at = eyePos(s.turn, s.look);
+  const mx = FACE.cx + 2 + 27 * s.turn;
+  return (
+    <>
+      {def.beard === 'full' && P(`M96 206 Q120 300 200 300 Q280 300 304 206 Q284 246 238 250 Q200 236 162 250 Q116 246 96 206Z`, def.hair.color === '#a3a8ae' ? '#f1f1f1' : def.hair.color, 6, {transform: `translate(${20 * s.turn} 0)`})}
+      {def.beard === 'stubble' && P(`M110 220 Q130 290 200 292 Q270 290 290 220 Q270 262 200 266 Q130 262 110 220Z`, shade(def.skin, 0.82), 0, {transform: `translate(${20 * s.turn} 0)`})}
+      {def.beard === 'moustache' && P(`M${mx - 30} ${FACE.mouthY - 8} Q${mx} ${FACE.mouthY - 26} ${mx + 30} ${FACE.mouthY - 8} Q${mx} ${FACE.mouthY - 14} ${mx - 30} ${FACE.mouthY - 8}Z`, def.hair.color, 4)}
+      {(def.head === 'long' || def.real_person) && L(`M${mx + 2} ${FACE.mouthY - 32} Q${mx - 4} ${FACE.mouthY - 14} ${mx + 8} ${FACE.mouthY - 14}`, 4, shade(def.skin, 0.78))}
+      {def.head === 'long' && L(`M${194 + 20 * s.turn} 296 Q${200 + 20 * s.turn} 288 ${206 + 20 * s.turn} 296`, 4)}
+      <Eye k={s.eyes} at={at[0]} open={s.blink} />
+      <Eye k={s.eyes} at={at[1]} open={s.blink} />
+      <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
+      {def.glasses === 'round' && <>{at.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={31} fill="rgba(255,255,255,0.2)" stroke={INK} strokeWidth={6} />)}{L(`M${at[0][0] + 31} ${at[0][1]} L${at[1][0] - 31} ${at[1][1]}`, 6)}</>}
+      {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} strokeWidth={6} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
+      <Mouth k={s.mouth} talk={s.talk} x={mx} y={FACE.mouthY + (def.beard === 'full' ? 22 : 0)} />
+    </>
+  );
+};
+
+// ---------- body / outfit ----------
+const BODY = 'M146 270 Q200 258 256 270 Q268 352 262 444 Q200 454 140 444 Q134 352 146 270 Z';
+const lapels = (c: string) => <>{P('M160 268 L198 352 L176 300 Z M240 268 L202 352 L224 300 Z', shade(c, 0.72), 4.5)}{L('M200 352 L200 446', 4)}</>;
+export const Outfit: React.FC<{o: CharacterDef['outfit']; accent?: string}> = ({o, accent = '#d62828'}) => {
+  const c = o.color;
+  return (
+    <>
+      {P(o.kind === 'dress' ? 'M146 270 Q200 258 256 270 Q284 352 290 448 Q200 460 110 448 Q118 352 146 270 Z' : BODY, c, LW)}
+      {o.kind === 'suit' && <>
+        {P('M168 266 L200 340 L232 266 Q200 260 168 266Z', o.shirt ?? '#ffffff', 4.5)}
+        {o.tie && P('M193 282 L207 282 L213 360 L200 376 L187 360Z', o.tie, 4)}
+        {lapels(c)}
+      </>}
+      {o.kind === 'hoodie' && <>
+        {P('M160 270 Q200 300 240 270', shade(c, 0.75), 4.5)}
+        {L('M188 290 L186 324 M212 290 L214 324', 4, '#fff')}
+        {P('M160 390 L240 390 L236 426 L164 426Z', shade(c, 0.82), 4)}
+      </>}
+      {o.kind === 'tee' && L('M170 266 Q200 290 230 266', 4.5)}
+      {o.kind === 'trench' && <>
+        {P('M156 268 L200 316 L244 268', shade(c, 0.8), 4.5)}
+        {P('M140 380 L262 380 L262 398 L140 398Z', shade(c, 0.7), 4)}
+        <rect x={192} y={378} width={18} height={22} fill="none" stroke={INK} strokeWidth={4} />
+        <circle cx={182} cy={340} r={4} fill={INK} /><circle cx={218} cy={340} r={4} fill={INK} />
+      </>}
+      {o.kind === 'dress' && L('M168 268 Q200 296 232 268', 4.5)}
+      {o.detail === 'chip' && <><rect x={182} y={330} width={36} height={36} rx={3} fill="#b8f2c9" stroke={INK} strokeWidth={4} />{L('M190 330 v-8 M200 330 v-8 M210 330 v-8 M190 366 v8 M200 366 v8 M210 366 v8', 3)}</>}
+      {o.detail === 'badge' && <g transform="rotate(-8 200 300)"><rect x={186} y={292} width={40} height={22} rx={3} fill="#fff" stroke={INK} strokeWidth={3.5} /><rect x={192} y={300} width={28} height={6} fill={accent} /></g>}
+      {o.detail === 'pocket' && P('M218 300 L246 300 L244 322 L220 322Z', shade(c, 0.8), 3.5)}
+    </>
+  );
+};
+export const CrossedArms: React.FC<{color: string}> = ({color}) => (
+  <>
+    {P('M138 352 Q200 330 262 352 L262 384 Q200 366 138 384 Z', shade(color, 1.15), 6)}
+    {L('M150 380 Q200 360 250 380', 4)}
+    {hand(140, 366, 180, 'fist', false)}
+    {hand(262, 366, 0, 'fist', false)}
+  </>
+);
+
+// ---------- arms and hands ----------
+export function hand(x: number, y: number, deg: number, kind: HandKind, mirror: boolean) {
+  if (kind === 'none') return null;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${deg}) scale(1 ${mirror ? -1 : 1})`}>
+      <ellipse cx={0} cy={0} rx={13} ry={11} fill={INK} />
+      {kind === 'point' && <rect x={6} y={-4.5} width={20} height={9} rx={4.5} fill={INK} />}
+      {kind === 'open' && <><ellipse cx={4} cy={-12} rx={5} ry={9} transform="rotate(25 4 -12)" fill={INK} /><ellipse cx={14} cy={2} rx={9} ry={9} fill={INK} /></>}
+      {kind === 'fist' && <ellipse cx={2} cy={-10} rx={4.5} ry={7} transform="rotate(30 2 -10)" fill={INK} />}
+      {kind === 'thumb' && <rect x={-4} y={-26} width={9} height={18} rx={4.5} fill={INK} transform={`rotate(${-deg} 0 0)`} />}
+    </g>
+  );
+}
+// forward kinematics; returns the path, the hand point and the forearm direction (screen degrees)
+export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0) => {
+  const [sx, sy0] = SHOULDER[side];
+  const sy = sy0 + lift;
+  const sgn = side === 'L' ? -1 : 1;
+  const dir = (a: number): [number, number] => [sgn * Math.sin(rad(a)), Math.cos(rad(a))];
+  const [ux, uy] = dir(p.a);
+  const ex = sx + ARM.upper * ux, ey = sy + ARM.upper * uy;
+  const [fx, fy] = dir(p.a + p.b);
+  const hx = ex + ARM.fore * fx, hy = ey + ARM.fore * fy;
+  // quadratic through the elbow: control = 2E − (S+H)/2
+  const cx = 2 * ex - (sx + hx) / 2, cy = 2 * ey - (sy + hy) / 2;
+  return {d: `M${sx} ${sy} Q${cx} ${cy} ${hx} ${hy}`, hand: [hx, hy] as [number, number], deg: (Math.atan2(fy, fx) * 180) / Math.PI};
+};
+export const Arm: React.FC<{side: 'L' | 'R'; p: ArmPose; lift?: number}> = ({side, p, lift = 0}) => {
+  const g = armGeom(side, p, lift);
+  return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L')}</>;
+};
+
+// ---------- legs: angles from vertical, outward + ----------
+export const Legs: React.FC<{l: number; r: number; lift?: number}> = ({l, r, lift = 0}) => {
+  const leg = (side: 'L' | 'R', a: number) => {
+    const [x, y] = HIP[side];
+    const s = side === 'L' ? -1 : 1;
+    const fx = x + s * LEG * Math.sin(rad(a)), fy = y + lift + LEG * Math.cos(rad(a)) - lift;
+    return L(`M${x} ${y + lift} L${fx} ${fy}`, LIMB);
+  };
+  return <>{leg('L', l)}{leg('R', r)}</>;
+};
+
+// ---------- props: drawn with the grip point at the origin ----------
+export const PROPS: Record<PropName, React.ReactNode> = {
+  cocktail: <g transform="translate(-20 -8)"><path d="M0 0 L42 0 L24 34 L18 34 Z" fill="#ff8c42" stroke={INK} strokeWidth={4} strokeLinejoin="round" /><path d="M4 0 L38 0 L33 9 L9 9Z" fill="#ffd166" /><path d="M21 34 L21 50 M10 52 L32 52" stroke={INK} strokeWidth={4} strokeLinecap="round" /><circle cx={40} cy={-2} r={9} fill="#ffd166" stroke={INK} strokeWidth={3} /><path d="M30 0 L44 -24" stroke="#d62828" strokeWidth={4} /></g>,
+  laptop: <g transform="translate(-44 -20) rotate(-12 43 28)"><rect x={0} y={0} width={86} height={56} rx={6} fill="#c9d1d9" stroke={INK} strokeWidth={5} /><circle cx={43} cy={28} r={7} fill="#fff" /></g>,
+  cheque: <g transform="translate(-10 -46) rotate(-14 46 22)"><rect x={0} y={0} width={92} height={44} fill="#e8f5e0" stroke={INK} strokeWidth={4.5} /><path d="M10 14 H50 M10 28 H72" stroke="#6a8f5c" strokeWidth={3.5} /><circle cx={74} cy={14} r={6} fill="#2d6a4f" /></g>,
+  mug: <g transform="translate(-18 -28)"><path d="M0 0 L44 0 L40 48 L4 48 Z" fill="#fff" stroke={INK} strokeWidth={5} strokeLinejoin="round" /><path d="M44 10 q16 2 12 16 q-4 10 -14 8" stroke={INK} strokeWidth={5} fill="none" /><path d="M14 -12 q-6 -10 0 -18 M28 -12 q-6 -10 0 -18" stroke="#999" strokeWidth={3} fill="none" /></g>,
+  notepad: <g transform="translate(-28 -60) rotate(-6 28 37)"><rect x={0} y={0} width={56} height={74} rx={3} fill="#fffdf2" stroke={INK} strokeWidth={5} /><path d="M10 20 H46 M10 34 H46 M10 48 H34" stroke="#9aa" strokeWidth={3} /></g>,
+  pen: <path d="M-14 14 L28 -30" stroke="#1d3557" strokeWidth={8} strokeLinecap="round" />,
+  phone: <g transform="translate(-14 -50)"><rect x={0} y={0} width={30} height={54} rx={6} fill="#2b2d42" stroke={INK} strokeWidth={4} /><rect x={5} y={7} width={20} height={36} rx={2} fill="#8ecae6" /></g>,
+  mic: <g transform="translate(-6 -64)"><rect x={2} y={22} width={10} height={50} rx={4} fill="#333" stroke={INK} strokeWidth={3} /><circle cx={7} cy={14} r={16} fill="#888" stroke={INK} strokeWidth={4} /></g>,
+  briefcase: <g transform="translate(-40 6)"><rect x={0} y={10} width={80} height={56} rx={6} fill="#7b4b2a" stroke={INK} strokeWidth={5} /><path d="M28 10 V0 H52 V10" fill="none" stroke={INK} strokeWidth={5} /></g>,
+  paper: <g transform="translate(-30 -70) rotate(4 30 40)"><rect x={0} y={0} width={60} height={80} fill="#fff" stroke={INK} strokeWidth={4.5} /><path d="M10 16 H50 M10 28 H50 M10 40 H50 M10 52 H38" stroke="#bbb" strokeWidth={3} /></g>,
+  banknotes: <g transform="translate(-36 -30) rotate(-10 36 18)"><rect x={0} y={0} width={72} height={36} fill="#9bd29b" stroke={INK} strokeWidth={4} /><rect x={6} y={-8} width={72} height={36} fill="#b7e4b7" stroke={INK} strokeWidth={4} /><circle cx={42} cy={10} r={8} fill="none" stroke="#2d6a4f" strokeWidth={3} /></g>,
+};

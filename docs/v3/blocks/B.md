@@ -2,7 +2,7 @@
 
 **Goal**: Franco agrees on what the video tells and who appears, then writes the scenes.
 
-**Inputs**: V1 approved; `facts.json`; `summary_fr.md`; Franco's chosen angle; the channel character base (`channel/characters/`, phase 2).
+**Inputs**: V1 approved; `facts.json`; `summary_fr.md`; Franco's chosen angle; the channel character base (`channel/characters/`; how to cast: `docs/v3/channel/characters.md`).
 
 **Outputs** (`videos/NNN-slug/02_story/`, `03_cast/`)
 - `synopsis_fr.md` (French, ≤ 700 words): central question, the turns of the story in order (8–14 parts, each with the facts it uses), the ending, target length.
@@ -11,7 +11,7 @@
 
 **Steps**
 1. Propose 2 synopsis options if the angle is open, else 1. Every turn cites `facts.json` ids.
-2. Pick the characters from the base; flag any new one.
+2. Pick the characters from the base; flag any new one and describe it as in `docs/v3/channel/characters.md` (described, then drawn after Franco's OK).
 3. Write the scenes template.
 4. Criteria: E1 on the synopsis.
 

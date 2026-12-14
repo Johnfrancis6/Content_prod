@@ -1145,6 +1145,16 @@
    "decision": "D-63",
    "video": "002-anthropic",
    "notes": "chosen by Franco at G3 (2026-12-13, 'keep as is', N0181); licence 'Creative Commons 0' read on the sound's own Freesound page 2026-12-13; Drive videos/002-anthropic/sound/M8_A_ov.mp3, sha256 8f97879e7bb9088c…, 159 s; a CC0 track on Freesound can be re-registered in Content ID by a third party, claim disputable under CC0"
+  },
+  {
+   "id": "LIC-WDCHAR-0001",
+   "item": "Character base v3 (coded SVG parts, poses, expressions, props)",
+   "kind": "image",
+   "source": "Whose Dime, drawn in code in session 14 (system/remotion/src/characters/)",
+   "licence": "Own work. Style inspired by Franco's reference sticker (2026-12-13); no other channel's character, drawing or asset reused (bible §9.8). No generated image used.",
+   "url": "https://github.com/johnfrancis6/content_prod/tree/claude/zealous-hopper-deag6z/system/remotion/src/characters",
+   "checked": "2026-12-14",
+   "status": "ok"
   }
  ]
 }

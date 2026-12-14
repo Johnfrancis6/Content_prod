@@ -1,0 +1,17 @@
+# Character renders on Drive (`wddrive:channel/characters/v1/`, 2026-12-14, session 14)
+
+Markdown, not JSON: the channel/ validator accepts only files that have a schema, and the validators stay unchanged while 002 runs.
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `CastLineup.png` | 231,309 | `8fe04ee447f37381…` |
+| `CastSheet-blase.png` | 204,016 | `a666bcf0047fde64…` |
+| `CastSheet-ceo.png` | 223,754 | `f3c68195345a8623…` |
+| `CastSheet-elon-musk.png` | 217,149 | `19ab413600e7f135…` |
+| `CastSheet-engineer.png` | 205,345 | `1d9b3fb3cea73797…` |
+| `CastSheet-founder.png` | 214,662 | `0a453a2ca4196a8a…` |
+| `CastSheet-investor.png` | 213,524 | `dd68418680bc6cdc…` |
+| `CastSheet-journalist.png` | 236,948 | `e573dcbec58f1c92…` |
+| `CharDemo_v1.mp4` | 441,465 | `65e9ce8bad8f0327…` |
+
+Remake: `cd system/remotion && npx remotion still src/characters/index.ts <CastSheet-id|CastLineup> out.png`, `npx remotion render src/characters/index.ts CharDemo out.mp4`.

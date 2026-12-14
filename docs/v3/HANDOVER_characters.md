@@ -1,0 +1,19 @@
+# Handover — session 14, characters base v3 (2026-12-14)
+
+## Done (evidence)
+- Generator tests (`channel/characters/TESTS.md`): Cloudflare flux-1-schnell and flux-2 (dev, klein) work, flux-2 keeps a character from a reference image; free allocation used up after ≈ 3 flux-2 images (code 4006, 2026-12-13 and still at 00:10 UTC on 12-14); Gemini image models 429 (limit 0).
+- Franco sent a reference sticker and picked its style (**D-92**): characters drawn in code, no generator.
+- Package `system/remotion/src/characters/`: `style.ts`, `types.ts`, `library.ts` (12 poses, 12 expressions), `parts.tsx` (heads, 10 hair styles, beards, glasses, eyes with blink, brows, mouths with speech, 5 outfits, 2-segment arms with forward kinematics, hands, legs, 11 props), `Character.tsx`, `anim.ts` (keys, blink, breath, talk, walk, mixPose), `cast.ts` (+ `extra(seed)`), `Sheets.tsx`, `CharDemo.tsx`, own entry `index.ts` + `Root.tsx` (002's `src/Root.tsx` untouched).
+- Base `system/remotion/src/characters/characters.json`: blase, founder, ceo, investor, engineer, journalist, elon-musk (real).
+- Renders on Drive `channel/characters/v1/` (line-up, 7 sheets, `CharDemo_v1.mp4` 6 s), recorded in `channel/characters/MEDIA.md`. Render time: still ≈ 4 s, 6 s demo ≈ 11 s.
+- Docs: `channel/characters/README.md`, card `docs/v3/channel/characters.md` (block B points to it), licence `LIC-WDCHAR-0001`.
+
+## Open for Franco
+- Score 1–5 + one sentence on the demo and sheets; explicit approval of the session.
+- Wanted next: a true side view (profile) or more turn? lip-sync from the voice envelope (to wire in session 15)? more base roles (lawyer/regulator, banker, worker)?
+
+## Next step
+Session 15 — animation (camera, timing, speed), on top of this package. Brief to write after Franco's approval.
+
+## Prompt for the next session
+"You are session 15 of Whose Dime: animation base v3. Read CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/HANDOVER_characters.md and docs/v3/channel/characters.md, then the brief docs/briefs/session_15_animation.md. Talk to Franco in French. Do not touch the files video 002's sessions still use."

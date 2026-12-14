@@ -1,0 +1,15 @@
+import React from 'react';
+import {Composition, Still} from 'remotion';
+import {CharDemo, DEMO_FRAMES} from './CharDemo';
+import {CastLineup, CastSheet} from './Sheets';
+import {CAST} from './cast';
+
+export const CharactersRoot: React.FC = () => (
+  <>
+    <Composition id="CharDemo" component={CharDemo} durationInFrames={DEMO_FRAMES} fps={30} width={1920} height={1080} />
+    <Still id="CastLineup" component={CastLineup} width={1920} height={1080} />
+    {CAST.map((c) => (
+      <Still key={c.id} id={`CastSheet-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id}} width={1920} height={1080} />
+    ))}
+  </>
+);
