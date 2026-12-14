@@ -11,7 +11,7 @@
 - `views/V4_review_fr.md`.
 
 **Steps**
-1. **Sessions 1–2 — picture**: build from the animatic; images per overview rule 4 (describe first; key images: prompt + folder + file name for Franco); `check_reel` (E7); frame check of on-screen text (E3).
+1. **Sessions 1–2 — picture**: build from the animatic, same shot list (camera and acting: `docs/v3/channel/animation.md`; lip-sync from the final voice); images per overview rule 4 (describe first; key images: prompt + folder + file name for Franco); `check_reel` (E7); frame check of on-screen text (E3).
 2. **Session 3 — sound**: read `sound_lessons.md`; write `sound_plan_fr.md` (music per turn, effects, ambience, Franco's sounds from Drive `inbox/sounds/`); Franco accepts or refuses each line; every answer becomes a line in `sound_lessons.md`. Mix; E8.
 3. **Session 4 — packaging**: titles, thumbnails described first then built after his OK; description, chapters, subtitles; clearance (E9).
 4. Publish after V4 (Franco uploads or confirms the upload); `state.json` `published`; session count in `validations.json`.

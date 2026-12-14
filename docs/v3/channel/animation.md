@@ -1,0 +1,56 @@
+# Card — animation (v3, D-93)
+
+How a v3 scene moves: camera, timing, speed. Franco approved this grammar and the test scene (5/5, 2026-12-14). These are **defaults**: a scene may break one when it has a reason, and the shot list says why.
+Code: `system/remotion/src/camera/camera.tsx` (camera) and `system/remotion/src/characters/` (acting). Example: `camera/SceneTest.tsx` (40 s, 10 shots). Renders: `channel/animation/MEDIA.md`.
+
+## How block C/D directs a scene
+1. **Act once, shoot with several cameras.** Each scene is one acted timeline in world px (1080p units): sets, characters, voice lines at their times. The shots only move the camera over it (`Shot[]` + `edit(shots, t)`). Two places sit side by side in the world; a whip pan joins them.
+2. **Place the voice first** (block C: `talk()` from line times; block D: `lipsync.py` → `useLips` + `lipsAt`). Then the gestures (`perform()`, one gesture per idea, hold ≥ 0.8 s), then the cuts.
+3. **Write the shot list**: id, start, size, move, transition, and a 3-word note on why (`checkShots()` lists lengths and warnings).
+4. Characters go inside `<Layer>` (depth 1) and take the camera zoom (constant line weight). Far backgrounds: depth 0.5–0.7 (parallax); foreground silhouettes 1.2–1.3.
+
+## Shot sizes (`frame(size, x, y, scale, dx)`)
+| Size | Zoom | Use |
+|---|---|---|
+| **wide** | ×1 | opens a scene or a place, walks, who stands where |
+| **medium** | ×1.6 | dialogue, the default |
+| **close** | ×2.6 | reaction, punchline, emotion, a key line |
+| **insert** | ×3–3.4 | an object, a figure, a document: what the video states as fact |
+| **two-shot** | `twoShot()` | both speakers, an exchange, a confrontation |
+`dx` gives room on the side the character looks toward (≈ 60–160 px).
+
+## Moves
+- **Push-in** `push(cam, t, t0, t1, 0.05–0.15)`: tension rising, a reveal coming. Most shots get a small one (0.05).
+- **Pan / follow** `move(a, b, t, t0, t1)`: follow a walk, go from A to B in the same set; eased, stops ≥ 0.3 s before the cut.
+- **Whip pan** (`trans: 'whip'`, 0.3 s, horizontal blur): change of place or time jump only. Within a scene: **cut**.
+- **Shake** `shake(cam, t, t0, 6–12)`: one impact, rare (≤ 1 per scene).
+Never a linear move; no move while a key figure is on screen.
+
+## Timing (defaults)
+- Shot length **2.5–6 s** (median ≈ 4 s; 12–18 shots per minute). An insert can be 2.5 s; an establishing wide up to 6 s.
+- **Cut on the action** (on the gesture's anticipation) or on a sentence boundary; switch a character's view (profile → front) **on the cut**.
+- **After an impact** (key figure, punchline, reveal): hold **0.6–1 s** with a silence in the voice; a push-in may run into it.
+- **Reaction**: 1–1.5 s, expression change + one gesture (or one comic symbol).
+- Gestures: `perform()` timing (anticipation 0.15, move 0.45, settle 0.25, hold ≥ 0.8, return 0.5). Walks: `walkPath()` (planted feet), runs `runPath()`.
+
+## Speed (one tempo per scene, in the shot list)
+| Tempo | Shots | Camera |
+|---|---|---|
+| **calm** | 5–7 s | slow push-ins, long holds |
+| **normal** | 3.5–5 s | small push-ins, cuts on lines |
+| **fast** | 1–2 s montage | cuts on beats, inserts, whip pans between places |
+A **reveal**: slow down just before (a longer hold), then cut to a close-up or an insert.
+
+## Acting vocabulary
+Profile/back views, seated, lectern, run, jump, typing, signing, counting, handshake, variants, comic symbols: see `channel/characters/README.md` § Session 15 (check sheet `PointsSheet`). Switch a view on a cut; one symbol per reaction.
+
+## Fixed choices (Franco, 2026-12-14, D-93)
+- Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
+- Characters stay **bright** in dark scenes: only the set darkens.
+- No channel signature detail for now (ask again later).
+
+## Cost (measured 2026-12-14, 4 CPU)
+Render ≈ **1.1 s per second** of video (40 s scene: 46 s, incl. ≈ 5 s bundling), 0 API calls. Agent time: assumed 3–4 min of picture per session (to measure on 003).
+
+## Ask Franco
+Only at V3 (animatic) and V4 (final cut): the link, score 1–5, one sentence. A shot choice he dislikes goes to `notes.json` (`franco_pick`); a repeated one changes this card.

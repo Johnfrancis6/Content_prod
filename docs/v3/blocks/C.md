@@ -13,7 +13,7 @@
 **Steps**
 1. **Session 1 — script**: adapt the scenes; Franco's first scene is the hook (keep its intent; list every change); real people may speak invented lines (overview rule 3); add facts or dramatized details where they make the story better (overview rule 2: new facts go to `facts.json` and get a quick check). Then, as subagents: fact-check of the full text (every figure, name, date, quote, and the planned on-screen text: E1, E2, E3); **Braintrust once** (story, clarity, pace; notes to `notes.json`). Apply or refuse each note with a reason. Length check (E4).
 2. **Session 2 — voice**: generate the voice from the script; Whisper check (E6); regenerate failing lines.
-3. **Sessions 3–4 — animatic**: direct on the real voice timing; `check_reel` (E7); render at full length.
+3. **Sessions 3–4 — animatic**: direct on the real voice timing with the animation card `docs/v3/channel/animation.md` (shot list with sizes, moves, tempo; characters per `docs/v3/channel/characters.md`); `check_reel` (E7); render at full length.
 4. Write the review pack in French.
 
 **Done when**: E1–E4, E6, E7 pass; animatic on Drive; `state.json` stage `V3_pending`.

@@ -23,6 +23,7 @@
 - **Gestures** (Franco: not too fast, illustrative): always `perform()` with beats; one gesture per idea, held ≥ 0.8 s (`checkBeats()` returns nothing), clear silhouettes with arms away from the body (present, wide, point, stop, idea, shrug, crossed). A reaction = expression change + one gesture, not a flurry.
 - **Lip-sync**: once the voice is final, `system/characters/lipsync.py <line>.wav` → `.lips.json`; in the shot, `useLips()` + `lipsAt(lips, t - lineStart)` give `talk` and `lip` (4 shapes: open, wide, round, closed). `talk()` from line times is for the animatic before the voice exists.
 - **Camera**: pass the shot's zoom to each character (`zoom`): the outline keeps its on-screen weight from wide shot to close-up.
+- **Session 15 additions** (profile/back views, seated, lectern, run, jump, typing, signing, counting, handshake, era/outfit variants, comic symbols) and the camera: `docs/v3/channel/animation.md`; check sheet `PointsSheet`.
 - Demo: `CharDemo` v2 (13 s: walk-in, wave, pitch, "it's huge"; Musk crosses his arms, says stop, laughs and shrugs); `WalkTest`.
 
 ## Ask Franco

@@ -46,3 +46,11 @@ import {blink, talk, mixPose, seg} from '../characters/anim';
 
 ## Files here
 `MEDIA.md` (Drive renders), `TESTS.md` (generator tests, 2026-12-13/14), `explore/` (HTML drafts v1, v2, Musk).
+
+## Session 15 additions (D-93)
+- Views: `view="profile"` (faces +x; `flip` for left) and `view="back"` (audience, someone leaving). Switch on a cut.
+- Positions: `seated()` + `<Desk>` / `<Chair seat={seatHeight(scale)}>`, `sitDown()`, `<Lectern>` + pose `lectern`, `runPath()`, `jump()`.
+- Two-hand actions: `typing()`, `signing()`, `counting()` (`propL="banknotes"`, `note` flick), `handshake()` placed `shakeGap(scale)` apart (profile).
+- Variants: `byId(id, '2002' | 'evening')` from `variants` in `characters.json` (real people: describe the variant first, Franco's OK).
+- Comic symbols: `fx={[{kind, t: t - start, until}]}`: question, exclaim, sweat, anger, stars, idea; expression `greedy` = dollar eyes. One symbol per reaction.
+
