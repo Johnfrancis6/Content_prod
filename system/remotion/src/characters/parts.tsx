@@ -204,15 +204,43 @@ export const Arm: React.FC<{side: 'L' | 'R'; p: ArmPose; lift?: number}> = ({sid
   return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L')}</>;
 };
 
-// ---------- legs: angles from vertical, outward + ----------
-export const Legs: React.FC<{l: number; r: number; lift?: number}> = ({l, r, lift = 0}) => {
-  const leg = (side: 'L' | 'R', a: number) => {
-    const [x, y] = HIP[side];
-    const s = side === 'L' ? -1 : 1;
-    const fx = x + s * LEG * Math.sin(rad(a)), fy = y + lift + LEG * Math.cos(rad(a)) - lift;
-    return L(`M${x} ${y + lift} L${fx} ${fy}`, LIMB);
+// ---------- legs: two segments (thigh, shin) solved by IK, knee forward (+x), small feet ----------
+export const REST_FEET = {L: [170, 552] as [number, number], R: [230, 552] as [number, number]};
+export type FeetState = {L: [number, number]; R: [number, number]}; // [dx from rest, lift above ground]
+const solveKnee = (hx: number, hy: number, fx: number, fy: number): [number, number] => {
+  const dx = fx - hx, dy = fy - hy, d = Math.hypot(dx, dy), seg = LEG / 2 + 1.5;
+  const mx = (hx + fx) / 2, my = (hy + fy) / 2;
+  if (d >= 2 * seg - 0.01) return [mx, my];
+  const h = Math.sqrt(seg * seg - (d / 2) * (d / 2));
+  return [mx + (h * dy) / d, my - (h * dx) / d]; // perpendicular on the +x side: knee points forward
+};
+export const Legs: React.FC<{lift?: number; feet?: FeetState; angles?: [number, number]; showFeet?: boolean; narrow?: number}> = ({lift = 0, feet, angles, showFeet = true, narrow = 0}) => {
+  // narrow 0…1: hips and feet close in while walking (near-profile legs that pass cleanly, no X)
+  const nx = (x: number) => 200 + (x - 200) * (1 - 0.75 * narrow);
+  const leg = (side: 'L' | 'R') => {
+    const hx = nx(HIP[side][0]), hy0 = HIP[side][1];
+    const hy = hy0 + lift;
+    let fx: number, fy: number, up = 0;
+    if (feet) {
+      fx = nx(REST_FEET[side][0]) + feet[side][0];
+      up = feet[side][1];
+      fy = REST_FEET[side][1] - up;
+    } else {
+      const a = angles ? angles[side === 'L' ? 0 : 1] : side === 'L' ? 4 : 5;
+      const s = side === 'L' ? -1 : 1;
+      fx = hx + s * LEG * Math.sin(rad(a));
+      fy = hy0 + LEG * Math.cos(rad(a));
+    }
+    const [kx, ky] = solveKnee(hx, hy, fx, fy);
+    const cx = 2 * kx - (hx + fx) / 2, cy = 2 * ky - (hy + fy) / 2;
+    return (
+      <g key={side}>
+        {L(`M${hx} ${hy} Q${cx} ${cy} ${fx} ${fy}`, LIMB)}
+        {showFeet && <ellipse cx={fx + 7} cy={fy - 2} rx={13} ry={6.5} fill={INK} transform={`rotate(${-Math.min(18, up * 0.9)} ${fx} ${fy})`} />}
+      </g>
+    );
   };
-  return <>{leg('L', l)}{leg('R', r)}</>;
+  return <>{leg('L')}{leg('R')}</>;
 };
 
 // ---------- props: drawn with the grip point at the origin ----------

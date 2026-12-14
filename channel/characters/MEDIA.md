@@ -15,3 +15,10 @@ Markdown, not JSON: the channel/ validator accepts only files that have a schema
 | `CharDemo_v1.mp4` | 441,465 | `65e9ce8bad8f0327…` |
 
 Remake: `cd system/remotion && npx remotion still src/characters/index.ts <CastSheet-id|CastLineup> out.png`, `npx remotion render src/characters/index.ts CharDemo out.mp4`.
+
+## v2 (2026-12-14): walk with planted feet, gestures with holds (`wddrive:channel/characters/v2/`)
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `v2/CharDemo_v2.mp4` | 1,024,440 | `a6813343e90321fc…` |
+| `v2/WalkTest_v1.mp4` | 605,414 | `6753dd955d0f9927…` |

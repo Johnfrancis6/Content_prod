@@ -29,5 +29,5 @@ export type CharacterDef = {
 export type ArmPose = {a: number; b: number; hand?: HandKind; behind?: boolean; over?: boolean}; // over: drawn in front of the head (hand at the face); a: upper arm from straight down, outward +; b: elbow bend
 export type Pose = {L: ArmPose; R: ArmPose; crossed?: boolean; lean?: number};
 export type Expr = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind};
-export type PoseName = 'idle' | 'point' | 'present' | 'wave' | 'shrug' | 'cheer' | 'think' | 'hips' | 'crossed' | 'hold' | 'explain' | 'facepalm';
+export type PoseName = 'wide' | 'stop' | 'idea' | 'idle' | 'point' | 'present' | 'wave' | 'shrug' | 'cheer' | 'think' | 'hips' | 'crossed' | 'hold' | 'explain' | 'facepalm';
 export type ExprName = 'neutral' | 'happy' | 'laugh' | 'smug' | 'blase' | 'skeptic' | 'worried' | 'angry' | 'surprised' | 'sad' | 'suspicious' | 'shout';

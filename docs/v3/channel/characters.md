@@ -19,8 +19,9 @@
 
 ## In blocks C and D: acting
 - Each shot gives per character: `pose` (or a `mixPose` between two), `expr`, `talk` from the line times (`talk(t, segments)`; later `talkFromEnvelope` from the voice), `blink(t, seed)`, `breath(t)`, `turn` toward the partner, `flip` to face left.
-- Entrances: `walk()` + `walkArms()`; reactions: a pose change over 0.2–0.3 s plus a head `tilt`.
-- Demo: `CharDemo` (6 s: walk-in, wave, pitch; Musk crosses his arms, doubts, laughs).
+- **Walks** (Franco, 2026-12-14: they must walk properly): always `walkPath()`, planted feet; never slide a character across the ground; place the end with `walkDistance()`; whole steps (≈ 1.9/s); the stop has its settle.
+- **Gestures** (Franco: not too fast, illustrative): always `perform()` with beats; one gesture per idea, held ≥ 0.8 s (`checkBeats()` returns nothing), clear silhouettes with arms away from the body (present, wide, point, stop, idea, shrug, crossed). A reaction = expression change + one gesture, not a flurry.
+- Demo: `CharDemo` v2 (13 s: walk-in, wave, pitch, "it's huge"; Musk crosses his arms, says stop, laughs and shrugs); `WalkTest`.
 
 ## Ask Franco
 - New character: the description (before drawing), then the sheet (after).

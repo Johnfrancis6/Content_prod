@@ -1,3 +1,4 @@
+import {FeetState} from './parts';
 // Small acting helpers. All take time in seconds; none keeps state, so any frame renders alone.
 import {ArmPose, Pose} from './types';
 import {resolvePose} from './library';
@@ -57,4 +58,109 @@ export const mixPose = (a: PoseName | Pose, b: PoseName | Pose, k: number): Pose
   return {L: arm(A.L, B.L), R: arm(A.R, B.R), crossed: k < 0.5 ? A.crossed : B.crossed, lean: lerp(A.lean ?? 0, B.lean ?? 0, k)};
 };
 /** Swinging arms for a walk (opposite to the legs). */
-export const walkArms = (s: number): Pose => ({L: {a: 10 + 14 * s, b: -10, hand: 'fist'}, R: {a: 10 - 14 * s, b: -10, hand: 'fist'}});
+// Frontal body walking toward +x: the arm that swings forward goes +x and bends its elbow forward;
+// s = +1 when the left leg is ahead (right arm ahead), −1 the other way.
+export const walkArms = (s: number): Pose => ({
+  L: {a: 20 + 10 * s, b: -10 - 26 * Math.max(0, -s), hand: 'fist'},
+  R: {a: 20 + 10 * s, b: -10 + 30 * Math.max(0, s), hand: 'fist'},
+});
+
+// ======================= walk with planted feet =======================
+// One cycle = 2 steps. Each foot: stance 60 % (planted: it does not slide), swing 40 % (arc, lift ≤ 16).
+// The body moves at v = stride × steps/s, so feet and ground agree. Local units; screen = × scale.
+export const WALK = {rate: 1.9, stride: 80, stance: 0.6, lift: 22, leg: 108, bob: 0.5};
+const footRel = (p: number, S: number) => {
+  // p: 0..1 phase of this foot; returns [dx relative to the hip line, lift]
+  const st = WALK.stance, half = 0.5 * S * (2 * st); // half travel = v × stance time / 2 = 0.6 S
+  if (p < st) return [half - (p / st) * 2 * half, 0] as [number, number];
+  const u = (p - st) / (1 - st);
+  return [-half + ease(u) * 2 * half, Math.sin(Math.PI * u) * WALK.lift] as [number, number];
+};
+const hipDrop = (f: FeetState) => {
+  // the hip must stay within leg reach of every planted foot: natural bob, highest when passing
+  let h = WALK.leg;
+  for (const k of ['L', 'R'] as const) if (f[k][1] < 0.5) h = Math.min(h, Math.sqrt(Math.max(0, WALK.leg * WALK.leg - f[k][0] * f[k][0])));
+  return (WALK.leg - h) * WALK.bob;
+};
+export type WalkState = {narrow: number; adv: number; feet: FeetState; bodyDy: number; headDy: number; tilt: number; lean: number; arms: Pose; walking: boolean};
+const REST: FeetState = {L: [0, 0], R: [0, 0]};
+/** Walk `steps` steps from t0 (whole steps; ends with a settle). adv = distance walked (local units). */
+export const walkPath = (t: number, t0: number, steps: number, o: {rate?: number; stride?: number} = {}): WalkState => {
+  const rate = o.rate ?? WALK.rate, S = o.stride ?? WALK.stride, v = S * rate;
+  const T = steps / rate, u = t - t0;
+  const phase0 = 0.3; // start and end at "passing": the planted foot under the hip, the other mid-air
+  const at = (uu: number) => {
+    const ph = phase0 + (uu * rate) / 2;
+    const fL = footRel(((ph % 1) + 1) % 1, S), fR = footRel((((ph + 0.5) % 1) + 1) % 1, S);
+    return {L: fL, R: fR} as FeetState;
+  };
+  if (u <= 0) return {narrow: 0, adv: 0, feet: REST, bodyDy: 0, headDy: 0, tilt: 0, lean: 0, arms: resolvePose('idle'), walking: false};
+  if (u >= T) {
+    const k = seg(u, T, T + 0.25), end = at(T);
+    const feet: FeetState = {L: [lerp(end.L[0], 0, k), lerp(end.L[1], 0, k)], R: [lerp(end.R[0], 0, k), lerp(end.R[1], 0, k)]};
+    const settle = 4 * Math.sin(Math.PI * clamp((u - T) / 0.4)); // weight lands, knees give
+    const ks = seg(u, T, T + 0.45);
+    return {narrow: 1 - seg(u, T, T + 0.35), adv: v * T, feet, bodyDy: lerp(hipDrop(end), 0, k) + settle, headDy: 2 * Math.sin(Math.PI * clamp((u - T - 0.06) / 0.4)), tilt: 0, lean: lerp(3, 0, ks), arms: mixPose(walkArms(Math.cos(2 * Math.PI * (phase0 + (T * rate) / 2 - 0.06))), 'idle', ks), walking: false};
+  }
+  const k0 = seg(u, 0, 0.2); // first fifth of a second: ease out of the rest pose
+  const f = at(u);
+  const feet: FeetState = {L: [f.L[0] * k0, f.L[1] * k0], R: [f.R[0] * k0, f.R[1] * k0]};
+  const ph = phase0 + (u * rate) / 2;
+  return {
+    narrow: k0, adv: v * u, feet, bodyDy: hipDrop(feet),
+    headDy: 1.5 * Math.sin(4 * Math.PI * ph - 0.9), // follows the body a little late
+    tilt: 1.2 * Math.sin(2 * Math.PI * ph), lean: 3 * k0,
+    arms: walkArms(Math.cos(2 * Math.PI * (ph - 0.06)) * k0), walking: true,
+  };
+};
+/** Distance in screen px for n steps at a given scale (to place where a walk ends). */
+export const walkDistance = (steps: number, scale = 1, stride = WALK.stride) => steps * stride * scale;
+
+// ======================= gestures: readable, not rushed =======================
+// Studio timing at 30 fps: anticipation 0.15 s → move 0.45 s (eased, slight overshoot) → settle 0.25 s
+// → hold ≥ 0.8 s (a living hold: small drift) → return 0.5 s. Leave ≥ 0.3 s between two gestures.
+export const TIMING = {antic: 0.15, move: 0.45, settle: 0.25, holdMin: 0.8, back: 0.5, overshoot: 0.06, antiAmt: 0.1};
+export type Beat = {t: number; pose: PoseName | Pose; hold?: number};
+const beatK = (t: number, t0: number) => {
+  const {antic, move, settle, overshoot, antiAmt} = TIMING;
+  if (t < t0 + antic) return -antiAmt * seg(t, t0, t0 + antic);
+  if (t < t0 + antic + move) return lerp(-antiAmt, 1 + overshoot, seg(t, t0 + antic, t0 + antic + move));
+  return lerp(1 + overshoot, 1, seg(t, t0 + antic + move, t0 + antic + move + settle));
+};
+const drift = (p: Pose, t: number, amt: number): Pose => ({
+  ...p,
+  L: {...p.L, b: p.L.b + amt * 2.5 * Math.sin(2 * Math.PI * 0.6 * t)},
+  R: {...p.R, b: p.R.b + amt * 2.5 * Math.sin(2 * Math.PI * 0.6 * t + 1.3)},
+});
+/** Play a list of gestures; returns the pose plus head/body accents to apply with it. */
+export const perform = (t: number, beats: Beat[], rest: PoseName | Pose = 'idle') => {
+  const {antic, move, settle, back} = TIMING;
+  let pose = resolvePose(rest), from: PoseName | Pose = rest, accent = 0;
+  for (let i = 0; i < beats.length; i++) {
+    const b = beats[i];
+    if (t < b.t) break;
+    const inMove = clamp((t - b.t - antic) / move);
+    accent = t < b.t + antic + move ? Math.sin(Math.PI * inMove) : 0;
+    const held = t - (b.t + antic + move + settle);
+    pose = drift(mixPose(from, b.pose, beatK(t, b.t)), t, clamp(held / 0.3));
+    const end = b.hold !== undefined ? b.t + antic + move + settle + b.hold : Infinity;
+    const next = beats[i + 1];
+    if (t > end && (!next || t < next.t)) {
+      pose = mixPose(b.pose, rest, seg(t, end, end + back));
+      from = rest;
+    } else from = b.pose;
+    if (next && next.t > end + back) from = rest;
+  }
+  return {pose, tilt: 3 * accent, headDy: -3 * accent, lean: 1.5 * accent};
+};
+/** Warnings when a beat list is too rushed (hold < 0.8 s or gestures overlapping). */
+export const checkBeats = (beats: Beat[]) => {
+  const w: string[] = [];
+  const {antic, move, settle, holdMin} = TIMING;
+  beats.forEach((b, i) => {
+    const n = beats[i + 1];
+    const hold = n ? n.t - (b.t + antic + move + settle) : b.hold ?? Infinity;
+    if (hold < holdMin) w.push(`beat ${i} at ${b.t}s: hold ${hold.toFixed(2)} s < ${holdMin} s`);
+  });
+  return w;
+};

@@ -2,7 +2,7 @@
 // or standalone with <CharacterSvg>. Everything that moves is a prop, so any timeline can drive it.
 import React from 'react';
 import {FEET, NECK} from './style';
-import {Arm, armGeom, CrossedArms, Face, hairLayers, Head, Legs, Outfit, PROPS} from './parts';
+import {Arm, armGeom, CrossedArms, Face, FeetState, hairLayers, Head, Legs, Outfit, PROPS} from './parts';
 import {resolveExpr, resolvePose} from './library';
 import {CharacterDef, Expr, ExprName, Pose, PoseName, PropName} from './types';
 
@@ -21,7 +21,10 @@ export type CharacterProps = {
   tilt?: number; // head rotation, degrees
   headDy?: number;
   bodyDy?: number; // bob / breathing
-  legs?: [number, number]; // leg angles (walk), outward +
+  legs?: [number, number]; // leg angles, outward + (static poses)
+  feet?: FeetState; // foot offsets from rest [dx, lift] (walk(): planted feet)
+  showFeet?: boolean;
+  narrow?: number; // 0…1, from walkPath(): legs in near-profile while walking
   prop?: PropName | null; // held in the right hand (or prop_hand)
   propHand?: 'L' | 'R';
   shadow?: boolean;
@@ -46,7 +49,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
   return (
     <g transform={m}>
       {p.shadow !== false && <ellipse cx={200} cy={556} rx={70} ry={9} fill="#000" opacity={0.08} />}
-      <Legs l={p.legs?.[0] ?? 4} r={p.legs?.[1] ?? 5} />
+      <Legs lift={bodyDy} feet={p.feet} angles={p.legs} showFeet={p.showFeet} narrow={p.narrow} />
       <g transform={`translate(0 ${bodyDy}) rotate(${lean} 200 446)`}>
         {hair.back && <g transform={`rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})`}>{hair.back}</g>}
         {behind('L') && arm('L')}{behind('R') && arm('R')}

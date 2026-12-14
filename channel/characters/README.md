@@ -6,7 +6,7 @@ Code: `system/remotion/src/characters/`. Data: `system/remotion/src/characters/c
 ## Decomposition (what moves)
 | Layer (back → front) | Parts | Driven by |
 |---|---|---|
-| shadow, legs | 2 stick legs from the hips | `legs=[l, r]` (angles; `walk()` cycle) |
+| shadow, legs, feet | 2 legs in 2 segments (knee solved by IK), small feet | `feet` from `walkPath()` (planted feet), `narrow`; or `legs=[l, r]` angles |
 | hair back | ponytail, bob, bun | follows the head |
 | arms behind | optional (`behind`) | pose |
 | body / outfit | suit (shirt, tie, lapels), hoodie, tee, trench, dress; details chip, badge, pocket | `bodyDy` (breath, bob), pose `lean` |
@@ -21,8 +21,10 @@ Code: `system/remotion/src/characters/`. Data: `system/remotion/src/characters/c
 | mouth | line, smirk, smile, grin, frown, wavy, o, shout + **speech** | `talk` (0…1, over any mouth) |
 | arms over head | for hand-to-face poses (`over`) | pose |
 
-**Vocabulary** (`library.ts`): 12 poses (idle, point, present, wave, shrug, cheer, think, hips, crossed, hold, explain, facepalm) and 12 expressions (neutral, happy, laugh, smug, blase, skeptic, worried, angry, surprised, sad, suspicious, shout).
-**Acting helpers** (`anim.ts`): `keys()` keyframes, `blink()` natural blinks, `breath()`, `talk()` syllables from line times (or `talkFromEnvelope()` from the voice), `walk()` + `walkArms()`, `mixPose()` pose blends.
+**Vocabulary** (`library.ts`): 15 poses (wide, stop, idea, idle, point, present, wave, shrug, cheer, think, hips, crossed, hold, explain, facepalm) and 12 expressions (neutral, happy, laugh, smug, blase, skeptic, worried, angry, surprised, sad, suspicious, shout).
+**Acting helpers** (`anim.ts`): `keys()` keyframes, `blink()` natural blinks, `breath()`, `talk()` syllables from line times (or `talkFromEnvelope()` from the voice), `mixPose()` pose blends, and two engines:
+- **`walkPath(t, t0, steps)`**: walk with **planted feet**. Each foot is planted 60 % of the cycle and does not slide (the body moves at stride × steps/s); the other swings in an arc; knees bend (IK); legs close in to a near-profile while walking (`narrow`); the body bobs (highest when the legs pass), the head follows a little late, slight forward lean, opposite arm swing with the forward elbow bent, and a settle when it stops. Default 1.9 steps/s, stride 80 units (`WALK`). `walkDistance(steps, scale)` tells where the walk ends. Check: `WalkTest` (ground ticks).
+- **`perform(t, beats)`**: gestures that read. Anticipation 0.15 s → eased move 0.45 s with a 6 % overshoot → settle 0.25 s → **hold ≥ 0.8 s** (living hold, small drift) → return 0.5 s; the head nods and the body leans with each move. `checkBeats()` lists beats held less than 0.8 s. One gesture per idea, ≥ 0.3 s between two.
 
 ## Use in a scene
 ```tsx
@@ -37,7 +39,7 @@ import {blink, talk, mixPose, seg} from '../characters/anim';
 `x, y` = feet in the scene; `scale` 1 = 600 px tall. `extra(seed)` gives stable background extras.
 
 ## Renders
-`cd system/remotion && npx remotion still src/characters/index.ts CastSheet-<id> out.png` (sheet: 8 expressions + 8 poses), `CastLineup`, `npx remotion render src/characters/index.ts CharDemo out.mp4` (6 s test). This entry does not touch 002's `src/Root.tsx`.
+`cd system/remotion && npx remotion still src/characters/index.ts CastSheet-<id> out.png` (sheet: 8 expressions + 8 poses), `CastLineup`, `npx remotion render src/characters/index.ts CharDemo out.mp4` (13 s acting test), `WalkTest` (walk check). This entry does not touch 002's `src/Root.tsx`.
 
 ## Files here
 `MEDIA.md` (Drive renders), `TESTS.md` (generator tests, 2026-12-13/14), `explore/` (HTML drafts v1, v2, Musk).

@@ -2,6 +2,9 @@
 import {Expr, ExprName, Pose, PoseName} from './types';
 
 export const POSES: Record<PoseName, Pose> = {
+  wide: {L: {a: 82, b: 22, hand: 'open'}, R: {a: 82, b: 22, hand: 'open'}},
+  stop: {L: {a: 22, b: -12, hand: 'fist'}, R: {a: 84, b: 4, hand: 'open', over: true}},
+  idea: {L: {a: 22, b: -12, hand: 'fist'}, R: {a: 96, b: 78, hand: 'point', over: true}},
   idle: {L: {a: 22, b: -12, hand: 'fist'}, R: {a: 22, b: -12, hand: 'fist'}},
   point: {L: {a: 22, b: -12, hand: 'fist'}, R: {a: 100, b: 8, hand: 'point'}},
   present: {L: {a: 22, b: -12, hand: 'fist'}, R: {a: 55, b: 50, hand: 'open'}},

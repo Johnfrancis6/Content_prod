@@ -8,6 +8,9 @@
 - Renders on Drive `channel/characters/v1/` (line-up, 7 sheets, `CharDemo_v1.mp4` 6 s), recorded in `channel/characters/MEDIA.md`. Render time: still ≈ 4 s, 6 s demo ≈ 11 s.
 - Docs: `channel/characters/README.md`, card `docs/v3/channel/characters.md` (block B points to it), licence `LIC-WDCHAR-0001`.
 
+## v2 (Franco: walk properly, readable gestures)
+- `walkPath()`: planted feet, IK knees, feet, near-profile legs; `perform()` gesture timing (antic 0.15, move 0.45, settle 0.25, hold ≥ 0.8, back 0.5); poses wide, stop, idea; `WalkTest`; `CharDemo` v2, 13 s (render ≈ 19 s). Drive `channel/characters/v2/`, listed in `MEDIA.md`.
+
 ## Open for Franco
 - Score 1–5 + one sentence on the demo and sheets; explicit approval of the session.
 - Wanted next: a true side view (profile) or more turn? lip-sync from the voice envelope (to wire in session 15)? more base roles (lawyer/regulator, banker, worker)?
