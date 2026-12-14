@@ -21,12 +21,14 @@
 ## Franco's score
 4.5/5 on v2 (2026-12-14). Session cost so far: $8.44 (get_session `usage.cost_usd`, whole session 14: tests, 3 drafts, package, v2); context 31 %.
 
+## Closed
+Franco approved session 14 ("oui", 2026-12-14, score 4.5/5).
+
 ## Open for Franco
-- His sentence and explicit approval of the session (score given: 4.5/5).
 - Wanted next: a true side view (profile) or more turn? lip-sync from the voice envelope (to wire in session 15)? more base roles (lawyer/regulator, banker, worker)?
 
 ## Next step
-Session 15 — animation (camera, timing, speed), on top of this package. Brief to write after Franco's approval.
+Session 15 — animation (camera, timing, speed) + points 5–9, on top of this package: brief `docs/briefs/session_15_animation.md`.
 
 ## Prompt for the next session
 "You are session 15 of Whose Dime: animation base v3. Read CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/HANDOVER_characters.md and docs/v3/channel/characters.md, then the brief docs/briefs/session_15_animation.md. Talk to Franco in French. Do not touch the files video 002's sessions still use."
