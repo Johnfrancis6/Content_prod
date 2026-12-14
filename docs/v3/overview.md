@@ -3,7 +3,7 @@
 Status: **draft, phase 1** (2026-12-13). Applies from video 003; 002 finishes on `docs/system/`.
 
 ## The channel
-Faceless English YouTube channel. Each video (10–17 min, 16:9) tells the documented story of what one company lived through: failures, successes, money. Each video has its own central question. Franco is the showrunner: agents propose and build, he decides.
+Faceless English YouTube channel. Each video (16:9; length follows the story, no upper limit, may go beyond 30 min, D-94) tells the documented story of what one company lived through: failures, successes, money. Each video has its own central question. Franco is the showrunner: agents propose and build, he decides.
 
 ## The pipeline
 ```
@@ -29,7 +29,8 @@ The **hook is Franco's first scene**: the agent adapts it and says what it chang
 5. **Franco's picks for one video** go to `videos/<id>/notes.json` (`stage: "franco_pick"`); system rules go to `docs/DECISIONS.md`.
 6. **Files**: text and code in Git; heavy files on Drive (rclone, `RCLONE_CONFIG_WDDRIVE_*`, never print values), linked by `media.json`.
 7. **Third-party content** (model, sound, music, font, image): source + licence in `channel/licences.json`.
-8. **Never**: drop one of Franco's choices without asking; claim a tool works without testing it here (date it).
+8. **Franco's creative input**: he adds playful illustrations, animations, expressions and sounds and gives his point of view; the agent translates it to fit the content and context, and says what it adapted (D-94).
+9. **Never**: drop one of Franco's choices without asking; claim a tool works without testing it here (date it).
 
 ## Where things are
 | Need | File |
@@ -43,7 +44,7 @@ The **hook is Franco's first scene**: the agent adapts it and says what it chang
 ## Reading budget at start (≤ 3,000 words)
 CLAUDE.md (≈ 300 in v3) + this file (≈ 600) + `sessions.md` (≈ 450) + one block card (≤ 700) + HANDOVER (≤ 600) ≈ 2,650.
 
-## Session budget per video (target ≤ 12)
+## Session budget per video (target ≤ 12 for ≈ 15 min; longer videos: re-measure on 003)
 | Block | Sessions |
 |---|---|
 | A | 1–2 |
@@ -54,4 +55,4 @@ CLAUDE.md (≈ 300 in v3) + this file (≈ 600) + `sessions.md` (≈ 450) + one 
 How a session is counted: `sessions.md`.
 
 ## Channel sessions with Franco (phase 2, before 003, not counted per video)
-In this order (D-91): **Characters** (done, D-92: "sticker" style drawn in code, card `docs/v3/channel/characters.md`) → **Animation** (done, D-93: card `docs/v3/channel/animation.md`) → **Sound** (studio practice first, Franco's sounds, lessons file).
+In this order (D-91): **Characters** (done, D-92: "sticker" style drawn in code, card `docs/v3/channel/characters.md`) → **Animation** (done, D-93: card `docs/v3/channel/animation.md`) → **Sound** (done, D-94: Franco brings the sounds and the voices, the agent spots and mixes; card `docs/v3/channel/sound.md`).
