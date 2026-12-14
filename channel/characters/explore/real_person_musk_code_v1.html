@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#fff;font-family:Arial,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(3,400px)}
+.cell{width:400px;height:600px;position:relative}
+.cell p{position:absolute;bottom:4px;width:100%;text-align:center;margin:0;font-size:19px;color:#555}
+</style></head><body><div class="grid" id="g"></div>
+<script>
+const K='#161616', LW=9;
+const sh=(c,f=0.78)=>{const n=parseInt(c.slice(1),16);const r=(n>>16)*f|0,g=((n>>8)&255)*f|0,b=(n&255)*f|0;return `rgb(${r},${g},${b})`};
+// mitten hand at (x,y), pointing along angle a (deg); kind: fist | point | open
+function hand(x,y,a,kind='fist'){
+  let s=`<g transform="translate(${x} ${y}) rotate(${a})"><ellipse cx="0" cy="0" rx="13" ry="11" fill="${K}"/>`;
+  if(kind==='point') s+=`<rect x="6" y="-4.5" width="20" height="9" rx="4.5" fill="${K}"/>`;
+  if(kind==='open') s+=`<ellipse cx="4" cy="-12" rx="5" ry="9" transform="rotate(25 4 -12)" fill="${K}"/>`;
+  if(kind==='fist') s+=`<ellipse cx="2" cy="-10" rx="4.5" ry="7" transform="rotate(30 2 -10)" fill="${K}"/>`;
+  return s+'</g>';
+}
+// curved stick arm: shoulder -> control -> hand
+const arm=(a)=>`<path d="M${a.s} Q${a.c} ${a.h}" stroke="${K}" stroke-width="7.5" fill="none" stroke-linecap="round"/>`+hand(...a.h.split(' ').map(Number),a.a||0,a.k);
+// eyes centred at (155,y) and (238,y)
+function eyes(t,dx=0,nb=false){
+  const L=[150+dx,178],R=[236+dx,175];
+  const lid=([x,y],o=10)=>`<path d="M${x-19} ${y} Q${x} ${y-5} ${x+19} ${y}" stroke="${K}" stroke-width="5.5" fill="none" stroke-linecap="round"/><path d="M${x-15} ${y-1} A15 ${o} 0 0 0 ${x+15} ${y-1} Z" fill="${K}"/>`;
+  const dot=([x,y],r=8)=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*1.3}" fill="${K}"/>`;
+  const brow=([x,y],tilt=0,lift=0)=>nb?'':`<path d="M${x-17} ${y-26-lift+tilt} Q${x} ${y-32-lift} ${x+17} ${y-26-lift-tilt}" stroke="${K}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  return {
+   lid: lid(L)+lid(R)+brow(L,0,-2)+brow(R,0,-2),
+   smug: lid(L,7)+lid(R,7)+brow(L,0,-4)+brow(R,-4,4),
+   open: dot(L)+dot(R)+brow(L,0,4)+brow(R,0,4),
+   happy:`<path d="M${L[0]-14} ${L[1]+4} Q${L[0]} ${L[1]-14} ${L[0]+14} ${L[1]+4}" stroke="${K}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M${R[0]-14} ${R[1]+4} Q${R[0]} ${R[1]-14} ${R[0]+14} ${R[1]+4}" stroke="${K}" stroke-width="7" fill="none" stroke-linecap="round"/>`+brow(L,0,8)+brow(R,0,8),
+   worried: dot(L,7)+dot(R,7)+brow(L,-7,2)+brow(R,7,2),
+   squint: lid(L,5)+lid(R,5)+brow(L,6,-6)+brow(R,-6,-6),
+   skeptic: lid(L,9)+dot(R,8)+brow(L,4,-6)+brow(R,-3,10),
+  }[t];
+}
+function mouth(t,x=195,y=228){
+  return {
+   smirk:`<path d="M${x-28} ${y} Q${x} ${y+5} ${x+26} ${y-7}" stroke="${K}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+   line:`<path d="M${x-22} ${y} L${x+22} ${y}" stroke="${K}" stroke-width="5" stroke-linecap="round"/>`,
+   talk:`<path d="M${x-20} ${y-6} Q${x} ${y-10} ${x+20} ${y-6} Q${x+18} ${y+22} ${x} ${y+22} Q${x-18} ${y+22} ${x-20} ${y-6} Z" fill="${K}"/><path d="M${x-11} ${y+15} Q${x} ${y+8} ${x+11} ${y+15} Q${x} ${y+21} ${x-11} ${y+15}Z" fill="#e0606a"/>`,
+   grin:`<path d="M${x-34} ${y-8} Q${x} ${y-4} ${x+34} ${y-8} Q${x+26} ${y+28} ${x} ${y+28} Q${x-26} ${y+28} ${x-34} ${y-8} Z" fill="${K}"/><path d="M${x-28} ${y-5} Q${x} ${y-1} ${x+28} ${y-5} L${x+25} ${y+2} Q${x} ${y+5} ${x-25} ${y+2}Z" fill="#fff"/><path d="M${x-14} ${y+20} Q${x} ${y+12} ${x+14} ${y+20} Q${x} ${y+27} ${x-14} ${y+20}Z" fill="#e0606a"/>`,
+   frown:`<path d="M${x-22} ${y+6} Q${x} ${y-8} ${x+22} ${y+6}" stroke="${K}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+   none:'',
+   wavy:`<path d="M${x-24} ${y+2} q8 -7 16 0 t16 0 t16 0" stroke="${K}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  }[t];
+}
+const BODY='M146 270 Q200 258 256 270 Q268 352 262 444 Q200 454 140 444 Q134 352 146 270 Z';
+function ch(o){
+  const head=o.headPath?`<path d="${o.headPath}" fill="${o.skin}" stroke="${K}" stroke-width="${LW}" stroke-linejoin="round"/>`:`<ellipse cx="200" cy="172" rx="122" ry="110" fill="${o.skin}" stroke="${K}" stroke-width="${LW}"/>`;
+  const legs=`<path d="M176 446 L168 552" stroke="${K}" stroke-width="7.5" stroke-linecap="round"/><path d="M224 446 L234 552" stroke="${K}" stroke-width="7.5" stroke-linecap="round"/>`;
+  const body=`<path d="${BODY}" fill="${o.top}" stroke="${K}" stroke-width="${LW}" stroke-linejoin="round"/>`;
+  return `<svg viewBox="0 0 400 600" width="400" height="600">
+   <ellipse cx="200" cy="556" rx="70" ry="9" fill="#000" opacity=".08"/>
+   ${o.back||''}${legs}${o.armBack?arm(o.armBack):''}${body}${o.cloth||''}${o.propBack||''}
+   ${head}${o.hair||''}${eyes(o.eyes,o.edx||0,!!o.noBrow)}${mouth(o.mouth)}${o.face||''}
+   ${o.armFront.h.startsWith('-99')?'':arm(o.armFront)}${o.prop||''}</svg>`;
+}
+const lapels=(c)=>`<path d="M160 268 L198 352 L176 300 Z M240 268 L202 352 L224 300 Z" fill="${sh(c,.72)}" stroke="${K}" stroke-width="4.5" stroke-linejoin="round"/><path d="M200 352 L200 446" stroke="${K}" stroke-width="4"/>`;
+const MUSK={noBrow:true,skin:'#f3c4a2',headPath:'M84 168 Q82 58 200 56 Q318 58 316 168 Q318 236 288 276 Q252 308 200 308 Q148 308 112 276 Q82 236 84 168 Z',
+  hair:`<path d="M96 150 Q88 104 108 74 Q132 34 196 22 Q264 14 300 56 Q322 86 308 150 Q302 118 284 106 Q276 92 262 86 Q244 80 228 96 Q214 104 200 104 Q186 104 172 96 Q156 80 138 86 Q124 92 116 106 Q100 118 96 150 Z" fill="#4a2e1a" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><path d="M150 70 Q196 36 262 52 M134 90 Q180 56 236 62 M210 84 Q250 60 290 82" stroke="#7a5034" stroke-width="4.5" fill="none" stroke-linecap="round"/>`,
+  face:`<path d="M194 296 Q200 288 206 296" stroke="${K}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M128 150 L172 146 M228 144 L272 148" stroke="${K}" stroke-width="7" stroke-linecap="round"/><path d="M196 196 Q190 214 202 214" stroke="#c48a6a" stroke-width="4" fill="none" stroke-linecap="round"/>`};
+const C=[
+ {...MUSK,n:'Elon Musk : sourire en coin',top:'#1b1b1b',eyes:'smug',mouth:'smirk',
+  cloth:`<path d="M168 290 L200 352 L232 290 Q200 284 168 290Z" fill="#f4f4f4" stroke="${K}" stroke-width="4.5"/>`+lapels('#1b1b1b').replace('#161616" stroke-width="4"/>','#444" stroke-width="4"/>'),
+  armBack:{s:'150 302',c:'112 372',h:'134 420',a:30,k:'fist'}, armFront:{s:'252 302',c:'292 372',h:'270 420',a:150,k:'fist'}},
+ {...MUSK,n:'Elon Musk : il annonce',top:'#222',eyes:'open',mouth:'talk',
+  cloth:`<path d="M170 266 Q200 290 230 266" stroke="#555" stroke-width="4.5" fill="none"/>`,
+  armBack:{s:'150 302',c:'112 372',h:'134 420',a:30,k:'fist'}, armFront:{s:'252 300',c:'318 300',h:'344 236',a:-70,k:'point'},
+  prop:``},
+ {...MUSK,n:'Elon Musk : il rit',top:'#1b1b1b',eyes:'happy',mouth:'grin',
+  cloth:`<path d="M168 290 L200 352 L232 290 Q200 284 168 290Z" fill="#f4f4f4" stroke="${K}" stroke-width="4.5"/>`+lapels('#1b1b1b'),
+  armBack:{s:'150 302',c:'100 330',h:'84 268',a:-100,k:'open'}, armFront:{s:'252 302',c:'300 330',h:'316 268',a:-80,k:'open'},
+  propBack:``},
+];
+document.getElementById('g').innerHTML=C.map(c=>`<div class="cell">${ch(c)}<p>${c.n}</p></div>`).join('');
+</script></body></html>
