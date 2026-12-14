@@ -7,7 +7,7 @@ description: A3 Production (director, art director): art direction and colour sc
 
 ## Read first
 - Stage cards [03-plan-art-direction.md](../../../docs/system/stages/03-plan-art-direction.md), [04-casting.md](../../../docs/system/stages/04-casting.md), [06-table-read-story-reel.md](../../../docs/system/stages/06-table-read-story-reel.md), [08-picture.md](../../../docs/system/stages/08-picture.md).
-- [DECISIONS](../../../docs/DECISIONS.md), [bible](../../bible.en.md) §2, §6, §9, [formats](../../../docs/system/formats.md), [style boards](../../../docs/style/boards.md), `system/remotion/src/lib/style.ts` (direction tokens).
+- [DECISIONS](../../../docs/DECISIONS.md), [bible](../../bible.en.md) §2, §6, §9, [formats](../../../docs/system/formats.md), `system/remotion/src/lib/style.ts` (direction tokens).
 
 ## Purpose
 Decide, with A2 from the first line (D-21), how the story will be shown, so that the plan never asks for a picture the system cannot make well.

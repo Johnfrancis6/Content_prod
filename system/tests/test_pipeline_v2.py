@@ -25,11 +25,6 @@ class PipelineV2(unittest.TestCase):
             with self.subTest(card=card.name):
                 self.assertRegex(card.read_text(encoding="utf-8"), r"\*\*Block\*\*: [A-E]")
 
-    def test_block_prompt_exists(self):
-        text = (REPO / "docs/system/block_prompt.md").read_text(encoding="utf-8")
-        for word in ("Block A", "G1", "35 %", "HANDOVER"):
-            self.assertIn(word, text)
-
 
 if __name__ == "__main__":
     unittest.main()

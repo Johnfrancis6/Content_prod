@@ -1,6 +1,6 @@
 # docs/v3 — production system v3 (D-90, session 13)
 
-Built in parallel with video 002, which finishes on `docs/system/`. Switchover at video 003 (then CLAUDE.md, `/wd-video` and `wd-validate` point here).
+The production system from video 003 on (CLAUDE.md points here since 2026-12-14). Channel cards: `channel/characters.md`, `animation.md`, `sound.md`. Old v2 history and pipeline docs were removed on 2026-12-14 (Git history keeps them); `docs/system/` keeps the bible, `formats.md`, and `evaluation.md` + `stages/` (criteria data read by `wd-validate` for 001/002).
 
 | File | What |
 |---|---|

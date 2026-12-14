@@ -1,30 +1,27 @@
 # State — 2026-12-14 (≤ 1 page)
-Full history up to session 12: `docs/archive/STATE_log_2026-12.md`. Chain log of the upgrade: `docs/upgrade/LOG.md`.
+System v3 (`docs/v3/`, CLAUDE.md). Older history: Git log (v2 history and pipeline docs removed 2026-12-14).
 
 ## Where we are
-Readiness: production may start (gate U7 signed off by Franco, 2026-12-09)
-
-- **Video 001-nvidia is published** (2026-12-06): https://youtu.be/wxtdeFH8ETw. Franco's picks for it: `videos/001-nvidia/notes.json` (`franco_pick` notes).
-- **Session 12 — system upgrade (D-84, D-85)** runs as an automatic chain: brief `docs/briefs/session_12_upgrade.md`, lots U1–U7, one checklist per lot in `docs/upgrade/Ux.md`, handover in `docs/upgrade/HANDOVER.md`.
-  - **U1–U6: done (2026-12-08)** — English bible v2.0 single source; DECISIONS = system rules; pipeline v2 (blocks A–E, gates G1–G4, `block_prompt.md`); evaluation v2 (34 rows); look v2 (gate U4 approved); character sheets v3 and sound kit (gate U5, D-86, 001 not redone); packaging (contrast/bet titles, thumbnails described first). Evidence `docs/upgrade/U1.md`…`U6.md`.
-  - **U7 Closeout: done, gate U7 signed off (D-87, 2026-12-09)** — sweep, D-83 list reduced to 5 items, summary `docs/upgrade/U7_resume_fr.md`. D-43 look = step in block B; SY1 from gate minutes; sessions talk to Franco in English.
-  - **U7b Launch skill: done (2026-12-09)** — `/wd-video 002` picks the next block. Evidence `docs/upgrade/U7b.md`.
-- **Video 002-anthropic**: G1 approved (2026-12-11, score 3), G2 approved (2026-12-13, score 4, animatic v4), G3 approved (score 4, final_v1 −14.3 LUFS). **Block E s2 (2026-12-14)**: picture lock 2, final_v2 (N0182–N0188 fixed, independent re-check, PU1 0 fail); waiting for Franco's thumbnail OK (`views/G4_review.md`). See `videos/002-anthropic/HANDOVER.md`.
-- **v3 (D-90–D-94), applies from 003**: characters (D-92), animation (D-93), sound (D-94: Franco brings sounds and voices, agent spots and mixes; length follows the story) done. Phase 2 closed; next: video 003 block A. `docs/v3/HANDOVER_sound.md`.
-- `docs/next_video_improvements.md` (D-83): the 5 items for 002 not yet in the system.
+- **001-nvidia**: published 2026-12-06, https://youtu.be/wxtdeFH8ETw.
+- **002-anthropic**: production done (final_v2, −14.3 LUFS). Upload folder on Drive `videos/002-anthropic/00_PUBLISH/` (video, thumbnail, subtitles, description, titles, upload guide). Waiting for Franco: title pick, G4 score, upload, link back → `state.json` `published`.
+- **v3 ready** (D-90–D-94): characters drawn in code (D-92), animation grammar (D-93), sound (D-94: Franco brings sounds and voices, the agent spots and mixes; light sound; expressive narrator; few voices; length follows the story, no upper limit). Phase 2 closed (session 16, `docs/v3/HANDOVER_sound.md`).
+- **Next: video 003, block A** (`docs/v3/blocks/A.md`), when Franco gives subject + angle (5 lines).
 
 ## Open points
-- **PU5 for 001**: Franco reads "average percentage viewed" on day 7 (2026-12-13). Analytics screenshots: later (D-84 Q16).
-- 001 clearance: ElevenLabs voices still `to_check` (warn, not fail).
-- Test & compare: Franco checks « Advanced features » in Studio before G4 of 002 (D-87).
+- v3 voice: a tool that picks the narrator's reference clip by tone (Franco makes one clip per tone) — first job of 003 block C session 2.
+- Session target ≤ 12 was set for ≈ 15 min; longer videos: re-measure on 003.
+- Ideas proposed to Franco, not decided: merge animatic and picture sessions; write the sound table at V3 so Franco gathers sounds during the picture; a library of Franco's sounds reused across videos.
+- Sound test scene with Franco's sounds: table `docs/v3/channel/sound_test_plan_fr.md`, Drive `inbox/sounds/scene_test/` (empty).
+- PU5 for 001 (average percentage viewed) and Test & compare on the channel: not checked.
 
 ## Measured
-- `system/bin/wd-ci`: 94 tests OK (2026-12-12, block C s9).
-- Full 540p render of 002 (761.9 s): 935 s on 4 CPU (2026-12-12); 1080p picture lock: 2,951 s; mix render 206 s (2026-12-13).
-- Openverse: daily limit after ≈ 10 searches; Freesound API key refused (2026-12-13).
-- Qwen3-TTS final voice on 4 CPU: 7.2× real time (002, 2026-12-11).
-- Environment: 4 CPU, no GPU, ≈ 15 GB RAM. Render 651 s for 686.9 s; mix ≈ 3–6 min. Render and ffmpeg by segment (`-ss/-t`): a full-length `trim` ran out of memory.
-- v3 animation render: ≈ 1.1 s per second of video, 0 API calls (2026-12-14). Freesound API 401 via proxy (2026-12-14).
+- `wd-ci` green (2026-12-14).
+- Render: ≈ 1.1 s per second of video for v3 scenes, 0 API calls (2026-12-14); 002 full 1080p picture lock 2,951 s (4 CPU).
+- v3 mix (`system/sound_v3/mix_v3.py`): 40 s scene in ≈ 11 s, −14.1 LUFS, −1.3 dBTP.
+- Freesound API 401 via the proxy; Openverse throttles after ≈ 3 quick searches (2026-12-14).
+- Qwen3-TTS voice on 4 CPU: 7.2× real time (2026-12-11). Environment: 4 CPU, no GPU, ≈ 15 GB RAM.
+- Images: Cloudflare free ≈ 2–3 flux-2 images/day; Gemini image quota 0 (2026-12-13/14).
 
 ## Not verified
-- Test & compare on this channel; YouTube Help pages (Test & compare, AI disclosure) read via a search summary only (2026-12-08).
+- YouTube's own loudness page (−14 LUFS from secondary sources).
+- Whether the ElevenLabs paid plan is still needed in v3.
