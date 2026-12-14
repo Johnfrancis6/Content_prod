@@ -1,0 +1,59 @@
+// Session 15: true profile and back views of a character (same parts, same units as parts.tsx).
+// Profile faces +x (the Character's flip turns it to the left); back view shows no face.
+import React from 'react';
+import {FACE, INK, LW, shade} from './style';
+import {Brows, Eye, Head, L, LipShape, Mouth, P, hairLayers, lw} from './parts';
+import {CharacterDef, Expr} from './types';
+
+const hairOf = (def: CharacterDef) => (def.hair.color === '#a3a8ae' && def.beard === 'full' ? '#f1f1f1' : def.hair.color);
+const ear = (x: number, skin: string, flip = false) => (
+  <g transform={flip ? `translate(${2 * x} 0) scale(-1 1)` : undefined}>
+    {P(`M${x - 6} 166 Q${x - 26} 168 ${x - 24} 190 Q${x - 22} 208 ${x - 4} 206 Z`, skin, 5.5)}
+    {L(`M${x - 10} 178 Q${x - 18} 186 ${x - 10} 196`, 3.5, shade(skin, 0.7))}
+  </g>
+);
+
+export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; talk: number; lip?: LipShape; look?: number; flip?: boolean}> = ({def, ex, blink, talk, lip, look = 0, flip}) => {
+  const hair = hairLayers(def.hair.style, def.hair.color, def.accent);
+  const ex0 = 274 + 4 * look, ey = FACE.eyeY;
+  const mx = 284, my = FACE.mouthY + (def.beard === 'full' ? 20 : 0);
+  return (
+    <>
+      {hair.back && <g transform="translate(-34 0)">{hair.back}</g>}
+      <Head shape={def.head} skin={def.skin} />
+      {/* nose: a bump on the front of the face */}
+      {P('M314 168 Q360 198 316 218', def.skin, LW * 0.8)}
+      {def.beard === 'full' && P('M176 214 Q190 300 262 300 Q312 290 318 226 Q300 250 270 250 Q236 240 206 248 Q186 240 176 214Z', hairOf(def), 6)}
+      {def.beard === 'stubble' && P('M190 224 Q214 292 268 292 Q310 284 316 230 Q296 262 262 264 Q220 262 190 224Z', shade(def.skin, 0.82))}
+      {def.beard === 'moustache' && P(`M${mx - 18} ${FACE.mouthY - 10} Q${mx + 8} ${FACE.mouthY - 26} ${mx + 26} ${FACE.mouthY - 10} Q${mx + 4} ${FACE.mouthY - 16} ${mx - 18} ${FACE.mouthY - 10}Z`, def.hair.color, 4)}
+      {ear(166, def.skin)}
+      <g transform="translate(-30 0)">{hair.front}</g>
+      <Eye k={ex.eyes} at={[ex0, ey]} open={blink} flip={flip} />
+      <Brows k={def.brows?.weight && ex.brows === 'neutral' ? 'flat' : ex.brows} only={1} at={[[ex0, ey], [ex0, ey]]} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
+      {def.glasses === 'round' && <>{P(`M${ex0 + 24} ${ey} A26 30 0 1 1 ${ex0 + 23.9} ${ey - 1} Z`, 'rgba(255,255,255,0.2)', 6)}{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
+      {def.glasses === 'square' && <><rect x={ex0 - 26} y={ey - 22} width={52} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
+      <g transform={`translate(${mx} 0) scale(0.62 1) translate(${-mx} 0)`}><Mouth k={ex.mouth} talk={talk} shape={lip} x={mx} y={my} /></g>
+    </>
+  );
+};
+
+// back of the head: ears, then a cap of hair over most of the head (bald: only a shine)
+export const BackHead: React.FC<{def: CharacterDef}> = ({def}) => {
+  const hair = hairLayers(def.hair.style, def.hair.color, def.accent);
+  const st = def.hair.style;
+  const cap = st === 'bald' ? null
+    : st === 'bob' ? P('M66 190 Q50 46 200 50 Q350 46 334 190 L338 262 L62 262 Z', def.hair.color, 6)
+    : st === 'curly' ? <g transform="translate(0 6)">{hair.front}</g>
+    : P('M84 214 Q70 60 200 54 Q330 60 316 214 Q300 244 200 250 Q100 244 84 214Z', def.hair.color, st === 'buzz' ? 0 : 6, st === 'buzz' ? {opacity: 0.85} : {});
+  return (
+    <>
+      {ear(82, def.skin, true)}{ear(318, def.skin)}
+      <Head shape={def.head} skin={def.skin} />
+      {cap}
+      {st === 'bald' && L('M150 100 Q200 80 250 100', 9, 'rgba(255,255,255,0.5)')}
+      {st === 'ponytail' && <>{P('M186 96 Q166 190 198 262 Q232 190 214 96Z', def.hair.color, 6)}<circle cx={200} cy={100} r={12} fill={def.accent ?? '#e63946'} stroke={INK} style={{strokeWidth: lw(4)}} /></>}
+      {st === 'bun' && hair.back}
+      {def.beard === 'full' && P('M96 230 Q120 300 200 302 Q280 300 304 230 Q290 270 200 272 Q110 270 96 230Z', hairOf(def), 5)}
+    </>
+  );
+};

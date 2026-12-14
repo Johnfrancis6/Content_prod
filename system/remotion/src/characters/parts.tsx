@@ -3,10 +3,10 @@ import React from 'react';
 import {ARM, FACE, HIP, INK, LEG, LIMB, LW, NECK, SHOULDER, shade} from './style';
 import {ArmPose, BrowKind, CharacterDef, EyeKind, HairStyle, HandKind, HeadShape, MouthKind, PropName} from './types';
 
-const P = (d: string, fill: string, sw = 0, extra: React.SVGProps<SVGPathElement> = {}) => (
+export const P = (d: string, fill: string, sw = 0, extra: React.SVGProps<SVGPathElement> = {}) => (
   <path d={d} fill={fill} stroke={sw ? INK : 'none'} style={{strokeWidth: lw(sw)}} strokeLinejoin="round" strokeLinecap="round" {...extra} />
 );
-const L = (d: string, w = 5, color = INK) => <path d={d} fill="none" stroke={color} style={{strokeWidth: lw(w)}} strokeLinecap="round" strokeLinejoin="round" />;
+export const L = (d: string, w = 5, color = INK) => <path d={d} fill="none" stroke={color} style={{strokeWidth: lw(w)}} strokeLinecap="round" strokeLinejoin="round" />;
 const rad = (d: number) => (d * Math.PI) / 180;
 // line weight: every stroke is n × --lk (set on the character's root from scale × camera zoom), so lines keep
 // the same thickness on screen in a wide shot and in a close-up
@@ -55,14 +55,14 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
 };
 
 // ---------- face ----------
-export type FaceState = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind; blink: number; talk: number; turn: number; look: number; lip?: LipShape};
+export type FaceState = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind; blink: number; talk: number; turn: number; look: number; lip?: LipShape; flip?: boolean};
 const eyePos = (turn: number, look = 0): [[number, number], [number, number]] => {
   const g = FACE.eyeGap * (1 - 0.22 * Math.abs(turn));
   const cx = FACE.cx + 24 * turn + 5 * look;
   return [[cx - g, FACE.eyeY + 1], [cx + g, FACE.eyeY - 2]];
 };
 
-const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number}> = ({k, at: [x, y], open}) => {
+export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip?: boolean}> = ({k, at: [x, y], open, flip}) => {
   if (k === 'closed' || open < 0.18) return L(`M${x - 15} ${y} Q${x} ${y + 6} ${x + 15} ${y}`, 6);
   const lid = (h: number) => <>{L(`M${x - 19} ${y} Q${x} ${y - 5} ${x + 19} ${y}`, 5.5)}{P(`M${x - 15} ${y - 1} A15 ${h * open} 0 0 0 ${x + 15} ${y - 1} Z`, INK)}</>;
   const dot = (r: number) => <ellipse cx={x} cy={y} rx={r} ry={r * 1.3 * open} fill={INK} />;
@@ -74,11 +74,12 @@ const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number}> = ({k, at:
     case 'squint': return lid(5);
     case 'worried': return dot(7);
     case 'happy': return L(`M${x - 14} ${y + 4} Q${x} ${y - 14} ${x + 14} ${y + 4}`, 7);
+    case 'dollar': return <g transform={flip ? `translate(${2 * x} 0) scale(-1 1)` : undefined}>{L(`M${x + 11} ${y - 12} Q${x - 14} ${y - 20} ${x - 11} ${y - 5} Q${x - 8} ${y + 2} ${x + 7} ${y + 3} Q${x + 15} ${y + 9} ${x + 9} ${y + 13} Q${x - 4} ${y + 21} ${x - 13} ${y + 12}`, 7.5, '#1f8a46')}{L(`M${x - 1} ${y - 24 * open} L${x - 1} ${y + 24 * open}`, 5.5, '#1f8a46')}</g>;
   }
   return null;
 };
 
-const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; weight: number; color: string}> = ({k, at, weight, color}) => {
+export const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; weight: number; color: string; only?: 0 | 1}> = ({k, at, weight, color, only}) => {
   if (k === 'none') return null;
   const one = ([x, y]: [number, number], tilt: number, lift: number) =>
     k === 'flat'
@@ -89,11 +90,12 @@ const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; we
   };
   const [tl, ll, tr, lr] = t[k];
   // mirrored tilt so "angry" and "worried" point the right way on both sides
+  if (only === 1) return one(at[1], -tr, lr);
   return <>{one(at[0], tl, ll)}{one(at[1], -tr, lr)}</>;
 };
 
 export type LipShape = 'o' | 'w' | 'r' | 'c';
-const Mouth: React.FC<{k: MouthKind; talk: number; x: number; y: number; shape?: LipShape}> = ({k, talk, x, y, shape = 'o'}) => {
+export const Mouth: React.FC<{k: MouthKind; talk: number; x: number; y: number; shape?: LipShape}> = ({k, talk, x, y, shape = 'o'}) => {
   const tongue = (w: number, yy: number) => P(`M${x - w} ${yy} Q${x} ${yy - 7} ${x + w} ${yy} Q${x} ${yy + 6} ${x - w} ${yy}Z`, '#e0606a');
   if (talk > 0.04 || k === 'talk') {
     const o = k === 'talk' ? Math.max(talk, 0.6) : talk;
@@ -131,8 +133,8 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
       {def.beard === 'moustache' && P(`M${mx - 30} ${FACE.mouthY - 8} Q${mx} ${FACE.mouthY - 26} ${mx + 30} ${FACE.mouthY - 8} Q${mx} ${FACE.mouthY - 14} ${mx - 30} ${FACE.mouthY - 8}Z`, def.hair.color, 4)}
       {(def.head === 'long' || def.real_person) && L(`M${mx + 2} ${FACE.mouthY - 32} Q${mx - 4} ${FACE.mouthY - 14} ${mx + 8} ${FACE.mouthY - 14}`, 4, shade(def.skin, 0.78))}
       {def.head === 'long' && L(`M${194 + 20 * s.turn} 296 Q${200 + 20 * s.turn} 288 ${206 + 20 * s.turn} 296`, 4)}
-      <Eye k={s.eyes} at={at[0]} open={s.blink} />
-      <Eye k={s.eyes} at={at[1]} open={s.blink} />
+      <Eye k={s.eyes} at={at[0]} open={s.blink} flip={s.flip} />
+      <Eye k={s.eyes} at={at[1]} open={s.blink} flip={s.flip} />
       <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
       {def.glasses === 'round' && <>{at.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={31} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 31} ${at[0][1]} L${at[1][0] - 31} ${at[1][1]}`, 6)}</>}
       {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
@@ -144,11 +146,27 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
 // ---------- body / outfit ----------
 const BODY = 'M146 270 Q200 258 256 270 Q268 352 262 444 Q200 454 140 444 Q134 352 146 270 Z';
 const lapels = (c: string) => <>{P('M160 268 L198 352 L176 300 Z M240 268 L202 352 L224 300 Z', shade(c, 0.72), 4.5)}{L('M200 352 L200 446', 4)}</>;
-export const Outfit: React.FC<{o: CharacterDef['outfit']; accent?: string}> = ({o, accent = '#d62828'}) => {
+const DRESS = 'M146 270 Q200 258 256 270 Q284 352 290 448 Q200 460 110 448 Q118 352 146 270 Z';
+const GOWN = 'M150 270 Q200 258 252 270 Q268 340 262 400 Q300 470 312 548 Q200 566 88 548 Q100 470 138 400 Q132 340 150 270 Z';
+export const Outfit: React.FC<{o: CharacterDef['outfit']; accent?: string; view?: 'front' | 'profile' | 'back'}> = ({o, accent = '#d62828', view = 'front'}) => {
   const c = o.color;
+  const shape = o.kind === 'dress' ? DRESS : o.kind === 'gown' ? GOWN : BODY;
+  if (view !== 'front') {
+    // profile (narrowed by the caller) and back: the silhouette, a collar, no front details
+    return <>{P(shape, c, LW)}{view === 'profile'
+      ? (o.kind === 'suit' || o.kind === 'tux' ? <>{P('M236 266 L262 300 L246 330 Q232 300 236 266Z', o.kind === 'tux' ? '#fff' : (o.shirt ?? '#fff'), 4)}{P('M228 268 L252 318 L236 300Z', shade(c, 0.72), 4)}</> : L('M222 268 Q240 284 254 272', 4.5))
+      : L('M160 274 Q200 290 240 274', 4.5)}</>;
+  }
   return (
     <>
-      {P(o.kind === 'dress' ? 'M146 270 Q200 258 256 270 Q284 352 290 448 Q200 460 110 448 Q118 352 146 270 Z' : BODY, c, LW)}
+      {P(shape, c, LW)}
+      {o.kind === 'tux' && <>
+        {P('M168 266 L200 352 L232 266 Q200 260 168 266Z', '#ffffff', 4.5)}
+        {P('M178 284 L200 294 L222 284 L222 306 L200 296 L178 306Z', o.tie ?? INK, 3.5)}
+        <circle cx={200} cy={320} r={3.5} fill={INK} /><circle cx={200} cy={338} r={3.5} fill={INK} />
+        {lapels(c)}
+      </>}
+      {o.kind === 'gown' && <>{L('M164 272 Q200 300 236 272', 4.5)}{L('M150 400 Q200 412 252 400', 4, shade(c, 0.7))}</>}
       {o.kind === 'suit' && <>
         {P('M168 266 L200 340 L232 266 Q200 260 168 266Z', o.shirt ?? '#ffffff', 4.5)}
         {o.tie && P('M193 282 L207 282 L213 360 L200 376 L187 360Z', o.tie, 4)}
@@ -196,10 +214,10 @@ export function hand(x: number, y: number, deg: number, kind: HandKind, mirror: 
   );
 }
 // forward kinematics; returns the path, the hand point and the forearm direction (screen degrees)
-export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0) => {
-  const [sx, sy0] = SHOULDER[side];
+export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0, shoulder?: [number, number], sign?: number) => {
+  const [sx, sy0] = shoulder ?? SHOULDER[side];
   const sy = sy0 + lift;
-  const sgn = side === 'L' ? -1 : 1;
+  const sgn = sign ?? (side === 'L' ? -1 : 1);
   const dir = (a: number): [number, number] => [sgn * Math.sin(rad(a)), Math.cos(rad(a))];
   const [ux, uy] = dir(p.a);
   const ex = sx + ARM.upper * ux, ey = sy + ARM.upper * uy;
@@ -209,8 +227,8 @@ export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0) => {
   const cx = 2 * ex - (sx + hx) / 2, cy = 2 * ey - (sy + hy) / 2;
   return {d: `M${sx} ${sy} Q${cx} ${cy} ${hx} ${hy}`, hand: [hx, hy] as [number, number], deg: (Math.atan2(fy, fx) * 180) / Math.PI};
 };
-export const Arm: React.FC<{side: 'L' | 'R'; p: ArmPose; lift?: number}> = ({side, p, lift = 0}) => {
-  const g = armGeom(side, p, lift);
+export const Arm: React.FC<{side: 'L' | 'R'; p: ArmPose; lift?: number; shoulder?: [number, number]; sign?: number}> = ({side, p, lift = 0, shoulder, sign}) => {
+  const g = armGeom(side, p, lift, shoulder, sign);
   return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L')}</>;
 };
 
@@ -265,5 +283,6 @@ export const PROPS: Record<PropName, React.ReactNode> = {
   mic: <g transform="translate(-6 -64)"><rect x={2} y={22} width={10} height={50} rx={4} fill="#333" stroke={INK} style={{strokeWidth: lw(3)}} /><circle cx={7} cy={14} r={16} fill="#888" stroke={INK} style={{strokeWidth: lw(4)}} /></g>,
   briefcase: <g transform="translate(-40 6)"><rect x={0} y={10} width={80} height={56} rx={6} fill="#7b4b2a" stroke={INK} style={{strokeWidth: lw(5)}} /><path d="M28 10 V0 H52 V10" fill="none" stroke={INK} style={{strokeWidth: lw(5)}} /></g>,
   paper: <g transform="translate(-30 -70) rotate(4 30 40)"><rect x={0} y={0} width={60} height={80} fill="#fff" stroke={INK} style={{strokeWidth: lw(4.5)}} /><path d="M10 16 H50 M10 28 H50 M10 40 H50 M10 52 H38" stroke="#bbb" style={{strokeWidth: lw(3)}} /></g>,
+  note: <g transform="translate(-8 -20) rotate(-20 30 9)"><rect x={0} y={0} width={60} height={22} fill="#b7e4b7" stroke={INK} style={{strokeWidth: lw(3.5)}} /><circle cx={30} cy={11} r={6} fill="none" stroke="#2d6a4f" style={{strokeWidth: lw(2.5)}} /></g>,
   banknotes: <g transform="translate(-36 -30) rotate(-10 36 18)"><rect x={0} y={0} width={72} height={36} fill="#9bd29b" stroke={INK} style={{strokeWidth: lw(4)}} /><rect x={6} y={-8} width={72} height={36} fill="#b7e4b7" stroke={INK} style={{strokeWidth: lw(4)}} /><circle cx={42} cy={10} r={8} fill="none" stroke="#2d6a4f" style={{strokeWidth: lw(3)}} /></g>,
 };

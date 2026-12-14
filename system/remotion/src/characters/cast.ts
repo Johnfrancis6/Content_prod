@@ -5,10 +5,14 @@ import {HAIR, INK, SKIN} from './style';
 import {rnd} from './anim';
 
 export const CAST: CharacterDef[] = (data as any).characters;
-export const byId = (id: string): CharacterDef => {
+export const byId = (id: string, variant?: string): CharacterDef => {
   const c = CAST.find((x) => x.id === id);
   if (!c) throw new Error(`character ${id} not in system/remotion/src/characters/characters.json`);
-  return c;
+  if (!variant) return c;
+  const v = c.variants?.[variant];
+  if (!v) throw new Error(`character ${id} has no variant ${variant}`);
+  // era / outfit variant: same person, a few traits overridden (hair, outfit, glasses…)
+  return {...c, ...v, hair: {...c.hair, ...(v.hair ?? {})}, outfit: {...c.outfit, ...(v.outfit ?? {})}, id: `${c.id}@${variant}`} as CharacterDef;
 };
 
 /** Background extras: stable random characters from a seed (no approval needed: no real person, no speech). */

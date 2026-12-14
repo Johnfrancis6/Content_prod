@@ -42,7 +42,26 @@
       },
       "default_expr": "happy",
       "status": "franco_ok",
-      "voice": null
+      "voice": null,
+      "variants": {
+        "2002": {
+          "hair": {
+            "style": "bob",
+            "color": "#6b3b1f"
+          },
+          "glasses": "square",
+          "outfit": {
+            "kind": "tee",
+            "color": "#2a9d8f"
+          }
+        },
+        "evening": {
+          "outfit": {
+            "kind": "gown",
+            "color": "#d62828"
+          }
+        }
+      }
     },
     {
       "id": "ceo",
@@ -63,7 +82,25 @@
       },
       "default_expr": "smug",
       "status": "franco_ok",
-      "voice": null
+      "voice": null,
+      "variants": {
+        "2002": {
+          "hair": {
+            "color": "#4a2e1a"
+          },
+          "outfit": {
+            "color": "#3b3b3b",
+            "tie": "#1d3557"
+          }
+        },
+        "evening": {
+          "outfit": {
+            "kind": "tux",
+            "color": "#1b1b1b",
+            "tie": "#161616"
+          }
+        }
+      }
     },
     {
       "id": "investor",
@@ -84,7 +121,16 @@
       },
       "default_expr": "skeptic",
       "status": "franco_ok",
-      "voice": null
+      "voice": null,
+      "variants": {
+        "evening": {
+          "outfit": {
+            "kind": "tux",
+            "color": "#1b1b1b",
+            "tie": "#7a1f2b"
+          }
+        }
+      }
     },
     {
       "id": "engineer",

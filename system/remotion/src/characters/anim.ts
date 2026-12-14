@@ -69,12 +69,12 @@ export const walkArms = (s: number): Pose => ({
 // One cycle = 2 steps. Each foot: stance 60 % (planted: it does not slide), swing 40 % (arc, lift ≤ 16).
 // The body moves at v = stride × steps/s, so feet and ground agree. Local units; screen = × scale.
 export const WALK = {rate: 1.9, stride: 80, stance: 0.6, lift: 22, leg: 108, bob: 0.5};
-const footRel = (p: number, S: number) => {
+const footRel = (p: number, S: number, st = WALK.stance, lift = WALK.lift) => {
   // p: 0..1 phase of this foot; returns [dx relative to the hip line, lift]
-  const st = WALK.stance, half = 0.5 * S * (2 * st); // half travel = v × stance time / 2 = 0.6 S
+  const half = 0.5 * S * (2 * st); // half travel = v × stance time / 2 = 0.6 S
   if (p < st) return [half - (p / st) * 2 * half, 0] as [number, number];
   const u = (p - st) / (1 - st);
-  return [-half + ease(u) * 2 * half, Math.sin(Math.PI * u) * WALK.lift] as [number, number];
+  return [-half + ease(u) * 2 * half, Math.sin(Math.PI * u) * lift] as [number, number];
 };
 const hipDrop = (f: FeetState) => {
   // the hip must stay within leg reach of every planted foot: natural bob, highest when passing
@@ -85,13 +85,13 @@ const hipDrop = (f: FeetState) => {
 export type WalkState = {narrow: number; adv: number; feet: FeetState; bodyDy: number; headDy: number; tilt: number; lean: number; arms: Pose; walking: boolean};
 const REST: FeetState = {L: [0, 0], R: [0, 0]};
 /** Walk `steps` steps from t0 (whole steps; ends with a settle). adv = distance walked (local units). */
-export const walkPath = (t: number, t0: number, steps: number, o: {rate?: number; stride?: number} = {}): WalkState => {
-  const rate = o.rate ?? WALK.rate, S = o.stride ?? WALK.stride, v = S * rate;
+export const walkPath = (t: number, t0: number, steps: number, o: {rate?: number; stride?: number; stance?: number; lift?: number} = {}): WalkState => {
+  const rate = o.rate ?? WALK.rate, S = o.stride ?? WALK.stride, v = S * rate, st = o.stance ?? WALK.stance, lf = o.lift ?? WALK.lift;
   const T = steps / rate, u = t - t0;
   const phase0 = 0.3; // start and end at "passing": the planted foot under the hip, the other mid-air
   const at = (uu: number) => {
     const ph = phase0 + (uu * rate) / 2;
-    const fL = footRel(((ph % 1) + 1) % 1, S), fR = footRel((((ph + 0.5) % 1) + 1) % 1, S);
+    const fL = footRel(((ph % 1) + 1) % 1, S, st, lf), fR = footRel((((ph + 0.5) % 1) + 1) % 1, S, st, lf);
     return {L: fL, R: fR} as FeetState;
   };
   if (u <= 0) return {narrow: 0, adv: 0, feet: REST, bodyDy: 0, headDy: 0, tilt: 0, lean: 0, arms: resolvePose('idle'), walking: false};

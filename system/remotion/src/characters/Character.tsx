@@ -1,10 +1,16 @@
 // One character, assembled from its parts. Use it inside a scene <svg> (it returns a <g>),
 // or standalone with <CharacterSvg>. Everything that moves is a prop, so any timeline can drive it.
-import React from 'react';
+import React, {createContext, useContext} from 'react';
 import {FEET, NECK} from './style';
 import {Arm, armGeom, CrossedArms, Face, FeetState, LipShape, hairLayers, Head, Legs, Outfit, PROPS} from './parts';
 import {resolveExpr, resolvePose} from './library';
-import {CharacterDef, Expr, ExprName, Pose, PoseName, PropName} from './types';
+import {CharacterDef, Expr, ExprName, Pose, PoseName, PropName, View} from './types';
+import {BackHead, ProfileHead} from './views';
+import {Fx, Symbols} from './symbols';
+
+// The camera (src/camera/) provides its zoom here, so every character in a shot keeps its line weight
+// without passing `zoom` by hand. An explicit `zoom` prop wins.
+export const CameraZoom = createContext<number>(1);
 
 export type CharacterProps = {
   def: CharacterDef;
@@ -31,6 +37,9 @@ export type CharacterProps = {
   prop?: PropName | null; // held in the right hand (or prop_hand)
   propHand?: 'L' | 'R';
   shadow?: boolean;
+  view?: View; // session 15: 'front' (default), 'profile' (faces +x; flip for −x), 'back'
+  propL?: PropName | null; // a second prop in the left hand (two-hand actions)
+  fx?: Fx[]; // comic symbols over the head (symbols.tsx)
 };
 
 // Lines stay close to their reference on-screen weight (scale 1.15, zoom 1) whatever the shot size;
@@ -38,8 +47,13 @@ export type CharacterProps = {
 export const LINE = {ref: 1.15, exp: 0.8};
 export const lineFactor = (effective: number) => Math.pow(LINE.ref / Math.max(0.05, effective), LINE.exp);
 
+// profile: near arm (R) in front, far arm (L) behind the body, both from the shoulder line's centre
+const PROFILE_SHOULDER = {L: [194, 300] as [number, number], R: [214, 300] as [number, number]};
+
 export const Character: React.FC<CharacterProps> = (p) => {
+  const camZoom = useContext(CameraZoom);
   const {def, x = FEET[0], y = FEET[1], scale = 1, flip = false} = p;
+  const view = p.view ?? 'front';
   const pose = resolvePose(p.pose);
   const ex = resolveExpr(p.expr ?? def.default_expr);
   const hair = hairLayers(def.hair.style, def.hair.color, def.accent);
@@ -47,30 +61,42 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const lean = pose.lean ?? 0;
   const propName = p.prop === undefined ? def.default_prop : p.prop;
   const ph = p.propHand ?? 'R';
-  const g = armGeom(ph, pose[ph], bodyDy);
+  const sh = (s: 'L' | 'R') => (view === 'profile' ? PROFILE_SHOULDER[s] : undefined);
+  const g = armGeom(ph, pose[ph], bodyDy, sh(ph));
   const prop = propName ? <g transform={`translate(${g.hand[0]} ${g.hand[1]})`}>{PROPS[propName]}</g> : null;
-  const arm = (side: 'L' | 'R') => <Arm side={side} p={pose[side]} lift={bodyDy} />;
-  const behind = (s: 'L' | 'R') => !pose.crossed && pose[s].behind;
-  const over = (s: 'L' | 'R') => !pose.crossed && pose[s].over;
-  const mid = (s: 'L' | 'R') => !pose.crossed && !pose[s].behind && !pose[s].over;
+  const gl = armGeom('L', pose.L, bodyDy, sh('L'));
+  const propL = p.propL ? <g transform={`translate(${gl.hand[0]} ${gl.hand[1]})`}>{PROPS[p.propL]}</g> : null;
+  const arm = (side: 'L' | 'R') => <Arm side={side} p={pose[side]} lift={bodyDy} shoulder={sh(side)} />;
+  const crossed = pose.crossed && view === 'front';
+  const behind = (s: 'L' | 'R') => view === 'back' || (view === 'profile' ? s === 'L' : !crossed && pose[s].behind);
+  const over = (s: 'L' | 'R') => view !== 'back' && !crossed && !behind(s) && !!pose[s].over;
+  const mid = (s: 'L' | 'R') => view !== 'back' && !crossed && !behind(s) && !pose[s].over;
   const m = `translate(${x - FEET[0] * scale * (flip ? -1 : 1)} ${y - FEET[1] * scale}) scale(${flip ? -scale : scale} ${scale})`;
+  const headT = `rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})`;
+  const face = {eyes: ex.eyes, brows: ex.brows, mouth: ex.mouth, blink: p.blink ?? 1, talk: p.talk ?? 0, lip: p.lip, turn: p.turn ?? 0, look: p.look ?? 0, flip};
   return (
-    <g transform={m} style={{['--lk' as any]: p.lineK ?? lineFactor(scale * (p.zoom ?? 1))}}>
+    <g transform={m} style={{['--lk' as any]: p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))}}>
       {p.shadow !== false && <ellipse cx={200} cy={556} rx={70} ry={9} fill="#000" opacity={0.08} />}
-      <Legs lift={bodyDy} feet={p.feet} angles={p.legs} showFeet={p.showFeet} narrow={p.narrow} />
+      <Legs lift={bodyDy} feet={p.feet} angles={p.legs} showFeet={p.showFeet} narrow={view === 'profile' ? 1 : p.narrow} />
       <g transform={`translate(0 ${bodyDy}) rotate(${lean} 200 446)`}>
-        {hair.back && <g transform={`rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})`}>{hair.back}</g>}
+        {view === 'front' && hair.back && <g transform={headT}>{hair.back}</g>}
         {behind('L') && arm('L')}{behind('R') && arm('R')}
-        <Outfit o={def.outfit} accent={def.accent} />
+        {behind('L') && propL}
+        <g transform={view === 'profile' ? 'translate(200 0) scale(0.72 1) translate(-200 0)' : undefined}>
+          <Outfit o={def.outfit} accent={def.accent} view={view} />
+        </g>
         {mid('L') && arm('L')}{mid('R') && arm('R')}
-        {pose.crossed && <CrossedArms color={def.outfit.color} />}
-        {!over(ph) && prop}
-        <g transform={`rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})`}>
-          <Head shape={def.head} skin={def.skin} />
-          {hair.front}
-          <Face def={def} s={{eyes: ex.eyes, brows: ex.brows, mouth: ex.mouth, blink: p.blink ?? 1, talk: p.talk ?? 0, lip: p.lip, turn: p.turn ?? 0, look: p.look ?? 0}} />
+        {crossed && <CrossedArms color={def.outfit.color} />}
+        {!over(ph) && view !== 'back' && prop}
+        {!behind('L') && !over('L') && propL}
+        <g transform={headT}>
+          {view === 'front' && <><Head shape={def.head} skin={def.skin} />{hair.front}<Face def={def} s={face} /></>}
+          {view === 'profile' && <ProfileHead def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
+          {view === 'back' && <BackHead def={def} />}
+          <Symbols fx={p.fx} flip={flip} />
         </g>
         {over(ph) && prop}
+        {over('L') && propL}
         {over('L') && arm('L')}{over('R') && arm('R')}
       </g>
     </g>

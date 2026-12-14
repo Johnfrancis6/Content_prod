@@ -1,12 +1,12 @@
 // Data that describes one character (lives in system/remotion/src/characters/characters.json) and one moment of acting.
 export type HeadShape = 'round' | 'long' | 'wide';
 export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz';
-export type OutfitKind = 'suit' | 'hoodie' | 'tee' | 'trench' | 'dress';
-export type EyeKind = 'open' | 'lid' | 'smug' | 'happy' | 'worried' | 'squint' | 'wide' | 'closed';
+export type OutfitKind = 'suit' | 'hoodie' | 'tee' | 'trench' | 'dress' | 'tux' | 'gown';
+export type EyeKind = 'open' | 'lid' | 'smug' | 'happy' | 'worried' | 'squint' | 'wide' | 'closed' | 'dollar';
 export type BrowKind = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic' | 'flat' | 'none';
 export type MouthKind = 'line' | 'smirk' | 'smile' | 'grin' | 'frown' | 'wavy' | 'o' | 'talk' | 'shout';
 export type HandKind = 'fist' | 'point' | 'open' | 'thumb' | 'none';
-export type PropName = 'cocktail' | 'laptop' | 'cheque' | 'mug' | 'notepad' | 'pen' | 'phone' | 'mic' | 'briefcase' | 'paper' | 'banknotes';
+export type PropName = 'cocktail' | 'laptop' | 'cheque' | 'mug' | 'notepad' | 'pen' | 'phone' | 'mic' | 'briefcase' | 'paper' | 'banknotes' | 'note';
 
 export type CharacterDef = {
   id: string;
@@ -27,10 +27,13 @@ export type CharacterDef = {
   // the character's voice, kept for every video it appears in (null until its first speaking video sets it)
   voice?: {ref_clip: string; drive: string; engine: string; licence_id: string; first_video: string} | null;
   base_version?: string;
+  // era / outfit variants of the same character ("2002", "evening"): partial overrides, merged by byId(id, variant)
+  variants?: Record<string, Partial<Omit<CharacterDef, 'variants' | 'id'>>>;
 };
+export type View = 'front' | 'profile' | 'back'; // profile faces +x (flip to face left)
 
 export type ArmPose = {a: number; b: number; hand?: HandKind; behind?: boolean; over?: boolean}; // over: drawn in front of the head (hand at the face); a: upper arm from straight down, outward +; b: elbow bend
 export type Pose = {L: ArmPose; R: ArmPose; crossed?: boolean; lean?: number};
 export type Expr = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind};
-export type PoseName = 'wide' | 'stop' | 'idea' | 'idle' | 'point' | 'present' | 'wave' | 'shrug' | 'cheer' | 'think' | 'hips' | 'crossed' | 'hold' | 'explain' | 'facepalm';
-export type ExprName = 'neutral' | 'happy' | 'laugh' | 'smug' | 'blase' | 'skeptic' | 'worried' | 'angry' | 'surprised' | 'sad' | 'suspicious' | 'shout';
+export type PoseName = 'wide' | 'stop' | 'idea' | 'idle' | 'point' | 'present' | 'wave' | 'shrug' | 'cheer' | 'think' | 'hips' | 'crossed' | 'hold' | 'explain' | 'facepalm' | 'type' | 'sign' | 'count' | 'shake' | 'lectern' | 'run';
+export type ExprName = 'neutral' | 'happy' | 'laugh' | 'smug' | 'blase' | 'skeptic' | 'worried' | 'angry' | 'surprised' | 'sad' | 'suspicious' | 'shout' | 'greedy';
