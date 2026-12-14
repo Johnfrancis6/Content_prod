@@ -2194,8 +2194,10 @@
   "problem": "N0170 is only half applied. The credit line now reads 'Associated Press, on the N.D. Cal. ruling (F076)', but the whole AP sentence is still in double quotes ('\"a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government\"') on a page headed 'District court · Judge Rita Lin' (frames 9:20, 9:30, 9:52).",
   "effect": "The AP's paraphrase reads as the judge's own written words: a misattributed quote of a real person (bible §9, clearance 'allegations attributed'). PU1 fails until fixed.",
   "suspected_cause": "found on the final cut; Fix as N0170 asked: the page header credits the AP report (e.g. 'Associated Press · on the ruling'), no double quotes around the sentence, single quote marks only around 'arrogance'.",
-  "status": "open",
-  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+  "status": "closed",
+  "evidence": "independent re-check (A5 subagent, block E s2, 2 rounds) on final/final_v2.mp4 sha256 1bf31050…",
+  "closed_by": "A3",
+  "resolution": "Card header 'Associated Press · on the ruling', sentence without double quotes (single quotes only around 'arrogance'), credit 'as reported by the Associated Press, on Judge Rita Lin's ruling (N.D. Cal.)'; fact ids off the credits. Frames 09:17.5, 09:20.0, 09:26.0, 09:43.0 pass."
  },
  {
   "id": "N0183",
@@ -2207,8 +2209,10 @@
   "problem": "The chart label states '$122.18 record close' as exact. F136 is contested (sources differ: $122.18 vs $121.04) and its agreed wording is 'a record above $120 in early December'; the narration already uses that wording.",
   "effect": "A contested figure is shown as exact on screen (clearance 'every on-screen fact matches facts.json', agreed wording).",
   "suspected_cause": "found on the final cut; Label 'record above $120 · early Dec' (no exact close).",
-  "status": "open",
-  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+  "status": "closed",
+  "evidence": "independent re-check (A5 subagent, block E s2, 2 rounds) on final/final_v2.mp4 sha256 1bf31050…",
+  "closed_by": "A3",
+  "resolution": "Label 'record above $120 · early Dec', inside the card, clear of the line and title; '$122.18' nowhere on screen. Frame 11:19.5 pass."
  },
  {
   "id": "N0184",
@@ -2220,8 +2224,10 @@
   "problem": "Dario is drawn recognisably with no name card in these shots (the N0168 rule: a name card under every drawn real person).",
   "effect": "The viewer may not know a real person is shown; D-48 asks for a card.",
   "suspected_cause": "found on the final cut; Add the 'Dario Amodei' name card in these shots (first appearance per scene at least).",
-  "status": "open",
-  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+  "status": "closed",
+  "evidence": "independent re-check (A5 subagent, block E s2, 2 rounds) on final/final_v2.mp4 sha256 1bf31050…",
+  "closed_by": "A3",
+  "resolution": "'Dario Amodei' name card added in B02.04, B04.03, B05.01. Frames 00:52.0, 00:56.0, 01:00.0, 02:20.5, 02:26.5, 02:35.5, 02:36.4 pass."
  },
  {
   "id": "N0185",
@@ -2233,8 +2239,10 @@
   "problem": "The chart line runs through the label and the label spills off the card edge.",
   "effect": "Cosmetic; the figure is hard to read for a moment.",
   "suspected_cause": "found on the final cut; Move the label above the line end, inside the card.",
-  "status": "open",
-  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+  "status": "closed",
+  "evidence": "independent re-check (A5 subagent, block E s2, 2 rounds) on final/final_v2.mp4 sha256 1bf31050…",
+  "closed_by": "A3",
+  "resolution": "Label above the line end, inside the card; '$0 · early 2023' under the baseline, off the line; title marks the chart 'a sketch'. Frames 12:01.0, 12:04.0 pass."
  },
  {
   "id": "N0186",
@@ -2246,8 +2254,10 @@
   "problem": "'raised: 980 million' leaves out 'shares' next to '$81.34bn'.",
   "effect": "Can read as $980 million.",
   "suspected_cause": "found on the final cut; '980 million shares' as at 11:43.",
-  "status": "open",
-  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+  "status": "closed",
+  "evidence": "independent re-check (A5 subagent, block E s2, 2 rounds) on final/final_v2.mp4 sha256 1bf31050…",
+  "closed_by": "A3",
+  "resolution": "'raised: 980 million shares'. Frames 10:12.0, 10:15.0 pass."
  },
  {
   "id": "N0187",
@@ -2259,7 +2269,24 @@
   "problem": "The narration says 'Seven co-founders' (F105) but the circle shows six figures and an empty chair.",
   "effect": "Picture and line disagree on a count the viewer can check.",
   "suspected_cause": "found on the final cut; Seven figures in the circle (or no visible count).",
-  "status": "open",
-  "evidence": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+  "status": "closed",
+  "evidence": "independent re-check (A5 subagent, block E s2, 2 rounds) on final/final_v2.mp4 sha256 1bf31050…",
+  "closed_by": "A3",
+  "resolution": "Seven seated figures (Dario and Daniela named + five silhouettes) in the wide shot and in the close-up; no empty chair. Frames 12:06.3, 12:09.0, 12:09.6, 12:11.0, 12:12.2 pass (round 1 failed the close-up; fixed in round 2)."
+ },
+ {
+  "id": "N0188",
+  "stage": "clearance",
+  "author": "legal",
+  "to": "A3",
+  "target": "B11.04 9:52-9:57 (AP credit under the banner 'the whole court, not a panel of three')",
+  "severity": "minor",
+  "problem": "From 9:52 the bottom banner covers the second line of the AP credit ('Cal.)'); the credit wraps as '(N.D. / Cal.)'.",
+  "effect": "Cosmetic: the full credit is readable 9:20-9:43 before the banner arrives.",
+  "suspected_cause": "found on final_v2 re-check; shorten the credit to one line or raise the banner if the picture is rendered again.",
+  "status": "closed",
+  "evidence": "final/final_v2.mp4 sha256 1bf31050…, frame 09:55.0",
+  "closed_by": "A3",
+  "resolution": "Banner lowered (y 965) and its insert re-aimed; the full AP credit stays visible above it. Part 4 re-rendered; frame 09:55.0 of final_v2 checked."
  }
 ]

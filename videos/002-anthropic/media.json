@@ -3862,5 +3862,40 @@
   "drive_id": "100w79lTTGBosXSccofHODrXWl4gc6F4Q",
   "added": "2026-12-13",
   "by": "A4 (block D s2, mix v1 stem, 48 kHz 24-bit)"
+ },
+ {
+  "path": "final/final_v2.mp4",
+  "sha256": "1bf31050aa7e520f5a8ce64a9220659119fc995a3019a0100ed2ebd26907ff64",
+  "drive_id": "1ry6WGmCXo9D0Ni3Tdpr0ND3Ic-yAFxoW",
+  "added": "2026-12-14",
+  "by": "A3 (block E s2, final cut v2: picture lock 2 (fix N0182-N0187) + mix_final.wav of mix v1 (AAC 320k, video copied); 22,857 frames, 761.9 s)"
+ },
+ {
+  "path": "renders/picture_lock_v2_silent.mp4",
+  "sha256": "1fd3734608e8f46ebbd60f01fc333e7bce6cb7953aa09dc5914366723a661b7c",
+  "drive_id": "1FOlPk0IPsgIlPE9KppF7_O_3oH9TYFDl",
+  "added": "2026-12-14",
+  "by": "A3 (block E s2, picture lock 2, silent 1080p30 master (crf 18); parts 1, 3, 4 re-rendered, part 2 reused from lock 1)"
+ },
+ {
+  "path": "renders/blocks_v2/part_0-5714.mp4",
+  "sha256": "3164bfd17c7045c2dbc76b5fb15c970c93bf3d84432bdd7133a98f0ac3ebd2d5",
+  "drive_id": "1SOnKOvtQC-EP5l8JECMmWsL113VzwH2S",
+  "added": "2026-12-14",
+  "by": "A3 (block E s2, silent 1080p30 render part, frames 0-5714, picture lock 2)"
+ },
+ {
+  "path": "renders/blocks_v2/part_11430-17144.mp4",
+  "sha256": "2a20c5d907079d8e5093a46bf04342ebf6149992c4e3d8fd0f75ed1fb754dbae",
+  "drive_id": "1npP51DkZ5SxUlGO6Hrm6bfymsuhLIdQ9",
+  "added": "2026-12-14",
+  "by": "A3 (block E s2, silent 1080p30 render part, frames 11430-17144, picture lock 2)"
+ },
+ {
+  "path": "renders/blocks_v2/part_17145-22856.mp4",
+  "sha256": "3796ce9582ed8bb0b23841f83d0d7561ce68f43fc2844760bd2d6f80dea01a49",
+  "drive_id": "1MblpDlBVpfI8OGRUpBs_POJFEXg_ghBP",
+  "added": "2026-12-14",
+  "by": "A3 (block E s2, silent 1080p30 render part, frames 17145-22856, picture lock 2)"
  }
 ]

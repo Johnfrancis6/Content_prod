@@ -142,9 +142,9 @@ ins("B11.03", "B11.03", "B11.03:end", [960, 540, 0.92], [960, 540, 0.92], "the t
 
 # B11.04 not final (F144, F081): the stamp; the full court
 desk("B11.04", "B11.04", RUL + [paper("stamp", "B11.04+0.3", 960, 540, w=760, text="under appeal · not final", font=64, rot=-6),
-                                paper("note", "L11.04.02", 960, 900, w=1300, h=150, font=40, lines=[{"text": "the whole court, not a panel of three"}])], key="grey")
+                                paper("note", "L11.04.02", 960, 965, w=1300, h=150, font=40, lines=[{"text": "the whole court, not a panel of three"}])], key="grey")
 ins("B11.04", "B11.04", "L11.04.02", [960, 540, 0.92], [960, 540, 1.0], "Anthropic asked the full court to hear it again")
-ins("B11.04", "L11.04.02", "L11.04.03", [960, 860, 1.3], [960, 880, 1.36], "not three judges, the whole court")
+ins("B11.04", "L11.04.02", "L11.04.03", [960, 900, 1.3], [960, 920, 1.36], "not three judges, the whole court")
 ins("B11.04", "L11.04.03", "L11.04.04", [960, 540, 1.2], [960, 540, 1.28], "the government appealed the other ruling: nothing is final")
 ins("B11.04", "L11.04.04", "B11.04:end", [960, 540, 1.0], [960, 540, 0.92], "punished, upheld; and the market weeks away")
 

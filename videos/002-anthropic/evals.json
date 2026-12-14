@@ -638,6 +638,19 @@
     "07_publish/clearance.json: 19 checks, 12 pass, 5 warn, 2 fail: N0182 district ruling card quotes AP's sentence as the judge's words; legal notes open (N0182 blocking, N0183 major)"
    ],
    "date": "2026-12-13"
+  },
+  {
+   "id": "PU1",
+   "stage": "10",
+   "version": "clearance v3 (final_v2 frames)",
+   "value": 0,
+   "threshold": "0 `fail`",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "07_publish/clearance.json: 19 checks, 17 pass, 2 warn (thumbnail not built yet; ElevenLabs samples to_check), 0 fail; N0182-N0188 closed on final/final_v2.mp4 sha256 1bf31050… (independent re-check, 2 rounds)"
+   ],
+   "date": "2026-12-14"
   }
  ]
 }

@@ -44,25 +44,29 @@
   },
   {
    "check": "2. Real people: name cards (N0168), Boris not in the co-founder circle (N0169), no caricature",
-   "status": "warn",
+   "status": "pass",
    "evidence": [
     "02:40.0, 02:45.0, 02:47.0 B05.02: name cards 'Daniela Amodei' and 'Dario Amodei'; the others are dark silhouettes",
     "03:00.0 B05.03: 'Dario Amodei' card on his body",
     "03:21.0, 03:32.0, 03:44.0 B05.05 park: 'Dario Amodei' and 'Daniela Amodei' cards; the others are silhouettes",
     "03:54.0 B06.01: 'Dario Amodei · CEO' card",
     "06:15.0, 06:28.0, 06:31.0 B09.01: 'Boris Cherny, engineer at Anthropic' card",
-    "12:09.0, 12:11.0 B13.03 park circle: Dario and Daniela (named) and four silhouettes; Boris is not in the circle (N0169 fixed)"
+    "12:09.0, 12:11.0 B13.03 park circle: Dario and Daniela (named) and four silhouettes; Boris is not in the circle (N0169 fixed)",
+    "v2 00:52-02:38 B02.04/B04.03/B05.01: 'Dario Amodei' card (N0184 fixed)",
+    "v2 12:06-12:12 B13.03: seven seated figures in wide and close-up, no empty chair (N0187 fixed)"
    ],
-   "note": "Every block N0168 named now has its cards, and N0169 is fixed. All real people are light sticker figures with only a few traits (hair, glasses, coat colour), which is not caricature or a realistic likeness. Warn: Dario is still shown, recognisable from his model sheet, with no name super in B02.04, B04.03 and B05.01. The narration and neighbouring blocks identify him, so this is a consistency gap, not a legal one. Also minor: the fictional developer's look is close to Daniela's, and the co-founder circle shows 6 figures, not 7."
+   "note": "Every block N0168 named now has its cards, and N0169 is fixed. All real people are light sticker figures with only a few traits (hair, glasses, coat colour), which is not caricature or a realistic likeness. Warn: Dario is still shown, recognisable from his model sheet, with no name super in B02.04, B04.03 and B05.01. The narration and neighbouring blocks identify him, so this is a consistency gap, not a legal one. Also minor: the fictional developer's look is close to Daniela's, and the co-founder circle shows 6 figures, not 7. v2 re-check (block E s2): both gaps fixed."
   },
   {
    "check": "3. District-court ruling card credits the AP, quote marks only around 'arrogance' (N0170)",
-   "status": "fail",
+   "status": "pass",
    "evidence": [
+    "v2 09:17.5 header 'Associated Press · on the ruling'",
+    "v2 09:20.0-09:43.0 no double quotes, single quotes only around 'arrogance'; credit 'as reported by the Associated Press, on Judge Rita Lin's ruling (N.D. Cal.)'; fits the narration L11.02.02",
     "09:20.0, 09:30.0 B11.02: document prop headed 'District court · Judge Rita Lin'; text: \"a desire to make a public example out of Anthropic for its 'arrogance' in criticizing the government\" inside double quotation marks; credit line 'Associated Press, on the N.D. Cal. ruling (F076)'",
     "09:52.0 B11.04: the same card, side by side with 'Appeals court, D.C. · 2 to 1' and the 'under appeal · not final' stamp"
    ],
-   "note": "The AP credit is fixed. The quote marks are not. The whole sentence is still in double quotation marks, and the prop's header says 'District court · Judge Rita Lin'. The card therefore still reads as the judge's own sentence, which is the misattribution N0170 was about. Nobody read the ruling; only 'arrogance' is the judge's word. N0170's resolution ('quote marks only around arrogance') is not applied on this cut."
+   "note": "N0182 fixed in final_v2 (independent re-check, 2 rounds); the banner no longer covers the credit (N0188, 09:55.0)."
   },
   {
    "check": "4. No line or highlight crosses a quoted word on document props (N0171)",
@@ -91,30 +95,32 @@
   },
   {
    "check": "6. On-screen figures match facts.json (spot check)",
-   "status": "warn",
+   "status": "pass",
    "evidence": [
     "00:02.0 '$111.50' first trade, and 11:33.0 '$111.50 first trade' = F011 111.5",
     "10:28.7 '$83.00', 11:33.0 'IPO price $83' = F001 83.0",
     "10:12.0 'first plan: 825 million at $70–78', 'raised: 980 million at $83 a share' = F014/F002",
     "10:12.0 '$81.34 billion · base deal'; 00:15.0 and 11:43.0 '$81 billion' = F003 81.34e9 (980M × $83)",
     "12:01.0 '$17.0 billion · Q3 2026', '$0 · early 2023' = F021 17.0",
-    "12:22.0, 12:35.0 '≈ $900 billion of commitments · mostly computing power · to 2045' = F033 900.9"
+    "12:22.0, 12:35.0 '≈ $900 billion of commitments · mostly computing power · to 2045' = F033 900.9",
+    "v2 11:19.5 'record above $120 · early Dec' (N0183 fixed); v2 10:12 '980 million shares' (N0186); v2 12:01 revenue labels inside the card, chart marked 'a sketch' (N0185)"
    ],
-   "note": "All sampled figures match. Warn: F136's wording asks for 'a record above $120 in early December' because sources differ ($122.18 vs $121.04), but the chart labels '$122.18 record close' as exact. Minor: at 10:12.0 'raised: 980 million' leaves out 'shares' (at 11:43.0 it reads '980 million shares at $83'). Also, F003's wording warns against implying Anthropic itself got $81bn (about $1.9bn went to existing shareholders), and the hook asks 'How did they raise $81 billion?' The script owner should confirm the narration qualifies this."
+   "note": "All sampled figures match. Warn: F136's wording asks for 'a record above $120 in early December' because sources differ ($122.18 vs $121.04), but the chart labels '$122.18 record close' as exact. Minor: at 10:12.0 'raised: 980 million' leaves out 'shares' (at 11:43.0 it reads '980 million shares at $83'). Also, F003's wording warns against implying Anthropic itself got $81bn (about $1.9bn went to existing shareholders), and the hook asks 'How did they raise $81 billion?' The script owner should confirm the narration qualifies this. v2 re-check: F136 label and '980 million shares' fixed (N0183, N0186)."
   },
   {
    "check": "7. Other bible §9–§10 / YouTube policy issues (realistic likeness, misleading claims, financial advice, documents)",
-   "status": "warn",
+   "status": "pass",
    "evidence": [
     "All frames: flat sticker style, no photorealistic image of a real person; AI-disclosure box stays Franco's decision (bible §10)",
     "11:25.0 Gensler card: \"It's already a bubble\" attributed 'Gary Gensler, CNN · former SEC chair'; no on-screen buy/sell or price-target language seen",
     "09:05.0 Hegseth quote attributed 'Pete Hegseth on X (F142)'",
     "Generated documents carry only grey rows plus a sourced quote (no fake readable document)",
     "12:01.0 revenue chart: the blue line runs through the '$17.0 billion' label, and 'Q3 2026' runs past the card edge onto the desk",
-    "02:42.0, 03:15.5, 04:00.0, 07:10.0, 09:05.0, 09:20.0: internal fact ids such as '(F103)', '(F104)', '(F109)', '(F128)', '(F142)', '(F076)', '(F077)' are printed in the credit lines"
+    "02:42.0, 03:15.5, 04:00.0, 07:10.0, 09:05.0, 09:20.0: internal fact ids such as '(F103)', '(F104)', '(F109)', '(F128)', '(F142)', '(F076)', '(F077)' are printed in the credit lines",
+    "v2: fact ids off the credits; revenue labels inside the card and off the line (12:01, 12:04)"
    ],
-   "note": "No policy problem seen on the picture. Two cosmetic warnings: the revenue label is crossed by the line and clipped, and internal fact ids are visible to viewers. They are harmless but mean nothing to the audience. I did not review the audio, so I cannot rule out financial advice in the narration."
+   "note": "No policy problem seen on the picture. Two cosmetic warnings: the revenue label is crossed by the line and clipped, and internal fact ids are visible to viewers. They are harmless but mean nothing to the audience. I did not review the audio, so I cannot rule out financial advice in the narration. v2 re-check: both cosmetic warnings fixed."
   }
  ],
- "final_cut_check_by": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final/final_v1.mp4 sha256 913edfcb…"
+ "final_cut_check_by": "independent final-cut clearance (A5 subagent, block E s1, 2026-12-13) on final_v1 sha256 913edfcb…; re-check of N0182-N0187 targets (A5 subagent, block E s2, 2026-12-14, 2 rounds) on final/final_v2.mp4 sha256 1bf31050…"
 }
