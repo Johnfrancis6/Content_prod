@@ -11,8 +11,11 @@
 ## v2 (Franco: walk properly, readable gestures)
 - `walkPath()`: planted feet, IK knees, feet, near-profile legs; `perform()` gesture timing (antic 0.15, move 0.45, settle 0.25, hold ≥ 0.8, back 0.5); poses wide, stop, idea; `WalkTest`; `CharDemo` v2, 13 s (render ≈ 19 s). Drive `channel/characters/v2/`, listed in `MEDIA.md`.
 
+## Franco's score
+4.5/5 on v2 (2026-12-14). Session cost so far: $8.44 (get_session `usage.cost_usd`, whole session 14: tests, 3 drafts, package, v2); context 31 %.
+
 ## Open for Franco
-- Score 1–5 + one sentence on the demo and sheets; explicit approval of the session.
+- His sentence and explicit approval of the session (score given: 4.5/5).
 - Wanted next: a true side view (profile) or more turn? lip-sync from the voice envelope (to wire in session 15)? more base roles (lawyer/regulator, banker, worker)?
 
 ## Next step
