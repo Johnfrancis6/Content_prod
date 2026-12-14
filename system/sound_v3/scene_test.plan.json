@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "scene": "SceneTest30 (session 15 test scene, 40 s)",
  "duration": 40.0,
  "voice": "voice.wav",
@@ -80,7 +80,12 @@
    "fade_in": 1.5,
    "fade_out": 0.05,
    "rel": -15,
-   "fr": "Musique 1 (bureau) : pulsation anxieuse (M7 de 002), sous la voix ; coupée net à 29,5 s sur l'impact (silence jusqu'au whip)"
+   "fr": "Musique 1 (bureau) : pulsation anxieuse (M7 de 002), sous la voix ; coupée net à 29,5 s sur l'impact (silence jusqu'au whip)",
+   "place": "Bureau, plans 1–8",
+   "action": "L'investisseur entre, le banquier compte l'argent, la tension monte jusqu'à l'impact",
+   "want": "Musique tendue, discrète, régulière ; doit pouvoir s'arrêter net",
+   "length": "≥ 30 s",
+   "file": "M1"
   },
   {
    "id": "M2",
@@ -92,7 +97,12 @@
    "fade_in": 0.8,
    "fade_out": 0.9,
    "rel": -15,
-   "fr": "Musique 2 (soirée) : « Float and Fly » (M4 de 002), plus légère, entre sur le whip"
+   "fr": "Musique 2 (soirée) : « Float and Fly » (M4 de 002), plus légère, entre sur le whip",
+   "place": "Soirée, plans 9–10",
+   "action": "Le banquier triomphe au pupitre, l'investisseur a une idée et sort",
+   "want": "Musique plus légère, un peu ironique",
+   "length": "≥ 10 s",
+   "file": "M2"
   },
   {
    "id": "A1",
@@ -104,7 +114,12 @@
    "fade_in": 0.5,
    "fade_out": 0.3,
    "rel": -27,
-   "fr": "Ambiance bureau (kit KIT_OFF), très basse, s'efface pendant le whip"
+   "fr": "Ambiance bureau (kit KIT_OFF), très basse, s'efface pendant le whip",
+   "place": "Bureau",
+   "action": "Fond sonore de la pièce sous toute la scène",
+   "want": "Ambiance de bureau calme, sans bruit ponctuel fort",
+   "length": "≥ 32 s",
+   "file": "A1"
   },
   {
    "id": "A2",
@@ -116,7 +131,12 @@
    "fade_in": 0.3,
    "fade_out": 0.8,
    "rel": -25,
-   "fr": "Ambiance salle : murmure de public (nouveau, CC0), entre pendant le whip"
+   "fr": "Ambiance salle : murmure de public (nouveau, CC0), entre pendant le whip",
+   "place": "Salle de soirée",
+   "action": "Public assis devant la scène",
+   "want": "Murmure de public en intérieur, régulier",
+   "length": "≥ 10 s",
+   "file": "A2"
   },
   {
    "id": "F1",
@@ -128,7 +148,12 @@
    "fade_in": 0.2,
    "fade_out": 0.3,
    "rel": -18,
-   "fr": "Geste : le banquier tape au clavier (0–3,6 s)"
+   "fr": "Geste : le banquier tape au clavier (0–3,6 s)",
+   "place": "Bureau, plan 1",
+   "action": "Le banquier tape sur son ordinateur",
+   "want": "Frappe au clavier",
+   "length": "≈ 4 s",
+   "file": "F1"
   },
   {
    "id": "F2.1",
@@ -139,7 +164,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.2",
@@ -150,7 +180,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.3",
@@ -161,7 +196,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.4",
@@ -172,7 +212,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.5",
@@ -183,7 +228,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.6",
@@ -194,7 +244,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.7",
@@ -205,7 +260,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.8",
@@ -216,7 +276,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.9",
@@ -227,7 +292,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -22,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "F2.10",
@@ -238,7 +308,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -24,
-   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)"
+   "fr": "Pas de l'investisseur qui entre (bois, kit KIT_STP)",
+   "place": "Bureau, plan 1",
+   "action": "L'investisseur entre en marchant (10 pas)",
+   "want": "Un seul pas de chaussure sur bois (je le répète à chaque pas)",
+   "length": "≈ 0,3 s",
+   "file": "F2"
   },
   {
    "id": "S1",
@@ -246,7 +321,12 @@
    "sound": "POP",
    "at": 8.02,
    "rel": -13,
-   "fr": "Symbole « ? » : petit pop doux"
+   "fr": "Symbole « ? » : petit pop doux",
+   "place": "Bureau, plan 2",
+   "action": "Un « ? » apparaît au-dessus de l'investisseur",
+   "want": "Petit pop doux, cartoon",
+   "length": "< 0,3 s",
+   "file": "S1"
   },
   {
    "id": "F3.1",
@@ -257,7 +337,12 @@
    "src_len": 0.45,
    "fade_out": 0.1,
    "rel": -19,
-   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)"
+   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)",
+   "place": "Bureau, plan 4 (insert)",
+   "action": "Le banquier compte des billets un par un (7 billets)",
+   "want": "Un billet qu'on fait claquer / glisser (je le répète)",
+   "length": "≈ 0,4 s",
+   "file": "F3"
   },
   {
    "id": "F3.2",
@@ -268,7 +353,12 @@
    "src_len": 0.45,
    "fade_out": 0.1,
    "rel": -17,
-   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)"
+   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)",
+   "place": "Bureau, plan 4 (insert)",
+   "action": "Le banquier compte des billets un par un (7 billets)",
+   "want": "Un billet qu'on fait claquer / glisser (je le répète)",
+   "length": "≈ 0,4 s",
+   "file": "F3"
   },
   {
    "id": "F3.3",
@@ -279,7 +369,12 @@
    "src_len": 0.45,
    "fade_out": 0.1,
    "rel": -19,
-   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)"
+   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)",
+   "place": "Bureau, plan 4 (insert)",
+   "action": "Le banquier compte des billets un par un (7 billets)",
+   "want": "Un billet qu'on fait claquer / glisser (je le répète)",
+   "length": "≈ 0,4 s",
+   "file": "F3"
   },
   {
    "id": "F3.4",
@@ -290,7 +385,12 @@
    "src_len": 0.45,
    "fade_out": 0.1,
    "rel": -17,
-   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)"
+   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)",
+   "place": "Bureau, plan 4 (insert)",
+   "action": "Le banquier compte des billets un par un (7 billets)",
+   "want": "Un billet qu'on fait claquer / glisser (je le répète)",
+   "length": "≈ 0,4 s",
+   "file": "F3"
   },
   {
    "id": "F3.5",
@@ -301,7 +401,12 @@
    "src_len": 0.45,
    "fade_out": 0.1,
    "rel": -19,
-   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)"
+   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)",
+   "place": "Bureau, plan 4 (insert)",
+   "action": "Le banquier compte des billets un par un (7 billets)",
+   "want": "Un billet qu'on fait claquer / glisser (je le répète)",
+   "length": "≈ 0,4 s",
+   "file": "F3"
   },
   {
    "id": "F3.6",
@@ -312,7 +417,12 @@
    "src_len": 0.45,
    "fade_out": 0.1,
    "rel": -17,
-   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)"
+   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)",
+   "place": "Bureau, plan 4 (insert)",
+   "action": "Le banquier compte des billets un par un (7 billets)",
+   "want": "Un billet qu'on fait claquer / glisser (je le répète)",
+   "length": "≈ 0,4 s",
+   "file": "F3"
   },
   {
    "id": "F3.7",
@@ -323,7 +433,12 @@
    "src_len": 0.45,
    "fade_out": 0.1,
    "rel": -19,
-   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)"
+   "fr": "Insert : billets comptés, un froissement par billet (kit KIT_PAP)",
+   "place": "Bureau, plan 4 (insert)",
+   "action": "Le banquier compte des billets un par un (7 billets)",
+   "want": "Un billet qu'on fait claquer / glisser (je le répète)",
+   "length": "≈ 0,4 s",
+   "file": "F3"
   },
   {
    "id": "S2",
@@ -331,7 +446,12 @@
    "sound": "DRIP",
    "at": 20.85,
    "rel": -13,
-   "fr": "Symbole goutte de sueur : « plic » cartoon"
+   "fr": "Symbole goutte de sueur : « plic » cartoon",
+   "place": "Bureau, plan 6",
+   "action": "Une goutte de sueur apparaît",
+   "want": "« Plic » de goutte, cartoon doux",
+   "length": "< 0,3 s",
+   "file": "S2"
   },
   {
    "id": "S3",
@@ -339,7 +459,12 @@
    "sound": "POP",
    "at": 28.42,
    "rel": -12,
-   "fr": "Symbole colère : même pop"
+   "fr": "Symbole colère : même pop",
+   "place": "Bureau, plan 8",
+   "action": "Le symbole de colère apparaît",
+   "want": "Même pop que S1 (tu peux ne rien fournir)",
+   "length": "< 0,3 s",
+   "file": "S3"
   },
   {
    "id": "H1",
@@ -349,7 +474,12 @@
    "src_len": 2.2,
    "fade_out": 0.8,
    "rel": -5,
-   "fr": "Impact + shake : un seul coup grave, puis silence de musique 1,4 s"
+   "fr": "Impact + shake : un seul coup grave, puis silence de musique 1,4 s",
+   "place": "Bureau, plan 8",
+   "action": "La caméra tremble sur la phrase-choc ; ensuite silence de musique",
+   "want": "Un coup grave, sourd, une seule fois",
+   "length": "1–2 s",
+   "file": "H1"
   },
   {
    "id": "W1",
@@ -357,7 +487,12 @@
    "sound": "WHOOSH",
    "at": 30.78,
    "rel": -9,
-   "fr": "Whip pan vers la soirée : whoosh 0,5 s"
+   "fr": "Whip pan vers la soirée : whoosh 0,5 s",
+   "place": "Passage bureau → soirée",
+   "action": "Panoramique éclair (whip pan) de 0,3 s",
+   "want": "Whoosh court, de gauche à droite",
+   "length": "≈ 0,5 s",
+   "file": "W1"
   },
   {
    "id": "S4",
@@ -367,7 +502,12 @@
    "src_len": 1.6,
    "fade_out": 0.6,
    "rel": -14,
-   "fr": "Symbole idée (ampoule) : ding de clochette"
+   "fr": "Symbole idée (ampoule) : ding de clochette",
+   "place": "Soirée, plan 10",
+   "action": "Une ampoule (idée) apparaît au-dessus de l'investisseur",
+   "want": "Ding léger, clochette",
+   "length": "≈ 1 s",
+   "file": "S4"
   },
   {
    "id": "F4",
@@ -378,7 +518,12 @@
    "src_len": 0.7,
    "fade_out": 0.2,
    "rel": -17,
-   "fr": "Geste : il se lève, la chaise grince (kit KIT_CHR)"
+   "fr": "Geste : il se lève, la chaise grince (kit KIT_CHR)",
+   "place": "Soirée, plan 10",
+   "action": "L'investisseur se lève de sa chaise",
+   "want": "Chaise qui grince / racle",
+   "length": "≈ 0,7 s",
+   "file": "F4"
   },
   {
    "id": "F5.1",
@@ -389,7 +534,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -23,
-   "fr": "Pas de sortie (scène en bois)"
+   "fr": "Pas de sortie (scène en bois)",
+   "place": "Soirée, plan 10",
+   "action": "Il sort en marchant (6 pas)",
+   "want": "Un pas sur parquet de scène (peut être le même que F2)",
+   "length": "≈ 0,3 s",
+   "file": "F5"
   },
   {
    "id": "F5.2",
@@ -400,7 +550,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -23,
-   "fr": "Pas de sortie (scène en bois)"
+   "fr": "Pas de sortie (scène en bois)",
+   "place": "Soirée, plan 10",
+   "action": "Il sort en marchant (6 pas)",
+   "want": "Un pas sur parquet de scène (peut être le même que F2)",
+   "length": "≈ 0,3 s",
+   "file": "F5"
   },
   {
    "id": "F5.3",
@@ -411,7 +566,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -23,
-   "fr": "Pas de sortie (scène en bois)"
+   "fr": "Pas de sortie (scène en bois)",
+   "place": "Soirée, plan 10",
+   "action": "Il sort en marchant (6 pas)",
+   "want": "Un pas sur parquet de scène (peut être le même que F2)",
+   "length": "≈ 0,3 s",
+   "file": "F5"
   },
   {
    "id": "F5.4",
@@ -422,7 +582,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -23,
-   "fr": "Pas de sortie (scène en bois)"
+   "fr": "Pas de sortie (scène en bois)",
+   "place": "Soirée, plan 10",
+   "action": "Il sort en marchant (6 pas)",
+   "want": "Un pas sur parquet de scène (peut être le même que F2)",
+   "length": "≈ 0,3 s",
+   "file": "F5"
   },
   {
    "id": "F5.5",
@@ -433,7 +598,12 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -23,
-   "fr": "Pas de sortie (scène en bois)"
+   "fr": "Pas de sortie (scène en bois)",
+   "place": "Soirée, plan 10",
+   "action": "Il sort en marchant (6 pas)",
+   "want": "Un pas sur parquet de scène (peut être le même que F2)",
+   "length": "≈ 0,3 s",
+   "file": "F5"
   },
   {
    "id": "F5.6",
@@ -444,7 +614,13 @@
    "src_len": 0.32,
    "fade_out": 0.08,
    "rel": -23,
-   "fr": "Pas de sortie (scène en bois)"
+   "fr": "Pas de sortie (scène en bois)",
+   "place": "Soirée, plan 10",
+   "action": "Il sort en marchant (6 pas)",
+   "want": "Un pas sur parquet de scène (peut être le même que F2)",
+   "length": "≈ 0,3 s",
+   "file": "F5"
   }
- ]
+ ],
+ "franco_folder": "inbox/sounds/scene_test/"
 }

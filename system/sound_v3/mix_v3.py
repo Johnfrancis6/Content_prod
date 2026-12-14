@@ -160,14 +160,16 @@ def main():
     for ev in plan["events"]:
         if ev.get("status", "accepted") != "accepted":
             continue
-        name = plan["sounds"][ev["sound"]]["file"]
+        # Franco's file for this line (SOUND_DIR/<line id>.*) wins; else the plan's own sound (test files)
+        mine = sorted(p for p in sdir.glob(f"{ev.get('file', '#none#')}.*") if p.suffix.lower() in (".wav", ".mp3", ".flac", ".m4a", ".aif", ".aiff", ".ogg"))
+        name = mine[0].name if mine else plan["sounds"][ev["sound"]]["file"]
         if name not in cache:
             cache[name] = decode(sdir / name)
         x = cache[name]
-        a = int(round(ev.get("src_at", 0) * SR))
+        a = 0 if mine else int(round(ev.get("src_at", 0) * SR))
         length = int(round((ev["end"] - ev["at"]) * SR)) if "end" in ev else len(x) - a
         seg = x[a:a + length].copy()
-        if ev.get("src_len"):
+        if ev.get("src_len") and not mine:
             seg = seg[:int(ev["src_len"] * SR)]
         fi, fo = int(ev.get("fade_in", 0.005) * SR), int(ev.get("fade_out", 0.02) * SR)
         seg[:fi] *= ramp(fi, True)[:len(seg)]
@@ -188,7 +190,7 @@ def main():
             e = env[i0:i0 + len(seg)]
             seg[:len(e)] *= db(-mix_cfg["amb_duck_db"] * e)
         add(stems[layer if layer != "music" else "music"], int(round(ev["at"] * SR)), seg)
-        report.append({"id": ev["id"], "sound": ev["sound"], "layer": layer, "at": ev["at"], "gain_db": round(float(g), 1)})
+        report.append({"id": ev["id"], "sound": name, "from_franco": bool(mine), "layer": layer, "at": ev["at"], "gain_db": round(float(g), 1)})
     for k, x in [("voice", voice), *stems.items()]:
         write_wav(out / f"stem_{k}.wav", x)
     total = voice + stems["music"] + stems["amb"] + stems["sfx"]
