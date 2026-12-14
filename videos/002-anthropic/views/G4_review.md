@@ -17,11 +17,10 @@ G4 is in two steps. **Now**: you read the titles and the thumbnail **description
 ## PU4: independent judge (rubric J-U): **4 / 5** (threshold 3.5, pass)
 The judge's verdict, in short: the titles are accurate and specific, and title 1 raises the same question as the hook. The first 5 s show only the IPO floor and "This is Anthropic.", though. So only T2 matches the opening, and T2 doesn't carry the promise (it names the answer instead of raising the question). T1 and T3 carry the promise but not the opening. Wording points it raised, now fixed: "folding" chairs (the source only says they brought their own chairs), "Then Came $81 Billion" (could read as money Anthropic received), "four figures" in T3, and T2's arrow (it points at "Anthropic", not ANT).
 
-## Clearance on the final cut (independent frame check): **2 fails, being fixed**
-- **Blocking (N0182)**: the district-court card at 9:00–9:57 still puts the AP's whole sentence in quote marks under "District court · Judge Rita Lin", so it reads as the judge's own words. The fix, as you approved in N0170: credit the page to the AP and quote only 'arrogance'.
-- **Major (N0183)**: the chart at 11:30 says "$122.18 record close" as an exact figure; the sources differ, so it becomes "record above $120 · early Dec", as the narration says.
-- **Minor**: Dario's name card is missing in 4 shots (0:56–2:36); the revenue label is clipped at 12:01; "raised: 980 million" will say "shares"; the co-founder circle will show 7, not 6.
-- These are fixes to cards and labels only: no timing, voice or mix change. A picture-fix session re-renders them now (**final_v2**). I'll show you the diff frames at step 2.
+## Clearance on the final cut: **fixed, 0 fails** (update, block E session 2, 2026-12-14)
+- **final_v2** (Drive `final/final_v2.mp4`, sha256 1bf31050…, 22,857 frames; same voice and mix): every card and label fix below, timing unchanged. Unchanged frames are bit-identical to v1.
+- Fixed and checked by an independent reviewer (2 rounds): N0182 the ruling card now reads "Associated Press · on the ruling", no quote marks around the sentence, credit "as reported by the Associated Press, on Judge Rita Lin's ruling (N.D. Cal.)", in line with the narration; N0183 "record above $120 · early Dec"; N0184 Dario's name card in the 3 blocks; N0185 revenue labels inside the card, chart marked "a sketch"; N0186 "980 million shares"; N0187 seven co-founders in the wide shot and the close-up; N0188 the banner no longer covers the AP credit. Fact ids are off the on-screen credits.
+- Before/after frames: Drive `views/diff_v1_v2.jpg`. Clearance PU1 = **0 fail** (2 warns: thumbnail not built yet; ElevenLabs sample licences still to check).
 
 ## What I need from you
 1. **Thumbnails**: OK / change / drop for each of T1, T2, T3, and "yes" or "no" to drawing Dario on T3. My recommendation: build **T1 and T2** (T2 for the opening, T1 for the promise), and T3 only if you want Dario on it.

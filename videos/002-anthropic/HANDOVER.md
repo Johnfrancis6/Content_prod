@@ -1,3 +1,20 @@
+# HANDOVER · 002-anthropic · block E session 2: picture fix done (final_v2, PU1 0 fail); waiting for Franco's thumbnail OK · 2026-12-14
+
+## UPDATE 2026-12-14, block E session 2 (overrides everything below)
+**Done (evidence):**
+- A3 fixes in direction (`system/remotion/src/anim/direction/002-anthropic/s01_s04.py`, `s05_s08.py`, `s09_s13.py`) and `Sets002b.tsx` (doc paper `plain` = no double quotes; chart labels `anchor`, `dx`): N0182 AP card, N0183 'record above $120 · early Dec', N0184 Dario cards (B02.04, B04.03, B05.01), N0185 revenue labels + 'a sketch', N0186 '980 million shares', N0187 seventh co-founder (CH30e, x 185) in the wide AND the close-up B13.03t, N0188 banner lowered (y 965). Fact ids off on-screen credits. Timing unchanged in all 239 shots; check_reel 0 motion, 0 framing fails of 2651. Sound events: same 211 at the same times (one description string differs), so events.json and mix lock 1 are kept.
+- Picture lock 2: parts 1, 3, 4 re-rendered 1080p (crf 18, concurrency 4, `--muted`; 1160 + 1118 + 295 s), part 2 reused from lock 1 (frames bit-identical, PSNR inf on samples). Drive `renders/picture_lock_v2_silent.mp4` (sha 1fd37346…), `final/final_v2.mp4` (1ry6WGmCXo9D0Ni3Tdpr0ND3Ic-yAFxoW, sha 1bf31050…, 22,857 frames, mix_final.wav AAC 320k), `renders/blocks_v2/`, `views/diff_v1_v2.jpg`; media.json +6; state locks.picture = 2.
+- Independent re-check (A5 subagent, 2 rounds; round 1 failed N0187 close-up and warned on credits/labels, all fixed): N0182–N0188 closed with frame times in notes.json; `review_002-anthropic.json` final_cut_check updated; clearance 19 checks, 17 pass, 2 warn, **PU1 0 fail** (evals.json); `wd-validate --gate G4`: all blocking pass. `views/G4_review.md` clearance section updated.
+- wd-ci: 1 failure not from this session: `channel/characters/` has no README.md (folder added by the parallel session 14, commit 8dd1865; left to that session).
+
+**Next session (block E session 3 · thumbnails + G4 step 2), only after Franco answers G4 step 1:** steps 5 of the block E s1 handover below: build the OK'd thumbnails in code (`Thumbnail` composition, a 002 variant; optional flux-1-schnell background, no seed, licence entry), status `generated`, re-run clearance (thumbnail line); `views/G4_review.md` step 2 (thumbnail PNGs, titles, diff sheet `views/diff_v1_v2.jpg`, PU4), ask Franco for pick + score + sentence + minutes; then fingerprint.json + channel/fingerprints.jsonl, upload guide (as 001 `guide_publication.md`), state `G4_pending`. Master for upload: `final/final_v2.mp4`.
+
+**Open questions for Franco (views/G4_review.md):** OK / change / drop for T1, T2, T3; Dario on T3 yes/no; Test & compare available ("Advanced features")?
+
+**Prompt for the next session:** "Run the project skill wd-video with argument 002. You are the block E session 3 of video 002-anthropic (thumbnails from Franco's G4 step 1 answer, then G4 step 2); resume where videos/002-anthropic/HANDOVER.md says (top UPDATE, block E session 2). Talk to Franco in English." Not opened automatically: it waits for Franco's answer (D-89).
+
+---
+
 # HANDOVER · 002-anthropic · block E session 1: package drafted, PU4 4; final-cut clearance found 2 fails → picture fix · 2026-12-13
 
 ## UPDATE 2026-12-13, block E session 1 (overrides everything below)

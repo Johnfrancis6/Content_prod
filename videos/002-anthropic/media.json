@@ -3897,5 +3897,12 @@
   "drive_id": "1MblpDlBVpfI8OGRUpBs_POJFEXg_ghBP",
   "added": "2026-12-14",
   "by": "A3 (block E s2, silent 1080p30 render part, frames 17145-22856, picture lock 2)"
+ },
+ {
+  "path": "views/diff_v1_v2.jpg",
+  "sha256": "5545e9027cb1fb145207f39551e7353e8478da29e1e9c482048d83b48cce0b49",
+  "drive_id": "1HhUbiFP7J8RlXyEA_HiNyxjP7ocvQh7F",
+  "added": "2026-12-14",
+  "by": "A3 (block E s2, before/after frames final_v1 vs final_v2, N0182-N0188)"
  }
 ]
