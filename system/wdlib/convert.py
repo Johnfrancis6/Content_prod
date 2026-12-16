@@ -38,12 +38,15 @@ def _clean(text):
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
+RE_IDEA = re.compile(r"\(L\d{2,3}\)")  # v3 playful-idea tag in show/sound lines, e.g. (L07): not a figure
+
+
 def _figure_sentences_without_ref(text, number_words):
     """S1 rule (starting point): every sentence holding a figure (a digit or a number word) cites [F…] or [C…]."""
     rx_words = re.compile(r"\b(" + "|".join(re.escape(w) for w in number_words) + r")\b", re.I)
     bad = []
     for sentence in RE_SENTENCE_END.split(text):
-        bare = RE_REF.sub("", sentence)
+        bare = RE_IDEA.sub("", RE_REF.sub("", sentence))
         if (re.search(r"\d", bare) or rx_words.search(bare) or "%" in bare) and not RE_REF.search(sentence):
             bad.append(sentence.strip())
     return bad
@@ -91,6 +94,8 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
         st = ch.get("story", {})
         speakers[ch["id"]] = bool(st.get("real_person", False))
         if st.get("real_person"):
+            if st.get("speech") == "free" and (cast or {}).get("system") == "v3":
+                continue  # v3 (D-90, D-91, overview rule 3): real people may speak invented lines freely
             speech_rule[ch["id"]] = (st.get("speech", "none"), set(st.get("quote_facts", [])))
         elif st.get("tier") == "extra" or st.get("speech") == "none":
             speech_rule[ch["id"]] = ("none", set())

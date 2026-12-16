@@ -94,6 +94,19 @@ class ConverterTests(unittest.TestCase):
         refused("CH04 (calm): Confronting our mistake and, with humility, asking for help saved the company. [F900]\n", "recon: yes", recon="no")
         refused("CH05 (calm): One coffee please.\n", "never speaks")
 
+    def test_v3_real_person_free_speech_and_idea_tags(self):  # D-90, D-91: overview rule 3
+        cast = copy.deepcopy(CAST_Q); cast["system"] = "v3"
+        cast["characters"].append({"id": "CH06", "label": "the real CEO (v3)", "story": {"archetype": "x", "temperament": "y",
+            "real_person": True, "tier": "key", "speech": "free"}})
+        body = HEAD.replace("CH01, CH03", "CH06, CH05") + "> show: (L07) a badge flips twice\nCH06 (irony): Then we'd better order breakfast.\n"
+        doc, errs = convert(body, video="003-x", facts=FACTS_Q, cast=cast)
+        self.assertEqual([str(e) for e in errs], [])
+        doc, errs = convert(body + "CH05 (calm): One coffee please.\n", video="003-x", facts=FACTS_Q, cast=cast)
+        self.assertTrue(any(e.code == "REAL_PERSON" for e in errs))  # extras stay silent
+        cast["system"] = None  # outside v3, speech free does not lift D-48
+        doc, errs = convert(body.replace("> show: (L07) a badge flips twice\n", ""), video="003-x", facts=FACTS_Q, cast=cast)
+        self.assertTrue(any(e.code == "REAL_PERSON" for e in errs))
+
     def test_sentence_level_fact_rule(self):
         doc, errs = run("NARRATOR (calm): In 2018 it raised {{$9.3 billion}} [F012]. Nobody asked why.\n")
         self.assertEqual(errs, [])

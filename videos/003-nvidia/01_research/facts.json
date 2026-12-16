@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "version": 3,
+ "version": 4,
  "sources": [
   {
    "id": "SRC01",
@@ -408,6 +408,15 @@
    "file": "sources/SRC30_npr_via_kunc_tech_pioneer_channels_hard_.html",
    "sha256": "b267155029272bff97975c25e53bcd23dd5627a1f43d8f8009c6edff2f012600",
    "read_in_full": true
+  },
+  {
+   "id": "SRC38",
+   "kind": "primary",
+   "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the People's Republic of China (PRC), Oct 7, 2022",
+   "publisher": "US Department of Commerce, Bureau of Industry and Security (press release)",
+   "url": "https://www.bis.doc.gov/index.php/documents/about-bis/newsroom/press-releases/3158-2022-10-07-bis-press-release-advanced-computing-and-semiconductor-manufacturing-controls-final/file",
+   "accessed": "2026-12-16",
+   "read_in_full": false
   }
  ],
  "facts": [
@@ -1695,6 +1704,22 @@
    "wording": "in his words: “They all had pocket knives — and when they get in fights, it's not pretty”",
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F080",
+   "type": "fact",
+   "claim": "In October 2022 the US Commerce Department (BIS) restricted exports of advanced AI/computing chips to China",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-10-07",
+   "quote": null,
+   "source": "SRC38",
+   "locator": "press release, para 1",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1821,6 +1846,10 @@
   {
    "fact": "F078",
    "why": "independent quick check 2026-12-16 (factcheck_B1.md): corrected"
+  },
+  {
+   "fact": "F080",
+   "why": "block C session 1 (2026-12-16): added for part D (2022 export rules); quick independent check pending"
   }
  ]
 }
