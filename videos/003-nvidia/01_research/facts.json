@@ -414,7 +414,7 @@
    "kind": "primary",
    "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the People's Republic of China (PRC), Oct 7, 2022",
    "publisher": "US Department of Commerce, Bureau of Industry and Security (press release)",
-   "url": "https://www.bis.doc.gov/index.php/documents/about-bis/newsroom/press-releases/3158-2022-10-07-bis-press-release-advanced-computing-and-semiconductor-manufacturing-controls-final/file",
+   "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
    "accessed": "2026-12-16",
    "read_in_full": false
   }
@@ -1712,14 +1712,14 @@
    "value": null,
    "unit": null,
    "as_of": "2022-10-07",
-   "quote": null,
+   "quote": "The export controls announced in the two rules today restrict the PRC's ability to obtain advanced computing chips,",
    "source": "SRC38",
    "locator": "press release, para 1",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1850,6 +1850,10 @@
   {
    "fact": "F080",
    "why": "block C session 1 (2026-12-16): added for part D (2022 export rules); quick independent check pending"
+  },
+  {
+   "fact": "F080",
+   "why": "independent quick check 2026-12-16 (02_story/factcheck_C1.md): confirmed; SRC38 URL updated (old one redirects)"
   }
  ]
 }

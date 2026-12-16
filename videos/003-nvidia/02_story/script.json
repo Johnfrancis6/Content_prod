@@ -30,14 +30,14 @@
        "facts": []
       },
       {
+       "text": "a short glimpse of Jensen from behind, walking into a cheering crowd (Franco's acclaimed return)",
+       "facts": []
+      },
+      {
        "text": "a stock line shoots up off the top of the frame, label \"+31.5% in one day\"",
        "facts": [
         "F069"
        ]
-      },
-      {
-       "text": "a short glimpse of Jensen from behind, walking into a cheering crowd (Franco's acclaimed return)",
-       "facts": []
       },
       {
        "text": "(L01) on a trading floor, an extra's coffee cup flies out of his hand as the line jumps; the coffee freezes mid-air for the title",
@@ -126,6 +126,7 @@
      "intent": "the viewer learns the celebration is a comeback, and from what",
      "recon": false,
      "hook": true,
+     "silence_s": 1.0,
      "show": [
       {
        "text": "(L02) VHS rewind effect: the posts un-scroll, the stock line runs backwards and down, calendar pages fly back to \"Nov 12\"",
@@ -165,12 +166,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Around 42,000 people work at Nvidia. And that morning, it feels like every one of them gets the same notification, in the same second.",
+       "text": "Nvidia's employees, about 42,000 at last count, all get the same notification. In the same second.",
        "facts": [
         "F066"
        ],
        "keywords": [],
-       "words": 24
+       "words": 16
       },
       {
        "id": "L01.02.03",
@@ -178,15 +179,16 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "November 12th. Jensen Huang, the man who has run Nvidia for 33 years, is out.",
+       "text": "Jensen Huang, the man who has run Nvidia for 33 years, is out.",
        "facts": [
         "F017",
-        "F021"
+        "F021",
+        "F072"
        ],
        "keywords": [
         "33 years"
        ],
-       "words": 15
+       "words": 13
       },
       {
        "id": "L01.02.04",
@@ -211,12 +213,12 @@
       "CH04",
       "CH09"
      ],
-     "intent": "the viewer gets the three questions the video will answer",
+     "intent": "the viewer gets the questions the video will answer, the last one being the central question",
      "recon": true,
      "hook": true,
      "show": [
       {
-       "text": "a cork board with red strings: a blurred silhouette of a woman (no photo, no face); a drawn newspaper page labelled \"The New York Times · Oct 29\"; a falling stock chart; a gavel",
+       "text": "a cork board with red strings: a blurred silhouette of a woman (no photo, no face); a drawn newspaper page with only the masthead \"The New York Times\" and a date \"Oct 29\"; a falling stock chart; a gavel; a small drawn boardroom table",
        "facts": [
         "F010"
        ]
@@ -233,7 +235,13 @@
        ]
       },
       {
-       "text": "(L04) the narrator's hand (a mitten hand in the sticker style) pins the last question mark, misses, and pins it again",
+       "text": "card \"−$1.16 trillion · Financial Times analysis\" under the stock chart",
+       "facts": [
+        "F035"
+       ]
+      },
+      {
+       "text": "(L04) the narrator's hand (a mitten hand in the sticker style) pins the last question mark, misses, and pins it again; the hand comes back at each key moment of the video",
        "facts": []
       }
      ],
@@ -258,14 +266,14 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "How does one man walking out wipe $1.16 trillion off a company, according to a Financial Times analysis?",
+       "text": "How does one man walking out wipe more than a trillion dollars off a company, by the Financial Times's count?",
        "facts": [
         "F035"
        ],
        "keywords": [
-        "$1.16 trillion"
+        "a trillion dollars"
        ],
-       "words": 18
+       "words": 20
       },
       {
        "id": "L01.03.03",
@@ -273,17 +281,28 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "And how does that same man get his job back eleven days later, with Silicon Valley, Wall Street and the White House on his side?",
+       "text": "How does he get his job back eleven days later, with Silicon Valley, Wall Street and the White House on his side?",
        "facts": [
         "F040",
         "F036",
         "F041"
        ],
        "keywords": [],
-       "words": 25
+       "words": 22
       },
       {
        "id": "L01.03.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And when it's all over… who's really in charge of Nvidia? The board, or the man?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L01.03.05",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -294,7 +313,7 @@
        "words": 10
       },
       {
-       "id": "L01.03.05",
+       "id": "L01.03.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -325,7 +344,7 @@
      "hook": false,
      "show": [
       {
-       "text": "a blackboard; black-and-white chalk writes \"JENSEN HUANG\" and \"NVIDIA\" (Franco's opening on a board)",
+       "text": "a blackboard; chalk writes \"JENSEN HUANG\" and \"NVIDIA\" (Franco's opening on a board)",
        "facts": []
       },
       {
@@ -355,13 +374,13 @@
       {
        "id": "L02.01.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Which, to be fair, is more or less his job.",
+       "text": "If you saw our first video on Nvidia, you know this part. Here's the quick version.",
        "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 16
       }
      ]
     },
@@ -405,17 +424,6 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But his story starts somewhere a lot less shiny.",
-       "facts": [],
-       "keywords": [],
-       "words": 9
-      },
-      {
-       "id": "L02.02.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
        "text": "According to a 2012 NPR report, young Jensen and his brother were sent to a small boarding school in Kentucky.",
        "facts": [
         "F078"
@@ -424,31 +432,20 @@
        "words": 20
       },
       {
-       "id": "L02.02.03",
+       "id": "L02.02.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Picture it: a kid a long way from home, dropped into the hills of Kentucky.",
-       "facts": [],
-       "keywords": [],
-       "words": 15
-      },
-      {
-       "id": "L02.02.04",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "His job there? Cleaning the bathrooms.",
+       "text": "A kid, a long way from home. And his job there? Cleaning the bathrooms.",
        "facts": [
         "F078"
        ],
        "keywords": [],
-       "words": 6
+       "words": 14
       },
       {
-       "id": "L02.02.05",
+       "id": "L02.02.03",
        "speaker": "CH01",
        "tone": "irony",
        "thought": false,
@@ -461,29 +458,7 @@
        "words": 15
       },
       {
-       "id": "L02.02.06",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Character building, Kentucky style.",
-       "facts": [],
-       "keywords": [],
-       "words": 4
-      },
-      {
-       "id": "L02.02.07",
-       "speaker": "CH01",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Lesson learned: nobody is too good to clean a toilet.",
-       "facts": [],
-       "keywords": [],
-       "words": 10
-      },
-      {
-       "id": "L02.02.08",
+       "id": "L02.02.04",
        "speaker": "CH01",
        "tone": "calm",
        "thought": true,
@@ -524,12 +499,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "He grows up, and grows into chips: he works at AMD, and at LSI Logic.",
+       "text": "He grows up and goes into chips, at AMD and at LSI Logic.",
        "facts": [
         "F077"
        ],
        "keywords": [],
-       "words": 15
+       "words": 13
       }
      ]
     },
@@ -541,9 +516,10 @@
       "NARRATOR",
       "CH01",
       "CH07",
-      "CH08"
+      "CH08",
+      "CH03"
      ],
-     "intent": "the viewer sees three friends betting everything on one idea",
+     "intent": "the viewer sees three friends betting everything on one idea, and meets the man who will decide Jensen's fate",
      "recon": true,
      "hook": false,
      "show": [
@@ -561,6 +537,12 @@
       {
        "text": "Curtis Priem says nothing; he sketches a chip on a paper napkin and slides it to the middle of the table",
        "facts": []
+      },
+      {
+       "text": "last shot: a small drawn board table with a few chairs; one fills with Harvey Jones, name card \"Harvey Jones · board member since 1993\"; the mitten hand pins his card on the blackboard (L46)",
+       "facts": [
+        "F020"
+       ]
       }
      ],
      "sound": [
@@ -573,28 +555,16 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Then, in 1993, three engineers sit down at a Denny's.",
+       "text": "Then, in 1993, three friends sit down at a Denny's: Jensen Huang, Chris Malachowsky and Curtis Priem.",
        "facts": [
-        "F076"
-       ],
-       "keywords": [],
-       "words": 10
-      },
-      {
-       "id": "L02.04.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Jensen Huang, Chris Malachowsky and Curtis Priem.",
-       "facts": [
+        "F076",
         "F072"
        ],
        "keywords": [],
-       "words": 7
+       "words": 17
       },
       {
-       "id": "L02.04.03",
+       "id": "L02.04.02",
        "speaker": "CH07",
        "tone": "calm",
        "thought": false,
@@ -605,7 +575,7 @@
        "words": 8
       },
       {
-       "id": "L02.04.04",
+       "id": "L02.04.03",
        "speaker": "CH01",
        "tone": "calm",
        "thought": false,
@@ -616,7 +586,7 @@
        "words": 10
       },
       {
-       "id": "L02.04.05",
+       "id": "L02.04.04",
        "speaker": "CH07",
        "tone": "irony",
        "thought": false,
@@ -627,40 +597,7 @@
        "words": 6
       },
       {
-       "id": "L02.04.06",
-       "speaker": "CH07",
-       "tone": "question",
-       "thought": false,
-       "relaunch": false,
-       "text": "And the competition?",
-       "facts": [],
-       "keywords": [],
-       "words": 3
-      },
-      {
-       "id": "L02.04.07",
-       "speaker": "CH01",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Lots of companies. All bigger than us.",
-       "facts": [],
-       "keywords": [],
-       "words": 7
-      },
-      {
-       "id": "L02.04.08",
-       "speaker": "CH07",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Perfect. I love a fair fight.",
-       "facts": [],
-       "keywords": [],
-       "words": 6
-      },
-      {
-       "id": "L02.04.09",
+       "id": "L02.04.05",
        "speaker": "CH01",
        "tone": "irony",
        "thought": false,
@@ -671,7 +608,7 @@
        "words": 5
       },
       {
-       "id": "L02.04.10",
+       "id": "L02.04.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -682,6 +619,19 @@
        ],
        "keywords": [],
        "words": 4
+      },
+      {
+       "id": "L02.04.07",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And one more name, for later. Harvey Jones. He joins Nvidia's board in 1993. Remember his face.",
+       "facts": [
+        "F020"
+       ],
+       "keywords": [],
+       "words": 17
       }
      ]
     },
@@ -693,7 +643,7 @@
       "NARRATOR",
       "CH01"
      ],
-     "intent": "the viewer feels the company almost did not survive",
+     "intent": "the viewer feels the company almost did not survive, and hears a lesson that will come back",
      "recon": true,
      "hook": false,
      "show": [
@@ -739,12 +689,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "By Nvidia's own telling, walking away from a deal with Sega brought it within a breath of bankruptcy, and Sega's own bosses helped it survive.",
+       "text": "By Nvidia's own telling, being forced to give up a deal with Sega brought it within a breath of bankruptcy, and Sega's own bosses helped it survive.",
        "facts": [
         "F073"
        ],
        "keywords": [],
-       "words": 25
+       "words": 27
       },
       {
        "id": "L02.05.03",
@@ -810,24 +760,20 @@
        ]
       },
       {
-       "text": "(L11) a wedding: a developer and a chip at the altar, the arch reads \"CUDA\"; rings are swapped; a counter beside them reads \"7.5 million developers\"",
+       "text": "(L11) a developer plugs a cable labelled \"CUDA\" into a socket shaped only for an Nvidia chip; he tries another socket, it doesn't fit; counter \"7.5 million developers\"",
        "facts": [
         "F062"
        ]
       },
       {
-       "text": "(L12) a lawyer drops a \"divorce file\" on a table: it is as thick as a phone book",
-       "facts": []
-      },
-      {
-       "text": "a hundred-dollar bill; a scissor cuts about a quarter off; the big part stays, label \"74.8% gross margin\"",
+       "text": "a hundred-dollar bill; scissors cut about a quarter off; the big part stays, label \"74.8% gross margin, last quarter\"",
        "facts": [
         "F065"
        ]
       }
      ],
      "sound": [
-      "a wedding organ, two notes; a heavy thud for the divorce file"
+      "a plug click; a \"nope\" buzz on the wrong socket"
      ],
      "lines": [
       {
@@ -886,10 +832,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Think of CUDA as the language programmers use to talk to Nvidia's chips. Years of work, all written in that language.",
+       "text": "Think of CUDA as the way programmers talk to Nvidia's chips. Years of work, all built on it.",
        "facts": [],
        "keywords": [],
-       "words": 21
+       "words": 18
       },
       {
        "id": "L02.06.06",
@@ -905,21 +851,10 @@
       {
        "id": "L02.06.07",
        "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "And divorce is very, very expensive.",
-       "facts": [],
-       "keywords": [],
-       "words": 6
-      },
-      {
-       "id": "L02.06.08",
-       "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "The result: out of every 100 dollars it sells, almost 75 are left after paying to make the chips.",
+       "text": "Last quarter, out of every 100 dollars it sold, almost 75 were left after paying to make the chips.",
        "facts": [
         "F065"
        ],
@@ -927,33 +862,22 @@
        "words": 19
       },
       {
-       "id": "L02.06.09",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "That's not a margin. That's a moat.",
-       "facts": [],
-       "keywords": [],
-       "words": 7
-      },
-      {
-       "id": "L02.06.10",
+       "id": "L02.06.08",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "In its last full fiscal year, Nvidia brings in $215.9 billion in revenue, and $120.1 billion in profit.",
+       "text": "In its last full fiscal year: $215.9 billion in revenue, and $120.1 billion in profit.",
        "facts": [
         "F063"
        ],
        "keywords": [
         "$215.9 billion"
        ],
-       "words": 18
+       "words": 15
       },
       {
-       "id": "L02.06.11",
+       "id": "L02.06.09",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -984,10 +908,8 @@
      "hook": false,
      "show": [
       {
-       "text": "panel one: a kid playing a game on a PC, a GeForce card glowing in the open case (Franco: PS4 → PC games, review fix)",
-       "facts": [
-        "F075"
-       ]
+       "text": "panel one: a kid playing a game on a PC, a GeForce card glowing in the open case (Franco: console → PC games, review fix)",
+       "facts": []
       },
       {
        "text": "panel two: engineers in front of racks of servers, training an AI",
@@ -1071,7 +993,8 @@
        "relaunch": false,
        "text": "And at its head, for 33 years, the same man.",
        "facts": [
-        "F021"
+        "F021",
+        "F072"
        ],
        "keywords": [
         "33 years"
@@ -1140,37 +1063,37 @@
     {
      "id": "B04.02",
      "context": "Seven conditions",
-     "where": "a long negotiation table in 2020, drawn; a map of China on the wall, no flag",
+     "where": "a long negotiation table, drawn; a map of China on the wall, no flag",
      "who": [
       "NARRATOR",
       "CH01",
       "CH12"
      ],
-     "intent": "the viewer sees Nvidia made promises to Beijing, some of them secret",
+     "intent": "the viewer sees Nvidia made promises to Beijing, two of them kept from the public",
      "recon": true,
      "hook": false,
      "show": [
       {
-       "text": "card \"2020\"; Jensen at one end of the table, the regulator (fictional, base character) at the other",
+       "text": "card \"2020\"; Jensen at one end of the table, the regulator (fictional, base character, dry and businesslike) at the other",
        "facts": [
         "F001"
        ]
       },
       {
-       "text": "a pie chart: Mellanox sales, a slice labelled \"China ≈ 28%\"",
+       "text": "a pie chart \"Mellanox sales, 2019\", a slice labelled \"China ≈ 28%\"",
        "facts": [
         "F002"
        ]
       },
       {
-       "text": "(L15) a contract with seven clauses slides across the table; two of them are covered by thick black bars that wiggle when Jensen tries to read them",
+       "text": "(L15) both men sign a contract with seven clauses; when the camera leans in to read, two clauses snap behind thick black bars",
        "facts": [
         "F001"
        ]
       }
      ],
      "sound": [
-      "paper slide; a marker squeak for each black bar"
+      "two pens; a marker squeak for each black bar"
      ],
      "lines": [
       {
@@ -1179,12 +1102,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "2020. Nvidia wants to buy a company called Mellanox.",
+       "text": "It's 2020, and Nvidia wants to buy Mellanox, a company whose technology links data-center chips together.",
        "facts": [
         "F001"
        ],
        "keywords": [],
-       "words": 9
+       "words": 16
       },
       {
        "id": "L04.02.02",
@@ -1192,13 +1115,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Problem: Mellanox makes about 28 percent of its sales in China. So Beijing gets a say.",
+       "text": "In 2019, Mellanox made about 28 percent of its sales in China. So Beijing gets a say.",
        "facts": [
         "F002",
         "F001"
        ],
        "keywords": [],
-       "words": 16
+       "words": 17
       },
       {
        "id": "L04.02.03",
@@ -1216,48 +1139,48 @@
       {
        "id": "L04.02.04",
        "speaker": "CH01",
-       "tone": "question",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Seven. Fine. Which ones?",
+       "text": "Seven. Agreed.",
        "facts": [],
        "keywords": [],
-       "words": 4
+       "words": 2
       },
       {
        "id": "L04.02.05",
        "speaker": "CH12",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Five, you may read. Two… stay between us.",
+       "text": "Five will be public. Two will not.",
        "facts": [
         "F001"
        ],
        "keywords": [],
-       "words": 8
+       "words": 7
       },
       {
        "id": "L04.02.06",
        "speaker": "CH01",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "And if I'd like to read those two?",
-       "facts": [],
-       "keywords": [],
-       "words": 8
-      },
-      {
-       "id": "L04.02.07",
-       "speaker": "CH12",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Then you would not like the deal.",
+       "text": "Understood.",
        "facts": [],
        "keywords": [],
-       "words": 7
+       "words": 1
+      },
+      {
+       "id": "L04.02.07",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Wait. Two secret conditions? Between an American chip giant and Beijing?",
+       "facts": [],
+       "keywords": [],
+       "words": 11
       },
       {
        "id": "L04.02.08",
@@ -1265,7 +1188,7 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Years later, in front of Congress, Nvidia's top lawyer acknowledged what one congressman called a \"secret agreement\" with Beijing, including a promise not to bring Mellanox's critical technology to the United States.",
+       "text": "According to CBS News, a congressman would later call it a secret agreement, and Nvidia's top lawyer acknowledged it included a promise not to bring Mellanox's critical technology to the United States.",
        "facts": [
         "F003"
        ],
@@ -1278,50 +1201,54 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "An American chip giant, promising China not to bring technology home. Keep that one in your pocket.",
+       "text": "Keep that one in your pocket.",
        "facts": [],
        "keywords": [],
-       "words": 17
+       "words": 6
       }
      ]
     },
     {
      "id": "B04.03",
-     "context": "Same surname",
-     "where": "a chalk map of Asia, then two name tags",
+     "context": "The loophole",
+     "where": "a chalk map: the US on one side, China on the other, a wall between them",
      "who": [
       "NARRATOR",
       "CH05"
      ],
-     "intent": "the viewer meets Alice Huang and Megaspeed as a press report, not a proven fact",
+     "intent": "the viewer understands export rules, the renting idea, and meets Megaspeed and Alice Huang as press reports",
      "recon": true,
      "hook": false,
      "show": [
       {
-       "text": "card \"2022\"; a chalk wall goes up between the US and China, labelled \"export rules\"",
+       "text": "card \"Oct 2022\"; a chalk wall goes up between the US and China, labelled \"export rules\"",
        "facts": [
         "F080"
        ]
       },
       {
-       "text": "drawn page labelled \"The Information · Nov 17, 2026\"",
+       "text": "a chip stopped at the wall; then a cloud labelled \"rented computing\" floats over it with a question mark",
+       "facts": []
+      },
+      {
+       "text": "drawn page labelled \"The Information\" with a date card \"Nov 17, 2026\"",
        "facts": [
         "F006"
        ]
       },
       {
-       "text": "(L16) two name tags side by side: \"Jensen HUANG\" and \"Alice HUANG\"; the narrator's mitten hand taps each one; a question symbol pops between them",
+       "text": "(L16) two name tags side by side: \"Jensen HUANG\" and \"Alice HUANG\"; the mitten hand taps each one; a question symbol pops between them",
        "facts": []
       },
       {
-       "text": "the silhouette of a woman (no face) with the card \"Alice Huang · former Megaspeed executive\"",
+       "text": "the silhouette of a woman (no face) with the card \"Alice Huang · named in press reports\"",
        "facts": [
-        "F014"
+        "F006"
        ]
       }
      ],
      "sound": [
-      "two soft taps"
+      "a brick wall going up; two soft taps"
      ],
      "lines": [
       {
@@ -1330,20 +1257,31 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "2022. Washington starts restricting sales of advanced AI chips to China.",
+       "text": "Two years later, Washington starts restricting sales of advanced AI chips to China.",
        "facts": [
         "F080"
        ],
        "keywords": [],
-       "words": 11
+       "words": 13
       },
       {
        "id": "L04.03.02",
        "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Here's the catch. If you can't ship the chips, someone could rent out what those chips compute, from somewhere else.",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L04.03.03",
+       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "That same year, according to The Information, Nvidia's sales team twice introduced the Chinese giant Alibaba to a woman named Alice Huang.",
+       "text": "Around that time, according to The Information, Nvidia's sales team twice introduced the Chinese giant Alibaba to a woman named Alice Huang.",
        "facts": [
         "F006"
        ],
@@ -1351,26 +1289,15 @@
        "words": 22
       },
       {
-       "id": "L04.03.03",
+       "id": "L04.03.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Huang. Yes. Same surname. Different Huang.",
+       "text": "Huang. Yes, same surname as Jensen. Keep her in mind.",
        "facts": [],
        "keywords": [],
-       "words": 6
-      },
-      {
-       "id": "L04.03.04",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The idea of chip renting is simple: you don't ship the chips, you rent out what they can compute.",
-       "facts": [],
-       "keywords": [],
-       "words": 19
+       "words": 10
       },
       {
        "id": "L04.03.05",
@@ -1378,12 +1305,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Two of the people the outlet spoke to said it helped her win Alibaba as a customer for a chip-renting business, the one that became Megaspeed. Nvidia says it follows the rules, as they change.",
+       "text": "Two of the outlet's sources say it helped her win Alibaba as a customer for a chip-renting business, the one that became Megaspeed. Nvidia says it follows the rules, as they change.",
        "facts": [
         "F006"
        ],
        "keywords": [],
-       "words": 35
+       "words": 32
       }
      ]
     },
@@ -1423,12 +1350,6 @@
        "facts": [
         "F007"
        ]
-      },
-      {
-       "text": "(L41) a snail labelled \"export probe\" crawls across the bottom of the frame and never reaches the other side",
-       "facts": [
-        "F009"
-       ]
       }
      ],
      "sound": [
@@ -1441,13 +1362,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "2025. Things get tangled.",
+       "text": "Then, in 2025, things get tangled.",
        "facts": [
         "F004",
         "F008"
        ],
        "keywords": [],
-       "words": 4
+       "words": 6
       },
       {
        "id": "L04.04.02",
@@ -1479,12 +1400,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In December, President Trump approves exports of Nvidia's H200 chips to China.",
+       "text": "In December, President Trump approves exports of the H200, one of Nvidia's most powerful AI chips, to China.",
        "facts": [
         "F008"
        ],
        "keywords": [],
-       "words": 12
+       "words": 18
       },
       {
        "id": "L04.04.05",
@@ -1509,32 +1430,6 @@
        "facts": [],
        "keywords": [],
        "words": 17
-      },
-      {
-       "id": "L04.04.07",
-       "speaker": "NARRATOR",
-       "tone": "tension",
-       "thought": false,
-       "relaunch": false,
-       "text": "And according to Commerce Department officials cited by CBS News, Jensen's clout with President Trump made the agency move slowly and cautiously on export probes touching Nvidia.",
-       "facts": [
-        "F009"
-       ],
-       "keywords": [],
-       "words": 27
-      },
-      {
-       "id": "L04.04.08",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The department rejects any suggestion of special treatment, and Lutnick denies interfering.",
-       "facts": [
-        "F009"
-       ],
-       "keywords": [],
-       "words": 12
       }
      ]
     },
@@ -1558,6 +1453,12 @@
        ]
       },
       {
+       "text": "(L47) a drawn stock gauge (a thermometer in the corner) appears here, full at $239.24; it comes back at each price beat of the video",
+       "facts": [
+        "F025"
+       ]
+      },
+      {
        "text": "employees cheer, confetti, a cake shaped like a chip; Jensen raises a glass",
        "facts": []
       },
@@ -1576,7 +1477,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And yet, none of it seems to matter. On October 6th, 2026, Nvidia's stock closes at $239.24, its highest close of the autumn.",
+       "text": "And yet, none of it seems to matter. In early October 2026, Nvidia's stock closes at $239.24, its highest close of the autumn.",
        "facts": [
         "F025"
        ],
@@ -1591,12 +1492,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Three weeks later, the floor gives way.",
+       "text": "Just over three weeks later, the floor gives way.",
        "facts": [
         "F010"
        ],
        "keywords": [],
-       "words": 7
+       "words": 9
       }
      ]
     }
@@ -1608,23 +1509,30 @@
    "blocks": [
     {
      "id": "B05.01",
-     "context": "A dinner",
-     "where": "a restaurant table, warm light, drawn; card \"Imagined scene\"",
+     "context": "The silhouette",
+     "where": "back to the red-string board; then a restaurant table, warm light, drawn, card \"Imagined scene\"",
      "who": [
       "NARRATOR",
       "CH01",
       "CH05"
      ],
-     "intent": "the viewer understands there was a relationship, without the video inventing a date or a place",
+     "intent": "the viewer connects the silhouette on the board to the woman of part D, without the video inventing a date or a place",
      "recon": true,
      "hook": false,
      "show": [
       {
-       "text": "card \"Imagined scene\" for the whole block; Jensen and the silhouette of a woman at a dinner table; no date, no city (default until Franco decides on the restaurant flash-back)",
+       "text": "the mitten hand taps the blurred silhouette on the red-string board; the card \"Alice Huang · named in press reports\" slides under it",
+       "facts": [
+        "F010",
+        "F011"
+       ]
+      },
+      {
+       "text": "card \"Imagined scene\" for the rest of the block; Jensen and the silhouette of a woman at a dinner table; no date, no city (default until Franco decides on the restaurant flash-back)",
        "facts": []
       },
       {
-       "text": "(L19) a potted plant on the next table; a tiny microphone peeks out of its leaves, then hides",
+       "text": "the chair opposite Jensen is half in shadow; her plate untouched",
        "facts": []
       }
      ],
@@ -1638,24 +1546,36 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Here's what is known: at some point, Jensen Huang had a relationship with Alice Huang, the former Megaspeed executive.",
-       "facts": [
-        "F014",
-        "F011"
-       ],
+       "text": "Remember the silhouette on the board?",
+       "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 6
       },
       {
        "id": "L05.01.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "What they said over dinner, we don't know. Nobody does. Well… almost nobody.",
+       "text": "Nvidia's board says it is investigating Jensen's relationship with a former Megaspeed executive. According to the press, that's Alice Huang.",
+       "facts": [
+        "F014",
+        "F010",
+        "F011"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "What they talked about, nobody outside knows.",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 7
       }
      ]
     },
@@ -1673,7 +1593,7 @@
      "hook": false,
      "show": [
       {
-       "text": "drawn page \"The New York Times · Oct 29, 2026\", headline paraphrase \"US officials: woman close to Nvidia CEO a Chinese intelligence asset\", attributed, no fake quote",
+       "text": "drawn page with only the masthead \"The New York Times\" and the date \"Oct 29, 2026\"; the body is blurred lines, two of them highlighted; no headline text",
        "facts": [
         "F010"
        ]
@@ -1683,20 +1603,20 @@
        "facts": []
       },
       {
-       "text": "card \"Nov 6 · NYT: 'working for a Chinese spy agency, which recruited her to collect information on him'\"",
+       "text": "card \"Nov 6 · NYT, per press reports: recruited to gather information on him · unconfirmed\" (no quotation marks)",
        "facts": [
         "F010"
        ]
       },
       {
-       "text": "card \"Not confirmed by the government\"; quote card \"Jim Himes: still unclear who she is\" (paraphrase, no quote marks)",
+       "text": "card \"Not confirmed by the government\"; card \"Jim Himes, House Intelligence Committee: still unclear who she is\" (paraphrase, no quote marks)",
        "facts": [
         "F010",
         "F012"
        ]
       },
       {
-       "text": "back on the red-string board, the question marks grow bigger",
+       "text": "(L47) the stock gauge drops a notch",
        "facts": []
       }
      ],
@@ -1710,12 +1630,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "October 29th. The New York Times reports that, according to people briefed on American surveillance, US officials had concluded Alice Huang was a Chinese intelligence asset.",
+       "text": "On October 29th, The New York Times reports that US officials had concluded Alice Huang was a Chinese intelligence asset. Its sources: people briefed on American surveillance.",
        "facts": [
         "F010"
        ],
        "keywords": [],
-       "words": 26
+       "words": 27
       },
       {
        "id": "L05.02.02",
@@ -1723,25 +1643,25 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "A week later, the paper adds that she was working for a Chinese spy agency, which recruited her to collect information on him.",
+       "text": "About a week later, the paper adds that she was working for a Chinese spy agency, which recruited her to gather information on him.",
        "facts": [
         "F010"
        ],
        "keywords": [],
-       "words": 23
+       "words": 24
       },
       {
        "id": "L05.02.03",
        "speaker": "NARRATOR",
-       "tone": "calm",
+       "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Important: these are unnamed sources. The government hasn't confirmed any of it.",
+       "text": "And, according to the Times, she was in touch with an officer of China's Ministry of State Security from the spring of 2025 until the fall of 2026.",
        "facts": [
-        "F010"
+        "F011"
        ],
        "keywords": [],
-       "words": 12
+       "words": 28
       },
       {
        "id": "L05.02.04",
@@ -1749,52 +1669,40 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Even the top Democrat on the House Intelligence Committee, Jim Himes, says it's still unclear who she really is.",
+       "text": "Important: these are unnamed sources. The government hasn't confirmed any of it. Other outlets reported that the intelligence did not show what, if anything, she passed on.",
        "facts": [
-        "F012"
+        "F010",
+        "F011"
        ],
        "keywords": [],
-       "words": 19
+       "words": 27
       },
       {
        "id": "L05.02.05",
        "speaker": "NARRATOR",
-       "tone": "tension",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "According to people with knowledge of US intelligence reports, cited by the Times, she was in touch with an officer of China's Ministry of State Security from the spring of 2025 until the fall of 2026.",
+       "text": "Even the top Democrat on the House Intelligence Committee says it's still unclear who she really is.",
        "facts": [
-        "F011"
+        "F012"
        ],
        "keywords": [],
-       "words": 36
+       "words": 17
       },
       {
        "id": "L05.02.06",
        "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Other outlets reported that the intelligence did not show what, if anything, she passed on.",
-       "facts": [
-        "F011"
-       ],
-       "keywords": [],
-       "words": 15
-      },
-      {
-       "id": "L05.02.07",
-       "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Spy story? Love story? Both? For now, nobody can say.",
+       "text": "Espionage? Or a private affair caught up in something much bigger? For now, nobody can say.",
        "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 16
       },
       {
-       "id": "L05.02.08",
+       "id": "L05.02.07",
        "speaker": "CH01",
        "tone": "calm",
        "thought": true,
@@ -1803,17 +1711,6 @@
        "facts": [],
        "keywords": [],
        "words": 19
-      },
-      {
-       "id": "L05.02.09",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "That's the dilemma. And he has about a week to solve it.",
-       "facts": [],
-       "keywords": [],
-       "words": 12
       }
      ]
     }
@@ -1832,12 +1729,13 @@
       "CH01",
       "CH14"
      ],
-     "intent": "the viewer sees an apology, not an exit",
+     "intent": "the viewer sees an apology, not an exit, echoing the old Sega lesson",
      "recon": true,
      "hook": false,
+     "silence_s": 1.0,
      "show": [
       {
-       "text": "card \"Nov 8\"; Jensen typing alone at night (Franco: he writes at night)",
+       "text": "tear-off calendar page \"Nov 8\"; Jensen typing alone at night (Franco: he writes at night)",
        "facts": [
         "F013"
        ]
@@ -1849,7 +1747,11 @@
        ]
       },
       {
-       "text": "(L21) employees read it on their phones; one of them freezes mid-bite, sandwich in the air",
+       "text": "(L48) as he types, the chalk paper boat from part B appears for a second on the edge of his desk",
+       "facts": []
+      },
+      {
+       "text": "employees read it on their phones, faces lit blue",
        "facts": []
       },
       {
@@ -1860,7 +1762,7 @@
       }
      ],
      "sound": [
-      "keyboard at night; a send \"whoosh\""
+      "keyboard at night; a send \"whoosh\"; then quiet"
      ],
      "lines": [
       {
@@ -1869,28 +1771,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "November 8th. Jensen writes to his employees.",
+       "text": "Ten days later, Jensen writes to his employees. He says he let his family down.",
        "facts": [
         "F013"
        ],
        "keywords": [],
-       "words": 7
+       "words": 15
       },
       {
        "id": "L06.01.02",
-       "speaker": "CH01",
-       "tone": "calm",
-       "thought": true,
-       "relaunch": false,
-       "text": "I let my family down.",
-       "facts": [
-        "F013"
-       ],
-       "keywords": [],
-       "words": 5
-      },
-      {
-       "id": "L06.01.03",
        "speaker": "CH01",
        "tone": "calm",
        "thought": false,
@@ -1901,6 +1790,17 @@
        ],
        "keywords": [],
        "words": 22
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "We got it wrong, so we say it. The old Sega lesson.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
       },
       {
        "id": "L06.01.04",
@@ -1921,12 +1821,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "The very next day, shareholders file the first lawsuit.",
+       "text": "The next day, shareholders file a lawsuit.",
        "facts": [
         "F054"
        ],
        "keywords": [],
-       "words": 9
+       "words": 7
       },
       {
        "id": "L06.01.06",
@@ -1934,7 +1834,7 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Still, crisis managed. For about seventy-two hours.",
+       "text": "Still. Crisis managed. For about seventy-two hours.",
        "facts": [],
        "keywords": [],
        "words": 7
@@ -1952,24 +1852,31 @@
       "CH06",
       "CH14"
      ],
-     "intent": "the viewer understands what really triggers the exit",
+     "intent": "the viewer understands what really triggers the exit, and that it could be read as a jump or a push",
      "recon": true,
      "hook": false,
+     "silence_s": 1.5,
      "show": [
       {
-       "text": "card \"Nov 11 · The New York Times\"; a second silhouette, no face, card \"a vice president who reported to him\"",
+       "text": "tear-off calendar page \"Nov 11\"; card \"The New York Times\"; a second silhouette, no face, card \"a vice president who reported to him (per the NYT)\"",
        "facts": [
         "F015"
        ]
       },
       {
-       "text": "(L22) emergency board meeting at night: one board member still has a napkin tucked in his collar, another a sleep mask on his forehead",
+       "text": "emergency board meeting at night; the only sound is a big wall clock; Harvey Jones and Jensen face each other across the table",
        "facts": []
       },
       {
        "text": "card \"Code of Conduct · Conflict of Interest Policy\"",
        "facts": [
         "F018"
+       ]
+      },
+      {
+       "text": "(L47) the stock gauge: \"$173.73 · last close before the announcement\"",
+       "facts": [
+        "F068"
        ]
       }
      ],
@@ -1983,28 +1890,15 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "November 11th. The New York Times again.",
+       "text": "Then the Times again. According to the paper, there was a second relationship: with a vice president of Nvidia who reported directly to him.",
        "facts": [
         "F015"
        ],
        "keywords": [],
-       "words": 7
+       "words": 24
       },
       {
        "id": "L06.02.02",
-       "speaker": "NARRATOR",
-       "tone": "tension",
-       "thought": false,
-       "relaunch": false,
-       "text": "This time, about a second relationship: with a vice president of Nvidia who reported directly to him.",
-       "facts": [
-        "F015"
-       ],
-       "keywords": [],
-       "words": 17
-      },
-      {
-       "id": "L06.02.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2017,51 +1911,51 @@
        "words": 14
       },
       {
-       "id": "L06.02.04",
+       "id": "L06.02.03",
        "speaker": "CH03",
-       "tone": "tension",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A vice president, Jensen. Reporting to you.",
+       "text": "We've known each other a long time, Jensen.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L06.02.04",
+       "speaker": "CH01",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "I know what you're going to say.",
        "facts": [],
        "keywords": [],
        "words": 7
       },
       {
        "id": "L06.02.05",
-       "speaker": "CH01",
+       "speaker": "CH03",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "I know how it looks.",
+       "text": "Then say it for me.",
        "facts": [],
        "keywords": [],
        "words": 5
       },
       {
        "id": "L06.02.06",
-       "speaker": "CH03",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "It doesn't just look bad. It's in the code of conduct. We need to settle this tonight.",
-       "facts": [],
-       "keywords": [],
-       "words": 17
-      },
-      {
-       "id": "L06.02.07",
        "speaker": "CH01",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Then let's settle it. I'm stepping down.",
+       "text": "I'm stepping down.",
        "facts": [],
        "keywords": [],
-       "words": 7
+       "words": 3
       },
       {
-       "id": "L06.02.08",
+       "id": "L06.02.07",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2072,6 +1966,22 @@
        ],
        "keywords": [],
        "words": 8
+      },
+      {
+       "id": "L06.02.08",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And notice the stock: before he even resigns, it has already slid from $239.24 to $173.73.",
+       "facts": [
+        "F025",
+        "F068"
+       ],
+       "keywords": [
+        "$173.73"
+       ],
+       "words": 16
       }
      ]
     },
@@ -2084,12 +1994,13 @@
       "CH01",
       "CH14"
      ],
-     "intent": "the viewer feels the shock of the exit and the market's reaction",
+     "intent": "the viewer feels the shock of the exit, its personal cost and the market's reaction",
      "recon": true,
      "hook": false,
+     "silence_s": 1.0,
      "show": [
       {
-       "text": "card \"Nov 12\"; Jensen walks out carrying a cardboard box (Franco's box)",
+       "text": "tear-off calendar page \"Nov 12\"; Jensen walks out carrying a cardboard box (Franco's box)",
        "facts": [
         "F017"
        ]
@@ -2099,8 +2010,15 @@
        "facts": []
       },
       {
+       "text": "card \"≈ $189M of unvested stock awards forfeited\"",
+       "facts": [
+        "F022"
+       ]
+      },
+      {
        "text": "stock line dives during the day, label \"−14% at the worst\" then \"−4.3% at the close\"",
        "facts": [
+        "F026",
         "F027"
        ]
       }
@@ -2138,18 +2056,34 @@
       {
        "id": "L06.03.03",
        "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Walking out also costs him all his unvested stock awards: about $189 million, by Nvidia's count.",
+       "facts": [
+        "F022"
+       ],
+       "keywords": [
+        "$189 million"
+       ],
+       "words": 16
+      },
+      {
+       "id": "L06.03.04",
+       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
        "text": "The stock falls as much as 14 percent during the day, before closing down 4.3 percent.",
        "facts": [
+        "F026",
         "F027"
        ],
        "keywords": [],
        "words": 16
       },
       {
-       "id": "L06.03.04",
+       "id": "L06.03.05",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2183,10 +2117,6 @@
        "facts": [
         "F029"
        ]
-      },
-      {
-       "text": "(L24) Tim Cook's thumbnail gets a question symbol above it",
-       "facts": []
       }
      ],
      "sound": [
@@ -2244,7 +2174,7 @@
      "hook": false,
      "show": [
       {
-       "text": "(L45) quick chalk recap, one doodle per line: a heart with a question mark, a newspaper, a cardboard box, a falling arrow",
+       "text": "(L45) quick chalk recap, one doodle per line: a question mark on a silhouette, a newspaper, a cardboard box, a falling arrow",
        "facts": []
       }
      ],
@@ -2269,7 +2199,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A relationship that the Times links to Chinese intelligence, unconfirmed. An apology. A second relationship, with someone who reported to him. A resignation.",
+       "text": "A relationship the Times links to Chinese intelligence, unconfirmed. An apology. A second relationship, which the Times says was with someone who reported to him. A resignation.",
        "facts": [
         "F010",
         "F013",
@@ -2277,7 +2207,7 @@
         "F016"
        ],
        "keywords": [],
-       "words": 23
+       "words": 27
       },
       {
        "id": "L06.05.03",
@@ -2285,12 +2215,12 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "And a company that, for the first time in its life, has to run without its founder.",
+       "text": "And a company that, for the first time, has to run without the co-founder who has always run it.",
        "facts": [
         "F072"
        ],
        "keywords": [],
-       "words": 17
+       "words": 19
       }
      ]
     }
@@ -2314,7 +2244,7 @@
      "hook": false,
      "show": [
       {
-       "text": "(L42) a small tear-off calendar in the corner counts the days without Jensen, \"Day one\" to \"Day eleven\", through parts G and H; one page tears off at each scene change",
+       "text": "(L42) the tear-off calendar now counts the days without Jensen, \"Day one\" to \"Day eleven\", through parts G and H; one page tears off at each scene change",
        "facts": [
         "F041",
         "F017"
@@ -2371,7 +2301,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "On November 17th, she presents the quarter's results. And they're huge: $115.8 billion in revenue in three months, up 103 percent in a year.",
+       "text": "Five days after the resignation, she presents the quarter's results. And they're huge: $115.8 billion in revenue in three months, up 103 percent in a year.",
        "facts": [
         "F032",
         "F031",
@@ -2380,7 +2310,7 @@
        "keywords": [
         "$115.8 billion"
        ],
-       "words": 24
+       "words": 26
       },
       {
        "id": "L07.01.04",
@@ -2388,14 +2318,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Almost all of it, $107.6 billion, comes from data centers: the AI side of the business.",
+       "text": "Almost all of it, $107.6 billion, comes from data centers, where AI runs.",
        "facts": [
         "F030"
        ],
        "keywords": [
         "$107.6 billion"
        ],
-       "words": 16
+       "words": 13
       },
       {
        "id": "L07.01.05",
@@ -2409,17 +2339,6 @@
        ],
        "keywords": [],
        "words": 4
-      },
-      {
-       "id": "L07.01.06",
-       "speaker": "CH02",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "And no, I won't be taking questions about anyone's private life.",
-       "facts": [],
-       "keywords": [],
-       "words": 11
       }
      ]
     },
@@ -2431,18 +2350,18 @@
       "NARRATOR",
       "CH03"
      ],
-     "intent": "the viewer hears the board say there is no way back",
+     "intent": "the viewer hears the old friend say there is no way back",
      "recon": true,
      "hook": false,
      "show": [
       {
-       "text": "card \"Harvey Jones · first-ever chair of the board\"",
+       "text": "card \"Harvey Jones · first-ever chair of the board\"; the mitten hand taps his card from part B on the blackboard (L46)",
        "facts": [
         "F020"
        ]
       },
       {
-       "text": "(L26) a drawn business card \"Heidrick & Struggles\" slides in; the narrator's mitten hand underlines \"Struggles\"",
+       "text": "(L26) a drawn business card \"Heidrick & Struggles\" slides in; the mitten hand underlines \"Struggles\"",
        "facts": [
         "F032"
        ]
@@ -2458,15 +2377,28 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Then Harvey Jones speaks. On the board since 1993, and now Nvidia's first-ever chair.",
+       "text": "Then a familiar face speaks. Harvey Jones, the board member from 1993, now Nvidia's first-ever chair.",
        "facts": [
         "F020"
        ],
        "keywords": [],
-       "words": 14
+       "words": 16
       },
       {
        "id": "L07.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "For thirty-three years, Jensen never had a chair above him. Now there's one. And it's his old friend.",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L07.02.03",
        "speaker": "CH03",
        "tone": "calm",
        "thought": false,
@@ -2479,12 +2411,12 @@
        "words": 18
       },
       {
-       "id": "L07.02.03",
+       "id": "L07.02.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "The firm is called Heidrick & Struggles. You can't make this up.",
+       "text": "The firm is called Heidrick & Struggles. I'm not making this up.",
        "facts": [
         "F032"
        ],
@@ -2525,7 +2457,7 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Best quarter we've ever had. And the stock is falling. Explain that to me.",
+       "text": "Revenue doubled in a year. And the stock is falling. Explain that to me.",
        "facts": [],
        "keywords": [],
        "words": 14
@@ -2536,10 +2468,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Because the numbers aren't what they're buying, Harvey.",
+       "text": "Maybe they're not buying numbers, Harvey.",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 6
       },
       {
        "id": "L07.03.03",
@@ -2558,21 +2490,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A man in a leather jacket. And right now, he's at home.",
+       "text": "Him. And he's at home.",
        "facts": [],
        "keywords": [],
-       "words": 12
-      },
-      {
-       "id": "L07.03.05",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "She's not wrong. Watch.",
-       "facts": [],
-       "keywords": [],
-       "words": 4
+       "words": 5
       }
      ]
     },
@@ -2583,36 +2504,37 @@
      "who": [
       "NARRATOR"
      ],
-     "intent": "the viewer feels the market's verdict: the numbers don't matter, the man does",
+     "intent": "the viewer feels the market's verdict",
      "recon": false,
      "hook": false,
+     "silence_s": 1.5,
      "show": [
       {
-       "text": "(L27) seven red candles in a row, each with a small sad face, one per day",
+       "text": "seven red candles in a row, one per day (L27, no faces)",
        "facts": [
         "F033"
        ]
       },
       {
-       "text": "card \"Nov 20 · $125.53 · −47.5% since Oct 6\"",
+       "text": "(L47) the stock gauge almost empty: \"Nov 20 · $125.53\"; small print \"−47.5% since the Oct 6 high\"",
        "facts": [
         "F034",
         "F070"
        ]
       },
       {
-       "text": "card \"−$1.16 trillion (FT analysis)\"",
+       "text": "card \"After the exit: −$1.16 trillion (Financial Times analysis)\"",
        "facts": [
         "F035"
        ]
       },
       {
-       "text": "(L28) an empty chair under a spotlight, a leather jacket draped over its back",
+       "text": "(L28) an empty chair under a spotlight, a leather jacket draped over its back; it holds in silence",
        "facts": []
       }
      ],
      "sound": [
-      "a low drone that drops one step per candle"
+      "a low drone that drops one step per candle; then silence on the chair"
      ],
      "lines": [
       {
@@ -2621,7 +2543,7 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Record numbers. Steady hands. And the market… doesn't care.",
+       "text": "Big numbers. Steady hands. And the market… doesn't care.",
        "facts": [],
        "keywords": [],
        "words": 9
@@ -2632,12 +2554,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "On November 20th, Nvidia heads for a seventh losing day in a row. Even Anthropic's stock-market debut, the one from our last video, can't lift AI stocks.",
+       "text": "By November 20th, Nvidia is heading for a seventh losing day in a row. Even Anthropic's stock-market debut, the one from our last video, can't lift AI stocks.",
        "facts": [
         "F033"
        ],
        "keywords": [],
-       "words": 27
+       "words": 28
       },
       {
        "id": "L07.04.03",
@@ -2645,7 +2567,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "The stock closes at $125.53. That's 47.5 percent below its October high.",
+       "text": "The stock closes at $125.53. Almost half its value at the October peak, gone.",
        "facts": [
         "F034",
         "F070"
@@ -2653,7 +2575,7 @@
        "keywords": [
         "$125.53"
        ],
-       "words": 12
+       "words": 14
       },
       {
        "id": "L07.04.04",
@@ -2661,25 +2583,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "According to a Financial Times analysis, Nvidia lost $1.16 trillion in market value after he left.",
+       "text": "And by the Financial Times's count, the drop after he left alone comes to $1.16 trillion.",
        "facts": [
         "F035"
        ],
        "keywords": [],
        "words": 16
-      },
-      {
-       "id": "L07.04.05",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Over a trillion dollars. For one empty chair.",
-       "facts": [
-        "F035"
-       ],
-       "keywords": [],
-       "words": 8
       }
      ]
     }
@@ -2737,12 +2646,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "An online petition, Stand with Jensen, passes 200,000 signatures, including, by the site's own count, more than 10,000 Nvidia employees.",
+       "text": "An online petition, Stand with Jensen, passes 200,000 signatures, according to TechCrunch. Including, by the site's own count, more than 10,000 Nvidia employees.",
        "facts": [
         "F039"
        ],
        "keywords": [],
-       "words": 20
+       "words": 23
       },
       {
        "id": "L08.01.03",
@@ -2772,40 +2681,36 @@
     },
     {
      "id": "B08.02",
-     "context": "The phone rings",
-     "where": "a board member's kitchen, early morning; a phone on the table",
+     "context": "Breakfast, interrupted",
+     "where": "a board member's kitchen, early morning; a phone on the table next to toast",
      "who": [
       "NARRATOR",
-      "CH03",
       "CH14"
      ],
      "intent": "the viewer feels the weight of Washington on the board",
      "recon": true,
      "hook": false,
+     "silence_s": 1.5,
      "show": [
       {
-       "text": "Harvey Jones answers a call; we only hear his side (L44)",
+       "text": "(L30) a board member (extra, unnamed) in a dressing gown eats toast (a rhyme with the Denny's breakfast); the phone rings, caller ID \"THE WHITE HOUSE\"; then it rings again, and again, each ringtone a little louder; he slowly puts down his toast (Franco: a director gets Trump's call)",
        "facts": []
       },
       {
-       "text": "(L30) a board member (extra) in a dressing gown; the phone rings: caller ID \"THE WHITE HOUSE\"; it rings again, and again, each ringtone a little louder; he slowly puts down his toast",
-       "facts": []
-      },
-      {
-       "text": "quote card \"Trump: 'I spoke to them... And I convinced them.'\" held for later (B08.04)",
+       "text": "card \"AP: the vice president, the commerce secretary and the treasury secretary helped persuade the board\"",
        "facts": [
-        "F036"
+        "F037"
        ]
       },
       {
-       "text": "card \"AP: Vance, Lutnick, Bessent helped persuade the board\"",
+       "text": "card \"Trump's disclosed Nvidia holdings · end 2024: $0.6–1.3M · end 2025: $12.5–58M\"; held in silence",
        "facts": [
-        "F037"
+        "F038"
        ]
       }
      ],
      "sound": [
-      "a ringtone, three times, each louder"
+      "a ringtone, three times, each louder; then silence on the holdings card"
      ],
      "lines": [
       {
@@ -2823,14 +2728,16 @@
       },
       {
        "id": "L08.02.02",
-       "speaker": "CH03",
-       "tone": "calm",
+       "speaker": "NARRATOR",
+       "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Yes… Yes, Mr. President. We've heard you. Very clearly. Yes. Thank you.",
-       "facts": [],
+       "text": "According to the Associated Press, three of his closest advisers help persuade the board: Vice President JD Vance, Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent.",
+       "facts": [
+        "F037"
+       ],
        "keywords": [],
-       "words": 12
+       "words": 27
       },
       {
        "id": "L08.02.03",
@@ -2838,7 +2745,7 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "We will never know exactly what was said on the other end. But you can guess the general idea.",
+       "text": "When that much of Washington weighs in on your hiring decision, it's hard to let it go to voicemail.",
        "facts": [],
        "keywords": [],
        "words": 19
@@ -2846,39 +2753,28 @@
       {
        "id": "L08.02.04",
        "speaker": "NARRATOR",
-       "tone": "tension",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "According to the Associated Press, Vice President JD Vance, Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent help persuade the board.",
+       "text": "And according to Commerce officials cited by CBS News, Jensen's clout with the president had already made the department slow and cautious on export probes touching Nvidia. The department and Lutnick deny it.",
        "facts": [
-        "F037"
+        "F009"
        ],
        "keywords": [],
-       "words": 22
+       "words": 33
       },
       {
        "id": "L08.02.05",
        "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "When that many people from Washington weigh in on your hiring decision, it's hard to let it go to voicemail.",
-       "facts": [],
-       "keywords": [],
-       "words": 20
-      },
-      {
-       "id": "L08.02.06",
-       "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "One detail, since this channel follows the money: the president's disclosed Nvidia holdings were worth between 12.5 and 58 million dollars at the end of 2025, up from at most 1.3 million a year earlier.",
+       "text": "One more thing, since this channel always asks: whose dime? The president's disclosed Nvidia holdings were worth between 12.5 and 58 million dollars at the end of 2025, up from at most 1.3 million a year earlier.",
        "facts": [
         "F038"
        ],
        "keywords": [],
-       "words": 35
+       "words": 37
       }
      ]
     },
@@ -2891,22 +2787,22 @@
       "CH03",
       "CH14"
      ],
-     "intent": "the viewer sees the reversal happen in one gesture",
+     "intent": "the viewer sees the old friend reverse himself in one gesture",
      "recon": true,
      "hook": false,
      "show": [
       {
-       "text": "card \"Nov 22\"",
+       "text": "tear-off calendar page \"Day eleven\"; card \"Nov 22\"",
        "facts": [
         "F041"
        ]
       },
       {
-       "text": "(L31) hands go up around the table one by one; the last one hesitates halfway, then shoots up; Harvey Jones brings the gavel down (Franco's gavel)",
+       "text": "(L31) hands go up around the table one by one; Harvey Jones's hand comes last, slowly; then he brings the gavel down (Franco's gavel)",
        "facts": []
       },
       {
-       "text": "card \"Unanimous · 'input from senior levels of the US government'\"",
+       "text": "card \"Unanimous · 'input from senior levels of the United States government'\"",
        "facts": [
         "F042"
        ]
@@ -2922,12 +2818,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "November 22nd. The board votes.",
+       "text": "On day eleven, the board votes.",
        "facts": [
         "F041"
        ],
        "keywords": [],
-       "words": 5
+       "words": 6
       },
       {
        "id": "L08.03.02",
@@ -2960,12 +2856,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The board says it is satisfied with his candor, and that it received input from senior levels of the US government.",
+       "text": "The board says it is satisfied with his candor, and that it received input from senior levels of the United States government.",
        "facts": [
         "F042"
        ],
        "keywords": [],
-       "words": 21
+       "words": 22
       },
       {
        "id": "L08.03.05",
@@ -2984,23 +2880,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The board also creates a national security and export control committee, and a chief compliance officer post.",
+       "text": "It also creates a national security and export control committee, and a chief compliance officer post.",
        "facts": [
         "F044"
        ],
        "keywords": [],
-       "words": 17
-      },
-      {
-       "id": "L08.03.07",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "The corporate version of \"I promise I'll be good\".",
-       "facts": [],
-       "keywords": [],
-       "words": 9
+       "words": 16
       }
      ]
     },
@@ -3037,6 +2922,12 @@
       {
        "text": "(L32) Trump's quote card lands on top of Cheung's, slightly bigger",
        "facts": []
+      },
+      {
+       "text": "card \"Sen. Elizabeth Warren: 'reckless decision'\"",
+       "facts": [
+        "F048"
+       ]
       }
      ],
      "sound": [
@@ -3075,12 +2966,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "The White House is not shy about its part. Its communications director, Steven Cheung: \"President Trump was totally involved… We have to protect our geniuses.\"",
+       "text": "The White House is not shy about its part. Its communications director: \"President Trump was totally involved… We have to protect our geniuses.\"",
        "facts": [
         "F047"
        ],
        "keywords": [],
-       "words": 25
+       "words": 23
       },
       {
        "id": "L08.04.04",
@@ -3122,7 +3013,7 @@
      "hook": false,
      "show": [
       {
-       "text": "the stock line takes off like a rocket, label \"+31.5%\"; the opening feed and front pages come back, same shots as B01.01",
+       "text": "the stock line takes off like a rocket, label \"+31.5%\"; (L47) the gauge jumps back up; the opening feed and front pages come back, same shots as the opening",
        "facts": [
         "F069"
        ]
@@ -3188,20 +3079,20 @@
       "NARRATOR",
       "CH01"
      ],
-     "intent": "the viewer sees the personal price",
+     "intent": "the viewer sees the price of coming back, and who else gets paid",
      "recon": true,
      "hook": false,
      "show": [
       {
-       "text": "card \"≈ $189M of unvested shares forfeited\"",
+       "text": "(L34) a payslip prints out: \"Annual base salary: $1.00\"; Jensen holds a single dollar bill up to the light; a coin rolls off the desk",
        "facts": [
-        "F022"
+        "F049"
        ]
       },
       {
-       "text": "(L34) a payslip prints out: \"Base salary: $1.00\"; Jensen holds a single dollar bill up to the light; a coin rolls off the desk",
+       "text": "card \"Kress: $250,000 stipend + $20M in stock · 4 executives: $15M each to stay\"",
        "facts": [
-        "F049"
+        "F050"
        ]
       }
      ],
@@ -3215,10 +3106,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Not quite. Coming back came with a bill.",
+       "text": "Not quite. Coming back comes with conditions.",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 7
       },
       {
        "id": "L09.01.02",
@@ -3226,30 +3117,15 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Jensen forfeited all his unvested shares, worth about $189 million by Nvidia's count.",
-       "facts": [
-        "F022"
-       ],
-       "keywords": [
-        "$189 million"
-       ],
-       "words": 13
-      },
-      {
-       "id": "L09.01.03",
-       "speaker": "NARRATOR",
-       "tone": "reveal",
-       "thought": false,
-       "relaunch": false,
-       "text": "His base salary is cut to one dollar.",
+       "text": "His annual base salary is cut to one dollar, with no cash bonus for more than a year.",
        "facts": [
         "F049"
        ],
        "keywords": [],
-       "words": 8
+       "words": 18
       },
       {
-       "id": "L09.01.04",
+       "id": "L09.01.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -3260,41 +3136,17 @@
        "words": 9
       },
       {
-       "id": "L09.01.05",
+       "id": "L09.01.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And the people who kept the lights on? For her interim stint, Colette Kress gets a $250,000 cash stipend and $20 million in shares.",
+       "text": "And the people who kept the lights on? For her interim stint, Colette Kress gets a $250,000 cash stipend and $20 million in stock. She and three other top executives also each get $15 million in stock to stay two more years.",
        "facts": [
         "F050"
        ],
        "keywords": [],
-       "words": 24
-      },
-      {
-       "id": "L09.01.06",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "She and three other top executives also each get $15 million in shares to stay for two more years.",
-       "facts": [
-        "F050"
-       ],
-       "keywords": [],
-       "words": 19
-      },
-      {
-       "id": "L09.01.07",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "On whose dime? The shareholders', as usual.",
-       "facts": [],
-       "keywords": [],
-       "words": 7
+       "words": 42
       }
      ]
     },
@@ -3330,12 +3182,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "December 4th. Nvidia can't file its quarterly report on time, and admits material weaknesses, including the \"tone at the top\".",
+       "text": "In early December, Nvidia can't file its quarterly report on time, and admits material weaknesses, including the \"tone at the top\".",
        "facts": [
         "F051"
        ],
        "keywords": [],
-       "words": 20
+       "words": 21
       },
       {
        "id": "L09.02.02",
@@ -3343,21 +3195,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A material weakness is a company admitting that its own controls are not good enough to fully trust its numbers or its processes.",
+       "text": "In plain words: the company says its own controls weren't good enough, and that the example set at the top was part of the problem.",
        "facts": [],
        "keywords": [],
-       "words": 23
-      },
-      {
-       "id": "L09.02.03",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Translation: the bad example came from the top floor.",
-       "facts": [],
-       "keywords": [],
-       "words": 9
+       "words": 25
       }
      ]
     },
@@ -3380,7 +3221,13 @@
        ]
       },
       {
-       "text": "card \"Dec 8 · indictment (SDNY) · allegations, presumed innocent\"",
+       "text": "card \"No more H200 to China\"",
+       "facts": [
+        "F055"
+       ]
+      },
+      {
+       "text": "card \"Dec 8 · Shuwei 'Sam' Shao · indictment (SDNY) · allegations, presumed innocent\"",
        "facts": [
         "F056"
        ]
@@ -3419,18 +3266,31 @@
       {
        "id": "L09.03.03",
        "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nvidia had already said in November that it is no longer shipping H200 chips to China at all. The green light from the tug of war? Switched off.",
+       "facts": [
+        "F055"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L09.03.04",
+       "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "December 8th. In New York, federal prosecutors charge a man named Shuwei \"Sam\" Shao with conspiring to get servers with Nvidia chips and divert them to China, for, among others, Megaspeed and its customers.",
+       "text": "Then, in New York, federal prosecutors charge a businessman with conspiring to get servers with Nvidia chips and divert them to China, for, among others, Megaspeed and its customers.",
        "facts": [
         "F056"
        ],
        "keywords": [],
-       "words": 34
+       "words": 29
       },
       {
-       "id": "L09.03.04",
+       "id": "L09.03.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3441,30 +3301,6 @@
        ],
        "keywords": [],
        "words": 7
-      },
-      {
-       "id": "L09.03.05",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "And in November, Nvidia says it is no longer shipping H200 chips to China at all.",
-       "facts": [
-        "F055"
-       ],
-       "keywords": [],
-       "words": 16
-      },
-      {
-       "id": "L09.03.06",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "The green light from the tug of war? Switched off.",
-       "facts": [],
-       "keywords": [],
-       "words": 10
       }
      ]
     },
@@ -3477,9 +3313,10 @@
       "CH01",
       "CH13"
      ],
-     "intent": "the viewer sees Jensen answer for it in public",
+     "intent": "the viewer sees Jensen answer for it in public, and the hook's first question answered, officially",
      "recon": true,
      "hook": false,
+     "silence_s": 1.5,
      "show": [
       {
        "text": "card \"3 appearances before Congress in 10 days\"",
@@ -3492,19 +3329,15 @@
        "facts": []
       },
       {
-       "text": "quote cards \"Pat Fallon: 'I don't think he's the guy.'\" and \"Jim Himes: 'massive counterintelligence failure'\"",
+       "text": "cards \"Rep. Pat Fallon (R): 'I don't think he's the guy.'\" and \"Rep. Jim Himes (D): 'massive counterintelligence failure'\"",
        "facts": [
         "F058",
         "F059"
        ]
-      },
-      {
-       "text": "(L37) the witness microphone bends slowly toward Jensen when the senator asks, like it wants to hear better",
-       "facts": []
       }
      ],
      "sound": [
-      "a hearing-room murmur; a gavel tap"
+      "a hearing-room murmur; a gavel tap; a long silence after \"Yes, sir, I did\""
      ],
      "lines": [
       {
@@ -3550,21 +3383,23 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Do you understand why people are worried, Mr. Huang?",
+       "text": "Did she ever ask you about Nvidia's business in China?",
        "facts": [],
        "keywords": [],
-       "words": 9
+       "words": 10
       },
       {
        "id": "L09.04.05",
-       "speaker": "CH01",
+       "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "I do. That's why I'm here.",
-       "facts": [],
+       "text": "That answer, we don't have. Part of it happened behind closed doors.",
+       "facts": [
+        "F057"
+       ],
        "keywords": [],
-       "words": 6
+       "words": 12
       },
       {
        "id": "L09.04.06",
@@ -3593,15 +3428,13 @@
       {
        "id": "L09.04.08",
        "speaker": "NARRATOR",
-       "tone": "tension",
+       "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "In the House, Representative Pat Fallon is blunt: \"I don't think he's the guy.\"",
-       "facts": [
-        "F058"
-       ],
+       "text": "So: he jumped. Officially.",
+       "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 4
       },
       {
        "id": "L09.04.09",
@@ -3609,12 +3442,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And Jim Himes calls the whole affair a \"massive counterintelligence failure\".",
+       "text": "In the House, a Republican congressman is blunt: \"I don't think he's the guy.\" And the committee's top Democrat calls the whole affair a \"massive counterintelligence failure\".",
        "facts": [
+        "F058",
         "F059"
        ],
        "keywords": [],
-       "words": 11
+       "words": 27
       }
      ]
     },
@@ -3630,17 +3464,16 @@
      "hook": false,
      "show": [
       {
-       "text": "(L38) the rocket from B08.05 floats gently back down on a little parachute and lands exactly on the Nov 20 flag",
+       "text": "(L38) the rocket from the comeback floats gently back down on a little parachute and lands exactly on the Nov 20 flag",
        "facts": [
         "F034",
         "F060"
        ]
       },
       {
-       "text": "card \"Dec 10 · $125.57 · −47.5% since Oct 6\"",
+       "text": "(L47) the gauge: \"Dec 10 · $125.57\", back to almost empty",
        "facts": [
-        "F060",
-        "F071"
+        "F060"
        ]
       }
      ],
@@ -3669,13 +3502,13 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "47.5 percent below its October high. Four cents above the worst day of his absence.",
+       "text": "Four cents above the worst day of his absence.",
        "facts": [
-        "F071",
-        "F034"
+        "F034",
+        "F060"
        ],
        "keywords": [],
-       "words": 15
+       "words": 9
       },
       {
        "id": "L09.05.03",
@@ -3683,12 +3516,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "The trillion came back. And then, quietly, it left again.",
-       "facts": [
-        "F035"
-       ],
+       "text": "The rocket came back down. Quietly. Right where it took off.",
+       "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 11
       }
      ]
     }
@@ -3701,25 +3532,26 @@
     {
      "id": "B10.01",
      "context": "The last board",
-     "where": "the red-string board of the opening, now crowded",
+     "where": "the red-string board of the opening, now crowded; then the drawn board table",
      "who": [
       "NARRATOR"
      ],
-     "intent": "the viewer leaves with the central question",
+     "intent": "the viewer weighs both sides and leaves with the central question",
      "recon": false,
      "hook": false,
-     "silence_s": 2.5,
+     "silence_s": 3.0,
      "show": [
       {
-       "text": "the red-string board from the opening with more strings: Washington, Beijing, the board, the market, the employees; all strings lead to the same photo-less card \"Jensen\" (L39)",
+       "text": "(L39) the red-string board with more strings: Washington, Beijing, the board, the market, the employees; all strings lead to the same photo-less card \"Jensen\"",
        "facts": []
       },
       {
-       "text": "a pie: three customers, \"14% · 11% · 11%\" of revenue; card \"China customers: $11.05B in one quarter\"",
-       "facts": [
-        "F064",
-        "F067"
-       ]
+       "text": "(L49) a two-column chalk ledger, \"The board saved Nvidia\" / \"Nobody controls him\", one line drawn per sentence",
+       "facts": []
+      },
+      {
+       "text": "the drawn board table from part B; Jensen's chair, Harvey Jones's chair",
+       "facts": []
       },
       {
        "text": "(L40) at the end, the many small question marks slide together into one big question mark",
@@ -3736,10 +3568,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So what does this story tell us?",
-       "facts": [],
+       "text": "From a mop in a Kentucky boarding school, to a chair worth, by the Financial Times's count, more than a trillion dollars. Not bad for a guy who just wanted to order breakfast.",
+       "facts": [
+        "F078",
+        "F035"
+       ],
        "keywords": [],
-       "words": 7
+       "words": 33
       },
       {
        "id": "L10.01.02",
@@ -3747,10 +3582,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "That Nvidia isn't just a chip company. Gamers, AI labs, scientists, and whole governments depend on it.",
+       "text": "So, who won?",
        "facts": [],
        "keywords": [],
-       "words": 17
+       "words": 3
       },
       {
        "id": "L10.01.03",
@@ -3758,26 +3593,30 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And that makes its stock fragile in a very particular way.",
-       "facts": [],
+       "text": "The case for the board: it accepted his resignation the very day the second story broke. It brought him back with a compliance chief and a national security committee. And the stock, for a day, came roaring back.",
+       "facts": [
+        "F015",
+        "F016",
+        "F044",
+        "F069"
+       ],
        "keywords": [],
-       "words": 11
+       "words": 38
       },
       {
        "id": "L10.01.04",
        "speaker": "NARRATOR",
-       "tone": "calm",
+       "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Three customers alone bring in more than a third of its revenue. Customers based in China, $11.05 billion in a single quarter. And Washington decides which chips can go where.",
+       "text": "The case against: it reversed itself in eleven days, after \"input\" from the government. The company admitted a problem with the tone at the top. And by December, the stock had given it all back.",
        "facts": [
-        "F064",
-        "F067",
-        "F008",
-        "F055"
+        "F042",
+        "F051",
+        "F060"
        ],
        "keywords": [],
-       "words": 30
+       "words": 35
       },
       {
        "id": "L10.01.05",
@@ -3785,65 +3624,30 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Few giant customers. China on one side, Washington on the other. When the balance is that delicate, investors want one thing above all: someone they trust holding it together.",
-       "facts": [],
+       "text": "And there's a third reading. Maybe neither the board nor Jensen decided. Maybe Washington and the market did.",
+       "facts": [
+        "F036",
+        "F035"
+       ],
        "keywords": [],
-       "words": 29
+       "words": 18
       },
       {
        "id": "L10.01.06",
        "speaker": "NARRATOR",
-       "tone": "tension",
-       "thought": false,
-       "relaunch": false,
-       "text": "In the middle of it all sits one man. His exit cost more than a trillion dollars. His return brought most of it back in one day.",
-       "facts": [
-        "F035"
-       ],
-       "keywords": [],
-       "words": 27
-      },
-      {
-       "id": "L10.01.07",
-       "speaker": "NARRATOR",
-       "tone": "tension",
-       "thought": false,
-       "relaunch": false,
-       "text": "Then reality came back: the investigations, China, Congress.",
-       "facts": [
-        "F053",
-        "F057"
-       ],
-       "keywords": [],
-       "words": 8
-      },
-      {
-       "id": "L10.01.08",
-       "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "From a mop in a Kentucky boarding school, to a chair that Wall Street prices at a trillion dollars.",
+       "text": "Remember the promise to Beijing in your pocket? Nvidia sits between China and Washington, and just three customers pay more than a third of its bills.",
        "facts": [
-        "F078",
-        "F035"
+        "F003",
+        "F064"
        ],
        "keywords": [],
-       "words": 19
+       "words": 26
       },
       {
-       "id": "L10.01.09",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Not bad for a guy who just wanted to order breakfast.",
-       "facts": [],
-       "keywords": [],
-       "words": 11
-      },
-      {
-       "id": "L10.01.10",
+       "id": "L10.01.07",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -3854,7 +3658,7 @@
        "words": 9
       },
       {
-       "id": "L10.01.11",
+       "id": "L10.01.08",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -3870,9 +3674,9 @@
   }
  ],
  "stats": {
-  "words": 2601,
-  "dialogue_share": 0.144,
-  "est_duration_s": 981.375,
+  "words": 2527,
+  "dialogue_share": 0.109,
+  "est_duration_s": 963.125,
   "wpm_used": 160
  }
 }
