@@ -1,24 +1,25 @@
-# 003-nvidia · handover (block B session 1 → V2), 2026-12-16
+# 003-nvidia · handover (block C session 1 → session 2), 2026-12-16
 
-## Done (block B, session 1)
-- `01_research/facts.json` **v3**: history facts copied from 001 as F072–F079 (sources SRC32–SRC37). Independent quick check (subagent, `01_research/factcheck_B1.md`): 6 confirmed, F072 and F078 corrected (Huang led Nvidia "apart from eleven days"; Kentucky story is "according to a 2012 NPR report").
-- `02_story/synopsis_fr.md`: one synopsis on "Jensen is Back", built from Franco's scenes A–H plus the review's fixes, new part I "L'addition", ending question; 17–19 min. E1 pass (59 ids cited, contested ones attributed; `evals.json`).
-- `03_cast/cast.json` (system v3, base 1.1): 15 entries. New, `described` (not drawn): Jensen Huang, Colette Kress, Harvey Jones, Trump (silent: posts and quote cards), Malachowsky, Priem (silent), Tim Cook (post avatar). Silhouettes: Alice Huang, Kimberly Powell (NYT page only), Palmer Luckey. Reused: Elon Musk, extras, the base `journalist` as "the press". **Voices: narrator + 3** (V-JENSEN, reusing 001's CH05 sample if Franco agrees; V-F1 Kress; V-M2 shared by all secondary men).
-- `02_story/scenes_template_fr.md`: one frame per part, pre-filled with Franco's scene text (✎) and the proposed fixes (→).
-- System: `cast.schema.json` accepts v3 casts (`system: "v3"`, base_id, status, description, scenes, voice_group; real people may speak, D-90). CA5 skips v3 casts. `wd-ci` green.
-- `state.json`: `V2_pending`.
+## Done (block C, session 1: script)
+- `02_story/script.md` **v2** (English, 2,527 words, dialogue 11 %, ≈ 963 s by `wd-validate convert` at 160 wpm, i.e. ≈ 16 min of voice + silences, ≈ 17 min with animatic holds). Built on Franco's scenes A–Fin + review fixes + part I. Narrator: curious storyteller, dry humour; playful ideas tagged (L01–L49) for Franco to accept or refuse.
+- `02_story/script_changes_fr.md`: changes per part, 13 fact fixes, idea table L01–L49 and lines R01–R22 (cut ones crossed out), open questions.
+- Reviews as subagents: `factcheck_C1.md` (1 blocking, 9 major, 30 minor: all handled in v2) and `braintrust_C1.md` (25 notes: 24 applied, 1 refused = cut part B to 60–90 s, because it is Franco's scene: put to him). Notes N0023–N0058 in `notes.json`; N0059 open minor for A1 (F027 quote says 16 %, claim 14 %; the script relies on F026 prices).
+- `facts.json` v4: F080 (Oct 2022 US export controls, SRC38 BIS, URL fixed), confirmed by the fact-check.
+- `evals.json`: R1 (E1) 1.0, K1 (E2) 0 open blocking/major, S1 (E4) 963 s estimate.
+- System: `wd-validate convert` now lets real people speak freely in v3 casts (`system: "v3"`, `speech: free`, D-90/D-91) and ignores `(Lnn)` idea tags in the S1 figure check; test added (`test_convert.py`), `wd-ci` green (100 tests).
+- Commits: b919bd7, dac322a, bbf0f9e, 12df96a (branch `claude/zealous-hopper-deag6z`).
+
+## Waiting for Franco (asked 2026-12-16)
+1. V2 verdict (never given; N0020): score 1–5, one sentence, minutes → `validations.json`.
+2. Accept/refuse ideas L01–L49 and lines R01–R22 (silence = kept).
+3. Cut part B further (Braintrust) or keep?
+4. Restaurant Jensen–Alice Huang 2023 (Wikipedia only): default = imagined scene, no date/place.
+5. Name Kimberly Powell? Default = "a vice president who reported to him".
+6. Reuse 001's Jensen voice (CH05 sample)?
+7. For session 2 (voice): Franco's narrator tone references (`channel/narrator/`, one clip per tone) and the voices of Kress and V-M2.
 
 ## Next step
-**Update 2026-12-16 (N0020)**: Franco asked to send the story to a new session to write the script with more style, playfulness and a natural, pleasant narration. Block C session 1 opened (`003-nvidia · C 1`); V2 score and the open questions go to that session.
-
-Franco's V2 verdict (synopsis + cast: verdict, score 1–5, sentence, minutes) → record in `validations.json`; on OK, add the approved new characters to `characters.json` (`franco_ok`), draw them, render the sheets (`docs/v3/channel/characters.md` steps 4–5). Then Franco fills `scenes_template_fr.md` → state `scenes_pending` → block C once his scenes are final.
-
-## Open questions for Franco
-- The 6 fixes to his scenes (synopsis, last section): accept?
-- Keep part I "L'addition"?
-- Restaurant Jensen–Alice Huang 2023: still Wikipedia-only; show it as an imagined scene, or drop it?
-- Name Kimberly Powell, or only "a vice president"?
-- Reuse 001's Jensen voice?
+Apply Franco's answers to the script (script v3 if anything changes; quick fact-check of changed lines only). Then block C session 2 (voice, `docs/v3/blocks/C.md` step 2). Characters still to draw for D (B's post-V2 step, `docs/v3/channel/characters.md` steps 4–5).
 
 ## Next session prompt
-« Tu es la session bloc B (suite, après V2) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/B.md, docs/v3/channel/characters.md et videos/003-nvidia/HANDOVER.md. Enregistre le verdict V2 de Franco, puis dessine les personnages approuvés. Parle à Franco en français. »
+« Tu es la session bloc C, session 2 (voix) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/C.md, docs/v3/channel/sound.md et videos/003-nvidia/HANDOVER.md. Applique d'abord les réponses de Franco au script (02_story/script_changes_fr.md), puis génère la voix ligne par ligne avec ses références de ton. Parle à Franco en français. »
