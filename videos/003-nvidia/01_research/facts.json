@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -341,6 +341,72 @@
    "accessed": "2026-12-14",
    "file": "sources/SRC31_u_s_tracked_alice_huang_s_contacts_with_.html",
    "sha256": "1cd791ca40faf9a8034495b0661ca5562dbeb289d22c4c79eab03b04c5b58a49",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC32",
+   "kind": "primary",
+   "title": "Prospectus 424B4 initial public offering",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287099000192/0001012870-99-000192.txt",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC01_prospectus_424b4_initial_public_offering.txt",
+   "sha256": "4e2eff090c56b733d26ff66a0ca4a09cb6d88461a7ea3a8873ff3a64df650205",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC33",
+   "kind": "primary",
+   "title": "Annual report 10-K405 fiscal 2001",
+   "publisher": "SEC EDGAR (NVIDIA Corp)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287001500492/d10k405.txt",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC03_annual_report_10_k405_fiscal_2001.txt",
+   "sha256": "7b1fd907135fab107455efb8090cf301471c6b28908a496675288ccda970bae0",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC34",
+   "kind": "primary",
+   "title": "NVIDIA blog: Huang NTU commencement speech",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/huang-ntu-commencement/",
+   "accessed": "2026-12-04",
+   "file": "sources/SRC06_nvidia_blog_huang_ntu_commencement_speec.html",
+   "sha256": "6d9c1193da5a0146246e280add003b325ae31e4b4e8e87d9941cdb218ffac5f4",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC35",
+   "kind": "other",
+   "title": "NVIDIA blog: Huang returns to Denny's",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/nvidia-dennys-trillion/",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC22_nvidia_blog_huang_returns_to_denny_s.html",
+   "sha256": "3aeb0039e242fdbc882105c6a2bd7b2cb43aac14bb4ffaee8f62c8c415dd32c3",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC36",
+   "kind": "other",
+   "title": "NVIDIA newsroom: Jensen Huang biography",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/bios/jensen-huang",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC23_nvidia_newsroom_jensen_huang_biography.html",
+   "sha256": "768cd22979cc1f1911a225d8ed427f999b8e9494a917be4a0032e81c93053bab",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC37",
+   "kind": "press",
+   "title": "NPR (via KUNC): Tech pioneer channels hard lessons into Silicon Valley success (2012)",
+   "publisher": "NPR, KUNC copy",
+   "url": "https://www.kunc.org/npr-news/2012-02-20/tech-pioneer-channels-hard-lessons-into-silicon-valley-success",
+   "accessed": "2026-12-05",
+   "file": "sources/SRC30_npr_via_kunc_tech_pioneer_channels_hard_.html",
+   "sha256": "b267155029272bff97975c25e53bcd23dd5627a1f43d8f8009c6edff2f012600",
    "read_in_full": true
   }
  ],
@@ -1501,6 +1567,126 @@
     "code": "calc/F071.py"
    },
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F072",
+   "type": "fact",
+   "claim": "Co-founders: Jen-Hsun (Jensen) Huang, Chris A. Malachowsky and Curtis R. Priem, April 1993; Huang has been CEO since inception",
+   "value": null,
+   "unit": null,
+   "as_of": "1993-04",
+   "quote": "Jen-Hsun Huang co-founded the Company in April 1993 and has served as President, Chief Executive Officer and a member of the Board of Directors of the Company since its inception.",
+   "source": "SRC32",
+   "locator": "Management, executive officers biographies (¶398, ¶405, ¶407)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F073",
+   "type": "fact",
+   "claim": "Nvidia's own account of Huang's NTU commencement speech (27 May 2023), in the blog's narration: giving up the Sega console contract was a near-death brush with bankruptcy that Sega's leadership helped avert",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-05-27",
+   "quote": "Rapid changes in the industry forced NVIDIA to give up the contract in a near-death brush with bankruptcy, which Sega’s leadership helped avert.",
+   "source": "SRC34",
+   "locator": "NVIDIA blog post on the NTU speech, ¶20",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "in Nvidia's own telling, giving up the Sega contract was “a near-death brush with bankruptcy”, and Sega's leadership helped it survive",
+   "calc": null
+  },
+  {
+   "id": "F074",
+   "type": "fact",
+   "claim": "Nvidia lost money every year from 1993 through the first three quarters of 1997",
+   "value": null,
+   "unit": null,
+   "as_of": "1997",
+   "quote": "The Company incurred losses in each year from inception through the first three quarters of 1997.",
+   "source": "SRC32",
+   "locator": "Management's Discussion and Analysis, Overview (¶198)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F075",
+   "type": "fact",
+   "claim": "Microsoft paid Nvidia a USD 200.0 m advance against Xbox graphics chip purchases (agreement of 5 March 2000)",
+   "value": 200.0,
+   "unit": "USD m",
+   "as_of": "2000-04",
+   "quote": "In April 2000, Microsoft paid us $200.0 million as an advance against graphics chip purchases.",
+   "source": "SRC33",
+   "locator": "Item 1. Business, Microsoft Xbox (¶83)",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Microsoft paid Nvidia a $200 million advance on future Xbox chip purchases",
+   "calc": null
+  },
+  {
+   "id": "F076",
+   "type": "fact",
+   "claim": "Nvidia's own account: in 1993 the three founders, Huang, Malachowsky and Priem, met at a Denny's to discuss a chip for realistic 3D graphics on PCs",
+   "value": null,
+   "unit": null,
+   "as_of": "1993",
+   "quote": "In 1993, three friends — Huang, Chris Malachowsky and Curtis Priem — met at Denny’s to discuss creating a chip that would enable realistic 3D graphics on personal computers.",
+   "source": "SRC35",
+   "locator": "NVIDIA blog on Huang's return to Denny's, ¶23",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "in Nvidia's telling, the three founders met at a Denny's in 1993 to talk about a 3D graphics chip",
+   "calc": null
+  },
+  {
+   "id": "F077",
+   "type": "fact",
+   "claim": "Before founding Nvidia, Huang worked at LSI Logic and at AMD (Advanced Micro Devices)",
+   "value": null,
+   "unit": null,
+   "as_of": "1993",
+   "quote": "Prior to founding NVIDIA, Huang worked at LSI Logic and Advanced Micro Devices.",
+   "source": "SRC36",
+   "locator": "NVIDIA newsroom biography of Jensen Huang",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null
+  },
+  {
+   "id": "F078",
+   "type": "fact",
+   "claim": "Huang and his brother were sent to Oneida Baptist Institute, a small boarding school in eastern Kentucky, where he was assigned to clean the bathrooms (as_of = date of Huang's account to NPR; the year he arrived is not stated consistently across sources, so no year is shown)",
+   "value": null,
+   "unit": null,
+   "as_of": "2012-02-20",
+   "quote": "The Huangs ended up sending Jen-Hsun and his brother to a tiny boarding school — Oneida Baptist Institute — deep in the mountains of eastern Kentucky.",
+   "source": "SRC37",
+   "locator": "NPR (KUNC copy), 2012, ¶250 and ¶255",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "as Huang told NPR in 2012",
+   "calc": null
+  },
+  {
+   "id": "F079",
+   "type": "opinion",
+   "claim": "Huang's memory of the Kentucky school, in his words to NPR",
+   "value": null,
+   "unit": null,
+   "as_of": "2012-02-20",
+   "quote": "They all had pocket knives — and when they get in fights, it's not pretty.",
+   "source": "SRC37",
+   "locator": "NPR (KUNC copy), 2012, ¶251",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "in his words: “They all had pocket knives — and when they get in fights, it's not pretty”",
+   "calc": null
   }
  ],
  "colour": [],
@@ -1587,6 +1773,38 @@
   {
    "fact": "F023",
    "why": "independent fact-check 2026-12-14: reworded/attributed"
+  },
+  {
+   "fact": "F072",
+   "why": "block B 2026-12-16: copied from 001-nvidia F002 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F073",
+   "why": "block B 2026-12-16: copied from 001-nvidia F006 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F074",
+   "why": "block B 2026-12-16: copied from 001-nvidia F009 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F075",
+   "why": "block B 2026-12-16: copied from 001-nvidia F017 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F076",
+   "why": "block B 2026-12-16: copied from 001-nvidia F064 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F077",
+   "why": "block B 2026-12-16: copied from 001-nvidia F066 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F078",
+   "why": "block B 2026-12-16: copied from 001-nvidia F067 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F079",
+   "why": "block B 2026-12-16: copied from 001-nvidia F068 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
   }
  ]
 }
