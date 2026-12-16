@@ -16,6 +16,6 @@ Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions
 - Never write a key or secret into the repo; `RCLONE_CONFIG_WDDRIVE_*`: names only, never values.
 - Third-party content (model, sound, music, font, image): source + licence in `channel/licences.json`.
 - Commit and push after each meaningful step (`git pull --rebase` first). Heavy files on Drive, listed in `media.json`.
-- `docs/STATE.md` ≤ 450 words. Handoff at 50 % of context (`docs/v3/sessions.md`).
+- `docs/STATE.md` ≤ 450 words. Handoff at 50 % of context, 80 % when autocompaction is on (D-95, `docs/v3/sessions.md`).
 - A validated video gets its upload folder on Drive: `videos/<id>/00_PUBLISH/` (final video, thumbnail, subtitles, description, titles, upload guide) + `docs/` + `README.md` index (block D).
 - The bible has a copy in `system/bible.en.md` (identical, checked by `wd-ci`).

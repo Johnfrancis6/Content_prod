@@ -13,7 +13,7 @@ Only one session works on a video at a time. Before starting, `list_sessions`: i
 - Heavy files: Drive + `media.json`. Picks: `notes.json`.
 - Talk to Franco in French: what he looks at, what you need (choice, OK, score), your recommendation.
 
-## Handoff at 50 % of context, or at block end
+## Handoff at 50 % of context (80 % when autocompaction is on, D-95), or at block end
 1. **Overwrite** `videos/<id>/HANDOVER.md` (never append; ≤ 600 words): done (with evidence: file, commit, command output), next step, open questions for Franco, the next session's prompt.
 2. Update `state.json` stage; run `system/bin/wd-ci`; commit, pull, push.
 3. If the next step does not wait for Franco, open the next session yourself (`create_session`, same repo and branch, title `NNN-slug · X n`). If it waits for Franco, stop and ask him.
