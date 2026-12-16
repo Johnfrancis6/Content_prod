@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "gate": "V1",
+  "date": "2026-12-16",
+  "verdict": "approved",
+  "versions": {
+   "facts": 2
+  },
+  "franco_notes": [
+   "Angle: 'Jensen is Back' (not 'Onze jours'). Score 4. No sentence, minutes not given. Franco also wrote his handwritten scenes before block B (review: 02_story/scenes_franco_revue_fr.md)."
+  ],
+  "notes_decided": [],
+  "scores": [
+   {
+    "criterion": "E10",
+    "value": 4,
+    "note": "V1 research; sentence and minutes not given"
+   }
+  ]
+ }
+]

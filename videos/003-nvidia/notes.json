@@ -268,5 +268,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": null
+ },
+ {
+  "id": "N0019",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "00_brief/brief.md",
+  "severity": "minor",
+  "problem": "Franco's angle for 003 (V1, 2026-12-16): 'Jensen is Back'. He did not take angle 2 'Onze jours'. Not yet explained how it differs from angle 1 'L'homme que Wall Street ne pouvait pas licencier'; his handwritten scenes (A hook = the acclaimed return, then rewind) give its shape.",
+  "status": "closed",
+  "resolution": "Recorded; block B builds the synopsis on 'Jensen is Back', hook = the return.",
+  "evidence": "validations.json V1",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "Jensen is Back"
  }
 ]

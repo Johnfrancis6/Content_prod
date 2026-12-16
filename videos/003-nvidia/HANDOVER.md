@@ -1,23 +1,21 @@
-# 003-nvidia · handover (block A session 1 → V1), 2026-12-14
+# 003-nvidia · handover (block A done → block B session 1), 2026-12-16
 
-## Done
-- Folder created from `_template`; Franco's brief unchanged in `00_brief/brief.md` (commit e81156f).
-- Research: `01_research/facts.json` v2, 71 facts, 31 sources (Nvidia 8-Ks Nov 12 / Nov 23 / Dec 9, NT 10-Q Dec 4, 10-Q Q3 FY27, 10-K FY26, Nvidia releases, press, NVDA daily prices CSV). Calcs F069–F071 (`calc/`). `wd-research verify`: R6 clean. Source copies on Drive `videos/003-nvidia/sources/`.
-- Independent fact-check (subagent, files only): 46 confirmed, 15 corrected, 4 contested; all applied → notes N0001–N0018 closed in `notes.json`. F005 (Megaspeed origin, Wikipedia only) kept contested and out of the story.
-- `story_fr.html` (built by `build_story.py` from `story_fr.src.html`, 68 facts cited with an annex) and `summary_fr.md` (3 angles), in Git and on Drive `videos/003-nvidia/01_research/`.
-- `wd-validate video`: R1 pass, K1 pass (E1, E2), written to `evals.json`. State `V1_pending`.
+## Done (block A, session 1)
+- Research: `01_research/facts.json` v2 (71 facts, 31 sources, calcs F069–F071, R6 clean); independent fact-check applied (N0001–N0018 closed); `story_fr.html` + `summary_fr.md` in Git and on Drive. E1/E2 pass (`evals.json`).
+- **V1 approved 2026-12-16, score 4** (`validations.json`). **Franco's angle: "Jensen is Back"** (N0019, franco_pick). He refused "Onze jours". Hook = the acclaimed return, then rewind (his scene A).
+- Franco already wrote handwritten scenes (6 pages, Drive `videos/003-nvidia/02_story/franco_scenes/`, `media.json`). Review with errors and a completed A–I outline: `02_story/scenes_franco_revue_fr.md`. Franco has not answered the review yet.
+- Competitor analysis (Big Bet, @BigBetDocs): `research_notes/concurrence/bigbet_2026-12-16_fr.md`.
 
-## Next step
-Franco's V1: verdict, angle choice, score 1–5, one sentence, minutes → `validations.json` (`gate: "V1"`), angle as `franco_pick` in `notes.json`. Then block B (synopsis + characters, `docs/v3/blocks/B.md`).
+## Next step: block B (`docs/v3/blocks/B.md`)
+1. `synopsis_fr.md` on the angle "Jensen is Back", **built from Franco's scenes** (`scenes_franco_revue_fr.md` §3: his structure A–H, fixes, new part I "L'addition" and conclusion). One synopsis (the angle is chosen). Every turn cites fact ids; history facts from `videos/001-nvidia/01_research/facts.json` (001-F002, F006, F009, F017, F064, F066–F068) must be copied into 003 `facts.json` with a quick independent check (overview rule 2a).
+2. `cast.json` from the channel base (`docs/v3/channel/characters.md`): Jensen Huang, Colette Kress, Harvey Jones, Trump, Alice Huang (silhouette, allegation framing), narrator; few voices (D-94).
+3. `scenes_template_fr.md`: since Franco already wrote scenes, pre-fill each frame with his scene text, marked as his.
+4. Ask V2 in French: synopsis + cast, verdict, score, sentence, minutes.
 
 ## Open questions for Franco
-1. Angle: 1 « l'homme que Wall Street ne pouvait pas licencier », 2 « Onze jours » (recommended spine), 3 « le prix de la Chine ».
-2. Real people in sensitive roles (Alice Huang, Kimberly Powell, Shuwei Shao): allegations stay attributed; OK to show them as characters?
-3. Story ends 2026-12-14; events after that (board investigation result, indictments) would be added at any block (overview rule 2a).
-
-## Not verified
-- NVDA prices from the Yahoo chart API (not an exchange record); market-cap figures come from press.
-- Megaspeed origin (F005), The Information's 2022 introductions (F006): single secondary source.
+- What "Jensen is Back" means against angle 1 (founder value) — ask in one line if the synopsis is unclear.
+- His answer on the scene review (accept the fixes? keep part I?).
+- Sources still missing: restaurant photo Singapore 2023, Kress all-hands Nov 18 (Wikipedia only); Crayon Capital transcript (YouTube blocked here).
 
 ## Next session prompt
-« Tu es la session bloc B de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/B.md et videos/003-nvidia/HANDOVER.md ; vérifie V1 dans validations.json. Parle à Franco en français. »
+« Tu es la session bloc B (session 1) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/B.md, docs/v3/channel/characters.md et videos/003-nvidia/HANDOVER.md. V1 est validée (angle « Jensen is Back »). Parle à Franco en français. »
