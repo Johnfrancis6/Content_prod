@@ -1571,7 +1571,7 @@
   {
    "id": "F072",
    "type": "fact",
-   "claim": "Co-founders: Jen-Hsun (Jensen) Huang, Chris A. Malachowsky and Curtis R. Priem, April 1993; Huang has been CEO since inception",
+   "claim": "Co-founders: Jen-Hsun (Jensen) Huang, Chris A. Malachowsky and Curtis R. Priem, April 1993; Huang led Nvidia from 1993 (except 12-23 Nov 2026)",
    "value": null,
    "unit": null,
    "as_of": "1993-04",
@@ -1580,8 +1580,9 @@
    "locator": "Management, executive officers biographies (¶398, ¶405, ¶407)",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
-   "calc": null
+   "wording": "Huang, Malachowsky and Priem founded Nvidia in April 1993; Huang has led it ever since, apart from eleven days in November 2026",
+   "calc": null,
+   "counter_check": "corrected"
   },
   {
    "id": "F073",
@@ -1595,8 +1596,9 @@
    "locator": "NVIDIA blog post on the NTU speech, ¶20",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "in Nvidia's own telling, giving up the Sega contract was “a near-death brush with bankruptcy”, and Sega's leadership helped it survive",
-   "calc": null
+   "wording": "in Nvidia's own telling, giving up the Sega contract was “a near-death brush with bankruptcy”, and Sega's leadership helped it survive (no year stated)",
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F074",
@@ -1611,7 +1613,8 @@
    "status": "verified",
    "risk": "normal",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F075",
@@ -1626,7 +1629,8 @@
    "status": "verified",
    "risk": "normal",
    "wording": "Microsoft paid Nvidia a $200 million advance on future Xbox chip purchases",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F076",
@@ -1641,7 +1645,8 @@
    "status": "verified",
    "risk": "normal",
    "wording": "in Nvidia's telling, the three founders met at a Denny's in 1993 to talk about a 3D graphics chip",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F077",
@@ -1656,12 +1661,13 @@
    "status": "verified",
    "risk": "normal",
    "wording": null,
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F078",
    "type": "fact",
-   "claim": "Huang and his brother were sent to Oneida Baptist Institute, a small boarding school in eastern Kentucky, where he was assigned to clean the bathrooms (as_of = date of Huang's account to NPR; the year he arrived is not stated consistently across sources, so no year is shown)",
+   "claim": "According to a 2012 NPR report, Huang and his brother were sent to Oneida Baptist Institute, a small boarding school in eastern Kentucky, where he was assigned to clean the bathrooms (as_of = date of Huang's account to NPR; the year he arrived is not stated consistently across sources, so no year is shown)",
    "value": null,
    "unit": null,
    "as_of": "2012-02-20",
@@ -1670,8 +1676,9 @@
    "locator": "NPR (KUNC copy), 2012, ¶250 and ¶255",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "as Huang told NPR in 2012",
-   "calc": null
+   "wording": "according to a 2012 NPR report",
+   "calc": null,
+   "counter_check": "corrected"
   },
   {
    "id": "F079",
@@ -1686,7 +1693,8 @@
    "status": "verified",
    "risk": "sensitive",
    "wording": "in his words: “They all had pocket knives — and when they get in fights, it's not pretty”",
-   "calc": null
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1805,6 +1813,14 @@
   {
    "fact": "F079",
    "why": "block B 2026-12-16: copied from 001-nvidia F068 (history of Huang/Nvidia, for parts B-C); quick independent check pending"
+  },
+  {
+   "fact": "F072",
+   "why": "independent quick check 2026-12-16 (factcheck_B1.md): corrected"
+  },
+  {
+   "fact": "F078",
+   "why": "independent quick check 2026-12-16 (factcheck_B1.md): corrected"
   }
  ]
 }

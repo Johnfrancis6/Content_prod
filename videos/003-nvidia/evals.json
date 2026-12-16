@@ -21,6 +21,17 @@
    "method": "auto",
    "date": "2026-12-14",
    "version": "facts v2"
+  },
+  {
+   "id": "R1",
+   "stage": "03",
+   "value": 1.0,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-16",
+   "version": "facts v3",
+   "note": "E1 on synopsis_fr.md (block B): 59 fact ids cited, all in facts.json; contested ones (F006, F010-F012, F037, F039) attributed in the text; restaurant 2023 flagged 'à sourcer'"
   }
  ]
 }

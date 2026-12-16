@@ -418,6 +418,8 @@ def _blocking(folder, report, gate):
         ca5_bad, ca5_n = [], 0
         for c in cast["characters"]:
             st = c.get("story", {})
+            if st.get("real_person") and cast.get("system") == "v3":
+                continue  # v3 (D-90): real people may speak invented lines; CA5 applies to v2 casts only
             if st.get("real_person"):
                 ca5_n += 1
                 why = []

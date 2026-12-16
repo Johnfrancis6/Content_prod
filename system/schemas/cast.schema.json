@@ -1,51 +1,420 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://whosedime.invalid/schemas/cast.schema.json",
-  "title": "03_cast/cast.json (story: A2 · voice: A4 · look: A3). Sections may be missing while casting runs; CA1 checks completeness.",
+  "title": "03_cast/cast.json (story: A2 · voice: A4 · look: A3). Sections may be missing while casting runs; CA1 checks completeness. v3 (D-90/D-92, from 003): system 'v3', base_version/base_commit, per character base_id, status, description, scenes, voice_group; real people may speak freely (D-90 replaces D-48).",
   "type": "object",
-  "required": ["video", "characters"],
+  "required": [
+    "video",
+    "characters"
+  ],
   "additionalProperties": false,
   "properties": {
-    "video": {"$ref": "common.schema.json#/$defs/videoId"},
-    "characters": {"type": "array", "items": {"$ref": "#/$defs/character"}}
+    "video": {
+      "$ref": "common.schema.json#/$defs/videoId"
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/character"
+      }
+    },
+    "system": {
+      "const": "v3",
+      "description": "v3 cast (docs/v3/channel/characters.md); absent = v2"
+    },
+    "base_version": {
+      "type": "string",
+      "description": "characters.json version used (BASE_VERSION)"
+    },
+    "base_commit": {
+      "type": "string",
+      "description": "commit of the character base when cast"
+    }
   },
   "$defs": {
-    "status": {"enum": ["draft", "proposed", "sample_received", "locked"]},
-    "voiceStatus": {"enum": ["draft", "proposed", "sample_received", "locked", "not_needed"], "description": "not_needed: the character never speaks (speech none, extras, silent real people); nothing to find on ElevenLabs"},
-    "character": {"type": "object", "required": ["id", "label"], "additionalProperties": false,
-      "properties": {"id": {"type": "string", "pattern": "^CH[0-9]{2}$"}, "label": {"$ref": "common.schema.json#/$defs/text"},
-        "story": {"type": "object", "required": ["archetype", "temperament", "real_person"], "additionalProperties": false,
-          "properties": {"archetype": {"$ref": "common.schema.json#/$defs/text"}, "temperament": {"$ref": "common.schema.json#/$defs/text"},
-            "real_person": {"type": "boolean", "description": "true: a real person (D-48): drawn without caricature, silent, or speaking only their own documented words"},
-            "tier": {"enum": ["key", "tertiary", "extra"], "description": "key: carries the story; tertiary: small speaking or acting part; extra: background, never speaks (D-47, D-48)"},
-            "speech": {"enum": ["none", "quotes_only", "free"], "description": "none: never speaks; quotes_only: every line must be a documented quote of a fact in quote_facts (D-48); free: fictional character only"},
-            "quote_facts": {"type": "array", "items": {"type": "string", "pattern": "^F[0-9]{3}$"}, "description": "facts whose quote holds this real person's own words (speech quotes_only)"},
-            "identified_by": {"type": "string", "description": "real person: caption card and the documented attribute that identifies them (never exaggerated features)"},
-            "silent_scenes": {"type": "array", "items": {"type": "string"}, "description": "real person: documented situations where they act silently, with their fact ids"},
-            "lines": {"type": "integer", "minimum": 0}, "tones_used": {"type": "array", "items": {"type": "string"}}},
+    "status": {
+      "enum": [
+        "draft",
+        "proposed",
+        "sample_received",
+        "locked"
+      ]
+    },
+    "voiceStatus": {
+      "enum": [
+        "draft",
+        "proposed",
+        "sample_received",
+        "locked",
+        "not_needed"
+      ],
+      "description": "not_needed: the character never speaks (speech none, extras, silent real people); nothing to find on ElevenLabs"
+    },
+    "character": {
+      "type": "object",
+      "required": [
+        "id",
+        "label"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^CH[0-9]{2}$"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "story": {
+          "type": "object",
+          "required": [
+            "archetype",
+            "temperament",
+            "real_person"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "archetype": {
+              "$ref": "common.schema.json#/$defs/text"
+            },
+            "temperament": {
+              "$ref": "common.schema.json#/$defs/text"
+            },
+            "real_person": {
+              "type": "boolean",
+              "description": "true: a real person (D-48): drawn without caricature, silent, or speaking only their own documented words"
+            },
+            "tier": {
+              "enum": [
+                "key",
+                "tertiary",
+                "extra"
+              ],
+              "description": "key: carries the story; tertiary: small speaking or acting part; extra: background, never speaks (D-47, D-48)"
+            },
+            "speech": {
+              "enum": [
+                "none",
+                "quotes_only",
+                "free"
+              ],
+              "description": "none: never speaks; quotes_only: every line must be a documented quote of a fact in quote_facts (D-48); free: fictional character only"
+            },
+            "quote_facts": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^F[0-9]{3}$"
+              },
+              "description": "facts whose quote holds this real person's own words (speech quotes_only)"
+            },
+            "identified_by": {
+              "type": "string",
+              "description": "real person: caption card and the documented attribute that identifies them (never exaggerated features)"
+            },
+            "silent_scenes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "real person: documented situations where they act silently, with their fact ids"
+            },
+            "lines": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tones_used": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
           "allOf": [
-            {"if": {"properties": {"real_person": {"const": true}}}, "then": {"required": ["speech"], "properties": {"speech": {"enum": ["none", "quotes_only"]}}}},
-            {"if": {"properties": {"speech": {"const": "quotes_only"}}, "required": ["speech"]}, "then": {"required": ["quote_facts"]}},
-            {"if": {"properties": {"tier": {"const": "extra"}}, "required": ["tier"]}, "then": {"properties": {"speech": {"const": "none"}, "lines": {"const": 0}}}}]},
-        "voice": {"type": "object", "required": ["brief", "status"], "additionalProperties": false,
-          "properties": {"brief": {"$ref": "common.schema.json#/$defs/text"},
-            "elevenlabs_search": {"type": "array", "items": {"type": "string"}},
-            "sample": {"$ref": "common.schema.json#/$defs/relPath"}, "sample_text": {"type": "string"},
-            "tone_clips": {"type": "object", "additionalProperties": {"$ref": "common.schema.json#/$defs/relPath"}},
-            "fallback": {"type": "string"}, "licence_ref": {"$ref": "common.schema.json#/$defs/licenceRef"},
-            "status": {"$ref": "#/$defs/voiceStatus"}},
-          "if": {"properties": {"status": {"const": "locked"}}}, "then": {"required": ["sample", "licence_ref", "fallback"]}},
-        "look": {"type": "object", "required": ["style", "status"], "additionalProperties": false,
-          "properties": {"style": {"$ref": "common.schema.json#/$defs/text"},
-            "build": {"type": "object", "additionalProperties": {"type": "number", "exclusiveMinimum": 0}},
-            "outfit": {"type": "string"}, "sheet": {"$ref": "common.schema.json#/$defs/relPath"},
-            "component": {"$ref": "common.schema.json#/$defs/relPath"},
-            "poses": {"type": "array", "items": {"enum": ["idle", "point", "shrug", "hips", "think"]}, "uniqueItems": true, "description": "poses drawn on the model sheet (bible §6); CA4 needs ≥ 4 for key and tertiary characters"},
-            "mouths": {"type": "array", "items": {"enum": ["smile", "grin", "o", "flat", "frown", "talk"]}, "uniqueItems": true, "description": "mouth shapes on the sheet; CA4 needs ≥ 3"},
-            "head": {"type": "object", "additionalProperties": false, "description": "head shape (D-50): w, h scale; square 2 = ellipse; taper > 0 widens the top",
-              "properties": {"w": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "exclusiveMinimum": 0}, "square": {"type": "number", "minimum": 1.5, "maximum": 4}, "taper": {"type": "number", "minimum": -0.3, "maximum": 0.3}}},
-            "brows": {"type": "array", "items": {"enum": ["neutral", "raised", "worried", "angry", "skeptic"]}, "uniqueItems": true},
-            "status": {"$ref": "#/$defs/status"}},
-          "if": {"properties": {"status": {"const": "locked"}}}, "then": {"required": ["sheet"]}}}}
+            {
+              "if": {
+                "properties": {
+                  "speech": {
+                    "const": "quotes_only"
+                  }
+                },
+                "required": [
+                  "speech"
+                ]
+              },
+              "then": {
+                "required": [
+                  "quote_facts"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "tier": {
+                    "const": "extra"
+                  }
+                },
+                "required": [
+                  "tier"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "speech": {
+                    "const": "none"
+                  },
+                  "lines": {
+                    "const": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "voice": {
+          "type": "object",
+          "required": [
+            "brief",
+            "status"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "brief": {
+              "$ref": "common.schema.json#/$defs/text"
+            },
+            "elevenlabs_search": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "sample": {
+              "$ref": "common.schema.json#/$defs/relPath"
+            },
+            "sample_text": {
+              "type": "string"
+            },
+            "tone_clips": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "common.schema.json#/$defs/relPath"
+              }
+            },
+            "fallback": {
+              "type": "string"
+            },
+            "licence_ref": {
+              "$ref": "common.schema.json#/$defs/licenceRef"
+            },
+            "status": {
+              "$ref": "#/$defs/voiceStatus"
+            }
+          },
+          "if": {
+            "properties": {
+              "status": {
+                "const": "locked"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sample",
+              "licence_ref",
+              "fallback"
+            ]
+          }
+        },
+        "look": {
+          "type": "object",
+          "required": [
+            "style",
+            "status"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "style": {
+              "$ref": "common.schema.json#/$defs/text"
+            },
+            "build": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "outfit": {
+              "type": "string"
+            },
+            "sheet": {
+              "$ref": "common.schema.json#/$defs/relPath"
+            },
+            "component": {
+              "$ref": "common.schema.json#/$defs/relPath"
+            },
+            "poses": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "idle",
+                  "point",
+                  "shrug",
+                  "hips",
+                  "think"
+                ]
+              },
+              "uniqueItems": true,
+              "description": "poses drawn on the model sheet (bible §6); CA4 needs ≥ 4 for key and tertiary characters"
+            },
+            "mouths": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "smile",
+                  "grin",
+                  "o",
+                  "flat",
+                  "frown",
+                  "talk"
+                ]
+              },
+              "uniqueItems": true,
+              "description": "mouth shapes on the sheet; CA4 needs ≥ 3"
+            },
+            "head": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "head shape (D-50): w, h scale; square 2 = ellipse; taper > 0 widens the top",
+              "properties": {
+                "w": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "h": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "square": {
+                  "type": "number",
+                  "minimum": 1.5,
+                  "maximum": 4
+                },
+                "taper": {
+                  "type": "number",
+                  "minimum": -0.3,
+                  "maximum": 0.3
+                }
+              }
+            },
+            "brows": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "neutral",
+                  "raised",
+                  "worried",
+                  "angry",
+                  "skeptic"
+                ]
+              },
+              "uniqueItems": true
+            },
+            "status": {
+              "$ref": "#/$defs/status"
+            }
+          },
+          "if": {
+            "properties": {
+              "status": {
+                "const": "locked"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sheet"
+            ]
+          }
+        },
+        "base_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "v3: id in system/remotion/src/characters/characters.json (null for extras drawn with extra(seed) or silhouettes)"
+        },
+        "status": {
+          "enum": [
+            "base",
+            "described",
+            "franco_ok",
+            "extra",
+            "silhouette"
+          ],
+          "description": "v3: base = reused as is; described = new, waiting for Franco's OK (not drawn); franco_ok = added to characters.json"
+        },
+        "description": {
+          "$ref": "common.schema.json#/$defs/text",
+          "description": "v3: 2-3 line look description (characters card)"
+        },
+        "scenes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "v3: synopsis parts where the character appears (A..I, Z)"
+        },
+        "voice_group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "v3: shared voice id (few voices, D-94); null = silent"
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "system": {
+        "const": "v3"
+      }
+    },
+    "required": [
+      "system"
+    ]
+  },
+  "else": {
+    "properties": {
+      "characters": {
+        "items": {
+          "properties": {
+            "story": {
+              "if": {
+                "properties": {
+                  "real_person": {
+                    "const": true
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "speech"
+                ],
+                "properties": {
+                  "speech": {
+                    "enum": [
+                      "none",
+                      "quotes_only"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
   }
 }

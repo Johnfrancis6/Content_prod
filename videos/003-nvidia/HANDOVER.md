@@ -1,21 +1,22 @@
-# 003-nvidia · handover (block A done → block B session 1), 2026-12-16
+# 003-nvidia · handover (block B session 1 → V2), 2026-12-16
 
-## Done (block A, session 1)
-- Research: `01_research/facts.json` v2 (71 facts, 31 sources, calcs F069–F071, R6 clean); independent fact-check applied (N0001–N0018 closed); `story_fr.html` + `summary_fr.md` in Git and on Drive. E1/E2 pass (`evals.json`).
-- **V1 approved 2026-12-16, score 4** (`validations.json`). **Franco's angle: "Jensen is Back"** (N0019, franco_pick). He refused "Onze jours". Hook = the acclaimed return, then rewind (his scene A).
-- Franco already wrote handwritten scenes (6 pages, Drive `videos/003-nvidia/02_story/franco_scenes/`, `media.json`). Review with errors and a completed A–I outline: `02_story/scenes_franco_revue_fr.md`. Franco has not answered the review yet.
-- Competitor analysis (Big Bet, @BigBetDocs): `research_notes/concurrence/bigbet_2026-12-16_fr.md`.
+## Done (block B, session 1)
+- `01_research/facts.json` **v3**: history facts copied from 001 as F072–F079 (sources SRC32–SRC37). Independent quick check (subagent, `01_research/factcheck_B1.md`): 6 confirmed, F072 and F078 corrected (Huang led Nvidia "apart from eleven days"; Kentucky story is "according to a 2012 NPR report").
+- `02_story/synopsis_fr.md`: one synopsis on "Jensen is Back", built from Franco's scenes A–H plus the review's fixes, new part I "L'addition", ending question; 17–19 min. E1 pass (59 ids cited, contested ones attributed; `evals.json`).
+- `03_cast/cast.json` (system v3, base 1.1): 15 entries. New, `described` (not drawn): Jensen Huang, Colette Kress, Harvey Jones, Trump (silent: posts and quote cards), Malachowsky, Priem (silent), Tim Cook (post avatar). Silhouettes: Alice Huang, Kimberly Powell (NYT page only), Palmer Luckey. Reused: Elon Musk, extras, the base `journalist` as "the press". **Voices: narrator + 3** (V-JENSEN, reusing 001's CH05 sample if Franco agrees; V-F1 Kress; V-M2 shared by all secondary men).
+- `02_story/scenes_template_fr.md`: one frame per part, pre-filled with Franco's scene text (✎) and the proposed fixes (→).
+- System: `cast.schema.json` accepts v3 casts (`system: "v3"`, base_id, status, description, scenes, voice_group; real people may speak, D-90). CA5 skips v3 casts. `wd-ci` green.
+- `state.json`: `V2_pending`.
 
-## Next step: block B (`docs/v3/blocks/B.md`)
-1. `synopsis_fr.md` on the angle "Jensen is Back", **built from Franco's scenes** (`scenes_franco_revue_fr.md` §3: his structure A–H, fixes, new part I "L'addition" and conclusion). One synopsis (the angle is chosen). Every turn cites fact ids; history facts from `videos/001-nvidia/01_research/facts.json` (001-F002, F006, F009, F017, F064, F066–F068) must be copied into 003 `facts.json` with a quick independent check (overview rule 2a).
-2. `cast.json` from the channel base (`docs/v3/channel/characters.md`): Jensen Huang, Colette Kress, Harvey Jones, Trump, Alice Huang (silhouette, allegation framing), narrator; few voices (D-94).
-3. `scenes_template_fr.md`: since Franco already wrote scenes, pre-fill each frame with his scene text, marked as his.
-4. Ask V2 in French: synopsis + cast, verdict, score, sentence, minutes.
+## Next step
+Franco's V2 verdict (synopsis + cast: verdict, score 1–5, sentence, minutes) → record in `validations.json`; on OK, add the approved new characters to `characters.json` (`franco_ok`), draw them, render the sheets (`docs/v3/channel/characters.md` steps 4–5). Then Franco fills `scenes_template_fr.md` → state `scenes_pending` → block C once his scenes are final.
 
 ## Open questions for Franco
-- What "Jensen is Back" means against angle 1 (founder value) — ask in one line if the synopsis is unclear.
-- His answer on the scene review (accept the fixes? keep part I?).
-- Sources still missing: restaurant photo Singapore 2023, Kress all-hands Nov 18 (Wikipedia only); Crayon Capital transcript (YouTube blocked here).
+- The 6 fixes to his scenes (synopsis, last section): accept?
+- Keep part I "L'addition"?
+- Restaurant Jensen–Alice Huang 2023: still Wikipedia-only; show it as an imagined scene, or drop it?
+- Name Kimberly Powell, or only "a vice president"?
+- Reuse 001's Jensen voice?
 
 ## Next session prompt
-« Tu es la session bloc B (session 1) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/B.md, docs/v3/channel/characters.md et videos/003-nvidia/HANDOVER.md. V1 est validée (angle « Jensen is Back »). Parle à Franco en français. »
+« Tu es la session bloc B (suite, après V2) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/B.md, docs/v3/channel/characters.md et videos/003-nvidia/HANDOVER.md. Enregistre le verdict V2 de Franco, puis dessine les personnages approuvés. Parle à Franco en français. »

@@ -1,0 +1,442 @@
+{
+ "video": "003-nvidia",
+ "system": "v3",
+ "base_version": "1.1",
+ "base_commit": "cec4831",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, precise, dry humour",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "Z"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "Jensen Huang",
+   "base_id": "jensen-huang",
+   "status": "described",
+   "story": {
+    "archetype": "the founder who cannot be replaced",
+    "temperament": "warm, intense, showman; contrite in F",
+    "real_person": true,
+    "tier": "key",
+    "speech": "free",
+    "identified_by": "name card + leather jacket and glasses (D-50)"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "H",
+    "I",
+    "Z"
+   ],
+   "voice_group": "V-JENSEN",
+   "voice": {
+    "brief": "Jensen Huang: man, 60s, light Taiwanese-American accent, warm, energetic, a little hoarse; reuse 001's CH05 sample if Franco agrees",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Jensen Huang (2026): light skin, round-wide head, swept-back salt-and-pepper hair (grey dominant), square dark glasses, black leather jacket over a black tee, black trousers. Default expression happy, no prop. Era variants: 1993 (black hair, no grey, plain shirt) and child at the Kentucky school (small, black hair, school shirt). No logo."
+  },
+  {
+   "id": "CH02",
+   "label": "Colette Kress",
+   "base_id": "colette-kress",
+   "status": "described",
+   "story": {
+    "archetype": "the steady hand",
+    "temperament": "composed, factual, no drama",
+    "real_person": true,
+    "tier": "key",
+    "speech": "free",
+    "identified_by": "name card + 'interim CEO' lower third"
+   },
+   "scenes": [
+    "G",
+    "I"
+   ],
+   "voice_group": "V-F1",
+   "voice": {
+    "brief": "woman, 50s, General American, calm, precise, CFO tone (Kress)",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Colette Kress: light skin, round head, shoulder-length light-brown/blonde bob, dark navy blazer over a light blouse, small earrings. Default expression neutral, prop: paper (results sheet). Traits to confirm on a public photo before drawing."
+  },
+  {
+   "id": "CH03",
+   "label": "Harvey Jones",
+   "base_id": "harvey-jones",
+   "status": "described",
+   "story": {
+    "archetype": "the board chair",
+    "temperament": "grave, careful",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "free",
+    "identified_by": "name card 'Chair of the board'"
+   },
+   "scenes": [
+    "G",
+    "H"
+   ],
+   "voice_group": "V-M2",
+   "voice": {
+    "brief": "man, 50s-60s, General American, low and dry; every secondary male line (Harvey Jones, Malachowsky, the regulator, the senator); never two V-M2 characters in one scene",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Harvey C. Jones: older man, light skin, long head, short white hair, dark grey suit, white shirt, no tie. Default expression worried, prop: paper; gavel in H. Traits to confirm on a public photo before drawing."
+  },
+  {
+   "id": "CH04",
+   "label": "Donald Trump",
+   "base_id": "donald-trump",
+   "status": "described",
+   "story": {
+    "archetype": "the outside power",
+    "temperament": "confident, theatrical",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "name card + phone/post on screen"
+   },
+   "scenes": [
+    "F",
+    "H"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Donald Trump: light skin, wide head, blond hair swept back and to the side, navy suit, white shirt, long red tie. Default expression smug, prop: phone. No caricature. Silent: his words appear as posts and quote cards read by the narrator."
+  },
+  {
+   "id": "CH05",
+   "label": "Alice Huang",
+   "base_id": "alice-huang",
+   "status": "silhouette",
+   "story": {
+    "archetype": "the woman at the centre of the allegations",
+    "temperament": "unknown (we never show her face)",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "name card 'Alice Huang, former Megaspeed executive (no relation)'"
+   },
+   "scenes": [
+    "A",
+    "E"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Silhouette only, blurred, no face, no recognisable trait (allegation, F010-F012). On the red-string board always with a question mark."
+  },
+  {
+   "id": "CH06",
+   "label": "Kimberly Powell",
+   "base_id": "kimberly-powell",
+   "status": "silhouette",
+   "story": {
+    "archetype": "the second revelation",
+    "temperament": "n/a",
+    "real_person": true,
+    "tier": "extra",
+    "speech": "none",
+    "identified_by": "NYT page only",
+    "lines": 0
+   },
+   "scenes": [
+    "F"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Not shown: the 11 Nov revelation is a NYT page with her title highlighted (F015). Name said once by the narrator, or not at all (Franco decides)."
+  },
+  {
+   "id": "CH07",
+   "label": "Chris Malachowsky",
+   "base_id": "chris-malachowsky",
+   "status": "described",
+   "story": {
+    "archetype": "co-founder at Denny's",
+    "temperament": "practical",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "free",
+    "identified_by": "name card"
+   },
+   "scenes": [
+    "B"
+   ],
+   "voice_group": "V-M2",
+   "voice": {
+    "brief": "man, 50s-60s, General American, low and dry; every secondary male line (Harvey Jones, Malachowsky, the regulator, the senator); never two V-M2 characters in one scene",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "1993: light skin, round head, short brown hair, navy shirt-jacket, coffee mug. Generic resemblance only, name card does the work."
+  },
+  {
+   "id": "CH08",
+   "label": "Curtis Priem",
+   "base_id": "curtis-priem",
+   "status": "described",
+   "story": {
+    "archetype": "co-founder at Denny's",
+    "temperament": "quiet, nods",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "identified_by": "name card"
+   },
+   "scenes": [
+    "B"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "1993: light skin, long head, light-brown hair, glasses, olive jacket, notepad. Silent (reacts). Generic resemblance only, name card."
+  },
+  {
+   "id": "CH09",
+   "label": "Elon Musk",
+   "base_id": "elon-musk",
+   "status": "base",
+   "story": {
+    "archetype": "one of the giants",
+    "temperament": "n/a",
+    "real_person": true,
+    "tier": "extra",
+    "speech": "none",
+    "identified_by": "silhouette + name",
+    "lines": 0
+   },
+   "scenes": [
+    "A",
+    "H"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH10",
+   "label": "Palmer Luckey",
+   "base_id": "palmer-luckey",
+   "status": "silhouette",
+   "story": {
+    "archetype": "one of the giants",
+    "temperament": "n/a",
+    "real_person": true,
+    "tier": "extra",
+    "speech": "none",
+    "identified_by": "silhouette + name",
+    "lines": 0
+   },
+   "scenes": [
+    "H"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Silhouette: goatee, hair parted, loud patterned short-sleeve shirt; name under it."
+  },
+  {
+   "id": "CH11",
+   "label": "Tim Cook (post thumbnail)",
+   "base_id": "tim-cook",
+   "status": "described",
+   "story": {
+    "archetype": "the name in Trump's post",
+    "temperament": "n/a",
+    "real_person": true,
+    "tier": "extra",
+    "speech": "none",
+    "identified_by": "avatar in the post",
+    "lines": 0
+   },
+   "scenes": [
+    "F"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Small round avatar in the post: light skin, short grey hair, rimless glasses, dark shirt. Optional: text-only post if Franco prefers."
+  },
+  {
+   "id": "CH12",
+   "label": "the Chinese regulator (2020)",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the official who sets conditions",
+    "temperament": "polite, firm",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free",
+    "identified_by": "no name"
+   },
+   "scenes": [
+    "D"
+   ],
+   "voice_group": "V-M2",
+   "voice": {
+    "brief": "man, 50s-60s, General American, low and dry; every secondary male line (Harvey Jones, Malachowsky, the regulator, the senator); never two V-M2 characters in one scene",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Fictional, unnamed: reuse base 'ceo' build with dark grey suit, black hair; no flag, no caricature."
+  },
+  {
+   "id": "CH13",
+   "label": "the senator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the questioner",
+    "temperament": "stern",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free",
+    "identified_by": "no name"
+   },
+   "scenes": [
+    "I"
+   ],
+   "voice_group": "V-M2",
+   "voice": {
+    "brief": "man, 50s-60s, General American, low and dry; every secondary male line (Harvey Jones, Malachowsky, the regulator, the senator); never two V-M2 characters in one scene",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Unnamed senator at the bench (hearing of 3 Dec): base 'investor' build in a dark suit."
+  },
+  {
+   "id": "CH14",
+   "label": "employees, analysts, board members, press, schoolboys",
+   "base_id": null,
+   "status": "extra",
+   "story": {
+    "archetype": "the crowd",
+    "temperament": "n/a",
+    "real_person": false,
+    "tier": "extra",
+    "speech": "none",
+    "lines": 0
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "extra(seed); the base 'journalist' stands for 'the press' (no real reporter)."
+  }
+ ]
+}
