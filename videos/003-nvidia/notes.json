@@ -283,5 +283,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "Jensen is Back"
+ },
+ {
+  "id": "N0020",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "02_story/synopsis_fr.md",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-16 (chat, after the block B pack): 'envoie le script à une nouvelle session pour qu'il apporte plus de style à l'histoire, plus de caractère ludique et une narration naturelle et agréable'. Moves on to block C with his handwritten scenes (scenes_template_fr.md) as the base. No V2 score/sentence/minutes given; the 5 V2 questions (6 fixes, part I, restaurant 2023, naming Kimberly Powell, Jensen's 001 voice) are still open.",
+  "status": "closed",
+  "resolution": "Block C session 1 opened; it applies the factual fixes by default (facts rule), lists every change in script_changes_fr.md, asks Franco the open questions and his V2 score.",
+  "evidence": "chat 2026-12-16",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "plus de style, ludique, narration naturelle et agréable"
  }
 ]

@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "V2_pending",
+ "stage": "block_C_ready",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-16T18:30:00Z"
+ "updated": "2026-12-16T19:00:00Z"
 }

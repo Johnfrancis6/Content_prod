@@ -9,6 +9,8 @@
 - `state.json`: `V2_pending`.
 
 ## Next step
+**Update 2026-12-16 (N0020)**: Franco asked to send the story to a new session to write the script with more style, playfulness and a natural, pleasant narration. Block C session 1 opened (`003-nvidia · C 1`); V2 score and the open questions go to that session.
+
 Franco's V2 verdict (synopsis + cast: verdict, score 1–5, sentence, minutes) → record in `validations.json`; on OK, add the approved new characters to `characters.json` (`franco_ok`), draw them, render the sheets (`docs/v3/channel/characters.md` steps 4–5). Then Franco fills `scenes_template_fr.md` → state `scenes_pending` → block C once his scenes are final.
 
 ## Open questions for Franco
