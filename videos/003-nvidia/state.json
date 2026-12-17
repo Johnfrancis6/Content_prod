@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "block_C_script_review",
+ "stage": "block_C_voice_ready",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: V2 score + script ideas (L/R) + open questions (script_changes_fr.md)",
+ "waiting_for": "franco: V2 score (1-5, sentence, minutes); narrator tone references + Kress and V-M2 voices for session 2",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-16T22:00:00Z"
+ "updated": "2026-12-17T09:00:00Z"
 }

@@ -853,5 +853,20 @@
   "reason": null,
   "closed_by": null,
   "franco": null
+ },
+ {
+  "id": "N0058",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "02_story/script.md v2",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-17 (chat, after the script v2 pack): 'Garder les défauts'. Script v2 accepted with every default: playful ideas L01-L49 and lines R01-R22 as in v2 (crossed-out ones stay cut); part B kept as it is (Braintrust cut refused); restaurant = imagined scene, no date or place; Kimberly Powell not named; Jensen's voice = 001's CH05 sample (cast default). V2 score, sentence and minutes still not given.",
+  "status": "closed",
+  "resolution": "Script v2 is the base for block C session 2 (voice); no script change needed.",
+  "evidence": "chat 2026-12-17",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "Garder les défauts"
  }
 ]

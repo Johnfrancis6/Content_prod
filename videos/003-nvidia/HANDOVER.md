@@ -9,7 +9,14 @@
 - System: `wd-validate convert` now lets real people speak freely in v3 casts (`system: "v3"`, `speech: free`, D-90/D-91) and ignores `(Lnn)` idea tags in the S1 figure check; test added (`test_convert.py`), `wd-ci` green (100 tests).
 - Commits: b919bd7, dac322a, bbf0f9e, 12df96a (branch `claude/zealous-hopper-deag6z`).
 
-## Waiting for Franco (asked 2026-12-16)
+## Franco's answer (2026-12-17, N0058)
+"Garder les défauts": script v2 accepted as is; ideas L/R as in v2; part B kept; restaurant imagined; Kimberly Powell not named; Jensen voice = 001's CH05 sample.
+
+## Still waiting for Franco
+- V2 score (1–5, sentence, minutes).
+- Narrator tone references (`channel/narrator/`, one clip per tone) and the voices for Kress (V-F1) and V-M2.
+
+## Asked on 2026-12-16 (answered above except 1 and 7)
 1. V2 verdict (never given; N0020): score 1–5, one sentence, minutes → `validations.json`.
 2. Accept/refuse ideas L01–L49 and lines R01–R22 (silence = kept).
 3. Cut part B further (Braintrust) or keep?
@@ -19,7 +26,7 @@
 7. For session 2 (voice): Franco's narrator tone references (`channel/narrator/`, one clip per tone) and the voices of Kress and V-M2.
 
 ## Next step
-Apply Franco's answers to the script (script v3 if anything changes; quick fact-check of changed lines only). Then block C session 2 (voice, `docs/v3/blocks/C.md` step 2). Characters still to draw for D (B's post-V2 step, `docs/v3/channel/characters.md` steps 4–5).
+Block C session 2 (voice, `docs/v3/blocks/C.md` step 2). Characters still to draw for D (B's post-V2 step, `docs/v3/channel/characters.md` steps 4–5).
 
 ## Next session prompt
-« Tu es la session bloc C, session 2 (voix) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/C.md, docs/v3/channel/sound.md et videos/003-nvidia/HANDOVER.md. Applique d'abord les réponses de Franco au script (02_story/script_changes_fr.md), puis génère la voix ligne par ligne avec ses références de ton. Parle à Franco en français. »
+« Tu es la session bloc C, session 2 (voix) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/C.md, docs/v3/channel/sound.md et videos/003-nvidia/HANDOVER.md. Le script v2 est accepté tel quel (N0058) ; génère la voix ligne par ligne avec ses références de ton. Parle à Franco en français. »
