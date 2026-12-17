@@ -59,6 +59,38 @@ Chaque réplique du script porte un ton, et sa voix est générée à partir de 
 - **Prompt (plan B)** : *A man in his sixties with a light Southern American accent, deep and slightly gravelly voice, slow and dry delivery, calm authority, studio quality.*
 - **Texte d'essai** : *We've known each other a long time, Jensen. Then say it for me. The board does not intend to bring Jensen back. Mr. Huang, did you have an affair with a senior employee?*
 
+## Avec Eleven v4 (le modèle que tu utilises) — recherche du 17 décembre 2026
+*Source : la documentation et le blog d'ElevenLabs (lus le 17 décembre 2026, non testés ici).*
+- **Réglages** : seulement **Stability** et **Similarity** (et Clone Strength pour un clone professionnel).
+  - Stability plus basse = un jeu plus varié et plus expressif : c'est le levier pour un narrateur « un peu plus dynamique ».
+  - Stability plus haute = un jeu plus régulier d'une prise à l'autre.
+  - Il n'y a pas de curseur Style, et pas de SSML. La documentation se contredit sur la vitesse ; règle-la à l'oreille, entre 0,7 et 1,2 si le curseur est là.
+- **Le ton passe par des balises** entre crochets, placées juste avant la phrase.
+  - Exemples officiels : `[curious]`, `[excited]`, `[sarcastic]`, `[whispers]`, `[sighs]`, ou des descriptions comme `[Low, steady voice, restrained urgency]`.
+  - Une émotion par phrase. Si une réplique ne sonne pas, change la balise plutôt que le texte.
+- **Les pauses** viennent de la ponctuation (pas de balise `<break>` en v4) :
+  - les points de suspension « … » ajoutent une pause et du poids ;
+  - les MAJUSCULES appuient un mot ;
+  - le tiret coupe la phrase.
+- **v4 marche mieux sur des paragraphes** que sur des phrases isolées : il porte le ton d'une phrase à l'autre. Limite : 10 000 caractères par génération dans l'application.
+- **Voix** : on peut prendre une voix de la bibliothèque, la créer avec Voice Design v4, ou faire un clone. Pour un clone instantané, il faut 1 à 2 minutes d'audio propre, dans **un seul style de parole**.
+
+### Conséquence pour notre méthode (à décider)
+Avec v4, **les 6 extraits par ton deviennent inutiles** si tu génères toi-même la narration dans ElevenLabs. Les balises font le travail des extraits.
+
+J'ai préparé **`04_audio/v4_texte_balise_fr.md`** : tout le script, section par section. Chaque réplique y porte sa balise, tirée de son ton :
+
+| Ton du script | Balise v4 |
+|---|---|
+| calm | `[warm, curious narration]` |
+| tension | `[low, steady voice, restrained urgency]` |
+| irony | `[dry, wry]` |
+| reveal | `[slow, emphatic]` |
+| question | `[curious]` |
+| hook | `[intrigued, lively]` |
+
+Chaque section du narrateur fait moins de 2 700 caractères, donc une génération par section suffit. Les répliques des personnages sont listées à part, à générer avec leur voix. Ensuite, je découpe les fichiers réplique par réplique grâce à la transcription (Whisper), je vérifie le texte (E6) et je te dis lesquelles régénérer.
+
 ## Ce qu'il me faut de toi
 - Pour chaque voix, un échantillon d'environ 20 s (le texte d'essai lu par la voix choisie).
 - Pour le narrateur, en plus, les 6 extraits par ton.
