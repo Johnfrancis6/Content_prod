@@ -7,9 +7,10 @@ into one WAV per line, at Whisper's word times.
 
 Each file is decoded by ffmpeg (float32 16 kHz mono; faster-whisper with av 15 fails on a path, 2026-12-17),
 transcribed with word timestamps, and the words are aligned to the speaker's script lines (difflib on canonical
-words). A line runs from its first matched word − 0.08 s to its last matched word + 0.20 s, never into the next
+words). A line runs from its first word − 0.08 s to its last word + 0.20 s, each edge first moved to the nearest silence
+(10 ms RMS under −50 dBFS: Whisper's word times can be late), never into the next
 line's first word (cut at the middle of the gap when the gap is shorter). The cut is taken from the original file
-(48 kHz mono 16-bit), with 10 ms fades. Writes OUT/<line>.wav and OUT/cuts.json (times, words heard, matched share).
+(48 kHz mono 16-bit), with 10 ms fades. Writes OUT/<line>.wav, OUT/cuts.json and OUT/takes.json (qwen_takes.py layout, for final_voice.py) (times, words heard, matched share).
 Needs ffmpeg, faster-whisper (LIC-WSP-0001).
 """
 import argparse, difflib, json, re, subprocess, sys
@@ -34,6 +35,33 @@ def decode16k(path):
     return np.frombuffer(raw, dtype=np.float32)
 
 
+SIL_DB, HOP = -50.0, 0.01
+
+
+def envelope(pcm):
+    """10 ms RMS in dBFS."""
+    import numpy as np
+    n = int(16000 * HOP)
+    k = len(pcm) // n
+    fr = pcm[:k * n].reshape(k, n)
+    return 20 * np.log10(np.sqrt((fr ** 2).mean(axis=1)) + 1e-9)
+
+
+def silent_before(env, t, floor):
+    """Start of the sound that holds time t: walk back while louder than SIL_DB, never before floor."""
+    i = int(t / HOP)
+    while i > 0 and (i - 1) * HOP > floor and env[i - 1] > SIL_DB:
+        i -= 1
+    return i * HOP
+
+
+def silent_after(env, t, ceil):
+    i = int(t / HOP)
+    while i < len(env) and (i + 1) * HOP < ceil and env[i] > SIL_DB:
+        i += 1
+    return i * HOP
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--script", required=True)
@@ -41,6 +69,7 @@ def main():
     ap.add_argument("--src", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--model", default="small.en")
+    ap.add_argument("--lexicon", default="channel/lexicon.tsv")
     a = ap.parse_args()
     from faster_whisper import WhisperModel
     model = WhisperModel(a.model, device="cpu", compute_type="int8")
@@ -51,7 +80,10 @@ def main():
         spk, fname = m.split("=", 1)
         src = Path(a.src) / fname
         mine = [l for l in lines if l["speaker"] == spk]
-        segs, _ = model.transcribe(decode16k(src), language="en", beam_size=5, word_timestamps=True)
+        pcm = decode16k(src)
+        total = len(pcm) / 16000
+        env = envelope(pcm)
+        segs, _ = model.transcribe(pcm, language="en", beam_size=5, word_timestamps=True)
         heard = [w for s in segs for w in s.words]
         hw = [(words(w.word) or [""])[0] for w in heard]
         exp, owner = [], []
@@ -81,13 +113,13 @@ def main():
             if spans[i] is None:
                 report["lines"].append({"id": l["id"], "speaker": spk, "status": "not_found"}); continue
             w0, w1 = spans[i]
-            start = heard[w0].start - PRE
-            end = heard[w1].end + POST
             prev_end = heard[w0 - 1].end if w0 > 0 else 0.0
-            nxt = heard[w1 + 1].start if w1 + 1 < len(heard) else None
-            start = max(start, (prev_end + heard[w0].start) / 2, 0.0)
-            if nxt is not None:
-                end = min(end, (heard[w1].end + nxt) / 2)
+            nxt = heard[w1 + 1].start if w1 + 1 < len(heard) else total
+            # Whisper's word times can be 0.4 s late (003 'Revenue', 2026-12-17): snap to the real silence
+            s0 = silent_before(env, heard[w0].start, prev_end)
+            e0 = silent_after(env, heard[w1].end, nxt)
+            start = max(s0 - PRE, (prev_end + s0) / 2 if w0 > 0 else 0.0, 0.0)
+            end = min(e0 + POST, (e0 + nxt) / 2 if w1 + 1 < len(heard) else total)
             f = out / f"{l['id']}.wav"
             dur = end - start
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-t", f"{dur:.3f}", "-i", str(src),
@@ -102,6 +134,16 @@ def main():
             print(report["lines"][-1], flush=True)
     order = {l["id"]: k for k, l in enumerate(lines)}
     report["lines"].sort(key=lambda r: order[r["id"]])
+    # takes.json in the qwen_takes.py layout, so final_voice.py check/assemble take these lines as candidates
+    from qwen_takes import lexicon
+    from spoken import spoken
+    lex = lexicon(a.lexicon)
+    takes = [{"line": r["id"], "speaker": r["speaker"], "ref": r["src"], "text": r["text"], "said": spoken(r["text"], lex),
+              "file": r["file"], "audio_s": r["duration_s"], "compute_s": 0, "seed": 0}
+             for r in report["lines"] if r["status"] == "cut"]
+    (out / "takes.json").write_text(json.dumps({"model": "recorded by Franco (ElevenLabs Eleven v4), cut by cut_lines.py",
+                                                "mode": "recorded", "voices": {}, "seed": 0, "load_s": 0, "takes": takes},
+                                               indent=1, ensure_ascii=False), encoding="utf-8")
     (out / "cuts.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
 
 

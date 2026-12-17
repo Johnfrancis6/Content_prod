@@ -156,7 +156,13 @@ def check(a):
             segs, _ = wm.transcribe(y, beam_size=5, language="en")
             heard = " ".join(s.text.strip() for s in segs)
             spk = t["speaker"]
-            if spk not in sample_f0:
+            if t.get("ref"):
+                # v3 (003): each take names its reference (the narrator's tone clip, or Franco's recorded file);
+                # the pitch is measured against that clip
+                spk = t["ref"]
+                if spk not in sample_f0:
+                    sample_f0[spk] = median_f0(pcm16k(Path(a.samples) / spk))
+            elif spk not in sample_f0:
                 # always against the licensed sample, even when a part of it was the reference (pitch tests);
                 # a speaker may reuse another character's sample (002 CH22 on CH41's voice, N0178)
                 ref = meta.get("voices", {}).get(spk, {}).get("ref", "")
@@ -188,7 +194,8 @@ def candidates(cands, lex, lines):
             c = {**c, "wer": wer(t["said"], c["heard"]), "end_db": end_db(d / t["file"])}  # rescored with today's canonical words
             for lid in by_said.get((t["speaker"], t["said"]), []):
                 out.setdefault(lid, []).append({**t, **c, "dir": str(d), "seed": t.get("seed", meta.get("seed", 1234)),
-                                                "ref": meta["voices"][t["speaker"]]["ref"]})
+                                                "ref": t.get("ref") or meta["voices"][t["speaker"]]["ref"],
+                                                "source": meta["model"]})
     return out
 
 
@@ -255,7 +262,7 @@ def assemble(a):
             print(l["id"], "placeholder", hold[l["id"]], "s", flush=True)
             continue
         tk = best(cands[l["id"]])
-        first = [t for t in cands[l["id"]] if t["seed"] == first_seed]
+        first = [t for t in cands[l["id"]] if t["seed"] in (first_seed, 0)]  # seed 0: recorded by Franco
         retake = not (first and first[0]["wer"] <= VO1_MAX)  # VO3: the first take (first seed) did not pass VO1
         trimmed, level = work / f"{l['id']}_t.wav", out / "lines" / f"{l['id']}.wav"
         trim(Path(tk["dir"]) / tk["file"], trimmed)
@@ -264,7 +271,7 @@ def assemble(a):
         ff("-i", trimmed, "-af", f"volume={TARGET - i:.2f}dB,afade=t=out:st={max(d0 - 0.02, 0):.3f}:d=0.02", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", level)
         kws = [{"text": k, "t_line": keyword_time(wm, level, k)} for k in l.get("keywords", [])]
         by_line[l["id"]] = {"id": l["id"], "speaker": l["speaker"], "tone": l.get("tone"), "text": l["text"], "spoken": tk["said"],
-                            "ref_clip": tk["ref"], "file": f"audio/lines/{l['id']}.wav", "take": cands[l["id"]].index(tk) + 1,
+                            "ref_clip": tk["ref"], "source": tk["source"], "file": f"audio/lines/{l['id']}.wav", "take": cands[l["id"]].index(tk) + 1,
                             "take_file": f"{Path(tk['dir']).name}/{tk['file']}", "seed": tk["seed"],
                             "candidates": [{"seed": t["seed"], "wer": t["wer"], "f0_ratio": t["f0_ratio"]} for t in cands[l["id"]]],
                             "duration_s": round(dur(level), 3), "words_per_s": tk["words_per_s"], "heard": tk["heard"], "wer": tk["wer"], "f0_ratio": tk["f0_ratio"],
@@ -333,7 +340,7 @@ def assemble(a):
     today = dt.date.today().isoformat()
     (video / "04_audio" / "lines.json").write_text(json.dumps(
         {"video": script["video"], "script_version": script["version"], "date": today, "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-         "mode": "ICL voice clone with ref_text", "vo1_max_wer": VO1_MAX, "first_seed": first_seed,
+         "mode": "ICL voice clone with ref_text (per line: source, ref_clip)", "vo1_max_wer": VO1_MAX, "first_seed": first_seed,
          **({"throughput": throughput(a.generated)} if a.generated else {}), "lines": ld},
         indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     words = sum(l["words"] for l in lines)
