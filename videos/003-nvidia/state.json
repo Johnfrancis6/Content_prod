@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "block_C_voice_ready",
+ "stage": "block_C_voice",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: narrator tone references + Kress (V-F1) and V-M2 voices for block C session 2",
+ "waiting_for": "franco: redo L02.02.03 (had/have) + voice licences",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-17T10:00:00Z"
+ "updated": "2026-12-17T21:40:00Z"
 }

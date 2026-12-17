@@ -1,33 +1,23 @@
-# 003-nvidia · handover (block C session 1 → session 2), 2026-12-16
+# 003-nvidia · handover (block C session 1 → session 2: voice), 2026-12-17
 
-## Done (block C, session 1: script)
-- `02_story/script.md` **v2** (English, 2,527 words, dialogue 11 %, ≈ 963 s by `wd-validate convert` at 160 wpm, i.e. ≈ 16 min of voice + silences, ≈ 17 min with animatic holds). Built on Franco's scenes A–Fin + review fixes + part I. Narrator: curious storyteller, dry humour; playful ideas tagged (L01–L49) for Franco to accept or refuse.
-- `02_story/script_changes_fr.md`: changes per part, 13 fact fixes, idea table L01–L49 and lines R01–R22 (cut ones crossed out), open questions.
-- Reviews as subagents: `factcheck_C1.md` (1 blocking, 9 major, 30 minor: all handled in v2) and `braintrust_C1.md` (25 notes: 24 applied, 1 refused = cut part B to 60–90 s, because it is Franco's scene: put to him). Notes N0021–N0045 (Braintrust) and N0046–N0056 (fact-check) in `notes.json`; N0057 open minor for A1 (F027 quote says 16 %, claim 14 %; the script relies on F026 prices).
-- `facts.json` v4: F080 (Oct 2022 US export controls, SRC38 BIS, URL fixed), confirmed by the fact-check.
-- `evals.json`: R1 (E1) 1.0, K1 (E2) 0 open blocking/major, S1 (E4) 963 s estimate.
-- System: `wd-validate convert` now lets real people speak freely in v3 casts (`system: "v3"`, `speech: free`, D-90/D-91) and ignores `(Lnn)` idea tags in the S1 figure check; test added (`test_convert.py`), `wd-ci` green (100 tests).
-- Commits: b919bd7, dac322a, bbf0f9e, 12df96a (branch `claude/zealous-hopper-deag6z`).
+## Done (block C, session 1)
+- `02_story/script.md` **v2** (2,527 words, ≈ 963 s by `wd-validate convert`), accepted by Franco with every default (N0058). Fact-check C1 and Braintrust C1 handled (N0021–N0056); N0057 open minor for A1 (F027 quote 16 % vs claim 14 %).
+- **V2 recorded**: approved, score 4, "bon script", 20 min (`validations.json`).
+- **Voices** (D-96: new, slightly more dynamic narrator; brief `04_audio/voix_a_chercher_fr.md`; Eleven v4 research and tagged text `04_audio/v4_texte_balise_fr.md`). Franco made them in **ElevenLabs Eleven v4** and filed them on Drive `videos/003-nvidia/04_audio/voix_franco/` (in `media.json`):
+  - narrator: **6 tone clips** (calm, tension, irony, reveal, question, hook; 9–16 s), copied to Drive `channel/narrator/NARRATOR_<tone>.mp3` and registered in `channel/narrator/narrator.json` (`tone_clips` with exact `ref_text`);
+  - characters: one file per voice with all 34 lines (Jensen 18, Kress 3, Harvey Jones 6, Malachowsky 2, regulator 2, senator 3).
+- Whisper check (`04_audio/controle_voix_franco_fr.md`, small.en + medium.en, 2026-12-17): all lines right except **L02.02.03** (Jensen says "have", the F079 quote is "had"): asked Franco to redo it.
+- faster-whisper installs with pip; with av 15 pass decoded audio (ffmpeg → float32 16 kHz) instead of a path.
 
-## Franco's answer (2026-12-17, N0058)
-"Garder les défauts": script v2 accepted as is; ideas L/R as in v2; part B kept; restaurant imagined; Kimberly Powell not named; Jensen voice = 001's CH05 sample.
+## Next step (session 2, voice — block C step 2)
+1. Generate every NARRATOR line (145) from the clip of its tone (`script.json` tone → `channel/narrator/NARRATOR_<tone>.mp3` + `ref_text`), with Qwen3-TTS ICL as in 001/002 (one reference per tone, not one for all). Alternative if Franco prefers: he generates the narration himself in Eleven v4 from `04_audio/v4_texte_balise_fr.md` (ask him first in one line).
+2. Cut the character files into one file per line (word timestamps), replace L02.02.03 when Franco sends it.
+3. `04_audio/lines.json` + Drive + `media.json`; Whisper check E6; regenerate failures; measure real length (E4).
+4. Licences: Franco's ElevenLabs voices (voice names, plan) → `channel/licences.json` (asked 2026-12-17).
 
-V2 recorded 2026-12-17: approved, score 4, "bon script", 20 minutes (`validations.json`). Cast approved: the new characters still have to be added to `characters.json` (`franco_ok`) and drawn before block D (`docs/v3/channel/characters.md` steps 4–5).
-
-## Still waiting for Franco
-- Narrator tone references (`channel/narrator/`, one clip per tone) and the voices for Kress (V-F1) and V-M2.
-
-## Asked on 2026-12-16 (answered above except 1 and 7)
-1. V2 verdict (never given; N0020): score 1–5, one sentence, minutes → `validations.json`.
-2. Accept/refuse ideas L01–L49 and lines R01–R22 (silence = kept).
-3. Cut part B further (Braintrust) or keep?
-4. Restaurant Jensen–Alice Huang 2023 (Wikipedia only): default = imagined scene, no date/place.
-5. Name Kimberly Powell? Default = "a vice president who reported to him".
-6. Reuse 001's Jensen voice (CH05 sample)?
-7. For session 2 (voice): Franco's narrator tone references (`channel/narrator/`, one clip per tone) and the voices of Kress and V-M2.
-
-## Next step
-Block C session 2 (voice, `docs/v3/blocks/C.md` step 2). Characters still to draw for D (B's post-V2 step, `docs/v3/channel/characters.md` steps 4–5).
+## Waiting for Franco
+- L02.02.03 redone ("They all had pocket knives — and when they get in fights, it's not pretty.").
+- Source and licence of each voice (ElevenLabs plan, voice names).
 
 ## Next session prompt
-« Tu es la session bloc C, session 2 (voix) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/C.md, docs/v3/channel/sound.md et videos/003-nvidia/HANDOVER.md. Le script v2 est accepté tel quel (N0058) ; génère la voix ligne par ligne avec ses références de ton. Parle à Franco en français. »
+« Tu es la session bloc C, session 2 (voix) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/C.md, docs/v3/channel/sound.md et videos/003-nvidia/HANDOVER.md. Génère la voix du narrateur réplique par réplique à partir des 6 extraits par ton de Franco, découpe les répliques des personnages, fais le contrôle Whisper (E6). Parle à Franco en français. »
