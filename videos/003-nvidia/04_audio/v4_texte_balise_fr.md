@@ -22,7 +22,7 @@
 ```
 *1291 caractères.*
 ### Personnages
-- L01.01.04 · Jensen (001 voice, British) : [calm] I can't wait to get back to work.
+- L01.01.04 · Jensen (001 voice, British) : [warm, beaming] I can't wait to get back to work.
 
 ## S02 · The man in the leather jacket
 ### Narrateur
@@ -50,14 +50,14 @@
 ```
 *2360 caractères.*
 ### Personnages
-- L02.02.03 · Jensen (001 voice, British) : [dry, wry] They all had pocket knives — and when they get in fights, it's not pretty.
-- L02.02.04 · Jensen (001 voice, British) : [calm] Fine. Work hard. Until it works.
-- L02.04.02 · Malachowsky (V-M2) : [calm] So. Real three-dimensional graphics. On a home PC.
-- L02.04.03 · Jensen (001 voice, British) : [calm] Games are going to need it. Whoever builds that chip…
+- L02.02.03 · Jensen (001 voice, British) : [wry, remembering] They all had pocket knives — and when they get in fights, it's not pretty.
+- L02.02.04 · Jensen (001 voice, British) : [quietly, to himself, determined] Fine. Work hard. Until it works.
+- L02.04.02 · Malachowsky (V-M2) : [enthusiastic, young] So. Real three-dimensional graphics. On a home PC.
+- L02.04.03 · Jensen (001 voice, British) : [thoughtful, excited] Games are going to need it. Whoever builds that chip…
 - L02.04.04 · Malachowsky (V-M2) : [dry, wry] …gets very rich. Or very broke.
 - L02.04.05 · Jensen (001 voice, British) : [dry, wry] Then we'd better order breakfast.
-- L02.05.03 · Jensen (001 voice, British) : [calm] We got it wrong. So we say it, and we ask for help.
-- L02.06.06 · Jensen (001 voice, British) : [dry, wry] Once your AI is written for CUDA… you're married to Nvidia.
+- L02.05.03 · Jensen (001 voice, British) : [quietly, to himself, humble] We got it wrong. So we say it, and we ask for help.
+- L02.06.06 · Jensen (001 voice, British) : [playful, confident] Once your AI is written for CUDA… you're married to Nvidia.
 
 ## S03 · Three screens, one company
 ### Narrateur
@@ -96,11 +96,11 @@
 ```
 *2505 caractères.*
 ### Personnages
-- L04.02.03 · Regulator (V-M2) : [calm] We approve. On seven conditions.
-- L04.02.04 · Jensen (001 voice, British) : [calm] Seven. Agreed.
-- L04.02.05 · Regulator (V-M2) : [calm] Five will be public. Two will not.
-- L04.02.06 · Jensen (001 voice, British) : [calm] Understood.
-- L04.04.02 · Jensen (001 voice, British) : [dry, wry] Could everyone pull a little less hard, please?
+- L04.02.03 · Regulator (V-M2) : [calm, businesslike] We approve. On seven conditions.
+- L04.02.04 · Jensen (001 voice, British) : [calm, businesslike] Seven. Agreed.
+- L04.02.05 · Regulator (V-M2) : [calm, matter-of-fact] Five will be public. Two will not.
+- L04.02.06 · Jensen (001 voice, British) : [calm, businesslike] Understood.
+- L04.04.02 · Jensen (001 voice, British) : [dry, wry, strained] Could everyone pull a little less hard, please?
 
 ## S05 · The dilemma
 ### Narrateur
@@ -117,7 +117,7 @@
 ```
 *1388 caractères.*
 ### Personnages
-- L05.02.07 · Jensen (001 voice, British) : [calm] Say nothing, and it looks like I'm hiding something. Say everything, and it's my family on the front page.
+- L05.02.07 · Jensen (001 voice, British) : [quietly, to himself, torn] Say nothing, and it looks like I'm hiding something. Say everything, and it's my family on the front page.
 
 ## S06 · The fall
 ### Narrateur
@@ -144,12 +144,12 @@
 ```
 *2139 caractères.*
 ### Personnages
-- L06.01.02 · Jensen (001 voice, British) : [calm] I take full responsibility for what I did and the hurt I caused, and I accept the criticism that comes with it.
-- L06.02.03 · Harvey Jones (V-M2) : [calm] We've known each other a long time, Jensen.
-- L06.02.04 · Jensen (001 voice, British) : [calm] I know what you're going to say.
-- L06.02.05 · Harvey Jones (V-M2) : [calm] Then say it for me.
-- L06.02.06 · Jensen (001 voice, British) : [calm] I'm stepping down.
-- L06.03.02 · Jensen (001 voice, British) : [calm] Thirty-three years. One box.
+- L06.01.02 · Jensen (001 voice, British) : [quiet, sincere, contrite] I take full responsibility for what I did and the hurt I caused, and I accept the criticism that comes with it.
+- L06.02.03 · Harvey Jones (V-M2) : [quiet, heavy] We've known each other a long time, Jensen.
+- L06.02.04 · Jensen (001 voice, British) : [quiet, tired] I know what you're going to say.
+- L06.02.05 · Harvey Jones (V-M2) : [quiet, gentle] Then say it for me.
+- L06.02.06 · Jensen (001 voice, British) : [quiet, resigned] I'm stepping down.
+- L06.03.02 · Jensen (001 voice, British) : [quietly, to himself, heavy] Thirty-three years. One box.
 
 ## S07 · Eleven days without Jensen
 ### Narrateur
@@ -168,12 +168,12 @@
 ```
 *1374 caractères.*
 ### Personnages
-- L07.01.05 · Kress (V-F1) : [calm] Our momentum is real.
-- L07.02.03 · Harvey Jones (V-M2) : [calm] The board does not intend to bring Jensen back. We have hired a firm to find his successor.
-- L07.03.01 · Harvey Jones (V-M2) : [curious] Revenue doubled in a year. And the stock is falling. Explain that to me.
-- L07.03.02 · Kress (V-F1) : [calm] Maybe they're not buying numbers, Harvey.
-- L07.03.03 · Harvey Jones (V-M2) : [curious] Then what are they buying?
-- L07.03.04 · Kress (V-F1) : [calm] Him. And he's at home.
+- L07.01.05 · Kress (V-F1) : [confident, composed] Our momentum is real.
+- L07.02.03 · Harvey Jones (V-M2) : [formal, firm] The board does not intend to bring Jensen back. We have hired a firm to find his successor.
+- L07.03.01 · Harvey Jones (V-M2) : [frustrated, baffled] Revenue doubled in a year. And the stock is falling. Explain that to me.
+- L07.03.02 · Kress (V-F1) : [calm, knowing] Maybe they're not buying numbers, Harvey.
+- L07.03.03 · Harvey Jones (V-M2) : [curious, lower] Then what are they buying?
+- L07.03.04 · Kress (V-F1) : [dry, quiet] Him. And he's at home.
 
 ## S08 · The comeback
 ### Narrateur
@@ -202,8 +202,8 @@
 ```
 *2637 caractères.*
 ### Personnages
-- L08.03.02 · Harvey Jones (V-M2) : [calm] All in favour?
-- L08.04.02 · Jensen (001 voice, British) : [calm] I can't wait to get back to work.
+- L08.03.02 · Harvey Jones (V-M2) : [formal, flat] All in favour?
+- L08.04.02 · Jensen (001 voice, British) : [warm, moved] I can't wait to get back to work.
 
 ## S09 · The bill
 ### Narrateur
@@ -229,11 +229,11 @@
 ```
 *2350 caractères.*
 ### Personnages
-- L09.04.02 · Senator (V-M2) : [low, steady voice, restrained urgency] Mr. Huang, did you have an affair with a senior employee?
-- L09.04.03 · Jensen (001 voice, British) : [calm] Yes, sir, I did.
-- L09.04.04 · Senator (V-M2) : [curious] Did she ever ask you about Nvidia's business in China?
-- L09.04.06 · Senator (V-M2) : [curious] And did your board ask you to leave?
-- L09.04.07 · Jensen (001 voice, British) : [calm] No, sir. That decision was entirely mine.
+- L09.04.02 · Senator (V-M2) : [stern, formal] Mr. Huang, did you have an affair with a senior employee?
+- L09.04.03 · Jensen (001 voice, British) : [quiet, steady] Yes, sir, I did.
+- L09.04.04 · Senator (V-M2) : [probing, firm] Did she ever ask you about Nvidia's business in China?
+- L09.04.06 · Senator (V-M2) : [probing, firm] And did your board ask you to leave?
+- L09.04.07 · Jensen (001 voice, British) : [firm, steady] No, sir. That decision was entirely mine.
 
 ## S10 · Who controls Nvidia?
 ### Narrateur
