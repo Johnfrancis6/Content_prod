@@ -12,8 +12,9 @@
 ## Franco's answer (2026-12-17, N0058)
 "Garder les défauts": script v2 accepted as is; ideas L/R as in v2; part B kept; restaurant imagined; Kimberly Powell not named; Jensen voice = 001's CH05 sample.
 
+V2 recorded 2026-12-17: approved, score 4, "bon script", 20 minutes (`validations.json`). Cast approved: the new characters still have to be added to `characters.json` (`franco_ok`) and drawn before block D (`docs/v3/channel/characters.md` steps 4–5).
+
 ## Still waiting for Franco
-- V2 score (1–5, sentence, minutes).
 - Narrator tone references (`channel/narrator/`, one clip per tone) and the voices for Kress (V-F1) and V-M2.
 
 ## Asked on 2026-12-16 (answered above except 1 and 7)

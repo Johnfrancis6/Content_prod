@@ -17,5 +17,29 @@
     "note": "V1 research; sentence and minutes not given"
    }
   ]
+ },
+ {
+  "gate": "V2",
+  "date": "2026-12-17",
+  "verdict": "approved",
+  "versions": {
+   "facts": 4,
+   "script": 2
+  },
+  "franco_notes": [
+   "Given on 2026-12-17 after reading script v2 (he had moved to block C without a V2 verdict, N0020): 'bon script'. Synopsis + cast approved with every default (N0058)."
+  ],
+  "notes_decided": [
+   "N0020",
+   "N0058"
+  ],
+  "scores": [
+   {
+    "criterion": "E10",
+    "value": 4,
+    "note": "V2 (synopsis + cast, read with script v2): 'bon script', 20 minutes"
+   }
+  ],
+  "minutes": 20
  }
 ]
