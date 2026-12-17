@@ -49,7 +49,9 @@ EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", 
          ("g force", "geforce"), ("five hundred eighty s", "five eighties"), ("five eighty s", "five eighties"),
          ("mellanocks", "mellanox"), ("hwang", "huang"), ("wong", "huang"), ("reva", "riva"), ("sitskever", "sutskever"),
          ("sutskiver", "sutskever"), ("krizevsky", "krizhevsky"), ("dennys", "dennys"), ("data centres", "data centers"), ("direct three d", "direct three d"),
-         ("shoichiro", "shoichiro"), ("o k", "okay"), ("ok", "okay"), ("percent", "percent"), ("per cent", "percent")]
+         ("shoichiro", "shoichiro"), ("o k", "okay"), ("ok", "okay"), ("percent", "percent"), ("per cent", "percent"),
+         # 003 (session C2, 2026-12-17): Whisper small.en spellings
+         ("timess", "times"), ("preme", "priem"), ("melanox", "mellanox"), ("and vidya", "nvidia"), ("favor", "favour")]
 
 
 # homophones Whisper cannot tell apart, mapped on both sides (the word itself is checked by ear: N0061 'won')
