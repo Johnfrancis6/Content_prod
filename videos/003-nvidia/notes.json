@@ -868,5 +868,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "Garder les défauts"
+ },
+ {
+  "id": "N0059",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "channel/narrator/narrator.json",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-17 (chat): he will replace the narrator's voice with a very slightly more dynamic one, and asked for the characteristics of the voices to find.",
+  "status": "closed",
+  "resolution": "Voice briefs written (04_audio/voix_a_chercher_fr.md): new narrator brief (same character, a little more melody and energy, 160-170 wpm), Jensen = 001 British voice, Kress V-F1, V-M2 with a light Southern American accent (channel rule: no character shares gender + accent with the narrator); cast.json briefs updated; DECISIONS D-96.",
+  "evidence": "04_audio/voix_a_chercher_fr.md",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "voix du narrateur très légèrement plus dynamique"
  }
 ]
