@@ -10,6 +10,7 @@ The script is never changed. Rules (General American, the narrator's accent):
   billion dollars, $5 million → five million dollars, 'a $200 million advance' → 'a two hundred million dollar
   advance' (after 'a', the amount is an adjective);
 - percent: 86% → eighty-six percent, 89.7% → eighty-nine point seven percent;
+- 42,000 → forty-two thousand; 7.5 million → seven point five million (003);
 - 3D → three D; any other whole number → cardinal (30 days → thirty days).
 `python3 system/sound/spoken.py --script script.json --lexicon channel/lexicon.tsv` prints every line it changes.
 """
@@ -62,6 +63,9 @@ def numbers_in_words(text):
     text = re.sub(r"\$(\d[\d,]*)(?:\.(\d+))?(?:\s(million|billion|trillion))?", money, text)
     text = re.sub(r"(\d+)(?:\.(\d+))?\s?%", lambda m: (decimal(m.group(1), m.group(2)) if m.group(2) else cardinal(m.group(1))) + " percent", text)
     text = re.sub(r"\b3D\b", "three D", text)
+    # 003 (2026-12-17): '42,000' was said 'forty-two,zero' and '7.5 million' 'seven.five million'
+    text = re.sub(r"\b\d{1,3}(?:,\d{3})+\b", lambda m: cardinal(m.group(0).replace(",", "")), text)
+    text = re.sub(r"\b(\d+)\.(\d+)\b", lambda m: decimal(m.group(1), m.group(2)), text)
     text = re.sub(r"\b(19\d\d|20\d\d)\b", lambda m: year(m.group(1)), text)
     text = re.sub(r"\b\d+\b", lambda m: cardinal(m.group(0)), text)
     return text[:1].upper() + text[1:]

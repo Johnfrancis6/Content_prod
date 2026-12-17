@@ -17,6 +17,11 @@ verified sample text (`cast.json` > voice.sample_text, `narrator.json` > the bri
         --cast .../03_cast/cast.json --narrator channel/narrator/narrator.json \
         --samples DIR_WITH_THE_MP3S --lexicon channel/lexicon.tsv --resume --out DIR
 
+The narrator by tone (v3, block C step 2): `--narrator-tones` clones each NARRATOR line from the clip of its
+tone (`narrator.json` > tone_clips[<tone>].file + ref_text; script.json gives each line its tone); `--speakers
+NARRATOR` keeps the run to the narrator (characters recorded by Franco are cut, not generated). 002 used one clip
+for every line; v3 does not (blocks/C.md).
+
 `--lexicon` replaces, in the text sent to the model only, the written forms whose spoken form
 spells letters or numbers (GTX 580s → G T X five-eighties); phonetic respellings (en-VID-ee-uh)
 are not sent, the model reads the written name. `--resume` skips lines whose WAV exists (the
@@ -118,6 +123,8 @@ def main():
     ap.add_argument("--spoken-decimals", action="store_true", help="say decimals in full (see spoken_decimals)")
     ap.add_argument("--spoken-numbers", action="store_true", help="stage 07: every number in words (spoken.py), after the lexicon")
     ap.add_argument("--voice", action="append", default=[], help="SPEAKER=FILE|TEXT: another reference clip for a speaker (pitch tests)")
+    ap.add_argument("--narrator-tones", action="store_true", help="NARRATOR lines cloned from narrator.json tone_clips[tone]")
+    ap.add_argument("--speakers", default="", help="A,B: only the lines of these speakers")
     ap.add_argument("--remake", default="", help="A,B,C: make these lines again even if their WAV exists (with --resume)")
     a = ap.parse_args()
 
@@ -126,8 +133,16 @@ def main():
 
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     lines = pick(script_lines(a.script), a.lines)
+    if a.speakers:
+        lines = [l for l in lines if l["speaker"] in a.speakers.split(",")]
+    if a.narrator_tones:
+        nar = json.loads(Path(a.narrator).read_text(encoding="utf-8"))
+        tone_voices = {f"NARRATOR:{t}": (Path(a.samples) / Path(c["file"]).name, c["ref_text"].strip())
+                       for t, c in nar["tone_clips"].items()}
     if a.cast:
         voices = voices_from_cast(a.cast, a.narrator, a.samples)
+    elif a.narrator_tones:
+        voices = {}
     else:
         voices = {"*": (Path(a.ref), Path(a.ref_text_file).read_text(encoding="utf-8").strip())}
     for v in a.voice:
@@ -137,7 +152,14 @@ def main():
     lex = lexicon(a.lexicon) if a.lexicon else []
     if a.spoken_numbers:
         from spoken import spoken as say_numbers
-    missing = {l["speaker"] for l in lines} - set(voices) if a.cast else set()
+    if a.narrator_tones:
+        voices.update(tone_voices)
+        a.cast = a.cast or "tones"
+    def vkey(l):
+        if a.narrator_tones and l["speaker"] == "NARRATOR":
+            return f"NARRATOR:{l.get('tone') or 'calm'}"
+        return l["speaker"] if a.cast else "*"
+    missing = {vkey(l) for l in lines} - set(voices) if a.cast else set()
     if missing:
         raise SystemExit(f"no sample for {sorted(missing)}")
 
@@ -148,10 +170,10 @@ def main():
     load_s = time.time() - t0
     prompts = {}
     refs = {k: {"ref": f.name, "ref_sha256": hashlib.sha256(f.read_bytes()).hexdigest(), "ref_text": t}
-            for k, (f, t) in voices.items() if not a.cast or k in {l["speaker"] for l in lines}}  # only the speakers of these lines (a cast voice may still wait for its sample)
+            for k, (f, t) in voices.items() if not a.cast or k in {vkey(l) for l in lines}}  # only the speakers of these lines (a cast voice may still wait for its sample)
 
-    def prompt_for(speaker):
-        k = speaker if a.cast else "*"
+    def prompt_for(line):
+        k = vkey(line)
         if k not in prompts:
             f, t = voices[k]
             prompts[k] = tts.create_voice_clone_prompt(ref_audio=str(f), ref_text=t, x_vector_only_mode=False)
@@ -182,9 +204,9 @@ def main():
         said = say_numbers(l["text"], lex) if a.spoken_numbers else speak(l["text"], lex, a.spoken_decimals)
         torch.manual_seed(a.seed)
         t1 = time.time()
-        wavs, sr = tts.generate_voice_clone(text=said, language="English", voice_clone_prompt=prompt_for(l["speaker"]))
+        wavs, sr = tts.generate_voice_clone(text=said, language="English", voice_clone_prompt=prompt_for(l))
         sf.write(f, wavs[0], sr)
-        takes.append({"line": l["id"], "speaker": l["speaker"], "text": l["text"], "said": said, "file": f.name,
+        takes.append({"line": l["id"], "speaker": l["speaker"], "ref": voices[vkey(l)][0].name, "text": l["text"], "said": said, "file": f.name,
                       "audio_s": round(len(wavs[0]) / sr, 3), "compute_s": round(time.time() - t1, 1),
                       **({"seed": a.seed} if a.seed != 1234 else {}), **({"spoken_decimals": True} if (said != speak(l["text"], lex) and not a.spoken_numbers) else {}),
                       **({"remade": True} if l["id"] in remake else {})})
