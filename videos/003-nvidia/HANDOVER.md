@@ -3,7 +3,7 @@
 ## Done (block C, session 1: script)
 - `02_story/script.md` **v2** (English, 2,527 words, dialogue 11 %, ≈ 963 s by `wd-validate convert` at 160 wpm, i.e. ≈ 16 min of voice + silences, ≈ 17 min with animatic holds). Built on Franco's scenes A–Fin + review fixes + part I. Narrator: curious storyteller, dry humour; playful ideas tagged (L01–L49) for Franco to accept or refuse.
 - `02_story/script_changes_fr.md`: changes per part, 13 fact fixes, idea table L01–L49 and lines R01–R22 (cut ones crossed out), open questions.
-- Reviews as subagents: `factcheck_C1.md` (1 blocking, 9 major, 30 minor: all handled in v2) and `braintrust_C1.md` (25 notes: 24 applied, 1 refused = cut part B to 60–90 s, because it is Franco's scene: put to him). Notes N0023–N0058 in `notes.json`; N0059 open minor for A1 (F027 quote says 16 %, claim 14 %; the script relies on F026 prices).
+- Reviews as subagents: `factcheck_C1.md` (1 blocking, 9 major, 30 minor: all handled in v2) and `braintrust_C1.md` (25 notes: 24 applied, 1 refused = cut part B to 60–90 s, because it is Franco's scene: put to him). Notes N0021–N0045 (Braintrust) and N0046–N0056 (fact-check) in `notes.json`; N0057 open minor for A1 (F027 quote says 16 %, claim 14 %; the script relies on F026 prices).
 - `facts.json` v4: F080 (Oct 2022 US export controls, SRC38 BIS, URL fixed), confirmed by the fact-check.
 - `evals.json`: R1 (E1) 1.0, K1 (E2) 0 open blocking/major, S1 (E4) 963 s estimate.
 - System: `wd-validate convert` now lets real people speak freely in v3 casts (`system: "v3"`, `speech: free`, D-90/D-91) and ignores `(Lnn)` idea tags in the S1 figure check; test added (`test_convert.py`), `wd-ci` green (100 tests).

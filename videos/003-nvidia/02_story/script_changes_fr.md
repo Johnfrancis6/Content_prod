@@ -3,8 +3,8 @@
 *Bloc C, session 1, 16 décembre 2026. Script : `02_story/script.md` v2 (anglais, 2 527 mots, ≈ 16 min de voix et de silences à 160 mots/min, ≈ 17 min avec les respirations de l'animatic). Ta demande (N0020) : plus de style, de jeu, une narration naturelle et agréable.*
 
 ## 0. Les deux relectures indépendantes (v1 → v2)
-- **Fact-check** (`factcheck_C1.md`) : 1 bloquant, 9 majeurs, 30 mineurs, tous traités en v2 (notes N0048–N0058). Le bloquant : le script disait comme un fait établi que la femme est Alice Huang ; seuls des articles de presse la nomment → maintenant « le conseil enquête sur une relation avec une ancienne dirigeante de Megaspeed ; selon la presse, c'est Alice Huang ». Le nouveau fait F080 (restrictions d'export d'octobre 2022) est confirmé.
-- **Braintrust** (`braintrust_C1.md`) : 25 notes, 10 majeures, 24 appliquées (N0023–N0047). Les principales :
+- **Fact-check** (`factcheck_C1.md`) : 1 bloquant, 9 majeurs, 30 mineurs, tous traités en v2 (notes N0046–N0056). Le bloquant : le script disait comme un fait établi que la femme est Alice Huang ; seuls des articles de presse la nomment → maintenant « le conseil enquête sur une relation avec une ancienne dirigeante de Megaspeed ; selon la presse, c'est Alice Huang ». Le nouveau fait F080 (restrictions d'export d'octobre 2022) est confirmé.
+- **Braintrust** (`braintrust_C1.md`) : 25 notes, 10 majeures, 24 appliquées (N0021–N0045). Les principales :
   - la question centrale est maintenant posée dès le hook (« who's really in charge of Nvidia? The board, or the man? ») et pesée à la fin (pour, contre, et une 3e lecture : Washington et la bourse ont peut-être décidé) ;
   - Harvey Jones devient le visage du conseil : on le plante au Denny's (au conseil depuis 1993), c'est « le vieil ami » qui dit non, puis lève la main en dernier ;
   - un tiers des chutes ironiques en moins, les dates passent sur les cartons et l'éphéméride ;
