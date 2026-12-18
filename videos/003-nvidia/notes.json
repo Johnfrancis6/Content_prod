@@ -883,5 +883,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "voix du narrateur très légèrement plus dynamique"
+ },
+ {
+  "id": "N0060",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "04_audio/lines.json L02.02.03",
+  "severity": "minor",
+  "problem": "L02.02.03 (Jensen, F079 NPR quote): the recorded take says 'They all have pocket knives', the script and the quote say 'had' (Whisper small.en + medium.en, 2026-12-17).",
+  "status": "closed",
+  "resolution": "Franco, 2026-12-18 (chat): keep the take as recorded. The line is kept with WER 0.071 (one word), status accepted_by_franco; script.md and F079 stay 'had'; subtitles for this line follow the audio ('have').",
+  "evidence": "04_audio/controle_voix_franco_fr.md",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "garde les repliques I have . On fait avec."
  }
 ]
