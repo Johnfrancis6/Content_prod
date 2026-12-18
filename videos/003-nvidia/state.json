@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "block_D_ready",
+ "stage": "block_D_picture_done",
  "locks": {
   "facts": 4,
   "script": 2,
@@ -15,5 +15,5 @@
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-18T20:00:00Z"
+ "updated": "2026-12-18T21:30:00Z"
 }

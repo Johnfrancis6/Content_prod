@@ -1,0 +1,27 @@
+{
+ "criterion": "E3",
+ "video": "003-nvidia",
+ "shots": 235,
+ "duration_s": 977.91,
+ "fails": [],
+ "warnings": [
+  "fixed before render v2: B04.03 Nvidia line shown as a quote without a verbatim source (F006) -> paraphrase, no quote marks",
+  "fixed: B04.05 'record close' -> 'autumn high' (F025)",
+  "fixed: B02 $215.9B / $120.1B now labelled 'fiscal 2026' (F063)",
+  "fixed: B08 invented counter ticks 48,210 / 131,944 -> 50,000+ / 100,000+ (only 200,000+ is F039)",
+  "fixed: 'a secret agreement' credited to Rep. Moolenaar (F003); NYT '(unnamed sources)'; MSS spelled out",
+  "fixed (frame check): interim CEO badge hidden, '+ other tech names' overflow, caption off frame at 831 s, 'behind closed doors' over the Congress card",
+  "kept for Franco: '\"on holiday\"' / '\"taking a step back\"' (B01.02) are the narrator's ironic phrases in quote marks, not attributed",
+  "research gap (not a picture fix): F006 'Nov 17, 2026 · The Information · Alibaba' rests on a contested Wikipedia-only source",
+  "framing (validated animatic camera): a card edge leaves the frame during push-ins at 14 s, 61 s, 252 s, 343-350 s; text still read in the previous frames",
+  "black 167.4-169.1 s is the intended black set (title card)"
+ ],
+ "render": {
+  "file": "05_production/003-nvidia_final_v2_1080p.mp4",
+  "texts": 245,
+  "frames_checked": 197,
+  "tool": "system/v3/frames_e3.py",
+  "fact_review": "independent subagent on 248 on-screen texts vs facts.json: 168 fact_ok, 78 dramatized, 2 fails fixed"
+ },
+ "verdict": "pass"
+}

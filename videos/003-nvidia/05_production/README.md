@@ -5,3 +5,6 @@
   `npx remotion render src/v3/index.ts Animatic-003 out/003-nvidia_animatic_v1_540p.mp4 --scale=0.5 --concurrency=3`
 - `checks/E7.json`: `python3 system/v3/check_v3.py videos/003-nvidia --video <mp4>`.
 - Animatic on Drive: `videos/003-nvidia/05_production/` (listed in `media.json`).
+- Block D (final picture): `Final-003` in `src/v3/Root.tsx`, same `animatic.json` (same shots and timing) with the final look (`FinalLook` in `kit.tsx`) and lip-sync from `lips/voice.lips.json`. Render (1080p, ≈ 18 min on 4 CPU, measured 2026-12-18):
+  `npx remotion render src/v3/index.ts Final-003 out/003-nvidia_final_v2_1080p.mp4 --concurrency=4`
+- Stills for look checks: `node v3_stills.mjs Final-003 out/st/x 12.5,40 --scale 0.5` (one bundle, many frames).

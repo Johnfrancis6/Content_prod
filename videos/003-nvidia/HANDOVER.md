@@ -1,32 +1,28 @@
-# 003-nvidia · handover (block C done, V3 approved → block D session 1: picture), 2026-12-18
+# 003-nvidia · handover (block D session 1 done: final picture → next: sound), 2026-12-18
 
-## Done (block C, session 3 — animatic)
-- **V3 approved** by Franco on 2026-12-18 (`validations.json`): round 1 on animatic v1 scored 3.5/5 with one note, "revois le hook"; round 2 on animatic v2 got "Je valide la V3". Locks: facts 4, script 2, audio 1. **No timing change after V3** (block D card).
-- **Animatic v2** (current reference): Drive `videos/003-nvidia/05_production/003-nvidia_animatic_v2_540p.mp4` (id 1Vokj3l8EY_Vnh9NVehfgcHD4J80Hnz2b), 977.9 s, 235 shots, E7 pass (`05_production/checks/E7.json`).
-- **New hook** (Franco's idea, notes.json `target: hook`): a 3 s cold open before the voice (`05_production/direction/meta.json` `voice_offset_s: 3.0`). It shows three TV newscasts with "JENSEN HUANG" lower thirds, then a wall of 9 TVs. A push into the centre screen, which shows the phone, lands on "The whole internet".
-- **Cast**: the 7 real people of 003 are in `characters.json` (`franco_ok`, N0058), plus the `ceo@regulator` and `investor@senator` variants.
-- **v3 engine**:
-  - `system/remotion/src/v3/` holds `kit.tsx` (stations, including `news` and `tvwall`, and elements) and `Animatic.tsx`.
-  - `system/v3/make_shots.py` builds `animatic.json` and `shot_list.md` from the direction files and the voice timing.
-  - `system/v3/check_v3.py` runs E7.
-  - New schemas: `animatic`, `direction`, `check_v3`. The gates V3 and V4 are now known to the schemas and to `wdlib`.
+## Done (block D, session 1 — picture)
+- **Final picture v2**, 1080p, 977.9 s, voice only: Drive `videos/003-nvidia/05_production/003-nvidia_final_v2_1080p.mp4` (id 1wH9_55AHY4aHCToXIJH30xbVt2m6RThd, `media.json`). Same 235 shots and timing as animatic v2 (checked: `animatic.json` shots identical before/after), voice offset 3.0 s.
+- **How**: `Final-003` composition (`system/remotion/src/v3/Animatic.tsx` `Final`, `Root.tsx`) reuses the animatic data with the final look (`FinalLook` context in `kit.tsx`: wall light, wainscot, skirting, floor boards; chalk smudges and tray; ruled paper; phone status bar; sticker drop shadows on cards; cards and badges fit their text; contact shadows under characters; vignette; no shot label). The animatic render is unchanged.
+- **Lip-sync**: `system/characters/lipsync.py` on Drive `04_audio/voice.wav` → `05_production/lips/voice.lips.json` (new schema `lips`); `make_shots.py` now writes `says` (real voice lines) per actor; those mouths follow the voice (`lipsAt`), others keep `talk()`.
+- **E7 pass** on the final file (`checks/E7.json`: 0 fail; black 167–169 s is the intended title card).
+- **E3 pass** (`checks/E3.json`): independent subagent on all 248 texts vs `facts.json` found 2 fails (Nvidia paraphrase shown as a quote; "record close") and warnings; all fixed in the direction files (text only). Frame check of 197 frames (`system/v3/frames_e3.py` contact sheets) found 4 placement defects, fixed, re-rendered, verified.
+- Commits 9d7ce0f … (this one). Render cost measured: ≈ 18 min for 978 s at 1080p, 4 CPU, 0 API calls.
 
-## Next: block D, sessions 1–2 (picture)
-- Build the final picture from the animatic. Keep the same shot list and timing: the direction files are the base.
-- Upgrade the look: richer sets, and key images per overview rule 4 (describe first; for key images, give Franco the prompt, folder and file name).
-- Lip-sync from the final voice: `system/characters/lipsync.py` on `04_audio/lines/*.wav`, then `useLips`/`lipsAt`. Remember the +3.0 s voice offset.
-- Render at 1080p. Run E7 (`check_v3.py`) and the E3 frame check of on-screen text.
-- Session 3 (sound) needs from Franco: three anchor voices saying "Jensen Huang" (woman, man, woman), placed at 0.25 s, 1.25 s and 2.35 s; optionally a news jingle.
+## Next: block D, sound (card `docs/v3/channel/sound.md`)
+- Picture is done in one session; the second picture session is not needed (saves one session).
+- Write `06_sound/sound.plan.json` → `sound_plan_fr.md`; ask Franco for his files (Drive `inbox/sounds/003-nvidia/`). Known needs: three anchor voices saying "Jensen Huang" (woman, man, woman) at 0.25 s, 1.25 s, 2.35 s; optionally a news jingle.
+- Mix on the final picture (`mix_v3.py`), E8.
 
-## Open (not blocking)
-- E5 (hook clear in 30 s) and V3 minutes were not given separately; the V3 score 3.5 was given on v1.
-- Character sheets of the new people are not on Drive `channel/characters/` yet.
+## Open for Franco (not blocking)
+- B01.02 keeps the narrator's ironic `"on holiday"` / `"taking a step back"` in quote marks (not attributed to anyone). OK, or italics?
+- Key images (overview rule 4): none generated; the sticker sets are drawn in code. Say if a scene deserves one.
+- F006 (Nov 17, The Information, Alibaba) rests on a contested Wikipedia-only source: research gap.
+- Character sheets of the new people are still not on Drive `channel/characters/`.
 
 ## How to work
-- To change a shot: edit `05_production/direction/Snn.json`, then run `python3 system/v3/make_shots.py videos/003-nvidia`.
-- Voice: `rclone copy wddrive:videos/003-nvidia/04_audio/voice.mp3 system/remotion/public/v3/003-nvidia/`.
-- Render, from `system/remotion`: `npx remotion render src/v3/index.ts Animatic-003 out/x.mp4 --scale=0.5 --concurrency=3`. Expect about 9 min at 540p on 4 CPU.
-- Stay in the turn during long renders: the container is reclaimed when idle.
+- Voice + lips: `rclone copy wddrive:videos/003-nvidia/04_audio/voice.mp3 system/remotion/public/v3/003-nvidia/` (delete that folder before `wd-ci`: it has no README).
+- Change a text or place: `05_production/direction/Snn.json`, then `python3 system/v3/make_shots.py videos/003-nvidia`; re-render `Final-003` (`05_production/README.md`).
+- Stay in the turn during long renders.
 
 ## Next session prompt
-« Tu es la session bloc D, session 1 (image) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/D.md, docs/v3/channel/animation.md, docs/v3/channel/characters.md et videos/003-nvidia/HANDOVER.md. V3 est validée : construis l'image finale à partir de l'animatic v2 (même liste de plans, même minutage, décalage voix 3,0 s), lip-sync depuis la voix finale, E7 et E3. Reste dans le tour pendant les longs rendus. Committe et pousse sur la branche claude/zealous-hopper-deag6z. Parle à Franco en français. »
+« Tu es la session bloc D, session 2 (son) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/D.md, docs/v3/channel/sound.md, channel/sound_lessons.md et videos/003-nvidia/HANDOVER.md. L'image finale est faite (Drive 05_production/003-nvidia_final_v2_1080p.mp4). Écris le plan son, demande ses fichiers à Franco, puis mixe sur l'image finale (E8). Reste dans le tour pendant les longs rendus. Committe et pousse sur la branche claude/zealous-hopper-deag6z. Parle à Franco en français. »
