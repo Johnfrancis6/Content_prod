@@ -10,7 +10,7 @@
 
 ## Next: block D, sound (card `docs/v3/channel/sound.md`)
 - Picture is done in one session; the second picture session is not needed (saves one session).
-- Write `06_sound/sound.plan.json` → `sound_plan_fr.md`; ask Franco for his files (Drive `inbox/sounds/003-nvidia/`). Known needs: three anchor voices saying "Jensen Huang" (woman, man, woman) at 0.25 s, 1.25 s, 2.35 s; optionally a news jingle.
+- Write `06_sound/sound.plan.json` → `sound_plan_fr.md`; ask Franco for his files (Drive `inbox/sounds/003-nvidia/`). The three anchor voices already exist (Franco: "prends des voix déjà existantes"): Drive `04_audio/anchors/A1-A3.wav`, timing in `05_production/direction/meta.json` `clips` (0.2, 1.15, 2.35 s; not yet wired into `animatic.json` / the render): place them in the mix. Still to ask: optionally a news jingle.
 - Mix on the final picture (`mix_v3.py`), E8.
 
 ## Open for Franco (not blocking)
