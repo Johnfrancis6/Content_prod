@@ -2,7 +2,7 @@
 import React from 'react';
 import {Composition, Still} from 'remotion';
 import {Animatic, AnimaticData} from './Animatic';
-import data003 from '../../../../videos/003-nvidia/05_production/shots.json';
+import data003 from '../../../../videos/003-nvidia/05_production/animatic.json';
 import '../fonts';
 
 const VIDEOS: Record<string, AnimaticData> = {'003': data003 as unknown as AnimaticData};

@@ -1,6 +1,6 @@
 // Block C (003, session 3): the v3 animatic kit. Stations (a place drawn in world px, 1920×1080 each) and
 // elements (text, cards, posts, front pages, chart lines, notes, strings, chips…) placed by the direction file
-// (videos/<id>/05_production/direction.json → shots.json, system/v3/make_shots.py). Sticker style: thick ink,
+// (videos/<id>/05_production/direction/Snn.json → animatic.json, system/v3/make_shots.py). Sticker style: thick ink,
 // flat bright fills. Everything is a pure function of time t (seconds on the voice timeline).
 import React from 'react';
 import {INK} from '../characters/style';

@@ -1,0 +1,22 @@
+{
+ "criterion": "E7",
+ "video": "003-nvidia",
+ "shots": 231,
+ "duration_s": 974.91,
+ "shots_per_min": 14.2,
+ "fails": [],
+ "warnings": [
+  "render black 164.4-166.0 s (check: intended black set?)"
+ ],
+ "render": {
+  "duration_s": 974.933333,
+  "frozen_starts": [],
+  "black": [
+   [
+    164.433,
+    165.967
+   ]
+  ]
+ },
+ "verdict": "pass"
+}

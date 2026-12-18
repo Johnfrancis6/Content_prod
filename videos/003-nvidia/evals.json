@@ -103,6 +103,21 @@
    ],
    "note": "E6; value = wrong names or figures",
    "date": "2026-12-18"
+  },
+  {
+   "id": "PI2",
+   "stage": "07",
+   "version": "animatic v1 (script v2, voice v1)",
+   "value": 0,
+   "threshold": "v3 E7: 0 fail (shot 1/2-7.5 s, camera inside the world, no frozen > 8 s, no unintended black)",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "05_production/checks/E7.json: 231 shots, 14.2/min, 0 fail; 1 warning = the B02.06 black screen (intended set)",
+    "system/v3/check_v3.py with --video 003-nvidia_animatic_v1_540p.mp4 (ffmpeg freezedetect + blackdetect)"
+   ],
+   "note": "E7; value = failures",
+   "date": "2026-12-18"
   }
  ]
 }

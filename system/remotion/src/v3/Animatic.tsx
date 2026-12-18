@@ -1,4 +1,4 @@
-// Block C (v3): the full-length animatic of a video, driven by videos/<id>/05_production/shots.json
+// Block C (v3): the full-length animatic of a video, driven by videos/<id>/05_production/animatic.json
 // (built by system/v3/make_shots.py from direction.json and the real voice timing in 04_audio/blocks.json).
 // Each block is one acted world (stations side by side, characters, elements on the voice timeline); the shots
 // only move the camera over it (docs/v3/channel/animation.md). Rendered at 540p for review (--scale 0.5).

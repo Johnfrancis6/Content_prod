@@ -1,0 +1,54 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/check_v3.schema.json",
+ "title": "05_production/checks/*.json (v3 picture checks, system/v3/check_v3.py: E7)",
+ "type": "object",
+ "required": [
+  "criterion",
+  "video",
+  "shots",
+  "fails",
+  "warnings",
+  "verdict"
+ ],
+ "properties": {
+  "criterion": {
+   "enum": [
+    "E7"
+   ]
+  },
+  "video": {
+   "type": "string"
+  },
+  "shots": {
+   "type": "integer"
+  },
+  "duration_s": {
+   "type": "number"
+  },
+  "shots_per_min": {
+   "type": "number"
+  },
+  "fails": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "warnings": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "render": {
+   "type": "object"
+  },
+  "verdict": {
+   "enum": [
+    "pass",
+    "fail"
+   ]
+  }
+ }
+}

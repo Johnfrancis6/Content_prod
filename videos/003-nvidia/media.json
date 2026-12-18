@@ -1657,5 +1657,12 @@
   "added": "2026-12-18",
   "by": "A4 (block C s2): raw takes s1235, s1236 (narrator) and chars_cut (Franco's lines cut), each with takes.json and checks.json",
   "sha256": "871a7a450114b98432293b4975ffb71728b60830e57778c0f75c1310d5bbc8a6"
+ },
+ {
+  "path": "05_production/003-nvidia_animatic_v1_540p.mp4",
+  "sha256": "c3dd6247ab173f36bbd7792bf5ac0fbe8a8fe7622550a0386fefdb25279f402e",
+  "drive_id": "1tZJPxgxTvEX0CwJFaqVFeEcvMq0wFewU",
+  "added": "2026-12-18",
+  "by": "block C session 3 (animatic v1, 540p, full length with voice, 974.9 s)"
  }
 ]

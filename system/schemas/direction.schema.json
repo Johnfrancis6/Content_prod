@@ -1,0 +1,75 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/direction.schema.json",
+ "title": "05_production/direction/Snn.json (v3 director's file, one per section; format in system/v3/make_shots.py)",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "block",
+   "shots"
+  ],
+  "properties": {
+   "block": {
+    "type": "string",
+    "pattern": "^B[0-9]{2}\\.[0-9]{2}$"
+   },
+   "tempo": {
+    "enum": [
+     "fast",
+     "normal",
+     "calm"
+    ]
+   },
+   "st": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "id",
+      "kind"
+     ]
+    }
+   },
+   "cast": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "char",
+      "x"
+     ]
+    }
+   },
+   "el": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "t"
+     ]
+    }
+   },
+   "ov": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "t"
+     ]
+    }
+   },
+   "shots": {
+    "type": "array",
+    "minItems": 1,
+    "items": {
+     "type": "object",
+     "required": [
+      "at",
+      "note"
+     ]
+    }
+   }
+  }
+ }
+}
