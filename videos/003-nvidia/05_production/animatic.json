@@ -2700,7 +2700,7 @@
      "w": 460,
      "h": 130,
      "text": "$215.9B",
-     "sub": "revenue",
+     "sub": "revenue \u00b7 fiscal 2026",
      "size": 60
     },
     {
@@ -2712,7 +2712,7 @@
      "w": 460,
      "h": 130,
      "text": "$120.1B",
-     "sub": "profit",
+     "sub": "profit \u00b7 fiscal 2026",
      "size": 60
     },
     {
@@ -3446,6 +3446,7 @@
      "w": 760,
      "h": 120,
      "text": "\"a secret agreement\"",
+     "sub": "Rep. Moolenaar",
      "size": 54,
      "fill": "#fff3b0",
      "front": true
@@ -3825,8 +3826,8 @@
      "y": 820,
      "w": 700,
      "h": 130,
-     "text": "Nvidia: \"we follow the rules,",
-     "sub": "as they change\"",
+     "text": "Nvidia: it follows the rules,",
+     "sub": "as they change (paraphrase)",
      "size": 40
     }
    ]
@@ -4219,7 +4220,7 @@
      "w": 520,
      "h": 130,
      "text": "$239.24",
-     "sub": "Oct 6, 2026 \u00b7 record close",
+     "sub": "Oct 6, 2026 \u00b7 autumn high",
      "size": 60
     },
     {
@@ -4641,7 +4642,7 @@
      "y": 900,
      "w": 1000,
      "h": 140,
-     "text": "Nov 6 \u00b7 NYT, per press reports:",
+     "text": "Nov 6 \u00b7 NYT (unnamed sources):",
      "sub": "recruited to gather information on him \u00b7 unconfirmed",
      "size": 40,
      "front": true
@@ -4654,7 +4655,7 @@
      "y": 160,
      "w": 900,
      "h": 130,
-     "text": "in touch with an MSS officer",
+     "text": "in touch with a Chinese state security officer",
      "sub": "spring 2025 \u2192 fall 2026 (per the NYT)",
      "size": 44,
      "front": true
@@ -6255,7 +6256,7 @@
      "anim": "none",
      "x": 960,
      "y": 520,
-     "text": "48,210",
+     "text": "50,000+",
      "size": 110,
      "color": "#3a86ff"
     },
@@ -6267,7 +6268,7 @@
      "anim": "none",
      "x": 960,
      "y": 520,
-     "text": "131,944",
+     "text": "100,000+",
      "size": 110,
      "color": "#3a86ff"
     },

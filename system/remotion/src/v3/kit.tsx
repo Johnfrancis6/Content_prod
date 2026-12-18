@@ -207,7 +207,7 @@ const Body: React.FC<{e: El; t: number; k: number}> = ({e, t, k}) => {
   const w = e.w ?? 420, h = e.h ?? 120, sz = e.size ?? 44;
   switch (e.t) {
     case 'text': return <Txt e={e} k={k} />;
-    case 'card': { const cw = fin ? fitW(w, e.text, sz) : w; return <g>
+    case 'card': { const cw = fin ? Math.max(fitW(w, e.text, sz), fitW(w, e.sub, sz * 0.7, 80)) : w; return <g>
       <rect x={-cw / 2} y={-h / 2} width={cw} height={h} rx={14} fill={e.fill ?? '#fffdf6'} {...ink(7)} />
       <text x={0} y={(e.sub ? -6 : sz * 0.35)} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={sz} fill={e.color ?? INK}>{e.text}</text>
       {e.sub && <text x={0} y={sz * 0.95} textAnchor="middle" fontFamily={FONT.sans} fontWeight={500} fontSize={sz * 0.6} fill="#555">{e.sub}</text>}
