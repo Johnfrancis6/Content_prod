@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""Block C (v3): direction/Snn.json + the real voice timing → shots.json (for src/v3/Animatic.tsx) + shot_list.md.
+
+    python3 system/v3/make_shots.py videos/003-nvidia [--blocks B01.01,B01.02]
+
+05_production/direction/Snn.json (one file per section, written by the director): one entry per voice block:
+  {"block": "B01.01", "tempo": "fast|normal|calm",
+   "st":   [{"id": "feed", "kind": "phone|chalk|board|paper|chart|black|white|split|room", "deco": [...], ...}],
+   "cast": [{"id": "j", "char": "jensen-huang", "var": "1993", "st": "feed", "x": 960, "y": 900, "s": 1,
+             "says": ["@4"], "expr": [["@4", "happy"]], "beats": [["@4+0.2", "wide", 1.2]], "fx": [["@5", "question", 1.2]],
+             "walk": ["B", 6], "views": [["@2", "back"]], "at": "@3", "until": "@5>"}],
+   "ov":   [{"t": "hourglass", "at": "@2", "until": "B>", "x": 1780, "y": 140, "dur": 120}],   (screen px, above the camera)
+   "el":   [{"st": "feed", "t": "post", "at": "@1", "until": "@2>", "x": 960, "y": 300, "text": "...", "mv": [["@1", 0, 0], ["@2", 0, -400]]}],
+   "shots": [{"at": "B", "st": "feed", "on": [960, 540] | "j", "size": "wide|medium|close|insert", "zoom": 1.2,
+              "push": 0.05, "pan": {"on": [x, y], "zoom": 1.4}, "shake": "@2", "trans": "whip", "note": "why, 3 words"}]}
+Times: "@n" = start of the block's line n, "@n>" = its end; "B" / "B>" = block start / end; "L01.02.03" = any line;
+a "+x" / "-x" suffix shifts; a number is absolute seconds.  Station i sits at world x = i × 2600 (local px 0…1920).
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+SIZE = {"wide": 1.0, "medium": 1.6, "close": 2.6, "insert": 3.4}
+GAP = 2600
+TAIL = 2.0
+
+
+def main():
+    vdir = Path(sys.argv[1])
+    only = None
+    if "--blocks" in sys.argv:
+        only = set(sys.argv[sys.argv.index("--blocks") + 1].split(","))
+    timing = json.loads((vdir / "04_audio/blocks.json").read_text())
+    direction = {"blocks": [b for f in sorted((vdir / "05_production/direction").glob("S*.json")) for b in json.loads(f.read_text())]}
+    script = json.loads((vdir / "02_story/script.json").read_text())
+    speaker = {l["id"]: l["speaker"] for s in script["sections"] for b in s["blocks"] for l in b["lines"]}
+    blocks = {b["id"]: b for b in timing["blocks"]}
+    lines = {l["id"]: l for b in timing["blocks"] for l in b["lines"]}
+    duration = round(timing["running_time_s"] + TAIL, 3)
+
+    def tm(spec, bid):
+        if isinstance(spec, (int, float)):
+            return float(spec)
+        m = re.fullmatch(r"(@\d+|B|L\d\d\.\d\d\.\d\d|B\d\d\.\d\d)(>?)([+-][\d.]+)?", spec.strip())
+        if not m:
+            raise SystemExit(f"{bid}: bad time {spec!r}")
+        ref, end, off = m.groups()
+        if ref == "B" or ref.startswith("B"):
+            b = blocks[bid if ref == "B" else ref]
+            v = b["end"] if end else b["start"]
+        else:
+            lid = f"L{bid[1:]}.{int(ref[1:]):02d}" if ref.startswith("@") else ref
+            if lid not in lines:
+                raise SystemExit(f"{bid}: no line {lid}")
+            v = lines[lid]["end"] if end else lines[lid]["start"]
+        return round(v + (float(off) if off else 0.0), 3)
+
+    out_blocks, shots, problems, overlays = [], [], [], []
+    for d in direction["blocks"]:
+        bid = d["block"]
+        if only and bid not in only:
+            continue
+        sts = []
+        for i, s in enumerate(d.get("st", [])):
+            s = dict(s)
+            s["x"] = s.get("x", i * GAP)
+            sts.append(s)
+        sx = {s["id"]: s for s in sts}
+        ox = lambda st: sx[st]["x"] if st else 0  # noqa: E731
+        oy = lambda st: sx[st].get("y", 0) if st else 0  # noqa: E731
+        cast, cpos = [], {}
+        spoken = set()
+        for a in d.get("cast", []):
+            st = a.get("st", sts[0]["id"] if sts else None)
+            r = {"char": a["char"], "x": a["x"] + ox(st), "y": a.get("y", 900) + oy(st)}
+            for k in ("var", "seed", "s", "view", "flip", "sil", "turn", "look", "prop", "depth", "rest"):
+                if k in a:
+                    r[k] = a[k]
+            if "says" in a:
+                segs = []
+                for sp in a["says"]:
+                    lid = f"L{bid[1:]}.{int(sp[1:]):02d}" if sp.startswith("@") else sp
+                    segs.append([lines[lid]["start"], lines[lid]["end"]])
+                    spoken.add(lid)
+                r["talk"] = segs
+            if "expr" in a:
+                r["expr"] = [[tm(t, bid), e] for t, e in a["expr"]]
+            if "views" in a:
+                r["views"] = [[tm(t, bid), v] for t, v in a["views"]]
+            if "beats" in a:
+                r["beats"] = [{"t": tm(b[0], bid), "pose": b[1], "hold": b[2] if len(b) > 2 else 1.0} for b in a["beats"]]
+                bt = sorted(r["beats"], key=lambda b: b["t"])
+                for b1, b2 in zip(bt, bt[1:]):
+                    if b2["t"] - b1["t"] < 0.15 + 0.45 + 0.25 + b1["hold"]:
+                        problems.append(f"{bid} {a.get('id', a['char'])}: beat at {b2['t']} overlaps the previous hold")
+            if "fx" in a:
+                r["fx"] = [{"t": tm(f[0], bid), "kind": f[1], "until": f[2] if len(f) > 2 else 1.2} for f in a["fx"]]
+            if "walk" in a:
+                r["walk"] = {"t0": tm(a["walk"][0], bid), "steps": a["walk"][1]}
+            for k in ("at", "until"):
+                if k in a:
+                    r[k] = tm(a[k], bid)
+            cast.append(r)
+            cpos[a.get("id", a["char"])] = r
+        els = []
+        for e in d.get("ov", []):  # screen-space overlays (hourglass, gauge): x, y in frame px
+            r = dict(e)
+            r["at"] = tm(e.get("at", "B"), bid)
+            if "until" in e:
+                r["until"] = tm(e["until"], bid)
+            overlays.append(r)
+        for e in d.get("el", []):
+            r = dict(e)
+            r["at"] = tm(e.get("at", "B"), bid)
+            if "until" in e:
+                r["until"] = tm(e["until"], bid)
+            if "mv" in e:
+                r["mv"] = [[tm(k[0], bid)] + list(k[1:]) for k in e["mv"]]
+            els.append(r)
+        # characters who speak in this block must have an actor with `says` (or be the narrator)
+        for l in blocks[bid]["lines"]:
+            if speaker.get(l["id"], "NARRATOR") != "NARRATOR" and l["id"] not in spoken:
+                problems.append(f"{bid}: line {l['id']} ({speaker[l['id']]}) has no speaking actor")
+        for s in d.get("shots", []):
+            st = s.get("st", sts[0]["id"] if sts else None)
+
+            def cam_of(spec, size, zoom):
+                on = spec.get("on", [960, 540])
+                if isinstance(on, str):
+                    a = cpos[on]
+                    sz = size or "medium"
+                    sc = a.get("s", 1)
+                    cy = a["y"] - (250 if sz == "wide" else 330 if sz == "medium" else 372) * sc
+                    return {"x": a["x"] + spec.get("dx", 0), "y": cy + spec.get("dy", 0), "zoom": zoom or SIZE[sz]}
+                return {"x": on[0] + ox(st), "y": on[1] + oy(st), "zoom": zoom or SIZE.get(size or "wide", 1.0)}
+
+            r = {"block": bid, "from": tm(s["at"], bid), "cam": cam_of(s, s.get("size"), s.get("zoom")),
+                 "size": s.get("size", ""), "note": s.get("note", ""), "tempo": d.get("tempo", "normal")}
+            if "pan" in s:
+                p = s["pan"]
+                r["pan"] = cam_of(p, p.get("size", s.get("size")), p.get("zoom"))
+            for k in ("push", "trans"):
+                if k in s:
+                    r[k] = s[k]
+            if "shake" in s:
+                r["shake"] = tm(s["shake"], bid)
+            shots.append(r)
+        out_blocks.append({"id": bid, "from": blocks[bid]["start"], "to": blocks[bid]["end"], "stations": sts, "cast": cast, "els": els})
+
+    if only:
+        duration = round(max(blocks[b["id"]]["end"] for b in out_blocks) + 1.0, 3)
+    shots.sort(key=lambda s: s["from"])
+    if shots and shots[0]["from"] > 0 and not only:
+        shots[0]["from"] = 0.0
+    for i, s in enumerate(shots):
+        s["id"] = f"{i + 1:03d}"
+        s["to"] = shots[i + 1]["from"] if i + 1 < len(shots) else duration
+        dur = s["to"] - s["from"]
+        lo = 1.0 if s["tempo"] == "fast" else 2.0
+        if dur < lo or dur > 7.5:
+            problems.append(f"shot {s['id']} ({s['block']}) lasts {dur:.2f} s (tempo {s['tempo']})")
+        if s.get("pan") and dur < 1.2:
+            problems.append(f"shot {s['id']}: pan in a shot under 1.2 s")
+    covered = {s["block"] for s in shots}
+    for b in out_blocks:
+        if b["id"] not in covered:
+            problems.append(f"{b['id']}: no shot")
+
+    data = {"video": vdir.name, "fps": 30, "duration": duration,
+            "audio": f"v3/{vdir.name}/voice.mp3", "blocks": out_blocks, "shots": shots, "overlays": overlays}
+    (vdir / "05_production/shots.json").write_text(json.dumps(data, indent=1) + "\n")
+
+    # shot list (English, for the review pack and block D)
+    rows = ["# Shot list (generated by system/v3/make_shots.py from direction.json; do not edit)", "",
+            f"{len(shots)} shots over {data['duration']:.1f} s ({len(shots) / data['duration'] * 60:.1f} per minute).", "",
+            "| # | start | dur | block | size | move | trans | why |", "|---|---|---|---|---|---|---|---|"]
+    for s in shots:
+        mvs = []
+        if s.get("push"):
+            mvs.append(f"push {s['push']:.2f}")
+        if s.get("pan"):
+            mvs.append("pan")
+        if s.get("shake") is not None:
+            mvs.append("shake")
+        mm, ss = divmod(s["from"], 60)
+        rows.append(f"| {s['id']} | {int(mm)}:{ss:04.1f} | {s['to'] - s['from']:.1f} | {s['block']} | {s['size'] or '-'} | {', '.join(mvs) or 'hold'} | {s.get('trans', 'cut')} | {s['note']} |")
+    rows += ["", "## Warnings", ""] + ([f"- {p}" for p in problems] or ["none"])
+    (vdir / "05_production/shot_list.md").write_text("\n".join(rows) + "\n")
+    print(f"{len(shots)} shots, {len(out_blocks)} blocks, {len(problems)} warning(s)")
+    for p in problems:
+        print("  -", p)
+
+
+if __name__ == "__main__":
+    main()

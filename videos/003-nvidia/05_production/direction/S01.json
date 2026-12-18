@@ -1,0 +1,107 @@
+[
+{"block": "B01.01", "tempo": "fast",
+ "st": [{"id": "feed", "kind": "phone"}, {"id": "pages", "kind": "paper"}, {"id": "chart", "kind": "chart"}, {"id": "floor", "kind": "room", "deco": ["screens"], "wall": "#dfe7f0"}, {"id": "crowd", "kind": "room", "deco": ["atrium"], "wall": "#eaf4f8"}],
+ "cast": [
+  {"id": "trader", "char": "extra", "seed": 21, "st": "floor", "x": 900, "y": 920, "s": 1.05, "prop": null, "expr": [["B", "happy"], ["@3+3.1", "surprised"]], "beats": [["@3+3.1", "wide", 1.2]], "fx": [["@3+3.4", "exclaim", 1.4]]},
+  {"id": "j", "char": "jensen-huang", "st": "crowd", "x": 700, "y": 930, "view": "back", "walk": ["@4-0.6", 4], "views": [["@5", "front"]], "expr": [["B", "happy"]], "says": ["@4"], "beats": [["@4+1.6", "wave", 1.2]], "fx": [["@5+0.3", "question", 1.6]]},
+  {"id": "c1", "char": "extra", "seed": 31, "st": "crowd", "x": 250, "y": 980, "s": 0.95, "rest": "cheer", "expr": [["B", "laugh"]]},
+  {"id": "c2", "char": "extra", "seed": 32, "st": "crowd", "x": 1450, "y": 980, "s": 0.95, "rest": "cheer", "flip": true, "expr": [["B", "laugh"]]},
+  {"id": "c3", "char": "extra", "seed": 33, "st": "crowd", "x": 1700, "y": 960, "s": 0.9, "rest": "wave", "flip": true, "expr": [["B", "happy"]]},
+  {"id": "c4", "char": "extra", "seed": 34, "st": "crowd", "x": 60, "y": 960, "s": 0.9, "rest": "wave", "expr": [["B", "happy"]]}
+ ],
+ "el": [
+  {"st": "feed", "t": "post", "at": "B", "x": 960, "y": 260, "text": "HE'S BACK!!!", "anim": "none", "mv": [["B", 0, 300], ["@2", 0, -500]]},
+  {"st": "feed", "t": "post", "at": "B", "x": 960, "y": 440, "text": "JENSEN!!!", "fill": "#e63946", "anim": "none", "mv": [["B", 0, 300], ["@2", 0, -500]]},
+  {"st": "feed", "t": "post", "at": "B", "x": 960, "y": 620, "text": "the comeback", "fill": "#3a86ff", "anim": "none", "mv": [["B", 0, 300], ["@2", 0, -500]]},
+  {"st": "feed", "t": "post", "at": "B", "x": 960, "y": 800, "text": "HE'S BACK", "fill": "#f4a261", "anim": "none", "mv": [["B", 0, 300], ["@2", 0, -500]]},
+  {"st": "feed", "t": "post", "at": "B", "x": 960, "y": 980, "text": "LET'S GO!!", "fill": "#8338ec", "anim": "none", "mv": [["B", 0, 300], ["@2", 0, -500]]},
+  {"st": "feed", "t": "card", "at": "B+0.4", "x": 960, "y": 140, "w": 520, "h": 110, "text": "Nov 23, 2026", "front": true},
+  {"st": "pages", "t": "front", "at": "B+2.7", "x": 560, "y": 540, "rot": -6, "text": "HE'S BACK", "anim": "slide"},
+  {"st": "pages", "t": "front", "at": "B+3.3", "x": 980, "y": 560, "rot": 3, "text": "HE'S BACK", "anim": "slide"},
+  {"st": "pages", "t": "front", "at": "B+3.9", "x": 1380, "y": 540, "rot": -2, "text": "HE'S BACK", "anim": "slide"},
+  {"st": "chart", "t": "line", "at": "@2", "dur": 2.0, "anim": "draw", "pts": [[160, 820], [420, 800], [640, 830], [860, 790], [1080, 810], [1240, 640], [1380, 360], [1500, 60], [1600, -200]]},
+  {"st": "chart", "t": "card", "at": "@2+1.6", "x": 1360, "y": 760, "w": 560, "h": 130, "text": "+31.5% in one day", "size": 52},
+  {"st": "chart", "t": "card", "at": "@3", "x": 560, "y": 300, "w": 600, "h": 120, "text": "best day since 2003", "size": 48, "fill": "#fff3b0"},
+  {"st": "floor", "t": "cup", "at": "B", "x": 1040, "y": 600, "mv": [["@3+2.4", 0, 0, 0], ["@3+3.1", 160, -300, 160], ["@4", 190, -330, 200]], "front": true},
+  {"st": "floor", "t": "splash", "at": "@3+3.1", "x": 1230, "y": 270, "front": true},
+  {"st": "floor", "t": "card", "at": "@3+3.6", "x": 960, "y": 130, "w": 560, "h": 110, "text": "a very nice shirt", "size": 46, "front": true}
+ ],
+ "shots": [
+  {"at": "B", "st": "feed", "on": [960, 560], "zoom": 1.0, "push": 0.08, "note": "lands mid-celebration"},
+  {"at": "B+2.6", "st": "pages", "on": [970, 540], "zoom": 1.0, "push": 0.06, "note": "the news everywhere"},
+  {"at": "@2", "st": "chart", "on": [960, 540], "zoom": 1.0, "push": 0.08, "note": "the line shoots up"},
+  {"at": "@2+2.6", "st": "chart", "on": [1360, 700], "size": "insert", "zoom": 2.4, "note": "the key figure"},
+  {"at": "@3", "st": "chart", "on": [760, 460], "zoom": 1.3, "note": "best day since 2003"},
+  {"at": "@3+2.1", "st": "floor", "on": "trader", "size": "medium", "dx": 120, "push": 0.05, "note": "the ruined shirt"},
+  {"at": "@4-0.4", "st": "crowd", "on": [900, 560], "zoom": 1.0, "push": 0.05, "note": "the acclaimed return"},
+  {"at": "@5", "st": "crowd", "on": "j", "size": "close", "push": 0.06, "note": "back from where?"}
+ ]},
+{"block": "B01.02", "tempo": "fast",
+ "st": [{"id": "rew", "kind": "chart", "wall": "#1d1d2b"}, {"id": "office", "kind": "room", "deco": ["window"], "wall": "#f3efe4"}, {"id": "out", "kind": "white"}],
+ "cast": [
+  {"id": "e1", "char": "extra", "seed": 41, "st": "office", "x": 260, "y": 920, "s": 0.85, "prop": "phone", "rest": "hold", "views": [["B", "profile"], ["@3+0.0", "front"]], "fx": [["@3+0.1", "exclaim", 3]], "expr": [["B", "neutral"], ["@3", "surprised"]]},
+  {"id": "e2", "char": "extra", "seed": 42, "st": "office", "x": 540, "y": 920, "s": 0.85, "prop": "phone", "rest": "hold", "views": [["B", "profile"], ["@3+0.15", "front"]], "fx": [["@3+0.25", "exclaim", 3]], "expr": [["B", "neutral"], ["@3+0.15", "surprised"]]},
+  {"id": "e3", "char": "extra", "seed": 43, "st": "office", "x": 820, "y": 920, "s": 0.85, "prop": "phone", "rest": "hold", "views": [["B", "profile"], ["@3+0.3", "front"]], "fx": [["@3+0.4", "exclaim", 3]], "expr": [["B", "neutral"], ["@3+0.3", "surprised"]]},
+  {"id": "e4", "char": "extra", "seed": 44, "st": "office", "x": 1100, "y": 920, "s": 0.85, "prop": "phone", "rest": "hold", "views": [["B", "profile"], ["@3+0.45", "front"]], "fx": [["@3+0.55", "exclaim", 3]], "expr": [["B", "neutral"], ["@3+0.45", "surprised"]]},
+  {"id": "e5", "char": "extra", "seed": 45, "st": "office", "x": 1380, "y": 920, "s": 0.85, "prop": "phone", "rest": "hold", "views": [["B", "profile"], ["@3+0.6", "front"]], "fx": [["@3+0.7", "exclaim", 3]], "expr": [["B", "neutral"], ["@3+0.6", "surprised"]]},
+  {"id": "e6", "char": "extra", "seed": 46, "st": "office", "x": 1660, "y": 920, "s": 0.85, "prop": "phone", "rest": "hold", "views": [["B", "profile"], ["@3+0.75", "front"]], "fx": [["@3+0.85", "exclaim", 3]], "expr": [["B", "neutral"], ["@3+0.75", "surprised"]]}
+ ],
+ "el": [
+  {"st": "rew", "t": "text", "at": "B", "x": 1500, "y": 200, "text": "<< REWIND", "font": "sans", "size": 72, "color": "#fff", "anim": "none"},
+  {"st": "rew", "t": "line", "at": "B", "anim": "none", "pts": [[160, 820], [420, 800], [640, 830], [860, 790], [1080, 810], [1240, 640], [1380, 360]], "mv": [["B", 0, 0], ["@1>", 0, 260]]},
+  {"st": "rew", "t": "calendar", "at": "B", "until": "B+0.7", "x": 420, "y": 420, "text": "23", "anim": "none"},
+  {"st": "rew", "t": "calendar", "at": "B+0.7", "until": "B+1.3", "x": 420, "y": 420, "text": "19", "anim": "none"},
+  {"st": "rew", "t": "calendar", "at": "B+1.3", "until": "B+1.9", "x": 420, "y": 420, "text": "15", "anim": "none"},
+  {"st": "rew", "t": "calendar", "at": "B+1.9", "x": 420, "y": 420, "text": "12", "sub": "NOV 12"},
+  {"st": "office", "t": "notif", "at": "@2+3.6", "x": 960, "y": 200, "text": "Jensen Huang resigns as CEO", "size": 40},
+  {"st": "out", "t": "card", "at": "@4+0.1", "x": 620, "y": 360, "w": 520, "h": 120, "text": "\"on holiday\"", "size": 52},
+  {"st": "out", "t": "path", "at": "@4+0.8", "anim": "draw", "dur": 0.3, "x": 620, "y": 360, "d": "M-240 10 L240 -10", "color": "#e63946", "size": 14},
+  {"st": "out", "t": "card", "at": "@4+1.0", "x": 1300, "y": 360, "w": 640, "h": 120, "text": "\"taking a step back\"", "size": 52},
+  {"st": "out", "t": "path", "at": "@4+1.9", "anim": "draw", "dur": 0.3, "x": 1300, "y": 360, "d": "M-300 10 L300 -10", "color": "#e63946", "size": 14},
+  {"st": "out", "t": "text", "at": "@4+2.4", "x": 960, "y": 760, "text": "OUT.", "size": 260, "color": "#e63946"}
+ ],
+ "shots": [
+  {"at": "B", "st": "rew", "on": [960, 540], "zoom": 1.0, "trans": "whip", "note": "VHS rewind"},
+  {"at": "@2", "st": "office", "on": [960, 560], "zoom": 1.0, "push": 0.06, "note": "a normal morning"},
+  {"at": "@2+3.4", "st": "office", "on": [960, 220], "size": "insert", "zoom": 2.2, "note": "the notification"},
+  {"at": "@3", "st": "office", "on": [960, 560], "zoom": 1.25, "push": 0.08, "note": "heads turn, dominoes"},
+  {"at": "@4", "st": "out", "on": [960, 420], "zoom": 1.0, "note": "not this, not that"},
+  {"at": "@4+2.3", "st": "out", "on": [960, 700], "zoom": 1.6, "shake": "@4+2.45", "note": "the impact: out"}
+ ]},
+{"block": "B01.03", "tempo": "normal",
+ "st": [{"id": "board", "kind": "board"}],
+ "cast": [
+  {"id": "jp", "char": "jensen-huang", "x": 960, "y": 560, "s": 0.42, "expr": [["B", "neutral"]]},
+  {"id": "alice", "char": "extra", "seed": 7, "sil": true, "x": 400, "y": 560, "s": 0.42},
+  {"id": "musk", "char": "elon-musk", "sil": true, "x": 1420, "y": 1000, "s": 0.4, "at": "@3+1.0"},
+  {"id": "trump", "char": "donald-trump", "sil": true, "x": 1660, "y": 1000, "s": 0.4, "at": "@3+1.6"}
+ ],
+ "el": [
+  {"t": "rect", "at": "B", "anim": "none", "x": 960, "y": 450, "w": 300, "h": 300, "fill": "#fbf7ef"},
+  {"t": "rect", "at": "B", "anim": "none", "x": 400, "y": 450, "w": 300, "h": 300, "fill": "#fbf7ef"},
+  {"t": "front", "at": "B", "anim": "none", "x": 1500, "y": 430, "rot": 4, "text": "", "sub": "The New York Times", "mv": [["B", 0, 0, 0, 0.42]]},
+  {"t": "note", "at": "B", "anim": "none", "x": 460, "y": 840, "w": 520, "h": 150, "rot": -3, "text": "-$1.16 trillion\nFinancial Times analysis", "size": 38},
+  {"t": "string", "at": "B+0.3", "anim": "draw", "x": 960, "y": 330, "to": [-560, 10]},
+  {"t": "string", "at": "B+0.6", "anim": "draw", "x": 960, "y": 330, "to": [540, 0]},
+  {"t": "string", "at": "@2+0.5", "anim": "draw", "x": 960, "y": 330, "to": [-500, 450]},
+  {"t": "string", "at": "@3+1.2", "anim": "draw", "x": 960, "y": 330, "to": [500, 520]},
+  {"t": "note", "at": "@3+2.2", "x": 1550, "y": 690, "w": 440, "h": 90, "rot": 2, "text": "Silicon Valley · Wall St · White House", "size": 26},
+  {"t": "note", "at": "@4", "x": 960, "y": 860, "w": 360, "h": 120, "text": "THE BOARD?", "size": 46, "fill": "#cfe8ff"},
+  {"t": "string", "at": "@4+0.2", "anim": "draw", "x": 960, "y": 610, "to": [0, 190]},
+  {"t": "qmark", "at": "B+1.2", "x": 680, "y": 340, "size": 90},
+  {"t": "qmark", "at": "@2+1.0", "x": 1230, "y": 330, "size": 90},
+  {"t": "qmark", "at": "@2+2.0", "x": 700, "y": 560, "size": 90},
+  {"t": "qmark", "at": "@3+2.0", "x": 1230, "y": 600, "size": 90},
+  {"t": "hand", "at": "@5", "until": "@6+0.5", "x": 960, "y": 720, "front": true, "anim": "none", "mv": [["@5", 260, 420, -10], ["@5+0.8", 40, 40, -10], ["@5+1.1", 90, -10, -25], ["@5+1.6", 60, 60, -10], ["@5+2.1", 0, 0, -10], ["@6", 260, 420, -10]]},
+  {"t": "qmark", "at": "@5+2.1", "x": 960, "y": 730, "size": 110}
+ ],
+ "shots": [
+  {"at": "B", "on": [960, 540], "zoom": 1.0, "push": 0.06, "note": "the big question"},
+  {"at": "@2", "on": [460, 820], "size": "insert", "zoom": 2.4, "note": "a trillion gone"},
+  {"at": "@2+3.0", "on": [960, 420], "size": "medium", "zoom": 1.7, "push": 0.05, "note": "one man"},
+  {"at": "@3", "on": [1350, 780], "zoom": 1.6, "push": 0.05, "note": "powerful friends arrive"},
+  {"at": "@4", "on": [960, 650], "zoom": 1.5, "push": 0.1, "note": "board or man"},
+  {"at": "@5", "on": [960, 720], "size": "insert", "zoom": 2.6, "note": "the hand misses"},
+  {"at": "@6", "on": [960, 540], "zoom": 1.5, "pan": {"on": [960, 540], "zoom": 1.0}, "note": "pull back, rewind"}
+ ]}
+]
