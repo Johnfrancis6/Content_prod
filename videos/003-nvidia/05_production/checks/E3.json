@@ -17,7 +17,7 @@
   "black 167.4-169.1 s is the intended black set (title card)"
  ],
  "render": {
-  "file": "05_production/003-nvidia_final_v2_1080p.mp4",
+  "file": "05_production/003-nvidia_final_v3_1080p.mp4 (texts identical to v2, frame-checked)",
   "texts": 245,
   "frames_checked": 197,
   "tool": "system/v3/frames_e3.py",
