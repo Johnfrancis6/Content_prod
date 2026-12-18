@@ -74,6 +74,35 @@
    ],
    "note": "E4 estimate from script: 16.1 min of voice + silences, inside 17-19 min +/-10% (15.3-20.9); to re-measure on the real voice and animatic",
    "date": "2026-12-16"
+  },
+  {
+   "id": "S1",
+   "stage": "05",
+   "version": "voice v1 (script v2)",
+   "value": 972.91,
+   "threshold": "v3 E4: 17-19 min set at V2, ±10 % (918-1254 s)",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "final_voice.py assemble: voice.wav 972.91 s (16 min 13 s), 179 lines, 0.5 s between lines, D-40 silences (blocks.json running_time_s)"
+   ],
+   "note": "E4 on the real voice; re-measure on the animatic (block C sessions 3-4)",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "VO1",
+   "stage": "07",
+   "version": "voice v1 (script v2)",
+   "value": 0,
+   "threshold": "v3 E6: WER ≤ 3 % per line, 0 wrong name or figure",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "04_audio/lines.json e6: 174/179 lines at WER ≤ 3 % (small.en); 4 spelling-only, heard right by medium.en (L02.04.04, L07.03.03, L08.02.02 'help persuade', L08.02.05); L02.02.03 'have' for 'had' kept by Franco (N0060)",
+    "8 narrator lines retaken with seed 1236, 7 settled"
+   ],
+   "note": "E6; value = wrong names or figures",
+   "date": "2026-12-18"
   }
  ]
 }

@@ -124,5 +124,1538 @@
   "drive_id": "19qMaidT4diWOkbDhmQ6fNwMbQAZUyam1",
   "added": "2026-12-17",
   "by": "Franco (ElevenLabs Eleven v4); filed by producer"
+ },
+ {
+  "path": "04_audio/blocks/B01.01.wav",
+  "sha256": "cb51c29a74ab7363d6681239e95efbaa95393122039c71c2967c01dd9263381b",
+  "drive_id": "1pXq02BsVUU0kJL6n5GO6qYi35WUelPCB",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B01.02.wav",
+  "sha256": "09828ea63ad07fa66ef41f32b14958638b19c8a0abf4a61ae102a1e1d24980a5",
+  "drive_id": "1gCrMyEaoXcKpePiMask6prPCIf4lM8xX",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B01.03.wav",
+  "sha256": "aa0b5523d4f4fae985a16069c624055eef2b9c83eddc032a294ac28a8ddda50c",
+  "drive_id": "1vLn4Y_0Q2S3ZxTGcbxcp_4A2xzkHTqhq",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B02.01.wav",
+  "sha256": "0d6a0bc102e210d2a91f9d9f1bdc44fcc9e667c832428d309bdad6967ac1baec",
+  "drive_id": "1JuRaLbVUk9Brx1NK1cnBuogCd6yEl3GV",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B02.02.wav",
+  "sha256": "44e5ce786ff4950b5372d4c74d42e28a9768e8205a88e13edaf486f06f837b95",
+  "drive_id": "1cESHZTxdPzpA3LV7adPjy52IoI2ZFanz",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B02.03.wav",
+  "sha256": "8751f0f0b86f6162a575531f410966ceedfa24a140f505223eb59755384e2d39",
+  "drive_id": "1qZspQO7FJJYlGlOmZb8lRVEGuxubML9U",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B02.04.wav",
+  "sha256": "a9906c56ca35d8f5cab7466587116a7256dbf9ee269a3ead0cb6c66e26af3e30",
+  "drive_id": "1uz_-6o1f-fPozpnNEHay4uWu4nsE0rLp",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B02.05.wav",
+  "sha256": "4ac044869f9a09362e58a57dddb8510055b1cdb336fda1be9da0e70c47526a30",
+  "drive_id": "1eVjUwdl8C4boZ11ynWYv2MJMGgXqVV9G",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B02.06.wav",
+  "sha256": "ca12bc89100e1c91b6a23b08d64fa15e7c4fe430e4dc2c25ec7eb6659cbb1b0e",
+  "drive_id": "1EZgC4BgOmNj8E3GdTmF6K-J3FzCgmpeN",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B03.01.wav",
+  "sha256": "4ba14dcfab69107184e683e37b272f1417a37d3310b5d247d3538be94f775141",
+  "drive_id": "1tNbiPHnLZx1fRoY0JN93x8AEvqQwU7_T",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B04.01.wav",
+  "sha256": "4c8725be86dc09d23ec2175618928236cb369d2ddb4f1c32285478d34b7eff99",
+  "drive_id": "1otmJ6WFziFOVHgPAfgH8OAoshj4zD8aF",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B04.02.wav",
+  "sha256": "ac750a8e68551093677d095a52efd1e36d5b0803ac97a39188e76741735bbe88",
+  "drive_id": "10zLPBi-qOjgQMMwqbAJBbC4NCr09S5gz",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B04.03.wav",
+  "sha256": "ae8fc236d044ecbf10231a8355925857fe0312e87388f93af3bf592281939182",
+  "drive_id": "1mKrHJDMf1Ob3yTAz4FdAyealSZcLhOWO",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B04.04.wav",
+  "sha256": "000e9d4d235e979fb890da281376141091428c82ba1bf7939ab717b43c4e8c77",
+  "drive_id": "11dqld0_Fzp7COpQzpIk4Z04_3UUosnLG",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B04.05.wav",
+  "sha256": "bcececf7f77c57684426eb63f71379699f2b66d18c7b289ecf070ca82d088d32",
+  "drive_id": "1VwQxeRmg4LJ25wUfm3q8naSwpY1YOZvn",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B05.01.wav",
+  "sha256": "a7366a2975884b93d90788b36a6bd65759a6a95d3f2aca9fe9cb40ff571e4162",
+  "drive_id": "1jHvXq3Q73oEKq9bsJnyBIzIiVtrhSaal",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B05.02.wav",
+  "sha256": "9cc9dfee97a520cb13224867b4aa91fe4fb5a739da84a516e1cf9fc6b4d99a03",
+  "drive_id": "1uemcTOxBpMyLRkBBRdFsOd6GzOiTB6DQ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B06.01.wav",
+  "sha256": "e8ab4bef2e8ceafd3c37ab9c65e31dd93169254abdfe9153f22be4fe4c57c838",
+  "drive_id": "1S1tfXgeOvsICSWz1ru39wMMWN5QzaSyx",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B06.02.wav",
+  "sha256": "6bea76dd6a155da24a45ac03c4d6a95d63d13ba33d932bed20ad6d288cd507fd",
+  "drive_id": "1L0qMpyATQb3A6QhVy6Jbjg4lFqo1VezX",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B06.03.wav",
+  "sha256": "1dddcd7a33951d514e80b8c47d48814c02c4cef3af60a2e2341e7a9c4b854ddf",
+  "drive_id": "18TFBcsmljj-IL4tix8xmkcyF8Dgtrp8X",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B06.04.wav",
+  "sha256": "87470e54bbf6d57d44ed5c31d883e1d656dee94c7ae665ac70d037aab3b2fa1b",
+  "drive_id": "1zLI1OANPvbLLvEW1mNKQ0zWwM9ApLucB",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B06.05.wav",
+  "sha256": "26f65c33a5b010f75faf70fcdd01887f1ae12b8a80e3a8ced575972dd15b38bb",
+  "drive_id": "1n6YKGArbs--E_sx_tuoGvBPLJeRyDcOA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B07.01.wav",
+  "sha256": "41027b98af91fe24facd9209b659767c739213826d9b1525ea9e23a04dda2831",
+  "drive_id": "16o1LME4pMH7d1cdX_zfmMGoDIH_C9Rih",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B07.02.wav",
+  "sha256": "4caa6d542306488983784071d5d4ebbd0cdf2d1366dc142c978ae23a62a04ae9",
+  "drive_id": "1mQM09O_IaJN0eHEIsuipKr3WIg39CJbo",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B07.03.wav",
+  "sha256": "53c51b3b32e33b932a7e9b0261ad3dc728e295fb99b80cacd32f43a85332cceb",
+  "drive_id": "1bjoHVPeN1ZJn-7rtesDWVonMaBfFWiwr",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B07.04.wav",
+  "sha256": "a7a8fb4fa12d268bc5241f2ce213c3c02629265487450b5c504c57e89c786819",
+  "drive_id": "1E6W2cBu1CHP9aDuXn83VycfwVp3OwWjd",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B08.01.wav",
+  "sha256": "790c56dae1f09ccb157842bb9e3f78e5ad3bc0dfc986072255aaba633ec083ca",
+  "drive_id": "1VLRXbQNVDz4mFGllKuCjfrV0boKbF6HY",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B08.02.wav",
+  "sha256": "7346962c8739a995848f0f0d01703e55348ebcbc388d650e51f24f1d26fd000d",
+  "drive_id": "1A2qmUeFUEE_UrGFb4SFK7flOIOwhaHmo",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B08.03.wav",
+  "sha256": "829840bf61e35a1c5c1399e278b7cd40d4fd9974d5b71c1e9f3c0de3dfa1a731",
+  "drive_id": "1PhiZjTeCX8K-L-A4GsevKndgZ6lptSv3",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B08.04.wav",
+  "sha256": "e974ce2e2877a4be9ac12d303cddfc483adbaef08f1af1cfa84c9836e6e2a788",
+  "drive_id": "1BlAQlR_cCGYFk3eOMDub6-N8odeSs-VD",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B08.05.wav",
+  "sha256": "851d5fa25a8ecfcac40defb8f190eca042dd4119ca3380a786ccc82b22336273",
+  "drive_id": "1WoSGhiutrg-92cGKStTLxxpFjspDCq6J",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B09.01.wav",
+  "sha256": "ae14a1938daa55242b185495643786bbf0106c6227cb41a178fbc0482f9a8878",
+  "drive_id": "1ubpEJLA4laOARLQVk2_OJ-E_KAHPDtK1",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B09.02.wav",
+  "sha256": "649b4f5c936c9aff95107185832d9083dc44efb0646d6facbcb4db19fef69024",
+  "drive_id": "1xEYQlmHWLEukdu73NrW0B0_GiNoCqAtJ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B09.03.wav",
+  "sha256": "5d079185d696fdf4cd5c5980009b791d8231c4198e5fea94c90b795e4f9c160e",
+  "drive_id": "1MQi-_gI8xjPJ7dE452iCz5wHYgu3cWr9",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B09.04.wav",
+  "sha256": "d45f85500757bcaa9fe77c0450b941ff95cfa4dc23041c2589a7ea101a79955b",
+  "drive_id": "1xTlHL_VSP413lL8TuucaqV1zUAOZS6yA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B09.05.wav",
+  "sha256": "3cd90d1e2a09962fcd5cca84a2714ada8a692947f322f2d0972837645f84262f",
+  "drive_id": "1pBJh0pf2rArakNGGdLGrBPt_to2ZYFUy",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/blocks/B10.01.wav",
+  "sha256": "02094c9f36aeb625750df1ad30c213921a4bba8e486735693762b62ac1ba35cc",
+  "drive_id": "1QdccQRUSv6t0PdtR50kYTlGfxk9cIYLe",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.01.01.wav",
+  "sha256": "b57176aa6a829e76124b7b751d5320d69868c0a36b13f4126f2db39253e0bb63",
+  "drive_id": "1us5f1XRKPYMpw6HPsmgR6AudyjYDpEpX",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.01.02.wav",
+  "sha256": "cae4a83dbd726a9f41bdc1b8dcaf728b282df052e3dbe2b718c883679a289463",
+  "drive_id": "1K6qPIC2uUc8fzA7e2LSqMRy6eiXmgbD6",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.01.03.wav",
+  "sha256": "28679685dbf39ac8e447cf625d454fbd9e8016fde65da1fcf7f9e8408f435500",
+  "drive_id": "1mpikxuhc62JtjcngyRj67LQYdLP8QttY",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.01.04.wav",
+  "sha256": "90042da37c559e5044c73e3608b22ee5532bbeede70812a7293d8547607cf258",
+  "drive_id": "1t9EqFcZSFADqr_DKTZxqdL4mQ50WtN7k",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.01.05.wav",
+  "sha256": "d7c87d2c6d89465f093970fc0b5b79c1d0bf8ac9835afb9e43c0cd5ac79dd749",
+  "drive_id": "1IO-gbW4YTRrCwwqx4az9jLsViZjuw2N9",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.02.01.wav",
+  "sha256": "20fe1118c3988974148814cbf88dcfdfb8dfbef5049e8e0e7de4b82c4a0f165e",
+  "drive_id": "1s6QKzK_oduJ8M2xXWyFzNEtBMRHwvqGX",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.02.02.wav",
+  "sha256": "a67d80a324d8db594bd3276ba9ca50eaef54b98e5876897b308e5cefa8f2221b",
+  "drive_id": "1pjW0lBhOQfzWTnIhaoFayXwAROgR_yh9",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.02.03.wav",
+  "sha256": "f67a3cf17a4d52f600d4948d62c84464b2a2a7983a755fc9d20d49f264b423cb",
+  "drive_id": "1m0ckGgdj2f3TZrG-o1v7WZm5BaGHfxtu",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.02.04.wav",
+  "sha256": "9c7ae62c708dc9a77e89b3602f6746032c94b6172e02cf1c17579bf50df1bf4e",
+  "drive_id": "14AcnDDmNzgTIpZ5W-4ynf_Vk1ZbrSowP",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.03.01.wav",
+  "sha256": "66e21f213725e22f165ba30d961e40f37b53e462fdd28b744564600af13848ee",
+  "drive_id": "1lucWApc3yr4ZFlhuHze8bmeifQtMX_pA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.03.02.wav",
+  "sha256": "7676080e9a1207c8f9cd5eac7b54e0b40d63c62ee94b16509a9b91877f5783a0",
+  "drive_id": "1uORgbi84EaAjduLgCg-_g9juoYa_61BV",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.03.03.wav",
+  "sha256": "4a940b9c81499829b7895293b8e04c077972d31d5e1561c8f39bafcb5a3cefc4",
+  "drive_id": "1ONNZw6edFbYUxr_X--6QZnQ5F4RSZv3D",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.03.04.wav",
+  "sha256": "e435c1a3b2a733b223d48843b72b4f7ca5a60ddf9e0f50ef3f5740610a98d1e8",
+  "drive_id": "1M6-C8z0iwtmsAPFzvNYB7FQMtQAn-ZJh",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.03.05.wav",
+  "sha256": "227b57f05eff5c19e2b8a37db1852d8377da833336ccb4efd4a23f42fbf38af8",
+  "drive_id": "1a25fQq9qfPvYvGBdYjV3neCyIO0hhOFB",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L01.03.06.wav",
+  "sha256": "7f1ea68f4df0df875774b813470d58dcc21a75d8af2f4dae3e40a8f84deac49c",
+  "drive_id": "1D_4JIp7qJbodmto5ZPcoyRa2hzaHuEGa",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.01.01.wav",
+  "sha256": "64dbaa557eaf7335c3196f9608f024b0cd3daf57ae7c6af88b850ed32c6352ec",
+  "drive_id": "1F3CcPjMhTo3_nJlpDtBG4Bfycc3x8hyW",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.01.02.wav",
+  "sha256": "2a7a5cc841cb92d5f68d44c9109201a15701a8299d1b3e7e97a06b0332bb0e05",
+  "drive_id": "1T51xvnC2fbEcBBH-wzQuPTwAXBvoXtE5",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.02.01.wav",
+  "sha256": "8a8fcbba520cfc0fd77ef98e1cdfd7a153353f1b41e7a4b8603ccd73f491e30b",
+  "drive_id": "1ZwvyBwPtOFEXxpiYNCNpQXfAio5FfVgw",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.02.02.wav",
+  "sha256": "4aa900a04fca1a9bf0d9f721aba4c589c9a3db5f3afd78676bcc7fb1e2e1f6ce",
+  "drive_id": "19p1fKaQv-5iWGL9kf9aSic4UrDZ5jom9",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.02.03.wav",
+  "sha256": "89883e738c49740150a50e686c96511d22234a2e1053640bf7f64fec9d204d49",
+  "drive_id": "1QckLrMwWZFvpSCyKg2M1EY8aTQxLk6n0",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.02.04.wav",
+  "sha256": "a620ad07e212fc9ae96deafbb2386ec098fbe0d8b79de2fd0a7dcbcf31dec37f",
+  "drive_id": "17tCUQLLcOeeIEx-S79cxPFhbtQidZ4L6",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.03.01.wav",
+  "sha256": "d39004999d10da2de401fc05a4f0944e909691b47401507ec48d1f326122f45f",
+  "drive_id": "162OzFZ1xuES6GLJedfXBH7BWRLVv0jz3",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.04.01.wav",
+  "sha256": "5833074c855672f745092e18f3deac7e362d86077a34d89c88892149f5a1af4f",
+  "drive_id": "1jwn-Iv-l_dNWj4Hmh4jfJnbTTSttbwf4",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.04.02.wav",
+  "sha256": "a0c0be9741af4d8755d3629c2bac8fbbff211eeffdd0ebdd9a184ab8cc42e877",
+  "drive_id": "1-TnZc5BG24GvbWFAbLp1Nk5t7Q8nSgm8",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.04.03.wav",
+  "sha256": "d2bca12f6c1132a703f86632131a7920101520ce9d7cd76a5654ba60f4735c57",
+  "drive_id": "17v_Euq9u4FqjsiIk0YZokcuGOhNwSYeQ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.04.04.wav",
+  "sha256": "931122e9a92824906c311ffc10ffe18d7f6796249da7787a87586db3107b5dfe",
+  "drive_id": "1j6LrSNut7IhN6aFTOa1vXCPFcnmOpyD_",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.04.05.wav",
+  "sha256": "0d02923fe803d46a26afb386cc79e553515e0e3ba64a46df3e70eb336e1fc19d",
+  "drive_id": "1HZikkk3RajU4c2CJ-cZvYQzOfJ5xXa6S",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.04.06.wav",
+  "sha256": "4f0230fa57a412b5dc5d82568a65766154003dd2f3ad97f3836d5bb5dc573a68",
+  "drive_id": "1kgrFxFZtCHtvF2O9ZoDhK_F6Iqy51Lt_",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.04.07.wav",
+  "sha256": "9ea0b47b6f3e7c318232ea1542c2ecd893a4d2b3d336389059a3979d81d4ae35",
+  "drive_id": "1pJg2iBOB1BAuQGKlpb5kLJ2HzywivSqz",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.05.01.wav",
+  "sha256": "75e485225afa96c7acbc58b04760355426fe48f7bfdd219363435a688a191e37",
+  "drive_id": "1m3361TRY1N9if8a3y_knRRWH-S4yioTz",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.05.02.wav",
+  "sha256": "4ae0aff52eb74fcc217d7bf38f8c840f515a466e6b6a7054c2144047387c627b",
+  "drive_id": "1HIqoLlzmsKuKygcoHw2bwV-UuOd7KCGu",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.05.03.wav",
+  "sha256": "88df3073f485f0b7deea943f76d5bb0650a0621f67ad5dd01859852765ac0f5d",
+  "drive_id": "1VIaDinA8fbIN6bE7Zjz0UNeCqpJMGWSk",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.05.04.wav",
+  "sha256": "4eede6e475c19d853b0775367db81bd9a76d93c4b44fd28b87313bc7016a01e7",
+  "drive_id": "1NImOdhliNcyA6KSTjRGIG_BTMI5txpr6",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.05.05.wav",
+  "sha256": "1daebe2e1676ad57ae2d8e148d7def118a1af3e9512e579b14cac4179c8d2ec7",
+  "drive_id": "1WOQYqysOfMWXy2PiLDZ-VvUgguYcc2dv",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.01.wav",
+  "sha256": "a1f20de812eaa9e99db2bbcbf3a7738845a20a6ea1a8442775dfcef1881c41ed",
+  "drive_id": "1lRULOwMGI2b8xFIflDVB9fOd_jjtb4VW",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.02.wav",
+  "sha256": "7a9c32a583ae2d5f2575981287e64e8a0493985fdfcf77f58835cce6e3c772ce",
+  "drive_id": "1m-bLa8p-My_MMKPNEh_0xLJwBvXyslEF",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.03.wav",
+  "sha256": "9249ea1aec0af13d670db835a976f8b141df91fb0a70fdee1ecbf5673562c740",
+  "drive_id": "11u9-sOrQiUyNd_vvlov41cwa5YlLLgSs",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.04.wav",
+  "sha256": "bdbc5c1865a6e48cb89feaab4a3bb69b0206474b2fd2d2dcb17d3ab507f8b7ba",
+  "drive_id": "1DSJhkucgVDQxH5fN1F64QXM-NDIZmsTd",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.05.wav",
+  "sha256": "0a4ee72aa7e6d6e5a636fec3d9e444a8b308bb0683fb89398fd6de190c6ce42f",
+  "drive_id": "1WkN1LNYtfaJjFUt6B_QEu8Ps7GN5izs5",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.06.wav",
+  "sha256": "12057088495330f756026dc7ac77c4c903de46f1b0a6bc7ad5157b3d4de76b70",
+  "drive_id": "1m7fRVMvfvG37TR9aHHDwZQ6_979Mbue4",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.07.wav",
+  "sha256": "80fe968cbd175755448aa6c6f7eedc595874fec3a0435baf51c9a89c44377fea",
+  "drive_id": "1ePBtygRQjPt7jVYC0slFW38WnKh2NyL9",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.08.wav",
+  "sha256": "391512b5d76f5a5d06522dceb2664c927dcb069ea1706b4f1cf70a2966f866cd",
+  "drive_id": "1zDfbAsiVbXe-JLfUib77JuETZdhO1dh5",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L02.06.09.wav",
+  "sha256": "5db34825327e58604fb50a362a004e1d4f2491eda54e681330378d39aebb7bed",
+  "drive_id": "1aqkXC1S0M_Qdizn4-6-kaOx8G-Dzpvhq",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L03.01.01.wav",
+  "sha256": "b51305f031c6a40e7b74935f5b4cb72ddb30403b4c43b5a5681acd254d8affae",
+  "drive_id": "1rVxqkLLkhuDAwhhPdMPWHzFnrzzb2dW1",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L03.01.02.wav",
+  "sha256": "5b29bae0455d8e6f6e9726a5f4ba04cae255d7fa62f83f62966b3f5d1b0687bd",
+  "drive_id": "1H2YZ3IF8wS-yyCIkOowJGbW-S2JDSivp",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L03.01.03.wav",
+  "sha256": "74e38a14e2d0dedf4955f2a69bc323a03d5d944c083ea6766c16e565829ef093",
+  "drive_id": "1VpV7ZNJ5RD7XBgXsIqHoY-P9V-PWLAOO",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L03.01.04.wav",
+  "sha256": "6beafce4d095b66b4c145907db1c4dd220c6522e49514643c54257bf768c48e4",
+  "drive_id": "1sdVBhLysHBxMUvZRPbvcFuyvPeavs8BL",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L03.01.05.wav",
+  "sha256": "4a011eef5fac49e90aae904af51493694cad6bfd487d094726aec46efa9a0b86",
+  "drive_id": "1ewjncwELicBMa7F8vYLSs84cIZI76_RD",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L03.01.06.wav",
+  "sha256": "b42cb2614b313c79bfc59946eb2f868091ec63fb3cf97e8e5fa317ca1054d12c",
+  "drive_id": "1aLC89zxcGvNu9g7QanQt_u0sxDt117Io",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.01.01.wav",
+  "sha256": "074742c7d38906738e6ae4c472600151ba3cfde32f78ce4c575b164a0492ae14",
+  "drive_id": "1DqkFwMEvB4SZFomE_Cs3APAodGXIEvgJ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.01.02.wav",
+  "sha256": "3cb9c8b45fc1153b07bdb910db0291780eacdd8fdc586dad312776e2a15b9c5b",
+  "drive_id": "18Oe68HOTXk-rZRBNmTZixcqDQApOP5Lf",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.01.wav",
+  "sha256": "50b880f53f714dc751b92c7db1a53f94cadde20f0408b97d363e6eef02d0fd7e",
+  "drive_id": "18UmkITbxENRuwIMmE_KlEzTaexGPkKJX",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.02.wav",
+  "sha256": "1045e29432c856bf3dc878de999f5ca30010a962dbb97848ab3d280949eeeeb9",
+  "drive_id": "1nDSaRozwt--JSmYM4yJHfdWj_utVhm54",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.03.wav",
+  "sha256": "600ab98e74ccd81d785b64d177ca0e7f94f7641c450af558172314d88c041e11",
+  "drive_id": "1zxtm7COCM22jjRqCBvDXGppb84XpMQ3P",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.04.wav",
+  "sha256": "b1d48630929f9bfbe92f32b9d54c0e5cad6ae9c69736892b82a75c0524d32cc5",
+  "drive_id": "1xH778bxY0Hit0uCqg1StOTk169voYsgH",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.05.wav",
+  "sha256": "5334c39b56dae654bee2befede64b0a38782d9aa2000fdfb2e6a95b5632fe90c",
+  "drive_id": "1eWyHgkYINpOdRPkap-t1mGXZW5xDnZjX",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.06.wav",
+  "sha256": "050f5cdadf51fc3a3dae6c020f196440db963a070b9efb569946891f0118a213",
+  "drive_id": "1h3eIOoDzFx7RuiJOyPwVU7eD3hkgojVY",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.07.wav",
+  "sha256": "69d6f67feb8e7fb9ab28423dfb959412f692b63e4301de4b2dcba0c56462caa4",
+  "drive_id": "1DzWgsf9U42iZkqCVcmqIk1pXp-uy6v_R",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.08.wav",
+  "sha256": "a7711116441b22e5a3342ff2fe91543366014c722f0456937eb54890917baf17",
+  "drive_id": "1Dbj2oGiBzRkmxtGAG4G5H-rzPbjCXElT",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.02.09.wav",
+  "sha256": "4328d85cf3d684847b89764ba29ea1e847ae828a4ad5adb642827dae2a180a74",
+  "drive_id": "1IDjz-myks7JDEbB5abqWR__FWsda1mvZ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.03.01.wav",
+  "sha256": "8a820e1c6727cb23616a0ff1a3fd19ef9db95c46ec0dabf97ebddb0285823356",
+  "drive_id": "1E9Vr2nW5vcZUlYLxZd-F-Hi8pHE2FCro",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.03.02.wav",
+  "sha256": "8b7e6733baec20ea45b311b0de0b245040f24e83a0abea51e3eaab119f7dd876",
+  "drive_id": "1mS496haAbxTatEAcSJ5fCaao1F8oJHpC",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.03.03.wav",
+  "sha256": "1d42bff7dc1a86ec6617aedddb9272b76bd307eb531d1e8c6a01aa9e544dbd3c",
+  "drive_id": "1D-FiQU5d_vRyuFs8b7eyEfhdBpo4IyBn",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.03.04.wav",
+  "sha256": "2873db3eb61139e44135ef09598fcae4bad288dfd4b327af012d31693b0e0b7a",
+  "drive_id": "1lt-9WjU7idniJbFAwgdN-2Yd227eNWIg",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.03.05.wav",
+  "sha256": "c5c2c0fcebf498d527c106cd6d6eb2073b6ac9e46707852bcf4453648e2e9c76",
+  "drive_id": "1KL2r1I_CeJYUySumVy15XJblmzIFwdHI",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.04.01.wav",
+  "sha256": "3cc77bf2f8e68d9a96603f2405e68a750a05b0b5302002b98722421d34ac0d8f",
+  "drive_id": "11wsst8grZsLi8_UN2QGCc8HHYdOd1a-A",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.04.02.wav",
+  "sha256": "73cba304b8494116184615d0e6e06d11c547885f409d7f37336457abe90d2435",
+  "drive_id": "17iUWsxYYAHaQDNkJBors4JuK9KiuwXHr",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.04.03.wav",
+  "sha256": "5ad5bf11c985b1183fca19f67fa71ac37e3c640465e6fbb3158c448f7be032be",
+  "drive_id": "1mUHyapQ5J_XZZI8gVcryUj75oI7tre8N",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.04.04.wav",
+  "sha256": "9b05a0f0d1751cdbab272428c4aeacb62ddc8909eced8fe2fa41ff39738e41ac",
+  "drive_id": "1Auo62itxuOUOLi4I0_AxuyCt4riHZ72v",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.04.05.wav",
+  "sha256": "372d3d55e6d3a520ecef8684db410c19367c1c20b5f93c1e3c885c882a4720f3",
+  "drive_id": "1sELqNjxEAAxbfXguKLxoBPahV7vC8hNE",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.04.06.wav",
+  "sha256": "6d107b85dcadfcb55f2d54be0b80418b3b119a607338f10a9c72ed4fe4dbc6e4",
+  "drive_id": "1Et_ovdIEblfPa1AW4QdgWZtNyAy3oR2B",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.05.01.wav",
+  "sha256": "50f2f1dfb30911d1933f1e6f2cce5ac427ebca1572a8781614af8f2d6ac4696e",
+  "drive_id": "1-kmHtvHJp07nsiWeFHAYShScaPMDN_Mt",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L04.05.02.wav",
+  "sha256": "c4194d8d9f7fbb3b20fab9a3da6eacd272de596b215ef80d577d8d6881565ad6",
+  "drive_id": "12H5NebiDS3BhhWX8m1p4X4rVZZcyZd2J",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.01.01.wav",
+  "sha256": "b37e2b34ff47e52d8003fa3d70df470aa5163b5b4dec4f74a7525c42f392ebc1",
+  "drive_id": "1RKeZGFot2lX15ocpnu4XNIaMzIj-ssyK",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.01.02.wav",
+  "sha256": "fe55e52580c1d6dca2d275d860ffef20aa20c65c23b762a19a279d8381459a83",
+  "drive_id": "1FtxIX6JXq0ZcH1Ub0tvUCwfK3UBRPPT9",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.01.03.wav",
+  "sha256": "074a7e2a2534e18eb2f762cfbaf850faf7501046aa2383a825d39de6abda5ff5",
+  "drive_id": "1tY41chukPxo0E2mTfu84OfXWm9JXB4FB",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.02.01.wav",
+  "sha256": "1071e83102f031bb71688c850a81fffbfdd8fb0ce52540d55ea1602f83b50506",
+  "drive_id": "1HbNoeBjxO4hb_Lrpcr-kiWlPdY-kSjjq",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.02.02.wav",
+  "sha256": "a1b4aa708a1538dc71ab7c3617f8160b94d12509b461386cde30bb52278ee610",
+  "drive_id": "1ta59ZcX68aTO82HJGZFZXU1701eRJsaA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.02.03.wav",
+  "sha256": "29dd64b0b4c396a591ffb63fff742de1c9bbcb873e43b88ba5bbcde1de123129",
+  "drive_id": "1Lp6LESWMckmhpUCZMnVpk3Qm-cJJYuwo",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.02.04.wav",
+  "sha256": "8833abf3698fce4a1e74b4fa6ac3e738b9531a41914ad47ade2fe2bb4789c1da",
+  "drive_id": "1117G0rMYWocqbyUKVvFXkw2lsVzmweAO",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.02.05.wav",
+  "sha256": "e65c9a1847cc51a0b46b9fd0e449723f985af9c1c922e9b166d02e6c5d8aee81",
+  "drive_id": "1lYkr4NamP-ljkj0y0-PDQxMBkEhj3vWT",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.02.06.wav",
+  "sha256": "a84328ec2c03127128df9e9050502ef4d984a8a6af23dca129133e7ec6208486",
+  "drive_id": "16J5665XvPWOxAYBqfeneJw1sElyHwl8P",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L05.02.07.wav",
+  "sha256": "c3a050192665023ef273fb0cfd0a06519206c0396adce760bf389ea9491bb9e6",
+  "drive_id": "1Kk02qcxASRqLESriUJqLtnO-v8MT8KFt",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.01.01.wav",
+  "sha256": "9f9c90b235e02327f5fcac956fbf5c08112b0a72c237bfd984b186b7c45bf264",
+  "drive_id": "1blkwYMcvKb6onABFjfGHwr2olx9vyO2G",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.01.02.wav",
+  "sha256": "8bb4b016edff85f9d17f30e53f5cf0b020ea7522bd1acf9d80d675d02199b06b",
+  "drive_id": "12bCuxyiTmEwE7Pr-VFO1RHkWB6npK_sj",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.01.03.wav",
+  "sha256": "5e1d8a8ea7677e72a1fd81e5e929f4bc5f38f4e6d0caf05aef5762986f33da39",
+  "drive_id": "1xDmRUo99jMB1W4GLLJGlUS5wAvjTvxcs",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.01.04.wav",
+  "sha256": "04a621f79e38adc0a8667e918431c3bc48db26f047470b5aabe1692920db61a2",
+  "drive_id": "1ij0jmLV1M9bYzmH89P8nj-4BEWUJ2MMI",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.01.05.wav",
+  "sha256": "6fec1a9ca2553ec8a8c580349f9427aaed03ab2c37bd14b3e87ff9ad9d4fcabe",
+  "drive_id": "1LEcJn_hOkIrYag3U1FD0un2SnCjA1cyZ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.01.06.wav",
+  "sha256": "9ad7b166fe0053ea160fa12c57401a0a7a26e090309a353df6c444e2cc0bdb72",
+  "drive_id": "1r-XUBJEb8t-7VeLO-GOMuPImLoS8cZ_-",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.01.wav",
+  "sha256": "8b309a8cbca5a9e135a14dd38acf9b4590cfea0e1acdf36c5ae93a656765a939",
+  "drive_id": "1LdNvqu3Z_uPpYLxN2omtIcD4wuhVydT_",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.02.wav",
+  "sha256": "ae5001d800e4eab768260e21b08faf9dd319419de2c5f7d67a0196c762123438",
+  "drive_id": "1EOZfT-ASYpLBM11iwfW7NxpphOaLE0vZ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.03.wav",
+  "sha256": "235087cc553c3ae17a05a1d9e6b63cc72369a1cb08eb3d0900c7e98c68e46a37",
+  "drive_id": "1S1YlmwFdeenm4JqiMNmZ2ARNPgznSacA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.04.wav",
+  "sha256": "b8c4647b6c074cd563dc0adc82ad119cf7f1d003305cccf5956e9c52a9c93917",
+  "drive_id": "1CedhAs56SQXoOqrfo55QBUghZwOSS-9h",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.05.wav",
+  "sha256": "383d34bcada95e845581cd216fa4d4dc100b609cb1183a6b91ec1f7db8a7052e",
+  "drive_id": "1eBfyNubPw_19k0XulSguEvWFWUgN8Gqd",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.06.wav",
+  "sha256": "1faa9a65f156578339709309f34ea53479652ac1ecee80a470695c8878839113",
+  "drive_id": "1scx3cqKaqjRrla9gE8UpB8bfqrzMQqGk",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.07.wav",
+  "sha256": "5ac27f24d184e305a80353780a9e89c465fe67e38d1dcd7effa6310d7874911f",
+  "drive_id": "13bCJJcFTWb5vaJjdcozfTiP00Lz1L_xX",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.02.08.wav",
+  "sha256": "b16d7deabf1b4ea01ae4bbefd234f1a370262a6cb96b8e52e0cd9dfdd5f8f555",
+  "drive_id": "1roqIDbWTPtDD3djFBprUI582Tj9Lq2nR",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.03.01.wav",
+  "sha256": "50b2654aad7e3e3452d1846fb6e0864877bed67c6c6fa23d6f6fa74b45554fc9",
+  "drive_id": "1bBQnhsS3jt2CKLWnB0mc9fiM3zRqLHL-",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.03.02.wav",
+  "sha256": "9387f1c8cdfa5a4a983f05c4009b573bba3e6c8fe414e805dececff32a1e4b8f",
+  "drive_id": "1On64E1HYP9mAaEDrSQVGpjfCVXK2QpRj",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.03.03.wav",
+  "sha256": "6bb93eddfdb5a4867a516f6e19f056d374d1f156d85d51d63318a4e926348068",
+  "drive_id": "1WV5ZlAowUhGwrv4FVgHuGOcmZz4toSiA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.03.04.wav",
+  "sha256": "95285da7612962395d6ced5171455a20a3eaaa9bbc6f5d2449eb86d285030800",
+  "drive_id": "1jugwgR2c5st9BCRfp_N8LCT3lvKlBMkA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.03.05.wav",
+  "sha256": "3e6af0bb231b8fea5f1944549600eae653e21f161c4f6504699fce2751bf8171",
+  "drive_id": "15uObeZ800L_WSpcZae9OuUQPIQS-Dwem",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.04.01.wav",
+  "sha256": "1a3b224390b5961c8de4378532ac8566c8c04acfd3044083556d48f72ad20df2",
+  "drive_id": "1IyG9_7nVgDBbk8hBxQkATcN0oDy-l8wx",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.04.02.wav",
+  "sha256": "c8ace6503434e9a8dcdef4c9c4cfd6ed06b81d0b1c520a725ab5901b622b12e8",
+  "drive_id": "1T9Tu1IBX1hK9LP8ngiQmnbAWYukHOIG5",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.04.03.wav",
+  "sha256": "d4790429b52f5f77418687436509a7c5fc8ee195d708456c7505b5ee58be5b2e",
+  "drive_id": "1lDykceVIZWnZOxRtuvwdjtWC0xgbSbdz",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.05.01.wav",
+  "sha256": "10aa4c429086da927e6077950d9dbbe9cc86c0a1c18a485c40a8cf663206fd45",
+  "drive_id": "1ewiMgzMbFl9vIjgXkfGsJ4aNKohhm27F",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.05.02.wav",
+  "sha256": "637054b692c4ea20edd7cbca5f9eecf0240dd8fabc89331c110cdce2a2338c3b",
+  "drive_id": "1IFfVFZci8zaiFlyeIFYYDqcgUEa-V6xI",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L06.05.03.wav",
+  "sha256": "1459a14eff78e0635979a7028618a55344788a6e2ecffd2f8669588201bdbd21",
+  "drive_id": "1FTTa6AKRo2EhlctCS6NQ2zTmY38HVx-z",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.01.01.wav",
+  "sha256": "c975a0cbed066dd2986c25674f9045638baa260737c45c79b46aa8da1360821b",
+  "drive_id": "1-4D7OD6i8yMFpHtdiDTjjC0avBiHgfBI",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.01.02.wav",
+  "sha256": "e14d537005868f316b1aa890dba8eff8665424103a01fe75b5adb6681c7bfb36",
+  "drive_id": "1nRZqSDVwjxx2i2HaX9pGW_DXevh7BSX8",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.01.03.wav",
+  "sha256": "c9d947fafbc6fd0bca951982ca6f6eeb16743d1ff2c16f96dce35ab8a05f1f35",
+  "drive_id": "1KIkidGHbUgg0P2XCf3f8TSX8MjRd5Xdm",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.01.04.wav",
+  "sha256": "4e799dadfdb60888cbb738330cbca8008efc842e694d033bee374cce8bda0eaa",
+  "drive_id": "1zr7JuHeE2Qt8WdtII7xmrFxFAIc_8R_j",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.01.05.wav",
+  "sha256": "4bd26351a03518f10b1822aad0566211d1f5cf2cc9ebf493fba1ada3184153a4",
+  "drive_id": "1Y7TI3Ag3kedh1_H1EJwIx893lnWtkO2j",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.02.01.wav",
+  "sha256": "fe47d56647213993c75fcc5b4b29b115478b61c3568078a2dafffb6dc6bcef0f",
+  "drive_id": "1GGr-w85tri8oPOe7ozt81WCJmLWg1BxD",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.02.02.wav",
+  "sha256": "1c784900ea49d5ec25b95f582f09267c087009245ecc612fb53d24a11c5c31fe",
+  "drive_id": "1yRp9RANWjt_S-4w0exeuwz2-bOIi6R1R",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.02.03.wav",
+  "sha256": "2a19d574e0760c93815ad75f53d480569a64930976ea0e2f71a8c6a5ff004a4b",
+  "drive_id": "1l_rl01SnFqEc0PcwpK7HQxxH8eXQfkkb",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.02.04.wav",
+  "sha256": "1917d5497402b6e78b13947b02aaaeadf16b892235477f8dfb3bbbdec9ea68df",
+  "drive_id": "1AS8c8QANIyNobA7aQ-YxCKepg_iAVgI5",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.03.01.wav",
+  "sha256": "06be2261c1e35f56587566927ffe9f19411fdf89da00ab9426b910c9c18be911",
+  "drive_id": "1WAA4-CwnVBHcbB4GqWsB6PTb19wQcei6",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.03.02.wav",
+  "sha256": "3c7f57723db0cfe7aa9bcf44367b332b888db31ed8e77449416450b5a6703053",
+  "drive_id": "1PBMjpx0itNYubEYXOqF49neRWfcZQVzz",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.03.03.wav",
+  "sha256": "27fc6245ccb8026c17ebb759cb2163f16ef93d98ee31e68e51f7d27658658616",
+  "drive_id": "1Cj3x9u_3OI1XCrAqegdCTe5gGePaonLs",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.03.04.wav",
+  "sha256": "84dc6149c131e3d17dc2ab879ab64aa7c7c82f1f126e7c5ed37343ee5aedbc4c",
+  "drive_id": "1EFPU0hzGclgxhggI5MZ00Sh1mZuAtQFN",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.04.01.wav",
+  "sha256": "b6f21423b1075ea0f07dc1c62ce2416a14200966efadb73c6d1213e0fb9d23b4",
+  "drive_id": "1FRQtwWbIK7Q2xWRfn8dsDWoN542fuC61",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.04.02.wav",
+  "sha256": "c3c30d9b90d30e59a4bdceb469a37792c7cf56671446a4e00b87db63bb49000a",
+  "drive_id": "1IPkoaigk0atwfAkDSqZM1j6PwF6jlKXl",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.04.03.wav",
+  "sha256": "b89ecea2d8849b6a6b6a873c9040b855ef7fa8e39a907bc62436960add84dd14",
+  "drive_id": "1ICxzBc1lXO2gs6uHx4RCTSwSxVyKl5YB",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L07.04.04.wav",
+  "sha256": "077f00309a877830b6639caada1f1df7e7a0155ee50e226919ac3a7497f683ed",
+  "drive_id": "1e74n5XHW4gy9rZbU5s9_d7z1HM1MduFh",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.01.01.wav",
+  "sha256": "f051ae4374a9c13eb6088daa17808f5bd5cc828ecaf3a1e71bf05662fa4731e5",
+  "drive_id": "1XOeYx12fq5u8zskiOuo1NGAVqk-BRG4u",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.01.02.wav",
+  "sha256": "b30a5d13663de9195d98c807ce5fadd7df0efd240be012e982bb32fedb9acc3f",
+  "drive_id": "11fCt-VQK02DfFbcC5uTv1PEYjpXyuoc2",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.01.03.wav",
+  "sha256": "e9e14d692612a2ca6783864ddf9e6717f9cca5930c7f30acdc1c9b539391e632",
+  "drive_id": "1n5WVJKc-6qg6LRNVJ5qYv6lr0YsPeTPo",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.01.04.wav",
+  "sha256": "26edfa796ed35583183df439a748135f8f5143a961ee240219c9cd5867a47bf1",
+  "drive_id": "1dJ6q9mfVoyBVtS6ihtiugvTvnOGX_xJv",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.02.01.wav",
+  "sha256": "b317d3093ca1d164257be92728f3c7e51d811d3cab92cad4f70f87c532dd858a",
+  "drive_id": "1iDjtAFb_FtI62-5TPWj93dbQCW1J8kNj",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.02.02.wav",
+  "sha256": "892b872d52fcdd6ec7921dee6c5027d8047571d3ddf2cabbe9b21b78669626d9",
+  "drive_id": "1DCmuRQf1jmUE4xJZr4CJe7tD7goFVnVG",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.02.03.wav",
+  "sha256": "e22a3ae6fcca17d170aeb0829e198809cd338ebc51cbb5eb586451c236749264",
+  "drive_id": "1a4a8nDIVoYTn5bxtIfFL0AuOZ9pICyRo",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.02.04.wav",
+  "sha256": "b1c4e50e9f096baf44aaf52680e27d043b4ab369d9895784e355d4761d733926",
+  "drive_id": "1ixm_JOdi3GvulP3OzBsqO_hepEMSHxFQ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.02.05.wav",
+  "sha256": "f9409d9c99ba87f4a625effb4733860067749d314b4eefc480075dc6b59d067e",
+  "drive_id": "1erilU-Kg7Zc2oBvSaOYfAXqLf4-OqBhw",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.03.01.wav",
+  "sha256": "672af77ff52f2971b502264519b56920513c8e3a0054aa308bea51d87c0739dc",
+  "drive_id": "1ZDy4CXD1ytjGBEOihrzwhz94tzqOBtPU",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.03.02.wav",
+  "sha256": "39d40be15f96b7ac3344f489baf2ec062beb126ec050f2cb20dc46eb1da85140",
+  "drive_id": "1jM0Bi3W05ffXEaTQp0TbiRWygudccS17",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.03.03.wav",
+  "sha256": "da8aa79a515a220f469086438c0fd7e21c1cfaff66eb03cfdadd40630ee8dcd0",
+  "drive_id": "1iK71__1OMd6frne9WVnYFLynI-DnZrFc",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.03.04.wav",
+  "sha256": "d7cfd574ff0a49c36e98a71a8beca166d9d553e4a698b78ab3799216907ea45b",
+  "drive_id": "10qapdNQ-OvtKNNUyKa60Myl37fQbhDs6",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.03.05.wav",
+  "sha256": "1b7c8466d7870bc3ea5f2a1173f3e07e374e53a4c2a8aed5921d8a72ebfaa36f",
+  "drive_id": "132or2HANEdnBbCFjsuTEujQTBV4A1QE5",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.03.06.wav",
+  "sha256": "23c798938c91faa0c93da1b1fd64337de48e126d0b3c527a207bf9c88e8e4223",
+  "drive_id": "1GocbMbHr7WMpW7LJuGCXVTXO8hy0HMlU",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.04.01.wav",
+  "sha256": "7dff01a97ed2d165fb71921e5aa2bf9baf4e901cf0a0a2655f70e378ac24cf42",
+  "drive_id": "1e2uilBDg6hTZbneU7zy-ltgjIUkICDzG",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.04.02.wav",
+  "sha256": "90042da37c559e5044c73e3608b22ee5532bbeede70812a7293d8547607cf258",
+  "drive_id": "1tjDtoDMKhGjlZ27O_dqx-7eXFmwVjyn0",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.04.03.wav",
+  "sha256": "023db107c1ae7d0efed033e3cd9c880a67abc41023c85c5b4cf22101fac2825f",
+  "drive_id": "1jLTDJhjVeqYZMqrHg0jfrT1d_wdbmjWd",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.04.04.wav",
+  "sha256": "9c954dde0bd78565303cab2eed0acc8b8a577c8c7f57be573d785103779c5d77",
+  "drive_id": "194ScNI3fOT2jRpyGLxAHXc-Zwos5cB4F",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.04.05.wav",
+  "sha256": "e687757d932b5847598bf49f4340ee695f83b383cabe79cef04cab98d21d5b31",
+  "drive_id": "18pYY5SLURuIOFd0GxOBU0Be6SGxj2Teu",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.05.01.wav",
+  "sha256": "484beb4007405fa947f2b5d6b6901f8ee799dae98dcdeb97d682344d8145ed62",
+  "drive_id": "1ktzKwzLrwdW9QcjR4KYxmdH7ZIncDsRr",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.05.02.wav",
+  "sha256": "7b52ccc6e014410fde090093e1747cb191ed2e5a148c88622b687372af3261c6",
+  "drive_id": "1KULLSn2154BiF1KHhDQZjJUkcmNHKL-C",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L08.05.03.wav",
+  "sha256": "b15907f9b35652bd67ab16448c51e123339304bb1d974ebfabff591c4eb200bc",
+  "drive_id": "1RaxtDg_nf3SIjsMBQTLkgS1RY7FUQjqN",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.01.01.wav",
+  "sha256": "653164c85e1ce918eb6af94e0e1f1eb4ff9b5e51411318055ccfd62bd5148b0a",
+  "drive_id": "1F_YqMsuwxE7PXqNhppu81mH_vqcVIBG4",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.01.02.wav",
+  "sha256": "be70fe58294c69a8f8020f10944e1d73bd802121edc1ca5327b8b3c5cfcf768f",
+  "drive_id": "1aeHN-pSKZIIUAvf106_-BHJVxd-iJ70i",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.01.03.wav",
+  "sha256": "07f583c5bc7cc4ed36af056c209b45b0e85380e1ff030d7262f53b7f27cb777e",
+  "drive_id": "1tN2BxDC4MDd1VhEJWsvuTm7l0dPD_Tb3",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.01.04.wav",
+  "sha256": "3166718f1a766531a9e7e718622602a2093ccbabbb7f35879bb2e453b6c1890d",
+  "drive_id": "1SPyzNo4QjjxOlV1QBV9F61JDwS0-bMlq",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.02.01.wav",
+  "sha256": "25b28f26e18b1a8c69734f49ed21418ac87ae9448d3e4e405df510bac8aa8b18",
+  "drive_id": "10-mdo-Bd0EBhsxP3gHkj43ryT-sNHnPt",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.02.02.wav",
+  "sha256": "b7c0fb6abe6f5314555b57658f07582f2f59439ef2f84780df341bac77d23d07",
+  "drive_id": "1L8ccgo1vaWP9BnBlZudmLpmLNTwBa6GK",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.03.01.wav",
+  "sha256": "13118ecff97bcbeb20c5c106c49f7202cda0fe2927181f5b3cdbdfc5b2e19ae8",
+  "drive_id": "1GeQjQpx6DTHHatC9kXOlQ1uFKKqB8l8T",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.03.02.wav",
+  "sha256": "35ccbac80a23b2a92e1340742cc58c5e80f233acbc4f4e8d368f34f87ebec04f",
+  "drive_id": "1eGZIh0URtDS9UgaDwWwbE3uwIhH4UV-x",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.03.03.wav",
+  "sha256": "1f0721c19651027cd6d36570c7a0f6e6aee4c3b6c8654f171003c74adb8b17b0",
+  "drive_id": "1QA_iD7QEK4rbPj51hygxHA6qxfvCZUE7",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.03.04.wav",
+  "sha256": "83e4913e2f26fc3dd074bf2ecce2bbaf3a42fc018edbe03526f51ef872f1163a",
+  "drive_id": "1pTS-tz6DErEgacZ5I3lJkaw9qZ9GsUOm",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.03.05.wav",
+  "sha256": "60d04adfaf9f8fccc8461b8a73ae2923f32915d3b7728c2be2940bbfdffdb564",
+  "drive_id": "196xMK0TaR5v6Uy69I6I2fbGEbPSuI4YG",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.01.wav",
+  "sha256": "23ab7b1f0db763949f2c69c3e4739fb17e6dd64b7bb75d4c061a49412fc5eb5d",
+  "drive_id": "1o8NwAWz44MlGm1ogTUVlKsH17Vpsd1xZ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.02.wav",
+  "sha256": "1682c4727a222b07b993e80e0e7efc2f834856898bb2002697608c1f63c87d2b",
+  "drive_id": "1SL-4abo8o_w-xTWG7viAmRZeqoD19XOF",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.03.wav",
+  "sha256": "92ca8ba42171ed2342750276a9a40989ccf4120922169d71418b60c6dcd17960",
+  "drive_id": "1meBFsW8wn5f38EY3wvNPf94AoGYM-lEF",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.04.wav",
+  "sha256": "45530579c107a24cee8448f65e4faa455a710de2feb8eb0b291920c244692f0d",
+  "drive_id": "1twj0dzFt4H1c_NSjV3opfunUFMuQPdFg",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.05.wav",
+  "sha256": "c8da6ba7087967ce219afa3ce26d88021d4c553f1f24c8c1c09fb69265d983bb",
+  "drive_id": "1YIMcYw6sVE14RLuDt2WZJMXRUwxMu2vU",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.06.wav",
+  "sha256": "d699177f9aeb40ebe12b8cd2ccdcc7e2801a8e21c86a1a4813e1d20c21b8a874",
+  "drive_id": "18xOLdqG32Zem8FIzEjXx_qMfA0-dxShI",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.07.wav",
+  "sha256": "89b40ffbb241b2aab0a091d02b9cf766a000f3f38846d3664a7106bbfec4c164",
+  "drive_id": "1G76hMzi5Sw3EXuiO6ILHZ5Yu7RKIRPYI",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.08.wav",
+  "sha256": "17619174bbda57241a3dcb5f256e1fabdd3daa86a1cca0823b30889b4cf4e868",
+  "drive_id": "1U1zvO-1ONvwfqA9odSGW0WOCPjhzqJDJ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.04.09.wav",
+  "sha256": "3a771a50d5a6839b183138a3fca549748726ada2bffc4c9dc0fedca4741853af",
+  "drive_id": "1Dow631mLDhA-3eBmDwUXcLVaEd6-jBQp",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.05.01.wav",
+  "sha256": "a3908b669a1dea009e0c10feb6f752777bcaea75aeb4df72c135122b1c8faf07",
+  "drive_id": "1ganIjWxsVlOfA_d4rVy4H8ruAFF6OmbH",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.05.02.wav",
+  "sha256": "4475188d91323e169604c3a35bd364d146e941d42bb4444d7f8d730f203cfb06",
+  "drive_id": "15qSHQ92Um7c1jtoF8MP3iXOBTd_SbuPy",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L09.05.03.wav",
+  "sha256": "f767ea34a809e13382413cd47cbdedaa5bb0d51af09f9e23168b98fd8034d0f1",
+  "drive_id": "1eMWye8OKdCj2fQT_-8cvRIVh9aRQqZBF",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.01.wav",
+  "sha256": "60c388f84b95f3cf9898bbd83760ef246e825964f694e4b0118227d5d36f98e3",
+  "drive_id": "1hJ25Pz7SYHLzJc8LXy_SSxVoUfsXSNAQ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.02.wav",
+  "sha256": "43670796b3089f26363e6817b685d7f1f53a56f8435c5925c3b3bbae3b405b1f",
+  "drive_id": "1GrsfheY59-KQFMuQAFBMqvdgcarqnzNe",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.03.wav",
+  "sha256": "cabb13713fad6218456f3fd909143a97122d846ef48d9e84207f64087d408253",
+  "drive_id": "1cijpk4DHLlxNl0zc7PkrjDV1F0HUwvHQ",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.04.wav",
+  "sha256": "82c06faf5f77b2a10ac6880e6ee1208501cb44bda5fe7b2eb64f6b460f2db25a",
+  "drive_id": "1nhA1ieSbO3qVPeQl7gWy7BQtU06vTbRL",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.05.wav",
+  "sha256": "6ef2710890bf6d97a2cec68a3edf441fb59e6a39d052dc8ebfe8296d2c83575d",
+  "drive_id": "1BBBt_d2_VmNSyvG5W7tXmbNzBwP4sbPu",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.06.wav",
+  "sha256": "7463b079676670391101cbc5962ffd187ad3792a435aba25be8130459d1c2d15",
+  "drive_id": "1OMTogmCdc2DwoRu21GdPEQSc2d81F9Kn",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.07.wav",
+  "sha256": "fa0df05de383c16c1a632c7fc1e4ba54ec9fb887a55471d48b500bb00b168ba1",
+  "drive_id": "1ccsdD5nD9hMbrZE_FJFPHQAA7BoqL9Ed",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/lines/L10.01.08.wav",
+  "sha256": "f074fbdd0deb1bee6c7c64640afa4d115a44239349bcbfb757ee0a8969d73605",
+  "drive_id": "111CfIyPMOLHpnA3IXiASzGDHGlXnPtXA",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/voice.mp3",
+  "sha256": "6512949c71e569aa0b113688c3a3d788bf80f842703bcb02204fd06af236b3df",
+  "drive_id": "1Mh0J2WUoMJC7XSb5xZ_H_82m4ly4uFHD",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/voice.wav",
+  "sha256": "55615686b340eb49fcbebe9606117c9491267479de1cbd48166d3c7cb0545eda",
+  "drive_id": "1VT1jA8RP9ok1EdVpkmLTN96gi5GsO6ER",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2, final voice: narrator Qwen3-TTS clone per tone, characters recorded by Franco and cut)"
+ },
+ {
+  "path": "04_audio/takes/s1235/takes.json",
+  "drive_id": "1Ghh1W60ALWO1Y3UTI6HXmSipVhCr9Mk2",
+  "added": "2026-12-18",
+  "by": "A4 (block C s2): raw takes s1235, s1236 (narrator) and chars_cut (Franco's lines cut), each with takes.json and checks.json",
+  "sha256": "871a7a450114b98432293b4975ffb71728b60830e57778c0f75c1310d5bbc8a6"
  }
 ]

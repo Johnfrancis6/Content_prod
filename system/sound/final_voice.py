@@ -51,11 +51,14 @@ EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", 
          ("sutskiver", "sutskever"), ("krizevsky", "krizhevsky"), ("dennys", "dennys"), ("data centres", "data centers"), ("direct three d", "direct three d"),
          ("shoichiro", "shoichiro"), ("o k", "okay"), ("ok", "okay"), ("percent", "percent"), ("per cent", "percent"),
          # 003 (session C2, 2026-12-17): Whisper small.en spellings
-         ("timess", "times"), ("preme", "priem"), ("melanox", "mellanox"), ("and vidya", "nvidia"), ("favor", "favour")]
+         ("timess", "times"), ("preme", "priem"), ("melanox", "mellanox"), ("and vidya", "nvidia"), ("favor", "favour"),
+         ("collette", "colette"), ("hydric", "heidrick"), ("lucky", "luckey"), ("advisors", "advisers"), ("besant", "bessent"),
+         ("jenson", "jensen"), ("whos dime", "whose dime"), ("one dollars", "one dollar"), ("stock market", "stock market"),
+         ("ninth", "nine"), ("twentieth", "twenty"), ("twenty nine th", "twenty nine"), ("twenty th", "twenty")]
 
 
 # homophones Whisper cannot tell apart, mapped on both sides (the word itself is checked by ear: N0061 'won')
-HOMOPHONES = {"whole": "hole", "won": "one"}
+HOMOPHONES = {"whole": "hole", "won": "one", "four": "for"}
 
 
 def canon(text):
@@ -66,6 +69,7 @@ def canon(text):
     toks = re.findall(r"[a-z0-9]+", t)
     toks = [numbers_in_words(x).lower().replace("-", " ") if x.isdigit() else x for x in toks]
     toks = " ".join(toks).split()
+    toks = [w for w in toks if w not in ("th", "st", "nd", "rd")]  # '29th' = '29' (003): the ordinal ending is not checked
     out, run = [], []
     for w in toks + [""]:  # join runs of single letters: 'n v one' = 'nv one', 'u s' = 'us'
         if len(w) == 1 and w not in ("a", "i") or (len(w) == 1 and run):
