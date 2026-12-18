@@ -1671,5 +1671,26 @@
   "drive_id": "1Vokj3l8EY_Vnh9NVehfgcHD4J80Hnz2b",
   "added": "2026-12-18",
   "by": "block C session 3 (animatic v2: new hook per Franco's V3 note, 977.9 s)"
+ },
+ {
+  "path": "04_audio/anchors/A1.wav",
+  "sha256": "2d838e147b09ba78ce8b0863db22d383a574df2111176c8c03f5eacf852840a7",
+  "drive_id": "1yeS5FhJoAOBibcPkR8dErzK8AwatkRSi",
+  "added": "2026-12-18",
+  "by": "producer: TV anchor 'Jensen Huang' (hook cold open), Qwen3-TTS clone of an existing channel voice (Franco: 'prends des voix déjà existantes')"
+ },
+ {
+  "path": "04_audio/anchors/A2.wav",
+  "sha256": "d0bab6b5351d1d1abc956bf15facc9b57e0caf574f618ff4ad8c8acbb385d1f7",
+  "drive_id": "1kjjBUAqgDwmdmb6Ri50E2kjePv4Oy-cc",
+  "added": "2026-12-18",
+  "by": "producer: TV anchor 'Jensen Huang' (hook cold open), Qwen3-TTS clone of an existing channel voice (Franco: 'prends des voix déjà existantes')"
+ },
+ {
+  "path": "04_audio/anchors/A3.wav",
+  "sha256": "4db6f92ff00ac4447f0d193f47c68e0bd060257734c117a30b218b67597fa5c5",
+  "drive_id": "1YrVTDeNX-smB5wHBaEkTe04NlKDqa8VZ",
+  "added": "2026-12-18",
+  "by": "producer: TV anchor 'Jensen Huang' (hook cold open), Qwen3-TTS clone of an existing channel voice (Franco: 'prends des voix déjà existantes')"
  }
 ]

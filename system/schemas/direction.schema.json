@@ -87,6 +87,30 @@
      "type": "number",
      "minimum": 0,
      "maximum": 30
+    },
+    "clips": {
+     "type": "array",
+     "description": "extra audio clips (e.g. TV anchors) at absolute seconds; file relative to public/v3/<video>/",
+     "items": {
+      "type": "object",
+      "required": [
+       "file",
+       "at"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "file": {
+        "type": "string"
+       },
+       "at": {
+        "type": "number",
+        "minimum": 0
+       },
+       "who": {
+        "type": "string"
+       }
+      }
+     }
     }
    }
   }

@@ -1,1 +1,20 @@
-{"voice_offset_s": 3.0}
+{
+ "voice_offset_s": 3.0,
+ "clips": [
+  {
+   "file": "anchors/A1.wav",
+   "at": 0.2,
+   "who": "a1"
+  },
+  {
+   "file": "anchors/A2.wav",
+   "at": 1.15,
+   "who": "a2"
+  },
+  {
+   "file": "anchors/A3.wav",
+   "at": 2.35,
+   "who": "a3"
+  }
+ ]
+}

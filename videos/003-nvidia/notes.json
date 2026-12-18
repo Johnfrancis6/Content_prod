@@ -928,5 +928,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "revois le hook"
+ },
+ {
+  "id": "N0063",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "hook anchor voices",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-18: 'prends des voix déjà existantes dans le système' for the three TV anchors saying 'Jensen Huang'.",
+  "status": "closed",
+  "resolution": "Three existing channel voices, none heard in 003: A1 = 001 CH04 (export official, woman, General American), A2 = 002 CH41 (colleague, man, London), A3 = 001 CH01 (engineer, woman, General American). Qwen3-TTS 1.7B Base ICL clone from each locked sample, 'Jensen Huang.', seeds 1235/1236, shortest clean take kept (A1 s1236, A2 s1236, A3 s1235); Whisper small.en hears 'Jensen Huang' in each. -16 LUFS. Drive 04_audio/anchors/; timing in 05_production/direction/meta.json clips (0.2, 1.15, 2.35 s).",
+  "evidence": "04_audio/anchors/A1-A3.wav (media.json)",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "prends des voix déjà existantes"
  }
 ]
