@@ -99,6 +99,18 @@
             "color": "#1b1b1b",
             "tie": "#161616"
           }
+        },
+        "regulator": {
+          "hair": {
+            "style": "short",
+            "color": "#161616"
+          },
+          "outfit": {
+            "kind": "suit",
+            "color": "#3d3d45",
+            "shirt": "#ffffff",
+            "tie": "#5a5a66"
+          }
         }
       }
     },
@@ -128,6 +140,14 @@
             "kind": "tux",
             "color": "#1b1b1b",
             "tie": "#7a1f2b"
+          }
+        },
+        "senator": {
+          "outfit": {
+            "kind": "suit",
+            "color": "#23262e",
+            "shirt": "#ffffff",
+            "tie": "#3a5a8a"
           }
         }
       }
