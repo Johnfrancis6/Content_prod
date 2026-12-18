@@ -13,7 +13,9 @@
    "el":   [{"st": "feed", "t": "post", "at": "@1", "until": "@2>", "x": 960, "y": 300, "text": "...", "mv": [["@1", 0, 0], ["@2", 0, -400]]}],
    "shots": [{"at": "B", "st": "feed", "on": [960, 540] | "j", "size": "wide|medium|close|insert", "zoom": 1.2,
               "push": 0.05, "pan": {"on": [x, y], "zoom": 1.4}, "shake": "@2", "trans": "whip", "note": "why, 3 words"}]}
-Cold open: 05_production/direction/meta.json {"voice_offset_s": 3.0} starts the voice that late (all line times shift).
+Cold open: 05_production/direction/meta.json {"voice_offset_s": 3.0} starts the voice that late (all line times shift);
+"clips": [{"file": "anchors/A1.wav", "at": 0.2, "who": "a1"}] = extra voice clips at absolute times, spoken by the
+actor with that id (mouth from 05_production/lips/<stem>.lips.json when present; files in public/v3/<video>/).
 Times: "@n" = start of the block's line n, "@n>" = its end; "B" / "B>" = block start / end; "L01.02.03" = any line;
 a "+x" / "-x" suffix shifts; a number is absolute seconds.  Station i sits at world x = i × 2600 (local px 0…1920).
 """
@@ -112,6 +114,10 @@ def main():
             for k in ("at", "until"):
                 if k in a:
                     r[k] = tm(a[k], bid)
+            for c in direction_meta.get("clips", []):  # an extra voice clip spoken by this actor (cold open anchors)
+                if c.get("who") == a.get("id"):
+                    lf = vdir / "05_production/lips" / (Path(c["file"]).stem + ".lips.json")
+                    r["clip"] = {"at": float(c["at"]), **({"lips": {k: v for k, v in json.loads(lf.read_text()).items() if k in ("fps", "open", "shape", "duration_s")}} if lf.exists() else {})}
             cast.append(r)
             cpos[a.get("id", a["char"])] = r
         els = []
@@ -179,7 +185,8 @@ def main():
             problems.append(f"{b['id']}: no shot")
 
     data = {"video": vdir.name, "fps": 30, "duration": duration,
-            "audio": f"v3/{vdir.name}/voice.mp3", "audio_offset": PRE, "blocks": out_blocks, "shots": shots, "overlays": overlays}
+            "audio": f"v3/{vdir.name}/voice.mp3", "audio_offset": PRE,
+            "clips": [{"file": f"v3/{vdir.name}/{c['file']}", "at": float(c["at"])} for c in direction_meta.get("clips", [])], "blocks": out_blocks, "shots": shots, "overlays": overlays}
     (vdir / "05_production/animatic.json").write_text(json.dumps(data, indent=1) + "\n")
 
     # shot list (English, for the review pack and block D)

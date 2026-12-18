@@ -15,12 +15,12 @@ import {El, Element, FinalDefs, FinalLook, Station, StationBack, StationFront} f
 export type Actor = {
   char: string; var?: string; seed?: number; x: number; y: number; s?: number; view?: View; flip?: boolean;
   expr?: [number, ExprName][]; beats?: {t: number; pose: PoseName; hold?: number}[]; rest?: PoseName;
-  talk?: [number, number][]; says?: [number, number][]; fx?: Fx[]; walk?: {t0: number; steps: number}; sil?: boolean; turn?: number; look?: number;
+  talk?: [number, number][]; says?: [number, number][]; clip?: {at: number; lips?: Lips}; fx?: Fx[]; walk?: {t0: number; steps: number}; sil?: boolean; turn?: number; look?: number;
   prop?: PropName | null; at?: number; until?: number; depth?: number; views?: [number, View][];
 };
 export type BlockData = {id: string; from: number; to: number; stations: Station[]; cast: Actor[]; els: El[]};
 export type ShotData = {id: string; block: string; from: number; to: number; cam: Cam; pan?: Cam | null; push?: number; shake?: number | null; trans?: 'cut' | 'whip'; size?: string; note?: string};
-export type AnimaticData = {video: string; fps: number; duration: number; audio: string; audio_offset?: number; blocks: BlockData[]; shots: ShotData[]; overlays?: El[]};
+export type AnimaticData = {video: string; fps: number; duration: number; audio: string; audio_offset?: number; clips?: {file: string; at: number}[]; blocks: BlockData[]; shots: ShotData[]; overlays?: El[]};
 
 const stepAt = <T,>(t: number, k: [number, T][] | undefined, d: T): T => { let v = d; for (const [a, x] of k ?? []) if (t >= a) v = x; return v; };
 
@@ -48,6 +48,10 @@ const ActorView: React.FC<{a: Actor; t: number; i: number}> = ({a, t, i}) => {
   let lip: 'o' | 'w' | 'r' | 'c' | undefined;
   if (L.lips && (a.says ?? []).some(([x, y]) => t >= x && t <= y)) {
     const m = lipsAt(L.lips, t - L.offset);
+    mouth = Math.min(1, m.talk * 1.15); lip = m.lip;
+  }
+  if (L.fin && a.clip?.lips && t >= a.clip.at && t <= a.clip.at + a.clip.lips.duration_s) {
+    const m = lipsAt(a.clip.lips, t - a.clip.at);
     mouth = Math.min(1, m.talk * 1.15); lip = m.lip;
   }
   const dir = a.flip ? -1 : 1;
@@ -110,6 +114,7 @@ export const Animatic: React.FC<{data: AnimaticData; label?: boolean}> = ({data,
   return (
     <AbsoluteFill style={{background: '#111'}}>
       <Sequence from={Math.round((data.audio_offset ?? 0) * data.fps)}><Audio src={staticFile(data.audio)} /></Sequence>
+      {(data.clips ?? []).map((c, i) => <Sequence key={i} from={Math.round(c.at * data.fps)}><Audio src={staticFile(c.file)} /></Sequence>)}
       <Camera cam={cam} offset={offset} blur={blur}>
         {b && <BlockWorld b={b} t={t} cam={cam} />}
       </Camera>
