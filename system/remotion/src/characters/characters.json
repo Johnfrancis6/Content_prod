@@ -197,6 +197,192 @@
       "default_expr": "smug",
       "status": "franco_ok",
       "voice": null
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "role": "real",
+      "real_person": true,
+      "skin": "#f3c9a2",
+      "head": "wide",
+      "hair": {
+        "style": "swept",
+        "color": "#a3a8ae"
+      },
+      "glasses": "square",
+      "outfit": {
+        "kind": "suit",
+        "color": "#1b1b1b",
+        "shirt": "#2a2a2a"
+      },
+      "default_expr": "happy",
+      "variants": {
+        "1993": {
+          "hair": {
+            "style": "swept",
+            "color": "#161616"
+          },
+          "outfit": {
+            "kind": "tee",
+            "color": "#5d7fa3"
+          }
+        },
+        "child": {
+          "hair": {
+            "style": "short",
+            "color": "#161616"
+          },
+          "glasses": "none",
+          "head": "round",
+          "outfit": {
+            "kind": "tee",
+            "color": "#e9eef5"
+          }
+        }
+      },
+      "description": "Jensen Huang (2026): light skin, round-wide head, swept-back salt-and-pepper hair (grey dominant), square dark glasses, black leather jacket over a black tee, black trousers. Default expression happy, no prop. Era variants: 1993 (black hair, no grey, plain shirt) and child at the Kentucky school (small, black hair, school shirt). No logo.",
+      "status": "franco_ok",
+      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+      "voice": null
+    },
+    {
+      "id": "colette-kress",
+      "name": "Colette Kress",
+      "role": "real",
+      "real_person": true,
+      "skin": "#f3c9a2",
+      "head": "round",
+      "hair": {
+        "style": "bob",
+        "color": "#c9a46b"
+      },
+      "outfit": {
+        "kind": "suit",
+        "color": "#22314f",
+        "shirt": "#f4efe6"
+      },
+      "default_expr": "neutral",
+      "default_prop": "paper",
+      "description": "Colette Kress: light skin, round head, shoulder-length light-brown/blonde bob, dark navy blazer over a light blouse, small earrings. Default expression neutral, prop: paper (results sheet). Traits to confirm on a public photo before drawing.",
+      "status": "franco_ok",
+      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+      "voice": null
+    },
+    {
+      "id": "harvey-jones",
+      "name": "Harvey Jones",
+      "role": "real",
+      "real_person": true,
+      "skin": "#f3c9a2",
+      "head": "long",
+      "hair": {
+        "style": "short",
+        "color": "#eeeeee"
+      },
+      "outfit": {
+        "kind": "suit",
+        "color": "#4a4f57",
+        "shirt": "#ffffff"
+      },
+      "default_expr": "worried",
+      "default_prop": "paper",
+      "description": "Harvey C. Jones: older man, light skin, long head, short white hair, dark grey suit, white shirt, no tie. Default expression worried, prop: paper; gavel in H. Traits to confirm on a public photo before drawing.",
+      "status": "franco_ok",
+      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+      "voice": null
+    },
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "role": "real",
+      "real_person": true,
+      "skin": "#f3c9a2",
+      "head": "wide",
+      "hair": {
+        "style": "swept",
+        "color": "#f4d35e"
+      },
+      "outfit": {
+        "kind": "suit",
+        "color": "#1f2a44",
+        "shirt": "#ffffff",
+        "tie": "#c1121f"
+      },
+      "default_expr": "smug",
+      "default_prop": "phone",
+      "description": "Donald Trump: light skin, wide head, blond hair swept back and to the side, navy suit, white shirt, long red tie. Default expression smug, prop: phone. No caricature. Silent: his words appear as posts and quote cards read by the narrator.",
+      "status": "franco_ok",
+      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+      "voice": null
+    },
+    {
+      "id": "chris-malachowsky",
+      "name": "Chris Malachowsky",
+      "role": "real",
+      "real_person": true,
+      "skin": "#f3c9a2",
+      "head": "round",
+      "hair": {
+        "style": "short",
+        "color": "#6b3b1f"
+      },
+      "outfit": {
+        "kind": "tee",
+        "color": "#22314f",
+        "detail": "pocket"
+      },
+      "default_expr": "happy",
+      "default_prop": "mug",
+      "description": "1993: light skin, round head, short brown hair, navy shirt-jacket, coffee mug. Generic resemblance only, name card does the work.",
+      "status": "franco_ok",
+      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+      "voice": null
+    },
+    {
+      "id": "curtis-priem",
+      "name": "Curtis Priem",
+      "role": "real",
+      "real_person": true,
+      "skin": "#f3c9a2",
+      "head": "long",
+      "hair": {
+        "style": "short",
+        "color": "#a0703f"
+      },
+      "glasses": "round",
+      "outfit": {
+        "kind": "suit",
+        "color": "#6b7046",
+        "shirt": "#efe6d0"
+      },
+      "default_expr": "neutral",
+      "default_prop": "notepad",
+      "description": "1993: light skin, long head, light-brown hair, glasses, olive jacket, notepad. Silent (reacts). Generic resemblance only, name card.",
+      "status": "franco_ok",
+      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+      "voice": null
+    },
+    {
+      "id": "tim-cook",
+      "name": "Tim Cook",
+      "role": "real",
+      "real_person": true,
+      "skin": "#f3c9a2",
+      "head": "round",
+      "hair": {
+        "style": "short",
+        "color": "#a3a8ae"
+      },
+      "glasses": "round",
+      "outfit": {
+        "kind": "tee",
+        "color": "#2b2b2b"
+      },
+      "default_expr": "neutral",
+      "description": "Small round avatar in the post: light skin, short grey hair, rimless glasses, dark shirt. Optional: text-only post if Franco prefers.",
+      "status": "franco_ok",
+      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+      "voice": null
     }
   ],
   "version_rule": "Changes to parts must keep every existing character identical (check: system/characters/check_sheets.py). A deliberate visual change bumps the minor version, needs Franco's OK, and the videos record the version they used (cast.json base_version + commit)."
