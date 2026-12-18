@@ -23,7 +23,7 @@ FILE_KINDS = {
 # JSON Lines files: one schema per line.
 JSONL_KINDS = {"fingerprints.jsonl": "fingerprint", "errors.jsonl": "errors"}
 # Folders whose JSON files all share one schema (any file name), relative to a video folder.
-DIR_KINDS = {"05_production/reports": "check_report", "05_production/direction": "direction", "05_production/checks": "check_v3"}
+DIR_KINDS = {"05_production/reports": "check_report", "05_production/direction": "direction", "05_production/checks": "check_v3", "05_production/lips": "lips"}
 # Where each file must sit inside a video folder (formats.md > Tree).
 VIDEO_LAYOUT = {
     "state.json": "", "notes.json": "", "validations.json": "", "media.json": "", "evals.json": "",

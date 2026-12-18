@@ -1,0 +1,15 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/lips.schema.json",
+ "title": "05_production/lips/*.lips.json (mouth data from system/characters/lipsync.py, block D)",
+ "type": "object",
+ "required": ["fps", "src", "sha256", "duration_s", "open", "shape"],
+ "properties": {
+  "fps": {"type": "integer", "minimum": 1},
+  "src": {"type": "string"},
+  "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+  "duration_s": {"type": "number", "minimum": 0},
+  "open": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1}},
+  "shape": {"type": "string", "pattern": "^[cowr]*$"}
+ }
+}

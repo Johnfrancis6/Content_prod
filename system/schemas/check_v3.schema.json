@@ -1,7 +1,7 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "$id": "https://whosedime.invalid/schemas/check_v3.schema.json",
- "title": "05_production/checks/*.json (v3 picture checks, system/v3/check_v3.py: E7)",
+ "title": "05_production/checks/*.json (v3 picture checks, system/v3/check_v3.py: E7, E3 frame check)",
  "type": "object",
  "required": [
   "criterion",
@@ -14,7 +14,8 @@
  "properties": {
   "criterion": {
    "enum": [
-    "E7"
+    "E7",
+    "E3"
    ]
   },
   "video": {
