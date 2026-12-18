@@ -1,19 +1,19 @@
 {
  "video": "003-nvidia",
- "stage": "V3_pending",
+ "stage": "block_D_ready",
  "locks": {
-  "facts": null,
-  "script": null,
-  "audio": null,
+  "facts": 4,
+  "script": 2,
+  "audio": 1,
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: V3 (animatic + script verdict, score, sentence, minutes, E5)",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-18T18:35:00Z"
+ "updated": "2026-12-18T20:00:00Z"
 }

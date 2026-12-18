@@ -41,5 +41,29 @@
    }
   ],
   "minutes": 20
+ },
+ {
+  "gate": "V3",
+  "date": "2026-12-18",
+  "verdict": "approved",
+  "versions": {
+   "facts": 4,
+   "script": 2,
+   "audio": 1
+  },
+  "franco_notes": [
+   "Round 1 on animatic v1: 3.5/5, 'revois le hook, tu joues juste sur le zoom' (three TV newscasts saying 'Jensen Huang', then a light transition to 'the whole internet'); 'après cette modification, je valide'.",
+   "Round 2 on animatic v2 (new hook, 3 s cold open): 'Je valide la V3'. Sentence, minutes and E5 not given separately."
+  ],
+  "notes_decided": [
+   "N0062"
+  ],
+  "scores": [
+   {
+    "criterion": "E10",
+    "value": 3.5,
+    "note": "V3, given on animatic v1 before the hook fix; not re-scored on v2"
+   }
+  ]
  }
 ]

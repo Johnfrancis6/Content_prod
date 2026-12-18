@@ -10,7 +10,7 @@ STAGE_NAMES = {"01": "01 Research", "02": "02 Fact-check", "03": "03 Plan & art"
 # Gates map onto the stage that ends with them (overview.md > Pipeline v2 and gates).
 # G1–G4: pipeline v2 (D-84 Q1, from 002). V1–V3b: pipeline v1, kept for 001-nvidia.
 GATE_STAGE = {"G1": "05", "G2": "07", "G3": "09", "G4": "10",
-              "V1": "06", "V2": "07", "V3a": "08", "V3b": "09"}
+              "V1": "06", "V2": "07", "V3a": "08", "V3b": "09", "V3": "07", "V4": "10"}  # V3, V4: v3 system (003+)
 RE_ROW = re.compile(r"^\| *([A-Z]{1,2}[0-9]+[a-z]?) *\| *(.+?) *\| *(.+?) *\| *(.+?) *\|$")
 
 
