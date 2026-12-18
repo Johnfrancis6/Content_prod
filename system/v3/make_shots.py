@@ -92,6 +92,7 @@ def main():
                     segs.append([lines[lid]["start"], lines[lid]["end"]])
                     spoken.add(lid)
                 r["talk"] = segs
+                r["says"] = segs  # real voice lines: block D drives the mouth from the voice (lips.json)
             if "talk" in a:  # mouth moving without a voice line (e.g. TV anchors): [[t0, t1], …]
                 r["talk"] = r.get("talk", []) + [[tm(x, bid), tm(y, bid)] for x, y in a["talk"]]
             if "expr" in a:

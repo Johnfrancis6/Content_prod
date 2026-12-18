@@ -7,15 +7,15 @@ import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remoti
 import {Camera, Cam, Layer, Shot, edit, move, push, shake} from '../camera/camera';
 import {Character} from '../characters/Character';
 import {byId, extra} from '../characters/cast';
-import {blink, breath, perform, talk, walkPath} from '../characters/anim';
+import {Lips, blink, breath, lipsAt, perform, talk, walkPath} from '../characters/anim';
 import {ExprName, PoseName, PropName, View} from '../characters/types';
 import {Fx} from '../characters/symbols';
-import {El, Element, Station, StationBack, StationFront} from './kit';
+import {El, Element, FinalDefs, FinalLook, Station, StationBack, StationFront} from './kit';
 
 export type Actor = {
   char: string; var?: string; seed?: number; x: number; y: number; s?: number; view?: View; flip?: boolean;
   expr?: [number, ExprName][]; beats?: {t: number; pose: PoseName; hold?: number}[]; rest?: PoseName;
-  talk?: [number, number][]; fx?: Fx[]; walk?: {t0: number; steps: number}; sil?: boolean; turn?: number; look?: number;
+  talk?: [number, number][]; says?: [number, number][]; fx?: Fx[]; walk?: {t0: number; steps: number}; sil?: boolean; turn?: number; look?: number;
   prop?: PropName | null; at?: number; until?: number; depth?: number; views?: [number, View][];
 };
 export type BlockData = {id: string; from: number; to: number; stations: Station[]; cast: Actor[]; els: El[]};
@@ -32,7 +32,11 @@ export const camOf = (s: ShotData, t: number): Cam => {
   return c;
 };
 
+/** Block D: the final voice's mouth data (lipsync.py on voice.wav) and where the voice starts on the timeline. */
+const LipsCtx = React.createContext<{lips: Lips | null; offset: number; fin: boolean}>({lips: null, offset: 0, fin: false});
+
 const ActorView: React.FC<{a: Actor; t: number; i: number}> = ({a, t, i}) => {
+  const L = React.useContext(LipsCtx);
   if ((a.at !== undefined && t < a.at) || (a.until !== undefined && t > a.until)) return null;
   const def = a.char === 'extra' ? extra(a.seed ?? i + 1) : byId(a.char, a.var);
   const s = a.s ?? 1;
@@ -40,17 +44,23 @@ const ActorView: React.FC<{a: Actor; t: number; i: number}> = ({a, t, i}) => {
   const walking = !!w?.walking;
   const pf = perform(t, (a.beats ?? []).map((b) => ({t: b.t, pose: b.pose, hold: b.hold ?? 1})), a.rest ?? 'idle');
   const view = walking ? 'profile' : stepAt(t, a.views, a.view ?? 'front');
-  const mouth = talk(t, a.talk ?? [], i + 3);
+  let mouth = talk(t, a.talk ?? [], i + 3);
+  let lip: 'o' | 'w' | 'r' | 'c' | undefined;
+  if (L.lips && (a.says ?? []).some(([x, y]) => t >= x && t <= y)) {
+    const m = lipsAt(L.lips, t - L.offset);
+    mouth = Math.min(1, m.talk * 1.15); lip = m.lip;
+  }
   const dir = a.flip ? -1 : 1;
   const x = a.x + (w ? dir * w.adv * s : 0);
   const body = (
     <Character def={def} x={x} y={a.y} scale={s} flip={a.flip} view={view} turn={a.turn ?? 0} look={a.look ?? 0}
       pose={walking ? {...w!.arms, lean: w!.lean} : pf.pose} tilt={(w?.tilt ?? 0) + pf.tilt} headDy={(w?.headDy ?? 0) + pf.headDy}
       bodyDy={w ? w.bodyDy + (walking ? 0 : breath(t, i)) : breath(t, i)} feet={w?.feet} narrow={w?.narrow}
-      expr={stepAt(t, a.expr, (def.default_expr ?? 'neutral') as ExprName)} talk={mouth} blink={blink(t, i + 2)} prop={a.prop}
+      expr={stepAt(t, a.expr, (def.default_expr ?? 'neutral') as ExprName)} talk={mouth} lip={lip} blink={blink(t, i + 2)} prop={a.prop}
       fx={a.fx?.map((f) => ({...f, t: t - f.t}))} />
   );
-  return a.sil ? <g filter="url(#wd-sil)">{body}</g> : body;
+  const shadow = L.fin && !a.sil ? <ellipse cx={x} cy={a.y + 4 * s} rx={92 * s} ry={16 * s} fill="#14121c" opacity={0.16} /> : null;
+  return a.sil ? <g filter="url(#wd-sil)">{body}</g> : <>{shadow}{body}</>;
 };
 
 export const BlockWorld: React.FC<{b: BlockData; t: number; cam: Cam}> = ({b, t, cam}) => {
@@ -65,6 +75,7 @@ export const BlockWorld: React.FC<{b: BlockData; t: number; cam: Cam}> = ({b, t,
   return (
     <>
       <Layer>
+        <FinalDefs />
         <defs><filter id="wd-sil"><feFlood floodColor="#20202a" /><feComposite in2="SourceAlpha" operator="in" /><feGaussianBlur stdDeviation="4" /></filter></defs>
         {near.map((s) => <StationBack key={s.id} s={s} t={t} />)}
         {els(false)}
@@ -76,6 +87,16 @@ export const BlockWorld: React.FC<{b: BlockData; t: number; cam: Cam}> = ({b, t,
     </>
   );
 };
+
+/** Block D: the final picture. Same animatic.json (same shots, same timing), final look, lip-sync from the voice, no label. */
+export const Final: React.FC<{data: AnimaticData; lips: Lips | null}> = ({data, lips}) => (
+  <FinalLook.Provider value={true}>
+    <LipsCtx.Provider value={{lips, offset: data.audio_offset ?? 0, fin: true}}>
+      <Animatic data={data} label={false} />
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 62%, rgba(10,8,20,0.22) 100%)', pointerEvents: 'none'}} />
+    </LipsCtx.Provider>
+  </FinalLook.Provider>
+);
 
 export const Animatic: React.FC<{data: AnimaticData; label?: boolean}> = ({data, label = true}) => {
   const f = useCurrentFrame();
@@ -93,6 +114,7 @@ export const Animatic: React.FC<{data: AnimaticData; label?: boolean}> = ({data,
         {b && <BlockWorld b={b} t={t} cam={cam} />}
       </Camera>
       {(data.overlays ?? []).length > 0 && <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+        <FinalDefs />
         {(data.overlays ?? []).map((e, i) => <Element key={i} e={e} t={t} ox={0} />)}
       </svg>}
       {label && <div style={{position: 'absolute', left: 24, bottom: 18, fontFamily: 'Inter, sans-serif', fontSize: 26, color: '#fff', background: 'rgba(0,0,0,0.45)', padding: '4px 12px', borderRadius: 8}}>

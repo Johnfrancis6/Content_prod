@@ -2,7 +2,7 @@
 // elements (text, cards, posts, front pages, chart lines, notes, strings, chips…) placed by the direction file
 // (videos/<id>/05_production/direction/Snn.json → animatic.json, system/v3/make_shots.py). Sticker style: thick ink,
 // flat bright fills. Everything is a pure function of time t (seconds on the voice timeline).
-import React from 'react';
+import React, {createContext, useContext} from 'react';
 import {INK} from '../characters/style';
 
 export const SW = 1920, SH = 1080;
@@ -10,6 +10,13 @@ const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 export const ease = (u: number) => { const v = clamp(u); return v < 0.5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2; };
 const FONT = {chalk: 'Caveat Brush, cursive', hand: 'Kalam, cursive', sans: 'Shantell Sans, sans-serif', serif: 'Georgia, serif'} as const;
 export type FontName = keyof typeof FONT;
+/** Block D: the final look (richer sets, sticker shadows, cards that fit their text). Off = the animatic as validated at V3. */
+export const FinalLook = createContext(false);
+const useFinal = () => useContext(FinalLook);
+/** Rough text width in px (Shantell Sans 800 ≈ 0.58 em per glyph, serif/hand narrower). */
+export const textW = (s: string | undefined, size: number, font: FontName = 'sans') =>
+  Math.max(0, ...(s ?? '').split('\n').map((l) => l.length)) * size * (font === 'sans' ? 0.58 : 0.5);
+const fitW = (w: number, text: string | undefined, size: number, pad = 64) => Math.max(w, textW(text, size) + pad);
 
 // ---------------------------------------------------------------- stations
 export type Station = {id: string; kind: string; x: number; y?: number; wall?: string; floor?: string; dark?: boolean; deco?: string[]; label?: string; panels?: string[]};
@@ -45,7 +52,26 @@ const Deco: React.FC<{d: string; t: number; dark?: boolean}> = ({d, t, dark}) =>
   }
 };
 
+/** Final look: wall light + wainscot (behind the deco, indoor only), then skirting and floor boards (over the floor). */
+type Big = {x: number; y: number; w: number; h: number};
+const WallFinish: React.FC<{dark: boolean; big: Big}> = ({dark, big}) => (
+  <g>
+    <ellipse cx={960} cy={300} rx={1250} ry={620} fill={dark ? '#ffe9a8' : '#ffffff'} opacity={dark ? 0.06 : 0.22} />
+    <rect x={big.x} y={560} width={big.w} height={320} fill={dark ? '#000' : '#5a3d22'} opacity={dark ? 0.16 : 0.07} />
+    <path d={`M${big.x} 560 H${big.x + big.w}`} stroke={INK} strokeWidth={5} opacity={0.35} />
+    {Array.from({length: 22}, (_, i) => <path key={i} d={`M${-1300 + i * 220} 580 V860`} stroke={INK} strokeWidth={3} opacity={0.08} />)}
+  </g>
+);
+const FloorFinish: React.FC<{dark: boolean; big: Big; outdoor: boolean}> = ({dark, big, outdoor}) => (
+  <g>
+    {!outdoor && <rect x={big.x} y={846} width={big.w} height={34} fill={dark ? '#26223a' : '#ffffff'} opacity={dark ? 0.7 : 0.55} />}
+    {[912, 952, 1004, 1070, 1150].map((y, i) => <path key={y} d={`M${big.x} ${y} H${big.x + big.w}`} stroke={INK} strokeWidth={3 + i} opacity={0.07} />)}
+    {!outdoor && Array.from({length: 16}, (_, i) => <path key={i} d={`M${-1100 + i * 300 + ((i % 3) * 70)} ${[912, 952, 1004, 1070][i % 4]} v${[40, 52, 66, 80][i % 4]}`} stroke={INK} strokeWidth={3} opacity={0.07} />)}
+  </g>
+);
+
 export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
+  const fin = useFinal();
   const ox = s.x, oy = s.y ?? 0;
   const g = (c: React.ReactNode) => <g transform={`translate(${ox} ${oy})`}>{c}</g>;
   const big = {x: -1400, y: -900, w: SW + 2800, h: SH + 1800};
@@ -55,6 +81,11 @@ export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
       <rect x={40} y={30} width={SW - 80} height={SH - 60} rx={16} fill="#24483b" {...ink(12)} />
       <rect x={70} y={60} width={SW - 140} height={SH - 120} fill="none" stroke="#2f5a4a" strokeWidth={6} />
       <path d={`M60 ${SH - 70} H${SW - 60}`} stroke="#8a6a4a" strokeWidth={22} />
+      {fin && <g>
+        {[[380, 260, 260, 70, -8], [1450, 820, 320, 60, 6], [900, 520, 520, 120, -3], [1600, 240, 180, 50, 12]].map(([x, y, rx, ry, r], i) => <ellipse key={i} cx={x} cy={y} rx={rx} ry={ry} transform={`rotate(${r} ${x} ${y})`} fill="#ffffff" opacity={0.045} />)}
+        <rect x={1380} y={SH - 86} width={70} height={16} rx={6} fill="#f4f1e8" {...ink(3)} /><rect x={1480} y={SH - 86} width={46} height={16} rx={6} fill="#ffd166" {...ink(3)} />
+        <rect x={360} y={SH - 96} width={130} height={30} rx={6} fill="#5b4a3a" {...ink(4)} /><rect x={360} y={SH - 78} width={130} height={12} fill="#d8d2c4" />
+      </g>}
     </>);
     case 'board': return g(<>
       <rect x={big.x} y={big.y} width={big.w} height={big.h} fill={s.dark === false ? '#4a4038' : '#221c18'} />
@@ -95,6 +126,9 @@ export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
       <rect x={big.x} y={big.y} width={big.w} height={big.h} fill={s.wall ?? '#2a2f45'} />
       <rect x={SW / 2 - 330} y={20} width={660} height={1220} rx={70} fill="#111" {...ink(10)} />
       <rect x={SW / 2 - 300} y={70} width={600} height={1120} rx={30} fill="#f6f7fb" />
+      {fin && <g><rect x={SW / 2 - 300} y={70} width={600} height={64} rx={30} fill="#e9ecf4" /><rect x={SW / 2 - 70} y={82} width={140} height={34} rx={17} fill="#111" />
+        <text x={SW / 2 - 250} y={114} fontFamily={FONT.sans} fontWeight={800} fontSize={26} fill={INK}>9:41</text>
+        {[0, 1, 2, 3].map((i) => <rect key={i} x={SW / 2 + 190 + i * 14} y={110 - i * 6} width={9} height={8 + i * 6} rx={2} fill={INK} />)}</g>}
     </>);
     case 'paper': return g(<>
       <rect x={big.x} y={big.y} width={big.w} height={big.h} fill={s.wall ?? '#8a5a3b'} />
@@ -107,7 +141,10 @@ export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
       <path d={`M140 ${SH - 140} H${SW - 120} M140 ${SH - 140} V120`} stroke="#8aa0b8" strokeWidth={5} />
     </>);
     case 'black': return g(<rect x={big.x} y={big.y} width={big.w} height={big.h} fill="#0b0b0b" />);
-    case 'white': return g(<rect x={big.x} y={big.y} width={big.w} height={big.h} fill="#fbf7ef" />);
+    case 'white': return g(<>
+      <rect x={big.x} y={big.y} width={big.w} height={big.h} fill="#fbf7ef" />
+      {fin && <g opacity={0.5}>{Array.from({length: 11}, (_, j) => <path key={j} d={`M-1300 ${-20 + j * 110} H3300`} stroke="#d9e6f2" strokeWidth={3} />)}<path d="M150 -900 V2000" stroke="#f2b8b8" strokeWidth={4} /></g>}
+    </>);
     case 'split': {
       const cols = s.panels ?? ['#3a2f5b', '#1f3b4d', '#e8f1f5'];
       return g(<>{cols.map((c, i) => <rect key={i} x={i * SW / 3} y={-200} width={SW / 3} height={SH + 400} fill={c} />)}
@@ -115,11 +152,14 @@ export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
     }
     default: { // 'room'
       const dark = !!s.dark;
+      const outdoor = (s.deco ?? []).some((d) => d === 'hills' || d === 'atrium');
       return g(<>
         <rect x={big.x} y={big.y} width={big.w} height={big.h} fill={s.wall ?? (dark ? '#2b3047' : '#fbf3e4')} />
+        {fin && !outdoor && <WallFinish dark={dark} big={big} />}
         {(s.deco ?? []).filter((d) => d !== 'table' && d !== 'booth' && d !== 'desk').map((d) => <Deco key={d} d={d} t={t} dark={dark} />)}
         <rect x={big.x} y={880} width={big.w} height={1200} fill={s.floor ?? (dark ? '#3a3550' : '#efe2c8')} />
         <path d={`M${big.x} 880 H${big.x + big.w}`} {...ink(7)} />
+        {fin && <FloorFinish dark={dark} big={big} outdoor={outdoor} />}
       </>);
     }
   }
@@ -163,14 +203,15 @@ const Txt: React.FC<{e: El; k: number}> = ({e, k}) => {
 };
 
 const Body: React.FC<{e: El; t: number; k: number}> = ({e, t, k}) => {
+  const fin = useFinal();
   const w = e.w ?? 420, h = e.h ?? 120, sz = e.size ?? 44;
   switch (e.t) {
     case 'text': return <Txt e={e} k={k} />;
-    case 'card': return <g>
-      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={14} fill={e.fill ?? '#fffdf6'} {...ink(7)} />
+    case 'card': { const cw = fin ? fitW(w, e.text, sz) : w; return <g>
+      <rect x={-cw / 2} y={-h / 2} width={cw} height={h} rx={14} fill={e.fill ?? '#fffdf6'} {...ink(7)} />
       <text x={0} y={(e.sub ? -6 : sz * 0.35)} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={sz} fill={e.color ?? INK}>{e.text}</text>
       {e.sub && <text x={0} y={sz * 0.95} textAnchor="middle" fontFamily={FONT.sans} fontWeight={500} fontSize={sz * 0.6} fill="#555">{e.sub}</text>}
-    </g>;
+    </g>; }
     case 'note': return <g transform={`rotate(${e.rot ?? 0})`}>
       <rect x={-w / 2} y={-h / 2} width={w} height={h} fill={e.fill ?? '#fff8c6'} {...ink(6)} />
       <circle cx={0} cy={-h / 2 + 14} r={11} fill="#e63946" {...ink(4)} />
@@ -243,7 +284,11 @@ const Body: React.FC<{e: El; t: number; k: number}> = ({e, t, k}) => {
 };
 
 /** One element: placement, appearance (pop / fade / slide / draw / write) and keyframed motion. */
+const SHADOWED = new Set(['card', 'note', 'post', 'notif', 'front', 'calendar', 'badge', 'lower', 'chip', 'bill', 'box', 'rect', 'circle', 'qmark', 'cup', 'chair', 'boat']);
+/** SVG defs used by the final look (put once in each <svg>). */
+export const FinalDefs: React.FC = () => <defs><filter id="wd-drop" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx={7} dy={9} stdDeviation={0} floodColor="#14121c" floodOpacity={0.22} /></filter></defs>;
 export const Element: React.FC<{e: El; t: number; ox: number; oy?: number}> = ({e, t, ox, oy = 0}) => {
+  const fin = useFinal();
   if (t < e.at || (e.until !== undefined && t > e.until + 0.25)) return null;
   const u = t - e.at;
   const dur = e.dur ?? (e.anim === 'write' ? 1.2 : e.anim === 'draw' ? 1.0 : 0.3);
@@ -257,5 +302,5 @@ export const Element: React.FC<{e: El; t: number; ox: number; oy?: number}> = ({
   if (anim === 'slide') { dy = (1 - ease(k)) * 140; op *= ease(k); }
   const dflt = e.t === 'line' ? 0 : undefined;
   const x = ox + (e.x ?? dflt ?? SW / 2) + m.dx, y = oy + (e.y ?? dflt ?? SH / 2) + m.dy + dy;
-  return <g opacity={op} transform={`translate(${x} ${y}) rotate(${m.r}) scale(${s})${e.flip ? ' scale(-1 1)' : ''}`}><Body e={e} t={t} k={anim === 'draw' || anim === 'write' || e.t === 'line' || e.t === 'pie' || e.t === 'hourglass' || e.t === 'arrow' ? k : 1} /></g>;
+  return <g opacity={op} filter={fin && SHADOWED.has(e.t) ? 'url(#wd-drop)' : undefined} transform={`translate(${x} ${y}) rotate(${m.r}) scale(${s})${e.flip ? ' scale(-1 1)' : ''}`}><Body e={e} t={t} k={anim === 'draw' || anim === 'write' || e.t === 'line' || e.t === 'pie' || e.t === 'hourglass' || e.t === 'arrow' ? k : 1} /></g>;
 };
