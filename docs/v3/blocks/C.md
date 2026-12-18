@@ -2,7 +2,7 @@
 
 **Goal**: a full-length animatic with the final voice that Franco approves.
 
-**Inputs**: V2 approved; Franco's scenes (`02_story/scenes_franco_fr.md`); `synopsis_fr.md`; `cast.json`; `facts.json`.
+**Inputs**: V2 approved; the chosen title + thumbnail (`07_publish/packaging_fr.md`); Franco's scenes (`02_story/scenes_franco_fr.md`); `synopsis_fr.md`; `cast.json`; `facts.json`.
 
 **Outputs**
 - `02_story/script.md` (English): Franco's scenes adapted for story and production (keep his intent, his lines when they work; say what you changed and why in `script_changes_fr.md`).
@@ -11,7 +11,7 @@
 - `views/V3_review_fr.md`: what to watch, changes since V2, open notes.
 
 **Steps**
-1. **Session 1 — script**: adapt the scenes; Franco's first scene is the hook (keep its intent; list every change); real people may speak invented lines (overview rule 3); add facts or dramatized details where they make the story better (overview rule 2: new facts go to `facts.json` and get a quick check). Then, as subagents: fact-check of the full text (every figure, name, date, quote, and the planned on-screen text: E1, E2, E3); **Braintrust once** (story, clarity, pace; notes to `notes.json`). Apply or refuse each note with a reason. Length check (E4).
+1. **Session 1 — script**: adapt the scenes; Franco's first scene is the hook (keep its intent; adapt it so the first 30 s deliver the chosen title's promise, E11; list every change); real people may speak invented lines (overview rule 3); add facts or dramatized details where they make the story better (overview rule 2: new facts go to `facts.json` and get a quick check). Then, as subagents: fact-check of the full text (every figure, name, date, quote, and the planned on-screen text: E1, E2, E3); **Braintrust once** (story, clarity, pace; notes to `notes.json`). Apply or refuse each note with a reason. Length check (E4).
 2. **Session 2 — voice**: every line carries a tone (calm, tension, playful, reveal, question …); the narrator follows the story's tone and expression, never rigid (D-94). Franco makes the voices and the narrator's tone references (`channel/narrator/`, one clip per tone); each line is generated from the reference of its tone (002's `qwen_takes.py` used one clip for every line: do not copy that). Whisper check (E6); regenerate failing lines. Dialogue need not dominate (D-94).
 3. **Sessions 3–4 — animatic**: direct on the real voice timing with the animation card `docs/v3/channel/animation.md` (shot list with sizes, moves, tempo; characters per `docs/v3/channel/characters.md`); `check_reel` (E7); render at full length.
 4. Write the review pack in French.

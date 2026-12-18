@@ -1,6 +1,6 @@
 # Whose Dime — production system v3
 
-Whose Dime is a faceless English YouTube channel: documented stories of what one company lived through (failures, successes, money), each with its own central question; length follows the story (D-94). Franco is the showrunner: agents propose and build, he decides. Videos 001 and 002 are done on the old system (v2); **every new video uses v3** (`docs/v3/`).
+Whose Dime is a faceless English YouTube channel: documented stories of what one company lived through (failures, successes, money), each with its own central question; length follows the story (D-94). Franco is the showrunner: agents propose and build, he decides. Videos 001 and 002 are done on the old system (v2); **every new video uses v3** (`docs/v3/`); from 004, v3.1 "packaging first": titles + thumbnails picked before research (D-97).
 
 ## Read at start (≤ 3,000 words)
 1. `docs/v3/overview.md` (pipeline, rules written once), `docs/v3/sessions.md` (start, handover, counting).

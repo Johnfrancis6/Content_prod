@@ -1,18 +1,20 @@
-# State — 2026-12-14 (≤ 1 page)
+# State — 2026-12-18 (≤ 1 page)
 System v3 (`docs/v3/`, CLAUDE.md). Older history: Git log (v2 history and pipeline docs removed 2026-12-14).
 
 ## Where we are
 - **001-nvidia**: published 2026-12-06, https://youtu.be/wxtdeFH8ETw.
 - **002-anthropic**: published 2026-12-14, https://youtu.be/xZJdzIk9I0A (upload folder Drive `videos/002-anthropic/00_PUBLISH/`). G4 score not given.
 - **v3 ready** (D-90–D-94): characters drawn in code (D-92), animation grammar (D-93), sound (D-94: Franco brings sounds and voices, the agent spots and mixes; light sound; expressive narrator; few voices; length follows the story, no upper limit). Phase 2 closed (session 16, `docs/v3/HANDOVER_sound.md`).
-- **003-nvidia** (le retour de Jensen Huang): V1 approved 2026-12-16 (score 4, angle « Jensen is Back »), block B next (`videos/003-nvidia/HANDOVER.md`).
+- **003-nvidia** (le retour de Jensen Huang): in block D (`videos/003-nvidia/HANDOVER.md`), finishes on v3.
+- **v3.1 "packaging first"** (D-97, 2026-12-18): titles by category + recognisable thumbnails picked at ◆ P before research; demand check; Test & Compare, Shorts, measurement loop (`docs/v3/audience_template_fr.md`). Applies from 004.
+- **004-buffett** (« The one rule that made him succeed »): packaging pass, waiting for Franco's pick at P (`videos/004-buffett/HANDOVER.md`).
 
 ## Open points
 - v3 voice: a tool that picks the narrator's reference clip by tone (Franco makes one clip per tone) — first job of 003 block C session 2.
 - Session target ≤ 12 was set for ≈ 15 min; longer videos: re-measure on 003.
 - Animatic (C) and picture (D) stay **separate sessions** (Franco, 2026-12-14). Not decided: write the sound table at V3 so Franco gathers sounds during the picture; a library of Franco's sounds reused across videos.
 - Sound test scene with Franco's sounds: table `docs/v3/channel/sound_test_plan_fr.md`, Drive `inbox/sounds/scene_test/` (empty).
-- PU5 for 001 (average percentage viewed) and Test & compare on the channel: not checked.
+- Audience numbers for 001/002 (template `docs/v3/audience_template_fr.md`) and Test & Compare on the channel: asked of Franco.
 
 ## Measured
 - `wd-ci` green (2026-12-14).

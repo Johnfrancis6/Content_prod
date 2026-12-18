@@ -1,14 +1,16 @@
 # Whose Dime production system v3 — overview (D-90)
 
-Status: **draft, phase 1** (2026-12-13). Applies from video 003; 002 finishes on `docs/system/`.
+Status: **v3.1** (2026-12-18, D-97 "packaging first"). Applies from video 004; 003 finishes on v3.
 
 ## The channel
 Faceless English YouTube channel. Each video (16:9; length follows the story, no upper limit, may go beyond 30 min, D-94) tells the documented story of what one company lived through: failures, successes, money. Each video has its own central question. Franco is the showrunner: agents propose and build, he decides.
 
 ## The pipeline
 ```
-Franco: subject + angle (5 lines)
-[A] Research ──► fact-check (independent) ──► story file (HTML, French) + summary
+Franco: subject + angle (5 lines) + demand check (block A card)
+[P] Packaging: 10–30 titles by category + 2–3 thumbnails (described)
+      ◆ P   Franco picks 1 title + 1 thumbnail (no package = drop or re-angle)
+[A] Research (on the chosen promise) ──► fact-check (independent) ──► story file (HTML, French) + summary
       ◆ V1  Franco validates the research
 [B] Synopsis + characters (from the channel base)
       ◆ V2  Franco validates synopsis + characters
@@ -19,11 +21,11 @@ Franco: subject + angle (5 lines)
 [D] Picture ──► sound plan (Franco accepts/refuses) ──► mix ──► packaging
       ◆ V4  Franco validates final cut + packaging ──► publish
 ```
-The **hook is Franco's first scene**: the agent adapts it and says what it changed (D-91). Franco is asked at **V1–V4** and at the stops named in a block card. Everything else uses the cards' defaults.
+The **hook is Franco's first scene**: the agent adapts it so it delivers the chosen title's promise within 30 s and says what it changed (D-91, D-97). Franco is asked at **P and V1–V4** and at the stops named in a block card. Everything else uses the cards' defaults.
 
 ## Rules (each written once, here)
 1. **Language**: French for everything Franco reads or writes (story file, summaries, questions, review packs); English for the video and system files.
-2. **Facts serve the story, they never block it** (D-91). (a) New facts can be added **at any block** to refine the story or make it more gripping: research them, add them to `facts.json`, run a quick independent check of those facts only; V1 is not reopened. (b) Dramatized details (setting, gestures, mood, invented dialogue, a plausible scene that shows what the facts say) are free and are not fact-checked. (c) What the video **states as true** (figures, dates, who did what, real quotes) traces to `facts.json`; the fact-checker never reads the researcher's reasoning.
+2. **Facts serve the story, they never block it** (D-91). (a) New facts can be added **at any block** to refine the story or make it more gripping: research them, add them to `facts.json`, run a quick independent check of those facts only; V1 is not reopened. (b) Dramatized details (setting, gestures, mood, invented dialogue, a plausible scene that shows what the facts say) are free and are not fact-checked. (c) What the video **states as true** (money, figures, dates, who did what, real quotes) traces to `facts.json` and gets the full check; details that do not change the story get no extra pass (D-97); the fact-checker never reads the researcher's reasoning.
 3. **Real people** may speak invented lines freely, like Crayon Capital (D-90, D-91: no extra safeguard). The facts the video states as facts still follow rule 2.
 4. **Images**: sharp and bright unless a scene needs dark. Generators allowed: describe first; backgrounds and simple supports by API; for a key image give Franco the prompt, the folder and the file name. If the API fails, ask Franco.
 5. **Franco's picks for one video** go to `videos/<id>/notes.json` (`stage: "franco_pick"`); system rules go to `docs/DECISIONS.md`.
@@ -42,12 +44,12 @@ The **hook is Franco's first scene**: the agent adapts it and says what it chang
 | Where we are | `videos/<id>/HANDOVER.md` |
 
 ## Reading budget at start (≤ 3,000 words)
-CLAUDE.md (≈ 300 in v3) + this file (≈ 600) + `sessions.md` (≈ 450) + one block card (≤ 700) + HANDOVER (≤ 600) ≈ 2,650.
+CLAUDE.md (≈ 320) + this file (≈ 750) + `sessions.md` (≈ 400) + one block card (≤ 700) + HANDOVER (≤ 600) ≈ 2,770.
 
 ## Session budget per video (target ≤ 12 for ≈ 15 min; longer videos: re-measure on 003)
 | Block | Sessions |
 |---|---|
-| A | 1–2 |
+| P + A | 1–2 (packaging in A's first session) |
 | B | 1 |
 | C | 4 (script + reviews · voice · animatic ×2) |
 | D | 4 (picture ×2 · sound + mix · packaging + publish) |

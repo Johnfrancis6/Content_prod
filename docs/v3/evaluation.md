@@ -1,4 +1,4 @@
-# Evaluation v3 — 10 criteria (D-90)
+# Evaluation v3.1 — 11 criteria (D-90, D-97)
 
 Approved by Franco (D-91, 2026-12-13). Kept: the checks that caught real errors on 001/002 (`docs/v3/cost_002.md`). No separate judge. Blocking = the block cannot hand over until it passes.
 
@@ -14,7 +14,8 @@ Approved by Franco (D-91, 2026-12-13). Kept: the checks that caught real errors 
 | E8 | Sound: loudness and dialogue over music | −14 LUFS ± 0.5, true peak < −1 dBTP; music ≥ 12 LU under voice | ffmpeg | D | yes | SO1, SO2 |
 | E9 | Rights: every third-party asset licensed; real people and logos listed | 0 missing | `clearance.py` | D | yes | CA1, CA5, PU1 |
 | E10 | Franco's verdict at each validation: score 1–5, one sentence, minutes spent | all 4 recorded | `validations.json` | A–D | no | T5r, PI6, SO5, PU4, SY1 |
+| E11 | Packaging: demand check noted; 10–30 titles by category + 2–3 thumbnails (recognisable characters) before research; 1 title + 1 thumbnail picked by Franco; the first 30 s deliver the title's promise | picked at P; hook checked | packaging file, `validations.json` P; hook vs title at C (subagent) and V3 | A, C | yes | — |
 
-After publication (not a production criterion): retention and CTR on day 7 (Franco's screenshots), escaped errors (`errors.jsonl`).
+After publication (measurement loop, D-97; not a production criterion): CTR, 30-s retention, mid-point retention, traffic sources, Test & Compare winner at D+2, D+7, D+28, from Franco's YouTube Studio (template `docs/v3/audience_template_fr.md`) into `evals.json` `audience`; escaped errors (`errors.jsonl`). Read them before each packaging pass.
 
 Each block card names the criteria it runs. `wd-validate` keeps the old IDs until the switchover (video 003); the mapping above is the bridge.
