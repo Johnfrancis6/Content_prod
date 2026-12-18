@@ -8,6 +8,10 @@
 - **E7 pass** (`05_production/checks/E7.json`, `evals.json` PI2): 0 fail; 1 warning = the B02.06 black screen (an intended set).
 - Review pack: `views/V3_review_fr.md`. `state.json` stage `V3_pending`. `wd-ci` OK.
 
+## V3 round 1 (Franco, 2026-12-18): 3.5/5, 'revois le hook'; validates after the fix
+- Animatic **v2**: new hook (N-note in notes.json, last id): 3 TV newscasts + TV wall + zoom into the feed; `direction/meta.json` voice_offset_s 3.0 (whole voice shifted). Drive `003-nvidia_animatic_v2_540p.mp4` (id 1Vokj3l8EY_Vnh9NVehfgcHD4J80Hnz2b), E7 pass (235 shots).
+- Franco to bring 3 anchor voices ('Jensen Huang'), placed in block D. On his OK: record V3 in validations.json (score 3.5 given on v1), then block D.
+
 ## Not done / limits (say so at V3)
 - Animatic look: simplified sets, mouths from line times (no lip-sync yet: block D, `lipsync.py`), no sound effects, no music.
 - Character sheets of the new people not yet uploaded to Drive `channel/characters/` (render `CastSheet-<id>` from `src/characters/index.ts` if Franco wants them apart from the animatic).

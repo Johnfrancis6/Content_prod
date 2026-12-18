@@ -118,6 +118,20 @@
    ],
    "note": "E7; value = failures",
    "date": "2026-12-18"
+  },
+  {
+   "id": "PI2",
+   "stage": "07",
+   "version": "animatic v2 (new hook)",
+   "value": 0,
+   "threshold": "v3 E7: 0 fail",
+   "pass": true,
+   "method": "auto",
+   "evidence": [
+    "05_production/checks/E7.json: 235 shots, 14.4/min, 0 fail; 1 warning = B02.06 intended black screen"
+   ],
+   "note": "E7; value = failures",
+   "date": "2026-12-18"
   }
  ]
 }

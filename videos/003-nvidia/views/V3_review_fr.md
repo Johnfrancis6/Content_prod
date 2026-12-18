@@ -1,5 +1,12 @@
 # 003-nvidia · V3 — script + animatic (à valider par Franco)
 
+## v2 (18 déc.) — l'accroche refaite après ta note (3,5/5)
+- Lien : https://drive.google.com/file/d/1Vokj3l8EY_Vnh9NVehfgcHD4J80Hnz2b/view (plans 001–006).
+- 0:00 trois JT à la suite (rouge « BREAKING », bleu « LIVE », vert « MARKETS »), chaque présentateur dit « Jensen Huang » (bandeau « JENSEN HUANG ») ; « November 23rd, 2026 » tombe sur le troisième, puis un mur de 9 télés ; la caméra plonge dans l'écran du milieu, qui est le téléphone : on arrive dans le fil sur « The whole internet ».
+- Changement : 3 s d'ouverture avant la voix (toute la voix est décalée de 3 s ; durée 16 min 18 s).
+- À fournir (bloc D) : trois courtes voix de présentateurs qui disent « Jensen Huang » (une femme, un homme, une femme), et si tu veux un jingle d'info.
+
+
 ## À regarder
 - **Animatic complet, avec la voix** (16 min 15 s, 540p) : Drive `videos/003-nvidia/05_production/003-nvidia_animatic_v1_540p.mp4` — https://drive.google.com/file/d/1tZJPxgxTvEX0CwJFaqVFeEcvMq0wFewU/view
 - En bas à gauche de l'image : n° du plan · bloc · minutage. Pour une remarque, cite le n° du plan (ex. « plan 042 : trop long »).

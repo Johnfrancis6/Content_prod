@@ -913,5 +913,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "je n'ai pas les licences en main. ignore ces aspects"
+ },
+ {
+  "id": "N0062",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "hook",
+  "severity": "major",
+  "problem": "Franco, 2026-12-18 (V3 review of animatic v1, score 3.5/5): 'revois le hook, tu joues juste sur le zoom'. Wanted: from 'November 2026', TV newscasts one after the other, an anchor saying 'Jensen Huang', another channel 'Jensen Huang', another 'Jensen Huang'; then a light transition to 'the whole internet'. 'Après cette modification, je valide.'",
+  "status": "closed",
+  "resolution": "Animatic v2: 3 s cold open (voice shifted by 3.0 s): three newscasts (red, blue, green), lower third 'JENSEN HUANG'; narrator's 'November 23rd, 2026' over the third and a wall of 9 TVs; a push into the centre screen that holds the phone feed lands on 'The whole internet'. Shots 001-006. Anchors' voices ('Jensen Huang' x3) to be brought by Franco (D-94), placed in block D.",
+  "evidence": "05_production/direction/S01.json, meta.json; 003-nvidia_animatic_v2_540p.mp4",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "revois le hook"
  }
 ]
