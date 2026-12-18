@@ -279,8 +279,8 @@
     "anim": "write",
     "dur": 3.0,
     "x": 960,
-    "y": 1010,
-    "text": "controls not good enough · the example at the top",
+    "y": 940,
+    "text": "controls not good enough\nthe example at the top",
     "size": 46,
     "front": true
    }
@@ -674,9 +674,9 @@
     "st": "sen",
     "t": "card",
     "at": "@5+0.4",
-    "x": 960,
-    "y": 120,
-    "w": 620,
+    "x": 1560,
+    "y": 420,
+    "w": 520,
     "h": 100,
     "text": "behind closed doors",
     "size": 46,

@@ -6,7 +6,7 @@
  "shots_per_min": 14.4,
  "fails": [],
  "warnings": [
-  "render black 167.4-169.0 s (check: intended black set?)"
+  "render black 167.4-169.1 s (check: intended black set?)"
  ],
  "render": {
   "duration_s": 977.933333,
@@ -14,7 +14,7 @@
   "black": [
    [
     167.433,
-    168.967
+    169.067
    ]
   ]
  },

@@ -5722,7 +5722,7 @@
      "st": "off",
      "t": "badge",
      "at": 573.244,
-     "x": 1140,
+     "x": 1400,
      "y": 500,
      "text": "interim CEO",
      "size": 34,
@@ -6340,6 +6340,7 @@
      "x": 960,
      "y": 1040,
      "text": "+ other tech names",
+     "size": 34,
      "fill": "#76b900"
     }
    ]
@@ -7312,8 +7313,8 @@
      "anim": "write",
      "dur": 3.0,
      "x": 960,
-     "y": 1010,
-     "text": "controls not good enough \u00b7 the example at the top",
+     "y": 940,
+     "text": "controls not good enough\nthe example at the top",
      "size": 46,
      "front": true
     }
@@ -7632,9 +7633,9 @@
      "st": "sen",
      "t": "card",
      "at": 883.875,
-     "x": 960,
-     "y": 120,
-     "w": 620,
+     "x": 1560,
+     "y": 420,
+     "w": 520,
      "h": 100,
      "text": "behind closed doors",
      "size": 46,

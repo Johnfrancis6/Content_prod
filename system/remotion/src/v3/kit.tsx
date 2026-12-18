@@ -278,7 +278,7 @@ const Body: React.FC<{e: El; t: number; k: number}> = ({e, t, k}) => {
     case 'boat': return <g><path d="M-120 0 H120 L80 60 H-80Z" fill="#fff" {...ink(7)} /><path d="M0 0 V-130 L80 -20Z" fill="#fff" {...ink(6)} /><text x={0} y={42} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={30} fill={INK}>{e.text ?? 'NVIDIA'}</text></g>;
     case 'wave': return <path d={`M-300 60 Q-150 ${-60 + 20 * Math.sin(t * 3)} 0 40 Q150 ${-80 + 20 * Math.cos(t * 3)} 300 60`} fill="none" stroke="#f4f1e8" strokeWidth={9} />;
     case 'pie': { const v = clamp(e.n ?? 0.28) * k; const a = v * 2 * Math.PI; return <g><circle r={w / 2} fill="#b8d8f0" {...ink(7)} /><path d={`M0 0 L0 ${-w / 2} A${w / 2} ${w / 2} 0 ${v > 0.5 ? 1 : 0} 1 ${(w / 2) * Math.sin(a)} ${(-w / 2) * Math.cos(a)}Z`} fill="#e63946" {...ink(6)} /></g>; }
-    case 'badge': return <g transform={`scale(${Math.abs(Math.cos(t * 0))} 1)`}><rect x={-110} y={-70} width={220} height={140} rx={14} fill="#fff" {...ink(7)} /><text x={0} y={18} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={sz} fill={INK}>{e.text}</text></g>;
+    case 'badge': return <g transform={`scale(${Math.abs(Math.cos(t * 0))} 1)`}><rect x={-(fin ? fitW(220, e.text, sz, 40) : 220) / 2} y={-70} width={fin ? fitW(220, e.text, sz, 40) : 220} height={140} rx={14} fill="#fff" {...ink(7)} /><text x={0} y={18} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={sz} fill={INK}>{e.text}</text></g>;
     default: return null;
   }
 };
