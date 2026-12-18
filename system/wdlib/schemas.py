@@ -19,6 +19,7 @@ FILE_KINDS = {
     "events.json": "events", "mix.json": "mix", "mix_rules.json": "mix_rules", "clearance.json": "clearance", "publish.json": "publish",
     "fingerprint.json": "fingerprint", "state.json": "state", "validations.json": "validations",
     "media.json": "media", "evals.json": "evals", "narrator.json": "narrator", "licences.json": "licences", "sound_kit.json": "sound_kit",
+    "sound.plan.json": "sound_plan", "measured.json": "sound_measured",
 }
 # JSON Lines files: one schema per line.
 JSONL_KINDS = {"fingerprints.jsonl": "fingerprint", "errors.jsonl": "errors"}
@@ -29,7 +30,7 @@ VIDEO_LAYOUT = {
     "state.json": "", "notes.json": "", "validations.json": "", "media.json": "", "evals.json": "",
     "facts.json": "01_research", "script.json": "02_story", "ear_proposals.json": "02_story",
     "colour_script.json": "02_story", "cast.json": "03_cast", "lines.json": "04_audio", "blocks.json": "04_audio",
-    "table_read.json": "04_audio", "storyreel.json": "05_production", "shots.json": "05_production", "assets.json": "05_production", "animatic.json": "05_production", "events.json": "06_sound", "mix.json": "06_sound", "mix_rules.json": "06_sound",
+    "table_read.json": "04_audio", "storyreel.json": "05_production", "shots.json": "05_production", "assets.json": "05_production", "animatic.json": "05_production", "events.json": "06_sound", "mix.json": "06_sound", "mix_rules.json": "06_sound", "sound.plan.json": "06_sound", "measured.json": "06_sound",
     "clearance.json": "07_publish", "publish.json": "07_publish", "fingerprint.json": "07_publish",
 }
 

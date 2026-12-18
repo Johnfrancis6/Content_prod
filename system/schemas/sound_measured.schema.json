@@ -1,0 +1,12 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/sound_measured.schema.json",
+ "title": "06_sound/measured.json (mix report written by system/sound_v3/mix_v3.py, block D)",
+ "type": "object",
+ "required": ["voice_speech_lufs", "master_gain_db", "wav", "events"],
+ "properties": {
+  "wav": {"type": "object", "required": ["lufs_integrated", "true_peak_dbtp"]},
+  "mp4": {"type": "object", "required": ["lufs_integrated", "true_peak_dbtp"]},
+  "events": {"type": "array", "items": {"type": "object", "required": ["id"]}}
+ }
+}

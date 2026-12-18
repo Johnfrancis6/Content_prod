@@ -1,0 +1,31 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/sound_plan.schema.json",
+ "title": "06_sound/sound.plan.json (v3 sound plan: where each sound goes; system/sound_v3/plan_fr.py and mix_v3.py, block D)",
+ "type": "object",
+ "required": ["duration", "voice", "mix", "target", "sounds", "events", "franco_folder"],
+ "properties": {
+  "duration": {"type": "number", "exclusiveMinimum": 0},
+  "voice": {"type": "string"},
+  "mix": {"type": "object", "required": ["attack_s", "release_s", "gap_min_s", "gap_lift_lu", "amb_duck_db"]},
+  "target": {"type": "object", "required": ["lufs", "tp"], "properties": {"lufs": {"type": "number"}, "tp": {"type": "number"}}},
+  "sounds": {"type": "object", "additionalProperties": {"type": "object", "required": ["file"]}},
+  "franco_folder": {"type": "string"},
+  "note_fr": {"type": "string"},
+  "events": {"type": "array", "items": {
+   "type": "object",
+   "required": ["id", "layer", "file", "at", "rel", "place", "action", "want", "length"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]*(\\.[0-9]+)?$"},
+    "layer": {"enum": ["music", "amb", "sfx"]},
+    "at": {"type": "number", "minimum": 0},
+    "end": {"type": "number", "minimum": 0},
+    "rel": {"type": "number"},
+    "fade_in": {"type": "number", "minimum": 0},
+    "fade_out": {"type": "number", "minimum": 0},
+    "loop": {"type": "boolean"},
+    "status": {"type": "string"}
+   }
+  }}
+ }
+}
