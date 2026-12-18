@@ -162,6 +162,9 @@ def main():
             continue
         # Franco's file for this line (SOUND_DIR/<line id>.*) wins; else the plan's own sound (test files)
         mine = sorted(p for p in sdir.glob(f"{ev.get('file', '#none#')}.*") if p.suffix.lower() in (".wav", ".mp3", ".flac", ".m4a", ".aif", ".aiff", ".ogg"))
+        if not mine and ev.get("sound") not in plan.get("sounds", {}):   # no file from Franco for this line: left silent
+            report.append({"id": ev["id"], "missing": ev.get("file")})
+            continue
         name = mine[0].name if mine else plan["sounds"][ev["sound"]]["file"]
         if name not in cache:
             cache[name] = decode(sdir / name)
@@ -169,6 +172,12 @@ def main():
         a = 0 if mine else int(round(ev.get("src_at", 0) * SR))
         length = int(round((ev["end"] - ev["at"]) * SR)) if "end" in ev else len(x) - a
         seg = x[a:a + length].copy()
+        if ev.get("loop") and len(seg) < length and len(seg) > 2 * SR:   # music/ambience shorter than its line: loop, 1 s crossfade
+            xf, src = SR, x[a:].copy()
+            while len(seg) < length:
+                k = min(xf, len(seg), len(src))
+                seg = np.concatenate([seg[:-k], seg[-k:] * ramp(k, False) + src[:k] * ramp(k, True), src[k:]])
+            seg = seg[:length]
         if ev.get("src_len") and not mine:
             seg = seg[:int(ev["src_len"] * SR)]
         fi, fo = int(ev.get("fade_in", 0.005) * SR), int(ev.get("fade_out", 0.02) * SR)

@@ -36,6 +36,7 @@ def main():
            "(wav, mp3, flac ou m4a). Une ligne dont tu ne veux pas : ne mets rien et dis-le moi. "
            "Je place chaque son au bon moment, je règle les niveaux et je mixe ; tu n'as pas à couper tes fichiers au millimètre "
            "(un effet : le son doit commencer au début du fichier).", "",
+           *([plan["note_fr"], ""] if plan.get("note_fr") else []),
            f"Niveaux conseillés, relatifs à la voix : musique et ambiance en LU, effets en dB de crête. "
            f"La musique baisse sous la voix et remonte de {m['gap_lift_lu']} LU dans les pauses ≥ {fmt(m['gap_min_s'])} s ; "
            f"mix final {fmt(plan['target']['lufs'])} LUFS, crête ≤ {fmt(plan['target']['tp'])} dBTP.", "",

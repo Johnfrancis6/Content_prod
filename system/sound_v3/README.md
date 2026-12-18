@@ -4,11 +4,11 @@ Standalone on purpose: video 002 still uses `system/sound/` (not touched). Card:
 
 - `mix_v3.py PLAN.json SOUND_DIR OUT_DIR [--video PICTURE.mp4]`: stems (voice, music, ambience, sfx), music ducked under the voice (attack 0.15 s with look-ahead, release 0.6 s) and lifted in voice gaps ≥ 0.6 s, ambience −3 dB under the voice, then −14 LUFS by linear gain + 4x-oversampled limiter; `measured.json`; with `--video`, the picture is copied and the mix muxed (AAC 320k). Levels are relative to the voice: music/ambience in LU (integrated, of the segment used), effects in dB of peak.
 - `plan_fr.py PLAN.json OUT.md`: the sound plan in French for Franco, who brings every sound: one line per event group (time, place/shot, what happens on screen, sound wanted, length, level, file name `<line>.wav`).
-- Franco's files: `mix_v3.py` looks for `SOUND_DIR/<event file>.*` (wav, mp3, flac, m4a, aif, ogg) and uses it whole (an effect starts at the file's start; music and ambience are cut to the event's length); otherwise it falls back to the plan's `sounds` (test files only).
+- Franco's files: `mix_v3.py` looks for `SOUND_DIR/<event file>.*` (wav, mp3, flac, m4a, aif, ogg) and uses it whole (an effect starts at the file's start; music and ambience are cut to the event's length, and looped with a 1 s crossfade when `loop` is set and the file is shorter); otherwise it falls back to the plan's `sounds` (test files only).
 - `scene_test.plan.json`: the plan of the session 15 test scene (35 events, 15 lines).
 
 ## Plan format
-`duration`, `voice` (file), `mix` {attack_s, release_s, gap_min_s, gap_lift_lu, amb_duck_db}, `target` {lufs, tp}, `sounds` {code: {file, licence}}, `events` [{id, layer: music|amb|sfx, sound, file, place, action, want, length, at, end?, src_at?, src_len?, fade_in?, fade_out?, rel, fr, status?}], `franco_folder`. Events with `status` other than `accepted` (default) are skipped. Ids sharing a prefix (`F2.1`, `F2.2`) are one line for Franco.
+`duration`, `voice` (file), `mix` {attack_s, release_s, gap_min_s, gap_lift_lu, amb_duck_db}, `target` {lufs, tp}, `sounds` {code: {file, licence}}, `events` [{id, layer: music|amb|sfx, sound, file, place, action, want, length, at, end?, src_at?, src_len?, fade_in?, fade_out?, loop?, rel, fr, status?}], `note_fr?`, `franco_folder`. Events with `status` other than `accepted` (default) are skipped. Ids sharing a prefix (`F2.1`, `F2.2`) are one line for Franco.
 
 ## Drive `channel/sound_v3/` (2026-12-14)
 | File | Bytes | sha256 | What |

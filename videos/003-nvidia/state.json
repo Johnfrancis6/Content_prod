@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "block_D_picture_done",
+ "stage": "block_D_sound_plan",
  "locks": {
   "facts": 4,
   "script": 2,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": null,
+ "waiting_for": "franco_sound_files",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-18T21:30:00Z"
+ "updated": "2026-12-18T20:35:00Z"
 }
