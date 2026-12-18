@@ -11,7 +11,7 @@
   },
   {
    "file": "v3/003-nvidia/anchors/A2.wav",
-   "at": 1.15
+   "at": 0.8
   },
   {
    "file": "v3/003-nvidia/anchors/A3.wav",
@@ -151,8 +151,8 @@
      "rest": "explain",
      "talk": [
       [
-       1.15,
-       2.4
+       1.25,
+       2.15
       ]
      ],
      "expr": [
@@ -162,7 +162,7 @@
       ]
      ],
      "clip": {
-      "at": 1.15,
+      "at": 0.8,
       "lips": {
        "fps": 30,
        "duration_s": 1.36,
