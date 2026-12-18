@@ -1,0 +1,969 @@
+[
+ {
+  "block": "B09.01",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "off",
+    "kind": "room",
+    "deco": [
+     "window",
+     "desk"
+    ],
+    "wall": "#f3efe4"
+   },
+   {
+    "id": "cards",
+    "kind": "white"
+   }
+  ],
+  "cast": [
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "off",
+    "x": 960,
+    "y": 900,
+    "prop": "banknotes",
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ],
+     [
+      "@3",
+      "smug"
+     ]
+    ],
+    "beats": [
+     [
+      "@2+1.2",
+      "hold",
+      2.4
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "off",
+    "t": "rect",
+    "at": "@2",
+    "x": 1450,
+    "y": 560,
+    "w": 380,
+    "h": 300,
+    "fill": "#ffffff",
+    "anim": "slide",
+    "front": true
+   },
+   {
+    "st": "off",
+    "t": "text",
+    "at": "@2+0.4",
+    "x": 1450,
+    "y": 520,
+    "text": "Annual base salary",
+    "size": 34,
+    "front": true
+   },
+   {
+    "st": "off",
+    "t": "text",
+    "at": "@2+0.8",
+    "x": 1450,
+    "y": 610,
+    "text": "$1.00",
+    "size": 90,
+    "color": "#2f9e5a",
+    "front": true
+   },
+   {
+    "st": "off",
+    "t": "text",
+    "at": "@2+2.0",
+    "x": 1450,
+    "y": 760,
+    "text": "no cash bonus > 1 year",
+    "size": 32,
+    "front": true
+   },
+   {
+    "st": "off",
+    "t": "circle",
+    "at": "@3+0.4",
+    "x": 1100,
+    "y": 640,
+    "w": 40,
+    "fill": "#e9c46a",
+    "front": true,
+    "mv": [
+     [
+      "@3+0.4",
+      0,
+      0
+     ],
+     [
+      "@3+1.6",
+      260,
+      240
+     ]
+    ]
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@4+2.0",
+    "x": 960,
+    "y": 380,
+    "w": 1100,
+    "h": 160,
+    "text": "Colette Kress, interim stint:",
+    "sub": "$250,000 cash stipend + $20M in stock",
+    "size": 52
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@4+8.0",
+    "x": 960,
+    "y": 680,
+    "w": 1100,
+    "h": 160,
+    "text": "4 top executives:",
+    "sub": "$15M each to stay",
+    "size": 56
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "off",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "trans": "whip",
+    "note": "conditions"
+   },
+   {
+    "at": "@2",
+    "st": "off",
+    "on": [
+     1450,
+     600
+    ],
+    "size": "insert",
+    "zoom": 2.0,
+    "note": "one dollar"
+   },
+   {
+    "at": "@3",
+    "st": "off",
+    "on": "j",
+    "size": "medium",
+    "dx": 120,
+    "note": "he'll be fine"
+   },
+   {
+    "at": "@4",
+    "st": "cards",
+    "on": [
+     960,
+     380
+    ],
+    "zoom": 1.4,
+    "push": 0.04,
+    "note": "who kept the lights"
+   },
+   {
+    "at": "@4+5.0",
+    "st": "cards",
+    "on": [
+     960,
+     380
+    ],
+    "size": "insert",
+    "zoom": 1.8,
+    "note": "her figure"
+   },
+   {
+    "at": "@4+8.0",
+    "st": "cards",
+    "on": [
+     960,
+     680
+    ],
+    "zoom": 1.6,
+    "push": 0.05,
+    "note": "paid to stay"
+   }
+  ]
+ },
+ {
+  "block": "B09.02",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "lift",
+    "kind": "room",
+    "deco": [
+     "lift"
+    ],
+    "wall": "#e6e8ec"
+   }
+  ],
+  "el": [
+   {
+    "t": "card",
+    "at": "@1+0.4",
+    "x": 960,
+    "y": 120,
+    "w": 900,
+    "h": 120,
+    "text": "Dec 4 · quarterly report late",
+    "sub": "material weaknesses",
+    "size": 48,
+    "front": true
+   },
+   {
+    "t": "text",
+    "at": "@1+1.0",
+    "until": "@1+2.0",
+    "anim": "none",
+    "x": 1430,
+    "y": 360,
+    "text": "12",
+    "size": 60,
+    "front": true
+   },
+   {
+    "t": "text",
+    "at": "@1+2.0",
+    "until": "@1+3.0",
+    "anim": "none",
+    "x": 1430,
+    "y": 360,
+    "text": "27",
+    "size": 60,
+    "front": true
+   },
+   {
+    "t": "text",
+    "at": "@1+3.0",
+    "until": "@1+4.0",
+    "anim": "none",
+    "x": 1430,
+    "y": 360,
+    "text": "38",
+    "size": 60,
+    "front": true
+   },
+   {
+    "t": "card",
+    "at": "@1+4.6",
+    "x": 1430,
+    "y": 340,
+    "w": 460,
+    "h": 110,
+    "text": "TONE AT THE TOP",
+    "size": 44,
+    "fill": "#ffd6d6",
+    "front": true
+   },
+   {
+    "t": "text",
+    "at": "@2+0.6",
+    "anim": "write",
+    "dur": 3.0,
+    "x": 960,
+    "y": 1010,
+    "text": "controls not good enough · the example at the top",
+    "size": 46,
+    "front": true
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "on": [
+     960,
+     500
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "going up"
+   },
+   {
+    "at": "@1+4.4",
+    "on": [
+     1430,
+     340
+    ],
+    "size": "insert",
+    "zoom": 2.3,
+    "note": "the top button"
+   },
+   {
+    "at": "@2",
+    "on": [
+     960,
+     700
+    ],
+    "zoom": 1.1,
+    "push": 0.05,
+    "note": "plain words"
+   },
+   {
+    "at": "@2+3.8",
+    "on": [
+     960,
+     1000
+    ],
+    "zoom": 1.6,
+    "note": "the example at the top"
+   }
+  ]
+ },
+ {
+  "block": "B09.03",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "desk",
+    "kind": "paper"
+   },
+   {
+    "id": "cards",
+    "kind": "white"
+   }
+  ],
+  "el": [
+   {
+    "st": "desk",
+    "t": "card",
+    "at": "@1+0.3",
+    "x": 520,
+    "y": 380,
+    "w": 360,
+    "h": 200,
+    "text": "SEC",
+    "size": 70,
+    "rot": -6,
+    "fill": "#f1e4c8",
+    "anim": "slide"
+   },
+   {
+    "st": "desk",
+    "t": "card",
+    "at": "@1+1.4",
+    "x": 960,
+    "y": 340,
+    "w": 360,
+    "h": 200,
+    "text": "Justice Dept",
+    "size": 48,
+    "fill": "#f1e4c8",
+    "anim": "slide"
+   },
+   {
+    "st": "desk",
+    "t": "card",
+    "at": "@1+2.6",
+    "x": 1400,
+    "y": 390,
+    "w": 360,
+    "h": 200,
+    "text": "Commerce",
+    "size": 54,
+    "fill": "#f1e4c8",
+    "anim": "slide"
+   },
+   {
+    "st": "desk",
+    "t": "card",
+    "at": "@1+3.8",
+    "x": 960,
+    "y": 620,
+    "w": 360,
+    "h": 200,
+    "text": "States",
+    "size": 60,
+    "fill": "#f1e4c8",
+    "anim": "slide"
+   },
+   {
+    "st": "desk",
+    "t": "rect",
+    "at": "@2+0.5",
+    "x": 960,
+    "y": 900,
+    "w": 700,
+    "h": 60,
+    "fill": "#ffffff",
+    "anim": "slide"
+   },
+   {
+    "st": "desk",
+    "t": "rect",
+    "at": "@2+0.9",
+    "x": 970,
+    "y": 850,
+    "w": 700,
+    "h": 60,
+    "fill": "#ffffff",
+    "anim": "slide"
+   },
+   {
+    "st": "desk",
+    "t": "rect",
+    "at": "@2+1.3",
+    "x": 950,
+    "y": 800,
+    "w": 700,
+    "h": 60,
+    "fill": "#ffffff",
+    "anim": "slide"
+   },
+   {
+    "st": "desk",
+    "t": "text",
+    "at": "@2+1.6",
+    "x": 960,
+    "y": 1010,
+    "text": "lawsuits",
+    "size": 48,
+    "color": "#fff"
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@3+0.6",
+    "x": 960,
+    "y": 300,
+    "w": 760,
+    "h": 130,
+    "text": "No more H200 to China",
+    "size": 56
+   },
+   {
+    "st": "cards",
+    "t": "circle",
+    "at": "@3+5.4",
+    "x": 960,
+    "y": 520,
+    "w": 120,
+    "fill": "#2fbf4a",
+    "mv": [
+     [
+      "@3+5.4",
+      0,
+      0
+     ],
+     [
+      "@3+6.6",
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "st": "cards",
+    "t": "circle",
+    "at": "@3+6.6",
+    "x": 960,
+    "y": 520,
+    "w": 120,
+    "fill": "#555555"
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@4+0.6",
+    "x": 960,
+    "y": 780,
+    "w": 1300,
+    "h": 170,
+    "text": "Dec 8 · Shuwei \"Sam\" Shao · indictment (SDNY)",
+    "sub": "allegations · presumed innocent",
+    "size": 46
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "desk",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "note": "the envelopes land"
+   },
+   {
+    "at": "@2",
+    "st": "desk",
+    "on": [
+     960,
+     860
+    ],
+    "zoom": 1.6,
+    "note": "the lawsuits"
+   },
+   {
+    "at": "@3",
+    "st": "cards",
+    "on": [
+     960,
+     320
+    ],
+    "zoom": 1.5,
+    "note": "no more H200"
+   },
+   {
+    "at": "@3+4.8",
+    "st": "cards",
+    "on": [
+     960,
+     520
+    ],
+    "size": "insert",
+    "zoom": 2.4,
+    "note": "light switched off"
+   },
+   {
+    "at": "@4",
+    "st": "cards",
+    "on": [
+     960,
+     700
+    ],
+    "zoom": 1.2,
+    "push": 0.05,
+    "note": "the indictment"
+   },
+   {
+    "at": "@4+5.0",
+    "st": "cards",
+    "on": [
+     960,
+     780
+    ],
+    "zoom": 1.6,
+    "note": "Megaspeed again"
+   },
+   {
+    "at": "@5",
+    "st": "cards",
+    "on": [
+     960,
+     800
+    ],
+    "size": "insert",
+    "zoom": 1.8,
+    "note": "presumed innocent"
+   }
+  ]
+ },
+ {
+  "block": "B09.04",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "sen",
+    "kind": "room",
+    "deco": [
+     "bench"
+    ],
+    "wall": "#d8cbb2",
+    "floor": "#7b4b2a"
+   },
+   {
+    "id": "house",
+    "kind": "white"
+   }
+  ],
+  "cast": [
+   {
+    "id": "s",
+    "char": "investor",
+    "var": "senator",
+    "st": "sen",
+    "x": 960,
+    "y": 560,
+    "s": 0.55,
+    "says": [
+     "@2",
+     "@4",
+     "@6"
+    ],
+    "expr": [
+     [
+      "B",
+      "skeptic"
+     ],
+     [
+      "@4",
+      "suspicious"
+     ]
+    ],
+    "beats": [
+     [
+      "@2+0.3",
+      "point",
+      1.4
+     ]
+    ]
+   },
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "sen",
+    "x": 960,
+    "y": 1040,
+    "s": 1.05,
+    "view": "back",
+    "views": [
+     [
+      "@3-0.2",
+      "front"
+     ]
+    ],
+    "says": [
+     "@3",
+     "@7"
+    ],
+    "expr": [
+     [
+      "B",
+      "sad"
+     ],
+     [
+      "@7",
+      "neutral"
+     ]
+    ],
+    "beats": [
+     [
+      "@7+0.3",
+      "present",
+      1.4
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "sen",
+    "t": "card",
+    "at": "@1+0.6",
+    "x": 960,
+    "y": 120,
+    "w": 820,
+    "h": 110,
+    "text": "3 appearances before Congress in 10 days",
+    "size": 40,
+    "front": true
+   },
+   {
+    "st": "sen",
+    "t": "card",
+    "at": "@5+0.4",
+    "x": 960,
+    "y": 120,
+    "w": 620,
+    "h": 100,
+    "text": "behind closed doors",
+    "size": 46,
+    "fill": "#2b2b2b",
+    "color": "#ffffff",
+    "front": true
+   },
+   {
+    "st": "house",
+    "t": "card",
+    "at": "@9+0.6",
+    "x": 960,
+    "y": 360,
+    "w": 1000,
+    "h": 150,
+    "text": "Rep. Pat Fallon (R):",
+    "sub": "\"I don't think he's the guy.\"",
+    "size": 52
+   },
+   {
+    "st": "house",
+    "t": "card",
+    "at": "@9+5.0",
+    "x": 960,
+    "y": 660,
+    "w": 1100,
+    "h": 150,
+    "text": "Rep. Jim Himes (D):",
+    "sub": "\"massive counterintelligence failure\"",
+    "size": 52,
+    "fill": "#ffd6d6"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "sen",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "trans": "whip",
+    "note": "Washington, three times"
+   },
+   {
+    "at": "@2",
+    "st": "sen",
+    "on": "s",
+    "size": "medium",
+    "zoom": 1.9,
+    "note": "the first question"
+   },
+   {
+    "at": "@3-0.2",
+    "st": "sen",
+    "on": "j",
+    "size": "close",
+    "push": 0.05,
+    "note": "yes, sir"
+   },
+   {
+    "at": "@4",
+    "st": "sen",
+    "on": "s",
+    "size": "close",
+    "zoom": 2.6,
+    "push": 0.06,
+    "note": "the China question"
+   },
+   {
+    "at": "@5",
+    "st": "sen",
+    "on": [
+     960,
+     500
+    ],
+    "zoom": 1.0,
+    "note": "behind closed doors"
+   },
+   {
+    "at": "@6-0.2",
+    "st": "sen",
+    "on": "s",
+    "size": "medium",
+    "zoom": 1.9,
+    "note": "did they push?"
+   },
+   {
+    "at": "@7-0.2",
+    "st": "sen",
+    "on": "j",
+    "size": "close",
+    "push": 0.06,
+    "note": "entirely mine"
+   },
+   {
+    "at": "@8",
+    "st": "sen",
+    "on": [
+     960,
+     600
+    ],
+    "zoom": 1.2,
+    "note": "he jumped, officially"
+   },
+   {
+    "at": "@9",
+    "st": "house",
+    "on": [
+     960,
+     380
+    ],
+    "zoom": 1.5,
+    "push": 0.04,
+    "note": "the House"
+   },
+   {
+    "at": "@9+4.6",
+    "st": "house",
+    "on": [
+     960,
+     660
+    ],
+    "zoom": 1.5,
+    "push": 0.05,
+    "note": "a failure"
+   }
+  ]
+ },
+ {
+  "block": "B09.05",
+  "tempo": "calm",
+  "st": [
+   {
+    "id": "ch",
+    "kind": "chart"
+   }
+  ],
+  "ov": [
+   {
+    "t": "gauge",
+    "at": "@1+2",
+    "until": "B>",
+    "x": 1820,
+    "y": 820,
+    "n": 0.1,
+    "text": "$125.57",
+    "color": "#ffffff"
+   }
+  ],
+  "el": [
+   {
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 0,
+    "y": 0,
+    "d": "M160 300 L600 520 L900 760 L1100 820",
+    "color": "#e63946",
+    "size": 10
+   },
+   {
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 1100,
+    "y": 820,
+    "d": "M0 0 V-120 M0 -120 L70 -95 L0 -70",
+    "color": "#ffffff",
+    "size": 8
+   },
+   {
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 1100,
+    "y": 900,
+    "text": "Nov 20 · $125.53",
+    "size": 40,
+    "color": "#fff"
+   },
+   {
+    "t": "chip",
+    "at": "B",
+    "anim": "none",
+    "x": 1100,
+    "y": 220,
+    "mv": [
+     [
+      "@1",
+      0,
+      -200,
+      0,
+      0.6
+     ],
+     [
+      "@3+2.4",
+      0,
+      560,
+      0,
+      0.6
+     ]
+    ]
+   },
+   {
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 1100,
+    "y": 120,
+    "d": "M-90 0 Q0 -110 90 0 M-90 0 L-20 90 M90 0 L20 90",
+    "size": 6,
+    "color": "#ffffff",
+    "mv": [
+     [
+      "@1",
+      0,
+      -200
+     ],
+     [
+      "@3+2.4",
+      0,
+      560
+     ]
+    ]
+   },
+   {
+    "t": "card",
+    "at": "@1+1.2",
+    "x": 520,
+    "y": 160,
+    "w": 560,
+    "h": 120,
+    "text": "Dec 10 · $125.57",
+    "size": 54
+   },
+   {
+    "t": "card",
+    "at": "@2+0.6",
+    "x": 520,
+    "y": 320,
+    "w": 560,
+    "h": 100,
+    "text": "+4 cents",
+    "size": 54,
+    "fill": "#fff3b0"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "note": "back down"
+   },
+   {
+    "at": "@2",
+    "on": [
+     700,
+     260
+    ],
+    "size": "insert",
+    "zoom": 2.0,
+    "note": "four cents"
+   },
+   {
+    "at": "@3",
+    "on": [
+     1100,
+     600
+    ],
+    "zoom": 1.5,
+    "pan": {
+     "on": [
+      1100,
+      760
+     ],
+     "zoom": 1.8
+    },
+    "note": "right where it started"
+   }
+  ]
+ }
+]

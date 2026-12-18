@@ -1,0 +1,1236 @@
+[
+ {
+  "block": "B08.01",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "web",
+    "kind": "phone",
+    "wall": "#e9eef5"
+   },
+   {
+    "id": "feed",
+    "kind": "phone"
+   }
+  ],
+  "ov": [
+   {
+    "t": "calendar",
+    "at": "B",
+    "until": "B>",
+    "x": 150,
+    "y": 180,
+    "text": "10",
+    "sub": "DAY"
+   }
+  ],
+  "cast": [
+   {
+    "id": "musk",
+    "char": "elon-musk",
+    "st": "feed",
+    "sil": true,
+    "x": 700,
+    "y": 560,
+    "s": 0.35,
+    "at": "@4+0.4"
+   },
+   {
+    "id": "luckey",
+    "char": "extra",
+    "seed": 131,
+    "st": "feed",
+    "sil": true,
+    "x": 700,
+    "y": 820,
+    "s": 0.35,
+    "at": "@4+1.2"
+   }
+  ],
+  "el": [
+   {
+    "st": "web",
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 220,
+    "text": "Stand with Jensen",
+    "size": 56
+   },
+   {
+    "st": "web",
+    "t": "text",
+    "at": "@2+0.4",
+    "until": "@2+1.4",
+    "anim": "none",
+    "x": 960,
+    "y": 520,
+    "text": "48,210",
+    "size": 110,
+    "color": "#3a86ff"
+   },
+   {
+    "st": "web",
+    "t": "text",
+    "at": "@2+1.4",
+    "until": "@2+2.4",
+    "anim": "none",
+    "x": 960,
+    "y": 520,
+    "text": "131,944",
+    "size": 110,
+    "color": "#3a86ff"
+   },
+   {
+    "st": "web",
+    "t": "text",
+    "at": "@2+2.4",
+    "anim": "pop",
+    "x": 960,
+    "y": 520,
+    "text": "200,000+",
+    "size": 120,
+    "color": "#2f9e5a"
+   },
+   {
+    "st": "web",
+    "t": "text",
+    "at": "@2+2.6",
+    "x": 960,
+    "y": 620,
+    "text": "signatures (TechCrunch)",
+    "size": 40
+   },
+   {
+    "st": "web",
+    "t": "text",
+    "at": "@2+6.0",
+    "x": 960,
+    "y": 760,
+    "text": "incl. 10,000+ employees,\nby the site's own count",
+    "size": 36,
+    "color": "#555"
+   },
+   {
+    "st": "web",
+    "t": "card",
+    "at": "@3+3.0",
+    "x": 1540,
+    "y": 840,
+    "w": 420,
+    "h": 110,
+    "text": "unread: 1 email",
+    "size": 40,
+    "fill": "#fff3b0",
+    "front": true
+   },
+   {
+    "st": "feed",
+    "t": "post",
+    "at": "@4+0.4",
+    "x": 960,
+    "y": 520,
+    "text": "Elon Musk",
+    "fill": "#20202a"
+   },
+   {
+    "st": "feed",
+    "t": "post",
+    "at": "@4+1.2",
+    "x": 960,
+    "y": 780,
+    "text": "Palmer Luckey",
+    "fill": "#20202a"
+   },
+   {
+    "st": "feed",
+    "t": "post",
+    "at": "@4+2.0",
+    "x": 960,
+    "y": 1040,
+    "text": "+ other tech names",
+    "fill": "#76b900"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "web",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "trans": "whip",
+    "note": "outside knocking"
+   },
+   {
+    "at": "@2+2.0",
+    "st": "web",
+    "on": [
+     960,
+     560
+    ],
+    "size": "insert",
+    "zoom": 1.9,
+    "note": "the counter"
+   },
+   {
+    "at": "@2+6.0",
+    "st": "web",
+    "on": [
+     960,
+     760
+    ],
+    "zoom": 1.6,
+    "note": "the site's own count"
+   },
+   {
+    "at": "@3",
+    "st": "web",
+    "on": [
+     960,
+     620
+    ],
+    "zoom": 1.15,
+    "note": "the employees"
+   },
+   {
+    "at": "@4",
+    "st": "feed",
+    "on": [
+     960,
+     700
+    ],
+    "zoom": 1.1,
+    "push": 0.05,
+    "note": "big names speak"
+   }
+  ]
+ },
+ {
+  "block": "B08.02",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "kit",
+    "kind": "room",
+    "deco": [
+     "window",
+     "fridge"
+    ],
+    "wall": "#fff1d6",
+    "floor": "#e2c9a0"
+   },
+   {
+    "id": "cards",
+    "kind": "white"
+   }
+  ],
+  "ov": [
+   {
+    "t": "calendar",
+    "at": "B",
+    "until": "B>",
+    "x": 150,
+    "y": 180,
+    "text": "10",
+    "sub": "DAY",
+    "anim": "none"
+   }
+  ],
+  "cast": [
+   {
+    "id": "bm",
+    "char": "investor",
+    "st": "kit",
+    "x": 760,
+    "y": 920,
+    "expr": [
+     [
+      "B",
+      "blase"
+     ],
+     [
+      "@1+3",
+      "surprised"
+     ],
+     [
+      "@3",
+      "worried"
+     ]
+    ],
+    "rest": "hold",
+    "fx": [
+     [
+      "@1+3.1",
+      "exclaim",
+      1.4
+     ],
+     [
+      "@3+1.4",
+      "sweat",
+      2
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "kit",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 1080,
+    "y": 790,
+    "w": 560,
+    "h": 40,
+    "fill": "#8a5a3b",
+    "front": true
+   },
+   {
+    "st": "kit",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 980,
+    "y": 750,
+    "w": 90,
+    "h": 40,
+    "fill": "#e9c46a",
+    "front": true
+   },
+   {
+    "st": "kit",
+    "t": "notif",
+    "at": "@1+2.6",
+    "x": 1240,
+    "y": 560,
+    "text": "THE WHITE HOUSE",
+    "sub": "incoming call",
+    "size": 46,
+    "front": true,
+    "mv": [
+     [
+      "@1+2.6",
+      0,
+      0
+     ],
+     [
+      "@1+2.8",
+      6,
+      0
+     ],
+     [
+      "@1+3.0",
+      -6,
+      0
+     ],
+     [
+      "@1+3.2",
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "st": "kit",
+    "t": "notif",
+    "at": "@2+0.6",
+    "x": 1240,
+    "y": 420,
+    "text": "Vice President JD Vance",
+    "sub": "incoming call",
+    "size": 40,
+    "front": true
+   },
+   {
+    "st": "kit",
+    "t": "notif",
+    "at": "@2+3.6",
+    "x": 1240,
+    "y": 280,
+    "text": "Commerce · Howard Lutnick",
+    "sub": "incoming call",
+    "size": 40,
+    "front": true
+   },
+   {
+    "st": "kit",
+    "t": "notif",
+    "at": "@2+6.6",
+    "x": 1240,
+    "y": 140,
+    "text": "Treasury · Scott Bessent",
+    "sub": "incoming call",
+    "size": 40,
+    "front": true
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@2+0.2",
+    "x": 960,
+    "y": 160,
+    "w": 1300,
+    "h": 130,
+    "text": "AP: three advisers helped persuade the board",
+    "sub": "the vice president, the commerce secretary, the treasury secretary",
+    "size": 44
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@4+0.4",
+    "x": 960,
+    "y": 420,
+    "w": 1100,
+    "h": 140,
+    "text": "Commerce officials (CBS News):",
+    "sub": "export probes touching Nvidia slow and cautious",
+    "size": 46
+   },
+   {
+    "st": "cards",
+    "t": "text",
+    "at": "@5+0.3",
+    "x": 960,
+    "y": 640,
+    "text": "WHOSE DIME?",
+    "size": 100,
+    "color": "#e63946"
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@5+4.0",
+    "x": 960,
+    "y": 860,
+    "w": 1200,
+    "h": 170,
+    "text": "Trump's disclosed Nvidia holdings",
+    "sub": "end 2024: $0.6–1.3M · end 2025: $12.5–58M",
+    "size": 50
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "kit",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "note": "breakfast, interrupted"
+   },
+   {
+    "at": "@1+3.0",
+    "st": "kit",
+    "on": "bm",
+    "size": "medium",
+    "dx": 220,
+    "note": "the White House calls"
+   },
+   {
+    "at": "@2",
+    "st": "cards",
+    "on": [
+     960,
+     200
+    ],
+    "size": "insert",
+    "zoom": 1.5,
+    "note": "the AP report"
+   },
+   {
+    "at": "@2+4.0",
+    "st": "kit",
+    "on": [
+     1160,
+     380
+    ],
+    "zoom": 1.4,
+    "push": 0.05,
+    "note": "it keeps ringing"
+   },
+   {
+    "at": "@3",
+    "st": "kit",
+    "on": "bm",
+    "size": "close",
+    "push": 0.05,
+    "note": "no voicemail"
+   },
+   {
+    "at": "@4",
+    "st": "cards",
+    "on": [
+     960,
+     420
+    ],
+    "zoom": 1.6,
+    "push": 0.04,
+    "note": "slow and cautious"
+   },
+   {
+    "at": "@4+5.6",
+    "st": "cards",
+    "on": [
+     960,
+     440
+    ],
+    "size": "insert",
+    "zoom": 2.0,
+    "note": "export probes"
+   },
+   {
+    "at": "@5",
+    "st": "cards",
+    "on": [
+     960,
+     640
+    ],
+    "zoom": 1.5,
+    "note": "whose dime?"
+   },
+   {
+    "at": "@5+3.8",
+    "st": "cards",
+    "on": [
+     960,
+     820
+    ],
+    "zoom": 1.5,
+    "note": "the holdings"
+   },
+   {
+    "at": "@5+9.4",
+    "st": "cards",
+    "on": [
+     960,
+     860
+    ],
+    "size": "insert",
+    "zoom": 1.9,
+    "note": "held in silence"
+   }
+  ]
+ },
+ {
+  "block": "B08.03",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "br",
+    "kind": "room",
+    "deco": [
+     "window",
+     "table"
+    ],
+    "wall": "#e8e4f0"
+   }
+  ],
+  "ov": [
+   {
+    "t": "calendar",
+    "at": "B",
+    "until": "B>",
+    "x": 150,
+    "y": 180,
+    "text": "11",
+    "sub": "DAY"
+   }
+  ],
+  "cast": [
+   {
+    "id": "m1",
+    "char": "extra",
+    "seed": 141,
+    "x": 320,
+    "y": 900,
+    "s": 0.85,
+    "beats": [
+     [
+      "@2+0.6",
+      "cheer",
+      3.0
+     ]
+    ],
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ]
+    ]
+   },
+   {
+    "id": "m2",
+    "char": "extra",
+    "seed": 142,
+    "x": 620,
+    "y": 900,
+    "s": 0.85,
+    "beats": [
+     [
+      "@2+0.9",
+      "cheer",
+      2.8
+     ]
+    ],
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ]
+    ]
+   },
+   {
+    "id": "h",
+    "char": "harvey-jones",
+    "x": 960,
+    "y": 900,
+    "prop": null,
+    "says": [
+     "@2"
+    ],
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ],
+     [
+      "@3",
+      "smug"
+     ]
+    ],
+    "beats": [
+     [
+      "@2+1.8",
+      "cheer",
+      1.4
+     ]
+    ]
+   },
+   {
+    "id": "m3",
+    "char": "extra",
+    "seed": 143,
+    "x": 1300,
+    "y": 900,
+    "s": 0.85,
+    "flip": true,
+    "beats": [
+     [
+      "@2+0.7",
+      "cheer",
+      2.9
+     ]
+    ],
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ]
+    ]
+   },
+   {
+    "id": "m4",
+    "char": "extra",
+    "seed": 144,
+    "x": 1600,
+    "y": 900,
+    "s": 0.85,
+    "flip": true,
+    "beats": [
+     [
+      "@2+1.1",
+      "cheer",
+      2.6
+     ]
+    ],
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "t": "card",
+    "at": "B+0.3",
+    "x": 1700,
+    "y": 160,
+    "w": 260,
+    "h": 100,
+    "text": "Nov 22",
+    "size": 50
+   },
+   {
+    "t": "path",
+    "at": "@3",
+    "x": 1060,
+    "y": 690,
+    "d": "M0 0 L80 -80 M60 -100 L100 -60",
+    "size": 16,
+    "color": "#6b4329",
+    "front": true,
+    "mv": [
+     [
+      "@3",
+      0,
+      -60,
+      -30
+     ],
+     [
+      "@3+0.3",
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "t": "card",
+    "at": "@3+0.6",
+    "x": 960,
+    "y": 300,
+    "w": 520,
+    "h": 120,
+    "text": "UNANIMOUS",
+    "size": 70,
+    "fill": "#e8f6d8"
+   },
+   {
+    "t": "card",
+    "at": "@4+2.4",
+    "x": 960,
+    "y": 480,
+    "w": 1240,
+    "h": 120,
+    "text": "\"input from senior levels",
+    "sub": "of the United States government\"",
+    "size": 46,
+    "front": true
+   },
+   {
+    "t": "card",
+    "at": "@6+1.0",
+    "x": 960,
+    "y": 1010,
+    "w": 1200,
+    "h": 110,
+    "text": "new: national security & export control committee",
+    "sub": "+ a chief compliance officer",
+    "size": 38,
+    "front": true
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "the vote"
+   },
+   {
+    "at": "@3",
+    "on": "h",
+    "size": "medium",
+    "push": 0.06,
+    "note": "the gavel"
+   },
+   {
+    "at": "@4",
+    "on": [
+     960,
+     500
+    ],
+    "zoom": 1.5,
+    "push": 0.05,
+    "note": "the board's words"
+   },
+   {
+    "at": "@4+4.4",
+    "on": [
+     960,
+     480
+    ],
+    "size": "insert",
+    "zoom": 2.3,
+    "note": "input."
+   },
+   {
+    "at": "@6",
+    "on": [
+     960,
+     700
+    ],
+    "zoom": 1.2,
+    "note": "new safeguards"
+   }
+  ]
+ },
+ {
+  "block": "B08.04",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "atr",
+    "kind": "room",
+    "deco": [
+     "atrium"
+    ],
+    "wall": "#eaf4f8"
+   },
+   {
+    "id": "q",
+    "kind": "white"
+   }
+  ],
+  "cast": [
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "atr",
+    "x": 160,
+    "y": 920,
+    "walk": [
+     "@1+1.4",
+     9
+    ],
+    "says": [
+     "@2"
+    ],
+    "expr": [
+     [
+      "B",
+      "happy"
+     ]
+    ],
+    "beats": [
+     [
+      "@2+0.3",
+      "wave",
+      1.4
+     ]
+    ]
+   },
+   {
+    "id": "e1",
+    "char": "extra",
+    "seed": 151,
+    "st": "atr",
+    "x": 400,
+    "y": 1000,
+    "s": 0.95,
+    "depth": 1.25,
+    "view": "back",
+    "rest": "cheer"
+   },
+   {
+    "id": "e2",
+    "char": "extra",
+    "seed": 152,
+    "st": "atr",
+    "x": 1500,
+    "y": 920,
+    "s": 0.9,
+    "flip": true,
+    "rest": "cheer",
+    "expr": [
+     [
+      "B",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "id": "e3",
+    "char": "extra",
+    "seed": 153,
+    "st": "atr",
+    "x": 1760,
+    "y": 920,
+    "s": 0.9,
+    "flip": true,
+    "rest": "wave",
+    "expr": [
+     [
+      "B",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "id": "e4",
+    "char": "extra",
+    "seed": 154,
+    "st": "atr",
+    "x": 1300,
+    "y": 940,
+    "s": 0.88,
+    "flip": true,
+    "rest": "cheer",
+    "expr": [
+     [
+      "B",
+      "laugh"
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "atr",
+    "t": "rect",
+    "at": "B",
+    "until": "@1+2",
+    "anim": "none",
+    "x": 300,
+    "y": 640,
+    "w": 120,
+    "h": 150,
+    "fill": "#ffffff",
+    "front": true,
+    "mv": [
+     [
+      "B",
+      0,
+      0,
+      0
+     ],
+     [
+      "@1+1.6",
+      400,
+      -700,
+      220
+     ]
+    ]
+   },
+   {
+    "st": "q",
+    "t": "card",
+    "at": "@3+0.4",
+    "x": 960,
+    "y": 330,
+    "w": 1300,
+    "h": 180,
+    "text": "Steven Cheung, White House:",
+    "sub": "\"President Trump was totally involved… We have to protect our geniuses.\"",
+    "size": 52
+   },
+   {
+    "st": "q",
+    "t": "card",
+    "at": "@4+0.2",
+    "x": 1000,
+    "y": 380,
+    "w": 1200,
+    "h": 200,
+    "text": "Trump:",
+    "sub": "\"I spoke to them… And I convinced them.\"",
+    "size": 70,
+    "fill": "#fff3b0",
+    "anim": "slide"
+   },
+   {
+    "st": "q",
+    "t": "card",
+    "at": "@5+1.2",
+    "x": 960,
+    "y": 780,
+    "w": 1100,
+    "h": 140,
+    "text": "Sen. Elizabeth Warren:",
+    "sub": "\"reckless decision\"",
+    "size": 52,
+    "fill": "#ffd6d6"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "atr",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.03,
+    "note": "he walks back in"
+   },
+   {
+    "at": "@2",
+    "st": "atr",
+    "on": "j",
+    "size": "medium",
+    "dx": 120,
+    "push": 0.05,
+    "note": "same words, again"
+   },
+   {
+    "at": "@3",
+    "st": "q",
+    "on": [
+     960,
+     340
+    ],
+    "zoom": 1.4,
+    "push": 0.04,
+    "note": "the White House"
+   },
+   {
+    "at": "@3+4.2",
+    "st": "q",
+    "on": [
+     960,
+     360
+    ],
+    "size": "insert",
+    "zoom": 1.9,
+    "note": "protect our geniuses"
+   },
+   {
+    "at": "@4",
+    "st": "q",
+    "on": [
+     1000,
+     380
+    ],
+    "zoom": 1.5,
+    "push": 0.05,
+    "note": "the president"
+   },
+   {
+    "at": "@5",
+    "st": "q",
+    "on": [
+     960,
+     660
+    ],
+    "zoom": 1.2,
+    "note": "not everyone"
+   }
+  ]
+ },
+ {
+  "block": "B08.05",
+  "tempo": "fast",
+  "st": [
+   {
+    "id": "ch",
+    "kind": "chart"
+   },
+   {
+    "id": "feed",
+    "kind": "phone"
+   },
+   {
+    "id": "end",
+    "kind": "white"
+   }
+  ],
+  "ov": [
+   {
+    "t": "gauge",
+    "at": "@1+1.5",
+    "until": "B>",
+    "x": 1820,
+    "y": 820,
+    "n": 0.6,
+    "text": "+31.5%",
+    "color": "#161616"
+   }
+  ],
+  "el": [
+   {
+    "st": "ch",
+    "t": "line",
+    "at": "@1",
+    "dur": 1.8,
+    "anim": "draw",
+    "pts": [
+     [
+      160,
+      820
+     ],
+     [
+      420,
+      800
+     ],
+     [
+      640,
+      830
+     ],
+     [
+      860,
+      790
+     ],
+     [
+      1080,
+      810
+     ],
+     [
+      1240,
+      640
+     ],
+     [
+      1380,
+      360
+     ],
+     [
+      1500,
+      60
+     ],
+     [
+      1600,
+      -200
+     ]
+    ]
+   },
+   {
+    "st": "ch",
+    "t": "card",
+    "at": "@1+1.6",
+    "x": 1360,
+    "y": 760,
+    "w": 520,
+    "h": 130,
+    "text": "+31.5%",
+    "sub": "best day since 2003",
+    "size": 60
+   },
+   {
+    "st": "feed",
+    "t": "post",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 300,
+    "text": "HE'S BACK!!!",
+    "mv": [
+     [
+      "B",
+      0,
+      300
+     ],
+     [
+      "@2",
+      0,
+      -300
+     ]
+    ]
+   },
+   {
+    "st": "feed",
+    "t": "post",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 500,
+    "text": "JENSEN!!!",
+    "fill": "#e63946",
+    "mv": [
+     [
+      "B",
+      0,
+      300
+     ],
+     [
+      "@2",
+      0,
+      -300
+     ]
+    ]
+   },
+   {
+    "st": "feed",
+    "t": "post",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 700,
+    "text": "HE'S BACK",
+    "fill": "#f4a261",
+    "mv": [
+     [
+      "B",
+      0,
+      300
+     ],
+     [
+      "@2",
+      0,
+      -300
+     ]
+    ]
+   },
+   {
+    "st": "end",
+    "t": "text",
+    "at": "@2+1.0",
+    "x": 960,
+    "y": 580,
+    "text": "HAPPY ENDING",
+    "size": 150,
+    "anim": "slide"
+   },
+   {
+    "st": "end",
+    "t": "path",
+    "at": "@3",
+    "anim": "draw",
+    "dur": 0.3,
+    "x": 0,
+    "y": 0,
+    "d": "M420 420 L700 560 L860 470 L1080 620 L1260 500 L1520 640",
+    "size": 12
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "ch",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.08,
+    "note": "liftoff"
+   },
+   {
+    "at": "@1+3.4",
+    "st": "feed",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.08,
+    "note": "where we came in"
+   },
+   {
+    "at": "@2+0.8",
+    "st": "end",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "shake": "@3",
+    "note": "a crack, right?"
+   }
+  ]
+ }
+]

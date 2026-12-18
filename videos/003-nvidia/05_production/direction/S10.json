@@ -1,0 +1,510 @@
+[
+ {
+  "block": "B10.01",
+  "tempo": "calm",
+  "st": [
+   {
+    "id": "board",
+    "kind": "board"
+   },
+   {
+    "id": "ledger",
+    "kind": "chalk"
+   },
+   {
+    "id": "bt",
+    "kind": "room",
+    "deco": [
+     "table"
+    ],
+    "wall": "#e8e4f0"
+   }
+  ],
+  "cast": [
+   {
+    "id": "kid",
+    "char": "jensen-huang",
+    "var": "child",
+    "st": "board",
+    "x": 400,
+    "y": 900,
+    "s": 0.4,
+    "rest": "hold"
+   }
+  ],
+  "el": [
+   {
+    "st": "board",
+    "t": "card",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 520,
+    "w": 300,
+    "h": 160,
+    "text": "Jensen",
+    "size": 64
+   },
+   {
+    "st": "board",
+    "t": "note",
+    "at": "B",
+    "anim": "none",
+    "x": 360,
+    "y": 230,
+    "w": 300,
+    "h": 100,
+    "text": "Washington",
+    "size": 40
+   },
+   {
+    "st": "board",
+    "t": "note",
+    "at": "B",
+    "anim": "none",
+    "x": 1560,
+    "y": 230,
+    "w": 300,
+    "h": 100,
+    "text": "Beijing",
+    "size": 40
+   },
+   {
+    "st": "board",
+    "t": "note",
+    "at": "B",
+    "anim": "none",
+    "x": 1560,
+    "y": 820,
+    "w": 300,
+    "h": 100,
+    "text": "the market",
+    "size": 40
+   },
+   {
+    "st": "board",
+    "t": "note",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 900,
+    "w": 300,
+    "h": 100,
+    "text": "the board",
+    "size": 40
+   },
+   {
+    "st": "board",
+    "t": "note",
+    "at": "B",
+    "anim": "none",
+    "x": 360,
+    "y": 560,
+    "w": 300,
+    "h": 100,
+    "text": "employees",
+    "size": 40
+   },
+   {
+    "st": "board",
+    "t": "string",
+    "at": "B+0.2",
+    "anim": "draw",
+    "x": 960,
+    "y": 520,
+    "to": [
+     -600,
+     -290
+    ]
+   },
+   {
+    "st": "board",
+    "t": "string",
+    "at": "B+0.5",
+    "anim": "draw",
+    "x": 960,
+    "y": 520,
+    "to": [
+     600,
+     -290
+    ]
+   },
+   {
+    "st": "board",
+    "t": "string",
+    "at": "B+0.8",
+    "anim": "draw",
+    "x": 960,
+    "y": 520,
+    "to": [
+     600,
+     300
+    ]
+   },
+   {
+    "st": "board",
+    "t": "string",
+    "at": "B+1.1",
+    "anim": "draw",
+    "x": 960,
+    "y": 520,
+    "to": [
+     0,
+     380
+    ]
+   },
+   {
+    "st": "board",
+    "t": "string",
+    "at": "B+1.4",
+    "anim": "draw",
+    "x": 960,
+    "y": 520,
+    "to": [
+     -600,
+     40
+    ]
+   },
+   {
+    "st": "board",
+    "t": "card",
+    "at": "@1+4.0",
+    "x": 1300,
+    "y": 640,
+    "w": 520,
+    "h": 120,
+    "text": "> $1 trillion",
+    "sub": "(Financial Times count)",
+    "size": 52
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 520,
+    "y": 170,
+    "text": "The board saved Nvidia",
+    "font": "chalk",
+    "size": 64
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 1400,
+    "y": 170,
+    "text": "Nobody controls him",
+    "font": "chalk",
+    "size": 64
+   },
+   {
+    "st": "ledger",
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 0,
+    "y": 0,
+    "d": "M960 120 V980 M120 220 H1800",
+    "color": "#f4f1e8",
+    "size": 6
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@3+1.0",
+    "x": 520,
+    "y": 330,
+    "text": "resignation accepted, same day",
+    "font": "chalk",
+    "size": 46
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@3+5.0",
+    "x": 520,
+    "y": 430,
+    "text": "compliance chief",
+    "font": "chalk",
+    "size": 46
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@3+7.0",
+    "x": 520,
+    "y": 530,
+    "text": "national security committee",
+    "font": "chalk",
+    "size": 46
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@4+1.0",
+    "x": 1400,
+    "y": 330,
+    "text": "reversed in 11 days",
+    "font": "chalk",
+    "size": 46
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@4+3.0",
+    "x": 1400,
+    "y": 430,
+    "text": "\"input\" from the government",
+    "font": "chalk",
+    "size": 46
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@4+5.5",
+    "x": 1400,
+    "y": 530,
+    "text": "tone at the top",
+    "font": "chalk",
+    "size": 46
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@4+8.0",
+    "x": 1400,
+    "y": 630,
+    "text": "stock back down",
+    "font": "chalk",
+    "size": 46
+   },
+   {
+    "st": "ledger",
+    "t": "text",
+    "at": "@5+0.4",
+    "x": 960,
+    "y": 840,
+    "text": "3rd reading: Washington + the market?",
+    "font": "chalk",
+    "size": 60,
+    "color": "#b8f28c"
+   },
+   {
+    "st": "bt",
+    "t": "chair",
+    "at": "B",
+    "anim": "none",
+    "x": 560,
+    "y": 780
+   },
+   {
+    "st": "bt",
+    "t": "chair",
+    "at": "B",
+    "anim": "none",
+    "x": 1360,
+    "y": 780
+   },
+   {
+    "st": "bt",
+    "t": "card",
+    "at": "B",
+    "anim": "none",
+    "x": 560,
+    "y": 520,
+    "w": 260,
+    "h": 80,
+    "text": "Jensen",
+    "size": 40
+   },
+   {
+    "st": "bt",
+    "t": "card",
+    "at": "B",
+    "anim": "none",
+    "x": 1360,
+    "y": 520,
+    "w": 300,
+    "h": 80,
+    "text": "Harvey Jones",
+    "size": 36
+   },
+   {
+    "st": "bt",
+    "t": "card",
+    "at": "@6+0.6",
+    "x": 960,
+    "y": 160,
+    "w": 900,
+    "h": 130,
+    "text": "between China and Washington",
+    "sub": "3 customers > 1/3 of revenue",
+    "size": 46
+   },
+   {
+    "st": "bt",
+    "t": "qmark",
+    "at": "@7+0.6",
+    "x": 560,
+    "y": 380,
+    "size": 90
+   },
+   {
+    "st": "bt",
+    "t": "qmark",
+    "at": "@7+0.9",
+    "x": 1360,
+    "y": 380,
+    "size": 90
+   },
+   {
+    "st": "bt",
+    "t": "qmark",
+    "at": "@8+1.2",
+    "x": 960,
+    "y": 470,
+    "size": 340
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "board",
+    "on": [
+     400,
+     760
+    ],
+    "zoom": 2.0,
+    "pan": {
+     "on": [
+      960,
+      540
+     ],
+     "zoom": 1.0
+    },
+    "note": "from a mop"
+   },
+   {
+    "at": "@1+5.2",
+    "st": "board",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.06,
+    "note": "a trillion-dollar chair"
+   },
+   {
+    "at": "@2",
+    "st": "ledger",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.03,
+    "note": "who won?"
+   },
+   {
+    "at": "@3+0.8",
+    "st": "ledger",
+    "on": [
+     520,
+     430
+    ],
+    "zoom": 1.6,
+    "note": "the case for"
+   },
+   {
+    "at": "@3+6.0",
+    "st": "ledger",
+    "on": [
+     520,
+     430
+    ],
+    "zoom": 1.6,
+    "push": 0.05,
+    "note": "the case for, cont."
+   },
+   {
+    "at": "@4",
+    "st": "ledger",
+    "on": [
+     1400,
+     450
+    ],
+    "zoom": 1.6,
+    "note": "the case against"
+   },
+   {
+    "at": "@4+5.0",
+    "st": "ledger",
+    "on": [
+     1400,
+     480
+    ],
+    "zoom": 1.6,
+    "push": 0.05,
+    "note": "the case against, cont."
+   },
+   {
+    "at": "@5",
+    "st": "ledger",
+    "on": [
+     960,
+     700
+    ],
+    "zoom": 1.2,
+    "push": 0.05,
+    "note": "a third reading"
+   },
+   {
+    "at": "@6",
+    "st": "bt",
+    "on": [
+     960,
+     500
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "note": "the promise"
+   },
+   {
+    "at": "@6+4.0",
+    "st": "bt",
+    "on": [
+     960,
+     170
+    ],
+    "size": "insert",
+    "zoom": 1.8,
+    "note": "three customers"
+   },
+   {
+    "at": "@7",
+    "st": "bt",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.15,
+    "push": 0.06,
+    "note": "the question"
+   },
+   {
+    "at": "@8",
+    "st": "bt",
+    "on": [
+     960,
+     520
+    ],
+    "zoom": 1.3,
+    "push": 0.1,
+    "note": "the man who built it"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1152 @@
+[
+ {
+  "block": "B06.01",
+  "tempo": "calm",
+  "st": [
+   {
+    "id": "off",
+    "kind": "room",
+    "deco": [
+     "lamp",
+     "window",
+     "desk"
+    ],
+    "wall": "#2b3047",
+    "dark": true
+   },
+   {
+    "id": "homes",
+    "kind": "room",
+    "wall": "#1d2438",
+    "dark": true
+   }
+  ],
+  "cast": [
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "off",
+    "x": 960,
+    "y": 900,
+    "says": [
+     "@2"
+    ],
+    "rest": "type",
+    "expr": [
+     [
+      "B",
+      "sad"
+     ]
+    ],
+    "beats": [
+     [
+      "@2+0.3",
+      "type",
+      3.0
+     ]
+    ]
+   },
+   {
+    "id": "h1",
+    "char": "extra",
+    "seed": 111,
+    "st": "homes",
+    "x": 420,
+    "y": 900,
+    "prop": "phone",
+    "rest": "hold",
+    "expr": [
+     [
+      "B",
+      "surprised"
+     ]
+    ]
+   },
+   {
+    "id": "h2",
+    "char": "extra",
+    "seed": 112,
+    "st": "homes",
+    "x": 960,
+    "y": 900,
+    "prop": "phone",
+    "rest": "hold",
+    "expr": [
+     [
+      "B",
+      "worried"
+     ]
+    ]
+   },
+   {
+    "id": "h3",
+    "char": "extra",
+    "seed": 113,
+    "st": "homes",
+    "x": 1500,
+    "y": 900,
+    "prop": "phone",
+    "rest": "hold",
+    "expr": [
+     [
+      "B",
+      "skeptic"
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "off",
+    "t": "calendar",
+    "at": "B+0.2",
+    "x": 260,
+    "y": 300,
+    "text": "8",
+    "sub": "NOV"
+   },
+   {
+    "st": "off",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 1350,
+    "y": 520,
+    "w": 420,
+    "h": 260,
+    "fill": "#dfe9ff",
+    "front": true
+   },
+   {
+    "st": "off",
+    "t": "text",
+    "at": "@2",
+    "anim": "write",
+    "dur": 4.0,
+    "x": 1160,
+    "y": 470,
+    "text": "I take full\nresponsibility…",
+    "size": 46,
+    "anchor": "start",
+    "font": "hand",
+    "front": true
+   },
+   {
+    "st": "off",
+    "t": "boat",
+    "at": "@3",
+    "until": "@3+1.6",
+    "x": 600,
+    "y": 620,
+    "front": true,
+    "mv": [
+     [
+      "@3",
+      0,
+      0,
+      0,
+      0.5
+     ]
+    ]
+   },
+   {
+    "st": "homes",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 690,
+    "y": 450,
+    "w": 20,
+    "h": 900,
+    "fill": "#0d1220"
+   },
+   {
+    "st": "homes",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 1230,
+    "y": 450,
+    "w": 20,
+    "h": 900,
+    "fill": "#0d1220"
+   },
+   {
+    "st": "homes",
+    "t": "card",
+    "at": "@4+3.0",
+    "x": 960,
+    "y": 150,
+    "w": 760,
+    "h": 110,
+    "text": "Board: independent investigation",
+    "size": 44,
+    "front": true
+   },
+   {
+    "st": "homes",
+    "t": "card",
+    "at": "@5+0.3",
+    "x": 960,
+    "y": 330,
+    "w": 560,
+    "h": 100,
+    "text": "Nov 9 · shareholder lawsuit",
+    "size": 40,
+    "front": true
+   },
+   {
+    "st": "homes",
+    "t": "card",
+    "at": "@6+1.0",
+    "x": 960,
+    "y": 1000,
+    "w": 420,
+    "h": 100,
+    "text": "≈ 72 hours",
+    "size": 52,
+    "fill": "#fff3b0",
+    "front": true
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "off",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.06,
+    "trans": "whip",
+    "note": "he writes at night"
+   },
+   {
+    "at": "@2",
+    "st": "off",
+    "on": [
+     1350,
+     520
+    ],
+    "size": "insert",
+    "zoom": 2.2,
+    "push": 0.05,
+    "note": "the apology"
+   },
+   {
+    "at": "@3",
+    "st": "off",
+    "on": "j",
+    "size": "medium",
+    "dx": -150,
+    "note": "the Sega lesson"
+   },
+   {
+    "at": "@4",
+    "st": "homes",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "employees read"
+   },
+   {
+    "at": "@5",
+    "st": "homes",
+    "on": [
+     960,
+     420
+    ],
+    "zoom": 1.3,
+    "note": "the lawsuit"
+   },
+   {
+    "at": "@6",
+    "st": "homes",
+    "on": [
+     960,
+     800
+    ],
+    "zoom": 1.5,
+    "note": "seventy-two hours"
+   }
+  ]
+ },
+ {
+  "block": "B06.02",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "nyt",
+    "kind": "paper"
+   },
+   {
+    "id": "br",
+    "kind": "room",
+    "deco": [
+     "window",
+     "table"
+    ],
+    "wall": "#2b3047",
+    "floor": "#3a3550",
+    "dark": true
+   },
+   {
+    "id": "ch",
+    "kind": "chart"
+   }
+  ],
+  "ov": [
+   {
+    "t": "gauge",
+    "at": "@8",
+    "until": "B>",
+    "x": 1820,
+    "y": 820,
+    "n": 0.55,
+    "text": "$173.73",
+    "color": "#161616"
+   }
+  ],
+  "cast": [
+   {
+    "id": "vp",
+    "char": "extra",
+    "seed": 121,
+    "st": "nyt",
+    "sil": true,
+    "x": 1460,
+    "y": 900,
+    "s": 0.8
+   },
+   {
+    "id": "h",
+    "char": "harvey-jones",
+    "st": "br",
+    "x": 1420,
+    "y": 900,
+    "flip": true,
+    "turn": 0.5,
+    "look": 1,
+    "prop": null,
+    "says": [
+     "@3",
+     "@5"
+    ],
+    "expr": [
+     [
+      "B",
+      "worried"
+     ],
+     [
+      "@5",
+      "sad"
+     ]
+    ],
+    "beats": [
+     [
+      "@3+0.2",
+      "present",
+      1.4
+     ]
+    ]
+   },
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "br",
+    "x": 500,
+    "y": 900,
+    "turn": 0.5,
+    "look": 1,
+    "says": [
+     "@4",
+     "@6"
+    ],
+    "expr": [
+     [
+      "B",
+      "sad"
+     ],
+     [
+      "@6",
+      "worried"
+     ]
+    ],
+    "beats": [
+     [
+      "@6+0.1",
+      "idle",
+      1.0
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "nyt",
+    "t": "calendar",
+    "at": "B+0.2",
+    "x": 260,
+    "y": 300,
+    "text": "11",
+    "sub": "NOV"
+   },
+   {
+    "st": "nyt",
+    "t": "front",
+    "at": "B",
+    "anim": "none",
+    "x": 760,
+    "y": 560,
+    "rot": 2,
+    "text": "",
+    "sub": "The New York Times",
+    "color": "#f4d35e"
+   },
+   {
+    "st": "nyt",
+    "t": "card",
+    "at": "@1+3.4",
+    "x": 1460,
+    "y": 1000,
+    "w": 760,
+    "h": 110,
+    "text": "a vice president who reported to him",
+    "sub": "(per the NYT)",
+    "size": 36,
+    "front": true
+   },
+   {
+    "st": "nyt",
+    "t": "card",
+    "at": "@2+0.3",
+    "x": 900,
+    "y": 160,
+    "w": 900,
+    "h": 110,
+    "text": "Code of Conduct · Conflict of Interest Policy",
+    "size": 40,
+    "front": true
+   },
+   {
+    "st": "br",
+    "t": "circle",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 250,
+    "w": 180,
+    "fill": "#ffffff"
+   },
+   {
+    "st": "br",
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 250,
+    "d": "M0 0 V-60 M0 0 L40 20",
+    "size": 8
+   },
+   {
+    "st": "br",
+    "t": "card",
+    "at": "@7+0.6",
+    "x": 960,
+    "y": 1010,
+    "w": 620,
+    "h": 100,
+    "text": "resignation accepted",
+    "size": 46,
+    "fill": "#ffd6d6",
+    "front": true
+   },
+   {
+    "st": "ch",
+    "t": "line",
+    "at": "@8+4.8",
+    "dur": 2.5,
+    "anim": "draw",
+    "pts": [
+     [
+      200,
+      200
+     ],
+     [
+      500,
+      260
+     ],
+     [
+      800,
+      400
+     ],
+     [
+      1100,
+      520
+     ],
+     [
+      1400,
+      600
+     ],
+     [
+      1650,
+      640
+     ]
+    ]
+   },
+   {
+    "st": "ch",
+    "t": "card",
+    "at": "@8+4.9",
+    "x": 420,
+    "y": 120,
+    "w": 360,
+    "h": 100,
+    "text": "$239.24",
+    "size": 52
+   },
+   {
+    "st": "ch",
+    "t": "card",
+    "at": "@8+7.0",
+    "x": 1500,
+    "y": 800,
+    "w": 520,
+    "h": 130,
+    "text": "$173.73",
+    "sub": "last close before the announcement",
+    "size": 52
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "nyt",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "the second story"
+   },
+   {
+    "at": "@1+3.2",
+    "st": "nyt",
+    "on": [
+     1460,
+     780
+    ],
+    "zoom": 1.7,
+    "note": "a second silhouette"
+   },
+   {
+    "at": "@2",
+    "st": "nyt",
+    "on": [
+     900,
+     300
+    ],
+    "zoom": 1.5,
+    "note": "the rules broken"
+   },
+   {
+    "at": "@3",
+    "st": "br",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "old friends"
+   },
+   {
+    "at": "@4-0.2",
+    "st": "br",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.35,
+    "push": 0.08,
+    "note": "say it for me"
+   },
+   {
+    "at": "@6-0.2",
+    "st": "br",
+    "on": "j",
+    "size": "close",
+    "push": 0.05,
+    "note": "I'm stepping down"
+   },
+   {
+    "at": "@7+1.2",
+    "st": "br",
+    "on": [
+     960,
+     600
+    ],
+    "zoom": 1.1,
+    "note": "accepted that night"
+   },
+   {
+    "at": "@8",
+    "st": "nyt",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "note": "the stock already slid"
+   },
+   {
+    "at": "@8+4.6",
+    "st": "ch",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "slid before he left"
+   }
+  ]
+ },
+ {
+  "block": "B06.03",
+  "tempo": "calm",
+  "st": [
+   {
+    "id": "lobby",
+    "kind": "room",
+    "deco": [
+     "atrium"
+    ],
+    "wall": "#eef2f5"
+   },
+   {
+    "id": "ch",
+    "kind": "chart"
+   }
+  ],
+  "ov": [
+   {
+    "t": "gauge",
+    "at": "@4",
+    "until": "B>",
+    "x": 1820,
+    "y": 820,
+    "n": 0.45,
+    "text": "$",
+    "color": "#161616"
+   }
+  ],
+  "cast": [
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "lobby",
+    "x": 300,
+    "y": 920,
+    "rest": "hold",
+    "prop": null,
+    "walk": [
+     "@1+0.4",
+     9
+    ],
+    "says": [
+     "@2"
+    ],
+    "expr": [
+     [
+      "B",
+      "sad"
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "lobby",
+    "t": "calendar",
+    "at": "B+0.2",
+    "x": 1700,
+    "y": 260,
+    "text": "12",
+    "sub": "NOV"
+   },
+   {
+    "st": "lobby",
+    "t": "box",
+    "at": "B",
+    "anim": "none",
+    "x": 430,
+    "y": 640,
+    "front": true,
+    "mv": [
+     [
+      "@1+0.4",
+      0,
+      0
+     ],
+     [
+      "@1+5.1",
+      720,
+      0
+     ],
+     [
+      "@3+3",
+      720,
+      0
+     ]
+    ]
+   },
+   {
+    "st": "lobby",
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 400,
+    "y": 580,
+    "d": "M0 0 Q-10 -60 20 -90 M0 -40 Q30 -60 40 -40",
+    "color": "#2f9e5a",
+    "size": 10,
+    "front": true,
+    "mv": [
+     [
+      "@1+0.4",
+      0,
+      0
+     ],
+     [
+      "@1+5.1",
+      720,
+      0
+     ]
+    ]
+   },
+   {
+    "st": "lobby",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 470,
+    "y": 590,
+    "w": 80,
+    "h": 60,
+    "fill": "#1b1b1b",
+    "front": true,
+    "mv": [
+     [
+      "@1+0.4",
+      0,
+      0
+     ],
+     [
+      "@1+5.1",
+      720,
+      0
+     ]
+    ]
+   },
+   {
+    "st": "lobby",
+    "t": "card",
+    "at": "@3+0.5",
+    "x": 960,
+    "y": 160,
+    "w": 820,
+    "h": 130,
+    "text": "≈ $189M",
+    "sub": "unvested stock awards forfeited",
+    "size": 60,
+    "front": true
+   },
+   {
+    "st": "ch",
+    "t": "line",
+    "at": "@4",
+    "dur": 2.4,
+    "anim": "draw",
+    "pts": [
+     [
+      160,
+      300
+     ],
+     [
+      500,
+      340
+     ],
+     [
+      800,
+      620
+     ],
+     [
+      1000,
+      760
+     ],
+     [
+      1200,
+      560
+     ],
+     [
+      1500,
+      460
+     ],
+     [
+      1760,
+      470
+     ]
+    ]
+   },
+   {
+    "st": "ch",
+    "t": "card",
+    "at": "@4+1.4",
+    "x": 1000,
+    "y": 880,
+    "w": 420,
+    "h": 100,
+    "text": "-14% at the worst",
+    "size": 44
+   },
+   {
+    "st": "ch",
+    "t": "card",
+    "at": "@4+3.2",
+    "x": 1600,
+    "y": 600,
+    "w": 440,
+    "h": 100,
+    "text": "-4.3% at the close",
+    "size": 44
+   },
+   {
+    "st": "ch",
+    "t": "card",
+    "at": "@5+0.3",
+    "x": 760,
+    "y": 180,
+    "w": 780,
+    "h": 120,
+    "text": "market value < $4 trillion",
+    "sub": "first time since 2025",
+    "size": 52,
+    "fill": "#ffd6d6"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "lobby",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "trans": "whip",
+    "note": "made public"
+   },
+   {
+    "at": "@2",
+    "st": "lobby",
+    "on": [
+     900,
+     560
+    ],
+    "zoom": 1.6,
+    "pan": {
+     "on": [
+      1050,
+      560
+     ],
+     "zoom": 1.6
+    },
+    "note": "one box"
+   },
+   {
+    "at": "@3",
+    "st": "lobby",
+    "on": [
+     960,
+     420
+    ],
+    "zoom": 1.2,
+    "push": 0.05,
+    "note": "the price of leaving"
+   },
+   {
+    "at": "@4",
+    "st": "ch",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "the dive"
+   },
+   {
+    "at": "@5",
+    "st": "ch",
+    "on": [
+     800,
+     260
+    ],
+    "size": "insert",
+    "zoom": 2.0,
+    "note": "below four trillion"
+   }
+  ]
+ },
+ {
+  "block": "B06.04",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "ph",
+    "kind": "phone",
+    "wall": "#2a2f45"
+   }
+  ],
+  "cast": [
+   {
+    "id": "t",
+    "char": "donald-trump",
+    "x": 360,
+    "y": 1000,
+    "s": 0.95,
+    "expr": [
+     [
+      "B",
+      "smug"
+     ]
+    ],
+    "rest": "hold"
+   }
+  ],
+  "el": [
+   {
+    "t": "rect",
+    "at": "@1+1.2",
+    "x": 960,
+    "y": 520,
+    "w": 540,
+    "h": 320,
+    "fill": "#ffffff"
+   },
+   {
+    "t": "circle",
+    "at": "@1+1.4",
+    "x": 790,
+    "y": 420,
+    "w": 80,
+    "fill": "#a3a8ae"
+   },
+   {
+    "t": "text",
+    "at": "@1+1.4",
+    "x": 850,
+    "y": 430,
+    "text": "post",
+    "size": 30,
+    "anchor": "start",
+    "color": "#888"
+   },
+   {
+    "t": "text",
+    "at": "@2",
+    "anim": "write",
+    "dur": 1.6,
+    "x": 960,
+    "y": 540,
+    "text": "\"A Legend replaces\na Legend!\"",
+    "size": 52
+   },
+   {
+    "t": "circle",
+    "at": "@1+2.6",
+    "x": 1120,
+    "y": 640,
+    "w": 90,
+    "fill": "#a3a8ae"
+   },
+   {
+    "t": "text",
+    "at": "@1+2.6",
+    "x": 1120,
+    "y": 720,
+    "text": "Tim Cook",
+    "size": 28
+   },
+   {
+    "t": "text",
+    "at": "@3+0.6",
+    "x": 1520,
+    "y": 900,
+    "text": "(nobody asked)",
+    "size": 48,
+    "color": "#fff",
+    "font": "hand"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "on": [
+     760,
+     600
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "trans": "whip",
+    "note": "Washington chimes in"
+   },
+   {
+    "at": "@2",
+    "on": [
+     960,
+     560
+    ],
+    "size": "insert",
+    "zoom": 2.0,
+    "note": "the quote"
+   },
+   {
+    "at": "@3",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.1,
+    "note": "unasked help"
+   }
+  ]
+ },
+ {
+  "block": "B06.05",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "bb",
+    "kind": "chalk"
+   }
+  ],
+  "el": [
+   {
+    "t": "text",
+    "at": "@1+0.2",
+    "anim": "write",
+    "x": 960,
+    "y": 200,
+    "text": "RECAP",
+    "font": "chalk",
+    "size": 100
+   },
+   {
+    "t": "text",
+    "at": "@2+0.3",
+    "x": 340,
+    "y": 520,
+    "text": "?",
+    "font": "chalk",
+    "size": 200,
+    "color": "#ff8a8a"
+   },
+   {
+    "t": "text",
+    "at": "@2+0.3",
+    "x": 340,
+    "y": 700,
+    "text": "unconfirmed",
+    "font": "chalk",
+    "size": 50
+   },
+   {
+    "t": "text",
+    "at": "@2+2.8",
+    "x": 760,
+    "y": 560,
+    "text": "sorry",
+    "font": "chalk",
+    "size": 80
+   },
+   {
+    "t": "text",
+    "at": "@2+4.6",
+    "x": 1160,
+    "y": 560,
+    "text": "2nd",
+    "font": "chalk",
+    "size": 90
+   },
+   {
+    "t": "box",
+    "at": "@2+7.4",
+    "x": 1560,
+    "y": 520
+   },
+   {
+    "t": "arrow",
+    "at": "@2+9.0",
+    "anim": "draw",
+    "x": 1400,
+    "y": 700,
+    "to": [
+     300,
+     220
+    ],
+    "color": "#ff8a8a"
+   },
+   {
+    "t": "chair",
+    "at": "@3+0.6",
+    "x": 960,
+    "y": 860
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "note": "quick recap"
+   },
+   {
+    "at": "@2+4.2",
+    "on": [
+     1300,
+     600
+    ],
+    "zoom": 1.5,
+    "pan": {
+     "on": [
+      1500,
+      620
+     ],
+     "zoom": 1.5
+    },
+    "note": "the box, the drop"
+   },
+   {
+    "at": "@3",
+    "on": [
+     960,
+     700
+    ],
+    "zoom": 1.5,
+    "push": 0.06,
+    "note": "the empty seat"
+   }
+  ]
+ }
+]

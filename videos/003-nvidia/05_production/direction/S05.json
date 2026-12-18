@@ -1,0 +1,570 @@
+[
+ {
+  "block": "B05.01",
+  "tempo": "calm",
+  "st": [
+   {
+    "id": "board",
+    "kind": "board"
+   },
+   {
+    "id": "rest",
+    "kind": "room",
+    "deco": [
+     "lamp",
+     "table"
+    ],
+    "wall": "#5a3a2a",
+    "floor": "#4a2f22",
+    "dark": true
+   }
+  ],
+  "cast": [
+   {
+    "id": "alice",
+    "char": "extra",
+    "seed": 7,
+    "st": "board",
+    "sil": true,
+    "x": 960,
+    "y": 700,
+    "s": 0.6
+   },
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "rest",
+    "x": 640,
+    "y": 900,
+    "turn": 0.5,
+    "look": 1,
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ],
+     [
+      "@3",
+      "worried"
+     ]
+    ]
+   },
+   {
+    "id": "her",
+    "char": "extra",
+    "seed": 7,
+    "st": "rest",
+    "sil": true,
+    "x": 1300,
+    "y": 900,
+    "flip": true
+   }
+  ],
+  "el": [
+   {
+    "st": "board",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 520,
+    "w": 420,
+    "h": 420,
+    "fill": "#fbf7ef"
+   },
+   {
+    "st": "board",
+    "t": "hand",
+    "at": "@1",
+    "until": "@2+1.5",
+    "x": 1100,
+    "y": 560,
+    "front": true,
+    "rot": -25,
+    "mv": [
+     [
+      "@1",
+      300,
+      400,
+      -25
+     ],
+     [
+      "@1+0.6",
+      0,
+      0,
+      -25
+     ],
+     [
+      "@1+0.8",
+      0,
+      20,
+      -25
+     ],
+     [
+      "@1+1.0",
+      0,
+      0,
+      -25
+     ],
+     [
+      "@2+1.0",
+      300,
+      500,
+      -25
+     ]
+    ]
+   },
+   {
+    "st": "board",
+    "t": "card",
+    "at": "@2+3.0",
+    "x": 960,
+    "y": 840,
+    "w": 720,
+    "h": 100,
+    "text": "Alice Huang · named in press reports",
+    "size": 38,
+    "anim": "slide"
+   },
+   {
+    "st": "rest",
+    "t": "card",
+    "at": "@2+5.0",
+    "x": 300,
+    "y": 120,
+    "w": 440,
+    "h": 100,
+    "text": "Imagined scene",
+    "size": 46,
+    "fill": "#fff3b0",
+    "front": true
+   },
+   {
+    "st": "rest",
+    "t": "circle",
+    "at": "B",
+    "anim": "none",
+    "x": 1180,
+    "y": 700,
+    "w": 120,
+    "fill": "#ffffff",
+    "front": true
+   },
+   {
+    "st": "rest",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 1500,
+    "y": 560,
+    "w": 700,
+    "h": 900,
+    "fill": "#1a1010",
+    "front": false
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "board",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.3,
+    "push": 0.08,
+    "trans": "whip",
+    "note": "back to the board"
+   },
+   {
+    "at": "@2+4.8",
+    "st": "rest",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.06,
+    "note": "imagined dinner"
+   },
+   {
+    "at": "@3",
+    "st": "rest",
+    "on": [
+     1220,
+     640
+    ],
+    "zoom": 1.8,
+    "note": "the untouched plate"
+   }
+  ]
+ },
+ {
+  "block": "B05.02",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "nyt",
+    "kind": "paper"
+   },
+   {
+    "id": "cards",
+    "kind": "white"
+   },
+   {
+    "id": "desk",
+    "kind": "room",
+    "deco": [
+     "lamp",
+     "desk"
+    ],
+    "wall": "#2b3047",
+    "dark": true
+   }
+  ],
+  "ov": [
+   {
+    "t": "gauge",
+    "at": "@2",
+    "until": "@3",
+    "x": 1820,
+    "y": 820,
+    "n": 0.85,
+    "text": "$",
+    "color": "#161616"
+   }
+  ],
+  "cast": [
+   {
+    "id": "s1",
+    "char": "extra",
+    "seed": 101,
+    "st": "nyt",
+    "sil": true,
+    "x": 260,
+    "y": 1000,
+    "s": 0.8,
+    "fx": [
+     [
+      "@1+3",
+      "question",
+      6
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "char": "extra",
+    "seed": 102,
+    "st": "nyt",
+    "sil": true,
+    "x": 1640,
+    "y": 1000,
+    "s": 0.8,
+    "flip": true,
+    "fx": [
+     [
+      "@1+3.4",
+      "question",
+      6
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "char": "extra",
+    "seed": 103,
+    "st": "nyt",
+    "sil": true,
+    "x": 1860,
+    "y": 1020,
+    "s": 0.75,
+    "flip": true,
+    "fx": [
+     [
+      "@1+3.8",
+      "question",
+      6
+     ]
+    ]
+   },
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "desk",
+    "x": 960,
+    "y": 900,
+    "says": [
+     "@7"
+    ],
+    "rest": "think",
+    "expr": [
+     [
+      "B",
+      "worried"
+     ]
+    ],
+    "beats": [
+     [
+      "@7+0.2",
+      "think",
+      2.2
+     ],
+     [
+      "@7+3.4",
+      "shrug",
+      1.4
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "nyt",
+    "t": "front",
+    "at": "B",
+    "anim": "none",
+    "x": 960,
+    "y": 560,
+    "rot": -2,
+    "text": "",
+    "sub": "The New York Times",
+    "color": "#f4d35e"
+   },
+   {
+    "st": "nyt",
+    "t": "card",
+    "at": "@1+0.4",
+    "x": 1500,
+    "y": 160,
+    "w": 360,
+    "h": 100,
+    "text": "Oct 29, 2026",
+    "size": 48
+   },
+   {
+    "st": "nyt",
+    "t": "card",
+    "at": "@2+0.4",
+    "x": 960,
+    "y": 900,
+    "w": 1000,
+    "h": 140,
+    "text": "Nov 6 · NYT, per press reports:",
+    "sub": "recruited to gather information on him · unconfirmed",
+    "size": 40,
+    "front": true
+   },
+   {
+    "st": "nyt",
+    "t": "card",
+    "at": "@3+0.6",
+    "x": 960,
+    "y": 160,
+    "w": 900,
+    "h": 130,
+    "text": "in touch with an MSS officer",
+    "sub": "spring 2025 → fall 2026 (per the NYT)",
+    "size": 44,
+    "front": true
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@4+0.2",
+    "x": 960,
+    "y": 260,
+    "w": 760,
+    "h": 120,
+    "text": "unnamed sources",
+    "size": 56
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@4+2.6",
+    "x": 960,
+    "y": 450,
+    "w": 760,
+    "h": 120,
+    "text": "Not confirmed by the government",
+    "size": 46
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@4+5.6",
+    "x": 960,
+    "y": 640,
+    "w": 760,
+    "h": 120,
+    "text": "other outlets: what, if anything,",
+    "sub": "she passed on is not shown",
+    "size": 40
+   },
+   {
+    "st": "cards",
+    "t": "card",
+    "at": "@5+0.4",
+    "x": 960,
+    "y": 850,
+    "w": 1100,
+    "h": 140,
+    "text": "Jim Himes, House Intelligence Committee:",
+    "sub": "still unclear who she is",
+    "size": 42
+   },
+   {
+    "st": "cards",
+    "t": "text",
+    "at": "@6+0.2",
+    "x": 560,
+    "y": 980,
+    "text": "espionage?",
+    "size": 70,
+    "color": "#e63946"
+   },
+   {
+    "st": "cards",
+    "t": "text",
+    "at": "@6+1.6",
+    "x": 1360,
+    "y": 980,
+    "text": "a private affair?",
+    "size": 70,
+    "color": "#3a86ff"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "nyt",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "the first report"
+   },
+   {
+    "at": "@1+5.0",
+    "st": "nyt",
+    "on": [
+     1500,
+     820
+    ],
+    "zoom": 1.6,
+    "note": "faceless sources"
+   },
+   {
+    "at": "@2",
+    "st": "nyt",
+    "on": [
+     960,
+     820
+    ],
+    "size": "insert",
+    "zoom": 1.8,
+    "note": "the second report"
+   },
+   {
+    "at": "@2+3.6",
+    "st": "nyt",
+    "on": [
+     1600,
+     800
+    ],
+    "zoom": 1.5,
+    "push": 0.05,
+    "note": "recruited, per the paper"
+   },
+   {
+    "at": "@3",
+    "st": "nyt",
+    "on": [
+     960,
+     300
+    ],
+    "zoom": 1.5,
+    "push": 0.05,
+    "note": "the officer"
+   },
+   {
+    "at": "@3+4.4",
+    "st": "nyt",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "note": "over a year"
+   },
+   {
+    "at": "@4",
+    "st": "cards",
+    "on": [
+     960,
+     420
+    ],
+    "zoom": 1.3,
+    "pan": {
+     "on": [
+      960,
+      620
+     ],
+     "zoom": 1.3
+    },
+    "note": "what we don't know"
+   },
+   {
+    "at": "@4+5.4",
+    "st": "cards",
+    "on": [
+     960,
+     640
+    ],
+    "size": "insert",
+    "zoom": 1.9,
+    "note": "what is not shown"
+   },
+   {
+    "at": "@5",
+    "st": "cards",
+    "on": [
+     960,
+     840
+    ],
+    "size": "insert",
+    "zoom": 1.8,
+    "note": "even Congress"
+   },
+   {
+    "at": "@6",
+    "st": "cards",
+    "on": [
+     960,
+     820
+    ],
+    "zoom": 1.2,
+    "note": "two readings"
+   },
+   {
+    "at": "@7",
+    "st": "desk",
+    "on": "j",
+    "size": "medium",
+    "push": 0.06,
+    "note": "his dilemma"
+   },
+   {
+    "at": "@7+3.2",
+    "st": "desk",
+    "on": "j",
+    "size": "close",
+    "note": "my family"
+   }
+  ]
+ }
+]
