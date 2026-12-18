@@ -13,6 +13,7 @@
    "el":   [{"st": "feed", "t": "post", "at": "@1", "until": "@2>", "x": 960, "y": 300, "text": "...", "mv": [["@1", 0, 0], ["@2", 0, -400]]}],
    "shots": [{"at": "B", "st": "feed", "on": [960, 540] | "j", "size": "wide|medium|close|insert", "zoom": 1.2,
               "push": 0.05, "pan": {"on": [x, y], "zoom": 1.4}, "shake": "@2", "trans": "whip", "note": "why, 3 words"}]}
+Cold open: 05_production/direction/meta.json {"voice_offset_s": 3.0} starts the voice that late (all line times shift).
 Times: "@n" = start of the block's line n, "@n>" = its end; "B" / "B>" = block start / end; "L01.02.03" = any line;
 a "+x" / "-x" suffix shifts; a number is absolute seconds.  Station i sits at world x = i × 2600 (local px 0…1920).
 """
@@ -32,12 +33,19 @@ def main():
     if "--blocks" in sys.argv:
         only = set(sys.argv[sys.argv.index("--blocks") + 1].split(","))
     timing = json.loads((vdir / "04_audio/blocks.json").read_text())
+    meta_f = vdir / "05_production/direction/meta.json"
+    direction_meta = json.loads(meta_f.read_text()) if meta_f.exists() else {}
     direction = {"blocks": [b for f in sorted((vdir / "05_production/direction").glob("S*.json")) for b in json.loads(f.read_text())]}
     script = json.loads((vdir / "02_story/script.json").read_text())
     speaker = {l["id"]: l["speaker"] for s in script["sections"] for b in s["blocks"] for l in b["lines"]}
     blocks = {b["id"]: b for b in timing["blocks"]}
     lines = {l["id"]: l for b in timing["blocks"] for l in b["lines"]}
-    duration = round(timing["running_time_s"] + TAIL, 3)
+    PRE = float(direction_meta.get("voice_offset_s", 0.0))
+    for b in timing["blocks"]:  # shift the voice timeline by the cold open
+        b["start"] += PRE; b["end"] += PRE
+        for l in b["lines"]:
+            l["start"] += PRE; l["end"] += PRE
+    duration = round(timing["running_time_s"] + PRE + TAIL, 3)
 
     def tm(spec, bid):
         if isinstance(spec, (int, float)):
@@ -84,6 +92,8 @@ def main():
                     segs.append([lines[lid]["start"], lines[lid]["end"]])
                     spoken.add(lid)
                 r["talk"] = segs
+            if "talk" in a:  # mouth moving without a voice line (e.g. TV anchors): [[t0, t1], …]
+                r["talk"] = r.get("talk", []) + [[tm(x, bid), tm(y, bid)] for x, y in a["talk"]]
             if "expr" in a:
                 r["expr"] = [[tm(t, bid), e] for t, e in a["expr"]]
             if "views" in a:
@@ -168,7 +178,7 @@ def main():
             problems.append(f"{b['id']}: no shot")
 
     data = {"video": vdir.name, "fps": 30, "duration": duration,
-            "audio": f"v3/{vdir.name}/voice.mp3", "blocks": out_blocks, "shots": shots, "overlays": overlays}
+            "audio": f"v3/{vdir.name}/voice.mp3", "audio_offset": PRE, "blocks": out_blocks, "shots": shots, "overlays": overlays}
     (vdir / "05_production/animatic.json").write_text(json.dumps(data, indent=1) + "\n")
 
     # shot list (English, for the review pack and block D)

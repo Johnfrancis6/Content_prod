@@ -62,6 +62,35 @@ export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
       {Array.from({length: 40}, (_, i) => <circle key={i} cx={150 + ((i * 373) % (SW - 300))} cy={110 + ((i * 211) % (SH - 220))} r={3} fill="#a87645" />)}
       <ellipse cx={SW / 2} cy={SH / 2} rx={1100} ry={700} fill="#ffe9a8" opacity={0.13} />
     </>);
+    case 'news': { // a TV newscast set: coloured studio, big screen with a globe, channel bug (label)
+      const c = s.wall ?? '#1f3b7a';
+      return g(<>
+        <rect x={big.x} y={big.y} width={big.w} height={big.h} fill={c} />
+        {Array.from({length: 8}, (_, i) => <path key={i} d={`M${-200 + i * 320} -200 L${200 + i * 320} 1300`} stroke="#ffffff" strokeOpacity={0.07} strokeWidth={60} />)}
+        <rect x={1060} y={150} width={720} height={420} rx={16} fill="#0d1b33" {...ink(9)} />
+        <circle cx={1420} cy={360} r={150} fill="none" stroke="#7fd3ff" strokeWidth={8} /><path d="M1270 360 H1570 M1420 210 V510 M1300 280 Q1420 330 1540 280 M1300 440 Q1420 390 1540 440" stroke="#7fd3ff" strokeWidth={6} fill="none" />
+        <rect x={1640} y={40} width={240} height={80} rx={10} fill="#ffffff" {...ink(6)} />
+        <text x={1760} y={96} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={40} fill={c}>{s.label ?? 'NEWS'}</text>
+        <rect x={big.x} y={880} width={big.w} height={1200} fill="#16213a" />
+      </>);
+    }
+    case 'tvwall': { // a wall of TV screens, every one on the same story; the centre one shows the phone feed
+      const scr: [number, number, string][] = [[360, 200, '#c1121f'], [960, 200, '#1f3b7a'], [1560, 200, '#1b7a4a'], [360, 540, '#7a1f6b'], [1560, 540, '#b8650f'], [360, 880, '#1f3b7a'], [960, 880, '#c1121f'], [1560, 880, '#1b7a4a']];
+      return g(<>
+        <rect x={big.x} y={big.y} width={big.w} height={big.h} fill="#15151d" />
+        {scr.map(([x, y, col], i) => <g key={i}>
+          <rect x={x - 280} y={y - 157} width={560} height={315} rx={10} fill={col} {...ink(9)} />
+          <circle cx={x - 40} cy={y - 30} r={60} fill="#f3c9a2" {...ink(5)} /><rect x={x - 110} y={y + 30} width={140} height={110} rx={30} fill="#222" />
+          <rect x={x - 260} y={y + 70} width={520} height={60} fill="#ffffff" {...ink(4)} /><rect x={x - 260} y={y + 70} width={130} height={60} fill="#e63946" />
+          <text x={x - 195} y={y + 110} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={24} fill="#fff">LIVE</text>
+          <text x={x + 60} y={y + 114} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={36} fill={INK}>JENSEN HUANG</text>
+        </g>)}
+        <rect x={960 - 280} y={540 - 157.5} width={560} height={315} fill="#2a2f45" {...ink(9)} />
+        <rect x={960 - 96} y={540 - 157.5 + 3} width={192} height={340} rx={20} fill="#111" />
+        <rect x={960 - 87} y={540 - 157.5 + 19} width={174} height={320} rx={9} fill="#f6f7fb" />
+        {[0, 1, 2].map((i) => <rect key={i} x={960 - 76} y={540 - 157.5 + 60 + i * 56} width={152} height={42} rx={6} fill="#fff" {...ink(2)} />)}
+      </>);
+    }
     case 'phone': return g(<>
       <rect x={big.x} y={big.y} width={big.w} height={big.h} fill={s.wall ?? '#2a2f45'} />
       <rect x={SW / 2 - 330} y={20} width={660} height={1220} rx={70} fill="#111" {...ink(10)} />
@@ -193,6 +222,10 @@ const Body: React.FC<{e: El; t: number; k: number}> = ({e, t, k}) => {
     case 'rect': return <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={e.rot ? 0 : 10} fill={e.fill ?? '#fff'} {...ink(7)} />;
     case 'circle': return <circle r={w / 2} fill={e.fill ?? '#fff'} {...ink(7)} />;
     case 'path': return <path d={e.d} fill={e.fill ?? 'none'} stroke={e.color ?? INK} strokeWidth={e.size ?? 8} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={e.dash ? '24 18' : undefined} pathLength={e.anim === 'draw' ? 1 : undefined} strokeDashoffset={e.anim === 'draw' ? 1 - k : undefined} {...(e.anim === 'draw' ? {strokeDasharray: '1 1'} : {})} />;
+    case 'lower': return <g><rect x={-560} y={-50} width={1120} height={100} fill="#ffffff" {...ink(6)} /><rect x={-560} y={-50} width={300} height={100} fill={e.fill ?? '#e63946'} {...ink(6)} />
+      <text x={-410} y={16} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={40} fill="#fff">{e.sub ?? 'BREAKING'}</text>
+      <text x={150} y={20} textAnchor="middle" fontFamily={FONT.sans} fontWeight={800} fontSize={e.size ?? 60} fill={INK}>{e.text}</text></g>;
+    case 'desk': return <g><path d="M-520 0 H520 L460 220 H-460Z" fill={e.fill ?? '#d9dee8'} {...ink(9)} /><rect x={-520} y={-24} width={1040} height={30} fill="#9aa4b5" {...ink(7)} /></g>;
     case 'bar': return <rect x={-w / 2} y={-h / 2} width={w} height={h} fill={INK} />;
     case 'cup': return <g><path d="M-40 -50 H40 L30 50 H-30Z" fill="#fff" {...ink(6)} /><path d="M40 -25 Q70 -20 60 10 Q55 25 34 22" fill="none" {...ink(6)} /></g>;
     case 'splash': return <g>{[[-60, -40, 28], [10, -80, 36], [70, -30, 24], [30, 30, 20], [-40, 40, 18]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill="#7a4d30" {...ink(4)} />)}</g>;

@@ -3,7 +3,7 @@
 // Each block is one acted world (stations side by side, characters, elements on the voice timeline); the shots
 // only move the camera over it (docs/v3/channel/animation.md). Rendered at 540p for review (--scale 0.5).
 import React, {useMemo} from 'react';
-import {AbsoluteFill, Audio, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {Camera, Cam, Layer, Shot, edit, move, push, shake} from '../camera/camera';
 import {Character} from '../characters/Character';
 import {byId, extra} from '../characters/cast';
@@ -20,7 +20,7 @@ export type Actor = {
 };
 export type BlockData = {id: string; from: number; to: number; stations: Station[]; cast: Actor[]; els: El[]};
 export type ShotData = {id: string; block: string; from: number; to: number; cam: Cam; pan?: Cam | null; push?: number; shake?: number | null; trans?: 'cut' | 'whip'; size?: string; note?: string};
-export type AnimaticData = {video: string; fps: number; duration: number; audio: string; blocks: BlockData[]; shots: ShotData[]; overlays?: El[]};
+export type AnimaticData = {video: string; fps: number; duration: number; audio: string; audio_offset?: number; blocks: BlockData[]; shots: ShotData[]; overlays?: El[]};
 
 const stepAt = <T,>(t: number, k: [number, T][] | undefined, d: T): T => { let v = d; for (const [a, x] of k ?? []) if (t >= a) v = x; return v; };
 
@@ -88,7 +88,7 @@ export const Animatic: React.FC<{data: AnimaticData; label?: boolean}> = ({data,
   const mm = Math.floor(t / 60), ss = (t % 60).toFixed(1).padStart(4, '0');
   return (
     <AbsoluteFill style={{background: '#111'}}>
-      <Audio src={staticFile(data.audio)} />
+      <Sequence from={Math.round((data.audio_offset ?? 0) * data.fps)}><Audio src={staticFile(data.audio)} /></Sequence>
       <Camera cam={cam} offset={offset} blur={blur}>
         {b && <BlockWorld b={b} t={t} cam={cam} />}
       </Camera>
