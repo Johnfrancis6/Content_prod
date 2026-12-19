@@ -169,11 +169,13 @@ def main():
         if name not in cache:
             cache[name] = decode(sdir / name)
         x = cache[name]
-        a = 0 if mine else int(round(ev.get("src_at", 0) * SR))
+        a = 0 if mine and not ev.get("loop") else int(round(ev.get("src_at", 0) * SR))
+        if a >= len(x):   # a reused track starts where its last use stopped, wrapped to the file length
+            a %= max(len(x), 1)
         length = int(round((ev["end"] - ev["at"]) * SR)) if "end" in ev else len(x) - a
         seg = x[a:a + length].copy()
         if ev.get("loop") and len(seg) < length and len(seg) > 2 * SR:   # music/ambience shorter than its line: loop, 1 s crossfade
-            xf, src = SR, x[a:].copy()
+            xf, src = SR, (x if ev.get("loop") else x[a:]).copy()
             while len(seg) < length:
                 k = min(xf, len(seg), len(src))
                 seg = np.concatenate([seg[:-k], seg[-k:] * ramp(k, False) + src[:k] * ramp(k, True), src[k:]])

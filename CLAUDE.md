@@ -12,7 +12,7 @@ Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions
 - Talk to Franco **in French**; video and system files in English.
 - First step of every session: `bash docs/v3/setup.sh`, then `git pull --rebase`, `system/bin/wd-ci` green.
 - Verify before stating that a tool, model, quota or API works, and date it; keep decided / measured / assumed apart.
-- Never drop one of Franco's choices without asking him. Franco brings the sounds and the voices; he adds playful ideas, the agent translates them to the content (D-94).
+- Never drop one of Franco's choices without asking him. Franco brings the voices and 3 main music tracks, the agent finds the sound effects (recorded, never code-made, D-98); he adds playful ideas, the agent translates them to the content (D-94).
 - Never write a key or secret into the repo; `RCLONE_CONFIG_WDDRIVE_*`: names only, never values.
 - Third-party content (model, sound, music, font, image): source + licence in `channel/licences.json`.
 - Commit and push after each meaningful step (`git pull --rebase` first). Heavy files on Drive, listed in `media.json`.

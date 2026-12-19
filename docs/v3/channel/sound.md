@@ -3,7 +3,8 @@
 How a v3 video sounds and who does what. Built on the shot grammar of `docs/v3/channel/animation.md` (D-93). Decision **D-94** (Franco, 2026-12-14).
 Code: `system/sound_v3/` (`plan_fr.py`, `mix_v3.py`). Lessons: `channel/sound_lessons.md` (read first). Research: `docs/v3/channel/sound_research_fr.md`.
 
-## Who does what (Franco, 2026-12-14)
+## Who does what (Franco, 2026-12-14; amended 2026-12-19, D-98)
+- **D-98**: Franco brings **3 main music tracks** per video (reused across the story turns); the **agent finds the effects and ambiences** (free libraries of recorded sounds, CC0 or equivalent, licence read on each sound's own page); never code-made. The bullets below hold for music.
 - **Franco brings every sound** (music, ambience, effects). The agent does **not** search, generate or pick sounds.
 - **Light sound**: a few necessary effects (stamp, break, …), playful sounds on Franco's playful moments, some background music. Franco gives his point of view; the agent translates it to the scene and context.
 - **The agent spots and mixes**: it writes where each sound goes, Franco drops his files, the agent places them, sets the levels and mixes to the target, then shows him the result.

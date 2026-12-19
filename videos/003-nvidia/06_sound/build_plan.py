@@ -76,9 +76,26 @@ cues = [
     ("M11", WHIP[12], BLK["B09.05"]["to"], "Les conditions : un dollar de salaire, les procès, le Sénat, l'action retombe", "Musique sobre, posée, un peu grave", "≥ 127 s (ou boucle)", 0.8, 0.5),
     ("M12", BLK["B10.01"]["from"], END, "Verdict : du balai au fauteuil à mille milliards ; qui a gagné ?", "Musique de conclusion, réfléchie, qui laisse la question ouverte", "≥ 58 s", 1.0, 2.0),
 ]
-for gid, a, b, action, want, length, fi, fo in cues:
-    place = f"{SHOT_AT(a)}–{SHOT_AT(b - 0.01)} · {int(a // 60)}:{a % 60:04.1f} → {int(b // 60)}:{b % 60:04.1f}"
-    ev(gid, "music", a, -15, place, action, want, length, gid, end=b, fade_in=fi, fade_out=fo, loop=True)
+# Franco, 2026-12-19: only 3 main music tracks (he brings them); J1 dropped. Each cue slot keeps its cuts; a track
+# reused later starts where its previous use stopped (src_at), so the same bars do not come back at every turn.
+TRACKS = {
+    "MA": ("Musique A — tension / intrigue : le matin de la notification, la grande question, l'accord chinois, l'enquête, l'après-démission",
+           "Tendu, mystérieux, discret (suspense, un peu d'espionnage) ; doit supporter des coupes nettes", ["M2", "M3", "M6", "M7", "M9"]),
+    "MB": ("Musique B — récit / énergie : la frénésie médiatique, l'enfance et le diner, comment Nvidia gagne de l'argent, le retour",
+           "Récit qui avance, chaleureux et entraînant, peut monter vers le triomphe", ["M1", "M4", "M5", "M10"]),
+    "MC": ("Musique C — grave / émotion : la démission, les conditions et le Sénat, le verdict",
+           "Mélancolique, posé, retenu ; bon pour une fin qui laisse la question ouverte", ["M8", "M11", "M12"]),
+}
+slot = {c[0]: c for c in cues}
+for tid, (action, want, slots) in TRACKS.items():
+    used = 0.0
+    total = sum(slot[g][2] - slot[g][1] for g in slots)
+    for i, g in enumerate(slots, 1):
+        _, a, b, act, _, _, fi, fo = slot[g]
+        place = f"{SHOT_AT(a)}–{SHOT_AT(b - 0.01)} · {int(a // 60)}:{a % 60:04.1f} → {int(b // 60)}:{b % 60:04.1f}"
+        ev(f"{tid}.{i}", "music", a, -15, place, action, want, f"le plus long possible (≥ 2 min) ; utilisée {total / 60:.1f} min en tout, je boucle",
+           tid, end=b, fade_in=fi, fade_out=fo, loop=True, src_at=round(used, 3), slot=g, slot_fr=act)
+        used += b - a
 
 # ---- Ambiences: a few places only, −25 to −27 LU ----
 amb = [
@@ -135,9 +152,9 @@ plan = {
     "franco_folder": "inbox/sounds/003-nvidia/",
     "mix": {"attack_s": 0.15, "release_s": 0.6, "gap_min_s": 0.6, "gap_lift_lu": 7, "amb_duck_db": 3},
     "target": {"lufs": -14.0, "tp": -1.0},
-    "note_fr": ("Un même morceau peut servir à plusieurs lignes M (dis-moi lequel, ou copie le fichier sous les deux noms). "
-                "Musique ou ambiance plus courte que la ligne : je la boucle avec un fondu. "
-                "J1 est optionnel (jingle d'info sous les trois présentateurs). Les sons G4 (pas), C1–C3 et W1 sont un seul fichier chacun, placé à chaque occurrence."),
+    "note_fr": ("Franco, 2026-12-19 : trois musiques principales seulement (MA, MB, MC, c'est toi qui les apportes) ; "
+                "les effets sonores et les ambiances, c'est l'agent qui les trouve (sons enregistrés de bibliothèques libres, aucun son fabriqué en code). "
+                "Chaque musique revient à plusieurs moments ; elle reprend là où elle s'était arrêtée et je la boucle avec un fondu si besoin."),
     "sounds": {},
     "events": sorted(events, key=lambda e: e["at"]),
 }
