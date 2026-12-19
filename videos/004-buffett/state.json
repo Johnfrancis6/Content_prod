@@ -1,19 +1,19 @@
 {
  "video": "004-buffett",
- "stage": "block_A_running",
+ "stage": "V1_pending",
  "locks": {
-  "facts": null,
+  "facts": 2,
   "script": null,
   "audio": null,
   "picture": null,
   "mix": null
  },
- "waiting_for": null,
+ "waiting_for": "franco_V1",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-19T00:00:00Z"
+ "updated": "2026-12-19T23:40:00Z"
 }
