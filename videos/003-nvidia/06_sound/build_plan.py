@@ -142,6 +142,130 @@ group("G10", "sfx", el("B09.01", "text", "$1.00"), -14, "Bureau (plan 195)", "Le
 group("G11", "sfx", el("B09.02", "card", "TONE AT THE TOP"), -15, "Ascenseur (plans 200–201)", "Les étages défilent 12 → 38, arrivée tout en haut", "Ding d'ascenseur", "≈ 1 s")
 
 # G2: the notif card is in B01.02; the six phones' exclaims become pings, not pops (C1 kept for single symbols)
+# D-98: effects and ambiences found by the agent (Freesound CC0 previews, leading silence trimmed; licences in channel/licences.json)
+SFX = {
+ "W1": {
+  "file": "W1.wav",
+  "licence": "LIC-FS-0001",
+  "freesound_id": 60013,
+  "trim_s": 0.012
+ },
+ "I1": {
+  "file": "I1.wav",
+  "licence": "LIC-FS-0002",
+  "freesound_id": 348244,
+  "trim_s": 0.0
+ },
+ "C1": {
+  "file": "C1.wav",
+  "licence": "LIC-FS-0003",
+  "freesound_id": 506546,
+  "trim_s": 0.0
+ },
+ "C2": {
+  "file": "C2.wav",
+  "licence": "LIC-FS-0004",
+  "freesound_id": 540788,
+  "trim_s": 0.0
+ },
+ "C3": {
+  "file": "C3.wav",
+  "licence": "LIC-FS-0005",
+  "freesound_id": 174718,
+  "trim_s": 0.021
+ },
+ "G1": {
+  "file": "G1.wav",
+  "licence": "LIC-FS-0006",
+  "freesound_id": 319418,
+  "trim_s": 0.125
+ },
+ "G2": {
+  "file": "G2.wav",
+  "licence": "LIC-FS-0007",
+  "freesound_id": 476836,
+  "trim_s": 0.077
+ },
+ "G3": {
+  "file": "G3.wav",
+  "licence": "LIC-FS-0008",
+  "freesound_id": 613354,
+  "trim_s": 0.248
+ },
+ "G4": {
+  "file": "G4.wav",
+  "licence": "LIC-FS-0009",
+  "freesound_id": 32642,
+  "trim_s": 0.029
+ },
+ "G5": {
+  "file": "G5.wav",
+  "licence": "LIC-FS-0010",
+  "freesound_id": 439265,
+  "trim_s": 0.008
+ },
+ "G6": {
+  "file": "G6.wav",
+  "licence": "LIC-FS-0011",
+  "freesound_id": 331656,
+  "trim_s": 0.065
+ },
+ "G7": {
+  "file": "G7.wav",
+  "licence": "LIC-FS-0012",
+  "freesound_id": 426596,
+  "trim_s": 0.203
+ },
+ "G8": {
+  "file": "G8.wav",
+  "licence": "LIC-FS-0013",
+  "freesound_id": 52287,
+  "trim_s": 0.783
+ },
+ "G9": {
+  "file": "G9.wav",
+  "licence": "LIC-FS-0014",
+  "freesound_id": 362624,
+  "trim_s": 0.065
+ },
+ "G10": {
+  "file": "G10.wav",
+  "licence": "LIC-FS-0015",
+  "freesound_id": 17502,
+  "trim_s": 0.26
+ },
+ "G11": {
+  "file": "G11.wav",
+  "licence": "LIC-FS-0016",
+  "freesound_id": 588718,
+  "trim_s": 0.0
+ },
+ "A1": {
+  "file": "A1.wav",
+  "licence": "LIC-FS-0017",
+  "freesound_id": 160493,
+  "trim_s": 0.0
+ },
+ "A2": {
+  "file": "A2.wav",
+  "licence": "LIC-FS-0018",
+  "freesound_id": 161705,
+  "trim_s": 0.0
+ },
+ "A3": {
+  "file": "A3.wav",
+  "licence": "LIC-FS-0019",
+  "freesound_id": 211192,
+  "trim_s": 0.529
+ },
+ "A4": {
+  "file": "A4.wav",
+  "licence": "LIC-FS-0020",
+  "freesound_id": 438385,
+  "trim_s": 0.109
+ }
+}
+
 plan = {
     "version": 2,
     "scene": "003-nvidia, image finale v2 (977,9 s)",
@@ -155,7 +279,7 @@ plan = {
     "note_fr": ("Franco, 2026-12-19 : trois musiques principales seulement (MA, MB, MC, c'est toi qui les apportes) ; "
                 "les effets sonores et les ambiances, c'est l'agent qui les trouve (sons enregistrés de bibliothèques libres, aucun son fabriqué en code). "
                 "Chaque musique revient à plusieurs moments ; elle reprend là où elle s'était arrêtée et je la boucle avec un fondu si besoin."),
-    "sounds": {},
+    "sounds": SFX,
     "events": sorted(events, key=lambda e: e["at"]),
 }
 (HERE / "sound.plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")

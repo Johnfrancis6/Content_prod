@@ -1256,6 +1256,226 @@
    "item": "Thumbnail A: fictional mad scientist, Claude mark in a lab containment chamber, 'Opus 5.5' plate (generated title erased and re-set in code, Inter Display Black, OFL)",
    "checked": "2026-12-14",
    "notes": "07_publish/thumbnails/thumb_A_orange.png (Drive 07_publish/thumbnails/, media.json); source gemini_A.webp; Franco's pick N0189"
+  },
+  {
+   "id": "LIC-FS-0001",
+   "item": "'Whoosh' by qubodup (Freesound 60013), 003-nvidia W1: whip pan whoosh",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/qubodup/sounds/60013/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0002",
+   "item": "'PUNCH-BOXING-01.wav' by newagesoup (Freesound 348244), 003-nvidia I1: impact",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/newagesoup/sounds/348244/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0003",
+   "item": "'Pop 01' by LilMati (Freesound 506546), 003-nvidia C1: comic pop (!)",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/LilMati/sounds/506546/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0004",
+   "item": "'Boing 1' by magnuswaker (Freesound 540788), 003-nvidia C2: comic boing (?)",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/magnuswaker/sounds/540788/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0005",
+   "item": "'Single Water Drop' by paespedro (Freesound 174718), 003-nvidia C3: sweat drip",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/paespedro/sounds/174718/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0006",
+   "item": "'Small Water Spill' by Braleven (Freesound 319418), 003-nvidia G1: coffee splash",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/Braleven/sounds/319418/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0007",
+   "item": "'phone short buzz' by richwise (Freesound 476836), 003-nvidia G2: phone vibration (notification cascade)",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/richwise/sounds/476836/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0008",
+   "item": "'15_REWIND START.wav' by gear_clinkz (Freesound 613354), 003-nvidia G3: VHS rewind",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/gear_clinkz/sounds/613354/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0009",
+   "item": "'Step 5.wav' by carrigsound (Freesound 32642), 003-nvidia G4: footstep",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/carrigsound/sounds/32642/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0010",
+   "item": "'Signing_Pen.wav' by Jaime1989 (Freesound 439265), 003-nvidia G5: pen signing",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/Jaime1989/sounds/439265/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0011",
+   "item": "'Keyboard Typing' by Trollarch2 (Freesound 331656), 003-nvidia G6: keyboard typing",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/Trollarch2/sounds/331656/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0012",
+   "item": "'clink.wav' by MootMcnoodles (Freesound 426596), 003-nvidia G7: glass clink",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/MootMcnoodles/sounds/426596/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0013",
+   "item": "'phone ringing.aif' by trip2000 (Freesound 52287), 003-nvidia G8: phone ringing on a table",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/trip2000/sounds/52287/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0014",
+   "item": "'Stamp' by kermite607 (Freesound 362624), 003-nvidia G9: rubber stamp",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/kermite607/sounds/362624/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0015",
+   "item": "'Coin dropping.wav' by Jace (Freesound 17502), 003-nvidia G10: coin drop",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/Jace/sounds/17502/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0016",
+   "item": "'Elevator Ding' by collierhs_colinlib (Freesound 588718), 003-nvidia G11: elevator ding",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/collierhs_colinlib/sounds/588718/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0017",
+   "item": "'Large crowd applause.wav' by Bansemer (Freesound 160493), 003-nvidia A1: crowd applause ambience",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/Bansemer/sounds/160493/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0018",
+   "item": "'Rain from inside.wav' by allrealsound (Freesound 161705), 003-nvidia A2: rain from inside ambience",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/allrealsound/sounds/161705/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0019",
+   "item": "'small clock in room' by Yuval (Freesound 211192), 003-nvidia A3: clock in a room ambience",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/Yuval/sounds/211192/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
+  },
+  {
+   "id": "LIC-FS-0020",
+   "item": "'G28-25-Crowd Walla in Courtroom.wav' by craigsmith (Freesound 438385), 003-nvidia A4: courtroom walla ambience",
+   "kind": "sfx",
+   "source": "Freesound API v2 (search, CC0 filter), file = Freesound HQ preview mp3, leading silence trimmed",
+   "url": "https://freesound.org/people/craigsmith/sounds/438385/",
+   "checked": "2026-12-19",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own API record 2026-12-19; recorded sound (description read), not synthesized by the agent"
   }
  ]
 }

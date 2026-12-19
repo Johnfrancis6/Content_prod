@@ -209,10 +209,18 @@ def main():
     gain, meas = to_target(out / "premix.wav", out / "mix.wav", plan["target"]["lufs"], plan["target"]["tp"])
     res = {"voice_speech_lufs": round(v_lufs, 1), "voice_spans": [[round(a, 2), round(b, 2)] for a, b in spans],
            "master_gain_db": gain, "wav": meas, "events": report}
-    if video:
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-i", str(out / "mix.wav"), "-map", "0:v", "-map", "1:a",
-                        "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-shortest", str(out / "mix.mp4")], check=True)
-        res["mp4"] = measure(out / "mix.mp4")
+    if video:   # AAC can overshoot the wav's true peak: re-limit with a wider margin until the mp4 itself is under tp
+        margin = 0.5
+        for _ in range(4):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-i", str(out / "mix.wav"), "-map", "0:v", "-map", "1:a",
+                            "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-shortest", str(out / "mix.mp4")], check=True)
+            res["mp4"] = measure(out / "mix.mp4")
+            over = res["mp4"]["true_peak_dbtp"] - plan["target"]["tp"]
+            if over <= 0:
+                break
+            margin += over + 0.2
+            gain, meas = to_target(out / "premix.wav", out / "mix.wav", plan["target"]["lufs"], plan["target"]["tp"], margin)
+            res.update({"master_gain_db": gain, "wav": meas, "limiter_margin_db": round(margin, 2)})
     (out / "measured.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print(json.dumps({k: res[k] for k in res if k not in ("events", "voice_spans")}, indent=1))
 

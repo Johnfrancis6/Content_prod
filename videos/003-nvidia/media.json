@@ -1713,5 +1713,12 @@
   "drive_id": "1IiHLVrl6dWXNlbK7f5hFeTasYEK3CX_g",
   "added": "2026-12-18",
   "by": "block D session 2 (final picture v4: v3 with frames 0-161 re-rendered for the A2 anchor clip at 0.8 s (commit 130f340), rest stream-copied from v3 at the 5.4 s keyframe; 29,338 frames like v3, mouth differs only 1.30-2.17 s; audio = voice_full.wav from 06_sound/make_voice.py)"
+ },
+ {
+  "path": "06_sound/v1/003-nvidia_mix_v1_sfx.mp4",
+  "sha256": "6fe00ebedf9a8baae7bd4f392b13026bc5c350379018d252e20454a21e5c51b8",
+  "drive_id": "1Y3HeMdXMhVtpzhLg4S3kWV8QEtQPupHj",
+  "added": "2026-12-19",
+  "by": "block D session 2 (mix v1 on final picture v4: voice + anchors + agent's effects and ambiences (20 Freesound CC0 files, D-98), no music yet (Franco's MA/MB/MC pending); -14.2 LUFS, -1.3 dBTP on the AAC file; stems in 06_sound/v1/stems/, effect files in 06_sound/sounds/)"
  }
 ]
