@@ -1,0 +1,840 @@
+{
+ "video": "004-buffett",
+ "version": 2,
+ "sources": [
+  {
+   "id": "SRC01",
+   "kind": "primary",
+   "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett",
+   "publisher": "Berkshire Hathaway (press release)",
+   "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC01_berkshire_hathaway_announces_the_passing.pdf",
+   "sha256": "39e9f6d671912d7264120fe400a6390b540456e303ba7571669a04108c4e32d0",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC02",
+   "kind": "primary",
+   "title": "Warren E. Buffett Becomes Chairman Emeritus; Howard G. Buffett Elected Chairman",
+   "publisher": "Berkshire Hathaway (press release)",
+   "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC02_warren_e_buffett_becomes_chairman_emerit.pdf",
+   "sha256": "21bae239da559f1d85e1de027024923df373cf3977227aa6127a96e55add745f",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC03",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 2024",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC03_berkshire_hathaway_shareholder_letter_20.pdf",
+   "sha256": "ff21ab9407dec219757587b6ce6a1bf30e59cfff15bb21e81d1faaec7f97a8a7",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC04",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 2014",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC04_berkshire_hathaway_shareholder_letter_20.pdf",
+   "sha256": "dd00248b32ad1f67234bb4dba66755bf45a623bd94e40465a2a88707b73cd426",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC05",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 2007",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC05_berkshire_hathaway_shareholder_letter_20.pdf",
+   "sha256": "8288aa8a17b677ca1215c31ef0afb887d3f95dbb0e2241f77b54b51f0c3f7cfa",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC06",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 2008",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC06_berkshire_hathaway_shareholder_letter_20.pdf",
+   "sha256": "46920242cbb861fd844453d5e20edd8b0ecea977d85111cf2a7cfb249913c6cf",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC07",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 2010",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/2010ltr.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC07_berkshire_hathaway_shareholder_letter_20.pdf",
+   "sha256": "50425cd27fd39fa50a94256d9ff69e8c50b8d6d1b8935e5db9df0fd2bbdf76ad",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC08",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 2019",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/2019ltr.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC08_berkshire_hathaway_shareholder_letter_20.pdf",
+   "sha256": "d6df1c022f6bac02f430887ce59cfd0cf8945f69afe60f9c2e84d03dd4e67173",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC09",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 2020",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/2020ltr.pdf",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC09_berkshire_hathaway_shareholder_letter_20.pdf",
+   "sha256": "e556a52b8d4dc490d04c5f34bab98708d414cf1f632d9f68671d5a5c645afca5",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC10",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 1985",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/1985.html",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC10_berkshire_hathaway_shareholder_letter_19.html",
+   "sha256": "081058f9b1a630da524f7ade4fccbd8d1f1cc5f04a1f0d7b9c58b9cc49770705",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC11",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 1989",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/1989.html",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC11_berkshire_hathaway_shareholder_letter_19.html",
+   "sha256": "4dae70ca027a554a523a1de398cf7310e1cbdcc146c0cce74659931d57141afa",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC12",
+   "kind": "primary",
+   "title": "Berkshire Hathaway shareholder letter 1999",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/1999htm.html",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC12_berkshire_hathaway_shareholder_letter_19.html",
+   "sha256": "2e81412d338ddcfc07325d7c1a1a5bdbf7abdcebe83b60c755118c42b118a0e4",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC13",
+   "kind": "other",
+   "title": "Warren Buffett on Adam Smith's Money World (1985, transcript excerpt)",
+   "publisher": "Novel Investor",
+   "url": "https://novelinvestor.com/warren-buffett-adam-smiths-money-world/",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC13_warren_buffett_on_adam_smith_s_money_wor.html",
+   "sha256": "dfc58e28266389457005d015393395d2420ec15f18a29b167d425eed9537d6ff",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC14",
+   "kind": "press",
+   "title": "Warren Buffett shared timeless investment wisdom in his first-ever national TV interview",
+   "publisher": "Business Insider (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/news/warren-buffett-shared-timeless-investment-204501981.html",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC14_warren_buffett_shared_timeless_investmen.html",
+   "sha256": "bb9bd6cba68256e4b5ee5d7241983341f49f63b4a260fa965cff1ef40ae9658b",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC15",
+   "kind": "press",
+   "title": "Buffett's Biggest Investment Mistake (CNBC interview, 2010-10-18)",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/investing/general/2010/10/19/buffetts-biggest-investment-mistake.aspx",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC15_buffett_s_biggest_investment_mistake_cnb.html",
+   "sha256": "a478dbbecb442bcdd794b5f93fdc92a4307b78135b648acce9418f57dd55df2d",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC16",
+   "kind": "press",
+   "title": "Warren Buffett's Wild Ride at Salomon (Carol Loomis, 1997)",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/1997/10/27/warren-buffett-salomon/",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC16_the_wall_street_journal_style_account_bu.html",
+   "sha256": "b9968f27fe02c7e51a8864cd13c5a2b33d65c59ab4b45d726f24ee2c18e1427a",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC17",
+   "kind": "press",
+   "title": "Has Warren Buffett lost his touch?",
+   "publisher": "Morningstar",
+   "url": "https://morningstar.in/posts/59787/warren-buffett-lost-touch.aspx",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC17_has_warren_buffett_lost_his_touch.html",
+   "sha256": "3fe2f2863838c4697d80338673fc99d4215d118f25ee178d3aae4ab99128aa4f",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC18",
+   "kind": "press",
+   "title": "Warren Buffett dumps Berkshire's airline stocks",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2020/05/03/warren-buffett-dumps-berkshire-airline-stocks.aspx",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC18_warren_buffett_dumps_berkshire_s_airline.html",
+   "sha256": "d02ae5f66d1f34f0b2b8ff6bd2a425f712ca777f4fc0400bc1fd961ea129fc8c",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC19",
+   "kind": "press",
+   "title": "Warren Buffett: Berkshire sold its entire airline stake (annual meeting, 2020-05-02)",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2020/05/02/warren-buffett-berkshire-airline-industry/",
+   "accessed": "2026-12-19",
+   "file": "sources/SRC19_warren_buffett_berkshire_sold_its_entire.html",
+   "sha256": "7bec82a130865f88f0f92af68d0c7eb4c51056dc95c56f61136a4ad313eaa21b",
+   "read_in_full": true
+  }
+ ],
+ "facts": [
+  {
+   "id": "F001",
+   "type": "fact",
+   "claim": "Warren Buffett died on 1 December 2026, aged 96; Berkshire announced it the same day.",
+   "value": 96,
+   "unit": "years",
+   "as_of": "2026-12-01",
+   "quote": "passed away peacefully today at the age of 96",
+   "source": "SRC01",
+   "locator": "press release, para 1",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F002",
+   "type": "fact",
+   "claim": "On 18 September 2026 Buffett became Chairman Emeritus (stayed a director); Howard G. Buffett was elected Chairman; Greg Abel is CEO.",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-09-18",
+   "quote": null,
+   "source": "SRC02",
+   "locator": "press release, para 1–2",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F003",
+   "type": "fact",
+   "claim": "Buffett was born in Omaha in 1930; as a boy he bought three shares of Cities Service and sold them too soon (Abel's tribute).",
+   "value": 1930,
+   "unit": "year",
+   "as_of": null,
+   "quote": "As a boy, he bought three shares of Cities Service and sold them too soon",
+   "source": "SRC01",
+   "locator": "tribute by Greg Abel, para 2",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F004",
+   "type": "fact",
+   "claim": "Buffett stated his rule in what is thought to be his first national TV interview (PBS, Adam Smith's Money World, 1985; the narrator says they spoke 'last fall' in Omaha).",
+   "value": 1985,
+   "unit": "year",
+   "as_of": "1985",
+   "quote": null,
+   "source": "SRC13",
+   "locator": "transcript, narrator intro",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F005",
+   "type": "fact",
+   "claim": "His exact words: 'The first rule of an investment is: Don't lose. And the second rule of investment is: Don't forget the first rule. And that's all the rules there are.' The popular form 'Rule No. 1: Never lose money' is a shortened version; where that form first appeared is unclear.",
+   "value": null,
+   "unit": null,
+   "as_of": "1985",
+   "quote": "The first rule of an investment is: Don’t lose. And the second rule of investment is: Don’t forget the first rule. And that’s all the rules there are.",
+   "source": "SRC13",
+   "locator": "transcript, Buffett's first answer",
+   "status": "contested",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "contested"
+  },
+  {
+   "id": "F006",
+   "type": "fact",
+   "claim": "In the same answer he explained it: 'if you buy things for far below what they're worth, and you buy a group of them, you basically don't lose money.' (the rule is about the group and the price paid, not every single bet)",
+   "value": null,
+   "unit": null,
+   "as_of": "1985",
+   "quote": "I mean, if you buy things for far below what they’re worth, and you buy a group of them, you basically don’t lose money.",
+   "source": "SRC13",
+   "locator": "transcript, Buffett's first answer",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F007",
+   "type": "fact",
+   "claim": "In the same interview the narrator said $10,000 put into Berkshire in 1965 would have become one million, and that Buffett's net worth was 'far in excess of $500 million'.",
+   "value": 500000000,
+   "unit": "USD",
+   "as_of": "1985",
+   "quote": "his own net worth is now far in excess of $500 million",
+   "source": "SRC13",
+   "locator": "transcript, narrator intro",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F008",
+   "type": "fact",
+   "claim": "Buffett and Seabury Stanton had agreed $11.50 a share; on 6 May 1964 Berkshire's letter offered $11.375 — an eighth of a point less.",
+   "value": 11.375,
+   "unit": "USD per share",
+   "as_of": "1964-05-06",
+   "quote": "I answered $11.50, and he said, “Fine, we have a deal.” Then came Berkshire’s letter, offering an eighth of a point less.",
+   "source": "SRC04",
+   "locator": "2014 letter, 'In the Beginning'",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F009",
+   "type": "fact",
+   "claim": "Irritated, Buffett bought more shares and took control of Berkshire in May 1965: 'I became the dog who caught the car', with more than 25% of BPL's capital in 'a terrible business about which I knew very little'.",
+   "value": 1965,
+   "unit": "year",
+   "as_of": "1965-05",
+   "quote": "I became the dog who caught the car.",
+   "source": "SRC04",
+   "locator": "2014 letter, 'In the Beginning'",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F010",
+   "type": "fact",
+   "claim": "In 2010 Buffett told CNBC Berkshire was the 'dumbest stock' he ever bought; by his own estimate, had he put that capital into insurance instead, the company would be worth about twice its then market value (≈ $205.6 billion) — some $200 billion more (a hypothetical).",
+   "value": 200000000000,
+   "unit": "USD",
+   "as_of": "2010-10-18",
+   "quote": null,
+   "source": "SRC15",
+   "locator": "Motley Fool on the CNBC interview",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F011",
+   "type": "fact",
+   "claim": "In July 1985 Berkshire decided to close its textile operation; in the nine years before the 1965 takeover the textile company had sales of $530 million and an aggregate loss of $10 million.",
+   "value": 530000000,
+   "unit": "USD",
+   "as_of": "1985-07",
+   "quote": "In July we decided to close our textile operation",
+   "source": "SRC10",
+   "locator": "1985 letter, 'Shutdown of Textile Business'",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F012",
+   "type": "fact",
+   "claim": "In 1967 Berkshire bought National Indemnity (and National Fire & Marine) for $8.6 million — insurance became 'the engine that has propelled our expansion'.",
+   "value": 8600000,
+   "unit": "USD",
+   "as_of": "1967",
+   "quote": "the engine that has propelled our expansion since 1967",
+   "source": "SRC04",
+   "locator": "2014 letter, Insurance section",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F013",
+   "type": "fact",
+   "claim": "Insurance 'float': money collected up front, paid out later, which Berkshire invests; float grew from $46 billion to $171 billion over two decades to 2024.",
+   "value": 171000000000,
+   "unit": "USD",
+   "as_of": "2024",
+   "quote": "our float has grown from $46 billion to $171 billion",
+   "source": "SRC03",
+   "locator": "2024 letter, insurance section",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F014",
+   "type": "fact",
+   "claim": "1989 letter, 'Mistakes of the first twenty-five years': the 'cigar butt' approach, and 'It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price… I was a slow learner.'",
+   "value": null,
+   "unit": null,
+   "as_of": "1990-03",
+   "quote": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
+   "source": "SRC11",
+   "locator": "1989 letter, 'Mistakes of the First Twenty-five Years'",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F015",
+   "type": "fact",
+   "claim": "In 1993 Buffett bought Dexter Shoe for $433 million in Berkshire stock (25,203 A shares); its advantage vanished within a few years; by 2007 the cost to shareholders was $3.5 billion: 'Dexter is the worst deal that I've made.'",
+   "value": 3500000000,
+   "unit": "USD",
+   "as_of": "2008-02",
+   "quote": "To date, Dexter is the worst deal that I’ve made.",
+   "source": "SRC05",
+   "locator": "2007 letter",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F016",
+   "type": "fact",
+   "claim": "1999: Berkshire's per-share book value rose only 0.5%; Buffett wrote it was 'the worst absolute performance of my tenure' and graded his capital allocation 'a D'.",
+   "value": 0.5,
+   "unit": "%",
+   "as_of": "1999",
+   "quote": "We had the worst absolute performance of my tenure",
+   "source": "SRC12",
+   "locator": "1999 letter, opening",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F017",
+   "type": "fact",
+   "claim": "In December 1999 Barron's ran an article titled 'What's Wrong, Warren?' asking whether Buffett, 69, was out of touch with the internet economy; in the three years after, Berkshire gained 36% while the S&P 500 lost 37% (figures by Nick Maggiulli, quoted by Morningstar).",
+   "value": 36,
+   "unit": "%",
+   "as_of": "1999-12",
+   "quote": null,
+   "source": "SRC17",
+   "locator": "Morningstar retrospective",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F018",
+   "type": "fact",
+   "claim": "Salomon 1991: a reluctance to face bad news turned a problem into one that 'almost caused the demise of a firm with 8,000 employees' (Buffett, memo in the 2010 letter).",
+   "value": 8000,
+   "unit": "employees",
+   "as_of": "1991",
+   "quote": "almost caused the demise of a firm with 8,000 employees",
+   "source": "SRC07",
+   "locator": "2010 letter, appendix memo to managers",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F019",
+   "type": "fact",
+   "claim": "Buffett's memo to Berkshire managers, repeated 'for more than 25 years': 'We can afford to lose money – even a lot of money. But we can't afford to lose reputation – even a shred of reputation.'",
+   "value": null,
+   "unit": null,
+   "as_of": "2010",
+   "quote": "We can afford to lose money – even a lot of money. But we can’t afford to lose reputation – even a shred of reputation.",
+   "source": "SRC07",
+   "locator": "2010 letter, appendix memo to managers",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F020",
+   "type": "fact",
+   "claim": "2008: Buffett bought a large amount of ConocoPhillips near the oil-price peak; 'the terrible timing of my purchase has cost Berkshire several billion dollars'. He also lost 89% on $244 million of two Irish banks.",
+   "value": 244000000,
+   "unit": "USD",
+   "as_of": "2009-02",
+   "quote": "the terrible timing of my purchase has cost Berkshire several billion dollars",
+   "source": "SRC06",
+   "locator": "2008 letter",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F021",
+   "type": "fact",
+   "claim": "The same year, Berkshire bought $14.5 billion of fixed-income securities paying high current yields, issued by Wrigley, Goldman Sachs and General Electric, with equity participation as a bonus.",
+   "value": 14500000000,
+   "unit": "USD",
+   "as_of": "2008",
+   "quote": "we made purchases totaling $14.5 billion in fixed-income securities issued by Wrigley, Goldman Sachs and General Electric",
+   "source": "SRC06",
+   "locator": "2008 letter",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F022",
+   "type": "fact",
+   "claim": "2 May 2020: at the annual meeting Buffett said Berkshire had sold all its stakes in the four big US airlines (American, Delta, Southwest, United), that the business had fundamentally changed with the pandemic, and that he lost money: 'That was my mistake.'",
+   "value": null,
+   "unit": null,
+   "as_of": "2020-05-02",
+   "quote": "That was my mistake.",
+   "source": "SRC19",
+   "locator": "Fortune 2020-05-02, para 31–32",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F023",
+   "type": "fact",
+   "claim": "Berkshire's overall gain in market value per share 1964–2024: 5,502,284% vs 39,054% for the S&P 500 with dividends; 19.9% vs 10.4% a year.",
+   "value": 5502284,
+   "unit": "%",
+   "as_of": "2024",
+   "quote": "5,502,284%",
+   "source": "SRC03",
+   "locator": "2024 letter, performance table",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F024",
+   "type": "fact",
+   "claim": "In 2024 Berkshire made four payments to the IRS totalling $26.8 billion, more corporate income tax than the U.S. government had ever received from any company (about 5% of all corporate America).",
+   "value": 26800000000,
+   "unit": "USD",
+   "as_of": "2024",
+   "quote": "Berkshire last year made four payments to the IRS that totaled $26.8 billion",
+   "source": "SRC03",
+   "locator": "2024 letter",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F025",
+   "type": "fact",
+   "claim": "In his letter on 1999 (published in 2000) Buffett wrote that 'well over 99% of my net worth resides in Berkshire', and that he and his wife had never sold a share.",
+   "value": 99,
+   "unit": "%",
+   "as_of": "2000-03",
+   "quote": "well over 99% of my net worth resides in Berkshire",
+   "source": "SRC12",
+   "locator": "1999 letter",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F026",
+   "type": "fact",
+   "claim": "Abel's tribute: in 2020 Buffett turned 90 and they celebrated 'with Cherry Cokes and Dairy Queen treats'; he lived in the modest Omaha house he bought as a young man and never left.",
+   "value": null,
+   "unit": null,
+   "as_of": "2020",
+   "quote": "Cherry Cokes and Dairy Queen treats",
+   "source": "SRC01",
+   "locator": "tribute by Greg Abel",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F027",
+   "type": "fact",
+   "claim": "In 2024 Buffett wrote a section 'Mistakes – Yes, We Make Them at Berkshire': mistakes on the economics of businesses and on managers.",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-02",
+   "quote": "Mistakes – Yes, We Make Them at Berkshire",
+   "source": "SRC03",
+   "locator": "2024 letter",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F028",
+   "type": "fact",
+   "claim": "During the Salomon scandal Buffett was interim chairman of Salomon Brothers; he testified before a House Commerce subcommittee on 5 September 1991.",
+   "value": null,
+   "unit": null,
+   "as_of": "1991-09-05",
+   "quote": null,
+   "source": "SRC16",
+   "locator": "Fortune 1997, photo caption",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  }
+ ],
+ "colour": [],
+ "timeline": [
+  {
+   "date": "1930",
+   "event": "Born in Omaha",
+   "facts": [
+    "F003"
+   ]
+  },
+  {
+   "date": "1964-05",
+   "event": "Stanton's $11.375 offer; Buffett angered",
+   "facts": [
+    "F008"
+   ]
+  },
+  {
+   "date": "1965-05",
+   "event": "Takes control of Berkshire",
+   "facts": [
+    "F009"
+   ]
+  },
+  {
+   "date": "1967",
+   "event": "Buys National Indemnity, $8.6 M",
+   "facts": [
+    "F012"
+   ]
+  },
+  {
+   "date": "1985",
+   "event": "PBS interview: 'The first rule… Don't lose'",
+   "facts": [
+    "F004",
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "date": "1985-07",
+   "event": "Textile mill closed",
+   "facts": [
+    "F011"
+   ]
+  },
+  {
+   "date": "1991",
+   "event": "Salomon crisis",
+   "facts": [
+    "F018",
+    "F028"
+   ]
+  },
+  {
+   "date": "1993",
+   "event": "Dexter Shoe, $433 M in stock",
+   "facts": [
+    "F015"
+   ]
+  },
+  {
+   "date": "1999-12",
+   "event": "'What's Wrong, Warren?'",
+   "facts": [
+    "F016",
+    "F017"
+   ]
+  },
+  {
+   "date": "2008",
+   "event": "ConocoPhillips loss; $14.5 B crisis deals",
+   "facts": [
+    "F020",
+    "F021"
+   ]
+  },
+  {
+   "date": "2010-10",
+   "event": "'$200 billion' mistake on CNBC",
+   "facts": [
+    "F010"
+   ]
+  },
+  {
+   "date": "2020-05",
+   "event": "Sells all airline stakes",
+   "facts": [
+    "F022"
+   ]
+  },
+  {
+   "date": "2024",
+   "event": "$26.8 B tax; 5,502,284% since 1964",
+   "facts": [
+    "F023",
+    "F024"
+   ]
+  },
+  {
+   "date": "2026-09",
+   "event": "Chairman Emeritus",
+   "facts": [
+    "F002"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "event": "Dies at 96",
+   "facts": [
+    "F001"
+   ]
+  }
+ ],
+ "central_question": {
+  "question": "How did the man whose first rule was 'Don't lose' lose billions — and still become the greatest investor of his time?",
+  "answer": "His rule was never 'win every bet': it meant pay far below value, own a group, and never risk ruin or reputation. He lost money often (Berkshire's mill, Dexter, ConocoPhillips, airlines) but never lost the whole — and insurance float let the winners compound for 60 years.",
+  "facts": [
+   "F005",
+   "F006",
+   "F010",
+   "F013",
+   "F015",
+   "F019",
+   "F020",
+   "F023"
+  ],
+  "confidence": "partial"
+ },
+ "changes": [
+  {
+   "fact": "F004",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F005",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F008",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F010",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F017",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F018",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F021",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F022",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F024",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F025",
+   "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F028",
+   "why": "fact-check N0002–N0011"
+  }
+ ]
+}
