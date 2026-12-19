@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "block_D_mix_v1",
+ "stage": "block_D_mix_first",
  "locks": {
   "facts": 4,
   "script": 2,
