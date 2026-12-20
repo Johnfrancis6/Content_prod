@@ -1,7 +1,7 @@
 # Weekly program (D-104)
 
 **Sunday** (≤ 4 h of work): study and **full packaging of the 6 videos**. **Monday–Saturday**: creation, one video's day each (thumbnails generated that day). Videos may reach ≈ 20 min.
-Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text in Git, images on Drive same path, `media.json` of the folder). Report to Franco in French: `report_fr.md` on Drive + a 5-line chat summary.
+Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text in Git, images on Drive). Report to Franco in French: `report_fr.md` on Drive + a 5-line chat summary.
 
 ## Sunday, step by step
 1. **Last week**: Studio numbers of published videos (`audience_template_fr.md` → `evals.json`), one lesson → `lessons.md`.
