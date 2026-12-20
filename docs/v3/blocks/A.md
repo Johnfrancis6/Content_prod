@@ -9,7 +9,7 @@
 - 10–30 English titles **by category**: search terms (phrases people type or easily imagine), curiosity (a gap or riddle), number/stakes, contrast/paradox, … (Franco, D-97).
 - **3 generated thumbnail variants** (D-102): prompts from Franco's ideas and the outlier thumbnails; 2–3 words max, one face or object; real people **caricatured** and recognisable (D-106); generated (`wd-image gen --kind thumb`, Cloudflare; beyond the daily allocation, Franco in the Gemini app), only retouched (crop, text set or checked letter by letter, colour); each passes `wd-image check --kind thumb` and the glance test at 160 px → `07_publish/thumbnails/` on Drive + `media.json`.
 - Recommendation; the hook's promise in one line.
-- Franco picks title + thumbnail **on the images** (no text-only step).
+- Weekly program: the 3 variants are described on Sunday (Franco OKs the ideas) and generated on the video's own day (D-104); Franco picks **on the images**.
 
 **Research outputs** (`videos/NNN-slug/01_research/`)
 - `facts.json`: every fact with source, date, quote text where quoted; a working central question.

@@ -6,11 +6,11 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 - **003-nvidia**: block D (`videos/003-nvidia/HANDOVER.md`), finishes on v3.
 - **004-buffett**: block C (session C 2, `videos/004-buffett/HANDOVER.md`). v3.2 applies to its thumbnail, block D and complex images (default, Franco did not object). Test set made 2026-12-20: 3 generated T1 thumbnails (`07_publish/thumbnails/T1_gen_A/B/C.png`) + scene `bg_L2_annual_meeting.png`, all past the gate; Franco to pick.
 - **v3.2 done** (system session 2026-12-20): images and thumbnails generated (`wd-image`, Cloudflare FLUX.2), copy rule (D-103), weekly program (`docs/v3/weekly.md`, D-104), two tracks light/full, hook by the agent, sound lighter (D-105: 1–2 channel tracks, effects placed by the agent, heard at V4), caricature + logos + titles loosened (D-106), dubbing planned (D-107), bible rewritten (D-108, 1,622 words).
-- Franco's answers (2026-12-20): images by Cloudflare (« utilise cloudflare »), sound heard at V4 only, two tracks (light ≈ 20 min or less, animatic not cut), hook workshop lightened.
+- Franco's answers (2026-12-20): images by Cloudflare (« utilise cloudflare »), sound heard at V4 only, two tracks (light: animatic not cut; videos up to ≈ 20 min), hook workshop lightened; weekly amended: Sunday ≤ 4 h = full packaging of 6 videos + thumbnail ideas described, thumbnails generated on each video's day.
 
 ## Open points
-- **First Sunday** of the weekly program: next session, after Franco's OK on `weekly.md`.
-- Cloudflare allocation: 5 FLUX.2 images/day free; 18 thumbnails per Sunday need a paid allocation (price to check) or Franco's Gemini app.
+- **First Sunday** (2026-12-20, Franco: « sera fait aujourd'hui »): run in a new session (week 2026-W52).
+- Cloudflare allocation: 5 FLUX.2 images/day free; 3 thumbnails per video day fit it.
 - YouTube Analytics: Franco's steps in `research_notes/youtube_analytics_acces_fr.md` (env names `YT_OAUTH_CLIENT_ID`, `YT_OAUTH_CLIENT_SECRET`, `YT_OAUTH_REFRESH_TOKEN`); then add `wd-yt stats`.
 - Languages: `research_notes/languages_fr.md` (check auto-dubbing on 001/002 first; French dub test on 004; Qwen3-TTS in French untested).
 - Buffett died 2026-12-01 per CNBC/WSJ/TODAY results in `research_notes/yt/warren-buffett_2026-12-20/report.md`: not yet checked on a primary source; relevant to 004's hook (session C 2).
