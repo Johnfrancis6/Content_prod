@@ -44,5 +44,7 @@ Elles seront générées le jour de chaque vidéo (3 par jour, Cloudflare), puis
 2. **Supprimer la requête « billionaire founder story »** de la veille : elle ne remonte que des feuilletons animés. Gain : ≈ 180 unités et du bruit en moins.
 3. **Ajouter à `wd-yt` une commande `comments`** (relevé des commentaires les plus aimés, 1 unité par vidéo) : je l'ai fait à la main aujourd'hui. Gain : étape « demande » plus rapide et reproductible.
 
-## Réponses de Franco (arrêt ◆ P)
-_En attente._
+## Réponses de Franco (arrêt ◆ P, 2026-12-20)
+- **Titres** : « fait moi le rapport des sujets que tu as retenue. Je modifierai les titres » → rapport détaillé des 6 sujets : `sujets_fr.md` (Git + Drive). Titres : Franco les modifie lui-même ; rien n'est figé.
+- **Miniatures** : « je verrai pour les miniatures apres avoir parcourue les sujets retenues » → en attente, après lecture de `sujets_fr.md`.
+- **Ordre des jours** : « apres » → en attente. Aucune vidéo de la semaine n'est lancée tant que l'arrêt ◆ P n'est pas complet.
