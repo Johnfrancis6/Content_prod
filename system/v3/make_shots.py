@@ -149,7 +149,12 @@ def main():
                     sz = size or "medium"
                     sc = a.get("s", 1)
                     cy = a["y"] - (250 if sz == "wide" else 330 if sz == "medium" else 372) * sc
-                    return {"x": a["x"] + spec.get("dx", 0), "y": cy + spec.get("dy", 0), "zoom": zoom or SIZE[sz]}
+                    ax = a["x"]
+                    if "walk" in a:  # aim where the walker is when the shot starts (anim.ts walkPath: 1.9 steps/s, stride 80)
+                        w = a["walk"]
+                        done = min(w["steps"], max(0.0, tm(s["at"], bid) - w["t0"]) * 1.9)
+                        ax += (-1 if a.get("flip") else 1) * done * 80 * sc
+                    return {"x": ax + spec.get("dx", 0), "y": cy + spec.get("dy", 0), "zoom": zoom or SIZE[sz]}
                 return {"x": on[0] + ox(st), "y": on[1] + oy(st), "zoom": zoom or SIZE.get(size or "wide", 1.0)}
 
             r = {"block": bid, "from": tm(s["at"], bid), "cam": cam_of(s, s.get("size"), s.get("zoom")),

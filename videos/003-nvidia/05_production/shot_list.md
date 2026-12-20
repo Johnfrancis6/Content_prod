@@ -26,7 +26,7 @@
 | 020 | 0:48.0 | 3.0 | B01.03 | insert | hold | cut | a trillion gone |
 | 021 | 0:51.0 | 3.3 | B01.03 | medium | push 0.05 | cut | one man |
 | 022 | 0:54.3 | 6.1 | B01.03 | - | push 0.05 | cut | powerful friends arrive |
-| 023 | 1:00.4 | 4.1 | B01.03 | - | push 0.10 | cut | board or man |
+| 023 | 1:00.4 | 4.1 | B01.03 | - | push 0.05 | cut | board or man |
 | 024 | 1:04.5 | 3.4 | B01.03 | insert | hold | cut | the hand misses |
 | 025 | 1:08.0 | 2.8 | B01.03 | - | pan | cut | pull back, rewind |
 | 026 | 1:10.8 | 2.8 | B02.01 | - | push 0.05 | whip | meet the man |
