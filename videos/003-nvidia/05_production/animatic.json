@@ -4856,13 +4856,26 @@
     },
     {
      "st": "rest",
-     "t": "circle",
+     "t": "path",
      "at": 374.54,
      "anim": "none",
      "x": 1180,
-     "y": 700,
-     "w": 120,
+     "y": 690,
+     "d": "M-80 0 A80 22 0 1 0 80 0 A80 22 0 1 0 -80 0 Z",
      "fill": "#ffffff",
+     "size": 6,
+     "front": true
+    },
+    {
+     "st": "rest",
+     "t": "path",
+     "at": 374.54,
+     "anim": "none",
+     "x": 1180,
+     "y": 690,
+     "d": "M-48 0 A48 12 0 1 0 48 0 A48 12 0 1 0 -48 0 Z",
+     "color": "#c9c9c9",
+     "size": 4,
      "front": true
     },
     {
@@ -5013,7 +5026,8 @@
      "w": 360,
      "h": 100,
      "text": "Oct 29, 2026",
-     "size": 48
+     "size": 48,
+     "until": 405.759
     },
     {
      "st": "nyt",
@@ -5033,7 +5047,7 @@
      "t": "card",
      "at": 406.359,
      "x": 960,
-     "y": 160,
+     "y": 120,
      "w": 900,
      "h": 130,
      "text": "in touch with a Chinese state security officer",
@@ -10131,7 +10145,7 @@
    "cam": {
     "x": 960,
     "y": 820,
-    "zoom": 1.8
+    "zoom": 1.45
    },
    "size": "insert",
    "note": "the second report",
@@ -10143,9 +10157,9 @@
    "block": "B05.02",
    "from": 401.877,
    "cam": {
-    "x": 1600,
-    "y": 800,
-    "zoom": 1.5
+    "x": 1150,
+    "y": 780,
+    "zoom": 1.2
    },
    "size": "",
    "note": "recruited, per the paper",
@@ -10223,7 +10237,7 @@
    "cam": {
     "x": 3560,
     "y": 840,
-    "zoom": 1.8
+    "zoom": 1.6
    },
    "size": "insert",
    "note": "even Congress",
@@ -12036,7 +12050,7 @@
    "at": 364.751,
    "until": 374.04,
    "x": 1820,
-   "y": 820,
+   "y": 760,
    "n": 1,
    "text": "$239",
    "color": "#161616"
@@ -12046,7 +12060,7 @@
    "at": 398.277,
    "until": 405.759,
    "x": 1820,
-   "y": 820,
+   "y": 760,
    "n": 0.85,
    "text": "$",
    "color": "#161616"
