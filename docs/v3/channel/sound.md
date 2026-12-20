@@ -1,20 +1,19 @@
 # Card — sound (v3, session 16)
 
-How a v3 video sounds and who does what. Built on the shot grammar of `docs/v3/channel/animation.md` (D-93). Decision **D-94** (Franco, 2026-12-14).
+How a v3 video sounds and who does what. Built on the shot grammar of `docs/v3/channel/animation.md` (D-93). Decisions **D-94** (2026-12-14), **D-98**, **D-105** (2026-12-20).
 Code: `system/sound_v3/` (`plan_fr.py`, `mix_v3.py`). Lessons: `channel/sound_lessons.md` (read first). Research: `docs/v3/channel/sound_research_fr.md`.
 
-## Who does what (Franco, 2026-12-14; amended 2026-12-19, D-98)
-- **D-98**: Franco brings **3 main music tracks** per video (reused across the story turns); the **agent finds the effects and ambiences** (free libraries of recorded sounds, CC0 or equivalent, licence read on each sound's own page); never code-made. The bullets below hold for music.
-- **Franco brings every sound** (music, ambience, effects). The agent does **not** search, generate or pick sounds.
-- **Light sound**: a few necessary effects (stamp, break, …), playful sounds on Franco's playful moments, some background music. Franco gives his point of view; the agent translates it to the scene and context.
-- **The agent spots and mixes**: it writes where each sound goes, Franco drops his files, the agent places them, sets the levels and mixes to the target, then shows him the result.
+## Who does what (D-105, 2026-12-20; replaces D-94/D-98 split)
+- **Music**: 1–2 **channel tracks** brought by Franco (Drive `channel/music/`, licence in `channel/licences.json`), reused in every video; cut on reveals and impacts as below.
+- **Effects and ambiences**: the **agent finds and places them itself** (recorded sounds only, never code-made, D-98: Freesound CC0 or equivalent, licence read on each sound's own record). Light sound: a few necessary effects, playful ones on playful moments.
+- **No accept/refuse step**: Franco hears the sound at **V4** only; his remarks there go to `sound_lessons.md`.
 
 ## Block D session 3, step by step
 1. Read `channel/sound_lessons.md`, the shot list and the voice (`lipsync`/line times).
 2. Write `06_sound/sound.plan.json`, one event per place a sound goes (rules below); run `plan_fr.py` → `06_sound/sound_plan_fr.md`. Each line: **id, time, place/shot, what happens on screen, sound wanted, length, level, file name** (`M1.wav`, `W1.wav` …). Repeated sounds (steps, notes counted) are one line, one file, placed at every hit.
-3. Create Drive `inbox/sounds/<video>/`; send Franco the table in French; ask for one file per line and its **source** (his own recording, YouTube Audio Library, a site + licence).
-4. When the files are there: `rclone copy` them next to the voice, run `mix_v3.py plan SOUND_DIR OUT --video picture.mp4`; a missing line is left silent unless he says otherwise. Register each file's source and licence in `channel/licences.json` (Franco's own recording: one `LIC-FR` entry).
-5. Show Franco the mix (link + measured loudness); score 1–5 + one sentence. Every remark about taste → one line in `sound_lessons.md`; a repeated one changes this card.
+3. Find one recorded file per line (Freesound API, CC0 filter; read the licence on the sound's record), music = the channel track(s); register each in `channel/licences.json`.
+4. `rclone copy` them next to the voice, run `mix_v3.py plan SOUND_DIR OUT --video picture.mp4`.
+5. Franco hears the mix at V4 (link + measured loudness). Every remark about taste → one line in `sound_lessons.md`; a repeated one changes this card.
 
 ## Where sounds go (defaults; a scene may break one and say why)
 | Layer | Where | Level (relative to the voice) |
@@ -37,9 +36,10 @@ No sonic signature for now (the dime sounds stay unused; ask again later).
 | What | Where |
 |---|---|
 | Plan, table, mix report | Git `videos/<id>/06_sound/` (`sound.plan.json`, `sound_plan_fr.md`, `measured.json`) |
-| Franco's sounds | Drive `inbox/sounds/<video>/`, then `videos/<id>/sound/` |
+| Channel music | Drive `channel/music/` |
+| Effects found by the agent | Drive `videos/<id>/sound/` |
 | Stems, mix, final | Drive `videos/<id>/06_sound/`, `final/final.mp4` (`media.json`) |
 Example: `system/sound_v3/scene_test.plan.json` → `docs/v3/channel/sound_test_plan_fr.md` (15 lines, 35 events).
 
 ## Ask Franco
-The sound table (his files), then the mix: link, score 1–5, one sentence. Nothing else: the levels and placements are the agent's job.
+Nothing before V4 (D-105). At V4 the mix is part of the final cut: score 1–5, one sentence. Levels, choices and placements are the agent's job.

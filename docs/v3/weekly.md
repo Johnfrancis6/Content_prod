@@ -1,0 +1,38 @@
+# Weekly program (D-104)
+
+**Sunday**: study and packaging, one day to wrap everything up. **Monday–Saturday**: creation (blocks A–D), every day.
+Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text in Git, images on Drive same path, `media.json` of the folder). Report to Franco in French: `report_fr.md` on Drive + a 5-line chat summary.
+
+## Sunday, step by step
+1. **Last week** (15 min): Franco's Studio numbers for published videos (`docs/v3/audience_template_fr.md` → `evals.json`), what worked, one lesson → `lessons.md`.
+2. **Channels and trends**: `wd-yt outliers` on 3–5 subjects in our lane (company stories, money, founders) with `--after` = 90 days ago; plus the watch list `research_notes/concurrence/`. Keep videos with score ≥ 2 (views ÷ channel median of its last 30 long uploads). → `trends.md`: what topics, angles and formats beat their channel this month.
+3. **Demand**: for each candidate subject, outliers over all time, search phrases people type (YouTube autocomplete), what comments ask for. A subject with no outlier anywhere is a weak bet. → `demand.md`.
+4. **Packaging of 6 ideas** → `ideas.md`, one block per idea:
+   - subject + angle (5 lines), central question;
+   - track: **light** or **full** (D-104);
+   - 10 titles by category (search, curiosity, number/stakes, contrast) + the pick;
+   - the hook's promise in one line, and the proven hook / structure / re-hook patterns it borrows (D-103, rule below);
+   - demand evidence: 2–3 outliers with score.
+5. **Thumbnail research**: for each idea, the top outlier thumbnails of `wd-yt` (contact sheet on Drive); name the patterns (face size, words, colour, object, emotion, composition) → `thumbnails.md`.
+6. **Thumbnails**: **3 generated variants per idea** (D-102), prompts from Franco's thumbnail ideas when he sent some, else from step 5; generated with `wd-image gen` (or by Franco in the Gemini app while the API quota is 0); retouch only (crop, text, colour, compositing); each passes `wd-image check --kind thumb` and the 160 px glance test.
+7. **Priority order**: the 6 ideas ranked (demand × packaging strength × effort); the order of creation for the week. Franco picks or reorders (stop ◆ P for the 6 ideas at once).
+
+## Copy rule (D-103)
+**Free to copy**: subject, angle, story structure and beat order, hook pattern, re-hooks, title formula, thumbnail composition and idea, pacing, length, recurring formats, what the comments ask for.
+**Never copied as such**: their files (footage, drawings, thumbnails, music, voice), their script text beyond short quotes, their named characters, logo and branding.
+
+Checklist per copied idea (one line each in `ideas.md` or the video's `00_brief/brief.md`):
+- [ ] source video: link, channel, views, score;
+- [ ] what is taken (pattern, not files);
+- [ ] the changes that make the difference: our characters, our facts (`facts.json`), our angle, our voice;
+- [ ] no file, no script sentence beyond a short quote, no named character or branding of theirs;
+- [ ] title not identical to theirs.
+
+## Monday–Saturday
+Each day starts the next idea in priority order or continues one in progress (block cards A–D). **Light track**: research on the chosen promise only, quick fact check of stated figures, no Braintrust, full animatic, ≈ 20 min or less. **Full track**: the v3 pipeline as in `overview.md`.
+
+## Quota and cost (measured 2026-12-20)
+YouTube Data API: 10,000 units/day by default; one `wd-yt outliers` run ≈ 100 + 2–3 per channel (Buffett: 172). Log: `research_notes/yt/quota_log.jsonl`. Gemini image API: quota 0 on the free tier (all image models, 429).
+
+## Done when (Sunday)
+The 7 files (`lessons.md`, `trends.md`, `demand.md`, `ideas.md`, `thumbnails.md`, `report_fr.md`, thumbnails on Drive) exist, 18 thumbnails pass the gate, Franco has the summary and the priority question.

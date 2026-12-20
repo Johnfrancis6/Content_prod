@@ -1,15 +1,14 @@
 # Whose Dime production system v3 — overview (D-90)
 
-Status: **v3.1** (2026-12-18, D-97 "packaging first"). Applies from video 004; 003 finishes on v3.
+Status: **v3.2** (2026-12-20, D-102–D-108: generated images, copy what works, weekly program `docs/v3/weekly.md`, two tracks, lighter sound). v3.1 (D-97 "packaging first") still holds. Applies from video 004; 003 finishes on v3.
 
 ## The channel
 Faceless English YouTube channel. Each video (16:9; length follows the story, no upper limit, may go beyond 30 min, D-94) tells the documented story of what one company lived through: failures, successes, money. Each video has its own central question. Franco is the showrunner: agents propose and build, he decides.
 
 ## The pipeline
 ```
-Franco: subject + angle (5 lines) + demand check (block A card)
-[P] Packaging: 10–30 titles by category + 2–3 thumbnails (described)
-      ◆ P   Franco picks 1 title + 1 thumbnail, built as an image right away (D-101; no package = drop or re-angle)
+Sunday (docs/v3/weekly.md): trends + demand + 6 ideas packaged, 3 generated thumbnails each
+      ◆ P   Franco picks/reorders the ideas: title + thumbnail per idea (D-102, D-104)
 [A] Research (on the chosen promise) ──► fact-check (independent) ──► story file (HTML, French) + summary
       ◆ V1  Franco validates the research
 [B] Synopsis + characters (from the channel base)
@@ -21,13 +20,13 @@ Franco: subject + angle (5 lines) + demand check (block A card)
 [D] Picture ──► sound plan (Franco accepts/refuses) ──► mix ──► packaging
       ◆ V4  Franco validates final cut + packaging ──► publish
 ```
-The **hook is Franco's first scene**: the agent adapts it so it delivers the chosen title's promise within 30 s and says what it changed (D-91, D-97). Franco is asked at **P and V1–V4** and at the stops named in a block card. Everything else uses the cards' defaults.
+**The agent writes the hook** in the script from proven patterns of high-performing videos (D-103, D-104), so it delivers the chosen title's promise within 30 s; Franco retouches it at V3. Packaging, hook, script structure and re-hooks draw on the weekly research (`docs/v3/weekly.md`); each idea is on the **light** or **full** track (D-104). Franco is asked at **P and V1–V4** and at the stops named in a block card. Everything else uses the cards' defaults.
 
 ## Rules (each written once, here)
 1. **Language**: French for everything Franco reads or writes (story file, summaries, questions, review packs); English for the video and system files.
 2. **Facts serve the story, they never block it** (D-91). (a) New facts can be added **at any block** to refine the story or make it more gripping: research them, add them to `facts.json`, run a quick independent check of those facts only; V1 is not reopened. (b) Dramatized details (setting, gestures, mood, invented dialogue, a plausible scene that shows what the facts say) are free and are not fact-checked. (c) What the video **states as true** (money, figures, dates, who did what, real quotes) traces to `facts.json` and gets the full check; details that do not change the story get no extra pass (D-97); the fact-checker never reads the researcher's reasoning.
 3. **Real people** may speak invented lines freely, like Crayon Capital (D-90, D-91: no extra safeguard). The facts the video states as facts still follow rule 2.
-4. **Images**: sharp and bright unless a scene needs dark. Generators allowed: describe first; backgrounds and simple supports by API; for a key image give Franco the prompt, the folder and the file name. If the API fails, ask Franco.
+4. **Images** (D-102): **clear and sharp** (gate: `wd-image check`, ≥ 1920×1080 backgrounds, ≥ 1280×720 thumbnails after upscale, blur score ≥ 110), bright unless a scene needs dark. **Thumbnails and complex images/scenes are generated** (image model), then only retouched (crop, text, colour, compositing); characters stay sticker-style in code. Generation: `wd-image gen` by API; while the API image quota is 0 (measured 2026-12-20), Franco generates in the Gemini app from the agent's prompt + folder + file name, and the agent runs `wd-image import`.
 5. **Franco's picks for one video** go to `videos/<id>/notes.json` (`stage: "franco_pick"`); system rules go to `docs/DECISIONS.md`.
 6. **Files**: text and code in Git; heavy files on Drive (rclone, `RCLONE_CONFIG_WDDRIVE_*`, never print values), linked by `media.json`.
 7. **Third-party content** (model, sound, music, font, image): source + licence in `channel/licences.json`.
@@ -44,7 +43,7 @@ The **hook is Franco's first scene**: the agent adapts it so it delivers the cho
 | Where we are | `videos/<id>/HANDOVER.md` |
 
 ## Reading budget at start (≤ 3,000 words)
-CLAUDE.md (≈ 320) + this file (≈ 750) + `sessions.md` (≈ 400) + one block card (≤ 700) + HANDOVER (≤ 600) ≈ 2,770.
+CLAUDE.md (≈ 320) + this file (≈ 830) + `sessions.md` (≈ 400) + one block card (≤ 700) + HANDOVER (≤ 600) ≈ 2,850.
 
 ## Session budget per video (target ≤ 12 for ≈ 15 min; longer videos: re-measure on 003)
 | Block | Sessions |

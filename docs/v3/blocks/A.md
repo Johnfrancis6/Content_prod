@@ -2,14 +2,14 @@
 
 **Goal**: a promise people click (title + thumbnail), then a story Franco understands and facts he trusts (D-97: packaging first).
 
-**Inputs**: Franco's subject + angle (`00_brief/brief.md`; if missing, ask him for it in 5 lines, French or English, write it unchanged).
+**Inputs**: the idea packaged on Sunday (`research_notes/weekly/YYYY-Www/ideas.md`, `docs/v3/weekly.md`) or Franco's subject + angle (`00_brief/brief.md`); his thumbnail ideas, when he sends some, are suggestions for the prompts (D-102). Track: **light** or **full** (D-104).
 
 **Packaging outputs** (`videos/NNN-slug/07_publish/packaging_fr.md`, before deep research)
-- Demand check: competitor videos on the same subject (views vs their channel median, date), the outliers, what they promised; noted in `00_brief/brief.md`.
+- Demand check: `wd-yt outliers "<subject>"` (views vs their channel median over its last 30 long uploads), the outliers, what they promised; noted in `00_brief/brief.md`. **Patterns taken** (D-103): title formula, thumbnail, hook, structure, re-hooks, each with its source video and the changes that make the difference (checklist in `weekly.md`).
 - 10–30 English titles **by category**: search terms (phrases people type or easily imagine), curiosity (a gap or riddle), number/stakes, contrast/paradox, … (Franco, D-97).
-- 2–3 thumbnail concepts, described: 2–3 words max, one face or object, glance test; characters **recognisable** at a glance (the real person's known traits in the sticker style, D-92).
+- **3 generated thumbnail variants** (D-102): prompts from Franco's ideas and the outlier thumbnails; 2–3 words max, one face or object; real people **caricatured** and recognisable (D-106); generated (`wd-image gen --kind thumb`, or Franco in the Gemini app while the API quota is 0), only retouched (crop, text set or checked letter by letter, colour); each passes `wd-image check --kind thumb` and the glance test at 160 px → `07_publish/thumbnails/` on Drive + `media.json`.
 - Recommendation; the hook's promise in one line.
-- **After Franco's pick (D-101)**: the chosen thumbnail **built as an image** (`ThumbV3.tsx`, 1280×720, glance test at 160 px) → `07_publish/thumbnails/` on Drive + `media.json`; a new real person in it is described with the concepts and drawn after Franco's OK (D-92). Franco OKs the image before research.
+- Franco picks title + thumbnail **on the images** (no text-only step).
 
 **Research outputs** (`videos/NNN-slug/01_research/`)
 - `facts.json`: every fact with source, date, quote text where quoted; a working central question.
@@ -19,8 +19,8 @@
 
 **Steps**
 1. New video: copy `videos/_template/` to `videos/NNN-slug/` (next free number; slug = company, lowercase, hyphens); `state.json` stage `A_running`.
-2. **Packaging pass** (outputs above, quick web check only). Stop ◆ P: Franco picks 1 title + 1 thumbnail, then OKs the built thumbnail image (D-101) (`notes.json`, `stage: "franco_pick"`; `validations.json` `gate: "P"`). An idea that cannot be packaged is dropped or re-angled.
-3. Research on the chosen promise: primary sources first (filings, court records, interviews, the company's own words); note what is contested. Full check on money, dates, who did what, quotes; no extra pass on details that do not change the story (overview rule 2).
+2. **Packaging pass** (outputs above; skip what the Sunday program already did). Stop ◆ P: Franco picks 1 title + 1 generated thumbnail (D-102) (`notes.json`, `stage: "franco_pick"`; `validations.json` `gate: "P"`). An idea that cannot be packaged is dropped or re-angled.
+3. Research on the chosen promise (light track: the promise only, quick check of stated figures, no Braintrust later): primary sources first (filings, court records, interviews, the company's own words); note what is contested. Full check on money, dates, who did what, quotes; no extra pass on details that do not change the story (overview rule 2).
 4. Fact-check: a subagent reads `facts.json` and the source copies, never your reasoning; notes to `notes.json`; you close or refuse each with a reason.
 5. Write `story_fr.html` and `summary_fr.md` from the checked facts only.
 6. Criteria: E1, E2, E11 (packaging part).
