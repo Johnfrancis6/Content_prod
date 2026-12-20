@@ -15,6 +15,11 @@
 3. 1985 set: transcript says the interview was in Buffett's office; studio kept as staging unless he wants a new "office 1984" background.
 4. V2 score/sentence/minutes (optional, still missing).
 
+## Note from B 1 for C 2 (2026-12-20, after the system v3.2 session)
+- System v3.2 is in (D-102…D-108): generated thumbnails, loosened rules, bible rewritten. Read the new bible parts you need.
+- 3 generated T1 thumbnails: `07_publish/thumbnails/T1_gen_A/B/C.png` (Drive, media.json). Franco picks later; the hook must match the picked one.
+- `research_notes/yt/warren-buffett_2026-12-20/report.md` shows news videos on Buffett's death (1 Dec 2026, already verified: F001) and on **his will (15 Dec 2026)**. The will is not in `facts.json`: if the script uses it (hook or ending), research and add it as a new fact with a quick independent check (overview rule 2a).
+
 ## Next step: C 2 (voice), when Franco's files are there
 - Check narrator tone clips (`channel/narrator/narrator.json`) and V-INTER clips; blind A/B of the two voices on one sentence.
 - Generate every line from the clip of its tone (not one clip for all); Whisper check E6; `04_audio/lines.json`, Drive + `media.json`; licence entries.
