@@ -123,7 +123,7 @@
 | 117 | 7:20.2 | 3.3 | B05.02 | close | hold | cut | my family |
 | 118 | 7:23.5 | 5.1 | B06.01 | - | push 0.06 | whip | he writes at night |
 | 119 | 7:28.7 | 6.6 | B06.01 | insert | push 0.05 | cut | the apology |
-| 120 | 7:35.3 | 4.2 | B06.01 | medium | hold | cut | the Sega lesson |
+| 120 | 7:35.3 | 4.2 | B06.01 | - | push 0.04 | cut | the Sega lesson |
 | 121 | 7:39.4 | 7.0 | B06.01 | - | push 0.05 | cut | employees read |
 | 122 | 7:46.5 | 3.0 | B06.01 | - | hold | cut | the lawsuit |
 | 123 | 7:49.4 | 4.6 | B06.01 | - | hold | cut | seventy-two hours |
