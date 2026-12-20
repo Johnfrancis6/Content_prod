@@ -11,7 +11,7 @@ Bloc D, session 4, 2026-12-20. Je ne publie rien moi-même : c'est toi qui mets 
 | Description | `description.txt` (4 966 caractères sur 5 000, 10 chapitres, 27 sources, 3 hashtags) |
 | Commentaire épinglé | `pinned_comment.txt` (les 9 dernières sources, qui ne tiennent pas dans la description) |
 | Titres | `titles.txt` |
-| Shorts | `shorts/003-nvidia_SH1.mp4`, `SH2`, `SH3` (vertical 1080 × 1920, 44 s, 42 s, 51 s) |
+| Shorts | `shorts/003-nvidia_SH1.mp4`, `SH2`, `SH3` (vertical 1080 × 1920, 44 s, 42 s, 51 s) et leurs miniatures `shorts/003-nvidia_SH1_thumb.png`, `SH2`, `SH3` (1080 × 1920) |
 
 ## Pas à pas dans YouTube Studio
 1. **Créer → Importer des vidéos** → `003-nvidia_final.mp4`.
@@ -32,7 +32,7 @@ Bloc D, session 4, 2026-12-20. Je ne publie rien moi-même : c'est toi qui mets 
 12. **Commentaire épinglé** : publie le contenu de `pinned_comment.txt` en commentaire, puis épingle-le.
 
 ## Les Shorts (après la vidéo longue)
-Pour chacun : **Créer → Importer** → le fichier du Short → titre ci-dessous → dans « Vidéo associée », choisis la vidéo longue (le Short renvoie vers elle).
+Pour chacun : **Créer → Importer** → le fichier du Short → titre ci-dessous → **miniature** : `003-nvidia_SHn_thumb.png` (depuis l'app YouTube sur téléphone : « Modifier » → icône crayon sur la miniature → importer l'image ; si ton compte ne propose que le choix d'une image de la vidéo, prends celle où le titre du Short est visible) → dans « Vidéo associée », choisis la vidéo longue (le Short renvoie vers elle).
 | Short | Moment | Titre |
 |---|---|---|
 | SH1 | 0:00–0:44, l'accroche : la fête, puis le retour en arrière | `Nvidia added nearly $1 trillion in one day. Here's why. #nvidia #jensenhuang #stockmarket` |

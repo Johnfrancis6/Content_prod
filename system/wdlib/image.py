@@ -54,8 +54,10 @@ def gate(img, kind, upscale=True):
     size and blur. report = {"ok", "size", "upscaled_from", "sharpness", "threshold", "problems"}."""
     from PIL import Image
     mw, mh = MIN_SIZE[kind]
-    rep = {"upscaled_from": None, "threshold": BLUR_MIN, "problems": []}
     w, h = img.size
+    if h > w:  # portrait (Shorts thumbnail 1080x1920): same minimum, turned
+        mw, mh = mh, mw
+    rep = {"upscaled_from": None, "threshold": BLUR_MIN, "problems": []}
     if upscale and (w < mw or h < mh):
         f = max(mw / w, mh / h)
         rep["upscaled_from"] = [w, h]

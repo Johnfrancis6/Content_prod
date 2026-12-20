@@ -1,0 +1,9 @@
+{
+ "video": "003-nvidia",
+ "note": "Shorts thumbnails composed from Franco's Gemini images T1-T3 (LIC-GEM-0004): crop + text only (D-102); Franco asked 2026-12-20 « les shorts aussi doivent avoir leur miniatures »",
+ "thumbs": [
+  {"id": "SH1", "src": "T2_gemini.jpg", "crop": [745, 60, 599, 680], "top": ["ALMOST", "$1 TRILLION", "IN ONE DAY"], "accent": {"word": "$1 TRILLION", "color": "#ffd400"}, "bottom": "WHY?", "facts": ["F046"]},
+  {"id": "SH2", "src": "T1_gemini.jpg", "crop": [560, 0, 784, 756], "top": ["WHO REALLY", "BROUGHT", "HIM BACK?"], "accent": {"word": "HIM BACK?", "color": "#ffd400"}, "facts": ["F041"]},
+  {"id": "SH3", "src": "T3_gemini.jpg", "crop": [80, 150, 700, 606], "top": ["THE SENATE", "ASKED HIM…"], "bottom": "\"YES, SIR, I DID.\"", "accent": {"word": "\"YES, SIR, I DID.\"", "color": "#ffd400"}, "facts": ["F024"]}
+ ]
+}

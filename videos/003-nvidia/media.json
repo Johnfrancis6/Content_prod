@@ -1804,5 +1804,26 @@
   "drive_id": "1GDhRFqK60y3jo3WHQsa79qdaGEU5639h",
   "added": "2026-12-20",
   "by": "block D session 4: Franco's Gemini image + text set in code (system/publish/thumb_text.py, thumbs_003-nvidia.json); copy in 00_PUBLISH/"
+ },
+ {
+  "path": "07_publish/shorts/003-nvidia_SH1_thumb.png",
+  "sha256": "dcac8ac83e4904a8720351239bab8d975458f55877b4f0918f0f942a2230fd19",
+  "drive_id": "1q8IL2oSPRQ5gggXsQs8h78u6Ihv_VIHr",
+  "added": "2026-12-20",
+  "by": "block D session 4: crop of Franco's Gemini thumbnails + text (system/publish/short_thumb.py, short_thumbs_003-nvidia.json); copy in 00_PUBLISH/shorts/"
+ },
+ {
+  "path": "07_publish/shorts/003-nvidia_SH2_thumb.png",
+  "sha256": "ede406e45f8ef40c4a14a3be01859df7e5e7f948d4fd26feee61866b5699e61c",
+  "drive_id": "1NjM8LmqmFmV32emctOLU1h6m4ePfQ1mb",
+  "added": "2026-12-20",
+  "by": "block D session 4: crop of Franco's Gemini thumbnails + text (system/publish/short_thumb.py, short_thumbs_003-nvidia.json); copy in 00_PUBLISH/shorts/"
+ },
+ {
+  "path": "07_publish/shorts/003-nvidia_SH3_thumb.png",
+  "sha256": "a5e85884377ee73f9994557faded664c1226b940c7b872277829855790d3e007",
+  "drive_id": "1Dvi7hrG3ZWACqsTmjuZmupFdJGO7XghM",
+  "added": "2026-12-20",
+  "by": "block D session 4: crop of Franco's Gemini thumbnails + text (system/publish/short_thumb.py, short_thumbs_003-nvidia.json); copy in 00_PUBLISH/shorts/"
  }
 ]
