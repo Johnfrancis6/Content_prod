@@ -1,1 +1,121 @@
-[]
+[
+ {
+  "path": "05_production/images/painted/bg_B1_studio_1985.png",
+  "sha256": "56f79fcfd2177f08a55ef00cded92e8a8268c5a55badcd3168fcdbf14526e19e",
+  "drive_id": "1s2JT427eX9UnQ-FJaLTDJkCs-O-_Hncc",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/bg_D1_textile_mill.png",
+  "sha256": "332bfe4a1b08dc915504aaa4d6e2ae0267473ea127d27adce377fd229abe2d6e",
+  "drive_id": "1cBdd5hA7DPRm3ykGM8s9U6ZTT0Ay3rC6",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_D2_mill_office.png",
+  "sha256": "b01d1ac0005b9863ed174d3e6bfb68bfa5359ac33b40a7a0ee1ed9ba907ebb70",
+  "drive_id": "1rQ3qkc0ae2Hwmm0nNQyv2zqHlhhK-ef_",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_D5_country_road.png",
+  "sha256": "d779705643038c6aaa9958a770ae8efc052a6a20c5a0b748b867b36893070f44",
+  "drive_id": "1aDUnEdLGb-9C2j9PnIC1EjeZCe8rngsH",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_E3_tv_set_2010.png",
+  "sha256": "c259b61133fc0482961b15cd9218f708dabce4acc518c1c12cb244e490267a31",
+  "drive_id": "1aZIrrRLRNauMYJFfUhw3EO8UpSqZqG1s",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_G1_insurance_office_1967.png",
+  "sha256": "2d9bd7ed7b53a9b55152cee0ded07d06845f374d17dbfbe22c9e820529b9eb6f",
+  "drive_id": "1ABzeeovkDl8EzyBwaq7SaoXlNP5XTC3x",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_H1_hearing_room_1991.png",
+  "sha256": "7571a9e07aeb3f1169e06c95b480933577d9f03eac7779622ae9a62269a8ed0f",
+  "drive_id": "1-3onGt9Tyw0fVfGl-s2LjlBQRZjN1nkf",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_I1_shoe_factory.png",
+  "sha256": "6f43b5ffe174080ec1dbdc535f0f47ff21ffd2120871444942a1e0f27d369ffa",
+  "drive_id": "1qEo_yoL2A_bZWEXLeNrkMkwrCAZ4cNZa",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_Z1_omaha_house_dusk.png",
+  "sha256": "959160f66ba590e67e267df6c9b2bb0b576e5b2831ba20776a87a2fdf9fece14",
+  "drive_id": "1uXtRoqb68lvTfSktPos2pGNk1ZxEvuyK",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_D1_textile_mill_raw.png",
+  "sha256": "756fe521d2530196ba97e2982da7102e4005101354e8271a6f5648aa47428294",
+  "drive_id": "1U4V02TDuGQpLKRuGrBe1J5_FevMUVXKF",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_D2_mill_office_raw.png",
+  "sha256": "682a713096df6f731465ea4e89c681f255d2b0186114bda285640bd1a8207375",
+  "drive_id": "1ggdmLx-eJunoaHTx9uSalDctRCXmzwnJ",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_D5_country_road_raw.png",
+  "sha256": "aeb4270c6f1a30707fa45e3b28381b0cb90ad6cbbdc29e31bdea49178e8424ca",
+  "drive_id": "1Epqn4hZmFN2cqcica19GnOlTqc9RDG8g",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_E3_tv_set_2010_raw.png",
+  "sha256": "7dc4c2440011e012f84d6d14543809f14024e39bf077b44b1332f4db277f83d4",
+  "drive_id": "1laqacceJvPcjoHh4kwxl7sqUHHZqNERs",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_G1_insurance_office_1967_raw.png",
+  "sha256": "3ab0b53b9db9c3da0002372981b0bfdc825f211cfd7fb63793f22154b1428dbb",
+  "drive_id": "1vZTNunXfBmLL7OrnyMiEPSEfk5W5NEER",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_H1_hearing_room_1991_raw.png",
+  "sha256": "fb24ee7422b51f7d35363406f54a8c4c148e6ae7b8e5c640858a048396cff034",
+  "drive_id": "1EPD7cAIC8dCnRkM9SBrryDaUWMsi3ivq",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_I1_shoe_factory_raw.png",
+  "sha256": "0bbce9de54f5c94335780a6ba3f46fe7eed7d2e6429ebc5aad7ddc51c7c0ee8c",
+  "drive_id": "1qumMtpcHbiUELKrp-WIZgPIDOT7vJ932",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_Z1_omaha_house_dusk_raw.png",
+  "sha256": "f66bb2c993133159744097136ae1ccb4ca4df0aed4216b75a3d04d8cd14389ff",
+  "drive_id": "1FG90SQO4WMHV7TTsZgqmgwZdDjCmXOFJ",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ }
+]
