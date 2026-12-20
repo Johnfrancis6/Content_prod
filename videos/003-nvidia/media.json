@@ -1709,9 +1709,9 @@
  },
  {
   "path": "05_production/003-nvidia_final_v5_1080p.mp4",
-  "sha256": "00cc21d553873ea76db1e22d58e9a8c748dc74ad323179ef0809ddfbaba99274",
+  "sha256": "42d300b41d69e4eab3afc421460ab6f552066cd23ab4bfc37bfd121e3590f7c4",
   "drive_id": "1POQuIXyX8Locul3_6H_A5ETr6KwAL5zQ",
   "added": "2026-12-20",
-  "by": "producer (D 3: animation pass, 10 sections re-rendered from direction/S01-S10, concatenated; audio stream copied from v4, timing unchanged)"
+  "by": "producer (D 3: animation pass, 10 sections re-rendered from direction/S01-S10, concatenated; audio stream copied from v4, timing unchanged); rebuilt after the E3 frame check fixes"
  }
 ]

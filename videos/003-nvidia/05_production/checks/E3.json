@@ -13,15 +13,16 @@
   "fixed (frame check): interim CEO badge hidden, '+ other tech names' overflow, caption off frame at 831 s, 'behind closed doors' over the Congress card",
   "kept for Franco: '\"on holiday\"' / '\"taking a step back\"' (B01.02) are the narrator's ironic phrases in quote marks, not attributed",
   "research gap (not a picture fix): F006 'Nov 17, 2026 · The Information · Alibaba' rests on a contested Wikipedia-only source",
-  "framing (validated animatic camera): a card edge leaves the frame during push-ins at 14 s, 61 s, 252 s, 343-350 s; text still read in the previous frames",
-  "black 167.4-169.1 s is the intended black set (title card)"
+  "black 167.4-169.1 s is the intended black set (title card)",
+  "D 3 (v5): first frame check found 9 picture fails (Harvey card off frame, 'chip cake' covered, bare '$' gauge label, dark gauge label on dark sets, 'Oct 2022' cut, founders' cards touching, '200,000+' wider than the phone, salary text crossed by the desk, board strings over the names); all fixed, re-check 9/9, 0 new",
+  "kept as minor (subagent warnings): small sublines hard to read at phone size (162, 325, 399, 752, 765, 963 s); descenders touching card borders (213, 219, 284, 364 s); 'rented computing' crossed by the US outline (300 s); incoming-call notifications at 688-698 s dramatise AP's 'helped persuade' (F037)"
  ],
  "render": {
-  "file": "05_production/003-nvidia_final_v3_1080p.mp4 (texts identical to v2, frame-checked)",
+  "file": "05_production/003-nvidia_final_v5_1080p.mp4 (sha256 42d300b4…)",
   "texts": 245,
   "frames_checked": 197,
   "tool": "system/v3/frames_e3.py",
-  "fact_review": "independent subagent on 248 on-screen texts vs facts.json: 168 fact_ok, 78 dramatized, 2 fails fixed"
+  "fact_review": "independent subagent, 2026-12-20: every name, date, figure and quote matches facts.json; 0 wording fail"
  },
  "verdict": "pass"
 }

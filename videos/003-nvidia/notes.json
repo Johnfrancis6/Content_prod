@@ -980,13 +980,13 @@
   "author": "franco",
   "to": "producer",
   "severity": "minor",
-  "status": "open",
+  "status": "closed",
   "reason": null,
   "closed_by": "producer",
   "target": "D 3 animation pass",
   "problem": "Franco, 2026-12-20: no list of his own; the agent reviews block by block and shows the fixes.",
-  "resolution": null,
-  "evidence": null,
+  "resolution": "235 shots reviewed section by section; fixes listed in views/D3_corrections_fr.md; final v5; E7 pass, E3 0 fail after re-check.",
+  "evidence": "05_production/003-nvidia_final_v5_1080p.mp4 (media.json); 05_production/checks/E3.json, E7.json",
   "franco": "Pas de liste, fais ta revue"
  }
 ]
