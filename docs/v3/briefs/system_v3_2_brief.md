@@ -13,10 +13,22 @@ CLAUDE.md, `docs/v3/overview.md`, `docs/v3/sessions.md`, `docs/v3/blocks/A.md`, 
 2. **Complex images and scenes are generated** too. Characters keep the sticker style. To caricature better, the agent may generate images of a character as a **reference** before building it in code.
 3. Every image must be **clear and sharp**.
 4. For each video Franco sends **thumbnail ideas as suggestions**, not orders. The agent uses them to write the thumbnail prompts.
-5. For each video the system **researches the best-performing existing videos** on the subject. The aim is patterns and aspects that raise performance (titles, thumbnails, hooks, structure, length), never copied content.
-6. **Weekly program**, starting this week:
-   - Week N: trend watch (themes working now), demand study, packaging of **6 ideas**.
-   - Week N+1: build the thumbnails of those 6 ideas, **3 test variants each**, in priority order. Before that, research which thumbnails work.
+5. For each video the system **researches the best-performing existing videos** on the subject. **Copying is allowed** (Franco, 2026-12-20, second message): many channels copy and perform well. Not drawing on other channels made his content stagnate. Content may be copied **with a few changes that make the difference**, under the right conditions:
+   - **Free to copy**: subject, angle, story structure and order of beats, hook pattern, title formula, thumbnail composition and idea, pacing, length, recurring formats, what the comments ask for.
+   - **Not copied as such** (copyright strikes, Content ID claims and YouTube's "reused content" demonetisation hit the channel, not the source):
+     - their files: footage, drawings, thumbnails, music, voice;
+     - their script text beyond short quotes;
+     - their named characters, logo and branding.
+   - Each copied idea lists its source video and **the changes that make the difference**: our characters, our facts, our angle, our voice.
+   This replaces the bible line "never reuse another channel's characters, recurring sets, palette or packaging (Crayon Capital included)". Update `docs/system/bible.en.md` and its copy `system/bible.en.md` (kept identical, `wd-ci` checks it).
+6. **Weekly program**, starting this week (Franco, 2026-12-20, second message):
+   - **Every Sunday**, one day to wrap everything up before the week's creation:
+     - study of channels and trends;
+     - demand study;
+     - packaging of 6 ideas;
+     - research of the thumbnails that work;
+     - choice of the thumbnails (3 test variants per idea, in priority order).
+   - **Monday to Saturday**: content creation, every day.
 7. **Sound**:
    - Franco will look for **1–2 music tracks for the whole channel**. This replaces the 3 tracks per video of D-98.
    - Sound effects are placed by the system itself.
@@ -43,7 +55,8 @@ Generate 2 images via the API: one 004 thumbnail variant from concept T1 (Buffet
 Each question has a default to use if he does not answer:
 1. Who generates: the agent via API, or Franco in the Gemini app with the agent's prompts? (default: API if the test passes)
 2. Sound plan: keep his accept/refuse step, or does he hear the effects only at V4? (default: V4 only)
-3. Weekly report: which day, and where? (default: Monday, French file on Drive + chat summary)
+3. Monday to Saturday: one new video per day (6 ideas → 6 videos), or creation work spread over the week? The current budget is ≈ 12 sessions per video, so one video a day needs a much lighter pipeline: say what that would cut. (default: ask, no default)
+   - Where the Sunday report goes. (default: French file on Drive `research_notes/weekly/` + chat summary)
 4. Apply to 004 now? (default: yes for its thumbnail, block D, and complex images from C 2 on; 003 untouched)
 Ask more only when a choice is really his.
 
@@ -56,13 +69,13 @@ Ask more only when a choice is really his.
 - `system/bin/wd-yt`:
   - For a subject, finds the outlier videos (views vs channel median over its last 30 videos) and saves their titles and thumbnails for study.
   - Logs the quota cost of each run.
-- `docs/v3/weekly.md` (≤ 600 words): the program, its outputs (`research_notes/weekly/YYYY-Www/`), the 6-idea packaging format, the 3-variant thumbnail rule, the priority order.
+- `docs/v3/weekly.md` (≤ 600 words): the Sunday program step by step, its outputs (`research_notes/weekly/YYYY-Www/`), the 6-idea packaging format, the 3-variant thumbnail rule, the priority order, the copy rule (decision 5) with a checklist per copied idea.
 - `wd-ci` tests for the two new tools (offline: mocked HTTP).
 - French instructions for Franco on YouTube Analytics access, only if the docs show it adds data the Studio export (`docs/v3/audience_template_fr.md`) lacks.
 - A short French list of 3–5 improvement proposals for the system or content, each with its expected gain.
 
 ## Out of scope (→ open points in STATE.md)
-- Running week 1 of the program: that is the next session, after Franco's OK on `weekly.md`.
+- Running the first Sunday of the program: that is the next session, after Franco's OK on `weekly.md`.
 - Changes to 003. Changes to 004's script, voice or animatic (session C 2 owns them).
 - Redrawing the sticker characters.
 
@@ -86,3 +99,6 @@ Ask more only when a choice is really his.
 
 ## Franco's words (2026-12-20, verbatim)
 > desormais le systeme ne dois plus generer la miniature avec la main sauf modifier ou editer les images generer . de plus les images et scenes assez complex doivent etres generer. Pour une meilleurs caricature , tu peut generer les images des persos pour t'en inspirer a la construction . Toujours est ils que les image s doivent etre claire et net. Achaque video je te proserai des idees de miniatures ( pas des inpositions ) et tu t'en servira pour les prompts miniatures. De plus desormais , pour chaque video , le system doit mener des rechereches sur les videos deja existantes , les plus performantes pour m'en inpiere . Je ne cherche pas du contenu authentique sur mesure mais des paternes , des aspects qui sont susceptibles d'acroitre la performances de la chaine. A partir d'aujourd'hui je comence un programme par semaine ( une vielle sur les thematiques qui marches actuellement , une etudes de la demandes , une mises en place du packaging ( 6 idee a concevoir durant la semaine suivante ). On concoit ensuites les miniatures des ces 06(03 exemplaire des test) idee par ordres de priorites ( une recherche doit etre mene sure les miniatures qui marchent). N'esite pas souvent a me proposeer des avis pour ameliorer le systeme ou le contenu. Tu as une cles api youtube si d'autres parametres peuvent et permettre d'aller plus loin fais moi signer avec des instructions a suivres je remarque que le volet son est trop chronophages Je peux rehcher une ou 02 musics pour la chaine, les effets sonnores devront etre ajouter dans le systeme .
+
+## Franco's second message (2026-12-20, verbatim)
+> l'etude des chaine et le choix des miniature se fait chaque dimanche ( un jour pour tous boucler avant de commencer un creation de contenu pour chaque jour de la semaine (lunid au samedi). allege la regle pas de contenu copier . Beaucoup de chaine copient et ont des performance elever. Le contenu peut etre copier avec juste quelque modifications pour faire la difference. le fait de ne pas m'inspirer des autres chaine a fait stagner mon contenue. la copie doit juste arriver dans les bonnes conditions
