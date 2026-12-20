@@ -1501,6 +1501,42 @@
    "licence": "Cloudflare Workers AI terms + Black Forest Labs FLUX.2 terms for outputs (to re-read before first publish)",
    "decision": "D-102",
    "notes": "added by wd-image on first Cloudflare generation"
+  },
+  {
+   "id": "LIC-PIX-0002",
+   "item": "003-nvidia MA.mp3 (music A, tension), Pixabay music chosen and downloaded by Franco",
+   "kind": "music",
+   "source": "pixabay.com/music (Franco, 2026-12-20: 'les musiques viennent de pixabay')",
+   "licence": "Pixabay Content License: commercial use, no credit needed, no standalone redistribution",
+   "url": "https://pixabay.com/service/terms/",
+   "checked": "2026-12-20",
+   "status": "to_check",
+   "decision": "D-98",
+   "notes": "track title, uploader and page URL still to note (Pixabay does not warrant third-party clearance; needed if Content ID claims)"
+  },
+  {
+   "id": "LIC-PIX-0003",
+   "item": "003-nvidia MB.mp3 (music B, story/energy), Pixabay music chosen and downloaded by Franco",
+   "kind": "music",
+   "source": "pixabay.com/music (Franco, 2026-12-20: 'les musiques viennent de pixabay')",
+   "licence": "Pixabay Content License: commercial use, no credit needed, no standalone redistribution",
+   "url": "https://pixabay.com/service/terms/",
+   "checked": "2026-12-20",
+   "status": "to_check",
+   "decision": "D-98",
+   "notes": "track title, uploader and page URL still to note (Pixabay does not warrant third-party clearance; needed if Content ID claims)"
+  },
+  {
+   "id": "LIC-PIX-0004",
+   "item": "003-nvidia MC.mp3 (music C, grave), Pixabay music chosen and downloaded by Franco",
+   "kind": "music",
+   "source": "pixabay.com/music (Franco, 2026-12-20: 'les musiques viennent de pixabay')",
+   "licence": "Pixabay Content License: commercial use, no credit needed, no standalone redistribution",
+   "url": "https://pixabay.com/service/terms/",
+   "checked": "2026-12-20",
+   "status": "to_check",
+   "decision": "D-98",
+   "notes": "track title, uploader and page URL still to note (Pixabay does not warrant third-party clearance; needed if Content ID claims)"
   }
  ]
 }
