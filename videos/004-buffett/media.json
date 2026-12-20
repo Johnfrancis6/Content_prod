@@ -117,5 +117,33 @@
   "drive_id": "1FG90SQO4WMHV7TTsZgqmgwZdDjCmXOFJ",
   "added": "2026-12-20",
   "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/bg_C1_omaha_1940s.png",
+  "sha256": "29725d052aa517d1d311c1e02ac0edc7904dd6e3535648d54d8340fccfa3fd97",
+  "drive_id": "1wikV0WTrI48If6_uAgFiCfmRX8ouscuF",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/bg_K1_oil_wells_2008.png",
+  "sha256": "e3e2fc0a2868e1315fce09ee296f311a0e7326b25f934cd895e4e1fd1a09a569",
+  "drive_id": "19k6Ogs-7UYxixzDUtHIddzCiBVEK8LuO",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2); cropped inside the drawn frame and scaled to 1920x1080 by the agent"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_C1_omaha_1940s_raw.png",
+  "sha256": "0edc5d78ea8135838afc59e2b4b3045df53b859b1be6361eb7113c694c0c3db7",
+  "drive_id": "1QeaoR0qRA8RAw1hEG7AXnfQeJ5lFI5sQ",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "05_production/images/painted/raw/bg_K1_oil_wells_2008_raw.png",
+  "sha256": "b0bc4b7ff568c93ebcdbbb8e08a7cff1b98eaf3f095e770c9187099a524dc414",
+  "drive_id": "1y2XP06wThiIlwVUrJr-2zfzTGuk3bfd1",
+  "added": "2026-12-20",
+  "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
  }
 ]
