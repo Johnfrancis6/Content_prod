@@ -1,157 +1,1780 @@
 [
-{"block": "B02.01", "tempo": "normal",
- "st": [{"id": "bb", "kind": "chalk"}],
- "cast": [{"id": "j", "char": "jensen-huang", "x": 1260, "y": 990, "at": "@1+0.6", "expr": [["B", "happy"]], "beats": [["@1+3.0", "wide", 2.2], ["@2+0.4", "present", 1.5]]}],
- "el": [
-  {"t": "text", "at": "B+0.2", "anim": "write", "dur": 1.0, "x": 560, "y": 330, "text": "JENSEN HUANG", "font": "chalk", "size": 110},
-  {"t": "text", "at": "B+1.4", "anim": "write", "dur": 0.8, "x": 560, "y": 520, "text": "NVIDIA", "font": "chalk", "size": 150, "color": "#b8f28c"},
-  {"t": "arrow", "at": "@1+1.6", "anim": "draw", "x": 820, "y": 720, "to": [300, -10], "text": "always", "size": 64},
-  {"t": "arrow", "at": "@1+2.4", "anim": "draw", "x": 1650, "y": 360, "to": [-300, 160], "text": "", "size": 64},
-  {"t": "text", "at": "@1+2.6", "x": 1660, "y": 330, "text": "also always", "font": "chalk", "size": 64, "anchor": "start"}
- ],
- "shots": [
-  {"at": "B", "on": [960, 540], "zoom": 1.0, "push": 0.05, "trans": "whip", "note": "meet the man"},
-  {"at": "@1+2.8", "on": "j", "size": "medium", "dx": -120, "push": 0.05, "note": "arms wide, the show"},
-  {"at": "@2", "on": [960, 540], "zoom": 1.05, "push": 0.05, "note": "quick version"}
- ]},
-{"block": "B02.02", "tempo": "normal",
- "st": [{"id": "ky", "kind": "room", "deco": ["hills"], "wall": "#bfe3f5", "floor": "#7cc576"}, {"id": "bath", "kind": "room", "deco": ["sinks"], "wall": "#d9eef0", "floor": "#c9d6da"}, {"id": "talk", "kind": "chalk"}],
- "cast": [
-  {"id": "kid", "char": "jensen-huang", "var": "child", "st": "bath", "x": 960, "y": 930, "s": 0.62, "expr": [["B", "worried"], ["@4", "angry"]], "rest": "hold", "beats": [["@4+0.3", "hold", 2.0]]},
-  {"id": "b1", "char": "extra", "seed": 51, "st": "bath", "x": 300, "y": 920, "s": 0.8, "expr": [["B", "smug"]], "beats": [["@3+0.3", "point", 1.4]]},
-  {"id": "b2", "char": "extra", "seed": 52, "st": "bath", "x": 1620, "y": 920, "s": 0.82, "flip": true, "expr": [["B", "smug"]], "rest": "crossed"},
-  {"id": "j", "char": "jensen-huang", "st": "talk", "x": 960, "y": 990, "says": ["@3", "@4"], "expr": [["B", "neutral"], ["@4", "smug"]], "beats": [["@3+0.3", "explain", 1.4], ["@4+0.2", "crossed", 1.6]]}
- ],
- "el": [
-  {"st": "ky", "t": "card", "at": "@1+0.8", "x": 960, "y": 160, "w": 420, "h": 110, "text": "Kentucky"},
-  {"st": "ky", "t": "card", "at": "@1+2.6", "x": 1500, "y": 360, "w": 420, "h": 100, "text": "NPR, 2012", "size": 40, "fill": "#fff3b0"},
-  {"st": "bath", "t": "path", "at": "B", "anim": "none", "x": 1030, "y": 930, "d": "M0 -330 L-20 0 M-80 0 Q-20 30 40 0", "size": 12, "color": "#7a4d30", "mv": [["@2", 0, 0, 0], ["@2+0.8", 0, 0, -8], ["@2+1.6", 0, 0, 8], ["@2+2.4", 0, 0, -8], ["@2+3.2", 0, 0, 6]]}
- ],
- "shots": [
-  {"at": "B", "st": "ky", "on": [960, 540], "zoom": 1.0, "push": 0.06, "note": "far from home"},
-  {"at": "@2", "st": "bath", "on": "kid", "size": "wide", "zoom": 1.5, "push": 0.08, "note": "the mop job"},
-  {"at": "@3", "st": "bath", "on": [600, 560], "zoom": 1.3, "note": "the tough kids"},
-  {"at": "@3+2.2", "st": "talk", "on": "j", "size": "medium", "dx": 120, "note": "he remembers"},
-  {"at": "@4", "st": "talk", "on": "j", "size": "close", "push": 0.05, "note": "work hard"}
- ]},
-{"block": "B02.03", "tempo": "normal",
- "st": [{"id": "bb", "kind": "chalk"}],
- "cast": [{"id": "j", "char": "jensen-huang", "var": "1993", "x": 760, "y": 990, "expr": [["B", "happy"]], "beats": [["@1+0.4", "present", 1.6]]}],
- "el": [
-  {"t": "badge", "at": "@1+0.3", "until": "@1+2.2", "x": 1280, "y": 520, "text": "AMD", "size": 64},
-  {"t": "badge", "at": "@1+2.3", "x": 1280, "y": 520, "text": "LSI Logic", "size": 46},
-  {"t": "text", "at": "@1+0.2", "anim": "write", "x": 1280, "y": 300, "text": "chips", "font": "chalk", "size": 90}
- ],
- "shots": [
-  {"at": "B", "on": [1000, 560], "zoom": 1.2, "push": 0.05, "note": "he grows up"},
-  {"at": "@1+2.2", "on": [1280, 520], "size": "insert", "zoom": 2.4, "note": "the badge flips"}
- ]},
-{"block": "B02.04", "tempo": "normal",
- "st": [{"id": "diner", "kind": "room", "deco": ["window-rain", "neon", "booth"], "wall": "#f6d9a8", "floor": "#c9a27a"}, {"id": "bt", "kind": "room", "deco": ["table"], "wall": "#e8e4f0"}],
- "cast": [
-  {"id": "chris", "char": "chris-malachowsky", "st": "diner", "x": 680, "y": 900, "s": 0.95, "says": ["@2", "@4"], "turn": 0.4, "expr": [["B", "happy"], ["@4", "smug"]], "beats": [["@2+0.3", "explain", 1.6], ["@4+0.2", "shrug", 1.4]]},
-  {"id": "j", "char": "jensen-huang", "var": "1993", "st": "diner", "x": 960, "y": 900, "s": 0.95, "prop": null, "says": ["@3", "@5"], "expr": [["B", "neutral"], ["@3", "happy"], ["@5", "laugh"]], "beats": [["@3+0.2", "point", 1.4], ["@5+0.1", "wide", 1.2]]},
-  {"id": "curtis", "char": "curtis-priem", "st": "diner", "x": 1240, "y": 900, "s": 0.95, "turn": -0.4, "rest": "sign", "prop": null, "expr": [["B", "neutral"], ["@6", "smug"]]},
-  {"id": "harvey", "char": "harvey-jones", "st": "bt", "x": 1180, "y": 900, "s": 0.95, "at": "@7+2.2", "prop": null, "expr": [["B", "neutral"]]}
- ],
- "el": [
-  {"st": "diner", "t": "card", "at": "@1+0.3", "x": 360, "y": 150, "w": 300, "h": 110, "text": "1993", "size": 64, "front": true},
-  {"st": "diner", "t": "card", "at": "@1+3.4", "x": 680, "y": 990, "w": 360, "h": 80, "text": "Chris Malachowsky", "size": 32, "front": true, "until": "@2+2"},
-  {"st": "diner", "t": "card", "at": "@1+3.4", "x": 960, "y": 1060, "w": 300, "h": 80, "text": "Jensen Huang", "size": 32, "front": true, "until": "@2+2"},
-  {"st": "diner", "t": "card", "at": "@1+3.4", "x": 1240, "y": 990, "w": 300, "h": 80, "text": "Curtis Priem", "size": 32, "front": true, "until": "@2+2"},
-  {"st": "diner", "t": "cup", "at": "B", "x": 760, "y": 690, "anim": "none", "front": true},
-  {"st": "diner", "t": "cup", "at": "B", "x": 1130, "y": 690, "anim": "none", "front": true},
-  {"st": "diner", "t": "hand", "at": "@2", "until": "@5>", "x": 950, "y": 380, "rot": 160, "anim": "none", "front": true, "mv": [["@2", 0, -700, 160], ["@2+0.6", 0, 0, 160], ["@2+1.2", 0, -700, 160], ["@4", 0, -700, 160], ["@4+0.6", -200, 0, 160], ["@4+1.2", -200, -700, 160]]},
-  {"st": "diner", "t": "rect", "at": "@6-0.4", "x": 1150, "y": 700, "w": 200, "h": 130, "fill": "#ffffff", "front": true, "mv": [["@6-0.4", 0, 0], ["@6+0.6", -190, 0]]},
-  {"st": "diner", "t": "chip", "at": "@6-0.3", "x": 1150, "y": 700, "front": true, "mv": [["@6-0.4", 0, 0, 0, 0.5], ["@6+0.6", -190, 0, 0, 0.5]]},
-  {"st": "bt", "t": "chair", "at": "B", "anim": "none", "x": 600, "y": 780},
-  {"st": "bt", "t": "chair", "at": "B", "anim": "none", "x": 880, "y": 780},
-  {"st": "bt", "t": "card", "at": "@7+2.6", "x": 1180, "y": 1010, "w": 620, "h": 100, "text": "Harvey Jones", "sub": "board member since 1993", "size": 40, "front": true}
- ],
- "shots": [
-  {"at": "B", "st": "diner", "on": [960, 540], "zoom": 1.0, "push": 0.05, "trans": "whip", "note": "three friends, 1993"},
-  {"at": "@1+3.2", "st": "diner", "on": [700, 640], "zoom": 1.4, "pan": {"on": [1220, 640], "zoom": 1.4}, "note": "who is who"},
-  {"at": "@2", "st": "diner", "on": "chris", "size": "medium", "dx": 140, "note": "the idea"},
-  {"at": "@3", "st": "diner", "on": "j", "size": "medium", "dx": 60, "push": 0.05, "note": "Jensen sees it"},
-  {"at": "@4", "st": "diner", "on": "chris", "size": "close", "dx": 80, "note": "rich or broke"},
-  {"at": "@5", "st": "diner", "on": "j", "size": "close", "note": "the punchline"},
-  {"at": "@6", "st": "diner", "on": [1000, 700], "size": "insert", "zoom": 2.4, "note": "the napkin chip"},
-  {"at": "@7", "st": "bt", "on": [960, 560], "zoom": 1.0, "push": 0.06, "note": "the board, for later"},
-  {"at": "@7+3.6", "st": "bt", "on": "harvey", "size": "close", "push": 0.08, "note": "remember his face"}
- ]},
-{"block": "B02.05", "tempo": "normal",
- "st": [{"id": "res", "kind": "chalk"}, {"id": "sea", "kind": "chalk"}, {"id": "talk", "kind": "chalk"}, {"id": "xb", "kind": "chalk"}],
- "cast": [{"id": "j", "char": "jensen-huang", "var": "1993", "st": "talk", "x": 960, "y": 990, "says": ["@3"], "expr": [["B", "sad"]], "beats": [["@3+0.3", "shrug", 1.6]]}],
- "el": [
-  {"st": "res", "t": "path", "at": "B", "anim": "none", "x": 0, "y": 0, "d": "M140 420 H1780", "color": "#f4f1e8", "size": 6},
-  {"st": "res", "t": "text", "at": "B", "anim": "none", "x": 160, "y": 400, "text": "0", "font": "chalk", "size": 60, "color": "#f4f1e8", "anchor": "start"},
-  {"st": "res", "t": "line", "at": "B+0.3", "anim": "draw", "dur": 4.5, "color": "#e63946", "pts": [[220, 470], [500, 640], [780, 700], [1060, 690], [1340, 560], [1560, 440], [1720, 300]]},
-  {"st": "res", "t": "text", "at": "B+0.8", "x": 500, "y": 760, "text": "-", "font": "chalk", "size": 120, "color": "#ff8a8a"},
-  {"st": "res", "t": "text", "at": "B+1.6", "x": 780, "y": 820, "text": "-", "font": "chalk", "size": 120, "color": "#ff8a8a"},
-  {"st": "res", "t": "text", "at": "B+2.4", "x": 1060, "y": 810, "text": "-", "font": "chalk", "size": 120, "color": "#ff8a8a"},
-  {"st": "res", "t": "text", "at": "B+3.4", "x": 1560, "y": 560, "text": "late 1997", "font": "chalk", "size": 70},
-  {"st": "sea", "t": "boat", "at": "B", "anim": "none", "x": 900, "y": 640, "mv": [["@2", 0, 0, -8], ["@2+1", 0, -20, 10], ["@2+2", 0, 30, -18], ["@2+3", 20, 60, -24], ["@2+4.4", 0, 10, 0], ["@2>", 0, 0, -4]]},
-  {"st": "sea", "t": "wave", "at": "B", "anim": "none", "x": 900, "y": 720},
-  {"st": "sea", "t": "wave", "at": "@2+1.5", "x": 1250, "y": 560, "mv": [["@2+1.5", 0, 0, 0, 1.4]]},
-  {"st": "sea", "t": "text", "at": "@2+1.5", "x": 1400, "y": 420, "text": "Sega deal", "font": "chalk", "size": 70},
-  {"st": "sea", "t": "hand", "at": "@2+4.2", "x": 920, "y": 330, "rot": 175, "mv": [["@2+4.2", 0, -300, 175], ["@2+5", 0, 0, 175]]},
-  {"st": "talk", "t": "text", "at": "@4", "anim": "write", "x": 960, "y": 300, "text": "LESSON 1: don't die", "font": "chalk", "size": 110},
-  {"st": "xb", "t": "rect", "at": "@5+0.4", "x": 620, "y": 560, "w": 420, "h": 300, "fill": "none"},
-  {"st": "xb", "t": "text", "at": "@5+0.4", "x": 620, "y": 580, "text": "X", "font": "chalk", "size": 200},
-  {"st": "xb", "t": "card", "at": "@5+1.4", "x": 1260, "y": 460, "w": 620, "h": 150, "text": "Microsoft", "sub": "$200M advance · Xbox", "size": 60},
-  {"st": "xb", "t": "text", "at": "@5+0.2", "x": 960, "y": 170, "text": "2000", "font": "chalk", "size": 90}
- ],
- "shots": [
-  {"at": "B", "st": "res", "on": [960, 560], "zoom": 1.0, "push": 0.05, "note": "losses every year"},
-  {"at": "@2", "st": "sea", "on": [960, 560], "zoom": 1.0, "push": 0.08, "note": "the storm"},
-  {"at": "@2+4.0", "st": "sea", "on": [920, 520], "zoom": 1.6, "note": "a hand from the cloud"},
-  {"at": "@3", "st": "talk", "on": "j", "size": "medium", "push": 0.05, "note": "owning the mistake"},
-  {"at": "@4", "st": "talk", "on": [960, 320], "zoom": 1.5, "note": "lesson one"},
-  {"at": "@5", "st": "xb", "on": [960, 500], "zoom": 1.0, "push": 0.05, "note": "the Xbox lifeline"},
-  {"at": "@5+3.4", "st": "xb", "on": [1260, 470], "size": "insert", "zoom": 2.4, "note": "the figure"}
- ]},
-{"block": "B02.06", "tempo": "normal",
- "st": [{"id": "blk", "kind": "black"}, {"id": "kit", "kind": "room", "deco": ["fridge"], "wall": "#fff1d6", "floor": "#e2c9a0"}, {"id": "sock", "kind": "white"}, {"id": "talk", "kind": "chalk"}, {"id": "bill", "kind": "white"}, {"id": "fy", "kind": "chart"}],
- "cast": [
-  {"id": "chef", "char": "jensen-huang", "st": "kit", "x": 560, "y": 920, "prop": "paper", "expr": [["B", "happy"]], "beats": [["@3+0.2", "present", 1.6]]},
-  {"id": "dev", "char": "extra", "seed": 61, "st": "sock", "x": 520, "y": 920, "rest": "hold", "expr": [["B", "neutral"], ["@5+2", "worried"]], "fx": [["@5+2.4", "sweat", 1.6]]},
-  {"id": "j", "char": "jensen-huang", "st": "talk", "x": 960, "y": 990, "says": ["@6"], "expr": [["B", "smug"]], "beats": [["@6+0.2", "shrug", 1.6]]}
- ],
- "el": [
-  {"st": "blk", "t": "text", "at": "B+0.2", "anim": "write", "dur": 2.4, "x": 960, "y": 520, "text": "But how does Nvidia\nactually make money?", "font": "hand", "size": 100, "color": "#ffffff"},
-  {"st": "kit", "t": "rect", "at": "B", "anim": "none", "x": 1300, "y": 520, "w": 520, "h": 340, "fill": "#3a3f58"},
-  {"st": "kit", "t": "text", "at": "B", "anim": "none", "x": 1300, "y": 320, "text": "TSMC · Samsung", "size": 54},
-  {"st": "kit", "t": "card", "at": "@2+0.6", "x": 760, "y": 560, "w": 240, "h": 140, "text": "chip", "sub": "recipe", "size": 52, "mv": [["@3", 0, 0], ["@3+1.2", 500, -20]]},
-  {"st": "kit", "t": "chip", "at": "@3+2.2", "x": 1300, "y": 560},
-  {"st": "kit", "t": "text", "at": "@2+0.3", "x": 560, "y": 160, "text": "NVIDIA designs", "size": 54},
-  {"st": "sock", "t": "rect", "at": "B", "anim": "none", "x": 1300, "y": 520, "w": 200, "h": 200, "fill": "#76b900"},
-  {"st": "sock", "t": "text", "at": "B", "anim": "none", "x": 1300, "y": 380, "text": "NVIDIA", "size": 44},
-  {"st": "sock", "t": "rect", "at": "B", "anim": "none", "x": 1650, "y": 520, "w": 200, "h": 200, "fill": "#bbbbbb"},
-  {"st": "sock", "t": "text", "at": "B", "anim": "none", "x": 1650, "y": 380, "text": "other", "size": 44},
-  {"st": "sock", "t": "path", "at": "B", "anim": "none", "x": 0, "y": 0, "d": "M620 640 Q900 760 1190 520", "size": 16, "color": "#222", "mv": [["@5+1.2", 0, 0], ["@5+2.2", 330, 0], ["@5+3.6", 0, 0]]},
-  {"st": "sock", "t": "card", "at": "@4+2.6", "x": 900, "y": 820, "w": 240, "h": 90, "text": "CUDA", "size": 54},
-  {"st": "sock", "t": "card", "at": "@4+5.0", "x": 960, "y": 160, "w": 700, "h": 120, "text": "7.5 million developers", "size": 56, "fill": "#fff3b0"},
-  {"st": "bill", "t": "bill", "at": "@7", "x": 960, "y": 540, "mv": [["@7", 0, 0, 0, 1.6]]},
-  {"st": "bill", "t": "path", "at": "@7+2.2", "anim": "draw", "dur": 0.8, "x": 0, "y": 0, "d": "M1450 300 V780", "color": "#e63946", "size": 10, "dash": true},
-  {"st": "bill", "t": "card", "at": "@7+3.4", "x": 760, "y": 900, "w": 700, "h": 120, "text": "74.8% gross margin", "sub": "last quarter", "size": 52},
-  {"st": "fy", "t": "rect", "at": "@8+0.6", "anim": "slide", "x": 700, "y": 600, "w": 300, "h": 680, "fill": "#3a86ff"},
-  {"st": "fy", "t": "rect", "at": "@8+3.2", "anim": "slide", "x": 1260, "y": 750, "w": 300, "h": 380, "fill": "#76b900"},
-  {"st": "fy", "t": "card", "at": "@8+1.2", "x": 700, "y": 200, "w": 460, "h": 130, "text": "$215.9B", "sub": "revenue · fiscal 2026", "size": 60},
-  {"st": "fy", "t": "card", "at": "@8+3.8", "x": 1260, "y": 480, "w": 460, "h": 130, "text": "$120.1B", "sub": "profit · fiscal 2026", "size": 60},
-  {"st": "fy", "t": "text", "at": "@9", "x": 1260, "y": 360, "text": "PROFIT.", "size": 90, "color": "#b8f28c"}
- ],
- "shots": [
-  {"at": "B", "st": "blk", "on": [960, 540], "zoom": 1.0, "push": 0.04, "note": "the black screen"},
-  {"at": "@2", "st": "kit", "on": [960, 540], "zoom": 1.0, "push": 0.05, "note": "designs, not makes"},
-  {"at": "@3", "st": "kit", "on": [1000, 560], "zoom": 1.35, "pan": {"on": [1250, 560], "zoom": 1.35}, "note": "the recipe passes"},
-  {"at": "@4", "st": "sock", "on": [960, 540], "zoom": 1.0, "push": 0.05, "note": "the real fortress"},
-  {"at": "@4+4.8", "st": "sock", "on": [960, 200], "size": "insert", "zoom": 2.2, "note": "the figure"},
-  {"at": "@5", "st": "sock", "on": [1150, 560], "zoom": 1.3, "note": "it doesn't fit"},
-  {"at": "@6", "st": "talk", "on": "j", "size": "medium", "push": 0.06, "note": "married to Nvidia"},
-  {"at": "@7", "st": "bill", "on": [960, 560], "zoom": 1.0, "push": 0.05, "note": "out of 100 dollars"},
-  {"at": "@7+3.2", "st": "bill", "on": [800, 820], "size": "insert", "zoom": 2.2, "note": "the margin"},
-  {"at": "@8", "st": "fy", "on": [960, 540], "zoom": 1.0, "push": 0.05, "note": "revenue, then profit"},
-  {"at": "@8+4.4", "st": "fy", "on": [1260, 480], "size": "insert", "zoom": 2.3, "note": "the profit figure"},
-  {"at": "@9", "st": "fy", "on": [1260, 500], "zoom": 1.5, "push": 0.1, "note": "profit, not sales"}
- ]}
+ {
+  "block": "B02.01",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "bb",
+    "kind": "chalk"
+   }
+  ],
+  "cast": [
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "x": 1260,
+    "y": 990,
+    "at": "@1+0.6",
+    "expr": [
+     [
+      "B",
+      "happy"
+     ]
+    ],
+    "beats": [
+     [
+      "@1+3.0",
+      "wide",
+      2.2
+     ],
+     [
+      "@2+0.4",
+      "present",
+      1.5
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "t": "text",
+    "at": "B+0.2",
+    "anim": "write",
+    "dur": 1.0,
+    "x": 560,
+    "y": 330,
+    "text": "JENSEN HUANG",
+    "font": "chalk",
+    "size": 110
+   },
+   {
+    "t": "text",
+    "at": "B+1.4",
+    "anim": "write",
+    "dur": 0.8,
+    "x": 560,
+    "y": 520,
+    "text": "NVIDIA",
+    "font": "chalk",
+    "size": 150,
+    "color": "#b8f28c"
+   },
+   {
+    "t": "arrow",
+    "at": "@1+1.6",
+    "anim": "draw",
+    "x": 820,
+    "y": 720,
+    "to": [
+     300,
+     -10
+    ],
+    "text": "always",
+    "size": 64
+   },
+   {
+    "t": "arrow",
+    "at": "@1+2.4",
+    "anim": "draw",
+    "x": 1650,
+    "y": 360,
+    "to": [
+     -300,
+     160
+    ],
+    "text": "",
+    "size": 64
+   },
+   {
+    "t": "text",
+    "at": "@1+2.6",
+    "x": 1600,
+    "y": 320,
+    "text": "also always",
+    "font": "chalk",
+    "size": 64,
+    "anchor": "middle"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "trans": "whip",
+    "note": "meet the man"
+   },
+   {
+    "at": "@1+2.8",
+    "on": [
+     1010,
+     580
+    ],
+    "push": 0.08,
+    "note": "arms wide, the show",
+    "zoom": 1.15
+   },
+   {
+    "at": "@2",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.05,
+    "push": 0.05,
+    "note": "quick version"
+   }
+  ]
+ },
+ {
+  "block": "B02.02",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "ky",
+    "kind": "room",
+    "deco": [
+     "hills"
+    ],
+    "wall": "#bfe3f5",
+    "floor": "#7cc576"
+   },
+   {
+    "id": "bath",
+    "kind": "room",
+    "deco": [
+     "sinks"
+    ],
+    "wall": "#d9eef0",
+    "floor": "#c9d6da"
+   },
+   {
+    "id": "talk",
+    "kind": "chalk"
+   }
+  ],
+  "cast": [
+   {
+    "id": "kid",
+    "char": "jensen-huang",
+    "var": "child",
+    "st": "bath",
+    "x": 960,
+    "y": 930,
+    "s": 0.62,
+    "expr": [
+     [
+      "B",
+      "worried"
+     ],
+     [
+      "@4",
+      "angry"
+     ]
+    ],
+    "rest": "hold",
+    "beats": [
+     [
+      "@4+0.3",
+      "hold",
+      2.0
+     ]
+    ]
+   },
+   {
+    "id": "b1",
+    "char": "extra",
+    "seed": 51,
+    "st": "bath",
+    "x": 300,
+    "y": 920,
+    "s": 0.8,
+    "expr": [
+     [
+      "B",
+      "smug"
+     ]
+    ],
+    "beats": [
+     [
+      "@3+0.3",
+      "point",
+      1.4
+     ]
+    ]
+   },
+   {
+    "id": "b2",
+    "char": "extra",
+    "seed": 52,
+    "st": "bath",
+    "x": 1620,
+    "y": 920,
+    "s": 0.82,
+    "flip": true,
+    "expr": [
+     [
+      "B",
+      "smug"
+     ]
+    ],
+    "rest": "crossed"
+   },
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "talk",
+    "x": 960,
+    "y": 990,
+    "says": [
+     "@3",
+     "@4"
+    ],
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ],
+     [
+      "@4",
+      "smug"
+     ]
+    ],
+    "beats": [
+     [
+      "@3+0.3",
+      "explain",
+      1.4
+     ],
+     [
+      "@4+0.2",
+      "crossed",
+      1.6
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "ky",
+    "t": "card",
+    "at": "@1+0.8",
+    "x": 960,
+    "y": 160,
+    "w": 420,
+    "h": 110,
+    "text": "Kentucky"
+   },
+   {
+    "st": "ky",
+    "t": "card",
+    "at": "@1+2.6",
+    "x": 1500,
+    "y": 360,
+    "w": 420,
+    "h": 100,
+    "text": "NPR, 2012",
+    "size": 40,
+    "fill": "#fff3b0"
+   },
+   {
+    "st": "bath",
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 1030,
+    "y": 930,
+    "d": "M0 -330 L-20 0 M-80 0 Q-20 30 40 0",
+    "size": 12,
+    "color": "#7a4d30",
+    "mv": [
+     [
+      "@2",
+      0,
+      0,
+      0
+     ],
+     [
+      "@2+0.8",
+      0,
+      0,
+      -8
+     ],
+     [
+      "@2+1.6",
+      0,
+      0,
+      8
+     ],
+     [
+      "@2+2.4",
+      0,
+      0,
+      -8
+     ],
+     [
+      "@2+3.2",
+      0,
+      0,
+      6
+     ]
+    ]
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "ky",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.06,
+    "note": "far from home"
+   },
+   {
+    "at": "@2",
+    "st": "bath",
+    "on": "kid",
+    "size": "wide",
+    "zoom": 1.5,
+    "push": 0.08,
+    "note": "the mop job"
+   },
+   {
+    "at": "@3",
+    "st": "bath",
+    "on": [
+     600,
+     560
+    ],
+    "zoom": 1.3,
+    "note": "the tough kids"
+   },
+   {
+    "at": "@3+2.2",
+    "st": "talk",
+    "on": "j",
+    "size": "medium",
+    "dx": 120,
+    "note": "he remembers"
+   },
+   {
+    "at": "@4",
+    "st": "talk",
+    "on": "j",
+    "size": "close",
+    "push": 0.05,
+    "note": "work hard"
+   }
+  ]
+ },
+ {
+  "block": "B02.03",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "bb",
+    "kind": "chalk"
+   }
+  ],
+  "cast": [
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "var": "1993",
+    "x": 760,
+    "y": 990,
+    "expr": [
+     [
+      "B",
+      "happy"
+     ]
+    ],
+    "beats": [
+     [
+      "@1+0.4",
+      "present",
+      1.6
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "t": "badge",
+    "at": "@1+0.3",
+    "until": "@1+2.2",
+    "x": 1280,
+    "y": 520,
+    "text": "AMD",
+    "size": 64
+   },
+   {
+    "t": "badge",
+    "at": "@1+2.3",
+    "x": 1280,
+    "y": 520,
+    "text": "LSI Logic",
+    "size": 46
+   },
+   {
+    "t": "text",
+    "at": "@1+0.2",
+    "anim": "write",
+    "x": 1280,
+    "y": 300,
+    "text": "chips",
+    "font": "chalk",
+    "size": 90
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "on": [
+     1000,
+     560
+    ],
+    "zoom": 1.2,
+    "push": 0.05,
+    "note": "he grows up"
+   },
+   {
+    "at": "@1+2.2",
+    "on": [
+     1280,
+     560
+    ],
+    "size": "insert",
+    "zoom": 2.4,
+    "note": "the badge flips"
+   }
+  ]
+ },
+ {
+  "block": "B02.04",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "diner",
+    "kind": "room",
+    "deco": [
+     "window-rain",
+     "neon",
+     "booth"
+    ],
+    "wall": "#f6d9a8",
+    "floor": "#c9a27a"
+   },
+   {
+    "id": "bt",
+    "kind": "room",
+    "deco": [
+     "table"
+    ],
+    "wall": "#e8e4f0"
+   }
+  ],
+  "cast": [
+   {
+    "id": "chris",
+    "char": "chris-malachowsky",
+    "st": "diner",
+    "x": 680,
+    "y": 900,
+    "s": 0.95,
+    "says": [
+     "@2",
+     "@4"
+    ],
+    "turn": 0.4,
+    "expr": [
+     [
+      "B",
+      "happy"
+     ],
+     [
+      "@4",
+      "smug"
+     ]
+    ],
+    "beats": [
+     [
+      "@2+0.3",
+      "explain",
+      1.6
+     ],
+     [
+      "@4+0.2",
+      "shrug",
+      1.4
+     ]
+    ]
+   },
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "var": "1993",
+    "st": "diner",
+    "x": 960,
+    "y": 900,
+    "s": 0.95,
+    "prop": null,
+    "says": [
+     "@3",
+     "@5"
+    ],
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ],
+     [
+      "@3",
+      "happy"
+     ],
+     [
+      "@5",
+      "laugh"
+     ]
+    ],
+    "beats": [
+     [
+      "@3+0.2",
+      "point",
+      1.4
+     ],
+     [
+      "@5+0.1",
+      "wide",
+      1.2
+     ]
+    ]
+   },
+   {
+    "id": "curtis",
+    "char": "curtis-priem",
+    "st": "diner",
+    "x": 1240,
+    "y": 900,
+    "s": 0.95,
+    "turn": -0.4,
+    "rest": "sign",
+    "prop": null,
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ],
+     [
+      "@6",
+      "smug"
+     ]
+    ]
+   },
+   {
+    "id": "harvey",
+    "char": "harvey-jones",
+    "st": "bt",
+    "x": 1180,
+    "y": 900,
+    "s": 0.95,
+    "at": "@7+2.2",
+    "prop": null,
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "diner",
+    "t": "card",
+    "at": "@1+0.3",
+    "x": 360,
+    "y": 150,
+    "w": 300,
+    "h": 110,
+    "text": "1993",
+    "size": 64,
+    "front": true
+   },
+   {
+    "st": "diner",
+    "t": "card",
+    "at": "@1+3.4",
+    "x": 680,
+    "y": 950,
+    "w": 300,
+    "h": 80,
+    "text": "Chris Malachowsky",
+    "size": 28,
+    "front": true,
+    "until": "@2+2"
+   },
+   {
+    "st": "diner",
+    "t": "card",
+    "at": "@1+3.4",
+    "x": 960,
+    "y": 950,
+    "w": 240,
+    "h": 80,
+    "text": "Jensen Huang",
+    "size": 28,
+    "front": true,
+    "until": "@2+2"
+   },
+   {
+    "st": "diner",
+    "t": "card",
+    "at": "@1+3.4",
+    "x": 1240,
+    "y": 950,
+    "w": 240,
+    "h": 80,
+    "text": "Curtis Priem",
+    "size": 28,
+    "front": true,
+    "until": "@2+2"
+   },
+   {
+    "st": "diner",
+    "t": "cup",
+    "at": "B",
+    "x": 760,
+    "y": 690,
+    "anim": "none",
+    "front": true
+   },
+   {
+    "st": "diner",
+    "t": "cup",
+    "at": "B",
+    "x": 1130,
+    "y": 690,
+    "anim": "none",
+    "front": true
+   },
+   {
+    "st": "diner",
+    "t": "hand",
+    "at": "@2",
+    "until": "@5>",
+    "x": 950,
+    "y": 380,
+    "rot": 160,
+    "anim": "none",
+    "front": true,
+    "mv": [
+     [
+      "@2",
+      0,
+      -700,
+      160
+     ],
+     [
+      "@2+0.6",
+      0,
+      0,
+      160
+     ],
+     [
+      "@2+1.2",
+      0,
+      -700,
+      160
+     ],
+     [
+      "@4",
+      0,
+      -700,
+      160
+     ],
+     [
+      "@4+0.6",
+      -200,
+      0,
+      160
+     ],
+     [
+      "@4+1.2",
+      -200,
+      -700,
+      160
+     ]
+    ]
+   },
+   {
+    "st": "diner",
+    "t": "rect",
+    "at": "@6-0.4",
+    "x": 1150,
+    "y": 700,
+    "w": 200,
+    "h": 130,
+    "fill": "#ffffff",
+    "front": true,
+    "mv": [
+     [
+      "@6-0.4",
+      0,
+      0
+     ],
+     [
+      "@6+0.6",
+      -190,
+      0
+     ]
+    ]
+   },
+   {
+    "st": "diner",
+    "t": "chip",
+    "at": "@6-0.3",
+    "x": 1150,
+    "y": 700,
+    "front": true,
+    "mv": [
+     [
+      "@6-0.4",
+      0,
+      0,
+      0,
+      0.5
+     ],
+     [
+      "@6+0.6",
+      -190,
+      0,
+      0,
+      0.5
+     ]
+    ]
+   },
+   {
+    "st": "bt",
+    "t": "chair",
+    "at": "B",
+    "anim": "none",
+    "x": 600,
+    "y": 780
+   },
+   {
+    "st": "bt",
+    "t": "chair",
+    "at": "B",
+    "anim": "none",
+    "x": 880,
+    "y": 780
+   },
+   {
+    "st": "bt",
+    "t": "card",
+    "at": "@7+2.6",
+    "x": 1180,
+    "y": 1010,
+    "w": 620,
+    "h": 100,
+    "text": "Harvey Jones",
+    "sub": "board member since 1993",
+    "size": 40,
+    "front": true
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "diner",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "trans": "whip",
+    "note": "three friends, 1993"
+   },
+   {
+    "at": "@1+3.2",
+    "st": "diner",
+    "on": [
+     700,
+     640
+    ],
+    "zoom": 1.4,
+    "pan": {
+     "on": [
+      1220,
+      640
+     ],
+     "zoom": 1.4
+    },
+    "note": "who is who"
+   },
+   {
+    "at": "@2",
+    "st": "diner",
+    "on": "chris",
+    "size": "medium",
+    "dx": 140,
+    "note": "the idea"
+   },
+   {
+    "at": "@3",
+    "st": "diner",
+    "on": "j",
+    "size": "medium",
+    "dx": 60,
+    "push": 0.05,
+    "note": "Jensen sees it"
+   },
+   {
+    "at": "@4",
+    "st": "diner",
+    "on": "chris",
+    "size": "close",
+    "dx": 80,
+    "note": "rich or broke"
+   },
+   {
+    "at": "@5",
+    "st": "diner",
+    "on": "j",
+    "size": "close",
+    "note": "the punchline"
+   },
+   {
+    "at": "@6",
+    "st": "diner",
+    "on": [
+     1000,
+     700
+    ],
+    "size": "insert",
+    "zoom": 2.4,
+    "note": "the napkin chip"
+   },
+   {
+    "at": "@7",
+    "st": "bt",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.06,
+    "note": "the board, for later"
+   },
+   {
+    "at": "@7+3.6",
+    "st": "bt",
+    "on": "harvey",
+    "size": "close",
+    "push": 0.08,
+    "note": "remember his face"
+   }
+  ]
+ },
+ {
+  "block": "B02.05",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "res",
+    "kind": "chalk"
+   },
+   {
+    "id": "sea",
+    "kind": "chalk"
+   },
+   {
+    "id": "talk",
+    "kind": "chalk"
+   },
+   {
+    "id": "xb",
+    "kind": "chalk"
+   }
+  ],
+  "cast": [
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "var": "1993",
+    "st": "talk",
+    "x": 960,
+    "y": 990,
+    "says": [
+     "@3"
+    ],
+    "expr": [
+     [
+      "B",
+      "sad"
+     ]
+    ],
+    "beats": [
+     [
+      "@3+0.3",
+      "shrug",
+      1.6
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "res",
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 0,
+    "y": 0,
+    "d": "M140 420 H1780",
+    "color": "#f4f1e8",
+    "size": 6
+   },
+   {
+    "st": "res",
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 160,
+    "y": 400,
+    "text": "0",
+    "font": "chalk",
+    "size": 60,
+    "color": "#f4f1e8",
+    "anchor": "start"
+   },
+   {
+    "st": "res",
+    "t": "line",
+    "at": "B+0.3",
+    "anim": "draw",
+    "dur": 4.5,
+    "color": "#e63946",
+    "pts": [
+     [
+      220,
+      470
+     ],
+     [
+      500,
+      640
+     ],
+     [
+      780,
+      700
+     ],
+     [
+      1060,
+      690
+     ],
+     [
+      1340,
+      560
+     ],
+     [
+      1560,
+      440
+     ],
+     [
+      1720,
+      300
+     ]
+    ]
+   },
+   {
+    "st": "res",
+    "t": "text",
+    "at": "B+0.8",
+    "x": 500,
+    "y": 760,
+    "text": "-",
+    "font": "chalk",
+    "size": 120,
+    "color": "#ff8a8a"
+   },
+   {
+    "st": "res",
+    "t": "text",
+    "at": "B+1.6",
+    "x": 780,
+    "y": 820,
+    "text": "-",
+    "font": "chalk",
+    "size": 120,
+    "color": "#ff8a8a"
+   },
+   {
+    "st": "res",
+    "t": "text",
+    "at": "B+2.4",
+    "x": 1060,
+    "y": 810,
+    "text": "-",
+    "font": "chalk",
+    "size": 120,
+    "color": "#ff8a8a"
+   },
+   {
+    "st": "res",
+    "t": "text",
+    "at": "B+3.4",
+    "x": 1560,
+    "y": 560,
+    "text": "late 1997",
+    "font": "chalk",
+    "size": 70
+   },
+   {
+    "st": "sea",
+    "t": "boat",
+    "at": "B",
+    "anim": "none",
+    "x": 900,
+    "y": 640,
+    "mv": [
+     [
+      "@2",
+      0,
+      0,
+      -8
+     ],
+     [
+      "@2+1",
+      0,
+      -20,
+      10
+     ],
+     [
+      "@2+2",
+      0,
+      30,
+      -18
+     ],
+     [
+      "@2+3",
+      20,
+      60,
+      -24
+     ],
+     [
+      "@2+4.4",
+      0,
+      10,
+      0
+     ],
+     [
+      "@2>",
+      0,
+      0,
+      -4
+     ]
+    ]
+   },
+   {
+    "st": "sea",
+    "t": "wave",
+    "at": "B",
+    "anim": "none",
+    "x": 900,
+    "y": 720
+   },
+   {
+    "st": "sea",
+    "t": "wave",
+    "at": "@2+1.5",
+    "x": 1250,
+    "y": 560,
+    "mv": [
+     [
+      "@2+1.5",
+      0,
+      0,
+      0,
+      1.4
+     ]
+    ]
+   },
+   {
+    "st": "sea",
+    "t": "text",
+    "at": "@2+1.5",
+    "x": 1400,
+    "y": 420,
+    "text": "Sega deal",
+    "font": "chalk",
+    "size": 70
+   },
+   {
+    "st": "sea",
+    "t": "hand",
+    "at": "@2+4.2",
+    "x": 920,
+    "y": 330,
+    "rot": 175,
+    "mv": [
+     [
+      "@2+4.2",
+      0,
+      -300,
+      175
+     ],
+     [
+      "@2+5",
+      0,
+      0,
+      175
+     ]
+    ]
+   },
+   {
+    "st": "talk",
+    "t": "text",
+    "at": "@4",
+    "anim": "write",
+    "x": 960,
+    "y": 300,
+    "text": "LESSON 1: don't die",
+    "font": "chalk",
+    "size": 110
+   },
+   {
+    "st": "xb",
+    "t": "rect",
+    "at": "@5+0.4",
+    "x": 620,
+    "y": 560,
+    "w": 420,
+    "h": 300,
+    "fill": "none"
+   },
+   {
+    "st": "xb",
+    "t": "text",
+    "at": "@5+0.4",
+    "x": 620,
+    "y": 580,
+    "text": "X",
+    "font": "chalk",
+    "size": 200
+   },
+   {
+    "st": "xb",
+    "t": "card",
+    "at": "@5+1.4",
+    "x": 1260,
+    "y": 460,
+    "w": 620,
+    "h": 150,
+    "text": "Microsoft",
+    "sub": "$200M advance · Xbox",
+    "size": 60
+   },
+   {
+    "st": "xb",
+    "t": "text",
+    "at": "@5+0.2",
+    "x": 960,
+    "y": 170,
+    "text": "2000",
+    "font": "chalk",
+    "size": 90
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "res",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "losses every year"
+   },
+   {
+    "at": "@2",
+    "st": "sea",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.08,
+    "note": "the storm"
+   },
+   {
+    "at": "@2+4.0",
+    "st": "sea",
+    "on": [
+     920,
+     520
+    ],
+    "zoom": 1.6,
+    "note": "a hand from the cloud"
+   },
+   {
+    "at": "@3",
+    "st": "talk",
+    "on": "j",
+    "size": "medium",
+    "push": 0.05,
+    "note": "owning the mistake"
+   },
+   {
+    "at": "@4",
+    "st": "talk",
+    "on": [
+     960,
+     430
+    ],
+    "zoom": 1.5,
+    "note": "lesson one"
+   },
+   {
+    "at": "@5",
+    "st": "xb",
+    "on": [
+     960,
+     500
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "the Xbox lifeline"
+   },
+   {
+    "at": "@5+3.4",
+    "st": "xb",
+    "on": [
+     1260,
+     470
+    ],
+    "size": "insert",
+    "zoom": 2.4,
+    "note": "the figure"
+   }
+  ]
+ },
+ {
+  "block": "B02.06",
+  "tempo": "normal",
+  "st": [
+   {
+    "id": "blk",
+    "kind": "black"
+   },
+   {
+    "id": "kit",
+    "kind": "room",
+    "deco": [
+     "fridge"
+    ],
+    "wall": "#fff1d6",
+    "floor": "#e2c9a0"
+   },
+   {
+    "id": "sock",
+    "kind": "white"
+   },
+   {
+    "id": "talk",
+    "kind": "chalk"
+   },
+   {
+    "id": "bill",
+    "kind": "white"
+   },
+   {
+    "id": "fy",
+    "kind": "chart"
+   }
+  ],
+  "cast": [
+   {
+    "id": "chef",
+    "char": "jensen-huang",
+    "st": "kit",
+    "x": 560,
+    "y": 920,
+    "prop": "paper",
+    "expr": [
+     [
+      "B",
+      "happy"
+     ]
+    ],
+    "beats": [
+     [
+      "@3+0.2",
+      "present",
+      1.6
+     ]
+    ]
+   },
+   {
+    "id": "dev",
+    "char": "extra",
+    "seed": 61,
+    "st": "sock",
+    "x": 520,
+    "y": 920,
+    "rest": "hold",
+    "expr": [
+     [
+      "B",
+      "neutral"
+     ],
+     [
+      "@5+2",
+      "worried"
+     ]
+    ],
+    "fx": [
+     [
+      "@5+2.4",
+      "sweat",
+      1.6
+     ]
+    ]
+   },
+   {
+    "id": "j",
+    "char": "jensen-huang",
+    "st": "talk",
+    "x": 960,
+    "y": 990,
+    "says": [
+     "@6"
+    ],
+    "expr": [
+     [
+      "B",
+      "smug"
+     ]
+    ],
+    "beats": [
+     [
+      "@6+0.2",
+      "shrug",
+      1.6
+     ]
+    ]
+   }
+  ],
+  "el": [
+   {
+    "st": "blk",
+    "t": "text",
+    "at": "B+0.2",
+    "anim": "write",
+    "dur": 2.4,
+    "x": 960,
+    "y": 520,
+    "text": "How does Nvidia\nactually make its money?",
+    "font": "hand",
+    "size": 100,
+    "color": "#ffffff"
+   },
+   {
+    "st": "kit",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 1300,
+    "y": 520,
+    "w": 520,
+    "h": 340,
+    "fill": "#3a3f58"
+   },
+   {
+    "st": "kit",
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 1300,
+    "y": 320,
+    "text": "TSMC · Samsung",
+    "size": 54
+   },
+   {
+    "st": "kit",
+    "t": "card",
+    "at": "@2+0.6",
+    "x": 760,
+    "y": 560,
+    "w": 240,
+    "h": 140,
+    "text": "chip",
+    "sub": "recipe",
+    "size": 52,
+    "mv": [
+     [
+      "@3",
+      0,
+      0
+     ],
+     [
+      "@3+1.2",
+      500,
+      -20
+     ]
+    ]
+   },
+   {
+    "st": "kit",
+    "t": "chip",
+    "at": "@3+2.2",
+    "x": 1300,
+    "y": 560
+   },
+   {
+    "st": "kit",
+    "t": "text",
+    "at": "@2+0.3",
+    "x": 560,
+    "y": 160,
+    "text": "NVIDIA designs",
+    "size": 54
+   },
+   {
+    "st": "sock",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 1300,
+    "y": 520,
+    "w": 200,
+    "h": 200,
+    "fill": "#76b900"
+   },
+   {
+    "st": "sock",
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 1300,
+    "y": 380,
+    "text": "NVIDIA",
+    "size": 44
+   },
+   {
+    "st": "sock",
+    "t": "rect",
+    "at": "B",
+    "anim": "none",
+    "x": 1650,
+    "y": 520,
+    "w": 200,
+    "h": 200,
+    "fill": "#bbbbbb"
+   },
+   {
+    "st": "sock",
+    "t": "text",
+    "at": "B",
+    "anim": "none",
+    "x": 1650,
+    "y": 380,
+    "text": "other",
+    "size": 44
+   },
+   {
+    "st": "sock",
+    "t": "path",
+    "at": "B",
+    "anim": "none",
+    "x": 0,
+    "y": 0,
+    "d": "M620 640 Q900 760 1190 520",
+    "size": 16,
+    "color": "#222",
+    "mv": [
+     [
+      "@5+1.2",
+      0,
+      0
+     ],
+     [
+      "@5+2.2",
+      330,
+      0
+     ],
+     [
+      "@5+3.6",
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "st": "sock",
+    "t": "card",
+    "at": "@4+2.6",
+    "x": 900,
+    "y": 820,
+    "w": 240,
+    "h": 90,
+    "text": "CUDA",
+    "size": 54
+   },
+   {
+    "st": "sock",
+    "t": "card",
+    "at": "@4+5.0",
+    "x": 960,
+    "y": 160,
+    "w": 700,
+    "h": 120,
+    "text": "7.5 million developers",
+    "size": 56,
+    "fill": "#fff3b0"
+   },
+   {
+    "st": "bill",
+    "t": "bill",
+    "at": "@7",
+    "x": 960,
+    "y": 540,
+    "mv": [
+     [
+      "@7",
+      0,
+      0,
+      0,
+      1.6
+     ]
+    ]
+   },
+   {
+    "st": "bill",
+    "t": "path",
+    "at": "@7+2.2",
+    "anim": "draw",
+    "dur": 0.8,
+    "x": 0,
+    "y": 0,
+    "d": "M1450 300 V780",
+    "color": "#e63946",
+    "size": 10,
+    "dash": true
+   },
+   {
+    "st": "bill",
+    "t": "card",
+    "at": "@7+3.4",
+    "x": 760,
+    "y": 900,
+    "w": 700,
+    "h": 120,
+    "text": "74.8% gross margin",
+    "sub": "last quarter",
+    "size": 52
+   },
+   {
+    "st": "fy",
+    "t": "rect",
+    "at": "@8+0.6",
+    "anim": "slide",
+    "x": 700,
+    "y": 600,
+    "w": 300,
+    "h": 680,
+    "fill": "#3a86ff"
+   },
+   {
+    "st": "fy",
+    "t": "rect",
+    "at": "@8+3.2",
+    "anim": "slide",
+    "x": 1260,
+    "y": 750,
+    "w": 300,
+    "h": 380,
+    "fill": "#76b900"
+   },
+   {
+    "st": "fy",
+    "t": "card",
+    "at": "@8+1.2",
+    "x": 700,
+    "y": 200,
+    "w": 460,
+    "h": 130,
+    "text": "$215.9B",
+    "sub": "revenue · fiscal 2026",
+    "size": 60
+   },
+   {
+    "st": "fy",
+    "t": "card",
+    "at": "@8+3.8",
+    "x": 1260,
+    "y": 480,
+    "w": 460,
+    "h": 130,
+    "text": "$120.1B",
+    "sub": "profit · fiscal 2026",
+    "size": 60
+   },
+   {
+    "st": "fy",
+    "t": "text",
+    "at": "@9",
+    "x": 1260,
+    "y": 360,
+    "text": "PROFIT.",
+    "size": 90,
+    "color": "#b8f28c"
+   }
+  ],
+  "shots": [
+   {
+    "at": "B",
+    "st": "blk",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.04,
+    "note": "the black screen"
+   },
+   {
+    "at": "@2",
+    "st": "kit",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "designs, not makes"
+   },
+   {
+    "at": "@3",
+    "st": "kit",
+    "on": [
+     1000,
+     560
+    ],
+    "zoom": 1.35,
+    "pan": {
+     "on": [
+      1250,
+      560
+     ],
+     "zoom": 1.35
+    },
+    "note": "the recipe passes"
+   },
+   {
+    "at": "@4",
+    "st": "sock",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "the real fortress"
+   },
+   {
+    "at": "@4+4.8",
+    "st": "sock",
+    "on": [
+     960,
+     80
+    ],
+    "size": "insert",
+    "zoom": 2.2,
+    "note": "the figure"
+   },
+   {
+    "at": "@5",
+    "st": "sock",
+    "on": [
+     1100,
+     520
+    ],
+    "zoom": 1.25,
+    "note": "it doesn't fit"
+   },
+   {
+    "at": "@6",
+    "st": "talk",
+    "on": "j",
+    "size": "medium",
+    "push": 0.06,
+    "note": "married to Nvidia"
+   },
+   {
+    "at": "@7",
+    "st": "bill",
+    "on": [
+     960,
+     560
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "out of 100 dollars"
+   },
+   {
+    "at": "@7+3.2",
+    "st": "bill",
+    "on": [
+     800,
+     820
+    ],
+    "size": "insert",
+    "zoom": 2.2,
+    "note": "the margin"
+   },
+   {
+    "at": "@8",
+    "st": "fy",
+    "on": [
+     960,
+     540
+    ],
+    "zoom": 1.0,
+    "push": 0.05,
+    "note": "revenue, then profit"
+   },
+   {
+    "at": "@8+4.4",
+    "st": "fy",
+    "on": [
+     1300,
+     505
+    ],
+    "size": "insert",
+    "zoom": 2.3,
+    "note": "the profit figure"
+   },
+   {
+    "at": "@9",
+    "st": "fy",
+    "on": [
+     1345,
+     550
+    ],
+    "zoom": 1.9,
+    "note": "profit, not sales"
+   }
+  ]
+ }
 ]

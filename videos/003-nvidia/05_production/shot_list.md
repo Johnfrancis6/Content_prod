@@ -30,7 +30,7 @@
 | 024 | 1:04.5 | 3.4 | B01.03 | insert | hold | cut | the hand misses |
 | 025 | 1:08.0 | 2.8 | B01.03 | - | pan | cut | pull back, rewind |
 | 026 | 1:10.8 | 2.8 | B02.01 | - | push 0.05 | whip | meet the man |
-| 027 | 1:13.6 | 3.3 | B02.01 | medium | push 0.05 | cut | arms wide, the show |
+| 027 | 1:13.6 | 3.3 | B02.01 | - | push 0.08 | cut | arms wide, the show |
 | 028 | 1:17.0 | 4.7 | B02.01 | - | push 0.05 | cut | quick version |
 | 029 | 1:21.7 | 6.3 | B02.02 | - | push 0.06 | cut | far from home |
 | 030 | 1:28.0 | 5.1 | B02.02 | wide | push 0.08 | cut | the mop job |
@@ -66,7 +66,7 @@
 | 060 | 3:25.9 | 3.3 | B02.06 | insert | hold | cut | the margin |
 | 061 | 3:29.2 | 4.4 | B02.06 | - | push 0.05 | cut | revenue, then profit |
 | 062 | 3:33.6 | 4.8 | B02.06 | insert | hold | cut | the profit figure |
-| 063 | 3:38.4 | 3.1 | B02.06 | - | push 0.10 | cut | profit, not sales |
+| 063 | 3:38.4 | 3.1 | B02.06 | - | hold | cut | profit, not sales |
 | 064 | 3:41.5 | 2.8 | B03.01 | - | push 0.04 | cut | three worlds |
 | 065 | 3:44.4 | 4.7 | B03.01 | - | push 0.05 | cut | the gamer |
 | 066 | 3:49.1 | 4.4 | B03.01 | - | push 0.05 | cut | the AI racks |

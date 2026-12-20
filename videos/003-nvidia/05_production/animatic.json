@@ -1515,12 +1515,12 @@
     {
      "t": "text",
      "at": 73.421,
-     "x": 1660,
-     "y": 330,
+     "x": 1600,
+     "y": 320,
      "text": "also always",
      "font": "chalk",
      "size": 64,
-     "anchor": "start"
+     "anchor": "middle"
     }
    ]
   },
@@ -1977,11 +1977,11 @@
      "t": "card",
      "at": 109.722,
      "x": 680,
-     "y": 990,
-     "w": 360,
+     "y": 950,
+     "w": 300,
      "h": 80,
      "text": "Chris Malachowsky",
-     "size": 32,
+     "size": 28,
      "front": true,
      "until": 115.765
     },
@@ -1990,11 +1990,11 @@
      "t": "card",
      "at": 109.722,
      "x": 960,
-     "y": 1060,
-     "w": 300,
+     "y": 950,
+     "w": 240,
      "h": 80,
      "text": "Jensen Huang",
-     "size": 32,
+     "size": 28,
      "front": true,
      "until": 115.765
     },
@@ -2003,11 +2003,11 @@
      "t": "card",
      "at": 109.722,
      "x": 1240,
-     "y": 990,
-     "w": 300,
+     "y": 950,
+     "w": 240,
      "h": 80,
      "text": "Curtis Priem",
-     "size": 32,
+     "size": 28,
      "front": true,
      "until": 115.765
     },
@@ -2603,7 +2603,7 @@
      "dur": 2.4,
      "x": 960,
      "y": 520,
-     "text": "But how does Nvidia\nactually make money?",
+     "text": "How does Nvidia\nactually make its money?",
      "font": "hand",
      "size": 100,
      "color": "#ffffff"
@@ -8686,14 +8686,14 @@
    "block": "B02.01",
    "from": 73.621,
    "cam": {
-    "x": 1140,
-    "y": 660,
-    "zoom": 1.6
+    "x": 1010,
+    "y": 580,
+    "zoom": 1.15
    },
-   "size": "medium",
+   "size": "",
    "note": "arms wide, the show",
    "tempo": "normal",
-   "push": 0.05,
+   "push": 0.08,
    "id": "027",
    "to": 76.958
   },
@@ -8805,7 +8805,7 @@
    "from": 103.52,
    "cam": {
     "x": 1280,
-    "y": 520,
+    "y": 560,
     "zoom": 2.4
    },
    "size": "insert",
@@ -9014,7 +9014,7 @@
    "from": 157.332,
    "cam": {
     "x": 6160,
-    "y": 320,
+    "y": 430,
     "zoom": 1.5
    },
    "size": "",
@@ -9121,7 +9121,7 @@
    "from": 187.671,
    "cam": {
     "x": 6160,
-    "y": 200,
+    "y": 80,
     "zoom": 2.2
    },
    "size": "insert",
@@ -9134,9 +9134,9 @@
    "block": "B02.06",
    "from": 192.613,
    "cam": {
-    "x": 6350,
-    "y": 560,
-    "zoom": 1.3
+    "x": 6300,
+    "y": 520,
+    "zoom": 1.25
    },
    "size": "",
    "note": "it doesn't fit",
@@ -9207,8 +9207,8 @@
    "block": "B02.06",
    "from": 213.641,
    "cam": {
-    "x": 14260,
-    "y": 480,
+    "x": 14300,
+    "y": 505,
     "zoom": 2.3
    },
    "size": "insert",
@@ -9221,14 +9221,13 @@
    "block": "B02.06",
    "from": 218.441,
    "cam": {
-    "x": 14260,
-    "y": 500,
-    "zoom": 1.5
+    "x": 14345,
+    "y": 550,
+    "zoom": 1.9
    },
    "size": "",
    "note": "profit, not sales",
    "tempo": "normal",
-   "push": 0.1,
    "id": "063",
    "to": 221.536
   },
