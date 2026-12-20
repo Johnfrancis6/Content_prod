@@ -1,6 +1,6 @@
 {
  "video": "004-buffett",
- "stage": "block_C_ready",
+ "stage": "block_C_voice_pending",
  "locks": {
   "facts": 3,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": null,
+ "waiting_for": "franco: V-INTER voice files (channel/v_inter/) + length target (13-14 min proposed)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
-  "major": 0,
+  "major": 1,
   "minor": 0
  },
- "updated": "2026-12-20T02:30:00Z"
+ "updated": "2026-12-20T03:30:00Z"
 }

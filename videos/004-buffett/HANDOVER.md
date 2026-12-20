@@ -1,21 +1,25 @@
-# 004-buffett — handover (end of block B, 2026-12-20)
+# 004-buffett — handover (block C session 1 done, 2026-12-20)
 
-## Done (block B, session B 1)
-- ◆ V2 approved 2026-12-20 (`validations.json`, N0013; score/sentence/minutes not given). `02_story/synopsis_fr.md` (13 parts A–M + ending, 15–17 min).
-- **D-99**: characters mime, never speak; two voices only: NARRATOR + **V-INTER**, one shared off-screen voice for every character's words (N0014). Cast: `03_cast/cast.json` (CH00 narrator, CH07 V-INTER, CH01 Buffett, CH02 Stanton, silent others).
-- **Buffett drawn and locked** (N0015): `warren-buffett`, `seabury-stanton` in `characters.json`, base **1.2** (hair `sidepart`, glasses `thick`, prop `soda`, `build.belly`, light-brow outline); `check_sheets.py` all ok; sheets Drive `channel/characters/v4/`. Variants 1964/1985/child defined, **not rendered yet**.
-- **D-100**: agent wrote the scenes → `02_story/scenes_fr.md`, **approved by Franco** (latest note in `notes.json`): 42 phases A1…Z4, each tagged 2D / 3D / DÉCOR, facts cited, calm and a little playful, characters act (never talk to camera). Each phase = its own composition, rendered and checked alone, then assembled.
-- **11 hand-drawn backgrounds** (channel style v2, Gemini by Franco): Drive `videos/004-buffett/05_production/images/painted/` (cropped 1920×1080; originals in `raw/`; B1 v1 rejected in `_rejected/`), `media.json`, `channel/licences.json` LIC-GEM-0003. Phase → file map: `05_production/prompts/gemini_004_fr.md`. Characters stay unchanged (Franco: no hand-drawn filter on them).
-- 3D toon tested 2026-12-20: `@remotion/three@4.0.548` + `three@0.170.0` + `@react-three/fiber@9.1.2` render only with `--gl=swangle`; installed `--no-save` only → add to `system/remotion/package.json` in C. 3D objects get thick outlines + flat colours (channel style).
-- Licence schema: decision ids may have 3 digits.
+## Done (C 1)
+- **Script v2** `02_story/script.md` → `script.json` v8 (`wd-validate convert` OK): 14 parts, 48 blocks = the 42 approved phases (D-100), 1,758 words, 103 lines; ≈ **796 s (13 min 16 s)** = speech at 160 wpm + 0.5 s gaps + 85.5 s of action silences. Treatment per block in its first `> show:` (STICKER / TOON / DECOR + bg file). D-99: NARRATOR + CH07 (V-INTER) only; each CH07 line has a `> beat` naming who mimes.
+- **Hook**: central question at ≈ 26 s, title promise at ≈ 35 s (E11). Single running phrase: "never lose the basket"; every loss = a rotten apple (device opened in B06.04).
+- **Fact-check C1** (subagent, `02_story/factcheck_C1.md`): 0 blocking, 2 major, 10 minor, all applied. **Braintrust C1** (`02_story/braintrust_C1.md`): 8 major, 7 minor, 14 applied (one partly: Stanton stays on V-INTER per D-99, with a narrator cue), 1 open (length). Notes N0020–N0046 in `notes.json`.
+- **facts.json v3**: F029–F035 added from SRC13 / SRC11 / SRC10 / SRC04 (confirmed by the fact-check); F028 day contested (voice says "That September"); F010 wording ("about twice the value: some $200 billion more"). E3 quote settled: "the dumbest stock" only.
+- `02_story/script_changes_fr.md` (for Franco), `04_audio/voix_V-INTER_brief_fr.md` (V-INTER brief, French: recommended older man, light Southern US accent; option: woman, General American; 4 tone clips + sample to `channel/v_inter/`).
+- Sources copy used: Drive `videos/004-buffett/sources/` (rclone).
+- `wd-validate video`: OK; non-blocking v2 indicators still fail: S2 (dialogue 10 %, expected under D-99), S4 (longest stretch without relaunch 164 s), S5 (one sentence with two figures: Irish banks, kept), S7 (Franco's hook OK, asked at V3).
 
-## Next step: block C (docs/v3/blocks/C.md, with D-99/D-100)
-1. Script in English from `scenes_fr.md` (narrator lines + V-INTER lines), hook delivers the title in 30 s; fact-check of the text (subagent); Braintrust once. Check E3 quote "The dumbest stock I ever bought" (facts.json has only "dumbest stock") — keep or reword.
-2. Voices: Franco generates NARRATOR (existing) and the new V-INTER voice (brief to write in `04_audio/`, in French).
-3. Animatic: one composition per phase (2D sticker / 3D toon / DÉCOR with parallax), rendered alone, then assembled with the voice.
+## Open for Franco (asked 2026-12-20)
+1. **Length target**: accept 13–14 min (recommended, D-94) or add one documented win scene (e.g. Coca-Cola 1988) in C 2 with a quick check (N0036, open, major).
+2. **V-INTER voice**: pick old man / Southern (recommended) or woman / GA; drop `VINTER_calm|irony|reveal|tension.mp3` + `VINTER_sample.mp3` in Drive `channel/v_inter/`, with voice name + tool (licence).
+3. 1985 set: transcript says the interview was in Buffett's office; studio kept as staging unless he wants a new "office 1984" background.
+4. V2 score/sentence/minutes (optional, still missing).
 
-## Open for Franco
-- V2 score 1–5, sentence, minutes (optional).
+## Next step: C 2 (voice), when Franco's files are there
+- Check narrator tone clips (`channel/narrator/narrator.json`) and V-INTER clips; blind A/B of the two voices on one sentence.
+- Generate every line from the clip of its tone (not one clip for all); Whisper check E6; `04_audio/lines.json`, Drive + `media.json`; licence entries.
+- If Franco picks "add a win scene": research + facts + quick check, script v3, convert, then voice.
+- C 3–4 (animatic): add `@remotion/three@4.0.548`, `three@0.170.0`, `@react-three/fiber@9.1.2` to `system/remotion/package.json` (render needs `--gl=swangle`); one composition per block; Buffett variants 1964/1985/child to render; actions for static phases (B12.01 etc., N0046 · static phases).
 
 ## Next session's prompt
-"Tu es la session 004-buffett · C 1 de Whose Dime (v3.1). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Démarre comme docs/v3/sessions.md ; lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/C.md, docs/v3/channel/animation.md, puis videos/004-buffett/HANDOVER.md. Les scènes sont écrites par l'agent et validées par Franco (D-100, 02_story/scenes_fr.md) : elles remplacent les scènes de Franco comme entrée du bloc C. Applique D-99 (personnages muets ; narrateur + voix commune V-INTER) et D-100 (une animation par phase : 2D, 3D toon, décor dessiné). Fais la session 1 du bloc C : script anglais + fact-check du texte + Braintrust, puis le brief de la voix V-INTER pour Franco. Ne touche pas à videos/003-nvidia/. Reste dans le tour pendant les tâches longues. Committe et pousse sur claude/zealous-hopper-deag6z (git pull --rebase avant). Parle à Franco en français."
+"Tu es la session 004-buffett · C 2 de Whose Dime (v3.1). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Démarre comme docs/v3/sessions.md ; lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/C.md, docs/v3/channel/sound.md, puis videos/004-buffett/HANDOVER.md. Vérifie que Franco a tranché la durée et déposé la voix V-INTER (Drive channel/v_inter/) ; sinon, demande-les-lui et arrête-toi. Fais la session 2 du bloc C : les voix (narrateur + V-INTER, D-99), chaque réplique depuis l'extrait de son ton, contrôle Whisper E6, lines.json, Drive + media.json, licences. Ne touche pas à videos/003-nvidia/. Reste dans le tour pendant les tâches longues. Committe et pousse sur claude/zealous-hopper-deag6z (git pull --rebase avant). Parle à Franco en français."
