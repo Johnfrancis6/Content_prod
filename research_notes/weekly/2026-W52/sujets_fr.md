@@ -62,7 +62,7 @@ Les faits viennent du web au 20/12/2026 et seront vérifiés en bloc A. Score : 
 
 ---
 
-## Ordre proposé (v3)
+## Ordre validé par Franco (v3, 20/12)
 1. Character.AI (lun 21) : fixé par toi en tête
 2. OpenAI (mar 22) : fixé par toi en 2e
 3. Perplexity (mer 23) : voie légère

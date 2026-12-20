@@ -76,7 +76,7 @@ Hook / re-hook patterns (unchanged): H1 paradox + number · H2 cold open on the 
 **Copy checklist:** [x] sources above · [x] taken: Japan-vs-TSMC subject, "can't catch up" formula, factory + flags thumbnail · [x] changes: true outcome (behind, not terrifying), our facts, generated image, our voice · [x] no file/script/branding of theirs · [x] title not identical.
 **Overlap:** ASML (idea 4) also says "can't copy". Keep both formulas but space them (days 4 and 6) or switch ASML's pick to backup (2) "Why the World Can't Copy ASML" — Franco's call.
 
-## Priority order — **v3 (tech only)**, Franco validated 2026-12-20: subjects + OpenAI second; three non-tech replaced
+## Priority order — **v3 (tech only), validated by Franco 2026-12-20** (« Valider la version 3 »)
 | Day | Idea | Track | Pair views (score) |
 |---|---|---|---|
 | 1 · Mon 21 Dec | Character.AI | light | 835k (×46) + 588k (×9.6) |
