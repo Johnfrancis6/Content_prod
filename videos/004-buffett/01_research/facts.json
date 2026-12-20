@@ -369,7 +369,7 @@
    "locator": "Motley Fool on the CNBC interview",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "say 'about twice the value — some $200 billion more'; the $200 billion is the press's arithmetic on his 'twice' estimate (fact-check C1)",
    "calc": null,
    "counter_check": "corrected"
   },
@@ -648,7 +648,7 @@
   {
    "id": "F028",
    "type": "fact",
-   "claim": "During the Salomon scandal Buffett was interim chairman of Salomon Brothers; he testified before a House Commerce subcommittee on 5 September 1991.",
+   "claim": "During the Salomon scandal Buffett was interim chairman of Salomon Brothers; he testified before a House Commerce subcommittee in September 1991 (4 or 5 September: sources differ, fact-check C1).",
    "value": null,
    "unit": null,
    "as_of": "1991-09-05",
@@ -724,6 +724,54 @@
    "quote": "A cigar butt found on the street that has only one puff left in it may not offer much of a smoke, but the \"bargain purchase\" will make that puff all profit.",
    "source": "SRC11",
    "locator": "1989 letter, 'Mistakes of the First Twenty-five Years'"
+  },
+  {
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null,
+   "id": "F033",
+   "claim": "1985 letter: though 1979 was moderately profitable, the textile business 'thereafter consumed major amounts of cash'; by mid-1985 this was almost sure to continue.",
+   "as_of": "1986-03",
+   "quote": "Though 1979 was moderately profitable, the business thereafter consumed major amounts of cash.",
+   "source": "SRC10",
+   "locator": "1985 letter, textile closure section"
+  },
+  {
+   "type": "fact",
+   "value": 7.5,
+   "unit": "USD per share",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null,
+   "id": "F034",
+   "claim": "Buffett bought BPL's first Berkshire shares in December 1962 at $7.50, a wide discount from per-share working capital of $10.25 and book value of $20.20: 'like picking up a discarded cigar butt'.",
+   "as_of": "1962-12",
+   "quote": "I purchased BPL’s first shares of Berkshire in December 1962",
+   "source": "SRC04",
+   "locator": "2014 letter, Berkshire's history section"
+  },
+  {
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null,
+   "id": "F035",
+   "claim": "In the 1985 programme the host said Buffett 'very characteristically made his investment style seem so perfectly simple'.",
+   "as_of": "1985",
+   "quote": "he very characteristically made his investment style seem so perfectly simple",
+   "source": "SRC13",
+   "locator": "transcript, Goodman's introduction"
   }
  ],
  "colour": [],
@@ -915,6 +963,26 @@
   {
    "fact": "F032",
    "why": "added in block C 1 (overview rule 2a), quick check by the C 1 fact-check"
+  },
+  {
+   "fact": "F033",
+   "why": "added in block C 1 after fact-check C1"
+  },
+  {
+   "fact": "F034",
+   "why": "added in block C 1 after fact-check C1"
+  },
+  {
+   "fact": "F035",
+   "why": "added in block C 1 after fact-check C1"
+  },
+  {
+   "fact": "F028",
+   "why": "day contested (fact-check C1 note 1)"
+  },
+  {
+   "fact": "F010",
+   "why": "wording (fact-check C1 note 3)"
   }
  ]
 }

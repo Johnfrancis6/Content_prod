@@ -1,6 +1,6 @@
 {
  "video": "004-buffett",
- "version": 4,
+ "version": 8,
  "locked": false,
  "sections": [
   {
@@ -136,13 +136,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And yet the man behind it lost money. A lot of it. A textile mill, a shoe company, an oil bet, four airlines. Billions, by his own count.",
+       "text": "And yet the man behind it lost money. Billions, by his own count.",
        "facts": [
         "F015",
         "F020"
        ],
        "keywords": [],
-       "words": 28
+       "words": 13
       }
      ]
     },
@@ -175,19 +175,19 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "And he still became the greatest investor of his time.",
+       "text": "And he still became, for many, the greatest investor of his time.",
        "facts": [
         "F023"
        ],
        "keywords": [],
-       "words": 10
+       "words": 12
       },
       {
        "id": "L01.04.02",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "So how does the man of Rule Number One lose that much, and still win?",
        "facts": [],
        "keywords": [],
@@ -199,10 +199,10 @@
        "tone": "hook",
        "thought": false,
        "relaunch": false,
-       "text": "Because the one rule that made him rich isn't the one on the mug. It's the other half of the sentence. The half nobody kept.",
+       "text": "Because the rule that made him rich isn't the one on the mug. It's the other half of his answer. The half nobody kept.",
        "facts": [],
        "keywords": [],
-       "words": 25
+       "words": 24
       }
      ]
     }
@@ -257,13 +257,13 @@
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
-       "relaunch": false,
-       "text": "Why now? Because that year, this quiet man from Omaha is the key figure in the takeover of ABC by Capital Cities. He'll be the largest shareholder of the new company.",
+       "relaunch": true,
+       "text": "By the time it airs, this quiet man from Omaha has just become the key figure in the takeover of ABC by Capital Cities.",
        "facts": [
         "F029"
        ],
        "keywords": [],
-       "words": 31
+       "words": 24
       }
      ]
     },
@@ -306,28 +306,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The host has known him for years. He reminds viewers that Buffett learned his trade from Ben Graham, the original dean of security analysis.",
-       "facts": [
-        "F030"
-       ],
-       "keywords": [],
-       "words": 24
-      },
-      {
-       "id": "L02.02.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "He tells them that ten thousand dollars put into Berkshire in 1965 would now be worth one million.",
+       "text": "The host tells viewers that ten thousand dollars put into Berkshire in 1965 would now be worth one million.",
        "facts": [
         "F007"
        ],
        "keywords": [],
-       "words": 18
+       "words": 19
       },
       {
-       "id": "L02.02.03",
+       "id": "L02.02.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -340,13 +327,15 @@
        "words": 14
       },
       {
-       "id": "L02.02.04",
+       "id": "L02.02.03",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
        "text": "Then he says Buffett makes investing \"seem so perfectly simple\". Let's see.",
-       "facts": [],
+       "facts": [
+        "F035"
+       ],
        "keywords": [],
        "words": 12
       }
@@ -367,7 +356,7 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "(STICKER) Buffett raises one finger",
+       "text": "(STICKER) Buffett raises one finger; the host leans in",
        "facts": []
       },
       {
@@ -403,7 +392,7 @@
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "Hold it there. He hasn't finished. And what he says next is the part that never made it onto the mug.",
        "facts": [],
        "keywords": [],
@@ -556,12 +545,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Twenty years later, Buffett is a young investor buying shares of an old textile company. Red brick, tall chimneys. Its name: Berkshire Hathaway.",
+       "text": "December 1962. Buffett is a young investor, buying shares of an old textile company. Red brick, tall chimneys. Its name: Berkshire Hathaway.",
        "facts": [
-        "F008"
+        "F034"
        ],
        "keywords": [],
-       "words": 23
+       "words": 22
       },
       {
        "id": "L04.01.02",
@@ -569,12 +558,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "He knows textiles are an unpromising business. He buys anyway, because the price looks cheap.",
+       "text": "He pays seven dollars fifty a share. The company's own books say each share is worth twenty dollars twenty. Far below what it's worth. He knows textiles are an unpromising business. He buys anyway, because the price looks cheap.",
        "facts": [
+        "F034",
         "F031"
        ],
        "keywords": [],
-       "words": 15
+       "words": 39
       }
      ]
     },
@@ -625,12 +615,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In 1964, the boss, Seabury Stanton, asks at what price he'd sell his shares back. Buffett says eleven dollars and fifty cents.",
+       "text": "In 1964, the boss, Seabury Stanton, asks at what price Buffett would sell his shares back. Buffett says eleven dollars and fifty cents. Stanton's answer:",
        "facts": [
         "F008"
        ],
        "keywords": [],
-       "words": 22
+       "words": 25
       },
       {
        "id": "L04.02.02",
@@ -692,7 +682,7 @@
       {
        "id": "L04.03.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "tension",
        "thought": false,
        "relaunch": false,
        "text": "An eighth of a dollar less. Twelve and a half cents a share.",
@@ -795,7 +785,7 @@
       {
        "id": "L04.05.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
        "text": "More than a quarter of his partnership's money, now sitting in what he later called \"a terrible business about which I knew very little\".",
@@ -810,7 +800,7 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "Rule Number One, broken in the very first year? Not yet. The bill takes twenty years to arrive.",
        "facts": [],
        "keywords": [],
@@ -857,12 +847,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The cloth business had been bleeding for years. In the nine years before he arrived, it sold five hundred and thirty million dollars of textiles, and lost ten million overall.",
+       "text": "The cloth business had been bleeding for years. In the nine years before he arrived, it sold five hundred and thirty million dollars of textiles, and lost ten million overall. After 1979, he wrote, it \"consumed major amounts of cash\".",
        "facts": [
-        "F011"
+        "F011",
+        "F033"
        ],
        "keywords": [],
-       "words": 30
+       "words": 40
       }
      ]
     },
@@ -953,7 +944,7 @@
        ]
       },
       {
-       "text": "figure \"≈ $200 billion\" with the small label \"his own estimate\"",
+       "text": "figure \"≈ $200 billion\" with the small label \"his estimate: twice the value\"",
        "facts": [
         "F010"
        ]
@@ -996,12 +987,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "By his own estimate, if he'd put that money into insurance instead, the company would be worth about two hundred billion dollars more.",
+       "text": "By his own estimate, if he'd put that money into insurance instead, the company would be worth about twice as much: some two hundred billion dollars more.",
        "facts": [
         "F010"
        ],
        "keywords": [],
-       "words": 23
+       "words": 27
       },
       {
        "id": "L05.03.04",
@@ -1046,6 +1037,10 @@
       {
        "line": "L05.04.02",
        "action": "CH01 polishes the golden box with his sleeve"
+      },
+      {
+       "line": "L05.04.04",
+       "action": "CH01 taps the golden box, then shakes his head at the cigar butt"
       }
      ],
      "lines": [
@@ -1078,15 +1073,26 @@
       {
        "id": "L05.04.03",
        "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Cheap, he learned, has to mean cheap compared with what a business is really worth. Not just a low price on a tired company.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L05.04.04",
+       "speaker": "CH07",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "In the same letter, he admits: \"I was a slow learner.\"",
+       "text": "I was a slow learner.",
        "facts": [
         "F014"
        ],
        "keywords": [],
-       "words": 11
+       "words": 5
       }
      ]
     }
@@ -1123,7 +1129,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Now, back to 1985. Here is the rest of the sentence.",
+       "text": "Now, back to 1985. Here is the rest of his answer.",
        "facts": [
         "F004"
        ],
@@ -1252,10 +1258,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "That's the rule. Not \"never lose a bet\". Never lose on the whole basket.",
+       "text": "That's the rule. Not \"never lose a bet\". Never lose the basket.",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 12
       }
      ]
     },
@@ -1318,6 +1324,17 @@
        "facts": [],
        "keywords": [],
        "words": 11
+      },
+      {
+       "id": "L06.04.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "Easy to say on TV. The next forty years would test it, again and again. So let's keep score: every bet that goes bad, one rotten apple. And watch the basket.",
+       "facts": [],
+       "keywords": [],
+       "words": 31
       }
      ]
     }
@@ -1356,7 +1373,7 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "But a basket has to be filled with money. Whose money?",
        "facts": [],
        "keywords": [],
@@ -1378,7 +1395,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "(STICKER) Buffett signs a cheque \"$8,600,000\" and gets a ring of keys in return",
+       "text": "(STICKER) Buffett signs a cheque \"$8,600,000\", gets a ring of keys, unlocks a door and finds a pipe that leads to an empty glass tank (sets up the float)",
        "facts": [
         "F012"
        ]
@@ -1484,7 +1501,7 @@
       {
        "id": "L07.03.04",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
        "text": "So the money in the basket was not only his. A lot of it was other people's dimes, waiting for their claims.",
@@ -1609,7 +1626,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "(STICKER) Buffett sits facing the silent members of Congress; behind him, the outline of a bank building sways",
+       "text": "(STICKER) Buffett walks in, sets down his soda, raises his right hand to be sworn in and sits facing the silent members of Congress; behind him, the outline of a bank building sways",
        "facts": []
       },
       {
@@ -1626,12 +1643,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "On September 5th, he testifies before Congress.",
+       "text": "That September, he testifies before Congress.",
        "facts": [
         "F028"
        ],
        "keywords": [],
-       "words": 7
+       "words": 6
       },
       {
        "id": "L08.02.02",
@@ -1694,12 +1711,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "He repeated that memo to his managers for more than 25 years.",
+       "text": "By 2010, he had been repeating that line to his managers for more than 25 years.",
        "facts": [
         "F019"
        ],
        "keywords": [],
-       "words": 12
+       "words": 16
       }
      ]
     },
@@ -1730,13 +1747,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Read it again. It's the 1985 rule, with a new line written underneath.",
+       "text": "Read it again. It's the 1985 rule, with one line added. Apples can go bad. But trust is the basket itself.",
        "facts": [
         "F005",
         "F019"
        ],
        "keywords": [],
-       "words": 13
+       "words": 21
       },
       {
        "id": "L08.04.02",
@@ -1744,10 +1761,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Rule Number One, second edition. Money can be lost. The feather can't.",
+       "text": "Lose that, and there's nothing left to fill.",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 8
       }
      ]
     }
@@ -1870,7 +1887,7 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Within a few years, Dexter's advantage was gone. Those Berkshire shares kept growing. By 2007, the deal had cost shareholders three and a half billion dollars.",
+       "text": "Within a few years, Dexter's advantage had vanished. Those Berkshire shares kept growing. By 2007, the deal had cost shareholders three and a half billion dollars.",
        "facts": [
         "F015"
        ],
@@ -1893,11 +1910,13 @@
       {
        "id": "L09.03.03",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "He paid with the one thing he knew would keep growing: his own stock.",
-       "facts": [],
+       "text": "He had paid with the one thing that would keep growing: his own stock.",
+       "facts": [
+        "F015"
+       ],
        "keywords": [],
        "words": 14
       },
@@ -1906,13 +1925,13 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
-       "text": "So, a broken rule? This time, yes. Not because a shoe company failed. Because the price he paid kept rising long after the shoes stopped selling.",
+       "relaunch": true,
+       "text": "So, a broken rule? This time, yes. Far below what it's worth? The opposite. He paid in his most valuable currency, for a business that soon lost its edge. Rotten apple number two.",
        "facts": [
         "F015"
        ],
        "keywords": [],
-       "words": 26
+       "words": 33
       }
      ]
     }
@@ -1997,12 +2016,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "That year, Berkshire's book value per share rose just zero point five percent.",
+       "text": "That year, Berkshire's book value, what it owns minus what it owes, rose just zero point five percent per share.",
        "facts": [
         "F016"
        ],
        "keywords": [],
-       "words": 13
+       "words": 20
       },
       {
        "id": "L10.02.02",
@@ -2052,7 +2071,7 @@
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "In December, Barron's runs a story: \"What's Wrong, Warren?\" Is he, at 69, out of touch with the internet economy?",
        "facts": [
         "F017"
@@ -2110,15 +2129,27 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "He never ran. Well over 99 percent of his net worth was in Berkshire, and he had never sold a share.",
+       "text": "He never ran. Well over 99 percent of his net worth was in Berkshire, and he had never sold a share. The boy who once sold too soon had learned.",
        "facts": [
-        "F025"
+        "F025",
+        "F003"
        ],
        "keywords": [],
-       "words": 21
+       "words": 30
       },
       {
        "id": "L10.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And Berkshire itself was his basket: many businesses under one roof.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L10.04.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2168,7 +2199,7 @@
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "2008. Oil is near its peak, and Buffett buys a large amount of ConocoPhillips.",
        "facts": [
         "F020"
@@ -2225,15 +2256,15 @@
       {
        "id": "L11.02.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "That same year, he also lost 89 percent on 244 million dollars of two Irish banks.",
+       "text": "That same year, he also lost 89 percent on 244 million dollars of two Irish banks. Two more rotten apples.",
        "facts": [
         "F020"
        ],
        "keywords": [],
-       "words": 16
+       "words": 20
       }
      ]
     },
@@ -2250,8 +2281,10 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "(TOON) the apple basket comes back: one bad apple \"ConocoPhillips\"; next to it, shiny apples \"Wrigley\", \"Goldman Sachs\", \"GE\"; label \"$14.5 billion\"",
+       "text": "(TOON) the apple basket comes back, already holding the rotten apples \"Berkshire mill\" and \"Dexter\": in go rotten \"ConocoPhillips\" and \"Irish banks\"; next to it, shiny apples \"Wrigley\", \"Goldman Sachs\", \"GE\"; label \"$14.5 billion\"",
        "facts": [
+        "F011",
+        "F015",
         "F020",
         "F021"
        ]
@@ -2268,7 +2301,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But the same year, Berkshire also bought fourteen and a half billion dollars of high-paying securities from Wrigley, Goldman Sachs and General Electric.",
+       "text": "But the same year, Berkshire also put fourteen and a half billion dollars into high-interest investments in Wrigley, Goldman Sachs and General Electric.",
        "facts": [
         "F021"
        ],
@@ -2328,7 +2361,7 @@
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "2020. The pandemic changes the airline business. Berkshire sells all its stakes in the four big airlines of the United States: American, Delta, Southwest and United.",
        "facts": [
         "F022"
@@ -2396,10 +2429,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "No excuse, no long speech. Four words.",
-       "facts": [],
+       "text": "No excuse. He didn't blame anyone else. Four words.",
+       "facts": [
+        "F022"
+       ],
        "keywords": [],
-       "words": 7
+       "words": 9
       },
       {
        "id": "L12.02.03",
@@ -2417,15 +2452,15 @@
       {
        "id": "L12.02.04",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In his 2024 letter, a whole section is titled \"Mistakes – Yes, We Make Them at Berkshire\".",
+       "text": "Rotten apple, one more. In his 2024 letter, a whole section is titled \"Mistakes – Yes, We Make Them at Berkshire\".",
        "facts": [
         "F027"
        ],
        "keywords": [],
-       "words": 17
+       "words": 21
       }
      ]
     }
@@ -2448,7 +2483,7 @@
      "silence_s": 2.0,
      "show": [
       {
-       "text": "(TOON) two columns of coins grow: \"S&P 500: +39,054%\" and \"Berkshire: +5,502,284%\", which bursts through the ceiling; label \"1964–2024\"",
+       "text": "(TOON) two columns of coins grow: \"S&P 500: +39,054%\" and \"Berkshire: +5,502,284%\", which bursts through the ceiling; exact figures on screen, rounded in the voice; label \"1964–2024\"",
        "facts": [
         "F023"
        ]
@@ -2463,13 +2498,13 @@
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
-       "relaunch": false,
-       "text": "So, the score. From 1964 to 2024, the S&P 500, with dividends, gained thirty-nine thousand and fifty-four percent.",
+       "relaunch": true,
+       "text": "So, the score. From 1964 to 2024, the S&P 500, dividends included, gained about thirty-nine thousand percent.",
        "facts": [
         "F023"
        ],
        "keywords": [],
-       "words": 18
+       "words": 17
       },
       {
        "id": "L13.01.02",
@@ -2477,12 +2512,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Berkshire's market value per share gained five million, five hundred and two thousand, two hundred and eighty-four percent.",
+       "text": "Berkshire's market value per share: more than five and a half million percent.",
        "facts": [
         "F023"
        ],
        "keywords": [],
-       "words": 18
+       "words": 13
       },
       {
        "id": "L13.01.03",
@@ -2500,7 +2535,7 @@
       {
        "id": "L13.01.04",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "reveal",
        "thought": false,
        "relaunch": false,
        "text": "That is what a basket does when no single apple is ever allowed to sink it.",
@@ -2551,7 +2586,7 @@
       {
        "id": "L13.02.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
        "text": "More than the government had ever received from any company.",
@@ -2719,7 +2754,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The first rule of an investment is: Don't lose… if you buy things for far below what they're worth, and you buy a group of them, you basically don't lose money.",
+       "text": "The first rule of an investment is: Don't lose.… If you buy things for far below what they're worth, and you buy a group of them, you basically don't lose money.",
        "facts": [
         "F005",
         "F006"
@@ -2732,7 +2767,7 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "So, did he break his own rule? Many times, if the rule is the one on the mug. Hardly ever, if it's the one he actually said.",
        "facts": [],
        "keywords": [],
@@ -2744,12 +2779,16 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "He lost often. A mill, a shoe company, an oil bet, four airlines. But he never lost the whole basket.",
+       "text": "He lost often. A mill, a shoe company, an oil bet, four airlines. A whole pile of rotten apples. But he never lost the basket.",
        "facts": [
+        "F015",
+        "F020",
+        "F022",
+        "F033",
         "F023"
        ],
        "keywords": [],
-       "words": 20
+       "words": 25
       },
       {
        "id": "L14.04.04",
@@ -2757,7 +2796,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "His rule was never \"don't lose a bet\". It was: don't lose the game.",
+       "text": "His rule was never \"don't lose a bet\". It was: never lose the basket.",
        "facts": [],
        "keywords": [],
        "words": 14
@@ -2768,9 +2807,9 @@
   }
  ],
  "stats": {
-  "words": 1665,
-  "dialogue_share": 0.102,
-  "est_duration_s": 709.875,
+  "words": 1758,
+  "dialogue_share": 0.099,
+  "est_duration_s": 744.75,
   "wpm_used": 160
  }
 }
