@@ -1762,5 +1762,47 @@
   "drive_id": "16oAMeFjsFLRWEwNAHWoU6_Tt1G7fGyL9",
   "added": "2026-12-20",
   "by": "block D session 4 (system/publish/shorts.py, 07_publish/shorts.json)"
+ },
+ {
+  "path": "07_publish/thumbnails/T1_gemini.jpg",
+  "sha256": "9147d53dd0aabac4bc0a434942cc7ff3247234066ddc2558224c7ff8cdbe7c63",
+  "drive_id": "1lHWXF7Y7-RYvGop3h3yzBei1Vw1sbtLy",
+  "added": "2026-12-20",
+  "by": "Franco, Gemini app, prompt 07_publish/prompts/T1.txt, 2026-12-20"
+ },
+ {
+  "path": "07_publish/thumbnails/T2_gemini.jpg",
+  "sha256": "5c2894dc30a5429c577b3e8cc4629d68d76e80f77b7cfd8246ba3097dbe83215",
+  "drive_id": "1oiH-14mdB7zlR7J0180O_j51JRI-AaB4",
+  "added": "2026-12-20",
+  "by": "Franco, Gemini app, prompt 07_publish/prompts/T2.txt, 2026-12-20"
+ },
+ {
+  "path": "07_publish/thumbnails/T3_gemini.jpg",
+  "sha256": "f4fa84e652bf27e014259dfd79c0b18553cb41a7eb410cfa55b2830b2603f62d",
+  "drive_id": "1LFKwPbuRwcUZbIgunitj1Fm1GRbzxBMO",
+  "added": "2026-12-20",
+  "by": "Franco, Gemini app, prompt 07_publish/prompts/T3.txt, 2026-12-20"
+ },
+ {
+  "path": "07_publish/thumbnails/thumbnail.png",
+  "sha256": "e7efd5a334b1f90870283e3c7b21094f46177acd3a062651564387abf1c9d116",
+  "drive_id": "1bO00__0rtU6bnLu3uRHITg79WHpJVayZ",
+  "added": "2026-12-20",
+  "by": "block D session 4: Franco's Gemini image + text set in code (system/publish/thumb_text.py, thumbs_003-nvidia.json); copy in 00_PUBLISH/"
+ },
+ {
+  "path": "07_publish/thumbnails/thumbnail_T2.png",
+  "sha256": "504df9706ee4e2181a490fcd098f1b5bb9c67e862c90fb4b9945bc93ed3192f2",
+  "drive_id": "1VblMD5aEqDmiq_fsyy6bQgqovgknbdbH",
+  "added": "2026-12-20",
+  "by": "block D session 4: Franco's Gemini image + text set in code (system/publish/thumb_text.py, thumbs_003-nvidia.json); copy in 00_PUBLISH/"
+ },
+ {
+  "path": "07_publish/thumbnails/thumbnail_T3.png",
+  "sha256": "3c1a0a6cae4140567a486008a141fe382fa2a5e7549048689d5afbd57dfff933",
+  "drive_id": "1GDhRFqK60y3jo3WHQsa79qdaGEU5639h",
+  "added": "2026-12-20",
+  "by": "block D session 4: Franco's Gemini image + text set in code (system/publish/thumb_text.py, thumbs_003-nvidia.json); copy in 00_PUBLISH/"
  }
 ]

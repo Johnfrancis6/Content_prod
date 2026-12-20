@@ -1,0 +1,13 @@
+{
+ "video": "003-nvidia",
+ "note": "Text set in code on Franco's Gemini images (N0068); one spec per thumbnail for system/publish/thumb_text.py",
+ "T1": {"src": "07_publish/thumbnails/T1_gemini.jpg", "out": "thumbnail.png", "items": [
+  {"text": "WHO SAVED", "box": [36, 16, 740, 110], "accent": {"word": "SAVED", "color": "#ffd400"}},
+  {"text": "HIM?", "box": [36, 128, 740, 100]}]},
+ "T2": {"src": "07_publish/thumbnails/T2_gemini.jpg", "out": "thumbnail_T2.png", "items": [
+  {"text": "OUT", "box": [40, 28, 380, 130], "align": "center"},
+  {"text": "11 DAYS", "box": [455, 50, 370, 86], "align": "center", "color": "#ffd400", "pill": "#111111"},
+  {"text": "BACK", "box": [860, 28, 380, 130], "align": "center"}]},
+ "T3": {"src": "07_publish/thumbnails/T3_gemini.jpg", "out": "thumbnail_T3.png", "items": [
+  {"text": "THE $1 TRILLION AFFAIR", "box": [40, 30, 1200, 116], "align": "center", "accent": {"word": "$1 TRILLION", "color": "#ffd400"}}]}
+}

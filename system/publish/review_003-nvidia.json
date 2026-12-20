@@ -19,7 +19,8 @@
   "LIC-FONT-0003",
   "LIC-FONT-0004",
   "LIC-QWEN-0001",
-  "LIC-NV-0001"
+  "LIC-NV-0001",
+  "LIC-GEM-0004"
  ],
  "music": [
   "LIC-PIX-0002",
@@ -35,7 +36,7 @@
    "video: real people (Jensen Huang, Colette Kress, Harvey Jones, Chris Malachowsky, Curtis Priem, senators) drawn in the channel's sticker style with name cards; invented lines allowed by overview rule 3 (D-90, D-91) and stated in the description; Alice Huang and the vice president are never drawn (blurred silhouette, no face) and never named for the VP; Trump, Musk, Luckey, Cook speak only through drawn posts or cards (script header); picture v5 passed E3/E7 (05_production/checks/)"
   ],
   "thumbnail": [
-   "thumbnails T1-T3 to be generated as cartoon caricature (D-106: exaggerated known traits, never humiliating); T3 shows the woman as a faceless shadow only"
+   "thumbnails T1-T3 (Gemini app, LIC-GEM-0004): Jensen Huang as an illustrated caricature, not photorealistic (D-106: known traits, not humiliating; read on the images 2026-12-20); T3: the woman is a faceless shadow, unnamed; no logo; text set in code"
   ]
  },
  "logos": [

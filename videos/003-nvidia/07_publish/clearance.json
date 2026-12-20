@@ -11,11 +11,11 @@
   },
   {
    "check": "No realistic likeness or caricature of a real person, thumbnail included",
-   "status": "warn",
+   "status": "pass",
    "evidence": [
-    "video: real people (Jensen Huang, Colette Kress, Harvey Jones, Chris Malachowsky, Curtis Priem, senators) drawn in the channel's sticker style with name cards; invented lines allowed by overview rule 3 (D-90, D-91) and stated in the description; Alice Huang and the vice president are never drawn (blurred silhouette, no face) and never named for the VP; Trump, Musk, Luckey, Cook speak only through drawn posts or cards (script header); picture v5 passed E3/E7 (05_production/checks/)"
-   ],
-   "note": "thumbnail not built yet (07_publish/thumbnails/T1.png); options described only (D-84 Q7): re-run clearance after Franco's OK and the build"
+    "video: real people (Jensen Huang, Colette Kress, Harvey Jones, Chris Malachowsky, Curtis Priem, senators) drawn in the channel's sticker style with name cards; invented lines allowed by overview rule 3 (D-90, D-91) and stated in the description; Alice Huang and the vice president are never drawn (blurred silhouette, no face) and never named for the VP; Trump, Musk, Luckey, Cook speak only through drawn posts or cards (script header); picture v5 passed E3/E7 (05_production/checks/)",
+    "thumbnails T1-T3 (Gemini app, LIC-GEM-0004): Jensen Huang as an illustrated caricature, not photorealistic (D-106: known traits, not humiliating; read on the images 2026-12-20); T3: the woman is a faceless shadow, unnamed; no logo; text set in code"
+   ]
   },
   {
    "check": "Logos are used for identification only",
@@ -35,9 +35,9 @@
   {
    "check": "Every third-party asset is in the register",
    "status": "warn",
-   "note": "not ok: ['LIC-PIX-0002', 'LIC-PIX-0003', 'LIC-PIX-0004']. ",
+   "note": "not ok: ['LIC-GEM-0004', 'LIC-PIX-0002', 'LIC-PIX-0003', 'LIC-PIX-0004']. ",
    "evidence": [
-    "29 assets checked against channel/licences.json",
+    "30 assets checked against channel/licences.json",
     "voices: reference clips brought by Franco (04_audio/voix_franco/, ElevenLabs), cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision N0061 (2026-12-18: 'je n'ai pas les licences en main. ignore ces aspects'); no voice imitates a real person (04_audio/voix_a_chercher_fr.md rule 1)"
    ]
   },

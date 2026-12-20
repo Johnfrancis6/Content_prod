@@ -6,7 +6,7 @@ Bloc D, session 4, 2026-12-20. Je ne publie rien moi-même : c'est toi qui mets 
 | Quoi | Fichier dans `00_PUBLISH/` |
 |---|---|
 | Vidéo finale (image v5 + mix v2, gardée telle quelle, N0067) | `003-nvidia_final.mp4` : 16 min 18 s, 1080p, −14,0 LUFS, crête −2,4 dBTP |
-| Miniature principale + 2 variantes | `thumbnail.png` (T1 « WHO SAVED HIM? »), `thumbnail_T2.png`, `thumbnail_T3.png` (**à venir** : voir « Miniatures » plus bas) |
+| Miniature principale + 2 variantes | `thumbnail.png` (T1 « WHO SAVED HIM? »), `thumbnail_T2.png` (« OUT · 11 DAYS · BACK »), `thumbnail_T3.png` (« THE $1 TRILLION AFFAIR ») : tes images Gemini, texte posé en code, 1280 × 720 |
 | Sous-titres anglais | `subtitles_en.srt` (279 sous-titres, calés sur la voix : écart médian 27 ms, mesuré) |
 | Description | `description.txt` (4 931 caractères sur 5 000, 10 chapitres, 27 sources) |
 | Commentaire épinglé | `pinned_comment.txt` (les 9 dernières sources, qui ne tiennent pas dans la description) |
@@ -41,14 +41,8 @@ Pour chacun : **Créer → Importer** → le fichier du Short → titre ci-desso
 
 Conseil : un Short par jour, à partir du lendemain de la vidéo longue.
 
-## Miniatures : ce qu'il te reste à faire
-Le quota gratuit d'images est épuisé aujourd'hui (Cloudflare, 5 images par jour) et l'API Gemini gratuite renvoie « quota dépassé » (essayé le 2026-12-20). Deux possibilités :
-- **Toi, dans l'app Gemini** : colle chaque prompt (`07_publish/prompts/T1.txt`, `T2.txt`, `T3.txt` dans le repo, aussi dans `00_PUBLISH/prompts/`), puis dépose les images sur Drive dans `inbox/images/003-nvidia/` sous les noms `T1.png`, `T2.png`, `T3.png`. J'ajoute le texte, je fais le test de netteté et le test à 160 px, puis je les mets dans `00_PUBLISH/`.
-- **Ou j'attends demain** : je les génère avec le nouveau quota Cloudflare (3 des 5 images du jour).
-
-## Ce qui manque encore (avertissements E9, rien de bloquant)
-1. **Miniatures** : voir ci-dessus.
-2. **Musiques Pixabay** (MA, MB, MC) : l'adresse de la page de chaque morceau. Ça sert seulement en cas de revendication Content ID.
+## Ce qui manque encore (avertissement E9, rien de bloquant)
+1. **Musiques Pixabay** (MA, MB, MC) : l'adresse de la page de chaque morceau. Ça sert seulement en cas de revendication Content ID.
 
 ## Après la mise en ligne
 - Colle-moi le lien de la vidéo : je passe la vidéo en `published`.

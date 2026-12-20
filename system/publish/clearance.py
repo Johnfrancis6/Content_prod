@@ -77,7 +77,8 @@ def main():
 
     # 2 real people: no realistic likeness or caricature, thumbnail included
     thumb = pub['thumbnail']['file']
-    built = (v / thumb).exists() if v.name != '001-nvidia' else True
+    on_drive = any(m['path'] == thumb for m in json.loads((v / 'media.json').read_text())) if (v / 'media.json').exists() else False
+    built = (v / thumb).exists() or on_drive if v.name != '001-nvidia' else True
     rp = review.get('real_people', {})
     ev = rp.get('video', ['video: real people drawn in the cast line, light resemblance only (D-48, D-50), caption cards; picture locked and passed V3a (D-67)'])
     tev = rp.get('thumbnail', [f'thumbnail {thumb}: Huang (CH05) exactly as drawn in the video, calm face, no caricature (Franco D-75)',
