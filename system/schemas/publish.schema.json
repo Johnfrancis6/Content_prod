@@ -226,6 +226,15 @@
   "thumbnail_generation": {
    "type": "object",
    "description": "how the thumbnails were (or could not be) generated, dated"
+  },
+  "hashtags": {
+   "type": "array",
+   "maxItems": 15,
+   "items": {
+    "type": "string",
+    "pattern": "^#\\w+$"
+   },
+   "description": "last line of the description; YouTube shows the first 3 above the title"
   }
  }
 }

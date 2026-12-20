@@ -3,8 +3,53 @@
  "source": "06_sound/v2/003-nvidia_mix_v2_1080p.mp4",
  "built_by": "system/publish/shorts.py",
  "shorts": [
-  {"id": "SH1", "start": 0.0, "end": 44.4, "title": "ALMOST $1 TRILLION\\NIN ONE DAY. WHY?", "yt_title": "Nvidia added nearly $1 trillion in one day. Here's why. #nvidia #jensenhuang", "beat": "hook: the comeback celebration, then the rewind to the resignation", "facts": ["F041", "F046", "F017", "F021", "F072", "F066"]},
-  {"id": "SH2", "start": 735.0, "end": 777.0, "title": "WHO REALLY BROUGHT\\NJENSEN BACK?", "yt_title": "Who really brought Jensen Huang back? #nvidia #jensenhuang", "beat": "the board's unanimous vote, 'input' from the government, the White House takes credit", "facts": ["F041", "F042", "F044", "F043", "F047", "F036"]},
-  {"id": "SH3", "start": 869.4, "end": 920.4, "title": "JENSEN HUANG\\NIN WASHINGTON", "yt_title": "\"Yes, sir, I did.\" Jensen Huang in Washington #nvidia #jensenhuang", "beat": "three trips to Washington, the affair question, 'he jumped, officially', the stock back where it started", "facts": ["F057", "F024", "F023", "F058", "F060", "F034"]}
+  {
+   "id": "SH1",
+   "start": 0.0,
+   "end": 44.4,
+   "title": "ALMOST $1 TRILLION\\NIN ONE DAY. WHY?",
+   "yt_title": "Nvidia added nearly $1 trillion in one day. Here's why. #nvidia #jensenhuang #stockmarket",
+   "beat": "hook: the comeback celebration, then the rewind to the resignation",
+   "facts": [
+    "F041",
+    "F046",
+    "F017",
+    "F021",
+    "F072",
+    "F066"
+   ]
+  },
+  {
+   "id": "SH2",
+   "start": 735.0,
+   "end": 777.0,
+   "title": "WHO REALLY BROUGHT\\NJENSEN BACK?",
+   "yt_title": "Who really brought Jensen Huang back? #nvidia #jensenhuang #whitehouse",
+   "beat": "the board's unanimous vote, 'input' from the government, the White House takes credit",
+   "facts": [
+    "F041",
+    "F042",
+    "F044",
+    "F043",
+    "F047",
+    "F036"
+   ]
+  },
+  {
+   "id": "SH3",
+   "start": 869.4,
+   "end": 920.4,
+   "title": "JENSEN HUANG\\NIN WASHINGTON",
+   "yt_title": "\"Yes, sir, I did.\" Jensen Huang in Washington #nvidia #jensenhuang #senate",
+   "beat": "three trips to Washington, the affair question, 'he jumped, officially', the stock back where it started",
+   "facts": [
+    "F057",
+    "F024",
+    "F023",
+    "F058",
+    "F060",
+    "F034"
+   ]
+  }
  ]
 }

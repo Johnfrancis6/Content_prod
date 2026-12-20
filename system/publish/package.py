@@ -52,10 +52,15 @@ def main():
         rows.append(f"{n}. {label}: {src['url']}")
     # YouTube caps a description at 5,000 characters: sources that do not fit go to a pinned comment
     LIMIT, tail = 5000, 'Sources {a}-{b}: in the pinned comment.'
+    tags = ' '.join(inp.get('hashtags', []))  # last line: YouTube shows the first 3 above the title
+    if tags:
+        LIMIT -= len(tags) + 2
     k = len(rows)
     while len('\n'.join(out + rows[:k] + ([tail.format(a=k + 1, b=len(rows))] if k < len(rows) else []))) > LIMIT:
         k -= 1
     desc = '\n'.join(out + rows[:k] + ([tail.format(a=k + 1, b=len(rows))] if k < len(rows) else []))
+    if tags:
+        desc += '\n\n' + tags
     pin = v / '07_publish/pinned_comment.txt'
     if k < len(rows):
         pin.write_text('Sources (continued)\n' + '\n'.join(rows[k:]) + '\n', encoding='utf-8')

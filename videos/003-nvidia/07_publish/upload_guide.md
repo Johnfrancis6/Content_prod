@@ -8,7 +8,7 @@ Bloc D, session 4, 2026-12-20. Je ne publie rien moi-même : c'est toi qui mets 
 | Vidéo finale (image v5 + mix v2, gardée telle quelle, N0067) | `003-nvidia_final.mp4` : 16 min 18 s, 1080p, −14,0 LUFS, crête −2,4 dBTP |
 | Miniature principale + 2 variantes | `thumbnail.png` (T1 « WHO SAVED HIM? »), `thumbnail_T2.png` (« OUT · 11 DAYS · BACK »), `thumbnail_T3.png` (« THE $1 TRILLION AFFAIR ») : tes images Gemini, texte posé en code, 1280 × 720 |
 | Sous-titres anglais | `subtitles_en.srt` (279 sous-titres, calés sur la voix : écart médian 27 ms, mesuré) |
-| Description | `description.txt` (4 931 caractères sur 5 000, 10 chapitres, 27 sources) |
+| Description | `description.txt` (4 966 caractères sur 5 000, 10 chapitres, 27 sources, 3 hashtags) |
 | Commentaire épinglé | `pinned_comment.txt` (les 9 dernières sources, qui ne tiennent pas dans la description) |
 | Titres | `titles.txt` |
 | Shorts | `shorts/003-nvidia_SH1.mp4`, `SH2`, `SH3` (vertical 1080 × 1920, 44 s, 42 s, 51 s) |
@@ -16,7 +16,7 @@ Bloc D, session 4, 2026-12-20. Je ne publie rien moi-même : c'est toi qui mets 
 ## Pas à pas dans YouTube Studio
 1. **Créer → Importer des vidéos** → `003-nvidia_final.mp4`.
 2. **Titre** : `How One Man Walking Out Erased $1 Trillion` (ton choix, 42 caractères).
-3. **Description** : colle tout `description.txt`. YouTube crée les 10 chapitres tout seul (le premier à 0:00).
+3. **Description** : colle tout `description.txt`. YouTube crée les 10 chapitres tout seul (le premier à 0:00). La dernière ligne contient les hashtags `#Nvidia #JensenHuang #NvidiaStock` : YouTube les affiche au-dessus du titre.
 4. **Miniature** : « Importer une miniature » → `thumbnail.png`.
 5. **Playlist** : « Company stories » (crée-la si elle n'existe pas, avec la 001 et la 002).
 6. **Public** : « Non, cette vidéo n'est pas conçue pour les enfants ».
@@ -35,9 +35,9 @@ Bloc D, session 4, 2026-12-20. Je ne publie rien moi-même : c'est toi qui mets 
 Pour chacun : **Créer → Importer** → le fichier du Short → titre ci-dessous → dans « Vidéo associée », choisis la vidéo longue (le Short renvoie vers elle).
 | Short | Moment | Titre |
 |---|---|---|
-| SH1 | 0:00–0:44, l'accroche : la fête, puis le retour en arrière | `Nvidia added nearly $1 trillion in one day. Here's why. #nvidia #jensenhuang` |
-| SH2 | 12:15–12:57, le vote du conseil et la Maison-Blanche qui s'en attribue le mérite | `Who really brought Jensen Huang back? #nvidia #jensenhuang` |
-| SH3 | 14:29–15:20, Washington et la question de la liaison | `"Yes, sir, I did." Jensen Huang in Washington #nvidia #jensenhuang` |
+| SH1 | 0:00–0:44, l'accroche : la fête, puis le retour en arrière | `Nvidia added nearly $1 trillion in one day. Here's why. #nvidia #jensenhuang #stockmarket` |
+| SH2 | 12:15–12:57, le vote du conseil et la Maison-Blanche qui s'en attribue le mérite | `Who really brought Jensen Huang back? #nvidia #jensenhuang #whitehouse` |
+| SH3 | 14:29–15:20, Washington et la question de la liaison | `"Yes, sir, I did." Jensen Huang in Washington #nvidia #jensenhuang #senate` |
 
 Conseil : un Short par jour, à partir du lendemain de la vidéo longue.
 
