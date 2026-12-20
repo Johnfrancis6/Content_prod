@@ -1,0 +1,177 @@
+{
+ "video": "004-buffett",
+ "system": "v3",
+ "base_version": "1.1",
+ "base_commit": "86f36eb",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, precise, dry humour",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "Z"],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "Warren Buffett",
+   "base_id": "warren-buffett",
+   "status": "described",
+   "story": {
+    "archetype": "the man with one rule",
+    "temperament": "folksy, amused, patient; candid about his mistakes; stubborn when vexed (1964)",
+    "real_person": true,
+    "tier": "key",
+    "speech": "free",
+    "quote_facts": ["F005", "F006", "F009", "F010", "F014", "F015", "F016", "F019", "F020", "F022"],
+    "identified_by": "heavy black glasses, white side-parted hair, bushy white brows, red soda can; name card in B"
+   },
+   "scenes": ["A", "B", "C", "D", "E", "F", "H", "I", "J", "K", "L", "Z"],
+   "voice_group": "V-BUFFETT",
+   "voice": {
+    "brief": "man, 65-80, General American with a light Midwestern warmth, mid-low pitch, slightly reedy, unhurried, folksy and amused, a chuckle under the words; deliberately NOT Buffett's own voice (bible §9.7). Franco generates it.",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Warren Buffett (2020s), channel style, no caricature: light pinkish skin, wide head with soft jowls, thin white hair combed back with a side part and high temples, bushy white brows (thick), heavy black thick-rimmed glasses, smile lines; navy suit, white shirt, burgundy tie. Default expression happy; prop: a plain dark-red soda can (no text, no logo). Variants: 1964 (34: brown side-parted hair, same glasses, slimmer, grey suit, thin dark tie); 1985 (55: grey-brown hair, same glasses, brown suit); child (Omaha 1940s: round head, short brown hair, no glasses, sweater). New parts needed: hair 'sidepart', glasses 'thick' (heavy black frame), prop 'soda'. Traits to confirm on public photos before drawing."
+  },
+  {
+   "id": "CH02",
+   "label": "Seabury Stanton",
+   "base_id": "seabury-stanton",
+   "status": "described",
+   "story": {
+    "archetype": "the proud old mill boss",
+    "temperament": "stiff, formal, a little petty",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "free",
+    "quote_facts": ["F008"],
+    "identified_by": "name card + 1964 mill office"
+   },
+   "scenes": ["D"],
+   "voice_group": "V-M2",
+   "voice": {
+    "brief": "recurring voice V-M2 (003: Harvey Jones, regulator, senator); one or two lines",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base (D-92)",
+    "status": "draft"
+   },
+   "description": "Seabury Stanton (1964): older man, light skin, long head, white hair combed back, round glasses, dark grey three-piece suit, stiff posture. Default expression smug, prop: paper (the offer letter). Generic resemblance only, the name card does the work; to confirm on a public photo."
+  },
+  {
+   "id": "CH03",
+   "label": "the 1985 TV interviewer (George Goodman, 'Adam Smith')",
+   "base_id": null,
+   "status": "silhouette",
+   "story": {
+    "archetype": "the interviewer",
+    "temperament": "polite, curious",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none",
+    "silent_scenes": ["B: asks the question, seen from behind (F004, F007)", "F: listens (F006)"]
+   },
+   "scenes": ["B", "F", "Z"],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent: the narrator gives the question and the intro figures",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "back view / soft silhouette in the 1985 studio",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH04",
+   "label": "the congressmen (1991 hearing)",
+   "base_id": "investor",
+   "status": "base",
+   "story": {
+    "archetype": "the committee",
+    "temperament": "stern",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": ["H"],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "base 'investor', variant 'senator'; plus extras",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH05",
+   "label": "the Barron's writer (1999)",
+   "base_id": "journalist",
+   "status": "base",
+   "story": {
+    "archetype": "the doubter",
+    "temperament": "suspicious, sure of herself",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": ["J"],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent: the headline 'What's Wrong, Warren?' is on screen",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "base 'journalist'",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH06",
+   "label": "extras: mill workers, policyholders, managers, traders, shareholders",
+   "base_id": null,
+   "status": "extra",
+   "story": {
+    "archetype": "the crowd",
+    "temperament": "varied",
+    "real_person": false,
+    "tier": "extra",
+    "speech": "none",
+    "lines": 0
+   },
+   "scenes": ["A", "D", "E", "G", "H", "K", "M"],
+   "voice_group": null,
+   "voice": {
+    "brief": "silent",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "extra(seed)",
+    "status": "draft"
+   }
+  }
+ ]
+}

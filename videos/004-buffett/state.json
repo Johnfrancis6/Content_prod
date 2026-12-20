@@ -1,6 +1,6 @@
 {
  "video": "004-buffett",
- "stage": "block_B_running",
+ "stage": "V2_pending",
  "locks": {
   "facts": 2,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": null,
+ "waiting_for": "franco: V2 (synopsis + cast, Buffett description)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-20T00:00:00Z"
+ "updated": "2026-12-20T01:00:00Z"
 }
