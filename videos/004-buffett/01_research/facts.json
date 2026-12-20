@@ -1,6 +1,6 @@
 {
  "video": "004-buffett",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -660,6 +660,70 @@
    "wording": null,
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null,
+   "id": "F029",
+   "claim": "In the 1985 programme the host said Buffett had recently become the key figure in the takeover of ABC by Capital Cities and would be the largest shareholder of the new company.",
+   "as_of": "1985",
+   "quote": "he emerged as the key figure in the takeover of ABC by Capital Cities. Warren will be the largest shareholder of the new company",
+   "source": "SRC13",
+   "locator": "transcript, Goodman's introduction"
+  },
+  {
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null,
+   "id": "F030",
+   "claim": "In the same introduction the host said Buffett learned his trade with Ben Graham, 'the original dean of security analysis at Columbia University'.",
+   "as_of": "1985",
+   "quote": "He learned his trade with Ben Graham the original dean of security analysis at Columbia University.",
+   "source": "SRC13",
+   "locator": "transcript, Goodman's introduction"
+  },
+  {
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null,
+   "id": "F031",
+   "claim": "1989 letter: Buffett knew textile manufacturing to be unpromising but was enticed to buy Berkshire because the price looked cheap.",
+   "as_of": "1990-03",
+   "quote": "Though I knew its business—textile manufacturing—to be unpromising, I was enticed to buy because the price looked cheap.",
+   "source": "SRC11",
+   "locator": "1989 letter, 'Mistakes of the First Twenty-five Years'"
+  },
+  {
+   "type": "fact",
+   "value": null,
+   "unit": null,
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null,
+   "id": "F032",
+   "claim": "1989 letter: he describes the 'cigar butt' approach as buying a stock so cheap that one last puff of profit is left: 'A cigar butt found on the street that has only one puff left in it may not offer much of a smoke, but the bargain purchase will make that puff all profit.'",
+   "as_of": "1990-03",
+   "quote": "A cigar butt found on the street that has only one puff left in it may not offer much of a smoke, but the \"bargain purchase\" will make that puff all profit.",
+   "source": "SRC11",
+   "locator": "1989 letter, 'Mistakes of the First Twenty-five Years'"
   }
  ],
  "colour": [],
@@ -835,6 +899,22 @@
   {
    "fact": "F028",
    "why": "fact-check N0002–N0011"
+  },
+  {
+   "fact": "F029",
+   "why": "added in block C 1 (overview rule 2a), quick check by the C 1 fact-check"
+  },
+  {
+   "fact": "F030",
+   "why": "added in block C 1 (overview rule 2a), quick check by the C 1 fact-check"
+  },
+  {
+   "fact": "F031",
+   "why": "added in block C 1 (overview rule 2a), quick check by the C 1 fact-check"
+  },
+  {
+   "fact": "F032",
+   "why": "added in block C 1 (overview rule 2a), quick check by the C 1 fact-check"
   }
  ]
 }
