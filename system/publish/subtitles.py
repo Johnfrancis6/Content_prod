@@ -7,6 +7,9 @@ punctuation nearest its middle; the later part's start is estimated in
 proportion to characters (marked 'estimated', no word timing exists).
 Each cue is wrapped to at most 2 rows of MAX_ROW characters.
 
+Picture offset: when 05_production/direction/meta.json has voice_offset_s (v3
+picture: silent cold open before the voice), every cue is shifted by it.
+
 Usage: python3 system/publish/subtitles.py videos/001-nvidia [--check]
 --check prints PU3 (first cue of each line vs line start, +-0.2 s).
 """
@@ -51,16 +54,18 @@ def ts(t):
 
 def build(video):
     lines = {l['id']: l for l in json.loads((video / '04_audio/lines.json').read_text())['lines']}
+    meta = video / '05_production/direction/meta.json'
+    off = json.loads(meta.read_text()).get('voice_offset_s', 0.0) if meta.exists() else 0.0
     cues = []
     for block in json.loads((video / '04_audio/blocks.json').read_text())['blocks']:
         for lt in block['lines']:
             text = lines[lt['id']]['text']
             parts = split_text(text)
             total = sum(len(p) for p in parts)
-            t = lt['start']
+            t = lt['start'] + off
             dur = lt['end'] - lt['start']
             for i, p in enumerate(parts):
-                end = lt['end'] if i == len(parts) - 1 else t + dur * len(p) / total
+                end = lt['end'] + off if i == len(parts) - 1 else t + dur * len(p) / total
                 cues.append({'line': lt['id'], 'part': i, 'start': t, 'end': end,
                              'text': wrap(p), 'estimated_start': i > 0})
                 t = end

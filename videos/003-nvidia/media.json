@@ -1741,5 +1741,26 @@
   "added": "2026-12-20",
   "by": "Franco (music C, grave; 30 s, looped; source to record)",
   "drive_id": "1j26z35tpV4pHMh4J5LCG1OPmq7adOyDA"
+ },
+ {
+  "path": "07_publish/shorts/003-nvidia_SH1.mp4",
+  "sha256": "9d64ebcf867d38a63b4c4a7aadfc062a53ff9200aee2f3536568679e07d1d1c9",
+  "drive_id": "1uQVB_kD5vDLJbvA41UexFWRnlgc5MTep",
+  "added": "2026-12-20",
+  "by": "block D session 4 (system/publish/shorts.py, 07_publish/shorts.json)"
+ },
+ {
+  "path": "07_publish/shorts/003-nvidia_SH2.mp4",
+  "sha256": "7629cf944f1b0bf8f8407ab8d3fee8cf303d25c5376247a6e65d90f9342e9524",
+  "drive_id": "1uBvs_AKYIM4pE3KCq1AE9rC1U1wwfaab",
+  "added": "2026-12-20",
+  "by": "block D session 4 (system/publish/shorts.py, 07_publish/shorts.json)"
+ },
+ {
+  "path": "07_publish/shorts/003-nvidia_SH3.mp4",
+  "sha256": "480f52fae14d119793d3c795870994b43db73d0abe40d85d2ba65c5d775c04d4",
+  "drive_id": "16oAMeFjsFLRWEwNAHWoU6_Tt1G7fGyL9",
+  "added": "2026-12-20",
+  "by": "block D session 4 (system/publish/shorts.py, 07_publish/shorts.json)"
  }
 ]

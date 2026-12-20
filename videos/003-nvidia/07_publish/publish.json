@@ -1,0 +1,170 @@
+{
+ "video": "003-nvidia",
+ "promise": "Jensen Huang resigned as Nvidia's CEO on November 11, 2026; by the Financial Times's count the company lost $1.16 trillion in market value after he left; eleven days later the board brought him back [F016] [F035] [F041].",
+ "running_time_s": 977.91,
+ "final_file": "06_sound/v2/003-nvidia_mix_v2_1080p.mp4",
+ "titles": [
+  "How One Man Walking Out Erased $1 Trillion",
+  "Who Really Brought Jensen Huang Back?",
+  "The \"Spy\" Scandal That Cost Nvidia's CEO His Job (for 11 Days)"
+ ],
+ "title_pick": {
+  "main": 0,
+  "by": "Franco, 2026-12-20 (N0068)",
+  "test_compare": [
+   1,
+   2
+  ],
+  "facts": {
+   "0": [
+    "F035"
+   ],
+   "1": [
+    "F041"
+   ],
+   "2": [
+    "F010",
+    "F016",
+    "F041"
+   ]
+  }
+ },
+ "thumbnail": {
+  "file": "07_publish/thumbnails/T1.png",
+  "text": "WHO SAVED HIM?",
+  "status": "to_generate"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "pick": "main (Franco, N0068)",
+   "conflict": "who brought him back: the board, Washington or Wall Street",
+   "image": "cartoon caricature of Jensen Huang (silver hair, glasses, leather jacket) close-up on the right, knowing half-smile; left, on dark red, three black faceless silhouettes each under a big white question mark: one with a judge's gavel (the board), one before a capitol-style dome (Washington), one before a green stock arrow (Wall Street)",
+   "text": "WHO SAVED HIM?",
+   "prompt": "07_publish/prompts/T1.txt",
+   "pair": "The Money Timeline, 'Who Really Wanted Jensen Huang Out of Nvidia' (73x)",
+   "status": "to_generate",
+   "emotion": "Jensen's knowing half-smile against three anonymous silhouettes: suspicion"
+  },
+  {
+   "id": "T2",
+   "pick": "Test & Compare",
+   "conflict": "out with a box, back with a rocket, 11 days apart",
+   "image": "split frame: red side, Jensen carries a cardboard box out of a glass tower, red arrow crashing; green side, the same man back in, arms raised, green rocket, confetti",
+   "text": "OUT · 11 DAYS · BACK",
+   "prompt": "07_publish/prompts/T2.txt",
+   "pair": "before/after contrast; red figure on top as in Paper Billions (34x)",
+   "status": "to_generate",
+   "emotion": "despair on the left, triumph on the right"
+  },
+  {
+   "id": "T3",
+   "pick": "Test & Compare",
+   "conflict": "a private dinner that became a matter of state",
+   "image": "dim restaurant, candle, Jensen caricature looking embarrassed; across the table a faceless woman's shadow (never drawn: real person, unconfirmed reports); a glowing green chip and a red stamp on the tablecloth",
+   "text": "THE $1 TRILLION AFFAIR",
+   "prompt": "07_publish/prompts/T3.txt",
+   "pair": "Paper Billions, 'How a Chinese Spy Got Inside Nvidia' (34x), same scene idea, our characters",
+   "status": "to_generate",
+   "emotion": "Jensen's embarrassment, a sweat drop: unease"
+  }
+ ],
+ "thumbnail_generation": {
+  "tried": "2026-12-20",
+  "cloudflare_flux2": "daily allocation used up (code 4006)",
+  "gemini_api": "HTTP 429 on gemini-3.1-flash-image, gemini-2.5-flash-image, gemini-3.1-flash-lite-image (free tier)",
+  "fallback": "Franco in the Gemini app from 07_publish/prompts/T1-T3.txt, files to Drive inbox/images/003-nvidia/ (T1.png, T2.png, T3.png), then wd-image import; or wd-image gen on the next day's Cloudflare allocation"
+ },
+ "description": "On November 11, 2026, Jensen Huang, who had run Nvidia for 33 years, resigned. By the Financial Times's count, Nvidia lost $1.16 trillion in market value after he left. Eleven days later, the board brought him back, and the stock had its best day since 2003. How does one man walking out erase a trillion dollars? Who really brought him back: the board, Wall Street or Washington? And who is in charge of Nvidia now?\n\nSources: Nvidia's SEC filings, daily stock prices, and reporting by The New York Times, AP, CBS News and others. The reports about Alice Huang rest on unnamed sources; the US government has not confirmed them. This story stops on December 10, 2026.\n\nChapters\n0:00 He's back\n1:10 The man in the leather jacket\n3:42 Three screens, one company\n4:04 The China roots: Mellanox and Megaspeed\n6:14 The dilemma\n7:23 The fall\n9:27 Eleven days without Jensen\n11:00 The comeback\n13:12 The bill\n15:20 Who controls Nvidia?\n\nHow this video is made: research from the sources below, a script checked fact by fact, human validation at every stage. Voices are synthetic and imitate no real person. Real people are drawn as cartoons; some of their lines are dramatized to show what the sources report, and every figure, date and quote stated as fact traces to a source. Allegations are attributed; a charge is not a conviction. Not financial advice.\n\nSources (accessed December 2026)\n1. Nvidia, CEO transition: https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\n2. Nvidia, Huang reinstated: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director\n3. Nvidia, Q3 FY2027 results (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm\n4. The Information's Nov 17 report, via Wikipedia: https://en.wikipedia.org/wiki/Jensen_Huang_scandal\n5. Nvidia 8-K, Nov 11 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm\n6. Nvidia 8-K, Nov 22 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\n7. Nvidia 8-K, Dec 7 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm\n8. Nvidia NT 10-Q (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\n9. Nvidia 10-Q, Q3 FY2027 (SEC): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm\n10. Al Jazeera, why Huang resigned: https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress\n11. NBC News, stock falls: https://www.nbcnews.com/business/markets/nvidia-stock-huang-resigns-rcna608958\n12. Fortune, a $1 trillion price on Huang: https://fortune.com/2026/11/23/wall-street-1-trillion-jensen-huang-nvidia-stock-market-cap/\n13. Al Jazeera, the return surge: https://www.aljazeera.com/economy/2026/11/24/nvidia-stock-cools-after-huangs-return-driven-surge\n14. AP via PBS, why Trump wanted Huang back: https://www.pbs.org/newshour/politics/why-trump-believed-he-needed-to-get-jensen-huang-back-on-top-at-nvidia\n15. NYT/AP via Spokesman-Review, board reinstates Huang: https://www.spokesman.com/stories/2026/nov/23/nvidia-board-reinstates-jensen-huang-after-trump-l/\n16. TechCrunch, 'The board did not ask me to leave': https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/\n17. NBC News, Huang resigns: https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-resigns-reports-extramarital-relationships-rcna608402\n18. Yahoo Finance, best day since 2003: https://finance.yahoo.com/technology/article/nvidia-reinstates-jensen-huang-as-ceo-stock-rockets-141145439.html\n19. Nvidia, A Message to Our Company: https://nvidianews.nvidia.com/news/a-message-to-our-company\n20. The National Desk, Megaspeed smuggling charge: https://thenationaldesk.com/news/nation-world/doj-charges-chinese-ceo-for-conspiring-to-smuggle-nvidia-chips-to-china-for-megaspeed-fbi-commerce-department-doj-jensen-huang-rrt\n21. CBS News, Mellanox agreement with China: https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang\n22. StockAnalysis, two non-public conditions: https://stockanalysis.com/news/nvidia-mellanox-china-non-public-conditions/\n23. The Motley Fool, Nov 20: https://www.fool.com/investing/2026/11/20/why-nvidia-stock-is-down-today/\n24. CBS News, export probes slowed: https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/\n25. The Next Web, after the House hearing: https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer\n26. Bloomberg Government on the NYT, Oct 29: https://news.bgov.com/artificial-intelligence/us-believes-woman-close-to-nvidia-ceo-was-a-china-spy-nyt-says\n27. NYT via Star-Advertiser, Alice Huang's contacts: https://www.staradvertiser.com/2026/11/23/breaking-news/u-s-tracked-alice-huangs-contacts-with-china-spy-agency/\nSources 28-36: in the pinned comment.",
+ "pinned_comment": "07_publish/pinned_comment.txt",
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "He's back"
+  },
+  {
+   "t": 70.821,
+   "title": "The man in the leather jacket"
+  },
+  {
+   "t": 222.536,
+   "title": "Three screens, one company"
+  },
+  {
+   "t": 244.857,
+   "title": "The China roots: Mellanox and Megaspeed"
+  },
+  {
+   "t": 374.54,
+   "title": "The dilemma"
+  },
+  {
+   "t": 443.51,
+   "title": "The fall"
+  },
+  {
+   "t": 567.509,
+   "title": "Eleven days without Jensen"
+  },
+  {
+   "t": 660.381,
+   "title": "The comeback"
+  },
+  {
+   "t": 792.719,
+   "title": "The bill"
+  },
+  {
+   "t": 920.501,
+   "title": "Who controls Nvidia?"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; voices are synthetic and none imitates a real person; dramatized lines and synthetic voices are stated in the description. No photorealistic generated content. Franco may tick it: real people speak some invented lines in this video (overview rule 3)."
+ },
+ "end_screen": {
+  "from_s": 962.9,
+  "to_s": 977.9,
+  "elements": [
+   {
+    "type": "video",
+    "target": "002-anthropic (named by the narrator at 10:30, B07.04: 'the one from our last video')",
+    "place": "top left"
+   },
+   {
+    "type": "subscribe",
+    "place": "top right"
+   }
+  ],
+  "note": "the picture ends 2 s after the last line; the last 15 s (the empty chairs and the final question) sit under the end screen"
+ },
+ "playlist": {
+  "name": "Company stories",
+  "videos": [
+   "001-nvidia",
+   "002-anthropic",
+   "003-nvidia"
+  ],
+  "note": "one channel playlist; create it in Studio if it does not exist"
+ },
+ "shorts": "../../system/publish/shorts_003-nvidia.json",
+ "test_compare": {
+  "available": null,
+  "checked": "2026-12-20",
+  "plan": "3 thumbnails (T1 main, T2, T3); titles too if the account offers title testing"
+ },
+ "tags": [
+  "Nvidia",
+  "Jensen Huang",
+  "Nvidia CEO",
+  "Jensen Huang resigns",
+  "Nvidia stock",
+  "Alice Huang",
+  "Megaspeed",
+  "Colette Kress",
+  "Harvey Jones",
+  "company story"
+ ]
+}

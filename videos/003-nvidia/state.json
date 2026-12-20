@@ -5,15 +5,15 @@
   "facts": 4,
   "script": 2,
   "audio": 1,
-  "picture": null,
-  "mix": null
+  "picture": 5,
+  "mix": 2
  },
- "waiting_for": "block_D_animation_refinement",
+ "waiting_for": "franco_V4_and_thumbnails",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-19T23:55:00Z"
+ "updated": "2026-12-20T17:10:00Z"
 }

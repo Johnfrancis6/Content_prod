@@ -1,0 +1,44 @@
+{
+ "video": "003-nvidia",
+ "by": "block D session 4, 2026-12-20",
+ "note": "Lines that cite a contested fact or one party's own account without an attribution word in the line itself; each is attributed by its context.",
+ "lines": {
+  "A kid, a long way from home.": "F078: the line before says 'According to a 2012 NPR report'",
+  "Then, in 1993, three friends sit down at a Denny's": "F076: Nvidia's own account of its founding, a documented founding story, not an allegation",
+  "Just over three weeks later, the floor gives way": "F010 cited for the date only; the claims follow, each attributed to the Times",
+  "On October 29th, The New York Times reports": "F010: attributed in the line ('The New York Times reports', 'Its sources: people briefed…'); followed by 'unnamed sources… the government hasn't confirmed'",
+  "About a week later, the paper adds": "F010: attributed in the line ('the paper adds')",
+  "The next day, shareholders file a lawsuit": "F054: the filing is a fact (court records); the claims of the suit are not stated",
+  "Shareholders sue too, and one suit goes after": "F054: as above",
+  "Then, in New York, federal prosecutors charge a businessman": "F056: a charge, attributed to prosecutors in the line; next line 'Those are accusations. He is presumed innocent.'",
+  "Those are accusations. He is presumed innocent": "F056: the presumption-of-innocence line itself"
+ },
+ "assets": [
+  "LIC-FONT-0001",
+  "LIC-FONT-0002",
+  "LIC-FONT-0003",
+  "LIC-FONT-0004",
+  "LIC-QWEN-0001",
+  "LIC-NV-0001"
+ ],
+ "music": [
+  "LIC-PIX-0002",
+  "LIC-PIX-0003",
+  "LIC-PIX-0004"
+ ],
+ "voices": [],
+ "voices_note": [
+  "voices: reference clips brought by Franco (04_audio/voix_franco/, ElevenLabs), cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision N0061 (2026-12-18: 'je n'ai pas les licences en main. ignore ces aspects'); no voice imitates a real person (04_audio/voix_a_chercher_fr.md rule 1)"
+ ],
+ "real_people": {
+  "video": [
+   "video: real people (Jensen Huang, Colette Kress, Harvey Jones, Chris Malachowsky, Curtis Priem, senators) drawn in the channel's sticker style with name cards; invented lines allowed by overview rule 3 (D-90, D-91) and stated in the description; Alice Huang and the vice president are never drawn (blurred silhouette, no face) and never named for the VP; Trump, Musk, Luckey, Cook speak only through drawn posts or cards (script header); picture v5 passed E3/E7 (05_production/checks/)"
+  ],
+  "thumbnail": [
+   "thumbnails T1-T3 to be generated as cartoon caricature (D-106: exaggerated known traits, never humiliating); T3 shows the woman as a faceless shadow only"
+  ]
+ },
+ "logos": [
+  "video: Nvidia mark drawn in code to name the company (LIC-NV-0001, D-106 nominative use); thumbnails: no logo in the prompts"
+ ]
+}

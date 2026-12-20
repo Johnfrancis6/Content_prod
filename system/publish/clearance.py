@@ -34,13 +34,27 @@ def main():
     srcs = {s['id']: s for s in facts_doc['sources']}
     lines = json.loads((v / '04_audio/lines.json').read_text())['lines']
     script = (v / '02_story/script.md').read_text()
-    shots = json.loads((v / '05_production/shots.json').read_text())
-    shots_txt = (v / '05_production/shots.json').read_text()
+    if (v / '05_production/shots.json').exists():  # v2 picture
+        shots = json.loads((v / '05_production/shots.json').read_text())
+        shots_txt = (v / '05_production/shots.json').read_text()
+    else:  # v3 picture: per-section direction files, no DocHighlight shots
+        shots = {'shots': []}
+        shots_txt = '\n'.join(f.read_text() for f in sorted((v / '05_production/direction').glob('S*.json')))
     pub = json.loads((v / '07_publish/publish.json').read_text())
     lic = {e['id']: e for e in json.loads((root / 'channel/licences.json').read_text())['entries']}
     rev_path = Path(__file__).parent / f'review_{v.name}.json'
     review = json.loads(rev_path.read_text()) if rev_path.exists() else {}
-    mix = json.loads((v / '06_sound/mix.json').read_text())
+    if (v / '06_sound/mix.json').exists():  # v2 sound
+        mix = json.loads((v / '06_sound/mix.json').read_text())
+    else:  # v3 sound: sound.plan.json (licences per sound) + measured.json (final trim)
+        plan = json.loads((v / '06_sound/sound.plan.json').read_text())
+        meas = json.loads((v / '06_sound/measured.json').read_text())
+        fin = meas.get('mp4_after_trim') or meas['mp4']
+        mix = {'music': [{'track': t} for t in review.get('music', [])],
+               'sfx': [{'sound': s['licence']} for s in plan['sounds'].values()],
+               'measured': {'lufs_integrated': fin['lufs_integrated'],
+                            'true_peak_dbtp': fin.get('true_peak_dbtp', fin.get('true_peak_dbfs'))},
+               'target': {'lufs_integrated': plan['target']['lufs'], 'true_peak_max_dbtp': plan['target']['tp']}}
     items = []
 
     # 1 allegations attributed: every spoken line citing a sensitive or contested fact carries an attribution
@@ -97,6 +111,8 @@ def main():
     used |= set(review.get('assets', ['LIC-FONT-0001', 'LIC-FONT-0002', 'LIC-FONT-0003', 'LIC-FONT-0004', 'LIC-QWEN-0001', 'LIC-CF-0003', 'LIC-NV-0001']))
     voices = sorted(k for k in lic if k.startswith('LIC-EL-') and k != 'LIC-EL-0001'
                     and (v.name == '001-nvidia' or lic[k].get('video') in (None, v.name)))
+    if 'voices' in review:  # per-video voice entries (v3: Franco's own clips, review file says which)
+        voices = review['voices']
     missing = sorted(u for u in used if u not in lic)
     notok = sorted(u for u in used if u in lic and lic[u]['status'] != 'ok')
     vpending = [k for k in voices if lic[k]['status'] != 'ok']
@@ -104,7 +120,7 @@ def main():
     items.append({'check': 'Every third-party asset is in the register', 'status': st,
                   'note': (f'missing: {missing}. ' if missing else '') + (f'not ok: {notok}. ' if notok else '') +
                           (f'{len(used)} music/sound/font/model/image entries registered and ok; the {len(vpending)} ElevenLabs voice samples ({vpending[0]}..{vpending[-1]}) stay "to_check": commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05); cloning them in Qwen is the grey zone Franco accepted (D-18, LIC-EL-0001). Franco: confirm on your ElevenLabs plan page before upload.' if vpending else ''),
-                  'evidence': [f'{len(used)} assets checked against channel/licences.json']})
+                  'evidence': [f'{len(used)} assets checked against channel/licences.json'] + review.get('voices_note', [])})
 
     # 6 no financial advice, no expert persona
     text = (script + '\n' + pub['description'] + '\n' + '\n'.join(pub['titles'])).lower()
@@ -135,7 +151,7 @@ def main():
     ms = mix['measured']; tg = mix['target']
     ok = abs(ms['lufs_integrated'] - tg['lufs_integrated']) <= 1 and ms['true_peak_dbtp'] <= tg['true_peak_max_dbtp']
     items.append({'check': 'Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)', 'status': 'pass' if ok else 'warn',
-                  **({'evidence': [f"measured {ms['lufs_integrated']} LUFS, {ms['true_peak_dbtp']} dBTP (06_sound/mix.json)"]} if ok else {'note': str(ms)})})
+                  **({'evidence': [f"measured {ms['lufs_integrated']} LUFS, {ms['true_peak_dbtp']} dBTP (06_sound/mix.json or measured.json)"]} if ok else {'note': str(ms)})})
 
     # 9 package: titles, description, subtitles, chapters
     desc = pub['description']
@@ -147,7 +163,7 @@ def main():
 
     # 10 title form (D-84 Q6). Whether title + thumbnail promise what the hook delivers is PU4 (independent
     # judge, J-U), not a clearance item (L2 F1.3: the old item duplicated PU4 and said "pass" on a weak title).
-    run = json.loads((v / '04_audio/blocks.json').read_text())['running_time_s']
+    run = pub.get('running_time_s') or json.loads((v / '04_audio/blocks.json').read_text())['running_time_s']
     for issue in title_issues(pub['titles'], run):
         items.append({'check': 'Title form (D-84 Q6: contrast/bet title from the promise, no "X explained", duration right if stated)',
                       'status': 'warn', 'note': issue})

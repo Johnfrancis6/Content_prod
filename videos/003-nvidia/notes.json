@@ -1003,5 +1003,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "on garde cette video telle quelle"
+ },
+ {
+  "id": "N0068",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "003 packaging (title + thumbnail)",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-20 (AskUserQuestion, block D session 4): title 'How One Man Walking Out Erased $1 Trillion' (no. 12 of 07_publish/packaging_fr.md), thumbnail T1 'WHO SAVED HIM?'.",
+  "status": "closed",
+  "resolution": "Main title no. 12 [F035]; Test & Compare titles: no. 5 'Who Really Brought Jensen Huang Back?' and no. 16. Main thumbnail T1; T2 and T3 generated as Test & Compare variants.",
+  "evidence": "07_publish/packaging_fr.md",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "How One Man… $1 Trillion; T1 WHO SAVED HIM?"
  }
 ]

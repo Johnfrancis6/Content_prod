@@ -1,26 +1,26 @@
-# 003-nvidia · handover (block D session 3 animation pass → next: sound mix on v5, waits for Franco's music), 2026-12-20
+# 003-nvidia · handover (block D session 4 packaging → next: thumbnails + V4), 2026-12-20
 
-## Done (block D, session 3 — animation refinement)
-- **Franco** (2026-12-20): no list of his own, "fais ta revue"; keep the quote marks in B01.02; delete final v2/v3 (done on Drive, `media.json`; notes N0064–N0066).
-- **Review**: contact sheets of 3 frames per shot for all 235 shots of v4, section by section; fixes in `05_production/direction/S01…S10.json`, each section rendered alone and checked in stills. Timing unchanged (no shot start/end, voice or line moved). French list of every fix: `views/D3_corrections_fr.md`.
-- **Tool fixes**: `make_shots.py` and `check_v3.py` aim at a walker where he is at the shot start (Jensen's close-ups at 0:22 and 12:42 were half off frame); `kit.tsx` gauge label white with a dark halo (was unreadable on dark sets). `check_sheets.py` ok.
-- **Final picture v5**: Drive `05_production/003-nvidia_final_v5_1080p.mp4` (id 1POQuIXyX8Locul3_6H_A5ETr6KwAL5zQ, sha256 42d300b4…, `media.json`) = 10 section renders concatenated (29,338 frames, same as v4), audio stream copied from v4; full decode without error.
-- **E7** (`check_v3.py --video` v5): pass, 0 fail; black 167.4–169.1 s is the intended black set.
-- **E3**: independent subagent on 245 texts / 197 frames: wording 0 fail; 9 picture fails found, fixed, re-checked 9/9, 0 new (`05_production/checks/E3.json`, minor warnings listed there).
-- Commits 0b7… → this one (`git log --oneline | head -20`).
+## Done (block D, session 4 — packaging)
+- **Demand check** (P was skipped on 003): `wd-yt outliers` "Jensen Huang resigns" + "Jensen Huang back Nvidia CEO" (`research_notes/yt/…_2026-12-20/`, 338 units). Validated pairs: The Money Timeline "Who Really Wanted Jensen Huang Out of Nvidia" (73×), Paper Billions "How a Chinese Spy Got Inside Nvidia" (34×, cartoon caricature). Proposal: `07_publish/packaging_fr.md` (17 titles in 6 categories, 3 thumbnail ideas).
+- **Franco's pick** (N0068): title no. 12 "How One Man Walking Out Erased $1 Trillion" [F035]; thumbnail T1 "WHO SAVED HIM?"; Test & Compare titles no. 5 and no. 16, thumbnails T2, T3.
+- **Thumbnails NOT generated**: Cloudflare FLUX.2 daily allocation used up (4006) and the Gemini API returned 429 on 3 image models (2026-12-20). Prompts: `07_publish/prompts/T1–T3.txt` (also Drive `00_PUBLISH/prompts/`); Franco's drop folder Drive `inbox/images/003-nvidia/` (created).
+- **Subtitles** `07_publish/subtitles.srt`: 279 cues, PU3 100 %; `subtitles.py` now adds `voice_offset_s` (3.0 s cold open) from `direction/meta.json`; checked against the voice stem: median onset gap 27 ms, 1 line > 0.3 s.
+- **Description** `07_publish/description.txt` (4,931 chars, 10 chapters) + `pinned_comment.txt` (sources 28–36): `package.py` is v3-aware (direction files, offset, `sources_last`, overflow to a pinned comment); input `system/publish/input_003-nvidia.json`.
+- **publish.json** (titles, thumbnails, AI disclosure unticked per D-84 Q15 with a note, end screen 16:03–16:18, playlist, tags).
+- **Shorts** (`system/publish/shorts.py`, new; `system/publish/shorts_003-nvidia.json`): SH1 0:00–0:44, SH2 12:15–12:57, SH3 14:29–15:20, 1080×1920, on Drive `07_publish/shorts/` (`media.json`).
+- **E9** `clearance.py` (v3-aware) → `07_publish/clearance.json`: 11 checks, 9 pass, 2 warn (thumbnail not built; Pixabay page URLs), 0 fail; hand review in `system/publish/review_003-nvidia.json`.
+- **Drive**: `00_PUBLISH/` (final mp4 copied server-side as `003-nvidia_final.mp4`, srt, description, pinned comment, titles, upload guide, prompts, shorts), `README.md` index (`07_publish/drive_README.md`), `docs/` = copy of the repo folder.
+- V4 pack: `views/V4_review_fr.md`; upload guide (French) `07_publish/upload_guide.md`.
 
-## Done after: sound mix on v5 (2026-12-20)
-- Franco dropped MA (156 s), MB (107 s), MC (30 s, looped) in Drive `inbox/sounds/003-nvidia/` (copied to `06_sound/sounds/`). Mix: `mix_v3.py` on v5, 95/95 events placed, then +0.9 dB trim: **-14.0 LUFS, -2.4 dBTP** (`06_sound/measured.json`). Drive `06_sound/v2/003-nvidia_mix_v2_1080p.mp4` (`media.json`), FLAC stems in `06_sound/v2/stems/`.
-- **Waiting for Franco**: the 3 music sources (for `channel/licences.json`) and the mix score 1–5 + one sentence (then `sound_lessons.md`, E8).
+## Next
+1. Thumbnails: Franco's Gemini images in `inbox/images/003-nvidia/` → `wd-image import 003-nvidia FILE --out 07_publish/thumbnails/Tn.png --kind thumb --by "Franco, Gemini app"`, else `wd-image gen` on the next Cloudflare allocation (3 of 5). Then set the text in code (style of `system/publish/thumb_title.py`), `wd-image check`, 160-px glance test, copy to `00_PUBLISH/thumbnail.png`, `thumbnail_T2.png`, `thumbnail_T3.png`; re-run `clearance.py`; if FLUX made them, read the BFL FLUX.2 output terms and set `LIC-CFAPI-0001`.
+2. V4: Franco's verdict, score, sentence, minutes → `validations.json`, with the session count (`list_sessions`, titles `003-nvidia ·`).
+3. After upload: `state.json` `published`, then the D+2/D+7/D+28 numbers (`docs/v3/audience_template_fr.md`).
 
-## Franco, 2026-12-20 (after the mix)
-- « on garde cette video telle quelle » : picture v5 + mix v2 are final (N0067). Music: Pixabay (LIC-PIX entries in `channel/licences.json`, track page URLs still to note). No mix score given.
-- His remarks became **D-110** for the next videos (sound on writing/pop-ins/contacts, characters do not wait for the narrator, more illustrative story); 003 is not changed.
-
-## Next: block D session 4 — packaging (003 had no P stage: titles and thumbnails are chosen now)
-- Final file for publication: `06_sound/v2/003-nvidia_mix_v2_1080p.mp4` (Drive id 14K5MQ4-fJW5ryHs0dMUhsq9iNJKBEmMC).
-- Steps (`docs/v3/blocks/D.md` step 3–4): 10–30 titles by category + 2–3 thumbnail concepts described in French → Franco picks; build 3 thumbnails; description with sources + chapters; English subtitles (from `04_audio`/lips timing); end screen + playlist; 2–3 Shorts; E9 clearance; Drive `videos/003-nvidia/00_PUBLISH/` (final mp4, thumbnail, subtitles, description, titles, upload guide) + `docs/` + `README.md`; V4.
-- Open: Pixabay page URLs for MA/MB/MC; F006 source gap (The Information, Nov 17).
+## Open questions for Franco
+- Pixabay page URLs for MA, MB, MC (LIC-PIX-0002–0004).
+- Thumbnails: Gemini app now, or the agent tomorrow?
+- V4 verdict.
 
 ## Next session prompt
-« Tu es la session bloc D, session 4 (packaging et publication) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/D.md et videos/003-nvidia/HANDOVER.md. La vidéo finale est 06_sound/v2/003-nvidia_mix_v2_1080p.mp4 (image v5 + mix v2, gardée telle quelle par Franco). La 003 n'a pas eu d'étape P : propose d'abord à Franco les titres par catégorie et 2–3 miniatures décrites en français, puis construis le paquet (miniatures, description avec sources et chapitres, sous-titres, écran de fin, Shorts), E9, le dossier Drive 00_PUBLISH/ et V4. Committe et pousse sur la branche claude/zealous-hopper-deag6z. Parle à Franco en français. »
+« Tu es la session bloc D, session 5 (miniatures + V4) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/D.md et videos/003-nvidia/HANDOVER.md. Génère ou importe les 3 miniatures (T1 principale), pose le texte, contrôle, mets-les dans 00_PUBLISH/, relance clearance.py, puis recueille la V4 de Franco. Committe et pousse sur la branche claude/zealous-hopper-deag6z. Parle à Franco en français. »
