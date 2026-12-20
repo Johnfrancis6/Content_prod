@@ -6,7 +6,7 @@
 
 **Outputs** (`videos/NNN-slug/02_story/`, `03_cast/`)
 - `synopsis_fr.md` (French, ≤ 700 words): central question, the turns of the story in order (8–14 parts, each with the facts it uses), the ending, target length.
-- `cast.json`: characters picked from the base (real people, extras, narrator), each with role, scenes, voice; new characters described, not drawn, until Franco agrees. **Few voices** (D-94): reuse the narrator and recurring voices; a new voice only when a character must be told apart; Franco generates the voices.
+- `cast.json`: characters picked from the base (real people, extras, narrator), each with role, scenes, voice; new characters described, not drawn, until Franco agrees. **Two voices** (D-99, from 004): the narrator + one intermediate voice off screen that carries the characters' words; characters mime, never lip-sync; Franco generates the voices.
 - `scenes_template_fr.md`: one empty frame per part of the synopsis (where, who, what happens, key line, facts available) for Franco to fill.
 
 **Steps**

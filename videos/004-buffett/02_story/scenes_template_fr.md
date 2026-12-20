@@ -1,6 +1,6 @@
 # 004 · Tes scènes, partie par partie
 
-*Un cadre par partie du synopsis (`synopsis_fr.md`). Remplis « Ce qui se passe » et « Tes ajouts » ici ou dans le chat ; change, barre ou ajoute librement (vannes, gestes, sons). Le bloc C démarre quand tu dis « c'est bon ». Ta première scène sera le hook : je l'adapterai pour tenir la promesse du titre en 30 s et je te dirai ce que j'ai changé.*
+*Un cadre par partie du synopsis (`synopsis_fr.md`). Remplis « Ce qui se passe » et « Tes ajouts » ici ou dans le chat ; change, barre ou ajoute librement (vannes, gestes, sons). Le bloc C démarre quand tu dis « c'est bon ». Depuis V2 (D-99), les personnages ne parlent plus : ils miment, et leurs mots passent par la voix intermédiaire, hors champ. Les « répliques clés » ci-dessous sont donc dites par cette voix (ou par le narrateur). Ta première scène sera le hook : je l'adapterai pour tenir la promesse du titre en 30 s et je te dirai ce que j'ai changé.*
 
 ## A · Hook : la règle et le brasier
 - **Où** : mugs, affiches, écrans ; puis billets en flammes ; compteur +5 502 284 %

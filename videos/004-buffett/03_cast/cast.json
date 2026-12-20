@@ -16,7 +16,22 @@
     "tier": "key",
     "speech": "free"
    },
-   "scenes": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "Z"],
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "Z"
+   ],
    "voice_group": "NARRATOR",
    "voice": {
     "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
@@ -28,24 +43,84 @@
    }
   },
   {
+   "id": "CH07",
+   "label": "intermediate voice (off screen)",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the voice of the characters' words (quotes, short lines) while they mime",
+    "temperament": "to define with Franco: distinct from the narrator",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "B",
+    "D",
+    "E",
+    "F",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "Z"
+   ],
+   "voice_group": "V-INTER",
+   "voice": {
+    "brief": "second channel voice (D-99): clearly told apart from the narrator; carries Buffett's quotes and the other characters' lines; never imitates a real person (bible §9.7). Franco generates it; brief to agree with him.",
+    "status": "draft"
+   },
+   "look": {
+    "style": "voice only",
+    "status": "draft"
+   }
+  },
+  {
    "id": "CH01",
    "label": "Warren Buffett",
    "base_id": "warren-buffett",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the man with one rule",
     "temperament": "folksy, amused, patient; candid about his mistakes; stubborn when vexed (1964)",
     "real_person": true,
     "tier": "key",
-    "speech": "free",
-    "quote_facts": ["F005", "F006", "F009", "F010", "F014", "F015", "F016", "F019", "F020", "F022"],
-    "identified_by": "heavy black glasses, white side-parted hair, bushy white brows, red soda can; name card in B"
+    "speech": "none",
+    "identified_by": "heavy black glasses, white side-parted hair, bushy white brows, red soda can; name card in B",
+    "silent_scenes": [
+     "A: mimes its words, carried by V-INTER",
+     "B: mimes its words, carried by V-INTER",
+     "C: mimes its words, carried by V-INTER",
+     "D: mimes its words, carried by V-INTER",
+     "E: mimes its words, carried by V-INTER",
+     "F: mimes its words, carried by V-INTER",
+     "H: mimes its words, carried by V-INTER",
+     "I: mimes its words, carried by V-INTER",
+     "J: mimes its words, carried by V-INTER",
+     "K: mimes its words, carried by V-INTER",
+     "L: mimes its words, carried by V-INTER",
+     "Z: mimes its words, carried by V-INTER"
+    ]
    },
-   "scenes": ["A", "B", "C", "D", "E", "F", "H", "I", "J", "K", "L", "Z"],
-   "voice_group": "V-BUFFETT",
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "Z"
+   ],
+   "voice_group": null,
    "voice": {
-    "brief": "man, 65-80, General American with a light Midwestern warmth, mid-low pitch, slightly reedy, unhurried, folksy and amused, a chuckle under the words; deliberately NOT Buffett's own voice (bible §9.7). Franco generates it.",
-    "status": "draft"
+    "brief": "mimes; words carried off screen by the intermediate voice V-INTER (D-99)",
+    "status": "not_needed"
    },
    "look": {
     "style": "v3 sticker base (D-92)",
@@ -57,21 +132,25 @@
    "id": "CH02",
    "label": "Seabury Stanton",
    "base_id": "seabury-stanton",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the proud old mill boss",
     "temperament": "stiff, formal, a little petty",
     "real_person": true,
     "tier": "tertiary",
-    "speech": "free",
-    "quote_facts": ["F008"],
-    "identified_by": "name card + 1964 mill office"
+    "speech": "none",
+    "identified_by": "name card + 1964 mill office",
+    "silent_scenes": [
+     "D: mimes its words, carried by V-INTER"
+    ]
    },
-   "scenes": ["D"],
-   "voice_group": "V-M2",
+   "scenes": [
+    "D"
+   ],
+   "voice_group": null,
    "voice": {
-    "brief": "recurring voice V-M2 (003: Harvey Jones, regulator, senator); one or two lines",
-    "status": "draft"
+    "brief": "mimes; words carried off screen by the intermediate voice V-INTER (D-99)",
+    "status": "not_needed"
    },
    "look": {
     "style": "v3 sticker base (D-92)",
@@ -90,9 +169,16 @@
     "real_person": true,
     "tier": "tertiary",
     "speech": "none",
-    "silent_scenes": ["B: asks the question, seen from behind (F004, F007)", "F: listens (F006)"]
+    "silent_scenes": [
+     "B: asks the question, seen from behind (F004, F007)",
+     "F: listens (F006)"
+    ]
    },
-   "scenes": ["B", "F", "Z"],
+   "scenes": [
+    "B",
+    "F",
+    "Z"
+   ],
    "voice_group": null,
    "voice": {
     "brief": "silent: the narrator gives the question and the intro figures",
@@ -115,7 +201,9 @@
     "tier": "tertiary",
     "speech": "none"
    },
-   "scenes": ["H"],
+   "scenes": [
+    "H"
+   ],
    "voice_group": null,
    "voice": {
     "brief": "silent",
@@ -138,7 +226,9 @@
     "tier": "tertiary",
     "speech": "none"
    },
-   "scenes": ["J"],
+   "scenes": [
+    "J"
+   ],
    "voice_group": null,
    "voice": {
     "brief": "silent: the headline 'What's Wrong, Warren?' is on screen",
@@ -162,7 +252,15 @@
     "speech": "none",
     "lines": 0
    },
-   "scenes": ["A", "D", "E", "G", "H", "K", "M"],
+   "scenes": [
+    "A",
+    "D",
+    "E",
+    "G",
+    "H",
+    "K",
+    "M"
+   ],
    "voice_group": null,
    "voice": {
     "brief": "silent",

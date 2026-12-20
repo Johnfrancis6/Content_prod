@@ -178,5 +178,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": "angle la règle mal citée"
+ },
+ {
+  "id": "N0013",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "03_cast/cast.json",
+  "severity": "minor",
+  "problem": "V2: synopsis + cast; voice architecture.",
+  "status": "closed",
+  "resolution": "V2 approved; Buffett description OK (to draw). Characters mime, no lines; voices = narrator + one intermediate voice (D-99). Defaults kept: death at the end, part C kept.",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "je valide ... seul le narrateur et une autre voix intermédiaire"
  }
 ]
