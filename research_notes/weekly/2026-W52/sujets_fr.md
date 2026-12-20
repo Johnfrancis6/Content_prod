@@ -30,7 +30,7 @@ Les faits viennent du web au 20/12/2026 et seront vérifiés en bloc A. Score : 
 **Attention, les faits retournent le packaging.** En décembre 2026, Perplexity ne s'effondre pas : son chiffre d'affaires annualisé passe de moins de 250 M$ (janvier) à plus de 750 M$ (août) grâce à son agent « Computer », et Nvidia discuterait d'un investissement à plus de 30 milliards (à vérifier). Il y a eu des revers : l'accord avec Snap annulé, des failles dans le navigateur Comet, les procès des éditeurs. On garde donc la formule prouvée, ascension et chute, mais **dans l'ordre vrai** : tout le monde l'a dite morte, puis elle a triplé.
 **Question centrale.** Tout le monde disait Perplexity finie : comment a-t-elle triplé son chiffre d'affaires en huit mois ?
 **Voie.** Légère (≈ 15 min).
-**Titre proposé.** *The Fall and Rise of Perplexity* (secours : *Perplexity Was Supposed to Die. It Tripled Instead.*)
+**Titre retenu par Franco.** *How a Young Boy Built Perplexity* (avant : *The Fall and Rise of Perplexity*) (secours : *Perplexity Was Supposed to Die. It Tripled Instead.*)
 **Miniatures.** A : le fondateur caricaturé avec le logo recollé au scotch, une flèche verte dans la fumée, « NOT THE END » · B : une courbe qui plonge dans une tombe « DEAD » puis remonte, « $750M COMEBACK » · C : le petit logo Perplexity avec une fronde face à un « G » géant, « STILL HERE »
 **Risque.** Le packaging retourné est moins prouvé que « la chute » seule. On vérifie d'abord les chiffres de 2026.
 
