@@ -4,7 +4,7 @@
 Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text in Git, images on Drive). Report to Franco in French: `report_fr.md` on Drive + a 5-line chat summary.
 
 ## Sunday, step by step
-1. **Last week**: Studio numbers of published videos (`audience_template_fr.md` → `evals.json`), one lesson → `lessons.md`.
+1. **Last week**: Studio numbers of published videos (`audience_template_fr.md` → `evals.json`), lesson → `lessons.md`.
 2. **Channels and trends**: `wd-yt outliers` on 3–5 subjects in our lane (company stories, money, founders) with `--after` = 90 days ago; plus the watch list `research_notes/concurrence/`. Keep score ≥ 2 (views ÷ channel median, last 30 long uploads) → `trends.md`: topics, angles, formats that win this month.
 3. **Demand**: for each candidate subject, outliers over all time, search phrases people type (YouTube autocomplete), what comments ask for. A subject with no outlier anywhere is a weak bet. → `demand.md`.
 4. **Packaging of 6 ideas** → `ideas.md`, one block per idea:
@@ -29,7 +29,7 @@ Checklist per copied idea (one line each in `ideas.md` or the video's `00_brief/
 - [ ] title not identical to theirs.
 
 ## Monday–Saturday
-Next idea in priority order (cards A–D). First step of the day: **generate its 3 thumbnails** from the OK'd ideas (`wd-image gen --kind thumb`, Cloudflare, 3 of the 5 free images/day; retouch only; `wd-image check` + 160 px glance test); Franco picks on images. **Light track**: research on the chosen promise only, quick fact check of stated figures, no Braintrust, full animatic, ≈ 20 min or less. **Full track**: the v3 pipeline as in `overview.md`.
+Next idea in priority order. First step of the day: **generate its 3 thumbnails** from the OK'd ideas (`wd-image gen --kind thumb`, Cloudflare, 3 of the 5 free images/day; retouch only; `wd-image check` + 160 px glance test); Franco picks on images. **Light track**: research on the chosen promise only, quick fact check of stated figures, no Braintrust, full animatic, ≈ 20 min or less. **Full track**: the v3 pipeline as in `overview.md`.
 
 ## Quota and cost (measured 2026-12-20)
 YouTube Data API: 10,000 units/day by default; one `wd-yt outliers` run ≈ 100 + 2–3 per channel (Buffett: 172). Log: `research_notes/yt/quota_log.jsonl`. Images: Cloudflare FLUX.2 [dev] ≈ 5 per day on the free 10,000 neurons (code 4006 after); Gemini image API quota 0 on the free tier. 3 thumbnails per video day fit the free allocation.
