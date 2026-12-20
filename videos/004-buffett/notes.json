@@ -163,5 +163,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": null
+ },
+ {
+  "id": "N0012",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "B1",
+  "target": "01_research/summary_fr.md",
+  "severity": "minor",
+  "problem": "Angle choice at V1.",
+  "status": "closed",
+  "resolution": "Angle 1: the misquoted rule ('Never lose money' vs his 1985 words 'Don't lose… buy a group of them').",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "angle la règle mal citée"
  }
 ]

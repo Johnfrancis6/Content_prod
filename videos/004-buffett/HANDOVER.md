@@ -13,7 +13,7 @@ The famous "Rule No. 1: Never lose money" is a shortened form. His 1985 words: "
 Origin of the "Never lose money" form (F005 contested); airline loss amounts not used; Barron's exact date/cover not confirmed.
 
 ## Next step
-V1 verdict from Franco (score 1–5, sentence, minutes, angle among the 3 in `summary_fr.md`) → `validations.json` gate V1; then block B (synopsis + characters, incl. a recognisable sticker Buffett, D-92).
+V1 approved 2026-12-20 (score 4, angle 1 « la règle mal citée », N0012). Block B (synopsis + characters, incl. a recognisable sticker Buffett, D-92).
 
 ## Next session's prompt
 "Tu es la session 004-buffett · B 1. Démarre comme docs/v3/sessions.md. Lis videos/004-buffett/HANDOVER.md. Vérifie V1 dans validations.json, puis fais le bloc B (synopsis + personnages, Buffett reconnaissable, D-92, D-97). Ne touche pas à videos/003-nvidia/. Parle à Franco en français."

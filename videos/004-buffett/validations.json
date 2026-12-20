@@ -9,5 +9,24 @@
   ],
   "notes_decided": [],
   "scores": []
+ },
+ {
+  "gate": "V1",
+  "date": "2026-12-20",
+  "verdict": "approved",
+  "versions": {
+   "facts": 2
+  },
+  "franco_notes": [
+   "'V1 validé, note 4, angle la règle mal citée'. Angle 1 (the misquoted rule). Sentence and minutes not given."
+  ],
+  "notes_decided": [],
+  "scores": [
+   {
+    "criterion": "E10",
+    "value": 4,
+    "note": "V1 research; sentence and minutes not given"
+   }
+  ]
  }
 ]
