@@ -943,5 +943,50 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "prends des voix déjà existantes"
+ },
+ {
+  "id": "N0064",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "B01.02 quote",
+  "problem": "Franco, 2026-12-20 (D 3): keep the quote marks on the B01.02 quote (not italics).",
+  "resolution": "No change on screen.",
+  "evidence": "05_production/direction/S01.json",
+  "franco": "Garder les guillemets"
+ },
+ {
+  "id": "N0065",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "final v2/v3 on Drive",
+  "problem": "Franco, 2026-12-20 (D 3): delete the outdated final v2 and v3.",
+  "resolution": "Deleted from Drive 05_production/, removed from media.json.",
+  "evidence": "media.json",
+  "franco": "Les supprimer"
+ },
+ {
+  "id": "N0066",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "open",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "D 3 animation pass",
+  "problem": "Franco, 2026-12-20: no list of his own; the agent reviews block by block and shows the fixes.",
+  "resolution": null,
+  "evidence": null,
+  "franco": "Pas de liste, fais ta revue"
  }
 ]

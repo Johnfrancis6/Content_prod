@@ -1694,20 +1694,6 @@
   "by": "producer: TV anchor 'Jensen Huang' (hook cold open), Qwen3-TTS clone of an existing channel voice (Franco: 'prends des voix déjà existantes')"
  },
  {
-  "path": "05_production/003-nvidia_final_v2_1080p.mp4",
-  "sha256": "2ad9e6f9b58bae6df5831cf0ee19bc95ca088b6abc02fd3c3781233588ece824",
-  "drive_id": "1wH9_55AHY4aHCToXIJH30xbVt2m6RThd",
-  "added": "2026-12-18",
-  "by": "block D session 1 (final picture v2, 1080p, 977.9 s, voice only; same 235 shots and timing as animatic v2, lip-sync from the final voice)"
- },
- {
-  "path": "05_production/003-nvidia_final_v3_1080p.mp4",
-  "sha256": "2f975dd265f13accfa9da2139874ee239cadddb5eed1be5611b2552e71107c58",
-  "drive_id": "1BuMlxNUXPTIS0bwN9ZOUFIgTQOzie1GR",
-  "added": "2026-12-18",
-  "by": "block D session 1 (final picture v3, 1080p, 977.9 s: v2 + the three hook anchor clips A1-A3 with lip-sync; voice + anchors, no music/effects)"
- },
- {
   "path": "05_production/003-nvidia_final_v4_1080p.mp4",
   "sha256": "3fb7a69292c588849cb18dd6f490b5bfb878490231022bc65d5685e681b2ee29",
   "drive_id": "1IiHLVrl6dWXNlbK7f5hFeTasYEK3CX_g",
