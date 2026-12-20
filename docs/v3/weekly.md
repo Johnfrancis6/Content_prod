@@ -4,7 +4,7 @@
 Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text in Git, images on Drive same path, `media.json` of the folder). Report to Franco in French: `report_fr.md` on Drive + a 5-line chat summary.
 
 ## Sunday, step by step
-1. **Last week** (15 min): Franco's Studio numbers for published videos (`docs/v3/audience_template_fr.md` → `evals.json`), what worked, one lesson → `lessons.md`.
+1. **Last week**: Studio numbers of published videos (`audience_template_fr.md` → `evals.json`), one lesson → `lessons.md`.
 2. **Channels and trends**: `wd-yt outliers` on 3–5 subjects in our lane (company stories, money, founders) with `--after` = 90 days ago; plus the watch list `research_notes/concurrence/`. Keep videos with score ≥ 2 (views ÷ channel median of its last 30 long uploads). → `trends.md`: what topics, angles and formats beat their channel this month.
 3. **Demand**: for each candidate subject, outliers over all time, search phrases people type (YouTube autocomplete), what comments ask for. A subject with no outlier anywhere is a weak bet. → `demand.md`.
 4. **Packaging of 6 ideas** → `ideas.md`, one block per idea:
@@ -13,8 +13,8 @@ Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text 
    - 10 titles by category (search, curiosity, number/stakes, contrast) + the pick;
    - the hook's promise in one line, and the proven hook / structure / re-hook patterns it borrows (D-103, rule below);
    - demand evidence: 2–3 outliers with score.
-5. **Thumbnail research**: for each idea, the top outlier thumbnails of `wd-yt` (contact sheet on Drive); name the patterns (face size, words, colour, object, emotion, composition) → `thumbnails.md`.
-6. **Thumbnails**: **3 generated variants per idea** (D-102), prompts from Franco's thumbnail ideas when he sent some, else from step 5; generated with `wd-image gen` (or by Franco in the Gemini app while the API quota is 0); retouch only (crop, text, colour, compositing); each passes `wd-image check --kind thumb` and the 160 px glance test.
+5. **Thumbnail research**: for each idea, the top outlier thumbnails of `wd-yt` (Drive contact sheet): name the patterns (face size, words, colour, object, emotion, composition) → `thumbnails.md`.
+6. **Thumbnails**: **3 generated variants per idea** (D-102), prompts from Franco's thumbnail ideas when he sent some, else from step 5; generated with `wd-image gen` (Cloudflare, ≈ 5/day free; the rest by Franco in the Gemini app, or on a paid allocation); retouch only (crop, text, colour, compositing); each passes `wd-image check --kind thumb` and the 160 px glance test.
 7. **Priority order**: the 6 ideas ranked (demand × packaging strength × effort); the order of creation for the week. Franco picks or reorders (stop ◆ P for the 6 ideas at once).
 
 ## Copy rule (D-103)
@@ -29,10 +29,10 @@ Checklist per copied idea (one line each in `ideas.md` or the video's `00_brief/
 - [ ] title not identical to theirs.
 
 ## Monday–Saturday
-Each day starts the next idea in priority order or continues one in progress (block cards A–D). **Light track**: research on the chosen promise only, quick fact check of stated figures, no Braintrust, full animatic, ≈ 20 min or less. **Full track**: the v3 pipeline as in `overview.md`.
+Next idea in priority order, or the one in progress (cards A–D). **Light track**: research on the chosen promise only, quick fact check of stated figures, no Braintrust, full animatic, ≈ 20 min or less. **Full track**: the v3 pipeline as in `overview.md`.
 
 ## Quota and cost (measured 2026-12-20)
-YouTube Data API: 10,000 units/day by default; one `wd-yt outliers` run ≈ 100 + 2–3 per channel (Buffett: 172). Log: `research_notes/yt/quota_log.jsonl`. Gemini image API: quota 0 on the free tier (all image models, 429).
+YouTube Data API: 10,000 units/day by default; one `wd-yt outliers` run ≈ 100 + 2–3 per channel (Buffett: 172). Log: `research_notes/yt/quota_log.jsonl`. Images: Cloudflare FLUX.2 [dev] ≈ 5 per day on the free 10,000 neurons (code 4006 after); Gemini image API quota 0 on the free tier. 18 thumbnails on Sunday need a paid allocation or Franco's Gemini app.
 
 ## Done when (Sunday)
 The 7 files (`lessons.md`, `trends.md`, `demand.md`, `ideas.md`, `thumbnails.md`, `report_fr.md`, thumbnails on Drive) exist, 18 thumbnails pass the gate, Franco has the summary and the priority question.

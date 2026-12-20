@@ -7,7 +7,7 @@
 **Packaging outputs** (`videos/NNN-slug/07_publish/packaging_fr.md`, before deep research)
 - Demand check: `wd-yt outliers "<subject>"` (views vs their channel median over its last 30 long uploads), the outliers, what they promised; noted in `00_brief/brief.md`. **Patterns taken** (D-103): title formula, thumbnail, hook, structure, re-hooks, each with its source video and the changes that make the difference (checklist in `weekly.md`).
 - 10–30 English titles **by category**: search terms (phrases people type or easily imagine), curiosity (a gap or riddle), number/stakes, contrast/paradox, … (Franco, D-97).
-- **3 generated thumbnail variants** (D-102): prompts from Franco's ideas and the outlier thumbnails; 2–3 words max, one face or object; real people **caricatured** and recognisable (D-106); generated (`wd-image gen --kind thumb`, or Franco in the Gemini app while the API quota is 0), only retouched (crop, text set or checked letter by letter, colour); each passes `wd-image check --kind thumb` and the glance test at 160 px → `07_publish/thumbnails/` on Drive + `media.json`.
+- **3 generated thumbnail variants** (D-102): prompts from Franco's ideas and the outlier thumbnails; 2–3 words max, one face or object; real people **caricatured** and recognisable (D-106); generated (`wd-image gen --kind thumb`, Cloudflare; beyond the daily allocation, Franco in the Gemini app), only retouched (crop, text set or checked letter by letter, colour); each passes `wd-image check --kind thumb` and the glance test at 160 px → `07_publish/thumbnails/` on Drive + `media.json`.
 - Recommendation; the hook's promise in one line.
 - Franco picks title + thumbnail **on the images** (no text-only step).
 
