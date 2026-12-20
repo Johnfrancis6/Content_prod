@@ -145,5 +145,12 @@
   "drive_id": "1y2XP06wThiIlwVUrJr-2zfzTGuk3bfd1",
   "added": "2026-12-20",
   "by": "Franco (Gemini app, prompts gemini_004_fr.md, style v2)"
+ },
+ {
+  "path": "07_publish/thumbnails/T1_draft_v1.png",
+  "sha256": "9924ee2ebd9afb56b634b0a0988a6f62b3b9594e6c7ac3a1ecd1befea7f35ac7",
+  "drive_id": "144003QAMLy4Jhj-yW8QERFbGdaNo7qyQ",
+  "added": "2026-12-20",
+  "by": "producer (ThumbV3.tsx, Thumb004-T1, D-101); glance test at 160 px ok"
  }
 ]

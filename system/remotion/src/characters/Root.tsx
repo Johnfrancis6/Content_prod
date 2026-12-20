@@ -7,6 +7,7 @@ import {LipTest, LIP_TEST_FRAMES} from './LipTest';
 import {CAST} from './cast';
 import {PointsSheet} from './PointsSheet';
 import {SceneTest, SCENE_TEST_FRAMES} from '../camera/SceneTest';
+import {Thumb004T1} from '../publish/ThumbV3';
 
 export const CharactersRoot: React.FC = () => (
   <>
@@ -15,6 +16,7 @@ export const CharactersRoot: React.FC = () => (
     <Composition id="LipTest" component={LipTest} durationInFrames={LIP_TEST_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="SceneTest30" component={SceneTest as any} defaultProps={{onTwos: false}} durationInFrames={SCENE_TEST_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="SceneTest15" component={SceneTest as any} defaultProps={{onTwos: true}} durationInFrames={SCENE_TEST_FRAMES} fps={30} width={1920} height={1080} />
+    <Still id="Thumb004-T1" component={Thumb004T1} width={1280} height={720} />
     <Still id="PointsSheet" component={PointsSheet} width={1920} height={1080} />
     <Still id="CastLineup" component={CastLineup} width={1920} height={1080} />
     {CAST.map((c) => (

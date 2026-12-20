@@ -9,7 +9,7 @@ Faceless English YouTube channel. Each video (16:9; length follows the story, no
 ```
 Franco: subject + angle (5 lines) + demand check (block A card)
 [P] Packaging: 10–30 titles by category + 2–3 thumbnails (described)
-      ◆ P   Franco picks 1 title + 1 thumbnail (no package = drop or re-angle)
+      ◆ P   Franco picks 1 title + 1 thumbnail, built as an image right away (D-101; no package = drop or re-angle)
 [A] Research (on the chosen promise) ──► fact-check (independent) ──► story file (HTML, French) + summary
       ◆ V1  Franco validates the research
 [B] Synopsis + characters (from the channel base)

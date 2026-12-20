@@ -268,5 +268,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": "Valider les scènes"
+ },
+ {
+  "id": "N0019",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "07_publish/thumbnails/T1_draft_v1.png",
+  "severity": "minor",
+  "problem": "When the thumbnail image is made.",
+  "status": "closed",
+  "resolution": "D-101: from now on built at P. 004: T1 draft built 2026-12-20 (Buffett worried, 'RULE #1' card, burning bills, yellow); to OK by Franco; refined in block D.",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "désormais je veux qu'il se fasse dès le début"
  }
 ]
