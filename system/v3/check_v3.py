@@ -71,7 +71,11 @@ def main():
                 if st_x != cam_st:
                     continue  # the shot is elsewhere: voice over another picture is allowed
                 head_y = a["y"] - 420 * a.get("s", 1)
-                if abs(a["x"] - s["cam"]["x"]) > half_w or abs(head_y - s["cam"]["y"]) > half_h:
+                ax = a["x"]
+                if a.get("walk"):  # where the walker is at the shot start (anim.ts walkPath: 1.9 steps/s, stride 80)
+                    done = min(a["walk"]["steps"], max(0.0, s["from"] - a["walk"]["t0"]) * 1.9)
+                    ax += (-1 if a.get("flip") else 1) * done * 80 * a.get("s", 1)
+                if abs(ax - s["cam"]["x"]) > half_w or abs(head_y - s["cam"]["y"]) > half_h:
                     warns.append(f"shot {s['id']}: {a['char']} speaks but is out of frame")
         _ = z
 

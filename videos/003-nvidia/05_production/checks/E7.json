@@ -5,18 +5,7 @@
  "duration_s": 977.91,
  "shots_per_min": 14.4,
  "fails": [],
- "warnings": [
-  "render black 167.4-169.1 s (check: intended black set?)"
- ],
- "render": {
-  "duration_s": 977.941,
-  "frozen_starts": [],
-  "black": [
-   [
-    167.433,
-    169.067
-   ]
-  ]
- },
+ "warnings": [],
+ "render": {},
  "verdict": "pass"
 }
