@@ -59,15 +59,15 @@ Les faits sont l'état trouvé sur le web le 20/12/2026, à vérifier en bloc A.
 
 ---
 
-## Ordre proposé
-1. Character.AI
-2. Crumbl
-3. Black Rifle Coffee
-4. OpenAI
-5. ASML
-6. Weil Gotshal
+## Ordre validé par Franco (20/12) : sujets validés, OpenAI en 2e
+1. Character.AI (lun 21)
+2. OpenAI (mar 22)
+3. Crumbl (mer 23)
+4. Black Rifle Coffee (jeu 24)
+5. ASML (ven 25)
+6. Weil Gotshal (sam 26)
 
-Les voies légères passent d'abord, l'actualité d'abord quand c'est serré.
+Encore ouverts : tes titres et ton OK sur les miniatures, à donner avant la génération du jour.
 
 **En réserve** : First Brands (153 000 vues), TSMC (« Why China and the US Can't Catch Up With TSMC », 160 000, ×220), Perplexity (« The Rise and Fall of Perplexity », 679 000).
 **Dix titres par sujet** : `ideas.md` (en anglais). **Les 18 miniatures détaillées** : `thumbnails.md`.

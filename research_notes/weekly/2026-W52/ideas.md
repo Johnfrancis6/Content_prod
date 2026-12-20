@@ -76,16 +76,15 @@ Hook / re-hook patterns (unchanged): H1 paradox + number · H2 cold open on the 
 
 ---
 
-## Priority order (proposal, to be confirmed by Franco)
-Ranking = pair strength (views of the matching outlier, closeness of match) ÷ effort; news-dependent ideas earlier when close.
-
-| Rank | Idea | Track | Pair views (score) | Effort |
-|---|---|---|---|---|
-| 1 | Character.AI | light | 835k (×46) + 588k (×9.6) | low, news |
-| 2 | Crumbl | light | 1.17M (×8.3) | low |
-| 3 | Black Rifle Coffee | light | 2.21M (×242) | low |
-| 4 | OpenAI | full | 728k (×216), 589k, 459k | high, news |
-| 5 | ASML | full | 2.73M (×348) | high, evergreen |
-| 6 | Weil Gotshal | light | 578k (×82) | low |
+## Priority order — **validated by Franco, 2026-12-20** (« je valide les sujets mais open ai en 2eme position »)
+| Day | Idea | Track | Pair views (score) |
+|---|---|---|---|
+| 1 · Mon 21 Dec | Character.AI | light | 835k (×46) + 588k (×9.6) |
+| 2 · Tue 22 Dec | OpenAI | full | 728k (×216), 589k, 459k |
+| 3 · Wed 23 Dec | Crumbl | light | 1.17M (×8.3) |
+| 4 · Thu 24 Dec | Black Rifle Coffee | light | 2.21M (×242) |
+| 5 · Fri 25 Dec | ASML | full | 2.73M (×348) |
+| 6 · Sat 26 Dec | Weil Gotshal | light | 578k (×82) |
+Holidays may shift days; the order holds. Still open: titles (Franco edits them) and thumbnail OK, due before each day's generation.
 
 **Reserve** (pair weaker or overlapping): First Brands (FT 153k ×23.5), TSMC ("Why China and the US Can't Catch Up With TSMC" 160k ×220; "Japan's New Chip Factory That Terrifies TSMC" 292k ×67), Perplexity ("The Rise and Fall of Perplexity" 679k ×25).
