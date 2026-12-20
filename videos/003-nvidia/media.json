@@ -1706,5 +1706,12 @@
   "drive_id": "1Y3HeMdXMhVtpzhLg4S3kWV8QEtQPupHj",
   "added": "2026-12-19",
   "by": "block D session 2 (mix v1 on final picture v4: voice + anchors + agent's effects and ambiences (20 Freesound CC0 files, D-98), no music yet (Franco's MA/MB/MC pending); -14.2 LUFS, -1.3 dBTP on the AAC file; stems in 06_sound/v1/stems/, effect files in 06_sound/sounds/)"
+ },
+ {
+  "path": "05_production/003-nvidia_final_v5_1080p.mp4",
+  "sha256": "00cc21d553873ea76db1e22d58e9a8c748dc74ad323179ef0809ddfbaba99274",
+  "drive_id": "1POQuIXyX8Locul3_6H_A5ETr6KwAL5zQ",
+  "added": "2026-12-20",
+  "by": "producer (D 3: animation pass, 10 sections re-rendered from direction/S01-S10, concatenated; audio stream copied from v4, timing unchanged)"
  }
 ]
