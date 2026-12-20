@@ -6761,7 +6761,7 @@
    ],
    "cast": [
     {
-     "char": "investor",
+     "char": "harvey-jones",
      "x": 760,
      "y": 920,
      "rest": "hold",
@@ -6822,7 +6822,7 @@
      "st": "kit",
      "t": "notif",
      "at": 687.957,
-     "x": 1240,
+     "x": 1300,
      "y": 560,
      "text": "THE WHITE HOUSE",
      "sub": "incoming call",
@@ -6855,7 +6855,7 @@
      "st": "kit",
      "t": "notif",
      "at": 691.655,
-     "x": 1240,
+     "x": 1300,
      "y": 420,
      "text": "Vice President JD Vance",
      "sub": "incoming call",
@@ -6866,7 +6866,7 @@
      "st": "kit",
      "t": "notif",
      "at": 694.655,
-     "x": 1240,
+     "x": 1300,
      "y": 280,
      "text": "Commerce \u00b7 Howard Lutnick",
      "sub": "incoming call",
@@ -6877,7 +6877,7 @@
      "st": "kit",
      "t": "notif",
      "at": 697.655,
-     "x": 1240,
+     "x": 1300,
      "y": 140,
      "text": "Treasury \u00b7 Scott Bessent",
      "sub": "incoming call",
@@ -6894,7 +6894,8 @@
      "h": 130,
      "text": "AP: three advisers helped persuade the board",
      "sub": "the vice president, the commerce secretary, the treasury secretary",
-     "size": 44
+     "size": 44,
+     "until": 707.505
     },
     {
      "st": "cards",
@@ -6906,7 +6907,8 @@
      "h": 140,
      "text": "Commerce officials (CBS News):",
      "sub": "export probes touching Nvidia slow and cautious",
-     "size": 46
+     "size": 46,
+     "until": 719.126
     },
     {
      "st": "cards",
@@ -7288,7 +7290,8 @@
      "h": 180,
      "text": "Steven Cheung, White House:",
      "sub": "\"President Trump was totally involved\u2026 We have to protect our geniuses.\"",
-     "size": 52
+     "size": 42,
+     "until": 773.284
     },
     {
      "st": "q",
@@ -11079,7 +11082,7 @@
    "block": "B08.02",
    "from": 688.357,
    "cam": {
-    "x": 980,
+    "x": 1060,
     "y": 590,
     "zoom": 1.6
    },
@@ -11122,7 +11125,7 @@
    "block": "B08.02",
    "from": 702.216,
    "cam": {
-    "x": 760,
+    "x": 610,
     "y": 548,
     "zoom": 2.6
    },
@@ -11139,7 +11142,7 @@
    "cam": {
     "x": 3560,
     "y": 420,
-    "zoom": 1.6
+    "zoom": 1.3
    },
    "size": "",
    "note": "slow and cautious",
@@ -11154,7 +11157,7 @@
    "cam": {
     "x": 3560,
     "y": 440,
-    "zoom": 2.0
+    "zoom": 1.5
    },
    "size": "insert",
    "note": "export probes",
@@ -11195,8 +11198,8 @@
    "from": 728.526,
    "cam": {
     "x": 3560,
-    "y": 860,
-    "zoom": 1.9
+    "y": 880,
+    "zoom": 1.55
    },
    "size": "insert",
    "note": "held in silence",
@@ -11313,7 +11316,7 @@
    "cam": {
     "x": 3560,
     "y": 340,
-    "zoom": 1.4
+    "zoom": 1.1
    },
    "size": "",
    "note": "the White House",
@@ -11328,7 +11331,7 @@
    "cam": {
     "x": 3560,
     "y": 360,
-    "zoom": 1.9
+    "zoom": 1.3
    },
    "size": "insert",
    "note": "protect our geniuses",
@@ -12174,7 +12177,7 @@
    "at": 783.829,
    "until": 792.219,
    "x": 1820,
-   "y": 820,
+   "y": 760,
    "n": 0.6,
    "text": "+31.5%",
    "color": "#161616"

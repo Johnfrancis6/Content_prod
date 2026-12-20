@@ -245,7 +245,7 @@
   "cast": [
    {
     "id": "bm",
-    "char": "investor",
+    "char": "harvey-jones",
     "st": "kit",
     "x": 760,
     "y": 920,
@@ -307,7 +307,7 @@
     "st": "kit",
     "t": "notif",
     "at": "@1+2.6",
-    "x": 1240,
+    "x": 1300,
     "y": 560,
     "text": "THE WHITE HOUSE",
     "sub": "incoming call",
@@ -340,7 +340,7 @@
     "st": "kit",
     "t": "notif",
     "at": "@2+0.6",
-    "x": 1240,
+    "x": 1300,
     "y": 420,
     "text": "Vice President JD Vance",
     "sub": "incoming call",
@@ -351,7 +351,7 @@
     "st": "kit",
     "t": "notif",
     "at": "@2+3.6",
-    "x": 1240,
+    "x": 1300,
     "y": 280,
     "text": "Commerce · Howard Lutnick",
     "sub": "incoming call",
@@ -362,7 +362,7 @@
     "st": "kit",
     "t": "notif",
     "at": "@2+6.6",
-    "x": 1240,
+    "x": 1300,
     "y": 140,
     "text": "Treasury · Scott Bessent",
     "sub": "incoming call",
@@ -379,7 +379,8 @@
     "h": 130,
     "text": "AP: three advisers helped persuade the board",
     "sub": "the vice president, the commerce secretary, the treasury secretary",
-    "size": 44
+    "size": 44,
+    "until": "@4"
    },
    {
     "st": "cards",
@@ -391,7 +392,8 @@
     "h": 140,
     "text": "Commerce officials (CBS News):",
     "sub": "export probes touching Nvidia slow and cautious",
-    "size": 46
+    "size": 46,
+    "until": "@5"
    },
    {
     "st": "cards",
@@ -433,7 +435,7 @@
     "st": "kit",
     "on": "bm",
     "size": "medium",
-    "dx": 220,
+    "dx": 300,
     "note": "the White House calls"
    },
    {
@@ -464,7 +466,8 @@
     "on": "bm",
     "size": "close",
     "push": 0.05,
-    "note": "no voicemail"
+    "note": "no voicemail",
+    "dx": -150
    },
    {
     "at": "@4",
@@ -473,7 +476,7 @@
      960,
      420
     ],
-    "zoom": 1.6,
+    "zoom": 1.3,
     "push": 0.04,
     "note": "slow and cautious"
    },
@@ -485,7 +488,7 @@
      440
     ],
     "size": "insert",
-    "zoom": 2.0,
+    "zoom": 1.5,
     "note": "export probes"
    },
    {
@@ -513,10 +516,10 @@
     "st": "cards",
     "on": [
      960,
-     860
+     880
     ],
     "size": "insert",
-    "zoom": 1.9,
+    "zoom": 1.55,
     "note": "held in silence"
    }
   ]
@@ -928,7 +931,8 @@
     "h": 180,
     "text": "Steven Cheung, White House:",
     "sub": "\"President Trump was totally involved… We have to protect our geniuses.\"",
-    "size": 52
+    "size": 42,
+    "until": "@4"
    },
    {
     "st": "q",
@@ -986,7 +990,7 @@
      960,
      340
     ],
-    "zoom": 1.4,
+    "zoom": 1.1,
     "push": 0.04,
     "note": "the White House"
    },
@@ -998,7 +1002,7 @@
      360
     ],
     "size": "insert",
-    "zoom": 1.9,
+    "zoom": 1.3,
     "note": "protect our geniuses"
    },
    {
@@ -1047,7 +1051,7 @@
     "at": "@1+1.5",
     "until": "B>",
     "x": 1820,
-    "y": 820,
+    "y": 760,
     "n": 0.6,
     "text": "+31.5%",
     "color": "#161616"
