@@ -92,7 +92,7 @@
 | 086 | 5:05.3 | 3.4 | B04.03 | - | push 0.05 | cut | the report |
 | 087 | 5:08.7 | 4.4 | B04.03 | - | push 0.04 | cut | a woman named Huang |
 | 088 | 5:13.1 | 4.1 | B04.03 | - | hold | cut | same surname |
-| 089 | 5:17.2 | 4.8 | B04.03 | medium | push 0.05 | cut | named, not proven |
+| 089 | 5:17.2 | 4.8 | B04.03 | - | hold | cut | named, not proven |
 | 090 | 5:22.0 | 5.6 | B04.03 | - | push 0.04 | cut | Megaspeed, Nvidia's answer |
 | 091 | 5:27.6 | 3.5 | B04.04 | - | push 0.05 | whip | tangled |
 | 092 | 5:31.0 | 3.3 | B04.04 | medium | push 0.05 | cut | pull less hard |
