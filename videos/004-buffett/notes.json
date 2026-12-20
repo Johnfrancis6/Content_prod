@@ -223,5 +223,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": "la planche de Buffett me va"
+ },
+ {
+  "id": "N0016",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "02_story/scenes_fr.md",
+  "severity": "minor",
+  "problem": "Who writes 004's scenes; how they are staged (D-100).",
+  "status": "closed",
+  "resolution": "Agent writes the scenes (action-first, calm and a little playful); phases animated apart before assembly; 2D / 3D toon / painted (Gemini prompts for Franco). Franco reviews scenes_fr.md before block C.",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "cette fois-ci tu te chargeras d'établir les scènes"
  }
 ]

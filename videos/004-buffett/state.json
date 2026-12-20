@@ -1,6 +1,6 @@
 {
  "video": "004-buffett",
- "stage": "block_B_scenes_pending",
+ "stage": "block_B_scenes_review",
  "locks": {
   "facts": 2,
   "script": null,
@@ -8,7 +8,7 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: scenes in 02_story/scenes_template_fr.md",
+ "waiting_for": "franco: review of 02_story/scenes_fr.md (D-100); painted backgrounds via Gemini prompts",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
