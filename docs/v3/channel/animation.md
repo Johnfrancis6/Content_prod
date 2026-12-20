@@ -44,6 +44,10 @@ A **reveal**: slow down just before (a longer hold), then cut to a close-up or a
 ## Acting vocabulary
 Profile/back views, seated, lectern, run, jump, typing, signing, counting, handshake, variants, comic symbols: see `channel/characters/README.md` § Session 15 (check sheet `PointsSheet`). Switch a view on a cut; one symbol per reaction.
 
+## Story and acting rhythm (Franco, 2026-12-20, D-110)
+- **More illustrative**: show what the narration says with characters and actions on screen; cards and paper alone only for a figure, a date or a quote, never for whole stretches.
+- **Characters do not wait for the narrator**: the pose "looks at the camera until the narrator finishes, then replies" is reduced, not removed (keep it for a punchline). Characters keep acting during the narration; a reply may follow the narration tightly or start on its last words.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.

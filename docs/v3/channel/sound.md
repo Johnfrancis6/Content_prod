@@ -22,6 +22,9 @@ Code: `system/sound_v3/` (`plan_fr.py`, `mix_v3.py`). Lessons: `channel/sound_le
 | **Ambience** | one per place, under the whole place; changes during the whip pan (0.3 s) | −25 to −27 LU, −3 dB under the voice |
 | **Gestures** (realistic, quiet) | key gestures only: typing, signing, handshake, counting notes, stamp, chair, steps on screen | −17 to −23 dB of peak |
 | **Comic symbols** (soft cartoon) | one small sound per symbol (?, sweat, anger, idea), on its pop-in (+0.02 s) | −12 to −14 dB |
+| **Writing** (D-110) | every chalk or handwriting stroke (`anim: write`): a chalk/pen sound for its whole duration | −16 to −20 dB |
+| **Pop-ins and contacts** (D-110) | each card, block or text that appears; each line (string, arrow, chart line) touching an object: a short soft tick/pop | −16 to −20 dB |
+| **Text / paper only scenes** (D-110) | calibrate against boredom: vary the sounds, keep them quiet, thin them out when elements pile up (≤ 1 per 0.5 s), give the scene a small rhythm rather than silence | — |
 | **Whip pan** | always one whoosh, centred on the whip | −9 dB |
 | **Impact + shake** | one low hit, ≤ 1 per scene; the music stops there | −5 dB |
 No sonic signature for now (the dime sounds stay unused; ask again later).
