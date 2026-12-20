@@ -988,5 +988,20 @@
   "resolution": "235 shots reviewed section by section; fixes listed in views/D3_corrections_fr.md; final v5; E7 pass, E3 0 fail after re-check.",
   "evidence": "05_production/003-nvidia_final_v5_1080p.mp4 (media.json); 05_production/checks/E3.json, E7.json",
   "franco": "Pas de liste, fais ta revue"
+ },
+ {
+  "id": "N0067",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "003 picture and mix",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-20: « on garde cette video telle quelle. les corectifs serviront aux prochaines videos. continue la suite »; music from Pixabay.",
+  "status": "closed",
+  "resolution": "Picture v5 + mix v2 kept as final; his notes became D-110 for the next videos; mix score not given (E8 recorded as accepted without score); next: block D session 4 packaging.",
+  "evidence": "06_sound/v2/003-nvidia_mix_v2_1080p.mp4; docs/DECISIONS.md D-110",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "on garde cette video telle quelle"
  }
 ]

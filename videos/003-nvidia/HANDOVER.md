@@ -13,13 +13,14 @@
 - Franco dropped MA (156 s), MB (107 s), MC (30 s, looped) in Drive `inbox/sounds/003-nvidia/` (copied to `06_sound/sounds/`). Mix: `mix_v3.py` on v5, 95/95 events placed, then +0.9 dB trim: **-14.0 LUFS, -2.4 dBTP** (`06_sound/measured.json`). Drive `06_sound/v2/003-nvidia_mix_v2_1080p.mp4` (`media.json`), FLAC stems in `06_sound/v2/stems/`.
 - **Waiting for Franco**: the 3 music sources (for `channel/licences.json`) and the mix score 1–5 + one sentence (then `sound_lessons.md`, E8).
 
-## (old) sound mix steps
-- Drive `inbox/sounds/003-nvidia/` still has no `MA`/`MB`/`MC` (checked 2026-12-20 ~01:05 UTC).
-- When they are there: `python3 videos/003-nvidia/06_sound/make_voice.py DIR` (DIR holds `voice.wav`, `anchors/`), copy `06_sound/sounds/*.wav` and Franco's three files into DIR, `python3 system/sound_v3/mix_v3.py videos/003-nvidia/06_sound/sound.plan.json DIR OUT --video 003-nvidia_final_v5_1080p.mp4` (animatic timing unchanged: no need to re-run `build_plan.py`). Register the music (source + licence) in `channel/licences.json`; ask Franco the mix score (1–5); E8.
-- Then block D session 4: packaging (thumbnails, description, chapters, subtitles, Shorts), upload folder `00_PUBLISH/`, V4.
+## Franco, 2026-12-20 (after the mix)
+- « on garde cette video telle quelle » : picture v5 + mix v2 are final (N0067). Music: Pixabay (LIC-PIX entries in `channel/licences.json`, track page URLs still to note). No mix score given.
+- His remarks became **D-110** for the next videos (sound on writing/pop-ins/contacts, characters do not wait for the narrator, more illustrative story); 003 is not changed.
 
-## Open for Franco
-- His 3 music files MA (tension), MB (story/energy), MC (grave) with source; a look at v5 (`views/D3_corrections_fr.md`); F006 source gap (The Information, Nov 17) still open.
+## Next: block D session 4 — packaging (003 had no P stage: titles and thumbnails are chosen now)
+- Final file for publication: `06_sound/v2/003-nvidia_mix_v2_1080p.mp4` (Drive id 14K5MQ4-fJW5ryHs0dMUhsq9iNJKBEmMC).
+- Steps (`docs/v3/blocks/D.md` step 3–4): 10–30 titles by category + 2–3 thumbnail concepts described in French → Franco picks; build 3 thumbnails; description with sources + chapters; English subtitles (from `04_audio`/lips timing); end screen + playlist; 2–3 Shorts; E9 clearance; Drive `videos/003-nvidia/00_PUBLISH/` (final mp4, thumbnail, subtitles, description, titles, upload guide) + `docs/` + `README.md`; V4.
+- Open: Pixabay page URLs for MA/MB/MC; F006 source gap (The Information, Nov 17).
 
 ## Next session prompt
-« Tu es la session bloc D, session 3 bis (mix son sur la v5) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/D.md, docs/v3/channel/sound.md et videos/003-nvidia/HANDOVER.md. L'image finale est 05_production/003-nvidia_final_v5_1080p.mp4. Vérifie que Franco a déposé MA, MB, MC dans Drive inbox/sounds/003-nvidia/, puis refais le mix sur la v5 (make_voice.py, mix_v3.py), enregistre les licences, demande la note du mix (1–5), E8. Reste dans le tour pendant les longs rendus. Committe et pousse sur la branche claude/zealous-hopper-deag6z. Parle à Franco en français. »
+« Tu es la session bloc D, session 4 (packaging et publication) de la vidéo 003-nvidia (v3). Lance bash docs/v3/setup.sh, git pull --rebase, system/bin/wd-ci. Lis CLAUDE.md, docs/v3/overview.md, docs/v3/sessions.md, docs/v3/blocks/D.md et videos/003-nvidia/HANDOVER.md. La vidéo finale est 06_sound/v2/003-nvidia_mix_v2_1080p.mp4 (image v5 + mix v2, gardée telle quelle par Franco). La 003 n'a pas eu d'étape P : propose d'abord à Franco les titres par catégorie et 2–3 miniatures décrites en français, puis construis le paquet (miniatures, description avec sources et chapitres, sous-titres, écran de fin, Shorts), E9, le dossier Drive 00_PUBLISH/ et V4. Committe et pousse sur la branche claude/zealous-hopper-deag6z. Parle à Franco en français. »
