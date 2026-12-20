@@ -30,7 +30,7 @@ Contact sheets (21 thumbnails, hqdefault from YouTube): Drive `research_notes/we
 5. **Two-part layout**: text/face left, object right (left-to-right reading = cause → effect).
 6. Flat illustration (Tradeoff Layer 2.73M) works as well as photos: our generated cartoon style is not a handicap.
 
-## Step 6 — 3 thumbnail ideas per video · v2 (D-109: built on each idea's validated pair)
+## Step 6 — 3 thumbnail ideas per video · v3 (tech only; v2 non-tech sections in Git history, commit 82be2b2) (D-109: built on each idea's validated pair)
 v1 ideas (channel-angle) are in Git history (commit f9932c6). Each idea: **A = the pair's composition, closest copy** · **B and C = variants of the same pattern**. Format: composition · face/object · text · colour · what is taken from the pair.
 
 ### 1. Character.AI — pair: c.ai icon as hero (JunkBondInvestor 588k) + "which AI goes bankrupt first" (MonkeyExplains 835k)
@@ -38,29 +38,29 @@ v1 ideas (channel-angle) are in Git history (commit f9932c6). Each idea: **A = t
 - **B — Dominoes.** Left: a cartoon investor face, hand on cheek (shock); right: a row of AI app icons as dominoes, the c.ai one already fallen. Text: **"IT'S STARTED."** White, flat. Taken: MonkeyExplains dominoes layout.
 - **C — For sale.** The c.ai icon on an auction block with a "$20M" tag, a Disney-style castle silhouette (no logo) in the background. Text: **"SOLD FOR PARTS?"** Dark navy, red tag. Taken: icon-as-hero + amount.
 
-### 2. Crumbl — pair: pink box big left + face + "WHAT WENT WRONG?!" (Girdley 1.17M)
-- **A — The box.** Left 50 %: open pink Crumbl box with 4 cookies, one bitten; right: caricature franchisee looking at it, doubtful; red arrow to the box. Text bottom: **"WHAT HAPPENED?!"** Bright pink. Taken: the pair's composition.
-- **B — Crumbling cookie.** One giant cookie breaking into crumbs over a red falling chart line. Text left: **"NOBODY BUYS IT"**. Pink/white. Taken: product hero + decline line (lane pattern).
-- **C — Empty store.** Crumbl storefront, empty queue posts, "FOR SALE" sign; pink box on the kerb. Text: **"WHY NOBODY?"** Pink/grey dusk. Taken: product + store, "why nobody" wording.
-
-### 3. Black Rifle Coffee — pair: face centre + product pouring + storefront + red line "−97%" (Moran 2.21M)
-- **A — The pour.** Centre: caricature founder (beard, cap) grimacing, pouring a coffee can that drains out; right: Black Rifle storefront; red chart line diving across the top with **"−9X%"** (exact figure from facts). Taken: the pair's composition, founder caricature instead of presenter.
-- **B — Penny stock.** A coffee bag with a $1 coin jammed in it, NYSE-style warning stamp "BELOW $1". Text: **"$1 COFFEE"**. Black/red. Taken: product + number.
-- **C — Flag fades.** The brand's coffee can with its flag design fading to grey, red down arrow. Text: **"WHAT HAPPENED?"** Dark, red. Taken: product hero + decline code.
-
-### 4. OpenAI — pair: Altman face ≈ 50 % + cracked logo + red falling chart + red banner (Finance Bureau 728k)
+### 2. OpenAI — pair: Altman face ≈ 50 % + cracked logo + red falling chart + red banner (Finance Bureau 728k)
 - **A — Cracking.** Caricature Altman, worried, centre-right; OpenAI logo behind him cracked; red chart line falling through. Red banner: **"$45B GONE"**. White/red. Taken: the pair's composition.
 - **B — Burning wallet.** Altman caricature holding a wallet on fire. Text: **"$45B PROBLEM"**. Black/orange. Taken: face + amount + verdict (Silicon Money pattern).
 - **C — Two faces.** Altman and an investor caricature (generic, no real investor face), red-tinted, side by side; amount left, verdict right: **"$45B … GONE?"** Black/red. Taken: Silicon Money "$65B GONE." layout (673k).
 
-### 5. ASML — pair: flat cartoon, puzzled exec left, "?", ASML logo top, machine right, crossed-out blueprint (Tradeoff Layer 2.73M)
+### 3. Perplexity — pair: worried face + logo in hands + fire + "The End" box (Garvit Goyal 679k); reversed to match the facts
+- **A — The logo glued back.** Left: cartoon founder caricature (glasses, beard) holding the Perplexity logo cracked then taped together; background: a building that was burning, now with a green rising arrow through the smoke. Red box crossed out: ~~"The End"~~ → **"NOT THE END"**. Red → green. Taken: the pair's composition, verdict reversed.
+- **B — The chart that bounces.** A revenue line that dives into a "DEAD" tombstone then shoots up off the frame; Perplexity logo on top. Text: **"$750M COMEBACK"** (figure to verify). White/green. Taken: decline code, flipped.
+- **C — David vs Google.** Tiny Perplexity logo with a slingshot facing a giant Google-coloured "G" (logo nominative). Text: **"STILL HERE"**. Bright. Taken: logo-as-character (MonkeyExplains dominoes).
+
+### 4. ASML — pair: flat cartoon, puzzled exec left, "?", ASML logo top, machine right, crossed-out blueprint (Tradeoff Layer 2.73M)
 - **A — The copy that fails.** Left: cartoon Chinese engineer (generic, no real person) holding a blueprint with a red X, puzzled; right: white ASML machine; ASML logo top right; big "?". Text: **"CAN'T COPY"**. White/blue flat. Taken: the pair's composition, new stake (China).
 - **B — Only one.** Map of the world, every country grey except a glowing Netherlands chip. Text: **"ONLY ONE"**. Black/green. Taken: Newsthink map composition (4.47M).
 - **C — The droplet.** Close-up of a tin droplet hit by a pink laser inside the machine. Text: **"NOBODY ELSE"**. Deep blue/pink. Taken: mystery-machine object (Veritasium-style).
 
-### 6. Weil Gotshal — pair: justice symbol + flag, dark wood, short title (Bloomberg 578k); amount poster (Long Reads)
-- **A — Lady Justice falls.** A Lady Justice statue tipping over on a law-library background, one scale pan full of money flying off. Text: **"$2B COLLAPSE"**. Dark wood/red. Taken: Bloomberg justice-symbol composition + amount.
-- **B — Poster.** Flat illustrated silhouette of a lawyer in navy suit, red tie, cream background. Text: **"95 YEARS. WEEKS."** Cream/navy. Taken: Long Reads poster style.
-- **C — Two tombstones.** "LEHMAN 2008" and "WEIL 1931–2026". Text: **"THEIR TURN"**. Navy/moonlight. Taken: amount-less verdict variant (kept from v1, Franco may drop).
+### 5. Huawei — pair: chip close-up, Huawei vs Nvidia, red/gold (Tech Meets East ×269, Bloomberg Originals 751k)
+- **A — 0 %.** Left: a red Huawei Ascend-style chip (generic) glowing; right: a green Nvidia chip (logo nominative) greyed out with a big **"0%"** over the China map. Text: **"CHINA: 0%"**. Red/gold vs grey. Taken: chip-vs-chip + number.
+- **B — The banned company.** Caricature of a Huawei engineer (generic, no real person) holding up a chip, a torn US ban notice "2019" under his feet. Text: **"BANNED. WINNING."** Red/black. Taken: face + chip (Tomorrow Engineered).
+- **C — The map.** China map in red made of chips, a green Nvidia logo being pushed out at the border. Text: **"TOOK IT"**. Red/green. Taken: Newsthink-style map composition.
+
+### 6. TSMC — pair: Japan vs TSMC factory + flags + worried face (rubenfoto1 292k), "can't catch up" (TaiwanPlus ×220)
+- **A — The race.** Left: a Japanese factory (Rapidus-style, generic) with a small flag, a runner panting; right: a huge TSMC fab (logo nominative) far ahead at the finish line, Taiwan flag. Text: **"NOT CLOSE"**. Blue/red, bright. Taken: Japan-vs-TSMC composition, true outcome.
+- **B — 70 %.** A silicon wafer as a pie chart, 70 % glowing TSMC red, slivers for Samsung, Intel, Japan. Text: **"70%"**. Dark blue. Taken: one big symbol + number.
+- **C — The cheque.** A giant "¥" cheque with "billions" sliding into a factory, a "2028?" sign blinking. Text: **"WILL IT WORK?"** White/red. Taken: amount + stakes.
 
 Total: 18 ideas. Generated on each video's day only (D-104).

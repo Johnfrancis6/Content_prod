@@ -1,9 +1,11 @@
-# Les 6 sujets retenus — semaine 2026-W52 · version 2
+# Les 6 sujets retenus — semaine 2026-W52 · version 3 (tech seulement)
 
-Rapport pour Franco (20 décembre 2026), refait après ta remarque : « évite de suivre les caractéristiques de la chaîne de manière stricte, le besoin est qu'on veut valider la demande d'un sujet dans un packaging donné » (règle D-109).
-**Ce qui change** : chaque sujet est retenu parce qu'une vidéo a déjà prouvé qu'il marche **avec ce titre-là et cette miniature-là**. On reprend la formule du titre et la composition de la miniature, avec nos changements (règle de copie D-103). L'angle « à qui est l'argent » de la chaîne n'est plus un filtre.
-**Les changements de liste** : Black Rifle Coffee entre (2,2 M de vues) ; First Brands passe en réserve (meilleure preuve : 153 000 vues seulement). Tous les titres et miniatures sont refaits sur la vidéo qui prouve la demande.
-Les faits sont l'état trouvé sur le web le 20/12/2026, à vérifier en bloc A. Score : ×10 = dix fois les vues habituelles de la chaîne.
+Rapport pour Franco (20 décembre 2026).
+- **Version 2** : chaque sujet est retenu parce qu'une vidéo a déjà prouvé qu'il marche **avec ce titre et cette miniature-là** (D-109).
+- **Version 3** : tu as demandé de remplacer les sujets hors tech par des sujets tech. Crumbl, Black Rifle Coffee et Weil Gotshal sont remplacés par **Perplexity, Huawei et TSMC**. Tu avais validé les sujets avec OpenAI en 2e position : c'est gardé.
+- **J'ai aussi testé** Intel et Broadcom : aucune vidéo-preuve assez forte (moins de 130 000 vues sur une vidéo longue). Ils sont écartés.
+
+Les faits viennent du web au 20/12/2026 et seront vérifiés en bloc A. Score : ×10 = dix fois les vues habituelles de la chaîne.
 
 ---
 
@@ -15,24 +17,7 @@ Les faits sont l'état trouvé sur le web le 20/12/2026, à vérifier en bloc A.
 **Titre proposé.** *The First AI Company Just Went Bankrupt* (secours : *Character.AI Is Bankrupt. Who's Next?*)
 **Miniatures.** A : l'icône fissurée, « FIRST TO FALL » · B : des icônes d'IA en dominos, celle de c.ai déjà tombée, « IT'S STARTED. » · C : l'icône aux enchères, étiquette 20 M$, « SOLD FOR PARTS? »
 
-## 2. Crumbl
-**La preuve.** « Why nobody eats Crumbl Cookies anymore » : 1,17 M de vues (×8,3), septembre 2026. La miniature : la boîte rose en grand à gauche, un visage qui la regarde, une flèche rouge, « WHAT WENT WRONG?! ». La formule « Why nobody … anymore » remplit aussi l'autocomplétion YouTube.
-**L'histoire.** Plus de 1 000 boutiques en franchise grâce à TikTok. Les ventes par boutique passent de 1,84 M$ (2022) à 1,14 M$ (2025). Il reste 985 boutiques le 15 décembre 2026, et les fondateurs sont partis. Les commentaires parlent du cookie à 6 $ et de l'écran de pourboire.
-**Question centrale.** Pourquoi les gens ont-ils arrêté de faire la queue pour le cookie le plus viral d'Amérique ?
-**Voie.** Légère (≈ 15 min).
-**Titre proposé.** *Why Nobody Buys Crumbl Anymore* (secours : *The $6 Cookie Nobody Wants Anymore*)
-**Miniatures.** A : la boîte rose et un franchisé dubitatif, « WHAT HAPPENED?! » · B : un cookie qui s'effrite sur une courbe rouge, « NOBODY BUYS IT » · C : la boutique vide à vendre, « WHY NOBODY? »
-
-## 3. Black Rifle Coffee (nouveau)
-**La preuve.** « The Rise and Fall of Black Rifle Coffee » : 2,21 M de vues (×242), 1er octobre 2026. La miniature : un visage dégoûté au centre, une canette qui se vide, la boutique à droite, une courbe rouge qui plonge avec « −97% ». Les vidéos sur le même modèle marchent aussi : Yeezy 600 000, TOMS 500 000.
-**L'histoire.** Une marque de café fondée par d'anciens militaires, devenue célèbre par ses pubs patriotiques sur YouTube (des vidéos à 10 M de vues), entre en bourse en 2022. Ensuite : marges écrasées par le prix du café et les droits de douane, ventes directes en baisse, marque politisée. En 2026, l'action passe sous 1 $ et la bourse de New York envoie un avertissement (à vérifier).
-**Question centrale.** Comment la marque de café aux millions de fans s'est-elle retrouvée à moins d'un dollar l'action ?
-**Voie.** Légère (≈ 15–18 min).
-**Titre proposé.** *What Happened to Black Rifle Coffee?* (secours : *From Viral Ads to a $1 Stock*)
-**Miniatures.** A : caricature du fondateur qui vide une canette, la boutique, la courbe rouge avec le vrai pourcentage · B : un sac de café avec une pièce de 1 $ et un tampon « BELOW $1 », « $1 COFFEE » · C : la canette au drapeau qui pâlit, « WHAT HAPPENED? »
-**Risque.** Un concurrent l'a fait il y a 11 semaines. On parie que la demande n'est pas épuisée ; notre avance : les chiffres de 2026.
-
-## 4. OpenAI
+## 2. OpenAI
 **La preuve.** « OpenAI Is FALLING Apart And Sam Altman Is Panicking » : 728 000 vues (×216). La même formule gagne plusieurs fois : « OpenAI's Financial Crisis Keeps Getting Worse », 589 000 (×32), et « …is Worse Than You Think », 459 000 (×25). La miniature : le visage d'Altman à moitié de l'image, le logo fissuré, une courbe rouge, un bandeau de 2–3 mots. Recherches tapées : « openai losing / burning / out of money ».
 **L'histoire.** Environ 45 milliards brûlés en 2026, soit 80 % de plus que prévu. La levée de 20 milliards n'est toujours pas bouclée, et des dirigeants sont partis.
 **Question centrale.** OpenAI est-elle vraiment en train de manquer d'argent ?
@@ -40,7 +25,16 @@ Les faits sont l'état trouvé sur le web le 20/12/2026, à vérifier en bloc A.
 **Titre proposé.** *Sam Altman's $45 Billion Problem* (secours : *OpenAI's Money Crisis Just Got Worse*)
 **Miniatures.** A : caricature d'Altman inquiet, logo fissuré, courbe rouge, « $45B GONE » · B : Altman avec un portefeuille en feu, « $45B PROBLEM » · C : Altman et un investisseur anonyme teintés de rouge, « $45B … GONE? »
 
-## 5. ASML
+## 3. Perplexity
+**La preuve.** « The Rise & Fall of Perplexity : What Really Happened » : 679 000 vues (×25), novembre 2026, et « The Rise & Fall of Perplexity » : 455 000 (×20). La miniature : un visage inquiet, le logo fissuré tenu dans les mains, un immeuble en feu, « The End » dans un cadre rouge.
+**Attention, les faits retournent le packaging.** En décembre 2026, Perplexity ne s'effondre pas : son chiffre d'affaires annualisé passe de moins de 250 M$ (janvier) à plus de 750 M$ (août) grâce à son agent « Computer », et Nvidia discuterait d'un investissement à plus de 30 milliards (à vérifier). Il y a eu des revers : l'accord avec Snap annulé, des failles dans le navigateur Comet, les procès des éditeurs. On garde donc la formule prouvée, ascension et chute, mais **dans l'ordre vrai** : tout le monde l'a dite morte, puis elle a triplé.
+**Question centrale.** Tout le monde disait Perplexity finie : comment a-t-elle triplé son chiffre d'affaires en huit mois ?
+**Voie.** Légère (≈ 15 min).
+**Titre proposé.** *The Fall and Rise of Perplexity* (secours : *Perplexity Was Supposed to Die. It Tripled Instead.*)
+**Miniatures.** A : le fondateur caricaturé avec le logo recollé au scotch, une flèche verte dans la fumée, « NOT THE END » · B : une courbe qui plonge dans une tombe « DEAD » puis remonte, « $750M COMEBACK » · C : le petit logo Perplexity avec une fronde face à un « G » géant, « STILL HERE »
+**Risque.** Le packaging retourné est moins prouvé que « la chute » seule. On vérifie d'abord les chiffres de 2026.
+
+## 4. ASML
 **La preuve.** « Why No One Can Copy ASML? » : 2,73 M de vues (×348), octobre 2026. La miniature, en dessin plat : un dirigeant perplexe à gauche, un « ? », le logo ASML, la machine blanche, un plan barré de rouge. Aussi : Newsthink 4,47 M, CNBC 4,28 M, et l'autocomplétion « why no one can copy asml ».
 **L'histoire.** C'est la seule entreprise au monde qui fabrique les machines EUV, par lesquelles passe toute puce avancée. Nikon et Canon ont abandonné, et la Chine essaie malgré les interdictions d'export.
 **Question centrale.** Pourquoi personne, ni Nikon, ni Canon, ni la Chine, ne peut copier une entreprise néerlandaise ?
@@ -48,26 +42,34 @@ Les faits sont l'état trouvé sur le web le 20/12/2026, à vérifier en bloc A.
 **Titre proposé.** *Why China Can't Copy ASML* : même formule, enjeu nouveau (secours : *Why the World Can't Copy ASML*).
 **Miniatures.** A : un ingénieur perplexe avec un plan barré, la machine ASML, « CAN'T COPY » · B : la carte du monde toute grise sauf les Pays-Bas qui brillent, « ONLY ONE » · C : la goutte d'étain frappée par le laser, « NOBODY ELSE »
 
-## 6. Weil Gotshal
-**La preuve.** « Why America's Biggest Law Firms Keep Collapsing » (Bloomberg TV) : 578 000 vues (×82), 12 décembre 2026, et « Why a $2 Billion Law Firm Suddenly Collapsed » (Odd Lots) : 130 000 (×114). La miniature : un symbole de la justice, un drapeau, du bois sombre.
-**L'histoire.** Ce cabinet de 1931, 2,1 milliards de chiffre d'affaires, avocat de la faillite de Lehman, vote sa fermeture le 28 octobre 2026. Ses associés stars sont partis avec leurs clients et la fusion a échoué.
-**Question centrale.** Pourquoi un cabinet de 2 milliards s'effondre-t-il en quelques semaines ?
-**Voie.** Légère (≈ 14–16 min).
-**Titre proposé.** *Why a 95-Year-Old Law Firm Collapsed in Weeks* (secours : *The Law Firm That Buried Lehman Just Buried Itself*)
-**Miniatures.** A : Lady Justice qui bascule, la balance qui perd son argent, « $2B COLLAPSE » · B : affiche d'un avocat en silhouette, « 95 YEARS. WEEKS. » · C : deux tombes Lehman et Weil, « THEIR TURN »
-**Risque.** La preuve la plus faible des six : une seule grosse vidéo, sur une chaîne télé de 3,4 M d'abonnés.
+## 5. Huawei
+**La preuve.** « How China Is Trying to Catch Up on AI Chips » (Bloomberg Originals) : 751 000 vues (×24), 11 décembre 2026. La formule « la puce Huawei qui fait paniquer Nvidia » gagne à chaque fois sur une chaîne (×269, ×205) ; « Huawei's 5nm Chip Just Made TSMC's 2nm Look Like a JOKE! » : 206 000 (×47). La miniature : la puce en gros plan, Huawei contre Nvidia, en rouge et or.
+**L'histoire.** Coupé de la technologie américaine en 2019, Huawei attend environ 12 milliards de revenus de puces d'IA en 2026. Jensen Huang dit que la part de Nvidia en Chine est tombée à zéro. Pourtant, ses puces restent derrière : l'Ascend 950 vaudrait environ la moitié d'une H100 (Epoch AI), et elle est fabriquée par SMIC sans machine EUV. Les faits sont à vérifier. On évite les exagérations des vidéos concurrentes.
+**Question centrale.** Comment Huawei a-t-il pris le marché chinois de Nvidia avec des puces encore en retard ?
+**Voie.** Complète (≈ 18 min).
+**Titre proposé.** *Nvidia's China Share Is Zero. Huawei Took It.* (secours : *The US Tried to Kill Huawei. It Built This Instead.*)
+**Miniatures.** A : une puce Huawei rouge qui brille face à une puce Nvidia grisée, « 0% » sur la carte de la Chine, « CHINA: 0% » · B : un ingénieur caricaturé (anonyme) qui brandit une puce, l'avis d'interdiction de 2019 déchiré sous ses pieds, « BANNED. WINNING. » · C : la carte de la Chine faite de puces rouges qui pousse le logo Nvidia dehors, « TOOK IT »
+**Risque.** La 003 (Nvidia) parle aussi de la Chine. Je relis son script avant la recherche pour ne pas répéter.
+
+## 6. TSMC
+**La preuve.** « Japan's New Chip Factory That Terrifies TSMC » : 292 000 vues (×67), septembre 2026 ; « Japan Just Built What TSMC Feared Most » : 186 000 (×42) ; « Why China and the US Can't Catch Up With TSMC » (TaiwanPlus) : 160 000 (×220). La miniature : l'usine japonaise, les drapeaux, un visage inquiet.
+**Attention, les faits corrigent le packaging.** Rapidus, le pari d'État japonais sur les puces 2 nm, a pris des mois de retard (TrendForce, novembre 2026), et son objectif de 2028 est menacé. TSMC détient environ 70 % du marché et fabrique en 2 nm depuis fin 2025 (à vérifier). « TSMC terrifié » serait faux. On garde le sujet Japon contre TSMC et la formule « personne ne rattrape TSMC », que les faits confirment.
+**Question centrale.** Le Japon, les États-Unis et la Chine ont dépensé des milliards pour rattraper TSMC : pourquoi personne n'est-il proche ?
+**Voie.** Légère (≈ 15 min, centrée sur les challengers ; ASML couvre les machines).
+**Titre proposé.** *Japan Bet Billions to Beat TSMC. It's Not Working.* (secours : *Why Nobody Can Catch TSMC*)
+**Miniatures.** A : une course, l'usine japonaise essoufflée et l'usine TSMC loin devant, « NOT CLOSE » · B : une plaquette de silicium en camembert, 70 % pour TSMC, « 70% » · C : un chèque géant en yens qui entre dans une usine, panneau « 2028? », « WILL IT WORK? »
+**Doublon possible.** ASML et TSMC disent tous deux « personne ne peut copier / rattraper ». Je les ai espacés de deux jours. Tu peux aussi passer ASML sur son titre de secours, *Why the World Can't Copy ASML*.
 
 ---
 
-## Ordre validé par Franco (20/12) : sujets validés, OpenAI en 2e
-1. Character.AI (lun 21)
-2. OpenAI (mar 22)
-3. Crumbl (mer 23)
-4. Black Rifle Coffee (jeu 24)
-5. ASML (ven 25)
-6. Weil Gotshal (sam 26)
+## Ordre proposé (v3)
+1. Character.AI (lun 21) : fixé par toi en tête
+2. OpenAI (mar 22) : fixé par toi en 2e
+3. Perplexity (mer 23) : voie légère
+4. ASML (jeu 24) : la preuve la plus forte (2,73 M)
+5. Huawei (ven 25)
+6. TSMC (sam 26) : espacé d'ASML
 
-Encore ouverts : tes titres et ton OK sur les miniatures, à donner avant la génération du jour.
-
-**En réserve** : First Brands (153 000 vues), TSMC (« Why China and the US Can't Catch Up With TSMC », 160 000, ×220), Perplexity (« The Rise and Fall of Perplexity », 679 000).
-**Dix titres par sujet** : `ideas.md` (en anglais). **Les 18 miniatures détaillées** : `thumbnails.md`.
+**En réserve** : les sujets hors tech de la v2 (Black Rifle Coffee 2,21 M, Crumbl 1,17 M, Weil Gotshal 578 000) et First Brands.
+**Encore ouverts** : tes titres et ton OK sur les miniatures, avant la génération du jour.
+**Dix titres par sujet** : `ideas.md`. **Miniatures détaillées** : `thumbnails.md`.
