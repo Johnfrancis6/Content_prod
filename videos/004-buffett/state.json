@@ -1,6 +1,6 @@
 {
  "video": "004-buffett",
- "stage": "block_B_scenes_review",
+ "stage": "block_C_ready",
  "locks": {
   "facts": 2,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: review of 02_story/scenes_fr.md (D-100); painted backgrounds via Gemini prompts",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-20T01:30:00Z"
+ "updated": "2026-12-20T02:30:00Z"
 }

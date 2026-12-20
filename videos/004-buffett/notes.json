@@ -253,5 +253,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": "pas de changement sur les personnages, je parle des images gemini, elles doivent correspondre au style de la chaîne"
+ },
+ {
+  "id": "N0018",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "02_story/scenes_fr.md",
+  "severity": "minor",
+  "problem": "Scenes written by the agent (D-100): Franco's review before block C.",
+  "status": "closed",
+  "resolution": "Scenes approved as written (42 phases, 2D / 3D / DÉCOR); 11 backgrounds on Drive.",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "Valider les scènes"
  }
 ]
