@@ -17,7 +17,7 @@
 
 ## Note from B 1 for C 2 (2026-12-20, after the system v3.2 session)
 - System v3.2 is in (D-102…D-108): generated thumbnails, loosened rules, bible rewritten. Read the new bible parts you need.
-- 3 generated T1 thumbnails: `07_publish/thumbnails/T1_gen_A/B/C.png` (Drive, media.json). Franco picks later; the hook must match the picked one.
+- 3 generated T1 thumbnails: `07_publish/thumbnails/T1_gen_A/B/C.png` (Drive, media.json). **Franco picked B** (Buffett burning a banknote, big 'RULE #1', dark red; N0047); A = Test & Compare variant. The hook (A2–A3) should show Buffett holding a burning bill, as on B.
 - `research_notes/yt/warren-buffett_2026-12-20/report.md` shows news videos on Buffett's death (1 Dec 2026, already verified: F001) and on **his will (15 Dec 2026)**. The will is not in `facts.json`: if the script uses it (hook or ending), research and add it as a new fact with a quick independent check (overview rule 2a).
 
 ## Next step: C 2 (voice), when Franco's files are there

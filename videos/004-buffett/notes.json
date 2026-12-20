@@ -688,5 +688,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": null
+ },
+ {
+  "id": "N0047",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "07_publish/thumbnails/T1_gen_B.png",
+  "severity": "minor",
+  "problem": "Pick among the 3 generated T1 thumbnails.",
+  "status": "closed",
+  "resolution": "Thumbnail B: big 'RULE #1' text left, Buffett burning a banknote, dark red background. A kept as Test & Compare variant (agent's proposal); C advised against (tombstone look, two weeks after his death). The hook should echo B: Buffett holding a burning bill.",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "Miniature B"
  }
 ]
