@@ -1,0 +1,88 @@
+# Brief — system v3.2: generated images, weekly growth program, lighter sound
+
+Written 2026-12-20 by session 004-buffett · B 1 from Franco's request in chat (quoted at the end). For a new **system session** (not counted per video).
+
+## Goal
+Make each Whose Dime video more likely to perform (clicks, retention) and cheaper in Franco's time. Images and thumbnails get generated instead of hand-coded. A weekly program feeds packaging with patterns from videos that already work. Sound stops eating Franco's time.
+
+## Read first
+CLAUDE.md, `docs/v3/overview.md`, `docs/v3/sessions.md`, `docs/v3/blocks/A.md`, `D.md`, `docs/v3/channel/characters.md`, `sound.md`, `research_notes/concurrence/chaines_a_succes_2026-12-18_fr.md`. Search `docs/DECISIONS.md` for D-92, D-94, D-97, D-98, D-100, D-101 (never read it whole).
+
+## Franco's decisions (2026-12-20; write them into DECISIONS.md with the next free ids, his words quoted)
+1. **Thumbnails are generated** (image model), no longer drawn by hand in code. The agent may only edit or retouch generated images (crop, text, colour, compositing). This supersedes the "code-drawn" part of D-101; the rule "thumbnail made at P" stays.
+2. **Complex images and scenes are generated** too. Characters keep the sticker style. To caricature better, the agent may generate images of a character as a **reference** before building it in code.
+3. Every image must be **clear and sharp**.
+4. For each video Franco sends **thumbnail ideas as suggestions**, not orders. The agent uses them to write the thumbnail prompts.
+5. For each video the system **researches the best-performing existing videos** on the subject. The aim is patterns and aspects that raise performance (titles, thumbnails, hooks, structure, length), never copied content.
+6. **Weekly program**, starting this week:
+   - Week N: trend watch (themes working now), demand study, packaging of **6 ideas**.
+   - Week N+1: build the thumbnails of those 6 ideas, **3 test variants each**, in priority order. Before that, research which thumbnails work.
+7. **Sound**:
+   - Franco will look for **1–2 music tracks for the whole channel**. This replaces the 3 tracks per video of D-98.
+   - Sound effects are placed by the system itself.
+8. The agent **proposes improvements often**, to the system or the content.
+9. YouTube: Franco has an API key. If other access (analytics, OAuth) would go further, write him step-by-step instructions in French so he can grant it.
+
+## Measured so far
+- `YOUTUBE_API_KEY` is set in the environment and answered a `videos.list` call. Measured 2026-12-20 by B 1, value never printed.
+- `generativelanguage.googleapis.com` is proxy-authenticated. On 2026-12-20, `models.list` returned image models (`gemini-2.5-flash-image`, `gemini-3-pro-image`, `gemini-3.1-flash-image`, …).
+- Franco generated 11 backgrounds for 004 in the Gemini app with `videos/004-buffett/05_production/prompts/gemini_004_fr.md`. The 2nd try matched the channel style (style text v2, Buffett sheet attached as reference). Output: 1344×756, drawn frame cropped by the agent. Measured 2026-12-20.
+- 3D toon renders here only with `--gl=swangle`. Tested 2026-12-20, see `videos/004-buffett/HANDOVER.md`.
+- `freesound.org` is proxy-authenticated (used for 003's effects, D-98).
+
+## Not verified (test before relying on it)
+- **Image generation by API**: does it work here, and at what daily quota and output resolution? D-92 measured a Gemini image quota of 0 on 2026-12-13. Test with one real request per model.
+- Recognisable real people and text rendering in generated thumbnails.
+- YouTube Data API daily quota (default 10,000 units, search = 100 units). Check the Google docs and the console numbers Franco can see.
+- What YouTube Analytics (CTR, retention) needs: OAuth by the channel owner. Check the official docs before writing Franco's instructions.
+
+## Do first, and why
+Generate 2 images via the API: one 004 thumbnail variant from concept T1 (Buffett recognisable, sticker style, "RULE #1"), and one complex scene background. Measure success, time, resolution and sharpness. Generated images are the base of most of this brief. If the API refuses, fall back to the "prompts for Franco" route (as on 2026-12-20) and say so.
+
+## Ask Franco (interactive: `AskUserQuestion`, one short batch at the start, French)
+Each question has a default to use if he does not answer:
+1. Who generates: the agent via API, or Franco in the Gemini app with the agent's prompts? (default: API if the test passes)
+2. Sound plan: keep his accept/refuse step, or does he hear the effects only at V4? (default: V4 only)
+3. Weekly report: which day, and where? (default: Monday, French file on Drive + chat summary)
+4. Apply to 004 now? (default: yes for its thumbnail, block D, and complex images from C 2 on; 003 untouched)
+Ask more only when a choice is really his.
+
+## In scope
+- DECISIONS.md entries. Update the cards: `blocks/A.md` (packaging uses Franco's thumbnail ideas + pattern research + generated thumbnails, 3 variants), `D.md`, `channel/characters.md` (reference images allowed), `overview.md` (rule 4 images: generated, sharp), `sound.md` (1–2 channel tracks, effects placed automatically). The 3,000-word start budget stays.
+- `system/bin/wd-image`:
+  - Generates through the Gemini API from a prompt file, with an optional reference image.
+  - Saves to Drive, adds the file to `media.json` and `licences.json`.
+  - Sharpness gate: minimum 1920×1080 for backgrounds and 1280×720 for thumbnails after any upscale; a blur check with its threshold written down.
+- `system/bin/wd-yt`:
+  - For a subject, finds the outlier videos (views vs channel median over its last 30 videos) and saves their titles and thumbnails for study.
+  - Logs the quota cost of each run.
+- `docs/v3/weekly.md` (≤ 600 words): the program, its outputs (`research_notes/weekly/YYYY-Www/`), the 6-idea packaging format, the 3-variant thumbnail rule, the priority order.
+- `wd-ci` tests for the two new tools (offline: mocked HTTP).
+- French instructions for Franco on YouTube Analytics access, only if the docs show it adds data the Studio export (`docs/v3/audience_template_fr.md`) lacks.
+- A short French list of 3–5 improvement proposals for the system or content, each with its expected gain.
+
+## Out of scope (→ open points in STATE.md)
+- Running week 1 of the program: that is the next session, after Franco's OK on `weekly.md`.
+- Changes to 003. Changes to 004's script, voice or animatic (session C 2 owns them).
+- Redrawing the sticker characters.
+
+## Done when, then stop
+- Franco can check, without reading code:
+  - the 2 test images (shown to him);
+  - one `wd-yt` report on "Warren Buffett" (outliers table, thumbnails saved);
+  - `weekly.md`;
+  - the decisions and card changes listed in French;
+  - his answers recorded.
+- `wd-ci` green; everything committed and pushed; `docs/STATE.md` (≤ 450 words) updated.
+- A French summary to Franco in 3 lines + the improvement proposals. Then stop and wait.
+
+## Constraints
+- Branch `claude/zealous-hopper-deag6z`, `git pull --rebase` before each commit. Session C 2 of 004 may work on it in parallel: touch only the files above.
+- Never print or commit a key. Name environment variables only.
+- Talk to Franco in French; system files in English.
+- Third-party content: source + licence in `channel/licences.json`.
+- Measured / decided / assumed kept apart, dated.
+- The container is reclaimed when idle: stay in the turn during long tasks.
+
+## Franco's words (2026-12-20, verbatim)
+> desormais le systeme ne dois plus generer la miniature avec la main sauf modifier ou editer les images generer . de plus les images et scenes assez complex doivent etres generer. Pour une meilleurs caricature , tu peut generer les images des persos pour t'en inspirer a la construction . Toujours est ils que les image s doivent etre claire et net. Achaque video je te proserai des idees de miniatures ( pas des inpositions ) et tu t'en servira pour les prompts miniatures. De plus desormais , pour chaque video , le system doit mener des rechereches sur les videos deja existantes , les plus performantes pour m'en inpiere . Je ne cherche pas du contenu authentique sur mesure mais des paternes , des aspects qui sont susceptibles d'acroitre la performances de la chaine. A partir d'aujourd'hui je comence un programme par semaine ( une vielle sur les thematiques qui marches actuellement , une etudes de la demandes , une mises en place du packaging ( 6 idee a concevoir durant la semaine suivante ). On concoit ensuites les miniatures des ces 06(03 exemplaire des test) idee par ordres de priorites ( une recherche doit etre mene sure les miniatures qui marchent). N'esite pas souvent a me proposeer des avis pour ameliorer le systeme ou le contenu. Tu as une cles api youtube si d'autres parametres peuvent et permettre d'aller plus loin fais moi signer avec des instructions a suivres je remarque que le volet son est trop chronophages Je peux rehcher une ou 02 musics pour la chaine, les effets sonnores devront etre ajouter dans le systeme .
