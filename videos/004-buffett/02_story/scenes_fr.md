@@ -8,8 +8,8 @@
 - **Une phase = une idée = une animation à part** (4 à 20 s), rendue et vérifiée seule, puis assemblée. Code de phase : `A1`, `A2`…
 - **Trois traitements**, alternés pour que l'œil ne se lasse pas :
   - **2D** : les personnages « sticker » qui jouent la scène.
-  - **3D** : objets et décors en volume, rendu « toon » (testé ici le 20/12) ; les personnages 2D peuvent passer devant.
-  - **PEINT** : une image artistique (décor, tableau), générée par toi avec Gemini (prompts dans `05_production/prompts/gemini_004_fr.md`), animée en couches avec un léger mouvement de caméra.
+  - **3D** : objets en volume, rendu « toon » avec contours épais et aplats pour rester dans le style de la chaîne (testé ici le 20/12) ; les personnages 2D peuvent passer devant.
+  - **DÉCOR** : un décor dessiné à la main **dans le style de la chaîne** (traits épais, aplats, simple et ludique, comme les personnages), généré par toi avec Gemini (prompts dans `05_production/prompts/gemini_004_fr.md`), animé en couches avec un léger mouvement de caméra.
 - Le fil rouge : le plateau télé de 1985 (B), coupé au milieu de la phrase, repris en F et à la fin.
 
 Durée visée : 15 à 17 min. Environ 42 phases.
@@ -23,47 +23,47 @@ Durée visée : 15 à 17 min. Environ 42 phases.
 - **A4** [3D] Un compteur géant grimpe à travers le toit : **+5 502 284 %** [F023]. *Narrateur* : l'homme de la règle n° 1 a perdu des milliards, et il est devenu le plus grand investisseur de son temps. Alors, que voulait vraiment dire sa règle ? *(La promesse du titre est tenue en 30 s.)*
 
 ## B · Le plateau de 1985 (≈ 1 min)
-- **B1** [PEINT] Omaha, 1985 : un studio télé aux couleurs chaudes, deux fauteuils, des projecteurs. Lent travelling avant.
+- **B1** [DÉCOR] Omaha, 1985 : un studio télé aux couleurs chaudes, deux fauteuils, des projecteurs. Lent travelling avant.
 - **B2** [2D] L'intervieweur, de dos, tend une fiche ; Buffett (variante 1985) s'installe, ajuste ses lunettes. *Narrateur* : sans doute sa première grande interview à la télévision nationale [F004] ; 10 000 $ placés chez lui en 1965 valent un million, et sa fortune dépasse les 500 millions [F007].
 - **B3** [2D] Buffett lève un doigt. *Voix commune* : « The first rule of an investment is: Don't lose… » [F005]. **Arrêt sur image**, l'image se fige comme une vieille photo. *Narrateur* : retenez bien ce qu'il dit juste après. On y reviendra.
 
 ## C · Le garçon qui a vendu trop tôt (≈ 45 s)
-- **C1** [PEINT] Omaha, années 1940 : une rue, une maison en bois, un ciel clair.
+- **C1** [DÉCOR] Omaha, années 1940 : une rue, une maison en bois, un ciel clair.
 - **C2** [2D] Buffett enfant achète trois actions (trois petits certificats) ; il les revend aussitôt, puis regarde, la bouche ouverte, une flèche qui monte sans lui [F003]. *Ludique* : la flèche lui passe au-dessus de la tête et décoiffe ses cheveux.
 
 ## D · Un huitième de dollar (≈ 1 min 45)
-- **D1** [PEINT] La filature Berkshire en 1964 : briques rouges, cheminées, la rivière. Plan large, fumée lente.
+- **D1** [DÉCOR] La filature Berkshire en 1964 : briques rouges, cheminées, la rivière. Plan large, fumée lente.
 - **D2** [2D] Dans un bureau boisé, Stanton et Buffett (variante 1964) se serrent la main. *Voix commune* (Stanton) : « Fine, we have a deal. » Le prix flotte au-dessus d'eux : 11,50 $ [F008].
 - **D3** [3D] Une enveloppe arrive par la poste, s'ouvre seule : la lettre propose **11,375 $**. Un huitième de dollar disparaît du prix, comme une miette qu'on balaie [F008].
 - **D4** [2D] Buffett lit la lettre, se fige, rougit (symbole de colère) ; il prend son téléphone et achète, achète encore [F009].
-- **D5** [2D + PEINT] Buffett court derrière une voiture ancienne, l'attrape… et ne sait plus quoi en faire. *Voix commune* : « I became the dog who caught the car. » [F009] *Ludique* : la voiture, c'est la filature, avec ses cheminées sur le toit.
+- **D5** [2D + DÉCOR] Buffett court derrière une voiture ancienne, l'attrape… et ne sait plus quoi en faire. *Voix commune* : « I became the dog who caught the car. » [F009] *Ludique* : la voiture, c'est la filature, avec ses cheminées sur le toit.
 
 ## E · L'action la plus bête (≈ 1 min 30)
 - **E1** [3D] Les métiers à tisser tournent de plus en plus lentement ; des bobines de fil s'arrêtent une à une.
 - **E2** [2D] Juillet 1985 : Buffett, l'air triste, ferme la grande porte de la filature et pose un cadenas [F011]. *Narrateur* : la même année que son interview.
-- **E3** [PEINT + 2D] 2010, sur un plateau de télé : Buffett soupèse une vieille action de Berkshire comme un caillou. *Voix commune* : « The dumbest stock I ever bought. » (citation exacte à vérifier au bloc C : `facts.json` n'a que « dumbest stock ») Un chiffre s'affiche : 200 milliards de manque à gagner, selon lui [F010].
+- **E3** [DÉCOR + 2D] 2010, sur un plateau de télé : Buffett soupèse une vieille action de Berkshire comme un caillou. *Voix commune* : « The dumbest stock I ever bought. » (citation exacte à vérifier au bloc C : `facts.json` n'a que « dumbest stock ») Un chiffre s'affiche : 200 milliards de manque à gagner, selon lui [F010].
 - **E4** [2D] Il remplace, sur une étagère, un « mégot de cigare » par une belle boîte dorée. *Narrateur* : une entreprise formidable à un prix correct, plutôt qu'une entreprise correcte à un prix formidable [F014]. *Ludique* : il dit qu'il a « appris lentement » ; une tortue passe en bas de l'écran.
 
 ## F · La fin de la phrase (≈ 1 min 30)
-- **F1** [PEINT] Retour au studio de 1985 : la photo figée de B3 reprend vie, la couleur revient.
+- **F1** [DÉCOR] Retour au studio de 1985 : la photo figée de B3 reprend vie, la couleur revient.
 - **F2** [2D] Buffett finit son geste. *Voix commune* : « …if you buy things for far below what they're worth, and you buy a group of them, you basically don't lose money. » [F006]
 - **F3** [3D] Explication en objets : un panier de dix pommes achetées à moitié prix. Deux pommes pourrissent, huit brillent ; le panier entier vaut plus qu'au départ. *Narrateur* : ce n'est pas « ne jamais perdre un pari ». C'est ne jamais perdre sur l'ensemble.
 - **F4** [2D] Sur un tableau, la phrase courte « Never lose money » ; Buffett barre le mot « never » et écrit la version longue à côté. *Narrateur* : la forme courte est un raccourci, dont on ne sait pas d'où il vient [F005].
 
 ## G · L'argent de qui ? (≈ 2 min)
-- **G1** [PEINT] Omaha, 1967 : un petit immeuble de bureaux, enseigne sobre (sans logo réel) « National Indemnity ».
+- **G1** [DÉCOR] Omaha, 1967 : un petit immeuble de bureaux, enseigne sobre (sans logo réel) « National Indemnity ».
 - **G2** [2D] Buffett signe un chèque de 8,6 millions [F012] et récupère un trousseau de clés.
 - **G3** [3D] Le « float » en image : des assurés (figurants) versent des pièces dans un grand réservoir de verre. Un robinet en bas laisse partir des pièces plus tard, pour les sinistres. Entre les deux, le réservoir reste plein, et Buffett y plonge un seau pour investir [F013]. *Narrateur* : les assurés paient d'avance ; Berkshire garde l'argent en attendant.
 - **G4** [3D] Le réservoir grandit à vue d'œil : **171 milliards** en 2024 [F013]. *Ludique* : le titre de la chaîne apparaît sur le réservoir : « Whose dime? »
 
 ## H · Pas un brin de réputation (≈ 1 min 30)
-- **H1** [PEINT] Washington, septembre 1991 : une salle d'audition du Congrès, boiseries, micros.
+- **H1** [DÉCOR] Washington, septembre 1991 : une salle d'audition du Congrès, boiseries, micros.
 - **H2** [2D] Buffett, président par intérim de Salomon [F028], s'assoit face aux élus (silencieux). Derrière lui, la silhouette d'une banque qui tangue : 8 000 salariés [F018].
 - **H3** [2D] Buffett écrit une note à ses dirigeants ; la note s'envole et se pose sur tous les bureaux. *Voix commune* : « We can afford to lose money – even a lot of money. But we can't afford to lose reputation – even a shred of reputation. » [F019]
 - **H4** [3D] Sur une balance, une montagne de billets d'un côté, une toute petite plume de l'autre : la plume l'emporte.
 
 ## I · La pire affaire (≈ 1 min 15)
-- **I1** [PEINT] Une usine de chaussures dans le Maine, en 1993.
+- **I1** [DÉCOR] Une usine de chaussures dans le Maine, en 1993.
 - **I2** [2D] Buffett paie, non pas avec des billets, mais avec des actions Berkshire (des certificats dorés) : 433 millions [F015].
 - **I3** [3D] Les certificats dorés grossissent avec les années pendant que la chaussure s'use et se troue ; compteur : 3,5 milliards en 2007 [F015]. *Voix commune* : « Dexter is the worst deal that I've made. » *Ludique* : la chaussure trouée finit au musée, sous une cloche de verre.
 
@@ -74,7 +74,7 @@ Durée visée : 15 à 17 min. Environ 42 phases.
 - **J4** [3D] Les fusées « .com » retombent une à une ; Berkshire +36 %, le marché −37 % sur trois ans [F017]. *Narrateur* : plus de 99 % de sa fortune est restée dans Berkshire [F025].
 
 ## K · Le groupe gagne (≈ 1 min 30)
-- **K1** [PEINT] 2008 : des puits de pétrole sous un ciel d'orage.
+- **K1** [DÉCOR] 2008 : des puits de pétrole sous un ciel d'orage.
 - **K2** [2D] Buffett achète un baril au sommet d'une montagne ; le baril dévale la pente [F020]. *Voix commune* : « The terrible timing of my purchase has cost Berkshire several billion dollars. »
 - **K3** [3D] Le panier de pommes revient (lien avec F3) : une pomme pourrie, « ConocoPhillips » ; à côté, trois belles pommes, « Wrigley », « Goldman Sachs », « GE », 14,5 milliards [F021]. Le panier pèse plus lourd qu'avant. *Narrateur* : un pari perd, le groupe gagne. C'est la phrase de 1985, en action.
 
@@ -87,14 +87,14 @@ Durée visée : 15 à 17 min. Environ 42 phases.
 - **M2** [2D] Buffett glisse un chèque géant dans une boîte aux lettres marquée « IRS » : 26,8 milliards d'impôts en 2024, du jamais-vu [F024]. *Ludique* : la boîte aux lettres rote.
 
 ## Fin · Ne jamais perdre la partie (≈ 1 min)
-- **Z1** [PEINT] La même petite maison d'Omaha, au crépuscule ; une fenêtre allumée [F026].
+- **Z1** [DÉCOR] La même petite maison d'Omaha, au crépuscule ; une fenêtre allumée [F026].
 - **Z2** [2D] Buffett fête ses 90 ans : Cherry Coke et glace [F026]. Il sourit, souffle la bougie.
-- **Z3** [PEINT] Le studio de 1985, vide ; les deux fauteuils. *Narrateur* : il est mort le 1er décembre 2026, à 96 ans [F001].
+- **Z3** [DÉCOR] Le studio de 1985, vide ; les deux fauteuils. *Narrateur* : il est mort le 1er décembre 2026, à 96 ans [F001].
 - **Z4** [2D + 3D] Le panier de pommes, posé sur son fauteuil. *Voix commune* rejoue la phrase entière. *Narrateur* : il a perdu souvent, mais jamais le tout. Sa règle n'était pas « ne perds jamais un pari ». C'était « ne perds jamais la partie ».
 
 ---
 
 ## Ce que ça demande au bloc C
-- **Images peintes** : 11 décors à générer par toi (prompts, dossier et noms de fichiers dans `05_production/prompts/gemini_004_fr.md`).
+- **Décors** : 11 décors à générer par toi (prompts, dossier et noms de fichiers dans `05_production/prompts/gemini_004_fr.md`).
 - **3D** : environ 15 phases. Le module `@remotion/three` est à ajouter au projet (testé ici, pas encore installé).
 - **Variantes de Buffett** à rendre : 1964, 1985, enfant.

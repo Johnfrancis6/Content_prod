@@ -238,5 +238,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": "cette fois-ci tu te chargeras d'établir les scènes"
+ },
+ {
+  "id": "N0017",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "05_production/prompts/gemini_004_fr.md",
+  "severity": "minor",
+  "problem": "Gemini backgrounds too painterly (B1 test).",
+  "status": "closed",
+  "resolution": "Style v2 in every prompt: hand-drawn, playful, thick outlines, flat colours, matching the characters; attach Buffett sheet as style reference; B1 to redo. Characters unchanged.",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "pas de changement sur les personnages, je parle des images gemini, elles doivent correspondre au style de la chaîne"
  }
 ]
