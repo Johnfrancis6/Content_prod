@@ -19,7 +19,7 @@
 
 ## Open questions for Franco
 - Pixabay page URLs for MA, MB, MC (LIC-PIX-0002–0004).
-- Thumbnails: Gemini app now, or the agent tomorrow?
+- Thumbnails: Franco makes them in the Gemini app (2026-12-20); waiting for T1–T3.png in Drive `inbox/images/003-nvidia/`.
 - V4 verdict.
 
 ## Next session prompt
