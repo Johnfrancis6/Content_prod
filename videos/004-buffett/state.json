@@ -1,6 +1,6 @@
 {
  "video": "004-buffett",
- "stage": "V2_pending",
+ "stage": "block_B_scenes_pending",
  "locks": {
   "facts": 2,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: V2 (synopsis + cast, Buffett description)",
+ "waiting_for": "franco: scenes in 02_story/scenes_template_fr.md; OK on Buffett sheet; intermediate voice role (D-99)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-20T01:00:00Z"
+ "updated": "2026-12-20T01:30:00Z"
 }

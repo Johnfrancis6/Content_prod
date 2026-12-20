@@ -83,7 +83,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
         {behind('L') && arm('L')}{behind('R') && arm('R')}
         {behind('L') && propL}
         <g transform={view === 'profile' ? 'translate(200 0) scale(0.72 1) translate(-200 0)' : undefined}>
-          <Outfit o={def.outfit} accent={def.accent} view={view} />
+          <Outfit o={def.outfit} accent={def.accent} view={view} belly={def.build?.belly ?? 0} />
         </g>
         {mid('L') && arm('L')}{mid('R') && arm('R')}
         {crossed && <CrossedArms color={def.outfit.color} />}

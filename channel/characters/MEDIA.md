@@ -30,3 +30,12 @@ Remake: `cd system/remotion && npx remotion still src/characters/index.ts <CastS
 | `v3/LipTest_v1.mp4` | 1,154,428 | `4a09c5d2b6dbf431…` |
 
 LipTest carries two 002 voice lines (CH41, CH11): internal test, not for publication.
+
+## v4 (2026-12-20): 004-buffett cast, base 1.2 (`wddrive:channel/characters/v4/`)
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `v4/CastSheet-warren-buffett.png` | 247,350 | `59b01ddb1210ea36…` |
+| `v4/CastSheet-seabury-stanton.png` | 244,965 | `a20c25c5e2aa9970…` |
+
+Buffett: description approved at 004 V2 (N0013), belly added on Franco's request (2026-12-20). Era variants 1964 / 1985 / child defined, not yet rendered.

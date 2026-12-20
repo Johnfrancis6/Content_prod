@@ -49,6 +49,8 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
       return {front: P('M82 160 Q80 56 200 52 Q320 56 318 160 Q300 104 240 98 Q200 108 160 98 Q100 104 82 160Z', c, 6)};
     case 'bun':
       return {back: <circle cx={200} cy={44} r={36} fill={c} stroke={INK} style={{strokeWidth: lw(6)}} />, front: P('M80 168 Q76 58 200 54 Q324 58 320 168 Q300 110 200 104 Q100 110 80 168Z', c, 6)};
+    case 'sidepart': // thin hair combed back, side part on the viewer's left, high temples (Buffett)
+      return {front: <>{P('M100 136 Q98 62 196 54 Q306 58 304 136 Q292 104 262 94 Q222 82 172 88 Q150 92 140 82 Q128 100 112 112 Q104 122 100 136Z', c, 6)}{P('M100 138 Q92 160 98 186 Q108 176 112 156 Q110 144 100 138Z M304 136 Q312 160 304 188 Q294 176 290 156 Q292 142 304 136Z', c, 5)}{L('M146 62 Q136 76 140 88', 6, shade(c, 0.6))}{L('M170 70 Q230 58 284 86 M162 80 Q226 70 292 108', 3.5, shade(c, 0.8))}</>};
     case 'buzz':
       return {front: P('M84 150 Q90 60 200 58 Q310 60 316 150 Q290 104 200 100 Q110 104 84 150Z', c, 0, {opacity: 0.85})};
   }
@@ -81,10 +83,13 @@ export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip
 
 export const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; weight: number; color: string; only?: 0 | 1}> = ({k, at, weight, color, only}) => {
   if (k === 'none') return null;
+  // light (white) brows get an ink outline so they read on light skin
+  const ol = color !== INK;
+  const stroke = (d: string, w: number) => ol ? <>{L(d, w + 5)}{L(d, w, color)}</> : L(d, w, color);
   const one = ([x, y]: [number, number], tilt: number, lift: number) =>
     k === 'flat'
-      ? L(`M${x - 22} ${y - 30 - lift + tilt} L${x + 22} ${y - 30 - lift - tilt}`, weight + 2, color)
-      : L(`M${x - 17} ${y - 26 - lift + tilt} Q${x} ${y - 32 - lift} ${x + 17} ${y - 26 - lift - tilt}`, weight, color);
+      ? stroke(`M${x - 22} ${y - 30 - lift + tilt} L${x + 22} ${y - 30 - lift - tilt}`, weight + 2)
+      : stroke(`M${x - 17} ${y - 26 - lift + tilt} Q${x} ${y - 32 - lift} ${x + 17} ${y - 26 - lift - tilt}`, weight);
   const t: Record<Exclude<BrowKind, 'none'>, [number, number, number, number]> = {
     neutral: [0, 0, 0, 0], flat: [0, -2, 0, -2], raised: [0, 10, 0, 10], worried: [-7, 4, 7, 4], angry: [8, -6, -8, -6], skeptic: [4, -6, -3, 10],
   };
@@ -138,6 +143,7 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
       <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
       {def.glasses === 'round' && <>{at.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={31} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 31} ${at[0][1]} L${at[1][0] - 31} ${at[1][1]}`, 6)}</>}
       {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
+      {def.glasses === 'thick' && <>{at.map(([x, y], i) => <rect key={i} x={x - 34} y={y - 25} width={68} height={48} rx={13} fill="rgba(255,255,255,0.18)" stroke={INK} style={{strokeWidth: lw(11)}} />)}{L(`M${at[0][0] + 34} ${at[0][1] - 6} L${at[1][0] - 34} ${at[1][1] - 6}`, 9)}{L(`M${at[0][0] - 34} ${at[0][1] - 8} L${at[0][0] - 56} ${at[0][1] - 12} M${at[1][0] + 34} ${at[1][1] - 8} L${at[1][0] + 56} ${at[1][1] - 12}`, 7)}</>}
       <Mouth k={s.mouth} talk={s.talk} shape={s.lip} x={mx} y={FACE.mouthY + (def.beard === 'full' ? 22 : 0)} />
     </>
   );
@@ -145,12 +151,18 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
 
 // ---------- body / outfit ----------
 const BODY = 'M146 270 Q200 258 256 270 Q268 352 262 444 Q200 454 140 444 Q134 352 146 270 Z';
+// belly 0…1 (build.belly): rounder, wider lower body; in profile the belly pushes forward (+x) only
+const bodyPath = (b: number, profile: boolean) => {
+  if (!b) return BODY;
+  const r = 52 * b, l = profile ? 0 : 52 * b;
+  return `M146 270 Q200 258 256 270 Q${268 + r * 1.5} ${370} ${262 + r * 0.35} 444 Q200 ${454 + 8 * b} ${140 - l * 0.35} 444 Q${134 - l * 1.5} ${370} 146 270 Z`;
+};
 const lapels = (c: string) => <>{P('M160 268 L198 352 L176 300 Z M240 268 L202 352 L224 300 Z', shade(c, 0.72), 4.5)}{L('M200 352 L200 446', 4)}</>;
 const DRESS = 'M146 270 Q200 258 256 270 Q284 352 290 448 Q200 460 110 448 Q118 352 146 270 Z';
 const GOWN = 'M150 270 Q200 258 252 270 Q268 340 262 400 Q300 470 312 548 Q200 566 88 548 Q100 470 138 400 Q132 340 150 270 Z';
-export const Outfit: React.FC<{o: CharacterDef['outfit']; accent?: string; view?: 'front' | 'profile' | 'back'}> = ({o, accent = '#d62828', view = 'front'}) => {
+export const Outfit: React.FC<{o: CharacterDef['outfit']; accent?: string; view?: 'front' | 'profile' | 'back'; belly?: number}> = ({o, accent = '#d62828', view = 'front', belly = 0}) => {
   const c = o.color;
-  const shape = o.kind === 'dress' ? DRESS : o.kind === 'gown' ? GOWN : BODY;
+  const shape = o.kind === 'dress' ? DRESS : o.kind === 'gown' ? GOWN : bodyPath(belly, view === 'profile');
   if (view !== 'front') {
     // profile (narrowed by the caller) and back: the silhouette, a collar, no front details
     return <>{P(shape, c, LW)}{view === 'profile'
@@ -284,5 +296,6 @@ export const PROPS: Record<PropName, React.ReactNode> = {
   briefcase: <g transform="translate(-40 6)"><rect x={0} y={10} width={80} height={56} rx={6} fill="#7b4b2a" stroke={INK} style={{strokeWidth: lw(5)}} /><path d="M28 10 V0 H52 V10" fill="none" stroke={INK} style={{strokeWidth: lw(5)}} /></g>,
   paper: <g transform="translate(-30 -70) rotate(4 30 40)"><rect x={0} y={0} width={60} height={80} fill="#fff" stroke={INK} style={{strokeWidth: lw(4.5)}} /><path d="M10 16 H50 M10 28 H50 M10 40 H50 M10 52 H38" stroke="#bbb" style={{strokeWidth: lw(3)}} /></g>,
   note: <g transform="translate(-8 -20) rotate(-20 30 9)"><rect x={0} y={0} width={60} height={22} fill="#b7e4b7" stroke={INK} style={{strokeWidth: lw(3.5)}} /><circle cx={30} cy={11} r={6} fill="none" stroke="#2d6a4f" style={{strokeWidth: lw(2.5)}} /></g>,
+  soda: <g transform="translate(-15 -44)"><rect x={0} y={4} width={30} height={52} rx={5} fill="#a4161a" stroke={INK} style={{strokeWidth: lw(4.5)}} /><ellipse cx={15} cy={5} rx={15} ry={5} fill="#c9ced4" stroke={INK} style={{strokeWidth: lw(3.5)}} /><path d="M7 14 V48" stroke="#e5383b" style={{strokeWidth: lw(5)}} strokeLinecap="round" /><path d="M3 22 Q15 28 27 22" fill="none" stroke="#f5f3f4" style={{strokeWidth: lw(3)}} /></g>,
   banknotes: <g transform="translate(-36 -30) rotate(-10 36 18)"><rect x={0} y={0} width={72} height={36} fill="#9bd29b" stroke={INK} style={{strokeWidth: lw(4)}} /><rect x={6} y={-8} width={72} height={36} fill="#b7e4b7" stroke={INK} style={{strokeWidth: lw(4)}} /><circle cx={42} cy={10} r={8} fill="none" stroke="#2d6a4f" style={{strokeWidth: lw(3)}} /></g>,
 };

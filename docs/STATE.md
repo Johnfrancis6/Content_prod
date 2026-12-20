@@ -7,7 +7,8 @@ System v3 (`docs/v3/`, CLAUDE.md). Older history: Git log (v2 history and pipeli
 - **v3 ready** (D-90–D-94): characters drawn in code (D-92), animation grammar (D-93), sound (D-94: Franco brings sounds and voices, the agent spots and mixes; light sound; expressive narrator; few voices; length follows the story, no upper limit). Phase 2 closed (session 16, `docs/v3/HANDOVER_sound.md`).
 - **003-nvidia** (le retour de Jensen Huang): in block D (`videos/003-nvidia/HANDOVER.md`), finishes on v3.
 - **v3.1 "packaging first"** (D-97, 2026-12-18): titles by category + recognisable thumbnails picked at ◆ P before research; demand check; Test & Compare, Shorts, measurement loop (`docs/v3/audience_template_fr.md`). Applies from 004.
-- **004-buffett** (« The One Rule That Made Warren Buffett Rich »): title + thumbnail picked at P; V1 approved (4, angle « la règle mal citée »), block B next (`videos/004-buffett/HANDOVER.md`).
+- **004-buffett** (« The One Rule That Made Warren Buffett Rich »): title + thumbnail picked at P; V1 approved (4, angle « la règle mal citée »); V2 approved 2026-12-20, Buffett drawn (base 1.2); waiting for Franco's scenes (`videos/004-buffett/HANDOVER.md`).
+- **D-99** (2026-12-20): from 004, characters mime, no lines; two voices only (narrator + one intermediate voice off screen).
 
 ## Open points
 - v3 voice: a tool that picks the narrator's reference clip by tone (Franco makes one clip per tone) — first job of 003 block C session 2.

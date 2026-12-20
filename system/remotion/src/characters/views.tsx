@@ -31,6 +31,7 @@ export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; 
       <Eye k={ex.eyes} at={[ex0, ey]} open={blink} flip={flip} />
       <Brows k={def.brows?.weight && ex.brows === 'neutral' ? 'flat' : ex.brows} only={1} at={[[ex0, ey], [ex0, ey]]} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
       {def.glasses === 'round' && <>{P(`M${ex0 + 24} ${ey} A26 30 0 1 1 ${ex0 + 23.9} ${ey - 1} Z`, 'rgba(255,255,255,0.2)', 6)}{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
+      {def.glasses === 'thick' && <><rect x={ex0 - 28} y={ey - 24} width={56} height={46} rx={12} fill="rgba(255,255,255,0.18)" stroke={INK} style={{strokeWidth: lw(11)}} />{L(`M${ex0 - 28} ${ey - 6} L186 ${ey - 10}`, 8)}</>}
       {def.glasses === 'square' && <><rect x={ex0 - 26} y={ey - 22} width={52} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
       <g transform={`translate(${mx} 0) scale(0.62 1) translate(${-mx} 0)`}><Mouth k={ex.mouth} talk={talk} shape={lip} x={mx} y={my} /></g>
     </>

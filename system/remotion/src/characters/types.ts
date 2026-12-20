@@ -1,12 +1,12 @@
 // Data that describes one character (lives in system/remotion/src/characters/characters.json) and one moment of acting.
 export type HeadShape = 'round' | 'long' | 'wide';
-export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz';
+export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz' | 'sidepart';
 export type OutfitKind = 'suit' | 'hoodie' | 'tee' | 'trench' | 'dress' | 'tux' | 'gown';
 export type EyeKind = 'open' | 'lid' | 'smug' | 'happy' | 'worried' | 'squint' | 'wide' | 'closed' | 'dollar';
 export type BrowKind = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic' | 'flat' | 'none';
 export type MouthKind = 'line' | 'smirk' | 'smile' | 'grin' | 'frown' | 'wavy' | 'o' | 'talk' | 'shout';
 export type HandKind = 'fist' | 'point' | 'open' | 'thumb' | 'none';
-export type PropName = 'cocktail' | 'laptop' | 'cheque' | 'mug' | 'notepad' | 'pen' | 'phone' | 'mic' | 'briefcase' | 'paper' | 'banknotes' | 'note';
+export type PropName = 'cocktail' | 'laptop' | 'cheque' | 'mug' | 'notepad' | 'pen' | 'phone' | 'mic' | 'briefcase' | 'paper' | 'banknotes' | 'note' | 'soda';
 
 export type CharacterDef = {
   id: string;
@@ -18,9 +18,10 @@ export type CharacterDef = {
   head: HeadShape;
   hair: {style: HairStyle; color: string};
   beard?: 'full' | 'stubble' | 'moustache';
-  glasses?: 'round' | 'square';
+  glasses?: 'round' | 'square' | 'thick'; // thick: heavy black frame
   brows?: {weight?: number; color?: string}; // thick, straight brows for some people
   outfit: {kind: OutfitKind; color: string; shirt?: string; tie?: string; detail?: 'chip' | 'badge' | 'pocket'};
+  build?: {belly?: number}; // 0…1, rounder lower body (Buffett 0.6)
   accent?: string; // small accessory colour (hair tie, badge)
   default_expr?: ExprName;
   default_prop?: PropName;

@@ -27,7 +27,7 @@ Code: `system/remotion/src/characters/`. Data: `system/remotion/src/characters/c
 - **`perform(t, beats)`**: gestures that read. Anticipation 0.15 s → eased move 0.45 s with a 6 % overshoot → settle 0.25 s → **hold ≥ 0.8 s** (living hold, small drift) → return 0.5 s; the head nods and the body leans with each move. `checkBeats()` lists beats held less than 0.8 s. One gesture per idea, ≥ 0.3 s between two.
 
 **Line weight**: every stroke is `n × --lk`; the character sets `--lk` from `scale × zoom` (`LINE`: ref 1.15, exponent 0.8), so pass the camera `zoom`; sheets use `lineK={1}`. Measured: at 2.2× zoom the outline is ≈ 17 % thicker on screen instead of 120 %.
-**Version** 1.1 (`BASE_VERSION`); regression: `system/characters/check_sheets.py` (refs in `system/characters/ref/`). **Voice** per recurring character: `voice` in `characters.json`.
+**Version** 1.2 (`BASE_VERSION`; 1.2 adds hair `sidepart`, glasses `thick`, prop `soda`, `build.belly`, light-brow outline, 2026-12-20); regression: `system/characters/check_sheets.py` (refs in `system/characters/ref/`). **Voice** per recurring character: `voice` in `characters.json`.
 
 ## Use in a scene
 ```tsx

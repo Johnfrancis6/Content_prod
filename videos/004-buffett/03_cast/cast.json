@@ -1,7 +1,7 @@
 {
  "video": "004-buffett",
  "system": "v3",
- "base_version": "1.1",
+ "base_version": "1.2",
  "base_commit": "86f36eb",
  "characters": [
   {
@@ -123,10 +123,11 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "v3 sticker base (D-92)",
-    "status": "draft"
+    "style": "v3 sticker base 1.2 (D-92)",
+    "sheet": "channel/characters/v4/CastSheet-warren-buffett.png",
+    "status": "proposed"
    },
-   "description": "Warren Buffett (2020s), channel style, no caricature: light pinkish skin, wide head with soft jowls, thin white hair combed back with a side part and high temples, bushy white brows (thick), heavy black thick-rimmed glasses, smile lines; navy suit, white shirt, burgundy tie. Default expression happy; prop: a plain dark-red soda can (no text, no logo). Variants: 1964 (34: brown side-parted hair, same glasses, slimmer, grey suit, thin dark tie); 1985 (55: grey-brown hair, same glasses, brown suit); child (Omaha 1940s: round head, short brown hair, no glasses, sweater). New parts needed: hair 'sidepart', glasses 'thick' (heavy black frame), prop 'soda'. Traits to confirm on public photos before drawing."
+   "description": "Warren Buffett (2020s), channel style, no caricature: light pinkish skin, wide head with soft jowls, a round belly (Franco, 2026-12-20), thin white hair combed back with a side part and high temples, bushy white brows (thick), heavy black thick-rimmed glasses, smile lines; navy suit, white shirt, burgundy tie. Default expression happy; prop: a plain dark-red soda can (no text, no logo). Variants: 1964 (34: brown side-parted hair, same glasses, slimmer, grey suit, thin dark tie); 1985 (55: grey-brown hair, same glasses, brown suit); child (Omaha 1940s: round head, short brown hair, no glasses, sweater). New parts needed: hair 'sidepart', glasses 'thick' (heavy black frame), prop 'soda'. Traits to confirm on public photos before drawing."
   },
   {
    "id": "CH02",
@@ -153,8 +154,9 @@
     "status": "not_needed"
    },
    "look": {
-    "style": "v3 sticker base (D-92)",
-    "status": "draft"
+    "style": "v3 sticker base 1.2 (D-92)",
+    "sheet": "channel/characters/v4/CastSheet-seabury-stanton.png",
+    "status": "proposed"
    },
    "description": "Seabury Stanton (1964): older man, light skin, long head, white hair combed back, round glasses, dark grey three-piece suit, stiff posture. Default expression smug, prop: paper (the offer letter). Generic resemblance only, the name card does the work; to confirm on a public photo."
   },

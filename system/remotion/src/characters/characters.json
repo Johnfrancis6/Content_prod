@@ -1,409 +1,522 @@
 {
-  "version": "1.1",
-  "style": "sticker v3 (Franco's pick, 2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands; coded in system/remotion/src/characters/",
-  "updated": "2026-12-14",
-  "characters": [
-    {
-      "id": "blase",
-      "name": "The Blasé",
-      "role": "commentator",
-      "description": "Franco's reference sticker: dark brown skin, black spiky hair swept over one side, half-lidded eyes, smirk, grey jacket with darker lapels over a purple shirt, often holds a cocktail.",
-      "skin": "#8b4a2b",
-      "head": "round",
-      "hair": {
-        "style": "spiky",
-        "color": "#161616"
-      },
-      "outfit": {
-        "kind": "suit",
-        "color": "#5e5e5e",
-        "shirt": "#9b5de5"
-      },
-      "default_expr": "blase",
-      "default_prop": "cocktail",
-      "status": "franco_ok",
-      "voice": null
+ "version": "1.2",
+ "style": "sticker v3 (Franco's pick, 2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands; coded in system/remotion/src/characters/",
+ "updated": "2026-12-14",
+ "characters": [
+  {
+   "id": "blase",
+   "name": "The Blasé",
+   "role": "commentator",
+   "description": "Franco's reference sticker: dark brown skin, black spiky hair swept over one side, half-lidded eyes, smirk, grey jacket with darker lapels over a purple shirt, often holds a cocktail.",
+   "skin": "#8b4a2b",
+   "head": "round",
+   "hair": {
+    "style": "spiky",
+    "color": "#161616"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#5e5e5e",
+    "shirt": "#9b5de5"
+   },
+   "default_expr": "blase",
+   "default_prop": "cocktail",
+   "status": "franco_ok",
+   "voice": null
+  },
+  {
+   "id": "founder",
+   "name": "The Founder",
+   "role": "founder",
+   "description": "Young woman founder: light skin, brown ponytail with a red hair tie, purple hoodie with white strings, excited, carries a laptop.",
+   "skin": "#f3c9a2",
+   "head": "round",
+   "hair": {
+    "style": "ponytail",
+    "color": "#6b3b1f"
+   },
+   "accent": "#e63946",
+   "outfit": {
+    "kind": "hoodie",
+    "color": "#7b3fd1"
+   },
+   "default_expr": "happy",
+   "status": "franco_ok",
+   "voice": null,
+   "variants": {
+    "2002": {
+     "hair": {
+      "style": "bob",
+      "color": "#6b3b1f"
+     },
+     "glasses": "square",
+     "outfit": {
+      "kind": "tee",
+      "color": "#2a9d8f"
+     }
     },
-    {
-      "id": "founder",
-      "name": "The Founder",
-      "role": "founder",
-      "description": "Young woman founder: light skin, brown ponytail with a red hair tie, purple hoodie with white strings, excited, carries a laptop.",
-      "skin": "#f3c9a2",
-      "head": "round",
-      "hair": {
-        "style": "ponytail",
-        "color": "#6b3b1f"
-      },
-      "accent": "#e63946",
-      "outfit": {
-        "kind": "hoodie",
-        "color": "#7b3fd1"
-      },
-      "default_expr": "happy",
-      "status": "franco_ok",
-      "voice": null,
-      "variants": {
-        "2002": {
-          "hair": {
-            "style": "bob",
-            "color": "#6b3b1f"
-          },
-          "glasses": "square",
-          "outfit": {
-            "kind": "tee",
-            "color": "#2a9d8f"
-          }
-        },
-        "evening": {
-          "outfit": {
-            "kind": "gown",
-            "color": "#d62828"
-          }
-        }
-      }
-    },
-    {
-      "id": "ceo",
-      "name": "The CEO",
-      "role": "ceo",
-      "description": "Middle-aged man CEO: light skin, grey slicked-back hair, navy suit, white shirt, red tie, smug.",
-      "skin": "#f0c6a4",
-      "head": "wide",
-      "hair": {
-        "style": "slick",
-        "color": "#a3a8ae"
-      },
-      "outfit": {
-        "kind": "suit",
-        "color": "#1f2d5c",
-        "shirt": "#ffffff",
-        "tie": "#d62828"
-      },
-      "default_expr": "smug",
-      "status": "franco_ok",
-      "voice": null,
-      "variants": {
-        "2002": {
-          "hair": {
-            "color": "#4a2e1a"
-          },
-          "outfit": {
-            "color": "#3b3b3b",
-            "tie": "#1d3557"
-          }
-        },
-        "evening": {
-          "outfit": {
-            "kind": "tux",
-            "color": "#1b1b1b",
-            "tie": "#161616"
-          }
-        },
-        "regulator": {
-          "hair": {
-            "style": "short",
-            "color": "#161616"
-          },
-          "outfit": {
-            "kind": "suit",
-            "color": "#3d3d45",
-            "shirt": "#ffffff",
-            "tie": "#5a5a66"
-          }
-        }
-      }
-    },
-    {
-      "id": "investor",
-      "name": "The Investor",
-      "role": "investor",
-      "description": "Older bald investor: tan skin, full white beard, beige blazer over a black t-shirt, skeptical, holds a cheque.",
-      "skin": "#e7b48b",
-      "head": "round",
-      "hair": {
-        "style": "bald",
-        "color": "#a3a8ae"
-      },
-      "beard": "full",
-      "outfit": {
-        "kind": "suit",
-        "color": "#c8b089",
-        "shirt": "#222222"
-      },
-      "default_expr": "skeptic",
-      "status": "franco_ok",
-      "voice": null,
-      "variants": {
-        "evening": {
-          "outfit": {
-            "kind": "tux",
-            "color": "#1b1b1b",
-            "tie": "#7a1f2b"
-          }
-        },
-        "senator": {
-          "outfit": {
-            "kind": "suit",
-            "color": "#23262e",
-            "shirt": "#ffffff",
-            "tie": "#3a5a8a"
-          }
-        }
-      }
-    },
-    {
-      "id": "engineer",
-      "name": "The Engineer",
-      "role": "engineer",
-      "description": "Young engineer: brown skin, black curly hair, big round glasses, green t-shirt with a chip patch, worried, holds a coffee mug.",
-      "skin": "#c68a5d",
-      "head": "round",
-      "hair": {
-        "style": "curly",
-        "color": "#161616"
-      },
-      "glasses": "round",
-      "outfit": {
-        "kind": "tee",
-        "color": "#2f9e5a",
-        "detail": "chip"
-      },
-      "default_expr": "worried",
-      "status": "franco_ok",
-      "voice": null
-    },
-    {
-      "id": "journalist",
-      "name": "The Journalist",
-      "role": "journalist",
-      "description": "Woman journalist: fair skin, short blonde bob, beige trench coat with belt and press badge, suspicious, notepad.",
-      "skin": "#f5d3b6",
-      "head": "round",
-      "hair": {
-        "style": "bob",
-        "color": "#f4d35e"
-      },
-      "accent": "#d62828",
-      "outfit": {
-        "kind": "trench",
-        "color": "#c9a35f",
-        "detail": "badge"
-      },
-      "default_expr": "suspicious",
-      "status": "franco_ok",
-      "voice": null
-    },
-    {
-      "id": "elon-musk",
-      "name": "Elon Musk",
-      "role": "real",
-      "real_person": true,
-      "description": "Elon Musk, cartoon in the channel style: light skin, dark brown hair swept up and back with receding temples, long face with a strong cleft chin, thick straight brows, black suit over a white shirt (or black t-shirt). No brand logo.",
-      "skin": "#f3c4a2",
-      "head": "long",
-      "hair": {
-        "style": "swept",
-        "color": "#4a2e1a"
-      },
-      "brows": {
-        "weight": 7
-      },
-      "outfit": {
-        "kind": "suit",
-        "color": "#1b1b1b",
-        "shirt": "#f4f4f4"
-      },
-      "default_expr": "smug",
-      "status": "franco_ok",
-      "voice": null
-    },
-    {
-      "id": "jensen-huang",
-      "name": "Jensen Huang",
-      "role": "real",
-      "real_person": true,
-      "skin": "#f3c9a2",
-      "head": "wide",
-      "hair": {
-        "style": "swept",
-        "color": "#a3a8ae"
-      },
-      "glasses": "square",
-      "outfit": {
-        "kind": "suit",
-        "color": "#1b1b1b",
-        "shirt": "#2a2a2a"
-      },
-      "default_expr": "happy",
-      "variants": {
-        "1993": {
-          "hair": {
-            "style": "swept",
-            "color": "#161616"
-          },
-          "outfit": {
-            "kind": "tee",
-            "color": "#5d7fa3"
-          }
-        },
-        "child": {
-          "hair": {
-            "style": "short",
-            "color": "#161616"
-          },
-          "glasses": "none",
-          "head": "round",
-          "outfit": {
-            "kind": "tee",
-            "color": "#e9eef5"
-          }
-        }
-      },
-      "description": "Jensen Huang (2026): light skin, round-wide head, swept-back salt-and-pepper hair (grey dominant), square dark glasses, black leather jacket over a black tee, black trousers. Default expression happy, no prop. Era variants: 1993 (black hair, no grey, plain shirt) and child at the Kentucky school (small, black hair, school shirt). No logo.",
-      "status": "franco_ok",
-      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
-      "voice": null
-    },
-    {
-      "id": "colette-kress",
-      "name": "Colette Kress",
-      "role": "real",
-      "real_person": true,
-      "skin": "#f3c9a2",
-      "head": "round",
-      "hair": {
-        "style": "bob",
-        "color": "#c9a46b"
-      },
-      "outfit": {
-        "kind": "suit",
-        "color": "#22314f",
-        "shirt": "#f4efe6"
-      },
-      "default_expr": "neutral",
-      "default_prop": "paper",
-      "description": "Colette Kress: light skin, round head, shoulder-length light-brown/blonde bob, dark navy blazer over a light blouse, small earrings. Default expression neutral, prop: paper (results sheet). Traits to confirm on a public photo before drawing.",
-      "status": "franco_ok",
-      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
-      "voice": null
-    },
-    {
-      "id": "harvey-jones",
-      "name": "Harvey Jones",
-      "role": "real",
-      "real_person": true,
-      "skin": "#f3c9a2",
-      "head": "long",
-      "hair": {
-        "style": "short",
-        "color": "#eeeeee"
-      },
-      "outfit": {
-        "kind": "suit",
-        "color": "#4a4f57",
-        "shirt": "#ffffff"
-      },
-      "default_expr": "worried",
-      "default_prop": "paper",
-      "description": "Harvey C. Jones: older man, light skin, long head, short white hair, dark grey suit, white shirt, no tie. Default expression worried, prop: paper; gavel in H. Traits to confirm on a public photo before drawing.",
-      "status": "franco_ok",
-      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
-      "voice": null
-    },
-    {
-      "id": "donald-trump",
-      "name": "Donald Trump",
-      "role": "real",
-      "real_person": true,
-      "skin": "#f3c9a2",
-      "head": "wide",
-      "hair": {
-        "style": "swept",
-        "color": "#f4d35e"
-      },
-      "outfit": {
-        "kind": "suit",
-        "color": "#1f2a44",
-        "shirt": "#ffffff",
-        "tie": "#c1121f"
-      },
-      "default_expr": "smug",
-      "default_prop": "phone",
-      "description": "Donald Trump: light skin, wide head, blond hair swept back and to the side, navy suit, white shirt, long red tie. Default expression smug, prop: phone. No caricature. Silent: his words appear as posts and quote cards read by the narrator.",
-      "status": "franco_ok",
-      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
-      "voice": null
-    },
-    {
-      "id": "chris-malachowsky",
-      "name": "Chris Malachowsky",
-      "role": "real",
-      "real_person": true,
-      "skin": "#f3c9a2",
-      "head": "round",
-      "hair": {
-        "style": "short",
-        "color": "#6b3b1f"
-      },
-      "outfit": {
-        "kind": "tee",
-        "color": "#22314f",
-        "detail": "pocket"
-      },
-      "default_expr": "happy",
-      "default_prop": "mug",
-      "description": "1993: light skin, round head, short brown hair, navy shirt-jacket, coffee mug. Generic resemblance only, name card does the work.",
-      "status": "franco_ok",
-      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
-      "voice": null
-    },
-    {
-      "id": "curtis-priem",
-      "name": "Curtis Priem",
-      "role": "real",
-      "real_person": true,
-      "skin": "#f3c9a2",
-      "head": "long",
-      "hair": {
-        "style": "short",
-        "color": "#a0703f"
-      },
-      "glasses": "round",
-      "outfit": {
-        "kind": "suit",
-        "color": "#6b7046",
-        "shirt": "#efe6d0"
-      },
-      "default_expr": "neutral",
-      "default_prop": "notepad",
-      "description": "1993: light skin, long head, light-brown hair, glasses, olive jacket, notepad. Silent (reacts). Generic resemblance only, name card.",
-      "status": "franco_ok",
-      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
-      "voice": null
-    },
-    {
-      "id": "tim-cook",
-      "name": "Tim Cook",
-      "role": "real",
-      "real_person": true,
-      "skin": "#f3c9a2",
-      "head": "round",
-      "hair": {
-        "style": "short",
-        "color": "#a3a8ae"
-      },
-      "glasses": "round",
-      "outfit": {
-        "kind": "tee",
-        "color": "#2b2b2b"
-      },
-      "default_expr": "neutral",
-      "description": "Small round avatar in the post: light skin, short grey hair, rimless glasses, dark shirt. Optional: text-only post if Franco prefers.",
-      "status": "franco_ok",
-      "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
-      "voice": null
+    "evening": {
+     "outfit": {
+      "kind": "gown",
+      "color": "#d62828"
+     }
     }
-  ],
-  "version_rule": "Changes to parts must keep every existing character identical (check: system/characters/check_sheets.py). A deliberate visual change bumps the minor version, needs Franco's OK, and the videos record the version they used (cast.json base_version + commit)."
+   }
+  },
+  {
+   "id": "ceo",
+   "name": "The CEO",
+   "role": "ceo",
+   "description": "Middle-aged man CEO: light skin, grey slicked-back hair, navy suit, white shirt, red tie, smug.",
+   "skin": "#f0c6a4",
+   "head": "wide",
+   "hair": {
+    "style": "slick",
+    "color": "#a3a8ae"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#1f2d5c",
+    "shirt": "#ffffff",
+    "tie": "#d62828"
+   },
+   "default_expr": "smug",
+   "status": "franco_ok",
+   "voice": null,
+   "variants": {
+    "2002": {
+     "hair": {
+      "color": "#4a2e1a"
+     },
+     "outfit": {
+      "color": "#3b3b3b",
+      "tie": "#1d3557"
+     }
+    },
+    "evening": {
+     "outfit": {
+      "kind": "tux",
+      "color": "#1b1b1b",
+      "tie": "#161616"
+     }
+    },
+    "regulator": {
+     "hair": {
+      "style": "short",
+      "color": "#161616"
+     },
+     "outfit": {
+      "kind": "suit",
+      "color": "#3d3d45",
+      "shirt": "#ffffff",
+      "tie": "#5a5a66"
+     }
+    }
+   }
+  },
+  {
+   "id": "investor",
+   "name": "The Investor",
+   "role": "investor",
+   "description": "Older bald investor: tan skin, full white beard, beige blazer over a black t-shirt, skeptical, holds a cheque.",
+   "skin": "#e7b48b",
+   "head": "round",
+   "hair": {
+    "style": "bald",
+    "color": "#a3a8ae"
+   },
+   "beard": "full",
+   "outfit": {
+    "kind": "suit",
+    "color": "#c8b089",
+    "shirt": "#222222"
+   },
+   "default_expr": "skeptic",
+   "status": "franco_ok",
+   "voice": null,
+   "variants": {
+    "evening": {
+     "outfit": {
+      "kind": "tux",
+      "color": "#1b1b1b",
+      "tie": "#7a1f2b"
+     }
+    },
+    "senator": {
+     "outfit": {
+      "kind": "suit",
+      "color": "#23262e",
+      "shirt": "#ffffff",
+      "tie": "#3a5a8a"
+     }
+    }
+   }
+  },
+  {
+   "id": "engineer",
+   "name": "The Engineer",
+   "role": "engineer",
+   "description": "Young engineer: brown skin, black curly hair, big round glasses, green t-shirt with a chip patch, worried, holds a coffee mug.",
+   "skin": "#c68a5d",
+   "head": "round",
+   "hair": {
+    "style": "curly",
+    "color": "#161616"
+   },
+   "glasses": "round",
+   "outfit": {
+    "kind": "tee",
+    "color": "#2f9e5a",
+    "detail": "chip"
+   },
+   "default_expr": "worried",
+   "status": "franco_ok",
+   "voice": null
+  },
+  {
+   "id": "journalist",
+   "name": "The Journalist",
+   "role": "journalist",
+   "description": "Woman journalist: fair skin, short blonde bob, beige trench coat with belt and press badge, suspicious, notepad.",
+   "skin": "#f5d3b6",
+   "head": "round",
+   "hair": {
+    "style": "bob",
+    "color": "#f4d35e"
+   },
+   "accent": "#d62828",
+   "outfit": {
+    "kind": "trench",
+    "color": "#c9a35f",
+    "detail": "badge"
+   },
+   "default_expr": "suspicious",
+   "status": "franco_ok",
+   "voice": null
+  },
+  {
+   "id": "elon-musk",
+   "name": "Elon Musk",
+   "role": "real",
+   "real_person": true,
+   "description": "Elon Musk, cartoon in the channel style: light skin, dark brown hair swept up and back with receding temples, long face with a strong cleft chin, thick straight brows, black suit over a white shirt (or black t-shirt). No brand logo.",
+   "skin": "#f3c4a2",
+   "head": "long",
+   "hair": {
+    "style": "swept",
+    "color": "#4a2e1a"
+   },
+   "brows": {
+    "weight": 7
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#1b1b1b",
+    "shirt": "#f4f4f4"
+   },
+   "default_expr": "smug",
+   "status": "franco_ok",
+   "voice": null
+  },
+  {
+   "id": "jensen-huang",
+   "name": "Jensen Huang",
+   "role": "real",
+   "real_person": true,
+   "skin": "#f3c9a2",
+   "head": "wide",
+   "hair": {
+    "style": "swept",
+    "color": "#a3a8ae"
+   },
+   "glasses": "square",
+   "outfit": {
+    "kind": "suit",
+    "color": "#1b1b1b",
+    "shirt": "#2a2a2a"
+   },
+   "default_expr": "happy",
+   "variants": {
+    "1993": {
+     "hair": {
+      "style": "swept",
+      "color": "#161616"
+     },
+     "outfit": {
+      "kind": "tee",
+      "color": "#5d7fa3"
+     }
+    },
+    "child": {
+     "hair": {
+      "style": "short",
+      "color": "#161616"
+     },
+     "glasses": "none",
+     "head": "round",
+     "outfit": {
+      "kind": "tee",
+      "color": "#e9eef5"
+     }
+    }
+   },
+   "description": "Jensen Huang (2026): light skin, round-wide head, swept-back salt-and-pepper hair (grey dominant), square dark glasses, black leather jacket over a black tee, black trousers. Default expression happy, no prop. Era variants: 1993 (black hair, no grey, plain shirt) and child at the Kentucky school (small, black hair, school shirt). No logo.",
+   "status": "franco_ok",
+   "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+   "voice": null
+  },
+  {
+   "id": "colette-kress",
+   "name": "Colette Kress",
+   "role": "real",
+   "real_person": true,
+   "skin": "#f3c9a2",
+   "head": "round",
+   "hair": {
+    "style": "bob",
+    "color": "#c9a46b"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#22314f",
+    "shirt": "#f4efe6"
+   },
+   "default_expr": "neutral",
+   "default_prop": "paper",
+   "description": "Colette Kress: light skin, round head, shoulder-length light-brown/blonde bob, dark navy blazer over a light blouse, small earrings. Default expression neutral, prop: paper (results sheet). Traits to confirm on a public photo before drawing.",
+   "status": "franco_ok",
+   "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+   "voice": null
+  },
+  {
+   "id": "harvey-jones",
+   "name": "Harvey Jones",
+   "role": "real",
+   "real_person": true,
+   "skin": "#f3c9a2",
+   "head": "long",
+   "hair": {
+    "style": "short",
+    "color": "#eeeeee"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#4a4f57",
+    "shirt": "#ffffff"
+   },
+   "default_expr": "worried",
+   "default_prop": "paper",
+   "description": "Harvey C. Jones: older man, light skin, long head, short white hair, dark grey suit, white shirt, no tie. Default expression worried, prop: paper; gavel in H. Traits to confirm on a public photo before drawing.",
+   "status": "franco_ok",
+   "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+   "voice": null
+  },
+  {
+   "id": "donald-trump",
+   "name": "Donald Trump",
+   "role": "real",
+   "real_person": true,
+   "skin": "#f3c9a2",
+   "head": "wide",
+   "hair": {
+    "style": "swept",
+    "color": "#f4d35e"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#c1121f"
+   },
+   "default_expr": "smug",
+   "default_prop": "phone",
+   "description": "Donald Trump: light skin, wide head, blond hair swept back and to the side, navy suit, white shirt, long red tie. Default expression smug, prop: phone. No caricature. Silent: his words appear as posts and quote cards read by the narrator.",
+   "status": "franco_ok",
+   "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+   "voice": null
+  },
+  {
+   "id": "chris-malachowsky",
+   "name": "Chris Malachowsky",
+   "role": "real",
+   "real_person": true,
+   "skin": "#f3c9a2",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#6b3b1f"
+   },
+   "outfit": {
+    "kind": "tee",
+    "color": "#22314f",
+    "detail": "pocket"
+   },
+   "default_expr": "happy",
+   "default_prop": "mug",
+   "description": "1993: light skin, round head, short brown hair, navy shirt-jacket, coffee mug. Generic resemblance only, name card does the work.",
+   "status": "franco_ok",
+   "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+   "voice": null
+  },
+  {
+   "id": "curtis-priem",
+   "name": "Curtis Priem",
+   "role": "real",
+   "real_person": true,
+   "skin": "#f3c9a2",
+   "head": "long",
+   "hair": {
+    "style": "short",
+    "color": "#a0703f"
+   },
+   "glasses": "round",
+   "outfit": {
+    "kind": "suit",
+    "color": "#6b7046",
+    "shirt": "#efe6d0"
+   },
+   "default_expr": "neutral",
+   "default_prop": "notepad",
+   "description": "1993: light skin, long head, light-brown hair, glasses, olive jacket, notepad. Silent (reacts). Generic resemblance only, name card.",
+   "status": "franco_ok",
+   "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+   "voice": null
+  },
+  {
+   "id": "tim-cook",
+   "name": "Tim Cook",
+   "role": "real",
+   "real_person": true,
+   "skin": "#f3c9a2",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#a3a8ae"
+   },
+   "glasses": "round",
+   "outfit": {
+    "kind": "tee",
+    "color": "#2b2b2b"
+   },
+   "default_expr": "neutral",
+   "description": "Small round avatar in the post: light skin, short grey hair, rimless glasses, dark shirt. Optional: text-only post if Franco prefers.",
+   "status": "franco_ok",
+   "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
+   "voice": null
+  },
+  {
+   "id": "warren-buffett",
+   "name": "Warren Buffett",
+   "role": "real",
+   "real_person": true,
+   "description": "Warren Buffett (2020s), channel style, no caricature: light pinkish skin, wide head, a round belly (Franco, 2026-12-20), thin white hair combed back with a side part and high temples, bushy white brows, heavy black thick-rimmed glasses, smile lines; navy suit, white shirt, burgundy tie. Default expression happy; prop: a plain dark-red soda can (no text, no logo). Variants 1964 (brown hair, grey suit, thin dark tie), 1985 (grey-brown hair, brown suit), child (1940s, short brown hair, no glasses, sweater). Mimes, never speaks (D-99).",
+   "skin": "#f2c4a8",
+   "head": "wide",
+   "hair": {
+    "style": "sidepart",
+    "color": "#eeeeee"
+   },
+   "glasses": "thick",
+   "brows": {
+    "weight": 8,
+    "color": "#eeeeee"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#7a1f2b"
+   },
+   "default_expr": "happy",
+   "default_prop": "soda",
+   "status": "franco_ok",
+   "approved": "N0013 (004 V2, 2026-12-20)",
+   "voice": null,
+   "variants": {
+    "1964": {
+     "hair": {
+      "style": "sidepart",
+      "color": "#5a3a22"
+     },
+     "brows": {
+      "weight": 7,
+      "color": "#161616"
+     },
+     "outfit": {
+      "kind": "suit",
+      "color": "#6b6f76",
+      "shirt": "#ffffff",
+      "tie": "#1b1b1b"
+     },
+     "build": {
+      "belly": 0.15
+     }
+    },
+    "1985": {
+     "hair": {
+      "style": "sidepart",
+      "color": "#9a8a78"
+     },
+     "brows": {
+      "weight": 8,
+      "color": "#c9c2b8"
+     },
+     "outfit": {
+      "kind": "suit",
+      "color": "#6b4a2f",
+      "shirt": "#ffffff",
+      "tie": "#7a1f2b"
+     }
+    },
+    "child": {
+     "head": "round",
+     "hair": {
+      "style": "short",
+      "color": "#6b3b1f"
+     },
+     "glasses": "none",
+     "brows": {
+      "weight": 5,
+      "color": "#161616"
+     },
+     "outfit": {
+      "kind": "tee",
+      "color": "#3a6ea5"
+     },
+     "build": {
+      "belly": 0
+     }
+    }
+   },
+   "build": {
+    "belly": 0.6
+   }
+  },
+  {
+   "id": "seabury-stanton",
+   "name": "Seabury Stanton",
+   "role": "real",
+   "real_person": true,
+   "description": "Seabury Stanton (1964): older man, light skin, long head, white hair combed back, round glasses, dark grey suit, stiff. Default expression smug, prop: paper (the offer letter). Generic resemblance only, name card. Mimes (D-99).",
+   "skin": "#f0c6a4",
+   "head": "long",
+   "hair": {
+    "style": "slick",
+    "color": "#eeeeee"
+   },
+   "glasses": "round",
+   "outfit": {
+    "kind": "suit",
+    "color": "#3d3f45",
+    "shirt": "#ffffff",
+    "tie": "#2b2b2b"
+   },
+   "default_expr": "smug",
+   "default_prop": "paper",
+   "status": "franco_ok",
+   "approved": "N0013 (004 V2, 2026-12-20)",
+   "voice": null
+  }
+ ],
+ "version_rule": "Changes to parts must keep every existing character identical (check: system/characters/check_sheets.py). A deliberate visual change bumps the minor version, needs Franco's OK, and the videos record the version they used (cast.json base_version + commit)."
 }
