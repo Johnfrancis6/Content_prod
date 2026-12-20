@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Generated images (D-102). Commands:
-  gen VIDEO --prompt FILE --out REL --kind bg|thumb|ref [--ref IMG ...] [--model M] [--aspect 16:9] [--size 2K]
-        generate through the Gemini API, pass the sharpness gate, save to Drive videos/VIDEO/REL,
+  gen VIDEO --prompt FILE --out REL --kind bg|thumb|ref [--ref IMG ...] [--model M] [--seed N] [--aspect 16:9] [--size 2K]
+        generate (default: Cloudflare Workers AI FLUX.2 [dev] at the kind's size; --model gemini-... for the Gemini API),
+        pass the sharpness gate, save to Drive videos/VIDEO/REL,
         add to videos/VIDEO/media.json (+ the API licence entry in channel/licences.json once)
   import VIDEO FILE --out REL --kind bg|thumb|ref --by "who/how"
         same gate + Drive + media.json for an image made elsewhere (Franco in the Gemini app)
   check FILE... --kind bg|thumb|ref [--no-upscale]
         sharpness gate only: size after upscale, blur score vs threshold (exit 1 if one fails)
 Gate: bg >= 1920x1080, thumb >= 1280x720 after Lanczos upscale; blur = 99.5th pct |Laplacian| at 1280 px >= 110
-(calibration in system/wdlib/image.py). Quota refusal (HTTP 429): exit 3, fall back to prompts for Franco.
+(calibration in system/wdlib/image.py). Quota refusal (HTTP 429, Cloudflare 4006): exit 3, fall back to prompts for Franco.
 """
 import argparse
 import io
@@ -45,6 +46,7 @@ def main(argv=None):
     g.add_argument("video"); g.add_argument("--prompt", required=True); g.add_argument("--out", required=True)
     g.add_argument("--kind", choices=list(wi.MIN_SIZE), required=True); g.add_argument("--ref", nargs="*")
     g.add_argument("--model", default=wi.DEFAULT_MODEL); g.add_argument("--aspect", default="16:9"); g.add_argument("--size")
+    g.add_argument("--seed", type=int)
     i = sub.add_parser("import")
     i.add_argument("video"); i.add_argument("file"); i.add_argument("--out", required=True)
     i.add_argument("--kind", choices=list(wi.MIN_SIZE), required=True); i.add_argument("--by", required=True)
@@ -64,7 +66,11 @@ def main(argv=None):
         return finish(a.video, Image.open(a.file).convert("RGB"), a.kind, a.out, a.by, "external")
     prompt = Path(a.prompt).read_text(encoding="utf-8")
     try:
-        png, info = wi.generate(prompt, a.model, a.ref, a.aspect, a.size)
+        if a.model.startswith("@cf/"):
+            w, h = wi.MIN_SIZE[a.kind]
+            png, info = wi.generate_cf(prompt, a.model, a.ref, w, h, a.seed)
+        else:
+            png, info = wi.generate(prompt, a.model, a.ref, a.aspect, a.size)
     except wi.QuotaError as e:
         print(f"QUOTA: {e}\nFallback: give Franco the prompt, the folder and the file name (overview rule 4).", file=sys.stderr)
         return 3

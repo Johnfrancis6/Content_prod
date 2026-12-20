@@ -82,10 +82,10 @@ def channel_medians(cl, channel_ids, recent=RECENT):
     return out
 
 
-def outliers(subject, cl, max_results=50, min_seconds=61, published_after=None, order="relevance"):
+def outliers(subject, cl, max_results=50, min_seconds=61, published_after=None, order="relevance", lang="en"):
     """Search `subject`, keep long videos (> 60 s), score = views / channel median of its last 30 long uploads."""
     params = {"part": "id", "q": subject, "type": "video", "maxResults": max_results, "order": order,
-              "relevanceLanguage": "en"}
+              "relevanceLanguage": lang}
     if published_after:
         params["publishedAfter"] = f"{published_after}T00:00:00Z"
     ids = [i["id"]["videoId"] for i in cl.call("search", **params).get("items", []) if i["id"].get("videoId")]

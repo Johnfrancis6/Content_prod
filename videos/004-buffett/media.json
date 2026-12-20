@@ -152,5 +152,33 @@
   "drive_id": "144003QAMLy4Jhj-yW8QERFbGdaNo7qyQ",
   "added": "2026-12-20",
   "by": "producer (ThumbV3.tsx, Thumb004-T1, D-101); glance test at 160 px ok"
+ },
+ {
+  "path": "07_publish/thumbnails/T1_gen_A.png",
+  "sha256": "b0f62ac8ab7e8486d7bf5c7adaa8aadae1534ba7e5d155d1367311a33bc8f94a",
+  "drive_id": "1WkLUaosw_pt8T2M2K5GqT2kMgM1iddTv",
+  "added": "2026-12-20",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt /tmp/claude-0/s/016655393059/scratchpad/cf/p_A.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/T1_gen_B.png",
+  "sha256": "48a218492e3be8860c545462b9ada5f696d481de1f34cbe59a1521e398825ebb",
+  "drive_id": "1FL6Deh4OYFQHn-6_VhXdfwJrPBcm862f",
+  "added": "2026-12-20",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt /tmp/claude-0/s/016655393059/scratchpad/cf/p_B.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/T1_gen_C.png",
+  "sha256": "a3758635866f49d0c0847ab981b3df53145017673a882d26488a2750da85386c",
+  "drive_id": "1WfrFLU2GmTy8E4jWoXdw8bIo0icVT25C",
+  "added": "2026-12-20",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt /tmp/claude-0/s/016655393059/scratchpad/cf/p_C.txt)"
+ },
+ {
+  "path": "05_production/images/painted/bg_L2_annual_meeting.png",
+  "sha256": "655e1a3b55778070e0de4ae144bc73d4d19bf2ae151835f20822d4ed065523f4",
+  "drive_id": "1Xy8IiKEqXHqnuspQEm_LLOTyV-OwwS2A",
+  "added": "2026-12-20",
+  "by": "agent (Cloudflare @cf/black-forest-labs/flux-2-dev, seed 3, Buffett sheet as style reference, prompt gemini_v32_test_fr.md L2; test 2026-12-20)"
  }
 ]

@@ -16,7 +16,12 @@ import urllib.request
 from pathlib import Path
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-DEFAULT_MODEL = "gemini-3.1-flash-image"
+GEMINI_MODEL = "gemini-3.1-flash-image"
+CF_API = "https://api.cloudflare.com/client/v4/"
+# Default backend: Cloudflare Workers AI FLUX.2 [dev] (Franco, 2026-12-20: « utilise cloudflare »). Measured 2026-12-20:
+# 1280x720 thumbnail with a reference image in 16 s, 1920x1080 scene in 24 s, both pass the gate; text "RULE #1" exact.
+DEFAULT_MODEL = "@cf/black-forest-labs/flux-2-dev"
+CF_SIZE = {"16:9": {"bg": (1920, 1080), "thumb": (1280, 720)}, "1:1": {"ref": (1024, 1024)}}
 # Minimum size after any upscale (brief v3.2, D-102).
 MIN_SIZE = {"bg": (1920, 1080), "thumb": (1280, 720), "ref": (1024, 1024)}
 # Blur check: 99.5th percentile of |Laplacian| on the grey image resized to 1280 px wide.
@@ -26,6 +31,7 @@ MIN_SIZE = {"bg": (1920, 1080), "thumb": (1280, 720), "ref": (1024, 1024)}
 BLUR_WIDTH = 1280
 BLUR_MIN = 110.0
 LICENCE_ID = "LIC-GEMAPI-0001"
+CF_LICENCE_ID = "LIC-CFAPI-0001"
 
 
 class QuotaError(RuntimeError):
@@ -77,7 +83,62 @@ def http_post(url, body, timeout=300):
             return e.code, {}
 
 
-def generate(prompt, model=DEFAULT_MODEL, ref=None, aspect="16:9", size=None, post=http_post):
+def multipart(fields, files):
+    """Encode a multipart/form-data body. fields: {name: str}; files: {name: path}. Returns (body, content_type)."""
+    import uuid
+    b = uuid.uuid4().hex
+    out = []
+    for k, v in fields.items():
+        out.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    for k, pth in files.items():
+        out.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"; filename="{Path(pth).name}"\r\n'
+                   f'Content-Type: image/png\r\n\r\n'.encode() + Path(pth).read_bytes() + b"\r\n")
+    out.append(f"--{b}--\r\n".encode())
+    return b"".join(out), f"multipart/form-data; boundary={b}"
+
+
+def http_post_raw(url, body, content_type, timeout=300):
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": content_type, "Authorization": "Bearer proxy-injected"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            return e.code, json.loads(e.read())
+        except ValueError:
+            return e.code, {}
+
+
+def cf_account(get=None):
+    """Cloudflare account id: CF_ACCOUNT_ID, else the first account the proxy-authenticated token sees."""
+    import os
+    if os.environ.get("CF_ACCOUNT_ID"):
+        return os.environ["CF_ACCOUNT_ID"]
+    get = get or (lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"Authorization": "Bearer proxy-injected"}), timeout=60)))
+    return get(CF_API + "accounts")["result"][0]["id"]
+
+
+def generate_cf(prompt, model=DEFAULT_MODEL, ref=None, width=1920, height=1080, seed=None, account=None, post=http_post_raw):
+    """Cloudflare Workers AI FLUX.2 (multipart: prompt, input_image_0.., width, height, seed). Returns (bytes, info).
+    Raises QuotaError on the daily allocation refusal (code 4006 / HTTP 429)."""
+    fields = {"prompt": prompt, "width": str(width), "height": str(height)}
+    if seed is not None:
+        fields["seed"] = str(seed)
+    refs = [ref] if isinstance(ref, (str, Path)) else list(ref or [])
+    body, ctype = multipart(fields, {f"input_image_{i}": r for i, r in enumerate(refs)})
+    t = time.time()
+    code, data = post(f"{CF_API}accounts/{account or cf_account()}/ai/run/{model}", body, ctype)
+    secs = round(time.time() - t, 1)
+    errs = data.get("errors") or []
+    if code == 429 or any(e.get("code") == 4006 for e in errs):
+        raise QuotaError(f"{model}: Cloudflare daily allocation used up: {errs}")
+    img = (data.get("result") or {}).get("image")
+    if code != 200 or not img:
+        raise RuntimeError(f"{model}: HTTP {code}: {errs}")
+    return base64.b64decode(img), {"model": model, "secs": secs, "text": ""}
+
+
+def generate(prompt, model=GEMINI_MODEL, ref=None, aspect="16:9", size=None, post=http_post):
     """Call the image model once. Returns (png_bytes, info). Raises QuotaError on 429, RuntimeError otherwise."""
     parts = [{"text": prompt}]
     for r in ([ref] if isinstance(ref, (str, Path)) else ref or []):
@@ -129,7 +190,16 @@ def record(repo, video, rel_path, png_bytes, drive_id, by, model, decision="D-10
     mpath.write_text(json.dumps(media, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     lpath = Path(repo) / "channel" / "licences.json"
     lic = json.loads(lpath.read_text(encoding="utf-8"))
-    if not any(e["id"] == LICENCE_ID for e in lic["entries"]):
+    if model.startswith("@cf/") and not any(e["id"] == CF_LICENCE_ID for e in lic["entries"]):
+        lic["entries"].append({
+            "id": CF_LICENCE_ID, "kind": "image",
+            "item": "Images generated by the agent through Cloudflare Workers AI (FLUX.2, system/bin/wd-image); each file listed in its video's media.json",
+            "source": f"Cloudflare Workers AI, model {model} (Black Forest Labs)",
+            "url": "https://bfl.ai/legal/terms-of-service", "checked": None, "status": "to_check",
+            "licence": "Cloudflare Workers AI terms + Black Forest Labs FLUX.2 terms for outputs (to re-read before first publish)",
+            "decision": decision, "notes": "added by wd-image on first Cloudflare generation"})
+        lpath.write_text(json.dumps(lic, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    elif not model.startswith("@cf/") and model != "external" and not any(e["id"] == LICENCE_ID for e in lic["entries"]):
         lic["entries"].append({
             "id": LICENCE_ID, "kind": "image",
             "item": "Images generated by the agent through the Gemini API (system/bin/wd-image); each file listed in its video's media.json",

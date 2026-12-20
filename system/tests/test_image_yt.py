@@ -63,6 +63,28 @@ class ImageGateTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             wi.generate("x", post=lambda u, b: (200, {"candidates": [{"content": {"parts": [{"text": "no"}]}}]}))
 
+    def test_cloudflare_ok_and_allocation(self):
+        buf = io.BytesIO()
+        sharp_image(64, 36).save(buf, format="PNG")
+        with tempfile.TemporaryDirectory() as t:
+            ref = Path(t) / "ref.png"
+            ref.write_bytes(buf.getvalue())
+            seen = {}
+
+            def ok(url, body, ctype):
+                seen.update(url=url, body=body, ctype=ctype)
+                return 200, {"result": {"image": base64.b64encode(buf.getvalue()).decode()}, "errors": []}
+            png, info = wi.generate_cf("RULE #1", ref=str(ref), width=1280, height=720, seed=7, account="acc", post=ok)
+            self.assertEqual(png, buf.getvalue())
+            self.assertTrue(seen["url"].endswith("/accounts/acc/ai/run/" + wi.DEFAULT_MODEL))
+            self.assertIn(b'name="input_image_0"', seen["body"])
+            self.assertIn(b'name="width"\r\n\r\n1280', seen["body"])
+            self.assertIn("multipart/form-data; boundary=", seen["ctype"])
+            with self.assertRaises(wi.QuotaError):
+                wi.generate_cf("x", account="acc", post=lambda u, b, c: (400, {"errors": [{"code": 4006, "message": "daily free allocation"}]}))
+            with self.assertRaises(RuntimeError):
+                wi.generate_cf("x", account="acc", post=lambda u, b, c: (500, {"errors": [{"code": 1}]}))
+
     def test_upload_and_record(self):
         calls = []
 
@@ -83,6 +105,10 @@ class ImageGateTests(unittest.TestCase):
             self.assertEqual(media[0], e)
             lic = json.loads((root / "channel" / "licences.json").read_text())["entries"]
             self.assertEqual([x["id"] for x in lic], [wi.LICENCE_ID])
+            wi.record(root, "004-buffett", "x.png", b"p", None, "agent", wi.DEFAULT_MODEL, today="2026-12-20")
+            wi.record(root, "004-buffett", "y.png", b"p", None, "Franco", "external", today="2026-12-20")
+            lic = json.loads((root / "channel" / "licences.json").read_text())["entries"]
+            self.assertEqual([x["id"] for x in lic], [wi.LICENCE_ID, wi.CF_LICENCE_ID])
             from wdlib import schemas
             self.assertEqual(schemas.validate("licences", {"entries": lic}), [])
 

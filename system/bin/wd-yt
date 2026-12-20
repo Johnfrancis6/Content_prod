@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """YouTube outlier research (D-103). Command:
   outliers "SUBJECT" [--max 50] [--after YYYY-MM-DD] [--order relevance|viewCount] [--top 20] [--min-score 2]
-           [--no-drive]
+           [--no-drive] [--lang en]
       search the subject (100 units), score each long video against its channel's median (last 30 long uploads),
       write research_notes/yt/<slug>_<date>/report.md + rows.json, download the top thumbnails + a contact sheet
       to Drive research_notes/yt/<slug>_<date>/, append the quota cost to research_notes/yt/quota_log.jsonl.
@@ -30,7 +30,7 @@ def main(argv=None):
     o.add_argument("subject"); o.add_argument("--max", type=int, default=50); o.add_argument("--after")
     o.add_argument("--order", default="relevance", choices=["relevance", "viewCount", "date"])
     o.add_argument("--top", type=int, default=20); o.add_argument("--min-score", type=float, default=2.0)
-    o.add_argument("--no-drive", action="store_true")
+    o.add_argument("--no-drive", action="store_true"); o.add_argument("--lang", default="en", help="relevanceLanguage (ISO 639-1)")
     a = ap.parse_args(argv)
     if not yt.Client().key:
         print("YOUTUBE_API_KEY is not set.", file=sys.stderr)
@@ -38,11 +38,11 @@ def main(argv=None):
     today = datetime.date.today().isoformat()
     cl = yt.Client()
     try:
-        rows = yt.outliers(a.subject, cl, a.max, published_after=a.after, order=a.order)
+        rows = yt.outliers(a.subject, cl, a.max, published_after=a.after, order=a.order, lang=a.lang)
     finally:
         rec = yt.log_quota(OUT / "quota_log.jsonl", a.subject, cl, today)
     rows = rows[:a.top]
-    folder = f"{yt.slug(a.subject)}_{today}"
+    folder = f"{yt.slug(a.subject)}_{today}" + (f"_{a.lang}" if a.lang != "en" else "")
     d = OUT / folder
     d.mkdir(parents=True, exist_ok=True)
     drive_dir = None if a.no_drive else f"research_notes/yt/{folder}/"
