@@ -7655,7 +7655,8 @@
      "text": "Dec 4 \u00b7 quarterly report late",
      "sub": "material weaknesses",
      "size": 48,
-     "front": true
+     "front": true,
+     "until": 823.792
     },
     {
      "t": "text",
@@ -7838,7 +7839,8 @@
      "w": 760,
      "h": 130,
      "text": "No more H200 to China",
-     "size": 56
+     "size": 56,
+     "until": 855.056
     },
     {
      "st": "cards",
@@ -7861,7 +7863,8 @@
        0,
        1
       ]
-     ]
+     ],
+     "until": 855.056
     },
     {
      "st": "cards",
@@ -7870,7 +7873,8 @@
      "x": 960,
      "y": 520,
      "w": 120,
-     "fill": "#555555"
+     "fill": "#555555",
+     "until": 855.056
     },
     {
      "st": "cards",
@@ -8000,6 +8004,18 @@
       [
        877.421,
        "front"
+      ],
+      [
+       879.965,
+       "back"
+      ],
+      [
+       890.159,
+       "front"
+      ],
+      [
+       893.707,
+       "back"
       ]
      ],
      "beats": [
@@ -8022,7 +8038,8 @@
      "h": 110,
      "text": "3 appearances before Congress in 10 days",
      "size": 40,
-     "front": true
+     "front": true,
+     "until": 873.618
     },
     {
      "st": "sen",
@@ -8036,7 +8053,8 @@
      "size": 46,
      "fill": "#2b2b2b",
      "color": "#ffffff",
-     "front": true
+     "front": true,
+     "until": 887.741
     },
     {
      "st": "house",
@@ -8161,7 +8179,8 @@
      "w": 560,
      "h": 120,
      "text": "Dec 10 \u00b7 $125.57",
-     "size": 54
+     "size": 54,
+     "until": 916.492
     },
     {
      "t": "card",
@@ -8172,7 +8191,8 @@
      "h": 100,
      "text": "+4 cents",
      "size": 54,
-     "fill": "#fff3b0"
+     "fill": "#fff3b0",
+     "until": 916.492
     }
    ]
   },
@@ -11433,7 +11453,7 @@
    "block": "B09.01",
    "from": 796.051,
    "cam": {
-    "x": 1450,
+    "x": 1590,
     "y": 600,
     "zoom": 2.0
    },
@@ -11478,7 +11498,7 @@
    "cam": {
     "x": 3560,
     "y": 380,
-    "zoom": 1.8
+    "zoom": 1.6
    },
    "size": "insert",
    "note": "her figure",
@@ -11491,8 +11511,8 @@
    "from": 812.543,
    "cam": {
     "x": 3560,
-    "y": 680,
-    "zoom": 1.6
+    "y": 600,
+    "zoom": 1.4
    },
    "size": "",
    "note": "paid to stay",
@@ -11607,7 +11627,7 @@
    "from": 850.733,
    "cam": {
     "x": 3560,
-    "y": 520,
+    "y": 600,
     "zoom": 2.4
    },
    "size": "insert",
@@ -11636,12 +11656,13 @@
    "from": 860.056,
    "cam": {
     "x": 3560,
-    "y": 780,
-    "zoom": 1.6
+    "y": 740,
+    "zoom": 1.3
    },
    "size": "",
    "note": "Megaspeed again",
    "tempo": "normal",
+   "push": 0.04,
    "id": "209",
    "to": 866.05
   },
@@ -11650,8 +11671,8 @@
    "from": 866.05,
    "cam": {
     "x": 3560,
-    "y": 800,
-    "zoom": 1.8
+    "y": 790,
+    "zoom": 1.35
    },
    "size": "insert",
    "note": "presumed innocent",
@@ -11796,8 +11817,8 @@
    "from": 900.651,
    "cam": {
     "x": 3560,
-    "y": 660,
-    "zoom": 1.5
+    "y": 520,
+    "zoom": 1.3
    },
    "size": "",
    "note": "a failure",
@@ -12187,7 +12208,7 @@
    "at": 909.135,
    "until": 920.001,
    "x": 1820,
-   "y": 820,
+   "y": 760,
    "n": 0.1,
    "text": "$125.57",
    "color": "#ffffff"

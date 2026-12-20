@@ -212,7 +212,7 @@
 | 206 | 14:05.9 | 4.8 | B09.03 | - | hold | cut | no more H200 |
 | 207 | 14:10.7 | 4.3 | B09.03 | insert | hold | cut | light switched off |
 | 208 | 14:15.1 | 5.0 | B09.03 | - | push 0.05 | cut | the indictment |
-| 209 | 14:20.1 | 6.0 | B09.03 | - | hold | cut | Megaspeed again |
+| 209 | 14:20.1 | 6.0 | B09.03 | - | push 0.04 | cut | Megaspeed again |
 | 210 | 14:26.0 | 3.6 | B09.03 | insert | hold | cut | presumed innocent |
 | 211 | 14:29.6 | 4.0 | B09.04 | - | push 0.04 | whip | Washington, three times |
 | 212 | 14:33.6 | 3.8 | B09.04 | medium | hold | cut | the first question |
