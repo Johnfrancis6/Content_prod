@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Generated images (D-102). Commands:
+  gen VIDEO --prompt FILE --out REL --kind bg|thumb|ref [--ref IMG ...] [--model M] [--aspect 16:9] [--size 2K]
+        generate through the Gemini API, pass the sharpness gate, save to Drive videos/VIDEO/REL,
+        add to videos/VIDEO/media.json (+ the API licence entry in channel/licences.json once)
+  import VIDEO FILE --out REL --kind bg|thumb|ref --by "who/how"
+        same gate + Drive + media.json for an image made elsewhere (Franco in the Gemini app)
+  check FILE... --kind bg|thumb|ref [--no-upscale]
+        sharpness gate only: size after upscale, blur score vs threshold (exit 1 if one fails)
+Gate: bg >= 1920x1080, thumb >= 1280x720 after Lanczos upscale; blur = 99.5th pct |Laplacian| at 1280 px >= 110
+(calibration in system/wdlib/image.py). Quota refusal (HTTP 429): exit 3, fall back to prompts for Franco.
+"""
+import argparse
+import io
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from wdlib import image as wi  # noqa: E402
+from wdlib.paths import REPO  # noqa: E402
+
+
+def finish(video, img, kind, rel, by, model, upscale=True):
+    img, rep = wi.gate(img, kind, upscale)
+    print(json.dumps({"gate": rep}))
+    if not rep["ok"]:
+        print("REFUSED by the sharpness gate: regenerate (or upscale with a better tool).", file=sys.stderr)
+        return 1
+    data = wi.to_png(img)
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / Path(rel).name
+        p.write_bytes(data)
+        drive_id = wi.upload(p, f"videos/{video}/{rel}")
+    entry = wi.record(REPO, video, rel, data, drive_id, by, model)
+    print(json.dumps({"saved": entry}))
+    return 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    g = sub.add_parser("gen")
+    g.add_argument("video"); g.add_argument("--prompt", required=True); g.add_argument("--out", required=True)
+    g.add_argument("--kind", choices=list(wi.MIN_SIZE), required=True); g.add_argument("--ref", nargs="*")
+    g.add_argument("--model", default=wi.DEFAULT_MODEL); g.add_argument("--aspect", default="16:9"); g.add_argument("--size")
+    i = sub.add_parser("import")
+    i.add_argument("video"); i.add_argument("file"); i.add_argument("--out", required=True)
+    i.add_argument("--kind", choices=list(wi.MIN_SIZE), required=True); i.add_argument("--by", required=True)
+    c = sub.add_parser("check")
+    c.add_argument("files", nargs="+"); c.add_argument("--kind", choices=list(wi.MIN_SIZE), required=True)
+    c.add_argument("--no-upscale", action="store_true")
+    a = ap.parse_args(argv)
+    from PIL import Image
+    if a.cmd == "check":
+        bad = 0
+        for f in a.files:
+            _, rep = wi.gate(Image.open(f).convert("RGB"), a.kind, not a.no_upscale)
+            print(f, json.dumps(rep))
+            bad += not rep["ok"]
+        return 1 if bad else 0
+    if a.cmd == "import":
+        return finish(a.video, Image.open(a.file).convert("RGB"), a.kind, a.out, a.by, "external")
+    prompt = Path(a.prompt).read_text(encoding="utf-8")
+    try:
+        png, info = wi.generate(prompt, a.model, a.ref, a.aspect, a.size)
+    except wi.QuotaError as e:
+        print(f"QUOTA: {e}\nFallback: give Franco the prompt, the folder and the file name (overview rule 4).", file=sys.stderr)
+        return 3
+    print(json.dumps({"generated": info}))
+    by = f"agent (wd-image, {info['model']}, prompt {a.prompt})"
+    return finish(a.video, Image.open(io.BytesIO(png)).convert("RGB"), a.kind, a.out, by, info["model"])
+
+
+if __name__ == "__main__":
+    sys.exit(main())
