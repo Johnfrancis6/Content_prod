@@ -13,26 +13,8 @@ Aucun chiffre YouTube Studio reçu pour 001 et 002 : on emballe encore à l'aveu
 4. **Les puces** restent le meilleur créneau : « Why No One Can Copy ASML? » 2,7 M (×348).
 Miniatures gagnantes : un seul gros symbole (le produit ou l'icône de l'appli), un code « chute » (courbe rouge, feu, fissure), 1 à 4 mots, un visage seulement si le patron est célèbre.
 
-## 3. Les 6 vidéos, par ordre de priorité
-| Jour | Vidéo | Voie | Titre proposé | Question centrale |
-|---|---|---|---|---|
-| Lun 21 | Character.AI | légère | Google Paid $2.7 Billion. Then It Went Bankrupt. | Comment une appli utilisée chaque jour par des millions de gens fait-elle faillite deux ans après un accord à 2,7 milliards ? |
-| Mar 22 | OpenAI | complète | Whose Money Is OpenAI Burning? | Qui paie vraiment l'année à 45 milliards d'OpenAI, et qui perd si le pari échoue ? |
-| Mer 23 | Crumbl | légère | The $6 Cookie That Broke Its Owners | Comment le cookie le plus viral d'Amérique a-t-il perdu un tiers de ses ventes par boutique en trois ans ? |
-| Jeu 24 | Weil Gotshal | légère | The Law Firm That Buried Lehman Just Buried Itself | Comment un cabinet de 95 ans et 2 milliards disparaît-il en quelques semaines sans jamais être ruiné ? |
-| Ven 25 | First Brands | légère | Real Parts, Fake Money | Comment un fournisseur de pièces auto a-t-il emprunté des milliards sur des factures qui n'existaient pas ? |
-| Sam 26 | ASML | complète | Nikon Quit. Canon Quit. ASML Didn't. | Comment une entreprise née dans un hangar qui fuit est-elle devenue le fabricant de machines que le monde ne peut pas remplacer ? |
-Classement : demande × force de l'emballage ÷ effort, puis l'actualité d'abord. Les 24–26 décembre sont des jours fériés : si tu fais une pause, on garde l'ordre et on décale. Idée de réserve : Perplexity.
-Chaque idée a 10 titres (recherche, curiosité, chiffre, contraste) dans `ideas.md`, avec sa preuve de demande et sa checklist de copie (D-103).
-
-## 4. Les 18 idées de miniature (décrites, pas encore générées)
-Elles seront générées le jour de chaque vidéo (3 par jour, Cloudflare), puis tu choisis sur images.
-- **Character.AI** — A : l'icône de l'appli fissurée, étiquette « à vendre », « $2.7B → BROKE » · B : une bulle de chat qui s'en va avec son baluchon, « LOGGED OFF » · C : le chèque de Google contre un serveur débranché, « WHERE DID IT GO? »
-- **OpenAI** — A : caricature d'Altman avec un portefeuille en feu couvert de logos d'investisseurs, « $45B. WHOSE? » · B : un ticket de caisse géant qui sort du logo, total entouré en rouge, « WHO PAYS? » · C : le logo en porte de chaudière où tombent les pièces des investisseurs, « BURNING »
-- **Crumbl** — A : un cookie géant qui s'effrite sur une courbe rouge, « $6 COOKIE » · B : la boutique avec la file vide et une pancarte « à vendre », « THE LINE'S GONE » · C : un terminal « $6.00 + TIP? », « WORTH IT? »
-- **Weil Gotshal** — A : deux tombes, « LEHMAN 2008 » et « WEIL 1931–2026 », « THEIR TURN » · B : des associés qui sortent avec des sacs d'argent, l'immeuble qui se fissure, « $2B GONE » · C : un marteau de juge qui brise la plaque du cabinet, « 95 YEARS. WEEKS. »
-- **First Brands** — A : un filtre à huile ouvert, rempli de fausses factures, « FAKE INVOICES » · B : caricature de Patrick James sur un trône de pièces auto aux pieds en papier, « BUILT ON PAPER » · C : une étagère pleine contre un coffre vide, « HOW? »
-- **ASML** — A : la course où Nikon et Canon abandonnent et la machine ASML arrive seule, « THEY QUIT. » · B : la goutte d'étain frappée par le laser, « ONLY ONE » · C : le hangar de 1984 contre la machine de 2026, « 1 SHED → 0 RIVALS »
+## 3–4. Les 6 vidéos et leurs miniatures → **version 2 : `sujets_fr.md`**
+La première version (angle « maison » de la chaîne) est remplacée après ta remarque (D-109) : chaque sujet est maintenant retenu sur une vidéo qui prouve la demande **avec ce titre et cette miniature**. Ordre proposé : Character.AI, Crumbl, Black Rifle Coffee (nouveau), OpenAI, ASML, Weil Gotshal ; First Brands passe en réserve. Titres : `ideas.md` ; 18 idées de miniature : `thumbnails.md` et `sujets_fr.md`.
 
 ## 5. Ce que je te demande (arrêt ◆ P)
 1. Le titre de chaque vidéo (celui proposé ou un autre de la liste).
@@ -48,3 +30,4 @@ Elles seront générées le jour de chaque vidéo (3 par jour, Cloudflare), puis
 - **Titres** : « fait moi le rapport des sujets que tu as retenue. Je modifierai les titres » → rapport détaillé des 6 sujets : `sujets_fr.md` (Git + Drive). Titres : Franco les modifie lui-même ; rien n'est figé.
 - **Miniatures** : « je verrai pour les miniatures apres avoir parcourue les sujets retenues » → en attente, après lecture de `sujets_fr.md`.
 - **Ordre des jours** : « apres » → en attente. Aucune vidéo de la semaine n'est lancée tant que l'arrêt ◆ P n'est pas complet.
+- **Remarque de Franco (2026-12-20, après le rapport v1)** : « evite de suivre les caracterisque de la chaine de maniere strict, le besoin est qu'on veux valider la demande d'une sujet dans un packaging donnee » → règle D-109 (`docs/DECISIONS.md`, `docs/v3/weekly.md` étape 4) ; idées, titres et miniatures refaits (v2) sur le couple sujet × packaging prouvé ; Black Rifle Coffee entre, First Brands en réserve.

@@ -21,3 +21,10 @@ Method: `wd-yt outliers "<subject>"` over all time (`--top 15`), YouTube autocom
 - First Brands: bankrupt Sept 2025; Patrick and Edward James indicted Jan 2026, trial set 13 Jul 2026, ex-CFO pleaded guilty; verdict **unknown** (check first). https://justice.gov/usao-sdny/pr/first-brands-executives-charged-multibillion-dollar-fraud · https://www.bloomberg.com/news/articles/2026-03-05/first-brands-ex-cfo-is-second-executive-to-plead-guilty-to-fraud
 - Crumbl: 985 active US stores on 15 Dec 2026 vs 1,101 end 2025; average unit sales $1.84M (2022) → $1.14M (2025); co-founders stepped down. https://fortune.com/2026/12/15/crumbl-store-closures-2026/ · https://inc.com/moses-jeanfrancois/crumbl-store-traffic-plunged-32-percent-ceo-says-downturn-his-fault/91414042
 - ASML: sole EUV supplier; Canon nanoimprint and Huawei EUV challengers (2023–25 coverage; no Dec 2026 news found). https://fortune.com/asia/2024/01/29/canon-lithography-chipmaking-equipment-semiconductors-japan-asml/
+
+## Added after Franco's note (D-109, same day)
+| Subject | Best outliers | Autocomplete | Verdict |
+|---|---|---|---|
+| **Black Rifle Coffee** | 2.21M ×242 Ryan Daniel Moran "The Rise and Fall of Black Rifle Coffee" (1 Oct 26); the brand's own channel has 10M-view videos (audience exists) | black rifle coffee (company, commercial, review…) | **strong pair** (rise-and-fall packaging proven on this exact subject) |
+| TSMC | 160k ×220 TaiwanPlus "Why China and the US Can't Catch Up With TSMC" (May 26) · 292k ×67 "Japan's New Chip Factory That Terrifies TSMC" · 3.49M ×49 CNBC Arizona fab (2024) | "why no one can copy tsmc" | medium: reserve |
+Story status Black Rifle Coffee: stock fell ≈ 50 % Oct 2025–Feb 2026 (margins, tariffs, DTC decline), NYSE notice for a sub-$1 average price (date to verify), insider selling noted Jul 2026. https://www.trefis.com/data/companies/BRCC · https://www.barchart.com/story/news/216573/black-rifle-coffee-company-receives-nyse-continued-listing-standard-notice · https://www.marketbeat.com/instant-alerts/brc-nysebrcc-shares-down-44-heres-why-2026-07-24/

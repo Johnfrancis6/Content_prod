@@ -30,37 +30,37 @@ Contact sheets (21 thumbnails, hqdefault from YouTube): Drive `research_notes/we
 5. **Two-part layout**: text/face left, object right (left-to-right reading = cause → effect).
 6. Flat illustration (Tradeoff Layer 2.73M) works as well as photos: our generated cartoon style is not a handicap.
 
-## Step 6 — 3 thumbnail ideas per video (for Franco's OK)
-Format: composition · face/object · text · colour · pattern borrowed.
+## Step 6 — 3 thumbnail ideas per video · v2 (D-109: built on each idea's validated pair)
+v1 ideas (channel-angle) are in Git history (commit f9932c6). Each idea: **A = the pair's composition, closest copy** · **B and C = variants of the same pattern**. Format: composition · face/object · text · colour · what is taken from the pair.
 
-### 1. Character.AI — "Google Paid $2.7 Billion. Then It Went Bankrupt."
-- **A — The icon that cracks.** Centre: the Character.AI app icon, big (45 %), with a crack through it and a small "FOR SALE" price tag hanging from it. Text top-left: **"$2.7B → BROKE"**. Dark navy background, red crack glow. Borrowed: app icon as hero (#8), verdict + amount (#5).
-- **B — The friend who leaves.** Left: a cartoon smiling chat-bubble character (generic, not one of their characters) waving goodbye with a bindle; right: an empty phone screen "typing…". Text: **"LOGGED OFF"**. Soft purple/pink, bright. Borrowed: two-part layout (#18), emotional symbol.
-- **C — Google's cheque vs the empty till.** Left: a giant cheque "$2.7B" pinned to a Google-coloured wall (logo nominative); right: a small server rack unplugged, cord in a hand. Text: **"WHERE DID IT GO?"**. White/red. Borrowed: amount + falling red line (#4, #17).
+### 1. Character.AI — pair: c.ai icon as hero (JunkBondInvestor 588k) + "which AI goes bankrupt first" (MonkeyExplains 835k)
+- **A — The icon, cracked.** Centre: the c.ai app icon, 45 % of frame, cracked in two, red glow behind; torn-paper labels around it ("BANKRUPT", "$2.7B"). Text: **"FIRST TO FALL"**. Red/black. Taken: icon-as-hero + torn words (no devil horns: sensitive topic).
+- **B — Dominoes.** Left: a cartoon investor face, hand on cheek (shock); right: a row of AI app icons as dominoes, the c.ai one already fallen. Text: **"IT'S STARTED."** White, flat. Taken: MonkeyExplains dominoes layout.
+- **C — For sale.** The c.ai icon on an auction block with a "$20M" tag, a Disney-style castle silhouette (no logo) in the background. Text: **"SOLD FOR PARTS?"** Dark navy, red tag. Taken: icon-as-hero + amount.
 
-### 2. OpenAI — "Whose Money Is OpenAI Burning?"
-- **A — Altman with a burning wallet.** Caricature of Sam Altman (big eyes, calm smile), ≈ 45 % height, left, holding a fat wallet on fire; the wallet shows many small logos (Microsoft, SoftBank, Nvidia) stitched on it. Text right: **"$45B. WHOSE?"**. Black background, orange fire. Borrowed: face + amount + verdict (#5), fire (#18).
-- **B — The ChatGPT bill.** Centre: a long restaurant-style receipt unrolling from the OpenAI logo down to the floor, the total circled in red "$45,000,000,000"; a tiny cartoon hand of an investor reaching for it. Text: **"WHO PAYS?"**. White background, red circle. Borrowed: one big symbol (#1), white flat illustration (#1 Tradeoff).
-- **C — Money furnace.** OpenAI logo as the door of a furnace; investors' coins (with small logos) sliding in from a chute; red chart line rising like smoke. Text: **"BURNING"** + "$123M/day" small. Dark red/orange. Borrowed: decline code (#2), object = company (#15).
+### 2. Crumbl — pair: pink box big left + face + "WHAT WENT WRONG?!" (Girdley 1.17M)
+- **A — The box.** Left 50 %: open pink Crumbl box with 4 cookies, one bitten; right: caricature franchisee looking at it, doubtful; red arrow to the box. Text bottom: **"WHAT HAPPENED?!"** Bright pink. Taken: the pair's composition.
+- **B — Crumbling cookie.** One giant cookie breaking into crumbs over a red falling chart line. Text left: **"NOBODY BUYS IT"**. Pink/white. Taken: product hero + decline line (lane pattern).
+- **C — Empty store.** Crumbl storefront, empty queue posts, "FOR SALE" sign; pink box on the kerb. Text: **"WHY NOBODY?"** Pink/grey dusk. Taken: product + store, "why nobody" wording.
 
-### 3. Crumbl — "The $6 Cookie That Broke Its Owners"
-- **A — The crumbling cookie.** Right half: a giant pink-box cookie breaking into crumbs, a red falling chart line running through the crumbs; left half: **"$6 COOKIE"** huge, white on red box. Bright pink. Borrowed: product as hero + text left (#16, #18), decline line (#17).
-- **B — Empty line.** A Crumbl storefront (logo nominative) with velvet-rope queue posts and nobody in line, a "FOR SALE" sign in the window; tiny franchisee caricature sitting on the kerb with the pink box. Text: **"THE LINE'S GONE"**. Pink/grey dusk. Borrowed: storefront + emotion (#17).
-- **C — Tip screen.** Close-up of a hand holding one cookie and a card reader showing "$6.00 + TIP?" with a sweat drop emoji face. Text: **"WORTH IT?"**. Pink/white. Borrowed: what comments are angry about (price + tip, 461–632 likes), one big symbol.
+### 3. Black Rifle Coffee — pair: face centre + product pouring + storefront + red line "−97%" (Moran 2.21M)
+- **A — The pour.** Centre: caricature founder (beard, cap) grimacing, pouring a coffee can that drains out; right: Black Rifle storefront; red chart line diving across the top with **"−9X%"** (exact figure from facts). Taken: the pair's composition, founder caricature instead of presenter.
+- **B — Penny stock.** A coffee bag with a $1 coin jammed in it, NYSE-style warning stamp "BELOW $1". Text: **"$1 COFFEE"**. Black/red. Taken: product + number.
+- **C — Flag fades.** The brand's coffee can with its flag design fading to grey, red down arrow. Text: **"WHAT HAPPENED?"** Dark, red. Taken: product hero + decline code.
 
-### 4. Weil Gotshal — "The Law Firm That Buried Lehman Just Buried Itself"
-- **A — Two tombstones.** Night cemetery, cartoon: left tombstone "LEHMAN 2008", right tombstone "WEIL 1931–2026", a lawyer's briefcase on the second grave. Text: **"THEIR TURN"**. Navy/moonlight blue, white text. Borrowed: flat poster (#13), verdict word (#5).
-- **B — Partners walking out with money.** A grand marble law-firm door; three suited caricature partners walking out, each carrying a bag of money and a client on a leash-free piggyback (playful), the building cracking behind. Text: **"$2B GONE"**. Cream/navy, red crack. Borrowed: decline crack (#2), amount (#5).
-- **C — Gavel smashing its own nameplate.** A giant gavel hitting a brass nameplate "WEIL, GOTSHAL & MANGES", nameplate splitting. Text: **"95 YEARS. WEEKS."** White/brass gold, red split. Borrowed: one big symbol (#1).
+### 4. OpenAI — pair: Altman face ≈ 50 % + cracked logo + red falling chart + red banner (Finance Bureau 728k)
+- **A — Cracking.** Caricature Altman, worried, centre-right; OpenAI logo behind him cracked; red chart line falling through. Red banner: **"$45B GONE"**. White/red. Taken: the pair's composition.
+- **B — Burning wallet.** Altman caricature holding a wallet on fire. Text: **"$45B PROBLEM"**. Black/orange. Taken: face + amount + verdict (Silicon Money pattern).
+- **C — Two faces.** Altman and an investor caricature (generic, no real investor face), red-tinted, side by side; amount left, verdict right: **"$45B … GONE?"** Black/red. Taken: Silicon Money "$65B GONE." layout (673k).
 
-### 5. First Brands — "Real Parts, Fake Money"
-- **A — The oil filter full of invoices.** A cut-open orange oil filter (generic, FRAM-like colour; logo only if nominative) stuffed with paper invoices marked "PAID?" flying out. Text: **"FAKE INVOICES"**. Dark garage, orange + red. Borrowed: object stuffed with evidence (#15), one big symbol.
-- **B — The king of car parts.** Caricature of Patrick James on a throne made of wiper blades and filters, a crown of spark plugs; the throne's legs are paper. Text: **"BUILT ON PAPER"** (no unverified figure in the image). Gold/red. Borrowed: face + object (#21). Wording keeps "alleged" in the video, not in the thumbnail text.
-- **C — Shelf vs vault.** Left: a full garage shelf of familiar parts boxes; right: an open bank vault, empty, a single "$12M" note on the floor. Text: **"$5B SALES / $12M CASH"** small, **"HOW?"** big. Grey/green. Borrowed: two-part cause → effect (#5, #18).
+### 5. ASML — pair: flat cartoon, puzzled exec left, "?", ASML logo top, machine right, crossed-out blueprint (Tradeoff Layer 2.73M)
+- **A — The copy that fails.** Left: cartoon Chinese engineer (generic, no real person) holding a blueprint with a red X, puzzled; right: white ASML machine; ASML logo top right; big "?". Text: **"CAN'T COPY"**. White/blue flat. Taken: the pair's composition, new stake (China).
+- **B — Only one.** Map of the world, every country grey except a glowing Netherlands chip. Text: **"ONLY ONE"**. Black/green. Taken: Newsthink map composition (4.47M).
+- **C — The droplet.** Close-up of a tin droplet hit by a pink laser inside the machine. Text: **"NOBODY ELSE"**. Deep blue/pink. Taken: mystery-machine object (Veritasium-style).
 
-### 6. ASML — "Nikon Quit. Canon Quit. ASML Didn't."
-- **A — Last one standing.** Three cartoon chip-machine boxes on a podium race track: two (generic cameras with "quit" flags, Nikon/Canon logos nominative) walking off, the big white ASML machine alone at the finish. Text: **"THEY QUIT."**. Bright white/blue. Borrowed: flat illustration (#1), logos as characters (#10).
-- **B — The impossible droplet.** Close-up: a tin droplet hit by a pink laser flash inside a dark machine, a mirror reflecting a world map. Text: **"ONLY ONE"**. Deep blue + hot pink. Borrowed: mystery-machine object (#2, Veritasium-style).
-- **C — Shed to monopoly.** Left: a leaky wooden shed with a bucket under a drip, "1984"; right: a gleaming ASML machine the size of a bus, "2026". Arrow between. Text: **"1 SHED → 0 RIVALS"**. White/blue. Borrowed: before/after two-part layout (#2, #17).
+### 6. Weil Gotshal — pair: justice symbol + flag, dark wood, short title (Bloomberg 578k); amount poster (Long Reads)
+- **A — Lady Justice falls.** A Lady Justice statue tipping over on a law-library background, one scale pan full of money flying off. Text: **"$2B COLLAPSE"**. Dark wood/red. Taken: Bloomberg justice-symbol composition + amount.
+- **B — Poster.** Flat illustrated silhouette of a lawyer in navy suit, red tie, cream background. Text: **"95 YEARS. WEEKS."** Cream/navy. Taken: Long Reads poster style.
+- **C — Two tombstones.** "LEHMAN 2008" and "WEIL 1931–2026". Text: **"THEIR TURN"**. Navy/moonlight. Taken: amount-less verdict variant (kept from v1, Franco may drop).
 
-Total: 18 ideas. Franco's OK or changes → `report_fr.md` § Réponses de Franco, then each day's prompts are written from the OK'd idea.
+Total: 18 ideas. Generated on each video's day only (D-104).
