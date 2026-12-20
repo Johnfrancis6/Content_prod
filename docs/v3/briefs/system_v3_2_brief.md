@@ -34,6 +34,15 @@ CLAUDE.md, `docs/v3/overview.md`, `docs/v3/sessions.md`, `docs/v3/blocks/A.md`, 
    - Sound effects are placed by the system itself.
 8. The agent **proposes improvements often**, to the system or the content.
 9. YouTube: Franco has an API key. If other access (analytics, OAuth) would go further, write him step-by-step instructions in French so he can grant it.
+10. **Rules loosened** (Franco, 2026-12-20, third message: « assouplis la caricature, les logos, les titres et nettoie la bible … 4-ok 3-ok 2-ok, ok pour le doublage »):
+   - **Caricature of real people allowed**, thumbnails included: exaggerate their known traits (Buffett's glasses, a famous jacket). Never humiliating or defamatory. Replaces bible §4 "light resemblance, without caricature" and §9.2.
+   - **Real company logos allowed** to identify the company (nominative use, never suggesting a partnership). Text inside a generated thumbnail is allowed if the agent checks it letter by letter, or it is set by retouching. Replaces §9.3 and the "logos drawn in code only" rule (D-55).
+   - **Titles**: the ban on "X Explained", "in N minutes" and format-naming titles is lifted. The Sunday research decides which formulas work. Replaces §4 Title.
+   - **Thumbnails generated directly**: 3 variants per idea; Franco picks on images, no text-only description step. Replaces §4 Thumbnail "described before any generation".
+11. **Always draw on high-performing content**, not only for packaging: also for the **hook, the script structure and the high points (re-hooks, beats)**. Each video's research step lists the patterns taken and their source (decision 5 applies).
+12. **Dubbing / multi-language**: Franco will add a **French version and other languages** that could work for the channel. The agent researches which languages fit (audience size for business/finance stories, competition, YouTube multi-language audio tracks; check the current YouTube docs). It proposes the order and the production path (voice per language, subtitles), as a French note for Franco. Lifts D-97's "out of scope: dubbing".
+13. **Clean the bible**: rewrite `docs/system/bible.en.md` (and its identical copy `system/bible.en.md`) to the rules **in force**. Fold in D-90 to the latest decision and this brief, drop the superseded rules (dialogue 10–25 %, no invented lines for real people, no Shorts, 10–17 min, 6–8 music cues, ambience in every scene, sound kit, hook workshop if superseded), keep a short history line. Target: shorter than today. Keep the safety rules: no realistic generated image of a real person, no financial advice and no expert narrator, a source for every figure, date and quote stated as true, no article screenshot beyond a short quote, no watermark removal.
+   - Still open, to ask Franco: lighten the hook workshop? Two production tracks (light daily / full)? Defaults: the agent proposes the hook in the script and Franco retouches; the track question goes with question 3.
 
 ## Measured so far
 - `YOUTUBE_API_KEY` is set in the environment and answered a `videos.list` call. Measured 2026-12-20 by B 1, value never printed.
@@ -72,6 +81,7 @@ Ask more only when a choice is really his.
 - `docs/v3/weekly.md` (≤ 600 words): the Sunday program step by step, its outputs (`research_notes/weekly/YYYY-Www/`), the 6-idea packaging format, the 3-variant thumbnail rule, the priority order, the copy rule (decision 5) with a checklist per copied idea.
 - `wd-ci` tests for the two new tools (offline: mocked HTTP).
 - French instructions for Franco on YouTube Analytics access, only if the docs show it adds data the Studio export (`docs/v3/audience_template_fr.md`) lacks.
+- The cleaned bible (decision 13) and the French note on languages (decision 12).
 - A short French list of 3–5 improvement proposals for the system or content, each with its expected gain.
 
 ## Out of scope (→ open points in STATE.md)
