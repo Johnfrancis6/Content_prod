@@ -644,7 +644,8 @@
     "h": 100,
     "text": "Oct 2022",
     "size": 54,
-    "front": true
+    "front": true,
+    "until": "@2"
    },
    {
     "st": "map",
@@ -1426,22 +1427,24 @@
     "t": "rect",
     "at": "@1+6.0",
     "anim": "none",
-    "x": 1180,
+    "x": 1120,
     "y": 800,
     "w": 260,
     "h": 120,
-    "fill": "#76b900"
+    "fill": "#76b900",
+    "front": true
    },
    {
     "st": "party",
     "t": "text",
     "at": "@1+6.0",
     "anim": "none",
-    "x": 1180,
+    "x": 1120,
     "y": 820,
     "text": "chip cake",
     "size": 34,
-    "color": "#fff"
+    "color": "#fff",
+    "front": true
    },
    {
     "st": "party",
