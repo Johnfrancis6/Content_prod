@@ -14,18 +14,31 @@
    {
     "id": "wall",
     "kind": "room",
-    "wall": "#dfe7f0"
+    "wall": "#dfe7f0",
+    "deco": [
+     "racks"
+    ]
    }
   ],
   "ov": [
    {
     "t": "calendar",
     "at": "B+0.3",
-    "until": "B>",
+    "until": "@3",
     "x": 150,
     "y": 180,
     "text": "1",
     "sub": "DAY"
+   },
+   {
+    "t": "calendar",
+    "at": "@3",
+    "until": "B>",
+    "x": 150,
+    "y": 180,
+    "text": "6",
+    "sub": "DAY",
+    "anim": "none"
    }
   ],
   "cast": [
@@ -68,7 +81,7 @@
     "t": "card",
     "at": "@2+0.6",
     "x": 960,
-    "y": 1010,
+    "y": 835,
     "w": 720,
     "h": 110,
     "text": "Colette Kress",
@@ -150,16 +163,8 @@
     "h": 150,
     "text": "$115.8B",
     "sub": "revenue, 3 months · +103%",
-    "size": 64
-   },
-   {
-    "st": "wall",
-    "t": "text",
-    "at": "@4",
-    "x": 960,
-    "y": 200,
-    "text": "analysts on the call",
-    "size": 50
+    "size": 64,
+    "until": "@4"
    },
    {
     "st": "wall",
@@ -588,7 +593,7 @@
     "at": "@3",
     "until": "B>",
     "x": 1820,
-    "y": 820,
+    "y": 760,
     "n": 0.1,
     "text": "$125.53",
     "color": "#ffffff"
@@ -805,7 +810,7 @@
     "st": "spot",
     "on": [
      960,
-     620
+     690
     ],
     "zoom": 1.2,
     "push": 0.05,
