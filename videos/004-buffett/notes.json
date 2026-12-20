@@ -208,5 +208,20 @@
   "reason": null,
   "closed_by": "A1",
   "franco": "Oui une voix commune"
+ },
+ {
+  "id": "N0015",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "channel/characters/v4/CastSheet-warren-buffett.png",
+  "severity": "minor",
+  "problem": "Buffett sheet (D-92, after drawing).",
+  "status": "closed",
+  "resolution": "Sheet approved as is (base 1.2, belly 0.6); look locked.",
+  "evidence": "chat 2026-12-20",
+  "reason": null,
+  "closed_by": "A1",
+  "franco": "la planche de Buffett me va"
  }
 ]

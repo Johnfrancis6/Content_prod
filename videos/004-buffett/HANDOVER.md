@@ -8,7 +8,7 @@
 - Stage `block_B_scenes_pending`.
 
 ## Next step
-Franco: OK on the Buffett sheet (or changes); he generates the shared intermediate voice (block C); his scenes in `scenes_template_fr.md`. Block C starts only when the scenes are in (first scene = hook, adapted to deliver the title within 30 s, changes listed).
+Buffett sheet approved (N0015, look locked). Franco generates the shared intermediate voice (block C); his scenes in `scenes_template_fr.md`. Block C starts only when the scenes are in (first scene = hook, adapted to deliver the title within 30 s, changes listed).
 
 ## Open questions for Franco
 1. V2 score 1–5, sentence, minutes.
