@@ -1,5 +1,5 @@
 # Whose Dime channel bible — v3.2 (2026-12-20; rules in force)
-**Reference, look up only.** The rules in force from D-90 (system v3) to D-108 (v3.2), in one place. Franco's decisions (`docs/DECISIONS.md`) override this file; the working detail lives in the v3 cards (`docs/v3/`). `system/bible.en.md` is an exact copy, checked by `wd-ci`. Lists marked **[starting point]** are adjusted over time (D-20). Older versions: Git history and `docs/archive/` (log at the end).
+**Reference, look up only.** The rules in force from D-90 (system v3) to D-111 (v3.2), in one place. Franco's decisions (`docs/DECISIONS.md`) override this file; the working detail lives in the v3 cards (`docs/v3/`). `system/bible.en.md` is an exact copy, checked by `wd-ci`. Lists marked **[starting point]** are adjusted over time (D-20). Older versions: Git history and `docs/archive/` (log at the end).
 
 ## 1. Mission
 - Documented stories of **what one company lived through**: failures, successes, money (D-37). Each video has **its own central question** (D-38).
@@ -15,13 +15,14 @@
 - **Visible human signature** (YouTube judges the whole channel): our own sticker characters, story-specific graphics, primary sources shown on screen and in the description, Franco's dated choices (`validations.json`).
 
 ## 3. Narrator and voices
-- **Two voices per video** (D-99): the fixed **narrator** and **one intermediate voice**, off screen, which carries the characters' words while they mime. Characters do not speak on screen.
+- **Two main voices in a duo** (D-111, replaces D-99's intermediate voice): the fixed **narrator** and a **female co-narrator**, both off screen. They explain together: one asks the viewer's question, the other answers, and they swap; she also voices the characters' words while they mime. Characters do not speak on screen.
 - Narrator character: a curious, precise storyteller with dry humour, surprised along with the viewer; follows the story's tone, never rigid; a little dynamic, never trailer or news anchor (D-94, D-96). Franco brings the voices and the narrator's tone clips.
 - **Never** (YouTube policy): investment advice, buy or sell calls, return forecasts; presenting himself as an expert, adviser or analyst; talking about his own life; imitating a real person's voice.
 - **[starting point] Forbidden phrases** (the converter rejects them): "you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button", "in today's video", "without further ado", "buckle up".
 - Speaking rate: 160–170 wpm (D-56, D-96).
 
 ## 4. Writing
+- **Teach, don't list** (D-111): playful and explanatory; the viewer **learns** how and why things work (one mechanism at a time, shown with a picture), never a string of facts. Franco works closely with the script writer.
 - **Write for the ear**: the video makes sense without the picture. One figure per sentence, made concrete.
 - **Hook**: **written by the agent** from proven patterns, Franco retouches (D-104); it keeps the title's promise within 30 s; no greeting; the hook payoff (first surprising fact) early.
 - **Re-hooks** every 60–90 s (a new question, a twist, a reveal); the central question is an **open loop** resolved at the end (payoff).
@@ -34,6 +35,7 @@
 - **Generated images** (D-100, D-102): backgrounds, complex scenes and thumbnails are generated in the channel style (thick outlines, flat colours, simple and playful, never painterly); then only retouched. Every image **clear and sharp** (`wd-image` gate). The agent generates through Cloudflare FLUX.2 (`wd-image`); beyond the daily allocation, Franco generates in the Gemini app from the agent's prompts.
 - **Real company logos** allowed to identify the company, never suggesting a partnership (D-106). Text in a generated image: checked letter by letter, or set by retouching.
 - **Animation** (D-93): shot grammar (wide, medium, close, insert, two-shot; push-in, pan/follow, whip pan between places, rare shake), shots 2.5–6 s, hold 0.6–1 s after an impact, 30 fps characters, characters stay bright in dark scenes; 2D acting, **3D toon** or hand-drawn backgrounds per phase (D-100). Card: `docs/v3/channel/animation.md`.
+- **Few text screens** (D-111): ideas and figures are carried by **illustrations**; on-screen text is a few words at most, never a page.
 - Readability: contrast ≥ 3 for figures and graphics, ≥ 4.5 for body text. Real documents shown as insert shots, key passage highlighted, source on screen.
 
 ## 6. Sound (D-94, D-98, D-105)
@@ -65,7 +67,7 @@
 - The About page explains how each video is made: documentary research, script, human validation, generated voices and images.
 
 ## 10. Languages (D-107)
-English first. A French version and other languages are planned (YouTube multi-language audio tracks); order and production path: `research_notes/languages_fr.md`.
+English first, with a **French audio track on every video** from 2026-W52 (D-111; YouTube multi-language audio, after a French voice test). Other languages later; path: `research_notes/languages_fr.md`.
 
 ## 11. Glossary
 | Term | Meaning here |
@@ -83,6 +85,7 @@ English first. A French version and other languages are planned (YouTube multi-l
 | CTR, impressions, retention curve | YouTube Analytics measures |
 
 ## Bible log
+- 2026-12-21 — D-111: duo narrator + female co-narrator, teach don't list, few text screens, French audio track.
 - 2026-12-20 — **v3.2** (system session v3.2, D-108): rewritten to the rules in force (D-90 → D-108); superseded rules removed: dialogue 10–25 % (D-94), no invented lines for real people (D-91), no caricature (D-106), no logos except in code (D-106), banned title formulas and thumbnails described before generation (D-102, D-106), no Shorts (D-97), 10–17 min (D-94, D-104), 6–8 music cues, ambience in every scene, channel sound kit and dime signature (D-94, D-98, D-105), hook workshop (D-104), "never reuse another channel's packaging" (D-103), v2 looks Lamp/Daylight/Print and cast v2 (D-92), pipeline v2 gates G1–G4 (D-90). Previous text: `git show 6436738:docs/system/bible.en.md` (v2.3).
 - 2026-12-08 — v2.0–v2.3: English bible single source (D-84); hook workshop, promise sentence, look v2, sound kit.
 - 2026-12-04/05 — v1–v1.7: casting per video, mixed image system, starting points (D-20), real people without caricature (D-48, D-50), logos in code (D-55).

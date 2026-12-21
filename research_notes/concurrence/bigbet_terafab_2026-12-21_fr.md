@@ -1,5 +1,7 @@
 # Big Bet — « Elon Musk's $119B Bet to Beat TSMC and ASML » : analyse et recette (21/12/2026)
 
+> **Décision de Franco (21/12/2026, D-111) : cette recette n'est PAS à appliquer.** On garde ce fichier comme référence d'analyse seulement. À la place : narration ludique et explicative (le spectateur apprend), duo narrateur + co-narratrice, peu de texte à l'écran et plus d'illustrations, piste audio française.
+
 Vidéo : https://youtu.be/-I_LaAFVh5o · 14 min 55 s · publiée le 9/12/2026 · **12 290 vues** le 21/12 (API YouTube), soit **sous** la médiane de Big Bet (≈ 37 500, mesurée le 16/12). Ce n'est pas une de leurs réussites : la recette est la leur, mais cette vidéo-là n'a pas surperformé.
 Méthode : questionnaire en 28 questions (`gemini_questionnaire_bigbet_fr.md`) passé par Franco à Gemini le 21/12 ; la miniature, que Gemini n'a pas pu voir, a été regardée directement (maxresdefault). **Les faits du récit (Terafab, montants, procès) sont ceux de Big Bet, rapportés par Gemini : non vérifiés par nous.**
 
