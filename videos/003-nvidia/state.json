@@ -1,6 +1,6 @@
 {
  "video": "003-nvidia",
- "stage": "block_D_packaging",
+ "stage": "published",
  "locks": {
   "facts": 4,
   "script": 2,
@@ -8,12 +8,21 @@
   "picture": 5,
   "mix": 2
  },
- "waiting_for": "franco_V4_and_thumbnails",
+ "waiting_for": "franco_V4_and_audience_D2",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 1
  },
- "updated": "2026-12-20T17:10:00Z"
+ "updated": "2026-12-21T16:00:00Z",
+ "youtube": {
+  "long": "https://youtu.be/2731fs5nl3A",
+  "published_at": "2026-12-20T23:00:03Z",
+  "shorts": {
+   "SH1": "https://youtu.be/JQM8flrOi3E",
+   "SH2": "https://youtu.be/hzJf8xKHekg",
+   "SH3": "https://youtu.be/ckJ7zzjDAPE"
+  }
+ }
 }

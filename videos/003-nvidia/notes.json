@@ -1018,5 +1018,20 @@
   "reason": null,
   "closed_by": "producer",
   "franco": "How One Man… $1 Trillion; T1 WHO SAVED HIM?"
+ },
+ {
+  "id": "N0069",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "003 upload",
+  "severity": "minor",
+  "problem": "Franco uploaded 003 (screenshot 2026-12-21) and asked why it has 0 views and what 'Ineligible' on the automatic captions means.",
+  "status": "closed",
+  "resolution": "YouTube Data API read 2026-12-21: long video 2731fs5nl3A public since 2026-12-20T23:00Z, 0 views; title shown 'Who Really Brought Jensen Huang Back?' and thumbnail T3 in Studio (Test & Compare variant or a swap: asked); SH1 JQM8flrOi3E public 2026-12-20T21:52Z (before the long video), 47 views; SH2 hzJf8xKHekg 10:00Z and SH3 ckJ7zzjDAPE 15:00Z on 12-21, 0 views; channel 0 subscribers, 90 views in all. 'Ineligible' = automatic captions cannot carry a translated title/description; no effect on reach.",
+  "evidence": "YouTube Data API v3 channels/playlistItems/videos, 2026-12-21",
+  "reason": null,
+  "closed_by": "producer",
+  "franco": "pourquoi la video a 0 vue"
  }
 ]
