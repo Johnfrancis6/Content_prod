@@ -1,0 +1,13 @@
+# Channel style studies on Drive (`wddrive:channel/style/`, channel session "style", 2026-12-21)
+
+Markdown, not JSON: the channel/ validator accepts only files with a schema. Licence: `LIC-CFAPI-0001` (Cloudflare Workers AI FLUX.2 [dev]) in `channel/licences.json`. Prompts in `channel/style/prompts/`.
+
+## v1 (2026-12-21): three directions, same scene (an engineer leaves a big tower for a garage startup)
+
+| File | Bytes | sha256 | Drive id | Gate (blur ≥ 110) | What |
+|---|---|---|---|---|---|
+| `v1/dir_A.png` | 2,003,210 | `7767038286821edd…` | `1cGsefUEQulPBBRCD9tzJTbAbJivHxFPY` | 223 ok | A: hand-drawn notebook (ink on cream paper, green/red markers) |
+| `v1/dir_B.png` | 1,765,320 | `ba685a296d9a0733…` | `1M9wv5nAbSShSt7ypCKZOJ-rEP39vAGNv` | 102 **fail** (study only) | B: documentary infographic (isometric flat vector, navy/teal/orange) |
+| `v1/dir_C.png` | 1,857,961 | `98e85ed9c817cf83…` | `1x7AKpDaxGTc6MVG_0A4g2XT7k5T-aptI` | 194 ok | C: hybrid (flat vector map + hand-drawn ink character and marker notes) |
+
+Model `@cf/black-forest-labs/flux-2-dev`, 1920×1080, seed 7, ≈ 21 s each (measured 2026-12-21). A and C show misspelled sign text ("Garage startupp", "Startup Samgo"): prompts must ask for no text, and any text is set by retouching (D-106).
