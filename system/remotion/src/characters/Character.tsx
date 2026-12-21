@@ -83,7 +83,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const headT = `rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})`;
   const face = {eyes: ex.eyes, brows: ex.brows, mouth: ex.mouth, blink: p.blink ?? 1, talk: p.talk ?? 0, lip: p.lip, turn: p.turn ?? 0, look: p.look ?? 0, flip};
   return (
-    <g transform={m} style={{['--lk' as any]: (p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))) * (ink ? INK_LOOK.line : look === 'sticker2' ? RETOUCH.line : 1)}}>
+    <g transform={m} shapeRendering="geometricPrecision" style={{['--lk' as any]: (p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))) * (ink ? INK_LOOK.line : look === 'sticker2' ? RETOUCH.line : 1)}}>
       <CharacterLook.Provider value={look}>
       {ink && <InkFilter seed={hashSeed(def.id) + (p.boil ?? 0) * 131} />}
       <g filter={ink ? `url(#${inkFilterId(hashSeed(def.id) + (p.boil ?? 0) * 131)})` : undefined}>

@@ -55,8 +55,8 @@ Sharp ink lines (no wobble, Franco 2026-12-21), light marker texture on fills, c
 
 | File | Bytes | sha256 | Drive id |
 |---|---|---|---|
-| `v6-retouch/CastLineupS2.png` | 269,497 | `8a2a6f60cc264dca…` | `1HWgM22myuSmYWl2otOog0bTdcx6dy1v_` |
-| `v6-retouch/CastSheetS2-founder.png` | 233,410 | `6a88010862e1c7ea…` | `1R8YaVj2Ite2jc5PLhH96Uw89uA_bAE95` |
-| `v6-retouch/CastSheetS2-warren-buffett.png` | 259,665 | `e45884bb2f5c18ce…` | `1Qr-T8E4EWsr41Z7j-4kOV-A8EViZEunU` |
+| `v6-retouch/CastLineupS2.png` | 677,396 | `8b4923cbabdaf6d2…` | `1HWgM22myuSmYWl2otOog0bTdcx6dy1v_` |
+| `v6-retouch/CastSheetS2-founder.png` | 615,576 | `bb526d6119db62ff…` | `1R8YaVj2Ite2jc5PLhH96Uw89uA_bAE95` |
+| `v6-retouch/CastSheetS2-warren-buffett.png` | 691,541 | `3510102ffa80c5d6…` | `1Qr-T8E4EWsr41Z7j-4kOV-A8EViZEunU` |
 
-Look `sticker2` (`look.tsx` `RETOUCH`): big round white eyes close together with a black pupil that follows `look`/`turn` (lids cut the white from the top), outline × 0.62, hands × 0.6; characters with glasses keep the v1 eye spacing. From the first reference `wddrive:channel/style/refs/ref_franco_01.webp`; more references to come. v1 sheets unchanged (`check_sheets.py`). Waiting for Franco's OK.
+Look `sticker2` (`look.tsx` `RETOUCH`): big round white eyes close together with a black pupil that follows `look`/`turn` (lids cut the white from the top), outline × 0.85 (Franco: « rend les personnages plus nettes »: thicker, crisper than the first study's × 0.62), eye outline 7.5, hands × 0.65; sheets rendered at 2× (3840×2160); characters with glasses keep the v1 eye spacing. From the first reference `wddrive:channel/style/refs/ref_franco_01.webp`; more references to come. v1 sheets unchanged (`check_sheets.py`). Waiting for Franco's OK.

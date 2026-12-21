@@ -78,7 +78,7 @@ export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip
       ? `M${x - E.rx} ${top} L${x + E.rx} ${top} A${E.rx} ${ry} 0 0 1 ${x - E.rx} ${top}Z`
       : `M${x - E.rx} ${y} A${E.rx} ${ry * (k === 'wide' ? 1.15 : 1)} 0 1 1 ${x + E.rx} ${y} A${E.rx} ${ry * (k === 'wide' ? 1.15 : 1)} 0 1 1 ${x - E.rx} ${y}Z`;
     return <>
-      {frac < 1 ? <path d={`M${x - E.rx} ${top} A${E.rx} ${ry} 0 0 0 ${x + E.rx} ${top}Z`} fill="#fff" stroke={INK} style={{strokeWidth: lw(6)}} strokeLinejoin="round" /> : <path d={white} fill="#fff" stroke={INK} style={{strokeWidth: lw(6)}} />}
+      {frac < 1 ? <path d={`M${x - E.rx} ${top} A${E.rx} ${ry} 0 0 0 ${x + E.rx} ${top}Z`} fill="#fff" stroke={INK} style={{strokeWidth: lw(7.5)}} strokeLinejoin="round" /> : <path d={white} fill="#fff" stroke={INK} style={{strokeWidth: lw(7.5)}} />}
       <ellipse cx={px} cy={Math.max(py, frac < 1 ? top + pr * 0.9 : py)} rx={pr} ry={pr * 1.1} fill={INK} />
       {frac < 1 && L(`M${x - E.rx - 3} ${top} L${x + E.rx + 3} ${top}`, 7)}
     </>;

@@ -12,7 +12,7 @@ export type Look = 'sticker' | 'sticker2' | 'ink';
 // 'sticker2' (D-113, 2026-12-21, from 005 after Franco's OK): the sticker base retouched from Franco's reference
 // screenshots (wddrive:channel/style/refs/): big round white eyes with a black pupil that can look around,
 // thinner outline, small hands; same parts, poses, colours and acting API.
-export const RETOUCH = {line: 0.62, hand: 0.6, eye: {rx: 28, ry: 32, pupil: 12, look: 12, gap: 31}};
+export const RETOUCH = {line: 0.85, hand: 0.65, eye: {rx: 28, ry: 32, pupil: 12, look: 12, gap: 31}};
 export const CharacterLook = createContext<Look>('sticker');
 
 // stable small integer from a string (character id) for the noise seed
