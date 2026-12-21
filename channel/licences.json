@@ -1550,6 +1550,39 @@
    "video": "003-nvidia",
    "decision": "D-102",
    "notes": "originals Drive videos/003-nvidia/07_publish/thumbnails/T1_gemini.jpg, T2_gemini.jpg, T3_gemini.jpg (media.json)"
+  },
+  {
+   "id": "LIC-EL-0014",
+   "item": "ElevenLabs Eleven v4 voice clips: NARRATOR FR (French audio track, D-111)",
+   "kind": "voice",
+   "source": "elevenlabs.io, Eleven v4, made by Franco (voice name not given yet); identified by file, sha256 and Drive id in channel/voices/VOICES.md",
+   "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
+   "checked": "2026-12-21",
+   "status": "to_check",
+   "decision": "D-111",
+   "notes": "Drive channel/narrator_fr/; voice name and plan to add when Franco gives them"
+  },
+  {
+   "id": "LIC-EL-0015",
+   "item": "ElevenLabs Eleven v4 voice clips: FEMALE EN (women's lines, D-111)",
+   "kind": "voice",
+   "source": "elevenlabs.io, Eleven v4, made by Franco (voice name not given yet); identified by file, sha256 and Drive id in channel/voices/VOICES.md",
+   "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
+   "checked": "2026-12-21",
+   "status": "to_check",
+   "decision": "D-111",
+   "notes": "Drive channel/female/; voice name and plan to add when Franco gives them"
+  },
+  {
+   "id": "LIC-EL-0016",
+   "item": "ElevenLabs Eleven v4 voice clips: FEMALE FR (French audio track, D-111)",
+   "kind": "voice",
+   "source": "elevenlabs.io, Eleven v4, made by Franco (voice name not given yet); identified by file, sha256 and Drive id in channel/voices/VOICES.md",
+   "licence": "ElevenLabs Terms, paid plan (LIC-EL-0001); commercial use of Voice Library voices not confirmed on the pricing page (read 2026-12-05)",
+   "checked": "2026-12-21",
+   "status": "to_check",
+   "decision": "D-111",
+   "notes": "Drive channel/female_fr/; voice name and plan to add when Franco gives them"
   }
  ]
 }
