@@ -1,4 +1,6 @@
-# Card — characters (v3, D-92, D-102, D-106)
+# Card — characters (v3, D-92, D-102, D-106, D-112)
+
+> **From 005 (D-112, 2026-12-21): new look "hand-drawn ink".** Black ink outline, slightly wobbly, varying thickness; flat marker fills (visible strokes); big round heads, dot eyes, very expressive brows; clear silhouettes; caricature allowed. Same roles and ids, still **drawn in code** (base v2, `BASE_VERSION` 2.x), rebuilt in a system session before 005's animatic. Palette provisional (D-112 (5)). Target look: `channel/style/prompts/C_chars.txt` (sheet to generate), study `wddrive:channel/style/v1/dir_C.png`. 003 and 004 keep the sticker base v1. Below, "sticker" describes base v1; the steps (casting, description, OK, acting) are unchanged.
 
 **Style**: the "sticker" base Franco picked (2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands. **Drawn in code**: `system/remotion/src/characters/` (parts, poses, expressions, acting helpers). Data: `system/remotion/src/characters/characters.json`. Overview of parts: `channel/characters/README.md`.
 

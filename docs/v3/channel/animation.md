@@ -1,4 +1,4 @@
-# Card — animation (v3, D-93)
+# Card — animation (v3, D-93, D-112)
 
 How a v3 scene moves: camera, timing, speed. Franco approved this grammar and the test scene (5/5, 2026-12-14). These are **defaults**: a scene may break one when it has a reason, and the shot list says why.
 Code: `system/remotion/src/camera/camera.tsx` (camera) and `system/remotion/src/characters/` (acting). Example: `camera/SceneTest.tsx` (40 s, 10 shots). Renders: `channel/animation/MEDIA.md`.
@@ -47,6 +47,12 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 ## Story and acting rhythm (Franco, 2026-12-20, D-110)
 - **More illustrative**: show what the narration says with characters and actions on screen; cards and paper alone only for a figure, a date or a quote, never for whole stretches.
 - **Characters do not wait for the narrator**: the pose "looks at the camera until the narrator finishes, then replies" is reduced, not removed (keep it for a punchline). Characters keep acting during the narration; a reply may follow the narration tightly or start on its last words.
+
+## Hybrid style, faster with gags (Franco, 2026-12-21, D-112; from 005)
+- **World**: clean flat vector sets, maps, routes and diagrams (generated, D-102); the camera travels over a map or a diagram that builds itself.
+- **Marker notes** over the world: arrows, circles, doodled $, motion lines, symbols, drawn on screen stroke by stroke (`anim: write`, with their sound, D-110); they carry the idea with few words (D-111).
+- **Faster**: tempo `normal` becomes 2.5–4 s shots (median ≈ 3 s), `fast` montages more often; `calm` only for a key explanation.
+- **Gags**: on each playful moment one visual gag (slapstick beat, exaggerated reaction, object that misbehaves), built as anticipation → action → hold 0.6 s → reaction; at most one gag per ≈ 30 s so the explanation stays clear.
 
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
