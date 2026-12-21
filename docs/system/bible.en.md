@@ -15,7 +15,7 @@
 - **Visible human signature** (YouTube judges the whole channel): our own sticker characters, story-specific graphics, primary sources shown on screen and in the description, Franco's dated choices (`validations.json`).
 
 ## 3. Narrator and voices
-- **Two main voices** (D-111 amended, replaces D-99's intermediate voice): the fixed **narrator**, who alone narrates and explains, and a **female voice** that says **only female characters' lines**; no dialogue between them. Male characters' lines: to be decided (open question). Characters do not speak on screen.
+- **Two main voices** (D-111 amended, replaces D-99's intermediate voice): the fixed **narrator**, who alone narrates and explains, and a **female voice** that says **only female characters' lines**; no dialogue between them. Male characters' lines are said **by the narrator in a slightly lower tone**, so the change is heard. Characters do not speak on screen. From 2026-W52 Character.AI; 004 keeps D-99.
 - Narrator character: a curious, precise storyteller with dry humour, surprised along with the viewer; follows the story's tone, never rigid; a little dynamic, never trailer or news anchor (D-94, D-96). Franco brings the voices and the narrator's tone clips.
 - **Never** (YouTube policy): investment advice, buy or sell calls, return forecasts; presenting himself as an expert, adviser or analyst; talking about his own life; imitating a real person's voice.
 - **[starting point] Forbidden phrases** (the converter rejects them): "you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button", "in today's video", "without further ado", "buckle up".
@@ -67,7 +67,7 @@
 - The About page explains how each video is made: documentary research, script, human validation, generated voices and images.
 
 ## 10. Languages (D-107)
-English first, with a **French audio track on every video** from 2026-W52 (D-111; YouTube multi-language audio, after a French voice test). Other languages later; path: `research_notes/languages_fr.md`.
+English first, with a **French audio track on every video** from 2026-W52 (D-111; YouTube multi-language audio, same two voices in French, after a French voice test); **YouTube auto-dubbing on for the other languages**. Other languages later; path: `research_notes/languages_fr.md`.
 
 ## 11. Glossary
 | Term | Meaning here |
