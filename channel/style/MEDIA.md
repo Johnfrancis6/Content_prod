@@ -19,3 +19,13 @@ Model `@cf/black-forest-labs/flux-2-dev`, 1920×1080, seed 7, ≈ 21 s each (mea
 | `refs/ref_franco_01.webp` | 125,082 | `e42fa9cd3c2f0d01…` | `1Y2zoB1-hPmx8oEAD1BFUtGvSmDCwVXNe` |
 
 Set prompts for Gemini (Cloudflare quota used up 2026-12-21): `prompts/D1.txt` (home office at night), `D2.txt` (big tech lobby), `D3.txt` (startup last day).
+
+## v2 (2026-12-21): three set studies in the D-113 style, made by Franco in the Gemini app (`wddrive:channel/style/v2/`)
+
+| File | Bytes | sha256 | Drive id | Gate (blur ≥ 110) | What |
+|---|---|---|---|---|---|
+| `v2/D1.png` | 1,889,305 | `dae60be59db258bd…` | `1T0mimpAtDWwmlnL-SEXdhbBXYBJXAwjd` | 172 ok | home office at night (prompt `prompts/D1.txt`) |
+| `v2/D2.png` | 2,725,277 | `581214c86b0553c9…` | `1qyJQEktvLv6b_ygxxCzLzDFLA2sqz7o_` | 224 ok | big tech lobby (`prompts/D2.txt`) |
+| `v2/D3.png` | 2,147,373 | `929b190860c4b752…` | `1NXxSkjDNEI4H7_42vuWdq2cmetQF-kfD` | 186 ok | startup last day (`prompts/D3.txt`) |
+
+Gemini output 1344×756, Lanczos-upscaled to 1920×1080 by the `wd-image` gate (2026-12-21). Licence `LIC-GEM-0001` (Gemini app images made by Franco). Places only, no people, no logo; screens and whiteboards carry doodles, no readable text.
