@@ -11,3 +11,11 @@ Markdown, not JSON: the channel/ validator accepts only files with a schema. Lic
 | `v1/dir_C.png` | 1,857,961 | `98e85ed9c817cf83…` | `1x7AKpDaxGTc6MVG_0A4g2XT7k5T-aptI` | 194 ok | C: hybrid (flat vector map + hand-drawn ink character and marker notes) |
 
 Model `@cf/black-forest-labs/flux-2-dev`, 1920×1080, seed 7, ≈ 21 s each (measured 2026-12-21). A and C show misspelled sign text ("Garage startupp", "Startup Samgo"): prompts must ask for no text, and any text is set by retouching (D-106).
+
+## refs (2026-12-21): Franco's reference screenshots (inspiration only, never published, D-113)
+
+| File | Bytes | sha256 | Drive id |
+|---|---|---|---|
+| `refs/ref_franco_01.webp` | 125,082 | `e42fa9cd3c2f0d01…` | `1Y2zoB1-hPmx8oEAD1BFUtGvSmDCwVXNe` |
+
+Set prompts for Gemini (Cloudflare quota used up 2026-12-21): `prompts/D1.txt` (home office at night), `D2.txt` (big tech lobby), `D3.txt` (startup last day).
