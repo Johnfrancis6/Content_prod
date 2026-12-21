@@ -1,6 +1,6 @@
 # Card — characters (v3, D-92, D-102, D-106, D-113)
 
-> **From 005 (D-113, 2026-12-21): the sticker base stays, retouched** from the shapes in Franco's reference screenshots (`wddrive:channel/style/refs/`, inspiration only). The retouch is described and shown to Franco (sheet) before it replaces v1 (`check_sheets.py --update`, version bump). The ink look built for D-112 (`look.tsx`, `drawStyle="ink"`, renders `channel/characters/MEDIA.md` § v5-ink) stays as an unused option.
+> **From 005 (D-113, 2026-12-21): the sticker base stays, retouched** from the shapes in Franco's reference screenshots (`wddrive:channel/style/refs/`, inspiration only). The retouch is described and shown to Franco (sheet) before it replaces v1 (`check_sheets.py --update`, version bump). **Study 2026-12-21**: look `sticker2` (`<CharacterLook.Provider value="sticker2">`; big white eyes with pupils, thinner outline, small hands; renders `channel/characters/MEDIA.md` § v6-retouch), waiting for Franco's OK and more references. The ink look built for D-112 (`look.tsx`, `drawStyle="ink"`, renders `channel/characters/MEDIA.md` § v5-ink) stays as an unused option.
 
 **Style**: the "sticker" base Franco picked (2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands. **Drawn in code**: `system/remotion/src/characters/` (parts, poses, expressions, acting helpers). Data: `system/remotion/src/characters/characters.json`. Overview of parts: `channel/characters/README.md`.
 

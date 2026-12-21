@@ -1,5 +1,6 @@
 // Drawn parts of a character, in local units (400 × 600, see style.ts). Pure SVG, no raster.
-import React from 'react';
+import React, {useContext} from 'react';
+import {CharacterLook, RETOUCH} from './look';
 import {ARM, FACE, HIP, INK, LEG, LIMB, LW, NECK, SHOULDER, shade} from './style';
 import {ArmPose, BrowKind, CharacterDef, EyeKind, HairStyle, HandKind, HeadShape, MouthKind, PropName} from './types';
 
@@ -58,13 +59,30 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
 
 // ---------- face ----------
 export type FaceState = {eyes: EyeKind; brows: BrowKind; mouth: MouthKind; blink: number; talk: number; turn: number; look: number; lip?: LipShape; flip?: boolean};
-const eyePos = (turn: number, look = 0): [[number, number], [number, number]] => {
-  const g = FACE.eyeGap * (1 - 0.22 * Math.abs(turn));
+const eyePos = (turn: number, look = 0, gap = FACE.eyeGap): [[number, number], [number, number]] => {
+  const g = gap * (1 - 0.22 * Math.abs(turn));
   const cx = FACE.cx + 24 * turn + 5 * look;
   return [[cx - g, FACE.eyeY + 1], [cx + g, FACE.eyeY - 2]];
 };
 
-export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip?: boolean}> = ({k, at: [x, y], open, flip}) => {
+export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip?: boolean; look?: number}> = ({k, at: [x, y], open, flip, look = 0}) => {
+  const style = useContext(CharacterLook);
+  if (style === 'sticker2' && k !== 'closed' && open >= 0.18 && k !== 'happy' && k !== 'dollar') {
+    // D-113 retouch: big white eye + black pupil (looks toward `look`); lids cut the white from the top
+    const E = RETOUCH.eye, ry = E.ry * open;
+    const frac = k === 'lid' ? 0.55 : k === 'smug' ? 0.45 : k === 'squint' ? 0.32 : 1;
+    const pr = k === 'wide' ? E.pupil * 0.7 : k === 'worried' ? E.pupil * 0.85 : E.pupil;
+    const px = x + look * E.look, py = y + (k === 'worried' ? -6 : frac < 1 ? ry * (1 - frac) * 0.9 : 3);
+    const top = y + ry - 2 * ry * frac;
+    const white = frac < 1
+      ? `M${x - E.rx} ${top} L${x + E.rx} ${top} A${E.rx} ${ry} 0 0 1 ${x - E.rx} ${top}Z`
+      : `M${x - E.rx} ${y} A${E.rx} ${ry * (k === 'wide' ? 1.15 : 1)} 0 1 1 ${x + E.rx} ${y} A${E.rx} ${ry * (k === 'wide' ? 1.15 : 1)} 0 1 1 ${x - E.rx} ${y}Z`;
+    return <>
+      {frac < 1 ? <path d={`M${x - E.rx} ${top} A${E.rx} ${ry} 0 0 0 ${x + E.rx} ${top}Z`} fill="#fff" stroke={INK} style={{strokeWidth: lw(6)}} strokeLinejoin="round" /> : <path d={white} fill="#fff" stroke={INK} style={{strokeWidth: lw(6)}} />}
+      <ellipse cx={px} cy={Math.max(py, frac < 1 ? top + pr * 0.9 : py)} rx={pr} ry={pr * 1.1} fill={INK} />
+      {frac < 1 && L(`M${x - E.rx - 3} ${top} L${x + E.rx + 3} ${top}`, 7)}
+    </>;
+  }
   if (k === 'closed' || open < 0.18) return L(`M${x - 15} ${y} Q${x} ${y + 6} ${x + 15} ${y}`, 6);
   const lid = (h: number) => <>{L(`M${x - 19} ${y} Q${x} ${y - 5} ${x + 19} ${y}`, 5.5)}{P(`M${x - 15} ${y - 1} A15 ${h * open} 0 0 0 ${x + 15} ${y - 1} Z`, INK)}</>;
   const dot = (r: number) => <ellipse cx={x} cy={y} rx={r} ry={r * 1.3 * open} fill={INK} />;
@@ -129,7 +147,8 @@ export const Mouth: React.FC<{k: MouthKind; talk: number; x: number; y: number; 
 };
 
 export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
-  const at = eyePos(s.turn, s.look);
+  const style = useContext(CharacterLook);
+  const at = eyePos(s.turn, s.look, style === 'sticker2' && !def.glasses ? RETOUCH.eye.gap : FACE.eyeGap);
   const mx = FACE.cx + 2 + 27 * s.turn;
   return (
     <>
@@ -138,8 +157,8 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
       {def.beard === 'moustache' && P(`M${mx - 30} ${FACE.mouthY - 8} Q${mx} ${FACE.mouthY - 26} ${mx + 30} ${FACE.mouthY - 8} Q${mx} ${FACE.mouthY - 14} ${mx - 30} ${FACE.mouthY - 8}Z`, def.hair.color, 4)}
       {(def.head === 'long' || def.real_person) && L(`M${mx + 2} ${FACE.mouthY - 32} Q${mx - 4} ${FACE.mouthY - 14} ${mx + 8} ${FACE.mouthY - 14}`, 4, shade(def.skin, 0.78))}
       {def.head === 'long' && L(`M${194 + 20 * s.turn} 296 Q${200 + 20 * s.turn} 288 ${206 + 20 * s.turn} 296`, 4)}
-      <Eye k={s.eyes} at={at[0]} open={s.blink} flip={s.flip} />
-      <Eye k={s.eyes} at={at[1]} open={s.blink} flip={s.flip} />
+      <Eye k={s.eyes} at={at[0]} open={s.blink} flip={s.flip} look={Math.max(-1, Math.min(1, s.look + 0.6 * s.turn))} />
+      <Eye k={s.eyes} at={at[1]} open={s.blink} flip={s.flip} look={Math.max(-1, Math.min(1, s.look + 0.6 * s.turn))} />
       <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={(def.brows?.weight ?? 5) * (def.browScale ?? 1)} color={def.brows?.color ?? INK} />
       {def.glasses === 'round' && <>{at.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={31} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 31} ${at[0][1]} L${at[1][0] - 31} ${at[1][1]}`, 6)}</>}
       {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
@@ -213,10 +232,10 @@ export const CrossedArms: React.FC<{color: string}> = ({color}) => (
 );
 
 // ---------- arms and hands ----------
-export function hand(x: number, y: number, deg: number, kind: HandKind, mirror: boolean) {
+export function hand(x: number, y: number, deg: number, kind: HandKind, mirror: boolean, k = 1) {
   if (kind === 'none') return null;
   return (
-    <g transform={`translate(${x} ${y}) rotate(${deg}) scale(1 ${mirror ? -1 : 1})`}>
+    <g transform={`translate(${x} ${y}) rotate(${deg}) scale(${k} ${mirror ? -k : k})`}>
       <ellipse cx={0} cy={0} rx={13} ry={11} fill={INK} />
       {kind === 'point' && <rect x={6} y={-4.5} width={20} height={9} rx={4.5} fill={INK} />}
       {kind === 'open' && <><ellipse cx={4} cy={-12} rx={5} ry={9} transform="rotate(25 4 -12)" fill={INK} /><ellipse cx={14} cy={2} rx={9} ry={9} fill={INK} /></>}
@@ -241,7 +260,8 @@ export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0, shoulder?: [numbe
 };
 export const Arm: React.FC<{side: 'L' | 'R'; p: ArmPose; lift?: number; shoulder?: [number, number]; sign?: number}> = ({side, p, lift = 0, shoulder, sign}) => {
   const g = armGeom(side, p, lift, shoulder, sign);
-  return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L')}</>;
+  const style = useContext(CharacterLook);
+  return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L', style === 'sticker2' ? RETOUCH.hand : 1)}</>;
 };
 
 // ---------- legs: two segments (thigh, shin) solved by IK, knee forward (+x), small feet ----------

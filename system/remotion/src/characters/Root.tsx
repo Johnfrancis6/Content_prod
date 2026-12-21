@@ -21,6 +21,11 @@ export const CharactersRoot: React.FC = () => (
     <Still id="PointsSheet" component={PointsSheet} width={1920} height={1080} />
     <Still id="CastLineup" component={CastLineup} width={1920} height={1080} />
     {/* D-112 base v2 "ink" (from 005): same characters, look 'ink' */}
+    {/* D-113 sticker retouched (study, from 005 after Franco's OK) */}
+    <Still id="CastLineupS2" component={CastLineup as any} defaultProps={{look: 'sticker2'}} width={1920} height={1080} />
+    {CAST.map((c) => (
+      <Still key={`s2-${c.id}`} id={`CastSheetS2-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id, look: 'sticker2'}} width={1920} height={1080} />
+    ))}
     <Composition id="InkDemo" component={InkDemo} durationInFrames={INK_DEMO_FRAMES} fps={30} width={1920} height={1080} />
     <Still id="CastLineupInk" component={CastLineup as any} defaultProps={{look: 'ink'}} width={1920} height={1080} />
     {CAST.map((c) => (

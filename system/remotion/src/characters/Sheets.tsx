@@ -46,7 +46,7 @@ export const CastLineup: React.FC<{look?: Look}> = ({look = 'sticker'}) => {
     <AbsoluteFill style={{background: look === 'ink' ? PALETTE_V2.cream : BG}}>
       <CharacterLook.Provider value={look}>
       <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
-        <text x={30} y={60} style={{...label, fontSize: 40, fill: '#222', fontWeight: 700} as any}>{look === 'ink' ? 'Whose Dime — character base v2 "ink" (D-112, palette provisional)' : 'Whose Dime — character base v3'}</text>
+        <text x={30} y={60} style={{...label, fontSize: 40, fill: '#222', fontWeight: 700} as any}>{look === 'ink' ? 'Whose Dime — character base v2 "ink" (D-112, palette provisional)' : look === 'sticker2' ? 'Whose Dime — sticker retouched (D-113, study)' : 'Whose Dime — character base v3'}</text>
         {all.map((c, i) => (
           <g key={c.id}>
             <Character lineK={1} def={c} x={W * i + W / 2} y={820} scale={Math.min(1, (W * 1.25) / 400)} />

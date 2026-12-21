@@ -50,3 +50,13 @@ Buffett: description approved at 004 V2 (N0013), belly added on Franco's request
 | `v5-ink/InkDemo.mp4` | 1,037,717 | `f034f07d5c66521b…` | `1sKXGRSIRWwLyhgrP3CYa5O-hlSJpR2Bh` |
 
 Sharp ink lines (no wobble, Franco 2026-12-21), light marker texture on fills, clothes mapped to the palette (`palette.ts`; hand-picked colours in `characters.json` `ink`). InkDemo: 10 s, walk-in, present, marker chart drawn on screen, notes fly away (gag), panic + sweat, investor facepalm. Render ≈ 27 s for 10 s (4 CPU, 2026-12-21). v1 sheets unchanged (`check_sheets.py`: 17 × 99 dB). Waiting for Franco's OK on look and palette before `BASE_VERSION` 2.x.
+
+## v6-retouch (2026-12-21): sticker retouched from Franco's reference (D-113), study (`wddrive:channel/characters/v6-retouch/`)
+
+| File | Bytes | sha256 | Drive id |
+|---|---|---|---|
+| `v6-retouch/CastLineupS2.png` | 269,497 | `8a2a6f60cc264dca…` | `1HWgM22myuSmYWl2otOog0bTdcx6dy1v_` |
+| `v6-retouch/CastSheetS2-founder.png` | 233,410 | `6a88010862e1c7ea…` | `1R8YaVj2Ite2jc5PLhH96Uw89uA_bAE95` |
+| `v6-retouch/CastSheetS2-warren-buffett.png` | 259,665 | `e45884bb2f5c18ce…` | `1Qr-T8E4EWsr41Z7j-4kOV-A8EViZEunU` |
+
+Look `sticker2` (`look.tsx` `RETOUCH`): big round white eyes close together with a black pupil that follows `look`/`turn` (lids cut the white from the top), outline × 0.62, hands × 0.6; characters with glasses keep the v1 eye spacing. From the first reference `wddrive:channel/style/refs/ref_franco_01.webp`; more references to come. v1 sheets unchanged (`check_sheets.py`). Waiting for Franco's OK.
