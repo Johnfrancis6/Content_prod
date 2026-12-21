@@ -12,7 +12,7 @@
 | **Femme FR** | piste française, même voix que la femme EN | **manque tout** |
 | V-INTER (004 seulement, D-99) | voix commune de 004 | absente de Drive ; 004 mis de côté par Franco, rien à faire ici |
 
-Règles pour toutes les voix : n'imiter **aucune personne réelle** (bible §3) ; une seule voix par fichier, sans musique ni écho ; **8 à 15 s** par extrait ; MP3 ou WAV propre ; le **texte lu doit être exactement celui ci-dessous** (le clonage en a besoin ; si tu changes un mot, dis-le-moi). Donne-moi pour chaque voix **son nom dans ElevenLabs, le modèle et ton offre** : je les inscris dans `channel/licences.json`.
+Règles pour toutes les voix : n'imiter **aucune personne réelle** (bible §3) ; une seule voix par fichier, sans musique ni écho ; **8 à 15 s** par extrait ; MP3 ou WAV propre ; le **texte lu doit être exactement celui ci-dessous** (le clonage en a besoin ; si tu changes un mot, dis-le-moi). **Modèle : ElevenLabs Eleven v4 pour les quatre voix** (Franco, 2026-12-21), comme le narrateur actuel (D-96). Donne-moi pour chaque voix **son nom dans ElevenLabs et ton offre** : je les inscris dans `channel/licences.json`.
 
 ---
 
@@ -51,7 +51,7 @@ Dossier Drive `channel/female/`, fichiers `FEMALE_<ton>.mp3` :
 
 ## 3. Narrateur FR — même voix, en français
 
-**Principe** (D-111) : **la même voix** que le narrateur EN, en français. Dans ElevenLabs, garde la voix du narrateur, choisis le **modèle multilingue** (Eleven v3 ou v4 multilingue) et colle les textes français.
+**Principe** (D-111) : **la même voix** que le narrateur EN, en français. Dans ElevenLabs, garde la voix du narrateur, reste sur **Eleven v4**, règle la langue sur **français** et colle les textes français. Si le français n'apparaît pas dans les langues proposées pour cette voix, dis-le-moi avant de continuer (je n'ai pas pu le vérifier d'ici : pas d'accès à ton compte ElevenLabs).
 **Accent** : **français standard**, sans accent anglais. Si la voix garde un accent anglais trop marqué : **Voice Design** avec ce prompt, puis choisis le timbre le plus proche du narrateur EN.
 
 **Prompt Voice Design (plan B)** : *Un homme de 30 à 40 ans, français standard de France, voix chaleureuse de baryton médium, diction claire, conteur curieux et précis avec un humour pince-sans-rire, un sourire dans la voix, débit de 155 à 165 mots par minute, jamais voix de bande-annonce ni de présentateur de journal, qualité studio.*
@@ -76,7 +76,7 @@ Dossier Drive `channel/narrator_fr/`, fichiers `NARRATOR_FR_<ton>.mp3` :
 
 ## 4. Femme FR — même voix, en français
 
-Même principe : la voix de la femme EN, modèle multilingue, **français standard**. Plan B, Voice Design : *Une femme d'environ 40 ans, français standard de France, voix médium claire et chaleureuse, un peu de souffle, naturelle et conversationnelle, sincère, capable d'être grave ou doucement amusée, jamais théâtrale, qualité studio.*
+Même principe : la voix de la femme EN, **Eleven v4** réglé en français, **français standard**. Plan B, Voice Design : *Une femme d'environ 40 ans, français standard de France, voix médium claire et chaleureuse, un peu de souffle, naturelle et conversationnelle, sincère, capable d'être grave ou doucement amusée, jamais théâtrale, qualité studio.*
 
 Dossier Drive `channel/female_fr/`, fichiers `FEMALE_FR_<ton>.mp3` :
 
