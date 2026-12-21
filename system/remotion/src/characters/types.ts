@@ -28,6 +28,9 @@ export type CharacterDef = {
   // the character's voice, kept for every video it appears in (null until its first speaking video sets it)
   voice?: {ref_clip: string; drive: string; engine: string; licence_id: string; first_video: string} | null;
   base_version?: string;
+  // D-112 look 'ink' (base v2): palette colours chosen by hand; anything left out is mapped to the nearest swatch
+  ink?: {color?: string; shirt?: string; tie?: string; accent?: string};
+  browScale?: number; // set by the look (ink: heavier brows), not in characters.json
   // era / outfit variants of the same character ("2002", "evening"): partial overrides, merged by byId(id, variant)
   variants?: Record<string, Partial<Omit<CharacterDef, 'variants' | 'id'>>>;
 };

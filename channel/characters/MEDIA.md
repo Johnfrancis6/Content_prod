@@ -39,3 +39,14 @@ LipTest carries two 002 voice lines (CH41, CH11): internal test, not for publica
 | `v4/CastSheet-seabury-stanton.png` | 244,965 | `a20c25c5e2aa9970…` |
 
 Buffett: description approved at 004 V2 (N0013), belly added on Franco's request (2026-12-20). Era variants 1964 / 1985 / child defined, not yet rendered.
+
+## v5-ink (2026-12-21): base v2 look "ink" (D-112), palette provisional (`wddrive:channel/characters/v5-ink/`)
+
+| File | Bytes | sha256 | Drive id |
+|---|---|---|---|
+| `v5-ink/CastLineupInk.png` | 341,541 | `0a3f0577f3a88131…` | `1biI-aijJtMdyYQegew8nKbXnyGbdrtOt` |
+| `v5-ink/CastSheetInk-founder.png` | 263,705 | `8f569e5fd33a334a…` | `1PSqoJ8BI8aXc6aSUSEuEKdLmkO9aOlIZ` |
+| `v5-ink/CastSheetInk-investor.png` | 302,982 | `0a2cf34f0e26aab5…` | `1Wg3o-_NOZK0TxyRoloW09mNjpn1RcV7p` |
+| `v5-ink/InkDemo.mp4` | 1,037,717 | `f034f07d5c66521b…` | `1sKXGRSIRWwLyhgrP3CYa5O-hlSJpR2Bh` |
+
+Sharp ink lines (no wobble, Franco 2026-12-21), light marker texture on fills, clothes mapped to the palette (`palette.ts`; hand-picked colours in `characters.json` `ink`). InkDemo: 10 s, walk-in, present, marker chart drawn on screen, notes fly away (gag), panic + sweat, investor facepalm. Render ≈ 27 s for 10 s (4 CPU, 2026-12-21). v1 sheets unchanged (`check_sheets.py`: 17 × 99 dB). Waiting for Franco's OK on look and palette before `BASE_VERSION` 2.x.

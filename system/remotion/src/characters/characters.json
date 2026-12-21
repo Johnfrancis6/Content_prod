@@ -61,6 +61,9 @@
       "color": "#d62828"
      }
     }
+   },
+   "ink": {
+    "color": "#4FA3A5"
    }
   },
   {
@@ -150,6 +153,10 @@
       "tie": "#3a5a8a"
      }
     }
+   },
+   "ink": {
+    "color": "#3FAE49",
+    "shirt": "#1F2A44"
    }
   },
   {
@@ -192,7 +199,10 @@
    },
    "default_expr": "suspicious",
    "status": "franco_ok",
-   "voice": null
+   "voice": null,
+   "ink": {
+    "color": "#9FD0CF"
+   }
   },
   {
    "id": "elon-musk",

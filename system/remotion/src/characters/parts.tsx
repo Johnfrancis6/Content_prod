@@ -140,7 +140,7 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
       {def.head === 'long' && L(`M${194 + 20 * s.turn} 296 Q${200 + 20 * s.turn} 288 ${206 + 20 * s.turn} 296`, 4)}
       <Eye k={s.eyes} at={at[0]} open={s.blink} flip={s.flip} />
       <Eye k={s.eyes} at={at[1]} open={s.blink} flip={s.flip} />
-      <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
+      <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={(def.brows?.weight ?? 5) * (def.browScale ?? 1)} color={def.brows?.color ?? INK} />
       {def.glasses === 'round' && <>{at.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={31} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 31} ${at[0][1]} L${at[1][0] - 31} ${at[1][1]}`, 6)}</>}
       {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
       {def.glasses === 'thick' && <>{at.map(([x, y], i) => <rect key={i} x={x - 34} y={y - 25} width={68} height={48} rx={13} fill="rgba(255,255,255,0.18)" stroke={INK} style={{strokeWidth: lw(11)}} />)}{L(`M${at[0][0] + 34} ${at[0][1] - 6} L${at[1][0] - 34} ${at[1][1] - 6}`, 9)}{L(`M${at[0][0] - 34} ${at[0][1] - 8} L${at[0][0] - 56} ${at[0][1] - 12} M${at[1][0] + 34} ${at[1][1] - 8} L${at[1][0] + 56} ${at[1][1] - 12}`, 7)}</>}

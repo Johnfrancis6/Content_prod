@@ -7,6 +7,8 @@ import {resolveExpr, resolvePose} from './library';
 import {CharacterDef, Expr, ExprName, Pose, PoseName, PropName, View} from './types';
 import {BackHead, ProfileHead} from './views';
 import {Fx, Symbols} from './symbols';
+import {CharacterLook, hashSeed, InkFilter, inkDef, inkFilterId, Look} from './look';
+import {INK_LOOK} from './palette';
 
 // The camera (src/camera/) provides its zoom here, so every character in a shot keeps its line weight
 // without passing `zoom` by hand. An explicit `zoom` prop wins.
@@ -40,6 +42,8 @@ export type CharacterProps = {
   view?: View; // session 15: 'front' (default), 'profile' (faces +x; flip for −x), 'back'
   propL?: PropName | null; // a second prop in the left hand (two-hand actions)
   fx?: Fx[]; // comic symbols over the head (symbols.tsx)
+  drawStyle?: Look; // D-112: 'sticker' (v1, default) or 'ink' (v2, from 005); else the CharacterLook context
+  boil?: number; // ink look only: extra noise seed step (boilSeed()); 0 = still line
 };
 
 // Lines stay close to their reference on-screen weight (scale 1.15, zoom 1) whatever the shot size;
@@ -52,7 +56,10 @@ const PROFILE_SHOULDER = {L: [194, 300] as [number, number], R: [214, 300] as [n
 
 export const Character: React.FC<CharacterProps> = (p) => {
   const camZoom = useContext(CameraZoom);
-  const {def, x = FEET[0], y = FEET[1], scale = 1, flip = false} = p;
+  const ctxLook = useContext(CharacterLook);
+  const ink = (p.drawStyle ?? ctxLook) === 'ink';
+  const def = ink ? inkDef(p.def) : p.def;
+  const {x = FEET[0], y = FEET[1], scale = 1, flip = false} = p;
   const view = p.view ?? 'front';
   const pose = resolvePose(p.pose);
   const ex = resolveExpr(p.expr ?? def.default_expr);
@@ -75,7 +82,9 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const headT = `rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})`;
   const face = {eyes: ex.eyes, brows: ex.brows, mouth: ex.mouth, blink: p.blink ?? 1, talk: p.talk ?? 0, lip: p.lip, turn: p.turn ?? 0, look: p.look ?? 0, flip};
   return (
-    <g transform={m} style={{['--lk' as any]: p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))}}>
+    <g transform={m} style={{['--lk' as any]: (p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))) * (ink ? INK_LOOK.line : 1)}}>
+      {ink && <InkFilter seed={hashSeed(def.id) + (p.boil ?? 0) * 131} />}
+      <g filter={ink ? `url(#${inkFilterId(hashSeed(def.id) + (p.boil ?? 0) * 131)})` : undefined}>
       {p.shadow !== false && <ellipse cx={200} cy={556} rx={70} ry={9} fill="#000" opacity={0.08} />}
       <Legs lift={bodyDy} feet={p.feet} angles={p.legs} showFeet={p.showFeet} narrow={view === 'profile' ? 1 : p.narrow} />
       <g transform={`translate(0 ${bodyDy}) rotate(${lean} 200 446)`}>
@@ -98,6 +107,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
         {over(ph) && prop}
         {over('L') && propL}
         {over('L') && arm('L')}{over('R') && arm('R')}
+      </g>
       </g>
     </g>
   );

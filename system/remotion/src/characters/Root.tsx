@@ -6,6 +6,7 @@ import {WalkTest, WALK_TEST_FRAMES} from './WalkTest';
 import {LipTest, LIP_TEST_FRAMES} from './LipTest';
 import {CAST} from './cast';
 import {PointsSheet} from './PointsSheet';
+import {InkDemo, INK_DEMO_FRAMES} from './InkDemo';
 import {SceneTest, SCENE_TEST_FRAMES} from '../camera/SceneTest';
 import {Thumb004T1} from '../publish/ThumbV3';
 
@@ -19,6 +20,12 @@ export const CharactersRoot: React.FC = () => (
     <Still id="Thumb004-T1" component={Thumb004T1} width={1280} height={720} />
     <Still id="PointsSheet" component={PointsSheet} width={1920} height={1080} />
     <Still id="CastLineup" component={CastLineup} width={1920} height={1080} />
+    {/* D-112 base v2 "ink" (from 005): same characters, look 'ink' */}
+    <Composition id="InkDemo" component={InkDemo} durationInFrames={INK_DEMO_FRAMES} fps={30} width={1920} height={1080} />
+    <Still id="CastLineupInk" component={CastLineup as any} defaultProps={{look: 'ink'}} width={1920} height={1080} />
+    {CAST.map((c) => (
+      <Still key={`ink-${c.id}`} id={`CastSheetInk-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id, look: 'ink'}} width={1920} height={1080} />
+    ))}
     {CAST.map((c) => (
       <Still key={c.id} id={`CastSheet-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id}} width={1920} height={1080} />
     ))}
