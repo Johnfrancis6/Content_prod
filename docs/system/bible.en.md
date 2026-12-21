@@ -32,7 +32,7 @@
 
 ## 5. Picture
 - **Style** (D-113, from 005): the **sticker** characters (D-92), **retouched** from Franco's reference screenshots (shapes only), on **illustrated, detailed, sharp hand-drawn sets** (a little **cartoon-like**, **slightly distorted by hand** (crooked shapes and perspective, nothing ruler-straight): clean sharp outlines, clear shapes with defined edges, **vivid, saturated flat colours** with light shading, no blur or watercolour bleeding; everyday details); every picture **intuitive**: the place and the situation read at a glance. Crayon Capital is inspiration only.
-- **Characters**: the **sticker** base (D-92: round head, dark outline, flat fills, stick limbs), retouched per D-113 once Franco OKs the retouch; always **drawn in code** (`system/remotion/src/characters/`). Reused across videos; a new one is described, then drawn after Franco's OK; the agent may generate caricature **reference images** first (D-102). Card: `docs/v3/channel/characters.md`.
+- **Characters**: the **sticker** base (D-92: round head, dark outline, flat fills, stick limbs); from 005 **retouched, base 2.0** (D-114, look `sticker2`: big round white eyes with pupils, crisp black outline, small hands); 003–004 keep base 1.2; always **drawn in code** (`system/remotion/src/characters/`). Reused across videos; a new one is described, then drawn after Franco's OK; the agent may generate caricature **reference images** first (D-102). Card: `docs/v3/channel/characters.md`.
 - **Generated images** (D-100, D-102): backgrounds, complex scenes and thumbnails are generated in the channel style (from 005: illustrated, detailed, sharp hand-drawn sets, D-113; never blurry, never realistic); then only retouched. Every image **clear and sharp** (`wd-image` gate). The agent generates through Cloudflare FLUX.2 (`wd-image`); beyond the daily allocation, Franco generates in the Gemini app from the agent's prompts.
 - **Real company logos** allowed to identify the company, never suggesting a partnership (D-106). Text in a generated image: checked letter by letter, or set by retouching.
 - **Animation** (D-93): shot grammar (wide, medium, close, insert, two-shot; push-in, pan/follow, whip pan between places, rare shake), shots 2.5–6 s, hold 0.6–1 s after an impact, 30 fps characters, characters stay bright in dark scenes; 2D acting, **3D toon** or hand-drawn backgrounds per phase (D-100). Card: `docs/v3/channel/animation.md`.
@@ -86,6 +86,7 @@ English first, with a **French audio track on every video** from 2026-W52 (D-111
 | CTR, impressions, retention curve | YouTube Analytics measures |
 
 ## Bible log
+- 2026-12-21 — D-114: sticker retouched = base 2.0 from 005 (big white eyes with pupils, crisp outline); sets D1–D3 kept as reference.
 - 2026-12-21 — D-113: back to the sticker characters (retouch from Franco's refs) on illustrated, sharp, detailed sets; D-112 vector world and ink characters dropped.
 - 2026-12-21 — D-112: new channel style from 005 — hybrid (clean vector world + hand-drawn ink characters + marker notes), faster with gags; palette provisional.
 - 2026-12-21 — D-111: narrator explains alone + female voice for women's lines (no duo), teach don't list, few text screens, French audio track.

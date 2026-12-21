@@ -50,7 +50,7 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 
 ## Sets, notes, rhythm (from 005; D-112 amended by D-113)
 - **Sets** (D-113): illustrated, detailed, sharp hand-drawn backgrounds (a little cartoon-like, slightly distorted by hand: crooked shapes and perspective, nothing ruler-straight; clean sharp outlines, clear defined shapes, vivid saturated flat colours with light shading; never dull or blurry), generated then retouched; the place and situation read at a glance. Prompts: `channel/style/prompts/D1–D3.txt`.
-- The next three lines (D-112) are being re-asked to Franco (2026-12-21); apply them only once confirmed.
+- The next three lines (D-112) are kept (D-114 (4): « garde ce qui est deja concu », agent's reading, Franco may correct).
 - **Marker notes** over the world: arrows, circles, doodled $, motion lines, symbols, drawn on screen stroke by stroke (`anim: write`, with their sound, D-110); they carry the idea with few words (D-111).
 - **Faster**: tempo `normal` becomes 2.5–4 s shots (median ≈ 3 s), `fast` montages more often; `calm` only for a key explanation.
 - **Gags**: on each playful moment one visual gag (slapstick beat, exaggerated reaction, object that misbehaves), built as anticipation → action → hold 0.6 s → reaction; at most one gag per ≈ 30 s so the explanation stays clear.
