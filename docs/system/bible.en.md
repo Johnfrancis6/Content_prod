@@ -15,7 +15,7 @@
 - **Visible human signature** (YouTube judges the whole channel): our own sticker characters, story-specific graphics, primary sources shown on screen and in the description, Franco's dated choices (`validations.json`).
 
 ## 3. Narrator and voices
-- **Two main voices in a duo** (D-111, replaces D-99's intermediate voice): the fixed **narrator** and a **female co-narrator**, both off screen. They explain together: one asks the viewer's question, the other answers, and they swap; she also voices the characters' words while they mime. Characters do not speak on screen.
+- **Two main voices** (D-111 amended, replaces D-99's intermediate voice): the fixed **narrator**, who alone narrates and explains, and a **female voice** that says **only female characters' lines**; no dialogue between them. Male characters' lines: to be decided (open question). Characters do not speak on screen.
 - Narrator character: a curious, precise storyteller with dry humour, surprised along with the viewer; follows the story's tone, never rigid; a little dynamic, never trailer or news anchor (D-94, D-96). Franco brings the voices and the narrator's tone clips.
 - **Never** (YouTube policy): investment advice, buy or sell calls, return forecasts; presenting himself as an expert, adviser or analyst; talking about his own life; imitating a real person's voice.
 - **[starting point] Forbidden phrases** (the converter rejects them): "you should invest", "this stock will", "guaranteed", "as a financial expert", "smash that like button", "in today's video", "without further ado", "buckle up".
@@ -85,7 +85,7 @@ English first, with a **French audio track on every video** from 2026-W52 (D-111
 | CTR, impressions, retention curve | YouTube Analytics measures |
 
 ## Bible log
-- 2026-12-21 — D-111: duo narrator + female co-narrator, teach don't list, few text screens, French audio track.
+- 2026-12-21 — D-111: narrator explains alone + female voice for women's lines (no duo), teach don't list, few text screens, French audio track.
 - 2026-12-20 — **v3.2** (system session v3.2, D-108): rewritten to the rules in force (D-90 → D-108); superseded rules removed: dialogue 10–25 % (D-94), no invented lines for real people (D-91), no caricature (D-106), no logos except in code (D-106), banned title formulas and thumbnails described before generation (D-102, D-106), no Shorts (D-97), 10–17 min (D-94, D-104), 6–8 music cues, ambience in every scene, channel sound kit and dime signature (D-94, D-98, D-105), hook workshop (D-104), "never reuse another channel's packaging" (D-103), v2 looks Lamp/Daylight/Print and cast v2 (D-92), pipeline v2 gates G1–G4 (D-90). Previous text: `git show 6436738:docs/system/bible.en.md` (v2.3).
 - 2026-12-08 — v2.0–v2.3: English bible single source (D-84); hook workshop, promise sentence, look v2, sound kit.
 - 2026-12-04/05 — v1–v1.7: casting per video, mixed image system, starting points (D-20), real people without caricature (D-48, D-50), logos in code (D-55).

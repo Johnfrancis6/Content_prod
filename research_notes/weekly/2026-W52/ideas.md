@@ -9,7 +9,7 @@ Not in this list: 004-buffett (in production), 003-nvidia (block D). Story facts
 Changes from v1: **Black Rifle Coffee in** (2.21M ×242 pair); **First Brands out** to reserve (best pair only 153k); Character.AI repackaged on the stronger "first AI company to go bankrupt" pair; Weil Gotshal kept on Bloomberg's pair; every title and thumbnail rebuilt on its pair.
 
 Hook / re-hook patterns (unchanged): H1 paradox + number · H2 cold open on the fall, then rewind · H3 meet one person · R1 dated chapters · R2 "but that's not the strange part" · R3 the opening number returns · R4 "what happens now".
-~~Added 2026-12-21: Big Bet Terafab recipe (H4/R5)~~ — **not applied** (Franco, D-111). Instead for every video of the week: playful, explanatory narration where the viewer learns the mechanism; duo narrator + female co-narrator (she also voices the characters); few text screens, illustrations carry the ideas; Franco co-writes the script with the agent; French audio track on each video from Character.AI.
+~~Added 2026-12-21: Big Bet Terafab recipe (H4/R5)~~ — **not applied** (Franco, D-111). Instead for every video of the week: playful, explanatory narration where the viewer learns the mechanism; narrator explains alone, a female voice says only women's lines, no dialogue (D-111 amended); few text screens, illustrations carry the ideas; Franco co-writes the script with the agent; French audio track on each video from Character.AI.
 
 ---
 
