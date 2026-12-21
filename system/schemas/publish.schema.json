@@ -235,6 +235,10 @@
     "pattern": "^#\\w+$"
    },
    "description": "last line of the description; YouTube shows the first 3 above the title"
+  },
+  "youtube": {
+   "type": "object",
+   "description": "after upload: video and Shorts URLs, publish time"
   }
  }
 }
