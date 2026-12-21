@@ -49,7 +49,7 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 - **Characters do not wait for the narrator**: the pose "looks at the camera until the narrator finishes, then replies" is reduced, not removed (keep it for a punchline). Characters keep acting during the narration; a reply may follow the narration tightly or start on its last words.
 
 ## Sets, notes, rhythm (from 005; D-112 amended by D-113)
-- **Sets** (D-113): illustrated, detailed, sharp hand-drawn backgrounds (a little cartoon-like: clean sharp outlines, clear defined shapes, vivid saturated flat colours with light shading; never dull or blurry), generated then retouched; the place and situation read at a glance. Prompts: `channel/style/prompts/D1–D3.txt`.
+- **Sets** (D-113): illustrated, detailed, sharp hand-drawn backgrounds (a little cartoon-like, slightly distorted by hand: crooked shapes and perspective, nothing ruler-straight; clean sharp outlines, clear defined shapes, vivid saturated flat colours with light shading; never dull or blurry), generated then retouched; the place and situation read at a glance. Prompts: `channel/style/prompts/D1–D3.txt`.
 - The next three lines (D-112) are being re-asked to Franco (2026-12-21); apply them only once confirmed.
 - **Marker notes** over the world: arrows, circles, doodled $, motion lines, symbols, drawn on screen stroke by stroke (`anim: write`, with their sound, D-110); they carry the idea with few words (D-111).
 - **Faster**: tempo `normal` becomes 2.5–4 s shots (median ≈ 3 s), `fast` montages more often; `calm` only for a key explanation.
