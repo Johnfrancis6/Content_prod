@@ -26,6 +26,14 @@ Règles pour toutes les voix : n'imiter **aucune personne réelle** (bible §3) 
 - Pour le français, garde les **balises en anglais** (c'est la forme documentée) ; si une balise est lue à voix haute, retire-la et dis-le-moi.
 - **Colle le texte tel quel, balises comprises**. Pour la transcription, je retire les balises (le texte lu est ce qui reste).
 
+## 0. Retrouver la voix du narrateur (Franco ne l'a plus, 2026-12-21)
+Le nom de la voix n'a jamais été noté (`LIC-EL-0002` : « voice name not known »). Il reste les **6 extraits** sur Drive (`channel/narrator/`, 72 s au total). Je les ai réunis en **un seul fichier** : `channel/narrator/NARRATOR_reference_all.mp3` (73 s).
+1. ElevenLabs › **Voices** › **Add a new voice** › **Instant Voice Clone**.
+2. Envoie `NARRATOR_reference_all.mp3` (ou les 6 extraits), nomme la voix **WD Narrator**, coche la case qui confirme que tu as le droit d'utiliser cette voix (c'est une voix que tu as générée toi-même dans ElevenLabs ; elle n'imite personne).
+3. Choisis **Eleven v4**, génère l'essai `[calm, storytelling]` du texte `calm` ci-dessus (`narrator.json`) et compare à l'oreille avec `NARRATOR_calm.mp3`. Si c'est proche, garde **WD Narrator** pour tout le reste (EN et FR).
+4. Donne-moi le nom exact de la voix : je l'écris dans `channel/narrator/narrator.json` et dans `channel/licences.json`, pour ne plus la perdre.
+*Non vérifié d'ici : que le clone instantané marche avec Eleven v4 sur ton offre. Si le clone sonne trop différent, dis-le-moi : on choisira une voix proche dans la bibliothèque avec le brief du narrateur (D-96).*
+
 ## 1. Narrateur EN — 2 extraits à ajouter
 
 Même voix que les 6 extraits actuels (D-96). Dossier Drive `channel/narrator/`.
