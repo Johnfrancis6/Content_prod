@@ -10,7 +10,7 @@ Method of `cost_002.md`. Sources, all read 2026-12-22 (UTC) unless dated: **[S]*
 | Folder commits [G] | 71 | 111 | 80 | 26 | — | — |
 | Start → public, days [S, G, Y] | 1.8 | 4.0 | **6.4** | open since 12-18 | — | — |
 | Active hours: commit gaps < 60 min [G] | 11.6 | 13.6 | 9.4 | 2.3 | — | proxy, undercounts |
-| Versions: facts / script / audio / picture / mix [J] | no `state.json` | 6 / 15 / 15 / 2 / 1 | 4 / 2 / 1 / **5** / 2 | 3 / 2 / – / – / – | — | — |
+| Versions: facts / script / audio / picture / mix [J] | no `state.json` | 6 / 15 / 15 / 2 / 1 | 4 / 2 / 1 / **5** / 2 | 3 / 2 / – / – / – | — | 002's audio number copies the script's: 2 real voices (v15, v15b) |
 | Notes: blocking / major / minor [J] | 0 / 21 / 59 | 2 / 54 / 99 | 1 / 25 / 43 | 0 / 13 / 34 | — | — |
 | By source: fact-check / Braintrust / Franco / other | 20 / 28 / 18 / 14 | 52 / 54 / 25 / 24 | 30 / 25 / 14 / 0 | 22 / 15 / 10 / 0 | Braintrust once (D-90) | Franco notes ≈ his decisions |
 | Franco's minutes [J] | none | 15 (1 gate) | 20 (1 gate) | none | every gate (E10) | time saved: **unproven** |
@@ -19,7 +19,7 @@ Method of `cost_002.md`. Sources, all read 2026-12-22 (UTC) unless dated: **[S]*
 - 003: A1, B1, C1–C3, D1–D4. 004: A1, B1, C1; C2 never opened.
 - Uncounted system/channel sessions since 12-13: 7 (v2: 18, audit and upgrade).
 - 003's four longest waits before publication total 117 h of 154 h: V1 52 h, script 26 h, sound 26 h, music 13 h [G]. Assumed: all waited on Franco (nights included).
-- 004 waits for the V-INTER voice (Drive folder empty) and a length decision since 12-20 01:26.
+- 004 waits for V-INTER (Drive folder empty) and a length decision since 12-20.
 - List-price equivalent (not a bill) [S]: 003 ≈ $148 (D3: $31), 004 ≈ $32; v2 not measured.
 
 ## 2. Criteria E1–E11
@@ -40,7 +40,7 @@ Method of `cost_002.md`. Sources, all read 2026-12-22 (UTC) unless dated: **[S]*
 
 **Escaped errors**: `channel/errors.jsonl` has 0 rows, never written: "not logged", not "none".
 
-**Gate skipped**: 003 went public 12-20 23:00, no V4 recorded.
+**Gate skipped**: 003 public 12-20 23:00, no V4 recorded.
 
 ## 3. Session start
 | Measured (`wc -w`) | Words | Decided | Assumed |
@@ -58,7 +58,7 @@ v2: 25,000–28,000 (≈ −80 %). 004's handover: 695 words (limit 600). First 
 ## 4. Weekly program, 2026-W52
 | Measured | Decided | Assumed |
 |---|---|---|
-| Sunday: 1 h 24, start to last pick, Franco's answers included [S, G] | ≤ 4 h (D-104) | his reading time inside it |
+| Sunday: 1 h 24, Franco's answers included [S, G] | ≤ 4 h (D-104) | his reading time inside it |
 | 6 ideas, 18 thumbnail ideas, 3 rounds | 6 ideas | — |
 | `lessons.md`: no Studio numbers | each Sunday | — |
 | **0 of 2 due videos started** (Mon 12-21, Tue 12-22: no 005 folder) | 6 videos/week | 6 full-track videos ≈ 54 sessions; light track untested |
@@ -78,10 +78,10 @@ No CTR, retention or traffic numbers received; no YouTube OAuth variables set.
 Subscribers: 0. Better packaging is **unproven**: too few views, and live titles differ from picks (003 may be a Test & Compare variant; asked 12-21).
 
 ## 6. Readiness for 005 (D-113–D-115)
-**Ready**: `CastLineupS2` and `CastSheetS2-jensen-huang` render; `check_sheets.py` ok for v1; 19/19 voice clips match their listed sha256 prefix; set references D1–D3 on Drive.
+**Ready**: line-up and Jensen's sheet render; `check_sheets.py` ok for v1; 19/19 voice clips match their listed sha256 prefix; set references D1–D3 on Drive.
 
 **Gaps**
-- Jensen's `sticker2` eyes overflow his glasses; names overlap on the line-up sheet.
+- Jensen's `sticker2` eyes overflow his glasses.
 - `channel/music/` is empty: no channel track (D-105).
 - French voice generation untested (D-111).
 - Voice names missing (LIC-EL-0014–0016); LIC-CFAPI-0001 terms unread.

@@ -5,7 +5,7 @@ Mesures du 22/12/2026 : sessions, Git, fichiers des vidéos, API YouTube et Clou
 ## Verdict
 1. **Moins de sessions : oui.** 9 pour la 003 (16 min), contre 25 pour la 002 (13 min) et 22 pour la 001. La cible était de 12.
 2. **Moins de ton temps : pas prouvé.** Tes minutes sont notées à 1 validation sur 4, pour la 002 (15 min) comme pour la 003 (20 min). Le délai s'allonge : 6,4 jours entre le début et la mise en ligne, contre 4,0 pour la 002.
-3. **Moins de reprises : en partie.** Le script passe de 15 versions à 2 et la voix de 15 à 1. L'image passe de 2 versions à 5.
+3. **Moins de reprises : en partie.** Le script passe de 15 versions à 2, mais l'image passe de 2 versions à 5.
 4. **Aucune erreur échappée : on ne sait pas.** Le journal des erreurs est vide parce que personne ne l'a jamais rempli. Des défauts d'image dans les 10 sections de la 003 ont passé les contrôles ; seule la relecture que tu as demandée les a trouvés.
 5. **Meilleur emballage : pas prouvé.** 23, 21 et 2 vues pour les trois vidéos longues, 0 abonné. C'est trop peu pour juger un titre ou une miniature.
 
