@@ -7,7 +7,7 @@ Clips made by Franco in ElevenLabs **Eleven v4** (2026-12-21), texts and tags in
 | Narrator EN | `narrator/` | `LIC-EL-0002` | the 6 current tones (calm, tension, irony, reveal, question, hook; `narrator.json`), **kept as is** (D-115) |
 | Narrator FR | `narrator_fr/` | `LIC-EL-0014` | 9 (sample + 8 tones incl. explain, male_line) |
 | Female EN | `female/` | `LIC-EL-0015` | 5 (sample, calm, tension, irony, emotion) |
-| Female FR | `female_fr/` | `LIC-EL-0016` | 5 (one to redo) |
+| Female FR | `female_fr/` | `LIC-EL-0016` | 5 (calm = copy of tension; calm lines use the sample, D-115) |
 
 Distinction (median pitch): narrator EN ≈ 110–120 Hz, narrator FR ≈ 137–176 Hz, female EN ≈ 193–239 Hz, female FR ≈ 180–222 Hz. Narrator FR male_line 147 Hz vs calm 160 Hz (≈ 1.4 semitones lower, as asked). Narrator FR sits ≈ 40 Hz above narrator EN: Franco to confirm by ear that it is the same character.
 
@@ -27,7 +27,7 @@ Distinction (median pitch): narrator EN ≈ 110–120 Hz, narrator FR ≈ 137–
 | `female/FEMALE_irony.mp3` | 8.3 s | -23.01 | 216 Hz | 0.91 | `05f87ed6b09ff38e…` | `16bWgAGod990ifhBRNNZRg3-h8V5VMAB-` |  |
 | `female/FEMALE_sample.mp3` | 11.8 s | -26.69 | 193 Hz | 1.0 | `7c93ebfb54dacf97…` | `1853okbMnMqNyVY49eghp6IWGQGyn02fL` |  |
 | `female/FEMALE_tension.mp3` | 8.4 s | -21.04 | 213 Hz | 0.88 | `3d94e5348d0de1b5…` | `1wFo59RVb_JY2POfeieHwsthqHl9opDYE` |  |
-| `female_fr/FEMALE_FR_calm.mp3` | 8.1 s | -18.54 | 222 Hz | 0.07 | `5a10ea064805ccb2…` | `1PZCmznBFwgOUfAiPjgY0dRua8gnk-fGn` | **same file as FEMALE_FR_tension (tension text): to redo** |
+| `female_fr/FEMALE_FR_calm.mp3` | 8.1 s | -18.54 | 222 Hz | 0.07 | `5a10ea064805ccb2…` | `1PZCmznBFwgOUfAiPjgY0dRua8gnk-fGn` | same file as FEMALE_FR_tension (tension text); kept (Franco 2026-12-22): calm female FR lines use `FEMALE_FR_sample` (D-115) |
 | `female_fr/FEMALE_FR_emotion.mp3` | 7.1 s | -24.67 | 180 Hz | 0.95 | `31baa8998d0e1ce1…` | `120KuFT6tQ_k1SM2R9a5DSl0CN2sofjZp` |  |
 | `female_fr/FEMALE_FR_irony.mp3` | 8.1 s | -20.48 | 213 Hz | 0.88 | `7e9b9a19020a4f4e…` | `1pafXGd0JUWvH2iWV6Wyr3qSpLpvzY80N` |  |
 | `female_fr/FEMALE_FR_sample.mp3` | 11.8 s | -21.67 | 195 Hz | 1.0 | `a5b1e459e5916b86…` | `1rBPiHqKsJvRzVfG5AIueCta06_K8A9NW` |  |
