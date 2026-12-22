@@ -1,6 +1,8 @@
-# Card — characters (v3, D-92, D-102, D-106, D-113, D-114)
+# Card — characters (v3, D-92, D-102, D-106, D-113, D-114, D-116)
 
-> **From 005 (D-114, Franco OK 2026-12-21): base 2.0 = the sticker retouched**, look **`sticker2`**: wrap every scene in `<CharacterLook.Provider value="sticker2">` (`src/characters/look.tsx`): big round white eyes with a black pupil that follows `look`/`turn`, crisp black outline × 0.85, hands × 0.65; same parts, colours, poses, acting. Sheets: `CastSheetS2-<id>` (render `--scale=2`), `channel/characters/MEDIA.md` § v6-retouch. 003–004 keep look `sticker` (base 1.2; `check_sheets.py` guards it). More of Franco's references (`wddrive:channel/style/refs/`) may add hair volumes, patterns, accessories as new parts. The ink look (D-112) stays an unused option.
+> **From 006 (D-116, Franco OK 2026-12-22): base 2.1 = stronger caricature**, look **`sticker3`**: `<CharacterLook.Provider value="sticker3">`. A new character also gets its traits in `CARI` (`caricature.tsx`: head outline, nose, brows, hair, glasses); `STRENGTH` = more or less for all. Sheets: `CastSheetS3-<id>`, `CaricatureViews1–2`. **005 keeps `sticker2`** (below).
+
+> **005 only (D-114, Franco OK 2026-12-21): base 2.0 = the sticker retouched**, look **`sticker2`**: wrap every scene in `<CharacterLook.Provider value="sticker2">` (`src/characters/look.tsx`): big round white eyes with a black pupil that follows `look`/`turn`, crisp black outline × 0.85, hands × 0.65; same parts, colours, poses, acting. Sheets: `CastSheetS2-<id>` (render `--scale=2`), `channel/characters/MEDIA.md` § v6-retouch. 003–004 keep look `sticker` (base 1.2; `check_sheets.py` guards it). More of Franco's references (`wddrive:channel/style/refs/`) may add hair volumes, patterns, accessories as new parts. The ink look (D-112) stays an unused option.
 
 **Style**: the "sticker" base Franco picked (2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands. **Drawn in code**: `system/remotion/src/characters/` (parts, poses, expressions, acting helpers). Data: `system/remotion/src/characters/characters.json`. Overview of parts: `channel/characters/README.md`.
 

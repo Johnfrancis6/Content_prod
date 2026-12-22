@@ -1,7 +1,7 @@
 // Whose Dime character base v3 (session 14, Franco's pick 2026-12-14): the "sticker" grammar.
 // Round head, thick dark outline, flat bright fills, stick limbs, mitten hands, no shading but darker lapels.
 // One character = 400 × 600 local units, feet at FEET; every part is drawn in these units.
-export const BASE_VERSION = '2.0'; // keep equal to characters.json "version" (2.0 = look 'sticker2' from 005, D-114; 003–004 drew with 1.2, look 'sticker')
+export const BASE_VERSION = '2.1'; // keep equal to characters.json "version" (2.1 = look 'sticker3' from 006, D-116; 2.0 = look 'sticker2' for 005, D-114; 003–004 drew with 1.2, look 'sticker')
 export const INK = '#161616';
 export const LW = 9; // head and body outline
 export const LIMB = 7.5; // arms and legs

@@ -1,8 +1,8 @@
 {
- "version": "2.0",
+ "version": "2.1",
  "style": "sticker v3 (Franco's pick, 2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands; coded in system/remotion/src/characters/",
  "updated": "2026-12-21",
- "look_note": "2.0 (D-114): from 005 characters are drawn with look sticker2 (big white eyes with pupils, crisp outline x0.85, hands x0.65); 003-004 use look sticker (1.2). The data below is shared by both looks.",
+ "look_note": "2.0 (D-114): from 005 characters are drawn with look sticker2 (big white eyes with pupils, crisp outline x0.85, hands x0.65); 003-004 use look sticker (1.2). 2.1 (D-116): from 006, look sticker3 (stronger caricature, caricature.tsx); 005 keeps sticker2 (2.0). The data below is shared by both looks.",
  "characters": [
   {
    "id": "blase",
@@ -341,7 +341,7 @@
    },
    "default_expr": "smug",
    "default_prop": "phone",
-   "description": "Donald Trump: light skin, wide head, blond hair swept back and to the side, navy suit, white shirt, long red tie. Default expression smug, prop: phone. No caricature. Silent: his words appear as posts and quote cards read by the narrator.",
+   "description": "Donald Trump: light skin, wide head, blond hair swept back and to the side, navy suit, white shirt, long red tie. Default expression smug, prop: phone. Caricatured from 006 (D-116, look sticker3). Silent: his words appear as posts and quote cards read by the narrator.",
    "status": "franco_ok",
    "approved": "N0058 (003 V2: cast defaults kept, 2026-12-17); sheet shown at V3",
    "voice": null
@@ -420,7 +420,7 @@
    "name": "Warren Buffett",
    "role": "real",
    "real_person": true,
-   "description": "Warren Buffett (2020s), channel style, no caricature: light pinkish skin, wide head, a round belly (Franco, 2026-12-20), thin white hair combed back with a side part and high temples, bushy white brows, heavy black thick-rimmed glasses, smile lines; navy suit, white shirt, burgundy tie. Default expression happy; prop: a plain dark-red soda can (no text, no logo). Variants 1964 (brown hair, grey suit, thin dark tie), 1985 (grey-brown hair, brown suit), child (1940s, short brown hair, no glasses, sweater). Mimes, never speaks (D-99).",
+   "description": "Warren Buffett (2020s), channel style (no caricature in 004; caricatured from 006, D-116, look sticker3): light pinkish skin, wide head, a round belly (Franco, 2026-12-20), thin white hair combed back with a side part and high temples, bushy white brows, heavy black thick-rimmed glasses, smile lines; navy suit, white shirt, burgundy tie. Default expression happy; prop: a plain dark-red soda can (no text, no logo). Variants 1964 (brown hair, grey suit, thin dark tie), 1985 (grey-brown hair, brown suit), child (1940s, short brown hair, no glasses, sweater). Mimes, never speaks (D-99).",
    "skin": "#f2c4a8",
    "head": "wide",
    "hair": {
