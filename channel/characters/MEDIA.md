@@ -60,3 +60,15 @@ Sharp ink lines (no wobble, Franco 2026-12-21), light marker texture on fills, c
 | `v6-retouch/CastSheetS2-warren-buffett.png` | 691,541 | `3510102ffa80c5d6…` | `1Qr-T8E4EWsr41Z7j-4kOV-A8EViZEunU` |
 
 Look `sticker2` (`look.tsx` `RETOUCH`): big round white eyes close together with a black pupil that follows `look`/`turn` (lids cut the white from the top), outline × 0.85 (Franco: « rend les personnages plus nettes »: thicker, crisper than the first study's × 0.62), eye outline 7.5, hands × 0.65; sheets rendered at 2× (3840×2160); characters with glasses keep the v1 eye spacing. From the first reference `wddrive:channel/style/refs/ref_franco_01.webp`; more references to come. v1 sheets unchanged (`check_sheets.py`). Waiting for Franco's OK.
+
+## v7-caricature (2026-12-22): stronger, playful caricature, study (`wddrive:channel/characters/v7-caricature/`)
+
+| File | Bytes | sha256 | Drive id |
+|---|---|---|---|
+| `v7-caricature/CaricatureCompare1.png` | 836,864 | `04b95465e9cca53f…` | `1f01PR6xn4Umiwjh92hldf6ekMvSpweD4` |
+| `v7-caricature/CaricatureCompare2.png` | 874,837 | `b85e8504692fdb8d…` | `1UpWtDokVDfw4b5IdmAGGV8E9OFJxW7LE` |
+| `v7-caricature/CaricatureCompare3.png` | 808,825 | `b824b18da341faf5…` | `1OsmvTw6KpHQmc4RL9behxmHqU14Svgsb` |
+| `v7-caricature/CaricatureViews1.png` | 868,916 | `59e2e2af182820e4…` | `1YhToUuGhogS-sxKwCCoOTalzvKpbVCRg` |
+| `v7-caricature/CaricatureViews2.png` | 828,655 | `dd8acd51a3a5ea35…` | `1Ti34tYUri4SzcdvZF88s4CYgY_7dRRbG` |
+
+Look `sticker3` (`caricature.tsx`), asked by Franco 2026-12-22 (more caricature, a bit playful, a bit more recognisable, slightly larger). Per person: head outline, hair volume, nose, ears, brows, glasses, clothes details; `STRENGTH` (0.55) is the dial for more or less. CaricatureCompare1–3 show `sticker2` above `sticker3`. Checked: v1 sheets 17 × 99 dB; `sticker2` line-up and Jensen sheet pixel-identical. **Waiting for Franco's OK**: until then 005 stays on `sticker2` (D-114).
