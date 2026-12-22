@@ -1,7 +1,7 @@
 import React from 'react';
 import {Composition, Still} from 'remotion';
 import {CharDemo, DEMO_FRAMES} from './CharDemo';
-import {CastLineup, CastSheet} from './Sheets';
+import {CaricatureCompare, CaricatureViews, CastLineup, CastSheet} from './Sheets';
 import {WalkTest, WALK_TEST_FRAMES} from './WalkTest';
 import {LipTest, LIP_TEST_FRAMES} from './LipTest';
 import {CAST} from './cast';
@@ -25,6 +25,16 @@ export const CharactersRoot: React.FC = () => (
     <Still id="CastLineupS2" component={CastLineup as any} defaultProps={{look: 'sticker2'}} width={1920} height={1080} />
     {CAST.map((c) => (
       <Still key={`s2-${c.id}`} id={`CastSheetS2-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id, look: 'sticker2'}} width={1920} height={1080} />
+    ))}
+    {/* stronger caricature, study 2026-12-22 (look sticker3, waiting for Franco's OK) */}
+    {([['1', ['jensen-huang', 'donald-trump', 'engineer']], ['2', ['warren-buffett', 'founder', 'investor']]] as [string, string[]][]).map(([n, ids]) => (
+      <Still key={n} id={`CaricatureViews${n}`} component={CaricatureViews as any} defaultProps={{ids}} width={1920} height={1080} />
+    ))}
+    {([['1', ['jensen-huang', 'donald-trump', 'elon-musk', 'warren-buffett', 'tim-cook']], ['2', ['blase', 'founder', 'ceo', 'investor', 'engineer', 'journalist']], ['3', ['colette-kress', 'harvey-jones', 'chris-malachowsky', 'curtis-priem', 'seabury-stanton']]] as [string, string[]][]).map(([n, ids]) => (
+      <Still key={n} id={`CaricatureCompare${n}`} component={CaricatureCompare as any} defaultProps={{ids}} width={1920} height={1080} />
+    ))}
+    {CAST.map((c) => (
+      <Still key={`s3-${c.id}`} id={`CastSheetS3-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id, look: 'sticker3'}} width={1920} height={1080} />
     ))}
     <Composition id="InkDemo" component={InkDemo} durationInFrames={INK_DEMO_FRAMES} fps={30} width={1920} height={1080} />
     <Still id="CastLineupInk" component={CastLineup as any} defaultProps={{look: 'ink'}} width={1920} height={1080} />

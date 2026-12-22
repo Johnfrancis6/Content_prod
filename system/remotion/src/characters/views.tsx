@@ -1,9 +1,11 @@
 // Session 15: true profile and back views of a character (same parts, same units as parts.tsx).
 // Profile faces +x (the Character's flip turns it to the left); back view shows no face.
-import React from 'react';
+import React, {useContext} from 'react';
 import {FACE, INK, LW, shade} from './style';
-import {Brows, Eye, Head, L, LipShape, Mouth, P, hairLayers, lw} from './parts';
+import {Brows, Eye, Glasses3, Head, L, LipShape, Mouth, P, hairLayers, lw} from './parts';
 import {CharacterDef, Expr} from './types';
+import {CharacterLook} from './look';
+import {about, cariOf} from './caricature';
 
 const hairOf = (def: CharacterDef) => (def.hair.color === '#a3a8ae' && def.beard === 'full' ? '#f1f1f1' : def.hair.color);
 const ear = (x: number, skin: string, flip = false) => (
@@ -14,6 +16,7 @@ const ear = (x: number, skin: string, flip = false) => (
 );
 
 export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; talk: number; lip?: LipShape; look?: number; flip?: boolean}> = ({def, ex, blink, talk, lip, look = 0, flip}) => {
+  const c = useContext(CharacterLook) === 'sticker3' ? cariOf(def) : null;
   const hair = hairLayers(def.hair.style, def.hair.color, def.accent);
   const ex0 = 274 + 4 * look, ey = FACE.eyeY;
   const mx = 284, my = FACE.mouthY + (def.beard === 'full' ? 20 : 0);
@@ -22,17 +25,20 @@ export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; 
       {hair.back && <g transform="translate(-34 0)">{hair.back}</g>}
       <Head shape={def.head} skin={def.skin} />
       {/* nose: a bump on the front of the face */}
-      {P('M314 168 Q360 198 316 218', def.skin, LW * 0.8)}
+      <g transform={c ? about(1.15 * c.noseK, 1.1 * c.noseK, 314, 196) : undefined}>{P('M314 168 Q360 198 316 218', def.skin, LW * 0.8)}</g>
       {def.beard === 'full' && P('M176 214 Q190 300 262 300 Q312 290 318 226 Q300 250 270 250 Q236 240 206 248 Q186 240 176 214Z', hairOf(def), 6)}
       {def.beard === 'stubble' && P('M190 224 Q214 292 268 292 Q310 284 316 230 Q296 262 262 264 Q220 262 190 224Z', shade(def.skin, 0.82))}
       {def.beard === 'moustache' && P(`M${mx - 18} ${FACE.mouthY - 10} Q${mx + 8} ${FACE.mouthY - 26} ${mx + 26} ${FACE.mouthY - 10} Q${mx + 4} ${FACE.mouthY - 16} ${mx - 18} ${FACE.mouthY - 10}Z`, def.hair.color, 4)}
+      {/* look sticker3: hair down to the nape, so the back of the skull is covered */}
+      {c && !['bald', 'buzz', 'bob'].includes(def.hair.style) && P('M236 84 Q110 34 76 130 Q66 196 96 240 Q124 246 146 226 Q140 196 154 166 Q172 122 236 108Z', def.hair.color, 6)}
       {ear(166, def.skin)}
-      <g transform="translate(-30 0)">{hair.front}</g>
+      <g transform={c ? `translate(-30 0) ${about(c.hair[0], c.hair[1], 200, 150)}` : 'translate(-30 0)'}>{hair.front}</g>
       <Eye k={ex.eyes} at={[ex0, ey]} open={blink} flip={flip} />
       <Brows k={def.brows?.weight && ex.brows === 'neutral' ? 'flat' : ex.brows} only={1} at={[[ex0, ey], [ex0, ey]]} weight={def.brows?.weight ?? 5} color={def.brows?.color ?? INK} />
-      {def.glasses === 'round' && <>{P(`M${ex0 + 24} ${ey} A26 30 0 1 1 ${ex0 + 23.9} ${ey - 1} Z`, 'rgba(255,255,255,0.2)', 6)}{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
-      {def.glasses === 'thick' && <><rect x={ex0 - 28} y={ey - 24} width={56} height={46} rx={12} fill="rgba(255,255,255,0.18)" stroke={INK} style={{strokeWidth: lw(11)}} />{L(`M${ex0 - 28} ${ey - 6} L186 ${ey - 10}`, 8)}</>}
-      {def.glasses === 'square' && <><rect x={ex0 - 26} y={ey - 22} width={52} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
+      {c && def.glasses && <><Glasses3 kind={def.glasses} at={[[ex0, ey]]} k={c.glasses * 0.92} />{L(`M${ex0 - 36} ${ey - 6} L186 ${ey - 10}`, 7)}</>}
+      {!c && def.glasses === 'round' && <>{P(`M${ex0 + 24} ${ey} A26 30 0 1 1 ${ex0 + 23.9} ${ey - 1} Z`, 'rgba(255,255,255,0.2)', 6)}{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
+      {!c && def.glasses === 'thick' && <><rect x={ex0 - 28} y={ey - 24} width={56} height={46} rx={12} fill="rgba(255,255,255,0.18)" stroke={INK} style={{strokeWidth: lw(11)}} />{L(`M${ex0 - 28} ${ey - 6} L186 ${ey - 10}`, 8)}</>}
+      {!c && def.glasses === 'square' && <><rect x={ex0 - 26} y={ey - 22} width={52} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />{L(`M${ex0 - 26} ${ey - 4} L186 ${ey - 8}`, 6)}</>}
       <g transform={`translate(${mx} 0) scale(0.62 1) translate(${-mx} 0)`}><Mouth k={ex.mouth} talk={talk} shape={lip} x={mx} y={my} /></g>
     </>
   );
@@ -42,6 +48,7 @@ export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; 
 export const BackHead: React.FC<{def: CharacterDef}> = ({def}) => {
   const hair = hairLayers(def.hair.style, def.hair.color, def.accent);
   const st = def.hair.style;
+  const c = useContext(CharacterLook) === 'sticker3' ? cariOf(def) : null;
   const cap = st === 'bald' ? null
     : st === 'bob' ? P('M66 190 Q50 46 200 50 Q350 46 334 190 L338 262 L62 262 Z', def.hair.color, 6)
     : st === 'curly' ? <g transform="translate(0 6)">{hair.front}</g>
@@ -49,8 +56,9 @@ export const BackHead: React.FC<{def: CharacterDef}> = ({def}) => {
   return (
     <>
       {ear(82, def.skin, true)}{ear(318, def.skin)}
-      <Head shape={def.head} skin={def.skin} />
-      {cap}
+      {c?.face ? P(c.face, def.skin, LW) : <Head shape={def.head} skin={def.skin} />}
+      {c && st === 'curly' && P('M84 214 Q70 60 200 54 Q330 60 316 214 Q300 244 200 250 Q100 244 84 214Z', def.hair.color, 6)}
+      {c ? <g transform={about(c.hair[0], c.hair[1], 200, 210)}>{cap}</g> : cap}
       {st === 'bald' && L('M150 100 Q200 80 250 100', 9, 'rgba(255,255,255,0.5)')}
       {st === 'ponytail' && <>{P('M186 96 Q166 190 198 262 Q232 190 214 96Z', def.hair.color, 6)}<circle cx={200} cy={100} r={12} fill={def.accent ?? '#e63946'} stroke={INK} style={{strokeWidth: lw(4)}} /></>}
       {st === 'bun' && hair.back}

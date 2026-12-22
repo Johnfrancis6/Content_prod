@@ -8,7 +8,9 @@ import React, {createContext} from 'react';
 import {INK_LOOK, PALETTE_V2_SWATCHES} from './palette';
 import {CharacterDef} from './types';
 
-export type Look = 'sticker' | 'sticker2' | 'ink';
+export type Look = 'sticker' | 'sticker2' | 'sticker3' | 'ink';
+// 'sticker3' (study, 2026-12-22): sticker2 with a stronger, playful caricature; see caricature.tsx.
+export const isRetouch = (l: Look) => l === 'sticker2' || l === 'sticker3';
 // 'sticker2' (D-113, 2026-12-21, from 005 after Franco's OK): the sticker base retouched from Franco's reference
 // screenshots (wddrive:channel/style/refs/): big round white eyes with a black pupil that can look around,
 // thinner outline, small hands; same parts, poses, colours and acting API.

@@ -7,8 +7,9 @@ import {resolveExpr, resolvePose} from './library';
 import {CharacterDef, Expr, ExprName, Pose, PoseName, PropName, View} from './types';
 import {BackHead, ProfileHead} from './views';
 import {Fx, Symbols} from './symbols';
-import {CharacterLook, hashSeed, InkFilter, inkDef, inkFilterId, Look, RETOUCH} from './look';
+import {CharacterLook, hashSeed, InkFilter, inkDef, inkFilterId, isRetouch, Look, RETOUCH} from './look';
 import {INK_LOOK} from './palette';
+import {BodyExtras, CariHead, about, armReach, cariDef, cariOf} from './caricature';
 
 // The camera (src/camera/) provides its zoom here, so every character in a shot keeps its line weight
 // without passing `zoom` by hand. An explicit `zoom` prop wins.
@@ -59,8 +60,10 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const ctxLook = useContext(CharacterLook);
   const look = p.drawStyle ?? ctxLook;
   const ink = look === 'ink';
-  const def = ink ? inkDef(p.def) : p.def;
-  const {x = FEET[0], y = FEET[1], scale = 1, flip = false} = p;
+  const cari = look === 'sticker3' ? cariOf(p.def) : null; // stronger caricature (study 2026-12-22)
+  const def = ink ? inkDef(p.def) : cari ? cariDef(p.def) : p.def;
+  const {x = FEET[0], y = FEET[1], flip = false} = p;
+  const scale = (p.scale ?? 1) * (cari?.figure ?? 1); // the figure grows from the feet
   const view = p.view ?? 'front';
   const pose = resolvePose(p.pose);
   const ex = resolveExpr(p.expr ?? def.default_expr);
@@ -70,9 +73,9 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const propName = p.prop === undefined ? def.default_prop : p.prop;
   const ph = p.propHand ?? 'R';
   const sh = (s: 'L' | 'R') => (view === 'profile' ? PROFILE_SHOULDER[s] : undefined);
-  const g = armGeom(ph, pose[ph], bodyDy, sh(ph));
+  const g = armGeom(ph, pose[ph], bodyDy, sh(ph), undefined, cari ? armReach(pose[ph].a) : 1);
   const prop = propName ? <g transform={`translate(${g.hand[0]} ${g.hand[1]})`}>{PROPS[propName]}</g> : null;
-  const gl = armGeom('L', pose.L, bodyDy, sh('L'));
+  const gl = armGeom('L', pose.L, bodyDy, sh('L'), undefined, cari ? armReach(pose.L.a) : 1);
   const propL = p.propL ? <g transform={`translate(${gl.hand[0]} ${gl.hand[1]})`}>{PROPS[p.propL]}</g> : null;
   const arm = (side: 'L' | 'R') => <Arm side={side} p={pose[side]} lift={bodyDy} shoulder={sh(side)} />;
   const crossed = pose.crossed && view === 'front';
@@ -80,28 +83,31 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const over = (s: 'L' | 'R') => view !== 'back' && !crossed && !behind(s) && !!pose[s].over;
   const mid = (s: 'L' | 'R') => view !== 'back' && !crossed && !behind(s) && !pose[s].over;
   const m = `translate(${x - FEET[0] * scale * (flip ? -1 : 1)} ${y - FEET[1] * scale}) scale(${flip ? -scale : scale} ${scale})`;
-  const headT = `rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})`;
+  const headT = `rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})${cari ? ' ' + about(cari.head[0], cari.head[1], NECK[0], NECK[1]) : ''}`;
+  const hairT = cari ? about(cari.hair[0], cari.hair[1], 200, 150) : undefined;
+  const headBase = <Head shape={def.head} skin={def.skin} />;
   const face = {eyes: ex.eyes, brows: ex.brows, mouth: ex.mouth, blink: p.blink ?? 1, talk: p.talk ?? 0, lip: p.lip, turn: p.turn ?? 0, look: p.look ?? 0, flip};
   return (
-    <g transform={m} shapeRendering="geometricPrecision" style={{['--lk' as any]: (p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))) * (ink ? INK_LOOK.line : look === 'sticker2' ? RETOUCH.line : 1)}}>
+    <g transform={m} shapeRendering="geometricPrecision" style={{['--lk' as any]: (p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))) * (ink ? INK_LOOK.line : isRetouch(look) ? RETOUCH.line : 1)}}>
       <CharacterLook.Provider value={look}>
       {ink && <InkFilter seed={hashSeed(def.id) + (p.boil ?? 0) * 131} />}
       <g filter={ink ? `url(#${inkFilterId(hashSeed(def.id) + (p.boil ?? 0) * 131)})` : undefined}>
       {p.shadow !== false && <ellipse cx={200} cy={556} rx={70} ry={9} fill="#000" opacity={0.08} />}
       <Legs lift={bodyDy} feet={p.feet} angles={p.legs} showFeet={p.showFeet} narrow={view === 'profile' ? 1 : p.narrow} />
       <g transform={`translate(0 ${bodyDy}) rotate(${lean} 200 446)`}>
-        {view === 'front' && hair.back && <g transform={headT}>{hair.back}</g>}
+        {view === 'front' && hair.back && <g transform={headT}><g transform={hairT}>{hair.back}</g></g>}
         {behind('L') && arm('L')}{behind('R') && arm('R')}
         {behind('L') && propL}
         <g transform={view === 'profile' ? 'translate(200 0) scale(0.72 1) translate(-200 0)' : undefined}>
           <Outfit o={def.outfit} accent={def.accent} view={view} belly={def.build?.belly ?? 0} />
+          {cari && view === 'front' && <BodyExtras c={cari} def={def} />}
         </g>
         {mid('L') && arm('L')}{mid('R') && arm('R')}
         {crossed && <CrossedArms color={def.outfit.color} />}
         {!over(ph) && view !== 'back' && prop}
         {!behind('L') && !over('L') && propL}
         <g transform={headT}>
-          {view === 'front' && <><Head shape={def.head} skin={def.skin} />{hair.front}<Face def={def} s={face} /></>}
+          {view === 'front' && <>{cari ? <CariHead def={def} c={cari} base={headBase} /> : headBase}{hairT ? <g transform={hairT}>{hair.front}</g> : hair.front}<Face def={def} s={face} /></>}
           {view === 'profile' && <ProfileHead def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
           {view === 'back' && <BackHead def={def} />}
           <Symbols fx={p.fx} flip={flip} />

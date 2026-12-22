@@ -59,4 +59,35 @@ export const CastLineup: React.FC<{look?: Look}> = ({look = 'sticker'}) => {
     </AbsoluteFill>
   );
 };
+// Study 2026-12-22: today's look (sticker2) above the stronger caricature (sticker3), same characters, same scale
+export const CaricatureCompare: React.FC<{ids: string[]}> = ({ids}) => {
+  const W = 1920 / ids.length;
+  return (
+    <AbsoluteFill style={{background: BG}}>
+      <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
+        {(['sticker2', 'sticker3'] as Look[]).map((lk, r) => (
+          <g key={lk}>
+            <text x={24} y={r ? 562 : 38} style={{...label, fontSize: 26, fill: r ? '#c1121f' : '#222', fontWeight: 700} as any}>{r ? 'PROPOSITION' : 'AUJOURD’HUI'}</text>
+            <CharacterLook.Provider value={lk}>
+              {ids.map((id, i) => <Character key={id} lineK={1} def={byId(id)} x={W * i + W / 2} y={r ? 1026 : 486} scale={0.74} />)}
+            </CharacterLook.Provider>
+            {ids.map((id, i) => <text key={id} x={W * i + W / 2} y={r ? 1062 : 522} textAnchor="middle" style={label as any}>{byId(id).name}</text>)}
+          </g>
+        ))}
+        <path d="M0 535 H1920" stroke="#ccc" strokeWidth={2} />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+// look sticker3: profile, back, turned head and hand-at-the-face poses
+export const CaricatureViews: React.FC<{ids: string[]}> = ({ids}) => (
+  <AbsoluteFill style={{background: BG}}>
+    <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
+      <CharacterLook.Provider value="sticker3">
+        {ids.map((id, r) => ([{view: 'profile'}, {view: 'back'}, {turn: 0.8}, {pose: 'cheer', expr: 'laugh'}, {pose: 'facepalm'}, {pose: 'wave'}, {expr: 'angry', pose: 'stop'}, {pose: 'think'}] as any[]).map((q, i) => (
+          <Character key={id + i} lineK={1} def={byId(id)} prop={null} x={120 + 240 * i} y={345 + 355 * r} scale={0.5} {...q} />)))}
+      </CharacterLook.Provider>
+    </svg>
+  </AbsoluteFill>
+);
 export const ALL_PROPS: PropName[] = ['cocktail', 'laptop', 'cheque', 'mug', 'notepad', 'pen', 'phone', 'mic', 'briefcase', 'paper', 'banknotes'];

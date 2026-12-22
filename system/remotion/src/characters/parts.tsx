@@ -1,6 +1,7 @@
 // Drawn parts of a character, in local units (400 × 600, see style.ts). Pure SVG, no raster.
 import React, {useContext} from 'react';
-import {CharacterLook, RETOUCH} from './look';
+import {CharacterLook, RETOUCH, isRetouch} from './look';
+import {FACE3, armReach, FaceUnder, Lashes, Nose, cariOf} from './caricature';
 import {ARM, FACE, HIP, INK, LEG, LIMB, LW, NECK, SHOULDER, shade} from './style';
 import {ArmPose, BrowKind, CharacterDef, EyeKind, HairStyle, HandKind, HeadShape, MouthKind, PropName} from './types';
 
@@ -52,6 +53,8 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
       return {back: <circle cx={200} cy={44} r={36} fill={c} stroke={INK} style={{strokeWidth: lw(6)}} />, front: P('M80 168 Q76 58 200 54 Q324 58 320 168 Q300 110 200 104 Q100 110 80 168Z', c, 6)};
     case 'sidepart': // thin hair combed back, side part on the viewer's left, high temples (Buffett)
       return {front: <>{P('M100 136 Q98 62 196 54 Q306 58 304 136 Q292 104 262 94 Q222 82 172 88 Q150 92 140 82 Q128 100 112 112 Q104 122 100 136Z', c, 6)}{P('M100 138 Q92 160 98 186 Q108 176 112 156 Q110 144 100 138Z M304 136 Q312 160 304 188 Q294 176 290 156 Q292 142 304 136Z', c, 5)}{L('M146 62 Q136 76 140 88', 6, shade(c, 0.6))}{L('M170 70 Q230 58 284 86 M162 80 Q226 70 292 108', 3.5, shade(c, 0.8))}</>};
+    case 'swoop': // big golden wave combed forward over the brow, swept to the viewer's right (Trump, look sticker3)
+      return {front: <>{P('M78 182 Q56 104 98 64 Q150 16 250 28 Q352 40 346 112 Q344 128 326 134 Q332 160 320 184 Q312 150 298 130 Q256 134 210 122 Q156 110 110 126 Q86 144 78 182Z', c, 7)}{L('M92 112 Q140 58 242 64 Q306 68 334 104 M124 110 Q190 82 288 108 M116 66 Q184 32 280 50', 5, shade(c, 0.74))}</>};
     case 'buzz':
       return {front: P('M84 150 Q90 60 200 58 Q310 60 316 150 Q290 104 200 100 Q110 104 84 150Z', c, 0, {opacity: 0.85})};
   }
@@ -65,12 +68,12 @@ const eyePos = (turn: number, look = 0, gap = FACE.eyeGap): [[number, number], [
   return [[cx - g, FACE.eyeY + 1], [cx + g, FACE.eyeY - 2]];
 };
 
-export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip?: boolean; look?: number}> = ({k, at: [x, y], open, flip, look = 0}) => {
+export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip?: boolean; look?: number; size?: number}> = ({k, at: [x, y], open, flip, look = 0, size = 1}) => {
   const style = useContext(CharacterLook);
-  if (style === 'sticker2' && k !== 'closed' && open >= 0.18 && k !== 'happy' && k !== 'dollar') {
+  if (isRetouch(style) && k !== 'closed' && open >= 0.18 && k !== 'happy' && k !== 'dollar') {
     // D-113 retouch: big white eye + black pupil (looks toward `look`); lids cut the white from the top
-    const E = RETOUCH.eye, ry = E.ry * open;
-    const frac = k === 'lid' ? 0.55 : k === 'smug' ? 0.45 : k === 'squint' ? 0.32 : 1;
+    const R = RETOUCH.eye, E = size === 1 ? R : {...R, rx: R.rx * size, ry: R.ry * size, pupil: R.pupil * size, look: R.look * size}, ry = E.ry * open;
+    const frac = k === 'lid' ? 0.55 : k === 'smug' ? 0.45 : k === 'squint' ? (style === 'sticker3' ? 0.42 : 0.32) : 1;
     const pr = k === 'wide' ? E.pupil * 0.7 : k === 'worried' ? E.pupil * 0.85 : E.pupil;
     const px = x + look * E.look, py = y + (k === 'worried' ? -6 : frac < 1 ? ry * (1 - frac) * 0.9 : 3);
     const top = y + ry - 2 * ry * frac;
@@ -99,7 +102,7 @@ export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip
   return null;
 };
 
-export const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; weight: number; color: string; only?: 0 | 1}> = ({k, at, weight, color, only}) => {
+export const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, number]]; weight: number; color: string; only?: 0 | 1; amp?: number}> = ({k, at, weight, color, only, amp = 1}) => {
   if (k === 'none') return null;
   // light (white) brows get an ink outline so they read on light skin
   const ol = color !== INK;
@@ -111,10 +114,12 @@ export const Brows: React.FC<{k: BrowKind; at: [[number, number], [number, numbe
   const t: Record<Exclude<BrowKind, 'none'>, [number, number, number, number]> = {
     neutral: [0, 0, 0, 0], flat: [0, -2, 0, -2], raised: [0, 10, 0, 10], worried: [-7, 4, 7, 4], angry: [8, -6, -8, -6], skeptic: [4, -6, -3, 10],
   };
-  const [tl, ll, tr, lr] = t[k];
+  const [tl, ll, tr, lr] = t[k].map((v) => v * amp);
   // mirrored tilt so "angry" and "worried" point the right way on both sides
   if (only === 1) return one(at[1], -tr, lr);
-  return <>{one(at[0], tl, ll)}{one(at[1], -tr, lr)}</>;
+  // amp ≠ 1 (look sticker3): the left brow really mirrors the right one; the older looks keep their drawing
+  const tl3 = amp !== 1 && (k === 'angry' || k === 'worried') ? -tl : tl;
+  return <>{one(at[0], tl3, ll)}{one(at[1], -tr, lr)}</>;
 };
 
 export type LipShape = 'o' | 'w' | 'r' | 'c';
@@ -148,6 +153,7 @@ export const Mouth: React.FC<{k: MouthKind; talk: number; x: number; y: number; 
 
 export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
   const style = useContext(CharacterLook);
+  if (style === 'sticker3') return <CariFace def={def} s={s} />;
   const at = eyePos(s.turn, s.look, style === 'sticker2' && !def.glasses ? RETOUCH.eye.gap : FACE.eyeGap);
   const mx = FACE.cx + 2 + 27 * s.turn;
   return (
@@ -164,6 +170,44 @@ export const Face: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
       {def.glasses === 'square' && <>{at.map(([x, y], i) => <rect key={i} x={x - 30} y={y - 22} width={60} height={42} rx={8} fill="rgba(255,255,255,0.2)" stroke={INK} style={{strokeWidth: lw(6)}} />)}{L(`M${at[0][0] + 30} ${at[0][1]} L${at[1][0] - 30} ${at[1][1]}`, 6)}</>}
       {def.glasses === 'thick' && <>{at.map(([x, y], i) => <rect key={i} x={x - 34} y={y - 25} width={68} height={48} rx={13} fill="rgba(255,255,255,0.18)" stroke={INK} style={{strokeWidth: lw(11)}} />)}{L(`M${at[0][0] + 34} ${at[0][1] - 6} L${at[1][0] - 34} ${at[1][1] - 6}`, 9)}{L(`M${at[0][0] - 34} ${at[0][1] - 8} L${at[0][0] - 56} ${at[0][1] - 12} M${at[1][0] + 34} ${at[1][1] - 8} L${at[1][0] + 56} ${at[1][1] - 12}`, 7)}</>}
       <Mouth k={s.mouth} talk={s.talk} shape={s.lip} x={mx} y={FACE.mouthY + (def.beard === 'full' ? 22 : 0)} />
+    </>
+  );
+};
+
+// Glasses sized to hold the big sticker2/3 eyes (look sticker3); used by the front and profile faces
+export const Glasses3: React.FC<{kind: 'round' | 'square' | 'thick'; at: [number, number][]; k: number}> = ({kind, at, k}) => {
+  const hw = (kind === 'thick' ? 41 : 38) * k, hh = (kind === 'thick' ? 39 : kind === 'square' ? 37 : 39) * k, w = kind === 'thick' ? 12 : 7;
+  return <>
+    {at.map(([x, y], i) => <rect key={i} x={x - hw} y={y - hh} width={2 * hw} height={2 * hh} rx={kind === 'round' ? hw : kind === 'thick' ? 19 : 15} fill="rgba(255,255,255,0.16)" stroke={INK} style={{strokeWidth: lw(w)}} />)}
+    {at.length > 1 && L(`M${at[0][0] + hw} ${at[0][1] - 5} L${at[1][0] - hw} ${at[1][1] - 5}`, w)}
+  </>;
+};
+
+// look sticker3: the same expressions, pushed, with the person's own traits (caricature.tsx)
+const CariFace: React.FC<{def: CharacterDef; s: FaceState}> = ({def, s}) => {
+  const c = cariOf(def);
+  const t = Math.abs(s.turn);
+  // glasses keep their width when the head turns, so the two frames never overlap
+  const at = eyePos(s.turn, s.look, def.glasses ? (FACE3.gapGlasses * Math.max(1, c.glasses * 0.96) * (1 - 0.06 * t)) / (1 - 0.22 * t) : FACE3.gap);
+  const mx = FACE.cx + 2 + 27 * s.turn, my = FACE.mouthY + FACE3.mouthDy;
+  const look = Math.max(-1, Math.min(1, s.look + 0.6 * s.turn));
+  const beard = def.hair.color === '#a3a8ae' ? '#f1f1f1' : def.hair.color;
+  const shift = {transform: `translate(${20 * s.turn} 0)`};
+  const yMouth = my + (def.beard === 'full' ? 14 : 0);
+  return (
+    <>
+      <FaceUnder c={c} skin={def.skin} mx={mx} my={my} at={at} happy={s.mouth === 'smile' || s.mouth === 'grin'} />
+      {def.beard === 'full' && P('M80 196 Q74 262 104 300 Q120 318 134 312 Q150 340 172 328 Q200 352 228 328 Q252 340 266 312 Q284 318 298 298 Q326 260 320 196 Q300 236 246 234 Q200 220 154 234 Q100 236 80 196Z', beard, 7, shift)}
+      {def.beard === 'stubble' && P('M104 220 Q124 300 200 302 Q276 300 296 220 Q270 270 200 272 Q130 270 104 220Z', shade(def.skin, 0.82), 0, shift)}
+      {at.map((p, i) => <Eye key={i} k={s.eyes} at={p} open={s.blink} flip={s.flip} look={look} size={c.eye} />)}
+      {c.lashes && s.blink > 0.4 && <Lashes at={at} k={c.eye} />}
+      {def.glasses && <Glasses3 kind={def.glasses} at={at} k={c.glasses} />}
+      <g transform={`translate(0 ${def.glasses ? FACE3.browDy - 7 : FACE3.browDy})`}>
+        <Brows k={def.brows?.weight && s.brows === 'neutral' ? 'flat' : s.brows} at={at} weight={(def.brows?.weight ?? 5) * c.brow} color={def.brows?.color ?? INK} amp={FACE3.amp} />
+      </g>
+      <Nose c={c} skin={def.skin} x={mx} y={my - 24} turn={s.turn} />
+      {def.beard === 'moustache' && P(`M${mx - 34} ${my - 4} Q${mx} ${my - 26} ${mx + 34} ${my - 4} Q${mx} ${my - 11} ${mx - 34} ${my - 4}Z`, def.hair.color, 4)}
+      <g transform={`translate(${mx} ${yMouth}) scale(${c.mouth}) translate(${-mx} ${-yMouth})`}><Mouth k={s.mouth} talk={s.talk} shape={s.lip} x={mx} y={yMouth} /></g>
     </>
   );
 };
@@ -245,23 +289,23 @@ export function hand(x: number, y: number, deg: number, kind: HandKind, mirror: 
   );
 }
 // forward kinematics; returns the path, the hand point and the forearm direction (screen degrees)
-export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0, shoulder?: [number, number], sign?: number) => {
+export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0, shoulder?: [number, number], sign?: number, reach = 1) => {
   const [sx, sy0] = shoulder ?? SHOULDER[side];
   const sy = sy0 + lift;
   const sgn = sign ?? (side === 'L' ? -1 : 1);
   const dir = (a: number): [number, number] => [sgn * Math.sin(rad(a)), Math.cos(rad(a))];
   const [ux, uy] = dir(p.a);
-  const ex = sx + ARM.upper * ux, ey = sy + ARM.upper * uy;
+  const ex = sx + ARM.upper * reach * ux, ey = sy + ARM.upper * reach * uy;
   const [fx, fy] = dir(p.a + p.b);
-  const hx = ex + ARM.fore * fx, hy = ey + ARM.fore * fy;
+  const hx = ex + ARM.fore * reach * fx, hy = ey + ARM.fore * reach * fy;
   // quadratic through the elbow: control = 2E − (S+H)/2
   const cx = 2 * ex - (sx + hx) / 2, cy = 2 * ey - (sy + hy) / 2;
   return {d: `M${sx} ${sy} Q${cx} ${cy} ${hx} ${hy}`, hand: [hx, hy] as [number, number], deg: (Math.atan2(fy, fx) * 180) / Math.PI};
 };
 export const Arm: React.FC<{side: 'L' | 'R'; p: ArmPose; lift?: number; shoulder?: [number, number]; sign?: number}> = ({side, p, lift = 0, shoulder, sign}) => {
-  const g = armGeom(side, p, lift, shoulder, sign);
   const style = useContext(CharacterLook);
-  return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L', style === 'sticker2' ? RETOUCH.hand : 1)}</>;
+  const g = armGeom(side, p, lift, shoulder, sign, style === 'sticker3' ? armReach(p.a) : 1);
+  return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L', isRetouch(style) ? RETOUCH.hand : 1)}</>;
 };
 
 // ---------- legs: two segments (thigh, shin) solved by IK, knee forward (+x), small feet ----------

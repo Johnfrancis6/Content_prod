@@ -1,6 +1,6 @@
 // Data that describes one character (lives in system/remotion/src/characters/characters.json) and one moment of acting.
 export type HeadShape = 'round' | 'long' | 'wide';
-export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz' | 'sidepart';
+export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz' | 'sidepart' | 'swoop';
 export type OutfitKind = 'suit' | 'hoodie' | 'tee' | 'trench' | 'dress' | 'tux' | 'gown';
 export type EyeKind = 'open' | 'lid' | 'smug' | 'happy' | 'worried' | 'squint' | 'wide' | 'closed' | 'dollar';
 export type BrowKind = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic' | 'flat' | 'none';
