@@ -9,7 +9,7 @@ Method of `cost_002.md`. Sources, all read 2026-12-22 (UTC) unless dated: **[S]*
 | Length, min [Y] | 11.5 | 12.7 | 16.3 | ≈ 13.3 (script) | follows story (D-94) | — |
 | Folder commits [G] | 71 | 111 | 80 | 26 | — | — |
 | Start → public, days [S, G, Y] | 1.8 | 4.0 | **6.4** | open since 12-18 | — | — |
-| Active hours: commit gaps < 60 min [G] | 11.6 | 13.6 | 9.4 | 2.3 | — | proxy, undercounts |
+| Active hours: commit gaps < 60 min [G] | 11.6 | 13.6 | 9.4 | 2.3 | — | undercounts |
 | Versions: facts / script / audio / picture / mix [J] | no `state.json` | 6 / 15 / 15 / 2 / 1 | 4 / 2 / 1 / **5** / 2 | 3 / 2 / – / – / – | — | 002's audio number copies the script's: 2 real voices (v15, v15b) |
 | Notes: blocking / major / minor [J] | 0 / 21 / 59 | 2 / 54 / 99 | 1 / 25 / 43 | 0 / 13 / 34 | — | — |
 | By source: fact-check / Braintrust / Franco / other | 20 / 28 / 18 / 14 | 52 / 54 / 25 / 24 | 30 / 25 / 14 / 0 | 22 / 15 / 10 / 0 | Braintrust once (D-90) | Franco notes ≈ his decisions |
@@ -66,7 +66,7 @@ v2: 25,000–28,000 (≈ −80 %). 004's handover: 695 words (limit 600). First 
 | Free allocation 10,000 neurons/day; above, $0.011 per 1,000 on Workers Paid [C] | free route (D-102) | strict limit ≈ 1 image/day; paid ≈ $0.10–0.16 each + plan fee (unchecked) |
 
 ## 5. Audience — waiting for Franco
-No CTR, retention or traffic numbers received; no YouTube OAuth variables set.
+No Studio numbers received; no YouTube OAuth variables set.
 
 | Public views [Y], 20:47 UTC | Views | Live title | Planned title |
 |---|---|---|---|
@@ -83,8 +83,8 @@ Subscribers: 0. Better packaging is **unproven**: too few views, and live titles
 **Gaps**
 - Jensen's `sticker2` eyes overflow his glasses.
 - `channel/music/` is empty: no channel track (D-105).
-- French voice generation untested (D-111).
-- Voice names missing (LIC-EL-0014–0016); LIC-CFAPI-0001 terms unread.
+- French voice untested (D-111).
+- LIC-EL-0014–0016 lack voice names; LIC-CFAPI-0001 unread.
 
 ## 7. Open points
-`STATE.md` still says 003 is in block D; 002's G4 and 003's V4 are unrecorded; `overview.md` and `weekly.md` say "5 images/day". Recommendations: `research_notes/evaluation_systeme_v3_fr.md`.
+`STATE.md` still says 003 is in block D; 002's G4 and 003's V4 are unrecorded; `overview.md` and `weekly.md` say "5 images/day". See `research_notes/evaluation_systeme_v3_fr.md`.
