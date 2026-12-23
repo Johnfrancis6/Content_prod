@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 4,
+ "version": 5,
  "sources": [
   {
    "id": "SRC01",
@@ -416,12 +416,12 @@
    "value": null,
    "unit": null,
    "as_of": "2017-09-13",
-   "quote": "I would unequivocally have initial control of the company",
+   "quote": "I would unequivocally have initial control of the company, but this will change quickly",
    "source": "SRC03",
    "locator": "email of 13 Sep 2017",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Always give the second half of the sentence too.",
    "calc": null,
    "counter_check": "confirmed"
   },
@@ -1391,7 +1391,7 @@
     ],
     "code": "calc/F064.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F065",
@@ -1407,7 +1407,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F066",
@@ -1432,7 +1432,7 @@
     ],
     "code": "calc/F066.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F067",
@@ -1448,7 +1448,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F068",
@@ -1457,14 +1457,14 @@
    "value": null,
    "unit": null,
    "as_of": "2023-11",
-   "quote": "A board of directors controls the non-profit OpenAI, Inc.",
+   "quote": "The non-profit owns and controls a for-profit company itself controlling a capped-profit company, OpenAI Global, LLC",
    "source": "SRC10",
    "locator": "background",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F069",
@@ -1480,7 +1480,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F070",
@@ -1496,7 +1496,7 @@
    "risk": "normal",
    "wording": "OpenAI's account; it is a party to the lawsuit",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F071",
@@ -1512,7 +1512,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F072",
@@ -1528,7 +1528,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F073",
@@ -1544,7 +1544,7 @@
    "risk": "normal",
    "wording": "OpenAI's own statement",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F074",
@@ -1558,9 +1558,73 @@
    "locator": "A widening revenue gap",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "A forecast: attribute.",
+   "wording": "A forecast; Fortune is the only source and does not say whose forecast: attribute to Fortune.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F075",
+   "type": "fact",
+   "claim": "OpenAI also earns money from free users through advertising, a newer line of revenue",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "quote": "OpenAI is seeking to monetize those users with advertising",
+   "source": "SRC17",
+   "locator": "revenue mix section",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F076",
+   "type": "fact",
+   "claim": "OpenAI reportedly had more than $100 billion in cash at the end of the third quarter of 2026",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-09-30",
+   "quote": "OpenAI reportedly ended the third quarter with more than $100 billion on hand",
+   "source": "SRC30",
+   "locator": "opening paragraph",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Say \"reportedly\".",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F077",
+   "type": "fact",
+   "claim": "The March 2026 round was anchored by Amazon, Nvidia and SoftBank, with Microsoft also taking part",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-03-31",
+   "quote": "The round was anchored by our strategic partners Amazon, NVIDIA, and SoftBank, with continued participation from our long-term partner, Microsoft",
+   "source": "SRC05",
+   "locator": "partners paragraph",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F078",
+   "type": "fact",
+   "claim": "The directors of the OpenAI foundation, among them Sam Altman, also sit on the company board, except one who is a non-voting observer",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-10-28",
+   "quote": "all current OpenAI Foundation directors will also serve on OpenAI Group’s board, other than Dr. Kolter",
+   "source": "SRC08",
+   "locator": "structure, boards",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1744,6 +1808,34 @@
   {
    "fact": "F060",
    "why": "quote extended to both halves of the answer (2026-12-23)"
+  },
+  {
+   "fact": "F005",
+   "why": "independent script check C1 (2026-12-23)"
+  },
+  {
+   "fact": "F068",
+   "why": "independent script check C1 (2026-12-23)"
+  },
+  {
+   "fact": "F074",
+   "why": "independent script check C1 (2026-12-23)"
+  },
+  {
+   "fact": "F075",
+   "why": "independent script check C1 (2026-12-23)"
+  },
+  {
+   "fact": "F076",
+   "why": "independent script check C1 (2026-12-23)"
+  },
+  {
+   "fact": "F077",
+   "why": "independent script check C1 (2026-12-23)"
+  },
+  {
+   "fact": "F078",
+   "why": "independent script check C1 (2026-12-23)"
   }
  ]
 }

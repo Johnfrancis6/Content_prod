@@ -1,6 +1,6 @@
-# 006-openai — Script v1 (block C session 1, 2026-12-23)
+# 006-openai — Script v2 (after fact-check C1; block C session 1, 2026-12-23)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
-<!-- Built on scenes_franco_fr.md (approved 2026-12-23, N0018), synopsis_fr.md v2 (hook table approved word for word), cast.json, facts.json v4. Title: "Sam Altman's $45 Billion Problem", thumbnail F (bubble gum + needle). -->
+<!-- Built on scenes_franco_fr.md (approved 2026-12-23, N0018), synopsis_fr.md v2 (hook table approved word for word), cast.json, facts.json v5. Title: "Sam Altman's $45 Billion Problem", thumbnail F (bubble gum + needle). -->
 <!-- Voices (D-111, D-115): NARRATOR says everything, including men's lines (beat "male line" = lowered 1.5 semitones). CH05 (female voice) says only Sarah Friar's lines. No duo. Characters mime and keep acting during the narration (D-110). -->
 <!-- Two images, never mixed: donation box = real cash; gum bubble = value, hope. The needle comes closer. -->
 <!-- Few text screens: 4 chapter cards, badges, short labels, sources in small type. Unnamed people = anon(seed), black and white (D-117). -->
@@ -122,7 +122,7 @@ NARRATOR (tension, relaunch): You can still do a lot with that much bread. Unles
 NARRATOR (calm): Because AI learns by eating. You feed it examples, mountains of them, and rows of chips chew through them day and night.
 NARRATOR (calm): The more it eats, the better it tends to get. So you feed it more.
 NARRATOR (irony): It's a teenager with a power cord.
-NARRATOR (tension): And by 2017, OpenAI has done the maths on the groceries [F070]. It'll need billions [F070].
+NARRATOR (tension): And by 2017, OpenAI says, it had done the maths on the groceries [F070]. It'll need billions [F070].
 
 ### B03.02 · One chair
 > where: a meeting room, one huge armchair, no other seat
@@ -139,8 +139,8 @@ NARRATOR (tension): And by 2017, OpenAI has done the maths on the groceries [F07
 
 NARRATOR (question, relaunch): And when somebody has to find billions, a new question walks in. Who gets the big chair [F070]?
 NARRATOR (reveal): Elon Musk has a suggestion.
-NARRATOR (calm): "I would unequivocally have initial control of the company [F005]."
-NARRATOR (irony): Translation: mine.
+NARRATOR (calm): "I would unequivocally have initial control of the company, but this will change quickly [F005]."
+NARRATOR (irony): Translation: mine. For now.
 NARRATOR (calm): Altman says no. So does one of the top scientists, Ilya Sutskever. OpenAI's version: nobody should hold the wheel alone [F006].
 
 ### B03.03 · The door handle
@@ -160,7 +160,7 @@ NARRATOR (tension, relaunch): So one of the richest backers is out the door. And
 
 ## S04 · D · The lid
 ### B04.01 · A profit with a lid
-> where: the office, 2019; a safe lid marked "MAX 100x" [F009]
+> where: the office, 2019; a safe lid marked "MAX 100x · first round" [F009]
 > who: NARRATOR, CH01, CH07
 > intent: how a non-profit lets investors in
 > recon: yes
@@ -178,7 +178,7 @@ NARRATOR (question): "How much can I make?"
 NARRATOR (calm): "Only a hundred times your money [F009]."
 NARRATOR (irony): "Only?"
 NARRATOR (irony): "We're a non-profit. We have principles."
-NARRATOR (calm): Put in ten dollars, and you can take out a thousand. Anything above that goes to the non-profit [F009] [F067].
+NARRATOR (calm): For the first investors, ten dollars in can mean a thousand out [F009]. Anything above that goes to the non-profit [F009] [F067].
 NARRATOR (irony): As limits go, it's a speed limit for rockets.
 
 ### B04.02 · The landlord
@@ -286,7 +286,7 @@ NARRATOR (calm): Because of the donation box. The non-profit still sits on top, 
 > show: the cap "CEO" goes from head to head: too small for one, down to the chin on the next; the cleaner gets it for a second and hands it straight back [F017]
 > sound: two pages torn
 
-NARRATOR (calm): So, over the weekend, somebody has to wear the cap. First, the technology chief [F069]. Then, the former boss of a video-streaming site [F069].
+NARRATOR (calm): So somebody has to wear the cap. On Friday, the technology chief [F069]. By Sunday, the former boss of a video-streaming site [F069].
 NARRATOR (irony): Three CEOs in three days [F017]. Some people keep milk longer.
 
 ### B07.03 · Monday
@@ -296,7 +296,7 @@ NARRATOR (irony): Three CEOs in three days [F017]. Some people keep milk longer.
 > recon: yes
 > hook: no
 > silence: 2.0
-> show: a letter unrolls all the way down the corridor; hundreds of black-and-white hands sign it; label "more than 700 signatures" [F016]
+> show: a letter unrolls all the way down the corridor; hundreds of black-and-white hands sign it; small label "Ilya Sutskever, post of 20 November 2023" on his line [F018]; label "more than 700 signatures" [F016]
 > show: Sutskever reads it, takes a long breath, and signs
 > beat L07.03.04: CH03 mimes the words, pen in hand (male line)
 > sound: hundreds of pens scratching, then only one
@@ -336,7 +336,7 @@ NARRATOR (question, relaunch): So the staff want him. The investors want him. Th
 > sound: door bell nine times without a till, the tenth time with it
 
 NARRATOR (calm): Back to the restaurant. Ten tables, all full.
-NARRATOR (irony): Nine customers finish, say thank you, and walk out. Lovely people. Zero dollars.
+NARRATOR (irony): Nine customers finish, say thank you, and walk out. Lovely people. At best, they look at an ad on the way out [F075].
 NARRATOR (reveal): That's ChatGPT today. Nine users out of ten don't pay, says OpenAI's own finance chief [F037].
 
 ### B08.02 · Cooked to order
@@ -382,7 +382,7 @@ NARRATOR (tension, relaunch): But the food isn't even the expensive part.
 > show: 57 cents go to the plates [F066]
 
 NARRATOR (calm): Let's follow one dollar. According to leaked accounts, for each dollar OpenAI earned in 2025, it spent two sixty [F027].
-NARRATOR (calm): Fifty-seven cents went on serving the meals: running the machines that answer you [F066].
+NARRATOR (calm): Fifty-seven cents went on the meals themselves: mostly, the machines that answer you [F066].
 NARRATOR (calm): About the same again went on selling, and on running the office [F066].
 
 ### B09.02 · The kitchen
@@ -466,7 +466,7 @@ NARRATOR (irony): He owns a piece of the tenant. That's one way to keep the rent
 > beat L10.02.06: the boy mimes it (male line)
 > sound: the music speeds up, then cuts on the photo
 
-NARRATOR (calm): Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI [F049]. And what does OpenAI run on? Nvidia chips [F049].
+NARRATOR (calm): Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI [F049]. And what does OpenAI mostly run on? Nvidia chips [F049].
 NARRATOR (calm): So the money can go out as an investment, and come back as an order. NBC called deals like this circular [F049].
 NARRATOR (calm): The plan was later scaled back [F049]. But you get the idea.
 NARRATOR (question): "Is it the same suitcase?"
@@ -486,9 +486,9 @@ NARRATOR (irony): Because it moved.
 > show: small label "an analyst, to NBC News" [F050]
 
 NARRATOR (calm): One analyst told NBC that deals like these can artificially prop up the value of the companies [F050]. And that's one way to blow a bubble.
-NARRATOR (calm): Picture a lemonade stand. It earns ten dollars a day. Somebody buys it for a thousand.
+NARRATOR (calm): Picture a lemonade stand. It earns a hundred dollars a year. Somebody buys it for a thousand.
 NARRATOR (irony): Somebody else pays five thousand. Why? Because the first guy paid a thousand. Same lemons.
-NARRATOR (reveal): That's a bubble: the price grows faster than what the thing earns. The lemonade's real. The rest is air.
+NARRATOR (reveal): That's a bubble: the price floats away from what the thing can really earn. The lemonade's real. The rest is air.
 
 ### B10.04 · Both halves
 > where: the fairground, the music has stopped
@@ -520,7 +520,7 @@ NARRATOR (question, relaunch): So the gum's real, and so is the air. How far can
 > sound: wind
 
 NARRATOR (calm): October 2024: a hundred and fifty-seven billion dollars [F045]. Six months later: three hundred [F046]. March 2026: eight hundred and fifty-two [F030].
-NARRATOR (irony): Eight hundred and fifty-two billion [F030]. For a company that loses money on lunch [F030].
+NARRATOR (irony): Eight hundred and fifty-two billion [F030]. For a company that loses money on lunch [F027].
 NARRATOR (calm): Careful, though: that isn't money in the bank. Buy a hundredth of my pizza for ten dollars, and congratulations: I own a thousand-dollar pizza.
 
 ### B11.02 · The whistle
@@ -535,8 +535,8 @@ NARRATOR (calm): Careful, though: that isn't money in the bank. Buy a hundredth 
 > sound: a lid that falls for a very long time, then a whistle
 
 NARRATOR (calm): And the lid on the profits? Gone, since October 2025 [F071]. Now they're ordinary shares.
-NARRATOR (reveal): But at the very top sits a little man with a whistle. The non-profit. It still appoints the whole board, and can replace anyone on it at any time [F029].
-NARRATOR (irony, relaunch): The box can still blow the whistle. It just can't pay the bill.
+NARRATOR (reveal): But at the very top sits a little man with a whistle. The non-profit. It still appoints the whole board, and can replace anyone on it at any time [F029]. Though it's mostly the same people, Altman included [F078].
+NARRATOR (irony, relaunch): The box can still blow the whistle. But it holds shares, not cash [F028].
 
 ## S12 · L · The needle
 ### B12.01 · The climbing sum
@@ -560,14 +560,14 @@ NARRATOR (irony): And since I started this sentence, which I'm saying slowly bec
 > hook: no
 > silence: 1.5
 > show: a gauge goes past the red: "+80% vs plan" [F034]; the needle moves one notch
-> show: next door, the Anthropic building is now taller; notch
-> show: Altman holds out his hat; the Investor searches his pockets and gives him a shirt button; notch
+> show: next door, the Anthropic building is now taller; small label "Fortune, 16 December 2026" [F052]; notch
+> show: Altman holds out his hat, already more than half full of notes; the last investor reads the price tag, searches his pockets and adds a shirt button; notch
 > sound: a metal click for each notch
 
 NARRATOR (tension): It's reportedly about eighty percent more than planned [F034]. Click.
 NARRATOR (tension): Sales are growing, but late: at the end of November, almost a fifth behind OpenAI's own forecasts, says the Wall Street Journal [F036]. Click.
-NARRATOR (calm): Remember the building next door? At the end of October, Anthropic was selling at about one point six times OpenAI's pace [F052]. It has a hungry kitchen too, with sixty billion dollars of burn forecast for the coming year [F074]. But still: click.
-NARRATOR (irony): So Altman passes the hat round. He wants up to twenty billion [F038]. In mid-December, the hat still isn't full [F038].
+NARRATOR (calm): Remember the building next door? At the end of October, Fortune says, Anthropic was selling at about one point six times OpenAI's pace [F052]. It has a hungry kitchen too, with sixty billion dollars of burn forecast for the coming year [F074]. But still: click.
+NARRATOR (irony): So Altman passes the hat round. He wants up to twenty billion [F038]. In mid-December, the hat's filling, but it still isn't full [F038].
 
 ### B12.03 · Nvidia's half
 > where: a stock-market screen at the summit
@@ -598,8 +598,8 @@ NARRATOR (question, relaunch): The needle's a millimetre away. So that's it? Pop
 
 NARRATOR (irony): Not so fast. This gentleman's seen it all before, and he's sure it'll burst.
 NARRATOR (calm): But look down the other road. One point two billion people use this thing every week [F037].
-NARRATOR (calm): OpenAI expects its revenue to triple next year, to a hundred and five billion dollars [F035]. And its president says 2027 is the likeliest year to go public [F039].
-NARRATOR (calm): Think of a railway. Laying the track is ruinous. Then the trains fill up, and every ticket helps pay for the rails.
+NARRATOR (calm): OpenAI reportedly expects its revenue to triple next year, to a hundred and five billion dollars [F035]. It'd still burn another forty [F035]. And its president says 2027 is the likeliest year to go public [F039].
+NARRATOR (calm): Think of a railway. Laying the track is ruinous. But if the trains fill up, every ticket helps pay for the rails.
 NARRATOR (irony): That's the bet. Not that lunch is cheap. That one day, enough people pay for it.
 
 ### B13.02 · Directions, please
@@ -637,12 +637,12 @@ NARRATOR (calm): And a pop isn't always the end. The internet had its own bubble
 > recon: yes
 > hook: no
 > silence: 2.5
-> show: around the bubble, everyone who blows into it: one customer in ten, Microsoft, the investors
+> show: around the bubble, everyone who blows into it: one user in ten, companies, Amazon, Nvidia, SoftBank, Microsoft [F077]
 > show: the needle almost touches… and stops; everything disappears except the small cardboard box of the beginning, empty
 > sound: everything stops
 
-NARRATOR (calm): So who's paying? One customer in ten [F037]. Microsoft. And investors who believe in tomorrow.
-NARRATOR (tension): And what happens when they stop? OpenAI isn't broke. But it's living on other people's breath.
+NARRATOR (calm): So who's paying? One user in ten [F037]. A lot of companies [F032]. And investors who believe in tomorrow: Amazon, Nvidia, SoftBank, Microsoft [F077].
+NARRATOR (tension): And what happens when they stop? OpenAI isn't broke: this autumn, it reportedly had over a hundred billion in cash [F076]. But it's living on other people's breath.
 NARRATOR (reveal): It started with a donation box. In a way, it still has one. It just got a lot bigger.
 
 ### B14.03 · The coin
