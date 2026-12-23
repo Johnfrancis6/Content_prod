@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "stage": "block_B_scenes_pending",
+ "stage": "block_C_script",
  "locks": {
   "facts": 3,
   "script": null,
@@ -8,7 +8,7 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: corrections or OK on the scenes draft (02_story/scenes_template_fr.md)",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,

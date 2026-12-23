@@ -236,5 +236,19 @@
   "evidence": "SRC28, SRC31, 2026-12-23",
   "reason": null,
   "closed_by": "A1"
+ },
+ {
+  "id": "N0018",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/scenes_franco_fr.md",
+  "severity": "minor",
+  "problem": "Scenes approved: « Propose un premier jet », « Ajoute tout », « Lance le script » (agent draft + 4 invented dialogues, 3 narrator jokes, climbing calculation).",
+  "status": "closed",
+  "resolution": "Input of block C.",
+  "evidence": "chat, 2026-12-23",
+  "reason": null,
+  "closed_by": "A1"
  }
 ]
