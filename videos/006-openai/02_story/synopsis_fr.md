@@ -1,45 +1,45 @@
-# 006 · Synopsis — « Sam Altman's $45 Billion Problem »
+# 006 · Synopsis v2 — « Sam Altman's $45 Billion Problem »
 
-*Bloc B, 23/12/2026. Entre crochets : les faits de `facts.json`.*
+*Bloc B, 23/12/2026, adapté à la miniature du chewing-gum. Entre crochets : les faits.*
 
-**Question centrale** : comment une association qui n'avait pas besoin d'argent en est-elle arrivée à brûler 45 milliards en un an ?
+**Question centrale** : comment une association sans but lucratif en est-elle arrivée à brûler 45 milliards en un an, et est-ce que la bulle va éclater ?
 
-**Fil rouge** : la **boîte à dons** de 2015. À chaque étape, elle grossit (boîte, coffre, camion, tuyau) et se vide plus vite.
+**Deux images, deux idées, jamais mélangées**
+- **La boîte à dons = l'argent réel.** Elle grossit et se vide de plus en plus vite.
+- **La bulle de chewing-gum = la valeur, l'espoir.** Altman souffle à chaque chapitre, elle grandit. L'aiguille se rapproche.
 
-**Ce que le spectateur apprend** : pourquoi l'IA coûte si cher, comment OpenAI gagne de l'argent, et où il part.
+**Durée visée** : 13 à 14 min, 4 chapitres. Chaque chapitre finit sur une question ; le suivant y répond.
 
-**Durée visée** : 15 à 17 min. **Voix** : le narrateur raconte et fait les hommes ; la voix féminine dit la phrase de Sarah Friar (D-111).
+## Accroche (40 s)
+**A** : Altman gonfle une énorme bulle rose. Une aiguille s'approche. Pendant ce temps, un compteur s'affole : environ 123 millions $ par jour [F034, F057]. *« Le plus étrange ? En 2015, cette entreprise était une association. »* On rembobine jusqu'à une petite boîte à dons [F001].
 
-## Les parties
+## Chapitre 1 · The Donation Box (3 min)
+- **B · La boîte à dons (50 s)** : 2015, une IA utile à tous. 1 milliard promis, 133 millions reçus en 2021 [F001, F002, F003].
+- **C · Le bras de fer (1 min 10)** : 2017, l'IA réclame des milliards. Musk veut le contrôle au départ, les autres refusent, il s'en va [F004 à F007]. Une phrase sur le procès perdu en 2026 [F033].
+- **D · Le profit avec un plafond (1 min)** : 2019, un investisseur peut gagner 100 fois sa mise, pas plus. Microsoft met 1 milliard [F008, F009, F010]. **Première bouffée dans le chewing-gum.**
+- *Question de fin : que se passe-t-il quand le produit marche trop bien ?*
 
-**A · Accroche (40 s)** : un compteur s'affole, environ 123 millions $ par jour [F034, F057]. Retour en arrière : la même entreprise, une boîte à dons [F001]. Où part l'argent, et qui le met ?
+## Chapitre 2 · The Explosion (3 min)
+- **E · Premiers clients, premiers départs (30 s)** : 2020, premier produit payant. Onze employés partent fonder Anthropic [F043, F044].
+- **F · Le test qui explose (50 s)** : ChatGPT, simple essai gratuit, 100 millions d'utilisateurs en deux mois selon UBS. Microsoft remet des milliards [F011, F012, F013]. **La bulle double.**
+- **G · Cinq jours en novembre (1 min 40)** : Altman renvoyé vendredi, trois patrons en trois jours, plus de 700 signatures, accord de retour mardi [F014 à F020].
+- *Question de fin : tout le monde le veut. Alors pourquoi perd-il de l'argent ?*
 
-**B · La boîte à dons (1 min)** : 2015, une association pour une IA utile à tous. 1 milliard promis, 133 millions reçus en 2021 [F001, F002, F003].
+## Chapitre 3 · Where the Money Goes (3 min 45)
+- **H · Le restaurant (1 min 20)** : neuf clients sur dix ne paient pas [F032, F037, F048]. Et même le menu à 200 $ par mois perdait de l'argent en janvier 2025 : les clients mangeaient trop [F058, F059].
+- **I · Où part chaque dollar (1 min 10)** : pour 1 $ gagné, 2,60 $ dépensés. Servir les plats coûte 57 cents ; reconstruire la cuisine coûte 1,47 $, c'est la recherche [F025, F027, F040, F041].
+- **J · L'argent qui tourne (1 min 15)** : la même valise fait le tour du manège : Microsoft est propriétaire et fournisseur, Nvidia investit et vend les puces [F026, F028, F047, F049]. Un analyste y voit une valeur gonflée [F050]. **C'est ici qu'on explique la bulle** : une bulle, c'est quand le prix grandit plus vite que ce que la chose rapporte. Altman lui-même a dit en 2025 que les investisseurs s'emballaient trop, et que l'IA restait essentielle [F060].
+- *Question de fin : jusqu'où peut-on souffler ?*
 
-**C · Le bras de fer (1 min 30)** : 2017, l'IA réclame des milliards. Musk veut le contrôle au départ, les autres refusent, il s'en va [F004, F005, F006, F007].
+## Chapitre 4 · The $45 Billion Question (2 min 35)
+- **K · Le sommet (45 s)** : fin du plafond, puis 852 milliards de valeur. La fondation nomme encore tout le conseil [F028, F029, F030, F045, F046]. **La bulle remplit l'écran.**
+- **L · L'aiguille (1 min 05)** : dépenses 80 % au-dessus du plan, ventes en retard, Anthropic devant, levée non bouclée [F034, F036, F038, F051, F052, F053]. En Bourse, Nvidia perd 46 % entre le 21 octobre et le 15 décembre, sur fond de peur d'une bulle **et** de crise interne [F061, F062]. L'aiguille est à un millimètre.
+- **M · Et si Altman avait raison ? (45 s)** : 1,2 milliard d'utilisateurs, 105 milliards de revenus espérés en 2027, une entrée en Bourse visée la même année [F035, F037, F039, F054].
 
-**D · Le profit avec un plafond (1 min 15)** : 2019, un investisseur peut gagner 100 fois sa mise, pas plus. Microsoft met 1 milliard [F008, F009, F010].
-
-**E · Les premiers clients, les premiers départs (45 s)** : 2020, OpenAI annonce son premier produit payant : l'accès à ses modèles. Onze employés partent fonder Anthropic [F043, F044].
-
-**F · Le test qui explose (1 min)** : ChatGPT, simple essai gratuit, 100 millions d'utilisateurs en deux mois selon UBS. Microsoft remet des milliards [F011, F012, F013].
-
-**G · Cinq jours en novembre (2 min)** : Altman renvoyé vendredi, trois patrons en trois jours, plus de 700 signatures, accord de retour mardi [F014 à F020].
-
-**H · Le restaurant où 9 clients sur 10 ne paient pas (1 min 45)** : l'image qui explique tout. Abonnés, entreprises, développeurs, publicité [F032, F037, F048].
-
-**I · Où part chaque dollar (1 min 30)** : pour 1 $ gagné, 2,60 $ dépensés. Servir les plats coûte 57 cents ; reconstruire la cuisine chaque année coûte 1,47 $ : c'est la recherche [F025, F027, F040, F041].
-
-**J · L'argent qui tourne (1 min 15)** : Microsoft est propriétaire et fournisseur. Nvidia investit et vend les puces. Certains y voient une valeur gonflée [F026, F028, F047, F049, F050].
-
-**K · Le sommet (1 min)** : fin du plafond, puis 852 milliards de valeur. La fondation nomme encore tout le conseil [F028, F029, F030, F045, F046].
-
-**L · Le problème à 45 milliards (1 min 45)** : dépenses 80 % au-dessus du plan, ventes en retard, Anthropic devant, levée non bouclée [F034, F036, F038, F051, F052, F053].
-
-**M · Et si Altman avait raison ? (1 min)** : 1,2 milliard d'utilisateurs, 105 milliards de revenus espérés en 2027, une Bourse visée la même année [F035, F037, F039, F054].
-
-**Fin (45 s)** : la boîte à dons est devenue un tuyau géant. OpenAI n'est pas à sec : elle dépend de ceux qui la remplissent. « Whose dime is it? » Le spectateur donne son avis.
+## Fin (40 s)
+La bulle tremble, l'aiguille s'arrête. **On ne prédit rien** : une bulle peut éclater et la technologie survivre. OpenAI n'est pas à sec, elle dépend de ceux qui soufflent. Retour à la boîte à dons de 2015, vide. *« Whose dime is it? »* Question au spectateur : **« Pop, or no pop? »** (un seul mot à écrire en commentaire).
 
 ## À trancher à V2
-1. **Le procès de Musk** (perdu en mai 2026, F033) : une phrase à la fin de C (ma recommandation), ou une partie à lui.
-2. **Les cinq jours** : 2 minutes (ma recommandation), ou plus court pour rester sur l'argent.
+1. **Le procès de Musk** : une phrase à la fin de C (ma recommandation), ou une partie à lui.
+2. **Les cinq jours** : 1 min 40 (ma recommandation), ou plus court pour rester sur l'argent.
+3. **La toute fin** : l'aiguille s'arrête et on coupe (ma recommandation), ou la bulle éclate vraiment.

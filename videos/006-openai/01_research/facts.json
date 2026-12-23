@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "SRC01",
@@ -231,6 +231,61 @@
    "accessed": "2026-12-23",
    "file": "sources/SRC21_nbc.html",
    "sha256": "ee5ed146e491ee6311e15013bf657e7515eacaa28170c2923116d071726efb5c",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC22",
+   "kind": "primary",
+   "title": "Post on X, 6 January 2025",
+   "publisher": "Sam Altman",
+   "url": "https://x.com/sama/status/1876104315296968813",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC22_tweet.json",
+   "sha256": "8b6c71eb747c9bf3577cdcf9e97be6f88cf68d70d641567de492c6be2d215203",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC23",
+   "kind": "primary",
+   "title": "Introducing ChatGPT Pro",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/introducing-chatgpt-pro/",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC23_chatgpt_pro.html",
+   "sha256": "60b448d505afc0c75dfc4e125a27d2884115bed3a25b4364ed0fc8ee60e3d5d4",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC24",
+   "kind": "press",
+   "title": "OpenAI's Sam Altman sees AI bubble forming as industry spending surges",
+   "publisher": "NBC News / CNBC",
+   "url": "https://www.nbcnews.com/business/business-news/openais-sam-altman-sees-ai-bubble-forming-industry-spending-surges-rcna225652",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC24_nbc_bubble.html",
+   "sha256": "3eff3a35227176688c150ffb3480aad75177d9bf1e0c368092f5391087c767ce",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC25",
+   "kind": "other",
+   "title": "NVIDIA stock price history (daily closes)",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nvda/history/",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC25_nvda_history.html",
+   "sha256": "ba98c3fe56505a8bf3538673654b4565d54ceb5a1113a1d15eebe87a2069812d",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC26",
+   "kind": "press",
+   "title": "A timeline of six big Nvidia stock swings",
+   "publisher": "Quartz",
+   "url": "https://qz.com/timeline-nvidia-stock-spy-report-to-jensen-huang-reinstatement",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC26_qz_nvidia.html",
+   "sha256": "683821d8099c5ab149e6036aeec4a982450a579b85c3efde55c433b27087a641",
    "read_in_full": true
   }
  ],
@@ -1158,6 +1213,92 @@
     "code": "calc/F057.py"
    },
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F058",
+   "type": "fact",
+   "claim": "January 2025: Sam Altman wrote that OpenAI was losing money on ChatGPT Pro subscriptions because people used it much more than expected",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-01",
+   "quote": "insane thing: we are currently losing money on openai pro subscriptions! people use it much more than we expected.",
+   "source": "SRC22",
+   "locator": "post",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Say \"at the time\"; never \"on every customer\".",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F059",
+   "type": "fact",
+   "claim": "December 2024: ChatGPT Pro launched at $200 a month",
+   "value": 200,
+   "unit": "USD per month",
+   "as_of": "2024-12",
+   "quote": "ChatGPT Pro, a $200 monthly plan",
+   "source": "SRC23",
+   "locator": "intro",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F060",
+   "type": "fact",
+   "claim": "August 2025: asked whether investors as a whole are overexcited about AI, Altman answered yes; he also called AI the most important thing to happen in a very long time (The Verge, relayed by CNBC)",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-08",
+   "quote": "Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes.",
+   "source": "SRC24",
+   "locator": "body",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Always give both halves of his answer.",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F061",
+   "type": "estimate",
+   "claim": "Nvidia closed at $221.97 on 21 October 2026 and $119.22 on 15 December 2026: down 46%; it was back at $140.81 on 23 December",
+   "value": 46,
+   "unit": "percent",
+   "as_of": "2026-12-23",
+   "quote": null,
+   "source": "SRC25",
+   "locator": "daily closes",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Computed between these two dates, not from the record high.",
+   "calc": {
+    "formula": "(1 - 119.22 / 221.97) * 100",
+    "inputs": [
+     "F061"
+    ],
+    "code": "calc/F061.py"
+   },
+   "counter_check": null
+  },
+  {
+   "id": "F062",
+   "type": "fact",
+   "claim": "Autumn 2026: Nvidia shares fell in a chip sell-off linked to AI-bubble worries, but also to troubles inside the company; the Nasdaq 100 entered correction territory on 20 November",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11",
+   "quote": "The shares were falling in a broader chip-stock sell-off amid concerns about an AI bubble",
+   "source": "SRC26",
+   "locator": "timeline",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Never present the fall as caused by the bubble alone.",
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1231,6 +1372,13 @@
    "facts": [
     "F034"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Nvidia closes 46% below its 21 October close",
+   "facts": [
+    "F061"
+   ]
   }
  ],
  "central_question": {
@@ -1245,5 +1393,27 @@
    "F036"
   ],
   "confidence": "partial"
- }
+ },
+ "changes": [
+  {
+   "fact": "F058",
+   "why": "added 2026-12-23: Franco picked the AI-bubble thumbnail"
+  },
+  {
+   "fact": "F059",
+   "why": "added 2026-12-23: Franco picked the AI-bubble thumbnail"
+  },
+  {
+   "fact": "F060",
+   "why": "added 2026-12-23: Franco picked the AI-bubble thumbnail"
+  },
+  {
+   "fact": "F061",
+   "why": "added 2026-12-23: Franco picked the AI-bubble thumbnail"
+  },
+  {
+   "fact": "F062",
+   "why": "added 2026-12-23: Franco picked the AI-bubble thumbnail"
+  }
+ ]
 }
