@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "stage": "V2_pending",
+ "stage": "scenes_pending",
  "locks": {
   "facts": 3,
   "script": null,
@@ -8,7 +8,7 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: hook v2 OK, V2 synopsis (3 choices) + characters, then his scenes",
+ "waiting_for": "franco: his scenes (02_story/scenes_template_fr.md or chat); look at the 3 character sheets",
  "blocked": [],
  "open_notes": {
   "blocking": 0,

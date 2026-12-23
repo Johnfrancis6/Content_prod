@@ -10,7 +10,7 @@
 
 **Durée visée** : 13 à 14 min, 4 chapitres. Chaque chapitre finit sur une question ; le suivant y répond.
 
-## Accroche (≈ 40 s) · version 2, proposée le 23/12, à valider
+## Accroche (≈ 40 s) · version 2, validée par Franco le 23/12
 *Mécanique reprise de Crayon Capital (« The AI Bubble Explained Like You're 5 ») : paradoxe, contradiction, ampleur, menace, silence, carton noir. Les mots, l'image et les chiffres sont à nous.*
 
 | Temps | Voix (anglais) | Image | Rôle |
@@ -49,7 +49,8 @@
 ## Fin (40 s)
 La bulle tremble, l'aiguille s'arrête. **On ne prédit rien** : une bulle peut éclater et la technologie survivre. En décembre 2026, de grands investisseurs citent la bulle de l'IA comme leur plus grande peur… et achètent quand même plus d'actions [F063]. OpenAI n'est pas à sec, elle dépend de ceux qui soufflent. Retour à la boîte à dons de 2015, vide. *« Whose dime is it? »* Question au spectateur : **« Pop, or no pop? »** (un seul mot à écrire en commentaire).
 
-## À trancher à V2
-1. **Le procès de Musk** : une phrase à la fin de C (ma recommandation), ou une partie à lui.
-2. **Les cinq jours** : 1 min 40 (ma recommandation), ou plus court pour rester sur l'argent.
-3. **La toute fin** : l'aiguille s'arrête et on coupe (ma recommandation), ou la bulle éclate vraiment.
+## Décidé par Franco (V2, 23/12 : « Je valide tout »)
+1. **Le procès de Musk** : une phrase à la fin de C.
+2. **Les cinq jours** : 1 min 40.
+3. **La toute fin** : l'aiguille s'arrête et on coupe.
+4. **Personnages** : Altman, Sutskever, Musk, Sarah Friar avec leur visage ; Microsoft et Nvidia avec leur logo comme tête.

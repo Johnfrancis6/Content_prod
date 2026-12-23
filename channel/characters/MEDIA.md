@@ -98,3 +98,14 @@ Still `CompanySheet` (`company.tsx`). Logos: `LIC-LOGO-0001`.
 | `v10-badges/badges_demo.mp4` | 1754119 | `5f4d06e902e043db…` |
 
 Still `BadgeSheet`, composition `BadgeDemo` (11 s, no sound, stand-in set).
+
+## v11-openai (2026-12-23): Sam Altman, Ilya Sutskever, Sarah Friar for 006 (`wddrive:channel/characters/v11-openai/`)
+
+| File | Bytes | sha256 | Drive id |
+|---|---|---|---|
+| `v11-openai/CaricatureViews3.png` | 854819 | `60d6a724bc1c267f…` | `1P0M6pm_OsKDpcnfGbahCHsEt0g7jaoXC` |
+| `v11-openai/CastSheetS3-ilya-sutskever.png` | 743671 | `59ad7f1adb28f0af…` | `1vramwewKWUXlcc3EXMjckLlYHVZJNrYP` |
+| `v11-openai/CastSheetS3-sam-altman.png` | 757892 | `2856feab6293d287…` | `1eBK9ZhYzzHJ6p89eEelm6XMFK6VvEpUx` |
+| `v11-openai/CastSheetS3-sarah-friar.png` | 898091 | `c6a04840854dd15c…` | `19PR6np0oaT7HQIjMqRuFknr3PFQr0Rmt` |
+
+Look `sticker3`, 3840×2160. New hair parts: `tousled`, `receding`, `long` (front, side and back views). Traits set from public photos (viewed only, not kept). Descriptions approved by Franco at V2 of 006; sheets shown to him the same day. Regression: 16 existing sheets at 99 dB; `CastLineup` reference renewed because three people were added.

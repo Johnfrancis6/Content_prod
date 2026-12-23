@@ -69,6 +69,12 @@ export const CARI: Record<string, Cari> = {
   'tim-cook': {face: LONG_THIN, head: [1.02, 1.17], hair: [1, 1.08], nose: 'long', noseK: 1.05, ears: 1.2, creases: true, glasses: 0.96, cheeks: 0.15},
   // huge black glasses, bushy white brows over them, jowls, big ears
   'warren-buffett': {face: JOWLY, head: [1.14, 1.12], hair: [1.02, 1.14], glasses: 1.1, brow: 1.7, nose: 'round', noseK: 1.4, ears: 1.5, jowls: true, creases: true, mouth: 1.3, cheeks: 0.4},
+  // messy waves, very big round eyes, raised brows, slim face, long narrow nose
+  'sam-altman': {face: LONG_THIN, head: [1.1, 1.14], hair: [1.06, 1.2], nose: 'long', noseK: 1.1, ears: 1.25, brow: 1.4, eye: 1.05, mouth: 0.95, cheeks: 0.22},
+  // high bare forehead, heavy brows, strong nose, stubble
+  'ilya-sutskever': {face: SQUARE_JAW, head: [1.06, 1.22], hair: [1.0, 1.04], nose: 'wide', noseK: 1.2, ears: 1.4, brow: 1.7, eye: 0.9, creases: true, cheeks: 0.12},
+  // long brown hair, wide bright smile, strong brows
+  'sarah-friar': {face: HEART, head: [1.06, 1.12], hair: [1.05, 1.12], nose: 'long', noseK: 0.85, lashes: true, brow: 1.5, mouth: 1.3, ears: 0, cheeks: 0.35},
   'seabury-stanton': {face: LONG_THIN, head: [1.04, 1.22], hair: [1, 1.12], nose: 'long', noseK: 1.4, ears: 1.25, brow: 1.7, browsKind: {weight: 7, color: '#eeeeee'}, cheeks: 0.12},
 };
 
@@ -82,7 +88,7 @@ export const cariOf = (def: CharacterDef): Cari & typeof CARI_BASE => {
   }
   // era / outfit variants keep the proportions, but their own hair, skin and brows
   if (variant) c = {...c, hairStyle: undefined, browsKind: undefined, leather: undefined};
-  const hidden = ['bob'].includes(def.hair.style);
+  const hidden = ['bob', 'long'].includes(def.hair.style);
   const m = {...CARI_BASE, ...c, ears: c.ears ?? (hidden ? 0 : CARI_BASE.ears)};
   const two = ([a, b]: [number, number]): [number, number] => [dial(a), dial(b)];
   return {...m, head: two(m.head), hair: [dial(m.hair[0]), 1 + (m.hair[1] - 1) * 0.75], noseK: 0.68 * dial(m.noseK), ears: m.ears ? 0.72 * dial(m.ears) : 0, mouth: dial(m.mouth), cheeks: m.cheeks * 0.75};

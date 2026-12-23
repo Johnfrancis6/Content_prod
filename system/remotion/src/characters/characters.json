@@ -1,7 +1,7 @@
 {
  "version": "2.1",
  "style": "sticker v3 (Franco's pick, 2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands; coded in system/remotion/src/characters/",
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "look_note": "2.0 (D-114): from 005 characters are drawn with look sticker2 (big white eyes with pupils, crisp outline x0.85, hands x0.65); 003-004 use look sticker (1.2). 2.1 (D-116): from 006, look sticker3 (stronger caricature, caricature.tsx); 005 keeps sticker2 (2.0). The data below is shared by both looks.",
  "characters": [
   {
@@ -526,6 +526,74 @@
    "default_prop": "paper",
    "status": "franco_ok",
    "approved": "N0013 (004 V2, 2026-12-20)",
+   "voice": null
+  },
+  {
+   "id": "sam-altman",
+   "name": "Sam Altman",
+   "role": "real",
+   "real_person": true,
+   "description": "Sam Altman, caricature: slim face, very big round eyes, tousled dark brown wavy hair with a messy fringe, raised brows, long narrow nose, small chin; plain grey crew-neck sweater, jeans. Hopeful, slightly worried.",
+   "skin": "#f5cdb0",
+   "head": "long",
+   "hair": {
+    "style": "tousled",
+    "color": "#3d291c"
+   },
+   "outfit": {
+    "kind": "tee",
+    "color": "#8d949e"
+   },
+   "default_expr": "worried",
+   "status": "franco_ok",
+   "approved": "006 V2 ('Je valide tout', 2026-12-23), description; sheet shown for his look",
+   "voice": null
+  },
+  {
+   "id": "ilya-sutskever",
+   "name": "Ilya Sutskever",
+   "role": "real",
+   "real_person": true,
+   "description": "Ilya Sutskever, caricature: high bare forehead, very short dark hair on the sides, heavy dark brows, deep-set eyes, stubble; dark plain T-shirt. Grave.",
+   "skin": "#f1c5a5",
+   "head": "long",
+   "hair": {
+    "style": "receding",
+    "color": "#2b211c"
+   },
+   "beard": "stubble",
+   "brows": {
+    "weight": 7
+   },
+   "outfit": {
+    "kind": "tee",
+    "color": "#2c3440"
+   },
+   "default_expr": "skeptic",
+   "status": "franco_ok",
+   "approved": "006 V2 ('Je valide tout', 2026-12-23), description; sheet shown for his look",
+   "voice": null
+  },
+  {
+   "id": "sarah-friar",
+   "name": "Sarah Friar",
+   "role": "real",
+   "real_person": true,
+   "description": "Sarah Friar, caricature: light skin, long brown hair past the shoulders (from a public Goldman Sachs talk photo; the V2 text said blonde), bright smile, strong brows; bright blazer over a white top. Prop in scenes: a long receipt.",
+   "skin": "#f6d0b5",
+   "head": "round",
+   "hair": {
+    "style": "long",
+    "color": "#6b4128"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#e0457b",
+    "shirt": "#ffffff"
+   },
+   "default_expr": "happy",
+   "status": "franco_ok",
+   "approved": "006 V2 ('Je valide tout', 2026-12-23), description; sheet shown for his look",
    "voice": null
   }
  ],

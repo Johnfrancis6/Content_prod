@@ -2,7 +2,7 @@
 
 *Un cadre par partie du synopsis. Écris « Ce qui se passe » et « Tes ajouts » ici ou dans le chat, dans tes mots. Change, barre ou ajoute librement (vannes, gestes, sons). Les personnages miment. Le narrateur dit les phrases des hommes, la voix féminine celles des femmes (D-111). Les citations en anglais sont réelles ; les autres répliques sont proposées.*
 
-## A · Accroche (version 2 proposée, texte complet dans le synopsis)
+## A · Accroche (version 2 validée le 23/12, texte complet dans le synopsis)
 - **Où** : restaurant à volonté ; compteur d'argent ; bulle de chewing-gum géante et aiguille
 - **Qui** : Altman (d'abord de dos), clients
 - **Badge (D-119, proposé)** : il se retourne, zoom sur le badge, « Sam Altman. »
@@ -32,7 +32,7 @@
 
 ## D · Le profit avec un plafond
 - **Où** : coffre avec un couvercle marqué 100x
-- **Qui** : Altman, Nadella, l'investisseur
+- **Qui** : Altman, Microsoft (tête en logo), l'investisseur
 - **Ce qui se passe** : 
 - **Réplique clé** : « Tu peux gagner cent fois ta mise. Pas une de plus. »
 - **Faits** : F008 F009 F010
@@ -50,7 +50,7 @@
 
 ## F · Le test qui explose
 - **Où** : bouton « essai gratuit », foule qui déborde
-- **Qui** : Altman, figurants, Nadella
+- **Qui** : Altman, figurants, Microsoft (tête en logo)
 - **Ce qui se passe** : 
 - **Réplique clé** : « C'était juste un test. »
 - **Faits** : F011 F012 F013
@@ -84,7 +84,7 @@
 
 ## J · L'argent qui tourne
 - **Où** : manège où passe la même valise ; explication de la bulle avec le chewing-gum
-- **Qui** : Nadella, Jensen Huang, Altman
+- **Qui** : Microsoft et Nvidia (têtes en logo), Altman
 - **Ce qui se passe** : 
 - **Réplique clé** : « Le propriétaire est aussi le fournisseur. »
 - **Faits** : F026 F028 F047 F049 F050 F060

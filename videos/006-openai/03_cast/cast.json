@@ -45,8 +45,8 @@
   {
    "id": "CH01",
    "label": "Sam Altman",
-   "base_id": null,
-   "status": "described",
+   "base_id": "sam-altman",
+   "status": "franco_ok",
    "story": {
     "archetype": "the optimist who always needs more money",
     "temperament": "hopeful, persuasive, worried when the counter runs",
@@ -78,7 +78,7 @@
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
    },
-   "description": "Sam Altman, caricature: slim face, very big round light eyes, tousled short brown hair with messy fringe, raised brows, long narrow nose, small chin; plain grey crew-neck sweater, jeans. Default expression: hopeful, slightly worried. Prop: the donation box. Traits to confirm on public photos before drawing."
+   "description": "Sam Altman, caricature: slim face, very big round light eyes, tousled short brown hair with messy fringe, raised brows, long narrow nose, small chin; plain grey crew-neck sweater, jeans. Default expression: hopeful, slightly worried. Prop: the donation box."
   },
   {
    "id": "CH02",
@@ -109,8 +109,8 @@
   {
    "id": "CH03",
    "label": "Ilya Sutskever",
-   "base_id": null,
-   "status": "described",
+   "base_id": "ilya-sutskever",
+   "status": "franco_ok",
    "story": {
     "archetype": "the scientist torn by doubt",
     "temperament": "grave, sincere, conflicted",
@@ -131,17 +131,17 @@
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
    },
-   "description": "Ilya Sutskever, caricature: broad forehead, nearly bald with short dark hair on the sides, heavy dark brows, intense deep-set eyes, stubble; dark plain T-shirt. Default expression: grave. Traits to confirm on public photos before drawing."
+   "description": "Ilya Sutskever, caricature: broad forehead, nearly bald with short dark hair on the sides, heavy dark brows, intense deep-set eyes, stubble; dark plain T-shirt. Default expression: grave."
   },
   {
    "id": "CH04",
-   "label": "Satya Nadella",
-   "base_id": null,
-   "status": "described",
+   "label": "Microsoft",
+   "base_id": "company:microsoft",
+   "status": "franco_ok",
    "story": {
     "archetype": "the calm landlord who also sells the electricity",
     "temperament": "calm, smiling, always ahead",
-    "real_person": true,
+    "real_person": false,
     "tier": "key",
     "speech": "none"
    },
@@ -159,13 +159,13 @@
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
    },
-   "description": "Satya Nadella, caricature: slim oval head, shaved scalp, thin dark-rimmed rectangular glasses, short grey beard shadow, warm brown skin, calm smile; navy blazer over a grey tee. Prop: a big key ring. Traits to confirm on public photos before drawing."
+   "description": "Company as a character (D-118): body in a suit, Microsoft logo as head. Replaces Satya Nadella (Franco's OK 2026-12-23). Prop: a big key ring."
   },
   {
    "id": "CH05",
    "label": "Sarah Friar",
-   "base_id": null,
-   "status": "described",
+   "base_id": "sarah-friar",
+   "status": "franco_ok",
    "story": {
     "archetype": "the finance chief who counts every chip",
     "temperament": "precise, energetic",
@@ -185,17 +185,17 @@
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
    },
-   "description": "Sarah Friar, caricature: light skin, shoulder-length blonde hair, bright smile, strong brows; plain bright blazer. Prop: a long receipt. Traits to confirm on public photos before drawing."
+   "description": "Sarah Friar, caricature: light skin, long brown hair past the shoulders (public photo; V2 text said blonde), bright smile, strong brows; plain bright blazer. Prop: a long receipt."
   },
   {
    "id": "CH06",
-   "label": "Jensen Huang",
-   "base_id": "jensen-huang",
+   "label": "Nvidia",
+   "base_id": "company:nvidia",
    "status": "franco_ok",
    "story": {
     "archetype": "the chip seller who also invests",
     "temperament": "enthusiastic showman",
-    "real_person": true,
+    "real_person": false,
     "tier": "tertiary",
     "speech": "none"
    },
@@ -210,7 +210,8 @@
    "look": {
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
-   }
+   },
+   "description": "Company as a character (D-118): body in a suit, Nvidia logo as head. Replaces Jensen Huang (Franco's OK 2026-12-23)."
   },
   {
    "id": "CH07",
