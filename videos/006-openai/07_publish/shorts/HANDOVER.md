@@ -12,7 +12,7 @@
 3. Which goes out first. Recommendation: S1, after the long video (his order of 2026-12-23).
 
 ## Next step
-1. Voice in: measure line times, replace `start`/`end` in `S1.timing.json` (shots and gestures follow), re-render.
+1. Voice in: measure line times, replace `start`/`end` in `system/remotion/src/shorts/Short006S1.timing.json` (shots and gestures follow), re-render.
 2. Sets: today's are plain stand-ins drawn in code; generate the final ones (D-113), after the long video's image needs (shared Cloudflare quota).
 3. Sound: recorded effects only (D-98), licences appended.
 4. S2 next (Musk is in the character base; Altman is not drawn: S2, S3 and S6 use `company('openai')` or need his approved sheet from session B 1).

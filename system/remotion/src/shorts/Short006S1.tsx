@@ -13,7 +13,7 @@ import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {ExprName, Pose} from '../characters/types';
 import {CX, Captions, Co, FONT, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, near, vpush, vshake, withR} from './kit';
-import timing from '../../../../videos/006-openai/07_publish/shorts/S1.timing.json';
+import timing from './Short006S1.timing.json';
 
 const LINES = timing.lines as Line[];
 const at = (id: string) => LINES.find((l) => l.id === id)!.start;

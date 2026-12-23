@@ -2,7 +2,7 @@ import React from 'react';
 import {Composition} from 'remotion';
 import '../fonts';
 import {Short006S1} from './Short006S1';
-import s1 from '../../../../videos/006-openai/07_publish/shorts/S1.timing.json';
+import s1 from './Short006S1.timing.json';
 
 export const ShortsRoot: React.FC = () => (
   <>
