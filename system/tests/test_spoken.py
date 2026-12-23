@@ -8,6 +8,14 @@ import spoken  # noqa: E402
 
 
 class SpokenNumbers(unittest.TestCase):
+    def test_wer_ignores_notation_not_figures(self):
+        from final_voice import wer
+        self.assertEqual(wer("valued it at eight hundred and fifty-two billion.", "valued it at $852 billion."), 0)
+        self.assertEqual(wer("A hundred and twenty-three million a day.", "123 million a day."), 0)
+        self.assertEqual(wer("We spent two sixty.", "We spent $2.60."), 0)
+        self.assertGreater(wer("eight hundred and fifty-two billion", "$825 billion"), 0)
+        self.assertGreater(wer("forty-five billion", "$45 million"), 0)
+
     def test_day_before_month(self):
         self.assertEqual(spoken.numbers_in_words("30 November 2022."), "The thirtieth of November twenty twenty-two.")
         self.assertEqual(spoken.numbers_in_words("Friday, 17 November 2023."), "Friday, the seventeenth of November twenty twenty-three.")

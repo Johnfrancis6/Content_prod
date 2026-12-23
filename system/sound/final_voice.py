@@ -56,8 +56,15 @@ EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", 
          ("jenson", "jensen"), ("whos dime", "whose dime"), ("one dollars", "one dollar"), ("stock market", "stock market"),
          ("ninth", "nine"), ("twentieth", "twenty"), ("twenty nine th", "twenty nine"), ("twenty th", "twenty"),
          # 006: '30 November' is said 'the thirtieth of November', Whisper writes '30th of November' or 'November 30th'
-         ("thirtieth", "thirty"), ("seventeenth", "seventeen")]
+         ("thirtieth", "thirty"), ("seventeenth", "seventeen"),
+         ("chat gpt", "chatgpt"), ("chat g p t", "chatgpt"), ("open ai", "openai"), ("neighbor", "neighbour"), ("neighbors", "neighbours"),
+         ("maths", "math"), ("check", "cheque"), ("altmann", "altman"), ("alt man", "altman"), ("elia", "ilya"), ("fryer", "friar"),
+         ("nonprofit", "non profit"), ("soft bank", "softbank"),
+         ("tik tok", "tiktok"), ("its self", "itself"), ("one dollar and sixty cents", "dollar sixty"),
+         ("two dollars and sixty cents", "two sixty"), ("one dollar and forty seven cents", "one dollar forty seven")]
 
+
+NUMWORD = "one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[a-z]+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety"
 
 # homophones Whisper cannot tell apart, mapped on both sides (the word itself is checked by ear: N0061 'won')
 HOMOPHONES = {"whole": "hole", "won": "one", "four": "for"}
@@ -81,6 +88,10 @@ def canon(text):
         if w:
             out.append(w)
     s = " " + " ".join(out) + " "
+    # 006: 'a hundred and fifty-two' = '152', '$852 billion' = 'eight hundred and fifty-two billion' (notation only: the figure is still compared)
+    s = re.sub(rf" a (?=(hundred|thousand|million|billion|dollar forty) )", " one ", s)
+    s = re.sub(rf" (hundred|thousand) and (?=({NUMWORD}) )", r" \1 ", s)
+    s = re.sub(r" (million|billion|trillion) dollars(?= )", r" \1", s)
     for _ in range(2):  # twice: a name fixed first can complete a longer entry ('reva' → 'riva' → 'riva one twenty eight')
         for a, b in EQUIV:
             s = s.replace(f" {a} ", f" {b} ")

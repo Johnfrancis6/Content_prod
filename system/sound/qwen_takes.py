@@ -127,6 +127,8 @@ def main():
     ap.add_argument("--line-voices", help="JSON {line id: key}: this line is cloned from voice key (a --voice key, or NARRATOR:<tone>), "
                     "whatever its speaker and tone (006: male lines from calm, a woman's line from the clip of its tone)")
     ap.add_argument("--dtype", default="float32", choices=["float32", "bfloat16"], help="bfloat16 is faster on a CPU with AMX (006)")
+    ap.add_argument("--batch", type=int, default=1, help="lines generated together, sorted by length (4 CPU, bfloat16: 7.0x real time alone, "
+                    "3.0x by 8, measured 2026-12-23); the seed is then set per batch and takes.json lists the batch")
     ap.add_argument("--speakers", default="", help="A,B: only the lines of these speakers")
     ap.add_argument("--remake", default="", help="A,B,C: make these lines again even if their WAV exists (with --resume)")
     a = ap.parse_args()
@@ -203,21 +205,31 @@ def main():
 
     def all_takes():
         return sorted(keep_others + takes, key=lambda t: order.get(t["line"], 10 ** 6))
+    todo = []
     for l in lines:
         f = out / f"{l['id']}.wav"
         if a.resume and f.exists() and l["id"] in old and l["id"] not in remake:
             takes.append(old[l["id"]]); continue
         said = say_numbers(l["text"], lex) if a.spoken_numbers else speak(l["text"], lex, a.spoken_decimals)
+        todo.append((l, f, said))
+    if a.batch > 1:
+        todo.sort(key=lambda x: -len(x[2]))
+    for k in range(0, len(todo), a.batch):
+        group = todo[k:k + a.batch]
         torch.manual_seed(a.seed)
         t1 = time.time()
-        wavs, sr = tts.generate_voice_clone(text=said, language="English", voice_clone_prompt=prompt_for(l))
-        sf.write(f, wavs[0], sr)
-        takes.append({"line": l["id"], "speaker": l["speaker"], "ref": voices[vkey(l)][0].name, "text": l["text"], "said": said, "file": f.name,
-                      "audio_s": round(len(wavs[0]) / sr, 3), "compute_s": round(time.time() - t1, 1),
-                      **({"seed": a.seed} if a.seed != 1234 else {}), **({"spoken_decimals": True} if (said != speak(l["text"], lex) and not a.spoken_numbers) else {}),
-                      **({"remade": True} if l["id"] in remake else {})})
-        print(takes[-1], flush=True)
-        write_meta(all_takes())  # after every take: a stopped run resumes from here
+        prompts_g = [p for l, _, _ in group for p in prompt_for(l)]
+        wavs, sr = tts.generate_voice_clone(text=[said for _, _, said in group], language=["English"] * len(group), voice_clone_prompt=prompts_g)
+        spent, total = time.time() - t1, sum(len(w) for w in wavs)
+        for (l, f, said), w in zip(group, wavs):
+            sf.write(f, w, sr)
+            takes.append({"line": l["id"], "speaker": l["speaker"], "ref": voices[vkey(l)][0].name, "text": l["text"], "said": said, "file": f.name,
+                          "audio_s": round(len(w) / sr, 3), "compute_s": round(spent * len(w) / total, 1),
+                          **({"seed": a.seed} if a.seed != 1234 else {}), **({"spoken_decimals": True} if (said != speak(l["text"], lex) and not a.spoken_numbers) else {}),
+                          **({"batch": [g[0]["id"] for g in group]} if len(group) > 1 else {}),
+                          **({"remade": True} if l["id"] in remake else {})})
+            print(takes[-1], flush=True)
+        write_meta(all_takes())  # after every batch: a stopped run resumes from here
     write_meta(all_takes())
 
 
