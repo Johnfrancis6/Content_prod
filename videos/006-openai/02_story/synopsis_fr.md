@@ -10,8 +10,18 @@
 
 **Durée visée** : 13 à 14 min, 4 chapitres. Chaque chapitre finit sur une question ; le suivant y répond.
 
-## Accroche (40 s)
-**A** : Altman gonfle une énorme bulle rose. Une aiguille s'approche. Pendant ce temps, un compteur s'affole : environ 123 millions $ par jour [F034, F057]. *« Le plus étrange ? En 2015, cette entreprise était une association. »* On rembobine jusqu'à une petite boîte à dons [F001].
+## Accroche (≈ 40 s) · version 2, proposée le 23/12, à valider
+*Mécanique reprise de Crayon Capital (« The AI Bubble Explained Like You're 5 ») : paradoxe, contradiction, ampleur, menace, silence, carton noir. Les mots, l'image et les chiffres sont à nous.*
+
+| Temps | Voix (anglais) | Image | Rôle |
+|---|---|---|---|
+| 0:00 | « Imagine a restaurant. All you can eat, two hundred dollars a month. » | Un patron, vu de dos, ouvre son restaurant ; la foule entre | On entre dans une scène |
+| 0:05 | « Customers love it. They eat so much… you lose money. » | Les assiettes s'empilent, la caisse se vide | **Paradoxe** [F058, F059] |
+| 0:10 | « Now swap the food for ChatGPT. In early 2025, that was his problem. » *(pause)* « Sam Altman. » | Il se retourne ; zoom sur le badge (D-119) | Qui |
+| 0:17 | « Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars this year. A hundred and twenty-three million a day. » | Le compteur s'affole | **Ampleur** [F034, F057] |
+| 0:26 | « And this spring, investors valued it at eight hundred and fifty-two billion. » | Altman souffle, la bulle rose « AI » envahit l'écran | **Contradiction** [F030] |
+| 0:31 | « The strangest part? It started as a non-profit, living on donations. » | Dans la bulle, le reflet de la petite boîte à dons | Surprise [F001, F002] |
+| 0:36 | « So who's paying for all this? And what happens when they stop? » | L'aiguille touche presque la bulle. Silence, carton noir | **Menace** |
 
 ## Chapitre 1 · The Donation Box (3 min)
 - **B · La boîte à dons (50 s)** : 2015, une IA utile à tous. 1 milliard promis, 133 millions reçus en 2021 [F001, F002, F003].

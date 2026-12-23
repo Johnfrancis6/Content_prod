@@ -1,14 +1,14 @@
 {
  "video": "006-openai",
- "stage": "V1_pending",
+ "stage": "V2_pending",
  "locks": {
-  "facts": 1,
+  "facts": 3,
   "script": null,
   "audio": null,
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: V1 story, V2 synopsis v2 (3 choices) + 4 new characters, then his scenes",
+ "waiting_for": "franco: hook v2 OK, V2 synopsis (3 choices) + characters, then his scenes",
  "blocked": [],
  "open_notes": {
   "blocking": 0,

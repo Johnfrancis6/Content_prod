@@ -2,12 +2,13 @@
 
 *Un cadre par partie du synopsis. Écris « Ce qui se passe » et « Tes ajouts » ici ou dans le chat, dans tes mots. Change, barre ou ajoute librement (vannes, gestes, sons). Les personnages miment. Le narrateur dit les phrases des hommes, la voix féminine celles des femmes (D-111). Les citations en anglais sont réelles ; les autres répliques sont proposées.*
 
-## A · Accroche
-- **Où** : bulle de chewing-gum géante et aiguille ; compteur d'argent ; petite boîte à dons de 2015
-- **Qui** : Altman
+## A · Accroche (version 2 proposée, texte complet dans le synopsis)
+- **Où** : restaurant à volonté ; compteur d'argent ; bulle de chewing-gum géante et aiguille
+- **Qui** : Altman (d'abord de dos), clients
+- **Badge (D-119, proposé)** : il se retourne, zoom sur le badge, « Sam Altman. »
 - **Ce qui se passe** : 
-- **Réplique clé** : « Environ 123 millions de dollars. Par jour. »
-- **Faits** : F034 F057 F001
+- **Réplique clé** : « So who's paying for all this? And what happens when they stop? »
+- **Faits** : F001 F002 F030 F034 F057 F058 F059
 - **Tes ajouts** : 
 
 # Chapitre 1 · The Donation Box
@@ -16,7 +17,7 @@
 - **Où** : petit bureau, boîte à dons sur la table
 - **Qui** : Altman, Musk, figurants
 - **Ce qui se passe** : 
-- **Badge (D-119, proposé)** : zoom sur le badge de la veste : « Il s'agissait de Sam Altman. » Une seule fois par personne ; Musk ici ou en C, Sutskever en C, Sarah Friar en I.
+- **Badge (D-119, proposé)** : Musk ici ou en C, Sutskever en C, Sarah Friar en I ; une seule fois par personne (Altman : dans l'accroche).
 - **Réplique clé** : « Un milliard promis… 133 millions dans la boîte. »
 - **Faits** : F001 F002 F003
 - **Tes ajouts** : 
