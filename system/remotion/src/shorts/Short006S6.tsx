@@ -1,4 +1,4 @@
-// Short 1 of 006-openai, silent draft: "The company burning $45 billion started as a non-profit".
+// Short 6 (first S1) of 006-openai, silent draft: "The company burning $45 billion started as a non-profit".
 // One key object: the donation box = real cash (same image as the long video). The gum bubble = value (thumbnail F).
 // Sets are plain stand-ins drawn in code (generated sets come after Franco's OK on the style).
 import React from 'react';
@@ -13,7 +13,7 @@ import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {ExprName, Pose} from '../characters/types';
 import {CX, Captions, Co, FONT, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, near, vpush, vshake, withR} from './kit';
-import timing from './Short006S1.timing.json';
+import timing from './Short006S6.timing.json';
 
 const LINES = timing.lines as Line[];
 const at = (id: string) => LINES.find((l) => l.id === id)!.start;
@@ -309,7 +309,7 @@ const SHOTS: Sh[] = [
   {from: at('L12') - 0.2, C: SceneG, cam: () => HOME},
   {from: at('L13') - 0.15, C: SceneH, cam: (t) => vpush(HOME, t, at('L13'), at('L13') + 4, 0.05)},
 ];
-export const Short006S1: React.FC<{guide?: boolean}> = ({guide}) => {
+export const Short006S6: React.FC<{guide?: boolean}> = ({guide}) => {
   const t = useCurrentFrame() / timing.fps;
   let i = 0;
   while (i + 1 < SHOTS.length && t >= SHOTS[i + 1].from) i++;

@@ -1,10 +1,76 @@
-# 006-openai · Textes à enregistrer (ElevenLabs, Eleven v4)
+# 006-openai · Textes à enregistrer (ElevenLabs, Eleven v4) · version 2
 
-Voix : **narrateur anglais actuel** (celui de `channel/narrator/`), un fichier par Short. Colle le bloc entier : le ton est entre crochets. **Enregistre S1 en premier** ; les autres après validation de leur script.
+Voix : **narrateur anglais actuel**, un fichier par Short. Colle le bloc entier : le ton est entre crochets. **N'enregistre qu'un script validé.**
 
-Fichiers : `SHORT_006_S1.mp3` … `SHORT_006_S6.mp3`, à déposer dans le Drive `videos/006-openai/07_publish/shorts/voice/`. Débit : environ 160 mots par minute, sans musique.
+Fichiers : `SHORT_006_S1.mp3` … `SHORT_006_S6.mp3`, Drive `videos/006-openai/07_publish/shorts/voice/`. Environ 160 mots par minute, sans musique.
 
-## S1 · The donation box
+## S1 · The overtake
+
+```
+[hooking] Eleven people left OpenAI to build a rival. Today, that rival brings in more money than OpenAI.
+[curious] How do you get overtaken by your own ex-employees?
+[calm, storytelling] Around the end of twenty twenty, they walk out and start Anthropic, the company behind Claude.
+[amused] Then OpenAI launches ChatGPT. By one estimate, a hundred million users in two months. It looks like game over.
+[building up, then revealing] But by late October twenty twenty-six, Anthropic's sales were running at about eighty-one billion dollars a year. OpenAI's, a month later: about fifty, according to the Wall Street Journal.
+[serious] Careful: each company counts its own way. And OpenAI says its business sales doubled in one quarter.
+[questioning] So, ChatGPT or Claude? One word in the comments.
+[knowing] Next Short: the two-trillion-dollar day.
+```
+
+## S2 · The two price tags
+
+```
+[hooking] On December eighteenth, Anthropic closed above two trillion dollars. That same week, OpenAI was still looking for money.
+[curious] Same business. So why such different weeks?
+[calm, explaining] Anthropic joined the stock market in November. Anyone can buy a share, and everyone can read its accounts.
+[calm] OpenAI is still private. It wants up to twenty billion, at a price of one point two five trillion. In mid-December, the round still wasn't full.
+[building up, then revealing] But then comes the twist: Anthropic's stock drops thirteen percent in two days.
+[serious] And it isn't cheap to run either. Forecasts say it could burn sixty billion next year.
+[questioning] Which one would you trust with your last dime? Tell me in the comments.
+[knowing] Next Short: how OpenAI really makes money.
+```
+
+## S3 · The three cash registers
+
+```
+[hooking] Nine in ten ChatGPT users pay nothing. Yet OpenAI brings in about fifty billion dollars a year.
+[curious] So who pays? Three cash registers.
+[warm, explaining] One: subscriptions. More than a hundred million of them, from eight dollars a month in the US.
+[warm, explaining] Two: businesses. They pay for their teams, or plug OpenAI's models into their own apps. That's now half the revenue.
+[knowing] Three, the newest: ads. Now even free users bring in money.
+[building up, then revealing] The problem is the hole in the floor. In twenty twenty-five, according to leaked accounts, for every dollar in, two dollars sixty went out. The biggest bill: research.
+[smiling] Like this if you've never paid for ChatGPT.
+[knowing] Next Short: the ad that made Sam Altman hit back.
+```
+
+## S4 · The ad war
+
+```
+[hooking] Anthropic made a Super Bowl ad to mock OpenAI. Sam Altman called it clearly dishonest.
+[curious] What were they fighting about? Your free ChatGPT.
+[calm, storytelling] January twenty twenty-six. OpenAI says it will test ads, for free users and its eight-dollar plan.
+[amused] February. In Anthropic's ad, a chatbot gives advice, then suddenly starts selling. The message: ads are coming to AI, but not to Claude.
+[slightly lower, slower voice, quoting someone] We would obviously never run ads in the way Anthropic depicts them.
+[serious] OpenAI says its ads are labeled and don't change the answers. And Altman says Anthropic serves an expensive product to rich people.
+[building up, then revealing] By August, ChatGPT ads were running at one billion dollars a year.
+[warm] Send this to a friend who uses ChatGPT for free.
+[knowing] Next Short: who is really winning?
+```
+
+## S5 · The two scoreboards
+
+```
+[hooking] One study says Anthropic is beating OpenAI. Another says it's losing ground. Both are recent.
+[curious] So who's right?
+[calm, explaining] Scoreboard one, from Menlo Ventures. When big companies pay to build with AI models, fifty-five percent goes to Anthropic, thirty-one percent to OpenAI.
+[dry, ironic smile] One detail: Menlo is an investor in Anthropic.
+[calm, explaining] Scoreboard two, from Ramp, which sees what its business customers really pay. Its economist says Anthropic lost nine points in six months, and OpenAI took the biggest bite.
+[building up, then revealing] Both can be true: they don't measure the same thing. So before you believe a winner, ask who's holding the scoreboard.
+[questioning] Which AI do you use at work? Tell me in the comments.
+[knowing] Next Short: it all began with a donation box.
+```
+
+## S6 · The donation box
 
 ```
 [hooking, a little shocked] This company reportedly expects to burn forty-five billion dollars in twenty twenty-six. It started as a non-profit.
@@ -14,74 +80,6 @@ Fichiers : `SHORT_006_S1.mp3` … `SHORT_006_S6.mp3`, à déposer dans le Drive 
 [warm, explaining] So in twenty nineteen, it creates a company for investors. First-round returns are capped at a hundred times their money.
 [dry, ironic smile] And the donation box? By twenty twenty-one, it had received one hundred thirty-three million. Total.
 [building up, then revealing] In twenty twenty-six, the expected burn is about one hundred twenty-three million. A day. Those donations would last about one day.
-[questioning] Broken promise, or the only way? Tell me in the comments.
-[knowing] One of those backers had asked for control. Next Short.
-```
-
-## S2 · The steering wheel
-
-```
-[hooking] Elon Musk helped start OpenAI. Then he asked to control it.
-[curious] Why did he leave?
-[calm, storytelling] Twenty fifteen. Musk, Sam Altman and others pledge one billion dollars to a non-profit AI lab.
-[serious] September twenty seventeen. According to emails OpenAI published, Musk writes about a new structure:
-[slightly lower, slower voice, quoting someone] I would unequivocally have initial control of the company.
-[tense] He says that would change quickly. OpenAI says it refused: no one person should have that power.
-[calm] February twenty eighteen: Musk leaves the board. The public reason: a possible conflict with Tesla.
-[building up, then revealing] He sues. In May twenty twenty-six, the case is thrown out: too late. Nobody ruled on who was right, and his lawyer announced an appeal.
-[questioning] Musk or Altman? One name in the comments.
-[knowing] Next Short: the day Altman got fired.
-```
-
-## S3 · The empty chair
-
-```
-[hooking] He was fired on Friday. By Tuesday, he had a deal to come back.
-[curious] How does a boss beat his own board in four days?
-[serious] November twenty twenty-three. OpenAI's board removes Sam Altman, effective immediately. It says he was not consistently candid. No details.
-[amused] By Sunday, the company is on its third CEO in three days.
-[tense, faster] The staff hits back. More than seven hundred of about seven hundred seventy employees sign a letter: the board goes, or we go.
-[dry] One board member who helped remove him deeply regrets it.
-[building up, then revealing] Tuesday: a deal. Altman returns, with a new board.
-[warm] Send this to someone who thinks boards are always in charge.
-[knowing] Next Short: everybody uses his product. Almost nobody pays.
-```
-
-## S4 · The free restaurant
-
-```
-[hooking] One point two billion people use it every week. Nine in ten pay nothing.
-[curious] So what does ChatGPT really cost?
-[warm, explaining] Picture a restaurant where nine tables out of ten eat for free.
-[amused] Even the two-hundred-dollar menu had a problem. In January twenty twenty-five, Sam Altman wrote that it was losing money. People were eating too much.
-[calm, explaining] But the biggest bill isn't the food. It's rebuilding the kitchen.
-[building up, then revealing] According to leaked accounts, for each dollar earned in twenty twenty-five, OpenAI spent fifty-seven cents serving, and one dollar forty-seven on research. In total: two dollars sixty.
-[smiling] Like this if you've never paid for ChatGPT.
-[knowing] And who sells the chips for that kitchen? Nvidia. Its story is on the channel.
-```
-
-## S5 · The money carousel
-
-```
-[hooking] Microsoft owns about a quarter of OpenAI. And OpenAI pays Microsoft billions.
-[curious] Watch how one suitcase of money can go in a circle.
-[calm, storytelling] Twenty nineteen. Microsoft invests one billion dollars. OpenAI's services move to Microsoft's cloud.
-[warm, explaining] So Microsoft becomes two things at once: an investor, and a supplier.
-[building up, then revealing] In twenty twenty-five, according to leaked accounts, OpenAI's bill with Microsoft hit seventeen billion dollars. Its entire revenue? Thirteen.
-[serious] One analyst told NBC that deals like these, between AI companies, can artificially prop up their value. That's one fear behind the words: AI bubble.
-[questioning] Genius deal, or a trap? Tell me in the comments.
-[knowing] Next Short: the price OpenAI is asking now.
-```
-
-## S6 · The needle
-
-```
-[hooking] OpenAI wants to be worth one point two five trillion dollars. In mid-December, the round still wasn't full.
-[curious] Here's what inflates that bubble, and what brings the needle closer.
-[tense] The needle: in late November, sales were reportedly running close to a fifth below forecast. And its rival Anthropic was ahead.
-[bright] The breath: one point two billion people every week. And a stock market listing, most likely in twenty twenty-seven, says its president.
-[building up, then revealing] Even Sam Altman said, in twenty twenty-five, that investors were overexcited about AI. And that AI was the most important thing in a very long time.
-[calm] Both can be true.
-[warm] Subscribe, and we'll find out together.
-[knowing] And that rival? Started by people who left OpenAI. Its story is on the channel.
+[questioning] Broken promise, or the only way?
+[warm] Subscribe, then decide: the full story is on the channel.
 ```
