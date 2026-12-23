@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 5,
+ "version": 6,
  "locked": false,
  "sections": [
   {
@@ -150,7 +150,7 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars this year.",
+       "text": "Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars in 2026.",
        "facts": [
         "F034"
        ],
@@ -208,12 +208,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "And this spring, investors valued it at eight hundred and fifty-two billion.",
+       "text": "And in spring 2026, investors valued it at eight hundred and fifty-two billion.",
        "facts": [
         "F030"
        ],
        "keywords": [],
-       "words": 12
+       "words": 13
       },
       {
        "id": "L01.04.02",
@@ -3098,9 +3098,9 @@
   }
  ],
  "stats": {
-  "words": 2024,
+  "words": 2025,
   "dialogue_share": 0.008,
-  "est_duration_s": 813.5,
+  "est_duration_s": 813.875,
   "wpm_used": 160
  }
 }

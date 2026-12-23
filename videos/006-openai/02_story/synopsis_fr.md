@@ -18,8 +18,8 @@
 | 0:00 | « Imagine a restaurant. All you can eat, two hundred dollars a month. » | Un patron, vu de dos, ouvre son restaurant ; la foule entre | On entre dans une scène |
 | 0:05 | « Customers love it. They eat so much… you lose money. » | Les assiettes s'empilent, la caisse se vide | **Paradoxe** [F058, F059] |
 | 0:10 | « Now swap the food for ChatGPT. In early 2025, that was his problem. » *(pause)* « Sam Altman. » | Il se retourne ; zoom sur le badge (D-119) | Qui |
-| 0:17 | « Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars this year. A hundred and twenty-three million a day. » | Le compteur s'affole | **Ampleur** [F034, F057] |
-| 0:26 | « And this spring, investors valued it at eight hundred and fifty-two billion. » | Altman souffle, la bulle rose « AI » envahit l'écran | **Contradiction** [F030] |
+| 0:17 | « Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars in 2026. A hundred and twenty-three million a day. » | Le compteur s'affole | **Ampleur** [F034, F057] |
+| 0:26 | « And in spring 2026, investors valued it at eight hundred and fifty-two billion. » | Altman souffle, la bulle rose « AI » envahit l'écran | **Contradiction** [F030] |
 | 0:31 | « The strangest part? It started as a non-profit, living on donations. » | Dans la bulle, le reflet de la petite boîte à dons | Surprise [F001, F002] |
 | 0:36 | « So who's paying for all this? And what happens when they stop? » | L'aiguille touche presque la bulle. Silence, carton noir | **Menace** |
 

@@ -740,5 +740,19 @@
   "evidence": "02_story/factcheck_C1.md, second pass, 2026-12-23",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0054",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "hook",
+  "severity": "minor",
+  "problem": "Hook approved at V2; dates changed so that they stay true in 2027: « Mets les dates 2026 ».",
+  "status": "closed",
+  "resolution": "\"in 2026\" and \"in spring 2026\" in the hook.",
+  "evidence": "chat, 2026-12-23; hook_sha256=883bb50c318f050a94928a88ce6fe0138c9e225eba4327ecc9683f19a8699dba",
+  "reason": null,
+  "closed_by": "A2"
  }
 ]

@@ -43,7 +43,7 @@ NARRATOR (reveal): Sam Altman.
 > show: the counter runs wild, Altman tries to hold the drawer shut; small label "forecast for 2026, The Information" [F034]
 > sound: ticking that speeds up
 
-NARRATOR (tension): Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars this year [F034].
+NARRATOR (tension): Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars in 2026 [F034].
 NARRATOR (reveal): A hundred and twenty-three million a day [F057].
 
 ### B01.04 · The bubble
@@ -58,7 +58,7 @@ NARRATOR (reveal): A hundred and twenty-three million a day [F057].
 > show: a needle comes in from the edge and almost touches the bubble; cut to black
 > sound: rubber stretching, then everything stops
 
-NARRATOR (irony): And this spring, investors valued it at eight hundred and fifty-two billion [F030].
+NARRATOR (irony): And in spring 2026, investors valued it at eight hundred and fifty-two billion [F030].
 NARRATOR (reveal): The strangest part? It started as a non-profit, living on donations [F001] [F002].
 NARRATOR (question, relaunch): So who's paying for all this? And what happens when they stop?
 

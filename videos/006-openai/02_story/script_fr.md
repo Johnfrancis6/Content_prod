@@ -16,12 +16,12 @@
 
 **À l'image :** le tiroir-caisse devient un compteur qui s'affole.
 
-- Aujourd'hui, le problème est plus gros. Selon la presse, son entreprise va brûler quarante-cinq milliards de dollars cette année.
+- Aujourd'hui, le problème est plus gros. Selon la presse, son entreprise va brûler quarante-cinq milliards de dollars en 2026.
 - Cent vingt-trois millions par jour.
 
 **À l'image :** il souffle dans son chewing-gum, la bulle « AI » envahit l'écran. Dans le reflet, une petite boîte à dons. L'aiguille s'approche. Noir.
 
-- Et ce printemps, des investisseurs l'ont évaluée à huit cent cinquante-deux milliards.
+- Et au printemps 2026, des investisseurs l'ont évaluée à huit cent cinquante-deux milliards.
 - Le plus étrange ? Au départ, c'était une association sans but lucratif, qui vivait de dons.
 - Alors, qui paie tout ça ? Et que se passe-t-il quand ils arrêtent ?
 

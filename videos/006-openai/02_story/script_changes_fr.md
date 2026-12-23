@@ -3,7 +3,7 @@
 *Bloc C, session 1, 23/12/2026. Script anglais : `script.md` v3. Version française : `script_fr.md`. Environ 13 min 30, 140 répliques. Contrôles : `factcheck_C1.md`, `braintrust_C1.md` ; décisions dans `notes.json` (N0019 et suivantes).*
 
 ## Gardé
-- L'accroche, mot pour mot. Les 14 scènes, dans l'ordre. Les 4 dialogues inventés, les 3 piques du narrateur, le calcul qui grimpe. Tous les gags de tes scènes.
+- L'accroche, mot pour mot, sauf deux dates (« en 2026 », « au printemps 2026 »), avec ton accord du 23/12. Les 14 scènes, dans l'ordre. Les 4 dialogues inventés, les 3 piques du narrateur, le calcul qui grimpe. Tous les gags de tes scènes.
 
 ## Changé, avec la raison
 | Scène | Changement | Pourquoi |
