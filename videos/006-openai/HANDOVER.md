@@ -9,6 +9,9 @@
 - Packaging: title kept from W52; 3 generated thumbnails (`07_publish/packaging_fr.md`, `media.json`), A recommended.
 - Block B prepared ahead: `02_story/synopsis_fr.md` (14 parts, 15–17 min), `02_story/scenes_template_fr.md`, `03_cast/cast.json` (new characters described only: Altman, Sutskever, Nadella, Friar).
 
+## Reference analysed (asked by Franco 2026-12-23)
+`research_notes/concurrence/crayon_ai_bubble_2026-12-23_fr.md`: what to take for 006 and 3 proposals (12–14 min, 4 chapters, Altman's Jan 2025 tweet to verify). Nothing applied to the synopsis yet.
+
 ## Waiting for Franco
 1. P: thumbnail A, B or C.
 2. V1 + V2: story and synopsis; the 2 choices at the end of the synopsis; OK on the 4 new characters.
