@@ -11,6 +11,7 @@ import {CharacterLook} from './look';
 import {anon, reachTo, toLocal} from './plain';
 import {resolvePose} from './library';
 import {PROPS} from './parts';
+import {badgeCam} from './badge';
 import {BRANDS, BrandId, company} from './company';
 import {INK} from './style';
 import {ExprName, Pose} from './types';
@@ -166,4 +167,31 @@ export const PlainDemo: React.FC = () => {
       </CharacterLook.Provider>
     </AbsoluteFill>
   );
+};
+
+/** D-119: who is it? Medium shot → zoom on the name badge (hold) → back to the face. */
+export const BADGE_DEMO_FRAMES = 330;
+const Who: React.FC<{t: number; id: string; seed: number; pose: 'wave' | 'present'}> = ({t, id, seed, pose}) => {
+  const def = byId(id), x = 960, y = 1000, s = 1.25, wide: Cam = {x: 960, y: 640, zoom: 1.25}, b = badgeCam(def, x, y, s);
+  const cam = t < 2.9 ? move(push(wide, t, 0, 1.4, 0.05), b, t, 1.35, 1.95) : move(b, {x: 960, y: 470, zoom: 1.9}, t, 3.3, 3.85);
+  const pf = perform(t, [{t: 0.15, pose, hold: 0.25}, {t: 3.75, pose: 'hips', hold: 1.5}]), still = t > 1.5 && t < 3.6 ? 0 : 1;
+  return (
+    <Camera cam={cam}>
+      <Layer>
+        <rect x={-900} y={-600} width={3800} height={1360} fill={seed === 1 ? '#6f8076' : '#7a6f8a'} /><rect x={-900} y={760} width={3800} height={900} fill="#a98a62" /><path d="M-900 760 H2900" stroke={INK} strokeWidth={8} />
+        {[0, 1, 2, 3].map((i) => <Character key={i} def={anon(30 + seed * 7 + i, {dim: true})} x={[330, 560, 1370, 1600][i]} y={850} scale={0.85} turn={i < 2 ? 0.6 : -0.6} expr="happy" bodyDy={breath(t, i)} blink={blink(t, i + 2)} />)}
+        <Character def={def} x={x} y={y} scale={s} pose={still ? pf.pose : 'idle'} bodyDy={still * breath(t, seed)} expr={t > 3.5 ? 'smug' : 'neutral'} blink={blink(t, seed)} prop={null} badgeGleam={(t - 2.1) / 0.5} />
+      </Layer>
+    </Camera>
+  );
+};
+export const BadgeDemo: React.FC = () => {
+  const t = useCurrentFrame() / 30;
+  return <AbsoluteFill><CharacterLook.Provider value="sticker3">{t < 5.5 ? <Who t={t} id="elon-musk" seed={1} pose="wave" /> : <Who t={t - 5.5} id="jensen-huang" seed={2} pose="present" />}</CharacterLook.Provider></AbsoluteFill>;
+};
+export const BadgeSheet: React.FC = () => {
+  const ids = ['elon-musk', 'jensen-huang', 'colette-kress', 'donald-trump', 'tim-cook', 'warren-buffett', 'chris-malachowsky', 'seabury-stanton'];
+  return <AbsoluteFill style={{background: '#efe6d2'}}><svg viewBox="0 0 1920 1080" width={1920} height={1080}><CharacterLook.Provider value="sticker3">
+    {ids.map((id, i) => <Character key={id} def={byId(id)} x={250 + (i % 4) * 475} y={515 + Math.floor(i / 4) * 535} scale={0.74} prop={null} flip={i === 7} />)}
+  </CharacterLook.Provider></svg></AbsoluteFill>;
 };

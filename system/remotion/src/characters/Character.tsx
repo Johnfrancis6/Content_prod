@@ -10,6 +10,7 @@ import {Fx, Symbols} from './symbols';
 import {CharacterLook, hashSeed, InkFilter, inkDef, inkFilterId, isRetouch, Look, RETOUCH} from './look';
 import {INK_LOOK} from './palette';
 import {PlainBack, PlainHead, PlainProfile} from './plain';
+import {NameBadge} from './badge';
 import {LogoHead} from './company';
 import {BodyExtras, CariHead, about, armReach, cariDef, cariOf} from './caricature';
 
@@ -46,6 +47,8 @@ export type CharacterProps = {
   propL?: PropName | null; // a second prop in the left hand (two-hand actions)
   fx?: Fx[]; // comic symbols over the head (symbols.tsx)
   drawStyle?: Look; // D-112: 'sticker' (v1, default) or 'ink' (v2, from 005); else the CharacterLook context
+  badge?: boolean; // name badge on the jacket (D-119): on by default for real people in look sticker3
+  badgeGleam?: number; // 0…1 light sweep on the badge during a zoom
   boil?: number; // ink look only: extra noise seed step (boilSeed()); 0 = still line
 };
 
@@ -104,6 +107,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
         <g transform={view === 'profile' ? 'translate(200 0) scale(0.72 1) translate(-200 0)' : undefined}>
           <Outfit o={def.outfit} accent={def.accent} view={view} belly={def.build?.belly ?? 0} />
           {cari && view === 'front' && <BodyExtras c={cari} def={def} />}
+          {view === 'front' && !pose.crossed && (p.badge ?? !!(cari && def.real_person)) && <NameBadge def={def} flip={flip} gleam={p.badgeGleam} />}
         </g>
         {mid('L') && arm('L')}{mid('R') && arm('R')}
         {crossed && <CrossedArms color={def.outfit.color} />}

@@ -15,6 +15,7 @@ import {Fx} from '../characters/symbols';
 import {El, Element, FinalDefs, FinalLook, Station, StationBack, StationFront} from './kit';
 
 export type Actor = {
+  badge?: boolean; // D-119
   char: string; var?: string; seed?: number; dim?: boolean; // char 'anon' (D-117, from 006) or 'extra' (003–005)
   x: number; y: number; s?: number; view?: View; flip?: boolean;
   expr?: [number, ExprName][]; beats?: {t: number; pose: PoseName; hold?: number}[]; rest?: PoseName;
@@ -60,7 +61,7 @@ const ActorView: React.FC<{a: Actor; t: number; i: number}> = ({a, t, i}) => {
   const dir = a.flip ? -1 : 1;
   const x = a.x + (w ? dir * w.adv * s : 0);
   const body = (
-    <Character def={def} x={x} y={a.y} scale={s} flip={a.flip} view={view} turn={a.turn ?? 0} look={a.look ?? 0}
+    <Character def={def} badge={a.badge} x={x} y={a.y} scale={s} flip={a.flip} view={view} turn={a.turn ?? 0} look={a.look ?? 0}
       pose={walking ? {...w!.arms, lean: w!.lean} : pf.pose} tilt={(w?.tilt ?? 0) + pf.tilt} headDy={(w?.headDy ?? 0) + pf.headDy}
       bodyDy={w ? w.bodyDy + (walking ? 0 : breath(t, i)) : breath(t, i)} feet={w?.feet} narrow={w?.narrow}
       expr={stepAt(t, a.expr, (def.default_expr ?? 'neutral') as ExprName)} talk={mouth} lip={lip} blink={blink(t, i + 2)} prop={a.prop}

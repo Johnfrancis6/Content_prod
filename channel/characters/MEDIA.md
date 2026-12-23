@@ -89,3 +89,12 @@ Look `sticker3` (`caricature.tsx`), asked by Franco 2026-12-22 (more caricature,
 | `v9-companies/entreprises_planche.png` | 256001 | `e7bac3012de3729e…` |
 
 Still `CompanySheet` (`company.tsx`). Logos: `LIC-LOGO-0001`.
+
+## v10-badges (2026-12-23): name badges (D-119, `wddrive:channel/characters/v10-badges/`)
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `v10-badges/badges_planche.png` | 338527 | `0182b2cc1d004fb5…` |
+| `v10-badges/badges_demo.mp4` | 1754119 | `5f4d06e902e043db…` |
+
+Still `BadgeSheet`, composition `BadgeDemo` (11 s, no sound, stand-in set).

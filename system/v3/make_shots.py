@@ -11,7 +11,7 @@
              "walk": ["B", 6], "views": [["@2", "back"]], "at": "@3", "until": "@5>"}],
    "ov":   [{"t": "hourglass", "at": "@2", "until": "B>", "x": 1780, "y": 140, "dur": 120}],   (screen px, above the camera)
    "el":   [{"st": "feed", "t": "post", "at": "@1", "until": "@2>", "x": 960, "y": 300, "text": "...", "mv": [["@1", 0, 0], ["@2", 0, -400]]}],
-   "shots": [{"at": "B", "st": "feed", "on": [960, 540] | "j", "size": "wide|medium|close|insert", "zoom": 1.2,
+   "shots": [{"at": "B", "st": "feed", "on": [960, 540] | "j", "size": "wide|medium|close|insert|badge", "zoom": 1.2,
               "push": 0.05, "pan": {"on": [x, y], "zoom": 1.4}, "shake": "@2", "trans": "whip", "note": "why, 3 words"}]}
 Cold open: 05_production/direction/meta.json {"voice_offset_s": 3.0} starts the voice that late (all line times shift);
 "clips": [{"file": "anchors/A1.wav", "at": 0.2, "who": "a1"}] = extra voice clips at absolute times, spoken by the
@@ -154,6 +154,9 @@ def main():
                         w = a["walk"]
                         done = min(w["steps"], max(0.0, tm(s["at"], bid) - w["t0"]) * 1.9)
                         ax += (-1 if a.get("flip") else 1) * done * 80 * sc
+                    if sz == "badge":  # D-119: name badge on the jacket (badge.tsx, figure ≈ 1.14 in look sticker3)
+                        k = sc * 1.14
+                        return {"x": ax + (-1 if a.get("flip") else 1) * 29 * k, "y": a["y"] - 178 * k, "zoom": zoom or 960 / (58 * k)}
                     return {"x": ax + spec.get("dx", 0), "y": cy + spec.get("dy", 0), "zoom": zoom or SIZE[sz]}
                 return {"x": on[0] + ox(st), "y": on[1] + oy(st), "zoom": zoom or SIZE.get(size or "wide", 1.0)}
 

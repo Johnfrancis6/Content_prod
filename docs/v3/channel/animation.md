@@ -17,6 +17,9 @@ Code: `system/remotion/src/camera/camera.tsx` (camera) and `system/remotion/src/
 | **close** | ×2.6 | reaction, punchline, emotion, a key line |
 | **insert** | ×3–3.4 | an object, a figure, a document: what the video states as fact |
 | **two-shot** | `twoShot()` | both speakers, an exchange, a confrontation |
+| **badge** | plate = half the width | who is it: first important appearance of a real person (D-119) |
+
+**Badge reveal** (D-119): person acts without being named → fast zoom on the badge (0.6 s) → hold 1–1.4 s, still, front view, light sweep (`badgeGleam`), the narrator says the name ("It was Sam Altman.") → back to the face with a reaction. Once per person and per video.
 `dx` gives room on the side the character looks toward (≈ 60–160 px).
 
 ## Moves

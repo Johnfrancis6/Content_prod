@@ -6,7 +6,7 @@ import {WalkTest, WALK_TEST_FRAMES} from './WalkTest';
 import {LipTest, LIP_TEST_FRAMES} from './LipTest';
 import {CAST} from './cast';
 import {PointsSheet} from './PointsSheet';
-import {CompanySheet, PlainDemo, PlainSheet, PLAIN_DEMO_FRAMES} from './PlainDemo';
+import {BADGE_DEMO_FRAMES, BadgeDemo, BadgeSheet, CompanySheet, PlainDemo, PlainSheet, PLAIN_DEMO_FRAMES} from './PlainDemo';
 import {InkDemo, INK_DEMO_FRAMES} from './InkDemo';
 import {SceneTest, SCENE_TEST_FRAMES} from '../camera/SceneTest';
 import {Thumb004T1} from '../publish/ThumbV3';
@@ -38,6 +38,8 @@ export const CharactersRoot: React.FC = () => (
       <Still key={`s3-${c.id}`} id={`CastSheetS3-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id, look: 'sticker3'}} width={1920} height={1080} />
     ))}
     {/* D-117: anonymous people in black and white, contact with objects */}
+    <Still id="BadgeSheet" component={BadgeSheet} width={1920} height={1080} />
+    <Composition id="BadgeDemo" component={BadgeDemo} durationInFrames={BADGE_DEMO_FRAMES} fps={30} width={1920} height={1080} />
     <Still id="CompanySheet" component={CompanySheet} width={1920} height={1080} />
     <Still id="PlainSheet" component={PlainSheet} width={1920} height={1080} />
     <Composition id="PlainDemo" component={PlainDemo} durationInFrames={PLAIN_DEMO_FRAMES} fps={30} width={1920} height={1080} />
