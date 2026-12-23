@@ -15,6 +15,9 @@
 ## Anonymous people and interactions (D-117, 2026-12-23)
 Unnamed people = `anon(seed)` in black and white; follow `docs/v3/channel/animation.md` § Interactions and objects. Demo of part B's donation box: `PlainDemo` (simple stand-in set, no sound; `founder` stands in for Altman), Drive `channel/characters/v8-anonymous/`.
 
+## Thumbnails, round 2 (2026-12-23)
+Franco wants the AI bubble on the thumbnails: 3 Gemini prompts given (D, E, F), see `07_publish/thumbnails/README.md`. A, B, C set aside. If chosen, the bubble must be in the hook and part J.
+
 ## Waiting for Franco
 1. P: thumbnail A, B or C.
 2. V1 + V2: story and synopsis; the 2 choices at the end of the synopsis; OK on the 4 new characters.
