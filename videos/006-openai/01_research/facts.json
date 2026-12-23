@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -286,6 +286,61 @@
    "accessed": "2026-12-23",
    "file": "sources/SRC26_qz_nvidia.html",
    "sha256": "683821d8099c5ab149e6036aeec4a982450a579b85c3efde55c433b27087a641",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC27",
+   "kind": "press",
+   "title": "US stocks fall further as fears over AI intensify (25 Nov 2026, Michael Race)",
+   "publisher": "BBC, on Yahoo Finance Canada",
+   "url": "https://ca.finance.yahoo.com/news/us-stocks-fall-further-fears-150628988.html",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC27_bbc_yahoo_ai_selloff.html",
+   "sha256": "296b0c5350ab248a2c90dcae0835e96acfbed70892509994fbc7c87b9e10f3b4",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC28",
+   "kind": "press",
+   "title": "As 2027 nears, fears of an AI bubble burst have waned but not gone (14 Dec 2026)",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC28_aljazeera_ai_bubble.html",
+   "sha256": "75c723f369f0c56a2eb9cd1cae30ac037aa5ecb71f2d9dab76be43740d8c247c",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC29",
+   "kind": "other",
+   "title": "Nvidia stock falls 50% from October record in 49 trading days (16 Dec 2026)",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nvidia-stock-halves-from-october-record/",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC29_stockanalysis_half.html",
+   "sha256": "4d3ebd67032397d51bfc814c4f3f8aecfccb4fe4260294997d5390fdd791ecdf",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC30",
+   "kind": "press",
+   "title": "OpenAI Struggles to Close $20B Funding Round (2 Dec 2026)",
+   "publisher": "TechTimes",
+   "url": "https://www.techtimes.com/articles/332006/20261202/openai-struggles-close-20b-funding-round-investors-balk-125t-price-beside-anthropic-stock.htm",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC30_techtimes_round.html",
+   "sha256": "37904e6411aafdd79c85f23b4663992cad3a46312bd3a2fd5c6e319a34074212",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC31",
+   "kind": "press",
+   "title": "Fund managers fear an AI bubble but buy more stocks anyway, BofA survey shows (Dec 2026)",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/stocks/fund-managers-fear-an-ai-bubble-but-buy-more-stocks-anyway-bofa-survey-shows/",
+   "accessed": "2026-12-23",
+   "file": "sources/SRC31_investinglive_bofa.html",
+   "sha256": "763300ff070af87a5264ad658e9e91530b42499a11f051890cbfdf9b60aae106",
    "read_in_full": true
   }
  ],
@@ -836,7 +891,7 @@
    "locator": "body",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Say \"reportedly\": OpenAI has not confirmed it. Cash burn, not losses.",
    "calc": null,
    "counter_check": "confirmed"
   },
@@ -891,7 +946,7 @@
   {
    "id": "F038",
    "type": "fact",
-   "claim": "Latest round: up to $20 billion sought at a $1.25 trillion valuation; $11 billion closed in early November, one investor said; still unfilled on 16 December 2026",
+   "claim": "Latest round: up to $20 billion sought at a $1.25 trillion valuation; a first $11 billion closed in early November, one investor said (CNBC later reported $15 billion raised, SRC30); still unfilled on 16 December 2026, according to Fortune",
    "value": 1250000000000.0,
    "unit": "USD",
    "as_of": "2026-12-16",
@@ -900,9 +955,9 @@
    "locator": "opening",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Say \"still not full in mid-December\". Never give $11 billion as the total raised.",
    "calc": null,
-   "counter_check": "confirmed"
+   "counter_check": "corrected"
   },
   {
    "id": "F039",
@@ -1108,7 +1163,7 @@
    "locator": "summary",
    "status": "verified",
    "risk": "sensitive",
-   "wording": null,
+   "wording": "Always \"including stock-based pay\"; never mix with the WSJ's adjusted $10.9 billion, which excludes it.",
    "calc": null,
    "counter_check": "confirmed"
   },
@@ -1228,7 +1283,7 @@
    "risk": "sensitive",
    "wording": "Say \"at the time\"; never \"on every customer\".",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F059",
@@ -1244,12 +1299,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F060",
    "type": "fact",
-   "claim": "August 2025: asked whether investors as a whole are overexcited about AI, Altman answered yes; he also called AI the most important thing to happen in a very long time (The Verge, relayed by CNBC)",
+   "claim": "August 2025: Altman said that, in his opinion, investors as a whole were overexcited about AI, and that AI was also the most important thing to happen in a very long time (The Verge, relayed by CNBC)",
    "value": null,
    "unit": null,
    "as_of": "2025-08",
@@ -1260,45 +1315,61 @@
    "risk": "sensitive",
    "wording": "Always give both halves of his answer.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F061",
    "type": "estimate",
-   "claim": "Nvidia closed at $221.97 on 21 October 2026 and $119.22 on 15 December 2026: down 46%; it was back at $140.81 on 23 December",
-   "value": 46,
+   "claim": "Nvidia closed at a record $239.24 on 6 October 2026 and at $119.22 on 15 December 2026: down 50%; it was back at $140.81 on 23 December (SRC25)",
+   "value": 50,
    "unit": "percent",
    "as_of": "2026-12-23",
-   "quote": null,
-   "source": "SRC25",
-   "locator": "daily closes",
+   "quote": "50.2% below the record close of $239.24",
+   "source": "SRC29",
+   "locator": "opening",
    "status": "verified",
    "risk": "normal",
-   "wording": "Computed between these two dates, not from the record high.",
+   "wording": "Say \"from its October record\". Always add that part of the fall was recovered by 23 December.",
    "calc": {
-    "formula": "(1 - 119.22 / 221.97) * 100",
+    "formula": "(1 - 119.22 / 239.24) * 100",
     "inputs": [
      "F061"
     ],
     "code": "calc/F061.py"
    },
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F062",
    "type": "fact",
-   "claim": "Autumn 2026: Nvidia shares fell in a chip sell-off linked to AI-bubble worries, but also to troubles inside the company; the Nasdaq 100 entered correction territory on 20 November",
+   "claim": "Autumn 2026: Nvidia shares fell in a wider sell-off of AI and chip stocks, amid doubts about whether AI spending will pay off, but also because of a leadership crisis at the company (its chief executive resigned, then was reinstated) and fears of tougher AI regulation after the US midterm elections",
    "value": null,
    "unit": null,
-   "as_of": "2026-11",
-   "quote": "The shares were falling in a broader chip-stock sell-off amid concerns about an AI bubble",
-   "source": "SRC26",
-   "locator": "timeline",
+   "as_of": "2026-11-25",
+   "quote": "The declines came amid concerns over the level and sustainability of AI investment",
+   "source": "SRC27",
+   "locator": "body; also SRC26, SRC29",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "Never present the fall as caused by the bubble alone.",
+   "wording": "Never present the fall as caused by the bubble alone: name at least one other cause. No private life.",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F063",
+   "type": "fact",
+   "claim": "December 2026: opinion on an AI bubble is divided. Al Jazeera wrote that fears \"may have eased, but they have not gone away\"; fund managers surveyed by Bank of America named an AI bubble as their top risk (35%), yet raised their stock holdings (SRC31). There is no agreed definition of a bubble, and even if AI stocks are overvalued, a sudden crash is not assured",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-14",
+   "quote": "fears that AI is a bubble waiting to burst may have eased, but they have not gone away",
+   "source": "SRC28",
+   "locator": "opening and section \"A game of assumptions\"; survey: SRC31",
+   "status": "contested",
+   "risk": "sensitive",
+   "wording": "Attribute both sides; never say fears \"have eased\" as a fact; no crash prediction.",
+   "calc": null,
+   "counter_check": "contested"
   }
  ],
  "colour": [],
@@ -1414,6 +1485,26 @@
   {
    "fact": "F062",
    "why": "added 2026-12-23: Franco picked the AI-bubble thumbnail"
+  },
+  {
+   "fact": "F038",
+   "why": "independent check: $11 billion was only a first close (2026-12-23)"
+  },
+  {
+   "fact": "F060",
+   "why": "independent check: he put the question himself (2026-12-23)"
+  },
+  {
+   "fact": "F061",
+   "why": "independent check: baseline moved to the 6 October record (2026-12-23)"
+  },
+  {
+   "fact": "F062",
+   "why": "independent check: wrong Nasdaq 100 date removed, causes completed (2026-12-23)"
+  },
+  {
+   "fact": "F063",
+   "why": "added: state of the AI-bubble debate in December 2026 (2026-12-23)"
   }
  ]
 }

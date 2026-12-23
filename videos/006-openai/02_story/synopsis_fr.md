@@ -33,11 +33,11 @@
 
 ## Chapitre 4 · The $45 Billion Question (2 min 35)
 - **K · Le sommet (45 s)** : fin du plafond, puis 852 milliards de valeur. La fondation nomme encore tout le conseil [F028, F029, F030, F045, F046]. **La bulle remplit l'écran.**
-- **L · L'aiguille (1 min 05)** : dépenses 80 % au-dessus du plan, ventes en retard, Anthropic devant, levée non bouclée [F034, F036, F038, F051, F052, F053]. En Bourse, Nvidia perd 46 % entre le 21 octobre et le 15 décembre, sur fond de peur d'une bulle **et** de crise interne [F061, F062]. L'aiguille est à un millimètre.
+- **L · L'aiguille (1 min 05)** : dépenses 80 % au-dessus du plan, ventes en retard, Anthropic devant, levée toujours pas bouclée mi-décembre [F034, F036, F038, F051, F052, F053]. En Bourse, Nvidia perd la moitié de sa valeur entre son record du 6 octobre et le 15 décembre, puis remonte un peu. Trois raisons : le doute sur les dépenses d'IA, une crise à la tête de l'entreprise, et la peur de nouvelles lois [F061, F062]. L'aiguille est à un millimètre.
 - **M · Et si Altman avait raison ? (45 s)** : 1,2 milliard d'utilisateurs, 105 milliards de revenus espérés en 2027, une entrée en Bourse visée la même année [F035, F037, F039, F054].
 
 ## Fin (40 s)
-La bulle tremble, l'aiguille s'arrête. **On ne prédit rien** : une bulle peut éclater et la technologie survivre. OpenAI n'est pas à sec, elle dépend de ceux qui soufflent. Retour à la boîte à dons de 2015, vide. *« Whose dime is it? »* Question au spectateur : **« Pop, or no pop? »** (un seul mot à écrire en commentaire).
+La bulle tremble, l'aiguille s'arrête. **On ne prédit rien** : une bulle peut éclater et la technologie survivre. En décembre 2026, de grands investisseurs citent la bulle de l'IA comme leur plus grande peur… et achètent quand même plus d'actions [F063]. OpenAI n'est pas à sec, elle dépend de ceux qui soufflent. Retour à la boîte à dons de 2015, vide. *« Whose dime is it? »* Question au spectateur : **« Pop, or no pop? »** (un seul mot à écrire en commentaire).
 
 ## À trancher à V2
 1. **Le procès de Musk** : une phrase à la fin de C (ma recommandation), ou une partie à lui.
