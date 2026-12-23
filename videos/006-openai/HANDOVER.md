@@ -14,7 +14,7 @@
 - Demo of the donation box (`PlainDemo`, stand-in set, no sound): Drive `channel/characters/v8-anonymous/`.
 
 ## Next step
-1. Franco writes his scenes in `02_story/scenes_template_fr.md` or in chat. Do not open block C before they are in.
+1. Scenes: first draft by the agent in `02_story/scenes_template_fr.md`, at Franco's request (2026-12-23); he corrects and approves it. Do not open block C before his OK.
 2. Then a new session, block C (script; the hook text is in the synopsis).
 
 ## Watch
