@@ -16,6 +16,7 @@
 2. Sets: today's are plain stand-ins drawn in code; generate the final ones (D-113), after the long video's image needs (shared Cloudflare quota).
 3. Sound: recorded effects only (D-98), licences appended.
 4. S2 next (Musk is in the character base; Altman is not drawn: S2, S3 and S6 use `company('openai')` or need his approved sheet from session B 1).
+5. Name badge (D-119): use the badge reveal for Musk in S2 and for Altman in S3 once drawn; `badgeCam()` assumes a 1920 px wide frame, adapt it to 1080 × 1920 in `shorts/kit.tsx`.
 
 ## Watch
 - Own files only (D-118). `media.json`, `licences.json`: append, right after a pull. No upload to YouTube.
