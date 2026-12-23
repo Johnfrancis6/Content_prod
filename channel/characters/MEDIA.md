@@ -108,4 +108,4 @@ Still `BadgeSheet`, composition `BadgeDemo` (11 s, no sound, stand-in set).
 | `v11-openai/CastSheetS3-sam-altman.png` | 757892 | `2856feab6293d287…` | `1eBK9ZhYzzHJ6p89eEelm6XMFK6VvEpUx` |
 | `v11-openai/CastSheetS3-sarah-friar.png` | 898091 | `c6a04840854dd15c…` | `19PR6np0oaT7HQIjMqRuFknr3PFQr0Rmt` |
 
-Look `sticker3`, 3840×2160. New hair parts: `tousled`, `receding`, `long` (front, side and back views). Traits set from public photos (viewed only, not kept). Descriptions approved by Franco at V2 of 006; sheets shown to him the same day. Regression: 16 existing sheets at 99 dB; `CastLineup` reference renewed because three people were added.
+Look `sticker3`, 3840×2160. New hair parts: `tousled`, `receding`, `long` (front, side and back views). Traits set from public photos (viewed only, not kept). Descriptions approved by Franco at V2 of 006; sheets approved the same day (« Dessins OK »). Regression: 16 existing sheets at 99 dB; `CastLineup` reference renewed because three people were added.
