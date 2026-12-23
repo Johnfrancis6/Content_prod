@@ -124,6 +124,9 @@ def main():
     ap.add_argument("--spoken-numbers", action="store_true", help="stage 07: every number in words (spoken.py), after the lexicon")
     ap.add_argument("--voice", action="append", default=[], help="SPEAKER=FILE|TEXT: another reference clip for a speaker (pitch tests)")
     ap.add_argument("--narrator-tones", action="store_true", help="NARRATOR lines cloned from narrator.json tone_clips[tone]")
+    ap.add_argument("--line-voices", help="JSON {line id: key}: this line is cloned from voice key (a --voice key, or NARRATOR:<tone>), "
+                    "whatever its speaker and tone (006: male lines from calm, a woman's line from the clip of its tone)")
+    ap.add_argument("--dtype", default="float32", choices=["float32", "bfloat16"], help="bfloat16 is faster on a CPU with AMX (006)")
     ap.add_argument("--speakers", default="", help="A,B: only the lines of these speakers")
     ap.add_argument("--remake", default="", help="A,B,C: make these lines again even if their WAV exists (with --resume)")
     a = ap.parse_args()
@@ -155,7 +158,10 @@ def main():
     if a.narrator_tones:
         voices.update(tone_voices)
         a.cast = a.cast or "tones"
+    line_voices = json.loads(Path(a.line_voices).read_text(encoding="utf-8")) if a.line_voices else {}
     def vkey(l):
+        if l["id"] in line_voices:
+            return line_voices[l["id"]]
         if a.narrator_tones and l["speaker"] == "NARRATOR":
             return f"NARRATOR:{l.get('tone') or 'calm'}"
         return l["speaker"] if a.cast else "*"
@@ -166,7 +172,7 @@ def main():
     meta_f = out / "takes.json"
     old = {t["line"]: t for t in json.loads(meta_f.read_text())["takes"]} if (a.resume and meta_f.exists()) else {}
     t0 = time.time()
-    tts = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=torch.float32)
+    tts = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=getattr(torch, a.dtype))
     load_s = time.time() - t0
     prompts = {}
     refs = {k: {"ref": f.name, "ref_sha256": hashlib.sha256(f.read_bytes()).hexdigest(), "ref_text": t}
@@ -180,7 +186,7 @@ def main():
         return prompts[k]
 
     def write_meta(takes):
-        meta = {"model": MODEL, "mode": "ICL voice clone", "voices": refs, "seed": a.seed,
+        meta = {"model": MODEL, "mode": "ICL voice clone", "voices": refs, "seed": a.seed, "dtype": a.dtype,
                 "load_s": round(load_s, 1), "script": a.script, "lines": a.lines,
                 "lexicon": [f"{w} → {s}" for w, s in lex], "note": a.note,
                 "scratch": "never published", "takes": takes}

@@ -8,6 +8,11 @@ import spoken  # noqa: E402
 
 
 class SpokenNumbers(unittest.TestCase):
+    def test_day_before_month(self):
+        self.assertEqual(spoken.numbers_in_words("30 November 2022."), "The thirtieth of November twenty twenty-two.")
+        self.assertEqual(spoken.numbers_in_words("Friday, 17 November 2023."), "Friday, the seventeenth of November twenty twenty-three.")
+        self.assertEqual(spoken.numbers_in_words("21 May"), "The twenty-first of May")
+
     def test_trailing_zero_decimal_is_dropped(self):
         self.assertEqual(spoken.numbers_in_words("another $26.0 billion of shares"),
                          "Another twenty-six billion dollars of shares")

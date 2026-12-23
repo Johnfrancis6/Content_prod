@@ -11,6 +11,7 @@ The script is never changed. Rules (General American, the narrator's accent):
   advance' (after 'a', the amount is an adjective);
 - percent: 86% → eighty-six percent, 89.7% → eighty-nine point seven percent;
 - 42,000 → forty-two thousand; 7.5 million → seven point five million (003);
+- a day before its month is said as a date: 30 November → the thirtieth of November (006);
 - 3D → three D; any other whole number → cardinal (30 days → thirty days).
 `python3 system/sound/spoken.py --script script.json --lexicon channel/lexicon.tsv` prints every line it changes.
 """
@@ -49,6 +50,17 @@ def decimal(intpart, frac):
     return f"{cardinal(intpart)} point {' '.join(ONES[int(d)] for d in frac)}"
 
 
+ORD = {1: "first", 2: "second", 3: "third", 5: "fifth", 8: "eighth", 9: "ninth", 12: "twelfth", 20: "twentieth", 30: "thirtieth"}
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+
+
+def ordinal(n):
+    n = int(n)
+    if n in ORD:
+        return ORD[n]
+    return cardinal(n) + "th" if n < 20 else TENS[n // 10] + "-" + ordinal(n % 10)
+
+
 def numbers_in_words(text):
     def money(m):
         whole, frac, scale = m.group(1).replace(",", ""), m.group(2), m.group(3)
@@ -60,6 +72,7 @@ def numbers_in_words(text):
             return f"{cardinal(whole)} {unit} and {cardinal(str(int(frac)))} cents"
         num = decimal(whole, frac) if frac else cardinal(whole)
         return f"{num}{(' ' + scale) if scale else ''} {unit}"
+    text = re.sub(rf"\b([1-9]|[12]\d|3[01]) ({MONTHS})\b", lambda m: f"the {ordinal(m.group(1))} of {m.group(2)}", text)
     text = re.sub(r"\$(\d[\d,]*)(?:\.(\d+))?(?:\s(million|billion|trillion))?", money, text)
     text = re.sub(r"(\d+)(?:\.(\d+))?\s?%", lambda m: (decimal(m.group(1), m.group(2)) if m.group(2) else cardinal(m.group(1))) + " percent", text)
     text = re.sub(r"\b3D\b", "three D", text)

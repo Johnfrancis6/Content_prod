@@ -54,7 +54,9 @@ EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", 
          ("timess", "times"), ("preme", "priem"), ("melanox", "mellanox"), ("and vidya", "nvidia"), ("favor", "favour"),
          ("collette", "colette"), ("hydric", "heidrick"), ("lucky", "luckey"), ("advisors", "advisers"), ("besant", "bessent"),
          ("jenson", "jensen"), ("whos dime", "whose dime"), ("one dollars", "one dollar"), ("stock market", "stock market"),
-         ("ninth", "nine"), ("twentieth", "twenty"), ("twenty nine th", "twenty nine"), ("twenty th", "twenty")]
+         ("ninth", "nine"), ("twentieth", "twenty"), ("twenty nine th", "twenty nine"), ("twenty th", "twenty"),
+         # 006: '30 November' is said 'the thirtieth of November', Whisper writes '30th of November' or 'November 30th'
+         ("thirtieth", "thirty"), ("seventeenth", "seventeen")]
 
 
 # homophones Whisper cannot tell apart, mapped on both sides (the word itself is checked by ear: N0061 'won')
