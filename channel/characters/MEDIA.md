@@ -72,3 +72,12 @@ Look `sticker2` (`look.tsx` `RETOUCH`): big round white eyes close together with
 | `v7-caricature/CaricatureViews2.png` | 828,655 | `dd8acd51a3a5ea35…` | `1Ti34tYUri4SzcdvZF88s4CYgY_7dRRbG` |
 
 Look `sticker3` (`caricature.tsx`), asked by Franco 2026-12-22 (more caricature, a bit playful, a bit more recognisable, slightly larger). Per person: head outline, hair volume, nose, ears, brows, glasses, clothes details; `STRENGTH` (0.55) is the dial for more or less. CaricatureCompare1–3 show `sticker2` above `sticker3`. Checked: v1 sheets 17 × 99 dB; `sticker2` line-up and Jensen sheet pixel-identical. **Franco's OK 2026-12-22 (D-116)**: base 2.1, from 006; 005 stays on `sticker2` (D-114).
+
+## v8-anonymous (2026-12-23): anonymous people in black and white (D-117, `wddrive:channel/characters/v8-anonymous/`)
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `v8-anonymous/anonymes_planche.png` | 294745 | `2a13718cc93e5e57…` |
+| `v8-anonymous/anonymes_demo.mp4` | 4252878 | `ed0233176a953135…` |
+
+`PlainSheet` (still) and `PlainDemo` (13 s, 1080p, no sound, stand-in set). `check_sheets.py`: 17 × 99 dB, existing characters unchanged. Waiting for Franco's look.

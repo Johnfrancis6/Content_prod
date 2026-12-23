@@ -55,6 +55,14 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 - **Faster**: tempo `normal` becomes 2.5–4 s shots (median ≈ 3 s), `fast` montages more often; `calm` only for a key explanation.
 - **Gags**: on each playful moment one visual gag (slapstick beat, exaggerated reaction, object that misbehaves), built as anticipation → action → hold 0.6 s → reaction; at most one gag per ≈ 30 s so the explanation stays clear.
 
+## Interactions and objects (from 006, D-117; example `PlainDemo`)
+- **One action per shot**: who does what to which object. Write it in the shot note (`giver 1 → drops note → box`).
+- **Contact is real and visible**: the hand lands on the object (`reachTo` + `toLocal`), arm in front of the head (`over`), no head hiding the hand.
+- **Objects react**: weight, squash, shake, fall, fill or empty. A key object keeps its state from scene to scene (the donation box grows and empties).
+- **Chain**: action → object → reaction of the nearest person → crowd, 0.05–0.2 s apart; never all at once.
+- **Crowd lives but stays quiet**: breathing, blinks, one shared small action; no gesture stronger than the main one.
+- **Few objects, each with a role**: about 1–3 active objects per shot; the key one has the strongest colour.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.

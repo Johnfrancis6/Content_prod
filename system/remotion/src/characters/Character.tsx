@@ -9,6 +9,7 @@ import {BackHead, ProfileHead} from './views';
 import {Fx, Symbols} from './symbols';
 import {CharacterLook, hashSeed, InkFilter, inkDef, inkFilterId, isRetouch, Look, RETOUCH} from './look';
 import {INK_LOOK} from './palette';
+import {PlainBack, PlainHead, PlainProfile} from './plain';
 import {BodyExtras, CariHead, about, armReach, cariDef, cariOf} from './caricature';
 
 // The camera (src/camera/) provides its zoom here, so every character in a shot keeps its line weight
@@ -58,7 +59,8 @@ const PROFILE_SHOULDER = {L: [194, 300] as [number, number], R: [214, 300] as [n
 export const Character: React.FC<CharacterProps> = (p) => {
   const camZoom = useContext(CameraZoom);
   const ctxLook = useContext(CharacterLook);
-  const look = p.drawStyle ?? ctxLook;
+  const plain = p.def.plain;
+  const look: Look = plain ? 'plain' : p.drawStyle ?? ctxLook;
   const ink = look === 'ink';
   const cari = look === 'sticker3' ? cariOf(p.def) : null; // stronger caricature (study 2026-12-22)
   const def = ink ? inkDef(p.def) : cari ? cariDef(p.def) : p.def;
@@ -67,7 +69,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const view = p.view ?? 'front';
   const pose = resolvePose(p.pose);
   const ex = resolveExpr(p.expr ?? def.default_expr);
-  const hair = hairLayers(def.hair.style, def.hair.color, def.accent);
+  const hair = plain && def.hair.style === 'bald' ? {} : hairLayers(def.hair.style, def.hair.color, def.accent);
   const bodyDy = p.bodyDy ?? 0;
   const lean = pose.lean ?? 0;
   const propName = p.prop === undefined ? def.default_prop : p.prop;
@@ -85,10 +87,10 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const m = `translate(${x - FEET[0] * scale * (flip ? -1 : 1)} ${y - FEET[1] * scale}) scale(${flip ? -scale : scale} ${scale})`;
   const headT = `rotate(${p.tilt ?? 0} ${NECK[0]} ${NECK[1]}) translate(0 ${p.headDy ?? 0})${cari ? ' ' + about(cari.head[0], cari.head[1], NECK[0], NECK[1]) : ''}`;
   const hairT = cari ? about(cari.hair[0], cari.hair[1], 200, 150) : undefined;
-  const headBase = <Head shape={def.head} skin={def.skin} />;
+  const headBase = plain ? <PlainHead def={def} /> : <Head shape={def.head} skin={def.skin} />;
   const face = {eyes: ex.eyes, brows: ex.brows, mouth: ex.mouth, blink: p.blink ?? 1, talk: p.talk ?? 0, lip: p.lip, turn: p.turn ?? 0, look: p.look ?? 0, flip};
   return (
-    <g transform={m} shapeRendering="geometricPrecision" style={{['--lk' as any]: (p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))) * (ink ? INK_LOOK.line : isRetouch(look) ? RETOUCH.line : 1)}}>
+    <g transform={m} shapeRendering="geometricPrecision" style={{['--lk' as any]: (p.lineK ?? lineFactor(scale * (p.zoom ?? camZoom))) * (ink ? INK_LOOK.line : isRetouch(look) || plain ? RETOUCH.line : 1)}}>
       <CharacterLook.Provider value={look}>
       {ink && <InkFilter seed={hashSeed(def.id) + (p.boil ?? 0) * 131} />}
       <g filter={ink ? `url(#${inkFilterId(hashSeed(def.id) + (p.boil ?? 0) * 131)})` : undefined}>
@@ -108,8 +110,10 @@ export const Character: React.FC<CharacterProps> = (p) => {
         {!behind('L') && !over('L') && propL}
         <g transform={headT}>
           {view === 'front' && <>{cari ? <CariHead def={def} c={cari} base={headBase} /> : headBase}{hairT ? <g transform={hairT}>{hair.front}</g> : hair.front}<Face def={def} s={face} /></>}
-          {view === 'profile' && <ProfileHead def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
-          {view === 'back' && <BackHead def={def} />}
+          {view === 'profile' && plain && <PlainProfile def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
+          {view === 'back' && plain && <PlainBack def={def} />}
+          {view === 'profile' && !plain && <ProfileHead def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
+          {view === 'back' && !plain && <BackHead def={def} />}
           <Symbols fx={p.fx} flip={flip} />
         </g>
         {over(ph) && prop}

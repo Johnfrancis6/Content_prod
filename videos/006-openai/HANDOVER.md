@@ -12,6 +12,9 @@
 ## Reference analysed (asked by Franco 2026-12-23)
 `research_notes/concurrence/crayon_ai_bubble_2026-12-23_fr.md`: what to take for 006 and 3 proposals (12–14 min, 4 chapters, Altman's Jan 2025 tweet to verify). Nothing applied to the synopsis yet.
 
+## Anonymous people and interactions (D-117, 2026-12-23)
+Unnamed people = `anon(seed)` in black and white; follow `docs/v3/channel/animation.md` § Interactions and objects. Demo of part B's donation box: `PlainDemo` (simple stand-in set, no sound; `founder` stands in for Altman), Drive `channel/characters/v8-anonymous/`.
+
 ## Waiting for Franco
 1. P: thumbnail A, B or C.
 2. V1 + V2: story and synopsis; the 2 choices at the end of the synopsis; OK on the 4 new characters.

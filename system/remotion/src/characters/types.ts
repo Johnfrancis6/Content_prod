@@ -32,6 +32,7 @@ export type CharacterDef = {
   ink?: {color?: string; shirt?: string; tie?: string; accent?: string};
   browScale?: number; // set by the look (ink: heavier brows), not in characters.json
   // era / outfit variants of the same character ("2002", "evening"): partial overrides, merged by byId(id, variant)
+  plain?: 'light' | 'dim'; // D-117: anonymous person, black and white (plain.tsx); dim = background crowd
   variants?: Record<string, Partial<Omit<CharacterDef, 'variants' | 'id'>>>;
 };
 export type View = 'front' | 'profile' | 'back'; // profile faces +x (flip to face left)

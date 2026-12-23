@@ -1,0 +1,68 @@
+// Anonymous people (D-117, Franco 2026-12-23, from 006): simple black-and-white stickers. White round head with a
+// grey crescent, dot eyes, black/grey/white clothes. Colour is kept for the named characters and the key objects,
+// so the eye goes to them. `dim` = background crowd (dark greys). Same poses, expressions and acting API as the cast.
+import React from 'react';
+import {rnd} from './anim';
+import {FACE, INK, LW, SHOULDER, ARM} from './style';
+import {Brows, Eye, L, LipShape, Mouth, P, hairLayers} from './parts';
+import {ArmPose, CharacterDef, Expr, HairStyle, HandKind} from './types';
+
+const WHITE = '#ffffff', DIM = '#55565b';
+type AnonOpts = {dim?: boolean; hair?: HairStyle | 'none'; outfit?: Partial<CharacterDef['outfit']>; glasses?: CharacterDef['glasses']; beard?: 'moustache'};
+/** A stable anonymous person from a seed (no approval needed). Half of them have no hair; options force a trait. */
+export const anon = (seed: number, o: AnonOpts = {}): CharacterDef => {
+  const pick = <T,>(a: T[], k: number) => a[Math.floor(rnd(seed * 17 + k) * a.length) % a.length];
+  const hair = o.hair ?? pick(['none', 'none', 'none', 'short', 'bob', 'bun', 'ponytail'] as (HairStyle | 'none')[], 1);
+  const kind = pick(['suit', 'suit', 'tee', 'hoodie'] as CharacterDef['outfit']['kind'][], 2);
+  const color = o.dim ? pick(['#1f1f22', '#2a2a2e'], 3) : kind === 'suit' ? pick(['#2b2b2e', '#6f7074'], 3) : pick(['#ffffff', '#b9babd', '#3a3a3e'], 3);
+  return {
+    id: `anon-${seed}`, name: `Anon ${seed}`, role: 'extra', description: 'anonymous, black and white', plain: o.dim ? 'dim' : 'light',
+    skin: o.dim ? DIM : WHITE, head: 'round', hair: {style: hair === 'none' ? 'bald' : hair, color: INK}, accent: '#8a8b8f',
+    beard: o.beard, glasses: 'glasses' in o ? o.glasses : (!o.dim && rnd(seed * 7 + 2) > 0.8 ? 'round' : undefined),
+    outfit: {kind, color, shirt: o.dim ? DIM : WHITE, tie: kind === 'suit' ? (o.dim ? INK : pick(['#161616', '#8a8b8f'], 4)) : undefined, ...o.outfit},
+    default_expr: 'neutral',
+  } as CharacterDef;
+};
+
+const HEAD = 'M78 172 A122 110 0 1 1 322 172 A122 110 0 1 1 78 172 Z';
+export const PlainHead: React.FC<{def: CharacterDef}> = ({def}) => (
+  <>
+    {P(HEAD, def.skin)}
+    {P('M262 77 A122 110 0 0 1 262 267 Q312 172 262 77Z', def.plain === 'dim' ? '#434449' : '#b4b5b9')}
+    {P(HEAD, 'none', LW)}
+  </>
+);
+const hairFront = (def: CharacterDef) => (def.hair.style === 'bald' ? {} : hairLayers(def.hair.style, def.hair.color, def.accent));
+
+// profile (+x): the face slides to the edge of the same round head, one eye, half a mouth; no nose, no ear
+export const PlainProfile: React.FC<{def: CharacterDef; ex: Expr; blink: number; talk: number; lip?: LipShape; look?: number; flip?: boolean}> = ({def, ex, blink, talk, lip, look = 0, flip}) => {
+  const h = hairFront(def), x = 276 + 5 * look, y = FACE.eyeY, mx = 284;
+  return (
+    <>
+      {h.back}
+      <g transform="translate(400 0) scale(-1 1)"><PlainHead def={def} /></g>
+      {def.beard === 'moustache' && P(`M${mx - 22} ${FACE.mouthY - 8} Q${mx + 4} ${FACE.mouthY - 28} ${mx + 26} ${FACE.mouthY - 8}Z`, INK, 3)}
+      {h.front}
+      <Eye k={ex.eyes} at={[x, y]} open={blink} flip={flip} />
+      <Brows k={ex.brows} only={1} at={[[x, y], [x, y]]} weight={5} color={INK} />
+      {def.glasses && <><circle cx={x} cy={y} r={27} fill="none" stroke={INK} strokeWidth={5} />{L(`M${x - 27} ${y - 4} L190 ${y - 10}`, 5)}</>}
+      <g transform={`translate(${mx} 0) scale(0.6 1) translate(${-mx} 0)`}><Mouth k={ex.mouth} talk={talk} shape={lip} x={mx} y={FACE.mouthY} /></g>
+    </>
+  );
+};
+export const PlainBack: React.FC<{def: CharacterDef}> = ({def}) => (
+  <><PlainHead def={def} />{def.hair.style !== 'bald' && P('M84 214 Q70 60 200 54 Q330 60 316 214 Q300 244 200 250 Q100 244 84 214Z', INK)}{def.hair.style === 'bun' && hairFront(def).back}</>
+);
+
+// ---------- contact: put a hand exactly on a point (D-117: hands touch what they use) ----------
+/** Arm pose whose hand lands on local point (tx, ty) (400 × 600 units); elbow low. Clamped to the arm's length. */
+export const reachTo = (tx: number, ty: number, o: {profile?: boolean; hand?: HandKind; over?: boolean} = {}): ArmPose => {
+  const [sx, sy] = o.profile ? [214, 300] : SHOULDER.R;
+  const U = ARM.upper, F = ARM.fore, dx = tx - sx, dy = ty - sy;
+  const d = Math.min(U + F - 0.5, Math.max(Math.abs(U - F) + 1, Math.hypot(dx, dy)));
+  const deg = 180 / Math.PI, phi = Math.atan2(dx, dy);
+  const al = Math.acos((U * U + d * d - F * F) / (2 * U * d)), ga = Math.acos((U * U + F * F - d * d) / (2 * U * F));
+  return {a: (phi - al) * deg, b: (Math.PI - ga) * deg, hand: o.hand ?? 'fist', over: o.over};
+};
+/** World point → local units of a character standing at (x, y), and back. */
+export const toLocal = (wx: number, wy: number, c: {x: number; y: number; s: number; flip?: boolean}): [number, number] => [200 + ((wx - c.x) / c.s) * (c.flip ? -1 : 1), 552 + (wy - c.y) / c.s];

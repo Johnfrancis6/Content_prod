@@ -7,13 +7,15 @@ import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remoti
 import {Camera, Cam, Layer, Shot, edit, move, push, shake} from '../camera/camera';
 import {Character} from '../characters/Character';
 import {byId, extra} from '../characters/cast';
+import {anon} from '../characters/plain';
 import {Lips, blink, breath, lipsAt, perform, talk, walkPath} from '../characters/anim';
 import {ExprName, PoseName, PropName, View} from '../characters/types';
 import {Fx} from '../characters/symbols';
 import {El, Element, FinalDefs, FinalLook, Station, StationBack, StationFront} from './kit';
 
 export type Actor = {
-  char: string; var?: string; seed?: number; x: number; y: number; s?: number; view?: View; flip?: boolean;
+  char: string; var?: string; seed?: number; dim?: boolean; // char 'anon' (D-117, from 006) or 'extra' (003–005)
+  x: number; y: number; s?: number; view?: View; flip?: boolean;
   expr?: [number, ExprName][]; beats?: {t: number; pose: PoseName; hold?: number}[]; rest?: PoseName;
   talk?: [number, number][]; says?: [number, number][]; clip?: {at: number; lips?: Lips}; fx?: Fx[]; walk?: {t0: number; steps: number}; sil?: boolean; turn?: number; look?: number;
   prop?: PropName | null; at?: number; until?: number; depth?: number; views?: [number, View][];
@@ -38,7 +40,7 @@ const LipsCtx = React.createContext<{lips: Lips | null; offset: number; fin: boo
 const ActorView: React.FC<{a: Actor; t: number; i: number}> = ({a, t, i}) => {
   const L = React.useContext(LipsCtx);
   if ((a.at !== undefined && t < a.at) || (a.until !== undefined && t > a.until)) return null;
-  const def = a.char === 'extra' ? extra(a.seed ?? i + 1) : byId(a.char, a.var);
+  const def = a.char === 'anon' ? anon(a.seed ?? i + 1, {dim: a.dim}) : a.char === 'extra' ? extra(a.seed ?? i + 1) : byId(a.char, a.var);
   const s = a.s ?? 1;
   const w = a.walk ? walkPath(t, a.walk.t0, a.walk.steps) : null;
   const walking = !!w?.walking;

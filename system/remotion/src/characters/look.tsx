@@ -8,7 +8,8 @@ import React, {createContext} from 'react';
 import {INK_LOOK, PALETTE_V2_SWATCHES} from './palette';
 import {CharacterDef} from './types';
 
-export type Look = 'sticker' | 'sticker2' | 'sticker3' | 'ink';
+export type Look = 'sticker' | 'sticker2' | 'sticker3' | 'ink' | 'plain';
+// 'plain' (D-117, from 006): anonymous people only, never set by hand: anon() in plain.tsx carries it, whatever the scene's look.
 // 'sticker3' (base 2.1, from 006, D-116): sticker2 with a stronger, playful caricature; see caricature.tsx.
 export const isRetouch = (l: Look) => l === 'sticker2' || l === 'sticker3';
 // 'sticker2' (D-113, 2026-12-21, from 005 after Franco's OK): the sticker base retouched from Franco's reference

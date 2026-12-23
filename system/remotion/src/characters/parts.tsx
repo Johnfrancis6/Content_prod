@@ -88,7 +88,8 @@ export const Eye: React.FC<{k: EyeKind; at: [number, number]; open: number; flip
   }
   if (k === 'closed' || open < 0.18) return L(`M${x - 15} ${y} Q${x} ${y + 6} ${x + 15} ${y}`, 6);
   const lid = (h: number) => <>{L(`M${x - 19} ${y} Q${x} ${y - 5} ${x + 19} ${y}`, 5.5)}{P(`M${x - 15} ${y - 1} A15 ${h * open} 0 0 0 ${x + 15} ${y - 1} Z`, INK)}</>;
-  const dot = (r: number) => <ellipse cx={x} cy={y} rx={r} ry={r * 1.3 * open} fill={INK} />;
+  const dot = (r0: number) => dotAt(style === 'plain' ? r0 * 1.25 : r0);
+  const dotAt = (r: number) => <ellipse cx={x} cy={y} rx={r} ry={r * 1.3 * open} fill={INK} />;
   switch (k) {
     case 'open': return dot(8);
     case 'wide': return <><ellipse cx={x} cy={y} rx={15} ry={18 * open} fill="#fff" stroke={INK} style={{strokeWidth: lw(5)}} /><ellipse cx={x} cy={y + 2} rx={6} ry={8 * open} fill={INK} /></>;
@@ -305,7 +306,7 @@ export const armGeom = (side: 'L' | 'R', p: ArmPose, lift = 0, shoulder?: [numbe
 export const Arm: React.FC<{side: 'L' | 'R'; p: ArmPose; lift?: number; shoulder?: [number, number]; sign?: number}> = ({side, p, lift = 0, shoulder, sign}) => {
   const style = useContext(CharacterLook);
   const g = armGeom(side, p, lift, shoulder, sign, style === 'sticker3' ? armReach(p.a) : 1);
-  return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L', isRetouch(style) ? RETOUCH.hand : 1)}</>;
+  return <>{L(g.d, LIMB)}{hand(g.hand[0], g.hand[1], g.deg, p.hand ?? 'fist', side === 'L', isRetouch(style) || style === 'plain' ? RETOUCH.hand : 1)}</>;
 };
 
 // ---------- legs: two segments (thigh, shin) solved by IK, knee forward (+x), small feet ----------
