@@ -1,6 +1,6 @@
 # 006 · Le script en français — « Sam Altman's $45 Billion Problem »
 
-*Version lisible du script anglais (`script.md`). Environ 13 min 40. Le narrateur dit tout, y compris les phrases des hommes (voix un peu plus grave). La voix féminine ne dit que les phrases de Sarah Friar. Les répliques entre guillemets marquées (inventé) sont jouées, les autres sont de vraies citations.*
+*Version lisible du script anglais (`script.md`). Environ 14 min. Le narrateur dit tout, y compris les phrases des hommes (voix un peu plus grave). La voix féminine ne dit que les phrases de Sarah Friar. Les répliques entre guillemets marquées (inventé) sont jouées, les autres sont de vraies citations.*
 
 ## Accroche
 
@@ -62,7 +62,7 @@
 - Elon Musk a une suggestion.
 - « J'aurais sans équivoque le contrôle initial de l'entreprise, mais ça changera vite. »
 - Traduction : à moi. Pour l'instant.
-- Altman dit non. Un des grands scientifiques de la maison, Ilya Sutskever, aussi. Version d'OpenAI : personne ne doit tenir le volant tout seul.
+- Altman dit non. Un des grands scientifiques de la maison, Ilya Sutskever, aussi. Version d'OpenAI : personne ne doit s'y asseoir tout seul.
 
 **À l'image :** Musk claque la porte, la poignée lui reste dans la main. En 2026, le rideau du tribunal tombe devant son nez.
 
@@ -75,13 +75,11 @@
 **À l'image :** Altman visse un couvercle « 100x max » sur la boîte en carton. L'investisseur compte sur ses doigts, n'en a plus assez, enlève une chaussure.
 
 - 2019. Comment garder une boîte à dons, et laisser entrer des investisseurs ?
-- On met un couvercle sur le profit. OpenAI crée une entreprise sous l'association. Les investisseurs peuvent gagner de l'argent, jusqu'à une limite.
+- On met un couvercle sur le profit. OpenAI crée une entreprise sous l'association. Les investisseurs peuvent gagner de l'argent, jusqu'à une limite. Au-delà, tout va à l'association.
 - « Je peux gagner combien ? » (inventé)
 - « Seulement cent fois votre mise. » (inventé)
 - « Seulement ? » (inventé)
 - « On est une association. On a des principes. » (inventé)
-- Pour les premiers investisseurs, dix dollars peuvent en devenir mille. Au-delà, ça va à l'association.
-- Comme limite, c'est une limitation de vitesse pour fusées.
 
 **À l'image :** Microsoft (tête en logo) entre avec ses clés, pose une grosse valise, puis branche l'ordinateur sur sa propre prise.
 
@@ -90,10 +88,10 @@
 
 **À l'image :** à gauche la boîte, à droite une toute petite bulle rose. Elle éclate sur son nez, il recommence.
 
-- C'est là qu'il commence à mâcher. Voici donc les deux choses à surveiller.
+- Et Altman déballe un chewing-gum. À partir de maintenant, surveillez deux choses.
 - La boîte, c'est l'argent que vous avez. La bulle, c'est ce que les gens pensent que vous vaudrez un jour.
 - L'une, on la compte. L'autre, on la souffle.
-- Pour l'instant, la bulle est toute petite. Alors, que se passe-t-il quand le produit marche trop bien ?
+- Pour l'instant, la bulle est toute petite. Il n'y a encore rien à vendre. Alors, que se passe-t-il quand il y a un produit, et que tout le monde le veut ?
 
 # Chapitre 2 · L'explosion
 
@@ -126,7 +124,7 @@
 
 - Vendredi 17 novembre 2023. Vers midi, le conseil renvoie Sam Altman. Effet immédiat.
 - Il dit qu'Altman n'a pas été « constamment franc » avec lui. Et il ne donne aucun détail.
-- Attendez. Comment on renvoie l'homme le plus demandé de la tech avant même la fin du déjeuner ?
+- Attendez. Comment on renvoie l'homme le plus demandé de la tech avant le déjeuner ?
 - Grâce à la boîte à dons. L'association est toujours au-dessus, et son conseil contrôle l'entreprise. Des milliards dans l'immeuble, et c'est la boîte qui a la clé.
 
 **À l'image :** SAMEDI, DIMANCHE. La casquette « CEO » passe de tête en tête. La femme de ménage la reçoit une seconde et la rend aussitôt.
@@ -145,9 +143,9 @@
 **À l'image :** MARDI. Le fauteuil revient tout seul. Altman se rassoit, sa bulle intacte à la main.
 
 - Mardi. Il y a un accord de principe : il revient, avec un nouveau conseil.
-- Des mois plus tard, une enquête se termine. Le résumé d'OpenAI parle d'une rupture de confiance, pas de la sécurité, ni des finances.
+- OpenAI résumera l'enquête plus tard : la confiance était rompue. Pas la sécurité. Pas les finances.
 - Cinq jours. Même fauteuil. Même bulle, pas une égratignure.
-- Donc les employés le veulent. Les investisseurs le veulent. La planète entière veut le produit. Alors pourquoi perd-il de l'argent ?
+- Les employés le veulent. Les investisseurs le veulent. La planète entière veut le produit. Alors pourquoi perd-il de l'argent ?
 
 # Chapitre 3 · Où part l'argent
 
@@ -162,7 +160,7 @@
 **À l'image :** à gauche, une affiche, une foule la regarde, rien ne se passe. À droite, chaque client sonne et un four s'allume.
 
 - Bien sûr, beaucoup d'applis sont gratuites. Un utilisateur de plus ne leur coûte presque rien. C'est une personne de plus devant une affiche.
-- Mais l'IA n'est pas une affiche. C'est une cuisine. Chaque réponse est cuisinée à la commande, avec des puces et de l'électricité.
+- Mais l'IA n'est pas une affiche. C'est une cuisine. Vous vous souvenez de l'ordinateur affamé ? Maintenant, c'est lui le cuisinier. Chaque réponse est cuisinée à la commande, avec des puces et de l'électricité.
 - Demandez un poème sur votre chat, et quelque part, un four s'allume.
 
 **À l'image :** la table VIP. Le client commande, encore et encore, puis range le buffet dans une valise. Altman sourit, l'œil qui tremble.
@@ -191,9 +189,9 @@
 
 - Il faut bien que quelqu'un tienne le ticket. Voici Sarah Friar, la directrice financière.
 - **Sarah Friar :** « La puissance de calcul est la ressource la plus rare de l'IA. »
-- La puissance de calcul, ce sont les puces, et les machines autour. En langage restaurant : il n'y a jamais assez de fours.
+- La puissance de calcul, ce sont les puces, et les machines autour. Autrement dit : jamais assez de fours.
 
-**À l'image :** une scène de théâtre, un rideau rouge, une pancarte « SCÈNE JOUÉE ».
+**À l'image :** le restaurant fermé, le soir, chaises sur les tables. Un clap de cinéma : « SCÈNE JOUÉE ». À la dernière réplique, les lumières s'éteignent une par une.
 
 - On ne sait pas du tout à quoi ressemblent leurs réunions. Alors on en a inventé une.
 - « On a gagné un dollar ! » (inventé)
@@ -207,15 +205,14 @@
 
 **À l'image :** un manège. Microsoft est sur le premier cheval, et tient aussi la caisse et l'interrupteur.
 
-- Bienvenue au manège. Sur le premier cheval : Microsoft. Vous vous souvenez du propriétaire ?
+- Les investisseurs. Et voici le plus étrange : certains sont aussi les fournisseurs. Bienvenue au manège. Premier cheval : Microsoft. Vous vous souvenez du propriétaire ?
 - En octobre 2025, il possédait environ vingt-sept pour cent du restaurant. La même année, les factures du restaurant chez lui atteignent dix-sept milliards de dollars, selon les comptes qui ont fuité.
 - Il possède un bout de son locataire. C'est une façon de s'assurer que le loyer arrive.
 
 **À l'image :** Nvidia donne une valise à Altman, qui la rend contre des puces. À chaque tour, l'étiquette de prix grandit. Un petit garçon ouvre la valise : dedans, une photo de la valise.
 
-- Deuxième cheval : Nvidia. En septembre 2025, il promet jusqu'à cent milliards de dollars à OpenAI. Et OpenAI tourne surtout sur quoi ? Des puces Nvidia.
-- L'argent peut donc sortir comme investissement, et revenir comme commande. La chaîne NBC a qualifié ce genre d'accords de circulaires.
-- Le plan a été réduit ensuite. Mais vous avez compris l'idée.
+- Deuxième cheval : Nvidia. En septembre 2025, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez sa forme.
+- Et OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir comme investissement, et revenir comme commande.
 - « C'est la même valise ? » (inventé)
 - Oui.
 - « Alors pourquoi elle vaut plus maintenant ? » (inventé)
@@ -223,8 +220,7 @@
 
 **À l'image :** un stand de limonade. Des adultes se disputent le stand et n'achètent plus de limonade. L'étiquette grandit, le verre reste pareil.
 
-- Un analyste a dit à NBC que ces accords peuvent gonfler artificiellement la valeur des entreprises. Et c'est une des façons de souffler une bulle.
-- Imaginez un stand de limonade. Il gagne cent dollars par an. Quelqu'un l'achète mille.
+- Vous voulez voir naître une bulle ? Prenez un stand de limonade. Il gagne cent dollars par an. Quelqu'un l'achète mille.
 - Un autre le paie cinq mille. Pourquoi ? Parce que le premier l'a payé mille. Mêmes citrons.
 - C'est ça, une bulle : le prix s'envole loin de ce que la chose peut vraiment rapporter. La limonade est vraie. Le reste, c'est de l'air.
 
@@ -233,7 +229,7 @@
 - Et qui a dit que les investisseurs s'emballaient ? En août 2025, cet homme.
 - « Est-ce que les investisseurs dans leur ensemble s'emballent trop pour l'IA ? À mon avis, oui. »
 - « Est-ce que l'IA est la chose la plus importante depuis très longtemps ? À mon avis, oui aussi. »
-- Donc le chewing-gum est vrai, et l'air aussi. Jusqu'où peut-on souffler ?
+- Le chewing-gum est vrai, et l'air aussi. Jusqu'où peut-on souffler ?
 
 # Chapitre 4 · La question à 45 milliards
 
@@ -248,43 +244,43 @@
 **À l'image :** le couvercle « 100x » se dévisse et tombe très longtemps. Au sommet, un tout petit bonhomme assis sur la vieille boîte à dons siffle. Altman se fige, un pied en l'air.
 
 - Et le couvercle sur les profits ? Disparu depuis octobre 2025. Ce sont maintenant des actions ordinaires.
-- Mais tout en haut, il y a un petit bonhomme avec un sifflet. L'association. Elle nomme toujours tout le conseil, et peut remplacer n'importe qui, n'importe quand. Même si ce sont presque les mêmes personnes, Altman compris.
-- La boîte peut encore siffler. Mais elle a des actions, pas de l'argent liquide.
+- Mais tout en haut, il y a un petit bonhomme avec un sifflet : l'association. Elle peut toujours remplacer tout le conseil, quand elle veut.
+- Un détail : l'arbitre et les joueurs sont presque les mêmes personnes. Altman compris.
+- Donc la boîte à dons garde le sifflet. L'addition, c'est pour quelqu'un d'autre.
 
 ## L · L'aiguille
 
 **À l'image :** le compteur passe de l'année au jour, à l'heure, à la seconde. Pendant la longue phrase, les billets s'envolent en temps réel.
 
-- Donc, l'addition. Quarante-cinq milliards de dollars cette année, selon la presse. Ça fait cinq millions par heure. Plus de mille quatre cents dollars par seconde.
+- L'addition, justement. Quarante-cinq milliards de dollars en 2026, selon la presse. Ça fait cinq millions par heure. Plus de mille quatre cents dollars par seconde.
 - Et depuis que j'ai commencé cette phrase, que je dis lentement parce que ce n'est pas mon argent, ça fait environ dix mille dollars.
 
 **À l'image :** l'aiguille avance d'un cran à chaque mauvaise nouvelle. Altman tend son chapeau, déjà plus qu'à moitié plein : le dernier investisseur lit le prix, fouille ses poches et ajoute un bouton de chemise.
 
-- C'est environ quatre-vingts pour cent de plus que prévu, selon la presse. Clic.
-- Les ventes montent, mais en retard : fin novembre, presque un cinquième de moins que les prévisions d'OpenAI, dit le Wall Street Journal. Clic.
-- Vous vous souvenez de l'immeuble d'à côté ? Fin octobre, selon Fortune, Anthropic vendait à un rythme d'environ 1,6 fois celui d'OpenAI. Sa cuisine aussi a faim, avec soixante milliards de dépenses prévues l'an prochain. Mais quand même : clic.
-- Alors Altman fait passer le chapeau. Il veut jusqu'à vingt milliards. À la mi-décembre, le chapeau se remplit, mais il n'est toujours pas plein.
+- L'addition dépasse le plan d'environ quatre-vingts pour cent, selon la presse. Clic.
+- Les ventes montent, mais presque un cinquième sous les prévisions, dit le Wall Street Journal. Clic.
+- Et l'immeuble d'à côté ? Anthropic vend maintenant plus qu'OpenAI, selon Fortune. Sa cuisine aussi a très faim. Mais quand même : clic.
+- Alors Altman fait passer le chapeau. Il veut jusqu'à vingt milliards. À la mi-décembre, le chapeau se remplit. Mais il n'est pas plein. Clic.
 
 **À l'image :** Nvidia glisse sur une courbe, s'arrête à mi-chemin, remonte de quelques marches. L'aiguille s'arrête à un millimètre.
 
-- Même Nvidia glisse. Entre son record d'octobre et la mi-décembre, son action perd la moitié de sa valeur. Puis elle en regagne une partie.
-- Pourquoi ? Des doutes sur les dépenses d'IA, mais aussi une crise à la tête de l'entreprise, et la peur de règles plus dures.
+- Et l'entreprise qui vend les fours à tout le monde ? Depuis son record d'octobre, l'action Nvidia perd la moitié de sa valeur en dix semaines. Puis elle en regagne une partie.
+- Des doutes sur les dépenses d'IA, oui. Mais aussi une crise à la tête de l'entreprise, et la peur de règles plus dures.
 - L'aiguille est à un millimètre. Alors c'est fini ? Pop ?
 
 ## M · Et s'il avait raison ?
 
 **À l'image :** le Blasé, bras croisés, mime l'explosion avec ses doigts. Altman le tire par la manche vers l'autre route. La foule de l'essai gratuit passe, téléphone à la main.
 
-- Pas si vite. Ce monsieur a déjà tout vu, et il est sûr que ça va éclater.
-- Mais regardez l'autre route. Un milliard deux cents millions de personnes utilisent ce truc chaque semaine.
-- Selon la presse, OpenAI prévoit de tripler ses revenus l'an prochain, à cent cinq milliards de dollars. Elle en brûlerait encore quarante. Et son président dit que 2027 est l'année la plus probable pour entrer en Bourse.
-- Pensez à un chemin de fer. Poser les rails, c'est ruineux. Mais si les trains se remplissent, chaque billet aide à payer les rails.
-- C'est ça, le pari. Pas que le déjeuner soit bon marché. Qu'un jour, assez de gens le paient.
+- Ce monsieur dit oui. Il a déjà tout vu. Mais si Altman avait raison ?
+- Un milliard deux cents millions de personnes utilisent ce truc chaque semaine. Selon la presse, OpenAI prévoit de tripler ses revenus en 2027, à cent cinq milliards de dollars. Elle en brûlerait encore quarante.
+- Voici donc le pari. Concevoir une cuisine plus intelligente coûte pareil, qu'elle nourrisse dix personnes ou la planète entière. Remplissez assez de tables avec des gens qui paient, et la cuisine se paie toute seule.
+- Si.
 
 **À l'image :** le Blasé se retourne, vérifie que personne ne regarde, et tape sur son téléphone.
 
 - Notre ami est toujours sûr que ça va éclater. Il doit juste demander son chemin à ChatGPT d'abord.
-- Et si Altman avait raison ?
+- Et les professionnels ? Quelle route prennent-ils ?
 
 # Fin
 
@@ -294,11 +290,11 @@
 - Et qu'est-ce qu'ils ont fait ? Ils ont acheté plus d'actions.
 - Et un « pop » n'est pas toujours la fin. Internet a eu sa bulle, et elle a éclaté. Vous regardez ceci sur Internet.
 
-**À l'image :** autour de la bulle, tous ceux qui soufflent. L'aiguille touche presque… et s'arrête. Tout disparaît, sauf la petite boîte en carton, vide.
+**À l'image :** une énorme boîte à dons. Un utilisateur sur dix, les entreprises, Amazon, Nvidia, SoftBank, Microsoft y glissent des billets. L'aiguille touche presque la bulle… et s'arrête. Tout disparaît, sauf la petite boîte de 2015, vide.
 
 - Alors, qui paie ? Un utilisateur sur dix. Beaucoup d'entreprises. Et des investisseurs qui croient à demain : Amazon, Nvidia, SoftBank, Microsoft.
-- Et que se passe-t-il quand ils arrêtent ? OpenAI n'est pas à sec : cet automne, elle avait plus de cent milliards en caisse, selon la presse. Mais elle vit du souffle des autres.
-- Tout a commencé avec une boîte à dons. D'une certaine façon, elle en a toujours une. Elle est juste devenue beaucoup plus grande.
+- Et quand ils arrêtent ? Au début, rien. À l'automne 2026, OpenAI avait plus de cent milliards en caisse, selon la presse. Au rythme de 2026, ça tient un peu plus de deux ans. Après, il faut que les clients paient la cuisine.
+- Tout a commencé avec une boîte à dons. Les gens y mettent toujours de l'argent. Sauf que maintenant, ils veulent le récupérer.
 
 **À l'image :** Altman ramasse la boîte, regarde par la fente, puis nous regarde. Noir. Une pièce tombe dans une boîte.
 

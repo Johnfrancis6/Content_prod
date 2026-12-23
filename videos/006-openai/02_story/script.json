@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 3,
+ "version": 4,
  "locked": false,
  "sections": [
   {
@@ -619,12 +619,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Altman says no. So does one of the top scientists, Ilya Sutskever. OpenAI's version: nobody should hold the wheel alone.",
+       "text": "Altman says no. So does one of the top scientists, Ilya Sutskever. OpenAI's version: nobody should sit there alone.",
        "facts": [
         "F006"
        ],
        "keywords": [],
-       "words": 20
+       "words": 19
       }
      ]
     },
@@ -688,10 +688,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "So one of the richest backers is out the door. And in the corner, the computer's still hungry.",
+       "text": "So one of the richest backers is out the door. And in the corner, the computer is still hungry.",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 19
       }
      ]
     }
@@ -716,8 +716,10 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "Altman screws a safe lid onto the cardboard box; the Investor counts on his fingers, runs out of fingers, takes off a shoe",
-       "facts": []
+       "text": "Altman screws a safe lid onto the cardboard box; the Investor counts on his fingers, runs out of fingers, takes off a shoe; on the lid, \"$10 → max $1,000\"",
+       "facts": [
+        "F009"
+       ]
       }
      ],
      "beats": [
@@ -758,13 +760,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "You put a lid on the profit. OpenAI creates a company under the non-profit. Investors can earn money, up to a limit.",
+       "text": "You put a lid on the profit. OpenAI creates a company under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
        "facts": [
         "F008",
-        "F009"
+        "F009",
+        "F067"
        ],
        "keywords": [],
-       "words": 22
+       "words": 29
       },
       {
        "id": "L04.01.03",
@@ -811,31 +814,6 @@
        "facts": [],
        "keywords": [],
        "words": 6
-      },
-      {
-       "id": "L04.01.07",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "For the first investors, ten dollars in can mean a thousand out. Anything above that goes to the non-profit.",
-       "facts": [
-        "F009",
-        "F067"
-       ],
-       "keywords": [],
-       "words": 19
-      },
-      {
-       "id": "L04.01.08",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "As limits go, it's a speed limit for rockets.",
-       "facts": [],
-       "keywords": [],
-       "words": 9
       }
      ]
     },
@@ -924,7 +902,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "That's when he starts chewing. So here are the two things to watch.",
+       "text": "And Altman unwraps a piece of gum. From now on, watch two things.",
        "facts": [],
        "keywords": [],
        "words": 13
@@ -957,10 +935,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "For now, it's a very small bubble. So what happens when the product works too well?",
+       "text": "For now, it's a very small bubble. There's nothing to sell yet. So what happens when there is, and everybody wants it?",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 22
       }
      ]
     }
@@ -1021,12 +999,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Behind the counter, though, the exit's getting busy. Eleven employees leave to start their own company.",
+       "text": "Behind the counter, though, the exit is getting busy. Eleven employees leave to start their own company.",
        "facts": [
         "F044"
        ],
        "keywords": [],
-       "words": 16
+       "words": 17
       },
       {
        "id": "L05.01.03",
@@ -1258,10 +1236,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Hang on. How do you fire the most wanted man in tech before lunch's even over?",
+       "text": "Hang on. How do you fire the most wanted man in tech before lunch?",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 14
       },
       {
        "id": "L07.01.04",
@@ -1473,12 +1451,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Months later, a review is finished. OpenAI's summary blames a breakdown in trust, not safety, and not the finances.",
+       "text": "OpenAI later sums up the review: trust broke down. Not safety. Not the finances.",
        "facts": [
         "F020"
        ],
        "keywords": [],
-       "words": 19
+       "words": 14
       },
       {
        "id": "L07.04.03",
@@ -1497,7 +1475,7 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So the staff want him. The investors want him. The whole planet wants the product. Then why's he losing money?",
+       "text": "The staff want him. The investors want him. The whole planet wants the product. So why is he losing money?",
        "facts": [],
        "keywords": [],
        "words": 20
@@ -1592,7 +1570,7 @@
      "intent": "the viewer learns why a free AI user is not free",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.5,
      "show": [
       {
        "text": "left, a poster on a wall, a crowd looks at it, nothing happens; right, each person at the hatch rings a bell and an oven lights up",
@@ -1621,10 +1599,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But AI isn't a poster. It's a kitchen. Every answer is cooked to order, with chips and electricity.",
+       "text": "But AI isn't a poster. It's a kitchen. Remember the hungry computer? It's the cook now. Every answer is cooked to order, with chips and electricity.",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 26
       },
       {
        "id": "L08.02.03",
@@ -1740,7 +1718,7 @@
      "intent": "2.60 spent for 1 earned, and what the meals cost",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.5,
      "show": [
       {
        "text": "Altman puts one dollar on the counter; $2.60 fly off the other way; he waves goodbye to them",
@@ -1814,7 +1792,7 @@
      "intent": "research is the biggest cost, and it never stops",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.5,
      "show": [
       {
        "text": "$1.47 go to the kitchen; the engineer knocks down the wall with a sledgehammer, rebuilds it bigger, wipes her forehead, looks out of the window, and picks up the sledgehammer again",
@@ -1886,7 +1864,7 @@
      "intent": "meet the finance chief; the word \"compute\" explained",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.5,
      "show": [
       {
        "text": "Sarah Friar unrolls a receipt; badge reveal: \"Sarah FRIAR\"; the receipt leaves the restaurant, crosses the street and wraps itself around a passer-by",
@@ -1933,17 +1911,17 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Compute is computing power: the chips, and the machines around them. In restaurant terms: there are never enough ovens.",
+       "text": "Compute means chips, and the machines around them. In other words: never enough ovens.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 14
       }
      ]
     },
     {
      "id": "B09.04",
      "context": "The meeting that never happened",
-     "where": "a theatre stage with a painted office set, a red curtain, two chairs",
+     "where": "the closed restaurant at night, chairs on the tables, the receipt as a tablecloth",
      "who": [
       "NARRATOR",
       "CH01",
@@ -1955,7 +1933,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "the curtain opens; a stagehand holds a card \"ACTED SCENE\"",
+       "text": "a black-and-white assistant snaps a clapperboard: \"ACTED SCENE\"",
        "facts": []
       },
       {
@@ -1977,7 +1955,7 @@
       },
       {
        "line": "L09.04.06",
-       "action": "CH01 mimes it after a long pause (male line); the curtain falls on him"
+       "action": "CH01 mimes it after a long pause (male line); the restaurant lights go out one by one"
       }
      ],
      "lines": [
@@ -2107,10 +2085,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Welcome to the merry-go-round. On the first horse: Microsoft. Remember the landlord?",
+       "text": "Investors do. And here's the strange part: some of them are also the suppliers. Welcome to the merry-go-round. First horse: Microsoft. Remember the landlord?",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 24
       },
       {
        "id": "L10.01.02",
@@ -2151,11 +2129,13 @@
      "intent": "how circular deals work, and why the price climbs",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.5,
      "show": [
       {
-       "text": "Nvidia (logo head) hands a suitcase to Altman; Altman hands it back for a tray of chips; at each turn the price tag on the merry-go-round grows",
-       "facts": []
+       "text": "Nvidia (logo head) hands a suitcase to Altman; Altman hands it back for a tray of chips; at each turn the price tag on the suitcase grows; small label \"NBC News: circular deals\"",
+       "facts": [
+        "F049"
+       ]
       },
       {
        "text": "a small boy opens the suitcase: inside, a photo of the suitcase",
@@ -2167,15 +2147,15 @@
      ],
      "beats": [
       {
-       "line": "L10.02.04",
-       "action": "the boy mimes it, tugging at the narrator's price tag (male line)"
+       "line": "L10.02.03",
+       "action": "the boy mimes it, tugging at the price tag (male line)"
       },
       {
-       "line": "L10.02.05",
+       "line": "L10.02.04",
        "action": "a big hand gives a thumbs up from outside the frame"
       },
       {
-       "line": "L10.02.06",
+       "line": "L10.02.05",
        "action": "the boy mimes it (male line)"
       }
      ],
@@ -2186,12 +2166,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI. And what does OpenAI mostly run on? Nvidia chips.",
+       "text": "Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI. The plan was later scaled back. But look at the shape of it.",
        "facts": [
         "F049"
        ],
        "keywords": [],
-       "words": 25
+       "words": 29
       },
       {
        "id": "L10.02.02",
@@ -2199,28 +2179,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So the money can go out as an investment, and come back as an order. NBC called deals like this circular.",
+       "text": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order.",
        "facts": [
         "F049"
        ],
        "keywords": [],
-       "words": 21
+       "words": 23
       },
       {
        "id": "L10.02.03",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The plan was later scaled back. But you get the idea.",
-       "facts": [
-        "F049"
-       ],
-       "keywords": [],
-       "words": 11
-      },
-      {
-       "id": "L10.02.04",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2231,7 +2198,7 @@
        "words": 5
       },
       {
-       "id": "L10.02.05",
+       "id": "L10.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2242,7 +2209,7 @@
        "words": 1
       },
       {
-       "id": "L10.02.06",
+       "id": "L10.02.05",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2253,7 +2220,7 @@
        "words": 6
       },
       {
-       "id": "L10.02.07",
+       "id": "L10.02.06",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2287,7 +2254,7 @@
        "facts": []
       },
       {
-       "text": "small label \"an analyst, to NBC News\"",
+       "text": "small label \"such deals can artificially prop up the value of the firms: an analyst, to NBC News\"",
        "facts": [
         "F050"
        ]
@@ -2300,26 +2267,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "One analyst told NBC that deals like these can artificially prop up the value of the companies. And that's one way to blow a bubble.",
-       "facts": [
-        "F050"
-       ],
+       "text": "Want to see a bubble being born? Take a lemonade stand. It earns a hundred dollars a year. Somebody buys it for a thousand.",
+       "facts": [],
        "keywords": [],
-       "words": 25
+       "words": 24
       },
       {
        "id": "L10.03.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Picture a lemonade stand. It earns a hundred dollars a year. Somebody buys it for a thousand.",
-       "facts": [],
-       "keywords": [],
-       "words": 17
-      },
-      {
-       "id": "L10.03.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2330,7 +2284,7 @@
        "words": 15
       },
       {
-       "id": "L10.03.04",
+       "id": "L10.03.03",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2353,7 +2307,7 @@
      "intent": "Altman himself saw it; both halves of his answer",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.5,
      "show": [
       {
        "text": "Altman holds his own bubble at arm's length and looks at it; small label \"Sam Altman, August 2025, via The Verge\"",
@@ -2418,10 +2372,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So the gum's real, and so is the air. How far can you blow?",
+       "text": "The gum's real, and so is the air. How far can you blow?",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 13
       }
      ]
     }
@@ -2554,29 +2508,39 @@
       {
        "id": "L11.02.02",
        "speaker": "NARRATOR",
-       "tone": "reveal",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But at the very top sits a little man with a whistle. The non-profit. It still appoints the whole board, and can replace anyone on it at any time. Though it's mostly the same people, Altman included.",
+       "text": "But at the very top sits a little man with a whistle: the non-profit. It can still replace the whole board, any time it likes.",
        "facts": [
-        "F029",
-        "F078"
+        "F029"
        ],
        "keywords": [],
-       "words": 37
+       "words": 25
       },
       {
        "id": "L11.02.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
-       "relaunch": true,
-       "text": "The box can still blow the whistle. But it holds shares, not cash.",
+       "relaunch": false,
+       "text": "One detail: the referee and the players are mostly the same people. Altman included.",
        "facts": [
-        "F028"
+        "F078"
        ],
        "keywords": [],
-       "words": 13
+       "words": 14
+      },
+      {
+       "id": "L11.02.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "So the donation box keeps the whistle. Somebody else gets the bill.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
       }
      ]
     }
@@ -2597,7 +2561,7 @@
      "intent": "feel what 45 billion means",
      "recon": false,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 0.5,
      "show": [
       {
        "text": "the counter flips from year to day, hour, second; label \"2026 forecast, The Information\"",
@@ -2618,7 +2582,7 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "So, that bill. Forty-five billion dollars this year, reportedly. That's five million an hour. Over fourteen hundred dollars a second.",
+       "text": "That bill, then. Forty-five billion dollars in 2026, reportedly. That's five million an hour. Over fourteen hundred dollars a second.",
        "facts": [
         "F034",
         "F064"
@@ -2656,14 +2620,15 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "a gauge goes past the red: \"+80% vs plan\"; the needle moves one notch",
+       "text": "a gauge goes past the red: \"+80% vs plan\"; one notch",
        "facts": [
         "F034"
        ]
       },
       {
-       "text": "next door, the Anthropic building is now taller; small label \"Fortune, 16 December 2026\"; notch",
+       "text": "sales sacks arrive late, small label \"end of November 2026\"; one notch; next door, the Anthropic building is now taller, small label \"about 1.6 times OpenAI's pace, end of October · Fortune\"; one notch",
        "facts": [
+        "F036",
         "F052"
        ]
       },
@@ -2682,7 +2647,7 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "It's reportedly about eighty percent more than planned. Click.",
+       "text": "The bill's reportedly about eighty percent over plan. Click.",
        "facts": [
         "F034"
        ],
@@ -2695,26 +2660,26 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Sales are growing, but late: at the end of November, almost a fifth behind OpenAI's own forecasts, says the Wall Street Journal. Click.",
+       "text": "Sales are growing, but almost a fifth behind forecast, says the Wall Street Journal. Click.",
        "facts": [
         "F036"
        ],
        "keywords": [],
-       "words": 23
+       "words": 15
       },
       {
        "id": "L12.02.03",
        "speaker": "NARRATOR",
-       "tone": "calm",
+       "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Remember the building next door? At the end of October, Fortune says, Anthropic was selling at about one point six times OpenAI's pace. It has a hungry kitchen too, with sixty billion dollars of burn forecast for the coming year. But still: click.",
+       "text": "And the building next door? Anthropic now sells more than OpenAI, Fortune says. Its kitchen is very hungry too. Still: click.",
        "facts": [
         "F052",
         "F074"
        ],
        "keywords": [],
-       "words": 43
+       "words": 21
       },
       {
        "id": "L12.02.04",
@@ -2722,7 +2687,7 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "So Altman passes the hat round. He wants up to twenty billion. In mid-December, the hat's filling, but it still isn't full.",
+       "text": "So Altman passes the hat round. He wants up to twenty billion. In mid-December, the hat's filling. But it isn't full. Click.",
        "facts": [
         "F038"
        ],
@@ -2758,7 +2723,7 @@
        ]
       },
       {
-       "text": "the needle stops one millimetre from the bubble",
+       "text": "the needle does not move here: it is already one millimetre from the bubble",
        "facts": []
       }
      ],
@@ -2769,12 +2734,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Even Nvidia slips. Between its October record and mid-December, its shares lose half their value. Then they win part of it back.",
+       "text": "And the company that sells everyone the ovens? From its October record, Nvidia's shares lose half their value in ten weeks. Then they win part of it back.",
        "facts": [
         "F061"
        ],
        "keywords": [],
-       "words": 22
+       "words": 28
       },
       {
        "id": "L12.03.02",
@@ -2782,12 +2747,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Why? Doubts about AI spending, but also a crisis at the top of the company, and fear of tougher rules.",
+       "text": "Doubts about AI spending, yes. But also a crisis at the top, and fear of tougher rules.",
        "facts": [
         "F062"
        ],
        "keywords": [],
-       "words": 20
+       "words": 17
       },
       {
        "id": "L12.03.03",
@@ -2827,6 +2792,12 @@
        "facts": []
       },
       {
+       "text": "on the rising road, a signpost: \"stock market, 2027?\"",
+       "facts": [
+        "F039"
+       ]
+      },
+      {
        "text": "the free-trial crowd walks past, phone in hand; label \"1.2 billion people a week, per OpenAI\"",
        "facts": [
         "F037"
@@ -2843,10 +2814,10 @@
       {
        "id": "L13.01.01",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Not so fast. This gentleman's seen it all before, and he's sure it'll burst.",
+       "text": "This gentleman says yes. He's seen it all before. But what if Altman's right?",
        "facts": [],
        "keywords": [],
        "words": 14
@@ -2857,12 +2828,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But look down the other road. One point two billion people use this thing every week.",
+       "text": "One point two billion people use this thing every week. OpenAI reportedly expects its revenue to triple in 2027, to a hundred and five billion dollars. It'd still burn another forty.",
        "facts": [
-        "F037"
+        "F037",
+        "F035"
        ],
        "keywords": [],
-       "words": 16
+       "words": 31
       },
       {
        "id": "L13.01.03",
@@ -2870,35 +2842,21 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "OpenAI reportedly expects its revenue to triple next year, to a hundred and five billion dollars. It'd still burn another forty. And its president says 2027 is the likeliest year to go public.",
-       "facts": [
-        "F035",
-        "F039"
-       ],
+       "text": "So here's the bet. Designing a smarter kitchen costs the same, whether it feeds ten people or the whole planet. Fill enough tables with people who pay, and the kitchen pays for itself.",
+       "facts": [],
        "keywords": [],
        "words": 33
       },
       {
        "id": "L13.01.04",
        "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Think of a railway. Laying the track is ruinous. But if the trains fill up, every ticket helps pay for the rails.",
-       "facts": [],
-       "keywords": [],
-       "words": 22
-      },
-      {
-       "id": "L13.01.05",
-       "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "That's the bet. Not that lunch is cheap. That one day, enough people pay for it.",
+       "text": "If.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 1
       }
      ]
     },
@@ -2913,7 +2871,7 @@
      "intent": "the gag that makes the point: he uses it too",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 0.5,
      "show": [
       {
        "text": "the Blasé turns his back, checks nobody's looking, and types on his phone: \"which way to the station?\"",
@@ -2941,10 +2899,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So what if Altman's right?",
+       "text": "And the professionals? Which road are they taking?",
        "facts": [],
        "keywords": [],
-       "words": 5
+       "words": 8
       }
      ]
     }
@@ -3033,9 +2991,10 @@
      "silence_s": 2.5,
      "show": [
       {
-       "text": "around the bubble, everyone who blows into it: one user in ten, companies, Amazon, Nvidia, SoftBank, Microsoft",
+       "text": "a huge donation box; one user in ten, companies, Amazon, Nvidia, SoftBank and Microsoft drop notes in, one after the other; it shrinks back to the 2015 size",
        "facts": [
-        "F077"
+        "F077",
+        "F001"
        ]
       },
       {
@@ -3068,12 +3027,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And what happens when they stop? OpenAI isn't broke: this autumn, it reportedly had over a hundred billion in cash. But it's living on other people's breath.",
+       "text": "And when they stop? At first, nothing. In autumn 2026, OpenAI reportedly had over a hundred billion in cash. At the pace of 2026, that's a little over two years. After that, the customers have to cover the kitchen.",
        "facts": [
-        "F076"
+        "F076",
+        "F079"
        ],
        "keywords": [],
-       "words": 27
+       "words": 39
       },
       {
        "id": "L14.02.03",
@@ -3081,10 +3041,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "It started with a donation box. In a way, it still has one. It just got a lot bigger.",
+       "text": "It started with a donation box. People still drop money in. Only now, they want it back.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 17
       }
      ]
     },
@@ -3138,9 +3098,9 @@
   }
  ],
  "stats": {
-  "words": 2087,
+  "words": 2022,
   "dialogue_share": 0.008,
-  "est_duration_s": 842.125,
+  "est_duration_s": 812.75,
   "wpm_used": 160
  }
 }

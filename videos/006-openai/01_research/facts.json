@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 5,
+ "version": 6,
  "sources": [
   {
    "id": "SRC01",
@@ -1625,6 +1625,29 @@
    "wording": null,
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F079",
+   "type": "estimate",
+   "claim": "At the 2026 pace of burn, $100 billion of cash lasts about 2.2 years",
+   "value": 2.2,
+   "unit": "years",
+   "as_of": "2026",
+   "quote": "OpenAI reportedly ended the third quarter with more than $100 billion on hand",
+   "source": "SRC30",
+   "locator": "computed from F034 and F076",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "A pace, not a prediction. Both inputs are press reports.",
+   "calc": {
+    "formula": "100 / 45",
+    "inputs": [
+     "F034",
+     "F076"
+    ],
+    "code": "calc/F079.py"
+   },
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1836,6 +1859,10 @@
   {
    "fact": "F078",
    "why": "independent script check C1 (2026-12-23)"
+  },
+  {
+   "fact": "F079",
+   "why": "added after the Braintrust: answer to « what happens when they stop » (2026-12-23)"
   }
  ]
 }
