@@ -5,6 +5,8 @@
 - `01_research/story_fr.html` (Franco's reading), `summary_fr.md`, `07_publish/shorts_fr.md` (6 Shorts, packaging proposed from Franco's list).
 - Characters: base 2.1, look `sticker3` (D-116). `005-character-ai` stays reserved.
 
+- English company document (history + business model, asked by Franco 2026-12-23): https://claude.ai/artifact/PR9bHkADzwU9Fa6Vu9ir2k. It holds figures NOT yet in `facts.json` (plan prices, 2025 cost lines, Microsoft terms of April 2026, older funding rounds): add and counter-check them before a script uses them.
+
 ## Waiting for Franco
 1. V1: verdict on the story, angle (1 recommended).
 2. Shorts plan: OK or changes. The 4-week Shorts test proposed on 2026-12-22 is **not** a recorded decision yet.
