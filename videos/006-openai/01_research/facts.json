@@ -1370,6 +1370,28 @@
    "wording": "Attribute both sides; never say fears \"have eased\" as a fact; no crash prediction.",
    "calc": null,
    "counter_check": "contested"
+  },
+  {
+   "id": "F064",
+   "type": "estimate",
+   "claim": "A $45 billion burn over 2026 is about $5.1 million an hour, or about $1,427 a second",
+   "value": 1427,
+   "unit": "USD per second",
+   "as_of": "2026",
+   "quote": null,
+   "source": "SRC16",
+   "locator": "computed from F034",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Forecast: \"reportedly\". The spoken \"about ten thousand dollars\" needs a sentence of about 7 seconds.",
+   "calc": {
+    "formula": "45e9 / 365 / 86400",
+    "inputs": [
+     "F034"
+    ],
+    "code": "calc/F064.py"
+   },
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1505,6 +1527,10 @@
   {
    "fact": "F063",
    "why": "added: state of the AI-bubble debate in December 2026 (2026-12-23)"
+  },
+  {
+   "fact": "F064",
+   "why": "added 2026-12-23: climbing calculation in scene L (Franco: « Ajoute tout »)"
   }
  ]
 }

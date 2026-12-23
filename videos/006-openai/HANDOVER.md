@@ -7,14 +7,14 @@
 - V1 approved 2026-12-23 (hook to redo, inspired by Crayon Capital kx_okFl98Vw), then V2 « Je valide tout »: hook v2 (restaurant, badge reveal of Altman), synopsis v2, the 3 choices, the characters. No score or minutes given.
 
 ## Done
-- Research: `01_research/facts.json` v3, 63 facts, 31 sources (Drive `videos/006-openai/sources/`), all checked independently. 2026-12-23: F034, F051, F058, F059 confirmed; F038, F060, F061, F062 corrected; F063 (bubble debate) added, contested = attribute both sides. Notes N0013–N0017. No sign, up to 23 December, that the round closed or the $45B was denied.
+- Research: `01_research/facts.json` v3, 64 facts, 31 sources (Drive `videos/006-openai/sources/`), all checked independently. 2026-12-23: F034, F051, F058, F059 confirmed; F038, F060, F061, F062 corrected; F063 (bubble debate) added, contested = attribute both sides. Notes N0013–N0017. No sign, up to 23 December, that the round closed or the $45B was denied.
 - `02_story/synopsis_fr.md` v2: gum bubble = value, donation box = cash. `02_story/scenes_template_fr.md` follows it (same letters A–M).
 - `03_cast/cast.json`: all `franco_ok`. Altman, Sutskever, Friar drawn (look `sticker3`), sheets on Drive `channel/characters/v11-openai/`; Franco: « Dessins OK » (2026-12-23). Friar has brown hair (photo), not blonde as described at V2. Microsoft and Nvidia = `company:` heads (D-118).
 - Reference: `research_notes/concurrence/crayon_ai_bubble_2026-12-23_fr.md`. Company document: https://claude.ai/artifact/PR9bHkADzwU9Fa6Vu9ir2k
 - Demo of the donation box (`PlainDemo`, stand-in set, no sound): Drive `channel/characters/v8-anonymous/`.
 
 ## Next step
-1. Scenes: first draft by the agent in `02_story/scenes_template_fr.md`, at Franco's request (2026-12-23); he corrects and approves it. Do not open block C before his OK.
+1. Scenes: first draft by the agent in `02_story/scenes_template_fr.md`, at Franco's request (2026-12-23); with invented dialogues and narrator jokes added (« Ajoute tout »). Waiting for his OK on the whole. F064 (cost per second) is computed, to be checked with the script. Do not open block C before his OK.
 2. Then a new session, block C (script; the hook text is in the synopsis).
 
 ## Watch
