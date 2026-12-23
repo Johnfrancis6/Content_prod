@@ -19,6 +19,7 @@
 3. After his OK: draw the 4 characters (look `sticker3`, `CARI` traits, sheets to Franco), then his scenes in `scenes_template_fr.md`. Block C only when the scenes are in.
 
 ## Watch
+- D-119: real people wear a name badge; reveal zoom once per person (Altman proposed in B, see scenes template). New real characters: `real_person: true` and full name.
 - D-118: logo-headed companies for partner scenes. Proposed to Franco (no answer yet): Microsoft in D, F, J instead of Nadella (then not drawn), Nvidia in J instead of Jensen Huang. Once he agrees, update `cast.json` and the scenes template. Shorts have their own session: do not touch `07_publish/shorts/` or `shorts_fr.md`.
 - Accounts are leaked: attribute on screen. $45B is a forecast. F051: "including stock-based pay". F049: the $100B plan was scaled back. Never add R&D and Microsoft costs.
 - Nvidia's fall (F061, F062): 50% from its 6 October record to 15 December, partly recovered since; never as caused by the bubble alone; no mention of its CEO's private life. F060: both halves of Altman's answer. No crash prediction.

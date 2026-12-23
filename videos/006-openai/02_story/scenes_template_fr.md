@@ -16,6 +16,7 @@
 - **Où** : petit bureau, boîte à dons sur la table
 - **Qui** : Altman, Musk, figurants
 - **Ce qui se passe** : 
+- **Badge (D-119, proposé)** : zoom sur le badge de la veste : « Il s'agissait de Sam Altman. » Une seule fois par personne ; Musk ici ou en C, Sutskever en C, Sarah Friar en I.
 - **Réplique clé** : « Un milliard promis… 133 millions dans la boîte. »
 - **Faits** : F001 F002 F003
 - **Tes ajouts** : 
