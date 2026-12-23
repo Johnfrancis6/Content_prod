@@ -124,5 +124,47 @@
   "evidence": "sources/ copies, 2026-12-22",
   "reason": null,
   "closed_by": "A1"
+ },
+ {
+  "id": "N0010",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A1",
+  "target": "01_research/facts.json F043",
+  "severity": "minor",
+  "problem": "Source says the API was announced in 2020 and 'would form the heart of its first commercial product'; it does not say launched.",
+  "status": "closed",
+  "resolution": "Claim corrected.",
+  "evidence": "sources/ copies, 2026-12-23",
+  "reason": null,
+  "closed_by": "A1"
+ },
+ {
+  "id": "N0011",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A1",
+  "target": "01_research/facts.json F049",
+  "severity": "minor",
+  "problem": "'Up to $100 billion' matches NBC (6 Oct 2025), but the claim omits that the plan was later scaled back (SRC09, Wikipedia). Deal was announced weeks before the article, so as_of should be 2025-09. NBC itself uses 'circular' in its headline; prefer that to unnamed 'critics'.",
+  "status": "closed",
+  "resolution": "Claim corrected.",
+  "evidence": "sources/ copies, 2026-12-23",
+  "reason": null,
+  "closed_by": "A1"
+ },
+ {
+  "id": "N0012",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A1",
+  "target": "01_research/facts.json F053",
+  "severity": "minor",
+  "problem": "42% matches, and web coverage of the WSJ agrees, but it is a position at end of November, not a final Q4 result. Web coverage also reports OpenAI answered that its business run rate doubled in Q3.",
+  "status": "closed",
+  "resolution": "Claim corrected.",
+  "evidence": "sources/ copies, 2026-12-23",
+  "reason": null,
+  "closed_by": "A1"
  }
 ]

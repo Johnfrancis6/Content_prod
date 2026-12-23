@@ -1,0 +1,293 @@
+{
+ "video": "006-openai",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "53039cc",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "Z"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "Sam Altman",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the optimist who always needs more money",
+    "temperament": "hopeful, persuasive, worried when the counter runs",
+    "real_person": true,
+    "tier": "key",
+    "speech": "none"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Sam Altman, caricature: slim face, very big round light eyes, tousled short brown hair with messy fringe, raised brows, long narrow nose, small chin; plain grey crew-neck sweater, jeans. Default expression: hopeful, slightly worried. Prop: the donation box. Traits to confirm on public photos before drawing."
+  },
+  {
+   "id": "CH02",
+   "label": "Elon Musk",
+   "base_id": "elon-musk",
+   "status": "franco_ok",
+   "story": {
+    "archetype": "the backer who wants the big chair",
+    "temperament": "imposing, impatient, theatrical",
+    "real_person": true,
+    "tier": "key",
+    "speech": "none"
+   },
+   "scenes": [
+    "B",
+    "C"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH03",
+   "label": "Ilya Sutskever",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the scientist torn by doubt",
+    "temperament": "grave, sincere, conflicted",
+    "real_person": true,
+    "tier": "key",
+    "speech": "none"
+   },
+   "scenes": [
+    "C",
+    "G"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Ilya Sutskever, caricature: broad forehead, nearly bald with short dark hair on the sides, heavy dark brows, intense deep-set eyes, stubble; dark plain T-shirt. Default expression: grave. Traits to confirm on public photos before drawing."
+  },
+  {
+   "id": "CH04",
+   "label": "Satya Nadella",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the calm landlord who also sells the electricity",
+    "temperament": "calm, smiling, always ahead",
+    "real_person": true,
+    "tier": "key",
+    "speech": "none"
+   },
+   "scenes": [
+    "D",
+    "F",
+    "J"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Satya Nadella, caricature: slim oval head, shaved scalp, thin dark-rimmed rectangular glasses, short grey beard shadow, warm brown skin, calm smile; navy blazer over a grey tee. Prop: a big key ring. Traits to confirm on public photos before drawing."
+  },
+  {
+   "id": "CH05",
+   "label": "Sarah Friar",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the finance chief who counts every chip",
+    "temperament": "precise, energetic",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "I"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "female voice, one real quote (SRC06)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Sarah Friar, caricature: light skin, shoulder-length blonde hair, bright smile, strong brows; plain bright blazer. Prop: a long receipt. Traits to confirm on public photos before drawing."
+  },
+  {
+   "id": "CH06",
+   "label": "Jensen Huang",
+   "base_id": "jensen-huang",
+   "status": "franco_ok",
+   "story": {
+    "archetype": "the chip seller who also invests",
+    "temperament": "enthusiastic showman",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "J"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH07",
+   "label": "The Investor",
+   "base_id": "investor",
+   "status": "franco_ok",
+   "story": {
+    "archetype": "fills the box, then hesitates",
+    "temperament": "greedy, then cautious",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "D",
+    "K",
+    "L"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH08",
+   "label": "The Engineer",
+   "base_id": "engineer",
+   "status": "franco_ok",
+   "story": {
+    "archetype": "rebuilds the kitchen every year",
+    "temperament": "tireless, slightly overwhelmed",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "I"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH09",
+   "label": "The Blasé",
+   "base_id": "blase",
+   "status": "franco_ok",
+   "story": {
+    "archetype": "the viewer's doubt",
+    "temperament": "dry, unimpressed",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "M"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  }
+ ]
+}

@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "path": "07_publish/thumbnails/thumb_A_v1.png",
+  "sha256": "c8aec972751acf833f1709f15afe6ae7b8592cc4c73f0c42456adf2973bd1516",
+  "drive_id": "1LUdwN_InVYsSDXSgZA_PlOChjvU6OZ92",
+  "added": "2026-12-23",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/006-openai/07_publish/thumbnails/prompts/A.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_B_v1.png",
+  "sha256": "1942e7a77c7710e74adfc6d85dbcefe1a2562718fb527d1de36f9f23672aad47",
+  "drive_id": "1yDy39FHujf81PcwKqttHHBYZpq0ttsCb",
+  "added": "2026-12-23",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/006-openai/07_publish/thumbnails/prompts/B.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_C_v1.png",
+  "sha256": "4c4727d537b3e331a042215c4f2631f8ad5be0e4bc832755d1855ca9d9f23685",
+  "drive_id": "1sa0oP7fC4fot8QLco6003tByCNTWMY4y",
+  "added": "2026-12-23",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/006-openai/07_publish/thumbnails/prompts/C.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_A_v2.png",
+  "sha256": "45cbbaeaac85b3a847702e438887b4cf3e511d7fa1f2383d5b87830c3e99db2a",
+  "drive_id": "1VsZJoVVRL45w3dOz2LziI8_4mtKIE2-V",
+  "added": "2026-12-23",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/006-openai/07_publish/thumbnails/prompts/A.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_A_v3.png",
+  "sha256": "b4eebdeee1f768eea2425162c75b0e61e5ee2ce091d67ea60940d72a09c1239d",
+  "drive_id": "1HRFaoDZ_j4GyJofmLvnGPSWAmpMxFWl0",
+  "added": "2026-12-23",
+  "by": "agent (thumb_A_v1 retouched: falling line)"
+ }
+]
