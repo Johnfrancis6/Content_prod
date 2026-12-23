@@ -1,19 +1,19 @@
 {
  "video": "006-openai",
- "stage": "block_C_script",
+ "stage": "block_C_voice",
  "locks": {
   "facts": 6,
-  "script": null,
+  "script": 7,
   "audio": null,
   "picture": null,
   "mix": null
  },
- "waiting_for": "Franco: script edits in the Google Doc, then OK for the voices",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-23T23:27:00Z"
+ "updated": "2026-12-23T23:31:29Z"
 }

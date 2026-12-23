@@ -754,5 +754,19 @@
   "evidence": "chat, 2026-12-23; hook_sha256=883bb50c318f050a94928a88ce6fe0138c9e225eba4327ecc9683f19a8699dba",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0055",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/script.md",
+  "severity": "minor",
+  "problem": "Script approved: « Script OK ». No edit made in the Google Doc. Told that the \"loses money on lunch\" joke stays unless he objects.",
+  "status": "closed",
+  "resolution": "script.json v7 locked; joke kept.",
+  "evidence": "chat, 2026-12-23",
+  "reason": null,
+  "closed_by": "A2"
  }
 ]
