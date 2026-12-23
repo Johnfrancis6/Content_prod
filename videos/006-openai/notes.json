@@ -712,5 +712,33 @@
   "evidence": "02_story/braintrust_C1.md, 2026-12-23",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0052",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "02_story/script.md B14.02",
+  "severity": "major",
+  "problem": "two years of cash hold only if investors stop, not customers",
+  "status": "closed",
+  "resolution": "applied",
+  "evidence": "02_story/factcheck_C1.md, second pass, 2026-12-23",
+  "reason": null,
+  "closed_by": "A2"
+ },
+ {
+  "id": "N0053",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "01_research/facts.json F078",
+  "severity": "minor",
+  "problem": "\"except one\" may be out of date",
+  "status": "closed",
+  "resolution": "applied: claim reworded",
+  "evidence": "02_story/factcheck_C1.md, second pass, 2026-12-23",
+  "reason": null,
+  "closed_by": "A2"
  }
 ]

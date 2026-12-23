@@ -1,30 +1,29 @@
-# 006-openai — handover (block B closed, 2026-12-23)
+# 006-openai — handover (block C, session 1: script waiting for Franco, 2026-12-23)
 
 ## Franco's decisions
-- 2026-12-23 « je commencerai par la video de openai(long format) »: long video first, Shorts after (`07_publish/shorts_fr.md`, plan not validated).
-- 2026-12-23 « chiwgome et synopsis »: thumbnail **F** (`thumb_F_v1.png`, bubble gum + needle); synopsis adapted to the AI bubble, with the 3 proposals (13–14 min, 4 chapters, Altman's tweet). D and E kept for a thumbnail test.
-- D-117: unnamed people = `anon(seed)` in black and white; care for animation, interactions, objects.
-- V1 approved 2026-12-23 (hook to redo, inspired by Crayon Capital kx_okFl98Vw), then V2 « Je valide tout »: hook v2 (restaurant, badge reveal of Altman), synopsis v2, the 3 choices, the characters. No score or minutes given.
+- Long video first; thumbnail **F** (gum bubble + needle), title "Sam Altman's $45 Billion Problem"; D and E kept for a thumbnail test.
+- V1 and V2 approved 2026-12-23 (« Je valide tout »); hook text approved word for word (synopsis v2 table); characters « Dessins OK »; scenes approved (« Ajoute tout », « Lance le script »).
 
 ## Done
-- Research: `01_research/facts.json` v3, 64 facts, 31 sources (Drive `videos/006-openai/sources/`), all checked independently. 2026-12-23: F034, F051, F058, F059 confirmed; F038, F060, F061, F062 corrected; F063 (bubble debate) added, contested = attribute both sides. Notes N0013–N0017. No sign, up to 23 December, that the round closed or the $45B was denied.
-- `02_story/synopsis_fr.md` v2: gum bubble = value, donation box = cash. `02_story/scenes_franco_fr.md` follows it (same letters A–M).
-- `03_cast/cast.json`: all `franco_ok`. Altman, Sutskever, Friar drawn (look `sticker3`), sheets on Drive `channel/characters/v11-openai/`; Franco: « Dessins OK » (2026-12-23). Friar has brown hair (photo), not blonde as described at V2. Microsoft and Nvidia = `company:` heads (D-118).
-- Reference: `research_notes/concurrence/crayon_ai_bubble_2026-12-23_fr.md`. Company document: https://claude.ai/artifact/PR9bHkADzwU9Fa6Vu9ir2k
-- Demo of the donation box (`PlainDemo`, stand-in set, no sound): Drive `channel/characters/v8-anonymous/`.
+- `02_story/script.md` v3 → `script.json` v5 (`wd-validate convert` OK): 14 parts, 41 blocks, 140 lines, 2,024 words, ≈ 814 s (13 min 34 s) at 160 wpm + silences. Hook ends at 38.5 s, unchanged.
+- `02_story/script_fr.md`: same 140 lines in French. `script_changes_fr.md`: changes and reasons.
+- Checks (independent subagents): `factcheck_C1.md` (first pass 7 major, 12 minor; second pass 1 major, 2 minor), `braintrust_C1.md` (8 major, 6 minor). Every note applied or refused with a reason in `notes.json` N0019–N0053; none open.
+- `facts.json` v6: F064–F079 checked. Friar (CH05) = female voice, `speech: free`.
+- Google Doc for Franco (French to edit, English for reference): https://docs.google.com/document/d/1lixp2Yu36jORarldOxHnfVo-YIRmj_Y2cXobxnw4sQY/edit
 
-## Next step (new session « 006-openai · C 1 », block C session 1)
-Scenes approved by Franco 2026-12-23 (« Lance le script »): `02_story/scenes_franco_fr.md`, first draft by the agent at his request, dialogues and narrator jokes added (« Ajoute tout »).
-1. English script from these scenes; hook text = synopsis v2 table (approved). Target 13–14 min; L is the first scene to cut.
-2. Independent check of the text, including F064 (cost per second, not checked yet); then Braintrust once.
-3. Script to Franco (jokes and hook first) before any voice.
+## Waiting for Franco
+1. His edits in the Google Doc, then « script OK ».
+2. Hook dates: "this year" and "this spring" become wrong if the video is published in 2027. Proposal: "in 2026" and "in spring 2026".
+3. "For a company that loses money on lunch": approved joke, a little inexact (the kitchen makes the loss, not the meal). Alternative: "For a restaurant that spends two sixty to make one."
+
+## Next step
+1. Read the Google Doc, compare with `script_fr.md`, carry his edits into `script.md` and `script_fr.md`, convert; quick check of any new fact. `script_changes_fr.md` updated.
+2. Then session 2, the voices (block C step 2). **No voice before his OK.**
 
 ## Watch
-- Invented dialogues: B, D, I, J (scene I = Altman by the narrator + Friar by the female voice: Franco approved it on 2026-12-23, after D-111 amended "no dialogue between them"; keep it for this scene only). Scene I (Altman / Friar meeting) must read as an acted scene; on screen: $2.60 = 2025, nine out of ten = 2026. "Ten thousand dollars" (L) is true only if the sentence lasts ≈ 7 s. G: Sutskever did sign the letter (SRC10, SRC12).
-- D-119: real people wear a name badge; reveal zoom once per person (Altman in the hook, A). New real characters: `real_person: true` and full name.
+- "Ten thousand dollars" (B12.01): the recorded sentence must last 6.6 to 7.7 s; longer = change the figure.
+- Male lines = narrator, lowered ≈ 1.5 semitones (beats "male line"). Scene I (B09.04): acted scene, clapperboard, closed restaurant; the female voice there is approved for this scene only.
+- Leaked accounts and forecasts attributed; F051 "including stock-based pay"; Nvidia's fall never caused by the bubble alone; no private life; no crash prediction.
+- D-119: badge once per person (Altman A, Musk and Sutskever C, Friar I). D-117: unnamed people black and white. Look `sticker3`.
+- Do not copy Crayon Capital's poker table, pump, hockey stick, red curtain, giants inflating the bubble, or lines.
 - Shorts have their own session: do not touch `07_publish/shorts/` or `shorts_fr.md`.
-- Accounts are leaked: attribute on screen. $45B is a forecast. F051: "including stock-based pay". F049: the $100B plan was scaled back. Never add R&D and Microsoft costs.
-- Nvidia's fall (F061, F062): 50% from its 6 October record to 15 December, partly recovered since; never as caused by the bubble alone; no mention of its CEO's private life. F060: both halves of Altman's answer. No crash prediction.
-- OpenAI logo and thumbnail F: needle tip slightly over the bubble, minor.
-- Look `sticker3`, base 2.1 (D-116). Voices: D-111 amended (female voice = Sarah Friar's line only).
-- Do not copy Crayon Capital's poker table, bubble pump, hockey stick or lines.

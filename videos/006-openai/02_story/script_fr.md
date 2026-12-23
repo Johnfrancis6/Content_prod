@@ -293,7 +293,7 @@
 **À l'image :** une énorme boîte à dons. Un utilisateur sur dix, les entreprises, Amazon, Nvidia, SoftBank, Microsoft y glissent des billets. L'aiguille touche presque la bulle… et s'arrête. Tout disparaît, sauf la petite boîte de 2015, vide.
 
 - Alors, qui paie ? Un utilisateur sur dix. Beaucoup d'entreprises. Et des investisseurs qui croient à demain : Amazon, Nvidia, SoftBank, Microsoft.
-- Et quand ils arrêtent ? Au début, rien. À l'automne 2026, OpenAI avait plus de cent milliards en caisse, selon la presse. Au rythme de 2026, ça tient un peu plus de deux ans. Après, il faut que les clients paient la cuisine.
+- Et quand les investisseurs arrêtent ? Au début, peut-être rien. À l'automne 2026, OpenAI avait plus de cent milliards en caisse, selon la presse. Au rythme de 2026, ça tient un peu plus de deux ans. Après, il faut que les clients paient la cuisine.
 - Tout a commencé avec une boîte à dons. Les gens y mettent toujours de l'argent. Sauf que maintenant, ils veulent le récupérer.
 
 **À l'image :** Altman ramasse la boîte, regarde par la fente, puis nous regarde. Noir. Une pièce tombe dans une boîte.

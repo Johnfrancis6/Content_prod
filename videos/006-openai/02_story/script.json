@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 4,
+ "version": 5,
  "locked": false,
  "sections": [
   {
@@ -3027,13 +3027,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And when they stop? At first, nothing. In autumn 2026, OpenAI reportedly had over a hundred billion in cash. At the pace of 2026, that's a little over two years. After that, the customers have to cover the kitchen.",
+       "text": "And when the investors stop? At first, maybe nothing. In autumn 2026, OpenAI reportedly had over a hundred billion in cash. At the pace of 2026, that's a little over two years. After that, the customers have to cover the kitchen.",
        "facts": [
         "F076",
         "F079"
        ],
        "keywords": [],
-       "words": 39
+       "words": 41
       },
       {
        "id": "L14.02.03",
@@ -3098,9 +3098,9 @@
   }
  ],
  "stats": {
-  "words": 2022,
+  "words": 2024,
   "dialogue_share": 0.008,
-  "est_duration_s": 812.75,
+  "est_duration_s": 813.5,
   "wpm_used": 160
  }
 }

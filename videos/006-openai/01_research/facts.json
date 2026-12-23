@@ -1613,7 +1613,7 @@
   {
    "id": "F078",
    "type": "fact",
-   "claim": "The directors of the OpenAI foundation, among them Sam Altman, also sit on the company board, except one who is a non-voting observer",
+   "claim": "Most directors of the OpenAI foundation, among them Sam Altman, also sit on the company board (at the October 2025 closing: all but one, a second to leave within a year)",
    "value": null,
    "unit": null,
    "as_of": "2025-10-28",
@@ -1647,7 +1647,7 @@
     ],
     "code": "calc/F079.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],

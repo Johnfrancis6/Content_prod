@@ -639,7 +639,7 @@ NARRATOR (calm): And a pop isn't always the end. The internet had its own bubble
 > sound: everything stops
 
 NARRATOR (calm): So who's paying? One user in ten [F037]. A lot of companies [F032]. And investors who believe in tomorrow: Amazon, Nvidia, SoftBank, Microsoft [F077].
-NARRATOR (tension): And when they stop? At first, nothing. In autumn 2026, OpenAI reportedly had over a hundred billion in cash [F076]. At the pace of 2026, that's a little over two years [F079]. After that, the customers have to cover the kitchen.
+NARRATOR (tension): And when the investors stop? At first, maybe nothing. In autumn 2026, OpenAI reportedly had over a hundred billion in cash [F076]. At the pace of 2026, that's a little over two years [F079]. After that, the customers have to cover the kitchen.
 NARRATOR (reveal): It started with a donation box. People still drop money in. Only now, they want it back.
 
 ### B14.03 · The coin

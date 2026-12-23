@@ -103,3 +103,33 @@ Checked: `script.md` v1 (all spoken lines and on-screen labels), `facts.json` v4
 ## Blocks with no problem
 
 B01.01, B01.02, B01.03, B01.04, B02.01, B02.02, B02.03, B03.03, B04.02, B04.03, B05.01, B06.01, B06.02, B07.01, B07.04, B08.02, B08.03, B09.02, B09.03, B09.04, B10.01, B10.04, B12.03, B13.02, B14.01, B14.03.
+
+## Second pass (v3)
+
+Checked: F075 to F079 and the changed lines and labels of the 19 blocks listed by the coordinator (`script.md` v3, `facts.json` v6). Verdict: **0 blocking, 1 major, 2 minor**. All 7 major notes of the first pass are resolved.
+
+**Facts**
+- **F075 · confirmed.** SRC17, verbatim; the same article calls advertising "a newer line" of revenue.
+- **F076 · confirmed as reported.** SRC30, verbatim. The figure comes from The Information, relayed by Investing.com, then TechTimes: keep "reportedly".
+- **F077 · confirmed.** SRC05, verbatim.
+- **F078 · corrected (claim, not quote).** The quote is verbatim, but "except one" may be out of date: see note 21.
+- **F079 · confirmed.** Recalculated: 100 / 45 = 2.2. It holds only if the burn stays at 45, so only if customers keep paying: see note 20.
+
+**20. B14.02, line "And when they stop? At first, nothing."**
+- Problem: "they" refers to everybody just listed: users, companies and investors. The two years are only true if the investors stop and the customers go on paying. If the customers stop too, the revenue goes and the cash runs out much sooner. "At first, nothing" is also a flat prediction.
+- Evidence: the $45 billion burn (F034) is what is left after revenue of about $35 billion for 2026 (F035, SRC16).
+- Severity: major (it is the answer to the hook).
+- Proposed: `And when the investors stop? At first, maybe nothing. In autumn 2026, OpenAI reportedly had over a hundred billion in cash [F076].` The next two sentences stay.
+
+**21. F078, claim "except one who is a non-voting observer"**
+- Problem: true at the closing of October 2025, not certain in December 2026.
+- Evidence: SRC08: "Within one year of the recapitalization, a second Foundation director will also transition to serving exclusively on the Foundation Board and as a non-voting observer to the Group board."
+- Severity: minor. The spoken line of B11.02 ("mostly the same people") is right as it is.
+- Proposed claim: `…also sit on the company board, except one non-voting observer (a second was due to follow by October 2026)`.
+
+**22. B11.01, "For a company that loses money on lunch [F027]." (note 15, still open)**
+- Problem: only the fact id changed. F027 shows a loss overall, not on the meals; B09.01 gives 57 cents of meals for each dollar earned.
+- Severity: minor.
+- Proposed: `For a company that spends more than it earns [F027].`
+
+Checked, no problem: B03.02, B04.01, B04.03, B07.01, B07.02, B07.04, B08.01, B08.02, B09.01, B09.03, B10.01, B10.02, B10.03, B11.02, B12.01, B12.02, B12.03 (6 October to 15 December is exactly ten weeks), B13.01.
