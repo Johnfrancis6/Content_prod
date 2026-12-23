@@ -171,15 +171,15 @@
     "temperament": "precise, energetic",
     "real_person": true,
     "tier": "tertiary",
-    "speech": "none"
+    "speech": "free"
    },
    "scenes": [
     "I"
    ],
-   "voice_group": null,
+   "voice_group": "FEMALE",
    "voice": {
-    "brief": "female voice, one real quote (SRC06)",
-    "status": "not_needed"
+    "brief": "female voice EN (channel/female/, D-111): one real quote (F065) + 2 invented lines in the acted meeting (scene I)",
+    "status": "draft"
    },
    "look": {
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",

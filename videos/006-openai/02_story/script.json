@@ -1,0 +1,3131 @@
+{
+ "video": "006-openai",
+ "version": 2,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "A · The hook",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "The all-you-can-eat restaurant",
+     "where": "a bright restaurant with a buffet, street door",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "we step into a scene everybody understands",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "the owner, seen from behind, opens the door; a black-and-white crowd nearly knocks him over",
+       "facts": []
+      },
+      {
+       "text": "sign on the window: \"ALL YOU CAN EAT · $200 / month\"",
+       "facts": [
+        "F059"
+       ]
+      },
+      {
+       "text": "plates pile up into a leaning tower; he holds it with one finger and smiles at a customer; the till empties through its bottom",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "crowd, plates, till"
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Imagine a restaurant. All you can eat, two hundred dollars a month.",
+       "facts": [
+        "F059"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Customers love it. They eat so much… you lose money.",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "The badge",
+     "where": "the same restaurant",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the restaurant is ChatGPT, the owner is Altman",
+     "recon": true,
+     "hook": true,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the dishes turn into chat bubbles; the owner turns round, worried",
+       "facts": []
+      },
+      {
+       "text": "badge reveal: \"Sam ALTMAN\"",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L01.02.02",
+       "action": "camera zooms on the badge, still, then back to his face"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now swap the food for ChatGPT. In early 2025, that was his problem.",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Sam Altman.",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      }
+     ]
+    },
+    {
+     "id": "B01.03",
+     "context": "The counter",
+     "where": "the till, which becomes a money counter",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the size of the problem, which is the title",
+     "recon": false,
+     "hook": true,
+     "show": [
+      {
+       "text": "the counter runs wild, Altman tries to hold the drawer shut; small label \"forecast for 2026, The Information\"",
+       "facts": [
+        "F034"
+       ]
+      }
+     ],
+     "sound": [
+      "ticking that speeds up"
+     ],
+     "lines": [
+      {
+       "id": "L01.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars this year.",
+       "facts": [
+        "F034"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L01.03.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "A hundred and twenty-three million a day.",
+       "facts": [
+        "F057"
+       ],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    },
+    {
+     "id": "B01.04",
+     "context": "The bubble",
+     "where": "the restaurant, the bubble takes the whole frame (thumbnail shot)",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "contradiction, surprise, then the question of the video",
+     "recon": false,
+     "hook": true,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "to calm down, Altman blows his gum: the pink \"AI\" bubble fills the screen",
+       "facts": []
+      },
+      {
+       "text": "in the bubble, the reflection of a small cardboard donation box",
+       "facts": []
+      },
+      {
+       "text": "a needle comes in from the edge and almost touches the bubble; cut to black",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "rubber stretching, then everything stops"
+     ],
+     "lines": [
+      {
+       "id": "L01.04.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And this spring, investors valued it at eight hundred and fifty-two billion.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L01.04.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The strangest part? It started as a non-profit, living on donations.",
+       "facts": [
+        "F001",
+        "F002"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L01.04.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So who's paying for all this? And what happens when they stop?",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "B · The donation box",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "A box with no price tag",
+     "where": "a small office, a table, 2015",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the starting point: an AI for everyone, no profit",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "black chapter card \"THE DONATION BOX\", then the office",
+       "facts": []
+      },
+      {
+       "text": "Altman sets a brand-new cardboard box exactly in the middle of the table, moves it one centimetre, very proud",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "December 2015. A small team has a very big idea: build artificial intelligence for everyone.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "No shareholders to please. No profit to chase. Just a donation box.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "The giant cheque",
+     "where": "the same office",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "promised money is not money",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Musk and black-and-white donors carry in a giant cheque: \"$1 billion\"; it doesn't fit the slot; they clap and carry it out again",
+       "facts": [
+        "F002"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L02.02.02",
+       "action": "a donor mimes it (male line)"
+      },
+      {
+       "line": "L02.02.03",
+       "action": "CH01 mimes it, hand out (male line)"
+      },
+      {
+       "line": "L02.02.04",
+       "action": "the donor mimes it, already leaving (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The backers, Elon Musk among them, make a promise.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We're giving you one billion dollars!\"",
+       "facts": [
+        "F002"
+       ],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Great. Can I have it?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L02.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We said giving. We didn't say when.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    },
+    {
+     "id": "B02.03",
+     "context": "One coin",
+     "where": "the same office, calendar pages fly to 2021",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "133 million, not a billion",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "Altman shakes the box; one coin falls out, rolls away, and he chases it on all fours",
+       "facts": []
+      },
+      {
+       "text": "label \"received by 2021: $133 million\"",
+       "facts": [
+        "F003"
+       ]
+      }
+     ],
+     "sound": [
+      "a coin that rolls for far too long"
+     ],
+     "lines": [
+      {
+       "id": "L02.03.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "By 2021, a hundred and thirty-three million had come in.",
+       "facts": [
+        "F003"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L02.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's like a friend who promises to bring dinner, and shows up with the bread.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L02.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "You can still do a lot with that much bread. Unless you're feeding a computer.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "C · The big chair",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "The hungry computer",
+     "where": "the office, 2017; a computer in the corner with a mouth",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the viewer learns why AI needs so much money",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the computer swallows books, then photos, then the banknotes from the box, and burps; Altman pulls his sleeve out of its mouth",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "chewing, fans that get louder"
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Because AI learns by eating. You feed it examples, mountains of them, and rows of chips chew through them day and night.",
+       "facts": [],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The more it eats, the better it tends to get. So you feed it more.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's a teenager with a power cord.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L03.01.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And by 2017, OpenAI has done the maths on the groceries. It'll need billions.",
+       "facts": [
+        "F070"
+       ],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "One chair",
+     "where": "a meeting room, one huge armchair, no other seat",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH03"
+     ],
+     "intent": "big money brings the question of control",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Musk sits down, feet on the table; badge reveal: \"Elon MUSK\"",
+       "facts": []
+      },
+      {
+       "text": "Altman and Sutskever stay standing; badge reveal: \"Ilya SUTSKEVER\"",
+       "facts": []
+      },
+      {
+       "text": "small label \"email, September 2017, published by OpenAI\"",
+       "facts": [
+        "F005"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L03.02.03",
+       "action": "CH02 mimes the words (male line)"
+      },
+      {
+       "line": "L03.02.05",
+       "action": "CH01 and CH03 look at each other, then shake their heads together"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "And when somebody has to find billions, a new question walks in. Who gets the big chair?",
+       "facts": [
+        "F070"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Elon Musk has a suggestion.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"I would unequivocally have initial control of the company.\"",
+       "facts": [
+        "F005"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L03.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Translation: mine.",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      },
+      {
+       "id": "L03.02.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Altman says no. So does one of the top scientists, Ilya Sutskever. OpenAI's version: nobody should hold the wheel alone.",
+       "facts": [
+        "F006"
+       ],
+       "keywords": [],
+       "words": 20
+      }
+     ]
+    },
+    {
+     "id": "B03.03",
+     "context": "The door handle",
+     "where": "the meeting room door, then a court counter, 2026",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "Musk leaves; the 2026 trial in one sentence",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Musk slams the door; the handle stays in his hand",
+       "facts": []
+      },
+      {
+       "text": "2026: he comes back with a huge file; the court shutter drops in front of his nose",
+       "facts": [
+        "F033"
+       ]
+      }
+     ],
+     "sound": [
+      "door, then a tiny counter bell"
+     ],
+     "lines": [
+      {
+       "id": "L03.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In February 2018, Musk leaves the board. The official reason is a possible conflict with Tesla. Later reports say: the chair.",
+       "facts": [
+        "F007"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L03.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "He'll be back, with lawyers. In 2026, a court throws the case out: filed too late. His side says it will appeal.",
+       "facts": [
+        "F033"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L03.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "So one of the richest backers is out the door. And in the corner, the computer's still hungry.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "D · The lid",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "A profit with a lid",
+     "where": "the office, 2019; a safe lid marked \"MAX 100x\" [F009]",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH07"
+     ],
+     "intent": "how a non-profit lets investors in",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Altman screws a safe lid onto the cardboard box; the Investor counts on his fingers, runs out of fingers, takes off a shoe",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L04.01.03",
+       "action": "CH07 mimes it (male line)"
+      },
+      {
+       "line": "L04.01.04",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L04.01.05",
+       "action": "CH07 mimes it, almost fainting (male line)"
+      },
+      {
+       "line": "L04.01.06",
+       "action": "CH01 mimes it, hand on heart (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "2019. How do you keep a donation box, and still let investors in?",
+       "facts": [
+        "F008"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "You put a lid on the profit. OpenAI creates a company under the non-profit. Investors can earn money, up to a limit.",
+       "facts": [
+        "F008",
+        "F009"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"How much can I make?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L04.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Only a hundred times your money.\"",
+       "facts": [
+        "F009"
+       ],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L04.01.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Only?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L04.01.06",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We're a non-profit. We have principles.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L04.01.07",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Put in ten dollars, and you can take out a thousand. Anything above that goes to the non-profit.",
+       "facts": [
+        "F009",
+        "F067"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L04.01.08",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "As limits go, it's a speed limit for rockets.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "The landlord",
+     "where": "the office; a wall socket",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04"
+     ],
+     "intent": "Microsoft becomes investor and supplier at once",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "Microsoft (logo head) walks in calmly with a ring of keys, puts down a heavy suitcase \"$1 billion\", then plugs the computer into his own socket",
+       "facts": [
+        "F010"
+       ]
+      }
+     ],
+     "sound": [
+      "keys, heavy suitcase, a switch"
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Microsoft likes the sound of that. It puts in one billion dollars.",
+       "facts": [
+        "F010"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And OpenAI's work moves onto Microsoft's computers. So the new investor is also the landlord. Remember him. He'll be back for the rent.",
+       "facts": [
+        "F010"
+       ],
+       "keywords": [],
+       "words": 23
+      }
+     ]
+    },
+    {
+     "id": "B04.03",
+     "context": "The first bubble",
+     "where": "the office, evening",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the viewer learns the difference between cash and value",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Altman puts a gum in his mouth; left, the box; right, a tiny pink bubble",
+       "facts": []
+      },
+      {
+       "text": "the bubble pops on his nose; he starts again at once",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a small recorded pop"
+     ],
+     "lines": [
+      {
+       "id": "L04.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's when he starts chewing. So here are the two things to watch.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L04.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The box is the money you have. The bubble is what people think you'll be worth one day.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L04.03.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "One, you count. The other, you blow.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L04.03.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "For now, it's a very small bubble. So what happens when the product works too well?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "E · The counter and the exit",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "Eleven handshakes",
+     "where": "a small shop counter \"for developers\"; behind it, an exit door",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "first product, and the birth of the rival",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "black chapter card \"THE EXPLOSION\", then the counter",
+       "facts": []
+      },
+      {
+       "text": "a developer plugs a cable into the counter and drops a coin",
+       "facts": []
+      },
+      {
+       "text": "eleven black-and-white employees file out with their boxes; Altman shakes eleven hands, faster and faster; outside, the boxes stack into a building: \"ANTHROPIC\"",
+       "facts": [
+        "F044"
+       ]
+      }
+     ],
+     "sound": [
+      "eleven steps, eleven handshakes"
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "2020. OpenAI finally announces something to sell: its AI, on tap, for other companies to plug into.",
+       "facts": [
+        "F043"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Behind the counter, though, the exit's getting busy. Eleven employees leave to start their own company.",
+       "facts": [
+        "F044"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "They call it Anthropic. Keep an eye on that building.",
+       "facts": [
+        "F044"
+       ],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "F · The test that blows up",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "Free trial",
+     "where": "an empty room, a small button on a table; a kitchen next door",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "ChatGPT was only a test",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "Altman puts down a button \"FREE TRIAL\" and goes to make coffee; one person clicks, then ten; the coffee starts to tremble",
+       "facts": [
+        "F011"
+       ]
+      },
+      {
+       "text": "he comes back: the crowd fills the room up to the ceiling; he climbs in through the window with his cup",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "click, click, then a rain of clicks"
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "30 November 2022. OpenAI puts a little test online. It's free, and it's called ChatGPT.",
+       "facts": [
+        "F011"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It was just a test. Like Jurassic Park.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "One click. Ten clicks. Then everyone you know, including the uncle who still prints his emails.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L06.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Two months later: a hundred million users, by one bank's estimate. TikTok had needed nine months.",
+       "facts": [
+        "F012"
+       ],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "The bigger suitcase",
+     "where": "the same room",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04"
+     ],
+     "intent": "the value jumps, nobody looks at the cost",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Microsoft runs back in, dragging a much bigger suitcase: \"$10 billion, per press reports\"",
+       "facts": [
+        "F013"
+       ]
+      },
+      {
+       "text": "the bubble doubles in one breath; behind a door marked \"kitchen\", smoke",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "running, wheels, rubber stretching"
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Microsoft comes running back with a bigger suitcase. Ten billion dollars, according to the press.",
+       "facts": [
+        "F013"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the bubble doubles. Of course it does. Everybody's looking at the queue outside. Nobody's looking at the kitchen.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L06.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "But before the bill arrives, the restaurant's about to lose its boss.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "G · Five days in November",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "Friday",
+     "where": "the boardroom; a wall calendar, \"FRIDAY\"",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH03"
+     ],
+     "intent": "the shock, and why it was possible",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Altman sits at the end of the table; his armchair is pulled away backwards; he's outside with a cardboard box; Sutskever looks down",
+       "facts": []
+      },
+      {
+       "text": "the old donation box sits on the board table, with a big key in its slot",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a page torn off the calendar"
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Friday, 17 November 2023. Around noon, the board removes Sam Altman. Effective immediately.",
+       "facts": [
+        "F014"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It says he wasn't \"consistently candid\" with them. And it gives no details.",
+       "facts": [
+        "F015"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L07.01.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Hang on. How do you fire the most wanted man in tech before lunch's even over?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L07.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Because of the donation box. The non-profit still sits on top, and its board controls the company. Billions in the building, and the box has the key.",
+       "facts": [
+        "F068"
+       ],
+       "keywords": [],
+       "words": 27
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "The weekend",
+     "where": "a corridor, \"SATURDAY\", \"SUNDAY\"",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "three bosses in three days",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the cap \"CEO\" goes from head to head: too small for one, down to the chin on the next; the cleaner gets it for a second and hands it straight back",
+       "facts": [
+        "F017"
+       ]
+      }
+     ],
+     "sound": [
+      "two pages torn"
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So, over the weekend, somebody has to wear the cap. First, the technology chief. Then, the former boss of a video-streaming site.",
+       "facts": [
+        "F069"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Three CEOs in three days. Some people keep milk longer.",
+       "facts": [
+        "F017"
+       ],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B07.03",
+     "context": "Monday",
+     "where": "the corridor, \"MONDAY\"",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "the staff's revolt, and Sutskever's turn",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "a letter unrolls all the way down the corridor; hundreds of black-and-white hands sign it; label \"more than 700 signatures\"",
+       "facts": [
+        "F016"
+       ]
+      },
+      {
+       "text": "Sutskever reads it, takes a long breath, and signs",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "hundreds of pens scratching, then only one"
+     ],
+     "beats": [
+      {
+       "line": "L07.03.04",
+       "action": "CH03 mimes the words, pen in hand (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Monday. A letter goes round the office. The board resigns, or we may walk out.",
+       "facts": [
+        "F016"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L07.03.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "More than seven hundred people sign it. That's almost the whole company.",
+       "facts": [
+        "F016"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L07.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing.",
+       "facts": [
+        "F018"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L07.03.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"I deeply regret my participation in the board's actions.\"",
+       "facts": [
+        "F018"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L07.03.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's voting a man off the island, then swimming after him with a towel.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B07.04",
+     "context": "Tuesday",
+     "where": "the boardroom, \"TUESDAY\"",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "he's back; the chapter ends on its question",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the armchair rolls back in by itself; Altman sits down, his bubble still in one piece in his hand",
+       "facts": []
+      },
+      {
+       "text": "a file \"review, March 2024\" lands on the table",
+       "facts": [
+        "F020"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.04.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Tuesday. There's a deal in principle: he comes back, with a new board.",
+       "facts": [
+        "F019"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L07.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Months later, a review is finished. OpenAI's summary blames a breakdown in trust, not safety, and not the finances.",
+       "facts": [
+        "F020"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L07.04.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Five days. Same chair. Same bubble, not a scratch on it.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.04.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So the staff want him. The investors want him. The whole planet wants the product. Then why's he losing money?",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "H · Nine out of ten",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "Ten tables",
+     "where": "the restaurant of the hook, ten tables",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "most users pay nothing",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.5,
+     "show": [
+      {
+       "text": "black chapter card \"WHERE THE MONEY GOES\", then the restaurant",
+       "facts": []
+      },
+      {
+       "text": "nine customers get up, bow, and leave; the tenth pays; Altman almost kisses him",
+       "facts": []
+      },
+      {
+       "text": "label \"December 2026\"",
+       "facts": [
+        "F037"
+       ]
+      }
+     ],
+     "sound": [
+      "door bell nine times without a till, the tenth time with it"
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Back to the restaurant. Ten tables, all full.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nine customers finish, say thank you, and walk out. Lovely people. Zero dollars.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's ChatGPT today. Nine users out of ten don't pay, says OpenAI's own finance chief.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    },
+    {
+     "id": "B08.02",
+     "context": "Cooked to order",
+     "where": "the restaurant kitchen, seen through the hatch",
+     "who": [
+      "NARRATOR",
+      "CH08"
+     ],
+     "intent": "the viewer learns why a free AI user is not free",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "left, a poster on a wall, a crowd looks at it, nothing happens; right, each person at the hatch rings a bell and an oven lights up",
+       "facts": []
+      },
+      {
+       "text": "the order slip reads \"poem about my cat\"; the engineer cooks it with a blowtorch, very serious",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now, plenty of apps are free. An extra user costs them almost nothing. It's one more person looking at a poster.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L08.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "But AI isn't a poster. It's a kitchen. Every answer is cooked to order, with chips and electricity.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L08.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Ask for a poem about your cat, and somewhere, an oven turns on.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B08.03",
+     "context": "The VIP table",
+     "where": "the back of the restaurant, a table with a velvet rope",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "even the expensive plan lost money, in January 2025",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "sign \"VIP · $200 / month\"; the customer orders again, and again, then opens a suitcase and packs the buffet; Altman smiles, one eye twitching",
+       "facts": [
+        "F059"
+       ]
+      },
+      {
+       "text": "small label \"Sam Altman on X, January 2025\"",
+       "facts": [
+        "F058"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L08.03.02",
+       "action": "CH01 mimes the post, typing (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.03.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So make the big eaters pay, right? In December 2024, OpenAI opens a VIP table: two hundred dollars a month. And one month later, Altman posts this.",
+       "facts": [
+        "F059",
+        "F058"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L08.03.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Insane thing: we are currently losing money on OpenAI Pro subscriptions! People use it much more than we expected.\"",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L08.03.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "He'd invented all-you-can-eat. And who came? People who can eat it all.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L08.03.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "But the food isn't even the expensive part.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "I · Where each dollar goes",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "One dollar in",
+     "where": "the restaurant counter",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "2.60 spent for 1 earned, and what the meals cost",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Altman puts one dollar on the counter; $2.60 fly off the other way; he waves goodbye to them",
+       "facts": [
+        "F027"
+       ]
+      },
+      {
+       "text": "label \"2025, leaked accounts\"",
+       "facts": [
+        "F024"
+       ]
+      },
+      {
+       "text": "57 cents go to the plates",
+       "facts": [
+        "F066"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Let's follow one dollar. According to leaked accounts, for each dollar OpenAI earned in 2025, it spent two sixty.",
+       "facts": [
+        "F027"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Fifty-seven cents went on serving the meals: running the machines that answer you.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L09.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "About the same again went on selling, and on running the office.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "The kitchen",
+     "where": "the kitchen, half demolished",
+     "who": [
+      "NARRATOR",
+      "CH08"
+     ],
+     "intent": "research is the biggest cost, and it never stops",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "$1.47 go to the kitchen; the engineer knocks down the wall with a sledgehammer, rebuilds it bigger, wipes her forehead, looks out of the window, and picks up the sledgehammer again",
+       "facts": [
+        "F066"
+       ]
+      }
+     ],
+     "sound": [
+      "sledgehammer, bricks, a sigh"
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And a dollar forty-seven went on rebuilding the kitchen. That's research.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "You knock down the wall. You build a bigger, smarter kitchen. You're so proud.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L09.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then the neighbour opens a better one. Pick up the hammer.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L09.02.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "And you can't stop. The day you stop, the customers cross the street.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B09.03",
+     "context": "The receipt",
+     "where": "the restaurant, then the street",
+     "who": [
+      "NARRATOR",
+      "CH05"
+     ],
+     "intent": "meet the finance chief; the word \"compute\" explained",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Sarah Friar unrolls a receipt; badge reveal: \"Sarah FRIAR\"; the receipt leaves the restaurant, crosses the street and wraps itself around a passer-by",
+       "facts": []
+      },
+      {
+       "text": "small label \"Sarah Friar, January 2026\"",
+       "facts": [
+        "F065"
+       ]
+      }
+     ],
+     "sound": [
+      "a receipt printer that never stops"
+     ],
+     "lines": [
+      {
+       "id": "L09.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L09.03.02",
+       "speaker": "CH05",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Compute is the scarcest resource in AI.",
+       "facts": [
+        "F065"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L09.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Compute is computing power: the chips, and the machines around them. In restaurant terms: there are never enough ovens.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B09.04",
+     "context": "The meeting that never happened",
+     "where": "a theatre stage with a painted office set, a red curtain, two chairs",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "the absurdity of the business model in five lines; clearly an acted scene",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the curtain opens; a stagehand holds a card \"ACTED SCENE\"",
+       "facts": []
+      },
+      {
+       "text": "labels: \"$2.60: 2025\" and \"9 out of 10: December 2026\"",
+       "facts": [
+        "F027",
+        "F037"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L09.04.02",
+       "action": "CH01 mimes it, arms up (male line)"
+      },
+      {
+       "line": "L09.04.04",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L09.04.06",
+       "action": "CH01 mimes it after a long pause (male line); the curtain falls on him"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.04.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "We've no idea what their meetings sound like. So we made one up.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L09.04.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We made one dollar!\"",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L09.04.03",
+       "speaker": "CH05",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "We spent two sixty.",
+       "facts": [
+        "F027"
+       ],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L09.04.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"So we need more customers.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L09.04.05",
+       "speaker": "CH05",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nine out of ten don't pay.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L09.04.06",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"…So we need a LOT more customers.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L09.04.07",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "But somebody covers the missing dollar sixty. Who?",
+       "facts": [
+        "F027"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "J · The merry-go-round",
+   "blocks": [
+    {
+     "id": "B10.01",
+     "context": "The landlord's horse",
+     "where": "a fairground merry-go-round",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04"
+     ],
+     "intent": "Microsoft is owner and supplier",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Microsoft sits on the first horse with his keys, and also runs the ticket booth and the power switch",
+       "facts": []
+      },
+      {
+       "text": "label \"about 27%, October 2025\"",
+       "facts": [
+        "F028"
+       ]
+      }
+     ],
+     "sound": [
+      "merry-go-round music"
+     ],
+     "lines": [
+      {
+       "id": "L10.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Welcome to the merry-go-round. On the first horse: Microsoft. Remember the landlord?",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L10.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In October 2025, he owned about twenty-seven percent of the restaurant. That same year, the restaurant's bills with him came to seventeen billion dollars, the leaked accounts say.",
+       "facts": [
+        "F028",
+        "F026"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L10.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "He owns a piece of the tenant. That's one way to keep the rent coming.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    },
+    {
+     "id": "B10.02",
+     "context": "The same suitcase",
+     "where": "the merry-go-round",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH06"
+     ],
+     "intent": "how circular deals work, and why the price climbs",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "Nvidia (logo head) hands a suitcase to Altman; Altman hands it back for a tray of chips; at each turn the price tag on the merry-go-round grows",
+       "facts": []
+      },
+      {
+       "text": "a small boy opens the suitcase: inside, a photo of the suitcase",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "the music speeds up, then cuts on the photo"
+     ],
+     "beats": [
+      {
+       "line": "L10.02.04",
+       "action": "the boy mimes it, tugging at the narrator's price tag (male line)"
+      },
+      {
+       "line": "L10.02.05",
+       "action": "a big hand gives a thumbs up from outside the frame"
+      },
+      {
+       "line": "L10.02.06",
+       "action": "the boy mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI. And what does OpenAI run on? Nvidia chips.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L10.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So the money can go out as an investment, and come back as an order. NBC called deals like this circular.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L10.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The plan was later scaled back. But you get the idea.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L10.02.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Is it the same suitcase?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L10.02.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Yes.",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L10.02.06",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "\"So why's it worth more now?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L10.02.07",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Because it moved.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      }
+     ]
+    },
+    {
+     "id": "B10.03",
+     "context": "What a bubble is",
+     "where": "a pavement, a lemonade stand; then the fairground",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the viewer can explain a bubble to a friend",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a child sells lemonade; adults outbid each other for the stand and stop buying the lemonade; the price tag grows, the glass stays the same",
+       "facts": []
+      },
+      {
+       "text": "Altman blows his gum next to the stand: price = bubble, lemon = gum",
+       "facts": []
+      },
+      {
+       "text": "small label \"an analyst, to NBC News\"",
+       "facts": [
+        "F050"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "One analyst told NBC that deals like these can artificially prop up the value of the companies. And that's one way to blow a bubble.",
+       "facts": [
+        "F050"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L10.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Picture a lemonade stand. It earns ten dollars a day. Somebody buys it for a thousand.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L10.03.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Somebody else pays five thousand. Why? Because the first guy paid a thousand. Same lemons.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L10.03.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's a bubble: the price grows faster than what the thing earns. The lemonade's real. The rest is air.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B10.04",
+     "context": "Both halves",
+     "where": "the fairground, the music has stopped",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "Altman himself saw it; both halves of his answer",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Altman holds his own bubble at arm's length and looks at it; small label \"Sam Altman, August 2025, via The Verge\"",
+       "facts": [
+        "F060"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L10.04.02",
+       "action": "CH01 mimes the first half, uneasy (male line)"
+      },
+      {
+       "line": "L10.04.03",
+       "action": "CH01 mimes the second half, eyes shining (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.04.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And who said investors were getting carried away? In August 2025, this man.",
+       "facts": [
+        "F060"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L10.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes.\"",
+       "facts": [
+        "F060"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L10.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Is AI the most important thing to happen in a very long time? My opinion is also yes.\"",
+       "facts": [
+        "F060"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L10.04.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So the gum's real, and so is the air. How far can you blow?",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "title": "K · The summit",
+   "blocks": [
+    {
+     "id": "B11.01",
+     "context": "The climb",
+     "where": "a mountain made of banknotes",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH07"
+     ],
+     "intent": "157, 300, 852; and what a valuation is",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.5,
+     "show": [
+      {
+       "text": "black chapter card \"THE $45 BILLION QUESTION\", then the mountain",
+       "facts": [
+        "F034"
+       ]
+      },
+      {
+       "text": "the bubble pulls Altman up like a balloon; three signs go past: \"$157B\", \"$300B\", \"$852B\"",
+       "facts": [
+        "F045",
+        "F046",
+        "F030"
+       ]
+      },
+      {
+       "text": "the Investor buys one slice of pizza; a price tag drops on the whole pizza",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "wind"
+     ],
+     "lines": [
+      {
+       "id": "L11.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "October 2024: a hundred and fifty-seven billion dollars. Six months later: three hundred. March 2026: eight hundred and fifty-two.",
+       "facts": [
+        "F045",
+        "F046",
+        "F030"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L11.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Eight hundred and fifty-two billion. For a company that loses money on lunch.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L11.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Careful, though: that isn't money in the bank. Buy a hundredth of my pizza for ten dollars, and congratulations: I own a thousand-dollar pizza.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    },
+    {
+     "id": "B11.02",
+     "context": "The whistle",
+     "where": "the top of the mountain",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the cap is gone, but the donation box still holds the whistle",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "the lid \"100x\" unscrews itself and falls",
+       "facts": [
+        "F071"
+       ]
+      },
+      {
+       "text": "at the top, a tiny black-and-white man with a whistle sits on the old donation box; he blows it; Altman freezes with one foot in the air",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a lid that falls for a very long time, then a whistle"
+     ],
+     "lines": [
+      {
+       "id": "L11.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the lid on the profits? Gone, since October 2025. Now they're ordinary shares.",
+       "facts": [
+        "F071"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L11.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "But at the very top sits a little man with a whistle. The non-profit. It still appoints the whole board, and can replace anyone on it at any time.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L11.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": true,
+       "text": "The box can still blow the whistle. It just can't pay the bill.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "L · The needle",
+   "blocks": [
+    {
+     "id": "B12.01",
+     "context": "The climbing sum",
+     "where": "the summit, the counter of the hook in the snow",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "feel what 45 billion means",
+     "recon": false,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the counter flips from year to day, hour, second; label \"2026 forecast, The Information\"",
+       "facts": [
+        "F034",
+        "F064"
+       ]
+      },
+      {
+       "text": "during the long sentence, notes fly off one by one in real time and Altman tries to catch them",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "So, that bill. Forty-five billion dollars this year, reportedly. That's five million an hour. Over fourteen hundred dollars a second.",
+       "facts": [
+        "F034",
+        "F064"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L12.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And since I started this sentence, which I'm saying slowly because it isn't my money, that's about ten thousand dollars.",
+       "facts": [
+        "F064"
+       ],
+       "keywords": [],
+       "words": 20
+      }
+     ]
+    },
+    {
+     "id": "B12.02",
+     "context": "Click, click, click",
+     "where": "the summit, wind; the needle on a ratchet",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH07"
+     ],
+     "intent": "the bad news stack up, one notch each",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "a gauge goes past the red: \"+80% vs plan\"; the needle moves one notch",
+       "facts": [
+        "F034"
+       ]
+      },
+      {
+       "text": "next door, the Anthropic building is now taller; notch",
+       "facts": []
+      },
+      {
+       "text": "Altman holds out his hat; the Investor searches his pockets and gives him a shirt button; notch",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a metal click for each notch"
+     ],
+     "lines": [
+      {
+       "id": "L12.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's reportedly about eighty percent more than planned. Click.",
+       "facts": [
+        "F034"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L12.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Sales are growing, but late: at the end of November, almost a fifth behind OpenAI's own forecasts, says the Wall Street Journal. Click.",
+       "facts": [
+        "F036"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L12.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Remember the building next door? At the end of October, Anthropic was selling at about one point six times OpenAI's pace. It has a hungry kitchen too, with sixty billion dollars of burn forecast for the coming year. But still: click.",
+       "facts": [
+        "F052",
+        "F074"
+       ],
+       "keywords": [],
+       "words": 41
+      },
+      {
+       "id": "L12.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So Altman passes the hat round. He wants up to twenty billion. In mid-December, the hat still isn't full.",
+       "facts": [
+        "F038"
+       ],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B12.03",
+     "context": "Nvidia's half",
+     "where": "a stock-market screen at the summit",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH06"
+     ],
+     "intent": "the market is nervous, for several reasons; no blame on the bubble alone",
+     "recon": false,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "Nvidia (logo head) slides down a curve, stops halfway, climbs back a few steps; label \"6 Oct – 15 Dec 2026: −50%\"",
+       "facts": [
+        "F061"
+       ]
+      },
+      {
+       "text": "three small icons: a question mark on a chip, an empty boss's chair, a law book",
+       "facts": [
+        "F062"
+       ]
+      },
+      {
+       "text": "the needle stops one millimetre from the bubble",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L12.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Even Nvidia slips. Between its October record and mid-December, its shares lose half their value. Then they win part of it back.",
+       "facts": [
+        "F061"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L12.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Why? Doubts about AI spending, but also a crisis at the top of the company, and fear of tougher rules.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L12.03.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "The needle's a millimetre away. So that's it? Pop?",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "M · What if he's right?",
+   "blocks": [
+    {
+     "id": "B13.01",
+     "context": "The crossroads",
+     "where": "a crossroads with two signs, a needle and a rising road",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH09"
+     ],
+     "intent": "the honest case for Altman",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "the Blasé, arms crossed, looks at the bubble; Altman pulls him by the sleeve to the other sign",
+       "facts": []
+      },
+      {
+       "text": "the free-trial crowd walks past, phone in hand; label \"1.2 billion people a week, per OpenAI\"",
+       "facts": [
+        "F037"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L13.01.01",
+       "action": "CH09 mimes \"it'll burst\" with his fingers"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.01.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not so fast. This gentleman's seen it all before, and he's sure it'll burst.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L13.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "But look down the other road. One point two billion people use this thing every week.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L13.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "OpenAI expects its revenue to triple next year, to a hundred and five billion dollars. And its president says 2027 is the likeliest year to go public.",
+       "facts": [
+        "F035",
+        "F039"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L13.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Think of a railway. Laying the track is ruinous. Then the trains fill up, and every ticket helps pay for the rails.",
+       "facts": [],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L13.01.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's the bet. Not that lunch is cheap. That one day, enough people pay for it.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B13.02",
+     "context": "Directions, please",
+     "where": "the crossroads",
+     "who": [
+      "NARRATOR",
+      "CH09"
+     ],
+     "intent": "the gag that makes the point: he uses it too",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the Blasé turns his back, checks nobody's looking, and types on his phone: \"which way to the station?\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a soft notification"
+     ],
+     "lines": [
+      {
+       "id": "L13.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L13.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So what if Altman's right?",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "title": "Z · Pop, or no pop?",
+   "blocks": [
+    {
+     "id": "B14.01",
+     "context": "Behind the sofa",
+     "where": "a living room, a big sofa, the bubble trembling above it",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "even the professionals are scared, and buying",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "three fund managers hide behind the sofa; three hands come up holding banknotes",
+       "facts": []
+      },
+      {
+       "text": "small label \"Bank of America survey, December 2026\"",
+       "facts": [
+        "F063"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L14.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In December 2026, Bank of America asks big investors what scares them most. Top answer: an AI bubble.",
+       "facts": [
+        "F063"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L14.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And what did they do about it? They bought more stocks.",
+       "facts": [
+        "F063"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L14.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And a pop isn't always the end. The internet had its own bubble, and it burst. You're watching this on the internet.",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 22
+      }
+     ]
+    },
+    {
+     "id": "B14.02",
+     "context": "Who's paying",
+     "where": "the needle and the bubble, then nothing but the box",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the hook's two questions get an honest answer",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.5,
+     "show": [
+      {
+       "text": "around the bubble, everyone who blows into it: one customer in ten, Microsoft, the investors",
+       "facts": []
+      },
+      {
+       "text": "the needle almost touches… and stops; everything disappears except the small cardboard box of the beginning, empty",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "everything stops"
+     ],
+     "lines": [
+      {
+       "id": "L14.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So who's paying? One customer in ten. Microsoft. And investors who believe in tomorrow.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L14.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And what happens when they stop? OpenAI isn't broke. But it's living on other people's breath.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L14.02.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "It started with a donation box. In a way, it still has one. It just got a lot bigger.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B14.03",
+     "context": "The coin",
+     "where": "a white void, the box",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the question goes to the viewer; no prediction",
+     "recon": true,
+     "hook": false,
+     "silence_s": 3.0,
+     "show": [
+      {
+       "text": "Altman picks up the box, looks through the slot, then looks at us; cut before we know",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "after the cut, on black, one coin drops into a box"
+     ],
+     "lines": [
+      {
+       "id": "L14.03.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So: whose dime is it?",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L14.03.02",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Pop, or no pop? One word, in the comments.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 2028,
+  "dialogue_share": 0.008,
+  "est_duration_s": 820.0,
+  "wpm_used": 160
+ }
+}

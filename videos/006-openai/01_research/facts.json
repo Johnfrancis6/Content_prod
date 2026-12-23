@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 3,
+ "version": 4,
  "sources": [
   {
    "id": "SRC01",
@@ -1308,7 +1308,7 @@
    "value": null,
    "unit": null,
    "as_of": "2025-08",
-   "quote": "Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes.",
+   "quote": "Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes. Is AI the most important thing to happen in a very long time? My opinion is also yes",
    "source": "SRC24",
    "locator": "body",
    "status": "verified",
@@ -1391,6 +1391,175 @@
     ],
     "code": "calc/F064.py"
    },
+   "counter_check": null
+  },
+  {
+   "id": "F065",
+   "type": "fact",
+   "claim": "Sarah Friar, OpenAI's CFO, wrote in January 2026 that compute is the scarcest resource in AI",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-01-18",
+   "quote": "Compute is the scarcest resource in AI",
+   "source": "SRC06",
+   "locator": "compute section",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F066",
+   "type": "fact",
+   "claim": "2025, per dollar of revenue (leaked accounts): $0.57 direct cost of running the products, $1.47 research and development, the remaining $0.56 sales, marketing and administration",
+   "value": null,
+   "unit": null,
+   "as_of": "2025",
+   "quote": null,
+   "source": "SRC15",
+   "locator": "computed from F024, F025, F040",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "Attribute to the leaked accounts. Rounded.",
+   "calc": {
+    "formula": "7.5 / 13.07 ; 19.18 / 13.07 ; (5.73 + 1.57) / 13.07",
+    "inputs": [
+     "F024",
+     "F025",
+     "F040",
+     "F041"
+    ],
+    "code": "calc/F066.py"
+   },
+   "counter_check": null
+  },
+  {
+   "id": "F067",
+   "type": "fact",
+   "claim": "In the 2019 capped-profit structure, returns above the cap went to the OpenAI non-profit",
+   "value": null,
+   "unit": null,
+   "as_of": "2019-03-11",
+   "quote": "Any excess returns go to OpenAI Nonprofit",
+   "source": "SRC02",
+   "locator": "capped returns paragraph",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F068",
+   "type": "fact",
+   "claim": "In November 2023 the board of the non-profit controlled the commercial company",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-11",
+   "quote": "A board of directors controls the non-profit OpenAI, Inc.",
+   "source": "SRC10",
+   "locator": "background",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F069",
+   "type": "fact",
+   "claim": "During the five days, chief technology officer Mira Murati was interim CEO, then Emmett Shear, former CEO of the streaming platform Twitch, was appointed on 19 November",
+   "value": null,
+   "unit": null,
+   "as_of": "2023-11-19",
+   "quote": "appointed Murati as interim CEO, and appointed former Twitch CEO Emmett Shear as CEO on November 19",
+   "source": "SRC10",
+   "locator": "introduction",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F070",
+   "type": "fact",
+   "claim": "OpenAI says it realised in early 2017 that it would need billions of dollars for computing",
+   "value": null,
+   "unit": null,
+   "as_of": "2017",
+   "quote": "we would need billions of dollars for the compute to build AGI",
+   "source": "SRC03",
+   "locator": "timeline, early 2017",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "OpenAI's account; it is a party to the lawsuit",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F071",
+   "type": "fact",
+   "claim": "Since the October 2025 reorganisation OpenAI Group has conventional equity, with all stockholders sharing in proportion in any increase in value: the 2019 profit cap no longer applies",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-10-28",
+   "quote": "with all stockholders participating proportionally in any increase in value of the OpenAI Group",
+   "source": "SRC08",
+   "locator": "structure, recapitalization",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F072",
+   "type": "fact",
+   "claim": "The internet had a stock bubble too: between March 2000 and October 2002 the Nasdaq lost nearly 80% of its value",
+   "value": null,
+   "unit": null,
+   "as_of": "2002-10",
+   "quote": "Between March 2000 and October 2002, the Nasdaq lost nearly 80% of its value",
+   "source": "SRC24",
+   "locator": "dot-com paragraph",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F073",
+   "type": "fact",
+   "claim": "OpenAI told the FT that in the third quarter of 2026 its annualised revenue run rate grew more than 70% and its enterprise run rate doubled",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-09",
+   "quote": "our enterprise run rate doubled",
+   "source": "SRC16",
+   "locator": "What OpenAI says",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "OpenAI's own statement",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F074",
+   "type": "fact",
+   "claim": "Forecasts put Anthropic's cash burn for the coming year at $60 billion, according to Fortune",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "quote": "Forecasts also put the company’s cash burn in the upcoming year at $60 billion",
+   "source": "SRC17",
+   "locator": "A widening revenue gap",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "A forecast: attribute.",
+   "calc": null,
    "counter_check": null
   }
  ],
@@ -1531,6 +1700,50 @@
   {
    "fact": "F064",
    "why": "added 2026-12-23: climbing calculation in scene L (Franco: « Ajoute tout »)"
+  },
+  {
+   "fact": "F065",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F066",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F067",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F068",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F069",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F070",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F071",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F072",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F073",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F074",
+   "why": "added 2026-12-23 for the script (block C session 1)"
+  },
+  {
+   "fact": "F060",
+   "why": "quote extended to both halves of the answer (2026-12-23)"
   }
  ]
 }
