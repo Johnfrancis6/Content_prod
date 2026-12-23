@@ -6,7 +6,7 @@
 3. Check the previous validation in `validations.json` (block B needs V1, C needs V2 + Franco's scenes, D needs V3). Missing: tell Franco which one, stop.
 
 ## One active session per video
-Only one session works on a video at a time. Before starting, `list_sessions`: if another session of this video is running, stop and tell Franco. Independent reviews (fact-check, Braintrust, frame check) run as **subagents** inside the session; they get the files, never the author's reasoning.
+Only one session works on a video at a time (exception D-118: a Shorts session may run in parallel, writing only in `07_publish/shorts/` and `shorts_fr.md`). Before starting, `list_sessions`: if another session of this video is running, stop and tell Franco. Independent reviews (fact-check, Braintrust, frame check) run as **subagents** inside the session; they get the files, never the author's reasoning.
 
 ## During
 - Commit and push after each meaningful step (`git pull --rebase` first), on the session branch.

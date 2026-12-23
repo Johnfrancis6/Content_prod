@@ -81,3 +81,11 @@ Look `sticker3` (`caricature.tsx`), asked by Franco 2026-12-22 (more caricature,
 | `v8-anonymous/anonymes_demo.mp4` | 4252878 | `ed0233176a953135…` |
 
 `PlainSheet` (still) and `PlainDemo` (13 s, 1080p, no sound, stand-in set). `check_sheets.py`: 17 × 99 dB, existing characters unchanged. Waiting for Franco's look.
+
+## v9-companies (2026-12-23): companies as characters (D-118, `wddrive:channel/characters/v9-companies/`)
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `v9-companies/entreprises_planche.png` | 256001 | `e7bac3012de3729e…` |
+
+Still `CompanySheet` (`company.tsx`). Logos: `LIC-LOGO-0001`.

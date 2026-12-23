@@ -10,6 +10,7 @@ import {Fx, Symbols} from './symbols';
 import {CharacterLook, hashSeed, InkFilter, inkDef, inkFilterId, isRetouch, Look, RETOUCH} from './look';
 import {INK_LOOK} from './palette';
 import {PlainBack, PlainHead, PlainProfile} from './plain';
+import {LogoHead} from './company';
 import {BodyExtras, CariHead, about, armReach, cariDef, cariOf} from './caricature';
 
 // The camera (src/camera/) provides its zoom here, so every character in a shot keeps its line weight
@@ -62,14 +63,14 @@ export const Character: React.FC<CharacterProps> = (p) => {
   const plain = p.def.plain;
   const look: Look = plain ? 'plain' : p.drawStyle ?? ctxLook;
   const ink = look === 'ink';
-  const cari = look === 'sticker3' ? cariOf(p.def) : null; // stronger caricature (study 2026-12-22)
+  const cari = look === 'sticker3' && !p.def.logo ? cariOf(p.def) : null; // stronger caricature (study 2026-12-22)
   const def = ink ? inkDef(p.def) : cari ? cariDef(p.def) : p.def;
   const {x = FEET[0], y = FEET[1], flip = false} = p;
   const scale = (p.scale ?? 1) * (cari?.figure ?? 1); // the figure grows from the feet
   const view = p.view ?? 'front';
   const pose = resolvePose(p.pose);
   const ex = resolveExpr(p.expr ?? def.default_expr);
-  const hair = plain && def.hair.style === 'bald' ? {} : hairLayers(def.hair.style, def.hair.color, def.accent);
+  const hair = (plain || def.logo) && def.hair.style === 'bald' ? {} : hairLayers(def.hair.style, def.hair.color, def.accent);
   const bodyDy = p.bodyDy ?? 0;
   const lean = pose.lean ?? 0;
   const propName = p.prop === undefined ? def.default_prop : p.prop;
@@ -109,11 +110,12 @@ export const Character: React.FC<CharacterProps> = (p) => {
         {!over(ph) && view !== 'back' && prop}
         {!behind('L') && !over('L') && propL}
         <g transform={headT}>
-          {view === 'front' && <>{cari ? <CariHead def={def} c={cari} base={headBase} /> : headBase}{hairT ? <g transform={hairT}>{hair.front}</g> : hair.front}<Face def={def} s={face} /></>}
+          {def.logo && <LogoHead id={def.logo} view={view} flip={flip} turn={face.turn} />}
+          {view === 'front' && !def.logo && <>{cari ? <CariHead def={def} c={cari} base={headBase} /> : headBase}{hairT ? <g transform={hairT}>{hair.front}</g> : hair.front}<Face def={def} s={face} /></>}
           {view === 'profile' && plain && <PlainProfile def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
           {view === 'back' && plain && <PlainBack def={def} />}
-          {view === 'profile' && !plain && <ProfileHead def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
-          {view === 'back' && !plain && <BackHead def={def} />}
+          {view === 'profile' && !plain && !def.logo && <ProfileHead def={def} ex={ex} blink={face.blink} talk={face.talk} lip={p.lip} look={face.look} flip={flip} />}
+          {view === 'back' && !plain && !def.logo && <BackHead def={def} />}
           <Symbols fx={p.fx} flip={flip} />
         </g>
         {over(ph) && prop}

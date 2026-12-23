@@ -9,6 +9,7 @@
 ## In block B: casting a video
 1. **Reuse first**. Pick from the base (`characters.json`): blase, founder, ceo, investor, engineer, journalist, plus any real person already there (elon-musk). A recurring role keeps its look across videos.
 2. **Anonymous people, from 006 (D-117)**: `anon(seed, {dim, hair, outfit, glasses, beard})` in `plain.tsx` (animatic: `char: "anon"`, `seed`, `dim`): black-and-white sticker, `dim` = background crowd. Colour is for named characters and key objects. Sheet `PlainSheet`, demo `PlainDemo`. **Until 005**: `extra(seed)` (random, stable). No approval needed: no real person, no line.
+   **Companies, from 006 (D-118)**: in a scene about partner companies, often use `company('microsoft')` (`company.tsx`; animatic `char: "company:microsoft"`; ids: openai, microsoft, google, nvidia, meta, amazon, oracle, amd, anthropic) instead of the leader. No face: act with pose, tilt and `fx`; hands stay off the logo. The leader keeps their face when the scene is about the person. Sheet `CompanySheet`.
 3. **A new character** (a real person, or a role the base lacks): write a **description in English, 2–3 lines**, from facts or public photos, with what makes them recognisable:
    - head: round, wide or long (jaw);
    - hair: style from the list in the README, colour; temples, volume;
