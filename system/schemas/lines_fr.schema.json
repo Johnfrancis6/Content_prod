@@ -1,0 +1,97 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://whosedime.invalid/schemas/lines_fr.schema.json",
+ "title": "04_audio/fr/lines_fr.json (system/sound/french_fit.py): French lines placed on the English timing",
+ "type": "object",
+ "required": [
+  "total_s",
+  "lines"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "total_s": {
+   "type": "number",
+   "exclusiveMinimum": 0
+  },
+  "lines": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "voice",
+     "text",
+     "start",
+     "end",
+     "en_start",
+     "rate",
+     "wer",
+     "take",
+     "sentences",
+     "aligned",
+     "gain_db"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^L[0-9]{2}\\.[0-9]{2}\\.[0-9]{2}$"
+     },
+     "voice": {
+      "type": "string",
+      "pattern": "^[NF]:"
+     },
+     "text": {
+      "type": "string",
+      "minLength": 1
+     },
+     "start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "end": {
+      "type": "number",
+      "minimum": 0
+     },
+     "en_start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "rate": {
+      "type": "number",
+      "minimum": 0.7,
+      "maximum": 1.2
+     },
+     "wer": {
+      "type": "number",
+      "minimum": 0
+     },
+     "take": {
+      "type": "string"
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "number",
+       "minimum": 0
+      },
+      "minItems": 1
+     },
+     "aligned": {
+      "type": "boolean"
+     },
+     "gain_db": {
+      "type": "number"
+     },
+     "pitch_semitones": {
+      "type": "number"
+     },
+     "over_s": {
+      "type": "number",
+      "minimum": 0
+     }
+    }
+   }
+  }
+ }
+}
