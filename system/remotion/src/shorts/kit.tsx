@@ -6,6 +6,7 @@ import {resolvePose} from '../characters/library';
 import {company, BrandId} from '../characters/company';
 import {reachTo, toLocal} from '../characters/plain';
 import {INK} from '../characters/style';
+import {FR, tr} from './lang';
 import {ArmPose, HandKind, Pose} from '../characters/types';
 
 export const VW = 1080, VH = 1920;
@@ -48,17 +49,19 @@ export const popK = (u: number) => (u < 0 ? 0 : u < 0.15 ? (u / 0.15) * 1.12 : u
 export const Figure: React.FC<{t: number; at: number; big: string; sub?: string; color?: string; size?: number; y?: number}> = ({t, at, big, sub, color = '#ffd23f', size = 128, y = 400}) => {
   const k = popK(t - at);
   if (!k) return null;
+  const b = tr(big), u = sub && tr(sub), fit = (z: number, n: number, w: number) => (FR ? Math.min(z, 850 / (w * n)) : z);
   return (
     <g transform={`translate(${CX} ${y}) scale(${k})`} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 800}}>
-      <text fill={color} style={{fontSize: size, ...outline(22)}}>{big}</text>
-      {sub && <text y={62} fill="#fff" style={{fontSize: 44, ...outline(13)}}>{sub}</text>}
+      <text fill={color} style={{fontSize: fit(size, b.length, 0.68), ...outline(22)}}>{b}</text>
+      {u && <text y={62} fill="#fff" style={{fontSize: fit(44, u.length, 0.6), ...outline(13)}}>{u}</text>}
     </g>
   );
 };
 /** g: measured start of each caption group (written by shorts_voice.py); absent while the timing is estimated. */
-export type Line = {id: string; start: number; end: number; text: string; g?: number[]; w?: (string | number)[][]};
+export type Line = {id: string; start: number; end: number; text: string; g?: number[]; w?: (string | number)[][]; cue?: Record<string, number>};
 /** w: measured start of every word. Start of a word (`word` or `word#n`, n-th time it is said), plus d seconds. */
 export const onWord = (l: Line, key: string, d = 0) => {
+  if (l.cue) { if (!(key in l.cue)) throw new Error(`${l.id}: no French cue for ${key}`); return l.cue[key] + d; }
   const [word, n] = key.split('#'), hits = (l.w ?? []).filter((x) => x[0] === word), h = hits[Number(n ?? 1) - 1];
   if (!h) throw new Error(`${l.id}: word ${key} not in "${l.text}"`);
   return (h[1] as number) + d;

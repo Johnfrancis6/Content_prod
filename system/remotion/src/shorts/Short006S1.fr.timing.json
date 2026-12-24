@@ -1,0 +1,673 @@
+{
+ "short": "S1",
+ "fps": 30,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Onze personnes ont quitt\u00e9 OpenAI | pour cr\u00e9er un rival. | Aujourd'hui, ce rival | fait plus de ventes | qu'OpenAI.",
+   "start": 0.15,
+   "end": 6.034,
+   "g": [
+    0.15,
+    1.87,
+    3.52,
+    4.45,
+    5.49
+   ],
+   "w": [
+    [
+     "11",
+     0.15
+    ],
+    [
+     "personnes",
+     0.42
+    ],
+    [
+     "ont",
+     0.75
+    ],
+    [
+     "quitte",
+     0.95
+    ],
+    [
+     "openai",
+     1.27
+    ],
+    [
+     "pour",
+     1.87
+    ],
+    [
+     "creer",
+     2.18
+    ],
+    [
+     "un",
+     2.49
+    ],
+    [
+     "rival",
+     2.65
+    ],
+    [
+     "aujourd'hui",
+     3.52
+    ],
+    [
+     "ce",
+     4.07
+    ],
+    [
+     "rival",
+     4.23
+    ],
+    [
+     "fait",
+     4.45
+    ],
+    [
+     "plus",
+     4.78
+    ],
+    [
+     "de",
+     4.91
+    ],
+    [
+     "ventes",
+     5.11
+    ],
+    [
+     "qu'openai",
+     5.49
+    ]
+   ],
+   "cue": {
+    "today": 3.52,
+    "more": 4.78,
+    "than": 5.49
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Comment se fait-on d\u00e9passer | par ses propres | anciens employ\u00e9s ?",
+   "start": 6.584,
+   "end": 9.282,
+   "g": [
+    6.584,
+    7.744,
+    8.464
+   ],
+   "w": [
+    [
+     "comment",
+     6.584
+    ],
+    [
+     "se",
+     6.764
+    ],
+    [
+     "fait",
+     6.944
+    ],
+    [
+     "on",
+     6.964
+    ],
+    [
+     "depasser",
+     7.224
+    ],
+    [
+     "par",
+     7.744
+    ],
+    [
+     "ses",
+     7.904
+    ],
+    [
+     "propres",
+     8.084
+    ],
+    [
+     "anciens",
+     8.464
+    ],
+    [
+     "employes",
+     8.804
+    ]
+   ],
+   "cue": {}
+  },
+  {
+   "id": "L3",
+   "text": "Vers la fin de 2020, | ils partent | et fondent Anthropic, | l'entreprise derri\u00e8re Claude.",
+   "start": 10.032,
+   "end": 15.404,
+   "g": [
+    10.032,
+    11.862,
+    12.612,
+    13.972
+   ],
+   "w": [
+    [
+     "vers",
+     10.032
+    ],
+    [
+     "la",
+     10.232
+    ],
+    [
+     "fin",
+     10.392
+    ],
+    [
+     "de",
+     10.592
+    ],
+    [
+     "2020",
+     10.732
+    ],
+    [
+     "ils",
+     11.862
+    ],
+    [
+     "partent",
+     12.082
+    ],
+    [
+     "et",
+     12.612
+    ],
+    [
+     "fondent",
+     12.632
+    ],
+    [
+     "anthropic",
+     13.142
+    ],
+    [
+     "l'entreprise",
+     13.972
+    ],
+    [
+     "derriere",
+     14.532
+    ],
+    [
+     "claude",
+     14.792
+    ]
+   ],
+   "cue": {
+    "anthropic": 13.142,
+    "and": 12.612
+   }
+  },
+  {
+   "id": "L4",
+   "text": "Puis OpenAI lance ChatGPT. | Selon une estimation, | 100 millions d'utilisateurs | en deux mois. | La partie semble finie.",
+   "start": 15.704,
+   "end": 23.437,
+   "g": [
+    15.704,
+    18.954,
+    20.234,
+    21.354,
+    22.394
+   ],
+   "w": [
+    [
+     "puis",
+     15.704
+    ],
+    [
+     "openai",
+     15.904
+    ],
+    [
+     "lance",
+     16.844
+    ],
+    [
+     "chatgpt",
+     17.344
+    ],
+    [
+     "selon",
+     18.954
+    ],
+    [
+     "une",
+     19.254
+    ],
+    [
+     "estimation",
+     19.374
+    ],
+    [
+     "100",
+     20.234
+    ],
+    [
+     "millions",
+     20.454
+    ],
+    [
+     "d'utilisateurs",
+     20.694
+    ],
+    [
+     "en",
+     21.354
+    ],
+    [
+     "deux",
+     21.534
+    ],
+    [
+     "mois",
+     21.674
+    ],
+    [
+     "la",
+     22.394
+    ],
+    [
+     "partie",
+     22.414
+    ],
+    [
+     "semble",
+     22.734
+    ],
+    [
+     "finie",
+     22.994
+    ]
+   ],
+   "cue": {
+    "launches": 16.844,
+    "by": 18.954,
+    "hundred": 20.234,
+    "two": 21.534,
+    "it": 22.394,
+    "game": 22.414
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Mais fin octobre 2026, | les ventes d'Anthropic | tournaient \u00e0 environ | 81 milliards de dollars par an. | Celles d'OpenAI, | un mois plus tard : | environ 50, selon | le Wall Street Journal.",
+   "start": 24.037,
+   "end": 35.559,
+   "g": [
+    24.037,
+    26.297,
+    27.347,
+    27.977,
+    30.867,
+    32.407,
+    33.417,
+    34.517
+   ],
+   "w": [
+    [
+     "mais",
+     24.037
+    ],
+    [
+     "fin",
+     24.197
+    ],
+    [
+     "octobre",
+     24.547
+    ],
+    [
+     "2026",
+     25.017
+    ],
+    [
+     "les",
+     26.297
+    ],
+    [
+     "ventes",
+     26.317
+    ],
+    [
+     "d'anthropic",
+     26.717
+    ],
+    [
+     "tournaient",
+     27.347
+    ],
+    [
+     "a",
+     27.657
+    ],
+    [
+     "environ",
+     27.757
+    ],
+    [
+     "81",
+     27.977
+    ],
+    [
+     "milliards",
+     28.697
+    ],
+    [
+     "de",
+     29.057
+    ],
+    [
+     "dollars",
+     29.277
+    ],
+    [
+     "par",
+     29.497
+    ],
+    [
+     "an",
+     29.657
+    ],
+    [
+     "celles",
+     30.867
+    ],
+    [
+     "d'openai",
+     31.407
+    ],
+    [
+     "un",
+     32.407
+    ],
+    [
+     "mois",
+     32.427
+    ],
+    [
+     "plus",
+     32.617
+    ],
+    [
+     "tard",
+     32.777
+    ],
+    [
+     "environ",
+     33.417
+    ],
+    [
+     "50",
+     33.637
+    ],
+    [
+     "selon",
+     34.277
+    ],
+    [
+     "le",
+     34.517
+    ],
+    [
+     "wall",
+     34.657
+    ],
+    [
+     "street",
+     34.837
+    ],
+    [
+     "journal",
+     35.077
+    ]
+   ],
+   "cue": {
+    "october": 24.547,
+    "sales": 26.317,
+    "81": 27.977,
+    "openai's": 30.867,
+    "month": 32.427,
+    "about#2": 33.417,
+    "50": 33.637
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Attention : chaque entreprise | compte \u00e0 sa fa\u00e7on. | OpenAI dit que ses ventes | aux entreprises ont doubl\u00e9 | l'\u00e9t\u00e9 dernier. | Puis, selon la presse, | elles ont cal\u00e9.",
+   "start": 36.009,
+   "end": 45.259,
+   "g": [
+    36.009,
+    38.019,
+    39.339,
+    40.709,
+    41.949,
+    43.189,
+    44.659
+   ],
+   "w": [
+    [
+     "attention",
+     36.009
+    ],
+    [
+     "chaque",
+     37.059
+    ],
+    [
+     "entreprise",
+     37.289
+    ],
+    [
+     "compte",
+     38.019
+    ],
+    [
+     "a",
+     38.149
+    ],
+    [
+     "sa",
+     38.269
+    ],
+    [
+     "facon",
+     38.369
+    ],
+    [
+     "openai",
+     39.339
+    ],
+    [
+     "dit",
+     39.829
+    ],
+    [
+     "que",
+     40.069
+    ],
+    [
+     "ses",
+     40.189
+    ],
+    [
+     "ventes",
+     40.329
+    ],
+    [
+     "aux",
+     40.709
+    ],
+    [
+     "entreprises",
+     40.789
+    ],
+    [
+     "ont",
+     41.269
+    ],
+    [
+     "double",
+     41.499
+    ],
+    [
+     "l'ete",
+     41.949
+    ],
+    [
+     "dernier",
+     42.189
+    ],
+    [
+     "puis",
+     43.189
+    ],
+    [
+     "selon",
+     43.569
+    ],
+    [
+     "la",
+     43.749
+    ],
+    [
+     "presse",
+     43.889
+    ],
+    [
+     "elles",
+     44.659
+    ],
+    [
+     "ont",
+     44.679
+    ],
+    [
+     "cale",
+     44.929
+    ]
+   ],
+   "cue": {
+    "counts": 38.019,
+    "way": 38.369,
+    "openai": 39.339,
+    "doubled": 41.499,
+    "then": 43.189,
+    "they": 44.659,
+    "stalled": 44.929
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Alors, ChatGPT ou Claude ? | Un seul mot en commentaire.",
+   "start": 45.959,
+   "end": 49.856,
+   "g": [
+    45.959,
+    48.439
+   ],
+   "w": [
+    [
+     "alors",
+     45.959
+    ],
+    [
+     "chatgpt",
+     46.549
+    ],
+    [
+     "ou",
+     47.459
+    ],
+    [
+     "claude",
+     47.479
+    ],
+    [
+     "un",
+     48.439
+    ],
+    [
+     "seul",
+     48.569
+    ],
+    [
+     "mot",
+     48.939
+    ],
+    [
+     "en",
+     49.139
+    ],
+    [
+     "commentaire",
+     49.279
+    ]
+   ],
+   "cue": {
+    "one": 48.439
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Prochain Short : | la journ\u00e9e | \u00e0 2000 milliards.",
+   "start": 50.306,
+   "end": 52.713,
+   "g": [
+    50.306,
+    51.246,
+    51.706
+   ],
+   "w": [
+    [
+     "prochain",
+     50.306
+    ],
+    [
+     "short",
+     50.666
+    ],
+    [
+     "la",
+     51.246
+    ],
+    [
+     "journee",
+     51.386
+    ],
+    [
+     "a",
+     51.706
+    ],
+    [
+     "2000",
+     51.886
+    ],
+    [
+     "milliards",
+     52.186
+    ]
+   ],
+   "cue": {}
+  }
+ ],
+ "duration": 53.61,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word"
+}

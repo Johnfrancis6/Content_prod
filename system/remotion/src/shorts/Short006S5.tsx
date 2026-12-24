@@ -9,15 +9,18 @@ import {INK} from '../characters/style';
 import {CX, Co, HOME, Place, frontL, frontR, near, pop, vpush, vshake, withR} from './kit';
 import {Bar, Bubble, F, Note, Room, Sign, Window, label, st} from './sets';
 import {Fig, Shot, ShortEdit, cues} from './edit';
-import timing from './Short006S5.timing.json';
+import {T, byLang} from './lang';
+import timingEn from './Short006S5.timing.json';
+import timingFr from './Short006S5.fr.timing.json';
 
+const timing = byLang(timingEn, timingFr);
 const {at, on, end} = cues(timing);
 const OA = '#10a37f', AN = '#d97757', open2 = {L: {a: 70, b: 55, hand: 'open' as const}, R: {a: 70, b: 55, hand: 'open' as const}, lean: 0};
 const white = (size: number): React.CSSProperties => ({...label(size), paintOrder: 'stroke', stroke: INK, strokeWidth: size * 0.24, strokeLinejoin: 'round'});
 /** Scoreboard with a title and an arrow (up or down) or a question mark. */
 const Board: React.FC<{x: number; y: number; w?: number; h?: number; title: string; up?: boolean | null; k?: number}> = ({x, y, w = 340, h = 230, title, up = null, k = 1}) => (
-  <g transform={`translate(${x} ${y})`}><rect x={-w / 2} y={-h / 2} width={w} height={h} rx={18} fill="#1f2a3a" {...st} strokeWidth={10} /><text y={-h / 2 + 50} textAnchor="middle" fill="#fff" style={label(36)}>{title}</text>
-    {up === null ? <text y={76} textAnchor="middle" fill="#ffd23f" style={label(130)}>?</text> : <g transform={`translate(0 28) scale(${k} ${up ? k : -k})`}><path d="M0 -58 L62 14 H26 V60 H-26 V14 H-62Z" fill={up ? '#7be08a' : '#ff6b6b'} {...st} /></g>}</g>
+  <g transform={`translate(${x} ${y})`}><rect x={-w / 2} y={-h / 2} width={w} height={h} rx={18} fill="#1f2a3a" {...st} strokeWidth={10} /><T y={-h / 2 + 50} textAnchor="middle" fill="#fff" style={label(36)}>{title}</T>
+    {up === null ? <T y={76} textAnchor="middle" fill="#ffd23f" style={label(130)}>?</T> : <g transform={`translate(0 28) scale(${k} ${up ? k : -k})`}><path d="M0 -58 L62 14 H26 V60 H-26 V14 H-62Z" fill={up ? '#7be08a' : '#ff6b6b'} {...st} /></g>}</g>
 );
 const holder = (c: Place, y: number, dx: number) => ({...resolvePose('idle'), L: frontL(c, c.x - dx, y), R: frontR(c, c.x + dx, y)});
 
@@ -57,8 +60,8 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#2f4a5f" floor="#7f8ea3">
       <Character def={anon(410, {hair: 'none', glasses: 'round', outfit: {kind: 'suit', color: '#2b2b2e', tie: '#8a8b8f'}})} x={c.x} y={c.y} scale={c.s} expr={t > p ? 'smug' : 'neutral'} look={t > p ? 0.8 : 0} blink={blink(t, 3)} bodyDy={0} pose={holder(c, by, 226)} />
-      <g transform={`translate(${CX} ${by})`}><rect x={-214} y={-104} width={428} height={208} rx={16} fill="#1f2a3a" {...st} strokeWidth={10} /><rect x={30} y={-82} width={96} height={164} fill={AN} {...st} strokeWidth={5} /><rect x={-126} y={-10} width={96} height={92} fill={OA} {...st} strokeWidth={5} /><text x={78} y={14} textAnchor="middle" fill="#fff" style={white(40)}>55</text><text x={-78} y={54} textAnchor="middle" fill="#fff" style={white(40)}>31</text></g>
-      {k > 0 && <g transform={`translate(752 640) rotate(8) scale(${k})`}><path d="M-120 -84 H120 V84 H-120Z" fill="#ffb59b" {...st} /><text y={-22} textAnchor="middle" fill={INK} style={label(38)}>OWNS A</text><text y={20} textAnchor="middle" fill={INK} style={label(38)}>PIECE OF</text><text y={62} textAnchor="middle" fill={INK} style={label(33)}>ANTHROPIC</text></g>}
+      <g transform={`translate(${CX} ${by})`}><rect x={-214} y={-104} width={428} height={208} rx={16} fill="#1f2a3a" {...st} strokeWidth={10} /><rect x={30} y={-82} width={96} height={164} fill={AN} {...st} strokeWidth={5} /><rect x={-126} y={-10} width={96} height={92} fill={OA} {...st} strokeWidth={5} /><T x={78} y={14} textAnchor="middle" fill="#fff" style={white(40)}>55</T><T x={-78} y={54} textAnchor="middle" fill="#fff" style={white(40)}>31</T></g>
+      {k > 0 && <g transform={`translate(752 640) rotate(8) scale(${k})`}><path d="M-120 -84 H120 V84 H-120Z" fill="#ffb59b" {...st} /><T y={-22} textAnchor="middle" fill={INK} style={label(38)}>OWNS A</T><T y={20} textAnchor="middle" fill={INK} style={label(38)}>PIECE OF</T><T y={62} textAnchor="middle" fill={INK} style={label(33)}>ANTHROPIC</T></g>}
     </Room>
   );
 };
@@ -115,7 +118,7 @@ const SceneG: React.FC<{t: number}> = ({t}) => {
   const c: Place = {x: 215, y: F, s: 0.92}, u = ((t - at('L8')) * 0.9) % 1, drop = seg(u, 0.1, 0.6);
   return (
     <Room wall="#9cc7b5" floor="#c79a63">
-      <g transform={`translate(630 ${F})`}><path d="M-170 0 V-300 H170 V0Z" fill="#fff8e6" {...st} strokeWidth={10} /><path d="M-190 -300 H190 V-344 H-190Z" fill="#d9c9a3" {...st} /><path d="M-70 -322 H70" stroke={INK} strokeWidth={18} strokeLinecap="round" /><text y={-128} textAnchor="middle" fill={INK} style={label(46)}>DONATIONS</text><path d="M0 -40 C-60 -84 -34 -118 0 -92 C34 -118 60 -84 0 -40Z" fill="#e63946" {...st} strokeWidth={6} /></g>
+      <g transform={`translate(630 ${F})`}><path d="M-170 0 V-300 H170 V0Z" fill="#fff8e6" {...st} strokeWidth={10} /><path d="M-190 -300 H190 V-344 H-190Z" fill="#d9c9a3" {...st} /><path d="M-70 -322 H70" stroke={INK} strokeWidth={18} strokeLinecap="round" /><T y={-128} textAnchor="middle" fill={INK} style={label(46)}>DONATIONS</T><path d="M0 -40 C-60 -84 -34 -118 0 -92 C34 -118 60 -84 0 -40Z" fill="#e63946" {...st} strokeWidth={6} /></g>
       <Co id="openai" x={c.x} y={F} scale={c.s} turn={0.6} bodyDy={breath(t)} pose={mixPose('idle', {...resolvePose('idle'), R: frontR(c, 445, 830, 'open')}, seg(t, at('L8'), at('L8') + 0.4))} />
       <circle cx={630} cy={lerp(560, 780, drop * drop)} r={34} fill="#d5dbe1" {...st} opacity={u < 0.6 ? 1 : 0} />
     </Room>

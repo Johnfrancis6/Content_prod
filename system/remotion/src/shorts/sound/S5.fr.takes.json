@@ -1,0 +1,55 @@
+{
+ "forced": {
+  "L5.01.02": "fr77"
+ },
+ "lines": {
+  "L5.01.01": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 4.42,
+   "heard": "Une \u00e9tude dit qu'entropique bat open AI, une autre dit qu'elle perd du terrain."
+  },
+  "L5.01.02": {
+   "take": "fr77",
+   "wer": 0.0,
+   "s": 1.17,
+   "heard": "Alors, qui a raison ?"
+  },
+  "L5.01.03": {
+   "take": "fr1235",
+   "wer": 0.074,
+   "s": 10.79,
+   "heard": "1er tableau, celui de Menlo Ventures, elle estime que quand les entreprises am\u00e9ricaines paient pour construire avec des mod\u00e8les d'IA, 55 % va \u00e0 Anthropique, 31 % \u00e0 OpenEye."
+  },
+  "L5.01.04": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 3.45,
+   "heard": "Un d\u00e9tail. Menlo est investisseur chez Anthropique."
+  },
+  "L5.01.05": {
+   "take": "fr1235",
+   "wer": 0.088,
+   "s": 12.63,
+   "heard": "Deuxi\u00e8me tableau, celui de Ramp, qui suit ce que ses clients entreprise paix. Selon son \u00e9conomiste, Anthropique a perdu 9 points en 6 mois, surtout au profit d'Open AI. Mais m\u00eame l\u00e0, Anthropique reste devant."
+  },
+  "L5.01.06": {
+   "take": "fr1235",
+   "wer": 0.136,
+   "s": 6.58,
+   "heard": "Les deux peuvent \u00eatre vrais, ils ne mesurent pas la m\u00eame chose. Avant de croire aux gagnants, demande qui tient le tableau."
+  },
+  "L5.01.07": {
+   "take": "fr1235",
+   "wer": 0.2,
+   "s": 3.65,
+   "heard": "Quel I .A. utilise-tu au travail ? Dis-le en commentaire."
+  },
+  "L5.01.08": {
+   "take": "fr1235",
+   "wer": 0.1,
+   "s": 2.77,
+   "heard": "Prochain short, tout \u00e0 commencer avec une bo\u00eete \u00e0 dons."
+  }
+ }
+}

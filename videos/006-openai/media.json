@@ -2077,5 +2077,89 @@
   "drive_id": "1rcOp-_1Wf7yZPg8oR17bXgi3_B1Hw5JG",
   "added": "2026-12-24",
   "by": "agent (003's A4.wav, LIC of 003, steady 30 s from 68 s)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S1_FR_v1.mp4",
+  "sha256": "40715845e627d1a0411ad3b9ecc94fcb8e0355d5e36b97e4b4303bf74472d837",
+  "drive_id": "1N6_ut0tUS2LkBeENswrkZJI2BTF9YQeZ",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, French version)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S2_FR_v1.mp4",
+  "sha256": "70e037acbbcb7d03271d6acafcae3e9153ca63563a764d06d2d4aee0f137f663",
+  "drive_id": "1gTPrqw1isTF6AlQ0_MzeUsIaIJ867mGE",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, French version)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S3_FR_v1.mp4",
+  "sha256": "e6296e1f011193895eb6542aeb5b58a0a2ce308348f1ae11b43936fa92f692ef",
+  "drive_id": "1knTQiG-gEV1E-6jVsp-rZr7qxDoKW7Oi",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, French version)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S4_FR_v1.mp4",
+  "sha256": "c1e7e0f9f9aaaee077130e6972344222de40d3d6bc7e3e6a8df6330cc447f2bc",
+  "drive_id": "1vdGM0cWDoiKal3k5uv2ukxUh0Ze__im6",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, French version)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S5_FR_v1.mp4",
+  "sha256": "44a181d70234ee13692420ffeaec1040c1784186dec04b0789090eaa2bd34c3b",
+  "drive_id": "1TyZQ2azCXG4eFITH6HS35JgXG_dXTrPV",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, French version)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S6_FR_v1.mp4",
+  "sha256": "24428d0236f240ddac185425ceaf94bc295a8264aabe6db27298f60307d7f813",
+  "drive_id": "1zrB6tNEoKt6P7rwd_5Q6Kds3r-QT-Ems",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, French version)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S1_FR_v1.wav",
+  "sha256": "d3873498521d08481c6df75043934fe9db66547e8e3d97ede7035e72ab7d8225",
+  "drive_id": "1xi2EnWP6aY5tXUccu_ESwpU4bV1MSLjn",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the French narrator, qwen_fr.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S2_FR_v1.wav",
+  "sha256": "21901784a9b09a0caf0118d0e81933e8c8cc4a8cdb1e4e3595d76d07992475d6",
+  "drive_id": "132_Kcb3k2G0usSVyCUeUAhcHhkLnoK8U",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the French narrator, qwen_fr.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S3_FR_v1.wav",
+  "sha256": "468e94082de3f7bc73c453e070ab63fd3b8cfff421e8564bb7b1ea34ae68c3ed",
+  "drive_id": "1GihMRnTo9ry262Fn-aa8MTJUp9ykxbSM",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the French narrator, qwen_fr.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S4_FR_v1.wav",
+  "sha256": "584877a45e00ef52c74226f3044b31ccf34fc90b2e05c0ff47d77d90731e1331",
+  "drive_id": "1S_cznzJ6nVS7YTWxG-dqlnHaqTs5LcNx",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the French narrator, qwen_fr.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S5_FR_v1.wav",
+  "sha256": "b05f0094eed871af00e770b7d3b3cce8bd555b1eee4b76de932abe32b43fa496",
+  "drive_id": "1aGfM8Hj3tNX20fp8csje1E2wK9Rd3Ila",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the French narrator, qwen_fr.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S6_FR_v1.wav",
+  "sha256": "cb89ef5295723eb4435405802b74a4efad863a8cf96d4e80045eec53b52a9836",
+  "drive_id": "1q6uLWn14WsYFc5cYAds5vttWqRh04PBn",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the French narrator, qwen_fr.py)"
  }
 ]

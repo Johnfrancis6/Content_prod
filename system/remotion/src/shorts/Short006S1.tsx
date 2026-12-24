@@ -10,8 +10,11 @@ import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, onWord, near, vpush, vshake, withR} from './kit';
 import {Audience, Burst, Crate, F, Room, Sign, label, st} from './sets';
-import timing from './Short006S1.timing.json';
+import {T, byLang} from './lang';
+import timingEn from './Short006S1.timing.json';
+import timingFr from './Short006S1.fr.timing.json';
 
+const timing = byLang(timingEn, timingFr);
 const LINES = timing.lines as Line[];
 const ln = (id: string) => LINES.find((l) => l.id === id)!;
 const at = (id: string) => ln(id).start;
@@ -26,7 +29,7 @@ const Tower: React.FC<{x: number; h: number; w?: number; color: string; text?: s
     <clipPath id={`tw${x}`}><rect x={x - w / 2 - 12} y={F - h} width={w + 24} height={h + 6} /></clipPath>
     <g clipPath={`url(#tw${x})`} stroke={INK} strokeWidth={5}>{Array.from({length: Math.ceil(h / 25) + 1}, (_, i) => { const d = ((i * 7) % 5) * 3 - 6; return <g key={i}><rect x={x - w / 2 + d} y={F - (i + 1) * 25} width={w} height={25} rx={3} fill={i % 2 ? '#8fcf97' : '#b7e4b7'} />{[-1, 1].map((q) => <rect key={q} x={x + q * w * 0.34 - 12 + d} y={F - (i + 1) * 25} width={24} height={25} fill="#fdf3d7" />)}</g>; })}</g>
     {h > 4 && <path d={`M${x - w / 2 - 4} ${F - h} H${x + w / 2 + 4}`} {...st} />}
-    {text && h > 150 && <g transform={`translate(${x} ${F - h / 2})`}><path d={`M-128 -64 L130 -68 L126 66 L-130 62Z`} fill={color} {...st} /><text y={sub ? 8 : 24} textAnchor="middle" fill="#fff" style={{...label(70), paintOrder: 'stroke', stroke: INK, strokeWidth: 12, strokeLinejoin: 'round'}}>{text}</text>{sub && <text y={46} textAnchor="middle" fill="#fff" style={label(30)}>{sub}</text>}</g>}
+    {text && h > 150 && <g transform={`translate(${x} ${F - h / 2})`}><path d={`M-128 -64 L130 -68 L126 66 L-130 62Z`} fill={color} {...st} /><T y={sub ? 8 : 24} textAnchor="middle" fill="#fff" style={{...label(70), paintOrder: 'stroke', stroke: INK, strokeWidth: 12, strokeLinejoin: 'round'}}>{text}</T>{sub && <T y={46} textAnchor="middle" fill="#fff" style={label(30)}>{sub}</T>}</g>}
   </g>
 );
 
@@ -145,7 +148,7 @@ const SceneH: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#2f3e63" floor="#59698c">
       <Co id="anthropic" x={CX} y={F} scale={1} bodyDy={breath(t)} pose={mixPose('idle', {L: {a: 70, b: 55, hand: 'open'}, R: {a: 70, b: 55, hand: 'open'}, lean: 0}, seg(t, a + 0.3, a + 0.7))} />
-      <g transform={`translate(${CX} ${lerp(-500, 0, d * d)}) rotate(${sw} 0 200)`}><path d="M0 -300 V452" {...st} strokeWidth={6} /><path d="M-60 452 L0 410 L60 452 L300 470 V590 L-300 596 V470Z" fill="#ffd23f" {...st} strokeWidth={9} /><circle cx={0} cy={440} r={12} fill="#2f3e63" {...st} strokeWidth={6} /><text y={562} textAnchor="middle" fill={INK} style={label(72)}>$2 TRILLION?</text></g>
+      <g transform={`translate(${CX} ${lerp(-500, 0, d * d)}) rotate(${sw} 0 200)`}><path d="M0 -300 V452" {...st} strokeWidth={6} /><path d="M-60 452 L0 410 L60 452 L300 470 V590 L-300 596 V470Z" fill="#ffd23f" {...st} strokeWidth={9} /><circle cx={0} cy={440} r={12} fill="#2f3e63" {...st} strokeWidth={6} /><T y={562} textAnchor="middle" fill={INK} style={label(72)}>$2 TRILLION?</T></g>
     </Room>
   );
 };

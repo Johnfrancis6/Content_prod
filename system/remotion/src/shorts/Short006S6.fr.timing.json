@@ -1,0 +1,757 @@
+{
+ "short": "S6",
+ "fps": 30,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "D'apr\u00e8s la presse, | cette entreprise s'attend | \u00e0 br\u00fbler 45 milliards | de dollars en 2026.",
+   "start": 0.15,
+   "end": 5.299,
+   "g": [
+    0.15,
+    1.21,
+    2.15,
+    3.63
+   ],
+   "w": [
+    [
+     "d'apres",
+     0.15
+    ],
+    [
+     "la",
+     0.39
+    ],
+    [
+     "presse",
+     0.55
+    ],
+    [
+     "cette",
+     1.21
+    ],
+    [
+     "entreprise",
+     1.35
+    ],
+    [
+     "s'attend",
+     1.83
+    ],
+    [
+     "a",
+     2.15
+    ],
+    [
+     "bruler",
+     2.29
+    ],
+    [
+     "45",
+     2.86
+    ],
+    [
+     "milliards",
+     3.27
+    ],
+    [
+     "de",
+     3.63
+    ],
+    [
+     "dollars",
+     3.89
+    ],
+    [
+     "en",
+     4.17
+    ],
+    [
+     "2026",
+     4.43
+    ]
+   ],
+   "cue": {
+    "forty": 2.86
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Au d\u00e9part, | c'\u00e9tait une association.",
+   "start": 5.899,
+   "end": 7.633,
+   "g": [
+    5.899,
+    6.559
+   ],
+   "w": [
+    [
+     "au",
+     5.899
+    ],
+    [
+     "depart",
+     6.019
+    ],
+    [
+     "c'etait",
+     6.559
+    ],
+    [
+     "une",
+     6.819
+    ],
+    [
+     "association",
+     6.999
+    ]
+   ],
+   "cue": {
+    "non": 6.999
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Comment une bo\u00eete \u00e0 dons | devient-elle un four \u00e0 billets ?",
+   "start": 8.233,
+   "end": 10.394,
+   "g": [
+    8.233,
+    9.193
+   ],
+   "w": [
+    [
+     "comment",
+     8.233
+    ],
+    [
+     "une",
+     8.453
+    ],
+    [
+     "boite",
+     8.633
+    ],
+    [
+     "a",
+     8.973
+    ],
+    [
+     "dons",
+     8.993
+    ],
+    [
+     "devient",
+     9.193
+    ],
+    [
+     "elle",
+     9.213
+    ],
+    [
+     "un",
+     9.593
+    ],
+    [
+     "four",
+     9.733
+    ],
+    [
+     "a",
+     9.913
+    ],
+    [
+     "billets",
+     10.009
+    ]
+   ],
+   "cue": {
+    "donation": 8.633,
+    "become": 9.193
+   }
+  },
+  {
+   "id": "L4",
+   "text": "2015. OpenAI veut cr\u00e9er | une IA pour tous, | sans courir apr\u00e8s le profit.",
+   "start": 11.094,
+   "end": 17.208,
+   "g": [
+    11.094,
+    14.114,
+    15.294
+   ],
+   "w": [
+    [
+     "2015",
+     11.094
+    ],
+    [
+     "openai",
+     12.504
+    ],
+    [
+     "veut",
+     13.224
+    ],
+    [
+     "creer",
+     13.854
+    ],
+    [
+     "une",
+     14.114
+    ],
+    [
+     "ia",
+     14.314
+    ],
+    [
+     "pour",
+     14.614
+    ],
+    [
+     "tous",
+     15.124
+    ],
+    [
+     "sans",
+     15.294
+    ],
+    [
+     "courir",
+     15.934
+    ],
+    [
+     "apres",
+     16.514
+    ],
+    [
+     "le",
+     16.694
+    ],
+    [
+     "profit",
+     16.814
+    ]
+   ],
+   "cue": {
+    "openai": 12.504,
+    "build": 13.854,
+    "everyone": 15.124,
+    "without": 15.294
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Ses soutiens promettent | un milliard de dollars.",
+   "start": 17.558,
+   "end": 20.131,
+   "g": [
+    17.558,
+    18.998
+   ],
+   "w": [
+    [
+     "ses",
+     17.558
+    ],
+    [
+     "soutiens",
+     17.698
+    ],
+    [
+     "promettent",
+     18.368
+    ],
+    [
+     "un",
+     18.998
+    ],
+    [
+     "milliard",
+     19.018
+    ],
+    [
+     "de",
+     19.628
+    ],
+    [
+     "dollars",
+     19.768
+    ]
+   ],
+   "cue": {
+    "pledge": 18.368,
+    "one": 18.998
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Mais l'IA d\u00e9vore | des ordinateurs. | OpenAI dit avoir besoin | de milliards.",
+   "start": 20.731,
+   "end": 25.75,
+   "g": [
+    20.731,
+    22.231,
+    23.601,
+    25.131
+   ],
+   "w": [
+    [
+     "mais",
+     20.731
+    ],
+    [
+     "l'ia",
+     21.111
+    ],
+    [
+     "devore",
+     21.571
+    ],
+    [
+     "des",
+     22.231
+    ],
+    [
+     "ordinateurs",
+     22.351
+    ],
+    [
+     "openai",
+     23.601
+    ],
+    [
+     "dit",
+     24.211
+    ],
+    [
+     "avoir",
+     24.591
+    ],
+    [
+     "besoin",
+     24.791
+    ],
+    [
+     "de",
+     25.131
+    ],
+    [
+     "milliards",
+     25.291
+    ]
+   ],
+   "cue": {
+    "eats": 21.571,
+    "openai": 23.601,
+    "billions": 25.291
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Alors en 2019, elle cr\u00e9e | une soci\u00e9t\u00e9 pour | les investisseurs.",
+   "start": 26.25,
+   "end": 29.501,
+   "g": [
+    26.25,
+    28.03,
+    28.73
+   ],
+   "w": [
+    [
+     "alors",
+     26.37
+    ],
+    [
+     "en",
+     26.51
+    ],
+    [
+     "2019",
+     26.65
+    ],
+    [
+     "elle",
+     27.67
+    ],
+    [
+     "cree",
+     27.69
+    ],
+    [
+     "une",
+     28.03
+    ],
+    [
+     "societe",
+     28.11
+    ],
+    [
+     "pour",
+     28.45
+    ],
+    [
+     "les",
+     28.73
+    ],
+    [
+     "investisseurs",
+     28.83
+    ]
+   ],
+   "cue": {
+    "2019": 26.65,
+    "it": 27.67,
+    "company": 28.11
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Les gains des premiers | sont plafonn\u00e9s | \u00e0 100 fois leur mise.",
+   "start": 29.851,
+   "end": 32.396,
+   "g": [
+    29.851,
+    30.69,
+    31.41
+   ],
+   "w": [
+    [
+     "les",
+     29.85
+    ],
+    [
+     "gains",
+     29.991
+    ],
+    [
+     "des",
+     30.29
+    ],
+    [
+     "premiers",
+     30.43
+    ],
+    [
+     "sont",
+     30.69
+    ],
+    [
+     "plafonnes",
+     31.011
+    ],
+    [
+     "a",
+     31.41
+    ],
+    [
+     "100",
+     31.49
+    ],
+    [
+     "fois",
+     31.69
+    ],
+    [
+     "leur",
+     31.89
+    ],
+    [
+     "mise",
+     32.05
+    ]
+   ],
+   "cue": {
+    "capped": 31.011,
+    "at": 31.41,
+    "hundred": 31.49
+   }
+  },
+  {
+   "id": "L9",
+   "text": "Et la bo\u00eete \u00e0 dons ? | En 2021, elle avait re\u00e7u | 133 millions. | En tout.",
+   "start": 33.096,
+   "end": 38.386,
+   "g": [
+    33.096,
+    34.166,
+    36.096,
+    37.936
+   ],
+   "w": [
+    [
+     "et",
+     33.096
+    ],
+    [
+     "la",
+     33.196
+    ],
+    [
+     "boite",
+     33.276
+    ],
+    [
+     "a",
+     33.516
+    ],
+    [
+     "dons",
+     33.556
+    ],
+    [
+     "en",
+     34.166
+    ],
+    [
+     "2021",
+     34.186
+    ],
+    [
+     "elle",
+     35.486
+    ],
+    [
+     "avait",
+     35.506
+    ],
+    [
+     "recu",
+     35.736
+    ],
+    [
+     "133",
+     36.096
+    ],
+    [
+     "millions",
+     36.836
+    ],
+    [
+     "en",
+     37.936
+    ],
+    [
+     "tout",
+     38.156
+    ]
+   ],
+   "cue": {
+    "by": 34.166,
+    "133": 36.096,
+    "total": 37.936
+   }
+  },
+  {
+   "id": "L10",
+   "text": "En 2026, elle devrait br\u00fbler | environ 123 millions. | Par jour.",
+   "start": 39.086,
+   "end": 43.359,
+   "g": [
+    39.086,
+    40.986,
+    42.166
+   ],
+   "w": [
+    [
+     "en",
+     39.086
+    ],
+    [
+     "2026",
+     39.206
+    ],
+    [
+     "elle",
+     40.326
+    ],
+    [
+     "devrait",
+     40.346
+    ],
+    [
+     "bruler",
+     40.626
+    ],
+    [
+     "environ",
+     40.986
+    ],
+    [
+     "123",
+     41.186
+    ],
+    [
+     "millions",
+     41.786
+    ],
+    [
+     "par",
+     42.166
+    ],
+    [
+     "jour",
+     42.986
+    ]
+   ],
+   "cue": {
+    "the": 40.326,
+    "123": 41.186,
+    "a": 42.166
+   }
+  },
+  {
+   "id": "L11",
+   "text": "Ces dons tiendraient | \u00e0 peu pr\u00e8s un jour.",
+   "start": 43.959,
+   "end": 45.542,
+   "g": [
+    43.959,
+    44.719
+   ],
+   "w": [
+    [
+     "ces",
+     43.959
+    ],
+    [
+     "dons",
+     44.104
+    ],
+    [
+     "tiendraient",
+     44.285
+    ],
+    [
+     "a",
+     44.719
+    ],
+    [
+     "peu",
+     44.839
+    ],
+    [
+     "pres",
+     44.959
+    ],
+    [
+     "un",
+     45.139
+    ],
+    [
+     "jour",
+     45.279
+    ]
+   ],
+   "cue": {
+    "would": 44.285,
+    "about": 44.719,
+    "one": 45.139,
+    "day": 45.279
+   }
+  },
+  {
+   "id": "L12",
+   "text": "Promesse trahie, | ou seul chemin possible ?",
+   "start": 46.342,
+   "end": 48.511,
+   "g": [
+    46.342,
+    47.432
+   ],
+   "w": [
+    [
+     "promesse",
+     46.342
+    ],
+    [
+     "trahie",
+     46.662
+    ],
+    [
+     "ou",
+     47.432
+    ],
+    [
+     "seul",
+     47.452
+    ],
+    [
+     "chemin",
+     47.732
+    ],
+    [
+     "possible",
+     47.972
+    ]
+   ],
+   "cue": {
+    "or": 47.432,
+    "way": 47.972
+   }
+  },
+  {
+   "id": "L13",
+   "text": "Abonne-toi, puis d\u00e9cide : | l'histoire compl\u00e8te | est sur la cha\u00eene.",
+   "start": 49.111,
+   "end": 52.725,
+   "g": [
+    49.111,
+    50.911,
+    51.991
+   ],
+   "w": [
+    [
+     "abonne",
+     49.111
+    ],
+    [
+     "toi",
+     49.131
+    ],
+    [
+     "puis",
+     49.651
+    ],
+    [
+     "decide",
+     49.811
+    ],
+    [
+     "l'histoire",
+     50.911
+    ],
+    [
+     "complete",
+     51.231
+    ],
+    [
+     "est",
+     51.991
+    ],
+    [
+     "sur",
+     52.011
+    ],
+    [
+     "la",
+     52.211
+    ],
+    [
+     "chaine",
+     52.351
+    ]
+   ],
+   "cue": {
+    "subscribe": 49.111,
+    "then": 49.651,
+    "decide": 49.811,
+    "the": 50.911,
+    "full": 51.231
+   }
+  }
+ ],
+ "duration": 53.63,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word"
+}

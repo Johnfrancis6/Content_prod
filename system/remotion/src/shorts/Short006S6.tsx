@@ -13,8 +13,11 @@ import {ExprName, Pose} from '../characters/types';
 import {CX, Co, HOME, Place, frontL, frontR, near, pop, vpush, vshake, withR} from './kit';
 import {Fig, Shot, ShortEdit, cues} from './edit';
 import {Burst, F, Note, Room, Stack, Stool, TV, Window, label, st} from './sets';
-import timing from './Short006S6.timing.json';
+import {T, byLang} from './lang';
+import timingEn from './Short006S6.timing.json';
+import timingFr from './Short006S6.fr.timing.json';
 
+const timing = byLang(timingEn, timingFr);
 const {at, on} = cues(timing);
 const S = 1.1; // figure scale
 const step = <T,>(t: number, k: [number, T][]) => k.reduce((v, [a, x]) => (t >= a ? x : v), k[0][1]);
@@ -35,7 +38,7 @@ const BoxBig: React.FC<{t: number; fire: number; hit?: number; banner?: number |
       <path d="M150 -424 H176 Q184 -424 184 -414 V-16 Q184 -6 174 -6 H150Z" fill="#c9832a" />
       <rect x={-130} y={-440} width={260} height={18} rx={9} fill={INK} />
       <rect x={-160} y={-398} width={320} height={108} rx={8} fill="#fdf3d7" {...st} strokeWidth={6} />
-      <text x={0} y={-326} textAnchor="middle" fill={INK} style={label(44)}>DONATIONS</text>
+      <T x={0} y={-326} textAnchor="middle" fill={INK} style={label(44)}>DONATIONS</T>
       <rect x={-162} y={-262} width={324} height={196} rx={14} fill={fire > 0.05 ? '#3a1410' : '#fff8e6'} {...st} strokeWidth={9} />
       <clipPath id="s1mouth"><rect x={-158} y={-258} width={316} height={188} rx={12} /></clipPath>
       <g clipPath="url(#s1mouth)">
@@ -45,7 +48,7 @@ const BoxBig: React.FC<{t: number; fire: number; hit?: number; banner?: number |
       {banner !== null && fall < 1.1 && (
         <g transform={`translate(${-26 * fall} ${620 * fall * fall}) rotate(${-46 * ease(fall / 0.5)} 150 -400)`}>
           <path d={`M-172 -408 L172 -408 L170 -278 Q0 ${-266 + sag * 14} ${-170 - sag * 14} ${-280 + sag * 26}Z`} fill="#2b2b2e" {...st} strokeWidth={7} />
-          <text x={0} y={-322} textAnchor="middle" fill="#ff9f1c" style={label(60)}>FURNACE</text>
+          <T x={0} y={-322} textAnchor="middle" fill="#ff9f1c" style={label(60)}>FURNACE</T>
         </g>
       )}
     </g>
@@ -55,7 +58,7 @@ const Bubble: React.FC<{x: number; y: number; r: number; t: number}> = ({x, y, r
   <g transform={`translate(${x} ${y + r}) scale(${1 + 0.02 * Math.sin(t * 6)} ${1 - 0.02 * Math.sin(t * 6)})`}>
     <path d={`M${-16} ${-r * 0.8} L0 ${-r - 14} L16 ${-r * 0.8}Z`} fill="#f58bb0" stroke="#c2406f" strokeWidth={7} strokeLinejoin="round" />
     <circle r={r} fill="#f79ab9" stroke="#c2406f" strokeWidth={8} /><ellipse cx={-r * 0.42} cy={-r * 0.48} rx={r * 0.22} ry={r * 0.12} fill="#fff" opacity={0.85} transform={`rotate(-32 ${-r * 0.42} ${-r * 0.48})`} />
-    {r > 40 && <text y={r * 0.3} textAnchor="middle" fill="#fff" stroke={INK} strokeWidth={r * 0.1} strokeLinejoin="round" style={{...label(r * 0.86), paintOrder: 'stroke'}}>AI</text>}
+    {r > 40 && <T y={r * 0.3} textAnchor="middle" fill="#fff" stroke={INK} strokeWidth={r * 0.1} strokeLinejoin="round" style={{...label(r * 0.86), paintOrder: 'stroke'}}>AI</T>}
   </g>
 );
 
@@ -103,7 +106,7 @@ const SceneB: React.FC<{t: number}> = ({t}) => {
     <Room wall="#9cc7b5" floor="#c79a63">
       <Window x={two ? -60 : 610} y={400} sky="#cfeaf5" />
       {!two && <>
-        <g transform={`translate(302 500) rotate(-3) scale(${pop(t, on('L4', 'build'))}) translate(-302 -500)`}><path d="M86 440 L520 432 L526 560 L80 566Z" fill="#fff8e6" {...st} /><text x={302} y={526} textAnchor="middle" fill={INK} style={label(42)}>AI FOR EVERYONE</text></g>
+        <g transform={`translate(302 500) rotate(-3) scale(${pop(t, on('L4', 'build'))}) translate(-302 -500)`}><path d="M86 440 L520 432 L526 560 L80 566Z" fill="#fff8e6" {...st} /><T x={302} y={526} textAnchor="middle" fill={INK} style={label(42)}>AI FOR EVERYONE</T></g>
         {[0, 1].map((i) => <Character key={i} def={anon(31 + i, {hair: i ? 'bob' : 'none', glasses: undefined})} x={672 + i * 140} y={F - 14 + i * 14} scale={0.8} turn={-0.6} look={-1} expr={t > all + i * 0.12 ? 'laugh' : 'happy'} blink={blink(t, i + 2)} bodyDy={breath(t, i)}
           pose={mixPose('idle', 'cheer', seg(t, all + i * 0.12, all + 0.35 + i * 0.12) * (0.9 + 0.1 * Math.sin(t * 12 + i)))} />)}
         <Stool x={CX} top={930} /><g transform={`translate(${CX} 930) scale(0.5)`}><BoxBig t={t} fire={0} fill={0.4} /></g>
@@ -113,8 +116,8 @@ const SceneB: React.FC<{t: number}> = ({t}) => {
         <Co id="openai" x={CX} y={F + j.dy * S - 10} scale={S} pose={j.pose} feet={j.feet} bodyDy={j.bodyDy} />
         {c > 0 && <g transform={`translate(${CX} ${lerp(cy + 700, cy, c)})`}>
           <path d="M-196 -112 L198 -118 L194 112 L-192 116Z" fill="#e8f5e0" {...st} strokeWidth={9} />
-          <text x={0} y={-52} textAnchor="middle" fill="#2d6a4f" style={label(40)}>WE PROMISE</text>
-          <text x={0} y={30} textAnchor="middle" fill={INK} style={label(54)}>$1 BILLION</text>
+          <T x={0} y={-52} textAnchor="middle" fill="#2d6a4f" style={label(40)}>WE PROMISE</T>
+          <T x={0} y={30} textAnchor="middle" fill={INK} style={label(54)}>$1 BILLION</T>
           <path d="M-150 78 q20 -30 34 0 t34 0 t40 -4 M40 80 H150" fill="none" stroke="#6a8f5c" strokeWidth={6} strokeLinecap="round" />
         </g>}
         {[l, r].map((p, i) => { const hx = i ? CX + 188 : CX - 188, hy = lerp(cy + 700, cy, c) + 10; // they lift it together from the floor
@@ -138,8 +141,8 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
       <g transform={`translate(${x0} ${F}) scale(${bigger * (1 + 0.03 * chew)} ${bigger * (1 - 0.04 * chew)})`}>
         <path d="M-130 0 V-16 M130 0 V-16" {...st} strokeWidth={26} />
         <rect x={-180} y={-470} width={360} height={456} rx={34} fill="#7b5ea7" {...st} strokeWidth={10} /><path d="M140 -462 Q172 -458 172 -430 V-50 Q172 -26 140 -22Z" fill="#5f4785" />
-        <text x={0} y={-388} textAnchor="middle" fill="#fff" style={label(70)}>AI</text>
-        {[-74, 74].map((x) => <g key={x}><circle cx={x} cy={-318} r={42} fill="#fff" {...st} strokeWidth={7} />{t < bil ? <circle cx={x - 14} cy={-312} r={15} fill={INK} /> : <text x={x} y={-298} textAnchor="middle" fill="#2d6a4f" style={label(60)}>$</text>}</g>)}
+        <T x={0} y={-388} textAnchor="middle" fill="#fff" style={label(70)}>AI</T>
+        {[-74, 74].map((x) => <g key={x}><circle cx={x} cy={-318} r={42} fill="#fff" {...st} strokeWidth={7} />{t < bil ? <circle cx={x - 14} cy={-312} r={15} fill={INK} /> : <T x={x} y={-298} textAnchor="middle" fill="#2d6a4f" style={label(60)}>$</T>}</g>)}
         <path d={`M-140 ${-176 - 58 * open} H140 Q152 ${-170 + 20 * open} 120 ${-160 + 70 * open} H-120 Q-152 ${-170 + 20 * open} -140 ${-176 - 58 * open}Z`} fill="#2a1030" {...st} strokeWidth={8} />
         <path d={`M-120 ${-172 - 58 * open} l20 ${26 * open} l20 ${-26 * open} l20 ${26 * open} l20 ${-26 * open} l20 ${26 * open} l20 ${-26 * open} l20 ${26 * open} l20 ${-26 * open} l20 ${26 * open} l20 ${-26 * open} l20 ${26 * open} l20 ${-26 * open}Z`} fill="#fff" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
       </g>
@@ -155,7 +158,7 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
 const Briefcase: React.FC<{x: number; y: number}> = ({x, y}) => <g transform={`translate(${x} ${y}) scale(1.25)`} style={{['--lk' as any]: 0.9}}>{PROPS.briefcase}</g>;
 const Cap: React.FC<{x: number; y: number}> = ({x, y}) => (
   <g transform={`translate(${x} ${y})`} {...st}><path d="M-92 0 Q-96 -104 4 -106 Q100 -104 96 0Z" fill="#d62828" /><path d="M-88 -8 Q-150 -14 -172 12 Q-120 18 -60 8Z" fill="#a81e1e" /><circle cx={4} cy={-108} r={9} fill="#d62828" />
-    <text x={6} y={-26} textAnchor="middle" fill="#fff" stroke="none" style={label(50)}>×100</text></g>
+    <T x={6} y={-26} textAnchor="middle" fill="#fff" stroke="none" style={label(50)}>×100</T></g>
 );
 const SceneD: React.FC<{t: number}> = ({t}) => {
   const t0 = at('L7'), t1 = at('L8'), give = on('L7', 'company'), inv: Place = {x: 612, y: F, s: S, flip: true}, o: Place = {x: 300, y: F, s: S};
@@ -170,7 +173,7 @@ const SceneD: React.FC<{t: number}> = ({t}) => {
     return (
       <Room wall="#d9b44a" floor="#9a7440">
         <g {...st}><path d="M560 440 L880 432 L884 1050 L560 1050Z" fill="#5b3a22" /><path d="M590 472 L852 466 L854 1050 L590 1050Z" fill="#fff3cf" /></g>
-        <g transform="rotate(-2 320 470)"><path d="M96 452 L520 446 L522 570 L92 574Z" fill="#fff" {...st} /><text x={308} y={530} textAnchor="middle" fill={INK} style={label(36)}>INVESTORS WELCOME</text></g>
+        <g transform="rotate(-2 320 470)"><path d="M96 452 L520 446 L522 570 L92 574Z" fill="#fff" {...st} /><T x={308} y={530} textAnchor="middle" fill={INK} style={label(36)}>INVESTORS WELCOME</T></g>
         <Character def={anon(6, suit)} view="profile" flip x={ix} y={F} scale={S} pose={iPose} feet={w.feet} narrow={w.narrow} bodyDy={w.bodyDy} headDy={w.headDy} tilt={w.tilt} expr={t > give ? 'laugh' : 'happy'} blink={blink(t, 4)} prop={t < give + 0.05 ? 'briefcase' : null} />
         <Co id="openai" view="profile" x={o.x} y={F} scale={S} pose={oPose} bodyDy={breath(t)} tilt={-4 * k} prop={t >= give + 0.05 ? 'briefcase' : null} />
       </Room>
@@ -234,7 +237,7 @@ const SceneF: React.FC<{t: number}> = ({t}) => {
 // ---------- G: your call (L12); H: subscribe, the full story (L13) ----------
 const Sign: React.FC<{x: number; dx: number; hy: number; up: number; a: string; b: string; color: string}> = ({x, dx, hy, up, a, b, color}) => (
   <g transform={`translate(${x} ${hy}) rotate(${1.6 * Math.sin(up * 3)})`}><path d={`M0 20 V${-320}`} {...st} strokeWidth={14} /><rect x={dx - 128} y={-480} width={256} height={172} rx={12} fill={color} {...st} strokeWidth={9} />
-    <text x={dx} textAnchor="middle" y={-406} fill="#fff" style={label(43)}>{a}</text><text x={dx} textAnchor="middle" y={-346} fill="#fff" style={label(43)}>{b}</text></g>
+    <T x={dx} textAnchor="middle" y={-406} fill="#fff" style={label(43)}>{a}</T><T x={dx} textAnchor="middle" y={-346} fill="#fff" style={label(43)}>{b}</T></g>
 );
 const SceneG: React.FC<{t: number}> = ({t}) => {
   const t0 = at('L12'), u1 = seg(t, t0 - 0.1, t0 + 0.2), u2 = seg(t, on('L12', 'or', -0.1), on('L12', 'or', 0.2)), r = 14 + 84 * seg(t, t0, on('L12', 'way', 0.6));
@@ -256,8 +259,8 @@ const SceneH: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#8d5a86" floor="#c79a63">
       <TV x={CX} y={715} s={0.86} screen={t > show ? '#7a4a42' : '#22252c'}>
-        {t < pick && <text y={70} textAnchor="middle" fill="#ffd23f" style={label(200)} transform={`scale(${pop(t, at('L13') + 0.1)}) rotate(${5 * Math.sin(t * 4)})`}>?</text>}
-        {t > pick && t < show && [['BROKEN', 'PROMISE', '#c1121f'], ['THE ONLY', 'WAY', '#1d6fa5']].map(([a, b, c], i) => <g key={a} transform={`translate(${i ? 146 : -146} 0) rotate(${i ? 3 : -3}) scale(${pop(t, pick + i * 0.18)})`}><rect x={-130} y={-90} width={260} height={180} rx={14} fill={c} {...st} /><text y={-8} textAnchor="middle" fill="#fff" style={label(50)}>{a}</text><text y={52} textAnchor="middle" fill="#fff" style={label(50)}>{b}</text></g>)}
+        {t < pick && <T y={70} textAnchor="middle" fill="#ffd23f" style={label(200)} transform={`scale(${pop(t, at('L13') + 0.1)}) rotate(${5 * Math.sin(t * 4)})`}>?</T>}
+        {t > pick && t < show && [['BROKEN', 'PROMISE', '#c1121f'], ['THE ONLY', 'WAY', '#1d6fa5']].map(([a, b, c], i) => <g key={a} transform={`translate(${i ? 146 : -146} 0) rotate(${i ? 3 : -3}) scale(${pop(t, pick + i * 0.18)})`}><rect x={-130} y={-90} width={260} height={180} rx={14} fill={c} {...st} /><T y={-8} textAnchor="middle" fill="#fff" style={label(50)}>{a}</T><T y={52} textAnchor="middle" fill="#fff" style={label(50)}>{b}</T></g>)}
         {t > show && <g transform={`scale(${pop(t, show)})`}>
           <rect x={-306} y={120} width={612} height={76} fill="#5a3a33" />
           <g transform="translate(110 170) scale(0.52)"><BoxBig t={t} fire={1} hit={t - show < 1 ? Math.exp(-(t - show) * 5) : 0} banner={-1} /></g>
@@ -268,7 +271,7 @@ const SceneH: React.FC<{t: number}> = ({t}) => {
       <g transform={`translate(${CX} ${1040 + d}) scale(${pop(t, at('L13') - 0.1)})`}>
         <rect x={-250} y={-58 + 16 - d} width={500} height={116} rx={58} fill="#5e0f14" {...st} />
         <rect x={-250} y={-58} width={500} height={116} rx={58} fill={done ? '#2d8a56' : '#e02f2f'} {...st} strokeWidth={9} />
-        <text y={21} textAnchor="middle" fill="#fff" style={label(62)}>{done ? 'SUBSCRIBED' : 'SUBSCRIBE'}</text>
+        <T y={21} textAnchor="middle" fill="#fff" style={label(62)}>{done ? 'SUBSCRIBED' : 'SUBSCRIBE'}</T>
       </g>
       {u > 0.01 && <g transform={`translate(${hx} ${hy + 40}) rotate(-24)`}><path d="M60 -44 L900 -78 V84 L60 46Z" fill="#2b2b2e" {...st} strokeWidth={10} /><path d="M34 -40 L66 -46 L66 48 L34 42Z" fill="#fff" {...st} />
         <path d="M36 -36 Q-8 -50 -20 -26 H-84 Q-104 -26 -104 -10 Q-104 6 -84 6 H-26 Q-22 46 36 38Z" fill="#fff" {...st} strokeWidth={9} /></g>}

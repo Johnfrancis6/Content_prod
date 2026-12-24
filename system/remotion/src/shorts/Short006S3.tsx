@@ -11,8 +11,11 @@ import {ExprName, Pose, PoseName} from '../characters/types';
 import {CX, Co, HOME, Line, Place, beats, frontL, frontR, pop, vpush, vshake} from './kit';
 import {Dollar, F, Note, Room, Sign, TV, Window, label, st} from './sets';
 import {Fig, Shot, ShortEdit, cues} from './edit';
-import timing from './Short006S3.timing.json';
+import {T, byLang} from './lang';
+import timingEn from './Short006S3.timing.json';
+import timingFr from './Short006S3.fr.timing.json';
 
+const timing = byLang(timingEn, timingFr);
 const {at, on, end} = cues(timing);
 const HOST = byId('blase'), RUN = '#9ad1ff', RND = '#ff6b6b', ADM = '#c9a6ff', IN = '#7be08a';
 const open2 = {L: {a: 70, b: 55, hand: 'open' as const}, R: {a: 70, b: 55, hand: 'open' as const}, lean: 0};
@@ -24,7 +27,7 @@ const Host: React.FC<{t: number; x?: number; y?: number; s?: number; turn?: numb
 );
 // ---------- the board: money in, costs piling up (same scale) ----------
 const PX = 184, BX = 640, BB = 1010; // px per dollar, board centre, bottom of the columns
-const Column: React.FC<{x: number; parts: [number, string, string][]; w?: number}> = ({x, parts, w = 128}) => { let y = BB; return <>{parts.map(([v, c, s], i) => { const h = v * PX; y -= h; return h > 1 && <g key={i}><rect x={x - w / 2} y={y} width={w} height={h} fill={c} {...st} strokeWidth={6} />{h > 62 && <text x={x} y={y + h / 2 + 15} textAnchor="middle" fill={INK} style={label(42)}>{s}</text>}</g>; })}</>; };
+const Column: React.FC<{x: number; parts: [number, string, string][]; w?: number}> = ({x, parts, w = 128}) => { let y = BB; return <>{parts.map(([v, c, s], i) => { const h = v * PX; y -= h; return h > 1 && <g key={i}><rect x={x - w / 2} y={y} width={w} height={h} fill={c} {...st} strokeWidth={6} />{h > 62 && <T x={x} y={y + h / 2 + 15} textAnchor="middle" fill={INK} style={label(42)}>{s}</T>}</g>; })}</>; };
 const Board: React.FC<{t: number}> = ({t}) => {
   const k = (a: number) => seg(t, a, a + 0.4);
   const inn = k(on('L2', 'one')), run = t < at('L5') - 0.2 ? 0 : 1, rd = t < at('L7') - 0.2 ? 0 : k(at('L7') - 0.05), adm = t < at('L7') - 0.2 ? 0 : k(on('L7', 'fifty'));
@@ -32,7 +35,7 @@ const Board: React.FC<{t: number}> = ({t}) => {
     <g>
       <rect x={408} y={420} width={466} height={640} rx={14} fill="#fffdf6" {...st} strokeWidth={12} /><path d={`M440 ${BB} H842`} {...st} strokeWidth={7} />
       <Column x={526} parts={[[inn, IN, '$1']]} /><Column x={740} parts={[[0.57 * run, RUN, '57¢'], [1.47 * rd, RND, '$1.47'], [0.56 * adm, ADM, '56¢']]} />
-      <text x={526} y={1046} textAnchor="middle" fill={INK} style={label(32)}>EARNED</text>{run > 0 && <text x={740} y={1046} textAnchor="middle" fill={INK} style={label(32)}>SPENT</text>}
+      <T x={526} y={1046} textAnchor="middle" fill={INK} style={label(32)}>EARNED</T>{run > 0 && <T x={740} y={1046} textAnchor="middle" fill={INK} style={label(32)}>SPENT</T>}
     </g>
   );
 };
@@ -58,10 +61,10 @@ const SceneB: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#4f8a7c" floor="#c79a63">
       <Board t={t} />
-      {t < at('L3') && ['SUBSCRIPTIONS', 'BUSINESSES'].map((x, i) => src(i) > 0 && <g key={x} transform={`translate(${BX} ${520 + i * 104}) scale(${src(i)})`}><rect x={-190} y={-42} width={380} height={82} rx={41} fill={IN} {...st} /><text y={16} textAnchor="middle" fill={INK} style={label(42)}>{x}</text></g>)}
-      {five && t > on('L5', 'forty') && <g transform={`translate(526 ${BB - PX * 1.42}) scale(${pop(t, on('L5', 'forty'))})`}><text textAnchor="middle" fill={IN} style={white(74)}>43¢</text><text y={42} textAnchor="middle" fill="#fff" style={white(36)}>left</text></g>}
+      {t < at('L3') && ['SUBSCRIPTIONS', 'BUSINESSES'].map((x, i) => src(i) > 0 && <g key={x} transform={`translate(${BX} ${520 + i * 104}) scale(${src(i)})`}><rect x={-190} y={-42} width={380} height={82} rx={41} fill={IN} {...st} /><T y={16} textAnchor="middle" fill={INK} style={label(42)}>{x}</T></g>)}
+      {five && t > on('L5', 'forty') && <g transform={`translate(526 ${BB - PX * 1.42}) scale(${pop(t, on('L5', 'forty'))})`}><T textAnchor="middle" fill={IN} style={white(74)}>43¢</T><T y={42} textAnchor="middle" fill="#fff" style={white(36)}>left</T></g>}
       {five && <path d={`M462 ${BB - 0.57 * PX} H590`} stroke={INK} strokeWidth={7} strokeDasharray="14 10" />}
-      {total && <g transform={`translate(740 ${BB - 2.6 * PX - 18}) scale(${1 + 0.25 * Math.exp(-(t - tot) * 5) * Math.cos((t - tot) * 18)})`}><text textAnchor="middle" fill={RND} style={white(76)}>$2.60</text></g>}
+      {total && <g transform={`translate(740 ${BB - 2.6 * PX - 18}) scale(${1 + 0.25 * Math.exp(-(t - tot) * 5) * Math.cos((t - tot) * 18)})`}><T textAnchor="middle" fill={RND} style={white(76)}>$2.60</T></g>}
       <Host t={t} turn={total ? 0.05 : 0.45} expr={total ? 'surprised' : five ? 'smug' : 'neutral'} pose={pose} />
     </Room>
   );
@@ -73,9 +76,9 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
     <Room wall="#2f3e63" floor="#59698c">
       {[0, 1, 2].map((c) => <g key={c} transform={`translate(${470 + c * 150} 0)`}><rect x={-66} y={480} width={132} height={F - 480} rx={8} fill="#1f2a3a" {...st} />{Array.from({length: 9}, (_, r) => <g key={r}><rect x={-50} y={500 + r * 66} width={100} height={50} rx={6} fill="#33445c" stroke={INK} strokeWidth={4} /><circle cx={-30} cy={525 + r * 66} r={8} fill={t > q && Math.sin(t * 16 + c * 3 + r * 5) > 0 ? '#7be08a' : '#55657d'} /><path d={`M-8 ${525 + r * 66} H36`} stroke="#7d8ea6" strokeWidth={6} /></g>)}</g>)}
       <Host t={t} turn={0.45} expr={t > nine ? 'smug' : 'neutral'} pose={mixPose('idle', 'present', seg(t, q, q + 0.4))} />
-      {t < p && t > an && <g transform={`translate(${lerp(250, 620, u)} ${lerp(560, 640, u) - 90 * 4 * u * (1 - u)}) scale(${(1 - 0.35 * u) * pop(t, an)})`}><rect x={-120} y={-56} width={240} height={108} rx={28} fill="#fff" {...st} /><path d="M-70 48 L-96 92 L-30 50" fill="#fff" {...st} /><text y={20} textAnchor="middle" fill={INK} style={label(56)}>Hello?</text></g>}
+      {t < p && t > an && <g transform={`translate(${lerp(250, 620, u)} ${lerp(560, 640, u) - 90 * 4 * u * (1 - u)}) scale(${(1 - 0.35 * u) * pop(t, an)})`}><rect x={-120} y={-56} width={240} height={108} rx={28} fill="#fff" {...st} /><path d="M-70 48 L-96 92 L-30 50" fill="#fff" {...st} /><T y={20} textAnchor="middle" fill={INK} style={label(56)}>Hello?</T></g>}
       {t > p - 0.1 && t < nine && <Dollar x={620} y={740} r={150 * pop(t, p - 0.1)} cut={cut} />}
-      {t >= nine && Array.from({length: 10}, (_, i) => { const k = seg(t, nine + i * 0.09, nine + 0.2 + i * 0.09), pay = i === 9; return <g key={i} transform={`translate(${428 + (i % 5) * 96} ${650 + Math.floor(i / 5) * 190}) scale(${k})`} {...st} strokeWidth={6}><path d="M-38 82 Q-38 26 0 26 Q38 26 38 82Z" fill={pay ? '#ffd23f' : '#d5dbe1'} /><circle cy={-6} r={34} fill={pay ? '#ffd23f' : '#fff'} /><text y={12} textAnchor="middle" fill={INK} stroke="none" style={label(pay ? 46 : 32)}>{pay ? '$' : '$0'}</text></g>; })}
+      {t >= nine && Array.from({length: 10}, (_, i) => { const k = seg(t, nine + i * 0.09, nine + 0.2 + i * 0.09), pay = i === 9; return <g key={i} transform={`translate(${428 + (i % 5) * 96} ${650 + Math.floor(i / 5) * 190}) scale(${k})`} {...st} strokeWidth={6}><path d="M-38 82 Q-38 26 0 26 Q38 26 38 82Z" fill={pay ? '#ffd23f' : '#d5dbe1'} /><circle cy={-6} r={34} fill={pay ? '#ffd23f' : '#fff'} /><T y={12} textAnchor="middle" fill={INK} stroke="none" style={label(pay ? 46 : 32)}>{pay ? '$' : '$0'}</T></g>; })}
     </Room>
   );
 };
@@ -85,8 +88,8 @@ const SceneD: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#5b3f52" floor="#8a6a4e">
       <g transform={`translate(645 760) scale(${grow * pop(t, res)}) rotate(${wob})`}><path d="M-120 -40 C-170 -110 -100 -190 -30 -160 C10 -210 110 -190 110 -120 C180 -100 180 0 110 30 C100 110 -10 130 -50 80 C-140 90 -180 10 -120 -40Z" fill="#ffb3c7" {...st} strokeWidth={10} /><path d="M-90 -60 Q-50 -100 -20 -60 T50 -70 M-80 10 Q-40 -30 0 10 T80 0 M-10 -140 Q30 -110 20 -80 M-30 60 Q10 30 50 60" fill="none" {...st} strokeWidth={8} /></g>
-      <path d={`M470 ${F + 4} L500 ${F - 130} H790 L820 ${F + 4}Z`} fill="#c9d1d9" {...st} /><text x={645} y={F - 48} textAnchor="middle" fill={INK} style={label(40)}>NEXT MODEL</text>
-      {t < res && <text x={645} y={820 + 8 * Math.sin(t * 5)} textAnchor="middle" fill="#fff" style={white(230)}>?</text>}
+      <path d={`M470 ${F + 4} L500 ${F - 130} H790 L820 ${F + 4}Z`} fill="#c9d1d9" {...st} /><T x={645} y={F - 48} textAnchor="middle" fill={INK} style={label(40)}>NEXT MODEL</T>
+      {t < res && <T x={645} y={820 + 8 * Math.sin(t * 5)} textAnchor="middle" fill="#fff" style={white(230)}>?</T>}
       {Array.from({length: Math.max(0, Math.floor((end('L6') - a) / 0.2))}, (_, i) => { const u = (t - a - i * 0.2) / 0.7, late = a + i * 0.2 > inv; return u > 0 && u < 1 && (a + i * 0.2 < g || late) ? <Note key={i} x={lerp(late ? 900 : 290, 640, u)} y={lerp(late ? 480 : 880, 760, u) - 150 * 4 * u * (1 - u)} r={i * 40 + 200 * u} /> : null; })}
       {t > coin && t < inv + 0.2 && <g transform={`translate(205 535) scale(${0.85 * pop(t, coin)})`}><Dollar x={0} y={0} r={84} />{t > g && <path transform={`scale(${2 - Math.min(1, (t - g) / 0.1)})`} d="M-92 -92 L92 92 M92 -92 L-92 92" stroke="#e63946" strokeWidth={26} strokeLinecap="round" />}</g>}
       {t > inv + 0.1 && <g transform={`translate(690 500) scale(${pop(t, inv + 0.1)})`}><Sign x={0} y={0} w={400} text="INVESTORS" fill="#ffd23f" size={60} r={2} /></g>}
@@ -102,7 +105,7 @@ const SceneE: React.FC<{t: number}> = ({t}) => {
       {[[0, 185, 440, '#e63917'], [1, 130, 320, '#ff9f1c'], [2, 72, 190, '#ffe66d']].map(([k, w, h, col]) => { const H = (h as number) * fl(k as number), W = w as number; return <path key={k} transform={`translate(650 ${F})`} d={`M${-W} 0 C${-W * 1.25} ${-H * 0.45} ${-W * 0.3} ${-H * 0.5} ${12 * Math.sin(t * 9)} ${-H} C${W * 0.35} ${-H * 0.55} ${W * 1.3} ${-H * 0.42} ${W} 0Z`} fill={col as string} stroke={k ? 'none' : INK} strokeWidth={8} strokeLinejoin="round" />; })}
       <path d={`M490 ${F + 18} L810 ${F - 14} M500 ${F - 16} L802 ${F + 20}`} stroke={INK} strokeWidth={40} strokeLinecap="round" /><path d={`M490 ${F + 18} L810 ${F - 14} M500 ${F - 16} L802 ${F + 20}`} stroke="#8a5a33" strokeWidth={26} strokeLinecap="round" />
       {Array.from({length: 6}, (_, i) => { const u = (t * 1.1 + i / 6) % 1; return <Note key={i} x={650 + 160 * (rnd(i + 3) - 0.5) * (1 - u)} y={lerp(520, F - 150, u * u)} r={i * 60 + 160 * u} />; })}
-      {t > d && <g transform={`translate(225 550) scale(${0.85 * pop(t, d)}) rotate(-4)`}><rect x={-88} y={-84} width={176} height={176} rx={14} fill="#fff" {...st} /><path d="M-88 -84 H88 V-38 H-88Z" fill="#e63946" {...st} /><text y={62} textAnchor="middle" fill={INK} style={label(92)}>{n}</text></g>}
+      {t > d && <g transform={`translate(225 550) scale(${0.85 * pop(t, d)}) rotate(-4)`}><rect x={-88} y={-84} width={176} height={176} rx={14} fill="#fff" {...st} /><path d="M-88 -84 H88 V-38 H-88Z" fill="#e63946" {...st} /><T y={62} textAnchor="middle" fill={INK} style={label(92)}>{n}</T></g>}
       <Host t={t} x={195} turn={0.45} expr="surprised" pose={mixPose('idle', open2, seg(t, on('L9', 'burn'), on('L9', 'burn') + 0.4))} />
     </Room>
   );
@@ -114,11 +117,11 @@ const SceneF: React.FC<{t: number}> = ({t}) => {
     <Room wall="#34436b" floor="#59698c">
       {t < f ? <g transform={`translate(640 0)`}>
         <path d={`M-190 ${F - 60} H250`} stroke="#fff" strokeWidth={9} strokeDasharray="30 20" />
-        {([['SALES', IN, 760, 150 * seg(t, g, g + 1.2)], ['THE BILL', RND, 930, 60 * seg(t, g, g + 1.2)]] as const).map(([s, c, y, dx], i) => <g key={s} transform={`translate(${-60 + dx - (i ? 10 : 70)} ${y + 6 * Math.sin(t * 14 + i * 2)}) scale(${pop(t, b)})`}><path d="M-120 -44 H96 L132 0 L96 44 H-120Z" fill={c} {...st} /><text x={-10} y={16} textAnchor="middle" fill={INK} style={label(44)}>{s}</text></g>)}
+        {([['SALES', IN, 760, 150 * seg(t, g, g + 1.2)], ['THE BILL', RND, 930, 60 * seg(t, g, g + 1.2)]] as const).map(([s, c, y, dx], i) => <g key={s} transform={`translate(${-60 + dx - (i ? 10 : 70)} ${y + 6 * Math.sin(t * 14 + i * 2)}) scale(${pop(t, b)})`}><path d="M-120 -44 H96 L132 0 L96 44 H-120Z" fill={c} {...st} /><T x={-10} y={16} textAnchor="middle" fill={INK} style={label(44)}>{s}</T></g>)}
       </g> : <g>
         <rect x={470} y={F - 120} width={130} height={120} fill={IN} {...st} /><rect x={680} y={F - h27} width={130} height={h27} fill={IN} {...st} strokeDasharray="22 14" />
-        <text x={535} y={F + 44} textAnchor="middle" fill="#fff" style={white(40)}>2026</text><text x={745} y={F + 44} textAnchor="middle" fill="#fff" style={white(40)}>2027?</text>
-        <text x={535} y={F - 142} textAnchor="middle" fill="#fff" style={white(50)}>≈$35B</text><text x={745} y={F - h27 - 22} textAnchor="middle" fill={IN} style={white(62)}>{t > tr ? '$105B?' : '?'}</text></g>}
+        <T x={535} y={F + 44} textAnchor="middle" fill="#fff" style={white(40)}>2026</T><T x={745} y={F + 44} textAnchor="middle" fill="#fff" style={white(40)}>2027?</T>
+        <T x={535} y={F - 142} textAnchor="middle" fill="#fff" style={white(50)}>≈$35B</T><T x={745} y={F - h27 - 22} textAnchor="middle" fill={IN} style={white(62)}>{t > tr ? '$105B?' : '?'}</T></g>}
       <Host t={t} turn={0.4} expr={t > f ? 'surprised' : 'skeptic'} pose={mixPose('idle', t > f ? point(0.96, 420, 760) : 'think', seg(t, t > f ? f : at('L10'), (t > f ? f : at('L10')) + 0.35))} />
     </Room>
   );
@@ -132,7 +135,7 @@ const SceneG: React.FC<{t: number}> = ({t}) => {
       <Host t={t} x={c.x} y={c.y} s={c.s} turn={0} expr={t > n ? 'laugh' : 'smug'} pose={{L: ky ? mixPose('idle', {...resolvePose('idle'), L: frontL(c, c.x - 215, 860, 'open')}, ky).L : resolvePose('idle').L, R: kn ? mixPose('idle', {...resolvePose('idle'), R: frontR(c, c.x + 215, 860, 'open')}, kn).R : resolvePose('idle').R, lean: 0}} />
       {ky > 0 && <g transform={`translate(172 720) scale(${ky * 0.92})`}><circle r={112} fill="#7be08a" {...st} strokeWidth={10} /><g transform="translate(-6 0) scale(0.82)" {...st}><path d="M-70 -6 H-30 V84 H-70Z M-30 -4 L6 -86 Q36 -88 32 -52 L26 -18 H74 Q92 -14 88 8 L74 70 Q70 86 52 86 H-10 L-30 76Z" fill="#fff" /></g></g>}
       {kn > 0 && <g transform={`translate(764 720) scale(${kn * 0.92})`}><circle r={112} fill="#ff6b6b" {...st} strokeWidth={10} /><path d="M-66 -48 H66 V34 H-4 L-36 68 V34 H-66Z" fill="#fff" {...st} /><path d="M-38 -20 H38 M-38 6 H14" {...st} strokeWidth={8} /></g>}
-      {ky > 0 && <text x={172} y={880} textAnchor="middle" fill="#fff" style={white(56)}>YES</text>}{kn > 0 && <text x={764} y={880} textAnchor="middle" fill="#fff" style={white(56)}>NO</text>}
+      {ky > 0 && <T x={172} y={880} textAnchor="middle" fill="#fff" style={white(56)}>YES</T>}{kn > 0 && <T x={764} y={880} textAnchor="middle" fill="#fff" style={white(56)}>NO</T>}
     </Room>
   );
 };
@@ -141,7 +144,7 @@ const SceneH: React.FC<{t: number}> = ({t}) => {
   const a = on('L12', 'altman');
   return (
     <Room wall="#2f3e63" floor="#59698c">
-      <TV x={290} y={690} s={0.7} screen="#ffe9d6"><text x={-190} y={30} textAnchor="middle" fill={INK} style={label(130)}>AD</text><Co id="anthropic" x={90} y={270} scale={0.68} pose={mixPose('idle', open2, 0.5 + 0.5 * Math.sin(t * 5))} /></TV>
+      <TV x={290} y={690} s={0.7} screen="#ffe9d6"><T x={-190} y={30} textAnchor="middle" fill={INK} style={label(130)}>AD</T><Co id="anthropic" x={90} y={270} scale={0.68} pose={mixPose('idle', open2, 0.5 + 0.5 * Math.sin(t * 5))} /></TV>
       <Character def={byId('sam-altman')} x={690} y={F + 20} scale={0.98} turn={-0.5} look={-1} expr={t > a ? 'angry' : 'skeptic'} blink={blink(t, 8)} bodyDy={breath(t)} pose={mixPose('idle', 'hips', seg(t, a, a + 0.3))} fx={[{kind: 'anger', t: t - a, until: 9}]} />
     </Room>
   );

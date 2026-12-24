@@ -1,0 +1,672 @@
+{
+ "short": "S5",
+ "fps": 30,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Une \u00e9tude dit qu'Anthropic | bat OpenAI. | Une autre dit | qu'elle perd du terrain.",
+   "start": 0.15,
+   "end": 4.57,
+   "g": [
+    0.15,
+    1.43,
+    3.09,
+    3.69
+   ],
+   "w": [
+    [
+     "une",
+     0.15
+    ],
+    [
+     "etude",
+     0.35
+    ],
+    [
+     "dit",
+     0.67
+    ],
+    [
+     "qu'anthropic",
+     0.85
+    ],
+    [
+     "bat",
+     1.43
+    ],
+    [
+     "openai",
+     1.63
+    ],
+    [
+     "une",
+     3.09
+    ],
+    [
+     "autre",
+     3.23
+    ],
+    [
+     "dit",
+     3.43
+    ],
+    [
+     "qu'elle",
+     3.69
+    ],
+    [
+     "perd",
+     3.98
+    ],
+    [
+     "du",
+     4.0
+    ],
+    [
+     "terrain",
+     4.25
+    ]
+   ],
+   "cue": {
+    "beating": 1.43,
+    "another": 3.09,
+    "losing": 3.98
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Alors, qui a raison ?",
+   "start": 4.92,
+   "end": 6.09,
+   "g": [
+    4.92
+   ],
+   "w": [
+    [
+     "alors",
+     4.92
+    ],
+    [
+     "qui",
+     5.49
+    ],
+    [
+     "a",
+     5.62
+    ],
+    [
+     "raison",
+     5.74
+    ]
+   ],
+   "cue": {}
+  },
+  {
+   "id": "L3",
+   "text": "Premier tableau, | celui de Menlo Ventures. | Elle estime que | quand les entreprises am\u00e9ricaines | paient pour construire avec | des mod\u00e8les d'IA, | 55 % va \u00e0 Anthropic, | 31 % \u00e0 OpenAI.",
+   "start": 6.89,
+   "end": 17.682,
+   "g": [
+    6.89,
+    7.89,
+    9.55,
+    10.38,
+    11.76,
+    12.89,
+    14.1,
+    16.2
+   ],
+   "w": [
+    [
+     "premier",
+     6.89
+    ],
+    [
+     "tableau",
+     7.23
+    ],
+    [
+     "celui",
+     7.89
+    ],
+    [
+     "de",
+     8.09
+    ],
+    [
+     "menlo",
+     8.27
+    ],
+    [
+     "ventures",
+     8.63
+    ],
+    [
+     "elle",
+     9.55
+    ],
+    [
+     "estime",
+     9.69
+    ],
+    [
+     "que",
+     10.13
+    ],
+    [
+     "quand",
+     10.38
+    ],
+    [
+     "les",
+     10.4
+    ],
+    [
+     "entreprises",
+     10.61
+    ],
+    [
+     "americaines",
+     10.95
+    ],
+    [
+     "paient",
+     11.76
+    ],
+    [
+     "pour",
+     11.97
+    ],
+    [
+     "construire",
+     12.34
+    ],
+    [
+     "avec",
+     12.75
+    ],
+    [
+     "des",
+     12.89
+    ],
+    [
+     "modeles",
+     13.09
+    ],
+    [
+     "d'ia",
+     13.41
+    ],
+    [
+     "55",
+     14.1
+    ],
+    [
+     "va",
+     14.99
+    ],
+    [
+     "a",
+     15.21
+    ],
+    [
+     "anthropic",
+     15.31
+    ],
+    [
+     "31",
+     16.2
+    ],
+    [
+     "a",
+     16.95
+    ],
+    [
+     "openai",
+     17.13
+    ]
+   ],
+   "cue": {
+    "menlo": 8.27,
+    "it": 9.55,
+    "when": 10.38,
+    "55": 14.1,
+    "31": 16.2
+   }
+  },
+  {
+   "id": "L4",
+   "text": "Un d\u00e9tail : Menlo | est investisseur | chez Anthropic.",
+   "start": 18.082,
+   "end": 21.535,
+   "g": [
+    18.082,
+    19.672,
+    20.632
+   ],
+   "w": [
+    [
+     "un",
+     18.082
+    ],
+    [
+     "detail",
+     18.242
+    ],
+    [
+     "menlo",
+     19.222
+    ],
+    [
+     "est",
+     19.672
+    ],
+    [
+     "investisseur",
+     19.912
+    ],
+    [
+     "chez",
+     20.632
+    ],
+    [
+     "anthropic",
+     20.932
+    ]
+   ],
+   "cue": {
+    "menlo": 19.222,
+    "investor": 19.912
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Deuxi\u00e8me tableau, celui de Ramp, | qui suit ce que | ses clients entreprises paient. | Selon son \u00e9conomiste, | Anthropic a perdu neuf points | en six mois, | surtout au profit d'OpenAI. | Mais m\u00eame l\u00e0, | Anthropic reste devant.",
+   "start": 22.335,
+   "end": 34.968,
+   "g": [
+    22.335,
+    24.515,
+    25.055,
+    26.935,
+    28.345,
+    29.895,
+    30.745,
+    32.825,
+    33.795
+   ],
+   "w": [
+    [
+     "deuxieme",
+     22.335
+    ],
+    [
+     "tableau",
+     22.735
+    ],
+    [
+     "celui",
+     23.455
+    ],
+    [
+     "de",
+     23.675
+    ],
+    [
+     "ramp",
+     23.855
+    ],
+    [
+     "qui",
+     24.515
+    ],
+    [
+     "suit",
+     24.535
+    ],
+    [
+     "ce",
+     24.795
+    ],
+    [
+     "que",
+     24.935
+    ],
+    [
+     "ses",
+     25.055
+    ],
+    [
+     "clients",
+     25.175
+    ],
+    [
+     "entreprises",
+     25.455
+    ],
+    [
+     "paient",
+     26.314
+    ],
+    [
+     "selon",
+     26.935
+    ],
+    [
+     "son",
+     27.255
+    ],
+    [
+     "economiste",
+     27.395
+    ],
+    [
+     "anthropic",
+     28.345
+    ],
+    [
+     "a",
+     28.815
+    ],
+    [
+     "perdu",
+     29.075
+    ],
+    [
+     "neuf",
+     29.235
+    ],
+    [
+     "points",
+     29.755
+    ],
+    [
+     "en",
+     29.895
+    ],
+    [
+     "six",
+     30.015
+    ],
+    [
+     "mois",
+     30.235
+    ],
+    [
+     "surtout",
+     30.745
+    ],
+    [
+     "au",
+     31.015
+    ],
+    [
+     "profit",
+     31.195
+    ],
+    [
+     "d'openai",
+     31.475
+    ],
+    [
+     "mais",
+     32.825
+    ],
+    [
+     "meme",
+     32.845
+    ],
+    [
+     "la",
+     33.155
+    ],
+    [
+     "anthropic",
+     33.795
+    ],
+    [
+     "reste",
+     34.295
+    ],
+    [
+     "devant",
+     34.575
+    ]
+   ],
+   "cue": {
+    "ramp": 23.855,
+    "which": 24.515,
+    "its#2": 26.935,
+    "lost": 29.075,
+    "nine": 29.235,
+    "mostly": 30.745,
+    "but": 32.825,
+    "still": 34.295
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Les deux peuvent \u00eatre vrais : | ils ne mesurent pas | la m\u00eame chose. | Avant de croire au gagnant, | demande qui tient | le tableau.",
+   "start": 35.618,
+   "end": 42.195,
+   "g": [
+    35.618,
+    37.288,
+    37.968,
+    39.368,
+    40.778,
+    41.698
+   ],
+   "w": [
+    [
+     "les",
+     35.618
+    ],
+    [
+     "deux",
+     35.778
+    ],
+    [
+     "peuvent",
+     35.938
+    ],
+    [
+     "etre",
+     36.138
+    ],
+    [
+     "vrais",
+     36.378
+    ],
+    [
+     "ils",
+     37.288
+    ],
+    [
+     "ne",
+     37.308
+    ],
+    [
+     "mesurent",
+     37.498
+    ],
+    [
+     "pas",
+     37.948
+    ],
+    [
+     "la",
+     37.968
+    ],
+    [
+     "meme",
+     38.118
+    ],
+    [
+     "chose",
+     38.258
+    ],
+    [
+     "avant",
+     39.368
+    ],
+    [
+     "de",
+     39.518
+    ],
+    [
+     "croire",
+     39.678
+    ],
+    [
+     "au",
+     39.978
+    ],
+    [
+     "gagnant",
+     40.185
+    ],
+    [
+     "demande",
+     40.778
+    ],
+    [
+     "qui",
+     41.118
+    ],
+    [
+     "tient",
+     41.298
+    ],
+    [
+     "le",
+     41.698
+    ],
+    [
+     "tableau",
+     41.878
+    ]
+   ],
+   "cue": {
+    "they": 37.288,
+    "measure": 37.498,
+    "before": 39.368,
+    "winner": 40.185,
+    "ask": 40.778,
+    "holding": 41.298
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Quelle IA utilises-tu | au travail ? | Dis-le en commentaire.",
+   "start": 42.745,
+   "end": 46.399,
+   "g": [
+    42.745,
+    44.225,
+    45.355
+   ],
+   "w": [
+    [
+     "quelle",
+     42.745
+    ],
+    [
+     "ia",
+     43.115
+    ],
+    [
+     "utilises",
+     43.325
+    ],
+    [
+     "tu",
+     43.785
+    ],
+    [
+     "au",
+     44.225
+    ],
+    [
+     "travail",
+     44.325
+    ],
+    [
+     "dis",
+     45.355
+    ],
+    [
+     "le",
+     45.375
+    ],
+    [
+     "en",
+     45.685
+    ],
+    [
+     "commentaire",
+     45.785
+    ]
+   ],
+   "cue": {
+    "tell": 45.355
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Prochain Short : | tout a commenc\u00e9 | avec une bo\u00eete \u00e0 dons.",
+   "start": 46.799,
+   "end": 49.569,
+   "g": [
+    46.799,
+    48.019,
+    48.619
+   ],
+   "w": [
+    [
+     "prochain",
+     46.799
+    ],
+    [
+     "short",
+     47.139
+    ],
+    [
+     "tout",
+     48.019
+    ],
+    [
+     "a",
+     48.039
+    ],
+    [
+     "commence",
+     48.239
+    ],
+    [
+     "avec",
+     48.619
+    ],
+    [
+     "une",
+     48.819
+    ],
+    [
+     "boite",
+     49.039
+    ],
+    [
+     "a",
+     49.359
+    ],
+    [
+     "dons",
+     49.399
+    ]
+   ],
+   "cue": {}
+  }
+ ],
+ "duration": 50.47,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word"
+}

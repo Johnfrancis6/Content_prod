@@ -1,0 +1,906 @@
+{
+ "short": "S3",
+ "fps": 30,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Comment OpenAI perd-elle | autant d'argent ? | Je te montre, | avec un seul dollar.",
+   "start": 0.15,
+   "end": 4.92,
+   "g": [
+    0.15,
+    1.83,
+    2.97,
+    3.89
+   ],
+   "w": [
+    [
+     "comment",
+     0.15
+    ],
+    [
+     "openai",
+     0.39
+    ],
+    [
+     "perd",
+     0.81
+    ],
+    [
+     "elle",
+     1.11
+    ],
+    [
+     "autant",
+     1.83
+    ],
+    [
+     "d'argent",
+     2.03
+    ],
+    [
+     "je",
+     2.97
+    ],
+    [
+     "te",
+     2.99
+    ],
+    [
+     "montre",
+     3.22
+    ],
+    [
+     "avec",
+     3.89
+    ],
+    [
+     "un",
+     4.04
+    ],
+    [
+     "seul",
+     4.22
+    ],
+    [
+     "dollar",
+     4.52
+    ]
+   ],
+   "cue": {
+    "let": 2.97,
+    "one": 4.04
+   }
+  },
+  {
+   "id": "L2",
+   "text": "2025. Un dollar entre, | gr\u00e2ce aux abonnements | et aux entreprises.",
+   "start": 5.27,
+   "end": 9.466,
+   "g": [
+    5.27,
+    7.78,
+    8.71
+   ],
+   "w": [
+    [
+     "2025",
+     5.27
+    ],
+    [
+     "un",
+     6.66
+    ],
+    [
+     "dollar",
+     6.68
+    ],
+    [
+     "entre",
+     7.01
+    ],
+    [
+     "grace",
+     7.78
+    ],
+    [
+     "aux",
+     8.01
+    ],
+    [
+     "abonnements",
+     8.21
+    ],
+    [
+     "et",
+     8.71
+    ],
+    [
+     "aux",
+     8.81
+    ],
+    [
+     "entreprises",
+     8.91
+    ]
+   ],
+   "cue": {
+    "one": 6.66,
+    "subscriptions": 8.21,
+    "businesses": 8.91
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Premier co\u00fbt : te r\u00e9pondre. | Chaque question tourne | sur des ordinateurs g\u00e9ants. | \u00c7a prend 57 centimes.",
+   "start": 9.766,
+   "end": 15.485,
+   "g": [
+    9.766,
+    11.796,
+    12.646,
+    14.126
+   ],
+   "w": [
+    [
+     "premier",
+     9.766
+    ],
+    [
+     "cout",
+     10.026
+    ],
+    [
+     "te",
+     10.736
+    ],
+    [
+     "repondre",
+     10.756
+    ],
+    [
+     "chaque",
+     11.796
+    ],
+    [
+     "question",
+     12.086
+    ],
+    [
+     "tourne",
+     12.366
+    ],
+    [
+     "sur",
+     12.646
+    ],
+    [
+     "des",
+     12.746
+    ],
+    [
+     "ordinateurs",
+     12.886
+    ],
+    [
+     "geants",
+     13.426
+    ],
+    [
+     "ca",
+     14.126
+    ],
+    [
+     "prend",
+     14.146
+    ],
+    [
+     "57",
+     14.526
+    ],
+    [
+     "centimes",
+     14.946
+    ]
+   ],
+   "cue": {
+    "answering": 10.756,
+    "every": 11.796,
+    "question": 12.086,
+    "that": 14.126,
+    "fifty": 14.526
+   }
+  },
+  {
+   "id": "L4",
+   "text": "Et aujourd'hui, | neuf utilisateurs sur dix | ne paient rien.",
+   "start": 15.835,
+   "end": 19.082,
+   "g": [
+    15.835,
+    16.745,
+    18.195
+   ],
+   "w": [
+    [
+     "et",
+     15.835
+    ],
+    [
+     "aujourd'hui",
+     15.955
+    ],
+    [
+     "neuf",
+     16.745
+    ],
+    [
+     "utilisateurs",
+     16.995
+    ],
+    [
+     "sur",
+     17.675
+    ],
+    [
+     "dix",
+     17.875
+    ],
+    [
+     "ne",
+     18.195
+    ],
+    [
+     "paient",
+     18.685
+    ],
+    [
+     "rien",
+     18.855
+    ]
+   ],
+   "cue": {
+    "pay": 18.195
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Il reste quand m\u00eame | 43 centimes. | Jusque-l\u00e0, tout va bien.",
+   "start": 19.782,
+   "end": 23.485,
+   "g": [
+    19.782,
+    20.662,
+    22.162
+   ],
+   "w": [
+    [
+     "il",
+     19.782
+    ],
+    [
+     "reste",
+     19.922
+    ],
+    [
+     "quand",
+     20.222
+    ],
+    [
+     "meme",
+     20.462
+    ],
+    [
+     "43",
+     20.662
+    ],
+    [
+     "centimes",
+     21.202
+    ],
+    [
+     "jusque",
+     22.162
+    ],
+    [
+     "la",
+     22.502
+    ],
+    [
+     "tout",
+     23.012
+    ],
+    [
+     "va",
+     23.032
+    ],
+    [
+     "bien",
+     23.242
+    ]
+   ],
+   "cue": {
+    "forty": 20.662,
+    "so": 22.162
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Puis vient le gros morceau : | la recherche. | Construire les prochains mod\u00e8les | co\u00fbte 1,47 dollar. | Le dollar a disparu. | Maintenant, elle d\u00e9pense | l'argent des investisseurs.",
+   "start": 23.885,
+   "end": 34.146,
+   "g": [
+    23.885,
+    25.505,
+    27.075,
+    28.305,
+    30.315,
+    32.065,
+    33.025
+   ],
+   "w": [
+    [
+     "puis",
+     23.885
+    ],
+    [
+     "vient",
+     24.065
+    ],
+    [
+     "le",
+     24.265
+    ],
+    [
+     "gros",
+     24.365
+    ],
+    [
+     "morceau",
+     24.545
+    ],
+    [
+     "la",
+     25.505
+    ],
+    [
+     "recherche",
+     25.645
+    ],
+    [
+     "construire",
+     27.075
+    ],
+    [
+     "les",
+     27.525
+    ],
+    [
+     "prochains",
+     27.625
+    ],
+    [
+     "modeles",
+     27.965
+    ],
+    [
+     "coute",
+     28.305
+    ],
+    [
+     "1",
+     28.775
+    ],
+    [
+     "47",
+     29.125
+    ],
+    [
+     "dollar",
+     29.443
+    ],
+    [
+     "le",
+     30.315
+    ],
+    [
+     "dollar",
+     30.335
+    ],
+    [
+     "a",
+     30.775
+    ],
+    [
+     "disparu",
+     31.015
+    ],
+    [
+     "maintenant",
+     32.065
+    ],
+    [
+     "elle",
+     32.605
+    ],
+    [
+     "depense",
+     32.625
+    ],
+    [
+     "l'argent",
+     33.025
+    ],
+    [
+     "des",
+     33.325
+    ],
+    [
+     "investisseurs",
+     33.485
+    ]
+   ],
+   "cue": {
+    "research": 25.645,
+    "building": 27.075,
+    "a": 28.775,
+    "dollar": 28.775,
+    "the#3": 30.315,
+    "seven": 29.125,
+    "gone": 31.015,
+    "now": 32.065,
+    "investors'": 33.485
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Ajoute les ventes, le marketing | et l'administration : | 56 centimes.",
+   "start": 34.646,
+   "end": 38.342,
+   "g": [
+    34.646,
+    36.106,
+    37.456
+   ],
+   "w": [
+    [
+     "ajoute",
+     34.646
+    ],
+    [
+     "les",
+     34.966
+    ],
+    [
+     "ventes",
+     35.126
+    ],
+    [
+     "le",
+     35.576
+    ],
+    [
+     "marketing",
+     35.596
+    ],
+    [
+     "et",
+     36.106
+    ],
+    [
+     "l'administration",
+     36.306
+    ],
+    [
+     "56",
+     37.456
+    ],
+    [
+     "centimes",
+     37.826
+    ]
+   ],
+   "cue": {
+    "fifty": 37.456
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Total : 2,60 dollars d\u00e9pens\u00e9s | pour chaque dollar gagn\u00e9. | C'est ce que disent | des comptes qui ont fuit\u00e9.",
+   "start": 38.742,
+   "end": 44.765,
+   "g": [
+    38.742,
+    41.402,
+    43.022,
+    43.482
+   ],
+   "w": [
+    [
+     "total",
+     38.742
+    ],
+    [
+     "2",
+     39.682
+    ],
+    [
+     "60",
+     40.202
+    ],
+    [
+     "dollars",
+     40.354
+    ],
+    [
+     "depenses",
+     40.762
+    ],
+    [
+     "pour",
+     41.402
+    ],
+    [
+     "chaque",
+     41.582
+    ],
+    [
+     "dollar",
+     41.822
+    ],
+    [
+     "gagne",
+     42.122
+    ],
+    [
+     "c'est",
+     43.022
+    ],
+    [
+     "ce",
+     43.162
+    ],
+    [
+     "que",
+     43.202
+    ],
+    [
+     "disent",
+     43.322
+    ],
+    [
+     "des",
+     43.482
+    ],
+    [
+     "comptes",
+     43.742
+    ],
+    [
+     "qui",
+     44.092
+    ],
+    [
+     "ont",
+     44.112
+    ],
+    [
+     "fuite",
+     44.302
+    ]
+   ],
+   "cue": {
+    "two": 39.682,
+    "for": 41.402,
+    "that's": 43.022
+   }
+  },
+  {
+   "id": "L9",
+   "text": "Et 2026 ? | OpenAI s'attendrait \u00e0 br\u00fbler | 45 milliards de dollars. | Environ 123 millions par jour.",
+   "start": 45.215,
+   "end": 51.673,
+   "g": [
+    45.215,
+    46.715,
+    48.225,
+    49.835
+   ],
+   "w": [
+    [
+     "et",
+     45.315
+    ],
+    [
+     "2026",
+     45.335
+    ],
+    [
+     "openai",
+     46.715
+    ],
+    [
+     "s'attendrait",
+     47.165
+    ],
+    [
+     "a",
+     47.725
+    ],
+    [
+     "bruler",
+     47.805
+    ],
+    [
+     "45",
+     48.225
+    ],
+    [
+     "milliards",
+     48.585
+    ],
+    [
+     "de",
+     48.905
+    ],
+    [
+     "dollars",
+     49.065
+    ],
+    [
+     "environ",
+     49.835
+    ],
+    [
+     "123",
+     50.185
+    ],
+    [
+     "millions",
+     50.705
+    ],
+    [
+     "par",
+     51.145
+    ],
+    [
+     "jour",
+     51.365
+    ]
+   ],
+   "cue": {
+    "2026": 45.335,
+    "openai": 46.715,
+    "burn": 47.805,
+    "45": 48.225,
+    "about": 49.835,
+    "123": 50.185
+   }
+  },
+  {
+   "id": "L10",
+   "text": "Alors pourquoi continuer ? | C'est un pari : grandir | plus vite que la facture. | Une pr\u00e9vision voit | les ventes tripler l'an prochain.",
+   "start": 52.273,
+   "end": 59.0,
+   "g": [
+    52.273,
+    53.843,
+    55.233,
+    56.533,
+    57.433
+   ],
+   "w": [
+    [
+     "alors",
+     52.273
+    ],
+    [
+     "pourquoi",
+     52.543
+    ],
+    [
+     "continuer",
+     52.753
+    ],
+    [
+     "c'est",
+     53.843
+    ],
+    [
+     "un",
+     53.973
+    ],
+    [
+     "pari",
+     54.093
+    ],
+    [
+     "grandir",
+     54.693
+    ],
+    [
+     "plus",
+     55.233
+    ],
+    [
+     "vite",
+     55.253
+    ],
+    [
+     "que",
+     55.523
+    ],
+    [
+     "la",
+     55.643
+    ],
+    [
+     "facture",
+     55.763
+    ],
+    [
+     "une",
+     56.533
+    ],
+    [
+     "prevision",
+     56.713
+    ],
+    [
+     "voit",
+     57.253
+    ],
+    [
+     "les",
+     57.433
+    ],
+    [
+     "ventes",
+     57.573
+    ],
+    [
+     "tripler",
+     58.113
+    ],
+    [
+     "l'an",
+     58.473
+    ],
+    [
+     "prochain",
+     58.613
+    ]
+   ],
+   "cue": {
+    "it's": 53.843,
+    "bet": 54.093,
+    "grow": 54.693,
+    "one": 56.533,
+    "forecast": 56.713,
+    "tripling": 58.113
+   }
+  },
+  {
+   "id": "L11",
+   "text": "Et toi, tu prendrais ce pari ? | J'aime pour oui, | commentaire pour non.",
+   "start": 59.45,
+   "end": 62.861,
+   "g": [
+    59.45,
+    61.17,
+    62.11
+   ],
+   "w": [
+    [
+     "et",
+     59.45
+    ],
+    [
+     "toi",
+     59.57
+    ],
+    [
+     "tu",
+     59.83
+    ],
+    [
+     "prendrais",
+     59.89
+    ],
+    [
+     "ce",
+     60.21
+    ],
+    [
+     "pari",
+     60.37
+    ],
+    [
+     "j'aime",
+     61.17
+    ],
+    [
+     "pour",
+     61.39
+    ],
+    [
+     "oui",
+     61.61
+    ],
+    [
+     "commentaire",
+     62.11
+    ],
+    [
+     "pour",
+     62.55
+    ],
+    [
+     "non",
+     62.57
+    ]
+   ],
+   "cue": {
+    "like": 61.17,
+    "comment": 62.11
+   }
+  },
+  {
+   "id": "L12",
+   "text": "Prochain Short : la pub | qui a fait r\u00e9agir Sam Altman.",
+   "start": 63.311,
+   "end": 66.831,
+   "g": [
+    63.311,
+    65.011
+   ],
+   "w": [
+    [
+     "prochain",
+     63.311
+    ],
+    [
+     "short",
+     63.611
+    ],
+    [
+     "la",
+     64.631
+    ],
+    [
+     "pub",
+     64.861
+    ],
+    [
+     "qui",
+     65.011
+    ],
+    [
+     "a",
+     65.341
+    ],
+    [
+     "fait",
+     65.531
+    ],
+    [
+     "reagir",
+     65.611
+    ],
+    [
+     "sam",
+     66.051
+    ],
+    [
+     "altman",
+     66.251
+    ]
+   ],
+   "cue": {
+    "altman": 66.051
+   }
+  }
+ ],
+ "duration": 67.73,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word"
+}

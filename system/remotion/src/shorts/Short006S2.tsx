@@ -12,8 +12,11 @@ import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, onWord, near, pop, vpush, vshake, withR} from './kit';
 import {Audience, Burst, Dollar, F, Note, Room, Sign, label, st} from './sets';
-import timing from './Short006S2.timing.json';
+import {T, byLang} from './lang';
+import timingEn from './Short006S2.timing.json';
+import timingFr from './Short006S2.fr.timing.json';
 
+const timing = byLang(timingEn, timingFr);
 const LINES = timing.lines as Line[];
 const ln = (id: string) => LINES.find((l) => l.id === id)!;
 const at = (id: string) => ln(id).start;
@@ -25,7 +28,7 @@ const open2 = {L: {a: 70, b: 55, hand: 'open' as const}, R: {a: 70, b: 55, hand:
 const Tag: React.FC<{x: number; y: number; r?: number; text: string; sub?: string; fill?: string; w?: number; size?: number}> = ({x, y, r = 0, text, sub, fill = '#ffd23f', w = 380, size = 62}) => (
   <g transform={`translate(${x} ${y}) rotate(${r} 0 -700)`}>
     <path d="M0 -1200 V-84" {...st} strokeWidth={6} /><path d={`M-46 -56 L0 -100 L46 -56 L${w / 2} -48 V62 L${-w / 2} 66 V-52Z`} fill={fill} {...st} /><circle cy={-66} r={10} fill="#33415f" {...st} strokeWidth={5} />
-    <text y={sub ? 12 : 26} textAnchor="middle" fill={INK} style={label(size)}>{text}</text>{sub && <text y={50} textAnchor="middle" fill={INK} style={label(30)}>{sub}</text>}
+    <T y={sub ? 12 : 26} textAnchor="middle" fill={INK} style={label(size)}>{text}</T>{sub && <T y={50} textAnchor="middle" fill={INK} style={label(30)}>{sub}</T>}
   </g>
 );
 // ---------- OpenAI's glass jar: filled a little over half, the figure stays out of it ----------
@@ -72,7 +75,7 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
       {t > b - 0.1 && <Book x={CX} y={790} k={k} />}
       {[0, 1, 2, 3].map((i) => { const x = [70, 250, 660, 850][i], s = 0.66, fl = i > 1, c: Place = {x, y: F + 50, s, flip: fl}, kk = seg(t, a + i * 0.18, a + 0.35 + i * 0.18), hx = x + (fl ? -78 : 78), hy = lerp(1040, 975, kk);
         return <g key={i}><Character def={anon(150 + i * 4, {hair: (['none', 'bob', 'short', 'bun'] as const)[i], glasses: undefined})} view="profile" flip={fl} x={x} y={F + 50} scale={s} expr={kk > 0.8 ? 'happy' : 'neutral'} blink={blink(t, i)} bodyDy={breath(t, i)} pose={mixPose('idle', withR(near(c, hx, hy)), kk)} />
-          {kk > 0.5 && <g transform={`translate(${hx} ${hy - 26}) rotate(${fl ? -6 : 6})`} {...st} strokeWidth={5}><rect x={-50} y={-34} width={100} height={62} fill="#ffb59b" /><text y={8} textAnchor="middle" fill={INK} stroke="none" style={label(26)}>SHARE</text></g>}</g>; })}
+          {kk > 0.5 && <g transform={`translate(${hx} ${hy - 26}) rotate(${fl ? -6 : 6})`} {...st} strokeWidth={5}><rect x={-50} y={-34} width={100} height={62} fill="#ffb59b" /><T y={8} textAnchor="middle" fill={INK} stroke="none" style={label(26)}>SHARE</T></g>}</g>; })}
     </Room>
   );
 };
@@ -86,7 +89,7 @@ const SceneD: React.FC<{t: number}> = ({t}) => {
       <g opacity={1 - seg(t, b - 0.2, b)}><Sign x={XO + 10} y={lerp(60, 500, Math.pow(clamp((t - on('L4', 'private', -0.3)) / 0.3), 2))} w={350} text="PRIVATE" fill="#1f1f22" ink="#fff" size={66} r={-2} /></g>
       {t > b && <Tag x={XO + 10} y={lerp(-200, 540, d * d)} r={3 * Math.exp(-Math.max(0, t - b - 0.35) * 3) * Math.sin((t - b) * 12)} text="$1.25T" sub="asking price" fill="#a9e2cf" w={330} size={74} />}
       <Jar x={jx} y={F} fill={fill} s={1.35} />
-      <text x={jx + 6} y={F - 372} textAnchor="middle" fill="#fff" style={{...label(44), paintOrder: 'stroke', stroke: INK, strokeWidth: 13, strokeLinejoin: 'round'}}>GOAL: $20B</text>
+      <T x={jx + 6} y={F - 372} textAnchor="middle" fill="#fff" style={{...label(44), paintOrder: 'stroke', stroke: INK, strokeWidth: 13, strokeLinejoin: 'round'}}>GOAL: $20B</T>
       <Co id="openai" x={oa.x} y={F} scale={oa.s} turn={0.6} bodyDy={breath(t)} tilt={-6 * seg(t, c, c + 0.4)} pose={mixPose(t < a + 0.4 ? mixPose('idle', 'crossed', seg(t, on('L4', 'private', -0.1), on('L4', 'private', 0.2))) : 'idle', t > c ? open2 : {...resolvePose('idle'), R: frontR(oa, 500, 880, 'open')}, t > c ? seg(t, c, c + 0.4) : seg(t, a, a + 0.4))} />
       {Array.from({length: 9}, (_, i) => { const u = drop(i); return u > 0 && u < 1 && t < c ? <Note key={i} x={jx - 60 + ((i * 47) % 120)} y={lerp(420, F - 200, u * u)} r={i * 40 + 120 * u} /> : null; })}
     </Room>
@@ -103,7 +106,7 @@ const SceneE: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#34436b" floor="#59698c">
       <path d="M70 560 V1070 H880" fill="none" stroke="#fff" strokeWidth={8} strokeLinecap="round" />
-      {CL.map(([v, d], k) => u >= k - 0.02 && <g key={d}><path d={`M${xs(k)} ${yOf(CL[k][0]) + 24} V1062`} stroke="#ffffff44" strokeWidth={5} strokeDasharray="12 12" /><text x={xs(k)} y={1118} textAnchor="middle" fill="#fff" style={label(34)}>{d}</text><text x={xs(k)} y={1156} textAnchor="middle" fill="#ffd23f" style={label(32)}>${v.toFixed(0)}</text></g>)}
+      {CL.map(([v, d], k) => u >= k - 0.02 && <g key={d}><path d={`M${xs(k)} ${yOf(CL[k][0]) + 24} V1062`} stroke="#ffffff44" strokeWidth={5} strokeDasharray="12 12" /><T x={xs(k)} y={1118} textAnchor="middle" fill="#fff" style={label(34)}>{d}</T><T x={xs(k)} y={1156} textAnchor="middle" fill="#ffd23f" style={label(32)}>${v.toFixed(0)}</T></g>)}
       <path d={`M${pts.join(' L')}`} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" strokeLinejoin="round" />
       <path d={`M${(up ? pts.slice(0, 3) : pts).join(' L')}`} fill="none" stroke={t > f0 ? '#ff6b6b' : '#ffb59b'} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" />
       {up && <path d={`M${pts.slice(2).join(' L')}`} fill="none" stroke="#7be08a" strokeWidth={17} strokeLinecap="round" />}
@@ -133,7 +136,7 @@ const SceneG: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#8c5b7f" floor="#c79a63">
       {([['openai', XO - 6, OA], ['anthropic', XA + 6, AN]] as const).map(([id, x, col], i) => { const c: Place = {x, y: F, s: 0.9}, hx = i ? x - 104 : x + 104; return <g key={id}><Co id={id} x={x} y={F} scale={0.9} turn={i ? -0.5 : 0.5} tilt={i ? -3 * sw : -3 * sw} bodyDy={breath(t, i)} pose={mixPose('idle', i ? {...resolvePose('idle'), L: frontL(c, hx, 880, 'open')} : {...resolvePose('idle'), R: frontR(c, hx, 880, 'open')}, k)} /><path d={`M${x - 70} ${F + 16} H${x + 70}`} stroke={col} strokeWidth={14} strokeLinecap="round" /></g>; })}
-      <g transform={`translate(${cx} ${lerp(550, 580, k)}) scale(${pop(t, a)})`}><g transform={`scale(${Math.cos(t * 2.6) * 0.25 + 0.85} 1)`}><circle r={92} fill="#d5dbe1" {...st} strokeWidth={10} /><circle r={72} fill="none" stroke="#8b949e" strokeWidth={6} /><text y={2} textAnchor="middle" fill={INK} style={label(50)}>ONE</text><text y={44} textAnchor="middle" fill={INK} style={label(42)}>DIME</text></g></g>
+      <g transform={`translate(${cx} ${lerp(550, 580, k)}) scale(${pop(t, a)})`}><g transform={`scale(${Math.cos(t * 2.6) * 0.25 + 0.85} 1)`}><circle r={92} fill="#d5dbe1" {...st} strokeWidth={10} /><circle r={72} fill="none" stroke="#8b949e" strokeWidth={6} /><T y={2} textAnchor="middle" fill={INK} style={label(50)}>ONE</T><T y={44} textAnchor="middle" fill={INK} style={label(42)}>DIME</T></g></g>
     </Room>
   );
 };
