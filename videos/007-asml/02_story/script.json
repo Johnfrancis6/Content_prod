@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "version": 2,
+ "version": 5,
  "locked": false,
  "sections": [
   {
@@ -134,14 +134,15 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "According to Reuters, that's China, trying to copy the machine behind the world's most advanced chips. The light works. But no working chip has been reported. Not yet.",
+       "text": "According to Reuters, that's China, trying to copy one machine from one company: ASML. It's the machine behind the world's most advanced chips. China's copy lights up. But no working chip has been reported. Not yet.",
        "facts": [
         "F010",
         "F013",
+        "F002",
         "F011"
        ],
        "keywords": [],
-       "words": 28
+       "words": 36
       },
       {
        "id": "L01.03.02",
@@ -149,14 +150,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "China has money. It has thousands of engineers on the job. It even has people who worked at ASML, the one company that makes this machine.",
+       "text": "China has money. It reportedly has thousands of engineers on the job. It even has people who used to work at ASML.",
        "facts": [
         "F019",
-        "F013",
-        "F001"
+        "F013"
        ],
        "keywords": [],
-       "words": 26
+       "words": 22
       },
       {
        "id": "L01.03.03",
@@ -290,12 +290,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A chip is a tiny city, and light draws the streets. The older machines draw with a marker. This one has a very, very fine pen. Its light is called E-U-V: extreme ultraviolet, a wave about fourteen times shorter than before.",
+       "text": "A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about fourteen times shorter. It's called E-U-V, for extreme ultraviolet.",
        "facts": [
         "F084"
        ],
        "keywords": [],
-       "words": 41
+       "words": 45
       },
       {
        "id": "L02.02.03",
@@ -316,10 +316,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "So the fine pen isn't a gadget. It decides who gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.",
+       "text": "So whoever has the fine pen gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.",
        "facts": [],
        "keywords": [],
-       "words": 28
+       "words": 24
       }
      ]
     },
@@ -571,10 +571,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Bob. That's not his name.",
+       "text": "Bob.",
        "facts": [],
        "keywords": [],
-       "words": 5
+       "words": 1
       },
       {
        "id": "L03.01.03",
@@ -582,23 +582,23 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "According to Reuters, recruits got ID cards under false names. My sources were not called Bob either.",
+       "text": "According to Reuters, recruits got ID cards under false names.",
        "facts": [
         "F014"
        ],
        "keywords": [],
-       "words": 17
+       "words": 10
       },
       {
        "id": "L03.01.04",
        "speaker": "NARRATOR",
-       "tone": "calm",
+       "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "The real name isn't public. We made ours up. So: Bob.",
+       "text": "His real name isn't public. So we picked one. He looks like a Bob.",
        "facts": [],
        "keywords": [],
-       "words": 11
+       "words": 14
       }
      ]
     },
@@ -645,12 +645,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Inside, one of them recognizes old colleagues. They have false names too. You can imagine the coffee break.",
+       "text": "Inside, he recognizes old colleagues, under false names of their own. You can imagine the coffee break.",
        "facts": [
         "F086"
        ],
        "keywords": [],
-       "words": 18
+       "words": 17
       },
       {
        "id": "L03.02.02",
@@ -729,12 +729,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Down the hall, about a hundred young graduates take machine parts to pieces, and put them back together. A camera films each desk. Get it right, and you win a bonus.",
+       "text": "Reuters also describes a team of about a hundred young graduates. They take machine parts to pieces, and put them back together. A camera films each desk. Get it right, and you win a bonus.",
        "facts": [
         "F015"
        ],
        "keywords": [],
-       "words": 31
+       "words": 35
       },
       {
        "id": "L03.03.02",
@@ -764,12 +764,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "It isn't a nine-to-five, either. On some of Huawei's chip teams, Reuters was told, people sleep at work, and don't go home until the weekend. Somebody really wants this machine.",
+       "text": "It isn't a nine-to-five, either. Huawei, the phone giant, helps coordinate the effort, Reuters reports. On some of its chip teams, people reportedly often sleep at work, and aren't allowed home until the weekend. Somebody really wants this machine.",
        "facts": [
+        "F019",
         "F095"
        ],
        "keywords": [],
-       "words": 30
+       "words": 39
       }
      ]
     },
@@ -1076,13 +1077,13 @@
       {
        "id": "L04.04.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "When the soup has no taste, buy a bigger pot.",
+       "text": "It's not elegant. But it lit up. Very few people on Earth can say that.",
        "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 15
       },
       {
        "id": "L04.04.03",
@@ -1090,10 +1091,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "Before you laugh at Bob, though: how good was ASML's first light?",
+       "text": "And before anybody smiles: how good was ASML's first light?",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 10
       }
      ]
     }
@@ -1117,7 +1118,7 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "label \"2006\"; ASML, very proud, switches on his first prototype: a candle; angry black-and-white customers unroll old promises and read them aloud; ASML shrinks on stage; one tomato",
+       "text": "label \"2006\"; ASML, very proud, switches on his first prototype: a candle; the label leaves; calendar pages fly; then angry black-and-white customers unroll old promises and read them aloud; ASML shrinks on stage; one tomato",
        "facts": [
         "F046"
        ]
@@ -1147,10 +1148,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And weak light means slow printing. It's like toasting bread with a candle. It works. But you'll miss breakfast. And a chip factory needs breakfast for a whole city.",
+       "text": "And weak light means slow printing. It's like toasting bread with a candle. It works. But you'll miss breakfast.",
        "facts": [],
        "keywords": [],
-       "words": 29
+       "words": 19
       },
       {
        "id": "L05.01.03",
@@ -1158,12 +1159,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Big customers stand up in public. They read out what ASML had promised, and what it has. It's not a nice afternoon.",
+       "text": "And it drags on. Years later, big customers stand up in public. They read out what ASML had promised, and what it has. It's not a nice afternoon.",
        "facts": [
         "F074"
        ],
        "keywords": [],
-       "words": 22
+       "words": 28
       }
      ]
     },
@@ -1175,21 +1176,22 @@
       "NARRATOR",
       "CH02"
      ],
-     "intent": "ASML buys the lamp maker, and it's still hard",
+     "intent": "early hope, years of failure, then ASML buys the lamp maker",
      "recon": true,
      "hook": false,
      "silence_s": 1.0,
      "show": [
       {
-       "text": "ASML buys the whole lamp shop, shopkeeper included; label \"Cymer, San Diego, 2013\"",
+       "text": "ASML looks at a new lamp in a shop window: \"Cymer, San Diego\"; first test, a nice glow, everybody smiles; small label \"Danny Brown, ASML\" on his two lines",
        "facts": [
-        "F075"
+        "F081",
+        "F099"
        ]
       },
       {
-       "text": "a series of failed tests: smoke, sparks, a fire extinguisher; small label \"Danny Brown, ASML\" on his line",
+       "text": "a series of failed tests: smoke, sparks, a fire extinguisher; in the end ASML buys the whole shop, shopkeeper included; label \"2013\"",
        "facts": [
-        "F081"
+        "F075"
        ]
       }
      ],
@@ -1213,12 +1215,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So in 2013, ASML buys the company that makes the lamp: Cymer, in San Diego. The first tests had looked promising.",
+       "text": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked promising.",
        "facts": [
-        "F075"
+        "F099"
        ],
        "keywords": [],
-       "words": 21
+       "words": 23
       },
       {
        "id": "L05.02.02",
@@ -1226,10 +1228,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "\"Maybe this isn't so hard.\"",
-       "facts": [],
+       "text": "\"Maybe this is not as hard as we expected.\"",
+       "facts": [
+        "F099"
+       ],
        "keywords": [],
-       "words": 5
+       "words": 9
       },
       {
        "id": "L05.02.03",
@@ -1237,10 +1241,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Years later, one of the engineers in charge sums it up.",
+       "text": "And here's how that sentence ends.",
        "facts": [],
        "keywords": [],
-       "words": 11
+       "words": 6
       },
       {
        "id": "L05.02.04",
@@ -1254,6 +1258,19 @@
        ],
        "keywords": [],
        "words": 5
+      },
+      {
+       "id": "L05.02.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2013, ASML ends up buying the whole lamp shop.",
+       "facts": [
+        "F075"
+       ],
+       "keywords": [],
+       "words": 10
       }
      ]
     },
@@ -1278,7 +1295,7 @@
        ]
       },
       {
-       "text": "running track: Bob sprints with a lamp marked \"100–150 W · best reported Chinese labs\"; ASML picks up the finish line, puts it under his arm and moves it: \"600 W\", then far away \"1,000 W, test\"",
+       "text": "running track: Bob sprints with a lamp marked \"100–150 W · best reported Chinese labs\"; ASML picks up the finish line, puts it under his arm and moves it: \"600 W\", then far away \"1,000 W, test\"; for one second, Bob's brick model, the lamp hole still glowing",
        "facts": [
         "F028",
         "F070"
@@ -1295,12 +1312,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The wall had a number: two hundred and fifty watts. Enough for a hundred and twenty-five wafers an hour, and a wafer is a big disc full of chips. It took them until 2017.",
+       "text": "The wall had a number: two hundred and fifty watts. That's enough light to run a chip factory at a decent speed. It took them until 2017.",
        "facts": [
-        "F076"
+        "F076",
+        "F100"
        ],
        "keywords": [],
-       "words": 34
+       "words": 27
       },
       {
        "id": "L05.03.02",
@@ -1321,13 +1339,13 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "So Bob runs for the finish line. And ASML picks it up and moves it. It's at about six hundred now. It's shown a thousand in tests.",
+       "text": "So Bob runs for the finish line. Which keeps moving. ASML's at about six hundred now, and it's shown a thousand in tests.",
        "facts": [
         "F028",
         "F070"
        ],
        "keywords": [],
-       "words": 27
+       "words": 23
       },
       {
        "id": "L05.03.04",
@@ -1460,10 +1478,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Five little points. Bob shrugs. At school, that's still a pass.",
+       "text": "Five little points. At school, nobody would even notice.",
        "facts": [],
        "keywords": [],
-       "words": 11
+       "words": 9
       },
       {
        "id": "L06.02.03",
@@ -1690,7 +1708,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And how do you check something that smooth? With no tool on Earth. So for its newest, biggest mirrors, Zeiss had to invent the measuring machines too. The equipment weighs around a hundred and fifty tonnes.",
+       "text": "And how do you check something that smooth? You can't just buy a ruler. For its newest, biggest mirrors, Zeiss had to build the measuring machines too. The equipment weighs around a hundred and fifty tonnes.",
        "facts": [
         "F077",
         "F078"
@@ -1812,7 +1830,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "label \"Jena, June 1945\"; American soldiers load boxes of documents on a truck; the truck leaves, stops, reverses; they come back for the engineers, with their families and their suitcases",
+       "text": "label \"Jena, June 1945\"; American soldiers load boxes of documents on a truck; the truck leaves, stops, reverses; they come back for the engineers, with their families and their suitcases; for one second, Bob's brick model, the mirror hole still glowing",
        "facts": [
         "F080"
        ]
@@ -1825,12 +1843,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And that idea isn't new. June 1945. American troops are about to hand the Zeiss city to the Soviets. They take important documents.",
+       "text": "And stealing the plans wouldn't be enough. Look at June 1945. American troops are about to hand the Zeiss city to the Soviets. They take important documents.",
        "facts": [
         "F080"
        ],
        "keywords": [],
-       "words": 23
+       "words": 27
       },
       {
        "id": "L07.04.02",
@@ -1950,10 +1968,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "It's one of the first bricks of the whole story. And it isn't Dutch. It's Japanese.",
+       "text": "It's one of the first bricks of the whole story. And it's Japanese.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 13
       }
      ]
     },
@@ -2046,10 +2064,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "So now there's an idea, and there's money. And then someone pulls the plug.",
+       "text": "So now there's an idea, and there's money. What's missing is somebody stubborn enough to build it.",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 17
       }
      ]
     }
@@ -2187,12 +2205,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "One board member talks the others into it. And that money leads to a new machine, the one that finally brings in enough customers to make a profit.",
+       "text": "One board member talks the others into it. Philips pays. And that money leads to the machine that finally makes ASML a profit.",
        "facts": [
         "F096"
        ],
        "keywords": [],
-       "words": 28
+       "words": 23
       },
       {
        "id": "L09.02.05",
@@ -2200,7 +2218,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "So the only company that makes the most advanced machine on Earth was one meeting away from not existing.",
+       "text": "That's how close it was. The one company China is trying to copy nearly died in a meeting room.",
        "facts": [],
        "keywords": [],
        "words": 19
@@ -2399,7 +2417,7 @@
       "NARRATOR",
       "CH02"
      ],
-     "intent": "seventeen years of paying without knowing",
+     "intent": "years of paying without knowing",
      "recon": true,
      "hook": false,
      "silence_s": 1.5,
@@ -2407,12 +2425,6 @@
       {
        "text": "ASML feeds the piggy bank, year after year; the coins fall out of the bottom; each year, a birthday cake with one more candle and one fewer guest",
        "facts": []
-      },
-      {
-       "text": "the counter stops: \"$6.5 billion · 17 years\"",
-       "facts": [
-        "F047"
-       ]
       }
      ],
      "sound": [
@@ -2433,15 +2445,13 @@
       {
        "id": "L10.01.02",
        "speaker": "NARRATOR",
-       "tone": "reveal",
+       "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Seventeen years. Six and a half billion dollars, before it starts to pay off.",
-       "facts": [
-        "F047"
-       ],
+       "text": "By the end, it's mostly cake.",
+       "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 6
       },
       {
        "id": "L10.01.03",
@@ -2449,10 +2459,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And remember, nobody could tell them it would work. There was no machine to copy.",
+       "text": "And remember, ASML had no finished machine to copy. Bob at least knows it can be done. They didn't.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 19
       }
      ]
     },
@@ -2574,6 +2584,12 @@
        ]
       },
       {
+       "text": "the bill unrolls: \"$6.5 billion · 17 years\"; for one second, Bob's brick model, the calendar hole still glowing",
+       "facts": [
+        "F047"
+       ]
+      },
+      {
        "text": "Christophe Fouquet wipes his forehead; badge reveal: \"Christophe FOUQUET\"; small label \"ASML's CEO, 2025\" on his line",
        "facts": [
         "F048"
@@ -2586,7 +2602,7 @@
        "action": "a black-and-white engineer mimes it, phone in hand (male line)"
       },
       {
-       "line": "L10.04.04",
+       "line": "L10.04.05",
        "action": "CH08 mimes it (male line)"
       }
      ],
@@ -2621,16 +2637,29 @@
       {
        "id": "L10.04.03",
        "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The bill, before it even started to pay off? Six and a half billion dollars, over seventeen years.",
+       "facts": [
+        "F047"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L10.04.04",
+       "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Today, ASML's boss is Christophe Fouquet. And he isn't bragging either.",
+       "text": "Today, ASML's boss is Christophe Fouquet. You'd expect him to brag.",
        "facts": [],
        "keywords": [],
        "words": 11
       },
       {
-       "id": "L10.04.04",
+       "id": "L10.04.05",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2643,7 +2672,7 @@
        "words": 10
       },
       {
-       "id": "L10.04.05",
+       "id": "L10.04.06",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2677,7 +2706,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "Bob slips into ASML's secret room with a torch; he looks for the safe; the light comes on: a table with 5,100 places; everybody turns to look at him",
+       "text": "the door is open; Bob walks into ASML's secret room; he looks for the safe; the light comes on: a table with 5,100 places; everybody turns to look at him",
        "facts": [
         "F031"
        ]
@@ -2690,16 +2719,40 @@
       {
        "id": "L11.01.01",
        "speaker": "NARRATOR",
-       "tone": "tension",
+       "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Let's give Bob his dream. One night, alone, in ASML's secret room. He's looking for the safe. The plan. The formula.",
+       "text": "But wait. Bob used to work at ASML. Doesn't he know the secret?",
        "facts": [],
        "keywords": [],
-       "words": 21
+       "words": 13
       },
       {
        "id": "L11.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He knows his corner of the machine, and he knows it very well. But a hundred thousand parts don't fit in one head.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L11.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "So let's give him his dream. One night, ASML leaves the door open. Bob looks for the safe. The plan. The formula.",
+       "facts": [],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L11.01.04",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2710,7 +2763,7 @@
        "words": 5
       },
       {
-       "id": "L11.01.03",
+       "id": "L11.01.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2725,7 +2778,7 @@
        "words": 26
       },
       {
-       "id": "L11.01.04",
+       "id": "L11.01.06",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2792,13 +2845,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And Bob can't just send invitations. Some of the best parts are under export bans. Even for the light-sensitive liquid you spread on the most advanced chips, China buys about ninety percent from Japan.",
+       "text": "And Bob can't just send invitations. Some of the best parts are under export bans. And before you print, you coat the chip with a special liquid that reacts to light. For high-end chips, China buys about ninety percent of it from Japan.",
        "facts": [
         "F068",
         "F069"
        ],
        "keywords": [],
-       "words": 34
+       "words": 43
       },
       {
        "id": "L11.02.04",
@@ -2850,10 +2903,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And the rest isn't written anywhere. Ask your grandmother for her recipe. How much flour? Enough. How long in the oven? Until it's done.",
+       "text": "And some of it isn't written anywhere. Ask your grandmother for her recipe. How much flour? Enough. How long in the oven? Until it's done.",
        "facts": [],
        "keywords": [],
-       "words": 24
+       "words": 25
       },
       {
        "id": "L11.03.02",
@@ -2861,10 +2914,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "She isn't hiding anything. She just burnt a lot of cakes before you were born.",
+       "text": "She'd tell you if she could. She just burnt a lot of cakes before you were born.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 17
       },
       {
        "id": "L11.03.03",
@@ -2989,7 +3042,7 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "Bob draws a very thin street with the marker: one pass, a stencil, a second pass, a third; tongue out; it works; next to him, two drawings out of five go into the bin",
+       "text": "Bob draws every second street with the marker, shifts the paper a tiny bit, draws the streets in between; tongue out; it works; next to him, two drawings out of five go into the bin",
        "facts": []
       }
      ],
@@ -3003,10 +3056,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "And can you draw a fine line with a fat marker? You can, actually. You use a stencil, and you go over it again. And again.",
+       "text": "So, can you draw fine streets with a fat marker? You can, actually. You draw every second street. Then you shift the paper a tiny bit, and draw the ones in between.",
        "facts": [],
        "keywords": [],
-       "words": 26
+       "words": 32
       },
       {
        "id": "L12.02.02",
@@ -3014,12 +3067,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "It's called multipatterning. China's biggest chipmaker already does it, on older ASML machines, and gets chips much finer than the marker should allow.",
+       "text": "It's called multipatterning: several passes for one drawing. China's biggest chipmaker already does it, on ASML's older machines, and gets chips much finer than the marker should allow.",
        "facts": [
+        "F101",
         "F093"
        ],
        "keywords": [],
-       "words": 23
+       "words": 28
       },
       {
        "id": "L12.02.03",
@@ -3038,10 +3092,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So the fine pen isn't magic. It's the difference between can, and can every day, at a price that makes sense.",
+       "text": "So with the marker, you can get surprisingly far. With the fine pen, you can do it all day long, at a price that makes sense.",
        "facts": [],
        "keywords": [],
-       "words": 21
+       "words": 26
       }
      ]
     },
@@ -3083,12 +3137,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "That day, ASML's shares fall about eight percent.",
+       "text": "The day the news breaks about Bob's marker, ASML's shares fall about eight percent.",
        "facts": [
         "F052"
        ],
        "keywords": [],
-       "words": 8
+       "words": 14
       },
       {
        "id": "L12.03.02",
@@ -3151,6 +3205,70 @@
    "blocks": [
     {
      "id": "B13.01",
+     "context": "The missing machine",
+     "where": "a lost-property office, an American clerk",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "be fair about the 2026 rumour",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a black-and-white American official fills in a form: \"LOST: one machine, 180 tons, size of a school bus\"; ASML counts his machines, twice; small label \"June 2026\"",
+       "facts": [
+        "F005",
+        "F066"
+       ]
+      }
+     ],
+     "sound": [
+      "a typewriter"
+     ],
+     "lines": [
+      {
+       "id": "L13.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Maybe he already has one. In June 2026, American officials say one of ASML's machines may be running in China.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L13.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "They show no evidence in public. ASML says it never shipped one there.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L13.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It'd be quite a thing to lose. It's a school bus.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B13.02",
      "context": "Nobody starts from scratch",
      "where": "a stadium, a race track",
      "who": [
@@ -3172,39 +3290,39 @@
      ],
      "beats": [
       {
-       "line": "L13.01.01",
+       "line": "L13.02.01",
        "action": "CH10 mimes it, mouth full (male line)"
       },
       {
-       "line": "L13.01.04",
+       "line": "L13.02.04",
        "action": "a black-and-white analyst mimes it, binoculars (male line)"
       }
      ],
      "lines": [
       {
-       "id": "L13.01.01",
+       "id": "L13.02.01",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "\"Thirty years? Please. Nobody starts from scratch.\"",
+       "text": "\"Decades? Please. Nobody starts from scratch.\"",
        "facts": [],
        "keywords": [],
-       "words": 7
+       "words": 6
       },
       {
-       "id": "L13.01.02",
+       "id": "L13.02.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And he's right. ASML spent years not knowing if the thing was even possible. Bob knows. He's seen the finished cake.",
+       "text": "And he's right. Bob isn't inventing. He's seen the finished cake.",
        "facts": [],
        "keywords": [],
-       "words": 21
+       "words": 11
       },
       {
-       "id": "L13.01.03",
+       "id": "L13.02.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3215,7 +3333,7 @@
        "words": 10
       },
       {
-       "id": "L13.01.04",
+       "id": "L13.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -3224,68 +3342,6 @@
        "facts": [
         "F055"
        ],
-       "keywords": [],
-       "words": 12
-      }
-     ]
-    },
-    {
-     "id": "B13.02",
-     "context": "The rubber stamp",
-     "where": "the edge of the track, a small hole in the fence",
-     "who": [
-      "NARRATOR",
-      "CH01",
-      "CH05"
-     ],
-     "intent": "is there a shortcut? the viewer learns that others look for one",
-     "recon": true,
-     "hook": false,
-     "silence_s": 1.0,
-     "show": [
-      {
-       "text": "Bob spots a gap in the fence marked \"SHORTCUT\"; behind it, Canon, the giant from the club door, sits at a desk with a big rubber stamp and stamps a wafer; small label \"nanoimprint\"",
-       "facts": [
-        "F062"
-       ]
-      }
-     ],
-     "sound": [
-      "a rubber stamp"
-     ],
-     "lines": [
-      {
-       "id": "L13.02.01",
-       "speaker": "NARRATOR",
-       "tone": "question",
-       "thought": false,
-       "relaunch": false,
-       "text": "Could he skip the light, and take a shortcut? Somebody's trying. Remember Canon, stuck outside the club?",
-       "facts": [],
-       "keywords": [],
-       "words": 17
-      },
-      {
-       "id": "L13.02.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "Canon dropped the pen, and picked up a rubber stamp. Its machine presses the pattern straight onto the chip. No tin, no giant mirrors.",
-       "facts": [
-        "F062"
-       ],
-       "keywords": [],
-       "words": 24
-      },
-      {
-       "id": "L13.02.03",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "It's cheaper. It's clever. And so far, ASML is still sleeping fine.",
-       "facts": [],
        "keywords": [],
        "words": 12
       }
@@ -3307,7 +3363,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "three signs: \"2028\", \"2030\", \"10 to 15 years\"; Fouquet nudges his own sign a bit further with his foot; the Blasé looks at Fouquet, at his suit, at Fouquet again",
+       "text": "three signs: \"2028\", \"2030\", \"10 to 15 years behind\"; Fouquet nudges his own sign a bit further with his foot; the Blasé looks at Fouquet, at his suit, at Fouquet again",
        "facts": [
         "F012",
         "F054"
@@ -3354,73 +3410,9 @@
        "facts": [],
        "keywords": [],
        "words": 17
-      }
-     ]
-    },
-    {
-     "id": "B13.04",
-     "context": "The missing machine",
-     "where": "a lost-property office, an American clerk",
-     "who": [
-      "NARRATOR",
-      "CH02"
-     ],
-     "intent": "be fair about the 2026 rumour",
-     "recon": true,
-     "hook": false,
-     "silence_s": 1.0,
-     "show": [
-      {
-       "text": "a black-and-white American official fills in a form: \"LOST: one machine, 180 tons, size of a school bus\"; ASML counts his machines, twice; small label \"June 2026\"",
-       "facts": [
-        "F005",
-        "F066"
-       ]
-      }
-     ],
-     "sound": [
-      "a typewriter"
-     ],
-     "lines": [
-      {
-       "id": "L13.04.01",
-       "speaker": "NARRATOR",
-       "tone": "tension",
-       "thought": false,
-       "relaunch": false,
-       "text": "There's one more story. In June 2026, American officials say one of ASML's machines may already be running in China.",
-       "facts": [
-        "F066"
-       ],
-       "keywords": [],
-       "words": 20
       },
       {
-       "id": "L13.04.02",
-       "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "They show no evidence in public. ASML says it never shipped one there.",
-       "facts": [
-        "F066"
-       ],
-       "keywords": [],
-       "words": 13
-      },
-      {
-       "id": "L13.04.03",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "It'd be quite a thing to lose. It's a school bus.",
-       "facts": [],
-       "keywords": [],
-       "words": 11
-      },
-      {
-       "id": "L13.04.04",
+       "id": "L13.03.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -3486,12 +3478,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "As I record this, the president hasn't said if he'll sign.",
+       "text": "At Christmas, the president still hadn't said if he'd sign.",
        "facts": [
         "F061"
        ],
        "keywords": [],
-       "words": 11
+       "words": 10
       },
       {
        "id": "L14.01.03",
@@ -3499,12 +3491,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The bans do work. They're a big reason Bob is stuck with second-hand bricks. But ASML's boss warns they also give China a reason to pay for its own machines. He has a shop to protect. He may still have a point.",
+       "text": "The bans do slow things down, Reuters's sources say. That's partly why Bob shops for second-hand bricks. But ASML's boss warns: ban the old machines too, and China gets a reason to pay for its own. He has a shop to protect. He may still have a point.",
        "facts": [
+        "F098",
         "F092"
        ],
        "keywords": [],
-       "words": 42
+       "words": 48
       },
       {
        "id": "L14.01.04",
@@ -3555,12 +3548,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So why can't China copy ASML? Because it's not a machine. It's a light that took years to get bright. Mirrors that only one company makes. And the thousands of people who learned to fit it all together.",
+       "text": "Back to the box. So why can't China copy ASML yet? Because three bricks are still missing. A light that took years to get bright. Mirrors that only one company makes. And all the years it took thousands of people to learn how to fit it together.",
        "facts": [
         "F032"
        ],
        "keywords": [],
-       "words": 38
+       "words": 47
       },
       {
        "id": "L15.01.02",
@@ -3641,9 +3634,9 @@
   }
  ],
  "stats": {
-  "words": 2744,
-  "dialogue_share": 0.014,
-  "est_duration_s": 1087.0,
+  "words": 2783,
+  "dialogue_share": 0.011,
+  "est_duration_s": 1100.625,
   "wpm_used": 160
  }
 }

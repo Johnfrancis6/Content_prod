@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "version": 5,
+ "version": 6,
  "sources": [
   {
    "id": "SRC01",
@@ -822,7 +822,7 @@
   {
    "id": "F032",
    "type": "fact",
-   "claim": "Zeiss is the sole supplier of the mirrors in ASML's EUV machines",
+   "claim": "Zeiss is the sole supplier of the mirrors in ASML's EUV machines; Fortune calls it currently the only company capable of mass-producing them",
    "value": null,
    "unit": null,
    "as_of": "2026-12",
@@ -1673,7 +1673,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F085",
@@ -1689,7 +1689,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F086",
@@ -1705,7 +1705,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F087",
@@ -1721,7 +1721,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F088",
@@ -1737,7 +1737,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F089",
@@ -1753,7 +1753,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F090",
@@ -1769,7 +1769,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F091",
@@ -1785,12 +1785,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F092",
    "type": "opinion",
-   "claim": "ASML's CEO argued in November 2026 that if Chinese customers can no longer count on ASML, they have much stronger reasons to finance domestic alternatives; the argument also serves ASML's business",
+   "claim": "ASML's CEO supports the EUV ban, but argued in November 2026 that if China also loses access to older DUV machines, its customers have much stronger reasons to finance domestic alternatives; the argument also serves ASML's business",
    "value": null,
    "unit": null,
    "as_of": "2026-11-25",
@@ -1801,12 +1801,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F093",
    "type": "fact",
-   "claim": "Older immersion DUV machines can reach 7-nanometre-class chips by printing the same layer in several passes (multipatterning), at a cost in alignment errors, time and yield; China's SMIC does this on ASML machines",
+   "claim": "Older immersion DUV machines can reach 7-nanometre-class chips by printing the same layer in several passes (multipatterning), at a cost in alignment errors and yield",
    "value": null,
    "unit": null,
    "as_of": "2026-07",
@@ -1817,7 +1817,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F094",
@@ -1833,7 +1833,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F095",
@@ -1849,7 +1849,7 @@
    "risk": "sensitive",
    "wording": "According to people familiar with Huawei's operations, quoted by Reuters",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F096",
@@ -1865,7 +1865,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F097",
@@ -1881,7 +1881,71 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F098",
+   "type": "allegation",
+   "claim": "Export restrictions have slowed China's progress toward semiconductor self-sufficiency for years",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-12",
+   "quote": "Export restrictions have slowed China’s progress toward semiconductor self-sufficiency for years",
+   "source": "SRC01",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "According to people with knowledge of the project, quoted by Reuters",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F099",
+   "type": "opinion",
+   "claim": "ASML's Danny Brown on early tests of the light source: \"we thought maybe this is not as hard as we expected!\"",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "we thought maybe this is not as hard as we expected!",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F100",
+   "type": "fact",
+   "claim": "ASML's light source reached 250 watts in 2017, enough for 125 wafers per hour",
+   "value": null,
+   "unit": null,
+   "as_of": "2017",
+   "quote": "250 watts of output that ASML’s light source achieved in 2017 to produce 125 wafers per hour",
+   "source": "SRC02",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F101",
+   "type": "fact",
+   "claim": "China's largest chipmaker SMIC already uses multipatterning on the ASML machines it has installed",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-08",
+   "quote": "the same route SMIC already runs on its installed ASML fleet",
+   "source": "SRC25",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -2220,6 +2284,22 @@
   },
   {
    "fact": "F097",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F098",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F099",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F100",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F101",
    "why": "added in block C for the script (overview rule 2)"
   }
  ]

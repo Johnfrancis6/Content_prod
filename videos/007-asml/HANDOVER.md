@@ -1,4 +1,4 @@
-# 007-asml — handover (block B closed: P, V2 and scenes approved, 2026-12-24)
+# 007-asml — handover (block C, session 1: script draft waiting for Franco's edits, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -7,30 +7,23 @@ Taste from 006: hook from a simple everyday comparison; humour in the words (sho
 Limits: French with Franco, short and simple; files in English; branch `claude/zealous-hopper-deag6z` only, no pull request, `git pull --rebase` before each push; write only in `videos/007-asml/`, its research notes and the shared files a step needs; never touch 003, 004, 006, do not work on 005; no paid tool; no secret in the repo; heavy files on Drive + `media.json`.
 
 ## Done
-- Folder, `00_brief/brief.md` (patterns, truth check of the title), `07_publish/packaging_fr.md`, thumbnail prompts A, B, C.
-- Title kept by Franco 2026-12-20: "Why China Can't Copy ASML"; 3 thumbnail ideas approved the same day.
-- Research: `facts.json` v2 (71 facts, 26 sources, quotes matched to the copies on Drive); independent check: 1 blocking, 8 major, minor points, all closed (`notes.json` N0001-N0010).
-- `story_fr.html`, `summary_fr.md` (3 angles; recommended: 1, copy the machine piece by piece). CI green.
+- P, V1, V2, scenes and characters approved (`validations.json`): title "Why China Can't Copy ASML", thumbnail A with black hair (C possible for an A/B test), angle 1, central image the brick box with three holes.
+- **Script draft**: `02_story/script.md` (`script.json` v5, 177 lines, 2,783 words; about 19 min estimated at 160 wpm with 57 s of silences; at the real rate of 006 about 17-18 min, so measure on the voice, target 18-22). French: `script_fr.md`. Changes and refusals: `script_changes_fr.md`.
+- Checks: fact-check twice (0 blocking, 0 major open), Braintrust once; notes N0017 on, all closed. `facts.json` v6 (F084-F101 added).
+- Google Docs: French, to edit https://docs.google.com/document/d/1Ts3xiwIcTxfl7gGoEPxu4AlbTWJtIlSx6bWY5s_nCsU/edit ; English https://docs.google.com/document/d/1YMUN2Shj85kNi0E62UC2k8O9yTpgAwhutRT1fKhHDEI/edit
 
-- **V1 approved 2026-12-24** (« Valider avec angle 1 »). Angle 1: China tries to copy the machine piece by piece; at each piece a wall, and we tell how ASML got over it. Score and minutes not given.
-
-- **V2 approved 2026-12-24** (« Valider et faire un jet »): `02_story/synopsis_fr.md` (about 20 min; central image: a toy brick set without a manual) and the characters. `facts.json` v3 (F072-F083 added and independently checked).
-- **Scenes**: `02_story/scenes_franco_fr.md`, approved 2026-12-24 (« Dessins et scènes OK »), unchanged.
-- **Characters drawn** (look `sticker3`): cn-engineer ("Bob"), hiroo-kinoshita, christophe-fouquet; companies asml, zeiss, intel, canon, nikon. Sheets: Drive `channel/characters/v12-asml/`. Approved, `franco_ok`.
-
-- **P approved 2026-12-24** (« A avec cheveux noirs »): `07_publish/thumbnails/thumb_A_v2.png` (Drive). C is a candidate for the A/B test.
-
-## Next step (session "007-asml · C 1", block C)
-Script in English from his scenes (`docs/v3/blocks/C.md`), readable French version, fact-check of the text, Braintrust once; then stop for his script edits (D-111). Re-check the MATCH Act first (Trump's deadline: 1 Jan).
+## Next step
+**Wait for Franco's edits or OK on the script; no voice before.** Then: integrate his edits in `script.md` and `script_fr.md` (re-check changed facts), convert, lock, open session "007-asml · C 2" (voice: `docs/v3/blocks/C.md` step 2; see how 006 did it, `04_audio/make_voice.py`).
 
 ## Open for Franco
-Nothing before the script.
+His edits; keep or cut scene N; the added passages (egg splash, Philips 1988, grandma's recipe, marker in several passes, June 2026 rumour).
 
 ## Watch
 - "Can't copy" is true today for EUV only. China reportedly started making older DUV machines in July 2026: say it early.
-- MATCH Act: passed 21 Dec 2026; Trump undecided on 23 Dec, deadline 1 Jan. Re-check before script and publication.
+- MATCH Act (S14): checked 2026-12-24, no signature or veto; deadline 1 Jan. Re-check before the voice and before publication. Without S14, the last line of B13.03 has its second version in a comment.
 - Say "yet" in the first minute. Export controls are part of the answer. ASML's CEO has an interest in "10 to 15 years". The 2012 share money went back to shareholders (separate R&D fund: 1.38bn euros): do not say it paid for EUV.
 - Prototype story rests on anonymous Reuters sources: attribute. No accusation against a named person.
 - The reference video was not watched (public data only); do not work around YouTube's bot check.
 - F080 (Zeiss 1945): sources disagree on the number; say "dozens of key employees" and "important documents". F077-F078 concern High NA mirrors only. F028: 100-150 W is other Chinese laboratories, not the prototype.
 - The "Bob" badge and the journalist are invented; she represents no real reporter.
+- Never link "Bob" to a real recruit named in the press.
