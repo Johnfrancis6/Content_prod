@@ -43,7 +43,7 @@ cst, cel, csh = card("NOT FOR SALE", 39.8, a(1, "ASML", -.02))
 PL = [(300, 260), (820, 200), (1340, 270), (560, 500), (1100, 520), (320, 770), (1500, 760)]
 B0201 = {"block": "B02.01", "tempo": "normal",
   "st": [st("p", "carpark"), cst, st("b", "carpark"), st("w", "carpark"), st("t", "streets"), st("s", "burst", SKY), st("h", "streets")],
-  "cast": [C(AS, 960, 985, 1.05, "a", st="p", expr=[["B-3", "happy"]], beats=[[a(1, "Dutch", -.5), "present", 1.0]]), C(AS, 230, 985, .8, "t", st="t", turn=.5, beats=[[a(2, "costs"), "present", 1.6]]),
+  "cast": [C(AS, 190, 985, .7, "ab", st="b", turn=.5, look=.7, expr=[["B-3", "smug"]]), C(AS, 1770, 985, .7, "as7", st="s", turn=-.4, look=-.5, expr=[["B-3", "smug"], [a(3, "seven"), "blase"]]), C(AS, 960, 985, 1.05, "a", st="p", expr=[["B-3", "happy"]], beats=[[a(1, "Dutch", -.5), "present", 1.0]]), C(AS, 230, 985, .8, "t", st="t", turn=.5, beats=[[a(2, "costs"), "present", 1.6]]),
            P(12, 760, 985, .85, "home", st="h", at=a(3, "somebodys"), prop="mug", expr=[["B-3", "happy"], [a(3, "home"), "surprised"]], mv=[[a(3, "home"), 0, 0], [a(3, "home") + .12, 0, -40], [a(3, "home") + .26, 0, 0]], turn=.6, look=.8, fx=[[a(3, "home"), "exclaim", 1.4]]), C(AS, 1010, 985, .8, "del", st="h", flip=True, turn=.4, beats=[[a(3, "home", .1), "wave", 1.0]])],
   "el": [cel, N("mud", 420, 1000, "p", n=5), E("flag7", 1400, 470, a(1, "Dutch"), "p", text="nl", size=3.0),
          E("machine", 960, 610, a(1, "machine"), "b", w=900, text="ASML", anim="none", mv=[[a(1, "machine"), 1500, 0], [a(1, "machine") + .4, 0, 0]]), N("bus", 960, 1030, "b", w=900, at=a(1, "school", -.35), mv=[[a(1, "school", -.35), -1600, 0], [a(1, "bus", .05), 0, 0]]),
