@@ -1,6 +1,6 @@
 """Fewer pops (Franco, V3, 2026-12-24: « Valider, moins de pop »). Runs on every block before the effects are placed.
 Only key figures keep the pop. Everything else enters like a real thing: already in the set, slid in from the side, dropped from above,
-pushed up from the ground, or drawn. The word it belongs to does not change; a slide starts up to 0.22 s before it. People rise or step in too.
+pushed up from the ground, or drawn. The word it belongs to does not change; a slide starts up to 0.32 s before it. People rise or step in too.
 An element keeps its own arrival with `anim` = none / fade / draw / slide in the section file, or `keep=True` (a pop that is a joke)."""
 import re
 
@@ -119,8 +119,8 @@ def calm(b):
         else:
             cx, cy = _centre(b, s)
             z = s.get("zoom", 1)
-            d = .34
-            a0 = round(max(t0, at - .2), 3)
+            d = .5
+            a0 = round(max(t0, at - .32), 3)
             if k in DROP:
                 dx, dy = 0, -(e["y"] - (cy - 540 / z)) - 330
                 kind = "dropped"
@@ -130,7 +130,7 @@ def calm(b):
             else:
                 g = 1 if e["x"] >= cx else -1
                 half = e.get("w", 0) / 2 + 330
-                dx, dy, d = (cx + g * (960 / z + half)) - e["x"], 0, .4
+                dx, dy, d = (cx + g * (960 / z + half)) - e["x"], 0, .55
                 kind = "slid in"
             if _enter(e, round(dx), round(dy), a0, d):
                 e.update(anim="none", at=a0, _s=SOUND.get(k) or (SOUND["side"] if kind == "slid in" else None))
@@ -143,7 +143,7 @@ def calm(b):
     for c in b.get("cast", []):  # people do not appear out of nowhere either
         at = c.get("at")
         if isinstance(at, (int, float)) and not c.get("walk") and not c.get("mv") and at - _t(_shot(b, at)) > .3:
-            c["mv"] = [[at, 0, 900], [round(at + .34, 3), 0, 0]]
+            c["mv"] = [[at, 0, 900], [round(at + .5, 3), 0, 0]]
             n("person rises")
     b.pop("_from")
     return b
