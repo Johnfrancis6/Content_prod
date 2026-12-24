@@ -78,7 +78,7 @@
  },
  {
   "path": "04_audio/blocks/B03.01.wav",
-  "sha256": "972925bd45ad698af4459b2fc479d3a4a2341b655301bcf6a26f635076c91077",
+  "sha256": "408298ded23acc3ae3d4a7664204653bdb47d100d811785e2140b7662375fdfa",
   "drive_id": "1epHv9GmqtqNAD7b4ldKIYK_VpIVaMHn6",
   "added": "2026-12-24",
   "by": "A4 (block C s2, English voice, Qwen3-TTS clone per tone; takes approved by Franco, N0044; pauses v2, N0043)"
@@ -526,7 +526,7 @@
  },
  {
   "path": "04_audio/lines/L03.01.02.wav",
-  "sha256": "a8289166ffd0adf06b6cd393ef75a45b1f2a8f0d0b5238a5fd04bc457377c236",
+  "sha256": "a2dd03bfde0479820848cdee14229ae8c058ecb149c1162bef5a6e01ffed778f",
   "drive_id": "1Jk1HaqBTPuR4XflD9bEck0kTPDP0Alb0",
   "added": "2026-12-24",
   "by": "A4 (block C s2, English voice, Qwen3-TTS clone per tone; takes approved by Franco, N0044; pauses v2, N0043)"
@@ -1590,14 +1590,14 @@
  },
  {
   "path": "04_audio/voice.mp3",
-  "sha256": "23a73774086b483cde3af13ba97d035f9429be1447c2d9b9d3a43232bcdedb28",
+  "sha256": "178ea7e959d5cf2f5add18d022b3999a079bf3cc71143c06b9b5e527003fdca9",
   "drive_id": "1aDPDp88Yomjr8xdds_DrgyXphzt-pADS",
   "added": "2026-12-24",
   "by": "A4 (block C s2, English voice, Qwen3-TTS clone per tone; takes approved by Franco, N0044; pauses v2, N0043)"
  },
  {
   "path": "04_audio/voice.wav",
-  "sha256": "9c7f524f9d1c778f123ed277f4c50f2c65cbfb203b1e6ce32f5f890e1df7c647",
+  "sha256": "6c73c136597cef4b60d98b54354082faa7f3d6801cc62c8b611e02cc4e2ac206",
   "drive_id": "1KX8pgGk1OS0ZkVQC443kafpio207M6D2",
   "added": "2026-12-24",
   "by": "A4 (block C s2, English voice, Qwen3-TTS clone per tone; takes approved by Franco, N0044; pauses v2, N0043)"
