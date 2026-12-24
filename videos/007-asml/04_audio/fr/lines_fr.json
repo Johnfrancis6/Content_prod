@@ -1,0 +1,3086 @@
+{
+ "total_s": 1096.037,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "voice": "N:hook",
+   "text": "Imaginez une boîte de briques. Cent mille pièces. Pas de notice. Et le magasin refuse de vous la vendre.",
+   "start": 0.02,
+   "end": 6.673,
+   "en_start": 0.0,
+   "rate": 1,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    0.02,
+    2.18,
+    3.86,
+    5.02
+   ],
+   "aligned": true,
+   "gain_db": -0.5
+  },
+  {
+   "id": "L01.01.02",
+   "voice": "N:calm",
+   "text": "Alors vous achetez des briques d'occasion. Vous embauchez d'anciens monteurs. Et un jour, vous appuyez sur le bouton.",
+   "start": 7.14,
+   "end": 12.531,
+   "en_start": 7.1,
+   "rate": 1,
+   "wer": 0.01,
+   "take": "s1235",
+   "sentences": [
+    7.14,
+    8.89,
+    10.662
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L01.02.01",
+   "voice": "N:reveal",
+   "text": "Ça s'allume !",
+   "start": 12.831,
+   "end": 13.453,
+   "en_start": 12.831,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    12.831
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L01.02.02",
+   "voice": "N:irony",
+   "text": "Et rien n'en sort.",
+   "start": 14.412,
+   "end": 15.316,
+   "en_start": 14.412,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    14.412
+   ],
+   "aligned": true,
+   "gain_db": 8.5
+  },
+  {
+   "id": "L01.03.01",
+   "voice": "N:tension",
+   "text": "D'après Reuters, c'est la Chine, qui essaie de copier une seule machine d'une seule entreprise : ASML. La machine derrière les puces les plus avancées du monde. La copie s'allume. Mais aucune puce qui marche n'a été signalée. Pas encore.",
+   "start": 17.5,
+   "end": 30.719,
+   "en_start": 17.452,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    17.5,
+    22.349,
+    23.4,
+    26.38,
+    27.98,
+    30.16
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L01.03.02",
+   "voice": "N:calm",
+   "text": "La Chine a l'argent. Elle aurait des milliers d'ingénieurs sur le projet. Elle a même des anciens d'ASML.",
+   "start": 31.25,
+   "end": 37.245,
+   "en_start": 31.203,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    31.25,
+    32.603,
+    35.31
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L01.03.03",
+   "voice": "N:question",
+   "text": "Alors, que manque-t-il dans la boîte ?",
+   "start": 38.162,
+   "end": 40.223,
+   "en_start": 38.162,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    38.162
+   ],
+   "aligned": true,
+   "gain_db": 1.4
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "Voici ASML. C'est néerlandais, et ça vend une machine grande comme un bus scolaire.",
+   "start": 40.65,
+   "end": 45.529,
+   "en_start": 40.601,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    40.65,
+    42.079
+   ],
+   "aligned": true,
+   "gain_db": 1.8
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:irony",
+   "text": "Enfin. Un bus de cent quatre-vingts tonnes, à environ deux cent cinquante millions de dollars.",
+   "start": 45.73,
+   "end": 50.615,
+   "en_start": 45.689,
+   "rate": 1,
+   "wer": 0.039,
+   "take": "s1235",
+   "sentences": [
+    45.73,
+    46.44
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L02.01.03",
+   "voice": "N:irony",
+   "text": "Le dernier modèle arrive en sept avions-cargos. Merci d'être à la maison.",
+   "start": 52.76,
+   "end": 57.217,
+   "en_start": 52.713,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    52.76,
+    56.2
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L02.02.01",
+   "voice": "N:question",
+   "text": "Elle fait quoi ? Elle imprime. Avec de la lumière.",
+   "start": 59.58,
+   "end": 62.268,
+   "en_start": 59.539,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    59.58,
+    60.446,
+    61.257
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L02.02.02",
+   "voice": "N:explain",
+   "text": "Une puce, c'est une ville minuscule, et la lumière en dessine les rues. Mais la lumière voyage en vagues. Une vague longue dessine comme un gros marqueur. Une vague courte, comme un stylo fin. Les anciennes machines ont le marqueur. Ici, la vague est environ quatorze fois plus courte. C'est le stylo fin. Ça s'appelle l'E-U-V, pour ultraviolet extrême.",
+   "start": 62.47,
+   "end": 81.141,
+   "en_start": 62.428,
+   "rate": 1,
+   "wer": 0.004,
+   "take": "s1235",
+   "sentences": [
+    62.47,
+    66.099,
+    67.75,
+    70.12,
+    72.42,
+    74.29,
+    76.958,
+    78.35
+   ],
+   "aligned": true,
+   "gain_db": -0.8
+  },
+  {
+   "id": "L02.02.03",
+   "voice": "N:explain",
+   "text": "Une lumière plus fine, des rues plus fines, plus de ville sur la même puce. Sans elle, pas de meilleures puces chez Nvidia ou Apple.",
+   "start": 81.68,
+   "end": 88.592,
+   "en_start": 81.665,
+   "rate": 1,
+   "wer": 0.107,
+   "take": "s1235",
+   "sentences": [
+    81.68,
+    85.916
+   ],
+   "aligned": true,
+   "gain_db": -1.2
+  },
+  {
+   "id": "L02.02.04",
+   "voice": "N:tension",
+   "text": "Donc, le stylo fin donne les téléphones les plus rapides, l'IA la plus maligne, les armes les plus futées. Voilà pourquoi des gouvernements s'intéressent à une imprimante.",
+   "start": 88.953,
+   "end": 97.312,
+   "en_start": 88.953,
+   "rate": 1.039,
+   "wer": 0.043,
+   "take": "s1235",
+   "sentences": [
+    88.953,
+    94.94
+   ],
+   "aligned": true,
+   "gain_db": 0.0
+  },
+  {
+   "id": "L02.03.01",
+   "voice": "N:male_line",
+   "text": "« Vous l'avez en plus petit ? »",
+   "start": 97.607,
+   "end": 98.383,
+   "en_start": 97.607,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    97.607
+   ],
+   "aligned": true,
+   "gain_db": -0.8
+  },
+  {
+   "id": "L02.03.02",
+   "voice": "N:male_line",
+   "text": "« Non. »",
+   "start": 99.439,
+   "end": 99.676,
+   "en_start": 99.439,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    99.439
+   ],
+   "aligned": true,
+   "gain_db": 10.0
+  },
+  {
+   "id": "L02.03.03",
+   "voice": "N:male_line",
+   "text": "« En moins cher ? »",
+   "start": 100.058,
+   "end": 100.655,
+   "en_start": 100.058,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    100.058
+   ],
+   "aligned": true,
+   "gain_db": 1.3
+  },
+  {
+   "id": "L02.03.04",
+   "voice": "N:male_line",
+   "text": "« Non. »",
+   "start": 101.196,
+   "end": 101.501,
+   "en_start": 101.196,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    101.196
+   ],
+   "aligned": true,
+   "gain_db": -2.1
+  },
+  {
+   "id": "L02.03.05",
+   "voice": "N:male_line",
+   "text": "« Un autre magasin ? »",
+   "start": 101.815,
+   "end": 102.629,
+   "en_start": 101.815,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    101.815
+   ],
+   "aligned": true,
+   "gain_db": -1.5
+  },
+  {
+   "id": "L02.03.06",
+   "voice": "N:male_line",
+   "text": "« Non plus. »",
+   "start": 103.1,
+   "end": 103.567,
+   "en_start": 103.1,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    103.1
+   ],
+   "aligned": true,
+   "gain_db": -0.1
+  },
+  {
+   "id": "L02.03.07",
+   "voice": "N:reveal",
+   "text": "Un seul vendeur. Dans le monde entier.",
+   "start": 104.78,
+   "end": 107.455,
+   "en_start": 104.737,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    104.78,
+    106.16
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L02.04.01",
+   "voice": "N:tension",
+   "text": "En deux mille dix-neuf, quand vient peut-être le tour de la Chine, le rideau tombe. Le gouvernement néerlandais tire. Washington poussait depuis un an.",
+   "start": 108.41,
+   "end": 116.207,
+   "en_start": 108.371,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    108.41,
+    112.81,
+    114.72
+   ],
+   "aligned": true,
+   "gain_db": -0.8
+  },
+  {
+   "id": "L02.04.02",
+   "voice": "N:calm",
+   "text": "ASML dit n'en avoir jamais vendu une seule à un client en Chine.",
+   "start": 116.845,
+   "end": 120.857,
+   "en_start": 116.845,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    116.845
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L02.04.03",
+   "voice": "N:question",
+   "text": "Alors, si on ne peut pas acheter la machine, on fait quoi ? On embauche les gens qui la connaissent.",
+   "start": 121.87,
+   "end": 127.332,
+   "en_start": 121.827,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    121.87,
+    125.85
+   ],
+   "aligned": true,
+   "gain_db": 0.3
+  },
+  {
+   "id": "L03.01.01",
+   "voice": "N:calm",
+   "text": "Shenzhen, dans le sud de la Chine. Un ancien ingénieur d'ASML reçoit une belle prime, et un badge.",
+   "start": 128.86,
+   "end": 134.931,
+   "en_start": 128.852,
+   "rate": 1.047,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    128.86,
+    130.987
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L03.01.02",
+   "voice": "N:reveal",
+   "text": "Bob.",
+   "start": 135.091,
+   "end": 135.565,
+   "en_start": 135.091,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    135.091
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L03.01.03",
+   "voice": "F:tension",
+   "text": "D'après Reuters, les recrues ont reçu des cartes d'identité à un faux nom.",
+   "start": 136.28,
+   "end": 140.161,
+   "en_start": 136.28,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    136.28
+   ],
+   "aligned": true,
+   "gain_db": -0.4
+  },
+  {
+   "id": "L03.01.04",
+   "voice": "N:irony",
+   "text": "Son vrai nom n'est pas public. On en a choisi un. Il a une tête de Bob.",
+   "start": 141.28,
+   "end": 145.286,
+   "en_start": 141.239,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    141.28,
+    142.9,
+    144.23
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L03.02.01",
+   "voice": "N:calm",
+   "text": "À l'intérieur, il reconnaît d'anciens collègues, eux aussi sous un faux nom. Vous imaginez la pause café.",
+   "start": 147.156,
+   "end": 153.427,
+   "en_start": 147.156,
+   "rate": 1.038,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    147.156,
+    151.989
+   ],
+   "aligned": true,
+   "gain_db": 1.2
+  },
+  {
+   "id": "L03.02.02",
+   "voice": "N:male_line",
+   "text": "« Salut. Moi, c'est Bob. »",
+   "start": 153.587,
+   "end": 155.051,
+   "en_start": 153.583,
+   "rate": 1.109,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    153.587,
+    154.075
+   ],
+   "aligned": true,
+   "gain_db": 1.2
+  },
+  {
+   "id": "L03.02.03",
+   "voice": "N:male_line",
+   "text": "« Ah oui ? Moi aussi, c'est Bob. »",
+   "start": 155.211,
+   "end": 156.836,
+   "en_start": 155.201,
+   "rate": 1.036,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    155.211,
+    155.697
+   ],
+   "aligned": true,
+   "gain_db": -0.5
+  },
+  {
+   "id": "L03.02.04",
+   "voice": "N:male_line",
+   "text": "« On n'a pas bossé ensemble dix ans ? »",
+   "start": 156.996,
+   "end": 158.6,
+   "en_start": 156.995,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    156.996
+   ],
+   "aligned": true,
+   "gain_db": -0.0
+  },
+  {
+   "id": "L03.02.05",
+   "voice": "N:male_line",
+   "text": "« Jamais vu de ma vie, Bob. »",
+   "start": 159.303,
+   "end": 160.582,
+   "en_start": 159.303,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    159.303
+   ],
+   "aligned": true,
+   "gain_db": 0.5
+  },
+  {
+   "id": "L03.03.01",
+   "voice": "N:calm",
+   "text": "Reuters décrit aussi une centaine de jeunes diplômés. Ils démontent des pièces de machine, et ils les remontent. Une caméra filme chaque bureau. Réussissez, et vous gagnez une prime.",
+   "start": 162.04,
+   "end": 172.594,
+   "en_start": 162.01,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    162.04,
+    165.64,
+    168.606,
+    170.441
+   ],
+   "aligned": true,
+   "gain_db": 1.6
+  },
+  {
+   "id": "L03.03.02",
+   "voice": "N:calm",
+   "text": "C'est la rétro-ingénierie. Sans la recette, on étudie le gâteau.",
+   "start": 172.79,
+   "end": 176.359,
+   "en_start": 172.754,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    172.79,
+    174.46
+   ],
+   "aligned": true,
+   "gain_db": 2.0
+  },
+  {
+   "id": "L03.03.03",
+   "voice": "N:irony",
+   "text": "Et comme avec tous les meubles en kit, il reste toujours une vis à la fin.",
+   "start": 177.449,
+   "end": 180.737,
+   "en_start": 177.449,
+   "rate": 1,
+   "wer": 0.07,
+   "take": "s1235",
+   "sentences": [
+    177.449
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L03.03.04",
+   "voice": "N:tension",
+   "text": "Et ce ne sont pas des horaires de bureau. Huawei, le géant du téléphone, aide à coordonner le projet, selon Reuters. Dans certaines de ses équipes de puces, on dormirait souvent au travail, sans rentrer chez soi avant le week-end. Quelqu'un veut vraiment cette machine.",
+   "start": 182.2,
+   "end": 195.987,
+   "en_start": 182.169,
+   "rate": 1,
+   "wer": 0.005,
+   "take": "s1235",
+   "sentences": [
+    182.2,
+    184.63,
+    188.961,
+    194.454
+   ],
+   "aligned": true,
+   "gain_db": 0.8
+  },
+  {
+   "id": "L03.04.01",
+   "voice": "N:reveal",
+   "text": "Et ça a marché. En partie. Début deux mille vingt-cinq, d'après ces sources, le prototype était terminé. Il remplit presque tout un étage d'usine.",
+   "start": 197.7,
+   "end": 205.991,
+   "en_start": 197.648,
+   "rate": 1,
+   "wer": 0.01,
+   "take": "s1235",
+   "sentences": [
+    197.7,
+    198.81,
+    199.81,
+    203.96
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L03.04.02",
+   "voice": "N:calm",
+   "text": "Mais regardez bien : il y a trois trous. Une lumière. Un miroir. Et une brique qui ne s'achète nulle part.",
+   "start": 206.684,
+   "end": 213.361,
+   "en_start": 206.684,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    206.684,
+    207.964,
+    209.158,
+    210.303,
+    211.419
+   ],
+   "aligned": true,
+   "gain_db": -0.5
+  },
+  {
+   "id": "L03.04.03",
+   "voice": "N:tension",
+   "text": "Commençons par la lumière. Parce qu'elle ne vient pas d'une ampoule. Elle vient d'une goutte de métal.",
+   "start": 214.0,
+   "end": 218.881,
+   "en_start": 213.961,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    214.0,
+    215.429,
+    217.37
+   ],
+   "aligned": true,
+   "gain_db": -0.7
+  },
+  {
+   "id": "L04.01.01",
+   "voice": "N:explain",
+   "text": "Comment tirer de la lumière d'un métal ? Rétrécissons Bob, et entrons. Voici une goutte d'étain fondu, bien plus fine qu'un cheveu.",
+   "start": 220.27,
+   "end": 227.746,
+   "en_start": 220.231,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    220.27,
+    222.3,
+    224.76
+   ],
+   "aligned": true,
+   "gain_db": -0.9
+  },
+  {
+   "id": "L04.01.02",
+   "voice": "N:explain",
+   "text": "Un laser la touche une fois, et la goutte s'aplatit, comme une crêpe. Le laser la touche encore. Cette fois, elle explose en une boule de gaz, presque quarante fois plus chaude que la surface du Soleil.",
+   "start": 228.54,
+   "end": 239.028,
+   "en_start": 228.496,
+   "rate": 1,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    228.54,
+    232.42,
+    234.04
+   ],
+   "aligned": true,
+   "gain_db": -0.4
+  },
+  {
+   "id": "L04.01.03",
+   "voice": "N:reveal",
+   "text": "Et pendant un instant, ça brille. Cette lueur, c'est la lumière.",
+   "start": 240.0,
+   "end": 243.587,
+   "en_start": 239.983,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    240.0,
+    241.99
+   ],
+   "aligned": true,
+   "gain_db": 1.1
+  },
+  {
+   "id": "L04.02.01",
+   "voice": "N:question",
+   "text": "Facile ? Maintenant, à pleine vitesse. Bob essaie de compter les gouttes.",
+   "start": 245.26,
+   "end": 249.913,
+   "en_start": 245.243,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    245.26,
+    246.51,
+    248.47
+   ],
+   "aligned": true,
+   "gain_db": 0.5
+  },
+  {
+   "id": "L04.02.02",
+   "voice": "N:male_line",
+   "text": "« Un. Deux… »",
+   "start": 250.35,
+   "end": 251.368,
+   "en_start": 250.309,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    250.35,
+    251.06
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L04.02.03",
+   "voice": "N:reveal",
+   "text": "Cinquante mille gouttes. Chaque seconde. Et chacune, il faut la toucher deux fois.",
+   "start": 251.82,
+   "end": 257.347,
+   "en_start": 251.813,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    251.82,
+    253.86,
+    254.935
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L04.02.04",
+   "voice": "N:irony",
+   "text": "Une goutte, deux coups, un éclair. Voilà toute l'astuce. Ratez-en quelques-unes, et il fait noir. Sans pression.",
+   "start": 257.55,
+   "end": 264.974,
+   "en_start": 257.507,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    257.55,
+    260.47,
+    261.895,
+    264.25
+   ],
+   "aligned": true,
+   "gain_db": 2.6
+  },
+  {
+   "id": "L04.03.01",
+   "voice": "N:calm",
+   "text": "Autre problème : du métal qui explose, ça éclabousse. Et juste à côté, il y a les miroirs les plus délicats du monde.",
+   "start": 266.29,
+   "end": 273.159,
+   "en_start": 266.278,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    266.29,
+    267.76,
+    270.202
+   ],
+   "aligned": true,
+   "gain_db": 0.7
+  },
+  {
+   "id": "L04.03.02",
+   "voice": "N:irony",
+   "text": "C'est comme faire frire des œufs à côté de la Joconde.",
+   "start": 273.604,
+   "end": 275.86,
+   "en_start": 273.604,
+   "rate": 1,
+   "wer": 0.048,
+   "take": "s1235",
+   "sentences": [
+    273.604
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L04.03.03",
+   "voice": "N:explain",
+   "text": "Une astuce a aidé : des gouttes microscopiques. Moins de métal, moins de taches. Il a fallu des années pour l'apprendre. Et ça ne se voit pas sur la machine finie. On voit de petites gouttes, et on se demande pourquoi.",
+   "start": 276.77,
+   "end": 288.669,
+   "en_start": 276.727,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    276.77,
+    277.901,
+    280.29,
+    282.41,
+    284.29,
+    286.41
+   ],
+   "aligned": true,
+   "gain_db": -0.8
+  },
+  {
+   "id": "L04.04.01",
+   "voice": "N:calm",
+   "text": "D'après Reuters, l'équipe de Bob a d'abord essayé la taille d'ASML. Raté. Alors ils ont vu beaucoup plus grand, pour plus de puissance.",
+   "start": 289.73,
+   "end": 297.716,
+   "en_start": 289.678,
+   "rate": 1,
+   "wer": 0.009,
+   "take": "s1235",
+   "sentences": [
+    289.73,
+    294.829
+   ],
+   "aligned": false,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L04.04.02",
+   "voice": "N:calm",
+   "text": "Ce n'est pas élégant. Mais ça s'est allumé. Très peu de gens sur Terre peuvent dire ça.",
+   "start": 298.18,
+   "end": 302.713,
+   "en_start": 298.175,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    298.18,
+    299.33,
+    300.68
+   ],
+   "aligned": true,
+   "gain_db": 1.3
+  },
+  {
+   "id": "L04.04.03",
+   "voice": "N:question",
+   "text": "Et avant de sourire : elle valait quoi, la première lumière d'ASML ?",
+   "start": 303.4,
+   "end": 308.304,
+   "en_start": 303.359,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    303.4,
+    305.26
+   ],
+   "aligned": true,
+   "gain_db": -1.3
+  },
+  {
+   "id": "L05.01.01",
+   "voice": "N:irony",
+   "text": "Pas grand-chose. En deux mille six, ASML livre ses premiers prototypes. La lumière est très faible.",
+   "start": 309.1,
+   "end": 315.452,
+   "en_start": 309.077,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    309.1,
+    310.286,
+    314.133
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L05.01.02",
+   "voice": "N:explain",
+   "text": "Et une lumière faible, ça imprime lentement. C'est comme griller du pain à la bougie. Ça marche. Mais vous raterez le petit-déjeuner.",
+   "start": 315.66,
+   "end": 322.897,
+   "en_start": 315.612,
+   "rate": 1,
+   "wer": 0.009,
+   "take": "s1235",
+   "sentences": [
+    315.66,
+    318.28,
+    320.235,
+    321.39
+   ],
+   "aligned": true,
+   "gain_db": -0.4
+  },
+  {
+   "id": "L05.01.03",
+   "voice": "N:tension",
+   "text": "Et ça traîne. Des années plus tard, de gros clients se lèvent en public. Ils lisent ce qu'ASML avait promis, et ce qu'elle a. Ce n'est pas un bon après-midi.",
+   "start": 323.16,
+   "end": 331.983,
+   "en_start": 323.121,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    323.16,
+    324.79,
+    327.475,
+    330.691
+   ],
+   "aligned": true,
+   "gain_db": -0.0
+  },
+  {
+   "id": "L05.02.01",
+   "voice": "N:calm",
+   "text": "Mais ASML a déjà misé sur une meilleure lampe, celle d'une société de San Diego : Cymer. Les premiers essais semblaient si prometteurs que l'équipe s'est dit :",
+   "start": 333.406,
+   "end": 342.056,
+   "en_start": 333.406,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    333.406,
+    338.426,
+    339.243
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L05.02.02",
+   "voice": "N:male_line",
+   "text": "« C'est peut-être moins dur que prévu. »",
+   "start": 342.457,
+   "end": 343.913,
+   "en_start": 342.457,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    342.457
+   ],
+   "aligned": true,
+   "gain_db": 1.1
+  },
+  {
+   "id": "L05.02.03",
+   "voice": "N:irony",
+   "text": "Et voici la fin de la phrase.",
+   "start": 345.093,
+   "end": 346.554,
+   "en_start": 345.093,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    345.093
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L05.02.04",
+   "voice": "N:male_line",
+   "text": "« Et là, on s'est bien trompés. »",
+   "start": 346.983,
+   "end": 348.591,
+   "en_start": 346.983,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    346.983
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L05.02.05",
+   "voice": "N:calm",
+   "text": "En deux mille treize, ASML achète tout le magasin de lampes.",
+   "start": 349.213,
+   "end": 353.484,
+   "en_start": 349.213,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    349.213
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L05.03.01",
+   "voice": "N:calm",
+   "text": "Alors, combien de lumière faut-il ? Deux cent cinquante watts. Avec ça, une usine de puces tourne à un bon rythme. Il leur a fallu jusqu'en deux mille dix-sept.",
+   "start": 354.09,
+   "end": 363.195,
+   "en_start": 354.053,
+   "rate": 1,
+   "wer": 0.051,
+   "take": "s1235",
+   "sentences": [
+    354.09,
+    356.576,
+    358.06,
+    361.328
+   ],
+   "aligned": true,
+   "gain_db": 1.2
+  },
+  {
+   "id": "L05.03.02",
+   "voice": "N:reveal",
+   "text": "Et la Chine ? Les meilleures lumières de laboratoire connues là-bas atteignent cent à cent cinquante. Pour la machine de Bob, on ne connaît pas le chiffre.",
+   "start": 363.49,
+   "end": 372.152,
+   "en_start": 363.447,
+   "rate": 1,
+   "wer": 0.035,
+   "take": "s1235",
+   "sentences": [
+    363.49,
+    364.93,
+    369.87
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L05.03.03",
+   "voice": "N:irony",
+   "text": "Alors Bob court vers la ligne d'arrivée. Qui bouge sans arrêt. ASML est à environ six cents, et a montré mille en test.",
+   "start": 372.39,
+   "end": 379.47,
+   "en_start": 372.378,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    372.39,
+    374.4,
+    375.74
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L05.03.04",
+   "voice": "N:tension",
+   "text": "Bon. Disons que Bob a sa lumière. Maintenant, il doit la transporter. Et cette lumière déteste tout.",
+   "start": 379.98,
+   "end": 385.553,
+   "en_start": 379.958,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    379.98,
+    380.81,
+    382.46,
+    384.121
+   ],
+   "aligned": true,
+   "gain_db": -0.1
+  },
+  {
+   "id": "L06.01.01",
+   "voice": "N:calm",
+   "text": "Envoyez-la dans l'air, l'air l'avale. Dans une lentille ? Le verre l'avale aussi.",
+   "start": 387.62,
+   "end": 392.712,
+   "en_start": 387.617,
+   "rate": 1,
+   "wer": 0.062,
+   "take": "s1235",
+   "sentences": [
+    387.62,
+    390.258,
+    391.25
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L06.01.02",
+   "voice": "N:irony",
+   "text": "L'invitée la plus difficile de la physique.",
+   "start": 392.975,
+   "end": 395.021,
+   "en_start": 392.975,
+   "rate": 1,
+   "wer": 0.028,
+   "take": "s1235",
+   "sentences": [
+    392.975
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L06.01.03",
+   "voice": "N:explain",
+   "text": "Alors on retire tout l'air, et on utilise des miroirs. Pas ceux de la salle de bains. Chacun empile plus de cent couches ultra-fines. Et même ceux-là perdent presque un tiers de la lumière, à chaque rebond.",
+   "start": 395.51,
+   "end": 407.109,
+   "en_start": 395.506,
+   "rate": 1,
+   "wer": 0.062,
+   "take": "s1235",
+   "sentences": [
+    395.51,
+    398.65,
+    400.11,
+    403.67
+   ],
+   "aligned": true,
+   "gain_db": -0.6
+  },
+  {
+   "id": "L06.02.01",
+   "voice": "N:explain",
+   "text": "On joue. Envoyez cent rayons de lumière sur deux pistes, avec dix miroirs chacune. À gauche, chaque miroir renvoie soixante-dix pour cent, à peu près le mieux que permet la physique. À droite, soixante-cinq. C'est ce qu'un institut chinois aurait atteint. On ne sait pas si Bob a ceux-là.",
+   "start": 409.13,
+   "end": 425.811,
+   "en_start": 409.086,
+   "rate": 1,
+   "wer": 0.045,
+   "take": "s1235",
+   "sentences": [
+    409.13,
+    410.27,
+    414.34,
+    419.45,
+    421.56,
+    424.34
+   ],
+   "aligned": true,
+   "gain_db": -1.1
+  },
+  {
+   "id": "L06.02.02",
+   "voice": "N:irony",
+   "text": "Cinq petits points. À l'école, ça ne se verrait même pas.",
+   "start": 426.56,
+   "end": 429.578,
+   "en_start": 426.518,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    426.56,
+    427.565
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L06.02.03",
+   "voice": "N:tension",
+   "text": "Mais chaque miroir prend sa part sur ce qui reste. Puis le suivant. Puis encore le suivant.",
+   "start": 430.08,
+   "end": 435.499,
+   "en_start": 430.035,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    430.08,
+    432.88,
+    434.49
+   ],
+   "aligned": true,
+   "gain_db": 0.5
+  },
+  {
+   "id": "L06.02.04",
+   "voice": "N:reveal",
+   "text": "Dix miroirs plus tard, il reste presque trois rayons à gauche. À droite, à peine plus d'un.",
+   "start": 435.84,
+   "end": 441.855,
+   "en_start": 435.794,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    435.84,
+    440.17
+   ],
+   "aligned": true,
+   "gain_db": 1.5
+  },
+  {
+   "id": "L06.02.05",
+   "voice": "N:reveal",
+   "text": "Cinq petits points de moins à chaque miroir. Et à la fin, moins de la moitié de la lumière.",
+   "start": 443.35,
+   "end": 448.213,
+   "en_start": 443.327,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    443.35,
+    445.85
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L06.02.06",
+   "voice": "N:question",
+   "text": "Qui fabrique des miroirs aussi bons ? Une seule entreprise. Et pas ASML.",
+   "start": 448.69,
+   "end": 453.557,
+   "en_start": 448.646,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    448.69,
+    451.13,
+    452.43
+   ],
+   "aligned": true,
+   "gain_db": 0.7
+  },
+  {
+   "id": "L07.01.01",
+   "voice": "N:calm",
+   "text": "Voici Zeiss, en Allemagne. Le seul fournisseur des miroirs des machines E-U-V d'ASML. Un seul miroir prend des mois. Vous imaginez ASML au téléphone.",
+   "start": 456.13,
+   "end": 466.188,
+   "en_start": 456.083,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    456.13,
+    457.97,
+    462.243,
+    464.08
+   ],
+   "aligned": true,
+   "gain_db": 1.1
+  },
+  {
+   "id": "L07.01.02",
+   "voice": "N:male_line",
+   "text": "« C'est fini ? »",
+   "start": 466.485,
+   "end": 467.01,
+   "en_start": 466.485,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    466.485
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L07.01.03",
+   "voice": "N:male_line",
+   "text": "« Non. »",
+   "start": 467.462,
+   "end": 467.686,
+   "en_start": 467.462,
+   "rate": 1,
+   "wer": 0.333,
+   "take": "s1235",
+   "sentences": [
+    467.462
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L07.01.04",
+   "voice": "N:calm",
+   "text": "Trois mois plus tard.",
+   "start": 468.581,
+   "end": 469.393,
+   "en_start": 468.581,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    468.581
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L07.01.05",
+   "voice": "N:male_line",
+   "text": "« C'est fini ? »",
+   "start": 469.915,
+   "end": 470.384,
+   "en_start": 469.915,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    469.915
+   ],
+   "aligned": true,
+   "gain_db": 0.3
+  },
+  {
+   "id": "L07.01.06",
+   "voice": "N:male_line",
+   "text": "« Vous avez soufflé dessus. »",
+   "start": 471.192,
+   "end": 472.096,
+   "en_start": 471.192,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    471.192
+   ],
+   "aligned": true,
+   "gain_db": -1.2
+  },
+  {
+   "id": "L07.02.01",
+   "voice": "N:explain",
+   "text": "Lisse à quel point ? Prenez un de ces miroirs, étirez-le à la taille de l'Allemagne. La plus haute montagne, dit Zeiss, ferait un dixième de millimètre.",
+   "start": 474.63,
+   "end": 482.892,
+   "en_start": 474.593,
+   "rate": 1,
+   "wer": 0.008,
+   "take": "s1235",
+   "sentences": [
+    474.63,
+    476.04,
+    479.42
+   ],
+   "aligned": true,
+   "gain_db": -1.3
+  },
+  {
+   "id": "L07.02.02",
+   "voice": "N:irony",
+   "text": "Parfait pour le ski. Si vous êtes une fourmi.",
+   "start": 483.14,
+   "end": 485.486,
+   "en_start": 483.139,
+   "rate": 1,
+   "wer": 0.086,
+   "take": "s1235",
+   "sentences": [
+    483.14,
+    484.48
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L07.02.03",
+   "voice": "N:explain",
+   "text": "Et comment vérifier ça ? Une règle ne suffit pas. Pour ses miroirs les plus récents et les plus grands, Zeiss a dû construire aussi les machines de mesure. L'équipement pèse environ cent cinquante tonnes.",
+   "start": 486.07,
+   "end": 497.105,
+   "en_start": 486.021,
+   "rate": 1,
+   "wer": 0.019,
+   "take": "s1235",
+   "sentences": [
+    486.07,
+    488.2,
+    489.747,
+    494.878
+   ],
+   "aligned": true,
+   "gain_db": -0.1
+  },
+  {
+   "id": "L07.02.04",
+   "voice": "N:reveal",
+   "text": "Voilà le piège. Il ne faut pas seulement la brique. Il faut la machine qui vérifie la brique.",
+   "start": 497.28,
+   "end": 502.374,
+   "en_start": 497.265,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    497.28,
+    499.13,
+    500.68
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L07.03.01",
+   "voice": "N:calm",
+   "text": "ASML le sait bien. En deux mille seize, elle accepte de payer un milliard d'euros pour un petit quart de l'activité puces de Zeiss. Logique, quand votre meilleur ami est aussi votre seul plombier.",
+   "start": 503.891,
+   "end": 514.636,
+   "en_start": 503.891,
+   "rate": 1.003,
+   "wer": 0.02,
+   "take": "s1235",
+   "sentences": [
+    503.891,
+    505.726,
+    511.449
+   ],
+   "aligned": true,
+   "gain_db": 1.8
+  },
+  {
+   "id": "L07.03.02",
+   "voice": "N:tension",
+   "text": "Et sans Zeiss ? ASML écrit la réponse dans son propre rapport.",
+   "start": 514.81,
+   "end": 519.002,
+   "en_start": 514.764,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    514.81,
+    516.283
+   ],
+   "aligned": true,
+   "gain_db": 1.8
+  },
+  {
+   "id": "L07.03.03",
+   "voice": "N:male_line",
+   "text": "« Nous ne pourrions, de fait, plus exercer notre activité. »",
+   "start": 519.162,
+   "end": 521.863,
+   "en_start": 519.162,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    519.162
+   ],
+   "aligned": true,
+   "gain_db": -0.7
+  },
+  {
+   "id": "L07.03.04",
+   "voice": "N:reveal",
+   "text": "Donc même ASML ne peut pas copier ASML. Pas toute seule.",
+   "start": 522.92,
+   "end": 526.99,
+   "en_start": 522.902,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    522.92,
+    526.37
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L07.04.01",
+   "voice": "N:calm",
+   "text": "Et voler les plans ne suffirait pas. Regardez juin mille neuf cent quarante-cinq. Les Américains vont céder la ville de Zeiss aux Soviétiques. Ils emportent des documents importants.",
+   "start": 529.19,
+   "end": 539.791,
+   "en_start": 529.153,
+   "rate": 1,
+   "wer": 0.016,
+   "take": "s1235",
+   "sentences": [
+    529.19,
+    532.06,
+    534.32,
+    537.891
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L07.04.02",
+   "voice": "N:reveal",
+   "text": "Et ils emmènent les gens. Des dizaines d'employés clés, déplacés à l'ouest.",
+   "start": 539.99,
+   "end": 543.944,
+   "en_start": 539.951,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    539.99,
+    541.326
+   ],
+   "aligned": true,
+   "gain_db": 0.8
+  },
+  {
+   "id": "L07.04.03",
+   "voice": "N:calm",
+   "text": "Comme si quelqu'un avait vu les plans et pensé : très joli. Qui sait lire ça ?",
+   "start": 544.15,
+   "end": 548.181,
+   "en_start": 544.104,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    544.15,
+    546.35,
+    547.45
+   ],
+   "aligned": true,
+   "gain_db": 1.5
+  },
+  {
+   "id": "L07.04.04",
+   "voice": "N:tension",
+   "text": "D'où le troisième trou. Celui qu'on ne peut ni peser, ni mesurer, ni acheter. Il commence par une photo très floue.",
+   "start": 549.2,
+   "end": 556.252,
+   "en_start": 549.158,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    549.2,
+    551.3,
+    554.66
+   ],
+   "aligned": true,
+   "gain_db": -2.2
+  },
+  {
+   "id": "L08.01.01",
+   "voice": "N:calm",
+   "text": "Alors, où commencent les années ? Au Japon, en mille neuf cent quatre-vingt-cinq. Un chercheur vient d'imprimer une image avec ce genre de lumière, renvoyée par des miroirs.",
+   "start": 558.62,
+   "end": 567.528,
+   "en_start": 558.584,
+   "rate": 1,
+   "wer": 0.018,
+   "take": "s1235",
+   "sentences": [
+    558.62,
+    560.65,
+    563.183
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L08.01.02",
+   "voice": "N:reveal",
+   "text": "Hiroo Kinoshita.",
+   "start": 568.393,
+   "end": 569.447,
+   "en_start": 568.393,
+   "rate": 1,
+   "wer": 0.071,
+   "take": "s1235",
+   "sentences": [
+    568.393
+   ],
+   "aligned": true,
+   "gain_db": -0.5
+  },
+  {
+   "id": "L08.01.03",
+   "voice": "N:irony",
+   "text": "Il la montre à ses collègues. Ils sont, je cite, « peu disposés à y croire ».",
+   "start": 570.58,
+   "end": 574.643,
+   "en_start": 570.556,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    570.58,
+    572.158
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L08.01.04",
+   "voice": "N:calm",
+   "text": "C'est l'une des premières briques de toute l'histoire. Et elle est japonaise.",
+   "start": 574.84,
+   "end": 578.684,
+   "en_start": 574.803,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    574.84,
+    577.69
+   ],
+   "aligned": true,
+   "gain_db": 1.8
+  },
+  {
+   "id": "L08.02.01",
+   "voice": "N:calm",
+   "text": "Trois ans plus tard, un Américain essaie. Andrew Hawryluk. Son public, raconte-t-il, allait l'embrocher.",
+   "start": 581.3,
+   "end": 587.637,
+   "en_start": 581.259,
+   "rate": 1,
+   "wer": 0.19,
+   "take": "s1235",
+   "sentences": [
+    581.3,
+    583.694,
+    585.009
+   ],
+   "aligned": true,
+   "gain_db": 1.4
+  },
+  {
+   "id": "L08.02.02",
+   "voice": "N:male_line",
+   "text": "« Je suis rentré la queue entre les jambes, jurant de ne plus jamais parler de lithographie E-U-V. »",
+   "start": 587.797,
+   "end": 592.405,
+   "en_start": 587.797,
+   "rate": 1,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    587.797
+   ],
+   "aligned": true,
+   "gain_db": 0.2
+  },
+  {
+   "id": "L08.02.03",
+   "voice": "N:irony",
+   "text": "Il a tenu une semaine.",
+   "start": 593.413,
+   "end": 594.684,
+   "en_start": 593.413,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    593.413
+   ],
+   "aligned": true,
+   "gain_db": 1.7
+  },
+  {
+   "id": "L08.02.04",
+   "voice": "N:reveal",
+   "text": "Puis le téléphone a sonné. Un patron de la recherche était au courant, et il a aidé à faire payer l'État américain.",
+   "start": 595.64,
+   "end": 601.443,
+   "en_start": 595.621,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    595.64,
+    597.45
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L08.02.05",
+   "voice": "N:tension",
+   "text": "Voilà une idée, et de l'argent. Il manque quelqu'un d'assez têtu pour la construire.",
+   "start": 601.91,
+   "end": 607.524,
+   "en_start": 601.885,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    601.91,
+    605.11
+   ],
+   "aligned": true,
+   "gain_db": -1.4
+  },
+  {
+   "id": "L09.01.01",
+   "voice": "N:calm",
+   "text": "Et pendant ce temps, où est ASML ? Dans une cabane. En mille neuf cent quatre-vingt-quatre, elle démarre à côté d'un bureau de Philips, et le toit fuit.",
+   "start": 609.55,
+   "end": 617.431,
+   "en_start": 609.55,
+   "rate": 1.112,
+   "wer": 0.022,
+   "take": "s1235",
+   "sentences": [
+    609.55,
+    612.097,
+    613.051
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L09.01.02",
+   "voice": "N:irony",
+   "text": "L'entreprise frôle la faillite. Plusieurs fois. Dans le métier, les géants s'appellent Nikon et Canon. ASML, c'est celle avec les seaux.",
+   "start": 617.61,
+   "end": 626.428,
+   "en_start": 617.586,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    617.61,
+    619.71,
+    620.566,
+    623.765
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L09.02.01",
+   "voice": "N:tension",
+   "text": "En mille neuf cent quatre-vingt-huit, un de ses propriétaires s'en va. Il n'y a presque plus d'argent. ASML va voir Philips.",
+   "start": 626.86,
+   "end": 633.269,
+   "en_start": 626.822,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    626.86,
+    629.969,
+    631.39
+   ],
+   "aligned": true,
+   "gain_db": -0.1
+  },
+  {
+   "id": "L09.02.02",
+   "voice": "N:male_line",
+   "text": "« Une dernière fois ? »",
+   "start": 633.522,
+   "end": 634.265,
+   "en_start": 633.522,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    633.522
+   ],
+   "aligned": true,
+   "gain_db": 0.9
+  },
+  {
+   "id": "L09.02.03",
+   "voice": "N:male_line",
+   "text": "« Comme la dernière fois. »",
+   "start": 635.0,
+   "end": 635.788,
+   "en_start": 635.0,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    635.0
+   ],
+   "aligned": true,
+   "gain_db": 1.4
+  },
+  {
+   "id": "L09.02.04",
+   "voice": "N:calm",
+   "text": "Un membre du conseil convainc les autres. Philips paie. Et cet argent mène à la machine qui rend enfin ASML rentable.",
+   "start": 637.03,
+   "end": 644.937,
+   "en_start": 636.998,
+   "rate": 1,
+   "wer": 0.043,
+   "take": "s1235",
+   "sentences": [
+    637.03,
+    639.46,
+    640.658
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L09.02.05",
+   "voice": "N:reveal",
+   "text": "C'est passé à ça. L'entreprise que la Chine essaie de copier a failli mourir en salle de réunion.",
+   "start": 645.13,
+   "end": 650.717,
+   "en_start": 645.097,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    645.13,
+    646.82
+   ],
+   "aligned": true,
+   "gain_db": 1.5
+  },
+  {
+   "id": "L09.03.01",
+   "voice": "N:calm",
+   "text": "Mais une idée, ça coûte, et l'argent va s'arrêter. En mille neuf cent quatre-vingt-seize, le Congrès américain vote la fin du financement. Intel veut ces puces. Alors, avec quelques autres, il met environ deux cent cinquante millions de dollars, et ouvre une sorte de club privé.",
+   "start": 651.667,
+   "end": 666.462,
+   "en_start": 651.667,
+   "rate": 1.003,
+   "wer": 0.055,
+   "take": "s1235",
+   "sentences": [
+    651.667,
+    654.428,
+    659.36,
+    660.837
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L09.03.02",
+   "voice": "N:tension",
+   "text": "Deux géants se garent devant. Canon est bloqué par le gouvernement américain. Japonais, donc un rival pour Washington. Nikon reste dehors aussi. Refusé, ou pas intéressé ? Les récits divergent. Puis quelqu'un de bien plus petit se présente à la porte.",
+   "start": 666.622,
+   "end": 680.408,
+   "en_start": 666.575,
+   "rate": 1,
+   "wer": 0.005,
+   "take": "s1235",
+   "sentences": [
+    666.622,
+    668.38,
+    670.724,
+    673.24,
+    674.779,
+    676.635,
+    678.12
+   ],
+   "aligned": true,
+   "gain_db": -1.1
+  },
+  {
+   "id": "L09.04.01",
+   "voice": "N:male_line",
+   "text": "« Votre nom ? »",
+   "start": 681.366,
+   "end": 681.882,
+   "en_start": 681.366,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    681.366
+   ],
+   "aligned": true,
+   "gain_db": 2.3
+  },
+  {
+   "id": "L09.04.02",
+   "voice": "N:male_line",
+   "text": "« ASML. »",
+   "start": 682.072,
+   "end": 682.721,
+   "en_start": 682.072,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    682.072
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L09.04.03",
+   "voice": "N:male_line",
+   "text": "« Connais pas. »",
+   "start": 683.505,
+   "end": 683.957,
+   "en_start": 683.505,
+   "rate": 1,
+   "wer": 0.6,
+   "take": "s1235",
+   "sentences": [
+    683.505
+   ],
+   "aligned": true,
+   "gain_db": 0.3
+  },
+  {
+   "id": "L09.04.04",
+   "voice": "N:male_line",
+   "text": "« Parfait. »",
+   "start": 684.996,
+   "end": 685.408,
+   "en_start": 684.996,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    684.996
+   ],
+   "aligned": true,
+   "gain_db": 3.5
+  },
+  {
+   "id": "L09.04.05",
+   "voice": "N:calm",
+   "text": "Les Pays-Bas ont l'air d'un terrain neutre. Alors, en mille neuf cent quatre-vingt-dix-neuf, ASML entre.",
+   "start": 686.333,
+   "end": 691.645,
+   "en_start": 686.333,
+   "rate": 1.12,
+   "wer": 0.036,
+   "take": "s1235",
+   "sentences": [
+    686.333,
+    688.285
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L09.04.06",
+   "voice": "N:reveal",
+   "text": "Les géants restent dehors. Le petit entre.",
+   "start": 691.805,
+   "end": 694.494,
+   "en_start": 691.697,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    691.805,
+    693.64
+   ],
+   "aligned": true,
+   "gain_db": 0.7
+  },
+  {
+   "id": "L09.04.07",
+   "voice": "N:tension",
+   "text": "Il se croit arrivé. On vient de lui tendre l'addition.",
+   "start": 695.61,
+   "end": 698.859,
+   "en_start": 695.584,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    695.61,
+    697.44
+   ],
+   "aligned": true,
+   "gain_db": -0.3
+  },
+  {
+   "id": "L10.01.01",
+   "voice": "N:calm",
+   "text": "ASML nourrit le projet. Un an. Cinq ans. Dix. Chaque année, le gâteau a une bougie de plus, et un invité de moins.",
+   "start": 700.29,
+   "end": 708.63,
+   "en_start": 700.263,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    700.29,
+    702.608,
+    703.23,
+    704.126,
+    704.881
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L10.01.02",
+   "voice": "N:irony",
+   "text": "À la fin, c'est surtout du gâteau.",
+   "start": 708.79,
+   "end": 710.789,
+   "en_start": 708.79,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    708.79
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L10.01.03",
+   "voice": "N:calm",
+   "text": "Et n'oubliez pas : ASML n'avait aucune machine finie à copier. Bob, lui, sait que c'est possible. Eux, non.",
+   "start": 711.106,
+   "end": 717.71,
+   "en_start": 711.106,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    711.106,
+    711.974,
+    714.999,
+    717.027
+   ],
+   "aligned": true,
+   "gain_db": 1.5
+  },
+  {
+   "id": "L10.02.01",
+   "voice": "N:reveal",
+   "text": "Veille de Noël deux mille dix. Dans l'usine d'un client, une des machines produit sa première lumière. Ça y est. Ils ont réussi !",
+   "start": 719.2,
+   "end": 726.42,
+   "en_start": 719.193,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    719.2,
+    721.0,
+    724.78,
+    725.72
+   ],
+   "aligned": true,
+   "gain_db": 0.4
+  },
+  {
+   "id": "L10.02.02",
+   "voice": "N:irony",
+   "text": "Plus que neuf ans, et ce sera dans un téléphone.",
+   "start": 727.354,
+   "end": 729.879,
+   "en_start": 727.354,
+   "rate": 1,
+   "wer": 0.108,
+   "take": "s1235",
+   "sentences": [
+    727.354
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L10.03.01",
+   "voice": "N:calm",
+   "text": "En deux mille douze, les trois plus gros clients montent dans la barque. Intel, TSMC et Samsung achètent vingt-trois pour cent de l'entreprise, et acceptent d'aider à payer la recherche.",
+   "start": 731.986,
+   "end": 742.388,
+   "en_start": 731.985,
+   "rate": 1.022,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    731.986,
+    735.416
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L10.03.02",
+   "voice": "N:irony",
+   "text": "Imaginez : vouloir une voiture au point d'acheter un bout de l'usine.",
+   "start": 742.548,
+   "end": 746.15,
+   "en_start": 742.548,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    742.548,
+    743.385
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L10.04.01",
+   "voice": "N:calm",
+   "text": "Puis en deux mille dix-neuf, un téléphone sort avec une puce fabriquée comme ça. L'homme qui a lancé le projet en brandit un, sur scène. Il a treize ans de retard.",
+   "start": 747.66,
+   "end": 756.773,
+   "en_start": 747.619,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    747.66,
+    752.516,
+    755.6
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L10.04.02",
+   "voice": "N:male_line",
+   "text": "« Mais certains d'entre vous pensaient que ça n'existerait jamais. »",
+   "start": 757.231,
+   "end": 759.591,
+   "en_start": 757.231,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    757.231
+   ],
+   "aligned": true,
+   "gain_db": 0.4
+  },
+  {
+   "id": "L10.04.03",
+   "voice": "N:reveal",
+   "text": "L'addition, avant même que ça commence à rapporter ? Six milliards et demi de dollars, sur dix-sept ans.",
+   "start": 760.41,
+   "end": 765.448,
+   "en_start": 760.391,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    760.41,
+    763.34
+   ],
+   "aligned": true,
+   "gain_db": 1.8
+  },
+  {
+   "id": "L10.04.04",
+   "voice": "N:calm",
+   "text": "Aujourd'hui, le patron d'ASML est Christophe Fouquet. On s'attend à ce qu'il se vante.",
+   "start": 767.426,
+   "end": 772.49,
+   "en_start": 767.426,
+   "rate": 1.027,
+   "wer": 0.014,
+   "take": "s1235",
+   "sentences": [
+    767.426,
+    770.953
+   ],
+   "aligned": true,
+   "gain_db": 3.8
+  },
+  {
+   "id": "L10.04.05",
+   "voice": "N:male_line",
+   "text": "« On a réussi de justesse. Je crois qu'on l'oublie parfois. »",
+   "start": 772.69,
+   "end": 775.312,
+   "en_start": 772.646,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    772.69,
+    774.13
+   ],
+   "aligned": true,
+   "gain_db": -0.1
+  },
+  {
+   "id": "L10.04.06",
+   "voice": "N:question",
+   "text": "Alors, où ont-ils tout noté ? Où est le secret ?",
+   "start": 776.55,
+   "end": 779.518,
+   "en_start": 776.518,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    776.55,
+    778.8
+   ],
+   "aligned": true,
+   "gain_db": -0.8
+  },
+  {
+   "id": "L11.01.01",
+   "voice": "N:question",
+   "text": "Mais attendez. Bob travaillait chez ASML. Il ne connaît pas le secret ?",
+   "start": 781.77,
+   "end": 785.86,
+   "en_start": 781.727,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    781.77,
+    782.85,
+    784.85
+   ],
+   "aligned": true,
+   "gain_db": 0.2
+  },
+  {
+   "id": "L11.01.02",
+   "voice": "N:calm",
+   "text": "Il connaît son coin de la machine, et il le connaît très bien. Mais cent mille pièces, ça ne tient pas dans une seule tête.",
+   "start": 786.57,
+   "end": 792.703,
+   "en_start": 786.557,
+   "rate": 1,
+   "wer": 0.011,
+   "take": "s1235",
+   "sentences": [
+    786.57,
+    789.674
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L11.01.03",
+   "voice": "N:tension",
+   "text": "Alors offrons-lui son rêve. Une nuit, ASML laisse la porte ouverte. Bob cherche le coffre. Le plan. La formule.",
+   "start": 792.9,
+   "end": 800.555,
+   "en_start": 792.863,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    792.9,
+    794.67,
+    797.45,
+    798.93,
+    799.87
+   ],
+   "aligned": true,
+   "gain_db": -1.2
+  },
+  {
+   "id": "L11.01.04",
+   "voice": "N:reveal",
+   "text": "Il trouve un dîner.",
+   "start": 801.452,
+   "end": 802.414,
+   "en_start": 801.452,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    801.452
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L11.01.05",
+   "voice": "N:calm",
+   "text": "ASML compte cinq mille cent fournisseurs. L'un apporte les miroirs. Un autre, un laser qui, à lui seul, a quatre cent cinquante-sept mille pièces.",
+   "start": 803.66,
+   "end": 813.315,
+   "en_start": 803.64,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    803.66,
+    807.27,
+    809.11
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L11.01.06",
+   "voice": "N:irony",
+   "text": "Un autre apporte une vis. Mais quelle vis.",
+   "start": 813.88,
+   "end": 816.754,
+   "en_start": 813.86,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    813.88,
+    815.88
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L11.02.01",
+   "voice": "N:explain",
+   "text": "Et ils accordent leurs pièces depuis des décennies. Changez-en une, et le voisin change la sienne.",
+   "start": 818.83,
+   "end": 824.231,
+   "en_start": 818.784,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    818.83,
+    821.91
+   ],
+   "aligned": true,
+   "gain_db": -0.6
+  },
+  {
+   "id": "L11.02.02",
+   "voice": "N:reveal",
+   "text": "Il n'y a jamais eu un secret. C'est une liste d'invités.",
+   "start": 824.48,
+   "end": 827.61,
+   "en_start": 824.47,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    824.48,
+    826.48
+   ],
+   "aligned": true,
+   "gain_db": 1.7
+  },
+  {
+   "id": "L11.02.03",
+   "voice": "N:tension",
+   "text": "Et Bob ne peut pas juste inviter. Certaines des meilleures pièces sont interdites d'export. Et avant d'imprimer, on couvre la puce d'un liquide sensible à la lumière. Pour le haut de gamme, la Chine en achète environ quatre-vingt-dix pour cent au Japon.",
+   "start": 828.3,
+   "end": 841.621,
+   "en_start": 828.27,
+   "rate": 1,
+   "wer": 0.005,
+   "take": "s1235",
+   "sentences": [
+    828.3,
+    830.72,
+    833.38,
+    837.92
+   ],
+   "aligned": true,
+   "gain_db": -0.5
+  },
+  {
+   "id": "L11.02.04",
+   "voice": "N:irony",
+   "text": "Dur de faire la fête quand la moitié des invités doit avoir un permis.",
+   "start": 841.916,
+   "end": 845.181,
+   "en_start": 841.916,
+   "rate": 1,
+   "wer": 0.018,
+   "take": "s1235",
+   "sentences": [
+    841.916
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L11.03.01",
+   "voice": "N:calm",
+   "text": "Et une partie n'est écrite nulle part. Demandez sa recette à votre grand-mère. Combien de farine ? Assez. Combien de temps au four ? Jusqu'à ce que ce soit cuit.",
+   "start": 846.891,
+   "end": 855.543,
+   "en_start": 846.891,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    846.891,
+    849.249,
+    851.354,
+    852.342,
+    853.06,
+    854.476
+   ],
+   "aligned": true,
+   "gain_db": 0.9
+  },
+  {
+   "id": "L11.03.02",
+   "voice": "N:calm",
+   "text": "Elle vous le dirait si elle pouvait. Elle a juste brûlé beaucoup de gâteaux avant vous.",
+   "start": 855.703,
+   "end": 859.719,
+   "en_start": 855.703,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    855.703,
+    857.51
+   ],
+   "aligned": true,
+   "gain_db": 0.4
+  },
+  {
+   "id": "L11.03.03",
+   "voice": "N:calm",
+   "text": "Un expert coréen le dit plus sérieusement. Faire marcher tout ça ensemble, ça demande :",
+   "start": 860.61,
+   "end": 864.978,
+   "en_start": 860.595,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    860.61,
+    862.858
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L11.03.04",
+   "voice": "N:male_line",
+   "text": "« des décennies de savoir-faire accumulé. »",
+   "start": 865.138,
+   "end": 867.128,
+   "en_start": 865.138,
+   "rate": 1,
+   "wer": 0.03,
+   "take": "s1235",
+   "sentences": [
+    865.138
+   ],
+   "aligned": true,
+   "gain_db": 0.2
+  },
+  {
+   "id": "L11.03.05",
+   "voice": "N:question",
+   "text": "Alors c'est fini ? La Chine ne peut rien copier ? Attention. Bob a quelque chose sous un drap.",
+   "start": 868.05,
+   "end": 874.962,
+   "en_start": 868.049,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    868.05,
+    869.77,
+    872.19,
+    873.27
+   ],
+   "aligned": true,
+   "gain_db": 0.2
+  },
+  {
+   "id": "L12.01.01",
+   "voice": "N:reveal",
+   "text": "C'est la machine d'avant. Celle qui dessine au marqueur.",
+   "start": 876.33,
+   "end": 879.79,
+   "en_start": 876.325,
+   "rate": 1,
+   "wer": 0.087,
+   "take": "s1235",
+   "sentences": [
+    876.33,
+    878.25
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L12.01.02",
+   "voice": "F:sample",
+   "text": "En juillet deux mille vingt-six, The Information rapporte qu'une entreprise de Shanghai a commencé à en fabriquer. Environ cinq cette année. Environ vingt l'an prochain.",
+   "start": 880.514,
+   "end": 888.67,
+   "en_start": 880.514,
+   "rate": 1.041,
+   "wer": 0.05,
+   "take": "s1235",
+   "sentences": [
+    880.514,
+    886.022,
+    887.413
+   ],
+   "aligned": true,
+   "gain_db": 1.6
+  },
+  {
+   "id": "L12.01.03",
+   "voice": "N:calm",
+   "text": "Ce n'est pas le stylo fin. Mais la plupart des puces de votre voiture ou de votre machine à laver n'en ont jamais eu besoin.",
+   "start": 888.86,
+   "end": 895.219,
+   "en_start": 888.819,
+   "rate": 1,
+   "wer": 0.031,
+   "take": "s1235",
+   "sentences": [
+    888.86,
+    890.52
+   ],
+   "aligned": true,
+   "gain_db": 1.4
+  },
+  {
+   "id": "L12.02.01",
+   "voice": "N:explain",
+   "text": "Alors, peut-on dessiner des rues fines avec un gros marqueur ? Oui, en fait. On dessine une rue sur deux. Puis on décale un tout petit peu la feuille, et on dessine celles du milieu.",
+   "start": 897.46,
+   "end": 907.412,
+   "en_start": 897.419,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    897.46,
+    900.753,
+    902.07,
+    904.23
+   ],
+   "aligned": true,
+   "gain_db": -0.8
+  },
+  {
+   "id": "L12.02.02",
+   "voice": "N:explain",
+   "text": "Ça s'appelle le multipatterning : plusieurs passages pour un seul dessin. Le plus grand fabricant de puces chinois le fait déjà, sur d'anciennes machines d'ASML, et obtient des puces bien plus fines que prévu pour un marqueur.",
+   "start": 908.09,
+   "end": 919.453,
+   "en_start": 908.048,
+   "rate": 1,
+   "wer": 0.011,
+   "take": "s1235",
+   "sentences": [
+    908.09,
+    910.056,
+    912.35
+   ],
+   "aligned": true,
+   "gain_db": 0.7
+  },
+  {
+   "id": "L12.02.03",
+   "voice": "N:irony",
+   "text": "Mais chaque passage prend du temps, coûte de l'argent, et vous donne une occasion de plus d'éternuer.",
+   "start": 919.849,
+   "end": 925.186,
+   "en_start": 919.849,
+   "rate": 1,
+   "wer": 0.012,
+   "take": "s1235",
+   "sentences": [
+    919.849
+   ],
+   "aligned": true,
+   "gain_db": 2.0
+  },
+  {
+   "id": "L12.02.04",
+   "voice": "N:explain",
+   "text": "Donc, au marqueur, on peut aller étonnamment loin. Au stylo fin, on peut le faire toute la journée, à un prix raisonnable.",
+   "start": 925.53,
+   "end": 931.711,
+   "en_start": 925.489,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    925.53,
+    928.59
+   ],
+   "aligned": true,
+   "gain_db": -1.2
+  },
+  {
+   "id": "L12.03.01",
+   "voice": "N:tension",
+   "text": "Le jour où la nouvelle du marqueur de Bob tombe, l'action d'ASML perd environ huit pour cent.",
+   "start": 934.137,
+   "end": 939.292,
+   "en_start": 934.137,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    934.137
+   ],
+   "aligned": true,
+   "gain_db": -1.7
+  },
+  {
+   "id": "L12.03.02",
+   "voice": "N:calm",
+   "text": "Puis ASML se relève, époussette son costume, et ouvre le garage. Elle prévoit d'en livrer environ cent trente de ce type en deux mille vingt-six.",
+   "start": 939.522,
+   "end": 947.768,
+   "en_start": 939.522,
+   "rate": 1.035,
+   "wer": 0.051,
+   "take": "s1235",
+   "sentences": [
+    939.522,
+    944.339
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L12.03.03",
+   "voice": "N:irony",
+   "text": "Et si vous regardez sous celles de Bob, certaines pièces clés viendraient encore du Japon.",
+   "start": 947.928,
+   "end": 952.084,
+   "en_start": 947.923,
+   "rate": 1,
+   "wer": 0.014,
+   "take": "s1235",
+   "sentences": [
+    947.928
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L12.03.04",
+   "voice": "N:reveal",
+   "text": "Cinq machines, ce n'est pas cent trente. Mais cinq, ce n'est pas zéro.",
+   "start": 952.81,
+   "end": 957.32,
+   "en_start": 952.783,
+   "rate": 1,
+   "wer": 0.05,
+   "take": "s1235",
+   "sentences": [
+    952.81,
+    955.87
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L12.03.05",
+   "voice": "N:question",
+   "text": "Alors, s'il sait copier le marqueur, quand aura-t-il le stylo ?",
+   "start": 957.964,
+   "end": 961.665,
+   "en_start": 957.964,
+   "rate": 1,
+   "wer": 0.104,
+   "take": "s1235",
+   "sentences": [
+    957.964
+   ],
+   "aligned": true,
+   "gain_db": 0.7
+  },
+  {
+   "id": "L13.01.01",
+   "voice": "N:tension",
+   "text": "Peut-être qu'il en a déjà un. En juin deux mille vingt-six, des responsables américains disent qu'une machine d'ASML tourne peut-être en Chine.",
+   "start": 963.73,
+   "end": 971.156,
+   "en_start": 963.694,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    963.73,
+    965.72
+   ],
+   "aligned": true,
+   "gain_db": -0.7
+  },
+  {
+   "id": "L13.01.02",
+   "voice": "N:calm",
+   "text": "Sans preuve publique. ASML dit n'en avoir jamais livré là-bas.",
+   "start": 971.45,
+   "end": 975.698,
+   "en_start": 971.411,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    971.45,
+    973.44
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L13.01.03",
+   "voice": "N:irony",
+   "text": "Ce serait quand même fort de perdre ça. C'est un bus scolaire.",
+   "start": 976.02,
+   "end": 979.167,
+   "en_start": 976.02,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    976.02,
+    978.03
+   ],
+   "aligned": true,
+   "gain_db": 6.5
+  },
+  {
+   "id": "L13.02.01",
+   "voice": "N:male_line",
+   "text": "« Des décennies ? Pff. Personne ne part de zéro. »",
+   "start": 980.45,
+   "end": 982.877,
+   "en_start": 980.424,
+   "rate": 1,
+   "wer": 0.094,
+   "take": "s1235",
+   "sentences": [
+    980.45,
+    981.33
+   ],
+   "aligned": false,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L13.02.02",
+   "voice": "N:calm",
+   "text": "Pas faux. Bob n'invente pas. Il a vu le gâteau fini.",
+   "start": 984.04,
+   "end": 987.565,
+   "en_start": 984.017,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    984.04,
+    985.16,
+    986.53
+   ],
+   "aligned": true,
+   "gain_db": 0.8
+  },
+  {
+   "id": "L13.02.03",
+   "voice": "N:calm",
+   "text": "Un ancien ingénieur d'ASML, devenu analyste, dit la même chose.",
+   "start": 988.467,
+   "end": 992.901,
+   "en_start": 988.467,
+   "rate": 1.12,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    988.467
+   ],
+   "aligned": true,
+   "gain_db": 4.3,
+   "over_s": 0.18
+  },
+  {
+   "id": "L13.02.04",
+   "voice": "N:male_line",
+   "text": "« Aucun doute, c'est techniquement faisable, c'est juste une question de calendrier. »",
+   "start": 993.061,
+   "end": 996.743,
+   "en_start": 992.77,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    993.061
+   ],
+   "aligned": true,
+   "gain_db": 0.4
+  },
+  {
+   "id": "L13.03.01",
+   "voice": "N:calm",
+   "text": "Alors, quel calendrier ? Pékin veut des puces qui marchent d'ici deux mille vingt-huit, selon Reuters. Des proches du projet disent que deux mille trente est plus réaliste.",
+   "start": 997.91,
+   "end": 1006.645,
+   "en_start": 997.875,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    997.91,
+    999.62,
+    1003.58
+   ],
+   "aligned": true,
+   "gain_db": 1.1
+  },
+  {
+   "id": "L13.03.02",
+   "voice": "N:calm",
+   "text": "Le patron d'ASML, lui, voit dix à quinze ans de retard.",
+   "start": 1007.319,
+   "end": 1011.431,
+   "en_start": 1007.319,
+   "rate": 1.001,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1007.319
+   ],
+   "aligned": true,
+   "gain_db": 1.7
+  },
+  {
+   "id": "L13.03.03",
+   "voice": "N:irony",
+   "text": "Bien sûr, il vend aussi la machine. Demandez à un boulanger si vous devriez faire votre pain.",
+   "start": 1011.62,
+   "end": 1016.846,
+   "en_start": 1011.587,
+   "rate": 1,
+   "wer": 0.041,
+   "take": "s1235",
+   "sentences": [
+    1011.62,
+    1014.25
+   ],
+   "aligned": true,
+   "gain_db": 2.3
+  },
+  {
+   "id": "L13.03.04",
+   "voice": "N:tension",
+   "text": "Donc personne ne connaît la date. Mais une chose pourrait faire courir Bob plus vite. Et elle n'est pas en Chine.",
+   "start": 1017.06,
+   "end": 1022.338,
+   "en_start": 1017.035,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1017.06,
+    1019.03,
+    1021.5
+   ],
+   "aligned": true,
+   "gain_db": -1.9
+  },
+  {
+   "id": "L14.01.01",
+   "voice": "N:tension",
+   "text": "En décembre deux mille vingt-six, le Congrès américain vote un cadenas de plus. Il vise aussi les machines plus anciennes, et leur réparation.",
+   "start": 1024.59,
+   "end": 1031.7,
+   "en_start": 1024.555,
+   "rate": 1,
+   "wer": 0.049,
+   "take": "s1235",
+   "sentences": [
+    1024.59,
+    1028.75
+   ],
+   "aligned": true,
+   "gain_db": -0.5
+  },
+  {
+   "id": "L14.01.02",
+   "voice": "N:calm",
+   "text": "À Noël, le président n'avait toujours pas dit s'il signerait.",
+   "start": 1032.494,
+   "end": 1035.593,
+   "en_start": 1032.494,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1032.494
+   ],
+   "aligned": true,
+   "gain_db": 1.1
+  },
+  {
+   "id": "L14.01.03",
+   "voice": "N:calm",
+   "text": "Les interdictions freinent bien les choses, selon les sources de Reuters. D'où, en partie, les briques d'occasion. Mais le patron d'ASML prévient : interdisez aussi les vieilles machines, et la Chine aura une raison de payer les siennes. Il a un magasin à protéger. Il a peut-être raison quand même.",
+   "start": 1036.26,
+   "end": 1051.796,
+   "en_start": 1036.26,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1036.26,
+    1040.48,
+    1042.684,
+    1044.706,
+    1049.001,
+    1050.431
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L14.01.04",
+   "voice": "N:reveal",
+   "text": "Fermez le magasin, ils bâtissent le leur.",
+   "start": 1051.956,
+   "end": 1054.349,
+   "en_start": 1051.956,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1051.956
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L15.01.01",
+   "voice": "N:calm",
+   "text": "Retour à la boîte. Pourquoi la Chine ne peut-elle pas encore copier ASML ? Il manque toujours trois briques. Une lumière qui a mis des années à devenir forte. Des miroirs qu'une seule entreprise fabrique. Et toutes les années qu'il a fallu à des milliers de gens pour tout assembler.",
+   "start": 1055.47,
+   "end": 1070.018,
+   "en_start": 1055.456,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1055.47,
+    1056.78,
+    1059.8,
+    1062.11,
+    1064.602,
+    1066.83
+   ],
+   "aligned": true,
+   "gain_db": 0.7
+  },
+  {
+   "id": "L15.01.02",
+   "voice": "N:tension",
+   "text": "Et enlevez un seul ami, juste Zeiss, et même l'original s'écroule.",
+   "start": 1070.877,
+   "end": 1075.186,
+   "en_start": 1070.877,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1070.877
+   ],
+   "aligned": true,
+   "gain_db": -1.8
+  },
+  {
+   "id": "L15.02.01",
+   "voice": "N:reveal",
+   "text": "Il y avait bien une notice, finalement. Ce sont presque trente ans d'erreurs.",
+   "start": 1077.87,
+   "end": 1081.683,
+   "en_start": 1077.846,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1077.87,
+    1080.09
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L15.02.02",
+   "voice": "N:question",
+   "text": "On peut copier une machine. Peut-on copier trente ans ?",
+   "start": 1082.83,
+   "end": 1085.694,
+   "en_start": 1082.796,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1082.83,
+    1084.68
+   ],
+   "aligned": true,
+   "gain_db": -1.4
+  },
+  {
+   "id": "L15.02.03",
+   "voice": "N:hook",
+   "text": "Bob a pris son crayon. Quand imprimera-t-il sa première puce ? Deux mille vingt-huit, deux mille trente ou deux mille quarante ? Une seule date, en commentaire.",
+   "start": 1087.13,
+   "end": 1096.258,
+   "en_start": 1086.954,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    1087.13,
+    1089.04,
+    1091.252,
+    1094.44
+   ],
+   "aligned": true,
+   "gain_db": 1.1
+  }
+ ]
+}

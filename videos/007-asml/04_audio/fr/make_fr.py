@@ -17,7 +17,7 @@ from qwen_fr import REFS, words  # noqa: E402  (texts of the narrator clips, met
 
 TONE = {"accroche": "hook", "calme": "calm", "ironie": "irony", "révélation": "reveal", "tension": "tension", "question": "question"}
 EXPLAIN = set("L02.02.02 L02.02.03 L04.01.01 L04.01.02 L04.03.03 L05.01.02 L06.01.03 L06.02.01 L07.02.01 L07.02.03 L11.02.01 L12.02.01 L12.02.02 L12.02.04".split())
-SAY = [(r"\bASML\b", "A.S.M.L."), (r"\bTSMC\b", "T.S.M.C."), (r"\bE-U-V\b", "E.U.V."), (r"\bIA\b", "I.A."), (r"[«»]", "")]
+SAY = [(r"\bASML\b", "A.S.M.L."), (r"\bTSMC\b", "T.S.M.C."), (r"\bE-U-V\b", "E.U.V."), (r"\bIA\b", "I.A."), (r"[«»]", ""), (r"\bHawryluk\b", "Avriluk"), (r"\bHiroo\b", "Hiro")]
 
 
 def script():

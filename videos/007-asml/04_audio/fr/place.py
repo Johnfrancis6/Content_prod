@@ -57,20 +57,20 @@ def quiet_cut(y, a, b):
     return (i0 + best[0]) / 100, (i0 + best[1]) / 100
 
 
-def cut(y, said, wm):
+def cut(y, said, wm, key, cache):
     """The take cut into its sentences: [(sentence numbers, audio)]."""
     sn = sentences(said)
     if len(sn) < 2:
         return [([0], trim(y))]
-    from final_voice import pcm16k  # noqa: F401
-    import librosa
-    segs, _ = wm.transcribe(librosa.resample(y.astype(np.float32), orig_sr=SR, target_sr=16000), beam_size=5, language="fr", word_timestamps=True)
-    ws = [w for s in segs for w in s.words]
+    if key not in cache:
+        import librosa
+        segs, _ = wm.transcribe(librosa.resample(y.astype(np.float32), orig_sr=SR, target_sr=16000), beam_size=5, language="fr", word_timestamps=True)
+        cache[key] = [(w.word, w.start, w.end) for s in segs for w in s.words]
     h, ht = [], []
-    for w in ws:
-        ls = letters(w.word)
+    for w, wa, wb in cache[key]:
+        ls = letters(w)
         for i, c in enumerate(ls):
-            h.append(c); ht.append(w.start + (w.end - w.start) * (i + .5) / len(ls))
+            h.append(c); ht.append(wa + (wb - wa) * (i + .5) / len(ls))
     t = [c for q in sn for c in letters(q)]
     xs, ys = [0], [0]
     for a, b, n in SequenceMatcher(None, t, h, autojunk=False).get_matching_blocks():
@@ -82,7 +82,7 @@ def cut(y, said, wm):
         k += len(letters(q))
         m = np.interp(k + .5, xs, ys)
         a, b = quiet_cut(y, m - .45, m + .55)
-        if b - a >= .07:
+        if b - a >= .07 and (a + b) / 2 * SR - p > .2 * SR and len(y) - (a + b) / 2 * SR > .2 * SR:
             out.append((names, trim(y[p:int((a + b) / 2 * SR)]))); p = int((a + b) / 2 * SR); names = []
         names = names + [j + 1]
     out.append((names, trim(y[p:])))
@@ -101,6 +101,7 @@ def main(root, out):
     from faster_whisper import WhisperModel
     wm = WhisperModel("small", device="cpu", compute_type="int8")
     root, out = Path(root), Path(out); out.mkdir(parents=True, exist_ok=True)
+    cf = out / "word_cache.json"; cache = json.loads(cf.read_text()) if cf.exists() else {}
     blocks = json.loads((HERE.parent / "blocks.json").read_text())["blocks"]
     words = json.loads((HERE.parent / "words.json").read_text())
     en = {}
@@ -125,7 +126,8 @@ def main(root, out):
         cand = [(wer(x["text"], c[lid]["heard"]), max(c[lid]["s"] / MAXT - slot, 0), s) for s, c in ck.items() if lid in c]
         cand = [q for q in cand if q[2] == pick.get(lid, q[2])]
         w, _, seed = min(cand, key=lambda q: (round(max(q[0], .04) * 25), q[1], q[0]))
-        parts = cut(sf.read(str(root / f"s{seed}/{lid}.wav"))[0], x["text"], wm)
+        parts = cut(sf.read(str(root / f"s{seed}/{lid}.wav"))[0], x["text"], wm, f"s{seed}/{lid}", cache)
+        cf.write_text(json.dumps(cache))
         es, toks = sentences(en[lid]), words[lid]
         tgt = None
         if len(es) == len(sentences(x["text"])) and len(es) > 1:
