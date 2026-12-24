@@ -2322,5 +2322,89 @@
   "drive_id": "1tM2LPdG850ZzAXEW0I0k3036RK44xHLF",
   "added": "2026-12-24",
   "by": "agent (French audio track: Qwen3-TTS clone of the French narrator + mix_v3)"
+ },
+ {
+  "path": "00_PUBLISH/shorts/thumbnails/S1_overtake_thumb.png",
+  "sha256": "39884b02be12c8d820e4ed73c998e2ce582b18367d9614341de3e281a96f39b1",
+  "drive_id": "10bvIWHCKaZrkfUtz0AeoTT8rO8Wpwlps",
+  "added": "2026-12-24",
+  "by": "agent (compose.py: text and logos on Franco's Gemini image)"
+ },
+ {
+  "path": "00_PUBLISH/shorts/thumbnails/S2_price-tags_thumb.png",
+  "sha256": "19a9177f12561d3b817e17449131b86f101edcd93d0d6b9c6655d0dd805d75bc",
+  "drive_id": "1a6HL45nxL31C2NlNq2dsxS8-G-0v797G",
+  "added": "2026-12-24",
+  "by": "agent (compose.py: text and logos on Franco's Gemini image)"
+ },
+ {
+  "path": "00_PUBLISH/shorts/thumbnails/S3_one-dollar_thumb.png",
+  "sha256": "587ab9f162abc0fd07206e1f11f07b78be3f6c7b52890f7e3c2f0d1dd43d498c",
+  "drive_id": "1fSIrTvZoIGrvdyLaOa-wn30U5WPijELY",
+  "added": "2026-12-24",
+  "by": "agent (compose.py: text and logos on Franco's Gemini image)"
+ },
+ {
+  "path": "00_PUBLISH/shorts/thumbnails/S4_ad-war_thumb.png",
+  "sha256": "6e6baa14471047520c23473799317266da48a0bc12a421f63c059119e91e7b24",
+  "drive_id": "1w1QmgUsRxoqgg0j8AVGcvSIQNW4J_fwJ",
+  "added": "2026-12-24",
+  "by": "agent (compose.py: text and logos on Franco's Gemini image)"
+ },
+ {
+  "path": "00_PUBLISH/shorts/thumbnails/S5_scoreboards_thumb.png",
+  "sha256": "3d0c8851524629284d832bc66056c0d575fafdb26d1421660c91bebbe3dbb6f8",
+  "drive_id": "1wZ4yduJhdxHoKCRdkrktyO_sh3KM8nDi",
+  "added": "2026-12-24",
+  "by": "agent (compose.py: text and logos on Franco's Gemini image)"
+ },
+ {
+  "path": "00_PUBLISH/shorts/thumbnails/S6_donation-box_thumb.png",
+  "sha256": "021f80459dd86c2ffad87b8cbe677eb992cc4c1bbee89a710eea4f1f765f085c",
+  "drive_id": "1rAgOQ-k5YR3my6cMn6CA3nH3aN4XglDE",
+  "added": "2026-12-24",
+  "by": "agent (compose.py: text and logos on Franco's Gemini image)"
+ },
+ {
+  "path": "07_publish/shorts/thumbnails/src/S1_gemini.png",
+  "sha256": "9ee8b3268db78e5df8f257abe06223e09686a6ca1d9358dad1cbcc53911133da",
+  "drive_id": "1U6n131AhDlwkgotOSwzKXZuwRCtgRVKk",
+  "added": "2026-12-24",
+  "by": "Franco, Gemini app"
+ },
+ {
+  "path": "07_publish/shorts/thumbnails/src/S2_gemini.png",
+  "sha256": "16906f8f4c471b4a51656c245a88549ebfff5c8eb6e028554d5adf2d48694250",
+  "drive_id": "1AVJCcs4RPPaxraksaO-I7Ow8ruvdPNZ_",
+  "added": "2026-12-24",
+  "by": "Franco, Gemini app"
+ },
+ {
+  "path": "07_publish/shorts/thumbnails/src/S3_gemini.png",
+  "sha256": "ba6589b368bc796a4a6415fefac3a8706a3eb4674540d2e419406b9516e90385",
+  "drive_id": "1vB_J0KwvWV2jFDVWvjRvtPyj-1vQBzZ-",
+  "added": "2026-12-24",
+  "by": "Franco, Gemini app"
+ },
+ {
+  "path": "07_publish/shorts/thumbnails/src/S4_gemini.png",
+  "sha256": "b78a07464283de55f72acaa677fce93bb807e4bc0d81aaf956e25aefafad70f8",
+  "drive_id": "1EubSfgWstwT9s0cOHj56r5wb__JHfCg1",
+  "added": "2026-12-24",
+  "by": "Franco, Gemini app"
+ },
+ {
+  "path": "07_publish/shorts/thumbnails/src/S5_gemini.png",
+  "sha256": "c39d6f0d532f59deafbbb70af777983fc7341e03c389f78b05de8df33e2075b2",
+  "drive_id": "1siLbg7ZPoozal0kjo19Bg5vv0avg7BLH",
+  "added": "2026-12-24",
+  "by": "Franco, Gemini app"
+ },
+ {
+  "path": "07_publish/shorts/thumbnails/src/S6_gemini.png",
+  "sha256": "81debd0ede28f9b8c769a467bcc297a993c8b9f8b24137ec9373980ed21df82f",
+  "drive_id": "1UUEV0mFdEw3v24K8u378FGuX664uKXm7",
+  "added": "2026-12-24",
+  "by": "Franco, Gemini app"
  }
 ]
