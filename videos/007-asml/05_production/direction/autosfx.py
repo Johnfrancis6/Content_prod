@@ -24,7 +24,13 @@ def add(b):
         if s == "card":
             out.append([e["at"], "BOOM", .3])
             continue
-        if e.get("at") != "B-3" and BY.get(e["t"]) and e.get("anim") != "none":
+        if "_s" in e or e["t"] in ("fig", "path"):  # calm.py chose the sound (None: silent); only a key figure keeps its stamp
+            h = e.pop("_s", None)
+            if h:
+                put(e["at"], h, s, x, y)
+            elif e["t"] == "fig" and e.get("anim") == "pop":
+                put(e["at"], BY["fig"], s, x, y)
+        elif e.get("at") != "B-3" and e.get("anim") != "fade" and BY.get(e["t"]) and e.get("anim") != "none":
             put(e["at"], BY[e["t"]], s, x, y)
         if e["t"] in MOVE:
             last = -9

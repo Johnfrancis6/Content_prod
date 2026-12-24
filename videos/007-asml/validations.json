@@ -35,5 +35,21 @@
   ],
   "notes_decided": [],
   "scores": []
+ },
+ {
+  "gate": "V3",
+  "date": "2026-12-24",
+  "verdict": "approved",
+  "versions": {
+   "script": 6,
+   "audio": 1
+  },
+  "franco_notes": [
+   "'Valider, moins de pop': animatic v1 approved with fewer pops (N0045). Typed in the coordination session. Score, sentence, minutes, E5 and the choice between voice pauses v1 and v2 not given."
+  ],
+  "notes_decided": [
+   "N0045"
+  ],
+  "scores": []
  }
 ]

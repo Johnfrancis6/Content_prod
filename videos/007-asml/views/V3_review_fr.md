@@ -1,4 +1,13 @@
-# 007-asml · V3 : animatic v1 (à valider par Franco)
+# 007-asml · V3 : validée le 2026-12-24 (« Valider, moins de pop »)
+
+## Version 2, après ta remarque
+- **Animatic v2** : LIEN2
+- Même histoire, même voix, mêmes plans.
+- Les objets qui surgissent en gonflant passent de 553 à 56 : il ne reste que les chiffres clés. Le reste est déjà dans le décor, glisse, tombe, monte du sol ou se dessine.
+- Un tiers de bruits en moins (523 → 353).
+- 21 plans qui s'ouvraient presque vides montrent leur objet dès le début.
+
+La suite de cette page décrit la version 1.
 
 ## À regarder
 - **Animatic complet, avec la voix anglaise et des bruitages provisoires** (17 min 49 s, 540p) : https://drive.google.com/file/d/1ST0-jmSQ9v_SUTmJTIIazbEA4PEDgGov/view

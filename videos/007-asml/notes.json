@@ -614,5 +614,19 @@
   "evidence": "chat, 2026-12-24, after the message announcing v2",
   "reason": null,
   "closed_by": "A4"
+ },
+ {
+  "id": "N0045",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A3",
+  "target": "05_production/direction/",
+  "severity": "major",
+  "problem": "V3 on animatic v1: « les  video resemble a des seance de pop hup. On finalise  ces videos a la fin je changerai de style pour » (cut off), then « Valider, moins de pop » (asked: validate the OpenAI v3 and ASML v1 animatics to finish them, with fewer pops or as they are).",
+  "status": "closed",
+  "resolution": "Animatic v2: 05_production/direction/calm.py keeps the pop for key figures only (553 pops at arrivals before, 56 after); the rest is already in the set, slid, dropped, pushed up, drawn or faded. Effects 523 to 353. 21 shots that opened nearly empty now hold their object. Story, voice and shots unchanged. His change of style is for later videos.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 10:20 and 10:24 UTC (checked in its transcript)",
+  "reason": null,
+  "closed_by": "A3"
  }
 ]
