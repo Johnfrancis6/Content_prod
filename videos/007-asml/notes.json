@@ -138,5 +138,19 @@
   "evidence": "independent subagent report 2026-12-24; source copies on Drive",
   "reason": null,
   "closed_by": "A1"
+ },
+ {
+  "id": "N0011",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "angle",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-24: 'Valider avec angle 1'.",
+  "status": "closed",
+  "resolution": "Angle 1 kept: copy the machine piece by piece.",
+  "evidence": "validations.json V1",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

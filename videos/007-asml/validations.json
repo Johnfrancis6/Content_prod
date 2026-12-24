@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "gate": "V1",
+  "date": "2026-12-24",
+  "verdict": "approved",
+  "versions": {
+   "facts": 2
+  },
+  "franco_notes": [
+   "'Valider avec angle 1': story approved, angle 1 (copy the machine piece by piece: China tries, each piece is a wall, and we tell how ASML got over it). Score, sentence and minutes asked, not given."
+  ],
+  "notes_decided": [],
+  "scores": []
+ }
+]

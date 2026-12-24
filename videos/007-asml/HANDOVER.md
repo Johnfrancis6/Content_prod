@@ -1,4 +1,4 @@
-# 007-asml — handover (block A, session 1, waiting for P and V1, 2026-12-24)
+# 007-asml — handover (block A closed, V1 approved, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -12,12 +12,14 @@ Limits: French with Franco, short and simple; files in English; branch `claude/z
 - Research: `facts.json` v2 (71 facts, 26 sources, quotes matched to the copies on Drive); independent check: 1 blocking, 8 major, minor points, all closed (`notes.json` N0001-N0010).
 - `story_fr.html`, `summary_fr.md` (3 angles; recommended: 1, copy the machine piece by piece). CI green.
 
-## Next step
-1. Thumbnails: Cloudflare returns 4006 since 23:49 UTC on 23 Dec (last try 00:16 on 24 Dec). Retry `wd-image gen` hourly, or `wd-image import` Franco's Gemini images. Check letters, `wd-image check`, 168 px test, show him, record P.
-2. V1: record his verdict in `validations.json`. After P and V1: block B in a new session "007-asml · B 1".
+- **V1 approved 2026-12-24** (« Valider avec angle 1 »). Angle 1: China tries to copy the machine piece by piece; at each piece a wall, and we tell how ASML got over it. Score and minutes not given.
+
+## Next step (session "007-asml · B 1", block B)
+1. Synopsis + characters on angle 1, then stop at V2 (`docs/v3/blocks/B.md`). At V2, offer him a first draft of the scenes.
+2. Thumbnails (gate P still open): Cloudflare returns 4006 since 23:49 UTC on 23 Dec (last try 00:16 on 24 Dec). Retry `wd-image gen` about hourly, or `wd-image import` his Gemini images (he has the prompts). Check letters, `wd-image check`, 168 px test, show him, record P. Do not start block C without P.
 
 ## Open for Franco
-P (pick on the 3 images) · V1 (story, angle).
+P: his pick on the 3 images.
 
 ## Watch
 - "Can't copy" is true today for EUV only. China reportedly started making older DUV machines in July 2026: say it early.
