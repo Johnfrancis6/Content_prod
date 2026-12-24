@@ -7,6 +7,7 @@ import {INK} from '../characters/style';
 import {EXT as EXT6, SETS as SETS6} from './ext006';
 import {EXT7, SETS7} from './ext007';
 import {DROP6, FIN6, Finish6, fit6} from './fin006';
+import {DROP7, FIN7, Finish7} from './fin007';
 
 // 006's names always win: a set or object added for 007 can never change 006.
 const EXT = {...EXT7, ...EXT6}, SETS = {...SETS7, ...SETS6};
@@ -76,12 +77,12 @@ const FloorFinish: React.FC<{dark: boolean; big: Big; outdoor: boolean}> = ({dar
 );
 
 export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
-  const fin = useFinal(), f6 = useContext(Finish6);
+  const fin = useFinal(), f6 = useContext(Finish6), f7 = useContext(Finish7);
   const ox = s.x, oy = s.y ?? 0;
   const g = (c: React.ReactNode) => <g transform={`translate(${ox} ${oy})`}>{c}</g>;
   const big = {x: -1400, y: -900, w: SW + 2800, h: SH + 1800};
   if (f6 && s.kind === 'void') return g(FIN6.void(s, t));
-  if (s.kind in SETS) return g(<>{SETS[s.kind](s, t)}{f6 && FIN6[s.kind]?.(s, t)}</>);
+  if (s.kind in SETS) return g(<>{SETS[s.kind](s, t)}{f6 && FIN6[s.kind]?.(s, t)}{f7 && FIN7[s.kind]?.(s, t)}</>);
   switch (s.kind) {
     case 'chalk': return g(<>
       <rect x={big.x} y={big.y} width={big.w} height={big.h} fill="#6b4a2f" />
@@ -304,7 +305,7 @@ const SHADOWED = new Set(['card', 'note', 'post', 'notif', 'front', 'calendar', 
 /** SVG defs used by the final look (put once in each <svg>). */
 export const FinalDefs: React.FC = () => <defs><filter id="wd-drop" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx={7} dy={9} stdDeviation={0} floodColor="#14121c" floodOpacity={0.22} /></filter></defs>;
 export const Element: React.FC<{e: El; t: number; ox: number; oy?: number}> = ({e, t, ox, oy = 0}) => {
-  const fin = useFinal(), f6 = useContext(Finish6);
+  const fin = useFinal(), f6 = useContext(Finish6), f7 = useContext(Finish7);
   if (t < e.at || (e.until !== undefined && t > e.until + 0.25)) return null;
   const u = t - e.at;
   const dur = e.dur ?? (e.anim === 'write' ? 1.2 : e.anim === 'draw' ? 1.0 : 0.3);
@@ -318,5 +319,5 @@ export const Element: React.FC<{e: El; t: number; ox: number; oy?: number}> = ({
   if (anim === 'slide') { dy = (1 - ease(k)) * 140; op *= ease(k); }
   const dflt = e.t === 'line' ? 0 : undefined;
   const x = ox + (e.x ?? dflt ?? SW / 2) + m.dx, y = oy + (e.y ?? dflt ?? SH / 2) + m.dy + dy;
-  return <g opacity={op} filter={fin && (SHADOWED.has(e.t) || (f6 && DROP6.has(e.t))) ? 'url(#wd-drop)' : undefined} transform={`translate(${x} ${y}) rotate(${m.r}) scale(${s})${e.flip ? ' scale(-1 1)' : ''}`}><Body e={e} t={t} k={anim === 'draw' || anim === 'write' || e.t === 'line' || e.t === 'pie' || e.t === 'hourglass' || e.t === 'arrow' || e.t === 'ribbon' || e.t === 'phone2' ? k : 1} /></g>;
+  return <g opacity={op} filter={fin && (SHADOWED.has(e.t) || (f6 && DROP6.has(e.t)) || (f7 && DROP7.has(e.t))) ? 'url(#wd-drop)' : undefined} transform={`translate(${x} ${y}) rotate(${m.r}) scale(${s})${e.flip ? ' scale(-1 1)' : ''}`}><Body e={e} t={t} k={anim === 'draw' || anim === 'write' || e.t === 'line' || e.t === 'pie' || e.t === 'hourglass' || e.t === 'arrow' || e.t === 'ribbon' || e.t === 'phone2' ? k : 1} /></g>;
 };

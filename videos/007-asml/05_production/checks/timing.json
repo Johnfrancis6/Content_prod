@@ -27,12 +27,7 @@
   "B10.03 yours: 23%: 5.69 s late",
   "B12.02 cheaper each time: 10.16 s late"
  ],
- "warnings": [
-  "B06.02 438.89 s: 3.2 s without an event",
-  "B08.01 577.98 s: 3.1 s without an event",
-  "B08.02 606.04 s: 3.2 s without an event",
-  "B09.01 623.48 s: 3.2 s without an event"
- ],
+ "warnings": [],
  "verdict": "fail",
  "pauses": {
   "0.2": 3,
@@ -245,31 +240,6 @@
    "offset_s": -3.61
   }
  ],
- "still": [
-  {
-   "from": 438.89,
-   "s": 3.2,
-   "shot": "125",
-   "block": "B06.02"
-  },
-  {
-   "from": 577.98,
-   "s": 3.1,
-   "shot": "156",
-   "block": "B08.01"
-  },
-  {
-   "from": 606.04,
-   "s": 3.2,
-   "shot": "166",
-   "block": "B08.02"
-  },
-  {
-   "from": 623.48,
-   "s": 3.2,
-   "shot": "171",
-   "block": "B09.01"
-  }
- ],
+ "still": [],
  "cut_text": []
 }

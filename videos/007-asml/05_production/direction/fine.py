@@ -1,6 +1,8 @@
 """Fine effects (N0047): keep only the effects of fine.txt, and set each level from the file itself (loudest 0.2 s):
 TALK dBFS while the voice speaks, REST in a pause; the voice's loudest moments are near -12 dBFS, so an effect stays about 18 dB under it.
-Called by build.py after make_shots. Needs the effect files in system/remotion/public/v3/007-asml/sfx/ (git-ignored); without them the levels are left as they were."""
+Called by build.py after make_shots. Needs the effect files in system/remotion/public/v3/007-asml/sfx/ (git-ignored). Without them the levels come from ../checks/effects.tsv
+(last build that had them). The .mp3 on Drive (006) are NOT these files: the .wav used here were trimmed and levelled from them.
+Exact effects track of the video: Drive 05_production/animatic/007_effects_v3_stem.flac."""
 import json
 import subprocess
 from pathlib import Path
@@ -24,6 +26,8 @@ def fine(anim):
     pub = HERE.parents[3] / "system/remotion/public"
     lines = [l for b in json.loads((HERE.parents[1] / "04_audio/blocks.json").read_text())["blocks"] for l in b["lines"]]
     want = {tuple(q.split()[:3]): " ".join(q.split()[3:]) for q in (HERE / "fine.txt").read_text().splitlines() if q and q[0] != "#"}
+    tsv = HERE.parent / "checks/effects.tsv"
+    last = {tuple(q.split("\t")[:3]): float(q.split("\t")[3]) for q in tsv.read_text().splitlines()[1:]} if tsv.exists() else {}
     count, out, had, rows = {}, [], len(a["sfx"]), []
     for x in a["sfx"]:
         s = next((s for s in a["shots"] if s["from"] <= x["at"] + .04 < s["to"]), None)
@@ -39,6 +43,8 @@ def fine(anim):
         x["len"] = min(x.get("len") or 9, LEN.get(name, 1.0))
         if (pub / x["file"]).exists():
             x["vol"] = round(min(1.0, 10 ** (((TALK if talk else REST) - peak_rms(pub / x["file"])(x["len"])) / 20)), 3)
+        else:
+            x["vol"] = last[f"{x['at']:.2f}", k[0], name]  # KeyError = a new effect: fetch the files first
         out.append(x)
         rows.append(f"{x['at']:.2f}\t{k[0]}\t{name}\t{x['vol']}\t{x['len']}\t{'under the voice' if talk else 'in a pause'}\t{why}")
     if want:

@@ -11,6 +11,7 @@ import {anon, reachTo, toLocal} from '../characters/plain';
 import {CharacterLook, Look} from '../characters/look';
 import {armReach, cariOf} from '../characters/caricature';
 import {Finish6} from './fin006';
+import {Finish7} from './fin007';
 import {BrandId, company} from '../characters/company';
 import {Lips, blink, breath, keys, lipsAt, mixPose, perform, seg, talk, walkPath} from '../characters/anim';
 import {ArmPose, CharacterDef, ExprName, HandKind, Pose, PoseName, PropName, View} from '../characters/types';
@@ -141,7 +142,7 @@ export const BlockWorld: React.FC<{b: BlockData; t: number; cam: Cam}> = ({b, t,
 export const Final: React.FC<{data: AnimaticData; lips: Lips | null}> = ({data, lips}) => (
   <FinalLook.Provider value={true}>
     <LipsCtx.Provider value={{lips, offset: data.audio_offset ?? 0, fin: true}}>
-      <Finish6.Provider value={data.video.startsWith('006')}><Animatic data={data} label={false} /></Finish6.Provider>
+      <Finish6.Provider value={data.video.startsWith('006')}><Finish7.Provider value={data.video.startsWith('007')}><Animatic data={data} label={false} /></Finish7.Provider></Finish6.Provider>
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 62%, rgba(10,8,20,0.22) 100%)', pointerEvents: 'none'}} />
     </LipsCtx.Provider>
   </FinalLook.Provider>
