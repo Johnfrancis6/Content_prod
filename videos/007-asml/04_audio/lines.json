@@ -1,0 +1,5299 @@
+{
+ "video": "007-asml",
+ "script_version": 6,
+ "date": "2026-12-24",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "throughput": {
+  "takes": 225,
+  "compute_s": 2076,
+  "audio_s": 1124,
+  "x_real_time": 1.85,
+  "where": "session container, 4 CPU, no GPU, in the background"
+ },
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Imagine a box of bricks. A hundred thousand pieces. No manual. And the shop won't sell it to you.",
+   "spoken": "Imagine a box of bricks. A hundred thousand pieces. No manual. And the shop won't sell it to you.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 6.25,
+   "words_per_s": 3.04,
+   "heard": "Imagine a box of bricks, a hundred thousand pieces, no manual, and the shop won't sell it to you.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -27.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So you buy used bricks. You hire people who used to build it. And one day, you press the button.",
+   "spoken": "So you buy used bricks. You hire people who used to build it. And one day, you press the button.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.182
+    }
+   ],
+   "duration_s": 5.091,
+   "words_per_s": 3.93,
+   "heard": "so you buy used bricks. You hire people who used to build it, and one day you press the button.",
+   "wer": 0.0,
+   "f0_ratio": 1.182,
+   "end_db": -66.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It lights up!",
+   "spoken": "It lights up!",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.681,
+   "words_per_s": 4.41,
+   "heard": "It lights up.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -37.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And nothing comes out.",
+   "spoken": "And nothing comes out.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 1.04,
+   "words_per_s": 3.85,
+   "heard": "and nothing comes out.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -21.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "According to Reuters, that's China, trying to copy one machine from one company: ASML. It's the machine behind the world's most advanced chips. China's copy lights up. But no working chip has been reported. Not yet.",
+   "spoken": "According to Reuters, that's China, trying to copy one machine from one company: ASML. It's the machine behind the world's most advanced chips. China's copy lights up. But no working chip has been reported. Not yet.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 12.361,
+   "words_per_s": 2.91,
+   "heard": "According to Reuters, that's China trying to copy one machine from one company. ASML, it's the machine behind the world's most advanced chips. China's copy lights up, but no working chip has been reported. Not yet.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -39.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "China has money. It reportedly has thousands of engineers on the job. It even has people who used to work at ASML.",
+   "spoken": "China has money. It reportedly has thousands of engineers on the job. It even has people who used to work at ASML.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 6.319,
+   "words_per_s": 3.48,
+   "heard": "China has money. It reportedly has thousands of engineers on the job. It even has people who used to work at ASML.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -65.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So what's missing from the box?",
+   "spoken": "So what's missing from the box?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.224
+    }
+   ],
+   "duration_s": 1.938,
+   "words_per_s": 3.1,
+   "heard": "So what's missing from the box?",
+   "wer": 0.0,
+   "f0_ratio": 1.224,
+   "end_db": -42.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "This is ASML. It's Dutch, and it sells a machine the size of a school bus.",
+   "spoken": "This is ASML. It's Dutch, and it sells a machine the size of a school bus.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.952
+    }
+   ],
+   "duration_s": 4.488,
+   "words_per_s": 3.57,
+   "heard": "This is ASML, it's Dutch, and it sells a machine the size of a school bus.",
+   "wer": 0.0,
+   "f0_ratio": 0.952,
+   "end_db": -54.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Well. A school bus that weighs a hundred and eighty tons, and costs around two hundred and fifty million dollars.",
+   "spoken": "Well. A school bus that weighs a hundred and eighty tons, and costs around two hundred and fifty million dollars.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 5.994,
+   "words_per_s": 2.84,
+   "heard": "Well, a school bus that weighs 180 tons and costs around $250 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -57.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "The newest model needs seven cargo planes for delivery. Please make sure somebody's home.",
+   "spoken": "The newest model needs seven cargo planes for delivery. Please make sure somebody's home.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 4.636,
+   "words_per_s": 3.02,
+   "heard": "The newest model needs seven cargo planes for delivery. Please make sure somebody's home.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -29.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "What does it do? It prints. With light.",
+   "spoken": "What does it do? It prints. With light.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.551
+    }
+   ],
+   "duration_s": 2.189,
+   "words_per_s": 3.65,
+   "heard": "What does it do? It prints with light.",
+   "wer": 0.0,
+   "f0_ratio": 1.551,
+   "end_db": -57.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about fourteen times shorter. It's called E-U-V, for extreme ultraviolet.",
+   "spoken": "A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about fourteen times shorter. It's called E-U-V, for extreme ultraviolet.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 14.677,
+   "words_per_s": 3.07,
+   "heard": "A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about 14 times shorter. It's called EUV for extreme ultraviolet.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -44.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Finer light, finer streets, more city on the same chip. The best chips from Nvidia and Apple can't be made without it.",
+   "spoken": "Finer light, finer streets, more city on the same chip. The best chips from Nvidia and Apple can't be made without it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    }
+   ],
+   "duration_s": 6.788,
+   "words_per_s": 3.24,
+   "heard": "finer light, finer streets, more city on the same chip. The best chips from Nvidia and Apple can't be made without it.",
+   "wer": 0.0,
+   "f0_ratio": 1.176,
+   "end_db": -19.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So whoever has the fine pen gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.",
+   "spoken": "So whoever has the fine pen gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 7.994,
+   "words_per_s": 3.0,
+   "heard": "So whoever has the fine pen gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -47.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Do you have it in a smaller size?\"",
+   "spoken": "\"Do you have it in a smaller size?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 3,
+   "take_file": "male_1237/L02.03.01.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.221
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 1.482,
+   "words_per_s": 5.4,
+   "heard": "Do you have it in a smaller size?",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -61.2,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"No.\"",
+   "spoken": "\"No.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.419,
+   "words_per_s": 2.39,
+   "heard": "No.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -65.4,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"A cheaper one?\"",
+   "spoken": "\"A cheaper one?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.03.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.838,
+   "words_per_s": 3.58,
+   "heard": "A cheaper one?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -31.5,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"No.\"",
+   "spoken": "\"No.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.419,
+   "words_per_s": 2.39,
+   "heard": "No.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -65.4,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Another shop?\"",
+   "spoken": "\"Another shop?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.05.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.835,
+   "words_per_s": 2.39,
+   "heard": "Another shop?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -28.7,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Also no.\"",
+   "spoken": "\"Also no.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.06.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.03.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.837,
+   "words_per_s": 2.39,
+   "heard": "Also, no.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -49.8,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.07",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "One seller. In the whole world.",
+   "spoken": "One seller. In the whole world.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.07.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.03.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    }
+   ],
+   "duration_s": 1.754,
+   "words_per_s": 3.42,
+   "heard": "one seller in the whole world.",
+   "wer": 0.0,
+   "f0_ratio": 0.846,
+   "end_db": -20.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And in 2019, when it could've been China's turn, the shutter comes down. The Dutch government pulls it. Washington had been pushing for a year.",
+   "spoken": "And in twenty nineteen, when it could've been China's turn, the shutter comes down. The Dutch government pulls it. Washington had been pushing for a year.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.04.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 7.624,
+   "words_per_s": 3.41,
+   "heard": "And in 2019, when it could have been China's turn, the shutter comes down. The Dutch government pulls it. Washington had been pushing for a year.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -9.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "ASML says it has never sold a single one of these to a customer in China.",
+   "spoken": "ASML says it has never sold a single one of these to a customer in China.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.04.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.891
+    }
+   ],
+   "duration_s": 4.382,
+   "words_per_s": 3.65,
+   "heard": "ASML says it has never sold a single one of these to a customer in China.",
+   "wer": 0.0,
+   "f0_ratio": 0.891,
+   "end_db": -62.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So if you can't buy the machine, what do you do? You hire the people who know it.",
+   "spoken": "So if you can't buy the machine, what do you do? You hire the people who know it.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.04.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 4.905,
+   "words_per_s": 3.67,
+   "heard": "So, if you can't buy the machine, what do you do? You hire the people who know it.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -66.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Shenzhen, in the south of China. A former ASML engineer gets a generous bonus, and a badge.",
+   "spoken": "Shenzhen, in the south of China. A former ASML engineer gets a generous bonus, and a badge.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 5.539,
+   "words_per_s": 3.07,
+   "heard": "Shenzhen in the south of China. A former ASML engineer gets a generous bonus and a badge.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -49.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Bob.",
+   "spoken": "Bob.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.389,
+   "words_per_s": 2.57,
+   "heard": "Bob.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -25.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "CH09",
+   "tone": "tension",
+   "text": "According to Reuters, recruits got ID cards under false names.",
+   "spoken": "According to Reuters, recruits got ID cards under false names.",
+   "ref_clip": "FEMALE_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 4.459,
+   "words_per_s": 2.24,
+   "heard": "According to Reuters, recruits got ID cards under false names.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -67.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "His real name isn't public. So we picked one. He looks like a Bob.",
+   "spoken": "His real name isn't public. So we picked one. He looks like a Bob.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 3.837,
+   "words_per_s": 3.65,
+   "heard": "His real name isn't public, so we picked one. He looks like a bob.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Inside, he recognizes old colleagues, under false names of their own. You can imagine the coffee break.",
+   "spoken": "Inside, he recognizes old colleagues, under false names of their own. You can imagine the coffee break.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.327
+    }
+   ],
+   "duration_s": 5.817,
+   "words_per_s": 2.92,
+   "heard": "Inside, he recognizes old colleagues under false names of their own. You can imagine the coffee break.",
+   "wer": 0.0,
+   "f0_ratio": 1.327,
+   "end_db": -21.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Hi. I'm Bob.\"",
+   "spoken": "\"Hi. I'm Bob.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.297
+    }
+   ],
+   "duration_s": 1.268,
+   "words_per_s": 2.37,
+   "heard": "Hi, I'm Bob.",
+   "wer": 0.0,
+   "f0_ratio": 1.297,
+   "end_db": -60.2,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Really? I'm Bob too.\"",
+   "spoken": "\"Really? I'm Bob too.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "male_1235/L03.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 1.344,
+   "words_per_s": 2.98,
+   "heard": "Really? I'm Bob Too.",
+   "wer": 0.0,
+   "f0_ratio": 1.149,
+   "end_db": -39.3,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Didn't we work together for ten years?\"",
+   "spoken": "\"Didn't we work together for ten years?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L03.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 1.758,
+   "words_per_s": 3.98,
+   "heard": "Didn't we work together for 10 years?",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -20.1,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Never seen you before, Bob.\"",
+   "spoken": "\"Never seen you before, Bob.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.05.wav",
+   "take": 1,
+   "take_file": "male_1235/L03.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.92
+    }
+   ],
+   "duration_s": 1.207,
+   "words_per_s": 4.14,
+   "heard": "Never seen you before Bob.",
+   "wer": 0.0,
+   "f0_ratio": 0.92,
+   "end_db": -10.3,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Reuters also describes a team of about a hundred young graduates. They take machine parts to pieces, and put them back together. A camera films each desk. Get it right, and you win a bonus.",
+   "spoken": "Reuters also describes a team of about a hundred young graduates. They take machine parts to pieces, and put them back together. A camera films each desk. Get it right, and you win a bonus.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 9.984,
+   "words_per_s": 3.51,
+   "heard": "Reuters also describes a team of about a hundred young graduates. They take machine parts to pieces and put them back together. A camera films each desk, get it right, and you win a bonus.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -20.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's reverse engineering. You don't have the recipe, so you study the cake.",
+   "spoken": "That's reverse engineering. You don't have the recipe, so you study the cake.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 4.155,
+   "words_per_s": 3.13,
+   "heard": "That's reverse engineering. You don't have the recipe, so you study the cake.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -56.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And as with any flat-pack furniture, there's always one screw left.",
+   "spoken": "And as with any flat-pack furniture, there's always one screw left.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    }
+   ],
+   "duration_s": 3.92,
+   "words_per_s": 3.06,
+   "heard": "And as with any flat pack furniture, there's always one screw left.",
+   "wer": 0.0,
+   "f0_ratio": 1.238,
+   "end_db": -16.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "It isn't a nine-to-five, either. Huawei, the phone giant, helps coordinate the effort, Reuters reports. On some of its chip teams, people reportedly often sleep at work, and aren't allowed home until the weekend. Somebody really wants this machine.",
+   "spoken": "It isn't a nine-to-five, either. Huawei, the phone giant, helps coordinate the effort, Reuters reports. On some of its chip teams, people reportedly often sleep at work, and aren't allowed home until the weekend. Somebody really wants this machine.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 13.158,
+   "words_per_s": 3.12,
+   "heard": "It isn't a nine-to-five, either. Huawei, the phone giant, helps coordinate the effort. Reuters reports on some of its chip teams. People reportedly often sleep at work and aren't allowed home until the weekend. Somebody really wants this machine.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -53.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And it worked. Partly. In early 2025, the sources say, the prototype was finished. It fills almost a whole factory floor.",
+   "spoken": "And it worked. Partly. In early twenty twenty-five, the sources say, the prototype was finished. It fills almost a whole factory floor.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.04.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 7.576,
+   "words_per_s": 3.04,
+   "heard": "And it worked. Partly. In early 2025, the sources say the prototype was finished. It fills almost a whole factory floor.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -15.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But look closely, and there are three holes in it. A light. A mirror. And one brick you can't buy anywhere.",
+   "spoken": "But look closely, and there are three holes in it. A light. A mirror. And one brick you can't buy anywhere.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.04.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 6.307,
+   "words_per_s": 3.33,
+   "heard": "But look closely, and there are three holes in it, a light, a mirror, and one brick you can't buy anywhere.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -17.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Start with the light. Because this light doesn't come from a bulb. It comes from a drop of metal.",
+   "spoken": "Start with the light. Because this light doesn't come from a bulb. It comes from a drop of metal.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.04.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 4.47,
+   "words_per_s": 4.25,
+   "heard": "Start with the light, because this light doesn't come from a bulb, it comes from a drop of metal.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -43.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
+   "spoken": "Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 5.479,
+   "words_per_s": 3.29,
+   "heard": "Let's shrink bob and go inside. Here comes a drop of molten tin far thinner than a hair.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -55.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "First laser hit: the drop goes flat, like a pancake. Second hit: it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
+   "spoken": "First laser hit: the drop goes flat, like a pancake. Second hit: it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.974
+    }
+   ],
+   "duration_s": 9.247,
+   "words_per_s": 3.14,
+   "heard": "First laser hit, the drop goes flat like a pancake. Second hit, it explodes into a ball of gas nearly 40 times hotter than the surface of the sun.",
+   "wer": 0.0,
+   "f0_ratio": 0.974,
+   "end_db": -44.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And for an instant, it glows. That glow is the light.",
+   "spoken": "And for an instant, it glows. That glow is the light.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 3.26,
+   "words_per_s": 3.37,
+   "heard": "And for an instant, it glows. That glow is the light.",
+   "wer": 0.0,
+   "f0_ratio": 0.922,
+   "end_db": -53.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Easy enough? Now do it at full speed.",
+   "spoken": "Easy enough? Now do it at full speed.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 2.788,
+   "words_per_s": 2.87,
+   "heard": "Easy enough, now do it at full speed.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -66.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"One. Two…\"",
+   "spoken": "\"One. Two…\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L04.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.719
+    }
+   ],
+   "duration_s": 1.154,
+   "words_per_s": 1.73,
+   "heard": "One. Two.",
+   "wer": 0.0,
+   "f0_ratio": 0.719,
+   "end_db": -26.7,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Fifty thousand drops. Every second. And you hit each one twice.",
+   "spoken": "Fifty thousand drops. Every second. And you hit each one twice.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 3.968,
+   "words_per_s": 2.77,
+   "heard": "50,000 drops every second, and you hit each one twice.",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -15.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Miss a few, and it gets dark. No pressure.",
+   "spoken": "Miss a few, and it gets dark. No pressure.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.126
+    }
+   ],
+   "duration_s": 2.741,
+   "words_per_s": 3.28,
+   "heard": "miss a few, and it gets dark. No pressure.",
+   "wer": 0.0,
+   "f0_ratio": 1.126,
+   "end_db": -32.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "There's another problem. Blow up metal, and it splashes. And right next to it sit the most delicate mirrors in the world.",
+   "spoken": "There's another problem. Blow up metal, and it splashes. And right next to it sit the most delicate mirrors in the world.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 6.556,
+   "words_per_s": 3.36,
+   "heard": "There's another problem. Blow up metal and it splashes. And right next to it, sit the most delicate mirrors in the world.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's like frying eggs next to the Mona Lisa.",
+   "spoken": "It's like frying eggs next to the Mona Lisa.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.182
+    }
+   ],
+   "duration_s": 2.373,
+   "words_per_s": 3.79,
+   "heard": "It's like frying eggs next to the Mona Lisa.",
+   "wer": 0.0,
+   "f0_ratio": 1.182,
+   "end_db": -27.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "One trick that helped: make each drop microscopic. Less metal, less splash. That took years to learn. You can't see it on the finished machine. You just see small drops, and wonder why.",
+   "spoken": "One trick that helped: make each drop microscopic. Less metal, less splash. That took years to learn. You can't see it on the finished machine. You just see small drops, and wonder why.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 11.77,
+   "words_per_s": 2.8,
+   "heard": "One trick that helped make each drop microscopic. Less metal, less splash. That took years to learn. You can't see it on the finished machine. You just see small drops and wonder why.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -65.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Bob's team first tried to match ASML's size, Reuters reports. It didn't work. So they went bigger, many times bigger, to get more power.",
+   "spoken": "Bob's team first tried to match ASML's size, Reuters reports. It didn't work. So they went bigger, many times bigger, to get more power.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.04.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 7.437,
+   "words_per_s": 3.23,
+   "heard": "Bob's team first tried to match ASML's size, Reuters reports. It didn't work. So they went bigger, many times bigger, to get more power.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -27.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's not elegant. But it lit up. Very few people on Earth can say that.",
+   "spoken": "It's not elegant. But it lit up. Very few people on Earth can say that.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.04.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 4.044,
+   "words_per_s": 3.71,
+   "heard": "It's not elegant, but it lit up. Very few people on Earth can say that.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -29.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And before anybody smiles: how good was ASML's first light?",
+   "spoken": "And before anybody smiles: how good was ASML's first light?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.04.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 4.218,
+   "words_per_s": 2.37,
+   "heard": "And before anybody smiles, how good was ASML's first light?",
+   "wer": 0.0,
+   "f0_ratio": 1.11,
+   "end_db": -30.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Terrible. In 2006, ASML ships its first prototypes. The light is very weak.",
+   "spoken": "Terrible. In two thousand six, ASML ships its first prototypes. The light is very weak.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 5.485,
+   "words_per_s": 2.73,
+   "heard": "terrible. In 2006, ASML ships its first prototypes. The light is very weak.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -29.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And weak light means slow printing. It's like toasting bread with a candle. It works. But you'll miss breakfast.",
+   "spoken": "And weak light means slow printing. It's like toasting bread with a candle. It works. But you'll miss breakfast.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.057
+    }
+   ],
+   "duration_s": 6.559,
+   "words_per_s": 2.9,
+   "heard": "And weak light means slow printing. It's like toasting bread with a candle. It works. But you'll miss breakfast.",
+   "wer": 0.0,
+   "f0_ratio": 1.057,
+   "end_db": -25.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And it drags on. Years later, big customers stand up in public. They read out what ASML had promised, and what it has. It's not a nice afternoon.",
+   "spoken": "And it drags on. Years later, big customers stand up in public. They read out what ASML had promised, and what it has. It's not a nice afternoon.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 8.665,
+   "words_per_s": 3.23,
+   "heard": "and it drags on. Years later, big customers stand up in public. They read out what ASML had promised and what it has. It's not a nice afternoon.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -31.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked promising.",
+   "spoken": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked promising.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.01.wav",
+   "take": 4,
+   "take_file": "rmain_1236/L05.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.043,
+     "f0_ratio": 0.871
+    },
+    {
+     "seed": 1236,
+     "wer": 0.043,
+     "f0_ratio": 0.883
+    },
+    {
+     "seed": 1237,
+     "wer": 0.043,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.043,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1237,
+     "wer": 0.043,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 8.208,
+   "words_per_s": 2.8,
+   "heard": "By then, ASML has already bet on a better lamp from a company called Simon in San Diego. The first tests looked promising.",
+   "wer": 0.043,
+   "f0_ratio": 0.955,
+   "end_db": -63.5,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Maybe this is not as hard as we expected.\"",
+   "spoken": "\"Maybe this is not as hard as we expected.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.02.wav",
+   "take": 3,
+   "take_file": "male_1237/L05.02.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.094
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 2.086,
+   "words_per_s": 4.31,
+   "heard": "Maybe this is not as hard as we expected.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -67.4,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And here's how that sentence ends.",
+   "spoken": "And here's how that sentence ends.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 1.44,
+   "words_per_s": 4.17,
+   "heard": "And here's how that sentence ends.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -13.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "\"And boy, we were wrong.\"",
+   "spoken": "\"And boy, we were wrong.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L05.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.798
+    }
+   ],
+   "duration_s": 1.33,
+   "words_per_s": 3.76,
+   "heard": "And boy, we were wrong.",
+   "wer": 0.0,
+   "f0_ratio": 0.798,
+   "end_db": -70.1,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2013, ASML ends up buying the whole lamp shop.",
+   "spoken": "In twenty thirteen, ASML ends up buying the whole lamp shop.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.179
+    }
+   ],
+   "duration_s": 3.34,
+   "words_per_s": 3.29,
+   "heard": "In 2013, ASML ends up buying the whole lamp shop.",
+   "wer": 0.0,
+   "f0_ratio": 1.179,
+   "end_db": -21.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The wall had a number: two hundred and fifty watts. That's enough light to run a chip factory at a decent speed. It took them until 2017.",
+   "spoken": "The wall had a number: two hundred and fifty watts. That's enough light to run a chip factory at a decent speed. It took them until twenty seventeen.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 7.73,
+   "words_per_s": 3.49,
+   "heard": "The wall had a number, 250 watts. That's enough light to run a chip factory at a decent speed. It took them until 2017.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -61.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And China? The best laboratory lights reported there reach a hundred to a hundred and fifty. We don't know the number for Bob's machine.",
+   "spoken": "And China? The best laboratory lights reported there reach a hundred to a hundred and fifty. We don't know the number for Bob's machine.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.043,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1236,
+     "wer": 0.043,
+     "f0_ratio": 1.078
+    },
+    {
+     "seed": 1237,
+     "wer": 0.043,
+     "f0_ratio": 0.891
+    },
+    {
+     "seed": 1238,
+     "wer": 0.043,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1239,
+     "wer": 0.043,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 7.701,
+   "words_per_s": 2.99,
+   "heard": "China the best laboratory lights reported their reach a hundred to a hundred and fifty We don't know the number for Bob's machine",
+   "wer": 0.043,
+   "f0_ratio": 1.0,
+   "end_db": -23.3,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So Bob runs for the finish line. Which keeps moving. ASML's at about six hundred now, and it's shown a thousand in tests.",
+   "spoken": "So Bob runs for the finish line. Which keeps moving. ASML's at about six hundred now, and it's shown a thousand in tests.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 6.72,
+   "words_per_s": 3.42,
+   "heard": "So Bob runs for the finish line, which keeps moving. ASML's at about 600 now and it's shown a thousand in tests.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -15.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Fine. Say Bob gets his light. Now he has to carry it. And this light hates everything.",
+   "spoken": "Fine. Say Bob gets his light. Now he has to carry it. And this light hates everything.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.081
+    }
+   ],
+   "duration_s": 5.579,
+   "words_per_s": 3.05,
+   "heard": "Fine. Say Bob gets his light, now he has to carry it, and this light hates everything.",
+   "wer": 0.0,
+   "f0_ratio": 1.081,
+   "end_db": -23.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Send it through the air, and the air swallows it. Through a lens? The glass swallows it too.",
+   "spoken": "Send it through the air, and the air swallows it. Through a lens? The glass swallows it too.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 4.788,
+   "words_per_s": 3.76,
+   "heard": "send it through the air and the air swallows it. Through a lens, the glass swallows it too.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -19.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's the pickiest guest in physics.",
+   "spoken": "It's the pickiest guest in physics.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    }
+   ],
+   "duration_s": 1.781,
+   "words_per_s": 3.37,
+   "heard": "It's the pickiest guest in physics.",
+   "wer": 0.0,
+   "f0_ratio": 1.203,
+   "end_db": -50.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So you pump out all the air, and you use mirrors. Not bathroom mirrors. Each one's a stack of more than a hundred ultra-thin layers. And even those lose almost a third of the light, at every bounce.",
+   "spoken": "So you pump out all the air, and you use mirrors. Not bathroom mirrors. Each one's a stack of more than a hundred ultra-thin layers. And even those lose almost a third of the light, at every bounce.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 11.1,
+   "words_per_s": 3.51,
+   "heard": "So you pump out all the air and you use mirrors, not bathroom mirrors. Each one's a stack of more than a hundred ultra-thin layers and even those lose almost a third of the light at every bounce.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -20.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Let's play. Two lanes, ten mirrors each. On the left, mirrors that send back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+   "spoken": "Let's play. Two lanes, ten mirrors each. On the left, mirrors that send back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 15.097,
+   "words_per_s": 2.72,
+   "heard": "Let's play. Two lanes, 10 mirrors each. On the left, mirrors that send back 70% about the best physics allows. On the right, 65. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -18.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Five little points. At school, nobody would even notice.",
+   "spoken": "Five little points. At school, nobody would even notice.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 2.817,
+   "words_per_s": 3.2,
+   "heard": "Five little points at school nobody would even notice.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -16.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But every mirror takes its cut from what's left. Bounce. Bounce. Bounce.",
+   "spoken": "But every mirror takes its cut from what's left. Bounce. Bounce. Bounce.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.963
+    }
+   ],
+   "duration_s": 5.385,
+   "words_per_s": 2.23,
+   "heard": "but every mirror takes its cut from what's left. Bounce, bounce, bounce.",
+   "wer": 0.0,
+   "f0_ratio": 0.963,
+   "end_db": -13.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
+   "spoken": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.891
+    }
+   ],
+   "duration_s": 6.8,
+   "words_per_s": 3.09,
+   "heard": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
+   "wer": 0.0,
+   "f0_ratio": 0.891,
+   "end_db": -16.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Five little points. Less than half the light.",
+   "spoken": "Five little points. Less than half the light.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 2.74,
+   "words_per_s": 2.92,
+   "heard": "5 little points, less than half the light.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -64.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.06",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So who makes mirrors that good? One company. And it's not ASML.",
+   "spoken": "So who makes mirrors that good? One company. And it's not ASML.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.06.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 4.337,
+   "words_per_s": 2.77,
+   "heard": "So who makes mirrors that good? One company, and it's not ASML.",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -33.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months.",
+   "spoken": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 7.79,
+   "words_per_s": 2.44,
+   "heard": "Meet Zeiss in Germany, the only supplier of the mirrors in ASML's EUV machines. A single one takes months.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -45.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Is it done?\"",
+   "spoken": "\"Is it done?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 6,
+   "take_file": "male_1237/L07.01.05.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.677,
+   "words_per_s": 4.43,
+   "heard": "Is it done?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -21.1,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"No.\"",
+   "spoken": "\"No.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.419,
+   "words_per_s": 2.39,
+   "heard": "No.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -65.4,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Three months later.",
+   "spoken": "Three months later.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.934,
+   "words_per_s": 3.21,
+   "heard": "three months later.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -67.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Is it done?\"",
+   "spoken": "\"Is it done?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.05.wav",
+   "take": 6,
+   "take_file": "male_1237/L07.01.05.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.677,
+   "words_per_s": 4.43,
+   "heard": "Is it done?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -21.1,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"You breathed on it.\"",
+   "spoken": "\"You breathed on it.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.06.wav",
+   "take": 1,
+   "take_file": "male_1235/L07.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.901,
+   "words_per_s": 4.44,
+   "heard": "You breathed on it.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -54.5,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "How smooth is it? Take one of these mirrors, and stretch it to the size of Germany. The highest mountain, says Zeiss, would be a tenth of a millimetre.",
+   "spoken": "How smooth is it? Take one of these mirrors, and stretch it to the size of Germany. The highest mountain, says Zeiss, would be a tenth of a millimetre.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 7.796,
+   "words_per_s": 3.72,
+   "heard": "How smooth is it? Take one of these mirrors and stretch it to the size of Germany. The highest mountain, says Zeiss, would be a tenth of a millimeter.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -55.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Great for skiing. If you're an ant.",
+   "spoken": "Great for skiing. If you're an ant.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 1.862,
+   "words_per_s": 3.76,
+   "heard": "Great for skiing, if you're an ant.",
+   "wer": 0.0,
+   "f0_ratio": 0.896,
+   "end_db": -68.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And how do you check something that smooth? You can't just buy a ruler. For its newest, biggest mirrors, Zeiss had to build the measuring machines too. The equipment weighs around a hundred and fifty tonnes.",
+   "spoken": "And how do you check something that smooth? You can't just buy a ruler. For its newest, biggest mirrors, Zeiss had to build the measuring machines too. The equipment weighs around a hundred and fifty tonnes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.03.wav",
+   "take": 2,
+   "take_file": "main_1236/L07.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.029,
+     "f0_ratio": 1.136
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 10.624,
+   "words_per_s": 3.29,
+   "heard": "And how do you check something that smooth? You can't just buy a ruler. For its newest, biggest mirrors, Zeiss had to build the measuring machines too. The equipment weighs around 150 tons.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -55.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "That's the trap in copying. You don't just need the brick. You need the machine that checks the brick.",
+   "spoken": "That's the trap in copying. You don't just need the brick. You need the machine that checks the brick.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    }
+   ],
+   "duration_s": 5.007,
+   "words_per_s": 3.8,
+   "heard": "That's the trap in copying. You don't just need the brick, you need the machine that checks the brick.",
+   "wer": 0.0,
+   "f0_ratio": 1.1,
+   "end_db": -26.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "ASML knows it. In 2016, it agrees to pay a billion euros for a small quarter of Zeiss's chip business. It's what you do when your best friend is also your only plumber.",
+   "spoken": "ASML knows it. In twenty sixteen, it agrees to pay a billion euros for a small quarter of Zeiss's chip business. It's what you do when your best friend is also your only plumber.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.029,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 10.273,
+   "words_per_s": 3.31,
+   "heard": "Asimel knows it. In 2016, it agrees to pay a billion euros for a small quarter of Zeiss's chip business. It's what you do when your best friend is also your only plumber.",
+   "wer": 0.029,
+   "f0_ratio": 1.053,
+   "end_db": -56.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And without Zeiss? ASML writes the answer in its own report.",
+   "spoken": "And without Zeiss? ASML writes the answer in its own report.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 3.338,
+   "words_per_s": 3.3,
+   "heard": "And without Zeiss, ASML writes the answer in its own report.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -27.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"We would effectively cease to be able to conduct our business.\"",
+   "spoken": "\"We would effectively cease to be able to conduct our business.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.03.wav",
+   "take": 1,
+   "take_file": "male_1235/L07.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.861
+    }
+   ],
+   "duration_s": 2.84,
+   "words_per_s": 3.87,
+   "heard": "we would effectively cease to be able to conduct our business.",
+   "wer": 0.0,
+   "f0_ratio": 0.861,
+   "end_db": -68.0,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So even ASML can't copy ASML. Not alone.",
+   "spoken": "So even ASML can't copy ASML. Not alone.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 4.251,
+   "words_per_s": 1.88,
+   "heard": "So even ASML can't copy ASML. Not alone.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -47.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And stealing the plans wouldn't be enough. Look at June 1945. American troops are about to hand the Zeiss city to the Soviets. They take important documents.",
+   "spoken": "And stealing the plans wouldn't be enough. Look at June nineteen forty-five. American troops are about to hand the Zeiss city to the Soviets. They take important documents.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.01.wav",
+   "take": 2,
+   "take_file": "main_1236/L07.04.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.034,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.056
+    }
+   ],
+   "duration_s": 10.198,
+   "words_per_s": 2.84,
+   "heard": "and stealing the plans wouldn't be enough. Look at June 1945. American troops are about to hand the Zeiss city to the Soviets. They take important documents.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -19.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And they take the people. Dozens of key employees, moved west.",
+   "spoken": "And they take the people. Dozens of key employees, moved west.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 3.393,
+   "words_per_s": 3.24,
+   "heard": "and they take the people. Dozens of key employees moved west.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -35.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "As if somebody had looked at the plans and thought: lovely. Who can read this?",
+   "spoken": "As if somebody had looked at the plans and thought: lovely. Who can read this?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 4.144,
+   "words_per_s": 3.62,
+   "heard": "as if somebody had looked at the plans and thought, lovely, who can read this?",
+   "wer": 0.0,
+   "f0_ratio": 1.149,
+   "end_db": -47.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Which brings us to the third hole. The one you can't weigh, or measure, or buy. And it starts with a very blurry photo.",
+   "spoken": "Which brings us to the third hole. The one you can't weigh, or measure, or buy. And it starts with a very blurry photo.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 6.766,
+   "words_per_s": 3.55,
+   "heard": "which brings us to the third hole, the one you can't weigh or measure or buy. And it starts with a very blurry photo.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -35.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Japan, 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+   "spoken": "Japan, nineteen eighty-five. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 6.631,
+   "words_per_s": 2.87,
+   "heard": "Japan, 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -15.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Hiroo Kinoshita.",
+   "spoken": "Hiroo Kinoshita.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "main_1236/L08.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    }
+   ],
+   "duration_s": 1.263,
+   "words_per_s": 1.58,
+   "heard": "Hiro Kinoshita",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -52.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He shows his colleagues. And they're, quote, \"unwilling to believe\" it.",
+   "spoken": "He shows his colleagues. And they're, quote, \"unwilling to believe\" it.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    }
+   ],
+   "duration_s": 3.357,
+   "words_per_s": 3.28,
+   "heard": "He shows his colleagues, and they're quote, unwilling to believe it.",
+   "wer": 0.0,
+   "f0_ratio": 1.282,
+   "end_db": -19.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's one of the first bricks of the whole story. And it's Japanese.",
+   "spoken": "It's one of the first bricks of the whole story. And it's Japanese.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 3.955,
+   "words_per_s": 3.29,
+   "heard": "It's one of the first bricks of the whole story, and it's Japanese.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -17.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Three years later, an American tries. Andrew Hawryluk. His audience, he says, was about to skewer him.",
+   "spoken": "Three years later, an American tries. Andrew Hawryluk. His audience, he says, was about to skewer him.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.01.wav",
+   "take": 2,
+   "take_file": "main_1236/L08.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.059,
+     "f0_ratio": 1.063
+    },
+    {
+     "seed": 1236,
+     "wer": 0.059,
+     "f0_ratio": 1.009
+    },
+    {
+     "seed": 1237,
+     "wer": 0.059,
+     "f0_ratio": 1.11
+    },
+    {
+     "seed": 1236,
+     "wer": 0.118,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1237,
+     "wer": 0.118,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 5.878,
+   "words_per_s": 2.89,
+   "heard": "Three years later, an American tries. Andrew Harleuk, his audience he says was about to skewer him.",
+   "wer": 0.059,
+   "f0_ratio": 1.009,
+   "end_db": -66.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"I went home with my tail between my legs, vowing never to talk about E-U-V lithography again.\"",
+   "spoken": "\"I went home with my tail between my legs, vowing never to talk about E-U-V lithography again.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L08.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    }
+   ],
+   "duration_s": 4.816,
+   "words_per_s": 3.53,
+   "heard": "I went home with my tail between my legs, vowing never to talk about EUV lithography again.",
+   "wer": 0.0,
+   "f0_ratio": 0.846,
+   "end_db": -45.0,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He held out for one week.",
+   "spoken": "He held out for one week.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.165
+    }
+   ],
+   "duration_s": 1.408,
+   "words_per_s": 4.26,
+   "heard": "He held out for one week.",
+   "wer": 0.0,
+   "f0_ratio": 1.165,
+   "end_db": -29.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Then the phone rang. A research boss had heard about it, and he helped get the American government to pay.",
+   "spoken": "Then the phone rang. A research boss had heard about it, and he helped get the American government to pay.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.494,
+   "words_per_s": 3.64,
+   "heard": "Then the phone rang. A research boss had heard about it, and he helped get the American government to pay.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -25.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So now there's an idea, and there's money. What's missing is somebody stubborn enough to build it.",
+   "spoken": "So now there's an idea, and there's money. What's missing is somebody stubborn enough to build it.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.038
+    }
+   ],
+   "duration_s": 5.545,
+   "words_per_s": 3.07,
+   "heard": "So now there's an idea, and there's money. What's missing is somebody stubborn enough to build it.",
+   "wer": 0.0,
+   "f0_ratio": 1.038,
+   "end_db": -45.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Meanwhile, where's ASML? In a shed. In 1984, it starts out next to a Philips office, and the roof leaks.",
+   "spoken": "Meanwhile, where's ASML? In a shed. In nineteen eighty-four, it starts out next to a Philips office, and the roof leaks.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 7.506,
+   "words_per_s": 2.93,
+   "heard": "Meanwhile, where's ASML? In a shed. In 1984, it starts out next to a Philips office and the roof leaks.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -34.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "The company almost goes bankrupt. Several times. In the business, the giants are Nikon and Canon. ASML is the one with the buckets.",
+   "spoken": "The company almost goes bankrupt. Several times. In the business, the giants are Nikon and Canon. ASML is the one with the buckets.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 7.246,
+   "words_per_s": 3.17,
+   "heard": "The company almost goes bankrupt. Several times in the business, the giants are Nikon and Canon. ASML is the one with the buckets.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -29.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In 1988, one of its owners walks away. The money's nearly gone. ASML goes to see Philips.",
+   "spoken": "In nineteen eighty-eight, one of its owners walks away. The money's nearly gone. ASML goes to see Philips.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 6.09,
+   "words_per_s": 3.12,
+   "heard": "In 1988, one of its owners walks away. The money's nearly gone. ASML goes to see Phillips.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -23.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"One last time?\"",
+   "spoken": "\"One last time?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L09.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.878,
+   "words_per_s": 3.42,
+   "heard": "One last time.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -9.0,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"That's what you said last time.\"",
+   "spoken": "\"That's what you said last time.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 2,
+   "take_file": "male_1236/L09.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.015
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.856
+    }
+   ],
+   "duration_s": 1.198,
+   "words_per_s": 5.01,
+   "heard": "That's what you said last time.",
+   "wer": 0.0,
+   "f0_ratio": 1.015,
+   "end_db": -22.3,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "One board member talks the others into it. Philips pays. And that money leads to the machine that finally makes ASML a profit.",
+   "spoken": "One board member talks the others into it. Philips pays. And that money leads to the machine that finally makes ASML a profit.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 7.199,
+   "words_per_s": 3.19,
+   "heard": "One board member talks the others into it, Phillips pays, and that money leads to the machine that finally makes ASML a profit.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -20.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "That's how close it was. The one company China is trying to copy nearly died in a meeting room.",
+   "spoken": "That's how close it was. The one company China is trying to copy nearly died in a meeting room.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 4.8,
+   "words_per_s": 3.96,
+   "heard": "That's how close it was. The one company China is trying to copy nearly died in a meeting room.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -22.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 1996, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
+   "spoken": "In nineteen ninety-six, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 11.331,
+   "words_per_s": 3.35,
+   "heard": "In 1996, the U.S. Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around $250 million and opens a sort of private club.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -51.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ.",
+   "spoken": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 10.268,
+   "words_per_s": 2.82,
+   "heard": "Two giants pull up. Cannon is blocked by the American government, their Japanese, and Washington sees a rival. Nikon stays out too. Refused or not interested, the accounts differ.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -65.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Name?\"",
+   "spoken": "\"Name?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.01.wav",
+   "take": 1,
+   "take_file": "male_1235/L09.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.456,
+   "words_per_s": 2.2,
+   "heard": "name.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -58.1,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"ASML.\"",
+   "spoken": "\"ASML.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.02.wav",
+   "take": 4,
+   "take_file": "rmale_1236/L09.04.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 1.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 1.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1237,
+     "wer": 1.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.856
+    },
+    {
+     "seed": 1237,
+     "wer": 2.0,
+     "f0_ratio": 0.808
+    }
+   ],
+   "duration_s": 1.033,
+   "words_per_s": 0.97,
+   "heard": "ASML.",
+   "wer": 0.0,
+   "f0_ratio": 0.856,
+   "end_db": -23.7,
+   "retake": true,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Never heard of you.\"",
+   "spoken": "\"Never heard of you.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.03.wav",
+   "take": 3,
+   "take_file": "male_1237/L09.04.03.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.891,
+   "words_per_s": 4.49,
+   "heard": "never heard of you.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -47.5,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Perfect.\"",
+   "spoken": "\"Perfect.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.04.wav",
+   "take": 3,
+   "take_file": "male_1237/L09.04.04.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.537,
+   "words_per_s": 1.86,
+   "heard": "Perfect.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -20.5,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The Netherlands looks like neutral ground. So in 1999, ASML is let in.",
+   "spoken": "The Netherlands looks like neutral ground. So in nineteen ninety-nine, ASML is let in.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.04.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 4.814,
+   "words_per_s": 3.12,
+   "heard": "The Netherlands looks like neutral ground, so in 1999, ASML is let in.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -20.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.06",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The giants stay outside. The little one walks in.",
+   "spoken": "The giants stay outside. The little one walks in.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.06.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.04.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 2.957,
+   "words_per_s": 3.04,
+   "heard": "The giants stay outside. The little one walks in.",
+   "wer": 0.0,
+   "f0_ratio": 1.189,
+   "end_db": -21.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.07",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "He thinks he's arrived. He's just been handed the bill.",
+   "spoken": "He thinks he's arrived. He's just been handed the bill.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.07.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.04.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.876
+    }
+   ],
+   "duration_s": 2.879,
+   "words_per_s": 3.47,
+   "heard": "He thinks he's arrived. He's just been handed the bill.",
+   "wer": 0.0,
+   "f0_ratio": 0.876,
+   "end_db": -44.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "ASML feeds the project. One year. Five years. Ten. Every year, the cake has one more candle, and one guest fewer.",
+   "spoken": "ASML feeds the project. One year. Five years. Ten. Every year, the cake has one more candle, and one guest fewer.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.01.wav",
+   "take": 2,
+   "take_file": "main_1236/L10.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.048,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.98
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 7.237,
+   "words_per_s": 2.9,
+   "heard": "ASML feeds the project, one year, five years, ten. Every year, the cake has one more candle and one guest fewer.",
+   "wer": 0.0,
+   "f0_ratio": 0.98,
+   "end_db": -68.4,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "By the end, it's mostly cake.",
+   "spoken": "By the end, it's mostly cake.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 1.516,
+   "words_per_s": 3.96,
+   "heard": "By the end, it's mostly cake.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -21.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And remember, ASML had no finished machine to copy. Bob at least knows it can be done. They didn't.",
+   "spoken": "And remember, ASML had no finished machine to copy. Bob at least knows it can be done. They didn't.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.925
+    }
+   ],
+   "duration_s": 5.817,
+   "words_per_s": 3.27,
+   "heard": "And remember, ASML had no finished machine to copy. Bob at least knows it can be done. They didn't.",
+   "wer": 0.0,
+   "f0_ratio": 0.925,
+   "end_db": -41.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Christmas Eve, 2010. At a customer's factory, one of the machines makes its first light. That's it. They've done it!",
+   "spoken": "Christmas Eve, twenty ten. At a customer's factory, one of the machines makes its first light. That's it. They've done it!",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 6.781,
+   "words_per_s": 3.1,
+   "heard": "Christmas Eve 2010. At a customer's factory, one of the machines makes its first light. That's it. They've done it.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -17.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Nine more years.",
+   "spoken": "Nine more years.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.995
+    }
+   ],
+   "duration_s": 1.094,
+   "words_per_s": 2.74,
+   "heard": "9 more years.",
+   "wer": 0.0,
+   "f0_ratio": 0.995,
+   "end_db": -25.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2012, the three biggest customers climb into the boat. Intel, TSMC and Samsung buy twenty-three percent of the company, and agree to help pay for the research.",
+   "spoken": "In twenty twelve, the three biggest customers climb into the boat. Intel, TSMC and Samsung buy twenty-three percent of the company, and agree to help pay for the research.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 10.013,
+   "words_per_s": 3.0,
+   "heard": "In 2012, the three biggest customers climb into the boat. Intel, TSMC, and Samsung buy 23% of the company and agree to help pay for the research.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -53.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Imagine wanting a new car so badly that you buy part of the factory.",
+   "spoken": "Imagine wanting a new car so badly that you buy part of the factory.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 3.571,
+   "words_per_s": 3.92,
+   "heard": "Imagine wanting a new car so badly that you buy part of the factory.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -26.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then in 2019, a phone goes on sale with a chip made this way. The man who'd launched the project holds one up, on stage. He's thirteen years late.",
+   "spoken": "Then in twenty nineteen, a phone goes on sale with a chip made this way. The man who'd launched the project holds one up, on stage. He's thirteen years late.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 9.112,
+   "words_per_s": 3.29,
+   "heard": "Then in 2019, a phone goes on sale with a chip made this way. The man who'd launched the project holds one up on stage. He's 13 years late.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -29.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"But some of you thought this thing would never exist.\"",
+   "spoken": "\"But some of you thought this thing would never exist.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L10.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 2.36,
+   "words_per_s": 4.24,
+   "heard": "But some of you thought this thing would never exist.",
+   "wer": 0.0,
+   "f0_ratio": 0.896,
+   "end_db": -17.7,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The bill, before it even started to pay off? Six and a half billion dollars, over seventeen years.",
+   "spoken": "The bill, before it even started to pay off? Six and a half billion dollars, over seventeen years.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.841
+    }
+   ],
+   "duration_s": 5.551,
+   "words_per_s": 3.06,
+   "heard": "The bill before it even started to pay off, six and a half billion dollars over 17 years.",
+   "wer": 0.0,
+   "f0_ratio": 0.841,
+   "end_db": -38.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Today, ASML's boss is Christophe Fouquet. You'd expect him to brag.",
+   "spoken": "Today, ASML's boss is Christophe Fouquet. You'd expect him to brag.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.04.wav",
+   "take": 2,
+   "take_file": "main_1236/L10.04.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.091,
+     "f0_ratio": 1.122
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.182
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.21
+    }
+   ],
+   "duration_s": 4.53,
+   "words_per_s": 2.43,
+   "heard": "Today, ASML's boss is Christophe Fouquet. You'd expect him to brag.",
+   "wer": 0.0,
+   "f0_ratio": 1.182,
+   "end_db": -44.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"We barely made it. I think sometimes people forget that.\"",
+   "spoken": "\"We barely made it. I think sometimes people forget that.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.05.wav",
+   "take": 1,
+   "take_file": "male_1235/L10.04.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    }
+   ],
+   "duration_s": 2.922,
+   "words_per_s": 3.42,
+   "heard": "We barely made it. I think sometimes people forget that.",
+   "wer": 0.0,
+   "f0_ratio": 1.203,
+   "end_db": -20.7,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.06",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So where did they write it all down? Where's the secret?",
+   "spoken": "So where did they write it all down? Where's the secret?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.06.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.04.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.217
+    }
+   ],
+   "duration_s": 3.109,
+   "words_per_s": 3.54,
+   "heard": "So where did they write it all down? Where's the secret?",
+   "wer": 0.0,
+   "f0_ratio": 1.217,
+   "end_db": -24.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "But wait. Bob used to work at ASML. Doesn't he know the secret?",
+   "spoken": "But wait. Bob used to work at ASML. Doesn't he know the secret?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 4.15,
+   "words_per_s": 3.13,
+   "heard": "But wait, Bob used to work at ASML, doesn't he know the secret?",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -55.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He knows his corner of the machine, and he knows it very well. But a hundred thousand parts don't fit in one head.",
+   "spoken": "He knows his corner of the machine, and he knows it very well. But a hundred thousand parts don't fit in one head.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.301
+    }
+   ],
+   "duration_s": 5.706,
+   "words_per_s": 4.03,
+   "heard": "He knows his corner of the machine and he knows it very well, but a hundred thousand parts don't fit in one head.",
+   "wer": 0.0,
+   "f0_ratio": 1.301,
+   "end_db": -55.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So let's give him his dream. One night, ASML leaves the door open. Bob looks for the safe. The plan. The formula.",
+   "spoken": "So let's give him his dream. One night, ASML leaves the door open. Bob looks for the safe. The plan. The formula.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 7.399,
+   "words_per_s": 2.97,
+   "heard": "So let's give him his dream. One night, ASML leaves the door open. Bob looks for the safe. The plan, the formula.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -36.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "He finds a dinner party.",
+   "spoken": "He finds a dinner party.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 1.288,
+   "words_per_s": 3.88,
+   "heard": "He finds a dinner party.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -36.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "ASML counts five thousand one hundred suppliers. One brings the mirrors. One brings a laser that, on its own, has four hundred and fifty-seven thousand parts.",
+   "spoken": "ASML counts five thousand one hundred suppliers. One brings the mirrors. One brings a laser that, on its own, has four hundred and fifty-seven thousand parts.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.05.wav",
+   "take": 2,
+   "take_file": "main_1236/L11.01.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.038,
+     "f0_ratio": 1.066
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.05
+    }
+   ],
+   "duration_s": 9.05,
+   "words_per_s": 2.87,
+   "heard": "ASML counts 5,100 suppliers. One brings the mirrors. One brings a laser that, on its own, has 457,000 parts.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -53.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Another one brings a screw. But what a screw.",
+   "spoken": "Another one brings a screw. But what a screw.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.06.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 2.574,
+   "words_per_s": 3.5,
+   "heard": "Another one brings a screw, but what a screw.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -41.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And they've been tuning their parts to each other for decades. Change one, and the neighbour has to change his.",
+   "spoken": "And they've been tuning their parts to each other for decades. Change one, and the neighbour has to change his.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 5.086,
+   "words_per_s": 3.93,
+   "heard": "and they've been tuning their parts to each other for decades. Change one, and the neighbor has to change his-",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -21.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It was never one secret. It's a guest list.",
+   "spoken": "It was never one secret. It's a guest list.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 2.8,
+   "words_per_s": 3.21,
+   "heard": "It was never one secret. It's a guest list.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -16.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And Bob can't just send invitations. Some of the best parts are under export bans. And before you print, you coat the chip with a special liquid that reacts to light. For high-end chips, China buys about ninety percent of it from Japan.",
+   "spoken": "And Bob can't just send invitations. Some of the best parts are under export bans. And before you print, you coat the chip with a special liquid that reacts to light. For high-end chips, China buys about ninety percent of it from Japan.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 12.536,
+   "words_per_s": 3.51,
+   "heard": "And Bob can't just send invitations. Some of the best parts are under export bans, and before you print, you coat the chip with a special liquid that reacts to light. For high-end chips, China buys about 90% of it from Japan.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -10.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's hard to throw a party when half the guests need a permit.",
+   "spoken": "It's hard to throw a party when half the guests need a permit.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.891
+    }
+   ],
+   "duration_s": 2.975,
+   "words_per_s": 4.37,
+   "heard": "It's hard to throw a party when half the guests need a permit.",
+   "wer": 0.0,
+   "f0_ratio": 0.891,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And some of it isn't written anywhere. Ask your grandmother for her recipe. How much flour? Enough. How long in the oven? Until it's done.",
+   "spoken": "And some of it isn't written anywhere. Ask your grandmother for her recipe. How much flour? Enough. How long in the oven? Until it's done.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 7.982,
+   "words_per_s": 3.13,
+   "heard": "And some of it isn't written anywhere. Ask your grandmother for her recipe. How much flour? Enough. How long in the oven until it's done?",
+   "wer": 0.0,
+   "f0_ratio": 1.189,
+   "end_db": -24.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "She'd tell you if she could. She just burnt a lot of cakes before you were born.",
+   "spoken": "She'd tell you if she could. She just burnt a lot of cakes before you were born.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.03.02.wav",
+   "take": 2,
+   "take_file": "main_1236/L11.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    },
+    {
+     "seed": 1237,
+     "wer": 0.059,
+     "f0_ratio": 1.05
+    }
+   ],
+   "duration_s": 4.022,
+   "words_per_s": 4.23,
+   "heard": "She'd tell you if she could. She just burnt a lot of cakes before you were born.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -60.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A Korean expert puts it more seriously. Getting all of this to work together:",
+   "spoken": "A Korean expert puts it more seriously. Getting all of this to work together:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    }
+   ],
+   "duration_s": 4.143,
+   "words_per_s": 3.38,
+   "heard": "A Korean expert puts it more seriously, getting all of this to work together.",
+   "wer": 0.0,
+   "f0_ratio": 1.155,
+   "end_db": -67.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.03.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"takes decades of accumulated know-how.\"",
+   "spoken": "\"takes decades of accumulated know-how.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.03.04.wav",
+   "take": 2,
+   "take_file": "male_1236/L11.03.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.167,
+     "f0_ratio": 0.858
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.728
+    }
+   ],
+   "duration_s": 2.111,
+   "words_per_s": 2.84,
+   "heard": "takes decades of accumulated know-how.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -57.8,
+   "retake": true,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L11.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So is that it? China can't copy anything? Careful. Bob has something under a sheet.",
+   "spoken": "So is that it? China can't copy anything? Careful. Bob has something under a sheet.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.03.05.wav",
+   "take": 2,
+   "take_file": "main_1236/L11.03.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.067,
+     "f0_ratio": 1.119
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    }
+   ],
+   "duration_s": 6.144,
+   "words_per_s": 2.44,
+   "heard": "So is that it? China can't copy anything, careful. Bob has something under a sheet.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -17.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The machine from before. The one with the marker.",
+   "spoken": "The machine from before. The one with the marker.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.776
+    }
+   ],
+   "duration_s": 2.773,
+   "words_per_s": 3.25,
+   "heard": "The machine from before. The one with the marker.",
+   "wer": 0.0,
+   "f0_ratio": 0.776,
+   "end_db": -25.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.02",
+   "speaker": "CH09",
+   "tone": "calm",
+   "text": "In July 2026, The Information reported that a Shanghai company had started making them. Around five this year. About twenty next year.",
+   "spoken": "In July twenty twenty-six, The Information reported that a Shanghai company had started making them. Around five this year. About twenty next year.",
+   "ref_clip": "FEMALE_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.703
+    }
+   ],
+   "duration_s": 7.515,
+   "words_per_s": 3.19,
+   "heard": "In July, 2026, the information reported that a Shanghai company had started making them around five this year, about 20 next year.",
+   "wer": 0.0,
+   "f0_ratio": 0.703,
+   "end_db": -9.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's not the fine pen. But most of the chips around you, in your car or your washing machine, never needed the fine pen.",
+   "spoken": "It's not the fine pen. But most of the chips around you, in your car or your washing machine, never needed the fine pen.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 6.6,
+   "words_per_s": 3.64,
+   "heard": "It's not the fine pen, but most of the chips around you in your car or your washing machine never needed the fine pen.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -20.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So, can you draw fine streets with a fat marker? You can, actually. You draw every second street. Then you shift the paper a tiny bit, and draw the ones in between.",
+   "spoken": "So, can you draw fine streets with a fat marker? You can, actually. You draw every second street. Then you shift the paper a tiny bit, and draw the ones in between.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 9.539,
+   "words_per_s": 3.35,
+   "heard": "So can you draw fine streets with a fat marker? You can, actually. You draw every second street, then you shift the paper a tiny bit and draw the ones in between.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -57.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's called multipatterning: several passes for one drawing. China's biggest chipmaker already does it, on ASML's older machines, and gets chips much finer than the marker should allow.",
+   "spoken": "It's called multipatterning: several passes for one drawing. China's biggest chipmaker already does it, on ASML's older machines, and gets chips much finer than the marker should allow.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.947
+    }
+   ],
+   "duration_s": 11.241,
+   "words_per_s": 2.49,
+   "heard": "It's called multi-patterning, several passes for one drawing. China's biggest chip maker already does it, on ASML's older machines and gets chips much finer than the marker should allow.",
+   "wer": 0.0,
+   "f0_ratio": 0.947,
+   "end_db": -46.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "But each extra pass takes time, costs money, and gives you one more chance to sneeze.",
+   "spoken": "But each extra pass takes time, costs money, and gives you one more chance to sneeze.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 4.89,
+   "words_per_s": 3.27,
+   "heard": "But each extra pass takes time, costs money, and gives you one more chance to sneeze.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -51.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So with the marker, you can get surprisingly far. With the fine pen, you can do it all day long, at a price that makes sense.",
+   "spoken": "So with the marker, you can get surprisingly far. With the fine pen, you can do it all day long, at a price that makes sense.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.343
+    }
+   ],
+   "duration_s": 6.978,
+   "words_per_s": 3.73,
+   "heard": "So with the marker, you can get surprisingly far. With the fine pen, you can do it all day long at a price that makes sense.",
+   "wer": 0.0,
+   "f0_ratio": 1.343,
+   "end_db": -45.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The day the news breaks about Bob's marker, ASML's shares fall about eight percent.",
+   "spoken": "The day the news breaks about Bob's marker, ASML's shares fall about eight percent.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.991
+    }
+   ],
+   "duration_s": 4.885,
+   "words_per_s": 2.87,
+   "heard": "The day the news breaks about Bob's marker, ASML's shares fall about 8 percent.",
+   "wer": 0.0,
+   "f0_ratio": 0.991,
+   "end_db": -17.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then it gets up, dusts off its suit, and opens the garage. It expects to ship about a hundred and thirty machines of that kind in 2026.",
+   "spoken": "Then it gets up, dusts off its suit, and opens the garage. It expects to ship about a hundred and thirty machines of that kind in twenty twenty-six.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 7.641,
+   "words_per_s": 3.66,
+   "heard": "Then it gets up, dusts off its suit, and opens the garage. It expects to ship about 130 machines of that kind in 2026.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -24.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And if you look under Bob's, some key parts reportedly still come from Japan.",
+   "spoken": "And if you look under Bob's, some key parts reportedly still come from Japan.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.119
+    }
+   ],
+   "duration_s": 4.16,
+   "words_per_s": 3.37,
+   "heard": "And if you look under Bob's, some key parts reportedly still come from Japan.",
+   "wer": 0.0,
+   "f0_ratio": 1.119,
+   "end_db": -22.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Five is not a hundred and thirty. But five is not zero.",
+   "spoken": "Five is not a hundred and thirty. But five is not zero.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.808
+    }
+   ],
+   "duration_s": 3.2,
+   "words_per_s": 3.44,
+   "heard": "Five is not 130, but five is not zero.",
+   "wer": 0.0,
+   "f0_ratio": 0.808,
+   "end_db": -20.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So if he can copy the marker, when does he get the pen?",
+   "spoken": "So if he can copy the marker, when does he get the pen?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.289
+    }
+   ],
+   "duration_s": 3.729,
+   "words_per_s": 3.49,
+   "heard": "So, if he can copy the marker, when does he get the pen?",
+   "wer": 0.0,
+   "f0_ratio": 1.289,
+   "end_db": -26.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Maybe he already has one. In June 2026, American officials say one of ASML's machines may be running in China.",
+   "spoken": "Maybe he already has one. In June twenty twenty-six, American officials say one of ASML's machines may be running in China.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 7.157,
+   "words_per_s": 3.07,
+   "heard": "Maybe he already has one. In June 2026, American officials say one of ASML's machines may be running in China.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -28.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "They show no evidence in public. ASML says it never shipped one there.",
+   "spoken": "They show no evidence in public. ASML says it never shipped one there.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 3.989,
+   "words_per_s": 3.26,
+   "heard": "They show no evidence in public. ASML says it never shipped one there.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -51.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It'd be quite a thing to lose. It's a school bus.",
+   "spoken": "It'd be quite a thing to lose. It's a school bus.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.242
+    }
+   ],
+   "duration_s": 2.784,
+   "words_per_s": 3.95,
+   "heard": "it'd be quite a thing to lose. It's a school bus.",
+   "wer": 0.0,
+   "f0_ratio": 1.242,
+   "end_db": -18.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Decades? Please. Nobody starts from scratch.\"",
+   "spoken": "\"Decades? Please. Nobody starts from scratch.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.01.wav",
+   "take": 1,
+   "take_file": "male_1235/L13.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.297
+    }
+   ],
+   "duration_s": 2.843,
+   "words_per_s": 2.11,
+   "heard": "Decades, please. Nobody starts from scratch.",
+   "wer": 0.0,
+   "f0_ratio": 1.297,
+   "end_db": -24.0,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And he's right. Bob isn't inventing. He's seen the finished cake.",
+   "spoken": "And he's right. Bob isn't inventing. He's seen the finished cake.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.253
+    }
+   ],
+   "duration_s": 3.504,
+   "words_per_s": 3.14,
+   "heard": "And he's right. Bob isn't inventing. He's seen the finished cake.",
+   "wer": 0.0,
+   "f0_ratio": 1.253,
+   "end_db": -19.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A former ASML engineer, now an analyst, says the same.",
+   "spoken": "A former ASML engineer, now an analyst, says the same.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 3.903,
+   "words_per_s": 2.56,
+   "heard": "A former ASML engineer, now an analyst, says the same.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -45.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"No doubt this is technically feasible, it's just a question of timeline.\"",
+   "spoken": "\"No doubt this is technically feasible, it's just a question of timeline.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L13.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.758
+    }
+   ],
+   "duration_s": 3.604,
+   "words_per_s": 3.33,
+   "heard": "No doubt this is technically feasible, it's just a question of timeline.",
+   "wer": 0.0,
+   "f0_ratio": 0.758,
+   "end_db": -38.3,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So, what timeline? Beijing wants working chips by 2028, Reuters reports. People close to the project say 2030 is more realistic.",
+   "spoken": "So, what timeline? Beijing wants working chips by twenty twenty-eight, Reuters reports. People close to the project say twenty thirty is more realistic.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 8.844,
+   "words_per_s": 2.71,
+   "heard": "So what timeline? Beijing wants working chips by 2028. Reuters reports. People close to the project say 2030 is more realistic.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -66.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And ASML's boss says China is ten to fifteen years behind.",
+   "spoken": "And ASML's boss says China is ten to fifteen years behind.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.963
+    }
+   ],
+   "duration_s": 3.668,
+   "words_per_s": 3.0,
+   "heard": "And ASML's boss says China is 10 to 15 years behind.",
+   "wer": 0.0,
+   "f0_ratio": 0.963,
+   "end_db": -58.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Of course, he also sells the machine. Ask a baker if you should make your own bread.",
+   "spoken": "Of course, he also sells the machine. Ask a baker if you should make your own bread.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 4.598,
+   "words_per_s": 3.7,
+   "heard": "Of course, he also sells the machine. Ask a baker if you should make your own bread.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -28.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.03.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So nobody knows the date. But one thing could make Bob run faster. And it isn't in China.",
+   "spoken": "So nobody knows the date. But one thing could make Bob run faster. And it isn't in China.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.03.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.2,
+   "words_per_s": 3.46,
+   "heard": "So nobody knows the date, but one thing could make Bob run faster, and it isn't in China.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -45.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In December 2026, the US Congress votes for another padlock. This one's also aimed at the older machines, and at repairing them.",
+   "spoken": "In December twenty twenty-six, the US Congress votes for another padlock. This one's also aimed at the older machines, and at repairing them.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 7.439,
+   "words_per_s": 3.23,
+   "heard": "In December 2026, the U.S. Congress votes for another padlock. This one's also aimed at the older machines and at repairing them.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -40.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "At Christmas, the president still hadn't said if he'd sign.",
+   "spoken": "At Christmas, the president still hadn't said if he'd sign.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.494
+    }
+   ],
+   "duration_s": 3.166,
+   "words_per_s": 3.16,
+   "heard": "At Christmas, the president still hadn't said if he'd sign.",
+   "wer": 0.0,
+   "f0_ratio": 1.494,
+   "end_db": -60.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The bans do slow things down, Reuters's sources say. That's partly why Bob shops for second-hand bricks. But ASML's boss warns: ban the old machines too, and China gets a reason to pay for its own. He has a shop to protect. He may still have a point.",
+   "spoken": "The bans do slow things down, Reuters's sources say. That's partly why Bob shops for second-hand bricks. But ASML's boss warns: ban the old machines too, and China gets a reason to pay for its own. He has a shop to protect. He may still have a point.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    }
+   ],
+   "duration_s": 14.006,
+   "words_per_s": 3.5,
+   "heard": "The bans do slow things down, Reuters' sources say. That's partly why Bob shops for secondhand bricks. But ASML's boss warns, ban the old machines too and China gets a reason to pay for its own. He has a shop to protect. He may still have a point.",
+   "wer": 0.0,
+   "f0_ratio": 1.063,
+   "end_db": -51.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Lock the shop, and they build their own.",
+   "spoken": "Lock the shop, and they build their own.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 2.0,
+   "words_per_s": 4.0,
+   "heard": "lock the shop and they build their own.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -13.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L15.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Back to the box. So why can't China copy ASML yet? Because three bricks are still missing. A light that took years to get bright. Mirrors that only one company makes. And all the years it took thousands of people to learn how to fit it together.",
+   "spoken": "Back to the box. So why can't China copy ASML yet? Because three bricks are still missing. A light that took years to get bright. Mirrors that only one company makes. And all the years it took thousands of people to learn how to fit it together.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L15.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L15.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 12.951,
+   "words_per_s": 3.63,
+   "heard": "Back to the box, so why can't China copy ASML yet? Because three bricks are still missing, a light that took years to get bright, mirrors that only one company makes, and all the years it took thousands of people to learn how to fit it together.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -20.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L15.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Take away one friend, and even the original falls down.",
+   "spoken": "Take away one friend, and even the original falls down.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L15.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L15.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 3.003,
+   "words_per_s": 3.33,
+   "heard": "Take away one friend, and even the original falls down.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -21.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L15.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "There was a manual, in the end. It's nearly thirty years of mistakes.",
+   "spoken": "There was a manual, in the end. It's nearly thirty years of mistakes.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L15.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L15.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 3.77,
+   "words_per_s": 3.45,
+   "heard": "There was a manual in the end. It's nearly 30 years of mistakes.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -33.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L15.02.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "You can copy a machine. Can you copy thirty years?",
+   "spoken": "You can copy a machine. Can you copy thirty years?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L15.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L15.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.451
+    }
+   ],
+   "duration_s": 2.988,
+   "words_per_s": 3.35,
+   "heard": "You can copy a machine. Can you copy 30 years?",
+   "wer": 0.0,
+   "f0_ratio": 1.451,
+   "end_db": -65.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L15.02.03",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Bob's picked up his pencil. When does he print his first chip? 2028, 2030, or 2040? One date, in the comments.",
+   "spoken": "Bob's picked up his pencil. When does he print his first chip? twenty twenty-eight, twenty thirty, or twenty forty? One date, in the comments.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L15.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L15.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    }
+   ],
+   "duration_s": 8.412,
+   "words_per_s": 2.97,
+   "heard": "Bob's picked up his pencil. When does he print his first chip, 2028, 2030, or 2040? One date in the comments.",
+   "wer": 0.0,
+   "f0_ratio": 1.238,
+   "end_db": -31.0,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}

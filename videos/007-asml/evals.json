@@ -1,4 +1,27 @@
 {
  "video": "007-asml",
- "results": []
+ "results": [
+  {
+   "id": "VO1",
+   "stage": "07",
+   "value": 0,
+   "threshold": "0 wrong name or figure, WER <= 3 % per line",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "script v6",
+   "note": "E6; value = wrong names or figures; 174/177 lines at WER <= 3 % (Whisper small.en); L05.02.01, L05.03.02, L08.02.01 above, words confirmed by wav2vec2"
+  },
+  {
+   "id": "E4",
+   "stage": "07",
+   "value": 1019.03,
+   "threshold": "18-22 min +-10 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "script v6",
+   "note": "16 min 59 s: under 18 min, inside the 10 % margin; Franco is told"
+  }
+ ]
 }
