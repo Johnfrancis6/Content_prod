@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""A Short of 006: narrator takes -> voice.wav + measured timing JSON, then the sound plan for system/sound_v3/mix_v3.py.
+
+    python3 make_short.py voice S1 WORK TAKES_DIR [TAKES_DIR ...]   picks the best take per line, writes WORK/S1/voice.wav
+                                                                    and system/remotion/src/shorts/Short006S1.timing.json
+    python3 make_short.py plan S1                                   writes sound/S1.plan.json (after `voice`)
+
+Takes: system/sound/qwen_takes.py, checked by system/sound/final_voice.py check (WER per take in checks.json).
+Line ids: L<short>.01.<line>. `g` in the timing file = measured start of each caption group (Whisper word times).
+Sounds are recorded ones only (D-98); levels from docs/v3/channel/sound.md.
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[4]
+CODE = ROOT / "system" / "remotion" / "src" / "shorts"
+START, GAP, TAIL = 0.15, 0.32, 0.9
+WHIP_LEAD = 0.13  # the whoosh starts a little before the cut
+
+
+def timing(short):
+    f = CODE / f"Short006{short}.timing.json"
+    return f, json.loads(f.read_text(encoding="utf-8"))
+
+
+def ff(*a):
+    return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-y", *map(str, a)], capture_output=True, check=True).stderr.decode()
+
+
+def dur(f):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
+
+
+def lufs(f):
+    s = ff("-stream_loop", "2", "-i", f, "-af", "ebur128", "-f", "null", "-")
+    return float(re.search(r"I:\s+(-?[0-9.]+) LUFS", s[s.rfind("Summary:"):]).group(1))
+
+
+def words(s):
+    return re.findall(r"[a-z0-9']+", s.lower().replace("-", " "))
+
+
+def align(groups, heard, start, end):
+    """Start of each caption group: group k starts at the share of letters said before it, snapped to the nearest heard
+    word whose text is the group's first word (Whisper writes figures its own way, so words are not matched one to one)."""
+    n = [sum(len(w) for w in words(g)) + 1 for g in groups]
+    out, a = [start], n[0]
+    for g, k in zip(groups[1:], n[1:]):
+        guess, first = start + a / sum(n) * (end - start), words(g)[0]
+        same = [s for w, s in heard if words(w)[:1] == [first] and abs(s - guess) < 1.0 and s > out[-1]]
+        near = [s for w, s in heard if abs(s - guess) < 0.8 and s > out[-1]]
+        pool = same or near or [guess]
+        out.append(min(pool, key=lambda s: abs(s - guess)))
+        a += k
+    return [round(x, 3) for x in out]
+
+
+def voice(short, work, dirs):
+    from faster_whisper import WhisperModel
+    wm = WhisperModel("small.en", device="cpu", compute_type="int8")
+    tf, tim = timing(short)
+    out = Path(work) / short
+    out.mkdir(parents=True, exist_ok=True)
+    picks_f = HERE / "takes.json"
+    picks = json.loads(picks_f.read_text()) if picks_f.exists() else {}
+    forced = picks.get("forced", {})
+    t, parts = START, []
+    for i, l in enumerate(tim["lines"], 1):
+        lid = f"L{short[1]}.01.{i:02d}"
+        cand = []
+        for d in dirs:
+            c = json.loads((Path(d) / "checks.json").read_text())
+            c = c.get("takes", c)
+            c = c.get(lid) if isinstance(c, dict) else next((x for x in c if x["line"] == lid), None)
+            f = Path(d) / f"{lid}.wav"
+            if c and f.exists():
+                cand.append((c["wer"], Path(d).name, f))
+        wer, name, src = next((x for x in cand if x[1] == forced.get(lid)), min(cand, key=lambda x: x[0]))
+        f = out / f"{lid}.wav"
+        edge = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
+        ff("-i", src, "-af", f"{edge},areverse,{edge},areverse,afade=t=in:d=0.005", "-ar", 48000, "-ac", 1, f)
+        g = -16.0 - lufs(f)
+        lv = out / f"{lid}_lv.wav"
+        ff("-i", f, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", lv)
+        d = dur(lv)
+        segs, _ = wm.transcribe(str(lv), beam_size=5, language="en", word_timestamps=True)
+        heard = [(w.word.strip(), t + w.start) for s in segs for w in s.words]
+        groups = [x.strip() for x in l["text"].split("|")]
+        l.update(start=round(t, 3), end=round(t + d, 3), g=align(groups, heard, t, t + d))
+        parts.append((lv, t))
+        picks.setdefault(short, {})[lid] = {"take": name, "wer": wer, "s": round(d, 2), "heard": " ".join(w for w, _ in heard)}
+        print(lid, name, "wer", wer, f"{d:.2f}s", picks[short][lid]["heard"])
+        t += d + GAP
+    total = round(t - GAP + TAIL, 2)
+    ins = [x for p, _ in parts for x in ("-i", p)]
+    fl = ";".join(f"[{k}]adelay={int(s * 1000)}[a{k}]" for k, (_, s) in enumerate(parts))
+    ff(*ins, "-filter_complex", fl + ";" + "".join(f"[a{k}]" for k in range(len(parts))) + f"amix=inputs={len(parts)}:normalize=0,apad,atrim=0:{total}[o]", "-map", "[o]", out / "voice.wav")
+    tim.update(duration=total, status="measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)")
+    tf.write_text(json.dumps(tim, indent=1), encoding="utf-8")
+    picks_f.write_text(json.dumps(picks, indent=1), encoding="utf-8")
+    print("total", total)
+
+
+SOUNDS = {  # id -> (file, licence)
+    "WHOOSH": ("W1.wav", "LIC-FS-0001"), "HIT": ("I1.wav", "LIC-FS-0002"), "POP": ("C1.wav", "LIC-FS-0003"),
+    "BOING": ("C2.wav", "LIC-FS-0004"), "STEP": ("G4.wav", "LIC-FS-0009"), "STAMP": ("G9.wav", "LIC-FS-0014"),
+    "DING": ("G11.wav", "LIC-FS-0016"), "MUSIC": ("MB.mp3", "LIC-PIX-0003"), "TENSE": ("MA.mp3", "LIC-PIX-0002"),
+    "KACHING": ("KACHING.mp3", "LIC-FS-0021"), "CHEER": ("CHEER.mp3", "LIC-FS-0022"), "FIRE": ("FIRE.mp3", "LIC-FS-0023"),
+    "BILLS": ("BILLS.mp3", "LIC-FS-0024"), "BELL": ("BELL.mp3", "LIC-FS-0025"), "TILL": ("TILL.mp3", "LIC-FS-0026"),
+    "COIN": ("COIN.mp3", "LIC-FS-0027"),
+}
+
+
+def cues(tim):
+    lines = {l["id"]: l for l in tim["lines"]}
+
+    def at(i):
+        return lines[i]["start"]
+
+    def in_(i, k):  # same function as inLine() in kit.tsx
+        l = lines[i]
+        n = [len(x.strip()) + 4 for x in l["text"].split("|")]
+        s, a = [], 0
+        for x in n:
+            s.append(a / sum(n))
+            a += x
+        m = [*l.get("g", [l["start"] + q * (l["end"] - l["start"]) for q in s]), l["end"]]
+        s.append(1)
+        j = max(q for q in range(len(n)) if k >= s[q])
+        return m[j] + (k - s[j]) / (s[j + 1] - s[j]) * (m[j + 1] - m[j])
+    return at, in_
+
+
+def plan(short):
+    _, tim = timing(short)
+    at, in_ = cues(tim)
+    end, ev = tim["duration"], []
+
+    def sfx(sound, t, rel, **o):
+        ev.append({"id": f"{sound}.{len(ev)}", "layer": "sfx", "sound": sound, "at": round(max(0, t), 3), "rel": rel, **o})
+
+    def bed(layer, sound, a, b, rel, **o):
+        ev.append({"id": f"{sound}.{len(ev)}", "layer": layer, "sound": sound, "at": round(a, 3), "end": round(b, 3), "rel": rel, "loop": True, **o})
+
+    def whips(*ts):
+        for t in ts:
+            sfx("WHOOSH", t - WHIP_LEAD, -11)
+
+    if short == "S1":
+        a, up = in_("L1", 0.42), in_("L1", 0.42) + 1.75
+        shop, press, over = in_("L3", 0.56), at("L4") + 1.15, in_("L4", 0.8)
+        an, oa = in_("L5", 0.28), in_("L5", 0.62)
+        bed("music", "MUSIC", 0, over, -16, fade_in=0.05, fade_out=0.05)
+        bed("music", "TENSE", at("L5") - 0.2, at("L7") - 0.2, -16, src_at=20, fade_in=0.3, fade_out=0.3)
+        bed("music", "MUSIC", at("L7") - 0.2, end, -16, src_at=40, fade_in=0.2, fade_out=0.7)
+        whips(a, at("L3") - 0.2, at("L4") - 0.2, at("L5") - 0.2, at("L7") - 0.2)
+        for k in range(int((a - 0.3) * 2.3)):
+            sfx("STEP", 0.1 + k / 2.3, -20)
+        sfx("POP", 0.72, -14)
+        sfx("BILLS", a + 0.1, -17, src_len=1.6, fade_out=0.15)
+        sfx("KACHING", up - 0.09, -9, fade_out=0.6, src_len=2.0)
+        sfx("BOING", at("L2") + 0.02, -14)
+        for k in range(int((shop - at("L3")) * 2.3)):
+            sfx("STEP", at("L3") + k / 2.3, -21)
+        sfx("STAMP", shop + 0.3, -10)
+        sfx("DING", press, -13)
+        sfx("CHEER", in_("L4", 0.42), -15, src_len=4.0, fade_in=0.2, fade_out=1.2)
+        sfx("HIT", over, -8, src_len=1.5, fade_out=0.4)
+        sfx("BILLS", an, -17, src_len=1.6, fade_out=0.15)
+        sfx("KACHING", an + 1.5, -10, src_len=2.0, fade_out=0.6)
+        sfx("BILLS", oa, -18, src_len=1.2, fade_out=0.15)
+        sfx("TILL", oa + 1.0, -14, src_len=1.5, fade_out=0.4)
+        sfx("POP", at("L6") + 0.35, -15)
+        sfx("DING", in_("L6", 0.42), -15)
+        sfx("BOING", in_("L6", 0.78), -14)
+        sfx("POP", at("L7") + 0.1, -14)
+        sfx("POP", at("L7") + 0.35, -14)
+        sfx("HIT", at("L8") + 0.43, -9, src_len=1.2, fade_out=0.4)
+    elif short == "S2":
+        up, o, book, tag = in_("L1", 0.36), in_("L1", 0.56), in_("L3", 0.66), in_("L4", 0.42)
+        nf, f0, f1, g0 = in_("L4", 0.72), in_("L5", 0.34), in_("L5", 0.62), in_("L5", 0.72)
+        bed("music", "MUSIC", 0, at("L4") - 0.2, -16, src_at=10, fade_in=0.05, fade_out=0.3)
+        bed("music", "TENSE", at("L4") - 0.2, f1, -16, fade_in=0.3, fade_out=0.05)
+        bed("music", "TENSE", at("L6") - 0.1, at("L7") - 0.2, -17, src_at=40, fade_in=0.2, fade_out=0.3)
+        bed("music", "MUSIC", at("L7") - 0.2, end, -16, src_at=50, fade_in=0.2, fade_out=0.7)
+        whips(at("L3") - 0.2, at("L4") - 0.2, at("L5") - 0.2, at("L7") - 0.2)
+        sfx("KACHING", up - 0.09, -9, src_len=2.0, fade_out=0.6)
+        sfx("POP", o, -14)
+        sfx("BOING", at("L2") + 0.2, -15)
+        sfx("BELL", at("L3") + 0.38, -13, src_len=2.5, fade_out=1.0)
+        for i in range(4):
+            sfx("POP", in_("L3", 0.42) + 0.2 + i * 0.18, -18)
+        sfx("BILLS", book - 0.05, -21, src_len=0.5, fade_out=0.15)
+        for i in range(3):
+            sfx("BILLS", in_("L4", 0.2) + 0.8 + i * 1.1, -22, src_len=0.5, fade_out=0.15)
+        sfx("STAMP", tag + 0.3, -11)
+        sfx("BOING", nf, -14)
+        sfx("HIT", f1, -7, src_len=1.6, fade_out=0.5)
+        sfx("KACHING", in_("L5", 0.92) - 0.09, -11, src_len=2.0, fade_out=0.6)
+        bed("amb", "FIRE", at("L6") - 0.15, at("L7") - 0.2, -17, fade_in=0.15, fade_out=0.2)
+        sfx("COIN", at("L7") + 0.1, -15, src_at=0.5, src_len=2.6, fade_out=0.5)
+        for i in range(3):
+            sfx("TILL", at("L8") + 0.3 + i * 0.16, -17, src_len=0.9, fade_out=0.3)
+    used = {e["sound"] for e in ev}
+    p = {"version": 1, "scene": f"006-openai Short {short}", "duration": end, "voice": f"{short}/voice.wav",
+         "mix": {"attack_s": 0.15, "release_s": 0.6, "gap_min_s": 0.6, "gap_lift_lu": 5, "amb_duck_db": 3},
+         "target": {"lufs": -14.0, "tp": -1.0},
+         "sounds": {k: {"file": f, "licence": lic} for k, (f, lic) in SOUNDS.items() if k in used},
+         "events": sorted(ev, key=lambda e: e["at"])}
+    (HERE / f"{short}.plan.json").write_text(json.dumps(p, indent=1), encoding="utf-8")
+    print(short, len(ev), "events,", len(used), "sounds")
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "voice":
+        voice(sys.argv[2], sys.argv[3], sys.argv[4:])
+    else:
+        plan(sys.argv[2])

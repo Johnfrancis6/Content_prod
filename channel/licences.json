@@ -1620,6 +1620,90 @@
    "video": "007-asml",
    "decision": "D-102",
    "notes": "Drive videos/007-asml/07_publish/thumbnails/thumb_A_v1.png, thumb_B_v1.png, thumb_C_v1.png (media.json); ASML name shown only to identify the company (D-106)"
+  },
+  {
+   "id": "LIC-FS-0021",
+   "item": "'Cha Ching.wav' by deleted_user_96253 (Freesound 351304), 006-openai Shorts KACHING: cash register, money arrives",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by deleted_user_96253",
+   "url": "https://freesound.org/people/deleted_user_96253/sounds/351304/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/07_publish/shorts/sounds/KACHING.mp3, sha256 89a3e797b08677db…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0022",
+   "item": "'Crowd.Yay.Applause.25ppl.Short.wav' by jessepash (Freesound 139972), 006-openai Shorts CHEER: crowd cheer",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by jessepash",
+   "url": "https://freesound.org/people/jessepash/sounds/139972/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/07_publish/shorts/sounds/CHEER.mp3, sha256 51a08430d441f5c2…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0023",
+   "item": "'Ambiance_Campfire_Loop_Stereo.wav' by Nox_Sound (Freesound 558967), 006-openai Shorts FIRE: camp fire ambience",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by Nox_Sound",
+   "url": "https://freesound.org/people/Nox_Sound/sounds/558967/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/07_publish/shorts/sounds/FIRE.mp3, sha256 62ee6ffe5dbfa1f8…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0024",
+   "item": "'banknote-counter.wav' by madvedj (Freesound 178097), 006-openai Shorts BILLS: banknote counter",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by madvedj",
+   "url": "https://freesound.org/people/madvedj/sounds/178097/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/07_publish/shorts/sounds/BILLS.mp3, sha256 56a750a4c439550a…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0025",
+   "item": "'Ship Bell Single Ring' by Sojan (Freesound 353233), 006-openai Shorts BELL: market bell",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by Sojan",
+   "url": "https://freesound.org/people/Sojan/sounds/353233/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/07_publish/shorts/sounds/BELL.mp3, sha256 de857755e6caf48a…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0026",
+   "item": "'Cash Register Fake.wav' by CapsLok (Freesound 184438), 006-openai Shorts TILL: cash drawer",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by CapsLok",
+   "url": "https://freesound.org/people/CapsLok/sounds/184438/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/07_publish/shorts/sounds/TILL.mp3, sha256 efd380e06aa7abbf…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0027",
+   "item": "'Coin spinning' by mcpable (Freesound 131935), 006-openai Shorts COIN: spinning coin",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by mcpable",
+   "url": "https://freesound.org/people/mcpable/sounds/131935/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/07_publish/shorts/sounds/COIN.mp3, sha256 09d56d4b6259323a…",
+   "video": "006-openai"
   }
  ]
 }

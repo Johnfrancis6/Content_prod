@@ -9,14 +9,14 @@ import {resolvePose} from '../characters/library';
 import {CharacterLook} from '../characters/look';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
-import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, near, vpush, vshake, withR} from './kit';
+import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, inLine, near, vpush, vshake, withR} from './kit';
 import {Audience, Burst, F, Note, Room, Sign, label, st} from './sets';
 import timing from './Short006S2.timing.json';
 
 const LINES = timing.lines as Line[];
 const ln = (id: string) => LINES.find((l) => l.id === id)!;
 const at = (id: string) => ln(id).start;
-const in_ = (id: string, k: number) => lerp(ln(id).start, ln(id).end, k);
+const in_ = (id: string, k: number) => inLine(ln(id), k);
 const AN = '#d97757', OA = '#10a37f', XO = 246, XA = 690;
 const open2 = {L: {a: 70, b: 55, hand: 'open' as const}, R: {a: 70, b: 55, hand: 'open' as const}, lean: 0};
 

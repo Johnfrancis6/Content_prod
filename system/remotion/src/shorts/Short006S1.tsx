@@ -8,7 +8,7 @@ import {resolvePose} from '../characters/library';
 import {CharacterLook} from '../characters/look';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
-import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, near, vpush, vshake, withR} from './kit';
+import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, inLine, near, vpush, vshake, withR} from './kit';
 import {Audience, Burst, Crate, F, Room, Sign, label, st} from './sets';
 import timing from './Short006S1.timing.json';
 
@@ -16,7 +16,7 @@ const LINES = timing.lines as Line[];
 const ln = (id: string) => LINES.find((l) => l.id === id)!;
 const at = (id: string) => ln(id).start;
 /** Moment inside a line, as a share of its length: follows the real voice when the timing file is replaced. */
-const in_ = (id: string, k: number) => lerp(ln(id).start, ln(id).end, k);
+const in_ = (id: string, k: number) => inLine(ln(id), k);
 const PX = 4.6; // tower: pixels per billion dollars a year
 const AN = '#d97757', OA = '#10a37f';
 

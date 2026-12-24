@@ -55,15 +55,29 @@ export const Figure: React.FC<{t: number; at: number; big: string; sub?: string;
     </g>
   );
 };
-export type Line = {id: string; start: number; end: number; text: string};
-/** Captions: one short group at a time, just above the area YouTube covers. Time shared by group length. */
+/** g: measured start of each caption group (written by shorts_voice.py); absent while the timing is estimated. */
+export type Line = {id: string; start: number; end: number; text: string; g?: number[]};
+const groups = (l: Line) => {
+  const g = l.text.split('|').map((x) => x.trim()), n = g.map((x) => x.length + 4), sum = n.reduce((a, b) => a + b, 0);
+  let a = 0;
+  const share = n.map((x) => { const v = a / sum; a += x; return v; }); // estimated start of each group, as a share of the line
+  return {g, share, start: l.g ?? share.map((s) => l.start + s * (l.end - l.start))};
+};
+/** Moment inside a line. `k` is a share of the estimated line; with a measured voice it lands at the same place in the words. */
+export const inLine = (l: Line, k: number) => {
+  const {share, start} = groups(l), s = [...share, 1], m = [...start, l.end];
+  let i = 0;
+  while (i < share.length - 1 && k >= s[i + 1]) i++;
+  return m[i] + ((k - s[i]) / (s[i + 1] - s[i])) * (m[i + 1] - m[i]);
+};
+/** Captions: one short group at a time, just above the area YouTube covers. */
 export const Captions: React.FC<{t: number; lines: Line[]}> = ({t, lines}) => {
   const l = lines.find((x) => t >= x.start && t < x.end + 0.25);
   if (!l) return null;
-  const g = l.text.split('|').map((x) => x.trim()), n = g.map((x) => x.length + 4), sum = n.reduce((a, b) => a + b, 0);
-  let a = l.start, i = 0;
-  while (i < g.length - 1 && t >= a + (n[i] / sum) * (l.end - l.start)) a += (n[i++] / sum) * (l.end - l.start);
-  const k = 0.9 + 0.1 * clamp((t - a) / 0.1);
+  const {g, start} = groups(l);
+  let i = 0;
+  while (i < g.length - 1 && t >= start[i + 1]) i++;
+  const k = 0.9 + 0.1 * clamp((t - start[i]) / 0.1);
   return <text transform={`translate(${CX} 1222) scale(${k})`} textAnchor="middle" fill="#fff" style={{fontFamily: FONT, fontWeight: 800, fontSize: Math.min(58, 1340 / g[i].length), ...outline(16)}}>{g[i]}</text>;
 };
 export const Guide: React.FC = () => (
