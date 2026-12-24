@@ -101,6 +101,20 @@ def onset(s, sil):
     return (r[-1][1], r[-1][1] - r[-1][0]) if r else (s, 0.0)
 
 
+DIP_DB = -24  # under the loud speech level
+
+
+def dip(x, sr, at, prev):
+    """Quietest 20 ms near a word start (never before the previous word is under way): time and level in dB."""
+    import numpy as np
+    n = sr // 100
+    e = np.sqrt((x[:len(x) // n * n].reshape(-1, n) ** 2).mean(1)) + 1e-9
+    ref, e2 = np.percentile(e, 95), np.sqrt((e[:-1] ** 2 + e[1:] ** 2) / 2)
+    a, b = int(max(at - 0.15, prev + 0.08) * 100), int((at + 0.06) * 100) + 1
+    k = a + int(e2[a:max(b, a + 1)].argmin())
+    return (k + 1) / 100, 20 * float(np.log10(e2[k] / ref))
+
+
 def voice(short, work, dirs):
     import numpy as np
     import soundfile as sf
@@ -139,29 +153,28 @@ def voice(short, work, dirs):
         x, sr = sf.read(lv)
         sil, said = silences(x, sr), words(l["text"])
         raw = align(said, heard, len(x) / sr)
+        for key, s in pc.get("at", {}).items():  # word start read on the waveform where Whisper is wrong, s from the start of the take
+            raw[pick(said, key)] = s
         ons = [onset(s, sil) for s in raw]
         start = [a for a, _ in ons]
         for k in range(1, len(start)):
             start[k] = max(start[k], start[k - 1] + 0.02)
         # the chosen pauses: silence added just before the word, in the silence itself or at the quietest point
-        cuts = []
+        # only where the voice really dips: a pause cut into a running syllable is heard as a chopped word
+        cuts, skipped = [], []
         for key, want in pc.get("hold", {}).items():
             k = pick(said, key)
-            at, have = start[k], ons[k][1]
-            if not have:
-                a, b = int((at - 0.08) * sr), int((at + 0.06) * sr)
-                e = np.convolve(x[a:b] ** 2, np.ones(480), "same")
-                at = (a + int(e.argmin())) / sr
-                start[k] = max(at, start[k])
-            else:
-                at -= 0.02
-            if want > have:
+            have, (at, depth) = ons[k][1], dip(x, sr, start[k], start[k - 1] if k else 0)
+            if depth > DIP_DB:
+                skipped.append(f"{key} {depth:.0f} dB")
+            elif want > have:
                 cuts.append((at, want - have))
+                start[k] = max(start[k], at)
         for at, add in sorted(cuts, reverse=True):
-            q, z = int(at * sr), 144
+            q, fo, fi = int(at * sr), int(0.02 * sr), int(0.008 * sr)
             a, b = x[:q].copy(), x[q:].copy()
-            a[-z:] *= np.linspace(1, 0, z)
-            b[:z] *= np.linspace(0, 1, z)
+            a[-fo:] *= np.linspace(1, 0, fo)
+            b[:fi] *= np.linspace(0, 1, fi)
             x = np.concatenate([a, np.zeros(int(add * sr)), b])
             start = [s + add if s >= at - 0.001 else s for s in start]
         sf.write(lv, x, sr)
@@ -174,7 +187,7 @@ def voice(short, work, dirs):
         parts.append((lv, t))
         picks[lid] = {"take": name, "wer": wer, "s": round(d, 2), "heard": " ".join(w for w, _ in heard)}
         after = pc.get("after", GAP)
-        print(f"{lid} {name} wer {wer} {d:.2f}s +{sum(a for _, a in cuts):.2f} after {after} | {picks[lid]['heard']}")
+        print(f"{lid} {name} wer {wer} {d:.2f}s +{sum(a for _, a in cuts):.2f} after {after}{" | NO GAP: " + ", ".join(skipped) if skipped else ""} | {picks[lid]['heard']}")
         t += d + after
     total = round(t - after + TAIL, 2)
     ins = [x for p, _ in parts for x in ("-i", p)]
@@ -368,6 +381,46 @@ def plan(short):
         for i in range(2):
             sfx("POP", at("L7") + 0.35 + i * 0.25, -15)
         sfx("COIN", at("L8") + 0.5, -15, src_at=0.5, src_len=2.2, fade_out=0.5)
+    elif short == "S6":
+        big, tear, rew = on("L1", "forty"), on("L2", "non", -0.05), on("L3", "donation", -0.1)
+        got, tot, day, pour, one = on("L9", "133"), on("L9", "total"), on("L10", "a"), on("L11", "would"), on("L11", "one")
+        bed("music", "TENSE", 0, at("L3"), -17, src_at=20, fade_in=0.05, fade_out=0.3)
+        bed("music", "MUSIC", at("L4") - 0.2, at("L9") - 0.2, -17, src_at=20, fade_in=0.2, fade_out=0.1)
+        bed("music", "TENSE", at("L10") - 0.2, on("L11", "about", -0.3), -16, src_at=40, fade_in=0.2, fade_out=0.05)
+        bed("music", "MUSIC", at("L12") - 0.2, end, -17, src_at=60, fade_in=0.2, fade_out=0.7)
+        bed("amb", "FIRE", 0, rew + 1.2, -18, fade_in=0.05, fade_out=0.6)
+        bed("amb", "FIRE", at("L10") - 0.15, at("L12") - 0.2, -18, fade_in=0.15, fade_out=0.2)
+        whips(*(at(k) - 0.2 for k in ("L6", "L7", "L9", "L10", "L12")))
+        sfx("HIT", big, -9, src_len=1.3, fade_out=0.4)
+        sfx("BILLS", tear, -13, src_len=0.6, fade_out=0.15)
+        sfx("BOING", tear + 0.35, -15)
+        sfx("BILLS", rew + 0.2, -17, src_len=1.6, fade_out=0.3)
+        sfx("POP", on("L4", "build"), -16)
+        sfx("CHEER", on("L4", "everyone"), -19, src_len=1.6, fade_in=0.1, fade_out=0.6)
+        sfx("KACHING", on("L5", "one") - 0.09, -13, src_len=1.8, fade_out=0.6)
+        sfx("BOING", on("L6", "eats"), -17)
+        sfx("HIT", on("L6", "billions"), -9, src_len=1.3, fade_out=0.4)
+        for k in range(4):
+            sfx("STEP", at("L7") + 0.1 + k / 3, -21)
+        sfx("STAMP", on("L7", "company"), -15)
+        sfx("BILLS", at("L8"), -18, src_len=1.2, fade_out=0.2)
+        sfx("STAMP", on("L8", "capped"), -11)
+        sfx("BOING", on("L8", "hundred"), -16)
+        for i in range(5):
+            sfx("BILLS", on("L9", "by", 0.25) + i * (got - on("L9", "by")) / 5, -22, src_len=0.4, fade_out=0.15)
+        sfx("TILL", got, -16, src_len=1.0, fade_out=0.3)
+        sfx("BOING", tot + 0.1, -14)
+        sfx("STAMP", on("L10", "123"), -14)
+        sfx("HIT", day, -8, src_len=1.5, fade_out=0.5)
+        sfx("BILLS", pour, -17, src_len=0.8, fade_out=0.2)
+        sfx("BELL", one, -13, src_len=2.0, fade_out=0.9)
+        sfx("POP", at("L12") - 0.05, -15)
+        sfx("POP", on("L12", "or"), -15)
+        sfx("POP", on("L13", "subscribe", 0.3), -12)
+        sfx("DING", on("L13", "subscribe", 0.42), -15)
+        for i in range(2):
+            sfx("POP", on("L13", "then") + i * 0.18, -16)
+        sfx("KACHING", on("L13", "full") - 0.05, -14, src_len=1.8, fade_out=0.6)
     used = {e["sound"] for e in ev}
     p = {"version": 1, "scene": f"006-openai Short {short}", "duration": end, "voice": f"{short}/voice.wav",
          "mix": {"attack_s": 0.15, "release_s": 0.6, "gap_min_s": 0.6, "gap_lift_lu": 5, "amb_duck_db": 3},

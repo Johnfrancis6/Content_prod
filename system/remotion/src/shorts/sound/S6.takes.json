@@ -1,0 +1,85 @@
+{
+ "forced": {
+  "L6.01.09": "y412"
+ },
+ "lines": {
+  "L6.01.01": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 4.76,
+   "heard": "This company reportedly expects to burn $45 billion in 2026."
+  },
+  "L6.01.02": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 1.42,
+   "heard": "It started as a non -profit."
+  },
+  "L6.01.03": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 2.73,
+   "heard": "How does a donation box become a money furnace?"
+  },
+  "L6.01.04": {
+   "take": "x1235",
+   "wer": 0.083,
+   "s": 4.92,
+   "heard": "In 2015, OpenAI wants to build AI for everyone without chasing profit."
+  },
+  "L6.01.05": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 2.29,
+   "heard": "It's backers pledge $1 billion."
+  },
+  "L6.01.06": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 4.16,
+   "heard": "but AI eats computers. OpenAI says it needs billions."
+  },
+  "L6.01.07": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 3.24,
+   "heard": "So in 2019, it creates a company for investors."
+  },
+  "L6.01.08": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 3.03,
+   "heard": "First round returns are capped at 100 times their money."
+  },
+  "L6.01.09": {
+   "take": "y412",
+   "wer": 0.0,
+   "s": 6.43,
+   "heard": "and the donation box, by 2021, it had received $133 million total."
+  },
+  "L6.01.10": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 5.02,
+   "heard": "In 2026, the expected burn is about 123 million a day."
+  },
+  "L6.01.11": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 2.37,
+   "heard": "Those donations would last about one day."
+  },
+  "L6.01.12": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 1.86,
+   "heard": "Broken promise or the only way?"
+  },
+  "L6.01.13": {
+   "take": "x1235",
+   "wer": 0.0,
+   "s": 3.72,
+   "heard": "subscribe, then decide the full story is on the channel."
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scene": "006-openai Short S1",
- "duration": 53.63,
+ "duration": 53.21,
  "voice": "S1/voice.wav",
  "mix": {
   "attack_s": 0.15,
@@ -74,7 +74,7 @@
    "layer": "music",
    "sound": "MUSIC",
    "at": 0,
-   "end": 22.035,
+   "end": 21.915,
    "rel": -16,
    "loop": true,
    "fade_in": 0.05,
@@ -158,84 +158,84 @@
    "id": "BOING.17",
    "layer": "sfx",
    "sound": "BOING",
-   "at": 7.424,
+   "at": 7.304,
    "rel": -14
   },
   {
    "id": "WHOOSH.4",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 10.552,
+   "at": 10.432,
    "rel": -11
   },
   {
    "id": "STEP.18",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 10.882,
+   "at": 10.762,
    "rel": -21
   },
   {
    "id": "STEP.19",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 11.317,
+   "at": 11.197,
    "rel": -21
   },
   {
    "id": "STEP.20",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 11.752,
+   "at": 11.632,
    "rel": -21
   },
   {
    "id": "STEP.21",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 12.186,
+   "at": 12.066,
    "rel": -21
   },
   {
    "id": "STEP.22",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 12.621,
+   "at": 12.501,
    "rel": -21
   },
   {
    "id": "STEP.23",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 13.056,
+   "at": 12.936,
    "rel": -21
   },
   {
    "id": "STAMP.24",
    "layer": "sfx",
    "sound": "STAMP",
-   "at": 13.812,
+   "at": 13.692,
    "rel": -10
   },
   {
    "id": "WHOOSH.5",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 16.045,
+   "at": 15.925,
    "rel": -11
   },
   {
    "id": "DING.25",
    "layer": "sfx",
    "sound": "DING",
-   "at": 17.335,
+   "at": 17.215,
    "rel": -20
   },
   {
    "id": "CHEER.26",
    "layer": "sfx",
    "sound": "CHEER",
-   "at": 20.323,
+   "at": 20.203,
    "rel": -15,
    "src_len": 4.0,
    "fade_in": 0.2,
@@ -245,7 +245,7 @@
    "id": "HIT.27",
    "layer": "sfx",
    "sound": "HIT",
-   "at": 22.835,
+   "at": 22.715,
    "rel": -8,
    "src_len": 1.5,
    "fade_out": 0.4
@@ -254,15 +254,15 @@
    "id": "WHOOSH.6",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 23.648,
+   "at": 23.528,
    "rel": -11
   },
   {
    "id": "TENSE.1",
    "layer": "music",
    "sound": "TENSE",
-   "at": 23.778,
-   "end": 45.734,
+   "at": 23.658,
+   "end": 45.314,
    "rel": -16,
    "loop": true,
    "src_at": 20,
@@ -273,7 +273,7 @@
    "id": "BILLS.28",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 27.058,
+   "at": 26.938,
    "rel": -17,
    "src_len": 1.6,
    "fade_out": 0.15
@@ -282,7 +282,7 @@
    "id": "KACHING.29",
    "layer": "sfx",
    "sound": "KACHING",
-   "at": 28.738,
+   "at": 28.618,
    "rel": -10,
    "src_len": 2.0,
    "fade_out": 0.6
@@ -291,7 +291,7 @@
    "id": "BILLS.30",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 32.078,
+   "at": 31.958,
    "rel": -18,
    "src_len": 1.2,
    "fade_out": 0.15
@@ -300,7 +300,7 @@
    "id": "TILL.31",
    "layer": "sfx",
    "sound": "TILL",
-   "at": 33.638,
+   "at": 33.518,
    "rel": -14,
    "src_len": 1.5,
    "fade_out": 0.4
@@ -309,36 +309,36 @@
    "id": "POP.32",
    "layer": "sfx",
    "sound": "POP",
-   "at": 37.377,
+   "at": 37.257,
    "rel": -15
   },
   {
    "id": "DING.33",
    "layer": "sfx",
    "sound": "DING",
-   "at": 41.097,
+   "at": 40.977,
    "rel": -15
   },
   {
    "id": "BOING.34",
    "layer": "sfx",
    "sound": "BOING",
-   "at": 44.647,
+   "at": 44.227,
    "rel": -14
   },
   {
    "id": "WHOOSH.7",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 45.604,
+   "at": 45.184,
    "rel": -11
   },
   {
    "id": "MUSIC.2",
    "layer": "music",
    "sound": "MUSIC",
-   "at": 45.734,
-   "end": 53.63,
+   "at": 45.314,
+   "end": 53.21,
    "rel": -16,
    "loop": true,
    "src_at": 40,
@@ -349,21 +349,21 @@
    "id": "POP.35",
    "layer": "sfx",
    "sound": "POP",
-   "at": 46.034,
+   "at": 45.614,
    "rel": -14
   },
   {
    "id": "POP.36",
    "layer": "sfx",
    "sound": "POP",
-   "at": 46.284,
+   "at": 45.864,
    "rel": -14
   },
   {
    "id": "HIT.37",
    "layer": "sfx",
    "sound": "HIT",
-   "at": 50.551,
+   "at": 50.131,
    "rel": -9,
    "src_len": 1.2,
    "fade_out": 0.4

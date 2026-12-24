@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scene": "006-openai Short S2",
- "duration": 49.91,
+ "duration": 49.26,
  "voice": "S2/voice.wav",
  "mix": {
   "attack_s": 0.15,
@@ -169,7 +169,7 @@
    "layer": "music",
    "sound": "TENSE",
    "at": 17.37,
-   "end": 31.833,
+   "end": 31.383,
    "rel": -16,
    "loop": true,
    "fade_in": 0.3,
@@ -220,28 +220,28 @@
    "id": "BOING.23",
    "layer": "sfx",
    "sound": "BOING",
-   "at": 25.92,
+   "at": 25.47,
    "rel": -14
   },
   {
    "id": "WHOOSH.6",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 26.763,
+   "at": 26.313,
    "rel": -11
   },
   {
    "id": "BOING.11",
    "layer": "sfx",
    "sound": "BOING",
-   "at": 28.233,
+   "at": 27.783,
    "rel": -15
   },
   {
    "id": "HIT.24",
    "layer": "sfx",
    "sound": "HIT",
-   "at": 31.833,
+   "at": 31.383,
    "rel": -7,
    "src_len": 1.6,
    "fade_out": 0.5
@@ -250,7 +250,7 @@
    "id": "KACHING.25",
    "layer": "sfx",
    "sound": "KACHING",
-   "at": 34.683,
+   "at": 34.233,
    "rel": -11,
    "src_len": 2.0,
    "fade_out": 0.6
@@ -259,8 +259,8 @@
    "id": "FIRE.26",
    "layer": "amb",
    "sound": "FIRE",
-   "at": 35.487,
-   "end": 40.377,
+   "at": 35.037,
+   "end": 39.727,
    "rel": -17,
    "loop": true,
    "fade_in": 0.15,
@@ -270,8 +270,8 @@
    "id": "TENSE.2",
    "layer": "music",
    "sound": "TENSE",
-   "at": 35.537,
-   "end": 40.377,
+   "at": 35.087,
+   "end": 39.727,
    "rel": -17,
    "loop": true,
    "src_at": 40,
@@ -282,15 +282,15 @@
    "id": "WHOOSH.7",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 40.247,
+   "at": 39.597,
    "rel": -11
   },
   {
    "id": "MUSIC.3",
    "layer": "music",
    "sound": "MUSIC",
-   "at": 40.377,
-   "end": 49.91,
+   "at": 39.727,
+   "end": 49.26,
    "rel": -16,
    "loop": true,
    "src_at": 50,
@@ -301,7 +301,7 @@
    "id": "COIN.27",
    "layer": "sfx",
    "sound": "COIN",
-   "at": 40.677,
+   "at": 40.027,
    "rel": -15,
    "src_at": 0.5,
    "src_len": 2.6,
@@ -311,7 +311,7 @@
    "id": "DING.28",
    "layer": "sfx",
    "sound": "DING",
-   "at": 45.295,
+   "at": 44.645,
    "rel": -17
   }
  ]

@@ -1,19 +1,647 @@
 {
- "short": "S6", "fps": 30, "duration": 50.0,
- "status": "estimated (silent draft, about 160 words per minute); replace start/end by the real voice times",
+ "short": "S6",
+ "fps": 30,
+ "duration": 54.1,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word",
  "lines": [
-  {"id": "L1", "start": 0.2, "end": 4.6, "text": "This company reportedly | expects to burn | forty-five billion dollars | in 2026."},
-  {"id": "L2", "start": 4.9, "end": 6.5, "text": "It started as a non-profit."},
-  {"id": "L3", "start": 6.9, "end": 9.6, "text": "How does a donation box | become a money furnace?"},
-  {"id": "L4", "start": 10.0, "end": 14.4, "text": "2015. OpenAI wants | to build AI for everyone, | without chasing profit."},
-  {"id": "L5", "start": 14.6, "end": 16.9, "text": "Its backers pledge | one billion dollars."},
-  {"id": "L6", "start": 17.4, "end": 20.9, "text": "But AI eats computers. | OpenAI says | it needs billions."},
-  {"id": "L7", "start": 21.3, "end": 24.1, "text": "So in 2019, it creates | a company for investors."},
-  {"id": "L8", "start": 24.2, "end": 27.4, "text": "First-round returns are capped | at a hundred times their money."},
-  {"id": "L9", "start": 27.8, "end": 32.6, "text": "And the donation box? | By 2021, it had received | 133 million. | Total."},
-  {"id": "L10", "start": 33.0, "end": 37.3, "text": "In 2026, the expected burn | is about 123 million. | A day."},
-  {"id": "L11", "start": 37.6, "end": 40.6, "text": "Those donations | would last about one day."},
-  {"id": "L12", "start": 41.2, "end": 45.0, "text": "Broken promise, | or the only way? | Tell me in the comments."},
-  {"id": "L13", "start": 45.3, "end": 49.4, "text": "One of those backers | had asked for control. | Next Short."}
+  {
+   "id": "L1",
+   "start": 0.15,
+   "end": 4.91,
+   "text": "This company reportedly | expects to burn | forty-five billion dollars | in 2026.",
+   "g": [
+    0.15,
+    1.15,
+    2.28,
+    3.35
+   ],
+   "w": [
+    [
+     "this",
+     0.15
+    ],
+    [
+     "company",
+     0.33
+    ],
+    [
+     "reportedly",
+     0.61
+    ],
+    [
+     "expects",
+     1.15
+    ],
+    [
+     "to",
+     1.48
+    ],
+    [
+     "burn",
+     1.79
+    ],
+    [
+     "forty",
+     2.28
+    ],
+    [
+     "five",
+     2.548
+    ],
+    [
+     "billion",
+     2.71
+    ],
+    [
+     "dollars",
+     3.09
+    ],
+    [
+     "in",
+     3.35
+    ],
+    [
+     "2026",
+     3.91
+    ]
+   ]
+  },
+  {
+   "id": "L2",
+   "start": 5.51,
+   "end": 6.928,
+   "text": "It started as a non-profit.",
+   "g": [
+    5.51
+   ],
+   "w": [
+    [
+     "it",
+     5.51
+    ],
+    [
+     "started",
+     5.63
+    ],
+    [
+     "as",
+     5.93
+    ],
+    [
+     "a",
+     6.15
+    ],
+    [
+     "non",
+     6.29
+    ],
+    [
+     "profit",
+     6.47
+    ]
+   ]
+  },
+  {
+   "id": "L3",
+   "start": 7.528,
+   "end": 10.261,
+   "text": "How does a donation box | become a money furnace?",
+   "g": [
+    7.528,
+    8.958
+   ],
+   "w": [
+    [
+     "how",
+     7.528
+    ],
+    [
+     "does",
+     7.708
+    ],
+    [
+     "a",
+     7.868
+    ],
+    [
+     "donation",
+     8.008
+    ],
+    [
+     "box",
+     8.348
+    ],
+    [
+     "become",
+     8.958
+    ],
+    [
+     "a",
+     9.318
+    ],
+    [
+     "money",
+     9.518
+    ],
+    [
+     "furnace",
+     9.678
+    ]
+   ]
+  },
+  {
+   "id": "L4",
+   "start": 10.96,
+   "end": 15.877,
+   "text": "2015. OpenAI wants | to build AI for everyone, | without chasing profit.",
+   "g": [
+    10.96,
+    12.87,
+    14.47
+   ],
+   "w": [
+    [
+     "2015",
+     10.96
+    ],
+    [
+     "openai",
+     12.13
+    ],
+    [
+     "wants",
+     12.59
+    ],
+    [
+     "to",
+     12.87
+    ],
+    [
+     "build",
+     13.2
+    ],
+    [
+     "ai",
+     13.37
+    ],
+    [
+     "for",
+     13.65
+    ],
+    [
+     "everyone",
+     14.05
+    ],
+    [
+     "without",
+     14.47
+    ],
+    [
+     "chasing",
+     15.05
+    ],
+    [
+     "profit",
+     15.43
+    ]
+   ]
+  },
+  {
+   "id": "L5",
+   "start": 16.227,
+   "end": 18.52,
+   "text": "Its backers pledge | one billion dollars.",
+   "g": [
+    16.227,
+    17.107
+   ],
+   "w": [
+    [
+     "its",
+     16.227
+    ],
+    [
+     "backers",
+     16.477
+    ],
+    [
+     "pledge",
+     16.897
+    ],
+    [
+     "one",
+     17.107
+    ],
+    [
+     "billion",
+     17.567
+    ],
+    [
+     "dollars",
+     18.043
+    ]
+   ]
+  },
+  {
+   "id": "L6",
+   "start": 19.12,
+   "end": 23.282,
+   "text": "But AI eats computers. | OpenAI says | it needs billions.",
+   "g": [
+    19.12,
+    21.29,
+    22.12
+   ],
+   "w": [
+    [
+     "but",
+     19.12
+    ],
+    [
+     "ai",
+     19.36
+    ],
+    [
+     "eats",
+     19.7
+    ],
+    [
+     "computers",
+     20.06
+    ],
+    [
+     "openai",
+     21.29
+    ],
+    [
+     "says",
+     21.76
+    ],
+    [
+     "it",
+     22.12
+    ],
+    [
+     "needs",
+     22.36
+    ],
+    [
+     "billions",
+     22.58
+    ]
+   ]
+  },
+  {
+   "id": "L7",
+   "start": 23.782,
+   "end": 27.022,
+   "text": "So in 2019, it creates | a company for investors.",
+   "g": [
+    23.782,
+    25.682
+   ],
+   "w": [
+    [
+     "so",
+     23.782
+    ],
+    [
+     "in",
+     24.062
+    ],
+    [
+     "2019",
+     24.202
+    ],
+    [
+     "it",
+     25.042
+    ],
+    [
+     "creates",
+     25.402
+    ],
+    [
+     "a",
+     25.682
+    ],
+    [
+     "company",
+     25.882
+    ],
+    [
+     "for",
+     26.062
+    ],
+    [
+     "investors",
+     26.382
+    ]
+   ]
+  },
+  {
+   "id": "L8",
+   "start": 27.372,
+   "end": 30.399,
+   "text": "First-round returns are capped | at a hundred times their money.",
+   "g": [
+    27.372,
+    29.022
+   ],
+   "w": [
+    [
+     "first",
+     27.372
+    ],
+    [
+     "round",
+     27.612
+    ],
+    [
+     "returns",
+     27.872
+    ],
+    [
+     "are",
+     28.292
+    ],
+    [
+     "capped",
+     28.612
+    ],
+    [
+     "at",
+     29.022
+    ],
+    [
+     "a",
+     29.192
+    ],
+    [
+     "hundred",
+     29.264
+    ],
+    [
+     "times",
+     29.552
+    ],
+    [
+     "their",
+     29.892
+    ],
+    [
+     "money",
+     30.092
+    ]
+   ]
+  },
+  {
+   "id": "L9",
+   "start": 31.099,
+   "end": 37.524,
+   "text": "And the donation box? | By 2021, it had received | 133 million. | Total.",
+   "g": [
+    31.099,
+    32.669,
+    34.469,
+    37.129
+   ],
+   "w": [
+    [
+     "and",
+     31.099
+    ],
+    [
+     "the",
+     31.259
+    ],
+    [
+     "donation",
+     31.359
+    ],
+    [
+     "box",
+     31.699
+    ],
+    [
+     "by",
+     32.669
+    ],
+    [
+     "2021",
+     32.689
+    ],
+    [
+     "it",
+     33.899
+    ],
+    [
+     "had",
+     33.919
+    ],
+    [
+     "received",
+     34.109
+    ],
+    [
+     "133",
+     34.469
+    ],
+    [
+     "million",
+     35.569
+    ],
+    [
+     "total",
+     37.129
+    ]
+   ]
+  },
+  {
+   "id": "L10",
+   "start": 38.224,
+   "end": 43.246,
+   "text": "In 2026, the expected burn | is about 123 million. | A day.",
+   "g": [
+    38.224,
+    40.654,
+    42.694
+   ],
+   "w": [
+    [
+     "in",
+     38.224
+    ],
+    [
+     "2026",
+     38.344
+    ],
+    [
+     "the",
+     39.644
+    ],
+    [
+     "expected",
+     39.774
+    ],
+    [
+     "burn",
+     40.224
+    ],
+    [
+     "is",
+     40.654
+    ],
+    [
+     "about",
+     40.844
+    ],
+    [
+     "123",
+     41.174
+    ],
+    [
+     "million",
+     42.034
+    ],
+    [
+     "a",
+     42.694
+    ],
+    [
+     "day",
+     42.994
+    ]
+   ]
+  },
+  {
+   "id": "L11",
+   "start": 43.846,
+   "end": 46.22,
+   "text": "Those donations | would last about one day.",
+   "g": [
+    43.846,
+    44.546
+   ],
+   "w": [
+    [
+     "those",
+     43.846
+    ],
+    [
+     "donations",
+     44.106
+    ],
+    [
+     "would",
+     44.546
+    ],
+    [
+     "last",
+     44.846
+    ],
+    [
+     "about",
+     45.426
+    ],
+    [
+     "one",
+     45.656
+    ],
+    [
+     "day",
+     45.956
+    ]
+   ]
+  },
+  {
+   "id": "L12",
+   "start": 47.02,
+   "end": 48.877,
+   "text": "Broken promise, | or the only way?",
+   "g": [
+    47.02,
+    47.68
+   ],
+   "w": [
+    [
+     "broken",
+     47.02
+    ],
+    [
+     "promise",
+     47.28
+    ],
+    [
+     "or",
+     47.68
+    ],
+    [
+     "the",
+     47.98
+    ],
+    [
+     "only",
+     48.28
+    ],
+    [
+     "way",
+     48.46
+    ]
+   ]
+  },
+  {
+   "id": "L13",
+   "start": 49.477,
+   "end": 53.197,
+   "text": "Subscribe, then decide: | the full story | is on the channel.",
+   "g": [
+    49.477,
+    51.197,
+    52.397
+   ],
+   "w": [
+    [
+     "subscribe",
+     49.477
+    ],
+    [
+     "then",
+     50.547
+    ],
+    [
+     "decide",
+     50.777
+    ],
+    [
+     "the",
+     51.197
+    ],
+    [
+     "full",
+     51.557
+    ],
+    [
+     "story",
+     51.997
+    ],
+    [
+     "is",
+     52.397
+    ],
+    [
+     "on",
+     52.597
+    ],
+    [
+     "the",
+     52.717
+    ],
+    [
+     "channel",
+     52.837
+    ]
+   ]
+  }
  ]
 }

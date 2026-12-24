@@ -23,13 +23,16 @@
   - Checked: no still stretch over 2.5 s (`fps=5` pixel difference), frames at 2.5 to 4 per second read, words heard again by Whisper on the final voices.
   - Drive `draft/`: S1_v2 (53.6 s), S2_v3 (49.9 s), S3_v2 (69.2 s), S4_v2 (54.2 s), S5_v2 (49.5 s); they replace the versions above. Use the same method for S6.
 
+- 2026-12-24, Franco on the timing pass: « Oui, fais le Short 6 ». Done: S6_v1 (54.1 s), voice + sound, new ending (question, then subscribe button and "the full story" on a TV; old wheel scene removed), all cued by word.
+  - Defect found while making it, also in S1 to S5 as delivered above: about 20 inserted pauses cut a running syllable. Rule now in `make_short.py`: a pause is added only where the voice dips by itself (24 dB under speech), else the sentence stays in one breath (printed NO GAP). Lines without a dip need a new take to get a pause.
+  - Drive `draft/`: S1_v3 (53.2 s), S2_v4 (49.3 s), S3_v3 (67.5 s), S4_v3 (52.9 s), S5_v3 (48.9 s), S6_v1; they replace every earlier version. Wording and takes of S1 to S5 unchanged.
+
 ## Waiting for Franco
-1. His view of S1 to S5 after the timing pass, by ear for the pauses.
+1. His view of S6, and of the repaired pauses in S1 to S5.
 2. The new music (he changes it later); today's two tracks are placeholders, LIC-PIX-0002 / 0003 `to_check`.
 
 ## Next step
 1. His remarks on S3 to S5.
-2. S6: replace the ending (wheel scene L13 out, L12 becomes question + subscribe), then voice and sound (add S6 to `make_short.py plan`).
 3. When the new music comes: change MUSIC / TENSE in `make_short.py`, rerun `plan` and the mix only (no picture render).
 4. S2: recheck price, market value and OpenAI's round on publication day (SF01, SF03, F038).
 5. Sets: stand-ins today; generated ones later (D-113).

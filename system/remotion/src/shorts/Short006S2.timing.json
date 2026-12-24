@@ -1,7 +1,7 @@
 {
  "short": "S2",
  "fps": 30,
- "duration": 49.91,
+ "duration": 49.26,
  "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word",
  "lines": [
   {
@@ -221,15 +221,15 @@
   {
    "id": "L4",
    "start": 17.57,
-   "end": 26.593,
+   "end": 26.143,
    "text": "OpenAI is still private. | It wants up to twenty billion, | at a price of | 1.25 trillion. | In mid-December, | the round still wasn't full.",
    "g": [
     17.57,
     19.68,
     21.23,
     22.19,
-    24.0,
-    25.29
+    23.49,
+    24.84
    ],
    "w": [
     [
@@ -302,325 +302,325 @@
     ],
     [
      "in",
-     24.0
+     23.49
     ],
     [
      "mid",
-     24.24
+     23.79
     ],
     [
      "december",
-     24.4
+     23.95
     ],
     [
      "the",
-     25.29
+     24.84
     ],
     [
      "round",
-     25.31
+     24.86
     ],
     [
      "still",
-     25.6
+     25.15
     ],
     [
      "wasn't",
-     25.92
+     25.47
     ],
     [
      "full",
-     26.32
+     25.87
     ]
    ]
   },
   {
    "id": "L5",
-   "start": 27.093,
-   "end": 35.137,
+   "start": 26.643,
+   "end": 34.687,
    "text": "But then comes the twist: | Anthropic's stock drops | eleven percent in two days, | then jumps almost | eleven percent in one.",
    "g": [
-    27.093,
-    29.493,
-    30.693,
-    32.723,
-    33.843
+    26.643,
+    29.043,
+    30.243,
+    32.273,
+    33.393
    ],
    "w": [
     [
      "but",
-     27.093
+     26.643
     ],
     [
      "then",
-     27.646
+     27.193
     ],
     [
      "comes",
-     27.813
+     27.363
     ],
     [
      "the",
-     28.073
+     27.623
     ],
     [
      "twist",
-     28.233
+     27.783
     ],
     [
      "anthropic's",
-     29.493
+     29.043
     ],
     [
      "stock",
-     29.893
+     29.443
     ],
     [
      "drops",
-     30.303
+     29.853
     ],
     [
      "eleven",
-     30.693
+     30.243
     ],
     [
      "percent",
-     31.002
+     30.552
     ],
     [
      "in",
-     31.493
+     31.043
     ],
     [
      "two",
-     31.733
+     31.283
     ],
     [
      "days",
-     31.993
+     31.543
     ],
     [
      "then",
-     32.723
+     32.273
     ],
     [
      "jumps",
-     32.933
+     32.483
     ],
     [
      "almost",
-     33.443
+     32.993
     ],
     [
      "eleven",
-     33.843
+     33.393
     ],
     [
      "percent",
-     34.124
+     33.674
     ],
     [
      "in",
-     34.593
+     34.143
     ],
     [
      "one",
-     34.773
+     34.323
     ]
    ]
   },
   {
    "id": "L6",
-   "start": 35.637,
-   "end": 39.827,
+   "start": 35.187,
+   "end": 39.177,
    "text": "And some of its own IPO banks | say it could burn | sixty billion next year.",
    "g": [
-    35.637,
-    37.297,
-    38.276
+    35.187,
+    36.847,
+    37.587
    ],
    "w": [
     [
      "and",
-     35.637
+     35.187
     ],
     [
      "some",
-     35.877
+     35.427
     ],
     [
      "of",
-     36.037
+     35.587
     ],
     [
      "its",
-     36.137
+     35.687
     ],
     [
      "own",
-     36.257
+     35.807
     ],
     [
      "ipo",
-     36.437
+     35.987
     ],
     [
      "banks",
-     36.977
+     36.527
     ],
     [
      "say",
-     37.297
+     36.847
     ],
     [
      "it",
-     37.677
+     37.227
     ],
     [
      "could",
-     37.697
+     37.247
     ],
     [
      "burn",
-     37.717
+     37.267
     ],
     [
      "sixty",
-     38.276
+     37.587
     ],
     [
      "billion",
-     38.697
+     38.047
     ],
     [
      "next",
-     39.037
+     38.387
     ],
     [
      "year",
-     39.437
+     38.787
     ]
    ]
   },
   {
    "id": "L7",
-   "start": 40.577,
-   "end": 44.395,
+   "start": 39.927,
+   "end": 43.745,
    "text": "Which one would you trust | with your last dime? | Tell me in the comments.",
    "g": [
-    40.577,
-    41.557,
-    43.297
+    39.927,
+    40.907,
+    42.647
    ],
    "w": [
     [
      "which",
-     40.577
+     39.927
     ],
     [
      "one",
-     40.737
+     40.087
     ],
     [
      "would",
-     40.957
+     40.307
     ],
     [
      "you",
-     41.117
+     40.467
     ],
     [
      "trust",
-     41.297
+     40.647
     ],
     [
      "with",
-     41.557
+     40.907
     ],
     [
      "your",
-     41.817
+     41.167
     ],
     [
      "last",
-     41.957
+     41.307
     ],
     [
      "dime",
-     42.217
+     41.567
     ],
     [
      "tell",
-     43.297
+     42.647
     ],
     [
      "me",
-     43.457
+     42.807
     ],
     [
      "in",
-     43.617
+     42.967
     ],
     [
      "the",
-     43.717
+     43.067
     ],
     [
      "comments",
-     43.837
+     43.187
     ]
    ]
   },
   {
    "id": "L8",
-   "start": 44.845,
-   "end": 49.009,
+   "start": 44.195,
+   "end": 48.359,
    "text": "Next Short: | how OpenAI loses money, | explained with one dollar.",
    "g": [
-    44.845,
-    45.735,
-    47.425
+    44.195,
+    45.085,
+    46.775
    ],
    "w": [
     [
      "next",
-     44.845
+     44.195
     ],
     [
      "short",
-     45.165
+     44.515
     ],
     [
      "how",
-     45.735
+     45.085
     ],
     [
      "openai",
-     46.025
+     45.375
     ],
     [
      "loses",
-     46.625
+     45.975
     ],
     [
      "money",
-     46.945
+     46.295
     ],
     [
      "explained",
-     47.425
+     46.775
     ],
     [
      "with",
-     48.005
+     47.355
     ],
     [
      "one",
-     48.245
+     47.595
     ],
     [
      "dollar",
-     48.585
+     47.935
     ]
    ]
   }

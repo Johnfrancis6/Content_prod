@@ -7,82 +7,78 @@
   ],
   [
    3.28,
-   6.84
+   6.72
   ],
   [
-   7.42,
-   10.12
+   7.3,
+   10.0
   ],
   [
-   10.9,
-   16.06
+   10.78,
+   15.94
   ],
   [
-   16.4,
-   18.76
+   16.28,
+   18.64
   ],
   [
-   19.22,
-   21.98
+   19.1,
+   21.86
   ],
   [
-   22.48,
-   23.38
+   22.36,
+   23.26
   ],
   [
-   24.0,
-   26.08
+   23.88,
+   25.96
   ],
   [
-   26.46,
-   30.42
+   26.34,
+   30.3
   ],
   [
-   31.4,
-   32.88
+   31.28,
+   32.76
   ],
   [
-   33.16,
-   35.6
+   33.04,
+   35.48
   ],
   [
-   36.08,
-   36.46
+   35.96,
+   36.34
   ],
   [
-   36.84,
-   38.36
+   36.72,
+   38.24
   ],
   [
-   38.9,
-   39.2
+   38.78,
+   39.08
   ],
   [
-   39.52,
-   42.16
+   39.4,
+   42.04
   ],
   [
-   43.16,
-   44.28
+   43.04,
+   44.82
   ],
   [
-   44.56,
-   45.24
+   45.54,
+   47.64
   ],
   [
-   45.96,
-   48.06
+   48.0,
+   49.24
   ],
   [
-   48.42,
-   49.66
-  ],
-  [
-   50.14,
-   52.72
+   49.72,
+   52.3
   ]
  ],
- "master_gain_db": 2.4,
+ "master_gain_db": 2.3,
  "wav": {
   "lufs_integrated": -14.0,
   "lra_lu": 2.5,
@@ -182,7 +178,7 @@
    "sound": "C2.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 7.424,
+   "at": 7.304,
    "gain_db": -13.9
   },
   {
@@ -190,7 +186,7 @@
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 10.552,
+   "at": 10.432,
    "gain_db": -11.4
   },
   {
@@ -198,7 +194,7 @@
    "sound": "G4.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 10.882,
+   "at": 10.762,
    "gain_db": -15.8
   },
   {
@@ -206,7 +202,7 @@
    "sound": "G4.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 11.317,
+   "at": 11.197,
    "gain_db": -15.8
   },
   {
@@ -214,7 +210,7 @@
    "sound": "G4.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 11.752,
+   "at": 11.632,
    "gain_db": -15.8
   },
   {
@@ -222,7 +218,7 @@
    "sound": "G4.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 12.186,
+   "at": 12.066,
    "gain_db": -15.8
   },
   {
@@ -230,7 +226,7 @@
    "sound": "G4.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 12.621,
+   "at": 12.501,
    "gain_db": -15.8
   },
   {
@@ -238,7 +234,7 @@
    "sound": "G4.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 13.056,
+   "at": 12.936,
    "gain_db": -15.8
   },
   {
@@ -246,7 +242,7 @@
    "sound": "G9.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 13.812,
+   "at": 13.692,
    "gain_db": -13.5
   },
   {
@@ -254,7 +250,7 @@
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 16.045,
+   "at": 15.925,
    "gain_db": -11.4
   },
   {
@@ -262,7 +258,7 @@
    "sound": "G11.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 17.335,
+   "at": 17.215,
    "gain_db": -18.7
   },
   {
@@ -270,7 +266,7 @@
    "sound": "CHEER.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 20.323,
+   "at": 20.203,
    "gain_db": -8.6
   },
   {
@@ -278,7 +274,7 @@
    "sound": "I1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 22.835,
+   "at": 22.715,
    "gain_db": -10.9
   },
   {
@@ -286,7 +282,7 @@
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 23.648,
+   "at": 23.528,
    "gain_db": -11.4
   },
   {
@@ -294,7 +290,7 @@
    "sound": "MA.mp3",
    "from_franco": false,
    "layer": "music",
-   "at": 23.778,
+   "at": 23.658,
    "gain_db": -13.4
   },
   {
@@ -302,7 +298,7 @@
    "sound": "BILLS.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 27.058,
+   "at": 26.938,
    "gain_db": -17.6
   },
   {
@@ -310,7 +306,7 @@
    "sound": "KACHING.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 28.738,
+   "at": 28.618,
    "gain_db": -12.9
   },
   {
@@ -318,7 +314,7 @@
    "sound": "BILLS.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 32.078,
+   "at": 31.958,
    "gain_db": -17.9
   },
   {
@@ -326,7 +322,7 @@
    "sound": "TILL.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 33.638,
+   "at": 33.518,
    "gain_db": -13.3
   },
   {
@@ -334,7 +330,7 @@
    "sound": "C1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 37.377,
+   "at": 37.257,
    "gain_db": -18.8
   },
   {
@@ -342,7 +338,7 @@
    "sound": "G11.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 41.097,
+   "at": 40.977,
    "gain_db": -13.7
   },
   {
@@ -350,7 +346,7 @@
    "sound": "C2.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 44.647,
+   "at": 44.227,
    "gain_db": -13.9
   },
   {
@@ -358,7 +354,7 @@
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 45.604,
+   "at": 45.184,
    "gain_db": -11.4
   },
   {
@@ -366,7 +362,7 @@
    "sound": "MB.mp3",
    "from_franco": false,
    "layer": "music",
-   "at": 45.734,
+   "at": 45.314,
    "gain_db": -20.8
   },
   {
@@ -374,7 +370,7 @@
    "sound": "C1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 46.034,
+   "at": 45.614,
    "gain_db": -17.8
   },
   {
@@ -382,7 +378,7 @@
    "sound": "C1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 46.284,
+   "at": 45.864,
    "gain_db": -17.8
   },
   {
@@ -390,13 +386,13 @@
    "sound": "I1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 50.551,
+   "at": 50.131,
    "gain_db": -11.9
   }
  ],
  "mp4": {
   "lufs_integrated": -14.0,
   "lra_lu": 2.5,
-  "true_peak_dbtp": -1.4
+  "true_peak_dbtp": -1.3
  }
 }
