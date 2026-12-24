@@ -20,6 +20,7 @@
 
 ## For block D
 - Simple placeholders to finish: SoftBank (B&W person with a sign, no logo head), signs and labels, buildings, booth.
+- Voice peak at 0 dBFS on "If" (12:06, L13.01.04), from the locked voice file: tame it in the mix.
 - Effects are already placed (needle clicks, lid, whistle, coin on black): check levels by ear, then add his 3 music tracks.
 
 ## Watch
