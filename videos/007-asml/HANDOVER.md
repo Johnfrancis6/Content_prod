@@ -1,4 +1,4 @@
-# 007-asml — handover (block C done → block D session 1, 2026-12-24)
+# 007-asml — handover (block D session 1 done → V4, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -11,23 +11,25 @@ Limits: French with Franco; files in English; branch `claude/zealous-hopper-deag
 2026-12-24 (N0045, V3): « Valider, moins de pop ». (N0046): « adapter la redaction a un recit sans sons. Une narration captivante, des partie expliquer clairement ».
 
 ## Done
-- P, V1, V2, V3 approved. **Script v7**: 20 lines reworded for a story without sound (N0046, his OK « Valider les 20 phrases », 2026-12-24), 157 unchanged. French spoken text updated (`script_fr_voice.md` and the Google Doc).
-- **Voice v3**: 1,096 s (18 min 16 s), only these 20 lines re-voiced, pauses in `rhythm.txt`; takes on Drive `04_audio/takes/` (`n46_*`, `rhythm_v3`). Whisper writes "Simon" for "Cymer" (L05.02.01), as in the approved voice.
-- **Animatic v3** 540p: 283 shots, calm arrivals (0.5 s, `calm.py`), pops on key figures only. E7 pass; no text cut; 4 stretches of 3.1–3.2 s without an event. Checked on frames, never listened to.
-- Direction: `05_production/direction/s01.py` … `s15.py`. Own objects: `system/remotion/src/v3/ext007.tsx`; 006 unchanged.
+- P, V1, V2, V3 approved. Script v7, voice v3 (18 min 16 s).
+- **Final v1**, 1080p, 18 min 19 s, only copy: Drive `00_PUBLISH/007-asml_final.mp4`. Same shots and timing as animatic v3; look in `fin007.tsx` (007 only; 006 frames compared, unchanged).
+- Voice + 82 fine effects, no music (N0047): `06_sound/final_mix.py`.
+- E3, E7, E8, E9 pass (`evals.json`, `05_production/checks/E3.md`). Nobody has listened to the mix.
+- Packaging in `07_publish/`, copied to `00_PUBLISH/`.
 
 ## Next step
-1. Animatic v3 (`media.json`, link in `views/V3_review_fr.md`): he has not watched it yet; his remarks go into the final picture.
-2. **Sound (N0047, 2026-12-24)**: « Voix seule », then « non les bruitages sont authoriser. il doivent etre fin et bien integrer » → voice + fine effects, **no music**. 359 → 82 effects, one per action seen, ≈ 17 dB under the voice (`direction/fine.txt`). Final: voice −14 LUFS, ≤ −1 dBTP.
-3. **Picture** (`docs/v3/blocks/D.md`): final look, 1080p, same shot list, no new pops, no lip-sync (D-99); 006's final look is `fin006.tsx` (006 only). Then mix, packaging, V4. He publishes himself.
-4. French voice only after his OK on the French text.
+1. **V4 is Franco's**: `views/V4_review_fr.md`. He uploads himself.
+2. French voice (N0048, D-124): done by another session, `04_audio/fr/`; an audio track on the English timing.
+3. Shorts: not started, for another D session.
+4. After publication: his numbers at D+2, D+7, D+28.
 
-New container: voice.mp3 / voice.wav from Drive `04_audio/` and the effects into `system/remotion/public/v3/007-asml/` (git-ignored; names in `autosfx.py`).
+If a scene changes: edit `direction/sNN.py`, run `build.py`, render only its frames of `Final-007` and splice; then mix, `subtitles.py`, `package.py`, `clearance.py`. New container: voice.wav from Drive `04_audio/` and the effects into `system/remotion/public/v3/007-asml/` (git-ignored).
 
 ## Open for Franco
-French text OK (https://docs.google.com/document/d/1T6MG_vxyQPPKffI5VNf4-mcnOo8EV7HKQ_vuU2Yc9lI/edit)?
+- V4 verdict.
+- A closing line sending viewers to another video: suggested, no answer, **not added**. Only the last scene would change.
 
 ## Watch
 - "Can't copy" is true today for EUV only.
-- MATCH Act (S14): checked 2026-12-24, no signature or veto; deadline 1 Jan. Re-check before publication; a signature makes L14.01.02 to be redone. S14 can be removed (second version of the last line of B13.03 in a comment).
+- MATCH Act (S14, 17:04 to 17:35): checked 2026-12-24, no signature or veto; deadline 1 Jan. **Re-check before publication**; a signature or veto makes L14.01.02 to be redone. S14 can be removed.
 - The "Bob" badge and the journalist are invented; never link them to a real person.

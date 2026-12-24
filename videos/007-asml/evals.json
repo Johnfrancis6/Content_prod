@@ -22,6 +22,50 @@
    "date": "2026-12-24",
    "version": "script v6",
    "note": "17 min 46 s (voice v2): just under 18 min, inside the 10 % margin; 17 min accepted by Franco with the voice (N0044)"
+  },
+  {
+   "id": "E3",
+   "stage": "09",
+   "value": 0,
+   "threshold": "0 fail",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "final v1",
+   "note": "469 texts read against facts.json by a separate agent, 14 corrected (05_production/checks/E3.md); 529 texts seen on 378 frames of the final file"
+  },
+  {
+   "id": "E7",
+   "stage": "09",
+   "value": 0,
+   "threshold": "0 fail",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "final v1",
+   "note": "check_v3 on the final file: 283 shots, 15.4 per minute, 0 warning; longest still picture 0.9 s (freezedetect), black cards apart"
+  },
+  {
+   "id": "E8",
+   "stage": "09",
+   "value": -14.1,
+   "threshold": "-14 LUFS +-0.5, true peak < -1 dBTP",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "final v1",
+   "note": "peak -1.5 dBFS on the final file; no music; nobody has listened to the mix"
+  },
+  {
+   "id": "E9",
+   "stage": "09",
+   "value": 0,
+   "threshold": "0 missing",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "final v1",
+   "note": "clearance.py: 11 checks, 10 pass, 1 warning (LIC-GEM-0005, Gemini terms not read in full, as for 003 and 006)"
   }
  ]
 }

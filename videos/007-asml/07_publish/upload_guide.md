@@ -9,7 +9,7 @@ La partie sur Washington (17:04 à 17:35) dit qu'à Noël, le président n'avait
 | Quoi | Fichier dans `00_PUBLISH/` |
 |---|---|
 | Vidéo finale | `007-asml_final.mp4` : 18 min 19 s, 1080p, voix + 82 bruitages, sans musique |
-| Miniature principale + variante | `thumbnail.png` (A, cheveux noirs), `thumbnail_C.png` (« NOBODY ELSE »), 1280 × 720 |
+| Miniature principale + variante | `thumbnail.png` (A, cheveux noirs), `thumbnail_C.png` (« NOBODY ELSE »), 1280 × 720 ; `thumbnail_B.png` (« ONLY ONE ») en réserve |
 | Sous-titres anglais | `subtitles_en.srt` |
 | Description | `description.txt` (15 chapitres, sources, 3 hashtags) |
 | Suite des sources | `pinned_comment.txt` : à coller en commentaire, puis à épingler |

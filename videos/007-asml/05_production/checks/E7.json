@@ -6,6 +6,10 @@
  "shots_per_min": 15.4,
  "fails": [],
  "warnings": [],
- "render": {},
+ "render": {
+  "duration_s": 1099.066667,
+  "frozen_starts": [],
+  "black": []
+ },
  "verdict": "pass"
 }

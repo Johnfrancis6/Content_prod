@@ -1,19 +1,19 @@
 {
  "video": "007-asml",
- "stage": "block_C_animatic",
+ "stage": "V4",
  "locks": {
   "facts": 6,
   "script": 7,
-  "audio": 2,
-  "picture": null,
-  "mix": null
+  "audio": 3,
+  "picture": 1,
+  "mix": 1
  },
- "waiting_for": "franco: look at and listen to animatic v3 (views/V3_review_fr.md)",
+ "waiting_for": "franco: V4 (final video, packaging)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T10:45:00Z"
+ "updated": "2026-12-24T15:50:00Z"
 }
