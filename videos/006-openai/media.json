@@ -2184,62 +2184,6 @@
   "by": "agent (Final-006 1080p, animatic v5 + mix: voice + 119 effects, no music; v2 = label fixed at 3:29-3:37)"
  },
  {
-  "path": "00_PUBLISH/006-openai_final.mp4",
-  "sha256": "3e9cdc20bfdbb7da5a9c297022887fb14912c13606464f454a6a6b1989f94924",
-  "drive_id": "1RrzifDHwbnQCtu7ItbJ8HrJrb3VUKIX_",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
-  "path": "00_PUBLISH/description.txt",
-  "sha256": "0db256e74eee49eb55525f9a7b84fcbd060e1859f7fe2d74a3c8d165ac4a1172",
-  "drive_id": "1W6jM6Mvi49Q1mYlFYTyWTza2hsPpjNJ7",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
-  "path": "00_PUBLISH/subtitles_en.srt",
-  "sha256": "1765304cfc231e88321a5de6b9bbdf1e8a6ed482027669f7d4615740d10ce8c9",
-  "drive_id": "1xD314FfT5z32am06Ke8S8oM_lqrH8dps",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
-  "path": "00_PUBLISH/thumbnail.png",
-  "sha256": "3454bec6e723bd373a942cbd98dfe1ab0d38d79aa78eb70bb3e96014e4b8327c",
-  "drive_id": "1YQhHy-FwTbnV4b4XIi5pUpME3ZsWE62u",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
-  "path": "00_PUBLISH/thumbnail_D.png",
-  "sha256": "add9ba6664ffb0a2242c33f5ff64ea6b406551919b1553c337aeb9da25834af7",
-  "drive_id": "1YV05-DPV6t5lS7e9eaBSCtEUI8ZbN-uZ",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
-  "path": "00_PUBLISH/thumbnail_E.png",
-  "sha256": "86a2cfe98a92962fbf06fe1727fa6882064290ef37d1dddafbc061ed6f8c1df4",
-  "drive_id": "1jh4IDjTZj5InWSGFkYKyPNpoUaJXRGJJ",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
-  "path": "00_PUBLISH/titles.txt",
-  "sha256": "5884b1136a6efd4294b57a05ce9c70d21d9d8dc58ebc7fa8a402b53afd04bdce",
-  "drive_id": "1IHE1TL_bJDFgcWVzfFSlIcRFV9fuJMNh",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
-  "path": "00_PUBLISH/upload_guide.md",
-  "sha256": "9b3cc7ee835d684e477cf7dbaba694bf7260828a39e1161d8a34c5f62d20be87",
-  "drive_id": "15Xmw6tdEu5LbjQxlFRoUvR3lVXCluA7d",
-  "added": "2026-12-24",
-  "by": "agent (block D, upload folder)"
- },
- {
   "path": "00_PUBLISH/shorts/en/S1_overtake_EN.mp4",
   "sha256": "19e074f8112ab1fb5256b13ccedc4dd9f00056782dd74a8577c52e28689c5f83",
   "drive_id": "1xAj7FDr05AHS2EsD8JuAv0qe98nXvIoA",
@@ -2427,5 +2371,82 @@
   "drive_id": "1Xzpuzn81EHC-Nb6KfGYd_w3XzJK0Hh2_",
   "added": "2026-12-24",
   "by": "agent (French voice, french_voice.py + french_fit.py, mix_v3.py)"
+ },
+ {
+  "path": "00_PUBLISH/006-openai_final.mp4",
+  "sha256": "3e9cdc20bfdbb7da5a9c297022887fb14912c13606464f454a6a6b1989f94924",
+  "drive_id": "1RrzifDHwbnQCtu7ItbJ8HrJrb3VUKIX_",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.m4a",
+  "sha256": "2ce1691c4cd4a6f75f08680305c4db20ed3c37c8c0399b9f1f0087cda054a362",
+  "drive_id": "1mSM4U_wu1-3kqjJle-xgCi2O5cNvf-i8",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.wav",
+  "sha256": "0fb73634686de8b5140c9d8c13a5d69963aa4ffb2d2698be643832f685d74531",
+  "drive_id": "1m8HMoihe6x57-T--f1b36mAcBCYGH5vh",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/description.txt",
+  "sha256": "0db256e74eee49eb55525f9a7b84fcbd060e1859f7fe2d74a3c8d165ac4a1172",
+  "drive_id": "1W6jM6Mvi49Q1mYlFYTyWTza2hsPpjNJ7",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/subtitles_en.srt",
+  "sha256": "1765304cfc231e88321a5de6b9bbdf1e8a6ed482027669f7d4615740d10ce8c9",
+  "drive_id": "1xD314FfT5z32am06Ke8S8oM_lqrH8dps",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/subtitles_fr.srt",
+  "sha256": "a2e5d031fd4637d28bbac2c7a52cfca2c79376617c5540e0ea993e2b8ab7d38a",
+  "drive_id": "1tU2suJj3u4Kj0ykEzja65K3EuG_DNXGp",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail.png",
+  "sha256": "3454bec6e723bd373a942cbd98dfe1ab0d38d79aa78eb70bb3e96014e4b8327c",
+  "drive_id": "1YQhHy-FwTbnV4b4XIi5pUpME3ZsWE62u",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_D.png",
+  "sha256": "add9ba6664ffb0a2242c33f5ff64ea6b406551919b1553c337aeb9da25834af7",
+  "drive_id": "1YV05-DPV6t5lS7e9eaBSCtEUI8ZbN-uZ",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_E.png",
+  "sha256": "86a2cfe98a92962fbf06fe1727fa6882064290ef37d1dddafbc061ed6f8c1df4",
+  "drive_id": "1jh4IDjTZj5InWSGFkYKyPNpoUaJXRGJJ",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/titles.txt",
+  "sha256": "5884b1136a6efd4294b57a05ce9c70d21d9d8dc58ebc7fa8a402b53afd04bdce",
+  "drive_id": "1IHE1TL_bJDFgcWVzfFSlIcRFV9fuJMNh",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
+ },
+ {
+  "path": "00_PUBLISH/upload_guide.md",
+  "sha256": "ebc9ab07633f4174b6b4638d41da125118d62772a0a6dfc73815bdf42b08178b",
+  "drive_id": "15Xmw6tdEu5LbjQxlFRoUvR3lVXCluA7d",
+  "added": "2026-12-24",
+  "by": "agent (block D, upload folder)"
  }
 ]

@@ -13,7 +13,7 @@ Bloc D, session 1, 2026-12-24. Je ne publie rien : c'est toi qui mets la vidéo 
 | Piste audio française (**pas encore écoutée par toi**) | `audio_fr.m4a`, et `audio_fr.wav` si YouTube refuse le premier : 14 min 16 s, même durée que la vidéo, mêmes bruitages |
 | Sous-titres français | `subtitles_fr.srt` (307 sous-titres) |
 
-Les Shorts ont leur propre session : ils ne sont pas dans ce dossier.
+Les Shorts sont préparés par une autre session, dans le sous-dossier `shorts/`.
 
 ## Pas à pas dans YouTube Studio
 1. **Créer → Importer des vidéos** → `006-openai_final.mp4`.
