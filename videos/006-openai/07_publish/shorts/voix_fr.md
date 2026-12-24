@@ -1,8 +1,6 @@
 # 006-openai · Textes à enregistrer (ElevenLabs, Eleven v4) · version 3 (après contrôle, 24/12/2026)
 
-Voix : **narrateur anglais actuel**, un fichier par Short. Colle le bloc entier : le ton est entre crochets. **N'enregistre qu'un script validé.**
-
-Fichiers : `SHORT_006_S1.mp3` … `SHORT_006_S6.mp3`, Drive `videos/006-openai/07_publish/shorts/voice/`. Environ 160 mots par minute, sans musique.
+**Franco, 24/12/2026 : « utiliser les voix disponibles »** (dit dans la session principale). Plus rien à enregistrer : les voix sont faites à partir des clips du narrateur (`sound/README.md`). Les blocs ci-dessous restent la référence du texte et du ton.
 
 ## S1 · The overtake
 

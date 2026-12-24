@@ -1,56 +1,106 @@
 {
  "short": "S1",
  "fps": 30,
- "duration": 49.4,
- "status": "estimated (about 160 words per minute); replace start/end by the real voice times",
+ "duration": 49.59,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
  "lines": [
   {
    "id": "L1",
-   "start": 0.2,
-   "end": 6.58,
-   "text": "Eleven people left OpenAI | to build a rival. | Today, that rival | brings in more money | than OpenAI."
+   "start": 0.15,
+   "end": 6.624,
+   "text": "Eleven people left OpenAI | to build a rival. | Today, that rival | brings in more money | than OpenAI.",
+   "g": [
+    0.15,
+    1.79,
+    2.81,
+    4.51,
+    5.67
+   ]
   },
   {
    "id": "L2",
-   "start": 6.92,
-   "end": 10.3,
-   "text": "How do you get overtaken | by your own ex-employees?"
+   "start": 6.944,
+   "end": 9.672,
+   "text": "How do you get overtaken | by your own ex-employees?",
+   "g": [
+    6.944,
+    8.084
+   ]
   },
   {
    "id": "L3",
-   "start": 10.65,
-   "end": 16.27,
-   "text": "Around the end of 2020, | they walk out | and start Anthropic, | the company behind Claude."
+   "start": 9.992,
+   "end": 15.005,
+   "text": "Around the end of 2020, | they walk out | and start Anthropic, | the company behind Claude.",
+   "g": [
+    9.992,
+    11.732,
+    12.312,
+    13.672
+   ]
   },
   {
    "id": "L4",
-   "start": 16.62,
-   "end": 23.75,
-   "text": "Then OpenAI launches ChatGPT. | By one estimate, | a hundred million users | in two months. | It looks like game over."
+   "start": 15.325,
+   "end": 22.138,
+   "text": "Then OpenAI launches ChatGPT. | By one estimate, | a hundred million users | in two months. | It looks like game over.",
+   "g": [
+    15.325,
+    18.185,
+    18.981,
+    20.165,
+    21.245
+   ]
   },
   {
    "id": "L5",
-   "start": 24.1,
-   "end": 35.73,
-   "text": "But by late October 2026, | Anthropic's sales were running | at about 81 billion dollars | a year. | OpenAI's, a month later: | about 50, according to | the Wall Street Journal."
+   "start": 22.458,
+   "end": 33.302,
+   "text": "But by late October 2026, | Anthropic's sales were running | at about 81 billion dollars | a year. | OpenAI's, a month later: | about 50, according to | the Wall Street Journal.",
+   "g": [
+    22.458,
+    23.975,
+    26.298,
+    27.878,
+    29.238,
+    31.038,
+    32.338
+   ]
   },
   {
    "id": "L6",
-   "start": 36.08,
-   "end": 42.45,
-   "text": "Careful: each company | counts its own way. | OpenAI says | its business sales doubled | last summer. | Then, reportedly, | they stalled."
+   "start": 33.622,
+   "end": 41.739,
+   "text": "Careful: each company | counts its own way. | OpenAI says | its business sales doubled | last summer. | Then, reportedly, | they stalled.",
+   "g": [
+    33.622,
+    34.942,
+    36.842,
+    37.462,
+    38.722,
+    40.042,
+    41.162
+   ]
   },
   {
    "id": "L7",
-   "start": 42.8,
-   "end": 46.18,
-   "text": "So, ChatGPT or Claude? | One word in the comments."
+   "start": 42.059,
+   "end": 45.756,
+   "text": "So, ChatGPT or Claude? | One word in the comments.",
+   "g": [
+    42.059,
+    44.479
+   ]
   },
   {
    "id": "L8",
-   "start": 46.53,
-   "end": 48.4,
-   "text": "Next Short: | the two-trillion-dollar day."
+   "start": 46.076,
+   "end": 48.686,
+   "text": "Next Short: | the two-trillion-dollar day.",
+   "g": [
+    46.076,
+    47.276
+   ]
   }
  ]
 }

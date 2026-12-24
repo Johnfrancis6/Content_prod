@@ -1363,5 +1363,82 @@
   "drive_id": "1iKNP3Wkl9x55OpeQKkqjmZ-fv0Xuk6K-",
   "added": "2026-12-24",
   "by": "agent (Remotion, composition Short-006-S2, silent animation)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S1_v1.mp4",
+  "sha256": "400018e62c8ca2697b5ef04611cf2663247de44776d1a7b3be446b37bcf8be66",
+  "drive_id": "1FMMoIH1212hgMNDekWOXLZctDYIgyTQ9",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, voice and sound; waiting for Franco)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S2_v1.mp4",
+  "sha256": "5e5243418fa8edccfe33ca76ca936c44aa60bdbe0d5edffc92202c40517848c2",
+  "drive_id": "17ALvrXI2javvyT2S9e00rHyTzF-LU1Gi",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, voice and sound; waiting for Franco)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S1.wav",
+  "sha256": "93b4b52a579f212d1b6dd5f93b900e7d2cc5b1e911b656ab7b298b9438c0b49e",
+  "drive_id": "1x7STuvYrk7lgC7xipjxriG5_cK4Ypp4u",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S2.wav",
+  "sha256": "cd650b438b84a9cc25926eac9da8a3894fa696fe93c4d47ec4b48e2c52f95174",
+  "drive_id": "1puHtMcuxkXZvO7vOEmhbEOMeURye6EyO",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
+ },
+ {
+  "path": "07_publish/shorts/sounds/BELL.mp3",
+  "sha256": "de857755e6caf48a6947d7517330a313df3ff88b103a8e6b1b7cce7982880cd5",
+  "drive_id": "1g9ft0e5vDbR-Z_Ecc8-q80w3eIwZcm44",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0, channel/licences.json)"
+ },
+ {
+  "path": "07_publish/shorts/sounds/BILLS.mp3",
+  "sha256": "56a750a4c439550aaee41b4fbb8263fa3784724847b7dd58b6192cac2a27960a",
+  "drive_id": "1hZ6NDkQQb2hOfZyI6oVEMu8sUh5ps2Kq",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0, channel/licences.json)"
+ },
+ {
+  "path": "07_publish/shorts/sounds/CHEER.mp3",
+  "sha256": "51a08430d441f5c29fef03b2820f0650179b9b449a965e9beb2b379f14b100f8",
+  "drive_id": "1aJwX8vP9dQY8mr33_lc9pgTygf78CMYZ",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0, channel/licences.json)"
+ },
+ {
+  "path": "07_publish/shorts/sounds/COIN.mp3",
+  "sha256": "09d56d4b6259323afdaa16d15cc8edb76f12c2da1d57e0cd9a723eff12a0bbdb",
+  "drive_id": "1rkJvrSn3Cht86hXwoj_wtOYtdn3L-FCc",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0, channel/licences.json)"
+ },
+ {
+  "path": "07_publish/shorts/sounds/FIRE.mp3",
+  "sha256": "62ee6ffe5dbfa1f8a5bd50cd7cb5d28c7953659e1234847fd47bd0e33c4d7889",
+  "drive_id": "1nz8D-4gNIbkn3tmVl1lnnM0uxtfcKNU5",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0, channel/licences.json)"
+ },
+ {
+  "path": "07_publish/shorts/sounds/KACHING.mp3",
+  "sha256": "89a3e797b08677dbf298dc50aed4b52df045e9471934839ef9ed18a526c1398c",
+  "drive_id": "122-AErxODUHZ83LO88XKGnsl1f_1AIQZ",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0, channel/licences.json)"
+ },
+ {
+  "path": "07_publish/shorts/sounds/TILL.mp3",
+  "sha256": "efd380e06aa7abbf2e779462281f37ad3b862c44309145d60e9dcca76c1637b2",
+  "drive_id": "1yzeDpyqHasob3SHgENwXONGKlc0QTfaU",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0, channel/licences.json)"
  }
 ]

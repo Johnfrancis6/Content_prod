@@ -13,6 +13,7 @@ import json
 import re
 import subprocess
 import sys
+from difflib import SequenceMatcher
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -45,22 +46,30 @@ def words(s):
 
 
 def align(groups, heard, start, end):
-    """Start of each caption group: group k starts at the share of letters said before it, snapped to the nearest heard
-    word whose text is the group's first word (Whisper writes figures its own way, so words are not matched one to one)."""
-    n = [sum(len(w) for w in words(g)) + 1 for g in groups]
-    out, a = [start], n[0]
-    for g, k in zip(groups[1:], n[1:]):
-        guess, first = start + a / sum(n) * (end - start), words(g)[0]
-        same = [s for w, s in heard if words(w)[:1] == [first] and abs(s - guess) < 1.0 and s > out[-1]]
-        near = [s for w, s in heard if abs(s - guess) < 0.8 and s > out[-1]]
-        pool = same or near or [guess]
-        out.append(min(pool, key=lambda s: abs(s - guess)))
-        a += k
+    """Start of each caption group: script and heard words are matched in order (difflib); a group whose first word was
+    written another way by Whisper (figures, OpenAI) is placed between the matched words around it, by letters."""
+    said = [(w, k) for k, g in enumerate(groups) for w in words(g)]
+    hw = [(x, s) for w, s in heard for x in words(w)]
+    pos, a = [], 0
+    for w, _ in said:
+        pos.append(a)
+        a += len(w) + 1
+    anchor = [(0, start)]
+    for m in SequenceMatcher(None, [w for w, _ in said], [w for w, _ in hw], autojunk=False).get_matching_blocks():
+        anchor += [(pos[m.a + i], hw[m.b + i][1]) for i in range(m.size)]
+    anchor = sorted({p: t for p, t in anchor}.items()) + [(a, end)]
+    out = [start]
+    for k in range(1, len(groups)):
+        p = pos[next(i for i, (_, g) in enumerate(said) if g == k)]
+        lo, hi = [x for x in anchor if x[0] <= p][-1], [x for x in anchor if x[0] > p][0]
+        out.append(max(out[-1] + 0.1, lo[1] + (p - lo[0]) / (hi[0] - lo[0]) * (hi[1] - lo[1])))
     return [round(x, 3) for x in out]
 
 
 def voice(short, work, dirs):
     from faster_whisper import WhisperModel
+    sys.path.insert(0, str(ROOT / "system" / "sound"))
+    from final_voice import pcm16k
     wm = WhisperModel("small.en", device="cpu", compute_type="int8")
     tf, tim = timing(short)
     out = Path(work) / short
@@ -87,7 +96,7 @@ def voice(short, work, dirs):
         lv = out / f"{lid}_lv.wav"
         ff("-i", f, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", lv)
         d = dur(lv)
-        segs, _ = wm.transcribe(str(lv), beam_size=5, language="en", word_timestamps=True)
+        segs, _ = wm.transcribe(pcm16k(lv), beam_size=5, language="en", word_timestamps=True)
         heard = [(w.word.strip(), t + w.start) for s in segs for w in s.words]
         groups = [x.strip() for x in l["text"].split("|")]
         l.update(start=round(t, 3), end=round(t + d, 3), g=align(groups, heard, t, t + d))
@@ -162,12 +171,12 @@ def plan(short):
             sfx("STEP", 0.1 + k / 2.3, -20)
         sfx("POP", 0.72, -14)
         sfx("BILLS", a + 0.1, -17, src_len=1.6, fade_out=0.15)
-        sfx("KACHING", up - 0.09, -9, fade_out=0.6, src_len=2.0)
+        sfx("KACHING", up - 0.09, -12, fade_out=0.6, src_len=2.0)
         sfx("BOING", at("L2") + 0.02, -14)
         for k in range(int((shop - at("L3")) * 2.3)):
             sfx("STEP", at("L3") + k / 2.3, -21)
         sfx("STAMP", shop + 0.3, -10)
-        sfx("DING", press, -13)
+        sfx("DING", press, -20)
         sfx("CHEER", in_("L4", 0.42), -15, src_len=4.0, fade_in=0.2, fade_out=1.2)
         sfx("HIT", over, -8, src_len=1.5, fade_out=0.4)
         sfx("BILLS", an, -17, src_len=1.6, fade_out=0.15)
@@ -188,7 +197,7 @@ def plan(short):
         bed("music", "TENSE", at("L6") - 0.1, at("L7") - 0.2, -17, src_at=40, fade_in=0.2, fade_out=0.3)
         bed("music", "MUSIC", at("L7") - 0.2, end, -16, src_at=50, fade_in=0.2, fade_out=0.7)
         whips(at("L3") - 0.2, at("L4") - 0.2, at("L5") - 0.2, at("L7") - 0.2)
-        sfx("KACHING", up - 0.09, -9, src_len=2.0, fade_out=0.6)
+        sfx("KACHING", up - 0.09, -14, src_len=2.0, fade_out=0.6)
         sfx("POP", o, -14)
         sfx("BOING", at("L2") + 0.2, -15)
         sfx("BELL", at("L3") + 0.38, -13, src_len=2.5, fade_out=1.0)

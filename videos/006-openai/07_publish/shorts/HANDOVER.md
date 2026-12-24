@@ -12,16 +12,17 @@
 - 2026-12-24: independent check done, scripts v3 (116–127 words), SF13–SF16 added. Corrected: S1 "doubled" (stalled since), S2 fall (−11 % on closes, then +11 %), S4 tagline (online version only) and ad pace, S5 Ramp (Anthropic still leads).
 - S1 animated: `Short006S1.tsx`, composition `Short-006-S1`, on Drive `draft/006-openai_S1_overtake_draft_v1.mp4` (silent, estimated timing). Shared sets in `sets.tsx`.
 
+- 2026-12-24, Franco in the channel session: « utiliser les voix disponibles » → no recording; narrator clips cloned (`sound/README.md`). S1 (49.6 s) and S2 (45.7 s) have voice, music and sounds: Drive `draft/006-openai_S1_v1.mp4`, `draft/006-openai_S2_v1.mp4`. Words checked by Whisper (acting not judged), −14.1 LUFS.
+
 ## Waiting for Franco
-1. Voice of S1 → Drive `07_publish/shorts/voice/SHORT_006_S1.mp3` (text: `voix_fr.md`).
-2. His view of the S2 animation. (2026-12-24, on S1 corrections and animation: « Oui, j'enregistre le S1 ».)
+1. His view of S1 and S2 with sound (voice, sounds, animation).
 
 ## Next step
-1. Voice in: measure the line times, put them in `Short006S1.timing.json` (scenes follow), recorded sounds (D-98), render.
-2. S2 is animated (`Short006S2.tsx`, Drive `draft/006-openai_S2_price-tags_draft_v1.mp4`, silent): voice `SHORT_006_S2.mp3`, then recheck price, market cap and OpenAI's round on publication day.
-3. S3, S4 (Altman with his badge, D-119; `badgeCam()` assumes a 1920 px wide frame, adapt it), S5.
-4. S6: replace the ending (wheel scene L13 out, L12 becomes question + subscribe).
-5. Sets: stand-ins today; generated ones later (D-113).
+1. His remarks on S1 and S2; S2: recheck price, market value and OpenAI's round on publication day (SF01, SF03, F038).
+2. S3, S4 (Altman with his badge, D-119; `badgeCam()` assumes a 1920 px wide frame, adapt it; his quote from `NARRATOR_calm` lowered 1.5 semitones), S5: animation + voice with the same tools (add the short to `make_short.py plan`).
+3. S6: replace the ending (wheel scene L13 out, L12 becomes question + subscribe).
+4. Sets: stand-ins today; generated ones later (D-113).
+5. Before publishing: music licences LIC-PIX-0002 / 0003 are still `to_check` (track title and page).
 
 ## Watch
 - Safe area 840 × 960 px from (48, 288), strictest third-party figure; check on a real phone.

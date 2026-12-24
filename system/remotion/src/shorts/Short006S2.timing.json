@@ -1,56 +1,103 @@
 {
  "short": "S2",
  "fps": 30,
- "duration": 50.7,
- "status": "estimated (about 160 words per minute); replace start/end by the real voice times",
+ "duration": 45.71,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
  "lines": [
   {
    "id": "L1",
-   "start": 0.2,
-   "end": 6.95,
-   "text": "On December 18th, | Anthropic closed above | two trillion dollars. | That same week, OpenAI | was still looking for money."
+   "start": 0.15,
+   "end": 7.606,
+   "text": "On December 18th, | Anthropic closed above | two trillion dollars. | That same week, OpenAI | was still looking for money.",
+   "g": [
+    0.15,
+    1.81,
+    3.126,
+    4.65,
+    6.21
+   ]
   },
   {
    "id": "L2",
-   "start": 7.27,
-   "end": 9.89,
-   "text": "Same business. | So why such different weeks?"
+   "start": 7.926,
+   "end": 10.754,
+   "text": "Same business. | So why such different weeks?",
+   "g": [
+    7.926,
+    9.266
+   ]
   },
   {
    "id": "L3",
-   "start": 10.21,
-   "end": 16.96,
-   "text": "Anthropic joined | the stock market in November. | Anyone can buy a share, | and everyone can read | its accounts."
+   "start": 11.074,
+   "end": 16.6,
+   "text": "Anthropic joined | the stock market in November. | Anyone can buy a share, | and everyone can read | its accounts.",
+   "g": [
+    11.074,
+    11.914,
+    13.694,
+    14.734,
+    15.914
+   ]
   },
   {
    "id": "L4",
-   "start": 17.29,
-   "end": 27.41,
-   "text": "OpenAI is still private. | It wants up to twenty billion, | at a price of | 1.25 trillion. | In mid-December, | the round still wasn't full."
+   "start": 16.92,
+   "end": 25.493,
+   "text": "OpenAI is still private. | It wants up to twenty billion, | at a price of | 1.25 trillion. | In mid-December, | the round still wasn't full.",
+   "g": [
+    16.92,
+    19.08,
+    20.58,
+    21.54,
+    22.84,
+    24.18
+   ]
   },
   {
    "id": "L5",
-   "start": 27.73,
-   "end": 35.23,
-   "text": "But then comes the twist: | Anthropic's stock drops | eleven percent in two days, | then jumps almost | eleven percent in one."
+   "start": 25.813,
+   "end": 32.976,
+   "text": "But then comes the twist: | Anthropic's stock drops | eleven percent in two days, | then jumps almost | eleven percent in one.",
+   "g": [
+    25.813,
+    26.986,
+    28.539,
+    30.613,
+    31.601
+   ]
   },
   {
    "id": "L6",
-   "start": 35.55,
-   "end": 41.17,
-   "text": "And some of its own IPO banks | say it could burn | sixty billion next year."
+   "start": 33.296,
+   "end": 37.286,
+   "text": "And some of its own IPO banks | say it could burn | sixty billion next year.",
+   "g": [
+    33.296,
+    34.956,
+    35.774
+   ]
   },
   {
    "id": "L7",
-   "start": 41.49,
-   "end": 46.74,
-   "text": "Which one would you trust | with your last dime? | Tell me in the comments."
+   "start": 37.606,
+   "end": 41.424,
+   "text": "Which one would you trust | with your last dime? | Tell me in the comments.",
+   "g": [
+    37.606,
+    38.586,
+    40.366
+   ]
   },
   {
    "id": "L8",
-   "start": 47.06,
-   "end": 49.69,
-   "text": "Next Short: | how OpenAI really makes money."
+   "start": 41.744,
+   "end": 44.809,
+   "text": "Next Short: | how OpenAI really makes money.",
+   "g": [
+    41.744,
+    42.824
+   ]
   }
  ]
 }
