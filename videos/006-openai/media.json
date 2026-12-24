@@ -2028,5 +2028,54 @@
   "drive_id": "1ugwc4BTPH3YMXvX9_9qvHthncufO6TZ0",
   "added": "2026-12-24",
   "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
+ },
+ {
+  "path": "sound/AR.wav",
+  "sha256": "89af20d053877f52b8b379135046c13b4360402d7a6650b4839b40f286a2581a",
+  "drive_id": "19VISkST0YwbQMWbKbroofDYTvZsRjCst",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0 preview, steady 30 s; block D sound)"
+ },
+ {
+  "path": "sound/AK.wav",
+  "sha256": "60e868a8c8e9366322eb830cb9774f8afdd4a78a8f6b0071b01e387723186bca",
+  "drive_id": "1wJaLUW7_4ITMzquIfdz5kqMdjzBQURbF",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0 preview, steady 30 s; block D sound)"
+ },
+ {
+  "path": "sound/AO.wav",
+  "sha256": "34ba950278940e6d7daa5568b1e7e3bcd8d30c768fc06c47e801d2d6a8811d20",
+  "drive_id": "1QLwND1gi4U8bA8fDQaPN_TnxXbPD4doX",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0 preview, steady 30 s; block D sound)"
+ },
+ {
+  "path": "sound/AS.wav",
+  "sha256": "2bb96197d58f0cb027d5aa4ab9e540385142a33b5079f7b843248e0c7830531c",
+  "drive_id": "1PJ7045itUB6GzoW8q9P5XyyZiGGyf9ll",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0 preview, steady 30 s; block D sound)"
+ },
+ {
+  "path": "sound/AF.wav",
+  "sha256": "2b11754dc4657cf64b81267b6b7e9cd65d59e20bf528f0627e73f9fe04bbcf63",
+  "drive_id": "1TqYpzZmLB1zGB33bJHreIO0wr7C8bPQ3",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0 preview, steady 30 s; block D sound)"
+ },
+ {
+  "path": "sound/AW.wav",
+  "sha256": "72198bede198f4ece81dad049348a1ed66afc972f6151e81525eb5fee88e4e10",
+  "drive_id": "15qbjSnQYVr4044euuidrS8HlGIZ0lpg_",
+  "added": "2026-12-24",
+  "by": "agent (Freesound CC0 preview, steady 30 s; block D sound)"
+ },
+ {
+  "path": "sound/AC.wav",
+  "sha256": "72c916de8922fa3e2a16cd9ea29b4411a3d0057802becf364d1f7da7e603dd17",
+  "drive_id": "1rcOp-_1Wf7yZPg8oR17bXgi3_B1Hw5JG",
+  "added": "2026-12-24",
+  "by": "agent (003's A4.wav, LIC of 003, steady 30 s from 68 s)"
  }
 ]

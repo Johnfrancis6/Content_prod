@@ -2172,6 +2172,78 @@
    "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
    "notes": "D-98 (agent finds effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; HQ mp3 preview, Drive videos/006-openai/05_production/animatic/sfx/ZIP.mp3, sha256 46ae2788779e4c3b…",
    "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0067",
+   "item": "'restaurant4.wav' by moxobna (Freesound 32261), 006-openai AR: restaurant ambience",
+   "kind": "ambience",
+   "source": "Freesound, uploaded by moxobna",
+   "url": "https://freesound.org/people/moxobna/sounds/32261/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; steady part of the HQ preview, Drive videos/006-openai/sound/AR.wav, sha256 89af20d053877f52…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0068",
+   "item": "'DinerKitchen.wav' by ViaTorci (Freesound 66790), 006-openai AK: restaurant kitchen ambience",
+   "kind": "ambience",
+   "source": "Freesound, uploaded by ViaTorci",
+   "url": "https://freesound.org/people/ViaTorci/sounds/66790/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; steady part of the HQ preview, Drive videos/006-openai/sound/AK.wav, sha256 60e868a8c8e93663…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0069",
+   "item": "'Office Ambience.wav' by 170026 (Freesound 407735), 006-openai AO: office ambience",
+   "kind": "ambience",
+   "source": "Freesound, uploaded by 170026",
+   "url": "https://freesound.org/people/170026/sounds/407735/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; steady part of the HQ preview, Drive videos/006-openai/sound/AO.wav, sha256 34ba950278940e6d…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0070",
+   "item": "'ambiance rue stereo.wav' by transeman (Freesound 513729), 006-openai AS: calm street ambience",
+   "kind": "ambience",
+   "source": "Freesound, uploaded by transeman",
+   "url": "https://freesound.org/people/transeman/sounds/513729/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; steady part of the HQ preview, Drive videos/006-openai/sound/AS.wav, sha256 2bb96197d58f0cb0…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0071",
+   "item": "'funfair France ambiance.wav' by barkenov (Freesound 406826), 006-openai AF: funfair ambience",
+   "kind": "ambience",
+   "source": "Freesound, uploaded by barkenov",
+   "url": "https://freesound.org/people/barkenov/sounds/406826/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; steady part of the HQ preview, Drive videos/006-openai/sound/AF.wav, sha256 2b11754dc4657cf6…",
+   "video": "006-openai"
+  },
+  {
+   "id": "LIC-FS-0072",
+   "item": "'Wind blowing into some cactus spine, on the top of the mountain, in the desert of Atacama (Chile).' by felix.blume (Freesound 156414), 006-openai AW: mountain wind ambience",
+   "kind": "ambience",
+   "source": "Freesound, uploaded by felix.blume",
+   "url": "https://freesound.org/people/felix.blume/sounds/156414/",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-24; steady part of the HQ preview, Drive videos/006-openai/sound/AW.wav, sha256 72198bede198f4ec…",
+   "video": "006-openai"
   }
  ]
 }
