@@ -17,8 +17,8 @@
 - Locks: script v8, audio 2, picture 1: they reopen for these lines only. E7, timing, wd-ci pass. Nobody has listened to the mix.
 
 ## Next step (block D, `docs/v3/blocks/D.md`)
-1. **Picture**: lip-sync file from `04_audio/voice.wav` → `05_production/lips/voice.lips.json`, add it to `LIPS` in `system/remotion/src/v3/Root.tsx` (`Final-006`). Final look: check `FinalLook` on every set and object of `ext006.tsx`; finish the placeholders (SoftBank: B&W person with a sign; signs, buildings, booth). Render 1080p (`npx remotion render src/v3/index.ts Final-006`), E7 and E3. Do not bring pops back.
-2. **Sound**: effects are already placed (433, `autosfx.py`); move them to `06_sound/sound.plan.json`, check levels, mix to −14 LUFS, ≤ −1 dBTP. Music: Drive `channel/music/` does not exist yet; ask Franco for his tracks before the mix, do the rest first.
+1. **Picture**: final look done by D 1 (`fin006.tsx`, d76fb41, 006 only; kept). No lip-sync (D-99: characters mime; `lips/` unused). After animatic v5: render `Final-006` in 1080p, E7 and E3. Do not bring pops back.
+2. **Sound**: draft plan in `06_sound/` (`build_plan.py` rebuilds it from `animatic.json`); on hold until Franco says voice alone or soft music. No `channel/music/` on Drive yet.
 3. **Packaging**, then V4 (`views/V4_review_fr.md`).
 4. French: the Google Doc (https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit) lacks the 14 new lines of `script_fr_voice.md`; add them without losing his edits. After his OK: French voice (D-115 clips); `qwen_takes.py`, `spoken.py` and Whisper `small.en` are English only.
 - Shared code (`kit.tsx`, `make_shots.py`) is also used by 007: do not change a default without telling its session.
