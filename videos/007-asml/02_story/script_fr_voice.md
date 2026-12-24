@@ -2,7 +2,7 @@
 
 *Pour Franco : c'est le texte exact que diront les voix françaises. Aucune voix française n'est faite avant ton OK. 177 phrases, une pour chaque phrase anglaise (même numéro), nombres en toutes lettres, sans les marques de mise en scène. Quelques phrases sont raccourcies pour tenir dans la durée de la voix anglaise. Tu peux corriger directement.*
 
-*Durée de parole : anglais 877 s (mesuré), français environ 972 s (estimation : 4,25 syllabes par seconde, mesuré pour la vidéo 006).*
+*Durée de parole : anglais 909 s (mesuré), français environ 972 s (estimation : 4,25 syllabes par seconde, mesuré pour la vidéo 006).*
 
 ## Accroche
 
