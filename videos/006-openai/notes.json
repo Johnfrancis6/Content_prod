@@ -768,5 +768,19 @@
   "evidence": "chat, 2026-12-23",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0056",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A4",
+  "target": "04_audio/lines.json",
+  "severity": "minor",
+  "problem": "English voice approved: « Voix anglaise OK ». No line to remake. The French spoken text is not covered by this OK.",
+  "status": "closed",
+  "resolution": "English voice locked (script v7, 793.4 s).",
+  "evidence": "chat, 2026-12-24",
+  "reason": null,
+  "closed_by": "A4"
  }
 ]

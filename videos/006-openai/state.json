@@ -1,19 +1,19 @@
 {
  "video": "006-openai",
- "stage": "block_C_voice",
+ "stage": "block_C_animatic",
  "locks": {
   "facts": 6,
   "script": 7,
-  "audio": null,
+  "audio": 1,
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: English voice (listen) + French spoken text (Google Doc)",
+ "waiting_for": "franco: OK on the French spoken text (Google Doc); does not block the animatic",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T00:30:00Z"
+ "updated": "2026-12-24T05:38:11Z"
 }
