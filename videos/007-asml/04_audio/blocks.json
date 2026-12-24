@@ -4,7 +4,7 @@
  "date": "2026-12-24",
  "sample_rate": 48000,
  "loudness": "each block -16.0 LUFS integrated (ffmpeg ebur128), peak-limited at -1 dBFS",
- "gap_s": "per line: 04_audio/rhythm.txt; between blocks 0.5 + the silence of the block",
+ "gap_s": 0.5,
  "running_time_s": 1066.04,
  "words": 2783,
  "wpm_with_gaps_and_silences": 156.6,

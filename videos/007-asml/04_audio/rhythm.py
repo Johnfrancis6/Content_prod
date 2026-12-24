@@ -120,8 +120,7 @@ def assemble(argv):
     for old, new in (("                    parts.append(gap); rel += GAP\n",
                       "                    g = AFTER[ls[j - 1]['id']]; gf = work / f'gap_{int(g * 1000)}.wav'\n"
                       "                    gf.exists() or ff('-f', 'lavfi', '-i', f'anullsrc=r={SR}:cl=mono', '-t', str(g), '-c:a', 'pcm_s16le', gf)\n"
-                      "                    parts.append(gf); rel += g\n"),
-                     ('"gap_s": GAP,', '"gap_s": "per line: 04_audio/rhythm.txt; between blocks 0.5 + the silence of the block",')):
+                      "                    parts.append(gf); rel += g\n"),):  # gap_s in blocks.json stays the gap between blocks; between lines, see rhythm.txt
         assert code.count(old) == 1, old
         code = code.replace(old, new)
     sys.argv = [str(src), "assemble", *argv]
