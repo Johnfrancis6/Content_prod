@@ -1,7 +1,7 @@
 # 007-asml · V3 : validée le 2026-12-24 (« Valider, moins de pop »)
 
 ## Version 2, après ta remarque
-- **Animatic v2** : LIEN2
+- Rendue avec les nouvelles phrases, pour une seule version à revoir.
 - Même histoire, même voix, mêmes plans.
 - Les objets qui surgissent en gonflant passent de 553 à 56 : il ne reste que les chiffres clés. Le reste est déjà dans le décor, glisse, tombe, monte du sol ou se dessine.
 - Un tiers de bruits en moins (523 → 353).

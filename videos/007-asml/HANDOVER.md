@@ -12,7 +12,7 @@ Limits: French with Franco; files in English; branch `claude/zealous-hopper-deag
 
 ## Done
 - P, V1, V2, V3, script v6, English voice approved. Current voice **v2** (1,066 s); he never chose between pauses v1 and v2: v2 stays unless he says otherwise.
-- **Animatic v2, 540p** (`media.json`, link in `views/V3_review_fr.md`): 280 shots, script, voice and cuts of v1; pops 553 → 56 (`05_production/direction/calm.py`, key figures only), effects 523 → 353.
+- **Animatic v2** (direction only, not rendered: it will be rendered with the new lines; v1 is on Drive): 280 shots, script, voice and cuts of v1; pops 553 → 56 (`05_production/direction/calm.py`, key figures only), effects 523 → 353.
 - Direction: `05_production/direction/s01.py` … `s15.py`. Own objects: `system/remotion/src/v3/ext007.tsx`; 006 unchanged.
 - E7 pass; no text cut; no event later than 0.10 s after its word; 4 stretches of 3.1–3.2 s without an event, kept. Seen on frames, never listened to.
 
