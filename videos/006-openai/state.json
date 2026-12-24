@@ -3,17 +3,17 @@
  "stage": "V3_pending",
  "locks": {
   "facts": 6,
-  "script": 7,
-  "audio": 1,
+  "script": null,
+  "audio": null,
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: V3 (animatic v2, views/V3_review_fr.md); also his OK on the French spoken text (Google Doc)",
+ "waiting_for": "franco: V3 (script v8 and animatic v3, views/V3_review_fr.md); also his OK on the French spoken text",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T07:05:00Z"
+ "updated": "2026-12-24T09:30:00Z"
 }

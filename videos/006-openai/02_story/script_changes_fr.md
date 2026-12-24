@@ -23,7 +23,8 @@
 
 ## Le rythme de la voix
 - **Avant** : 0,5 s de silence entre toutes les phrases, même après une blague.
-- **Maintenant**, une pause a une raison : réplique rapide 0,25 s ; même idée 0,45 s ; idée nouvelle 0,6 s ; après une blague 0,7 à 0,8 s ; après une question ou un grand chiffre 0,8 à 1 s.
+- **Maintenant**, une pause a une raison : réplique rapide 0,2 à 0,3 s ; même idée 0,4 s ; idée nouvelle 0,5 s ; après une blague 0,6 à 0,7 s ; après une question ou un grand chiffre 0,7 à 1 s.
+- Durée : 13 min 41 au lieu de 13 min 13.
 - Les longues phrases respirent : une vraie pause entre leurs idées (la plus longue durait 13 s d'une traite).
 - Les chiffres clés sont dits environ 5 % plus lentement (123 millions par jour, 133 millions, 100 millions d'utilisateurs, 2,60 dollars, 45 milliards, la valeur, la caisse).
 - Les 126 autres phrases gardent la voix que tu connais.

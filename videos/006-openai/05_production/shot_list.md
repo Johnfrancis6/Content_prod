@@ -72,8 +72,8 @@
 | 066 | 2:29.2 | 2.5 | B03.03 | medium | hold | cut | the money left by that door |
 | 067 | 2:31.7 | 3.2 | B03.03 | wide | push 0.06 | cut | and the computer is still hungry |
 | 068 | 2:34.9 | 1.2 | B03.03 | close | push 0.06 | cut | feed me |
-| 069 | 2:36.2 | 6.5 | B04.01 | wide | push 0.05 | cut | a box, and people who want a return |
-| 070 | 2:42.6 | 2.7 | B04.01 | medium | push 0.05 | cut | he screws a lid on it |
+| 069 | 2:36.2 | 7.4 | B04.01 | wide | push 0.05 | cut | a box, and people who want a return |
+| 070 | 2:43.6 | 1.7 | B04.01 | medium | push 0.05 | cut | he screws a lid on it |
 | 071 | 2:45.3 | 5.5 | B04.01 | wide | hold | cut | the company's jar, up to a line |
 | 072 | 2:50.8 | 2.6 | B04.01 | wide | hold | cut | anything above runs into the non-profit |
 | 073 | 2:53.3 | 1.3 | B04.01 | medium | hold | cut | how much can I make? |
@@ -189,8 +189,8 @@
 | 183 | 8:36.9 | 4.2 | B10.01 | wide | shake | cut | a quarter of the restaurant is his |
 | 184 | 8:41.1 | 7.0 | B10.01 | medium | push 0.05 | cut | and he runs the booth and the switch |
 | 185 | 8:48.1 | 4.5 | B10.01 | medium | push 0.06 | cut | one way to keep the rent coming |
-| 186 | 8:52.6 | 3.7 | B10.02 | medium | push 0.04 | cut | second horse: Nvidia |
-| 187 | 8:56.3 | 3.9 | B10.02 | wide | hold | cut | up to a hundred billion |
+| 186 | 8:52.6 | 2.6 | B10.02 | medium | push 0.04 | cut | second horse: Nvidia |
+| 187 | 8:55.1 | 5.0 | B10.02 | wide | hold | cut | up to a hundred billion |
 | 188 | 9:00.2 | 3.8 | B10.02 | medium | push 0.04 | cut | scaled back, but look at the shape |
 | 189 | 9:04.0 | 4.3 | B10.02 | wide | hold | cut | out as money, back as an order |
 | 190 | 9:08.2 | 2.8 | B10.02 | medium | push 0.03 | cut | round and round |
