@@ -18,8 +18,8 @@ import soundfile as sf
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent)]
 from make_fr import script, wer  # noqa: E402
-MAXT, GAP, INNER, SR = 1.14, .16, .14, 24000
-CLIPS = {}
+MAXT, GAP, INNER, SR = 1.12, .16, .14, 24000
+LOW = 2 ** (-1.5 / 12)  # quoted men: 1.5 semitones lower, formants kept, as in English (D-115)
 
 
 def letters(s):
@@ -89,10 +89,10 @@ def cut(y, said, wm):
     return out
 
 
-def tempo(y, r):
-    if abs(r - 1) < .005:
+def tempo(y, r, pitch=1.0):
+    if abs(r - 1) < .005 and pitch == 1:
         return y
-    q = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=tempo={r:.4f}:formant=preserved:pitchq=quality", "-f", "f32le", "-"],
+    q = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=tempo={r:.4f}:pitch={pitch:.5f}:formant=preserved:pitchq=quality", "-f", "f32le", "-"],
                        input=y.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
     return trim(np.frombuffer(q, np.float32).astype(float))
 
@@ -117,7 +117,7 @@ def main(root, out):
     total = blocks[-1]["end"] + blocks[-1].get("gap_after_s", 0)
     fr = {x["id"]: x for x in script()}
     ck = {int(d.name[1:]): json.loads((d / "checks.json").read_text()) for d in sorted(root.glob("s[0-9]*")) if (d / "checks.json").exists()}
-    pick = json.loads((HERE / "pick.json").read_text()) if (HERE / "pick.json").exists() else {}
+    pick = {q.split()[0]: int(q.split()[1]) for q in (HERE / "pick.txt").read_text().splitlines() if q[:1] == "L"} if (HERE / "pick.txt").exists() else {}
     voice, rows, prev, over = np.zeros(int((total + 3) * SR)), [], -1, []
     for i, l in enumerate(E):
         lid, x = l["id"], fr[l["id"]]
@@ -136,7 +136,7 @@ def main(root, out):
         t0, end = max(l["start"], prev + GAP), l["start"] + slot
         need = sum(len(y) for _, y in parts) / SR + INNER * (len(parts) - 1)
         r = min(max(need / max(end - t0, .3), 1), MAXT)
-        parts = [tempo(y, r) for _, y in parts]
+        parts = [tempo(y, r, LOW if x["ref"].endswith("male_line") else 1) for _, y in parts]
         d = [len(y) / SR for y in parts]
         if tgt is None:  # no pair of sentences: the pauses of the take, shared out
             room = max(min(l["end"], end) - t0 - sum(d) , INNER * (len(d) - 1))
@@ -156,15 +156,16 @@ def main(root, out):
         spill = prev - (end + GAP - .05)
         if spill > 0:
             over.append((lid, round(spill, 2)))
-        rows.append({"id": lid, "start": at[0], "end": round(prev, 3), "parts": [[s, round(s + q, 3)] for s, q in zip(at, d)], "ref": x["ref"], "seed": seed, "wer": w, "tempo": round(r, 3),
-                     "late_s": round(at[0] - l["start"], 2), "text": x["text"], "heard": ck[seed][lid]["heard"]})
+        rows.append({"id": lid, "voice": x["ref"].replace("NARRATOR_FR_", "N:").replace("FEMALE_FR_", "F:"), "text": x["text"], "start": at[0], "end": round(prev, 3), "en_start": round(l["start"], 3),
+                     "rate": round(r, 3), "wer": w, "take": f"s{seed}", "sentences": at, "aligned": len(at) == len(sentences(x["text"])), "gain_db": round(20 * float(np.log10(gain)), 1),
+                     **({"over_s": round(spill, 2)} if spill > 0 else {})})
     voice = voice[:int(round(sf.info(str(HERE.parents[3] / "system/remotion/public/v3/007-asml/voice.wav")).duration * SR))]
     sf.write(out / "voice_fr.wav", voice, SR, subtype="PCM_24")
-    (HERE / "lines_fr.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n")
-    t = [q["tempo"] for q in rows]
-    print(f"{len(rows)} lines; sped up: {sum(q > 1.005 for q in t)}, over 1.08: {sum(q > 1.08 for q in t)}; late over 0.2 s: {[(q['id'], q['late_s']) for q in rows if q['late_s'] > .2]}")
+    (HERE / "lines_fr.json").write_text(json.dumps({"total_s": round(len(voice) / SR, 3), "lines": rows}, indent=1, ensure_ascii=False) + "\n")
+    t = [q["rate"] for q in rows]
+    print(f"{len(rows)} lines; sped up: {sum(q > 1.005 for q in t)}, over 1.08: {sum(q > 1.08 for q in t)}; late over 0.2 s: {[(q['id'], round(q['start'] - q['en_start'], 2)) for q in rows if q['start'] - q['en_start'] > .2]}")
     print("do not fit:", over)
-    print("words to check:", [(q["id"], q["wer"], q["heard"]) for q in rows if q["wer"] > .06])
+    print("words to check:", [(q["id"], q["wer"], ck[int(q["take"][1:])][q["id"]]["heard"]) for q in rows if q["wer"] > .06])
 
 
 if __name__ == "__main__":
