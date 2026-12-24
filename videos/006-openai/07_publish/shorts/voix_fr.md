@@ -1,6 +1,6 @@
 # 006-openai · Textes à enregistrer (ElevenLabs, Eleven v4) · version 3 (après contrôle, 24/12/2026)
 
-**Franco, 24/12/2026 : « utiliser les voix disponibles »** (dit dans la session principale). Plus rien à enregistrer : les voix sont faites à partir des clips du narrateur (`sound/README.md`). Les blocs ci-dessous restent la référence du texte et du ton.
+**Franco, 24/12/2026 : « utiliser les voix disponibles »** (dit dans la session principale). Plus rien à enregistrer : les voix sont faites à partir des clips du narrateur (`system/remotion/src/shorts/sound/README.md`). Les blocs ci-dessous restent la référence du texte et du ton.
 
 ## S1 · The overtake
 

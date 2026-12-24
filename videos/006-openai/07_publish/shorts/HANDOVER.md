@@ -12,7 +12,7 @@
 - 2026-12-24: independent check done, scripts v3 (116–127 words), SF13–SF16 added. Corrected: S1 "doubled" (stalled since), S2 fall (−11 % on closes, then +11 %), S4 tagline (online version only) and ad pace, S5 Ramp (Anthropic still leads).
 - S1 animated: `Short006S1.tsx`, composition `Short-006-S1`, on Drive `draft/006-openai_S1_overtake_draft_v1.mp4` (silent, estimated timing). Shared sets in `sets.tsx`.
 
-- 2026-12-24, Franco in the channel session: « utiliser les voix disponibles » → no recording; narrator clips cloned (`sound/README.md`). S1 (49.6 s) and S2 (45.7 s) have voice, music and sounds: Drive `draft/006-openai_S1_v1.mp4`, `draft/006-openai_S2_v1.mp4`. Words checked by Whisper (acting not judged), −14.1 LUFS.
+- 2026-12-24, Franco in the channel session: « utiliser les voix disponibles » → no recording; narrator clips cloned (`system/remotion/src/shorts/sound/README.md`). S1 (49.6 s) and S2 (45.7 s) have voice, music and sounds: Drive `draft/006-openai_S1_v1.mp4`, `draft/006-openai_S2_v1.mp4`. Words checked by Whisper (acting not judged), −14.1 LUFS.
 
 ## Waiting for Franco
 1. His view of S1 and S2 with sound (voice, sounds, animation).
