@@ -36,6 +36,7 @@ Vérifié le 24/12/2026 : **tout est encore juste**. Ouvre https://stockanalysis
 ## Mettre un Short en ligne
 1. **Créer → Importer des vidéos** : le `.mp4` du dossier `en/`.
 2. Colle le **titre**, puis la **description** avec ses hashtags (`texts_en.txt`).
+   **Miniature** : « Importer un fichier » → `thumbnails/` (image du même numéro). Ça marche sur ordinateur, avec un compte validé ([aide lue le 24/12/2026](https://support.google.com/youtube/answer/72431?hl=fr)). Tu peux la changer après.
 3. **Public** : « Non, cette vidéo n'est pas conçue pour les enfants ».
 4. **Plus d'options** : langue anglais, catégorie Éducation. Contenu modifié : **Non**, ta décision pour la chaîne.
 5. Visibilité : **Non répertoriée** d'abord. Attends la fin du contrôle des droits d'auteur.
@@ -49,6 +50,8 @@ Vérifié le 24/12/2026 : **tout est encore juste**. Ouvre https://stockanalysis
 4. Ajoute le titre et la description de `textes_fr.txt`, et les sous-titres `.srt` français. Le `.srt` anglais s'ajoute de la même façon à l'anglais.
 
 Aide YouTube lue le 24/12/2026 : la piste audio marche « pour une vidéo ou un Short », nouveau ou déjà en ligne, sur les chaînes qui ont les **fonctionnalités avancées** ([aide](https://support.google.com/youtube/answer/13338784?hl=fr)). La vidéo associée demande le même accès ([aide](https://support.google.com/youtube/answer/14075157?hl=fr)). Si « Langues » ou « Doublage » manque, regarde **Paramètres → Chaîne → Conditions d'éligibilité aux fonctionnalités**. En attendant, publie en anglais : le français s'ajoute après.
+
+Si ta chaîne n'a pas l'option, il y a deux solutions, à toi de choisir : **anglais avec sous-titres français**, prêts dans `fr/` ; ou **Shorts français séparés**, qu'il faudra refaire avec « vous » (dis-le-moi).
 
 ## À savoir avant de publier
 - **Musique** : les Shorts contiennent tes deux musiques Pixabay de la vidéo Nvidia. Leur licence permet cet usage, mais leur titre et leur page ne sont pas notés. Si YouTube signale une musique, arrête-toi et envoie-moi le message.

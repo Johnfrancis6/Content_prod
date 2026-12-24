@@ -38,6 +38,7 @@
   - S2 re-read on 2026-12-24: closes of 18 to 23 December unchanged (StockAnalysis, Yahoo), no news found of OpenAI's round closing. Audio tracks on Shorts: YouTube Help 13338784 read the same day (channels with Advanced features).
 
 ## Waiting for Franco
+0. The six thumbnail images from the Gemini app (`thumbnails/README.md`); else the agent generates them after 00:00 UTC.
 1. His ear on the French tracks.
 2. Publish with today's two Pixabay tracks (LIC-PIX-0002 / 0003 `to_check`: title and page missing), or with the new music he announced.
 3. The links once online.
