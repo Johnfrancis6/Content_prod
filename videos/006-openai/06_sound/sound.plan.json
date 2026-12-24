@@ -16,7 +16,180 @@
   "tp": -1.0
  },
  "note_fr": "Rien à fournir : tous les sons sont trouvés et placés. Franco, 2026-12-24 : bruitages autorisés, fins et bien intégrés ; pas de musique.",
- "sounds": {},
+ "sounds": {
+  "BELL": {
+   "file": "BELL.wav",
+   "licence": "LIC-FS-0052"
+  },
+  "BILLS": {
+   "file": "BILLS.wav",
+   "licence": "LIC-FS-0024"
+  },
+  "BREAKER": {
+   "file": "BREAKER.wav",
+   "licence": "LIC-FS-0028"
+  },
+  "BURP": {
+   "file": "BURP.wav",
+   "licence": "LIC-FS-0046"
+  },
+  "CAROUSEL": {
+   "file": "CAROUSEL.wav",
+   "licence": "LIC-FS-0053"
+  },
+  "CHAIR": {
+   "file": "CHAIR.wav",
+   "licence": "LIC-FS-0063"
+  },
+  "CHEER": {
+   "file": "CHEER.wav",
+   "licence": "LIC-FS-0022"
+  },
+  "CHEW": {
+   "file": "CHEW.wav",
+   "licence": "LIC-FS-0045"
+  },
+  "CLICK": {
+   "file": "CLICK.wav",
+   "licence": "LIC-FS-0043"
+  },
+  "COIN": {
+   "file": "COIN.wav",
+   "licence": "LIC-FS-0027"
+  },
+  "CORK": {
+   "file": "CORK.wav",
+   "licence": "LIC-FS-0056"
+  },
+  "DOOR": {
+   "file": "DOOR.wav",
+   "licence": "LIC-FS-0029"
+  },
+  "FIRE": {
+   "file": "FIRE.wav",
+   "licence": "LIC-FS-0023"
+  },
+  "FIREW": {
+   "file": "FIREW.wav",
+   "licence": "LIC-FS-0035"
+  },
+  "GASP": {
+   "file": "GASP.wav",
+   "licence": "LIC-FS-0058"
+  },
+  "GULP": {
+   "file": "GULP.wav",
+   "licence": "LIC-FS-0042"
+  },
+  "HAMMER": {
+   "file": "HAMMER.wav",
+   "licence": "LIC-FS-0064"
+  },
+  "HEART": {
+   "file": "HEART.wav",
+   "licence": "LIC-FS-0041"
+  },
+  "KETTLE": {
+   "file": "KETTLE.wav",
+   "licence": "LIC-FS-0057"
+  },
+  "KEYS": {
+   "file": "KEYS.wav",
+   "licence": "LIC-FS-0048"
+  },
+  "LID": {
+   "file": "LID.wav",
+   "licence": "LIC-FS-0065"
+  },
+  "PAGE": {
+   "file": "PAGE.wav",
+   "licence": "LIC-FS-0037"
+  },
+  "PING": {
+   "file": "PING.wav",
+   "licence": "LIC-FS-0033"
+  },
+  "PLATES": {
+   "file": "PLATES.wav",
+   "licence": "LIC-FS-0032"
+  },
+  "POP": {
+   "file": "POP.wav",
+   "licence": "LIC-FS-0003"
+  },
+  "ROLL": {
+   "file": "ROLL.wav",
+   "licence": "LIC-FS-0059"
+  },
+  "SCRATCH": {
+   "file": "SCRATCH.wav",
+   "licence": "LIC-FS-0040"
+  },
+  "SCRIBBLE": {
+   "file": "SCRIBBLE.wav",
+   "licence": "LIC-FS-0050"
+  },
+  "SHOVEL": {
+   "file": "SHOVEL.wav",
+   "licence": "LIC-FS-0036"
+  },
+  "SLAM": {
+   "file": "SLAM.wav",
+   "licence": "LIC-FS-0054"
+  },
+  "SLIDE": {
+   "file": "SLIDE.wav",
+   "licence": "LIC-FS-0062"
+  },
+  "STAMPEDE": {
+   "file": "STAMPEDE.wav",
+   "licence": "LIC-FS-0030"
+  },
+  "STEPS": {
+   "file": "STEPS.wav",
+   "licence": "LIC-FS-0051"
+  },
+  "STRETCH": {
+   "file": "STRETCH.wav",
+   "licence": "LIC-FS-0038"
+  },
+  "STRETCHS": {
+   "file": "STRETCHS.wav",
+   "licence": "LIC-FS-0039"
+  },
+  "SUITCASE": {
+   "file": "SUITCASE.wav",
+   "licence": "LIC-FS-0060"
+  },
+  "SWITCH": {
+   "file": "SWITCH.wav",
+   "licence": "LIC-FS-0055"
+  },
+  "TILL": {
+   "file": "TILL.wav",
+   "licence": "LIC-FS-0026"
+  },
+  "TYPE": {
+   "file": "TYPE.wav",
+   "licence": "LIC-FS-0049"
+  },
+  "WALKCROWD": {
+   "file": "WALKCROWD.wav",
+   "licence": "LIC-FS-0061"
+  },
+  "WHISTLE": {
+   "file": "WHISTLE.wav",
+   "licence": "LIC-FS-0044"
+  },
+  "WIND": {
+   "file": "WIND.wav",
+   "licence": "LIC-FS-0047"
+  },
+  "ZIP": {
+   "file": "ZIP.wav",
+   "licence": "LIC-FS-0066"
+  }
+ },
  "events": [
   {
    "id": "BREAKER.1",

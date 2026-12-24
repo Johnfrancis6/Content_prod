@@ -1,11 +1,11 @@
 # 006-openai · revue V4 (vidéo finale + emballage)
 
-Bloc D, session 1, 2026-12-24. Tout est dans le dossier Drive `videos/006-openai/00_PUBLISH/` (lien : FOLDER).
+Bloc D, session 1, 2026-12-24. Tout est dans le dossier Drive `videos/006-openai/00_PUBLISH/` (https://drive.google.com/drive/folders/1pe8WYDiawL7KjGDk6DHZdS9_nTbrGNy7).
 
 ## Ce que tu regardes
 | Quoi | Lien / fichier |
 |---|---|
-| Vidéo finale, 14 min 16 s | VIDEO |
+| Vidéo finale, 14 min 16 s | https://drive.google.com/file/d/1RrzifDHwbnQCtu7ItbJ8HrJrb3VUKIX_/view |
 | Titre | « Sam Altman's $45 Billion Problem » (ton choix) |
 | Miniatures | F, le chewing-gum (ton choix) ; D et E pour un test |
 | Description, sous-titres, guide | `description.txt`, `subtitles_en.srt`, `upload_guide.md` |

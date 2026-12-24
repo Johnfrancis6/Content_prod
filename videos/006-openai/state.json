@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "stage": "block_D_running",
+ "stage": "V4",
  "locks": {
   "facts": 6,
   "script": 9,
@@ -8,12 +8,12 @@
   "picture": 2,
   "mix": null
  },
- "waiting_for": "franco: French spoken text (the English final goes on)",
+ "waiting_for": "franco: V4 (final video, packaging); French spoken text",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T12:20:00Z"
+ "updated": "2026-12-24T13:15:00Z"
 }

@@ -49,6 +49,8 @@ FR = {"BREAKER": "disjoncteur", "DOOR": "porte", "STAMPEDE": "foule qui court", 
       "STRETCH": "chewing-gum étiré", "STRETCHS": "chewing-gum étiré", "SCRATCH": "disque rayé", "COIN": "pièce", "HEART": "battement de cœur", "PAGE": "page", "SUITCASE": "valise", "STEPS": "pas", "ROLL": "pièce qui roule", "CHEW": "mastication",
       "BILLS": "billets", "KETTLE": "ticket imprimé", "BURP": "rot", "SLAM": "claquement", "ZIP": "rideau de fer", "BELL": "clochette", "KEYS": "clés", "SWITCH": "interrupteur", "CORK": "bouchon", "CLICK": "clic", "GASP": "foule surprise", "FIRE": "feu",
       "CHAIR": "chaise", "POP": "pop", "SLIDE": "glissement", "SCRIBBLE": "écriture", "WALKCROWD": "pas de foule", "TYPE": "clavier", "HAMMER": "masse", "CAROUSEL": "manège", "WIND": "vent", "LID": "couvercle", "WHISTLE": "sifflet"}
+# Freesound, CC0: number of the entry in channel/licences.json (LIC-FS-00NN)
+LIC = {"BELL": "52", "BILLS": "24", "BREAKER": "28", "BURP": "46", "CAROUSEL": "53", "CHAIR": "63", "CHEER": "22", "CHEW": "45", "CLICK": "43", "COIN": "27", "CORK": "56", "DOOR": "29", "FIRE": "23", "FIREW": "35", "GASP": "58", "GULP": "42", "HAMMER": "64", "HEART": "41", "KETTLE": "57", "KEYS": "48", "LID": "65", "PAGE": "37", "PING": "33", "PLATES": "32", "POP": "03", "ROLL": "59", "SCRATCH": "40", "SCRIBBLE": "50", "SHOVEL": "36", "SLAM": "54", "SLIDE": "62", "STAMPEDE": "30", "STEPS": "51", "STRETCH": "38", "STRETCHS": "39", "SUITCASE": "60", "SWITCH": "55", "TILL": "26", "TYPE": "49", "WALKCROWD": "61", "WHISTLE": "44", "WIND": "47", "ZIP": "66"}
 voice, n, cache = peak("voice"), {}, {}
 for x in A["sfx"]:
     name, ln = Path(x["file"]).stem, x.get("len")
@@ -62,6 +64,6 @@ for x in A["sfx"]:
 plan = {"version": 2, "scene": f"006-openai, image finale ({END} s)", "duration": END, "voice": "voice.wav", "franco_folder": "channel/music/",
         "mix": {"attack_s": 0.15, "release_s": 0.6, "gap_min_s": 0.6, "gap_lift_lu": 7, "amb_duck_db": 3}, "target": {"lufs": -14.0, "tp": -1.0},
         "note_fr": "Rien à fournir : tous les sons sont trouvés et placés. Franco, 2026-12-24 : bruitages autorisés, fins et bien intégrés ; pas de musique.",
-        "sounds": {}, "events": sorted(events, key=lambda e: e["at"])}
+        "sounds": {k: {"file": f"{k}.wav", "licence": f"LIC-FS-00{LIC[k]}"} for k in sorted(n)}, "events": sorted(events, key=lambda e: e["at"])}
 (HERE / "sound.plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(events), "effects, dB under the voice peak:", round(min(e["rel"] for e in events)), "to", round(max(e["rel"] for e in events)))
