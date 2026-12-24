@@ -1,7 +1,7 @@
 # Veille YouTube : les vidéos d'actualité de la semaine
 
 Pour Franco. Période : **18 décembre 2026, 0 h UTC → 24 décembre, 23 h 48 UTC**. Demande de Franco du 24/12 : « une veille sur les videos d'actualites de cette semaine, ceux qui ont un fort taux de conversion et ceux qui ont un fort taux de vue ».
-Vues, j'aime et commentaires lus par l'API YouTube le 24/12 entre 23 h 47 et 23 h 52 UTC. Données : `veille_actualites_data.json`. Miniatures : `wddrive:research_notes/weekly/2026-W52/veille_miniatures.jpg` (pour étude seulement).
+Vues, j'aime et commentaires lus par l'API YouTube le 24/12 entre 23 h 47 et 23 h 49 UTC (médianes des chaînes : quelques minutes après). Données : `veille_actualites_data.json`. Miniatures : `wddrive:research_notes/weekly/2026-W52/veille_miniatures.jpg` (pour étude seulement).
 
 ## 1. Ce qu'il faut retenir
 1. **L'histoire de la semaine est l'IA d'OpenAI qui a organisé un « mariage » et créé une « fille ».** BBC News : 4,1 M de vues. Invisible System, une chaîne de 2 270 abonnés : 456 000 vues sur le même sujet.
@@ -44,7 +44,7 @@ Vues, j'aime et commentaires lus par l'API YouTube le 24/12 entre 23 h 47 et 23 
 | 9 | 67 | [Mamdani Just CRUSHED Amazon — Delivery Bill PASSES, 5,000 NYC JOBS Gone](https://youtu.be/OAgzjHY6HO0) | Hannibal Is Hungry | 18/12 18:00 | 28:57 | 759 380 | 5 069 | ×8,0 | 3,82 | 13,5 | 5,7 |
 | 10 | 67 | [How a college student used AI to reassemble thousands of shredded Epstein document pieces](https://youtu.be/-10cRlg4pSk) | CBS News | 18/12 20:39 | 12:41 | 3 044 194 | 20 695 | ×146,0 | 0,43 | 8,1 | 1,1 |
 
-À lire avec prudence : le n° 1 est un sujet local (Seattle) sur une chaîne à faible médiane. Pour Whose Dime, les n° 3 et 8 comptent le plus : petites chaînes, voix off, histoires d'entreprise.
+À lire avec prudence : le n° 1 est un sujet local (Seattle) sur une chaîne à faible médiane. Pour Whose Dime, les n° 2 et 8 comptent le plus : petites chaînes, voix off, histoires d'entreprise.
 
 ### Liste B : les plus vues
 | # | Titre | Chaîne | Publiée (UTC) | Durée | Vues | Vues/h | Score | Vues ÷ abonnés | J'aime /1 000 | Com. /1 000 |
