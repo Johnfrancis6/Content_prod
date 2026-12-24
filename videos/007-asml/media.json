@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "path": "07_publish/thumbnails/thumb_A_v1.png",
+  "sha256": "19269cb98180d519741583e87682fc978bed8093e1415b6bd4069c232c9dd498",
+  "drive_id": "1n4uQSSgVLK3gFYVlzx6G23iEvexDWK9N",
+  "added": "2026-12-24",
+  "by": "Franco (Gemini app, prompt videos/007-asml/07_publish/thumbnails/prompts/A.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_B_v1.png",
+  "sha256": "17b62fbdcbede1d7e4200bedb026652bf8f0da3db8e9edee5fa7b7f6b6a5544e",
+  "drive_id": "1bnJt-o0b_A8iD1gAAa71vp27UKJhSsJJ",
+  "added": "2026-12-24",
+  "by": "Franco (Gemini app, prompt videos/007-asml/07_publish/thumbnails/prompts/B.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_C_v1.png",
+  "sha256": "ec752b8549e31f961f32a8bf1a4435289d94378146d060f7344265beb727fff1",
+  "drive_id": "18CQuE32m1PV9dcm2TJjrhukCm_hDqrt-",
+  "added": "2026-12-24",
+  "by": "Franco (Gemini app, prompt videos/007-asml/07_publish/thumbnails/prompts/C.txt)"
+ }
+]
