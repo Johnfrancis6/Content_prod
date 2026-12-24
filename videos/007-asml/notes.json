@@ -194,5 +194,19 @@
   "evidence": "independent subagent report 2026-12-24 on F072-F083",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0015",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "scenes and character sheets",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-24: 'Dessins et scènes OK'.",
+  "status": "closed",
+  "resolution": "scenes_franco_fr.md (agent's first draft) accepted without change; sheets v12-asml approved, characters set to franco_ok.",
+  "evidence": "02_story/scenes_franco_fr.md; channel/characters/MEDIA.md v12-asml",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

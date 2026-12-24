@@ -120,4 +120,4 @@ Look `sticker3`, 3840×2160. New hair parts: `tousled`, `receding`, `long` (fron
 | `v12-asml/CastSheetS3-hiroo-kinoshita.png` | 751975 | `aaa6ed4129e13bce…` |
 | `v12-asml/CompanySheet007.png` | 396281 | `dc36c5d3e199f92a…` |
 
-Look `sticker3`, 3840×2160. New hair part `crop` (front and side), lab coat extras, badge on an invented character (`badge: true`). Traits from public portraits (viewed only, not kept). Descriptions approved by Franco at V2 of 007; sheets waiting for him. Regression: 19 existing sheets at 99 dB; `CastLineup` reference renewed because three people were added.
+Look `sticker3`, 3840×2160. New hair part `crop` (front and side), lab coat extras, badge on an invented character (`badge: true`). Traits from public portraits (viewed only, not kept). Descriptions approved by Franco at V2 of 007; sheets approved the same day (« Dessins et scènes OK »). Regression: 19 existing sheets at 99 dB; `CastLineup` reference renewed because three people were added.

@@ -2,7 +2,7 @@
 
 Look `sticker3`. Les personnages miment ; le narrateur dit les phrases des hommes, la voix féminine celles de la journaliste.
 
-## Nouveaux, dessinés le 24/12 (planches à valider)
+## Nouveaux, dessinés et validés le 24/12
 | Personnage | Description | Rôle |
 |---|---|---|
 | **L'ingénieur au faux nom** (inventé) | Blouse blanche, cheveux noirs en bataille, grands yeux ronds, petit drapeau chinois sur la poche, comme sur la miniature A. Son badge dit « BOB ». | Il monte la maquette et se cogne à chaque mur. Drôle, jamais ridicule : c'est un très bon ingénieur. |

@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "stage": "block_B_scenes_pending",
+ "stage": "P_pending",
  "locks": {
   "facts": 3,
   "script": null,
@@ -8,7 +8,7 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: corrections on the scenes draft, and P (thumbnail pick, images not generated yet)",
+ "waiting_for": "franco: P (thumbnail pick; images not generated yet, image quota)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,

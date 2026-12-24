@@ -615,8 +615,8 @@
    },
    "accent": "#de2910",
    "default_expr": "neutral",
-   "status": "proposed",
-   "approved": "007 V2 description ('Valider et faire un jet', 2026-12-24); sheet waiting for Franco",
+   "status": "franco_ok",
+   "approved": "007 V2 ('Valider et faire un jet', 2026-12-24), sheet « Dessins et scènes OK » 2026-12-24",
    "voice": null
   },
   {
@@ -641,8 +641,8 @@
     "tie": "#5b3a78"
    },
    "default_expr": "neutral",
-   "status": "proposed",
-   "approved": "007 V2 description ('Valider et faire un jet', 2026-12-24); sheet waiting for Franco",
+   "status": "franco_ok",
+   "approved": "007 V2 ('Valider et faire un jet', 2026-12-24), sheet « Dessins et scènes OK » 2026-12-24",
    "voice": null
   },
   {
@@ -664,8 +664,8 @@
     "tie": "#a3123f"
    },
    "default_expr": "neutral",
-   "status": "proposed",
-   "approved": "007 V2 description ('Valider et faire un jet', 2026-12-24); sheet waiting for Franco",
+   "status": "franco_ok",
+   "approved": "007 V2 ('Valider et faire un jet', 2026-12-24), sheet « Dessins et scènes OK » 2026-12-24",
    "voice": null
   }
  ],

@@ -1,4 +1,4 @@
-# 007-asml — handover (block B, V2 approved, waiting for his scenes and P, 2026-12-24)
+# 007-asml — handover (block B, V2 and scenes approved, waiting for P, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -15,16 +15,15 @@ Limits: French with Franco, short and simple; files in English; branch `claude/z
 - **V1 approved 2026-12-24** (« Valider avec angle 1 »). Angle 1: China tries to copy the machine piece by piece; at each piece a wall, and we tell how ASML got over it. Score and minutes not given.
 
 - **V2 approved 2026-12-24** (« Valider et faire un jet »): `02_story/synopsis_fr.md` (about 20 min; central image: a toy brick set without a manual) and the characters. `facts.json` v3 (F072-F083 added and independently checked).
-- **Scenes**: first draft `02_story/scenes_franco_fr.md`, his to correct.
-- **Characters drawn** (look `sticker3`): cn-engineer ("Bob"), hiroo-kinoshita, christophe-fouquet; companies asml, zeiss, intel, canon, nikon. Sheets: Drive `channel/characters/v12-asml/`. In `characters.json` they are `proposed` until he approves the sheets, then set `franco_ok`.
+- **Scenes**: `02_story/scenes_franco_fr.md`, approved 2026-12-24 (« Dessins et scènes OK »), unchanged.
+- **Characters drawn** (look `sticker3`): cn-engineer ("Bob"), hiroo-kinoshita, christophe-fouquet; companies asml, zeiss, intel, canon, nikon. Sheets: Drive `channel/characters/v12-asml/`. Approved, `franco_ok`.
 
 ## Next step (same session, "007-asml · B 1")
-1. Record his answer on the sheets and his corrections to the scenes.
-2. P: Cloudflare 4006 at 00:22 UTC on 24 Dec. Retry about hourly: `system/bin/wd-image gen 007-asml --kind thumb --prompt <path of A.txt> --out <file>` (`--prompt` takes a file path), or `wd-image import` his Gemini images. Check letters, `wd-image check`, 168 px test, show him, record P.
-3. When scenes and P are in: open "007-asml · C 1" (script, block C).
+1. P: Cloudflare 4006 at 00:22 UTC on 24 Dec. Retry about hourly: `system/bin/wd-image gen 007-asml --kind thumb --prompt <path of A.txt> --out <file>` (`--prompt` takes a file path), or `wd-image import` his Gemini images. Check letters, `wd-image check`, 168 px test, show him, record P.
+2. When P is in: open "007-asml · C 1" (script, block C).
 
 ## Open for Franco
-Character sheets; scenes; P.
+P.
 
 ## Watch
 - "Can't copy" is true today for EUV only. China reportedly started making older DUV machines in July 2026: say it early.
