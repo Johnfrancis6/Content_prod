@@ -572,5 +572,19 @@
   "evidence": "chat, 2026-12-24; hook_sha256=152bd5ae33324105b59f7d6d3fdd39ec055d33e3a2f1a9c7295d50b74fe95997",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0042",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A3",
+  "target": "05_production",
+  "severity": "minor",
+  "problem": "« on  s'auccupe de ASML  et open  AI.   Veille  a ce que leur animations correspondes au rythme , mecanisme de crayon capital , bien  expliquer , design  clair et intuitif .  L'animation doit s'inspirer  du syle de montage de crayon capital .  Rassure toi que les video  soient reprises et amelioree »",
+  "status": "closed",
+  "resolution": "Direction for the first animatic: 05_production/direction_plan.md; style inspired only, no copied scene, object or line; to be applied in session C 3.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 06:21 UTC (message read there)",
+  "reason": null,
+  "closed_by": "A2"
  }
 ]
