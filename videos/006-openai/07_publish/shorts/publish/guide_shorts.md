@@ -54,6 +54,6 @@ Aide YouTube lue le 24/12/2026 : la piste audio marche « pour une vidéo ou un 
 Si ta chaîne n'a pas l'option, il y a deux solutions, à toi de choisir : **anglais avec sous-titres français**, prêts dans `fr/` ; ou **Shorts français séparés**, qu'il faudra refaire avec « vous » (dis-le-moi).
 
 ## À savoir avant de publier
-- **Musique** : les Shorts contiennent tes deux musiques Pixabay de la vidéo Nvidia. Leur licence permet cet usage, mais leur titre et leur page ne sont pas notés. Si YouTube signale une musique, arrête-toi et envoie-moi le message.
-- Une vidéo publiée ne peut pas changer de fichier : si tu veux d'autres musiques, donne-les **avant**.
+- **Musique** : tu gardes tes deux musiques Pixabay de la vidéo Nvidia (décision du 24 décembre 2026). Leur licence permet cet usage, sans citer l'auteur.
+- **Si YouTube signale une musique** : c'est une réclamation automatique, pas un avertissement contre la chaîne. Elle peut toucher les revenus de la vidéo. Ne conteste pas tout de suite : envoie-moi le message. Pour répondre, il faudra la page Pixabay de la musique.
 - Après chaque mise en ligne, envoie-moi le lien.

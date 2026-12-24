@@ -40,12 +40,12 @@
 ## Waiting for Franco
 0. His OK on the six thumbnails (his Gemini images + `thumbnails/compose.py`, on Drive `00_PUBLISH/shorts/thumbnails/`).
 1. His ear on the French tracks.
-2. Publish with today's two Pixabay tracks (LIC-PIX-0002 / 0003 `to_check`: title and page missing), or with the new music he announced.
+2. Music decided 2026-12-24, Franco: « Garder les musiques » → the two Pixabay tracks stay (LIC-PIX-0002 / 0003). Terms and FAQ re-read 2026-12-24: commercial video use allowed, no credit; some tracks are in Content ID (a claim is not a strike; dispute needs the track page URL). Still missing: title and page of both tracks.
 3. The links once online.
 
 ## Next step
 1. His remarks, English and French.
-3. When the new music comes: change MUSIC / TENSE in `make_short.py`, rerun `plan` and the mix only, English and French (no picture render).
+3. Only if he changes his mind on the music: change MUSIC / TENSE in `make_short.py`, rerun `plan` and the mix only, English and French (no picture render).
 4. S2: recheck price, market value and OpenAI's round on publication day (SF01, SF03, F038).
 5. Sets: stand-ins today; generated ones later (D-113).
 
