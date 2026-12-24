@@ -5,8 +5,7 @@
 
 EFFECTS_STEM = the exact effects track of animatic v3 (Drive 05_production/animatic/007_effects_v3_stem.flac): the final picture has the
 same cuts and effects, so it fits as it is. One gain for the whole mix (the balance Franco judges does not change), then a 4x-oversampled limiter.
-Writes measured.json next to this file."""
-import json
+Writes final_mix.tsv next to this file."""
 import re
 import subprocess
 import sys
@@ -32,6 +31,7 @@ for _ in range(3):  # the limiter takes a little loudness: correct the gain
     if abs(got[0] + 14) <= .1:
         break
     gain += -14 - got[0]
-rep = {"target": {"lufs": -14, "true_peak_max_dbtp": -1}, "before": dict(zip(("lufs", "true_peak", "lra"), raw)), "gain_db": round(gain, 2), "mix": dict(zip(("lufs", "true_peak", "lra"), got)), "music": None, "effects": 82}
-(Path(__file__).parent / "measured.json").write_text(json.dumps(rep, indent=1) + "\n")
-print(rep)
+rows = [("what", "lufs", "true_peak_dbtp", "lra", "note"), ("voice + effects, before", *raw, "no music (N0047), 82 effects"),
+        ("final mix", *got, f"gain +{gain:.2f} dB, limiter; target -14 LUFS, true peak <= -1 dBTP")]
+(Path(__file__).parent / "final_mix.tsv").write_text("\n".join("\t".join(map(str, r)) for r in rows) + "\n")
+print(rows)
