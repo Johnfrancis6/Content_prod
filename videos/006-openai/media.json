@@ -1797,5 +1797,61 @@
   "drive_id": "1vnQsjVAMaOr5l9KbgZrE1qF5ddRzT6aS",
   "added": "2026-12-24",
   "by": "agent (Freesound CC0, licences.json)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S2_v2.mp4",
+  "sha256": "7317fb899888e50f01bc85608fa619d598575f39640676afa6c62684095d65a4",
+  "drive_id": "1oat0G-Gig1FQMqEXesMCTXs-PZKgYb8H",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, voice and sound; waiting for Franco)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S3_v1.mp4",
+  "sha256": "f9ffbfec428f12777b9bb8b2949fb36572f06280cd0fe220880898b59b99911a",
+  "drive_id": "1Q-04WVN6He-Z7ItyZZvnyYpSZ0Tneibw",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, voice and sound; waiting for Franco)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S4_v1.mp4",
+  "sha256": "92705dbfd94942eca35f455f5c8896805dba099a712a78827db9a3a55ffac1e2",
+  "drive_id": "1j-fAnnkQpcocUqldOetYpiSoBTqCr1zE",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, voice and sound; waiting for Franco)"
+ },
+ {
+  "path": "07_publish/shorts/draft/006-openai_S5_v1.mp4",
+  "sha256": "801bbd01e13a53bfe4e55c6ee190e39dbdee5d1ec8de3aca66d681d30f50124f",
+  "drive_id": "1UHKeOuUTlrXo85mQLFPY6qz-hKp8xMPE",
+  "added": "2026-12-24",
+  "by": "agent (Remotion + mix_v3, voice and sound; waiting for Franco)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S2_v2.wav",
+  "sha256": "e34f399a8ed1309740182a80424af358aaded2b131107a45c7f27506a2e60fd9",
+  "drive_id": "1EabJyfv4WNCCFB00HCxAts3S5id_o4gL",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S3.wav",
+  "sha256": "6782ed424e1cc1683f8e5db0158b5c81976a49b23c1f72823ad3e3fe0ce57fbe",
+  "drive_id": "1DlR_AtFGtk-7qHj0GotES-Vk0vEZbSAp",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S4.wav",
+  "sha256": "566fba8544e5b59889b16aad1a4b29546ab025b5d305ab3470ec1f28f9f52c07",
+  "drive_id": "1d3q0_uBnkfVetzZX16aJVPuzbLtTkahB",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
+ },
+ {
+  "path": "07_publish/shorts/voice/SHORT_006_S5.wav",
+  "sha256": "9f967eae6e7941415849764a231234f15bc1e5fed002e14d084e43789cd7fc4e",
+  "drive_id": "1nQ7t_sJeQLYszcjpyapEtbOVCVRW-PJY",
+  "added": "2026-12-24",
+  "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
  }
 ]

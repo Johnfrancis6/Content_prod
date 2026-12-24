@@ -10,7 +10,7 @@ import {resolvePose} from '../characters/library';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {CX, Co, HOME, Place, VCam, VW, frontR, near, vpush, vshake, withR} from './kit';
-import {Bar, BigPhone, Bubble, Burst, F, Room, Sign, TV, Window, label, st} from './sets';
+import {Bar, BigPhone, Bubble, Burst, F, Room, Sign, TV, label, st} from './sets';
 import {Fig, Shot, ShortEdit, cues} from './edit';
 import timing from './Short006S4.timing.json';
 
@@ -57,7 +57,7 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
       <BigPhone x={640} y={810} s={1}><Bubble x={40} y={-190} w={200} h={80} strokes={1} fill="#cdeee0" /><Bubble x={-22} y={-60} w={236} h={140} strokes={3} />
         <g transform={`translate(0 ${lerp(-900, 150, d * d)}) rotate(${4 * Math.exp(-Math.max(0, t - p - 0.35) * 5) * Math.sin(t * 22)})`}><rect x={-142} y={-72} width={284} height={144} rx={14} fill="#ffd23f" {...st} /><text y={-24} textAnchor="middle" fill={INK} style={label(28)}>SPONSORED</text><text y={44} textAnchor="middle" fill={INK} style={label(70)}>AD</text></g></BigPhone>
       <Co id="openai" x={c.x} y={F} scale={c.s} turn={0.6} bodyDy={breath(t)} pose={mixPose('idle', {...resolvePose('idle'), R: frontR(c, 455, 900, 'point')}, seg(t, p - 0.4, p))} />
-      {k > 0 && [['FREE', 520], ['$8 PLAN', 625]].map(([s, y], i) => <g key={s} transform={`translate(215 ${y}) scale(${seg(t, tag + i * 0.25, tag + 0.25 + i * 0.25)})`}><rect x={-140} y={-44} width={280} height={86} rx={43} fill="#fff" {...st} /><text y={18} textAnchor="middle" fill={INK} style={label(50)}>{s}</text></g>)}
+      {k > 0 && [['FREE', 495], ['$8 PLAN', 592]].map(([s, y], i) => <g key={s} transform={`translate(215 ${y}) scale(${0.86 * seg(t, tag + i * 0.25, tag + 0.25 + i * 0.25)})`}><rect x={-140} y={-44} width={280} height={86} rx={43} fill="#fff" {...st} /><text y={18} textAnchor="middle" fill={INK} style={label(50)}>{s}</text></g>)}
     </Room>
   );
 };
@@ -82,7 +82,6 @@ const SceneE: React.FC<{t: number}> = ({t}) => {
   const q = at('L6'), speak = t > q && t < end('L6');
   return (
     <Room wall="#3f5f80" floor="#7f8ea3">
-      <Window x={-60} y={430} sky="#cfeaf5" />
       <Character def={ALT} x={AP.x} y={AP.y} scale={AP.s} turn={-0.3} expr={speak ? 'skeptic' : 'neutral'} blink={blink(t, 6)} talk={speak ? talk(t, [[q, end('L6')]]) : 0} bodyDy={breath(t)} tilt={speak ? 2 * Math.sin(t * 3.1) : 0} badge badgeGleam={(t - at('L5') + 0.05) / 0.5} pose={mixPose('idle', 'explain', seg(t, q + 0.2, q + 0.6) * (0.85 + 0.15 * Math.sin(t * 4)))} />
       {t > q && <g transform={`translate(262 690) scale(${seg(t, q, q + 0.25)})`}><path d="M130 60 L262 40 L150 120Z" fill="#fff" {...st} /><rect x={-206} y={-190} width={400} height={380} rx={34} fill="#fff" {...st} /><path d="M150 70 L176 62 L160 108Z" fill="#fff" />{['“We would', 'obviously', 'never run ads', 'in the way', 'Anthropic', 'depicts them”'].map((s, i) => <text key={s} x={-6} y={-122 + i * 56} textAnchor="middle" fill={INK} style={label(46)}>{s}</text>)}</g>}
     </Room>

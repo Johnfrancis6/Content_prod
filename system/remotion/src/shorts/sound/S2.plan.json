@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scene": "006-openai Short S2",
- "duration": 45.71,
+ "duration": 46.81,
  "voice": "S2/voice.wav",
  "mix": {
   "attack_s": 0.15,
@@ -35,6 +35,10 @@
    "file": "G9.wav",
    "licence": "LIC-FS-0014"
   },
+  "DING": {
+   "file": "G11.wav",
+   "licence": "LIC-FS-0016"
+  },
   "MUSIC": {
    "file": "MB.mp3",
    "licence": "LIC-PIX-0003"
@@ -58,10 +62,6 @@
   "BELL": {
    "file": "BELL.mp3",
    "licence": "LIC-FS-0025"
-  },
-  "TILL": {
-   "file": "TILL.mp3",
-   "licence": "LIC-FS-0026"
   },
   "COIN": {
    "file": "COIN.mp3",
@@ -276,7 +276,7 @@
    "layer": "music",
    "sound": "MUSIC",
    "at": 37.406,
-   "end": 45.71,
+   "end": 46.81,
    "rel": -16,
    "loop": true,
    "src_at": 50,
@@ -294,31 +294,11 @@
    "fade_out": 0.5
   },
   {
-   "id": "TILL.26",
+   "id": "DING.26",
    "layer": "sfx",
-   "sound": "TILL",
-   "at": 42.044,
-   "rel": -17,
-   "src_len": 0.9,
-   "fade_out": 0.3
-  },
-  {
-   "id": "TILL.27",
-   "layer": "sfx",
-   "sound": "TILL",
-   "at": 42.204,
-   "rel": -17,
-   "src_len": 0.9,
-   "fade_out": 0.3
-  },
-  {
-   "id": "TILL.28",
-   "layer": "sfx",
-   "sound": "TILL",
-   "at": 42.364,
-   "rel": -17,
-   "src_len": 0.9,
-   "fade_out": 0.3
+   "sound": "DING",
+   "at": 42.194,
+   "rel": -17
   }
  ]
 }

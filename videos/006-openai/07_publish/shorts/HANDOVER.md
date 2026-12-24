@@ -14,15 +14,19 @@
 
 - 2026-12-24, Franco in the channel session: « utiliser les voix disponibles » → no recording; narrator clips cloned (`system/remotion/src/shorts/sound/README.md`). S1 (49.6 s) and S2 (45.7 s) have voice, music and sounds: Drive `draft/006-openai_S1_v1.mp4`, `draft/006-openai_S2_v1.mp4`. Words checked by Whisper (acting not judged), −14.1 LUFS.
 
+- 2026-12-24, Franco: « Oui, fais la suite » (S1, S2 voice and sound OK), then « les musics seront changee plustard. Fait uns des shorts en style explainer : un personage qui explique la facon dont open ai perd de l'argent d'une maniere simple et assz detaille. » → S3 is now that explainer (presenter: The Blasé, one dollar against its costs, F066). The old S3 "three cash registers" (script only) is kept at the end of `scripts_fr.md`.
+- S3 (63.2 s), S4 (50.1 s), S5 (46.6 s) made with voice, music, sounds: Drive `draft/006-openai_S3_v1.mp4`, `S4_v1`, `S5_v1`. S2 re-made because its last line announces the explainer: `draft/006-openai_S2_v2.mp4` replaces `S2_v1`. Words checked by Whisper, −14 LUFS, frames inspected. Shared edit in `edit.tsx`.
+
 ## Waiting for Franco
-1. His view of S1 and S2 with sound (voice, sounds, animation).
+1. His view of S3 (explainer), S4, S5.
+2. The new music (he changes it later); today's two tracks are placeholders, LIC-PIX-0002 / 0003 `to_check`.
 
 ## Next step
-1. His remarks on S1 and S2; S2: recheck price, market value and OpenAI's round on publication day (SF01, SF03, F038).
-2. S3, S4 (Altman with his badge, D-119; `badgeCam()` assumes a 1920 px wide frame, adapt it; his quote from `NARRATOR_calm` lowered 1.5 semitones), S5: animation + voice with the same tools (add the short to `make_short.py plan`).
-3. S6: replace the ending (wheel scene L13 out, L12 becomes question + subscribe).
-4. Sets: stand-ins today; generated ones later (D-113).
-5. Before publishing: music licences LIC-PIX-0002 / 0003 are still `to_check` (track title and page).
+1. His remarks on S3 to S5.
+2. S6: replace the ending (wheel scene L13 out, L12 becomes question + subscribe), then voice and sound (add S6 to `make_short.py plan`).
+3. When the new music comes: change MUSIC / TENSE in `make_short.py`, rerun `plan` and the mix only (no picture render).
+4. S2: recheck price, market value and OpenAI's round on publication day (SF01, SF03, F038).
+5. Sets: stand-ins today; generated ones later (D-113).
 
 ## Watch
 - Safe area 840 × 960 px from (48, 288), strictest third-party figure; check on a real phone.

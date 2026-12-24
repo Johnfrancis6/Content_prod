@@ -7,7 +7,7 @@ import {resolvePose} from '../characters/library';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {CX, Co, HOME, Place, frontL, frontR, near, vpush, vshake, withR} from './kit';
-import {Bar, Bubble, F, Room, Sign, Window, label, st} from './sets';
+import {Bar, Bubble, F, Note, Room, Sign, Window, label, st} from './sets';
 import {Fig, Shot, ShortEdit, cues} from './edit';
 import timing from './Short006S5.timing.json';
 
@@ -35,6 +35,9 @@ const SceneA: React.FC<{t: number}> = ({t}) => {
   );
 };
 
+/** Money that companies pay, dropping in turn to the two AI companies (no amount meant). */
+const Pay: React.FC<{t: number; t0: number; t1: number; y0: number; y1: number}> = ({t, t0, t1, y0, y1}) => <>{Array.from({length: Math.max(0, Math.floor((t1 - t0) / 0.32))}, (_, i) => { const u = (t - t0 - i * 0.32) / 0.8, x = i % 2 ? 650 : 286; return u > 0 && u < 1 ? <Note key={i} x={lerp(CX, x, Math.min(1, u * 1.3))} y={lerp(y0, y1, u * u)} r={i * 50 + 220 * u} s={1.1} /> : null; })}</>;
+
 // ---------- B: Menlo's board (L3), then who holds it (L4) ----------
 const PX = 5.8;
 const SceneB: React.FC<{t: number}> = ({t}) => {
@@ -44,6 +47,7 @@ const SceneB: React.FC<{t: number}> = ({t}) => {
       <Sign x={CX} y={488} w={560} text="MENLO VENTURES" size={50} />
       <Bar x={650} h={hA} color={AN} text="55%" /><Bar x={286} h={hO} color={OA} text="31%" />
       <Co id="anthropic" x={650} y={F - hA} scale={0.44} pose={mixPose('idle', 'cheer', seg(t, a + 0.6, a + 0.9))} bodyDy={breath(t)} /><Co id="openai" x={286} y={F - hO} scale={0.44} bodyDy={breath(t, 2)} turn={0.5} />
+      <Pay t={t} t0={at('L3') + 0.8} t1={a - 0.7} y0={730} y1={F - 190} />
       {t < a && <g opacity={1 - seg(t, a - 0.25, a)}><Bubble x={CX} y={690} w={560} h={150} fill="#fff8e6" text={['what US companies pay', 'to build with AI models']} size={42} /></g>}
     </Room>
   );
@@ -70,6 +74,7 @@ const SceneD: React.FC<{t: number}> = ({t}) => {
       <Bar x={650} h={fA} color={AN} text={show > 0.9 ? '56.5%' : undefined} /><Bar x={286} h={fO} color={OA} text={show > 0.9 ? '38.8%' : undefined} />
       <Co id="anthropic" x={650} y={F - fA} scale={0.46} tilt={9 * sad} bodyDy={breath(t)} pose={mixPose(mixPose('idle', open2, sad), 'cheer', show * 0.9)} fx={[{kind: 'sweat', t: t - d, until: 2.2}]} />
       <Co id="openai" x={286} y={F - fO} scale={0.46} turn={0.5} bodyDy={breath(t, 2)} pose={mixPose('idle', 'cheer', seg(t, o, o + 0.3) * (1 - show))} />
+      <Pay t={t} t0={at('L5') + 0.3} t1={d - 0.7} y0={560} y1={F - 330} />
       {t > d && t < s && <g transform={`translate(${CX} 690) scale(${seg(t, d, d + 0.25)})`}><path d="M0 92 L58 26 H24 V-60 H-24 V26 H-58Z" fill="#ff6b6b" {...st} /></g>}
     </Room>
   );

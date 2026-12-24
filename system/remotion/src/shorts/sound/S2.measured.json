@@ -59,13 +59,13 @@
   ],
   [
    41.76,
-   44.8
+   45.9
   ]
  ],
- "master_gain_db": 2.4,
+ "master_gain_db": 2.3,
  "wav": {
-  "lufs_integrated": -14.0,
-  "lra_lu": 1.6,
+  "lufs_integrated": -14.1,
+  "lra_lu": 1.7,
   "true_peak_dbtp": -1.5
  },
  "events": [
@@ -267,7 +267,7 @@
    "from_franco": false,
    "layer": "music",
    "at": 37.406,
-   "gain_db": -20.9
+   "gain_db": -21.2
   },
   {
    "id": "COIN.25",
@@ -278,33 +278,17 @@
    "gain_db": -15.0
   },
   {
-   "id": "TILL.26",
-   "sound": "TILL.mp3",
+   "id": "DING.26",
+   "sound": "G11.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 42.044,
-   "gain_db": -16.3
-  },
-  {
-   "id": "TILL.27",
-   "sound": "TILL.mp3",
-   "from_franco": false,
-   "layer": "sfx",
-   "at": 42.204,
-   "gain_db": -16.3
-  },
-  {
-   "id": "TILL.28",
-   "sound": "TILL.mp3",
-   "from_franco": false,
-   "layer": "sfx",
-   "at": 42.364,
-   "gain_db": -16.3
+   "at": 42.194,
+   "gain_db": -15.7
   }
  ],
  "mp4": {
-  "lufs_integrated": -14.0,
-  "lra_lu": 1.6,
+  "lufs_integrated": -14.1,
+  "lra_lu": 1.7,
   "true_peak_dbtp": -1.4
  }
 }

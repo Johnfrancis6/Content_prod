@@ -1,68 +1,124 @@
 {
  "short": "S4",
  "fps": 30,
- "duration": 51.6,
- "status": "estimated",
+ "duration": 50.08,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
  "lines": [
   {
    "id": "L1",
    "start": 0.15,
-   "end": 5.4,
-   "text": "Anthropic made a Super Bowl ad | mocking ChatGPT. | Sam Altman called it | clearly dishonest."
+   "end": 6.442,
+   "text": "Anthropic made a Super Bowl ad | mocking ChatGPT. | Sam Altman called it | clearly dishonest.",
+   "g": [
+    0.15,
+    2.09,
+    4.31,
+    5.29
+   ]
   },
   {
    "id": "L2",
-   "start": 5.72,
-   "end": 8.72,
-   "text": "What were they | fighting about? | Your free ChatGPT."
+   "start": 6.762,
+   "end": 9.671,
+   "text": "What were they | fighting about? | Your free ChatGPT.",
+   "g": [
+    6.762,
+    7.242,
+    8.242
+   ]
   },
   {
    "id": "L3",
-   "start": 9.04,
-   "end": 14.67,
-   "text": "January 2026. | OpenAI says it will test ads, | for free users | and its eight-dollar plan."
+   "start": 9.991,
+   "end": 15.839,
+   "text": "January 2026. | OpenAI says it will test ads, | for free users | and its eight-dollar plan.",
+   "g": [
+    9.991,
+    11.891,
+    13.471,
+    14.491
+   ]
   },
   {
    "id": "L4",
-   "start": 14.99,
-   "end": 23.61,
-   "text": "February. | In Anthropic's ad, | a chatbot gives advice, | then starts selling. | The line online: | ads are coming to AI, | but not to Claude."
+   "start": 16.159,
+   "end": 25.011,
+   "text": "February. | In Anthropic's ad, | a chatbot gives advice, | then starts selling. | The line online: | ads are coming to AI, | but not to Claude.",
+   "g": [
+    16.159,
+    17.459,
+    18.599,
+    20.159,
+    21.619,
+    22.939,
+    23.879
+   ]
   },
   {
    "id": "L5",
-   "start": 23.93,
-   "end": 24.3,
-   "text": "Altman:"
+   "start": 25.331,
+   "end": 25.772,
+   "text": "Altman:",
+   "g": [
+    25.331
+   ]
   },
   {
    "id": "L6",
-   "start": 24.62,
-   "end": 29.12,
-   "text": "We would obviously never | run ads in the way | Anthropic depicts them."
+   "start": 26.092,
+   "end": 29.423,
+   "text": "We would obviously never | run ads in the way | Anthropic depicts them.",
+   "g": [
+    26.092,
+    27.172,
+    28.232
+   ]
   },
   {
    "id": "L7",
-   "start": 29.45,
-   "end": 37.7,
-   "text": "OpenAI says its ads | are labeled and don't | change the answers. | And he says Anthropic serves | an expensive product | to rich people."
+   "start": 29.743,
+   "end": 36.64,
+   "text": "OpenAI says its ads | are labeled and don't | change the answers. | And he says Anthropic serves | an expensive product | to rich people.",
+   "g": [
+    29.743,
+    31.223,
+    32.343,
+    33.103,
+    34.783,
+    35.863
+   ]
   },
   {
    "id": "L8",
-   "start": 38.02,
-   "end": 44.02,
-   "text": "By August, ChatGPT ads | were running at | one billion dollars a year. | On Cyber Monday: three."
+   "start": 36.96,
+   "end": 43.157,
+   "text": "By August, ChatGPT ads | were running at | one billion dollars a year. | On Cyber Monday: three.",
+   "g": [
+    36.96,
+    38.86,
+    39.634,
+    41.88
+   ]
   },
   {
    "id": "L9",
-   "start": 44.34,
-   "end": 48.09,
-   "text": "Send this to a friend | who uses ChatGPT for free."
+   "start": 43.477,
+   "end": 46.673,
+   "text": "Send this to a friend | who uses ChatGPT for free.",
+   "g": [
+    43.477,
+    44.597
+   ]
   },
   {
    "id": "L10",
-   "start": 48.41,
-   "end": 50.66,
-   "text": "Next Short: | who is really winning?"
+   "start": 46.993,
+   "end": 49.177,
+   "text": "Next Short: | who is really winning?",
+   "g": [
+    46.993,
+    48.153
+   ]
   }
  ]
 }

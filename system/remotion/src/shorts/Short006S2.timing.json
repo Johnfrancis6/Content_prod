@@ -1,7 +1,7 @@
 {
  "short": "S2",
  "fps": 30,
- "duration": 45.71,
+ "duration": 46.81,
  "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
  "lines": [
   {
@@ -92,11 +92,12 @@
   {
    "id": "L8",
    "start": 41.744,
-   "end": 44.809,
+   "end": 45.907,
    "text": "Next Short: | how OpenAI loses money, | explained with one dollar.",
    "g": [
     41.744,
-    42.824
+    42.744,
+    44.324
    ]
   }
  ]

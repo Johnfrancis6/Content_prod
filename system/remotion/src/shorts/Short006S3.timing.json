@@ -1,80 +1,148 @@
 {
  "short": "S3",
  "fps": 30,
- "duration": 61.6,
- "status": "estimated",
+ "duration": 63.24,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
  "lines": [
   {
    "id": "L1",
    "start": 0.15,
-   "end": 5.4,
-   "text": "How does OpenAI | lose so much money? | Let me show you, | with one dollar."
+   "end": 4.775,
+   "text": "How does OpenAI | lose so much money? | Let me show you, | with one dollar.",
+   "g": [
+    0.15,
+    1.13,
+    2.81,
+    3.53
+   ]
   },
   {
    "id": "L2",
-   "start": 5.72,
-   "end": 9.1,
-   "text": "2025. One dollar comes in, | from subscriptions | and businesses."
+   "start": 5.095,
+   "end": 8.766,
+   "text": "2025. One dollar comes in, | from subscriptions | and businesses.",
+   "g": [
+    5.095,
+    7.135,
+    7.835
+   ]
   },
   {
    "id": "L3",
-   "start": 9.42,
-   "end": 14.67,
-   "text": "First cost: answering you. | Every question runs | on giant computers. | That takes fifty-seven cents."
+   "start": 9.086,
+   "end": 15.006,
+   "text": "First cost: answering you. | Every question runs | on giant computers. | That takes fifty-seven cents.",
+   "g": [
+    9.086,
+    11.206,
+    12.066,
+    13.686
+   ]
   },
   {
    "id": "L4",
-   "start": 14.99,
-   "end": 17.98,
-   "text": "And today, | nine users in ten | pay nothing."
+   "start": 15.326,
+   "end": 18.271,
+   "text": "And today, | nine users in ten | pay nothing.",
+   "g": [
+    15.326,
+    16.286,
+    17.466
+   ]
   },
   {
    "id": "L5",
-   "start": 18.3,
-   "end": 21.3,
-   "text": "Still, forty-three cents left. | So far, so good."
+   "start": 18.591,
+   "end": 21.908,
+   "text": "Still, forty-three cents left. | So far, so good.",
+   "g": [
+    18.591,
+    20.591
+   ]
   },
   {
    "id": "L6",
-   "start": 21.62,
-   "end": 30.25,
-   "text": "Then comes the big one: | research. | Building the next models | costs a dollar forty-seven. | The dollar is gone. | Now it's spending | investors' money."
+   "start": 22.228,
+   "end": 30.577,
+   "text": "Then comes the big one: | research. | Building the next models | costs a dollar forty-seven. | The dollar is gone. | Now it's spending | investors' money.",
+   "g": [
+    22.228,
+    24.348,
+    25.088,
+    26.028,
+    27.928,
+    29.268,
+    29.768
+   ]
   },
   {
    "id": "L7",
-   "start": 30.57,
-   "end": 33.2,
-   "text": "Add sales, marketing | and administration: | fifty-six cents."
+   "start": 30.897,
+   "end": 34.716,
+   "text": "Add sales, marketing | and administration: | fifty-six cents.",
+   "g": [
+    30.897,
+    32.477,
+    33.417
+   ]
   },
   {
    "id": "L8",
-   "start": 33.52,
-   "end": 38.77,
-   "text": "Total: two dollars sixty spent, | for every dollar earned. | That's according to | leaked accounts."
+   "start": 35.036,
+   "end": 40.689,
+   "text": "Total: two dollars sixty spent, | for every dollar earned. | That's according to | leaked accounts.",
+   "g": [
+    35.036,
+    36.876,
+    39.016,
+    39.896
+   ]
   },
   {
    "id": "L9",
-   "start": 39.09,
-   "end": 44.71,
-   "text": "And 2026? | OpenAI reportedly expects | to burn 45 billion dollars. | About 123 million a day."
+   "start": 41.009,
+   "end": 48.266,
+   "text": "And 2026? | OpenAI reportedly expects | to burn 45 billion dollars. | About 123 million a day.",
+   "g": [
+    41.009,
+    42.869,
+    44.149,
+    46.289
+   ]
   },
   {
    "id": "L10",
-   "start": 45.03,
-   "end": 52.16,
-   "text": "So why keep going? | It's a bet: | grow faster than the bill. | One forecast sees | sales tripling next year."
+   "start": 48.586,
+   "end": 55.538,
+   "text": "So why keep going? | It's a bet: | grow faster than the bill. | One forecast sees | sales tripling next year.",
+   "g": [
+    48.586,
+    50.026,
+    51.426,
+    53.166,
+    54.106
+   ]
   },
   {
    "id": "L11",
-   "start": 52.48,
-   "end": 56.6,
-   "text": "Would you take that bet? | Like for yes, | comment for no."
+   "start": 55.858,
+   "end": 58.881,
+   "text": "Would you take that bet? | Like for yes, | comment for no.",
+   "g": [
+    55.858,
+    57.098,
+    58.178
+   ]
   },
   {
    "id": "L12",
-   "start": 56.92,
-   "end": 60.67,
-   "text": "Next Short: the ad that made | Sam Altman hit back."
+   "start": 59.201,
+   "end": 62.341,
+   "text": "Next Short: the ad that made | Sam Altman hit back.",
+   "g": [
+    59.201,
+    60.961
+   ]
   }
  ]
 }
