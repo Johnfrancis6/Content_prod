@@ -1,0 +1,20 @@
+{
+ "criterion": "E3",
+ "video": "006-openai",
+ "shots": 277,
+ "duration_s": 855.73,
+ "fails": [],
+ "warnings": [
+  "fixed in final v2: 'what people think you'll be worth' (B04.03) ran off the right edge at 3:31-3:34; CASH and VALUE made smaller, 230 frames rendered again and spliced (frames before and after compared: identical)",
+  "kept: 3 texts 14-19 px over the edge margin (shots 023, 196, 257), readable",
+  "kept: small source labels are hard to read on a phone"
+ ],
+ "render": {
+  "file": "final/006-openai_final_v2_1080p.mp4",
+  "texts": 333,
+  "frames_checked": 236,
+  "tool": "system/v3/frames_e3.py (run on v1; the corrected passage checked again on v2)",
+  "fact_review": "by the same session that rendered, not independent: figures and source labels compared with facts.json on the v4 texts; new v5 texts read in the sheets"
+ },
+ "verdict": "pass"
+}

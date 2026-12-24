@@ -29,7 +29,7 @@ def main():
                 t = e["at"] + max(shown, e.get("dur", 0) if e.get("anim") in ("write", "draw") else 0) + 0.3
                 if "until" in e:
                     t = min(t, (e["at"] + e["until"]) / 2 if e["until"] - e["at"] < 1.0 else e["until"] - 0.1)
-                items.append((round(min(t, data["duration"] - 0.1), 2), b["id"], e["t"], (e.get("text", "") + " | " + e.get("sub", "")).strip(" |")))
+                items.append((round(min(t, data["duration"] - 0.1), 2), b["id"], e["t"], ((e.get("text") or "") + " | " + (e.get("sub") or "")).strip(" |")))
     for e in data.get("overlays", []):
         if e.get("text"):
             items.append((round(e["at"] + 0.6, 2), "ov", e["t"], e["text"]))

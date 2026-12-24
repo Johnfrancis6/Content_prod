@@ -1,0 +1,86 @@
+{
+ "video": "006-openai",
+ "by": "block D session 1, 2026-12-24",
+ "note": "Lines that cite a contested fact or one party's own account without an attribution word in the line itself; each is attributed by its context.",
+ "lines": {
+  "And when somebody has to find billions, a new question": "F070: the line before says 'OpenAI says'",
+  "Then, in February 2018, Musk leaves the board": "F007: attributed in the line ('The official reason', 'Later reports say')",
+  "Monday. A letter goes round the office": "F016: the letter is a public document; its content is reported, not judged",
+  "More than seven hundred people sign it": "F016: agreed wording for the varying press counts",
+  "Fifty-seven cents went on the meals": "F066: the leaked 2025 accounts named two lines before ('According to leaked accounts'); label on screen '2025, leaked accounts'",
+  "About the same again went on selling": "F066: the leaked 2025 accounts named two lines before ('According to leaked accounts'); label on screen '2025, leaked accounts'",
+  "And the biggest slice? A dollar forty-seven": "F066: the leaked 2025 accounts named two lines before ('According to leaked accounts'); label on screen '2025, leaked accounts'",
+  "In October 2025, he owned about twenty-seven percent": "F026: attributed in the line ('the leaked accounts say')",
+  "In December 2026, Bank of America asks big investors": "F063: the survey is named in the line and on screen",
+  "And what did they do about it? They bought more stocks": "F063: same survey, line before"
+ },
+ "assets": [
+  "LIC-FONT-0001",
+  "LIC-FONT-0002",
+  "LIC-FONT-0003",
+  "LIC-FONT-0004",
+  "LIC-QWEN-0001",
+  "LIC-LOGO-0001",
+  "LIC-GEM-0006",
+  "LIC-FS-0003",
+  "LIC-FS-0022",
+  "LIC-FS-0023",
+  "LIC-FS-0024",
+  "LIC-FS-0026",
+  "LIC-FS-0027",
+  "LIC-FS-0028",
+  "LIC-FS-0029",
+  "LIC-FS-0030",
+  "LIC-FS-0032",
+  "LIC-FS-0033",
+  "LIC-FS-0035",
+  "LIC-FS-0036",
+  "LIC-FS-0037",
+  "LIC-FS-0038",
+  "LIC-FS-0039",
+  "LIC-FS-0040",
+  "LIC-FS-0041",
+  "LIC-FS-0042",
+  "LIC-FS-0043",
+  "LIC-FS-0044",
+  "LIC-FS-0045",
+  "LIC-FS-0046",
+  "LIC-FS-0047",
+  "LIC-FS-0048",
+  "LIC-FS-0049",
+  "LIC-FS-0050",
+  "LIC-FS-0051",
+  "LIC-FS-0052",
+  "LIC-FS-0053",
+  "LIC-FS-0054",
+  "LIC-FS-0055",
+  "LIC-FS-0056",
+  "LIC-FS-0057",
+  "LIC-FS-0058",
+  "LIC-FS-0059",
+  "LIC-FS-0060",
+  "LIC-FS-0061",
+  "LIC-FS-0062",
+  "LIC-FS-0063",
+  "LIC-FS-0064",
+  "LIC-FS-0065",
+  "LIC-FS-0066"
+ ],
+ "music": [],
+ "voices": [],
+ "voices_note": [
+  "voices: reference clips brought by Franco, cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision (003 N0061); no voice imitates a real person"
+ ],
+ "real_people": {
+  "video": [
+   "video: Sam Altman, Elon Musk, Ilya Sutskever and Sarah Friar drawn in the channel's sticker style with a name badge; the only invented meeting is labelled 'acted scene: this meeting is invented' on screen; picture passed E3 and E7 (05_production/checks/)"
+  ],
+  "thumbnail": [
+   "thumbnails D, E, F (Gemini app, LIC-GEM-0006): Altman as an illustrated caricature, not photorealistic, not humiliating (D-106); read on the images 2026-12-24"
+  ]
+ },
+ "logos": [
+  "video: company marks as character heads, to name the companies (LIC-LOGO-0001, D-106)",
+  "thumbnails: F has no logo; D and E show OpenAI, Google, Nvidia, Microsoft and Meta marks to name them"
+ ]
+}

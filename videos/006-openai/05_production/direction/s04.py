@@ -34,7 +34,7 @@ BLOCKS = [
   "el": [N("gum", 24, -358, "@1~blows-0.15", on="a", front=True, val=[["@1~blows-0.15", 0], ["@1~bubble+0.3", 95], ["@1~from", 88]], w=60),
          # the two images of the film, side by side: the box (cash you have) and the bubble (what they think you'll be worth)
          E("dbox", 480, 960, "@1~from-0.1", st="sp", size=1.5, val=[["@2", 0], ["@2+0.8", .8]], front=True), E("notes", 200, 200, "@2", st="sp", to=[270, 400], n=8, dur=1.2, size=1.5, anim="none", front=True), E("fig", 480, 160, "@2+0.5", st="sp", text="CASH", sub="the money you have", size=130, color="#fff8e6", until="@3-0.1"),
-         E("fig", 1440, 160, "@2+2.3", st="sp", text="VALUE", sub="what people think you'll be worth", size=130, color="#fff8e6", until="@3-0.1"), *[E("coin", 300 + i * 180, 300, f"@3+{i * .22:.2f}", st="sp", text=str(i + 1), w=130, front=True) for i in range(3)],
+         E("fig", 1425, 160, "@2+2.3", st="sp", text="VALUE", sub="what people think you'll be worth", size=108, color="#fff8e6", until="@3-0.1"), *[E("coin", 300 + i * 180, 300, f"@3+{i * .22:.2f}", st="sp", text=str(i + 1), w=130, front=True) for i in range(3)],
          N("gum", 24, -358, on="v", front=True, w=60, val=[["@1~bubble#2-0.1", 0], ["@1~bubble#2+0.35", 80], ["@2+2.0", 75], ["@2+3.6", 130], ["@3+0.9", 135], ["@3+2.0", 205]]),
          N("table", 640, 1000, st="s", w=300, h=170), N("dbox", 640, 808, st="s", size=.8, val=[["B", .5], ["@3", .5]]),
          N("gum", 24, -358, on="b", front=True, w=60, val=[["@3+1.7", 110], ["@4", 175]], until="@4-0.05"), E("pop", 1150, 560, "@4-0.03", st="s", anim="none", front=True), E("sign", 1365, 330, "@4~three-0.08", st="s", text="3 years later…", w=400, h=100, size=52, until="@4~changes-0.1"),

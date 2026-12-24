@@ -1,0 +1,2402 @@
+{
+ "voice_speech_lufs": -15.9,
+ "voice_spans": [
+  [
+   0.04,
+   1.08
+  ],
+  [
+   1.38,
+   2.06
+  ],
+  [
+   2.32,
+   3.4
+  ],
+  [
+   3.96,
+   4.86
+  ],
+  [
+   5.12,
+   6.8
+  ],
+  [
+   7.46,
+   9.44
+  ],
+  [
+   9.74,
+   12.14
+  ],
+  [
+   12.48,
+   13.28
+  ],
+  [
+   15.04,
+   16.84
+  ],
+  [
+   17.14,
+   21.48
+  ],
+  [
+   21.92,
+   24.1
+  ],
+  [
+   25.0,
+   26.52
+  ],
+  [
+   26.78,
+   29.66
+  ],
+  [
+   30.2,
+   31.24
+  ],
+  [
+   31.62,
+   34.64
+  ],
+  [
+   35.18,
+   36.66
+  ],
+  [
+   37.04,
+   38.48
+  ],
+  [
+   40.5,
+   43.14
+  ],
+  [
+   43.52,
+   45.62
+  ],
+  [
+   46.0,
+   48.0
+  ],
+  [
+   48.56,
+   51.54
+  ],
+  [
+   51.98,
+   53.28
+  ],
+  [
+   55.4,
+   57.44
+  ],
+  [
+   57.72,
+   60.56
+  ],
+  [
+   61.02,
+   62.96
+  ],
+  [
+   63.5,
+   64.76
+  ],
+  [
+   65.38,
+   67.48
+  ],
+  [
+   69.3,
+   70.06
+  ],
+  [
+   70.56,
+   74.74
+  ],
+  [
+   75.28,
+   76.26
+  ],
+  [
+   77.0,
+   80.52
+  ],
+  [
+   81.22,
+   83.42
+  ],
+  [
+   83.92,
+   85.52
+  ],
+  [
+   87.64,
+   89.16
+  ],
+  [
+   89.54,
+   94.06
+  ],
+  [
+   94.52,
+   97.92
+  ],
+  [
+   98.3,
+   99.98
+  ],
+  [
+   100.74,
+   105.1
+  ],
+  [
+   105.7,
+   106.88
+  ],
+  [
+   108.26,
+   110.3
+  ],
+  [
+   110.64,
+   112.08
+  ],
+  [
+   112.42,
+   114.9
+  ],
+  [
+   115.62,
+   117.24
+  ],
+  [
+   117.78,
+   120.4
+  ],
+  [
+   120.68,
+   121.84
+  ],
+  [
+   122.36,
+   123.04
+  ],
+  [
+   123.68,
+   124.7
+  ],
+  [
+   125.44,
+   126.42
+  ],
+  [
+   126.82,
+   129.5
+  ],
+  [
+   129.9,
+   132.58
+  ],
+  [
+   134.28,
+   135.98
+  ],
+  [
+   136.24,
+   137.4
+  ],
+  [
+   137.7,
+   140.54
+  ],
+  [
+   140.94,
+   142.5
+  ],
+  [
+   143.02,
+   143.64
+  ],
+  [
+   143.94,
+   144.9
+  ],
+  [
+   145.28,
+   147.66
+  ],
+  [
+   147.98,
+   148.78
+  ],
+  [
+   149.08,
+   150.44
+  ],
+  [
+   151.0,
+   153.44
+  ],
+  [
+   153.84,
+   156.2
+  ],
+  [
+   157.9,
+   159.36
+  ],
+  [
+   159.7,
+   161.26
+  ],
+  [
+   161.54,
+   162.24
+  ],
+  [
+   162.52,
+   164.46
+  ],
+  [
+   165.34,
+   166.52
+  ],
+  [
+   166.98,
+   169.68
+  ],
+  [
+   169.98,
+   172.48
+  ],
+  [
+   172.78,
+   174.7
+  ],
+  [
+   175.2,
+   176.26
+  ],
+  [
+   176.66,
+   177.6
+  ],
+  [
+   177.86,
+   179.3
+  ],
+  [
+   179.74,
+   180.12
+  ],
+  [
+   180.5,
+   182.58
+  ],
+  [
+   184.14,
+   188.18
+  ],
+  [
+   188.68,
+   190.36
+  ],
+  [
+   190.66,
+   192.48
+  ],
+  [
+   193.04,
+   196.1
+  ],
+  [
+   196.46,
+   198.44
+  ],
+  [
+   198.88,
+   199.56
+  ],
+  [
+   199.84,
+   200.8
+  ],
+  [
+   201.86,
+   204.98
+  ],
+  [
+   205.42,
+   208.72
+  ],
+  [
+   209.18,
+   210.78
+  ],
+  [
+   211.22,
+   213.76
+  ],
+  [
+   214.32,
+   215.24
+  ],
+  [
+   215.54,
+   216.48
+  ],
+  [
+   217.14,
+   217.72
+  ],
+  [
+   218.0,
+   219.2
+  ],
+  [
+   219.5,
+   221.36
+  ],
+  [
+   221.86,
+   222.82
+  ],
+  [
+   223.1,
+   224.92
+  ],
+  [
+   226.62,
+   227.78
+  ],
+  [
+   228.08,
+   230.0
+  ],
+  [
+   230.34,
+   231.7
+  ],
+  [
+   231.98,
+   233.46
+  ],
+  [
+   234.12,
+   236.98
+  ],
+  [
+   237.42,
+   239.9
+  ],
+  [
+   240.46,
+   241.72
+  ],
+  [
+   242.1,
+   242.98
+  ],
+  [
+   243.28,
+   244.26
+  ],
+  [
+   246.36,
+   247.7
+  ],
+  [
+   248.0,
+   250.2
+  ],
+  [
+   250.46,
+   251.78
+  ],
+  [
+   252.12,
+   254.44
+  ],
+  [
+   254.94,
+   255.96
+  ],
+  [
+   256.32,
+   257.28
+  ],
+  [
+   258.04,
+   258.72
+  ],
+  [
+   259.1,
+   259.86
+  ],
+  [
+   260.16,
+   263.52
+  ],
+  [
+   264.14,
+   268.22
+  ],
+  [
+   268.7,
+   270.62
+  ],
+  [
+   272.74,
+   275.42
+  ],
+  [
+   275.72,
+   277.86
+  ],
+  [
+   278.38,
+   279.34
+  ],
+  [
+   279.62,
+   280.42
+  ],
+  [
+   280.86,
+   282.76
+  ],
+  [
+   283.1,
+   284.5
+  ],
+  [
+   285.16,
+   288.3
+  ],
+  [
+   289.64,
+   292.42
+  ],
+  [
+   292.76,
+   295.74
+  ],
+  [
+   296.02,
+   297.14
+  ],
+  [
+   297.72,
+   300.04
+  ],
+  [
+   300.32,
+   301.58
+  ],
+  [
+   302.22,
+   302.84
+  ],
+  [
+   303.12,
+   306.44
+  ],
+  [
+   307.36,
+   308.88
+  ],
+  [
+   309.34,
+   311.26
+  ],
+  [
+   311.58,
+   313.18
+  ],
+  [
+   313.62,
+   314.64
+  ],
+  [
+   315.02,
+   316.2
+  ],
+  [
+   317.56,
+   319.32
+  ],
+  [
+   319.66,
+   321.74
+  ],
+  [
+   322.04,
+   325.04
+  ],
+  [
+   325.6,
+   327.22
+  ],
+  [
+   327.52,
+   329.04
+  ],
+  [
+   330.5,
+   331.0
+  ],
+  [
+   331.3,
+   332.8
+  ],
+  [
+   333.14,
+   335.3
+  ],
+  [
+   335.88,
+   337.7
+  ],
+  [
+   338.04,
+   339.58
+  ],
+  [
+   340.24,
+   342.26
+  ],
+  [
+   342.6,
+   343.54
+  ],
+  [
+   343.84,
+   345.64
+  ],
+  [
+   346.1,
+   346.62
+  ],
+  [
+   346.96,
+   349.98
+  ],
+  [
+   350.7,
+   353.96
+  ],
+  [
+   356.16,
+   356.72
+  ],
+  [
+   357.02,
+   360.1
+  ],
+  [
+   360.66,
+   362.64
+  ],
+  [
+   363.04,
+   364.16
+  ],
+  [
+   364.52,
+   366.44
+  ],
+  [
+   367.08,
+   368.66
+  ],
+  [
+   368.96,
+   370.78
+  ],
+  [
+   371.5,
+   375.9
+  ],
+  [
+   376.44,
+   377.82
+  ],
+  [
+   379.14,
+   379.84
+  ],
+  [
+   380.24,
+   381.3
+  ],
+  [
+   381.66,
+   383.16
+  ],
+  [
+   383.6,
+   386.36
+  ],
+  [
+   386.76,
+   389.98
+  ],
+  [
+   390.64,
+   392.08
+  ],
+  [
+   392.52,
+   396.28
+  ],
+  [
+   398.78,
+   399.16
+  ],
+  [
+   399.44,
+   400.6
+  ],
+  [
+   400.88,
+   402.86
+  ],
+  [
+   403.16,
+   405.02
+  ],
+  [
+   405.64,
+   407.1
+  ],
+  [
+   407.4,
+   408.04
+  ],
+  [
+   408.5,
+   410.0
+  ],
+  [
+   410.3,
+   411.36
+  ],
+  [
+   411.72,
+   413.46
+  ],
+  [
+   413.84,
+   415.16
+  ],
+  [
+   415.68,
+   419.58
+  ],
+  [
+   420.72,
+   422.42
+  ],
+  [
+   422.86,
+   426.36
+  ],
+  [
+   426.86,
+   427.98
+  ],
+  [
+   428.44,
+   430.64
+  ],
+  [
+   431.18,
+   432.04
+  ],
+  [
+   432.4,
+   435.68
+  ],
+  [
+   435.96,
+   438.04
+  ],
+  [
+   438.66,
+   440.76
+  ],
+  [
+   441.04,
+   441.7
+  ],
+  [
+   442.14,
+   443.32
+  ],
+  [
+   444.08,
+   446.36
+  ],
+  [
+   448.04,
+   449.06
+  ],
+  [
+   449.56,
+   450.78
+  ],
+  [
+   451.12,
+   452.6
+  ],
+  [
+   452.86,
+   455.68
+  ],
+  [
+   456.06,
+   458.22
+  ],
+  [
+   458.98,
+   461.42
+  ],
+  [
+   461.72,
+   463.62
+  ],
+  [
+   464.18,
+   467.22
+  ],
+  [
+   468.26,
+   469.42
+  ],
+  [
+   469.92,
+   472.22
+  ],
+  [
+   472.56,
+   473.34
+  ],
+  [
+   473.84,
+   478.16
+  ],
+  [
+   478.78,
+   480.76
+  ],
+  [
+   481.16,
+   482.42
+  ],
+  [
+   482.68,
+   484.16
+  ],
+  [
+   484.8,
+   485.9
+  ],
+  [
+   486.24,
+   487.08
+  ],
+  [
+   487.36,
+   488.68
+  ],
+  [
+   489.76,
+   491.1
+  ],
+  [
+   491.4,
+   493.38
+  ],
+  [
+   493.74,
+   494.24
+  ],
+  [
+   494.58,
+   497.36
+  ],
+  [
+   497.96,
+   499.14
+  ],
+  [
+   499.46,
+   500.56
+  ],
+  [
+   500.92,
+   501.58
+  ],
+  [
+   501.86,
+   502.98
+  ],
+  [
+   504.02,
+   506.02
+  ],
+  [
+   506.42,
+   507.28
+  ],
+  [
+   507.68,
+   508.64
+  ],
+  [
+   509.0,
+   510.02
+  ],
+  [
+   510.34,
+   511.74
+  ],
+  [
+   512.3,
+   513.72
+  ],
+  [
+   514.04,
+   515.96
+  ],
+  [
+   516.62,
+   518.56
+  ],
+  [
+   519.54,
+   521.96
+  ],
+  [
+   522.3,
+   522.58
+  ],
+  [
+   524.36,
+   525.26
+  ],
+  [
+   525.7,
+   526.76
+  ],
+  [
+   527.2,
+   528.96
+  ],
+  [
+   529.3,
+   530.76
+  ],
+  [
+   531.06,
+   532.68
+  ],
+  [
+   532.94,
+   534.22
+  ],
+  [
+   534.8,
+   536.32
+  ],
+  [
+   536.62,
+   539.02
+  ],
+  [
+   539.48,
+   543.8
+  ],
+  [
+   544.18,
+   545.26
+  ],
+  [
+   546.02,
+   548.9
+  ],
+  [
+   549.24,
+   550.6
+  ],
+  [
+   552.42,
+   553.9
+  ],
+  [
+   554.2,
+   555.62
+  ],
+  [
+   555.96,
+   558.88
+  ],
+  [
+   559.22,
+   560.82
+  ],
+  [
+   561.1,
+   562.52
+  ],
+  [
+   563.1,
+   565.02
+  ],
+  [
+   565.4,
+   566.2
+  ],
+  [
+   566.64,
+   569.94
+  ],
+  [
+   570.38,
+   573.02
+  ],
+  [
+   573.42,
+   574.36
+  ],
+  [
+   574.74,
+   575.92
+  ],
+  [
+   576.24,
+   578.3
+  ],
+  [
+   578.94,
+   579.72
+  ],
+  [
+   581.62,
+   583.16
+  ],
+  [
+   583.5,
+   586.46
+  ],
+  [
+   586.82,
+   588.14
+  ],
+  [
+   588.7,
+   590.52
+  ],
+  [
+   590.96,
+   593.44
+  ],
+  [
+   593.94,
+   594.7
+  ],
+  [
+   595.34,
+   595.98
+  ],
+  [
+   596.24,
+   598.96
+  ],
+  [
+   599.4,
+   601.68
+  ],
+  [
+   603.04,
+   605.2
+  ],
+  [
+   605.64,
+   607.04
+  ],
+  [
+   607.44,
+   608.68
+  ],
+  [
+   609.24,
+   612.8
+  ],
+  [
+   613.2,
+   614.18
+  ],
+  [
+   614.72,
+   617.9
+  ],
+  [
+   618.28,
+   619.5
+  ],
+  [
+   620.24,
+   622.4
+  ],
+  [
+   622.84,
+   623.94
+  ],
+  [
+   625.08,
+   627.36
+  ],
+  [
+   627.7,
+   631.56
+  ],
+  [
+   631.9,
+   633.7
+  ],
+  [
+   634.04,
+   635.36
+  ],
+  [
+   635.68,
+   636.82
+  ],
+  [
+   637.8,
+   639.44
+  ],
+  [
+   639.88,
+   641.94
+  ],
+  [
+   642.86,
+   644.96
+  ],
+  [
+   645.34,
+   650.56
+  ],
+  [
+   653.12,
+   655.76
+  ],
+  [
+   656.1,
+   658.22
+  ],
+  [
+   658.52,
+   659.78
+  ],
+  [
+   660.34,
+   663.56
+  ],
+  [
+   663.9,
+   666.64
+  ],
+  [
+   667.2,
+   667.96
+  ],
+  [
+   668.26,
+   670.74
+  ],
+  [
+   671.18,
+   672.24
+  ],
+  [
+   672.9,
+   674.72
+  ],
+  [
+   675.18,
+   676.46
+  ],
+  [
+   678.58,
+   679.72
+  ],
+  [
+   680.02,
+   683.3
+  ],
+  [
+   683.88,
+   685.5
+  ],
+  [
+   686.02,
+   687.98
+  ],
+  [
+   689.02,
+   694.0
+  ],
+  [
+   694.4,
+   696.18
+  ],
+  [
+   697.6,
+   698.56
+  ],
+  [
+   698.9,
+   699.72
+  ],
+  [
+   700.2,
+   703.22
+  ],
+  [
+   703.82,
+   706.2
+  ],
+  [
+   706.64,
+   706.8
+  ],
+  [
+   707.54,
+   711.94
+  ],
+  [
+   712.4,
+   712.68
+  ],
+  [
+   713.46,
+   714.66
+  ],
+  [
+   715.0,
+   717.16
+  ],
+  [
+   717.52,
+   718.3
+  ],
+  [
+   718.58,
+   720.16
+  ],
+  [
+   720.62,
+   721.54
+  ],
+  [
+   722.26,
+   723.96
+  ],
+  [
+   724.26,
+   725.78
+  ],
+  [
+   726.08,
+   727.84
+  ],
+  [
+   728.12,
+   729.02
+  ],
+  [
+   729.46,
+   729.82
+  ],
+  [
+   731.52,
+   733.76
+  ],
+  [
+   734.14,
+   735.28
+  ],
+  [
+   735.68,
+   738.3
+  ],
+  [
+   738.74,
+   740.14
+  ],
+  [
+   740.68,
+   742.68
+  ],
+  [
+   742.98,
+   746.2
+  ],
+  [
+   746.84,
+   748.2
+  ],
+  [
+   748.7,
+   749.32
+  ],
+  [
+   749.76,
+   750.06
+  ],
+  [
+   752.26,
+   755.2
+  ],
+  [
+   755.7,
+   756.94
+  ],
+  [
+   757.7,
+   760.42
+  ],
+  [
+   760.86,
+   764.74
+  ],
+  [
+   765.04,
+   766.88
+  ],
+  [
+   767.22,
+   768.72
+  ],
+  [
+   769.46,
+   770.24
+  ],
+  [
+   770.68,
+   772.94
+  ],
+  [
+   773.4,
+   775.7
+  ],
+  [
+   776.06,
+   779.4
+  ],
+  [
+   780.16,
+   780.5
+  ],
+  [
+   782.78,
+   784.12
+  ],
+  [
+   784.42,
+   785.76
+  ],
+  [
+   786.06,
+   788.78
+  ],
+  [
+   789.56,
+   790.62
+  ],
+  [
+   790.9,
+   793.04
+  ],
+  [
+   794.1,
+   795.6
+  ],
+  [
+   796.04,
+   799.14
+  ],
+  [
+   799.58,
+   800.26
+  ],
+  [
+   800.66,
+   801.52
+  ],
+  [
+   802.26,
+   803.44
+  ],
+  [
+   803.98,
+   805.12
+  ],
+  [
+   805.9,
+   807.3
+  ],
+  [
+   807.7,
+   810.14
+  ],
+  [
+   810.58,
+   811.9
+  ],
+  [
+   813.24,
+   814.08
+  ],
+  [
+   814.52,
+   815.74
+  ],
+  [
+   816.04,
+   816.98
+  ],
+  [
+   817.28,
+   819.02
+  ],
+  [
+   819.28,
+   821.48
+  ],
+  [
+   821.76,
+   822.4
+  ],
+  [
+   823.32,
+   824.62
+  ],
+  [
+   825.12,
+   825.7
+  ],
+  [
+   825.98,
+   826.7
+  ],
+  [
+   827.18,
+   831.98
+  ],
+  [
+   832.42,
+   835.22
+  ],
+  [
+   835.7,
+   838.02
+  ],
+  [
+   838.78,
+   840.5
+  ],
+  [
+   840.84,
+   842.34
+  ],
+  [
+   842.8,
+   844.22
+  ],
+  [
+   846.72,
+   848.12
+  ],
+  [
+   849.02,
+   850.26
+  ],
+  [
+   850.7,
+   852.18
+  ]
+ ],
+ "master_gain_db": 2.2,
+ "wav": {
+  "lufs_integrated": -14.0,
+  "lra_lu": 3.1,
+  "true_peak_dbtp": -1.5
+ },
+ "events": [
+  {
+   "id": "BREAKER.1",
+   "sound": "BREAKER.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 0.08,
+   "gain_db": -12.0
+  },
+  {
+   "id": "DOOR.1",
+   "sound": "DOOR.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 1.366,
+   "gain_db": -14.6
+  },
+  {
+   "id": "STAMPEDE.1",
+   "sound": "STAMPEDE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 1.404,
+   "gain_db": -8.7
+  },
+  {
+   "id": "PLATES.1",
+   "sound": "PLATES.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 5.1,
+   "gain_db": -7.8
+  },
+  {
+   "id": "TILL.1",
+   "sound": "TILL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 6.22,
+   "gain_db": -12.3
+  },
+  {
+   "id": "PING.1",
+   "sound": "PING.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 9.367,
+   "gain_db": -11.2
+  },
+  {
+   "id": "GULP.1",
+   "sound": "GULP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 14.195,
+   "gain_db": -5.7
+  },
+  {
+   "id": "FIREW.1",
+   "sound": "FIREW.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 17.032,
+   "gain_db": -13.7
+  },
+  {
+   "id": "SHOVEL.1",
+   "sound": "SHOVEL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 18.096,
+   "gain_db": -14.2
+  },
+  {
+   "id": "CHEER.1",
+   "sound": "CHEER.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 24.622,
+   "gain_db": -19.2
+  },
+  {
+   "id": "STRETCH.1",
+   "sound": "STRETCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 26.953,
+   "gain_db": -13.8
+  },
+  {
+   "id": "SCRATCH.1",
+   "sound": "SCRATCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 29.492,
+   "gain_db": -11.0
+  },
+  {
+   "id": "COIN.1",
+   "sound": "COIN.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 34.447,
+   "gain_db": -11.4
+  },
+  {
+   "id": "HEART.1",
+   "sound": "HEART.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 38.502,
+   "gain_db": -3.3
+  },
+  {
+   "id": "PAGE.1",
+   "sound": "PAGE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 40.404,
+   "gain_db": -9.1
+  },
+  {
+   "id": "SUITCASE.1",
+   "sound": "SUITCASE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 51.985,
+   "gain_db": -9.4
+  },
+  {
+   "id": "STEPS.1",
+   "sound": "STEPS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 55.252,
+   "gain_db": -8.7
+  },
+  {
+   "id": "ROLL.1",
+   "sound": "ROLL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 80.932,
+   "gain_db": -16.6
+  },
+  {
+   "id": "CHEW.1",
+   "sound": "CHEW.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 87.996,
+   "gain_db": -14.9
+  },
+  {
+   "id": "BILLS.1",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 94.472,
+   "gain_db": -14.9
+  },
+  {
+   "id": "KETTLE.1",
+   "sound": "KETTLE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 100.565,
+   "gain_db": -18.4
+  },
+  {
+   "id": "BURP.1",
+   "sound": "BURP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 107.368,
+   "gain_db": -11.1
+  },
+  {
+   "id": "SUITCASE.2",
+   "sound": "SUITCASE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 117.367,
+   "gain_db": -9.4
+  },
+  {
+   "id": "STEPS.2",
+   "sound": "STEPS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 134.059,
+   "gain_db": -8.7
+  },
+  {
+   "id": "SLAM.1",
+   "sound": "SLAM.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 138.163,
+   "gain_db": -9.5
+  },
+  {
+   "id": "STEPS.3",
+   "sound": "STEPS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 142.906,
+   "gain_db": -8.7
+  },
+  {
+   "id": "ZIP.1",
+   "sound": "ZIP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 147.286,
+   "gain_db": -6.2
+  },
+  {
+   "id": "BELL.1",
+   "sound": "BELL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 156.818,
+   "gain_db": -11.2
+  },
+  {
+   "id": "COIN.2",
+   "sound": "COIN.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 172.253,
+   "gain_db": -11.4
+  },
+  {
+   "id": "COIN.3",
+   "sound": "COIN.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 176.342,
+   "gain_db": -15.4
+  },
+  {
+   "id": "BILLS.2",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 185.764,
+   "gain_db": -14.7
+  },
+  {
+   "id": "KEYS.1",
+   "sound": "KEYS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 192.502,
+   "gain_db": -1.2
+  },
+  {
+   "id": "SWITCH.1",
+   "sound": "SWITCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 195.702,
+   "gain_db": -12.7
+  },
+  {
+   "id": "KEYS.2",
+   "sound": "KEYS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 198.884,
+   "gain_db": -5.2
+  },
+  {
+   "id": "PAGE.2",
+   "sound": "PAGE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 202.371,
+   "gain_db": -9.1
+  },
+  {
+   "id": "STRETCHS.1",
+   "sound": "STRETCHS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 204.034,
+   "gain_db": -13.0
+  },
+  {
+   "id": "BILLS.3",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 209.192,
+   "gain_db": -14.9
+  },
+  {
+   "id": "CORK.1",
+   "sound": "CORK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 217.076,
+   "gain_db": -14.2
+  },
+  {
+   "id": "TILL.2",
+   "sound": "TILL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 231.415,
+   "gain_db": -12.3
+  },
+  {
+   "id": "DOOR.2",
+   "sound": "DOOR.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 234.752,
+   "gain_db": -14.6
+  },
+  {
+   "id": "SHOVEL.2",
+   "sound": "SHOVEL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 239.85,
+   "gain_db": -10.0
+  },
+  {
+   "id": "STEPS.4",
+   "sound": "STEPS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 252.225,
+   "gain_db": -8.7
+  },
+  {
+   "id": "PLATES.2",
+   "sound": "PLATES.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 256.26,
+   "gain_db": -7.8
+  },
+  {
+   "id": "CLICK.1",
+   "sound": "CLICK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 258.057,
+   "gain_db": -12.6
+  },
+  {
+   "id": "CLICK.2",
+   "sound": "CLICK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 258.767,
+   "gain_db": -12.6
+  },
+  {
+   "id": "GASP.1",
+   "sound": "GASP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 268.026,
+   "gain_db": -17.4
+  },
+  {
+   "id": "STEPS.5",
+   "sound": "STEPS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 272.507,
+   "gain_db": -8.7
+  },
+  {
+   "id": "SUITCASE.3",
+   "sound": "SUITCASE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 275.315,
+   "gain_db": -5.4
+  },
+  {
+   "id": "STRETCH.2",
+   "sound": "STRETCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 278.486,
+   "gain_db": -13.8
+  },
+  {
+   "id": "FIRE.1",
+   "sound": "FIRE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 282.511,
+   "gain_db": -13.1
+  },
+  {
+   "id": "CHAIR.1",
+   "sound": "CHAIR.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 292.71,
+   "gain_db": -12.9
+  },
+  {
+   "id": "SLAM.2",
+   "sound": "SLAM.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 297.882,
+   "gain_db": -9.5
+  },
+  {
+   "id": "KEYS.3",
+   "sound": "KEYS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 314.186,
+   "gain_db": -5.2
+  },
+  {
+   "id": "POP.1",
+   "sound": "POP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 323.185,
+   "gain_db": -7.0
+  },
+  {
+   "id": "SLIDE.1",
+   "sound": "SLIDE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 331.834,
+   "gain_db": -15.2
+  },
+  {
+   "id": "SCRIBBLE.1",
+   "sound": "SCRIBBLE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 335.837,
+   "gain_db": -12.4
+  },
+  {
+   "id": "SCRIBBLE.2",
+   "sound": "SCRIBBLE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 347.237,
+   "gain_db": -12.4
+  },
+  {
+   "id": "CHAIR.2",
+   "sound": "CHAIR.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 355.938,
+   "gain_db": -12.9
+  },
+  {
+   "id": "SUITCASE.4",
+   "sound": "SUITCASE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 361.309,
+   "gain_db": -9.4
+  },
+  {
+   "id": "CHEER.2",
+   "sound": "CHEER.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 371.666,
+   "gain_db": -19.2
+  },
+  {
+   "id": "WALKCROWD.1",
+   "sound": "WALKCROWD.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 379.039,
+   "gain_db": -16.7
+  },
+  {
+   "id": "BELL.2",
+   "sound": "BELL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 383.944,
+   "gain_db": -16.3
+  },
+  {
+   "id": "BELL.3",
+   "sound": "BELL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 391.569,
+   "gain_db": -16.3
+  },
+  {
+   "id": "FIREW.2",
+   "sound": "FIREW.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 415.379,
+   "gain_db": -13.7
+  },
+  {
+   "id": "CHEW.2",
+   "sound": "CHEW.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 424.255,
+   "gain_db": -14.9
+  },
+  {
+   "id": "TYPE.1",
+   "sound": "TYPE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 431.066,
+   "gain_db": -13.9
+  },
+  {
+   "id": "PLATES.3",
+   "sound": "PLATES.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 438.855,
+   "gain_db": -7.8
+  },
+  {
+   "id": "SUITCASE.5",
+   "sound": "SUITCASE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 441.737,
+   "gain_db": -9.4
+  },
+  {
+   "id": "BILLS.4",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 448.71,
+   "gain_db": -9.7
+  },
+  {
+   "id": "COIN.4",
+   "sound": "COIN.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 460.802,
+   "gain_db": -15.4
+  },
+  {
+   "id": "PLATES.4",
+   "sound": "PLATES.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 466.057,
+   "gain_db": -7.8
+  },
+  {
+   "id": "HAMMER.1",
+   "sound": "HAMMER.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 471.359,
+   "gain_db": -9.3
+  },
+  {
+   "id": "GASP.2",
+   "sound": "GASP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 479.892,
+   "gain_db": -17.4
+  },
+  {
+   "id": "STEPS.6",
+   "sound": "STEPS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 485.291,
+   "gain_db": -8.7
+  },
+  {
+   "id": "KETTLE.2",
+   "sound": "KETTLE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 489.417,
+   "gain_db": -18.4
+  },
+  {
+   "id": "SLAM.3",
+   "sound": "SLAM.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 506.338,
+   "gain_db": -9.5
+  },
+  {
+   "id": "CHEER.3",
+   "sound": "CHEER.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 509.017,
+   "gain_db": -19.2
+  },
+  {
+   "id": "GASP.3",
+   "sound": "GASP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 517.504,
+   "gain_db": -17.4
+  },
+  {
+   "id": "SWITCH.2",
+   "sound": "SWITCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 520.233,
+   "gain_db": -12.7
+  },
+  {
+   "id": "SWITCH.3",
+   "sound": "SWITCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 521.928,
+   "gain_db": -12.7
+  },
+  {
+   "id": "CAROUSEL.1",
+   "sound": "CAROUSEL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 523.762,
+   "gain_db": -26.4
+  },
+  {
+   "id": "KEYS.4",
+   "sound": "KEYS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 531.126,
+   "gain_db": -5.2
+  },
+  {
+   "id": "BILLS.5",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 542.739,
+   "gain_db": -14.9
+  },
+  {
+   "id": "CAROUSEL.2",
+   "sound": "CAROUSEL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 551.595,
+   "gain_db": -26.4
+  },
+  {
+   "id": "SCRATCH.2",
+   "sound": "SCRATCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 578.452,
+   "gain_db": -11.0
+  },
+  {
+   "id": "WALKCROWD.2",
+   "sound": "WALKCROWD.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 580.801,
+   "gain_db": -18.6
+  },
+  {
+   "id": "STRETCH.3",
+   "sound": "STRETCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 596.331,
+   "gain_db": -13.8
+  },
+  {
+   "id": "WIND.1",
+   "sound": "WIND.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 624.978,
+   "gain_db": -15.1
+  },
+  {
+   "id": "TILL.3",
+   "sound": "TILL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 645.869,
+   "gain_db": -12.3
+  },
+  {
+   "id": "WIND.2",
+   "sound": "WIND.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 652.337,
+   "gain_db": -16.7
+  },
+  {
+   "id": "SLIDE.2",
+   "sound": "SLIDE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 656.239,
+   "gain_db": -14.7
+  },
+  {
+   "id": "LID.1",
+   "sound": "LID.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 658.217,
+   "gain_db": -13.6
+  },
+  {
+   "id": "WHISTLE.1",
+   "sound": "WHISTLE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 663.376,
+   "gain_db": -16.7
+  },
+  {
+   "id": "KETTLE.3",
+   "sound": "KETTLE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 674.699,
+   "gain_db": -13.4
+  },
+  {
+   "id": "WIND.3",
+   "sound": "WIND.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 677.758,
+   "gain_db": -15.1
+  },
+  {
+   "id": "BILLS.6",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 683.148,
+   "gain_db": -4.8
+  },
+  {
+   "id": "BILLS.7",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 690.481,
+   "gain_db": -5.1
+  },
+  {
+   "id": "BILLS.8",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 693.985,
+   "gain_db": -5.1
+  },
+  {
+   "id": "CLICK.3",
+   "sound": "CLICK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 706.914,
+   "gain_db": -8.6
+  },
+  {
+   "id": "CLICK.4",
+   "sound": "CLICK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 712.796,
+   "gain_db": -8.6
+  },
+  {
+   "id": "SHOVEL.3",
+   "sound": "SHOVEL.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 714.622,
+   "gain_db": -10.0
+  },
+  {
+   "id": "CLICK.5",
+   "sound": "CLICK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 721.57,
+   "gain_db": -8.6
+  },
+  {
+   "id": "CLICK.6",
+   "sound": "CLICK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 729.893,
+   "gain_db": -8.6
+  },
+  {
+   "id": "SLIDE.3",
+   "sound": "SLIDE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 735.093,
+   "gain_db": -14.7
+  },
+  {
+   "id": "HEART.2",
+   "sound": "HEART.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 748.656,
+   "gain_db": -8.3
+  },
+  {
+   "id": "STAMPEDE.2",
+   "sound": "STAMPEDE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 757.532,
+   "gain_db": -9.5
+  },
+  {
+   "id": "BILLS.9",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 761.632,
+   "gain_db": -14.7
+  },
+  {
+   "id": "TYPE.2",
+   "sound": "TYPE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 786.637,
+   "gain_db": -13.9
+  },
+  {
+   "id": "PING.2",
+   "sound": "PING.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 788.211,
+   "gain_db": -11.2
+  },
+  {
+   "id": "GASP.4",
+   "sound": "GASP.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 798.66,
+   "gain_db": -17.4
+  },
+  {
+   "id": "BILLS.10",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 802.946,
+   "gain_db": -14.7
+  },
+  {
+   "id": "CORK.2",
+   "sound": "CORK.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 808.428,
+   "gain_db": -14.2
+  },
+  {
+   "id": "BILLS.11",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 814.114,
+   "gain_db": -9.7
+  },
+  {
+   "id": "BILLS.12",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 820.73,
+   "gain_db": -9.7
+  },
+  {
+   "id": "STRETCH.4",
+   "sound": "STRETCH.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 823.117,
+   "gain_db": -13.8
+  },
+  {
+   "id": "HEART.3",
+   "sound": "HEART.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 824.539,
+   "gain_db": -3.3
+  },
+  {
+   "id": "KETTLE.4",
+   "sound": "KETTLE.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 836.657,
+   "gain_db": -18.4
+  },
+  {
+   "id": "BILLS.13",
+   "sound": "BILLS.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 841.16,
+   "gain_db": -14.9
+  },
+  {
+   "id": "COIN.5",
+   "sound": "COIN.wav",
+   "from_franco": true,
+   "layer": "sfx",
+   "at": 854.42,
+   "gain_db": -11.4
+  }
+ ],
+ "mp4": {
+  "file": "final/006-openai_final_v2_1080p.mp4",
+  "lufs_integrated": -14.0,
+  "true_peak_dbtp": -1.3
+ }
+}
