@@ -2,14 +2,14 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Character} from '../characters/Character';
-import {blink, breath, clamp, ease, lerp, mixPose, rnd, seg, walkPath} from '../characters/anim';
+import {blink, breath, clamp, ease, lerp, mixPose, seg, walkPath} from '../characters/anim';
 import {jump} from '../characters/actions';
 import {resolvePose} from '../characters/library';
 import {CharacterLook} from '../characters/look';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, near, vpush, vshake, withR} from './kit';
-import {Audience, F, Note, Room, label, st} from './sets';
+import {Audience, Burst, Crate, F, Room, Sign, label, st} from './sets';
 import timing from './Short006S1.timing.json';
 
 const LINES = timing.lines as Line[];
@@ -29,11 +29,6 @@ const Tower: React.FC<{x: number; h: number; w?: number; color: string; text?: s
     {text && h > 150 && <g transform={`translate(${x} ${F - h / 2})`}><path d={`M-128 -64 L130 -68 L126 66 L-130 62Z`} fill={color} {...st} /><text y={sub ? 8 : 24} textAnchor="middle" fill="#fff" style={{...label(70), paintOrder: 'stroke', stroke: INK, strokeWidth: 12, strokeLinejoin: 'round'}}>{text}</text>{sub && <text y={46} textAnchor="middle" fill="#fff" style={label(30)}>{sub}</text>}</g>}
   </g>
 );
-const Crate: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => <g transform={`translate(${x} ${y}) scale(${s})`} {...st} strokeWidth={6}><path d="M-34 -44 h14 v-22 h12 v22 M10 -44 q-8 -30 10 -34 q18 6 6 34" fill="#7cc47f" /><path d="M-52 -44 H52 L48 34 H-48Z" fill="#d6a76a" /><path d="M-14 -12 H14" /></g>;
-const Sign: React.FC<{x: number; y: number; w: number; text: string; fill?: string; ink?: string; size?: number; r?: number}> = ({x, y, w, text, fill = '#fff8e6', ink = INK, size = 46, r = -1}) => (
-  <g transform={`translate(${x} ${y}) rotate(${r})`}><path d={`M${-w / 2} -46 L${w / 2} -50 L${w / 2 - 4} 48 L${-w / 2 + 3} 44Z`} fill={fill} {...st} /><text y={size * 0.33} textAnchor="middle" fill={ink} style={label(size)}>{text}</text></g>
-);
-const Burst: React.FC<{t: number; t0: number; x: number; y: number}> = ({t, t0, x, y}) => <>{Array.from({length: 10}, (_, i) => { const u = (t - t0) / (0.9 + 0.4 * rnd(i)), a = (i / 10) * 6.28; return u > 0 && u < 1 ? <Note key={i} x={x + Math.cos(a) * 330 * u} y={y - 260 * u + 520 * u * u + Math.sin(a) * 90 * u} r={i * 50 + 260 * u} s={1} /> : null; })}</>;
 
 // ---------- people carrying a box: eleven of them, the figure is the fact ----------
 const HAIR = ['none', 'bob', 'short', 'bun', 'none', 'short', 'bob', 'none', 'short', 'bun', 'none'] as const;

@@ -1,0 +1,56 @@
+{
+ "short": "S2",
+ "fps": 30,
+ "duration": 50.7,
+ "status": "estimated (about 160 words per minute); replace start/end by the real voice times",
+ "lines": [
+  {
+   "id": "L1",
+   "start": 0.2,
+   "end": 6.95,
+   "text": "On December 18th, | Anthropic closed above | two trillion dollars. | That same week, OpenAI | was still looking for money."
+  },
+  {
+   "id": "L2",
+   "start": 7.27,
+   "end": 9.89,
+   "text": "Same business. | So why such different weeks?"
+  },
+  {
+   "id": "L3",
+   "start": 10.21,
+   "end": 16.96,
+   "text": "Anthropic joined | the stock market in November. | Anyone can buy a share, | and everyone can read | its accounts."
+  },
+  {
+   "id": "L4",
+   "start": 17.29,
+   "end": 27.41,
+   "text": "OpenAI is still private. | It wants up to twenty billion, | at a price of | 1.25 trillion. | In mid-December, | the round still wasn't full."
+  },
+  {
+   "id": "L5",
+   "start": 27.73,
+   "end": 35.23,
+   "text": "But then comes the twist: | Anthropic's stock drops | eleven percent in two days, | then jumps almost | eleven percent in one."
+  },
+  {
+   "id": "L6",
+   "start": 35.55,
+   "end": 41.17,
+   "text": "And some of its own IPO banks | say it could burn | sixty billion next year."
+  },
+  {
+   "id": "L7",
+   "start": 41.49,
+   "end": 46.74,
+   "text": "Which one would you trust | with your last dime? | Tell me in the comments."
+  },
+  {
+   "id": "L8",
+   "start": 47.06,
+   "end": 49.69,
+   "text": "Next Short: | how OpenAI really makes money."
+  }
+ ]
+}

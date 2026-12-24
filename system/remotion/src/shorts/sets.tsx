@@ -2,6 +2,7 @@
 import React from 'react';
 import {Character} from '../characters/Character';
 import {PROPS} from '../characters/parts';
+import {rnd} from '../characters/anim';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {FONT} from './kit';
@@ -29,3 +30,8 @@ export const Stool: React.FC<{x: number; top: number}> = ({x, top}) => (
   <g {...st}><path d={`M${x - 78} ${top + 20} L${x - 92} ${F + 4} M${x + 78} ${top + 20} L${x + 92} ${F + 4}`} strokeWidth={18} /><rect x={x - 112} y={top} width={224} height={26} rx={6} fill="#7b4b2a" /></g>
 );
 export const Audience: React.FC<{t: number}> = ({t}) => <>{[[70, 2216, 1], [470, 2262, 2], [872, 2206, 3], [1180, 2250, 4]].map(([x, y, i]) => <Character key={i} def={anon(60 + i, {dim: true, hair: (['none', 'bob', 'none', 'bun'] as const)[i - 1]})} view="back" x={x} y={y + 5 * Math.sin(t * 1.7 + i * 2)} scale={1.62} tilt={2.5 * Math.sin(t * 0.8 + i * 1.7)} shadow={false} />)}</>;
+export const Crate: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => <g transform={`translate(${x} ${y}) scale(${s})`} {...st} strokeWidth={6}><path d="M-34 -44 h14 v-22 h12 v22 M10 -44 q-8 -30 10 -34 q18 6 6 34" fill="#7cc47f" /><path d="M-52 -44 H52 L48 34 H-48Z" fill="#d6a76a" /><path d="M-14 -12 H14" /></g>;
+export const Sign: React.FC<{x: number; y: number; w: number; text: string; fill?: string; ink?: string; size?: number; r?: number}> = ({x, y, w, text, fill = '#fff8e6', ink = INK, size = 46, r = -1}) => (
+  <g transform={`translate(${x} ${y}) rotate(${r})`}><path d={`M${-w / 2} -46 L${w / 2} -50 L${w / 2 - 4} 48 L${-w / 2 + 3} 44Z`} fill={fill} {...st} /><text y={size * 0.33} textAnchor="middle" fill={ink} style={label(size)}>{text}</text></g>
+);
+export const Burst: React.FC<{t: number; t0: number; x: number; y: number}> = ({t, t0, x, y}) => <>{Array.from({length: 10}, (_, i) => { const u = (t - t0) / (0.9 + 0.4 * rnd(i)), a = (i / 10) * 6.28; return u > 0 && u < 1 ? <Note key={i} x={x + Math.cos(a) * 330 * u} y={y - 260 * u + 520 * u * u + Math.sin(a) * 90 * u} r={i * 50 + 260 * u} s={1} /> : null; })}</>;

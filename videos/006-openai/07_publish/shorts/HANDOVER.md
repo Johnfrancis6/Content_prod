@@ -14,11 +14,11 @@
 
 ## Waiting for Franco
 1. Voice of S1 → Drive `07_publish/shorts/voice/SHORT_006_S1.mp3` (text: `voix_fr.md`).
-2. His view of the S1 animation and of the text corrections.
+2. His view of the S2 animation. (2026-12-24, on S1 corrections and animation: « Oui, j'enregistre le S1 ».)
 
 ## Next step
 1. Voice in: measure the line times, put them in `Short006S1.timing.json` (scenes follow), recorded sounds (D-98), render.
-2. Animate S2, which ages fastest: recheck price, market cap and OpenAI's round on publication day.
+2. S2 is animated (`Short006S2.tsx`, Drive `draft/006-openai_S2_price-tags_draft_v1.mp4`, silent): voice `SHORT_006_S2.mp3`, then recheck price, market cap and OpenAI's round on publication day.
 3. S3, S4 (Altman with his badge, D-119; `badgeCam()` assumes a 1920 px wide frame, adapt it), S5.
 4. S6: replace the ending (wheel scene L13 out, L12 becomes question + subscribe).
 5. Sets: stand-ins today; generated ones later (D-113).
