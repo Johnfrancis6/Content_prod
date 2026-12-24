@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "stage": "P_pending",
+ "stage": "block_C_script",
  "locks": {
   "facts": 3,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: P (pick between thumbnails A, B, C)",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T00:35:00Z"
+ "updated": "2026-12-24T06:00:00Z"
 }

@@ -1,4 +1,4 @@
-# 007-asml — handover (block B, V2 and scenes approved, waiting for P, 2026-12-24)
+# 007-asml — handover (block B closed: P, V2 and scenes approved, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -18,12 +18,13 @@ Limits: French with Franco, short and simple; files in English; branch `claude/z
 - **Scenes**: `02_story/scenes_franco_fr.md`, approved 2026-12-24 (« Dessins et scènes OK »), unchanged.
 - **Characters drawn** (look `sticker3`): cn-engineer ("Bob"), hiroo-kinoshita, christophe-fouquet; companies asml, zeiss, intel, canon, nikon. Sheets: Drive `channel/characters/v12-asml/`. Approved, `franco_ok`.
 
-## Next step (same session, "007-asml · B 1")
-1. P: Franco's 3 Gemini images imported 2026-12-24 (`07_publish/thumbnails/thumb_A|B|C_v1.png` on Drive; gate ok, sharpness 163-166, letters exact). Record his pick in `validations.json` (gate P). A: the engineer has brown hair, Bob in the video has black hair; offer the retouch.
-2. When P is in: open "007-asml · C 1" (script, block C).
+- **P approved 2026-12-24** (« A avec cheveux noirs »): `07_publish/thumbnails/thumb_A_v2.png` (Drive). C is a candidate for the A/B test.
+
+## Next step (session "007-asml · C 1", block C)
+Script in English from his scenes (`docs/v3/blocks/C.md`), readable French version, fact-check of the text, Braintrust once; then stop for his script edits (D-111). Re-check the MATCH Act first (Trump's deadline: 1 Jan).
 
 ## Open for Franco
-P.
+Nothing before the script.
 
 ## Watch
 - "Can't copy" is true today for EUV only. China reportedly started making older DUV machines in July 2026: say it early.

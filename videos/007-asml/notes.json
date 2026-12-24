@@ -208,5 +208,19 @@
   "evidence": "02_story/scenes_franco_fr.md; channel/characters/MEDIA.md v12-asml",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0016",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "thumbnail",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-24: 'A avec cheveux noirs'.",
+  "status": "closed",
+  "resolution": "thumb_A_v2.png: hair of thumb_A_v1 recoloured to black, as Bob in the video.",
+  "evidence": "media.json; validations.json P",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
