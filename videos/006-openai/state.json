@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "stage": "block_C_animatic",
+ "stage": "V3_pending",
  "locks": {
   "facts": 6,
   "script": 7,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: OK on the French spoken text (Google Doc); does not block the animatic",
+ "waiting_for": "franco: V3 (animatic, views/V3_review_fr.md); also his OK on the French spoken text (Google Doc)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T05:38:11Z"
+ "updated": "2026-12-24T06:10:50Z"
 }

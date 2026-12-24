@@ -1,24 +1,25 @@
-# 006-openai — handover (block C, session 2: English voice approved, 2026-12-24)
+# 006-openai — handover (block C, session 3: animatic complete, V3 pending, 2026-12-24)
 
 ## Franco's decisions
 - Long video first; thumbnail **F** (gum bubble + needle), title "Sam Altman's $45 Billion Problem"; D and E kept for a thumbnail test.
-- V1, V2, characters, scenes and hook text approved 2026-12-23; dates "in 2026" and "in spring 2026" (N0054). **Script approved** (« Script OK », N0055): `script.json` v7 locked. "For a company that loses money on lunch" is kept.
-- **English voice approved** (« Voix anglaise OK », N0056): locked, no line to remake.
-- **Not yet given**: his OK on the French spoken text. No French voice before it.
+- V1, V2, script (`script.json` v7) and English voice approved and locked. "For a company that loses money on lunch" is kept.
+- **Not yet given**: V3 (animatic); his OK on the French spoken text. No French voice before it.
 
-## Done (session 2)
-- English voice, 140 lines: `04_audio/lines.json`, `blocks.json`. **793.4 s = 13 min 13 s** (E4: 13–14 min ±10 %). Whisper small.en: 140/140 lines at WER ≤ 3 %, 0 wrong name or figure (E6); this checks words, not acting. 41/41 blocks at −16 LUFS.
-- References: one narrator clip per tone; 17 male lines from `NARRATOR_calm`, lowered 1.5 semitones, formants kept; Friar's 3 lines from `FEMALE_calm` / `FEMALE_irony`. Routing: `04_audio/make_voice.py`.
-- L12.01.02 lasts **7.24 s** (target 6.6–7.7). Raw takes were too fast (5.4–6.2 s), so the clause "which I'm saying slowly because it isn't my money" is slowed on purpose (tempo 0.74, two 0.22 s pauses).
-- Dates with the day first are said "the thirtieth of November" (`spoken.py`); the script text is unchanged.
-- Drive `videos/006-openai/04_audio/`: `voice.mp3`, `voice.wav`, `lines/`, `blocks/`, in `media.json`. Full voice: https://drive.google.com/file/d/1Thqt2KkdcLEhtTNfynIyFvzBg2nTm_CV/view . First extract (hook, scene B09.04, jokes): `listen/006_ecoute_1.mp3`.
-- French spoken text: `02_story/script_fr_voice.md`, same 140 ids, no stage marks. Estimated 713 s of speech against 672 s in English (+6 %, 4.25 syllables/s from the French clips; real length known only once spoken). Google Doc for Franco: https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit
-- Tools: `qwen_takes.py --batch 10 --dtype bfloat16 --line-voices`; all lines in ≈ 25 min on 4 CPU.
+## Done (session 3)
+- Full animatic on the real voice, 260 shots, 41 blocks, 13 min 17 s, 540p: https://drive.google.com/file/d/1Anf8_AlYlZ3C6dnXKFNlMIPGyBmEsaHT/view (`05_production/animatic/006_animatic_v1_540p.mp4`, in `media.json`). Session C 4 is not needed.
+- E7 pass with the render: 0 fail; one warning, the black end (2.6 s, intended, for the coin sound). Checked on still frames of every shot, not in continuous playback.
+- Direction: `05_production/direction/sNN.py` → `build.py` → `SNN.json`, `animatic.json`, `shot_list.md`. Props and sets: `system/remotion/src/v3/ext006.tsx`.
+- New option `tail_s` in `meta.json` (seconds after the last voice block).
 
-## Next step (new session « 006-openai · C 3 », block C step 3: animatic)
-1. Animatic at full length (540p) on the real voice timing (`04_audio/blocks.json`, `lines.json`; `voice.wav` and `blocks/` on Drive): shot list with sizes, moves, tempo (`docs/v3/channel/animation.md`, `characters.md`), then `check_reel` (E7). Sessions C 3 and C 4, then `views/V3_review_fr.md` and V3.
-2. When Franco gives his OK on the French text: integrate his Google Doc edits into `script_fr_voice.md`, then make the French voice (`channel/narrator_fr/`, male lines from `NARRATOR_FR_male_line`, Friar from `channel/female_fr/`; calm female lines use `FEMALE_FR_sample`, D-115). `qwen_takes.py` says language "English" and `spoken.py` / Whisper `small.en` are English only: add French first.
-3. A line to remake: all takes with their checks are on Drive `04_audio/takes/`; `qwen_takes.py` with another `--seed`, then `final_voice.py check` and `assemble`.
+## Next step
+1. Franco's V3 answer (`views/V3_review_fr.md`): verdict, score 1–5, one sentence, minutes, E5. Record it in `validations.json` and `notes.json`. Rejected: one note per point, change only what he named, rebuild (`build.py`), render only the touched range (`render_animatic.mjs … from to`) to check, then the full file (≈ 8 min), show again.
+2. Approved: lock the picture plan and open block D, session 1 (`docs/v3/blocks/D.md`).
+3. When he gives his OK on the French text (https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit): integrate his edits into `script_fr_voice.md`, then the French voice (`channel/narrator_fr/`, male lines `NARRATOR_FR_male_line`, Friar `channel/female_fr/`, calm female lines `FEMALE_FR_sample`, D-115). `qwen_takes.py`, `spoken.py` and Whisper `small.en` are English only: add French first.
+4. A line to remake: takes on Drive `04_audio/takes/`; `qwen_takes.py` with another `--seed`, then `final_voice.py check` and `assemble`.
+
+## For block D
+- Simple placeholders to finish: SoftBank (B&W person with a sign, no logo head), signs and labels, buildings, booth.
+- Sounds named in the script `sound` lines: needle click (4), falling lid, whistle, coin on black.
 
 ## Watch
 - "Ten thousand dollars" (L12.01.02): the recorded sentence must last 6.6 to 7.7 s; longer = change the figure. The French one too.
