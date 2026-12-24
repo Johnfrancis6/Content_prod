@@ -10,6 +10,8 @@ Bloc D, session 1, 2026-12-24. Je ne publie rien : c'est toi qui mets la vidéo 
 | Sous-titres anglais | `subtitles_en.srt` (226 sous-titres) |
 | Description | `description.txt` (14 chapitres, 26 sources, 3 hashtags) |
 | Titres | `titles.txt` |
+| Piste audio française (**pas encore écoutée par toi**) | `audio_fr.m4a`, et `audio_fr.wav` si YouTube refuse le premier : 14 min 16 s, même durée que la vidéo, mêmes bruitages |
+| Sous-titres français | `subtitles_fr.srt` (307 sous-titres) |
 
 Les Shorts ont leur propre session : ils ne sont pas dans ce dossier.
 
@@ -29,6 +31,13 @@ Les Shorts ont leur propre session : ils ne sont pas dans ce dossier.
 9. **Vérifications** : attends la fin des contrôles de droits d'auteur. Tous les bruitages sont en CC0, il n'y a pas de musique.
 10. **Test & Compare** (si ton compte l'a) : les 3 miniatures.
 11. **Visibilité** : d'abord **Non répertoriée**. Écoute-la une fois en entier, puis passe-la en **Publique**.
+
+## Ajouter le français (facultatif, avant ou après la publication)
+Écoute d'abord `audio_fr.m4a` en entier. La version anglaise n'attend pas le français. Les textes à l'écran restent en anglais.
+1. YouTube Studio, sur ordinateur → **Langues** → choisis la vidéo → **Ajouter une langue** → Français.
+2. **Sous-titres** : importe `subtitles_fr.srt` (« Avec code temporel »).
+3. Ligne **Doublage** : importe `audio_fr.m4a`. S'il est refusé, prends `audio_fr.wav`. Je n'ai pas pu vérifier la liste des formats acceptés. Si un doublage automatique français existe déjà, supprime-le avant.
+4. Pas de ligne « Doublage » ? Ton compte n'a pas les fonctionnalités avancées de YouTube : mets seulement les sous-titres.
 
 ## Après la mise en ligne
 - Colle-moi le lien de la vidéo : je note qu'elle est publiée.
