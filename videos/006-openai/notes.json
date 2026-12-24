@@ -796,5 +796,19 @@
   "evidence": "chat, 2026-12-24; research_notes/concurrence/crayon_hooks_gemini_2026-12-24_fr.md",
   "reason": null,
   "closed_by": null
+ },
+ {
+  "id": "N0058",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "05_production/direction/",
+  "severity": "major",
+  "problem": "« on s'auccupe de ASML et open AI. Veille a ce que leur animations correspondes au rythme , mecanisme de crayon capital , bien expliquer , design clair et intuitif . L'animation doit s'inspirer du syle de montage de crayon capital . Rassure toi que les video soient reprises et amelioree »",
+  "status": "open",
+  "resolution": null,
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 06:21 UTC (checked in its transcript); research_notes/concurrence/crayon_grammaire_montage_2026-12-24_fr.md",
+  "reason": null,
+  "closed_by": null
  }
 ]
