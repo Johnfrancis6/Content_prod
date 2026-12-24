@@ -1,19 +1,19 @@
 {
  "video": "006-openai",
- "stage": "V3_pending",
+ "stage": "block_D_running",
  "locks": {
   "facts": 6,
-  "script": 8,
-  "audio": 2,
-  "picture": 1,
+  "script": 9,
+  "audio": 3,
+  "picture": 2,
   "mix": null
  },
- "waiting_for": "franco: OK on the lines of views/narration_sans_son_fr.md; voice alone or soft music; French spoken text",
+ "waiting_for": "franco: voice alone or soft music; French spoken text",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T11:00:00Z"
+ "updated": "2026-12-24T12:20:00Z"
 }

@@ -1,4 +1,4 @@
-# 006-openai — Script v8 (narration refined on Franco's request, 2026-12-24: links between scenes, pauses with a reason, slower key figures; waiting for his OK)
+# 006-openai — Script v9 (told so that it holds without any sound: 19 lines, approved by Franco « je valide », 2026-12-24)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on scenes_franco_fr.md (approved 2026-12-23, N0018), synopsis_fr.md v2 (hook table approved word for word), cast.json, facts.json v6. Title: "Sam Altman's $45 Billion Problem", thumbnail F (bubble gum + needle). -->
 <!-- Voices (D-111, D-115): NARRATOR says everything, including men's lines (beat "male line" = lowered 1.5 semitones). CH05 (female voice) says only Sarah Friar's lines. No duo. Characters mime and keep acting during the narration (D-110). -->
@@ -157,12 +157,12 @@ NARRATOR (tension): And by 2017, OpenAI says, it had done the maths on the groce
 > show: small label "email, September 2017, published by OpenAI" [F005]
 > beat L03.02.03: CH02 mimes the words (male line)
 > beat L03.02.05: CH01 and CH03 look at each other, then shake their heads together
-> timing L03.02.01: breaks 0.35; pause 0.7
+> timing L03.02.01: breaks 0.35 0.25; pause 0.7
 > timing L03.02.03: pause 0.5
 > timing L03.02.04: breaks 0.45; pause 0.7
 > timing L03.02.05: breaks 0.4 0.4
 
-NARRATOR (question, relaunch): And when somebody has to find billions, a new question walks in. Who gets the big chair [F070]?
+NARRATOR (question, relaunch): And when somebody has to find billions, a new question walks in. Who's in charge? Who gets the big chair [F070]?
 NARRATOR (reveal): Elon Musk has a suggestion.
 NARRATOR (calm): "I would unequivocally have initial control of the company, but this will change quickly [F005]."
 NARRATOR (irony): Translation: mine. For now.
@@ -200,14 +200,14 @@ NARRATOR (tension, relaunch): So one of the richest backers is out the door. And
 > beat L04.01.05: CH07 mimes it, almost fainting (male line)
 > beat L04.01.06: CH01 mimes it, hand on heart (male line)
 > timing L04.01.01: breaks 0.3; pause 0.85
-> timing L04.01.02: breaks 0.45 0.3 0.3; pause 0.6
+> timing L04.01.02: breaks 0.45 0.3 0.3 0.5; pause 0.35
 > timing L04.01.03: pause 0.2
 > timing L04.01.04: pause 0.4
 > timing L04.01.05: pause 0.3
 > timing L04.01.06: breaks 0.2; pause 0.7
 
 NARRATOR (question): So in 2019, OpenAI needs investors [F008]. One problem: who invests in a donation box?
-NARRATOR (calm): The answer is a lid. OpenAI creates a company, under the non-profit [F008]. Investors can earn money, up to a limit [F009]. Anything above it goes to the non-profit [F067].
+NARRATOR (calm): The answer is a lid. OpenAI creates a company, under the non-profit [F008]. Investors can earn money, up to a limit [F009]. Anything above it goes to the non-profit [F067]. An investor asks:
 NARRATOR (question): "How much can I make?"
 NARRATOR (calm): "Only a hundred times your money [F009]."
 NARRATOR (irony): "Only?"
@@ -222,10 +222,10 @@ NARRATOR (irony): "We're a non-profit. We have principles."
 > silence: 0.5
 > show: Microsoft (logo head) walks in calmly with a ring of keys, puts down a heavy suitcase "$1 billion" [F010], then plugs the computer into his own socket
 > sound: keys, heavy suitcase, a switch
-> timing L04.02.01: breaks 0.3; pause 0.5
+> timing L04.02.01: breaks 0.5 0.3; pause 0.5
 > timing L04.02.02: breaks 0.35 0.45 0.3
 
-NARRATOR (calm): Microsoft likes the sound of that. It puts in one billion dollars [F010].
+NARRATOR (calm): In other words: ten dollars can bring back a thousand, and not one more [F009]. Microsoft likes the sound of that. It puts in one billion dollars [F010].
 NARRATOR (calm): And OpenAI's work moves onto Microsoft's computers [F010]. So the new investor is also the landlord. Remember him. He'll be back for the rent.
 
 ### B04.03 · The first bubble
@@ -238,12 +238,12 @@ NARRATOR (calm): And OpenAI's work moves onto Microsoft's computers [F010]. So t
 > show: Altman puts a gum in his mouth; left, the box; right, a tiny pink bubble
 > show: the bubble pops on his nose; he starts again at once
 > sound: a small recorded pop
-> timing L04.03.01: breaks 0.4; pause 0.45
+> timing L04.03.01: breaks 0.45; pause 0.45
 > timing L04.03.02: breaks 0.45; pause 0.5
 > timing L04.03.03: breaks 0.3; pause 0.6
 > timing L04.03.04: breaks 0.3 0.5; pause 0.5
 
-NARRATOR (calm): And Altman unwraps a piece of gum. From now on, watch two things.
+NARRATOR (calm): And Altman unwraps a piece of gum, and blows a bubble. From now on, remember two things: the box, and the bubble.
 NARRATOR (calm): The box is the money you have. The bubble is what people think you'll be worth one day.
 NARRATOR (irony): One, you count. The other, you blow.
 NARRATOR (question, relaunch): For now, it's a very small bubble. OpenAI has nothing to sell yet. But three years later, one little free test changes everything [F011].
@@ -262,11 +262,11 @@ NARRATOR (question, relaunch): For now, it's a very small bubble. OpenAI has not
 > sound: eleven steps, eleven handshakes
 > timing L05.01.01: breaks 0.3; pause 0.6
 > timing L05.01.02: breaks 0.45
-> timing L05.01.03: breaks 0.45
+> timing L05.01.03: breaks 0.4 0.3
 
 NARRATOR (calm): But first, 2020 [F043]. OpenAI announces something to sell: its AI, on tap, for other companies to plug into [F043].
-NARRATOR (irony): Behind the counter, though, the exit is getting busy. Eleven employees leave to start their own company [F044].
-NARRATOR (tension, relaunch): They call it Anthropic [F044]. Keep an eye on that building.
+NARRATOR (irony): But inside OpenAI, the exit is getting busy. Eleven employees leave to start their own company [F044].
+NARRATOR (tension, relaunch): They call it Anthropic [F044]. Remember that name. It's the new neighbour.
 
 ## S06 · F · The test that blows up
 ### B06.01 · Free trial
@@ -336,10 +336,10 @@ NARRATOR (calm): Because of the donation box. The non-profit still sits on top, 
 > silence: 0.8
 > show: the cap "CEO" goes from head to head: too small for one, down to the chin on the next; the cleaner gets it for a second and hands it straight back [F017]
 > sound: two pages torn
-> timing L07.02.01: breaks 0.3 0.3; pause 0.5
+> timing L07.02.01: breaks 0.35 0.3; pause 0.5
 > timing L07.02.02: breaks 0.3; pause 0.6
 
-NARRATOR (calm): So somebody has to wear the cap. On Friday, the technology chief [F069]. By Sunday, the former boss of a video-streaming site [F069].
+NARRATOR (calm): So somebody else has to be the boss. On Friday, it's the technology chief [F069]. By Sunday, it's the former boss of a video-streaming site [F069].
 NARRATOR (irony): Three CEOs in three days [F017]. Some people keep milk longer.
 
 ### B07.03 · Monday
@@ -355,13 +355,13 @@ NARRATOR (irony): Three CEOs in three days [F017]. Some people keep milk longer.
 > sound: hundreds of pens scratching, then only one
 > timing L07.03.01: breaks 0.3 0.35; pause 0.5
 > timing L07.03.02: breaks 0.35; pause 0.6
-> timing L07.03.03: breaks 0.35 0.3; pause 0.5
+> timing L07.03.03: breaks 0.35 0.3 0.45; pause 0.3
 > timing L07.03.04: pause 0.7
 > timing L07.03.05: pause 0.6
 
 NARRATOR (tension): Monday. A letter goes round the office. The board resigns, or we may walk out [F016].
 NARRATOR (reveal): More than seven hundred people sign it. That's almost the whole company [F016].
-NARRATOR (calm): And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing [F018].
+NARRATOR (calm): And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing [F018]. He writes:
 NARRATOR (calm): "I deeply regret my participation in the board's actions [F018]."
 NARRATOR (irony): That's voting a man off the island, then swimming after him with a towel.
 
@@ -474,7 +474,7 @@ NARRATOR (calm): About the same again went on selling, and on running the office
 
 NARRATOR (reveal): And the biggest slice? A dollar forty-seven, to rebuild the kitchen [F066]. That's research.
 NARRATOR (calm): You knock down the wall. You build a bigger, smarter kitchen. You're so proud.
-NARRATOR (irony): Then the neighbour opens a better one. Pick up the hammer.
+NARRATOR (irony): Then the neighbour opens a better one. So you pick up the hammer, and start all over again.
 NARRATOR (tension, relaunch): And you can't stop. The day you stop, the customers cross the street.
 
 ### B09.03 · The receipt
@@ -487,11 +487,11 @@ NARRATOR (tension, relaunch): And you can't stop. The day you stop, the customer
 > show: Sarah Friar unrolls a receipt; badge reveal: "Sarah FRIAR"; the receipt leaves the restaurant, crosses the street and wraps itself around a passer-by
 > show: small label "Sarah Friar, January 2026" [F065]
 > sound: a receipt printer that never stops
-> timing L09.03.01: breaks 0.35; pause 0.5
+> timing L09.03.01: breaks 0.3 0.35; pause 0.3
 > timing L09.03.02: pause 0.55
 > timing L09.03.03: breaks 0.35; pause 0.5
 
-NARRATOR (calm): Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.
+NARRATOR (calm): Somebody has to watch the bill. That's Sarah Friar, the finance chief. She says:
 CH05 (calm): Compute is the scarcest resource in AI [F065].
 NARRATOR (calm): Compute means chips, and the machines around them. In other words: never enough ovens.
 
@@ -507,14 +507,14 @@ NARRATOR (calm): Compute means chips, and the machines around them. In other wor
 > beat L09.04.02: CH01 mimes it, arms up (male line)
 > beat L09.04.04: CH01 mimes it (male line)
 > beat L09.04.06: CH01 mimes it after a long pause (male line); the restaurant lights go out one by one
-> timing L09.04.01: breaks 0.35; pause 0.5
+> timing L09.04.01: breaks 0.4 0.4; pause 0.3
 > timing L09.04.02: pause 0.3
 > timing L09.04.04: pause 0.25
 > timing L09.04.05: pause 0.6
 > timing L09.04.06: pause 0.95
 > timing L09.04.07: breaks 0.35; pause 0.6
 
-NARRATOR (irony): We've no idea what their meetings sound like. So we made one up.
+NARRATOR (irony): We've no idea what their meetings sound like. So we made one up. Altman goes first:
 NARRATOR (reveal): "We made one dollar!"
 CH05 (irony): We spent two sixty [F027].
 NARRATOR (calm): "So we need more customers."
@@ -535,11 +535,11 @@ NARRATOR (question, relaunch): But somebody covers the missing dollar sixty. Who
 > sound: merry-go-round music
 > timing L10.01.01: breaks 0.45 0.35 0.3 0.2 0.25
 > timing L10.01.02: breaks 0.45; pause 0.7
-> timing L10.01.03: breaks 0.3; pause 0.6
+> timing L10.01.03: breaks 0.35; pause 0.6
 
 NARRATOR (calm): Investors do. And here's the strange part: some of them are also the suppliers. Welcome to the merry-go-round. First horse: Microsoft. Remember the landlord?
 NARRATOR (calm): In October 2025, he owned about twenty-seven percent of the restaurant [F028]. That same year, the restaurant's bills with him came to seventeen billion dollars, the leaked accounts say [F026].
-NARRATOR (irony): He owns a piece of the tenant. That's one way to keep the rent coming.
+NARRATOR (irony): So he owns a piece of the tenant, and the tenant pays him rent. That's one way to keep it coming.
 
 ### B10.02 · The same suitcase
 > where: the merry-go-round
@@ -555,14 +555,14 @@ NARRATOR (irony): He owns a piece of the tenant. That's one way to keep the rent
 > beat L10.02.05: the boy mimes it (male line)
 > sound: the music speeds up, then cuts on the photo
 > timing L10.02.01: breaks 0.2 0.3 0.3 0.3
-> timing L10.02.02: breaks 0.4 0.45; pause 0.7
+> timing L10.02.02: breaks 0.4 0.45 0.45 0.4; pause 0.3
 > timing L10.02.03: pause 0.3
 > timing L10.02.04: pause 0.2
 > timing L10.02.05: pause 0.6
 > timing L10.02.06: pause 0.7
 
 NARRATOR (calm): Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI [F049]. The plan was later scaled back [F049]. But look at how the money moves.
-NARRATOR (calm): What does OpenAI mostly run on? Nvidia chips [F049]. So the money can go out as an investment, and come back as an order.
+NARRATOR (calm): What does OpenAI mostly run on? Nvidia chips [F049]. So the money can go out as an investment, and come back as an order. Picture one suitcase of cash, going back and forth. A kid asks:
 NARRATOR (question): "Is it the same suitcase?"
 NARRATOR (calm): Yes.
 NARRATOR (question, relaunch): "So why's it worth more now?"
@@ -596,12 +596,12 @@ NARRATOR (reveal): That's a bubble: the price floats away from what the thing ca
 > show: Altman holds his own bubble at arm's length and looks at it; small label "Sam Altman, August 2025, via The Verge" [F060]
 > beat L10.04.02: CH01 mimes the first half, uneasy (male line)
 > beat L10.04.03: CH01 mimes the second half, eyes shining (male line)
-> timing L10.04.01: breaks 0.45; pause 0.5
+> timing L10.04.01: breaks 0.45 0.4; pause 0.5
 > timing L10.04.02: breaks 0.4; pause 0.5
 > timing L10.04.03: breaks 0.4; pause 0.7
 > timing L10.04.04: breaks 0.45; pause 0.6
 
-NARRATOR (question): And who said investors were getting carried away? In August 2025, this man [F060].
+NARRATOR (question): And who said investors were getting carried away? In August 2025: Sam Altman himself [F060].
 NARRATOR (calm): "Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes [F060]."
 NARRATOR (calm): "Is AI the most important thing to happen in a very long time? My opinion is also yes [F060]."
 NARRATOR (question, relaunch): The gum's real, and so is the air. How far can you blow?
@@ -641,7 +641,7 @@ NARRATOR (calm): Careful, though: that isn't money in the bank. Buy a hundredth 
 > timing L11.02.03: breaks 0.45; pause 0.6
 > timing L11.02.04: breaks 0.45; pause 0.5
 
-NARRATOR (calm): And the lid on the profits? Gone, since October 2025 [F071]. Now they're ordinary shares.
+NARRATOR (calm): And the lid, that limit on what investors can earn? Gone, since October 2025 [F071]. Now they're ordinary shares.
 NARRATOR (calm): But at the very top sits a little man with a whistle: the non-profit. It can still replace the whole board, any time it likes [F029].
 NARRATOR (irony): One detail: the referee and the players are mostly the same people. Altman included [F078].
 NARRATOR (tension, relaunch): So the donation box keeps the whistle. Somebody else gets the bill.
@@ -673,12 +673,12 @@ NARRATOR (irony): And since I started this sentence, which I'm saying slowly bec
 > show: sales sacks arrive late, small label "end of November 2026" [F036]; one notch; next door, the Anthropic building is now taller, small label "about 1.6 times OpenAI's pace, end of October · Fortune" [F052]; one notch
 > show: Altman holds out his hat, already more than half full of notes; the last investor reads the price tag, searches his pockets and adds a shirt button; notch
 > sound: a metal click for each notch
-> timing L12.02.01: breaks 0.45; pause 0.7
+> timing L12.02.01: breaks 0.35 0.6 0.45; pause 0.7
 > timing L12.02.02: breaks 0.45; pause 0.7
 > timing L12.02.03: breaks 0.35 0.3 0.45; pause 0.7
 > timing L12.02.04: breaks 0.3 0.3 0.3 0.45; pause 0.5
 
-NARRATOR (tension): The bill's reportedly about eighty percent over plan [F034]. Click.
+NARRATOR (tension): Now picture a needle, pointed at the bubble. With every piece of bad news, it moves one click closer. The bill's reportedly about eighty percent over plan [F034]. Click.
 NARRATOR (tension): Sales are growing, but almost a fifth behind forecast, says the Wall Street Journal [F036]. Click.
 NARRATOR (tension): And the building next door? Anthropic now sells more than OpenAI, Fortune says [F052]. Its kitchen is very hungry too [F074]. Still: click.
 NARRATOR (irony): So Altman passes the hat round. He wants up to twenty billion [F038]. In mid-December, the hat's filling. But it isn't full [F038]. Click.
@@ -713,12 +713,12 @@ NARRATOR (question, relaunch): The needle's a millimetre away. So that's it? Pop
 > show: on the rising road, a signpost: "stock market, 2027?" [F039]
 > show: the free-trial crowd walks past, phone in hand; label "1.2 billion people a week, per OpenAI" [F037]
 > beat L13.01.01: CH09 mimes "it'll burst" with his fingers
-> timing L13.01.01: breaks 0.3 0.55; pause 0.7
+> timing L13.01.01: breaks 0.5; pause 0.7
 > timing L13.01.02: breaks 0.45 0.35; pause 0.7
 > timing L13.01.03: breaks 0.45 0.35; pause 0.7
 > timing L13.01.04: pause 0.7
 
-NARRATOR (question): This gentleman says yes. He's seen it all before. But what if Altman's right?
+NARRATOR (question): Ask a man who's seen it all before, and he says yes. But what if Altman's right?
 NARRATOR (calm): One point two billion people use this thing every week [F037]. OpenAI reportedly expects its revenue to triple in 2027, to a hundred and five billion dollars [F035]. It'd still burn another forty [F035].
 NARRATOR (calm): So here's the bet. Designing a smarter kitchen costs the same, whether it feeds ten people or the whole planet. Fill enough tables with people who pay, and the kitchen pays for itself.
 NARRATOR (irony): If.
@@ -732,11 +732,11 @@ NARRATOR (irony): If.
 > silence: 0.5
 > show: the Blasé turns his back, checks nobody's looking, and types on his phone: "which way to the station?"
 > sound: a soft notification
-> timing L13.02.01: breaks 0.3; pause 0.7
+> timing L13.02.01: breaks 0.3 0.3; pause 0.7
 > timing L13.02.02: breaks 0.3; pause 0.5
 
-NARRATOR (irony): Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.
-NARRATOR (question, relaunch): And the professionals? Which road are they taking?
+NARRATOR (irony): And the man who's seen it all? He's still sure it'll burst. He just needs to ask ChatGPT the way home first.
+NARRATOR (question, relaunch): And the professionals? Do they believe in the pop, or in the bet?
 
 ## S14 · Z · Pop, or no pop?
 ### B14.01 · Behind the sofa

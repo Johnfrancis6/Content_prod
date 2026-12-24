@@ -16,7 +16,7 @@ BLOCKS = [
          N("coin", 700, 640, "@1+4.3", st="o", front=True, w=60, mv=[["@1+4.6", 0, 0], ["@1+4.9", 60, -70], ["@1+5.3", 150, 100]], until="@1+5.3"),
          N("door", 1480, 830, st="x", text="EXIT", val=[["@2+0.5", 0], ["@2+0.9", 1]]), *[N("crate", 60, -190, on=f"l{i}", front=True, size=.95, at=f"@2+{.75 + i * .34}", until=f"@2+{4.0 + i * .34}") for i in range(11)],
          *[N("crate", 58, -170, on=f"o{i}", front=True, size=.85, at="@2>-1.3", until="@3+0.5") for i in range(6)],
-         N("building", 1240, 900, st="s", w=420, val=[["@3-0.6", 60], ["@3+1.9", 520]]), E("sign", 1240, 330, "@3+0.7", st="s", text="ANTHROPIC", fill="#d97757", color="#ffffff", w=480, h=120, size=68, front=True)],
+         N("building", 1240, 900, st="s", w=420, val=[["@3-0.6", 60], ["@3+1.9", 520]]), E("sign", 1240, 330, "@3+0.7", st="s", text="ANTHROPIC", fill="#d97757", color="#ffffff", w=480, h=120, size=68, front=True), E("sign", 1240, 860, "@3~neighbour-0.1", st="s", text="new neighbour", w=430, h=90, size=52, front=True)],
   "shots": [ck, S("B-0.05", "wide", [960, 580], "the counter opens", push=.05, zoom=1.05), S("@1+2.4", "medium", [680, 680], "plug in, pay", zoom=1.7, push=.05), S("@1+5.4", "medium", [1060, 620], "first customers", zoom=1.4, tempo="fast"), S("@2-0.15", "wide", [1080, 580], "eleven handshakes, faster and faster", st="x", zoom=1.12, trans="whip"),
             S("@2+2.4", "medium", [860, 640], "his hand hurts", st="x", zoom=1.6, push=.06), S("@2>-0.6", "wide", [1000, 560], "the boxes become a building", st="s", zoom=1.0), S("@3+1.9", "medium", [1000, 560], "keep an eye on it", st="s", zoom=1.15, push=.06)]},
 ]

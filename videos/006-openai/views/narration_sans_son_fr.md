@@ -1,10 +1,10 @@
-# 006-openai · Narration sans son : 19 phrases à valider
+# 006-openai · Narration sans son : 19 phrases (validées par Franco, « je valide », 24/12/2026)
 
 Ta demande (2026-12-24) : « adapter la redaction a un recit sans sons. Une narration captivante , des partie expliquer clairement ».
 
 J'ai relu les 140 phrases comme si on écoutait la vidéo sans image, sans bruit et sans musique. 121 ne changent pas, accroche comprise. Aucun fait ni chiffre nouveau. Tes blagues et les dialogues inventés restent. La vidéo s'allonge d'environ 40 secondes (estimation).
 
-**Rien n'est enregistré avant ton OK.** Pour refuser une phrase, donne son numéro.
+Enregistrées dans la version 9 du script et montrées dans l’animatic v5.
 
 ## 1. Dire ce que veut dire « le grand fauteuil »  (1:48, L03.02.01)
 - Avant : Et quand il faut trouver des milliards, une nouvelle question entre dans la pièce. Qui prend le grand fauteuil ?

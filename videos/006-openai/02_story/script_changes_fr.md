@@ -62,3 +62,7 @@
 
 ## Faits ajoutés
 F065 à F079 dans `facts.json` (F079 = calcul « un peu plus de deux ans »).
+
+## Version 9 (24/12/2026)
+
+19 phrases de plus, pour un récit qui se comprend sans aucun son d'ambiance. Avant / après : `views/narration_sans_son_fr.md`. Validées par Franco : « je valide ».

@@ -1,16 +1,16 @@
 {
  "video": "006-openai",
- "script_version": 8,
+ "script_version": 9,
  "date": "2026-12-24",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
  "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
  "vo1_max_wer": 0.03,
  "first_seed": 1235,
  "throughput": {
-  "takes": 14,
-  "compute_s": 251,
-  "audio_s": 109,
-  "x_real_time": 2.3,
+  "takes": 38,
+  "compute_s": 828,
+  "audio_s": 251,
+  "x_real_time": 3.3,
   "where": "session container, 4 CPU, no GPU, in the background"
  },
  "lines": [
@@ -637,27 +637,32 @@
    "id": "L03.02.01",
    "speaker": "NARRATOR",
    "tone": "question",
-   "text": "And when somebody has to find billions, a new question walks in. Who gets the big chair?",
-   "spoken": "And when somebody has to find billions, a new question walks in. Who gets the big chair?",
+   "text": "And when somebody has to find billions, a new question walks in. Who's in charge? Who gets the big chair?",
+   "spoken": "And when somebody has to find billions, a new question walks in. Who's in charge? Who gets the big chair?",
    "ref_clip": "NARRATOR_question.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.02.01.wav",
-   "take": 1,
-   "take_file": "old/L03.02.01.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "n_77/L03.02.01.wav",
+   "seed": 77,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.041
+     "f0_ratio": 0.914
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.044
     }
    ],
-   "duration_s": 5.115,
-   "words_per_s": 3.34,
-   "heard": "And when somebody has to find billions, a new question walks in, who gets the big chair?",
+   "duration_s": 6.699,
+   "words_per_s": 3.09,
+   "heard": "And when somebody has to find billions, a new question walks in. Who's in charge? Who gets the big chair?",
    "wer": 0.0,
-   "f0_ratio": 1.041,
-   "end_db": -20.6,
+   "f0_ratio": 1.044,
+   "end_db": -50.1,
    "retake": false,
    "status": "ok"
   },
@@ -890,8 +895,8 @@
    "id": "L04.01.02",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "The answer is a lid. OpenAI creates a company, under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
-   "spoken": "The answer is a lid. OpenAI creates a company, under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
+   "text": "The answer is a lid. OpenAI creates a company, under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit. An investor asks:",
+   "spoken": "The answer is a lid. OpenAI creates a company, under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit. An investor asks:",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.01.02.wav",
@@ -902,15 +907,20 @@
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.972
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.944
     }
    ],
-   "duration_s": 9.121,
-   "words_per_s": 3.16,
-   "heard": "The answer is a lid. OpenAI creates a company under the nonprofit investors can earn money up to a limit. Anything above it goes to the nonprofit.",
+   "duration_s": 10.96,
+   "words_per_s": 3.0,
+   "heard": "The answer is a lid. OpenAI creates a company under the non-profit. Investors can earn money up to a limit. Anything above it goes to the non-profit. An investor asks...",
    "wer": 0.0,
-   "f0_ratio": 0.972,
-   "end_db": -40.7,
+   "f0_ratio": 0.983,
+   "end_db": -45.0,
    "retake": false,
    "status": "ok"
   },
@@ -1034,27 +1044,32 @@
    "id": "L04.02.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Microsoft likes the sound of that. It puts in one billion dollars.",
-   "spoken": "Microsoft likes the sound of that. It puts in one billion dollars.",
+   "text": "In other words: ten dollars can bring back a thousand, and not one more. Microsoft likes the sound of that. It puts in one billion dollars.",
+   "spoken": "In other words: ten dollars can bring back a thousand, and not one more. Microsoft likes the sound of that. It puts in one billion dollars.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.02.01.wav",
    "take": 1,
-   "take_file": "old/L04.02.01.wav",
+   "take_file": "n_1235/L04.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.989
+     "f0_ratio": 0.938
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.906
     }
    ],
-   "duration_s": 3.753,
-   "words_per_s": 2.84,
-   "heard": "Microsoft likes the sound of that. It puts in one billion dollars.",
+   "duration_s": 8.398,
+   "words_per_s": 3.06,
+   "heard": "In other words, $10 can bring back a thousand, and not one more. Microsoft likes the sound of that. It puts in $1 billion.",
    "wer": 0.0,
-   "f0_ratio": 0.989,
-   "end_db": -13.9,
+   "f0_ratio": 0.938,
+   "end_db": -24.0,
    "retake": false,
    "status": "ok"
   },
@@ -1090,27 +1105,32 @@
    "id": "L04.03.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "And Altman unwraps a piece of gum. From now on, watch two things.",
-   "spoken": "And Altman unwraps a piece of gum. From now on, watch two things.",
+   "text": "And Altman unwraps a piece of gum, and blows a bubble. From now on, remember two things: the box, and the bubble.",
+   "spoken": "And Altman unwraps a piece of gum, and blows a bubble. From now on, remember two things: the box, and the bubble.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.03.01.wav",
-   "take": 1,
-   "take_file": "old/L04.03.01.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "n_77/L04.03.01.wav",
+   "seed": 77,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.933
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.983
     }
    ],
-   "duration_s": 4.381,
-   "words_per_s": 2.98,
-   "heard": "and Altman unwraps a piece of gum. From now on, watch two things.",
+   "duration_s": 6.918,
+   "words_per_s": 3.27,
+   "heard": "and Altman unwraps a piece of gum and blows a bubble. From now on, remember two things, the box and the bubble.",
    "wer": 0.0,
-   "f0_ratio": 0.933,
-   "end_db": -16.6,
+   "f0_ratio": 0.983,
+   "end_db": -50.7,
    "retake": false,
    "status": "ok"
   },
@@ -1230,27 +1250,32 @@
    "id": "L05.01.02",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "Behind the counter, though, the exit is getting busy. Eleven employees leave to start their own company.",
-   "spoken": "Behind the counter, though, the exit is getting busy. Eleven employees leave to start their own company.",
+   "text": "But inside OpenAI, the exit is getting busy. Eleven employees leave to start their own company.",
+   "spoken": "But inside OpenAI, the exit is getting busy. Eleven employees leave to start their own company.",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.01.02.wav",
    "take": 1,
-   "take_file": "old/L05.01.02.wav",
+   "take_file": "n_1235/L05.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.994
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.047
     }
    ],
-   "duration_s": 5.452,
-   "words_per_s": 3.1,
-   "heard": "Behind the counter though, the exit is getting busy. 11 employees leave to start their own company.",
+   "duration_s": 5.843,
+   "words_per_s": 2.81,
+   "heard": "But inside OpenAI, the exit is getting busy. 11 employees leave to start their own company.",
    "wer": 0.0,
-   "f0_ratio": 0.994,
-   "end_db": -20.9,
+   "f0_ratio": 1.041,
+   "end_db": -36.3,
    "retake": false,
    "status": "ok"
   },
@@ -1258,27 +1283,32 @@
    "id": "L05.01.03",
    "speaker": "NARRATOR",
    "tone": "tension",
-   "text": "They call it Anthropic. Keep an eye on that building.",
-   "spoken": "They call it Anthropic. Keep an eye on that building.",
+   "text": "They call it Anthropic. Remember that name. It's the new neighbour.",
+   "spoken": "They call it Anthropic. Remember that name. It's the new neighbour.",
    "ref_clip": "NARRATOR_tension.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.01.03.wav",
    "take": 1,
-   "take_file": "old/L05.01.03.wav",
+   "take_file": "n_1235/L05.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.116
+     "f0_ratio": 1.245
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.256
     }
    ],
-   "duration_s": 2.961,
-   "words_per_s": 3.32,
-   "heard": "They call it anthropic. Keep an eye on that building.",
+   "duration_s": 3.868,
+   "words_per_s": 2.79,
+   "heard": "they call it anthropic. Remember that name? It's the new neighbor.",
    "wer": 0.0,
-   "f0_ratio": 1.116,
-   "end_db": -20.9,
+   "f0_ratio": 1.245,
+   "end_db": -61.4,
    "retake": false,
    "status": "ok"
   },
@@ -1594,27 +1624,32 @@
    "id": "L07.02.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "So somebody has to wear the cap. On Friday, the technology chief. By Sunday, the former boss of a video-streaming site.",
-   "spoken": "So somebody has to wear the cap. On Friday, the technology chief. By Sunday, the former boss of a video-streaming site.",
+   "text": "So somebody else has to be the boss. On Friday, it's the technology chief. By Sunday, it's the former boss of a video-streaming site.",
+   "spoken": "So somebody else has to be the boss. On Friday, it's the technology chief. By Sunday, it's the former boss of a video-streaming site.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.02.01.wav",
    "take": 1,
-   "take_file": "old/L07.02.01.wav",
+   "take_file": "n_1235/L07.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.11
+     "f0_ratio": 0.991
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.017
     }
    ],
-   "duration_s": 6.169,
-   "words_per_s": 3.48,
-   "heard": "so somebody has to wear the cap. On Friday, the technology chief, by Sunday, the former boss of a video streaming site.",
+   "duration_s": 7.554,
+   "words_per_s": 3.2,
+   "heard": "So somebody else has to be the boss. On Friday, it's the technology chief. By Sunday, it's the former boss of a video streaming site.",
    "wer": 0.0,
-   "f0_ratio": 1.11,
-   "end_db": -16.5,
+   "f0_ratio": 0.991,
+   "end_db": -48.0,
    "retake": false,
    "status": "ok"
   },
@@ -1706,28 +1741,33 @@
    "id": "L07.03.03",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing.",
-   "spoken": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing.",
+   "text": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing. He writes:",
+   "spoken": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing. He writes:",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.03.03.wav",
    "take": 1,
-   "take_file": "old/L07.03.03.wav",
-   "seed": 1237,
+   "take_file": "n_1235/L07.03.03.wav",
+   "seed": 1235,
    "candidates": [
     {
-     "seed": 1237,
+     "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.041
+     "f0_ratio": 0.977
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.977
     }
    ],
-   "duration_s": 5.324,
-   "words_per_s": 3.33,
-   "heard": "and one name makes everybody look twice. Ilya Sutskever, he sat on the board that did the firing.",
+   "duration_s": 6.425,
+   "words_per_s": 3.22,
+   "heard": "and one name makes everybody look twice, Ilya Sutskever. He sat on the board that did the firing. He writes.",
    "wer": 0.0,
-   "f0_ratio": 1.041,
-   "end_db": -19.0,
-   "retake": true,
+   "f0_ratio": 0.977,
+   "end_db": -21.4,
+   "retake": false,
    "status": "ok"
   },
   {
@@ -2324,27 +2364,32 @@
    "id": "L09.02.03",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "Then the neighbour opens a better one. Pick up the hammer.",
-   "spoken": "Then the neighbour opens a better one. Pick up the hammer.",
+   "text": "Then the neighbour opens a better one. So you pick up the hammer, and start all over again.",
+   "spoken": "Then the neighbour opens a better one. So you pick up the hammer, and start all over again.",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.02.03.wav",
-   "take": 1,
-   "take_file": "old/L09.02.03.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "n_77/L09.02.03.wav",
+   "seed": 77,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.069
+     "f0_ratio": 1.136
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.955
     }
    ],
-   "duration_s": 2.99,
-   "words_per_s": 3.81,
-   "heard": "Then the neighbor opens a better one. Pick up the hammer.",
+   "duration_s": 5.44,
+   "words_per_s": 3.35,
+   "heard": "then the neighbor opens a better one. So you pick up the hammer and start all over again.",
    "wer": 0.0,
-   "f0_ratio": 1.069,
-   "end_db": -18.0,
+   "f0_ratio": 0.955,
+   "end_db": -18.7,
    "retake": false,
    "status": "ok"
   },
@@ -2380,27 +2425,32 @@
    "id": "L09.03.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.",
-   "spoken": "Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.",
+   "text": "Somebody has to watch the bill. That's Sarah Friar, the finance chief. She says:",
+   "spoken": "Somebody has to watch the bill. That's Sarah Friar, the finance chief. She says:",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.03.01.wav",
    "take": 1,
-   "take_file": "old/L09.03.01.wav",
+   "take_file": "n_1235/L09.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.994
+     "f0_ratio": 1.078
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.891
     }
    ],
-   "duration_s": 4.1,
-   "words_per_s": 2.94,
-   "heard": "somebody has to hold the receipt. Meet Sarah Fryer, the finance chief.",
+   "duration_s": 4.564,
+   "words_per_s": 3.07,
+   "heard": "somebody has to watch the bill. That's Sarah Fryer, the finance chief. She says...",
    "wer": 0.0,
-   "f0_ratio": 0.994,
-   "end_db": -16.4,
+   "f0_ratio": 1.078,
+   "end_db": -69.5,
    "retake": false,
    "status": "ok"
   },
@@ -2464,27 +2514,32 @@
    "id": "L09.04.01",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "We've no idea what their meetings sound like. So we made one up.",
-   "spoken": "We've no idea what their meetings sound like. So we made one up.",
+   "text": "We've no idea what their meetings sound like. So we made one up. Altman goes first:",
+   "spoken": "We've no idea what their meetings sound like. So we made one up. Altman goes first:",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.01.wav",
    "take": 1,
-   "take_file": "old/L09.04.01.wav",
+   "take_file": "n_1235/L09.04.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.966
+     "f0_ratio": 0.989
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.132
     }
    ],
-   "duration_s": 3.42,
-   "words_per_s": 3.8,
-   "heard": "We've no idea what their meetings sound like, so we made one up.",
+   "duration_s": 4.662,
+   "words_per_s": 3.36,
+   "heard": "We've no idea what their meetings sound like. So we made one up. Altman goes first.",
    "wer": 0.0,
-   "f0_ratio": 0.966,
-   "end_db": -22.6,
+   "f0_ratio": 0.989,
+   "end_db": -32.5,
    "retake": false,
    "status": "ok"
   },
@@ -2719,27 +2774,32 @@
    "id": "L10.01.03",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "He owns a piece of the tenant. That's one way to keep the rent coming.",
-   "spoken": "He owns a piece of the tenant. That's one way to keep the rent coming.",
+   "text": "So he owns a piece of the tenant, and the tenant pays him rent. That's one way to keep it coming.",
+   "spoken": "So he owns a piece of the tenant, and the tenant pays him rent. That's one way to keep it coming.",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.01.03.wav",
-   "take": 1,
-   "take_file": "old/L10.01.03.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "n_77/L10.01.03.wav",
+   "seed": 77,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.006
+     "f0_ratio": 1.097
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.012
     }
    ],
-   "duration_s": 3.401,
-   "words_per_s": 4.24,
-   "heard": "He owns a piece of the tenant. That's one way to keep the rent coming.",
+   "duration_s": 4.647,
+   "words_per_s": 4.54,
+   "heard": "So he owns a piece of the tenant and the tenant pays him rent. That's one way to keep it coming.",
    "wer": 0.0,
-   "f0_ratio": 1.006,
-   "end_db": -21.4,
+   "f0_ratio": 1.012,
+   "end_db": -50.0,
    "retake": false,
    "status": "ok"
   },
@@ -2775,27 +2835,32 @@
    "id": "L10.02.02",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order.",
-   "spoken": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order.",
+   "text": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order. Picture one suitcase of cash, going back and forth. A kid asks:",
+   "spoken": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order. Picture one suitcase of cash, going back and forth. A kid asks:",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.02.02.wav",
-   "take": 1,
-   "take_file": "old/L10.02.02.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "n_77/L10.02.02.wav",
+   "seed": 77,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.906
+     "f0_ratio": 1.02
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.006
     }
    ],
-   "duration_s": 6.615,
-   "words_per_s": 3.54,
-   "heard": "What does OpenAI mostly run on? Invidia chips, so the money can go out as an investment and come back as an order.",
+   "duration_s": 11.336,
+   "words_per_s": 3.15,
+   "heard": "What does OpenAI mostly run on? Invidia chips so the money can go out as an investment and come back as an order. Picture one suitcase of cash going back and forth. A kid asks.",
    "wer": 0.0,
-   "f0_ratio": 0.906,
-   "end_db": -20.5,
+   "f0_ratio": 1.006,
+   "end_db": -25.5,
    "retake": false,
    "status": "ok"
   },
@@ -3001,27 +3066,32 @@
    "id": "L10.04.01",
    "speaker": "NARRATOR",
    "tone": "question",
-   "text": "And who said investors were getting carried away? In August 2025, this man.",
-   "spoken": "And who said investors were getting carried away? In August twenty twenty-five, this man.",
+   "text": "And who said investors were getting carried away? In August 2025: Sam Altman himself.",
+   "spoken": "And who said investors were getting carried away? In August twenty twenty-five: Sam Altman himself.",
    "ref_clip": "NARRATOR_question.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.04.01.wav",
-   "take": 1,
-   "take_file": "old/L10.04.01.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "n_77/L10.04.01.wav",
+   "seed": 77,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.023
+     "f0_ratio": 0.917
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.969
     }
    ],
-   "duration_s": 5.351,
-   "words_per_s": 2.86,
-   "heard": "And who said investors were getting carried away? In August 2025, this man…",
+   "duration_s": 5.708,
+   "words_per_s": 2.9,
+   "heard": "And who said investors were getting carried away? In August 2025, Sam Altman himself.",
    "wer": 0.0,
-   "f0_ratio": 1.023,
-   "end_db": -11.8,
+   "f0_ratio": 0.969,
+   "end_db": -33.3,
    "retake": false,
    "status": "ok"
   },
@@ -3199,27 +3269,32 @@
    "id": "L11.02.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "And the lid on the profits? Gone, since October 2025. Now they're ordinary shares.",
-   "spoken": "And the lid on the profits? Gone, since October twenty twenty-five. Now they're ordinary shares.",
+   "text": "And the lid, that limit on what investors can earn? Gone, since October 2025. Now they're ordinary shares.",
+   "spoken": "And the lid, that limit on what investors can earn? Gone, since October twenty twenty-five. Now they're ordinary shares.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.02.01.wav",
    "take": 1,
-   "take_file": "old/L11.02.01.wav",
+   "take_file": "n_1235/L11.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.871
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.925
     }
    ],
-   "duration_s": 5.575,
-   "words_per_s": 2.93,
-   "heard": "and the lid on the profits? Gone since October 2025. Now they're ordinary shares.",
+   "duration_s": 6.689,
+   "words_per_s": 2.99,
+   "heard": "And the lid, that limit on what investors can earn, gone since October 2025. Now they're ordinary shares.",
    "wer": 0.0,
-   "f0_ratio": 0.871,
-   "end_db": -15.2,
+   "f0_ratio": 1.035,
+   "end_db": -20.8,
    "retake": false,
    "status": "ok"
   },
@@ -3371,29 +3446,34 @@
    "id": "L12.02.01",
    "speaker": "NARRATOR",
    "tone": "tension",
-   "text": "The bill's reportedly about eighty percent over plan. Click.",
-   "spoken": "The bill's reportedly about eighty percent over plan. Click.",
+   "text": "Now picture a needle, pointed at the bubble. With every piece of bad news, it moves one click closer. The bill's reportedly about eighty percent over plan. Click.",
+   "spoken": "Now picture a needle, pointed at the bubble. With every piece of bad news, it moves one click closer. The bill's reportedly about eighty percent over plan. Click.",
    "ref_clip": "NARRATOR_tension.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.02.01.wav",
    "take": 1,
-   "take_file": "old/L12.02.01.wav",
+   "take_file": "n_1235/L12.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
-     "wer": 0.0,
-     "f0_ratio": 1.159
+     "wer": 0.036,
+     "f0_ratio": 1.056
+    },
+    {
+     "seed": 77,
+     "wer": 0.036,
+     "f0_ratio": 1.066
     }
    ],
-   "duration_s": 3.264,
-   "words_per_s": 2.91,
-   "heard": "The bill's reportedly about 80% over plan. Click.",
-   "wer": 0.0,
-   "f0_ratio": 1.159,
-   "end_db": -19.4,
-   "retake": false,
-   "status": "ok"
+   "duration_s": 9.271,
+   "words_per_s": 3.31,
+   "heard": "now picture a needle pointed at the bubble with every piece of bad news it moves one click closer the bill's reportedly about 80 percent over plan",
+   "wer": 0.036,
+   "f0_ratio": 1.056,
+   "end_db": -0.9,
+   "retake": true,
+   "status": "flagged"
   },
   {
    "id": "L12.02.02",
@@ -3567,28 +3647,33 @@
    "id": "L13.01.01",
    "speaker": "NARRATOR",
    "tone": "question",
-   "text": "This gentleman says yes. He's seen it all before. But what if Altman's right?",
-   "spoken": "This gentleman says yes. He's seen it all before. But what if Altman's right?",
+   "text": "Ask a man who's seen it all before, and he says yes. But what if Altman's right?",
+   "spoken": "Ask a man who's seen it all before, and he says yes. But what if Altman's right?",
    "ref_clip": "NARRATOR_question.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.01.01.wav",
    "take": 1,
-   "take_file": "old/L13.01.01.wav",
-   "seed": 1237,
+   "take_file": "n_1235/L13.01.01.wav",
+   "seed": 1235,
    "candidates": [
     {
-     "seed": 1237,
+     "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.026
+     "f0_ratio": 0.933
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.922
     }
    ],
-   "duration_s": 5.852,
-   "words_per_s": 2.7,
-   "heard": "This gentleman says yes, he's seen it all before, but what if Altman's right?",
+   "duration_s": 4.712,
+   "words_per_s": 3.96,
+   "heard": "Ask a man who's seen it all before, and he says yes, but what if Altman's right?",
    "wer": 0.0,
-   "f0_ratio": 1.026,
-   "end_db": -17.4,
-   "retake": true,
+   "f0_ratio": 0.933,
+   "end_db": -23.7,
+   "retake": false,
    "status": "ok"
   },
   {
@@ -3679,27 +3764,32 @@
    "id": "L13.02.01",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
-   "spoken": "Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
+   "text": "And the man who's seen it all? He's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
+   "spoken": "And the man who's seen it all? He's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.02.01.wav",
    "take": 1,
-   "take_file": "old/L13.02.01.wav",
+   "take_file": "n_1235/L13.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.075
+     "f0_ratio": 1.289
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.304
     }
    ],
-   "duration_s": 4.911,
-   "words_per_s": 3.21,
-   "heard": "Our friends still sure it'll burst, he just needs to ask ChatGPT the way home first.",
+   "duration_s": 6.044,
+   "words_per_s": 3.47,
+   "heard": "and the man who's seen it all, he's still sure it'll burst. He just needs to ask Chat GPT the way home first.",
    "wer": 0.0,
-   "f0_ratio": 1.075,
-   "end_db": -18.1,
+   "f0_ratio": 1.289,
+   "end_db": -58.7,
    "retake": false,
    "status": "ok"
   },
@@ -3707,27 +3797,32 @@
    "id": "L13.02.02",
    "speaker": "NARRATOR",
    "tone": "question",
-   "text": "And the professionals? Which road are they taking?",
-   "spoken": "And the professionals? Which road are they taking?",
+   "text": "And the professionals? Do they believe in the pop, or in the bet?",
+   "spoken": "And the professionals? Do they believe in the pop, or in the bet?",
    "ref_clip": "NARRATOR_question.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.02.02.wav",
-   "take": 1,
-   "take_file": "old/L13.02.02.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "n_77/L13.02.02.wav",
+   "seed": 77,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.189
+     "f0_ratio": 1.136
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.053
     }
    ],
-   "duration_s": 2.579,
-   "words_per_s": 3.14,
-   "heard": "and the professionals, which road are they taking?",
+   "duration_s": 3.532,
+   "words_per_s": 3.67,
+   "heard": "and the professionals, do they believe in the pop or in the bet?",
    "wer": 0.0,
-   "f0_ratio": 1.189,
-   "end_db": -18.5,
+   "f0_ratio": 1.053,
+   "end_db": -47.1,
    "retake": false,
    "status": "ok"
   },
