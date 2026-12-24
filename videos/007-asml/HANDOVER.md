@@ -19,7 +19,7 @@ Limits: French with Franco, short and simple; files in English; branch `claude/z
 - **Characters drawn** (look `sticker3`): cn-engineer ("Bob"), hiroo-kinoshita, christophe-fouquet; companies asml, zeiss, intel, canon, nikon. Sheets: Drive `channel/characters/v12-asml/`. Approved, `franco_ok`.
 
 ## Next step (same session, "007-asml · B 1")
-1. P: Cloudflare 4006 at 00:22 UTC on 24 Dec. Retry about hourly: `system/bin/wd-image gen 007-asml --kind thumb --prompt <path of A.txt> --out <file>` (`--prompt` takes a file path), or `wd-image import` his Gemini images. Check letters, `wd-image check`, 168 px test, show him, record P.
+1. P: Cloudflare 4006 at every try up to 05:27 UTC on 24 Dec; hourly retries stopped, Franco offered Gemini. Retry when he asks: `system/bin/wd-image gen 007-asml --kind thumb --prompt <path of A.txt> --out <file>` (`--prompt` takes a file path), or `wd-image import` his Gemini images. Check letters, `wd-image check`, 168 px test, show him, record P.
 2. When P is in: open "007-asml · C 1" (script, block C).
 
 ## Open for Franco
