@@ -1,4 +1,4 @@
-# 006-openai · V3 : narration v8 + animatic v3 (à valider par Franco)
+# 006-openai · V3 : narration v8 + animatic v3 (validé le 24/12/2026 ; 19 phrases changées ensuite : `narration_sans_son_fr.md`)
 
 ## À regarder
 - **Animatic v3 complet, voix et bruitages** (13 min 44 s, 540p) : https://drive.google.com/file/d/1A_xjjPy136DsIDUIee-e4C5PjrSQwxDQ/view

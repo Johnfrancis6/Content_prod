@@ -1,6 +1,6 @@
 {
  "video": "006-openai",
- "version": 8,
+ "version": 9,
  "locked": true,
  "sections": [
   {
@@ -640,14 +640,15 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "And when somebody has to find billions, a new question walks in. Who gets the big chair?",
+       "text": "And when somebody has to find billions, a new question walks in. Who's in charge? Who gets the big chair?",
        "facts": [
         "F070"
        ],
        "keywords": [],
-       "words": 17,
+       "words": 20,
        "breaks": [
-        0.35
+        0.35,
+        0.25
        ],
        "pause_s": 0.7
       },
@@ -859,20 +860,21 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The answer is a lid. OpenAI creates a company, under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
+       "text": "The answer is a lid. OpenAI creates a company, under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit. An investor asks:",
        "facts": [
         "F008",
         "F009",
         "F067"
        ],
        "keywords": [],
-       "words": 27,
+       "words": 30,
        "breaks": [
         0.45,
         0.3,
-        0.3
+        0.3,
+        0.5
        ],
-       "pause_s": 0.6
+       "pause_s": 0.35
       },
       {
        "id": "L04.01.03",
@@ -960,13 +962,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Microsoft likes the sound of that. It puts in one billion dollars.",
+       "text": "In other words: ten dollars can bring back a thousand, and not one more. Microsoft likes the sound of that. It puts in one billion dollars.",
        "facts": [
+        "F009",
         "F010"
        ],
        "keywords": [],
-       "words": 12,
+       "words": 26,
        "breaks": [
+        0.5,
         0.3
        ],
        "pause_s": 0.5
@@ -1023,12 +1027,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And Altman unwraps a piece of gum. From now on, watch two things.",
+       "text": "And Altman unwraps a piece of gum, and blows a bubble. From now on, remember two things: the box, and the bubble.",
        "facts": [],
        "keywords": [],
-       "words": 13,
+       "words": 22,
        "breaks": [
-        0.4
+        0.45
        ],
        "pause_s": 0.45
       },
@@ -1143,12 +1147,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Behind the counter, though, the exit is getting busy. Eleven employees leave to start their own company.",
+       "text": "But inside OpenAI, the exit is getting busy. Eleven employees leave to start their own company.",
        "facts": [
         "F044"
        ],
        "keywords": [],
-       "words": 17,
+       "words": 16,
        "breaks": [
         0.45
        ]
@@ -1159,14 +1163,15 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "They call it Anthropic. Keep an eye on that building.",
+       "text": "They call it Anthropic. Remember that name. It's the new neighbour.",
        "facts": [
         "F044"
        ],
        "keywords": [],
-       "words": 10,
+       "words": 11,
        "breaks": [
-        0.45
+        0.4,
+        0.3
        ]
       }
      ]
@@ -1480,14 +1485,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So somebody has to wear the cap. On Friday, the technology chief. By Sunday, the former boss of a video-streaming site.",
+       "text": "So somebody else has to be the boss. On Friday, it's the technology chief. By Sunday, it's the former boss of a video-streaming site.",
        "facts": [
         "F069"
        ],
        "keywords": [],
-       "words": 21,
+       "words": 24,
        "breaks": [
-        0.3,
+        0.35,
         0.3
        ],
        "pause_s": 0.5
@@ -1587,17 +1592,18 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing.",
+       "text": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing. He writes:",
        "facts": [
         "F018"
        ],
        "keywords": [],
-       "words": 18,
+       "words": 20,
        "breaks": [
         0.35,
-        0.3
+        0.3,
+        0.45
        ],
-       "pause_s": 0.5
+       "pause_s": 0.3
       },
       {
        "id": "L07.03.04",
@@ -2131,10 +2137,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Then the neighbour opens a better one. Pick up the hammer.",
+       "text": "Then the neighbour opens a better one. So you pick up the hammer, and start all over again.",
        "facts": [],
        "keywords": [],
-       "words": 11,
+       "words": 18,
        "breaks": [
         0.4
        ],
@@ -2190,14 +2196,15 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.",
+       "text": "Somebody has to watch the bill. That's Sarah Friar, the finance chief. She says:",
        "facts": [],
        "keywords": [],
-       "words": 12,
+       "words": 14,
        "breaks": [
+        0.3,
         0.35
        ],
-       "pause_s": 0.5
+       "pause_s": 0.3
       },
       {
        "id": "L09.03.02",
@@ -2277,14 +2284,15 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "We've no idea what their meetings sound like. So we made one up.",
+       "text": "We've no idea what their meetings sound like. So we made one up. Altman goes first:",
        "facts": [],
        "keywords": [],
-       "words": 13,
+       "words": 16,
        "breaks": [
-        0.35
+        0.4,
+        0.4
        ],
-       "pause_s": 0.5
+       "pause_s": 0.3
       },
       {
        "id": "L09.04.02",
@@ -2445,12 +2453,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "He owns a piece of the tenant. That's one way to keep the rent coming.",
+       "text": "So he owns a piece of the tenant, and the tenant pays him rent. That's one way to keep it coming.",
        "facts": [],
        "keywords": [],
-       "words": 15,
+       "words": 21,
        "breaks": [
-        0.3
+        0.35
        ],
        "pause_s": 0.6
       }
@@ -2524,17 +2532,19 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order.",
+       "text": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order. Picture one suitcase of cash, going back and forth. A kid asks:",
        "facts": [
         "F049"
        ],
        "keywords": [],
-       "words": 23,
+       "words": 35,
        "breaks": [
         0.4,
-        0.45
+        0.45,
+        0.45,
+        0.4
        ],
-       "pause_s": 0.7
+       "pause_s": 0.3
       },
       {
        "id": "L10.02.03",
@@ -2703,14 +2713,15 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "And who said investors were getting carried away? In August 2025, this man.",
+       "text": "And who said investors were getting carried away? In August 2025: Sam Altman himself.",
        "facts": [
         "F060"
        ],
        "keywords": [],
-       "words": 13,
+       "words": 14,
        "breaks": [
-        0.45
+        0.45,
+        0.4
        ],
        "pause_s": 0.5
       },
@@ -2900,12 +2911,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And the lid on the profits? Gone, since October 2025. Now they're ordinary shares.",
+       "text": "And the lid, that limit on what investors can earn? Gone, since October 2025. Now they're ordinary shares.",
        "facts": [
         "F071"
        ],
        "keywords": [],
-       "words": 14,
+       "words": 18,
        "breaks": [
         0.35,
         0.3
@@ -3074,13 +3085,15 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "The bill's reportedly about eighty percent over plan. Click.",
+       "text": "Now picture a needle, pointed at the bubble. With every piece of bad news, it moves one click closer. The bill's reportedly about eighty percent over plan. Click.",
        "facts": [
         "F034"
        ],
        "keywords": [],
-       "words": 9,
+       "words": 28,
        "breaks": [
+        0.35,
+        0.6,
         0.45
        ],
        "pause_s": 0.7
@@ -3279,13 +3292,12 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "This gentleman says yes. He's seen it all before. But what if Altman's right?",
+       "text": "Ask a man who's seen it all before, and he says yes. But what if Altman's right?",
        "facts": [],
        "keywords": [],
-       "words": 14,
+       "words": 17,
        "breaks": [
-        0.3,
-        0.55
+        0.5
        ],
        "pause_s": 0.7
       },
@@ -3366,11 +3378,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
+       "text": "And the man who's seen it all? He's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
        "facts": [],
        "keywords": [],
-       "words": 16,
+       "words": 22,
        "breaks": [
+        0.3,
         0.3
        ],
        "pause_s": 0.7
@@ -3381,10 +3394,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "And the professionals? Which road are they taking?",
+       "text": "And the professionals? Do they believe in the pop, or in the bet?",
        "facts": [],
        "keywords": [],
-       "words": 8,
+       "words": 13,
        "breaks": [
         0.3
        ],
@@ -3620,9 +3633,9 @@
   }
  ],
  "stats": {
-  "words": 2071,
+  "words": 2173,
   "dialogue_share": 0.008,
-  "est_duration_s": 820.475,
+  "est_duration_s": 858.725,
   "wpm_used": 160
  }
 }

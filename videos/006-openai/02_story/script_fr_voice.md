@@ -1,6 +1,6 @@
 # 006 · Texte français parlé — « Sam Altman's $45 Billion Problem »
 
-*Version 8 (24/12/2026) : 14 phrases raffinées, liste dans `script_changes_fr.md`.*
+*Version 9 (24/12/2026) : 14 phrases raffinées (`script_changes_fr.md`), puis 19 pour un récit sans son (`views/narration_sans_son_fr.md`).*
 
 *Pour Franco : c'est le texte exact que diront les voix françaises. Aucune voix française n'est faite avant ton OK. 140 phrases, une pour chaque phrase anglaise (même numéro), nombres en toutes lettres, sans les marques de mise en scène. Les phrases sont raccourcies pour tenir dans la durée de la voix anglaise.*
 
@@ -59,7 +59,7 @@
 
 **B03.02**
 
-- `L03.02.01` (question) Et quand il faut trouver des milliards, une nouvelle question entre dans la pièce. Qui prend le grand fauteuil ?
+- `L03.02.01` (question) Et quand il faut trouver des milliards, une nouvelle question entre dans la pièce. Qui commande ? Qui prend le grand fauteuil ?
 - `L03.02.02` (révélation) Elon Musk a une suggestion.
 - `L03.02.03` (calme · narrateur, voix plus grave) « J'aurais sans équivoque le contrôle initial de l'entreprise, mais ça changera vite. »
 - `L03.02.04` (ironie) Traduction : à moi. Pour l'instant.
@@ -74,7 +74,7 @@
 **B04.01**
 
 - `L04.01.01` (question) Alors en deux mille dix-neuf, il faut des investisseurs. Un problème : qui investit dans une boîte à dons ?
-- `L04.01.02` (calme) La réponse : un couvercle. OpenAI crée une entreprise, sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association.
+- `L04.01.02` (calme) La réponse : un couvercle. OpenAI crée une entreprise, sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association. Un investisseur demande :
 - `L04.01.03` (question · narrateur, voix plus grave) « Je peux gagner combien ? »
 - `L04.01.04` (calme · narrateur, voix plus grave) « Seulement cent fois votre mise. »
 - `L04.01.05` (ironie · narrateur, voix plus grave) « Seulement ? »
@@ -82,12 +82,12 @@
 
 **B04.02**
 
-- `L04.02.01` (calme) Microsoft aime bien l'idée. Il met un milliard de dollars.
+- `L04.02.01` (calme) En clair : dix dollars peuvent en rapporter mille, pas plus. Microsoft aime bien l'idée. Il met un milliard.
 - `L04.02.02` (calme) Et OpenAI travaille sur ses ordinateurs. L'investisseur est donc aussi le propriétaire. Retenez-le. Il reviendra pour le loyer.
 
 **B04.03**
 
-- `L04.03.01` (calme) Et Altman déballe un chewing-gum. À partir de maintenant, surveillez deux choses.
+- `L04.03.01` (calme) Et Altman déballe un chewing-gum, et fait une bulle. À partir de maintenant, retenez deux choses : la boîte, et la bulle.
 - `L04.03.02` (calme) La boîte, c'est l'argent que vous avez. La bulle, c'est ce qu'on pense que vous vaudrez un jour.
 - `L04.03.03` (ironie) L'une, on la compte. L'autre, on la souffle.
 - `L04.03.04` (question) Pour l'instant, la bulle est toute petite. OpenAI n'a encore rien à vendre. Mais trois ans plus tard, un petit test gratuit va tout changer.
@@ -98,8 +98,8 @@
 **B05.01**
 
 - `L05.01.01` (calme) Mais d'abord, deux mille vingt. OpenAI annonce quelque chose à vendre : son IA, au robinet, pour que d'autres entreprises s'y branchent.
-- `L05.01.02` (ironie) Mais derrière le guichet, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.
-- `L05.01.03` (tension) Ils l'appellent Anthropic. Gardez un œil sur cet immeuble.
+- `L05.01.02` (ironie) Mais chez OpenAI, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.
+- `L05.01.03` (tension) Ils l'appellent Anthropic. Retenez ce nom : ce sera le voisin d'en face.
 
 **B06.01**
 
@@ -123,14 +123,14 @@
 
 **B07.02**
 
-- `L07.02.01` (calme) Quelqu'un doit porter la casquette. Vendredi, la responsable technique. Dès dimanche, l'ancien patron d'un site de vidéo.
+- `L07.02.01` (calme) Il faut donc un autre patron. Vendredi, c'est la responsable technique. Dès dimanche, c'est l'ancien patron d'un site de vidéo.
 - `L07.02.02` (ironie) Trois patrons en trois jours. Il y a des gens qui gardent leur lait plus longtemps.
 
 **B07.03**
 
 - `L07.03.01` (tension) Lundi. Une lettre fait le tour du bureau. Le conseil démissionne, ou nous pourrions partir.
 - `L07.03.02` (révélation) Plus de sept cents personnes signent. C'est presque toute l'entreprise.
-- `L07.03.03` (calme) Et un nom fait relire tout le monde. Ilya Sutskever. Il siégeait au conseil qui a voté le renvoi.
+- `L07.03.03` (calme) Et un nom fait relire tout le monde. Ilya Sutskever. Il siégeait au conseil qui a voté le renvoi. Il écrit :
 - `L07.03.04` (calme · narrateur, voix plus grave) « Je regrette profondément ma participation aux actions du conseil. »
 - `L07.03.05` (ironie) C'est l'éliminer de l'île, puis nager derrière lui avec une serviette.
 
@@ -173,18 +173,18 @@
 
 - `L09.02.01` (révélation) Et la plus grosse part ? Un dollar quarante-sept, pour reconstruire la cuisine. C'est la recherche.
 - `L09.02.02` (calme) On abat le mur. On construit une cuisine plus grande, plus intelligente. On est si fier.
-- `L09.02.03` (ironie) Puis le voisin en ouvre une meilleure. Reprenez la masse.
+- `L09.02.03` (ironie) Puis le voisin en ouvre une meilleure. Alors vous reprenez la masse, et tout recommence.
 - `L09.02.04` (tension) Et impossible d'arrêter. Le jour où vous arrêtez, les clients traversent la rue.
 
 **B09.03**
 
-- `L09.03.01` (calme) Quelqu'un doit tenir le ticket. Voici Sarah Friar, la directrice financière.
+- `L09.03.01` (calme) Quelqu'un doit surveiller l'addition. C'est Sarah Friar, la directrice financière. Elle dit :
 - `L09.03.02` (calme · Sarah Friar) La puissance de calcul est la ressource la plus rare de l'IA.
 - `L09.03.03` (calme) La puissance de calcul, ce sont les puces, et les machines autour. En clair : jamais assez de fours.
 
 **B09.04**
 
-- `L09.04.01` (ironie) Leurs réunions ? On n'en sait rien. Alors on en a inventé une.
+- `L09.04.01` (ironie) Leurs réunions ? On n'en sait rien. Alors on en a inventé une. Altman commence :
 - `L09.04.02` (révélation · narrateur, voix plus grave) « On a gagné un dollar ! »
 - `L09.04.03` (ironie · Sarah Friar) On en a dépensé deux soixante.
 - `L09.04.04` (calme · narrateur, voix plus grave) « Donc il nous faut plus de clients. »
@@ -196,12 +196,12 @@
 
 - `L10.01.01` (calme) Les investisseurs. Et le plus étrange, c'est que certains sont aussi les fournisseurs. Bienvenue au manège. Premier cheval : Microsoft. Vous vous souvenez du propriétaire ?
 - `L10.01.02` (calme) En octobre deux mille vingt-cinq, il possédait environ vingt-sept pour cent du restaurant. La même année, il lui facture dix-sept milliards de dollars, selon les comptes qui ont fuité.
-- `L10.01.03` (ironie) Il possède un bout de son locataire. C'est une façon d'assurer le loyer.
+- `L10.01.03` (ironie) Il possède donc un bout de son locataire, et son locataire lui paie un loyer. C'est une façon d'assurer le loyer.
 
 **B10.02**
 
 - `L10.02.01` (calme) Deuxième cheval : Nvidia. En septembre deux mille vingt-cinq, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez comment l'argent circule.
-- `L10.02.02` (calme) OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir en investissement, et revenir en commande.
+- `L10.02.02` (calme) OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir en investissement, et revenir en commande. Imaginez une valise de billets qui fait des allers-retours. Un enfant demande :
 - `L10.02.03` (question · narrateur, voix plus grave) « C'est la même valise ? »
 - `L10.02.04` (calme) Oui.
 - `L10.02.05` (question · narrateur, voix plus grave) « Alors pourquoi elle vaut plus ? »
@@ -215,7 +215,7 @@
 
 **B10.04**
 
-- `L10.04.01` (question) Et qui a dit que les investisseurs s'emballaient ? En août deux mille vingt-cinq, cet homme.
+- `L10.04.01` (question) Et qui a dit que les investisseurs s'emballaient ? En août deux mille vingt-cinq : Sam Altman lui-même.
 - `L10.04.02` (calme · narrateur, voix plus grave) « Est-ce que les investisseurs, dans leur ensemble, s'emballent trop pour l'IA ? À mon avis, oui. »
 - `L10.04.03` (calme · narrateur, voix plus grave) « Est-ce que l'IA est la chose la plus importante depuis très longtemps ? À mon avis, oui aussi. »
 - `L10.04.04` (question) Le chewing-gum est vrai, et l'air aussi. Jusqu'où peut-on souffler ?
@@ -231,7 +231,7 @@
 
 **B11.02**
 
-- `L11.02.01` (calme) Et le couvercle sur les profits ? Disparu, depuis octobre deux mille vingt-cinq. Ce sont des actions ordinaires.
+- `L11.02.01` (calme) Et le couvercle, la limite sur les gains ? Disparu, depuis octobre deux mille vingt-cinq. Ce sont maintenant des actions ordinaires.
 - `L11.02.02` (calme) Mais tout en haut, un petit bonhomme a un sifflet : l'association. Elle peut toujours remplacer tout le conseil, quand elle veut.
 - `L11.02.03` (ironie) Un détail : l'arbitre et les joueurs sont presque les mêmes personnes. Altman compris.
 - `L11.02.04` (tension) La boîte à dons garde donc le sifflet. L'addition, c'est pour un autre.
@@ -243,7 +243,7 @@
 
 **B12.02**
 
-- `L12.02.01` (tension) L'addition : environ quatre-vingts pour cent de plus que prévu, dit la presse. Clic.
+- `L12.02.01` (tension) Imaginez une aiguille, pointée sur la bulle. À chaque mauvaise nouvelle, elle avance d'un cran. L'addition : environ quatre-vingts pour cent de plus que prévu, dit la presse. Clic.
 - `L12.02.02` (tension) Les ventes montent, mais presque un cinquième sous les prévisions, dit le Wall Street Journal. Clic.
 - `L12.02.03` (tension) Et l'immeuble d'à côté ? Anthropic vend maintenant plus qu'OpenAI, selon Fortune. Sa cuisine aussi a très faim. Mais quand même : clic.
 - `L12.02.04` (ironie) Alors Altman fait passer le chapeau. Il veut jusqu'à vingt milliards. Mi-décembre, le chapeau se remplit. Mais il n'est pas plein. Clic.
@@ -256,15 +256,15 @@
 
 **B13.01**
 
-- `L13.01.01` (question) Ce monsieur dit oui. Il a déjà tout vu. Mais si Altman avait raison ?
+- `L13.01.01` (question) Demandez à un homme qui a déjà tout vu : il dit oui. Mais si Altman avait raison ?
 - `L13.01.02` (calme) Un milliard deux cents millions de personnes l'utilisent chaque semaine. Selon la presse, OpenAI prévoit de tripler ses revenus en deux mille vingt-sept, à cent cinq milliards de dollars. Et d'en brûler encore quarante.
 - `L13.01.03` (calme) Voici le pari. Concevoir une meilleure cuisine coûte pareil, pour dix personnes ou pour la planète. Remplissez assez de tables avec des gens qui paient, et elle se paie toute seule.
 - `L13.01.04` (ironie) Si.
 
 **B13.02**
 
-- `L13.02.01` (ironie) Notre ami est sûr que ça va éclater. Il doit juste demander son chemin à ChatGPT d'abord.
-- `L13.02.02` (question) Et les professionnels ? Quelle route prennent-ils ?
+- `L13.02.01` (ironie) Et notre homme qui a tout vu ? Il est sûr que ça va éclater. Il doit juste demander son chemin à ChatGPT d'abord.
+- `L13.02.02` (question) Et les professionnels ? Ils croient au pop, ou au pari ?
 
 
 ## Fin

@@ -58,7 +58,7 @@
 
 **À l'image :** un seul énorme fauteuil. Musk s'y assoit, pieds sur la table (badge). Altman et Sutskever (badge) restent debout.
 
-- Et quand quelqu'un doit trouver des milliards, une nouvelle question entre dans la pièce. Qui prend le grand fauteuil ?
+- Et quand il faut trouver des milliards, une nouvelle question entre dans la pièce. Qui commande ? Qui prend le grand fauteuil ?
 - Elon Musk a une suggestion.
 - « J'aurais sans équivoque le contrôle initial de l'entreprise, mais ça changera vite. »
 - Traduction : à moi. Pour l'instant.
@@ -75,7 +75,7 @@
 **À l'image :** Altman visse un couvercle « 100x max » sur la boîte en carton. L'investisseur compte sur ses doigts, n'en a plus assez, enlève une chaussure.
 
 - Alors en 2019, il faut des investisseurs. Un problème : qui investit dans une boîte à dons ?
-- La réponse : un couvercle. OpenAI crée une entreprise, sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association.
+- La réponse : un couvercle. OpenAI crée une entreprise, sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association. Un investisseur demande :
 - « Je peux gagner combien ? » (inventé)
 - « Seulement cent fois votre mise. » (inventé)
 - « Seulement ? » (inventé)
@@ -83,12 +83,12 @@
 
 **À l'image :** Microsoft (tête en logo) entre avec ses clés, pose une grosse valise, puis branche l'ordinateur sur sa propre prise.
 
-- Microsoft aime bien l'idée. Il met un milliard de dollars.
+- En clair : dix dollars peuvent en rapporter mille, pas plus. Microsoft aime bien l'idée. Il met un milliard.
 - Et le travail d'OpenAI passe sur les ordinateurs de Microsoft. Le nouvel investisseur est donc aussi le propriétaire des murs. Retenez-le. Il reviendra pour le loyer.
 
 **À l'image :** à gauche la boîte, à droite une toute petite bulle rose. Elle éclate sur son nez, il recommence.
 
-- Et Altman déballe un chewing-gum. À partir de maintenant, surveillez deux choses.
+- Et Altman déballe un chewing-gum, et fait une bulle. À partir de maintenant, retenez deux choses : la boîte, et la bulle.
 - La boîte, c'est l'argent que vous avez. La bulle, c'est ce que les gens pensent que vous vaudrez un jour.
 - L'une, on la compte. L'autre, on la souffle.
 - Pour l'instant, la bulle est toute petite. OpenAI n'a encore rien à vendre. Mais trois ans plus tard, un petit test gratuit va tout changer.
@@ -100,8 +100,8 @@
 **À l'image :** un développeur se branche au guichet. Derrière, onze employés sortent en file avec leurs cartons. Altman serre onze mains, de plus en plus vite. Dehors, les cartons deviennent un immeuble.
 
 - Mais d'abord, 2020. OpenAI annonce quelque chose à vendre : son IA, au robinet, pour que d'autres entreprises s'y branchent.
-- Mais derrière le guichet, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.
-- Ils l'appellent Anthropic. Gardez un œil sur cet immeuble.
+- Mais chez OpenAI, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.
+- Ils l'appellent Anthropic. Retenez ce nom : ce sera le voisin d'en face.
 
 ## F · Le test qui explose
 
@@ -129,14 +129,14 @@
 
 **À l'image :** SAMEDI, DIMANCHE. La casquette « CEO » passe de tête en tête. La femme de ménage la reçoit une seconde et la rend aussitôt.
 
-- Il faut bien que quelqu'un porte la casquette. Vendredi, la responsable technique. Dès dimanche, l'ancien patron d'un site de vidéo en direct.
+- Il faut donc un autre patron. Vendredi, c'est la responsable technique. Dès dimanche, c'est l'ancien patron d'un site de vidéo.
 - Trois patrons en trois jours. Il y a des gens qui gardent leur lait plus longtemps.
 
 **À l'image :** LUNDI. Une lettre se déroule dans tout le couloir. Des centaines de mains signent. Sutskever la lit, respire, et signe.
 
 - Lundi. Une lettre fait le tour du bureau. Le conseil démissionne, ou nous pourrions partir.
 - Plus de sept cents personnes signent. C'est presque toute l'entreprise.
-- Et un nom fait relire tout le monde. Ilya Sutskever. Il siégeait au conseil qui a voté le renvoi.
+- Et un nom fait relire tout le monde. Ilya Sutskever. Il siégeait au conseil qui a voté le renvoi. Il écrit :
 - « Je regrette profondément ma participation aux actions du conseil. »
 - C'est voter l'élimination d'un candidat de l'île, puis nager derrière lui avec une serviette.
 
@@ -182,18 +182,18 @@
 
 - Et la plus grosse part ? Un dollar quarante-sept, pour reconstruire la cuisine. C'est la recherche.
 - On abat le mur. On construit une cuisine plus grande, plus intelligente. On est si fier.
-- Puis le voisin en ouvre une meilleure. Reprenez la masse.
+- Puis le voisin en ouvre une meilleure. Alors vous reprenez la masse, et tout recommence.
 - Et impossible de s'arrêter. Le jour où vous arrêtez, les clients traversent la rue.
 
 **À l'image :** Sarah Friar (badge) déroule un ticket de caisse. Il sort du restaurant, traverse la rue et entoure un passant.
 
-- Il faut bien que quelqu'un tienne le ticket. Voici Sarah Friar, la directrice financière.
+- Quelqu'un doit surveiller l'addition. C'est Sarah Friar, la directrice financière. Elle dit :
 - **Sarah Friar :** « La puissance de calcul est la ressource la plus rare de l'IA. »
 - La puissance de calcul, ce sont les puces, et les machines autour. Autrement dit : jamais assez de fours.
 
 **À l'image :** le restaurant fermé, le soir, chaises sur les tables. Un clap de cinéma : « SCÈNE JOUÉE ». À la dernière réplique, les lumières s'éteignent une par une.
 
-- On ne sait pas du tout à quoi ressemblent leurs réunions. Alors on en a inventé une.
+- Leurs réunions ? On n'en sait rien. Alors on en a inventé une. Altman commence :
 - « On a gagné un dollar ! » (inventé)
 - **Sarah Friar :** « On en a dépensé deux soixante. » (inventé)
 - « Donc il nous faut plus de clients. » (inventé)
@@ -207,12 +207,12 @@
 
 - Les investisseurs. Et voici le plus étrange : certains sont aussi les fournisseurs. Bienvenue au manège. Premier cheval : Microsoft. Vous vous souvenez du propriétaire ?
 - En octobre 2025, il possédait environ vingt-sept pour cent du restaurant. La même année, les factures du restaurant chez lui atteignent dix-sept milliards de dollars, selon les comptes qui ont fuité.
-- Il possède un bout de son locataire. C'est une façon de s'assurer que le loyer arrive.
+- Il possède donc un bout de son locataire, et son locataire lui paie un loyer. C'est une façon d'assurer le loyer.
 
 **À l'image :** Nvidia donne une valise à Altman, qui la rend contre des puces. À chaque tour, l'étiquette de prix grandit. Un petit garçon ouvre la valise : dedans, une photo de la valise.
 
 - Deuxième cheval : Nvidia. En septembre 2025, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez comment l'argent circule.
-- Et OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir comme investissement, et revenir comme commande.
+- OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir en investissement, et revenir en commande. Imaginez une valise de billets qui fait des allers-retours. Un enfant demande :
 - « C'est la même valise ? » (inventé)
 - Oui.
 - « Alors pourquoi elle vaut plus maintenant ? » (inventé)
@@ -226,7 +226,7 @@
 
 **À l'image :** la musique s'arrête. Altman tient sa bulle à bout de bras et la regarde.
 
-- Et qui a dit que les investisseurs s'emballaient ? En août 2025, cet homme.
+- Et qui a dit que les investisseurs s'emballaient ? En août deux mille vingt-cinq : Sam Altman lui-même.
 - « Est-ce que les investisseurs dans leur ensemble s'emballent trop pour l'IA ? À mon avis, oui. »
 - « Est-ce que l'IA est la chose la plus importante depuis très longtemps ? À mon avis, oui aussi. »
 - Le chewing-gum est vrai, et l'air aussi. Jusqu'où peut-on souffler ?
@@ -243,7 +243,7 @@
 
 **À l'image :** le couvercle « 100x » se dévisse et tombe très longtemps. Au sommet, un tout petit bonhomme assis sur la vieille boîte à dons siffle. Altman se fige, un pied en l'air.
 
-- Et le couvercle sur les profits ? Disparu depuis octobre 2025. Ce sont maintenant des actions ordinaires.
+- Et le couvercle, la limite sur les gains ? Disparu, depuis octobre deux mille vingt-cinq. Ce sont maintenant des actions ordinaires.
 - Mais tout en haut, il y a un petit bonhomme avec un sifflet : l'association. Elle peut toujours remplacer tout le conseil, quand elle veut.
 - Un détail : l'arbitre et les joueurs sont presque les mêmes personnes. Altman compris.
 - Donc la boîte à dons garde le sifflet. L'addition, c'est pour quelqu'un d'autre.
@@ -257,7 +257,7 @@
 
 **À l'image :** l'aiguille avance d'un cran à chaque mauvaise nouvelle. Altman tend son chapeau, déjà plus qu'à moitié plein : le dernier investisseur lit le prix, fouille ses poches et ajoute un bouton de chemise.
 
-- L'addition dépasse le plan d'environ quatre-vingts pour cent, selon la presse. Clic.
+- Imaginez une aiguille, pointée sur la bulle. À chaque mauvaise nouvelle, elle avance d'un cran. L'addition : environ quatre-vingts pour cent de plus que prévu, dit la presse. Clic.
 - Les ventes montent, mais presque un cinquième sous les prévisions, dit le Wall Street Journal. Clic.
 - Et l'immeuble d'à côté ? Anthropic vend maintenant plus qu'OpenAI, selon Fortune. Sa cuisine aussi a très faim. Mais quand même : clic.
 - Alors Altman fait passer le chapeau. Il veut jusqu'à vingt milliards. À la mi-décembre, le chapeau se remplit. Mais il n'est pas plein. Clic.
@@ -272,15 +272,15 @@
 
 **À l'image :** le Blasé, bras croisés, mime l'explosion avec ses doigts. Altman le tire par la manche vers l'autre route. La foule de l'essai gratuit passe, téléphone à la main.
 
-- Ce monsieur dit oui. Il a déjà tout vu. Mais si Altman avait raison ?
+- Demandez à un homme qui a déjà tout vu : il dit oui. Mais si Altman avait raison ?
 - Un milliard deux cents millions de personnes utilisent ce truc chaque semaine. Selon la presse, OpenAI prévoit de tripler ses revenus en 2027, à cent cinq milliards de dollars. Elle en brûlerait encore quarante.
 - Voici donc le pari. Concevoir une cuisine plus intelligente coûte pareil, qu'elle nourrisse dix personnes ou la planète entière. Remplissez assez de tables avec des gens qui paient, et la cuisine se paie toute seule.
 - Si.
 
 **À l'image :** le Blasé se retourne, vérifie que personne ne regarde, et tape sur son téléphone.
 
-- Notre ami est toujours sûr que ça va éclater. Il doit juste demander son chemin à ChatGPT d'abord.
-- Et les professionnels ? Quelle route prennent-ils ?
+- Et notre homme qui a tout vu ? Il est sûr que ça va éclater. Il doit juste demander son chemin à ChatGPT d'abord.
+- Et les professionnels ? Ils croient au pop, ou au pari ?
 
 # Fin
 

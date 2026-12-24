@@ -1,11 +1,22 @@
 {
  "criterion": "E7",
  "video": "006-openai",
- "shots": 271,
- "duration_s": 824.02,
- "shots_per_min": 19.7,
+ "shots": 277,
+ "duration_s": 855.71,
+ "shots_per_min": 19.4,
  "fails": [],
- "warnings": [],
- "render": {},
+ "warnings": [
+  "render black 853.1-855.7 s (check: intended black set?)"
+ ],
+ "render": {
+  "duration_s": 855.733333,
+  "frozen_starts": [],
+  "black": [
+   [
+    853.133,
+    855.7
+   ]
+  ]
+ },
  "verdict": "pass"
 }
