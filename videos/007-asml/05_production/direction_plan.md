@@ -11,6 +11,15 @@ Franco, 2026-12-24: animation in the rhythm and mechanism of Crayon Capital, wel
 6. **Companies are characters** (ASML, Zeiss), people have badges once (D-119), unnamed people black and white (D-117).
 7. **The brick model is the map**: it comes back at B03.04, B05.03, B07.04, B10.04 and B15.01, same framing, holes in the same order (lamp, mirror, calendar).
 
+## Timing (Franco 2026-12-24, N0043; `research_notes/concurrence/youtubers_method_timing_2026-12-24.md`)
+- **On its word**: the object arrives within ±0.15 s of the word that names it (word times from the voice). Early only as a planned tease, never late.
+- **Anticipation → action → reaction → hold** on each key action. The holds are the pauses of `04_audio/rhythm.txt`: its "why" column says what the picture does there (badge hold, reaction, he waits, the brick is pulled).
+- **No unexplained stillness over 3 s**: a reaction, a change of state, or a hold with a purpose written in the shot list.
+- Long lines (over 9 s) get one arrival per sentence: their inner pauses mark the steps to build.
+- The key object keeps its place, size and state from shot to shot. Text stays long enough to be read twice.
+- Two moments to stay for: near 3 min "And it worked. Partly." then the three holes; near 6 min the light that hates everything, then the ten mirrors. Give them the strongest pictures of their minute.
+- Before showing Franco: list each key word with its event and offset; list the stretches over 3 s; watch dense frame strips.
+
 ## Scene by scene
 | Blocks | Understood with the sound off | Key object | Built on screen, step by step | Tempo |
 |---|---|---|---|---|

@@ -586,5 +586,19 @@
   "evidence": "typed by Franco in the coordination session, 2026-12-24 06:21 UTC (message read there)",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0043",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A4",
+  "target": "04_audio, 05_production",
+  "severity": "minor",
+  "problem": "« la longue vide d'open  ai est a  rafiner. La narration et les animations sont a rafiner. ameliore la qualite de l'animation. inspire toi des conseils de grands  youtubeurs quelle  est leur methodes d'animation veille a la coherence du timing .  si  certains principes ont ete  oublier lors de la conceptions du contenu  veille a sa correction pour un  rendu plus agreable .  Fait de meme pour les autres contenus »",
+  "status": "closed",
+  "resolution": "Voice v2: pauses with a reason between and inside the lines, key figures slower (04_audio/rhythm.txt), no word changed; timing rules in 05_production/direction_plan.md for the animatic.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 08:09 UTC",
+  "reason": null,
+  "closed_by": "A4"
  }
 ]
