@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "SRC01",
@@ -221,13 +221,79 @@
    "file": "sources/yahoo_match.html",
    "sha256": "68dfc035b80188d3fa8606d8585bc48445690a2e7fa0fab6c829fcc2f8460fbe",
    "read_in_full": false
+  },
+  {
+   "id": "SRC21",
+   "kind": "primary",
+   "title": "Making EUV: from lab to fab (2022)",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+   "accessed": "2026-12-24",
+   "file": "sources/asml_labtofab.html",
+   "sha256": "618fe19900f805ae5e6a01e582ee806e236c072552a26bf302326a565e9874e7",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC22",
+   "kind": "primary",
+   "title": "2025 Annual Report, strategic report section",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf",
+   "accessed": "2026-12-24",
+   "file": "sources/asml_ar25.pdf",
+   "sha256": "c0f7e89e095de1347471c4d4df676e50fe538d335cc08faab8ef77b5c357486f",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC23",
+   "kind": "press",
+   "title": "Trump calls unanimous chip export bill a trade war risk (23 Dec 2026)",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
+   "accessed": "2026-12-24",
+   "file": "sources/veto.html",
+   "sha256": "3a25be8cc6ab823f4fdb81275986aa5aeca5c7e7e58b2c6c6a6c5395d656af1e",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC24",
+   "kind": "press",
+   "title": "ASML denies US accusation an advanced machine reached China (19 Jun 2026)",
+   "publisher": "DutchNews",
+   "url": "https://www.dutchnews.nl/2026/06/asml-denies-us-accusation-an-advanced-machine-reached-china/",
+   "accessed": "2026-12-24",
+   "file": "sources/dutchnews.html",
+   "sha256": "14bb60509cc27ec344501968e2ef94367567886e0d0f88def589b62fd441f383",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC25",
+   "kind": "press",
+   "title": "Chinese chipmaking tool roadmaps examined (Aug 2026)",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-chipmaking-tool-roadmap-examined",
+   "accessed": "2026-12-24",
+   "file": "sources/toms_roadmap.html",
+   "sha256": "3004fb2bf604e3a2a80e1aa04e4d470097c1c980460b53cb873298af6d8adefa",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC26",
+   "kind": "other",
+   "title": "ASML CEO on Semafor Future Proof (25 Nov 2026), summary",
+   "publisher": "Dealroom",
+   "url": "https://dealroom.co/news/179304-asml-lifted-euv-output-50-this-year-and-sees-memory-prices-staying-high-/",
+   "accessed": "2026-12-24",
+   "file": "sources/dealroom.html",
+   "sha256": "9a63addbc8eab5046ead97347662cddbb7ff56ff069ef1f2f305c0f8c036a5d8",
+   "read_in_full": false
   }
  ],
  "facts": [
   {
    "id": "F001",
    "type": "fact",
-   "claim": "ASML is the only company in the world that makes EUV lithography machines, needed for the most advanced chips",
+   "claim": "ASML is the only company in the world that makes and sells EUV lithography machines, needed for the most advanced chips",
    "value": null,
    "unit": null,
    "as_of": "2026",
@@ -238,12 +304,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F002",
    "type": "fact",
-   "claim": "Advanced chips from Nvidia, Apple and AMD cannot be manufactured without EUV",
+   "claim": "The most advanced chips from Nvidia, Apple and AMD cannot be manufactured without EUV",
    "value": null,
    "unit": null,
    "as_of": "2025",
@@ -254,7 +320,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F003",
@@ -270,7 +336,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
@@ -286,12 +352,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F005",
    "type": "fact",
-   "claim": "The most advanced EUV systems are about the size of a school bus and weigh 180 tons",
+   "claim": "An EUV machine is about the size of a school bus and weighs 180 tons",
    "value": 180,
    "unit": "tons",
    "as_of": "2025-12",
@@ -302,7 +368,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F006",
@@ -318,7 +384,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F007",
@@ -334,7 +400,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F008",
@@ -350,7 +416,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
@@ -366,7 +432,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F010",
@@ -382,12 +448,12 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, the prototype was completed in early 2025",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F011",
    "type": "allegation",
-   "claim": "The prototype makes EUV light but had not produced working chips (December 2025)",
+   "claim": "The prototype makes EUV light but had not produced working chips in December 2025; no credible report since then says it has",
    "value": null,
    "unit": null,
    "as_of": "2025-12",
@@ -398,7 +464,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, it makes the light but no working chips yet",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F012",
@@ -414,7 +480,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, 2030 is more realistic than the official 2028",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F013",
@@ -430,7 +496,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, former ASML engineers built it by reverse-engineering",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F014",
@@ -446,7 +512,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, a recruit received an ID card in a false name",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -462,7 +528,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, each desk is filmed",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F016",
@@ -478,12 +544,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F017",
    "type": "allegation",
-   "claim": "The prototype became many times larger than an ASML machine after attempts to match its size failed",
+   "claim": "After failed attempts to match ASML's size, they made the prototype many times larger to get more power",
    "value": null,
    "unit": null,
    "as_of": "2025-12",
@@ -494,7 +560,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, the prototype is many times larger",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F018",
@@ -510,7 +576,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, optics are the main gap",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F019",
@@ -526,7 +592,7 @@
    "risk": "sensitive",
    "wording": "According to people with knowledge of the project, quoted by Reuters, Huawei coordinates the effort; Huawei did not respond",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F020",
@@ -542,12 +608,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F021",
    "type": "fact",
-   "claim": "A tin generator fires 50,000 droplets per second into a vacuum chamber; a laser hits each with two consecutive pulses",
+   "claim": "A generator fires 50,000 or more tin droplets per second into a vacuum chamber; a laser hits each with two consecutive pulses",
    "value": 50000,
    "unit": "droplets/s",
    "as_of": "2020",
@@ -558,7 +624,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F022",
@@ -574,7 +640,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F023",
@@ -590,7 +656,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F024",
@@ -606,7 +672,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F025",
@@ -622,12 +688,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F026",
    "type": "estimate",
-   "claim": "China's best reported mirrors reflect about 65 percent of EUV light",
+   "claim": "Research mirrors from China's Changchun institute reportedly reflect about 65 percent of EUV light (not known to be the prototype's mirrors)",
    "value": 65,
    "unit": "percent",
    "as_of": "2026-07",
@@ -638,7 +704,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F027",
@@ -654,12 +720,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F028",
    "type": "estimate",
-   "claim": "Chinese labs' EUV sources give 100 to 150 watts, against a current benchmark of 600 watts at ASML",
+   "claim": "The best reported Chinese laboratory light sources reach 100 to 150 watts, against about 600 for ASML's machines (the Shenzhen prototype's power is not known)",
    "value": 100,
    "unit": "watts",
    "as_of": "2026-07",
@@ -670,7 +736,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F029",
@@ -686,7 +752,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -702,23 +768,23 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F031",
    "type": "fact",
-   "claim": "ASML has a network of nearly 5,000 direct suppliers",
-   "value": 5000,
+   "claim": "ASML counts 5,100 suppliers in all",
+   "value": 5100,
    "unit": "suppliers",
-   "as_of": "2026",
-   "quote": "nearly 5,000 direct suppliers",
-   "source": "SRC18",
+   "as_of": "2025",
+   "quote": "Total number of suppliers",
+   "source": "SRC22",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F032",
@@ -734,7 +800,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F033",
@@ -750,7 +816,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F034",
@@ -766,7 +832,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -782,7 +848,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F036",
@@ -798,7 +864,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F037",
@@ -814,7 +880,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F038",
@@ -830,7 +896,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F039",
@@ -846,12 +912,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F040",
    "type": "fact",
-   "claim": "In 1985 Hiroo Kinoshita's team at NTT in Japan projected the first image with this kind of light; his audience was \"unwilling to believe\" it",
+   "claim": "In 1985 Hiroo Kinoshita's team at NTT in Japan projected an image with this kind of light bounced off mirrors; when he presented it, the audience was \"unwilling to believe\" it",
    "value": null,
    "unit": null,
    "as_of": "1985",
@@ -862,12 +928,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F041",
    "type": "fact",
-   "claim": "Congress voted in 1996 to end government funding for EUV research; Intel stepped in with around $250 million",
+   "claim": "Congress voted in 1996 to end Energy Department funding for EUV research; an Intel-led group stepped in with around $250 million",
    "value": 250000000.0,
    "unit": "USD",
    "as_of": "1996",
@@ -878,12 +944,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F042",
    "type": "estimate",
-   "claim": "When Intel's consortium was formed (late 1990s), Nikon held about 40 % of the market, Canon 30 % and ASML 20 %",
+   "claim": "When Intel's consortium was formed (late 1990s), Nikon and Canon together held about 70 % of the market and ASML about 20 %",
    "value": 20,
    "unit": "percent",
    "as_of": "1997",
@@ -894,12 +960,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F043",
    "type": "fact",
-   "claim": "Canon and Nikon were kept out of the US-led EUV consortium (sources differ: both denied a licence, or Nikon declined and Canon was barred)",
+   "claim": "Canon and Nikon stayed outside the US-led EUV consortium: the US government blocked Canon; accounts differ on whether Nikon was refused or declined",
    "value": null,
    "unit": null,
    "as_of": "1999",
@@ -910,7 +976,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "contested"
   },
   {
    "id": "F044",
@@ -926,7 +992,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F045",
@@ -942,23 +1008,23 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F046",
    "type": "fact",
-   "claim": "ASML's first working EUV prototype dates from 2001; the first commercially available chips came in 2019",
+   "claim": "ASML set a small team to build an EUV prototype in 2001, shipped its first prototypes in 2006, and the first commercial product with EUV-made chips came in 2019",
    "value": null,
    "unit": null,
    "as_of": "2019",
-   "quote": "before it produced its first commercially-available chips in 2019",
-   "source": "SRC01",
+   "quote": "The team achieved their goal in 2006, when the first EUV prototypes were shipped to imec in Belgium",
+   "source": "SRC21",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F047",
@@ -974,7 +1040,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F048",
@@ -990,12 +1056,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F049",
    "type": "allegation",
-   "claim": "A Shanghai state-backed company began making immersion DUV machines in July 2026: about five in 2026 and 20 in 2027",
+   "claim": "In July 2026 The Information reported that a Shanghai state-backed company had begun producing immersion DUV machines, with targets of about five in 2026 and 20 in 2027",
    "value": 5,
    "unit": "machines",
    "as_of": "2026-07",
@@ -1006,7 +1072,7 @@
    "risk": "normal",
    "wording": "According to The Information and Reuters",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F050",
@@ -1022,7 +1088,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F051",
@@ -1038,12 +1104,12 @@
    "risk": "normal",
    "wording": "According to The Information",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
    "type": "fact",
-   "claim": "ASML shares fell around 8 percent the day of the report",
+   "claim": "ASML shares fell around 8 percent in Amsterdam the day of the report",
    "value": 8,
    "unit": "percent",
    "as_of": "2026-07-27",
@@ -1054,7 +1120,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F053",
@@ -1070,7 +1136,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1086,7 +1152,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F055",
@@ -1102,12 +1168,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F056",
    "type": "fact",
-   "claim": "China had about 33 percent of ASML's net sales in 2025 and is expected at around 20 percent in 2026",
+   "claim": "China was about a third of ASML's sales in 2025 and is expected at about a fifth in 2026",
    "value": 20,
    "unit": "percent",
    "as_of": "2026",
@@ -1118,7 +1184,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F057",
@@ -1134,7 +1200,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F058",
@@ -1150,12 +1216,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F059",
    "type": "fact",
-   "claim": "The MATCH Act passed the US House 331-0 on 21 December 2026 after a unanimous Senate; it would restrict DUV sales and servicing in China",
+   "claim": "The MATCH Act, inside a larger export-control bill, passed the US House 331-0 on 21 December 2026 after a unanimous Senate; it pushes allies such as the Netherlands to restrict sales and servicing of immersion DUV machines in China, or the US intends to impose the limits itself",
    "value": 331,
    "unit": "votes",
    "as_of": "2026-12-21",
@@ -1166,7 +1232,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F060",
@@ -1182,23 +1248,23 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F061",
    "type": "fact",
-   "claim": "On 22 December 2026 the White House had not said whether Trump would sign the bill",
+   "claim": "On 23 December 2026 Trump had not said whether he would sign; he warned the bill would \"likely cause a large-scale trade war\"; he has until 1 January",
    "value": null,
    "unit": null,
-   "as_of": "2026-12-22",
-   "quote": "The White House did not immediately respond",
-   "source": "SRC20",
+   "as_of": "2026-12-23",
+   "quote": "likely cause a large-scale trade war, and worse",
+   "source": "SRC23",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F062",
@@ -1214,7 +1280,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F063",
@@ -1230,7 +1296,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F064",
@@ -1246,12 +1312,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F065",
    "type": "estimate",
-   "claim": "If each of 10 mirrors reflects 70 percent, about 2.8 percent of the light arrives; at 65 percent, about 1.3 percent: less than half",
+   "claim": "Simple calculation: if each of 10 mirrors reflects 70 percent, about 2.8 percent of the light arrives; at 65 percent, about 1.3 percent: less than half",
    "value": 2.8,
    "unit": "percent",
    "as_of": "2026",
@@ -1270,7 +1336,103 @@
     ],
     "code": "calc/F065.py"
    },
-   "counter_check": null
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F066",
+   "type": "allegation",
+   "claim": "In June 2026 US officials said an EUV machine could be operating in China; they showed no evidence and ASML denied it",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-06",
+   "quote": "ASML has never shipped an EUV machine to China, nor have we shipped to China any component",
+   "source": "SRC24",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "US officials claimed it without public evidence; ASML denies it",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F067",
+   "type": "opinion",
+   "claim": "ASML's CEO on reports of the Chinese prototype: \"the ratio between claims and data nowadays is unbelievable\"",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-25",
+   "quote": "the ratio between claims and data nowadays is unbelievable",
+   "source": "SRC26",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F068",
+   "type": "allegation",
+   "claim": "The prototype uses parts salvaged from older ASML machines and export-restricted parts from Nikon and Canon; Canon said it was not aware",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-12",
+   "quote": "China is salvaging components from older ASML machines",
+   "source": "SRC01",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "According to people with knowledge of the project, quoted by Reuters, it uses second-hand ASML parts and restricted Japanese parts; Nikon declined to comment, Canon was not aware",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F069",
+   "type": "fact",
+   "claim": "China buys some 90 percent of its high-end photoresist, the light-sensitive chemical, from Japan",
+   "value": 90,
+   "unit": "percent",
+   "as_of": "2026-07",
+   "quote": "buys some 90 percent of its high-end photoresist supply from Japan",
+   "source": "SRC02",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F070",
+   "type": "fact",
+   "claim": "In 2025 ASML demonstrated a 1,000-watt EUV light source",
+   "value": 1000,
+   "unit": "watts",
+   "as_of": "2025",
+   "quote": "1,000-watt",
+   "source": "SRC22",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F071",
+   "type": "allegation",
+   "claim": "The Shenzhen prototype had not exposed a wafer as of August 2026, Tom's Hardware reports",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-08",
+   "quote": "yet exposed a wafer",
+   "source": "SRC25",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "According to Tom's Hardware",
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1320,8 +1482,8 @@
    ]
   },
   {
-   "date": "2001",
-   "event": "First working EUV prototype",
+   "date": "2006",
+   "event": "First EUV prototypes shipped",
    "facts": [
     "F046"
    ]
@@ -1356,7 +1518,7 @@
   },
   {
    "date": "2026-07-27",
-   "event": "Report on Chinese DUV production",
+   "event": "Report: Chinese DUV production has begun",
    "facts": [
     "F049"
    ]
@@ -1371,7 +1533,7 @@
  ],
  "central_question": {
   "question": "Why can't China, with all its money and engineers, copy one Dutch company?",
-  "answer": "Because the machine is not one invention but about 5,000 suppliers, some of them unique, tuned together over decades. China already copies the older machine and has a prototype of the newest, but light power, mirrors and years of practice are still missing. How long that lasts is disputed.",
+  "answer": "Because the machine is not one invention but a whole network of suppliers, some of them unique, tuned together over decades. China already copies the older machine and has a prototype of the newest, but light power, mirrors and years of practice are still missing, and export controls keep it from buying the machine or its key parts. How long that lasts is disputed.",
   "facts": [
    "F010",
    "F011",
@@ -1386,5 +1548,126 @@
   ],
   "confidence": "partial"
  },
- "changes": []
+ "changes": [
+  {
+   "fact": "F001",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F002",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F005",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F007",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F011",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F017",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F021",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F024",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F026",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F028",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F031",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F040",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F041",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F042",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F043",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F045",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F046",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F049",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F052",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F054",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F056",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F059",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F061",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F065",
+   "why": "independent fact-check, 2026-12-24"
+  },
+  {
+   "fact": "F066",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F067",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F068",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F069",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F070",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F071",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  }
+ ]
 }

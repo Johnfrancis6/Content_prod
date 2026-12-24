@@ -1,4 +1,4 @@
-# 007-asml — handover (block A, session 1 running, 2026-12-24)
+# 007-asml — handover (block A, session 1, waiting for P and V1, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -7,19 +7,21 @@ Taste from 006: hook from a simple everyday comparison; humour in the words (sho
 Limits: French with Franco, short and simple; files in English; branch `claude/zealous-hopper-deag6z` only, no pull request, `git pull --rebase` before each push; write only in `videos/007-asml/`, its research notes and the shared files a step needs; never touch 003, 004, 006, do not work on 005; no paid tool; no secret in the repo; heavy files on Drive + `media.json`.
 
 ## Done
-- Folder, `00_brief/brief.md` (patterns, truth check of the title), `07_publish/packaging_fr.md`, 3 thumbnail prompts (`07_publish/thumbnails/prompts/A|B|C.txt`).
+- Folder, `00_brief/brief.md` (patterns, truth check of the title), `07_publish/packaging_fr.md`, thumbnail prompts A, B, C.
 - Title kept by Franco 2026-12-20: "Why China Can't Copy ASML"; 3 thumbnail ideas approved the same day.
-- Research started: `01_research/leads.md`; source copies on Drive.
+- Research: `facts.json` v2 (71 facts, 26 sources, quotes matched to the copies on Drive); independent check: 1 blocking, 8 major, minor points, all closed (`notes.json` N0001-N0010).
+- `story_fr.html`, `summary_fr.md` (3 angles; recommended: 1, copy the machine piece by piece). CI green.
 
 ## Next step
-1. Thumbnails: Cloudflare refused (code 4006) at 23:49, 00:00 and 00:04 UTC, 2026-12-24. Retry `wd-image gen` for A, B, C, or `wd-image import` the images Franco makes in the Gemini app. Check letters, `wd-image check`, 168 px test, then **stop at P** on the images.
-2. Research to V1 (block A steps 3–6), starting from `leads.md`.
+1. Thumbnails: Cloudflare returns 4006 since 23:49 UTC on 23 Dec (last try 00:16 on 24 Dec). Retry `wd-image gen` hourly, or `wd-image import` Franco's Gemini images. Check letters, `wd-image check`, 168 px test, show him, record P.
+2. V1: record his verdict in `validations.json`. After P and V1: block B in a new session "007-asml · B 1".
 
 ## Open for Franco
-P: his pick on the 3 images.
+P (pick on the 3 images) · V1 (story, angle).
 
 ## Watch
 - "Can't copy" is true today for EUV only. China reportedly started making older DUV machines in July 2026: say it early.
-- MATCH Act: passed by Congress 21 Dec 2026, not signed on 23 Dec. Re-check before script and publication.
+- MATCH Act: passed 21 Dec 2026; Trump undecided on 23 Dec, deadline 1 Jan. Re-check before script and publication.
+- Say "yet" in the first minute. Export controls are part of the answer. ASML's CEO has an interest in "10 to 15 years". The 2012 share money went back to shareholders (separate R&D fund: 1.38bn euros): do not say it paid for EUV.
 - Prototype story rests on anonymous Reuters sources: attribute. No accusation against a named person.
 - The reference video was not watched (public data only); do not work around YouTube's bot check.
