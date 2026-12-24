@@ -4,8 +4,11 @@
 // flat bright fills. Everything is a pure function of time t (seconds on the voice timeline).
 import React, {createContext, useContext} from 'react';
 import {INK} from '../characters/style';
-import {EXT, SETS} from './ext006';
+import {EXT as EXT6, SETS as SETS6} from './ext006';
+import {EXT7, SETS7} from './ext007';
 
+// 006's names always win: a set or object added for 007 can never change 006.
+const EXT = {...EXT7, ...EXT6}, SETS = {...SETS7, ...SETS6};
 export const SW = 1920, SH = 1080;
 const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 export const ease = (u: number) => { const v = clamp(u); return v < 0.5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2; };
