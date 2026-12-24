@@ -1,7 +1,7 @@
 {
  "criterion": "timing",
  "video": "006-openai",
- "shots": 270,
+ "shots": 271,
  "duration_s": 824.02,
  "fails": [],
  "warnings": [
@@ -9,7 +9,8 @@
   "B07.03 333.3 s: 3.2 s without an event",
   "B09.01 447.01 s: 3.1 s without an event",
   "B11.01 615.95 s: 3.0 s without an event",
-  "B13.01 728.37 s: 3.3 s without an event",
+  "B01.04 36.2 s: '?' may be cut by the frame",
+  "B10.02 553.4 s: '$1,000' may be cut by the frame",
   "B13.01 752.0 s: 'IF' may be cut by the frame"
  ],
  "verdict": "pass",
@@ -179,15 +180,23 @@
    "s": 3.0,
    "shot": "210",
    "block": "B11.01"
-  },
-  {
-   "from": 728.37,
-   "s": 3.3,
-   "shot": "245",
-   "block": "B13.01"
   }
  ],
  "cut_text": [
+  {
+   "shot": "023",
+   "block": "B01.04",
+   "t": 36.2,
+   "text": "?",
+   "over_px": 19
+  },
+  {
+   "shot": "192",
+   "block": "B10.02",
+   "t": 553.4,
+   "text": "$1,000",
+   "over_px": 14
+  },
   {
    "shot": "251",
    "block": "B13.01",

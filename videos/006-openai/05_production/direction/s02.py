@@ -4,7 +4,7 @@ from lib import *
 cs, ce, ck = chapter("THE DONATION BOX")
 BLOCKS = [
  {"block": "B02.01", "tempo": "normal", "st": [{"id": "t", "kind": "spot"}, cs, burst("i", *NAVY), burst("n", *ORANGE), {"id": "o", "kind": "office"}],
-  "cast": [C(A, 960, 985, .8, "a0", st="t", expr=[["B", "neutral"], ["@1+1.7", "happy"]], beats=[["@1+1.8", "wide", .9]]), P(50, 690, 985, .72, st="t", at="@1+1.5", turn=.5, expr=[["B", "happy"]]), P(51, 1230, 985, .72, st="t", at="@1+1.75", turn=-.5, expr=[["B", "happy"]]),
+  "cast": [C(A, 960, 985, .8, "a0", st="t", expr=[["B", "neutral"], ["@1+1.7", "happy"]], beats=[["@1+1.8", "wide", .9]]), PW(50, 60, 690, "@1+0.7", 985, .72, st="t", rate=6, turn=.5, expr=[["B", "happy"]]), PW(51, 1860, 1230, "@1+0.85", 985, .72, st="t", rate=6, turn=-.5, expr=[["B", "happy"]]),
            C(A, 960, 1010, .8, "a1", st="i", expr=[["B", "surprised"], ["@1+3.4", "laugh"]], beats=[["@1+3.4", "cheer", 1.6]]), P(50, 720, 1010, .7, st="i", turn=.5, expr=[["B", "surprised"], ["@1+3.4", "happy"]]), P(51, 1200, 1010, .7, st="i", turn=-.5, expr=[["B", "surprised"], ["@1+3.4", "happy"]]),
            *[P(520 + i, x, 1040, .72, st="i", at=f"@1+{4.9 + abs(i - 3.5) * .09:.2f}", front=True, expr=[["B", ["happy", "laugh"][i % 2]]], mv=[[f"@1+{4.9 + abs(i - 3.5) * .09:.2f}", 0, 420], [f"@1+{5.12 + abs(i - 3.5) * .09:.2f}", 0, -24], [f"@1+{5.25 + abs(i - 3.5) * .09:.2f}", 0, 0]]) for i, x in enumerate((90, 270, 450, 580, 1340, 1470, 1650, 1830))],
            C(INV, 560, 985, 1.05, "inv", st="n", expr=[["B", "greedy"], ["@2+0.75", "surprised"], ["@2+1.4", "sad"]], turn=.4),

@@ -1,23 +1,22 @@
-# 006-openai — handover (block C, session 3: animatic v3, V3 pending, 2026-12-24)
+# 006-openai — handover (block C done, V3 approved → block D session 1, 2026-12-24)
 
 ## Franco's decisions
-- Long video first; thumbnail **F** (gum bubble + needle), title "Sam Altman's $45 Billion Problem"; D and E kept for a thumbnail test.
-- v2 **not approved** (N0059): refine narration and animation, timing coherence, methods of big YouTubers. Script and voice are open again for this.
-- **Not yet given**: his OK on script v8 (14 lines reworded, proposed) and on animatic v3; his OK on the French spoken text. No French voice before it.
+- **V3 approved** (« Valider, moins de pop », D-122): script v8 with its 14 reworded lines, voice, animatic. Score, minutes, E5 not given. He sees the result again at V4.
+- « On finalise ces videos »; his change of style is for later videos, not this one.
+- Thumbnail **F** (gum bubble + needle), title "Sam Altman's $45 Billion Problem"; D and E kept for a thumbnail test.
+- **Not yet given**: his OK on the French spoken text. No French voice before it.
 
 ## Done
-- **Animatic v3**, 13 min 44 s, 270 shots: https://drive.google.com/file/d/1A_xjjPy136DsIDUIee-e4C5PjrSQwxDQ/view (`05_production/animatic/006_animatic_v3_540p.mp4`; v1, v2 kept). Pack: `views/V3_review_fr.md`; lines before/after: `02_story/script_changes_fr.md`.
-- Script v8: `script.md` is the master, `> timing` lines hold the pauses and tempo. Voice remade for 14 lines + "If." (L13.01.04, noise fixed), the 125 others reused; takes on Drive `04_audio/takes/v8_*`.
-- Picture: direction files still use v7 times, carried word by word (`meta.json` > `warp`, `04_audio/old_timeline.json`); new times are written `@2~word`. `autoact` adds reactions. Doc: `system/v3/README.md`.
-- E7 pass, `check_timing.py` pass, wd-ci OK. Method: `research_notes/concurrence/youtubers_method_timing_2026-12-24.md`, `crayon_grammaire_montage_2026-12-24_fr.md`. Nobody has listened to the mix yet.
+- **Animatic v4** = v3 with fewer pops (204 → 26), 13 min 44 s, 271 shots, voice + effects: https://drive.google.com/file/d/1QrZDW7r6v4ztkfkgp41ZV7zrojQoNb1d/view
+- `direction/arrivals.py`: how things enter; `KEEP` = the figures and jokes that still pop. `sNN.py` → `build.py` → `animatic.json`. Old times are carried onto the v8 voice (`meta.json` > `warp`); new ones are written `@2~word`. Doc: `system/v3/README.md`.
+- Locks: script v8, audio 2, picture 1: **no timing change now**. E7, timing, wd-ci pass. Nobody has listened to the mix.
 
-## Next step
-1. Franco's V3 answer: record in `validations.json`, `notes.json`. Rejected: change only what he names (`script.md` → `wd-validate convert` → `qwen_takes.py` → `final_voice.py assemble --words`; `sNN.py` → `build.py`), `check_timing.py`, render, show again.
-2. Approved: script v8 `--locked`, update `state.json` locks, open block D, session 1 (`docs/v3/blocks/D.md`).
-3. French: update the Google Doc (https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit) with the 14 lines of `script_fr_voice.md` without losing his edits; after his OK, the French voice (D-115 clips). `qwen_takes.py`, `spoken.py`, Whisper `small.en` are English only: add French first.
-
-## For block D
-- Placeholders to finish: SoftBank (B&W person with a sign), signs, buildings, booth. Check effect levels by ear, then add his 3 music tracks.
+## Next step (block D, `docs/v3/blocks/D.md`)
+1. **Picture**: lip-sync file from `04_audio/voice.wav` → `05_production/lips/voice.lips.json`, add it to `LIPS` in `system/remotion/src/v3/Root.tsx` (`Final-006`). Final look: check `FinalLook` on every set and object of `ext006.tsx`; finish the placeholders (SoftBank: B&W person with a sign; signs, buildings, booth). Render 1080p (`npx remotion render src/v3/index.ts Final-006`), E7 and E3. Do not bring pops back.
+2. **Sound**: effects are already placed (433, `autosfx.py`); move them to `06_sound/sound.plan.json`, check levels, mix to −14 LUFS, ≤ −1 dBTP. Music: Drive `channel/music/` does not exist yet; ask Franco for his tracks before the mix, do the rest first.
+3. **Packaging**, then V4 (`views/V4_review_fr.md`).
+4. French: the Google Doc (https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit) lacks the 14 new lines of `script_fr_voice.md`; add them without losing his edits. After his OK: French voice (D-115 clips); `qwen_takes.py`, `spoken.py` and Whisper `small.en` are English only.
+- Shared code (`kit.tsx`, `make_shots.py`) is also used by 007: do not change a default without telling its session.
 
 ## Watch
 - "Ten thousand dollars" (L12.01.02): the recorded sentence must last 6.6 to 7.7 s; longer = change the figure. The French one too.

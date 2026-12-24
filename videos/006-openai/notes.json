@@ -791,11 +791,11 @@
   "target": "05_production/direction/S01.json",
   "severity": "major",
   "problem": "V3: « le hook n'est pas captivant. Questionne gemini sur le hook de crayon capital pour t'inspirer de leur rythme, mecanisme d'animation, design ».",
-  "status": "open",
-  "resolution": "Hook v2: picture rebuilt on the same words and voice (25 shots, about 10 places, an event about every second, recorded effects). Waiting for Franco's answer.",
-  "evidence": "chat, 2026-12-24; research_notes/concurrence/crayon_hooks_gemini_2026-12-24_fr.md",
+  "status": "closed",
+  "resolution": "Hook v2: picture rebuilt on the same words and voice (25 shots, about 10 places, an event about every second, recorded effects).",
+  "evidence": "chat, 2026-12-24; research_notes/concurrence/crayon_hooks_gemini_2026-12-24_fr.md · typed by Franco in the coordination session, 2026-12-24 10:24 UTC: « Valider, moins de pop » (checked in its transcript)",
   "reason": null,
-  "closed_by": null
+  "closed_by": "A4"
  },
  {
   "id": "N0058",
@@ -805,11 +805,11 @@
   "target": "05_production/direction/",
   "severity": "major",
   "problem": "« on s'auccupe de ASML et open AI. Veille a ce que leur animations correspondes au rythme , mecanisme de crayon capital , bien expliquer , design clair et intuitif . L'animation doit s'inspirer du syle de montage de crayon capital . Rassure toi que les video soient reprises et amelioree »",
-  "status": "open",
-  "resolution": "Animatic v2, full length: S01, S02, S04, S07, S09–S14 reworked (idea built inside the shot, money as physical objects, one background per idea, speech bubbles), S03, S05, S06, S08 kept with effects added. Waiting for Franco's V3.",
-  "evidence": "typed by Franco in the coordination session, 2026-12-24 06:21 UTC (checked in its transcript); research_notes/concurrence/crayon_grammaire_montage_2026-12-24_fr.md",
+  "status": "closed",
+  "resolution": "Animatic v2, full length: S01, S02, S04, S07, S09–S14 reworked (idea built inside the shot, money as physical objects, one background per idea, speech bubbles), S03, S05, S06, S08 kept with effects added.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 06:21 UTC (checked in its transcript); research_notes/concurrence/crayon_grammaire_montage_2026-12-24_fr.md · typed by Franco in the coordination session, 2026-12-24 10:24 UTC: « Valider, moins de pop » (checked in its transcript)",
   "reason": null,
-  "closed_by": null
+  "closed_by": "A4"
  },
  {
   "id": "N0059",
@@ -819,10 +819,24 @@
   "target": "02_story/script.md, 05_production/direction/",
   "severity": "major",
   "problem": "V3 on v2, not approved: « la longue vide d'open  ai est a  rafiner. La narration et les animations sont a rafiner. ameliore la qualite de l'animation. inspire toi des conseils de grands  youtubeurs quelle  est leur methodes d'animation veille a la coherence du timing .  si  certains principes ont ete  oublier lors de la conceptions du contenu  veille a sa correction pour un  rendu plus agreable .  Fait de meme pour les autres contenus »",
-  "status": "open",
-  "resolution": "Animatic v3: script v8 (14 lines reworded, 126 kept; proposed, not approved), pauses with a reason, picture carried word by word onto the new voice, reactions to what arrives, still stretches and cut texts fixed. Waiting for Franco's V3.",
-  "evidence": "typed by Franco in the coordination session, 2026-12-24 08:09 UTC (checked in its transcript); research_notes/concurrence/youtubers_method_timing_2026-12-24.md",
+  "status": "closed",
+  "resolution": "Animatic v3: script v8 (14 lines reworded, 126 kept; proposed, not approved), pauses with a reason, picture carried word by word onto the new voice, reactions to what arrives, still stretches and cut texts fixed.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 08:09 UTC (checked in its transcript); research_notes/concurrence/youtubers_method_timing_2026-12-24.md · typed by Franco in the coordination session, 2026-12-24 10:24 UTC: « Valider, moins de pop » (checked in its transcript)",
   "reason": null,
-  "closed_by": null
+  "closed_by": "A4"
+ },
+ {
+  "id": "N0060",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "05_production/direction/",
+  "severity": "major",
+  "problem": "« les  video resemble a des seance de pop hup » (10:20 UTC), then « Valider, moins de pop ».",
+  "status": "closed",
+  "resolution": "direction/arrivals.py: pop kept for key figures and jokes only (204 pops during a block down to 26); signs and calendars are lowered, objects drop, captions slide, arrows are drawn, bubbles fade in. Pop sounds removed with them. Same story, voice and duration. He sees it at V4.",
+  "evidence": "animatic v4 (05_production/animatic/006_animatic_v4_540p.mp4), count on animatic.json, frames of the 148 moving arrivals",
+  "reason": null,
+  "closed_by": "A4"
  }
 ]

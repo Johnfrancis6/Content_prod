@@ -1,11 +1,13 @@
 """Recorded effects of the animatic, derived from the direction: one sound per arrival (Crayon grammar, N0058) + EXTRA by hand.
 Every automatic entry carries its element's place: make_shots keeps it only when the element is on screen."""
-BY = {"day": ("PAGE", .4), "fig": ("STAMP", .3), "sign": ("POP", .3), "text": ("POP", .25), "bigbill": ("BILLS", .25, .6), "coin": ("COIN", .3), "tag": ("POP", .35), "boom": ("STAMP", .55), "slip": ("PAGE", .4),
-      "phone2": ("PING", .35), "keys": ("KEYS", .35), "pop": ("CORK", .5), "arrow": ("WHOOSH", .15), "qb": ("POP", .35), "xmark": ("STAMP", .55), "tick": ("PING", .3), "icon": ("POP", .3), "receipt": ("KETTLE", .3, 1.6),
-      "chip": ("POP", .25), "thumb": ("WHOOSH", .3), "poster": ("PAGE", .3), "counter": ("STAMP", .4), "bulb": ("SWITCH", .6), "globe": ("POP", .4), "card": ("POP", .3), "people": ("POP", .3), "notes": ("BILLS", .22, 1.2), "photo": ("PAGE", .4),
-      "path": None, "smoke": ("FIREW", .15, .8), "stack": ("BILLS", .3, .8), "cap": ("POP", .3), "suitcase": ("SUITCASE", .5), "file": ("SUITCASE", .4), "pie": ("WHOOSH", .2), "key6": ("KEYS", .4), "jar": ("POP", .3), "clicks": ("CLICK", .4, .3), "arm": ("WHOOSH", .15), "shirtb": ("POP", .3)}
+from arrivals import KEEP, MOVED, after
+
+BY = {"day": ("PAGE", .4), "fig": ("STAMP", .3), "sign": ("WHOOSH", .16), "text": None, "bigbill": ("BILLS", .25, .6), "coin": ("COIN", .3), "tag": ("PAGE", .3), "boom": ("STAMP", .55), "slip": ("PAGE", .4),
+      "phone2": ("PING", .35), "keys": ("KEYS", .35), "pop": ("CORK", .5), "arrow": ("WHOOSH", .15), "qb": None, "xmark": ("STAMP", .55), "tick": ("PING", .3), "icon": ("WHOOSH", .14), "receipt": ("KETTLE", .3, 1.6),
+      "chip": ("CLICK", .25), "thumb": ("WHOOSH", .3), "poster": ("PAGE", .3), "counter": ("STAMP", .4), "bulb": ("SWITCH", .6), "globe": ("WHOOSH", .2), "card": ("PAGE", .4), "people": ("WHOOSH", .2), "notes": ("BILLS", .22, 1.2), "photo": ("PAGE", .4),
+      "path": None, "smoke": ("FIREW", .15, .8), "stack": ("BILLS", .3, .8), "cap": ("LID", .25), "suitcase": ("SUITCASE", .5), "file": ("SUITCASE", .4), "pie": ("WHOOSH", .2), "key6": ("KEYS", .4), "jar": ("LID", .4), "clicks": ("CLICK", .4, .3), "arm": ("WHOOSH", .15), "shirtb": ("PAGE", .3)}
 MOVE = {"door": ("DOOR", .3), "shutter": ("ZIP", .5, 1.2), "oven": ("FIREW", .22, .7), "gum": ("STRETCHS", .26), "socket": ("SWITCH", .6), "wall": ("HAMMER", .6), "newkit": ("WHOOSH", .3), "building": ("SHOVEL", .35), "till": ("TILL", .45, 1.2), "button": ("CLICK", .5, .3), "rail": ("CLICK", .8, .5), "stack": ("BILLS", .3, .8), "receipt": ("KETTLE", .3, 1.6), "card": ("LID", .5), "jar": ("COIN", .35), "booth": ("SWITCH", .5), "mug": ("CLICK", .2)}
-FXS = {"exclaim": ("PING", .2), "question": ("POP", .25), "sweat": ("DRIP", .18)}
+FXS = {"exclaim": ("PING", .2), "question": ("WHOOSH", .14), "sweat": ("DRIP", .18)}
 
 EXTRA = {
  "B02.01": [["B-1.6", "BOOM", .35], ["@2+3.5", "SUITCASE", .5]],
@@ -17,7 +19,7 @@ EXTRA = {
  "B04.01": [["@1+3.8", "LID", .6], ["@6+1.0", "SLIDE", .25, 1.0]],
  "B04.02": [["B-0.3", "STEPS", .35, 3.0], ["@1>-0.2", "KEYS", .4], ["@2+5.7", "KEYS", .45]],
  "B04.03": [["B+0.6", "PAGE", .5]],
- "B05.01": [["B-1.7", "BOOM", .35], ["@1+4.95", "TILL", .4, 1.0], ["@2+0.7", "STEPS", .35, 3.8], *[[f"@2+{1.1 + i * .34:.2f}", "POP", .12, .2] for i in range(11)]],
+ "B05.01": [["B-1.7", "BOOM", .35], ["@1+4.95", "TILL", .4, 1.0], ["@2+0.7", "STEPS", .35, 3.8], ["@2+1.1", "WALKCROWD", .25, 3.6]],
  "B06.01": [["B+0.6", "SUITCASE", .4], ["@1+5.0", "STEPS", .3, 1.4], ["@2+1.3", "PLATES", .25, .8], *[[f"@3+{q}", "CLICK", .5, .3] for q in (.05, .7, 1.2, 1.55, 1.9, 2.2, 2.45)], ["@4+0.1", "STAMPEDE", .5, 2.6], ["@4+1.4", "CHEER", .35, 3.2], ["@4+3.7", "GASP", .2, 1.2]],
  "B06.02": [["B-0.2", "STEPS", .5, 2.2], ["@1+2.6", "SUITCASE", .8], ["@2+0.1", "STRETCH", .5, 1.4], ["@2+4.4", "FIRE", .3, 3.6]],
  "B07.01": [["@1+0.0", "PAGE", .6], ["@1+3.1", "CHAIR", .6, 1.8], ["@2+0.2", "SLAM", .5], ["@4+6.5", "KEYS", .45]],
@@ -60,8 +62,11 @@ def add(b):
         st, x, y = (a.get("st", st0), a["x"] + e["x"], a["y"] + e["y"]) if a else (e.get("st", st0), e["x"], e["y"])
         if e["t"] == "fig" and e.get("st") == "card":
             continue
-        if e.get("at", "B") != "B" and BY.get(e["t"]) and (e.get("anim") != "none" or e["t"] in ("boom", "notes", "clicks", "pop", "suitcase", "day")):
-            put(e["at"], BY[e["t"]], st, x, y)
+        if e.get("at", "B") != "B" and BY.get(e["t"]) and (e.get("anim") != "none" or id(e) in MOVED or e["t"] in ("boom", "notes", "clicks", "pop", "suitcase", "day")):
+            if e["t"] == "fig" and e.get("text") not in KEEP:
+                continue  # a caption that slides in stays silent
+            heavy = id(e) in MOVED and e["t"] in ("coin", "jar", "cap", "dbox", "bigbill")
+            put(after(e["at"], .24) if heavy else e["at"], BY[e["t"]], st, x, y)
         if e["t"] in MOVE and "val" in e:
             v = e["val"]
             for (t0, p), (_, q) in zip(v, v[1:]):
