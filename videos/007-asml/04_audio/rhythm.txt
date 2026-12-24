@@ -1,4 +1,5 @@
 # 007 — pauses with a reason (Franco 2026-12-24, N0043; values: research_notes/concurrence/youtubers_method_timing_2026-12-24.md)
+# keys are the words Whisper hears (harleuk = Hawryluk)
 # LINE | pause after it, s (- = last line of its block: the block's silence applies) | why | inner pauses: last words of a sentence = silence, s ; … | tempo of the whole line (optional)
 L01.01.01 | 0.55 | new idea | bricks=0.35 ; pieces=0.4 ; manual=0.5
 L01.01.02 | - | | bricks=0.35 ; build it=0.5
@@ -45,7 +46,7 @@ L04.01.02 | 0.7 | hold before the glow | a pancake=0.6
 L04.01.03 | - | | it glows=0.55
 L04.02.01 | 0.5 | he starts to count | enough=0.4
 L04.02.02 | 0.35 | cut off |
-L04.02.03 | 0.7 | key figure | thousand drops=0.55 ; every second=0.6 | 0.93
+L04.02.03 | 0.7 | key figure | drops=0.55 ; every second=0.6 | 0.93
 L04.02.04 | - | | gets dark=0.55
 L04.03.01 | 0.5 | image coming | problem=0.4 ; it splashes=0.45
 L04.03.02 | 0.75 | joke, reaction |
@@ -62,7 +63,7 @@ L05.02.03 | 0.45 | before the fall |
 L05.02.04 | 0.9 | punchline |
 L05.02.05 | - | |
 L05.03.01 | 0.6 | new idea | fifty watts=0.65 ; decent speed=0.4
-L05.03.02 | 0.6 | key figure | and china=0.5 ; and fifty=0.5
+L05.03.02 | 0.6 | key figure | china=0.5 ; and fifty=0.5
 L05.03.03 | 0.6 | new idea | finish line=0.4 ; keeps moving=0.5
 L05.03.04 | - | | fine=0.35 ; his light=0.4 ; carry it=0.5
 L06.01.01 | 0.45 | same idea | swallows it=0.4 ; a lens=0.35
@@ -96,7 +97,7 @@ L08.01.01 | 0.8 | before the name | eighty five=0.4
 L08.01.02 | 0.9 | badge hold |
 L08.01.03 | 0.6 | reaction | colleagues=0.4
 L08.01.04 | - | | whole story=0.55
-L08.02.01 | 0.45 | quote follows | american tries=0.4 ; hawryluk=0.45
+L08.02.01 | 0.45 | quote follows | american tries=0.4 ; harleuk=0.45
 L08.02.02 | 0.8 | he gives up |
 L08.02.03 | 0.8 | joke, then the phone |
 L08.02.04 | 0.6 | new idea | phone rang=0.6
@@ -155,7 +156,7 @@ L12.02.04 | - | | surprisingly far=0.5
 L12.03.01 | 0.5 | he gets up |
 L12.03.02 | 0.55 | new idea | the garage=0.5
 L12.03.03 | 0.7 | new idea |
-L12.03.04 | 0.9 | key figure | and thirty=0.75 | 0.95
+L12.03.04 | 0.9 | key figure | thirty=0.75 | 0.95
 L12.03.05 | - | |
 L13.01.01 | 0.5 | same idea | has one=0.55
 L13.01.02 | 0.55 | joke coming | in public=0.4
