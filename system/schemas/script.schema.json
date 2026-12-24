@@ -36,6 +36,9 @@
         "thought": {"type": "boolean"}, "relaunch": {"type": "boolean"}, "text": {"$ref": "common.schema.json#/$defs/text"},
         "facts": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/factOrColourId"}},
         "keywords": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/text"}},
+        "pause_s": {"type": "number", "minimum": 0, "description": "silence after the line, s (default 0.5)"},
+        "breaks": {"type": "array", "items": {"type": ["number", "null"], "minimum": 0}, "description": "silence between the sentences of the line, in order; null = as spoken"},
+        "rate": {"type": "number", "minimum": 0.8, "maximum": 1.2, "description": "tempo of the line, pitch kept (0.9 = slower)"},
         "words": {"type": "integer", "minimum": 1}}}
   }
 }

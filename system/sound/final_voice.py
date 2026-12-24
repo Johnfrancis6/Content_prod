@@ -20,6 +20,10 @@ rate outside 1.8–4.6 words/s is refused. Then the layout of the table read (D-
 each block's D-40 silence after its last line. Each line is set to −16 LUFS (linear gain from its measured loudness),
 each block is measured again (ffmpeg ebur128), set to −16 LUFS and peak-limited at −1 dBFS; 48 kHz mono 16-bit.
 Keywords (`{{keywords}}` of the script) are timed from Whisper's word times on the levelled line (D-07: keywords only).
+A line of script.json may set its own timing (Franco, 2026-12-24: a pause has a reason; without these keys nothing changes):
+`pause_s` = silence after the line instead of 0.5 s; `breaks` = silence between its sentences, one value per boundary, in
+order (null = as spoken): the take is cut in its own silence, never in a word; `rate` = tempo (0.9 = slower, pitch kept).
+`--words` also writes VIDEO/04_audio/words.json: the start and end of every written word (picture sync).
 Writes VIDEO/04_audio/lines.json and blocks.json (formats.md), and OUT/lines/, OUT/blocks/, OUT/voice.wav and .mp3,
 OUT/assemble.json (VO1–VO3 inputs). Needs ffmpeg, faster-whisper (LIC-WSP-0001), librosa (LIC-PY-0002).
 """
@@ -250,6 +254,89 @@ def keyword_time(wm, wav, keyword):
     return None
 
 
+def sentences(text):
+    return [x for x in re.split(r"(?:(?<=[.?!…:])|(?<=[.?!…:][\"”']))\s+(?=[\"“'…A-Z0-9$])", text) if x.strip()]
+
+
+def heard_words(wm, wav):
+    """[(canonical word, start, end)] of a levelled line, from Whisper."""
+    segs, _ = wm.transcribe(pcm16k(wav), beam_size=5, language="en", word_timestamps=True)
+    out = []
+    for s in segs:
+        for w in s.words:
+            c = canon(w.word)
+            for i, tok in enumerate(c):
+                out.append((tok, w.start + (w.end - w.start) * i / len(c), w.start + (w.end - w.start) * (i + 1) / len(c)))
+    return out
+
+
+def word_times(text, heard, total):
+    """[[written word, start, end]] : the written words aligned to the heard ones (difflib), the missing ones interpolated."""
+    import difflib
+    toks = [w for w in text.split() if canon(w)]
+    flat = [(c, i) for i, w in enumerate(toks) for c in canon(w)]
+    sm = difflib.SequenceMatcher(None, [c for c, _ in flat], [h[0] for h in heard], autojunk=False)
+    t = {}
+    for a, b, n in sm.get_matching_blocks():
+        for k in range(n):
+            i = flat[a + k][1]
+            t[i] = (min(t[i][0], heard[b + k][1]), heard[b + k][2]) if i in t else (heard[b + k][1], heard[b + k][2])
+    out = []
+    for i, w in enumerate(toks):
+        if i not in t:
+            lo = max((j for j in t if j < i), default=None)
+            hi = min((j for j in t if j > i), default=None)
+            a, b = (t[lo][1] if lo is not None else 0.0), (t[hi][0] if hi is not None else total)
+            j0, n = (lo if lo is not None else -1), (hi if hi is not None else len(toks)) - (lo if lo is not None else -1) - 1
+            t_i = (a + (b - a) * (i - j0 - 1) / n, a + (b - a) * (i - j0) / n)
+        else:
+            t_i = t[i]
+        out.append([w, round(t_i[0], 3), round(t_i[1], 3)])
+    return out
+
+
+def set_breaks(wm, wav, text, breaks, work):
+    """Set the silence between the sentences of a line: cut inside the take's own silence at each boundary."""
+    import numpy as np, soundfile as sf
+    y, sr = sf.read(str(wav))
+    sents = sentences(text)
+    if len(breaks) != len(sents) - 1:
+        raise SystemExit(f"{wav.stem}: {len(breaks)} breaks for {len(sents)} sentences: {sents}")
+    wt = word_times(text, heard_words(wm, wav), len(y) / sr)
+    h = int(0.01 * sr)
+    db = np.array([20 * np.log10(np.sqrt(np.mean(y[i:i + h] ** 2)) + 1e-9) for i in range(0, len(y) - h, h)])
+    n, cuts = 0, []
+    for k, br in enumerate(breaks):
+        n += sum(1 for w in sents[k].split() if canon(w))
+        if br is None:
+            continue
+        mid = (wt[n - 1][2] + wt[n][1]) / 2
+        a, b = max(int((mid - 0.45) * 100), 0), min(int((mid + 0.45) * 100), len(db))
+        runs, i = [], a  # the silent run (under -42 dBFS) that is long and near the boundary, else the quietest 10 ms
+        while i < b:
+            if db[i] < -42:
+                j = i
+                while j < len(db) and db[j] < -42:
+                    j += 1
+                runs.append((min(j - i, 40) - abs((i + j) / 2 - mid * 100) * 0.5, i, j)); i = j
+            i += 1
+        if runs:
+            _, i, j = max(runs)
+        else:
+            i = a + int(np.argmin(db[a:b])); j = i + 1
+        cuts.append((i / 100, j / 100, br))
+    if not cuts:
+        return
+    parts, t0, fade = [], 0.0, int(0.008 * sr)
+    for i, j, br in cuts:
+        e, s2 = min(i + 0.05, (i + j) / 2), max(j - 0.04, (i + j) / 2)
+        p = y[int(t0 * sr):int(e * sr)].copy(); p[-fade:] *= np.linspace(1, 0, fade); parts.append(p)
+        parts.append(np.zeros(int(max(br - (e - i) - (j - s2), 0) * sr)))
+        t0 = s2
+    p = y[int(t0 * sr):].copy(); p[:fade] *= np.linspace(0, 1, fade); parts.append(p)
+    sf.write(str(wav), np.concatenate(parts), sr, subtype="PCM_16")
+
+
 def throughput(dirs):
     """VO5: every take made for this voice (takes.json of each folder generated in the session), compute vs audio."""
     n = comp = aud = 0.0
@@ -291,9 +378,20 @@ def assemble(a):
         retake = not (first and first[0]["wer"] <= VO1_MAX)  # VO3: the first take (first seed) did not pass VO1
         trimmed, level = work / f"{l['id']}_t.wav", out / "lines" / f"{l['id']}.wav"
         trim(Path(tk["dir"]) / tk["file"], trimmed)
-        i, _ = lufs(trimmed)
         d0 = dur(trimmed)
+        if d0 < 1.0:  # loudness needs 0.4 s blocks: a one-word line read -70 LUFS and was blown up into noise (006 "If.", 2026-12-24)
+            rep = work / f"{l['id']}_rep.wav"
+            ff("-stream_loop", str(int(3 / d0)), "-i", trimmed, "-c:a", "pcm_s16le", rep)
+            i, _ = lufs(rep)
+        else:
+            i, _ = lufs(trimmed)
         ff("-i", trimmed, "-af", f"volume={TARGET - i:.2f}dB,afade=t=out:st={max(d0 - 0.02, 0):.3f}:d=0.02", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", level)
+        if l.get("rate"):
+            tmp = work / f"{l['id']}_r.wav"
+            ff("-i", level, "-af", f"rubberband=tempo={l['rate']}:formant=preserved:pitchq=quality", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", tmp)
+            tmp.replace(level)
+        if l.get("breaks"):
+            set_breaks(wm, level, l["text"], l["breaks"], work)
         kws = [{"text": k, "t_line": keyword_time(wm, level, k)} for k in l.get("keywords", [])]
         by_line[l["id"]] = {"id": l["id"], "speaker": l["speaker"], "tone": l.get("tone"), "text": l["text"], "spoken": tk["said"],
                             "ref_clip": tk["ref"], "source": tk["source"], "file": f"audio/lines/{l['id']}.wav", "take": cands[l["id"]].index(tk) + 1,
@@ -301,7 +399,8 @@ def assemble(a):
                             "candidates": [{"seed": t["seed"], "wer": t["wer"], "f0_ratio": t["f0_ratio"]} for t in cands[l["id"]]],
                             "duration_s": round(dur(level), 3), "words_per_s": tk["words_per_s"], "heard": tk["heard"], "wer": tk["wer"], "f0_ratio": tk["f0_ratio"],
                             "end_db": tk["end_db"], "retake": retake, **{k: tk[k] for k in ("pitch_semitones", "slowed") if k in tk},
-                            "status": "ok" if tk["wer"] <= VO1_MAX else "flagged", "_kws": kws}
+                            "status": "ok" if tk["wer"] <= VO1_MAX else "flagged", "_kws": kws,
+                            **({"_words": word_times(l["text"], heard_words(wm, level), dur(level))} if a.words else {})}
         print(l["id"], tk["seed"], tk["wer"], tk["f0_ratio"], flush=True)
 
     blocks, parts_all, t = [], [], 0.0
@@ -322,7 +421,11 @@ def assemble(a):
             for j, l in enumerate(ls):
                 r = by_line[l["id"]]
                 if j:
-                    parts.append(gap); rel += GAP
+                    p = ls[j - 1].get("pause_s", GAP)
+                    if p != GAP:
+                        g = work / f"gap_{p}.wav"
+                        ff("-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", str(p), "-c:a", "pcm_s16le", g)
+                    parts.append(gap if p == GAP else g); rel += p
                 parts.append(out / "lines" / f"{l['id']}.wav")
                 lt.append((l["id"], rel, rel + r["duration_s"]))
                 rel += r["duration_s"]
@@ -337,7 +440,7 @@ def assemble(a):
             bd = max(dur(bf), rel)  # the concat can be a few samples shorter than the sum of the lines
             kws = [{"text": k["text"], "line": lid, "t": round(start + s + k["t_line"], 3) if k["t_line"] is not None else None}
                    for lid, s, _ in lt for k in by_line[lid]["_kws"]]
-            gap_after = GAP + b.get("silence_s", 0)
+            gap_after = round(ls[-1].get("pause_s", GAP) + b.get("silence_s", 0), 3)
             blocks.append({"id": b["id"], "file": f"audio/blocks/{b['id']}.wav", "start": round(start, 3), "end": round(start + bd, 3),
                            "lines": [{"id": lid, "start": round(start + s, 3), "end": round(start + e, 3)} for lid, s, e in lt],
                            "keywords": kws, "lufs": bi, "peak_dbfs": bpk, "gap_after_s": gap_after})
@@ -361,6 +464,10 @@ def assemble(a):
     running = round(dur(out / "voice.wav"), 2)
 
     video = Path(a.video)
+    if a.words:
+        wj = {x["id"]: [[w, round(x["start"] + s, 3), round(x["start"] + e, 3)] for w, s, e in by_line[x["id"]].get("_words", [])]
+              for b in blocks for x in b["lines"]}
+        (video / "04_audio" / "words.json").write_text("{\n" + ",\n".join(f' {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}' for k, v in wj.items()) + "\n}\n", encoding="utf-8")
     ld = [{k: v for k, v in r.items() if not k.startswith("_")} for r in by_line.values()]
     today = dt.date.today().isoformat()
     (video / "04_audio" / "lines.json").write_text(json.dumps(
@@ -393,6 +500,7 @@ def main():
     ap.add_argument("--out")
     ap.add_argument("--generated", action="append", default=[], help="folders of takes made for this voice (VO5 throughput)")
     ap.add_argument("--placeholder", action="append", default=[], help="LINE=SECONDS: silence for a line whose voice waits for its sample (status pending)")
+    ap.add_argument("--words", action="store_true", help="also write 04_audio/words.json (start and end of every word)")
     ap.add_argument("--first-seed", type=int, default=1235, help="the seed of the first take (VO3 counts lines it did not settle)")
     a = ap.parse_args()
     check(a) if a.cmd == "check" else assemble(a)

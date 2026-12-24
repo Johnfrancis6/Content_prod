@@ -37,5 +37,29 @@ class SpokenNumbers(unittest.TestCase):
         self.assertEqual(spoken.numbers_in_words("a $200 million advance"), "A two hundred million dollar advance")
 
 
+class LineTiming(unittest.TestCase):
+    """Per-line pauses and word times (Franco, 2026-12-24)."""
+
+    def test_sentences(self):
+        from final_voice import sentences
+        self.assertEqual(sentences('It eats so much… you lose. Yes? "No." OK'), ["It eats so much… you lose.", "Yes?", '"No."', "OK"])
+
+    def test_word_times_fill_a_missed_word(self):
+        from final_voice import word_times
+        self.assertEqual(word_times("One big box.", [("one", 0.0, 0.2), ("box", 0.6, 1.0)], 1.2),
+                         [["One", 0.0, 0.2], ["big", 0.2, 0.6], ["box.", 0.6, 1.0]])
+
+    def test_script_timing_line(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from wdlib.convert import convert
+        md = ("## S01 · A\n### B01.01 · x\n> where: a\n> who: NARRATOR\n> intent: b\n> recon: no\n> hook: no\n"
+              "> timing L01.01.01: breaks 0.8; pause 1; rate 0.95\n\nNARRATOR (calm): One. Two.\nNARRATOR (calm): Three.\n")
+        doc, errs = convert(md, video="001-test", facts={"facts": []}, cast={"characters": []})
+        self.assertEqual(errs, [])
+        a, b = doc["sections"][0]["blocks"][0]["lines"]
+        self.assertEqual((a["breaks"], a["pause_s"], a["rate"]), ([0.8], 1.0, 0.95))
+        self.assertNotIn("pause_s", b)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -49,13 +49,63 @@ def main():
             l["start"] += PRE; l["end"] += PRE
     duration = round(timing["running_time_s"] + PRE + float(direction_meta.get("tail_s", TAIL)), 3)
 
+    # words of the voice (final_voice.py --words): '@2~billion' = that word's start in line 2, '@2~billion#2' its second
+    # occurrence, '@2~billion>' its end. `meta.json` warp: a direction written on an older voice is carried word by word onto
+    # the new one: every time that names no word is read on the old timeline, then mapped (blocks with "now": true are not).
+    wf = vdir / "04_audio/words.json"
+    words = json.loads(wf.read_text()) if wf.exists() else {}
+    if words:
+        for ws in words.values():
+            for w in ws:
+                w[1] += PRE; w[2] += PRE
+    plain = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())  # noqa: E731
+    warp, old, now = {}, {}, {d["block"] for d in direction["blocks"] if d.get("now")}
+    if direction_meta.get("warp"):
+        import difflib
+        old = json.loads((vdir / "05_production/direction" / direction_meta["warp"]).read_text())
+        for bid, ob in old.items():
+            pts = []
+            for lid, ol in ob["lines"].items():
+                nl, a, b = lines[lid], [plain(w[0]) for w in ol["words"]], [plain(w[0]) for w in words[lid]]
+                pts += [(ol["start"], nl["start"]), (ol["end"], nl["end"])]
+                for i, j, n in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+                    for k in range(n):
+                        o, w = ol["words"][i + k], words[lid][j + k]
+                        pts += [(o[1], w[1]), (o[2], w[2])]
+            keep = []
+            for p in sorted(pts):  # both sides must grow
+                if not keep or (p[0] > keep[-1][0] + .01 and p[1] >= keep[-1][1]):
+                    keep.append(p)
+            warp[bid] = keep
+
+    def mapped(v, bid):
+        if bid not in warp or bid in now:
+            return v
+        p = warp[bid]
+        if v <= p[0][0]:
+            return round(p[0][1] + v - p[0][0], 3)
+        for (a, x), (b, y) in zip(p, p[1:]):
+            if v <= b:
+                return round(x + (y - x) * (v - a) / (b - a), 3)
+        return round(p[-1][1] + v - p[-1][0], 3)
+
     def tm(spec, bid):
         if isinstance(spec, (int, float)):
             return float(spec)
+        m = re.fullmatch(r"@(\d+)~([^#>+-]+)(?:#(\d+))?(>?)([+-][\d.]+)?", spec.strip())
+        if m:
+            n, w, k, end, off = m.groups()
+            hit = [q for q in words.get(f"L{bid[1:]}.{int(n):02d}", []) if plain(q[0]) == plain(w)]
+            if len(hit) < int(k or 1):
+                raise SystemExit(f"{bid}: word {w!r} not in line {n}")
+            return round(hit[int(k or 1) - 1][2 if end else 1] + (float(off) if off else 0.0), 3)
         m = re.fullmatch(r"(@\d+|B|L\d\d\.\d\d\.\d\d|B\d\d\.\d\d)(>?)([+-][\d.]+)?", spec.strip())
         if not m:
             raise SystemExit(f"{bid}: bad time {spec!r}")
         ref, end, off = m.groups()
+        if bid in warp and bid not in now and not ref.startswith("B0") and not ref.startswith("B1"):
+            o = old[bid] if ref == "B" else old[bid]["lines"][f"L{bid[1:]}.{int(ref[1:]):02d}" if ref.startswith("@") else ref]
+            return mapped(o["end" if end else "start"] + (float(off) if off else 0.0), bid)
         if ref == "B" or ref.startswith("B"):
             b = blocks[bid if ref == "B" else ref]
             v = b["end"] if end else b["start"]
@@ -217,6 +267,17 @@ def main():
     for b in out_blocks:
         if b["id"] not in covered:
             problems.append(f"{b['id']}: no shot")
+
+    if direction_meta.get("warp"):  # what is already there at the start of a block is there from its first shot, not from its first word
+        for b in out_blocks:
+            t0 = min((s["from"] for s in shots if s["block"] == b["id"]), default=b["from"])
+            for e in b["els"]:
+                if e.get("anim") == "none" and t0 < e["at"] <= b["from"] + 1e-3:
+                    e["at"] = t0
+    if direction_meta.get("autoact"):  # reactions to what arrives, small life in the holes (autoact.py)
+        sys.path.insert(0, str(Path(__file__).parent))
+        from autoact import act
+        print("autoact:", act(out_blocks, shots))
 
     # a text never trails over the next shot: its 0.25 s fade ends on the cut
     cuts = [q["from"] for q in shots]

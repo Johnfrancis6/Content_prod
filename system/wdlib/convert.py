@@ -19,7 +19,7 @@ RE_BRACKET = re.compile(r"\[([^\]]*)\]")
 RE_KEYWORD = re.compile(r"\{\{(.+?)\}\}")
 RE_SENTENCE_END = re.compile(r"(?<=[.!?…])\s+")
 RE_COMMENT = re.compile(r"^<!--.*-->$")
-META_KEYS = {"where", "who", "intent", "recon", "hook", "show", "sound", "beat", "silence"}
+META_KEYS = {"where", "who", "intent", "recon", "hook", "show", "sound", "beat", "silence", "timing"}
 REQUIRED_META = ("where", "who", "intent", "recon", "hook")
 
 
@@ -129,6 +129,12 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
         for beat in block.get("beats", []):
             if beat["line"] not in line_ids:
                 err(n, "SYNTAX", f"beat {beat['line']} points to no line of block {block['id']}")
+        for lid, t in block.pop("_timing", {}).items():
+            if lid not in line_ids:
+                err(n, "SYNTAX", f"timing {lid} points to no line of block {block['id']}")
+            for l in block["lines"]:
+                if l["id"] == lid:
+                    l.update(t)
         who = set(block.get("who", []))
         for l in block["lines"]:
             if who and l["speaker"] not in who:
@@ -181,6 +187,19 @@ def convert(md_text, *, video, facts=None, cast=None, version=1, locked=False):
                     err(n, "SYNTAX", "'> beat' needs a line id: '> beat Lnn.nn.nn: action'")
                 else:
                     block.setdefault("beats", []).append({"line": lid, "action": value})
+            elif key == "timing":  # '> timing Lnn.nn.nn: breaks 0.5 0.4; pause 0.6; rate 0.95' (final_voice.py: silences and tempo of the line)
+                try:
+                    t = {}
+                    for part in value.split(";"):
+                        name, *nums = part.split()
+                        if name == "breaks":
+                            t["breaks"] = [None if x == "-" else float(x) for x in nums]
+                        else:
+                            t[{"pause": "pause_s", "rate": "rate"}[name]] = float(nums[0])
+                    assert lid
+                    block.setdefault("_timing", {})[lid] = t
+                except (KeyError, ValueError, IndexError, AssertionError):
+                    err(n, "SYNTAX", "'> timing Lnn.nn.nn: breaks 0.5 0.4; pause 0.6; rate 0.95' expected")
             elif lid:
                 err(n, "SYNTAX", f"'> {key}' takes no line id")
             elif key in ("recon", "hook"):
