@@ -1,4 +1,27 @@
 {
  "video": "006-openai",
- "results": []
+ "results": [
+  {
+   "id": "VO1",
+   "stage": "07",
+   "value": 0,
+   "threshold": "0 wrong name or figure, WER <= 3 % per line",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "script v7",
+   "note": "E6; value = wrong names or figures heard by Whisper small.en; 140/140 lines at WER <= 3 %"
+  },
+  {
+   "id": "E4",
+   "stage": "07",
+   "value": 793.42,
+   "threshold": "13-14 min +-10 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-24",
+   "version": "script v7",
+   "note": "real length of the English voice, 13 min 13 s; L12.01.02 lasts 7.24 s (6.6-7.7)"
+  }
+ ]
 }

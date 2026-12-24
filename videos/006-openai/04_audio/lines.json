@@ -1,0 +1,4194 @@
+{
+ "video": "006-openai",
+ "script_version": 7,
+ "date": "2026-12-24",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "throughput": {
+  "takes": 189,
+  "compute_s": 2301,
+  "audio_s": 889,
+  "x_real_time": 2.59,
+  "where": "session container, 4 CPU, no GPU, in the background"
+ },
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Imagine a restaurant. All you can eat, two hundred dollars a month.",
+   "spoken": "Imagine a restaurant. All you can eat, two hundred dollars a month.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 3.6,
+   "words_per_s": 3.33,
+   "heard": "Imagine a restaurant all you can eat $200 a month",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -46.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Customers love it. They eat so much… you lose money.",
+   "spoken": "Customers love it. They eat so much… you lose money.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.335
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.331
+    }
+   ],
+   "duration_s": 2.905,
+   "words_per_s": 3.44,
+   "heard": "Customers love it. They eat so much you lose money.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -54.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now swap the food for ChatGPT. In early 2025, that was his problem.",
+   "spoken": "Now swap the food for ChatGPT. In early twenty twenty-five, that was his problem.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 4.691,
+   "words_per_s": 3.2,
+   "heard": "Now swap the food for chat GPT. In early 2025, that was his problem.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -27.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Sam Altman.",
+   "spoken": "Sam Altman.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.868,
+   "words_per_s": 2.31,
+   "heard": "Sam Altman",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -22.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars in 2026.",
+   "spoken": "Today, the problem is bigger. His company is reportedly set to burn forty-five billion dollars in twenty twenty-six.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 6.455,
+   "words_per_s": 3.1,
+   "heard": "Today, the problem is bigger. His company is reportedly set to burn $45 billion in 2026.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -29.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "A hundred and twenty-three million a day.",
+   "spoken": "A hundred and twenty-three million a day.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 2.08,
+   "words_per_s": 3.85,
+   "heard": "123 million a day.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -16.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.04.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And in spring 2026, investors valued it at eight hundred and fifty-two billion.",
+   "spoken": "And in spring twenty twenty-six, investors valued it at eight hundred and fifty-two billion.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.04.01.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 4.713,
+   "words_per_s": 3.4,
+   "heard": "And in spring 2026, investors valued it at $852 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -60.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.04.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The strangest part? It started as a non-profit, living on donations.",
+   "spoken": "The strangest part? It started as a non-profit, living on donations.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.04.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    }
+   ],
+   "duration_s": 4.301,
+   "words_per_s": 2.79,
+   "heard": "The strangest part? It started as a non-profit living on donations.",
+   "wer": 0.0,
+   "f0_ratio": 1.155,
+   "end_db": -22.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.04.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So who's paying for all this? And what happens when they stop?",
+   "spoken": "So who's paying for all this? And what happens when they stop?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.04.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L01.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 3.238,
+   "words_per_s": 3.71,
+   "heard": "So who's paying for all this, and what happens when they stop?",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -53.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "December 2015. A small team has a very big idea: build artificial intelligence for everyone.",
+   "spoken": "December twenty fifteen. A small team has a very big idea: build artificial intelligence for everyone.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L02.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 5.875,
+   "words_per_s": 2.72,
+   "heard": "December 2015. A small team has a very big idea. Build artificial intelligence for everyone.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -44.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "No shareholders to please. No profit to chase. Just a donation box.",
+   "spoken": "No shareholders to please. No profit to chase. Just a donation box.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L02.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 4.805,
+   "words_per_s": 2.5,
+   "heard": "No shareholders to please. No profit to chase. Just a donation box.",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -10.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The backers, Elon Musk among them, make a promise.",
+   "spoken": "The backers, Elon Musk among them, make a promise.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 3.048,
+   "words_per_s": 2.95,
+   "heard": "The backers, Elon Musk among them, make a promise.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -55.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"We're giving you one billion dollars!\"",
+   "spoken": "\"We're giving you one billion dollars!\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 2.001,
+   "words_per_s": 2.5,
+   "heard": "We're giving you one billion dollars.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -50.1,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Great. Can I have it?\"",
+   "spoken": "\"Great. Can I have it?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 2,
+   "take_file": "male_1236/L02.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.346
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 1.49,
+   "words_per_s": 3.36,
+   "heard": "Great. Can I have it?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -25.9,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"We said giving. We didn't say when.\"",
+   "spoken": "\"We said giving. We didn't say when.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L02.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 2.079,
+   "words_per_s": 3.37,
+   "heard": "We said giving. We didn't say when.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -15.9,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "By 2021, a hundred and thirty-three million had come in.",
+   "spoken": "By twenty twenty-one, a hundred and thirty-three million had come in.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L02.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 3.512,
+   "words_per_s": 3.42,
+   "heard": "By 2021, 133 million had come in.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -19.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's like a friend who promises to bring dinner, and shows up with the bread.",
+   "spoken": "It's like a friend who promises to bring dinner, and shows up with the bread.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    }
+   ],
+   "duration_s": 3.555,
+   "words_per_s": 4.22,
+   "heard": "It's like a friend who promises to bring dinner and shows up with the bread.",
+   "wer": 0.0,
+   "f0_ratio": 1.063,
+   "end_db": -32.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "You can still do a lot with that much bread. Unless you're feeding a computer.",
+   "spoken": "You can still do a lot with that much bread. Unless you're feeding a computer.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L02.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 4.264,
+   "words_per_s": 3.52,
+   "heard": "You can still do a lot with that much bread, unless you're feeding a computer.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -22.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Because AI learns by eating. You feed it examples, mountains of them, and rows of chips chew through them day and night.",
+   "spoken": "Because AI learns by eating. You feed it examples, mountains of them, and rows of chips chew through them day and night.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L03.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 6.376,
+   "words_per_s": 3.45,
+   "heard": "because AI learns by eating. You feed it examples, mountains of them, and rows of chips chew through them day and night.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -65.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The more it eats, the better it tends to get. So you feed it more.",
+   "spoken": "The more it eats, the better it tends to get. So you feed it more.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L03.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 3.617,
+   "words_per_s": 4.15,
+   "heard": "The more it eats, the better it tends to get, so you feed it more.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -68.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's a teenager with a power cord.",
+   "spoken": "It's a teenager with a power cord.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 2,
+   "take_file": "first_1236/L03.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.791
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 1.716,
+   "words_per_s": 4.08,
+   "heard": "It's a teenager with a power cord.",
+   "wer": 0.0,
+   "f0_ratio": 0.912,
+   "end_db": -63.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And by 2017, OpenAI says, it had done the maths on the groceries. It'll need billions.",
+   "spoken": "And by twenty seventeen, OpenAI says, it had done the maths on the groceries. It'll need billions.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L03.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 5.853,
+   "words_per_s": 2.9,
+   "heard": "And by 2017, OpenAI says it had done the maths on the groceries. It'll need billions.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -39.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And when somebody has to find billions, a new question walks in. Who gets the big chair?",
+   "spoken": "And when somebody has to find billions, a new question walks in. Who gets the big chair?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L03.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 5.085,
+   "words_per_s": 3.34,
+   "heard": "And when somebody has to find billions, a new question walks in, who gets the big chair?",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -67.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Elon Musk has a suggestion.",
+   "spoken": "Elon Musk has a suggestion.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 3,
+   "take_file": "rest_1237/L03.02.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.808
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 1.635,
+   "words_per_s": 3.06,
+   "heard": "Elon Musk has a suggestion.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -31.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"I would unequivocally have initial control of the company, but this will change quickly.\"",
+   "spoken": "\"I would unequivocally have initial control of the company, but this will change quickly.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "male_1235/L03.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    }
+   ],
+   "duration_s": 4.102,
+   "words_per_s": 3.41,
+   "heard": "I would unequivocally have initial control of the company, but this will change quickly.",
+   "wer": 0.0,
+   "f0_ratio": 0.846,
+   "end_db": -54.4,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Translation: mine. For now.",
+   "spoken": "Translation: mine. For now.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.04.wav",
+   "take": 3,
+   "take_file": "first_1237/L03.02.04.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.771
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 2.0,
+   "words_per_s": 2.0,
+   "heard": "Translation. Mine for now.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -14.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Altman says no. So does one of the top scientists, Ilya Sutskever. OpenAI's version: nobody should sit there alone.",
+   "spoken": "Altman says no. So does one of the top scientists, Ilya Sutskever. OpenAI's version: nobody should sit there alone.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.05.wav",
+   "take": 4,
+   "take_file": "rest_1238/L03.02.05.wav",
+   "seed": 1238,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.053,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.053,
+     "f0_ratio": 0.876
+    },
+    {
+     "seed": 1237,
+     "wer": 0.105,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1238,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1239,
+     "wer": 0.105,
+     "f0_ratio": 0.893
+    }
+   ],
+   "duration_s": 7.134,
+   "words_per_s": 2.66,
+   "heard": "Altman says no. So does one of the top scientists, Ilya Sutskever. OpenAI's version, nobody should sit there alone.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -20.7,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In February 2018, Musk leaves the board. The official reason is a possible conflict with Tesla. Later reports say: the chair.",
+   "spoken": "In February twenty eighteen, Musk leaves the board. The official reason is a possible conflict with Tesla. Later reports say: the chair.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L03.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 8.416,
+   "words_per_s": 2.61,
+   "heard": "In February 2018, Musk leaves the board. The official reason is a possible conflict with Tesla. Later reports say the chair...",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -28.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He'll be back, with lawyers. In 2026, a court throws the case out: filed too late. His side says it will appeal.",
+   "spoken": "He'll be back, with lawyers. In twenty twenty-six, a court throws the case out: filed too late. His side says it will appeal.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L03.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.952
+    }
+   ],
+   "duration_s": 6.863,
+   "words_per_s": 3.5,
+   "heard": "He'll be back, with lawyers in 2026. A court throws the case out, filed too late. His side says it will appeal.",
+   "wer": 0.0,
+   "f0_ratio": 0.952,
+   "end_db": -21.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So one of the richest backers is out the door. And in the corner, the computer is still hungry.",
+   "spoken": "So one of the richest backers is out the door. And in the corner, the computer is still hungry.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L03.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    }
+   ],
+   "duration_s": 5.089,
+   "words_per_s": 3.73,
+   "heard": "so one of the richest backers is out the door. And in the corner, the computer is still hungry.",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -36.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "2019. How do you keep a donation box, and still let investors in?",
+   "spoken": "Twenty nineteen. How do you keep a donation box, and still let investors in?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.822
+    }
+   ],
+   "duration_s": 4.316,
+   "words_per_s": 3.24,
+   "heard": "2019. How do you keep a donation box and still let investors in?",
+   "wer": 0.0,
+   "f0_ratio": 0.822,
+   "end_db": -37.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You put a lid on the profit. OpenAI creates a company under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
+   "spoken": "You put a lid on the profit. OpenAI creates a company under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 8.993,
+   "words_per_s": 3.45,
+   "heard": "You put a lid on the profit. OpenAI creates a company under the nonprofit. Investors can earn money up to a limit. Anything above it goes to the nonprofit.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -37.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"How much can I make?\"",
+   "spoken": "\"How much can I make?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "male_1235/L04.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.447
+    }
+   ],
+   "duration_s": 0.979,
+   "words_per_s": 5.1,
+   "heard": "How much can I make?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -65.1,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Only a hundred times your money.\"",
+   "spoken": "\"Only a hundred times your money.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L04.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.054
+    }
+   ],
+   "duration_s": 1.503,
+   "words_per_s": 3.99,
+   "heard": "only a hundred times your money.",
+   "wer": 0.0,
+   "f0_ratio": 1.054,
+   "end_db": -45.3,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.01.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Only?\"",
+   "spoken": "\"Only?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.05.wav",
+   "take": 1,
+   "take_file": "male_1235/L04.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.44,
+   "words_per_s": 2.27,
+   "heard": "only",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -36.9,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.01.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"We're a non-profit. We have principles.\"",
+   "spoken": "\"We're a non-profit. We have principles.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.06.wav",
+   "take": 1,
+   "take_file": "male_1235/L04.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.831
+    }
+   ],
+   "duration_s": 2.252,
+   "words_per_s": 3.11,
+   "heard": "We're a non-profit. We have principles.",
+   "wer": 0.0,
+   "f0_ratio": 0.831,
+   "end_db": -28.0,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Microsoft likes the sound of that. It puts in one billion dollars.",
+   "spoken": "Microsoft likes the sound of that. It puts in one billion dollars.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L04.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 3.873,
+   "words_per_s": 2.84,
+   "heard": "Microsoft likes the sound of that. It puts in one billion dollars.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -17.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And OpenAI's work moves onto Microsoft's computers. So the new investor is also the landlord. Remember him. He'll be back for the rent.",
+   "spoken": "And OpenAI's work moves onto Microsoft's computers. So the new investor is also the landlord. Remember him. He'll be back for the rent.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L04.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 7.702,
+   "words_per_s": 2.99,
+   "heard": "and OpenAI's work moves onto Microsoft's computers. So the new investor is also the landlord. Remember him, he'll be back for the rent.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -37.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And Altman unwraps a piece of gum. From now on, watch two things.",
+   "spoken": "And Altman unwraps a piece of gum. From now on, watch two things.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L04.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 4.361,
+   "words_per_s": 2.98,
+   "heard": "and Altman unwraps a piece of gum. From now on, watch two things.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -27.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The box is the money you have. The bubble is what people think you'll be worth one day.",
+   "spoken": "The box is the money you have. The bubble is what people think you'll be worth one day.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L04.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 4.469,
+   "words_per_s": 4.03,
+   "heard": "The box is the money you have. The bubble is what people think you'll be worth one day.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -48.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "One, you count. The other, you blow.",
+   "spoken": "One, you count. The other, you blow.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L04.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 2.111,
+   "words_per_s": 3.32,
+   "heard": "One you count, the other you blow.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -71.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "For now, it's a very small bubble. There's nothing to sell yet. So what happens when there is, and everybody wants it?",
+   "spoken": "For now, it's a very small bubble. There's nothing to sell yet. So what happens when there is, and everybody wants it?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L04.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 6.573,
+   "words_per_s": 3.35,
+   "heard": "For now, it's a very small bubble. There's nothing to sell yet. So what happens when there is? And everybody wants it.",
+   "wer": 0.0,
+   "f0_ratio": 1.11,
+   "end_db": -36.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "2020. OpenAI finally announces something to sell: its AI, on tap, for other companies to plug into.",
+   "spoken": "Twenty twenty. OpenAI finally announces something to sell: its AI, on tap, for other companies to plug into.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    }
+   ],
+   "duration_s": 7.0,
+   "words_per_s": 2.57,
+   "heard": "2020. OpenAI finally announces something to sell. It's AI on tap for other companies to plug into.",
+   "wer": 0.0,
+   "f0_ratio": 1.203,
+   "end_db": -48.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Behind the counter, though, the exit is getting busy. Eleven employees leave to start their own company.",
+   "spoken": "Behind the counter, though, the exit is getting busy. Eleven employees leave to start their own company.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L05.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 5.492,
+   "words_per_s": 3.1,
+   "heard": "Behind the counter though, the exit is getting busy. 11 employees leave to start their own company.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -25.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "They call it Anthropic. Keep an eye on that building.",
+   "spoken": "They call it Anthropic. Keep an eye on that building.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L05.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 3.011,
+   "words_per_s": 3.32,
+   "heard": "They call it anthropic. Keep an eye on that building.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -29.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "30 November 2022. OpenAI puts a little test online. It's free, and it's called ChatGPT.",
+   "spoken": "The thirtieth of November twenty twenty-two. OpenAI puts a little test online. It's free, and it's called ChatGPT.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.165
+    }
+   ],
+   "duration_s": 7.067,
+   "words_per_s": 2.69,
+   "heard": "The 30th of November, 2022, OpenAI puts a little test online. It's free and it's called chat GPT.",
+   "wer": 0.0,
+   "f0_ratio": 1.165,
+   "end_db": -58.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It was just a test. Like Jurassic Park.",
+   "spoken": "It was just a test. Like Jurassic Park.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    }
+   ],
+   "duration_s": 2.335,
+   "words_per_s": 3.43,
+   "heard": "It was just a test, like Jurassic Park.",
+   "wer": 0.0,
+   "f0_ratio": 1.032,
+   "end_db": -66.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "One click. Ten clicks. Then everyone you know, including the uncle who still prints his emails.",
+   "spoken": "One click. Ten clicks. Then everyone you know, including the uncle who still prints his emails.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L06.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    }
+   ],
+   "duration_s": 5.439,
+   "words_per_s": 2.94,
+   "heard": "one click, ten clicks, then everyone you know, including the uncle who still prints his emails.",
+   "wer": 0.0,
+   "f0_ratio": 1.238,
+   "end_db": -12.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Two months later: a hundred million users, by one bank's estimate. TikTok had needed nine months.",
+   "spoken": "Two months later: a hundred million users, by one bank's estimate. TikTok had needed nine months.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L06.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 6.024,
+   "words_per_s": 2.66,
+   "heard": "Two months later, 100 million users, by one bank's estimate, TikTok had needed nine months.",
+   "wer": 0.0,
+   "f0_ratio": 0.912,
+   "end_db": -42.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Microsoft comes running back with a bigger suitcase. Ten billion dollars, according to the press.",
+   "spoken": "Microsoft comes running back with a bigger suitcase. Ten billion dollars, according to the press.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 5.069,
+   "words_per_s": 2.76,
+   "heard": "Microsoft comes running back with a bigger suitcase, $10 billion, according to the press.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -55.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And the bubble doubles. Of course it does. Everybody's looking at the queue outside. Nobody's looking at the kitchen.",
+   "spoken": "And the bubble doubles. Of course it does. Everybody's looking at the queue outside. Nobody's looking at the kitchen.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L06.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 6.641,
+   "words_per_s": 2.86,
+   "heard": "and the bubble doubles. Of course it does. Everybody's looking at the queue outside. Nobody's looking at the kitchen.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -44.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But before the bill arrives, the restaurant's about to lose its boss.",
+   "spoken": "But before the bill arrives, the restaurant's about to lose its boss.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L06.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 3.202,
+   "words_per_s": 3.75,
+   "heard": "But before the bill arrives, the restaurant's about to lose its boss.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -28.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Friday, 17 November 2023. Around noon, the board removes Sam Altman. Effective immediately.",
+   "spoken": "Friday, the seventeenth of November twenty twenty-three. Around noon, the board removes Sam Altman. Effective immediately.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 4,
+   "take_file": "rest_1238/L07.01.01.wav",
+   "seed": 1238,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.067,
+     "f0_ratio": 1.035
+    },
+    {
+     "seed": 1236,
+     "wer": 0.067,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 1238,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1239,
+     "wer": 0.067,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 7.702,
+   "words_per_s": 1.95,
+   "heard": "Friday, November 17, 2023. Around noon, the board removes Sam Altman, effective immediately.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -19.4,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It says he wasn't \"consistently candid\" with them. And it gives no details.",
+   "spoken": "It says he wasn't \"consistently candid\" with them. And it gives no details.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 4.072,
+   "words_per_s": 3.19,
+   "heard": "It says he wasn't consistently candid with them, and it gives no details.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -11.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Hang on. How do you fire the most wanted man in tech before lunch?",
+   "spoken": "Hang on. How do you fire the most wanted man in tech before lunch?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 4.357,
+   "words_per_s": 3.21,
+   "heard": "Hang on, how do you fire the most wanted man in tech before lunch?",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -65.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Because of the donation box. The non-profit still sits on top, and its board controls the company. Billions in the building, and the box has the key.",
+   "spoken": "Because of the donation box. The non-profit still sits on top, and its board controls the company. Billions in the building, and the box has the key.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 8.544,
+   "words_per_s": 3.28,
+   "heard": "Because of the donation box, the nonprofit still sits on top and its board controls the company, billions in the building, and the box has the key.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -43.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So somebody has to wear the cap. On Friday, the technology chief. By Sunday, the former boss of a video-streaming site.",
+   "spoken": "So somebody has to wear the cap. On Friday, the technology chief. By Sunday, the former boss of a video-streaming site.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 6.329,
+   "words_per_s": 3.48,
+   "heard": "so somebody has to wear the cap. On Friday, the technology chief, by Sunday, the former boss of a video streaming site.",
+   "wer": 0.0,
+   "f0_ratio": 1.11,
+   "end_db": -47.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Three CEOs in three days. Some people keep milk longer.",
+   "spoken": "Three CEOs in three days. Some people keep milk longer.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 2,
+   "take_file": "first_1236/L07.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.382
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 3.666,
+   "words_per_s": 2.73,
+   "heard": "Three CEOs in three days? Some people keep milk longer.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -56.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Monday. A letter goes round the office. The board resigns, or we may walk out.",
+   "spoken": "Monday. A letter goes round the office. The board resigns, or we may walk out.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 4.562,
+   "words_per_s": 3.29,
+   "heard": "Monday, a letter goes round the office, the board resigns, or we may walk out.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -37.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "More than seven hundred people sign it. That's almost the whole company.",
+   "spoken": "More than seven hundred people sign it. That's almost the whole company.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 3.735,
+   "words_per_s": 3.21,
+   "heard": "More than 700 people sign it. That's almost the whole company.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -23.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing.",
+   "spoken": "And one name makes everybody look twice. Ilya Sutskever. He sat on the board that did the firing.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.03.wav",
+   "take": 3,
+   "take_file": "rest_1237/L07.03.03.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.343
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.21
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 5.404,
+   "words_per_s": 3.33,
+   "heard": "and one name makes everybody look twice. Ilya Sutskever, he sat on the board that did the firing.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -23.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"I deeply regret my participation in the board's actions.\"",
+   "spoken": "\"I deeply regret my participation in the board's actions.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.04.wav",
+   "take": 2,
+   "take_file": "male_1236/L07.03.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.743
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.812
+    }
+   ],
+   "duration_s": 3.054,
+   "words_per_s": 2.95,
+   "heard": "I deeply regret my participation in the board's actions.",
+   "wer": 0.0,
+   "f0_ratio": 0.812,
+   "end_db": -50.4,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L07.03.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "That's voting a man off the island, then swimming after him with a towel.",
+   "spoken": "That's voting a man off the island, then swimming after him with a towel.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.05.wav",
+   "take": 1,
+   "take_file": "first_1235/L07.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 3.297,
+   "words_per_s": 4.25,
+   "heard": "That's voting a man off the island, then swimming after him with a towel.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -69.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Tuesday. There's a deal in principle: he comes back, with a new board.",
+   "spoken": "Tuesday. There's a deal in principle: he comes back, with a new board.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 3.881,
+   "words_per_s": 3.35,
+   "heard": "Tuesday, there's a deal in principle. He comes back with a new board",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -36.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "OpenAI later sums up the review: trust broke down. Not safety. Not the finances.",
+   "spoken": "OpenAI later sums up the review: trust broke down. Not safety. Not the finances.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.856
+    }
+   ],
+   "duration_s": 6.1,
+   "words_per_s": 2.3,
+   "heard": "OpenAI later sums up the review. Trust broke down. Not safety, not the finances.",
+   "wer": 0.0,
+   "f0_ratio": 0.856,
+   "end_db": -53.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Five days. Same chair. Same bubble, not a scratch on it.",
+   "spoken": "Five days. Same chair. Same bubble, not a scratch on it.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L07.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 3.507,
+   "words_per_s": 3.14,
+   "heard": "Five days, same chair, same bubble, not a scratch on it.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -22.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.04.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "The staff want him. The investors want him. The whole planet wants the product. So why is he losing money?",
+   "spoken": "The staff want him. The investors want him. The whole planet wants the product. So why is he losing money?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.04.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L07.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 6.133,
+   "words_per_s": 3.26,
+   "heard": "The staff want him, the investors want him, the whole planet wants the product. So why is he losing money?",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -67.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Back to the restaurant. Ten tables, all full.",
+   "spoken": "Back to the restaurant. Ten tables, all full.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 2.638,
+   "words_per_s": 3.03,
+   "heard": "Back to the restaurant, 10 tables, all full.",
+   "wer": 0.0,
+   "f0_ratio": 1.162,
+   "end_db": -42.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Nine customers finish, say thank you, and walk out. Lovely people. At best, they look at an ad on the way out.",
+   "spoken": "Nine customers finish, say thank you, and walk out. Lovely people. At best, they look at an ad on the way out.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L08.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 6.315,
+   "words_per_s": 3.48,
+   "heard": "Nine customers finish, say thank you, and walk out. Lovely people, at best, they look at an ad on the way out.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -65.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "That's ChatGPT today. Nine users out of ten don't pay, says OpenAI's own finance chief.",
+   "spoken": "That's ChatGPT today. Nine users out of ten don't pay, says OpenAI's own finance chief.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L08.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    }
+   ],
+   "duration_s": 5.562,
+   "words_per_s": 2.7,
+   "heard": "That's ChatGPT today. Nine users out of 10 don't pay, says OpenAI's own finance chief.",
+   "wer": 0.0,
+   "f0_ratio": 0.886,
+   "end_db": -29.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now, plenty of apps are free. An extra user costs them almost nothing. It's one more person looking at a poster.",
+   "spoken": "Now, plenty of apps are free. An extra user costs them almost nothing. It's one more person looking at a poster.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.01.wav",
+   "take": 2,
+   "take_file": "rest_1236/L08.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.048,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1237,
+     "wer": 0.048,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 6.493,
+   "words_per_s": 3.23,
+   "heard": "Now, plenty of apps are free. An extra user costs them almost nothing. It's one more person looking at a poster.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -66.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But AI isn't a poster. It's a kitchen. Remember the hungry computer? It's the cook now. Every answer is cooked to order, with chips and electricity.",
+   "spoken": "But AI isn't a poster. It's a kitchen. Remember the hungry computer? It's the cook now. Every answer is cooked to order, with chips and electricity.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L08.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 10.425,
+   "words_per_s": 2.49,
+   "heard": "But AI isn't a poster, it's a kitchen. Remember the hungry computer? It's the cook now. Every answer is cooked to order with chips and electricity.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -29.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Ask for a poem about your cat, and somewhere, an oven turns on.",
+   "spoken": "Ask for a poem about your cat, and somewhere, an oven turns on.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L08.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 3.916,
+   "words_per_s": 3.32,
+   "heard": "Ask for a poem about your cat, and somewhere an oven turns on.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -57.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So make the big eaters pay, right? In December 2024, OpenAI opens a VIP table: two hundred dollars a month. And one month later, Altman posts this.",
+   "spoken": "So make the big eaters pay, right? In December twenty twenty-four, OpenAI opens a VIP table: two hundred dollars a month. And one month later, Altman posts this.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L08.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 9.751,
+   "words_per_s": 2.97,
+   "heard": "So make the big eaters pay, right? In December 2024, OpenAI opens a VIP table. $200 a month, and one month later, Altman posts this.",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -23.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"Insane thing: we are currently losing money on OpenAI Pro subscriptions! People use it much more than we expected.\"",
+   "spoken": "\"Insane thing: we are currently losing money on OpenAI Pro subscriptions! People use it much more than we expected.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L08.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.969
+    }
+   ],
+   "duration_s": 6.969,
+   "words_per_s": 2.73,
+   "heard": "Insane thing, we are currently losing money on OpenAI Pro subscriptions. People use it much more than we expected.",
+   "wer": 0.0,
+   "f0_ratio": 0.969,
+   "end_db": -19.6,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L08.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He'd invented all-you-can-eat. And who came? People who can eat it all.",
+   "spoken": "He'd invented all-you-can-eat. And who came? People who can eat it all.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L08.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 4.533,
+   "words_per_s": 3.31,
+   "heard": "He'd invented all you can eat, and who came? People who can eat it all.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -24.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But the food isn't even the expensive part.",
+   "spoken": "But the food isn't even the expensive part.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L08.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    }
+   ],
+   "duration_s": 2.335,
+   "words_per_s": 3.43,
+   "heard": "but the food isn't even the expensive part.",
+   "wer": 0.0,
+   "f0_ratio": 1.238,
+   "end_db": -26.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Let's follow one dollar. According to leaked accounts, for each dollar OpenAI earned in 2025, it spent two sixty.",
+   "spoken": "Let's follow one dollar. According to leaked accounts, for each dollar OpenAI earned in twenty twenty-five, it spent two sixty.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 7.03,
+   "words_per_s": 2.99,
+   "heard": "Let's follow one dollar. According to leaked accounts, for each dollar OpenAI earned in 2025, it spent $2.60.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -36.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Fifty-seven cents went on the meals themselves: mostly, the machines that answer you.",
+   "spoken": "Fifty-seven cents went on the meals themselves: mostly, the machines that answer you.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.958
+    }
+   ],
+   "duration_s": 4.702,
+   "words_per_s": 2.98,
+   "heard": "57 cents went on the meals themselves, mostly the machines that answer you.",
+   "wer": 0.0,
+   "f0_ratio": 0.958,
+   "end_db": -68.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "About the same again went on selling, and on running the office.",
+   "spoken": "About the same again went on selling, and on running the office.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.03.wav",
+   "take": 3,
+   "take_file": "rest_1237/L09.01.03.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.083,
+     "f0_ratio": 0.822
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.831
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    }
+   ],
+   "duration_s": 3.091,
+   "words_per_s": 3.88,
+   "heard": "About the same again went on selling and on running the office.",
+   "wer": 0.0,
+   "f0_ratio": 0.846,
+   "end_db": -23.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And a dollar forty-seven went on rebuilding the kitchen. That's research.",
+   "spoken": "And a dollar forty-seven went on rebuilding the kitchen. That's research.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L09.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 4.138,
+   "words_per_s": 2.9,
+   "heard": "and $1.47 went on rebuilding the kitchen. That's research.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -22.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You knock down the wall. You build a bigger, smarter kitchen. You're so proud.",
+   "spoken": "You knock down the wall. You build a bigger, smarter kitchen. You're so proud.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L09.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 4.713,
+   "words_per_s": 2.97,
+   "heard": "You knock down the wall. You build a bigger, smarter kitchen. You're so proud.",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -37.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Then the neighbour opens a better one. Pick up the hammer.",
+   "spoken": "Then the neighbour opens a better one. Pick up the hammer.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L09.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.069
+    }
+   ],
+   "duration_s": 2.89,
+   "words_per_s": 3.81,
+   "heard": "Then the neighbor opens a better one. Pick up the hammer.",
+   "wer": 0.0,
+   "f0_ratio": 1.069,
+   "end_db": -68.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And you can't stop. The day you stop, the customers cross the street.",
+   "spoken": "And you can't stop. The day you stop, the customers cross the street.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L09.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.179
+    }
+   ],
+   "duration_s": 3.922,
+   "words_per_s": 3.31,
+   "heard": "And you can't stop. The day you stop, the customers cross the street.",
+   "wer": 0.0,
+   "f0_ratio": 1.179,
+   "end_db": -44.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.",
+   "spoken": "Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L09.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 4.08,
+   "words_per_s": 2.94,
+   "heard": "somebody has to hold the receipt. Meet Sarah Fryer, the finance chief.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -16.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.03.02",
+   "speaker": "CH05",
+   "tone": "calm",
+   "text": "Compute is the scarcest resource in AI.",
+   "spoken": "Compute is the scarcest resource in AI.",
+   "ref_clip": "FEMALE_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.03.02.wav",
+   "take": 3,
+   "take_file": "rest_1237/L09.03.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.66
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.693
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.803
+    },
+    {
+     "seed": 1238,
+     "wer": 0.0,
+     "f0_ratio": 0.621
+    },
+    {
+     "seed": 1239,
+     "wer": 0.0,
+     "f0_ratio": 0.656
+    }
+   ],
+   "duration_s": 2.8,
+   "words_per_s": 2.5,
+   "heard": "Compute is the scarcest resource in AI.",
+   "wer": 0.0,
+   "f0_ratio": 0.803,
+   "end_db": -9.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Compute means chips, and the machines around them. In other words: never enough ovens.",
+   "spoken": "Compute means chips, and the machines around them. In other words: never enough ovens.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.03.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L09.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 5.134,
+   "words_per_s": 2.73,
+   "heard": "Compute means chips and the machines around them. In other words, never enough ovens.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -27.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "We've no idea what their meetings sound like. So we made one up.",
+   "spoken": "We've no idea what their meetings sound like. So we made one up.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.01.wav",
+   "take": 1,
+   "take_file": "first_1235/L09.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 3.42,
+   "words_per_s": 3.8,
+   "heard": "We've no idea what their meetings sound like, so we made one up.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -67.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "\"We made one dollar!\"",
+   "spoken": "\"We made one dollar!\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L09.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 1.064,
+   "words_per_s": 3.76,
+   "heard": "We made one dollar.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -20.0,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L09.04.03",
+   "speaker": "CH05",
+   "tone": "irony",
+   "text": "We spent two sixty.",
+   "spoken": "We spent two sixty.",
+   "ref_clip": "FEMALE_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.03.wav",
+   "take": 3,
+   "take_file": "first_1237/L09.04.03.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.551
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.267
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 1.446,
+   "words_per_s": 2.77,
+   "heard": "We spent $2.60.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -52.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"So we need more customers.\"",
+   "spoken": "\"So we need more customers.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L09.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 1.483,
+   "words_per_s": 3.37,
+   "heard": "so we need more customers.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -20.9,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L09.04.05",
+   "speaker": "CH05",
+   "tone": "irony",
+   "text": "Nine out of ten don't pay.",
+   "spoken": "Nine out of ten don't pay.",
+   "ref_clip": "FEMALE_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.05.wav",
+   "take": 3,
+   "take_file": "first_1237/L09.04.05.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 1.994,
+   "words_per_s": 3.01,
+   "heard": "9 out of 10 don't pay.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -71.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.04.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"…So we need a LOT more customers.\"",
+   "spoken": "\"…So we need a LOT more customers.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.06.wav",
+   "take": 1,
+   "take_file": "male_1235/L09.04.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.826
+    }
+   ],
+   "duration_s": 1.979,
+   "words_per_s": 3.54,
+   "heard": "so we need a lot more customers.",
+   "wer": 0.0,
+   "f0_ratio": 0.826,
+   "end_db": -19.9,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L09.04.07",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "But somebody covers the missing dollar sixty. Who?",
+   "spoken": "But somebody covers the missing dollar sixty. Who?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.04.07.wav",
+   "take": 3,
+   "take_file": "first_1237/L09.04.07.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.125,
+     "f0_ratio": 0.994
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.235
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 2.939,
+   "words_per_s": 2.72,
+   "heard": "but somebody covers the missing $1.60. Who?",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -65.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Investors do. And here's the strange part: some of them are also the suppliers. Welcome to the merry-go-round. First horse: Microsoft. Remember the landlord?",
+   "spoken": "Investors do. And here's the strange part: some of them are also the suppliers. Welcome to the merry-go-round. First horse: Microsoft. Remember the landlord?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 9.697,
+   "words_per_s": 2.68,
+   "heard": "Investors do. And here's the strange part. Some of them are also the suppliers. Welcome to the merry-go-round. First Horse, Microsoft. Remember the landlord?",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -44.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In October 2025, he owned about twenty-seven percent of the restaurant. That same year, the restaurant's bills with him came to seventeen billion dollars, the leaked accounts say.",
+   "spoken": "In October twenty twenty-five, he owned about twenty-seven percent of the restaurant. That same year, the restaurant's bills with him came to seventeen billion dollars, the leaked accounts say.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 10.359,
+   "words_per_s": 2.9,
+   "heard": "In October 2025, he owned about 27% of the restaurant. That same year, the restaurant's bills with him came to $17 billion, the leaked accounts say.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -35.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He owns a piece of the tenant. That's one way to keep the rent coming.",
+   "spoken": "He owns a piece of the tenant. That's one way to keep the rent coming.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L10.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 3.541,
+   "words_per_s": 4.24,
+   "heard": "He owns a piece of the tenant. That's one way to keep the rent coming.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -49.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI. The plan was later scaled back. But look at the shape of it.",
+   "spoken": "Second horse: Nvidia. In September twenty twenty-five, it pledges up to a hundred billion dollars to OpenAI. The plan was later scaled back. But look at the shape of it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 10.449,
+   "words_per_s": 2.87,
+   "heard": "second horse, NVIDIA. In September 2025, it pledges up to $100 billion to open AI. The plan was later scaled back. But look at the shape of it.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -13.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order.",
+   "spoken": "What does OpenAI mostly run on? Nvidia chips. So the money can go out as an investment, and come back as an order.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 6.495,
+   "words_per_s": 3.54,
+   "heard": "What does OpenAI mostly run on? Invidia chips, so the money can go out as an investment and come back as an order.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -21.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Is it the same suitcase?\"",
+   "spoken": "\"Is it the same suitcase?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.03.wav",
+   "take": 2,
+   "take_file": "male_1236/L10.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.481
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.224
+    }
+   ],
+   "duration_s": 1.26,
+   "words_per_s": 3.97,
+   "heard": "Is it the same suitcase?",
+   "wer": 0.0,
+   "f0_ratio": 1.224,
+   "end_db": -26.3,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Yes.",
+   "spoken": "Yes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.56,
+   "words_per_s": 1.79,
+   "heard": "Yes.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -8.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"So why's it worth more now?\"",
+   "spoken": "\"So why's it worth more now?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.05.wav",
+   "take": 2,
+   "take_file": "male_1236/L10.02.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.366
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.145
+    }
+   ],
+   "duration_s": 1.314,
+   "words_per_s": 4.56,
+   "heard": "So why is it worth more now?",
+   "wer": 0.0,
+   "f0_ratio": 1.145,
+   "end_db": -50.0,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.02.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Because it moved.",
+   "spoken": "Because it moved.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.06.wav",
+   "take": 1,
+   "take_file": "first_1235/L10.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.819,
+   "words_per_s": 3.66,
+   "heard": "because it moved.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -49.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Want to see a bubble being born? Take a lemonade stand. It earns a hundred dollars a year. Somebody buys it for a thousand.",
+   "spoken": "Want to see a bubble being born? Take a lemonade stand. It earns a hundred dollars a year. Somebody buys it for a thousand.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.169
+    }
+   ],
+   "duration_s": 6.45,
+   "words_per_s": 3.72,
+   "heard": "Want to see a bubble being born? Take a lemonade stand. It earns $100 a year. Somebody buys it for $1,000.",
+   "wer": 0.0,
+   "f0_ratio": 1.169,
+   "end_db": -59.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Somebody else pays five thousand. Why? Because the first guy paid a thousand. Same lemons.",
+   "spoken": "Somebody else pays five thousand. Why? Because the first guy paid a thousand. Same lemons.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.03.02.wav",
+   "take": 2,
+   "take_file": "first_1236/L10.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.267
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.113
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.456
+    }
+   ],
+   "duration_s": 5.68,
+   "words_per_s": 2.64,
+   "heard": "somebody else pays $5,000. Why? Because the first guy paid $1,000. Same lemons.",
+   "wer": 0.0,
+   "f0_ratio": 1.113,
+   "end_db": -16.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.03.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "That's a bubble: the price floats away from what the thing can really earn. The lemonade's real. The rest is air.",
+   "spoken": "That's a bubble: the price floats away from what the thing can really earn. The lemonade's real. The rest is air.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.03.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.856
+    }
+   ],
+   "duration_s": 6.223,
+   "words_per_s": 3.37,
+   "heard": "That's a bubble. The price floats away from what the thing can really earn. The lemonade's real, the rest is air.",
+   "wer": 0.0,
+   "f0_ratio": 0.856,
+   "end_db": -21.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And who said investors were getting carried away? In August 2025, this man.",
+   "spoken": "And who said investors were getting carried away? In August twenty twenty-five, this man.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.241,
+   "words_per_s": 2.86,
+   "heard": "And who said investors were getting carried away? In August 2025, this man…",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -41.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes.\"",
+   "spoken": "\"Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L10.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.858
+    }
+   ],
+   "duration_s": 5.027,
+   "words_per_s": 3.58,
+   "heard": "Are we in a phase where investors as a whole are overexcited about AI? My opinion is yes.",
+   "wer": 0.0,
+   "f0_ratio": 0.858,
+   "end_db": -11.6,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.04.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Is AI the most important thing to happen in a very long time? My opinion is also yes.\"",
+   "spoken": "\"Is AI the most important thing to happen in a very long time? My opinion is also yes.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.03.wav",
+   "take": 1,
+   "take_file": "male_1235/L10.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 4.769,
+   "words_per_s": 3.77,
+   "heard": "Is AI the most important thing to happen in a very long time? My opinion is also yes.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -10.9,
+   "retake": false,
+   "status": "ok",
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.04.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "The gum's real, and so is the air. How far can you blow?",
+   "spoken": "The gum's real, and so is the air. How far can you blow?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.04.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L10.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 3.669,
+   "words_per_s": 3.54,
+   "heard": "The gum's real, and so is the air. How far can you blow?",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -69.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "October 2024: a hundred and fifty-seven billion dollars. Six months later: three hundred. March 2026: eight hundred and fifty-two.",
+   "spoken": "October twenty twenty-four: a hundred and fifty-seven billion dollars. Six months later: three hundred. March twenty twenty-six: eight hundred and fifty-two.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L11.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.974
+    }
+   ],
+   "duration_s": 9.375,
+   "words_per_s": 2.35,
+   "heard": "October 2024, $157 billion. Six months later, 300. March 2026, 852.",
+   "wer": 0.0,
+   "f0_ratio": 0.974,
+   "end_db": -50.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Eight hundred and fifty-two billion. For a company that loses money on lunch.",
+   "spoken": "Eight hundred and fifty-two billion. For a company that loses money on lunch.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L11.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.081
+    }
+   ],
+   "duration_s": 3.786,
+   "words_per_s": 3.7,
+   "heard": "$852 billion for a company that loses money on lunch.",
+   "wer": 0.0,
+   "f0_ratio": 1.081,
+   "end_db": -41.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Careful, though: that isn't money in the bank. Buy a hundredth of my pizza for ten dollars, and congratulations: I own a thousand-dollar pizza.",
+   "spoken": "Careful, though: that isn't money in the bank. Buy a hundredth of my pizza for ten dollars, and congratulations: I own a thousand-dollar pizza.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L11.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 7.688,
+   "words_per_s": 3.25,
+   "heard": "Careful though, that isn't money in the bank. Buy a hundredth of my pizza for $10 and congratulations, I own a thousand dollar pizza.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -35.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And the lid on the profits? Gone, since October 2025. Now they're ordinary shares.",
+   "spoken": "And the lid on the profits? Gone, since October twenty twenty-five. Now they're ordinary shares.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L11.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.871
+    }
+   ],
+   "duration_s": 5.455,
+   "words_per_s": 2.93,
+   "heard": "and the lid on the profits? Gone since October 2025. Now they're ordinary shares.",
+   "wer": 0.0,
+   "f0_ratio": 0.871,
+   "end_db": -48.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But at the very top sits a little man with a whistle: the non-profit. It can still replace the whole board, any time it likes.",
+   "spoken": "But at the very top sits a little man with a whistle: the non-profit. It can still replace the whole board, any time it likes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L11.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 6.4,
+   "words_per_s": 4.06,
+   "heard": "but at the very top sits a little man with a whistle, the nonprofit. It can still replace the whole board anytime it likes.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -18.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "One detail: the referee and the players are mostly the same people. Altman included.",
+   "spoken": "One detail: the referee and the players are mostly the same people. Altman included.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.03.wav",
+   "take": 1,
+   "take_file": "first_1235/L11.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 5.051,
+   "words_per_s": 2.77,
+   "heard": "One detail, the referee and the players are mostly the same people, Altman included.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -19.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So the donation box keeps the whistle. Somebody else gets the bill.",
+   "spoken": "So the donation box keeps the whistle. Somebody else gets the bill.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.02.04.wav",
+   "take": 1,
+   "take_file": "rest_1235/L11.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.2
+    }
+   ],
+   "duration_s": 3.43,
+   "words_per_s": 3.5,
+   "heard": "So the donation box keeps the whistle, somebody else gets the bill.",
+   "wer": 0.0,
+   "f0_ratio": 1.2,
+   "end_db": -18.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "That bill, then. Forty-five billion dollars in 2026, reportedly. That's five million an hour. Over fourteen hundred dollars a second.",
+   "spoken": "That bill, then. Forty-five billion dollars in twenty twenty-six, reportedly. That's five million an hour. Over fourteen hundred dollars a second.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L12.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 8.326,
+   "words_per_s": 2.64,
+   "heard": "That bill then, $45 billion in 2026, reportedly, that's $5 million an hour, over $1400 a second.",
+   "wer": 0.0,
+   "f0_ratio": 1.189,
+   "end_db": -42.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And since I started this sentence, which I'm saying slowly because it isn't my money, that's about ten thousand dollars.",
+   "spoken": "And since I started this sentence, which I'm saying slowly because it isn't my money, that's about ten thousand dollars.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.02.wav",
+   "take": 1,
+   "take_file": "l12slow_1236/L12.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 7.24,
+   "words_per_s": 2.76,
+   "heard": "And since I started this sentence, which I'm saying slowly because it isn't my money, that's about $10,000.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -59.8,
+   "retake": true,
+   "status": "ok",
+   "slowed": {
+    "clause_tempo": 0.738,
+    "pause_s": 0.22
+   }
+  },
+  {
+   "id": "L12.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The bill's reportedly about eighty percent over plan. Click.",
+   "spoken": "The bill's reportedly about eighty percent over plan. Click.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L12.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.159
+    }
+   ],
+   "duration_s": 3.094,
+   "words_per_s": 2.91,
+   "heard": "The bill's reportedly about 80% over plan. Click.",
+   "wer": 0.0,
+   "f0_ratio": 1.159,
+   "end_db": -19.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Sales are growing, but almost a fifth behind forecast, says the Wall Street Journal. Click.",
+   "spoken": "Sales are growing, but almost a fifth behind forecast, says the Wall Street Journal. Click.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L12.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 4.962,
+   "words_per_s": 3.02,
+   "heard": "Sales are growing, but almost a fifth behind forecast, says the Wall Street Journal. Click.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -22.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And the building next door? Anthropic now sells more than OpenAI, Fortune says. Its kitchen is very hungry too. Still: click.",
+   "spoken": "And the building next door? Anthropic now sells more than OpenAI, Fortune says. Its kitchen is very hungry too. Still: click.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L12.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 8.154,
+   "words_per_s": 2.58,
+   "heard": "and the building next door? Anthropic now sells more than open AI. Fortune says its kitchen is very hungry too. Still, click.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -20.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So Altman passes the hat round. He wants up to twenty billion. In mid-December, the hat's filling. But it isn't full. Click.",
+   "spoken": "So Altman passes the hat round. He wants up to twenty billion. In mid-December, the hat's filling. But it isn't full. Click.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.04.wav",
+   "take": 1,
+   "take_file": "first_1235/L12.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 7.433,
+   "words_per_s": 3.09,
+   "heard": "So Altman passes the hat round. He wants up to 20 billion. In mid-December, the hat's filling, but it isn't full. Click.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -19.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And the company that sells everyone the ovens? From its October record, Nvidia's shares lose half their value in ten weeks. Then they win part of it back.",
+   "spoken": "And the company that sells everyone the ovens? From its October record, Nvidia's shares lose half their value in ten weeks. Then they win part of it back.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L12.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    }
+   ],
+   "duration_s": 8.536,
+   "words_per_s": 3.28,
+   "heard": "And the company that sells everyone the ovens, from its October record, Nvidia's shares lose half their value in 10 weeks. Then they win part of it back.",
+   "wer": 0.0,
+   "f0_ratio": 1.203,
+   "end_db": -30.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Doubts about AI spending, yes. But also a crisis at the top, and fear of tougher rules.",
+   "spoken": "Doubts about AI spending, yes. But also a crisis at the top, and fear of tougher rules.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L12.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 5.55,
+   "words_per_s": 3.06,
+   "heard": "Doubts about AI spending, yes, but also a crisis at the top and fear of tougher rules.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -38.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "The needle's a millimetre away. So that's it? Pop?",
+   "spoken": "The needle's a millimetre away. So that's it? Pop?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.03.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L12.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.93
+    }
+   ],
+   "duration_s": 3.111,
+   "words_per_s": 2.89,
+   "heard": "the needle's a millimeter away. So that's it, pop.",
+   "wer": 0.0,
+   "f0_ratio": 0.93,
+   "end_db": -22.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "This gentleman says yes. He's seen it all before. But what if Altman's right?",
+   "spoken": "This gentleman says yes. He's seen it all before. But what if Altman's right?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.01.wav",
+   "take": 3,
+   "take_file": "rest_1237/L13.01.01.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.071,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 5.192,
+   "words_per_s": 2.7,
+   "heard": "This gentleman says yes, he's seen it all before, but what if Altman's right?",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -19.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "One point two billion people use this thing every week. OpenAI reportedly expects its revenue to triple in 2027, to a hundred and five billion dollars. It'd still burn another forty.",
+   "spoken": "One point two billion people use this thing every week. OpenAI reportedly expects its revenue to triple in twenty twenty-seven, to a hundred and five billion dollars. It'd still burn another forty.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L13.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 11.154,
+   "words_per_s": 2.78,
+   "heard": "1.2 billion people use this thing every week. OpenAI reportedly expects its revenue to triple in 2027 to $105 billion. It'd still burn another 40.",
+   "wer": 0.0,
+   "f0_ratio": 0.922,
+   "end_db": -53.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So here's the bet. Designing a smarter kitchen costs the same, whether it feeds ten people or the whole planet. Fill enough tables with people who pay, and the kitchen pays for itself.",
+   "spoken": "So here's the bet. Designing a smarter kitchen costs the same, whether it feeds ten people or the whole planet. Fill enough tables with people who pay, and the kitchen pays for itself.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L13.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    }
+   ],
+   "duration_s": 10.008,
+   "words_per_s": 3.3,
+   "heard": "So here's the bet. Designing a smarter kitchen costs the same, whether it feeds 10 people or the whole planet. Fill enough tables with people who pay and the kitchen pays for itself.",
+   "wer": 0.0,
+   "f0_ratio": 1.155,
+   "end_db": -30.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "If.",
+   "spoken": "If.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.04.wav",
+   "take": 1,
+   "take_file": "first_1235/L13.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.326,
+   "words_per_s": 3.06,
+   "heard": "If",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -28.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
+   "spoken": "Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.01.wav",
+   "take": 1,
+   "take_file": "first_1235/L13.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.075
+    }
+   ],
+   "duration_s": 4.991,
+   "words_per_s": 3.21,
+   "heard": "Our friends still sure it'll burst, he just needs to ask ChatGPT the way home first.",
+   "wer": 0.0,
+   "f0_ratio": 1.075,
+   "end_db": -18.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And the professionals? Which road are they taking?",
+   "spoken": "And the professionals? Which road are they taking?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L13.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 2.549,
+   "words_per_s": 3.14,
+   "heard": "and the professionals, which road are they taking?",
+   "wer": 0.0,
+   "f0_ratio": 1.189,
+   "end_db": -18.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In December 2026, Bank of America asks big investors what scares them most. Top answer: an AI bubble.",
+   "spoken": "In December twenty twenty-six, Bank of America asks big investors what scares them most. Top answer: an AI bubble.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L14.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 7.526,
+   "words_per_s": 2.66,
+   "heard": "In December 2026, Bank of America asks big investors what scares them most. Top answer, an AI bubble.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -29.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And what did they do about it? They bought more stocks.",
+   "spoken": "And what did they do about it? They bought more stocks.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.02.wav",
+   "take": 1,
+   "take_file": "first_1235/L14.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.056
+    }
+   ],
+   "duration_s": 2.862,
+   "words_per_s": 3.84,
+   "heard": "And what did they do about it? They bought more stocks.",
+   "wer": 0.0,
+   "f0_ratio": 1.056,
+   "end_db": -18.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And a pop isn't always the end. The internet had its own bubble, and it burst. You're watching this on the internet.",
+   "spoken": "And a pop isn't always the end. The internet had its own bubble, and it burst. You're watching this on the internet.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L14.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 5.892,
+   "words_per_s": 3.73,
+   "heard": "And a pop isn't always the end. The internet had its own bubble and it burst. You're watching this on the internet.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -51.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So who's paying? One user in ten. A lot of companies. And investors who believe in tomorrow: Amazon, Nvidia, SoftBank, Microsoft.",
+   "spoken": "So who's paying? One user in ten. A lot of companies. And investors who believe in tomorrow: Amazon, Nvidia, SoftBank, Microsoft.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.01.wav",
+   "take": 1,
+   "take_file": "rest_1235/L14.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.087
+    }
+   ],
+   "duration_s": 9.217,
+   "words_per_s": 2.28,
+   "heard": "So who's paying? One user in 10. A lot of companies and investors who believe in tomorrow. Amazon, Nvidia, SoftBank, Microsoft.",
+   "wer": 0.0,
+   "f0_ratio": 1.087,
+   "end_db": -51.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And when the investors stop? At first, maybe nothing. In autumn 2026, OpenAI reportedly had over a hundred billion in cash. At the pace of 2026, that's a little over two years. After that, the customers have to cover the kitchen.",
+   "spoken": "And when the investors stop? At first, maybe nothing. In autumn twenty twenty-six, OpenAI reportedly had over a hundred billion in cash. At the pace of twenty twenty-six, that's a little over two years. After that, the customers have to cover the kitchen.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L14.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.056
+    }
+   ],
+   "duration_s": 13.414,
+   "words_per_s": 3.35,
+   "heard": "And when the investors stop, at first, maybe nothing. In autumn, 2026, OpenAI reportedly had over $100 billion in cash. At the pace of 2026, that's a little over two years. After that, the customers have to cover the kitchen.",
+   "wer": 0.0,
+   "f0_ratio": 1.056,
+   "end_db": -17.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It started with a donation box. People still drop money in. Only now, they want it back.",
+   "spoken": "It started with a donation box. People still drop money in. Only now, they want it back.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.03.wav",
+   "take": 1,
+   "take_file": "rest_1235/L14.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 5.254,
+   "words_per_s": 3.24,
+   "heard": "It started with a donation box. People still drop money in. Only now they want it back.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -25.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So: whose dime is it?",
+   "spoken": "So: whose dime is it?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.03.01.wav",
+   "take": 3,
+   "take_file": "rest_1239/L14.03.01.wav",
+   "seed": 1239,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.741
+    },
+    {
+     "seed": 1238,
+     "wer": 0.0,
+     "f0_ratio": 1.152
+    },
+    {
+     "seed": 1239,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    }
+   ],
+   "duration_s": 1.456,
+   "words_per_s": 3.43,
+   "heard": "So whose dime is it?",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -48.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.03.02",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Pop, or no pop? One word, in the comments.",
+   "spoken": "Pop, or no pop? One word, in the comments.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.03.02.wav",
+   "take": 1,
+   "take_file": "rest_1235/L14.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 3.12,
+   "words_per_s": 2.88,
+   "heard": "pop or no-pop? One word in the comments.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -15.1,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}

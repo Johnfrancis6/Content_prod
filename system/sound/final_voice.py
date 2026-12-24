@@ -28,7 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from qwen_takes import lexicon, script_lines  # noqa: E402
-from spoken import numbers_in_words, spoken  # noqa: E402
+from spoken import MONTHS, numbers_in_words, spoken  # noqa: E402
 
 EDGE = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
 SR = 48000
@@ -59,7 +59,8 @@ EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", 
          ("thirtieth", "thirty"), ("seventeenth", "seventeen"),
          ("chat gpt", "chatgpt"), ("chat g p t", "chatgpt"), ("open ai", "openai"), ("neighbor", "neighbour"), ("neighbors", "neighbours"),
          ("maths", "math"), ("check", "cheque"), ("altmann", "altman"), ("alt man", "altman"), ("elia", "ilya"), ("fryer", "friar"),
-         ("nonprofit", "non profit"), ("soft bank", "softbank"),
+         ("nonprofit", "non profit"), ("any time", "anytime"), ("invidia", "nvidia"), ("so whys it", "so why is it"), ("millimeter", "millimetre"),
+         ("one thousand four hundred", "fourteen hundred"), ("soft bank", "softbank"),
          ("tik tok", "tiktok"), ("its self", "itself"), ("one dollar and sixty cents", "dollar sixty"),
          ("two dollars and sixty cents", "two sixty"), ("one dollar and forty seven cents", "one dollar forty seven")]
 
@@ -91,10 +92,12 @@ def canon(text):
     # 006: 'a hundred and fifty-two' = '152', '$852 billion' = 'eight hundred and fifty-two billion' (notation only: the figure is still compared)
     s = re.sub(rf" a (?=(hundred|thousand|million|billion|dollar forty) )", " one ", s)
     s = re.sub(rf" (hundred|thousand) and (?=({NUMWORD}) )", r" \1 ", s)
-    s = re.sub(r" (million|billion|trillion) dollars(?= )", r" \1", s)
+    s = re.sub(r" (thousand|million|billion|trillion) dollars(?= )", r" \1", s)
     for _ in range(2):  # twice: a name fixed first can complete a longer entry ('reva' → 'riva' → 'riva one twenty eight')
         for a, b in EQUIV:
             s = s.replace(f" {a} ", f" {b} ")
+    # 'the seventeenth of November' = 'November 17' (the day and the month are still compared)
+    s = re.sub(rf" the ((?:(?:{NUMWORD}) )+)of ({MONTHS.lower()})(?= )", r" \2 \1", s).replace("  ", " ")
     return [HOMOPHONES.get(w, w) for w in s.split()]
 
 
@@ -294,7 +297,7 @@ def assemble(a):
                             "take_file": f"{Path(tk['dir']).name}/{tk['file']}", "seed": tk["seed"],
                             "candidates": [{"seed": t["seed"], "wer": t["wer"], "f0_ratio": t["f0_ratio"]} for t in cands[l["id"]]],
                             "duration_s": round(dur(level), 3), "words_per_s": tk["words_per_s"], "heard": tk["heard"], "wer": tk["wer"], "f0_ratio": tk["f0_ratio"],
-                            "end_db": tk["end_db"], "retake": retake,
+                            "end_db": tk["end_db"], "retake": retake, **{k: tk[k] for k in ("pitch_semitones", "slowed") if k in tk},
                             "status": "ok" if tk["wer"] <= VO1_MAX else "flagged", "_kws": kws}
         print(l["id"], tk["seed"], tk["wer"], tk["f0_ratio"], flush=True)
 

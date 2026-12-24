@@ -95,6 +95,14 @@
        "null"
       ]
      },
+     "pitch_semitones": {
+      "type": "number",
+      "description": "male character's line: the narrator lowered, formants kept (D-115)"
+     },
+     "slowed": {
+      "type": "object",
+      "description": "a clause slowed on purpose (006 L12.01.02): clause_tempo, pause_s"
+     },
      "end_db": {
       "type": "number"
      },

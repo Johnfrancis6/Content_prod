@@ -4,6 +4,7 @@
     python3 make_voice.py plan WORK          WORK/line_voices.json + WORK/groups.json (first / rest, narrator / male)
     python3 make_voice.py args SAMPLES       the --voice arguments of the female clips, one per line
     python3 make_voice.py lower RAW OUT      male lines: RAW takes lowered by SEMITONES, formants kept (ffmpeg rubberband)
+    python3 make_voice.py slow TAKES OUT     L12.01.02: the joke clause said slowly, so that the sentence lasts 6.6-7.7 s
 
 - narrator line: the clip of its tone (narrator.json); male line (beat "male line"): NARRATOR_calm, then lowered;
 - CH05 (Sarah Friar): the female clip of the line's tone.
@@ -68,6 +69,36 @@ def lower(raw, out):
     print(out.name, len(meta["takes"]), "lines lowered")
 
 
+def slow(src, out, line="L12.01.02", target=7.0, pause=0.22):
+    """'…this sentence, which I'm saying slowly because it isn't my money, that's about…': only the middle clause is
+    slowed (rubberband, pitch and formants kept) and a short pause added on each side; $45B a year is $1,427 a second."""
+    from faster_whisper import WhisperModel
+    sys.path.insert(0, str(ROOT / "system" / "sound"))
+    from final_voice import pcm16k
+    src, out = Path(src), Path(out)
+    out.mkdir(parents=True, exist_ok=True)
+    meta = json.loads((src / "takes.json").read_text(encoding="utf-8"))
+    t = next(x for x in meta["takes"] if x["line"] == line)
+    wav = src / t["file"]
+    segs, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(pcm16k(wav), beam_size=5, language="en", word_timestamps=True)
+    w = [x for s in segs for x in s.words]
+    names = [x.word.strip().lower().strip(",.") for x in w]
+    i, j = names.index("which"), names.index("money")
+    a = (w[i - 1].end + w[i].start) / 2
+    b = (w[j].end + w[j + 1].start) / 2
+    speech = w[-1].end - w[0].start
+    tempo = (b - a) / ((b - a) + target - speech - 2 * pause)
+    fl = (f"[0]atrim=0:{a:.3f},asetpts=N/SR/TB,afade=t=out:st={a - 0.01:.3f}:d=0.01,apad=pad_dur={pause}[x];"
+          f"[0]atrim={a:.3f}:{b:.3f},asetpts=N/SR/TB,rubberband=tempo={tempo:.4f}:formant=preserved:pitchq=quality,apad=pad_dur={pause}[y];"
+          f"[0]atrim={b:.3f},asetpts=N/SR/TB,afade=t=in:d=0.01[z];[x][y][z]concat=n=3:v=0:a=1[o]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-filter_complex", fl, "-map", "[o]", str(out / t["file"])], check=True)
+    t["slowed"] = {"clause_tempo": round(tempo, 3), "pause_s": pause}
+    meta["takes"] = [t]
+    meta["note"] = f"{line}: middle clause slowed on purpose, from {src.name}"
+    (out / "takes.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(line, "clause", round(a, 2), round(b, 2), "tempo", round(tempo, 3))
+
+
 if __name__ == "__main__":
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == "plan":
@@ -77,3 +108,5 @@ if __name__ == "__main__":
             print(f"--voice\nCH05:{tone}={args[0]}/FEMALE_{tone}.mp3|{text}")
     elif cmd == "lower":
         lower(*args)
+    elif cmd == "slow":
+        slow(*args)
