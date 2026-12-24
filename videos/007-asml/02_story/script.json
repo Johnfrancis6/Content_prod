@@ -1,0 +1,3194 @@
+{
+ "video": "007-asml",
+ "version": 1,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "A · The hook",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "A box with no manual",
+     "where": "a toy shop window, then a workshop with a huge box of bricks",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "we step into a situation everybody understands",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "Bob from behind, nose against the shop window; the black-and-white shopkeeper turns the sign: \"NOT FOR YOU\"",
+       "facts": []
+      },
+      {
+       "text": "Bob comes back with a wheelbarrow of second-hand bricks and two old assemblers; the thing they build touches the ceiling",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "rain of bricks, wheelbarrow"
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Imagine a box of bricks. A hundred thousand pieces. No manual. And the shop won't sell it to you.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So you buy used bricks. You hire people who used to build it. And one day, you press the button.",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "It lights up",
+     "where": "the same workshop",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "triumph, then nothing",
+     "recon": true,
+     "hook": true,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the machine lights up, everybody dances; then they all wait in front of the output tray; it stays empty",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "button, a big \"whoa\", then silence"
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "It lights up!",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And nothing comes out.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B01.03",
+     "context": "The real thing",
+     "where": "the workshop; the toy becomes the real machine",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the title's promise: China, ASML, no chip yet",
+     "recon": false,
+     "hook": true,
+     "show": [
+      {
+       "text": "the brick model morphs into the real machine; small label \"Reuters, December 2025\"",
+       "facts": [
+        "F011"
+       ]
+      },
+      {
+       "text": "Bob turns the box upside down and shakes it; one brick falls out; he steps on it, barefoot",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L01.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "According to Reuters, that's China, trying to copy the machine behind the world's most advanced chips. The light works. But no working chip has been reported. Not yet.",
+       "facts": [
+        "F010",
+        "F013",
+        "F011"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L01.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "China has money. It has thousands of engineers on the job. It even has people who worked at ASML, the one company that makes this machine.",
+       "facts": [
+        "F019",
+        "F013",
+        "F001"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L01.03.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So what's missing from the box?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "B · The machine",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "School bus",
+     "where": "a car park in front of a shop",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "how big, how heavy, how expensive",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "black chapter card \"NOT FOR SALE\", then the car park; ASML, muddy shoes, parks his machine next to a school bus: same size; the bus rises on the scale, the machine sinks into the ground: \"180 tons\"",
+       "facts": [
+        "F005"
+       ]
+      },
+      {
+       "text": "the price tag unrolls down to the street: \"$250 million\"",
+       "facts": [
+        "F003"
+       ]
+      }
+     ],
+     "sound": [
+      "a scale that groans"
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "This is ASML. It's Dutch, and it sells a machine the size of a school bus.",
+       "facts": [
+        "F005"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Well. A school bus that weighs a hundred and eighty tons, and costs around two hundred and fifty million dollars.",
+       "facts": [
+        "F005",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "The newest model needs seven cargo planes for delivery. Please make sure somebody's home.",
+       "facts": [
+        "F006"
+       ],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "A printer that uses light",
+     "where": "inside a giant desk drawer: a marker, a fine pen, a wafer",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "the viewer learns what the machine does",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "ASML draws a tiny city on a shiny disc with a fat marker: the streets run into each other; then with a very fine pen: every street is clear",
+       "facts": []
+      },
+      {
+       "text": "two small labels: \"193 nm\" on the marker, \"13.5 nm\" on the pen",
+       "facts": [
+        "F084"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "What does it do? It prints. With light.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A chip is a tiny city, and light draws the streets. The older machines draw with a marker. This one has a very, very fine pen. Its light is called E-U-V: extreme ultraviolet, a wave about fourteen times shorter than before.",
+       "facts": [
+        "F084"
+       ],
+       "keywords": [],
+       "words": 41
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Finer light, finer streets, more city on the same chip. The best chips from Nvidia and Apple can't be made without it.",
+       "facts": [
+        "F002"
+       ],
+       "keywords": [],
+       "words": 22
+      }
+     ]
+    },
+    {
+     "id": "B02.03",
+     "context": "The only shop",
+     "where": "the shop counter",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "one seller in the world",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a long line of customers; Bob reaches the counter with a very small shopping bag",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L02.03.01",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L02.03.02",
+       "action": "CH02 mimes it (male line)"
+      },
+      {
+       "line": "L02.03.03",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L02.03.04",
+       "action": "CH02 mimes it (male line)"
+      },
+      {
+       "line": "L02.03.05",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L02.03.06",
+       "action": "CH02 mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.03.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Do you have it in a smaller size?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L02.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"No.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L02.03.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"A cheaper one?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L02.03.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"No.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L02.03.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Another shop?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      },
+      {
+       "id": "L02.03.06",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Also no.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      },
+      {
+       "id": "L02.03.07",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "One seller. In the whole world.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 6
+      }
+     ]
+    },
+    {
+     "id": "B02.04",
+     "context": "The shutter",
+     "where": "the same counter",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "why China can't just buy it",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Bob's turn: the shutter comes down in front of his nose; behind it, a Dutch hand pulls the strap, and an American hand pushes on the Dutch one; label \"2019\"",
+       "facts": [
+        "F009"
+       ]
+      }
+     ],
+     "sound": [
+      "metal shutter"
+     ],
+     "lines": [
+      {
+       "id": "L02.04.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And in 2019, when it could've been China's turn, the shutter comes down. The Dutch government pulls it. Washington had been pushing for a year.",
+       "facts": [
+        "F009",
+        "F008"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L02.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "ASML says it has never sold a single one of these to a customer in China.",
+       "facts": [
+        "F007"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L02.04.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So if you can't buy the machine, what do you do? You hire the people who know it.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "C · The lab of false names",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "Hi, I'm Bob",
+     "where": "a secret laboratory in Shenzhen, a long white corridor",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH09"
+     ],
+     "intent": "meet our engineer; the claims are Reuters's",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "a thick envelope drops on a table, then a badge is clipped on our man; zoom on the badge: \"BOB\"",
+       "facts": []
+      },
+      {
+       "text": "the journalist pops out of a cardboard box, notebook in hand",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L03.01.02",
+       "action": "camera zooms on the badge, still, then back to his face"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Shenzhen, in the south of China. A former ASML engineer gets a generous bonus, and a badge.",
+       "facts": [
+        "F013",
+        "F086"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bob. That's not his name.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "CH09",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "According to Reuters, recruits got ID cards under false names. My sources were not called Bob either.",
+       "facts": [
+        "F014"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L03.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The real name isn't public. We made ours up. So: Bob.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "I'm Bob too",
+     "where": "the same corridor",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the absurdity of the secret, in four lines",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Bob crosses a former ASML colleague, who quickly hides his own badge",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L03.02.02",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L03.02.03",
+       "action": "the colleague mimes it (male line)"
+      },
+      {
+       "line": "L03.02.04",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L03.02.05",
+       "action": "the colleague mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Inside, one of them recognizes old colleagues. They have false names too. You can imagine the coffee break.",
+       "facts": [
+        "F086"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Hi. I'm Bob.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Really? I'm Bob too.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L03.02.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Didn't we work together for ten years?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L03.02.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Never seen you before, Bob.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B03.03",
+     "context": "One screw left",
+     "where": "a large room, a hundred small desks, a camera above each",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "how you copy without a manual",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "young black-and-white graduates take parts apart; a camera leans over each desk like a mother over homework; a part goes back together, a bonus drops",
+       "facts": []
+      },
+      {
+       "text": "one of them has a screw left; he slips it into his pocket; the camera turns slowly towards him",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "small camera motor"
+     ],
+     "lines": [
+      {
+       "id": "L03.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Down the hall, about a hundred young graduates take machine parts to pieces, and put them back together. A camera films each desk. Get it right, and you win a bonus.",
+       "facts": [
+        "F015"
+       ],
+       "keywords": [],
+       "words": 31
+      },
+      {
+       "id": "L03.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's reverse engineering. You don't have the recipe, so you study the cake.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L03.03.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And as with any flat-pack furniture, there's always one screw left.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B03.04",
+     "context": "Three holes",
+     "where": "the workshop, Bob's brick model",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the map of the video: three missing bricks",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the brick model as tall as the room; three holes glow, one after the other: a lamp, a mirror, a calendar",
+       "facts": []
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.04.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And it worked. Partly. In early 2025, the sources say, the prototype was finished. It fills almost a whole factory floor.",
+       "facts": [
+        "F010"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L03.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "But look closely, and there are three holes in it. A light. A mirror. And one brick you can't buy anywhere.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L03.04.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Start with the light. Because this light doesn't come from a bulb. It comes from a drop of metal.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "D · The drop",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "Pancake",
+     "where": "inside the machine, a dark chamber, a rain of metal",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the viewer learns how the light is made",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "black chapter card \"BRICK ONE: THE LIGHT\", then Bob shrinks and falls into the chamber",
+       "facts": []
+      },
+      {
+       "text": "a tin drop falls in slow motion; first laser pulse: it flattens like a pancake; second pulse: a flash; Bob's hair smokes",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "plop, zap, zap"
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
+       "facts": [
+        "F085"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "First laser hit: the drop goes flat, like a pancake. Second hit: it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
+       "facts": [
+        "F085",
+        "F022"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And for an instant, it glows. That glow is the light.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "Every second",
+     "where": "the same chamber, at full speed",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the difficulty is the rhythm",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Bob tries to count on his fingers; full speed: the drops become a line of fire; he gives up",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "plop, zap-zap, then a machine gun"
+     ],
+     "beats": [
+      {
+       "line": "L04.02.02",
+       "action": "CH01 mimes it, counting on his fingers (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Easy enough? Now do it at full speed.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"One. Two…\"",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      },
+      {
+       "id": "L04.02.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Fifty thousand drops. Every second. And you hit each one twice.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L04.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Miss a few, and it gets dark. No pressure.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B04.03",
+     "context": "Make it bigger",
+     "where": "the Shenzhen workshop",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "China's answer: size",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Bob's first prototype, small: it lights up like a birthday candle; he builds a bigger one, then a bigger one, until it pushes the walls out",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "walls that crack"
+     ],
+     "lines": [
+      {
+       "id": "L04.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bob's team first tried to match ASML's size, Reuters reports. It didn't work. So they went bigger, many times bigger, to get more power.",
+       "facts": [
+        "F017"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L04.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "When the soup has no taste, buy a bigger pot.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L04.03.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "Before you laugh at Bob, though: how good was ASML's first light?",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "E · How ASML got over the wall of light",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "The candle",
+     "where": "a hostile conference room, 2006",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "ASML was just as bad once",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "label \"2006\"; ASML, very proud, switches on his first prototype: a candle; angry black-and-white customers unroll old promises and read them aloud; ASML shrinks on stage; one tomato",
+       "facts": [
+        "F046"
+       ]
+      }
+     ],
+     "sound": [
+      "switch, a cough, a tomato"
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Terrible. In 2006, ASML ships its first prototypes. The light is very weak.",
+       "facts": [
+        "F046",
+        "F073"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And weak light means slow printing. It's like toasting bread with a candle. It works. But you'll miss breakfast. And a chip factory needs breakfast for a whole city.",
+       "facts": [],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Big customers stand up in public. They read out what ASML had promised, and what it has. It's not a nice afternoon.",
+       "facts": [
+        "F074"
+       ],
+       "keywords": [],
+       "words": 22
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "Boy, we were wrong",
+     "where": "a workshop in San Diego, California",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "ASML buys the lamp maker, and it's still hard",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "ASML buys the whole lamp shop, shopkeeper included; label \"Cymer, San Diego, 2013\"",
+       "facts": [
+        "F075"
+       ]
+      },
+      {
+       "text": "a series of failed tests: smoke, sparks, a fire extinguisher; small label \"Danny Brown, ASML\" on his line",
+       "facts": [
+        "F081"
+       ]
+      }
+     ],
+     "sound": [
+      "sparks, extinguisher"
+     ],
+     "beats": [
+      {
+       "line": "L05.02.02",
+       "action": "a black-and-white engineer mimes it, full of hope (male line)"
+      },
+      {
+       "line": "L05.02.04",
+       "action": "the same engineer mimes it, covered in soot (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So in 2013, ASML buys the company that makes the lamp: Cymer, in San Diego. The first tests had looked promising.",
+       "facts": [
+        "F075"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Maybe this isn't so hard.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L05.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Years later, one of the engineers in charge sums it up.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L05.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"And boy, we were wrong.\"",
+       "facts": [
+        "F081"
+       ],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B05.03",
+     "context": "The moving line",
+     "where": "a test room, then a running track",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "250 watts was the wall; today the target is further",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the needle climbs to \"250 W\"; the whole room puts on sunglasses",
+       "facts": [
+        "F076"
+       ]
+      },
+      {
+       "text": "running track: Bob sprints with a lamp marked \"100–150 W · best reported Chinese labs\"; ASML picks up the finish line, puts it under his arm and moves it: \"600 W\", then far away \"1,000 W, test\"",
+       "facts": [
+        "F028",
+        "F070"
+       ]
+      }
+     ],
+     "sound": [
+      "an electric hum that rises"
+     ],
+     "lines": [
+      {
+       "id": "L05.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The wall had a number: two hundred and fifty watts. Enough for a hundred and twenty-five wafers an hour, and a wafer is a big disc full of chips. It took them until 2017.",
+       "facts": [
+        "F076"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L05.03.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And China? The best laboratory lights reported there reach a hundred to a hundred and fifty. We don't know the number for Bob's machine.",
+       "facts": [
+        "F028"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L05.03.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So Bob runs for the finish line. And ASML picks it up and moves it. It's at about six hundred now. It's shown a thousand in tests.",
+       "facts": [
+        "F028",
+        "F070"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L05.03.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Fine. Say Bob gets his light. Now he has to carry it. And this light hates everything.",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "F · Five little points",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "The light that hates everything",
+     "where": "a mini-golf course at night",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "why mirrors",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "black chapter card \"BRICK TWO: THE MIRRORS\", then Bob sends a ray through the air: the air eats it; through a magnifying glass: the glass eats it and burps",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "gulp"
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Send it through the air, and the air swallows it. Through a lens? The glass swallows it too.",
+       "facts": [
+        "F023"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's the pickiest guest in physics.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So you pump out all the air, and you use mirrors. Not bathroom mirrors. Each one's a stack of more than a hundred ultra-thin layers. And even those lose almost a third of the light, at every bounce.",
+       "facts": [
+        "F023",
+        "F091",
+        "F025"
+       ],
+       "keywords": [],
+       "words": 38
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "Two lanes",
+     "where": "the mini-golf, two lanes of ten mirrors",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "a small gap, multiplied ten times; the viewer does the calculation",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "left lane \"70%\", right lane \"65% · reported by a Chinese institute\"; Bob shrugs",
+       "facts": [
+        "F025",
+        "F026"
+       ]
+      },
+      {
+       "text": "at each mirror, a tiny toll booth takes its share and says thank you; the two rays get thinner at each bounce; at the finish, the right one is less than half as thick",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a pinball \"ding\" that gets weaker and weaker"
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Let's play. Two lanes, ten mirrors each. On the left, mirrors that send back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+       "facts": [
+        "F025",
+        "F026"
+       ],
+       "keywords": [],
+       "words": 40
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Five little points. Bob shrugs. At school, that's still a pass.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L06.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "But every mirror takes its cut from what's left. Bounce. Bounce. Bounce.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L06.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
+       "facts": [
+        "F065"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L06.02.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Five little points. Less than half the light.",
+       "facts": [
+        "F065"
+       ],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L06.02.06",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So who makes mirrors that good? One company. And it's not ASML.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "G · Zeiss",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "Is it done?",
+     "where": "a polishing workshop in Germany, a wall calendar",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH03"
+     ],
+     "intent": "precision as an obsession",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "Zeiss polishes a mirror; the pages of the calendar fall; he's still polishing; a fly lands on the mirror, Zeiss looks at it, western standoff",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a cloth, a fly, silence"
+     ],
+     "beats": [
+      {
+       "line": "L07.01.02",
+       "action": "CH02 mimes it (male line)"
+      },
+      {
+       "line": "L07.01.03",
+       "action": "CH03 mimes it (male line)"
+      },
+      {
+       "line": "L07.01.05",
+       "action": "CH02 mimes it (male line)"
+      },
+      {
+       "line": "L07.01.06",
+       "action": "CH03 mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months.",
+       "facts": [
+        "F032",
+        "F034"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Is it done?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L07.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"No.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L07.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Three months later.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L07.01.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Is it done?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L07.01.06",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"You breathed on it.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "A mirror as big as Germany",
+     "where": "a map of Germany that shines like a mirror; then a measuring hall",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "the viewer feels the precision, and why copying needs new tools",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Zeiss walks across a mirror as big as Germany and trips on a mountain as thick as a sheet of paper",
+       "facts": [
+        "F024"
+       ]
+      },
+      {
+       "text": "the vacuum chamber: \"150 tonnes\"; Zeiss slides a mirror inside with two fingers",
+       "facts": [
+        "F078"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "How smooth is it? Take one of these mirrors, and stretch it to the size of Germany. The highest mountain, says Zeiss, would be a tenth of a millimetre.",
+       "facts": [
+        "F024"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Great for skiing. If you're an ant.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And how do you check something that smooth? With no tool on Earth. So for its newest, biggest mirrors, Zeiss had to invent the measuring machines too. The equipment weighs around a hundred and fifty tonnes.",
+       "facts": [
+        "F077",
+        "F078"
+       ],
+       "keywords": [],
+       "words": 36
+      },
+      {
+       "id": "L07.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's the trap in copying. You don't just need the brick. You need the machine that checks the brick.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B07.03",
+     "context": "Zeiss on holiday",
+     "where": "ASML's factory",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH03"
+     ],
+     "intent": "ASML can't copy itself alone either",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "ASML slides a suitcase \"€1 billion\" to Zeiss and leaves with a small quarter of the house under his arm",
+       "facts": [
+        "F079"
+       ]
+      },
+      {
+       "text": "ASML imagines Zeiss with a sun hat and a suitcase: the whole factory goes dark; small label \"ASML annual report\" on his line",
+       "facts": [
+        "F033"
+       ]
+      }
+     ],
+     "sound": [
+      "the factory switches off, row by row"
+     ],
+     "beats": [
+      {
+       "line": "L07.03.03",
+       "action": "CH02 mimes it, very pale (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "ASML knows it. In 2016, it agrees to pay a billion euros for a small quarter of Zeiss's chip business. It's what you do when your best friend is also your only plumber.",
+       "facts": [
+        "F079"
+       ],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L07.03.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And without Zeiss? ASML writes the answer in its own report.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We would effectively cease to be able to conduct our business.\"",
+       "facts": [
+        "F033"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.03.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "So even ASML can't copy ASML. Not alone.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B07.04",
+     "context": "1945",
+     "where": "Jena, Germany, June 1945, in sepia",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "the plan without the people is not enough",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "label \"Jena, June 1945\"; American soldiers load boxes of documents on a truck; the truck leaves, stops, reverses; they come back for the engineers, with their families and their suitcases",
+       "facts": [
+        "F080"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And that idea isn't new. June 1945. American troops are about to hand the Zeiss city to the Soviets. They take important documents.",
+       "facts": [
+        "F080"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L07.04.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And they take the people. Dozens of key employees, moved west.",
+       "facts": [
+        "F080"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "As if somebody had looked at the plans and thought: lovely. Who can read this?",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L07.04.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Which brings us to the third hole. The one you can't weigh, or measure, or buy. And it starts with a very blurry photo.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "H · The idea nobody wanted",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "The blurry photo",
+     "where": "a conference room in Japan, 1980s",
+     "who": [
+      "NARRATOR",
+      "CH07"
+     ],
+     "intent": "the idea is Japanese, and nobody believes it",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "black chapter card \"BRICK THREE: THE YEARS\", then the conference room; badge reveal: \"Hiroo KINOSHITA\"",
+       "facts": []
+      },
+      {
+       "text": "he holds up a blurry photo, delighted; the audience tilts its head left, then right; a man turns the photo upside down and prefers it that way",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a cough, a chair"
+     ],
+     "beats": [
+      {
+       "line": "L08.01.02",
+       "action": "camera zooms on the badge, still, then back to his face"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Japan, 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+       "facts": [
+        "F040"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Hiroo Kinoshita.",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      },
+      {
+       "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "He shows his colleagues. And they're, quote, \"unwilling to believe\" it.",
+       "facts": [
+        "F040"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L08.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's one of the first bricks of the whole story. And it isn't Dutch. It's Japanese.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B08.02",
+     "context": "Tail between my legs",
+     "where": "a conference room in America, 1988; then a small flat",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "second rejection, then the phone rings",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "a black-and-white researcher on stage; the audience grows teeth; small label \"Andrew Hawryluk, 1988\"",
+       "facts": [
+        "F072"
+       ]
+      },
+      {
+       "text": "he goes home, puts the slides in the bin, sits down; the rotary phone rings",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a rotary phone"
+     ],
+     "beats": [
+      {
+       "line": "L08.02.02",
+       "action": "the researcher mimes it, coat still on (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Three years later, an American tries. Andrew Hawryluk. His audience, he says, was about to skewer him.",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L08.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"I went home with my tail between my legs, vowing never to talk about E-U-V lithography again.\"",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L08.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "He held out for one week.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L08.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then the phone rang. A research boss had heard about it, and he helped get the American government to pay.",
+       "facts": [
+        "F087"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L08.02.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "So now there's an idea, and there's money. And then someone pulls the plug.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "I · The half-open door",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "The leaky shed",
+     "where": "Eindhoven, the Netherlands, 1984; a shed in the rain",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "ASML starts from nothing",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "ASML in a shed, one bucket under each leak; label \"1984\"; he works with an umbrella; an unpaid bill floats by",
+       "facts": [
+        "F035"
+       ]
+      }
+     ],
+     "sound": [
+      "drops in buckets, each with its own note"
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Meanwhile, where's ASML? In a shed. In 1984, it starts out next to a Philips office, and the roof leaks.",
+       "facts": [
+        "F035"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "The company almost goes bankrupt. Several times. In the business, the giants are Nikon and Canon. ASML is the one with the buckets.",
+       "facts": [
+        "F036",
+        "F039"
+       ],
+       "keywords": [],
+       "words": 23
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "The club",
+     "where": "the door of a very chic club, late 1990s",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH04",
+      "CH05",
+      "CH06"
+     ],
+     "intent": "who gets in decides who has the machine today",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a plug is pulled: \"US Congress, 1996\"; Intel plugs it back in with a suitcase \"$250 million\", and opens a club",
+       "facts": [
+        "F041"
+       ]
+      },
+      {
+       "text": "Canon and Nikon arrive in a limousine; Canon is stopped at the door; Nikon looks at the door, then at his watch; both stay outside",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "night-club bass behind a door"
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 1996, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
+       "facts": [
+        "F041"
+       ],
+       "keywords": [],
+       "words": 38
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ.",
+       "facts": [
+        "F043"
+       ],
+       "keywords": [],
+       "words": 29
+      }
+     ]
+    },
+    {
+     "id": "B09.03",
+     "context": "Muddy shoes",
+     "where": "the same door",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "the little one walks in",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "ASML arrives on foot, muddy shoes; the bouncer looks at the shoes, hesitates, and hands him a doormat",
+       "facts": []
+      }
+     ],
+     "beats": [
+      {
+       "line": "L09.03.01",
+       "action": "the bouncer mimes it (male line)"
+      },
+      {
+       "line": "L09.03.02",
+       "action": "CH02 mimes it (male line)"
+      },
+      {
+       "line": "L09.03.03",
+       "action": "the bouncer mimes it (male line)"
+      },
+      {
+       "line": "L09.03.04",
+       "action": "the bouncer mimes it, opening the rope (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.03.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Name?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L09.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"ASML.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L09.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Never heard of you.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L09.03.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Perfect.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L09.03.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The Netherlands looks like neutral ground. So in 1999, ASML is let in.",
+       "facts": [
+        "F088",
+        "F044"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L09.03.06",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The giants stay outside. The little one walks in.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L09.03.07",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "He thinks he's arrived. He's just been handed the bill.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "J · The bet",
+   "blocks": [
+    {
+     "id": "B10.01",
+     "context": "The piggy bank",
+     "where": "a giant calendar, a piggy bank with no bottom",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "seventeen years of paying without knowing",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "ASML feeds the piggy bank, year after year; the coins fall out of the bottom; each year, a birthday cake with one more candle and one fewer guest",
+       "facts": []
+      },
+      {
+       "text": "the counter stops: \"$6.5 billion · 17 years\"",
+       "facts": [
+        "F047"
+       ]
+      }
+     ],
+     "sound": [
+      "pages torn, coins, a sad party horn"
+     ],
+     "lines": [
+      {
+       "id": "L10.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "ASML feeds the project. One year. Five years. Ten. Every year, the cake has one more candle, and one guest fewer.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L10.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Seventeen years. Six and a half billion dollars, before it starts to pay off.",
+       "facts": [
+        "F047"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L10.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And remember, nobody could tell them it would work. There was no machine to copy.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    },
+    {
+     "id": "B10.02",
+     "context": "Christmas Eve",
+     "where": "a customer's factory in South Korea, 24 December 2010",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "false victory",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "snow, a paper hat; the machine lights up at the customer's; ASML hugs everybody; the giant calendar laughs and holds up nine fingers",
+       "facts": [
+        "F083"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Christmas Eve, 2010. At a customer's factory, one of the machines makes its first light. That's it. They've done it!",
+       "facts": [
+        "F083"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L10.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nine more years.",
+       "facts": [
+        "F083"
+       ],
+       "keywords": [],
+       "words": 3
+      }
+     ]
+    },
+    {
+     "id": "B10.03",
+     "context": "Three in the boat",
+     "where": "a small boat on a big sea",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH04"
+     ],
+     "intent": "the customers pay to make it exist",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Intel, TSMC and Samsung climb into ASML's little boat, each with an oar; label \"2012 · 23%\"",
+       "facts": [
+        "F045"
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2012, the three biggest customers climb into the boat. Intel, TSMC and Samsung buy twenty-three percent of the company, and agree to help pay for the research.",
+       "facts": [
+        "F045",
+        "F089"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L10.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Imagine wanting a new car so badly that you buy part of the factory.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B10.04",
+     "context": "Brilliant or stubborn",
+     "where": "a stage, 2019",
+     "who": [
+      "NARRATOR",
+      "CH08"
+     ],
+     "intent": "it was close; the third brick is time",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "a phone comes out of a pocket; label \"Jos Benschop, ASML, 2019\" on his line",
+       "facts": [
+        "F090"
+       ]
+      },
+      {
+       "text": "Christophe Fouquet wipes his forehead; badge reveal: \"Christophe FOUQUET\"; small label \"ASML's CEO, 2025\" on his line",
+       "facts": [
+        "F048"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L10.04.02",
+       "action": "a black-and-white engineer mimes it, phone in hand (male line)"
+      },
+      {
+       "line": "L10.04.04",
+       "action": "CH08 mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then in 2019, a phone goes on sale with a chip made this way. The man who'd launched the project holds one up, on stage. He's thirteen years late.",
+       "facts": [
+        "F046",
+        "F090"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L10.04.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"But some of you thought this thing would never exist.\"",
+       "facts": [
+        "F090"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L10.04.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Today, ASML's boss is Christophe Fouquet. And he isn't bragging either.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L10.04.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We barely made it. I think sometimes people forget that.\"",
+       "facts": [
+        "F048"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L10.04.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So where did they write it all down? Where's the secret?",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "title": "K · 5,100 friends",
+   "blocks": [
+    {
+     "id": "B11.01",
+     "context": "The secret room",
+     "where": "a heavy door in ASML's building, then a banquet with no end in sight",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH03"
+     ],
+     "intent": "the real manual is a network",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Bob slips into ASML's secret room with a torch; he looks for the safe; the light comes on: a table with 5,100 places; everybody turns to look at him",
+       "facts": [
+        "F031"
+       ]
+      }
+     ],
+     "sound": [
+      "a crowd that stops talking, one fork"
+     ],
+     "lines": [
+      {
+       "id": "L11.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Let's give Bob his dream. One night, alone, in ASML's secret room. He's looking for the safe. The plan. The formula.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L11.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "He finds a dinner party.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L11.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "ASML counts five thousand one hundred suppliers. One brings the mirrors. One brings a laser that, on its own, has four hundred and fifty-seven thousand parts.",
+       "facts": [
+        "F031",
+        "F032",
+        "F030"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L11.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Another one brings a screw. But what a screw.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B11.02",
+     "context": "The guest list",
+     "where": "the banquet, later and later in the night",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "you don't copy a machine, you invite a world",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "ASML stands up to thank everybody by name; cut: it's dark outside, candles burnt down, he's still reading names",
+       "facts": []
+      },
+      {
+       "text": "Bob takes out his shopping list; it unrolls under the table; on several chairs, a rope and a sign: \"not allowed to come\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "glasses, a very long speech"
+     ],
+     "lines": [
+      {
+       "id": "L11.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And they've been tuning their parts to each other for decades. Change one, and the neighbour has to change his.",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L11.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "It was never one secret. It's a guest list.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L11.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And Bob can't just send invitations. Some of the best parts are under export bans. Even for the light-sensitive liquid you spread on the most advanced chips, China buys about ninety percent from Japan.",
+       "facts": [
+        "F068",
+        "F069"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L11.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's hard to throw a party when half the guests need a permit.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L11.02.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So is that it? China can't copy anything? Careful. Bob has something under a sheet.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "L · What China already copies",
+   "blocks": [
+    {
+     "id": "B12.01",
+     "context": "Under the sheet",
+     "where": "Bob's workshop, the other side",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH09"
+     ],
+     "intent": "the older machine is reportedly being made",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "black chapter card \"NOT YET\", then the workshop; Bob pulls the sheet: the older machine, already built, a big marker on top",
+       "facts": []
+      },
+      {
+       "text": "the journalist reads her notebook; small label \"The Information, July 2026\"",
+       "facts": [
+        "F049"
+       ]
+      }
+     ],
+     "sound": [
+      "a sheet, a small fanfare"
+     ],
+     "lines": [
+      {
+       "id": "L12.01.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The machine from before. The one with the marker.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L12.01.02",
+       "speaker": "CH09",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In July 2026, The Information reported that a Shanghai company had started making them. Around five this year. About twenty next year.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L12.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's not the fine pen. But most of the chips around you, in your car or your washing machine, never needed the fine pen.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    },
+    {
+     "id": "B12.02",
+     "context": "Five and a hundred and thirty",
+     "where": "the stock exchange, then ASML's factory yard",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "small, but not zero",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "ASML's chair tips over: \"−8% in one day\"; he gets up and opens his factory door: about 130 machines in rows; Bob parks his five next to them",
+       "facts": [
+        "F052",
+        "F050"
+       ]
+      },
+      {
+       "text": "under one of Bob's machines, a part reads \"Made in Japan\"",
+       "facts": [
+        "F051"
+       ]
+      }
+     ],
+     "sound": [
+      "stock exchange bell, a falling chair"
+     ],
+     "lines": [
+      {
+       "id": "L12.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "That day, ASML's shares fall about eight percent.",
+       "facts": [
+        "F052"
+       ],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L12.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then it gets up, dusts off its suit, and opens the garage. It expects to ship about a hundred and thirty machines of that kind in 2026.",
+       "facts": [
+        "F050"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L12.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And if you look under Bob's, some key parts reportedly still come from Japan.",
+       "facts": [
+        "F051"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L12.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Five is not a hundred and thirty. But five is not zero.",
+       "facts": [
+        "F049",
+        "F050"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L12.02.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So if he can copy the marker, when does he get the pen?",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "M · So, when?",
+   "blocks": [
+    {
+     "id": "B13.01",
+     "context": "Nobody starts from scratch",
+     "where": "a stadium, a race track",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH10"
+     ],
+     "intent": "the viewer's objection is right",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the Blasé in the stands, popcorn, unimpressed; small label \"Jeff Koch, SemiAnalysis, former ASML engineer\" on his line",
+       "facts": [
+        "F055"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L13.01.01",
+       "action": "CH10 mimes it, mouth full (male line)"
+      },
+      {
+       "line": "L13.01.04",
+       "action": "a black-and-white analyst mimes it, binoculars (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L13.01.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Thirty years? Please. Nobody starts from scratch.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L13.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And he's right. ASML spent years not knowing if the thing was even possible. Bob knows. He's seen the finished cake.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L13.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A former ASML engineer, now an analyst, says the same.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L13.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"No doubt this is technically feasible, it's just a question of timeline.\"",
+       "facts": [
+        "F055"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B13.02",
+     "context": "Three signs",
+     "where": "the same track, three signs far away",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH08",
+      "CH10"
+     ],
+     "intent": "three dates, and who has an interest in each",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "three signs: \"2028\", \"2030\", \"10 to 15 years\"; Fouquet nudges his own sign a bit further with his foot; the Blasé looks at Fouquet, at his suit, at Fouquet again",
+       "facts": [
+        "F012",
+        "F054"
+       ]
+      }
+     ],
+     "sound": [
+      "a stadium crowd, a sign scraping the ground"
+     ],
+     "lines": [
+      {
+       "id": "L13.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So, what timeline? Beijing wants working chips by 2028, Reuters reports. People close to the project say 2030 is more realistic.",
+       "facts": [
+        "F012"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L13.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And ASML's boss says China is ten to fifteen years behind.",
+       "facts": [
+        "F054"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L13.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Of course, he also sells the machine. Ask a baker if you should make your own bread.",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L13.02.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Nobody knows. But one thing could make Bob run faster. And it isn't in China.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "title": "N · The ban (detachable)",
+   "blocks": [
+    {
+     "id": "B14.01",
+     "context": "Another padlock",
+     "where": "a street with two shops facing each other",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "export bans slow China down and push it at the same time",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "an American bailiff in black and white adds a padlock to ASML's door, then another; label \"US House, 331 to 0\"; across the street, for each padlock, Bob adds a floor to his own shop",
+       "facts": [
+        "F059"
+       ]
+      },
+      {
+       "text": "the bailiff can't find his keys any more; ASML knocks on the window from the inside",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "clack, clack, hammer"
+     ],
+     "lines": [
+      {
+       "id": "L14.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In December 2026, the US Congress votes for another padlock. This one's also aimed at the older machines, and at repairing them.",
+       "facts": [
+        "F059"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L14.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "As I record this, the president hasn't said if he'll sign.",
+       "facts": [
+        "F061"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L14.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The bans do work. They're a big reason Bob is stuck with second-hand bricks. But ASML's boss warns they also give China a reason to pay for its own machines. He has a shop to protect. He may still have a point.",
+       "facts": [
+        "F092"
+       ],
+       "keywords": [],
+       "words": 42
+      },
+      {
+       "id": "L14.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Lock the shop, and they build their own.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "title": "Z · The manual",
+   "blocks": [
+    {
+     "id": "B15.01",
+     "context": "Two models",
+     "where": "the two brick models, face to face, in the dark",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH03"
+     ],
+     "intent": "the answer to the title",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "Bob's model glows, with its three holes; ASML smirks; Zeiss picks up his own brick and walks off; ASML's model collapses; the two look at each other",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a brick pulled out, a long collapse, silence"
+     ],
+     "lines": [
+      {
+       "id": "L15.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So why can't China copy ASML? Because it's not a machine. It's a light that took years to get bright. Mirrors that only one company makes. And the thousands of people who learned to fit it all together.",
+       "facts": [
+        "F032"
+       ],
+       "keywords": [],
+       "words": 38
+      },
+      {
+       "id": "L15.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Take away one friend, and even the original falls down.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B15.02",
+     "context": "The last page",
+     "where": "the bottom of the box",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the manual exists: it is made of mistakes",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.5,
+     "show": [
+      {
+       "text": "at the bottom of the box, Bob finds the manual at last; he opens it: thirty years of crossings-out, coffee stains, torn pages; the last page is blank; he picks up a pencil; cut",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "pages, then the pencil that starts to write"
+     ],
+     "lines": [
+      {
+       "id": "L15.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "There was a manual, in the end. It's nearly thirty years of mistakes.",
+       "facts": [
+        "F083"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L15.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "You can copy a machine. Can you copy thirty years?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L15.02.03",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bob's picked up his pencil. When does he print his first chip? 2028, 2030, or 2040? One date, in the comments.",
+       "facts": [
+        "F012",
+        "F054"
+       ],
+       "keywords": [],
+       "words": 21
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 2305,
+  "dialogue_share": 0.017,
+  "est_duration_s": 916.875,
+  "wpm_used": 160
+ }
+}

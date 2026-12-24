@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "version": 3,
+ "version": 4,
  "sources": [
   {
    "id": "SRC01",
@@ -298,6 +298,28 @@
    "file": "sources/electrooptics_zeiss.html",
    "sha256": "85155ff94b479035dead9ea9b27ef54075ff9725837754eb6cb88a96385bb2ba",
    "read_in_full": true
+  },
+  {
+   "id": "SRC28",
+   "kind": "primary",
+   "title": "Light and lasers (lithography principles)",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+   "accessed": "2026-12-24",
+   "file": "sources/asml_light.html",
+   "sha256": "a4888d6cd086a0ba7da3920f9bedd00a831b75a6dc6799fcee5710d52375d76e",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC29",
+   "kind": "primary",
+   "title": "Lenses and mirrors (lithography principles)",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
+   "accessed": "2026-12-24",
+   "file": "sources/asml_mirrors.html",
+   "sha256": "13d3ba1439f09defed81666ac11653d0314786446d90cce6dcfe5c9372352943",
+   "read_in_full": false
   }
  ],
  "facts": [
@@ -1636,6 +1658,150 @@
    "wording": null,
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F084",
+   "type": "fact",
+   "claim": "EUV light has a wavelength of 13.5 nanometres, against 193 for the previous generation (DUV); the shorter wavelength prints finer features",
+   "value": null,
+   "unit": null,
+   "as_of": "2026",
+   "quote": "EUV uses light with a wavelength of 13.5 nanometers, compared with 193 nanometers for the previous generation",
+   "source": "SRC15",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F085",
+   "type": "fact",
+   "claim": "Tin droplets about 25 microns wide are hit first by a weak laser pulse that flattens them into a pancake, then by a stronger one that turns them into plasma that emits EUV light",
+   "value": null,
+   "unit": null,
+   "as_of": "2026",
+   "quote": "a low-intensity laser pulse that flattens them into a pancake shape",
+   "source": "SRC28",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F086",
+   "type": "allegation",
+   "claim": "Inside the Shenzhen lab, a recruited ASML veteran recognised former ASML colleagues who were also working under false names",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-12",
+   "quote": "he recognized other former ASML colleagues who were also working under aliases",
+   "source": "SRC01",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "According to people with knowledge of the project, quoted by Reuters",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F087",
+   "type": "fact",
+   "claim": "A week after his hostile reception, Andrew Hawryluk got a call from William Brinkman of Bell Labs, who then succeeded in getting the US Department of Energy to fund national EUV programmes",
+   "value": null,
+   "unit": null,
+   "as_of": "1988",
+   "quote": "But a week later, Andrew got a call from William (Bill) Brinkman from Bell Labs",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F088",
+   "type": "fact",
+   "claim": "ASML, being Dutch, was considered neutral ground in the semiconductor rivalry between the US and Japan; Intel pushed for it to be let in",
+   "value": null,
+   "unit": null,
+   "as_of": "1999",
+   "quote": "it was considered “neutral ground” in the semiconductor wars between the US and Japan",
+   "source": "SRC07",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F089",
+   "type": "fact",
+   "claim": "In 2012 Intel, Samsung and TSMC also agreed to contribute to ASML's EUV research over five years",
+   "value": null,
+   "unit": null,
+   "as_of": "2012",
+   "quote": "agreed to contribute to our EUV R&D over a period of five years",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F090",
+   "type": "fact",
+   "claim": "Jos Benschop in 2019, phone in hand, on his forecast of volume production in 2006: \"I shamefully admit that it's 13 years late\", \"but some of you thought this thing would never exist\"",
+   "value": null,
+   "unit": null,
+   "as_of": "2019",
+   "quote": "but some of you thought this thing would never exist",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F091",
+   "type": "fact",
+   "claim": "Each ASML EUV mirror has over 100 layers of materials chosen to reflect as much EUV light as possible",
+   "value": null,
+   "unit": null,
+   "as_of": "2026",
+   "quote": "Each mirror has over 100 layers of materials",
+   "source": "SRC29",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F092",
+   "type": "opinion",
+   "claim": "ASML's CEO argued in November 2026 that if Chinese customers can no longer count on ASML, they have much stronger reasons to finance domestic alternatives; the argument also serves ASML's business",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-25",
+   "quote": "those customers would have much stronger reasons to finance domestic alternatives",
+   "source": "SRC15",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1919,6 +2085,42 @@
   {
    "fact": "F083",
    "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F084",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F085",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F086",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F087",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F088",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F089",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F090",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F091",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F092",
+   "why": "added in block C for the script (overview rule 2)"
   }
  ]
 }
