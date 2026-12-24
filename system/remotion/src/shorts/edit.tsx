@@ -3,18 +3,18 @@ import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {ease} from '../characters/anim';
 import {CharacterLook} from '../characters/look';
-import {Captions, Figure, Guide, HOME, Line, VCam, VCamera, VH, VW, inLine} from './kit';
+import {Captions, Figure, Guide, HOME, Line, VCam, VCamera, VH, VW, onWord} from './kit';
 import {Audience} from './sets';
 
 export type Timing = {fps: number; duration: number; lines: Line[]};
-/** start of a line, moment inside a line (share of the estimated line, follows the voice), end of a line */
+/** start of a line, start of a word in a line (`on('L1', 'dollar', -0.1)`), end of a line */
 export const cues = (tm: Timing) => {
   const ln = (id: string) => tm.lines.find((l) => l.id === id)!;
-  return {at: (id: string) => ln(id).start, in_: (id: string, k: number) => inLine(ln(id), k), end: (id: string) => ln(id).end};
+  return {at: (id: string) => ln(id).start, on: (id: string, word: string, d = 0) => onWord(ln(id), word, d), end: (id: string) => ln(id).end};
 };
 export type Shot = {from: number; C: React.FC<{t: number}>; cam?: (t: number) => VCam; whip?: boolean};
 export type Fig = {from: number; to: number; big: string; sub?: string; color?: string; size?: number; y?: number};
-export const ShortEdit: React.FC<{tm: Timing; shots: Shot[]; figs: Fig[]; guide?: boolean}> = ({tm, shots, figs, guide}) => {
+export const ShortEdit: React.FC<{tm: Timing; shots: Shot[]; figs: Fig[]; hits?: number[]; guide?: boolean}> = ({tm, shots, figs, hits, guide}) => {
   const t = useCurrentFrame() / tm.fps;
   let i = 0;
   while (i + 1 < shots.length && t >= shots[i + 1].from) i++;
@@ -27,7 +27,7 @@ export const ShortEdit: React.FC<{tm: Timing; shots: Shot[]; figs: Fig[]; guide?
       <CharacterLook.Provider value="sticker3">
         <svg viewBox={`0 0 ${VW} ${VH}`} width={VW} height={VH}>
           <defs><filter id="whip" x="-10%" y="0" width="120%" height="100%"><feGaussianBlur stdDeviation={`${blur} 0`} /></filter></defs>
-          <g filter={blur > 0.5 ? 'url(#whip)' : undefined}><VCamera cam={s.cam ? s.cam(t) : HOME} offset={offset}><s.C t={t} /></VCamera><Audience t={t} /></g>
+          <g filter={blur > 0.5 ? 'url(#whip)' : undefined}><VCamera cam={s.cam ? s.cam(t) : HOME} offset={offset}><s.C t={t} /></VCamera><Audience t={t} hits={hits} /></g>
           {figs.map((f, k) => t >= f.from && t < f.to && <Figure key={k} t={t} at={f.from} big={f.big} sub={f.sub} color={f.color} size={f.size} y={f.y ?? 385} />)}
           <Captions t={t} lines={tm.lines} />
           {guide && <Guide />}

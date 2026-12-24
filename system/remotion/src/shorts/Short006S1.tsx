@@ -8,7 +8,7 @@ import {resolvePose} from '../characters/library';
 import {CharacterLook} from '../characters/look';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
-import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, inLine, near, vpush, vshake, withR} from './kit';
+import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, onWord, near, vpush, vshake, withR} from './kit';
 import {Audience, Burst, Crate, F, Room, Sign, label, st} from './sets';
 import timing from './Short006S1.timing.json';
 
@@ -16,7 +16,7 @@ const LINES = timing.lines as Line[];
 const ln = (id: string) => LINES.find((l) => l.id === id)!;
 const at = (id: string) => ln(id).start;
 /** Moment inside a line, as a share of its length: follows the real voice when the timing file is replaced. */
-const in_ = (id: string, k: number) => inLine(ln(id), k);
+const on = (id: string, word: string, d = 0) => onWord(ln(id), word, d);
 const PX = 4.6; // tower: pixels per billion dollars a year
 const AN = '#d97757', OA = '#10a37f';
 
@@ -66,17 +66,18 @@ const Towers: React.FC<{t: number; hO: number; hA: number; tO?: string; tA?: str
     </Room>
   );
 };
+const AHEAD = on('L1', 'more', 0.1); // the towers cross on the word
 const SceneB: React.FC<{t: number}> = ({t}) => {
-  const t0 = in_('L1', 0.42), k = seg(t, t0 + 0.1, t0 + 1.7), hA = lerp(60, 81 * PX, k), q = at('L2'), sad = seg(t, q, q + 0.4);
-  return <Towers t={t} hO={50 * PX} hA={hA} aJump={t0 + 1.75} aTurn={-0.5} oTurn={0.7} oTilt={-9 * seg(t, t0 + 0.8, t0 + 1.7)}
+  const t0 = on('L1', 'today', -0.05), k = seg(t, t0 + 0.3, AHEAD), hA = lerp(60, 81 * PX, k), q = at('L2'), sad = seg(t, q, q + 0.4);
+  return <Towers t={t} hO={50 * PX} hA={hA} aJump={AHEAD} aTurn={-0.5} oTurn={0.7} oTilt={-9 * seg(t, AHEAD - 0.7, AHEAD)}
     oPose={mixPose('idle', {L: {a: 24, b: 150, hand: 'open'}, R: {a: 70, b: 60, hand: 'open'}, lean: -3}, sad)} oFx={[{kind: 'question', t: t - q, until: 9}]}>
-    <Burst t={t} t0={t0 + 1.7} x={XA} y={F - 81 * PX} />
+    <Burst t={t} t0={AHEAD} x={XA} y={F - 81 * PX} />
   </Towers>;
 };
 
 // ---------- C: 2020-2021, the new shop (L3) ----------
 const SceneC: React.FC<{t: number}> = ({t}) => {
-  const a = in_('L3', 0.56), p = seg(t, a, a + 0.5), wv = seg(t, a + 0.5, a + 0.9), drop = clamp((t - a) / 0.35);
+  const a = on('L3', 'anthropic', -0.35), p = seg(t, a, a + 0.5), wv = seg(t, a + 0.5, a + 0.9), drop = clamp((t - a) / 0.35);
   return (
     <Room wall="#e8c9a0" floor="#b98d5c">
       <path d={`M${CX - 250} ${F} V560 H${CX + 250} V${F}Z`} fill="#fff3dc" {...st} /><path d={`M${CX - 120} ${F - 170} V610 H${CX + 120} V${F - 170}Z`} fill="#4a3428" {...st} /><path d={`M${CX - 170} ${F} V${F - 170} H${CX + 170} V${F}Z`} fill="#c9b08a" {...st} />
@@ -90,7 +91,7 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
 
 // ---------- D: ChatGPT takes the room (L4) ----------
 const SceneD: React.FC<{t: number}> = ({t}) => {
-  const oa: Place = {x: CX, y: F - 40, s: 0.92}, pr = at('L4') + 1.15, d = seg(t, pr - 0.4, pr), up = seg(t, pr + 0.35, pr + 0.8), n = 100 * seg(t, in_('L4', 0.42), in_('L4', 0.68)), over = in_('L4', 0.8);
+  const oa: Place = {x: CX, y: F - 40, s: 0.92}, pr = on('L4', 'launches', 0.1), d = seg(t, pr - 0.4, pr), up = seg(t, pr + 0.35, pr + 0.8), n = 100 * seg(t, on('L4', 'hundred'), on('L4', 'two', 0.2)), over = on('L4', 'game', -0.05);
   const press = {...resolvePose('idle'), R: frontR(oa, CX + 122, F - 250 + 10 * d, 'fist')};
   return (
     <Room wall="#3f7f73" floor="#c79a63">
@@ -107,14 +108,14 @@ const SceneD: React.FC<{t: number}> = ({t}) => {
 
 // ---------- E: the figures (L5), then the rulers and the race (L6) ----------
 const SceneE: React.FC<{t: number}> = ({t}) => {
-  const a = in_('L5', 0.28), b = in_('L5', 0.62), hA = 81 * PX * seg(t, a, a + 1.6), hO = 50 * PX * seg(t, b, b + 1.2);
-  return <Towers t={t} hA={Math.max(8, hA)} hO={Math.max(8, hO)} tA={hA > 160 ? `$${Math.round(hA / PX)}B` : undefined} tO={hO > 160 ? `≈$${Math.round(hO / PX)}B` : undefined} oTurn={0.6 * seg(t, a, a + 0.6)} aTurn={-0.4} oTilt={-7 * seg(t, a + 0.5, a + 1.4)} aJump={a + 1.65} wall="#4d5f91">
-    <Burst t={t} t0={a + 1.55} x={XA} y={F - 81 * PX} />
+  const a = on('L5', 'october'), b = on('L5', 'month'), eA = on('L5', '81', 0.3), eO = on('L5', '50', 0.3), hA = 81 * PX * seg(t, a, eA), hO = 50 * PX * seg(t, b, eO);
+  return <Towers t={t} hA={Math.max(8, hA)} hO={Math.max(8, hO)} tA={hA > 160 ? `$${Math.round(hA / PX)}B` : undefined} tO={hO > 160 ? `≈$${Math.round(hO / PX)}B` : undefined} oTurn={0.6 * seg(t, a, a + 0.6)} aTurn={-0.4} oTilt={-7 * seg(t, eA - 0.5, eA)} aJump={eA} wall="#4d5f91">
+    <Burst t={t} t0={eA} x={XA} y={F - 81 * PX} />
   </Towers>;
 };
 const Ruler: React.FC<{x: number; h: number; step: number; fill: string}> = ({x, h, step, fill}) => <g {...st} strokeWidth={6}><rect x={x - 26} y={F - h} width={52} height={h} fill={fill} />{Array.from({length: Math.floor(h / step)}, (_, i) => <path key={i} d={`M${x - 26} ${F - (i + 0.7) * step} h${i % 2 ? 20 : 32}`} strokeWidth={5} />)}</g>;
 const SceneF: React.FC<{t: number}> = ({t}) => {
-  const a = at('L6'), r = seg(t, a + 0.3, a + 0.9), b = in_('L6', 0.48), stall = in_('L6', 0.78), k = seg(t, b, b + 0.6) * (1 - seg(t, stall, stall + 0.4));
+  const a = at('L6'), r = seg(t, on('L6', 'counts'), on('L6', 'way', 0.2)), b = on('L6', 'doubled', -0.05), stall = on('L6', 'stalled', -0.05), k = seg(t, b, b + 0.6) * (1 - seg(t, stall, stall + 0.4));
   return (
     <Room wall="#4d5f91" floor="#7f8ea3">
       <Tower x={XO} h={50 * PX} color={OA} text="≈$50B" /><Tower x={XA} h={81 * PX} color={AN} text="$81B" />
@@ -153,11 +154,11 @@ const SceneH: React.FC<{t: number}> = ({t}) => {
 type Sh = {from: number; C: React.FC<{t: number}>; cam: (t: number) => VCam; whip?: boolean};
 const SHOTS: Sh[] = [
   {from: 0, C: SceneA, cam: (t) => vpush(HOME, t, 0, 3, 0.05)},
-  {from: in_('L1', 0.42), C: SceneB, cam: (t) => vshake(HOME, t, in_('L1', 0.42) + 1.75, 10), whip: true},
+  {from: on('L1', 'today', -0.05), C: SceneB, cam: (t) => vshake(HOME, t, AHEAD, 10), whip: true},
   {from: at('L2') - 0.05, C: SceneB, cam: (t) => vpush({x: 330, y: 700, zoom: 1.65}, t, at('L2'), at('L3'), 0.06)},
   {from: at('L3') - 0.2, C: SceneC, cam: (t) => vpush(HOME, t, at('L3'), at('L4'), 0.05), whip: true},
-  {from: at('L4') - 0.2, C: SceneD, cam: (t) => vshake(vpush(HOME, t, at('L4'), at('L5'), 0.05), t, at('L4') + 1.15, 9), whip: true},
-  {from: at('L5') - 0.2, C: SceneE, cam: (t) => vshake(HOME, t, in_('L5', 0.28) + 1.6, 10), whip: true},
+  {from: at('L4') - 0.2, C: SceneD, cam: (t) => vshake(vpush(HOME, t, at('L4'), at('L5'), 0.05), t, on('L4', 'launches', 0.1), 9), whip: true},
+  {from: at('L5') - 0.2, C: SceneE, cam: (t) => vshake(HOME, t, on('L5', '81', 0.3), 10), whip: true},
   {from: at('L6') - 0.15, C: SceneF, cam: (t) => vpush(HOME, t, at('L6'), at('L7'), 0.05)},
   {from: at('L7') - 0.2, C: SceneG, cam: () => HOME, whip: true},
   {from: at('L8') - 0.15, C: SceneH, cam: (t) => vshake(HOME, t, at('L8') + 0.55, 10)},
@@ -171,22 +172,22 @@ export const Short006S1: React.FC<{guide?: boolean}> = ({guide}) => {
   if (n?.whip && t > n.from - H) { const k = ease((t - n.from + H) / H); offset = -VW * 0.9 * k; blur = 50 * k; }
   if (s.whip && t < s.from + H) { const k = 1 - Math.pow(1 - (t - s.from) / H, 3); offset = VW * 0.9 * (1 - k); blur = 50 * (1 - k); }
   const fig = (from: number, to: number, big: string, o: {sub?: string; color?: string; size?: number; y?: number} = {}) => t >= from && t < to ? <Figure t={t} at={from} big={big} {...o} /> : null;
-  const users = in_('L4', 0.42), over = in_('L4', 0.8);
+  const users = on('L4', 'hundred'), over = on('L4', 'game', -0.05);
   return (
     <AbsoluteFill style={{background: '#222'}}>
       <CharacterLook.Provider value="sticker3">
         <svg viewBox={`0 0 ${VW} ${VH}`} width={VW} height={VH}>
           <defs><filter id="whip" x="-10%" y="0" width="120%" height="100%"><feGaussianBlur stdDeviation={`${blur} 0`} /></filter></defs>
-          <g filter={blur > 0.5 ? 'url(#whip)' : undefined}><VCamera cam={s.cam(t)} offset={offset}><s.C t={t} /></VCamera><Audience t={t} /></g>
-          {t < in_('L1', 0.42) - 0.1 && <Figure t={t + 0.3} at={0} big="11 LEFT" y={385} />}
-          {fig(in_('L1', 0.42) + 1.75, L('L2') - 0.05, 'NOW AHEAD', {y: 385, size: 110})}
+          <g filter={blur > 0.5 ? 'url(#whip)' : undefined}><VCamera cam={s.cam(t)} offset={offset}><s.C t={t} /></VCamera><Audience t={t} hits={[AHEAD, on('L3', 'anthropic'), on('L4', 'game'), on('L5', '81', 0.3), on('L6', 'stalled')]} /></g>
+          {t < on('L1', 'today', -0.05) - 0.1 && <Figure t={t + 0.3} at={0} big="11 LEFT" y={385} />}
+          {fig(AHEAD, L('L2') - 0.05, 'NOW AHEAD', {y: 385, size: 110})}
           {fig(L('L2'), L('L3') - 0.2, 'OVERTAKEN?', {color: '#ff6b6b', y: 385, size: 116})}
-          {fig(L('L3'), in_('L3', 0.56) - 0.05, '2020–2021', {color: '#fff', y: 385, size: 110})}
+          {fig(L('L3'), on('L3', 'anthropic', -0.35) - 0.05, '2020–2021', {color: '#fff', y: 385, size: 110})}
           {fig(users, L('L5') - 0.2, '100 MILLION', {sub: 'users in 2 months (UBS estimate)', y: 372, size: 112})}
           {fig(L('L5'), L('L6') - 0.15, 'SALES PER YEAR', {sub: 'current pace, not a full year', color: '#fff', y: 358, size: 78})}
-          {fig(L('L6'), in_('L6', 0.36), 'NOT THE SAME RULER', {color: '#fff', y: 370, size: 70})}
-          {fig(in_('L6', 0.42), in_('L6', 0.76), 'BUSINESS SALES ×2', {sub: 'July–September, says OpenAI', y: 358, size: 74})}
-          {fig(in_('L6', 0.76), L('L7') - 0.2, 'THEN: +1%', {sub: 'Oct. to Nov. (reported by the WSJ)', color: '#ff6b6b', y: 358, size: 84})}
+          {fig(L('L6'), on('L6', 'doubled'), 'NOT THE SAME RULER', {color: '#fff', y: 370, size: 70})}
+          {fig(on('L6', 'doubled'), on('L6', 'stalled', -0.05), 'BUSINESS SALES ×2', {sub: 'July–September, says OpenAI', y: 358, size: 74})}
+          {fig(on('L6', 'stalled', -0.05), L('L7') - 0.2, 'THEN: +1%', {sub: 'Oct. to Nov. (reported by the WSJ)', color: '#ff6b6b', y: 358, size: 84})}
           {fig(L('L7') + 0.2, L('L8') - 0.15, 'ONE WORD', {sub: 'in the comments', y: 420})}
           {fig(L('L8') + 0.6, 999, 'NEXT SHORT', {color: '#fff', y: 385, size: 90})}
           <Captions t={t} lines={LINES} />

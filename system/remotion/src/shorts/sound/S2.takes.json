@@ -1,0 +1,55 @@
+{
+ "forced": {
+  "L2.01.08": "w1235"
+ },
+ "lines": {
+  "L2.01.01": {
+   "take": "t1235",
+   "wer": 0.059,
+   "s": 7.77,
+   "heard": "On December 18th, Anthropic closed above $2 trillion. That same week, OpenAI was still looking for money."
+  },
+  "L2.01.02": {
+   "take": "t1235",
+   "wer": 0.0,
+   "s": 2.83,
+   "heard": "Same business, so why such different weeks?"
+  },
+  "L2.01.03": {
+   "take": "t1235",
+   "wer": 0.0,
+   "s": 5.53,
+   "heard": "Anthropic joined the stock market in November. Anyone can buy a share and everyone can read its accounts."
+  },
+  "L2.01.04": {
+   "take": "t1235",
+   "wer": 0.0,
+   "s": 9.02,
+   "heard": "OpenAI is still private. It wants up to $20 billion at a price of $1 .25 trillion in mid -December. The round still wasn't full."
+  },
+  "L2.01.05": {
+   "take": "t1235",
+   "wer": 0.05,
+   "s": 8.04,
+   "heard": "But then comes the twist. Anthropic stock drops 11 % in two days, then jumps almost 11 % in one."
+  },
+  "L2.01.06": {
+   "take": "t1235",
+   "wer": 0.0,
+   "s": 4.19,
+   "heard": "and some of its own IPO banks say it could burn 60 billion next year."
+  },
+  "L2.01.07": {
+   "take": "t1235",
+   "wer": 0.0,
+   "s": 3.82,
+   "heard": "Which one would you trust with your last dime? Tell me in the comments."
+  },
+  "L2.01.08": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 4.16,
+   "heard": "Next short, how open AI loses money explained with one dollar."
+  }
+ }
+}

@@ -43,7 +43,7 @@ export const Co: React.FC<{id: BrandId} & Omit<CharacterProps, 'def'>> = ({id, .
 
 // ---------- text ----------
 const outline = (w: number): React.CSSProperties => ({paintOrder: 'stroke', stroke: INK, strokeWidth: w, strokeLinejoin: 'round'});
-const popK = (u: number) => (u < 0 ? 0 : u < 0.15 ? (u / 0.15) * 1.12 : u < 0.27 ? 1.12 - ((u - 0.15) / 0.12) * 0.12 : 1);
+export const popK = (u: number) => (u < 0 ? 0 : u < 0.15 ? (u / 0.15) * 1.12 : u < 0.27 ? 1.12 - ((u - 0.15) / 0.12) * 0.12 : 1);
 /** Key figure at the top of the safe area; `sub` = the attribution or the unit. */
 export const Figure: React.FC<{t: number; at: number; big: string; sub?: string; color?: string; size?: number; y?: number}> = ({t, at, big, sub, color = '#ffd23f', size = 128, y = 400}) => {
   const k = popK(t - at);
@@ -56,7 +56,17 @@ export const Figure: React.FC<{t: number; at: number; big: string; sub?: string;
   );
 };
 /** g: measured start of each caption group (written by shorts_voice.py); absent while the timing is estimated. */
-export type Line = {id: string; start: number; end: number; text: string; g?: number[]};
+export type Line = {id: string; start: number; end: number; text: string; g?: number[]; w?: (string | number)[][]};
+/** w: measured start of every word. Start of a word (`word` or `word#n`, n-th time it is said), plus d seconds. */
+export const onWord = (l: Line, key: string, d = 0) => {
+  const [word, n] = key.split('#'), hits = (l.w ?? []).filter((x) => x[0] === word), h = hits[Number(n ?? 1) - 1];
+  if (!h) throw new Error(`${l.id}: word ${key} not in "${l.text}"`);
+  return (h[1] as number) + d;
+};
+/** Arrival with overshoot (0 → 1.12 → 1 in 0.27 s) on time a. */
+export const pop = (t: number, a: number) => popK(t - a);
+/** Head accent of a speaker: a small dip on the start of each caption group, 0…1. */
+export const beats = (t: number, lines: Line[]) => { let b = 0; for (const l of lines) for (const g of l.g ?? []) { const u = t - g; if (u > 0 && u < 0.45) b = Math.max(b, Math.sin((Math.PI * u) / 0.45)); } return b; };
 const groups = (l: Line) => {
   const g = l.text.split('|').map((x) => x.trim()), n = g.map((x) => x.length + 4), sum = n.reduce((a, b) => a + b, 0);
   let a = 0;

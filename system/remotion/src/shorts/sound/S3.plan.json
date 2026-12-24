@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scene": "006-openai Short S3",
- "duration": 63.24,
+ "duration": 69.22,
  "voice": "S3/voice.wav",
  "mix": {
   "attack_s": 0.15,
@@ -74,7 +74,7 @@
    "layer": "music",
    "sound": "MUSIC",
    "at": 0,
-   "end": 22.028,
+   "end": 23.088,
    "rel": -17,
    "loop": true,
    "src_at": 20,
@@ -94,21 +94,21 @@
    "id": "DING.13",
    "layer": "sfx",
    "sound": "DING",
-   "at": 2.833,
+   "at": 3.91,
    "rel": -18
   },
   {
    "id": "WHOOSH.4",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 4.765,
+   "at": 4.795,
    "rel": -11
   },
   {
    "id": "KACHING.14",
    "layer": "sfx",
    "sound": "KACHING",
-   "at": 6.302,
+   "at": 6.605,
    "rel": -15,
    "src_len": 1.6,
    "fade_out": 0.5
@@ -117,35 +117,35 @@
    "id": "POP.15",
    "layer": "sfx",
    "sound": "POP",
-   "at": 7.31,
+   "at": 7.605,
    "rel": -17
   },
   {
    "id": "POP.16",
    "layer": "sfx",
    "sound": "POP",
-   "at": 7.931,
+   "at": 8.385,
    "rel": -17
   },
   {
    "id": "WHOOSH.5",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 8.756,
+   "at": 8.959,
    "rel": -11
   },
   {
    "id": "POP.17",
    "layer": "sfx",
    "sound": "POP",
-   "at": 11.307,
+   "at": 10.289,
    "rel": -16
   },
   {
    "id": "COIN.18",
    "layer": "sfx",
    "sound": "COIN",
-   "at": 13.785,
+   "at": 14.269,
    "rel": -15,
    "src_at": 0.5,
    "src_len": 1.4,
@@ -155,99 +155,99 @@
    "id": "POP.19",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.326,
+   "at": 15.586,
    "rel": -22
   },
   {
    "id": "POP.20",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.416,
+   "at": 15.676,
    "rel": -22
   },
   {
    "id": "POP.21",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.506,
+   "at": 15.766,
    "rel": -22
   },
   {
    "id": "POP.22",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.596,
+   "at": 15.856,
    "rel": -22
   },
   {
    "id": "POP.23",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.686,
+   "at": 15.946,
    "rel": -22
   },
   {
    "id": "POP.24",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.776,
+   "at": 16.036,
    "rel": -22
   },
   {
    "id": "POP.25",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.866,
+   "at": 16.126,
    "rel": -22
   },
   {
    "id": "POP.26",
    "layer": "sfx",
    "sound": "POP",
-   "at": 15.956,
+   "at": 16.216,
    "rel": -22
   },
   {
    "id": "POP.27",
    "layer": "sfx",
    "sound": "POP",
-   "at": 16.046,
+   "at": 16.306,
    "rel": -22
   },
   {
    "id": "POP.28",
    "layer": "sfx",
    "sound": "POP",
-   "at": 16.136,
+   "at": 16.396,
    "rel": -22
   },
   {
    "id": "WHOOSH.6",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 18.261,
+   "at": 19.051,
    "rel": -11
   },
   {
    "id": "DING.29",
    "layer": "sfx",
    "sound": "DING",
-   "at": 18.691,
+   "at": 20.101,
    "rel": -19
   },
   {
    "id": "WHOOSH.7",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 21.898,
+   "at": 22.958,
    "rel": -11
   },
   {
    "id": "TENSE.1",
    "layer": "music",
    "sound": "TENSE",
-   "at": 22.028,
-   "end": 35.036,
+   "at": 23.088,
+   "end": 38.696,
    "rel": -16,
    "loop": true,
    "src_at": 10,
@@ -255,53 +255,67 @@
    "fade_out": 0.05
   },
   {
-   "id": "BILLS.30",
+   "id": "BOING.30",
+   "layer": "sfx",
+   "sound": "BOING",
+   "at": 25.81,
+   "rel": -14
+  },
+  {
+   "id": "BILLS.33",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 24.678,
+   "at": 26.798,
    "rel": -20,
    "src_len": 0.6,
    "fade_out": 0.15
   },
   {
-   "id": "BILLS.31",
+   "id": "BILLS.34",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 25.678,
+   "at": 27.798,
    "rel": -20,
    "src_len": 0.6,
    "fade_out": 0.15
-  },
-  {
-   "id": "BILLS.32",
-   "layer": "sfx",
-   "sound": "BILLS",
-   "at": 26.678,
-   "rel": -20,
-   "src_len": 0.6,
-   "fade_out": 0.15
-  },
-  {
-   "id": "HIT.33",
-   "layer": "sfx",
-   "sound": "HIT",
-   "at": 28.657,
-   "rel": -9,
-   "src_len": 1.4,
-   "fade_out": 0.4
-  },
-  {
-   "id": "STAMP.34",
-   "layer": "sfx",
-   "sound": "STAMP",
-   "at": 29.765,
-   "rel": -13
   },
   {
    "id": "BILLS.35",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 29.965,
+   "at": 28.798,
+   "rel": -20,
+   "src_len": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "id": "DING.31",
+   "layer": "sfx",
+   "sound": "DING",
+   "at": 30.388,
+   "rel": -20
+  },
+  {
+   "id": "HIT.36",
+   "layer": "sfx",
+   "sound": "HIT",
+   "at": 30.948,
+   "rel": -9,
+   "src_len": 1.4,
+   "fade_out": 0.4
+  },
+  {
+   "id": "STAMP.37",
+   "layer": "sfx",
+   "sound": "STAMP",
+   "at": 32.608,
+   "rel": -13
+  },
+  {
+   "id": "BILLS.38",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 32.808,
    "rel": -20,
    "src_len": 0.7,
    "fade_out": 0.2
@@ -310,23 +324,32 @@
    "id": "WHOOSH.8",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 30.567,
+   "at": 33.588,
    "rel": -11
   },
   {
-   "id": "TILL.36",
+   "id": "TILL.32",
    "layer": "sfx",
    "sound": "TILL",
-   "at": 33.194,
+   "at": 33.968,
+   "rel": -19,
+   "src_len": 0.8,
+   "fade_out": 0.3
+  },
+  {
+   "id": "TILL.39",
+   "layer": "sfx",
+   "sound": "TILL",
+   "at": 36.918,
    "rel": -16,
    "src_len": 1.0,
    "fade_out": 0.3
   },
   {
-   "id": "HIT.37",
+   "id": "HIT.40",
    "layer": "sfx",
    "sound": "HIT",
-   "at": 35.036,
+   "at": 39.116,
    "rel": -7,
    "src_len": 1.6,
    "fade_out": 0.5
@@ -335,15 +358,15 @@
    "id": "WHOOSH.9",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 40.679,
+   "at": 44.684,
    "rel": -11
   },
   {
    "id": "TENSE.2",
    "layer": "music",
    "sound": "TENSE",
-   "at": 40.809,
-   "end": 48.386,
+   "at": 44.814,
+   "end": 53.35,
    "rel": -17,
    "loop": true,
    "src_at": 40,
@@ -351,36 +374,36 @@
    "fade_out": 0.3
   },
   {
-   "id": "FIRE.38",
+   "id": "FIRE.41",
    "layer": "amb",
    "sound": "FIRE",
-   "at": 40.859,
-   "end": 48.386,
+   "at": 44.864,
+   "end": 53.35,
    "rel": -17,
    "loop": true,
    "fade_in": 0.15,
    "fade_out": 0.2
   },
   {
-   "id": "STAMP.39",
+   "id": "STAMP.42",
    "layer": "sfx",
    "sound": "STAMP",
-   "at": 46.27,
+   "at": 51.254,
    "rel": -14
   },
   {
    "id": "WHOOSH.10",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 48.256,
+   "at": 53.22,
    "rel": -11
   },
   {
    "id": "MUSIC.3",
    "layer": "music",
    "sound": "MUSIC",
-   "at": 48.386,
-   "end": 63.24,
+   "at": 53.35,
+   "end": 69.22,
    "rel": -17,
    "loop": true,
    "src_at": 60,
@@ -388,45 +411,47 @@
    "fade_out": 0.7
   },
   {
-   "id": "POP.40",
+   "id": "POP.43",
    "layer": "sfx",
    "sound": "POP",
-   "at": 50.593,
+   "at": 55.28,
    "rel": -16
   },
   {
-   "id": "BOING.41",
+   "id": "TILL.44",
    "layer": "sfx",
-   "sound": "BOING",
-   "at": 53.923,
-   "rel": -15
+   "sound": "TILL",
+   "at": 60.08,
+   "rel": -15,
+   "src_len": 1.0,
+   "fade_out": 0.3
   },
   {
-   "id": "DING.42",
+   "id": "DING.45",
    "layer": "sfx",
    "sound": "DING",
-   "at": 57.271,
+   "at": 62.781,
    "rel": -18
   },
   {
-   "id": "BOING.43",
+   "id": "BOING.46",
    "layer": "sfx",
    "sound": "BOING",
-   "at": 58.218,
+   "at": 63.951,
    "rel": -16
   },
   {
    "id": "WHOOSH.11",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 58.871,
+   "at": 64.854,
    "rel": -11
   },
   {
-   "id": "HIT.44",
+   "id": "HIT.47",
    "layer": "sfx",
    "sound": "HIT",
-   "at": 60.741,
+   "at": 67.324,
    "rel": -11,
    "src_len": 1.0,
    "fade_out": 0.4

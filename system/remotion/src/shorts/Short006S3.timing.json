@@ -1,8 +1,8 @@
 {
  "short": "S3",
  "fps": 30,
- "duration": 63.24,
- "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
+ "duration": 69.22,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word",
  "lines": [
   {
    "id": "L1",
@@ -12,136 +12,784 @@
    "g": [
     0.15,
     1.13,
-    2.81,
-    3.53
+    2.78,
+    3.61
+   ],
+   "w": [
+    [
+     "how",
+     0.15
+    ],
+    [
+     "does",
+     0.47
+    ],
+    [
+     "openai",
+     0.63
+    ],
+    [
+     "lose",
+     1.13
+    ],
+    [
+     "so",
+     1.41
+    ],
+    [
+     "much",
+     1.73
+    ],
+    [
+     "money",
+     1.97
+    ],
+    [
+     "let",
+     2.78
+    ],
+    [
+     "me",
+     2.8
+    ],
+    [
+     "show",
+     3.01
+    ],
+    [
+     "you",
+     3.23
+    ],
+    [
+     "with",
+     3.61
+    ],
+    [
+     "one",
+     3.91
+    ],
+    [
+     "dollar",
+     4.29
+    ]
    ]
   },
   {
    "id": "L2",
-   "start": 5.095,
-   "end": 8.766,
+   "start": 5.125,
+   "end": 8.989,
    "text": "2025. One dollar comes in, | from subscriptions | and businesses.",
    "g": [
-    5.095,
-    7.135,
-    7.835
+    5.125,
+    7.405,
+    8.085
+   ],
+   "w": [
+    [
+     "2025",
+     5.125
+    ],
+    [
+     "one",
+     6.605
+    ],
+    [
+     "dollar",
+     6.665
+    ],
+    [
+     "comes",
+     6.885
+    ],
+    [
+     "in",
+     7.165
+    ],
+    [
+     "from",
+     7.405
+    ],
+    [
+     "subscriptions",
+     7.605
+    ],
+    [
+     "and",
+     8.085
+    ],
+    [
+     "businesses",
+     8.385
+    ]
    ]
   },
   {
    "id": "L3",
-   "start": 9.086,
-   "end": 15.006,
+   "start": 9.289,
+   "end": 15.236,
    "text": "First cost: answering you. | Every question runs | on giant computers. | That takes fifty-seven cents.",
    "g": [
-    9.086,
-    11.206,
-    12.066,
-    13.686
+    9.289,
+    11.309,
+    12.209,
+    13.839
+   ],
+   "w": [
+    [
+     "first",
+     9.289
+    ],
+    [
+     "cost",
+     9.629
+    ],
+    [
+     "answering",
+     10.289
+    ],
+    [
+     "you",
+     10.589
+    ],
+    [
+     "every",
+     11.309
+    ],
+    [
+     "question",
+     11.549
+    ],
+    [
+     "runs",
+     11.849
+    ],
+    [
+     "on",
+     12.209
+    ],
+    [
+     "giant",
+     12.489
+    ],
+    [
+     "computers",
+     12.769
+    ],
+    [
+     "that",
+     13.839
+    ],
+    [
+     "takes",
+     13.859
+    ],
+    [
+     "fifty",
+     14.269
+    ],
+    [
+     "seven",
+     14.499
+    ],
+    [
+     "cents",
+     14.729
+    ]
    ]
   },
   {
    "id": "L4",
-   "start": 15.326,
-   "end": 18.271,
+   "start": 15.586,
+   "end": 18.681,
    "text": "And today, | nine users in ten | pay nothing.",
    "g": [
-    15.326,
-    16.286,
-    17.466
+    15.586,
+    16.546,
+    17.936
+   ],
+   "w": [
+    [
+     "and",
+     15.586
+    ],
+    [
+     "today",
+     15.766
+    ],
+    [
+     "nine",
+     16.546
+    ],
+    [
+     "users",
+     16.706
+    ],
+    [
+     "in",
+     17.106
+    ],
+    [
+     "ten",
+     17.426
+    ],
+    [
+     "pay",
+     17.936
+    ],
+    [
+     "nothing",
+     18.216
+    ]
    ]
   },
   {
    "id": "L5",
-   "start": 18.591,
-   "end": 21.908,
+   "start": 19.381,
+   "end": 22.888,
    "text": "Still, forty-three cents left. | So far, so good.",
    "g": [
-    18.591,
-    20.591
+    19.381,
+    21.461
+   ],
+   "w": [
+    [
+     "still",
+     19.381
+    ],
+    [
+     "forty",
+     20.101
+    ],
+    [
+     "three",
+     20.291
+    ],
+    [
+     "cents",
+     20.481
+    ],
+    [
+     "left",
+     20.721
+    ],
+    [
+     "so",
+     21.461
+    ],
+    [
+     "far",
+     21.711
+    ],
+    [
+     "so",
+     22.251
+    ],
+    [
+     "good",
+     22.531
+    ]
    ]
   },
   {
    "id": "L6",
-   "start": 22.228,
-   "end": 30.577,
+   "start": 23.288,
+   "end": 33.418,
    "text": "Then comes the big one: | research. | Building the next models | costs a dollar forty-seven. | The dollar is gone. | Now it's spending | investors' money.",
    "g": [
-    22.228,
-    24.348,
-    25.088,
-    26.028,
-    27.928,
-    29.268,
-    29.768
+    23.288,
+    25.81,
+    26.798,
+    27.838,
+    30.388,
+    32.028,
+    32.608
+   ],
+   "w": [
+    [
+     "then",
+     23.288
+    ],
+    [
+     "comes",
+     23.588
+    ],
+    [
+     "the",
+     23.888
+    ],
+    [
+     "big",
+     24.168
+    ],
+    [
+     "one",
+     24.348
+    ],
+    [
+     "research",
+     25.81
+    ],
+    [
+     "building",
+     26.798
+    ],
+    [
+     "the",
+     27.058
+    ],
+    [
+     "next",
+     27.258
+    ],
+    [
+     "models",
+     27.478
+    ],
+    [
+     "costs",
+     27.838
+    ],
+    [
+     "a",
+     28.318
+    ],
+    [
+     "dollar",
+     28.411
+    ],
+    [
+     "forty",
+     28.944
+    ],
+    [
+     "seven",
+     29.798
+    ],
+    [
+     "the",
+     30.388
+    ],
+    [
+     "dollar",
+     30.408
+    ],
+    [
+     "is",
+     30.708
+    ],
+    [
+     "gone",
+     30.948
+    ],
+    [
+     "now",
+     32.028
+    ],
+    [
+     "it's",
+     32.208
+    ],
+    [
+     "spending",
+     32.408
+    ],
+    [
+     "investors'",
+     32.608
+    ],
+    [
+     "money",
+     33.208
+    ]
    ]
   },
   {
    "id": "L7",
-   "start": 30.897,
-   "end": 34.716,
+   "start": 33.918,
+   "end": 37.826,
    "text": "Add sales, marketing | and administration: | fifty-six cents.",
    "g": [
-    30.897,
-    32.477,
-    33.417
+    33.918,
+    35.138,
+    36.918
+   ],
+   "w": [
+    [
+     "add",
+     33.918
+    ],
+    [
+     "sales",
+     34.158
+    ],
+    [
+     "marketing",
+     34.828
+    ],
+    [
+     "and",
+     35.138
+    ],
+    [
+     "administration",
+     35.388
+    ],
+    [
+     "fifty",
+     36.918
+    ],
+    [
+     "six",
+     37.074
+    ],
+    [
+     "cents",
+     37.178
+    ]
    ]
   },
   {
    "id": "L8",
-   "start": 35.036,
-   "end": 40.689,
+   "start": 38.226,
+   "end": 44.563,
    "text": "Total: two dollars sixty spent, | for every dollar earned. | That's according to | leaked accounts.",
    "g": [
-    35.036,
-    36.876,
-    39.016,
-    39.896
+    38.226,
+    40.576,
+    42.876,
+    43.736
+   ],
+   "w": [
+    [
+     "total",
+     38.226
+    ],
+    [
+     "two",
+     39.116
+    ],
+    [
+     "dollars",
+     39.286
+    ],
+    [
+     "sixty",
+     39.829
+    ],
+    [
+     "spent",
+     40.216
+    ],
+    [
+     "for",
+     40.576
+    ],
+    [
+     "every",
+     41.296
+    ],
+    [
+     "dollar",
+     41.576
+    ],
+    [
+     "earned",
+     41.876
+    ],
+    [
+     "that's",
+     42.876
+    ],
+    [
+     "according",
+     43.236
+    ],
+    [
+     "to",
+     43.456
+    ],
+    [
+     "leaked",
+     43.736
+    ],
+    [
+     "accounts",
+     43.936
+    ]
    ]
   },
   {
    "id": "L9",
-   "start": 41.009,
-   "end": 48.266,
+   "start": 45.014,
+   "end": 52.95,
    "text": "And 2026? | OpenAI reportedly expects | to burn 45 billion dollars. | About 123 million a day.",
    "g": [
-    41.009,
-    42.869,
-    44.149,
-    46.289
+    45.014,
+    47.274,
+    48.474,
+    50.904
+   ],
+   "w": [
+    [
+     "and",
+     45.014
+    ],
+    [
+     "2026",
+     45.234
+    ],
+    [
+     "openai",
+     47.274
+    ],
+    [
+     "reportedly",
+     47.614
+    ],
+    [
+     "expects",
+     48.114
+    ],
+    [
+     "to",
+     48.474
+    ],
+    [
+     "burn",
+     48.794
+    ],
+    [
+     "45",
+     49.014
+    ],
+    [
+     "billion",
+     49.674
+    ],
+    [
+     "dollars",
+     50.184
+    ],
+    [
+     "about",
+     50.904
+    ],
+    [
+     "123",
+     51.254
+    ],
+    [
+     "million",
+     51.954
+    ],
+    [
+     "a",
+     52.434
+    ],
+    [
+     "day",
+     52.694
+    ]
    ]
   },
   {
    "id": "L10",
-   "start": 48.586,
-   "end": 55.538,
+   "start": 53.55,
+   "end": 60.991,
    "text": "So why keep going? | It's a bet: | grow faster than the bill. | One forecast sees | sales tripling next year.",
    "g": [
-    48.586,
-    50.026,
-    51.426,
-    53.166,
-    54.106
+    53.55,
+    55.04,
+    56.69,
+    58.7,
+    59.6
+   ],
+   "w": [
+    [
+     "so",
+     53.55
+    ],
+    [
+     "why",
+     53.71
+    ],
+    [
+     "keep",
+     53.91
+    ],
+    [
+     "going",
+     54.07
+    ],
+    [
+     "it's",
+     55.04
+    ],
+    [
+     "a",
+     55.18
+    ],
+    [
+     "bet",
+     55.28
+    ],
+    [
+     "grow",
+     56.69
+    ],
+    [
+     "faster",
+     56.42
+    ],
+    [
+     "than",
+     56.99
+    ],
+    [
+     "the",
+     57.33
+    ],
+    [
+     "bill",
+     57.45
+    ],
+    [
+     "one",
+     58.7
+    ],
+    [
+     "forecast",
+     58.8
+    ],
+    [
+     "sees",
+     59.2
+    ],
+    [
+     "sales",
+     59.6
+    ],
+    [
+     "tripling",
+     59.98
+    ],
+    [
+     "next",
+     60.4
+    ],
+    [
+     "year",
+     60.64
+    ]
    ]
   },
   {
    "id": "L11",
-   "start": 55.858,
-   "end": 58.881,
+   "start": 61.441,
+   "end": 64.734,
    "text": "Would you take that bet? | Like for yes, | comment for no.",
    "g": [
-    55.858,
-    57.098,
-    58.178
+    61.441,
+    62.781,
+    63.951
+   ],
+   "w": [
+    [
+     "would",
+     61.441
+    ],
+    [
+     "you",
+     61.581
+    ],
+    [
+     "take",
+     61.721
+    ],
+    [
+     "that",
+     61.861
+    ],
+    [
+     "bet",
+     62.041
+    ],
+    [
+     "like",
+     62.781
+    ],
+    [
+     "for",
+     62.951
+    ],
+    [
+     "yes",
+     63.191
+    ],
+    [
+     "comment",
+     63.951
+    ],
+    [
+     "for",
+     64.131
+    ],
+    [
+     "no",
+     64.411
+    ]
    ]
   },
   {
    "id": "L12",
-   "start": 59.201,
-   "end": 62.341,
+   "start": 65.184,
+   "end": 68.323,
    "text": "Next Short: the ad that made | Sam Altman hit back.",
    "g": [
-    59.201,
-    60.961
+    65.184,
+    66.944
+   ],
+   "w": [
+    [
+     "next",
+     65.184
+    ],
+    [
+     "short",
+     65.504
+    ],
+    [
+     "the",
+     66.374
+    ],
+    [
+     "ad",
+     66.394
+    ],
+    [
+     "that",
+     66.564
+    ],
+    [
+     "made",
+     66.764
+    ],
+    [
+     "sam",
+     66.944
+    ],
+    [
+     "altman",
+     67.324
+    ],
+    [
+     "hit",
+     67.724
+    ],
+    [
+     "back",
+     68.084
+    ]
    ]
   }
  ]
