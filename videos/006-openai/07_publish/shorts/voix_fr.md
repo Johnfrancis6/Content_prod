@@ -28,18 +28,9 @@
 [knowing] Next Short: how OpenAI really makes money.
 ```
 
-## S3 · The three cash registers
+## S3 · Where does the dollar go? (explainer)
 
-```
-[hooking] Nine in ten ChatGPT users pay nothing. Yet OpenAI brings in about fifty billion dollars a year.
-[curious] So who pays? Three cash registers.
-[warm, explaining] One: subscriptions. More than a hundred million of them, from eight dollars a month in the US.
-[warm, explaining] Two: businesses. They pay for their teams, or plug OpenAI's models into their own apps. That's about half the revenue.
-[knowing] Three, the newest: ads. Now even free users bring in money.
-[building up, then revealing] The problem is the hole in the floor. In twenty twenty-five, according to leaked accounts, for every dollar earned, it spent two dollars sixty. The biggest bill: research.
-[smiling] Like this if you've never paid for ChatGPT.
-[knowing] Next Short: the ad that made Sam Altman hit back.
-```
+Plus besoin d'enregistrer : la voix du narrateur est clonée (décision de Franco, 2026-12-24). Texte dit : voir `scripts_fr.md`.
 
 ## S4 · The ad war
 

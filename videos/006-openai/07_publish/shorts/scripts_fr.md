@@ -28,21 +28,26 @@ Statut : **plan et scripts v2 validés par Franco le 23/12/2026** (« Je valide,
 | But then comes the twist: Anthropic's stock drops eleven percent in two days, then jumps almost eleven percent in one. | Mais voici le retournement : l'action d'Anthropic perd 11 % en deux jours, puis reprend presque 11 % en un seul. | −11 % IN 2 DAYS · +11 % THE NEXT (closes, 21–23 Dec) | SF03 |
 | And some of its own IPO banks say it could burn sixty billion next year. | Et certaines banques de son entrée en Bourse disent qu'elle pourrait brûler 60 milliards l'an prochain. | $60 BILLION BURN IN 2027? (Citi, TD Cowen, BofA) | F074 |
 | Which one would you trust with your last dime? Tell me in the comments. | À laquelle confierais-tu ta dernière pièce ? Dis-le en commentaire. | WHOSE DIME? | — |
-| Next Short: how OpenAI really makes money. | Prochain Short : comment OpenAI gagne vraiment son argent. | HOW? next Short | — |
+| Next Short: how OpenAI loses money, explained with one dollar. | Prochain Short : comment OpenAI perd de l'argent, expliqué avec un seul dollar. | NEXT SHORT | — |
 
-## S3 · The three cash registers « Les trois caisses »
-116 mots, environ 46 s · Action : **Aimer** · Fin : **Short 4**
+## S3 · Where does the dollar go? « Où passe le dollar ? » (explainer)
+Demande de Franco du 2026-12-24 : « un personage qui explique la facon dont open ai perd de l'argent d'une maniere simple et assz detaille ». Présentateur : le Blasé (premier personnage de la chaîne). Remplace « Les trois caisses », gardé en bas de ce fichier.
+152 mots · Action : **Aimer ou commenter** · Fin : **Short 4**
 
 | Anglais (dit) | Français (pour lire) | Texte à l'écran | Faits |
 |---|---|---|---|
-| Nine in ten ChatGPT users pay nothing. Yet OpenAI brings in about fifty billion dollars a year. | Neuf utilisateurs de ChatGPT sur dix ne paient rien. Pourtant, OpenAI encaisse environ 50 milliards de dollars par an. | 90 % PAY $0 · ≈ $50B a year (pace) | F037, F036 |
-| So who pays? Three cash registers. | Alors, qui paie ? Trois caisses. | 3 CASH REGISTERS | — |
-| One: subscriptions. More than a hundred million of them, from eight dollars a month in the US. | Un : les abonnements. Plus de cent millions, à partir de 8 dollars par mois aux États-Unis. | 1 · 100M+ PAYING SUBSCRIBERS | SF06, F048 |
-| Two: businesses. They pay for their teams, or plug OpenAI's models into their own apps. That's about half the revenue. | Deux : les entreprises. Elles paient pour leurs équipes, ou branchent les modèles d'OpenAI dans leurs applis. C'est environ la moitié des revenus. | 2 · BUSINESSES · ≈ 50 % | SF05, F043 |
-| Three, the newest: ads. Now even free users bring in money. | Trois, la plus récente : la publicité. Maintenant, même les utilisateurs gratuits rapportent. | 3 · ADS | F075, SF08 |
-| The problem is the hole in the floor. In 2025, according to leaked accounts, for every dollar earned, it spent two dollars sixty. The biggest bill: research. | Le problème, c'est le trou dans le plancher. En 2025, selon des comptes qui ont fuité, pour chaque dollar gagné, elle en a dépensé 2,60. La plus grosse facture : la recherche. | IN $1 · OUT $2.60 (leaked, 2025) | F027, F025 |
-| Like this if you've never paid for ChatGPT. | Mets un j'aime si tu n'as jamais payé ChatGPT. | LIKE = I NEVER PAID | — |
-| Next Short: the ad that made Sam Altman hit back. | Prochain Short : la pub qui a fait réagir Sam Altman. | AD WAR · next Short | SF10 |
+| How does OpenAI lose so much money? Let me show you, with one dollar. | Comment OpenAI perd-elle autant d'argent ? Je te montre, avec un seul dollar. | WHERE DOES IT GO? | — |
+| 2025. One dollar comes in, from subscriptions and businesses. | 2025. Un dollar entre, grâce aux abonnements et aux entreprises. | OPENAI IN 2025 · EARNED $1 | F024, SF05 |
+| First cost: answering you. Every question runs on giant computers. That takes fifty-seven cents. | Premier coût : te répondre. Chaque question tourne sur des ordinateurs géants. Ça prend 57 centimes. | 1 · ANSWERING YOU · 57 CENTS | F066, F040 |
+| And today, nine users in ten pay nothing. | Et aujourd'hui, neuf utilisateurs sur dix ne paient rien. | 9 IN 10 PAY $0 (per its CFO) | F037 |
+| Still, forty-three cents left. So far, so good. | Il reste quand même 43 centimes. Jusque-là, tout va bien. | 43¢ LEFT | F066 |
+| Then comes the big one: research. Building the next models costs a dollar forty-seven. The dollar is gone. Now it's spending investors' money. | Puis vient le gros morceau : la recherche. Construire les prochains modèles coûte 1,47 dollar. Le dollar a disparu. Maintenant, elle dépense l'argent des investisseurs. | 2 · RESEARCH · $1.47 · THE $1 IS GONE | F066, F025 |
+| Add sales, marketing and administration: fifty-six cents. | Ajoute les ventes, le marketing et l'administration : 56 centimes. | 3 · EVERYTHING ELSE · 56¢ | F066, F041 |
+| Total: two dollars sixty spent, for every dollar earned. That's according to leaked accounts. | Total : 2,60 dollars dépensés pour chaque dollar gagné. C'est ce que disent des comptes qui ont fuité. | EARN $1, SPEND $2.60 (2025, leaked accounts) | F027 |
+| And 2026? OpenAI reportedly expects to burn 45 billion dollars. About 123 million a day. | Et 2026 ? OpenAI s'attendrait à brûler 45 milliards de dollars. Environ 123 millions par jour. | $45 BILLION (reported) · $123 MILLION a day | F034, F057 |
+| So why keep going? It's a bet: grow faster than the bill. One forecast sees sales tripling next year. | Alors pourquoi continuer ? C'est un pari : grandir plus vite que la facture. Une prévision voit les ventes tripler l'an prochain. | IT'S A BET · SALES ×3? (≈ $35B → $105B, The Information) | F035 |
+| Would you take that bet? Like for yes, comment for no. | Et toi, tu prendrais ce pari ? J'aime pour oui, commentaire pour non. | YOUR BET? | — |
+| Next Short: the ad that made Sam Altman hit back. | Prochain Short : la pub qui a fait réagir Sam Altman. | NEXT SHORT | SF10 |
 
 ## S4 · The ad war « La guerre des pubs »
 127 mots, environ 50 s · Action : **Partager** · Fin : **Short 5**
@@ -87,3 +92,19 @@ Statut : **plan et scripts v2 validés par Franco le 23/12/2026** (« Je valide,
 | In 2026, the expected burn is about 123 million. A day. Those donations would last about one day. | En 2026, elle devrait brûler environ 123 millions. Par jour. Ces dons tiendraient à peu près un jour. | $123 MILLION a day · ≈ 1 DAY | F057, F003 |
 | Broken promise, or the only way? | Promesse trahie, ou seul chemin possible ? | BROKEN PROMISE / THE ONLY WAY | — |
 | Subscribe, then decide: the full story is on the channel. | Abonne-toi, puis décide : l'histoire complète est sur la chaîne. | SUBSCRIBE · full story | — |
+
+---
+
+## Mis de côté · ancien S3 · The three cash registers « Les trois caisses »
+116 mots, environ 46 s · Action : **Aimer** · Fin : **Short 4**
+
+| Anglais (dit) | Français (pour lire) | Texte à l'écran | Faits |
+|---|---|---|---|
+| Nine in ten ChatGPT users pay nothing. Yet OpenAI brings in about fifty billion dollars a year. | Neuf utilisateurs de ChatGPT sur dix ne paient rien. Pourtant, OpenAI encaisse environ 50 milliards de dollars par an. | 90 % PAY $0 · ≈ $50B a year (pace) | F037, F036 |
+| So who pays? Three cash registers. | Alors, qui paie ? Trois caisses. | 3 CASH REGISTERS | — |
+| One: subscriptions. More than a hundred million of them, from eight dollars a month in the US. | Un : les abonnements. Plus de cent millions, à partir de 8 dollars par mois aux États-Unis. | 1 · 100M+ PAYING SUBSCRIBERS | SF06, F048 |
+| Two: businesses. They pay for their teams, or plug OpenAI's models into their own apps. That's about half the revenue. | Deux : les entreprises. Elles paient pour leurs équipes, ou branchent les modèles d'OpenAI dans leurs applis. C'est environ la moitié des revenus. | 2 · BUSINESSES · ≈ 50 % | SF05, F043 |
+| Three, the newest: ads. Now even free users bring in money. | Trois, la plus récente : la publicité. Maintenant, même les utilisateurs gratuits rapportent. | 3 · ADS | F075, SF08 |
+| The problem is the hole in the floor. In 2025, according to leaked accounts, for every dollar earned, it spent two dollars sixty. The biggest bill: research. | Le problème, c'est le trou dans le plancher. En 2025, selon des comptes qui ont fuité, pour chaque dollar gagné, elle en a dépensé 2,60. La plus grosse facture : la recherche. | IN $1 · OUT $2.60 (leaked, 2025) | F027, F025 |
+| Like this if you've never paid for ChatGPT. | Mets un j'aime si tu n'as jamais payé ChatGPT. | LIKE = I NEVER PAID | — |
+| Next Short: the ad that made Sam Altman hit back. | Prochain Short : la pub qui a fait réagir Sam Altman. | AD WAR · next Short | SF10 |

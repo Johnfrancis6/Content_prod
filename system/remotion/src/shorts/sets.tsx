@@ -35,3 +35,27 @@ export const Sign: React.FC<{x: number; y: number; w: number; text: string; fill
   <g transform={`translate(${x} ${y}) rotate(${r})`}><path d={`M${-w / 2} -46 L${w / 2} -50 L${w / 2 - 4} 48 L${-w / 2 + 3} 44Z`} fill={fill} {...st} /><text y={size * 0.33} textAnchor="middle" fill={ink} style={label(size)}>{text}</text></g>
 );
 export const Burst: React.FC<{t: number; t0: number; x: number; y: number}> = ({t, t0, x, y}) => <>{Array.from({length: 10}, (_, i) => { const u = (t - t0) / (0.9 + 0.4 * rnd(i)), a = (i / 10) * 6.28; return u > 0 && u < 1 ? <Note key={i} x={x + Math.cos(a) * 330 * u} y={y - 260 * u + 520 * u * u + Math.sin(a) * 90 * u} r={i * 50 + 260 * u} s={1} /> : null; })}</>;
+/** The dollar as a coin-like token: one yellow disc, `cut` = share already spent (pie). */
+export const Dollar: React.FC<{x: number; y: number; r: number; cut?: number}> = ({x, y, r, cut = 0}) => {
+  const a = -Math.PI / 2 + cut * 2 * Math.PI, big = cut > 0.5 ? 1 : 0;
+  return <g transform={`translate(${x} ${y})`}><circle r={r} fill="#ffd23f" {...st} strokeWidth={10} /><circle r={r * 0.8} fill="none" stroke="#c98a1b" strokeWidth={6} /><text y={r * 0.4} textAnchor="middle" fill={INK} style={label(r * 1.1)}>$1</text>
+    {cut > 0.005 && cut < 0.995 && <path d={`M0 0 L0 ${-r} A${r} ${r} 0 ${big} 1 ${r * Math.cos(a)} ${r * Math.sin(a)}Z`} fill="#9ad1ff" opacity={0.93} {...st} strokeWidth={7} />}</g>;
+};
+/** Big phone, centred on x, y (340 × 600 at s = 1); children drawn on the screen, origin at its centre. */
+export const BigPhone: React.FC<{x: number; y: number; s?: number; r?: number; children?: React.ReactNode}> = ({x, y, s = 1, r = 0, children}) => (
+  <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><rect x={-170} y={-300} width={340} height={600} rx={42} fill="#1f1f22" {...st} /><rect x={-150} y={-264} width={300} height={528} rx={18} fill="#f7f7f4" /><rect x={-40} y={-288} width={80} height={12} rx={6} fill="#55565b" />{children}</g>
+);
+/** Chat bubble with text lines or grey strokes. */
+export const Bubble: React.FC<{x: number; y: number; w: number; h: number; fill?: string; ink?: string; text?: string[]; size?: number; strokes?: number}> = ({x, y, w, h, fill = '#e3e6ea', ink = INK, text, size = 34, strokes = 0}) => (
+  <g transform={`translate(${x} ${y})`}><rect x={-w / 2} y={-h / 2} width={w} height={h} rx={20} fill={fill} stroke={INK} strokeWidth={5} />
+    {text?.map((l, i) => <text key={i} y={(i - (text.length - 1) / 2) * size * 1.12 + size * 0.34} textAnchor="middle" fill={ink} style={label(size)}>{l}</text>)}
+    {Array.from({length: strokes}, (_, i) => <path key={i} d={`M${-w / 2 + 24} ${-h / 2 + 30 + i * 30} H${w / 2 - 24 - (i % 3) * 40}`} stroke="#9aa1a9" strokeWidth={9} strokeLinecap="round" />)}</g>
+);
+/** TV set on legs, screen 620 × 400 centred on x, y. */
+export const TV: React.FC<{x: number; y: number; s?: number; screen?: string; children?: React.ReactNode}> = ({x, y, s = 1, screen = '#fdf3e3', children}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}><path d="M-190 226 L-230 300 M190 226 L230 300 M-60 -232 L-110 -282 M60 -232 L110 -282" {...st} strokeWidth={14} /><rect x={-340} y={-232} width={680} height={464} rx={34} fill="#3a3f4a" {...st} /><rect x={-310} y={-200} width={620} height={400} rx={18} fill={screen} {...st} /><clipPath id="tvclip"><rect x={-306} y={-196} width={612} height={392} rx={15} /></clipPath><g clipPath="url(#tvclip)">{children}</g></g>
+);
+/** Bar with a value plate; height in px, standing on the floor line. */
+export const Bar: React.FC<{x: number; h: number; w?: number; color: string; text?: string}> = ({x, h, w = 210, color, text}) => (
+  <g>{h > 3 && <rect x={x - w / 2} y={F - h} width={w} height={h} rx={6} fill={color} {...st} />}{text && h > 90 && <text x={x} y={F - h + 74} textAnchor="middle" fill="#fff" style={{...label(text.length > 3 ? 54 : 66), paintOrder: 'stroke', stroke: INK, strokeWidth: 13, strokeLinejoin: 'round'}}>{text}</text>}</g>
+);

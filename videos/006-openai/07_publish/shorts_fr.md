@@ -11,7 +11,7 @@ Accroche curiosité → proposition de valeur → histoire avec un retournement 
 |---|---|---|---|---|---|
 | 1 | Le dépassement : 11 anciens d'OpenAI ont créé le rival qui encaisse plus | Rivalité | OpenAI et Anthropic (logos en tête) font la course ; Anthropic part de la maison d'OpenAI | Commenter | Short 2 |
 | 2 | Les deux étiquettes : 2 000 Md$ en Bourse contre une levée pas bouclée, puis −11 % en deux jours et +11 % le lendemain | Actualité | Deux étiquettes de prix, l'une tombe d'un cran | Commenter | Short 3 |
-| 3 | Les trois caisses : abonnements, entreprises, publicité, et le trou dans le plancher | Modèle économique | Trois caisses enregistreuses, l'argent fuit par le sol | Aimer | Short 4 |
+| 3 | Où passe le dollar ? (explainer, demande de Franco du 2026-12-24) : 57 ¢ pour répondre, 1,47 $ de recherche, 56 ¢ pour le reste = 2,60 $ dépensés par dollar gagné | Pourquoi OpenAI perd de l'argent | Un dollar, et la pile des coûts à côté | Aimer ou commenter | Short 4 |
 | 4 | La guerre des pubs : le Super Bowl, la réponse d'Altman | Rivalité + modèle | Un chatbot qui se met à vendre en pleine conversation | Partager | Short 5 |
 | 5 | Les deux tableaux de score : deux études qui se contredisent | Rivalité, le public apprend | Deux arbitres avec deux tableaux | Commenter | Short 6 |
 | 6 | La boîte à dons (ancien Short 1, déjà en brouillon) | Modèle économique, origine | La boîte devient un four à billets | S'abonner | Vidéo longue 006 |

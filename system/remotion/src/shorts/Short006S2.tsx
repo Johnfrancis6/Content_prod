@@ -5,12 +5,13 @@ import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Character} from '../characters/Character';
 import {blink, breath, clamp, ease, keys, lerp, mixPose, seg} from '../characters/anim';
 import {jump} from '../characters/actions';
+import {byId} from '../characters/cast';
 import {resolvePose} from '../characters/library';
 import {CharacterLook} from '../characters/look';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, inLine, near, vpush, vshake, withR} from './kit';
-import {Audience, Burst, F, Note, Room, Sign, label, st} from './sets';
+import {Audience, Burst, Dollar, F, Note, Room, Sign, label, st} from './sets';
 import timing from './Short006S2.timing.json';
 
 const LINES = timing.lines as Line[];
@@ -137,13 +138,13 @@ const SceneG: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ---------- H: next Short (L8): three tills ----------
+// ---------- H: next Short (L8): the presenter of S3 and his dollar ----------
 const SceneH: React.FC<{t: number}> = ({t}) => {
-  const a = at('L8') + 0.1;
+  const a = at('L8') + 0.35, k = seg(t, a, a + 0.3), c: Place = {x: 290, y: F + 30, s: 1.08};
   return (
-    <Room wall="#2f5f56" floor="#59698c">
-      <Co id="openai" x={CX} y={F - 170} scale={0.86} bodyDy={breath(t)} pose={mixPose('idle', open2, seg(t, a + 0.4, a + 0.8))} />
-      {[0, 1, 2].map((i) => { const k = seg(t, a + i * 0.16, a + 0.3 + i * 0.16), op = 34 * seg(t, a + 0.7 + i * 0.12, a + 0.9 + i * 0.12); return <g key={i} transform={`translate(${CX - 270 + i * 270} ${lerp(F + 500, F + 20, k)})`} {...st}><path d="M-84 -190 H84 L104 -84 H-104Z" fill={['#a9e2cf', '#ffb59b', '#ffd23f'][i]} /><rect x={-56} y={-250} width={112} height={56} rx={8} fill="#1f1f22" /><text y={-208} textAnchor="middle" fill="#7be08a" stroke="none" style={label(44)}>?</text><path d={`M-50 -152 H50 M-60 -120 H60`} strokeWidth={12} strokeDasharray="14 18" /><rect x={-112} y={-84} width={224} height={84} rx={8} fill="#c9d1d9" /><rect x={-96} y={-66 + op} width={192} height={50} rx={6} fill="#eef2f5" /></g>; })}
+    <Room wall="#3f5f80" floor="#c79a63">
+      <Character def={byId('blase')} x={c.x} y={c.y} scale={c.s} turn={0.2} look={0.4} expr={k > 0.5 ? 'happy' : 'smug'} blink={blink(t, 5)} bodyDy={breath(t)} prop={null} drawStyle="sticker2" pose={mixPose('idle', {...resolvePose('idle'), R: frontR(c, 550, 810, 'open')}, k)} />
+      {k > 0 && <Dollar x={610} y={700 + 6 * Math.sin(t * 4)} r={118 * k} />}
     </Room>
   );
 };
