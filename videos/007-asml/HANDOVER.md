@@ -1,4 +1,4 @@
-# 007-asml — handover (block C done, V3 approved: final picture next, 2026-12-24)
+# 007-asml — handover (V3 approved, 20 lines being reworded, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -8,7 +8,7 @@ Reading: v3 blocks A, B, C, then the picture of block D; **stop at the choice of
 Taste from 006: everyday comparison as hook; humour in the words; for the scenes, offer him a first draft to correct, do not assume it. Read D-110 to D-119.
 Limits: French with Franco; files in English; branch `claude/zealous-hopper-deag6z` only, no pull request, `git pull --rebase` before each push; write only in `videos/007-asml/`, its research notes and the shared files a step needs; never touch 003, 004, 006, do not work on 005; no paid tool; no secret in the repo; heavy files on Drive + `media.json`.
 
-2026-12-24 (N0045, V3): « les  video resemble a des seance de pop hup. On finalise  ces videos a la fin je changerai de style pour » (cut off), then « Valider, moins de pop ». His change of style is for later videos.
+2026-12-24 (N0045, V3): « Valider, moins de pop ». A change of style comes later, not in this video.
 
 ## Done
 - P, V1, V2, V3, script v6, English voice approved. Current voice **v2** (1,066 s); he never chose between pauses v1 and v2: v2 stays unless he says otherwise.
@@ -16,10 +16,11 @@ Limits: French with Franco; files in English; branch `claude/zealous-hopper-deag
 - Direction: `05_production/direction/s01.py` … `s15.py`. Own objects: `system/remotion/src/v3/ext007.tsx`; 006 unchanged.
 - E7 pass; no text cut; no event later than 0.10 s after its word; 4 stretches of 3.1–3.2 s without an event, kept. Seen on frames, never listened to.
 
-## Next step (session "007-asml · D 1", `docs/v3/blocks/D.md`)
-1. Final picture at 1080p from the same shot list, no timing change (`Final-007` exists in `Root.tsx`). Keep the calm arrivals: no new pops. Sets and objects are still simple: raise them to the final look; frame check of texts (E3), E7.
-2. Then the sound **plan only**: present music, effects and their places, **stop and wait for his choice**.
-3. When he approves the French text: integrate his Doc edits, then the French voice (`channel/narrator_fr/`, `female_fr/`). None before.
+## Next step
+1. **N0046** (Franco, 2026-12-24: « adapter la redaction a un recit sans sons. Une narration captivante, des partie expliquer clairement »): 20 lines rewritten in `views/narration_sans_son_fr.md`, waiting for his OK. Then: `script.md` + French text, voice of these lines only, `rhythm.txt`, `word_times.py`, move the direction of their blocks, one animatic v3 with the calm arrivals.
+2. No sound work: he may want the voice alone, or voice with soft music (asked in the coordination session). Keep the temporary effects, place nothing new.
+3. Then "007-asml · D 1" (`docs/v3/blocks/D.md`): final picture 1080p, same shot list, no new pops. He publishes himself; 006 and 007 do not wait for each other.
+4. French voice only after his OK on the French text.
 
 New container: voice.mp3 / voice.wav from Drive `04_audio/` and the effects into `system/remotion/public/v3/007-asml/` (git-ignored; names in `autosfx.py`).
 

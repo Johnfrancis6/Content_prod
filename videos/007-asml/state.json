@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "stage": "block_D_picture",
+ "stage": "V3_text_pending",
  "locks": {
   "facts": 6,
   "script": 6,
@@ -8,11 +8,11 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: French spoken text (does not block the picture)",
+ "waiting_for": "franco: OK on 20 rewritten lines (views/narration_sans_son_fr.md); sound or not in the final",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
-  "major": 0,
+  "major": 1,
   "minor": 0
  },
  "updated": "2026-12-24T10:45:00Z"
