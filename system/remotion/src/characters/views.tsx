@@ -20,7 +20,8 @@ export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; 
   const hair = hairLayers(def.hair.style, def.hair.color, def.accent);
   // styles whose front drawing does not turn: their own side view
   const own = def.hair.style === 'receding' ? P('M80 204 Q62 112 124 78 Q160 62 200 78 Q178 112 182 152 Q158 160 150 214 Q108 228 80 204Z', def.hair.color, 6)
-    : def.hair.style === 'long' ? P('M284 104 Q246 46 164 54 Q72 64 66 180 Q50 256 62 322 Q102 344 144 318 Q166 262 168 214 Q178 162 220 136 Q256 122 284 104Z', def.hair.color, 6) : null;
+    : def.hair.style === 'long' ? P('M284 104 Q246 46 164 54 Q72 64 66 180 Q50 256 62 322 Q102 344 144 318 Q166 262 168 214 Q178 162 220 136 Q256 122 284 104Z', def.hair.color, 6)
+    : def.hair.style === 'crop' ? P('M298 112 Q282 48 190 48 Q84 52 76 150 Q72 206 96 236 Q124 244 142 222 Q140 190 156 166 Q176 166 184 150 Q186 124 206 118 Q222 130 236 112 Q250 126 264 108 Q280 122 298 112Z', def.hair.color, 6) : null;
   const ex0 = 274 + 4 * look, ey = FACE.eyeY;
   const mx = 284, my = FACE.mouthY + (def.beard === 'full' ? 20 : 0);
   return (

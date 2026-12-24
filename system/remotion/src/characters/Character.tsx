@@ -107,7 +107,7 @@ export const Character: React.FC<CharacterProps> = (p) => {
         <g transform={view === 'profile' ? 'translate(200 0) scale(0.72 1) translate(-200 0)' : undefined}>
           <Outfit o={def.outfit} accent={def.accent} view={view} belly={def.build?.belly ?? 0} />
           {cari && view === 'front' && <BodyExtras c={cari} def={def} />}
-          {view === 'front' && !pose.crossed && (p.badge ?? !!(cari && def.real_person)) && <NameBadge def={def} flip={flip} gleam={p.badgeGleam} />}
+          {view === 'front' && !pose.crossed && (p.badge ?? !!(cari && (def.real_person || def.badge))) && <NameBadge def={def} flip={flip} gleam={p.badgeGleam} />}
         </g>
         {mid('L') && arm('L')}{mid('R') && arm('R')}
         {crossed && <CrossedArms color={def.outfit.color} />}

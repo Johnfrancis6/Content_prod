@@ -6,7 +6,7 @@ import {WalkTest, WALK_TEST_FRAMES} from './WalkTest';
 import {LipTest, LIP_TEST_FRAMES} from './LipTest';
 import {CAST} from './cast';
 import {PointsSheet} from './PointsSheet';
-import {BADGE_DEMO_FRAMES, BadgeDemo, BadgeSheet, CompanySheet, PlainDemo, PlainSheet, PLAIN_DEMO_FRAMES} from './PlainDemo';
+import {BADGE_DEMO_FRAMES, BadgeDemo, BadgeSheet, CompanySheet, CompanySheet007, PlainDemo, PlainSheet, PLAIN_DEMO_FRAMES} from './PlainDemo';
 import {InkDemo, INK_DEMO_FRAMES} from './InkDemo';
 import {SceneTest, SCENE_TEST_FRAMES} from '../camera/SceneTest';
 import {Thumb004T1} from '../publish/ThumbV3';
@@ -28,7 +28,7 @@ export const CharactersRoot: React.FC = () => (
       <Still key={`s2-${c.id}`} id={`CastSheetS2-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id, look: 'sticker2'}} width={1920} height={1080} />
     ))}
     {/* stronger caricature, study 2026-12-22 (look sticker3, waiting for Franco's OK) */}
-    {([['1', ['jensen-huang', 'donald-trump', 'engineer']], ['2', ['warren-buffett', 'founder', 'investor']], ['3', ['sam-altman', 'ilya-sutskever', 'sarah-friar']]] as [string, string[]][]).map(([n, ids]) => (
+    {([['1', ['jensen-huang', 'donald-trump', 'engineer']], ['2', ['warren-buffett', 'founder', 'investor']], ['3', ['sam-altman', 'ilya-sutskever', 'sarah-friar']], ['4', ['cn-engineer', 'hiroo-kinoshita', 'christophe-fouquet']]] as [string, string[]][]).map(([n, ids]) => (
       <Still key={n} id={`CaricatureViews${n}`} component={CaricatureViews as any} defaultProps={{ids}} width={1920} height={1080} />
     ))}
     {([['1', ['jensen-huang', 'donald-trump', 'elon-musk', 'warren-buffett', 'tim-cook']], ['2', ['blase', 'founder', 'ceo', 'investor', 'engineer', 'journalist']], ['3', ['colette-kress', 'harvey-jones', 'chris-malachowsky', 'curtis-priem', 'seabury-stanton']]] as [string, string[]][]).map(([n, ids]) => (
@@ -41,6 +41,7 @@ export const CharactersRoot: React.FC = () => (
     <Still id="BadgeSheet" component={BadgeSheet} width={1920} height={1080} />
     <Composition id="BadgeDemo" component={BadgeDemo} durationInFrames={BADGE_DEMO_FRAMES} fps={30} width={1920} height={1080} />
     <Still id="CompanySheet" component={CompanySheet} width={1920} height={1080} />
+    <Still id="CompanySheet007" component={CompanySheet007} width={1920} height={1080} />
     <Still id="PlainSheet" component={PlainSheet} width={1920} height={1080} />
     <Composition id="PlainDemo" component={PlainDemo} durationInFrames={PLAIN_DEMO_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="InkDemo" component={InkDemo} durationInFrames={INK_DEMO_FRAMES} fps={30} width={1920} height={1080} />

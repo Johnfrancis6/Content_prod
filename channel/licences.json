@@ -1595,6 +1595,18 @@
    "status": "ok",
    "decision": "D-118",
    "notes": "system/remotion/src/characters/company.tsx; no endorsement implied, no altered logo presented as real"
+  },
+  {
+   "id": "LIC-LOGO-0002",
+   "item": "Company logos used as character heads (Intel, Nikon, Canon, ASML, Zeiss)",
+   "kind": "image",
+   "source": "simple-icons 16.41.0 (npm) for Intel and Nikon; Canon, ASML and Zeiss drawn in code as simple word marks",
+   "licence": "simple-icons files: CC0-1.0; the marks stay trademarks of their owners, used only to identify the companies (D-106)",
+   "url": "https://github.com/simple-icons/simple-icons",
+   "checked": "2026-12-24",
+   "status": "ok",
+   "decision": "D-118",
+   "notes": "system/remotion/src/characters/company.tsx, video 007; no endorsement implied; the three drawn marks approximate the real ones"
   }
  ]
 }

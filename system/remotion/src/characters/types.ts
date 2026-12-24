@@ -1,6 +1,6 @@
 // Data that describes one character (lives in system/remotion/src/characters/characters.json) and one moment of acting.
 export type HeadShape = 'round' | 'long' | 'wide';
-export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz' | 'sidepart' | 'swoop' | 'tousled' | 'receding' | 'long';
+export type HairStyle = 'spiky' | 'ponytail' | 'slick' | 'bald' | 'curly' | 'bob' | 'swept' | 'short' | 'bun' | 'buzz' | 'sidepart' | 'swoop' | 'tousled' | 'receding' | 'long' | 'crop';
 export type OutfitKind = 'suit' | 'hoodie' | 'tee' | 'trench' | 'dress' | 'tux' | 'gown';
 export type EyeKind = 'open' | 'lid' | 'smug' | 'happy' | 'worried' | 'squint' | 'wide' | 'closed' | 'dollar';
 export type BrowKind = 'neutral' | 'raised' | 'worried' | 'angry' | 'skeptic' | 'flat' | 'none';
@@ -32,7 +32,8 @@ export type CharacterDef = {
   ink?: {color?: string; shirt?: string; tie?: string; accent?: string};
   browScale?: number; // set by the look (ink: heavier brows), not in characters.json
   // era / outfit variants of the same character ("2002", "evening"): partial overrides, merged by byId(id, variant)
-  logo?: 'openai' | 'nvidia' | 'meta' | 'anthropic' | 'amazon' | 'oracle' | 'amd' | 'google' | 'microsoft'; // D-118: company, logo in place of the face (company.tsx)
+  logo?: 'openai' | 'nvidia' | 'meta' | 'anthropic' | 'amazon' | 'oracle' | 'amd' | 'google' | 'microsoft' | 'intel' | 'nikon' | 'canon' | 'asml' | 'zeiss'; // D-118: company, logo in place of the face (company.tsx)
+  badge?: boolean; // wears a name badge although not a real person (007: false name)
   plain?: 'light' | 'dim'; // D-117: anonymous person, black and white (plain.tsx); dim = background crowd
   variants?: Record<string, Partial<Omit<CharacterDef, 'variants' | 'id'>>>;
 };

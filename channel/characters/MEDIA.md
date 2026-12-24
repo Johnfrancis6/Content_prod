@@ -109,3 +109,15 @@ Still `BadgeSheet`, composition `BadgeDemo` (11 s, no sound, stand-in set).
 | `v11-openai/CastSheetS3-sarah-friar.png` | 898091 | `c6a04840854dd15c…` | `19PR6np0oaT7HQIjMqRuFknr3PFQr0Rmt` |
 
 Look `sticker3`, 3840×2160. New hair parts: `tousled`, `receding`, `long` (front, side and back views). Traits set from public photos (viewed only, not kept). Descriptions approved by Franco at V2 of 006; sheets approved the same day (« Dessins OK »). Regression: 16 existing sheets at 99 dB; `CastLineup` reference renewed because three people were added.
+
+## v12-asml (2026-12-24): Bob, Hiroo Kinoshita, Christophe Fouquet and five companies for 007 (`wddrive:channel/characters/v12-asml/`)
+
+| File | Bytes | sha256 |
+|---|---|---|
+| `v12-asml/CaricatureViews4.png` | 801526 | `b46458f12c35b284…` |
+| `v12-asml/CastSheetS3-christophe-fouquet.png` | 757668 | `e436ecb782e64a33…` |
+| `v12-asml/CastSheetS3-cn-engineer.png` | 751448 | `36886d0e6ea00a38…` |
+| `v12-asml/CastSheetS3-hiroo-kinoshita.png` | 751975 | `aaa6ed4129e13bce…` |
+| `v12-asml/CompanySheet007.png` | 396281 | `dc36c5d3e199f92a…` |
+
+Look `sticker3`, 3840×2160. New hair part `crop` (front and side), lab coat extras, badge on an invented character (`badge: true`). Traits from public portraits (viewed only, not kept). Descriptions approved by Franco at V2 of 007; sheets waiting for him. Regression: 19 existing sheets at 99 dB; `CastLineup` reference renewed because three people were added.

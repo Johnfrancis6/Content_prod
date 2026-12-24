@@ -22,7 +22,7 @@ export const NameBadge: React.FC<{def: CharacterDef; flip: boolean; gleam?: numb
         <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#ffffff" />
         <rect x={-w / 2} y={-h / 2} width={w} height={7} fill={def.accent ?? def.outfit.tie ?? '#c1121f'} />
         {first && <text x={0} y={0.5} textAnchor="middle" fontFamily={FONT} fontWeight={500} fontSize={fit(first, 8.5)} fill="#444">{first}</text>}
-        <text x={0} y={first ? 13.5 : 9} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={fit(last, 13.5)} fill={INK}>{last.toUpperCase()}</text>
+        <text x={0} y={first ? 13.5 : 12} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={fit(last, first ? 13.5 : 24)} fill={INK}>{last.toUpperCase()}</text>
         {gleam !== undefined && gleam > 0 && gleam < 1 && <path d={`M${-w / 2 - 26 + gleam * (w + 40)} ${-h / 2} h9 l-10 ${h} h-9Z`} fill="#fff6c9" opacity={0.85} />}
       </g>
       <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={4} fill="none" stroke={INK} style={{strokeWidth: lw(4)}} />

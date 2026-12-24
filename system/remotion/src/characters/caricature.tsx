@@ -32,6 +32,7 @@ export type Cari = {
   tieLong?: boolean;
   leather?: boolean;
   pearls?: boolean;
+  lab?: boolean; // white lab coat: buttons, pockets, small flag patch (007)
 };
 
 // 0 = sticker2 proportions, 1 = the full values below. One dial for Franco's "plus" / "moins".
@@ -75,6 +76,12 @@ export const CARI: Record<string, Cari> = {
   'ilya-sutskever': {face: SQUARE_JAW, head: [1.06, 1.22], hair: [1.0, 1.04], nose: 'wide', noseK: 1.2, ears: 1.4, brow: 1.7, eye: 0.9, creases: true, cheeks: 0.12},
   // long brown hair, wide bright smile, strong brows
   'sarah-friar': {face: HEART, head: [1.06, 1.12], hair: [1.05, 1.12], nose: 'long', noseK: 0.85, lashes: true, brow: 1.5, mouth: 1.3, ears: 0, cheeks: 0.35},
+  // messy black locks, one raised brow, lab coat; an invented engineer with a false name badge (007)
+  'cn-engineer': {face: HEART, hair: [1.08, 1.2], nose: 'button', noseK: 1.1, ears: 1, brow: 1.4, eye: 1.05, cheeks: 0.3, lab: true},
+  // thick black hair falling forward, broad face, heavy brows, 1980s suit
+  'hiroo-kinoshita': {face: PEAR, head: [1.12, 1.08], hair: [1.05, 1.22], nose: 'wide', noseK: 1.05, ears: 1.15, brow: 1.6, eye: 0.92, cheeks: 0.2},
+  // long face, strong jaw, short brown hair, thin smile with creases
+  'christophe-fouquet': {face: LONG_THIN, head: [1.05, 1.2], hair: [1.02, 1.16], nose: 'long', noseK: 1.25, ears: 1.35, brow: 1.45, eye: 0.92, creases: true, cheeks: 0.15},
   'seabury-stanton': {face: LONG_THIN, head: [1.04, 1.22], hair: [1, 1.12], nose: 'long', noseK: 1.4, ears: 1.25, brow: 1.7, browsKind: {weight: 7, color: '#eeeeee'}, cheeks: 0.12},
 };
 
@@ -149,6 +156,16 @@ export const Lashes: React.FC<{at: [[number, number], [number, number]]; k: numb
 // drawn on the clothes (front view)
 export const BodyExtras: React.FC<{c: Cari; def: CharacterDef}> = ({c, def}) => (
   <>
+    {c.lab && <>
+      {L('M200 336 L200 446', 4)}
+      {[360, 392, 424].map((y) => <circle key={y} cx={208} cy={y} r={3.5} fill={INK} />)}
+      {L('M154 408 H184 M218 408 H246', 4.5)}
+      <g transform="translate(172 372)">
+        <rect x={-15} y={-10} width={30} height={20} rx={2} fill="#de2910" stroke={INK} style={{strokeWidth: lw(3)}} />
+        <path d="M-7 -7 l1.6 3.4 3.7 .4 -2.8 2.5 .8 3.7 -3.3 -1.9 -3.3 1.9 .8 -3.7 -2.8 -2.5 3.7 -.4Z" fill="#ffde00" />
+        {[[2, -6], [5, -3], [5, 1], [2, 4]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={1.3} fill="#ffde00" />)}
+      </g>
+    </>}
     {c.tieLong && P('M192 284 L208 284 L219 446 L200 478 L181 446Z', def.outfit.tie ?? '#c1121f', 5)}
     {c.pearls && [-34, -23, -12, 0, 12, 23, 34].map((dx) => <circle key={dx} cx={200 + dx} cy={300 - (dx * dx) / 60} r={6} fill="#fffaf0" stroke={INK} style={{strokeWidth: lw(2.5)}} />)}
     {c.leather && <>

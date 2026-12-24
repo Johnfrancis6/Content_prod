@@ -595,6 +595,78 @@
    "status": "franco_ok",
    "approved": "006 V2 ('Je valide tout', 2026-12-23), sheet « Dessins OK » 2026-12-23",
    "voice": null
+  },
+  {
+   "id": "cn-engineer",
+   "name": "Bob",
+   "role": "engineer",
+   "badge": true,
+   "description": "Invented engineer of the Shenzhen lab (007), not a real person: white lab coat, small Chinese flag patch, messy black hair, one raised eyebrow, badge with a false name: BOB. Brilliant, stubborn, puzzled; never ridiculed.",
+   "skin": "#f3cda6",
+   "head": "round",
+   "hair": {
+    "style": "tousled",
+    "color": "#1f1f24"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#f6f8fb",
+    "shirt": "#8fc1ea"
+   },
+   "accent": "#de2910",
+   "default_expr": "neutral",
+   "status": "proposed",
+   "approved": "007 V2 description ('Valider et faire un jet', 2026-12-24); sheet waiting for Franco",
+   "voice": null
+  },
+  {
+   "id": "hiroo-kinoshita",
+   "name": "Hiroo Kinoshita",
+   "role": "real",
+   "real_person": true,
+   "description": "Hiroo Kinoshita in the 1980s, NTT researcher, caricature: thick black hair falling forward, broad face, heavy brows, dark suit, purple tie (traits from a public Optica photo of 2012, made younger). Sincere, patient. Prop in scenes: a small blurry photo.",
+   "skin": "#efc7a0",
+   "head": "wide",
+   "hair": {
+    "style": "crop",
+    "color": "#1f1f24"
+   },
+   "brows": {
+    "weight": 6
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#3a3a44",
+    "shirt": "#ffffff",
+    "tie": "#5b3a78"
+   },
+   "default_expr": "neutral",
+   "status": "proposed",
+   "approved": "007 V2 description ('Valider et faire un jet', 2026-12-24); sheet waiting for Franco",
+   "voice": null
+  },
+  {
+   "id": "christophe-fouquet",
+   "name": "Christophe Fouquet",
+   "role": "real",
+   "real_person": true,
+   "description": "Christophe Fouquet, ASML CEO, caricature: long face, short brown hair, light skin, thin smile with creases, navy suit, white shirt, burgundy tie (traits from a public speaker portrait; the V2 text said open collar). Calm, dry.",
+   "skin": "#f3c9ab",
+   "head": "long",
+   "hair": {
+    "style": "crop",
+    "color": "#5a4030"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#22355c",
+    "shirt": "#ffffff",
+    "tie": "#a3123f"
+   },
+   "default_expr": "neutral",
+   "status": "proposed",
+   "approved": "007 V2 description ('Valider et faire un jet', 2026-12-24); sheet waiting for Franco",
+   "voice": null
   }
  ],
  "version_rule": "Changes to parts must keep every existing character identical (check: system/characters/check_sheets.py). A deliberate visual change bumps the minor version, needs Franco's OK, and the videos record the version they used (cast.json base_version + commit)."

@@ -47,7 +47,7 @@
    "id": "CH01",
    "label": "The Engineer (badge: BOB)",
    "base_id": "cn-engineer",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the brilliant copier who hits every wall",
     "temperament": "stubborn, proud, puzzled",
@@ -76,13 +76,13 @@
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
    },
-   "description": "Invented composite, not a real person. Chinese engineer in a white lab coat, small red Chinese flag patch on the pocket (as in thumbnail A), messy black hair, one raised eyebrow, big round eyes, badge reading BOB (a false name, F014). Default expression: puzzled. Prop: toy brick. Competent, never ridiculed; no ethnic caricature."
+   "description": "Invented engineer of the Shenzhen lab (007), not a real person: white lab coat, small Chinese flag patch, messy black hair, one raised eyebrow, badge with a false name: BOB. Brilliant, stubborn, puzzled; never ridiculed."
   },
   {
    "id": "CH02",
    "label": "ASML",
    "base_id": "company:asml",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the stubborn small one who became a giant",
     "temperament": "persistent, worried, proud",
@@ -116,7 +116,7 @@
    "id": "CH03",
    "label": "Zeiss",
    "base_id": "company:zeiss",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the obsessive friend who polishes everything",
     "temperament": "precise, calm, maniacal",
@@ -144,7 +144,7 @@
    "id": "CH04",
    "label": "Intel",
    "base_id": "company:intel",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the rich member who opens the door",
     "temperament": "confident, impatient",
@@ -171,7 +171,7 @@
    "id": "CH05",
    "label": "Canon",
    "base_id": "company:canon",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "a giant left outside",
     "temperament": "dignified, offended",
@@ -197,7 +197,7 @@
    "id": "CH06",
    "label": "Nikon",
    "base_id": "company:nikon",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "a giant left outside",
     "temperament": "dignified, hesitant",
@@ -223,7 +223,7 @@
    "id": "CH07",
    "label": "Hiroo Kinoshita",
    "base_id": "hiroo-kinoshita",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the man nobody believed",
     "temperament": "sincere, patient",
@@ -243,13 +243,13 @@
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
    },
-   "description": "Hiroo Kinoshita in the 1980s, NTT researcher: short black hair, sober suit and tie, holds a small blurry photo. Default expression: hopeful. Name badge. Traits to confirm on a public photo before drawing; no ethnic caricature."
+   "description": "Hiroo Kinoshita in the 1980s, NTT researcher, caricature: thick black hair falling forward, broad face, heavy brows, dark suit, purple tie (traits from a public Optica photo of 2012, made younger). Sincere, patient. Prop in scenes: a small blurry photo."
   },
   {
    "id": "CH08",
    "label": "Christophe Fouquet",
    "base_id": "christophe-fouquet",
-   "status": "described",
+   "status": "franco_ok",
    "story": {
     "archetype": "the boss who remembers how close it was",
     "temperament": "calm, dry",
@@ -270,7 +270,7 @@
     "style": "v3 sticker base 2.1, look sticker3 (D-116)",
     "status": "draft"
    },
-   "description": "Christophe Fouquet, ASML CEO: dark suit, light open-collar shirt, calm look. Default expression: neutral. Name badge. Hair and face traits to confirm on a public photo before drawing."
+   "description": "Christophe Fouquet, ASML CEO, caricature: long face, short brown hair, light skin, thin smile with creases, navy suit, white shirt, burgundy tie (traits from a public speaker portrait; the V2 text said open collar). Calm, dry."
   },
   {
    "id": "CH09",

@@ -41,13 +41,25 @@ export const CompanySheet: React.FC = () => (
     <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
       <CharacterLook.Provider value="sticker3">
         <rect x={0} y={500} width={1920} height={580} fill="#a98a62" />
-        {(Object.keys(BRANDS) as BrandId[]).map((id, i) => <Character key={id} def={company(id)} x={110 + i * 212} y={470} scale={0.7} pose={(['idle', 'present', 'crossed', 'hips', 'idle', 'wave', 'think', 'shrug', 'idle'] as const)[i]} />)}
+        {(Object.keys(BRANDS) as BrandId[]).slice(0, 9).map((id, i) => <Character key={id} def={company(id)} x={110 + i * 212} y={470} scale={0.7} pose={(['idle', 'present', 'crossed', 'hips', 'idle', 'wave', 'think', 'shrug', 'idle'] as const)[i]} />)}
         <Character def={company('microsoft')} view="profile" x={230} y={1040} scale={0.82} pose={{...resolvePose('idle'), R: {a: 62, b: 22, hand: 'fist'}}} prop="briefcase" />
         <Character def={company('openai')} view="profile" flip x={540} y={1040} scale={0.82} pose={{...resolvePose('idle'), R: {a: 62, b: 22, hand: 'open'}}} />
         <Character def={anon(3, {hair: 'none', glasses: undefined})} x={810} y={1040} scale={0.76} expr="surprised" pose="shrug" />
         <Character def={company('nvidia')} x={1090} y={1040} scale={0.82} pose="cheer" prop="banknotes" tilt={-6} />
         <Character def={company('google')} x={1400} y={1040} scale={0.82} pose="facepalm" tilt={9} fx={[{kind: 'sweat', t: 0.4}]} />
         <Character def={company('openai')} view="back" x={1710} y={1040} scale={0.82} />
+      </CharacterLook.Provider>
+    </svg>
+  </AbsoluteFill>
+);
+
+/** The five companies of 007. */
+export const CompanySheet007: React.FC = () => (
+  <AbsoluteFill style={{background: '#6f8076'}}>
+    <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
+      <CharacterLook.Provider value="sticker3">
+        <rect x={0} y={800} width={1920} height={280} fill="#a98a62" />
+        {(['asml', 'zeiss', 'intel', 'canon', 'nikon'] as const).map((id, i) => <Character key={id} def={company(id)} x={210 + i * 375} y={960} scale={1.3} pose={(['hips', 'present', 'wave', 'crossed', 'shrug'] as const)[i]} />)}
       </CharacterLook.Provider>
     </svg>
   </AbsoluteFill>
