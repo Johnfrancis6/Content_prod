@@ -1,0 +1,199 @@
+{
+ "criterion": "timing",
+ "video": "006-openai",
+ "shots": 270,
+ "duration_s": 824.02,
+ "fails": [],
+ "warnings": [
+  "B05.01 231.55 s: 3.0 s without an event",
+  "B07.03 333.3 s: 3.2 s without an event",
+  "B09.01 447.01 s: 3.1 s without an event",
+  "B11.01 615.95 s: 3.0 s without an event",
+  "B13.01 728.37 s: 3.3 s without an event",
+  "B13.01 752.0 s: 'IF' may be cut by the frame"
+ ],
+ "verdict": "pass",
+ "pauses": {
+  "0.2": 3,
+  "0.3": 4,
+  "0.4": 7,
+  "0.5": 34,
+  "0.6": 23,
+  "0.7": 21,
+  "0.8": 2,
+  "0.9": 6,
+  "1": 6,
+  "1.1": 2,
+  "1.3": 6,
+  "1.4": 2,
+  "1.5": 1,
+  "1.6": 1,
+  "1.7": 5,
+  "1.8": 3,
+  "1.9": 1,
+  "2": 2,
+  "2.1": 5,
+  "2.2": 2,
+  "2.5": 2,
+  "2.6": 1
+ },
+ "texts_checked": 153,
+ "late": [],
+ "early": [
+  {
+   "block": "B02.03",
+   "text": "2016",
+   "at": 69.7,
+   "offset_s": -1.27
+  },
+  {
+   "block": "B04.03",
+   "text": "3",
+   "at": 204.37,
+   "offset_s": -7.25
+  },
+  {
+   "block": "B07.03",
+   "text": "towel",
+   "at": 337.25,
+   "offset_s": -2.36
+  },
+  {
+   "block": "B07.04",
+   "text": "REVIEW, MARCH 2024",
+   "at": 346.89,
+   "offset_s": -1.38
+  },
+  {
+   "block": "B08.02",
+   "text": "chips + electricity",
+   "at": 398.62,
+   "offset_s": -1.4
+  },
+  {
+   "block": "B08.03",
+   "text": "VIP",
+   "at": 409.34,
+   "offset_s": -2.3
+  },
+  {
+   "block": "B08.03",
+   "text": "losing money on Pro subscriptions!",
+   "at": 417.33,
+   "offset_s": -1.7
+  },
+  {
+   "block": "B08.03",
+   "text": "ALL YOU CAN EAT",
+   "at": 406.76,
+   "offset_s": -18.52
+  },
+  {
+   "block": "B09.01",
+   "text": "$1",
+   "at": 435.75,
+   "offset_s": -6.92
+  },
+  {
+   "block": "B09.01",
+   "text": "EARNED",
+   "at": 438.95,
+   "offset_s": -1.38
+  },
+  {
+   "block": "B09.01",
+   "text": "$1",
+   "at": 439.26,
+   "offset_s": -3.41
+  },
+  {
+   "block": "B09.02",
+   "text": "NEW KITCHEN",
+   "at": 460.87,
+   "offset_s": -1.7
+  },
+  {
+   "block": "B09.03",
+   "text": "NEVER ENOUGH",
+   "at": 483.68,
+   "offset_s": -1.64
+  },
+  {
+   "block": "B10.03",
+   "text": "same lemons",
+   "at": 569.45,
+   "offset_s": -1.22
+  },
+  {
+   "block": "B10.04",
+   "text": "overexcited?",
+   "at": 585.99,
+   "offset_s": -1.8
+  },
+  {
+   "block": "B13.01",
+   "text": "2026",
+   "at": 732.03,
+   "offset_s": -2.22
+  },
+  {
+   "block": "B13.01",
+   "text": "2027 ?",
+   "at": 732.73,
+   "offset_s": -1.52
+  },
+  {
+   "block": "B13.02",
+   "text": "which way to the station?",
+   "at": 755.7,
+   "offset_s": -1.5
+  },
+  {
+   "block": "B14.02",
+   "text": "2",
+   "at": 801.38,
+   "offset_s": -1.48
+  }
+ ],
+ "still": [
+  {
+   "from": 231.55,
+   "s": 3.0,
+   "shot": "094",
+   "block": "B05.01"
+  },
+  {
+   "from": 333.3,
+   "s": 3.2,
+   "shot": "126",
+   "block": "B07.03"
+  },
+  {
+   "from": 447.01,
+   "s": 3.1,
+   "shot": "159",
+   "block": "B09.01"
+  },
+  {
+   "from": 615.95,
+   "s": 3.0,
+   "shot": "210",
+   "block": "B11.01"
+  },
+  {
+   "from": 728.37,
+   "s": 3.3,
+   "shot": "245",
+   "block": "B13.01"
+  }
+ ],
+ "cut_text": [
+  {
+   "shot": "251",
+   "block": "B13.01",
+   "t": 752.0,
+   "text": "IF",
+   "over_px": 15
+  }
+ ]
+}

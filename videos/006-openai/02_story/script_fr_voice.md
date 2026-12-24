@@ -1,5 +1,7 @@
 # 006 · Texte français parlé — « Sam Altman's $45 Billion Problem »
 
+*Version 8 (24/12/2026) : 14 phrases raffinées, liste dans `script_changes_fr.md`.*
+
 *Pour Franco : c'est le texte exact que diront les voix françaises. Aucune voix française n'est faite avant ton OK. 140 phrases, une pour chaque phrase anglaise (même numéro), nombres en toutes lettres, sans les marques de mise en scène. Les phrases sont raccourcies pour tenir dans la durée de la voix anglaise.*
 
 *Durée de parole : anglais 672 s (mesuré), français environ 713 s (estimé : 4.25 syllabes par seconde, mesuré sur les 8 extraits de la voix française).*
@@ -32,19 +34,19 @@
 
 **B02.01**
 
-- `L02.01.01` (calme) Décembre deux mille quinze. Une petite équipe a une grande idée : une intelligence artificielle pour tout le monde.
+- `L02.01.01` (calme) Pour comprendre, retour en décembre deux mille quinze. Une petite équipe a une grande idée : une intelligence artificielle pour tout le monde.
 - `L02.01.02` (calme) Pas d'actionnaires à satisfaire. Pas de profit à chercher. Juste une boîte à dons.
 
 **B02.02**
 
-- `L02.02.01` (calme) Les donateurs, dont Elon Musk, font une promesse.
+- `L02.02.01` (calme) Mais une boîte à dons a besoin de dons. Alors les donateurs, dont Elon Musk, font une promesse.
 - `L02.02.02` (calme · narrateur, voix plus grave) « On vous donne un milliard de dollars ! »
 - `L02.02.03` (question · narrateur, voix plus grave) « Super. Je peux l'avoir ? »
 - `L02.02.04` (ironie · narrateur, voix plus grave) « On a dit qu'on donnait. On n'a pas dit quand. »
 
 **B02.03**
 
-- `L02.03.01` (révélation) En deux mille vingt et un, cent trente-trois millions étaient arrivés.
+- `L02.03.01` (révélation) Alors, quand ? Eh bien, en deux mille vingt et un, cent trente-trois millions étaient arrivés. Sur un milliard.
 - `L02.03.02` (ironie) C'est l'ami qui promet le dîner, et qui arrive avec le pain.
 - `L02.03.03` (tension) Avec autant de pain, on peut déjà faire beaucoup. Sauf nourrir un ordinateur.
 
@@ -65,14 +67,14 @@
 
 **B03.03**
 
-- `L03.03.01` (calme) En février deux mille dix-huit, Musk quitte le conseil. Raison officielle : un possible conflit avec Tesla. Plus tard, des articles diront : le fauteuil.
+- `L03.03.01` (calme) Puis, en février deux mille dix-huit, Musk quitte le conseil. Raison officielle : un possible conflit avec Tesla. Plus tard, des articles diront : le fauteuil.
 - `L03.03.02` (ironie) Il reviendra, avec des avocats. En deux mille vingt-six, un tribunal rejette sa plainte : déposée trop tard. Son camp annonce un appel.
 - `L03.03.03` (tension) Un des donateurs les plus riches est donc parti. Et dans son coin, l'ordinateur a toujours faim.
 
 **B04.01**
 
-- `L04.01.01` (question) Deux mille dix-neuf. Comment garder une boîte à dons, et faire entrer des investisseurs ?
-- `L04.01.02` (calme) On met un couvercle sur le profit. OpenAI crée une entreprise sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association.
+- `L04.01.01` (question) Alors en deux mille dix-neuf, il faut des investisseurs. Un problème : qui investit dans une boîte à dons ?
+- `L04.01.02` (calme) La réponse : un couvercle. OpenAI crée une entreprise, sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association.
 - `L04.01.03` (question · narrateur, voix plus grave) « Je peux gagner combien ? »
 - `L04.01.04` (calme · narrateur, voix plus grave) « Seulement cent fois votre mise. »
 - `L04.01.05` (ironie · narrateur, voix plus grave) « Seulement ? »
@@ -88,20 +90,20 @@
 - `L04.03.01` (calme) Et Altman déballe un chewing-gum. À partir de maintenant, surveillez deux choses.
 - `L04.03.02` (calme) La boîte, c'est l'argent que vous avez. La bulle, c'est ce qu'on pense que vous vaudrez un jour.
 - `L04.03.03` (ironie) L'une, on la compte. L'autre, on la souffle.
-- `L04.03.04` (question) Pour l'instant, la bulle est toute petite. Il n'y a rien à vendre. Et quand il y aura un produit, que tout le monde voudra ?
+- `L04.03.04` (question) Pour l'instant, la bulle est toute petite. OpenAI n'a encore rien à vendre. Mais trois ans plus tard, un petit test gratuit va tout changer.
 
 
 ## Chapitre 2 · L'explosion
 
 **B05.01**
 
-- `L05.01.01` (calme) Deux mille vingt. OpenAI annonce enfin quelque chose à vendre : son IA, au robinet, pour que d'autres entreprises s'y branchent.
+- `L05.01.01` (calme) Mais d'abord, deux mille vingt. OpenAI annonce quelque chose à vendre : son IA, au robinet, pour que d'autres entreprises s'y branchent.
 - `L05.01.02` (ironie) Mais derrière le guichet, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.
 - `L05.01.03` (tension) Ils l'appellent Anthropic. Gardez un œil sur cet immeuble.
 
 **B06.01**
 
-- `L06.01.01` (calme) Trente novembre deux mille vingt-deux. OpenAI met un petit test en ligne. C'est gratuit, et ça s'appelle ChatGPT.
+- `L06.01.01` (calme) Et voilà le petit test. Le trente novembre deux mille vingt-deux, OpenAI le met en ligne. C'est gratuit, et ça s'appelle ChatGPT.
 - `L06.01.02` (ironie) C'était juste un test. Comme Jurassic Park.
 - `L06.01.03` (calme) Un clic. Dix clics. Puis tous les gens que vous connaissez, même l'oncle qui imprime encore ses mails.
 - `L06.01.04` (révélation) Deux mois plus tard : cent millions d'utilisateurs, estime une banque. TikTok avait mis neuf mois.
@@ -144,7 +146,7 @@
 
 **B08.01**
 
-- `L08.01.01` (calme) Retour au restaurant. Dix tables, toutes pleines.
+- `L08.01.01` (calme) Pour comprendre, retour au restaurant. Dix tables, toutes pleines.
 - `L08.01.02` (ironie) Neuf clients finissent, disent merci, et s'en vont. Des gens charmants. Au mieux, ils regardent une pub en sortant.
 - `L08.01.03` (révélation) C'est ChatGPT aujourd'hui. Neuf utilisateurs sur dix ne paient pas, dit la directrice financière d'OpenAI.
 
@@ -163,13 +165,13 @@
 
 **B09.01**
 
-- `L09.01.01` (calme) Suivons un dollar. Selon des comptes fuités, pour un dollar gagné en deux mille vingt-cinq, OpenAI a dépensé deux soixante.
+- `L09.01.01` (calme) Alors, où va l'argent ? Suivons un dollar. Selon des comptes fuités, pour un dollar gagné en deux mille vingt-cinq, OpenAI a dépensé deux dollars soixante.
 - `L09.01.02` (calme) Cinquante-sept cents pour les plats eux-mêmes : surtout les machines qui vous répondent.
 - `L09.01.03` (calme) À peu près autant pour vendre, et faire tourner les bureaux.
 
 **B09.02**
 
-- `L09.02.01` (révélation) Et un dollar quarante-sept pour reconstruire la cuisine. C'est la recherche.
+- `L09.02.01` (révélation) Et la plus grosse part ? Un dollar quarante-sept, pour reconstruire la cuisine. C'est la recherche.
 - `L09.02.02` (calme) On abat le mur. On construit une cuisine plus grande, plus intelligente. On est si fier.
 - `L09.02.03` (ironie) Puis le voisin en ouvre une meilleure. Reprenez la masse.
 - `L09.02.04` (tension) Et impossible d'arrêter. Le jour où vous arrêtez, les clients traversent la rue.
@@ -198,7 +200,7 @@
 
 **B10.02**
 
-- `L10.02.01` (calme) Deuxième cheval : Nvidia. En septembre deux mille vingt-cinq, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez sa forme.
+- `L10.02.01` (calme) Deuxième cheval : Nvidia. En septembre deux mille vingt-cinq, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez comment l'argent circule.
 - `L10.02.02` (calme) OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir en investissement, et revenir en commande.
 - `L10.02.03` (question · narrateur, voix plus grave) « C'est la même valise ? »
 - `L10.02.04` (calme) Oui.
@@ -223,7 +225,7 @@
 
 **B11.01**
 
-- `L11.01.01` (calme) Octobre deux mille vingt-quatre : cent cinquante-sept milliards de dollars. Six mois plus tard : trois cents. Mars deux mille vingt-six : huit cent cinquante-deux.
+- `L11.01.01` (calme) Et à chaque tour, le prix grimpe. Octobre deux mille vingt-quatre : cent cinquante-sept milliards de dollars. Six mois plus tard : trois cents. Mars deux mille vingt-six : huit cent cinquante-deux.
 - `L11.01.02` (ironie) Huit cent cinquante-deux milliards. Pour une boîte qui perd de l'argent sur le déjeuner.
 - `L11.01.03` (calme) Attention, ce n'est pas de l'argent en banque. Achetez un centième de ma pizza dix dollars, et bravo : j'ai une pizza à mille dollars.
 

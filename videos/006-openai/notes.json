@@ -810,5 +810,19 @@
   "evidence": "typed by Franco in the coordination session, 2026-12-24 06:21 UTC (checked in its transcript); research_notes/concurrence/crayon_grammaire_montage_2026-12-24_fr.md",
   "reason": null,
   "closed_by": null
+ },
+ {
+  "id": "N0059",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/script.md, 05_production/direction/",
+  "severity": "major",
+  "problem": "V3 on v2, not approved: « la longue vide d'open  ai est a  rafiner. La narration et les animations sont a rafiner. ameliore la qualite de l'animation. inspire toi des conseils de grands  youtubeurs quelle  est leur methodes d'animation veille a la coherence du timing .  si  certains principes ont ete  oublier lors de la conceptions du contenu  veille a sa correction pour un  rendu plus agreable .  Fait de meme pour les autres contenus »",
+  "status": "open",
+  "resolution": "Animatic v3: script v8 (14 lines reworded, 126 kept; proposed, not approved), pauses with a reason, picture carried word by word onto the new voice, reactions to what arrives, still stretches and cut texts fixed. Waiting for Franco's V3.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 08:09 UTC (checked in its transcript); research_notes/concurrence/youtubers_method_timing_2026-12-24.md",
+  "reason": null,
+  "closed_by": null
  }
 ]

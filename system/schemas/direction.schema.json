@@ -120,7 +120,11 @@
       }
      }
     },
-    "tail_s": {"type": "number", "minimum": 0, "description": "Seconds after the last voice block (default 2)."},
+    "tail_s": {
+     "type": "number",
+     "minimum": 0,
+     "description": "Seconds after the last voice block (default 2)."
+    },
     "look": {
      "enum": [
       "sticker",
@@ -129,6 +133,18 @@
       "ink"
      ],
      "description": "character look (D-114, D-116); default sticker"
+    },
+    "warp": {
+     "type": "string"
+    },
+    "autoact": {
+     "type": "boolean"
+    },
+    "timing_ok": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
     }
    }
   }

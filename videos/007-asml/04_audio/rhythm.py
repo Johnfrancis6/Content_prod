@@ -117,10 +117,7 @@ def assemble(argv):
     lines are checked, so a change in final_voice.py stops here instead of giving a wrong timing."""
     src = HERE.parents[2] / "system" / "sound" / "final_voice.py"
     code = src.read_text(encoding="utf-8")
-    for old, new in (("                    parts.append(gap); rel += GAP\n",
-                      "                    g = AFTER[ls[j - 1]['id']]; gf = work / f'gap_{int(g * 1000)}.wav'\n"
-                      "                    gf.exists() or ff('-f', 'lavfi', '-i', f'anullsrc=r={SR}:cl=mono', '-t', str(g), '-c:a', 'pcm_s16le', gf)\n"
-                      "                    parts.append(gf); rel += g\n"),):  # gap_s in blocks.json stays the gap between blocks; between lines, see rhythm.txt
+    for old, new in (("p = ls[j - 1].get(\"pause_s\", GAP)\n", "p = AFTER[ls[j - 1]['id']]\n"),):  # gap_s in blocks.json stays the gap between blocks
         assert code.count(old) == 1, old
         code = code.replace(old, new)
     sys.argv = [str(src), "assemble", *argv]

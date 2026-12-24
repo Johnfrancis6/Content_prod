@@ -62,7 +62,7 @@ def main():
     warp, old, now = {}, {}, {d["block"] for d in direction["blocks"] if d.get("now")}
     if direction_meta.get("warp"):
         import difflib
-        old = json.loads((vdir / "05_production/direction" / direction_meta["warp"]).read_text())
+        old = json.loads((vdir / "04_audio" / direction_meta["warp"]).read_text())
         for bid, ob in old.items():
             pts = []
             for lid, ol in ob["lines"].items():

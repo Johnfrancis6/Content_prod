@@ -31,19 +31,19 @@
 
 **À l'image :** Altman pose une boîte en carton toute neuve au milieu de la table. Il la décale d'un centimètre, très fier.
 
-- Décembre 2015. Une petite équipe a une très grande idée : construire une intelligence artificielle pour tout le monde.
+- Pour comprendre, retour en décembre 2015. Une petite équipe a une grande idée : une intelligence artificielle pour tout le monde.
 - Pas d'actionnaires à satisfaire. Pas de profit à poursuivre. Juste une boîte à dons.
 
 **À l'image :** Musk et des donateurs apportent un chèque géant. Il ne passe pas dans la fente. Ils applaudissent et repartent avec.
 
-- Les donateurs, dont Elon Musk, font une promesse.
+- Mais une boîte à dons a besoin de dons. Alors les donateurs, dont Elon Musk, font une promesse.
 - « On vous donne un milliard de dollars ! » (inventé)
 - « Super. Je peux l'avoir ? » (inventé)
 - « On a dit qu'on donnait. On n'a pas dit quand. » (inventé)
 
 **À l'image :** une seule pièce tombe et roule. Altman la poursuit à quatre pattes.
 
-- En 2021, cent trente-trois millions étaient arrivés.
+- Alors, quand ? Eh bien, en 2021, cent trente-trois millions étaient arrivés. Sur un milliard.
 - C'est comme un ami qui promet d'apporter le dîner, et qui arrive avec le pain.
 - On peut déjà faire beaucoup avec autant de pain. Sauf si on nourrit un ordinateur.
 
@@ -66,7 +66,7 @@
 
 **À l'image :** Musk claque la porte, la poignée lui reste dans la main. En 2026, le rideau du tribunal tombe devant son nez.
 
-- En février 2018, Musk quitte le conseil. Raison officielle : un possible conflit avec Tesla. Des articles diront plus tard : le fauteuil.
+- Puis, en février 2018, Musk quitte le conseil. Raison officielle : un possible conflit avec Tesla. Plus tard, des articles diront : le fauteuil.
 - Il reviendra, avec des avocats. En 2026, un tribunal rejette l'affaire : déposée trop tard. Son camp annonce un appel.
 - Donc un des donateurs les plus riches est parti. Et dans le coin, l'ordinateur a toujours faim.
 
@@ -74,8 +74,8 @@
 
 **À l'image :** Altman visse un couvercle « 100x max » sur la boîte en carton. L'investisseur compte sur ses doigts, n'en a plus assez, enlève une chaussure.
 
-- 2019. Comment garder une boîte à dons, et laisser entrer des investisseurs ?
-- On met un couvercle sur le profit. OpenAI crée une entreprise sous l'association. Les investisseurs peuvent gagner de l'argent, jusqu'à une limite. Au-delà, tout va à l'association.
+- Alors en 2019, il faut des investisseurs. Un problème : qui investit dans une boîte à dons ?
+- La réponse : un couvercle. OpenAI crée une entreprise, sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association.
 - « Je peux gagner combien ? » (inventé)
 - « Seulement cent fois votre mise. » (inventé)
 - « Seulement ? » (inventé)
@@ -91,7 +91,7 @@
 - Et Altman déballe un chewing-gum. À partir de maintenant, surveillez deux choses.
 - La boîte, c'est l'argent que vous avez. La bulle, c'est ce que les gens pensent que vous vaudrez un jour.
 - L'une, on la compte. L'autre, on la souffle.
-- Pour l'instant, la bulle est toute petite. Il n'y a encore rien à vendre. Alors, que se passe-t-il quand il y a un produit, et que tout le monde le veut ?
+- Pour l'instant, la bulle est toute petite. OpenAI n'a encore rien à vendre. Mais trois ans plus tard, un petit test gratuit va tout changer.
 
 # Chapitre 2 · L'explosion
 
@@ -99,7 +99,7 @@
 
 **À l'image :** un développeur se branche au guichet. Derrière, onze employés sortent en file avec leurs cartons. Altman serre onze mains, de plus en plus vite. Dehors, les cartons deviennent un immeuble.
 
-- 2020. OpenAI annonce enfin quelque chose à vendre : son IA, au robinet, pour que d'autres entreprises s'y branchent.
+- Mais d'abord, 2020. OpenAI annonce quelque chose à vendre : son IA, au robinet, pour que d'autres entreprises s'y branchent.
 - Mais derrière le guichet, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.
 - Ils l'appellent Anthropic. Gardez un œil sur cet immeuble.
 
@@ -107,7 +107,7 @@
 
 **À l'image :** Altman pose un bouton « Essai gratuit » et va se faire un café. Quand il revient, la foule remplit la pièce jusqu'au plafond. Il rentre par la fenêtre avec sa tasse.
 
-- 30 novembre 2022. OpenAI met un petit test en ligne. C'est gratuit, et ça s'appelle ChatGPT.
+- Et voilà le petit test. Le 30 novembre 2022, OpenAI le met en ligne. C'est gratuit, et ça s'appelle ChatGPT.
 - C'était juste un test. Comme Jurassic Park.
 - Un clic. Dix clics. Puis tous les gens que vous connaissez, y compris l'oncle qui imprime encore ses mails.
 - Deux mois plus tard : cent millions d'utilisateurs, selon l'estimation d'une banque. TikTok avait mis neuf mois.
@@ -153,7 +153,7 @@
 
 **À l'image :** dix tables. Neuf clients saluent et sortent. Le dixième paie : Altman l'embrasse presque.
 
-- Retour au restaurant. Dix tables, toutes pleines.
+- Pour comprendre, retour au restaurant. Dix tables, toutes pleines.
 - Neuf clients finissent, disent merci, et s'en vont. Des gens charmants. Au mieux, ils regardent une pub en sortant.
 - C'est ChatGPT aujourd'hui. Neuf utilisateurs sur dix ne paient pas, dit la directrice financière d'OpenAI elle-même.
 
@@ -174,13 +174,13 @@
 
 **À l'image :** Altman pose un dollar sur le comptoir. 2,60 $ s'envolent dans l'autre sens. Il leur fait au revoir.
 
-- Suivons un dollar. Selon des comptes qui ont fuité, pour chaque dollar gagné en 2025, OpenAI en a dépensé deux soixante.
+- Alors, où va l'argent ? Suivons un dollar. Selon des comptes fuités, pour un dollar gagné en 2025, OpenAI a dépensé deux dollars soixante.
 - Cinquante-sept cents pour les plats eux-mêmes : surtout les machines qui vous répondent.
 - À peu près autant pour vendre, et faire tourner les bureaux.
 
 **À l'image :** l'ingénieure abat le mur à la masse, le reconstruit plus grand, s'essuie le front, regarde par la fenêtre, et reprend la masse.
 
-- Et un dollar quarante-sept pour reconstruire la cuisine. C'est la recherche.
+- Et la plus grosse part ? Un dollar quarante-sept, pour reconstruire la cuisine. C'est la recherche.
 - On abat le mur. On construit une cuisine plus grande, plus intelligente. On est si fier.
 - Puis le voisin en ouvre une meilleure. Reprenez la masse.
 - Et impossible de s'arrêter. Le jour où vous arrêtez, les clients traversent la rue.
@@ -211,7 +211,7 @@
 
 **À l'image :** Nvidia donne une valise à Altman, qui la rend contre des puces. À chaque tour, l'étiquette de prix grandit. Un petit garçon ouvre la valise : dedans, une photo de la valise.
 
-- Deuxième cheval : Nvidia. En septembre 2025, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez sa forme.
+- Deuxième cheval : Nvidia. En septembre 2025, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez comment l'argent circule.
 - Et OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir comme investissement, et revenir comme commande.
 - « C'est la même valise ? » (inventé)
 - Oui.
@@ -237,7 +237,7 @@
 
 **À l'image :** une montagne de billets. La bulle tire Altman vers le haut comme un ballon. Trois panneaux passent.
 
-- Octobre 2024 : cent cinquante-sept milliards de dollars. Six mois plus tard : trois cents. Mars 2026 : huit cent cinquante-deux.
+- Et à chaque tour, le prix grimpe. Octobre 2024 : cent cinquante-sept milliards de dollars. Six mois plus tard : trois cents. Mars 2026 : huit cent cinquante-deux.
 - Huit cent cinquante-deux milliards. Pour une entreprise qui perd de l'argent sur le déjeuner.
 - Attention, ce n'est pas de l'argent en banque. Achetez un centième de ma pizza pour dix dollars, et félicitations : j'ai une pizza à mille dollars.
 

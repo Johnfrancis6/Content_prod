@@ -1,1 +1,20 @@
-{"voice_offset_s": 0.0, "tail_s": 3.5, "look": "sticker3"}
+{
+ "voice_offset_s": 0.0,
+ "tail_s": 3.5,
+ "look": "sticker3",
+ "warp": "old_timeline.json",
+ "autoact": true,
+ "timing_ok": {
+  "2015": "shown on 'started as a non-profit'",
+  "$1 BILLION": "the same cheque, second shot",
+  "MICROSOFT": "label of the socket, on 'computers'",
+  "2": "coins counted 1, 2, 3",
+  "+1 user ≈ $0": "on 'costs them almost nothing'",
+  "2025": "calendar, one month later",
+  "57¢": "pops when the jar starts to fill, on 'the meals'",
+  "56¢": "the figure is only on screen ('about the same again')",
+  "$1,000": "price tags of the acted exchange",
+  "$10,000": "price tags of the acted exchange",
+  "still $100 a year": "reminder on 'what the thing can really earn'"
+ }
+}
