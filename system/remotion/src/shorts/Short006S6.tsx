@@ -13,28 +13,15 @@ import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
 import {ExprName, Pose} from '../characters/types';
 import {CX, Captions, Co, FONT, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, near, vpush, vshake, withR} from './kit';
+import {Audience, F, Note, Room, Stack, Stool, Window, label, st} from './sets';
 import timing from './Short006S6.timing.json';
 
 const LINES = timing.lines as Line[];
 const at = (id: string) => LINES.find((l) => l.id === id)!.start;
-const F = 1110, S = 1.1; // floor under the feet, figure scale
+const S = 1.1; // figure scale
 const step = <T,>(t: number, k: [number, T][]) => k.reduce((v, [a, x]) => (t >= a ? x : v), k[0][1]);
-const st = {stroke: INK, strokeWidth: 8, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
-const label = (size: number): React.CSSProperties => ({fontFamily: FONT, fontWeight: 800, fontSize: size});
 
 // ---------- stand-in room ----------
-const Room: React.FC<{wall: string; floor: string; dark?: string; children?: React.ReactNode}> = ({wall, floor, dark = '#00000022', children}) => (
-  <>
-    <rect x={-600} y={-700} width={2400} height={1760} fill={wall} />
-    <rect x={-600} y={1050} width={2400} height={1700} fill={floor} />
-    <path d="M-600 1050 H1800" {...st} />
-    <path d="M-40 1330 L330 1322 M560 1420 L1010 1428 M80 1560 L520 1552 M690 1680 L1120 1690 M-20 1790 L400 1782 M260 1150 L120 1152 M760 1180 L930 1176" stroke={dark} strokeWidth={9} strokeLinecap="round" />
-    {children}
-  </>
-);
-const Window: React.FC<{x: number; y: number; sky: string}> = ({x, y, sky}) => (
-  <g transform={`translate(${x} ${y})`} {...st}><path d="M0 0 L236 -6 L240 280 L-4 286Z" fill={sky} /><path d="M118 -3 V283 M-2 140 H238" /></g>
-);
 
 // ---------- objects ----------
 const Flame: React.FC<{x: number; y: number; w: number; h: number; t: number; seed: number}> = ({x, y, w, h, t, seed}) => {
@@ -42,10 +29,6 @@ const Flame: React.FC<{x: number; y: number; w: number; h: number; t: number; se
   const f = (q: number) => `M${-w / 2 * q} 0 C${-w * 0.62 * q} ${-h * 0.42 * k * q} ${-w * 0.1 * q + b} ${-h * 0.55 * k * q} ${b * q} ${-h * k * q} C${w * 0.18 * q + b} ${-h * 0.6 * k * q} ${w * 0.66 * q} ${-h * 0.4 * k * q} ${w / 2 * q} 0Z`;
   return <g transform={`translate(${x} ${y})`}><path d={f(1)} fill="#e63917" {...st} strokeWidth={7} /><path d={f(0.68)} fill="#ff9f1c" /><path d={f(0.38)} fill="#ffe66d" /></g>;
 };
-const Note: React.FC<{x: number; y: number; r?: number; s?: number}> = ({x, y, r = 0, s = 1.2}) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`} style={{['--lk' as any]: 0.9}}>{PROPS.note}</g>;
-const Stack: React.FC<{x: number; y: number; w: number; n: number; h?: number}> = ({x, y, w, n, h = 22}) => (
-  <g stroke={INK} strokeWidth={5}>{Array.from({length: Math.max(0, Math.floor(n))}, (_, i) => <g key={i}><rect x={x - w / 2 + ((i * 7) % 5) * 2 - 4} y={y - (i + 1) * h} width={w} height={h} rx={3} fill={i % 2 ? '#8fcf97' : '#b7e4b7'} /><rect x={x - 14 + ((i * 7) % 5) * 2 - 4} y={y - (i + 1) * h} width={28} height={h} fill="#fdf3d7" /></g>)}</g>
-);
 /** The donation box. Local origin: base centre; 380 × 430. fire 0…1; banner null = none, else seconds since it was pulled (−1 = in place). */
 const BoxBig: React.FC<{t: number; fire: number; hit?: number; banner?: number | null; sag?: number; fill?: number}> = ({t, fire, hit = 0, banner = null, sag = 0, fill = 0}) => {
   const fall = banner !== null && banner > 0 ? banner : 0;
@@ -72,9 +55,6 @@ const BoxBig: React.FC<{t: number; fire: number; hit?: number; banner?: number |
     </g>
   );
 };
-const Stool: React.FC<{x: number; top: number}> = ({x, top}) => (
-  <g {...st}><path d={`M${x - 78} ${top + 20} L${x - 92} ${F + 4} M${x + 78} ${top + 20} L${x + 92} ${F + 4}`} strokeWidth={18} /><rect x={x - 112} y={top} width={224} height={26} rx={6} fill="#7b4b2a" /></g>
-);
 const Bubble: React.FC<{x: number; y: number; r: number; t: number}> = ({x, y, r, t}) => (
   <g transform={`translate(${x} ${y + r}) scale(${1 + 0.02 * Math.sin(t * 6)} ${1 - 0.02 * Math.sin(t * 6)})`}>
     <path d={`M${-16} ${-r * 0.8} L0 ${-r - 14} L16 ${-r * 0.8}Z`} fill="#f58bb0" stroke="#c2406f" strokeWidth={7} strokeLinejoin="round" />
@@ -290,7 +270,6 @@ const SceneH: React.FC<{t: number}> = ({t}) => {
 };
 
 // ---------- foreground: a dark audience seen from behind; it fills the part YouTube covers with its buttons ----------
-const Audience: React.FC<{t: number}> = ({t}) => <>{[[70, 2216, 1], [470, 2262, 2], [872, 2206, 3], [1180, 2250, 4]].map(([x, y, i]) => <Character key={i} def={anon(60 + i, {dim: true, hair: (['none', 'bob', 'none', 'bun'] as const)[i - 1]})} view="back" x={x} y={y + 5 * Math.sin(t * 1.7 + i * 2)} scale={1.62} tilt={2.5 * Math.sin(t * 0.8 + i * 1.7)} shadow={false} />)}</>;
 
 // ---------- the edit ----------
 type Sh = {from: number; C: React.FC<{t: number}>; cam: (t: number) => VCam; whip?: boolean};

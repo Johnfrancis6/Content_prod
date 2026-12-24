@@ -1,0 +1,56 @@
+{
+ "short": "S1",
+ "fps": 30,
+ "duration": 49.4,
+ "status": "estimated (about 160 words per minute); replace start/end by the real voice times",
+ "lines": [
+  {
+   "id": "L1",
+   "start": 0.2,
+   "end": 6.58,
+   "text": "Eleven people left OpenAI | to build a rival. | Today, that rival | brings in more money | than OpenAI."
+  },
+  {
+   "id": "L2",
+   "start": 6.92,
+   "end": 10.3,
+   "text": "How do you get overtaken | by your own ex-employees?"
+  },
+  {
+   "id": "L3",
+   "start": 10.65,
+   "end": 16.27,
+   "text": "Around the end of 2020, | they walk out | and start Anthropic, | the company behind Claude."
+  },
+  {
+   "id": "L4",
+   "start": 16.62,
+   "end": 23.75,
+   "text": "Then OpenAI launches ChatGPT. | By one estimate, | a hundred million users | in two months. | It looks like game over."
+  },
+  {
+   "id": "L5",
+   "start": 24.1,
+   "end": 35.73,
+   "text": "But by late October 2026, | Anthropic's sales were running | at about 81 billion dollars | a year. | OpenAI's, a month later: | about 50, according to | the Wall Street Journal."
+  },
+  {
+   "id": "L6",
+   "start": 36.08,
+   "end": 42.45,
+   "text": "Careful: each company | counts its own way. | And OpenAI says | its business sales doubled | in one quarter."
+  },
+  {
+   "id": "L7",
+   "start": 42.8,
+   "end": 46.18,
+   "text": "So, ChatGPT or Claude? | One word in the comments."
+  },
+  {
+   "id": "L8",
+   "start": 46.53,
+   "end": 48.4,
+   "text": "Next Short: | the two-trillion-dollar day."
+  }
+ ]
+}
