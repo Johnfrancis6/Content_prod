@@ -4,39 +4,40 @@ from lib import *
 # --- B04.01 KEY MECHANISM: drop → flat → flash = light
 b = B("B04.01")
 cst, cel, csh = card("BRICK ONE: THE LIGHT", b.s - 1.45, b.s - .12)
-hit1, hit2 = b(2, "hit"), b(2, "hit", n=2)
+hit1, hit2, boom = b(2, "hits"), b(2, "hits", n=2), b(2, "explodes")
 B0401 = {"block": "B04.01", "tempo": "calm",
   "st": [st("w", "bobshop"), cst, st("h", "chamber"), st("d", "chamber"), st("s", "burst", NAVY), st("g", "chamber")],
-  "cast": [C(BOB, 520, 985, 1.0, "bob", st="w", expr=[["B-3", "happy"], [b(1, "shrink"), "surprised"]], mv=[[b(1, "shrink"), 0, 0, 0, 1], [b(1, "shrink") + .4, 0, 0, 0, .28], [b(1, "inside", -.25), 0, 0, 0, .28], [b(1, "inside"), 300, -470, 180, .24], [b(1, "inside", .15), 640, -250, 340, .1]], until=b(1, "inside", .15)),
+  "cast": [C(BOB, 520, 985, 1.0, "bob", st="w", expr=[["B-3", "skeptic"], [b(1, "Lets"), "happy"], [b(1, "shrink"), "surprised"]], beats=[[b(1, "get"), "think", 1.4]], mv=[[b(1, "shrink"), 0, 0, 0, 1], [b(1, "shrink") + .4, 0, 0, 0, .28], [b(1, "inside", -.25), 0, 0, 0, .28], [b(1, "inside"), 300, -470, 180, .24], [b(1, "inside", .15), 640, -250, 340, .1]], until=b(1, "inside", .15)),
            C(BOB, 470, 1000, .8, "in", st="g", turn=.7, look=.9, expr=[["B-3", "surprised"], [b(3, "light"), "happy"]], fx=[[b(3, "glows"), "exclaim", 1.0]], rest="wide", beats=[[b(3, "That"), "present", 1.0]], mv=hop(b(3, "glows")))],
-  "el": [cel, N("machine", 1200, 880, "w", w=1050, text="", val=[["B", 1], ["B>", 1]]),
+  "el": [cel, E("tin", 330, 330, b(1, "metal"), "w", size=.9, val=[["B", 0], ["B>", 0]], until=b(1, "shrink")), E("fig", 540, 330, b(1, "metal", .1), "w", text="?", size=200, color="#ffd23f", until=b(1, "shrink")), N("machine", 1200, 880, "w", w=1050, text="", val=[["B", 1], ["B>", 1]]),
          N("nozzle", 760, 200, "h"), N("tin", 760, 240, "h", at=b(1, "drop", -.5), size=.55, val=[["B", 0], ["B>", 0]], mv=[[b(1, "drop", -.5), 0, 0, 0, .3], [b(1, "drop"), 0, 330, 0, 1], [b(1, "hair", .3), 0, 400, 0, 1]]),
          E("path", 1220, 540, b(1, "thinner"), "h", d="M-60 -700 Q60 -200 -20 200 Q-60 500 40 800", size=250, color="#161616", anim="draw", dur=.35), E("path", 1220, 540, b(1, "thinner"), "h", d="M-60 -700 Q60 -200 -20 200 Q-60 500 40 800", size=226, color="#6b4327", anim="draw", dur=.35),
          E("fig", 1220, 560, b(1, "hair"), "h", text="a hair", size=130, color="#fff8e6"), E("fig", 480, 640, b(1, "tin", .1), "h", text="tin", size=120, color="#d5dbe3"),
          N("gun", 270, 560, "d", text="LASER", mv=[[hit1, 0, 0], [hit1 + .07, -34, 0], [hit1 + .3, 0, 0], [hit2, 0, 0], [hit2 + .07, -34, 0], [hit2 + .3, 0, 0]]),
-         N("laser", 390, 560, "d", to=[600, 0], w=70, val=[[hit1 - .02, 0], [hit1 + .04, 1], [hit1 + .22, 1], [hit1 + .3, 0], [hit2 - .02, 0], [hit2 + .04, 1.6], [hit2 + .34, 1.6], [hit2 + .45, 0]]),
-         N("tin", 1060, 560, "d", size=1.15, val=[[hit1 + .03, 0], [b(2, "goes"), .12], [b(2, "flat", .12), 1], [hit2 + .05, 1], [b(2, "explodes"), 1.05], [b(2, "explodes") + .22, 2]], mv=[[hit1 + .03, 0, 0], [b(2, "flat", .12), 26, 0]]),
+         N("laser", 390, 560, "d", to=[600, 0], w=70, val=[[hit1 - .02, 0], [hit1 + .04, 1], [hit1 + .22, 1], [hit1 + .3, 0], [hit2 - .02, 0], [hit2 + .04, 1], [boom - .1, 1], [boom, 1.6], [boom + .25, 1.6], [boom + .36, 0]]),
+         N("tin", 1060, 560, "d", size=1.15, val=[[hit1 + .03, 0], [b(2, "goes"), .12], [b(2, "flat", .12), 1], [hit2 + .05, 1], [b(2, "explodes"), 1.05], [b(2, "explodes") + .22, 2]], mv=[[hit1 + .03, 0, 0], [b(2, "flat", .12), 26, 0], *[[round(hit2 + .1 + i * .1, 3), 26 + (i % 2) * 8, 0] for i in range(int((boom - hit2 - .1) / .1))], [boom, 26, 0]]),
          E("fig", 560, 900, hit1, "d", text="1", size=190, color="#ff8a95", until=hit2 - .1), E("fig", 1420, 880, b(2, "flat"), "d", text="flat", size=150, color="#fff8e6", until=hit2 - .1), E("fig", 560, 900, hit2, "d", text="2", size=190, color="#ff8a95"),
          N("sun7", 470, 540, "s"), N("heat", 830, 960, "s", h=760, val=[["B", .026], ["B>", .026]], fill="#ff9f1c"), N("tin", 1420, 540, "s", size=.62, val=[["B", 2], ["B>", 2]]),
          N("heat", 1130, 960, "s", h=760, val=[[b(2, "nearly"), .026], [b(2, "hotter", .1), 1]], fill="#ff5a4d"), E("fig", 1500, 950, b(2, "forty"), "s", text="≈ 40 × hotter", size=78),
          N("tin", 1150, 520, "g", size=1.1, val=[["B", 1], [b(3, "glows"), 1], [b(3, "glows") + .1, 2], [b(3, "light", .9), 2]]), E("fig", 1150, 950, b(3, "light"), "g", text="THE LIGHT", size=150, color="#ffd23f")],
   "ov": [],
   "sx": [[b(1, "shrink"), "SLIDE", .5, .6], [b(1, "inside"), "GULP", .5], [b(1, "drop"), "DRIP", .7], [hit1, "SWITCH", .8, .4], [b(2, "flat"), "STAMP", .4], [hit2, "SWITCH", .9, .4], [b(2, "explodes"), "FIREW", .7, 1.2], [b(3, "glows"), "FIREW", .5, 1.0]],
-  "shots": [csh, S(b.s - .1, "w", [960, 600], "Bob shrinks and jumps in", 1.05), S(b(1, "Here", -.1), "h", [980, 560], "a drop, thinner than a hair", 1.0, push=.06), S(b(2, "First", -.12), "d", [960, 560], "hit 1: flat", 1.05, push=.06),
-            S(b(2, "Second", -.1), "d", [980, 560], "hit 2: flash", 1.12, shake=b(2, "explodes")), S(b(2, "nearly", -.12), "s", [960, 560], "the Sun is the small one", 1.0), S(b(3, "And", -.15), "g", [900, 580], "that glow is the light", 1.05, push=.1)]}
+  "shots": [csh, S(b.s - .1, "w", [960, 600], "Bob shrinks and jumps in", 1.05), S(b(1, "Here", -.1), "h", [980, 560], "a drop, thinner than a hair", 1.0, push=.06), S(b(2, "A", -.12), "d", [960, 560], "hit 1: flat", 1.05, push=.06),
+            S(b(2, "The", -.1), "d", [980, 560], "hit 2: flash", 1.12, shake=b(2, "explodes")), S(b(2, "nearly", -.12), "s", [960, 560], "the Sun is the small one", 1.0), S(b(3, "And", -.15), "g", [900, 580], "that glow is the light", 1.05, push=.1)]}
 BLOCKS = [B0401]
 
 c = B("B04.02")
 B0402 = {"block": "B04.02", "tempo": "fast",
-  "st": [st("s", "chamber"), st("n", "burst", NAVY), st("k", "chamber")],
-  "cast": [C(BOB, 420, 1000, 1.0, "b", st="s", turn=.6, look=.8, expr=[["B-3", "smug"], [c(1, "Now"), "neutral"], [c(1, "speed"), "worried"], [c(2, "One"), "happy"], [c(3, "Fifty"), "surprised"]], beats=[[c(2, "One"), "count", 1.2]], mv=[[c(3, "Fifty"), 0, 0, 0], [c(3, "Fifty") + .1, -50, 0, -14], [c(3, "Fifty") + .5, -20, 0, -6]]),
+  "st": [st("s", "chamber"), st("n", "burst", NAVY), st("rc", "burst", NAVY), st("k", "chamber")],
+  "cast": [C(BOB, 420, 1000, 1.0, "b", st="s", turn=.6, look=.8, expr=[["B-3", "smug"], [c(1, "Now"), "neutral"], [c(1, "speed"), "worried"], [c(2, "One"), "happy"], [c(3, "Fifty"), "surprised"]], beats=[[c(1, "tries"), "think", .9], [c(2, "One"), "count", 1.2]], mv=[[c(3, "Fifty"), 0, 0, 0], [c(3, "Fifty") + .1, -50, 0, -14], [c(3, "Fifty") + .5, -20, 0, -6]]),
            C(BOB, 1420, 1000, 1.0, "bk", st="k", turn=-.4, look=-.6, expr=[["B-3", "neutral"], [c(4, "dark"), "surprised"], [c(4, "No"), "worried"]], fx=[[c(4, "No"), "sweat", 1.6]])],
   "el": [N("nozzle", 1180, 180, "s"), N("stream", 1180, 200, "s", h=1000, val=[["B", 0], [c(3, "Fifty", -.05), 0], [c(3, "Fifty", .3), 1]]), Q(c(2, "One"), c(2, "Two"), 500, 230, "One.", "s", True, size=100), Q(c(2, "Two"), c(3, "Fifty", -.05), 520, 230, "Two…", "s", True, size=100),
          E("fig", 1180, 950, c(3, "Fifty"), "s", text="50,000 drops", size=150, color="#ffd23f", mv=hit(c(3, "Fifty")), front=True),
          E("fig", 960, 300, c(3, "Every"), "n", text="every second", size=170, color="#ffd23f"), E("fig", 560, 640, c(3, "hit"), "n", text="hit 1", size=200, color="#ff8a95"), E("fig", 1360, 640, c(3, "twice", -.05), "n", text="hit 2", size=200, color="#ff8a95"), E("fig", 960, 930, c(3, "twice", .1), "n", text="100,000 shots a second", size=100),
+         E("tin", 400, 500, c(4, "drop"), "rc", size=1.1, val=[["B", 0], ["B>", 0]]), E("fig", 400, 760, c(4, "drop"), "rc", text="1 drop", size=130), E("gun", 860, 500, c(4, "hits"), "rc", text="× 2", mv=[["B", 0, 0], [c(4, "hits") + .5, 0, 0], [c(4, "hits") + .57, -30, 0], [c(4, "hits") + .75, 0, 0]]), E("fig", 940, 760, c(4, "hits"), "rc", text="2 hits", size=130, color="#ff8a95"), E("tin", 1500, 500, c(4, "flash"), "rc", size=.8, val=[["B", 2], ["B>", 2]]), E("fig", 1500, 760, c(4, "flash"), "rc", text="1 flash", size=130, color="#ffd23f"), E("fig", 960, 950, c(4, "trick"), "rc", text="the whole trick", size=100),
          N("stream", 700, 60, "k", h=1000, val=[["B", 1], [c(4, "few"), .7], [c(4, "gets"), .35]], until=c(4, "dark")), N("rect", 960, 540, "k", w=4000, h=2400, fill="#05050c", at=c(4, "dark"), op=.72, anim="fade"), E("fig", 700, 560, c(4, "No"), "k", text="no pressure", size=150, front=True)],
   "ov": [L("source: ZEISS", c(3, "Fifty", .3), c(3, "Every", -.1), y=50)], "sx": [[c(2, "One"), "DRIP", .5], [c(2, "Two"), "DRIP", .5], [c(3, "Fifty"), "FIREW", .5, 1.4], [c(4, "dark"), "SWITCH", .7]],
-  "shots": [S(c.s - .15, "s", [900, 580], "slow drops, he counts", 1.05), S(c(3, "Fifty", -.1), "s", [960, 580], "full speed", 1.0, shake=c(3, "Fifty", .1), push=.08), S(c(3, "Every", -.12), "n", [960, 560], "every second, each one twice", 1.0), S(c(4, "Miss", -.12), "k", [1000, 560], "dark; no pressure (hold)", 1.05, push=.06)]}
+  "shots": [S(c.s - .15, "s", [900, 580], "slow drops, he counts", 1.05), S(c(3, "Fifty", -.1), "s", [960, 580], "full speed", 1.0, shake=c(3, "Fifty", .1), push=.08), S(c(3, "Every", -.12), "n", [960, 560], "every second, each one twice", 1.0), S(c(4, "One", -.12), "rc", [960, 560], "short recap: one drop, two hits, one flash", 1.0, push=.04), S(c(4, "Miss", -.12), "k", [1000, 560], "dark; no pressure (hold)", 1.05, push=.06)]}
 
 d = B("B04.03")
 B0403 = {"block": "B04.03", "tempo": "normal",

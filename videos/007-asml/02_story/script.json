@@ -1,7 +1,7 @@
 {
  "video": "007-asml",
- "version": 6,
- "locked": true,
+ "version": 7,
+ "locked": false,
  "sections": [
   {
    "id": "S01",
@@ -290,12 +290,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about fourteen times shorter. It's called E-U-V, for extreme ultraviolet.",
+       "text": "A chip is a tiny city, and light draws the streets. But light travels in waves. A long wave draws like a fat marker. A short wave draws like a fine pen. The older machines have the marker. This one's wave is about fourteen times shorter. That's the fine pen. It's called E-U-V, for extreme ultraviolet.",
        "facts": [
         "F084"
        ],
        "keywords": [],
-       "words": 45
+       "words": 56
       },
       {
        "id": "L02.02.03",
@@ -868,12 +868,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
+       "text": "How do you get light out of metal? Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
        "facts": [
         "F085"
        ],
        "keywords": [],
-       "words": 18
+       "words": 26
       },
       {
        "id": "L04.01.02",
@@ -881,13 +881,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "First laser hit: the drop goes flat, like a pancake. Second hit: it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
+       "text": "A laser hits it once, and the drop goes flat, like a pancake. The laser hits it again. This time, it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
        "facts": [
         "F085",
         "F022"
        ],
        "keywords": [],
-       "words": 29
+       "words": 37
       },
       {
        "id": "L04.01.03",
@@ -936,10 +936,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Easy enough? Now do it at full speed.",
+       "text": "Easy enough? Now do it at full speed. Bob tries to count the drops.",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 14
       },
       {
        "id": "L04.02.02",
@@ -971,10 +971,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Miss a few, and it gets dark. No pressure.",
+       "text": "One drop, two hits, one flash. That's the whole trick. Miss a few, and it gets dark. No pressure.",
        "facts": [],
        "keywords": [],
-       "words": 9
+       "words": 19
       }
      ]
     },
@@ -1215,12 +1215,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked promising.",
+       "text": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked so promising that the team thought:",
        "facts": [
         "F099"
        ],
        "keywords": [],
-       "words": 23
+       "words": 28
       },
       {
        "id": "L05.02.02",
@@ -1312,13 +1312,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The wall had a number: two hundred and fifty watts. That's enough light to run a chip factory at a decent speed. It took them until 2017.",
+       "text": "So how much light is enough? Two hundred and fifty watts. With that, a chip factory runs at a decent speed. It took them until 2017.",
        "facts": [
         "F076",
         "F100"
        ],
        "keywords": [],
-       "words": 27
+       "words": 26
       },
       {
        "id": "L05.03.02",
@@ -1464,13 +1464,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Let's play. Two lanes, ten mirrors each. On the left, mirrors that send back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+       "text": "Let's play. Send a hundred rays of light down two lanes, with ten mirrors in each. On the left, every mirror sends back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
        "facts": [
         "F025",
         "F026"
        ],
        "keywords": [],
-       "words": 40
+       "words": 49
       },
       {
        "id": "L06.02.02",
@@ -1489,10 +1489,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "But every mirror takes its cut from what's left. Bounce. Bounce. Bounce.",
+       "text": "But every mirror takes its cut from what's left. Then the next one does. And the next.",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 17
       },
       {
        "id": "L06.02.04",
@@ -1500,12 +1500,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
+       "text": "Ten mirrors later, the left lane has almost three rays left. The right lane, barely more than one.",
        "facts": [
         "F065"
        ],
        "keywords": [],
-       "words": 21
+       "words": 18
       },
       {
        "id": "L06.02.05",
@@ -1513,12 +1513,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Five little points. Less than half the light.",
+       "text": "Five little points lost at each mirror. And at the end, less than half the light.",
        "facts": [
         "F065"
        ],
        "keywords": [],
-       "words": 8
+       "words": 16
       },
       {
        "id": "L06.02.06",
@@ -1586,13 +1586,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months.",
+       "text": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months. You can imagine ASML on the phone.",
        "facts": [
         "F032",
         "F034"
        ],
        "keywords": [],
-       "words": 19
+       "words": 26
       },
       {
        "id": "L07.01.02",
@@ -1931,12 +1931,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Japan, 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+       "text": "So where do the years begin? In Japan, in 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
        "facts": [
         "F040"
        ],
        "keywords": [],
-       "words": 17
+       "words": 25
       },
       {
        "id": "L08.01.02",
@@ -2262,12 +2262,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In 1996, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
+       "text": "But ideas cost money, and the money's about to stop. In 1996, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
        "facts": [
         "F041"
        ],
        "keywords": [],
-       "words": 38
+       "words": 48
       },
       {
        "id": "L09.03.02",
@@ -2275,12 +2275,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ.",
+       "text": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ. Then somebody much smaller comes to the door.",
        "facts": [
         "F043"
        ],
        "keywords": [],
-       "words": 29
+       "words": 37
       }
      ]
     },
@@ -2506,12 +2506,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Nine more years.",
+       "text": "Only nine more years, and it'll be in a phone.",
        "facts": [
         "F083"
        ],
        "keywords": [],
-       "words": 3
+       "words": 10
       }
      ]
     },
@@ -2997,10 +2997,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "The machine from before. The one with the marker.",
+       "text": "It's the older kind of machine. The one that draws with a marker.",
        "facts": [],
        "keywords": [],
-       "words": 9
+       "words": 13
       },
       {
        "id": "L12.01.02",
@@ -3176,13 +3176,13 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Five is not a hundred and thirty. But five is not zero.",
+       "text": "Five machines is not a hundred and thirty. But five is not zero.",
        "facts": [
         "F049",
         "F050"
        ],
        "keywords": [],
-       "words": 12
+       "words": 13
       },
       {
        "id": "L12.03.05",
@@ -3316,10 +3316,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And he's right. Bob isn't inventing. He's seen the finished cake.",
+       "text": "Fair point. Bob isn't inventing. He's seen the finished cake.",
        "facts": [],
        "keywords": [],
-       "words": 11
+       "words": 10
       },
       {
        "id": "L13.02.03",
@@ -3561,10 +3561,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Take away one friend, and even the original falls down.",
+       "text": "And take away one friend, just Zeiss, and even the original falls down.",
        "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 13
       }
      ]
     },
@@ -3634,9 +3634,9 @@
   }
  ],
  "stats": {
-  "words": 2783,
+  "words": 2896,
   "dialogue_share": 0.011,
-  "est_duration_s": 1100.625,
+  "est_duration_s": 1143.0,
   "wpm_used": 160
  }
 }

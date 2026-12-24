@@ -34,7 +34,7 @@
 **B02.02**
 
 - `L02.02.01` (question) Elle fait quoi ? Elle imprime. Avec de la lumière.
-- `L02.02.02` (calme) Une puce, c'est une ville minuscule, et la lumière en dessine les rues. La lumière voyage en vagues : plus la vague est courte, plus le stylo est fin. Les anciennes machines dessinent au marqueur. Ici, la vague est environ quatorze fois plus courte. On l'appelle E-U-V, pour extrême ultraviolet.
+- `L02.02.02` (calme) Une puce, c'est une ville minuscule, et la lumière en dessine les rues. Mais la lumière voyage en vagues. Une vague longue dessine comme un gros marqueur. Une vague courte, comme un stylo fin. Les anciennes machines ont le marqueur. Ici, la vague est environ quatorze fois plus courte. C'est le stylo fin. Ça s'appelle l'E-U-V, pour ultraviolet extrême.
 - `L02.02.03` (calme) Une lumière plus fine, des rues plus fines, plus de ville sur la même puce. Sans elle, pas de meilleures puces chez Nvidia ou Apple.
 - `L02.02.04` (tension) Donc, le stylo fin donne les téléphones les plus rapides, l'IA la plus maligne, les armes les plus futées. Voilà pourquoi des gouvernements s'intéressent à une imprimante.
 
@@ -90,16 +90,16 @@
 
 **B04.01**
 
-- `L04.01.01` (calme) Rétrécissons Bob, et entrons. Voici une goutte d'étain fondu, bien plus fine qu'un cheveu.
-- `L04.01.02` (calme) Premier coup de laser : la goutte s'aplatit, comme une crêpe. Deuxième coup : elle explose en une boule de gaz, presque quarante fois plus chaude que la surface du Soleil.
+- `L04.01.01` (calme) Comment tirer de la lumière d'un métal ? Rétrécissons Bob, et entrons. Voici une goutte d'étain fondu, bien plus fine qu'un cheveu.
+- `L04.01.02` (calme) Un laser la touche une fois, et la goutte s'aplatit, comme une crêpe. Le laser la touche encore. Cette fois, elle explose en une boule de gaz, presque quarante fois plus chaude que la surface du Soleil.
 - `L04.01.03` (révélation) Et pendant un instant, ça brille. Cette lueur, c'est la lumière.
 
 **B04.02**
 
-- `L04.02.01` (question) Facile ? Maintenant, à pleine vitesse.
+- `L04.02.01` (question) Facile ? Maintenant, à pleine vitesse. Bob essaie de compter les gouttes.
 - `L04.02.02` (calme · narrateur, voix plus grave) « Un. Deux… »
 - `L04.02.03` (révélation) Cinquante mille gouttes. Chaque seconde. Et chacune, il faut la toucher deux fois.
-- `L04.02.04` (ironie) Ratez-en quelques-unes, et il fait noir. Sans pression.
+- `L04.02.04` (ironie) Une goutte, deux coups, un éclair. Voilà toute l'astuce. Ratez-en quelques-unes, et il fait noir. Sans pression.
 
 **B04.03**
 
@@ -124,7 +124,7 @@
 
 **B05.02**
 
-- `L05.02.01` (calme) Mais ASML a déjà misé sur une meilleure lampe, celle d'une société de San Diego : Cymer. Les premiers essais semblaient prometteurs.
+- `L05.02.01` (calme) Mais ASML a déjà misé sur une meilleure lampe, celle d'une société de San Diego : Cymer. Les premiers essais semblaient si prometteurs que l'équipe s'est dit :
 - `L05.02.02` (calme · narrateur, voix plus grave) « C'est peut-être moins dur que prévu. »
 - `L05.02.03` (ironie) Et voici la fin de la phrase.
 - `L05.02.04` (révélation · narrateur, voix plus grave) « Et là, on s'est bien trompés. »
@@ -132,7 +132,7 @@
 
 **B05.03**
 
-- `L05.03.01` (calme) Le mur avait un chiffre : deux cent cinquante watts. De quoi faire tourner une usine de puces à un bon rythme. Il leur a fallu jusqu'en deux mille dix-sept.
+- `L05.03.01` (calme) Alors, combien de lumière faut-il ? Deux cent cinquante watts. Avec ça, une usine de puces tourne à un bon rythme. Il leur a fallu jusqu'en deux mille dix-sept.
 - `L05.03.02` (révélation) Et la Chine ? Les meilleures lumières de laboratoire connues là-bas atteignent cent à cent cinquante. Pour la machine de Bob, on ne connaît pas le chiffre.
 - `L05.03.03` (ironie) Alors Bob court vers la ligne d'arrivée. Qui bouge sans arrêt. ASML est à environ six cents, et a montré mille en test.
 - `L05.03.04` (tension) Bon. Disons que Bob a sa lumière. Maintenant, il doit la transporter. Et cette lumière déteste tout.
@@ -148,11 +148,11 @@
 
 **B06.02**
 
-- `L06.02.01` (calme) On joue. Deux pistes, dix miroirs chacune. À gauche, des miroirs qui renvoient soixante-dix pour cent, à peu près le mieux que permet la physique. À droite, soixante-cinq. C'est ce qu'un institut chinois aurait atteint. On ne sait pas si Bob a ceux-là.
+- `L06.02.01` (calme) On joue. Envoyez cent rayons de lumière sur deux pistes, avec dix miroirs chacune. À gauche, chaque miroir renvoie soixante-dix pour cent, à peu près le mieux que permet la physique. À droite, soixante-cinq. C'est ce qu'un institut chinois aurait atteint. On ne sait pas si Bob a ceux-là.
 - `L06.02.02` (ironie) Cinq petits points. À l'école, ça ne se verrait même pas.
-- `L06.02.03` (tension) Mais chaque miroir prend sa part sur ce qui reste. Rebond. Rebond. Rebond.
-- `L06.02.04` (révélation) Dix miroirs plus tard, sur cent rayons, la piste de gauche en garde presque trois. Celle de droite, à peine plus d'un.
-- `L06.02.05` (révélation) Cinq petits points. Moins de la moitié de la lumière.
+- `L06.02.03` (tension) Mais chaque miroir prend sa part sur ce qui reste. Puis le suivant. Puis encore le suivant.
+- `L06.02.04` (révélation) Dix miroirs plus tard, il reste presque trois rayons à gauche. À droite, à peine plus d'un.
+- `L06.02.05` (révélation) Cinq petits points de moins à chaque miroir. Et à la fin, moins de la moitié de la lumière.
 - `L06.02.06` (question) Qui fabrique des miroirs aussi bons ? Une seule entreprise. Et pas ASML.
 
 
@@ -160,7 +160,7 @@
 
 **B07.01**
 
-- `L07.01.01` (calme) Voici Zeiss, en Allemagne. Le seul fournisseur des miroirs des machines E-U-V d'ASML. Un seul miroir prend des mois.
+- `L07.01.01` (calme) Voici Zeiss, en Allemagne. Le seul fournisseur des miroirs des machines E-U-V d'ASML. Un seul miroir prend des mois. Vous imaginez ASML au téléphone.
 - `L07.01.02` (question · narrateur, voix plus grave) « C'est fini ? »
 - `L07.01.03` (calme · narrateur, voix plus grave) « Non. »
 - `L07.01.04` (calme) Trois mois plus tard.
@@ -193,7 +193,7 @@
 
 **B08.01**
 
-- `L08.01.01` (calme) Japon, mille neuf cent quatre-vingt-cinq. Un chercheur vient d'imprimer une image avec ce genre de lumière, renvoyée par des miroirs.
+- `L08.01.01` (calme) Alors, où commencent les années ? Au Japon, en mille neuf cent quatre-vingt-cinq. Un chercheur vient d'imprimer une image avec ce genre de lumière, renvoyée par des miroirs.
 - `L08.01.02` (révélation) Hiroo Kinoshita.
 - `L08.01.03` (ironie) Il la montre à ses collègues. Ils sont, je cite, « peu disposés à y croire ».
 - `L08.01.04` (calme) C'est l'une des premières briques de toute l'histoire. Et elle est japonaise.
@@ -224,8 +224,8 @@
 
 **B09.03**
 
-- `L09.03.01` (calme) En mille neuf cent quatre-vingt-seize, le Congrès américain vote la fin du financement. Intel veut ces puces. Alors, avec quelques autres, il met environ deux cent cinquante millions de dollars, et ouvre une sorte de club privé.
-- `L09.03.02` (tension) Deux géants se garent devant. Canon est bloqué par le gouvernement américain. Japonais, donc un rival pour Washington. Nikon reste dehors aussi. Refusé, ou pas intéressé ? Les récits divergent.
+- `L09.03.01` (calme) Mais une idée, ça coûte, et l'argent va s'arrêter. En mille neuf cent quatre-vingt-seize, le Congrès américain vote la fin du financement. Intel veut ces puces. Alors, avec quelques autres, il met environ deux cent cinquante millions de dollars, et ouvre une sorte de club privé.
+- `L09.03.02` (tension) Deux géants se garent devant. Canon est bloqué par le gouvernement américain. Japonais, donc un rival pour Washington. Nikon reste dehors aussi. Refusé, ou pas intéressé ? Les récits divergent. Puis quelqu'un de bien plus petit se présente à la porte.
 
 **B09.04**
 
@@ -249,7 +249,7 @@
 **B10.02**
 
 - `L10.02.01` (révélation) Veille de Noël deux mille dix. Dans l'usine d'un client, une des machines produit sa première lumière. Ça y est. Ils ont réussi !
-- `L10.02.02` (ironie) Encore neuf ans.
+- `L10.02.02` (ironie) Plus que neuf ans, et ce sera dans un téléphone.
 
 **B10.03**
 
@@ -297,7 +297,7 @@
 
 **B12.01**
 
-- `L12.01.01` (révélation) La machine d'avant. Celle au marqueur.
+- `L12.01.01` (révélation) C'est la machine d'avant. Celle qui dessine au marqueur.
 - `L12.01.02` (calme · journaliste, voix féminine) En juillet deux mille vingt-six, The Information rapporte qu'une entreprise de Shanghai a commencé à en fabriquer. Environ cinq cette année. Environ vingt l'an prochain.
 - `L12.01.03` (calme) Ce n'est pas le stylo fin. Mais la plupart des puces de votre voiture ou de votre machine à laver n'en ont jamais eu besoin.
 
@@ -313,7 +313,7 @@
 - `L12.03.01` (tension) Le jour où la nouvelle du marqueur de Bob tombe, l'action d'ASML perd environ huit pour cent.
 - `L12.03.02` (calme) Puis ASML se relève, époussette son costume, et ouvre le garage. Elle prévoit d'en livrer environ cent trente de ce type en deux mille vingt-six.
 - `L12.03.03` (ironie) Et si vous regardez sous celles de Bob, certaines pièces clés viendraient encore du Japon.
-- `L12.03.04` (révélation) Cinq, ce n'est pas cent trente. Mais cinq, ce n'est pas zéro.
+- `L12.03.04` (révélation) Cinq machines, ce n'est pas cent trente. Mais cinq, ce n'est pas zéro.
 - `L12.03.05` (question) Alors, s'il sait copier le marqueur, quand aura-t-il le stylo ?
 
 
@@ -328,7 +328,7 @@
 **B13.02**
 
 - `L13.02.01` (ironie · narrateur, voix plus grave) « Des décennies ? Pff. Personne ne part de zéro. »
-- `L13.02.02` (calme) Et il a raison. Bob n'invente pas. Il a vu le gâteau fini.
+- `L13.02.02` (calme) Pas faux. Bob n'invente pas. Il a vu le gâteau fini.
 - `L13.02.03` (calme) Un ancien ingénieur d'ASML, devenu analyste, dit la même chose.
 - `L13.02.04` (calme · narrateur, voix plus grave) « Aucun doute, c'est techniquement faisable, c'est juste une question de calendrier. »
 
@@ -355,7 +355,7 @@
 **B15.01**
 
 - `L15.01.01` (calme) Retour à la boîte. Pourquoi la Chine ne peut-elle pas encore copier ASML ? Il manque toujours trois briques. Une lumière qui a mis des années à devenir forte. Des miroirs qu'une seule entreprise fabrique. Et toutes les années qu'il a fallu à des milliers de gens pour tout assembler.
-- `L15.01.02` (tension) Retirez un seul ami, et même l'original s'écroule.
+- `L15.01.02` (tension) Et enlevez un seul ami, juste Zeiss, et même l'original s'écroule.
 
 **B15.02**
 

@@ -22,7 +22,7 @@ B1302 = {"block": "B13.02", "tempo": "normal",
          N("path", 1240, 560, "w", d="M-430 -300 H430 V300 H-430Z", fill="#fff3cf", size=16), N("cake7", 1240, 840, "w", w=460, text="ASML", val=[["B", 5], ["B>", 5]], at=b(2, "seen"), anim="pop"), E("tag", 1420, 420, b(2, "finished"), "w", text="finished", size=84, front=True),
          E("binoc", 760, 560, b(3, "analyst"), "a", front=True, mv=[["B", 0, 0, 0, 1.4]]), E("sign", 960, 230, b(4, "feasible"), "a", text="feasible", w=560, h=150, size=110, until=b(4, "its", -.05)), E("sign", 960, 230, b(4, "question"), "a", text="a question of timeline", w=900, h=150, size=100), E("tag", 900, 760, b(3, "former"), "a", text="ex-ASML", size=66, front=True)],
   "ov": [L("Jeff Koch, SemiAnalysis, former ASML engineer", b(4, "No"), b.e + .4)], "sx": [[b.s, "CHEW", .3, 1.4]],
-  "shots": [S(b.s - .2, "p", [960, 560], "the unimpressed one, with popcorn", 1.05, push=.04), S(b(2, "And", -.12), "w", [960, 580], "he has seen the finished cake", 1.02), S(b(3, "A", -.12), "a", [960, 560], "the analyst agrees", 1.05, push=.04), S(b(4, "No", -.12), "a", [960, 520], "feasible: a question of time", 1.2, push=.05)]}
+  "shots": [S(b.s - .2, "p", [960, 560], "the unimpressed one, with popcorn", 1.05, push=.04), S(b(2, "Fair", -.12), "w", [960, 580], "he has seen the finished cake", 1.02), S(b(3, "A", -.12), "a", [960, 560], "the analyst agrees", 1.05, push=.04), S(b(4, "No", -.12), "a", [960, 520], "feasible: a question of time", 1.2, push=.05)]}
 
 c = B("B13.03")
 B1303 = {"block": "B13.03", "tempo": "normal",

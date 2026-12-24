@@ -1,14 +1,14 @@
 {
  "video": "007-asml",
- "stage": "V3_text_pending",
+ "stage": "block_C_voice_v3",
  "locks": {
   "facts": 6,
-  "script": 6,
+  "script": 7,
   "audio": 1,
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: OK on 20 rewritten lines (views/narration_sans_son_fr.md); sound or not in the final",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,

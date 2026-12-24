@@ -12,7 +12,7 @@ L02.01.01 | 0.45 | same idea, joke coming | is asml=0.35
 L02.01.02 | 0.9 | key figure | well=0.45
 L02.01.03 | - | | delivery=0.55
 L02.02.01 | 0.4 | same idea | it do=0.5 ; prints=0.35
-L02.02.02 | 0.55 | new idea | the streets=0.5 ; the pen=0.5 ; a marker=0.4 ; times shorter=0.7
+L02.02.02 | 0.55 | new idea | the streets=0.5 ; in waves=0.5 ; fat marker=0.35 ; fine pen=0.55 ; the marker=0.4 ; times shorter=0.4 ; fine pen=0.6
 L02.02.03 | 0.5 | new idea | same chip=0.45
 L02.02.04 | - | | weapons=0.55
 L02.03.01 | 0.35 | he waits for the no |
@@ -41,13 +41,13 @@ L03.03.04 | - | | either=0.35 ; reuters reports=0.45 ; the weekend=0.75
 L03.04.01 | 0.6 | new idea | it worked=0.5 ; partly=0.65 ; finished=0.4
 L03.04.02 | 0.6 | new idea | in it=0.55 ; a light=0.45 ; a mirror=0.45
 L03.04.03 | - | | the light=0.35 ; a bulb=0.45
-L04.01.01 | 0.45 | same idea | go inside=0.45
-L04.01.02 | 0.7 | hold before the glow | a pancake=0.6
+L04.01.01 | 0.45 | same idea | of metal=0.7 ; go inside=0.45
+L04.01.02 | 0.7 | hold before the glow | a pancake=0.5 ; it again=0.45
 L04.01.03 | - | | it glows=0.55
-L04.02.01 | 0.5 | he starts to count | enough=0.4
+L04.02.01 | 0.5 | he starts to count | enough=0.4 ; full speed=0.45
 L04.02.02 | 0.35 | cut off |
 L04.02.03 | 0.7 | key figure | drops=0.55 ; every second=0.6 | 0.93
-L04.02.04 | - | | gets dark=0.55
+L04.02.04 | - | | one flash=0.4 ; whole trick=0.6 ; gets dark=0.55
 L04.03.01 | 0.5 | image coming | problem=0.4 ; it splashes=0.45
 L04.03.02 | 0.75 | joke, reaction |
 L04.03.03 | - | | microscopic=0.35 ; less splash=0.5 ; to learn=0.6 ; machine=0.3
@@ -62,20 +62,20 @@ L05.02.02 | 0.55 | hope, held |
 L05.02.03 | 0.45 | before the fall |
 L05.02.04 | 0.9 | punchline |
 L05.02.05 | - | |
-L05.03.01 | 0.6 | new idea | fifty watts=0.65 ; decent speed=0.4
+L05.03.01 | 0.6 | new idea | is enough=0.55 ; fifty watts=0.65 ; decent speed=0.4
 L05.03.02 | 0.6 | key figure | china=0.5 ; and fifty=0.5
 L05.03.03 | 0.6 | new idea | keeps moving=0.5
 L05.03.04 | - | | fine=0.35 ; his light=0.4 ; carry it=0.5
 L06.01.01 | 0.45 | same idea | swallows it=0.4 ; a lens=0.35
 L06.01.02 | 0.75 | joke, reaction |
 L06.01.03 | - | | use mirrors=0.4 ; bathroom mirrors=0.4 ; thin layers=0.55
-L06.02.01 | 0.7 | before the joke | lets play=0.45 ; mirrors each=0.55 ; physics allows=0.55 ; sixty five=0.5 ; reached=0.35
+L06.02.01 | 0.7 | before the joke | lets play=0.45 ; in each=0.55 ; physics allows=0.55 ; sixty five=0.5 ; reached=0.35
 L06.02.02 | 0.7 | joke, reaction | little points=0.5
-L06.02.03 | 0.6 | the bounces run | whats left=0.55
-L06.02.04 | 1.0 | key figure | almost three=0.65 | 0.95
-L06.02.05 | 0.8 | key figure | little points=0.55
+L06.02.03 | 0.6 | the bounces run | whats left=0.5 ; one does=0.4
+L06.02.04 | 0.9 | key figure | rays left=0.6
+L06.02.05 | 0.8 | key figure | each mirror=0.5
 L06.02.06 | - | | that good=0.8 ; one company=0.55
-L07.01.01 | 0.5 | the scene starts | in germany=0.4 ; machines=0.5
+L07.01.01 | 0.5 | the scene starts | in germany=0.4 ; machines=0.5 ; takes months=0.55
 L07.01.02 | 0.3 | quick reply |
 L07.01.03 | 0.7 | time passes |
 L07.01.04 | 0.4 | same idea |
@@ -93,7 +93,7 @@ L07.04.01 | 0.6 | turn | be enough=0.4 ; forty five=0.4 ; the soviets=0.45
 L07.04.02 | 0.6 | new idea | the people=0.55
 L07.04.03 | 0.8 | joke, reaction | lovely=0.45
 L07.04.04 | - | | third hole=0.45 ; or buy=0.65
-L08.01.01 | 0.8 | before the name | eighty five=0.4
+L08.01.01 | 0.8 | before the name | years begin=0.6 ; eighty five=0.4
 L08.01.02 | 0.9 | badge hold |
 L08.01.03 | 0.6 | reaction | colleagues=0.4
 L08.01.04 | - | | whole story=0.55
@@ -109,8 +109,8 @@ L09.02.02 | 0.6 | eyes to the ceiling |
 L09.02.03 | 0.8 | joke, reaction |
 L09.02.04 | 0.6 | new idea | into it=0.4 ; philips pays=0.55
 L09.02.05 | - | | it was=0.55
-L09.03.01 | 0.6 | new idea | the research=0.5 ; those chips=0.4
-L09.03.02 | - | | pull up=0.45 ; american government=0.4 ; a rival=0.5 ; out too=0.4 ; interested=0.5
+L09.03.01 | 0.6 | new idea | to stop=0.6 ; the research=0.5 ; those chips=0.4
+L09.03.02 | - | | pull up=0.45 ; american government=0.4 ; a rival=0.5 ; out too=0.4 ; interested=0.5 ; accounts differ=0.65
 L09.04.01 | 0.25 | quick reply |
 L09.04.02 | 0.4 | he looks at the shoes |
 L09.04.03 | 0.6 | hold before the turn |
@@ -146,7 +146,7 @@ L11.03.02 | 0.75 | joke, reaction | she could=0.5
 L11.03.03 | 0.35 | the quote completes it | more seriously=0.4
 L11.03.04 | 0.8 | turn |
 L11.03.05 | - | | that it=0.45 ; copy anything=0.6 ; careful=0.55
-L12.01.01 | 0.55 | new voice | from before=0.45
+L12.01.01 | 0.55 | new voice | of machine=0.45
 L12.01.02 | 0.55 | new idea | making them=0.5 ; five this year=0.45
 L12.01.03 | - | | fine pen=0.45
 L12.02.01 | 0.5 | same idea | fat marker=0.6 ; actually=0.5 ; second street=0.55
@@ -162,7 +162,7 @@ L13.01.01 | 0.5 | same idea | has one=0.55
 L13.01.02 | 0.55 | joke coming | in public=0.4
 L13.01.03 | - | | to lose=0.55
 L13.02.01 | 0.45 | answer | decades=0.35 ; please=0.4
-L13.02.02 | 0.5 | same idea | hes right=0.4 ; inventing=0.35
+L13.02.02 | 0.5 | same idea | fair point=0.4 ; inventing=0.35
 L13.02.03 | 0.4 | quote follows |
 L13.02.04 | - | |
 L13.03.01 | 0.6 | new idea | what timeline=0.5 ; reuters reports=0.5

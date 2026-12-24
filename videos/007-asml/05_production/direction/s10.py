@@ -19,9 +19,9 @@ B1002 = {"block": "B10.02", "tempo": "normal",
   "st": [st("s", "streets", ("#232a57", "#c9d6e2")), st("n", "burst", NAVY)],
   "cast": [C(AS, 480, 985, 1.0, "a", st="s", turn=.5, look=.7, expr=[["B-3", "neutral"], [b(1, "light"), "laugh"]], beats=[[b(1, "done"), "cheer", 1.4]], mv=hop(b(1, "light"), b(1, "done"), h=60)), P(31, 250, 985, .95, "c", st="s", hair="short", turn=.5, look=.7, expr=[["B-3", "neutral"], [b(1, "light"), "laugh"]], mv=[[b(1, "Thats"), 0, 0], [b(1, "Thats") + .3, 90, 0]])],
   "el": [N("snow", 960, 540, "s", front=True), E("day", 960, 270, b(1, "Christmas"), "s", text="24", sub="DECEMBER 2010", size=150, until=b(1, "Thats", -.12)), N("paperhat", 480, 470, "s", at=b(1, "customers"), front=True), N("machine", 1360, 900, "s", w=860, text="ASML", val=[[b(1, "makes"), 0], [b(1, "light"), 1]]), N("splashx", 1360, 520, "s", val=[[b(1, "light"), .02], [b(1, "light") + 1.4, 1]], size=1.4, n=26),
-         N("nines", 960, 640, "n", size=1.0, val=[["B", 0], [b(2, "Nine", -.1), 0], [b(2, "Nine", .1), 9]], mv=[["B", 0, 0, 0, 1.25]]), E("fig", 960, 220, b(2, "more"), "n", text="9 more years", size=170)],
-  "ov": [L("source: ASML", b(1, "customers"), b(1, "Thats"))], "sx": [[b(1, "light"), "CHEER", .6, 1.6], [b(1, "done"), "CORK", .6], [b(2, "Nine"), "SCRATCH", .5]],
-  "shots": [S(b.s - .2, "s", [960, 580], "Christmas Eve: first light", 1.02, shake=b(1, "light")), S(b(1, "Thats", -.12), "s", [640, 640], "they've done it!", 1.5, tempo="fast"), S(b(2, "Nine", -.2), "n", [960, 560], "nine fingers (hold)", 1.0, push=.05)]}
+         N("nines", 960, 640, "n", size=1.0, val=[["B", 0], [b(2, "nine", -.1), 0], [b(2, "nine", .1), 9]], mv=[["B", 0, 0, 0, 1.25]]), E("fig", 960, 220, b(2, "more"), "n", text="9 more years", size=170), E("ic7", 1640, 640, b(2, "phone"), "n", text="phone", size=1.7)],
+  "ov": [L("source: ASML", b(1, "customers"), b(1, "Thats"))], "sx": [[b(1, "light"), "CHEER", .6, 1.6], [b(1, "done"), "CORK", .6], [b(2, "nine"), "SCRATCH", .5]],
+  "shots": [S(b.s - .2, "s", [960, 580], "Christmas Eve: first light", 1.02, shake=b(1, "light")), S(b(1, "Thats", -.12), "s", [640, 640], "they've done it!", 1.5, tempo="fast"), S(b(2, "Only", -.12), "n", [960, 560], "nine fingers (hold)", 1.0, push=.05)]}
 
 c = B("B10.03")
 B1003 = {"block": "B10.03", "tempo": "normal",

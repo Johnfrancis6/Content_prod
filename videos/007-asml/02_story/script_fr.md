@@ -33,7 +33,7 @@
 **À l'image :** ASML dessine une ville minuscule sur un disque brillant. Au gros marqueur, les rues se mélangent. Au stylo très fin, tout est net.
 
 - Elle fait quoi ? Elle imprime. Avec de la lumière.
-- Une puce, c'est une ville minuscule, et la lumière en dessine les rues. La lumière voyage en vagues, et plus la vague est courte, plus le stylo est fin. Les anciennes machines dessinent au marqueur. Ici, la vague est environ quatorze fois plus courte. On l'appelle E-U-V, pour extrême ultraviolet.
+- Une puce, c'est une ville minuscule, et la lumière en dessine les rues. Mais la lumière voyage en vagues. Une vague longue dessine comme un gros marqueur. Une vague courte, comme un stylo fin. Les anciennes machines ont le marqueur. Ici, la vague est environ quatorze fois plus courte. C'est le stylo fin. Ça s'appelle l'E-U-V, pour ultraviolet extrême.
 - Une lumière plus fine, des rues plus fines, plus de ville sur la même puce. Les meilleures puces de Nvidia et d'Apple sont impossibles à fabriquer sans elle.
 - Donc, celui qui a le stylo fin a les téléphones les plus rapides, l'IA la plus maligne et les armes les plus futées. Voilà pourquoi des gouvernements s'intéressent à une imprimante.
 
@@ -89,16 +89,16 @@
 
 **À l'image :** Bob rétrécit et tombe dans la machine. Une goutte d'étain passe au ralenti. Premier laser : elle s'aplatit. Deuxième : un éclair. Les cheveux de Bob fument.
 
-- Rétrécissons Bob, et entrons. Voici une goutte d'étain fondu, bien plus fine qu'un cheveu.
-- Premier coup de laser : la goutte s'aplatit, comme une crêpe. Deuxième coup : elle explose en une boule de gaz, presque quarante fois plus chaude que la surface du Soleil.
+- Comment tirer de la lumière d'un métal ? Rétrécissons Bob, et entrons. Voici une goutte d'étain fondu, bien plus fine qu'un cheveu.
+- Un laser la touche une fois, et la goutte s'aplatit, comme une crêpe. Le laser la touche encore. Cette fois, elle explose en une boule de gaz, presque quarante fois plus chaude que la surface du Soleil.
 - Et pendant un instant, ça brille. Cette lueur, c'est la lumière.
 
 **À l'image :** Bob compte sur ses doigts. Vitesse réelle : les gouttes deviennent une ligne de feu. Il abandonne.
 
-- Facile ? Maintenant, à pleine vitesse.
+- Facile ? Maintenant, à pleine vitesse. Bob essaie de compter les gouttes.
 - « Un. Deux… » (inventé)
 - Cinquante mille gouttes. Chaque seconde. Et chacune, il faut la toucher deux fois.
-- Ratez-en quelques-unes, et il fait noir. Sans pression.
+- Une goutte, deux coups, un éclair. Voilà toute l'astuce. Ratez-en quelques-unes, et il fait noir. Sans pression.
 
 **À l'image :** Bob fait frire des œufs devant un tableau de musée. Ça éclabousse. Le tableau devient un miroir couvert de petites taches d'étain.
 
@@ -122,7 +122,7 @@
 
 **À l'image :** une belle lampe dans une vitrine de San Diego. Premier essai : jolie lueur, sourires. Puis fumée, étincelles, extincteur. À la fin, ASML achète tout le magasin, vendeur compris.
 
-- À ce moment-là, ASML a déjà misé sur une meilleure lampe, celle d'une société de San Diego : Cymer. Les premiers essais semblaient prometteurs.
+- Mais ASML a déjà misé sur une meilleure lampe, celle d'une société de San Diego : Cymer. Les premiers essais semblaient si prometteurs que l'équipe s'est dit :
 - « Peut-être que ce n'est pas aussi dur qu'on le pensait. » (citation réelle, Danny Brown, ASML)
 - Et voici comment cette phrase se termine.
 - « Et là, on s'est bien trompés. » (citation réelle : « And boy, we were wrong »)
@@ -130,7 +130,7 @@
 
 **À l'image :** l'aiguille monte à 250 watts, la salle met ses lunettes de soleil. Puis une piste de course : Bob sprinte, ASML prend la ligne d'arrivée sous son bras et la déplace.
 
-- Le mur avait un chiffre : deux cent cinquante watts. Assez de lumière pour faire tourner une usine de puces à un bon rythme. Il leur a fallu jusqu'en 2017.
+- Alors, combien de lumière faut-il ? Deux cent cinquante watts. Avec ça, une usine de puces tourne à un bon rythme. Il leur a fallu jusqu'en deux mille dix-sept.
 - Et la Chine ? Les meilleures lumières de laboratoire connues là-bas atteignent cent à cent cinquante. Pour la machine de Bob, on ne connaît pas le chiffre.
 - Alors Bob court vers la ligne d'arrivée. Qui n'arrête pas de bouger. ASML est à environ six cents aujourd'hui, et a montré mille en test.
 - Bon. Disons que Bob a sa lumière. Maintenant, il doit la transporter. Et cette lumière déteste tout.
@@ -147,18 +147,18 @@
 
 **À l'image :** deux pistes de dix miroirs : 70 % à gauche, 65 % à droite. Bob hausse les épaules. À chaque miroir, un petit péage prend sa part et dit merci.
 
-- On joue. Deux pistes, dix miroirs chacune. À gauche, des miroirs qui renvoient soixante-dix pour cent, à peu près le mieux que permet la physique. À droite, soixante-cinq. C'est ce qu'un institut chinois aurait atteint. On ne sait pas si Bob a ceux-là.
+- On joue. Envoyez cent rayons de lumière sur deux pistes, avec dix miroirs chacune. À gauche, chaque miroir renvoie soixante-dix pour cent, à peu près le mieux que permet la physique. À droite, soixante-cinq. C'est ce qu'un institut chinois aurait atteint. On ne sait pas si Bob a ceux-là.
 - Cinq petits points. À l'école, personne ne verrait la différence.
-- Mais chaque miroir prend sa part sur ce qui reste. Rebond. Rebond. Rebond.
-- Dix miroirs plus tard, sur cent rayons, la piste de gauche en garde presque trois. Celle de droite, à peine plus d'un.
-- Cinq petits points. Moins de la moitié de la lumière.
+- Mais chaque miroir prend sa part sur ce qui reste. Puis le suivant. Puis encore le suivant.
+- Dix miroirs plus tard, il reste presque trois rayons à gauche. À droite, à peine plus d'un.
+- Cinq petits points de moins à chaque miroir. Et à la fin, moins de la moitié de la lumière.
 - Alors, qui fabrique des miroirs aussi bons ? Une seule entreprise. Et ce n'est pas ASML.
 
 ## G · Zeiss
 
 **À l'image :** Zeiss polit un miroir. Les pages du calendrier tombent. Une mouche se pose. Duel de western.
 
-- Voici Zeiss, en Allemagne. Le seul fournisseur des miroirs des machines E-U-V d'ASML. Un seul miroir prend des mois.
+- Voici Zeiss, en Allemagne. Le seul fournisseur des miroirs des machines E-U-V d'ASML. Un seul miroir prend des mois. Vous imaginez ASML au téléphone.
 - « C'est fini ? » (inventé)
 - « Non. » (inventé)
 - Trois mois plus tard.
@@ -192,7 +192,7 @@
 
 **À l'image :** une salle de conférence au Japon. Zoom badge : Hiroo KINOSHITA. Ravi, il montre une photo floue. Le public penche la tête à gauche, puis à droite. Un homme la préfère à l'envers.
 
-- Japon, 1985. Un chercheur vient d'imprimer une image avec ce genre de lumière, renvoyée par des miroirs.
+- Alors, où commencent les années ? Au Japon, en mille neuf cent quatre-vingt-cinq. Un chercheur vient d'imprimer une image avec ce genre de lumière, renvoyée par des miroirs.
 - Hiroo Kinoshita.
 - Il la montre à ses collègues. Et ils sont, je cite, « peu disposés à y croire ».
 - C'est l'une des premières briques de toute l'histoire. Et elle est japonaise.
@@ -222,8 +222,8 @@
 
 **À l'image :** Washington débranche la prise. Intel la rebranche et ouvre un club. Canon et Nikon arrivent en limousine et restent dehors.
 
-- En 1996, le Congrès américain vote la fin du financement. Intel veut ces puces. Alors, avec quelques autres, il met environ deux cent cinquante millions de dollars, et ouvre une sorte de club privé.
-- Deux géants se garent devant. Canon est bloqué par le gouvernement américain. Ils sont japonais, et Washington voit un rival. Nikon reste dehors aussi. Refusé, ou pas intéressé ? Les récits divergent.
+- Mais une idée, ça coûte, et l'argent va s'arrêter. En mille neuf cent quatre-vingt-seize, le Congrès américain vote la fin du financement. Intel veut ces puces. Alors, avec quelques autres, il met environ deux cent cinquante millions de dollars, et ouvre une sorte de club privé.
+- Deux géants se garent devant. Canon est bloqué par le gouvernement américain. Japonais, donc un rival pour Washington. Nikon reste dehors aussi. Refusé, ou pas intéressé ? Les récits divergent. Puis quelqu'un de bien plus petit se présente à la porte.
 
 **À l'image :** ASML arrive à pied, chaussures boueuses. Le videur hésite, puis lui tend un paillasson.
 
@@ -246,7 +246,7 @@
 **À l'image :** neige, chapeau en papier, la machine s'allume chez un client. ASML embrasse tout le monde. Le calendrier rit et montre neuf doigts.
 
 - Veille de Noël 2010. Dans l'usine d'un client, une des machines produit sa première lumière. Ça y est. Ils ont réussi !
-- Encore neuf ans.
+- Plus que neuf ans, et ce sera dans un téléphone.
 
 **À l'image :** Intel, TSMC et Samsung montent dans la petite barque d'ASML, chacun avec une rame.
 
@@ -294,7 +294,7 @@
 
 **À l'image :** Bob tire le drap : la machine d'avant, déjà montée, avec un gros marqueur dessus. La journaliste lit son carnet.
 
-- La machine d'avant. Celle au marqueur.
+- C'est la machine d'avant. Celle qui dessine au marqueur.
 - **La journaliste :** En juillet 2026, The Information a rapporté qu'une entreprise de Shanghai avait commencé à en fabriquer. Environ cinq cette année. Environ vingt l'an prochain.
 - Ce n'est pas le stylo fin. Mais la plupart des puces autour de vous, dans votre voiture ou votre machine à laver, n'ont jamais eu besoin du stylo fin.
 
@@ -310,7 +310,7 @@
 - Le jour où la nouvelle du marqueur de Bob tombe, l'action d'ASML perd environ huit pour cent.
 - Puis ASML se relève, époussette son costume, et ouvre le garage. Elle prévoit d'en livrer environ cent trente de ce type en 2026.
 - Et si vous regardez sous celles de Bob, certaines pièces clés viendraient encore du Japon.
-- Cinq, ce n'est pas cent trente. Mais cinq, ce n'est pas zéro.
+- Cinq machines, ce n'est pas cent trente. Mais cinq, ce n'est pas zéro.
 - Alors, s'il sait copier le marqueur, quand aura-t-il le stylo ?
 
 ## M · Alors, quand ?
@@ -324,7 +324,7 @@
 **À l'image :** un stade. Le Blasé dans les gradins, du pop-corn, pas impressionné.
 
 - « Des décennies ? Pff. Personne ne part de zéro. » (inventé)
-- Et il a raison. Bob n'invente pas. Il a vu le gâteau fini.
+- Pas faux. Bob n'invente pas. Il a vu le gâteau fini.
 - Un ancien ingénieur d'ASML, devenu analyste, dit la même chose.
 - « Aucun doute, c'est techniquement faisable, c'est juste une question de calendrier. » (citation réelle, Jeff Koch)
 
@@ -349,7 +349,7 @@
 **À l'image :** les deux maquettes face à face, dans le noir. ASML sourit en coin. Zeiss reprend sa brique et s'en va. La maquette d'ASML s'écroule. Ils se regardent.
 
 - Revenons à la boîte. Alors, pourquoi la Chine n'arrive-t-elle pas encore à copier ASML ? Parce qu'il manque toujours trois briques. Une lumière qui a mis des années à devenir forte. Des miroirs qu'une seule entreprise fabrique. Et toutes les années qu'il a fallu à des milliers de gens pour apprendre à tout assembler.
-- Retirez un seul ami, et même l'original s'écroule.
+- Et enlevez un seul ami, juste Zeiss, et même l'original s'écroule.
 
 **À l'image :** au fond de la boîte, Bob trouve enfin la notice : trente ans de ratures, de taches de café, de pages déchirées. La dernière page est blanche. Il prend un crayon. On coupe.
 

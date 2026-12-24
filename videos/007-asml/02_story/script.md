@@ -1,4 +1,4 @@
-# 007-asml — Script v3 (after fact-check C1 and Braintrust C1; block C session 1, 2026-12-24)
+# 007-asml — Script v7 (v6 + 20 lines for a story without sound, N0046, 2026-12-24)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on scenes_franco_fr.md (approved 2026-12-24, N0015), synopsis_fr.md, cast.json, facts.json v6. Title: "Why China Can't Copy ASML", thumbnail A (black hair). -->
 <!-- Voices (D-111, D-115): NARRATOR says everything, including men's lines (beat "male line" = lowered 1.5 semitones). CH09 (female voice) says only the journalist's lines. No duo. Characters mime and keep acting during the narration (D-110). -->
@@ -71,7 +71,7 @@ NARRATOR (irony): The newest model needs seven cargo planes for delivery [F006].
 > show: two small labels: "193 nm" on the marker, "13.5 nm" on the pen [F084]
 
 NARRATOR (question): What does it do? It prints. With light.
-NARRATOR (calm): A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about fourteen times shorter [F084]. It's called E-U-V, for extreme ultraviolet.
+NARRATOR (calm): A chip is a tiny city, and light draws the streets. But light travels in waves. A long wave draws like a fat marker. A short wave draws like a fine pen. The older machines have the marker. This one's wave is about fourteen times shorter [F084]. That's the fine pen. It's called E-U-V, for extreme ultraviolet.
 NARRATOR (calm): Finer light, finer streets, more city on the same chip. The best chips from Nvidia and Apple can't be made without it [F002].
 NARRATOR (tension): So whoever has the fine pen gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.
 
@@ -189,8 +189,8 @@ NARRATOR (tension, relaunch): Start with the light. Because this light doesn't c
 > show: a tin drop falls in slow motion; first laser pulse: it flattens like a pancake; second pulse: a flash; Bob's hair smokes
 > sound: plop, zap, zap
 
-NARRATOR (calm): Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair [F085].
-NARRATOR (calm): First laser hit: the drop goes flat, like a pancake [F085]. Second hit: it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun [F022] [F085].
+NARRATOR (calm): How do you get light out of metal? Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair [F085].
+NARRATOR (calm): A laser hits it once, and the drop goes flat, like a pancake [F085]. The laser hits it again. This time, it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun [F022] [F085].
 NARRATOR (reveal): And for an instant, it glows. That glow is the light.
 
 ### B04.02 · Every second
@@ -204,10 +204,10 @@ NARRATOR (reveal): And for an instant, it glows. That glow is the light.
 > beat L04.02.02: CH01 mimes it, counting on his fingers (male line)
 > sound: plop, zap-zap, then a machine gun
 
-NARRATOR (question): Easy enough? Now do it at full speed.
+NARRATOR (question): Easy enough? Now do it at full speed. Bob tries to count the drops.
 NARRATOR (calm): "One. Two…"
 NARRATOR (reveal): Fifty thousand drops. Every second [F021]. And you hit each one twice [F021].
-NARRATOR (irony): Miss a few, and it gets dark. No pressure.
+NARRATOR (irony): One drop, two hits, one flash. That's the whole trick. Miss a few, and it gets dark. No pressure.
 
 ### B04.03 · The splash
 > where: the same chamber, next to a spotless mirror
@@ -265,7 +265,7 @@ NARRATOR (tension): And it drags on. Years later, big customers stand up in publ
 > beat L05.02.04: the same engineer mimes it, covered in soot (male line)
 > sound: sparks, extinguisher
 
-NARRATOR (calm): By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked promising [F099].
+NARRATOR (calm): By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked so promising that the team thought [F099]:
 NARRATOR (calm): "Maybe this is not as hard as we expected [F099]."
 NARRATOR (irony): And here's how that sentence ends.
 NARRATOR (reveal): "And boy, we were wrong [F081]."
@@ -282,7 +282,7 @@ NARRATOR (calm): In 2013, ASML ends up buying the whole lamp shop [F075].
 > show: running track: Bob sprints with a lamp marked "100–150 W · best reported Chinese labs" [F028]; ASML picks up the finish line, puts it under his arm and moves it: "600 W" [F028], then far away "1,000 W, test" [F070]; for one second, Bob's brick model, the lamp hole still glowing
 > sound: an electric hum that rises
 
-NARRATOR (calm): The wall had a number: two hundred and fifty watts. That's enough light to run a chip factory at a decent speed [F076]. It took them until 2017 [F100].
+NARRATOR (calm): So how much light is enough? Two hundred and fifty watts. With that, a chip factory runs at a decent speed [F076]. It took them until 2017 [F100].
 NARRATOR (reveal): And China? The best laboratory lights reported there reach a hundred to a hundred and fifty [F028]. We don't know the number for Bob's machine [F028].
 NARRATOR (irony): So Bob runs for the finish line. Which keeps moving. ASML's at about six hundred now [F028], and it's shown a thousand in tests [F070].
 NARRATOR (tension, relaunch): Fine. Say Bob gets his light. Now he has to carry it. And this light hates everything.
@@ -313,11 +313,11 @@ NARRATOR (calm): So you pump out all the air, and you use mirrors [F023]. Not ba
 > show: at each mirror, a tiny toll booth takes its share and says thank you; the two rays get thinner at each bounce; at the finish, the right one is less than half as thick
 > sound: a pinball "ding" that gets weaker and weaker
 
-NARRATOR (calm): Let's play. Two lanes, ten mirrors each. On the left, mirrors that send back seventy percent, about the best physics allows [F025]. On the right, sixty-five [F026]. That's what a Chinese institute has reportedly reached. We don't know if Bob has those [F026].
+NARRATOR (calm): Let's play. Send a hundred rays of light down two lanes, with ten mirrors in each. On the left, every mirror sends back seventy percent, about the best physics allows [F025]. On the right, sixty-five [F026]. That's what a Chinese institute has reportedly reached. We don't know if Bob has those [F026].
 NARRATOR (irony): Five little points. At school, nobody would even notice.
-NARRATOR (tension): But every mirror takes its cut from what's left. Bounce. Bounce. Bounce.
-NARRATOR (reveal): Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one [F065].
-NARRATOR (reveal): Five little points. Less than half the light [F065].
+NARRATOR (tension): But every mirror takes its cut from what's left. Then the next one does. And the next.
+NARRATOR (reveal): Ten mirrors later, the left lane has almost three rays left. The right lane, barely more than one [F065].
+NARRATOR (reveal): Five little points lost at each mirror. And at the end, less than half the light [F065].
 NARRATOR (question, relaunch): So who makes mirrors that good? One company. And it's not ASML.
 
 ## S07 · G · Zeiss
@@ -335,7 +335,7 @@ NARRATOR (question, relaunch): So who makes mirrors that good? One company. And 
 > beat L07.01.06: CH03 mimes it (male line)
 > sound: a cloth, a fly, silence
 
-NARRATOR (calm): Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines [F032]. A single one takes months [F034].
+NARRATOR (calm): Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines [F032]. A single one takes months [F034]. You can imagine ASML on the phone.
 NARRATOR (question): "Is it done?"
 NARRATOR (calm): "No."
 NARRATOR (calm): Three months later.
@@ -401,7 +401,7 @@ NARRATOR (tension, relaunch): Which brings us to the third hole. The one you can
 > beat L08.01.02: camera zooms on the badge, still, then back to his face
 > sound: a cough, a chair
 
-NARRATOR (calm): Japan, 1985 [F040]. A researcher has just printed an image with this kind of light, bounced off mirrors [F040].
+NARRATOR (calm): So where do the years begin? In Japan, in 1985 [F040]. A researcher has just printed an image with this kind of light, bounced off mirrors [F040].
 NARRATOR (reveal): Hiroo Kinoshita.
 NARRATOR (irony): He shows his colleagues. And they're, quote, "unwilling to believe" it [F040].
 NARRATOR (calm): It's one of the first bricks of the whole story. And it's Japanese.
@@ -467,8 +467,8 @@ NARRATOR (reveal): That's how close it was. The one company China is trying to c
 > show: Canon and Nikon arrive in a limousine; Canon is stopped at the door; Nikon looks at the door, then at his watch; both stay outside
 > sound: night-club bass behind a door
 
-NARRATOR (calm): In 1996, the US Congress votes to stop paying for the research [F041]. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars [F041], and opens a sort of private club.
-NARRATOR (tension): Two giants pull up. Canon is blocked by the American government [F043]. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ [F043].
+NARRATOR (calm): But ideas cost money, and the money's about to stop. In 1996, the US Congress votes to stop paying for the research [F041]. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars [F041], and opens a sort of private club.
+NARRATOR (tension): Two giants pull up. Canon is blocked by the American government [F043]. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ [F043]. Then somebody much smaller comes to the door.
 
 ### B09.04 · Muddy shoes
 > where: the same door
@@ -516,7 +516,7 @@ NARRATOR (calm): And remember, ASML had no finished machine to copy. Bob at leas
 > show: snow, a paper hat; the machine lights up at the customer's; ASML hugs everybody; the giant calendar laughs and holds up nine fingers [F083]
 
 NARRATOR (reveal): Christmas Eve, 2010 [F083]. At a customer's factory, one of the machines makes its first light [F083]. That's it. They've done it!
-NARRATOR (irony): Nine more years [F083].
+NARRATOR (irony): Only nine more years [F083], and it'll be in a phone.
 
 ### B10.03 · Three in the boat
 > where: a small boat on a big sea
@@ -613,7 +613,7 @@ NARRATOR (question, relaunch): So is that it? China can't copy anything? Careful
 > show: the journalist reads her notebook; small label "The Information, July 2026" [F049]
 > sound: a sheet, a small fanfare
 
-NARRATOR (reveal): The machine from before. The one with the marker.
+NARRATOR (reveal): It's the older kind of machine. The one that draws with a marker.
 CH09 (calm): In July 2026, The Information reported that a Shanghai company had started making them [F049]. Around five this year. About twenty next year [F049].
 NARRATOR (calm): It's not the fine pen. But most of the chips around you, in your car or your washing machine, never needed the fine pen.
 
@@ -646,7 +646,7 @@ NARRATOR (calm): So with the marker, you can get surprisingly far. With the fine
 NARRATOR (tension): The day the news breaks about Bob's marker, ASML's shares fall about eight percent [F052].
 NARRATOR (calm): Then it gets up, dusts off its suit, and opens the garage. It expects to ship about a hundred and thirty machines of that kind in 2026 [F050].
 NARRATOR (irony): And if you look under Bob's, some key parts reportedly still come from Japan [F051].
-NARRATOR (reveal): Five is not a hundred and thirty [F049] [F050]. But five is not zero.
+NARRATOR (reveal): Five machines is not a hundred and thirty [F049] [F050]. But five is not zero.
 NARRATOR (question, relaunch): So if he can copy the marker, when does he get the pen?
 
 ## S13 · M · So, when?
@@ -676,7 +676,7 @@ NARRATOR (irony): It'd be quite a thing to lose. It's a school bus.
 > beat L13.02.04: a black-and-white analyst mimes it, binoculars (male line)
 
 NARRATOR (irony): "Decades? Please. Nobody starts from scratch."
-NARRATOR (calm): And he's right. Bob isn't inventing. He's seen the finished cake.
+NARRATOR (calm): Fair point. Bob isn't inventing. He's seen the finished cake.
 NARRATOR (calm): A former ASML engineer, now an analyst, says the same.
 NARRATOR (calm): "No doubt this is technically feasible, it's just a question of timeline [F055]."
 
@@ -725,7 +725,7 @@ NARRATOR (reveal): Lock the shop, and they build their own.
 > sound: a brick pulled out, a long collapse, silence
 
 NARRATOR (calm): Back to the box. So why can't China copy ASML yet? Because three bricks are still missing. A light that took years to get bright. Mirrors that only one company makes [F032]. And all the years it took thousands of people to learn how to fit it together.
-NARRATOR (tension): Take away one friend, and even the original falls down.
+NARRATOR (tension): And take away one friend, just Zeiss, and even the original falls down.
 
 ### B15.02 · The last page
 > where: the bottom of the box

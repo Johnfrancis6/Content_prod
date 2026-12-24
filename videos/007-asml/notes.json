@@ -637,10 +637,10 @@
   "target": "02_story/script.md, 04_audio",
   "severity": "major",
   "problem": "« adapter la redaction a un recit sans sons. Une narration captivante  , des partie  expliquer clairement »",
-  "status": "open",
-  "resolution": "20 lines rewritten (157 unchanged, hook included), before / after in views/narration_sans_son_fr.md. Script, voice and timing change only after Franco's OK. Open question in the coordination session: voice alone, or voice with soft music.",
-  "evidence": "typed by Franco in the coordination session, 2026-12-24 10:29 UTC (checked in its transcript)",
+  "status": "closed",
+  "resolution": "20 lines rewritten (157 unchanged, hook included), before / after in views/narration_sans_son_fr.md; script v7, voice of these 20 lines, timing and direction moved, animatic v3.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 10:29 UTC (checked in its transcript); the 20 lines approved: « je valide », coordination session, 2026-12-24 11:34 UTC (checked in its transcript)",
   "reason": null,
-  "closed_by": null
+  "closed_by": "franco"
  }
 ]

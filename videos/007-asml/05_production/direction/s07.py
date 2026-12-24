@@ -3,16 +3,16 @@ from lib import *
 
 a = B("B07.01")
 B0701 = {"block": "B07.01", "tempo": "normal",
-  "st": [st("z", "polish"), st("m", "burst", TEAL), st("w", "polish")],
+  "st": [st("z", "polish"), st("m", "burst", TEAL), st("w", "split", ("#ffb347", "#17635a"))],
   "cast": [C(ZE, 560, 985, 1.0, "z", st="z", turn=.5, look=.7, expr=[["B-3", "smug"]], beats=[[a(1, "Zeiss"), "wave", .8], [a(1, "only"), "hips", 1.0]]), C(ZE, 1230, 985, 1.0, "zw", st="w", turn=-.5, look=-.6, expr=[["B-3", "neutral"], [a(2, "Is"), "blase"], [a(5, "Is"), "suspicious"], [a(6, "You"), "angry"]], beats=[[a(3, "No"), "stop", .6], [a(6, "breathed"), "point", 1.2]]),
            C(AS, 420, 985, 1.0, "aw", st="w", turn=.6, look=.8, expr=[["B-3", "happy"], [a(3, "No"), "sad"], [a(5, "Is"), "happy"], [a(6, "breathed"), "worried"]], mv=[[a(6, "breathed"), 0, 0, 0], [a(6, "breathed", .15), -90, 0, -6], [a(6, "breathed") + .5, -70, 0, 0]])],
   "el": [N("mir", 1160, 660, "z", w=420), N("cloth", 980, 640, "z", front=True, mv=[[a.s + i * .35, 120 * (i % 2), 30 * (i % 3)] for i in range(18)]), E("sign", 1160, 250, a(1, "Germany"), "z", text="ZEISS, Germany", w=700, h=140, size=88), E("fig", 960, 940, a(1, "only"), "z", text="the only supplier", size=120, front=True),
          E("mir", 620, 540, a(1, "single"), "m", w=560), E("cal7", 1360, 500, a(1, "takes"), "m", size=1.4, val=[[a(1, "takes"), 0], [a(1, "months", .5), 3]]),
-         N("table", 1420, 1000, "w", w=460, h=330), N("mir", 1440, 520, "w", w=330, front=True, val2=[[a(5, "Is"), 0], [a(5, "Is", .5), 1], [a(5, "Is", 1.0), 0]]), Q(a(2, "Is"), a(3, "No", -.1), 520, 260, "Is it done?", "w", True, size=80), Q(a(3, "No"), a(4, "Three", -.1), 1130, 260, "No.", "w", size=100),
+         E("ic7", 640, 560, a(1, "phone"), "w", text="phone", size=.9, front=True), N("table", 1420, 1000, "w", w=460, h=330), N("mir", 1440, 520, "w", w=330, front=True, val2=[[a(5, "Is"), 0], [a(5, "Is", .5), 1], [a(5, "Is", 1.0), 0]]), Q(a(2, "Is"), a(3, "No", -.1), 520, 260, "Is it done?", "w", True, size=80), Q(a(3, "No"), a(4, "Three", -.1), 1130, 260, "No.", "w", size=100),
          E("cal7", 850, 420, a(4, "Three"), "w", size=1.1, n=3, val=[[a(4, "Three", .1), 0], [a(4, "later", .2), 3]], until=a(5, "Is", -.1)), Q(a(5, "Is"), a(6, "You", -.1), 520, 260, "Is it done?", "w", True, size=80), Q(a(6, "You"), a.e + 1.6, 1060, 250, "You breathed on it.", "w", size=78),
          N("fly7", 1400, 430, "w", at=a.e + .5, front=True, mv=[[a.e + .5, 500, -300], [a.e + 1.1, 0, 0]])],
   "ov": [L("source: Fortune", a(1, "only"), a.lines[1]["end"], y=50)], "sx": [[a.s, "SCRATCH", .2, 3.0], [a.e + .5, "ZIP", .06, .5]],
-  "shots": [S(a.s - .4, "z", [960, 580], "Zeiss polishes", 1.05), S(a(1, "A", -.12), "m", [960, 560], "one mirror, months", 1.02, tempo="fast"), S(a(2, "Is", -.4), "w", [960, 600], "is it done?", 1.05, push=.03), S(a(4, "Three", -.12), "w", [900, 560], "three months later", 1.2, push=.03, tempo="fast"), S(a(6, "You", -.12), "w", [1100, 540], "you breathed on it (hold, a fly)", 1.35, push=.05)]}
+  "shots": [S(a.s - .4, "z", [960, 580], "Zeiss polishes", 1.05), S(a(1, "A", -.12), "m", [960, 560], "one mirror, months", 1.02, tempo="fast"), S(a(1, "You", -.12), "w", [960, 600], "is it done?", 1.05, push=.03), S(a(4, "Three", -.12), "w", [900, 560], "three months later", 1.2, push=.03, tempo="fast"), S(a(6, "You", -.12), "w", [1100, 540], "you breathed on it (hold, a fly)", 1.35, push=.05)]}
 
 b = B("B07.02")
 B0702 = {"block": "B07.02", "tempo": "normal",
