@@ -1,0 +1,680 @@
+{
+ "short": "S2",
+ "fps": 30,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Le 18 d\u00e9cembre, | Anthropic a cl\u00f4tur\u00e9 | au-dessus de | 2000 milliards de dollars. | La m\u00eame semaine, OpenAI | cherchait encore de l'argent.",
+   "start": 0.15,
+   "end": 7.568,
+   "g": [
+    0.15,
+    1.3,
+    2.35,
+    2.85,
+    4.78,
+    6.35
+   ],
+   "w": [
+    [
+     "le",
+     0.15
+    ],
+    [
+     "18",
+     0.27
+    ],
+    [
+     "decembre",
+     0.53
+    ],
+    [
+     "anthropic",
+     1.3
+    ],
+    [
+     "a",
+     1.83
+    ],
+    [
+     "cloture",
+     1.91
+    ],
+    [
+     "au",
+     2.35
+    ],
+    [
+     "dessus",
+     2.37
+    ],
+    [
+     "de",
+     2.71
+    ],
+    [
+     "2000",
+     2.85
+    ],
+    [
+     "milliards",
+     3.23
+    ],
+    [
+     "de",
+     3.61
+    ],
+    [
+     "dollars",
+     3.79
+    ],
+    [
+     "la",
+     4.78
+    ],
+    [
+     "meme",
+     4.99
+    ],
+    [
+     "semaine",
+     5.13
+    ],
+    [
+     "openai",
+     5.74
+    ],
+    [
+     "cherchait",
+     6.35
+    ],
+    [
+     "encore",
+     6.87
+    ],
+    [
+     "de",
+     7.07
+    ],
+    [
+     "l'argent",
+     7.21
+    ]
+   ],
+   "cue": {
+    "two": 2.85,
+    "that": 4.78,
+    "openai": 5.74
+   }
+  },
+  {
+   "id": "L2",
+   "text": "M\u00eame m\u00e9tier. | Alors pourquoi deux semaines | si diff\u00e9rentes ?",
+   "start": 7.868,
+   "end": 11.077,
+   "g": [
+    7.868,
+    8.948,
+    10.198
+   ],
+   "w": [
+    [
+     "meme",
+     7.868
+    ],
+    [
+     "metier",
+     8.108
+    ],
+    [
+     "alors",
+     8.948
+    ],
+    [
+     "pourquoi",
+     9.198
+    ],
+    [
+     "deux",
+     9.518
+    ],
+    [
+     "semaines",
+     9.858
+    ],
+    [
+     "si",
+     10.198
+    ],
+    [
+     "differentes",
+     10.498
+    ]
+   ],
+   "cue": {
+    "so": 8.948
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Anthropic est en Bourse | depuis novembre. | Chacun peut acheter | une action, | et tout le monde peut lire | ses comptes.",
+   "start": 11.777,
+   "end": 16.872,
+   "g": [
+    11.777,
+    12.837,
+    14.137,
+    14.867,
+    15.247,
+    16.347
+   ],
+   "w": [
+    [
+     "anthropic",
+     11.777
+    ],
+    [
+     "est",
+     12.357
+    ],
+    [
+     "en",
+     12.477
+    ],
+    [
+     "bourse",
+     12.597
+    ],
+    [
+     "depuis",
+     12.837
+    ],
+    [
+     "novembre",
+     13.037
+    ],
+    [
+     "chacun",
+     14.137
+    ],
+    [
+     "peut",
+     14.367
+    ],
+    [
+     "acheter",
+     14.607
+    ],
+    [
+     "une",
+     14.867
+    ],
+    [
+     "action",
+     14.967
+    ],
+    [
+     "et",
+     15.247
+    ],
+    [
+     "tout",
+     15.627
+    ],
+    [
+     "le",
+     15.847
+    ],
+    [
+     "monde",
+     15.907
+    ],
+    [
+     "peut",
+     16.047
+    ],
+    [
+     "lire",
+     16.187
+    ],
+    [
+     "ses",
+     16.347
+    ],
+    [
+     "comptes",
+     16.507
+    ]
+   ],
+   "cue": {
+    "anyone": 14.137,
+    "everyone": 15.627
+   }
+  },
+  {
+   "id": "L4",
+   "text": "OpenAI n'est pas en Bourse. | Elle veut jusqu'\u00e0 20 milliards, | \u00e0 un prix de | 1250 milliards. | Mi-d\u00e9cembre, | la lev\u00e9e n'\u00e9tait toujours pas | compl\u00e8te.",
+   "start": 17.172,
+   "end": 26.255,
+   "g": [
+    17.172,
+    19.742,
+    20.982,
+    21.902,
+    23.792,
+    24.652,
+    25.702
+   ],
+   "w": [
+    [
+     "openai",
+     17.172
+    ],
+    [
+     "n'est",
+     17.912
+    ],
+    [
+     "pas",
+     18.562
+    ],
+    [
+     "en",
+     18.582
+    ],
+    [
+     "bourse",
+     18.772
+    ],
+    [
+     "elle",
+     19.742
+    ],
+    [
+     "veut",
+     19.762
+    ],
+    [
+     "jusqu'a",
+     20.042
+    ],
+    [
+     "20",
+     20.382
+    ],
+    [
+     "milliards",
+     20.622
+    ],
+    [
+     "a",
+     20.982
+    ],
+    [
+     "un",
+     21.362
+    ],
+    [
+     "prix",
+     21.542
+    ],
+    [
+     "de",
+     21.722
+    ],
+    [
+     "1250",
+     21.902
+    ],
+    [
+     "milliards",
+     22.702
+    ],
+    [
+     "mi",
+     23.792
+    ],
+    [
+     "decembre",
+     23.922
+    ],
+    [
+     "la",
+     24.652
+    ],
+    [
+     "levee",
+     24.782
+    ],
+    [
+     "n'etait",
+     25.122
+    ],
+    [
+     "toujours",
+     25.262
+    ],
+    [
+     "pas",
+     25.682
+    ],
+    [
+     "complete",
+     25.702
+    ]
+   ],
+   "cue": {
+    "private": 18.772,
+    "it": 19.742,
+    "wants": 19.762,
+    "1": 21.902,
+    "in": 23.792,
+    "mid": 23.792,
+    "wasn't": 25.122
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Mais voici le retournement : | l'action d'Anthropic perd | 11 % en deux jours, | puis reprend presque | 11 % en un seul.",
+   "start": 26.755,
+   "end": 33.869,
+   "g": [
+    26.755,
+    28.535,
+    29.815,
+    31.705,
+    32.455
+   ],
+   "w": [
+    [
+     "mais",
+     26.755
+    ],
+    [
+     "voici",
+     26.895
+    ],
+    [
+     "le",
+     27.195
+    ],
+    [
+     "retournement",
+     27.295
+    ],
+    [
+     "l'action",
+     28.535
+    ],
+    [
+     "d'anthropic",
+     28.875
+    ],
+    [
+     "perd",
+     29.795
+    ],
+    [
+     "11",
+     29.815
+    ],
+    [
+     "en",
+     30.555
+    ],
+    [
+     "deux",
+     30.795
+    ],
+    [
+     "jours",
+     30.975
+    ],
+    [
+     "puis",
+     31.705
+    ],
+    [
+     "reprend",
+     31.725
+    ],
+    [
+     "presque",
+     32.255
+    ],
+    [
+     "11",
+     32.455
+    ],
+    [
+     "en",
+     33.195
+    ],
+    [
+     "un",
+     33.435
+    ],
+    [
+     "seul",
+     33.595
+    ]
+   ],
+   "cue": {
+    "twist": 27.295,
+    "anthropic's": 28.535,
+    "drops": 29.795,
+    "eleven": 29.815,
+    "two": 30.795,
+    "then": 31.705,
+    "jumps": 31.725,
+    "eleven#2": 32.455,
+    "one": 33.595
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Et certaines banques | de son entr\u00e9e en Bourse disent | qu'elle pourrait br\u00fbler | 60 milliards l'an prochain.",
+   "start": 34.369,
+   "end": 39.155,
+   "g": [
+    34.369,
+    35.329,
+    36.769,
+    37.569
+   ],
+   "w": [
+    [
+     "et",
+     34.369
+    ],
+    [
+     "certaines",
+     34.489
+    ],
+    [
+     "banques",
+     34.809
+    ],
+    [
+     "de",
+     35.329
+    ],
+    [
+     "son",
+     35.469
+    ],
+    [
+     "entree",
+     35.629
+    ],
+    [
+     "en",
+     35.989
+    ],
+    [
+     "bourse",
+     36.069
+    ],
+    [
+     "disent",
+     36.429
+    ],
+    [
+     "qu'elle",
+     36.769
+    ],
+    [
+     "pourrait",
+     37.023
+    ],
+    [
+     "bruler",
+     37.309
+    ],
+    [
+     "60",
+     37.569
+    ],
+    [
+     "milliards",
+     38.029
+    ],
+    [
+     "l'an",
+     38.529
+    ],
+    [
+     "prochain",
+     38.769
+    ]
+   ],
+   "cue": {
+    "sixty": 37.569
+   }
+  },
+  {
+   "id": "L7",
+   "text": "\u00c0 laquelle confierais-tu | ta derni\u00e8re pi\u00e8ce ? | Dis-le en commentaire.",
+   "start": 39.905,
+   "end": 43.294,
+   "g": [
+    39.905,
+    40.865,
+    42.345
+   ],
+   "w": [
+    [
+     "a",
+     39.905
+    ],
+    [
+     "laquelle",
+     40.005
+    ],
+    [
+     "confierais",
+     40.245
+    ],
+    [
+     "tu",
+     40.265
+    ],
+    [
+     "ta",
+     40.865
+    ],
+    [
+     "derniere",
+     40.965
+    ],
+    [
+     "piece",
+     41.145
+    ],
+    [
+     "dis",
+     42.345
+    ],
+    [
+     "le",
+     42.365
+    ],
+    [
+     "en",
+     42.645
+    ],
+    [
+     "commentaire",
+     42.765
+    ]
+   ],
+   "cue": {
+    "tell": 42.345
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Prochain Short : | comment OpenAI perd de l'argent, | expliqu\u00e9 avec un seul dollar.",
+   "start": 43.744,
+   "end": 48.304,
+   "g": [
+    43.744,
+    44.784,
+    46.894
+   ],
+   "w": [
+    [
+     "prochain",
+     43.744
+    ],
+    [
+     "short",
+     44.024
+    ],
+    [
+     "comment",
+     44.784
+    ],
+    [
+     "openai",
+     44.944
+    ],
+    [
+     "perd",
+     45.664
+    ],
+    [
+     "de",
+     45.874
+    ],
+    [
+     "l'argent",
+     46.144
+    ],
+    [
+     "explique",
+     46.894
+    ],
+    [
+     "avec",
+     47.344
+    ],
+    [
+     "un",
+     47.484
+    ],
+    [
+     "seul",
+     47.684
+    ],
+    [
+     "dollar",
+     47.884
+    ]
+   ],
+   "cue": {}
+  }
+ ],
+ "duration": 49.2,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word"
+}

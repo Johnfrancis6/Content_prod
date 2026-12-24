@@ -23,8 +23,18 @@ START, GAP, TAIL = 0.15, 0.32, 0.9
 WHIP_LEAD = 0.13  # the whoosh starts a little before the cut
 
 
+FR = "--fr" in sys.argv  # French version (fr_lines.py): voice.wav, timing, takes and plan of their own, same sounds on the same moments
+if FR:
+    sys.argv.remove("--fr")
+    from fr_lines import FR as FR_LINES
+    from qwen_fr import words as fr_words
+X = ".fr" if FR else ""
+
+
 def timing(short):
-    f = CODE / f"Short006{short}.timing.json"
+    f = CODE / f"Short006{short}{X}.timing.json"
+    if FR and not f.exists() or FR and sys.argv[1] == "voice":
+        f.write_text(json.dumps({"short": short, "fps": 30, "lines": [{"id": f"L{i}", "text": x[1]} for i, x in enumerate(FR_LINES[short], 1)]}))
     return f, json.loads(f.read_text(encoding="utf-8"))
 
 
@@ -42,6 +52,8 @@ def lufs(f):
 
 
 def words(s):
+    if FR:
+        return fr_words(s)
     return re.findall(r"[a-z0-9']+", s.lower().replace("-", " "))
 
 
@@ -121,17 +133,20 @@ def voice(short, work, dirs):
     from faster_whisper import WhisperModel
     sys.path.insert(0, str(ROOT / "system" / "sound"))
     from final_voice import pcm16k
-    wm = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=2)
+    wm = WhisperModel("small" if FR else "small.en", device="cpu", compute_type="int8", cpu_threads=2)
     tf, tim = timing(short)
     pace = json.loads((HERE / "pace.json").read_text(encoding="utf-8")).get(short, {})
-    out = Path(work) / short
+    out = Path(work) / (short + X)
     out.mkdir(parents=True, exist_ok=True)
-    picks_f = HERE / f"{short}.takes.json"
+    picks_f = HERE / f"{short}{X}.takes.json"
     old = json.loads(picks_f.read_text()) if picks_f.exists() else {}
     picks, forced = {}, old.get("forced", {})
     t, parts = START, []
     for i, l in enumerate(tim["lines"], 1):
         lid, pc = f"L{short[1]}.01.{i:02d}", pace.get(l["id"], {})
+        if FR:  # same chosen pauses, on the French word of each cue; the takes keep their own speed
+            cue = FR_LINES[short][i - 1][3]
+            pc = {"after": pc.get("after", GAP), "hold": {cue[k]: v for k, v in pc.get("hold", {}).items() if k in cue}}
         cand = []
         for d in dirs:
             c = json.loads((Path(d) / "checks.json").read_text())
@@ -148,8 +163,16 @@ def voice(short, work, dirs):
         g = -16.0 - lufs(f)
         lv = out / f"{lid}_lv.wav"
         ff("-i", f, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", lv)
-        segs, _ = wm.transcribe(pcm16k(lv), beam_size=5, language="en", word_timestamps=True)
+        segs, _ = wm.transcribe(pcm16k(lv), beam_size=5, language="fr" if FR else "en", word_timestamps=True)
         heard = [(w.word.strip(), w.start) for s in segs for w in s.words]
+        if FR:  # Whisper cuts French words at the apostrophe and the hyphen: « l | 'entreprise »
+            glued = []
+            for w, z in heard:
+                if glued and w[:1] in "'’-":
+                    glued[-1] = (glued[-1][0] + w, glued[-1][1])
+                else:
+                    glued.append((w, z))
+            heard = glued
         x, sr = sf.read(lv)
         sil, said = silences(x, sr), words(l["text"])
         raw = align(said, heard, len(x) / sr)
@@ -184,6 +207,8 @@ def voice(short, work, dirs):
             n += len(words(grp))
         g0[0] = round(t, 3)
         l.update(start=round(t, 3), end=round(t + d, 3), g=g0, w=[[w, round(t + s, 3)] for w, s in zip(said, start)])
+        if FR:
+            l["cue"] = {k: round(t + start[pick(said, f)], 3) for k, f in cue.items()}
         parts.append((lv, t))
         picks[lid] = {"take": name, "wer": wer, "s": round(d, 2), "heard": " ".join(w for w, _ in heard)}
         after = pc.get("after", GAP)
@@ -216,6 +241,8 @@ def cues(tim):
         return lines[i]["start"]
 
     def on(i, word, d=0.0):  # start of a word of the line, plus d seconds; same function as onWord() in kit.tsx
+        if FR:
+            return lines[i]["cue"][word] + d
         w = lines[i]["w"]
         return w[pick([x for x, _ in w], word)][1] + d
     return at, on
@@ -422,12 +449,12 @@ def plan(short):
             sfx("POP", on("L13", "then") + i * 0.18, -16)
         sfx("KACHING", on("L13", "full") - 0.05, -14, src_len=1.8, fade_out=0.6)
     used = {e["sound"] for e in ev}
-    p = {"version": 1, "scene": f"006-openai Short {short}", "duration": end, "voice": f"{short}/voice.wav",
+    p = {"version": 1, "scene": f"006-openai Short {short}{X}", "duration": end, "voice": f"{short}{X}/voice.wav",
          "mix": {"attack_s": 0.15, "release_s": 0.6, "gap_min_s": 0.6, "gap_lift_lu": 5, "amb_duck_db": 3},
          "target": {"lufs": -14.0, "tp": -1.0},
          "sounds": {k: {"file": f, "licence": lic} for k, (f, lic) in SOUNDS.items() if k in used},
          "events": sorted(ev, key=lambda e: e["at"])}
-    (HERE / f"{short}.plan.json").write_text(json.dumps(p, indent=1), encoding="utf-8")
+    (HERE / f"{short}{X}.plan.json").write_text(json.dumps(p, indent=1), encoding="utf-8")
     print(short, len(ev), "events,", len(used), "sounds")
 
 

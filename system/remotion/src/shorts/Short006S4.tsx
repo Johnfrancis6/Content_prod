@@ -12,17 +12,20 @@ import {INK} from '../characters/style';
 import {CX, Co, HOME, Place, VCam, VW, frontR, near, pop, vpush, vshake, withR} from './kit';
 import {Bar, BigPhone, Bubble, Burst, F, Room, Sign, TV, label, st} from './sets';
 import {Fig, Shot, ShortEdit, cues} from './edit';
-import timing from './Short006S4.timing.json';
+import {T, byLang} from './lang';
+import timingEn from './Short006S4.timing.json';
+import timingFr from './Short006S4.fr.timing.json';
 
+const timing = byLang(timingEn, timingFr);
 const {at, on, end} = cues(timing);
 const ALT = byId('sam-altman'), open2 = {L: {a: 70, b: 55, hand: 'open' as const}, R: {a: 70, b: 55, hand: 'open' as const}, lean: 0};
 /** A neutral chatbot, no brand: a small screen with two eyes. */
 const Bot: React.FC<{x: number; y: number; s?: number; t: number; sell?: boolean}> = ({x, y, s = 1, t, sell}) => (
-  <g transform={`translate(${x} ${y + 5 * Math.sin(t * 4)}) scale(${s})`} {...st}><path d="M0 -92 V-126" /><circle cy={-134} r={12} fill={sell ? '#ff6b6b' : '#9ad1ff'} /><rect x={-92} y={-92} width={184} height={138} rx={36} fill="#dfe6ee" /><rect x={-70} y={-70} width={140} height={92} rx={24} fill="#1f1f22" />{[-28, 28].map((q) => sell ? <text key={q} x={q} y={-8} textAnchor="middle" fill="#ffd23f" stroke="none" style={label(52)}>$</text> : <circle key={q} cx={q} cy={-26} r={11} fill="#9ad1ff" stroke="none" />)}<path d="M-46 46 H46 L62 110 H-62Z" fill="#c9d1d9" /></g>
+  <g transform={`translate(${x} ${y + 5 * Math.sin(t * 4)}) scale(${s})`} {...st}><path d="M0 -92 V-126" /><circle cy={-134} r={12} fill={sell ? '#ff6b6b' : '#9ad1ff'} /><rect x={-92} y={-92} width={184} height={138} rx={36} fill="#dfe6ee" /><rect x={-70} y={-70} width={140} height={92} rx={24} fill="#1f1f22" />{[-28, 28].map((q) => sell ? <T key={q} x={q} y={-8} textAnchor="middle" fill="#ffd23f" stroke="none" style={label(52)}>$</T> : <circle key={q} cx={q} cy={-26} r={11} fill="#9ad1ff" stroke="none" />)}<path d="M-46 46 H46 L62 110 H-62Z" fill="#c9d1d9" /></g>
 );
 const AdPlay: React.FC<{t: number; say: number; sell: number}> = ({t, say, sell}) => <>
   <rect x={-310} y={110} width={620} height={100} fill="#c79a63" /><Bot x={-150} y={70} t={t} sell={t > sell} s={1.05} />
-  {t <= sell ? <g transform={`translate(125 -60) scale(${pop(t, say)})`}><Bubble x={0} y={0} w={300} h={130} strokes={3} /></g> : <g transform={`translate(125 -50) scale(${1 + 0.2 * Math.exp(-(t - sell) * 6) * Math.cos((t - sell) * 20)}) rotate(-4)`}><rect x={-150} y={-76} width={300} height={152} rx={16} fill="#ff6b6b" {...st} /><text y={26} textAnchor="middle" fill="#fff" style={label(56)}>BUY NOW!</text></g>}
+  {t <= sell ? <g transform={`translate(125 -60) scale(${pop(t, say)})`}><Bubble x={0} y={0} w={300} h={130} strokes={3} /></g> : <g transform={`translate(125 -50) scale(${1 + 0.2 * Math.exp(-(t - sell) * 6) * Math.cos((t - sell) * 20)}) rotate(-4)`}><rect x={-150} y={-76} width={300} height={152} rx={16} fill="#ff6b6b" {...st} /><T y={26} textAnchor="middle" fill="#fff" style={label(56)}>BUY NOW!</T></g>}
 </>;
 
 // ---------- A: the ad and the answer (L1) ----------
@@ -42,7 +45,7 @@ const SceneB: React.FC<{t: number}> = ({t}) => {
   const p = on('L2', 'free'), sh = 34 * Math.sin((t - at('L2')) * 5) * (1 - 0.6 * seg(t, p, p + 0.4)), x = CX + sh, o: Place = {x: 175 + sh, y: F, s: 0.9}, n: Place = {x: 761 + sh, y: F, s: 0.9, flip: true};
   return (
     <Room wall="#8c5b7f" floor="#c79a63">
-      <BigPhone x={x} y={830} s={0.72} r={sh * 0.12}><Bubble x={-20} y={-160} w={210} h={90} strokes={2} /><Bubble x={24} y={-40} w={210} h={90} strokes={2} fill="#cdeee0" /><g transform={`translate(0 120) scale(${pop(t, p)})`}><rect x={-130} y={-62} width={260} height={124} rx={18} fill="#ffd23f" {...st} /><text y={28} textAnchor="middle" fill={INK} style={label(80)}>FREE</text></g></BigPhone>
+      <BigPhone x={x} y={830} s={0.72} r={sh * 0.12}><Bubble x={-20} y={-160} w={210} h={90} strokes={2} /><Bubble x={24} y={-40} w={210} h={90} strokes={2} fill="#cdeee0" /><g transform={`translate(0 120) scale(${pop(t, p)})`}><rect x={-130} y={-62} width={260} height={124} rx={18} fill="#ffd23f" {...st} /><T y={28} textAnchor="middle" fill={INK} style={label(80)}>FREE</T></g></BigPhone>
       <Co id="openai" view="profile" x={o.x} y={F} scale={o.s} pose={withR(near(o, x - 120, 850), -9)} />
       <Co id="anthropic" view="profile" flip x={n.x} y={F} scale={n.s} pose={withR(near(n, x + 120, 850), -9)} />
     </Room>
@@ -55,10 +58,10 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#4f8a7c" floor="#c79a63">
       <BigPhone x={640} y={810} s={1} r={t > p + 0.33 ? 4 * Math.exp(-(t - p - 0.33) * 5) * Math.sin((t - p) * 26) : 0}><g transform={`translate(40 -190) scale(${pop(t, at('L3') + 0.35)})`}><Bubble x={0} y={0} w={200} h={80} strokes={1} fill="#cdeee0" /></g><g transform={`translate(-22 -60) scale(${pop(t, on('L3', '2026', 0.3))})`}><Bubble x={0} y={0} w={236} h={140} strokes={3} /></g>
-        <g transform={`translate(0 ${lerp(-900, 150, d * d)}) rotate(${4 * Math.exp(-Math.max(0, t - p - 0.35) * 5) * Math.sin(t * 22)})`}><rect x={-142} y={-72} width={284} height={144} rx={14} fill="#ffd23f" {...st} /><text y={-24} textAnchor="middle" fill={INK} style={label(28)}>SPONSORED</text><text y={44} textAnchor="middle" fill={INK} style={label(70)}>AD</text></g></BigPhone>
+        <g transform={`translate(0 ${lerp(-900, 150, d * d)}) rotate(${4 * Math.exp(-Math.max(0, t - p - 0.35) * 5) * Math.sin(t * 22)})`}><rect x={-142} y={-72} width={284} height={144} rx={14} fill="#ffd23f" {...st} /><T y={-24} textAnchor="middle" fill={INK} style={label(28)}>SPONSORED</T><T y={44} textAnchor="middle" fill={INK} style={label(70)}>AD</T></g></BigPhone>
       <Co id="openai" x={c.x} y={F} scale={c.s} turn={0.6} bodyDy={breath(t)} pose={mixPose('idle', {...resolvePose('idle'), R: frontR(c, 455, 900, 'point')}, seg(t, p - 0.4, p))} />
       {t > on('L3', 'says') && t < tag[0] && <g transform={`translate(235 560) scale(${pop(t, on('L3', 'says'))})`}><path d="M-30 40 L-10 84 L24 40Z" fill="#fff" {...st} /><Bubble x={0} y={0} w={240} h={110} fill="#fff" text={['ADS?']} size={64} /></g>}
-      {[['FREE', 495], ['$8 PLAN', 592]].map(([s, y], i) => <g key={s} transform={`translate(215 ${y}) scale(${0.86 * pop(t, tag[i])})`}><rect x={-140} y={-44} width={280} height={86} rx={43} fill="#fff" {...st} /><text y={18} textAnchor="middle" fill={INK} style={label(50)}>{s}</text></g>)}
+      {[['FREE', 495], ['$8 PLAN', 592]].map(([s, y], i) => <g key={s} transform={`translate(215 ${y}) scale(${0.86 * pop(t, tag[i])})`}><rect x={-140} y={-44} width={280} height={86} rx={43} fill="#fff" {...st} /><T y={18} textAnchor="middle" fill={INK} style={label(50)}>{s}</T></g>)}
     </Room>
   );
 };
@@ -70,7 +73,7 @@ const SceneD: React.FC<{t: number}> = ({t}) => {
     <Room wall="#5a4a78" floor="#8a6a4e">
       <TV x={CX} y={775} s={1.12}>
         {k < 1 && <AdPlay t={t} say={on('L4', 'gives')} sell={sell} />}
-        {k > 0 && <g transform={`translate(0 ${lerp(420, 0, k)})`}><rect x={-310} y={-200} width={620} height={400} fill="#d97757" />{['ADS ARE COMING', 'TO AI. BUT NOT', 'TO CLAUDE.'].map((s, i) => <text key={s} y={-62 + i * 84} textAnchor="middle" fill="#fff" style={{...label(56), paintOrder: 'stroke', stroke: INK, strokeWidth: 11, strokeLinejoin: 'round'}}>{s}</text>)}</g>}
+        {k > 0 && <g transform={`translate(0 ${lerp(420, 0, k)})`}><rect x={-310} y={-200} width={620} height={400} fill="#d97757" />{['ADS ARE COMING', 'TO AI. BUT NOT', 'TO CLAUDE.'].map((s, i) => <T key={s} y={-62 + i * 84} textAnchor="middle" fill="#fff" style={{...label(56), paintOrder: 'stroke', stroke: INK, strokeWidth: 11, strokeLinejoin: 'round'}}>{s}</T>)}</g>}
       </TV>
       {[110, 830].map((x, i) => <Character key={x} def={anon(310 + i * 5, {glasses: undefined})} view="back" x={x} y={F + 80} scale={0.7} bodyDy={t > sell ? -8 * Math.abs(Math.sin(t * 9 + i)) : 0} tilt={3 * Math.sin(t * 2 + i)} shadow={false} />)}
     </Room>
@@ -84,7 +87,7 @@ const SceneE: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#3f5f80" floor="#7f8ea3">
       <Character def={ALT} x={AP.x} y={AP.y} scale={AP.s} turn={-0.3} expr={speak ? 'skeptic' : 'neutral'} blink={blink(t, 6)} talk={speak ? talk(t, [[q, end('L6')]]) : 0} bodyDy={breath(t)} tilt={speak ? 2 * Math.sin(t * 3.1) : 0} badge badgeGleam={(t - at('L5') + 0.05) / 0.5} pose={mixPose('idle', 'explain', seg(t, q + 0.2, q + 0.6) * (0.85 + 0.15 * Math.sin(t * 4)))} />
-      {t > q && <g transform={`translate(262 690) scale(${pop(t, q)})`}><path d="M130 60 L262 40 L150 120Z" fill="#fff" {...st} /><rect x={-206} y={-190} width={400} height={380} rx={34} fill="#fff" {...st} /><path d="M150 70 L176 62 L160 108Z" fill="#fff" />{['“We would', 'obviously', 'never run ads', 'in the way', 'Anthropic', 'depicts them”'].map((s, i) => <text key={s} x={-6} y={-122 + i * 56} textAnchor="middle" fill={INK} style={label(46)}>{s}</text>)}</g>}
+      {t > q && <g transform={`translate(262 690) scale(${pop(t, q)})`}><path d="M130 60 L262 40 L150 120Z" fill="#fff" {...st} /><rect x={-206} y={-190} width={400} height={380} rx={34} fill="#fff" {...st} /><path d="M150 70 L176 62 L160 108Z" fill="#fff" />{['“We would', 'obviously', 'never run ads', 'in the way', 'Anthropic', 'depicts them”'].map((s, i) => <T key={s} x={-6} y={-122 + i * 56} textAnchor="middle" fill={INK} style={label(46)}>{s}</T>)}</g>}
     </Room>
   );
 };
@@ -95,10 +98,10 @@ const SceneF: React.FC<{t: number}> = ({t}) => {
   const lab = on('L7', 'labeled'), wall = on('L7', 'change');
   return (
     <Room wall="#4f8a7c" floor="#c79a63">
-      <BigPhone x={625} y={810} s={1.04}><text x={-128} y={-206} fill="#55565b" style={label(30)}>ANSWER</text><Bubble x={0} y={-108} w={262} h={160} strokes={4} fill="#cdeee0" />
+      <BigPhone x={625} y={810} s={1.04}><T x={-128} y={-206} fill="#55565b" style={label(30)}>ANSWER</T><Bubble x={0} y={-108} w={262} h={160} strokes={4} fill="#cdeee0" />
         {t > wall && <path d={`M-150 8 H${lerp(-150, 150, seg(t, wall, wall + 0.35))}`} stroke="#e63946" strokeWidth={12} strokeDasharray="24 12" />}
-        <rect x={-131} y={58} width={262} height={150} rx={14} fill="#ffd23f" {...st} strokeWidth={6} /><text y={158} textAnchor="middle" fill={INK} style={label(76)}>AD</text>
-        {t > lab && <g transform={`translate(0 62) scale(${pop(t, lab)})`}><rect x={-104} y={-26} width={208} height={48} rx={24} fill="#1f1f22" /><text y={10} textAnchor="middle" fill="#fff" style={label(31)}>SPONSORED</text></g>}</BigPhone>
+        <rect x={-131} y={58} width={262} height={150} rx={14} fill="#ffd23f" {...st} strokeWidth={6} /><T y={158} textAnchor="middle" fill={INK} style={label(76)}>AD</T>
+        {t > lab && <g transform={`translate(0 62) scale(${pop(t, lab)})`}><rect x={-104} y={-26} width={208} height={48} rx={24} fill="#1f1f22" /><T y={10} textAnchor="middle" fill="#fff" style={label(31)}>SPONSORED</T></g>}</BigPhone>
       <Co id="openai" x={205} y={F} scale={0.95} turn={0.6} bodyDy={breath(t)} pose={mixPose('idle', 'present', seg(t, lab - 0.3, lab))} />
     </Room>
   );
@@ -122,7 +125,7 @@ const SceneG: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#34436b" floor="#59698c">
       <Bar x={250} h={h1} color="#10a37f" text="$1B" /><Bar x={660} h={h3} color="#ffd23f" text="$3B" />
-      {[['August', 250, at('L8')], ['Cyber Monday', 660, b]].map(([s, q, w]) => t > (w as number) && <text key={s} x={q as number} y={F + 42} textAnchor="middle" fill="#fff" style={{...label(38), paintOrder: 'stroke', stroke: INK, strokeWidth: 10, strokeLinejoin: 'round'}}>{s}</text>)}
+      {[['August', 250, at('L8')], ['Cyber Monday', 660, b]].map(([s, q, w]) => t > (w as number) && <T key={s} x={q as number} y={F + 42} textAnchor="middle" fill="#fff" style={{...label(38), paintOrder: 'stroke', stroke: INK, strokeWidth: 10, strokeLinejoin: 'round'}}>{s}</T>)}
       <Co id="openai" x={x} y={F - lerp(h1, h3, move) - 160 * 4 * move * (1 - move) + (hop ? j.dy * 0.62 : 0)} scale={0.62} pose={hop ? j.pose : move > 0 && move < 1 ? 'cheer' : 'idle'} feet={hop ? j.feet : undefined} bodyDy={hop ? j.bodyDy : breath(t)} />
       <Burst t={t} t0={a + 0.35} x={250} y={F - PX} /><Burst t={t} t0={b + 0.5} x={660} y={F - 3 * PX} />
     </Room>

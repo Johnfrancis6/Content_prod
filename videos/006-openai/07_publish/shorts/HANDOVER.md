@@ -27,13 +27,18 @@
   - Defect found while making it, also in S1 to S5 as delivered above: about 20 inserted pauses cut a running syllable. Rule now in `make_short.py`: a pause is added only where the voice dips by itself (24 dB under speech), else the sentence stays in one breath (printed NO GAP). Lines without a dip need a new take to get a pause.
   - Drive `draft/`: S1_v3 (53.2 s), S2_v4 (49.3 s), S3_v3 (67.5 s), S4_v3 (52.9 s), S5_v3 (48.9 s), S6_v1; they replace every earlier version. Wording and takes of S1 to S5 unchanged.
 
+- 2026-12-24, Franco: « n'oubli pas les  version francaises ». Done: the 6 Shorts in French (French narrator D-115, captions, on-screen texts, every event cued on the French words; method in `sound/README.md`). Drive `draft/006-openai_Sx_FR_v1.mp4`: S1 53.6 s, S2 49.2, S3 67.7, S4 57.4, S5 50.5, S6 53.6; voices `voice/SHORT_006_Sx_FR_v1.wav`.
+  - Checked: words of the final mixes heard by Whisper (differences are homophones or number spellings), frames read, −1.4 dBTP or lower, no still stretch over 2.6 s, English pictures unchanged. Acting not judged by ear.
+  - The French texts say "tu" (as validated); the long video says "vous".
+
 ## Waiting for Franco
-1. His view of S6, and of the repaired pauses in S1 to S5.
+1. His view of the French versions, of S6, and of the repaired pauses in S1 to S5.
+1b. How the French versions go out: second audio track on the English Short, or separate Shorts (only separate ones keep the French on-screen texts).
 2. The new music (he changes it later); today's two tracks are placeholders, LIC-PIX-0002 / 0003 `to_check`.
 
 ## Next step
-1. His remarks on S3 to S5.
-3. When the new music comes: change MUSIC / TENSE in `make_short.py`, rerun `plan` and the mix only (no picture render).
+1. His remarks, English and French.
+3. When the new music comes: change MUSIC / TENSE in `make_short.py`, rerun `plan` and the mix only, English and French (no picture render).
 4. S2: recheck price, market value and OpenAI's round on publication day (SF01, SF03, F038).
 5. Sets: stand-ins today; generated ones later (D-113).
 

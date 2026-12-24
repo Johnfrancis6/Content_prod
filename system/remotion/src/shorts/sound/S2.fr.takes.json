@@ -1,0 +1,53 @@
+{
+ "forced": {},
+ "lines": {
+  "L2.01.01": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 7.42,
+   "heard": "Le 18 d\u00e9cembre, Anthropique a cl\u00f4tur\u00e9 au-dessus de 2 000 milliards de dollars. La m\u00eame semaine, Open AI cherchait encore de l'argent."
+  },
+  "L2.01.02": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 3.21,
+   "heard": "m\u00eame m\u00e9tier. Alors pourquoi deux semaines si diff\u00e9rentes ?"
+  },
+  "L2.01.03": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 5.09,
+   "heard": "Anthropique est en bourse depuis novembre, chacun peut acheter une action et tout le monde peut lire ses comptes."
+  },
+  "L2.01.04": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 9.08,
+   "heard": "Open AI n'est pas en bourse, elle veut jusqu'\u00e0 20 milliards \u00e0 un prix de 1250 milliards. Mi d\u00e9cembre, la lev\u00e9e n'\u00e9tait toujours pas compl\u00e8te."
+  },
+  "L2.01.05": {
+   "take": "fr77",
+   "wer": 0.0,
+   "s": 7.11,
+   "heard": "Mais voici le retournement. L'action d'entropique perd 11 % en deux jours, puis reprend presque 11 % en un seul."
+  },
+  "L2.01.06": {
+   "take": "fr1235",
+   "wer": 0.125,
+   "s": 4.79,
+   "heard": "Et certaines banques de son entr\u00e9e en bourse disent qu'elles pourraient br\u00fbler 60 milliards l'an prochain."
+  },
+  "L2.01.07": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 3.39,
+   "heard": "\u00e0 laquelle confierais-tu ta derni\u00e8re pi\u00e8ce ? Dis-le en commentaire."
+  },
+  "L2.01.08": {
+   "take": "fr1235",
+   "wer": 0.0,
+   "s": 4.56,
+   "heard": "Prochain short, comment Open AI perd de l'argent, expliqu\u00e9 avec un seul dollar."
+  }
+ }
+}

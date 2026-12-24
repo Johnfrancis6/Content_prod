@@ -1,0 +1,778 @@
+{
+ "short": "S4",
+ "fps": 30,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Anthropic a fait une pub | pour le Super Bowl | qui se moque de ChatGPT. | Sam Altman l'a jug\u00e9e | clairement malhonn\u00eate.",
+   "start": 0.15,
+   "end": 7.423,
+   "g": [
+    0.15,
+    1.58,
+    2.79,
+    5.03,
+    6.45
+   ],
+   "w": [
+    [
+     "anthropic",
+     0.15
+    ],
+    [
+     "a",
+     0.91
+    ],
+    [
+     "fait",
+     1.03
+    ],
+    [
+     "une",
+     1.15
+    ],
+    [
+     "pub",
+     1.36
+    ],
+    [
+     "pour",
+     1.58
+    ],
+    [
+     "le",
+     1.6
+    ],
+    [
+     "super",
+     1.77
+    ],
+    [
+     "bowl",
+     2.01
+    ],
+    [
+     "qui",
+     2.79
+    ],
+    [
+     "se",
+     2.81
+    ],
+    [
+     "moque",
+     3.03
+    ],
+    [
+     "de",
+     3.33
+    ],
+    [
+     "chatgpt",
+     3.45
+    ],
+    [
+     "sam",
+     5.03
+    ],
+    [
+     "altman",
+     5.22
+    ],
+    [
+     "l'a",
+     5.68
+    ],
+    [
+     "jugee",
+     5.94
+    ],
+    [
+     "clairement",
+     6.45
+    ],
+    [
+     "malhonnete",
+     6.79
+    ]
+   ],
+   "cue": {
+    "made": 1.03,
+    "mocking": 3.03,
+    "sam": 5.03,
+    "clearly": 6.45
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Pourquoi se battaient-ils ? | Pour ton ChatGPT gratuit.",
+   "start": 7.923,
+   "end": 10.996,
+   "g": [
+    7.923,
+    9.663
+   ],
+   "w": [
+    [
+     "pourquoi",
+     7.923
+    ],
+    [
+     "se",
+     8.203
+    ],
+    [
+     "battaient",
+     8.423
+    ],
+    [
+     "ils",
+     9.643
+    ],
+    [
+     "pour",
+     9.663
+    ],
+    [
+     "ton",
+     9.683
+    ],
+    [
+     "chatgpt",
+     9.863
+    ],
+    [
+     "gratuit",
+     10.503
+    ]
+   ],
+   "cue": {
+    "your": 9.663,
+    "free": 10.503
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Janvier 2026. | OpenAI annonce qu'elle va | tester la publicit\u00e9, | pour les gratuits | et la formule \u00e0 8 dollars.",
+   "start": 11.496,
+   "end": 19.429,
+   "g": [
+    11.496,
+    13.956,
+    15.556,
+    17.016,
+    17.906
+   ],
+   "w": [
+    [
+     "janvier",
+     11.496
+    ],
+    [
+     "2026",
+     11.956
+    ],
+    [
+     "openai",
+     13.956
+    ],
+    [
+     "annonce",
+     14.476
+    ],
+    [
+     "qu'elle",
+     15.276
+    ],
+    [
+     "va",
+     15.436
+    ],
+    [
+     "tester",
+     15.556
+    ],
+    [
+     "la",
+     15.816
+    ],
+    [
+     "publicite",
+     15.976
+    ],
+    [
+     "pour",
+     17.016
+    ],
+    [
+     "les",
+     17.036
+    ],
+    [
+     "gratuits",
+     17.216
+    ],
+    [
+     "et",
+     17.906
+    ],
+    [
+     "la",
+     17.926
+    ],
+    [
+     "formule",
+     18.096
+    ],
+    [
+     "a",
+     18.646
+    ],
+    [
+     "8",
+     18.666
+    ],
+    [
+     "dollars",
+     18.896
+    ]
+   ],
+   "cue": {
+    "2026": 11.956,
+    "openai": 13.956,
+    "says": 14.476,
+    "ads": 15.976,
+    "free": 17.216,
+    "eight": 18.666
+   }
+  },
+  {
+   "id": "L4",
+   "text": "F\u00e9vrier. | Dans la pub d'Anthropic, | un chatbot donne un conseil, | puis se met \u00e0 vendre. | Le slogan en ligne : | la pub arrive dans l'IA, | mais pas dans Claude.",
+   "start": 19.779,
+   "end": 29.461,
+   "g": [
+    19.779,
+    20.689,
+    22.099,
+    24.039,
+    25.439,
+    26.719,
+    28.689
+   ],
+   "w": [
+    [
+     "fevrier",
+     19.779
+    ],
+    [
+     "dans",
+     20.689
+    ],
+    [
+     "la",
+     20.819
+    ],
+    [
+     "pub",
+     21.069
+    ],
+    [
+     "d'anthropic",
+     21.089
+    ],
+    [
+     "un",
+     22.099
+    ],
+    [
+     "chatbot",
+     22.119
+    ],
+    [
+     "donne",
+     22.659
+    ],
+    [
+     "un",
+     22.999
+    ],
+    [
+     "conseil",
+     23.119
+    ],
+    [
+     "puis",
+     24.039
+    ],
+    [
+     "se",
+     24.059
+    ],
+    [
+     "met",
+     24.299
+    ],
+    [
+     "a",
+     24.499
+    ],
+    [
+     "vendre",
+     24.579
+    ],
+    [
+     "le",
+     25.439
+    ],
+    [
+     "slogan",
+     25.459
+    ],
+    [
+     "en",
+     25.839
+    ],
+    [
+     "ligne",
+     26.059
+    ],
+    [
+     "la",
+     26.719
+    ],
+    [
+     "pub",
+     27.009
+    ],
+    [
+     "arrive",
+     27.029
+    ],
+    [
+     "dans",
+     27.449
+    ],
+    [
+     "l'ia",
+     27.669
+    ],
+    [
+     "mais",
+     28.689
+    ],
+    [
+     "pas",
+     28.879
+    ],
+    [
+     "dans",
+     28.899
+    ],
+    [
+     "claude",
+     29.069
+    ]
+   ],
+   "cue": {
+    "in": 20.689,
+    "gives": 22.659,
+    "then": 24.039,
+    "selling": 24.579,
+    "the": 25.439,
+    "ads": 26.719,
+    "but": 28.689
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Altman :",
+   "start": 29.961,
+   "end": 30.529,
+   "g": [
+    29.961
+   ],
+   "w": [
+    [
+     "altman",
+     29.961
+    ]
+   ],
+   "cue": {}
+  },
+  {
+   "id": "L6",
+   "text": "\u00c9videmment, nous ne ferions | jamais de la pub | comme Anthropic la montre.",
+   "start": 31.129,
+   "end": 34.411,
+   "g": [
+    31.129,
+    32.549,
+    33.209
+   ],
+   "w": [
+    [
+     "evidemment",
+     31.129
+    ],
+    [
+     "nous",
+     31.999
+    ],
+    [
+     "ne",
+     32.019
+    ],
+    [
+     "ferions",
+     32.189
+    ],
+    [
+     "jamais",
+     32.549
+    ],
+    [
+     "de",
+     32.809
+    ],
+    [
+     "la",
+     33.029
+    ],
+    [
+     "pub",
+     33.189
+    ],
+    [
+     "comme",
+     33.209
+    ],
+    [
+     "anthropic",
+     33.509
+    ],
+    [
+     "la",
+     33.989
+    ],
+    [
+     "montre",
+     34.109
+    ]
+   ],
+   "cue": {}
+  },
+  {
+   "id": "L7",
+   "text": "OpenAI dit que ses pubs | sont signal\u00e9es et ne changent | pas les r\u00e9ponses. | Et il dit qu'Anthropic vend | un produit cher | \u00e0 des gens riches.",
+   "start": 35.061,
+   "end": 43.087,
+   "g": [
+    35.061,
+    36.941,
+    38.411,
+    39.941,
+    41.361,
+    42.121
+   ],
+   "w": [
+    [
+     "openai",
+     35.061
+    ],
+    [
+     "dit",
+     35.741
+    ],
+    [
+     "que",
+     36.261
+    ],
+    [
+     "ses",
+     36.421
+    ],
+    [
+     "pubs",
+     36.661
+    ],
+    [
+     "sont",
+     36.941
+    ],
+    [
+     "signalees",
+     37.041
+    ],
+    [
+     "et",
+     37.801
+    ],
+    [
+     "ne",
+     37.821
+    ],
+    [
+     "changent",
+     38.001
+    ],
+    [
+     "pas",
+     38.411
+    ],
+    [
+     "les",
+     38.431
+    ],
+    [
+     "reponses",
+     38.601
+    ],
+    [
+     "et",
+     39.941
+    ],
+    [
+     "il",
+     39.961
+    ],
+    [
+     "dit",
+     40.141
+    ],
+    [
+     "qu'anthropic",
+     40.321
+    ],
+    [
+     "vend",
+     41.171
+    ],
+    [
+     "un",
+     41.361
+    ],
+    [
+     "produit",
+     41.481
+    ],
+    [
+     "cher",
+     41.761
+    ],
+    [
+     "a",
+     42.121
+    ],
+    [
+     "des",
+     42.301
+    ],
+    [
+     "gens",
+     42.441
+    ],
+    [
+     "riches",
+     42.601
+    ]
+   ],
+   "cue": {
+    "labeled": 37.041,
+    "change": 38.001,
+    "and#2": 39.941,
+    "expensive": 41.761,
+    "rich": 42.601
+   }
+  },
+  {
+   "id": "L8",
+   "text": "En ao\u00fbt, la pub dans ChatGPT | tournait \u00e0 | un milliard de dollars par an. | Le jour du Cyber Monday : | trois.",
+   "start": 43.537,
+   "end": 50.406,
+   "g": [
+    43.537,
+    45.917,
+    46.467,
+    48.457,
+    50.147
+   ],
+   "w": [
+    [
+     "en",
+     43.537
+    ],
+    [
+     "aout",
+     43.677
+    ],
+    [
+     "la",
+     44.497
+    ],
+    [
+     "pub",
+     44.727
+    ],
+    [
+     "dans",
+     44.877
+    ],
+    [
+     "chatgpt",
+     45.057
+    ],
+    [
+     "tournait",
+     45.917
+    ],
+    [
+     "a",
+     46.237
+    ],
+    [
+     "un",
+     46.467
+    ],
+    [
+     "milliard",
+     46.487
+    ],
+    [
+     "de",
+     46.897
+    ],
+    [
+     "dollars",
+     46.997
+    ],
+    [
+     "par",
+     47.197
+    ],
+    [
+     "an",
+     47.357
+    ],
+    [
+     "le",
+     48.457
+    ],
+    [
+     "jour",
+     48.477
+    ],
+    [
+     "du",
+     48.797
+    ],
+    [
+     "cyber",
+     48.997
+    ],
+    [
+     "monday",
+     49.257
+    ],
+    [
+     "trois",
+     50.147
+    ]
+   ],
+   "cue": {
+    "chatgpt": 45.057,
+    "one": 46.467,
+    "on": 48.457,
+    "three": 50.147
+   }
+  },
+  {
+   "id": "L9",
+   "text": "Envoie \u00e7a \u00e0 un ami | qui utilise ChatGPT | gratuitement.",
+   "start": 51.206,
+   "end": 54.302,
+   "g": [
+    51.206,
+    52.226,
+    53.626
+   ],
+   "w": [
+    [
+     "envoie",
+     51.206
+    ],
+    [
+     "ca",
+     51.566
+    ],
+    [
+     "a",
+     51.686
+    ],
+    [
+     "un",
+     51.886
+    ],
+    [
+     "ami",
+     52.006
+    ],
+    [
+     "qui",
+     52.226
+    ],
+    [
+     "utilise",
+     52.486
+    ],
+    [
+     "chatgpt",
+     53.016
+    ],
+    [
+     "gratuitement",
+     53.626
+    ]
+   ],
+   "cue": {
+    "this": 51.566,
+    "free": 53.626
+   }
+  },
+  {
+   "id": "L10",
+   "text": "Prochain Short : | qui gagne vraiment ?",
+   "start": 54.702,
+   "end": 56.453,
+   "g": [
+    54.702,
+    55.802
+   ],
+   "w": [
+    [
+     "prochain",
+     54.702
+    ],
+    [
+     "short",
+     55.022
+    ],
+    [
+     "qui",
+     55.802
+    ],
+    [
+     "gagne",
+     55.822
+    ],
+    [
+     "vraiment",
+     56.122
+    ]
+   ],
+   "cue": {}
+  }
+ ],
+ "duration": 57.35,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word"
+}

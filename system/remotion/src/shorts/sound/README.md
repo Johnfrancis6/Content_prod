@@ -7,3 +7,10 @@
 
 `pace.json`: the chosen pauses (after a line, before a word) and the speed of each line. After a change: `voice`, `plan`, render, mix.
 The timing file holds the start of every word (`w`); pictures (`on('L3', 'fifty')`) and sounds (`on("L3", "fifty")`) are cued on the same words.
+
+## French versions
+- Same drawing, French voice, captions and on-screen texts. Text, spoken form and cues: `fr_lines.py` (each English cue word → the French word that triggers it). On-screen texts: `../lang.tsx` (an untranslated text stops the render).
+- `python qwen_fr.py S1,S2 REF_DIR OUT [--seed N] [--lines L1.01.02]`: takes cloned from `channel/narrator_fr/` (Drive, LIC-EL-0014), heard again by Whisper.
+- `make_short.py voice S1 WORK TAKES… --fr`, `make_short.py plan S1 --fr` → `S1.fr.*`, `Short006S1.fr.timing.json`.
+- Render with the French entry: `npx remotion render src/shorts/index.fr.ts Short-006-S1 S1.fr.mp4`, then the usual mix with `S1.fr.plan.json`.
+- After an English wording change, redo the French line too.
