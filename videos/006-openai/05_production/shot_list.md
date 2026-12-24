@@ -30,19 +30,19 @@
 | 024 | 0:36.0 | 1.1 | B01.04 | wide | push 0.05 | cut | thumbnail: the needle |
 | 025 | 0:37.1 | 1.1 | B01.04 | insert | push 0.12 | cut | it dents… black |
 | 026 | 0:38.2 | 1.6 | B02.01 | wide | push 0.05 | cut | chapter card |
-| 027 | 0:39.8 | 3.1 | B02.01 | wide | push 0.05 | cut | the box lands on the table |
-| 028 | 0:43.0 | 3.1 | B02.01 | medium | push 0.04 | cut | one centimetre to the left: perfect |
-| 029 | 0:46.0 | 3.3 | B02.01 | medium | push 0.04 | cut | no shareholders: hand up |
-| 030 | 0:49.3 | 4.1 | B02.01 | insert | push 0.08 | cut | just a box |
+| 027 | 0:39.7 | 2.8 | B02.01 | wide | push 0.04, shake | cut | December 2015, a small team |
+| 028 | 0:42.5 | 3.6 | B02.01 | wide | push 0.03 | cut | the very big idea lights up; for everyone |
+| 029 | 0:46.1 | 3.3 | B02.01 | wide | push 0.03, shake | cut | no shareholders, no profit |
+| 030 | 0:49.4 | 4.1 | B02.01 | medium | push 0.05, shake | cut | just a box; one centimetre to the right: perfect |
 | 031 | 0:53.4 | 3.5 | B02.02 | wide | push 0.04 | cut | the giant cheque arrives |
 | 032 | 0:56.9 | 2.5 | B02.02 | medium | push 0.05 | cut | a billion, promised |
 | 033 | 0:59.4 | 1.8 | B02.02 | medium | push 0.04 | cut | hand out: can I have it? |
 | 034 | 1:01.3 | 2.5 | B02.02 | wide | push 0.05 | cut | too big for the slot, out they go |
 | 035 | 1:03.7 | 1.7 | B02.02 | close | push 0.06 | cut | left with nothing |
 | 036 | 1:05.5 | 1.7 | B02.03 | medium | hold | cut | five years in one shake |
-| 037 | 1:07.2 | 2.4 | B02.03 | wide | hold | cut | one coin; hold the figure |
-| 038 | 1:09.6 | 3.9 | B02.03 | wide | pan | cut | on all fours after a coin |
-| 039 | 1:13.4 | 2.7 | B02.03 | medium | push 0.04 | cut | got it |
+| 037 | 1:07.2 | 2.3 | B02.03 | wide | hold | cut | one coin; hold the figure |
+| 038 | 1:09.5 | 3.9 | B02.03 | wide | push 0.03 | cut | the friend who promised dinner brings the bread |
+| 039 | 1:13.4 | 2.7 | B02.03 | wide | pan | cut | on all fours after a coin |
 | 040 | 1:16.1 | 2.0 | B02.03 | wide | push 0.05 | cut | something wakes up in the corner |
 | 041 | 1:18.1 | 2.4 | B02.03 | close | push 0.08 | cut | hungry |
 | 042 | 1:20.4 | 2.8 | B03.01 | wide | push 0.05 | cut | feeding time: books, photos |
@@ -73,10 +73,10 @@
 | 067 | 2:23.6 | 3.0 | B03.03 | wide | push 0.06 | cut | and the computer is still hungry |
 | 068 | 2:26.7 | 1.6 | B03.03 | close | push 0.06 | cut | feed me |
 | 069 | 2:28.3 | 3.0 | B04.01 | wide | push 0.05 | cut | a box, and people who want a return |
-| 070 | 2:31.3 | 3.2 | B04.01 | medium | push 0.05 | cut | he screws a lid on it |
-| 071 | 2:34.5 | 4.3 | B04.01 | wide | hold | cut | the rule, drawn |
-| 072 | 2:38.8 | 3.7 | B04.01 | medium | push 0.05 | cut | anything above goes back up |
-| 073 | 2:42.5 | 1.5 | B04.01 | medium | hold | cut | how much can I make? |
+| 070 | 2:31.3 | 3.5 | B04.01 | medium | push 0.05 | cut | he screws a lid on it |
+| 071 | 2:34.7 | 5.5 | B04.01 | wide | hold | cut | the company's jar, up to a line |
+| 072 | 2:40.3 | 2.3 | B04.01 | wide | hold | cut | anything above runs into the non-profit |
+| 073 | 2:42.6 | 1.5 | B04.01 | medium | hold | cut | how much can I make? |
 | 074 | 2:44.1 | 2.0 | B04.01 | medium | hold | cut | only a hundred times |
 | 075 | 2:46.0 | 1.1 | B04.01 | close | hold | cut | only? |
 | 076 | 2:47.1 | 3.6 | B04.01 | wide | push 0.05 | cut | principles; he nearly faints |
@@ -85,148 +85,148 @@
 | 079 | 2:55.1 | 4.0 | B04.02 | medium | push 0.05 | cut | his socket, his computers |
 | 080 | 2:59.1 | 1.7 | B04.02 | wide | hold | cut | investor and landlord |
 | 081 | 3:00.8 | 3.0 | B04.02 | medium | push 0.06 | cut | back for the rent |
-| 082 | 3:03.8 | 2.7 | B04.03 | medium | push 0.05 | cut | a piece of gum |
-| 083 | 3:06.5 | 4.3 | B04.03 | wide | hold | cut | left the box, right the bubble |
-| 084 | 3:10.8 | 2.9 | B04.03 | medium | push 0.06 | cut | what people think you'll be worth |
-| 085 | 3:13.7 | 2.5 | B04.03 | medium | hold | cut | count one, blow the other |
-| 086 | 3:16.2 | 3.6 | B04.03 | close | hold | cut | pop on the nose, he starts again |
-| 087 | 3:19.8 | 3.4 | B04.03 | medium | pan | cut | what happens when everybody wants it? |
-| 088 | 3:23.1 | 1.8 | B05.01 | wide | push 0.05 | cut | chapter card |
-| 089 | 3:24.9 | 2.4 | B05.01 | wide | push 0.05 | cut | the counter opens |
-| 090 | 3:27.3 | 3.0 | B05.01 | medium | push 0.05 | cut | plug in, pay |
-| 091 | 3:30.3 | 1.9 | B05.01 | medium | hold | cut | first customers |
-| 092 | 3:32.3 | 2.6 | B05.01 | wide | hold | whip | eleven handshakes, faster and faster |
-| 093 | 3:34.8 | 2.5 | B05.01 | medium | push 0.06 | cut | his hand hurts |
-| 094 | 3:37.3 | 3.0 | B05.01 | wide | hold | cut | the boxes become a building |
-| 095 | 3:40.3 | 3.5 | B05.01 | medium | push 0.06 | cut | keep an eye on it |
-| 096 | 3:43.8 | 3.1 | B06.01 | wide | push 0.05 | cut | a tiny test on a table |
-| 097 | 3:46.9 | 2.1 | B06.01 | medium | push 0.03 | cut | done; coffee |
-| 098 | 3:49.0 | 3.2 | B06.01 | medium | hold | cut | coffee time |
-| 099 | 3:52.2 | 1.9 | B06.01 | insert | push 0.08 | cut | Jurassic Park: the cup trembles |
-| 100 | 3:54.1 | 3.2 | B06.01 | medium | push 0.03 | cut | one click, ten clicks |
-| 101 | 3:57.3 | 2.8 | B06.01 | medium | push 0.06 | cut | the uncle who prints his emails |
-| 102 | 4:00.1 | 3.6 | B06.01 | wide | shake | cut | up to the ceiling |
-| 103 | 4:03.8 | 4.9 | B06.01 | wide | push 0.05 | cut | he has to come in by the window |
-| 104 | 4:08.7 | 3.3 | B06.02 | wide | shake | cut | Microsoft runs back in |
-| 105 | 4:12.0 | 2.6 | B06.02 | medium | hold | cut | ten billion; the bubble starts |
-| 106 | 4:14.6 | 2.2 | B06.02 | medium | push 0.05 | cut | it doubles |
-| 107 | 4:16.8 | 2.0 | B06.02 | wide | hold | cut | everybody looks at the queue |
-| 108 | 4:18.8 | 3.2 | B06.02 | medium | push 0.05 | cut | nobody looks at the kitchen |
-| 109 | 4:22.0 | 4.1 | B06.02 | medium | push 0.06 | cut | the bill is coming |
-| 110 | 4:26.1 | 2.9 | B07.01 | wide | push 0.04 | cut | Friday, the board table |
-| 111 | 4:29.0 | 2.2 | B07.01 | wide | shake | cut | his chair is pulled away |
-| 112 | 4:31.2 | 3.0 | B07.01 | medium | push 0.05 | cut | Sutskever looks down |
-| 113 | 4:34.2 | 4.6 | B07.01 | medium | push 0.04 | cut | outside, with a box and no details |
-| 114 | 4:38.8 | 4.8 | B07.01 | medium | push 0.06 | cut | before lunch? |
-| 115 | 4:43.6 | 3.2 | B07.01 | insert | push 0.05 | cut | the old box has the key |
-| 116 | 4:46.9 | 3.4 | B07.01 | wide | push 0.04 | cut | the box sits on top of everything |
-| 117 | 4:50.2 | 3.5 | B07.01 | insert | push 0.10 | cut | billions in the building, one key |
-| 118 | 4:53.8 | 2.6 | B07.02 | medium | hold | cut | too small |
-| 119 | 4:56.4 | 1.8 | B07.02 | wide | hold | cut | Saturday, the cap flies on |
-| 120 | 4:58.1 | 2.8 | B07.02 | medium | hold | cut | down to the chin |
-| 121 | 5:00.9 | 2.2 | B07.02 | wide | hold | cut | even the cleaner refuses |
-| 122 | 5:03.1 | 2.7 | B07.02 | medium | push 0.05 | cut | keep milk longer |
-| 123 | 5:05.8 | 5.1 | B07.03 | wide | pan | cut | a letter goes round |
-| 124 | 5:10.9 | 4.1 | B07.03 | wide | push 0.04 | cut | hundreds of hands sign |
-| 125 | 5:15.0 | 3.4 | B07.03 | medium | push 0.05 | cut | one name on the letter |
-| 126 | 5:18.4 | 2.6 | B07.03 | close | push 0.05 | cut | a long breath |
-| 127 | 5:21.0 | 3.5 | B07.03 | insert | push 0.04 | cut | he signs |
-| 128 | 5:24.5 | 3.7 | B07.03 | wide | push 0.04 | cut | back with a towel |
-| 129 | 5:28.2 | 2.0 | B07.03 | close | push 0.06 | cut | regret |
-| 130 | 5:30.3 | 2.8 | B07.04 | wide | hold | cut | the chair rolls back in |
-| 131 | 5:33.0 | 1.8 | B07.04 | medium | hold | cut | a deal, a new board |
-| 132 | 5:34.9 | 6.4 | B07.04 | medium | push 0.04, shake | cut | the review lands |
-| 133 | 5:41.3 | 4.0 | B07.04 | medium | push 0.06 | cut | same chair, same bubble |
-| 134 | 5:45.3 | 4.4 | B07.04 | wide | push 0.04 | cut | everybody wants him |
-| 135 | 5:49.6 | 2.0 | B07.04 | close | push 0.07 | cut | so why is he losing money? |
-| 136 | 5:51.7 | 1.3 | B08.01 | wide | push 0.05 | cut | chapter card |
-| 137 | 5:53.0 | 3.0 | B08.01 | wide | push 0.04 | cut | ten tables, all full |
-| 138 | 5:56.1 | 3.8 | B08.01 | wide | push 0.03 | cut | nine say thank you and leave |
-| 139 | 5:59.8 | 2.5 | B08.01 | medium | push 0.05 | cut | lovely people, empty till |
-| 140 | 6:02.3 | 3.1 | B08.01 | medium | push 0.03 | cut | the tenth pays: ding |
-| 141 | 6:05.4 | 3.0 | B08.01 | wide | hold | cut | nine out of ten |
-| 142 | 6:08.4 | 2.3 | B08.01 | medium | push 0.06 | cut | he won't let go of the tenth |
-| 143 | 6:10.7 | 4.9 | B08.02 | wide | push 0.04 | cut | one poster, one crowd: nothing to pay |
-| 144 | 6:15.6 | 2.8 | B08.02 | medium | hold | cut | one more person costs nothing |
-| 145 | 6:18.4 | 4.2 | B08.02 | wide | push 0.04 | cut | but here, each person lights an oven |
-| 146 | 6:22.7 | 3.3 | B08.02 | medium | push 0.05 | cut | the hungry computer is the cook |
-| 147 | 6:26.0 | 3.4 | B08.02 | wide | hold | cut | cooked to order |
-| 148 | 6:29.3 | 2.4 | B08.02 | medium | push 0.05 | cut | a poem, with a blowtorch |
-| 149 | 6:31.8 | 2.0 | B08.02 | medium | push 0.05 | cut | an oven turns on |
-| 150 | 6:33.8 | 2.9 | B08.03 | medium | push 0.05 | cut | idea: make the big eaters pay |
-| 151 | 6:36.7 | 4.0 | B08.03 | wide | push 0.04 | cut | the VIP table opens |
-| 152 | 6:40.7 | 3.8 | B08.03 | medium | push 0.05 | cut | one month later |
-| 153 | 6:44.5 | 3.8 | B08.03 | wide | hold | cut | he posts it himself |
-| 154 | 6:48.3 | 3.7 | B08.03 | close | push 0.06 | cut | people use it much more |
-| 155 | 6:52.0 | 2.8 | B08.03 | wide | push 0.03 | cut | he packs the buffet |
-| 156 | 6:54.7 | 2.3 | B08.03 | medium | push 0.05 | cut | his smile twitches |
-| 157 | 6:57.1 | 3.9 | B08.03 | wide | push 0.07 | cut | and that's not the expensive part |
-| 158 | 7:01.0 | 4.4 | B09.01 | medium | push 0.05 | cut | one dollar in |
-| 159 | 7:05.4 | 3.4 | B09.01 | wide | hold | cut | two sixty out, goodbye |
-| 160 | 7:08.8 | 5.3 | B09.01 | medium | hold | cut | 57 cents: the meals |
-| 161 | 7:14.1 | 3.8 | B09.01 | wide | push 0.03 | cut | the same again; and the rest? |
-| 162 | 7:17.9 | 4.9 | B09.02 | wide | shake | cut | sledgehammer: that's research |
-| 163 | 7:22.8 | 2.9 | B09.02 | wide | hold | cut | bigger, smarter kitchen |
-| 164 | 7:25.7 | 2.4 | B09.02 | medium | push 0.05 | cut | so proud |
-| 165 | 7:28.0 | 3.4 | B09.02 | wide | push 0.05 | cut | the neighbour opens a better one |
-| 166 | 7:31.4 | 2.6 | B09.02 | wide | push 0.04 | whip | the customers cross the street |
-| 167 | 7:34.0 | 2.0 | B09.02 | medium | push 0.05 | cut | pick up the hammer |
-| 168 | 7:36.0 | 2.6 | B09.03 | medium | push 0.04 | cut | somebody holds the receipt |
-| 169 | 7:38.7 | 1.8 | B09.03 | medium | pan | cut | badge reveal: Friar |
-| 170 | 7:40.5 | 3.7 | B09.03 | medium | push 0.05 | cut | her real sentence |
-| 171 | 7:44.2 | 2.9 | B09.03 | wide | push 0.03 | cut | the receipt crosses the street |
-| 172 | 7:47.2 | 2.9 | B09.03 | medium | push 0.05 | cut | and wraps a passer-by |
-| 173 | 7:50.1 | 3.9 | B09.04 | medium | push 0.05 | cut | clapperboard: we made this up |
-| 174 | 7:54.0 | 1.9 | B09.04 | medium | hold | cut | we made one dollar! |
-| 175 | 7:55.9 | 1.9 | B09.04 | medium | hold | cut | we spent two sixty |
-| 176 | 7:57.8 | 2.0 | B09.04 | medium | hold | cut | more customers |
-| 177 | 7:59.8 | 2.4 | B09.04 | medium | hold | cut | nine don't pay |
-| 178 | 8:02.3 | 1.1 | B09.04 | close | hold | cut | a LOT more customers |
-| 179 | 8:03.4 | 2.8 | B09.04 | wide | hold | cut | her look; the lights go out |
-| 180 | 8:06.2 | 3.0 | B09.04 | medium | push 0.06 | cut | who covers the missing $1.60? |
-| 181 | 8:09.2 | 4.9 | B10.01 | wide | push 0.05 | cut | welcome to the merry-go-round |
-| 182 | 8:14.1 | 2.3 | B10.01 | medium | push 0.03 | cut | first horse |
-| 183 | 8:16.4 | 3.4 | B10.01 | medium | push 0.05 | cut | remember the landlord? |
-| 184 | 8:19.8 | 4.2 | B10.01 | wide | hold | cut | a quarter of the restaurant is his |
-| 185 | 8:24.0 | 6.7 | B10.01 | medium | push 0.05 | cut | and he runs the booth and the switch |
-| 186 | 8:30.7 | 4.8 | B10.01 | medium | push 0.06 | cut | one way to keep the rent coming |
-| 187 | 8:35.5 | 4.3 | B10.02 | medium | push 0.04 | cut | second horse: Nvidia |
-| 188 | 8:39.8 | 3.9 | B10.02 | wide | hold | cut | up to a hundred billion |
-| 189 | 8:43.7 | 3.5 | B10.02 | medium | push 0.04 | cut | scaled back, but look at the shape |
-| 190 | 8:47.2 | 4.1 | B10.02 | wide | hold | cut | out as money, back as an order |
-| 191 | 8:51.4 | 2.7 | B10.02 | medium | push 0.06 | cut | round and round |
-| 192 | 8:54.1 | 1.9 | B10.02 | medium | hold | cut | is it the same suitcase? |
-| 193 | 8:56.0 | 1.1 | B10.02 | wide | hold | cut | a big hand: yes |
-| 194 | 8:57.1 | 1.4 | B10.02 | medium | hold | cut | why is it worth more? |
-| 195 | 8:58.5 | 2.4 | B10.02 | medium | push 0.05 | cut | inside: a photo of the suitcase |
-| 196 | 9:00.9 | 4.5 | B10.03 | wide | push 0.05 | cut | a lemonade stand |
-| 197 | 9:05.4 | 3.2 | B10.03 | wide | hold | cut | bought for a thousand |
-| 198 | 9:08.6 | 3.6 | B10.03 | medium | push 0.04 | cut | because the first guy paid a thousand |
-| 199 | 9:12.3 | 2.5 | B10.03 | insert | hold | cut | same lemons |
-| 200 | 9:14.8 | 4.5 | B10.03 | medium | push 0.04 | cut | the price floats away |
-| 201 | 9:19.2 | 2.8 | B10.03 | insert | push 0.05 | cut | the lemonade's real, the rest is air |
-| 202 | 9:22.1 | 3.8 | B10.04 | wide | push 0.05 | cut | the music has stopped |
-| 203 | 9:25.9 | 2.4 | B10.04 | medium | hold | cut | this man |
-| 204 | 9:28.3 | 5.5 | B10.04 | medium | push 0.05 | cut | the uneasy half |
-| 205 | 9:33.8 | 5.3 | B10.04 | medium | push 0.05 | cut | the shining half |
-| 206 | 9:39.1 | 3.8 | B10.04 | wide | push 0.06 | cut | how far can you blow? |
-| 207 | 9:42.8 | 1.0 | B11.01 | wide | push 0.05 | cut | chapter card |
-| 208 | 9:43.8 | 3.4 | B11.01 | wide | push 0.03 | cut | the bubble pulls him up |
-| 209 | 9:47.2 | 3.3 | B11.01 | wide | push 0.03 | cut | three hundred |
-| 210 | 9:50.5 | 4.9 | B11.01 | wide | push 0.04 | cut | eight fifty-two |
-| 211 | 9:55.4 | 2.5 | B11.01 | medium | hold | cut | loses money on lunch |
-| 212 | 9:57.9 | 5.0 | B11.01 | wide | push 0.03 | cut | one slice of my pizza |
-| 213 | 10:02.8 | 5.0 | B11.01 | medium | push 0.05 | cut | a thousand-dollar pizza |
-| 214 | 10:07.8 | 2.8 | B11.02 | wide | push 0.03 | cut | the lid unscrews |
-| 215 | 10:10.6 | 3.9 | B11.02 | wide | hold | cut | and falls for a long time |
-| 216 | 10:14.5 | 3.0 | B11.02 | wide | push 0.03 | cut | a little man at the very top |
-| 217 | 10:17.5 | 1.8 | B11.02 | medium | hold | cut | the whistle; Altman freezes |
-| 218 | 10:19.3 | 2.2 | B11.02 | wide | hold | cut | one foot in the air |
-| 219 | 10:21.5 | 3.1 | B11.02 | wide | push 0.03 | cut | referee and players |
-| 220 | 10:24.6 | 2.4 | B11.02 | medium | hold | cut | Altman included |
-| 221 | 10:27.0 | 5.2 | B11.02 | wide | push 0.06 | cut | the box keeps the whistle, you get the bill |
-| 222 | 10:32.2 | 4.6 | B12.01 | wide | push 0.03 | cut | the counter in the snow |
-| 223 | 10:36.8 | 5.0 | B12.01 | medium | push 0.04 | cut | an hour, a second |
+| 082 | 3:03.8 | 2.8 | B04.03 | medium | push 0.05 | cut | a piece of gum |
+| 083 | 3:06.6 | 6.6 | B04.03 | wide | hold | cut | left, the cash you count; right, the value you blow |
+| 084 | 3:13.1 | 2.9 | B04.03 | wide | hold | cut | one, two, three… and he blows |
+| 085 | 3:16.1 | 3.7 | B04.03 | close | hold | cut | pop on the nose, he starts again |
+| 086 | 3:19.8 | 3.4 | B04.03 | medium | pan | cut | what happens when everybody wants it? |
+| 087 | 3:23.1 | 1.8 | B05.01 | wide | push 0.05 | cut | chapter card |
+| 088 | 3:24.9 | 2.4 | B05.01 | wide | push 0.05 | cut | the counter opens |
+| 089 | 3:27.3 | 3.0 | B05.01 | medium | push 0.05 | cut | plug in, pay |
+| 090 | 3:30.3 | 1.9 | B05.01 | medium | hold | cut | first customers |
+| 091 | 3:32.3 | 2.6 | B05.01 | wide | hold | whip | eleven handshakes, faster and faster |
+| 092 | 3:34.8 | 2.5 | B05.01 | medium | push 0.06 | cut | his hand hurts |
+| 093 | 3:37.3 | 3.0 | B05.01 | wide | hold | cut | the boxes become a building |
+| 094 | 3:40.3 | 3.5 | B05.01 | medium | push 0.06 | cut | keep an eye on it |
+| 095 | 3:43.8 | 3.1 | B06.01 | wide | push 0.05 | cut | a tiny test on a table |
+| 096 | 3:46.9 | 2.1 | B06.01 | medium | push 0.03 | cut | done; coffee |
+| 097 | 3:49.0 | 3.2 | B06.01 | medium | hold | cut | coffee time |
+| 098 | 3:52.2 | 1.9 | B06.01 | insert | push 0.08 | cut | Jurassic Park: the cup trembles |
+| 099 | 3:54.1 | 3.2 | B06.01 | medium | push 0.03 | cut | one click, ten clicks |
+| 100 | 3:57.3 | 2.8 | B06.01 | medium | push 0.06 | cut | the uncle who prints his emails |
+| 101 | 4:00.1 | 3.6 | B06.01 | wide | shake | cut | up to the ceiling |
+| 102 | 4:03.8 | 4.9 | B06.01 | wide | push 0.05 | cut | he has to come in by the window |
+| 103 | 4:08.7 | 3.3 | B06.02 | wide | shake | cut | Microsoft runs back in |
+| 104 | 4:12.0 | 2.6 | B06.02 | medium | hold | cut | ten billion; the bubble starts |
+| 105 | 4:14.6 | 2.2 | B06.02 | medium | push 0.05 | cut | it doubles |
+| 106 | 4:16.8 | 2.0 | B06.02 | wide | hold | cut | everybody looks at the queue |
+| 107 | 4:18.8 | 3.2 | B06.02 | medium | push 0.05 | cut | nobody looks at the kitchen |
+| 108 | 4:22.0 | 4.1 | B06.02 | medium | push 0.06 | cut | the bill is coming |
+| 109 | 4:26.1 | 2.9 | B07.01 | wide | push 0.04 | cut | Friday, the board table |
+| 110 | 4:29.0 | 2.2 | B07.01 | wide | shake | cut | his chair is pulled away |
+| 111 | 4:31.2 | 3.0 | B07.01 | medium | push 0.05 | cut | Sutskever looks down |
+| 112 | 4:34.2 | 4.6 | B07.01 | medium | push 0.04 | cut | outside, with a box and no details |
+| 113 | 4:38.8 | 4.8 | B07.01 | medium | push 0.06 | cut | before lunch? |
+| 114 | 4:43.6 | 1.6 | B07.01 | insert | push 0.05 | cut | because of this old box |
+| 115 | 4:45.2 | 5.0 | B07.01 | wide | push 0.03, shake | cut | the box sits on top; billions in the building |
+| 116 | 4:50.2 | 3.5 | B07.01 | medium | push 0.08 | cut | one key |
+| 117 | 4:53.8 | 2.6 | B07.02 | medium | hold | cut | too small |
+| 118 | 4:56.4 | 1.8 | B07.02 | wide | hold | cut | Saturday, the cap flies on |
+| 119 | 4:58.1 | 2.8 | B07.02 | medium | hold | cut | down to the chin |
+| 120 | 5:00.9 | 2.2 | B07.02 | wide | hold | cut | even the cleaner refuses |
+| 121 | 5:03.1 | 2.7 | B07.02 | medium | push 0.05 | cut | keep milk longer |
+| 122 | 5:05.8 | 5.1 | B07.03 | wide | pan | cut | a letter goes round |
+| 123 | 5:10.9 | 4.1 | B07.03 | wide | push 0.04 | cut | hundreds of hands sign |
+| 124 | 5:15.0 | 3.4 | B07.03 | medium | push 0.05 | cut | one name on the letter |
+| 125 | 5:18.4 | 2.6 | B07.03 | close | push 0.05 | cut | a long breath |
+| 126 | 5:21.0 | 3.5 | B07.03 | insert | push 0.04 | cut | he signs |
+| 127 | 5:24.5 | 3.7 | B07.03 | wide | push 0.04 | cut | back with a towel |
+| 128 | 5:28.2 | 2.0 | B07.03 | close | push 0.06 | cut | regret |
+| 129 | 5:30.3 | 4.6 | B07.04 | wide | hold | cut | the chair rolls back in |
+| 130 | 5:34.9 | 2.1 | B07.04 | medium | push 0.04, shake | cut | the review lands |
+| 131 | 5:36.9 | 4.4 | B07.04 | wide | push 0.03, shake | cut | trust breaks; not safety, not the finances |
+| 132 | 5:41.3 | 4.0 | B07.04 | medium | push 0.06 | cut | same chair, same bubble |
+| 133 | 5:45.3 | 4.4 | B07.04 | wide | hold | cut | staff, investors, the whole planet |
+| 134 | 5:49.6 | 2.0 | B07.04 | close | push 0.07 | cut | so why is he losing money? |
+| 135 | 5:51.7 | 1.3 | B08.01 | wide | push 0.05 | cut | chapter card |
+| 136 | 5:53.0 | 3.0 | B08.01 | wide | push 0.04 | cut | ten tables, all full |
+| 137 | 5:56.1 | 3.8 | B08.01 | wide | push 0.03 | cut | nine say thank you and leave |
+| 138 | 5:59.8 | 2.5 | B08.01 | medium | push 0.05 | cut | lovely people, empty till |
+| 139 | 6:02.3 | 3.1 | B08.01 | medium | push 0.03 | cut | the tenth pays: ding |
+| 140 | 6:05.4 | 3.0 | B08.01 | wide | hold | cut | nine out of ten |
+| 141 | 6:08.4 | 2.3 | B08.01 | medium | push 0.06 | cut | he won't let go of the tenth |
+| 142 | 6:10.7 | 4.9 | B08.02 | wide | push 0.04 | cut | one poster, one crowd: nothing to pay |
+| 143 | 6:15.6 | 2.8 | B08.02 | medium | hold | cut | one more person costs nothing |
+| 144 | 6:18.4 | 4.2 | B08.02 | wide | push 0.04 | cut | but here, each person lights an oven |
+| 145 | 6:22.7 | 3.3 | B08.02 | medium | push 0.05 | cut | the hungry computer is the cook |
+| 146 | 6:26.0 | 3.4 | B08.02 | wide | hold | cut | cooked to order |
+| 147 | 6:29.3 | 2.4 | B08.02 | medium | push 0.05 | cut | a poem, with a blowtorch |
+| 148 | 6:31.8 | 2.0 | B08.02 | medium | push 0.05 | cut | an oven turns on |
+| 149 | 6:33.8 | 2.9 | B08.03 | medium | push 0.05 | cut | idea: make the big eaters pay |
+| 150 | 6:36.7 | 4.0 | B08.03 | wide | push 0.04 | cut | the VIP table opens |
+| 151 | 6:40.7 | 3.8 | B08.03 | medium | push 0.05 | cut | one month later |
+| 152 | 6:44.5 | 3.8 | B08.03 | wide | hold | cut | he posts it himself |
+| 153 | 6:48.3 | 3.7 | B08.03 | close | push 0.06 | cut | people use it much more |
+| 154 | 6:52.0 | 2.8 | B08.03 | wide | push 0.03 | cut | he packs the buffet |
+| 155 | 6:54.7 | 2.3 | B08.03 | medium | push 0.05 | cut | his smile twitches |
+| 156 | 6:57.1 | 3.9 | B08.03 | wide | push 0.07 | cut | and that's not the expensive part |
+| 157 | 7:01.0 | 3.1 | B09.01 | medium | push 0.05 | cut | one dollar in |
+| 158 | 7:04.1 | 4.7 | B09.01 | wide | push 0.03, shake | cut | one earned, two sixty spent |
+| 159 | 7:08.8 | 5.3 | B09.01 | wide | hold | cut | 57 cents: the meals |
+| 160 | 7:14.1 | 3.8 | B09.01 | wide | hold | cut | the same again; and the rest? |
+| 161 | 7:17.9 | 4.9 | B09.02 | wide | shake | cut | sledgehammer: that's research |
+| 162 | 7:22.8 | 2.9 | B09.02 | wide | hold | cut | bigger, smarter kitchen |
+| 163 | 7:25.7 | 2.4 | B09.02 | medium | push 0.05 | cut | so proud |
+| 164 | 7:28.0 | 3.4 | B09.02 | wide | push 0.05 | cut | the neighbour opens a better one |
+| 165 | 7:31.4 | 2.6 | B09.02 | wide | push 0.04 | whip | the customers cross the street |
+| 166 | 7:34.0 | 2.0 | B09.02 | medium | push 0.05 | cut | pick up the hammer |
+| 167 | 7:36.0 | 2.6 | B09.03 | medium | push 0.04 | cut | somebody holds the receipt |
+| 168 | 7:38.7 | 1.8 | B09.03 | medium | pan | cut | badge reveal: Friar |
+| 169 | 7:40.5 | 3.7 | B09.03 | medium | push 0.05 | cut | her real sentence |
+| 170 | 7:44.2 | 2.9 | B09.03 | wide | push 0.03 | cut | the receipt crosses the street |
+| 171 | 7:47.2 | 2.9 | B09.03 | medium | push 0.05 | cut | and wraps a passer-by |
+| 172 | 7:50.1 | 3.9 | B09.04 | medium | push 0.05 | cut | clapperboard: we made this up |
+| 173 | 7:54.0 | 1.9 | B09.04 | medium | hold | cut | we made one dollar! |
+| 174 | 7:55.9 | 1.9 | B09.04 | medium | hold | cut | we spent two sixty |
+| 175 | 7:57.8 | 2.0 | B09.04 | medium | hold | cut | more customers |
+| 176 | 7:59.8 | 2.4 | B09.04 | medium | hold | cut | nine don't pay |
+| 177 | 8:02.3 | 1.1 | B09.04 | close | hold | cut | a LOT more customers |
+| 178 | 8:03.4 | 2.8 | B09.04 | wide | hold | cut | her look; the lights go out |
+| 179 | 8:06.2 | 3.0 | B09.04 | medium | push 0.06 | cut | who covers the missing $1.60? |
+| 180 | 8:09.2 | 4.9 | B10.01 | wide | push 0.05 | cut | welcome to the merry-go-round |
+| 181 | 8:14.1 | 2.3 | B10.01 | medium | push 0.03 | cut | first horse |
+| 182 | 8:16.4 | 3.4 | B10.01 | medium | push 0.05 | cut | remember the landlord? |
+| 183 | 8:19.8 | 4.2 | B10.01 | wide | shake | cut | a quarter of the restaurant is his |
+| 184 | 8:24.0 | 6.7 | B10.01 | medium | push 0.05 | cut | and he runs the booth and the switch |
+| 185 | 8:30.7 | 4.8 | B10.01 | medium | push 0.06 | cut | one way to keep the rent coming |
+| 186 | 8:35.5 | 4.3 | B10.02 | medium | push 0.04 | cut | second horse: Nvidia |
+| 187 | 8:39.8 | 3.9 | B10.02 | wide | hold | cut | up to a hundred billion |
+| 188 | 8:43.7 | 3.5 | B10.02 | medium | push 0.04 | cut | scaled back, but look at the shape |
+| 189 | 8:47.2 | 4.1 | B10.02 | wide | hold | cut | out as money, back as an order |
+| 190 | 8:51.4 | 2.7 | B10.02 | medium | push 0.03 | cut | round and round |
+| 191 | 8:54.1 | 1.9 | B10.02 | medium | hold | cut | is it the same suitcase? |
+| 192 | 8:56.0 | 1.1 | B10.02 | wide | hold | cut | a big hand: yes |
+| 193 | 8:57.1 | 1.4 | B10.02 | medium | hold | cut | why is it worth more? |
+| 194 | 8:58.5 | 2.4 | B10.02 | medium | push 0.05 | cut | inside: a photo of the suitcase |
+| 195 | 9:00.9 | 4.5 | B10.03 | wide | push 0.05 | cut | a lemonade stand |
+| 196 | 9:05.4 | 3.2 | B10.03 | wide | hold | cut | bought for a thousand |
+| 197 | 9:08.6 | 3.6 | B10.03 | medium | push 0.04 | cut | because the first guy paid a thousand |
+| 198 | 9:12.3 | 2.5 | B10.03 | insert | hold | cut | same lemons |
+| 199 | 9:14.8 | 4.4 | B10.03 | wide | push 0.03 | cut | the price floats away; the stand does not move |
+| 200 | 9:19.1 | 2.9 | B10.03 | wide | push 0.03 | cut | the lemonade's real, the rest is air |
+| 201 | 9:22.1 | 3.8 | B10.04 | wide | push 0.05 | cut | the music has stopped |
+| 202 | 9:25.9 | 2.4 | B10.04 | medium | hold | cut | this man |
+| 203 | 9:28.3 | 5.5 | B10.04 | wide | push 0.04 | cut | the uneasy half: it trembles |
+| 204 | 9:33.8 | 5.3 | B10.04 | wide | push 0.04 | cut | the shining half: it grows |
+| 205 | 9:39.1 | 3.8 | B10.04 | wide | push 0.06 | cut | how far can you blow? |
+| 206 | 9:42.8 | 1.0 | B11.01 | wide | push 0.05 | cut | chapter card |
+| 207 | 9:43.8 | 3.4 | B11.01 | wide | push 0.03 | cut | the bubble pulls him up |
+| 208 | 9:47.2 | 3.3 | B11.01 | wide | push 0.03 | cut | three hundred |
+| 209 | 9:50.5 | 4.9 | B11.01 | wide | push 0.04 | cut | eight fifty-two |
+| 210 | 9:55.4 | 2.5 | B11.01 | medium | hold | cut | loses money on lunch |
+| 211 | 9:57.9 | 5.0 | B11.01 | wide | push 0.03 | cut | one slice of my pizza |
+| 212 | 10:02.8 | 5.0 | B11.01 | medium | push 0.05 | cut | a thousand-dollar pizza |
+| 213 | 10:07.8 | 2.8 | B11.02 | wide | push 0.03 | cut | the lid unscrews |
+| 214 | 10:10.6 | 3.9 | B11.02 | wide | hold | cut | and falls for a long time |
+| 215 | 10:14.5 | 3.0 | B11.02 | wide | push 0.03 | cut | a little man at the very top |
+| 216 | 10:17.5 | 1.8 | B11.02 | medium | hold | cut | the whistle; Altman freezes |
+| 217 | 10:19.3 | 2.2 | B11.02 | wide | hold | cut | one foot in the air |
+| 218 | 10:21.5 | 3.4 | B11.02 | wide | push 0.03 | cut | referees… same people: players |
+| 219 | 10:24.9 | 2.1 | B11.02 | medium | push 0.05 | cut | Altman included |
+| 220 | 10:27.0 | 5.2 | B11.02 | wide | push 0.06 | cut | the box keeps the whistle, you get the bill |
+| 221 | 10:32.2 | 4.7 | B12.01 | wide | push 0.03 | cut | the counter in the snow |
+| 222 | 10:36.9 | 2.1 | B12.01 | wide | shake | cut | an hour: a pile |
+| 223 | 10:39.0 | 2.8 | B12.01 | wide | push 0.04, shake | cut | a second: a bundle, again and again |
 | 224 | 10:41.8 | 3.3 | B12.01 | wide | push 0.03 | cut | in real time: the notes fly off |
 | 225 | 10:45.1 | 2.4 | B12.01 | medium | push 0.05 | cut | he tries to catch them |
 | 226 | 10:47.5 | 2.1 | B12.01 | medium | push 0.04 | cut | ten thousand dollars |
@@ -249,8 +249,8 @@
 | 243 | 11:37.1 | 3.2 | B13.01 | medium | push 0.04 | cut | he's seen it all before |
 | 244 | 11:40.3 | 3.2 | B13.01 | wide | hold | cut | pulled by the sleeve |
 | 245 | 11:43.5 | 4.1 | B13.01 | wide | push 0.02 | cut | the whole free-trial crowd |
-| 246 | 11:47.6 | 4.7 | B13.01 | wide | push 0.03 | cut | revenue would triple |
-| 247 | 11:52.3 | 2.9 | B13.01 | medium | push 0.03 | cut | and still burn forty |
+| 246 | 11:47.6 | 4.5 | B13.01 | wide | push 0.02 | cut | revenue would triple |
+| 247 | 11:52.1 | 3.1 | B13.01 | wide | push 0.03, shake | cut | and still burn forty |
 | 248 | 11:55.2 | 3.4 | B13.01 | wide | push 0.02 | cut | the bet: one kitchen |
 | 249 | 11:58.6 | 3.5 | B13.01 | medium | push 0.03 | cut | ten people or the planet |
 | 250 | 12:02.1 | 3.6 | B13.01 | wide | push 0.03 | cut | enough people who pay |
@@ -267,8 +267,8 @@
 | 261 | 12:35.9 | 5.4 | B14.02 | wide | hold | cut | a huge donation box |
 | 262 | 12:41.3 | 4.8 | B14.02 | wide | push 0.03 | cut | the investors, one by one |
 | 263 | 12:46.0 | 4.0 | B14.02 | medium | push 0.08 | cut | it almost touches… and stops |
-| 264 | 12:50.0 | 5.8 | B14.02 | wide | push 0.03 | cut | the reserve |
-| 265 | 12:55.8 | 4.1 | B14.02 | medium | push 0.04 | cut | after that, the customers |
+| 264 | 12:50.0 | 6.0 | B14.02 | wide | push 0.03 | cut | the reserve |
+| 265 | 12:56.0 | 3.9 | B14.02 | wide | push 0.04 | cut | after that, the customers get the bill |
 | 266 | 12:59.9 | 2.3 | B14.02 | wide | hold | cut | nothing left but the box |
 | 267 | 13:02.2 | 5.3 | B14.02 | medium | push 0.10 | cut | only now, they want it back |
 | 268 | 13:07.5 | 2.7 | B14.03 | wide | push 0.05 | cut | whose dime is it? |

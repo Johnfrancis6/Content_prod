@@ -62,3 +62,21 @@ def PW(seed, x0, x1, t0, y=985, s=.9, id=None, **k):
 
 M, IL, INV = "elon-musk", "ilya-sutskever", "investor"
 MS, NV = "company:microsoft", "company:nvidia"
+
+
+def Q(at, until, x, y, text, left=False, **k):
+    """Speech bubble of an acted line: a few words (≤ 6), tail towards the speaker (left = speaker on the left)."""
+    return E("qb", x, y, at, until=until, text=text, dash=left, front=True, size=k.pop("size", 78), **k)
+
+
+def burst(id, wall, floor):
+    """Plain sunburst place: one background colour per idea."""
+    return {"id": id, "kind": "burst", "wall": wall, "floor": floor}
+
+
+def hit(t0, t1, big=1.9, s=1.0):
+    """Slam: from big to s between two time specs."""
+    return [[t0, 0, 0, -5, big], [t1, 0, 0, 0, s]]
+
+
+GREEN, NAVY, REDB, SKY, GOLD, TEAL6, PINK6, ORANGE = ("#8fd694", "#74c67a"), ("#1b2145", "#232a57"), ("#c1121f", "#a40f1a"), ("#7bc8f6", "#5fb4ea"), ("#ffd23f", "#ffc300"), ("#17635a", "#1d7a6e"), ("#ffb3cf", "#ff9fc2"), ("#ffb347", "#ff9f1c")

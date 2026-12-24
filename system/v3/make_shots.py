@@ -72,7 +72,7 @@ def main():
         if only and bid not in only:
             continue
         for q in d.get("sfx", []):  # [time, NAME, volume, seconds?]: temporary recorded effects heard in the animatic (public/v3/<video>/sfx/NAME.wav)
-            sfx.append({"file": f"v3/{vdir.name}/sfx/{q[1]}.wav", "at": max(0.0, tm(q[0], bid)), "vol": q[2], **({"len": q[3]} if len(q) > 3 else {})})
+            sfx.append({"file": f"v3/{vdir.name}/sfx/{q[1]}.wav", "at": max(0.0, tm(q[0], bid)), "vol": q[2], **({"len": q[3]} if len(q) > 3 and q[3] else {}), **({"_v": (bid, q[4])} if len(q) > 4 else {})})
         sts = []
         for i, s in enumerate(d.get("st", [])):
             s = dict(s)
@@ -217,6 +217,25 @@ def main():
     for b in out_blocks:
         if b["id"] not in covered:
             problems.append(f"{b['id']}: no shot")
+
+    # automatic effects (5th item {st, x, y}: they follow an element): heard only when the element is on screen, never two within 0.25 s
+    sfx.sort(key=lambda q: (q["at"], "_v" in q))
+    stx = {(b["id"], q["id"]): q for b in out_blocks for q in b["stations"]}
+    kept = []
+    for q in sfx:
+        v = q.pop("_v", None)
+        if v:
+            sh = next((s for s in shots if s["from"] <= q["at"] + .04 < s["to"]), None)
+            if not sh or sh["block"] != v[0]:
+                continue
+            q0, o = stx[(v[0], v[1]["st"])], v[1]
+            c = sh.get("pan") or sh["cam"]
+            if abs(q0["x"] + o["x"] - c["x"]) > 1000 / c["zoom"] or abs(q0.get("y", 0) + o["y"] - c["y"]) > 620 / c["zoom"]:
+                continue
+            if any(abs(k["at"] - q["at"]) < .25 for k in kept) or any("_v" not in k and abs(k["at"] - q["at"]) < .25 for k in sfx if k is not q and k not in kept):
+                continue
+        kept.append(q)
+    sfx = kept
 
     data = {"video": vdir.name, "fps": 30, "duration": duration,
             "audio": f"v3/{vdir.name}/voice.mp3", "audio_offset": PRE,
