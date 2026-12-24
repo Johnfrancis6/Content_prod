@@ -2406,5 +2406,26 @@
   "drive_id": "1UUEV0mFdEw3v24K8u378FGuX664uKXm7",
   "added": "2026-12-24",
   "by": "Franco, Gemini app"
+ },
+ {
+  "path": "04_audio/fr/006-openai_FR_ecoute.mp4",
+  "sha256": "e17ed4f0a3d85be006f394e86b4bbd356c884eba40e50b67cc4ba55107792e35",
+  "drive_id": "1gETeuhcT6rntLklVgpxYKCUjqmIoCiI_",
+  "added": "2026-12-24",
+  "by": "agent (French voice, french_voice.py + french_fit.py, mix_v3.py)"
+ },
+ {
+  "path": "04_audio/fr/006-openai_audio_fr.m4a",
+  "sha256": "2ce1691c4cd4a6f75f08680305c4db20ed3c37c8c0399b9f1f0087cda054a362",
+  "drive_id": "1xZw3QvIGGO1uw14uF8vowZHkqoAafN5c",
+  "added": "2026-12-24",
+  "by": "agent (French voice, french_voice.py + french_fit.py, mix_v3.py)"
+ },
+ {
+  "path": "04_audio/fr/voice_fr.wav",
+  "sha256": "6d04a7326d58051c754ff27637589e8d64989d06f467263df727cd96e5db88f7",
+  "drive_id": "1Xzpuzn81EHC-Nb6KfGYd_w3XzJK0Hh2_",
+  "added": "2026-12-24",
+  "by": "agent (French voice, french_voice.py + french_fit.py, mix_v3.py)"
  }
 ]

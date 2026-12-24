@@ -67,7 +67,7 @@
 
 **B03.03**
 
-- `L03.03.01` (calme) Puis, en février deux mille dix-huit, Musk quitte le conseil. Raison officielle : un possible conflit avec Tesla. Plus tard, des articles diront : le fauteuil.
+- `L03.03.01` (calme) En février deux mille dix-huit, Musk quitte le conseil. Officiellement : un conflit possible avec Tesla. Plus tard, la presse dira : le fauteuil.
 - `L03.03.02` (ironie) Il reviendra, avec des avocats. En deux mille vingt-six, un tribunal rejette sa plainte : déposée trop tard. Son camp annonce un appel.
 - `L03.03.03` (tension) Un des donateurs les plus riches est donc parti. Et dans son coin, l'ordinateur a toujours faim.
 
@@ -97,7 +97,7 @@
 
 **B05.01**
 
-- `L05.01.01` (calme) Mais d'abord, deux mille vingt. OpenAI annonce quelque chose à vendre : son IA, au robinet, pour que d'autres entreprises s'y branchent.
+- `L05.01.01` (calme) Mais d'abord, deux mille vingt. OpenAI met quelque chose en vente : son IA, au robinet, pour que d'autres entreprises s'y branchent.
 - `L05.01.02` (ironie) Mais chez OpenAI, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.
 - `L05.01.03` (tension) Ils l'appellent Anthropic. Retenez ce nom : ce sera le voisin d'en face.
 

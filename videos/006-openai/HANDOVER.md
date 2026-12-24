@@ -8,7 +8,7 @@
 ## Franco's decisions
 - **V3 approved** (« Valider, moins de pop », D-122): script v8 with its 14 reworded lines, voice, animatic. Score, minutes, E5 not given. He sees the result again at V4.
 - Thumbnail **F** (gum bubble + needle), title "Sam Altman's $45 Billion Problem"; D and E kept for a thumbnail test.
-- **Not yet given**: his OK on the French spoken text. No French voice before it.
+- **French voice**: « Lancer voix française » (15:17 UTC, checked): made, he has not heard it yet.
 
 ## Done
 - **Animatic v5**: script v9, 14 min 16 s, 277 shots, voice + 119 fine effects (were 439; list and levels in `direction/finesfx.py`), few pops: https://drive.google.com/file/d/1CBag9-L4vn-ioSj68EWftc0TR_LVb8DV/view.
@@ -24,7 +24,7 @@
 ## Next step
 1. Franco's V4. Text of the last scene: render that `--frames` range only, splice (same time base 1/15360, `.ts` parts), re-mix. Sound only: re-mix.
 2. After he publishes: link into `publish.json`, state `published`.
-3. French: the Google Doc (https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit) lacks the 14 + 19 new lines of `script_fr_voice.md`; add them without losing his edits. After his OK: French voice (D-115 clips); `qwen_takes.py`, `spoken.py` and Whisper `small.en` are English only.
+3. French track ready (`04_audio/fr/README.md`; 2 lines reworded: `views/voix_francaise_fr.md`): add `006-openai_audio_fr.m4a` + `subtitles_fr.srt` to `00_PUBLISH/` and a line in the guide (YouTube Studio › Langues, if his account has it). The Google Doc still holds the older text.
 - Shared code (`kit.tsx`, `make_shots.py`) is also used by 007: do not change a default without telling its session.
 
 ## Watch

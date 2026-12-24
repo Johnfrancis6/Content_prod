@@ -1,0 +1,2445 @@
+{
+ "total_s": 855.71,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "voice": "N:hook",
+   "text": "Imaginez un restaurant. À volonté, deux cents dollars par mois.",
+   "start": 0.0,
+   "end": 3.21,
+   "en_start": 0.0,
+   "rate": 1.0,
+   "wer": 0.1,
+   "take": "t1235",
+   "sentences": [
+    0.0,
+    1.5
+   ],
+   "aligned": true,
+   "gain_db": 1.2
+  },
+  {
+   "id": "L01.01.02",
+   "voice": "N:irony",
+   "text": "Les clients adorent. Ils mangent tellement… que vous perdez de l'argent.",
+   "start": 3.92,
+   "end": 7.408,
+   "en_start": 3.92,
+   "rate": 1.12,
+   "wer": 0.0,
+   "take": "t4242",
+   "sentences": [
+    3.92,
+    5.256
+   ],
+   "aligned": true,
+   "gain_db": 6.8,
+   "over_s": 0.14
+  },
+  {
+   "id": "L01.02.01",
+   "voice": "N:calm",
+   "text": "Remplacez les plats par ChatGPT. Début deux mille vingt-cinq, c'était son problème.",
+   "start": 7.568,
+   "end": 12.255,
+   "en_start": 7.425,
+   "rate": 1.07,
+   "wer": 0.08,
+   "take": "t77",
+   "sentences": [
+    7.568,
+    9.816
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L01.02.02",
+   "voice": "N:reveal",
+   "text": "Sam Altman.",
+   "start": 12.446,
+   "end": 13.616,
+   "en_start": 12.446,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    12.446
+   ],
+   "aligned": false,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L01.03.01",
+   "voice": "N:tension",
+   "text": "Aujourd'hui, c'est pire. Selon la presse, son entreprise va brûler quarante-cinq milliards de dollars en deux mille vingt-six.",
+   "start": 15.014,
+   "end": 21.654,
+   "en_start": 15.014,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    15.014,
+    17.134
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L01.03.02",
+   "voice": "N:reveal",
+   "text": "Cent vingt-trois millions par jour.",
+   "start": 21.909,
+   "end": 23.799,
+   "en_start": 21.909,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    21.909
+   ],
+   "aligned": false,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L01.04.01",
+   "voice": "N:irony",
+   "text": "Au printemps deux mille vingt-six, on l'a évaluée à huit cent cinquante-deux milliards.",
+   "start": 24.972,
+   "end": 29.062,
+   "en_start": 24.972,
+   "rate": 1.0,
+   "wer": 0.13,
+   "take": "t1235",
+   "sentences": [
+    24.972
+   ],
+   "aligned": false,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L01.04.02",
+   "voice": "N:reveal",
+   "text": "Le plus étrange ? Au départ, c'était une association, qui vivait de dons.",
+   "start": 30.185,
+   "end": 34.275,
+   "en_start": 30.185,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    30.185,
+    31.605
+   ],
+   "aligned": true,
+   "gain_db": 6.9
+  },
+  {
+   "id": "L01.04.03",
+   "voice": "N:question",
+   "text": "Alors, qui paie tout ça ? Et que se passe-t-il s'ils arrêtent ?",
+   "start": 35.156,
+   "end": 38.756,
+   "en_start": 35.156,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    35.156,
+    37.256
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "Pour comprendre, retour en décembre deux mille quinze. Une petite équipe a une grande idée : une intelligence artificielle pour tout le monde.",
+   "start": 40.504,
+   "end": 47.874,
+   "en_start": 40.504,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    40.504,
+    43.734
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:calm",
+   "text": "Pas d'actionnaires à satisfaire. Pas de profit à chercher. Juste une boîte à dons.",
+   "start": 48.526,
+   "end": 53.196,
+   "en_start": 48.526,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    48.526,
+    50.306,
+    52.006
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L02.02.01",
+   "voice": "N:calm",
+   "text": "Mais une boîte à dons a besoin de dons. Alors les donateurs, dont Elon Musk, font une promesse.",
+   "start": 55.352,
+   "end": 60.828,
+   "en_start": 55.352,
+   "rate": 1.0,
+   "wer": 0.06,
+   "take": "t1235",
+   "sentences": [
+    55.352,
+    57.578
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L02.02.02",
+   "voice": "N:male_line",
+   "text": "« On vous donne un milliard de dollars ! »",
+   "start": 60.988,
+   "end": 62.468,
+   "en_start": 60.988,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    60.988
+   ],
+   "aligned": false,
+   "gain_db": 0.8,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L02.02.03",
+   "voice": "N:male_line",
+   "text": "« Super. Je peux l'avoir ? »",
+   "start": 63.489,
+   "end": 65.036,
+   "en_start": 63.489,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    63.489,
+    64.263
+   ],
+   "aligned": true,
+   "gain_db": 0.7,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L02.02.04",
+   "voice": "N:male_line",
+   "text": "« On a dit qu'on donnait. On n'a pas dit quand. »",
+   "start": 65.368,
+   "end": 67.538,
+   "en_start": 65.368,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    65.368,
+    66.728
+   ],
+   "aligned": true,
+   "gain_db": 3.0,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L02.03.01",
+   "voice": "N:reveal",
+   "text": "Alors, quand ? Eh bien, en deux mille vingt et un, cent trente-trois millions étaient arrivés. Sur un milliard.",
+   "start": 69.267,
+   "end": 75.407,
+   "en_start": 69.267,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    69.267,
+    70.627,
+    74.727
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L02.03.02",
+   "voice": "N:irony",
+   "text": "C'est l'ami qui promet le dîner, et qui arrive avec le pain.",
+   "start": 76.987,
+   "end": 80.037,
+   "en_start": 76.987,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    76.987
+   ],
+   "aligned": false,
+   "gain_db": 7.6
+  },
+  {
+   "id": "L02.03.03",
+   "voice": "N:tension",
+   "text": "Avec autant de pain, on peut déjà faire beaucoup. Sauf nourrir un ordinateur.",
+   "start": 81.192,
+   "end": 85.522,
+   "en_start": 81.192,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    81.192,
+    84.132
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L03.01.01",
+   "voice": "N:calm",
+   "text": "Parce qu'une IA apprend en mangeant. On lui donne des montagnes d'exemples, et des rangées de puces les mâchent jour et nuit.",
+   "start": 87.596,
+   "end": 94.093,
+   "en_start": 87.596,
+   "rate": 1.01,
+   "wer": 0.04,
+   "take": "t1235",
+   "sentences": [
+    87.596,
+    90.004
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L03.01.02",
+   "voice": "N:calm",
+   "text": "Plus elle mange, plus elle progresse, en général. Alors on la ressert.",
+   "start": 94.472,
+   "end": 98.127,
+   "en_start": 94.472,
+   "rate": 1.08,
+   "wer": 0.08,
+   "take": "t4242",
+   "sentences": [
+    94.472,
+    97.035
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L03.01.03",
+   "voice": "N:irony",
+   "text": "C'est un ado sur secteur.",
+   "start": 98.289,
+   "end": 99.489,
+   "en_start": 98.289,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    98.289
+   ],
+   "aligned": false,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L03.01.04",
+   "voice": "N:tension",
+   "text": "Et en deux mille dix-sept, dit OpenAI, le calcul des courses est fait. Il faudra des milliards.",
+   "start": 100.705,
+   "end": 106.785,
+   "en_start": 100.705,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    100.705,
+    105.575
+   ],
+   "aligned": true,
+   "gain_db": 1.4
+  },
+  {
+   "id": "L03.02.01",
+   "voice": "N:question",
+   "text": "Et quand il faut trouver des milliards, une nouvelle question entre dans la pièce. Qui commande ? Qui prend le grand fauteuil ?",
+   "start": 108.218,
+   "end": 115.008,
+   "en_start": 108.218,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    108.218,
+    112.568,
+    113.698
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L03.02.02",
+   "voice": "N:reveal",
+   "text": "Elon Musk a une suggestion.",
+   "start": 115.617,
+   "end": 117.317,
+   "en_start": 115.617,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    115.617
+   ],
+   "aligned": false,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L03.02.03",
+   "voice": "N:male_line",
+   "text": "« J'aurais sans équivoque le contrôle initial de l'entreprise, mais ça changera vite. »",
+   "start": 117.752,
+   "end": 121.682,
+   "en_start": 117.752,
+   "rate": 1.0,
+   "wer": 0.08,
+   "take": "t1235",
+   "sentences": [
+    117.752
+   ],
+   "aligned": false,
+   "gain_db": 2.1,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L03.02.04",
+   "voice": "N:irony",
+   "text": "Traduction : à moi. Pour l'instant.",
+   "start": 122.354,
+   "end": 125.094,
+   "en_start": 122.354,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    122.354,
+    124.614
+   ],
+   "aligned": true,
+   "gain_db": 8.9
+  },
+  {
+   "id": "L03.02.05",
+   "voice": "N:calm",
+   "text": "Altman dit non. Ilya Sutskever, un des grands scientifiques de la maison, aussi. Version d'OpenAI : personne ne doit s'y asseoir seul.",
+   "start": 125.404,
+   "end": 134.099,
+   "en_start": 125.404,
+   "rate": 1.0,
+   "wer": 0.19,
+   "take": "t4242",
+   "sentences": [
+    125.404,
+    126.899,
+    130.829
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L03.03.01",
+   "voice": "N:calm",
+   "text": "En février deux mille dix-huit, Musk quitte le conseil. Officiellement : un conflit possible avec Tesla. Plus tard, la presse dira : le fauteuil.",
+   "start": 134.259,
+   "end": 142.846,
+   "en_start": 134.259,
+   "rate": 1.05,
+   "wer": 0.0,
+   "take": "t77",
+   "sentences": [
+    134.259,
+    138.889,
+    140.836
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L03.03.02",
+   "voice": "N:irony",
+   "text": "Il reviendra, avec des avocats. En deux mille vingt-six, un tribunal rejette sa plainte : déposée trop tard. Son camp annonce un appel.",
+   "start": 143.006,
+   "end": 150.766,
+   "en_start": 143.006,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t4242",
+   "sentences": [
+    143.006,
+    144.896,
+    149.206
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L03.03.03",
+   "voice": "N:tension",
+   "text": "Un des donateurs les plus riches est donc parti. Et dans son coin, l'ordinateur a toujours faim.",
+   "start": 150.959,
+   "end": 156.389,
+   "en_start": 150.959,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    150.959,
+    153.939
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L04.01.01",
+   "voice": "N:question",
+   "text": "Alors en deux mille dix-neuf, il faut des investisseurs. Un problème : qui investit dans une boîte à dons ?",
+   "start": 157.868,
+   "end": 164.048,
+   "en_start": 157.868,
+   "rate": 1.0,
+   "wer": 0.05,
+   "take": "t1235",
+   "sentences": [
+    157.868,
+    161.628
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L04.01.02",
+   "voice": "N:calm",
+   "text": "La réponse : un couvercle. OpenAI crée une entreprise, sous l'association. Les investisseurs gagnent de l'argent, jusqu'à une limite. Au-delà, tout va à l'association. Un investisseur demande :",
+   "start": 165.328,
+   "end": 176.408,
+   "en_start": 165.328,
+   "rate": 1.05,
+   "wer": 0.0,
+   "take": "t77",
+   "sentences": [
+    165.328,
+    167.386,
+    170.625,
+    173.493,
+    175.37
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L04.01.03",
+   "voice": "N:male_line",
+   "text": "« Je peux gagner combien ? »",
+   "start": 176.638,
+   "end": 177.618,
+   "en_start": 176.638,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    176.638
+   ],
+   "aligned": false,
+   "gain_db": -0.1,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.01.04",
+   "voice": "N:male_line",
+   "text": "« Seulement cent fois votre mise. »",
+   "start": 177.818,
+   "end": 179.566,
+   "en_start": 177.818,
+   "rate": 1.07,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    177.818
+   ],
+   "aligned": false,
+   "gain_db": 2.0,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.01.05",
+   "voice": "N:male_line",
+   "text": "« Seulement ? »",
+   "start": 179.726,
+   "end": 180.216,
+   "en_start": 179.722,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    179.726
+   ],
+   "aligned": false,
+   "gain_db": 2.4,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.01.06",
+   "voice": "N:male_line",
+   "text": "« On est une association. On a des principes. »",
+   "start": 180.462,
+   "end": 182.942,
+   "en_start": 180.462,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    180.462,
+    182.122
+   ],
+   "aligned": true,
+   "gain_db": 2.7,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L04.02.01",
+   "voice": "N:calm",
+   "text": "En clair : dix dollars peuvent en rapporter mille, pas plus. Microsoft aime bien l'idée. Il met un milliard.",
+   "start": 184.104,
+   "end": 191.864,
+   "en_start": 184.104,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    184.104,
+    188.634,
+    190.684
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L04.02.02",
+   "voice": "N:calm",
+   "text": "Et OpenAI travaille sur ses ordinateurs. L'investisseur est donc aussi le propriétaire. Retenez-le. Il reviendra pour le loyer.",
+   "start": 193.002,
+   "end": 201.664,
+   "en_start": 193.002,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t77",
+   "sentences": [
+    193.002,
+    196.442,
+    199.094,
+    200.254
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L04.03.01",
+   "voice": "N:calm",
+   "text": "Et Altman déballe un chewing-gum, et fait une bulle. À partir de maintenant, retenez deux choses : la boîte, et la bulle.",
+   "start": 201.824,
+   "end": 209.032,
+   "en_start": 201.824,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    201.824,
+    205.21
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L04.03.02",
+   "voice": "N:calm",
+   "text": "La boîte, c'est l'argent que vous avez. La bulle, c'est ce qu'on pense que vous vaudrez un jour.",
+   "start": 209.192,
+   "end": 214.002,
+   "en_start": 209.192,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    209.192,
+    211.502
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L04.03.03",
+   "voice": "N:irony",
+   "text": "L'une, on la compte. L'autre, on la souffle.",
+   "start": 214.281,
+   "end": 216.935,
+   "en_start": 214.281,
+   "rate": 1.06,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    214.281,
+    215.671
+   ],
+   "aligned": true,
+   "gain_db": 6.1
+  },
+  {
+   "id": "L04.03.04",
+   "voice": "N:question",
+   "text": "Pour l'instant, la bulle est toute petite. OpenAI n'a encore rien à vendre. Mais trois ans plus tard, un petit test gratuit va tout changer.",
+   "start": 217.112,
+   "end": 225.392,
+   "en_start": 217.112,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    217.112,
+    219.692,
+    222.382
+   ],
+   "aligned": true,
+   "gain_db": 2.6
+  },
+  {
+   "id": "L05.01.01",
+   "voice": "N:calm",
+   "text": "Mais d'abord, deux mille vingt. OpenAI met quelque chose en vente : son IA, au robinet, pour que d'autres entreprises s'y branchent.",
+   "start": 226.578,
+   "end": 233.917,
+   "en_start": 226.578,
+   "rate": 1.1,
+   "wer": 0.0,
+   "take": "t77",
+   "sentences": [
+    226.578,
+    228.144
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L05.01.02",
+   "voice": "N:irony",
+   "text": "Mais chez OpenAI, ça se bouscule à la sortie. Onze employés partent monter leur propre entreprise.",
+   "start": 234.077,
+   "end": 240.027,
+   "en_start": 234.077,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    234.077,
+    237.657
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L05.01.03",
+   "voice": "N:tension",
+   "text": "Ils l'appellent Anthropic. Retenez ce nom : ce sera le voisin d'en face.",
+   "start": 240.42,
+   "end": 244.79,
+   "en_start": 240.42,
+   "rate": 1.0,
+   "wer": 0.17,
+   "take": "t1235",
+   "sentences": [
+    240.42
+   ],
+   "aligned": false,
+   "gain_db": 1.3
+  },
+  {
+   "id": "L06.01.01",
+   "voice": "N:calm",
+   "text": "Et voilà le petit test. Le trente novembre deux mille vingt-deux, OpenAI le met en ligne. C'est gratuit, et ça s'appelle ChatGPT.",
+   "start": 246.338,
+   "end": 254.782,
+   "en_start": 246.338,
+   "rate": 1.05,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    246.338,
+    247.914,
+    252.315
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L06.01.02",
+   "voice": "N:irony",
+   "text": "C'était juste un test. Comme Jurassic Park.",
+   "start": 254.942,
+   "end": 257.766,
+   "en_start": 254.942,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    254.942,
+    256.439
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L06.01.03",
+   "voice": "N:calm",
+   "text": "Un clic. Dix clics. Puis tous les gens que vous connaissez, même l'oncle qui imprime encore ses mails.",
+   "start": 258.007,
+   "end": 263.817,
+   "en_start": 258.007,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    258.007,
+    259.127,
+    260.227
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L06.01.04",
+   "voice": "N:reveal",
+   "text": "Deux mois plus tard : cent millions d'utilisateurs, estime une banque. TikTok avait mis neuf mois.",
+   "start": 264.146,
+   "end": 270.376,
+   "en_start": 264.146,
+   "rate": 1.0,
+   "wer": 0.07,
+   "take": "t1235",
+   "sentences": [
+    264.146,
+    268.766
+   ],
+   "aligned": true,
+   "gain_db": 5.9
+  },
+  {
+   "id": "L06.02.01",
+   "voice": "N:calm",
+   "text": "Microsoft revient en courant, avec une plus grosse valise. Dix milliards de dollars, selon la presse.",
+   "start": 272.707,
+   "end": 278.076,
+   "en_start": 272.707,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t77",
+   "sentences": [
+    272.707,
+    275.907
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L06.02.02",
+   "voice": "N:irony",
+   "text": "Et la bulle double. Évidemment. Tout le monde regarde la file dehors. Personne ne regarde la cuisine.",
+   "start": 278.386,
+   "end": 284.776,
+   "en_start": 278.386,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    278.386,
+    280.036,
+    281.066,
+    283.266
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L06.02.03",
+   "voice": "N:tension",
+   "text": "Mais avant l'addition, le restaurant va perdre son patron.",
+   "start": 285.117,
+   "end": 287.847,
+   "en_start": 285.117,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    285.117
+   ],
+   "aligned": false,
+   "gain_db": 0.6
+  },
+  {
+   "id": "L07.01.01",
+   "voice": "N:tension",
+   "text": "Vendredi dix-sept novembre deux mille vingt-trois. Vers midi, le conseil renvoie Sam Altman. Effet immédiat.",
+   "start": 289.62,
+   "end": 297.12,
+   "en_start": 289.62,
+   "rate": 1.0,
+   "wer": 0.12,
+   "take": "t1235",
+   "sentences": [
+    289.62,
+    293.06,
+    296.11
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L07.01.02",
+   "voice": "N:calm",
+   "text": "Il lui reproche de ne pas avoir été « constamment franc ». Et ne donne aucun détail.",
+   "start": 297.682,
+   "end": 301.762,
+   "en_start": 297.682,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    297.682,
+    300.392
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L07.01.03",
+   "voice": "N:question",
+   "text": "Attendez. Comment renvoie-t-on l'homme le plus demandé de la tech avant le déjeuner ?",
+   "start": 302.204,
+   "end": 306.254,
+   "en_start": 302.204,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    302.204,
+    303.154
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L07.01.04",
+   "voice": "N:calm",
+   "text": "Grâce à la boîte à dons. L'association est toujours au-dessus, et son conseil contrôle l'entreprise. Des milliards dans l'immeuble, et c'est la boîte qui a la clé.",
+   "start": 307.331,
+   "end": 316.231,
+   "en_start": 307.331,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    307.331,
+    309.291,
+    313.591
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L07.02.01",
+   "voice": "N:calm",
+   "text": "Il faut donc un autre patron. Vendredi, c'est la responsable technique. Dès dimanche, c'est l'ancien patron d'un site de vidéo.",
+   "start": 317.525,
+   "end": 325.045,
+   "en_start": 317.525,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    317.525,
+    319.705,
+    322.145
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L07.02.02",
+   "voice": "N:irony",
+   "text": "Trois patrons en trois jours. Il y a des gens qui gardent leur lait plus longtemps.",
+   "start": 325.579,
+   "end": 329.649,
+   "en_start": 325.579,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    325.579,
+    327.619
+   ],
+   "aligned": true,
+   "gain_db": 6.8
+  },
+  {
+   "id": "L07.03.01",
+   "voice": "N:tension",
+   "text": "Lundi. Une lettre fait le tour du bureau. Le conseil démissionne, ou nous pourrions partir.",
+   "start": 330.465,
+   "end": 335.445,
+   "en_start": 330.465,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    330.465,
+    331.495,
+    333.275
+   ],
+   "aligned": true,
+   "gain_db": 1.6
+  },
+  {
+   "id": "L07.03.02",
+   "voice": "N:reveal",
+   "text": "Plus de sept cents personnes signent. C'est presque toute l'entreprise.",
+   "start": 335.837,
+   "end": 339.497,
+   "en_start": 335.837,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    335.837,
+    338.057
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L07.03.03",
+   "voice": "N:calm",
+   "text": "Et un nom fait relire tout le monde. Ilya Sutskever. Il siégeait au conseil qui a voté le renvoi. Il écrit :",
+   "start": 340.212,
+   "end": 346.722,
+   "en_start": 340.212,
+   "rate": 1.02,
+   "wer": 0.19,
+   "take": "t77",
+   "sentences": [
+    340.212
+   ],
+   "aligned": false,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L07.03.04",
+   "voice": "N:male_line",
+   "text": "« Je regrette profondément ma participation aux actions du conseil. »",
+   "start": 346.937,
+   "end": 350.027,
+   "en_start": 346.937,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    346.937
+   ],
+   "aligned": false,
+   "gain_db": 3.8,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L07.03.05",
+   "voice": "N:irony",
+   "text": "C'est l'éliminer de l'île, puis nager derrière lui avec une serviette.",
+   "start": 350.691,
+   "end": 354.611,
+   "en_start": 350.691,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    350.691
+   ],
+   "aligned": false,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L07.04.01",
+   "voice": "N:reveal",
+   "text": "Mardi. Il y a un accord de principe : il revient, avec un nouveau conseil.",
+   "start": 356.138,
+   "end": 360.308,
+   "en_start": 356.138,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t77",
+   "sentences": [
+    356.138,
+    357.038
+   ],
+   "aligned": true,
+   "gain_db": 5.9
+  },
+  {
+   "id": "L07.04.02",
+   "voice": "N:calm",
+   "text": "OpenAI résumera l'enquête plus tard : la confiance était rompue. Pas la sécurité. Pas les finances.",
+   "start": 360.629,
+   "end": 366.881,
+   "en_start": 360.629,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    360.629,
+    364.998,
+    366.069
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L07.04.03",
+   "voice": "N:irony",
+   "text": "Cinq jours. Même fauteuil. Même bulle, pas une égratignure.",
+   "start": 367.079,
+   "end": 371.02,
+   "en_start": 367.079,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    367.079,
+    368.019,
+    369.079
+   ],
+   "aligned": true,
+   "gain_db": 6.3
+  },
+  {
+   "id": "L07.04.04",
+   "voice": "N:question",
+   "text": "Les employés le veulent. Les investisseurs le veulent. La planète entière veut le produit. Alors pourquoi perd-il de l'argent ?",
+   "start": 371.466,
+   "end": 378.256,
+   "en_start": 371.466,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    371.466,
+    372.906,
+    374.566,
+    376.816
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L08.01.01",
+   "voice": "N:calm",
+   "text": "Pour comprendre, retour au restaurant. Dix tables, toutes pleines.",
+   "start": 379.139,
+   "end": 383.209,
+   "en_start": 379.139,
+   "rate": 1.0,
+   "wer": 0.44,
+   "take": "t77",
+   "sentences": [
+    379.139,
+    381.779
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L08.01.02",
+   "voice": "N:irony",
+   "text": "Neuf clients finissent, disent merci, et s'en vont. Des gens charmants. Au mieux, ils regardent une pub en sortant.",
+   "start": 383.594,
+   "end": 390.274,
+   "en_start": 383.594,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    383.594,
+    387.064,
+    388.254
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L08.01.03",
+   "voice": "N:reveal",
+   "text": "C'est ChatGPT aujourd'hui. Neuf utilisateurs sur dix ne paient pas, dit la directrice financière d'OpenAI.",
+   "start": 390.619,
+   "end": 397.229,
+   "en_start": 390.619,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    390.619,
+    392.719
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L08.02.01",
+   "voice": "N:calm",
+   "text": "Beaucoup d'applis sont gratuites. Un utilisateur de plus ne leur coûte presque rien. C'est quelqu'un de plus devant une affiche.",
+   "start": 398.741,
+   "end": 405.474,
+   "en_start": 398.741,
+   "rate": 1.0,
+   "wer": 0.05,
+   "take": "t1235",
+   "sentences": [
+    398.741,
+    400.684,
+    403.734
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L08.02.02",
+   "voice": "N:calm",
+   "text": "Mais l'IA n'est pas une affiche. C'est une cuisine. L'ordinateur affamé ? Maintenant, c'est lui le cuisinier. Chaque réponse est cuisinée à la commande, avec des puces et de l'électricité.",
+   "start": 405.634,
+   "end": 415.519,
+   "en_start": 405.634,
+   "rate": 1.05,
+   "wer": 0.0,
+   "take": "t4242",
+   "sentences": [
+    405.634,
+    407.521,
+    408.669,
+    409.947,
+    411.757
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L08.02.03",
+   "voice": "N:irony",
+   "text": "Demandez un poème sur votre chat, et quelque part, un four s'allume.",
+   "start": 415.679,
+   "end": 419.689,
+   "en_start": 415.679,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    415.679
+   ],
+   "aligned": false,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L08.03.01",
+   "voice": "N:question",
+   "text": "Alors, faisons payer les gros mangeurs. En décembre deux mille vingt-quatre, OpenAI ouvre une table VIP : deux cents dollars par mois. Un mois plus tard, Altman publie ceci.",
+   "start": 420.695,
+   "end": 430.652,
+   "en_start": 420.695,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    420.695,
+    422.925,
+    428.375
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L08.03.02",
+   "voice": "N:male_line",
+   "text": "« Un truc fou : on perd de l'argent en ce moment sur les abonnements OpenAI Pro ! Les gens l'utilisent beaucoup plus que prévu. »",
+   "start": 431.166,
+   "end": 437.826,
+   "en_start": 431.166,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    431.166,
+    436.006
+   ],
+   "aligned": true,
+   "gain_db": 1.6,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L08.03.03",
+   "voice": "N:irony",
+   "text": "Il avait inventé le buffet à volonté. Et qui est venu ? Ceux qui peuvent tout manger.",
+   "start": 438.655,
+   "end": 443.505,
+   "en_start": 438.655,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    438.655,
+    441.095,
+    442.275
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L08.03.04",
+   "voice": "N:tension",
+   "text": "Mais le plus cher, ce n'est même pas la nourriture.",
+   "start": 444.048,
+   "end": 446.638,
+   "en_start": 444.048,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    444.048
+   ],
+   "aligned": false,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L09.01.01",
+   "voice": "N:calm",
+   "text": "Alors, où va l'argent ? Suivons un dollar. Selon des comptes fuités, pour un dollar gagné en deux mille vingt-cinq, OpenAI a dépensé deux dollars soixante.",
+   "start": 448.033,
+   "end": 457.583,
+   "en_start": 448.033,
+   "rate": 1.0,
+   "wer": 0.08,
+   "take": "t1235",
+   "sentences": [
+    448.033,
+    449.993,
+    451.393
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L09.01.02",
+   "voice": "N:calm",
+   "text": "Cinquante-sept cents pour les plats eux-mêmes : surtout les machines qui vous répondent.",
+   "start": 458.952,
+   "end": 463.242,
+   "en_start": 458.952,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    458.952
+   ],
+   "aligned": false,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L09.01.03",
+   "voice": "N:calm",
+   "text": "À peu près autant pour vendre, et faire tourner les bureaux.",
+   "start": 464.154,
+   "end": 466.994,
+   "en_start": 464.154,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    464.154
+   ],
+   "aligned": false,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L09.02.01",
+   "voice": "N:reveal",
+   "text": "Et la plus grosse part ? Un dollar quarante-sept, pour reconstruire la cuisine. C'est la recherche.",
+   "start": 468.245,
+   "end": 473.525,
+   "en_start": 468.245,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    468.245,
+    469.465,
+    472.665
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L09.02.02",
+   "voice": "N:calm",
+   "text": "On abat le mur. On construit une cuisine plus grande, plus intelligente. On est si fier.",
+   "start": 473.812,
+   "end": 478.585,
+   "en_start": 473.812,
+   "rate": 1.01,
+   "wer": 0.12,
+   "take": "t4242",
+   "sentences": [
+    473.812,
+    474.91,
+    477.674
+   ],
+   "aligned": true,
+   "gain_db": 8.8
+  },
+  {
+   "id": "L09.02.03",
+   "voice": "N:irony",
+   "text": "Puis le voisin en ouvre une meilleure. Alors vous reprenez la masse, et tout recommence.",
+   "start": 478.745,
+   "end": 483.765,
+   "en_start": 478.745,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    478.745,
+    481.245
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L09.02.04",
+   "voice": "N:tension",
+   "text": "Et impossible d'arrêter. Le jour où vous arrêtez, les clients traversent la rue.",
+   "start": 484.785,
+   "end": 489.325,
+   "en_start": 484.785,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    484.785,
+    486.695
+   ],
+   "aligned": true,
+   "gain_db": 2.3
+  },
+  {
+   "id": "L09.03.01",
+   "voice": "N:calm",
+   "text": "Quelqu'un doit surveiller l'addition. C'est Sarah Friar, la directrice financière. Elle dit :",
+   "start": 489.717,
+   "end": 494.404,
+   "en_start": 489.717,
+   "rate": 1.02,
+   "wer": 0.08,
+   "take": "t4242",
+   "sentences": [
+    489.717,
+    491.517,
+    494.002
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L09.03.02",
+   "voice": "F:sample",
+   "text": "La puissance de calcul est la ressource la plus rare de l'IA.",
+   "start": 494.581,
+   "end": 497.701,
+   "en_start": 494.581,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t4242",
+   "sentences": [
+    494.581
+   ],
+   "aligned": false,
+   "gain_db": 5.9
+  },
+  {
+   "id": "L09.03.03",
+   "voice": "N:calm",
+   "text": "La puissance de calcul, ce sont les puces, et les machines autour. En clair : jamais assez de fours.",
+   "start": 497.931,
+   "end": 503.636,
+   "en_start": 497.931,
+   "rate": 1.01,
+   "wer": 0.06,
+   "take": "t4242",
+   "sentences": [
+    497.931,
+    501.636
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L09.04.01",
+   "voice": "N:irony",
+   "text": "Leurs réunions ? On n'en sait rien. Alors on en a inventé une. Altman commence :",
+   "start": 504.005,
+   "end": 508.745,
+   "en_start": 504.005,
+   "rate": 1.0,
+   "wer": 0.14,
+   "take": "t1235",
+   "sentences": [
+    504.005
+   ],
+   "aligned": false,
+   "gain_db": 8.0
+  },
+  {
+   "id": "L09.04.02",
+   "voice": "N:male_line",
+   "text": "« On a gagné un dollar ! »",
+   "start": 508.967,
+   "end": 510.097,
+   "en_start": 508.967,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    508.967
+   ],
+   "aligned": false,
+   "gain_db": -1.2,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L09.04.03",
+   "voice": "F:irony",
+   "text": "On en a dépensé deux soixante.",
+   "start": 510.331,
+   "end": 512.115,
+   "en_start": 510.331,
+   "rate": 1.11,
+   "wer": 0.17,
+   "take": "t1235",
+   "sentences": [
+    510.331
+   ],
+   "aligned": false,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L09.04.04",
+   "voice": "N:male_line",
+   "text": "« Donc il nous faut plus de clients. »",
+   "start": 512.277,
+   "end": 513.607,
+   "en_start": 512.277,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    512.277
+   ],
+   "aligned": false,
+   "gain_db": 2.4,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L09.04.05",
+   "voice": "F:irony",
+   "text": "Neuf sur dix ne paient pas.",
+   "start": 514.01,
+   "end": 516.12,
+   "en_start": 514.01,
+   "rate": 1.0,
+   "wer": 0.17,
+   "take": "t1235",
+   "sentences": [
+    514.01
+   ],
+   "aligned": false,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L09.04.06",
+   "voice": "N:male_line",
+   "text": "« … Donc il nous faut BEAUCOUP plus de clients. »",
+   "start": 516.604,
+   "end": 518.224,
+   "en_start": 516.604,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    516.604
+   ],
+   "aligned": false,
+   "gain_db": 0.6,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L09.04.07",
+   "voice": "N:question",
+   "text": "Mais quelqu'un couvre le dollar soixante qui manque. Qui ?",
+   "start": 519.533,
+   "end": 522.593,
+   "en_start": 519.533,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    519.533,
+    522.253
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L10.01.01",
+   "voice": "N:calm",
+   "text": "Les investisseurs. Et le plus étrange, c'est que certains sont aussi les fournisseurs. Bienvenue au manège. Premier cheval : Microsoft. Vous vous souvenez du propriétaire ?",
+   "start": 524.362,
+   "end": 534.599,
+   "en_start": 524.362,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t77",
+   "sentences": [
+    524.362,
+    525.802,
+    529.399,
+    530.879,
+    533.029,
+    534.559
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L10.01.02",
+   "voice": "N:calm",
+   "text": "En octobre deux mille vingt-cinq, il possédait environ vingt-sept pour cent du restaurant. La même année, il lui facture dix-sept milliards de dollars, selon les comptes qui ont fuité.",
+   "start": 534.759,
+   "end": 544.579,
+   "en_start": 534.759,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    534.759,
+    539.549
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L10.01.03",
+   "voice": "N:irony",
+   "text": "Il possède donc un bout de son locataire, et son locataire lui paie un loyer. C'est une façon d'assurer le loyer.",
+   "start": 545.998,
+   "end": 552.018,
+   "en_start": 545.998,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    545.998,
+    550.458
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L10.02.01",
+   "voice": "N:calm",
+   "text": "Deuxième cheval : Nvidia. En septembre deux mille vingt-cinq, il promet jusqu'à cent milliards de dollars à OpenAI. Le plan a été réduit ensuite. Mais regardez comment l'argent circule.",
+   "start": 552.395,
+   "end": 562.738,
+   "en_start": 552.395,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    552.395,
+    553.585,
+    554.37,
+    559.295,
+    561.075
+   ],
+   "aligned": true,
+   "gain_db": 3.5
+  },
+  {
+   "id": "L10.02.02",
+   "voice": "N:calm",
+   "text": "OpenAI tourne surtout sur quoi ? Des puces Nvidia. L'argent peut donc sortir en investissement, et revenir en commande. Imaginez une valise de billets qui fait des allers-retours. Un enfant demande :",
+   "start": 563.061,
+   "end": 574.537,
+   "en_start": 563.061,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    563.061,
+    565.457,
+    567.037,
+    570.667,
+    573.517
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L10.02.03",
+   "voice": "N:male_line",
+   "text": "« C'est la même valise ? »",
+   "start": 574.697,
+   "end": 575.497,
+   "en_start": 574.697,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    574.697
+   ],
+   "aligned": false,
+   "gain_db": 3.1,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.02.04",
+   "voice": "N:calm",
+   "text": "Oui.",
+   "start": 576.257,
+   "end": 576.567,
+   "en_start": 576.257,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    576.257
+   ],
+   "aligned": false,
+   "gain_db": 6.3
+  },
+  {
+   "id": "L10.02.05",
+   "voice": "N:male_line",
+   "text": "« Alors pourquoi elle vaut plus ? »",
+   "start": 577.017,
+   "end": 578.257,
+   "en_start": 577.017,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    577.017
+   ],
+   "aligned": false,
+   "gain_db": 2.7,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.02.06",
+   "voice": "N:irony",
+   "text": "Parce qu'elle a bougé.",
+   "start": 578.932,
+   "end": 579.722,
+   "en_start": 578.932,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    578.932
+   ],
+   "aligned": false,
+   "gain_db": 9.6
+  },
+  {
+   "id": "L10.03.01",
+   "voice": "N:calm",
+   "text": "Vous voulez voir naître une bulle ? Prenez un stand de limonade. Il gagne cent dollars par an. Quelqu'un l'achète mille.",
+   "start": 581.601,
+   "end": 588.377,
+   "en_start": 581.601,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    581.601,
+    583.541,
+    585.256,
+    587.04
+   ],
+   "aligned": true,
+   "gain_db": 2.0
+  },
+  {
+   "id": "L10.03.02",
+   "voice": "N:irony",
+   "text": "Un autre le paie cinq mille. Pourquoi ? Parce que le premier l'a payé mille. Mêmes citrons.",
+   "start": 588.691,
+   "end": 594.671,
+   "en_start": 588.691,
+   "rate": 1.0,
+   "wer": 0.19,
+   "take": "t1235",
+   "sentences": [
+    588.691,
+    591.031,
+    591.891,
+    593.931
+   ],
+   "aligned": true,
+   "gain_db": 6.5
+  },
+  {
+   "id": "L10.03.03",
+   "voice": "N:reveal",
+   "text": "C'est ça, une bulle : le prix s'envole loin de ce que la chose peut vraiment rapporter. La limonade est vraie. Le reste, c'est de l'air.",
+   "start": 595.331,
+   "end": 602.563,
+   "en_start": 595.331,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    595.331,
+    600.175,
+    601.375
+   ],
+   "aligned": true,
+   "gain_db": 5.9
+  },
+  {
+   "id": "L10.04.01",
+   "voice": "N:question",
+   "text": "Et qui a dit que les investisseurs s'emballaient ? En août deux mille vingt-cinq : Sam Altman lui-même.",
+   "start": 603.004,
+   "end": 609.052,
+   "en_start": 603.004,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    603.004,
+    605.582,
+    607.542
+   ],
+   "aligned": true,
+   "gain_db": 1.8
+  },
+  {
+   "id": "L10.04.02",
+   "voice": "N:male_line",
+   "text": "« Est-ce que les investisseurs, dans leur ensemble, s'emballent trop pour l'IA ? À mon avis, oui. »",
+   "start": 609.212,
+   "end": 614.142,
+   "en_start": 609.212,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    609.212,
+    613.262
+   ],
+   "aligned": true,
+   "gain_db": 2.6,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.04.03",
+   "voice": "N:male_line",
+   "text": "« Est-ce que l'IA est la chose la plus importante depuis très longtemps ? À mon avis, oui aussi. »",
+   "start": 614.689,
+   "end": 619.769,
+   "en_start": 614.689,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    614.689,
+    618.309
+   ],
+   "aligned": true,
+   "gain_db": 2.0,
+   "pitch_semitones": -1.5
+  },
+  {
+   "id": "L10.04.04",
+   "voice": "N:question",
+   "text": "Le chewing-gum est vrai, et l'air aussi. Jusqu'où peut-on souffler ?",
+   "start": 620.208,
+   "end": 624.098,
+   "en_start": 620.208,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    620.208,
+    622.888
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L11.01.01",
+   "voice": "N:calm",
+   "text": "Et à chaque tour, le prix grimpe. Octobre deux mille vingt-quatre : cent cinquante-sept milliards de dollars. Six mois plus tard : trois cents. Mars deux mille vingt-six : huit cent cinquante-deux.",
+   "start": 625.078,
+   "end": 637.138,
+   "en_start": 625.078,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    625.078,
+    627.978,
+    631.818,
+    633.878
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L11.01.02",
+   "voice": "N:irony",
+   "text": "Huit cent cinquante-deux milliards. Pour une boîte qui perd de l'argent sur le déjeuner.",
+   "start": 637.803,
+   "end": 641.903,
+   "en_start": 637.803,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    637.803,
+    639.683
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L11.01.03",
+   "voice": "N:calm",
+   "text": "Attention, ce n'est pas de l'argent en banque. Achetez un centième de ma pizza dix dollars, et bravo : j'ai une pizza à mille dollars.",
+   "start": 642.829,
+   "end": 650.989,
+   "en_start": 642.829,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    642.829
+   ],
+   "aligned": false,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L11.02.01",
+   "voice": "N:calm",
+   "text": "Et le couvercle, la limite sur les gains ? Disparu, depuis octobre deux mille vingt-cinq. Ce sont maintenant des actions ordinaires.",
+   "start": 653.137,
+   "end": 660.166,
+   "en_start": 653.137,
+   "rate": 1.07,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    653.137,
+    655.638,
+    658.4
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L11.02.02",
+   "voice": "N:calm",
+   "text": "Mais tout en haut, un petit bonhomme a un sifflet : l'association. Elle peut toujours remplacer tout le conseil, quand elle veut.",
+   "start": 660.326,
+   "end": 666.982,
+   "en_start": 660.326,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    660.326,
+    664.546
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L11.02.03",
+   "voice": "N:irony",
+   "text": "Un détail : l'arbitre et les joueurs sont presque les mêmes personnes. Altman compris.",
+   "start": 667.166,
+   "end": 672.386,
+   "en_start": 667.166,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    667.166,
+    671.396
+   ],
+   "aligned": true,
+   "gain_db": 7.6
+  },
+  {
+   "id": "L11.02.04",
+   "voice": "N:tension",
+   "text": "La boîte à dons garde donc le sifflet. L'addition, c'est pour un autre.",
+   "start": 672.868,
+   "end": 676.678,
+   "en_start": 672.868,
+   "rate": 1.0,
+   "wer": 0.15,
+   "take": "t1235",
+   "sentences": [
+    672.868,
+    675.288
+   ],
+   "aligned": true,
+   "gain_db": 2.0
+  },
+  {
+   "id": "L12.01.01",
+   "voice": "N:tension",
+   "text": "L'addition, justement. Quarante-cinq milliards de dollars en deux mille vingt-six, selon la presse. Cinq millions par heure. Plus de mille quatre cents dollars par seconde.",
+   "start": 678.558,
+   "end": 688.488,
+   "en_start": 678.558,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    678.558,
+    679.978,
+    685.038,
+    686.548
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L12.01.02",
+   "voice": "N:irony",
+   "text": "Et depuis le début de cette phrase, que je dis lentement parce que ce n'est pas mon argent, ça fait environ dix mille dollars.",
+   "start": 688.982,
+   "end": 695.982,
+   "en_start": 688.982,
+   "rate": 0.88,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    688.982
+   ],
+   "aligned": false,
+   "gain_db": 7.4
+  },
+  {
+   "id": "L12.02.01",
+   "voice": "N:tension",
+   "text": "Imaginez une aiguille, pointée sur la bulle. À chaque mauvaise nouvelle, elle avance d'un cran. L'addition : environ quatre-vingts pour cent de plus que prévu, dit la presse. Clic.",
+   "start": 697.573,
+   "end": 707.384,
+   "en_start": 697.573,
+   "rate": 1.01,
+   "wer": 0.03,
+   "take": "t1235",
+   "sentences": [
+    697.573,
+    700.199,
+    702.926,
+    706.978
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L12.02.02",
+   "voice": "N:tension",
+   "text": "Les ventes montent, mais presque un cinquième sous les prévisions, dit le Wall Street Journal. Clic.",
+   "start": 707.544,
+   "end": 712.924,
+   "en_start": 707.544,
+   "rate": 1.0,
+   "wer": 0.06,
+   "take": "t1235",
+   "sentences": [
+    707.544,
+    712.494
+   ],
+   "aligned": true,
+   "gain_db": 2.1
+  },
+  {
+   "id": "L12.02.03",
+   "voice": "N:tension",
+   "text": "Et l'immeuble d'à côté ? Anthropic vend maintenant plus qu'OpenAI, selon Fortune. Sa cuisine aussi a très faim. Mais quand même : clic.",
+   "start": 713.426,
+   "end": 722.11,
+   "en_start": 713.426,
+   "rate": 1.0,
+   "wer": 0.05,
+   "take": "t77",
+   "sentences": [
+    713.426,
+    715.1,
+    717.88,
+    720.79
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L12.02.04",
+   "voice": "N:irony",
+   "text": "Alors Altman fait passer le chapeau. Il veut jusqu'à vingt milliards. Mi-décembre, le chapeau se remplit. Mais il n'est pas plein. Clic.",
+   "start": 722.27,
+   "end": 731.02,
+   "en_start": 722.27,
+   "rate": 1.0,
+   "wer": 0.04,
+   "take": "t1235",
+   "sentences": [
+    722.27,
+    724.65,
+    726.51,
+    729.09,
+    730.53
+   ],
+   "aligned": true,
+   "gain_db": 6.8
+  },
+  {
+   "id": "L12.03.01",
+   "voice": "N:tension",
+   "text": "Et celui qui vend les fours à tout le monde ? Depuis son record d'octobre, l'action Nvidia perd la moitié de sa valeur en dix semaines. Puis en regagne une partie.",
+   "start": 731.493,
+   "end": 740.519,
+   "en_start": 731.493,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    731.493,
+    734.051,
+    738.974
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L12.03.02",
+   "voice": "N:calm",
+   "text": "Des doutes sur les dépenses d'IA, oui. Mais aussi une crise au sommet, et la peur de règles plus dures.",
+   "start": 740.679,
+   "end": 746.679,
+   "en_start": 740.679,
+   "rate": 1.04,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    740.679,
+    742.544
+   ],
+   "aligned": true,
+   "gain_db": 6.3
+  },
+  {
+   "id": "L12.03.03",
+   "voice": "N:question",
+   "text": "L'aiguille est à un millimètre. Alors c'est fini ? Pop ?",
+   "start": 746.839,
+   "end": 750.349,
+   "en_start": 746.839,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    746.839,
+    748.839,
+    750.049
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L13.01.01",
+   "voice": "N:question",
+   "text": "Demandez à un homme qui a déjà tout vu : il dit oui. Mais si Altman avait raison ?",
+   "start": 752.26,
+   "end": 756.99,
+   "en_start": 752.26,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    752.26,
+    755.64
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L13.01.02",
+   "voice": "N:calm",
+   "text": "Un milliard deux cents millions de personnes l'utilisent chaque semaine. Selon la presse, OpenAI prévoit de tripler ses revenus en deux mille vingt-sept, à cent cinq milliards de dollars. Et d'en brûler encore quarante.",
+   "start": 757.672,
+   "end": 769.248,
+   "en_start": 757.672,
+   "rate": 1.03,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    757.672,
+    761.348,
+    767.937
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L13.01.03",
+   "voice": "N:calm",
+   "text": "Voici le pari. Concevoir une meilleure cuisine coûte pareil, pour dix personnes ou pour la planète. Remplissez assez de tables avec des gens qui paient, et elle se paie toute seule.",
+   "start": 769.436,
+   "end": 779.936,
+   "en_start": 769.436,
+   "rate": 1.0,
+   "wer": 0.16,
+   "take": "t1235",
+   "sentences": [
+    769.436,
+    770.876,
+    776.116
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L13.01.04",
+   "voice": "N:irony",
+   "text": "Si.",
+   "start": 780.134,
+   "end": 780.454,
+   "en_start": 780.134,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    780.134
+   ],
+   "aligned": false,
+   "gain_db": 10.7
+  },
+  {
+   "id": "L13.02.01",
+   "voice": "N:irony",
+   "text": "Et notre homme qui a tout vu ? Il est sûr que ça va éclater. Il doit juste demander son chemin à ChatGPT d'abord.",
+   "start": 782.784,
+   "end": 789.224,
+   "en_start": 782.784,
+   "rate": 1.0,
+   "wer": 0.09,
+   "take": "t1235",
+   "sentences": [
+    782.784,
+    784.614,
+    786.434
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L13.02.02",
+   "voice": "N:question",
+   "text": "Et les professionnels ? Ils croient au pop, ou au pari ?",
+   "start": 789.528,
+   "end": 792.738,
+   "en_start": 789.528,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    789.528,
+    790.908
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L14.01.01",
+   "voice": "N:calm",
+   "text": "En décembre deux mille vingt-six, Bank of America demande à de grands investisseurs leur plus grande peur. Réponse : une bulle de l'IA.",
+   "start": 794.06,
+   "end": 802.0,
+   "en_start": 794.06,
+   "rate": 1.0,
+   "wer": 0.13,
+   "take": "t1235",
+   "sentences": [
+    794.06,
+    799.95
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L14.01.02",
+   "voice": "N:irony",
+   "text": "Et qu'est-ce qu'ils ont fait ? Ils ont acheté plus d'actions.",
+   "start": 802.246,
+   "end": 805.116,
+   "en_start": 802.246,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    802.246,
+    803.926
+   ],
+   "aligned": true,
+   "gain_db": 7.2
+  },
+  {
+   "id": "L14.01.03",
+   "voice": "N:calm",
+   "text": "Et un « pop » n'est pas toujours la fin. La bulle Internet a éclaté. Et vous regardez ceci sur Internet.",
+   "start": 805.868,
+   "end": 812.238,
+   "en_start": 805.868,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    805.868,
+    808.088,
+    810.588
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L14.02.01",
+   "voice": "N:calm",
+   "text": "Alors, qui paie ? Un utilisateur sur dix. Beaucoup d'entreprises. Et des investisseurs qui croient à demain : Amazon, Nvidia, SoftBank, Microsoft.",
+   "start": 813.23,
+   "end": 823.127,
+   "en_start": 813.23,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    813.23,
+    814.599,
+    816.254,
+    817.524,
+    819.474
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L14.02.02",
+   "voice": "N:tension",
+   "text": "Et quand les investisseurs arrêtent ? Au début, peut-être rien. À l'automne deux mille vingt-six, OpenAI avait plus de cent milliards en caisse, selon la presse. Au rythme de deux mille vingt-six, ça tient un peu plus de deux ans. Après, les clients doivent payer la cuisine.",
+   "start": 823.287,
+   "end": 838.302,
+   "en_start": 823.287,
+   "rate": 1.01,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    823.287,
+    825.147,
+    827.327,
+    832.804,
+    836.163
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L14.02.03",
+   "voice": "N:reveal",
+   "text": "Tout a commencé par une boîte à dons. On y met toujours de l'argent. Mais maintenant, on veut le récupérer.",
+   "start": 838.76,
+   "end": 845.02,
+   "en_start": 838.76,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    838.76,
+    840.96,
+    842.84
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L14.03.01",
+   "voice": "N:question",
+   "text": "Alors : à qui est l'argent ?",
+   "start": 846.714,
+   "end": 848.484,
+   "en_start": 846.714,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    846.714
+   ],
+   "aligned": false,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L14.03.02",
+   "voice": "N:hook",
+   "text": "Pop, ou pas pop ? Un seul mot, en commentaire.",
+   "start": 849.02,
+   "end": 852.16,
+   "en_start": 849.02,
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "t1235",
+   "sentences": [
+    849.02,
+    850.68
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  }
+ ]
+}
