@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "version": 1,
+ "version": 2,
  "locked": false,
  "sections": [
   {
@@ -309,6 +309,17 @@
        ],
        "keywords": [],
        "words": 22
+      },
+      {
+       "id": "L02.02.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "So the fine pen isn't a gadget. It decides who gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.",
+       "facts": [],
+       "keywords": [],
+       "words": 28
       }
      ]
     },
@@ -746,6 +757,19 @@
        "facts": [],
        "keywords": [],
        "words": 11
+      },
+      {
+       "id": "L03.03.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "It isn't a nine-to-five, either. On some of Huawei's chip teams, Reuters was told, people sleep at work, and don't go home until the weekend. Somebody really wants this machine.",
+       "facts": [
+        "F095"
+       ],
+       "keywords": [],
+       "words": 30
       }
      ]
     },
@@ -955,6 +979,67 @@
     },
     {
      "id": "B04.03",
+     "context": "The splash",
+     "where": "the same chamber, next to a spotless mirror",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the light destroys what it needs; the viewer learns a second reason it is hard",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "Bob fries eggs in front of a museum painting; fat splashes everywhere; the painting becomes a mirror, covered with tiny specks of tin",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "frying pan, small splashes"
+     ],
+     "lines": [
+      {
+       "id": "L04.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "There's another problem. Blow up metal, and it splashes. And right next to it sit the most delicate mirrors in the world.",
+       "facts": [
+        "F094"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L04.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's like frying eggs next to the Mona Lisa.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L04.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "One trick that helped: make each drop microscopic. Less metal, less splash. That took years to learn. You can't see it on the finished machine. You just see small drops, and wonder why.",
+       "facts": [
+        "F094"
+       ],
+       "keywords": [],
+       "words": 33
+      }
+     ]
+    },
+    {
+     "id": "B04.04",
      "context": "Make it bigger",
      "where": "the Shenzhen workshop",
      "who": [
@@ -976,7 +1061,7 @@
      ],
      "lines": [
       {
-       "id": "L04.03.01",
+       "id": "L04.04.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -989,7 +1074,7 @@
        "words": 24
       },
       {
-       "id": "L04.03.02",
+       "id": "L04.04.02",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1000,7 +1085,7 @@
        "words": 10
       },
       {
-       "id": "L04.03.03",
+       "id": "L04.04.03",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2029,6 +2114,101 @@
     },
     {
      "id": "B09.02",
+     "context": "One last time",
+     "where": "a Philips boardroom, 1988",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "ASML survives by one conversation",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "label \"1988\"; ASML, soaked, holds out his bucket; black-and-white directors look at the ceiling; one of them nudges the others; a last bag of coins drops into the bucket",
+       "facts": [
+        "F037"
+       ]
+      }
+     ],
+     "sound": [
+      "one drop in the bucket, then coins"
+     ],
+     "beats": [
+      {
+       "line": "L09.02.02",
+       "action": "CH02 mimes it, holding out the bucket (male line)"
+      },
+      {
+       "line": "L09.02.03",
+       "action": "a black-and-white director mimes it, eyes on the ceiling (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 1988, one of its owners walks away. The money's nearly gone. ASML goes to see Philips.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"One last time?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L09.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"That's what you said last time.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L09.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "One board member talks the others into it. And that money leads to a new machine, the one that finally brings in enough customers to make a profit.",
+       "facts": [
+        "F096"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L09.02.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "So the only company that makes the most advanced machine on Earth was one meeting away from not existing.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B09.03",
      "context": "The club",
      "where": "the door of a very chic club, late 1990s",
      "who": [
@@ -2059,7 +2239,7 @@
      ],
      "lines": [
       {
-       "id": "L09.02.01",
+       "id": "L09.03.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2072,7 +2252,7 @@
        "words": 38
       },
       {
-       "id": "L09.02.02",
+       "id": "L09.03.02",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2087,7 +2267,7 @@
      ]
     },
     {
-     "id": "B09.03",
+     "id": "B09.04",
      "context": "Muddy shoes",
      "where": "the same door",
      "who": [
@@ -2106,25 +2286,25 @@
      ],
      "beats": [
       {
-       "line": "L09.03.01",
+       "line": "L09.04.01",
        "action": "the bouncer mimes it (male line)"
       },
       {
-       "line": "L09.03.02",
+       "line": "L09.04.02",
        "action": "CH02 mimes it (male line)"
       },
       {
-       "line": "L09.03.03",
+       "line": "L09.04.03",
        "action": "the bouncer mimes it (male line)"
       },
       {
-       "line": "L09.03.04",
+       "line": "L09.04.04",
        "action": "the bouncer mimes it, opening the rope (male line)"
       }
      ],
      "lines": [
       {
-       "id": "L09.03.01",
+       "id": "L09.04.01",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2135,7 +2315,7 @@
        "words": 1
       },
       {
-       "id": "L09.03.02",
+       "id": "L09.04.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2146,7 +2326,7 @@
        "words": 1
       },
       {
-       "id": "L09.03.03",
+       "id": "L09.04.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2157,7 +2337,7 @@
        "words": 4
       },
       {
-       "id": "L09.03.04",
+       "id": "L09.04.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2168,7 +2348,7 @@
        "words": 1
       },
       {
-       "id": "L09.03.05",
+       "id": "L09.04.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2182,7 +2362,7 @@
        "words": 13
       },
       {
-       "id": "L09.03.06",
+       "id": "L09.04.06",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2193,7 +2373,7 @@
        "words": 9
       },
       {
-       "id": "L09.03.07",
+       "id": "L09.04.07",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2630,9 +2810,88 @@
        "facts": [],
        "keywords": [],
        "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B11.03",
+     "context": "Grandma's recipe",
+     "where": "a small kitchen at the end of the banquet",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "know-how is not written down",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Bob finally gets a recipe card from a black-and-white grandmother; he reads it: \"flour: enough\"; \"oven: hot, but not too hot\"; he looks at us",
+       "facts": []
       },
       {
-       "id": "L11.02.05",
+       "text": "small label \"Ahn Jin-ho, EUV expert, Korea\" on his line",
+       "facts": [
+        "F097"
+       ]
+      }
+     ],
+     "beats": [
+      {
+       "line": "L11.03.04",
+       "action": "a black-and-white professor mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L11.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the rest isn't written anywhere. Ask your grandmother for her recipe. How much flour? Enough. How long in the oven? Until it's done.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L11.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "She isn't hiding anything. She just burnt a lot of cakes before you were born.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L11.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A Korean expert puts it more seriously. Getting all of this to work together:",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L11.03.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"takes decades of accumulated know-how.\"",
+       "facts": [
+        "F097"
+       ],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L11.03.05",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2718,6 +2977,76 @@
     },
     {
      "id": "B12.02",
+     "context": "Drawing with a marker",
+     "where": "a drawing table, the tiny city of scene B",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the viewer learns how China makes advanced chips without the fine pen",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Bob draws a very thin street with the marker: one pass, a stencil, a second pass, a third; tongue out; it works; next to him, two drawings out of five go into the bin",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "marker squeaks, paper crumpled"
+     ],
+     "lines": [
+      {
+       "id": "L12.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And can you draw a fine line with a fat marker? You can, actually. You use a stencil, and you go over it again. And again.",
+       "facts": [],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L12.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's called multipatterning. China's biggest chipmaker already does it, on older ASML machines, and gets chips much finer than the marker should allow.",
+       "facts": [
+        "F093"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L12.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "But each extra pass takes time, costs money, and gives you one more chance to sneeze.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L12.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So the fine pen isn't magic. It's the difference between can, and can every day, at a price that makes sense.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      }
+     ]
+    },
+    {
+     "id": "B12.03",
      "context": "Five and a hundred and thirty",
      "where": "the stock exchange, then ASML's factory yard",
      "who": [
@@ -2749,7 +3078,7 @@
      ],
      "lines": [
       {
-       "id": "L12.02.01",
+       "id": "L12.03.01",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2762,7 +3091,7 @@
        "words": 8
       },
       {
-       "id": "L12.02.02",
+       "id": "L12.03.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2775,7 +3104,7 @@
        "words": 27
       },
       {
-       "id": "L12.02.03",
+       "id": "L12.03.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2788,7 +3117,7 @@
        "words": 14
       },
       {
-       "id": "L12.02.04",
+       "id": "L12.03.04",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2802,7 +3131,7 @@
        "words": 12
       },
       {
-       "id": "L12.02.05",
+       "id": "L12.03.05",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2902,6 +3231,68 @@
     },
     {
      "id": "B13.02",
+     "context": "The rubber stamp",
+     "where": "the edge of the track, a small hole in the fence",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "is there a shortcut? the viewer learns that others look for one",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Bob spots a gap in the fence marked \"SHORTCUT\"; behind it, Canon, the giant from the club door, sits at a desk with a big rubber stamp and stamps a wafer; small label \"nanoimprint\"",
+       "facts": [
+        "F062"
+       ]
+      }
+     ],
+     "sound": [
+      "a rubber stamp"
+     ],
+     "lines": [
+      {
+       "id": "L13.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Could he skip the light, and take a shortcut? Somebody's trying. Remember Canon, stuck outside the club?",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L13.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Canon dropped the pen, and picked up a rubber stamp. Its machine presses the pattern straight onto the chip. No tin, no giant mirrors.",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L13.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's cheaper. It's clever. And so far, ASML is still sleeping fine.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B13.03",
      "context": "Three signs",
      "where": "the same track, three signs far away",
      "who": [
@@ -2928,7 +3319,7 @@
      ],
      "lines": [
       {
-       "id": "L13.02.01",
+       "id": "L13.03.01",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2941,7 +3332,7 @@
        "words": 21
       },
       {
-       "id": "L13.02.02",
+       "id": "L13.03.02",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -2954,7 +3345,7 @@
        "words": 11
       },
       {
-       "id": "L13.02.03",
+       "id": "L13.03.03",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -2963,17 +3354,81 @@
        "facts": [],
        "keywords": [],
        "words": 17
+      }
+     ]
+    },
+    {
+     "id": "B13.04",
+     "context": "The missing machine",
+     "where": "a lost-property office, an American clerk",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "be fair about the 2026 rumour",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a black-and-white American official fills in a form: \"LOST: one machine, 180 tons, size of a school bus\"; ASML counts his machines, twice; small label \"June 2026\"",
+       "facts": [
+        "F005",
+        "F066"
+       ]
+      }
+     ],
+     "sound": [
+      "a typewriter"
+     ],
+     "lines": [
+      {
+       "id": "L13.04.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "There's one more story. In June 2026, American officials say one of ASML's machines may already be running in China.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 20
       },
       {
-       "id": "L13.02.04",
+       "id": "L13.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "They show no evidence in public. ASML says it never shipped one there.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L13.04.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It'd be quite a thing to lose. It's a school bus.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L13.04.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "Nobody knows. But one thing could make Bob run faster. And it isn't in China.",
+       "text": "So nobody knows the date. But one thing could make Bob run faster. And it isn't in China.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 18
       }
      ]
     }
@@ -3186,9 +3641,9 @@
   }
  ],
  "stats": {
-  "words": 2305,
-  "dialogue_share": 0.017,
-  "est_duration_s": 916.875,
+  "words": 2744,
+  "dialogue_share": 0.014,
+  "est_duration_s": 1087.0,
   "wpm_used": 160
  }
 }

@@ -1,6 +1,6 @@
 # 007-asml — Script v1 (block C session 1, 2026-12-24)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
-<!-- Built on scenes_franco_fr.md (approved 2026-12-24, N0015), synopsis_fr.md, cast.json, facts.json v4. Title: "Why China Can't Copy ASML", thumbnail A (black hair). -->
+<!-- Built on scenes_franco_fr.md (approved 2026-12-24, N0015), synopsis_fr.md, cast.json, facts.json v5. Title: "Why China Can't Copy ASML", thumbnail A (black hair). -->
 <!-- Voices (D-111, D-115): NARRATOR says everything, including men's lines (beat "male line" = lowered 1.5 semitones). CH09 (female voice) says only the journalist's lines. No duo. Characters mime and keep acting during the narration (D-110). -->
 <!-- One image all along: Bob's brick model, with three holes: the light, the mirrors, the years. ASML's model stands next to it. -->
 <!-- Few text screens: 5 chapter cards, badges, short labels, sources in small type. Unnamed people = anon(seed), black and white (D-117). Scene S14 is detachable: S13 ends and S15 starts without it. -->
@@ -73,6 +73,7 @@ NARRATOR (irony): The newest model needs seven cargo planes for delivery [F006].
 NARRATOR (question): What does it do? It prints. With light.
 NARRATOR (calm): A chip is a tiny city, and light draws the streets. The older machines draw with a marker. This one has a very, very fine pen. Its light is called E-U-V: extreme ultraviolet, a wave about fourteen times shorter than before [F084].
 NARRATOR (calm): Finer light, finer streets, more city on the same chip. The best chips from Nvidia and Apple can't be made without it [F002].
+NARRATOR (tension): So the fine pen isn't a gadget. It decides who gets the fastest phones, the smartest AI, and the cleverest weapons. That's why governments care about a printer.
 
 ### B02.03 · The only shop
 > where: the shop counter
@@ -161,6 +162,7 @@ NARRATOR (irony): "Never seen you before, Bob."
 NARRATOR (calm): Down the hall, about a hundred young graduates take machine parts to pieces, and put them back together [F015]. A camera films each desk. Get it right, and you win a bonus [F015].
 NARRATOR (calm): That's reverse engineering. You don't have the recipe, so you study the cake.
 NARRATOR (irony): And as with any flat-pack furniture, there's always one screw left.
+NARRATOR (tension): It isn't a nine-to-five, either. On some of Huawei's chip teams, Reuters was told, people sleep at work, and don't go home until the weekend [F095]. Somebody really wants this machine.
 
 ### B03.04 · Three holes
 > where: the workshop, Bob's brick model
@@ -207,7 +209,21 @@ NARRATOR (calm): "One. Two…"
 NARRATOR (reveal): Fifty thousand drops. Every second [F021]. And you hit each one twice [F021].
 NARRATOR (irony): Miss a few, and it gets dark. No pressure.
 
-### B04.03 · Make it bigger
+### B04.03 · The splash
+> where: the same chamber, next to a spotless mirror
+> who: NARRATOR, CH01
+> intent: the light destroys what it needs; the viewer learns a second reason it is hard
+> recon: yes
+> hook: no
+> silence: 0.5
+> show: Bob fries eggs in front of a museum painting; fat splashes everywhere; the painting becomes a mirror, covered with tiny specks of tin
+> sound: frying pan, small splashes
+
+NARRATOR (calm): There's another problem. Blow up metal, and it splashes. And right next to it sit the most delicate mirrors in the world [F094].
+NARRATOR (irony): It's like frying eggs next to the Mona Lisa.
+NARRATOR (calm): One trick that helped: make each drop microscopic. Less metal, less splash [F094]. That took years to learn. You can't see it on the finished machine. You just see small drops, and wonder why.
+
+### B04.04 · Make it bigger
 > where: the Shenzhen workshop
 > who: NARRATOR, CH01
 > intent: China's answer: size
@@ -421,7 +437,25 @@ NARRATOR (tension, relaunch): So now there's an idea, and there's money. And the
 NARRATOR (calm): Meanwhile, where's ASML? In a shed. In 1984, it starts out next to a Philips office, and the roof leaks [F035].
 NARRATOR (irony): The company almost goes bankrupt. Several times [F036]. In the business, the giants are Nikon and Canon [F039]. ASML is the one with the buckets.
 
-### B09.02 · The club
+### B09.02 · One last time
+> where: a Philips boardroom, 1988
+> who: NARRATOR, CH02
+> intent: ASML survives by one conversation
+> recon: yes
+> hook: no
+> silence: 1.0
+> show: label "1988" [F037]; ASML, soaked, holds out his bucket; black-and-white directors look at the ceiling; one of them nudges the others; a last bag of coins drops into the bucket
+> beat L09.02.02: CH02 mimes it, holding out the bucket (male line)
+> beat L09.02.03: a black-and-white director mimes it, eyes on the ceiling (male line)
+> sound: one drop in the bucket, then coins
+
+NARRATOR (tension): In 1988, one of its owners walks away [F037]. The money's nearly gone. ASML goes to see Philips.
+NARRATOR (question): "One last time?"
+NARRATOR (irony): "That's what you said last time."
+NARRATOR (calm): One board member talks the others into it [F096]. And that money leads to a new machine, the one that finally brings in enough customers to make a profit [F096].
+NARRATOR (reveal): So the only company that makes the most advanced machine on Earth was one meeting away from not existing.
+
+### B09.03 · The club
 > where: the door of a very chic club, late 1990s
 > who: NARRATOR, CH02, CH04, CH05, CH06
 > intent: who gets in decides who has the machine today
@@ -435,7 +469,7 @@ NARRATOR (irony): The company almost goes bankrupt. Several times [F036]. In the
 NARRATOR (calm): In 1996, the US Congress votes to stop paying for the research [F041]. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars [F041], and opens a sort of private club.
 NARRATOR (tension): Two giants pull up. Canon is blocked by the American government [F043]. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ [F043].
 
-### B09.03 · Muddy shoes
+### B09.04 · Muddy shoes
 > where: the same door
 > who: NARRATOR, CH02
 > intent: the little one walks in
@@ -443,10 +477,10 @@ NARRATOR (tension): Two giants pull up. Canon is blocked by the American governm
 > hook: no
 > silence: 1.0
 > show: ASML arrives on foot, muddy shoes; the bouncer looks at the shoes, hesitates, and hands him a doormat
-> beat L09.03.01: the bouncer mimes it (male line)
-> beat L09.03.02: CH02 mimes it (male line)
-> beat L09.03.03: the bouncer mimes it (male line)
-> beat L09.03.04: the bouncer mimes it, opening the rope (male line)
+> beat L09.04.01: the bouncer mimes it (male line)
+> beat L09.04.02: CH02 mimes it (male line)
+> beat L09.04.03: the bouncer mimes it (male line)
+> beat L09.04.04: the bouncer mimes it, opening the rope (male line)
 
 NARRATOR (question): "Name?"
 NARRATOR (calm): "ASML."
@@ -545,6 +579,22 @@ NARRATOR (calm): And they've been tuning their parts to each other for decades. 
 NARRATOR (reveal): It was never one secret. It's a guest list.
 NARRATOR (tension): And Bob can't just send invitations. Some of the best parts are under export bans [F068]. Even for the light-sensitive liquid you spread on the most advanced chips, China buys about ninety percent from Japan [F069].
 NARRATOR (irony): It's hard to throw a party when half the guests need a permit.
+
+### B11.03 · Grandma's recipe
+> where: a small kitchen at the end of the banquet
+> who: NARRATOR, CH01
+> intent: know-how is not written down
+> recon: yes
+> hook: no
+> silence: 1.0
+> show: Bob finally gets a recipe card from a black-and-white grandmother; he reads it: "flour: enough"; "oven: hot, but not too hot"; he looks at us
+> show: small label "Ahn Jin-ho, EUV expert, Korea" on his line [F097]
+> beat L11.03.04: a black-and-white professor mimes it (male line)
+
+NARRATOR (calm): And the rest isn't written anywhere. Ask your grandmother for her recipe. How much flour? Enough. How long in the oven? Until it's done.
+NARRATOR (calm): She isn't hiding anything. She just burnt a lot of cakes before you were born.
+NARRATOR (calm): A Korean expert puts it more seriously. Getting all of this to work together:
+NARRATOR (tension): "takes decades of accumulated know-how [F097]."
 NARRATOR (question, relaunch): So is that it? China can't copy anything? Careful. Bob has something under a sheet.
 
 ## S12 · L · What China already copies
@@ -563,7 +613,22 @@ NARRATOR (reveal): The machine from before. The one with the marker.
 CH09 (calm): In July 2026, The Information reported that a Shanghai company had started making them [F049]. Around five this year. About twenty next year [F049].
 NARRATOR (calm): It's not the fine pen. But most of the chips around you, in your car or your washing machine, never needed the fine pen.
 
-### B12.02 · Five and a hundred and thirty
+### B12.02 · Drawing with a marker
+> where: a drawing table, the tiny city of scene B
+> who: NARRATOR, CH01
+> intent: the viewer learns how China makes advanced chips without the fine pen
+> recon: yes
+> hook: no
+> silence: 1.0
+> show: Bob draws a very thin street with the marker: one pass, a stencil, a second pass, a third; tongue out; it works; next to him, two drawings out of five go into the bin
+> sound: marker squeaks, paper crumpled
+
+NARRATOR (question): And can you draw a fine line with a fat marker? You can, actually. You use a stencil, and you go over it again. And again.
+NARRATOR (calm): It's called multipatterning. China's biggest chipmaker already does it, on older ASML machines, and gets chips much finer than the marker should allow [F093].
+NARRATOR (irony): But each extra pass takes time, costs money, and gives you one more chance to sneeze.
+NARRATOR (calm): So the fine pen isn't magic. It's the difference between can, and can every day, at a price that makes sense.
+
+### B12.03 · Five and a hundred and thirty
 > where: the stock exchange, then ASML's factory yard
 > who: NARRATOR, CH01, CH02
 > intent: small, but not zero
@@ -597,7 +662,21 @@ NARRATOR (calm): And he's right. ASML spent years not knowing if the thing was e
 NARRATOR (calm): A former ASML engineer, now an analyst, says the same.
 NARRATOR (calm): "No doubt this is technically feasible, it's just a question of timeline [F055]."
 
-### B13.02 · Three signs
+### B13.02 · The rubber stamp
+> where: the edge of the track, a small hole in the fence
+> who: NARRATOR, CH01, CH05
+> intent: is there a shortcut? the viewer learns that others look for one
+> recon: yes
+> hook: no
+> silence: 1.0
+> show: Bob spots a gap in the fence marked "SHORTCUT"; behind it, Canon, the giant from the club door, sits at a desk with a big rubber stamp and stamps a wafer; small label "nanoimprint" [F062]
+> sound: a rubber stamp
+
+NARRATOR (question): Could he skip the light, and take a shortcut? Somebody's trying. Remember Canon, stuck outside the club?
+NARRATOR (calm): Canon dropped the pen, and picked up a rubber stamp. Its machine presses the pattern straight onto the chip [F062]. No tin, no giant mirrors.
+NARRATOR (irony): It's cheaper. It's clever. And so far, ASML is still sleeping fine.
+
+### B13.03 · Three signs
 > where: the same track, three signs far away
 > who: NARRATOR, CH01, CH08, CH10
 > intent: three dates, and who has an interest in each
@@ -610,7 +689,21 @@ NARRATOR (calm): "No doubt this is technically feasible, it's just a question of
 NARRATOR (calm): So, what timeline? Beijing wants working chips by 2028, Reuters reports [F012]. People close to the project say 2030 is more realistic [F012].
 NARRATOR (calm): And ASML's boss says China is ten to fifteen years behind [F054].
 NARRATOR (irony): Of course, he also sells the machine. Ask a baker if you should make your own bread.
-NARRATOR (tension, relaunch): Nobody knows. But one thing could make Bob run faster. And it isn't in China.
+
+### B13.04 · The missing machine
+> where: a lost-property office, an American clerk
+> who: NARRATOR, CH02
+> intent: be fair about the 2026 rumour
+> recon: yes
+> hook: no
+> silence: 1.0
+> show: a black-and-white American official fills in a form: "LOST: one machine, 180 tons, size of a school bus" [F005]; ASML counts his machines, twice; small label "June 2026" [F066]
+> sound: a typewriter
+
+NARRATOR (tension): There's one more story. In June 2026, American officials say one of ASML's machines may already be running in China [F066].
+NARRATOR (calm): They show no evidence in public. ASML says it never shipped one there [F066].
+NARRATOR (irony): It'd be quite a thing to lose. It's a school bus.
+NARRATOR (tension, relaunch): So nobody knows the date. But one thing could make Bob run faster. And it isn't in China.
 
 ## S14 · N · The ban (detachable)
 ### B14.01 · Another padlock

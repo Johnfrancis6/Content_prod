@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "version": 4,
+ "version": 5,
  "sources": [
   {
    "id": "SRC01",
@@ -1802,6 +1802,86 @@
    "wording": null,
    "calc": null,
    "counter_check": null
+  },
+  {
+   "id": "F093",
+   "type": "fact",
+   "claim": "Older immersion DUV machines can reach 7-nanometre-class chips by printing the same layer in several passes (multipatterning), at a cost in alignment errors, time and yield; China's SMIC does this on ASML machines",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-07",
+   "quote": "reaches 7nm through multipatterning, at a cost in overlay errors and yield",
+   "source": "SRC12",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F094",
+   "type": "fact",
+   "claim": "Turning tin into plasma creates debris that shortens the life of the mirrors; one successful answer was to use microscopic droplets",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "generated debris which reduced the life of the extremely sensitive multilayer mirrors",
+   "source": "SRC07",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F095",
+   "type": "allegation",
+   "claim": "Huawei employees on semiconductor teams often sleep on-site and cannot go home during the work week, with phone access restricted for the more sensitive teams",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-12",
+   "quote": "often sleep on-site and are barred from returning home during the work week",
+   "source": "SRC01",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "According to people familiar with Huawei's operations, quoted by Reuters",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F096",
+   "type": "fact",
+   "claim": "In 1988 ASML executives asked Philips for help and board member Henk Bodt persuaded his colleagues to fund it one last time; the money led to the PAS 5500, which brought the customers it needed to turn a profit",
+   "value": null,
+   "unit": null,
+   "as_of": "1988",
+   "quote": "who persuaded his colleagues to lend a final helping hand",
+   "source": "SRC04",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F097",
+   "type": "opinion",
+   "claim": "Korean EUV expert Ahn Jin-ho: getting an EUV machine to work with everything around it \"takes decades of accumulated know-how\"",
+   "value": null,
+   "unit": null,
+   "as_of": "2026",
+   "quote": "takes decades of accumulated know-how",
+   "source": "SRC16",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -2120,6 +2200,26 @@
   },
   {
    "fact": "F092",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F093",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F094",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F095",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F096",
+   "why": "added in block C for the script (overview rule 2)"
+  },
+  {
+   "fact": "F097",
    "why": "added in block C for the script (overview rule 2)"
   }
  ]
