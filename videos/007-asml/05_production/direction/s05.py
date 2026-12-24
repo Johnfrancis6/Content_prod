@@ -1,0 +1,50 @@
+"""S05 · how bad ASML's own light was, then the race (4:55–6:11)."""
+from lib import *
+
+a = B("B05.01")
+B0501 = {"block": "B05.01", "tempo": "normal",
+  "st": [st("s", "stage"), st("p", "burst", NAVY), st("t", "burst", PINK), st("c", "hall", ("#8a5a4a", "#5a4038"))],
+  "cast": [C(AS, 520, 985, 1.0, "a", st="s", turn=.5, look=.7, expr=[["B-3", "happy"], [a(1, "Terrible"), "worried"]]), C(AS, 420, 985, .95, "at", st="t", turn=.6, look=.8, expr=[["B-3", "neutral"], [a(2, "works"), "happy"], [a(2, "miss"), "sad"]], beats=[[a(2, "breakfast"), "facepalm", 1.0]]),
+           *[P(70 + i, x, 985, .98, f"c{i}", st="c", outfit="suit", turn=.4, look=.7, expr=[["B-3", "blase"], [a(3, "read"), "angry"]]) for i, x in enumerate((250, 620, 990))], C(AS, 1560, 985, 1.0, "ac", st="c", turn=-.5, look=-.6, expr=[["B-3", "worried"], [a(3, "nice"), "sad"]], mv=[[a(3, "read"), 0, 0, 0, 1], [a(3, "promised"), 0, 0, 0, .85], [a(3, "has"), 0, 0, 0, .66]])],
+  "el": [N("lampb", 1260, 940, "s", size=1.25, fill="#4d7fb8", val=[["B", 0], ["B>", 0]]), N("candle", 1260, 640, "s", w=50, h=130, front=True, val=[["B", 1], ["B>", 1]]), E("fig", 960, 210, a(1, "Terrible"), "s", text="TERRIBLE", size=190, color="#ff5a4d", mv=hit(a(1, "Terrible"))),
+         E("day", 330, 300, a(1, "2006"), "p", text="2006", sub="FIRST ONES", size=112), *[E("machine", 760 + i * 760, 800, a(1, "ships") + i * .25, "p", w=640, text="ASML") for i in range(2)], *[E("candle", 720 + i * 760, 700, a(1, "light", i * .1), "p", w=34, h=70, front=True, val=[["B", 1], ["B>", 1]]) for i in range(2)], E("fig", 1140, 950, a(1, "weak"), "p", text="very weak light", size=120, color="#ffd23f"),
+         E("machine", 1240, 800, a(2, "weak"), "t", w=620, text="ASML", until=a(2, "Its")), E("fig", 1240, 930, a(2, "slow"), "t", text="slow printing", size=110, until=a(2, "Its")), E("candle", 1240, 940, a(2, "candle", -.15), "t", w=110, h=280, val=[["B", 1], ["B>", 1]]), E("toast", 1240, 430, a(2, "toasting"), "t", val=[[a(2, "candle"), 0], [a(2, "works"), .35], [a(2, "breakfast"), .5]]),
+         E("tick", 1520, 420, a(2, "works"), "t", size=130), E("day", 1640, 720, a(2, "miss"), "t", text="19:00", sub="BREAKFAST", size=96),
+         *[N("scroll", x, 740, "c", w=230, at=round(a(3, "read") + i * .15, 3), front=True, val=[[round(a(3, "read") + i * .15, 3), 20], [a(3, "promised"), 250]]) for i, x in enumerate((250, 620, 990))], E("cal7", 1560, 260, a(3, "drags"), "c", size=.75, text="years", n=2006, val=[[a(3, "Years"), 0], [a(3, "customers"), 5]]),
+         N("tomato", 1500, 760, "c", at=a(3, "not"), front=True, mv=[[a(3, "not"), -900, -240], [a(3, "nice"), 0, 0]], until=a(3, "nice")), E("splatr", 1540, 720, a(3, "nice"), "c", front=True)],
+  "ov": [L("source: ASML", a(1, "ASML"), a(1, "weak"))], "sx": [[a(1, "Terrible"), "BOOM", .4], [a(3, "nice"), "SLAM", .3], [a(3, "nice", .1), "GASP", .4]],
+  "shots": [S(a.s - .2, "s", [960, 560], "a candle where the light should be", 1.05, tempo="fast"), S(a(1, "In", -.12), "p", [960, 580], "2006: first prototypes", 1.0), S(a(2, "And", -.12), "t", [960, 600], "toast on a candle", 1.0, push=.06), S(a(3, "And", -.12), "c", [960, 580], "customers read the promises", 1.0), S(a(3, "Its", -.15), "c", [1400, 620], "tomato", 1.35, tempo="fast", shake=a(3, "nice"))]}
+
+b = B("B05.02")
+B0502 = {"block": "B05.02", "tempo": "normal",
+  "st": [st("c", "carpark", ), st("q", "stage"), st("t", "chamber"), st("s", "chamber"), st("b", "streets")],
+  "cast": [C(AS, 360, 985, 1.0, "a", st="c", turn=.5, look=.7, prop="banknotes", expr=[["B-3", "happy"]], beats=[[b(1, "bet"), "present", 1.0], [b(1, "promising"), "cheer", 1.0]]), P(33, 960, 985, 1.0, "d", st="q", outfit="suit", hair="short", expr=[["B-3", "happy"]], beats=[[b(2, "Maybe"), "explain", 1.6]]),
+           P(33, 460, 985, 1.0, "d2", st="s", outfit="suit", hair="short", turn=.4, expr=[["B-3", "sad"], [b(4, "wrong"), "blase"]], beats=[[b(4, "wrong"), "shrug", 1.2]]), W(AS, 200, 620, b(5, "ends", -.2), st="b", id="ab", rate=2.4, expr=[["B-3", "smug"]])],
+  "el": [N("shop7", 1300, 900, "c", at=b(1, "company", -.1), w=720, text="CYMER", fill="#ffd9a0", color="#4d7fb8"), E("tag", 1180, 330, b(1, "San"), "c", text="San Diego", size=74, front=True), E("lampb", 850, 940, b(1, "lamp", -.05), "c", size=.8, val=[[b(1, "first"), 0], [b(1, "tests"), 1]]), E("candle", 620, 940, b(1, "already"), "c", w=60, h=150, val=[["B", 1], ["B>", 1]]), E("fig", 860, 320, b(1, "promising"), "c", text="promising!", size=120, color="#8fd694"),
+         Q(b(2, "Maybe"), b(3, "And", -.12), 960, 210, "Not as hard\nas we expected.", "q", size=90),
+         N("lampb", 960, 960, "t", size=1.5, val=[["B", 1], [b(3, "how"), 1], [b(3, "how", .1), 0]]), N("exting", 330, 960, "t", at=b(3, "sentence"), val=[["B", 1], ["B>", 1]], mv=[["B", 0, 0, 0, 1.4]]), N("flame", 960, 560, "t", size=1.4, at=b(3, "heres")),
+         N("lampb", 1260, 960, "s", size=1.3, fill="#2b2b2e", val=[["B", 0], ["B>", 0]]), E("path", 1150, 560, b(4, "boy"), "s", d="M0 0 L60 -80 L110 20 L190 -60", size=14, color="#8a95a5", front=True), E("fig", 1240, 260, b(4, "wrong"), "s", text="WRONG", size=220, color="#ff5a4d", mv=hit(b(4, "wrong"))),
+         N("shop7", 1200, 900, "b", w=760, text="CYMER", fill="#ffd9a0", color="#4d7fb8", mv=[[b(5, "buying"), 0, 0, 0], [b(5, "buying") + .3, 0, -110, 4], [b(5, "shop"), 0, -80, -3], [b.e + 1, 20, -100, 2]]), E("day", 300, 300, b(5, "2013"), "b", text="2013", sub="ASML BUYS", size=120), E("tag", 1420, 560, b(5, "whole"), "b", text="SOLD", size=120, front=True)],
+  "ov": [L("quote: Danny Brown, ASML", b(2, "this"), b(4, "wrong", .9)), L("source: ASML", b(5, "2013"), b.e)],
+  "sx": [[b(3, "heres"), "FIREW", .5, 1.0], [b(3, "sentence"), "FIRE", .3, 1.4], [b(4, "wrong"), "BOOM", .4], [b(5, "buying"), "CHACHING", .4, 1.0]],
+  "shots": [S(b.s - .15, "c", [960, 580], "a lamp shop in San Diego", 1.02), S(b(1, "The", -.12), "c", [980, 620], "first test: a nice glow", 1.25), S(b(2, "Maybe", -.12), "q", [960, 520], "famous last words", 1.1), S(b(3, "And", -.12), "t", [960, 560], "fire", 1.0, tempo="fast", shake=b(3, "heres")), S(b(4, "And", -.15), "s", [960, 560], "soot: we were wrong", 1.05), S(b(5, "In", -.12), "b", [960, 560], "ASML buys the whole shop", 1.02)]}
+
+c = B("B05.03")
+rx = c(3, "So", -.1)
+B0503 = {"block": "B05.03", "tempo": "normal",
+  "st": [st("w", "burst", TEAL), st("h", "dark"), st("l", "lab"), st("q", "bobshop"), st("t", "track"), st("t2", "track"), st("m", "bobshop"), st("r", "burst", NAVY)],
+  "cast": [C(BOB, 460, 985, 1.0, "bq", st="q", turn=.5, look=.6, expr=[["B-3", "suspicious"]], beats=[[c(2, "dont"), "shrug", 1.2]]), W(BOB, -200, 860, rx, st="t", id="run", rate=3.4, y=1010, expr=[["B-3", "happy"], [c(3, "Which"), "surprised"], [c(3, "ASMLs"), "worried"]]),
+           C(AS, 1500, 1010, 1.0, "ar", st="t2", turn=-.3, expr=[["B-3", "smug"]], beats=[[c(3, "about"), "wave", 1.0]]),
+           C(BOB, 430, 985, 1.0, "bm", st="m", turn=.6, look=.8, expr=[["B-3", "blase"], [c(4, "gets"), "happy"]], beats=[[c(4, "gets"), "cheer", .8]]), C(BOB, 330, 985, .9, "br", st="r", turn=.7, look=.9, expr=[["B-3", "happy"], [c(4, "hates"), "worried"]], reach=[[c(4, "Now"), c.e + .4, 480, 640, {"side": "R"}]])],
+  "el": [N("wdial", 960, 780, "w", size=1.5, val=[["B", 0], [c(1, "number"), 8], [c(1, "two"), 60], [c(1, "watts", -.1), 250]]), E("fig", 960, 960, c(1, "watts"), "w", text="250 watts = the wall", size=110, color="#ffd23f"),
+         N("hallrows", 960, 0, "h", val=[[c(1, "enough"), 0], [c(1, "factory"), 5]]), E("fig", 720, 180, c(1, "speed", -.1), "h", text="decent speed", size=130), E("day", 1500, 260, c(1, "2017"), "h", text="2017", sub="REACHED", size=120), 
+         N("wdial", 960, 760, "l", size=1.4, val=[[c(2, "best"), 0], [c(2, "reach"), 60], [c(2, "hundred"), 100], [c(2, "fifty"), 150]]), E("flag7", 330, 330, c(2, "China", -.05), "l", text="cn", size=2.2), E("fig", 960, 940, c(2, "hundred"), "l", text="100–150 W", size=150, color="#ffd23f"),
+         N("brickm", 1240, 940, "q", size=.95, sub="bob", val=[["B", 1], ["B>", 1]], val2=[["B", 1], ["B>", 1]]), E("fig", 1240, 300, c(2, "know"), "q", text="? W", size=230, color="#ffd23f"),
+         N("finish", 1360, 1000, "t", text="250 W", mv=[[c(3, "keeps"), 0, 0], [c(3, "moving", .2), 1020, 0]]), N("finish", 1000, 1000, "t2", text="FINISH", mv=[["B", 0, 0]]), E("arrow", 260, 760, c(3, "about"), "t2", to=[420, 0], color="#fff8e6", dur=.4), E("fig", 960, 170, c(3, "six"), "t2", text="600 W", size=170, color="#ffd23f"), E("fig", 1420, 390, c(3, "thousand"), "t2", text="1,000 W in tests", size=90),
+         N("brickm", 1240, 940, "m", size=1.05, sub="bob", val=[["B", 1], ["B>", 1]], val2=[[c(4, "light"), 0], [c(4, "light", .1), 1]], n=1), E("fig", 1240, 250, c(4, "Fine"), "m", text="Fine.", size=150),
+         N("ray", 500, 640, "r", at=c(4, "Now"), to=[1250, -120], w=90, val=[[c(4, "Now"), 0], [c(4, "carry"), 1]], val2=[[c(4, "hates"), 0], [c(4, "everything", .2), .85]]), E("fig", 1240, 860, c(4, "hates"), "r", text="hates everything", size=130, color="#ff8a95")],
+  "ov": [L("source: ASML", c(1, "fifty"), c(1, "Thats", -.1), y=50), L("published lab results; Bob's own number: unknown", c(2, "reported"), c(2, "We", 1.4), y=50), L("sources: The Diplomat, July 2026; ASML", c(3, "six"), c.lines[3]["end"] + .3)],
+  "sx": [[c(1, "two"), "STRETCHS", .4, 1.0], [c(1, "enough"), "SWITCH", .5], [c(3, "So"), "STEPS", .4, 2.0], [c(3, "keeps"), "WHOOSH", .5], [c(4, "light"), "SWITCH", .6]],
+  "shots": [S(c.s - .15, "w", [960, 560], "the needle climbs to 250", 1.0), S(c(1, "Thats", -.12), "h", [960, 560], "the factory lights up", 1.0), S(c(2, "And", -.12), "l", [960, 560], "China's best lab", 1.0), S(c(2, "We", -.12), "q", [960, 580], "Bob's number: unknown", 1.05, tempo="fast"),
+            S(rx, "t", [960, 600], "he runs; the line leaves", 1.0), S(c(3, "ASMLs", -.12), "t2", [960, 560], "ASML is far ahead", 1.05), S(c(4, "Fine", -.12), "m", [960, 580], "one hole lit", 1.05), S(c(4, "Now", -.12), "r", [960, 560], "carry the light", 1.02)]}
+BLOCKS = [B0501, B0502, B0503]

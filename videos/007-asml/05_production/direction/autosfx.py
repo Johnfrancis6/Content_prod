@@ -15,6 +15,10 @@ def add(b):
 
     ids = {c.get("id", c["char"]): c for c in b.get("cast", [])}
     for e in b.get("el", []):
+        if e["t"] in ("splashx", "sneeze") and e["val"][0][1] > 0:  # a burst does not exist before its first instant
+            e["val"] = [[round(e["val"][0][0] - .02, 3), 0], *e["val"]]
+        if e["t"] == "sign":  # the board is never narrower than its text
+            e["w"] = max(e.get("w", 420), round(max(len(q) for q in e["text"].split("\n")) * e.get("size", 48) * .6 + 70))
         a = ids.get(e.get("on"))
         s, x, y = (a.get("st", st0), a["x"] + e["x"], a["y"] + e["y"]) if a else (e.get("st", st0), e["x"], e["y"])
         if s == "card":
