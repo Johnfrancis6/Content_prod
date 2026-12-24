@@ -33,6 +33,14 @@
        ]
       }
      },
+     "sfx": {
+      "type": "array",
+      "description": "temporary effects of the animatic: [time, NAME, volume, seconds?]",
+      "items": {
+       "type": "array",
+       "minItems": 3
+      }
+     },
      "cast": {
       "type": "array",
       "items": {

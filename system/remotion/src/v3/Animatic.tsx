@@ -31,7 +31,7 @@ export type Actor = {
 export type Reach = {a: number; b: number; x: number; y: number; to?: [number, number]; hand?: HandKind; side?: 'L' | 'R'};
 export type BlockData = {id: string; from: number; to: number; stations: Station[]; cast: Actor[]; els: El[]};
 export type ShotData = {id: string; block: string; from: number; to: number; cam: Cam; pan?: Cam | null; pan_t?: [number, number]; push?: number; shake?: number | null; trans?: 'cut' | 'whip'; size?: string; note?: string};
-export type AnimaticData = {video: string; fps: number; duration: number; audio: string; audio_offset?: number; look?: Look; clips?: {file: string; at: number}[]; blocks: BlockData[]; shots: ShotData[]; overlays?: El[]};
+export type AnimaticData = {video: string; fps: number; duration: number; audio: string; audio_offset?: number; look?: Look; clips?: {file: string; at: number}[]; sfx?: {file: string; at: number; vol: number; len?: number}[]; blocks: BlockData[]; shots: ShotData[]; overlays?: El[]};
 
 const stepAt = <T,>(t: number, k: [number, T][] | undefined, d: T): T => { let v = d; for (const [a, x] of k ?? []) if (t >= a) v = x; return v; };
 
@@ -159,6 +159,7 @@ export const Animatic: React.FC<{data: AnimaticData; label?: boolean}> = ({data,
     <AbsoluteFill style={{background: '#111'}}>
       <Sequence from={Math.round((data.audio_offset ?? 0) * data.fps)}><Audio src={staticFile(data.audio)} /></Sequence>
       {(data.clips ?? []).map((c, i) => <Sequence key={i} from={Math.round(c.at * data.fps)}><Audio src={staticFile(c.file)} /></Sequence>)}
+      {(data.sfx ?? []).map((c, i) => <Sequence key={`s${i}`} from={Math.round(c.at * data.fps)} durationInFrames={Math.round((c.len ?? 3) * data.fps)}><Audio src={staticFile(c.file)} volume={(q) => c.vol * Math.min(1, ((c.len ?? 3) * data.fps - q) / 5)} /></Sequence>)}
       <Camera cam={cam} offset={offset} blur={blur}>
         <CharacterLook.Provider value={data.look ?? 'sticker'}>{b && <BlockWorld b={b} t={t} cam={cam} />}</CharacterLook.Provider>
       </Camera>

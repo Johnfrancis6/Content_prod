@@ -66,11 +66,13 @@ def main():
             v = lines[lid]["end"] if end else lines[lid]["start"]
         return round(v + (float(off) if off else 0.0), 3)
 
-    out_blocks, shots, problems, overlays = [], [], [], []
+    out_blocks, shots, problems, overlays, sfx = [], [], [], [], []
     for d in direction["blocks"]:
         bid = d["block"]
         if only and bid not in only:
             continue
+        for q in d.get("sfx", []):  # [time, NAME, volume, seconds?]: temporary recorded effects heard in the animatic (public/v3/<video>/sfx/NAME.wav)
+            sfx.append({"file": f"v3/{vdir.name}/sfx/{q[1]}.wav", "at": max(0.0, tm(q[0], bid)), "vol": q[2], **({"len": q[3]} if len(q) > 3 else {})})
         sts = []
         for i, s in enumerate(d.get("st", [])):
             s = dict(s)
@@ -219,6 +221,8 @@ def main():
     data = {"video": vdir.name, "fps": 30, "duration": duration,
             "audio": f"v3/{vdir.name}/voice.mp3", "audio_offset": PRE,
             "clips": [{"file": f"v3/{vdir.name}/{c['file']}", "at": float(c["at"])} for c in direction_meta.get("clips", [])], "blocks": out_blocks, "shots": shots, "overlays": overlays}
+    if sfx:
+        data["sfx"] = sfx
     if "look" in direction_meta:  # character look from 006 (sticker3, D-116)
         data["look"] = direction_meta["look"]
     (vdir / "05_production/animatic.json").write_text(json.dumps(data, indent=1) + "\n")

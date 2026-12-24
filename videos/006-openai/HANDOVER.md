@@ -3,7 +3,8 @@
 ## Franco's decisions
 - Long video first; thumbnail **F** (gum bubble + needle), title "Sam Altman's $45 Billion Problem"; D and E kept for a thumbnail test.
 - V1, V2, script (`script.json` v7) and English voice approved and locked. "For a company that loses money on lunch" is kept.
-- **Not yet given**: V3 (animatic); his OK on the French spoken text. No French voice before it.
+- V3, first answer (N0057): the hook is not captivating; take inspiration from Crayon Capital's rhythm, animation and design (asked Gemini). **Hook v2** shown: https://drive.google.com/file/d/1Krl1jNowOGcw5rHRj_EGR1vJ5cl3c9Su/view (`s01.py`; effects: `prep_sfx.py`, Drive `05_production/animatic/sfx/`).
+- **Not yet given**: his answer on hook v2 and on the rest of the animatic; his OK on the French spoken text. No French voice before it.
 
 ## Done (session 3)
 - Full animatic on the real voice, 260 shots, 41 blocks, 13 min 17 s, 540p: https://drive.google.com/file/d/1Anf8_AlYlZ3C6dnXKFNlMIPGyBmEsaHT/view (`05_production/animatic/006_animatic_v1_540p.mp4`, in `media.json`). Session C 4 is not needed.
@@ -12,7 +13,8 @@
 - New option `tail_s` in `meta.json` (seconds after the last voice block).
 
 ## Next step
-1. Franco's V3 answer (`views/V3_review_fr.md`): verdict, score 1–5, one sentence, minutes, E5. Record it in `validations.json` and `notes.json`. Rejected: one note per point, change only what he named, rebuild (`build.py`), render only the touched range (`render_animatic.mjs … from to`) to check, then the full file (≈ 8 min), show again.
+1. His OK on hook v2 → render the full animatic again (the file above still has hook v1; shot numbers after the hook move by +10).
+   Then Franco's V3 answer (`views/V3_review_fr.md`): verdict, score 1–5, one sentence, minutes, E5. Record it in `validations.json` and `notes.json`. Rejected: one note per point, change only what he named, rebuild (`build.py`), render only the touched range (`render_animatic.mjs … from to`) to check, then the full file (≈ 8 min), show again.
 2. Approved: lock the picture plan and open block D, session 1 (`docs/v3/blocks/D.md`).
 3. When he gives his OK on the French text (https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit): integrate his edits into `script_fr_voice.md`, then the French voice (`channel/narrator_fr/`, male lines `NARRATOR_FR_male_line`, Friar `channel/female_fr/`, calm female lines `FEMALE_FR_sample`, D-115). `qwen_takes.py`, `spoken.py` and Whisper `small.en` are English only: add French first.
 4. A line to remake: takes on Drive `04_audio/takes/`; `qwen_takes.py` with another `--seed`, then `final_voice.py check` and `assemble`.

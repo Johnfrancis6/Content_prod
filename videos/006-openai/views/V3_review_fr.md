@@ -1,5 +1,10 @@
 # 006-openai · V3 : script + animatic (à valider par Franco)
 
+## Accroche v2 (24/12), refaite après ta note « pas captivante »
+- **https://drive.google.com/file/d/1Krl1jNowOGcw5rHRj_EGR1vJ5cl3c9Su/view** (0:00–0:39, avec bruitages).
+- Même texte, même voix ; toute l'image est refaite. Analyse : `research_notes/concurrence/crayon_hooks_gemini_2026-12-24_fr.md`.
+- Le film complet ci-dessous montre encore l'ancienne accroche. Dans la prochaine version, tous les numéros de plan après l'accroche augmentent de 10.
+
 ## À regarder
 - **Animatic complet, avec la voix** (13 min 17 s, 540p) : https://drive.google.com/file/d/1Anf8_AlYlZ3C6dnXKFNlMIPGyBmEsaHT/view
 - En bas à gauche : n° du plan · bloc · minutage. Pour une remarque, cite le n° du plan (ex. « plan 042 : trop long »).

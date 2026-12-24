@@ -782,5 +782,19 @@
   "evidence": "chat, 2026-12-24",
   "reason": null,
   "closed_by": "A4"
+ },
+ {
+  "id": "N0057",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "05_production/direction/S01.json",
+  "severity": "major",
+  "problem": "V3: « le hook n'est pas captivant. Questionne gemini sur le hook de crayon capital pour t'inspirer de leur rythme, mecanisme d'animation, design ».",
+  "status": "open",
+  "resolution": "Hook v2: picture rebuilt on the same words and voice (25 shots, about 10 places, an event about every second, recorded effects). Waiting for Franco's answer.",
+  "evidence": "chat, 2026-12-24; research_notes/concurrence/crayon_hooks_gemini_2026-12-24_fr.md",
+  "reason": null,
+  "closed_by": null
  }
 ]
