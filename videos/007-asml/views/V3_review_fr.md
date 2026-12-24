@@ -1,7 +1,7 @@
 # 007-asml · V3 : animatic v1 (à valider par Franco)
 
 ## À regarder
-- **Animatic complet, avec la voix anglaise et des bruitages provisoires** (17 min 49 s, 540p) : LIEN
+- **Animatic complet, avec la voix anglaise et des bruitages provisoires** (17 min 49 s, 540p) : https://drive.google.com/file/d/1ST0-jmSQ9v_SUTmJTIIazbEA4PEDgGov/view
 - En bas à gauche : n° du plan · bloc · minutage. Pour une remarque, cite le n° du plan (ex. « plan 042 : trop long »).
 - Le script (v6) n'a pas changé depuis ta validation. La voix garde tes prises validées ; les pauses ont été retravaillées (v2).
 

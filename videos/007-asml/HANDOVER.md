@@ -1,4 +1,4 @@
-# 007-asml — handover (block C, session 3: animatic v1 rendering, then V3, 2026-12-24)
+# 007-asml — handover (block C, session 3: animatic v1 done, waiting for V3, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
