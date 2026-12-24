@@ -218,6 +218,15 @@ def main():
         if b["id"] not in covered:
             problems.append(f"{b['id']}: no shot")
 
+    # a text never trails over the next shot: its 0.25 s fade ends on the cut
+    cuts = [q["from"] for q in shots]
+    for els in [overlays, *(b["els"] for b in out_blocks)]:
+        for e in els:
+            if "until" in e and e["t"] in ("qb", "sign", "fig", "text", "tag", "thumb", "clap", "label"):
+                c = next((c for c in cuts if e["until"] - .02 < c < e["until"] + .25), None)
+                if c is not None and c - .25 > e.get("at", 0) + .4:
+                    e["until"] = round(c - .25, 3)
+
     # automatic effects (5th item {st, x, y}: they follow an element): heard only when the element is on screen, never two within 0.25 s
     sfx.sort(key=lambda q: (q["at"], "_v" in q))
     stx = {(b["id"], q["id"]): q for b in out_blocks for q in b["stations"]}

@@ -28,7 +28,7 @@ BLOCKS = [
 
  {"block": "B04.03", "tempo": "normal", "st": [{"id": "o", "kind": "office", "dark": True}, {"id": "sp", "kind": "split"}, {"id": "s", "kind": "office", "dark": True}],
   "cast": [C(A, 960, 985, 1.05, "a", turn=.5, look=.4, expr=[["B", "happy"], ["@1+1.6", "smug"]], reach=[["B+0.6", "B+1.2", 990, 640, {"side": "R", "hand": "fist"}]]),
-           C(A, 1190, 1000, 1.1, "v", st="sp", at="@2+1.6", turn=.6, look=.5, expr=[["B", "neutral"], ["@2+2.2", "smug"]]),
+           C(A, 1190, 1000, 1.1, "v", st="sp", at="@1+3.3", turn=.6, look=.5, expr=[["B", "neutral"], ["@2+0.2", "happy"], ["@2+2.2", "smug"]]),
            C(A, 960, 985, 1.15, "b", st="s", turn=.6, look=.5, expr=[["B", "happy"], ["@4+0.1", "surprised"], ["@4+1.5", "skeptic"], ["@4+4", "smug"]], fx=[["@4+0.1", "exclaim", .8]])],
   "el": [N("gum", 30, -370, "B+1.6", on="a", front=True, val=[["B+1.6", 0], ["@1+3", 70], ["@1+3.4", 60]], w=60),
          # the two images of the film, side by side: the box (cash you have) and the bubble (what they think you'll be worth)

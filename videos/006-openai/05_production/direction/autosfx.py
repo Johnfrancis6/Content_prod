@@ -4,7 +4,7 @@ BY = {"day": ("PAGE", .4), "fig": ("STAMP", .3), "sign": ("POP", .3), "text": ("
       "phone2": ("PING", .35), "keys": ("KEYS", .35), "pop": ("CORK", .5), "arrow": ("WHOOSH", .15), "qb": ("POP", .35), "xmark": ("STAMP", .55), "tick": ("PING", .3), "icon": ("POP", .3), "receipt": ("KETTLE", .3, 1.6),
       "chip": ("POP", .25), "thumb": ("WHOOSH", .3), "poster": ("PAGE", .3), "counter": ("STAMP", .4), "bulb": ("SWITCH", .6), "globe": ("POP", .4), "card": ("POP", .3), "people": ("POP", .3), "notes": ("BILLS", .22, 1.2), "photo": ("PAGE", .4),
       "path": None, "smoke": ("FIREW", .15, .8), "stack": ("BILLS", .3, .8), "cap": ("POP", .3), "suitcase": ("SUITCASE", .5), "file": ("SUITCASE", .4), "pie": ("WHOOSH", .2), "key6": ("KEYS", .4), "jar": ("POP", .3), "clicks": ("CLICK", .4, .3), "arm": ("WHOOSH", .15), "shirtb": ("POP", .3)}
-MOVE = {"door": ("DOOR", .3), "shutter": ("ZIP", .5, 1.2), "oven": ("FIREW", .22, .7), "gum": ("STRETCHS", .4), "socket": ("SWITCH", .6), "wall": ("HAMMER", .6), "newkit": ("WHOOSH", .3), "building": ("SHOVEL", .35), "till": ("TILL", .45, 1.2), "button": ("CLICK", .5, .3), "rail": ("CLICK", .8, .5), "stack": ("BILLS", .3, .8), "receipt": ("KETTLE", .3, 1.6), "card": ("LID", .5), "jar": ("COIN", .35), "booth": ("SWITCH", .5), "mug": ("CLICK", .2)}
+MOVE = {"door": ("DOOR", .3), "shutter": ("ZIP", .5, 1.2), "oven": ("FIREW", .22, .7), "gum": ("STRETCHS", .26), "socket": ("SWITCH", .6), "wall": ("HAMMER", .6), "newkit": ("WHOOSH", .3), "building": ("SHOVEL", .35), "till": ("TILL", .45, 1.2), "button": ("CLICK", .5, .3), "rail": ("CLICK", .8, .5), "stack": ("BILLS", .3, .8), "receipt": ("KETTLE", .3, 1.6), "card": ("LID", .5), "jar": ("COIN", .35), "booth": ("SWITCH", .5), "mug": ("CLICK", .2)}
 FXS = {"exclaim": ("PING", .2), "question": ("POP", .25), "sweat": ("DRIP", .18)}
 
 EXTRA = {
@@ -28,7 +28,7 @@ EXTRA = {
  "B08.02": [*[[f"@2+{2.4 + i * .9:.1f}", "BELL", .25, .6] for i in range(4)], ["@3-0.3", "FIREW", .35, 2.4], ["@3+2.65", "FIREW", .4, 1.0]],
  "B08.03": [["@1+3.6", "CHEW", .3, 2.4], ["@2-0.1", "TYPE", .45, 3.6], ["@3+0.2", "PLATES", .35], ["@3+1.6", "PLATES", .35], ["@3+3.0", "SUITCASE", .4]],
  "B09.02": [["@1+1.95", "HAMMER", .9], ["@1+2.4", "HAMMER", .3], ["@3+1.0", "GASP", .2, 1.0], ["@4+0.5", "STEPS", .3, 1.8]],
- "B09.03": [["B-0.3", "KETTLE", .4, 3.6], ["@1+2.6", "BOOM", .35], ["@3", "KETTLE", .35, 4.4]],
+ "B09.03": [["B-0.3", "KETTLE", .4, 3.6], ["@1+2.6", "BOOM", .22], ["@3", "KETTLE", .35, 4.4]],
  "B09.04": [["@1+2.35", "SLAM", .6, .5], ["@2+0.05", "CHEER", .25, .9], ["@6+0.9", "GASP", .2, 1.0], *[[f"@7+{.7 + i * .55:.2f}", "SWITCH", .7] for i in range(4)]],
  "B10.01": [["B-0.6", "CAROUSEL", .4, 10.4], ["@1+6.6", "KEYS", .35]],
  "B10.02": [["B-0.8", "CAROUSEL", .22, 18.4], ["@1+5.5", "SUITCASE", .4], ["@2+3.5", "WHOOSH", .3], ["@2+4.4", "WHOOSH", .3], ["@2+5.2", "WHOOSH", .3], ["@6-0.4", "SCRATCH", .5]],
@@ -38,10 +38,10 @@ EXTRA = {
  "B12.01": [["B-0.8", "WIND", .25, 4.6], *[[f"@2+{q * .5:.1f}", "BILLS", .3, .5] for q in range(14)]],
  "B12.02": [["@1+0.3", "STRETCHS", .3], ["@2+1.2", "SUITCASE", .4], ["@2+1.55", "SUITCASE", .4]],
  "B12.03": [["@1+3.5", "SLIDE", .4, 1.9], ["@1+5.9", "SUITCASE", .5], ["@3+0.0", "HEART", .6], ["@3+0.9", "HEART", .6], ["@3+1.8", "HEART", .7], ["@3+2.6", "HEART", .7]],
- "B13.01": [["@1+3.8", "STRETCHS", .3], ["@2-0.1", "STAMPEDE", .35, 3.8], ["@4", "BOOM", .4]],
+ "B13.01": [["@1+3.8", "STRETCHS", .3], ["@2-0.1", "STAMPEDE", .35, 3.8], ["@4", "BOOM", .18]],
  "B13.02": [["@1+2.7", "TYPE", .4, 1.6], ["@1+4.4", "PING", .4]],
  "B14.01": [["@1+4.6", "GASP", .3, 1.2], ["@2+0.7", "BILLS", .4, .8], ["@3+2.5", "CORK", .8]],
- "B14.02": [["@2-0.1", "STRETCH", .35, 1.6], ["@2+1.2", "HEART", .6], ["@2+2.0", "HEART", .6], ["@3-0.1", "WHOOSH", .5]],
+ "B14.02": [["@2-0.1", "STRETCH", .28, 1.6], ["@2+1.2", "HEART", .6], ["@2+2.0", "HEART", .6], ["@3-0.1", "WHOOSH", .5]],
  "B14.03": [["B>+2.2", "COIN", .8]],
 }
 
