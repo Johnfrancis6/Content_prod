@@ -642,5 +642,19 @@
   "evidence": "typed by Franco in the coordination session, 2026-12-24 10:29 UTC (checked in its transcript); the 20 lines approved: « je valide » (coordination session, 11:34 UTC), then « Valider les 20 phrases » in this session, 2026-12-24",
   "reason": null,
   "closed_by": "franco"
+ },
+ {
+  "id": "N0047",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A4",
+  "target": "06_sound, 05_production/direction/fine.txt",
+  "severity": "major",
+  "problem": "« Voix seule », then « non les bruitages sont  authoriser.  il doivent etre fin et bien  integrer » (to: voice alone, or voice with soft music?)",
+  "status": "closed",
+  "resolution": "No music. Effects 359 -> 82 (4.5 per minute), one per action seen on screen, about 17 dB under the voice (fine.txt, checks/effects.tsv).",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 11:36 and 11:37 UTC (checked in its transcript)",
+  "reason": null,
+  "closed_by": "franco"
  }
 ]

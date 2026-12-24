@@ -21,3 +21,5 @@ c = HERE.parent / "checks"
 c.mkdir(exist_ok=True)
 (c / "keywords.tsv").write_text("block\tline\tword\tword_s\tevent_s\n" + "".join("\t".join(map(str, k)) + "\n" for k in sorted(set(KEYS), key=lambda k: (k[3], k[4]))))
 subprocess.run([sys.executable, str(HERE.parents[3] / "system/v3/make_shots.py"), str(HERE.parents[1]), *sys.argv[1:]], check=True)
+from fine import fine  # noqa: E402
+fine(HERE.parent / "animatic.json")

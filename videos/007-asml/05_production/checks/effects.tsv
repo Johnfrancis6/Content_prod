@@ -1,0 +1,83 @@
+at_s	block	effect	volume	len_s	where	action
+2.13	B01.01	SHOVEL	0.321	1.0	under the voice	bricks pour
+7.62	B01.01	ROLL	0.332	1.4	under the voice	wheelbarrow
+11.96	B01.01	CLICK	0.853	0.3	under the voice	the button
+12.95	B01.02	BREAKER	0.372	1.0	under the voice	the machine lights up
+31.70	B01.03	BILLS	0.366	0.7	under the voice	money falls
+38.36	B01.03	SHOVEL	0.321	1.0	under the voice	he shakes the box
+56.67	B02.01	BELL	0.36	0.8	under the voice	doorbell
+60.86	B02.02	SLIDE	0.295	0.6	under the voice	the wafer slides out
+72.44	B02.02	SCRATCH	0.323	1.2	under the voice	marker
+76.80	B02.02	SCRIBBLE	0.444	1.2	under the voice	fine pen
+111.83	B02.04	SLAM	0.501	1.0	under the voice	shutter
+132.75	B03.01	BILLS	0.375	0.6	under the voice	envelope
+167.91	B03.03	CLICK	0.853	0.3	under the voice	parts back together
+180.54	B03.03	COIN	0.363	1.0	under the voice	the screw left
+197.84	B03.04	BREAKER	0.372	0.8	under the voice	the prototype lights up
+218.68	B03.04	DRIP	0.478	1.0	under the voice	drop of metal
+225.15	B04.01	DRIP	0.478	1.0	under the voice	the drop falls
+228.87	B04.01	SWITCH	0.878	0.4	under the voice	laser, hit 1
+234.75	B04.01	FIREW	0.256	1.0	under the voice	the drop explodes
+250.30	B04.02	DRIP	0.478	1.0	under the voice	one
+251.01	B04.02	DRIP	0.478	1.0	under the voice	two
+263.04	B04.02	SWITCH	0.878	1.0	under the voice	dark
+267.71	B04.03	FIREW	0.256	0.8	under the voice	the metal splashes
+273.84	B04.03	FIRE	0.33	1.6	under the voice	eggs fry
+299.47	B04.04	BREAKER	0.372	1.0	under the voice	it lights up
+324.74	B05.01	PAGE	1.0	0.35	under the voice	the promises
+345.71	B05.02	FIRE	0.334	1.4	under the voice	the lamp burns
+358.98	B05.03	SWITCH	0.878	1.0	under the voice	the factory lights up
+372.34	B05.03	STEPS	0.485	1.4	under the voice	Bob runs
+381.63	B05.03	SWITCH	0.878	1.0	under the voice	one hole lit
+395.77	B06.01	WIND	0.617	1.2	under the voice	the air is pumped out
+430.71	B06.02	PING	0.321	0.6	under the voice	first mirror
+456.08	B07.01	SCRATCH	0.323	1.2	under the voice	polishing
+483.49	B07.02	SLIDE	0.275	0.8	under the voice	the ant skis
+492.72	B07.02	SLIDE	0.275	0.8	under the voice	the measuring machine rolls in
+507.23	B07.03	SUITCASE	0.448	1.0	under the voice	the suitcase
+519.16	B07.03	SWITCH	0.878	1.0	under the voice	lamps go out
+521.40	B07.03	SWITCH	0.878	1.0	under the voice	the last lamp
+535.19	B07.04	ROLL	0.332	1.4	under the voice	the truck
+596.07	B08.02	BELL	0.36	0.9	under the voice	the phone
+600.51	B08.02	BILLS	0.375	0.6	under the voice	the government pays
+616.31	B09.01	DRIP	0.478	1.0	under the voice	the roof leaks
+623.48	B09.01	DRIP	0.478	1.0	under the voice	the bucket
+628.64	B09.02	STEPS	0.485	1.4	under the voice	an owner walks out
+639.58	B09.02	COIN	0.363	1.0	under the voice	the bucket fills
+657.22	B09.03	SWITCH	0.878	1.0	under the voice	plug pulled
+662.12	B09.03	BREAKER	0.372	0.9	under the voice	plugged back in
+664.46	B09.03	DOOR	0.219	1.0	under the voice	the club opens
+666.57	B09.03	ROLL	0.381	1.0	under the voice	the limousine
+690.69	B09.04	DOOR	0.219	1.0	under the voice	the door opens
+700.66	B10.01	COIN	0.363	1.0	under the voice	the piggy bank
+725.91	B10.02	CORK	0.255	1.0	under the voice	they've done it
+735.94	B10.03	STEPS	0.485	0.5	under the voice	into the boat
+796.26	B11.01	DOOR	0.219	1.0	under the voice	the door left open
+799.90	B11.01	DOOR	0.219	1.0	under the voice	the safe
+804.04	B11.01	PLATES	0.57	1.2	under the voice	the dinner
+816.41	B11.01	PING	0.321	1.0	under the voice	the screw
+822.12	B11.02	CLICK	0.853	0.3	under the voice	one part changed
+823.72	B11.02	CLICK	0.853	0.3	under the voice	the neighbour changed
+857.80	B11.03	FIRE	0.33	1.6	under the voice	burnt cakes
+877.28	B12.01	WHOOSH	0.378	1.0	under the voice	the sheet comes off
+902.15	B12.02	SCRATCH	0.323	1.2	under the voice	first pass
+904.59	B12.02	SLIDE	0.295	0.5	under the voice	the paper shifts
+906.29	B12.02	SCRATCH	0.323	1.2	under the voice	second pass
+937.49	B12.03	CHAIR	0.319	1.0	under the voice	the chair falls
+941.74	B12.03	ZIP	0.865	1.0	under the voice	the garage opens
+967.53	B13.01	TYPE	0.321	1.0	under the voice	the form
+980.42	B13.02	CHEW	0.385	1.0	under the voice	popcorn
+1000.41	B13.03	HAMMER	0.334	1.0	under the voice	the sign
+1009.03	B13.03	HAMMER	0.334	1.0	under the voice	the sign, again
+1026.99	B14.01	KEYS	0.556	1.0	under the voice	the padlock
+1041.30	B14.01	SHOVEL	0.321	1.0	under the voice	second-hand bricks
+1046.02	B14.01	HAMMER	0.334	1.0	under the voice	they build a floor
+1051.93	B14.01	KEYS	0.556	1.0	under the voice	the shop locked
+1053.49	B14.01	HAMMER	0.334	1.0	under the voice	the last floor
+1061.83	B15.01	CLICK	0.853	1.0	under the voice	the light in place
+1064.05	B15.01	CLICK	0.853	1.0	under the voice	the mirrors in place
+1066.95	B15.01	CLICK	0.853	1.0	under the voice	the years in place
+1074.55	B15.01	SHOVEL	0.321	1.0	under the voice	it all falls
+1080.04	B15.02	PAGE	1.0	0.4	under the voice	the manual
+1085.07	B15.02	PAGE	1.0	0.6	under the voice	last page
+1087.88	B15.02	SCRIBBLE	0.444	0.6	under the voice	the pencil

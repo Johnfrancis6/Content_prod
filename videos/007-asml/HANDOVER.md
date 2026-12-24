@@ -17,8 +17,8 @@ Limits: French with Franco; files in English; branch `claude/zealous-hopper-deag
 - Direction: `05_production/direction/s01.py` … `s15.py`. Own objects: `system/remotion/src/v3/ext007.tsx`; 006 unchanged.
 
 ## Next step
-1. Animatic v3 (`media.json`): he looks at it (link in `views/V3_review_fr.md`).
-2. No sound work: voice alone, or voice with soft music? Asked in the coordination session, no answer yet. The temporary effects stay in the animatic; place nothing new.
+1. Animatic v3 (`media.json`, link in `views/V3_review_fr.md`): waiting for his look; his remarks go into the final picture.
+2. **Sound (N0047, 2026-12-24)**: « Voix seule », then « non les bruitages sont authoriser. il doivent etre fin et bien integrer » → voice + fine effects, **no music**. 359 → 82 effects, one per action seen, ≈ 17 dB under the voice (`direction/fine.txt`). Final: voice −14 LUFS, ≤ −1 dBTP. The stop at the choice of sounds is settled.
 3. Then "007-asml · D 1" (`docs/v3/blocks/D.md`): final picture 1080p, same shot list, no new pops. He publishes himself; 006 and 007 do not wait for each other.
 4. French voice only after his OK on the French text.
 

@@ -48564,1966 +48564,496 @@
  ],
  "sfx": [
   {
-   "file": "v3/007-asml/sfx/LID.wav",
-   "at": 0.85,
-   "vol": 0.5
-  },
-  {
    "file": "v3/007-asml/sfx/SHOVEL.wav",
    "at": 2.13,
-   "vol": 0.7,
-   "len": 1.4
+   "vol": 0.321,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/ROLL.wav",
    "at": 7.62,
-   "vol": 0.4,
+   "vol": 0.332,
    "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 9.06,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/HAMMER.wav",
-   "at": 10.06,
-   "vol": 0.5
   },
   {
    "file": "v3/007-asml/sfx/CLICK.wav",
    "at": 11.96,
-   "vol": 0.9,
+   "vol": 0.853,
    "len": 0.3
   },
   {
    "file": "v3/007-asml/sfx/BREAKER.wav",
    "at": 12.95,
-   "vol": 0.6,
+   "vol": 0.372,
    "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/CHEER.wav",
-   "at": 13.049999999999999,
-   "vol": 0.6,
-   "len": 1.5
-  },
-  {
-   "file": "v3/007-asml/sfx/WIND.wav",
-   "at": 15.05,
-   "vol": 0.3,
-   "len": 1.6
-  },
-  {
-   "file": "v3/007-asml/sfx/ZIP.wav",
-   "at": 16.002,
-   "vol": 0.08,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 19.83,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 22.21,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/BREAKER.wav",
-   "at": 26.75,
-   "vol": 0.5,
-   "len": 0.9
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 28.49,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 29.11,
-   "vol": 0.28
   },
   {
    "file": "v3/007-asml/sfx/BILLS.wav",
    "at": 31.7,
-   "vol": 0.5,
-   "len": 0.9
-  },
-  {
-   "file": "v3/007-asml/sfx/WALKCROWD.wav",
-   "at": 33.18,
-   "vol": 0.4,
-   "len": 2.2
+   "vol": 0.366,
+   "len": 0.7
   },
   {
    "file": "v3/007-asml/sfx/SHOVEL.wav",
    "at": 38.36,
-   "vol": 0.4,
-   "len": 1.2
-  },
-  {
-   "file": "v3/007-asml/sfx/CLICK.wav",
-   "at": 39.48,
-   "vol": 0.6,
-   "len": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 39.919999999999995,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 43.54,
-   "vol": 0.5,
-   "len": 0.7
-  },
-  {
-   "file": "v3/007-asml/sfx/WHOOSH.wav",
-   "at": 44.17,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 47.5,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 48.28,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCH.wav",
-   "at": 48.28,
-   "vol": 0.4,
-   "len": 1.2
-  },
-  {
-   "file": "v3/007-asml/sfx/KETTLE.wav",
-   "at": 49.29,
-   "vol": 0.3,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 50.5,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/WIND.wav",
-   "at": 53.71,
-   "vol": 0.3,
-   "len": 2.0
+   "vol": 0.321,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/BELL.wav",
    "at": 56.67,
-   "vol": 0.5,
+   "vol": 0.36,
    "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 57.15,
-   "vol": 0.2
   },
   {
    "file": "v3/007-asml/sfx/SLIDE.wav",
    "at": 60.86,
-   "vol": 0.4,
+   "vol": 0.295,
    "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/SWITCH.wav",
-   "at": 61.49,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 64.34,
-   "vol": 0.3,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 68.68,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 70.9,
-   "vol": 0.2,
-   "len": 0.5
   },
   {
    "file": "v3/007-asml/sfx/SCRATCH.wav",
    "at": 72.44,
-   "vol": 0.5,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 74.9,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 75.22,
-   "vol": 0.28
+   "vol": 0.323,
+   "len": 1.2
   },
   {
    "file": "v3/007-asml/sfx/SCRIBBLE.wav",
    "at": 76.8,
-   "vol": 0.3,
-   "len": 1.6
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 82.0,
-   "vol": 0.3,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 87.44,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 87.91,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/GASP.wav",
-   "at": 103.4,
-   "vol": 0.2,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 104.73,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 106.29,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 108.3,
-   "vol": 0.35
+   "vol": 0.444,
+   "len": 1.2
   },
   {
    "file": "v3/007-asml/sfx/SLAM.wav",
    "at": 111.83,
-   "vol": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCH.wav",
-   "at": 113.41,
-   "vol": 0.4,
-   "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCH.wav",
-   "at": 115.37,
-   "vol": 0.4,
-   "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/WHOOSH.wav",
-   "at": 118.28,
-   "vol": 0.15
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 118.78,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 124.02,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/BILLS.wav",
-   "at": 125.9,
-   "vol": 0.3,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 132.43,
-   "vol": 0.2,
-   "len": 0.5
+   "vol": 0.501,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/BILLS.wav",
    "at": 132.75,
-   "vol": 0.3,
+   "vol": 0.375,
    "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/BILLS.wav",
-   "at": 133.05,
-   "vol": 0.5,
-   "len": 0.7
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 135.07,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 147.91,
-   "vol": 0.2
-  },
-  {
-   "file": "v3/007-asml/sfx/SLURP.wav",
-   "at": 152.47,
-   "vol": 0.3,
-   "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 158.04,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/007-asml/sfx/SLURP.wav",
-   "at": 160.70999999999998,
-   "vol": 0.35,
-   "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 164.03,
-   "vol": 0.28
   },
   {
    "file": "v3/007-asml/sfx/CLICK.wav",
    "at": 167.91,
-   "vol": 0.5,
+   "vol": 0.853,
    "len": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 168.5,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/COIN.wav",
-   "at": 171.43,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/CHACHING.wav",
-   "at": 171.75,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 174.42,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRATCH.wav",
-   "at": 175.09,
-   "vol": 0.4,
-   "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 176.25,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 178.68,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 180.16,
-   "vol": 0.28
   },
   {
    "file": "v3/007-asml/sfx/COIN.wav",
    "at": 180.54,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 180.86,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 182.48,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 183.42,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 192.56,
-   "vol": 0.35
+   "vol": 0.363,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/BREAKER.wav",
    "at": 197.84,
-   "vol": 0.5,
+   "vol": 0.372,
    "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 198.76,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 199.54,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 202.7,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 208.32,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 215.6,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 216.46,
-   "vol": 0.3,
-   "len": 0.4
   },
   {
    "file": "v3/007-asml/sfx/DRIP.wav",
    "at": 218.68,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 218.901,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 222.47,
-   "vol": 0.5,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/GULP.wav",
-   "at": 223.67,
-   "vol": 0.5
+   "vol": 0.478,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/DRIP.wav",
    "at": 225.15,
-   "vol": 0.7
+   "vol": 0.478,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/SWITCH.wav",
    "at": 228.87,
-   "vol": 0.8,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 230.49,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SWITCH.wav",
-   "at": 232.77,
-   "vol": 0.9,
+   "vol": 0.878,
    "len": 0.4
   },
   {
    "file": "v3/007-asml/sfx/FIREW.wav",
    "at": 234.75,
-   "vol": 0.7,
-   "len": 1.2
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 236.83,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/FIREW.wav",
-   "at": 241.29,
-   "vol": 0.5,
+   "vol": 0.256,
    "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/DRIP.wav",
    "at": 250.3,
-   "vol": 0.5
+   "vol": 0.478,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/DRIP.wav",
    "at": 251.01,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/FIREW.wav",
-   "at": 251.77,
-   "vol": 0.5,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 255.35,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 256.1,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 257.72,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 258.28,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 258.6,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 259.4,
-   "vol": 0.28
+   "vol": 0.478,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/SWITCH.wav",
    "at": 263.04,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 264.04,
-   "vol": 0.18
+   "vol": 0.878,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/FIREW.wav",
    "at": 267.71,
-   "vol": 0.3,
+   "vol": 0.256,
    "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/FIREW.wav",
-   "at": 268.02,
-   "vol": 0.5,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 268.83,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/WHOOSH.wav",
-   "at": 270.33,
-   "vol": 0.15
   },
   {
    "file": "v3/007-asml/sfx/FIRE.wav",
    "at": 273.84,
-   "vol": 0.3,
-   "len": 1.8
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 274.86,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 275.48,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 278.64,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 282.62,
-   "vol": 0.4,
-   "len": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 288.14,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/SWITCH.wav",
-   "at": 293.91,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCH.wav",
-   "at": 295.11,
-   "vol": 0.5,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCH.wav",
-   "at": 296.25,
-   "vol": 0.5,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 297.21,
-   "vol": 0.5
+   "vol": 0.33,
+   "len": 1.6
   },
   {
    "file": "v3/007-asml/sfx/BREAKER.wav",
    "at": 299.47,
-   "vol": 0.7,
+   "vol": 0.372,
    "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 309.05,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 311.63,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 311.88,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 320.07,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 321.37,
-   "vol": 0.35
   },
   {
    "file": "v3/007-asml/sfx/PAGE.wav",
    "at": 324.74,
-   "vol": 0.4,
+   "vol": 1.0,
    "len": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/KETTLE.wav",
-   "at": 327.2,
-   "vol": 0.28,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLAM.wav",
-   "at": 331.06,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/GASP.wav",
-   "at": 331.16,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/FIREW.wav",
-   "at": 345.15,
-   "vol": 0.5,
-   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/FIRE.wav",
    "at": 345.71,
-   "vol": 0.3,
+   "vol": 0.334,
    "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 347.82,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/CHACHING.wav",
-   "at": 351.28,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCHS.wav",
-   "at": 354.65,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCHS.wav",
-   "at": 355.27,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCHS.wav",
-   "at": 356.17,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 356.85,
-   "vol": 0.28
   },
   {
    "file": "v3/007-asml/sfx/SWITCH.wav",
    "at": 358.98,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 361.37,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCHS.wav",
-   "at": 364.96,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCHS.wav",
-   "at": 366.94,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCHS.wav",
-   "at": 367.52,
-   "vol": 0.25
+   "vol": 0.878,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/STEPS.wav",
    "at": 372.34,
-   "vol": 0.4,
-   "len": 2.0
-  },
-  {
-   "file": "v3/007-asml/sfx/WHOOSH.wav",
-   "at": 374.21,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/WHOOSH.wav",
-   "at": 376.27,
-   "vol": 0.15
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 378.24,
-   "vol": 0.28
+   "vol": 0.485,
+   "len": 1.4
   },
   {
    "file": "v3/007-asml/sfx/SWITCH.wav",
    "at": 381.63,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 386.237,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/GULP.wav",
-   "at": 389.09,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/GULP.wav",
-   "at": 391.59,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/BURP.wav",
-   "at": 392.21,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 393.31,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 395.45,
-   "vol": 0.2,
-   "len": 0.5
+   "vol": 0.878,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/WIND.wav",
    "at": 395.77,
-   "vol": 0.3,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 396.88,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 399.02,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 401.48,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 403.72,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 405.0,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 410.4,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 427.3,
-   "vol": 0.25
+   "vol": 0.617,
+   "len": 1.2
   },
   {
    "file": "v3/007-asml/sfx/PING.wav",
    "at": 430.71,
-   "vol": 0.5,
+   "vol": 0.321,
    "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 431.92,
-   "vol": 0.44,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 433.11,
-   "vol": 0.38,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 434.44,
-   "vol": 0.32,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 434.67,
-   "vol": 0.26,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/BELL.wav",
-   "at": 435.79,
-   "vol": 0.25,
-   "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/COIN.wav",
-   "at": 438.25,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/COIN.wav",
-   "at": 442.07,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 443.3,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 444.66,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 447.02,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 452.72,
-   "vol": 0.3,
-   "len": 0.4
   },
   {
    "file": "v3/007-asml/sfx/SCRATCH.wav",
    "at": 456.083,
-   "vol": 0.2,
-   "len": 3.0
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 462.8,
-   "vol": 0.4,
-   "len": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 468.67,
-   "vol": 0.4,
-   "len": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/ZIP.wav",
-   "at": 472.593,
-   "vol": 0.06,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STRETCH.wav",
-   "at": 477.29,
-   "vol": 0.5,
-   "len": 0.9
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 479.71,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 481.47,
-   "vol": 0.28
+   "vol": 0.323,
+   "len": 1.2
   },
   {
    "file": "v3/007-asml/sfx/SLIDE.wav",
    "at": 483.49,
-   "vol": 0.4,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 488.24,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 488.98,
-   "vol": 0.3,
-   "len": 0.4
+   "vol": 0.275,
+   "len": 0.8
   },
   {
    "file": "v3/007-asml/sfx/SLIDE.wav",
    "at": 492.72,
-   "vol": 0.35,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 495.47,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 500.68,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 501.47,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 505.14,
-   "vol": 0.35
+   "vol": 0.275,
+   "len": 0.8
   },
   {
    "file": "v3/007-asml/sfx/SUITCASE.wav",
    "at": 507.23,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 513.45,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/TYPE.wav",
-   "at": 517.32,
-   "vol": 0.4,
+   "vol": 0.448,
    "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/SWITCH.wav",
    "at": 519.16,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SWITCH.wav",
-   "at": 519.8,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SWITCH.wav",
-   "at": 520.66,
-   "vol": 0.4
+   "vol": 0.878,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/SWITCH.wav",
    "at": 521.4,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/TYPE.wav",
-   "at": 529.91,
-   "vol": 0.4,
+   "vol": 0.878,
    "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 530.85,
-   "vol": 0.3,
-   "len": 0.4
   },
   {
    "file": "v3/007-asml/sfx/ROLL.wav",
    "at": 535.19,
-   "vol": 0.4,
+   "vol": 0.332,
    "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/ROLL.wav",
-   "at": 539.94,
-   "vol": 0.35,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/WALKCROWD.wav",
-   "at": 540.59,
-   "vol": 0.3,
-   "len": 1.2
-  },
-  {
-   "file": "v3/007-asml/sfx/WHOOSH.wav",
-   "at": 542.93,
-   "vol": 0.15
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 547.62,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 557.204,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 561.24,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 564.24,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 566.0,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 568.38,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/GASP.wav",
-   "at": 586.61,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 589.85,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 593.75,
-   "vol": 0.35
   },
   {
    "file": "v3/007-asml/sfx/BELL.wav",
    "at": 596.07,
-   "vol": 0.6,
-   "len": 1.4
+   "vol": 0.36,
+   "len": 0.9
   },
   {
    "file": "v3/007-asml/sfx/BILLS.wav",
    "at": 600.51,
-   "vol": 0.25,
+   "vol": 0.375,
    "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/CHACHING.wav",
-   "at": 600.83,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/BILLS.wav",
-   "at": 603.6,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 612.87,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/HAMMER.wav",
-   "at": 614.91,
-   "vol": 0.35
   },
   {
    "file": "v3/007-asml/sfx/DRIP.wav",
    "at": 616.31,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 616.5,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 616.8,
-   "vol": 0.4
+   "vol": 0.478,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/DRIP.wav",
    "at": 623.48,
-   "vol": 0.4
+   "vol": 0.478,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/STEPS.wav",
    "at": 628.64,
-   "vol": 0.4,
+   "vol": 0.485,
    "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 629.86,
-   "vol": 0.28
   },
   {
    "file": "v3/007-asml/sfx/COIN.wav",
    "at": 639.58,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/COIN.wav",
-   "at": 643.75,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/TILL.wav",
-   "at": 644.07,
-   "vol": 0.4,
+   "vol": 0.363,
    "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/BILLS.wav",
-   "at": 651.98,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 654.34,
-   "vol": 0.35
   },
   {
    "file": "v3/007-asml/sfx/SWITCH.wav",
    "at": 657.22,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 661.6,
-   "vol": 0.2,
-   "len": 0.5
+   "vol": 0.878,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/BREAKER.wav",
    "at": 662.12,
-   "vol": 0.5,
+   "vol": 0.372,
    "len": 0.9
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 662.52,
-   "vol": 0.28
   },
   {
    "file": "v3/007-asml/sfx/DOOR.wav",
    "at": 664.46,
-   "vol": 0.4
+   "vol": 0.219,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/ROLL.wav",
    "at": 666.57,
-   "vol": 0.4,
+   "vol": 0.381,
    "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 668.59,
-   "vol": 0.5
   },
   {
    "file": "v3/007-asml/sfx/DOOR.wav",
    "at": 690.69,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/KETTLE.wav",
-   "at": 697.92,
-   "vol": 0.28,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/TILL.wav",
-   "at": 698.4,
-   "vol": 0.5,
+   "vol": 0.219,
    "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/COIN.wav",
    "at": 700.66,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 702.32,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 703.18,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 704.27,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/FIRE.wav",
-   "at": 706.78,
-   "vol": 0.2,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 713.56,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 715.86,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/CHEER.wav",
-   "at": 723.77,
-   "vol": 0.6,
-   "len": 1.6
+   "vol": 0.363,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/CORK.wav",
    "at": 725.91,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRATCH.wav",
-   "at": 727.55,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 727.93,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/WIND.wav",
-   "at": 731.985,
-   "vol": 0.2,
-   "len": 3.0
+   "vol": 0.255,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/STEPS.wav",
    "at": 735.94,
-   "vol": 0.4,
+   "vol": 0.485,
    "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STEPS.wav",
-   "at": 736.52,
-   "vol": 0.4,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STEPS.wav",
-   "at": 737.34,
-   "vol": 0.4,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 738.36,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/CHACHING.wav",
-   "at": 745.61,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 755.8,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/KETTLE.wav",
-   "at": 760.45,
-   "vol": 0.28,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 763.29,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 765.47,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 769.51,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 788.93,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/SHOVEL.wav",
-   "at": 790.05,
-   "vol": 0.35,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 791.87,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/007-asml/sfx/WIND.wav",
-   "at": 794.62,
-   "vol": 0.2,
-   "len": 2.0
   },
   {
    "file": "v3/007-asml/sfx/DOOR.wav",
    "at": 796.26,
-   "vol": 0.4
+   "vol": 0.219,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/DOOR.wav",
    "at": 799.9,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/GASP.wav",
-   "at": 801.99,
-   "vol": 0.6
+   "vol": 0.219,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/PLATES.wav",
    "at": 804.04,
-   "vol": 0.3,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 804.42,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 809.08,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 811.06,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 814.5,
-   "vol": 0.2,
-   "len": 0.5
+   "vol": 0.57,
+   "len": 1.2
   },
   {
    "file": "v3/007-asml/sfx/PING.wav",
    "at": 816.41,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 820.18,
-   "vol": 0.35
+   "vol": 0.321,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/CLICK.wav",
    "at": 822.12,
-   "vol": 0.5,
+   "vol": 0.853,
    "len": 0.3
   },
   {
    "file": "v3/007-asml/sfx/CLICK.wav",
    "at": 823.72,
-   "vol": 0.6,
+   "vol": 0.853,
    "len": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 825.54,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 826.37,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/KETTLE.wav",
-   "at": 826.69,
-   "vol": 0.28,
-   "len": 1.2
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 829.07,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 832.41,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 834.79,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLURP.wav",
-   "at": 835.91,
-   "vol": 0.3,
-   "len": 0.8
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 839.77,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/WHOOSH.wav",
-   "at": 840.71,
-   "vol": 0.15
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 849.71,
-   "vol": 0.2,
-   "len": 0.5
   },
   {
    "file": "v3/007-asml/sfx/FIRE.wav",
    "at": 857.8,
-   "vol": 0.3,
+   "vol": 0.33,
    "len": 1.6
-  },
-  {
-   "file": "v3/007-asml/sfx/BOOM.wav",
-   "at": 875.0450000000001,
-   "vol": 0.3
   },
   {
    "file": "v3/007-asml/sfx/WHOOSH.wav",
    "at": 877.28,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 879.02,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 884.25,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 886.03,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 887.27,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 889.47,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 894.01,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 899.15,
-   "vol": 0.2,
-   "len": 0.5
+   "vol": 0.378,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/SCRATCH.wav",
    "at": 902.15,
-   "vol": 0.5,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 902.91,
-   "vol": 0.28
+   "vol": 0.323,
+   "len": 1.2
   },
   {
    "file": "v3/007-asml/sfx/SLIDE.wav",
    "at": 904.59,
-   "vol": 0.5,
+   "vol": 0.295,
    "len": 0.5
   },
   {
    "file": "v3/007-asml/sfx/SCRATCH.wav",
    "at": 906.29,
-   "vol": 0.5,
-   "len": 1.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 906.61,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 909.36,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 910.58,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 920.74,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/BILLS.wav",
-   "at": 921.73,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/GASP.wav",
-   "at": 924.12,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 924.839,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 926.79,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/TILL.wav",
-   "at": 928.76,
-   "vol": 0.2
+   "vol": 0.323,
+   "len": 1.2
   },
   {
    "file": "v3/007-asml/sfx/CHAIR.wav",
    "at": 937.49,
-   "vol": 0.6
+   "vol": 0.319,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/ZIP.wav",
    "at": 941.74,
-   "vol": 0.5,
-   "len": 1.2
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 944.42,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 947.92,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/DRIP.wav",
-   "at": 951.48,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 952.76,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 954.3,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 959.57,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 960.16,
-   "vol": 0.2,
-   "len": 0.5
+   "vol": 0.865,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/TYPE.wav",
    "at": 967.53,
-   "vol": 0.4,
+   "vol": 0.321,
    "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/TYPE.wav",
-   "at": 969.25,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/TYPE.wav",
-   "at": 969.97,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 974.25,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/ROLL.wav",
-   "at": 978.4,
-   "vol": 0.4,
-   "len": 0.8
   },
   {
    "file": "v3/007-asml/sfx/CHEW.wav",
    "at": 980.424,
-   "vol": 0.3,
-   "len": 1.4
+   "vol": 0.385,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/HAMMER.wav",
    "at": 1000.41,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/HAMMER.wav",
-   "at": 1004.57,
-   "vol": 0.35
+   "vol": 0.334,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/HAMMER.wav",
    "at": 1009.03,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 1017.29,
-   "vol": 0.4,
-   "len": 0.35
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 1022.11,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 1024.61,
-   "vol": 0.35
+   "vol": 0.334,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/KEYS.wav",
    "at": 1026.99,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/KEYS.wav",
-   "at": 1027.31,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/KEYS.wav",
-   "at": 1029.73,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 1030.93,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/SCRIBBLE.wav",
-   "at": 1031.51,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/SLIDE.wav",
-   "at": 1033.16,
-   "vol": 0.2,
-   "len": 0.5
+   "vol": 0.556,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/SHOVEL.wav",
    "at": 1041.3,
-   "vol": 0.35,
+   "vol": 0.321,
    "len": 1.0
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 1043.74,
-   "vol": 0.2
-  },
-  {
-   "file": "v3/007-asml/sfx/KEYS.wav",
-   "at": 1044.32,
-   "vol": 0.5
   },
   {
    "file": "v3/007-asml/sfx/HAMMER.wav",
    "at": 1046.02,
-   "vol": 0.45
-  },
-  {
-   "file": "v3/007-asml/sfx/HAMMER.wav",
-   "at": 1046.64,
-   "vol": 0.45
+   "vol": 0.334,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/KEYS.wav",
    "at": 1051.93,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/HAMMER.wav",
-   "at": 1053.05,
-   "vol": 0.45
+   "vol": 0.556,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/HAMMER.wav",
    "at": 1053.49,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 1060.01,
-   "vol": 0.28
+   "vol": 0.334,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/CLICK.wav",
    "at": 1061.83,
-   "vol": 0.3
+   "vol": 0.853,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/CLICK.wav",
    "at": 1064.05,
-   "vol": 0.3
+   "vol": 0.853,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/CLICK.wav",
    "at": 1066.95,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/007-asml/sfx/POP.wav",
-   "at": 1071.01,
-   "vol": 0.5
+   "vol": 0.853,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/SHOVEL.wav",
    "at": 1074.55,
-   "vol": 0.8,
-   "len": 1.4
+   "vol": 0.321,
+   "len": 1.0
   },
   {
    "file": "v3/007-asml/sfx/PAGE.wav",
    "at": 1080.04,
-   "vol": 0.45,
+   "vol": 1.0,
    "len": 0.4
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 1080.5,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 1080.86,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PAGE.wav",
-   "at": 1081.32,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/007-asml/sfx/PING.wav",
-   "at": 1083.45,
-   "vol": 0.25
   },
   {
    "file": "v3/007-asml/sfx/PAGE.wav",
    "at": 1085.07,
-   "vol": 0.5
+   "vol": 1.0,
+   "len": 0.6
   },
   {
    "file": "v3/007-asml/sfx/SCRIBBLE.wav",
    "at": 1087.88,
-   "vol": 0.3,
+   "vol": 0.444,
    "len": 0.6
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 1091.03,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 1091.9,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/007-asml/sfx/STAMP.wav",
-   "at": 1093.02,
-   "vol": 0.28
   }
  ],
  "look": "sticker3"

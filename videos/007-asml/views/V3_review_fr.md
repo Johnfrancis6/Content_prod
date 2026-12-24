@@ -1,11 +1,11 @@
 # 007-asml · V3 : validée le 2026-12-24 (« Valider, moins de pop »)
 
 ## Version 3, à regarder
-- **Animatic v3** (18 min 16 s, 540p, voix anglaise) : LIEN3
+- **Animatic v3** (18 min 19 s, 540p, voix anglaise) : https://drive.google.com/file/d/1FJNeMEhQ68JMEs2afSn-dcg7U9roYbWG/view
 - Tes 20 phrases validées sont enregistrées. Les 157 autres gardent la même voix.
 - Beaucoup moins de pops : 56 au lieu de 553 (comptés avant les nouvelles phrases), sur les chiffres clés. Le reste est déjà dans le décor, glisse, tombe ou se dessine, plus lentement.
 - Trois petits résumés à l'image : la goutte, les watts, les miroirs.
-- Aucun nouveau son : les bruitages provisoires restent en place, en attendant ton choix (voix seule, ou voix avec une musique douce).
+- Sans musique. Bruitages fins : 82 au lieu de 359, un par action visible (goutte, laser, porte, papier…), nettement sous la voix.
 - Pour une remarque, cite le n° du plan (en bas à gauche).
 
 La suite de cette page décrit la version 1.
