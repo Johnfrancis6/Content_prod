@@ -1,0 +1,67 @@
+{
+ "video": "007-asml",
+ "by": "block D session 1, 2026-12-24",
+ "note": "Lines that cite a contested fact or one party's own account without an attribution word in the line itself; each is attributed by its context.",
+ "lines": {
+  "And it drags on. Years later": "F074: the account comes from ASML's own Jos Benschop (source page of ASML); it is told against the company itself",
+  "And stealing the plans wouldn't be enough": "F080: agreed wording for the varying counts ('important documents'); label 'source: Fortune' on screen",
+  "And they take the people": "F080: agreed wording for the varying counts ('dozens of key employees'); label 'source: Fortune' on screen",
+  "Two giants pull up": "F043: the line itself says 'The accounts differ'; label 'Construction Physics: the accounts differ' on screen"
+ },
+ "assets": [
+  "LIC-FONT-0001",
+  "LIC-FONT-0002",
+  "LIC-FONT-0003",
+  "LIC-FONT-0004",
+  "LIC-QWEN-0001",
+  "LIC-LOGO-0001",
+  "LIC-GEM-0005",
+  "LIC-FS-0001",
+  "LIC-FS-0005",
+  "LIC-FS-0023",
+  "LIC-FS-0024",
+  "LIC-FS-0027",
+  "LIC-FS-0028",
+  "LIC-FS-0029",
+  "LIC-FS-0032",
+  "LIC-FS-0033",
+  "LIC-FS-0035",
+  "LIC-FS-0036",
+  "LIC-FS-0037",
+  "LIC-FS-0040",
+  "LIC-FS-0043",
+  "LIC-FS-0045",
+  "LIC-FS-0047",
+  "LIC-FS-0048",
+  "LIC-FS-0049",
+  "LIC-FS-0050",
+  "LIC-FS-0051",
+  "LIC-FS-0052",
+  "LIC-FS-0054",
+  "LIC-FS-0055",
+  "LIC-FS-0056",
+  "LIC-FS-0059",
+  "LIC-FS-0060",
+  "LIC-FS-0062",
+  "LIC-FS-0063",
+  "LIC-FS-0064",
+  "LIC-FS-0066"
+ ],
+ "music": [],
+ "voices": [],
+ "voices_note": [
+  "voices: reference clips brought by Franco, cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision (003 N0061); no voice imitates a real person"
+ ],
+ "real_people": {
+  "video": [
+   "video: Christophe Fouquet and Hiroo Kinoshita drawn in the channel's sticker style with a name badge; other quoted people (Hawryluk, Benschop, Brown, Koch, Ahn) are plain black-and-white figures with a name label (D-117); 'Bob' and the journalist are invented, said on screen; picture passed E3 and E7 (05_production/checks/)"
+  ],
+  "thumbnail": [
+   "thumbnails A, B, C (Gemini app, LIC-GEM-0005): no real person, invented engineer; read on the images 2026-12-24"
+  ]
+ },
+ "logos": [
+  "video: company marks as character heads, to name the companies (LIC-LOGO-0001, D-106)",
+  "thumbnails: A shows the ASML mark on its machine, to name it; B and C have no logo"
+ ]
+}

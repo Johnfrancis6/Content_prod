@@ -1,0 +1,169 @@
+{
+ "video": "007-asml",
+ "promise": "China has money, engineers and a prototype that makes light [F010] [F011], but no working chip has been reported: the video shows the three things it cannot copy yet, the light, the mirrors and the years.",
+ "running_time_s": 1099.07,
+ "final_file": "final/007-asml_final_v1_1080p.mp4",
+ "titles": [
+  "Why China Can't Copy ASML",
+  "Why the World Can't Copy ASML"
+ ],
+ "title_pick": {
+  "main": 0,
+  "by": "Franco, 2026-12-20, confirmed 2026-12-24",
+  "test_compare": [
+   1
+  ],
+  "facts": {
+   "0": [
+    "F010",
+    "F011"
+   ],
+   "1": [
+    "F002"
+   ]
+  }
+ },
+ "thumbnail": {
+  "file": "07_publish/thumbnails/thumb_A_v2.png",
+  "text": "CAN'T COPY",
+  "status": "imported"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "pick": "main (Franco, 2026-12-24: 'A avec cheveux noirs')",
+   "image": "thumb_A_v2.png: a puzzled engineer, a crossed-out plan, the ASML machine",
+   "text": "CAN'T COPY",
+   "status": "generated",
+   "conflict": "he has the plan, the machine still escapes him",
+   "emotion": "puzzled, hand in his hair"
+  },
+  {
+   "id": "T2",
+   "pick": "Test & Compare (proposed)",
+   "image": "thumb_C_v1.png: a drop of tin hit by a laser",
+   "text": "NOBODY ELSE",
+   "status": "generated",
+   "conflict": "one drop, one shot, one company",
+   "emotion": "wonder"
+  },
+  {
+   "id": "T3",
+   "pick": "reserve",
+   "image": "thumb_B_v1.png: the Netherlands lit up on a dark map",
+   "text": "ONLY ONE",
+   "status": "generated",
+   "conflict": "a tiny country against the whole map",
+   "emotion": "curiosity"
+  }
+ ],
+ "description": "One Dutch company, ASML, makes the only machine that prints the world's most advanced chips. It costs about $250 million, weighs 180 tons, and China is not allowed to buy it. So China is trying to copy it. According to Reuters, it already has a prototype that lights up, built with the help of former ASML engineers. But no working chip has been reported yet. What is missing? Three bricks: the light, the mirrors and the years.\n\nThis story is about EUV, the newest kind of machine; China already makes chips, and is starting to build the older kind of machine. The facts stop on 24 December 2026.\n\nChapters\n0:00 A box with no manual\n0:40 The machine: 180 tons, $250 million\n2:08 Hi, I'm Bob: the lab of false names\n3:40 Brick one: the light\n5:09 How ASML got its light\n6:27 Brick two: the mirrors\n7:36 Zeiss, the only supplier\n9:18 Brick three: the years\n10:09 ASML, the one with the buckets\n11:40 The bet that took 17 years\n13:01 Why a guest list can't be stolen\n14:36 What China already copies\n16:03 So, when?\n17:04 Washington votes for a padlock\n17:35 The manual\n\nHow this video is made: research from the sources below, a script checked fact by fact, human validation at every stage. Voices are synthetic and imitate no real person. \"Bob\" is an invented character: he stands for the engineers described by Reuters. Every figure, date and quote stated as fact traces to a source. Not financial advice.\n\nSources (accessed December 2026)\n1. Reuters via Rappler, How China built its \"Manhattan Project\" to rival the West in AI chips (17 Dec 2025, Reuters text): https://www.rappler.com/technology/how-china-built-manhattan-project-ai-chips-asml-huawei/\n2. The Diplomat, China's EUV Lithography Progress: Parsing Signal From Noise (Jul 2026): https://thediplomat.com/2026/07/chinas-euv-lithography-progress-parsing-signal-from-noise/\n3. ASML, History: https://www.asml.com/en/company/about-asml/history\n4. ASML, Three decades of PAS 5500: https://www.asml.com/en/news/stories/2021/three-decades-of-pas-5500\n5. MIT Technology Review, How ASML took over the chipmaking chessboard (1 Apr 2024): https://www.technologyreview.com/2024/04/01/1090393/how-asml-took-over-the-chipmaking-chessboard/\n6. Construction Physics (Brian Potter), How ASML Got EUV: https://www.construction-physics.com/p/how-asml-got-euv\n7. CNBC via NBC Washington, Exclusive look at the creation of High NA (May 2025): https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-nas-new-400-million-chipmaking-colossus/3919541/\n8. Fortune, Inside Europe's fight to protect the technology behind its chipmaking edge (18 Dec 2026): https://fortune.com/2026/12/18/inside-europes-fight-to-protect-technology-behind-chipmaking-edge-zeiss/\n9. ZEISS SMT, German Future Prize 2020: EUV lithography: https://www.zeiss.com/semiconductor-manufacturing-technology/c/deutscher-zukunftspreis-euv.html\n10. ZEISS SMT, EUV lithography: https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/euv-lithography.html\n11. Tom's Hardware, China begins mass production of homegrown immersion chipmaking machines, report claims (27 Jul 2026): https://www.tomshardware.com/tech-industry/semiconductors/china-begins-mass-production-of-domestic-immersion-duv-lithography-machines\n12. Tech Wire Asia, China's DUV lithography is real now. It just isn't ASML's problem yet (Jul 2026): https://techwireasia.com/2026/07/china-duv-lithography-asml/\n13. NL Times, U.S. Congress passes MATCH Act (22 Dec 2026): https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml\n14. Asia Daily, ASML Chief Puts China's EUV Gap at 10 to 15 Years (interview of 25 Nov 2026): https://asiadaily.org/news/20923/\n15. The Korea Herald, Why China's EUV ambitions are unlikely this decade (2026): https://www.koreaherald.com/article/10718019\n16. ASML, Making EUV: from lab to fab (2022): https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab\n17. ASML, 2025 Annual Report, strategic report section: https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf\n18. Stock Analysis, Trump calls unanimous chip export bill a trade war risk (23 Dec 2026): https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/\n19. DutchNews, ASML denies US accusation an advanced machine reached China (19 Jun 2026): https://www.dutchnews.nl/2026/06/asml-denies-us-accusation-an-advanced-machine-reached-china/\n20. Tom's Hardware, Chinese chipmaking tool roadmaps examined (Aug 2026): https://www.tomshardware.com/tech-industry/semiconductors/chinese-chipmaking-tool-roadmap-examined\n21. Electro Optics, ASML invests €1 billion in Zeiss to boost EUV lithography (Nov 2016): https://www.electrooptics.com/news/asml-invests-1-billion-zeiss-boost-euv-lithography\nSources 22-24: in the pinned comment.\n\n#ASML #China #Semiconductors",
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "A box with no manual"
+  },
+  {
+   "t": 40.601,
+   "title": "The machine: 180 tons, $250 million"
+  },
+  {
+   "t": 128.852,
+   "title": "Hi, I'm Bob: the lab of false names"
+  },
+  {
+   "t": 220.231,
+   "title": "Brick one: the light"
+  },
+  {
+   "t": 309.077,
+   "title": "How ASML got its light"
+  },
+  {
+   "t": 387.617,
+   "title": "Brick two: the mirrors"
+  },
+  {
+   "t": 456.083,
+   "title": "Zeiss, the only supplier"
+  },
+  {
+   "t": 558.584,
+   "title": "Brick three: the years"
+  },
+  {
+   "t": 609.55,
+   "title": "ASML, the one with the buckets"
+  },
+  {
+   "t": 700.263,
+   "title": "The bet that took 17 years"
+  },
+  {
+   "t": 781.727,
+   "title": "Why a guest list can't be stolen"
+  },
+  {
+   "t": 876.325,
+   "title": "What China already copies"
+  },
+  {
+   "t": 963.694,
+   "title": "So, when?"
+  },
+  {
+   "t": 1024.555,
+   "title": "Washington votes for a padlock"
+  },
+  {
+   "t": 1055.456,
+   "title": "The manual"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description; 'Bob' is invented and said so on screen and in the description. Franco may tick it."
+ },
+ "end_screen": {
+  "from_s": 1089.0,
+  "to_s": 1099.0,
+  "elements": [
+   {
+    "type": "video",
+    "target": "006-openai once it is online, or 003-nvidia (https://youtu.be/2731fs5nl3A)",
+    "place": "left"
+   },
+   {
+    "type": "subscribe",
+    "place": "right"
+   }
+  ],
+  "note": "video on the crossed-out page (left), subscribe on the wood (right); the dates stay visible"
+ },
+ "playlist": {
+  "name": "Company stories"
+ },
+ "test_compare": {
+  "available": null,
+  "plan": "thumbnails A (main) and C; second title if the account offers title testing",
+  "checked": "2026-12-24"
+ },
+ "tags": [
+  "ASML",
+  "China chips",
+  "EUV lithography",
+  "EUV machine",
+  "semiconductors",
+  "Zeiss",
+  "chip war",
+  "TSMC",
+  "Huawei",
+  "company story"
+ ],
+ "hashtags": [
+  "#ASML",
+  "#China",
+  "#Semiconductors"
+ ]
+}

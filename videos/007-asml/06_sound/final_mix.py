@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 voice, stem, out = sys.argv[1:4]
-CEIL = -1.6  # limiter ceiling, dB: leaves room for the AAC encoding
+CEIL = -2.2  # limiter ceiling, dB: room for the AAC encoding (at -1.6 the AAC file measured -1.0)
 
 
 def measure(args):

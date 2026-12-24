@@ -241,8 +241,8 @@
 | 235 | 14:48.7 | 1.7 | B12.01 | wide | push 0.05 | cut | not the fine pen |
 | 236 | 14:50.4 | 6.7 | B12.01 | wide | push 0.05 | cut | your car never needed it |
 | 237 | 14:57.0 | 3.4 | B12.02 | wide | push 0.05 | cut | fine streets with a fat marker? |
-| 238 | 15:00.4 | 3.7 | B12.02 | wide | push 0.04 | cut | 1-3-5-7, shift, 2-4-6-8 |
-| 239 | 15:04.1 | 3.8 | B12.02 | wide | hold | cut | shift, then in between |
+| 238 | 15:00.4 | 3.7 | B12.02 | wide | push 0.06 | cut | 1-3-5-7, shift, 2-4-6-8 |
+| 239 | 15:04.1 | 3.8 | B12.02 | wide | push 0.04 | cut | shift, then in between |
 | 240 | 15:07.9 | 4.3 | B12.02 | wide | push 0.05 | cut | two passes = one drawing |
 | 241 | 15:12.2 | 4.5 | B12.02 | wide | push 0.06 | cut | older machines, finer chips |
 | 242 | 15:16.6 | 3.0 | B12.02 | wide | push 0.05 | cut | finer chips than the marker should allow |
@@ -292,5 +292,7 @@
 
 - B03.01: line L03.01.03 (CH09) has no speaking actor
 - B08.02 ho: beat at 590.97 overlaps the previous hold
+- B11.03 ex: beat at 863.37 overlaps the previous hold
+- B11.03 ex: beat at 865.09 overlaps the previous hold
 - B12.01: line L12.01.02 (CH09) has no speaking actor
 - B13.01 ac: beat at 974.57 overlaps the previous hold

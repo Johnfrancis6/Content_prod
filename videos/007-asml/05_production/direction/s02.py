@@ -68,9 +68,9 @@ B0203 = {"block": "B02.03", "tempo": "fast",
   "el": [N("machine", 1480, 560, "c", w=640, text="ASML"), N("table", 1330, 1030, "c", w=760, h=330, front=True), N("sack", 440, 985, "c", text="", mv=[["B", 0, 0, 0, .55]]),
          Q(c(1, "smaller"), c(2, "No", -.12), 640, 250, "smaller size?", "c", True, size=74), Q(c(2, "No"), c(3, "A", -.1), 1270, 330, "No.", "c", size=110), Q(c(3, "cheaper"), c(4, "No", -.12), 660, 280, "cheaper?", "c", True, size=80), Q(c(4, "No"), c(5, "Another", -.1), 1250, 340, "No.", "c", size=110),
          Q(c(5, "shop", -.2), c(6, "Also", -.12), 680, 300, "another shop?", "c", True, size=62), Q(c(6, "no", -.1), c.e, 1240, 350, "Also no.", "c", size=84),
-         N("globe", 960, 700, "g", size=1.15), E("fig", 960, 960, c(7, "whole"), "g", text="1 shop", size=170, front=True)],
+         N("globe", 960, 700, "g", size=1.15), E("fig", 960, 900, c(7, "whole"), "g", text="1 shop", size=170, front=True)],
   "ov": [], "sx": [[c(7, "One"), "POP", .4], [c(6, "no"), "GASP", .2, 1.0]],
-  "shots": [S(93.9, "c", [940, 600], "small bag at a big counter", 1.05), S(c(3, "A", -.1), "c", [980, 620], "closer: cheaper? no", 1.25), S(c(5, "Another", -.1), "c", [980, 640], "closer still; his face falls", 1.5, push=.08), S(c(7, "One", -.12), "g", [960, 560], "one shop on the globe", 1.0, push=.08)]}
+  "shots": [S(93.9, "c", [940, 600], "small bag at a big counter", 1.05), S(c(3, "A", -.1), "c", [980, 620], "closer: cheaper? no", 1.25), S(c(5, "Another", -.1), "c", [980, 540], "closer still; his face falls", 1.42, push=.08), S(c(7, "One", -.12), "g", [960, 560], "one shop on the globe", 1.0, push=.08)]}
 
 # --- B02.04 the shutter
 d = B("B02.04")
