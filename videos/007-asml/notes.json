@@ -656,5 +656,19 @@
   "evidence": "typed by Franco in the coordination session, 2026-12-24 11:36 and 11:37 UTC (checked in its transcript)",
   "reason": null,
   "closed_by": "franco"
+ },
+ {
+  "id": "N0048",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A4",
+  "target": "04_audio/fr, 02_story/script_fr_voice.md",
+  "severity": "major",
+  "problem": "« Lancer voix française » (to: start the French voice of 006 and 007 with the current texts?)",
+  "status": "open",
+  "resolution": null,
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 15:17 UTC (checked in its transcript); the Google Doc had no edit of his",
+  "reason": null,
+  "closed_by": null
  }
 ]
