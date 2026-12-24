@@ -112,6 +112,7 @@
       }
      }
     },
+    "tail_s": {"type": "number", "minimum": 0, "description": "Seconds after the last voice block (default 2)."},
     "look": {
      "enum": [
       "sticker",

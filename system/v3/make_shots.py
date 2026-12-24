@@ -47,7 +47,7 @@ def main():
         b["start"] += PRE; b["end"] += PRE
         for l in b["lines"]:
             l["start"] += PRE; l["end"] += PRE
-    duration = round(timing["running_time_s"] + PRE + TAIL, 3)
+    duration = round(timing["running_time_s"] + PRE + float(direction_meta.get("tail_s", TAIL)), 3)
 
     def tm(spec, bid):
         if isinstance(spec, (int, float)):

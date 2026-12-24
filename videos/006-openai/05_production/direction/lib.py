@@ -48,3 +48,17 @@ def chapter(text, at="B-1.7", until="B-0.05"):
     """Black chapter card: a station and its text."""
     return ({"id": "card", "kind": "black", "x": -5200}, {"t": "fig", "st": "card", "x": 960, "y": 520, "at": at, "until": until, "text": text, "size": 130, "color": "#fff8e6", "anim": "pop"},
             {"at": at, "st": "card", "size": "wide", "on": [960, 540], "push": 0.05, "note": "chapter card", "tempo": "fast"})
+
+
+def W(char, x0, x1, t0, y=985, s=1.0, id=None, rate=2.4, **k):
+    """Character that walks from x0 to about x1 (whole steps, planted feet), then faces us (or `view`)."""
+    n = max(2, round(abs(x1 - x0) / (80 * s)))
+    return C(char, x0, y, s, id, walk=[t0, n], rate=rate, flip=x1 < x0, **k)
+
+
+def PW(seed, x0, x1, t0, y=985, s=.9, id=None, **k):
+    return W("anon", x0, x1, t0, y, s, id, seed=seed, hair=k.pop("hair", HAIRS[seed % 8]), **k)
+
+
+M, IL, INV = "elon-musk", "ilya-sutskever", "investor"
+MS, NV = "company:microsoft", "company:nvidia"

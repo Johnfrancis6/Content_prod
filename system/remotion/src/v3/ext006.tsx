@@ -19,6 +19,8 @@ const Lines: React.FC<{text?: string; s: number; c?: string; o?: number; y?: num
 const Note: React.FC<{x?: number; y?: number; r?: number; s?: number}> = ({x = 0, y = 0, r = 0, s = 1}) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`} {...st(5)}><rect x={-42} y={-19} width={84} height={38} rx={4} fill="#a9deb0" /><circle r={11} fill="#e6f7e4" strokeWidth={4} /></g>
 );
+const Book: React.FC<{c: string}> = ({c}) => <g {...st(6)}><path d="M-44 -32 H40 V32 H-44Z" fill={c} /><path d="M-44 20 H40 V32 H-44Z" fill="#fff" strokeWidth={4} /><path d="M-24 -14 H20" strokeWidth={5} /></g>;
+const Pic: React.FC = () => <g {...st(5)}><rect x={-40} y={-36} width={80} height={72} fill="#fff" /><path d="M-30 18 L-8 -12 L8 6 L18 -4 L30 18Z" fill="#3a7f5c" strokeWidth={4} /><circle cx={16} cy={-20} r={7} fill="#ffd23f" strokeWidth={3} /></g>;
 const rn = (n: number) => { const s = Math.sin(n * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
 const fmt = (v: number, n = 0) => v.toFixed(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 
@@ -66,7 +68,7 @@ export const SETS: Record<string, (s: Station, t: number) => React.ReactNode> = 
     {[[-1100, 420, '#d08b5b'], [-620, 560, '#8d86b8'], [-120, 380, '#e8b04a'], [340, 520, '#6fa88f'], [1420, 460, '#c9695c'], [1900, 560, '#7f9fc9'], [2420, 400, '#d08b5b']].map(([x, h, c], i) => <g key={i} {...st(7)}><path d={`M${x} 800 V${800 - +h} L${+x + 420} ${794 - +h} V800Z`} fill={c as string} />{[0, 1, 2].map((q) => <rect key={q} x={+x + 50 + q * 120} y={850 - +h} width={74} height={90} fill="#fff3c4" strokeWidth={5} />)}</g>)}
     <Cloud x={980} y={130} /><path d={`M${X0} 905 H${X0 + WW}`} stroke="#d9dde4" strokeWidth={16} />
   </>,
-  plain: (s) => <><Base wall={s.wall ?? '#f0dfb8'} floor={s.floor ?? '#b7a37e'} /><Win x={1420} y={140} w={360} h={420} /></>,
+  plain: (s) => <><Base wall={s.wall ?? '#f0dfb8'} floor={s.floor ?? '#b7a37e'} />{!s.deco?.includes('nowin') && <Win x={1420} y={140} w={360} h={420} />}</>,
   fair: () => <>
     <Base wall="#4b3f86" floor="#7fae5a" />
     {Array.from({length: 26}, (_, i) => <circle key={i} cx={X0 + i * 190} cy={-60 + 120 * rn(i)} r={6} fill="#fff3b0" />)}
@@ -109,8 +111,12 @@ const Suit: React.FC<{e: El}> = ({e}) => { const w = e.w ?? 260, h = e.h ?? 180;
 const Person: React.FC = () => <g {...st(6)}><circle cy={-60} r={26} fill="#fff" /><path d="M-24 0 Q-24 -34 0 -34 Q24 -34 24 0Z" fill="#6f7074" /></g>;
 
 export const EXT: Record<string, (e: El, t: number, k: number, v: number, v2: number) => React.ReactNode> = {
+  boots: () => <g {...st(8)}>{[0, 64].map((x) => <path key={x} d={`M${x - 26} 0 V-70 Q${x - 26} -104 ${x + 4} -104 Q${x + 28} -104 ${x + 26} -70 V0Z`} fill="#3a2a20" />)}</g>,
+  bread: () => <path d="M-100 20 Q-120 -14 -70 -24 L70 -40 Q120 -40 112 -6 Q104 14 60 18Z M-50 -22 l18 30 M-6 -28 l18 32 M40 -32 l18 32" fill="#e0a458" {...st(7)} />,
+  cord: (e) => <g fill="none" strokeLinecap="round"><path d={e.d} stroke={INK} strokeWidth={20} /><path d={e.d} stroke={e.color ?? '#ff9f1c'} strokeWidth={9} /></g>,
+  rack: (_e, t) => <g {...st(8)}><rect x={-120} y={-520} width={240} height={520} fill="#2d3340" />{Array.from({length: 7}, (_, j) => <g key={j}><path d={`M-96 ${-484 + j * 70} H96 v44 H-96Z`} fill="#454f63" strokeWidth={5} /><rect x={-80} y={-474 + j * 70} width={34} height={24} fill="#76b900" strokeWidth={3} />{[0, 1, 2].map((q) => <circle key={q} cx={20 + q * 26} cy={-462 + j * 70} r={7} fill={(j + q + Math.floor(t * 5)) % 3 ? '#76b900' : '#26301c'} stroke="none" />)}</g>)}</g>,
   // the two images of the video: box = cash, gum = value
-  dbox: (e, _t, _k, v) => <Box v={v} text={e.text} />,
+  dbox: (e, _t, _k, v) => <Box v={v} text={e.text} s={e.size} />,
   lid: (e) => <Vault text={e.text} />,
   gum: (e, t, _k, r) => { if (r < 3) return null; const q = 1 + 0.015 * Math.sin(t * 6), nk = Math.min(e.w ?? 90, r * 0.55), cx = r + nk, cy = -r * 0.12; return (
     <g><path d={`M0 -5 Q${nk * 0.8} ${-r * 0.06 - 4} ${cx - r * 0.86} ${cy - r * 0.5} V${cy + r * 0.5} Q${nk * 0.8} ${r * 0.06 + 4} 0 6Z`} fill={PINK} stroke={PINKD} strokeWidth={Math.min(12, 4 + r * 0.03)} />
@@ -124,7 +130,7 @@ export const EXT: Record<string, (e: El, t: number, k: number, v: number, v2: nu
   // money
   coin: (e) => <g {...st(7)}><circle r={(e.w ?? 60) / 2} fill="#ffd23f" /><circle r={(e.w ?? 60) / 2 - 10} fill="none" strokeWidth={3} opacity={0.5} /><T s={(e.w ?? 60) * 0.55} y={(e.w ?? 60) * 0.19}>{e.text ?? '$'}</T></g>,
   notes: (e, t) => { // n notes fly from here to `to`, one after the other over dur (loop if dash)
-    const [x2, y2] = e.to ?? [600, -200], n = e.n ?? 8, D = e.dur ?? 2; return <>{Array.from({length: n}, (_, i) => { let u = (t - e.at - (i / n) * D) / 0.9; if (e.dash) u = ((u % (D / 0.9)) + D / 0.9) % (D / 0.9); if (u < 0 || u > 1) return null; const sp = (rn(i) - 0.5) * 120; return <Note key={i} x={x2 * u} y={y2 * u - 220 * u * (1 - u) + sp * u} r={i * 40 + 200 * u} s={e.size ?? 1} />; })}</>; },
+    const [x2, y2] = e.to ?? [600, -200], n = e.n ?? 8, D = e.dur ?? 2; return <>{Array.from({length: n}, (_, i) => { let u = (t - e.at - (i / n) * D) / 0.9; if (e.dash) u = ((u % (D / 0.9)) + D / 0.9) % (D / 0.9); if (u < 0 || u > 1) return null; const sp = (rn(i) - 0.5) * 120; const kd = e.sub === 'mix' ? ['book', 'pic', 'note'][i % 3] : e.sub, X = x2 * u, Y = y2 * u - 220 * u * (1 - u) + sp * u; return kd === 'book' || kd === 'pic' ? <g key={i} transform={`translate(${X} ${Y}) rotate(${i * 40 + 160 * u}) scale(${e.size ?? 1})`}>{kd === 'book' ? <Book c={['#e2574c', '#4d7fb8', '#3aa17e', '#f7c56b'][i % 4]} /> : <Pic />}</g> : <Note key={i} x={X} y={Y} r={i * 40 + 200 * u} s={e.size ?? 1} />; })}</>; },
   bigbill: (e) => { const w = e.w ?? 300, h = w * 0.48; return <g {...st(8)}><path d={`M${-w / 2} ${-h / 2 + 4} L${w / 2} ${-h / 2} L${w / 2 - 3} ${h / 2} L${-w / 2 + 3} ${h / 2 + 3}Z`} fill={e.fill ?? '#a9deb0'} /><path d={`M${-w / 2 + 16} ${-h / 2 + 18} H${w / 2 - 16} V${h / 2 - 14} H${-w / 2 + 16}Z`} fill="none" strokeWidth={4} opacity={0.5} /><Lines text={e.text ?? '$1'} s={e.size ?? h * 0.55} /></g>; },
   cheque: (e) => <g {...st(9)}><path d="M-330 -136 L332 -142 L328 138 L-326 142Z" fill="#f3fbe9" /><path d="M-290 -92 H-60 M-290 70 H-120 M90 84 q30 -40 56 -4 q24 30 50 -14 q20 -20 60 10" fill="none" strokeWidth={6} opacity={0.6} /><T s={104} y={34}>{e.text}</T></g>,
   counter: (e, _t, _k, v) => { const s = e.size ?? 120, tx = (e.text ?? '$#').replace('#', fmt(v, e.n ?? 0)), w = e.w ?? 900; return <g {...st(10)}><path d={`M${-w / 2} ${-s * 0.85} L${w / 2} ${-s * 0.9} L${w / 2 - 4} ${s * 0.85} L${-w / 2 + 4} ${s * 0.88}Z`} fill="#1d2433" /><T s={s} y={s * 0.36} c="#ff5a4d">{tx}</T>{e.sub && <T s={s * 0.36} y={s * 1.4} c="#fff" o={9}>{e.sub}</T>}</g>; },
@@ -133,7 +139,7 @@ export const EXT: Record<string, (e: El, t: number, k: number, v: number, v2: nu
   // signs and labels
   label: (e) => { const s = e.size ?? 30, w = Math.max(...(e.text ?? '').split('\n').map((l) => l.length)) * s * 0.56 + 44, n = (e.text ?? '').split('\n').length; return <g><path d={`M${-w / 2} ${-n * s * 0.72 - 4} L${w / 2} ${-n * s * 0.72 - 8} L${w / 2 - 3} ${n * s * 0.72 + 6} L${-w / 2 + 3} ${n * s * 0.72 + 3}Z`} fill={e.fill ?? '#fffaf0'} {...st(5)} /><Lines text={e.text} s={s} /></g>; },
   sign: (e) => { const w = e.w ?? 420, h = e.h ?? 130; return <g transform={`rotate(${e.rot ?? -1.5})`} {...st(8)}><path d={`M${-w / 2} ${-h / 2 + 4} L${w / 2} ${-h / 2} L${w / 2 - 4} ${h / 2} L${-w / 2 + 4} ${h / 2 - 3}Z`} fill={e.fill ?? '#fff8e6'} /><Lines text={e.text} s={e.size ?? 48} c={e.color} y={e.sub ? -h * 0.13 : 0} />{e.sub && <T s={(e.size ?? 48) * 0.62} y={h * 0.36} c={e.color}>{e.sub}</T>}</g>; },
-  post2: (e) => { const w = e.w ?? 380, y = -(e.h ?? 420); return <g {...st(8)}><path d={`M-14 0 V${y - 40} H14 V0Z`} fill="#8a5a34" /><path d={e.flip ? `M${-w / 2} ${y - 60} H${w / 2} L${w / 2 + 60} ${y} L${w / 2} ${y + 60} H${-w / 2}Z` : `M${w / 2} ${y - 60} H${-w / 2} L${-w / 2 - 60} ${y} L${-w / 2} ${y + 60} H${w / 2}Z`} fill={e.fill ?? '#fff8e6'} /><g transform={e.flip ? 'scale(-1 1)' : undefined}><g transform={e.flip ? 'scale(-1 1)' : undefined}><Lines text={e.text} s={e.size ?? 44} y={y} /></g></g></g>; },
+  post2: (e) => { const w = e.w ?? 380, y = -(e.h ?? 420); return <g {...st(8)}><path d={`M-14 0 V${y - 40} H14 V0Z`} fill="#8a5a34" /><path d={`M${w / 2} ${y - 60} H${-w / 2} L${-w / 2 - 60} ${y} L${-w / 2} ${y + 60} H${w / 2}Z`} fill={e.fill ?? '#fff8e6'} /><g transform={e.flip ? 'scale(-1 1)' : undefined}><Lines text={e.text} s={e.size ?? 44} y={y} /></g></g>; },
   day: (e) => <g {...st(8)}><rect x={-170} y={-120} width={340} height={270} fill="#fff" /><path d="M-170 -120 H170 V-44 H-170Z" fill="#e2574c" />{[-90, 90].map((x) => <path key={x} d={`M${x} -146 V-98`} strokeWidth={14} />)}<T s={34} y={-68} c="#fff">{e.sub ?? 'NOVEMBER 2023'}</T><T s={e.size ?? 66} y={74}>{e.text}</T></g>,
   tag: (e) => { const s = e.size ?? 54, w = (e.text ?? '').length * s * 0.62 + 70; return <g {...st(7)}><path d={`M0 0 Q14 -36 44 -34`} fill="none" /><g transform="translate(40 -34) rotate(8)"><path d={`M0 0 L34 ${-s * 0.75} H${w} V${s * 0.75} H34Z`} fill={e.fill ?? '#ffd23f'} /><circle cx={30} cy={0} r={8} fill="#fff" strokeWidth={5} /><T s={s} x={w / 2 + 20} y={s * 0.35}>{e.text}</T></g></g>; },
   // restaurant
