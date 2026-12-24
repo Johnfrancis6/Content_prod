@@ -1,4 +1,4 @@
-# 007-asml — handover (V3 approved, 20 lines being reworded, 2026-12-24)
+# 007-asml — handover (script v7 and voice v3 done, animatic v3, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -8,17 +8,17 @@ Reading: v3 blocks A, B, C, then the picture of block D; **stop at the choice of
 Taste from 006: everyday comparison as hook; humour in the words; for the scenes, offer him a first draft to correct, do not assume it. Read D-110 to D-119.
 Limits: French with Franco; files in English; branch `claude/zealous-hopper-deag6z` only, no pull request, `git pull --rebase` before each push; write only in `videos/007-asml/`, its research notes and the shared files a step needs; never touch 003, 004, 006, do not work on 005; no paid tool; no secret in the repo; heavy files on Drive + `media.json`.
 
-2026-12-24 (N0045, V3): « Valider, moins de pop ». A change of style comes later, not in this video.
+2026-12-24 (N0045, V3): « Valider, moins de pop ». (N0046): « adapter la redaction a un recit sans sons. Une narration captivante, des partie expliquer clairement ».
 
 ## Done
-- P, V1, V2, V3, script v6, English voice approved. Current voice **v2** (1,066 s); he never chose between pauses v1 and v2: v2 stays unless he says otherwise.
-- **Animatic v2** (direction only, not rendered: it will be rendered with the new lines; v1 is on Drive): 280 shots, script, voice and cuts of v1; pops 553 → 56 (`05_production/direction/calm.py`, key figures only), effects 523 → 353.
+- P, V1, V2, V3 approved. **Script v7**: 20 lines reworded for a story without sound (N0046, his OK « Valider les 20 phrases », 2026-12-24), 157 unchanged. French spoken text updated (`script_fr_voice.md` and the Google Doc).
+- **Voice v3**: 1,096 s (18 min 16 s), only these 20 lines re-voiced, pauses in `rhythm.txt`; takes on Drive `04_audio/takes/` (`n46_*`, `rhythm_v3`). Whisper writes "Simon" for "Cymer" (L05.02.01), as in the approved voice.
+- **Animatic v3** 540p: 283 shots, calm arrivals (0.5 s, `calm.py`), pops on key figures only. E7 pass; no text cut; 4 stretches of 3.1–3.2 s without an event. Seen on frames, never listened to.
 - Direction: `05_production/direction/s01.py` … `s15.py`. Own objects: `system/remotion/src/v3/ext007.tsx`; 006 unchanged.
-- E7 pass; no text cut; no event later than 0.10 s after its word; 4 stretches of 3.1–3.2 s without an event, kept. Seen on frames, never listened to.
 
 ## Next step
-1. **N0046** (Franco, 2026-12-24: « adapter la redaction a un recit sans sons. Une narration captivante, des partie expliquer clairement »): 20 lines rewritten in `views/narration_sans_son_fr.md`, waiting for his OK. Then: `script.md` + French text, voice of these lines only, `rhythm.txt`, `word_times.py`, move the direction of their blocks, one animatic v3 with the calm arrivals.
-2. No sound work: he may want the voice alone, or voice with soft music (asked in the coordination session). Keep the temporary effects, place nothing new.
+1. Animatic v3 (`media.json`): he looks at it (link in `views/V3_review_fr.md`).
+2. No sound work: voice alone, or voice with soft music? Asked in the coordination session, no answer yet. The temporary effects stay in the animatic; place nothing new.
 3. Then "007-asml · D 1" (`docs/v3/blocks/D.md`): final picture 1080p, same shot list, no new pops. He publishes himself; 006 and 007 do not wait for each other.
 4. French voice only after his OK on the French text.
 

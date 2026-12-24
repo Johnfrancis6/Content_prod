@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "script_version": 6,
+ "script_version": 7,
  "date": "2026-12-24",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
  "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
@@ -17,7 +17,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L01.01.01.wav",
+   "take_file": "rhythm_v3/L01.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -45,7 +45,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L01.01.02.wav",
+   "take_file": "rhythm_v3/L01.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -73,7 +73,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L01.02.01.wav",
+   "take_file": "rhythm_v3/L01.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -101,7 +101,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L01.02.02.wav",
+   "take_file": "rhythm_v3/L01.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -129,7 +129,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L01.03.01.wav",
+   "take_file": "rhythm_v3/L01.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -157,7 +157,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L01.03.02.wav",
+   "take_file": "rhythm_v3/L01.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -185,7 +185,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L01.03.03.wav",
+   "take_file": "rhythm_v3/L01.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -213,7 +213,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.01.01.wav",
+   "take_file": "rhythm_v3/L02.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -241,7 +241,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.01.02.wav",
+   "take_file": "rhythm_v3/L02.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -269,7 +269,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.01.03.wav",
+   "take_file": "rhythm_v3/L02.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -297,7 +297,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.02.01.wav",
+   "take_file": "rhythm_v3/L02.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -319,27 +319,27 @@
    "id": "L02.02.02",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about fourteen times shorter. It's called E-U-V, for extreme ultraviolet.",
-   "spoken": "A chip is a tiny city, and light draws the streets. Light travels in waves, and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about fourteen times shorter. It's called E-U-V, for extreme ultraviolet.",
+   "text": "A chip is a tiny city, and light draws the streets. But light travels in waves. A long wave draws like a fat marker. A short wave draws like a fine pen. The older machines have the marker. This one's wave is about fourteen times shorter. That's the fine pen. It's called E-U-V, for extreme ultraviolet.",
+   "spoken": "A chip is a tiny city, and light draws the streets. But light travels in waves. A long wave draws like a fat marker. A short wave draws like a fine pen. The older machines have the marker. This one's wave is about fourteen times shorter. That's the fine pen. It's called E-U-V, for extreme ultraviolet.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.02.02.wav",
+   "take_file": "rhythm_v3/L02.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.0
+     "f0_ratio": 0.989
     }
    ],
-   "duration_s": 15.257,
-   "words_per_s": 2.95,
-   "heard": "A chip is a tiny city and light draws the streets. Light travels in waves and the shorter the wave, the finer the pen. The older machines draw with a marker. This one's wave is about 14 times shorter. It's called EUV for extreme ultraviolet.",
+   "duration_s": 18.687,
+   "words_per_s": 3.0,
+   "heard": "A chip is a tiny city, and light draws the streets. But light travels in waves. A long wave draws like a fat marker. A short wave draws like a fine pen. The older machines have the marker. This one's wave is about 14 times shorter. That's the fine pen. It's called EUV for extreme ultraviolet.",
    "wer": 0.0,
-   "f0_ratio": 1.0,
-   "end_db": -44.2,
+   "f0_ratio": 0.989,
+   "end_db": -39.4,
    "retake": false,
    "status": "ok"
   },
@@ -353,7 +353,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.02.03.wav",
+   "take_file": "rhythm_v3/L02.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -381,7 +381,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.02.04.wav",
+   "take_file": "rhythm_v3/L02.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -409,7 +409,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.01.wav",
+   "take_file": "rhythm_v3/L02.03.01.wav",
    "seed": 1237,
    "candidates": [
     {
@@ -438,7 +438,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.02.wav",
+   "take_file": "rhythm_v3/L02.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -477,7 +477,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.03.wav",
+   "take_file": "rhythm_v3/L02.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -506,7 +506,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.03.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.02.wav",
+   "take_file": "rhythm_v3/L02.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -545,7 +545,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.03.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.05.wav",
+   "take_file": "rhythm_v3/L02.03.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -574,7 +574,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.03.06.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.06.wav",
+   "take_file": "rhythm_v3/L02.03.06.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -603,7 +603,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.03.07.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.07.wav",
+   "take_file": "rhythm_v3/L02.03.07.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -631,7 +631,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.04.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.04.01.wav",
+   "take_file": "rhythm_v3/L02.04.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -659,7 +659,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.04.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.04.02.wav",
+   "take_file": "rhythm_v3/L02.04.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -687,7 +687,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L02.04.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.04.03.wav",
+   "take_file": "rhythm_v3/L02.04.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -715,7 +715,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.01.01.wav",
+   "take_file": "rhythm_v3/L03.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -743,7 +743,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.01.02.wav",
+   "take_file": "rhythm_v3/L03.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -771,7 +771,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.01.03.wav",
+   "take_file": "rhythm_v3/L03.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -799,7 +799,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.01.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.01.04.wav",
+   "take_file": "rhythm_v3/L03.01.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -827,7 +827,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.02.01.wav",
+   "take_file": "rhythm_v3/L03.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -855,7 +855,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.02.02.wav",
+   "take_file": "rhythm_v3/L03.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -884,7 +884,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.02.03.wav",
+   "take_file": "rhythm_v3/L03.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -913,7 +913,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.02.04.wav",
+   "take_file": "rhythm_v3/L03.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -942,7 +942,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.02.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.02.05.wav",
+   "take_file": "rhythm_v3/L03.02.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -971,7 +971,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.03.01.wav",
+   "take_file": "rhythm_v3/L03.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -999,7 +999,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.03.02.wav",
+   "take_file": "rhythm_v3/L03.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1027,7 +1027,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.03.03.wav",
+   "take_file": "rhythm_v3/L03.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1055,7 +1055,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.03.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.03.04.wav",
+   "take_file": "rhythm_v3/L03.03.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1083,7 +1083,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.04.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.04.01.wav",
+   "take_file": "rhythm_v3/L03.04.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1111,7 +1111,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.04.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.04.02.wav",
+   "take_file": "rhythm_v3/L03.04.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1139,7 +1139,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L03.04.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L03.04.03.wav",
+   "take_file": "rhythm_v3/L03.04.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1161,41 +1161,13 @@
    "id": "L04.01.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
-   "spoken": "Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
+   "text": "How do you get light out of metal? Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
+   "spoken": "How do you get light out of metal? Let's shrink Bob, and go inside. Here comes a drop of molten tin, far thinner than a hair.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.01.01.wav",
-   "seed": 1235,
-   "candidates": [
-    {
-     "seed": 1235,
-     "wer": 0.0,
-     "f0_ratio": 0.966
-    }
-   ],
-   "duration_s": 5.479,
-   "words_per_s": 3.29,
-   "heard": "Let's shrink bob and go inside. Here comes a drop of molten tin far thinner than a hair.",
-   "wer": 0.0,
-   "f0_ratio": 0.966,
-   "end_db": -55.5,
-   "retake": false,
-   "status": "ok"
-  },
-  {
-   "id": "L04.01.02",
-   "speaker": "NARRATOR",
-   "tone": "calm",
-   "text": "First laser hit: the drop goes flat, like a pancake. Second hit: it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
-   "spoken": "First laser hit: the drop goes flat, like a pancake. Second hit: it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
-   "ref_clip": "NARRATOR_calm.mp3",
-   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-   "file": "audio/lines/L04.01.02.wav",
-   "take": 1,
-   "take_file": "rhythm_v2/L04.01.02.wav",
+   "take_file": "rhythm_v3/L04.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1204,12 +1176,40 @@
      "f0_ratio": 0.972
     }
    ],
-   "duration_s": 9.297,
-   "words_per_s": 3.12,
-   "heard": "First laser hit, the drop goes flat like a pancake. Second hit, it explodes into a ball of gas nearly 40 times hotter than the surface of the sun.",
+   "duration_s": 7.815,
+   "words_per_s": 3.33,
+   "heard": "How do you get light out of metal? Let's shrink bob and go inside. Here comes a drop of molten tin, far thinner than a hair.",
    "wer": 0.0,
    "f0_ratio": 0.972,
-   "end_db": -44.7,
+   "end_db": -38.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A laser hits it once, and the drop goes flat, like a pancake. The laser hits it again. This time, it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
+   "spoken": "A laser hits it once, and the drop goes flat, like a pancake. The laser hits it again. This time, it explodes into a ball of gas, nearly forty times hotter than the surface of the Sun.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "rhythm_v3/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 10.787,
+   "words_per_s": 3.43,
+   "heard": "A laser hits it once, and the drop goes flat, like a pancake. The laser hits it again. This time, it explodes into a ball of gas, nearly 40 times hotter than the surface of the sun.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -42.4,
    "retake": false,
    "status": "ok"
   },
@@ -1223,7 +1223,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.01.03.wav",
+   "take_file": "rhythm_v3/L04.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1245,28 +1245,28 @@
    "id": "L04.02.01",
    "speaker": "NARRATOR",
    "tone": "question",
-   "text": "Easy enough? Now do it at full speed.",
-   "spoken": "Easy enough? Now do it at full speed.",
+   "text": "Easy enough? Now do it at full speed. Bob tries to count the drops.",
+   "spoken": "Easy enough? Now do it at full speed. Bob tries to count the drops.",
    "ref_clip": "NARRATOR_question.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.02.01.wav",
-   "seed": 1235,
+   "take_file": "rhythm_v3/L04.02.01.wav",
+   "seed": 1236,
    "candidates": [
     {
-     "seed": 1235,
+     "seed": 1236,
      "wer": 0.0,
-     "f0_ratio": 1.078
+     "f0_ratio": 1.006
     }
    ],
-   "duration_s": 2.788,
-   "words_per_s": 2.87,
-   "heard": "Easy enough, now do it at full speed.",
+   "duration_s": 4.566,
+   "words_per_s": 3.07,
+   "heard": "Easy enough, now do it at full speed. Bob tries to count the drops.",
    "wer": 0.0,
-   "f0_ratio": 1.078,
-   "end_db": -66.4,
-   "retake": false,
+   "f0_ratio": 1.006,
+   "end_db": -68.1,
+   "retake": true,
    "status": "ok"
   },
   {
@@ -1279,7 +1279,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.02.02.wav",
+   "take_file": "rhythm_v3/L04.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1308,7 +1308,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.02.03.wav",
+   "take_file": "rhythm_v3/L04.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1330,28 +1330,28 @@
    "id": "L04.02.04",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "Miss a few, and it gets dark. No pressure.",
-   "spoken": "Miss a few, and it gets dark. No pressure.",
+   "text": "One drop, two hits, one flash. That's the whole trick. Miss a few, and it gets dark. No pressure.",
+   "spoken": "One drop, two hits, one flash. That's the whole trick. Miss a few, and it gets dark. No pressure.",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.02.04.wav",
-   "seed": 1235,
+   "take_file": "rhythm_v3/L04.02.04.wav",
+   "seed": 1236,
    "candidates": [
     {
-     "seed": 1235,
+     "seed": 1236,
      "wer": 0.0,
-     "f0_ratio": 1.126
+     "f0_ratio": 1.091
     }
    ],
-   "duration_s": 2.981,
-   "words_per_s": 3.02,
-   "heard": "miss a few and it gets dark, no pressure.",
+   "duration_s": 7.27,
+   "words_per_s": 2.61,
+   "heard": "One drop, two hits, one flash. That's the whole trick. Miss a few, and it gets dark. No pressure.",
    "wer": 0.0,
-   "f0_ratio": 1.126,
-   "end_db": -32.5,
-   "retake": false,
+   "f0_ratio": 1.091,
+   "end_db": -18.5,
+   "retake": true,
    "status": "ok"
   },
   {
@@ -1364,7 +1364,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.03.01.wav",
+   "take_file": "rhythm_v3/L04.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1392,7 +1392,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.03.02.wav",
+   "take_file": "rhythm_v3/L04.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1420,7 +1420,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.03.03.wav",
+   "take_file": "rhythm_v3/L04.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1448,7 +1448,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.04.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.04.01.wav",
+   "take_file": "rhythm_v3/L04.04.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1476,7 +1476,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.04.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.04.02.wav",
+   "take_file": "rhythm_v3/L04.04.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1504,7 +1504,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L04.04.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L04.04.03.wav",
+   "take_file": "rhythm_v3/L04.04.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1532,7 +1532,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.01.01.wav",
+   "take_file": "rhythm_v3/L05.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1560,7 +1560,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.01.02.wav",
+   "take_file": "rhythm_v3/L05.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1588,7 +1588,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.01.03.wav",
+   "take_file": "rhythm_v3/L05.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1610,27 +1610,27 @@
    "id": "L05.02.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked promising.",
-   "spoken": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked promising.",
+   "text": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked so promising that the team thought:",
+   "spoken": "By then, ASML has already bet on a better lamp, from a company called Cymer, in San Diego. The first tests looked so promising that the team thought:",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.02.01.wav",
-   "seed": 1236,
+   "take_file": "rhythm_v3/L05.02.01.wav",
+   "seed": 1237,
    "candidates": [
     {
-     "seed": 1236,
-     "wer": 0.043,
-     "f0_ratio": 0.955
+     "seed": 1237,
+     "wer": 0.036,
+     "f0_ratio": 1.0
     }
    ],
-   "duration_s": 8.208,
-   "words_per_s": 2.8,
-   "heard": "By then, ASML has already bet on a better lamp from a company called Simon in San Diego. The first tests looked promising.",
-   "wer": 0.043,
-   "f0_ratio": 0.955,
-   "end_db": -63.5,
+   "duration_s": 8.651,
+   "words_per_s": 3.24,
+   "heard": "By then, ASML has already bet on a better lamp, from a company called Simon in San Diego. The first tests looked so promising that the team thought",
+   "wer": 0.036,
+   "f0_ratio": 1.0,
+   "end_db": -35.1,
    "retake": true,
    "status": "flagged"
   },
@@ -1644,7 +1644,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.02.02.wav",
+   "take_file": "rhythm_v3/L05.02.02.wav",
    "seed": 1237,
    "candidates": [
     {
@@ -1673,7 +1673,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.02.03.wav",
+   "take_file": "rhythm_v3/L05.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1701,7 +1701,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.02.04.wav",
+   "take_file": "rhythm_v3/L05.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1730,7 +1730,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.02.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.02.05.wav",
+   "take_file": "rhythm_v3/L05.02.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1752,27 +1752,27 @@
    "id": "L05.03.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "The wall had a number: two hundred and fifty watts. That's enough light to run a chip factory at a decent speed. It took them until 2017.",
-   "spoken": "The wall had a number: two hundred and fifty watts. That's enough light to run a chip factory at a decent speed. It took them until twenty seventeen.",
+   "text": "So how much light is enough? Two hundred and fifty watts. With that, a chip factory runs at a decent speed. It took them until 2017.",
+   "spoken": "So how much light is enough? Two hundred and fifty watts. With that, a chip factory runs at a decent speed. It took them until twenty seventeen.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.03.01.wav",
+   "take_file": "rhythm_v3/L05.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.122
+     "f0_ratio": 1.041
     }
    ],
-   "duration_s": 8.12,
-   "words_per_s": 3.33,
-   "heard": "The wall had a number, 250 watts. That's enough light to run a chip factory at a decent speed. It took them until 2017.",
+   "duration_s": 8.794,
+   "words_per_s": 2.96,
+   "heard": "So how much light is enough? 250 watts. With that, a chip factory runs at a decent speed. It took them until 2017.",
    "wer": 0.0,
-   "f0_ratio": 1.122,
-   "end_db": -61.0,
+   "f0_ratio": 1.041,
+   "end_db": -13.2,
    "retake": false,
    "status": "ok"
   },
@@ -1786,7 +1786,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.03.02.wav",
+   "take_file": "rhythm_v3/L05.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1814,7 +1814,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.03.03.wav",
+   "take_file": "rhythm_v3/L05.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1842,7 +1842,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L05.03.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L05.03.04.wav",
+   "take_file": "rhythm_v3/L05.03.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1870,7 +1870,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.01.01.wav",
+   "take_file": "rhythm_v3/L06.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1898,7 +1898,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.01.02.wav",
+   "take_file": "rhythm_v3/L06.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1926,7 +1926,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.01.03.wav",
+   "take_file": "rhythm_v3/L06.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -1948,27 +1948,27 @@
    "id": "L06.02.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Let's play. Two lanes, ten mirrors each. On the left, mirrors that send back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
-   "spoken": "Let's play. Two lanes, ten mirrors each. On the left, mirrors that send back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+   "text": "Let's play. Send a hundred rays of light down two lanes, with ten mirrors in each. On the left, every mirror sends back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+   "spoken": "Let's play. Send a hundred rays of light down two lanes, with ten mirrors in each. On the left, every mirror sends back seventy percent, about the best physics allows. On the right, sixty-five. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.02.01.wav",
+   "take_file": "rhythm_v3/L06.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.006
+     "f0_ratio": 0.906
     }
    ],
-   "duration_s": 15.477,
-   "words_per_s": 2.65,
-   "heard": "Let's play. Two lanes, 10 mirrors each. On the left, mirrors that send back 70% about the best physics allows. On the right, 65. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
+   "duration_s": 16.732,
+   "words_per_s": 2.99,
+   "heard": "Let's play. Send a hundred rays of light down two lanes with ten mirrors in each. On the left, every mirror sends back 70% about the best physics allows. On the right, 65. That's what a Chinese institute has reportedly reached. We don't know if Bob has those.",
    "wer": 0.0,
-   "f0_ratio": 1.006,
-   "end_db": -18.8,
+   "f0_ratio": 0.906,
+   "end_db": -18.7,
    "retake": false,
    "status": "ok"
   },
@@ -1982,7 +1982,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.02.02.wav",
+   "take_file": "rhythm_v3/L06.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2004,27 +2004,27 @@
    "id": "L06.02.03",
    "speaker": "NARRATOR",
    "tone": "tension",
-   "text": "But every mirror takes its cut from what's left. Bounce. Bounce. Bounce.",
-   "spoken": "But every mirror takes its cut from what's left. Bounce. Bounce. Bounce.",
+   "text": "But every mirror takes its cut from what's left. Then the next one does. And the next.",
+   "spoken": "But every mirror takes its cut from what's left. Then the next one does. And the next.",
    "ref_clip": "NARRATOR_tension.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.02.03.wav",
+   "take_file": "rhythm_v3/L06.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.966
+     "f0_ratio": 1.053
     }
    ],
-   "duration_s": 5.475,
-   "words_per_s": 2.19,
-   "heard": "but every mirror takes its cut from what's left. Bounce, bounce, bounce.",
+   "duration_s": 5.159,
+   "words_per_s": 3.3,
+   "heard": "but every mirror takes its cut from what's left. Then the next one does. And the next.",
    "wer": 0.0,
-   "f0_ratio": 0.966,
-   "end_db": -13.0,
+   "f0_ratio": 1.053,
+   "end_db": -41.8,
    "retake": false,
    "status": "ok"
   },
@@ -2032,27 +2032,27 @@
    "id": "L06.02.04",
    "speaker": "NARRATOR",
    "tone": "reveal",
-   "text": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
-   "spoken": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
+   "text": "Ten mirrors later, the left lane has almost three rays left. The right lane, barely more than one.",
+   "spoken": "Ten mirrors later, the left lane has almost three rays left. The right lane, barely more than one.",
    "ref_clip": "NARRATOR_reveal.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.02.04.wav",
+   "take_file": "rhythm_v3/L06.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.896
+     "f0_ratio": 0.906
     }
    ],
-   "duration_s": 7.27,
-   "words_per_s": 2.89,
-   "heard": "Ten mirrors later, out of a hundred rays, the left lane keeps almost three. The right lane, barely more than one.",
+   "duration_s": 6.633,
+   "words_per_s": 2.71,
+   "heard": "Ten mirrors later, the left lane has almost three rays left. The right lane, barely more than one.",
    "wer": 0.0,
-   "f0_ratio": 0.896,
-   "end_db": -18.6,
+   "f0_ratio": 0.906,
+   "end_db": -26.9,
    "retake": false,
    "status": "ok"
   },
@@ -2060,28 +2060,28 @@
    "id": "L06.02.05",
    "speaker": "NARRATOR",
    "tone": "reveal",
-   "text": "Five little points. Less than half the light.",
-   "spoken": "Five little points. Less than half the light.",
+   "text": "Five little points lost at each mirror. And at the end, less than half the light.",
+   "spoken": "Five little points lost at each mirror. And at the end, less than half the light.",
    "ref_clip": "NARRATOR_reveal.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.02.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.02.05.wav",
-   "seed": 1235,
+   "take_file": "rhythm_v3/L06.02.05.wav",
+   "seed": 1236,
    "candidates": [
     {
-     "seed": 1235,
+     "seed": 1236,
      "wer": 0.0,
-     "f0_ratio": 0.977
+     "f0_ratio": 0.96
     }
    ],
-   "duration_s": 2.88,
-   "words_per_s": 2.78,
-   "heard": "5 little points, less than half the light.",
+   "duration_s": 4.519,
+   "words_per_s": 3.54,
+   "heard": "5 little points lost at each mirror and at the end less than half the light.",
    "wer": 0.0,
-   "f0_ratio": 0.977,
-   "end_db": -64.0,
-   "retake": false,
+   "f0_ratio": 0.96,
+   "end_db": -22.6,
+   "retake": true,
    "status": "ok"
   },
   {
@@ -2094,7 +2094,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.02.06.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L06.02.06.wav",
+   "take_file": "rhythm_v3/L06.02.06.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2116,27 +2116,27 @@
    "id": "L07.01.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months.",
-   "spoken": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months.",
+   "text": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months. You can imagine ASML on the phone.",
+   "spoken": "Meet Zeiss, in Germany. The only supplier of the mirrors in ASML's E-U-V machines. A single one takes months. You can imagine ASML on the phone.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.01.01.wav",
+   "take_file": "rhythm_v3/L07.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.906
+     "f0_ratio": 0.991
     }
    ],
-   "duration_s": 7.97,
-   "words_per_s": 2.38,
-   "heard": "Meet Zeiss in Germany, the only supplier of the mirrors in ASML's EUV machines. A single one takes months.",
+   "duration_s": 9.902,
+   "words_per_s": 2.63,
+   "heard": "Meet Zeiss in Germany, the only supplier of the mirrors in ASML's EUV machines. A single one takes months. You can imagine ASML on the phone.",
    "wer": 0.0,
-   "f0_ratio": 0.906,
-   "end_db": -45.7,
+   "f0_ratio": 0.991,
+   "end_db": -41.5,
    "retake": false,
    "status": "ok"
   },
@@ -2150,7 +2150,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.01.02.wav",
+   "take_file": "rhythm_v3/L07.01.02.wav",
    "seed": 1237,
    "candidates": [
     {
@@ -2184,7 +2184,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L02.03.02.wav",
+   "take_file": "rhythm_v3/L02.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2223,7 +2223,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.01.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.01.04.wav",
+   "take_file": "rhythm_v3/L07.01.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2251,7 +2251,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.01.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.01.02.wav",
+   "take_file": "rhythm_v3/L07.01.02.wav",
    "seed": 1237,
    "candidates": [
     {
@@ -2285,7 +2285,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.01.06.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.01.06.wav",
+   "take_file": "rhythm_v3/L07.01.06.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2314,7 +2314,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.02.01.wav",
+   "take_file": "rhythm_v3/L07.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2342,7 +2342,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.02.02.wav",
+   "take_file": "rhythm_v3/L07.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2370,7 +2370,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.02.03.wav",
+   "take_file": "rhythm_v3/L07.02.03.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2398,7 +2398,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.02.04.wav",
+   "take_file": "rhythm_v3/L07.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2426,7 +2426,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.03.01.wav",
+   "take_file": "rhythm_v3/L07.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2454,7 +2454,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.03.02.wav",
+   "take_file": "rhythm_v3/L07.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2482,7 +2482,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.03.03.wav",
+   "take_file": "rhythm_v3/L07.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2511,7 +2511,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.03.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.03.04.wav",
+   "take_file": "rhythm_v3/L07.03.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2539,7 +2539,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.04.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.04.01.wav",
+   "take_file": "rhythm_v3/L07.04.01.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2567,7 +2567,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.04.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.04.02.wav",
+   "take_file": "rhythm_v3/L07.04.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2595,7 +2595,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.04.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.04.03.wav",
+   "take_file": "rhythm_v3/L07.04.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2623,7 +2623,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L07.04.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L07.04.04.wav",
+   "take_file": "rhythm_v3/L07.04.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2645,27 +2645,27 @@
    "id": "L08.01.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "Japan, 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
-   "spoken": "Japan, nineteen eighty-five. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+   "text": "So where do the years begin? In Japan, in 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+   "spoken": "So where do the years begin? In Japan, in nineteen eighty-five. A researcher has just printed an image with this kind of light, bounced off mirrors.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.01.01.wav",
+   "take_file": "rhythm_v3/L08.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.006
+     "f0_ratio": 0.977
     }
    ],
-   "duration_s": 6.631,
-   "words_per_s": 2.87,
-   "heard": "Japan, 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
+   "duration_s": 9.009,
+   "words_per_s": 3.0,
+   "heard": "So where do the years begin? In Japan, in 1985. A researcher has just printed an image with this kind of light, bounced off mirrors.",
    "wer": 0.0,
-   "f0_ratio": 1.006,
-   "end_db": -15.7,
+   "f0_ratio": 0.977,
+   "end_db": -21.8,
    "retake": false,
    "status": "ok"
   },
@@ -2679,7 +2679,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.01.02.wav",
+   "take_file": "rhythm_v3/L08.01.02.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2707,7 +2707,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.01.03.wav",
+   "take_file": "rhythm_v3/L08.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2735,7 +2735,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.01.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.01.04.wav",
+   "take_file": "rhythm_v3/L08.01.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2763,7 +2763,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.02.01.wav",
+   "take_file": "rhythm_v3/L08.02.01.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -2791,7 +2791,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.02.02.wav",
+   "take_file": "rhythm_v3/L08.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2820,7 +2820,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.02.03.wav",
+   "take_file": "rhythm_v3/L08.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2848,7 +2848,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.02.04.wav",
+   "take_file": "rhythm_v3/L08.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2876,7 +2876,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.02.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L08.02.05.wav",
+   "take_file": "rhythm_v3/L08.02.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2904,7 +2904,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.01.01.wav",
+   "take_file": "rhythm_v3/L09.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2932,7 +2932,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.01.02.wav",
+   "take_file": "rhythm_v3/L09.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2960,7 +2960,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.02.01.wav",
+   "take_file": "rhythm_v3/L09.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -2988,7 +2988,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.02.02.wav",
+   "take_file": "rhythm_v3/L09.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3017,7 +3017,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.02.03.wav",
+   "take_file": "rhythm_v3/L09.02.03.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3046,7 +3046,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.02.04.wav",
+   "take_file": "rhythm_v3/L09.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3074,7 +3074,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.02.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.02.05.wav",
+   "take_file": "rhythm_v3/L09.02.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3096,27 +3096,27 @@
    "id": "L09.03.01",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "In 1996, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
-   "spoken": "In nineteen ninety-six, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
+   "text": "But ideas cost money, and the money's about to stop. In 1996, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
+   "spoken": "But ideas cost money, and the money's about to stop. In nineteen ninety-six, the US Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around two hundred and fifty million dollars, and opens a sort of private club.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.03.01.wav",
+   "take_file": "rhythm_v3/L09.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.059
+     "f0_ratio": 1.041
     }
    ],
-   "duration_s": 11.741,
-   "words_per_s": 3.24,
-   "heard": "In 1996, the U.S. Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around $250 million and opens a sort of private club.",
+   "duration_s": 14.308,
+   "words_per_s": 3.35,
+   "heard": "But ideas cost money, and the money's about to stop. In 1996, the U.S. Congress votes to stop paying for the research. Intel wants those chips. So with a few others, it puts in around $250 million and opens a sort of private club.",
    "wer": 0.0,
-   "f0_ratio": 1.059,
-   "end_db": -51.6,
+   "f0_ratio": 1.041,
+   "end_db": -24.8,
    "retake": false,
    "status": "ok"
   },
@@ -3124,27 +3124,27 @@
    "id": "L09.03.02",
    "speaker": "NARRATOR",
    "tone": "tension",
-   "text": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ.",
-   "spoken": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ.",
+   "text": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ. Then somebody much smaller comes to the door.",
+   "spoken": "Two giants pull up. Canon is blocked by the American government. They're Japanese, and Washington sees a rival. Nikon stays out too. Refused, or not interested? The accounts differ. Then somebody much smaller comes to the door.",
    "ref_clip": "NARRATOR_tension.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.03.02.wav",
+   "take_file": "rhythm_v3/L09.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.038
+     "f0_ratio": 1.091
     }
    ],
-   "duration_s": 11.038,
-   "words_per_s": 2.63,
-   "heard": "Two giants pull up, cannon is blocked by the American government, their Japanese and Washington sees a rival, Nikon stays out too, refused or not interested, the accounts differ.",
+   "duration_s": 13.291,
+   "words_per_s": 2.78,
+   "heard": "Two giants pull up, cannon is blocked by the American government, their Japanese and Washington sees a rival, Nikon stays out too, refused or not interested, the accounts differ, then somebody much smaller comes to the door.",
    "wer": 0.0,
-   "f0_ratio": 1.038,
-   "end_db": -64.7,
+   "f0_ratio": 1.091,
+   "end_db": -20.7,
    "retake": false,
    "status": "ok"
   },
@@ -3158,7 +3158,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.04.01.wav",
+   "take_file": "rhythm_v3/L09.04.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3187,7 +3187,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.04.02.wav",
+   "take_file": "rhythm_v3/L09.04.02.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3216,7 +3216,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.04.03.wav",
+   "take_file": "rhythm_v3/L09.04.03.wav",
    "seed": 1237,
    "candidates": [
     {
@@ -3245,7 +3245,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.04.04.wav",
+   "take_file": "rhythm_v3/L09.04.04.wav",
    "seed": 1237,
    "candidates": [
     {
@@ -3274,7 +3274,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.04.05.wav",
+   "take_file": "rhythm_v3/L09.04.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3302,7 +3302,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.06.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.04.06.wav",
+   "take_file": "rhythm_v3/L09.04.06.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3330,7 +3330,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L09.04.07.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L09.04.07.wav",
+   "take_file": "rhythm_v3/L09.04.07.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3358,7 +3358,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.01.01.wav",
+   "take_file": "rhythm_v3/L10.01.01.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3386,7 +3386,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.01.02.wav",
+   "take_file": "rhythm_v3/L10.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3414,7 +3414,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.01.03.wav",
+   "take_file": "rhythm_v3/L10.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3442,7 +3442,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.02.01.wav",
+   "take_file": "rhythm_v3/L10.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3464,27 +3464,27 @@
    "id": "L10.02.02",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "Nine more years.",
-   "spoken": "Nine more years.",
+   "text": "Only nine more years, and it'll be in a phone.",
+   "spoken": "Only nine more years, and it'll be in a phone.",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.02.02.wav",
+   "take_file": "rhythm_v3/L10.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.995
+     "f0_ratio": 1.169
     }
    ],
-   "duration_s": 1.094,
-   "words_per_s": 2.74,
-   "heard": "9 more years.",
+   "duration_s": 2.63,
+   "words_per_s": 3.8,
+   "heard": "Only 9 more years and it'll be in a phone.",
    "wer": 0.0,
-   "f0_ratio": 0.995,
-   "end_db": -25.3,
+   "f0_ratio": 1.169,
+   "end_db": -22.3,
    "retake": false,
    "status": "ok"
   },
@@ -3498,7 +3498,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.03.01.wav",
+   "take_file": "rhythm_v3/L10.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3526,7 +3526,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.03.02.wav",
+   "take_file": "rhythm_v3/L10.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3554,7 +3554,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.04.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.04.01.wav",
+   "take_file": "rhythm_v3/L10.04.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3582,7 +3582,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.04.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.04.02.wav",
+   "take_file": "rhythm_v3/L10.04.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3611,7 +3611,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.04.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.04.03.wav",
+   "take_file": "rhythm_v3/L10.04.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3639,7 +3639,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.04.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.04.04.wav",
+   "take_file": "rhythm_v3/L10.04.04.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3667,7 +3667,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.04.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.04.05.wav",
+   "take_file": "rhythm_v3/L10.04.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3696,7 +3696,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L10.04.06.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L10.04.06.wav",
+   "take_file": "rhythm_v3/L10.04.06.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3724,7 +3724,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.01.01.wav",
+   "take_file": "rhythm_v3/L11.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3752,7 +3752,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.01.02.wav",
+   "take_file": "rhythm_v3/L11.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3780,7 +3780,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.01.03.wav",
+   "take_file": "rhythm_v3/L11.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3808,7 +3808,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.01.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.01.04.wav",
+   "take_file": "rhythm_v3/L11.01.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3836,7 +3836,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.01.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.01.05.wav",
+   "take_file": "rhythm_v3/L11.01.05.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -3864,7 +3864,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.01.06.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.01.06.wav",
+   "take_file": "rhythm_v3/L11.01.06.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3892,7 +3892,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.02.01.wav",
+   "take_file": "rhythm_v3/L11.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3920,7 +3920,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.02.02.wav",
+   "take_file": "rhythm_v3/L11.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3948,7 +3948,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.02.03.wav",
+   "take_file": "rhythm_v3/L11.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -3976,7 +3976,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.02.04.wav",
+   "take_file": "rhythm_v3/L11.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4004,7 +4004,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.03.01.wav",
+   "take_file": "rhythm_v3/L11.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4032,7 +4032,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.03.02.wav",
+   "take_file": "rhythm_v3/L11.03.02.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -4060,7 +4060,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.03.03.wav",
+   "take_file": "rhythm_v3/L11.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4088,7 +4088,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.03.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.03.04.wav",
+   "take_file": "rhythm_v3/L11.03.04.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -4117,7 +4117,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L11.03.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L11.03.05.wav",
+   "take_file": "rhythm_v3/L11.03.05.wav",
    "seed": 1236,
    "candidates": [
     {
@@ -4139,27 +4139,27 @@
    "id": "L12.01.01",
    "speaker": "NARRATOR",
    "tone": "reveal",
-   "text": "The machine from before. The one with the marker.",
-   "spoken": "The machine from before. The one with the marker.",
+   "text": "It's the older kind of machine. The one that draws with a marker.",
+   "spoken": "It's the older kind of machine. The one that draws with a marker.",
    "ref_clip": "NARRATOR_reveal.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.01.01.wav",
+   "take_file": "rhythm_v3/L12.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.776
+     "f0_ratio": 1.0
     }
    ],
-   "duration_s": 2.843,
-   "words_per_s": 3.17,
-   "heard": "The machine from before. The one with the marker.",
+   "duration_s": 3.639,
+   "words_per_s": 3.57,
+   "heard": "It's the older kind of machine, the one that draws with a marker.",
    "wer": 0.0,
-   "f0_ratio": 0.776,
-   "end_db": -25.7,
+   "f0_ratio": 1.0,
+   "end_db": -59.4,
    "retake": false,
    "status": "ok"
   },
@@ -4173,7 +4173,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.01.02.wav",
+   "take_file": "rhythm_v3/L12.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4201,7 +4201,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.01.03.wav",
+   "take_file": "rhythm_v3/L12.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4229,7 +4229,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.02.01.wav",
+   "take_file": "rhythm_v3/L12.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4257,7 +4257,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.02.02.wav",
+   "take_file": "rhythm_v3/L12.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4285,7 +4285,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.02.03.wav",
+   "take_file": "rhythm_v3/L12.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4313,7 +4313,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.02.04.wav",
+   "take_file": "rhythm_v3/L12.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4341,7 +4341,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.03.01.wav",
+   "take_file": "rhythm_v3/L12.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4369,7 +4369,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.03.02.wav",
+   "take_file": "rhythm_v3/L12.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4397,7 +4397,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.03.03.wav",
+   "take_file": "rhythm_v3/L12.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4419,27 +4419,27 @@
    "id": "L12.03.04",
    "speaker": "NARRATOR",
    "tone": "reveal",
-   "text": "Five is not a hundred and thirty. But five is not zero.",
-   "spoken": "Five is not a hundred and thirty. But five is not zero.",
+   "text": "Five machines is not a hundred and thirty. But five is not zero.",
+   "spoken": "Five machines is not a hundred and thirty. But five is not zero.",
    "ref_clip": "NARRATOR_reveal.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.03.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.03.04.wav",
+   "take_file": "rhythm_v3/L12.03.04.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 0.817
+     "f0_ratio": 0.871
     }
    ],
-   "duration_s": 3.814,
-   "words_per_s": 2.88,
-   "heard": "Five is not 130, but five is not zero.",
+   "duration_s": 4.281,
+   "words_per_s": 2.8,
+   "heard": "Five machines is not 130, but five is not zero.",
    "wer": 0.0,
-   "f0_ratio": 0.817,
-   "end_db": -22.3,
+   "f0_ratio": 0.871,
+   "end_db": -41.0,
    "retake": false,
    "status": "ok"
   },
@@ -4453,7 +4453,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L12.03.05.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L12.03.05.wav",
+   "take_file": "rhythm_v3/L12.03.05.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4481,7 +4481,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.01.01.wav",
+   "take_file": "rhythm_v3/L13.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4509,7 +4509,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.01.02.wav",
+   "take_file": "rhythm_v3/L13.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4537,7 +4537,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.01.03.wav",
+   "take_file": "rhythm_v3/L13.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4565,7 +4565,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.02.01.wav",
+   "take_file": "rhythm_v3/L13.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4588,27 +4588,27 @@
    "id": "L13.02.02",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "And he's right. Bob isn't inventing. He's seen the finished cake.",
-   "spoken": "And he's right. Bob isn't inventing. He's seen the finished cake.",
+   "text": "Fair point. Bob isn't inventing. He's seen the finished cake.",
+   "spoken": "Fair point. Bob isn't inventing. He's seen the finished cake.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.02.02.wav",
+   "take_file": "rhythm_v3/L13.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.228
+     "f0_ratio": 0.969
     }
    ],
-   "duration_s": 3.634,
-   "words_per_s": 3.03,
-   "heard": "And he's right. Bob isn't inventing. He's seen the finished cake.",
+   "duration_s": 3.95,
+   "words_per_s": 2.53,
+   "heard": "Fair point, Bob isn't inventing. He's seen the finished cake.",
    "wer": 0.0,
-   "f0_ratio": 1.228,
-   "end_db": -19.3,
+   "f0_ratio": 0.969,
+   "end_db": -22.3,
    "retake": false,
    "status": "ok"
   },
@@ -4622,7 +4622,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.02.03.wav",
+   "take_file": "rhythm_v3/L13.02.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4650,7 +4650,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.02.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.02.04.wav",
+   "take_file": "rhythm_v3/L13.02.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4679,7 +4679,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.03.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.03.01.wav",
+   "take_file": "rhythm_v3/L13.03.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4707,7 +4707,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.03.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.03.02.wav",
+   "take_file": "rhythm_v3/L13.03.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4735,7 +4735,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.03.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.03.03.wav",
+   "take_file": "rhythm_v3/L13.03.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4763,7 +4763,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L13.03.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L13.03.04.wav",
+   "take_file": "rhythm_v3/L13.03.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4791,7 +4791,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L14.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L14.01.01.wav",
+   "take_file": "rhythm_v3/L14.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4819,7 +4819,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L14.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L14.01.02.wav",
+   "take_file": "rhythm_v3/L14.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4847,7 +4847,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L14.01.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L14.01.03.wav",
+   "take_file": "rhythm_v3/L14.01.03.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4875,7 +4875,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L14.01.04.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L14.01.04.wav",
+   "take_file": "rhythm_v3/L14.01.04.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4903,7 +4903,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L15.01.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L15.01.01.wav",
+   "take_file": "rhythm_v3/L15.01.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4925,27 +4925,27 @@
    "id": "L15.01.02",
    "speaker": "NARRATOR",
    "tone": "tension",
-   "text": "Take away one friend, and even the original falls down.",
-   "spoken": "Take away one friend, and even the original falls down.",
+   "text": "And take away one friend, just Zeiss, and even the original falls down.",
+   "spoken": "And take away one friend, just Zeiss, and even the original falls down.",
    "ref_clip": "NARRATOR_tension.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L15.01.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L15.01.02.wav",
+   "take_file": "rhythm_v3/L15.01.02.wav",
    "seed": 1235,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
-     "f0_ratio": 1.116
+     "f0_ratio": 1.023
     }
    ],
-   "duration_s": 3.003,
-   "words_per_s": 3.33,
-   "heard": "Take away one friend, and even the original falls down.",
+   "duration_s": 4.469,
+   "words_per_s": 2.91,
+   "heard": "and take away one friend, just Zeiss, and even the original falls down.",
    "wer": 0.0,
-   "f0_ratio": 1.116,
-   "end_db": -21.3,
+   "f0_ratio": 1.023,
+   "end_db": -17.3,
    "retake": false,
    "status": "ok"
   },
@@ -4959,7 +4959,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L15.02.01.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L15.02.01.wav",
+   "take_file": "rhythm_v3/L15.02.01.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -4987,7 +4987,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L15.02.02.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L15.02.02.wav",
+   "take_file": "rhythm_v3/L15.02.02.wav",
    "seed": 1235,
    "candidates": [
     {
@@ -5015,7 +5015,7 @@
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L15.02.03.wav",
    "take": 1,
-   "take_file": "rhythm_v2/L15.02.03.wav",
+   "take_file": "rhythm_v3/L15.02.03.wav",
    "seed": 1235,
    "candidates": [
     {

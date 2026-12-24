@@ -1,15 +1,16 @@
 # 007-asml · V3 : validée le 2026-12-24 (« Valider, moins de pop »)
 
-## Version 2, après ta remarque
-- Rendue avec les nouvelles phrases, pour une seule version à revoir.
-- Même histoire, même voix, mêmes plans.
-- Les objets qui surgissent en gonflant passent de 553 à 56 : il ne reste que les chiffres clés. Le reste est déjà dans le décor, glisse, tombe, monte du sol ou se dessine.
-- Un tiers de bruits en moins (523 → 353).
-- 21 plans qui s'ouvraient presque vides montrent leur objet dès le début.
+## Version 3, à regarder
+- **Animatic v3** (18 min 16 s, 540p, voix anglaise) : LIEN3
+- Tes 20 phrases validées sont enregistrées. Les 157 autres gardent la même voix.
+- Beaucoup moins de pops : 56 au lieu de 553 (comptés avant les nouvelles phrases), sur les chiffres clés. Le reste est déjà dans le décor, glisse, tombe ou se dessine, plus lentement.
+- Trois petits résumés à l'image : la goutte, les watts, les miroirs.
+- Aucun nouveau son : les bruitages provisoires restent en place, en attendant ton choix (voix seule, ou voix avec une musique douce).
+- Pour une remarque, cite le n° du plan (en bas à gauche).
 
 La suite de cette page décrit la version 1.
 
-## À regarder
+## Version 1
 - **Animatic complet, avec la voix anglaise et des bruitages provisoires** (17 min 49 s, 540p) : https://drive.google.com/file/d/1ST0-jmSQ9v_SUTmJTIIazbEA4PEDgGov/view
 - En bas à gauche : n° du plan · bloc · minutage. Pour une remarque, cite le n° du plan (ex. « plan 042 : trop long »).
 - Le script (v6) n'a pas changé depuis ta validation. La voix garde tes prises validées ; les pauses ont été retravaillées (v2).
