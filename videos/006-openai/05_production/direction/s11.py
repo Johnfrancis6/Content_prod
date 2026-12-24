@@ -2,7 +2,7 @@
 from lib import *
 
 cs, ce, ck = chapter("THE $45 BILLION\nQUESTION", "B-1.05")
-ce.update(t="sign", text="THE $45 BILLION QUESTION", w=1500, h=260, size=110, fill="#0b0b0b", color="#fff8e6")
+ce.update(text="THE $45 BILLION QUESTION", size=110)
 up = [["B-0.3", 0, 0, 0], ["@1+3.3", 0, -30, 3], ["@1+4.2", 60, -40, -3], ["@1+6.5", 0, -30, 3], ["B>+1", 0, -40, -3]]
 bd = lambda x, t, sub, land, out: [N("sign", x, 520, f"{land}-0.32", st="m", text=t, sub=sub, w=620, h=210, size=100, until=out, mv=[[f"{land}-0.32", 0, -820, -3], [f"{land}-0.02", 0, 26, 2], [f"{land}+0.12", 0, -8, -1], [f"{land}+0.26", 0, 0, 0], [f"{out}-0.4", 0, 0, 0], [f"{out}-0.28", 0, -24, -2], [out, 0, 950, 5]])]
 BLOCKS = [
@@ -23,7 +23,7 @@ BLOCKS = [
            *[P(550 + i, x, 1000, .95, st="q", turn=0, expr=[["B", "neutral"], ["@3+2.0", "happy"]], mv=[["@3+1.75", 0, 0, 0], ["@3+1.95", 0, -90, 0], ["@3+2.1", 0, 0, 0]]) for i, x in enumerate((300, 740, 1620))], C(A, 1180, 1000, .95, "same", st="q", expr=[["B", "blase"], ["@3+2.0", "smug"]], mv=[["@3+1.75", 0, 0, 0], ["@3+1.95", 0, -90, 0], ["@3+2.1", 0, 0, 0]]),
            C(A, 300, 930, .95, "b", st="t", turn=.7, look=.8, expr=[["B", "greedy"], ["@2+3.1", "surprised"], ["@3", "worried"], ["@3+2.6", "smug"]], walk=["@2-0.1", 5], rate=2.0, mv=[["@2+3", 0, 0, 0], ["@2+3.2", 0, 0, -9], ["@2+6", 0, 0, -9], ["@3+0.4", 0, 0, 0]], beats=[["@3+2.4", "wave", 1.6]])],
   "el": [N("lid", 1080, 640, st="l", text="100x", front=True, mv=[["B", 0, 0, 0, 1], ["@1+0.6", 0, 0, 0, 1], ["@1+1.4", 0, -90, 200, 1], ["@1+2.0", 60, -120, 400, 1], ["@1+3.6", 520, 1100, 800, .8]]), E("sign", 1350, 320, "@1+3.3", st="l", text="ordinary shares", sub="since October 2025", w=660, h=180, size=62),
-         N("dbox", 1290, 890, st="t", size=1.0), N("whistle", 1262, 632, st="t", front=True, size=.8, n=0, at="@2+3.0"),
+         N("dbox", 1290, 890, st="t", size=1.0, front=True), N("whistle", 1262, 632, st="t", front=True, size=.8, n=0, at="@2+3.0"),
          E("sign", 1330, 300, "@2+4.6", st="t", text="can replace\nthe whole board", w=560, h=180, size=60, until="@3-0.1"),
          E("fig", 960, 240, "@3+0.1", st="q", text="REFEREES", sub="the non-profit's board", size=150, color="#fff8e6", until="@3+1.6"), E("fig", 960, 240, "@3+1.9", st="q", text="PLAYERS", sub="the company's board · mostly the same people", size=150, until="@3+3.25"),
          *[N("whistle", x - 32, 742, st="q", front=True, size=1.1, n=0, until="@3+1.85") for x in (300, 740, 1180, 1620)], *[E("ball", x + 110, 950, f"@3+{1.95 + i * .1:.2f}", st="q", front=True) for i, x in enumerate((300, 740, 1180, 1620))],

@@ -3,7 +3,9 @@
  "video": "006-openai",
  "shots": 271,
  "duration_s": 824.02,
- "fails": [],
+ "fails": [
+  "B06.01 in two months · UBS estimate: 1.55 s late"
+ ],
  "warnings": [
   "B05.01 231.55 s: 3.0 s without an event",
   "B07.03 333.3 s: 3.2 s without an event",
@@ -13,7 +15,7 @@
   "B10.02 553.4 s: '$1,000' may be cut by the frame",
   "B13.01 752.0 s: 'IF' may be cut by the frame"
  ],
- "verdict": "pass",
+ "verdict": "fail",
  "pauses": {
   "0.2": 3,
   "0.3": 4,
@@ -39,7 +41,14 @@
   "2.6": 1
  },
  "texts_checked": 161,
- "late": [],
+ "late": [
+  {
+   "block": "B06.01",
+   "text": "in two months · UBS estimate",
+   "at": 254.22,
+   "offset_s": 1.55
+  }
+ ],
  "early": [
   {
    "block": "B02.03",
@@ -54,14 +63,8 @@
    "offset_s": -7.25
   },
   {
-   "block": "B07.03",
-   "text": "towel",
-   "at": 337.25,
-   "offset_s": -2.36
-  },
-  {
    "block": "B07.04",
-   "text": "REVIEW, MARCH 2024",
+   "text": "REVIEW MARCH 2024",
    "at": 346.89,
    "offset_s": -1.38
   },

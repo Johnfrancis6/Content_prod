@@ -6,19 +6,21 @@ DON = [("anon", 511, None), ("anon", 512, None), ("company:amazon", 0, None), (N
 GT = [.9, 2.6, 6.2, 6.9, 7.5, 8.2]
 queue, qel = [], []
 for i, ((ch, sd, nm), t) in enumerate(zip(DON, GT)):
-    x, y = [(250, 960), (470, 985), (660, 985), (1290, 985), (1500, 985), (1720, 960)][i]
+    x, y = [(215, 960), (400, 985), (600, 985), (1330, 985), (1530, 985), (1735, 960)][i]
     s = 1 if x < 960 else -1
     base = dict(st="b", at=f"@1+{t:.2f}", turn=.6 * s, look=.6 * s, expr=[["B", "happy"]])
+    if nm:  # holds his sign with both hands once the bill has left
+        base["reach"] = [[f"@1+{t + .9:.2f}", "B>+1", x - 104, 846, {"side": "L"}], [f"@1+{t + .9:.2f}", "B>+1", x + 104, 846, {"side": "R"}]]
     queue.append(P(sd, x, y, .8, **base) if ch == "anon" else C(ch, x, y, .8, **base))
     qel.append(E("bigbill", x + 120 * s, 700, f"@1+{t:.2f}", st="b", front=True, text="$", w=130, until=f"@1+{t + .65:.2f}", mv=[[f"@1+{t:.2f}", 0, 0], [f"@1+{t + .6:.2f}", 965 - x - 120 * s, -330]]))
     if nm:
-        qel.append(E("sign", x, 960, f"@1+{t:.2f}", st="b", front=True, text=nm, w=240, h=74, size=40))
+        qel.append(E("sign", x, 836, f"@1+{t:.2f}", st="b", front=True, text=nm, w=240, h=74, size=40))
 VOID = {"id": "v", "kind": "void"}
 BLOCKS = [
  {"block": "B14.01", "tempo": "normal", "st": [{"id": "l", "kind": "living"}, {"id": "w", "kind": "living"}],
   "cast": [*[P(sd, x, 860, .85, f"f{i}", st="l", hair=h, outfit="suit", expr=[["B", "worried"], ["@1+3", "surprised"], ["@2", "suspicious"], ["@2+1", "greedy"]], mv=[["B", 0, 90 + i * 15], ["@1+1", 0, 60 - i * 10], ["@1+4.4", 0, 0], ["@1+6.8", 0, 110], ["@2+2.8", 0, 110]], looks=[["B", 0], ["@1+4", [.7, 0, -.7][i]]]) for i, (x, sd, h) in enumerate(FM)],
            P(520, 620, 985, 1.0, "you", st="w", hair="ponytail", turn=.5, look=.6, prop="phone", expr=[["B", "neutral"], ["@3+4.2", "surprised"], ["@3+5.2", "happy"]])],
-  "el": [N("sofa", 960, 985, st="l", front=True), N("gum", 700, 190, st="l", front=True, w=1, text="AI", val=[["B", 160], ["@1+3", 172], ["@1+6", 165], ["B>", 178]]), *[E("arm", x + 80, 440, f"@2+{.7 + i * .25:.2f}", st="l", anim="slide", w=0, h=300, fill="#2b2b2e") for i, (x, _, _) in enumerate(FM)], *[E("bigbill", x + 80, 420, f"@2+{.8 + i * .25:.2f}", st="l", text="$", w=170) for i, (x, _, _) in enumerate(FM)],
+  "el": [N("sofa", 960, 985, st="l", front=True), N("gum", 840, 270, st="l", front=True, w=1, text="AI", val=[["B", 160], ["@1+3", 172], ["@1+6", 165], ["B>", 178]]), *[E("arm", x + 80, 440, f"@2+{.7 + i * .25:.2f}", st="l", anim="slide", w=0, h=300, fill="#2b2b2e") for i, (x, _, _) in enumerate(FM)], *[E("bigbill", x + 80, 420, f"@2+{.8 + i * .25:.2f}", st="l", text="$", w=170, front=True) for i, (x, _, _) in enumerate(FM)],
          N("gum", 1180, 420, st="w", front=True, w=1, text=".com", val=[["@3-0.1", 170], ["@3+2.4", 230]], until="@3+2.5"), E("pop", 1410, 400, "@3+2.5", st="w", anim="none", front=True), E("phone2", 1330, 620, "@3+3.4", st="w", front=True, text="you are\nhere", anim="slide")],
   "ov": [L("Bank of America survey, December 2026", "@1+1.2", "@2>+0.2")],
   "shots": [S("B-0.6", "wide", [960, 560], "three professionals behind the sofa", st="l", push=.03), S("@1+3.6", "medium", [960, 560], "an AI bubble", st="l", zoom=1.4, push=.05), S("@2-0.15", "wide", [960, 560], "three hands buy more", st="l", zoom=1.1, push=.03), S("@3-0.15", "wide", [1000, 560], "the internet had its bubble", st="w", zoom=1.08), S("@3+3.2", "medium", [1010, 600], "you're on it", st="w", zoom=1.35, push=.05)]},
