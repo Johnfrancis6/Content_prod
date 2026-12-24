@@ -852,5 +852,19 @@
   "evidence": "typed by Franco in the coordination session, 2026-12-24 10:29 UTC (checked in its transcript)",
   "reason": null,
   "closed_by": "A4"
+ },
+ {
+  "id": "N0062",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "05_production/animatic.json",
+  "severity": "major",
+  "problem": "After « Voix seule »: « non les bruitages sont  authoriser.  il doivent etre fin et bien  integrer » No music.",
+  "status": "closed",
+  "resolution": "439 effects → 119 (31 → 8 a minute): one per action that is seen, none on a figure or key word, levels measured under the voice (direction/finesfx.py). In animatic v5.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 11:37 UTC (checked in its transcript)",
+  "reason": null,
+  "closed_by": "A4"
  }
 ]

@@ -2,7 +2,7 @@
 
 ## Text for a story without sound (2026-12-24): done, locked again
 - Franco (coordination session, both checked): « adapter la redaction a un recit sans sons. Une narration captivante , des partie expliquer clairement », then « je valide » (11:34 UTC) to the 19 lines of `views/narration_sans_son_fr.md`. Written as approved in script v9, recorded, picture carried over.
-- He has not said yet whether the final has soft music or the voice alone: no sound search or mix; delete nothing.
+- **Sound, decided** (11:37 UTC, checked): voice + effects, « non les bruitages sont  authoriser.  il doivent etre fin et bien  integrer »; **no music**. Delete nothing.
 - He has not watched animatic v5 yet. He publishes himself; no session uploads to YouTube.
 
 ## Franco's decisions
@@ -12,14 +12,14 @@
 - **Not yet given**: his OK on the French spoken text. No French voice before it.
 
 ## Done
-- **Animatic v5**: script v9, 14 min 16 s, 277 shots, voice + effects, few pops: https://drive.google.com/file/d/1CBag9-L4vn-ioSj68EWftc0TR_LVb8DV/view (v4 stays on Drive).
+- **Animatic v5**: script v9, 14 min 16 s, 277 shots, voice + 119 fine effects (were 439; list and levels in `direction/finesfx.py`), few pops: https://drive.google.com/file/d/1CBag9-L4vn-ioSj68EWftc0TR_LVb8DV/view (v4 stays on Drive).
 - `direction/arrivals.py`: how things enter; `KEEP` = the figures and jokes that still pop. `sNN.py` → `build.py` → `animatic.json`. Old times are carried onto the v9 voice (`meta.json` > `warp`); new ones are written `@2~word`. Doc: `system/v3/README.md`.
 - Locks: script 9, audio 3, picture 2. E7, timing, wd-ci pass. Checked by transcription and stills only: nobody has listened to voice or mix.
 - "Click." (L12.02.01): Whisper misses it in the line check (status `flagged`), but hears it alone; its start in `words.json` was set by hand (706.55).
 
 ## Next step (block D, `docs/v3/blocks/D.md`)
 1. **Picture**: final look done by D 1 (`fin006.tsx`, d76fb41, 006 only; kept). No lip-sync (D-99: characters mime; `lips/` unused). Now: render `Final-006` in 1080p, E7 and E3. Do not bring pops back.
-2. **Sound**: draft plan in `06_sound/` (`build_plan.py` rebuilds it from `animatic.json`); on hold until Franco says voice alone or soft music. No `channel/music/` on Drive yet.
+2. **Sound**: draft plan in `06_sound/` made on v4 with 437 effects: rebuild it with `build_plan.py` from the v5 `animatic.json` (119), drop every music cue, keep effects as low as there. Final -14 LUFS, peak ≤ -1 dBTP.
 3. **Packaging**, then V4 (`views/V4_review_fr.md`).
 4. French: the Google Doc (https://docs.google.com/document/d/1D9NyOffIo-_y64jh8D9gCHOrNB12C5FyAjsLdU1xOWg/edit) lacks the 14 + 19 new lines of `script_fr_voice.md`; add them without losing his edits. After his OK: French voice (D-115 clips); `qwen_takes.py`, `spoken.py` and Whisper `small.en` are English only.
 - Shared code (`kit.tsx`, `make_shots.py`) is also used by 007: do not change a default without telling its session.

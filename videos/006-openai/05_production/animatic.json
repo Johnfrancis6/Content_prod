@@ -1924,7 +1924,7 @@
      "y": 400,
      "at": 6.42,
      "st": "k",
-     "text": "\u2212 $$$",
+     "text": "− $$$",
      "size": 170,
      "color": "#ff5a4d",
      "front": true
@@ -2188,7 +2188,7 @@
      "y": 580,
      "at": 7.935,
      "st": "f",
-     "text": "\u2022\u2022\u2022",
+     "text": "•••",
      "size": 110,
      "fill": "#fff",
      "color": "#161616",
@@ -2217,7 +2217,7 @@
      "y": 580,
      "at": 8.025,
      "st": "f",
-     "text": "\u2022\u2022\u2022",
+     "text": "•••",
      "size": 110,
      "fill": "#10a37f",
      "color": "#fff",
@@ -2246,7 +2246,7 @@
      "y": 580,
      "at": 8.115,
      "st": "f",
-     "text": "\u2022\u2022\u2022",
+     "text": "•••",
      "size": 110,
      "fill": "#fff",
      "color": "#161616",
@@ -2275,7 +2275,7 @@
      "y": 580,
      "at": 8.205,
      "st": "f",
-     "text": "\u2022\u2022\u2022",
+     "text": "•••",
      "size": 110,
      "fill": "#10a37f",
      "color": "#fff",
@@ -11937,7 +11937,7 @@
      "y": 330,
      "at": 118.102,
      "until": 119.902,
-     "text": "\u201cinitial\ncontrol\u201d",
+     "text": "“initial\ncontrol”",
      "dash": true,
      "front": true,
      "size": 74,
@@ -15309,7 +15309,7 @@
      "y": 330,
      "at": 221.892,
      "st": "s",
-     "text": "3 years later\u2026",
+     "text": "3 years later…",
      "w": 400,
      "h": 100,
      "size": 52,
@@ -19051,7 +19051,7 @@
      "y": 415,
      "at": 265.876,
      "st": "c",
-     "text": "in two months \u00b7 UBS estimate",
+     "text": "in two months · UBS estimate",
      "w": 660,
      "h": 80,
      "size": 44,
@@ -25342,7 +25342,7 @@
      "y": 490,
      "at": 376.906,
      "st": "w",
-     "text": "\u2212 $",
+     "text": "− $",
      "size": 130,
      "color": "#ff5a4d",
      "front": true,
@@ -27504,7 +27504,7 @@
      "y": 330,
      "at": 403.014,
      "st": "w",
-     "text": "+1 user\n\u2248 $0",
+     "text": "+1 user\n≈ $0",
      "size": 100,
      "anim": "fade",
      "dur": 0.2,
@@ -29688,7 +29688,7 @@
      "y": 330,
      "at": 459.952,
      "st": "j",
-     "text": "57\u00a2",
+     "text": "57¢",
      "size": 150
     },
     {
@@ -29697,7 +29697,7 @@
      "y": 330,
      "at": 464.654,
      "st": "j",
-     "text": "56\u00a2",
+     "text": "56¢",
      "size": 150
     },
     {
@@ -30580,7 +30580,7 @@
      "y": 270,
      "at": 470.151,
      "st": "k",
-     "text": "$1.47 \u2192 research",
+     "text": "$1.47 → research",
      "size": 110,
      "until": 473.722,
      "anim": "fade",
@@ -33661,7 +33661,7 @@
      "y": 690,
      "at": 537.659,
      "st": "w",
-     "text": "\u2248 27%",
+     "text": "≈ 27%",
      "size": 72,
      "color": "#fff8e6"
     },
@@ -38513,7 +38513,7 @@
      "at": 669.066,
      "st": "q",
      "text": "PLAYERS",
-     "sub": "the company's board \u00b7 mostly the same people",
+     "sub": "the company's board · mostly the same people",
      "size": 150,
      "until": 670.216,
      "anim": "fade",
@@ -41179,7 +41179,7 @@
      "y": 470,
      "at": 736.593,
      "st": "c",
-     "text": "\u221250%",
+     "text": "−50%",
      "size": 190,
      "until": 737.946
     },
@@ -41189,7 +41189,7 @@
      "y": 420,
      "at": 738.196,
      "st": "c",
-     "text": "\u221250%",
+     "text": "−50%",
      "size": 150
     },
     {
@@ -43238,7 +43238,7 @@
      "y": 480,
      "at": 768.132,
      "st": "m",
-     "text": "\u2212 $40B",
+     "text": "− $40B",
      "size": 140,
      "color": "#ff5a4d",
      "front": true,
@@ -46827,7 +46827,7 @@
     "zoom": 1.5
    },
    "size": "insert",
-   "note": "it dents\u2026 black",
+   "note": "it dents… black",
    "tempo": "fast",
    "push": 0.12,
    "id": "025",
@@ -47773,7 +47773,7 @@
     "zoom": 1.08
    },
    "size": "wide",
-   "note": "one, two, three\u2026 and he blows",
+   "note": "one, two, three… and he blows",
    "tempo": "normal",
    "id": "087",
    "to": 216.752
@@ -49782,7 +49782,7 @@
     "zoom": 1.0
    },
    "size": "wide",
-   "note": "referees\u2026 same people: players",
+   "note": "referees… same people: players",
    "tempo": "normal",
    "push": 0.03,
    "id": "222",
@@ -50481,7 +50481,7 @@
     "zoom": 1.4
    },
    "size": "medium",
-   "note": "it almost touches\u2026 and stops",
+   "note": "it almost touches… and stops",
    "tempo": "normal",
    "push": 0.08,
    "id": "269",
@@ -50622,7 +50622,7 @@
    "y": 70,
    "at": 22.75,
    "until": 24.127,
-   "text": "$45 billion \u00f7 365 days",
+   "text": "$45 billion ÷ 365 days",
    "anim": "fade"
   },
   {
@@ -50748,7 +50748,7 @@
    "y": 1010,
    "at": 393.939,
    "until": 397.391,
-   "text": "Sarah Friar, OpenAI finance chief \u00b7 December 2026",
+   "text": "Sarah Friar, OpenAI finance chief · December 2026",
    "anim": "fade"
   },
   {
@@ -50775,7 +50775,7 @@
    "y": 1010,
    "at": 470.151,
    "until": 473.722,
-   "text": "2025, leaked accounts \u00b7 per dollar earned",
+   "text": "2025, leaked accounts · per dollar earned",
    "anim": "fade"
   },
   {
@@ -50856,7 +50856,7 @@
    "y": 1010,
    "at": 593.111,
    "until": 594.901,
-   "text": "\u201cartificially prop up\u201d the value: an analyst, to NBC News",
+   "text": "“artificially prop up” the value: an analyst, to NBC News",
    "anim": "fade"
   },
   {
@@ -50892,7 +50892,7 @@
    "y": 1010,
    "at": 689.583,
    "until": 696.622,
-   "text": "$45 billion \u00f7 31.5 million seconds \u2248 $1,427",
+   "text": "$45 billion ÷ 31.5 million seconds ≈ $1,427",
    "anim": "fade"
   },
   {
@@ -50919,7 +50919,7 @@
    "y": 1010,
    "at": 714.787,
    "until": 719.763,
-   "text": "about 1.6 times OpenAI's pace, end of October \u00b7 Fortune",
+   "text": "about 1.6 times OpenAI's pace, end of October · Fortune",
    "anim": "fade"
   },
   {
@@ -50937,7 +50937,7 @@
    "y": 1010,
    "at": 733.093,
    "until": 740.579,
-   "text": "Nvidia shares, 6 October \u2013 15 December 2026",
+   "text": "Nvidia shares, 6 October – 15 December 2026",
    "anim": "fade"
   },
   {
@@ -50982,7 +50982,7 @@
    "y": 1010,
    "at": 828.469,
    "until": 838.23,
-   "text": "cash, autumn 2026, press reports \u00b7 our sum at the 2026 pace",
+   "text": "cash, autumn 2026, press reports · our sum at the 2026 pace",
    "anim": "fade"
   }
  ],
@@ -50990,2407 +50990,677 @@
   {
    "file": "v3/006-openai/sfx/BREAKER.wav",
    "at": 0.08,
-   "vol": 0.56,
+   "vol": 0.355,
    "len": 1.2
   },
   {
    "file": "v3/006-openai/sfx/DOOR.wav",
    "at": 1.366,
-   "vol": 0.56
+   "vol": 0.263
   },
   {
    "file": "v3/006-openai/sfx/STAMPEDE.wav",
    "at": 1.404,
-   "vol": 0.7,
+   "vol": 0.335,
    "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 2.556,
-   "vol": 0.63
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 2.749,
-   "vol": 0.28
-  },
-  {
-   "file": "v3/006-openai/sfx/SLURP.wav",
-   "at": 3.87,
-   "vol": 0.32
-  },
-  {
-   "file": "v3/006-openai/sfx/SLURP.wav",
-   "at": 4.21,
-   "vol": 0.32
-  },
-  {
-   "file": "v3/006-openai/sfx/SLURP.wav",
-   "at": 4.55,
-   "vol": 0.32
-  },
-  {
-   "file": "v3/006-openai/sfx/SLURP.wav",
-   "at": 4.873,
-   "vol": 0.32
   },
   {
    "file": "v3/006-openai/sfx/PLATES.wav",
    "at": 5.1,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/PLATES.wav",
-   "at": 5.57,
-   "vol": 0.63
+   "vol": 0.407
   },
   {
    "file": "v3/006-openai/sfx/TILL.wav",
    "at": 6.22,
-   "vol": 0.56,
+   "vol": 0.343,
    "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 6.42,
-   "vol": 0.17,
-   "len": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 7.375,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 7.955,
-   "vol": 0.21,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 8.045,
-   "vol": 0.21,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 8.135,
-   "vol": 0.21,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 8.225,
-   "vol": 0.21,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 8.765,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 8.925,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 9.075,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 9.215,
-   "vol": 0.35
   },
   {
    "file": "v3/006-openai/sfx/PING.wav",
    "at": 9.367,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 9.53,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 9.905,
-   "vol": 0.56
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 10.639,
-   "vol": 0.2,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 12.068,
-   "vol": 0.24
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 12.475,
-   "vol": 0.63
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 13.845,
-   "vol": 0.49
+   "vol": 0.389
   },
   {
    "file": "v3/006-openai/sfx/GULP.wav",
    "at": 14.195,
-   "vol": 0.56
-  },
-  {
-   "file": "v3/006-openai/sfx/TILL.wav",
-   "at": 15.404,
-   "vol": 0.28,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 15.904,
-   "vol": 0.42
-  },
-  {
-   "file": "v3/006-openai/sfx/CHACHING.wav",
-   "at": 15.924,
-   "vol": 0.35,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/FIRE.wav",
-   "at": 16.454,
-   "vol": 0.35,
-   "len": 8.0
+   "vol": 0.735
   },
   {
    "file": "v3/006-openai/sfx/FIREW.wav",
    "at": 17.032,
-   "vol": 0.63,
+   "vol": 0.292,
    "len": 1.6
   },
   {
    "file": "v3/006-openai/sfx/SHOVEL.wav",
    "at": 18.096,
-   "vol": 0.63
-  },
-  {
-   "file": "v3/006-openai/sfx/SHOVEL.wav",
-   "at": 18.563,
-   "vol": 0.63
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 18.972,
-   "vol": 0.39,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 19.203,
-   "vol": 0.47,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 19.435,
-   "vol": 0.55,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 19.684,
-   "vol": 0.64,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 20.464,
-   "vol": 0.56
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 22.204,
-   "vol": 0.56,
-   "len": 0.32
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 22.236,
-   "vol": 0.56
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 22.279,
-   "vol": 0.21,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 22.568,
-   "vol": 0.56,
-   "len": 0.32
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 22.643,
-   "vol": 0.21,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 22.934,
-   "vol": 0.56,
-   "len": 0.32
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 23.011,
-   "vol": 0.21,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 23.305,
-   "vol": 0.56,
-   "len": 0.32
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 23.382,
-   "vol": 0.21,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 23.734,
-   "vol": 0.21,
-   "len": 0.5
+   "vol": 0.275
   },
   {
    "file": "v3/006-openai/sfx/CHEER.wav",
    "at": 24.622,
-   "vol": 0.39,
+   "vol": 0.155,
    "len": 2.6
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 25.372,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 26.272,
-   "vol": 0.42
   },
   {
    "file": "v3/006-openai/sfx/STRETCH.wav",
    "at": 26.953,
-   "vol": 0.49,
+   "vol": 0.205,
    "len": 2.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 28.092,
-   "vol": 0.63
-  },
-  {
-   "file": "v3/006-openai/sfx/CHACHING.wav",
-   "at": 28.122,
-   "vol": 0.28,
-   "len": 1.2
   },
   {
    "file": "v3/006-openai/sfx/SCRATCH.wav",
    "at": 29.492,
-   "vol": 0.49
-  },
-  {
-   "file": "v3/006-openai/sfx/BREAKER.wav",
-   "at": 31.481,
-   "vol": 0.35,
-   "len": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 32.445,
-   "vol": 0.21
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 33.852,
-   "vol": 0.49,
-   "len": 0.9
+   "vol": 0.398
   },
   {
    "file": "v3/006-openai/sfx/COIN.wav",
    "at": 34.447,
-   "vol": 0.28,
+   "vol": 0.379,
    "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 35.292,
-   "vol": 0.21
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 35.542,
-   "vol": 0.21
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 35.792,
-   "vol": 0.21
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 36.162,
-   "vol": 0.56
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCH.wav",
-   "at": 36.663,
-   "vol": 0.32,
-   "len": 1.8
-  },
-  {
-   "file": "v3/006-openai/sfx/HEART.wav",
-   "at": 37.159,
-   "vol": 0.63
-  },
-  {
-   "file": "v3/006-openai/sfx/HEART.wav",
-   "at": 37.862,
-   "vol": 0.7
   },
   {
    "file": "v3/006-openai/sfx/HEART.wav",
    "at": 38.502,
-   "vol": 0.56,
+   "vol": 0.966,
    "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 38.904,
-   "vol": 0.35
   },
   {
    "file": "v3/006-openai/sfx/PAGE.wav",
    "at": 40.404,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 41.464,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 48.476,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 49.276,
-   "vol": 0.55
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 50.046,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 50.846,
-   "vol": 0.55
+   "vol": 0.496
   },
   {
    "file": "v3/006-openai/sfx/SUITCASE.wav",
    "at": 51.985,
-   "vol": 0.5
+   "vol": 0.479
   },
   {
    "file": "v3/006-openai/sfx/STEPS.wav",
    "at": 55.252,
-   "vol": 0.3,
+   "vol": 0.522,
    "len": 1.8
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 65.308,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/STEPS.wav",
-   "at": 65.968,
-   "vol": 0.3,
-   "len": 1.4
-  },
-  {
-   "file": "v3/006-openai/sfx/HEART.wav",
-   "at": 68.017,
-   "vol": 0.3,
-   "len": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 69.697,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 71.046,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 72.677,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 73.675,
-   "vol": 0.5
   },
   {
    "file": "v3/006-openai/sfx/ROLL.wav",
    "at": 80.932,
-   "vol": 0.55,
+   "vol": 0.209,
    "len": 2.2
-  },
-  {
-   "file": "v3/006-openai/sfx/CHEW.wav",
-   "at": 85.946,
-   "vol": 0.25,
-   "len": 1.2
   },
   {
    "file": "v3/006-openai/sfx/CHEW.wav",
    "at": 87.996,
-   "vol": 0.3,
+   "vol": 0.254,
    "len": 2.2
-  },
-  {
-   "file": "v3/006-openai/sfx/CHEW.wav",
-   "at": 90.496,
-   "vol": 0.4,
-   "len": 1.6
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 94.472,
-   "vol": 0.22,
+   "vol": 0.251,
    "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/CHEW.wav",
-   "at": 94.872,
-   "vol": 0.3,
-   "len": 2.4
   },
   {
    "file": "v3/006-openai/sfx/KETTLE.wav",
    "at": 100.565,
-   "vol": 0.3,
+   "vol": 0.17,
    "len": 1.6
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 101.105,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 103.305,
-   "vol": 0.22,
-   "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/CHEW.wav",
-   "at": 103.805,
-   "vol": 0.35,
-   "len": 1.4
   },
   {
    "file": "v3/006-openai/sfx/BURP.wav",
    "at": 107.368,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 115.617,
-   "vol": 0.4
+   "vol": 0.394
   },
   {
    "file": "v3/006-openai/sfx/SUITCASE.wav",
    "at": 117.367,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 122.654,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 127.804,
-   "vol": 0.35
+   "vol": 0.479
   },
   {
    "file": "v3/006-openai/sfx/STEPS.wav",
    "at": 134.059,
-   "vol": 0.35,
+   "vol": 0.522,
    "len": 2.8
-  },
-  {
-   "file": "v3/006-openai/sfx/DOOR.wav",
-   "at": 136.573,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/DOOR.wav",
-   "at": 137.798,
-   "vol": 0.3
   },
   {
    "file": "v3/006-openai/sfx/SLAM.wav",
    "at": 138.163,
-   "vol": 0.8
+   "vol": 0.472
   },
   {
    "file": "v3/006-openai/sfx/STEPS.wav",
    "at": 142.906,
-   "vol": 0.3,
+   "vol": 0.522,
    "len": 2.4
   },
   {
    "file": "v3/006-openai/sfx/ZIP.wav",
    "at": 147.286,
-   "vol": 0.5,
+   "vol": 0.692,
    "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 149.206,
-   "vol": 0.45
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 154.139,
-   "vol": 0.18
   },
   {
    "file": "v3/006-openai/sfx/BELL.wav",
    "at": 156.818,
-   "vol": 0.3,
+   "vol": 0.385,
    "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 158.151,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/LID.wav",
-   "at": 166.188,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/POP.wav",
-   "at": 167.308,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 168.868,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 169.988,
-   "vol": 0.3,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 170.506,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 170.811,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 171.075,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 171.367,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 171.688,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 171.978,
-   "vol": 0.3,
-   "len": 0.4
   },
   {
    "file": "v3/006-openai/sfx/COIN.wav",
    "at": 172.253,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 172.291,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 173.432,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 173.622,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 173.818,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 174.076,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 174.431,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 175.338,
-   "vol": 0.3,
+   "vol": 0.379,
    "len": 0.4
   },
   {
    "file": "v3/006-openai/sfx/COIN.wav",
    "at": 176.342,
-   "vol": 0.3,
+   "vol": 0.239,
    "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/POP.wav",
-   "at": 176.688,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/POP.wav",
-   "at": 177.868,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/POP.wav",
-   "at": 179.722,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/POP.wav",
-   "at": 180.562,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/SLIDE.wav",
-   "at": 181.062,
-   "vol": 0.25,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/STEPS.wav",
-   "at": 183.804,
-   "vol": 0.35,
-   "len": 3.0
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 185.764,
-   "vol": 0.3,
+   "vol": 0.26,
    "len": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 187.124,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 191.655,
-   "vol": 0.5
   },
   {
    "file": "v3/006-openai/sfx/KEYS.wav",
    "at": 192.502,
-   "vol": 0.4
+   "vol": 0.874
   },
   {
    "file": "v3/006-openai/sfx/SWITCH.wav",
    "at": 195.702,
-   "vol": 0.6
+   "vol": 0.232
   },
   {
    "file": "v3/006-openai/sfx/KEYS.wav",
    "at": 198.884,
-   "vol": 0.45
+   "vol": 0.551
   },
   {
    "file": "v3/006-openai/sfx/PAGE.wav",
    "at": 202.371,
-   "vol": 0.5
+   "vol": 0.496
   },
   {
    "file": "v3/006-openai/sfx/STRETCHS.wav",
    "at": 204.034,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 208.304,
-   "vol": 0.26
+   "vol": 0.225
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 209.192,
-   "vol": 0.22,
+   "vol": 0.251,
    "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 211.317,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 212.912,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 214.521,
-   "vol": 0.3
   },
   {
    "file": "v3/006-openai/sfx/CORK.wav",
    "at": 217.076,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 219.721,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 221.614,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 221.892,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 224.878,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 227.158,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/SWITCH.wav",
-   "at": 229.393,
-   "vol": 0.6
+   "vol": 0.275
   },
   {
    "file": "v3/006-openai/sfx/TILL.wav",
    "at": 231.415,
-   "vol": 0.4,
+   "vol": 0.343,
    "len": 1.0
   },
   {
    "file": "v3/006-openai/sfx/DOOR.wav",
    "at": 234.752,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/STEPS.wav",
-   "at": 235.022,
-   "vol": 0.35,
-   "len": 3.8
-  },
-  {
-   "file": "v3/006-openai/sfx/WALKCROWD.wav",
-   "at": 235.562,
-   "vol": 0.25,
-   "len": 3.6
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 236.995,
-   "vol": 0.18
+   "vol": 0.263
   },
   {
    "file": "v3/006-openai/sfx/SHOVEL.wav",
    "at": 239.85,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 241.074,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 243.76,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 248.253,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 248.547,
-   "vol": 0.4
+   "vol": 0.446
   },
   {
    "file": "v3/006-openai/sfx/STEPS.wav",
    "at": 252.225,
-   "vol": 0.3,
+   "vol": 0.522,
    "len": 1.4
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 255.442,
-   "vol": 0.2
   },
   {
    "file": "v3/006-openai/sfx/PLATES.wav",
    "at": 256.26,
-   "vol": 0.25,
+   "vol": 0.407,
    "len": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 256.779,
-   "vol": 0.2
   },
   {
    "file": "v3/006-openai/sfx/CLICK.wav",
    "at": 258.057,
-   "vol": 0.5,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 258.364,
-   "vol": 0.5,
+   "vol": 0.205,
    "len": 0.3
   },
   {
    "file": "v3/006-openai/sfx/CLICK.wav",
    "at": 258.767,
-   "vol": 0.5,
+   "vol": 0.205,
    "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 259.327,
-   "vol": 0.5,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 259.677,
-   "vol": 0.5,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 259.987,
-   "vol": 0.5,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 260.303,
-   "vol": 0.5,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 260.57,
-   "vol": 0.5,
-   "len": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMPEDE.wav",
-   "at": 264.246,
-   "vol": 0.5,
-   "len": 2.6
-  },
-  {
-   "file": "v3/006-openai/sfx/CHEER.wav",
-   "at": 265.606,
-   "vol": 0.35,
-   "len": 3.2
   },
   {
    "file": "v3/006-openai/sfx/GASP.wav",
    "at": 268.026,
-   "vol": 0.2,
+   "vol": 0.191,
    "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 268.709,
-   "vol": 0.16
   },
   {
    "file": "v3/006-openai/sfx/STEPS.wav",
    "at": 272.507,
-   "vol": 0.5,
+   "vol": 0.522,
    "len": 2.2
   },
   {
    "file": "v3/006-openai/sfx/SUITCASE.wav",
    "at": 275.315,
-   "vol": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 276.407,
-   "vol": 0.26
+   "vol": 0.76
   },
   {
    "file": "v3/006-openai/sfx/STRETCH.wav",
    "at": 278.486,
-   "vol": 0.5,
+   "vol": 0.205,
    "len": 1.4
   },
   {
    "file": "v3/006-openai/sfx/FIRE.wav",
    "at": 282.511,
-   "vol": 0.3,
+   "vol": 0.313,
    "len": 3.6
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 289.62,
-   "vol": 0.6
   },
   {
    "file": "v3/006-openai/sfx/CHAIR.wav",
    "at": 292.71,
-   "vol": 0.6,
+   "vol": 0.226,
    "len": 1.8
-  },
-  {
-   "file": "v3/006-openai/sfx/DOOR.wav",
-   "at": 297.482,
-   "vol": 0.3
   },
   {
    "file": "v3/006-openai/sfx/SLAM.wav",
    "at": 297.882,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 302.594,
-   "vol": 0.14
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 309.581,
-   "vol": 0.55
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 312.631,
-   "vol": 0.3,
-   "len": 0.8
+   "vol": 0.472
   },
   {
    "file": "v3/006-openai/sfx/KEYS.wav",
    "at": 314.186,
-   "vol": 0.45
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 317.425,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/POP.wav",
-   "at": 318.659,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 320.541,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 321.949,
-   "vol": 0.4
+   "vol": 0.551
   },
   {
    "file": "v3/006-openai/sfx/POP.wav",
    "at": 323.185,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 325.529,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/POP.wav",
-   "at": 326.195,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 326.947,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 330.365,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 330.865,
-   "vol": 0.5
+   "vol": 0.632
   },
   {
    "file": "v3/006-openai/sfx/SLIDE.wav",
    "at": 331.834,
-   "vol": 0.15,
+   "vol": 0.237,
    "len": 1.2
   },
   {
    "file": "v3/006-openai/sfx/SCRIBBLE.wav",
    "at": 335.837,
-   "vol": 0.7,
+   "vol": 0.338,
    "len": 3.8
   },
   {
    "file": "v3/006-openai/sfx/SCRIBBLE.wav",
    "at": 347.237,
-   "vol": 0.7,
+   "vol": 0.338,
    "len": 2.2
   },
   {
    "file": "v3/006-openai/sfx/CHAIR.wav",
    "at": 355.938,
-   "vol": 0.6,
+   "vol": 0.226,
    "len": 2.2
   },
   {
    "file": "v3/006-openai/sfx/SUITCASE.wav",
    "at": 361.309,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 362.841,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/LID.wav",
-   "at": 363.629,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 364.345,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 364.729,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 365.276,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 365.596,
-   "vol": 0.3
+   "vol": 0.479
   },
   {
    "file": "v3/006-openai/sfx/CHEER.wav",
    "at": 371.666,
-   "vol": 0.25,
+   "vol": 0.155,
    "len": 2.0
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 373.96,
-   "vol": 0.2
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 376.522,
-   "vol": 0.14
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 377.839,
-   "vol": 0.35
   },
   {
    "file": "v3/006-openai/sfx/WALKCROWD.wav",
    "at": 379.039,
-   "vol": 0.35,
+   "vol": 0.207,
    "len": 2.6
   },
   {
    "file": "v3/006-openai/sfx/BELL.wav",
    "at": 383.944,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 384.264,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 384.584,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 384.923,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 385.224,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 385.544,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 385.864,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 386.184,
-   "vol": 0.2,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 386.518,
-   "vol": 0.2,
+   "vol": 0.216,
    "len": 0.5
   },
   {
    "file": "v3/006-openai/sfx/BELL.wav",
    "at": 391.569,
-   "vol": 0.4,
+   "vol": 0.216,
    "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 393.325,
-   "vol": 0.2
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 407.889,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 408.879,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 409.585,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/LID.wav",
-   "at": 409.897,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/006-openai/sfx/BELL.wav",
-   "at": 410.336,
-   "vol": 0.25,
-   "len": 0.6
   },
   {
    "file": "v3/006-openai/sfx/FIREW.wav",
    "at": 415.379,
-   "vol": 0.35,
+   "vol": 0.292,
    "len": 2.4
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 418.329,
-   "vol": 0.4,
-   "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 422.682,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 423.275,
-   "vol": 0.16
   },
   {
    "file": "v3/006-openai/sfx/CHEW.wav",
    "at": 424.255,
-   "vol": 0.3,
+   "vol": 0.254,
    "len": 2.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 427.058,
-   "vol": 0.4
   },
   {
    "file": "v3/006-openai/sfx/TYPE.wav",
    "at": 431.066,
-   "vol": 0.45,
+   "vol": 0.286,
    "len": 3.6
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 431.566,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 433.566,
-   "vol": 0.22,
-   "len": 1.2
   },
   {
    "file": "v3/006-openai/sfx/PLATES.wav",
    "at": 438.855,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 439.255,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/PLATES.wav",
-   "at": 440.255,
-   "vol": 0.35
+   "vol": 0.407
   },
   {
    "file": "v3/006-openai/sfx/SUITCASE.wav",
    "at": 441.737,
-   "vol": 0.4
+   "vol": 0.479
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 448.71,
-   "vol": 0.35,
+   "vol": 0.327,
    "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 452.893,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 456.153,
-   "vol": 0.35,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 456.403,
-   "vol": 0.35,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 456.653,
-   "vol": 0.35,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 456.873,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 456.903,
-   "vol": 0.35,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 457.153,
-   "vol": 0.35,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 457.403,
-   "vol": 0.35,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 459.802,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 460.002,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 460.202,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 460.402,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 460.602,
-   "vol": 0.35,
-   "len": 0.4
   },
   {
    "file": "v3/006-openai/sfx/COIN.wav",
    "at": 460.802,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 464.504,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 464.704,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 464.904,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 465.104,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 465.304,
-   "vol": 0.35,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/COIN.wav",
-   "at": 465.514,
-   "vol": 0.35,
+   "vol": 0.239,
    "len": 0.4
   },
   {
    "file": "v3/006-openai/sfx/PLATES.wav",
    "at": 466.057,
-   "vol": 0.4,
+   "vol": 0.407,
    "len": 0.8
   },
   {
    "file": "v3/006-openai/sfx/HAMMER.wav",
    "at": 471.359,
-   "vol": 0.9
-  },
-  {
-   "file": "v3/006-openai/sfx/HAMMER.wav",
-   "at": 471.685,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 474.812,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 479.43,
-   "vol": 0.3
+   "vol": 0.484
   },
   {
    "file": "v3/006-openai/sfx/GASP.wav",
    "at": 479.892,
-   "vol": 0.2,
+   "vol": 0.191,
    "len": 1.0
   },
   {
    "file": "v3/006-openai/sfx/STEPS.wav",
    "at": 485.291,
-   "vol": 0.3,
+   "vol": 0.522,
    "len": 1.8
   },
   {
    "file": "v3/006-openai/sfx/KETTLE.wav",
    "at": 489.417,
-   "vol": 0.4,
+   "vol": 0.17,
    "len": 3.6
-  },
-  {
-   "file": "v3/006-openai/sfx/KETTLE.wav",
-   "at": 491.429,
-   "vol": 0.3,
-   "len": 1.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 491.966,
-   "vol": 0.22
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 495.581,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/006-openai/sfx/CLICK.wav",
-   "at": 495.881,
-   "vol": 0.25
-  },
-  {
-   "file": "v3/006-openai/sfx/KETTLE.wav",
-   "at": 497.931,
-   "vol": 0.35,
-   "len": 4.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 498.531,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 500.494,
-   "vol": 0.22,
-   "len": 0.7
   },
   {
    "file": "v3/006-openai/sfx/SLAM.wav",
    "at": 506.338,
-   "vol": 0.6,
+   "vol": 0.472,
    "len": 0.5
   },
   {
    "file": "v3/006-openai/sfx/CHEER.wav",
    "at": 509.017,
-   "vol": 0.25,
+   "vol": 0.155,
    "len": 0.9
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 510.431,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 514.11,
-   "vol": 0.2
   },
   {
    "file": "v3/006-openai/sfx/GASP.wav",
    "at": 517.504,
-   "vol": 0.2,
+   "vol": 0.191,
    "len": 1.0
   },
   {
    "file": "v3/006-openai/sfx/SWITCH.wav",
    "at": 520.233,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/SWITCH.wav",
-   "at": 520.783,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/SWITCH.wav",
-   "at": 521.333,
-   "vol": 0.7
+   "vol": 0.232
   },
   {
    "file": "v3/006-openai/sfx/SWITCH.wav",
    "at": 521.928,
-   "vol": 0.7
+   "vol": 0.232
   },
   {
    "file": "v3/006-openai/sfx/CAROUSEL.wav",
    "at": 523.762,
-   "vol": 0.4,
+   "vol": 0.068,
    "len": 10.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 527.764,
-   "vol": 0.16
   },
   {
    "file": "v3/006-openai/sfx/KEYS.wav",
    "at": 531.126,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 537.659,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/KETTLE.wav",
-   "at": 539.739,
-   "vol": 0.3,
-   "len": 1.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 541.328,
-   "vol": 0.22,
-   "len": 1.2
+   "vol": 0.551
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 542.739,
-   "vol": 0.22,
-   "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 544.161,
-   "vol": 0.22,
-   "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 545.635,
-   "vol": 0.22,
-   "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 547.348,
-   "vol": 0.22,
-   "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 549.819,
-   "vol": 0.22,
+   "vol": 0.251,
    "len": 1.2
   },
   {
    "file": "v3/006-openai/sfx/CAROUSEL.wav",
    "at": 551.595,
-   "vol": 0.22,
+   "vol": 0.068,
    "len": 18.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 554.215,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 556.305,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 557.324,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 559.203,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 566.763,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 567.849,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 568.657,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 576.227,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 577.617,
-   "vol": 0.3
   },
   {
    "file": "v3/006-openai/sfx/SCRATCH.wav",
    "at": 578.452,
-   "vol": 0.5
+   "vol": 0.398
   },
   {
    "file": "v3/006-openai/sfx/WALKCROWD.wav",
    "at": 580.801,
-   "vol": 0.2,
+   "vol": 0.166,
    "len": 5.0
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 584.061,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 587.846,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 589.481,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 592.711,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 595.151,
-   "vol": 0.26
   },
   {
    "file": "v3/006-openai/sfx/STRETCH.wav",
    "at": 596.331,
-   "vol": 0.5,
+   "vol": 0.205,
    "len": 2.0
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 596.831,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 598.536,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 599.917,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 609.826,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 610.6,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 611.912,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 616.889,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 618.241,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 620.486,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 622.211,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 624.078,
-   "vol": 0.4
   },
   {
    "file": "v3/006-openai/sfx/WIND.wav",
    "at": 624.978,
-   "vol": 0.3,
+   "vol": 0.248,
    "len": 9.6
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 629.446,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 629.946,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 632.958,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 633.458,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 635.758,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 636.358,
-   "vol": 0.26
   },
   {
    "file": "v3/006-openai/sfx/TILL.wav",
    "at": 645.869,
-   "vol": 0.35,
+   "vol": 0.343,
    "len": 1.0
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 646.929,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 649.479,
-   "vol": 0.3
   },
   {
    "file": "v3/006-openai/sfx/WIND.wav",
    "at": 652.337,
-   "vol": 0.25,
+   "vol": 0.207,
    "len": 14.0
-  },
-  {
-   "file": "v3/006-openai/sfx/LID.wav",
-   "at": 654.535,
-   "vol": 0.5
   },
   {
    "file": "v3/006-openai/sfx/SLIDE.wav",
    "at": 656.239,
-   "vol": 0.35,
+   "vol": 0.237,
    "len": 1.8
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 657.836,
-   "vol": 0.16
   },
   {
    "file": "v3/006-openai/sfx/LID.wav",
    "at": 658.217,
-   "vol": 0.6
+   "vol": 0.297
   },
   {
    "file": "v3/006-openai/sfx/WHISTLE.wav",
    "at": 663.376,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 664.866,
-   "vol": 0.16
+   "vol": 0.146
   },
   {
    "file": "v3/006-openai/sfx/KETTLE.wav",
    "at": 674.699,
-   "vol": 0.3,
+   "vol": 0.302,
    "len": 1.6
   },
   {
    "file": "v3/006-openai/sfx/WIND.wav",
    "at": 677.758,
-   "vol": 0.25,
+   "vol": 0.248,
    "len": 4.4
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 679.078,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 682.729,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 682.897,
-   "vol": 0.3,
-   "len": 0.4
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 683.148,
-   "vol": 0.3,
+   "vol": 0.786,
    "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 683.498,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 683.847,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 684.194,
-   "vol": 0.3,
-   "len": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/TILL.wav",
-   "at": 685.518,
-   "vol": 0.35,
-   "len": 0.45
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 686.196,
-   "vol": 0.35,
-   "len": 0.45
-  },
-  {
-   "file": "v3/006-openai/sfx/TILL.wav",
-   "at": 686.731,
-   "vol": 0.35,
-   "len": 0.45
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 687.264,
-   "vol": 0.35,
-   "len": 0.45
-  },
-  {
-   "file": "v3/006-openai/sfx/TILL.wav",
-   "at": 687.778,
-   "vol": 0.35,
-   "len": 0.45
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 688.982,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 689.482,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 689.99,
-   "vol": 0.3,
-   "len": 0.5
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 690.481,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 690.965,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 691.5,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 691.982,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 692.482,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 692.982,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 693.482,
-   "vol": 0.3,
+   "vol": 0.744,
    "len": 0.5
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 693.985,
-   "vol": 0.3,
+   "vol": 0.744,
    "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 694.501,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 694.984,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 695.482,
-   "vol": 0.3,
-   "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 696.182,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 697.573,
-   "vol": 0.26
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 704.073,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 706.247,
-   "vol": 0.18
   },
   {
    "file": "v3/006-openai/sfx/CLICK.wav",
    "at": 706.914,
-   "vol": 0.8,
+   "vol": 0.325,
    "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 708.744,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 709.094,
-   "vol": 0.4
   },
   {
    "file": "v3/006-openai/sfx/CLICK.wav",
    "at": 712.796,
-   "vol": 0.8,
+   "vol": 0.325,
    "len": 0.5
   },
   {
    "file": "v3/006-openai/sfx/SHOVEL.wav",
    "at": 714.622,
-   "vol": 0.35
-  },
-  {
-   "file": "v3/006-openai/sfx/FIREW.wav",
-   "at": 718.966,
-   "vol": 0.22,
-   "len": 0.7
+   "vol": 0.446
   },
   {
    "file": "v3/006-openai/sfx/CLICK.wav",
    "at": 721.57,
-   "vol": 0.8,
+   "vol": 0.325,
    "len": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 724.83,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 726.529,
-   "vol": 0.3
   },
   {
    "file": "v3/006-openai/sfx/CLICK.wav",
    "at": 729.893,
-   "vol": 0.8,
+   "vol": 0.325,
    "len": 0.5
   },
   {
    "file": "v3/006-openai/sfx/SLIDE.wav",
    "at": 735.093,
-   "vol": 0.4,
+   "vol": 0.237,
    "len": 1.9
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 736.593,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/SUITCASE.wav",
-   "at": 737.493,
-   "vol": 0.5
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 738.196,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/DRIP.wav",
-   "at": 744.786,
-   "vol": 0.18
-  },
-  {
-   "file": "v3/006-openai/sfx/HEART.wav",
-   "at": 746.839,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/HEART.wav",
-   "at": 747.739,
-   "vol": 0.6
   },
   {
    "file": "v3/006-openai/sfx/HEART.wav",
    "at": 748.656,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/HEART.wav",
-   "at": 749.476,
-   "vol": 0.7
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 755.837,
-   "vol": 0.3
+   "vol": 0.543
   },
   {
    "file": "v3/006-openai/sfx/STAMPEDE.wav",
    "at": 757.532,
-   "vol": 0.35,
+   "vol": 0.335,
    "len": 3.8
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 761.632,
-   "vol": 0.3,
+   "vol": 0.26,
    "len": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 762.332,
-   "vol": 0.3,
-   "len": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/STAMP.wav",
-   "at": 765.232,
-   "vol": 0.3
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 771.515,
-   "vol": 0.16
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 773.111,
-   "vol": 0.2
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 774.508,
-   "vol": 0.2
-  },
-  {
-   "file": "v3/006-openai/sfx/BOOM.wav",
-   "at": 780.134,
-   "vol": 0.18
   },
   {
    "file": "v3/006-openai/sfx/TYPE.wav",
    "at": 786.637,
-   "vol": 0.4,
+   "vol": 0.286,
    "len": 1.6
   },
   {
    "file": "v3/006-openai/sfx/PING.wav",
    "at": 788.211,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 794.06,
-   "vol": 0.26
+   "vol": 0.389
   },
   {
    "file": "v3/006-openai/sfx/GASP.wav",
    "at": 798.66,
-   "vol": 0.3,
+   "vol": 0.191,
    "len": 1.2
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 800.02,
-   "vol": 0.26
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 802.946,
-   "vol": 0.4,
+   "vol": 0.26,
    "len": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 803.196,
-   "vol": 0.15
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 803.8,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/STRETCHS.wav",
-   "at": 805.728,
-   "vol": 0.26
   },
   {
    "file": "v3/006-openai/sfx/CORK.wav",
    "at": 808.428,
-   "vol": 0.8
-  },
-  {
-   "file": "v3/006-openai/sfx/PING.wav",
-   "at": 809.328,
-   "vol": 0.35
+   "vol": 0.275
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 814.114,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 815.803,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 819.437,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 820.127,
-   "vol": 0.25,
+   "vol": 0.327,
    "len": 0.6
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 820.73,
-   "vol": 0.25,
-   "len": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/BILLS.wav",
-   "at": 821.417,
-   "vol": 0.25,
+   "vol": 0.327,
    "len": 0.6
   },
   {
    "file": "v3/006-openai/sfx/STRETCH.wav",
    "at": 823.117,
-   "vol": 0.28,
+   "vol": 0.205,
    "len": 1.6
   },
   {
    "file": "v3/006-openai/sfx/HEART.wav",
    "at": 824.539,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/HEART.wav",
-   "at": 825.547,
-   "vol": 0.6
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 831.937,
-   "vol": 0.4
-  },
-  {
-   "file": "v3/006-openai/sfx/PAGE.wav",
-   "at": 833.069,
-   "vol": 0.4
+   "vol": 0.966
   },
   {
    "file": "v3/006-openai/sfx/KETTLE.wav",
    "at": 836.657,
-   "vol": 0.3,
+   "vol": 0.17,
    "len": 1.6
-  },
-  {
-   "file": "v3/006-openai/sfx/WHOOSH.wav",
-   "at": 838.62,
-   "vol": 0.5
   },
   {
    "file": "v3/006-openai/sfx/BILLS.wav",
    "at": 841.16,
-   "vol": 0.22,
+   "vol": 0.251,
    "len": 1.2
   },
   {
    "file": "v3/006-openai/sfx/COIN.wav",
    "at": 854.42,
-   "vol": 0.8
+   "vol": 0.379
   }
  ],
  "look": "sticker3"
