@@ -1,5 +1,10 @@
 # 006-openai — handover (block C done, V3 approved → block D session 1, 2026-12-24)
 
+## Text reopened (2026-12-24, 10:29 UTC): block D waits
+- Franco (coordination session, checked): « adapter la redaction a un recit sans sons. Une narration captivante , des partie expliquer clairement ». 19 lines proposed in `views/narration_sans_son_fr.md`; nothing recorded or changed in the script before his OK. After it: script v9, voice of those lines, picture carried onto it (`warp`), animatic v5, then lock again and block D.
+- He has not said yet whether the final has soft music or the voice alone: no sound search or mix; delete nothing.
+- He publishes himself; no session uploads to YouTube.
+
 ## Franco's decisions
 - **V3 approved** (« Valider, moins de pop », D-122): script v8 with its 14 reworded lines, voice, animatic. Score, minutes, E5 not given. He sees the result again at V4.
 - « On finalise ces videos »; his change of style is for later videos, not this one.
@@ -9,7 +14,7 @@
 ## Done
 - **Animatic v4** = v3 with fewer pops (204 → 26), 13 min 44 s, 271 shots, voice + effects: https://drive.google.com/file/d/1QrZDW7r6v4ztkfkgp41ZV7zrojQoNb1d/view
 - `direction/arrivals.py`: how things enter; `KEEP` = the figures and jokes that still pop. `sNN.py` → `build.py` → `animatic.json`. Old times are carried onto the v8 voice (`meta.json` > `warp`); new ones are written `@2~word`. Doc: `system/v3/README.md`.
-- Locks: script v8, audio 2, picture 1: **no timing change now**. E7, timing, wd-ci pass. Nobody has listened to the mix.
+- Locks: script v8, audio 2, picture 1: they reopen for these lines only. E7, timing, wd-ci pass. Nobody has listened to the mix.
 
 ## Next step (block D, `docs/v3/blocks/D.md`)
 1. **Picture**: lip-sync file from `04_audio/voice.wav` → `05_production/lips/voice.lips.json`, add it to `LIPS` in `system/remotion/src/v3/Root.tsx` (`Final-006`). Final look: check `FinalLook` on every set and object of `ext006.tsx`; finish the placeholders (SoftBank: B&W person with a sign; signs, buildings, booth). Render 1080p (`npx remotion render src/v3/index.ts Final-006`), E7 and E3. Do not bring pops back.

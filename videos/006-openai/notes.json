@@ -838,5 +838,19 @@
   "evidence": "animatic v4 (05_production/animatic/006_animatic_v4_540p.mp4), count on animatic.json, frames of the 148 moving arrivals",
   "reason": null,
   "closed_by": "A4"
+ },
+ {
+  "id": "N0061",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/script.md",
+  "severity": "major",
+  "problem": "« adapter la redaction a un recit sans sons. Une narration captivante  , des partie  expliquer clairement »",
+  "status": "open",
+  "resolution": "19 lines proposed (views/narration_sans_son_fr.md), waiting for Franco's OK.",
+  "evidence": "typed by Franco in the coordination session, 2026-12-24 10:29 UTC (checked in its transcript)",
+  "reason": null,
+  "closed_by": null
  }
 ]
