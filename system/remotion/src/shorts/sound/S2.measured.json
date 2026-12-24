@@ -1,71 +1,83 @@
 {
- "voice_speech_lufs": -16.1,
+ "voice_speech_lufs": -16.2,
  "voice_spans": [
   [
    0.16,
-   7.6
+   4.44
   ],
   [
-   7.94,
-   8.94
+   4.94,
+   7.9
   ],
   [
-   9.26,
-   10.76
+   8.24,
+   9.22
   ],
   [
-   11.1,
-   13.26
+   9.56,
+   11.04
   ],
   [
-   13.64,
-   16.6
+   11.76,
+   13.92
   ],
   [
-   16.94,
-   18.62
+   14.3,
+   17.26
   ],
   [
-   19.02,
-   23.86
+   17.6,
+   19.26
   ],
   [
-   24.18,
-   25.48
+   19.68,
+   23.56
   ],
   [
-   25.84,
-   26.94
+   24.0,
+   24.96
   ],
   [
-   27.32,
-   30.34
+   25.28,
+   26.58
   ],
   [
-   30.64,
-   32.96
+   27.66,
+   28.64
   ],
   [
-   33.3,
-   37.28
+   29.04,
+   29.2
   ],
   [
-   37.62,
-   39.78
+   29.48,
+   32.42
   ],
   [
-   40.32,
-   41.42
+   32.72,
+   35.12
   ],
   [
-   41.76,
-   45.9
+   35.66,
+   39.82
+  ],
+  [
+   40.6,
+   42.74
+  ],
+  [
+   43.3,
+   44.4
+  ],
+  [
+   44.86,
+   49.0
   ]
  ],
- "master_gain_db": 2.3,
+ "master_gain_db": 2.5,
  "wav": {
-  "lufs_integrated": -14.1,
-  "lra_lu": 1.7,
+  "lufs_integrated": -14.0,
+  "lra_lu": 2.4,
   "true_peak_dbtp": -1.5
  },
  "events": [
@@ -75,14 +87,14 @@
    "from_franco": false,
    "layer": "music",
    "at": 0,
-   "gain_db": -19.6
+   "gain_db": -19.7
   },
   {
    "id": "KACHING.8",
    "sound": "KACHING.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 3.026,
+   "at": 3.12,
    "gain_db": -16.9
   },
   {
@@ -90,15 +102,15 @@
    "sound": "C1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 4.698,
+   "at": 6.08,
    "gain_db": -17.8
   },
   {
-   "id": "BOING.10",
+   "id": "BOING.12",
    "sound": "C2.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 8.126,
+   "at": 8.416,
    "gain_db": -14.9
   },
   {
@@ -106,39 +118,23 @@
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 10.744,
+   "at": 11.414,
    "gain_db": -11.4
   },
   {
-   "id": "BELL.11",
+   "id": "BELL.13",
    "sound": "BELL.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 11.454,
+   "at": 12.124,
    "gain_db": -6.9
-  },
-  {
-   "id": "POP.12",
-   "sound": "C1.wav",
-   "from_franco": false,
-   "layer": "sfx",
-   "at": 13.799,
-   "gain_db": -21.8
-  },
-  {
-   "id": "POP.13",
-   "sound": "C1.wav",
-   "from_franco": false,
-   "layer": "sfx",
-   "at": 13.979,
-   "gain_db": -21.8
   },
   {
    "id": "POP.14",
    "sound": "C1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 14.159,
+   "at": 14.514,
    "gain_db": -21.8
   },
   {
@@ -146,15 +142,31 @@
    "sound": "C1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 14.339,
+   "at": 14.694,
    "gain_db": -21.8
   },
   {
-   "id": "BILLS.16",
+   "id": "POP.16",
+   "sound": "C1.wav",
+   "from_franco": false,
+   "layer": "sfx",
+   "at": 14.874,
+   "gain_db": -21.8
+  },
+  {
+   "id": "POP.17",
+   "sound": "C1.wav",
+   "from_franco": false,
+   "layer": "sfx",
+   "at": 15.054,
+   "gain_db": -21.8
+  },
+  {
+   "id": "BILLS.18",
    "sound": "BILLS.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 14.709,
+   "at": 15.814,
    "gain_db": -17.2
   },
   {
@@ -162,7 +174,7 @@
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 16.59,
+   "at": 17.24,
    "gain_db": -11.4
   },
   {
@@ -170,47 +182,55 @@
    "sound": "MA.mp3",
    "from_franco": false,
    "layer": "music",
-   "at": 16.72,
-   "gain_db": -10.0
+   "at": 17.37,
+   "gain_db": -10.2
   },
   {
-   "id": "BILLS.17",
-   "sound": "BILLS.mp3",
-   "from_franco": false,
-   "layer": "sfx",
-   "at": 19.959,
-   "gain_db": -18.2
-  },
-  {
-   "id": "STAMP.20",
+   "id": "STAMP.10",
    "sound": "G9.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 20.913,
-   "gain_db": -14.5
-  },
-  {
-   "id": "BILLS.18",
-   "sound": "BILLS.mp3",
-   "from_franco": false,
-   "layer": "sfx",
-   "at": 21.059,
-   "gain_db": -18.2
+   "at": 18.89,
+   "gain_db": -17.5
   },
   {
    "id": "BILLS.19",
    "sound": "BILLS.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 22.159,
+   "at": 20.5,
    "gain_db": -18.2
   },
   {
-   "id": "BOING.21",
+   "id": "BILLS.20",
+   "sound": "BILLS.mp3",
+   "from_franco": false,
+   "layer": "sfx",
+   "at": 21.6,
+   "gain_db": -18.2
+  },
+  {
+   "id": "STAMP.22",
+   "sound": "G9.wav",
+   "from_franco": false,
+   "layer": "sfx",
+   "at": 22.14,
+   "gain_db": -14.5
+  },
+  {
+   "id": "BILLS.21",
+   "sound": "BILLS.mp3",
+   "from_franco": false,
+   "layer": "sfx",
+   "at": 22.7,
+   "gain_db": -18.2
+  },
+  {
+   "id": "BOING.23",
    "sound": "C2.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 23.529,
+   "at": 25.92,
    "gain_db": -13.9
   },
   {
@@ -218,47 +238,55 @@
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 25.483,
+   "at": 26.763,
    "gain_db": -11.4
   },
   {
-   "id": "HIT.22",
+   "id": "BOING.11",
+   "sound": "C2.wav",
+   "from_franco": false,
+   "layer": "sfx",
+   "at": 28.233,
+   "gain_db": -14.9
+  },
+  {
+   "id": "HIT.24",
    "sound": "I1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 30.351,
+   "at": 31.833,
    "gain_db": -9.9
   },
   {
-   "id": "KACHING.23",
+   "id": "KACHING.25",
    "sound": "KACHING.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 32.319,
+   "at": 34.683,
    "gain_db": -13.9
   },
   {
-   "id": "FIRE.24",
+   "id": "FIRE.26",
    "sound": "FIRE.mp3",
    "from_franco": false,
    "layer": "amb",
-   "at": 33.146,
-   "gain_db": -6.8
+   "at": 35.487,
+   "gain_db": -6.9
   },
   {
    "id": "TENSE.2",
    "sound": "MA.mp3",
    "from_franco": false,
    "layer": "music",
-   "at": 33.196,
-   "gain_db": -15.7
+   "at": 35.537,
+   "gain_db": -15.8
   },
   {
    "id": "WHOOSH.7",
    "sound": "W1.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 37.276,
+   "at": 40.247,
    "gain_db": -11.4
   },
   {
@@ -266,29 +294,29 @@
    "sound": "MB.mp3",
    "from_franco": false,
    "layer": "music",
-   "at": 37.406,
-   "gain_db": -21.2
+   "at": 40.377,
+   "gain_db": -21.4
   },
   {
-   "id": "COIN.25",
+   "id": "COIN.27",
    "sound": "COIN.mp3",
    "from_franco": false,
    "layer": "sfx",
-   "at": 37.706,
+   "at": 40.677,
    "gain_db": -15.0
   },
   {
-   "id": "DING.26",
+   "id": "DING.28",
    "sound": "G11.wav",
    "from_franco": false,
    "layer": "sfx",
-   "at": 42.194,
+   "at": 45.295,
    "gain_db": -15.7
   }
  ],
  "mp4": {
-  "lufs_integrated": -14.1,
-  "lra_lu": 1.7,
+  "lufs_integrated": -14.0,
+  "lra_lu": 2.4,
   "true_peak_dbtp": -1.4
  }
 }

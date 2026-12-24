@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scene": "006-openai Short S1",
- "duration": 49.59,
+ "duration": 53.63,
  "voice": "S1/voice.wav",
  "mix": {
   "attack_s": 0.15,
@@ -74,11 +74,11 @@
    "layer": "music",
    "sound": "MUSIC",
    "at": 0,
-   "end": 21.334,
+   "end": 22.035,
    "rel": -16,
    "loop": true,
    "fade_in": 0.05,
-   "fade_out": 0.05
+   "fade_out": 0.08
   },
   {
    "id": "STEP.8",
@@ -95,7 +95,7 @@
    "rel": -20
   },
   {
-   "id": "POP.13",
+   "id": "POP.14",
    "layer": "sfx",
    "sound": "POP",
    "at": 0.72,
@@ -123,122 +123,129 @@
    "rel": -20
   },
   {
+   "id": "STEP.13",
+   "layer": "sfx",
+   "sound": "STEP",
+   "at": 2.274,
+   "rel": -20
+  },
+  {
    "id": "WHOOSH.3",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 2.516,
+   "at": 3.11,
    "rel": -11
   },
   {
-   "id": "BILLS.14",
+   "id": "BILLS.15",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 2.746,
+   "at": 3.34,
    "rel": -17,
    "src_len": 1.6,
    "fade_out": 0.15
   },
   {
-   "id": "KACHING.15",
+   "id": "KACHING.16",
    "layer": "sfx",
    "sound": "KACHING",
-   "at": 4.306,
+   "at": 5.19,
    "rel": -12,
    "fade_out": 0.6,
    "src_len": 2.0
   },
   {
-   "id": "BOING.16",
+   "id": "BOING.17",
    "layer": "sfx",
    "sound": "BOING",
-   "at": 6.964,
+   "at": 7.424,
    "rel": -14
   },
   {
    "id": "WHOOSH.4",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 9.662,
+   "at": 10.552,
    "rel": -11
-  },
-  {
-   "id": "STEP.17",
-   "layer": "sfx",
-   "sound": "STEP",
-   "at": 9.992,
-   "rel": -21
   },
   {
    "id": "STEP.18",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 10.427,
+   "at": 10.882,
    "rel": -21
   },
   {
    "id": "STEP.19",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 10.862,
+   "at": 11.317,
    "rel": -21
   },
   {
    "id": "STEP.20",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 11.296,
+   "at": 11.752,
    "rel": -21
   },
   {
    "id": "STEP.21",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 11.731,
+   "at": 12.186,
    "rel": -21
   },
   {
    "id": "STEP.22",
    "layer": "sfx",
    "sound": "STEP",
-   "at": 12.166,
+   "at": 12.621,
    "rel": -21
   },
   {
-   "id": "STAMP.23",
+   "id": "STEP.23",
+   "layer": "sfx",
+   "sound": "STEP",
+   "at": 13.056,
+   "rel": -21
+  },
+  {
+   "id": "STAMP.24",
    "layer": "sfx",
    "sound": "STAMP",
-   "at": 13.229,
+   "at": 13.812,
    "rel": -10
   },
   {
    "id": "WHOOSH.5",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 14.995,
+   "at": 16.045,
    "rel": -11
   },
   {
-   "id": "DING.24",
+   "id": "DING.25",
    "layer": "sfx",
    "sound": "DING",
-   "at": 16.475,
+   "at": 17.335,
    "rel": -20
   },
   {
-   "id": "CHEER.25",
+   "id": "CHEER.26",
    "layer": "sfx",
    "sound": "CHEER",
-   "at": 18.978,
+   "at": 20.323,
    "rel": -15,
    "src_len": 4.0,
    "fade_in": 0.2,
    "fade_out": 1.2
   },
   {
-   "id": "HIT.26",
+   "id": "HIT.27",
    "layer": "sfx",
    "sound": "HIT",
-   "at": 21.334,
+   "at": 22.835,
    "rel": -8,
    "src_len": 1.5,
    "fade_out": 0.4
@@ -247,15 +254,15 @@
    "id": "WHOOSH.6",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 22.128,
+   "at": 23.648,
    "rel": -11
   },
   {
    "id": "TENSE.1",
    "layer": "music",
    "sound": "TENSE",
-   "at": 22.258,
-   "end": 41.859,
+   "at": 23.778,
+   "end": 45.734,
    "rel": -16,
    "loop": true,
    "src_at": 20,
@@ -263,75 +270,75 @@
    "fade_out": 0.3
   },
   {
-   "id": "BILLS.27",
+   "id": "BILLS.28",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 25.571,
+   "at": 27.058,
    "rel": -17,
    "src_len": 1.6,
    "fade_out": 0.15
   },
   {
-   "id": "KACHING.28",
+   "id": "KACHING.29",
    "layer": "sfx",
    "sound": "KACHING",
-   "at": 27.071,
+   "at": 28.738,
    "rel": -10,
    "src_len": 2.0,
    "fade_out": 0.6
   },
   {
-   "id": "BILLS.29",
+   "id": "BILLS.30",
    "layer": "sfx",
    "sound": "BILLS",
-   "at": 29.941,
+   "at": 32.078,
    "rel": -18,
    "src_len": 1.2,
    "fade_out": 0.15
   },
   {
-   "id": "TILL.30",
+   "id": "TILL.31",
    "layer": "sfx",
    "sound": "TILL",
-   "at": 30.941,
+   "at": 33.638,
    "rel": -14,
    "src_len": 1.5,
    "fade_out": 0.4
   },
   {
-   "id": "POP.31",
+   "id": "POP.32",
    "layer": "sfx",
    "sound": "POP",
-   "at": 33.972,
+   "at": 37.377,
    "rel": -15
   },
   {
-   "id": "DING.32",
+   "id": "DING.33",
    "layer": "sfx",
    "sound": "DING",
-   "at": 37.41,
+   "at": 41.097,
    "rel": -15
   },
   {
-   "id": "BOING.33",
+   "id": "BOING.34",
    "layer": "sfx",
    "sound": "BOING",
-   "at": 40.344,
+   "at": 44.647,
    "rel": -14
   },
   {
    "id": "WHOOSH.7",
    "layer": "sfx",
    "sound": "WHOOSH",
-   "at": 41.729,
+   "at": 45.604,
    "rel": -11
   },
   {
    "id": "MUSIC.2",
    "layer": "music",
    "sound": "MUSIC",
-   "at": 41.859,
-   "end": 49.59,
+   "at": 45.734,
+   "end": 53.63,
    "rel": -16,
    "loop": true,
    "src_at": 40,
@@ -339,24 +346,24 @@
    "fade_out": 0.7
   },
   {
-   "id": "POP.34",
-   "layer": "sfx",
-   "sound": "POP",
-   "at": 42.159,
-   "rel": -14
-  },
-  {
    "id": "POP.35",
    "layer": "sfx",
    "sound": "POP",
-   "at": 42.409,
+   "at": 46.034,
    "rel": -14
   },
   {
-   "id": "HIT.36",
+   "id": "POP.36",
+   "layer": "sfx",
+   "sound": "POP",
+   "at": 46.284,
+   "rel": -14
+  },
+  {
+   "id": "HIT.37",
    "layer": "sfx",
    "sound": "HIT",
-   "at": 46.506,
+   "at": 50.551,
    "rel": -9,
    "src_len": 1.2,
    "fade_out": 0.4

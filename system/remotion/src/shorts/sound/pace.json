@@ -1,0 +1,26 @@
+{
+ "note": "Pauses with a reason (youtubers_method_timing_2026-12-24.md, section 3). after = silence after the line, s; hold = least silence before that word (word or word#n), s; tempo = 1 as recorded, under 1 slower. Starting values, judged by Franco's ear.",
+ "S1": {
+  "L1": {"hold": {"today": 0.4, "than": 0.12}, "after": 0.55}, "L2": {"after": 0.75}, "L3": {"hold": {"and": 0.18}, "after": 0.3},
+  "L4": {"hold": {"by": 0.35, "it": 0.5}, "after": 0.6}, "L5": {"tempo": 0.97, "hold": {"openai's": 0.45, "about#2": 0.2}, "after": 0.45},
+  "L6": {"hold": {"openai": 0.3, "then": 0.5, "they": 0.3}, "after": 0.7}, "L7": {"hold": {"one": 0.35}, "after": 0.45}},
+ "S2": {
+  "L1": {"hold": {"two": 0.12, "that": 0.5}, "after": 0.3}, "L2": {"hold": {"so": 0.3}, "after": 0.7}, "L3": {"hold": {"anyone": 0.35}, "after": 0.3},
+  "L4": {"hold": {"it": 0.3, "in": 0.45}, "after": 0.5}, "L5": {"tempo": 0.97, "hold": {"anthropic's": 0.3, "then": 0.4}, "after": 0.5},
+  "L6": {"hold": {"sixty": 0.2}, "after": 0.75}, "L7": {"hold": {"tell": 0.35}, "after": 0.45}},
+ "S3": {
+  "L1": {"hold": {"let": 0.4}, "after": 0.35}, "L2": {"tempo": 1.03, "hold": {"one": 0.3}, "after": 0.3},
+  "L3": {"tempo": 1.03, "hold": {"every": 0.35, "that": 0.35, "fifty": 0.12}, "after": 0.35}, "L4": {"hold": {"pay": 0.15}, "after": 0.7},
+  "L5": {"hold": {"so": 0.3}, "after": 0.4}, "L6": {"hold": {"research": 0.35, "building": 0.45, "a": 0.12, "the#3": 0.5, "now": 0.5}, "after": 0.5},
+  "L7": {"tempo": 1.03, "hold": {"fifty": 0.2}, "after": 0.4}, "L8": {"tempo": 0.96, "hold": {"two": 0.45, "that's": 0.45}, "after": 0.45},
+  "L9": {"hold": {"openai": 0.4, "about": 0.35}, "after": 0.6}, "L10": {"tempo": 1.03, "hold": {"it's": 0.5, "grow": 0.25, "one": 0.35}, "after": 0.45},
+  "L11": {"hold": {"like": 0.45, "comment": 0.25}, "after": 0.45}},
+ "S4": {
+  "L1": {"hold": {"sam": 0.35, "clearly": 0.15}, "after": 0.5}, "L2": {"hold": {"your": 0.5}, "after": 0.5}, "L3": {"hold": {"openai": 0.3}, "after": 0.35},
+  "L4": {"hold": {"in": 0.25, "then": 0.3, "the": 0.45, "ads": 0.3, "but": 0.3}, "after": 0.5}, "L5": {"after": 0.6}, "L6": {"after": 0.65},
+  "L7": {"tempo": 1.02, "hold": {"and#2": 0.4}, "after": 0.45}, "L8": {"hold": {"on": 0.4, "three": 0.35}, "after": 0.8}, "L9": {"after": 0.4}},
+ "S5": {
+  "L1": {"hold": {"another": 0.4}, "after": 0.35}, "L2": {"after": 0.8}, "L3": {"tempo": 1.02, "hold": {"it": 0.35, "55": 0.25, "31": 0.25}, "after": 0.4},
+  "L4": {"hold": {"menlo": 0.25}, "after": 0.8}, "L5": {"tempo": 1.02, "hold": {"its#2": 0.35, "lost": 0.12, "mostly": 0.2, "but": 0.55}, "after": 0.65},
+  "L6": {"hold": {"they": 0.3, "before": 0.5, "ask": 0.3}, "after": 0.55}, "L7": {"hold": {"tell": 0.35}, "after": 0.4}}
+}

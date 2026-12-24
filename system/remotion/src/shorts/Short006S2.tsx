@@ -10,14 +10,14 @@ import {resolvePose} from '../characters/library';
 import {CharacterLook} from '../characters/look';
 import {anon} from '../characters/plain';
 import {INK} from '../characters/style';
-import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, inLine, near, vpush, vshake, withR} from './kit';
+import {CX, Captions, Co, Figure, Guide, HOME, Line, Place, VCam, VCamera, VH, VW, frontL, frontR, onWord, near, pop, vpush, vshake, withR} from './kit';
 import {Audience, Burst, Dollar, F, Note, Room, Sign, label, st} from './sets';
 import timing from './Short006S2.timing.json';
 
 const LINES = timing.lines as Line[];
 const ln = (id: string) => LINES.find((l) => l.id === id)!;
 const at = (id: string) => ln(id).start;
-const in_ = (id: string, k: number) => inLine(ln(id), k);
+const on = (id: string, word: string, d = 0) => onWord(ln(id), word, d);
 const AN = '#d97757', OA = '#10a37f', XO = 246, XA = 690;
 const open2 = {L: {a: 70, b: 55, hand: 'open' as const}, R: {a: 70, b: 55, hand: 'open' as const}, lean: 0};
 
@@ -41,7 +41,7 @@ const Jar: React.FC<{x: number; y: number; fill: number; s?: number}> = ({x, y, 
 
 // ---------- A: two weeks, side by side (L1, L2) ----------
 const SceneA: React.FC<{t: number}> = ({t}) => {
-  const u = in_('L1', 0.36), up = seg(t, 0.1, u), o = in_('L1', 0.56), q = at('L2'), j = jump(t, u, 80), hop = t > u && t < u + 1.4;
+  const u = on('L1', 'two'), up = seg(t, 0.1, u), o = on('L1', 'openai'), q = at('L2'), j = jump(t, u, 80), hop = t > u && t < u + 1.4;
   const oa: Place = {x: XO, y: F, s: 0.78}, beg = {...resolvePose('idle'), R: frontR(oa, XO + 128, 900, 'open')};
   return (
     <Room wall="#4d5f91" floor="#7f8ea3">
@@ -61,7 +61,7 @@ const Book: React.FC<{x: number; y: number; k: number}> = ({x, y, k}) => (
     {k > 0.9 && <g strokeWidth={6} stroke="#8b949e"><path d="M-160 -56 H-40 M-160 -24 H-60 M-160 8 H-40 M-160 40 H-80" /><path d="M44 48 V10 M80 48 V-14 M116 48 V-40 M152 48 V-62" stroke={AN} strokeWidth={18} strokeLinecap="butt" /></g>}</g>
 );
 const SceneC: React.FC<{t: number}> = ({t}) => {
-  const a = in_('L3', 0.42), b = in_('L3', 0.66), an: Place = {x: CX, y: F - 130, s: 0.86}, k = seg(t, b, b + 0.5), bell = at('L3') + 0.5;
+  const a = on('L3', 'anyone'), b = on('L3', 'everyone'), an: Place = {x: CX, y: F - 130, s: 0.86}, k = seg(t, b, b + 0.5), bell = at('L3') + 0.5;
   const pose = t > b - 0.3 ? mixPose('idle', {...resolvePose('idle'), L: frontL(an, CX - 186, 790), R: frontR(an, CX + 186, 790)}, seg(t, b - 0.3, b + 0.2)) : 'idle';
   return (
     <Room wall="#e0b48c" floor="#b98d5c">
@@ -79,15 +79,15 @@ const SceneC: React.FC<{t: number}> = ({t}) => {
 
 // ---------- D: private = a closed door, a tag and a jar (L4) ----------
 const SceneD: React.FC<{t: number}> = ({t}) => {
-  const a = in_('L4', 0.2), b = in_('L4', 0.42), c = in_('L4', 0.72), oa: Place = {x: XO + 10, y: F, s: 0.96}, d = clamp((t - b) / 0.35), jx = 660;
+  const a = on('L4', 'wants'), b = on('L4', '1', -0.35), c = on('L4', 'mid'), oa: Place = {x: XO + 10, y: F, s: 0.96}, d = clamp((t - b) / 0.35), jx = 660;
   const drop = (i: number) => (t - a - 0.4 - i * 0.42) / 0.5, fill = 0.62 * seg(t, a + 0.6, c);
   return (
     <Room wall="#5f8f84" floor="#c79a63">
-      <g opacity={1 - seg(t, b - 0.2, b)}><Sign x={XO + 10} y={500} w={350} text="PRIVATE" fill="#1f1f22" ink="#fff" size={66} r={-2} /></g>
+      <g opacity={1 - seg(t, b - 0.2, b)}><Sign x={XO + 10} y={lerp(60, 500, Math.pow(clamp((t - on('L4', 'private', -0.3)) / 0.3), 2))} w={350} text="PRIVATE" fill="#1f1f22" ink="#fff" size={66} r={-2} /></g>
       {t > b && <Tag x={XO + 10} y={lerp(-200, 540, d * d)} r={3 * Math.exp(-Math.max(0, t - b - 0.35) * 3) * Math.sin((t - b) * 12)} text="$1.25T" sub="asking price" fill="#a9e2cf" w={330} size={74} />}
       <Jar x={jx} y={F} fill={fill} s={1.35} />
       <text x={jx + 6} y={F - 372} textAnchor="middle" fill="#fff" style={{...label(44), paintOrder: 'stroke', stroke: INK, strokeWidth: 13, strokeLinejoin: 'round'}}>GOAL: $20B</text>
-      <Co id="openai" x={oa.x} y={F} scale={oa.s} turn={0.6} bodyDy={breath(t)} tilt={-6 * seg(t, c, c + 0.4)} pose={mixPose('idle', t > c ? open2 : {...resolvePose('idle'), R: frontR(oa, 500, 880, 'open')}, t > c ? seg(t, c, c + 0.4) : seg(t, a, a + 0.4))} />
+      <Co id="openai" x={oa.x} y={F} scale={oa.s} turn={0.6} bodyDy={breath(t)} tilt={-6 * seg(t, c, c + 0.4)} pose={mixPose(t < a + 0.4 ? mixPose('idle', 'crossed', seg(t, on('L4', 'private', -0.1), on('L4', 'private', 0.2))) : 'idle', t > c ? open2 : {...resolvePose('idle'), R: frontR(oa, 500, 880, 'open')}, t > c ? seg(t, c, c + 0.4) : seg(t, a, a + 0.4))} />
       {Array.from({length: 9}, (_, i) => { const u = drop(i); return u > 0 && u < 1 && t < c ? <Note key={i} x={jx - 60 + ((i * 47) % 120)} y={lerp(420, F - 200, u * u)} r={i * 40 + 120 * u} /> : null; })}
     </Room>
   );
@@ -97,7 +97,7 @@ const SceneD: React.FC<{t: number}> = ({t}) => {
 const D0 = 155.07, CL: [number, string][] = [[155.07, '18 Dec'], [148.5, '21 Dec'], [137.85, '22 Dec'], [152.91, '23 Dec']]; // closes, SF03
 const PYP = 18, yOf = (p: number) => 700 + (D0 - p) * PYP; // chart: pixels per dollar (axis does not start at zero: a price curve, not bars)
 const SceneE: React.FC<{t: number}> = ({t}) => {
-  const f0 = in_('L5', 0.34), f1 = in_('L5', 0.62), g0 = in_('L5', 0.72), g1 = in_('L5', 0.92);
+  const f0 = on('L5', 'drops'), f1 = on('L5', 'two', 0.1), g0 = on('L5', 'jumps'), g1 = on('L5', 'one');
   const u = keys(t, [[f0, 0], [f1, 2], [g0, 2], [g1, 3]]), xs = (q: number) => 130 + q * 225, i = Math.min(2, Math.floor(u)), p = lerp(CL[i][0], CL[i + 1][0], u - i), x = xs(u), y = yOf(p);
   const pts = CL.slice(0, i + 1).map(([v], k) => `${xs(k)} ${yOf(v)}`).concat(`${x} ${y}`), up = u > 2, fall = t > f0 && !up;
   return (
@@ -107,7 +107,7 @@ const SceneE: React.FC<{t: number}> = ({t}) => {
       <path d={`M${pts.join(' L')}`} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" strokeLinejoin="round" />
       <path d={`M${(up ? pts.slice(0, 3) : pts).join(' L')}`} fill="none" stroke={t > f0 ? '#ff6b6b' : '#ffb59b'} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" />
       {up && <path d={`M${pts.slice(2).join(' L')}`} fill="none" stroke="#7be08a" strokeWidth={17} strokeLinecap="round" />}
-      <Co id="anthropic" x={x} y={y - 8} scale={0.5} tilt={fall ? 14 : up ? -5 : 0} bodyDy={breath(t)} pose={fall ? mixPose('idle', 'cheer', seg(t, f0, f0 + 0.3)) : up ? mixPose('cheer', 'idle', seg(t, g1 + 0.5, g1 + 1)) : t > f1 ? 'cheer' : 'idle'} shadow={false} />
+      <Co id="anthropic" x={x} y={y - 8} scale={0.5} tilt={fall ? 14 : up ? -5 : 0} bodyDy={breath(t)} pose={fall ? mixPose('idle', 'cheer', seg(t, f0, f0 + 0.3)) : up ? mixPose('cheer', 'idle', seg(t, g1 + 0.5, g1 + 1)) : t > f1 ? 'cheer' : t < f0 ? mixPose('idle', open2, seg(t, on('L5', 'twist'), on('L5', 'twist', 0.3))) : 'idle'} shadow={false} fx={[{kind: 'exclaim', t: t - on('L5', 'twist'), until: 1.3}]} />
     </Room>
   );
 };
@@ -133,7 +133,7 @@ const SceneG: React.FC<{t: number}> = ({t}) => {
   return (
     <Room wall="#8c5b7f" floor="#c79a63">
       {([['openai', XO - 6, OA], ['anthropic', XA + 6, AN]] as const).map(([id, x, col], i) => { const c: Place = {x, y: F, s: 0.9}, hx = i ? x - 104 : x + 104; return <g key={id}><Co id={id} x={x} y={F} scale={0.9} turn={i ? -0.5 : 0.5} tilt={i ? -3 * sw : -3 * sw} bodyDy={breath(t, i)} pose={mixPose('idle', i ? {...resolvePose('idle'), L: frontL(c, hx, 880, 'open')} : {...resolvePose('idle'), R: frontR(c, hx, 880, 'open')}, k)} /><path d={`M${x - 70} ${F + 16} H${x + 70}`} stroke={col} strokeWidth={14} strokeLinecap="round" /></g>; })}
-      <g transform={`translate(${cx} ${lerp(300, 580, k)})`}><g transform={`scale(${Math.cos(t * 2.6) * 0.25 + 0.85} 1)`}><circle r={92} fill="#d5dbe1" {...st} strokeWidth={10} /><circle r={72} fill="none" stroke="#8b949e" strokeWidth={6} /><text y={2} textAnchor="middle" fill={INK} style={label(50)}>ONE</text><text y={44} textAnchor="middle" fill={INK} style={label(42)}>DIME</text></g></g>
+      <g transform={`translate(${cx} ${lerp(550, 580, k)}) scale(${pop(t, a)})`}><g transform={`scale(${Math.cos(t * 2.6) * 0.25 + 0.85} 1)`}><circle r={92} fill="#d5dbe1" {...st} strokeWidth={10} /><circle r={72} fill="none" stroke="#8b949e" strokeWidth={6} /><text y={2} textAnchor="middle" fill={INK} style={label(50)}>ONE</text><text y={44} textAnchor="middle" fill={INK} style={label(42)}>DIME</text></g></g>
     </Room>
   );
 };
@@ -152,10 +152,10 @@ const SceneH: React.FC<{t: number}> = ({t}) => {
 // ---------- the edit ----------
 type Sh = {from: number; C: React.FC<{t: number}>; cam: (t: number) => VCam; whip?: boolean};
 const SHOTS: Sh[] = [
-  {from: 0, C: SceneA, cam: (t) => vshake(vpush(HOME, t, 0, at('L2'), 0.04), t, in_('L1', 0.36), 9)},
+  {from: 0, C: SceneA, cam: (t) => vshake(vpush(HOME, t, 0, at('L2'), 0.04), t, on('L1', 'two'), 9)},
   {from: at('L3') - 0.2, C: SceneC, cam: (t) => vpush(HOME, t, at('L3'), at('L4'), 0.05), whip: true},
-  {from: at('L4') - 0.2, C: SceneD, cam: (t) => vshake(HOME, t, in_('L4', 0.42) + 0.35, 9), whip: true},
-  {from: at('L5') - 0.2, C: SceneE, cam: (t) => vshake(HOME, t, in_('L5', 0.62), 14), whip: true},
+  {from: at('L4') - 0.2, C: SceneD, cam: (t) => vshake(HOME, t, on('L4', '1', -0.35) + 0.35, 9), whip: true},
+  {from: at('L5') - 0.2, C: SceneE, cam: (t) => t < on('L5', 'eleven', 0.2) ? {x: lerp(330, HOME.x, seg(t, on('L5', 'drops', -0.3), on('L5', 'eleven', 0.2))), y: lerp(690, HOME.y, seg(t, on('L5', 'drops', -0.3), on('L5', 'eleven', 0.2))), zoom: lerp(1.5, 1, seg(t, on('L5', 'drops', -0.3), on('L5', 'eleven', 0.2)))} : vshake(HOME, t, on('L5', 'two', 0.1), 14), whip: true},
   {from: at('L6') - 0.15, C: SceneF, cam: (t) => vpush(HOME, t, at('L6'), at('L7'), 0.06)},
   {from: at('L7') - 0.2, C: SceneG, cam: () => HOME, whip: true},
   {from: at('L8') - 0.15, C: SceneH, cam: () => HOME},
@@ -174,13 +174,13 @@ export const Short006S2: React.FC<{guide?: boolean}> = ({guide}) => {
       <CharacterLook.Provider value="sticker3">
         <svg viewBox={`0 0 ${VW} ${VH}`} width={VW} height={VH}>
           <defs><filter id="whip" x="-10%" y="0" width="120%" height="100%"><feGaussianBlur stdDeviation={`${blur} 0`} /></filter></defs>
-          <g filter={blur > 0.5 ? 'url(#whip)' : undefined}><VCamera cam={s.cam(t)} offset={offset}><s.C t={t} /></VCamera><Audience t={t} /></g>
+          <g filter={blur > 0.5 ? 'url(#whip)' : undefined}><VCamera cam={s.cam(t)} offset={offset}><s.C t={t} /></VCamera><Audience t={t} hits={[on('L1', 'two'), on('L4', 'private'), on('L5', 'two', 0.1), on('L5', 'one'), on('L6', 'sixty')]} /></g>
           {t < L('L2') - 0.05 && <Figure t={t + 0.3} at={0} big="$2 TRILLION" y={385} size={116} />}
           {fig(L('L2'), L('L3') - 0.2, 'SAME BUSINESS?', {color: '#fff', y: 380, size: 92})}
-          {fig(in_('L4', 0.72), L('L5') - 0.2, 'NOT FULL', {sub: 'as of 16 Dec 2026', color: '#ff6b6b', y: 358, size: 84})}
-          {fig(in_('L5', 0.36), in_('L5', 0.72), '−11%', {sub: 'in 2 days (closing prices)', color: '#ff6b6b', y: 380, size: 120})}
-          {fig(in_('L5', 0.8), L('L6') - 0.15, '+11%', {sub: 'the next day, 23 Dec 2026', color: '#7be08a', y: 380, size: 120})}
-          {fig(in_('L6', 0.55), L('L7') - 0.2, '$60 BILLION', {sub: 'in 2027? (Citi, TD Cowen, BofA)', y: 380, size: 110})}
+          {fig(on('L4', "wasn't"), L('L5') - 0.2, 'NOT FULL', {sub: 'as of 16 Dec 2026', color: '#ff6b6b', y: 358, size: 84})}
+          {fig(on('L5', 'eleven'), on('L5', 'jumps'), '−11%', {sub: 'in 2 days (closing prices)', color: '#ff6b6b', y: 380, size: 120})}
+          {fig(on('L5', 'eleven#2'), L('L6') - 0.15, '+11%', {sub: 'the next day, 23 Dec 2026', color: '#7be08a', y: 380, size: 120})}
+          {fig(on('L6', 'sixty'), L('L7') - 0.2, '$60 BILLION', {sub: 'in 2027? (Citi, TD Cowen, BofA)', y: 380, size: 110})}
           {fig(L('L7') + 0.1, L('L8') - 0.15, 'WHOSE DIME?', {sub: 'tell me in the comments', y: 390, size: 104})}
           {fig(L('L8') + 0.2, 999, 'NEXT SHORT', {color: '#fff', y: 385, size: 90})}
           <Captions t={t} lines={LINES} />

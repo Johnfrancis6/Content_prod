@@ -1,103 +1,627 @@
 {
  "short": "S2",
  "fps": 30,
- "duration": 46.81,
- "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
+ "duration": 49.91,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word",
  "lines": [
   {
    "id": "L1",
    "start": 0.15,
-   "end": 7.606,
+   "end": 7.916,
    "text": "On December 18th, | Anthropic closed above | two trillion dollars. | That same week, OpenAI | was still looking for money.",
    "g": [
     0.15,
-    1.81,
-    3.126,
-    4.65,
-    6.21
+    1.71,
+    3.21,
+    4.94,
+    6.52
+   ],
+   "w": [
+    [
+     "on",
+     0.15
+    ],
+    [
+     "december",
+     0.45
+    ],
+    [
+     "18th",
+     0.75
+    ],
+    [
+     "anthropic",
+     1.71
+    ],
+    [
+     "closed",
+     2.37
+    ],
+    [
+     "above",
+     2.67
+    ],
+    [
+     "two",
+     3.21
+    ],
+    [
+     "trillion",
+     3.47
+    ],
+    [
+     "dollars",
+     4.116
+    ],
+    [
+     "that",
+     4.94
+    ],
+    [
+     "same",
+     5.28
+    ],
+    [
+     "week",
+     5.64
+    ],
+    [
+     "openai",
+     6.08
+    ],
+    [
+     "was",
+     6.52
+    ],
+    [
+     "still",
+     6.8
+    ],
+    [
+     "looking",
+     7.08
+    ],
+    [
+     "for",
+     7.34
+    ],
+    [
+     "money",
+     7.58
+    ]
    ]
   },
   {
    "id": "L2",
-   "start": 7.926,
-   "end": 10.754,
+   "start": 8.216,
+   "end": 11.044,
    "text": "Same business. | So why such different weeks?",
    "g": [
-    7.926,
-    9.266
+    8.216,
+    9.556
+   ],
+   "w": [
+    [
+     "same",
+     8.216
+    ],
+    [
+     "business",
+     8.536
+    ],
+    [
+     "so",
+     9.556
+    ],
+    [
+     "why",
+     9.716
+    ],
+    [
+     "such",
+     9.896
+    ],
+    [
+     "different",
+     10.276
+    ],
+    [
+     "weeks",
+     10.516
+    ]
    ]
   },
   {
    "id": "L3",
-   "start": 11.074,
-   "end": 16.6,
+   "start": 11.744,
+   "end": 17.27,
    "text": "Anthropic joined | the stock market in November. | Anyone can buy a share, | and everyone can read | its accounts.",
    "g": [
-    11.074,
-    11.914,
-    13.694,
-    14.734,
-    15.914
+    11.744,
+    12.584,
+    14.314,
+    15.404,
+    16.584
+   ],
+   "w": [
+    [
+     "anthropic",
+     11.744
+    ],
+    [
+     "joined",
+     12.304
+    ],
+    [
+     "the",
+     12.584
+    ],
+    [
+     "stock",
+     12.744
+    ],
+    [
+     "market",
+     13.034
+    ],
+    [
+     "in",
+     13.244
+    ],
+    [
+     "november",
+     13.444
+    ],
+    [
+     "anyone",
+     14.314
+    ],
+    [
+     "can",
+     14.584
+    ],
+    [
+     "buy",
+     14.844
+    ],
+    [
+     "a",
+     15.044
+    ],
+    [
+     "share",
+     15.184
+    ],
+    [
+     "and",
+     15.404
+    ],
+    [
+     "everyone",
+     15.864
+    ],
+    [
+     "can",
+     16.104
+    ],
+    [
+     "read",
+     16.404
+    ],
+    [
+     "its",
+     16.584
+    ],
+    [
+     "accounts",
+     16.744
+    ]
    ]
   },
   {
    "id": "L4",
-   "start": 16.92,
-   "end": 25.493,
+   "start": 17.57,
+   "end": 26.593,
    "text": "OpenAI is still private. | It wants up to twenty billion, | at a price of | 1.25 trillion. | In mid-December, | the round still wasn't full.",
    "g": [
-    16.92,
-    19.08,
-    20.58,
-    21.54,
-    22.84,
-    24.18
+    17.57,
+    19.68,
+    21.23,
+    22.19,
+    24.0,
+    25.29
+   ],
+   "w": [
+    [
+     "openai",
+     17.57
+    ],
+    [
+     "is",
+     18.25
+    ],
+    [
+     "still",
+     18.55
+    ],
+    [
+     "private",
+     18.89
+    ],
+    [
+     "it",
+     19.68
+    ],
+    [
+     "wants",
+     19.7
+    ],
+    [
+     "up",
+     20.24
+    ],
+    [
+     "to",
+     20.26
+    ],
+    [
+     "twenty",
+     20.57
+    ],
+    [
+     "billion",
+     20.89
+    ],
+    [
+     "at",
+     21.23
+    ],
+    [
+     "a",
+     21.83
+    ],
+    [
+     "price",
+     21.85
+    ],
+    [
+     "of",
+     22.01
+    ],
+    [
+     "1",
+     22.19
+    ],
+    [
+     "25",
+     22.55
+    ],
+    [
+     "trillion",
+     23.26
+    ],
+    [
+     "in",
+     24.0
+    ],
+    [
+     "mid",
+     24.24
+    ],
+    [
+     "december",
+     24.4
+    ],
+    [
+     "the",
+     25.29
+    ],
+    [
+     "round",
+     25.31
+    ],
+    [
+     "still",
+     25.6
+    ],
+    [
+     "wasn't",
+     25.92
+    ],
+    [
+     "full",
+     26.32
+    ]
    ]
   },
   {
    "id": "L5",
-   "start": 25.813,
-   "end": 32.976,
+   "start": 27.093,
+   "end": 35.137,
    "text": "But then comes the twist: | Anthropic's stock drops | eleven percent in two days, | then jumps almost | eleven percent in one.",
    "g": [
-    25.813,
-    26.986,
-    28.539,
-    30.613,
-    31.601
+    27.093,
+    29.493,
+    30.693,
+    32.723,
+    33.843
+   ],
+   "w": [
+    [
+     "but",
+     27.093
+    ],
+    [
+     "then",
+     27.646
+    ],
+    [
+     "comes",
+     27.813
+    ],
+    [
+     "the",
+     28.073
+    ],
+    [
+     "twist",
+     28.233
+    ],
+    [
+     "anthropic's",
+     29.493
+    ],
+    [
+     "stock",
+     29.893
+    ],
+    [
+     "drops",
+     30.303
+    ],
+    [
+     "eleven",
+     30.693
+    ],
+    [
+     "percent",
+     31.002
+    ],
+    [
+     "in",
+     31.493
+    ],
+    [
+     "two",
+     31.733
+    ],
+    [
+     "days",
+     31.993
+    ],
+    [
+     "then",
+     32.723
+    ],
+    [
+     "jumps",
+     32.933
+    ],
+    [
+     "almost",
+     33.443
+    ],
+    [
+     "eleven",
+     33.843
+    ],
+    [
+     "percent",
+     34.124
+    ],
+    [
+     "in",
+     34.593
+    ],
+    [
+     "one",
+     34.773
+    ]
    ]
   },
   {
    "id": "L6",
-   "start": 33.296,
-   "end": 37.286,
+   "start": 35.637,
+   "end": 39.827,
    "text": "And some of its own IPO banks | say it could burn | sixty billion next year.",
    "g": [
-    33.296,
-    34.956,
-    35.774
+    35.637,
+    37.297,
+    38.276
+   ],
+   "w": [
+    [
+     "and",
+     35.637
+    ],
+    [
+     "some",
+     35.877
+    ],
+    [
+     "of",
+     36.037
+    ],
+    [
+     "its",
+     36.137
+    ],
+    [
+     "own",
+     36.257
+    ],
+    [
+     "ipo",
+     36.437
+    ],
+    [
+     "banks",
+     36.977
+    ],
+    [
+     "say",
+     37.297
+    ],
+    [
+     "it",
+     37.677
+    ],
+    [
+     "could",
+     37.697
+    ],
+    [
+     "burn",
+     37.717
+    ],
+    [
+     "sixty",
+     38.276
+    ],
+    [
+     "billion",
+     38.697
+    ],
+    [
+     "next",
+     39.037
+    ],
+    [
+     "year",
+     39.437
+    ]
    ]
   },
   {
    "id": "L7",
-   "start": 37.606,
-   "end": 41.424,
+   "start": 40.577,
+   "end": 44.395,
    "text": "Which one would you trust | with your last dime? | Tell me in the comments.",
    "g": [
-    37.606,
-    38.586,
-    40.366
+    40.577,
+    41.557,
+    43.297
+   ],
+   "w": [
+    [
+     "which",
+     40.577
+    ],
+    [
+     "one",
+     40.737
+    ],
+    [
+     "would",
+     40.957
+    ],
+    [
+     "you",
+     41.117
+    ],
+    [
+     "trust",
+     41.297
+    ],
+    [
+     "with",
+     41.557
+    ],
+    [
+     "your",
+     41.817
+    ],
+    [
+     "last",
+     41.957
+    ],
+    [
+     "dime",
+     42.217
+    ],
+    [
+     "tell",
+     43.297
+    ],
+    [
+     "me",
+     43.457
+    ],
+    [
+     "in",
+     43.617
+    ],
+    [
+     "the",
+     43.717
+    ],
+    [
+     "comments",
+     43.837
+    ]
    ]
   },
   {
    "id": "L8",
-   "start": 41.744,
-   "end": 45.907,
+   "start": 44.845,
+   "end": 49.009,
    "text": "Next Short: | how OpenAI loses money, | explained with one dollar.",
    "g": [
-    41.744,
-    42.744,
-    44.324
+    44.845,
+    45.735,
+    47.425
+   ],
+   "w": [
+    [
+     "next",
+     44.845
+    ],
+    [
+     "short",
+     45.165
+    ],
+    [
+     "how",
+     45.735
+    ],
+    [
+     "openai",
+     46.025
+    ],
+    [
+     "loses",
+     46.625
+    ],
+    [
+     "money",
+     46.945
+    ],
+    [
+     "explained",
+     47.425
+    ],
+    [
+     "with",
+     48.005
+    ],
+    [
+     "one",
+     48.245
+    ],
+    [
+     "dollar",
+     48.585
+    ]
    ]
   }
  ]

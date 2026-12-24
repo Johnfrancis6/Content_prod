@@ -1,0 +1,53 @@
+{
+ "forced": {},
+ "lines": {
+  "L5.01.01": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 5.25,
+   "heard": "One study says anthropic is beating open AI, another says it's losing ground."
+  },
+  "L5.01.02": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 0.84,
+   "heard": "So who's right?"
+  },
+  "L5.01.03": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 9.86,
+   "heard": "Scoreboard 1 from Menlo Ventures. It estimates that when US companies pay to build with AI models, 55 % goes to Anthropic, 31 % to OpenAI."
+  },
+  "L5.01.04": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 3.33,
+   "heard": "One detail, Menlo is an investor in anthropic."
+  },
+  "L5.01.05": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 12.49,
+   "heard": "Scoreboard 2 from RAMP, which tracks what its business customers pay. Its economist says Anthropic lost nine points in six months, mostly to open AI. But even there, Anthropic still leads."
+  },
+  "L5.01.06": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 5.95,
+   "heard": "Both can be true, they don't measure the same thing. Before you believe a winner, ask who's holding the scoreboard."
+  },
+  "L5.01.07": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 3.19,
+   "heard": "Which AI do you use at work? Tell me in the comments!"
+  },
+  "L5.01.08": {
+   "take": "w1235",
+   "wer": 0.0,
+   "s": 3.6,
+   "heard": "Next short, it all began with a donation box."
+  }
+ }
+}

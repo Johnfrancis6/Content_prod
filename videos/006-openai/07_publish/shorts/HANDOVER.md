@@ -17,8 +17,14 @@
 - 2026-12-24, Franco: « Oui, fais la suite » (S1, S2 voice and sound OK), then « les musics seront changee plustard. Fait uns des shorts en style explainer : un personage qui explique la facon dont open ai perd de l'argent d'une maniere simple et assz detaille. » → S3 is now that explainer (presenter: The Blasé, one dollar against its costs, F066). The old S3 "three cash registers" (script only) is kept at the end of `scripts_fr.md`.
 - S3 (63.2 s), S4 (50.1 s), S5 (46.6 s) made with voice, music, sounds: Drive `draft/006-openai_S3_v1.mp4`, `S4_v1`, `S5_v1`. S2 re-made because its last line announces the explainer: `draft/006-openai_S2_v2.mp4` replaces `S2_v1`. Words checked by Whisper, −14 LUFS, frames inspected. Shared edit in `edit.tsx`.
 
+- 2026-12-24, Franco in the coordination session (relayed): « la longue vide d'open  ai est a  rafiner. La narration et les animations sont a rafiner. ameliore la qualite de l'animation. inspire toi des conseils de grands  youtubeurs quelle  est leur methodes d'animation veille a la coherence du timing .  si  certains principes ont ete  oublier lors de la conceptions du contenu  veille a sa correction pour un  rendu plus agreable .  Fait de meme pour les autres contenus ». Timing pass on S1 to S5 (method: `research_notes/concurrence/youtubers_method_timing_2026-12-24.md`), wording and takes unchanged:
+  - Found: every pause was 0.32 s; events sat on an estimated share of the line, not on the word; S5 had long quiet shots.
+  - Now: pauses chosen in `sound/pace.json` (0.3 to 0.8 s between lines, holds inside lines); start of every word measured (`w` in the timing files); each event cued by word, `on('L6', 'gone')`; arrivals with overshoot, public jumps on impacts, music stops before two reveals.
+  - Checked: no still stretch over 2.5 s (`fps=5` pixel difference), frames at 2.5 to 4 per second read, words heard again by Whisper on the final voices.
+  - Drive `draft/`: S1_v2 (53.6 s), S2_v3 (49.9 s), S3_v2 (69.2 s), S4_v2 (54.2 s), S5_v2 (49.5 s); they replace the versions above. Use the same method for S6.
+
 ## Waiting for Franco
-1. His view of S3 (explainer), S4, S5.
+1. His view of S1 to S5 after the timing pass, by ear for the pauses.
 2. The new music (he changes it later); today's two tracks are placeholders, LIC-PIX-0002 / 0003 `to_check`.
 
 ## Next step

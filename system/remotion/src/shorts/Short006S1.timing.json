@@ -1,105 +1,617 @@
 {
  "short": "S1",
  "fps": 30,
- "duration": 49.59,
- "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
+ "duration": 53.63,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word",
  "lines": [
   {
    "id": "L1",
    "start": 0.15,
-   "end": 6.624,
+   "end": 6.854,
    "text": "Eleven people left OpenAI | to build a rival. | Today, that rival | brings in more money | than OpenAI.",
    "g": [
     0.15,
     1.79,
-    2.81,
-    4.51,
-    5.67
+    3.29,
+    4.62,
+    5.96
+   ],
+   "w": [
+    [
+     "eleven",
+     0.15
+    ],
+    [
+     "people",
+     0.59
+    ],
+    [
+     "left",
+     0.95
+    ],
+    [
+     "openai",
+     1.29
+    ],
+    [
+     "to",
+     1.79
+    ],
+    [
+     "build",
+     2.11
+    ],
+    [
+     "a",
+     2.33
+    ],
+    [
+     "rival",
+     2.49
+    ],
+    [
+     "today",
+     3.29
+    ],
+    [
+     "that",
+     3.58
+    ],
+    [
+     "rival",
+     4.26
+    ],
+    [
+     "brings",
+     4.62
+    ],
+    [
+     "in",
+     4.98
+    ],
+    [
+     "more",
+     5.18
+    ],
+    [
+     "money",
+     5.5
+    ],
+    [
+     "than",
+     5.96
+    ],
+    [
+     "openai",
+     6.1
+    ]
    ]
   },
   {
    "id": "L2",
-   "start": 6.944,
-   "end": 9.672,
+   "start": 7.404,
+   "end": 10.132,
    "text": "How do you get overtaken | by your own ex-employees?",
    "g": [
-    6.944,
-    8.084
+    7.404,
+    8.544
+   ],
+   "w": [
+    [
+     "how",
+     7.404
+    ],
+    [
+     "do",
+     7.564
+    ],
+    [
+     "you",
+     7.684
+    ],
+    [
+     "get",
+     7.784
+    ],
+    [
+     "overtaken",
+     7.904
+    ],
+    [
+     "by",
+     8.544
+    ],
+    [
+     "your",
+     8.804
+    ],
+    [
+     "own",
+     8.944
+    ],
+    [
+     "ex",
+     9.144
+    ],
+    [
+     "employees",
+     9.344
+    ]
    ]
   },
   {
    "id": "L3",
-   "start": 9.992,
-   "end": 15.005,
+   "start": 10.882,
+   "end": 16.075,
    "text": "Around the end of 2020, | they walk out | and start Anthropic, | the company behind Claude.",
    "g": [
-    9.992,
-    11.732,
-    12.312,
-    13.672
+    10.882,
+    12.612,
+    13.442,
+    14.792
+   ],
+   "w": [
+    [
+     "around",
+     10.882
+    ],
+    [
+     "the",
+     11.162
+    ],
+    [
+     "end",
+     11.342
+    ],
+    [
+     "of",
+     11.622
+    ],
+    [
+     "2020",
+     11.782
+    ],
+    [
+     "they",
+     12.612
+    ],
+    [
+     "walk",
+     12.632
+    ],
+    [
+     "out",
+     12.942
+    ],
+    [
+     "and",
+     13.442
+    ],
+    [
+     "start",
+     13.562
+    ],
+    [
+     "anthropic",
+     13.862
+    ],
+    [
+     "the",
+     14.792
+    ],
+    [
+     "company",
+     14.912
+    ],
+    [
+     "behind",
+     15.202
+    ],
+    [
+     "claude",
+     15.602
+    ]
    ]
   },
   {
    "id": "L4",
-   "start": 15.325,
-   "end": 22.138,
+   "start": 16.375,
+   "end": 23.378,
    "text": "Then OpenAI launches ChatGPT. | By one estimate, | a hundred million users | in two months. | It looks like game over.",
    "g": [
-    15.325,
-    18.185,
-    18.981,
-    20.165,
-    21.245
+    16.375,
+    19.235,
+    20.275,
+    21.215,
+    22.485
+   ],
+   "w": [
+    [
+     "then",
+     16.375
+    ],
+    [
+     "openai",
+     16.635
+    ],
+    [
+     "launches",
+     17.235
+    ],
+    [
+     "chatgpt",
+     17.845
+    ],
+    [
+     "by",
+     19.235
+    ],
+    [
+     "one",
+     19.255
+    ],
+    [
+     "estimate",
+     19.595
+    ],
+    [
+     "a",
+     20.275
+    ],
+    [
+     "hundred",
+     20.323
+    ],
+    [
+     "million",
+     20.515
+    ],
+    [
+     "users",
+     20.755
+    ],
+    [
+     "in",
+     21.215
+    ],
+    [
+     "two",
+     21.435
+    ],
+    [
+     "months",
+     21.615
+    ],
+    [
+     "it",
+     22.485
+    ],
+    [
+     "looks",
+     22.505
+    ],
+    [
+     "like",
+     22.685
+    ],
+    [
+     "game",
+     22.885
+    ],
+    [
+     "over",
+     23.045
+    ]
    ]
   },
   {
    "id": "L5",
-   "start": 22.458,
-   "end": 33.302,
+   "start": 23.978,
+   "end": 35.607,
    "text": "But by late October 2026, | Anthropic's sales were running | at about 81 billion dollars | a year. | OpenAI's, a month later: | about 50, according to | the Wall Street Journal.",
    "g": [
-    22.458,
-    23.975,
-    26.298,
-    27.878,
-    29.238,
-    31.038,
-    32.338
+    23.978,
+    26.458,
+    27.938,
+    29.538,
+    31.428,
+    33.168,
+    34.608
+   ],
+   "w": [
+    [
+     "but",
+     23.978
+    ],
+    [
+     "by",
+     24.158
+    ],
+    [
+     "late",
+     24.298
+    ],
+    [
+     "october",
+     24.518
+    ],
+    [
+     "2026",
+     24.918
+    ],
+    [
+     "anthropic's",
+     26.458
+    ],
+    [
+     "sales",
+     27.058
+    ],
+    [
+     "were",
+     27.458
+    ],
+    [
+     "running",
+     27.718
+    ],
+    [
+     "at",
+     27.938
+    ],
+    [
+     "about",
+     28.118
+    ],
+    [
+     "81",
+     28.528
+    ],
+    [
+     "billion",
+     28.898
+    ],
+    [
+     "dollars",
+     29.248
+    ],
+    [
+     "a",
+     29.538
+    ],
+    [
+     "year",
+     30.118
+    ],
+    [
+     "openai's",
+     31.428
+    ],
+    [
+     "a",
+     32.058
+    ],
+    [
+     "month",
+     32.078
+    ],
+    [
+     "later",
+     32.408
+    ],
+    [
+     "about",
+     33.168
+    ],
+    [
+     "50",
+     33.388
+    ],
+    [
+     "according",
+     34.308
+    ],
+    [
+     "to",
+     34.368
+    ],
+    [
+     "the",
+     34.608
+    ],
+    [
+     "wall",
+     34.708
+    ],
+    [
+     "street",
+     34.908
+    ],
+    [
+     "journal",
+     35.168
+    ]
    ]
   },
   {
    "id": "L6",
-   "start": 33.622,
-   "end": 41.739,
+   "start": 36.057,
+   "end": 45.234,
    "text": "Careful: each company | counts its own way. | OpenAI says | its business sales doubled | last summer. | Then, reportedly, | they stalled.",
    "g": [
-    33.622,
-    34.942,
-    36.842,
-    37.462,
-    38.722,
-    40.042,
-    41.162
+    36.057,
+    37.377,
+    39.577,
+    40.197,
+    41.457,
+    43.127,
+    44.657
+   ],
+   "w": [
+    [
+     "careful",
+     36.057
+    ],
+    [
+     "each",
+     36.847
+    ],
+    [
+     "company",
+     37.037
+    ],
+    [
+     "counts",
+     37.377
+    ],
+    [
+     "its",
+     37.717
+    ],
+    [
+     "own",
+     37.877
+    ],
+    [
+     "way",
+     38.037
+    ],
+    [
+     "openai",
+     39.577
+    ],
+    [
+     "says",
+     39.817
+    ],
+    [
+     "its",
+     40.197
+    ],
+    [
+     "business",
+     40.417
+    ],
+    [
+     "sales",
+     40.717
+    ],
+    [
+     "doubled",
+     41.097
+    ],
+    [
+     "last",
+     41.457
+    ],
+    [
+     "summer",
+     41.757
+    ],
+    [
+     "then",
+     43.127
+    ],
+    [
+     "reportedly",
+     43.647
+    ],
+    [
+     "they",
+     44.657
+    ],
+    [
+     "stalled",
+     44.697
+    ]
    ]
   },
   {
    "id": "L7",
-   "start": 42.059,
-   "end": 45.756,
+   "start": 45.934,
+   "end": 49.671,
    "text": "So, ChatGPT or Claude? | One word in the comments.",
    "g": [
-    42.059,
-    44.479
+    45.934,
+    48.434
+   ],
+   "w": [
+    [
+     "so",
+     45.934
+    ],
+    [
+     "chatgpt",
+     46.214
+    ],
+    [
+     "or",
+     47.274
+    ],
+    [
+     "claude",
+     47.574
+    ],
+    [
+     "one",
+     48.434
+    ],
+    [
+     "word",
+     48.654
+    ],
+    [
+     "in",
+     48.874
+    ],
+    [
+     "the",
+     49.014
+    ],
+    [
+     "comments",
+     49.134
+    ]
    ]
   },
   {
    "id": "L8",
-   "start": 46.076,
-   "end": 48.686,
+   "start": 50.121,
+   "end": 52.732,
    "text": "Next Short: | the two-trillion-dollar day.",
    "g": [
-    46.076,
-    47.276
+    50.121,
+    51.421
+   ],
+   "w": [
+    [
+     "next",
+     50.121
+    ],
+    [
+     "short",
+     50.681
+    ],
+    [
+     "the",
+     51.421
+    ],
+    [
+     "two",
+     51.441
+    ],
+    [
+     "trillion",
+     51.701
+    ],
+    [
+     "dollar",
+     52.001
+    ],
+    [
+     "day",
+     52.301
+    ]
    ]
   }
  ]

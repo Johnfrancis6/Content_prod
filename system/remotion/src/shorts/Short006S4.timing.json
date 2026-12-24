@@ -1,123 +1,655 @@
 {
  "short": "S4",
  "fps": 30,
- "duration": 50.08,
- "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py)",
+ "duration": 54.24,
+ "status": "measured on the narrator voice (Qwen3-TTS clone of the channel narrator, make_short.py); w = start of every word",
  "lines": [
   {
    "id": "L1",
    "start": 0.15,
-   "end": 6.442,
+   "end": 6.862,
    "text": "Anthropic made a Super Bowl ad | mocking ChatGPT. | Sam Altman called it | clearly dishonest.",
    "g": [
     0.15,
     2.09,
-    4.31,
-    5.29
+    4.66,
+    5.76
+   ],
+   "w": [
+    [
+     "anthropic",
+     0.15
+    ],
+    [
+     "made",
+     0.87
+    ],
+    [
+     "a",
+     1.05
+    ],
+    [
+     "super",
+     1.19
+    ],
+    [
+     "bowl",
+     1.53
+    ],
+    [
+     "ad",
+     1.75
+    ],
+    [
+     "mocking",
+     2.09
+    ],
+    [
+     "chatgpt",
+     2.73
+    ],
+    [
+     "sam",
+     4.66
+    ],
+    [
+     "altman",
+     4.78
+    ],
+    [
+     "called",
+     5.14
+    ],
+    [
+     "it",
+     5.44
+    ],
+    [
+     "clearly",
+     5.76
+    ],
+    [
+     "dishonest",
+     6.13
+    ]
    ]
   },
   {
    "id": "L2",
-   "start": 6.762,
-   "end": 9.671,
+   "start": 7.362,
+   "end": 10.501,
    "text": "What were they | fighting about? | Your free ChatGPT.",
    "g": [
-    6.762,
-    7.242,
-    8.242
+    7.362,
+    7.842,
+    9.092
+   ],
+   "w": [
+    [
+     "what",
+     7.362
+    ],
+    [
+     "were",
+     7.522
+    ],
+    [
+     "they",
+     7.662
+    ],
+    [
+     "fighting",
+     7.842
+    ],
+    [
+     "about",
+     8.102
+    ],
+    [
+     "your",
+     9.092
+    ],
+    [
+     "free",
+     9.112
+    ],
+    [
+     "chatgpt",
+     9.532
+    ]
    ]
   },
   {
    "id": "L3",
-   "start": 9.991,
-   "end": 15.839,
+   "start": 11.001,
+   "end": 17.149,
    "text": "January 2026. | OpenAI says it will test ads, | for free users | and its eight-dollar plan.",
    "g": [
-    9.991,
-    11.891,
-    13.471,
-    14.491
+    11.001,
+    13.215,
+    14.781,
+    15.801
+   ],
+   "w": [
+    [
+     "january",
+     11.001
+    ],
+    [
+     "2026",
+     11.381
+    ],
+    [
+     "openai",
+     13.215
+    ],
+    [
+     "says",
+     13.501
+    ],
+    [
+     "it",
+     13.861
+    ],
+    [
+     "will",
+     14.021
+    ],
+    [
+     "test",
+     14.161
+    ],
+    [
+     "ads",
+     14.541
+    ],
+    [
+     "for",
+     14.781
+    ],
+    [
+     "free",
+     15.141
+    ],
+    [
+     "users",
+     15.441
+    ],
+    [
+     "and",
+     15.801
+    ],
+    [
+     "its",
+     16.001
+    ],
+    [
+     "eight",
+     16.331
+    ],
+    [
+     "dollar",
+     16.521
+    ],
+    [
+     "plan",
+     16.541
+    ]
    ]
   },
   {
    "id": "L4",
-   "start": 16.159,
-   "end": 25.011,
+   "start": 17.499,
+   "end": 27.081,
    "text": "February. | In Anthropic's ad, | a chatbot gives advice, | then starts selling. | The line online: | ads are coming to AI, | but not to Claude.",
    "g": [
-    16.159,
-    17.459,
-    18.599,
-    20.159,
-    21.619,
-    22.939,
-    23.879
+    17.499,
+    18.729,
+    19.939,
+    21.559,
+    23.109,
+    24.769,
+    25.987
+   ],
+   "w": [
+    [
+     "february",
+     17.499
+    ],
+    [
+     "in",
+     18.729
+    ],
+    [
+     "anthropic's",
+     18.749
+    ],
+    [
+     "ad",
+     19.499
+    ],
+    [
+     "a",
+     19.939
+    ],
+    [
+     "chatbot",
+     19.999
+    ],
+    [
+     "gives",
+     20.459
+    ],
+    [
+     "advice",
+     20.699
+    ],
+    [
+     "then",
+     21.559
+    ],
+    [
+     "starts",
+     21.749
+    ],
+    [
+     "selling",
+     22.029
+    ],
+    [
+     "the",
+     23.109
+    ],
+    [
+     "line",
+     23.129
+    ],
+    [
+     "online",
+     23.469
+    ],
+    [
+     "ads",
+     24.769
+    ],
+    [
+     "are",
+     24.769
+    ],
+    [
+     "coming",
+     24.909
+    ],
+    [
+     "to",
+     25.109
+    ],
+    [
+     "ai",
+     25.359
+    ],
+    [
+     "but",
+     25.987
+    ],
+    [
+     "not",
+     26.249
+    ],
+    [
+     "to",
+     26.489
+    ],
+    [
+     "claude",
+     26.669
+    ]
    ]
   },
   {
    "id": "L5",
-   "start": 25.331,
-   "end": 25.772,
+   "start": 27.581,
+   "end": 28.021,
    "text": "Altman:",
    "g": [
-    25.331
+    27.581
+   ],
+   "w": [
+    [
+     "altman",
+     27.581
+    ]
    ]
   },
   {
    "id": "L6",
-   "start": 26.092,
-   "end": 29.423,
+   "start": 28.621,
+   "end": 31.953,
    "text": "We would obviously never | run ads in the way | Anthropic depicts them.",
    "g": [
-    26.092,
-    27.172,
-    28.232
+    28.621,
+    29.701,
+    30.761
+   ],
+   "w": [
+    [
+     "we",
+     28.621
+    ],
+    [
+     "would",
+     28.761
+    ],
+    [
+     "obviously",
+     28.901
+    ],
+    [
+     "never",
+     29.261
+    ],
+    [
+     "run",
+     29.701
+    ],
+    [
+     "ads",
+     30.001
+    ],
+    [
+     "in",
+     30.301
+    ],
+    [
+     "the",
+     30.501
+    ],
+    [
+     "way",
+     30.601
+    ],
+    [
+     "anthropic",
+     30.761
+    ],
+    [
+     "depicts",
+     31.411
+    ],
+    [
+     "them",
+     31.641
+    ]
    ]
   },
   {
    "id": "L7",
-   "start": 29.743,
-   "end": 36.64,
+   "start": 32.603,
+   "end": 39.765,
    "text": "OpenAI says its ads | are labeled and don't | change the answers. | And he says Anthropic serves | an expensive product | to rich people.",
    "g": [
-    29.743,
-    31.223,
-    32.343,
-    33.103,
-    34.783,
-    35.863
+    32.603,
+    34.043,
+    35.163,
+    36.363,
+    37.963,
+    39.003
+   ],
+   "w": [
+    [
+     "openai",
+     32.603
+    ],
+    [
+     "says",
+     33.263
+    ],
+    [
+     "its",
+     33.603
+    ],
+    [
+     "ads",
+     33.783
+    ],
+    [
+     "are",
+     34.043
+    ],
+    [
+     "labeled",
+     34.223
+    ],
+    [
+     "and",
+     34.503
+    ],
+    [
+     "don't",
+     34.883
+    ],
+    [
+     "change",
+     35.163
+    ],
+    [
+     "the",
+     35.343
+    ],
+    [
+     "answers",
+     35.543
+    ],
+    [
+     "and",
+     36.363
+    ],
+    [
+     "he",
+     36.763
+    ],
+    [
+     "says",
+     36.883
+    ],
+    [
+     "anthropic",
+     37.063
+    ],
+    [
+     "serves",
+     37.723
+    ],
+    [
+     "an",
+     37.963
+    ],
+    [
+     "expensive",
+     38.143
+    ],
+    [
+     "product",
+     38.563
+    ],
+    [
+     "to",
+     39.003
+    ],
+    [
+     "rich",
+     39.203
+    ],
+    [
+     "people",
+     39.363
+    ]
    ]
   },
   {
    "id": "L8",
-   "start": 36.96,
-   "end": 43.157,
+   "start": 40.215,
+   "end": 46.761,
    "text": "By August, ChatGPT ads | were running at | one billion dollars a year. | On Cyber Monday: three.",
    "g": [
-    36.96,
-    38.86,
-    39.634,
-    41.88
+    40.215,
+    42.115,
+    42.855,
+    45.095
+   ],
+   "w": [
+    [
+     "by",
+     40.215
+    ],
+    [
+     "august",
+     40.375
+    ],
+    [
+     "chatgpt",
+     41.215
+    ],
+    [
+     "ads",
+     41.775
+    ],
+    [
+     "were",
+     42.115
+    ],
+    [
+     "running",
+     42.355
+    ],
+    [
+     "at",
+     42.615
+    ],
+    [
+     "one",
+     42.855
+    ],
+    [
+     "billion",
+     43.255
+    ],
+    [
+     "dollars",
+     43.435
+    ],
+    [
+     "a",
+     43.775
+    ],
+    [
+     "year",
+     44.295
+    ],
+    [
+     "on",
+     45.095
+    ],
+    [
+     "cyber",
+     45.255
+    ],
+    [
+     "monday",
+     45.515
+    ],
+    [
+     "three",
+     46.381
+    ]
    ]
   },
   {
    "id": "L9",
-   "start": 43.477,
-   "end": 46.673,
+   "start": 47.561,
+   "end": 50.758,
    "text": "Send this to a friend | who uses ChatGPT for free.",
    "g": [
-    43.477,
-    44.597
+    47.561,
+    48.681
+   ],
+   "w": [
+    [
+     "send",
+     47.561
+    ],
+    [
+     "this",
+     47.881
+    ],
+    [
+     "to",
+     48.101
+    ],
+    [
+     "a",
+     48.321
+    ],
+    [
+     "friend",
+     48.461
+    ],
+    [
+     "who",
+     48.681
+    ],
+    [
+     "uses",
+     48.941
+    ],
+    [
+     "chatgpt",
+     49.261
+    ],
+    [
+     "for",
+     50.041
+    ],
+    [
+     "free",
+     50.341
+    ]
    ]
   },
   {
    "id": "L10",
-   "start": 46.993,
-   "end": 49.177,
+   "start": 51.158,
+   "end": 53.342,
    "text": "Next Short: | who is really winning?",
    "g": [
-    46.993,
-    48.153
+    51.158,
+    52.248
+   ],
+   "w": [
+    [
+     "next",
+     51.158
+    ],
+    [
+     "short",
+     51.498
+    ],
+    [
+     "who",
+     52.248
+    ],
+    [
+     "is",
+     52.438
+    ],
+    [
+     "really",
+     52.598
+    ],
+    [
+     "winning",
+     52.918
+    ]
    ]
   }
  ]
