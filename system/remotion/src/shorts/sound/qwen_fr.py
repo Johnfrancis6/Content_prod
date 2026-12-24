@@ -42,8 +42,11 @@ def words(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("shorts"); ap.add_argument("refs"); ap.add_argument("out")
-    ap.add_argument("--seed", type=int, default=1235); ap.add_argument("--lines", default=""); ap.add_argument("--batch", type=int, default=8)
+    ap.add_argument("--seed", type=int, default=1235); ap.add_argument("--lines", default=""); ap.add_argument("--batch", type=int, default=8); ap.add_argument("--track", action="store_true", help="texts of fr_track_lines.py")
     a = ap.parse_args()
+    if a.track:
+        from fr_track_lines import TRACK
+        FR.update(TRACK)
     import soundfile as sf
     import torch
     from faster_whisper import WhisperModel

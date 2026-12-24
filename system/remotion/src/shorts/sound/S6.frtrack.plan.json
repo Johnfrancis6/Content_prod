@@ -1,0 +1,466 @@
+{
+ "version": 1,
+ "scene": "006-openai Short S6 \u00b7 French track",
+ "duration": 54.1,
+ "voice": "S6.frtrack/voice.wav",
+ "mix": {
+  "attack_s": 0.15,
+  "release_s": 0.6,
+  "gap_min_s": 0.6,
+  "gap_lift_lu": 5,
+  "amb_duck_db": 3
+ },
+ "target": {
+  "lufs": -14.0,
+  "tp": -1.0
+ },
+ "sounds": {
+  "WHOOSH": {
+   "file": "W1.wav",
+   "licence": "LIC-FS-0001"
+  },
+  "HIT": {
+   "file": "I1.wav",
+   "licence": "LIC-FS-0002"
+  },
+  "POP": {
+   "file": "C1.wav",
+   "licence": "LIC-FS-0003"
+  },
+  "BOING": {
+   "file": "C2.wav",
+   "licence": "LIC-FS-0004"
+  },
+  "STEP": {
+   "file": "G4.wav",
+   "licence": "LIC-FS-0009"
+  },
+  "STAMP": {
+   "file": "G9.wav",
+   "licence": "LIC-FS-0014"
+  },
+  "DING": {
+   "file": "G11.wav",
+   "licence": "LIC-FS-0016"
+  },
+  "MUSIC": {
+   "file": "MB.mp3",
+   "licence": "LIC-PIX-0003"
+  },
+  "TENSE": {
+   "file": "MA.mp3",
+   "licence": "LIC-PIX-0002"
+  },
+  "KACHING": {
+   "file": "KACHING.mp3",
+   "licence": "LIC-FS-0021"
+  },
+  "CHEER": {
+   "file": "CHEER.mp3",
+   "licence": "LIC-FS-0022"
+  },
+  "FIRE": {
+   "file": "FIRE.mp3",
+   "licence": "LIC-FS-0023"
+  },
+  "BILLS": {
+   "file": "BILLS.mp3",
+   "licence": "LIC-FS-0024"
+  },
+  "BELL": {
+   "file": "BELL.mp3",
+   "licence": "LIC-FS-0025"
+  },
+  "TILL": {
+   "file": "TILL.mp3",
+   "licence": "LIC-FS-0026"
+  }
+ },
+ "events": [
+  {
+   "id": "TENSE.0",
+   "layer": "music",
+   "sound": "TENSE",
+   "at": 0,
+   "end": 7.528,
+   "rel": -17,
+   "loop": true,
+   "src_at": 20,
+   "fade_in": 0.05,
+   "fade_out": 0.3
+  },
+  {
+   "id": "FIRE.4",
+   "layer": "amb",
+   "sound": "FIRE",
+   "at": 0,
+   "end": 9.108,
+   "rel": -18,
+   "loop": true,
+   "fade_in": 0.05,
+   "fade_out": 0.6
+  },
+  {
+   "id": "HIT.11",
+   "layer": "sfx",
+   "sound": "HIT",
+   "at": 2.28,
+   "rel": -9,
+   "src_len": 1.3,
+   "fade_out": 0.4
+  },
+  {
+   "id": "BILLS.12",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 6.24,
+   "rel": -13,
+   "src_len": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "id": "BOING.13",
+   "layer": "sfx",
+   "sound": "BOING",
+   "at": 6.59,
+   "rel": -15
+  },
+  {
+   "id": "BILLS.14",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 8.108,
+   "rel": -17,
+   "src_len": 1.6,
+   "fade_out": 0.3
+  },
+  {
+   "id": "MUSIC.1",
+   "layer": "music",
+   "sound": "MUSIC",
+   "at": 10.76,
+   "end": 30.899,
+   "rel": -17,
+   "loop": true,
+   "src_at": 20,
+   "fade_in": 0.2,
+   "fade_out": 0.1
+  },
+  {
+   "id": "POP.15",
+   "layer": "sfx",
+   "sound": "POP",
+   "at": 13.2,
+   "rel": -16
+  },
+  {
+   "id": "CHEER.16",
+   "layer": "sfx",
+   "sound": "CHEER",
+   "at": 14.05,
+   "rel": -19,
+   "src_len": 1.6,
+   "fade_in": 0.1,
+   "fade_out": 0.6
+  },
+  {
+   "id": "KACHING.17",
+   "layer": "sfx",
+   "sound": "KACHING",
+   "at": 17.017,
+   "rel": -13,
+   "src_len": 1.8,
+   "fade_out": 0.6
+  },
+  {
+   "id": "WHOOSH.6",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 18.79,
+   "rel": -11
+  },
+  {
+   "id": "BOING.18",
+   "layer": "sfx",
+   "sound": "BOING",
+   "at": 19.7,
+   "rel": -17
+  },
+  {
+   "id": "HIT.19",
+   "layer": "sfx",
+   "sound": "HIT",
+   "at": 22.58,
+   "rel": -9,
+   "src_len": 1.3,
+   "fade_out": 0.4
+  },
+  {
+   "id": "WHOOSH.7",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 23.452,
+   "rel": -11
+  },
+  {
+   "id": "STEP.20",
+   "layer": "sfx",
+   "sound": "STEP",
+   "at": 23.882,
+   "rel": -21
+  },
+  {
+   "id": "STEP.21",
+   "layer": "sfx",
+   "sound": "STEP",
+   "at": 24.215,
+   "rel": -21
+  },
+  {
+   "id": "STEP.22",
+   "layer": "sfx",
+   "sound": "STEP",
+   "at": 24.549,
+   "rel": -21
+  },
+  {
+   "id": "STEP.23",
+   "layer": "sfx",
+   "sound": "STEP",
+   "at": 24.882,
+   "rel": -21
+  },
+  {
+   "id": "STAMP.24",
+   "layer": "sfx",
+   "sound": "STAMP",
+   "at": 25.882,
+   "rel": -15
+  },
+  {
+   "id": "BILLS.25",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 27.372,
+   "rel": -18,
+   "src_len": 1.2,
+   "fade_out": 0.2
+  },
+  {
+   "id": "STAMP.26",
+   "layer": "sfx",
+   "sound": "STAMP",
+   "at": 28.612,
+   "rel": -11
+  },
+  {
+   "id": "BOING.27",
+   "layer": "sfx",
+   "sound": "BOING",
+   "at": 29.264,
+   "rel": -16
+  },
+  {
+   "id": "WHOOSH.8",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 30.769,
+   "rel": -11
+  },
+  {
+   "id": "BILLS.28",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 32.919,
+   "rel": -22,
+   "src_len": 0.4,
+   "fade_out": 0.15
+  },
+  {
+   "id": "BILLS.29",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 33.279,
+   "rel": -22,
+   "src_len": 0.4,
+   "fade_out": 0.15
+  },
+  {
+   "id": "BILLS.30",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 33.639,
+   "rel": -22,
+   "src_len": 0.4,
+   "fade_out": 0.15
+  },
+  {
+   "id": "BILLS.31",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 33.999,
+   "rel": -22,
+   "src_len": 0.4,
+   "fade_out": 0.15
+  },
+  {
+   "id": "BILLS.32",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 34.359,
+   "rel": -22,
+   "src_len": 0.4,
+   "fade_out": 0.15
+  },
+  {
+   "id": "TILL.33",
+   "layer": "sfx",
+   "sound": "TILL",
+   "at": 34.469,
+   "rel": -16,
+   "src_len": 1.0,
+   "fade_out": 0.3
+  },
+  {
+   "id": "BOING.34",
+   "layer": "sfx",
+   "sound": "BOING",
+   "at": 37.229,
+   "rel": -14
+  },
+  {
+   "id": "WHOOSH.9",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 37.894,
+   "rel": -11
+  },
+  {
+   "id": "TENSE.2",
+   "layer": "music",
+   "sound": "TENSE",
+   "at": 38.024,
+   "end": 45.126,
+   "rel": -16,
+   "loop": true,
+   "src_at": 40,
+   "fade_in": 0.2,
+   "fade_out": 0.05
+  },
+  {
+   "id": "FIRE.5",
+   "layer": "amb",
+   "sound": "FIRE",
+   "at": 38.074,
+   "end": 46.82,
+   "rel": -18,
+   "loop": true,
+   "fade_in": 0.15,
+   "fade_out": 0.2
+  },
+  {
+   "id": "STAMP.35",
+   "layer": "sfx",
+   "sound": "STAMP",
+   "at": 41.174,
+   "rel": -14
+  },
+  {
+   "id": "HIT.36",
+   "layer": "sfx",
+   "sound": "HIT",
+   "at": 42.694,
+   "rel": -8,
+   "src_len": 1.5,
+   "fade_out": 0.5
+  },
+  {
+   "id": "BILLS.37",
+   "layer": "sfx",
+   "sound": "BILLS",
+   "at": 44.546,
+   "rel": -17,
+   "src_len": 0.8,
+   "fade_out": 0.2
+  },
+  {
+   "id": "BELL.38",
+   "layer": "sfx",
+   "sound": "BELL",
+   "at": 45.656,
+   "rel": -13,
+   "src_len": 2.0,
+   "fade_out": 0.9
+  },
+  {
+   "id": "WHOOSH.10",
+   "layer": "sfx",
+   "sound": "WHOOSH",
+   "at": 46.69,
+   "rel": -11
+  },
+  {
+   "id": "MUSIC.3",
+   "layer": "music",
+   "sound": "MUSIC",
+   "at": 46.82,
+   "end": 54.1,
+   "rel": -17,
+   "loop": true,
+   "src_at": 60,
+   "fade_in": 0.2,
+   "fade_out": 0.7
+  },
+  {
+   "id": "POP.39",
+   "layer": "sfx",
+   "sound": "POP",
+   "at": 46.97,
+   "rel": -15
+  },
+  {
+   "id": "POP.40",
+   "layer": "sfx",
+   "sound": "POP",
+   "at": 47.68,
+   "rel": -15
+  },
+  {
+   "id": "POP.41",
+   "layer": "sfx",
+   "sound": "POP",
+   "at": 49.777,
+   "rel": -12
+  },
+  {
+   "id": "DING.42",
+   "layer": "sfx",
+   "sound": "DING",
+   "at": 49.897,
+   "rel": -15
+  },
+  {
+   "id": "POP.43",
+   "layer": "sfx",
+   "sound": "POP",
+   "at": 50.547,
+   "rel": -16
+  },
+  {
+   "id": "POP.44",
+   "layer": "sfx",
+   "sound": "POP",
+   "at": 50.727,
+   "rel": -16
+  },
+  {
+   "id": "KACHING.45",
+   "layer": "sfx",
+   "sound": "KACHING",
+   "at": 51.507,
+   "rel": -14,
+   "src_len": 1.8,
+   "fade_out": 0.6
+  }
+ ]
+}

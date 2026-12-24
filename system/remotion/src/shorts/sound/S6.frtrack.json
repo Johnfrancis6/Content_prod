@@ -1,0 +1,229 @@
+{
+ "forced": {},
+ "duration": 54.1,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "D'après la presse, | cette entreprise s'attend | à brûler 45 milliards | de dollars en 2026.",
+   "take": "fr1235",
+   "start": 0.15,
+   "end": 5.179,
+   "tempo": 1.0,
+   "g": [
+    0.15,
+    1.21,
+    2.15,
+    3.51
+   ],
+   "drift": {
+    "forty": 0.46
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Au départ, | c'était une association.",
+   "take": "fr1235",
+   "start": 5.51,
+   "end": 7.245,
+   "tempo": 1.0,
+   "g": [
+    5.51,
+    6.17
+   ],
+   "drift": {
+    "non": 0.32
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Comment une boîte à dons | devient-elle un four à billets ?",
+   "take": "fr1235",
+   "start": 7.528,
+   "end": 9.689,
+   "tempo": 1.0,
+   "g": [
+    7.528,
+    8.488
+   ],
+   "drift": {
+    "donation": -0.08,
+    "become": -0.47
+   }
+  },
+  {
+   "id": "L4",
+   "text": "2015. OpenAI veut | une IA pour tous, | sans chercher le profit.",
+   "take": "tr77",
+   "start": 10.96,
+   "end": 15.938,
+   "tempo": 1.0,
+   "g": [
+    10.96,
+    13.44,
+    14.58
+   ],
+   "drift": {
+    "openai": 0.17,
+    "without": 0.11
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Ses soutiens promettent | un milliard de dollars.",
+   "take": "fr1235",
+   "start": 16.227,
+   "end": 18.71,
+   "tempo": 1.0,
+   "g": [
+    16.227,
+    17.577
+   ],
+   "drift": {
+    "pledge": 0.14,
+    "one": 0.47
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Mais l'IA dévore | des ordinateurs. | Il faut des milliards, | dit OpenAI.",
+   "take": "tr77",
+   "start": 19.12,
+   "end": 23.261,
+   "tempo": 1.0,
+   "g": [
+    19.12,
+    20.22,
+    21.36,
+    22.46
+   ],
+   "drift": {
+    "eats": 0.01,
+    "openai": 0.07
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Alors en 2019, elle crée | une société pour | les investisseurs.",
+   "take": "fr1235",
+   "start": 23.782,
+   "end": 27.032,
+   "tempo": 1.0,
+   "g": [
+    23.782,
+    25.562,
+    26.262
+   ],
+   "drift": {
+    "2019": -0.02,
+    "it": 0.16,
+    "company": -0.24
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Les gains des premiers | sont plafonnés | à 100 fois leur mise.",
+   "take": "fr1235",
+   "start": 27.372,
+   "end": 29.997,
+   "tempo": 1.0,
+   "g": [
+    27.372,
+    28.212,
+    29.012
+   ],
+   "drift": {
+    "capped": 0.0,
+    "at": -0.01,
+    "hundred": -0.17
+   }
+  },
+  {
+   "id": "L9",
+   "text": "Et la boîte à dons ? | En 2021, elle avait reçu | 133 millions. | En tout.",
+   "take": "fr1235",
+   "start": 31.099,
+   "end": 37.579,
+   "tempo": 1.0,
+   "g": [
+    31.099,
+    32.669,
+    34.599,
+    37.129
+   ],
+   "drift": {
+    "by": 0.0,
+    "133": 0.13,
+    "total": 0.0
+   }
+  },
+  {
+   "id": "L10",
+   "text": "En 2026, elle devrait brûler | environ 123 millions. | Et ça, c'est par jour.",
+   "take": "tr5",
+   "start": 38.224,
+   "end": 43.555,
+   "tempo": 1.0,
+   "g": [
+    38.224,
+    40.344,
+    42.324
+   ],
+   "drift": {
+    "the": 0.0,
+    "123": -0.53,
+    "a": 0.47
+   }
+  },
+  {
+   "id": "L11",
+   "text": "Tous les dons de la boîte | tiendraient à peu près un jour.",
+   "take": "tr5",
+   "start": 43.846,
+   "end": 46.317,
+   "tempo": 1.0,
+   "g": [
+    43.846,
+    45.036
+   ],
+   "drift": {
+    "would": 0.49,
+    "about": 0.06,
+    "one": 0.23,
+    "day": 0.09
+   }
+  },
+  {
+   "id": "L12",
+   "text": "Promesse trahie, | ou seul chemin possible ?",
+   "take": "fr1235",
+   "start": 47.02,
+   "end": 49.179,
+   "tempo": 1.0,
+   "g": [
+    47.02,
+    48.1
+   ],
+   "drift": {
+    "or": 0.42,
+    "way": 0.18
+   }
+  },
+  {
+   "id": "L13",
+   "text": "Abonnez-vous, puis décidez : | l'histoire complète | est sur la chaîne.",
+   "take": "tr1235",
+   "start": 49.477,
+   "end": 53.352,
+   "tempo": 1.0,
+   "g": [
+    49.477,
+    51.407,
+    52.627
+   ],
+   "drift": {
+    "then": -0.05,
+    "the": 0.21
+   }
+  }
+ ]
+}

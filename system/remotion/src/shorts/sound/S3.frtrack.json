@@ -1,0 +1,233 @@
+{
+ "forced": {},
+ "duration": 67.48,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Comment OpenAI perd-elle | autant d'argent ? | Je vous montre, | avec un seul dollar.",
+   "take": "tr1235",
+   "start": 0.15,
+   "end": 4.764,
+   "tempo": 1.0,
+   "g": [
+    0.15,
+    1.57,
+    2.98,
+    3.77
+   ],
+   "drift": {
+    "let": 0.2,
+    "one": 0.02
+   }
+  },
+  {
+   "id": "L2",
+   "text": "2025. Un dollar arrive : | abonnements et entreprises.",
+   "take": "tr77",
+   "start": 5.125,
+   "end": 8.755,
+   "tempo": 1.06,
+   "g": [
+    5.125,
+    7.535
+   ],
+   "drift": {
+    "one": 0.12,
+    "subscriptions": 0.23,
+    "businesses": 0.06
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Premier coût : vous répondre. | Chaque question tourne | sur des ordinateurs géants. | Ça prend 57 centimes.",
+   "take": "tr1235",
+   "start": 8.995,
+   "end": 14.926,
+   "tempo": 1.01,
+   "g": [
+    8.995,
+    10.965,
+    11.955,
+    13.455
+   ],
+   "drift": {
+    "every": -0.04,
+    "that": -0.08,
+    "fifty": -0.03
+   }
+  },
+  {
+   "id": "L4",
+   "text": "Et aujourd'hui, | neuf utilisateurs sur dix | ne paient rien.",
+   "take": "fr1235",
+   "start": 15.166,
+   "end": 18.413,
+   "tempo": 1.0,
+   "g": [
+    15.166,
+    16.076,
+    17.526
+   ],
+   "drift": {
+    "pay": 0.22
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Il reste quand même | 43 centimes. | Jusque-là, tout va bien.",
+   "take": "fr1235",
+   "start": 18.811,
+   "end": 22.478,
+   "tempo": 1.01,
+   "g": [
+    18.811,
+    19.671,
+    21.171
+   ],
+   "drift": {
+    "forty": 0.14,
+    "so": 0.28
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Puis vient le gros morceau : | la recherche. | Construire les prochains modèles | coûte 1,47 dollar. | Le dollar a disparu. | Maintenant, elle dépense | l'argent des investisseurs.",
+   "take": "fr1235",
+   "start": 22.718,
+   "end": 32.638,
+   "tempo": 1.012,
+   "g": [
+    22.718,
+    24.318,
+    25.868,
+    27.098,
+    28.868,
+    30.588,
+    31.538
+   ],
+   "drift": {
+    "research": -0.38,
+    "building": -0.01,
+    "a": 0.18,
+    "dollar": 0.03,
+    "seven": -0.98,
+    "the#3": -0.48,
+    "gone": -0.35,
+    "now": -0.4,
+    "investors'": 0.41
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Ajoutez ventes, marketing | et administration : | 56 centimes.",
+   "take": "tr77",
+   "start": 32.878,
+   "end": 36.941,
+   "tempo": 1.0,
+   "g": [
+    32.878,
+    34.438,
+    35.908
+   ],
+   "drift": {
+    "fifty": 0.03
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Total : 2,60 dollars dépensés | pour chaque dollar gagné. | C'est ce que disent | des comptes qui ont fuité.",
+   "take": "fr1235",
+   "start": 37.186,
+   "end": 43.13,
+   "tempo": 1.0,
+   "g": [
+    37.186,
+    39.746,
+    41.386,
+    41.846
+   ],
+   "drift": {
+    "two": 0.46,
+    "for": 0.66,
+    "that's": 0.0
+   }
+  },
+  {
+   "id": "L9",
+   "text": "Et 2026 ? | OpenAI s'attendrait à brûler | 45 milliards de dollars. | Environ 123 millions par jour.",
+   "take": "fr1235",
+   "start": 43.524,
+   "end": 51.251,
+   "tempo": 1.0,
+   "g": [
+    43.524,
+    45.554,
+    47.524,
+    49.414
+   ],
+   "drift": {
+    "2026": -0.1,
+    "openai": -0.23,
+    "burn": -0.66,
+    "45": 0.0,
+    "about": 0.0,
+    "123": 0.0
+   }
+  },
+  {
+   "id": "L10",
+   "text": "Alors pourquoi continuer ? | C'est un pari : grandir | plus vite que la facture. | Une prévision voit | les ventes tripler l'an prochain.",
+   "take": "fr1235",
+   "start": 52.06,
+   "end": 59.428,
+   "tempo": 1.0,
+   "g": [
+    52.06,
+    53.57,
+    55.43,
+    56.96,
+    57.86
+   ],
+   "drift": {
+    "it's": 0.02,
+    "bet": 0.03,
+    "grow": 0.0,
+    "one": -0.0,
+    "forecast": 0.08,
+    "tripling": 0.3
+   }
+  },
+  {
+   "id": "L11",
+   "text": "Vous prendriez ce pari ? | J'aime pour oui, | commentaire pour non.",
+   "take": "tr77",
+   "start": 59.701,
+   "end": 63.021,
+   "tempo": 1.0,
+   "g": [
+    59.701,
+    61.171,
+    62.241
+   ],
+   "drift": {
+    "like": 0.13,
+    "comment": 0.03
+   }
+  },
+  {
+   "id": "L12",
+   "text": "Prochain Short : la pub | qui a fait réagir Sam Altman.",
+   "take": "fr77",
+   "start": 63.444,
+   "end": 66.964,
+   "tempo": 1.0,
+   "g": [
+    63.444,
+    65.144
+   ],
+   "drift": {
+    "altman": 0.6
+   }
+  }
+ ]
+}

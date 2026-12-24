@@ -1,0 +1,153 @@
+{
+ "forced": {},
+ "duration": 48.87,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Une étude dit qu'Anthropic | bat OpenAI. | Une autre dit | qu'elle perd du terrain.",
+   "take": "fr1235",
+   "start": 0.15,
+   "end": 4.99,
+   "tempo": 1.0,
+   "g": [
+    0.15,
+    1.43,
+    3.51,
+    4.11
+   ],
+   "drift": {
+    "beating": -0.36,
+    "another": 0.0,
+    "losing": 0.17
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Alors, qui a raison ?",
+   "take": "fr77",
+   "start": 5.349,
+   "end": 6.519,
+   "tempo": 1.0,
+   "g": [
+    5.349
+   ],
+   "drift": {}
+  },
+  {
+   "id": "L3",
+   "text": "Premier tableau : Menlo Ventures. | Quand une entreprise américaine | paie pour construire avec l'IA, | il estime que | 55 % va à Anthropic, | 31 % à OpenAI.",
+   "take": "tr77",
+   "start": 6.987,
+   "end": 17.008,
+   "tempo": 1.0,
+   "g": [
+    6.987,
+    9.647,
+    11.087,
+    12.567,
+    13.127,
+    15.447
+   ],
+   "drift": {
+    "when": -0.61,
+    "55": 0.07,
+    "31": 0.21
+   }
+  },
+  {
+   "id": "L4",
+   "text": "Un détail : Menlo | est investisseur | chez Anthropic.",
+   "take": "fr1235",
+   "start": 17.248,
+   "end": 20.801,
+   "tempo": 1.0,
+   "g": [
+    17.248,
+    18.938,
+    19.898
+   ],
+   "drift": {
+    "menlo": 0.0,
+    "investor": 0.09
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Deuxième tableau, celui de Ramp, | qui suit ce que | ses clients entreprises paient. | Selon son économiste, | Anthropic a perdu neuf points | en six mois, | surtout au profit d'OpenAI. | Mais même là, | Anthropic reste devant.",
+   "take": "fr1235",
+   "start": 21.13,
+   "end": 33.673,
+   "tempo": 1.0,
+   "g": [
+    21.13,
+    23.31,
+    23.85,
+    25.73,
+    27.14,
+    28.57,
+    29.59,
+    31.53,
+    32.5
+   ],
+   "drift": {
+    "ramp": 0.12,
+    "which": 0.28,
+    "its#2": 0.23,
+    "lost": 0.43,
+    "nine": 0.28,
+    "mostly": 0.0,
+    "but": 0.01,
+    "still": 0.12
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Les deux peuvent être vrais : | ils ne mesurent pas | la même chose. | Qui gagne ? Demandez d'abord | qui tient le tableau.",
+   "take": "tr77",
+   "start": 34.273,
+   "end": 40.123,
+   "tempo": 1.0,
+   "g": [
+    34.273,
+    35.933,
+    36.573,
+    37.913,
+    39.463
+   ],
+   "drift": {
+    "they": 0.47,
+    "before": 0.73,
+    "ask": -0.02
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Et vous, quelle IA au travail ? | Dites-le en commentaire.",
+   "take": "tr77",
+   "start": 40.777,
+   "end": 44.383,
+   "tempo": 1.06,
+   "g": [
+    40.777,
+    43.207
+   ],
+   "drift": {
+    "tell": 0.28
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Prochain Short : | tout a commencé | avec une boîte à dons.",
+   "take": "fr1235",
+   "start": 44.623,
+   "end": 47.394,
+   "tempo": 1.0,
+   "g": [
+    44.623,
+    45.843,
+    46.443
+   ],
+   "drift": {}
+  }
+ ]
+}

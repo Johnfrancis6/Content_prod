@@ -1,0 +1,162 @@
+{
+ "forced": {},
+ "duration": 49.26,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Le 18 décembre, | Anthropic a clôturé | au-dessus de | 2000 milliards de dollars. | La même semaine, OpenAI | cherchait encore de l'argent.",
+   "take": "fr1235",
+   "start": 0.15,
+   "end": 7.908,
+   "tempo": 1.0,
+   "g": [
+    0.15,
+    1.3,
+    2.35,
+    2.85,
+    4.94,
+    6.69
+   ],
+   "drift": {
+    "two": -0.36,
+    "that": 0.0,
+    "openai": 0.0
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Même métier. | Alors pourquoi deux semaines | si différentes ?",
+   "take": "fr1235",
+   "start": 8.216,
+   "end": 11.504,
+   "tempo": 1.0,
+   "g": [
+    8.216,
+    9.375,
+    10.625
+   ],
+   "drift": {
+    "so": -0.18
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Anthropic est en Bourse | depuis novembre. | Chacun peut acheter | une action, | et tout le monde peut lire | ses comptes.",
+   "take": "fr1235",
+   "start": 11.744,
+   "end": 17.109,
+   "tempo": 1.0,
+   "g": [
+    11.744,
+    12.804,
+    14.314,
+    15.044,
+    15.424,
+    16.584
+   ],
+   "drift": {
+    "anyone": 0.0,
+    "everyone": 0.0
+   }
+  },
+  {
+   "id": "L4",
+   "text": "OpenAI n'est pas en Bourse. | Elle veut jusqu'à 20 milliards, | à un prix de | 1250 milliards. | Mi-décembre, | la levée n'était toujours pas | complète.",
+   "take": "fr1235",
+   "start": 17.57,
+   "end": 26.403,
+   "tempo": 1.0,
+   "g": [
+    17.57,
+    19.89,
+    21.13,
+    22.05,
+    23.94,
+    24.8,
+    25.85
+   ],
+   "drift": {
+    "private": 0.28,
+    "it": 0.21,
+    "wants": 0.21,
+    "1": -0.14,
+    "in": 0.45,
+    "mid": 0.15,
+    "wasn't": -0.2
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Mais voici le retournement : | l'action d'Anthropic perd | 11 % en deux jours, | puis reprend presque | 11 % en un seul.",
+   "take": "fr77",
+   "start": 26.643,
+   "end": 34.807,
+   "tempo": 1.0,
+   "g": [
+    26.643,
+    28.963,
+    30.243,
+    32.173,
+    33.393
+   ],
+   "drift": {
+    "then": 4.98,
+    "twist": -0.6,
+    "anthropic's": -0.08,
+    "drops": 0.37,
+    "eleven": 0.0,
+    "two": 0.0,
+    "jumps": -0.29,
+    "eleven#2": 0.0,
+    "one": 0.21
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Et des banques | de son entrée en Bourse disent | qu'elle pourrait brûler | 60 milliards l'an prochain.",
+   "take": "tr1235",
+   "start": 35.187,
+   "end": 39.189,
+   "tempo": 1.0,
+   "g": [
+    35.187,
+    35.647,
+    37.017,
+    37.727
+   ],
+   "drift": {
+    "sixty": 0.14
+   }
+  },
+  {
+   "id": "L7",
+   "text": "À laquelle confieriez-vous | votre dernière pièce ? | Dites-le en commentaire.",
+   "take": "tr1235",
+   "start": 39.927,
+   "end": 43.728,
+   "tempo": 1.0,
+   "g": [
+    39.927,
+    40.987,
+    42.647
+   ],
+   "drift": {
+    "tell": 0.0
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Prochain Short : | comment OpenAI perd de l'argent, | expliqué avec un seul dollar.",
+   "take": "fr1235",
+   "start": 44.195,
+   "end": 48.755,
+   "tempo": 1.0,
+   "g": [
+    44.195,
+    45.235,
+    47.345
+   ],
+   "drift": {}
+  }
+ ]
+}

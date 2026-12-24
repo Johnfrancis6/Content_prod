@@ -1,0 +1,182 @@
+{
+ "forced": {},
+ "duration": 52.89,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Au Super Bowl, | une pub d'Anthropic | se moque de ChatGPT. | Sam Altman la juge | clairement malhonnête.",
+   "take": "tr1235",
+   "start": 0.15,
+   "end": 6.734,
+   "tempo": 1.0,
+   "g": [
+    0.15,
+    1.02,
+    1.91,
+    4.31,
+    5.83
+   ],
+   "drift": {
+    "mocking": 0.02,
+    "sam": 0.0,
+    "clearly": 0.42
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Pourquoi se battaient-ils ? | Pour votre ChatGPT gratuit.",
+   "take": "tr1235",
+   "start": 7.012,
+   "end": 10.411,
+   "tempo": 1.0,
+   "g": [
+    7.012,
+    8.732
+   ],
+   "drift": {
+    "your": -0.01
+   }
+  },
+  {
+   "id": "L3",
+   "text": "Janvier. | OpenAI annonce un test de pub, | pour les gratuits | et la formule à 8 dollars.",
+   "take": "tr5",
+   "start": 10.651,
+   "end": 16.909,
+   "tempo": 1.0,
+   "g": [
+    10.651,
+    12.112,
+    14.542,
+    15.562
+   ],
+   "drift": {
+    "openai": -0.75,
+    "ads": 0.21,
+    "free": 0.25,
+    "eight": 0.3
+   }
+  },
+  {
+   "id": "L4",
+   "text": "Février. | Dans la pub d'Anthropic, | un chatbot donne un conseil, | puis se met à vendre. | Le slogan en ligne : | la pub arrive dans l'IA, | mais pas dans Claude.",
+   "take": "fr1235",
+   "start": 17.149,
+   "end": 26.391,
+   "tempo": 1.038,
+   "g": [
+    17.149,
+    18.029,
+    19.389,
+    21.179,
+    22.529,
+    23.749,
+    25.649
+   ],
+   "drift": {
+    "in": -0.35,
+    "gives": -0.18,
+    "then": -0.03,
+    "selling": 0.01,
+    "the": -0.23,
+    "ads": -0.31,
+    "but": 0.65
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Altman :",
+   "take": "fr1235",
+   "start": 26.631,
+   "end": 27.199,
+   "tempo": 1.0,
+   "g": [
+    26.631
+   ],
+   "drift": {}
+  },
+  {
+   "id": "L6",
+   "text": "Évidemment, nous ne ferions | jamais de la pub | comme Anthropic la montre.",
+   "take": "fr1235",
+   "start": 27.671,
+   "end": 30.953,
+   "tempo": 1.0,
+   "g": [
+    27.671,
+    29.091,
+    29.751
+   ],
+   "drift": {}
+  },
+  {
+   "id": "L7",
+   "text": "Selon OpenAI, ses pubs | ne changent pas les réponses. | Et Anthropic ? Un produit cher | pour les riches, dit Altman.",
+   "take": "tr5",
+   "start": 31.653,
+   "end": 38.625,
+   "tempo": 1.005,
+   "g": [
+    31.653,
+    33.773,
+    35.213,
+    37.263
+   ],
+   "drift": {
+    "change": -0.42,
+    "and#2": 0.26,
+    "expensive": 0.06
+   }
+  },
+  {
+   "id": "L8",
+   "text": "En août, la pub dans ChatGPT | tournait à | un milliard de dollars par an. | Le jour du Cyber Monday : | trois.",
+   "take": "fr1235",
+   "start": 38.865,
+   "end": 45.723,
+   "tempo": 1.0,
+   "g": [
+    38.865,
+    41.245,
+    41.795,
+    43.785,
+    45.465
+   ],
+   "drift": {
+    "chatgpt": 0.52,
+    "one": 0.29,
+    "on": 0.04,
+    "three": 0.43
+   }
+  },
+  {
+   "id": "L9",
+   "text": "Envoyez ça à un ami | qui utilise ChatGPT | gratuitement.",
+   "take": "tr1235",
+   "start": 46.211,
+   "end": 49.568,
+   "tempo": 1.0,
+   "g": [
+    46.211,
+    47.351,
+    48.798
+   ],
+   "drift": {
+    "free": -0.19
+   }
+  },
+  {
+   "id": "L10",
+   "text": "Prochain Short : | qui gagne vraiment ?",
+   "take": "fr1235",
+   "start": 49.808,
+   "end": 51.558,
+   "tempo": 1.0,
+   "g": [
+    49.808,
+    50.908
+   ],
+   "drift": {}
+  }
+ ]
+}

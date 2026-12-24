@@ -1,0 +1,163 @@
+{
+ "forced": {},
+ "duration": 53.21,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Onze personnes ont quitté OpenAI | pour créer un rival. | Aujourd'hui, ce rival | fait plus de ventes | qu'OpenAI.",
+   "take": "fr1235",
+   "start": 0.15,
+   "end": 6.364,
+   "tempo": 1.0,
+   "g": [
+    0.15,
+    1.87,
+    3.52,
+    4.45,
+    5.82
+   ],
+   "drift": {
+    "today": 0.23,
+    "more": 0.0,
+    "than": 0.04
+   }
+  },
+  {
+   "id": "L2",
+   "text": "Comment se fait-on dépasser | par ses propres | anciens employés ?",
+   "take": "fr1235",
+   "start": 7.284,
+   "end": 9.982,
+   "tempo": 1.0,
+   "g": [
+    7.284,
+    8.444,
+    9.164
+   ],
+   "drift": {}
+  },
+  {
+   "id": "L3",
+   "text": "Vers la fin de 2020, | ils partent | et fondent Anthropic, | l'entreprise derrière Claude.",
+   "take": "fr1235",
+   "start": 10.762,
+   "end": 16.015,
+   "tempo": 1.011,
+   "g": [
+    10.762,
+    12.572,
+    13.252,
+    14.602
+   ],
+   "drift": {
+    "and": -0.07,
+    "anthropic": 0.04
+   }
+  },
+  {
+   "id": "L4",
+   "text": "Puis OpenAI lance ChatGPT. | Selon une estimation, | 100 millions d'utilisateurs | en deux mois. | La partie semble finie.",
+   "take": "fr1235",
+   "start": 16.255,
+   "end": 23.618,
+   "tempo": 1.003,
+   "g": [
+    16.255,
+    19.255,
+    20.515,
+    21.655,
+    22.585
+   ],
+   "drift": {
+    "launches": 0.28,
+    "by": 0.14,
+    "hundred": 0.31,
+    "two": 0.5,
+    "it": 0.22,
+    "game": -0.16
+   }
+  },
+  {
+   "id": "L5",
+   "text": "Mais fin octobre 2026, | les ventes d'Anthropic | tournaient à environ | 81 milliards de dollars par an. | Celles d'OpenAI, | un mois plus tard : | environ 50, selon | le Wall Street Journal.",
+   "take": "fr1235",
+   "start": 23.858,
+   "end": 35.697,
+   "tempo": 1.0,
+   "g": [
+    23.858,
+    26.118,
+    27.168,
+    27.798,
+    31.004,
+    32.544,
+    33.554,
+    34.654
+   ],
+   "drift": {
+    "october": -0.03,
+    "sales": -0.8,
+    "81": -0.61,
+    "openai's": -0.3,
+    "month": 0.61,
+    "about#2": 0.51,
+    "50": 0.51
+   }
+  },
+  {
+   "id": "L6",
+   "text": "Attention : chaque entreprise | compte à sa façon. | OpenAI dit que ses ventes | aux entreprises ont doublé | l'été dernier. | Puis, selon la presse, | elles ont calé.",
+   "take": "fr1235",
+   "start": 35.937,
+   "end": 45.274,
+   "tempo": 1.0,
+   "g": [
+    35.937,
+    37.947,
+    39.395,
+    40.764,
+    42.004,
+    43.245,
+    44.675
+   ],
+   "drift": {
+    "counts": 0.69,
+    "way": 0.38,
+    "openai": -0.06,
+    "doubled": 0.58,
+    "then": 0.24,
+    "they": 0.44,
+    "stalled": 0.67
+   }
+  },
+  {
+   "id": "L7",
+   "text": "Alors, ChatGPT ou Claude ? | Un seul mot en commentaire.",
+   "take": "fr1235",
+   "start": 45.514,
+   "end": 49.412,
+   "tempo": 1.0,
+   "g": [
+    45.514,
+    47.994
+   ],
+   "drift": {
+    "one": -0.02
+   }
+  },
+  {
+   "id": "L8",
+   "text": "Prochain Short : | la journée | à 2000 milliards.",
+   "take": "fr1235",
+   "start": 49.701,
+   "end": 52.108,
+   "tempo": 1.0,
+   "g": [
+    49.701,
+    50.641,
+    51.101
+   ],
+   "drift": {}
+  }
+ ]
+}

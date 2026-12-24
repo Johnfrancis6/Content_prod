@@ -31,10 +31,16 @@
   - Checked: words of the final mixes heard by Whisper (differences are homophones or number spellings), frames read, −1.4 dBTP or lower, no still stretch over 2.6 s, English pictures unchanged. Acting not judged by ear.
   - The French texts say "tu" (as validated); the long video says "vous".
 
+- 2026-12-24, 13:05 UTC, Franco in the channel session: « piste audio française, et remplacer tu par vous ». 15:23 UTC, in the coordination session, to « bruitages plus fins d'abord, ou OK comme ils sont ? »: « Shorts OK ». Read together: English Shorts published as they are, French as an audio track with "vous".
+  - French tracks made (`sound/README.md`, last section): same length as the English files, line starts on the English ones (0.26 s late at most), every word heard by Whisper in the final mixes, −14 LUFS, −1.5 dBTP. Acting not judged by ear.
+  - Shortened or changed lines: `sound/fr_track_lines.py`. Content lost: S4 "labeled" (still on the English screen).
+  - Publishing folder on Drive: `00_PUBLISH/shorts/` (`en/`, `fr/`, `guide_shorts.md`). Sources: `publish/` here (`make_texts.py`, `make_srt.py`, guide). English files identical to draft S1_v3, S2_v4, S3_v3, S4_v3, S5_v3, S6_v1.
+  - S2 re-read on 2026-12-24: closes of 18 to 23 December unchanged (StockAnalysis, Yahoo), no news found of OpenAI's round closing. Audio tracks on Shorts: YouTube Help 13338784 read the same day (channels with Advanced features).
+
 ## Waiting for Franco
-1. His view of the French versions, of S6, and of the repaired pauses in S1 to S5.
-1b. How the French versions go out: second audio track on the English Short, or separate Shorts (only separate ones keep the French on-screen texts).
-2. The new music (he changes it later); today's two tracks are placeholders, LIC-PIX-0002 / 0003 `to_check`.
+1. His ear on the French tracks.
+2. Publish with today's two Pixabay tracks (LIC-PIX-0002 / 0003 `to_check`: title and page missing), or with the new music he announced.
+3. The links once online.
 
 ## Next step
 1. His remarks, English and French.
