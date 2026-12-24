@@ -5,11 +5,14 @@
 Coordinates are in source pixels. Rendered by Chromium (playwright for node, pre-installed).
 """
 import base64
+import io
 import json
 import re
 import subprocess
 import sys
 from pathlib import Path
+
+from PIL import Image, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[5]
 SRC, OUT = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
@@ -37,7 +40,7 @@ def tile(b, x, y, size, rot=0):
 
 ART = {
  1: text("OVERTAKEN?", 372, 232, 108) + logo("anthropic", 542, 349, 50, 1),
- 2: text("−11%", 366, 200, 196, "#ff4b3e") + text("IN 2 DAYS", 366, 312, 112) + logo("anthropic", 474, 722, 100, 12) + text("$2T", 450, 838, 98, "#120d0d", 12, 0, shadow=False),
+ 2: text("−11%", 366, 200, 196, "#ff4b3e") + text("IN 2 DAYS", 366, 312, 112) + logo("anthropic", 478, 712, 90, 12) + text("$2T", 448, 848, 98, "#120d0d", 12, 0, shadow=False),
  3: text("$1 IN", 366, 172, 142) + text("$2.60 OUT", 366, 306, 132, Y) + text("$1", 572, 772, 100, "#7a4a00", -4, 0, shadow=False),
  4: text("“CLEARLY", 372, 236, 118) + text("DISHONEST”", 372, 368, 104, Y),
  5: text("WHO’S", 366, 212, 158) + text("RIGHT?", 366, 368, 168, Y) + tile("anthropic", 168, 470, 92, 5) + tile("anthropic", 590, 470, 92, -5),
@@ -46,7 +49,10 @@ ART = {
 OUT.mkdir(parents=True, exist_ok=True)
 jobs = []
 for n, art in ART.items():
-    img = base64.b64encode((SRC / f"S{n}_gemini.png").read_bytes()).decode()
+    big = Image.open(SRC / f"S{n}_gemini.png").convert("RGB").resize((2160, 3840), Image.LANCZOS)  # the chat sends 756 px copies
+    buf = io.BytesIO()
+    big.filter(ImageFilter.UnsharpMask(radius=4, percent=70, threshold=2)).save(buf, "PNG")
+    img = base64.b64encode(buf.getvalue()).decode()
     font = base64.b64encode(Path(FONT).read_bytes()).decode()
     page = OUT / f".S{n}.html"
     page.write_text(f"""<!doctype html><meta charset=utf-8><style>@font-face{{font-family:T;src:url(data:font/otf;base64,{font})}}body{{margin:0}}text{{font-family:T}}</style>
