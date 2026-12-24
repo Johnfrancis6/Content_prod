@@ -1,6 +1,6 @@
 # 006-openai — plan des Shorts (version 3, 23/12/2026)
 
-Statut : **proposition**, à valider par Franco. Demande de Franco (23/12/2026) : « Je veux que les shorts parle plus de la concurence entre open ai et anthropic , les faits actueles et tres prisée, le model economique de open ai ».
+Statut : **validé par Franco le 23/12/2026** (« Je valide, Shorts avant ») : Shorts 1 à 5 avant la vidéo longue, 6 après. Demande de Franco (23/12/2026) : « Je veux que les shorts parle plus de la concurence entre open ai et anthropic , les faits actueles et tres prisée, le model economique de open ai ».
 Scripts : `shorts/scripts_fr.md`. Voix : `shorts/voix_fr.md`. Faits ajoutés : `shorts/faits_shorts_fr.md`.
 
 ## Le modèle (inchangé)
@@ -10,7 +10,7 @@ Accroche curiosité → proposition de valeur → histoire avec un retournement 
 | # | Sujet | Axe | Image clé | Action | Fin dite |
 |---|---|---|---|---|---|
 | 1 | Le dépassement : 11 anciens d'OpenAI ont créé le rival qui encaisse plus | Rivalité | OpenAI et Anthropic (logos en tête) font la course ; Anthropic part de la maison d'OpenAI | Commenter | Short 2 |
-| 2 | Les deux étiquettes : 2 000 Md$ en Bourse contre une levée pas bouclée, puis −13 % en deux jours | Actualité | Deux étiquettes de prix, l'une tombe d'un cran | Commenter | Short 3 |
+| 2 | Les deux étiquettes : 2 000 Md$ en Bourse contre une levée pas bouclée, puis −11 % en deux jours et +11 % le lendemain | Actualité | Deux étiquettes de prix, l'une tombe d'un cran | Commenter | Short 3 |
 | 3 | Les trois caisses : abonnements, entreprises, publicité, et le trou dans le plancher | Modèle économique | Trois caisses enregistreuses, l'argent fuit par le sol | Aimer | Short 4 |
 | 4 | La guerre des pubs : le Super Bowl, la réponse d'Altman | Rivalité + modèle | Un chatbot qui se met à vendre en pleine conversation | Partager | Short 5 |
 | 5 | Les deux tableaux de score : deux études qui se contredisent | Rivalité, le public apprend | Deux arbitres avec deux tableaux | Commenter | Short 6 |
@@ -35,7 +35,7 @@ La décision de Franco du 23/12 était « vidéo longue d'abord, Shorts ensuite 
 
 ## Précautions
 - **1** : « ventes en rythme annuel » ; un mois d'écart entre les deux chiffres et deux méthodes de calcul. Dit dans le Short.
-- **2** : très périssable. Relire le cours et la levée le jour de la publication. Le −13 % vient d'un relevé en séance le 22/12 : à confirmer sur la clôture. Pas de conseil d'achat.
+- **2** : très périssable. Relire le cours et la levée le jour de la publication. Clôtures vérifiées le 24/12 (SF03). Pas de conseil d'achat.
 - **3** : le « 2,60 $ » date de 2025 et de comptes qui ont fuité ; « plus de 100 millions » compte les abonnements.
 - **4** : la règle « pas d'influence sur les réponses » est l'affirmation d'OpenAI ; les mots d'Altman sont exacts. Pas d'extrait de la pub : on la rejoue en dessin.
 - **5** : Menlo est investisseur chez Anthropic, dit à voix haute.

@@ -119,12 +119,12 @@ const SceneE: React.FC<{t: number}> = ({t}) => {
 };
 const Ruler: React.FC<{x: number; h: number; step: number; fill: string}> = ({x, h, step, fill}) => <g {...st} strokeWidth={6}><rect x={x - 26} y={F - h} width={52} height={h} fill={fill} />{Array.from({length: Math.floor(h / step)}, (_, i) => <path key={i} d={`M${x - 26} ${F - (i + 0.7) * step} h${i % 2 ? 20 : 32}`} strokeWidth={5} />)}</g>;
 const SceneF: React.FC<{t: number}> = ({t}) => {
-  const a = at('L6'), r = seg(t, a + 0.3, a + 0.9), b = in_('L6', 0.62), k = seg(t, b, b + 0.7);
+  const a = at('L6'), r = seg(t, a + 0.3, a + 0.9), b = in_('L6', 0.48), stall = in_('L6', 0.78), k = seg(t, b, b + 0.6) * (1 - seg(t, stall, stall + 0.4));
   return (
     <Room wall="#4d5f91" floor="#7f8ea3">
       <Tower x={XO} h={50 * PX} color={OA} text="≈$50B" /><Tower x={XA} h={81 * PX} color={AN} text="$81B" />
       <Ruler x={XO + 190} h={430 * r} step={26} fill="#ffd23f" /><Ruler x={XA - 186} h={560 * r} step={41} fill="#9ad1ff" />
-      <Co id="openai" x={XO} y={F - 50 * PX} scale={SC} turn={0.5} bodyDy={breath(t)} pose={k ? mixPose('idle', 'cheer', k * (0.88 + 0.12 * Math.sin(t * 11))) : 'idle'} />
+      <Co id="openai" x={XO} y={F - 50 * PX} scale={SC} turn={0.5} tilt={-8 * seg(t, stall, stall + 0.4)} bodyDy={breath(t)} pose={k ? mixPose('idle', 'cheer', k * (0.88 + 0.12 * Math.sin(t * 11))) : 'idle'} />
       <Co id="anthropic" x={XA} y={F - 81 * PX} scale={SC} turn={-0.6 * k} tilt={6 * k} bodyDy={breath(t, 2)} />
     </Room>
   );
@@ -190,7 +190,8 @@ export const Short006S1: React.FC<{guide?: boolean}> = ({guide}) => {
           {fig(users, L('L5') - 0.2, '100 MILLION', {sub: 'users in 2 months (UBS estimate)', y: 372, size: 112})}
           {fig(L('L5'), L('L6') - 0.15, 'SALES PER YEAR', {sub: 'current pace, not a full year', color: '#fff', y: 358, size: 78})}
           {fig(L('L6'), in_('L6', 0.36), 'NOT THE SAME RULER', {color: '#fff', y: 370, size: 70})}
-          {fig(in_('L6', 0.62), L('L7') - 0.2, 'BUSINESS SALES ×2', {sub: 'in one quarter, says OpenAI', y: 358, size: 74})}
+          {fig(in_('L6', 0.42), in_('L6', 0.76), 'BUSINESS SALES ×2', {sub: 'July–September, says OpenAI', y: 358, size: 74})}
+          {fig(in_('L6', 0.76), L('L7') - 0.2, 'THEN: +1%', {sub: 'Oct. to Nov. (reported by the WSJ)', color: '#ff6b6b', y: 358, size: 84})}
           {fig(L('L7') + 0.2, L('L8') - 0.15, 'ONE WORD', {sub: 'in the comments', y: 420})}
           {fig(L('L8') + 0.6, 999, 'NEXT SHORT', {color: '#fff', y: 385, size: 90})}
           <Captions t={t} lines={LINES} />
