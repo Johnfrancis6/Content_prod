@@ -1,19 +1,19 @@
 {
  "video": "007-asml",
- "stage": "block_C_script",
+ "stage": "block_C_voice",
  "locks": {
-  "facts": 3,
-  "script": null,
+  "facts": 6,
+  "script": 6,
   "audio": null,
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco",
+ "waiting_for": null,
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-24T06:00:00Z"
+ "updated": "2026-12-24T06:05:00Z"
 }

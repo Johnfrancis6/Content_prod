@@ -1,4 +1,4 @@
-# 007-asml — handover (block C, session 1: script draft waiting for Franco's edits, 2026-12-24)
+# 007-asml — handover (block C, session 1: script approved, voice next, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -8,15 +8,18 @@ Limits: French with Franco, short and simple; files in English; branch `claude/z
 
 ## Done
 - P, V1, V2, scenes and characters approved (`validations.json`): title "Why China Can't Copy ASML", thumbnail A with black hair (C possible for an A/B test), angle 1, central image the brick box with three holes.
-- **Script draft**: `02_story/script.md` (`script.json` v5, 177 lines, 2,783 words; about 19 min estimated at 160 wpm with 57 s of silences; at the real rate of 006 about 17-18 min, so measure on the voice, target 18-22). French: `script_fr.md`. Changes and refusals: `script_changes_fr.md`.
+- **Script approved 2026-12-24** (« Script OK », no edit; locked): `02_story/script.md` (`script.json` v6, 177 lines, 2,783 words; about 19 min estimated at 160 wpm with 57 s of silences; at the real rate of 006 about 17-18 min, so measure on the voice, target 18-22). French: `script_fr.md`. Changes and refusals: `script_changes_fr.md`.
 - Checks: fact-check twice (0 blocking, 0 major open), Braintrust once; notes N0017 on, all closed. `facts.json` v6 (F084-F101 added).
-- Google Docs: French, to edit https://docs.google.com/document/d/1Ts3xiwIcTxfl7gGoEPxu4AlbTWJtIlSx6bWY5s_nCsU/edit ; English https://docs.google.com/document/d/1YMUN2Shj85kNi0E62UC2k8O9yTpgAwhutRT1fKhHDEI/edit
+- Google Docs: French https://docs.google.com/document/d/1Ts3xiwIcTxfl7gGoEPxu4AlbTWJtIlSx6bWY5s_nCsU/edit ; English https://docs.google.com/document/d/1YMUN2Shj85kNi0E62UC2k8O9yTpgAwhutRT1fKhHDEI/edit
 
-## Next step
-**Wait for Franco's edits or OK on the script; no voice before.** Then: integrate his edits in `script.md` and `script_fr.md` (re-check changed facts), convert, lock, open session "007-asml · C 2" (voice: `docs/v3/blocks/C.md` step 2; see how 006 did it, `04_audio/make_voice.py`).
+## Next step (session "007-asml · C 2", block C step 2: voice)
+1. Re-check the MATCH Act (S14). If signed, vetoed or law: propose the new line to Franco before recording it.
+2. English voice, one reference clip per tone, male lines lowered 1.5 semitones, journalist = female voice: do as 006 (`04_audio/make_voice.py`, `qwen_takes.py --batch 10 --dtype bfloat16 --line-voices`). Whisper check (E6), total length (E4: 18-22 min).
+3. French spoken text `02_story/script_fr_voice.md`, same ids, as a Google Doc for Franco. No French voice before his OK.
+4. Give Franco the voice to listen to; his OK, then the animatic (C 3).
 
 ## Open for Franco
-His edits; keep or cut scene N; the added passages (egg splash, Philips 1988, grandma's recipe, marker in several passes, June 2026 rumour).
+Nothing before the voice.
 
 ## Watch
 - "Can't copy" is true today for EUV only. China reportedly started making older DUV machines in July 2026: say it early.

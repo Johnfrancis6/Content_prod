@@ -544,5 +544,33 @@
   "evidence": "02_story/factcheck_C1.md, Second pass (v3), 2026-12-24",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0040",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "02_story/script.md",
+  "severity": "minor",
+  "problem": "Script approved: « Script OK ». No edit made in the Google Docs (compared 2026-12-24 06:00 UTC).",
+  "status": "closed",
+  "resolution": "script.json v6 locked; added passages and scene N kept.",
+  "evidence": "chat, 2026-12-24",
+  "reason": null,
+  "closed_by": "A2"
+ },
+ {
+  "id": "N0041",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "A2",
+  "target": "hook",
+  "severity": "minor",
+  "problem": "Hook approved with the script: « Script OK ».",
+  "status": "closed",
+  "resolution": "unchanged",
+  "evidence": "chat, 2026-12-24; hook_sha256=152bd5ae33324105b59f7d6d3fdd39ec055d33e3a2f1a9c7295d50b74fe95997",
+  "reason": null,
+  "closed_by": "A2"
  }
 ]
