@@ -111,6 +111,15 @@
        }
       }
      }
+    },
+    "look": {
+     "enum": [
+      "sticker",
+      "sticker2",
+      "sticker3",
+      "ink"
+     ],
+     "description": "character look (D-114, D-116); default sticker"
     }
    }
   }

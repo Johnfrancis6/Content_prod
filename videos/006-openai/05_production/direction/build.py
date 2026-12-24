@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""s01.py … s14.py → S01.json … → animatic.json + shot_list.md.   python3 build.py [--blocks B01.01,…]"""
+import importlib
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+for f in sorted(HERE.glob("s[0-9][0-9].py")):
+    m = importlib.import_module(f.stem)
+    (HERE / f"{f.stem.upper()}.json").write_text(json.dumps(m.BLOCKS, separators=(",", ":"), ensure_ascii=False) + "\n")
+subprocess.run([sys.executable, str(HERE.parents[3] / "system/v3/make_shots.py"), str(HERE.parents[1]), *sys.argv[1:]], check=True)

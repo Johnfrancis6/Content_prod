@@ -5,9 +5,10 @@ import {Animatic, AnimaticData, Final} from './Animatic';
 import lips003 from '../../../../videos/003-nvidia/05_production/lips/voice.lips.json';
 import {Lips} from '../characters/anim';
 import data003 from '../../../../videos/003-nvidia/05_production/animatic.json';
+import data006 from '../../../../videos/006-openai/05_production/animatic.json';
 import '../fonts';
 
-const VIDEOS: Record<string, AnimaticData> = {'003': data003 as unknown as AnimaticData};
+const VIDEOS: Record<string, AnimaticData> = {'003': data003 as unknown as AnimaticData, '006': data006 as unknown as AnimaticData};
 const LIPS: Record<string, Lips> = {'003': lips003 as unknown as Lips};
 
 export const V3Root: React.FC = () => (

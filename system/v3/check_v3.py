@@ -51,7 +51,7 @@ def main():
             fails.append(f"shot {s['id']}: block {s['block']} missing")
             continue
         for cam in [s["cam"]] + ([s["pan"]] if s.get("pan") else []):
-            if not 0.9 <= cam["zoom"] <= 3.6:
+            if not 0.9 <= cam["zoom"] <= (20 if s.get("size") == "badge" or cam is s.get("pan") and "badge" in s.get("note", "") else 3.6):  # D-119 badge plate
                 fails.append(f"shot {s['id']}: zoom {cam['zoom']}")
             if not inside(b, cam):
                 fails.append(f"shot {s['id']}: camera outside every station of {b['id']}")

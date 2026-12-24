@@ -84,9 +84,11 @@ def main():
         for a in d.get("cast", []):
             st = a.get("st", sts[0]["id"] if sts else None)
             r = {"char": a["char"], "x": a["x"] + ox(st), "y": a.get("y", 900) + oy(st)}
-            for k in ("var", "seed", "s", "view", "flip", "sil", "turn", "look", "prop", "depth", "rest"):
+            for k in ("var", "seed", "s", "view", "flip", "sil", "turn", "look", "prop", "depth", "rest", "badge", "dim", "hair", "top", "rate"):
                 if k in a:
                     r[k] = a[k]
+            if "mimes" in a:  # D-99: the character mimes its line (no mouth); listed so the framing check knows
+                r["mimes"] = [tm(q, bid) for q in a["mimes"]]
             if "says" in a:
                 segs = []
                 for sp in a["says"]:
@@ -111,9 +113,21 @@ def main():
                 r["fx"] = [{"t": tm(f[0], bid), "kind": f[1], "until": f[2] if len(f) > 2 else 1.2} for f in a["fx"]]
             if "walk" in a:
                 r["walk"] = {"t0": tm(a["walk"][0], bid), "steps": a["walk"][1]}
-            for k in ("at", "until"):
+            for k in ("at", "until", "gleam"):
                 if k in a:
                     r[k] = tm(a[k], bid)
+            for k in ("mv", "props", "turns", "looks"):  # keyframes: first item = time
+                if k in a:
+                    r[k] = [[tm(q[0], bid)] + list(q[1:]) for q in a[k]]
+            if "still" in a:
+                r["still"] = [[tm(q[0], bid), tm(q[1], bid)] for q in a["still"]]
+            if "reach" in a:  # [t0, t1, x, y, {to, hand, side}] in station px: the hand is on that point from t0 to t1
+                r["reach"] = []
+                for q in a["reach"]:
+                    o = dict(q[4]) if len(q) > 4 else {}
+                    if "to" in o:
+                        o["to"] = [o["to"][0] + ox(st), o["to"][1] + oy(st)]
+                    r["reach"].append({"a": tm(q[0], bid), "b": tm(q[1], bid), "x": q[2] + ox(st), "y": q[3] + oy(st), **o})
             for c in direction_meta.get("clips", []):  # an extra voice clip spoken by this actor (cold open anchors)
                 if c.get("who") == a.get("id"):
                     lf = vdir / "05_production/lips" / (Path(c["file"]).stem + ".lips.json")
@@ -126,6 +140,11 @@ def main():
             r["at"] = tm(e.get("at", "B"), bid)
             if "until" in e:
                 r["until"] = tm(e["until"], bid)
+            for q in ("val", "val2"):
+                if q in e:
+                    r[q] = [[tm(k[0], bid), k[1]] for k in e[q]]
+            if "mv" in e:
+                r["mv"] = [[tm(k[0], bid)] + list(k[1:]) for k in e["mv"]]
             overlays.append(r)
         for e in d.get("el", []):
             r = dict(e)
@@ -134,6 +153,11 @@ def main():
                 r["until"] = tm(e["until"], bid)
             if "mv" in e:
                 r["mv"] = [[tm(k[0], bid)] + list(k[1:]) for k in e["mv"]]
+            for q in ("val", "val2"):
+                if q in e:
+                    r[q] = [[tm(k[0], bid), k[1]] for k in e[q]]
+            if "on" in e:  # follows an actor (id): x, y relative to its feet
+                r["on"] = cast.index(cpos[e["on"]])
             els.append(r)
         # characters who speak in this block must have an actor with `says` (or be the narrator)
         for l in blocks[bid]["lines"]:
@@ -161,11 +185,11 @@ def main():
                 return {"x": on[0] + ox(st), "y": on[1] + oy(st), "zoom": zoom or SIZE.get(size or "wide", 1.0)}
 
             r = {"block": bid, "from": tm(s["at"], bid), "cam": cam_of(s, s.get("size"), s.get("zoom")),
-                 "size": s.get("size", ""), "note": s.get("note", ""), "tempo": d.get("tempo", "normal")}
+                 "size": s.get("size", ""), "note": s.get("note", ""), "tempo": s.get("tempo", d.get("tempo", "normal"))}
             if "pan" in s:
                 p = s["pan"]
                 r["pan"] = cam_of(p, p.get("size", s.get("size")), p.get("zoom"))
-            for k in ("push", "trans"):
+            for k in ("push", "trans", "pan_t"):
                 if k in s:
                     r[k] = s[k]
             if "shake" in s:
@@ -195,6 +219,8 @@ def main():
     data = {"video": vdir.name, "fps": 30, "duration": duration,
             "audio": f"v3/{vdir.name}/voice.mp3", "audio_offset": PRE,
             "clips": [{"file": f"v3/{vdir.name}/{c['file']}", "at": float(c["at"])} for c in direction_meta.get("clips", [])], "blocks": out_blocks, "shots": shots, "overlays": overlays}
+    if "look" in direction_meta:  # character look from 006 (sticker3, D-116)
+        data["look"] = direction_meta["look"]
     (vdir / "05_production/animatic.json").write_text(json.dumps(data, indent=1) + "\n")
 
     # shot list (English, for the review pack and block D)

@@ -1,0 +1,15 @@
+{
+ "criterion": "E7",
+ "video": "006-openai",
+ "shots": 15,
+ "duration_s": 38.851,
+ "shots_per_min": 23.2,
+ "fails": [],
+ "warnings": [],
+ "render": {
+  "duration_s": 38.869,
+  "frozen_starts": [],
+  "black": []
+ },
+ "verdict": "pass"
+}

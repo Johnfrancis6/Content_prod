@@ -4,6 +4,7 @@
 // flat bright fills. Everything is a pure function of time t (seconds on the voice timeline).
 import React, {createContext, useContext} from 'react';
 import {INK} from '../characters/style';
+import {EXT, SETS} from './ext006';
 
 export const SW = 1920, SH = 1080;
 const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
@@ -75,6 +76,7 @@ export const StationBack: React.FC<{s: Station; t: number}> = ({s, t}) => {
   const ox = s.x, oy = s.y ?? 0;
   const g = (c: React.ReactNode) => <g transform={`translate(${ox} ${oy})`}>{c}</g>;
   const big = {x: -1400, y: -900, w: SW + 2800, h: SH + 1800};
+  if (s.kind in SETS) return g(SETS[s.kind](s, t));
   switch (s.kind) {
     case 'chalk': return g(<>
       <rect x={big.x} y={big.y} width={big.w} height={big.h} fill="#6b4a2f" />
@@ -176,6 +178,8 @@ export type El = {
   rot?: number; anim?: 'pop' | 'fade' | 'slide' | 'draw' | 'write' | 'none'; dur?: number; pts?: [number, number][]; d?: string;
   mv?: [number, number, number, number?, number?][]; // keyframes [t, dx, dy, rot?, scale?]
   to?: [number, number]; dash?: boolean; front?: boolean; flip?: boolean; n?: number;
+  val?: [number, number][]; val2?: [number, number][]; // from 006: numeric keyframes [t, value] (radius, fill, height, counter…)
+  on?: number; // from 006: index of the actor this element follows (x, y relative to the feet)
 };
 
 const kf = (t: number, mv?: El['mv']) => {
@@ -187,6 +191,12 @@ const kf = (t: number, mv?: El['mv']) => {
     return {dx: a.dx + (b.dx - a.dx) * u, dy: a.dy + (b.dy - a.dy) * u, r: a.r + (b.r - a.r) * u, s: a.s + (b.s - a.s) * u};
   }
   return f(mv[mv.length - 1]);
+};
+const num = (t: number, v?: [number, number][], d = 0) => {
+  if (!v || !v.length) return d;
+  if (t <= v[0][0]) return v[0][1];
+  for (let i = 1; i < v.length; i++) if (t <= v[i][0]) return v[i - 1][1] + (v[i][1] - v[i - 1][1]) * ease((t - v[i - 1][0]) / Math.max(1e-6, v[i][0] - v[i - 1][0]));
+  return v[v.length - 1][1];
 };
 const popS = (u: number) => (u < 0.18 ? (u / 0.18) * 1.12 : u < 0.3 ? 1.12 - ((u - 0.18) / 0.12) * 0.12 : 1);
 
@@ -205,6 +215,7 @@ const Txt: React.FC<{e: El; k: number}> = ({e, k}) => {
 const Body: React.FC<{e: El; t: number; k: number}> = ({e, t, k}) => {
   const fin = useFinal();
   const w = e.w ?? 420, h = e.h ?? 120, sz = e.size ?? 44;
+  if (e.t in EXT) return EXT[e.t](e, t, k, num(t, e.val), num(t, e.val2));
   switch (e.t) {
     case 'text': return <Txt e={e} k={k} />;
     case 'card': { const cw = fin ? Math.max(fitW(w, e.text, sz), fitW(w, e.sub, sz * 0.7, 80)) : w; return <g>
@@ -302,5 +313,5 @@ export const Element: React.FC<{e: El; t: number; ox: number; oy?: number}> = ({
   if (anim === 'slide') { dy = (1 - ease(k)) * 140; op *= ease(k); }
   const dflt = e.t === 'line' ? 0 : undefined;
   const x = ox + (e.x ?? dflt ?? SW / 2) + m.dx, y = oy + (e.y ?? dflt ?? SH / 2) + m.dy + dy;
-  return <g opacity={op} filter={fin && SHADOWED.has(e.t) ? 'url(#wd-drop)' : undefined} transform={`translate(${x} ${y}) rotate(${m.r}) scale(${s})${e.flip ? ' scale(-1 1)' : ''}`}><Body e={e} t={t} k={anim === 'draw' || anim === 'write' || e.t === 'line' || e.t === 'pie' || e.t === 'hourglass' || e.t === 'arrow' ? k : 1} /></g>;
+  return <g opacity={op} filter={fin && SHADOWED.has(e.t) ? 'url(#wd-drop)' : undefined} transform={`translate(${x} ${y}) rotate(${m.r}) scale(${s})${e.flip ? ' scale(-1 1)' : ''}`}><Body e={e} t={t} k={anim === 'draw' || anim === 'write' || e.t === 'line' || e.t === 'pie' || e.t === 'hourglass' || e.t === 'arrow' || e.t === 'ribbon' || e.t === 'phone2' ? k : 1} /></g>;
 };
