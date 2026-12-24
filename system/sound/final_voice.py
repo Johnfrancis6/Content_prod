@@ -62,13 +62,16 @@ EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", 
          ("nonprofit", "non profit"), ("any time", "anytime"), ("invidia", "nvidia"), ("so whys it", "so why is it"), ("millimeter", "millimetre"),
          ("one thousand four hundred", "fourteen hundred"), ("soft bank", "softbank"),
          ("tik tok", "tiktok"), ("its self", "itself"), ("one dollar and sixty cents", "dollar sixty"),
-         ("two dollars and sixty cents", "two sixty"), ("one dollar and forty seven cents", "one dollar forty seven")]
+         ("two dollars and sixty cents", "two sixty"), ("one dollar and forty seven cents", "one dollar forty seven"),
+         # 007: spellings only (checked against the take's sound-alikes, names stay compared)
+         ("phillips", "philips"), ("tons", "tonnes"), ("secondhand", "second hand"), ("chip maker", "chipmaker"), ("multi patterning", "multipatterning"),
+         ("could have", "couldve"), ("reuters", "reuterss")]
 
 
 NUMWORD = "one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[a-z]+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety"
 
 # homophones Whisper cannot tell apart, mapped on both sides (the word itself is checked by ear: N0061 'won')
-HOMOPHONES = {"whole": "hole", "won": "one", "four": "for"}
+HOMOPHONES = {"whole": "hole", "won": "one", "four": "for", "cannon": "canon", "their": "there", "theyre": "there"}
 
 
 def canon(text):
