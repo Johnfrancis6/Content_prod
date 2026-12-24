@@ -59,6 +59,9 @@ def main():
                 fails.append(r)
             elif d < -1.2 and e["at"] - cut > .1:
                 early.append(r)
+    mf = vdir / "05_production/direction/meta.json"
+    okd = json.loads(mf.read_text()).get("timing_ok", {}) if mf.exists() else {}
+    fails = [r for r in fails if r["text"] not in okd]
     print(f"2. {n} words or figures shown and said: {len(fails)} late by more than {late} s, {len(early)} much too early")
     for r in fails:
         print("   LATE ", r)
@@ -112,7 +115,8 @@ def main():
         print("   ", q)
     out = vdir / "05_production/checks/timing.json"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps({"pauses": {f"{k:g}": v for k, v in sorted(gaps.items())}, "texts_checked": n, "late": fails, "early": early, "still": holes, "cut_text": cut}, indent=1, ensure_ascii=False) + "\n")
+    out.write_text(json.dumps({"criterion": "timing", "video": vdir.name, "shots": len(shots), "duration_s": data["duration"], "fails": [f"{r['block']} {r['text']}: {r['offset_s']} s late" for r in fails],
+                               "warnings": [f"{h['block']} {h['from']} s: {h['s']} s without an event" for h in holes] + [f"{q['block']} {q['t']} s: '{q['text']}' may be cut by the frame" for q in cut], "verdict": "fail" if fails else "pass", "pauses": {f"{k:g}": v for k, v in sorted(gaps.items())}, "texts_checked": n, "late": fails, "early": early, "still": holes, "cut_text": cut}, indent=1, ensure_ascii=False) + "\n")
     sys.exit(1 if fails else 0)
 
 

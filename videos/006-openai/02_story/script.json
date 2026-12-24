@@ -1,7 +1,7 @@
 {
  "video": "006-openai",
- "version": 7,
- "locked": true,
+ "version": 8,
+ "locked": false,
  "sections": [
   {
    "id": "S01",
@@ -49,7 +49,10 @@
         "F059"
        ],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.3
+       ]
       },
       {
        "id": "L01.01.02",
@@ -62,7 +65,11 @@
         "F058"
        ],
        "keywords": [],
-       "words": 10
+       "words": 10,
+       "breaks": [
+        0.25
+       ],
+       "pause_s": 0.6
       }
      ]
     },
@@ -106,7 +113,11 @@
         "F058"
        ],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.3
       },
       {
        "id": "L01.02.02",
@@ -117,7 +128,8 @@
        "text": "Sam Altman.",
        "facts": [],
        "keywords": [],
-       "words": 2
+       "words": 2,
+       "pause_s": 0.7
       }
      ]
     },
@@ -155,7 +167,11 @@
         "F034"
        ],
        "keywords": [],
-       "words": 17
+       "words": 17,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.4
       },
       {
        "id": "L01.03.02",
@@ -168,7 +184,9 @@
         "F057"
        ],
        "keywords": [],
-       "words": 7
+       "words": 7,
+       "pause_s": 0.85,
+       "rate": 0.94
       }
      ]
     },
@@ -213,7 +231,8 @@
         "F030"
        ],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "pause_s": 0.5
       },
       {
        "id": "L01.04.02",
@@ -227,7 +246,11 @@
         "F002"
        ],
        "keywords": [],
-       "words": 11
+       "words": 11,
+       "breaks": [
+        0.4
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L01.04.03",
@@ -238,7 +261,10 @@
        "text": "So who's paying for all this? And what happens when they stop?",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.4
+       ]
       }
      ]
     }
@@ -259,7 +285,7 @@
      "intent": "the starting point: an AI for everyone, no profit",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "black chapter card \"THE DONATION BOX\", then the office",
@@ -277,12 +303,16 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "December 2015. A small team has a very big idea: build artificial intelligence for everyone.",
+       "text": "To understand, go back to December 2015. A small team has a very big idea: build artificial intelligence for everyone.",
        "facts": [
         "F001"
        ],
        "keywords": [],
-       "words": 15
+       "words": 20,
+       "breaks": [
+        0.4
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L02.01.02",
@@ -295,7 +325,11 @@
         "F001"
        ],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.25,
+        0.45
+       ]
       }
      ]
     },
@@ -311,7 +345,7 @@
      "intent": "promised money is not money",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "Musk and black-and-white donors carry in a giant cheque: \"$1 billion\"; it doesn't fit the slot; they clap and carry it out again",
@@ -341,10 +375,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The backers, Elon Musk among them, make a promise.",
+       "text": "But a donation box needs donations. So the backers, Elon Musk among them, make a promise.",
        "facts": [],
        "keywords": [],
-       "words": 9
+       "words": 16,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.4
       },
       {
        "id": "L02.02.02",
@@ -368,7 +406,11 @@
        "text": "\"Great. Can I have it?\"",
        "facts": [],
        "keywords": [],
-       "words": 5
+       "words": 5,
+       "breaks": [
+        0.2
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L02.02.04",
@@ -379,7 +421,11 @@
        "text": "\"We said giving. We didn't say when.\"",
        "facts": [],
        "keywords": [],
-       "words": 7
+       "words": 7,
+       "breaks": [
+        0.25
+       ],
+       "pause_s": 0.6
       }
      ]
     },
@@ -394,7 +440,7 @@
      "intent": "133 million, not a billion",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "Altman shakes the box; one coin falls out, rolls away, and he chases it on all fours",
@@ -417,12 +463,19 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "By 2021, a hundred and thirty-three million had come in.",
+       "text": "So when? Well, by 2021, a hundred and thirty-three million had come in. Out of a billion.",
        "facts": [
-        "F003"
+        "F003",
+        "F002"
        ],
        "keywords": [],
-       "words": 10
+       "words": 17,
+       "breaks": [
+        0.5,
+        0.55
+       ],
+       "pause_s": 0.7,
+       "rate": 0.95
       },
       {
        "id": "L02.03.02",
@@ -433,7 +486,8 @@
        "text": "It's like a friend who promises to bring dinner, and shows up with the bread.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "pause_s": 0.65
       },
       {
        "id": "L02.03.03",
@@ -444,7 +498,10 @@
        "text": "You can still do a lot with that much bread. Unless you're feeding a computer.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.5
+       ]
       }
      ]
     }
@@ -465,7 +522,7 @@
      "intent": "the viewer learns why AI needs so much money",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "the computer swallows books, then photos, then the banknotes from the box, and burps; Altman pulls his sleeve out of its mouth",
@@ -485,7 +542,11 @@
        "text": "Because AI learns by eating. You feed it examples, mountains of them, and rows of chips chew through them day and night.",
        "facts": [],
        "keywords": [],
-       "words": 22
+       "words": 22,
+       "breaks": [
+        0.4
+       ],
+       "pause_s": 0.4
       },
       {
        "id": "L03.01.02",
@@ -496,7 +557,11 @@
        "text": "The more it eats, the better it tends to get. So you feed it more.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.25
+       ],
+       "pause_s": 0.35
       },
       {
        "id": "L03.01.03",
@@ -507,7 +572,8 @@
        "text": "It's a teenager with a power cord.",
        "facts": [],
        "keywords": [],
-       "words": 7
+       "words": 7,
+       "pause_s": 0.7
       },
       {
        "id": "L03.01.04",
@@ -520,7 +586,10 @@
         "F070"
        ],
        "keywords": [],
-       "words": 16
+       "words": 16,
+       "breaks": [
+        0.6
+       ]
       }
      ]
     },
@@ -537,7 +606,7 @@
      "intent": "big money brings the question of control",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "Musk sits down, feet on the table; badge reveal: \"Elon MUSK\"",
@@ -576,7 +645,11 @@
         "F070"
        ],
        "keywords": [],
-       "words": 17
+       "words": 17,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L03.02.02",
@@ -600,7 +673,8 @@
         "F005"
        ],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "pause_s": 0.5
       },
       {
        "id": "L03.02.04",
@@ -611,7 +685,11 @@
        "text": "Translation: mine. For now.",
        "facts": [],
        "keywords": [],
-       "words": 4
+       "words": 4,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L03.02.05",
@@ -624,7 +702,11 @@
         "F006"
        ],
        "keywords": [],
-       "words": 19
+       "words": 19,
+       "breaks": [
+        0.4,
+        0.4
+       ]
       }
      ]
     },
@@ -639,7 +721,7 @@
      "intent": "Musk leaves; the 2026 trial in one sentence",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "Musk slams the door; the handle stays in his hand",
@@ -662,12 +744,17 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In February 2018, Musk leaves the board. The official reason is a possible conflict with Tesla. Later reports say: the chair.",
+       "text": "Then, in February 2018, Musk leaves the board. The official reason: a possible conflict with Tesla. Later reports say: the chair.",
        "facts": [
         "F007"
        ],
        "keywords": [],
-       "words": 21
+       "words": 21,
+       "breaks": [
+        0.3,
+        0.4
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L03.03.02",
@@ -680,7 +767,12 @@
         "F033"
        ],
        "keywords": [],
-       "words": 22
+       "words": 22,
+       "breaks": [
+        0.4,
+        0.3
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L03.03.03",
@@ -691,7 +783,10 @@
        "text": "So one of the richest backers is out the door. And in the corner, the computer is still hungry.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 19,
+       "breaks": [
+        0.4
+       ]
       }
      ]
     }
@@ -713,7 +808,7 @@
      "intent": "how a non-profit lets investors in",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "Altman screws a safe lid onto the cardboard box; the Investor counts on his fingers, runs out of fingers, takes off a shoe; on the lid, \"$10 → max $1,000\"",
@@ -747,12 +842,16 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "2019. How do you keep a donation box, and still let investors in?",
+       "text": "So in 2019, OpenAI needs investors. One problem: who invests in a donation box?",
        "facts": [
         "F008"
        ],
        "keywords": [],
-       "words": 13
+       "words": 14,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.85
       },
       {
        "id": "L04.01.02",
@@ -760,14 +859,20 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "You put a lid on the profit. OpenAI creates a company under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
+       "text": "The answer is a lid. OpenAI creates a company, under the non-profit. Investors can earn money, up to a limit. Anything above it goes to the non-profit.",
        "facts": [
         "F008",
         "F009",
         "F067"
        ],
        "keywords": [],
-       "words": 29
+       "words": 27,
+       "breaks": [
+        0.45,
+        0.3,
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L04.01.03",
@@ -778,7 +883,8 @@
        "text": "\"How much can I make?\"",
        "facts": [],
        "keywords": [],
-       "words": 5
+       "words": 5,
+       "pause_s": 0.2
       },
       {
        "id": "L04.01.04",
@@ -791,7 +897,8 @@
         "F009"
        ],
        "keywords": [],
-       "words": 6
+       "words": 6,
+       "pause_s": 0.4
       },
       {
        "id": "L04.01.05",
@@ -802,7 +909,8 @@
        "text": "\"Only?\"",
        "facts": [],
        "keywords": [],
-       "words": 1
+       "words": 1,
+       "pause_s": 0.3
       },
       {
        "id": "L04.01.06",
@@ -813,7 +921,11 @@
        "text": "\"We're a non-profit. We have principles.\"",
        "facts": [],
        "keywords": [],
-       "words": 6
+       "words": 6,
+       "breaks": [
+        0.2
+       ],
+       "pause_s": 0.7
       }
      ]
     },
@@ -853,7 +965,11 @@
         "F010"
        ],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L04.02.02",
@@ -866,7 +982,12 @@
         "F010"
        ],
        "keywords": [],
-       "words": 23
+       "words": 23,
+       "breaks": [
+        0.35,
+        0.45,
+        0.3
+       ]
       }
      ]
     },
@@ -881,7 +1002,7 @@
      "intent": "the viewer learns the difference between cash and value",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "Altman puts a gum in his mouth; left, the box; right, a tiny pink bubble",
@@ -905,7 +1026,11 @@
        "text": "And Altman unwraps a piece of gum. From now on, watch two things.",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.4
+       ],
+       "pause_s": 0.45
       },
       {
        "id": "L04.03.02",
@@ -916,7 +1041,11 @@
        "text": "The box is the money you have. The bubble is what people think you'll be worth one day.",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 18,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L04.03.03",
@@ -927,7 +1056,11 @@
        "text": "One, you count. The other, you blow.",
        "facts": [],
        "keywords": [],
-       "words": 7
+       "words": 7,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L04.03.04",
@@ -935,10 +1068,17 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "For now, it's a very small bubble. There's nothing to sell yet. So what happens when there is, and everybody wants it?",
-       "facts": [],
+       "text": "For now, it's a very small bubble. OpenAI has nothing to sell yet. But three years later, one little free test changes everything.",
+       "facts": [
+        "F011"
+       ],
        "keywords": [],
-       "words": 22
+       "words": 23,
+       "breaks": [
+        0.3,
+        0.5
+       ],
+       "pause_s": 0.5
       }
      ]
     }
@@ -959,7 +1099,7 @@
      "intent": "first product, and the birth of the rival",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "black chapter card \"THE EXPLOSION\", then the counter",
@@ -986,12 +1126,16 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "2020. OpenAI finally announces something to sell: its AI, on tap, for other companies to plug into.",
+       "text": "But first, 2020. OpenAI announces something to sell: its AI, on tap, for other companies to plug into.",
        "facts": [
         "F043"
        ],
        "keywords": [],
-       "words": 17
+       "words": 18,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L05.01.02",
@@ -1004,7 +1148,10 @@
         "F044"
        ],
        "keywords": [],
-       "words": 17
+       "words": 17,
+       "breaks": [
+        0.45
+       ]
       },
       {
        "id": "L05.01.03",
@@ -1017,7 +1164,10 @@
         "F044"
        ],
        "keywords": [],
-       "words": 10
+       "words": 10,
+       "breaks": [
+        0.45
+       ]
       }
      ]
     }
@@ -1038,7 +1188,7 @@
      "intent": "ChatGPT was only a test",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "Altman puts down a button \"FREE TRIAL\" and goes to make coffee; one person clicks, then ten; the coffee starts to tremble",
@@ -1061,12 +1211,17 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "30 November 2022. OpenAI puts a little test online. It's free, and it's called ChatGPT.",
+       "text": "Then comes the little test. On 30 November 2022, OpenAI puts it online. It's free, and it's called ChatGPT.",
        "facts": [
         "F011"
        ],
        "keywords": [],
-       "words": 15
+       "words": 19,
+       "breaks": [
+        0.3,
+        0.35
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L06.01.02",
@@ -1077,7 +1232,11 @@
        "text": "It was just a test. Like Jurassic Park.",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 8,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L06.01.03",
@@ -1088,7 +1247,12 @@
        "text": "One click. Ten clicks. Then everyone you know, including the uncle who still prints his emails.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 16,
+       "breaks": [
+        0.4,
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L06.01.04",
@@ -1101,7 +1265,11 @@
         "F012"
        ],
        "keywords": [],
-       "words": 16
+       "words": 16,
+       "breaks": [
+        0.5
+       ],
+       "rate": 0.95
       }
      ]
     },
@@ -1117,7 +1285,7 @@
      "intent": "the value jumps, nobody looks at the cost",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "Microsoft runs back in, dragging a much bigger suitcase: \"$10 billion, per press reports\"",
@@ -1145,7 +1313,10 @@
         "F013"
        ],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.3
+       ]
       },
       {
        "id": "L06.02.02",
@@ -1156,7 +1327,13 @@
        "text": "And the bubble doubles. Of course it does. Everybody's looking at the queue outside. Nobody's looking at the kitchen.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 19,
+       "breaks": [
+        0.3,
+        0.45,
+        0.35
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L06.02.03",
@@ -1189,7 +1366,7 @@
      "intent": "the shock, and why it was possible",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "Altman sits at the end of the table; his armchair is pulled away backwards; he's outside with a cardboard box; Sutskever looks down",
@@ -1215,7 +1392,12 @@
         "F014"
        ],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.35,
+        0.3
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L07.01.02",
@@ -1228,7 +1410,11 @@
         "F015"
        ],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L07.01.03",
@@ -1239,7 +1425,11 @@
        "text": "Hang on. How do you fire the most wanted man in tech before lunch?",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.85
       },
       {
        "id": "L07.01.04",
@@ -1252,7 +1442,12 @@
         "F068"
        ],
        "keywords": [],
-       "words": 27
+       "words": 27,
+       "breaks": [
+        0.45,
+        0.45
+       ],
+       "pause_s": 0.5
       }
      ]
     },
@@ -1266,7 +1461,7 @@
      "intent": "three bosses in three days",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "the cap \"CEO\" goes from head to head: too small for one, down to the chin on the next; the cleaner gets it for a second and hands it straight back",
@@ -1290,7 +1485,12 @@
         "F069"
        ],
        "keywords": [],
-       "words": 21
+       "words": 21,
+       "breaks": [
+        0.3,
+        0.3
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L07.02.02",
@@ -1303,7 +1503,11 @@
         "F017"
        ],
        "keywords": [],
-       "words": 10
+       "words": 10,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.6
       }
      ]
     },
@@ -1318,7 +1522,7 @@
      "intent": "the staff's revolt, and Sutskever's turn",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "a letter unrolls all the way down the corridor; hundreds of black-and-white hands sign it; small label \"Ilya Sutskever, post of 20 November 2023\" on his line; label \"more than 700 signatures\"",
@@ -1353,7 +1557,12 @@
         "F016"
        ],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.3,
+        0.35
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L07.03.02",
@@ -1366,7 +1575,11 @@
         "F016"
        ],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L07.03.03",
@@ -1379,7 +1592,12 @@
         "F018"
        ],
        "keywords": [],
-       "words": 18
+       "words": 18,
+       "breaks": [
+        0.35,
+        0.3
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L07.03.04",
@@ -1392,7 +1610,8 @@
         "F018"
        ],
        "keywords": [],
-       "words": 9
+       "words": 9,
+       "pause_s": 0.7
       },
       {
        "id": "L07.03.05",
@@ -1403,7 +1622,8 @@
        "text": "That's voting a man off the island, then swimming after him with a towel.",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "pause_s": 0.6
       }
      ]
     },
@@ -1418,7 +1638,7 @@
      "intent": "he's back; the chapter ends on its question",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "the armchair rolls back in by itself; Altman sits down, his bubble still in one piece in his hand",
@@ -1443,7 +1663,11 @@
         "F019"
        ],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L07.04.02",
@@ -1456,7 +1680,12 @@
         "F020"
        ],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "breaks": [
+        0.35,
+        0.2
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L07.04.03",
@@ -1467,7 +1696,12 @@
        "text": "Five days. Same chair. Same bubble, not a scratch on it.",
        "facts": [],
        "keywords": [],
-       "words": 11
+       "words": 11,
+       "breaks": [
+        0.25,
+        0.3
+       ],
+       "pause_s": 0.65
       },
       {
        "id": "L07.04.04",
@@ -1478,7 +1712,13 @@
        "text": "The staff want him. The investors want him. The whole planet wants the product. So why is he losing money?",
        "facts": [],
        "keywords": [],
-       "words": 20
+       "words": 20,
+       "breaks": [
+        0.2,
+        0.2,
+        0.55
+       ],
+       "pause_s": 0.5
       }
      ]
     }
@@ -1499,7 +1739,7 @@
      "intent": "most users pay nothing",
      "recon": true,
      "hook": false,
-     "silence_s": 2.5,
+     "silence_s": 1.95,
      "show": [
       {
        "text": "black chapter card \"WHERE THE MONEY GOES\", then the restaurant",
@@ -1526,10 +1766,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Back to the restaurant. Ten tables, all full.",
+       "text": "To see why, go back to the restaurant. Ten tables, all full.",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 12,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.4
       },
       {
        "id": "L08.01.02",
@@ -1542,7 +1786,12 @@
         "F075"
        ],
        "keywords": [],
-       "words": 22
+       "words": 22,
+       "breaks": [
+        0.4,
+        0.25
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L08.01.03",
@@ -1555,7 +1804,10 @@
         "F037"
        ],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.45
+       ]
       }
      ]
     },
@@ -1591,7 +1843,12 @@
        "text": "Now, plenty of apps are free. An extra user costs them almost nothing. It's one more person looking at a poster.",
        "facts": [],
        "keywords": [],
-       "words": 21
+       "words": 21,
+       "breaks": [
+        0.3,
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L08.02.02",
@@ -1602,7 +1859,14 @@
        "text": "But AI isn't a poster. It's a kitchen. Remember the hungry computer? It's the cook now. Every answer is cooked to order, with chips and electricity.",
        "facts": [],
        "keywords": [],
-       "words": 26
+       "words": 26,
+       "breaks": [
+        0.3,
+        0.45,
+        0.3,
+        0.35
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L08.02.03",
@@ -1613,7 +1877,8 @@
        "text": "Ask for a poem about your cat, and somewhere, an oven turns on.",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "pause_s": 0.6
       }
      ]
     },
@@ -1628,7 +1893,7 @@
      "intent": "even the expensive plan lost money, in January 2025",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "sign \"VIP · $200 / month\"; the customer orders again, and again, then opens a suitcase and packs the buffet; Altman smiles, one eye twitching",
@@ -1662,7 +1927,12 @@
         "F058"
        ],
        "keywords": [],
-       "words": 27
+       "words": 27,
+       "breaks": [
+        0.45,
+        0.45
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L08.03.02",
@@ -1675,7 +1945,11 @@
         "F058"
        ],
        "keywords": [],
-       "words": 19
+       "words": 19,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L08.03.03",
@@ -1686,7 +1960,12 @@
        "text": "He'd invented all-you-can-eat. And who came? People who can eat it all.",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.3,
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L08.03.04",
@@ -1746,12 +2025,18 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Let's follow one dollar. According to leaked accounts, for each dollar OpenAI earned in 2025, it spent two sixty.",
+       "text": "So where does the money go? Let's follow one dollar. According to leaked accounts, for each dollar OpenAI earned in 2025, it spent two dollars and sixty cents.",
        "facts": [
         "F027"
        ],
        "keywords": [],
-       "words": 19
+       "words": 28,
+       "breaks": [
+        0.5,
+        0.35
+       ],
+       "pause_s": 0.7,
+       "rate": 0.96
       },
       {
        "id": "L09.01.02",
@@ -1777,7 +2062,8 @@
         "F066"
        ],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "pause_s": 0.5
       }
      ]
     },
@@ -1811,12 +2097,17 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "And a dollar forty-seven went on rebuilding the kitchen. That's research.",
+       "text": "And the biggest slice? A dollar forty-seven, to rebuild the kitchen. That's research.",
        "facts": [
         "F066"
        ],
        "keywords": [],
-       "words": 11
+       "words": 13,
+       "breaks": [
+        0.5,
+        0.35
+       ],
+       "pause_s": 0.45
       },
       {
        "id": "L09.02.02",
@@ -1827,7 +2118,12 @@
        "text": "You knock down the wall. You build a bigger, smarter kitchen. You're so proud.",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "breaks": [
+        0.25,
+        0.25
+       ],
+       "pause_s": 0.55
       },
       {
        "id": "L09.02.03",
@@ -1838,7 +2134,11 @@
        "text": "Then the neighbour opens a better one. Pick up the hammer.",
        "facts": [],
        "keywords": [],
-       "words": 11
+       "words": 11,
+       "breaks": [
+        0.4
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L09.02.04",
@@ -1849,7 +2149,10 @@
        "text": "And you can't stop. The day you stop, the customers cross the street.",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.35
+       ]
       }
      ]
     },
@@ -1890,7 +2193,11 @@
        "text": "Somebody has to hold the receipt. Meet Sarah Friar, the finance chief.",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L09.03.02",
@@ -1903,7 +2210,8 @@
         "F065"
        ],
        "keywords": [],
-       "words": 7
+       "words": 7,
+       "pause_s": 0.55
       },
       {
        "id": "L09.03.03",
@@ -1914,7 +2222,11 @@
        "text": "Compute means chips, and the machines around them. In other words: never enough ovens.",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.5
       }
      ]
     },
@@ -1930,7 +2242,7 @@
      "intent": "the absurdity of the business model in five lines; clearly an acted scene",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "a black-and-white assistant snaps a clapperboard: \"ACTED SCENE\"",
@@ -1968,7 +2280,11 @@
        "text": "We've no idea what their meetings sound like. So we made one up.",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L09.04.02",
@@ -1979,7 +2295,8 @@
        "text": "\"We made one dollar!\"",
        "facts": [],
        "keywords": [],
-       "words": 4
+       "words": 4,
+       "pause_s": 0.3
       },
       {
        "id": "L09.04.03",
@@ -2003,7 +2320,8 @@
        "text": "\"So we need more customers.\"",
        "facts": [],
        "keywords": [],
-       "words": 5
+       "words": 5,
+       "pause_s": 0.25
       },
       {
        "id": "L09.04.05",
@@ -2016,7 +2334,8 @@
         "F037"
        ],
        "keywords": [],
-       "words": 6
+       "words": 6,
+       "pause_s": 0.6
       },
       {
        "id": "L09.04.06",
@@ -2027,7 +2346,8 @@
        "text": "\"…So we need a LOT more customers.\"",
        "facts": [],
        "keywords": [],
-       "words": 7
+       "words": 7,
+       "pause_s": 0.95
       },
       {
        "id": "L09.04.07",
@@ -2040,7 +2360,11 @@
         "F027"
        ],
        "keywords": [],
-       "words": 8
+       "words": 8,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.6
       }
      ]
     }
@@ -2062,7 +2386,7 @@
      "intent": "Microsoft is owner and supplier",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "Microsoft sits on the first horse with his keys, and also runs the ticket booth and the power switch",
@@ -2088,7 +2412,14 @@
        "text": "Investors do. And here's the strange part: some of them are also the suppliers. Welcome to the merry-go-round. First horse: Microsoft. Remember the landlord?",
        "facts": [],
        "keywords": [],
-       "words": 24
+       "words": 24,
+       "breaks": [
+        0.45,
+        0.35,
+        0.3,
+        0.2,
+        0.25
+       ]
       },
       {
        "id": "L10.01.02",
@@ -2102,7 +2433,11 @@
         "F026"
        ],
        "keywords": [],
-       "words": 28
+       "words": 28,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L10.01.03",
@@ -2113,7 +2448,11 @@
        "text": "He owns a piece of the tenant. That's one way to keep the rent coming.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.6
       }
      ]
     },
@@ -2129,7 +2468,7 @@
      "intent": "how circular deals work, and why the price climbs",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "Nvidia (logo head) hands a suitcase to Altman; Altman hands it back for a tray of chips; at each turn the price tag on the suitcase grows; small label \"NBC News: circular deals\"",
@@ -2166,12 +2505,18 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI. The plan was later scaled back. But look at the shape of it.",
+       "text": "Second horse: Nvidia. In September 2025, it pledges up to a hundred billion dollars to OpenAI. The plan was later scaled back. But look at how the money moves.",
        "facts": [
         "F049"
        ],
        "keywords": [],
-       "words": 29
+       "words": 29,
+       "breaks": [
+        0.2,
+        0.3,
+        0.3,
+        0.3
+       ]
       },
       {
        "id": "L10.02.02",
@@ -2184,7 +2529,12 @@
         "F049"
        ],
        "keywords": [],
-       "words": 23
+       "words": 23,
+       "breaks": [
+        0.4,
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L10.02.03",
@@ -2195,7 +2545,8 @@
        "text": "\"Is it the same suitcase?\"",
        "facts": [],
        "keywords": [],
-       "words": 5
+       "words": 5,
+       "pause_s": 0.3
       },
       {
        "id": "L10.02.04",
@@ -2206,7 +2557,8 @@
        "text": "Yes.",
        "facts": [],
        "keywords": [],
-       "words": 1
+       "words": 1,
+       "pause_s": 0.2
       },
       {
        "id": "L10.02.05",
@@ -2217,7 +2569,8 @@
        "text": "\"So why's it worth more now?\"",
        "facts": [],
        "keywords": [],
-       "words": 6
+       "words": 6,
+       "pause_s": 0.6
       },
       {
        "id": "L10.02.06",
@@ -2228,7 +2581,8 @@
        "text": "Because it moved.",
        "facts": [],
        "keywords": [],
-       "words": 3
+       "words": 3,
+       "pause_s": 0.7
       }
      ]
     },
@@ -2243,7 +2597,7 @@
      "intent": "the viewer can explain a bubble to a friend",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "a child sells lemonade; adults outbid each other for the stand and stop buying the lemonade; the price tag grows, the glass stays the same",
@@ -2270,7 +2624,12 @@
        "text": "Want to see a bubble being born? Take a lemonade stand. It earns a hundred dollars a year. Somebody buys it for a thousand.",
        "facts": [],
        "keywords": [],
-       "words": 24
+       "words": 24,
+       "breaks": [
+        0.35,
+        0.25,
+        0.35
+       ]
       },
       {
        "id": "L10.03.02",
@@ -2281,7 +2640,13 @@
        "text": "Somebody else pays five thousand. Why? Because the first guy paid a thousand. Same lemons.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.45,
+        0.25,
+        0.5
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L10.03.03",
@@ -2292,7 +2657,12 @@
        "text": "That's a bubble: the price floats away from what the thing can really earn. The lemonade's real. The rest is air.",
        "facts": [],
        "keywords": [],
-       "words": 21
+       "words": 21,
+       "breaks": [
+        0.45,
+        0.2
+       ],
+       "pause_s": 0.5
       }
      ]
     },
@@ -2338,7 +2708,11 @@
         "F060"
        ],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L10.04.02",
@@ -2351,7 +2725,11 @@
         "F060"
        ],
        "keywords": [],
-       "words": 18
+       "words": 18,
+       "breaks": [
+        0.4
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L10.04.03",
@@ -2364,7 +2742,11 @@
         "F060"
        ],
        "keywords": [],
-       "words": 18
+       "words": 18,
+       "breaks": [
+        0.4
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L10.04.04",
@@ -2375,7 +2757,11 @@
        "text": "The gum's real, and so is the air. How far can you blow?",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.6
       }
      ]
     }
@@ -2397,7 +2783,7 @@
      "intent": "157, 300, 852; and what a valuation is",
      "recon": true,
      "hook": false,
-     "silence_s": 2.5,
+     "silence_s": 1.95,
      "show": [
       {
        "text": "black chapter card \"THE $45 BILLION QUESTION\", then the mountain",
@@ -2428,14 +2814,21 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "October 2024: a hundred and fifty-seven billion dollars. Six months later: three hundred. March 2026: eight hundred and fifty-two.",
+       "text": "And with every turn, the price climbs. October 2024: a hundred and fifty-seven billion dollars. Six months later: three hundred. March 2026: eight hundred and fifty-two.",
        "facts": [
         "F045",
         "F046",
         "F030"
        ],
        "keywords": [],
-       "words": 19
+       "words": 26,
+       "breaks": [
+        0.35,
+        0.35,
+        0.35
+       ],
+       "pause_s": 0.95,
+       "rate": 0.95
       },
       {
        "id": "L11.01.02",
@@ -2449,7 +2842,11 @@
         "F027"
        ],
        "keywords": [],
-       "words": 13
+       "words": 13,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.85
       },
       {
        "id": "L11.01.03",
@@ -2460,7 +2857,12 @@
        "text": "Careful, though: that isn't money in the bank. Buy a hundredth of my pizza for ten dollars, and congratulations: I own a thousand-dollar pizza.",
        "facts": [],
        "keywords": [],
-       "words": 24
+       "words": 24,
+       "breaks": [
+        0.4,
+        0.2
+       ],
+       "pause_s": 0.6
       }
      ]
     },
@@ -2475,7 +2877,7 @@
      "intent": "the cap is gone, but the donation box still holds the whistle",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "the lid \"100x\" unscrews itself and falls",
@@ -2503,7 +2905,12 @@
         "F071"
        ],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "breaks": [
+        0.35,
+        0.3
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L11.02.02",
@@ -2516,7 +2923,11 @@
         "F029"
        ],
        "keywords": [],
-       "words": 25
+       "words": 25,
+       "breaks": [
+        0.35
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L11.02.03",
@@ -2529,7 +2940,11 @@
         "F078"
        ],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L11.02.04",
@@ -2540,7 +2955,11 @@
        "text": "So the donation box keeps the whistle. Somebody else gets the bill.",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 12,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.5
       }
      ]
     }
@@ -2588,7 +3007,14 @@
         "F064"
        ],
        "keywords": [],
-       "words": 20
+       "words": 20,
+       "breaks": [
+        0.3,
+        0.6,
+        0.45
+       ],
+       "pause_s": 0.95,
+       "rate": 0.95
       },
       {
        "id": "L12.01.02",
@@ -2601,7 +3027,8 @@
         "F064"
        ],
        "keywords": [],
-       "words": 20
+       "words": 20,
+       "pause_s": 0.85
       }
      ]
     },
@@ -2617,7 +3044,7 @@
      "intent": "the bad news stack up, one notch each",
      "recon": true,
      "hook": false,
-     "silence_s": 1.5,
+     "silence_s": 1.15,
      "show": [
       {
        "text": "a gauge goes past the red: \"+80% vs plan\"; one notch",
@@ -2652,7 +3079,11 @@
         "F034"
        ],
        "keywords": [],
-       "words": 9
+       "words": 9,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L12.02.02",
@@ -2665,7 +3096,11 @@
         "F036"
        ],
        "keywords": [],
-       "words": 15
+       "words": 15,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L12.02.03",
@@ -2679,7 +3114,13 @@
         "F074"
        ],
        "keywords": [],
-       "words": 21
+       "words": 21,
+       "breaks": [
+        0.35,
+        0.3,
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L12.02.04",
@@ -2692,7 +3133,14 @@
         "F038"
        ],
        "keywords": [],
-       "words": 22
+       "words": 22,
+       "breaks": [
+        0.3,
+        0.3,
+        0.3,
+        0.45
+       ],
+       "pause_s": 0.5
       }
      ]
     },
@@ -2708,7 +3156,7 @@
      "intent": "the market is nervous, for several reasons; no blame on the bubble alone",
      "recon": false,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "Nvidia (logo head) slides down a curve, stops halfway, climbs back a few steps; label \"6 Oct – 15 Dec 2026: −50%\"",
@@ -2739,7 +3187,12 @@
         "F061"
        ],
        "keywords": [],
-       "words": 28
+       "words": 28,
+       "breaks": [
+        0.4,
+        0.45
+       ],
+       "pause_s": 0.5
       },
       {
        "id": "L12.03.02",
@@ -2752,7 +3205,11 @@
         "F062"
        ],
        "keywords": [],
-       "words": 17
+       "words": 17,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.6
       },
       {
        "id": "L12.03.03",
@@ -2763,7 +3220,12 @@
        "text": "The needle's a millimetre away. So that's it? Pop?",
        "facts": [],
        "keywords": [],
-       "words": 9
+       "words": 9,
+       "breaks": [
+        0.5,
+        0.45
+       ],
+       "pause_s": 0.6
       }
      ]
     }
@@ -2785,7 +3247,7 @@
      "intent": "the honest case for Altman",
      "recon": true,
      "hook": false,
-     "silence_s": 2.0,
+     "silence_s": 1.55,
      "show": [
       {
        "text": "the Blasé, arms crossed, looks at the bubble; Altman pulls him by the sleeve to the other sign",
@@ -2820,7 +3282,12 @@
        "text": "This gentleman says yes. He's seen it all before. But what if Altman's right?",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 14,
+       "breaks": [
+        0.3,
+        0.55
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L13.01.02",
@@ -2834,7 +3301,12 @@
         "F035"
        ],
        "keywords": [],
-       "words": 31
+       "words": 31,
+       "breaks": [
+        0.45,
+        0.35
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L13.01.03",
@@ -2845,7 +3317,12 @@
        "text": "So here's the bet. Designing a smarter kitchen costs the same, whether it feeds ten people or the whole planet. Fill enough tables with people who pay, and the kitchen pays for itself.",
        "facts": [],
        "keywords": [],
-       "words": 33
+       "words": 33,
+       "breaks": [
+        0.45,
+        0.35
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L13.01.04",
@@ -2856,7 +3333,8 @@
        "text": "If.",
        "facts": [],
        "keywords": [],
-       "words": 1
+       "words": 1,
+       "pause_s": 0.7
       }
      ]
     },
@@ -2891,7 +3369,11 @@
        "text": "Our friend's still sure it'll burst. He just needs to ask ChatGPT the way home first.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 16,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L13.02.02",
@@ -2902,7 +3384,11 @@
        "text": "And the professionals? Which road are they taking?",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 8,
+       "breaks": [
+        0.3
+       ],
+       "pause_s": 0.5
       }
      ]
     }
@@ -2922,7 +3408,7 @@
      "intent": "even the professionals are scared, and buying",
      "recon": true,
      "hook": false,
-     "silence_s": 1.0,
+     "silence_s": 0.8,
      "show": [
       {
        "text": "three fund managers hide behind the sofa; three hands come up holding banknotes",
@@ -2947,7 +3433,11 @@
         "F063"
        ],
        "keywords": [],
-       "words": 18
+       "words": 18,
+       "breaks": [
+        0.45
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L14.01.02",
@@ -2960,7 +3450,11 @@
         "F063"
        ],
        "keywords": [],
-       "words": 11
+       "words": 11,
+       "breaks": [
+        0.55
+       ],
+       "pause_s": 0.7
       },
       {
        "id": "L14.01.03",
@@ -2973,7 +3467,11 @@
         "F072"
        ],
        "keywords": [],
-       "words": 22
+       "words": 22,
+       "breaks": [
+        0.4,
+        0.45
+       ]
       }
      ]
     },
@@ -2988,7 +3486,7 @@
      "intent": "the hook's two questions get an honest answer",
      "recon": true,
      "hook": false,
-     "silence_s": 2.5,
+     "silence_s": 1.95,
      "show": [
       {
        "text": "a huge donation box; one user in ten, companies, Amazon, Nvidia, SoftBank and Microsoft drop notes in, one after the other; it shrinks back to the 2015 size",
@@ -3019,7 +3517,14 @@
         "F077"
        ],
        "keywords": [],
-       "words": 21
+       "words": 21,
+       "breaks": [
+        0.45,
+        0.3,
+        0.3,
+        0.25
+       ],
+       "pause_s": 0.85
       },
       {
        "id": "L14.02.02",
@@ -3033,7 +3538,15 @@
         "F079"
        ],
        "keywords": [],
-       "words": 41
+       "words": 41,
+       "breaks": [
+        0.5,
+        0.5,
+        0.45,
+        0.5
+       ],
+       "pause_s": 0.7,
+       "rate": 0.96
       },
       {
        "id": "L14.02.03",
@@ -3044,7 +3557,12 @@
        "text": "It started with a donation box. People still drop money in. Only now, they want it back.",
        "facts": [],
        "keywords": [],
-       "words": 17
+       "words": 17,
+       "breaks": [
+        0.35,
+        0.45
+       ],
+       "pause_s": 0.5
       }
      ]
     },
@@ -3059,7 +3577,7 @@
      "intent": "the question goes to the viewer; no prediction",
      "recon": true,
      "hook": false,
-     "silence_s": 3.0,
+     "silence_s": 2.35,
      "show": [
       {
        "text": "Altman picks up the box, looks through the slot, then looks at us; cut before we know",
@@ -3079,7 +3597,8 @@
        "text": "So: whose dime is it?",
        "facts": [],
        "keywords": [],
-       "words": 5
+       "words": 5,
+       "pause_s": 0.85
       },
       {
        "id": "L14.03.02",
@@ -3090,7 +3609,10 @@
        "text": "Pop, or no pop? One word, in the comments.",
        "facts": [],
        "keywords": [],
-       "words": 9
+       "words": 9,
+       "breaks": [
+        0.45
+       ]
       }
      ]
     }
@@ -3098,9 +3620,9 @@
   }
  ],
  "stats": {
-  "words": 2025,
+  "words": 2071,
   "dialogue_share": 0.008,
-  "est_duration_s": 813.875,
+  "est_duration_s": 820.475,
   "wpm_used": 160
  }
 }
