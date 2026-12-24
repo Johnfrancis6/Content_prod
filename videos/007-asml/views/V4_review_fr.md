@@ -22,6 +22,9 @@ Bloc D, session 1, 2026-12-24. Tout est dans le dossier Drive `videos/007-asml/0
 - **Sous-titres** : les 177 phrases sont à moins de 0,2 s de la voix.
 - **Droits** (E9) : 11 contrôles, 10 réussis, 1 avertissement : les conditions de Google pour les miniatures Gemini n'ont pas été relues en entier, comme pour la 003 et la 006.
 
+## Version française (piste audio)
+[La vidéo avec la voix française](https://drive.google.com/file/d/1bPqG-_VCLcnrDLM_JbWiC8K_sAfS71NC/view), pour écouter. 177 phrases, texte inchangé, même durée. Vérifiée par transcription, pas à l'oreille. À écouter d'abord : 9:28 (« Hiroo Kinoshita »), 9:41 (« Andrew Hawryluk »), 14:40 (« The Information »).
+
 ## Ce que j'attends de toi
 1. Ton verdict : OK, ou ce qu'il faut changer. Si tu veux : une note de 1 à 5, une phrase, ton temps.
 2. La phrase de fin qui envoie vers une autre vidéo : elle n'est **pas** dans cette version. Si tu la veux, seule la dernière scène est à refaire.

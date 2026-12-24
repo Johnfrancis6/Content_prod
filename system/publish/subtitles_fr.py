@@ -36,7 +36,7 @@ def value(ws):
 def figures(t):
     t = re.sub(r"\bdeux soixante\b", "2,60", t).replace("le dollar soixante", "le dollar\u200bsoixante")  # sums said without the unit
     t = re.sub(r"\b((?:vingt|trente|quarante|cinquante|soixante)[a-z-]*) cents\b", "\\1 \u200bcents", t, flags=re.I)  # 57 cents, not 5 700
-    t = re.sub(r"\bpour cent\b", "%", t).replace("dix-sept", "17").replace("dix-huit", "18").replace("dix-neuf", "19")
+    t = re.sub(r"(?<!vingt-)(?<!soixante-)dix-(sept|huit|neuf)", lambda m: {"sept": "17", "huit": "18", "neuf": "19"}[m[1]], re.sub(r"\bpour cent\b", "%", t))  # not in quatre-vingt-dix-neuf
     t = t.replace("deux mille 1", "201")  # 2017 … 2019
 
     def rep(m):

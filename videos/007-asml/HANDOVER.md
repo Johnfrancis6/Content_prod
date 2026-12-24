@@ -19,7 +19,7 @@ Limits: French with Franco; files in English; branch `claude/zealous-hopper-deag
 
 ## Next step
 1. **V4 is Franco's**: `views/V4_review_fr.md`. He uploads himself.
-2. French voice (N0048, D-124): done by another session, `04_audio/fr/`; an audio track on the English timing.
+2. **French voice done** (N0048, D-124): `04_audio/fr/` (README), text unchanged, mixed with the same effects; `audio_fr.m4a`, `subtitles_fr.srt` and a guide section are in `00_PUBLISH/`. Franco has not listened yet (`04_audio/fr/007-asml_FR_ecoute.mp4`).
 3. Shorts: not started, for another D session.
 4. After publication: his numbers at D+2, D+7, D+28.
 

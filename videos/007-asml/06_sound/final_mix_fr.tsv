@@ -1,0 +1,3 @@
+what	lufs	true_peak_dbtp	lra	note
+voice + effects, before	-16.2	0.1	4.5	no music (N0047), 82 effects
+final mix	-14.0	-2.2	4.5	gain +2.50 dB, limiter; target -14 LUFS, true peak <= -1 dBTP

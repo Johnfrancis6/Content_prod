@@ -665,10 +665,10 @@
   "target": "04_audio/fr, 02_story/script_fr_voice.md",
   "severity": "major",
   "problem": "« Lancer voix française » (to: start the French voice of 006 and 007 with the current texts?)",
-  "status": "open",
-  "resolution": null,
+  "status": "closed",
+  "resolution": "177 lines, text unchanged; 4 lines faster by over 4 % (at most 12 %); men 1.5 semitones lower; mix -14 LUFS, true peak -2 dBTP, same 82 effects (04_audio/fr/, 06_sound/final_mix_fr.tsv). Checked by transcription and measures, not by ear: Franco judges.",
   "evidence": "typed by Franco in the coordination session, 2026-12-24 15:17 UTC (checked in its transcript); the Google Doc had no edit of his",
   "reason": null,
-  "closed_by": null
+  "closed_by": "franco"
  }
 ]

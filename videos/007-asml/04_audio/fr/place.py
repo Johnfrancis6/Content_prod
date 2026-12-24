@@ -97,6 +97,11 @@ def tempo(y, r, pitch=1.0):
     return trim(np.frombuffer(q, np.float32).astype(float))
 
 
+def lufs(f):
+    s = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(f), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", s)[-1])
+
+
 def main(root, out):
     from faster_whisper import WhisperModel
     wm = WhisperModel("small", device="cpu", compute_type="int8")
@@ -162,7 +167,11 @@ def main(root, out):
                      "rate": round(r, 3), "wer": w, "take": f"s{seed}", "sentences": at, "aligned": len(at) == len(sentences(x["text"])), "gain_db": round(20 * float(np.log10(gain)), 1),
                      **({"over_s": round(spill, 2)} if spill > 0 else {})})
     voice = voice[:int(round(sf.info(str(HERE.parents[3] / "system/remotion/public/v3/007-asml/voice.wav")).duration * SR))]
-    sf.write(out / "voice_fr.wav", voice, SR, subtype="PCM_24")
+    sf.write(out / "voice_fr.wav", voice, SR, subtype="FLOAT")
+    up = lufs(HERE.parents[3] / "system/remotion/public/v3/007-asml/voice.wav") - lufs(out / "voice_fr.wav")  # as loud as the English voice: the effects keep their place
+    sf.write(out / "voice_fr.wav", voice * 10 ** (up / 20), SR, subtype="FLOAT")  # peaks are held by the limiter of final_mix.py
+    for q in rows:
+        q["gain_db"] = round(q["gain_db"] + up, 1)
     (HERE / "lines_fr.json").write_text(json.dumps({"total_s": round(len(voice) / SR, 3), "lines": rows}, indent=1, ensure_ascii=False) + "\n")
     t = [q["rate"] for q in rows]
     print(f"{len(rows)} lines; sped up: {sum(q > 1.005 for q in t)}, over 1.08: {sum(q > 1.08 for q in t)}; late over 0.2 s: {[(q['id'], round(q['start'] - q['en_start'], 2)) for q in rows if q['start'] - q['en_start'] > .2]}")

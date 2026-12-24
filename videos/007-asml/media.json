@@ -1680,10 +1680,45 @@
   "by": "block D s1, upload folder"
  },
  {
+  "path": "00_PUBLISH/audio_fr.m4a",
+  "sha256": "d685ce4c06ab35cbf6128b3b182d349515c1fb23a0c40eae06b8600c61c88598",
+  "drive_id": "1X_yJcB_1AOfkPEpstaofMGf9T176DPlD",
+  "added": "2026-12-24",
+  "by": "block C s3, French voice (N0048)"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.wav",
+  "sha256": "2f54ab46703ab665390b3746aba5e88e07b26cdbbda775a2bbbe1644ef807c60",
+  "drive_id": "1muqgQqwFKYMvO-wkK6T2EhqMQcpPs2HA",
+  "added": "2026-12-24",
+  "by": "block C s3, French voice (N0048)"
+ },
+ {
+  "path": "00_PUBLISH/subtitles_fr.srt",
+  "sha256": "94c7f82f8f95d04fc29a1cbcae03b13097544fb6f606b61858a8780e5ef5bd1c",
+  "drive_id": "1gd5-Zwapje6EoV-jyHt4GeXzG3YTAmg-",
+  "added": "2026-12-24",
+  "by": "block C s3, French voice (N0048)"
+ },
+ {
   "path": "00_PUBLISH/upload_guide.md",
-  "sha256": "871b46db96978b55d462847e5731a060116f0ed0e645771c4869532d5db40f52",
+  "sha256": "2f4f7448557b209c4deda278b249200a7878cdbf7d9e12d2fd2966c8c0e52a21",
   "drive_id": "1oJxj2vXUJcOX-V1SAFBXUdbmv6LBA_rY",
   "added": "2026-12-24",
-  "by": "block D s1, upload folder"
+  "by": "block C s3, French voice (N0048)"
+ },
+ {
+  "path": "04_audio/fr/007-asml_FR_ecoute.mp4",
+  "sha256": "8fdbfcaefaaf33e1937192d6212ac55e36b948e79a41fab4f0b82bcd6341e517",
+  "drive_id": "1bPqG-_VCLcnrDLM_JbWiC8K_sAfS71NC",
+  "added": "2026-12-24",
+  "by": "block C s3, French voice (N0048)"
+ },
+ {
+  "path": "04_audio/fr/voice_fr.wav",
+  "sha256": "8c49041c7db6567fafc6322868e15e576dd3aaf0bf40237b2623cb52d54acad8",
+  "drive_id": "17vok_MGLVhnAanfVc-h4pIelwESvE9aR",
+  "added": "2026-12-24",
+  "by": "block C s3, French voice (N0048)"
  }
 ]
