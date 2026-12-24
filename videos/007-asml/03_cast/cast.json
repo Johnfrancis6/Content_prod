@@ -1,0 +1,327 @@
+{
+ "video": "007-asml",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "b49f203",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "Z"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "The Engineer (badge: BOB)",
+   "base_id": "cn-engineer",
+   "status": "described",
+   "story": {
+    "archetype": "the brilliant copier who hits every wall",
+    "temperament": "stubborn, proud, puzzled",
+    "real_person": false,
+    "tier": "key",
+    "speech": "none"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F",
+    "K",
+    "L",
+    "M",
+    "N",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Invented composite, not a real person. Chinese engineer in a white lab coat, small red Chinese flag patch on the pocket (as in thumbnail A), messy black hair, one raised eyebrow, big round eyes, badge reading BOB (a false name, F014). Default expression: puzzled. Prop: toy brick. Competent, never ridiculed; no ethnic caricature."
+  },
+  {
+   "id": "CH02",
+   "label": "ASML",
+   "base_id": "company:asml",
+   "status": "described",
+   "story": {
+    "archetype": "the stubborn small one who became a giant",
+    "temperament": "persistent, worried, proud",
+    "real_person": false,
+    "tier": "key",
+    "speech": "none"
+   },
+   "scenes": [
+    "B",
+    "E",
+    "G",
+    "I",
+    "J",
+    "K",
+    "L",
+    "N",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Company as a character (D-118): ASML logo as head, dark blue suit, muddy shoes from the leaky shed."
+  },
+  {
+   "id": "CH03",
+   "label": "Zeiss",
+   "base_id": "company:zeiss",
+   "status": "described",
+   "story": {
+    "archetype": "the obsessive friend who polishes everything",
+    "temperament": "precise, calm, maniacal",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "G",
+    "K",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Company as a character (D-118): Zeiss logo as head, lab coat, white gloves. Prop: polishing cloth."
+  },
+  {
+   "id": "CH04",
+   "label": "Intel",
+   "base_id": "company:intel",
+   "status": "described",
+   "story": {
+    "archetype": "the rich member who opens the door",
+    "temperament": "confident, impatient",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "I",
+    "J"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Company as a character (D-118): Intel logo as head, plain suit."
+  },
+  {
+   "id": "CH05",
+   "label": "Canon",
+   "base_id": "company:canon",
+   "status": "described",
+   "story": {
+    "archetype": "a giant left outside",
+    "temperament": "dignified, offended",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "I"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Company as a character (D-118): Canon logo as head, plain suit."
+  },
+  {
+   "id": "CH06",
+   "label": "Nikon",
+   "base_id": "company:nikon",
+   "status": "described",
+   "story": {
+    "archetype": "a giant left outside",
+    "temperament": "dignified, hesitant",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "I"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Company as a character (D-118): Nikon logo as head, plain suit."
+  },
+  {
+   "id": "CH07",
+   "label": "Hiroo Kinoshita",
+   "base_id": "hiroo-kinoshita",
+   "status": "described",
+   "story": {
+    "archetype": "the man nobody believed",
+    "temperament": "sincere, patient",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "H"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Hiroo Kinoshita in the 1980s, NTT researcher: short black hair, sober suit and tie, holds a small blurry photo. Default expression: hopeful. Name badge. Traits to confirm on a public photo before drawing; no ethnic caricature."
+  },
+  {
+   "id": "CH08",
+   "label": "Christophe Fouquet",
+   "base_id": "christophe-fouquet",
+   "status": "described",
+   "story": {
+    "archetype": "the boss who remembers how close it was",
+    "temperament": "calm, dry",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "J",
+    "M"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Christophe Fouquet, ASML CEO: dark suit, light open-collar shirt, calm look. Default expression: neutral. Name badge. Hair and face traits to confirm on a public photo before drawing."
+  },
+  {
+   "id": "CH09",
+   "label": "The Journalist",
+   "base_id": "journalist",
+   "status": "franco_ok",
+   "story": {
+    "archetype": "pops in whenever a claim comes from anonymous sources",
+    "temperament": "quick, suspicious",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free"
+   },
+   "scenes": [
+    "C",
+    "L"
+   ],
+   "voice_group": "FEMALE",
+   "voice": {
+    "brief": "female voice EN (channel/female/, D-111): short attributions to Reuters; represents no real journalist",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH10",
+   "label": "The Blasé",
+   "base_id": "blase",
+   "status": "franco_ok",
+   "story": {
+    "archetype": "the viewer's objection",
+    "temperament": "dry, unimpressed",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "none"
+   },
+   "scenes": [
+    "M"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  }
+ ]
+}

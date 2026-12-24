@@ -1,6 +1,6 @@
 {
  "video": "007-asml",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -287,6 +287,17 @@
    "file": "sources/dealroom.html",
    "sha256": "9a63addbc8eab5046ead97347662cddbb7ff56ff069ef1f2f305c0f8c036a5d8",
    "read_in_full": false
+  },
+  {
+   "id": "SRC27",
+   "kind": "press",
+   "title": "ASML invests €1 billion in Zeiss to boost EUV lithography (Nov 2016)",
+   "publisher": "Electro Optics",
+   "url": "https://www.electrooptics.com/news/asml-invests-1-billion-zeiss-boost-euv-lithography",
+   "accessed": "2026-12-24",
+   "file": "sources/electrooptics_zeiss.html",
+   "sha256": "85155ff94b479035dead9ea9b27ef54075ff9725837754eb6cb88a96385bb2ba",
+   "read_in_full": true
   }
  ],
  "facts": [
@@ -1433,6 +1444,198 @@
    "wording": "According to Tom's Hardware",
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F072",
+   "type": "fact",
+   "claim": "US researcher Andrew Hawryluk presented an EUV paper in 1988 and was so badly received that he vowed never to talk about it again",
+   "value": null,
+   "unit": null,
+   "as_of": "1988",
+   "quote": "I went home with my tail between my legs vowing never to talk about EUV lithography again",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F073",
+   "type": "fact",
+   "claim": "ASML's first EUV prototypes, shipped in 2006, had very weak light sources",
+   "value": null,
+   "unit": null,
+   "as_of": "2006",
+   "quote": "but with very weak DPP power sources",
+   "source": "SRC07",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F074",
+   "type": "fact",
+   "claim": "ASML's Jos Benschop says customers publicly attacked the company because its light source was far behind its promises",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "We got a lot of public beating because of the source",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F075",
+   "type": "fact",
+   "claim": "ASML bought Cymer, the San Diego maker of light sources, in 2013 to accelerate EUV",
+   "value": null,
+   "unit": null,
+   "as_of": "2013",
+   "quote": "we acquired Cymer, the San Diego-based manufacturer of lithography light sources, to accelerate the development of EUV",
+   "source": "SRC04",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F076",
+   "type": "fact",
+   "claim": "Reaching 250 watts in the light source enabled 125 wafers per hour; after that 'the end of the tunnel was in sight'",
+   "value": 250,
+   "unit": "W",
+   "as_of": "2017-07",
+   "quote": "which enabled a factory throughput of 125 wafers per hour",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F077",
+   "type": "fact",
+   "claim": "For the larger mirrors of its next-generation High NA machines, Zeiss had to build entirely new machines whose sole purpose was to measure the smoothness of mirrors destined for ASML",
+   "value": null,
+   "unit": null,
+   "as_of": "2024",
+   "quote": "Zeiss had to build entirely new machines, the sole purpose of which was to measure the smoothness of mirrors destined for ASML",
+   "source": "SRC06",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F078",
+   "type": "fact",
+   "claim": "The equipment Zeiss developed to measure the largest (High NA) mirrors weighs around 150 tonnes and sits in a five-by-10-metre vacuum chamber",
+   "value": 150,
+   "unit": "t",
+   "as_of": "2026",
+   "quote": "weighs around 150 tonnes and sits inside a five-by-10-meter vacuum chamber",
+   "source": "SRC09",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F079",
+   "type": "fact",
+   "claim": "In November 2016 ASML agreed to buy 24.9 percent of Carl Zeiss SMT for 1 billion euros in cash",
+   "value": 1000000000.0,
+   "unit": "EUR",
+   "as_of": "2016-11",
+   "quote": "24.9 per cent minority stake of Germany-based Carl Zeiss SMT",
+   "source": "SRC27",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F080",
+   "type": "fact",
+   "claim": "In June 1945, before handing Jena to the Soviets, American troops took dozens of key Zeiss employees west, along with important company documents (77 per Fortune, 84 per Schwäbische Zeitung, 122 per the Carl Zeiss Foundation)",
+   "value": null,
+   "unit": null,
+   "as_of": "1945-06",
+   "quote": "American troops forcibly relocated 77 senior Zeiss employees and their families to Western Germany",
+   "source": "SRC09",
+   "locator": "text search on the quote",
+   "status": "contested",
+   "risk": "normal",
+   "wording": "Say 'dozens of key employees' and 'important documents'; attribute the blueprints and any number",
+   "calc": null,
+   "counter_check": "contested"
+  },
+  {
+   "id": "F081",
+   "type": "opinion",
+   "claim": "ASML's Danny Brown on the light source: early success made the team think it might not be so hard; \"And boy, we were wrong\"",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "And boy, we were wrong",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F082",
+   "type": "opinion",
+   "claim": "ASML's Jos Benschop on the EUV years: \"You could say that we were either brilliant or just stubborn\"",
+   "value": null,
+   "unit": null,
+   "as_of": null,
+   "quote": "You could say that we were either brilliant or just stubborn",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F083",
+   "type": "fact",
+   "claim": "ASML's EUV programme began in 1997; its first pre-production machine at a customer made light on Christmas Eve 2010, and products with EUV-made chips came nine years later",
+   "value": null,
+   "unit": null,
+   "as_of": "2010-12-24",
+   "quote": "on Christmas Eve",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1668,6 +1871,54 @@
   {
    "fact": "F071",
    "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F072",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F073",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F074",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F075",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F076",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F077",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F078",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F079",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F080",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F081",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F082",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
+  },
+  {
+   "fact": "F083",
+   "why": "added in block B: how ASML got over each wall (angle 1, D-91)"
   }
  ]
 }

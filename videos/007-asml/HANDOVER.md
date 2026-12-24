@@ -1,4 +1,4 @@
-# 007-asml — handover (block A closed, V1 approved, 2026-12-24)
+# 007-asml — handover (block B, waiting for V2 and P, 2026-12-24)
 
 ## Standing instruction from Franco (copy into every handover)
 2026-12-23, verbatim: « ouvre une autre session chargee de la video d'asml :https://youtu.be/KTY7TnGIVNY?si=brcyacBxwVpKrsRf.  elle peut  suivre les etapes  jusqu'au choix des sons ».
@@ -14,12 +14,16 @@ Limits: French with Franco, short and simple; files in English; branch `claude/z
 
 - **V1 approved 2026-12-24** (« Valider avec angle 1 »). Angle 1: China tries to copy the machine piece by piece; at each piece a wall, and we tell how ASML got over it. Score and minutes not given.
 
-## Next step (session "007-asml · B 1", block B)
-1. Synopsis + characters on angle 1, then stop at V2 (`docs/v3/blocks/B.md`). At V2, offer him a first draft of the scenes.
-2. Thumbnails (gate P still open): Cloudflare returns 4006 since 23:49 UTC on 23 Dec (last try 00:16 on 24 Dec). Retry `wd-image gen` about hourly, or `wd-image import` his Gemini images (he has the prompts). Check letters, `wd-image check`, 168 px test, show him, record P. Do not start block C without P.
+- **Block B**: `02_story/synopsis_fr.md` (hook, 13 parts, ending, about 20 min; central image: a toy brick set without a manual), `03_cast/cast.json` + `personnages_fr.md`, `02_story/scenes_template_fr.md` (empty frames, built by `build_scenes.py`). `facts.json` v3: F072-F083 added (how ASML got over the light and mirror walls), independent check done, 2 majors corrected (N0012-N0014).
+
+## Next step (same session, "007-asml · B 1")
+1. V2: record Franco's verdict (synopsis, brick image, scene N, characters). After his OK, draw the new characters (`docs/v3/channel/characters.md`): cn-engineer, hiroo-kinoshita, christophe-fouquet (check public photos first), companies asml, zeiss, intel, canon, nikon; sheets on Drive, show him.
+2. Scenes: he fills `scenes_template_fr.md`, or accepts the offer of a first draft to correct.
+3. P: Cloudflare still 4006 at 00:19 UTC on 24 Dec. Retry about hourly: `system/bin/wd-image gen 007-asml --kind thumb --prompt <path of A.txt> --out <file>` (`--prompt` takes a file path), or `wd-image import` his Gemini images. Check letters, `wd-image check`, 168 px test, show him, record P.
+4. Block C needs P, V2 and his scenes.
 
 ## Open for Franco
-P: his pick on the 3 images.
+V2 (3 points at the end of the synopsis); P.
 
 ## Watch
 - "Can't copy" is true today for EUV only. China reportedly started making older DUV machines in July 2026: say it early.
@@ -27,3 +31,5 @@ P: his pick on the 3 images.
 - Say "yet" in the first minute. Export controls are part of the answer. ASML's CEO has an interest in "10 to 15 years". The 2012 share money went back to shareholders (separate R&D fund: 1.38bn euros): do not say it paid for EUV.
 - Prototype story rests on anonymous Reuters sources: attribute. No accusation against a named person.
 - The reference video was not watched (public data only); do not work around YouTube's bot check.
+- F080 (Zeiss 1945): sources disagree on the number; say "dozens of key employees" and "important documents". F077-F078 concern High NA mirrors only. F028: 100-150 W is other Chinese laboratories, not the prototype.
+- The "Bob" badge and the journalist are invented; she represents no real reporter.

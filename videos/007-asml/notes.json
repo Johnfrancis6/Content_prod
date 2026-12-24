@@ -152,5 +152,47 @@
   "evidence": "validations.json V1",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0012",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "facts.json F077",
+  "severity": "major",
+  "problem": "The passage is about the larger High NA mirrors, not the first EUV mirrors.",
+  "status": "closed",
+  "resolution": "Claim limited to High NA; synopsis reworded.",
+  "evidence": "independent subagent report 2026-12-24 on F072-F083",
+  "reason": null,
+  "closed_by": "producer"
+ },
+ {
+  "id": "N0013",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "facts.json F080",
+  "severity": "major",
+  "problem": "Sources disagree on the number of people (77, 84, 122); blueprints only in Fortune.",
+  "status": "closed",
+  "resolution": "Marked contested; 'dozens' and 'important documents' used.",
+  "evidence": "independent subagent report 2026-12-24 on F072-F083",
+  "reason": null,
+  "closed_by": "producer"
+ },
+ {
+  "id": "N0014",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "facts.json F076, F078, F074",
+  "severity": "minor",
+  "problem": "Dates and scope loose (250 W: July 2017; 150 t: High NA).",
+  "status": "closed",
+  "resolution": "Corrected.",
+  "evidence": "independent subagent report 2026-12-24 on F072-F083",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
