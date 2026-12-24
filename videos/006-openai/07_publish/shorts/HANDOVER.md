@@ -40,6 +40,7 @@
 ## Waiting for Franco
 0. His OK on the six thumbnails (his Gemini images + `thumbnails/compose.py`, on Drive `00_PUBLISH/shorts/thumbnails/`).
 1. His ear on the French tracks.
+   - 2026-12-24, Franco: « Pistes françaises OK » (asked about S1 and S2; S3 to S6 not named).
 2. Music decided 2026-12-24, Franco: « Garder les musiques » → the two Pixabay tracks stay (LIC-PIX-0002 / 0003). Terms and FAQ re-read 2026-12-24: commercial video use allowed, no credit; some tracks are in Content ID (a claim is not a strike; dispute needs the track page URL). Still missing: title and page of both tracks.
 3. The links once online.
 
