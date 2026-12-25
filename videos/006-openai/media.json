@@ -1442,13 +1442,6 @@
   "by": "agent (Freesound CC0, channel/licences.json)"
  },
  {
-  "path": "05_production/animatic/006_animatic_v1_540p.mp4",
-  "sha256": "32028b5d879c3bd6eb2c5e1ce6a8b5dec5fd327d0913ecc24b1722c38a360bea",
-  "drive_id": "1Anf8_AlYlZ3C6dnXKFNlMIPGyBmEsaHT",
-  "added": "2026-12-24",
-  "by": "agent (Remotion Animatic-006, 540p, voice.mp3)"
- },
- {
   "path": "05_production/animatic/006_hook_v2.mp4",
   "sha256": "80f371388b5f99758eb8ffb09ee749ac17f980c34111502bb23d5dd370cfda26",
   "drive_id": "1Krl1jNowOGcw5rHRj_EGR1vJ5cl3c9Su",
@@ -1855,13 +1848,6 @@
   "by": "agent (Qwen3-TTS clone of the channel narrator, make_short.py)"
  },
  {
-  "path": "05_production/animatic/006_animatic_v2_540p.mp4",
-  "sha256": "5cff6507a80bcb6c0b73e3594e4d611c7148392df3972db4217ad3c8bab8d058",
-  "drive_id": "1sfY1q96ULbGpUpD_iyBwhrOtlbYueGGq",
-  "added": "2026-12-24",
-  "by": "agent (Remotion Animatic-006, 540p, voice.mp3)"
- },
- {
   "path": "07_publish/shorts/draft/006-openai_S1_v2.mp4",
   "sha256": "bd7c02b297c6d075adbc91aec3d9be5b68bf950b562c1f99f16f9e5c85c02deb",
   "drive_id": "1mqJ4qsyGres3Zw33H_wRF09WMhZ789I2",
@@ -1930,20 +1916,6 @@
   "drive_id": "1VrJHO0cSpfUqpEB8O6hJjPq6OYckAx7h",
   "added": "2026-12-24",
   "by": "agent (Qwen3-TTS clone of the channel narrator, chosen pauses, make_short.py)"
- },
- {
-  "path": "05_production/animatic/006_animatic_v3_540p.mp4",
-  "sha256": "9b0065a753d1be7b2824c164942398857745fe20f1f9464d42c2b1426a56361c",
-  "drive_id": "1A_xjjPy136DsIDUIee-e4C5PjrSQwxDQ",
-  "added": "2026-12-24",
-  "by": "agent (Remotion Animatic-006, 540p, voice.mp3)"
- },
- {
-  "path": "05_production/animatic/006_animatic_v4_540p.mp4",
-  "sha256": "b21da82c27aa8d470fc2bd0b385ac0384019921aa8b84de3025916ea78e498e2",
-  "drive_id": "1QrZDW7r6v4ztkfkgp41ZV7zrojQoNb1d",
-  "added": "2026-12-24",
-  "by": "agent (Remotion Animatic-006, 540p, voice.mp3)"
  },
  {
   "path": "07_publish/shorts/draft/006-openai_S1_v3.mp4",
@@ -2168,20 +2140,6 @@
   "drive_id": "1CBag9-L4vn-ioSj68EWftc0TR_LVb8DV",
   "added": "2026-12-24",
   "by": "agent (Remotion Animatic-006, 540p, voice.mp3)"
- },
- {
-  "path": "final/006-openai_final_v1_1080p.mp4",
-  "sha256": "d368b2a54765b1b12f78dfb57234770ee679b0efaa2a18279a7fa1286c14911d",
-  "drive_id": "1foL7i5TM2jkWk4gMo7rSudiOyC-hFKFc",
-  "added": "2026-12-24",
-  "by": "agent (Final-006 1080p, animatic v5 + mix: voice + 119 effects, no music)"
- },
- {
-  "path": "final/006-openai_final_v2_1080p.mp4",
-  "sha256": "3e9cdc20bfdbb7da5a9c297022887fb14912c13606464f454a6a6b1989f94924",
-  "drive_id": "1RoKEq4obew1_QHLKxsdJtpadgCjtYozJ",
-  "added": "2026-12-24",
-  "by": "agent (Final-006 1080p, animatic v5 + mix: voice + 119 effects, no music; v2 = label fixed at 3:29-3:37)"
  },
  {
   "path": "00_PUBLISH/shorts/en/S1_overtake_EN.mp4",
