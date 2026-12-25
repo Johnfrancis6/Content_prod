@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "stage": "block_A_running",
+ "stage": "V1_pending",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: thumbnail image (gate P)",
+ "waiting_for": "franco: thumbnail image (gate P) and V1 (story, angle, track)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-25T05:00:00Z"
+ "updated": "2026-12-25T05:20:00Z"
 }

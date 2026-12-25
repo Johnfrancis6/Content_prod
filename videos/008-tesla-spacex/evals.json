@@ -1,0 +1,38 @@
+{
+ "video": "008-tesla-spacex",
+ "results": [
+  {
+   "id": "E1",
+   "stage": "02",
+   "value": 100,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-25",
+   "version": "facts v2",
+   "note": "68 facts, every quote found by text search in its source copy; F063 is an own calculation. SEC filings read only through extracts and word-for-word copies (sec.gov refuses automated download)"
+  },
+  {
+   "id": "E2",
+   "stage": "02",
+   "value": 0,
+   "threshold": "0 open",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-25",
+   "version": "facts v2",
+   "note": "independent subagent: 2 blocking, 6 major, 1 grouped minor note, all closed (N0003-N0011)"
+  },
+  {
+   "id": "E11",
+   "stage": "02",
+   "value": 0,
+   "threshold": "picked at P; hook checked",
+   "pass": false,
+   "method": "auto",
+   "date": "2026-12-25",
+   "version": "facts v2",
+   "note": "demand check, 10 titles by category, 5 generated thumbnails done; title picked by Franco, thumbnail image not yet"
+  }
+ ]
+}

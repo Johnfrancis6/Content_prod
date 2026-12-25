@@ -10,7 +10,7 @@
 
 **Preuve de la demande** : `00_brief/brief.md`.
 
-**Le titre est-il vrai ?** C'est une image : deux comités ont négocié, pas lui. La vidéo le dit dans la première minute.
+**Le titre est-il vrai ?** C'est une image : deux comités ont négocié, pas lui. La vidéo le dit dans les 30 premières secondes.
 
 **Promesse de l'accroche** : en 30 secondes, on comprend que Musk dirige les deux entreprises, voulait la fusion, et n'avait pas le droit d'entrer dans la pièce.
 

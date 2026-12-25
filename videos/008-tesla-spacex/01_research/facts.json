@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "SRC01",
@@ -396,6 +396,17 @@
   },
   {
    "id": "SRC37",
+   "kind": "other",
+   "title": "Tesla and SpaceX Have Formed Committees to Weigh a Merger (Oct 2026)",
+   "publisher": "TeslAnt",
+   "url": "https://teslant.com/en/news/tesla-spacex-merger-special-committees-musk-2026-10",
+   "accessed": "2026-12-25",
+   "file": "sources/teslant_1020.html",
+   "sha256": "43917216dfdde6528880da2e1b03a50da60df66ae792a12be08a8acc13d8ae52",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC38",
    "kind": "press",
    "title": "Tesla and SpaceX call off merger talks after failing to agree on terms (7 Dec 2026, relays Reuters)",
    "publisher": "Yahoo Finance (local US TV newsroom, Reuters figures)",
@@ -421,7 +432,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F002",
@@ -437,7 +448,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F003",
@@ -453,7 +464,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
@@ -469,23 +480,23 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F005",
    "type": "fact",
-   "claim": "About $168 billion of Tesla's market value vanished that day, its biggest one-day loss in dollars, by Yahoo Finance's calculation",
+   "claim": "About $168 billion of Tesla's market value vanished that day, one of its biggest one-day losses in dollars (not a record: about $214 billion was reported for 23 July 2026)",
    "value": 168,
    "unit": "billion USD",
    "as_of": "2026-12-07",
-   "quote": "erased roughly $168 billion in market value, its biggest one-day loss ever",
+   "quote": "erased roughly $168 billion in market value",
    "source": "SRC19",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F006",
@@ -501,7 +512,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F007",
@@ -517,7 +528,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -527,18 +538,18 @@
    "unit": null,
    "as_of": "2026-12-04",
    "quote": "valued at $1.62 trillion",
-   "source": "SRC37",
+   "source": "SRC38",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
    "type": "fact",
-   "claim": "The merger would have been the largest in corporate history, several outlets report",
+   "claim": "By announced value, the merger would have been the largest in corporate history, several outlets report",
    "value": null,
    "unit": null,
    "as_of": "2026-12",
@@ -549,7 +560,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F010",
@@ -565,7 +576,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F011",
@@ -581,7 +592,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F012",
@@ -597,7 +608,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F013",
@@ -613,7 +624,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F014",
@@ -629,7 +640,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -645,7 +656,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F016",
@@ -661,7 +672,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F017",
@@ -677,7 +688,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F018",
@@ -693,12 +704,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F019",
    "type": "fact",
-   "claim": "Musk holds roughly 48 percent of SpaceX's shares; Reuters says just under half",
+   "claim": "Musk holds just under half of SpaceX (about 48 percent, a count that appears to include restricted shares and options)",
    "value": 48,
    "unit": "percent",
    "as_of": "2026-10-21",
@@ -709,7 +720,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F020",
@@ -725,7 +736,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F021",
@@ -741,7 +752,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F022",
@@ -757,7 +768,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F023",
@@ -773,7 +784,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F024",
@@ -789,7 +800,7 @@
    "risk": "normal",
    "wording": "According to a source cited by Reuters",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F025",
@@ -805,12 +816,12 @@
    "risk": "normal",
    "wording": "According to a source cited by Reuters",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F026",
    "type": "allegation",
-   "claim": "Five directors negotiated, the Financial Times reported: Denholm, Wilson-Thompson and Hartung for Tesla; Botha and Glein for SpaceX",
+   "claim": "Five directors led the talks for the two sides, the Financial Times reported: Denholm, Wilson-Thompson and Hartung for Tesla; Botha and Glein for SpaceX",
    "value": null,
    "unit": null,
    "as_of": "2026-11-24",
@@ -821,7 +832,7 @@
    "risk": "normal",
    "wording": "According to the Financial Times (Denholm confirmed her own role on 3 December)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F027",
@@ -837,7 +848,7 @@
    "risk": "normal",
    "wording": "According to the Financial Times",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F028",
@@ -853,12 +864,12 @@
    "risk": "normal",
    "wording": "An anonymous source told the Financial Times",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F029",
-   "type": "opinion",
-   "claim": "All five directors have long histories with Musk, which critics say weakens their independence",
+   "type": "allegation",
+   "claim": "All five directors have a long history of working with Musk, the FT reported; they were considered financially disinterested",
    "value": null,
    "unit": null,
    "as_of": "2026-11-24",
@@ -869,7 +880,7 @@
    "risk": "normal",
    "wording": "According to the Financial Times",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F030",
@@ -885,7 +896,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F031",
@@ -901,7 +912,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F032",
@@ -917,7 +928,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F033",
@@ -933,7 +944,7 @@
    "risk": "normal",
    "wording": "According to CNBC",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F034",
@@ -949,7 +960,7 @@
    "risk": "normal",
    "wording": "According to unnamed sources cited by CNBC",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -965,12 +976,12 @@
    "risk": "normal",
    "wording": "Analyst Dan Ives thinks",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F036",
    "type": "fact",
-   "claim": "Tesla's price in SpaceX shares rose from 2.53 on 20 October to 3.11 on 4 December: the longer they talked, the dearer Tesla became",
+   "claim": "One Tesla share was worth 2.53 SpaceX shares on 20 October and 3.11 on 4 December, because Tesla rose and SpaceX fell; most of the rise came in the last two weeks. These are market prices, not the ratio being negotiated",
    "value": 3.11,
    "unit": "SpaceX shares per Tesla share",
    "as_of": "2026-12-04",
@@ -981,12 +992,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F037",
    "type": "allegation",
-   "claim": "Bloomberg reported that investors bidding up Tesla on hopes of a deal complicated the talks",
+   "claim": "Quartz, citing Bloomberg reporting: investors bidding up Tesla on hopes of a deal complicated the talks",
    "value": null,
    "unit": null,
    "as_of": "2026-12",
@@ -995,9 +1006,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "According to Bloomberg",
+   "wording": "According to Quartz, citing Bloomberg",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F038",
@@ -1013,7 +1024,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F039",
@@ -1029,7 +1040,7 @@
    "risk": "normal",
    "wording": "According to the Wall Street Journal; Musk denied it",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F040",
@@ -1045,7 +1056,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F041",
@@ -1061,7 +1072,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -1077,7 +1088,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F043",
@@ -1093,7 +1104,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F044",
@@ -1109,12 +1120,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F045",
    "type": "fact",
-   "claim": "85 percent of voting shareholders approved the SolarCity deal",
+   "claim": "About 85 percent of the shares voted approved the SolarCity deal",
    "value": 85,
    "unit": "percent",
    "as_of": "2016-11",
@@ -1125,15 +1136,15 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F046",
    "type": "fact",
-   "claim": "Shareholders sued over SolarCity; the other directors settled for $60 million, Musk went to trial and won",
+   "claim": "Shareholders sued over SolarCity; the other directors settled for $60 million, Musk went to trial and won in April 2022",
    "value": null,
    "unit": null,
-   "as_of": "2023-06-06",
+   "as_of": "2022-04",
    "quote": "agreed to a $60 million settlement",
    "source": "SRC30",
    "locator": "text search on the quote",
@@ -1141,7 +1152,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F047",
@@ -1157,12 +1168,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F048",
    "type": "fact",
-   "claim": "The trial judge faulted Musk for failing to properly remove himself from the SolarCity deal",
+   "claim": "The trial judge found Musk did not improperly force the SolarCity deal on the directors, but faulted him for failing to properly remove himself from it",
    "value": null,
    "unit": null,
    "as_of": "2022-04",
@@ -1173,7 +1184,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F049",
@@ -1189,7 +1200,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F050",
@@ -1205,7 +1216,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F051",
@@ -1221,7 +1232,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -1237,7 +1248,7 @@
    "risk": "normal",
    "wording": "According to Bloomberg",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -1253,7 +1264,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1269,7 +1280,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F055",
@@ -1285,12 +1296,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F056",
    "type": "fact",
-   "claim": "SpaceX bought 1,279 Cybertrucks in the last quarter of 2025, 18 percent of US Cybertruck registrations that quarter",
+   "claim": "SpaceX bought 1,279 Cybertrucks in the last quarter of 2025, 18 percent of US Cybertruck registrations that quarter, according to registration data relayed by Electrek",
    "value": 1279,
    "unit": "Cybertrucks",
    "as_of": "2025-12",
@@ -1301,7 +1312,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F057",
@@ -1317,15 +1328,15 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F058",
    "type": "fact",
-   "claim": "Musk's first public reaction, on X, more than 14 hours after the news: That Elon guy is really difficult to deal with",
+   "claim": "Musk's first public reaction, a joke on X with a laughing emoji, more than 14 hours after the news: That Elon guy is really difficult to deal with",
    "value": null,
    "unit": null,
-   "as_of": "2026-12-08",
+   "as_of": "2026-12",
    "quote": "That Elon guy is really difficult to deal with",
    "source": "SRC24",
    "locator": "text search on the quote",
@@ -1333,7 +1344,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F059",
@@ -1349,12 +1360,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F060",
    "type": "allegation",
-   "claim": "Columnist Charles Gasparino reported that a large shareholder claimed Musk had sought a big premium for Tesla holders; Musk answered Fake news",
+   "claim": "Columnist Charles Gasparino reported that an unnamed large shareholder claimed Musk had sought a big premium for Tesla holders; Musk answered Fake news",
    "value": null,
    "unit": null,
    "as_of": "2026-12",
@@ -1365,12 +1376,12 @@
    "risk": "sensitive",
    "wording": "According to a shareholder cited by columnist Charles Gasparino; Musk replied: Fake news",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F061",
    "type": "opinion",
-   "claim": "Some analysts think talks could restart: Dan Ives says a deal could still happen, clearly off for now",
+   "claim": "Analyst Dan Ives says a deal could still happen one day, but is clearly off for now",
    "value": null,
    "unit": null,
    "as_of": "2026-12-07",
@@ -1381,7 +1392,7 @@
    "risk": "normal",
    "wording": "Analyst Dan Ives says",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F062",
@@ -1397,17 +1408,17 @@
    "risk": "normal",
    "wording": "Moshe Zalcberg writes",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F063",
    "type": "estimate",
-   "claim": "Own calculation: at the 4 December values, raising Tesla's premium from 10 to 30 percent would have moved about $40 billion of Musk's own paper wealth to other Tesla holders, because he owns far more of SpaceX than of Tesla",
+   "claim": "Rough own estimate, assuming an all-stock deal and no change in total value: raising Tesla's premium from 10 to 30 percent would have shifted roughly $30 to 40 billion of paper value from Musk to other Tesla shareholders, depending on how his stakes are counted. Arithmetic, not evidence of what he wanted",
    "value": 40,
    "unit": "billion USD",
    "as_of": "2026-12-04",
    "quote": null,
-   "source": "SRC37",
+   "source": "SRC38",
    "locator": "computed from F008, F018, F019, F034",
    "status": "verified",
    "risk": "normal",
@@ -1422,7 +1433,87 @@
     ],
     "code": "calc/F063.py"
    },
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F064",
+   "type": "estimate",
+   "claim": "Analysts expected a premium of about 20 to 25 percent, worth about $327 billion to Tesla shareholders at 20 percent and $409 billion at 25",
+   "value": 327,
+   "unit": "billion USD",
+   "as_of": "2026-12-01",
+   "quote": "$327 billion to Tesla shareholders at 20% or $409 billion at 25%",
+   "source": "SRC21",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F065",
+   "type": "fact",
+   "claim": "At the 2025 meeting a proposal backed by Tesla's board won only about 39.4 percent of all outstanding shares, although 73.6 percent took part",
+   "value": 39.4,
+   "unit": "percent",
+   "as_of": "2025-11-06",
+   "quote": "The proposal won the support of about 39.4% of all outstanding shares and failed",
+   "source": "SRC37",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F066",
+   "type": "opinion",
+   "claim": "Analysts at William Blair thought a mix of valuation, China, politics and defence contracts played a central role; neither company said so",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-07",
+   "quote": "Tesla's China exposure played a central role in the special committees' decision to scrap talks",
+   "source": "SRC05",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Analysts at William Blair think it is possible that",
+   "calc": null,
    "counter_check": null
+  },
+  {
+   "id": "F067",
+   "type": "allegation",
+   "claim": "One anonymous person told the Financial Times that no one had illusions: this is Musk's company",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-24",
+   "quote": "No one is under any illusions: this is his company",
+   "source": "SRC20",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "An anonymous source told the Financial Times",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F068",
+   "type": "fact",
+   "claim": "CNN: the merger would have given Musk voting control over the combined company",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-07",
+   "quote": "Musk would have gained voting control over the combined company",
+   "source": "SRC14",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1514,7 +1605,7 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "event": "Musk jokes about that Elon guy",
    "facts": [
     "F058",
@@ -1524,7 +1615,7 @@
  ],
  "central_question": {
   "question": "Why could the man who runs both companies not bring them together?",
-  "answer": "Because owning both sides disqualified him from negotiating. Two committees had to agree without him, on a price for Tesla that kept rising while they talked, and Tesla's deal needed a majority of all shares when he holds about a fifth. His approval was required on the SpaceX side, so he could block a deal but not make one. The exact numbers on the table, and who walked away, are not public.",
+  "answer": "Because the two sides never agreed on a price, and he was not allowed to settle it. As a conflicted party he had to stay out while two committees negotiated. Tesla's side also needed a majority of all shares, and he holds about a fifth. SpaceX's filing said his approval was required, so on paper he could stop a deal but could not make one alone. Nothing public shows that he stopped it. The numbers on the table, and who walked away, are not public.",
   "facts": [
    "F001",
    "F002",
@@ -1537,5 +1628,86 @@
   ],
   "confidence": "partial"
  },
- "changes": []
+ "changes": [
+  {
+   "fact": "F005",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F009",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F019",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F026",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F029",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F036",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F037",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F045",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F046",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F048",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F056",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F058",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F060",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F061",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F063",
+   "why": "independent fact-check, 2026-12-25"
+  },
+  {
+   "fact": "F064",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F065",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F066",
+   "why": "added by A1 after the fact-check (NBC quote re-read); no second reader"
+  },
+  {
+   "fact": "F067",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F068",
+   "why": "found by the independent fact-checker, quote re-read in the source"
+  }
+ ]
 }
