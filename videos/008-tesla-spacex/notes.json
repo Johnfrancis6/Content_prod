@@ -22,7 +22,7 @@
   "severity": "minor",
   "problem": "Franco, 2026-12-25: 'mais pas de test avec blender . Si certains outils peuvent t'aider a ameliorer la qualite de la production fais moi signe'",
   "status": "closed",
-  "resolution": "No Blender on 008. A tool that clearly helps is proposed to him (gain, price, his steps), never bought or connected without his yes.",
+  "resolution": "No Blender on 008. A tool that clearly helps is proposed to him (gain, price, his steps), never bought or connected without his yes. SUPERSEDED the same day by N0012.",
   "evidence": "coordination session 2026-12-25",
   "reason": null,
   "closed_by": "producer"
@@ -152,5 +152,19 @@
   "evidence": "independent subagent report 2026-12-25; source copies on Drive",
   "reason": null,
   "closed_by": "A1"
+ },
+ {
+  "id": "N0012",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "production tools",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25, this session: 'telecharge blender et essai quel animation' (read as: download Blender and try some animations). Replaces N0002.",
+  "status": "closed",
+  "resolution": "Blender 5.3.1 run as a Python module, 3 short trials in 06_tests/blender/. This is a trial only: the look of 008 is not chosen, no gate recorded.",
+  "evidence": "this session 2026-12-25",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

@@ -2270,6 +2270,18 @@
    "video": "006-openai",
    "decision": "D-102",
    "notes": "Drive videos/006-openai/07_publish/shorts/thumbnails/src/ (media.json); logos only name the companies (D-106)"
+  },
+  {
+   "id": "LIC-BLE-0001",
+   "kind": "tool",
+   "item": "Blender 5.3.1 (Python module bpy, PyPI)",
+   "source": "Blender Foundation, pypi.org/project/bpy",
+   "url": "https://docs.blender.org/manual/en/4.3/getting_started/about/license.html",
+   "checked": "2026-12-25",
+   "status": "ok",
+   "licence": "GNU GPL for the program; images and videos made with it belong to their author, commercial use included. Python scripts that use Blender's API fall under the GPL if they are distributed",
+   "video": "008-tesla-spacex",
+   "notes": "Read through search extracts of the Blender manual and FAQ (blender.org refuses automated download). Trial only; not in the repo, not in setup.sh"
   }
  ]
 }
