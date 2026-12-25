@@ -8,7 +8,7 @@ Approved by Franco (D-91, 2026-12-13). Kept: the checks that caught real errors 
 | E2 | Independent fact-check: no open `blocking` or `major` note | 0 open | subagent, `notes.json` | A, C | yes | K1 |
 | E3 | On-screen text: every card, label, name, date on screen matches `facts.json`; no unquoted claim shown as a quote | 0 fail | subagent on the shot list before render, frame check after | C, D | yes | PU1 (frame part) |
 | E4 | Length | the length set at V2 for this story (no upper limit, D-94) ±10 % | duration of voice / animatic | C | yes | S1 |
-| E5 | Hook: the central question is clear in the first 30 s | yes | Franco at V3 | C | no | P3 |
+| E5 | Hook (D-131, rule in `blocks/C.md`): the central question is said by 30 s; a reader of the hook alone can say who, what is strange, what the question is | yes | subagent and Franco on the text before the voice, voice timing, then V3 | C | yes | P3 |
 | E6 | Voice: words match the script; names and figures said right | WER ≤ 3 % per line, 0 wrong name or figure | Whisper transcript | C | yes | ex VO1 (tool loop) |
 | E7 | Picture: no frozen or broken motion, no framing fault | 0 fail | `check_reel` | C, D | yes | PI2, PI3 |
 | E8 | Sound: loudness and dialogue over music | −14 LUFS ± 0.5, true peak < −1 dBTP; music ≥ 12 LU under voice | ffmpeg | D | yes | SO1, SO2 |
