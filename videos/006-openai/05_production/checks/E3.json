@@ -10,7 +10,7 @@
   "kept: small source labels are hard to read on a phone"
  ],
  "render": {
-  "file": "final/006-openai_final_v2_1080p.mp4",
+  "file": "00_PUBLISH/006-openai_final.mp4",
   "texts": 333,
   "frames_checked": 236,
   "tool": "system/v3/frames_e3.py (run on v1; the corrected passage checked again on v2)",
