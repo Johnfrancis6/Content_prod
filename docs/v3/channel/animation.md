@@ -77,6 +77,10 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 - **Set**: one illustrated image per important place (D-113; `wd-image gen`, about 5 free images a day shared by all sessions, or Franco in Gemini), right for the place and date, with open floor in front. Characters in a `<Layer>` over it, set at depth ≈ 0.92, soft shadows; feet never on furniture. No sunburst in place of a real place.
 - **Text**: names, dates, figures on a wall, sign, screen or object of the set; bubbles small, near the speaker, whole in the frame.
 
+## Objects that appear from 008 (D-127; example `src/review/Step3.tsx`, `R3-1`)
+- While the narrator lists or explains, characters may stop and buildings **rise from the ground one by one**: 0.55 s, starting 0.3 s before the word, slowing as they land, no overshoot, a little dust.
+- Agent's defaults: 3 to 5 objects at most, camera pulls back to make room, a quiet life at the end (windows). Elsewhere objects are carried (D-125) or already in the set.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.
