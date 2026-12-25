@@ -8,3 +8,4 @@
 | `etape1_mouvement.mp4` | 2517504 | `11q7LeEacVXwCRDsN3ecVsuGqEeQbX-Pp` | `8dfeb56312846263e884e8869e81a9530e92aa628f6fece58468aac1bd45dcf2` | step 1, versions A, B, C one after the other, sound of the final |
 | `etape2_discussion_decor_textes.mp4` | 3529932 | `1bgdK-qxNYxw-6K8KoT0nGehH7UJtYp_T` | `f85022f2c27ce581e0de8f1548582674308abd9feb2944cc7b9ab6d490bd4656` | steps 2-4 together: final, then new version |
 | `etape2_nouvelle_image.png` | 2331500 | `13Wb_SPiC7zYo1_ZtAmQWzi-NouqylD7W` | `3c79857cf885ed871b0fe9ed918ade4479d52d6f0295c3f9e31af8bab12d3f8d` | steps 2-4 together: final, then new version |
+| `etape3_apparition.mp4` | 2286920 | `1KVniMWh6_t6hdSU7GPoKquWUpWY9rbqs` | `bf5439f4a1680cf1876349d2d40c8eac8b8838af849704210a469ef72125e85b` | step 3, objects appearing, three versions |

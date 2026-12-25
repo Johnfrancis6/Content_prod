@@ -37,3 +37,7 @@ Code `system/remotion/src/review/Step2.tsx` (`R2-A`, `R2-N`, frames 18936-19215)
 
 ## Result
 Choices: D-125 (movement), D-126 (talks, sets, text); rules in `docs/v3/channel/animation.md`. Step 5 (20-30 s test) not made, to save tokens: proposed to Franco to use the first animated scene of 008 as the test.
+
+## How objects appear (asked by Franco, 2026-12-25), shown, waiting for his choice
+« une session pour l'apparition des objects . Souvent en narration les personnages peuvent  etre arreter et les immeubles apparaissent un a un .ON passe a cette etapes . S'il ya d'autre type de mouvement ou de details nesite pas a me faire signe »
+Code `system/remotion/src/review/Step3.tsx` (`R3-1` rises from the ground, `R3-2` built floor by floor, `R3-3` drawn then coloured; frames 22062-22253), voice of 007 12:15.4: characters stopped, one building per word (Intel, TSMC, Samsung), camera pulls back, windows light up. The street is a stand-in. To tell him: D-122 (few pops) and D-125 (objects never travel alone) stay for the other scenes.
