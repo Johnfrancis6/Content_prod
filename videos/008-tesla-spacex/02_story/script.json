@@ -1,0 +1,2145 @@
+{
+ "video": "008-tesla-spacex",
+ "version": 1,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "A · The hook",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "Musk against Musk",
+     "where": "the meeting room, a long table",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "one strange sentence, clear without any context",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "Musk sits at one end; the camera glides along the table; at the other end, Musk again",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "room tone, a chair creaks"
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Elon Musk lost a deal with Elon Musk.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "Two buildings",
+     "where": "the roof of a building, then two buildings, Tesla and SpaceX",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "who, and what he wanted; then the paradox",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "Musk on the roof, a scheming laugh; the building grows under him; then two buildings, one on each side, and he tries to pull them together",
+       "facts": []
+      },
+      {
+       "text": "on \"But he's on both sides\" the link collapses; Musk stops, pale, facing the screen; in each building one window lights up on a committee",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "low rise of the buildings, metal strain, collapse, then quiet"
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "He runs Tesla. He runs SpaceX. And he wanted to put them together.",
+       "facts": [
+        "F010",
+        "F013"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "But he's on both sides of the table. So he waits outside, while two committees negotiate without him.",
+       "facts": [
+        "F011",
+        "F010"
+       ],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    },
+    {
+     "id": "B01.03",
+     "context": "No deal",
+     "where": "the meeting room; wall calendar: 7 December 2026",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the stake, one figure",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "two folders close; on the room's screen the figure slides down",
+       "facts": [
+        "F005"
+       ]
+      }
+     ],
+     "sound": [
+      "two folders shut"
+     ],
+     "lines": [
+      {
+       "id": "L01.03.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The result? No deal. And that day, Tesla lost about $168 billion in market value.",
+       "facts": [
+        "F001",
+        "F005"
+       ],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    },
+    {
+     "id": "B01.04",
+     "context": "The fourth frame",
+     "where": "the meeting room wall",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the central question",
+     "recon": true,
+     "hook": true,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "three framed photos of handshakes; the fourth frame is empty; HOLD",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "silence before the question"
+     ],
+     "lines": [
+      {
+       "id": "L01.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Yet he had already combined his own companies three times. And it worked.",
+       "facts": [
+        "F044",
+        "F049",
+        "F050"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L01.04.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So why not the fourth?",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "B · The first time",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "A chair at the table",
+     "where": "the same room, ten years younger; the calendar counts back to 2016; solar panels against the wall",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "jump back in years (D-128); Musk is in the room this time",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the calendar counts back, the light changes, the furniture gets older; Musk is seated, two black-and-white cousins across from him; PACE settled",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "soft ticks of the calendar"
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Go back ten years. Same table. And look: Musk has a chair.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Across from him sits SolarCity, a solar panel company. His cousins run it. The chairman is Musk. The biggest shareholder is also Musk.",
+       "facts": [
+        "F044"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the buyer is Tesla. You know the boss.",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "A family dinner",
+     "where": "the 2016 room",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "a deal inside the family, and he pushes for it",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "a cousin holds out the pen; Musk takes it, hesitates, puts it down, and stands up to win over the room; PACE lively",
+       "facts": []
+      },
+      {
+       "text": "long handshake, HOLD on it",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "pen on paper, chairs"
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's a bit like a family dinner, except the bill is $2.6 billion.",
+       "facts": [
+        "F044"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Musk stays out of the shareholder vote. But he campaigns for the deal, and he campaigns hard.",
+       "facts": [
+        "F070"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Tesla counts about eighty-five percent in favor. Everybody shakes hands. End of story?",
+       "facts": [
+        "F045"
+       ],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "C · The courtroom",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "Six years later",
+     "where": "a Delaware courtroom, dark wood, one tall window; case file dated 2022",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "flash-forward: what that handshake cost",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the table becomes the bar of a court; Musk stands alone; the camera moves in very slowly; PACE settled",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "one gavel, a big quiet room"
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Let's jump ahead. It's 2022, and that handshake is in court.",
+       "facts": [
+        "F046"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Some Tesla shareholders sued. They said the deal used one of his companies to bail out another.",
+       "facts": [
+        "F046",
+        "F072"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The other directors paid $60 million to settle. Musk went to trial.",
+       "facts": [
+        "F046"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "The judge's remark",
+     "where": "the courtroom",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "he wins, and one remark will come back",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the judge opens the file, turns one page; HOLD on Musk's face; then an usher moves Musk's chair back by one metre and says nothing",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "one page turning; chair legs on wood"
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And he won. The price was fair. The state's top court agreed a year later.",
+       "facts": [
+        "F046",
+        "F047"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "But the judge had a remark. Musk should have properly stepped away from the deal. He hadn't.",
+       "facts": [
+        "F048"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Hold on to that sentence. It's coming back.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "D · The second time",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "Two armchairs",
+     "where": "the same table, modern; calendar: March 2025; two armchairs, signs X and xAI",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "he deals with himself, with nobody else in the room",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "Musk walks from one armchair to the other in one single shot; the camera follows him; PACE lively",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "leather armchair, steps"
+     ],
+     "beats": [
+      {
+       "line": "L04.01.03",
+       "action": "CH01 mimes it (male line)"
+      },
+      {
+       "line": "L04.01.05",
+       "action": "CH01 mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Back in order now. March 2025.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Musk controls a social network, X. He also controls an artificial intelligence company, xAI. And the second one buys the first.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Thirty-three billion?\"",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 2
+      },
+      {
+       "id": "L04.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He changes chairs.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L04.01.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Sold.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "Who isn't there",
+     "where": "the same room, the empty half",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "private companies: no public price, no crowd",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the camera turns from Musk to the rest of the room: rows of empty chairs",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "room tone"
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Fine, in real life there was paperwork. But look at who isn't there: the stock market.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Both companies are private. No share price on a screen every second. No crowd of small shareholders.",
+       "facts": [
+        "F069"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L04.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And this time, nobody moves his chair.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "E · The third time",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "Swallowed",
+     "where": "the same room; a rocket on its pad in the window; the calendar turns to February 2026",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the biggest one so far, still private",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the X sign goes into the xAI box, the xAI box goes into a rocket-shaped case; Musk carries it himself and feels the weight; PACE lively",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "boxes, a case clicking shut"
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Less than a year later, xAI, which has just swallowed X, gets swallowed too. By SpaceX.",
+       "facts": [
+        "F050"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The price: $250 billion. Reuters calls it the biggest takeover ever.",
+       "facts": [
+        "F050",
+        "F051"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And once again, both companies are private.",
+       "facts": [
+        "F069",
+        "F071"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L05.01.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Three deals, three wins. Only the big one is left.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "The party",
+     "where": "a stock exchange floor, a bell with a plaque: June 2026",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "SpaceX goes public: strangers come in, and it is their money",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "two black-and-white guests talk in front, sharp; behind them Musk, blurred; on \"Musk\" one light zoom between them; he rings the bell",
+       "facts": []
+      },
+      {
+       "text": "behind him the doors open and a crowd walks in quietly; HOLD: he turns and sees them",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "party murmur that drops, one bell, doors"
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then, in June, Musk takes SpaceX public. It's worth $1.77 trillion.",
+       "facts": [
+        "F053"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's a party. It's also the day strangers walk in. They bought shares. It's their money now.",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L05.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Tesla already had a crowd like that. So now there's one on each side of the table.",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "F · Whose money is it",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "The car",
+     "where": "a sunny parking lot, a red car, a garage sign",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the viewer learns the conflict of interest with a car",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "Musk with the keys on one side, Musk with the wallet on the other; a small group of people behind each; the camera makes a slow quarter turn; PACE settled",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "keys, birds"
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "To understand what happens next, forget rockets. Take a car.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "You bought it with friends, and you own a fifth of it. You want to sell it to a garage. And you own almost half of the garage.",
+       "facts": [],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So what's the right price?",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L06.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Too high, and your partners in the garage get ripped off. Too low, and your friends do.",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "Wait outside",
+     "where": "the parking lot",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the car is Tesla, the garage is SpaceX; the only fix is the door",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "HOLD: both groups look at the two Musks; then the garage sign reads SPACEX and the plate reads TESLA",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "birds stop"
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "You could be the most honest person alive. Nobody in this parking lot can be sure of it.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "The car is Tesla. He owns about a fifth. The garage is SpaceX. He owns just under half.",
+       "facts": [
+        "F018",
+        "F019"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L06.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So there's one simple solution. They ask you, very politely, to wait outside.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "G · The corridor",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "Tap dancing",
+     "where": "Musk's office in the evening, a speakerphone, a lamp; phone screen: 20 October 2026; far away through the open door, the lit meeting room",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "he reveals the talks and says he is out of them",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "one move, from the phone up to his face; PACE settled",
+       "facts": []
+      },
+      {
+       "text": "HOLD: far away, somebody closes the meeting room door",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "phone line hiss, a distant door"
+     ],
+     "beats": [
+      {
+       "line": "L07.01.04",
+       "action": "CH01 mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "October twentieth. Musk is on a call with SpaceX analysts, and somebody asks about the merger.",
+       "facts": [
+        "F010"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Answering that, he says, is like tap dancing through a minefield.",
+       "facts": [
+        "F015"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then he answers anyway. Yes, it would be a good idea. Yes, two committees of independent directors are talking. And him?",
+       "facts": [
+        "F013",
+        "F010"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L07.01.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"It's an odd kabuki dance where two groups of people are talking, and I can't be in the conversation.\"",
+       "facts": [
+        "F012"
+       ],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "He can still say no",
+     "where": "the office",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the judge's remark pays off; he is out but his approval is needed",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "Musk's chair is now in the corridor; he sits down on it with a printed page on his knees",
+       "facts": [
+        "F016"
+       ]
+      }
+     ],
+     "sound": [
+      "chair in an empty corridor"
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Remember the judge's remark? Properly step away? Well, this time he's in the corridor.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "There's one lovely detail. A SpaceX filing says any deal needs the approval of the controlling shareholder. That's him.",
+       "facts": [
+        "F016"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "He can't talk. But he can say no.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B07.03",
+     "context": "Forty-eight days",
+     "where": "the same office; the date on the phone counts from 20 October to 7 December, then back",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "short flash-forward: the end is known, the reason is the price",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the date runs forward, the light turns to winter; Musk puts down a sheet of paper; the date runs back",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "soft ticks forward, then back"
+     ],
+     "lines": [
+      {
+       "id": "L07.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In forty-eight days it'll be over. And one thing that will break it is already in that room. The price.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L07.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "For now, a source tells Reuters that his little speech has made a mess of the process.",
+       "facts": [
+        "F025"
+       ],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "H · The scale",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "Five people",
+     "where": "inside the meeting room, five directors at different depths, a big copper scale on the table",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "what the committees really negotiate",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the camera goes through the door Musk can't use, then circles the scale slowly; Denholm among the five; PACE settled",
+       "facts": [
+        "F026"
+       ]
+      }
+     ],
+     "sound": [
+      "door, copper chain"
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Let's go in, since he can't.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "According to the Financial Times, five directors lead the talks. Three for Tesla, two for SpaceX.",
+       "facts": [
+        "F026"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "They're not arguing over a suitcase of cash. SpaceX was expected to pay with its own shares.",
+       "facts": [
+        "F074"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L08.01.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So it all fits in one line. How many SpaceX shares for one Tesla share?",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    },
+    {
+     "id": "B08.02",
+     "context": "A little extra",
+     "where": "the meeting room",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the premium, and who pays it (whose money, part 2)",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a hand puts one weight on the scale; it drops hard on one side; HOLD: everybody looks at it",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "one heavy copper hit"
+     ],
+     "lines": [
+      {
+       "id": "L08.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "CNBC reports they discussed paying Tesla holders ten to thirty percent above the market price. That's called a premium. It's the little extra that gets people to say yes.",
+       "facts": [
+        "F034"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L08.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Little. At twenty percent, that extra is worth about $327 billion.",
+       "facts": [
+        "F064"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L08.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And it doesn't fall from the sky. In a deal paid in shares, every extra dollar for Tesla comes out of the other side.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    },
+    {
+     "id": "B08.03",
+     "context": "His own pocket",
+     "where": "the glass wall between room and corridor",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "even alone he isn't neutral; our own estimate, said as such",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the camera finds Musk behind the glass; his reflection sits right between the two pans of the scale",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "muffled room"
+     ],
+     "lines": [
+      {
+       "id": "L08.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the biggest holder on that other side is Musk. Going from ten to thirty percent would have moved roughly $30 to $40 billion of paper value from him to other Tesla shareholders.",
+       "facts": [
+        "F063"
+       ],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L08.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's our own back-of-the-envelope math. It doesn't tell you what he wanted.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L08.03.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "But it tells you why nobody could let him hold the scale.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "I · November",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "Hope makes it expensive",
+     "where": "the meeting room, window side; a chalkboard with one figure",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the loop: belief raises the price of the deal",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "one forward move like time passing: leaves fall, rain comes, coffee cups pile up; the board goes from 2.53 to 3.11; PACE lively",
+       "facts": [
+        "F036"
+       ]
+      },
+      {
+       "text": "HOLD: a director writes the new figure and keeps the chalk in the air",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "rain, chalk"
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "November goes by. And something slightly cruel happens.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Outside, investors bet on the deal. So they buy Tesla.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L09.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "On October twentieth, one Tesla share is worth about two and a half SpaceX shares. By early December, it's worth more than three.",
+       "facts": [
+        "F036"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L09.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Look at what that does. The more people believe in the deal, the more Tesla costs. And the more Tesla costs, the harder the deal gets.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L09.01.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Hope ran up the bill.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "Better together",
+     "where": "the corridor",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "he keeps saying it from outside",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "Musk on his chair in the corridor, talking to a microphone held by nobody",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "corridor echo"
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Musk, meanwhile, still says it in public. The two would probably be better together. He says it from the corridor.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "J · The vote",
+   "blocks": [
+    {
+     "id": "B10.01",
+     "context": "Silence means no",
+     "where": "a huge theatre, thousands of seats, many empty; a ballot box on stage",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the viewer learns the voting rule",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the camera starts on the ballot box and pulls back to the last row; PACE settled",
+       "facts": []
+      },
+      {
+       "text": "on one empty seat a small NO sign goes up by itself (the only gag of the scene)",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "big empty room, one small click"
+     ],
+     "lines": [
+      {
+       "id": "L10.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And even with a price, there was one more step. A high one.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L10.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "At SpaceX, right after it went public, Musk had more than eighty percent of the votes. At Tesla, he has about a fifth.",
+       "facts": [
+        "F020",
+        "F018"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L10.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And Tesla needed a yes from more than half of all its shares. Not half of the votes cast. Half of everything.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L10.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So if you forget to vote, you voted no. If you slept through it, you voted no.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    },
+    {
+     "id": "B10.02",
+     "context": "Thirty-nine",
+     "where": "the theatre",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "it had already failed once at that height",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "seats light up in the dark, fewer than half",
+       "facts": [
+        "F065"
+       ]
+      }
+     ],
+     "sound": [
+      "seat lamps, soft"
+     ],
+     "lines": [
+      {
+       "id": "L10.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A year earlier, a proposal backed by Tesla's own board got the support of only thirty-nine percent of all shares.",
+       "facts": [
+        "F065"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L10.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Even Musk called that vote a high hurdle.",
+       "facts": [
+        "F023"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "title": "K · The map",
+   "blocks": [
+    {
+     "id": "B11.01",
+     "context": "What nobody proved",
+     "where": "a small dark office, a map lit from below, two pins: Shanghai, Washington",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the China question, kept in its place",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the camera goes from one pin to the other; then a hand puts the map in a drawer",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "drawer"
+     ],
+     "lines": [
+      {
+       "id": "L11.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "There's also a question the press kept asking. Neither company blamed it.",
+       "facts": [
+        "F043"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L11.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "One analyst says more than half of all Teslas come out of Shanghai. And about a fifth of SpaceX's sales go to the US government.",
+       "facts": [
+        "F042",
+        "F041"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L11.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In July, the Wall Street Journal wrote that Tesla was thinking of splitting off its China business. Musk denied it.",
+       "facts": [
+        "F039",
+        "F040"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L11.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Did it matter? Some analysts think so. Nobody has proved it. So it goes in the drawer, and we go back.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "L · The meeting",
+   "blocks": [
+    {
+     "id": "B12.01",
+     "context": "No guarantee",
+     "where": "a shareholder meeting stage in Texas, a lectern with a sign: 3 December 2026",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "four days before the end, the official voice",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Denholm at the lectern, eye level, the camera almost still; HOLD on the silent room before her second line; PACE settled",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "microphone, one cough"
+     ],
+     "lines": [
+      {
+       "id": "L12.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "December third. Tesla meets its shareholders. At the microphone is Robyn Denholm, the chair, one of the five in that room.",
+       "facts": [
+        "F026"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L12.01.02",
+       "speaker": "CH02",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will.",
+       "facts": [
+        "F031"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L12.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And no questions about the merger, please.",
+       "facts": [
+        "F032"
+       ],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L12.01.04",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "I thought I'd get booed, but that's okay.",
+       "facts": [
+        "F032"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B12.02",
+     "context": "Before Christmas",
+     "where": "the meeting hall emptying",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "everything looks close",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the hall empties, one phone shows the headline",
+       "facts": [
+        "F033"
+       ]
+      }
+     ],
+     "sound": [
+      "steps, doors"
+     ],
+     "lines": [
+      {
+       "id": "L12.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The same day, CNBC reports that both companies are rushing to announce a deal before Christmas.",
+       "facts": [
+        "F033"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L12.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Four days left.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "M · Back to the start",
+   "blocks": [
+    {
+     "id": "B13.01",
+     "context": "Two folders",
+     "where": "the meeting room of the hook; wall calendar: 7 December 2026",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "we join the opening again, and now we know these people",
+     "recon": true,
+     "hook": false,
+     "silence_s": 3.0,
+     "show": [
+      {
+       "text": "the same slow move as the opening, the other way; the five are standing, nobody talks; one folder closes, then the other; HOLD",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "two folders, then three seconds of room tone"
+     ],
+     "lines": [
+      {
+       "id": "L13.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And here we are again. A Monday morning, before the market opens. Two short filings.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L13.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "No agreement on the terms. The price is one of them.",
+       "facts": [
+        "F001",
+        "F002"
+       ],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B13.02",
+     "context": "What we don't know",
+     "where": "the room's screen, then the two closed folders",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the consequence, and an honest limit",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "the figures drop on the room's screen; the camera ends on the closed folders",
+       "facts": [
+        "F004",
+        "F006"
+       ]
+      }
+     ],
+     "sound": [
+      "soft descending line"
+     ],
+     "lines": [
+      {
+       "id": "L13.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By the end of the day, Tesla is down more than ten percent. SpaceX, almost three.",
+       "facts": [
+        "F004",
+        "F006"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L13.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Who said no first? How far apart were they?",
+       "facts": [],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L13.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "We don't know. The filings don't say.",
+       "facts": [
+        "F003"
+       ],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "title": "N · The chair",
+   "blocks": [
+    {
+     "id": "B14.01",
+     "context": "Why not the fourth",
+     "where": "the same table through 2016, 2025, 2026: one full turn of the camera, no cut",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the answer, one deal at a time",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "at each pass the calendar changes and Musk's chair is somewhere else: at the table, in both seats, alone, then in the corridor; PACE settled",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "calendar ticks, chair"
+     ],
+     "lines": [
+      {
+       "id": "L14.01.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So why not the fourth time?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L14.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The first time, there were shareholders to win over. He got involved, and it ended in court.",
+       "facts": [
+        "F046",
+        "F048"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L14.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The second and the third, the companies were private. Far from the market.",
+       "facts": [
+        "F069",
+        "F071"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L14.01.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The fourth time, there was a crowd on each side, two prices moving every day, and billions to take from one pocket and put in the other.",
+       "facts": [],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L14.01.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "So they closed the door. And behind that door, nobody found the price.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    },
+    {
+     "id": "B14.02",
+     "context": "The door",
+     "where": "the corridor and the closed door",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the counter-view, then the meaning of the title",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Musk looks at the door; HOLD",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "corridor"
+     ],
+     "lines": [
+      {
+       "id": "L14.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not everyone believes in that door. \"No one is under any illusions: this is his company,\" one anonymous source told the Financial Times.",
+       "facts": [
+        "F067"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L14.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Maybe. But look at the result. On paper, he could say no on his own. Nothing public shows that he did.",
+       "facts": [
+        "F016",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L14.02.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "What he couldn't do on his own was say yes. His power, on both sides, is what put him outside.",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      }
+     ]
+    },
+    {
+     "id": "B14.03",
+     "context": "That Elon guy",
+     "where": "the corridor at night, a phone screen",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the joke that says the title",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Musk reads his phone, types one line, smiles, looks at the door; HOLD",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "phone keys, one notification"
+     ],
+     "beats": [
+      {
+       "line": "L14.03.02",
+       "action": "CH01 mimes it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L14.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "More than fourteen hours after the news, somebody on X has an idea. Put the CEOs of both companies in the same room to hash this out.",
+       "facts": [
+        "F058",
+        "F059"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L14.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"That Elon guy is really difficult to deal with.\"",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [],
+       "words": 9
+      }
+     ]
+    },
+    {
+     "id": "B14.04",
+     "context": "A fifth table",
+     "where": "the corridor, then the empty room",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "still tied together; the last question goes to the viewer",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "Musk stands up, folds his chair under his arm and keeps it; the camera stays on the table and the empty fourth frame",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "chair folding, steps, room tone"
+     ],
+     "lines": [
+      {
+       "id": "L14.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "For now, the two companies are still building a chip plant together. Tesla still owns a piece of SpaceX. And at least one analyst thinks a deal could happen one day.",
+       "facts": [
+        "F057",
+        "F054",
+        "F061"
+       ],
+       "keywords": [],
+       "words": 31
+      },
+      {
+       "id": "L14.04.02",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "So maybe there'll be another table. And the question on it will be the same. Whose money is it?",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1461,
+  "dialogue_share": 0.018,
+  "est_duration_s": 562.875,
+  "wpm_used": 160
+ }
+}

@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "version": 3,
+ "version": 4,
  "sources": [
   {
    "id": "SRC01",
@@ -1595,6 +1595,38 @@
    "wording": null,
    "calc": null,
    "counter_check": null
+  },
+  {
+   "id": "F072",
+   "type": "allegation",
+   "claim": "Shareholders alleged that the SolarCity acquisition was a bailout of a failing solar company",
+   "value": null,
+   "unit": null,
+   "as_of": "2021-07",
+   "quote": "a group of shareholders allege was a “bailout” of the failing solar company",
+   "source": "SRC31",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "Shareholders alleged",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F074",
+   "type": "fact",
+   "claim": "The Tesla-SpaceX deal was planned as a stock swap, press reports say",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12",
+   "quote": "The deal was planned as a stock swap",
+   "source": "SRC23",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1801,6 +1833,14 @@
   {
    "fact": "F071",
    "why": "added in block B for angle 2; quote read in the source; no second reader yet, check at block C"
+  },
+  {
+   "fact": "F072",
+   "why": "added in block C session 1; quote read in the source copy; second reader: fact-check C1"
+  },
+  {
+   "fact": "F074",
+   "why": "added in block C session 1; quote read in the source copy; second reader: fact-check C1"
   }
  ]
 }

@@ -236,5 +236,19 @@
   "evidence": "block B session 1, 2026-12-25",
   "reason": null,
   "closed_by": null
+ },
+ {
+  "id": "N0018",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "hook, go-ahead to the animatic",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25 19:51 UTC, typed in the style review session (transcript read and confirmed by this session): 'je valide .  pour la scene de 4s -17 s on montre musk sur un immeble rire makiabelique , l'immeuble grandi, puis 02 immeubles de part et aurte de  musk et musk essayan  de la reunir quand le narrateur dis mais il est des deux  coter , la liaison s'effrondre et musk s'arrete pale devant l'ecran. le  processus  de cette  video peut continuer je validerai l'animatique .'",
+  "status": "closed",
+  "resolution": "Hook text approved (D-131), picture of 4-17 s as he describes. Read as a go-ahead through script and voice to the animatic (V3). No V1/V2 verdict, length, Denholm or thumbnail pick in it: none recorded.",
+  "evidence": "session_01Cw13LfkZKFRevFE9W375uM, 2026-12-25T19:51:45Z",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
