@@ -1,0 +1,44 @@
+[
+ {
+  "path": "07_publish/thumbnails/thumb_A1.png",
+  "sha256": "98e3e23f1b5b49d1466f961e5e8596cce4bc16e6471e149dc32a78124950224b",
+  "drive_id": "1f6XDRpqOys0uWw78EervnxT1MUdwvONW",
+  "added": "2026-12-25",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/A1.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_A2.png",
+  "sha256": "00c45b1330981cdc6317b7f6cb6d78901cf4887a552f1fa78ca4693de30a8133",
+  "drive_id": "1lcspYOvZ8UP5AGYWCRhIdJHrimdQqTTH",
+  "added": "2026-12-25",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/A2.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_A3.png",
+  "sha256": "304c7dc04b580af045c80667c50496176ac521020f3959bbd5f180d0f1fed0e3",
+  "drive_id": "17UBlBUuSWWXCR45EzG0ryWPvjmQNfmrT",
+  "added": "2026-12-25",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/A3.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_A4.png",
+  "sha256": "ccce58cfa6dc8f556cb0b9cb5b04147e7cee37f77cefb703f3d2d134ccd58ce5",
+  "drive_id": "1grFusnobf13-Pz0jJRZoKG-KRhOuXFHr",
+  "added": "2026-12-25",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/A4.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_A5.png",
+  "sha256": "d8e5585093cde64ff8c0ae2836b4cc4661c161085d94bd6a600302667c11c403",
+  "drive_id": "1gQwISfB4TXx3r8BbmkyJTvUo_cDrVCuP",
+  "added": "2026-12-25",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/A5.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_A5b.png",
+  "sha256": "cd6478b9e539efb46ab15f5b5cb77018455ffffae769f543382fc1e2fa2fb7ba",
+  "drive_id": "14BaSMOuvMPtBjx68c4gH1UHqPo5Fjy3V",
+  "added": "2026-12-25",
+  "by": "agent retouch of thumb_A5 (patch neutralised, TESLA / SPACEX set in Inter/Liberation Bold)"
+ }
+]

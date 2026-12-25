@@ -1,0 +1,30 @@
+[
+ {
+  "id": "N0001",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "title",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25, coordination session, to 'title 1 with thumbnail A, and I open the video?': 'oui ouvrir tesla space x.'",
+  "status": "closed",
+  "resolution": "Title 'Elon Musk Lost a Deal With Himself' and thumbnail IDEA A ('NO DEAL', Musk shaking hands with himself) picked. The image itself is not picked yet, gate P not recorded.",
+  "evidence": "coordination session 2026-12-25; idee_tesla_spacex_fr.md title 2",
+  "reason": null,
+  "closed_by": "producer"
+ },
+ {
+  "id": "N0002",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "production tools",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25: 'mais pas de test avec blender . Si certains outils peuvent t'aider a ameliorer la qualite de la production fais moi signe'",
+  "status": "closed",
+  "resolution": "No Blender on 008. A tool that clearly helps is proposed to him (gain, price, his steps), never bought or connected without his yes.",
+  "evidence": "coordination session 2026-12-25",
+  "reason": null,
+  "closed_by": "producer"
+ }
+]
