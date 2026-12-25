@@ -1,0 +1,108 @@
+{
+ "video": "008-tesla-spacex",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "b49f203",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "Elon Musk",
+   "base_id": "elon-musk",
+   "status": "base",
+   "story": {
+    "archetype": "the man on both sides of the table",
+    "temperament": "confident, impatient, wry",
+    "real_person": true,
+    "tier": "key",
+    "speech": "none"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "N"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly lower tone (D-111)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH02",
+   "label": "Robyn Denholm",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the chair who guards the door",
+    "temperament": "calm, dry humour",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "free"
+   },
+   "scenes": [
+    "H",
+    "L",
+    "M"
+   ],
+   "voice_group": "ROBYN_DENHOLM",
+   "voice": {
+    "brief": "female voice (D-111), two real quotes only",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   },
+   "description": "Tesla's chair (real person): shoulder-length blonde hair, dark blazer, calm half-smile, microphone or folder as prop. Look to be checked against public photos before drawing; drawn only after Franco's OK."
+  }
+ ]
+}

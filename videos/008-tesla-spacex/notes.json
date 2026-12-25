@@ -222,5 +222,19 @@
   "evidence": "block B session 1, 2026-12-25",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0017",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "story, script, rhythm",
+  "severity": "major",
+  "problem": "Franco, 2026-12-25, block B session 1: 'lors de la narration sert  toi  d'ellipse , de  flashforward pour mieux expliquer  certain  faits. La  scenes  restent dynamiques mais tu dois modere  le dynamisme pour permettre au spectateur captiver , prendre du  temps  pour  les discussion , les mouvements majeur  , les scenes importantes . Pour  l'histoire note 4/5. mais je veux avoir  une vue sur le script  avant de donner mon avis complet.'",
+  "status": "open",
+  "resolution": "Story scored 4/5, full verdict kept for after the script: V1 NOT recorded. First French draft of the script written ahead of V2 for him to read (02_story/script_fr.md).",
+  "evidence": "block B session 1, 2026-12-25",
+  "reason": null,
+  "closed_by": null
  }
 ]

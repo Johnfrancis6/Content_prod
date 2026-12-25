@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -415,6 +415,39 @@
    "file": "sources/yahoo_reuters_1207.html",
    "sha256": "2c100b6e4ef2b54fe0df6a86cbcea093516ac093d6cc05d462be92a44a266cc9",
    "read_in_full": true
+  },
+  {
+   "id": "SRC39",
+   "kind": "press",
+   "title": "Musk's xAI swallows Musk's X (31 Mar 2025)",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/2025/03/31/xai_acquires_x/",
+   "accessed": "2026-12-25",
+   "file": "sources/register_xai_x.html",
+   "sha256": "094811496b3f4d5438fa4be9b1baa32b44099a0f546d7e9101ccada94ab9437c",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC40",
+   "kind": "press",
+   "title": "Tesla, SolarCity shareholders approve deal (17 Nov 2016, Reuters)",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2016/11/17/tesla-solarcity-shareholders-deal/",
+   "accessed": "2026-12-25",
+   "file": "sources/fortune_solarcity.html",
+   "sha256": "6914715be588fc4a706471bef0e50a2bf4a921fcf043d09a38141069b6820a90",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC41",
+   "kind": "press",
+   "title": "SpaceX acquires xAI in record-setting deal (Feb 2026, Reuters)",
+   "publisher": "KSL",
+   "url": "https://www.ksl.com/article/51442147/spacex-acquires-xai-in-record-setting-deal-as-musk-looks-to-unify-ai-and-space-ambitions",
+   "accessed": "2026-12-25",
+   "file": "sources/ksl_spacex_xai.html",
+   "sha256": "e493ca7e5740e82cac319f9f652247c7fb4ea4e128664d6a6d3bd46ff4dd3321",
+   "read_in_full": false
   }
  ],
  "facts": [
@@ -1514,6 +1547,54 @@
    "wording": null,
    "calc": null,
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F069",
+   "type": "fact",
+   "claim": "X and xAI were both privately held when xAI bought X",
+   "value": null,
+   "unit": null,
+   "as_of": "2025-03",
+   "quote": "with both companies privately held",
+   "source": "SRC39",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F070",
+   "type": "fact",
+   "claim": "Musk and other insiders recused themselves from the shareholder vote on SolarCity, but Musk campaigned hard for the deal",
+   "value": null,
+   "unit": null,
+   "as_of": "2016-11",
+   "quote": "recused themselves from the shareholder vote on the SolarCity acquisition. But Musk campaigned hard for the deal",
+   "source": "SRC40",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F071",
+   "type": "fact",
+   "claim": "SpaceX was still privately held when it bought xAI in February 2026",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-02",
+   "quote": "SpaceX was already the world's most valuable privately held company",
+   "source": "SRC41",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1708,6 +1789,18 @@
   {
    "fact": "F068",
    "why": "found by the independent fact-checker, quote re-read in the source"
+  },
+  {
+   "fact": "F069",
+   "why": "added in block B for angle 2; quote read in the source; no second reader yet, check at block C"
+  },
+  {
+   "fact": "F070",
+   "why": "added in block B for angle 2; quote read in the source; no second reader yet, check at block C"
+  },
+  {
+   "fact": "F071",
+   "why": "added in block B for angle 2; quote read in the source; no second reader yet, check at block C"
   }
  ]
 }

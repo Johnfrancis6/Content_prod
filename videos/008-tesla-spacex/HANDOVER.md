@@ -17,13 +17,15 @@
 - Angle 2 (the fourth time), with part of angle 3 in specific chapters.
 - Look: scenes move less, the camera carries the movement; scenes like real studio shots, drawn. Narration less stiff.
 
+- Story 4/5, full verdict after he reads the script (N0017): V1 still not recorded. Use ellipses and flash-forwards; keep scenes dynamic but calmer, take time on discussions and key scenes.
+- Written for him: `02_story/synopsis_fr.md`, `script_fr.md` (draft 1, about 11 min), `03_cast/cast.json`. F069-F071 added, no second reader yet.
+
 ## Open for Franco
-1. V1: verdict on the story and score (he picked an angle, gave no verdict).
+1. Verdict on story, synopsis, script draft (V1, V2), length; Denholm as a new character.
 2. Gate P: pick among B1-B3 once generated.
-3. Light track, about 15 min: not confirmed.
 
 ## Next step
-Generate B1-B3, add NO DEAL in code, show him. After V1: synopsis on angle 2 (block B).
+Generate B1-B3, add NO DEAL in code, show him. Apply his script corrections; then block C (English script, fact-check).
 
 ## Watch
 - Say within 30 seconds that Musk was barred and two committees negotiated (title honesty).
