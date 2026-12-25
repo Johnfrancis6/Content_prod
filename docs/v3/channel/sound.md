@@ -29,6 +29,21 @@ Code: `system/sound_v3/` (`plan_fr.py`, `mix_v3.py`). Lessons: `channel/sound_le
 | **Impact + shake** | one low hit, ≤ 1 per scene; the music stops there | −5 dB |
 No sonic signature for now (the dime sounds stay unused; ask again later).
 
+## Fine, harmonised effects from 008 (D-130)
+Franco: the sound editor (block D session 3) sets all effects, fine and harmonised: objects appearing, writing, curves, interactions, etc. How (agent's method, he judges by ear at V4):
+- **One palette per video**, chosen before placing anything: one recorded sound family per kind of action, 2–3 close variants each, so that the same action always sounds the same and never identical twice in a row. Same character for all (soft, short, similar room); drop any sound that stands out.
+| Action | Sound family | Follows the picture |
+|---|---|---|
+| Object or building appears (D-127) | soft low rise, small settle | starts with the rise, settles when it stops; several in a row = variants, not louder |
+| Writing, text on the set (D-126) | pen, chalk or marker, by what writes | lasts as long as the stroke |
+| Curve, line, chart | light continuous glide of the same pen family | lasts as long as the drawing; small tick at the end point |
+| Interaction (hand over, stamp, money, door) | the real object, close and quiet | on the contact, not before |
+| Jump in years (D-128) | soft ticks of the board | slows down with the count |
+| Zoom to the main characters (D-129) | no whoosh: the crowd's murmur drops | follows the blur |
+- Levels: the table above, always under the voice, never on a key word; ≤ 3 sounds at once (D-86).
+- Times come from the acting code: the animation session leaves the list of events (time, action, object) for the sound editor.
+- Recorded and licensed sounds only (D-98); trimming, level and small pitch changes are fine.
+
 ## Mix (measured on the test scene, 2026-12-14)
 - Ducking: voice activity from the voice stem (20 ms RMS > −45 dBFS); attack 0.15 s with look-ahead, release 0.6 s.
 - Target **−14 LUFS integrated, true peak ≤ −1 dBTP** (secondary sources; no official YouTube page found). Linear gain, then 4x-oversampled limiter.
