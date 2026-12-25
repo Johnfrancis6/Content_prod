@@ -6,3 +6,5 @@
 | `constat_decors.jpg` | 216317 | `1hwTNmL7dNDed4gM6m9kV2PL1A4HlAvbf` | `1c3387ec1f8d9d5dbbba4557290794628f30036a6b1643e490126a60570a8918` | set D3 (`LIC-GEM-0001`) next to the set of 006 at 9:14, finding 4 |
 | `etape1_C_image.png` | 895967 | `1BPbM1acISfuQO-6RLvWkRN-O8iMTVzx9` | `7e828e709f286a2367e1c539cdcd42ca27b499f459f6655aaf083af07ea1c98a` | step 1, version C, 9:17.9, full size |
 | `etape1_mouvement.mp4` | 2517504 | `11q7LeEacVXwCRDsN3ecVsuGqEeQbX-Pp` | `8dfeb56312846263e884e8869e81a9530e92aa628f6fece58468aac1bd45dcf2` | step 1, versions A, B, C one after the other, sound of the final |
+| `etape2_discussion_decor_textes.mp4` | 3529932 | `1bgdK-qxNYxw-6K8KoT0nGehH7UJtYp_T` | `f85022f2c27ce581e0de8f1548582674308abd9feb2944cc7b9ab6d490bd4656` | steps 2-4 together: final, then new version |
+| `etape2_nouvelle_image.png` | 2331500 | `13Wb_SPiC7zYo1_ZtAmQWzi-NouqylD7W` | `3c79857cf885ed871b0fe9ed918ade4479d52d6f0295c3f9e31af8bab12d3f8d` | steps 2-4 together: final, then new version |
