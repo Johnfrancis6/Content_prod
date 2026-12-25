@@ -33,6 +33,28 @@
    "date": "2026-12-25",
    "version": "facts v2",
    "note": "demand check, 10 titles by category, 5 generated thumbnails done; title picked by Franco, thumbnail image not yet"
+  },
+  {
+   "id": "VO1",
+   "stage": "07",
+   "value": 0,
+   "threshold": "0 wrong name or figure, WER <= 3 % per line",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-25",
+   "version": "script v2",
+   "note": "E6; 97/97 lines at WER <= 3 % (Whisper small.en); hook question ends at 26.7 s. French track: 33/33 blocks at letter error <= 4 % (Whisper small). Nobody has listened"
+  },
+  {
+   "id": "E4",
+   "stage": "07",
+   "value": 563.52,
+   "threshold": "about 10 min +-10 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-25",
+   "version": "script v2",
+   "note": "voice v1, held moments included; 10 min is the length told to Franco, he has not answered"
   }
  ]
 }

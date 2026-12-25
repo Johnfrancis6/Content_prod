@@ -1,0 +1,894 @@
+{
+ "video": "008-tesla-spacex",
+ "script_version": 2,
+ "date": "2026-12-25",
+ "sample_rate": 48000,
+ "loudness": "each block -16.0 LUFS integrated (ffmpeg ebur128), peak-limited at -1 dBFS",
+ "gap_s": 0.5,
+ "running_time_s": 563.52,
+ "words": 1505,
+ "wpm_with_gaps_and_silences": 160.2,
+ "blocks": [
+  {
+   "id": "B01.01",
+   "file": "audio/blocks/B01.01.wav",
+   "start": 0.0,
+   "end": 2.56,
+   "lines": [
+    {
+     "id": "L01.01.01",
+     "start": 0.0,
+     "end": 2.56
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.0,
+   "peak_dbfs": -1.0,
+   "gap_after_s": 0.6
+  },
+  {
+   "id": "B01.02",
+   "file": "audio/blocks/B01.02.wav",
+   "start": 3.16,
+   "end": 12.9,
+   "lines": [
+    {
+     "id": "L01.02.01",
+     "start": 3.16,
+     "end": 7.38
+    },
+    {
+     "id": "L01.02.02",
+     "start": 7.78,
+     "end": 12.9
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -1.0,
+   "gap_after_s": 0.5
+  },
+  {
+   "id": "B01.03",
+   "file": "audio/blocks/B01.03.wav",
+   "start": 13.4,
+   "end": 20.396,
+   "lines": [
+    {
+     "id": "L01.03.01",
+     "start": 13.4,
+     "end": 20.395
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 0.5
+  },
+  {
+   "id": "B01.04",
+   "file": "audio/blocks/B01.04.wav",
+   "start": 20.896,
+   "end": 26.656,
+   "lines": [
+    {
+     "id": "L01.04.01",
+     "start": 20.896,
+     "end": 24.545
+    },
+    {
+     "id": "L01.04.02",
+     "start": 25.345,
+     "end": 26.656
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.5
+  },
+  {
+   "id": "B02.01",
+   "file": "audio/blocks/B02.01.wav",
+   "start": 28.156,
+   "end": 44.295,
+   "lines": [
+    {
+     "id": "L02.01.01",
+     "start": 28.156,
+     "end": 32.551
+    },
+    {
+     "id": "L02.01.02",
+     "start": 33.151,
+     "end": 41.045
+    },
+    {
+     "id": "L02.01.03",
+     "start": 41.545,
+     "end": 44.295
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.3,
+   "peak_dbfs": -0.8,
+   "gap_after_s": 0.8
+  },
+  {
+   "id": "B02.02",
+   "file": "audio/blocks/B02.02.wav",
+   "start": 45.095,
+   "end": 61.015,
+   "lines": [
+    {
+     "id": "L02.02.01",
+     "start": 45.095,
+     "end": 49.563
+    },
+    {
+     "id": "L02.02.02",
+     "start": 50.263,
+     "end": 55.364
+    },
+    {
+     "id": "L02.02.03",
+     "start": 55.864,
+     "end": 61.015
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.3,
+   "peak_dbfs": -0.8,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B03.01",
+   "file": "audio/blocks/B03.01.wav",
+   "start": 62.015,
+   "end": 77.922,
+   "lines": [
+    {
+     "id": "L03.01.01",
+     "start": 62.015,
+     "end": 66.375
+    },
+    {
+     "id": "L03.01.02",
+     "start": 66.875,
+     "end": 71.791
+    },
+    {
+     "id": "L03.01.03",
+     "start": 72.291,
+     "end": 77.922
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.3,
+   "peak_dbfs": -0.8,
+   "gap_after_s": 1.5
+  },
+  {
+   "id": "B03.02",
+   "file": "audio/blocks/B03.02.wav",
+   "start": 79.422,
+   "end": 93.104,
+   "lines": [
+    {
+     "id": "L03.02.01",
+     "start": 79.422,
+     "end": 84.468
+    },
+    {
+     "id": "L03.02.02",
+     "start": 85.068,
+     "end": 90.099
+    },
+    {
+     "id": "L03.02.03",
+     "start": 90.699,
+     "end": 93.104
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.3
+  },
+  {
+   "id": "B04.01",
+   "file": "audio/blocks/B04.01.wav",
+   "start": 94.404,
+   "end": 110.236,
+   "lines": [
+    {
+     "id": "L04.01.01",
+     "start": 94.404,
+     "end": 97.367
+    },
+    {
+     "id": "L04.01.02",
+     "start": 97.967,
+     "end": 106.186
+    },
+    {
+     "id": "L04.01.03",
+     "start": 106.786,
+     "end": 107.85
+    },
+    {
+     "id": "L04.01.04",
+     "start": 108.2,
+     "end": 109.305
+    },
+    {
+     "id": "L04.01.05",
+     "start": 109.755,
+     "end": 110.235
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.3,
+   "peak_dbfs": -0.6,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B04.02",
+   "file": "audio/blocks/B04.02.wav",
+   "start": 111.236,
+   "end": 124.776,
+   "lines": [
+    {
+     "id": "L04.02.01",
+     "start": 111.236,
+     "end": 115.751
+    },
+    {
+     "id": "L04.02.02",
+     "start": 116.251,
+     "end": 121.856
+    },
+    {
+     "id": "L04.02.03",
+     "start": 122.456,
+     "end": 124.776
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B05.01",
+   "file": "audio/blocks/B05.01.wav",
+   "start": 125.776,
+   "end": 148.397,
+   "lines": [
+    {
+     "id": "L05.01.01",
+     "start": 125.776,
+     "end": 132.686
+    },
+    {
+     "id": "L05.01.02",
+     "start": 133.286,
+     "end": 140.375
+    },
+    {
+     "id": "L05.01.03",
+     "start": 140.875,
+     "end": 143.26
+    },
+    {
+     "id": "L05.01.04",
+     "start": 143.86,
+     "end": 148.396
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B05.02",
+   "file": "audio/blocks/B05.02.wav",
+   "start": 149.397,
+   "end": 167.686,
+   "lines": [
+    {
+     "id": "L05.02.01",
+     "start": 149.397,
+     "end": 155.557
+    },
+    {
+     "id": "L05.02.02",
+     "start": 156.157,
+     "end": 161.974
+    },
+    {
+     "id": "L05.02.03",
+     "start": 163.474,
+     "end": 167.686
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B06.01",
+   "file": "audio/blocks/B06.01.wav",
+   "start": 168.686,
+   "end": 195.517,
+   "lines": [
+    {
+     "id": "L06.01.01",
+     "start": 168.686,
+     "end": 172.507
+    },
+    {
+     "id": "L06.01.02",
+     "start": 173.007,
+     "end": 179.569
+    },
+    {
+     "id": "L06.01.03",
+     "start": 180.169,
+     "end": 182.003
+    },
+    {
+     "id": "L06.01.04",
+     "start": 182.803,
+     "end": 187.549
+    },
+    {
+     "id": "L06.01.05",
+     "start": 188.149,
+     "end": 195.517
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.3,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.5
+  },
+  {
+   "id": "B06.02",
+   "file": "audio/blocks/B06.02.wav",
+   "start": 197.017,
+   "end": 213.514,
+   "lines": [
+    {
+     "id": "L06.02.01",
+     "start": 197.017,
+     "end": 201.24
+    },
+    {
+     "id": "L06.02.02",
+     "start": 201.94,
+     "end": 208.325
+    },
+    {
+     "id": "L06.02.03",
+     "start": 209.025,
+     "end": 213.514
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B07.01",
+   "file": "audio/blocks/B07.01.wav",
+   "start": 214.514,
+   "end": 237.671,
+   "lines": [
+    {
+     "id": "L07.01.01",
+     "start": 214.514,
+     "end": 219.894
+    },
+    {
+     "id": "L07.01.02",
+     "start": 220.394,
+     "end": 223.797
+    },
+    {
+     "id": "L07.01.03",
+     "start": 224.397,
+     "end": 232.191
+    },
+    {
+     "id": "L07.01.04",
+     "start": 232.791,
+     "end": 237.671
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.8,
+   "gap_after_s": 2.0
+  },
+  {
+   "id": "B07.02",
+   "file": "audio/blocks/B07.02.wav",
+   "start": 239.671,
+   "end": 254.899,
+   "lines": [
+    {
+     "id": "L07.02.01",
+     "start": 239.671,
+     "end": 244.706
+    },
+    {
+     "id": "L07.02.02",
+     "start": 245.306,
+     "end": 251.936
+    },
+    {
+     "id": "L07.02.03",
+     "start": 252.636,
+     "end": 254.899
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B07.03",
+   "file": "audio/blocks/B07.03.wav",
+   "start": 255.899,
+   "end": 264.231,
+   "lines": [
+    {
+     "id": "L07.03.01",
+     "start": 255.899,
+     "end": 257.756
+    },
+    {
+     "id": "L07.03.02",
+     "start": 258.556,
+     "end": 264.231
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -1.0,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B08.01",
+   "file": "audio/blocks/B08.01.wav",
+   "start": 265.231,
+   "end": 284.265,
+   "lines": [
+    {
+     "id": "L08.01.01",
+     "start": 265.231,
+     "end": 266.915
+    },
+    {
+     "id": "L08.01.02",
+     "start": 267.715,
+     "end": 273.576
+    },
+    {
+     "id": "L08.01.03",
+     "start": 274.076,
+     "end": 279.154
+    },
+    {
+     "id": "L08.01.04",
+     "start": 279.654,
+     "end": 284.264
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 0.7
+  },
+  {
+   "id": "B08.02",
+   "file": "audio/blocks/B08.02.wav",
+   "start": 284.965,
+   "end": 311.987,
+   "lines": [
+    {
+     "id": "L08.02.01",
+     "start": 284.965,
+     "end": 295.048
+    },
+    {
+     "id": "L08.02.02",
+     "start": 296.548,
+     "end": 302.398
+    },
+    {
+     "id": "L08.02.03",
+     "start": 302.998,
+     "end": 311.987
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 0.8
+  },
+  {
+   "id": "B08.03",
+   "file": "audio/blocks/B08.03.wav",
+   "start": 312.787,
+   "end": 331.577,
+   "lines": [
+    {
+     "id": "L08.03.01",
+     "start": 312.787,
+     "end": 323.904
+    },
+    {
+     "id": "L08.03.02",
+     "start": 324.404,
+     "end": 328.084
+    },
+    {
+     "id": "L08.03.03",
+     "start": 328.684,
+     "end": 331.577
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B09.01",
+   "file": "audio/blocks/B09.01.wav",
+   "start": 332.577,
+   "end": 366.498,
+   "lines": [
+    {
+     "id": "L09.01.01",
+     "start": 332.577,
+     "end": 336.083
+    },
+    {
+     "id": "L09.01.02",
+     "start": 336.583,
+     "end": 341.463
+    },
+    {
+     "id": "L09.01.03",
+     "start": 341.963,
+     "end": 351.914
+    },
+    {
+     "id": "L09.01.04",
+     "start": 352.514,
+     "end": 363.807
+    },
+    {
+     "id": "L09.01.05",
+     "start": 365.307,
+     "end": 366.498
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B09.02",
+   "file": "audio/blocks/B09.02.wav",
+   "start": 367.498,
+   "end": 373.755,
+   "lines": [
+    {
+     "id": "L09.02.01",
+     "start": 367.498,
+     "end": 373.755
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B10.01",
+   "file": "audio/blocks/B10.01.wav",
+   "start": 374.755,
+   "end": 404.425,
+   "lines": [
+    {
+     "id": "L10.01.01",
+     "start": 374.755,
+     "end": 378.054
+    },
+    {
+     "id": "L10.01.02",
+     "start": 378.654,
+     "end": 388.691
+    },
+    {
+     "id": "L10.01.03",
+     "start": 389.291,
+     "end": 399.798
+    },
+    {
+     "id": "L10.01.04",
+     "start": 400.398,
+     "end": 404.425
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.8,
+   "gap_after_s": 0.8
+  },
+  {
+   "id": "B10.02",
+   "file": "audio/blocks/B10.02.wav",
+   "start": 405.225,
+   "end": 414.398,
+   "lines": [
+    {
+     "id": "L10.02.01",
+     "start": 405.225,
+     "end": 411.101
+    },
+    {
+     "id": "L10.02.02",
+     "start": 411.701,
+     "end": 414.398
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B11.01",
+   "file": "audio/blocks/B11.01.wav",
+   "start": 415.398,
+   "end": 432.967,
+   "lines": [
+    {
+     "id": "L11.01.01",
+     "start": 415.398,
+     "end": 424.305
+    },
+    {
+     "id": "L11.01.02",
+     "start": 424.905,
+     "end": 432.967
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.2,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B12.01",
+   "file": "audio/blocks/B12.01.wav",
+   "start": 433.967,
+   "end": 454.42,
+   "lines": [
+    {
+     "id": "L12.01.01",
+     "start": 433.967,
+     "end": 441.187
+    },
+    {
+     "id": "L12.01.02",
+     "start": 441.687,
+     "end": 447.614
+    },
+    {
+     "id": "L12.01.03",
+     "start": 448.214,
+     "end": 450.26
+    },
+    {
+     "id": "L12.01.04",
+     "start": 452.26,
+     "end": 454.42
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.8,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B12.02",
+   "file": "audio/blocks/B12.02.wav",
+   "start": 455.42,
+   "end": 462.178,
+   "lines": [
+    {
+     "id": "L12.02.01",
+     "start": 455.42,
+     "end": 460.549
+    },
+    {
+     "id": "L12.02.02",
+     "start": 461.249,
+     "end": 462.178
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.0,
+   "peak_dbfs": -1.0,
+   "gap_after_s": 1.2
+  },
+  {
+   "id": "B13.01",
+   "file": "audio/blocks/B13.01.wav",
+   "start": 463.378,
+   "end": 473.047,
+   "lines": [
+    {
+     "id": "L13.01.01",
+     "start": 463.378,
+     "end": 468.377
+    },
+    {
+     "id": "L13.01.02",
+     "start": 469.077,
+     "end": 473.046
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.8,
+   "gap_after_s": 3.5
+  },
+  {
+   "id": "B13.02",
+   "file": "audio/blocks/B13.02.wav",
+   "start": 476.547,
+   "end": 488.344,
+   "lines": [
+    {
+     "id": "L13.02.01",
+     "start": 476.547,
+     "end": 481.546
+    },
+    {
+     "id": "L13.02.02",
+     "start": 482.246,
+     "end": 485.346
+    },
+    {
+     "id": "L13.02.03",
+     "start": 486.046,
+     "end": 488.344
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.2
+  },
+  {
+   "id": "B14.01",
+   "file": "audio/blocks/B14.01.wav",
+   "start": 489.544,
+   "end": 515.991,
+   "lines": [
+    {
+     "id": "L14.01.01",
+     "start": 489.544,
+     "end": 491.188
+    },
+    {
+     "id": "L14.01.02",
+     "start": 491.788,
+     "end": 496.424
+    },
+    {
+     "id": "L14.01.03",
+     "start": 497.024,
+     "end": 501.048
+    },
+    {
+     "id": "L14.01.04",
+     "start": 501.648,
+     "end": 509.303
+    },
+    {
+     "id": "L14.01.05",
+     "start": 509.903,
+     "end": 515.991
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.3,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.0
+  },
+  {
+   "id": "B14.02",
+   "file": "audio/blocks/B14.02.wav",
+   "start": 516.991,
+   "end": 539.498,
+   "lines": [
+    {
+     "id": "L14.02.01",
+     "start": 516.991,
+     "end": 526.956
+    },
+    {
+     "id": "L14.02.02",
+     "start": 527.656,
+     "end": 533.143
+    },
+    {
+     "id": "L14.02.03",
+     "start": 533.743,
+     "end": 539.498
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 1.5
+  },
+  {
+   "id": "B14.03",
+   "file": "audio/blocks/B14.03.wav",
+   "start": 540.998,
+   "end": 552.814,
+   "lines": [
+    {
+     "id": "L14.03.01",
+     "start": 540.998,
+     "end": 549.977
+    },
+    {
+     "id": "L14.03.02",
+     "start": 550.677,
+     "end": 552.813
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.1,
+   "peak_dbfs": -1.0,
+   "gap_after_s": 2.0
+  },
+  {
+   "id": "B14.04",
+   "file": "audio/blocks/B14.04.wav",
+   "start": 554.814,
+   "end": 563.529,
+   "lines": [
+    {
+     "id": "L14.04.01",
+     "start": 554.814,
+     "end": 557.777
+    },
+    {
+     "id": "L14.04.02",
+     "start": 558.477,
+     "end": 563.529
+    }
+   ],
+   "keywords": [],
+   "lufs": -16.0,
+   "peak_dbfs": -0.9,
+   "gap_after_s": 0.5
+  }
+ ]
+}

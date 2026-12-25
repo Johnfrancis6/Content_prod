@@ -1,0 +1,2918 @@
+{
+ "video": "008-tesla-spacex",
+ "script_version": 2,
+ "date": "2026-12-25",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "throughput": {
+  "takes": 135,
+  "compute_s": 1013,
+  "audio_s": 637,
+  "x_real_time": 1.59,
+  "where": "session container, 4 CPU, no GPU, in the background"
+ },
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Elon Musk lost a deal with Elon Musk.",
+   "spoken": "Elon Musk lost a deal with Elon Musk.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    }
+   ],
+   "duration_s": 2.56,
+   "words_per_s": 3.12,
+   "heard": "Elon Musk lost a deal with Elon Musk.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -19.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "He runs Tesla. He runs SpaceX. And he wanted to put them together.",
+   "spoken": "He runs Tesla. He runs SpaceX. And he wanted to put them together.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 4.22,
+   "words_per_s": 3.5,
+   "heard": "He runs Tesla, he runs SpaceX, and he wanted to put them together.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -36.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "But he's on both sides of the table. So he waits outside, while two committees negotiate without him.",
+   "spoken": "But he's on both sides of the table. So he waits outside, while two committees negotiate without him.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 5.12,
+   "words_per_s": 3.52,
+   "heard": "But he's on both sides of the table, so he waits outside while two committees negotiate without him.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -19.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The result? No deal. And that day, Tesla lost about $168 billion in market value.",
+   "spoken": "The result? No deal. And that day, Tesla lost about one hundred sixty-eight billion dollars in market value.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 6.995,
+   "words_per_s": 2.65,
+   "heard": "The result, no deal. And that day, Tesla lost about $168 billion in market value.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -40.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Yet he had already combined his own companies three times. And it worked.",
+   "spoken": "Yet he had already combined his own companies three times. And it worked.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.04.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 3.649,
+   "words_per_s": 3.56,
+   "heard": "Yet he had already combined his own companies three times, and it worked.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -19.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.04.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why not the fourth?",
+   "spoken": "So why not the fourth?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.04.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L01.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.312
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.382
+    }
+   ],
+   "duration_s": 1.311,
+   "words_per_s": 3.81,
+   "heard": "So why not the fourth?",
+   "wer": 0.0,
+   "f0_ratio": 1.162,
+   "end_db": -66.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Go back ten years. Same table. And look: Musk has a chair.",
+   "spoken": "Go back ten years. Same table. And look: Musk has a chair.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 2,
+   "take_file": "main_4242/L02.01.01.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.267
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.958
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.26
+    }
+   ],
+   "duration_s": 4.395,
+   "words_per_s": 3.17,
+   "heard": "Go back 10 years, same table, and look, Musk has a chair.",
+   "wer": 0.0,
+   "f0_ratio": 0.958,
+   "end_db": -66.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Across from him sits SolarCity, a solar panel company. His cousins run it. The chairman is Musk. The biggest shareholder is also Musk.",
+   "spoken": "Across from him sits SolarCity, a solar panel company. His cousins run it. The chairman is Musk. The biggest shareholder is also Musk.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 7.894,
+   "words_per_s": 2.9,
+   "heard": "Across from him sits Solar City, a solar panel company. His cousins run it. The chairman is Musk. The biggest shareholder is also Musk.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -54.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And the buyer is Tesla. You know the boss.",
+   "spoken": "And the buyer is Tesla. You know the boss.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 2.75,
+   "words_per_s": 3.52,
+   "heard": "and the buyer is Tesla, you know the boss.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -13.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's a bit like a family dinner, except the bill is $2.6 billion.",
+   "spoken": "It's a bit like a family dinner, except the bill is two point six billion dollars.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 2,
+   "take_file": "main_4242/L02.02.01.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    }
+   ],
+   "duration_s": 4.468,
+   "words_per_s": 3.36,
+   "heard": "It's a bit like a family dinner, except the bill is $2.6 billion.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -22.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Musk stays out of the shareholder vote. But he campaigns for the deal, and he campaigns hard.",
+   "spoken": "Musk stays out of the shareholder vote. But he campaigns for the deal, and he campaigns hard.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 5.101,
+   "words_per_s": 3.33,
+   "heard": "Musk stays out of the shareholder vote, but he campaigns for the deal and he campaigns hard.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -32.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Tesla counts about eighty-five percent in favor. Everybody shakes hands. End of story?",
+   "spoken": "Tesla counts about eighty-five percent in favor. Everybody shakes hands. End of story?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L02.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 5.151,
+   "words_per_s": 2.91,
+   "heard": "Tesla counts about 85% in favor. Everybody shakes hands. End of story.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -14.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Let's jump ahead. It's 2022, and a judge is ruling on that handshake.",
+   "spoken": "Let's jump ahead. It's twenty twenty-two, and a judge is ruling on that handshake.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.93
+    }
+   ],
+   "duration_s": 4.36,
+   "words_per_s": 3.41,
+   "heard": "Let's jump ahead. It's 2022 and a judge is ruling on that handshake.",
+   "wer": 0.0,
+   "f0_ratio": 0.93,
+   "end_db": -12.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Some Tesla shareholders sued. They said the deal used one of his companies to bail out another.",
+   "spoken": "Some Tesla shareholders sued. They said the deal used one of his companies to bail out another.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.936
+    }
+   ],
+   "duration_s": 4.916,
+   "words_per_s": 3.46,
+   "heard": "Some Tesla shareholders sued. They said the deal used one of his companies to bail out another.",
+   "wer": 0.0,
+   "f0_ratio": 0.936,
+   "end_db": -54.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The other directors settled for $60 million, covered by insurance. Musk went to trial.",
+   "spoken": "The other directors settled for sixty million dollars, covered by insurance. Musk went to trial.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.631,
+   "words_per_s": 2.59,
+   "heard": "the other directors settled for $60 million, covered by insurance. Musk went to trial.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -49.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And he won. The price was fair. The state's top court agreed a year later.",
+   "spoken": "And he won. The price was fair. The state's top court agreed a year later.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 5.046,
+   "words_per_s": 2.95,
+   "heard": "And he won. The price was fair. The state's top court agreed a year later.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -42.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But the judge had a remark. Musk should have properly stepped away from the deal. He hadn't.",
+   "spoken": "But the judge had a remark. Musk should have properly stepped away from the deal. He hadn't.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 5.031,
+   "words_per_s": 3.62,
+   "heard": "But the judge had a remark. Musk should have properly stepped away from the deal. He hadn't.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -23.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Hold on to that sentence. It's coming back.",
+   "spoken": "Hold on to that sentence. It's coming back.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 3,
+   "take_file": "main_77/L03.02.03.wav",
+   "seed": 77,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.346
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 2.405,
+   "words_per_s": 3.78,
+   "heard": "Hold on to that sentence, it's coming back.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -32.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now, the second time. March 2025.",
+   "spoken": "Now, the second time. March twenty twenty-five.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 2.963,
+   "words_per_s": 2.84,
+   "heard": "Now, the second time, March 2025.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -65.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Musk controls a social network, X. He also controls an artificial intelligence company, xAI. And xAI buys X.",
+   "spoken": "Musk controls a social network, X. He also controls an artificial intelligence company, xAI. And xAI buys X.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 8.219,
+   "words_per_s": 2.22,
+   "heard": "Musk controls a social network. X, he also controls an artificial intelligence company, XAI, and XAI buys X.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -19.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Thirty-three billion?\"",
+   "spoken": "\"Thirty-three billion?\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "male_4242/L04.01.03.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.26
+    }
+   ],
+   "duration_s": 1.064,
+   "words_per_s": 2.82,
+   "heard": "$33 billion.",
+   "wer": 0.0,
+   "f0_ratio": 1.26,
+   "end_db": -32.2,
+   "retake": true,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He changes chairs.",
+   "spoken": "He changes chairs.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 1.105,
+   "words_per_s": 2.71,
+   "heard": "He changes chairs.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -15.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Sold.\"",
+   "spoken": "\"Sold.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.05.wav",
+   "take": 1,
+   "take_file": "male_1235/L04.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": null
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.48,
+   "words_per_s": 2.08,
+   "heard": "Sold.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -16.0,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Fine, in real life there was paperwork. But look at who isn't there: the stock market.",
+   "spoken": "Fine, in real life there was paperwork. But look at who isn't there: the stock market.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.997
+    }
+   ],
+   "duration_s": 4.515,
+   "words_per_s": 3.62,
+   "heard": "Fine, in real life there was paperwork. But look at who isn't there, the stock market.",
+   "wer": 0.0,
+   "f0_ratio": 0.997,
+   "end_db": -37.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Both companies are private. No share price on a screen every second. No crowd of small shareholders.",
+   "spoken": "Both companies are private. No share price on a screen every second. No crowd of small shareholders.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.172
+    }
+   ],
+   "duration_s": 5.605,
+   "words_per_s": 3.07,
+   "heard": "Both companies are private. No share price on a screen every second. No crowd of small shareholders.",
+   "wer": 0.0,
+   "f0_ratio": 1.172,
+   "end_db": -28.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And this time, nobody moves his chair.",
+   "spoken": "And this time, nobody moves his chair.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L04.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 2.32,
+   "words_per_s": 3.02,
+   "heard": "and this time, nobody moves his chair.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -15.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The third time comes less than a year later. xAI, which has just swallowed X, gets swallowed too. By SpaceX.",
+   "spoken": "The third time comes less than a year later. xAI, which has just swallowed X, gets swallowed too. By SpaceX.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 6.91,
+   "words_per_s": 2.95,
+   "heard": "The third time comes less than a year later. XAI, which has just swallowed X, gets swallowed too, by SpaceX.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -20.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The price, a source tells Reuters, is $250 billion. Reuters calls it the biggest takeover ever.",
+   "spoken": "The price, a source tells Reuters, is two hundred fifty billion dollars. Reuters calls it the biggest takeover ever.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 7.089,
+   "words_per_s": 2.64,
+   "heard": "The price, a source tells Reuters, is $250 billion. Reuters calls it the biggest takeover ever.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -28.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And once again, both companies are private.",
+   "spoken": "And once again, both companies are private.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.969
+    }
+   ],
+   "duration_s": 2.385,
+   "words_per_s": 2.94,
+   "heard": "And once again, both companies are private.",
+   "wer": 0.0,
+   "f0_ratio": 0.969,
+   "end_db": -37.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Three deals, three wins. One company is still missing: Tesla.",
+   "spoken": "Three deals, three wins. One company is still missing: Tesla.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    }
+   ],
+   "duration_s": 4.536,
+   "words_per_s": 2.32,
+   "heard": "Three deals, three wins. One company is still missing, Tesla.",
+   "wer": 0.0,
+   "f0_ratio": 1.1,
+   "end_db": -17.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then, in June, Musk takes SpaceX public. It's worth $1.77 trillion.",
+   "spoken": "Then, in June, Musk takes SpaceX public. It's worth one point seven seven trillion dollars.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    }
+   ],
+   "duration_s": 6.16,
+   "words_per_s": 2.27,
+   "heard": "Then, in June, Musk takes SpaceX public. It's worth $1.77 trillion.",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -11.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's a party. It's also the day strangers walk in. They bought shares. It's their money now.",
+   "spoken": "It's a party. It's also the day strangers walk in. They bought shares. It's their money now.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.02.wav",
+   "take": 3,
+   "take_file": "main_77/L05.02.02.wav",
+   "seed": 77,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.304
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 5.817,
+   "words_per_s": 3.13,
+   "heard": "It's a party. It's also the day strangers walk in. They bought shares. It's their money now.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -19.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Tesla already had a crowd like that. So now there's one on each side of the table.",
+   "spoken": "Tesla already had a crowd like that. So now there's one on each side of the table.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L05.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.081
+    }
+   ],
+   "duration_s": 4.212,
+   "words_per_s": 4.24,
+   "heard": "Tesla already had a crowd like that, so now there's one on each side of the table.",
+   "wer": 0.0,
+   "f0_ratio": 1.081,
+   "end_db": -17.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "To understand what happens next, forget rockets. Take a car.",
+   "spoken": "To understand what happens next, forget rockets. Take a car.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.075
+    }
+   ],
+   "duration_s": 3.821,
+   "words_per_s": 2.82,
+   "heard": "to understand what happens next. Forget rockets. Take a car.",
+   "wer": 0.0,
+   "f0_ratio": 1.075,
+   "end_db": -49.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You bought it with friends, and you own a fifth of it. You want to sell it to a garage. And you own almost half of the garage.",
+   "spoken": "You bought it with friends, and you own a fifth of it. You want to sell it to a garage. And you own almost half of the garage.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 2,
+   "take_file": "main_4242/L06.01.02.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.071,
+     "f0_ratio": 1.308
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    }
+   ],
+   "duration_s": 6.562,
+   "words_per_s": 4.58,
+   "heard": "You bought it with friends, and you own a fifth of it. You want to sell it to a garage, and you own almost half of the garage.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -18.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So what's the right price?",
+   "spoken": "So what's the right price?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 2,
+   "take_file": "main_4242/L06.01.03.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.26
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.881
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.231
+    }
+   ],
+   "duration_s": 1.834,
+   "words_per_s": 2.73,
+   "heard": "So, what's the right price?",
+   "wer": 0.0,
+   "f0_ratio": 0.881,
+   "end_db": -19.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Too high, and your partners in the garage get ripped off. Too low, and your friends do.",
+   "spoken": "Too high, and your partners in the garage get ripped off. Too low, and your friends do.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.873
+    }
+   ],
+   "duration_s": 4.746,
+   "words_per_s": 3.57,
+   "heard": "too high and your partners in the garage get ripped off, too low and your friends do.",
+   "wer": 0.0,
+   "f0_ratio": 0.873,
+   "end_db": -41.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And whatever number you say, both sides will wonder which pocket you were thinking of. So before you name a price: whose money is it?",
+   "spoken": "And whatever number you say, both sides will wonder which pocket you were thinking of. So before you name a price: whose money is it?",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 7.368,
+   "words_per_s": 3.49,
+   "heard": "And whatever number you say, both sides will wonder which pocket you were thinking of. So before you name a price, whose money is it?",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -27.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "You could be the most honest person alive. Nobody in this parking lot can be sure of it.",
+   "spoken": "You could be the most honest person alive. Nobody in this parking lot can be sure of it.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    }
+   ],
+   "duration_s": 4.223,
+   "words_per_s": 4.26,
+   "heard": "you could be the most honest person alive. Nobody in this parking lot can be sure of it.",
+   "wer": 0.0,
+   "f0_ratio": 1.063,
+   "end_db": -28.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The car is Tesla. He owns about a fifth. The garage is SpaceX. He owns just under half.",
+   "spoken": "The car is Tesla. He owns about a fifth. The garage is SpaceX. He owns just under half.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 3,
+   "take_file": "main_77/L06.02.02.wav",
+   "seed": 77,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.267
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 6.385,
+   "words_per_s": 3.11,
+   "heard": "The car is Tesla, he owns about a fifth. The garage is SpaceX, he owns just under half.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -45.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So there's one simple solution. They ask you, very politely, to wait outside.",
+   "spoken": "So there's one simple solution. They ask you, very politely, to wait outside.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L06.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 4.489,
+   "words_per_s": 3.16,
+   "heard": "So there's one simple solution they ask you very politely to wait outside.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -51.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "October twentieth. Musk is on a call with SpaceX analysts, and somebody asks about the merger.",
+   "spoken": "October twentieth. Musk is on a call with SpaceX analysts, and somebody asks about the merger.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 5.38,
+   "words_per_s": 2.99,
+   "heard": "October 20th, Musk is on a call with SpaceX analysts, and somebody asks about the merger.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -65.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Answering that, he says, is like tap dancing through a minefield.",
+   "spoken": "Answering that, he says, is like tap dancing through a minefield.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 3.403,
+   "words_per_s": 3.23,
+   "heard": "Answering that, he says, is like tap dancing through a minefield.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -63.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then he answers anyway. Yes, it would be a good idea. Yes, two committees of independent directors are talking. And him?",
+   "spoken": "Then he answers anyway. Yes, it would be a good idea. Yes, two committees of independent directors are talking. And him?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 7.794,
+   "words_per_s": 2.76,
+   "heard": "Then he answers anyway. Yes, it would be a good idea. Yes, two committees of independent directors are talking, and him.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -49.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"It's an odd kabuki dance where two groups of people are talking, and I can't be in the conversation.\"",
+   "spoken": "\"It's an odd kabuki dance where two groups of people are talking, and I can't be in the conversation.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.04.wav",
+   "take": 1,
+   "take_file": "male_1235/L07.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 4.88,
+   "words_per_s": 3.89,
+   "heard": "It's an odd kabuki dance where two groups of people are talking and I can't be in the conversation.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -16.6,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Remember the judge's remark? Properly step away? Well, this time he's in the corridor.",
+   "spoken": "Remember the judge's remark? Properly step away? Well, this time he's in the corridor.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 3,
+   "take_file": "main_77/L07.02.01.wav",
+   "seed": 77,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.224
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 5.035,
+   "words_per_s": 2.82,
+   "heard": "Remember the judge's remark? Properly step away? Well, this time he's in the corridor.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -51.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "There's one lovely detail. A SpaceX filing says any deal needs the approval of the controlling shareholder. That's him.",
+   "spoken": "There's one lovely detail. A SpaceX filing says any deal needs the approval of the controlling shareholder. That's him.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 6.63,
+   "words_per_s": 2.85,
+   "heard": "There's one lovely detail. A SpaceX filing says any deal needs the approval of the controlling shareholder. That's him.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -62.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "He can't talk. But he can say no.",
+   "spoken": "He can't talk. But he can say no.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.03.wav",
+   "take": 2,
+   "take_file": "main_4242/L07.02.03.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    }
+   ],
+   "duration_s": 2.263,
+   "words_per_s": 4.14,
+   "heard": "He can't talk, but he can say no.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -33.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In forty-eight days, it'll be over.",
+   "spoken": "In forty-eight days, it'll be over.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 1.857,
+   "words_per_s": 3.77,
+   "heard": "In 48 days, it'll be over.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -31.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But tonight it's still October. And a source tells Reuters that his little speech has made a mess of the process.",
+   "spoken": "But tonight it's still October. And a source tells Reuters that his little speech has made a mess of the process.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L07.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 5.675,
+   "words_per_s": 3.7,
+   "heard": "But tonight, it's still October, and a source tells Reuters that his little speech has made a mess of the process.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -69.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Let's go in, since he can't.",
+   "spoken": "Let's go in, since he can't.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 3,
+   "take_file": "main_77/L08.01.01.wav",
+   "seed": 77,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.823
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.35
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 0.958
+    }
+   ],
+   "duration_s": 1.684,
+   "words_per_s": 3.56,
+   "heard": "Let's go in, since he can't.",
+   "wer": 0.0,
+   "f0_ratio": 0.958,
+   "end_db": -65.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "According to the Financial Times, five directors lead the talks. Three for Tesla, two for SpaceX.",
+   "spoken": "According to the Financial Times, five directors lead the talks. Three for Tesla, two for SpaceX.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.139
+    }
+   ],
+   "duration_s": 5.861,
+   "words_per_s": 2.73,
+   "heard": "According to the Financial Times, five directors lead the talks, three for Tesla, two for SpaceX.",
+   "wer": 0.0,
+   "f0_ratio": 1.139,
+   "end_db": -61.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "They're not arguing over a suitcase of cash. SpaceX was expected to pay with its own shares.",
+   "spoken": "They're not arguing over a suitcase of cash. SpaceX was expected to pay with its own shares.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.056
+    }
+   ],
+   "duration_s": 5.078,
+   "words_per_s": 3.33,
+   "heard": "They're not arguing over a suitcase of cash. SpaceX was expected to pay with its own shares.",
+   "wer": 0.0,
+   "f0_ratio": 1.056,
+   "end_db": -46.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So it all fits in one line. How many SpaceX shares for one Tesla share?",
+   "spoken": "So it all fits in one line. How many SpaceX shares for one Tesla share?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 4.61,
+   "words_per_s": 3.23,
+   "heard": "so it all fits in one line. How many SpaceX shares for one Tesla share?",
+   "wer": 0.0,
+   "f0_ratio": 0.922,
+   "end_db": -17.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "CNBC, citing unnamed sources, reports a possible premium for Tesla holders: ten to thirty percent above the market price. It's the little extra that gets people to say yes.",
+   "spoken": "CNBC, citing unnamed sources, reports a possible premium for Tesla holders: ten to thirty percent above the market price. It's the little extra that gets people to say yes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 10.083,
+   "words_per_s": 2.91,
+   "heard": "CNBC, citing unnamed sources, reports a possible premium for Tesla holders 10 to 30 percent above the market price. It's the little extra that gets people to say yes.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -19.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Little. At twenty percent, that extra is worth about $327 billion.",
+   "spoken": "Little. At twenty percent, that extra is worth about three hundred twenty-seven billion dollars.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    }
+   ],
+   "duration_s": 5.85,
+   "words_per_s": 2.58,
+   "heard": "little at 20 percent. That extra is worth about 327 billion dollars.",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -21.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And it doesn't fall from the sky. In a deal paid in shares, a bigger slice for Tesla means a smaller slice for the other side. So, whose money is it?",
+   "spoken": "And it doesn't fall from the sky. In a deal paid in shares, a bigger slice for Tesla means a smaller slice for the other side. So, whose money is it?",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 8.989,
+   "words_per_s": 3.57,
+   "heard": "and it doesn't fall from the sky. In a deal paid in shares, a bigger slice for Tesla means a smaller slice for the other side. So whose money is it?",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -45.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The biggest holder on the other side is Musk. Push that extra from ten percent to thirty, and roughly $30 to $40 billion, on paper, moves from him to other Tesla shareholders.",
+   "spoken": "The biggest holder on the other side is Musk. Push that extra from ten percent to thirty, and roughly thirty to forty billion dollars, on paper, moves from him to other Tesla shareholders.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 11.117,
+   "words_per_s": 2.9,
+   "heard": "The biggest holder on the other side is Musk. Push that extra from 10% to 30, and roughly 30 to $40 billion on paper moves from him to other Tesla shareholders.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -15.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's our own back-of-the-envelope math. It doesn't tell you what he wanted.",
+   "spoken": "That's our own back-of-the-envelope math. It doesn't tell you what he wanted.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 3.68,
+   "words_per_s": 3.9,
+   "heard": "That's our own back of the envelope math. It doesn't tell you what he wanted.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -53.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "But it tells you why nobody could let him hold the scale.",
+   "spoken": "But it tells you why nobody could let him hold the scale.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L08.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 2.893,
+   "words_per_s": 4.15,
+   "heard": "But it tells you why nobody could let him hold the scale.",
+   "wer": 0.0,
+   "f0_ratio": 1.142,
+   "end_db": -24.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "November goes by. And something slightly cruel happens.",
+   "spoken": "November goes by. And something slightly cruel happens.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 3.506,
+   "words_per_s": 2.4,
+   "heard": "November goes by and something slightly cruel happens.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -67.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Outside, Bloomberg reports, investors bet on the deal. So they buy Tesla.",
+   "spoken": "Outside, Bloomberg reports, investors bet on the deal. So they buy Tesla.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 4.88,
+   "words_per_s": 2.54,
+   "heard": "Outside Bloomberg reports investors bet on the deal so they buy Tesla",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -43.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "On October twentieth, one Tesla share is worth about two and a half SpaceX shares. By early December, it's worth more than three. Tesla went up, and SpaceX went down.",
+   "spoken": "On October twentieth, one Tesla share is worth about two and a half SpaceX shares. By early December, it's worth more than three. Tesla went up, and SpaceX went down.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 9.951,
+   "words_per_s": 2.96,
+   "heard": "On October 20th, one Tesla share is worth about two and a half SpaceX shares. By early December, it's worth more than three. Tesla went up, and SpaceX went down.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -23.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Look at what that does. The more people believe in the deal, the more Tesla costs. And remember, the little extra goes on top of that. According to that same report, it complicated the talks.",
+   "spoken": "Look at what that does. The more people believe in the deal, the more Tesla costs. And remember, the little extra goes on top of that. According to that same report, it complicated the talks.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 11.293,
+   "words_per_s": 3.13,
+   "heard": "Look at what that does. The more people believe in the deal, the more Tesla costs. And remember, the little extra goes on top of that. According to that same report, it complicated the talks.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -47.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Hope ran up the bill.",
+   "spoken": "Hope ran up the bill.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 1.191,
+   "words_per_s": 4.2,
+   "heard": "Hope ran up the bill.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -23.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Musk, meanwhile, still says it in public. The two would probably be better together. He says it from the corridor.",
+   "spoken": "Musk, meanwhile, still says it in public. The two would probably be better together. He says it from the corridor.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L09.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 6.257,
+   "words_per_s": 3.31,
+   "heard": "Musk, meanwhile, still says it in public. The two would probably be better together. He says it from the corridor.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -36.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And even with a price, there was one more step. A high one.",
+   "spoken": "And even with a price, there was one more step. A high one.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 3.299,
+   "words_per_s": 4.05,
+   "heard": "And even with a price, there was one more step, a high one.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -18.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Owning isn't the same as voting. Musk owns just under half of SpaceX. But right after it went public, he had more than eighty percent of the votes. At Tesla, he has about a fifth.",
+   "spoken": "Owning isn't the same as voting. Musk owns just under half of SpaceX. But right after it went public, he had more than eighty percent of the votes. At Tesla, he has about a fifth.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.02.wav",
+   "take": 2,
+   "take_file": "main_4242/L10.01.02.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.203
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 10.037,
+   "words_per_s": 3.57,
+   "heard": "Owning isn't the same as voting. Musk owns just under half of SpaceX, but right after it went public, he had more than 80% of the votes. At Tesla, he has about a fifth.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -43.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So one side was almost his to decide. The other wasn't. And Tesla would have needed a yes from more than half of all its shares. Not half of the votes cast. Half of everything.",
+   "spoken": "So one side was almost his to decide. The other wasn't. And Tesla would have needed a yes from more than half of all its shares. Not half of the votes cast. Half of everything.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 10.507,
+   "words_per_s": 3.59,
+   "heard": "So one side was almost his to decide. The other wasn't. And Tesla would have needed a yes from more than half of all its shares. Not half of the votes cast, half of everything.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -45.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Forget to vote? That's a no. Sleep through it? Also a no.",
+   "spoken": "Forget to vote? That's a no. Sleep through it? Also a no.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.04.wav",
+   "take": 3,
+   "take_file": "main_77/L10.01.04.wav",
+   "seed": 77,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.335
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.863
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 4.027,
+   "words_per_s": 3.35,
+   "heard": "Forget to vote? That's a no. Sleep through it? Also a no?",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -11.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A year earlier, a proposal backed by Tesla's own board got the support of only thirty-nine percent of all shares.",
+   "spoken": "A year earlier, a proposal backed by Tesla's own board got the support of only thirty-nine percent of all shares.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 5.876,
+   "words_per_s": 3.57,
+   "heard": "A year earlier, a proposal backed by Tesla's own board got the support of only 39 percent of all shares.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -22.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Even Musk called the merger vote a high hurdle.",
+   "spoken": "Even Musk called the merger vote a high hurdle.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L10.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 2.697,
+   "words_per_s": 3.34,
+   "heard": "Even Musk called the merger vote a high hurdle.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -26.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The press kept asking about China. More than half of all Teslas come out of Shanghai, one analyst says. And about a fifth of SpaceX's sales go to the US government.",
+   "spoken": "The press kept asking about China. More than half of all Teslas come out of Shanghai, one analyst says. And about a fifth of SpaceX's sales go to the US government.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L11.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 8.907,
+   "words_per_s": 3.33,
+   "heard": "the press kept asking about China. More than half of all Teslas come out of Shanghai, one analyst says. And about a fifth of SpaceX's sales go to the US government.",
+   "wer": 0.0,
+   "f0_ratio": 0.896,
+   "end_db": -31.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Did it matter? Analysts at one bank think it's possible. Neither company blamed it. Nobody has proved it. So, in the drawer.",
+   "spoken": "Did it matter? Analysts at one bank think it's possible. Neither company blamed it. Nobody has proved it. So, in the drawer.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.02.wav",
+   "take": 2,
+   "take_file": "main_4242/L11.01.02.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.256
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 8.062,
+   "words_per_s": 2.87,
+   "heard": "Did it matter? Analysts at one bank think it's possible. Neither company blamed it. Nobody has proved it. So, in the drawer.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -21.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "December third. Tesla meets its shareholders. At the microphone is Robyn Denholm, the chair, one of the five in that room.",
+   "spoken": "December third. Tesla meets its shareholders. At the microphone is Robyn Denholm, the chair, one of the five in that room.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 7.22,
+   "words_per_s": 2.85,
+   "heard": "December 3rd, Tesla meets its shareholders. At the microphone is Robin Denholm, the chair. One of the five in that room.",
+   "wer": 0.0,
+   "f0_ratio": 0.912,
+   "end_db": -16.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.02",
+   "speaker": "CH02",
+   "tone": "calm",
+   "text": "While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will.",
+   "spoken": "While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will.",
+   "ref_clip": "FEMALE_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.856
+    }
+   ],
+   "duration_s": 5.927,
+   "words_per_s": 3.21,
+   "heard": "While we are making progress, we have not yet reached an agreement and we cannot guarantee that we will.",
+   "wer": 0.0,
+   "f0_ratio": 0.856,
+   "end_db": -51.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And no questions about the merger, please.",
+   "spoken": "And no questions about the merger, please.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.044
+    }
+   ],
+   "duration_s": 2.046,
+   "words_per_s": 3.42,
+   "heard": "and no questions about the merger, please.",
+   "wer": 0.0,
+   "f0_ratio": 1.044,
+   "end_db": -31.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.04",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "I thought I'd get booed, but that's okay.",
+   "spoken": "I thought I'd get booed, but that's okay.",
+   "ref_clip": "FEMALE_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.04.wav",
+   "take": 3,
+   "take_file": "main_77/L12.01.04.wav",
+   "seed": 77,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.358
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.414
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 2.16,
+   "words_per_s": 3.7,
+   "heard": "I thought I'd get booed, but that's okay.",
+   "wer": 0.0,
+   "f0_ratio": 1.149,
+   "end_db": -13.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The same day, CNBC reports that both companies are rushing to announce a deal before Christmas.",
+   "spoken": "The same day, CNBC reports that both companies are rushing to announce a deal before Christmas.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 5.129,
+   "words_per_s": 3.12,
+   "heard": "The same day, CNBC reports that both companies are rushing to announce a deal before Christmas.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -18.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Four days left.",
+   "spoken": "Four days left.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L12.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.929,
+   "words_per_s": 3.23,
+   "heard": "four days left.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -48.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And here we are again. A Monday morning, before the market opens. Two short filings.",
+   "spoken": "And here we are again. A Monday morning, before the market opens. Two short filings.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.087
+    }
+   ],
+   "duration_s": 4.999,
+   "words_per_s": 3.09,
+   "heard": "And here we are again, a Monday morning before the market opens, two short filings",
+   "wer": 0.0,
+   "f0_ratio": 1.087,
+   "end_db": -12.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "They couldn't agree on the terms. And one of those terms was the price.",
+   "spoken": "They couldn't agree on the terms. And one of those terms was the price.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.899
+    }
+   ],
+   "duration_s": 3.969,
+   "words_per_s": 3.72,
+   "heard": "They couldn't agree on the terms, and one of those terms was the price.",
+   "wer": 0.0,
+   "f0_ratio": 0.899,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By the end of the day, Tesla is down more than ten percent. SpaceX, almost three.",
+   "spoken": "By the end of the day, Tesla is down more than ten percent. SpaceX, almost three.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 4.999,
+   "words_per_s": 3.23,
+   "heard": "By the end of the day, Tesla is down more than 10 percent, SpaceX almost 3.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -14.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Who said no first? How far apart were they?",
+   "spoken": "Who said no first? How far apart were they?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 3.1,
+   "words_per_s": 3.01,
+   "heard": "Who said no first? How far apart were they?",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -66.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "We don't know. The filings don't say.",
+   "spoken": "We don't know. The filings don't say.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L13.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 2.298,
+   "words_per_s": 3.4,
+   "heard": "We don't know. The filings don't say.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -42.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why not the fourth time?",
+   "spoken": "So why not the fourth time?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    }
+   ],
+   "duration_s": 1.644,
+   "words_per_s": 3.65,
+   "heard": "So why not the fourth time?",
+   "wer": 0.0,
+   "f0_ratio": 1.176,
+   "end_db": -25.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The first time, there were shareholders to win over. He got involved, and it ended in court.",
+   "spoken": "The first time, there were shareholders to win over. He got involved, and it ended in court.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 4.636,
+   "words_per_s": 3.63,
+   "heard": "The first time, there were shareholders to win over. He got involved and it ended in court.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -67.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The second and the third, the companies were private. Far from the market.",
+   "spoken": "The second and the third, the companies were private. Far from the market.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 4.024,
+   "words_per_s": 3.28,
+   "heard": "The second and the third, the companies were private, far from the market.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -27.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The fourth time, there was a crowd on each side, two prices moving every day, and billions to take from one pocket and put in the other.",
+   "spoken": "The fourth time, there was a crowd on each side, two prices moving every day, and billions to take from one pocket and put in the other.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.04.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 7.655,
+   "words_per_s": 3.53,
+   "heard": "The fourth time, there was a crowd on each side, two prices moving every day, and billions to take from one pocket and put in the other.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -29.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So they closed the door. And behind that door, nobody agreed on the terms. Starting with the price.",
+   "spoken": "So they closed the door. And behind that door, nobody agreed on the terms. Starting with the price.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.05.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 6.088,
+   "words_per_s": 3.25,
+   "heard": "So they closed the door, and behind that door, nobody agreed on the terms, starting with the price.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -57.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And how solid was that door? Talking about who would pick the bosses after a merger, one anonymous source told the Financial Times: \"No one is under any illusions: this is his company.\"",
+   "spoken": "And how solid was that door? Talking about who would pick the bosses after a merger, one anonymous source told the Financial Times: \"No one is under any illusions: this is his company.\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 9.965,
+   "words_per_s": 3.4,
+   "heard": "And how solid was that door? Talking about who would pick the bosses after a merger, one anonymous source told the Financial Times, no one is under any illusions, this is his company.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -32.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But look at the result. On paper, he could say no on his own. The filings don't say that he did.",
+   "spoken": "But look at the result. On paper, he could say no on his own. The filings don't say that he did.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.02.wav",
+   "take": 2,
+   "take_file": "main_4242/L14.02.02.wav",
+   "seed": 4242,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.398
+    },
+    {
+     "seed": 4242,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    },
+    {
+     "seed": 77,
+     "wer": 0.0,
+     "f0_ratio": 1.235
+    }
+   ],
+   "duration_s": 5.487,
+   "words_per_s": 3.95,
+   "heard": "but look at the result. On paper, he could say no on his own. The filings don't say that he did.",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -61.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "What he couldn't do on his own was say yes. His power, on both sides, is what put him outside.",
+   "spoken": "What he couldn't do on his own was say yes. His power, on both sides, is what put him outside.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.03.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 5.755,
+   "words_per_s": 3.7,
+   "heard": "What he couldn't do on his own was say yes. His power on both sides is what put him outside.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -26.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then somebody on X has an idea. Put the CEOs of both companies in the same room to hash this out. More than fourteen hours after the news, Musk answers.",
+   "spoken": "Then somebody on X has an idea. Put the CEOs of both companies in the same room to hash this out. More than fourteen hours after the news, Musk answers.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.03.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 8.979,
+   "words_per_s": 3.32,
+   "heard": "Then somebody on X has an idea. Put the CEOs of both companies in the same room to hash this out. More than 14 hours after the news, Musk answers.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -51.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"That Elon guy is really difficult to deal with.\"",
+   "spoken": "\"That Elon guy is really difficult to deal with.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.03.02.wav",
+   "take": 1,
+   "take_file": "male_1235/L14.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.936
+    }
+   ],
+   "duration_s": 2.136,
+   "words_per_s": 4.21,
+   "heard": "That Elon guy is really difficult to deal with.",
+   "wer": 0.0,
+   "f0_ratio": 0.936,
+   "end_db": -59.3,
+   "retake": false,
+   "pitch_semitones": -1.5,
+   "status": "ok"
+  },
+  {
+   "id": "L14.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "For now, the two companies are still building a chip plant together.",
+   "spoken": "For now, the two companies are still building a chip plant together.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.04.01.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 2.963,
+   "words_per_s": 4.05,
+   "heard": "For now, the two companies are still building a chip plant together.",
+   "wer": 0.0,
+   "f0_ratio": 1.162,
+   "end_db": -61.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.04.02",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "So maybe there'll be another table. And the same question on it. Whose money is it?",
+   "spoken": "So maybe there'll be another table. And the same question on it. Whose money is it?",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.04.02.wav",
+   "take": 1,
+   "take_file": "main_1235/L14.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    }
+   ],
+   "duration_s": 5.052,
+   "words_per_s": 3.54,
+   "heard": "So maybe there'll be another table, and the same question on it, whose money is it?",
+   "wer": 0.0,
+   "f0_ratio": 1.176,
+   "end_db": -29.5,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}

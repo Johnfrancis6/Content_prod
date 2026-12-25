@@ -1,4 +1,4 @@
-# 008-tesla-spacex — handover (block C session 1 done: script v2, 2026-12-25)
+# 008-tesla-spacex — handover (block C session 2: voice EN and FR done, 2026-12-25)
 
 ## Franco's words (copy into every handover)
 - 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). Later: « Créer Denholm. je valide le script. » (N0022): V1 and V2 recorded; gate P is not.
@@ -13,16 +13,19 @@
 - `facts.json`: F069-F072, F074, F075 added. `02_story/places.md`: sets to illustrate, about 6 to 10 images.
 - About 10 min. Franco was told 11-12, then 10; no answer: keep it.
 
+- **English voice v1**, 9 min 23 s: `04_audio/` (`make_voice.py`, `timing.txt` = every pause and held moment, `lines.json`, `blocks.json`, `words.json`). E6 97/97, hook question said by 27 s. Audio on Drive `04_audio/` (`media.json`).
+- **French track**, same length: `04_audio/fr/` (README, `pick.txt`), text `02_story/script_fr_voice.md`. Checked by Whisper only.
+- `spoken.py` fixed: "$30 to $40 billion" was said "thirty dollars to forty billion dollars".
+
 ## Open for Franco
+0. The voice, sent to him on 2026-12-25: no answer yet.
 1. Robyn Denholm: « Créer Denholm » (N0021). Draw her from the description, then show him the sheet.
 2. Gate P: pick a thumbnail once B1-B3 exist.
 
-## Next step (block C session 2)
-0. Robyn Denholm: approved, draw her in the base (`characters.md`), then show him the sheet.
-1. Voice, English, on script v2: method of `videos/007-asml/04_audio/` (`make_voice.py`, `rhythm.py`, `word_times.py`), voices `channel/voices/VOICES.md` (narrator by tone; male lines lowered; CH02 female EN). Whisper check (E6). Keep the `silence` values: Franco wants held moments. Hook question said by 30 s (E5).
-2. Then the French track from `script_fr.md` v2 (says "vous").
-3. After 00:00 UTC on 26 December: thumbnails B1-B3 (`07_publish/thumbnails/prompts/`), "NO DEAL" set in code, 160 px check, show him.
-4. Send him the voice, open the animatic session. Style: D-125 to D-129 (`animation.md`); leave the list of events for sound (D-130).
+## Next step
+1. Session C 2, reminder at 00:10 UTC on 26 December: thumbnails B1-B3 (`07_publish/thumbnails/prompts/`), "NO DEAL" set in code, 160 px check, show him the three.
+2. Then the animatic session (C 3): block C step 3, on `words.json` and `blocks.json`; put `04_audio/voice.wav` from Drive in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored). Style: D-125 to D-129 (`animation.md`); leave the list of events for sound (D-130). Denholm is in S08 and S12: draw her in the base first (`characters.md`, public photos checked), show him the sheet.
+3. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/place.py` again.
 
 ## Watch
 - Never say or show: a record loss for Tesla, who walked away, the price gap, China as the cause, that Musk used his veto. The two folders close together, unlabelled.

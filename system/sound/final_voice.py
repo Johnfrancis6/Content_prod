@@ -69,7 +69,9 @@ EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", 
          ("two dollars and sixty cents", "two sixty"), ("one dollar and forty seven cents", "one dollar forty seven"),
          # 007: spellings only (checked against the take's sound-alikes, names stay compared)
          ("phillips", "philips"), ("tons", "tonnes"), ("secondhand", "second hand"), ("chip maker", "chipmaker"), ("multi patterning", "multipatterning"),
-         ("could have", "couldve"), ("reuters", "reuterss"), ("hiro", "hiroo")]
+         ("could have", "couldve"), ("reuters", "reuterss"), ("hiro", "hiroo"),
+         # 008: spellings only ('3rd' is written with the figure by Whisper)
+         ("solar city", "solarcity"), ("onto", "on to"), ("robin", "robyn"), ("space x", "spacex"), ("third", "three")]
 
 
 NUMWORD = "one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[a-z]+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety"
