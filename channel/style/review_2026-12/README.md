@@ -42,5 +42,9 @@ Choices: D-125 (movement), D-126 (talks, sets, text); rules in `docs/v3/channel/
 « une session pour l'apparition des objects . Souvent en narration les personnages peuvent  etre arreter et les immeubles apparaissent un a un .ON passe a cette etapes . S'il ya d'autre type de mouvement ou de details nesite pas a me faire signe »
 Code `system/remotion/src/review/Step3.tsx` (`R3-1` rises from the ground, `R3-2` built floor by floor, `R3-3` drawn then coloured; frames 22062-22253), voice of 007 12:15.4: characters stopped, one building per word (Intel, TSMC, Samsung), camera pulls back, windows light up. The street is a stand-in. To tell him: D-122 (few pops) and D-125 (objects never travel alone) stay for the other scenes.
 
-## Time passing (Franco, 2026-12-25: « Voir le temps qui passe »), shown, waiting for his verdict
+## Time passing (Franco, 2026-12-25: « Voir le temps qui passe »), version 2, the jump in years, kept (D-128: « le  2. »)
 Code `system/remotion/src/review/Step4.tsx` (`R4`, frames 0-275): 0-4.6 s ellipsis (one day and one night in the same place, no voice), 4.6-9.2 s flash-forward 2010 to 2019 on the voice of 007 12:06.95 (year board, tree and seasons, building growing, phone advert rising). Stand-in street and dates; the growing building illustrates time, it is not a fact about ASML.
+
+## Guests in front, main characters behind (Franco, 2026-12-25), shown, waiting for his verdict
+« maintenant les secne  ou des  personnes parlent  ( les personnages lamda)  exple  lors  des fetes et d'autres personnes ( les personnages principaux en arriere plan) puis une leger  zoom et recadrage  sur les perso principaux »
+Code `system/remotion/src/review/Step5.tsx` (`R5`, frames 24729-24998), voice of 007 13:44.3: two black-and-white guests gossip in front, ASML and Bob behind them, out of focus; on "And Bob" one zoom (x1.5) between the guests, the focus passes to the main characters. Set D2 dressed for the evening, a stand-in; the bubbles are the agent's lines.

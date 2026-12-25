@@ -10,3 +10,4 @@
 | `etape2_nouvelle_image.png` | 2331500 | `13Wb_SPiC7zYo1_ZtAmQWzi-NouqylD7W` | `3c79857cf885ed871b0fe9ed918ade4479d52d6f0295c3f9e31af8bab12d3f8d` | steps 2-4 together: final, then new version |
 | `etape3_apparition.mp4` | 2286920 | `1KVniMWh6_t6hdSU7GPoKquWUpWY9rbqs` | `bf5439f4a1680cf1876349d2d40c8eac8b8838af849704210a469ef72125e85b` | step 3, objects appearing, three versions |
 | `etape4_temps.mp4` | 998150 | `1mKuIfdlnblTFO5spIrXTgivK8kFEgrms` | `3bf5532eff549fdc751cd3dec48a10ee33114dc1ea1805a1ee6744b9ddd6eda9` | step 4, time passing |
+| `etape5_fete.mp4` | 1380692 | `15TDbZoZfmC066r6O0jpzsRYqw1dC_riv` | `5c5e7390b2694b3313bf071e59f585157a21954eb31daced43d756a664a11f7b` | step 5, party: guests in front, then the main characters |

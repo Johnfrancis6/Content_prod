@@ -81,6 +81,9 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 - While the narrator lists or explains, characters may stop and buildings **rise from the ground one by one**: 0.55 s, starting 0.3 s before the word, slowing as they land, no overshoot, a little dust.
 - Agent's defaults: 3 to 5 objects at most, camera pulls back to make room, a quiet life at the end (windows). Elsewhere objects are carried (D-125) or already in the set.
 
+## Time passing from 008 (D-128)
+A jump of several years: the year counts on a board, sign or calendar of the set, on the narrator's words; seasons and light change without flashes; one thing tied to the story grows or appears (a real change, or clearly only an illustration). The character stays still. Example: `src/review/Step4.tsx`, from 4.6 s.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.
