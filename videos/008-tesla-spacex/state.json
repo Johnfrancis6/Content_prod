@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: thumbnail image (gate P) and V1 (story, angle, track)",
+ "waiting_for": "franco: V1 verdict + score on the story; gate P: new thumbnails B1-B3 to generate and show",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
-  "major": 0,
+  "major": 1,
   "minor": 0
  },
- "updated": "2026-12-25T05:20:00Z"
+ "updated": "2026-12-25T18:20:00Z"
 }

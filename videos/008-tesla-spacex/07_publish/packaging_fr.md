@@ -21,3 +21,5 @@
 | `thumb_A1.png` (n° 1) | propre, mais les mains se touchent presque |
 | `thumb_A4.png` (n° 2) | très lisible, mais le texte cache les cheveux |
 | `thumb_A2.png`, `thumb_A3.png`, `thumb_A5.png` | écartées ou remplacées |
+
+**25/12, Franco refuse les trois miniatures (N0014).** Nouvelle composition : Musk debout à gauche, de face, bras croisés, en veste, portrait dessiné fidèle ; à droite, les deux entreprises dans un décor, reliées par des chaînes qui se cassent. Prompts prêts : `thumbnails/prompts/B1.txt`, `B2.txt`, `B3.txt`. Pas encore générées : quota gratuit du 25/12 épuisé (code 4006).

@@ -180,5 +180,47 @@
   "evidence": "block A session 1, 2026-12-25",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0014",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "thumbnail",
+  "severity": "major",
+  "problem": "Franco, 2026-12-25, block B session 1: 'aucune miniature n'est valide  .Je prefere plutot  une images ou  elon est arrete de a  gauche en face , les mains croiser potant une veste  , et les 02 entreprises  dans un decor a  droite avec des chaines qui se cassent  entre eux.  Musk devant  etre representer fildelement en dessin.'",
+  "status": "open",
+  "resolution": null,
+  "evidence": "block B session 1, 2026-12-25",
+  "reason": null,
+  "closed_by": null
+ },
+ {
+  "id": "N0015",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "angle",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25, block B session 1: 'Je choisi le 2eme angle  mais une partie  de l'angle 3 sera traite dans la video  .lors des chapitres specifiques .'",
+  "status": "closed",
+  "resolution": "Angle 2 (the fourth time) leads; part of angle 3 (whose money is it) in specific chapters of the synopsis. He gave no verdict or score on the story: V1 not recorded.",
+  "evidence": "block B session 1, 2026-12-25",
+  "reason": null,
+  "closed_by": "producer"
+ },
+ {
+  "id": "N0016",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "look and narration of 008",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25, block B session 1: 'Les scenes etablis sont  trop mouvantes  mais ( mauvaise interprettation sur les chaines qui reussissent)   . Le  mouvement continue  est plus due a celle de la camera  . Leur contenue ne font que  refleter des scenes pouvant  etres tourner dans des studio  reels   mais adapter  en style dessin.  La narration  est moins rigide .'",
+  "status": "closed",
+  "resolution": "Read as: scenes of the previous videos move too much; on successful channels the continuous movement is mostly the camera. Scenes staged like shots filmable in a real studio, drawn. Narration less stiff. Applies to blocks B, C and D.",
+  "evidence": "block B session 1, 2026-12-25",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
