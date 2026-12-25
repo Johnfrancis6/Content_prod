@@ -15,10 +15,18 @@ Aucun chiffre d'audience : règle à corriger avec la courbe de rétention.
 ## Contrôle, avant la voix : la carte du rythme
 Un tableau, une ligne par scène : durée, tempo, ce qu'on apprend, dernière phrase (ouvre ou ferme). Un passage est lent si : plus de 90 s sans relance, plus de deux scènes posées de suite, ou une scène qu'on peut enlever sans rien perdre. On le corrige ou on le coupe. Sur l'animatique : pas plus de 3 s d'image immobile sans raison.
 
-## Exemple 008
+## Exemple 008 (sur le brouillon français ; voir la relecture sur la v2 plus bas)
 | Passage | Problème | Correction proposée |
 |---|---|---|
 | F, G, H (3:18–6:16) | trois scènes posées de suite | G devient vive : l'appel, la gaffe, la pagaille. F et H restent calmes. |
 | Fin de H | phrase qui ferme | ajouter : « Et dehors, des gens sont en train de tout compliquer. Sans le savoir. » |
 | Fin de J | phrase qui ferme | « Il fallait donc un prix capable de réveiller tout le monde. Et ce prix, on vient de le voir monter. » |
 | K, la Chine | détour : « on le range là, et on y retourne » | réduire de 34 à environ 15 s ; finir par : « Personne ne l'a prouvé. Mais pendant qu'on en parle, la présidente de Tesla monte sur scène. » |
+
+## Relecture sur le script v2 de 008 (validé par Franco, voix déjà faite)
+| Correction | Sur la v2 |
+|---|---|
+| G plus vive | reste utile : S06, S07, S08 sont toujours trois scènes posées ; se fait à l'image seule, sans refaire la voix |
+| Fin de H | abandonnée : la v2 finit sur une révélation (« why nobody could let him hold the scale ») |
+| Fin de J | reste utile : « a high hurdle » ferme ; une phrase à ajouter, donc une phrase de voix à faire (anglais et français) |
+| K, la Chine | abandonnée : déjà réduite à une petite scène |
