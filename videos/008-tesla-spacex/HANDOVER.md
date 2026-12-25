@@ -2,10 +2,11 @@
 
 ## Franco's words (copy into every handover)
 - « Garder Tesla et SpaceX » ; « oui ouvrir tesla space x. mais pas de test avec blender . Si certains outils peuvent t'aider a ameliorer la qualite de la production fais moi signe ».
+- 2026-12-25, later: « telecharge blender et essai quel animation ». Replaces the "no Blender" part.
 - 2026-12-24, on 006 and 007: « les  video resemble a des seance de pop hup. On finalise  ces videos a la fin je changerai de style pour » (cut off). His new style is **not known yet**; asked with V1, no answer yet. Blocks B and C need it.
 
 ## Done
-- Title picked: *Elon Musk Lost a Deal With Himself*; thumbnail idea A picked (N0001). No Blender (N0002).
+- Title picked: *Elon Musk Lost a Deal With Himself*; thumbnail idea A picked (N0001). Blender trials made: `06_tests/blender/` (N0012), no style decided.
 - 5 images generated (the day's free allocation), 3 shown to Franco: A1, A4, A5b (recommended). `07_publish/packaging_fr.md`.
 - `facts.json` v2: 68 facts, 38 sources (copies on Drive `01_research/sources/`). Independent check done, notes N0003–N0011 closed.
 - `story_fr.html`, `summary_fr.md` (3 angles, no 1 recommended: the closed door).
@@ -16,6 +17,7 @@
 2. V1: verdict, angle, score 1–5, one sentence, minutes.
 3. Light track, ≈ 15 min: proposal, not confirmed.
 4. His new style, with references if he has some.
+5. Blender: which look (3D toy or outlines), and how much 3D (proposal: a few key shots).
 
 ## Next step
 Record his answers, then block B. Prompt: "Block B of 008-tesla-spacex: read CLAUDE.md, docs/v3/overview.md, sessions.md, blocks/B.md, this file."

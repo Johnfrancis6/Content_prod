@@ -40,5 +40,33 @@
   "drive_id": "14BaSMOuvMPtBjx68c4gH1UHqPo5Fjy3V",
   "added": "2026-12-25",
   "by": "agent retouch of thumb_A5 (patch neutralised, TESLA / SPACEX set in Inter/Liberation Bold)"
+ },
+ {
+  "path": "06_tests/blender/008_essais_blender.mp4",
+  "sha256": "a2976f6f99bfa4a20091266942bd43ce8774c0a42a34422bdf8d67e7b6bce60e",
+  "drive_id": "1ICpYhZ1efGFmxlC9Oj3D9ePXxwsNX1ta",
+  "added": "2026-12-25",
+  "by": "agent (Blender 5.3.1, scripts in 06_tests/blender/, silent trial)"
+ },
+ {
+  "path": "06_tests/blender/shot1_too_slow.mp4",
+  "sha256": "25f67f7bcc20985c4c76b4d44d6c941886366063ad3d8371e14f074893912a0e",
+  "drive_id": "1CWPXkwvxUth4iuE-arhF3hjv8COGaxqL",
+  "added": "2026-12-25",
+  "by": "agent (Blender 5.3.1, scripts in 06_tests/blender/, silent trial)"
+ },
+ {
+  "path": "06_tests/blender/shot2_closed_door.mp4",
+  "sha256": "db6c579e3b9ebffa36518b3ea31afce1a02cfb0b0be5fa72c715ca4ce88beec9",
+  "drive_id": "1FANZcw2WUEpj09S72WgeqzBPKViJ70Kj",
+  "added": "2026-12-25",
+  "by": "agent (Blender 5.3.1, scripts in 06_tests/blender/, silent trial)"
+ },
+ {
+  "path": "06_tests/blender/shot3_no_deal.mp4",
+  "sha256": "cca7bd5109840e2dec59e15eed6fa99a1ffe5b66dac28a7b70353c58dbe237df",
+  "drive_id": "1r8u5O3vKvFtFLl2z1BztpCkI0_-asE2E",
+  "added": "2026-12-25",
+  "by": "agent (Blender 5.3.1, scripts in 06_tests/blender/, silent trial)"
  }
 ]
