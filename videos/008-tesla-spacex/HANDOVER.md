@@ -14,7 +14,7 @@
 - About 10 min. Franco was told 11-12, then 10; no answer: keep it.
 
 ## Open for Franco
-1. Robyn Denholm as a new character: asked twice, no answer. Voice can be made; do not draw her before his OK.
+1. Robyn Denholm: « Créer Denholm » (N0021). Draw her from the description, then show him the sheet.
 2. Gate P: pick a thumbnail once B1-B3 exist.
 
 ## Next step (block C session 2)

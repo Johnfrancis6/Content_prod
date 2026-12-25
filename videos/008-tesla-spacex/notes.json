@@ -278,5 +278,19 @@
   "evidence": "02_story/braintrust_C1.md",
   "reason": null,
   "closed_by": "A2"
+ },
+ {
+  "id": "N0021",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "03_cast/cast.json CH02",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25, block C session 1, to 'Es-tu d'accord pour créer le personnage de Robyn Denholm ?': 'Créer Denholm'",
+  "status": "closed",
+  "resolution": "Description approved: she can be drawn. Check her look against public photos first, then show him the sheet.",
+  "evidence": "block C session 1, 2026-12-25",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
