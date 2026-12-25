@@ -9,17 +9,17 @@ import {company} from '../characters/company';
 import {CharacterLook} from '../characters/look';
 
 const INK = '#17181c', GY = 880;
-type B = {name: string; x: number; w: number; floors: number; cols: number; wall: string; side: string; glass: string; sign: string; at: number};
+export type B = {name: string; x: number; w: number; floors: number; cols: number; wall: string; side: string; glass: string; sign: string; at: number};
 // `at` = the start of the word: the building stands on it
 const BLD: B[] = [
   {name: 'Intel', x: 840, w: 300, floors: 4, cols: 4, wall: '#5aa9e6', side: '#3b7fb8', glass: '#dff3ff', sign: '#0068b5', at: 735.99},
   {name: 'TSMC', x: 1215, w: 270, floors: 6, cols: 3, wall: '#e9e2d3', side: '#bdb29b', glass: '#a9d5e8', sign: '#d2232a', at: 736.57},
   {name: 'Samsung', x: 1570, w: 280, floors: 8, cols: 3, wall: '#6f83c9', side: '#4d5f9f', glass: '#e8efff', sign: '#1428a0', at: 737.39},
 ];
-const FH = 78, SIDE = 44;
+export const FH = 78, SIDE = 44;
 const st = (w: number) => ({stroke: INK, strokeWidth: w, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const});
 /** One floor, bottom at y 0. draw/fill 0…1: outline drawn, colour in. lit: windows on. */
-const Floor: React.FC<{b: B; i: number; draw?: number; fill?: number; lit: (q: number) => number}> = ({b, i, draw = 1, fill = 1, lit}) => {
+export const Floor: React.FC<{b: B; i: number; draw?: number; fill?: number; lit: (q: number) => number}> = ({b, i, draw = 1, fill = 1, lit}) => {
   const d = {pathLength: 1, strokeDasharray: draw < 1 ? `${draw} 1` : undefined};
   if (draw < 0.02) return null;
   const cw = (b.w - 40) / b.cols, door = i === 0;
@@ -35,12 +35,12 @@ const Floor: React.FC<{b: B; i: number; draw?: number; fill?: number; lit: (q: n
     </g>
   );
 };
-const Roof: React.FC<{b: B; draw?: number; fill?: number}> = ({b, draw = 1, fill = 1}) => {
+export const Roof: React.FC<{b: B; draw?: number; fill?: number}> = ({b, draw = 1, fill = 1}) => {
   if (draw < 0.02) return null;
   const d = {pathLength: 1, strokeDasharray: draw < 1 ? `${draw} 1` : undefined};
   return <path d={`M${-b.w / 2 - 10} 0 v-20 l${SIDE} -18 h${b.w + 20} l${0} 20 l${-SIDE} 18Z`} fill={b.side} fillOpacity={fill} {...st(7)} {...d} />;
 };
-const Sign: React.FC<{b: B}> = ({b}) => { const w = b.name.length * 36 + 60; return <g><path d={`M${-w / 4} 0 v-34 M${w / 4} 0 v-34`} {...st(8)} /><rect x={-w / 2} y={-106} width={w} height={76} rx={10} fill="#fffdf6" {...st(7)} /><text y={-49} textAnchor="middle" fontFamily="Inter, sans-serif" fontWeight={800} fontSize={52} fill={b.sign}>{b.name}</text></g>; };
+export const Sign: React.FC<{b: B}> = ({b}) => { const w = b.name.length * 36 + 60; return <g><path d={`M${-w / 4} 0 v-34 M${w / 4} 0 v-34`} {...st(8)} /><rect x={-w / 2} y={-106} width={w} height={76} rx={10} fill="#fffdf6" {...st(7)} /><text y={-49} textAnchor="middle" fontFamily="Inter, sans-serif" fontWeight={800} fontSize={52} fill={b.sign}>{b.name}</text></g>; };
 const Dust: React.FC<{w: number; u: number}> = ({w, u}) => u <= 0 || u >= 1 ? null : <g opacity={(1 - u) * 0.8}>{[-1, -0.6, 0.6, 1].map((q, i) => <circle key={i} cx={q * (w / 2 + 20 + 60 * u)} cy={-10 - 26 * u * (1 + (i % 2) * 0.5)} r={16 + 22 * u} fill="#f3ead9" stroke="#b9ad98" strokeWidth={4} />)}</g>;
 /** 0 → 1, slows as it lands; no overshoot, or the building would leave the ground. */
 const settle = (u: number) => u <= 0 ? 0 : u >= 1 ? 1 : 1 - Math.pow(1 - u, 3);

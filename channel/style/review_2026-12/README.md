@@ -41,3 +41,6 @@ Choices: D-125 (movement), D-126 (talks, sets, text); rules in `docs/v3/channel/
 ## How objects appear (asked by Franco, 2026-12-25), version 1 kept (D-127: « 1 sort du sol »)
 « une session pour l'apparition des objects . Souvent en narration les personnages peuvent  etre arreter et les immeubles apparaissent un a un .ON passe a cette etapes . S'il ya d'autre type de mouvement ou de details nesite pas a me faire signe »
 Code `system/remotion/src/review/Step3.tsx` (`R3-1` rises from the ground, `R3-2` built floor by floor, `R3-3` drawn then coloured; frames 22062-22253), voice of 007 12:15.4: characters stopped, one building per word (Intel, TSMC, Samsung), camera pulls back, windows light up. The street is a stand-in. To tell him: D-122 (few pops) and D-125 (objects never travel alone) stay for the other scenes.
+
+## Time passing (Franco, 2026-12-25: « Voir le temps qui passe »), shown, waiting for his verdict
+Code `system/remotion/src/review/Step4.tsx` (`R4`, frames 0-275): 0-4.6 s ellipsis (one day and one night in the same place, no voice), 4.6-9.2 s flash-forward 2010 to 2019 on the voice of 007 12:06.95 (year board, tree and seasons, building growing, phone advert rising). Stand-in street and dates; the growing building illustrates time, it is not a fact about ASML.
