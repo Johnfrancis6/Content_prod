@@ -9,6 +9,7 @@ The script is never changed. Rules (General American, the narrator's accent):
 - money: $215.9 billion → two hundred fifteen point nine billion dollars, $1.25 billion → one point two five
   billion dollars, $5 million → five million dollars, 'a $200 million advance' → 'a two hundred million dollar
   advance' (after 'a', the amount is an adjective);
+- a money range keeps one unit: $30 to $40 billion → thirty to forty billion dollars (008);
 - percent: 86% → eighty-six percent, 89.7% → eighty-nine point seven percent;
 - 42,000 → forty-two thousand; 7.5 million → seven point five million (003);
 - a day before its month is said as a date: 30 November → the thirtieth of November (006);
@@ -73,6 +74,8 @@ def numbers_in_words(text):
         num = decimal(whole, frac) if frac else cardinal(whole)
         return f"{num}{(' ' + scale) if scale else ''} {unit}"
     text = re.sub(rf"\b([1-9]|[12]\d|3[01]) ({MONTHS})\b", lambda m: f"the {ordinal(m.group(1))} of {m.group(2)}", text)
+    # 008: a range has one unit, at the end: '$30 to $40 billion' -> 'thirty to forty billion dollars'
+    text = re.sub(r"\$(\d+(?:\.\d+)?) (to|or) (?=\$\d[\d.,]*\s(?:million|billion|trillion))", r"\1 \2 ", text)
     text = re.sub(r"\$(\d[\d,]*)(?:\.(\d+))?(?:\s(million|billion|trillion))?", money, text)
     text = re.sub(r"(\d+)(?:\.(\d+))?\s?%", lambda m: (decimal(m.group(1), m.group(2)) if m.group(2) else cardinal(m.group(1))) + " percent", text)
     text = re.sub(r"\b3D\b", "three D", text)

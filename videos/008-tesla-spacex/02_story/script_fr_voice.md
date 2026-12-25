@@ -1,0 +1,100 @@
+# 008 — French text of the voice, one line per English line (from script_fr.md v2)
+<!-- `id` (tone · voice) text. Tones of script.json. Same words as script_fr.md, the text Franco reads; stage notes removed. -->
+
+- `L01.01.01` (accroche) Elon Musk a raté un accord avec Elon Musk.
+- `L01.02.01` (tension) Il dirige Tesla. Il dirige SpaceX. Et il voulait réunir les deux.
+- `L01.02.02` (ironie) Mais il est des deux côtés de la table. Alors il attend dehors, pendant que deux comités négocient sans lui.
+- `L01.03.01` (révélation) Résultat : pas d'accord. Et ce jour-là, Tesla perd environ 168 milliards de dollars en Bourse.
+- `L01.04.01` (calme) Pourtant, il avait déjà réuni ses entreprises trois fois. Et ça avait marché.
+- `L01.04.02` (question) Alors pourquoi pas la quatrième ?
+- `L02.01.01` (calme) Dix ans plus tôt. La même table. Et regardez : Musk a une chaise.
+- `L02.01.02` (calme) En face, SolarCity, une entreprise de panneaux solaires. Ses cousins la dirigent. Le président, c'est Musk. Le plus gros actionnaire, c'est Musk aussi.
+- `L02.01.03` (ironie) Et l'acheteur, c'est Tesla. Vous connaissez le patron.
+- `L02.02.01` (ironie) C'est un peu un repas de famille, sauf que l'addition est de 2,6 milliards de dollars.
+- `L02.02.02` (calme) Musk ne participe pas au vote des actionnaires. Mais il fait campagne, et il y met du cœur.
+- `L02.02.03` (calme) Tesla compte environ quatre-vingt-cinq pour cent de oui. Tout le monde se serre la main. Fin de l'histoire ?
+- `L03.01.01` (révélation) Avançons un peu. On est en 2022, et un juge se prononce sur cette poignée de main.
+- `L03.01.02` (calme) Des actionnaires de Tesla ont porté plainte. Pour eux, une de ses entreprises a servi à en sauver une autre.
+- `L03.01.03` (calme) Les autres administrateurs ont réglé l'affaire pour soixante millions de dollars, couverts par l'assurance. Musk, lui, est allé au procès.
+- `L03.02.01` (révélation) Et il a gagné. Le prix était juste. La plus haute cour de l'État l'a confirmé un an plus tard.
+- `L03.02.02` (tension) Mais le juge a fait une remarque. Musk aurait dû se tenir vraiment à l'écart. Il ne l'a pas fait.
+- `L03.02.03` (accroche) Gardez cette phrase en tête. Elle va revenir.
+- `L04.01.01` (calme) La deuxième fois, maintenant. Mars 2025.
+- `L04.01.02` (calme) Musk contrôle un réseau social, X. Il contrôle aussi une entreprise d'intelligence artificielle, xAI. Et xAI achète X.
+- `L04.01.03` (ironie · voix plus grave) « Trente-trois milliards ? »
+- `L04.01.04` (calme) Il change de fauteuil.
+- `L04.01.05` (ironie · voix plus grave) « Vendu. »
+- `L04.02.01` (calme) Bon, dans la vraie vie, il y a eu des papiers. Mais regardez qui n'est pas là : la Bourse.
+- `L04.02.02` (calme) Les deux entreprises sont privées. Pas de cours affiché chaque seconde. Pas de foule de petits actionnaires.
+- `L04.02.03` (ironie) Et cette fois, personne ne recule sa chaise.
+- `L05.01.01` (calme) La troisième arrive moins d'un an après. xAI, qui vient d'avaler X, est avalée à son tour. Par SpaceX.
+- `L05.01.02` (révélation) Le prix, selon une source de Reuters : deux cent cinquante milliards de dollars. Reuters parle du plus gros rachat jamais réalisé.
+- `L05.01.03` (calme) Et, encore une fois, les deux entreprises sont privées.
+- `L05.01.04` (tension) Trois accords, trois réussites. Il manque encore une entreprise : Tesla.
+- `L05.02.01` (calme) Puis, en juin, Musk fait entrer SpaceX en Bourse. Elle vaut 1 770 milliards de dollars.
+- `L05.02.02` (ironie) C'est une fête. C'est aussi le jour où des inconnus entrent dans la salle. Ils ont acheté des actions. C'est leur argent, maintenant.
+- `L05.02.03` (tension) Tesla avait déjà une foule comme ça. Maintenant, il y en a une de chaque côté de la table.
+- `L06.01.01` (calme) Pour comprendre la suite, oubliez les fusées. Prenez une voiture.
+- `L06.01.02` (calme) Vous l'avez achetée avec des amis, et vous en possédez un cinquième. Vous voulez la vendre à un garage. Et ce garage est presque à moitié à vous.
+- `L06.01.03` (question) Alors, quel est le bon prix ?
+- `L06.01.04` (calme) Trop cher, et vos associés du garage se font avoir. Pas assez cher, et ce sont vos amis.
+- `L06.01.05` (tension) Et quel que soit votre chiffre, les deux camps se demanderont à quelle poche vous pensiez. Alors, avant de donner un prix : c'est l'argent de qui ?
+- `L06.02.01` (ironie) Vous pouvez être la personne la plus honnête du monde. Sur ce parking, personne ne peut en être sûr.
+- `L06.02.02` (révélation) La voiture, c'est Tesla : il en a environ un cinquième. Le garage, c'est SpaceX : il en a un peu moins de la moitié.
+- `L06.02.03` (ironie) Il reste donc une solution simple. On vous demande, très poliment, d'attendre dehors.
+- `L07.01.01` (calme) Vingt octobre. Musk est au téléphone avec les analystes de SpaceX, et quelqu'un l'interroge sur la fusion.
+- `L07.01.02` (ironie) Répondre à ça, dit-il, c'est comme faire des claquettes dans un champ de mines.
+- `L07.01.03` (calme) Puis il répond quand même. Oui, ce serait une bonne idée. Oui, deux comités d'administrateurs indépendants discutent. Et lui ?
+- `L07.01.04` (tension · voix plus grave) « C'est un drôle de théâtre kabuki : deux groupes de gens parlent, et je ne peux pas être dans la conversation. »
+- `L07.02.01` (ironie) Vous vous souvenez de la remarque du juge ? Se tenir vraiment à l'écart ? Cette fois, il est dans le couloir.
+- `L07.02.02` (calme) Il y a un détail savoureux. Un document de SpaceX dit que tout accord doit être approuvé par l'actionnaire de contrôle. C'est lui.
+- `L07.02.03` (révélation) Il ne peut pas parler. Mais il peut dire non.
+- `L07.03.01` (tension) Dans quarante-huit jours, ce sera fini.
+- `L07.03.02` (calme) Mais ce soir, on est encore en octobre. Et une source raconte à Reuters que son petit discours a mis la pagaille.
+- `L08.01.01` (calme) Entrons, puisque lui ne peut pas.
+- `L08.01.02` (calme) D'après le Financial Times, cinq administrateurs mènent les discussions. Trois pour Tesla, deux pour SpaceX.
+- `L08.01.03` (calme) Ils ne se disputent pas une valise de billets. SpaceX devait payer avec ses propres actions.
+- `L08.01.04` (question) Tout tient donc en une ligne : combien d'actions SpaceX pour une action Tesla ?
+- `L08.02.01` (calme) CNBC, qui cite des sources anonymes, parle d'une prime possible pour les actionnaires de Tesla : dix à trente pour cent au-dessus du prix en Bourse. C'est le petit plus qui fait dire oui.
+- `L08.02.02` (ironie) Petit, façon de parler. À vingt pour cent, ce plus vaut environ 327 milliards de dollars.
+- `L08.02.03` (tension) Et il ne tombe pas du ciel. Quand on paie en actions, une plus grosse part pour Tesla, c'est une plus petite part pour l'autre camp. Alors, c'est l'argent de qui ?
+- `L08.03.01` (calme) Le plus gros actionnaire de l'autre camp, c'est Musk. Poussez ce plus de dix à trente pour cent, et trente à quarante milliards de dollars environ, sur le papier, passent de lui aux autres actionnaires de Tesla.
+- `L08.03.02` (calme) C'est notre propre calcul, à la louche. Il ne dit pas ce que Musk voulait.
+- `L08.03.03` (révélation) Mais il dit pourquoi personne ne pouvait lui laisser tenir la balance.
+- `L09.01.01` (calme) Novembre passe. Et il se produit une chose un peu cruelle.
+- `L09.01.02` (calme) Dehors, raconte Bloomberg, les investisseurs parient sur l'accord. Alors ils achètent du Tesla.
+- `L09.01.03` (calme) Le vingt octobre, une action Tesla vaut environ deux actions et demie de SpaceX. Début décembre, plus de trois. Tesla a monté, et SpaceX a baissé.
+- `L09.01.04` (révélation) Regardez ce que ça fait. Plus les gens croient à l'accord, plus Tesla coûte cher. Et le petit plus vient encore par-dessus. D'après le même article, ça a compliqué les discussions.
+- `L09.01.05` (ironie) L'espoir a fait monter l'addition.
+- `L09.02.01` (ironie) Musk, lui, continue de le dire en public : les deux seraient sans doute mieux ensemble. Il le dit depuis le couloir.
+- `L10.01.01` (calme) Et même avec un prix, il restait une marche. Une haute.
+- `L10.01.02` (calme) Posséder et voter, ce n'est pas la même chose. Musk possède un peu moins de la moitié de SpaceX. Mais juste après l'entrée en Bourse, il avait plus de quatre-vingts pour cent des voix. Chez Tesla, il en a environ un cinquième.
+- `L10.01.03` (tension) Un côté dépendait donc presque de lui seul. L'autre, non. Et il aurait fallu le oui de plus de la moitié de toutes les actions Tesla. Pas la moitié des votants. La moitié de tout.
+- `L10.01.04` (ironie) Vous oubliez de voter ? C'est un non. Vous dormez ? C'est un non aussi.
+- `L10.02.01` (calme) Un an plus tôt, un texte soutenu par la direction de Tesla n'avait réuni que trente-neuf pour cent de toutes les actions.
+- `L10.02.02` (calme) Même Musk parlait d'un obstacle assez haut.
+- `L11.01.01` (calme) La presse posait aussi la question de la Chine. Plus de la moitié des Tesla sort de Shanghai, d'après un analyste. Et environ un cinquième des ventes de SpaceX vont au gouvernement américain.
+- `L11.01.02` (calme) Est-ce que ça a compté ? Les analystes d'une banque pensent que c'est possible. Aucune des deux entreprises ne l'a mis en cause. Personne ne l'a prouvé. Donc, dans le tiroir.
+- `L12.01.01` (calme) Trois décembre. Tesla réunit ses actionnaires. Au micro, Robyn Denholm, la présidente, l'une des cinq de la salle.
+- `L12.01.02` (calme · voix féminine) « Nous progressons, mais nous n'avons pas encore d'accord, et nous ne pouvons pas garantir que nous en aurons un. »
+- `L12.01.03` (ironie) Et pas de questions sur la fusion, s'il vous plaît.
+- `L12.01.04` (ironie · voix féminine) « Je pensais me faire huer, mais ça va. »
+- `L12.02.01` (tension) Le même jour, CNBC raconte que les deux entreprises se dépêchent pour annoncer un accord avant Noël.
+- `L12.02.02` (tension) Il reste quatre jours.
+- `L13.01.01` (calme) Et nous y revoilà. Un lundi matin, avant l'ouverture de la Bourse. Deux courts documents.
+- `L13.01.02` (révélation) Ils n'ont pas pu s'entendre sur les conditions. Et l'une de ces conditions, c'était le prix.
+- `L13.02.01` (calme) À la fin de la journée, Tesla a perdu plus de dix pour cent. SpaceX, presque trois.
+- `L13.02.02` (question) Qui a dit non le premier ? Quel était l'écart ?
+- `L13.02.03` (calme) On ne sait pas. Les documents ne le disent pas.
+- `L14.01.01` (question) Alors, pourquoi pas la quatrième fois ?
+- `L14.01.02` (calme) La première, il y avait des actionnaires à convaincre. Il s'en est mêlé, et ça a fini au tribunal.
+- `L14.01.03` (calme) La deuxième et la troisième, les entreprises étaient privées. Loin de la Bourse.
+- `L14.01.04` (tension) La quatrième, il y avait une foule de chaque côté, deux prix qui bougeaient chaque jour, et des milliards à prendre dans une poche pour les mettre dans l'autre.
+- `L14.01.05` (révélation) Alors on a fermé la porte. Et derrière cette porte, personne ne s'est entendu sur les conditions. À commencer par le prix.
+- `L14.02.01` (ironie) Et elle était solide, cette porte ? À propos du choix des patrons après une fusion, une source anonyme dit au Financial Times : « Personne ne se fait d'illusions : c'est son entreprise. »
+- `L14.02.02` (calme) Mais regardez le résultat. Sur le papier, il pouvait dire non tout seul. Les documents ne disent pas qu'il l'a fait.
+- `L14.02.03` (révélation) Ce qu'il ne pouvait pas faire tout seul, c'est dire oui. Son pouvoir, des deux côtés, c'est ce qui l'a mis dehors.
+- `L14.03.01` (calme) Ensuite, quelqu'un sur X a une idée : mettre les patrons des deux entreprises dans la même pièce pour régler ça. Plus de quatorze heures après la nouvelle, Musk répond.
+- `L14.03.02` (ironie · voix plus grave) « Cet Elon est vraiment difficile en affaires. »
+- `L14.04.01` (calme) Pour l'instant, les deux entreprises construisent encore ensemble une usine de puces.
+- `L14.04.02` (accroche) Alors il y aura peut-être une autre table. Et la même question dessus. C'est l'argent de qui ?

@@ -36,6 +36,10 @@ class SpokenNumbers(unittest.TestCase):
     def test_singular_advance(self):
         self.assertEqual(spoken.numbers_in_words("a $200 million advance"), "A two hundred million dollar advance")
 
+    def test_money_range_has_one_unit(self):  # 008: was 'thirty dollars to forty billion dollars'
+        self.assertEqual(spoken.numbers_in_words("roughly $30 to $40 billion, on paper"),
+                         "Roughly thirty to forty billion dollars, on paper")
+
 
 class LineTiming(unittest.TestCase):
     """Per-line pauses and word times (Franco, 2026-12-24)."""
