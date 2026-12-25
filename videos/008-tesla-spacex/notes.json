@@ -231,11 +231,11 @@
   "target": "story, script, rhythm",
   "severity": "major",
   "problem": "Franco, 2026-12-25, block B session 1: 'lors de la narration sert  toi  d'ellipse , de  flashforward pour mieux expliquer  certain  faits. La  scenes  restent dynamiques mais tu dois modere  le dynamisme pour permettre au spectateur captiver , prendre du  temps  pour  les discussion , les mouvements majeur  , les scenes importantes . Pour  l'histoire note 4/5. mais je veux avoir  une vue sur le script  avant de donner mon avis complet.'",
-  "status": "open",
-  "resolution": "Story scored 4/5, full verdict kept for after the script: V1 NOT recorded. First French draft of the script written ahead of V2 for him to read (02_story/script_fr.md).",
+  "status": "closed",
+  "resolution": "Story scored 4/5, full verdict kept for after the script: V1 NOT recorded. First French draft of the script written ahead of V2 for him to read (02_story/script_fr.md). Rhythm and time jumps applied in script v2; go-ahead to the animatic in N0018.",
   "evidence": "block B session 1, 2026-12-25",
   "reason": null,
-  "closed_by": null
+  "closed_by": "producer"
  },
  {
   "id": "N0018",
@@ -250,5 +250,33 @@
   "evidence": "session_01Cw13LfkZKFRevFE9W375uM, 2026-12-25T19:51:45Z",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0019",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "A2",
+  "target": "02_story/script.md v1",
+  "severity": "major",
+  "problem": "Fact-check C1: 0 blocking, 5 major, 9 minor.",
+  "status": "closed",
+  "resolution": "All 14 applied in script v2.",
+  "evidence": "02_story/factcheck_C1.md",
+  "reason": null,
+  "closed_by": "A2"
+ },
+ {
+  "id": "N0020",
+  "stage": "braintrust",
+  "author": "braintrust",
+  "to": "A2",
+  "target": "02_story/script.md v1",
+  "severity": "major",
+  "problem": "Braintrust C1: 0 blocking, 5 major, 9 minor.",
+  "status": "closed",
+  "resolution": "Applied in v2. Adapted: note 1 (attribution to Bloomberg kept), note 4 (the two SpaceX figures have different dates, both said), note 5 (scene kept as one short beat, not cut).",
+  "evidence": "02_story/braintrust_C1.md",
+  "reason": null,
+  "closed_by": "A2"
  }
 ]

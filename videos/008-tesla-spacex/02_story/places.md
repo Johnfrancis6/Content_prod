@@ -1,6 +1,6 @@
 # 008 · Places to illustrate (D-126), draft
 
-From script draft 1, not validated by Franco: do not generate before his OK. One image per place, >= 1920x1080, open floor in front, room for a date or a name on a wall or object.
+From script v2. Go-ahead to the animatic: N0018. One image per place, >= 1920x1080, open floor in front, room for a date or a name on a wall or object.
 
 | # | Place | Scenes | Date shown on | Need |
 |---|---|---|---|---|

@@ -1562,7 +1562,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F070",
@@ -1578,7 +1578,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F071",
@@ -1594,7 +1594,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F072",
@@ -1610,7 +1610,7 @@
    "risk": "normal",
    "wording": "Shareholders alleged",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F074",
@@ -1626,7 +1626,23 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F075",
+   "type": "fact",
+   "claim": "The filings that ended the talks came out on Monday 7 December 2026 before the market opened (SpaceX's accepted at 7:28 a.m., evxl_1207.html)",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-07",
+   "quote": "on Monday, made public before markets opened",
+   "source": "SRC23",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1841,6 +1857,10 @@
   {
    "fact": "F074",
    "why": "added in block C session 1; quote read in the source copy; second reader: fact-check C1"
+  },
+  {
+   "fact": "F075",
+   "why": "asked by fact-check C1"
   }
  ]
 }

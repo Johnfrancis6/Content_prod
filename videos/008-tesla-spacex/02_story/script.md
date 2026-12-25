@@ -1,4 +1,4 @@
-# 008-tesla-spacex — Script v1 (2026-12-25)
+# 008-tesla-spacex — Script v2 (after fact-check and Braintrust C1, 2026-12-25)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on script_fr.md draft 1, the hook approved by Franco (D-131), synopsis_fr.md, cast.json, facts.json v3. Title: "Elon Musk Lost a Deal With Himself". Angle 2 (the fourth time), angle 3 (whose money) in S06, S08, S09. -->
 <!-- Voices (D-111, D-115): NARRATOR says everything, men's lines included (beat "male line" = lowered 1.5 semitones). CH02 (female voice) says only Robyn Denholm's two real quotes. Characters mime. -->
@@ -36,7 +36,7 @@ NARRATOR (irony): But he's on both sides of the table [F011]. So he waits outsid
 > intent: the stake, one figure
 > recon: yes
 > hook: yes
-> show: two folders close; on the room's screen the figure slides down [F005]
+> show: two unlabelled folders close at the same moment; on the room's screen the figure slides down [F005]
 > sound: two folders shut
 
 NARRATOR (reveal): The result? No deal [F001]. And that day, Tesla lost about $168 billion in market value [F005].
@@ -92,9 +92,9 @@ NARRATOR (calm): Tesla counts about eighty-five percent in favor [F045]. Everybo
 > show: the table becomes the bar of a court; Musk stands alone; the camera moves in very slowly; PACE settled
 > sound: one gavel, a big quiet room
 
-NARRATOR (reveal): Let's jump ahead. It's 2022, and that handshake is in court [F046].
+NARRATOR (reveal): Let's jump ahead. It's 2022, and a judge is ruling on that handshake [F046].
 NARRATOR (calm): Some Tesla shareholders sued. They said the deal used one of his companies to bail out another [F046] [F072].
-NARRATOR (calm): The other directors paid $60 million to settle [F046]. Musk went to trial.
+NARRATOR (calm): The other directors settled for $60 million, covered by insurance [F046]. Musk went to trial.
 
 ### B03.02 · The judge's remark
 > where: the courtroom
@@ -122,8 +122,8 @@ NARRATOR (hook): Hold on to that sentence. It's coming back.
 > beat L04.01.05: CH01 mimes it (male line)
 > sound: leather armchair, steps
 
-NARRATOR (calm): Back in order now. March 2025 [F049].
-NARRATOR (calm): Musk controls a social network, X. He also controls an artificial intelligence company, xAI. And the second one buys the first [F049].
+NARRATOR (calm): Now, the second time. March 2025 [F049].
+NARRATOR (calm): Musk controls a social network, X. He also controls an artificial intelligence company, xAI. And xAI buys X [F049].
 NARRATOR (irony): "Thirty-three billion?" [F049]
 NARRATOR (calm): He changes chairs.
 NARRATOR (irony): "Sold."
@@ -151,10 +151,10 @@ NARRATOR (irony): And this time, nobody moves his chair.
 > show: the X sign goes into the xAI box, the xAI box goes into a rocket-shaped case; Musk carries it himself and feels the weight; PACE lively
 > sound: boxes, a case clicking shut
 
-NARRATOR (calm): Less than a year later, xAI, which has just swallowed X, gets swallowed too. By SpaceX [F050].
-NARRATOR (reveal): The price: $250 billion [F050]. Reuters calls it the biggest takeover ever [F051].
+NARRATOR (calm): The third time comes less than a year later. xAI, which has just swallowed X, gets swallowed too. By SpaceX [F050].
+NARRATOR (reveal): The price, a source tells Reuters, is $250 billion [F050]. Reuters calls it the biggest takeover ever [F051].
 NARRATOR (calm): And once again, both companies are private [F069] [F071].
-NARRATOR (tension): Three deals, three wins. Only the big one is left.
+NARRATOR (tension): Three deals, three wins. One company is still missing: Tesla.
 
 ### B05.02 · The party
 > where: a stock exchange floor, a bell with a plaque: June 2026
@@ -185,6 +185,7 @@ NARRATOR (calm): To understand what happens next, forget rockets. Take a car.
 NARRATOR (calm): You bought it with friends, and you own a fifth of it. You want to sell it to a garage. And you own almost half of the garage.
 NARRATOR (question): So what's the right price?
 NARRATOR (calm): Too high, and your partners in the garage get ripped off. Too low, and your friends do.
+NARRATOR (tension): And whatever number you say, both sides will wonder which pocket you were thinking of. So before you name a price: whose money is it?
 
 ### B06.02 · Wait outside
 > where: the parking lot
@@ -234,14 +235,14 @@ NARRATOR (reveal): He can't talk. But he can say no.
 ### B07.03 · Forty-eight days
 > where: the same office; the date on the phone counts from 20 October to 7 December, then back
 > who: NARRATOR, CH01
-> intent: short flash-forward: the end is known, the reason is the price
+> intent: short flash-forward: the end is known, the reason is not
 > recon: yes
 > hook: no
 > show: the date runs forward, the light turns to winter; Musk puts down a sheet of paper; the date runs back
 > sound: soft ticks forward, then back
 
-NARRATOR (tension): In forty-eight days it'll be over [F001]. And one thing that will break it is already in that room. The price [F001].
-NARRATOR (calm): For now, a source tells Reuters that his little speech has made a mess of the process [F025].
+NARRATOR (tension): In forty-eight days, it'll be over [F001].
+NARRATOR (calm): But tonight it's still October. And a source tells Reuters that his little speech has made a mess of the process [F025].
 
 ## S08 · H · The scale
 ### B08.01 · Five people
@@ -268,9 +269,9 @@ NARRATOR (question): So it all fits in one line. How many SpaceX shares for one 
 > show: a hand puts one weight on the scale; it drops hard on one side; HOLD: everybody looks at it
 > sound: one heavy copper hit
 
-NARRATOR (calm): CNBC reports they discussed paying Tesla holders ten to thirty percent above the market price [F034]. That's called a premium. It's the little extra that gets people to say yes.
+NARRATOR (calm): CNBC, citing unnamed sources, reports a possible premium for Tesla holders: ten to thirty percent above the market price [F034]. It's the little extra that gets people to say yes.
 NARRATOR (irony): Little. At twenty percent, that extra is worth about $327 billion [F064].
-NARRATOR (tension): And it doesn't fall from the sky. In a deal paid in shares, every extra dollar for Tesla comes out of the other side.
+NARRATOR (tension): And it doesn't fall from the sky. In a deal paid in shares, a bigger slice for Tesla means a smaller slice for the other side. So, whose money is it?
 
 ### B08.03 · His own pocket
 > where: the glass wall between room and corridor
@@ -281,7 +282,7 @@ NARRATOR (tension): And it doesn't fall from the sky. In a deal paid in shares, 
 > show: the camera finds Musk behind the glass; his reflection sits right between the two pans of the scale
 > sound: muffled room
 
-NARRATOR (calm): And the biggest holder on that other side is Musk. Going from ten to thirty percent would have moved roughly $30 to $40 billion of paper value from him to other Tesla shareholders [F063].
+NARRATOR (calm): The biggest holder on the other side is Musk [F019]. Push that extra from ten percent to thirty, and roughly $30 to $40 billion, on paper, moves from him to other Tesla shareholders [F063].
 NARRATOR (calm): That's our own back-of-the-envelope math. It doesn't tell you what he wanted.
 NARRATOR (reveal): But it tells you why nobody could let him hold the scale.
 
@@ -298,9 +299,9 @@ NARRATOR (reveal): But it tells you why nobody could let him hold the scale.
 > sound: rain, chalk
 
 NARRATOR (calm): November goes by. And something slightly cruel happens.
-NARRATOR (calm): Outside, investors bet on the deal. So they buy Tesla [F037].
-NARRATOR (calm): On October twentieth, one Tesla share is worth about two and a half SpaceX shares. By early December, it's worth more than three [F036].
-NARRATOR (reveal): Look at what that does. The more people believe in the deal, the more Tesla costs. And the more Tesla costs, the harder the deal gets [F037].
+NARRATOR (calm): Outside, Bloomberg reports, investors bet on the deal. So they buy Tesla [F037].
+NARRATOR (calm): On October twentieth, one Tesla share is worth about two and a half SpaceX shares. By early December, it's worth more than three [F036]. Tesla went up, and SpaceX went down [F036].
+NARRATOR (reveal): Look at what that does. The more people believe in the deal, the more Tesla costs. And remember, the little extra goes on top of that. According to that same report, it complicated the talks [F037].
 NARRATOR (irony): Hope ran up the bill.
 
 ### B09.02 · Better together
@@ -326,9 +327,9 @@ NARRATOR (irony): Musk, meanwhile, still says it in public. The two would probab
 > sound: big empty room, one small click
 
 NARRATOR (calm): And even with a price, there was one more step. A high one.
-NARRATOR (calm): At SpaceX, right after it went public, Musk had more than eighty percent of the votes [F020]. At Tesla, he has about a fifth [F018].
-NARRATOR (tension): And Tesla needed a yes from more than half of all its shares. Not half of the votes cast. Half of everything [F021].
-NARRATOR (irony): So if you forget to vote, you voted no. If you slept through it, you voted no [F021].
+NARRATOR (calm): Owning isn't the same as voting. Musk owns just under half of SpaceX [F019]. But right after it went public, he had more than eighty percent of the votes [F020]. At Tesla, he has about a fifth [F018].
+NARRATOR (tension): So one side was almost his to decide. The other wasn't. And Tesla would have needed a yes from more than half of all its shares. Not half of the votes cast. Half of everything [F021].
+NARRATOR (irony): Forget to vote? That's a no. Sleep through it? Also a no [F021].
 
 ### B10.02 · Thirty-nine
 > where: the theatre
@@ -340,7 +341,7 @@ NARRATOR (irony): So if you forget to vote, you voted no. If you slept through i
 > sound: seat lamps, soft
 
 NARRATOR (calm): A year earlier, a proposal backed by Tesla's own board got the support of only thirty-nine percent of all shares [F065].
-NARRATOR (calm): Even Musk called that vote a high hurdle [F023].
+NARRATOR (calm): Even Musk called the merger vote a high hurdle [F023].
 
 ## S11 · K · The map
 ### B11.01 · What nobody proved
@@ -352,10 +353,8 @@ NARRATOR (calm): Even Musk called that vote a high hurdle [F023].
 > show: the camera goes from one pin to the other; then a hand puts the map in a drawer
 > sound: drawer
 
-NARRATOR (calm): There's also a question the press kept asking. Neither company blamed it [F043].
-NARRATOR (calm): One analyst says more than half of all Teslas come out of Shanghai [F042]. And about a fifth of SpaceX's sales go to the US government [F041].
-NARRATOR (calm): In July, the Wall Street Journal wrote that Tesla was thinking of splitting off its China business [F039]. Musk denied it [F040].
-NARRATOR (calm): Did it matter? Some analysts think so [F066]. Nobody has proved it. So it goes in the drawer, and we go back.
+NARRATOR (calm): The press kept asking about China. More than half of all Teslas come out of Shanghai, one analyst says [F042]. And about a fifth of SpaceX's sales go to the US government [F041].
+NARRATOR (calm): Did it matter? Analysts at one bank think it's possible [F066]. Neither company blamed it [F043]. Nobody has proved it. So, in the drawer.
 
 ## S12 · L · The meeting
 ### B12.01 · No guarantee
@@ -393,11 +392,11 @@ NARRATOR (tension): Four days left.
 > recon: yes
 > hook: no
 > silence: 3
-> show: the same slow move as the opening, the other way; the five are standing, nobody talks; one folder closes, then the other; HOLD
-> sound: two folders, then three seconds of room tone
+> show: the same slow move as the opening, the other way; the five are standing, nobody talks; they close the two unlabelled folders together; HOLD
+> sound: folders, then three seconds of room tone
 
-NARRATOR (calm): And here we are again. A Monday morning, before the market opens. Two short filings.
-NARRATOR (reveal): No agreement on the terms. The price is one of them [F001] [F002].
+NARRATOR (calm): And here we are again. A Monday morning, before the market opens. Two short filings [F075].
+NARRATOR (reveal): They couldn't agree on the terms. And one of those terms was the price [F001] [F002].
 
 ### B13.02 · What we don't know
 > where: the room's screen, then the two closed folders
@@ -426,7 +425,7 @@ NARRATOR (question): So why not the fourth time?
 NARRATOR (calm): The first time, there were shareholders to win over. He got involved, and it ended in court [F046] [F048].
 NARRATOR (calm): The second and the third, the companies were private. Far from the market [F069] [F071].
 NARRATOR (tension): The fourth time, there was a crowd on each side, two prices moving every day, and billions to take from one pocket and put in the other.
-NARRATOR (reveal): So they closed the door. And behind that door, nobody found the price [F001].
+NARRATOR (reveal): So they closed the door. And behind that door, nobody agreed on the terms. Starting with the price [F001] [F002].
 
 ### B14.02 · The door
 > where: the corridor and the closed door
@@ -438,8 +437,8 @@ NARRATOR (reveal): So they closed the door. And behind that door, nobody found t
 > show: Musk looks at the door; HOLD
 > sound: corridor
 
-NARRATOR (irony): Not everyone believes in that door. "No one is under any illusions: this is his company," one anonymous source told the Financial Times [F067].
-NARRATOR (calm): Maybe. But look at the result. On paper, he could say no on his own [F016]. Nothing public shows that he did [F003].
+NARRATOR (irony): And how solid was that door? Talking about who would pick the bosses after a merger, one anonymous source told the Financial Times: "No one is under any illusions: this is his company." [F067]
+NARRATOR (calm): But look at the result. On paper, he could say no on his own [F016]. The filings don't say that he did [F003].
 NARRATOR (reveal): What he couldn't do on his own was say yes. His power, on both sides, is what put him outside.
 
 ### B14.03 · That Elon guy
@@ -453,7 +452,7 @@ NARRATOR (reveal): What he couldn't do on his own was say yes. His power, on bot
 > beat L14.03.02: CH01 mimes it (male line)
 > sound: phone keys, one notification
 
-NARRATOR (calm): More than fourteen hours after the news [F058], somebody on X has an idea. Put the CEOs of both companies in the same room to hash this out [F059].
+NARRATOR (calm): Then somebody on X has an idea. Put the CEOs of both companies in the same room to hash this out [F059]. More than fourteen hours after the news, Musk answers [F058].
 NARRATOR (irony): "That Elon guy is really difficult to deal with." [F058]
 
 ### B14.04 · A fifth table
@@ -465,5 +464,5 @@ NARRATOR (irony): "That Elon guy is really difficult to deal with." [F058]
 > show: Musk stands up, folds his chair under his arm and keeps it; the camera stays on the table and the empty fourth frame
 > sound: chair folding, steps, room tone
 
-NARRATOR (calm): For now, the two companies are still building a chip plant together [F057]. Tesla still owns a piece of SpaceX [F054]. And at least one analyst thinks a deal could happen one day [F061].
-NARRATOR (hook): So maybe there'll be another table. And the question on it will be the same. Whose money is it?
+NARRATOR (calm): For now, the two companies are still building a chip plant together [F057].
+NARRATOR (hook): So maybe there'll be another table. And the same question on it. Whose money is it?
