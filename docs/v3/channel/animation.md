@@ -72,6 +72,11 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 - Objects never travel alone: someone carries, hands over, takes the weight (lean, small settle).
 - Replaces the "Faster" default above; gags stay for the funny moments.
 
+## Talks, sets, text from 008 (D-126; example `src/review/Step2.tsx`, `R2-N`)
+- **Talk**: group people at different depths, never a line facing us; one gesture each, on their line; listeners look at the speaker. Wide to place them, then the camera closer to who speaks.
+- **Set**: one illustrated image per important place (D-113; `wd-image gen`, about 5 free images a day shared by all sessions, or Franco in Gemini), right for the place and date, with open floor in front. Characters in a `<Layer>` over it, set at depth ≈ 0.92, soft shadows; feet never on furniture. No sunburst in place of a real place.
+- **Text**: names, dates, figures on a wall, sign, screen or object of the set; bubbles small, near the speaker, whole in the frame.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.
