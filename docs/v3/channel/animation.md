@@ -84,6 +84,9 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 ## Time passing from 008 (D-128)
 A jump of several years: the year counts on a board, sign or calendar of the set, on the narrator's words; seasons and light change without flashes; one thing tied to the story grows or appears (a real change, or clearly only an illustration). The character stays still. Example: `src/review/Step4.tsx`, from 4.6 s.
 
+## Guests in front, main characters behind, from 008 (D-129)
+Party, conference, office, street: two anonymous people (`anon`) talk in front, large and sharp (gestures, small bubbles); the main characters are in the gap behind them, slightly blurred. When the narrator names them: one eased move of about 1.4 s (zoom about x1.5), the blur passes to the guests, who leave by the edges; then the main characters act. Once or twice per video (proposal). Example: `src/review/Step5.tsx`.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.
