@@ -82,6 +82,8 @@ export const CARI: Record<string, Cari> = {
   'hiroo-kinoshita': {face: PEAR, head: [1.12, 1.08], hair: [1.05, 1.22], nose: 'wide', noseK: 1.05, ears: 1.15, brow: 1.6, eye: 0.92, cheeks: 0.2},
   // long face, strong jaw, short brown hair, thin smile with creases
   'christophe-fouquet': {face: LONG_THIN, head: [1.05, 1.2], hair: [1.02, 1.16], nose: 'long', noseK: 1.25, ears: 1.35, brow: 1.45, eye: 0.92, creases: true, cheeks: 0.15},
+  // short blonde hair with a swept fringe, round soft face, gold earrings, calm half-smile
+  'robyn-denholm': {head: [1.08, 1.08], hair: [1.05, 1.12], nose: 'round', noseK: 0.95, lashes: true, earrings: '#e0a92e', ears: 0, brow: 1.15, browsKind: {weight: 5, color: '#8a6237'}, eye: 0.95, creases: true, cheeks: 0.32},
   'seabury-stanton': {face: LONG_THIN, head: [1.04, 1.22], hair: [1, 1.12], nose: 'long', noseK: 1.4, ears: 1.25, brow: 1.7, browsKind: {weight: 7, color: '#eeeeee'}, cheeks: 0.12},
 };
 

@@ -19,12 +19,12 @@
 
 ## Open for Franco
 0. The voice, sent to him on 2026-12-25: no answer yet.
-1. Robyn Denholm: « Créer Denholm » (N0021). Draw her from the description, then show him the sheet.
+1. Robyn Denholm: « Créer Denholm » (N0021). Drawn (`robyn-denholm`, short hair as on a public photo), sheet sent to him on 2026-12-25: waiting for his OK.
 2. Gate P: pick a thumbnail once B1-B3 exist.
 
 ## Next step
 1. Session C 2, reminder at 00:10 UTC on 26 December: thumbnails B1-B3 (`07_publish/thumbnails/prompts/`), "NO DEAL" set in code, 160 px check, show him the three.
-2. Then the animatic session (C 3): block C step 3, on `words.json` and `blocks.json`; put `04_audio/voice.wav` from Drive in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored). Style: D-125 to D-129 (`animation.md`); leave the list of events for sound (D-130). Denholm is in S08 and S12: draw her in the base first (`characters.md`, public photos checked), show him the sheet.
+2. Then the animatic session (C 3): block C step 3, on `words.json` and `blocks.json`; put `04_audio/voice.wav` from Drive in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored). Style: D-125 to D-129 (`animation.md`); leave the list of events for sound (D-130). Denholm is in S08 and S12: in the base as `robyn-denholm`; on his OK set `status: "franco_ok"` in `characters.json`.
 3. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/place.py` again.
 
 ## Watch

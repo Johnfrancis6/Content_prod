@@ -66,6 +66,11 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
       };
     case 'crop': // short hair, fringe in small uneven locks (Kinoshita, Fouquet; 007)
       return {front: <>{P('M82 176 Q70 96 112 68 Q150 38 214 46 Q300 46 318 108 Q324 140 318 176 Q308 160 304 134 Q290 128 280 106 Q264 122 246 102 Q232 120 212 100 Q196 118 176 100 Q160 120 142 104 Q128 126 106 122 Q98 150 82 176Z', c, 6)}{L('M130 84 Q172 58 222 64 M196 82 Q244 64 288 88', 4.5, shade(c, 1.6))}</>};
+    case 'pixie': // short, full on top, fringe swept to the viewer's left over the brow (Robyn Denholm, 008)
+      return {
+        back: P('M72 200 Q46 60 196 44 Q352 40 328 194 Q324 220 304 228 L96 228 Q78 222 72 200Z', c, 6),
+        front: <>{P('M76 192 Q54 94 120 58 Q190 22 270 48 Q338 76 324 186 Q312 178 306 152 Q298 116 262 88 Q246 112 204 122 Q156 132 126 132 Q106 150 100 184 Q90 200 76 192Z', c, 6)}{L('M262 88 Q238 74 206 74 M244 98 Q190 98 130 120 M216 58 Q148 60 104 112 M278 72 Q304 96 312 136', 4.5, shade(c, 0.8))}</>,
+      };
     case 'buzz':
       return {front: P('M84 150 Q90 60 200 58 Q310 60 316 150 Q290 104 200 100 Q110 104 84 150Z', c, 0, {opacity: 0.85})};
   }

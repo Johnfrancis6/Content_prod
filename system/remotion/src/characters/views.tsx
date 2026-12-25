@@ -21,7 +21,8 @@ export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; 
   // styles whose front drawing does not turn: their own side view
   const own = def.hair.style === 'receding' ? P('M80 204 Q62 112 124 78 Q160 62 200 78 Q178 112 182 152 Q158 160 150 214 Q108 228 80 204Z', def.hair.color, 6)
     : def.hair.style === 'long' ? P('M284 104 Q246 46 164 54 Q72 64 66 180 Q50 256 62 322 Q102 344 144 318 Q166 262 168 214 Q178 162 220 136 Q256 122 284 104Z', def.hair.color, 6)
-    : def.hair.style === 'crop' ? P('M298 112 Q282 48 190 48 Q84 52 76 150 Q72 206 96 236 Q124 244 142 222 Q140 190 156 166 Q176 166 184 150 Q186 124 206 118 Q222 130 236 112 Q250 126 264 108 Q280 122 298 112Z', def.hair.color, 6) : null;
+    : def.hair.style === 'crop' ? P('M298 112 Q282 48 190 48 Q84 52 76 150 Q72 206 96 236 Q124 244 142 222 Q140 190 156 166 Q176 166 184 150 Q186 124 206 118 Q222 130 236 112 Q250 126 264 108 Q280 122 298 112Z', def.hair.color, 6)
+    : def.hair.style === 'pixie' ? <>{P('M300 134 Q304 44 196 40 Q78 42 66 140 Q62 200 92 238 Q124 246 144 224 Q150 206 152 178 Q166 152 186 166 Q200 176 204 150 Q256 152 300 134Z', def.hair.color, 6)}{L('M94 150 Q120 78 206 72 M128 160 Q160 104 262 104', 4.5, shade(def.hair.color, 0.8))}</> : null;
   const ex0 = 274 + 4 * look, ey = FACE.eyeY;
   const mx = 284, my = FACE.mouthY + (def.beard === 'full' ? 20 : 0);
   return (
@@ -34,7 +35,7 @@ export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; 
       {def.beard === 'stubble' && P('M190 224 Q214 292 268 292 Q310 284 316 230 Q296 262 262 264 Q220 262 190 224Z', shade(def.skin, 0.82))}
       {def.beard === 'moustache' && P(`M${mx - 18} ${FACE.mouthY - 10} Q${mx + 8} ${FACE.mouthY - 26} ${mx + 26} ${FACE.mouthY - 10} Q${mx + 4} ${FACE.mouthY - 16} ${mx - 18} ${FACE.mouthY - 10}Z`, def.hair.color, 4)}
       {/* look sticker3: hair down to the nape, so the back of the skull is covered */}
-      {c && !['bald', 'buzz', 'bob', 'receding', 'long'].includes(def.hair.style) && P('M236 84 Q110 34 76 130 Q66 196 96 240 Q124 246 146 226 Q140 196 154 166 Q172 122 236 108Z', def.hair.color, 6)}
+      {c && !['bald', 'buzz', 'bob', 'receding', 'long', 'pixie'].includes(def.hair.style) && P('M236 84 Q110 34 76 130 Q66 196 96 240 Q124 246 146 226 Q140 196 154 166 Q172 122 236 108Z', def.hair.color, 6)}
       {own}
       {def.hair.style !== 'long' && ear(166, def.skin)}
       <g transform={c ? `translate(-30 0) ${about(c.hair[0], c.hair[1], 200, 150)}` : 'translate(-30 0)'}>{!own && hair.front}</g>
@@ -58,6 +59,7 @@ export const BackHead: React.FC<{def: CharacterDef}> = ({def}) => {
     : st === 'bob' ? P('M66 190 Q50 46 200 50 Q350 46 334 190 L338 262 L62 262 Z', def.hair.color, 6)
     : st === 'receding' ? P('M84 226 Q74 130 118 108 Q200 132 282 108 Q326 130 316 226 Q300 250 200 254 Q100 250 84 226Z', def.hair.color, 5)
     : st === 'long' ? P('M74 176 Q54 40 200 44 Q346 40 326 176 Q350 250 338 322 Q200 352 62 322 Q50 250 74 176Z', def.hair.color, 6)
+    : st === 'pixie' ? P('M72 206 Q46 60 196 44 Q352 40 328 206 Q312 244 262 246 L236 262 Q200 270 164 262 L138 246 Q88 244 72 206Z', def.hair.color, 6)
     : st === 'curly' ? <g transform="translate(0 6)">{hair.front}</g>
     : st === 'tousled' ? <>{hair.front}{P('M88 150 Q84 206 96 226 Q112 220 122 240 Q140 228 156 248 Q176 232 196 250 Q216 232 238 248 Q256 228 276 240 Q288 220 304 226 Q316 206 312 150 Q300 110 200 104 Q100 110 88 150Z', def.hair.color)}{L('M88 178 Q86 210 96 226 Q112 220 122 240 Q140 228 156 248 Q176 232 196 250 Q216 232 238 248 Q256 228 276 240 Q288 220 304 226 Q314 210 312 178', 6)}{L('M130 130 Q126 176 138 206 M186 124 Q178 176 188 214 M242 126 Q252 172 240 210', 4.5, shade(def.hair.color, 1.7))}</>
     : P('M84 214 Q70 60 200 54 Q330 60 316 214 Q300 244 200 250 Q100 244 84 214Z', def.hair.color, st === 'buzz' ? 0 : 6, st === 'buzz' ? {opacity: 0.85} : {});

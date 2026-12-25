@@ -1,7 +1,7 @@
 {
  "version": "2.1",
  "style": "sticker v3 (Franco's pick, 2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands; coded in system/remotion/src/characters/",
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "look_note": "2.0 (D-114): from 005 characters are drawn with look sticker2 (big white eyes with pupils, crisp outline x0.85, hands x0.65); 003-004 use look sticker (1.2). 2.1 (D-116): from 006, look sticker3 (stronger caricature, caricature.tsx); 005 keeps sticker2 (2.0). The data below is shared by both looks.",
  "characters": [
   {
@@ -666,6 +666,29 @@
    "default_expr": "neutral",
    "status": "franco_ok",
    "approved": "007 V2 ('Valider et faire un jet', 2026-12-24), sheet « Dessins et scènes OK » 2026-12-24",
+   "voice": null
+  },
+  {
+   "id": "robyn-denholm",
+   "name": "Robyn Denholm",
+   "role": "real",
+   "real_person": true,
+   "description": "Robyn Denholm, Tesla's chair, caricature: fair skin, short blonde hair with a fringe swept to one side (from a public 2018 conference photo; the V2 text said shoulder-length), round face, small gold earrings, calm half-smile; dark blazer over a teal top. Props: microphone or folder.",
+   "skin": "#f7d3bb",
+   "head": "round",
+   "hair": {
+    "style": "pixie",
+    "color": "#dcab5a"
+   },
+   "outfit": {
+    "kind": "suit",
+    "color": "#1f2a3c",
+    "shirt": "#3b8fb0"
+   },
+   "default_expr": "happy",
+   "default_prop": "mic",
+   "status": "described",
+   "approved": "description 008 (« Créer Denholm », 2026-12-25); sheet: waiting for Franco",
    "voice": null
   }
  ],

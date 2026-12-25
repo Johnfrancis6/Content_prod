@@ -28,7 +28,7 @@ export const CharactersRoot: React.FC = () => (
       <Still key={`s2-${c.id}`} id={`CastSheetS2-${c.id}`} component={CastSheet as any} defaultProps={{id: c.id, look: 'sticker2'}} width={1920} height={1080} />
     ))}
     {/* stronger caricature, study 2026-12-22 (look sticker3, waiting for Franco's OK) */}
-    {([['1', ['jensen-huang', 'donald-trump', 'engineer']], ['2', ['warren-buffett', 'founder', 'investor']], ['3', ['sam-altman', 'ilya-sutskever', 'sarah-friar']], ['4', ['cn-engineer', 'hiroo-kinoshita', 'christophe-fouquet']]] as [string, string[]][]).map(([n, ids]) => (
+    {([['1', ['jensen-huang', 'donald-trump', 'engineer']], ['2', ['warren-buffett', 'founder', 'investor']], ['3', ['sam-altman', 'ilya-sutskever', 'sarah-friar']], ['4', ['cn-engineer', 'hiroo-kinoshita', 'christophe-fouquet']], ['5', ['robyn-denholm']]] as [string, string[]][]).map(([n, ids]) => (
       <Still key={n} id={`CaricatureViews${n}`} component={CaricatureViews as any} defaultProps={{ids}} width={1920} height={1080} />
     ))}
     {([['1', ['jensen-huang', 'donald-trump', 'elon-musk', 'warren-buffett', 'tim-cook']], ['2', ['blase', 'founder', 'ceo', 'investor', 'engineer', 'journalist']], ['3', ['colette-kress', 'harvey-jones', 'chris-malachowsky', 'curtis-priem', 'seabury-stanton']]] as [string, string[]][]).map(([n, ids]) => (
