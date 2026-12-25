@@ -28,7 +28,7 @@
 Generate B1-B3, add NO DEAL in code, show him. Apply his script corrections; then block C (English script, fact-check).
 
 ## Watch
-- 2D style is being settled in another session (« Revue du style d'animation », opened at Franco's request, 2026-12-25). Before any drawing or animation, read what it recorded in `docs/DECISIONS.md` and `docs/v3/channel/animation.md`.
+- 2D style: D-125 (calm bodies, camera moves) and D-126 (acted talks, illustrated sets, text in the set); `animation.md`, examples `src/review/Step1.tsx`, `Step2.tsx`. Sets: `02_story/places.md`.
 - Say within 30 seconds that Musk was barred and two committees negotiated (title honesty).
 - Never say or show: a record loss for Tesla (23 July 2026 was bigger), who walked away, the price gap, China as the cause, that Musk used his veto.
 - Musk's stakes: about a fifth of Tesla, just under half of SpaceX (different counting bases), about 82 percent of SpaceX votes. CBC's 11 percent is an outlier.
