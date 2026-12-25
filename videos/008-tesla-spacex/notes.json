@@ -166,5 +166,19 @@
   "evidence": "this session 2026-12-25",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0013",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "look of the video",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25, after seeing the three Blender trials: 'on reste en 02D . ouvre une ouvelle session Pour la suite .'",
+  "status": "closed",
+  "resolution": "008 stays in 2D (Remotion), no Blender shot. The trials stay in 06_tests/ as an archive. He gave no verdict on V1 nor on the thumbnail in this message.",
+  "evidence": "block A session 1, 2026-12-25",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
