@@ -2,7 +2,7 @@
 
 Asked by Franco (2026-12-25, coordination session): « je  veux que tu ouvre une scene pour  qu'on fasse une revue sur  le  style d'animations et si  possible modifier certains style de  design . Il peut me proposer un  plan d'audit .  de plus  les preview doivent prendre peut de ressources  et me permettre des trancher de la qualiter de  l'animation ». First user: 008-tesla-spacex (block C).
 
-Status: plan approved (Franco, 2026-12-25: « OK pour le plan »). **Step 1 shown, waiting for his choice.** No style choice recorded. 006 and 007 are material only, not modified. Files on Drive: `MEDIA.md`.
+Status: plan approved (Franco, 2026-12-25: « OK pour le plan »). **Step 1: version C (D-125).** He also asked to save tokens: fewer versions, short texts. 006 and 007 are material only, not modified. Files on Drive: `MEDIA.md`.
 
 ## Findings (finals of 006 and 007)
 Measured from `animatic.json` or the rendered finals; "seen" = read on frames.

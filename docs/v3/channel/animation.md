@@ -66,6 +66,12 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 - **Crowd lives but stays quiet**: breathing, blinks, one shared small action; no gesture stronger than the main one.
 - **Few objects, each with a role**: about 1–3 active objects per shot; the key one has the strongest colour.
 
+## Movement from 008 (D-125; example `src/review/Step1.tsx`, `R1-C`)
+- Bodies calm: no slide, no hop to show who speaks, no idle gesture. Breathing, blinks, looks, and the one action of the shot.
+- The camera carries the movement: one continuous move that follows the action, rather than a cut.
+- Objects never travel alone: someone carries, hands over, takes the weight (lean, small settle).
+- Replaces the "Faster" default above; gags stay for the funny moments.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.
