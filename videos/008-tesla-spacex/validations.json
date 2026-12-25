@@ -1,1 +1,31 @@
-[]
+[
+ {
+  "gate": "V1",
+  "date": "2026-12-25",
+  "verdict": "approved",
+  "versions": {
+   "facts": 4
+  },
+  "franco_notes": [
+   "Story 'note 4/5', full verdict kept for after the script (N0017); then 'Créer Denholm. je valide le script.' (2026-12-25, block C session 1, on script v2). Read as the full verdict he had postponed. Angle 2 with part of angle 3 (N0015). Minutes not given."
+  ],
+  "notes_decided": [
+   "N0015",
+   "N0017"
+  ],
+  "scores": []
+ },
+ {
+  "gate": "V2",
+  "date": "2026-12-25",
+  "verdict": "approved",
+  "versions": {
+   "script": 2
+  },
+  "franco_notes": [
+   "'Créer Denholm. je valide le script.' (2026-12-25, block C session 1, on script v2). Read as covering story line and cast: the script replaces the synopsis, Denholm approved as described in cast.json. Score, sentence and minutes not given."
+  ],
+  "notes_decided": [],
+  "scores": []
+ }
+]

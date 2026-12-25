@@ -1,7 +1,7 @@
 # 008-tesla-spacex — handover (block C session 1 done: script v2, 2026-12-25)
 
 ## Franco's words (copy into every handover)
-- 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). He gave no V1/V2 verdict: `validations.json` stays empty, never fill it for him.
+- 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). Later: « Créer Denholm. je valide le script. » (N0022): V1 and V2 recorded; gate P is not.
 - Story « note 4/5 » (N0017); ellipses, flash-forwards; dynamic but calmer, take time on discussions and key scenes.
 - Angle 2, part of angle 3 in some chapters; scenes like real studio shots, drawn; the camera moves; narration less stiff (N0015, N0016).
 - 2D only, no Blender shot (N0013). No paid tool.
@@ -18,6 +18,7 @@
 2. Gate P: pick a thumbnail once B1-B3 exist.
 
 ## Next step (block C session 2)
+0. Robyn Denholm: approved, draw her in the base (`characters.md`), then show him the sheet.
 1. Voice, English, on script v2: method of `videos/007-asml/04_audio/` (`make_voice.py`, `rhythm.py`, `word_times.py`), voices `channel/voices/VOICES.md` (narrator by tone; male lines lowered; CH02 female EN). Whisper check (E6). Keep the `silence` values: Franco wants held moments. Hook question said by 30 s (E5).
 2. Then the French track from `script_fr.md` v2 (says "vous").
 3. After 00:00 UTC on 26 December: thumbnails B1-B3 (`07_publish/thumbnails/prompts/`), "NO DEAL" set in code, 160 px check, show him.

@@ -292,5 +292,19 @@
   "evidence": "block C session 1, 2026-12-25",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0022",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "script v2, Robyn Denholm",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-25: 'Créer Denholm. je valide le script.'",
+  "status": "closed",
+  "resolution": "Script v2 approved. Denholm may be drawn from her cast.json description (check public photos first), then show him the sheet. Thumbnail still open.",
+  "evidence": "block C session 1, 2026-12-25",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
