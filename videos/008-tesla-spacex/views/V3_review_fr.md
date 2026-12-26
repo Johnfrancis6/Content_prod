@@ -1,39 +1,31 @@
-# 008-tesla-spacex · V3 : l'animatique, à valider
+# 008-tesla-spacex · V3 : l'animatique version 2, à valider
 
-## À regarder
-- **Animatique v1** (9 min 25 s, 540p, voix anglaise, sans musique ni bruitages) : [voir sur Drive](https://drive.google.com/file/d/1uVDl_jiUIR9gLWciVVN6La0zcsmh9NbI/view)
-- En haut à gauche : la scène et le minutage. Pour une remarque, donne le minutage (ex. « 4:43, trop long »).
-- Le script v2, que tu as validé, n'a pas changé.
+- **Animatique v2** (9 min 53 s, 540p, voix anglaise, musiques et bruitages provisoires) : [voir sur Drive](LINK)
+- **Voix française v3** : [écouter](LINKFR)
+- Pour une remarque, donne le minutage, écrit en haut à gauche. La version 1 : `V3_review_v1_fr.md`.
 
-## Provisoire dans cette version
-- **Les décors** sont dessinés en code. Les décors illustrés les remplaceront dans l'image finale (textes : `05_production/prompts/decors_gemini_fr.md`).
-- **Robyn Denholm** apparaît à 4:25, 7:14 et 7:43, avec le dessin de la fiche que tu n'as pas encore validée.
-- **La voix** est la version 1, que tu n'as pas encore validée non plus.
+## Ce qui est nouveau
+| Minutage | Nouveau |
+|---|---|
+| 0:06 | 3D : la liaison entre les deux immeubles casse |
+| 0:27 | Les deux dernières questions du hook : Musk derrière la porte, puis l'argent sur la table |
+| 0:33 | « Pour comprendre, il faut remonter dix ans » ; question du chapitre 1 à 0:40 |
+| 0:42 | Appel 1 : l'étudiant (5,8 s) |
+| 1:44 | 3D : la chaise vide, tirée en arrière au tribunal |
+| 3:57 | Le couloir, plus vif : trois petites mines sur le bureau, puis deux marionnettes qui se parlent |
+| 6:51 | 3D : la salle du vote |
+| 7:09 | Relance : « Il fallait donc un prix qui convainque beaucoup de monde. » |
+| 7:32 | Appel 2 : le bouton, puis la chaîne avec +1 (4,8 s) |
+| 7:58 | Fin de la réunion plus vive : les téléphones s'allument, « plus que quatre jours » |
+| 9:48 | Appel 3 : cloche, like, partage (4 s) |
+| Partout | Répliques d'hommes refaites, sans l'outil qui doublait la voix ; 4 musiques du catalogue |
 
-## Comment c'est monté
-Corps calmes, la caméra fait le mouvement (D-125) ; les objets sont portés ou font partie du décor ; dates et chiffres sur les objets. Une seule table tout du long, et la place de la chaise de Musk.
+## Changé par rapport à ce que tu as vu
+- La phrase de relance. « Réveiller tout le monde » était inexact : 73,6 % des actions avaient voté.
 
-| Scène | Début | Ce qu'on voit |
-|---|---|---|
-| 1 Accroche | 0:00 | Musk face à Musk ; il tire deux immeubles, les chaînes cassent ; deux dossiers se ferment ; le 4e cadre est vide |
-| 2 Première fois | 0:28 | Le calendrier remonte à 2016 ; les cousins, le stylo ; la longue poignée de main |
-| 3 Tribunal | 1:02 | La photo de la poignée de main devient une preuve ; un huissier recule sa chaise |
-| 4 Deuxième fois | 1:34 | Deux fauteuils, un seul homme ; les chaises vides |
-| 5 Troisième fois | 2:05 | X dans xAI, xAI dans la fusée ; la cloche, la foule qui entre |
-| 6 À qui est l'argent | 2:48 | La voiture, le garage, le prix qui monte et descend ; le panneau devient SpaceX |
-| 7 Couloir | 3:34 | L'appel du 20 octobre ; la porte se ferme au loin ; sa chaise est dans le couloir |
-| 8 Balance | 4:25 | Les cinq, la balance en cuivre, le poids qui tombe ; Musk derrière la vitre |
-| 9 Novembre | 5:32 | Feuilles, pluie, tasses ; l'ardoise passe de 2,53 à 3,11 |
-| 10 Vote | 6:14 | Deux urnes ; un siège vide lève « NO » ; 39 % des sièges s'allument |
-| 11 Carte | 6:55 | Deux épingles, puis le tiroir |
-| 12 Assemblée | 7:13 | Denholm au pupitre ; la salle se vide |
-| 13 Retour | 7:43 | Le mouvement du début, à l'envers ; les deux dossiers |
-| 14 La chaise | 8:09 | 2016, 2025, 2026 et le couloir d'un seul mouvement ; le téléphone ; le cadre vide |
+## Contrôles
+- Test du hook par un lecteur neuf : il a compris qui, ce qui est étrange, et la question principale. Il trouve une question de trop : « Comment l'homme le plus puissant de la pièce s'est-il retrouvé dehors ? » (3 s). Il hésiterait à partir au moment de l'appel 1.
+- Phrases nouvelles vérifiées par rapport à nos faits. Voix vérifiées par transcription automatique ; personne ne les a encore écoutées.
 
-## Mes choix, gardés si tu ne dis rien
-1. Les cinq administrateurs : Denholm seule est en couleur, les quatre autres en noir et blanc.
-2. Les panneaux « NO » et « YES » : il peut lever NON ; le OUI reste derrière la porte. On ne dit jamais qu'il a dit non.
-3. Notre estimation de 30 à 40 milliards est écrite sur une enveloppe, avec « our estimate ».
-
-## Ce que j'attends de toi
-Ton verdict, une note de 1 à 5, une phrase, et les minutages à changer. L'accroche est-elle claire en 30 secondes ?
+## Provisoire
+Décors dessinés en code (les décors illustrés viendront après ta validation), dessin de Robyn Denholm, mixage du son, sans ambiances.
