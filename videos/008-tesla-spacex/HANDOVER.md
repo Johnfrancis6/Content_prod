@@ -1,4 +1,4 @@
-# 008-tesla-spacex — handover (block C session 2: voice EN and FR done, 2026-12-25)
+# 008-tesla-spacex — handover (block C session 2 done: voice EN and FR, Denholm drawn, 2026-12-26)
 
 ## Franco's words (copy into every handover)
 - 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). Later: « Créer Denholm. je valide le script. » (N0022): V1 and V2 recorded; gate P is not.
@@ -23,8 +23,8 @@
 2. Gate P: pick a thumbnail once B1-B3 exist.
 
 ## Next step
-1. Session C 2, reminder at 00:10 UTC on 26 December: thumbnails B1-B3 (`07_publish/thumbnails/prompts/`), "NO DEAL" set in code, 160 px check, show him the three.
-2. Then the animatic session (C 3): block C step 3, on `words.json` and `blocks.json`; put `04_audio/voice.wav` from Drive in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored). Style: D-125 to D-129 (`animation.md`); leave the list of events for sound (D-130). Denholm is in S08 and S12: in the base as `robyn-denholm`; on his OK set `status: "franco_ok"` in `characters.json`.
+1. Thumbnails B1-B3: Cloudflare still refused at 00:10 and 01:01 UTC on 26 December (code 4006), although the quota was expected back at 00:00. Franco has the prompts for Gemini (`07_publish/thumbnails/gemini_fr.md`). Try `wd-image gen` again later in the day (`--out 07_publish/thumbnails/B<n>_raw.png --kind thumb`) or `wd-image import` his files; look at each, set "NO DEAL" (`title.js`), 160 px check, show him the three.
+2. The animatic, session C 3: block C step 3, on `words.json` and `blocks.json`; put `04_audio/voice.wav` from Drive in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored). Style: D-125 to D-129 (`animation.md`); leave the list of events for sound (D-130). Denholm is in S08 and S12: in the base as `robyn-denholm`; on his OK set `status: "franco_ok"` in `characters.json`.
 3. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/place.py` again.
 
 ## Watch
