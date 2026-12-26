@@ -362,5 +362,19 @@
   "evidence": "redesign session, 2026-12-26",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0027",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "look of the video",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-26, redesign session: « Valider le mélange 2D/3D », on the trial made on this video's hook.",
+  "status": "closed",
+  "resolution": "Replaces N0013 for 008: 2D stays the base, with 3 to 5 short 3D passages (D-136). Proposed to him: the link that breaks (hook), the empty chair, the shareholders' vote; exact passages chosen when 008 resumes.",
+  "evidence": "docs/v3/briefs/2d_3d_proposition_fr.md, 06_tests/blender/link3d.py",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

@@ -1,0 +1,21 @@
+# Les voix : proposition (26/12/2026, en attente de l'avis de Franco)
+
+Essais : Drive `channel/voices/trial_2026-12/` (`voix_essai.mp4`, `etudiant_avec_voix.mp4`). Code : `system/sound/voice_trial_2026-12/`.
+
+## Ce que j'ai mesuré sur les 25 clips
+- **Propres** : presque pas de bruit de fond. Aucun débruitage à faire.
+- **Volumes inégaux** : 10 dB d'écart entre le plus fort (−17) et le plus faible (−27, femme en anglais).
+- **Mélodie** : narrateur vivant (9 à 18 demi-tons) ; femme en français plus plate, surtout « émotion » (4).
+- `FEMALE_FR_calm` est une copie de « tension ».
+- Personne n'a écouté les clips ici : les mesures ne disent pas si une voix plaît.
+
+## La règle proposée
+1. **Nettoyage = tri et réglage, pas de nouvelles voix.** Même volume pour toutes les voix, même traitement léger. On garde le souffle et les petites hésitations : c'est ce qui garde la voix souple.
+2. **Narrateur, 7 tons** : calme, explique, amusé, tension, révélation, question, accroche. Le ton amusé revient souvent, jamais deux répliques de suite ; pas sur les passages graves.
+3. **Ton « conversation »** : le narrateur joue l'échange. Il pose les questions dans sa voix et baisse de 2 demi-tons pour les réponses. Court : 2 à 4 répliques. Les hommes seulement ; une femme garde la voix de femme (D-111).
+4. **Femme, 4 tons** : calme, tension, ironie, émotion. Elle dit toujours seulement les répliques de femmes.
+5. **Étudiant** : la voix du narrateur, 3 demi-tons plus haut (D-135).
+6. Mêmes règles en français.
+
+## À faire par Franco, plus tard et seulement s'il le veut
+Refaire `FEMALE_FR_calm` et `FEMALE_FR_emotion` dans ElevenLabs (textes : `channel/voices/references_fr.md` § 4).
