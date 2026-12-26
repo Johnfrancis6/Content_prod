@@ -1065,7 +1065,7 @@
  },
  {
   "path": "00_PUBLISH/shorts/shorts.txt",
-  "sha256": "4c2162fcd8528111bce3459eeeb92b9a401e54181c0652b71161000d539fbd80",
+  "sha256": "929125b465f63082ade963ac9d8cd64401c41542241bf9a283fa67d24dfd7679",
   "drive_id": "169xsRi6EccqGLLG5_62JaGwkvB9Lrk1x",
   "added": "2026-12-26",
   "by": "block D, package, final video and Shorts"
@@ -1081,6 +1081,13 @@
   "path": "00_PUBLISH/subtitles_fr.srt",
   "sha256": "83f18b2b18bf75d486d43963a93c6aa82066b65d46025c4c943419a2b9ef6b8e",
   "drive_id": "1ud9VEapPbQ096_Wx8z1YXgFEvE0nKRQk",
+  "added": "2026-12-26",
+  "by": "block D, package, final video and Shorts"
+ },
+ {
+  "path": "00_PUBLISH/textes_fr.md",
+  "sha256": "369f98c1bc5f0ea3a84aee20b4650f6da0325f7e23944c0dc9f8293bfeeb2501",
+  "drive_id": "1i8WrQLIgFFrNOzjYXIQN-UBK_mkeC5v7",
   "added": "2026-12-26",
   "by": "block D, package, final video and Shorts"
  },
