@@ -30,7 +30,9 @@ Lecture de l'agent (pas une preuve) : une seule idée, 2 ou 3 mots énormes, un 
 
 Vérité : n° 1, la vidéo dit clairement que personne ne sait qui a dit non en premier. N° 5, « environ 168 milliards », fait F005 ; ne jamais écrire « record ».
 
-## Titres, une par famille
+**26/12 : les 5 sont faites**, Drive `07_publish/thumbnails/thumb_N1.png` à `thumb_N5.png` (images 2 à 5 : Franco, Gemini). Netteté contrôlée, texte lisible en petit. Franco doit encore choisir les 3 à mettre en ligne. Le personnage de la n° 3 n'est pas l'étudiant de la photo de profil (homme plus âgé, dégarni) : à trancher par Franco.
+
+## Titres, un par famille
 - **Profil** : If You Own Tesla, This Deal Was About Your Money
 - **Recherche** : Tesla SpaceX Merger Explained: Why It Was Called Off (« explained » et « called off » sont proposés par la recherche YouTube, relevé le 26/12)
 - **Réponse à la miniature** : Elon Musk Lost a Deal With Himself
