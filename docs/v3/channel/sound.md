@@ -4,7 +4,7 @@ How a v3 video sounds and who does what. Built on the shot grammar of `docs/v3/c
 Code: `system/sound_v3/` (`plan_fr.py`, `mix_v3.py`). Lessons: `channel/sound_lessons.md` (read first). Research: `docs/v3/channel/sound_research_fr.md`.
 
 ## Who does what (D-105, 2026-12-20; replaces D-94/D-98 split)
-- **Music**: the **catalogue** chosen by Franco (D-137; Drive `channel/music/catalogue/`, `LIC-MUS-*`, `LIC-PIX-0002`, `-0004`): `1_calm`, `2_poised` (explaining), `3_playful` (+ `3_playful_alt` for another shade), `4_tension`, `5_drama` (30 s long: short passages, or a clean loop), energy/reveal still open. 3–4 per video, one per story turn, not one per scene; cut on reveals and impacts as below.
+- **Music**: the **catalogue** chosen by Franco (D-137; Drive `channel/music/catalogue/`, `LIC-MUS-*`, `LIC-PIX-0002`, `-0004`): `1_calm`, `2_poised` (explaining), `3_playful` (+ `3_playful_alt` for another shade), `4_tension`, `5_drama` (30 s long: short passages, or a clean loop), `6_energy` (energy, reveal). 3–4 per video, one per story turn, not one per scene; cut on reveals and impacts as below.
 - **Effects and ambiences**: the **agent finds and places them itself** (recorded sounds only, never code-made, D-98: Freesound CC0 or equivalent, licence read on each sound's own record). Light sound: a few necessary effects, playful ones on playful moments.
 - **No accept/refuse step**: Franco hears the sound at **V4** only; his remarks there go to `sound_lessons.md`.
 

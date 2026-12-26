@@ -40,7 +40,7 @@
 - New character: the description (before drawing), then the sheet (after).
 
 ## Voices and versions
-- From 004 (D-99): no per-character voice; from 2026-W52 (D-111) two voices per video: the narrator (narrates and explains alone) + a female voice for female characters' lines only (D-111 amended); male characters' lines by the narrator in a slightly lower tone; 004 keeps D-99. Until 003:
+- From 004 (D-99): no per-character voice; from 2026-W52 (D-111) two voices per video: the narrator (narrates and explains alone) + a female voice for female characters' lines only (D-111 amended); male characters' lines by the narrator, slightly higher (D-138); 004 keeps D-99. Until 003:
 - A recurring character keeps **its voice**: `voice` in `characters.json` (ref clip on Drive, engine, licence id, first video). The first video where it speaks fills it (after Franco's OK on the sample); later videos reuse it.
 - The base has a **version** (`characters.json` `version`, `BASE_VERSION`). The video's `cast.json` records `base_version` and the commit. Before committing any change to the characters' code, run `system/characters/check_sheets.py`: it must say `ok` for every sheet (an unchanged render gives 99 dB). A deliberate change of look: Franco's OK, version bump, `--update`.
 

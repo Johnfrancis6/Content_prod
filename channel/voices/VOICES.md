@@ -33,4 +33,8 @@ Distinction (median pitch): narrator EN ≈ 110–120 Hz, narrator FR ≈ 137–
 | `female_fr/FEMALE_FR_sample.mp3` | 11.8 s | -21.67 | 195 Hz | 1.0 | `a5b1e459e5916b86…` | `1rBPiHqKsJvRzVfG5AIueCta06_K8A9NW` |  |
 | `female_fr/FEMALE_FR_tension.mp3` | 8.1 s | -18.54 | 222 Hz | 1.0 | `5a10ea064805ccb2…` | `1OggLfYXdzFCkJDlXeic_oVFGFoBZ3tYU` |  |
 
-EN narrator lines without a dedicated clip (D-115): **explain** lines use `NARRATOR_calm`; **male characters' lines** use `NARRATOR_calm`, then the agent lowers the pitch by ≈ 1.5 semitones (formants kept) so the change is heard.
+## Method (D-138, replaces D-115 for male lines; trial `system/sound/voice_trial_2026-12/`)
+- Male characters' replies and the student: the narrator, EN and FR, from the clip of the line's tone (`irony` in the trial); **each reply is its own take**, never cut out of a sentence; then 4 % faster and higher by resampling (`asetrate`, see `v3.py`). `NARRATOR_FR_male_line` is no longer used.
+- **No `rubberband` to change pitch**: Franco heard "other voices" mixed in. Small tempo changes in `final_voice.py` and `french_fit.py` still use it: listen for doubling, prefer a new take.
+- Same level for every voice (-16 LUFS, agent's); EN explain lines use `NARRATOR_calm` (D-115). As the two sides sound alike, the picture shows who speaks: the character moves on its reply.
+- Tones: narrator calm, explain, playful, tension, reveal, question, hook; female calm, tension, irony, emotion.
