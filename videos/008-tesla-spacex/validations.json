@@ -27,5 +27,18 @@
   ],
   "notes_decided": [],
   "scores": []
+ },
+ {
+  "gate": "P",
+  "date": "2026-12-26",
+  "verdict": "approved",
+  "versions": {},
+  "franco_notes": [
+   "'124' (2026-12-26, redesign session): thumbnails N1, N2, N4 (07_publish/thumbnails/thumb_N*.png). Title 'Elon Musk Lost a Deal With Himself' picked 2026-12-25. Which one is the default, and the titles paired with N1 and N4, are the agent's proposal."
+  ],
+  "notes_decided": [
+   "N0025"
+  ],
+  "scores": []
  }
 ]

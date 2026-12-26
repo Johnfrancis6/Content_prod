@@ -30,7 +30,7 @@ Lecture de l'agent (pas une preuve) : une seule idée, 2 ou 3 mots énormes, un 
 
 Vérité : n° 1, la vidéo dit clairement que personne ne sait qui a dit non en premier. N° 5, « environ 168 milliards », fait F005 ; ne jamais écrire « record ».
 
-**26/12 : les 5 sont faites**, Drive `07_publish/thumbnails/thumb_N1.png` à `thumb_N5.png` (images 2 à 5 : Franco, Gemini). Netteté contrôlée, texte lisible en petit. Franco doit encore choisir les 3 à mettre en ligne. Le personnage de la n° 3 n'est pas l'étudiant de la photo de profil (homme plus âgé, dégarni) : à trancher par Franco.
+**26/12 : les 5 sont faites**, Drive `07_publish/thumbnails/thumb_N1.png` à `thumb_N5.png` (images 2 à 5 : Franco, Gemini). Netteté contrôlée, texte lisible en petit. **Choix de Franco : 1, 2 et 4 en ligne** (« 124 ») ; 3 et 5 en réserve. Proposition de l'agent : n° 2 par défaut, avec *Elon Musk Lost a Deal With Himself* ; n° 1 avec *Musk Wanted This Merger. He Wasn't in the Room.* (son titre de secours) ; n° 4 avec *Tesla SpaceX Merger Explained: Why It Was Called Off*. Le personnage de la n° 3 n'est pas l'étudiant de la photo de profil (homme plus âgé, dégarni) : à trancher par Franco.
 
 ## Titres, un par famille
 - **Profil** : If You Own Tesla, This Deal Was About Your Money

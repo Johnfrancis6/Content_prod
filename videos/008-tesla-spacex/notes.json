@@ -334,5 +334,19 @@
   "evidence": "redesign session, 2026-12-26",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0025",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "thumbnails",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-26, redesign session, asked which 3 of the 5 thumbnails go online and whether he keeps N3's new character: '124'",
+  "status": "closed",
+  "resolution": "Read as thumbnails N1, N2 and N4 online; N3 and N5 in reserve. Character of N3: not answered, asked again. N1 keeps WHO SAID NO?, the text shown.",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

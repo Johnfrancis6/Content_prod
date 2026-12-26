@@ -20,7 +20,7 @@
 0. **V3**: verdict, score 1 to 5, one sentence, minutes to change; is the hook clear in 30 s?
 1. The voice, EN and FR (sent 2026-12-25): no answer yet.
 2. Robyn Denholm's sheet (sent 2026-12-25): no answer yet. On his OK only: `status: "franco_ok"` in `characters.json`.
-3. Gate P: pick thumbnail B1, B2 or B3 (shown to him on 2026-12-26).
+3. Gate P done 2026-12-26 (N0025): thumbnails N1, N2, N4.
 
 ## Next step
 1. Thumbnails: `thumb_B1` to `B3` on Drive, made on 26 December from `B1b`, `B2b`, `B3` raws. B3 has defects: a NASA shuttle, arms not crossed, white panel; its corrected prompt B3b was refused by the service's output filter (3030). If he picks B3, remake it (his Gemini, then `wd-image import`). `wd-image gen --prompt` takes a file path.
