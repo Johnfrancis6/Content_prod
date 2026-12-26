@@ -7,3 +7,4 @@ Timing (2026-12-24, Franco: « veille a la coherence du timing »), all off unle
 - **New voice under an old direction**: keep the old word times as `04_audio/old_timeline.json` (`{block: {start, end, lines: {line: {start, end, words}}}}`, absolute seconds) and put `"warp": "old_timeline.json"` in `meta.json`: every time written on the old voice moves with its word. A block rewritten on the new voice carries `"now": true`.
 - **`autoact.py`** (`"autoact": true` in `meta.json`): people look at what arrives and react, nobody stands still more than about 2 s; the direction files always win.
 - **`check_timing.py VIDEO`**: pause lengths, words shown late, stretches without an event, texts cut by the frame. A late word that is meant (another use of the word) is explained in `meta.json` > `timing_ok` `{text: reason}`.
+`a008.mjs`: contact sheets, 540p render and data export (shot list, sound events) of the 008 animatic, whose scenes are written in `system/remotion/src/v008/`.

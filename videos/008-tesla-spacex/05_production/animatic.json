@@ -1,0 +1,3391 @@
+{
+ "video": "008-tesla-spacex",
+ "kind": "custom scenes: system/remotion/src/v008",
+ "duration": 565,
+ "shots": [
+  {
+   "id": "001",
+   "block": "S01",
+   "from": 0,
+   "to": 2.95,
+   "cam": {
+    "x": 520,
+    "y": 690,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1410,
+    "y": 690,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Musk, table, Musk again"
+  },
+  {
+   "id": "002",
+   "block": "S01",
+   "from": 2.95,
+   "to": 5.4,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.55
+   },
+   "pan": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he builds, then pulls"
+  },
+  {
+   "id": "003",
+   "block": "S01",
+   "from": 5.4,
+   "to": 7.72,
+   "cam": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.06
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "he builds, then pulls"
+  },
+  {
+   "id": "004",
+   "block": "S01",
+   "from": 7.72,
+   "to": 10.2,
+   "cam": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.07
+   },
+   "pan": {
+    "x": 960,
+    "y": 505,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "link breaks; two committees"
+  },
+  {
+   "id": "005",
+   "block": "S01",
+   "from": 10.2,
+   "to": 13.12,
+   "cam": {
+    "x": 960,
+    "y": 505,
+    "zoom": 1.95
+   },
+   "pan": {
+    "x": 960,
+    "y": 540,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "link breaks; two committees"
+  },
+  {
+   "id": "006",
+   "block": "S01",
+   "from": 13.12,
+   "to": 16.1,
+   "cam": {
+    "x": 945,
+    "y": 520,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 580,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "folders shut; the figure falls"
+  },
+  {
+   "id": "007",
+   "block": "S01",
+   "from": 16.1,
+   "to": 20.7,
+   "cam": {
+    "x": 960,
+    "y": 580,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 130,
+    "y": 320,
+    "zoom": 2.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "folders shut; the figure falls"
+  },
+  {
+   "id": "008",
+   "block": "S01",
+   "from": 20.7,
+   "to": 23.4,
+   "cam": {
+    "x": 1130,
+    "y": 320,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1300,
+    "y": 300,
+    "zoom": 2.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three photos, one empty frame (HOLD)"
+  },
+  {
+   "id": "009",
+   "block": "S01",
+   "from": 23.4,
+   "to": 27.75,
+   "cam": {
+    "x": 1300,
+    "y": 300,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 1540,
+    "y": 290,
+    "zoom": 3.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "three photos, one empty frame (HOLD)"
+  },
+  {
+   "id": "010",
+   "block": "S02",
+   "from": 27.75,
+   "to": 30,
+   "cam": {
+    "x": 925,
+    "y": 330,
+    "zoom": 2.3
+   },
+   "pan": {
+    "x": 925,
+    "y": 340,
+    "zoom": 2.1
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "years count back; his chair"
+  },
+  {
+   "id": "011",
+   "block": "S02",
+   "from": 30,
+   "to": 33,
+   "cam": {
+    "x": 925,
+    "y": 340,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 570,
+    "y": 650,
+    "zoom": 1.6499999999999997
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "years count back; his chair"
+  },
+  {
+   "id": "012",
+   "block": "S02",
+   "from": 33,
+   "to": 37.4,
+   "cam": {
+    "x": 570,
+    "y": 650,
+    "zoom": 1.65
+   },
+   "pan": {
+    "x": 1170,
+    "y": 650,
+    "zoom": 1.6499999999999997
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "cousins, then his two cards"
+  },
+  {
+   "id": "013",
+   "block": "S02",
+   "from": 37.4,
+   "to": 41.6,
+   "cam": {
+    "x": 1170,
+    "y": 650,
+    "zoom": 1.6499999999999997
+   },
+   "pan": {
+    "x": 690,
+    "y": 685,
+    "zoom": 1.7
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "cousins, then his two cards"
+  },
+  {
+   "id": "014",
+   "block": "S02",
+   "from": 41.6,
+   "to": 45,
+   "cam": {
+    "x": 690,
+    "y": 685,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 650,
+    "y": 690,
+    "zoom": 1.85
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "cousins, then his two cards"
+  },
+  {
+   "id": "015",
+   "block": "S02",
+   "from": 45,
+   "to": 47.2,
+   "cam": {
+    "x": 1010,
+    "y": 690,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 690,
+    "y": 670,
+    "zoom": 1.7500000000000002
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the pen, hesitates"
+  },
+  {
+   "id": "016",
+   "block": "S02",
+   "from": 47.2,
+   "to": 50,
+   "cam": {
+    "x": 690,
+    "y": 670,
+    "zoom": 1.7500000000000002
+   },
+   "pan": {
+    "x": 620,
+    "y": 670,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the pen, hesitates"
+  },
+  {
+   "id": "017",
+   "block": "S02",
+   "from": 50,
+   "to": 52.3,
+   "cam": {
+    "x": 820,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he wins over the room"
+  },
+  {
+   "id": "018",
+   "block": "S02",
+   "from": 52.3,
+   "to": 55.5,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.55
+   },
+   "pan": {
+    "x": 1130,
+    "y": 640,
+    "zoom": 1.22
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "he wins over the room"
+  },
+  {
+   "id": "019",
+   "block": "S02",
+   "from": 55.5,
+   "to": 57.85,
+   "cam": {
+    "x": 170,
+    "y": 330,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 140,
+    "y": 310,
+    "zoom": 2.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "85 percent"
+  },
+  {
+   "id": "020",
+   "block": "S02",
+   "from": 57.85,
+   "to": 61.8,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 965,
+    "y": 685,
+    "zoom": 1.85
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "long handshake (HOLD)"
+  },
+  {
+   "id": "021",
+   "block": "S03",
+   "from": 61.8,
+   "to": 64.4,
+   "cam": {
+    "x": 960,
+    "y": 540,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 860,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "court; the exhibit is that handshake"
+  },
+  {
+   "id": "022",
+   "block": "S03",
+   "from": 64.4,
+   "to": 66.7,
+   "cam": {
+    "x": 860,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 690,
+    "zoom": 1.7
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "court; the exhibit is that handshake"
+  },
+  {
+   "id": "023",
+   "block": "S03",
+   "from": 66.7,
+   "to": 68.8,
+   "cam": {
+    "x": 1640,
+    "y": 720,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1600,
+    "y": 720,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the shareholders, the photo"
+  },
+  {
+   "id": "024",
+   "block": "S03",
+   "from": 68.8,
+   "to": 72.1,
+   "cam": {
+    "x": 1600,
+    "y": 720,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1080,
+    "y": 680,
+    "zoom": 1.45
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the shareholders, the photo"
+  },
+  {
+   "id": "025",
+   "block": "S03",
+   "from": 72.1,
+   "to": 74.6,
+   "cam": {
+    "x": 1180,
+    "y": 780,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1400,
+    "y": 780,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "they pay, he stays"
+  },
+  {
+   "id": "026",
+   "block": "S03",
+   "from": 74.6,
+   "to": 79.3,
+   "cam": {
+    "x": 1400,
+    "y": 780,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 590,
+    "y": 670,
+    "zoom": 1.95
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "they pay, he stays"
+  },
+  {
+   "id": "027",
+   "block": "S03",
+   "from": 79.3,
+   "to": 84.8,
+   "cam": {
+    "x": 640,
+    "y": 660,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 810,
+    "y": 400,
+    "zoom": 1.8
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "he wins; a year later"
+  },
+  {
+   "id": "028",
+   "block": "S03",
+   "from": 84.8,
+   "to": 86.9,
+   "cam": {
+    "x": 1240,
+    "y": 420,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1240,
+    "y": 425,
+    "zoom": 2.1
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the judge turns a page"
+  },
+  {
+   "id": "029",
+   "block": "S03",
+   "from": 86.9,
+   "to": 89.7,
+   "cam": {
+    "x": 580,
+    "y": 650,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 575,
+    "y": 645,
+    "zoom": 2.5
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "his face (HOLD)"
+  },
+  {
+   "id": "030",
+   "block": "S03",
+   "from": 89.7,
+   "to": 94,
+   "cam": {
+    "x": 420,
+    "y": 760,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 330,
+    "y": 780,
+    "zoom": 1.65
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "usher moves his chair (HOLD)"
+  },
+  {
+   "id": "031",
+   "block": "S04",
+   "from": 94,
+   "to": 96.4,
+   "cam": {
+    "x": 925,
+    "y": 340,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 925,
+    "y": 350,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two armchairs, one man"
+  },
+  {
+   "id": "032",
+   "block": "S04",
+   "from": 96.4,
+   "to": 100.9,
+   "cam": {
+    "x": 925,
+    "y": 350,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 690,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "two armchairs, one man"
+  },
+  {
+   "id": "033",
+   "block": "S04",
+   "from": 100.9,
+   "to": 106.4,
+   "cam": {
+    "x": 690,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 720,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "two armchairs, one man"
+  },
+  {
+   "id": "034",
+   "block": "S04",
+   "from": 106.4,
+   "to": 111.15,
+   "cam": {
+    "x": 720,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1200,
+    "y": 690,
+    "zoom": 1.85
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he changes chairs, one move"
+  },
+  {
+   "id": "035",
+   "block": "S04",
+   "from": 111.15,
+   "to": 113.2,
+   "cam": {
+    "x": 1190,
+    "y": 690,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1150,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "who is not there"
+  },
+  {
+   "id": "036",
+   "block": "S04",
+   "from": 113.2,
+   "to": 115.6,
+   "cam": {
+    "x": 1150,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 60,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "who is not there"
+  },
+  {
+   "id": "037",
+   "block": "S04",
+   "from": 115.6,
+   "to": 117.6,
+   "cam": {
+    "x": 60,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 0,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "who is not there"
+  },
+  {
+   "id": "038",
+   "block": "S04",
+   "from": 117.6,
+   "to": 119.6,
+   "cam": {
+    "x": 0,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 105,
+    "y": 320,
+    "zoom": 2.1
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "who is not there"
+  },
+  {
+   "id": "039",
+   "block": "S04",
+   "from": 119.6,
+   "to": 122.2,
+   "cam": {
+    "x": 105,
+    "y": 320,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": -190,
+    "y": 760,
+    "zoom": 1.35
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "who is not there"
+  },
+  {
+   "id": "040",
+   "block": "S04",
+   "from": 122.2,
+   "to": 125.3,
+   "cam": {
+    "x": 1240,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1240,
+    "y": 670,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "nobody moves his chair"
+  },
+  {
+   "id": "041",
+   "block": "S05",
+   "from": 125.3,
+   "to": 127.6,
+   "cam": {
+    "x": 860,
+    "y": 420,
+    "zoom": 1.55
+   },
+   "pan": {
+    "x": 820,
+    "y": 640,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "X in xAI, xAI in the rocket"
+  },
+  {
+   "id": "042",
+   "block": "S05",
+   "from": 127.6,
+   "to": 130.2,
+   "cam": {
+    "x": 820,
+    "y": 640,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 860,
+    "y": 690,
+    "zoom": 1.5999999999999999
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "X in xAI, xAI in the rocket"
+  },
+  {
+   "id": "043",
+   "block": "S05",
+   "from": 130.2,
+   "to": 133.2,
+   "cam": {
+    "x": 860,
+    "y": 690,
+    "zoom": 1.5999999999999999
+   },
+   "pan": {
+    "x": 1210,
+    "y": 690,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "X in xAI, xAI in the rocket"
+  },
+  {
+   "id": "044",
+   "block": "S05",
+   "from": 133.2,
+   "to": 135.6,
+   "cam": {
+    "x": 1210,
+    "y": 690,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1390,
+    "y": 760,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the price tag"
+  },
+  {
+   "id": "045",
+   "block": "S05",
+   "from": 135.6,
+   "to": 137.6,
+   "cam": {
+    "x": 1390,
+    "y": 760,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1230,
+    "y": 660,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the price tag"
+  },
+  {
+   "id": "046",
+   "block": "S05",
+   "from": 137.6,
+   "to": 140.75,
+   "cam": {
+    "x": 1230,
+    "y": 660,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1220,
+    "y": 650,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the price tag"
+  },
+  {
+   "id": "047",
+   "block": "S05",
+   "from": 140.75,
+   "to": 143.5,
+   "cam": {
+    "x": 140,
+    "y": 330,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 120,
+    "y": 310,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "screen still off: private"
+  },
+  {
+   "id": "048",
+   "block": "S05",
+   "from": 143.5,
+   "to": 145.8,
+   "cam": {
+    "x": 1217,
+    "y": 310,
+    "zoom": 2.4
+   },
+   "pan": {
+    "x": 1230,
+    "y": 310,
+    "zoom": 2.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three photos; the red car alone"
+  },
+  {
+   "id": "049",
+   "block": "S05",
+   "from": 145.8,
+   "to": 148.7,
+   "cam": {
+    "x": 1230,
+    "y": 310,
+    "zoom": 2.5
+   },
+   "pan": {
+    "x": 740,
+    "y": 740,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "three photos; the red car alone"
+  },
+  {
+   "id": "050",
+   "block": "S05",
+   "from": 148.7,
+   "to": 151.6,
+   "cam": {
+    "x": 960,
+    "y": 540,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1010,
+    "y": 690,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "guests in front, then Musk"
+  },
+  {
+   "id": "051",
+   "block": "S05",
+   "from": 151.6,
+   "to": 156,
+   "cam": {
+    "x": 1010,
+    "y": 690,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 990,
+    "y": 660,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "guests in front, then Musk"
+  },
+  {
+   "id": "052",
+   "block": "S05",
+   "from": 156,
+   "to": 158.6,
+   "cam": {
+    "x": 990,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "strangers walk in; he turns (HOLD)"
+  },
+  {
+   "id": "053",
+   "block": "S05",
+   "from": 158.6,
+   "to": 163.4,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 690,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "strangers walk in; he turns (HOLD)"
+  },
+  {
+   "id": "054",
+   "block": "S05",
+   "from": 163.4,
+   "to": 165.6,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a crowd on each side"
+  },
+  {
+   "id": "055",
+   "block": "S05",
+   "from": 165.6,
+   "to": 168.35,
+   "cam": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a crowd on each side"
+  },
+  {
+   "id": "056",
+   "block": "S06",
+   "from": 168.35,
+   "to": 172.75,
+   "cam": {
+    "x": 960,
+    "y": 440,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 740,
+    "y": 760,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "a car park, a red car"
+  },
+  {
+   "id": "057",
+   "block": "S06",
+   "from": 172.75,
+   "to": 175.6,
+   "cam": {
+    "x": 480,
+    "y": 740,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 500,
+    "y": 720,
+    "zoom": 1.5
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the keys, then the wallet"
+  },
+  {
+   "id": "058",
+   "block": "S06",
+   "from": 175.6,
+   "to": 179.9,
+   "cam": {
+    "x": 500,
+    "y": 720,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1370,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the keys, then the wallet"
+  },
+  {
+   "id": "059",
+   "block": "S06",
+   "from": 179.9,
+   "to": 182.4,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 980,
+    "y": 640,
+    "zoom": 1.4999999999999998
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "too high, too low"
+  },
+  {
+   "id": "060",
+   "block": "S06",
+   "from": 182.4,
+   "to": 185.4,
+   "cam": {
+    "x": 980,
+    "y": 640,
+    "zoom": 1.4999999999999998
+   },
+   "pan": {
+    "x": 1270,
+    "y": 640,
+    "zoom": 1.38
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "too high, too low"
+  },
+  {
+   "id": "061",
+   "block": "S06",
+   "from": 185.4,
+   "to": 188.05,
+   "cam": {
+    "x": 1270,
+    "y": 640,
+    "zoom": 1.38
+   },
+   "pan": {
+    "x": 690,
+    "y": 640,
+    "zoom": 1.33
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "too high, too low"
+  },
+  {
+   "id": "062",
+   "block": "S06",
+   "from": 188.05,
+   "to": 191,
+   "cam": {
+    "x": 1290,
+    "y": 700,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 1290,
+    "y": 690,
+    "zoom": 1.9500000000000002
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "which pocket; wide (HOLD)"
+  },
+  {
+   "id": "063",
+   "block": "S06",
+   "from": 191,
+   "to": 193.2,
+   "cam": {
+    "x": 1290,
+    "y": 690,
+    "zoom": 1.9500000000000002
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "which pocket; wide (HOLD)"
+  },
+  {
+   "id": "064",
+   "block": "S06",
+   "from": 193.2,
+   "to": 197,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.16
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "which pocket; wide (HOLD)"
+  },
+  {
+   "id": "065",
+   "block": "S06",
+   "from": 197,
+   "to": 201.7,
+   "cam": {
+    "x": 870,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 850,
+    "y": 640,
+    "zoom": 1.42
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "nobody can be sure"
+  },
+  {
+   "id": "066",
+   "block": "S06",
+   "from": 201.7,
+   "to": 203.8,
+   "cam": {
+    "x": 780,
+    "y": 800,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 600,
+    "y": 780,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plate, then the sign"
+  },
+  {
+   "id": "067",
+   "block": "S06",
+   "from": 203.8,
+   "to": 208.85,
+   "cam": {
+    "x": 600,
+    "y": 780,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1490,
+    "y": 650,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the plate, then the sign"
+  },
+  {
+   "id": "068",
+   "block": "S06",
+   "from": 208.85,
+   "to": 211.4,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1080,
+    "y": 690,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "please wait outside"
+  },
+  {
+   "id": "069",
+   "block": "S06",
+   "from": 211.4,
+   "to": 214.05,
+   "cam": {
+    "x": 1080,
+    "y": 690,
+    "zoom": 1.65
+   },
+   "pan": {
+    "x": 1100,
+    "y": 690,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "please wait outside"
+  },
+  {
+   "id": "070",
+   "block": "S07",
+   "from": 214.05,
+   "to": 216.2,
+   "cam": {
+    "x": 1020,
+    "y": 700,
+    "zoom": 2.9
+   },
+   "pan": {
+    "x": 1000,
+    "y": 700,
+    "zoom": 2.7
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "from the phone to his face"
+  },
+  {
+   "id": "071",
+   "block": "S07",
+   "from": 216.2,
+   "to": 219.2,
+   "cam": {
+    "x": 1000,
+    "y": 700,
+    "zoom": 2.7
+   },
+   "pan": {
+    "x": 610,
+    "y": 680,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "from the phone to his face"
+  },
+  {
+   "id": "072",
+   "block": "S07",
+   "from": 219.2,
+   "to": 224.1,
+   "cam": {
+    "x": 610,
+    "y": 680,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 620,
+    "y": 660,
+    "zoom": 1.75
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "from the phone to his face"
+  },
+  {
+   "id": "073",
+   "block": "S07",
+   "from": 224.1,
+   "to": 227.3,
+   "cam": {
+    "x": 640,
+    "y": 660,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 660,
+    "y": 660,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "yes; and far away, two committees"
+  },
+  {
+   "id": "074",
+   "block": "S07",
+   "from": 227.3,
+   "to": 231.3,
+   "cam": {
+    "x": 660,
+    "y": 660,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1610,
+    "y": 410,
+    "zoom": 2.7
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "yes; and far away, two committees"
+  },
+  {
+   "id": "075",
+   "block": "S07",
+   "from": 231.3,
+   "to": 236.6,
+   "cam": {
+    "x": 620,
+    "y": 650,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 620,
+    "y": 640,
+    "zoom": 1.9499999999999997
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "kabuki; far away the door shuts (HOLD)"
+  },
+  {
+   "id": "076",
+   "block": "S07",
+   "from": 236.6,
+   "to": 239.65,
+   "cam": {
+    "x": 620,
+    "y": 640,
+    "zoom": 1.9499999999999997
+   },
+   "pan": {
+    "x": 1080,
+    "y": 560,
+    "zoom": 1.14
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "kabuki; far away the door shuts (HOLD)"
+  },
+  {
+   "id": "077",
+   "block": "S07",
+   "from": 239.65,
+   "to": 242.4,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 980,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "his chair is in the corridor"
+  },
+  {
+   "id": "078",
+   "block": "S07",
+   "from": 242.4,
+   "to": 245.4,
+   "cam": {
+    "x": 980,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 900,
+    "y": 690,
+    "zoom": 1.7000000000000002
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "his chair is in the corridor"
+  },
+  {
+   "id": "079",
+   "block": "S07",
+   "from": 245.4,
+   "to": 249.4,
+   "cam": {
+    "x": 930,
+    "y": 790,
+    "zoom": 2.6
+   },
+   "pan": {
+    "x": 945,
+    "y": 800,
+    "zoom": 3.4000000000000004
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the page, then he can say no"
+  },
+  {
+   "id": "080",
+   "block": "S07",
+   "from": 249.4,
+   "to": 252.4,
+   "cam": {
+    "x": 945,
+    "y": 800,
+    "zoom": 3.4000000000000004
+   },
+   "pan": {
+    "x": 870,
+    "y": 690,
+    "zoom": 1.75
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the page, then he can say no"
+  },
+  {
+   "id": "081",
+   "block": "S07",
+   "from": 252.4,
+   "to": 255.7,
+   "cam": {
+    "x": 870,
+    "y": 690,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 890,
+    "y": 680,
+    "zoom": 1.9
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the page, then he can say no"
+  },
+  {
+   "id": "082",
+   "block": "S07",
+   "from": 255.7,
+   "to": 259.4,
+   "cam": {
+    "x": 1010,
+    "y": 700,
+    "zoom": 2.8
+   },
+   "pan": {
+    "x": 740,
+    "y": 670,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "48 days forward, then back"
+  },
+  {
+   "id": "083",
+   "block": "S07",
+   "from": 259.4,
+   "to": 264.8,
+   "cam": {
+    "x": 740,
+    "y": 670,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 640,
+    "y": 660,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "48 days forward, then back"
+  },
+  {
+   "id": "084",
+   "block": "S08",
+   "from": 264.8,
+   "to": 267.4,
+   "cam": {
+    "x": 1960,
+    "y": 420,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "through the door; five, the case"
+  },
+  {
+   "id": "085",
+   "block": "S08",
+   "from": 267.4,
+   "to": 270.6,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 650,
+    "zoom": 1.12
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "through the door; five, the case"
+  },
+  {
+   "id": "086",
+   "block": "S08",
+   "from": 270.6,
+   "to": 273.6,
+   "cam": {
+    "x": 960,
+    "y": 650,
+    "zoom": 1.12
+   },
+   "pan": {
+    "x": 1300,
+    "y": 660,
+    "zoom": 1.45
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "through the door; five, the case"
+  },
+  {
+   "id": "087",
+   "block": "S08",
+   "from": 273.6,
+   "to": 276,
+   "cam": {
+    "x": 1300,
+    "y": 660,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1400,
+    "y": 690,
+    "zoom": 1.5999999999999999
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "through the door; five, the case"
+  },
+  {
+   "id": "088",
+   "block": "S08",
+   "from": 276,
+   "to": 279.2,
+   "cam": {
+    "x": 1400,
+    "y": 690,
+    "zoom": 1.5999999999999999
+   },
+   "pan": {
+    "x": 1360,
+    "y": 690,
+    "zoom": 1.5
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "through the door; five, the case"
+  },
+  {
+   "id": "089",
+   "block": "S08",
+   "from": 279.2,
+   "to": 285,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 630,
+    "zoom": 1.75
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the scale: how many for one"
+  },
+  {
+   "id": "090",
+   "block": "S08",
+   "from": 285,
+   "to": 289.4,
+   "cam": {
+    "x": 900,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 780,
+    "y": 660,
+    "zoom": 1.75
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the weight falls (HOLD)"
+  },
+  {
+   "id": "091",
+   "block": "S08",
+   "from": 289.4,
+   "to": 293.6,
+   "cam": {
+    "x": 780,
+    "y": 660,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 800,
+    "y": 650,
+    "zoom": 1.8000000000000003
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the weight falls (HOLD)"
+  },
+  {
+   "id": "092",
+   "block": "S08",
+   "from": 293.6,
+   "to": 296.55,
+   "cam": {
+    "x": 800,
+    "y": 650,
+    "zoom": 1.8000000000000003
+   },
+   "pan": {
+    "x": 890,
+    "y": 640,
+    "zoom": 1.52
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the weight falls (HOLD)"
+  },
+  {
+   "id": "093",
+   "block": "S08",
+   "from": 296.55,
+   "to": 299.6,
+   "cam": {
+    "x": 800,
+    "y": 650,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 140,
+    "y": 330,
+    "zoom": 1.9499999999999997
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "little; $327 billion"
+  },
+  {
+   "id": "094",
+   "block": "S08",
+   "from": 299.6,
+   "to": 302.8,
+   "cam": {
+    "x": 140,
+    "y": 330,
+    "zoom": 1.9499999999999997
+   },
+   "pan": {
+    "x": 120,
+    "y": 310,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "little; $327 billion"
+  },
+  {
+   "id": "095",
+   "block": "S08",
+   "from": 302.8,
+   "to": 305,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 940,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "bigger slice, smaller slice"
+  },
+  {
+   "id": "096",
+   "block": "S08",
+   "from": 305,
+   "to": 309.7,
+   "cam": {
+    "x": 940,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 120,
+    "y": 310,
+    "zoom": 2.05
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "bigger slice, smaller slice"
+  },
+  {
+   "id": "097",
+   "block": "S08",
+   "from": 309.7,
+   "to": 312.45,
+   "cam": {
+    "x": 120,
+    "y": 310,
+    "zoom": 2.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.13
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "bigger slice, smaller slice"
+  },
+  {
+   "id": "098",
+   "block": "S08",
+   "from": 312.45,
+   "to": 315,
+   "cam": {
+    "x": 1700,
+    "y": 460,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1690,
+    "y": 450,
+    "zoom": 1.9
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "Musk behind the glass; the envelope"
+  },
+  {
+   "id": "099",
+   "block": "S08",
+   "from": 315,
+   "to": 317,
+   "cam": {
+    "x": 1690,
+    "y": 450,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1130,
+    "y": 700,
+    "zoom": 1.9
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "Musk behind the glass; the envelope"
+  },
+  {
+   "id": "100",
+   "block": "S08",
+   "from": 317,
+   "to": 322.6,
+   "cam": {
+    "x": 1130,
+    "y": 700,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1110,
+    "y": 715,
+    "zoom": 2.1
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "Musk behind the glass; the envelope"
+  },
+  {
+   "id": "101",
+   "block": "S08",
+   "from": 322.6,
+   "to": 328.3,
+   "cam": {
+    "x": 1110,
+    "y": 715,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 1105,
+    "y": 725,
+    "zoom": 2.3
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "Musk behind the glass; the envelope"
+  },
+  {
+   "id": "102",
+   "block": "S08",
+   "from": 328.3,
+   "to": 332.25,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.85
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "his reflection between the pans (HOLD)"
+  },
+  {
+   "id": "103",
+   "block": "S09",
+   "from": 332.25,
+   "to": 336.2,
+   "cam": {
+    "x": 760,
+    "y": 420,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 700,
+    "y": 480,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "November in the window"
+  },
+  {
+   "id": "104",
+   "block": "S09",
+   "from": 336.2,
+   "to": 339,
+   "cam": {
+    "x": 700,
+    "y": 480,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 560,
+    "y": 420,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "November in the window"
+  },
+  {
+   "id": "105",
+   "block": "S09",
+   "from": 339,
+   "to": 341.9,
+   "cam": {
+    "x": 560,
+    "y": 420,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 550,
+    "y": 400,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "November in the window"
+  },
+  {
+   "id": "106",
+   "block": "S09",
+   "from": 341.9,
+   "to": 345.6,
+   "cam": {
+    "x": 1300,
+    "y": 600,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1300,
+    "y": 580,
+    "zoom": 1.7000000000000002
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the figure; one up, one down"
+  },
+  {
+   "id": "107",
+   "block": "S09",
+   "from": 345.6,
+   "to": 348.4,
+   "cam": {
+    "x": 1300,
+    "y": 580,
+    "zoom": 1.7000000000000002
+   },
+   "pan": {
+    "x": 1310,
+    "y": 580,
+    "zoom": 1.7500000000000002
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the figure; one up, one down"
+  },
+  {
+   "id": "108",
+   "block": "S09",
+   "from": 348.4,
+   "to": 352.45,
+   "cam": {
+    "x": 1310,
+    "y": 580,
+    "zoom": 1.7500000000000002
+   },
+   "pan": {
+    "x": 110,
+    "y": 310,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the figure; one up, one down"
+  },
+  {
+   "id": "109",
+   "block": "S09",
+   "from": 352.45,
+   "to": 356.4,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 740,
+    "y": 700,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the bill grows; chalk in the air (HOLD)"
+  },
+  {
+   "id": "110",
+   "block": "S09",
+   "from": 356.4,
+   "to": 360,
+   "cam": {
+    "x": 740,
+    "y": 700,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 740,
+    "y": 700,
+    "zoom": 1.7000000000000002
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the bill grows; chalk in the air (HOLD)"
+  },
+  {
+   "id": "111",
+   "block": "S09",
+   "from": 360,
+   "to": 362,
+   "cam": {
+    "x": 740,
+    "y": 700,
+    "zoom": 1.7000000000000002
+   },
+   "pan": {
+    "x": 1080,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the bill grows; chalk in the air (HOLD)"
+  },
+  {
+   "id": "112",
+   "block": "S09",
+   "from": 362,
+   "to": 367.2,
+   "cam": {
+    "x": 1080,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1290,
+    "y": 610,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the bill grows; chalk in the air (HOLD)"
+  },
+  {
+   "id": "113",
+   "block": "S09",
+   "from": 367.2,
+   "to": 370.6,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 920,
+    "y": 680,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "from the corridor, to nobody"
+  },
+  {
+   "id": "114",
+   "block": "S09",
+   "from": 370.6,
+   "to": 374.45,
+   "cam": {
+    "x": 920,
+    "y": 680,
+    "zoom": 1.65
+   },
+   "pan": {
+    "x": 970,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "from the corridor, to nobody"
+  },
+  {
+   "id": "115",
+   "block": "S10",
+   "from": 374.45,
+   "to": 378.4,
+   "cam": {
+    "x": 965,
+    "y": 650,
+    "zoom": 2.3
+   },
+   "pan": {
+    "x": 965,
+    "y": 650,
+    "zoom": 2.05
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "two ballot boxes: his share, his votes"
+  },
+  {
+   "id": "116",
+   "block": "S10",
+   "from": 378.4,
+   "to": 380.6,
+   "cam": {
+    "x": 965,
+    "y": 650,
+    "zoom": 2.05
+   },
+   "pan": {
+    "x": 720,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "two ballot boxes: his share, his votes"
+  },
+  {
+   "id": "117",
+   "block": "S10",
+   "from": 380.6,
+   "to": 385.6,
+   "cam": {
+    "x": 720,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 740,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "two ballot boxes: his share, his votes"
+  },
+  {
+   "id": "118",
+   "block": "S10",
+   "from": 385.6,
+   "to": 389.2,
+   "cam": {
+    "x": 740,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1100,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "two ballot boxes: his share, his votes"
+  },
+  {
+   "id": "119",
+   "block": "S10",
+   "from": 389.2,
+   "to": 392.4,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1160,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "half of everything; pull back"
+  },
+  {
+   "id": "120",
+   "block": "S10",
+   "from": 392.4,
+   "to": 396.2,
+   "cam": {
+    "x": 1160,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1160,
+    "y": 660,
+    "zoom": 1.7500000000000002
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "half of everything; pull back"
+  },
+  {
+   "id": "121",
+   "block": "S10",
+   "from": 396.2,
+   "to": 400.2,
+   "cam": {
+    "x": 1160,
+    "y": 660,
+    "zoom": 1.7500000000000002
+   },
+   "pan": {
+    "x": 960,
+    "y": 800,
+    "zoom": 1
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "half of everything; pull back"
+  },
+  {
+   "id": "122",
+   "block": "S10",
+   "from": 400.2,
+   "to": 404.95,
+   "cam": {
+    "x": 1000,
+    "y": 1130,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1000,
+    "y": 1130,
+    "zoom": 1.85
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the empty seat says no"
+  },
+  {
+   "id": "123",
+   "block": "S10",
+   "from": 404.95,
+   "to": 411.4,
+   "cam": {
+    "x": 960,
+    "y": 760,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "thirty-nine percent light up"
+  },
+  {
+   "id": "124",
+   "block": "S10",
+   "from": 411.4,
+   "to": 414.95,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 800.0017146776406,
+    "y": 560.0010716735254,
+    "zoom": 1.3999963817467929
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "thirty-nine percent light up"
+  },
+  {
+   "id": "125",
+   "block": "S11",
+   "from": 414.95,
+   "to": 417.6,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1150,
+    "y": 540,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "from one pin to the other"
+  },
+  {
+   "id": "126",
+   "block": "S11",
+   "from": 417.6,
+   "to": 420,
+   "cam": {
+    "x": 1150,
+    "y": 540,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1240,
+    "y": 500,
+    "zoom": 1.85
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "from one pin to the other"
+  },
+  {
+   "id": "127",
+   "block": "S11",
+   "from": 420,
+   "to": 422.6,
+   "cam": {
+    "x": 1240,
+    "y": 500,
+    "zoom": 1.85
+   },
+   "pan": {
+    "x": 760,
+    "y": 500,
+    "zoom": 1.85
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "from one pin to the other"
+  },
+  {
+   "id": "128",
+   "block": "S11",
+   "from": 422.6,
+   "to": 424.7,
+   "cam": {
+    "x": 760,
+    "y": 500,
+    "zoom": 1.85
+   },
+   "pan": {
+    "x": 760,
+    "y": 505,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "from one pin to the other"
+  },
+  {
+   "id": "129",
+   "block": "S11",
+   "from": 424.7,
+   "to": 429.4,
+   "cam": {
+    "x": 960,
+    "y": 580,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "in the drawer"
+  },
+  {
+   "id": "130",
+   "block": "S11",
+   "from": 429.4,
+   "to": 433.35,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 860,
+    "y": 710,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "in the drawer"
+  },
+  {
+   "id": "131",
+   "block": "S12",
+   "from": 433.35,
+   "to": 437.4,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.2
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the stage, then the chair"
+  },
+  {
+   "id": "132",
+   "block": "S12",
+   "from": 437.4,
+   "to": 441.55,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.6
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the stage, then the chair"
+  },
+  {
+   "id": "133",
+   "block": "S12",
+   "from": 441.55,
+   "to": 448.1,
+   "cam": {
+    "x": 960,
+    "y": 570,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.95
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the official voice, almost still"
+  },
+  {
+   "id": "134",
+   "block": "S12",
+   "from": 448.1,
+   "to": 452.2,
+   "cam": {
+    "x": 1120,
+    "y": 600,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1080,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the silent room (HOLD)"
+  },
+  {
+   "id": "135",
+   "block": "S12",
+   "from": 452.2,
+   "to": 455,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 960,
+    "y": 555,
+    "zoom": 2.05
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "her second line"
+  },
+  {
+   "id": "136",
+   "block": "S12",
+   "from": 455,
+   "to": 457.4,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1060,
+    "y": 760,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the hall empties, one phone"
+  },
+  {
+   "id": "137",
+   "block": "S12",
+   "from": 457.4,
+   "to": 462.85,
+   "cam": {
+    "x": 1060,
+    "y": 760,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1070,
+    "y": 770,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the hall empties, one phone"
+  },
+  {
+   "id": "138",
+   "block": "S13",
+   "from": 462.85,
+   "to": 466.6,
+   "cam": {
+    "x": 1500,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 930,
+    "y": 520,
+    "zoom": 1.5
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the opening move, the other way"
+  },
+  {
+   "id": "139",
+   "block": "S13",
+   "from": 466.6,
+   "to": 468.9,
+   "cam": {
+    "x": 930,
+    "y": 520,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 930,
+    "y": 520,
+    "zoom": 1.5
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the opening move, the other way"
+  },
+  {
+   "id": "140",
+   "block": "S13",
+   "from": 468.9,
+   "to": 472.8,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 670,
+    "zoom": 1.5
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the two folders, together (HOLD)"
+  },
+  {
+   "id": "141",
+   "block": "S13",
+   "from": 472.8,
+   "to": 476.3,
+   "cam": {
+    "x": 960,
+    "y": 670,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the two folders, together (HOLD)"
+  },
+  {
+   "id": "142",
+   "block": "S13",
+   "from": 476.3,
+   "to": 481.95,
+   "cam": {
+    "x": 140,
+    "y": 320,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 125,
+    "y": 306,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the figures drop"
+  },
+  {
+   "id": "143",
+   "block": "S13",
+   "from": 481.95,
+   "to": 485.6,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.5
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "closed folders: we do not know"
+  },
+  {
+   "id": "144",
+   "block": "S13",
+   "from": 485.6,
+   "to": 489.25,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 750,
+    "zoom": 2.3
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "closed folders: we do not know"
+  },
+  {
+   "id": "145",
+   "block": "S14",
+   "from": 489.25,
+   "to": 491.6,
+   "cam": {
+    "x": 900,
+    "y": 420,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 760,
+    "y": 600,
+    "zoom": 1.2
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "2016, 2025, 2026, the corridor: one move, no cut"
+  },
+  {
+   "id": "146",
+   "block": "S14",
+   "from": 491.6,
+   "to": 494.4,
+   "cam": {
+    "x": 760,
+    "y": 600,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 820,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "2016, 2025, 2026, the corridor: one move, no cut"
+  },
+  {
+   "id": "147",
+   "block": "S14",
+   "from": 494.4,
+   "to": 496.4,
+   "cam": {
+    "x": 820,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 860,
+    "y": 650,
+    "zoom": 1.32
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "2016, 2025, 2026, the corridor: one move, no cut"
+  },
+  {
+   "id": "148",
+   "block": "S14",
+   "from": 496.4,
+   "to": 500.9,
+   "cam": {
+    "x": 860,
+    "y": 650,
+    "zoom": 1.32
+   },
+   "pan": {
+    "x": 2860,
+    "y": 640,
+    "zoom": 1.22
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "2016, 2025, 2026, the corridor: one move, no cut"
+  },
+  {
+   "id": "149",
+   "block": "S14",
+   "from": 500.9,
+   "to": 506,
+   "cam": {
+    "x": 2860,
+    "y": 640,
+    "zoom": 1.22
+   },
+   "pan": {
+    "x": 4760,
+    "y": 620,
+    "zoom": 1.12
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "2016, 2025, 2026, the corridor: one move, no cut"
+  },
+  {
+   "id": "150",
+   "block": "S14",
+   "from": 506,
+   "to": 509.2,
+   "cam": {
+    "x": 4760,
+    "y": 620,
+    "zoom": 1.12
+   },
+   "pan": {
+    "x": 4770,
+    "y": 680,
+    "zoom": 1.4
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "2016, 2025, 2026, the corridor: one move, no cut"
+  },
+  {
+   "id": "151",
+   "block": "S14",
+   "from": 509.2,
+   "to": 516.5,
+   "cam": {
+    "x": 4770,
+    "y": 680,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 6760,
+    "y": 580,
+    "zoom": 1.25
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "2016, 2025, 2026, the corridor: one move, no cut"
+  },
+  {
+   "id": "152",
+   "block": "S14",
+   "from": 516.5,
+   "to": 521.6,
+   "cam": {
+    "x": 1080,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 870,
+    "y": 720,
+    "zoom": 1.7999999999999998
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the paper: his company"
+  },
+  {
+   "id": "153",
+   "block": "S14",
+   "from": 521.6,
+   "to": 527.4,
+   "cam": {
+    "x": 870,
+    "y": 720,
+    "zoom": 1.7999999999999998
+   },
+   "pan": {
+    "x": 865,
+    "y": 730,
+    "zoom": 1.95
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the paper: his company"
+  },
+  {
+   "id": "154",
+   "block": "S14",
+   "from": 527.4,
+   "to": 533.45,
+   "cam": {
+    "x": 900,
+    "y": 650,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 920,
+    "y": 640,
+    "zoom": 1.65
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "he could say no"
+  },
+  {
+   "id": "155",
+   "block": "S14",
+   "from": 533.45,
+   "to": 536,
+   "cam": {
+    "x": 1120,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1330,
+    "y": 400,
+    "zoom": 1.7
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "he looks at the door (HOLD)"
+  },
+  {
+   "id": "156",
+   "block": "S14",
+   "from": 536,
+   "to": 538,
+   "cam": {
+    "x": 1330,
+    "y": 400,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1180,
+    "y": 520,
+    "zoom": 1.3
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "he looks at the door (HOLD)"
+  },
+  {
+   "id": "157",
+   "block": "S14",
+   "from": 538,
+   "to": 540.9,
+   "cam": {
+    "x": 1180,
+    "y": 520,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1180,
+    "y": 520,
+    "zoom": 1.36
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "he looks at the door (HOLD)"
+  },
+  {
+   "id": "158",
+   "block": "S14",
+   "from": 540.9,
+   "to": 543.2,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 990,
+    "y": 730,
+    "zoom": 2.2
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the phone, line by line"
+  },
+  {
+   "id": "159",
+   "block": "S14",
+   "from": 543.2,
+   "to": 545.4,
+   "cam": {
+    "x": 990,
+    "y": 730,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 1030,
+    "y": 738,
+    "zoom": 3.5
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the phone, line by line"
+  },
+  {
+   "id": "160",
+   "block": "S14",
+   "from": 545.4,
+   "to": 552.75,
+   "cam": {
+    "x": 1030,
+    "y": 738,
+    "zoom": 3.5
+   },
+   "pan": {
+    "x": 1030,
+    "y": 744,
+    "zoom": 3.6
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the phone, line by line"
+  },
+  {
+   "id": "161",
+   "block": "S14",
+   "from": 552.75,
+   "to": 554.8,
+   "cam": {
+    "x": 900,
+    "y": 680,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.7
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "he smiles, looks at the door (HOLD)"
+  },
+  {
+   "id": "162",
+   "block": "S14",
+   "from": 554.8,
+   "to": 558,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 760,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he folds his chair and keeps it"
+  },
+  {
+   "id": "163",
+   "block": "S14",
+   "from": 558,
+   "to": 560.4,
+   "cam": {
+    "x": 620,
+    "y": 420,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "calm",
+   "trans": "cut",
+   "note": "the table, the empty frame (HOLD)"
+  },
+  {
+   "id": "164",
+   "block": "S14",
+   "from": 560.4,
+   "to": 562.6,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1490,
+    "y": 310,
+    "zoom": 2.3
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the table, the empty frame (HOLD)"
+  },
+  {
+   "id": "165",
+   "block": "S14",
+   "from": 562.6,
+   "to": 565,
+   "cam": {
+    "x": 1490,
+    "y": 310,
+    "zoom": 2.3
+   },
+   "pan": {
+    "x": 1540,
+    "y": 290,
+    "zoom": 2.9
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the table, the empty frame (HOLD)"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "S01",
+   "start": 0,
+   "end": 27.75,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S02",
+   "start": 27.75,
+   "end": 61.8,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S03",
+   "start": 61.8,
+   "end": 94,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S04",
+   "start": 94,
+   "end": 125.3,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S05",
+   "start": 125.3,
+   "end": 168.35,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S06",
+   "start": 168.35,
+   "end": 214.05,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S07",
+   "start": 214.05,
+   "end": 264.8,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S08",
+   "start": 264.8,
+   "end": 332.25,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S09",
+   "start": 332.25,
+   "end": 374.45,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S10",
+   "start": 374.45,
+   "end": 414.95,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S11",
+   "start": 414.95,
+   "end": 433.35,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S12",
+   "start": 433.35,
+   "end": 462.85,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S13",
+   "start": 462.85,
+   "end": 489.25,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "S14",
+   "start": 489.25,
+   "end": 565,
+   "stations": [
+    {
+     "x": -500
+    },
+    {
+     "x": 0
+    },
+    {
+     "x": 500
+    },
+    {
+     "x": 1900
+    },
+    {
+     "x": 3800
+    },
+    {
+     "x": 5700
+    }
+   ],
+   "cast": []
+  }
+ ]
+}
