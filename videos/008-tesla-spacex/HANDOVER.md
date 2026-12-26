@@ -1,4 +1,4 @@
-# 008-tesla-spacex — handover (V4 approved 2026-12-26, ready to publish)
+# 008-tesla-spacex — handover (V4 approved 2026-12-26, published 2026-12-26 19:30 UTC, https://youtu.be/BsDWBM60WhE)
 
 **Resumed by Franco, 2026-12-26 (N0028): « Reprendre SpaceX ». Rules D-132 to D-140 are applied in v3 of the script and v2 of the animatic; steps in `views/reprise_fr.md`. Shorts asked for on 2026-12-26: « a la fin prepare les shorts ».**
 

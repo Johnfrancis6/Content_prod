@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "stage": "V4",
+ "stage": "published",
  "locks": {
   "facts": null,
   "script": 3,
@@ -8,12 +8,12 @@
   "picture": 1,
   "mix": 1
  },
- "waiting_for": "franco: publication (07_publish/upload_guide.md; news re-check the same day), then the link",
+ "waiting_for": "franco: Shorts online, audience figures at D+2, D+7, D+28",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-26T18:10:00Z"
+ "updated": "2026-12-26T19:55:00Z"
 }
