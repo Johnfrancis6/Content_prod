@@ -1,0 +1,9 @@
+{
+ "video": "009-jet-engines",
+ "stage": "block_A_running",
+ "locks": {"facts": null, "script": null, "audio": null, "picture": null, "mix": null},
+ "waiting_for": "franco: the 5 thumbnail images made in Gemini (07_publish/thumbnails/gemini_fr.md), then gate P",
+ "blocked": [],
+ "open_notes": {"blocking": 0, "major": 0, "minor": 0},
+ "updated": "2026-12-26T20:45:00Z"
+}
