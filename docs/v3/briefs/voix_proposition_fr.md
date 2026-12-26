@@ -22,3 +22,4 @@ Refaire `FEMALE_FR_calm` et `FEMALE_FR_emotion` dans ElevenLabs (textes : `chann
 
 ## Voix « mêlée » (remarque de Franco, 26/12)
 « Pourquoi la voix semble mele  a  d'autre voix ». Cause probable, pas prouvée : l'outil qui change la hauteur, et des coupes au milieu d'une phrase. Version 3 : `comparaison_voix.mp4`, `etudiant_avec_voix_3.mp4`. Proposé : ne plus utiliser cet outil ; une prise par réplique ; réponses et étudiant 4 % plus rapides et plus aigus.
+**Franco a confirmé (26/12) : « Non, voix propre »** sur la comparaison A, B, C. Donc : plus de `rubberband` pour changer la hauteur, une prise par réplique. Les répliques d'hommes de 008 seront refaites ainsi quand la vidéo reprend. Le reste de la règle (tons, volumes) attend son accord.
