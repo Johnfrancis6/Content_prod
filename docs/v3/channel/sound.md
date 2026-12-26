@@ -4,14 +4,14 @@ How a v3 video sounds and who does what. Built on the shot grammar of `docs/v3/c
 Code: `system/sound_v3/` (`plan_fr.py`, `mix_v3.py`). Lessons: `channel/sound_lessons.md` (read first). Research: `docs/v3/channel/sound_research_fr.md`.
 
 ## Who does what (D-105, 2026-12-20; replaces D-94/D-98 split)
-- **Music**: 1–2 **channel tracks** brought by Franco (Drive `channel/music/`, licence in `channel/licences.json`), reused in every video; cut on reveals and impacts as below.
+- **Music**: the **catalogue** chosen by Franco (D-137; Drive `channel/music/catalogue/`, `LIC-MUS-*`, `LIC-PIX-0002`, `-0004`): `1_calm`, `2_poised` (explaining), `3_playful` (+ `3_playful_alt` for another shade), `4_tension`, `5_drama` (30 s long: short passages, or a clean loop), energy/reveal still open. 3–4 per video, one per story turn, not one per scene; cut on reveals and impacts as below.
 - **Effects and ambiences**: the **agent finds and places them itself** (recorded sounds only, never code-made, D-98: Freesound CC0 or equivalent, licence read on each sound's own record). Light sound: a few necessary effects, playful ones on playful moments.
 - **No accept/refuse step**: Franco hears the sound at **V4** only; his remarks there go to `sound_lessons.md`.
 
 ## Block D session 3, step by step
 1. Read `channel/sound_lessons.md`, the shot list and the voice (`lipsync`/line times).
 2. Write `06_sound/sound.plan.json`, one event per place a sound goes (rules below); run `plan_fr.py` → `06_sound/sound_plan_fr.md`. Each line: **id, time, place/shot, what happens on screen, sound wanted, length, level, file name** (`M1.wav`, `W1.wav` …). Repeated sounds (steps, notes counted) are one line, one file, placed at every hit.
-3. Find one recorded file per line (Freesound API, CC0 filter; read the licence on the sound's record), music = the channel track(s); register each in `channel/licences.json`.
+3. Find one recorded file per line (Freesound API, CC0 filter; read the licence on the sound's record), music = the channel catalogue; register each in `channel/licences.json`.
 4. `rclone copy` them next to the voice, run `mix_v3.py plan SOUND_DIR OUT --video picture.mp4`.
 5. Franco hears the mix at V4 (link + measured loudness). Every remark about taste → one line in `sound_lessons.md`; a repeated one changes this card.
 
@@ -54,7 +54,7 @@ Franco: the sound editor (block D session 3) sets all effects, fine and harmonis
 | What | Where |
 |---|---|
 | Plan, table, mix report | Git `videos/<id>/06_sound/` (`sound.plan.json`, `sound_plan_fr.md`, `measured.json`) |
-| Channel music | Drive `channel/music/` |
+| Channel music | Drive `channel/music/catalogue/` |
 | Effects found by the agent | Drive `videos/<id>/sound/` |
 | Stems, mix, final | Drive `videos/<id>/06_sound/`, `final/final.mp4` (`media.json`) |
 Example: `system/sound_v3/scene_test.plan.json` → `docs/v3/channel/sound_test_plan_fr.md` (15 lines, 35 events).

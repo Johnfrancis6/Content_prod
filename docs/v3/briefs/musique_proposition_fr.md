@@ -1,4 +1,4 @@
-# Le catalogue de musiques : proposition (26/12/2026, en attente de l'avis de Franco)
+# Le catalogue de musiques : proposition (26/12/2026, choix de Franco enregistrés, D-137)
 
 Franco : « Je faire une sélection ». Lu ainsi par l'agent, à confirmer : l'agent propose, Franco choisit.
 Essai : `musiques_essai.mp4` (1 min 55), Drive `channel/music/candidates_2026-12/` ; 3 s de musique seule, puis la voix par-dessus.
@@ -21,3 +21,6 @@ Les neuf nouvelles sont en CC0 (licence lue sur la fiche de chaque son, 26/12/20
 4. **Coupée net sur les révélations** et les moments graves : le silence fait le travail.
 5. **Drame sans exagération** : pas de chœurs ni de tambours de bande-annonce.
 Le morceau choisi est téléchargé en qualité d'origine et inscrit dans `channel/licences.json`.
+
+## Réponse de Franco (26/12)
+« 1-B, 2-B, 3-A  garde le 3-B pour nuance , 4-A , 5-A, 6-aucun ». Nouvelles propositions pour 6 (`musiques_6.mp4`) : 6C Upbeat Piano Loop, zPianodude (712610) ; 6D Float and Fly, outerandeventhorizon (488808) ; 6E Good Morning Heaven, SondreDrakensson (529624). Toutes en CC0.
