@@ -432,5 +432,19 @@
   "target": "final video (V4), Shorts S1 to S3",
   "problem": "Franco, 2026-12-26, redesign session, asked whether he validates the final video (V4) and the three Shorts, with a score out of 5: « Valider vidéo et Shorts »",
   "resolution": "V4 approved, the three Shorts approved. No score given. The thumbnail and title pairs were shown in the same message and not commented: they stay the agent's proposal. Publication is Franco's."
+ },
+ {
+  "id": "N0032",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "main thumbnail",
+  "problem": "Franco, 2026-12-26, redesign session, asked whether he keeps MUSK vs MUSK (with the title Elon Musk Lost a Deal With Himself) as the main thumbnail: « Garder MUSK vs MUSK »",
+  "resolution": "N2 is the main thumbnail. N1 and N4 serve for Test & Compare if the account has it."
  }
 ]

@@ -21,7 +21,7 @@
 - Shorts: three, S1 to S3, `v008/shorts.tsx` + `shorts.json` (pieces of the film, own vertical camera, captions word by word, call near the start); sound `06_sound/shorts_mix.py`; render with `COMP=S1 node system/v3/a008.mjs final`.
 
 ## Open for Franco
-1. V4 and the three Shorts approved: « Valider vidéo et Shorts » (N0031), no score. Thumbnail and title pairs: proposal, not commented.
+1. V4 and the three Shorts approved: « Valider vidéo et Shorts » (N0031), no score. Main thumbnail: « Garder MUSK vs MUSK » (N0032).
 2. Open by hand: the SEC filing and the Quartz link (they refuse automated access).
 
 ## Next step

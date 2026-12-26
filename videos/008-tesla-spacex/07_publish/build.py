@@ -21,7 +21,7 @@ pub = {'video': '008-tesla-spacex', 'promise': "Musk was on both sides, so he ha
   'running_time_s': A['duration'], 'final_file': '00_PUBLISH/008-tesla-spacex_final.mp4', 'titles': TITLES,
   'title_pick': {'main': 0, 'by': 'Franco, 2026-12-25; the pairs with the thumbnails are the agent\'s proposal', 'test_compare': [1, 2], 'facts': {'0': ['F001', 'F011'], '1': ['F010', 'F013'], '2': ['F001']}},
   'thumbnail': {'file': '07_publish/thumbnails/thumb_N2.png', 'text': 'MUSK vs MUSK', 'status': 'imported'},
-  'thumbnail_options': [T('T1', 'N2', 'MUSK vs MUSK', 'two giant Musks fight over a car-rocket', 'one man on both sides', 'anger', "online (Franco, 2026-12-26: '124'); main = agent's proposal"),
+  'thumbnail_options': [T('T1', 'N2', 'MUSK vs MUSK', 'two giant Musks fight over a car-rocket', 'one man on both sides', 'anger', "online, main (Franco, 2026-12-26: 'Garder MUSK vs MUSK', N0032)"),
     T('T2', 'N1', 'WHO SAID NO?', 'Musk, arms crossed, a chain breaks between the factory and the rocket', 'he wanted it, somebody refused', 'cold', "Test & Compare (Franco: '124')"), T('T3', 'N4', 'WHY NOT?', 'a red car stuck in a rocket', 'two things that do not fit', 'curiosity', "Test & Compare (Franco: '124')")],
   'description': desc, 'chapters': chapters, 'srt': '07_publish/subtitles.srt',
   'ai_disclosure': {'altered_or_synthetic': False, 'reason': "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."},
