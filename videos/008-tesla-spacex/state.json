@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "stage": "block_D_running",
+ "stage": "V4",
  "locks": {
   "facts": null,
   "script": 3,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "nothing: the final picture renders; then Franco: V4",
+ "waiting_for": "franco: V4 (final video, Shorts, thumbnail and title pairs)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-26T16:20:00Z"
+ "updated": "2026-12-26T17:52:00Z"
 }

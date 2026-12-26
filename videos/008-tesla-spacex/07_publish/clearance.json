@@ -61,7 +61,7 @@
    "check": "Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)",
    "status": "pass",
    "evidence": [
-    "measured -14.4 LUFS, -1.4 dBTP (06_sound/mix.json or measured.json)"
+    "measured -14.2 LUFS, -1.4 dBTP (06_sound/mix.json or measured.json)"
    ]
   },
   {

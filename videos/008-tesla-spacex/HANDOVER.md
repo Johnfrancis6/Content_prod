@@ -1,4 +1,4 @@
-# 008-tesla-spacex — handover (V3 approved 2026-12-26, block D started)
+# 008-tesla-spacex — handover (final video ready 2026-12-26, waiting for V4)
 
 **Resumed by Franco, 2026-12-26 (N0028): « Reprendre SpaceX ». Rules D-132 to D-140 are applied in v3 of the script and v2 of the animatic; steps in `views/reprise_fr.md`. Shorts asked for on 2026-12-26: « a la fin prepare les shorts ».**
 
@@ -25,7 +25,7 @@
 2. Open by hand: the SEC filing and the Quartz link (they refuse automated access).
 
 ## Next step
-1. Final file = parts rendered by `a008.mjs final` joined, plus the mix; then checks, Drive `00_PUBLISH/`, V4.
+1. After V4 (`views/V4_review_fr.md`): his corrections, if any. Final file = parts of `a008.mjs final` joined, plus the mix; all on Drive `00_PUBLISH/`.
 2. Publication by Franco with `upload_guide.md`; re-check the news that day.
 
 ## Watch

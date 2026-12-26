@@ -2,9 +2,9 @@
  "voice_speech_lufs": -16.0,
  "master_gain_db": 2.0,
  "wav": {
-  "lufs_integrated": -14.4,
-  "lra_lu": 3.3,
-  "true_peak_dbtp": -1.4
+  "lufs_integrated": -14.2,
+  "lra_lu": 3.2,
+  "true_peak_dbtp": -1.7
  },
  "events": [
   {
@@ -738,7 +738,7 @@
  ],
  "mp4": {
   "file": "00_PUBLISH/008-tesla-spacex_final.mp4",
-  "lufs_integrated": -14.4,
+  "lufs_integrated": -14.2,
   "true_peak_dbtp": -1.4
  }
 }

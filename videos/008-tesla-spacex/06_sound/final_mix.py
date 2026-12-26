@@ -77,7 +77,7 @@ def main(d, out, voice_file='voice.wav'):
             k = seen[name] = seen.get(name, -1)+1; sp = 1+(0, .035, -.03, .055, -.05)[k % 5]*(not name.startswith('cta')); y = np.stack([np.interp(np.arange(0, len(y0)-1, sp), np.arange(len(y0)), y0[:, c]) for c in (0, 1)], 1)  # never identical twice in a row
             i = int((float(t)+q)*SR); z = y[:max(0, n-i)]; mix[i:i+len(z)] += z; done += 1
     sf.write(str(d/'mix_raw.wav'), mix, SR, subtype='FLOAT')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(d/'mix_raw.wav'), '-af', 'volume=2dB,alimiter=limit=0.84:level=false', '-ar', str(SR), '-c:a', 'pcm_s16le', str(out)], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(d/'mix_raw.wav'), '-af', 'volume=2dB,alimiter=limit=0.80:level=false', '-ar', str(SR), '-c:a', 'pcm_s16le', str(out)], check=True)
     if 'fr' not in voice_file:
         c = {}
         for e in sorted(plan, key=lambda e: e['at']): k = c[e['sound']] = c.get(e['sound'], 0)+1; e['id'] = re.sub(r'^[0-9]_', '', e['sound']).upper()+f'.{k}'; e['file'] = e['sound']; e['at'] = round(e['at'], 2); e['length'] = f"{e['end']-e['at']:.1f} s"; e['place'] = next(r['scene'] for r in reversed(json.loads((HERE.parent/'05_production/animatic.json').read_text())['shots']) if r['from'] <= e['at']+.01)
