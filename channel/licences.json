@@ -2259,6 +2259,66 @@
    "notes": "Drive videos/006-openai/07_publish/thumbnails/thumb_D_v1.png, thumb_E_v1.png, thumb_F_v1.png (media.json); logos only name the companies (D-106)"
   },
   {
+   "id": "LIC-CTA-0001",
+   "kind": "sfx",
+   "item": "'mouse-click-single-00.flac' by pbimal (Freesound 534103), calls to subscribe: subscribe click",
+   "source": "Freesound 534103",
+   "url": "https://freesound.org/s/534103/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (read on the sound's API record, 2026-12-26): commercial use, no attribution",
+   "decision": "D-98",
+   "notes": "trial in system/cta/; preview mp3 used, original to download for the final"
+  },
+  {
+   "id": "LIC-CTA-0002",
+   "kind": "sfx",
+   "item": "'Soft-Notifications - Bell - Ding-Dong.mp3' by LegitCheese (Freesound 571513), calls to subscribe: bell",
+   "source": "Freesound 571513",
+   "url": "https://freesound.org/s/571513/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (read on the sound's API record, 2026-12-26): commercial use, no attribution",
+   "decision": "D-98",
+   "notes": "trial in system/cta/; preview mp3 used, original to download for the final"
+  },
+  {
+   "id": "LIC-CTA-0003",
+   "kind": "sfx",
+   "item": "'Message Sent Swoosh' by Qvantor (Freesound 879792), calls to subscribe: share, student in and out",
+   "source": "Freesound 879792",
+   "url": "https://freesound.org/s/879792/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (read on the sound's API record, 2026-12-26): commercial use, no attribution",
+   "decision": "D-98",
+   "notes": "trial in system/cta/; preview mp3 used, original to download for the final"
+  },
+  {
+   "id": "LIC-CTA-0004",
+   "kind": "sfx",
+   "item": "'Digital Notification Blips' by Qvantor (Freesound 879788), calls to subscribe: +1 subscriber",
+   "source": "Freesound 879788",
+   "url": "https://freesound.org/s/879788/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (read on the sound's API record, 2026-12-26): commercial use, no attribution",
+   "decision": "D-98",
+   "notes": "trial in system/cta/; preview mp3 used, original to download for the final"
+  },
+  {
+   "id": "LIC-CTA-0005",
+   "kind": "sfx",
+   "item": "'Message Pop' by Qvantor (Freesound 879790), calls to subscribe: button and icons",
+   "source": "Freesound 879790",
+   "url": "https://freesound.org/s/879790/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (read on the sound's API record, 2026-12-26): commercial use, no attribution",
+   "decision": "D-98",
+   "notes": "trial in system/cta/; preview mp3 used, original to download for the final"
+  },
+  {
    "id": "LIC-GEM-0008",
    "kind": "image",
    "item": "008-tesla-spacex thumbnails N2 to N5 (cartoon caricature of Elon Musk in N2; invented man with a coin in N3; car and rocket in N4, N5); text set in code afterwards",
