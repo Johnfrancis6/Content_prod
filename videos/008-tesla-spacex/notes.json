@@ -306,5 +306,19 @@
   "evidence": "block C session 1, 2026-12-25",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0023",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "video 008, pause",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-26, said in session C 2, passed on by that session: 'Met  le processus  de cette video en pause et ouvre une nouvelle session je vais   effectuer une refonte  du systeme'",
+  "status": "closed",
+  "resolution": "008 paused after animatic v1 and thumbnails B1-B3. Nothing new starts until he says to resume. No answer recorded on V3, voices, Denholm's sheet or thumbnail.",
+  "evidence": "block C session 2, 2026-12-26 (message to session C 3)",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
