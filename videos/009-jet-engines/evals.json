@@ -1,0 +1,38 @@
+{
+ "video": "009-jet-engines",
+ "results": [
+  {
+   "id": "E1",
+   "stage": "02",
+   "value": 100,
+   "threshold": "100 %",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-26",
+   "version": "facts v2",
+   "note": "50 facts, every quote found by text search in its source copy"
+  },
+  {
+   "id": "E2",
+   "stage": "02",
+   "value": 0,
+   "threshold": "0 open",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-26",
+   "version": "facts v2",
+   "note": "independent subagent: 34 confirmed, 16 corrected, 0 contested; all corrections applied (facts.json changes)"
+  },
+  {
+   "id": "E11",
+   "stage": "02",
+   "value": 0,
+   "threshold": "picked at P; hook checked",
+   "pass": false,
+   "method": "auto",
+   "date": "2026-12-26",
+   "version": "facts v2",
+   "note": "demand check, titles and 4 of 5 thumbnails done; Franco has not picked yet"
+  }
+ ]
+}

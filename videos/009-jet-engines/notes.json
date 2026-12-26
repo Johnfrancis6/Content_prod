@@ -12,5 +12,19 @@
   "target": "subject of video 009",
   "problem": "Franco, 2026-12-26, asked whether jet engines are the subject of the next video: « Moteurs d'avion »",
   "resolution": "Video 009-jet-engines opened, block A, light track (proposal). The angle is the agent's proposal, to confirm with the thumbnails."
+ },
+ {
+  "id": "N0002",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "angle of video 009",
+  "problem": "Franco, 2026-12-26, asked whether the angle (engine makers sell their engines at a loss, on purpose) is right: « Valider l'angle »",
+  "resolution": "Research started on this angle. It validates the angle only: not the titles, the thumbnails, the track or gate P."
  }
 ]

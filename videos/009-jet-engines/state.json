@@ -1,9 +1,19 @@
 {
  "video": "009-jet-engines",
- "stage": "block_A_running",
- "locks": {"facts": null, "script": null, "audio": null, "picture": null, "mix": null},
- "waiting_for": "franco: the 5 thumbnail images made in Gemini (07_publish/thumbnails/gemini_fr.md), then gate P",
+ "stage": "V1_pending",
+ "locks": {
+  "facts": null,
+  "script": null,
+  "audio": null,
+  "picture": null,
+  "mix": null
+ },
+ "waiting_for": "franco: V1 (verdict on the research, score, angle) and gate P (3 thumbnail + title pairs, 1 default); image N4 still missing",
  "blocked": [],
- "open_notes": {"blocking": 0, "major": 0, "minor": 0},
+ "open_notes": {
+  "blocking": 0,
+  "major": 0,
+  "minor": 0
+ },
  "updated": "2026-12-26T20:45:00Z"
 }
