@@ -1,7 +1,7 @@
 # 008-tesla-spacex · V3 : l'animatique, à valider
 
 ## À regarder
-- **Animatique v1** (9 min 25 s, 540p, voix anglaise, sans musique ni bruitages) : LIEN
+- **Animatique v1** (9 min 25 s, 540p, voix anglaise, sans musique ni bruitages) : [voir sur Drive](https://drive.google.com/file/d/1uVDl_jiUIR9gLWciVVN6La0zcsmh9NbI/view)
 - En haut à gauche : la scène et le minutage. Pour une remarque, donne le minutage (ex. « 4:43, trop long »).
 - Le script v2, que tu as validé, n'a pas changé.
 

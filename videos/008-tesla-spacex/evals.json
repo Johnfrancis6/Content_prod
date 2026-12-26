@@ -55,6 +55,17 @@
    "date": "2026-12-25",
    "version": "script v2",
    "note": "voice v1, held moments included; 10 min is the length told to Franco, he has not answered"
+  },
+  {
+   "id": "E7",
+   "stage": "05",
+   "value": 0,
+   "threshold": "0 fail",
+   "pass": true,
+   "method": "auto",
+   "date": "2026-12-26",
+   "version": "animatic v1",
+   "note": "check_v3.py on data and on the 540p render; motion checked by frame differences and stills, not watched at speed"
   }
  ]
 }

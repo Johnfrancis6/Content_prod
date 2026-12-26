@@ -1,4 +1,4 @@
-# 008-tesla-spacex — handover (block C session 2 done: voice EN and FR, Denholm drawn, 2026-12-26)
+# 008-tesla-spacex — handover (block C session 3: animatic v1 made, V3 open, 2026-12-26)
 
 ## Franco's words (copy into every handover)
 - 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). Later: « Créer Denholm. je valide le script. » (N0022): V1 and V2 recorded; gate P is not.
@@ -8,24 +8,22 @@
 - Thumbnail (N0014): Musk standing left, facing us, arms crossed, in a jacket, faithful drawing; the two companies on the right with chains breaking between them.
 
 ## Done
-- `script.md` v2 (English, `script.json` generated), `script_fr.md` v2 (French), `script_changes_fr.md`. Hook = Franco's approved text (D-131).
-- `factcheck_C1.md` and `braintrust_C1.md`: 0 blocking, all notes applied (N0019, N0020). Hook test passed.
-- `facts.json`: F069-F072, F074, F075 added. `02_story/places.md`: sets to illustrate, about 6 to 10 images.
-- About 10 min. Franco was told 11-12, then 10; no answer: keep it.
-
-- **English voice v1**, 9 min 23 s: `04_audio/` (`make_voice.py`, `timing.txt` = every pause and held moment, `lines.json`, `blocks.json`, `words.json`). E6 97/97, hook question said by 27 s. Audio on Drive `04_audio/` (`media.json`).
-- **French track**, same length: `04_audio/fr/` (README, `pick.txt`), text `02_story/script_fr_voice.md`. Checked by Whisper only.
-- `spoken.py` fixed: "$30 to $40 billion" was said "thirty dollars to forty billion dollars".
+- Script v2 (EN, FR), fact-check and braintrust closed (N0019, N0020), voices v1 EN and FR (`04_audio/`, checked by Whisper only).
+- **Animatic v1**, 9 min 25 s, 540p, English voice, no music or effects: `05_production/008_animatic_v1.mp4` on Drive (`media.json`). Page for Franco: `views/V3_review_fr.md`. E7 pass, on data and on the render. Checked on stills and on frame-by-frame jumps; nobody has watched it at speed or listened to it.
+- Scenes in code: `system/remotion/src/v008/` (README there); tool `system/v3/a008.mjs` (`sheet`, `render`, `data`). `voice.wav` must be in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored, on Drive).
+- `05_production/`: `shot_list.md`, `sound_events.tsv` (64 cues for sound, D-130), set prompts `prompts/P1` to `P9` and `prompts/decors_gemini_fr.md`.
 
 ## Open for Franco
-0. The voice, sent to him on 2026-12-25: no answer yet.
-1. Robyn Denholm: « Créer Denholm » (N0021). Drawn (`robyn-denholm`, short hair as on a public photo), sheet sent to him on 2026-12-25: waiting for his OK.
-2. Gate P: pick a thumbnail once B1-B3 exist.
+0. **V3**: verdict, score 1 to 5, one sentence, minutes to change; is the hook clear in 30 s?
+1. The voice, EN and FR (sent 2026-12-25): no answer yet.
+2. Robyn Denholm's sheet (sent 2026-12-25): no answer yet. On his OK only: `status: "franco_ok"` in `characters.json`.
+3. Gate P: pick a thumbnail once B1-B3 exist.
 
 ## Next step
-1. Thumbnails B1-B3: Cloudflare still refused at 00:10 and 01:01 UTC on 26 December (code 4006), although the quota was expected back at 00:00. Franco has the prompts for Gemini (`07_publish/thumbnails/gemini_fr.md`). Try `wd-image gen` again later in the day (`--out 07_publish/thumbnails/B<n>_raw.png --kind thumb`) or `wd-image import` his files; look at each, set "NO DEAL" (`title.js`), 160 px check, show him the three.
-2. The animatic, session C 3: block C step 3, on `words.json` and `blocks.json`; put `04_audio/voice.wav` from Drive in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored). Style: D-125 to D-129 (`animation.md`); leave the list of events for sound (D-130). Denholm is in S08 and S12: in the base as `robyn-denholm`; on his OK set `status: "franco_ok"` in `characters.json`.
-3. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/place.py` again.
+1. Thumbnails B1-B3: free quota still refused at 01:18 UTC on 26 December (4006). A scheduled task retries at 09:20 UTC. `wd-image gen` (`--out 07_publish/thumbnails/B<n>_raw.png --kind thumb`) or `wd-image import` of Franco's Gemini files (`07_publish/thumbnails/gemini_fr.md`); look at each, "NO DEAL" with `title.js`, 160 px check, show him the three.
+2. Franco's V3 notes: record his exact words, change the scenes, `data`, render, E7 again.
+3. After V3 OK: illustrated sets (slots `IMG` in `v008/sets.tsx`), final picture, sound.
+4. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/place.py`; the scenes follow `words.json`, but fixed times in the scenes and `camKeys` must be checked.
 
 ## Watch
 - Never say or show: a record loss for Tesla, who walked away, the price gap, China as the cause, that Musk used his veto. The two folders close together, unlabelled.

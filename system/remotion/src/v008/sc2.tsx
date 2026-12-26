@@ -31,7 +31,7 @@ const Lot: React.FC<{t: number}> = ({t}) => {
       {/* the price: a cardboard on the windscreen, lifted or lowered on its stick */}
       {t > w(a3, 'right') - 0.4 && t < 197 && <g transform={`translate(1010 ${640 - 110 * price})`} opacity={seg(t, w(a3, 'right') - 0.4, w(a3, 'right'))}><path d="M0 0 V360" {...st(12, '#8a5a3c')} /><path d={box(-88, -66, 176, 132, 4, 4)} fill="#ffe08a" {...st(7)} /><T x={0} y={34} z={92}>{'$?'}</T>{Math.abs(price) > 0.2 && <path d={price > 0 ? 'M118 40 V-40 M92 -12 L118 -42 L144 -12' : 'M118 -40 V40 M92 12 L118 42 L144 12'} fill="none" {...st(13, price > 0 ? '#2f7d3a' : '#d8362f')} />}</g>}
       {/* one of them shows him where to wait */}
-      {t > ask - 0.4 && <Person c={anon(240, {hair: 'bob', outfit: {kind: 'suit', color: '#2b2b2e'}} as any)} x={1010} y={1010} s={0.86} t={t} seed={33} tn={0.4} ex="happy" beats={[{t: ask, pose: 'present', hold: 0.9}, {t: w(b3, 'wait') - 0.5, pose: 'point'}]} />}
+      {t >= 208.85 && <Person c={anon(240, {hair: 'bob', outfit: {kind: 'suit', color: '#2b2b2e'}} as any)} x={1010} y={1010} s={0.86} t={t} seed={33} tn={0.4} ex="happy" beats={[{t: ask, pose: 'present', hold: 0.9}, {t: w(b3, 'wait') - 0.5, pose: 'point'}]} />}
     </Layer>
     {/* which pocket: one Musk, two pockets */}
     {pair && null}</>;
@@ -150,11 +150,11 @@ const i1 = 'L09.01.01', i2 = 'L09.01.02', i3 = 'L09.01.03', i4 = 'L09.01.04', i5
 const Cup: React.FC<{x: number; y: number}> = ({x, y}) => <g transform={`translate(${x} ${y})`}><path d="M18 -32 Q40 -30 36 -14 Q32 -2 16 -6" fill="none" {...st(6)} /><path d="M-22 -40 H22 L16 0 H-16Z" fill="#fffdf6" {...st(5)} /><path d="M-20 -30 H20" {...st(6, '#e4574c')} /></g>;
 const Nov: React.FC<{t: number}> = ({t}) => {
   const k = clamp((t - 332.6) / 26), rain = clamp((t - 339) / 1.5) * (1 - clamp((t - 361) / 2)), wr = w(i3, 'By'), v2 = t > w(i3, 'three') - 0.2, day = Math.min(30, 1 + Math.floor(k * 30));
-  const sky: [string, string] = rain > 0.5 ? ['#8b9bb0', '#cdd5dc'] : ['#f2c48a', '#f7ead0'], er = seg(t, wr + 0.2, wr + 0.9);
+  const mix = (a: number[], b: number[]) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], rain))).join(',')})`, sky: [string, string] = [mix([242, 196, 138], [139, 155, 176]), mix([247, 234, 208], [205, 213, 220])], er = seg(t, wr + 0.2, wr + 0.9);
   const cups = Math.floor(clamp((t - 334) / 22) * 9);
   return <>
     <Layer depth={0.92}><Room sky={sky} cal={<Calendar x={922} y={200} s={0.88} top={k > 0.98 ? 'DECEMBER' : 'NOVEMBER'} big={k > 0.98 ? '4' : String(day)} low="2026" />}
-      view={<>{Array.from({length: 14}, (_, i) => { const u = (t * 0.14 + rnd(i)) % 1; return rain < 0.5 && <path key={i} transform={`translate(${340 + ((rnd(i + 9) * 460 + 90 * Math.sin(u * 6 + i)) % 460)} ${130 + 420 * u}) rotate(${u * 500})`} d="M-12 0 Q0 -14 12 0 Q0 14 -12 0Z" fill={['#e07a4f', '#e9b44c', '#c8413a'][i % 3]} {...st(3)} />; })}{rain > 0 && Array.from({length: 46}, (_, i) => { const u = (t * 1.6 + rnd(i)) % 1; return <path key={i} d={`M${330 + rnd(i + 5) * 480} ${130 + 430 * u} l-7 26`} {...st(4, '#e8f1f8')} opacity={0.8 * rain} />; })}</>}
+      view={<>{Array.from({length: 14}, (_, i) => { const u = (t * 0.14 + rnd(i)) % 1; return rain < 1 && <path key={i} opacity={1 - rain} transform={`translate(${340 + ((rnd(i + 9) * 460 + 90 * Math.sin(u * 6 + i)) % 460)} ${130 + 420 * u}) rotate(${u * 500})`} d="M-12 0 Q0 -14 12 0 Q0 14 -12 0Z" fill={['#e07a4f', '#e9b44c', '#c8413a'][i % 3]} {...st(3)} />; })}{rain > 0 && Array.from({length: 46}, (_, i) => { const u = (t * 1.6 + rnd(i)) % 1; return <path key={i} d={`M${330 + rnd(i + 5) * 480} ${130 + 430 * u} l-7 26`} {...st(4, '#e8f1f8')} opacity={0.8 * rain} />; })}</>}
       screen={<Screen x={-70} y={190} w={350} h={214}><T x={20} y={40} z={24} f="#dfe9f5" a="start">20 Oct → early Dec</T><Line u={seg(t, w(i3, 'Tesla', 2) - 0.2, w(i3, 'up') + 0.5)} c="#ff8b7d" pts={[[24, 130], [90, 120], [150, 104], [210, 92], [250, 72]]} /><Line u={seg(t, w(i3, 'SpaceX', 2) - 0.2, w(i3, 'down') + 0.4)} c="#8fc1ff" pts={[[24, 140], [90, 146], [150, 160], [210, 170], [250, 186]]} /><T x={262} y={80} z={24} f="#ff8b7d" a="start" o={seg(t, w(i3, 'up') - 0.1, w(i3, 'up') + 0.3)}>Tesla</T><T x={258} y={196} z={22} f="#8fc1ff" a="start" o={seg(t, w(i3, 'down') - 0.1, w(i3, 'down') + 0.3)}>SpaceX</T></Screen>} /></Layer>
     <Layer>
       {/* the chalkboard */}

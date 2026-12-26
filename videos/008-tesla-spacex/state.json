@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "stage": "V1_pending",
+ "stage": "V3_pending",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: listen to the voice (EN, FR); Denholm's sheet; gate P: thumbnails B1-B3 to make after 00:00 UTC 26 December, then show",
+ "waiting_for": "franco: V3 verdict on animatic v1; voice EN and FR; Denholm's sheet; gate P: thumbnails B1-B3 not made yet (free quota)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 1,
   "minor": 0
  },
- "updated": "2026-12-25T21:05:00Z"
+ "updated": "2026-12-26T01:45:00Z"
 }

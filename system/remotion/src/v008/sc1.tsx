@@ -135,9 +135,9 @@ const Trial: React.FC<{t: number}> = ({t}) => {
       <g transform={`translate(1420 466) rotate(${gav})`}><path d="M0 0 H70" {...st(12, '#6b4a35')} /><rect x={-34} y={-22} width={60} height={42} rx={8} fill="#8a5230" {...st(6)} /></g>
       {/* the exhibit: that handshake */}<g><path d="M930 965 L968 640 L1006 965 M968 700 V950" fill="none" {...st(11, '#6b4a35')} /><Frame x={968} y={690} n={1} s={1.25} col={['#e4574c', '#f0b63f']} /></g>
       <Crowd t={t} seed={70} n={4} x0={1480} x1={1820} y={985} s={0.74} rows={2} dy={50} turn={-0.6} ex={[[0, 'suspicious'], [won, 'sad']]} />
-      {t > w(c3, 'other') - 0.6 && t < 79 && <><Person c={anon(45, {hair: 'none', outfit: {kind: 'suit', color: '#2b2b2e'}} as any)} x={1010} y={1015} s={0.8} t={t} seed={11} go={{t0: w(c3, 'settled') - 0.9, steps: 5, rate: 2.4}} view="profile" hands={{R: [env + 78, 812]}} /><g transform={`translate(${env + 118} 812)`}><Box x={-74} y={-44} w={148} h={84} f="#fffdf6" sw={6} /><path d="M-72 -42 L0 6 L72 -42" fill="none" {...st(4, '#9a9ca5')} /><T x={0} y={30} z={30} f="#2f7d3a">$60M</T></g></>}
+      {t >= 72.1 && t < 79.3 && <><Person c={anon(45, {hair: 'none', outfit: {kind: 'suit', color: '#2b2b2e'}} as any)} x={1010} y={1015} s={0.8} t={t} seed={11} go={{t0: w(c3, 'settled') - 0.9, steps: 5, rate: 2.4}} view="profile" hands={{R: [env + 78, 812]}} /><g transform={`translate(${env + 118} 812)`}><Box x={-74} y={-44} w={148} h={84} f="#fffdf6" sw={6} /><path d="M-72 -42 L0 6 L72 -42" fill="none" {...st(4, '#9a9ca5')} /><T x={0} y={30} z={30} f="#2f7d3a">$60M</T></g></>}
       <Person c={MUSK} x={560} y={990} s={1} t={t} seed={1} tn={0.45} ex={[[0, 'neutral'], [w(c2, 'bail'), 'skeptic'], [w(c3, 'Musk'), 'neutral'], [won, 'smug'], [w(e2, 'But') + 0.3, 'neutral'], [w(e2, 'properly'), 'worried'], [92, 'suspicious']]} beats={[{t: 72.4, pose: 'crossed', hold: 6}, {t: won, pose: 'cheer', hold: 1.2}]} lk={[[90, 0.4], [90.4, -0.9]]} />
-      <g><Chair x={lerp(400, 190, mv)} y={985} s={1.02} />{t > 88.5 && <Person c={anon(46, {hair: 'short', outfit: {kind: 'suit', color: '#6f7074'}} as any)} x={lerp(300, 90, mv)} y={1000} s={0.9} t={t} seed={12} view="profile" hands={{R: [lerp(400, 190, mv) - 62, 780]}} legs={[6, 6]} />}</g>
+      <g><Chair x={lerp(400, 190, mv)} y={985} s={1.02} />{t >= 89.7 && <Person c={anon(46, {hair: 'short', outfit: {kind: 'suit', color: '#6f7074'}} as any)} x={lerp(300, 90, mv)} y={1000} s={0.9} t={t} seed={12} view="profile" hands={{R: [lerp(400, 190, mv) - 62, 780]}} legs={[6, 6]} />}</g>
       <g><path d="M610 1080 V850 H-300 V1080Z" fill="none" {...st(1, 'none')} /></g>
     </Layer></>;
 };
@@ -196,7 +196,7 @@ const Swallow: React.FC<{t: number}> = ({t}) => {
   const bx = lerp(1010, 1390, go), by = 792 - 60 * lift - 40 * Math.sin(Math.PI * go) + lerp(0, 60, go);
   const sag = 5 * lift * (1 - go);
   return <>
-    <Layer depth={0.92}><Room era={2026} photos={t > w(i4, 'three') - 0.2 ? 3 : 2} cal={<Calendar x={922} y={200} s={0.88} top="FEBRUARY" big="2026" />} screen={<Screen x={-70} y={190} w={350} h={214} on={0} />} /></Layer>
+    <Layer depth={0.92}><Room era={2026} photos={t >= 143.5 ? 3 : 2} cal={<Calendar x={922} y={200} s={0.88} top="FEBRUARY" big="2026" />} screen={<Screen x={-70} y={190} w={350} h={214} on={0} />} /></Layer>
     <Layer>
       <Person c={MUSK} x={mx} y={965} s={0.95} t={t} seed={1} tn={[[126, -0.2], [a, 0.2], [b, 0.6], [133, 0.6], [w(i4, 'missing'), 0.6], [w(i4, 'missing') + 0.4, -0.6]]} ex={[[0, 'neutral'], [a, 'happy'], [b, 'angry'], [w(i1, 'SpaceX') + 0.2, 'smug'], [w(i2, 'biggest'), 'laugh'], [w(i4, 'missing'), 'suspicious']]} bodyDy={sag} sh={0}
         hands={t < b + 0.1 && t > a - 0.6 ? {L: [xX, xY - 30, seg(t, a - 0.6, a - 0.1) * (1 - seg(t, a + 0.9, a + 1.3))]} : t < w(i1, 'SpaceX') + 0.7 && t > b - 0.7 ? {L: [bx - 84, by - 60, seg(t, b - 0.6, b - 0.2) * (1 - seg(t, 132.6, 133.1))], R: [bx + 40, by - 40, seg(t, b - 0.6, b - 0.2) * (1 - seg(t, 132.6, 133.1))]} : undefined}
@@ -215,7 +215,7 @@ const G1 = anon(201, {hair: 'none', outfit: {kind: 'suit', color: '#2b2b2e'}} as
 const Party: React.FC<{t: number}> = ({t}) => {
   const f = seg(t, w(j1, 'Musk') - 0.35, w(j1, 'Musk') + 1.0), far = 4.5 * (1 - f), near = 11 * f, ring = w(j1, 'public'), open = seg(t, w(j2, 'strangers') - 0.5, w(j2, 'strangers') + 0.5), turn = seg(t, 162.1, 162.6);
   const sw = t > ring ? 16 * Math.sin((t - ring) * 13) * Math.exp(-1.6 * (t - ring)) : 0;
-  const pull = seg(t, ring - 0.7, ring - 0.2) * (1 - seg(t, ring + 0.8, ring + 1.3)), last = t >= 163.0;
+  const pull = seg(t, ring - 0.7, ring - 0.2) * (1 - seg(t, ring + 0.8, ring + 1.3)), last = t >= 163.4;
   const flow = (i: number) => clamp((t - w(j2, 'strangers') - 0.2 - i * 0.35) / 4.2);
   return <>
     <g filter={far > 0.15 ? 'url(#far8)' : undefined}>
