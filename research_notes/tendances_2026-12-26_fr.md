@@ -27,3 +27,16 @@ Chiffres publics de l'API YouTube et recherche web. « Score » = vues de la vid
 Réserve durable : « Why Everyone Pays ARM? » 551 624, « Why Every Phone Has a Sony Camera Sensor? » 497 805 (Tradeoff Layer).
 
 Écartés : Broadcom/Burry (petites vues), « comment X gagne de l'argent » (petites vues), Paramount-Warner (attendre le procès, 2 mars 2027).
+
+## Autres formats (18 recherches de plus, vidéos d'au moins 4 min depuis le 15/10)
+| Format | Meilleurs résultats de petites chaînes | Se répète sur la même chaîne ? |
+|---|---|---|
+| Personne d'autre n'y arrive | Hidden Industrial Geo (6 690 abonnés) : « Why Only Three Companies Can Build a Jet Engine » 2 981 604 ; Airbus/Boeing 517 623 ; Embraer 148 681 ; Russie et Chine contre le monopole 116 655 | oui, 4 fois sur le même thème |
+| Comment X a perdu une fortune, un scandale | Backstory Scribbles (6 660, cartoon) : Mayweather 1 250 866 ; Uncle Nearest 715 460 ; Icahn 214 158 ; FTX 168 234 ; Nick Cannon 107 076. Gloam (8 670) : Binance 2 605 307 | oui chez Backstory Scribbles (5 sur 22 au-dessus de 100 000) ; non chez Gloam |
+| Qu'est-il arrivé à cette marque | Fortune & Fall (8 090) : Labubu 2 688 752 ; PRIME 210 033 ; Stanley 200 914 | oui, mais Wendy's 3 405, Lunchly 5 376 |
+| Toutes les techniques de… | Econ in a Nutshell (9 020, bonhomme dessiné) : « Every Money Laundering Technique Explained » 2 096 747 | une seule vidéo de ce format |
+| Pourquoi c'est si cher | Business Insider : 0,6 à 1,8 M ; Tech Safar Pakistan (3 780) 869 461 | surtout de grosses chaînes |
+
+Faibles ou hors sujet dans ces recherches : grosse erreur d'entreprise, face cachée d'une entreprise, « à qui appartient tout ».
+Limite : on voit les réussites, pas toutes les tentatives ratées ; vues Shorts et publicité non séparées par l'API.
+Proposition : alterner « personne d'autre n'y arrive » (base) et « comment X a tout perdu » (essai) ; moteurs d'avion en premier.
