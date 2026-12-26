@@ -348,5 +348,19 @@
   "evidence": "redesign session, 2026-12-26",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0026",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "hook",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-26, redesign session, on hook_v2_proposition_fr.md with the 008 text: 'Valider le hook'",
+  "status": "closed",
+  "resolution": "New hook text of 008 approved in French (docs/v3/briefs/hook_v2_proposition_fr.md). At resumption: script EN and FR, new voice lines, later scenes shifted about 15 s, chapters re-timed. Call-to-subscribe wording still open.",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

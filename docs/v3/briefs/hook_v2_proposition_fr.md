@@ -1,4 +1,4 @@
-# Hook, version 2 : ta structure, contrôlée (26/12/2026, en attente de l'avis de Franco)
+# Hook, version 2 : ta structure, contrôlée (26/12/2026, validé par Franco, D-134)
 
 Demande de Franco : « Le hook montre des evements plus loin dans l'histoire . cela  doit servir pour la problematique  du style ( qui a  ...., pourquoi ....., comment ....)  et ensuite pour  le savoir revenons un peu en arriere  , question premiere chapitre , cta ....... »
 
