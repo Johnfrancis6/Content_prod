@@ -6,6 +6,8 @@
 
 **Style**: the "sticker" base Franco picked (2026-12-14): round head, thick dark outline, flat bright fills, stick limbs, mitten hands. **Drawn in code**: `system/remotion/src/characters/` (parts, poses, expressions, acting helpers). Data: `system/remotion/src/characters/characters.json`. Overview of parts: `channel/characters/README.md`.
 
+**Channel character** (D-133, D-135): the student with the coin (D-78), 3D version in `system/cta/student.py`; he appears only in the first call to subscribe and on thumbnails.
+
 ## In block B: casting a video
 1. **Reuse first**. Pick from the base (`characters.json`): blase, founder, ceo, investor, engineer, journalist, plus any real person already there (elon-musk). A recurring role keeps its look across videos.
 2. **Anonymous people, from 006 (D-117)**: `anon(seed, {dim, hair, outfit, glasses, beard})` in `plain.tsx` (animatic: `char: "anon"`, `seed`, `dim`): black-and-white sticker, `dim` = background crowd. Colour is for named characters and key objects. Sheet `PlainSheet`, demo `PlainDemo`. **Until 005**: `extra(seed)` (random, stable). No approval needed: no real person, no line.

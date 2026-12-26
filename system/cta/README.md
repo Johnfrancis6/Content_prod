@@ -1,4 +1,4 @@
-# Calls to subscribe (trial, 2026-12-26, waiting for Franco)
+# Calls to subscribe (D-135, validated by Franco 2026-12-26; rule in `docs/v3/channel/animation.md`)
 First call: the channel's student (D-78) in 3D with black outlines, over the scene. Second call (middle): subscribe, then the channel picture with "+1". End call: bell, like, share (Franco, 2026-12-26).
 
 | File | Role |

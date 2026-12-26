@@ -87,6 +87,14 @@ A jump of several years: the year counts on a board, sign or calendar of the set
 ## Guests in front, main characters behind, from 008 (D-129)
 Party, conference, office, street: two anonymous people (`anon`) talk in front, large and sharp (gestures, small bubbles); the main characters are in the gap behind them, slightly blurred. When the narrator names them: one eased move of about 1.4 s (zoom about x1.5), the blur passes to the guests, who leave by the edges; then the main characters act. Once or twice per video (proposal). Example: `src/review/Step5.tsx`.
 
+## Calls to subscribe from 008 (D-135; code `system/cta/`, renders Drive `channel/cta/v1/`)
+| Call | When | Picture | Narrator (wording changes per video) |
+|---|---|---|---|
+| start, ≤ 6 s | right after the first chapter's question (D-134) | the student in 3D, black outlines, comes up, points down; button rises, hand clicks; he drops out | the student speaks: narrator's voice, a little higher and playful: "Before we go on, subscribe, right down here." |
+| middle, ≤ 5 s | after 6 min, end of a scene that leaves a question open; none if the video is under 8 min | subscribe button and click, then the channel picture with +1 | "Still with us? Subscribe, so you don't miss the next story." |
+| end, ≤ 4 s | after the last sentence, before YouTube's end screen | bell, like, share appear together, then each moves in turn | "Liked it? Bell, like, share!" |
+Each click, bell and pop has its sound (D-98). The speech bubbles of the trials only stand for the voice: no bubble in the final.
+
 ## Fixed choices (Franco, 2026-12-14, D-93)
 - Characters move at **30 i/s** (smooth; "on twos" stays available: `actTime(frame, 30, true)`).
 - Characters stay **bright** in dark scenes: only the set darkens.

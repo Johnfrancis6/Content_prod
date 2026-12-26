@@ -1,4 +1,4 @@
-# Les trois appels à s'abonner : proposition (26/12/2026, en attente de l'avis de Franco)
+# Les trois appels à s'abonner : proposition (26/12/2026, validé par Franco, D-135)
 
 Essais vidéo (sans voix) : `cta1` (l'étudiant en 3D), `cta2` (abonnement et chaîne) et `cta3` (cloche, like, partage), Drive `channel/cta/v1/`. Code : `system/cta/`.
 
