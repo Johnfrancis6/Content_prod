@@ -15,3 +15,7 @@ Essai : la liaison entre Tesla et SpaceX qui casse, hook de 008 (0:04 à 0:12). 
 2. La chaise vide, au moment où Musk sort de la pièce.
 3. Le vote des actionnaires.
 Les passages exacts se choisissent scène par scène quand 008 reprend.
+
+## Mesuré
+Essai : 3,3 s de 3D en 960×540, 80 images calculées en environ 5 min sur 4 processeurs. L'image finale en 1080p a 4 fois plus de points : le temps de calcul final reste à mesurer.
+Code : `videos/008-tesla-spacex/06_tests/blender/link3d.py` (scène), `comp3d.sh` (montage).

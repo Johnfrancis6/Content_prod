@@ -2259,6 +2259,32 @@
    "notes": "Drive videos/006-openai/07_publish/thumbnails/thumb_D_v1.png, thumb_E_v1.png, thumb_F_v1.png (media.json); logos only name the companies (D-106)"
   },
   {
+   "id": "LIC-CTA-0006",
+   "kind": "sfx",
+   "item": "'metal_chain_pickup2' by funkysandwich (Freesound 871036), 2D/3D trial of 008: chain under strain",
+   "source": "Freesound 871036",
+   "url": "https://freesound.org/s/871036/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (read on the sound's API record, 2026-12-26): commercial use, no attribution",
+   "video": "008-tesla-spacex",
+   "decision": "D-98",
+   "notes": "trial; preview mp3 used, original to download for the final"
+  },
+  {
+   "id": "LIC-CTA-0007",
+   "kind": "sfx",
+   "item": "'Metal chain set down on hard floor .wav' by 99021905683 (Freesound 571332), 2D/3D trial of 008: chain breaking",
+   "source": "Freesound 571332",
+   "url": "https://freesound.org/s/571332/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (read on the sound's API record, 2026-12-26): commercial use, no attribution",
+   "video": "008-tesla-spacex",
+   "decision": "D-98",
+   "notes": "trial; preview mp3 used, original to download for the final"
+  },
+  {
    "id": "LIC-CTA-0001",
    "kind": "sfx",
    "item": "'mouse-click-single-00.flac' by pbimal (Freesound 534103), calls to subscribe: subscribe click",
