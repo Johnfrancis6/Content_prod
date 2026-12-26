@@ -10,8 +10,8 @@ def f0(x,sr=16000,lo=70,hi=400):
         a=a/(1-np.arange(n)/(2*n)); k=sr//hi+np.argmax(a[sr//hi:sr//lo])
         if a[k]>.6: out.append(sr/k)
     return np.array(out)
-print(f"{'clip':34}{'s':>6}{'LUFS':>7}{'noise':>7}{'SNR':>5}{'pitch':>7}{'melody':>8}{'peak':>6}")
-for f in sys.argv[1:]:
+if __name__=="__main__": print(f"{'clip':34}{'s':>6}{'LUFS':>7}{'noise':>7}{'SNR':>5}{'pitch':>7}{'melody':>8}{'peak':>6}")
+for f in (sys.argv[1:] if __name__=="__main__" else []):
     x=load(f); r=np.sqrt(np.convolve(x**2,np.ones(800)/800,'same')[::400]+1e-12); db=20*np.log10(r)
     L=re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1]
     p=f0(x); st=12*np.log2(p/np.median(p)); mel=np.percentile(st,90)-np.percentile(st,10)

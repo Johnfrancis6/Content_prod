@@ -19,3 +19,6 @@ Essais : Drive `channel/voices/trial_2026-12/` (`voix_essai.mp4`, `etudiant_avec
 
 ## À faire par Franco, plus tard et seulement s'il le veut
 Refaire `FEMALE_FR_calm` et `FEMALE_FR_emotion` dans ElevenLabs (textes : `channel/voices/references_fr.md` § 4).
+
+## Voix « mêlée » (remarque de Franco, 26/12)
+« Pourquoi la voix semble mele  a  d'autre voix ». Cause probable, pas prouvée : l'outil qui change la hauteur, et des coupes au milieu d'une phrase. Version 3 : `comparaison_voix.mp4`, `etudiant_avec_voix_3.mp4`. Proposé : ne plus utiliser cet outil ; une prise par réplique ; réponses et étudiant 4 % plus rapides et plus aigus.
