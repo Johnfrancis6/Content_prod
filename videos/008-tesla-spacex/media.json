@@ -950,5 +950,61 @@
   "drive_id": "1MTO_xlztkFUnUGbPJy818lJcoJ1enAkX",
   "added": "2026-12-26",
   "by": "redesign session, 3D frames (Blender), student and profile picture for system/remotion/public"
+ },
+ {
+  "path": "06_sound/amb/BIRDS.mp3",
+  "sha256": "1425fa3f8ab78b606b477c3dfb2a30827e2acab94c6b29fa981b623c1c52cd1a",
+  "drive_id": "1yOrMSKquJyaDVM42igyUajpNriZBgFxJ",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
+ },
+ {
+  "path": "06_sound/amb/COUGH.mp3",
+  "sha256": "353f16e334d167e69f83d6db29ce7668a161b7387d543a5476ed797d84c318a3",
+  "drive_id": "1HhCcnY_E1lfKA5BPdPIZqzs7-ddKsdM7",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
+ },
+ {
+  "path": "06_sound/amb/COURT.mp3",
+  "sha256": "23d5867c450520d86ebcef7c995ad7da23e884350bbec39e98fa5091f822e325",
+  "drive_id": "1ls-jL2Z-QxQ6g_2W9BDE2qk9nC6DxShY",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
+ },
+ {
+  "path": "06_sound/amb/HALL.mp3",
+  "sha256": "4e8bc08c35d7c8892f74011b7a8acbe4a67dd536c387637e7e0b80490fd3068f",
+  "drive_id": "1m9piV26_4qIyl4Hh4kEaGSBRzxFtvGOY",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
+ },
+ {
+  "path": "06_sound/amb/MIC.mp3",
+  "sha256": "1e601b3acf65870fef66e2bdd8dc9b1330393d87dd354a3c8d283a76ad981b77",
+  "drive_id": "138VngvYxnqk2XXhiLhgK6jrADLV5VL11",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
+ },
+ {
+  "path": "06_sound/amb/MURMUR.mp3",
+  "sha256": "162e1e62690ea2249d0f62aba8153732011aeddf99b540997051dcf0911dd758",
+  "drive_id": "1B4Zt3HfXuVzJ1dm9uHo96yvieUmSQNvZ",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
+ },
+ {
+  "path": "06_sound/amb/RAIN.mp3",
+  "sha256": "568be2e92d8151edcb277338513baef3c419962e70b18186e7812fe54f52c4bd",
+  "drive_id": "1MV4u6cOtWNEgkqyx_x3Uf8sOoPUYWUk9",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
+ },
+ {
+  "path": "06_sound/amb/ROOM.mp3",
+  "sha256": "7e8060be99b6afb0049e1a5aab9cb41054c3bfc6d835ea16f37a2f2de4425d97",
+  "drive_id": "1T2MvJyz4Owyfk-1ERCkjwvxK5jenFVNY",
+  "added": "2026-12-26",
+  "by": "block D, ambiences (licences.json)"
  }
 ]

@@ -1,6 +1,6 @@
 # 008-tesla-spacex — handover (V3 approved 2026-12-26, block D started)
 
-**Resumed by Franco, 2026-12-26 (N0028): « Reprendre SpaceX ». Rules D-132 to D-140 are applied in v3 of the script and v2 of the animatic; steps in `views/reprise_fr.md`. No Shorts now (D-139).**
+**Resumed by Franco, 2026-12-26 (N0028): « Reprendre SpaceX ». Rules D-132 to D-140 are applied in v3 of the script and v2 of the animatic; steps in `views/reprise_fr.md`. Shorts asked for on 2026-12-26: « a la fin prepare les shorts ».**
 
 ## Franco's words (copy into every handover)
 - 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). Later: « Créer Denholm. je valide le script. » (N0022): V1 and V2 recorded; gate P is not.
@@ -14,19 +14,19 @@
 - Voices v3, EN 9 min 53 s and FR same length: unchanged lines kept, new lines and men's replies new takes (D-138). `fr/carry.py` moves the kept French lines. Checked by Whisper only.
 - Animatic v2: the scenes keep the clock of voice v1; `system/remotion/src/v008/clock.ts` maps it to today's voice; additions in `extra.tsx` (hook questions, calls, 3D clips). S07 and the end of S12 livelier, price tag in S10.
 - 3D (`06_tests/blender/`): `link3d.py` 6.4 s, `chair3d.py` 1:44, `vote3d.py` 6:51; 10 s in all. Frames, the student and the profile picture must be in `system/remotion/public/v3/008-tesla-spacex/` (Drive `05_production/public_v2.tar`).
-- Draft sound: `06_sound/mix_animatic.py` (4 catalogue tracks, about 90 effects); ambiences and the final mix are for block D.
+- Final sound: `06_sound/final_mix.py` (4 tracks, ambiences, 91 effects), EN and FR; the inputs are on Drive (paths in its docstring).
+- Sets: those of the animatic, refined in code (`v008/sets.tsx`); no generated sets (Franco, N0030). Denholm and the French voice approved (N0030).
+- End screen: 9 s of calm wall added after the last word (film 10:01); everything before it keeps the timing of V3.
+- Package: `07_publish/build.py` writes the description, chapters, sources and publish.json; guide `upload_guide.md`.
+- Shorts: three, S1 to S3, `v008/shorts.tsx` + `shorts.json` (pieces of the film, own vertical camera, captions word by word, call near the start); sound `06_sound/shorts_mix.py`; render with `COMP=S1 node system/v3/a008.mjs final`.
 
 ## Open for Franco
-0. V3 approved: « je valide .  4,5/5 » (N0029); no timing change any more.
-0b. Illustrated sets (9 prompts, `05_production/prompts/`): by him in Gemini, or by `wd-image gen` when the free daily quota is back (used up 2026-12-26; about 5 a day).
-1. The voice, EN and FR (sent 2026-12-25): no answer yet.
-2. Robyn Denholm's sheet (sent 2026-12-25): no answer yet. On his OK only: `status: "franco_ok"` in `characters.json`.
-3. Gate P done 2026-12-26 (N0025): thumbnails N1, N2, N4.
+1. V4: the final video, then the Shorts.
+2. Open by hand: the SEC filing and the Quartz link (they refuse automated access).
 
 ## Next step
-1. Sets in `05_production/sets/`, wired in `IMG` of `v008/sets.tsx`; 3D frames at 1920 px; then 1080p picture.
-2. After V3 OK: illustrated sets (slots `IMG` in `v008/sets.tsx`), final picture, sound.
-3. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/carry.py`; a line whose words change in the middle of a scene may need an anchor in `clock.ts`.
+1. Final file = parts rendered by `a008.mjs final` joined, plus the mix; then checks, Drive `00_PUBLISH/`, V4.
+2. Publication by Franco with `upload_guide.md`; re-check the news that day.
 
 ## Watch
 - Never say or show: a record loss for Tesla, who walked away, the price gap, China as the cause, that Musk used his veto. The two folders close together, unlabelled.
