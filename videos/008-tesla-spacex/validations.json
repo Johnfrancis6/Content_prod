@@ -40,5 +40,27 @@
    "N0025"
   ],
   "scores": []
+ },
+ {
+  "gate": "V3",
+  "date": "2026-12-26",
+  "verdict": "approved",
+  "versions": {
+   "script": 3,
+   "audio": 3
+  },
+  "franco_notes": [
+   "« je valide .  4,5/5 » (redesign session), on animatic v2, sent with English voice, draft sound and the French voice apart. Sentence, minutes and E5 (hook clear in 30 s) not given; no answer on removing one question of the hook: it stays."
+  ],
+  "notes_decided": [
+   "N0029"
+  ],
+  "scores": [
+   {
+    "criterion": "E10",
+    "value": 4.5,
+    "note": "V3, animatic v2"
+   }
+  ]
  }
 ]

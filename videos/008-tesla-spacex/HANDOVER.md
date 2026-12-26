@@ -1,4 +1,4 @@
-# 008-tesla-spacex — handover (redesign session: resumed, animatic v2, 2026-12-26)
+# 008-tesla-spacex — handover (V3 approved 2026-12-26, block D started)
 
 **Resumed by Franco, 2026-12-26 (N0028): « Reprendre SpaceX ». Rules D-132 to D-140 are applied in v3 of the script and v2 of the animatic; steps in `views/reprise_fr.md`. No Shorts now (D-139).**
 
@@ -17,13 +17,14 @@
 - Draft sound: `06_sound/mix_animatic.py` (4 catalogue tracks, about 90 effects); ambiences and the final mix are for block D.
 
 ## Open for Franco
-0. **V3, animatic v2**: verdict, score 1 to 5, one sentence, minutes to change; is the hook clear in 30 s?
+0. V3 approved: « je valide .  4,5/5 » (N0029); no timing change any more.
+0b. Illustrated sets (9 prompts, `05_production/prompts/`): by him in Gemini, or by `wd-image gen` when the free daily quota is back (used up 2026-12-26; about 5 a day).
 1. The voice, EN and FR (sent 2026-12-25): no answer yet.
 2. Robyn Denholm's sheet (sent 2026-12-25): no answer yet. On his OK only: `status: "franco_ok"` in `characters.json`.
 3. Gate P done 2026-12-26 (N0025): thumbnails N1, N2, N4.
 
 ## Next step
-1. Franco's V3 notes: record his exact words, change the scenes, `data`, render, E7 again.
+1. Sets in `05_production/sets/`, wired in `IMG` of `v008/sets.tsx`; 3D frames at 1920 px; then 1080p picture.
 2. After V3 OK: illustrated sets (slots `IMG` in `v008/sets.tsx`), final picture, sound.
 3. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/carry.py`; a line whose words change in the middle of a scene may need an anchor in `clock.ts`.
 

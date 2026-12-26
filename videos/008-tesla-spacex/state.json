@@ -1,19 +1,19 @@
 {
  "video": "008-tesla-spacex",
- "stage": "V3_pending",
+ "stage": "block_D_running",
  "locks": {
   "facts": null,
-  "script": null,
-  "audio": null,
+  "script": 3,
+  "audio": 3,
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: V3 verdict on animatic v2; voices v3 EN and FR; Denholm's sheet",
+ "waiting_for": "franco: who makes the illustrated sets (Gemini, or the free daily quota); French voice; Denholm's sheet",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
-  "major": 1,
+  "major": 0,
   "minor": 0
  },
- "updated": "2026-12-26T20:00:00Z"
+ "updated": "2026-12-26T16:20:00Z"
 }

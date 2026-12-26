@@ -189,11 +189,11 @@
   "target": "thumbnail",
   "severity": "major",
   "problem": "Franco, 2026-12-25, block B session 1: 'aucune miniature n'est valide  .Je prefere plutot  une images ou  elon est arrete de a  gauche en face , les mains croiser potant une veste  , et les 02 entreprises  dans un decor a  droite avec des chaines qui se cassent  entre eux.  Musk devant  etre representer fildelement en dessin.'",
-  "status": "open",
-  "resolution": null,
-  "evidence": "block B session 1, 2026-12-25",
+  "status": "closed",
+  "resolution": "Three thumbnails picked by Franco at gate P (N1, N2, N4).",
+  "evidence": "N0025",
   "reason": null,
-  "closed_by": null
+  "closed_by": "producer"
  },
  {
   "id": "N0015",
@@ -387,6 +387,20 @@
   "problem": "Franco, 2026-12-26, redesign session, to \"do I resume SpaceX now, with the rhythm rule?\": 'Reprendre SpaceX'",
   "status": "closed",
   "resolution": "Pause of N0023 lifted. Order of work: views/reprise_fr.md. Script v3 = v2 + approved hook (N0026), three calls to subscribe (D-135), one relaunch at the end of S10 (D-140).",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer"
+ },
+ {
+  "id": "N0029",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "V3, animatic v2",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-26, redesign session, asked 1) does he validate animatic v2, with a score, 2) is the question « How did the most powerful man in the room end up outside it? » removed from the hook: « je valide .  4,5/5 »",
+  "status": "closed",
+  "resolution": "V3 approved, 4.5/5. Question 2 not answered: the hook stays as he approved it (N0026), nothing removed. Script v3 and timing locked for the final picture. The French voice and Denholm's sheet were not named.",
   "evidence": "redesign session, 2026-12-26",
   "reason": null,
   "closed_by": "producer"
