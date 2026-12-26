@@ -1,7 +1,7 @@
 # 008-tesla-spacex · V3 : l'animatique version 2, à valider
 
-- **Animatique v2** (9 min 53 s, 540p, voix anglaise, musiques et bruitages provisoires) : [voir sur Drive](LINK)
-- **Voix française v3** : [écouter](LINKFR)
+- **Animatique v2** (9 min 53 s, 540p, voix anglaise, musiques et bruitages provisoires) : [voir sur Drive](https://drive.google.com/file/d/1ioPGPfJL6cYv-y0H6l7Zk3oLUVIu6Xb9/view)
+- **Voix française v3** : [écouter](https://drive.google.com/file/d/1wuwnyzQ4Dq9iaL-qikDgDyfSvIFeexXg/view)
 - Pour une remarque, donne le minutage, écrit en haut à gauche. La version 1 : `V3_review_v1_fr.md`.
 
 ## Ce qui est nouveau

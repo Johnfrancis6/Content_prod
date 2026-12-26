@@ -936,5 +936,19 @@
   "drive_id": "109Mm1ux2cnh3cQVIoG4zVd-BwK8UAFq6",
   "added": "2026-12-26",
   "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
+ },
+ {
+  "path": "05_production/008_animatic_v2.mp4",
+  "sha256": "e53deff009256393b046405118ffbcd6d60062586be2fc527911ca72292f5cc1",
+  "drive_id": "1ioPGPfJL6cYv-y0H6l7Zk3oLUVIu6Xb9",
+  "added": "2026-12-26",
+  "by": "redesign session, animatic v2, 540p, draft mix"
+ },
+ {
+  "path": "05_production/public_v2.tar",
+  "sha256": "cdf45a9d4715ef14a6f122f2bedb367fe701cea50c01346fa518ef1aaba27ef4",
+  "drive_id": "1MTO_xlztkFUnUGbPJy818lJcoJ1enAkX",
+  "added": "2026-12-26",
+  "by": "redesign session, 3D frames (Blender), student and profile picture for system/remotion/public"
  }
 ]
