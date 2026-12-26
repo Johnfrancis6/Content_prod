@@ -3,7 +3,7 @@
 
 ## 1. Mission
 - Documented stories of **what one company lived through**: failures, successes, money (D-37). Each video has **its own central question** (D-38).
-- English, 16:9. **Length follows the story** (D-94); default **≈ 20 min or less** (D-104). 2–3 Shorts cut from each long video, linking to it (D-97).
+- English, 16:9. **Length follows the story** (D-94); default **≈ 20 min or less** (D-104). Shorts are drawn from the finished video, later and re-produced for the format (D-139).
 - Audience: curious English speakers with no finance training. Every technical term is explained the first time.
 - Franco is the showrunner: agents propose and build, he decides (D-90). The agent **proposes improvements often** (D-108).
 
