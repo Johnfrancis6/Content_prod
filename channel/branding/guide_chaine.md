@@ -22,7 +22,7 @@ Personnalisation → **Informations de base** :
 - **Description** : à coller telle quelle (en anglais, c'est la langue de la chaîne).
 
 ```
-Whose Dime tells documented stories of what companies live through: their failures, their successes and how they grew. Each video follows one central question, told from primary sources (SEC filings, annual reports, court records, research papers) that are shown on screen and listed in the description.
+Whose Dime tells documented stories of what companies live through: their failures, their successes and how they grew. Each video follows one central question, told from primary sources (SEC filings, annual reports, court records, research papers) that are shown on screen and listed in the pinned comment.
 
 How the videos are made: research from primary sources, a script checked fact by fact, and human validation at every stage. Voices are synthetic; none imitates a real person. Real people speak only their own documented words, flagged on screen. Drawn scenes marked "Reconstruction" are re-enactments.
 

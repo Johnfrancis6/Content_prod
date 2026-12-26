@@ -6,10 +6,12 @@
 
 **Packaging outputs** (`videos/NNN-slug/07_publish/packaging_fr.md`, before deep research)
 - Demand check: `wd-yt outliers "<subject>"` (views vs their channel median over its last 30 long uploads), the outliers, what they promised; noted in `00_brief/brief.md`. **Patterns taken** (D-103): title formula, thumbnail, hook, structure, re-hooks, each with its source video and the changes that make the difference (checklist in `weekly.md`).
-- 10–30 English titles **by category**: search terms (phrases people type or easily imagine), curiosity (a gap or riddle), number/stakes, contrast/paradox, … (Franco, D-97).
-- **3 generated thumbnail variants** (D-102): prompts from Franco's ideas and the outlier thumbnails; 2–3 words max, one face or object; real people **caricatured** and recognisable (D-106); generated (`wd-image gen --kind thumb`, Cloudflare; beyond the daily allocation, Franco in the Gemini app), only retouched (crop, text set or checked letter by letter, colour); each passes `wd-image check --kind thumb` and the glance test at 160 px → `07_publish/thumbnails/` on Drive + `media.json`.
+- English titles in **4 families** (D-133), 2–5 each: **profile** (answers a problem of the viewer), **search** (words people type; check autocomplete), **answer to the thumbnail** (promises the answer, never gives it), **news**.
+- **5 thumbnails** (D-133), one per kind: curiosity (known striking fact) · exaggeration · profile (the channel's student, D-78, standing for the viewer) · inspired by a large channel (pattern only, D-103) · one object + one figure, no face. The agent writes the prompts (`thumbnails/gemini_*_fr.md`: 16:9, thick black outlines, flat vivid colours, plain background, empty title area, no text); **Franco generates in Gemini**; the agent sets the text in code (`title.js`, example 008).
+- **Text**: 2–4 words that raise a question or a shock and do not repeat the title; never on a face, nothing bottom right (duration badge); every claim true in the video. Real people caricatured (D-106). `wd-image import` + `check --kind thumb` + glance test at 160 px → `07_publish/thumbnails/` on Drive + `media.json`.
+- **Franco picks 3** to go online (YouTube's limit per test), each paired with a title; 2 in reserve.
 - Recommendation; the hook's promise in one line.
-- Weekly program: the 3 variants are described on Sunday (Franco OKs the ideas) and generated on the video's own day (D-104); Franco picks **on the images**.
+- Weekly program: the ideas are described on Sunday (Franco OKs them) and generated on the video's own day (D-104); Franco picks **on the images**.
 
 **Research outputs** (`videos/NNN-slug/01_research/`)
 - `facts.json`: every fact with source, date, quote text where quoted; a working central question.
@@ -19,7 +21,7 @@
 
 **Steps**
 1. New video: copy `videos/_template/` to `videos/NNN-slug/` (next free number; slug = company, lowercase, hyphens); `state.json` stage `A_running`.
-2. **Packaging pass** (outputs above; skip what the Sunday program already did). Stop ◆ P: Franco picks 1 title + 1 generated thumbnail (D-102) (`notes.json`, `stage: "franco_pick"`; `validations.json` `gate: "P"`). An idea that cannot be packaged is dropped or re-angled.
+2. **Packaging pass** (outputs above; skip what the Sunday program already did). Stop ◆ P: Franco picks 3 thumbnails with their titles, 1 as default (D-133) (`notes.json`, `stage: "franco_pick"`; `validations.json` `gate: "P"`). An idea that cannot be packaged is dropped or re-angled.
 3. Research on the chosen promise (light track: the promise only, quick check of stated figures, no Braintrust later): primary sources first (filings, court records, interviews, the company's own words); note what is contested. Full check on money, dates, who did what, quotes; no extra pass on details that do not change the story (overview rule 2).
 4. Fact-check: a subagent reads `facts.json` and the source copies, never your reasoning; notes to `notes.json`; you close or refuse each with a reason.
 5. Write `story_fr.html` and `summary_fr.md` from the checked facts only.

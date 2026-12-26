@@ -11,11 +11,11 @@ Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text 
    - **validated pair**: outlier proving this subject in this packaging (title + thumbnail); channel traits are no filter;
    - subject + angle (5 lines), central question;
    - track: **light** or **full** (D-104);
-   - 10 titles by category (search, curiosity, number/stakes, contrast) + the pick;
+   - 10 titles in the 4 families of D-133 + the pick;
    - the hook's promise in one line, and the proven hook / structure / re-hook patterns it borrows (D-103, rule below);
    - demand evidence: 2–3 outliers with score.
 5. **Thumbnail research**: for each idea, the top outlier thumbnails of `wd-yt` (Drive contact sheet): name the patterns (face size, words, colour, object, emotion, composition) → `thumbnails.md`.
-6. **Thumbnail ideas, described** (not generated on Sunday): per idea, 3 variants in words (composition, face/object, 2–3 words of text, colour, the outlier pattern borrowed), from Franco's ideas when he sent some, else from step 5 → `thumbnails.md`.
+6. **Thumbnail ideas, described** (not generated on Sunday): per idea, 5 variants in words, one per kind (D-133, `blocks/A.md`) (composition, face/object, 2–3 words of text, colour, the outlier pattern borrowed), from Franco's ideas when he sent some, else from step 5 → `thumbnails.md`.
 7. **Priority order**: the 6 ideas ranked (demand × packaging strength × effort) = the week's days. Stop ◆ P: Franco picks titles, OKs or changes the thumbnail ideas, reorders.
 
 ## Copy rule (D-103)
@@ -30,10 +30,10 @@ Checklist per copied idea (one line each in `ideas.md` or the video's `00_brief/
 - [ ] title not identical to theirs.
 
 ## Monday–Saturday
-Next idea in priority order. First step of the day: **generate its 3 thumbnails** from the OK'd ideas (`wd-image gen --kind thumb`, Cloudflare, 3 of the 5 free images/day; retouch only; `wd-image check` + 160 px glance test); Franco picks on images. **Light track**: research on the chosen promise only, quick fact check of stated figures, no Braintrust, full animatic, ≈ 20 min or less. **Full track**: the v3 pipeline as in `overview.md`.
+Next idea in priority order. First step of the day: **its 5 thumbnails** from the OK'd ideas (Franco in Gemini from the agent's prompts, D-133; the agent sets the text; `wd-image check` + 160 px glance test); Franco picks on images. **Light track**: research on the chosen promise only, quick fact check of stated figures, no Braintrust, full animatic, ≈ 20 min or less. **Full track**: the v3 pipeline as in `overview.md`.
 
 ## Quota and cost (measured 2026-12-20)
-YouTube Data API: 10,000 units/day by default; one `wd-yt outliers` run ≈ 100 + 2–3 per channel (Buffett: 172). Log: `research_notes/yt/quota_log.jsonl`. Images: Cloudflare FLUX.2 [dev] ≈ 5 per day on the free 10,000 neurons (code 4006 after); Gemini image API quota 0 on the free tier. 3 thumbnails per video day fit the free allocation.
+YouTube Data API: 10,000 units/day by default; one `wd-yt outliers` run ≈ 100 + 2–3 per channel (Buffett: 172). Log: `research_notes/yt/quota_log.jsonl`. Images: Cloudflare FLUX.2 [dev] ≈ 5 per day on the free 10,000 neurons (code 4006 after); Gemini image API quota 0 on the free tier. Thumbnails no longer use it (D-133).
 
 ## Done when (Sunday)
-The 6 files (`lessons.md`, `trends.md`, `demand.md`, `ideas.md`, `thumbnails.md`, `report_fr.md`) exist, within ≈ 4 h; Franco has the summary, the 18 thumbnail ideas and the priority question.
+The 6 files (`lessons.md`, `trends.md`, `demand.md`, `ideas.md`, `thumbnails.md`, `report_fr.md`) exist, within ≈ 4 h; Franco has the summary, the 30 thumbnail ideas and the priority question.
