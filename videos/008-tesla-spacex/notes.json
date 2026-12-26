@@ -320,5 +320,19 @@
   "evidence": "block C session 2, 2026-12-26 (message to session C 3)",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0024",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "video 008, packaging",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-26, redesign session: '1.ok , 2. un profile unique pour l'instant  celui de la chaine qui sera caricaturee plutard, 3. Avec gemini. Maximum 03 liens utiles .  Pour la suite on l'applique a la  video de space x. il sera le file rouge.'",
+  "status": "closed",
+  "resolution": "008 is the pilot of the redesign, topic by topic, led by the redesign session; packaging first (07_publish/packaging_v2_fr.md, thumbnails/gemini_v2_fr.md). Animatic, voices and other production stay paused (N0023). No thumbnail picked yet, V3 still open.",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

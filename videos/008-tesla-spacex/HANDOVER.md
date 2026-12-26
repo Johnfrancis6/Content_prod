@@ -1,6 +1,7 @@
 # 008-tesla-spacex — handover (block C session 3: animatic v1 made, V3 open, 2026-12-26)
 
 **PAUSED by Franco, 2026-12-26 (N0023): « Met  le processus  de cette video en pause et ouvre une nouvelle session je vais   effectuer une refonte  du systeme ». Start nothing until he says to resume. Read the redesigned system first.**
+**Exception (N0024, D-132): 008 is the pilot of the redesign. The redesign session works on its packaging (`07_publish/packaging_v2_fr.md`); everything else stays paused.**
 
 ## Franco's words (copy into every handover)
 - 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). Later: « Créer Denholm. je valide le script. » (N0022): V1 and V2 recorded; gate P is not.
