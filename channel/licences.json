@@ -2441,6 +2441,66 @@
    "licence": "GNU GPL for the program; images and videos made with it belong to their author, commercial use included. Python scripts that use Blender's API fall under the GPL if they are distributed",
    "video": "008-tesla-spacex",
    "notes": "Read through search extracts of the Blender manual and FAQ (blender.org refuses automated download). Trial only; not in the repo, not in setup.sh"
+  },
+  {
+   "id": "LIC-FS-0073",
+   "item": "'Room Tone Office Quiet Distant Traffic.wav' by mzui (Freesound 135097), 008-tesla-spacex ROOM: quiet office room tone",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by mzui",
+   "url": "https://freesound.org/people/mzui/sounds/135097/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences and effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-26; HQ mp3 preview, Drive videos/008-tesla-spacex/06_sound/amb/ROOM.mp3, sha256 7e8060be99b6afb0…",
+   "video": "008-tesla-spacex"
+  },
+  {
+   "id": "LIC-FS-0074",
+   "item": "'Concrete Hallway with Air Conditioner' by ecfike (Freesound 474458), 008-tesla-spacex HALL: corridor ambience",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by ecfike",
+   "url": "https://freesound.org/people/ecfike/sounds/474458/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences and effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-26; HQ mp3 preview, Drive videos/008-tesla-spacex/06_sound/amb/HALL.mp3, sha256 4e8bc08c35d7c889…",
+   "video": "008-tesla-spacex"
+  },
+  {
+   "id": "LIC-FS-0075",
+   "item": "'Microphone foley - bumps, thumbs, touching cables, unplugging XLR, windscreen' by RavenWolfProds (Freesound 653550), 008-tesla-spacex MIC: microphone handling",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by RavenWolfProds",
+   "url": "https://freesound.org/people/RavenWolfProds/sounds/653550/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences and effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-26; HQ mp3 preview, Drive videos/008-tesla-spacex/06_sound/amb/MIC.mp3, sha256 d514c042ed123902…",
+   "video": "008-tesla-spacex"
+  },
+  {
+   "id": "LIC-FS-0076",
+   "item": "'Male cough' by aldenroth2 (Freesound 272029), 008-tesla-spacex COUGH: one cough in the audience",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by aldenroth2",
+   "url": "https://freesound.org/people/aldenroth2/sounds/272029/",
+   "checked": "2026-12-26",
+   "status": "ok",
+   "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
+   "notes": "D-98 (agent finds ambiences and effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-26; HQ mp3 preview, Drive videos/008-tesla-spacex/06_sound/amb/COUGH.mp3, sha256 353f16e334d167e6…",
+   "video": "008-tesla-spacex"
+  },
+  {
+   "id": "LIC-MAP-0001",
+   "kind": "image",
+   "item": "World land outline (Natural Earth, 1:110m), redrawn as one flat shape in 008's map",
+   "source": "Natural Earth, through the npm package world-atlas",
+   "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "checked": "2026-12-26",
+   "status": "to_check",
+   "licence": "Public domain according to Natural Earth's terms (terms page not re-read this session); world-atlas package: ISC",
+   "video": "008-tesla-spacex",
+   "notes": "system/remotion/src/v008/sc3.tsx, LAND"
   }
  ]
 }

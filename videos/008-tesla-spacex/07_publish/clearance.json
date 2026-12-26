@@ -1,0 +1,89 @@
+{
+ "video": "008-tesla-spacex",
+ "items": [
+  {
+   "check": "Allegations are attributed",
+   "status": "pass",
+   "evidence": [
+    "8 script lines cite an allegation, a dispute or a contested fact; 5 carry an attribution or a quote in the line (computed), 3 are attributed by their context (read by hand, system/publish/review_<video>.json)",
+    "A2/A3 fact-check pass, stage 02 (K2, K3)"
+   ]
+  },
+  {
+   "check": "No realistic likeness or caricature of a real person, thumbnail included",
+   "status": "pass",
+   "evidence": [
+    "video: Elon Musk and Robyn Denholm drawn in the channel's cartoon sticker style (Denholm approved by Franco, N0030); all others are plain black-and-white figures; the two folders close together, unlabelled; quotes are real (F012, F015 and Denholm's), checked against the sources",
+    "thumbnails N1, N2, N4: cartoon caricature of Musk (LIC-GEM-0008); no invented quote"
+   ]
+  },
+  {
+   "check": "Logos are used for identification only",
+   "status": "pass",
+   "evidence": [
+    "video: 0 logo layers in shots.json (drawn in code only, D-55)",
+    "video: company names in plain letters, no logo; world map from Natural Earth, public domain"
+   ]
+  },
+  {
+   "check": "Primary documents are preferred over press screenshots",
+   "status": "pass",
+   "evidence": [
+    "0 document shots, all primary sources: "
+   ]
+  },
+  {
+   "check": "Every third-party asset is in the register",
+   "status": "warn",
+   "note": "not ok: ['LIC-GEM-0008', 'LIC-PIX-0002']. ",
+   "evidence": [
+    "51 assets checked against channel/licences.json",
+    "voices: reference clips brought by Franco, cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision (003 N0061); no voice imitates a real person: Musk's and Denholm's words are read by the channel's voices"
+   ]
+  },
+  {
+   "check": "No financial advice and no expert persona",
+   "status": "pass",
+   "evidence": [
+    "0 forbidden phrases (bible §3 list + 2) in script, titles and description (computed)",
+    "description says \"Not financial advice.\""
+   ]
+  },
+  {
+   "check": "Every on-screen fact matches facts.json",
+   "status": "pass",
+   "evidence": [
+    "0 fact ids on screen, all in facts.json (computed); PI1 100 % at stage 08 (picture_guide.md)",
+    "contested facts on screen use their agreed wording: none"
+   ]
+  },
+  {
+   "check": "Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)",
+   "status": "pass",
+   "evidence": [
+    "measured -14.4 LUFS, -1.4 dBTP (06_sound/mix.json or measured.json)"
+   ]
+  },
+  {
+   "check": "Package fits YouTube limits (title <= 100, description <= 5000 without < >, chapters from 0:00, >= 3, >= 10 s)",
+   "status": "pass",
+   "evidence": [
+    "description 768 characters",
+    "6 chapters, first at 0",
+    "subtitles.srt: PU3 100 % (system/publish/subtitles.py --check)"
+   ]
+  },
+  {
+   "check": "Title form (D-84 Q6: contrast/bet title from the promise, no \"X explained\", duration right if stated)",
+   "status": "warn",
+   "note": "\"Tesla SpaceX Merger Explained: Why It Was Called Off\" names the format, not the story (D-84 Q6: contrast/bet title from the promise)"
+  },
+  {
+   "check": "AI disclosure as Franco decided (bible §10; D-84 Q15: unticked)",
+   "status": "pass",
+   "evidence": [
+    "altered_or_synthetic = False: Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."
+   ]
+  }
+ ]
+}

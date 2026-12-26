@@ -2,7 +2,7 @@
  "video": "008-tesla-spacex",
  "kind": "custom scenes: system/remotion/src/v008",
  "fps": 30,
- "duration": 592.75,
+ "duration": 601.5,
  "audio": "v3/008-tesla-spacex/voice.wav",
  "blocks": [
   {
@@ -884,7 +884,7 @@
   {
    "id": "B14.05",
    "from": 588.576,
-   "to": 592.75,
+   "to": 601.5,
    "stations": [
     {
      "id": "w0",
@@ -4367,7 +4367,7 @@
    "scene": "S14",
    "block": "B14.04",
    "from": 585.647,
-   "to": 592.75,
+   "to": 587.947,
    "cam": {
     "x": 1490,
     "y": 310,
@@ -4377,6 +4377,66 @@
     "x": 1540,
     "y": 290,
     "zoom": 2.9
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the table, the empty frame (HOLD)"
+  },
+  {
+   "id": "174",
+   "scene": "S14",
+   "block": "B14.05",
+   "from": 587.947,
+   "to": 592.3,
+   "cam": {
+    "x": 1540,
+    "y": 290,
+    "zoom": 2.9
+   },
+   "pan": {
+    "x": 1540,
+    "y": 290,
+    "zoom": 2.9
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the table, the empty frame (HOLD)"
+  },
+  {
+   "id": "175",
+   "scene": "S14",
+   "block": "B14.05",
+   "from": 592.3,
+   "to": 595.2,
+   "cam": {
+    "x": 1540,
+    "y": 290,
+    "zoom": 2.9
+   },
+   "pan": {
+    "x": 1150,
+    "y": 470,
+    "zoom": 1.28
+   },
+   "tempo": "calm",
+   "trans": "continue",
+   "note": "the table, the empty frame (HOLD)"
+  },
+  {
+   "id": "176",
+   "scene": "S14",
+   "block": "B14.05",
+   "from": 595.2,
+   "to": 601.5,
+   "cam": {
+    "x": 1150,
+    "y": 470,
+    "zoom": 1.28
+   },
+   "pan": {
+    "x": 1140,
+    "y": 475,
+    "zoom": 1.24
    },
    "tempo": "calm",
    "trans": "continue",

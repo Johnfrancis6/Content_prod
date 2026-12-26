@@ -1,0 +1,79 @@
+{
+ "video": "008-tesla-spacex",
+ "by": "block D, redesign session, 2026-12-26",
+ "note": "Lines that cite a contested fact without an attribution word in the line itself; each is attributed by its context.",
+ "lines": {
+  "The other directors settled for $60 million, covered by insurance": "F046: court record; the settlement is a public fact, the scene is the 2022 ruling itself",
+  "And he won": "F046, F047: the court rulings themselves",
+  "The first time, there were shareholders t": "F046, F044: recalls the 2016 deal and the trial already told and sourced in S02 and S03"
+ },
+ "assets": [
+  "LIC-FONT-0001",
+  "LIC-FONT-0002",
+  "LIC-FONT-0003",
+  "LIC-FONT-0004",
+  "LIC-QWEN-0001",
+  "LIC-GEM-0008",
+  "LIC-BLE-0001",
+  "LIC-CTA-0001",
+  "LIC-CTA-0002",
+  "LIC-CTA-0003",
+  "LIC-CTA-0004",
+  "LIC-CTA-0005",
+  "LIC-CTA-0006",
+  "LIC-CTA-0007",
+  "LIC-FS-0001",
+  "LIC-FS-0003",
+  "LIC-FS-0005",
+  "LIC-FS-0018",
+  "LIC-FS-0020",
+  "LIC-FS-0029",
+  "LIC-FS-0033",
+  "LIC-FS-0034",
+  "LIC-FS-0037",
+  "LIC-FS-0038",
+  "LIC-FS-0039",
+  "LIC-FS-0040",
+  "LIC-FS-0043",
+  "LIC-FS-0047",
+  "LIC-FS-0048",
+  "LIC-FS-0049",
+  "LIC-FS-0051",
+  "LIC-FS-0052",
+  "LIC-FS-0054",
+  "LIC-FS-0055",
+  "LIC-FS-0060",
+  "LIC-FS-0061",
+  "LIC-FS-0062",
+  "LIC-FS-0063",
+  "LIC-FS-0064",
+  "LIC-FS-0065",
+  "LIC-FS-0066",
+  "LIC-FS-0073",
+  "LIC-FS-0074",
+  "LIC-FS-0075",
+  "LIC-FS-0076",
+  "LIC-MUS-0001",
+  "LIC-MUS-0002",
+  "LIC-MUS-0003",
+  "LIC-OV-0011",
+  "LIC-OV-0060",
+  "LIC-PIX-0002"
+ ],
+ "music": [],
+ "voices": [],
+ "voices_note": [
+  "voices: reference clips brought by Franco, cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision (003 N0061); no voice imitates a real person: Musk's and Denholm's words are read by the channel's voices"
+ ],
+ "real_people": {
+  "video": [
+   "video: Elon Musk and Robyn Denholm drawn in the channel's cartoon sticker style (Denholm approved by Franco, N0030); all others are plain black-and-white figures; the two folders close together, unlabelled; quotes are real (F012, F015 and Denholm's), checked against the sources"
+  ],
+  "thumbnail": [
+   "thumbnails N1, N2, N4: cartoon caricature of Musk (LIC-GEM-0008); no invented quote"
+  ]
+ },
+ "logos": [
+  "video: company names in plain letters, no logo; world map from Natural Earth, public domain"
+ ]
+}

@@ -1,5 +1,6 @@
 // 008 animatic, scenes S11 to S14.
 import React from 'react';
+import {N} from './clock';
 import {Layer} from '../camera/camera';
 import {Box, Calendar, Chair, Crowd, Folder, Glow, INK, Line, MUSK, Paper, Person, Phone, ROBYN, Scene, Screen, Seated, Stand, T, Table, Tent, Veil, anon, box, cam, clamp, keys, lerp, rnd, s0, s1, seg, st, w} from './lib';
 import {Corridor, Rocket, Room, Stage, cal7Dec} from './sets';
@@ -142,7 +143,7 @@ export const S14: Scene = {
     {from: 540.9, tempo: 'calm', keys: [[540.9, cam(960, 600, 1.15)], [543.2, cam(990, 730, 2.2)], [545.4, cam(1030, 738, 3.5)], [552.7, cam(1030, 744, 3.6)]], note: 'the phone, line by line'},
     {from: 552.75, tempo: 'calm', keys: [[552.75, cam(900, 680, 2.0)], [554.7, cam(960, 660, 1.7)]], note: 'he smiles, looks at the door', hold: true},
     {from: 554.8, keys: [[554.8, cam(860, 640, 1.2)], [557.95, cam(760, 640, 1.25)]], note: 'he folds his chair and keeps it'},
-    {from: 558.0, tempo: 'calm', keys: [[558.0, cam(620, 420, 1.6)], [560.4, cam(960, 640, 1.2)], [562.6, cam(1490, 310, 2.3)], [564.9, cam(1540, 290, 2.9)]], note: 'the table, the empty frame', hold: true},
+    {from: 558.0, tempo: 'calm', keys: [[558.0, cam(620, 420, 1.6)], [560.4, cam(960, 640, 1.2)], [562.6, cam(1490, 310, 2.3)], [564.9, cam(1540, 290, 2.9)], [N(592.3), cam(1540, 290, 2.9)], [N(595.2), cam(1150, 470, 1.28)], [N(601.5), cam(1140, 475, 1.24)]], note: 'the table, the empty frame', hold: true},
   ],
   ev: [[491.8, 'calendar ticks'], [497, 'calendar ticks'], [501.6, 'calendar ticks'], [w(f5, 'door'), 'door shuts'], [516.6, 'corridor'], [s0(h2), 'phone keys'], [552.9, 'one notification'], [555.9, 'chair folds'], [556.5, 'steps'], [558.2, 'room tone']],
   draw: ({t}) => t < 516.5 ? <Turn t={t} /> : t < 540.9 ? <Door t={t} /> : t < 554.8 ? <Night t={t} /> : <Leave t={t} />,

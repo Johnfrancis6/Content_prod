@@ -1,0 +1,139 @@
+{
+ "video": "008-tesla-spacex",
+ "promise": "Musk was on both sides, so he had to wait outside [F010] [F011]: the video shows why a fourth deal with himself ended with no deal [F001] when three had worked [F044] [F049] [F050].",
+ "running_time_s": 601.5,
+ "final_file": "00_PUBLISH/008-tesla-spacex_final.mp4",
+ "titles": [
+  "Elon Musk Lost a Deal With Himself",
+  "Musk Wanted This Merger. He Wasn't in the Room.",
+  "Tesla SpaceX Merger Explained: Why It Was Called Off"
+ ],
+ "title_pick": {
+  "main": 0,
+  "by": "Franco, 2026-12-25; the pairs with the thumbnails are the agent's proposal",
+  "test_compare": [
+   1,
+   2
+  ],
+  "facts": {
+   "0": [
+    "F001",
+    "F011"
+   ],
+   "1": [
+    "F010",
+    "F013"
+   ],
+   "2": [
+    "F001"
+   ]
+  }
+ },
+ "thumbnail": {
+  "file": "07_publish/thumbnails/thumb_N2.png",
+  "text": "MUSK vs MUSK",
+  "status": "imported"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "pick": "online (Franco, 2026-12-26: '124'); main = agent's proposal",
+   "image": "thumb_N2.png: two giant Musks fight over a car-rocket",
+   "text": "MUSK vs MUSK",
+   "status": "generated",
+   "conflict": "one man on both sides",
+   "emotion": "anger"
+  },
+  {
+   "id": "T2",
+   "pick": "Test & Compare (Franco: '124')",
+   "image": "thumb_N1.png: Musk, arms crossed, a chain breaks between the factory and the rocket",
+   "text": "WHO SAID NO?",
+   "status": "generated",
+   "conflict": "he wanted it, somebody refused",
+   "emotion": "cold"
+  },
+  {
+   "id": "T3",
+   "pick": "Test & Compare (Franco: '124')",
+   "image": "thumb_N4.png: a red car stuck in a rocket",
+   "text": "WHY NOT?",
+   "status": "generated",
+   "conflict": "two things that do not fit",
+   "emotion": "curiosity"
+  }
+ ],
+ "description": "Elon Musk runs Tesla and SpaceX, and he wanted to put them together. So why was he told to wait outside while others negotiated, and why did it all end with no deal?\n\n0:00 No deal\n0:32 Three deals that worked\n3:03 Whose money is it?\n4:39 Behind the closed door\n6:29 The vote\n8:05 The day it ended\n\nGo further\nTesla's official notice: https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm\nMusk's call with analysts: https://www.webull.com/news/15783512364493824\nThe timeline (Quartz): https://qz.com/how-tesla-and-spacex-came-close-to-merging-and-then-didn-t-a-timeline\n\nVoices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 26 December 2026. All sources: pinned comment.\n\n#Tesla #SpaceX #ElonMusk",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "No deal"
+  },
+  {
+   "t": 32.95,
+   "title": "Three deals that worked"
+  },
+  {
+   "t": 183.06,
+   "title": "Whose money is it?"
+  },
+  {
+   "t": 279.406,
+   "title": "Behind the closed door"
+  },
+  {
+   "t": 389.046,
+   "title": "The vote"
+  },
+  {
+   "t": 485.826,
+   "title": "The day it ended"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."
+ },
+ "end_screen": {
+  "from_s": 592.5,
+  "to_s": 601.5,
+  "elements": [
+   {
+    "type": "video",
+    "target": "007-asml or 006-openai once online, or 003-nvidia (https://youtu.be/2731fs5nl3A)",
+    "place": "middle"
+   },
+   {
+    "type": "subscribe",
+    "place": "right"
+   }
+  ],
+  "note": "video on the empty wall under the frames, subscribe on the glass"
+ },
+ "playlist": {
+  "name": "Company stories"
+ },
+ "test_compare": {
+  "available": null,
+  "plan": "thumbnails N2 (main), N1, N4, each with its title",
+  "checked": "2026-12-26"
+ },
+ "tags": [
+  "Tesla SpaceX merger",
+  "Elon Musk",
+  "Tesla",
+  "SpaceX",
+  "merger called off",
+  "Tesla stock",
+  "SolarCity",
+  "xAI",
+  "Robyn Denholm",
+  "company story"
+ ],
+ "hashtags": [
+  "#Tesla",
+  "#SpaceX",
+  "#ElonMusk"
+ ]
+}

@@ -61,7 +61,7 @@ const ICON = [<><path d="M50 10c-18 0-26 14-26 30 0 22-12 26-12 34h76c0-8-12-12-
   <path d="M56 16l34 32-34 32V62C34 62 20 68 10 84c2-28 18-46 46-48z" fill="#3fc46b" stroke={K} strokeWidth={7} strokeLinejoin="round" />];
 export const CallEnd: {over: React.FC<{T: number}>; ev: Ev[]} = {over: ({T}) => {
   const t = T - C3; if (t < 0) return null; const off = ss(t, 3.6, 3.9), k = bk(t, 0.15, 0.5);
-  return <Frame720 dark={0.35 * ss(t, 0, 0.4)}>{t > 0.15 && off < 1 && ICON.map((ic, i) => { const u = t - HIT[i], hit = u > 0, j = hit && u < 0.6 ? Math.sin(Math.PI * u / 0.6) : 0, e = Math.exp(-u * 3), x = 330 + i * 235;
+  return <Frame720 dark={0.35 * (ss(t, 0, 0.4) - off)}>{t > 0.15 && off < 1 && ICON.map((ic, i) => { const u = t - HIT[i], hit = u > 0, j = hit && u < 0.6 ? Math.sin(Math.PI * u / 0.6) : 0, e = Math.exp(-u * 3), x = 330 + i * 235;
     const m = !hit ? 'none' : i === 0 ? `rotate(${Math.sin(u * 28) * 24 * e}deg)` : i === 1 ? `translateY(${-16 * j}px) rotate(${-14 * j}deg)` : `translateX(${18 * j}px)`;
     return <React.Fragment key={i}><div style={{position: 'absolute', left: x, top: 285, width: 150, height: 150, boxSizing: 'border-box', border: `7px solid ${K}`, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', background: hit ? '#ffe48a' : '#fff', transform: `scale(${k * (1 + 0.2 * j) * (1 - off)})`}}><svg width={96} height={96} viewBox="0 0 100 100" style={{transform: m}}>{ic}</svg></div>
       <div style={{position: 'absolute', left: x - 35, top: 455, width: 220, textAlign: 'center', fontSize: 28, color: '#fff', WebkitTextStroke: `7px ${K}`, paintOrder: 'stroke fill', opacity: clamp(k) * (1 - off)}}>{['Bell on', 'Like', 'Share'][i]}</div></React.Fragment>; })}</Frame720>;

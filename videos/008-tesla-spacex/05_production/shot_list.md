@@ -243,4 +243,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 170 | 9:37.8 | 3.2 s | cut | x1.2 to x1.3 | he folds his chair and keeps it |
 | 171 | 9:41.0 | 2.4 s | cut | x1.6 to x1.2 | the table, the empty frame (HOLD) |
 | 172 | 9:43.4 | 2.2 s | continue | x1.2 to x2.3 | the table, the empty frame (HOLD) |
-| 173 | 9:45.6 | 7.1 s | continue | x2.3 to x2.9 | the table, the empty frame (HOLD) |
+| 173 | 9:45.6 | 2.3 s | continue | x2.3 to x2.9 | the table, the empty frame (HOLD) |
+| 174 | 9:47.9 | 4.4 s | continue | x2.9 to x2.9 | the table, the empty frame (HOLD) |
+| 175 | 9:52.3 | 2.9 s | continue | x2.9 to x1.3 | the table, the empty frame (HOLD) |
+| 176 | 9:55.2 | 6.3 s | continue | x1.3 to x1.2 | the table, the empty frame (HOLD) |

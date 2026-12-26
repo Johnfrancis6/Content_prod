@@ -1,15 +1,11 @@
 {
  "criterion": "E7",
  "video": "008-tesla-spacex",
- "shots": 173,
- "duration_s": 592.75,
- "shots_per_min": 17.5,
+ "shots": 176,
+ "duration_s": 601.5,
+ "shots_per_min": 17.6,
  "fails": [],
  "warnings": [],
- "render": {
-  "duration_s": 592.765,
-  "frozen_starts": [],
-  "black": []
- },
+ "render": {},
  "verdict": "pass"
 }

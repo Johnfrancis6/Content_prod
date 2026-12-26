@@ -7,6 +7,7 @@ import {createRequire} from 'module'; import {resolve, dirname, join} from 'path
 import {existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync} from 'fs'; import {execFileSync} from 'child_process';
 const cwd0 = process.cwd(), ROOT = new URL('../..', import.meta.url).pathname.replace(/\/$/, ''), RM = ROOT + '/system/remotion', V = ROOT + '/videos/008-tesla-spacex/05_production';
 process.chdir(RM); const req = createRequire(RM + '/package.json');
+const ID = process.env.COMP ?? 'A008'; // COMP=S1 … S3: a Short (v008/shorts.json)
 const [cmd, out0, ...a] = process.argv.slice(2), out = out0 && resolve(cwd0, out0);
 const PUB = RM + '/public/v3/008-tesla-spacex';
 if (cmd === 'data') {
@@ -38,11 +39,11 @@ if (!existsSync(dir + '/index.html') || statSync(dir + '/index.html').mtimeMs < 
 }
 if (cmd === 'sheet') {
   const [cols, list, sc = '0.25'] = a, ts = list.includes(':') ? (([x, y, s]) => Array.from({length: Math.floor((y - x) / s + 1e-6) + 1}, (_, i) => x + i * s))(list.split(':').map(Number)) : list.split(',').map(Number);
-  const inputProps = {label: true, sound: false, at: ts}, b = await openBrowser('chrome'), c = await selectComposition({serveUrl: dir, id: 'A008', inputProps, puppeteerInstance: b}), tmp = out + '.frames'; rmSync(tmp, {recursive: true, force: true}); mkdirSync(tmp, {recursive: true});
+  const inputProps = {id: ID, label: true, sound: false, at: ts}, b = await openBrowser('chrome'), c = await selectComposition({serveUrl: dir, id: ID, inputProps, puppeteerInstance: b}), tmp = out + '.frames'; rmSync(tmp, {recursive: true, force: true}); mkdirSync(tmp, {recursive: true});
   let n = 0; await Promise.all([0, 1, 2, 3].map(async () => { while (n < ts.length) { const i = n++; await renderStill({composition: c, serveUrl: dir, inputProps, puppeteerInstance: b, output: `${tmp}/${String(i).padStart(4, '0')}.jpeg`, imageFormat: 'jpeg', frame: i, scale: +sc}); } }));
   await b.close({silent: true}).catch(() => {}); mkdirSync(dirname(out), {recursive: true});
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${tmp}/%04d.jpeg`, '-vf', `tile=${cols}x${Math.ceil(ts.length / +cols)}:padding=6:color=white`, '-frames:v', '1', '-q:v', '3', out]); rmSync(tmp, {recursive: true});
 } else {
-  const fin = cmd === 'final', inputProps = {label: !fin, sound: !fin}, c = await selectComposition({serveUrl: dir, id: 'A008', inputProps}), [f, t] = a.map(Number);
+  const fin = cmd === 'final', inputProps = {id: ID, label: !fin, sound: !fin}, c = await selectComposition({serveUrl: dir, id: ID, inputProps}), [f, t] = a.map(Number);
   await renderMedia({composition: c, serveUrl: dir, inputProps, codec: 'h264', crf: fin ? 15 : 22, scale: fin ? 1 : 0.5, concurrency: 4, outputLocation: out, ...(a.length === 2 ? {frameRange: [Math.round(f * 30), Math.min(c.durationInFrames, Math.round(t * 30)) - 1]} : {})});
 }
