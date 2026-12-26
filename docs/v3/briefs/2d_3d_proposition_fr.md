@@ -1,4 +1,4 @@
-# Mélanger la 2D et la 3D : proposition (26/12/2026, en attente de l'avis de Franco)
+# Mélanger la 2D et la 3D : proposition (26/12/2026, validé par Franco, D-136)
 
 Essai : la liaison entre Tesla et SpaceX qui casse, hook de 008 (0:04 à 0:12). Drive `videos/008-tesla-spacex/06_tests/3d/`.
 

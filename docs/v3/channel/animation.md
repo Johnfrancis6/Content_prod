@@ -87,6 +87,13 @@ A jump of several years: the year counts on a board, sign or calendar of the set
 ## Guests in front, main characters behind, from 008 (D-129)
 Party, conference, office, street: two anonymous people (`anon`) talk in front, large and sharp (gestures, small bubbles); the main characters are in the gap behind them, slightly blurred. When the narrator names them: one eased move of about 1.4 s (zoom about x1.5), the blur passes to the guests, who leave by the edges; then the main characters act. Once or twice per video (proposal). Example: `src/review/Step5.tsx`.
 
+## 2D/3D mix from 008 (D-136; example `videos/008-tesla-spacex/06_tests/blender/link3d.py`)
+- 2D is the base. 3 to 5 passages in 3D per video, 3 to 5 s each, 20 s at most in all (the first call's student apart).
+- For: something breaks, falls or transforms; a place or mechanism to see from all sides; the reveal. Never for a number, a map or a plain conversation.
+- Starts and ends on the 2D framing, 0.25 s cross-fade; the camera moves after the fade. Match head width and sign position to the 2D picture (seen in the trial's fade).
+- Black outlines, flat colours, same characters, sets and palette; no new text. Only the action's sound, none for the passage.
+- Block C marks the passages in the storyboard. Measured: 3.3 s in 960x540 = about 5 min on 4 CPUs; 1080p not measured yet.
+
 ## Calls to subscribe from 008 (D-135; code `system/cta/`, renders Drive `channel/cta/v1/`)
 | Call | When | Picture | Narrator (wording changes per video) |
 |---|---|---|---|
