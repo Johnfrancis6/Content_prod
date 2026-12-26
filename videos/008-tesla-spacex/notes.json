@@ -404,5 +404,19 @@
   "evidence": "redesign session, 2026-12-26",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0030",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "sets, Denholm, French voice, Shorts",
+  "problem": "Franco, 2026-12-26, redesign session, asked who makes the 9 illustrated sets, whether Denholm's drawing suits him, whether he validates the French voice: « l'animatic contenai  tous les decors ?  si oui  pas la peine d'en creer d'autre.  tu n'a qu'a  t'en servir  si possible les rafiner pour la video finale. 2. le dessin est valide .la voix  fr  est aussi valide.  a la fin prepare  les shorts »",
+  "resolution": "No generated sets for 008: the sets drawn in code (v008/sets.tsx) stay and are refined for the final picture. Denholm's drawing approved. French voice v3 approved. Shorts of 008: prepared at the end, once the video is finished, with the rules of D-139 (docs/v3/briefs/shorts_a_traiter_fr.md)."
  }
 ]

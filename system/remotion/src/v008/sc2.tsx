@@ -202,7 +202,7 @@ const PR = say('L10.02.03', 'price');
 const Hall10: React.FC<{t: number; T: number}> = ({t, T: now}) => {
   const own = w(k2, 'owns'), votes = w(k2, 'votes'), no = w(k4, "that's"), dark = seg(t, 404.6, 405.6), cols = 26, rows = 8;
   return <>
-    <Layer depth={1}><Stage /></Layer>
+    <Layer depth={1}><Stage trim={false} /></Layer>
     <Layer>
       <BBox x={760} y={790} name="SPACEX" c="#6f9bd8" his={0.47 * seg(t, own - 0.2, own + 0.7)} k={0.82} u={seg(t, w(k2, 'eighty') - 0.2, votes)} /><BBox x={1170} y={790} name="TESLA" c="#e2685e" his={0.2 * seg(t, w(k2, 'Tesla') - 0.1, w(k2, 'Tesla') + 0.7)} k={0.2} u={0} half={seg(t, w(k3, 'half') - 0.3, w(k3, 'half')) * (1 - dark)} />
       {t > w(k2, 'owns') - 0.2 && t < 404 && <><g opacity={seg(t, own - 0.2, own + 0.2)}><Tent x={760} y={496} text={t < w(k2, 'eighty') - 0.1 ? 'OWNS < 1/2' : 'VOTES > 80%'} z={32} c="#1d4f91" /></g><g opacity={seg(t, w(k2, 'Tesla') - 0.1, w(k2, 'Tesla') + 0.3)}><Tent x={1170} y={496} text="≈ 1/5" z={32} c="#d8362f" /></g></>}

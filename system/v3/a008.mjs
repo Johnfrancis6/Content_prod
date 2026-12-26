@@ -1,5 +1,6 @@
 // 008 animatic (custom scenes in system/remotion/src/v008):
 //   node system/v3/a008.mjs sheet OUT.jpg COLS t1,t2,… | a:b:step   contact sheet of moments
+//   node system/v3/a008.mjs final OUT.mp4 [from to]                 1080p, no label, no sound (the final picture)
 //   node system/v3/a008.mjs render OUT.mp4 [from to]                540p with the voice
 //   node system/v3/a008.mjs data                                    05_production/animatic.json, shot_list.md, sound_events.tsv (then check_v3.py)
 import {createRequire} from 'module'; import {resolve, dirname, join} from 'path'; import {tmpdir} from 'os';
@@ -42,6 +43,6 @@ if (cmd === 'sheet') {
   await b.close({silent: true}).catch(() => {}); mkdirSync(dirname(out), {recursive: true});
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${tmp}/%04d.jpeg`, '-vf', `tile=${cols}x${Math.ceil(ts.length / +cols)}:padding=6:color=white`, '-frames:v', '1', '-q:v', '3', out]); rmSync(tmp, {recursive: true});
 } else {
-  const inputProps = {label: true, sound: true}, c = await selectComposition({serveUrl: dir, id: 'A008', inputProps}), [f, t] = a.map(Number);
-  await renderMedia({composition: c, serveUrl: dir, inputProps, codec: 'h264', crf: 22, scale: 0.5, concurrency: 4, outputLocation: out, ...(a.length === 2 ? {frameRange: [Math.round(f * 30), Math.min(c.durationInFrames, Math.round(t * 30)) - 1]} : {})});
+  const fin = cmd === 'final', inputProps = {label: !fin, sound: !fin}, c = await selectComposition({serveUrl: dir, id: 'A008', inputProps}), [f, t] = a.map(Number);
+  await renderMedia({composition: c, serveUrl: dir, inputProps, codec: 'h264', crf: fin ? 15 : 22, scale: fin ? 1 : 0.5, concurrency: 4, outputLocation: out, ...(a.length === 2 ? {frameRange: [Math.round(f * 30), Math.min(c.durationInFrames, Math.round(t * 30)) - 1]} : {})});
 }
