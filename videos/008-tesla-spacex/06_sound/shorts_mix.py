@@ -26,7 +26,7 @@ def main(d, out):
         m = d/'music'/f"{MUSIC[s['id']]}.mp3"; y = load(m); assert len(y) >= n, 'music shorter than the Short'
         y = y[:n]*10**((BED+4-lufs(m))/20); o = int(.35*SR); y[-o:] *= np.linspace(1, 0, o)[:, None]; mix[:n] += y
         raw = out/f"{s['id']}_raw.wav"; sf.write(str(raw), mix[:n], SR, subtype='FLOAT')
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-af', f'volume={-14.2-lufs(raw):.2f}dB,alimiter=limit=0.84:level=false', '-ar', str(SR), '-c:a', 'pcm_s16le', str(out/f"{s['id']}.wav")], check=True); raw.unlink()
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-af', f'volume={-14.2-lufs(raw):.2f}dB,alimiter=limit=0.79:level=false', '-ar', str(SR), '-c:a', 'pcm_s16le', str(out/f"{s['id']}.wav")], check=True); raw.unlink()
         print(s['id'], round(n/SR, 2), 's', lufs(out/f"{s['id']}.wav"), 'LUFS')
 
 
