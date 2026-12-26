@@ -30,3 +30,9 @@ Un tableau, une ligne par scène : durée, tempo, ce qu'on apprend, dernière ph
 | Fin de H | abandonnée : la v2 finit sur une révélation (« why nobody could let him hold the scale ») |
 | Fin de J | reste utile : « a high hurdle » ferme ; une phrase à ajouter, donc une phrase de voix à faire (anglais et français) |
 | K, la Chine | abandonnée : déjà réduite à une petite scène |
+
+## Mesuré sur l'animatique v1 (26/12, session refonte ; `videos/008-tesla-spacex/04_audio/words.json`)
+- S06 à S08 : trois scènes posées de suite, 2:49 à 5:33 = 2 min 44. S10 à S12 : encore trois, 6:15 à 7:43 = 1 min 28.
+- Corrections proposées : S07 vive (à l'image) ; S10, une phrase de relance ; S12, la fin vive (téléphones, compte à rebours « quatre jours »), la déclaration de Denholm reste calme. Après cela, jamais plus de deux scènes posées de suite.
+- Le classement vif / posé est la lecture de l'agent. Le nouveau hook décalera tout d'environ 15 s.
+- Phrase de relance (français) : « Il fallait donc un prix capable de réveiller tout le monde. » À vérifier au contrôle des faits avant la voix.
