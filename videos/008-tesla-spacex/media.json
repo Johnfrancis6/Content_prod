@@ -782,5 +782,54 @@
   "drive_id": "1uVDl_jiUIR9gLWciVVN6La0zcsmh9NbI",
   "added": "2026-12-26",
   "by": "block C s3, animatic v1, Remotion, script v2, voice v1"
+ },
+ {
+  "path": "07_publish/thumbnails/B2_raw.png",
+  "sha256": "13937fe0304da732419b4a9fbcf260d211347c95f3fc835b6cfd3943b5b43ee9",
+  "drive_id": "1-A8hj61YDb0ec3nqTYpjGHIPb1wxX6Qr",
+  "added": "2026-12-26",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/B2.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/B3_raw.png",
+  "sha256": "340f838e415580adfca45df2b56ea07c276d6874a6a90373fc477def8b9ac75b",
+  "drive_id": "1vIIbmZ7ML8xI3Q2vQM_ObUtIMmI3EGk-",
+  "added": "2026-12-26",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/B3.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/B1b_raw.png",
+  "sha256": "04fec78815de867aad88db82434aabcc3c2c809729619622896a451901e8455c",
+  "drive_id": "1SOoEJCIfP6cXuJdzVtGgHErTMevqDGTg",
+  "added": "2026-12-26",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/B1b.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/B2b_raw.png",
+  "sha256": "6f4162f4d64fdfe7102e6dacfd37fcdb03e3db3db1c354d6c0dd0d42a7d1e28d",
+  "drive_id": "1TLWAFXu1pS28iW3LKYTORP7ELR7MC2-A",
+  "added": "2026-12-26",
+  "by": "agent (wd-image, @cf/black-forest-labs/flux-2-dev, prompt videos/008-tesla-spacex/07_publish/thumbnails/prompts/B2b.txt)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_B1.png",
+  "sha256": "cfff8d98fbf155754eedb5e363ee5059d2cc757224468214ab2742bc5f1b4130",
+  "drive_id": "1QQJCU0UoztKY3Fco64va94OsERnN1ifi",
+  "added": "2026-12-26",
+  "by": "block C s3, title.js on B1b_raw.png"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_B2.png",
+  "sha256": "5582d11ed4d0fb7a3a9a967bb4d4993cc29c608ac81b7e2483feb6bef6735e11",
+  "drive_id": "1NdC0s4VgDQrF8ya--DnRwyBdpxfr9mJs",
+  "added": "2026-12-26",
+  "by": "block C s3, title.js on B2b_raw.png"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_B3.png",
+  "sha256": "ef4b5978f1e5e740b17610a63a6eda1cfaee79db9b10bc1e45a3914fbfd5d811",
+  "drive_id": "14iYUygyaqcGyDI4lNIa-twIwjWnqfcbi",
+  "added": "2026-12-26",
+  "by": "block C s3, title.js on B3_raw.png"
  }
 ]

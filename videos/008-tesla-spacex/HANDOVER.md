@@ -17,10 +17,10 @@
 0. **V3**: verdict, score 1 to 5, one sentence, minutes to change; is the hook clear in 30 s?
 1. The voice, EN and FR (sent 2026-12-25): no answer yet.
 2. Robyn Denholm's sheet (sent 2026-12-25): no answer yet. On his OK only: `status: "franco_ok"` in `characters.json`.
-3. Gate P: pick a thumbnail once B1-B3 exist.
+3. Gate P: pick thumbnail B1, B2 or B3 (shown to him on 2026-12-26).
 
 ## Next step
-1. Thumbnails B1-B3: free quota still refused at 01:18 UTC on 26 December (4006). A scheduled task retries at 09:20 UTC. `wd-image gen` (`--out 07_publish/thumbnails/B<n>_raw.png --kind thumb`) or `wd-image import` of Franco's Gemini files (`07_publish/thumbnails/gemini_fr.md`); look at each, "NO DEAL" with `title.js`, 160 px check, show him the three.
+1. Thumbnails: `thumb_B1` to `B3` on Drive, made on 26 December from `B1b`, `B2b`, `B3` raws. B3 has defects: a NASA shuttle, arms not crossed, white panel; its corrected prompt B3b was refused by the service's output filter (3030). If he picks B3, remake it (his Gemini, then `wd-image import`). `wd-image gen --prompt` takes a file path.
 2. Franco's V3 notes: record his exact words, change the scenes, `data`, render, E7 again.
 3. After V3 OK: illustrated sets (slots `IMG` in `v008/sets.tsx`), final picture, sound.
 4. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/place.py`; the scenes follow `words.json`, but fixed times in the scenes and `camKeys` must be checked.
