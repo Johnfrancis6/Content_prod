@@ -38,6 +38,7 @@
   - S2 re-read on 2026-12-24: closes of 18 to 23 December unchanged (StockAnalysis, Yahoo), no news found of OpenAI's round closing. Audio tracks on Shorts: YouTube Help 13338784 read the same day (channels with Advanced features).
 
 ## Waiting for Franco
+- **ON HOLD since 2026-12-26 (D-139): no more « next Short », spoken or written.** S1 to S5 end with it (voice + `NEXT SHORT` on screen, English and French); S6 does not. Franco decides: correct them or leave them. No work before his answer.
 0. His OK on the six thumbnails (his Gemini images + `thumbnails/compose.py`, on Drive `00_PUBLISH/shorts/thumbnails/`).
 1. His ear on the French tracks.
    - 2026-12-24, Franco: « Pistes françaises OK » (asked about S1 and S2; S3 to S6 not named).

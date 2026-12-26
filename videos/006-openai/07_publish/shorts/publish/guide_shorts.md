@@ -1,5 +1,7 @@
 # Publier les 6 Shorts OpenAI (guide pour Franco)
 
+> **EN PAUSE (26 décembre 2026).** Les Shorts 1 à 5 disent « Next Short » à la fin, ce que Franco ne veut plus (D-139). À décider par lui : les corriger ou les laisser.
+
 Préparé le 24/12/2026. C'est toi qui publies, dans YouTube Studio **sur ordinateur**. Un Short = une vidéo anglaise + une piste audio française, avec un seul lien.
 
 ## Les fichiers (Drive `videos/006-openai/00_PUBLISH/shorts/`)
