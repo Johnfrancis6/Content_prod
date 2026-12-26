@@ -75,7 +75,7 @@ Pour toutes : un texte qui pose question ou attire l'œil, et bien placé.
 
 À noter
 - 008 reste en 2D (N0013) : lu comme un choix pour cette vidéo seulement. À confirmer.
-- Un essai Blender à contours noirs existe (`shot3_no_deal`). Mesuré : 4,7 s de calcul par image en 720p, soit environ 2 min par seconde de vidéo. La 3D ne peut donc couvrir que des passages courts.
+- Un essai Blender à contours noirs existe (`shot3_no_deal`). Mesuré : 4,7 s de calcul par image en 720p, soit environ 2 min par seconde de vidéo. La 3D ne peut donc couvrir que des passages courts. Seuls des objets ont été essayés dans ce style, aucun personnage.
 - Une 3D plus légère, faite dans notre outil de montage (Remotion), est aussi possible (D-100) ; sa vitesse n'est pas mesurée.
 
 ## 8. Voix
@@ -96,6 +96,17 @@ Pour toutes : un texte qui pose question ou attire l'œil, et bien placé.
 - Aujourd'hui : 1 ou 2 musiques pour toute la chaîne (D-105). Le catalogue remplacerait cette règle.
 - Le dossier musique de la chaîne n'existe pas encore sur Drive. Trois musiques Pixabay de 003 sont disponibles (tension, énergie, grave).
 - « Pas de musique » concerne 006 et 007 seulement (D-123).
+
+## Ce que ça touche dans tes choix du 25/12 (lecture de l'agent, à confirmer)
+| Décision | Effet des nouvelles consignes |
+|---|---|
+| D-125 corps calmes, caméra qui porte le mouvement | gardée ; le fondu vers la 3D s'ajoute |
+| D-126 discussions, décors, texte dans le décor | gardée en 2D ; les icônes du 2e appel font exception |
+| D-127 objets qui sortent du sol | gardée ; bon candidat pour la 3D |
+| D-128 temps qui passe | gardée |
+| D-129 invités devant, héros derrière | gardée |
+| D-130 bruitages fins et harmonisés | gardée ; s'ajoutent le clic et les sons des icônes |
+| D-131 règle du hook | à revoir : une ou plusieurs questions |
 
 ## Aussi en attente
 La règle de rythme du récit : `channel/style/review_2026-12/rythme_proposition_fr.md`.
