@@ -20,10 +20,11 @@ Changé par Franco (26/12) : « Pour le 2em cta divise . seule le suscribe et l'
 - Le bouton monte, une main clique ; puis le logo de la chaîne avec « +1 ».
 - Exemple 008 : vers 7:10 de l'animatique v1, juste avant l'assemblée des actionnaires.
 
-## Appel de fin, environ 6 s
+## Appel de fin, 4 s au plus
+Précisé par Franco (26/12) : « pour  la fin ,  faire apparaitre les 3 icones . Et les animer sucesivement ( maxi 4s) »
 - Juste après la dernière phrase de l'histoire, avant l'écran de fin de YouTube (vidéo suivante, playlist).
-- Voix du narrateur : « L'histoire vous a plu ? Activez la cloche, likez et partagez. »
-- Cloche (tintement), like (clic), partage (souffle), une par une.
+- Les trois icônes apparaissent ensemble, puis s'animent l'une après l'autre : la cloche sonne (0,9 s), le pouce se lève (1,7 s), la flèche part (2,5 s).
+- Voix du narrateur, chaque mot sur son icône : « Ça vous a plu ? Cloche… like… partage ! » (raccourcie par l'agent pour tenir en 4 s)
 
 ## Ce que ça change
 - Icônes et bouton qui apparaissent : exception à « moins de pop » (D-122, D-125), pour ces trois moments seulement.

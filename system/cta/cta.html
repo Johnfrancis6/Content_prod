@@ -19,14 +19,16 @@ window.seek=(k,t,st)=>{const b=$('btn'),h=$('hand'),c=$('cap');$('layer').innerH
   const p=t>3.4&&t<3.62?.93:1;b.style.transform=`scale(${p})`;
   const a=ss(t,2.7,3.3)-ss(t,3.9,4.3);h.style.left=(960+120*(1-a))+'px';h.style.top=(625+130*(1-a))+'px';h.style.transform=`scale(${p})`;h.style.opacity=a>0?1:0;
   const o=ss(t,.7,.85)-ss(t,4.4,4.6);c.style.cssText=`left:760px;top:130px;width:430px;opacity:${o};transform:scale(${.9+.1*o})`;c.textContent=t<2?'Before we go on…':'subscribe, right down here!'}
- else{$('st').style.display='none';h.style.opacity=0;const end=k==2?4.7:5.6;document.body.style.setProperty('--b',1-.35*(ss(t,0,.4)-ss(t,end,end+.4)));let s='';
+ else{$('st').style.display='none';h.style.opacity=0;const end=k==2?4.7:3.55;document.body.style.setProperty('--b',1-.35*(ss(t,0,.4)-ss(t,end,end+.4)));let s='';
   if(k==2){ // middle of the video: subscribe, then the channel with +1
    const u=bk(t,.4,.75)-ss(t,2.0,2.25),cx=t>=1.55,p=t>1.45&&t<1.68?.93:1;b.style.cssText+=`;left:450px;width:380px;top:${760-350*u}px;font-size:${cx?42:46}px;background:${cx?'#5b5f66':'#e5232b'};transform:scale(${p})`;b.textContent=cx?'SUBSCRIBED ✓':'SUBSCRIBE';
    const a=ss(t,.9,1.4)-ss(t,1.8,2.1);h.style.left=(680+120*(1-a))+'px';h.style.top=(465+130*(1-a))+'px';h.style.transform=`scale(${p})`;h.style.opacity=a>0?1:0;
    if(t>2.2){const q=bk(t,2.2,2.6)*(1-ss(t,4.6,4.9)),n=bk(t,2.9,3.2);s+=`<div style="position:absolute;left:490px;top:225px;width:300px;height:300px;transform:scale(${q})"><img src="LOGO" style="width:300px;height:300px;border-radius:50%;border:9px solid #141414;background:#fff"><div style="position:absolute;right:-60px;top:-20px;background:#e5232b;color:#fff;border:7px solid #141414;border-radius:40px;padding:8px 24px;font-size:50px;transform:scale(${t>2.9?n:0})">+1</div></div>`}
   }else{b.style.display='none'; // end of the video: bell, like, share
-   const off=ss(t,5.4,5.7);[['bell','Bell on',.5],['like','Like',1.8],['share','Share',3.1]].forEach(([k,n,a],i)=>{const q=bk(t,a,a+.35),hit=t>a+.55,z=(hit&&t<a+.75)?.88:1,x=330+i*235;if(t<a||off>=1)return;const r=k=='bell'&&hit?Math.sin((t-a-.55)*28)*22*Math.exp(-(t-a-.55)*3):0;
-   s+=`<div class=ic style="left:${x}px;top:330px;transform:scale(${q*z*(1-off)});${hit?'background:#fff3c4':''}"><svg viewBox="0 0 100 100" style="transform:rotate(${r}deg)">${I[k]}</svg></div><div class=lb style="left:${x-35}px;top:495px;opacity:${q*(1-off)}">${n}</div>`})}
+   const off=ss(t,3.55,3.85),q=bk(t,.15,.5); // all three together, then one after the other
+   if(t>.15&&off<1)[['bell','Bell on',.9],['like','Like',1.7],['share','Share',2.5]].forEach(([k,n,a],i)=>{const u=t-a,hit=u>0,x=330+i*235,j=hit&&u<.6?Math.sin(Math.PI*u/.6):0,e=Math.exp(-u*3);
+    const m=!hit?'':k=='bell'?`rotate(${Math.sin(u*28)*24*e}deg)`:k=='like'?`translateY(${-16*j}px) rotate(${-14*j}deg)`:`translateX(${18*j}px)`;
+    s+=`<div class=ic style="left:${x}px;top:330px;transform:scale(${q*(1+.2*j)*(1-off)});${hit?'background:#ffe48a':''}"><svg viewBox="0 0 100 100" style="transform:${m||'none'}">${I[k]}</svg></div><div class=lb style="left:${x-35}px;top:500px;opacity:${cl(q)*(1-off)}">${n}</div>`})}
   $('layer').innerHTML=s;const o=ss(t,.2,.4)-ss(t,end-.2,end+.1);c.style.cssText=`left:190px;top:610px;width:900px;text-align:center;opacity:${o};font-size:30px;padding:16px 20px`;
-  c.textContent=k==2?'Still with us? Subscribe, so you don\'t miss the next story.':'Liked this story? Turn on the bell, like and share it.'}};
+  c.textContent=k==2?'Still with us? Subscribe, so you don\'t miss the next story.':'Liked it? Bell… like… share!'}};
 </script>
