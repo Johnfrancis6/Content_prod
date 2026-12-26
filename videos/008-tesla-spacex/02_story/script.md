@@ -1,7 +1,7 @@
-# 008-tesla-spacex — Script v2 (after fact-check and Braintrust C1, 2026-12-25)
+# 008-tesla-spacex — Script v3 (v2 + new hook, three calls to subscribe, one relaunch; 2026-12-26)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on script_fr.md draft 1, the hook approved by Franco (D-131), synopsis_fr.md, cast.json, facts.json v3. Title: "Elon Musk Lost a Deal With Himself". Angle 2 (the fourth time), angle 3 (whose money) in S06, S08, S09. -->
-<!-- Voices (D-111, D-115): NARRATOR says everything, men's lines included (beat "male line" = lowered 1.5 semitones). CH02 (female voice) says only Robyn Denholm's two real quotes. Characters mime. -->
+<!-- Voices (D-111, D-115): NARRATOR says everything, men's lines and the student included (beat "male line" or "student" = slightly higher, D-138). CH02 (female voice) says only Robyn Denholm's two real quotes. Characters mime. -->
 <!-- One image all along: one table, and where Musk's chair is. -->
 <!-- Picture (D-125 to D-129): calm bodies, one continuous camera, drawn studio sets, dates and names on objects of the set. PACE in the show lines: lively, settled, or HOLD (almost nothing moves). -->
 
@@ -49,10 +49,12 @@ NARRATOR (reveal): The result? No deal [F001]. And that day, Tesla lost about $1
 > hook: yes
 > silence: 1
 > show: three framed photos of handshakes; the fourth frame is empty; HOLD
+> show: on "outside it" the camera finds Musk behind the closed door, through the glass; on "whose money" it comes back to the empty table
 > sound: silence before the question
 
 NARRATOR (calm): Yet he had already combined his own companies three times. And it worked [F044] [F049] [F050].
 NARRATOR (question): So why not the fourth?
+NARRATOR (question): How did the most powerful man in the room end up outside it? And whose money is it?
 
 ## S02 · B · The first time
 ### B02.01 · A chair at the table
@@ -62,9 +64,12 @@ NARRATOR (question): So why not the fourth?
 > recon: yes
 > hook: no
 > show: the calendar counts back, the light changes, the furniture gets older; Musk is seated, two black-and-white cousins across from him; PACE settled
-> sound: soft ticks of the calendar
+> beat L02.01.03: the channel's student in 3D, first call to subscribe (D-135, student): comes up, points down, button, click, drops out; 6 s at most
+> sound: soft ticks of the calendar; pop, click
 
-NARRATOR (calm): Go back ten years. Same table. And look: Musk has a chair.
+NARRATOR (calm): To understand, we have to go back ten years. Same table. And look: Musk has a chair.
+NARRATOR (question): So how did he pull it off the first time?
+NARRATOR (irony): Before we go on, subscribe, right down here.
 NARRATOR (calm): Across from him sits SolarCity, a solar panel company. His cousins run it. The chairman is Musk. The biggest shareholder is also Musk [F044].
 NARRATOR (irony): And the buyer is Tesla. You know the boss.
 
@@ -342,6 +347,7 @@ NARRATOR (irony): Forget to vote? That's a no. Sleep through it? Also a no [F021
 
 NARRATOR (calm): A year earlier, a proposal backed by Tesla's own board got the support of only thirty-nine percent of all shares [F065].
 NARRATOR (calm): Even Musk called the merger vote a high hurdle [F023].
+NARRATOR (tension): So the price had to win a lot of people over.
 
 ## S11 · K · The map
 ### B11.01 · What nobody proved
@@ -355,6 +361,17 @@ NARRATOR (calm): Even Musk called the merger vote a high hurdle [F023].
 
 NARRATOR (calm): The press kept asking about China. More than half of all Teslas come out of Shanghai, one analyst says [F042]. And about a fifth of SpaceX's sales go to the US government [F041].
 NARRATOR (calm): Did it matter? Analysts at one bank think it's possible [F066]. Neither company blamed it [F043]. Nobody has proved it. So, in the drawer.
+
+### B11.02 · Second call
+> where: over the closed drawer
+> who: NARRATOR
+> intent: second call to subscribe (D-135), no mascot
+> recon: yes
+> hook: no
+> show: subscribe button and click, then the channel picture with one new subscriber
+> sound: pop, click, soft blips
+
+NARRATOR (irony): Still with us? Subscribe, so you don't miss the next story.
 
 ## S12 · L · The meeting
 ### B12.01 · No guarantee
@@ -466,3 +483,14 @@ NARRATOR (irony): "That Elon guy is really difficult to deal with." [F058]
 
 NARRATOR (calm): For now, the two companies are still building a chip plant together [F057].
 NARRATOR (hook): So maybe there'll be another table. And the same question on it. Whose money is it?
+
+### B14.05 · Last call
+> where: over the empty room
+> who: NARRATOR
+> intent: end call (D-135), before YouTube's end screen
+> recon: yes
+> hook: no
+> show: bell, like and share appear together, then each moves on its word
+> sound: bell, click, swoosh
+
+NARRATOR (irony): Liked it? Bell, like, share!

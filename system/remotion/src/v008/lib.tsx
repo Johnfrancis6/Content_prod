@@ -1,7 +1,8 @@
 // 008 animatic: word clock, acting shorthand and shared props. Style D-125 to D-129: calm bodies, the camera moves, objects are
-// carried or part of the set, text only on objects of the set. Absolute seconds of 04_audio/voice.wav everywhere.
+// carried or part of the set, text only on objects of the set. Plain numbers and w() = seconds of voice v1; clock.ts turns them into the seconds of today's voice.
 import React from 'react';
-import words from '../../../../videos/008-tesla-spacex/04_audio/words.json';
+import words from './voice_v1.json';
+import {LIVE, toNew} from './clock';
 import {Cam} from '../camera/camera';
 import {Beat, blink, breath, clamp, keys, lerp, perform, rnd, seg, walkPath} from '../characters/anim';
 import {seated} from '../characters/actions';
@@ -32,7 +33,9 @@ export const s1 = (line: string) => WORDS[line][WORDS[line].length - 1][2];
 /** One camera shot: keys = [time, camera] eased one after the other. A new Shot = a cut. */
 export type Sh = {from: number; keys: [number, Cam][]; note: string; tempo?: 'calm' | 'normal' | 'fast'; hold?: boolean};
 export type Ev = [number, string]; // for the sound plan (D-130)
-export type Scene = {id: string; title: string; from: number; shots: Sh[]; ev: Ev[]; wide?: {x: number}[]; draw: React.FC<{t: number}>; bg?: string};
+export type Scene = {id: string; title: string; from: number; shots: Sh[]; ev: Ev[]; wide?: {x: number}[]; draw: React.FC<{t: number; T: number}>; bg?: string; over?: React.FC<{T: number}>};
+/** A scene written on the old clock, put on the film's clock (shots, camera, events). */
+export const retime = (s: Scene): Scene => ({...s, from: toNew(s.from), ev: s.ev.map(([t, x]) => [toNew(t), x]), shots: s.shots.map((h) => ({...h, from: toNew(h.from), keys: h.keys.map(([t, c]) => [toNew(t), c])}))});
 export const cam = (x: number, y: number, zoom: number): Cam => ({x, y, zoom});
 
 // ---------- people ----------
@@ -60,7 +63,7 @@ export const Person: React.FC<PersonProps> = ({c, x, y, s = 1, t, seed = 1, beat
   const v = moving ? 'profile' : view;
   const sk = sit === true ? 1 : sit || 0, se = seated();
   const seat = sk > 0 ? {bodyDy: se.bodyDy * sk, feet: {L: [se.feet.L[0] * sk, 0], R: [se.feet.R[0] * sk, 0]} as typeof se.feet} : null;
-  const body = bodyDy + (wk?.bodyDy ?? 0) + (moving ? 0 : breath(t, seed)) + (seat?.bodyDy ?? 0);
+  const body = bodyDy + (wk?.bodyDy ?? 0) + (moving ? 0 : breath(LIVE.T, seed)) + (seat?.bodyDy ?? 0);
   let P: Pose = pose ?? (moving ? {...wk!.arms, lean: wk!.lean} : {...p.pose, lean: (p.pose.lean ?? 0) + p.lean});
   for (const side of ['L', 'R'] as const) {
     const h = hands?.[side]; if (!h) continue;
@@ -74,7 +77,7 @@ export const Person: React.FC<PersonProps> = ({c, x, y, s = 1, t, seed = 1, beat
       {sh > 0 && <ellipse cx={px + (flip ? -30 : 30) * k * sk} cy={y + 3} rx={90 * k} ry={14 * k} fill="#14121c" opacity={sh} />}
       <Character def={c} x={px} y={y} scale={s} flip={flip} view={v} pose={P} feet={seat?.feet ?? wk?.feet} narrow={wk?.narrow} bodyDy={body}
         headDy={headDy + p.headDy + (wk?.headDy ?? 0)} tilt={num(t, tl, 0) + p.tilt + (wk?.tilt ?? 0)} turn={num(t, tn, 0)} look={num(t, lk, num(t, tn, 0))}
-        expr={ex === undefined ? 'neutral' : typeof ex === 'string' ? ex : step(t, ex)} blink={blink(t, seed)} prop={null} shadow={false} {...o} />
+        expr={ex === undefined ? 'neutral' : typeof ex === 'string' ? ex : step(t, ex)} blink={blink(LIVE.T, seed)} prop={null} shadow={false} {...o} />
     </g>
   );
 };

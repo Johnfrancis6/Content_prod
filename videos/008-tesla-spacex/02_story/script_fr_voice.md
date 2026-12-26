@@ -1,4 +1,4 @@
-# 008 — French text of the voice, one line per English line (from script_fr.md v2)
+# 008 — French text of the voice, one line per English line (from script_fr.md v3)
 <!-- `id` (tone · voice) text. Tones of script.json. Same words as script_fr.md, the text Franco reads; stage notes removed. -->
 
 - `L01.01.01` (accroche) Elon Musk a raté un accord avec Elon Musk.
@@ -7,9 +7,12 @@
 - `L01.03.01` (révélation) Résultat : pas d'accord. Et ce jour-là, Tesla perd environ 168 milliards de dollars en Bourse.
 - `L01.04.01` (calme) Pourtant, il avait déjà réuni ses entreprises trois fois. Et ça avait marché.
 - `L01.04.02` (question) Alors pourquoi pas la quatrième ?
-- `L02.01.01` (calme) Dix ans plus tôt. La même table. Et regardez : Musk a une chaise.
-- `L02.01.02` (calme) En face, SolarCity, une entreprise de panneaux solaires. Ses cousins la dirigent. Le président, c'est Musk. Le plus gros actionnaire, c'est Musk aussi.
-- `L02.01.03` (ironie) Et l'acheteur, c'est Tesla. Vous connaissez le patron.
+- `L01.04.03` (question) Comment l'homme le plus puissant de la pièce s'est-il retrouvé dehors ? Et à qui est l'argent ?
+- `L02.01.01` (calme) Pour comprendre, il faut remonter dix ans. La même table. Et regardez : Musk a une chaise.
+- `L02.01.02` (question) Alors, comment a-t-il réussi la première fois ?
+- `L02.01.03` (ironie · étudiant) Avant de continuer, abonnez-vous, juste en dessous.
+- `L02.01.04` (calme) En face, SolarCity, une entreprise de panneaux solaires. Ses cousins la dirigent. Le président, c'est Musk. Le plus gros actionnaire, c'est Musk aussi.
+- `L02.01.05` (ironie) Et l'acheteur, c'est Tesla. Vous connaissez le patron.
 - `L02.02.01` (ironie) C'est un peu un repas de famille, sauf que l'addition est de 2,6 milliards de dollars.
 - `L02.02.02` (calme) Musk ne participe pas au vote des actionnaires. Mais il fait campagne, et il y met du cœur.
 - `L02.02.03` (calme) Tesla compte environ quatre-vingt-cinq pour cent de oui. Tout le monde se serre la main. Fin de l'histoire ?
@@ -21,9 +24,9 @@
 - `L03.02.03` (accroche) Gardez cette phrase en tête. Elle va revenir.
 - `L04.01.01` (calme) La deuxième fois, maintenant. Mars 2025.
 - `L04.01.02` (calme) Musk contrôle un réseau social, X. Il contrôle aussi une entreprise d'intelligence artificielle, xAI. Et xAI achète X.
-- `L04.01.03` (ironie · voix plus grave) « Trente-trois milliards ? »
+- `L04.01.03` (ironie · un peu plus aiguë) « Trente-trois milliards ? »
 - `L04.01.04` (calme) Il change de fauteuil.
-- `L04.01.05` (ironie · voix plus grave) « Vendu. »
+- `L04.01.05` (ironie · un peu plus aiguë) « Vendu. »
 - `L04.02.01` (calme) Bon, dans la vraie vie, il y a eu des papiers. Mais regardez qui n'est pas là : la Bourse.
 - `L04.02.02` (calme) Les deux entreprises sont privées. Pas de cours affiché chaque seconde. Pas de foule de petits actionnaires.
 - `L04.02.03` (ironie) Et cette fois, personne ne recule sa chaise.
@@ -45,7 +48,7 @@
 - `L07.01.01` (calme) Vingt octobre. Musk est au téléphone avec les analystes de SpaceX, et quelqu'un l'interroge sur la fusion.
 - `L07.01.02` (ironie) Répondre à ça, dit-il, c'est comme faire des claquettes dans un champ de mines.
 - `L07.01.03` (calme) Puis il répond quand même. Oui, ce serait une bonne idée. Oui, deux comités d'administrateurs indépendants discutent. Et lui ?
-- `L07.01.04` (tension · voix plus grave) « C'est un drôle de théâtre kabuki : deux groupes de gens parlent, et je ne peux pas être dans la conversation. »
+- `L07.01.04` (tension · un peu plus aiguë) « C'est un drôle de théâtre kabuki : deux groupes de gens parlent, et je ne peux pas être dans la conversation. »
 - `L07.02.01` (ironie) Vous vous souvenez de la remarque du juge ? Se tenir vraiment à l'écart ? Cette fois, il est dans le couloir.
 - `L07.02.02` (calme) Il y a un détail savoureux. Un document de SpaceX dit que tout accord doit être approuvé par l'actionnaire de contrôle. C'est lui.
 - `L07.02.03` (révélation) Il ne peut pas parler. Mais il peut dire non.
@@ -73,8 +76,10 @@
 - `L10.01.04` (ironie) Vous oubliez de voter ? C'est un non. Vous dormez ? C'est un non aussi.
 - `L10.02.01` (calme) Un an plus tôt, un texte soutenu par la direction de Tesla n'avait réuni que trente-neuf pour cent de toutes les actions.
 - `L10.02.02` (calme) Même Musk parlait d'un obstacle assez haut.
+- `L10.02.03` (tension) Il fallait donc un prix qui convainque beaucoup de monde.
 - `L11.01.01` (calme) La presse posait aussi la question de la Chine. Plus de la moitié des Tesla sort de Shanghai, d'après un analyste. Et environ un cinquième des ventes de SpaceX vont au gouvernement américain.
 - `L11.01.02` (calme) Est-ce que ça a compté ? Les analystes d'une banque pensent que c'est possible. Aucune des deux entreprises ne l'a mis en cause. Personne ne l'a prouvé. Donc, dans le tiroir.
+- `L11.02.01` (ironie) Vous êtes encore là ? Abonnez-vous, pour ne pas manquer la prochaine histoire.
 - `L12.01.01` (calme) Trois décembre. Tesla réunit ses actionnaires. Au micro, Robyn Denholm, la présidente, l'une des cinq de la salle.
 - `L12.01.02` (calme · voix féminine) « Nous progressons, mais nous n'avons pas encore d'accord, et nous ne pouvons pas garantir que nous en aurons un. »
 - `L12.01.03` (ironie) Et pas de questions sur la fusion, s'il vous plaît.
@@ -95,6 +100,7 @@
 - `L14.02.02` (calme) Mais regardez le résultat. Sur le papier, il pouvait dire non tout seul. Les documents ne disent pas qu'il l'a fait.
 - `L14.02.03` (révélation) Ce qu'il ne pouvait pas faire tout seul, c'est dire oui. Son pouvoir, des deux côtés, c'est ce qui l'a mis dehors.
 - `L14.03.01` (calme) Ensuite, quelqu'un sur X a une idée : mettre les patrons des deux entreprises dans la même pièce pour régler ça. Plus de quatorze heures après la nouvelle, Musk répond.
-- `L14.03.02` (ironie · voix plus grave) « Cet Elon est vraiment difficile en affaires. »
+- `L14.03.02` (ironie · un peu plus aiguë) « Cet Elon est vraiment difficile en affaires. »
 - `L14.04.01` (calme) Pour l'instant, les deux entreprises construisent encore ensemble une usine de puces.
 - `L14.04.02` (accroche) Alors il y aura peut-être une autre table. Et la même question dessus. C'est l'argent de qui ?
+- `L14.05.01` (ironie) Ça vous a plu ? Cloche, like, partage !

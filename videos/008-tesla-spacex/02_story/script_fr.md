@@ -1,6 +1,6 @@
-# 008 · Le script en français, version 2 — « Elon Musk Lost a Deal With Himself »
+# 008 · Le script en français, version 3 — « Elon Musk Lost a Deal With Himself »
 
-*Version lisible du script anglais v2 (`script.md`). Le narrateur dit tout, sauf les deux phrases de Robyn Denholm (voix féminine). (réel) = citation à ne pas changer. (inventé) = joué. **Arrêt** = la scène respire.*
+*Version lisible du script anglais v3 (`script.md`). Le narrateur dit tout, sauf les deux phrases de Robyn Denholm (voix féminine). (réel) = citation à ne pas changer. (inventé) = joué. **Arrêt** = la scène respire.*
 
 ## A · Accroche
 **À l'image :** une longue table. Musk à un bout ; la caméra glisse ; à l'autre bout, Musk aussi. Puis Musk rit sur un immeuble qui grandit. Deux immeubles, un de chaque côté : il essaie de les réunir. La liaison s'effondre. Il s'arrête, pâle, face à l'écran.
@@ -14,11 +14,18 @@
 **Arrêt** sur le quatrième cadre, vide.
 
 - Alors pourquoi pas la quatrième ?
+- Comment l'homme le plus puissant de la pièce s'est-il retrouvé dehors ? Et à qui est l'argent ?
 
 ## B · La première fois · 2016
 **À l'image :** la même table, dix ans plus jeune. Le calendrier recule. Musk est assis, ses deux cousins en face.
 
-- Dix ans plus tôt. La même table. Et regardez : Musk a une chaise.
+- Pour comprendre, il faut remonter dix ans. La même table. Et regardez : Musk a une chaise.
+- Alors, comment a-t-il réussi la première fois ?
+
+**Premier appel, l'étudiant en 3D** (il montre le bas, le bouton monte, clic).
+
+- « Avant de continuer, abonnez-vous, juste en dessous. »
+
 - En face, SolarCity, une entreprise de panneaux solaires. Ses cousins la dirigent. Le président, c'est Musk. Le plus gros actionnaire, c'est Musk aussi.
 - Et l'acheteur, c'est Tesla. Vous connaissez le patron.
 - C'est un peu un repas de famille, sauf que l'addition est de 2,6 milliards de dollars.
@@ -137,12 +144,17 @@
 - Vous oubliez de voter ? C'est un non. Vous dormez ? C'est un non aussi.
 - Un an plus tôt, un texte soutenu par la direction de Tesla n'avait réuni que trente-neuf pour cent de toutes les actions.
 - Même Musk parlait d'un obstacle assez haut.
+- Il fallait donc un prix qui convainque beaucoup de monde.
 
 ## K · La carte
 **À l'image :** une carte éclairée, deux épingles, un tiroir.
 
 - La presse posait aussi la question de la Chine. Plus de la moitié des Tesla sort de Shanghai, d'après un analyste. Et environ un cinquième des ventes de SpaceX vont au gouvernement américain.
 - Est-ce que ça a compté ? Les analystes d'une banque pensent que c'est possible. Aucune des deux entreprises ne l'a mis en cause. Personne ne l'a prouvé. Donc, dans le tiroir.
+
+**Deuxième appel** (le bouton, le clic, puis la chaîne avec +1).
+
+- Vous êtes encore là ? Abonnez-vous, pour ne pas manquer la prochaine histoire.
 
 ## L · 3 décembre
 **À l'image :** une scène au Texas, un pupitre. La caméra bouge à peine.
@@ -190,3 +202,7 @@
 
 - Pour l'instant, les deux entreprises construisent encore ensemble une usine de puces.
 - Alors il y aura peut-être une autre table. Et la même question dessus. C'est l'argent de qui ?
+
+**Appel de fin** (cloche, like, partage).
+
+- Ça vous a plu ? Cloche, like, partage !

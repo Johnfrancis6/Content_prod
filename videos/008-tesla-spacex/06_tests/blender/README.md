@@ -20,3 +20,4 @@ Python 3.13, outside the repo: `python3 -m venv v && v/bin/pip install bpy==5.3.
 - Renders: Drive `videos/008-tesla-spacex/06_tests/blender/` (`media.json`); `008_essais_blender.mp4` = the three in a row.
 
 The shots are illustrations: the handshake is a gag, not an event. Shot 2's room and members are invented and anonymous.
+- `chair3d.py` (S03, 80 frames) and `vote3d.py` (S10, 86 frames): 3D passages of animatic v2 (D-136), `python chair3d.py OUT 960 6`; about 5 s per frame alone on 4 CPUs.

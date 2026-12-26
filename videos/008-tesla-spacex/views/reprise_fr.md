@@ -1,8 +1,8 @@
-# Reprendre SpaceX avec les nouvelles règles : le plan (26/12/2026, en attente du feu vert de Franco)
+# Reprendre SpaceX avec les nouvelles règles : le plan (26/12/2026, lancé par Franco : « Reprendre SpaceX »)
 
 | Étape | Ce qui change | Règle |
 |---|---|---|
-| 1. Texte | nouveau hook (N0026) ; phrases des 3 appels ; une relance à la fin du vote | D-134, D-135, rythme (en attente) |
+| 1. Texte | nouveau hook (N0026) ; phrases des 3 appels ; une relance à la fin du vote | D-134, D-135, rythme D-140 |
 | 2. Contrôles | faits des phrases nouvelles ; test de lecture du hook par un lecteur neuf | bloc C |
 | 3. Voix | phrases nouvelles ; répliques d'hommes refaites sans l'outil qui doublait la voix ; anglais et français | D-138 |
 | 4. Images | scènes décalées d'environ 15 s ; couloir et réunion plus vifs ; étudiant 3D, boutons, icônes | D-135, D-136 |

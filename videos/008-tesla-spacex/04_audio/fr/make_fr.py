@@ -17,7 +17,8 @@ from qwen_fr import REFS, words  # noqa: E402  (texts of the narrator clips, met
 
 TONE = {"accroche": "hook", "calme": "calm", "ironie": "irony", "révélation": "reveal", "tension": "tension", "question": "question"}
 # the narrator explains a mechanism: the car, the exchange of shares, the premium, the loop, the vote
-EXPLAIN = set("L06.01.02 L06.01.04 L08.01.03 L08.02.01 L08.03.01 L09.01.03 L10.01.02".split())
+EXPLAIN = set(  # ids of script v3
+    "L06.01.02 L06.01.04 L08.01.03 L08.02.01 L08.03.01 L09.01.03 L10.01.02".split())
 SAY = [(r"\bxAI\b", "X.A.I."), (r"\bCNBC\b", "C.N.B.C."), (r"[«»]", ""), (r"\b168\b", "cent soixante-huit"), (r"\b327\b", "trois cent vingt-sept"), (r"\b2,6\b", "deux virgule six"),
        (r"\b1 770\b", "mille sept cent soixante-dix"), (r"\b2022\b", "deux mille vingt-deux"), (r"\b2025\b", "deux mille vingt-cinq")]  # figures in words, as Franco's clips
 
@@ -28,14 +29,12 @@ def script():
     for lid, tag, text in rows:
         tone = TONE[tag.split(" · ")[0].strip()]
         ref = "NARRATOR_FR_" + ("explain" if lid in EXPLAIN else tone)
-        if "voix plus grave" in tag:
-            ref = "NARRATOR_FR_male_line"
         if "féminine" in tag:
             ref = "FEMALE_FR_" + ("sample" if tone == "calm" else tone)
         said = text
         for a, b in SAY:
             said = re.sub(a, b, said)
-        out.append({"id": lid, "tone": tone, "ref": ref, "text": text, "said": re.sub(r"\.\.(?!\.)", ".", re.sub(r"\s+", " ", said)).strip()})
+        out.append({"id": lid, "tone": tone, "ref": ref, "up": "aiguë" in tag or "étudiant" in tag, "text": text, "said": re.sub(r"\.\.(?!\.)", ".", re.sub(r"\s+", " ", said)).strip()})
     return out
 
 

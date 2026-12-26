@@ -4,6 +4,7 @@ import {Layer} from '../camera/camera';
 import {Box, Calendar, Chair, Crowd, Glow, INK, Line, MUSK, Paper, Person, Phone, Pie, ROBYN, Scene, Screen, Seated, Stand, T, Table, Tent, Veil, anon, box, cam, clamp, keys, lerp, rnd, s0, s1, seg, st, w} from './lib';
 import {Car, Corridor, Office, Parking, Room, Stage, cal7Dec} from './sets';
 import {TY} from './sc1';
+import {N, say} from './clock';
 
 // ================= S06 =================
 const a1 = 'L06.01.01', a2 = 'L06.01.02', a3 = 'L06.01.03', a4 = 'L06.01.04', a5 = 'L06.01.05', b1 = 'L06.02.01', b2 = 'L06.02.02', b3 = 'L06.02.03';
@@ -71,7 +72,9 @@ const Evening: React.FC<{t: number}> = ({t}) => {
         ex={[[0, 'neutral'], [w(c1, 'merger') - 0.2, 'surprised'], [w(c2, 'he'), 'worried'], [w(c3, 'Then'), 'smug'], [w(c3, 'good'), 'happy'], [w(c3, 'And'), 'skeptic'], [232.6, 'blase'], [238.3, 'sad'], [255, 'neutral'], [256.9, 'sad'], [258.6, 'neutral'], [w(e2, 'mess'), 'worried']]}
         beats={late ? [{t: 258.9, pose: 'shrug', hold: 1.4}] : [{t: w(c2, 'tap') - 0.3, pose: 'shrug', hold: 1.0}, {t: w(c3, 'good') - 0.4, pose: 'idea', hold: 0.9}, {t: w(c4, 'kabuki') - 0.4, pose: 'wide', hold: 1.0}, {t: w(c4, 'talking') - 0.2, pose: 'explain', hold: 0.9}]}
         hands={late ? {L: [560, 700, seg(t, 255.6, 256.1) * (1 - seg(t, 257.2, 257.8))]} : undefined} />
+      {!late && [[385, 1], [935, -1]].map(([x, d], i) => { const u = seg(t, w(c4, 'kabuki') - 0.3 + i * 0.12, w(c4, 'kabuki') + 0.1 + i * 0.12) * (1 - seg(t, 237.5, 237.9)), a = w(c4, 'two'), talk = t > a ? 14 * Math.max(0, Math.sin((t - a) * 9 + i * Math.PI)) : 0; return u <= 0 ? null : <g key={x} transform={`translate(${x} ${830 + 260 * (1 - u) - talk}) rotate(${d * (4 + talk * 0.4)})`}><path d="M0 60 V-70" {...st(11, '#8a5a3c')} /><path d="M-46 -60 Q-44 -118 0 -118 Q44 -118 46 -60Z" fill={i ? '#6f7074' : '#2b2b2e'} {...st(6)} /><circle cy={-160} r={46} fill="#fff" {...st(6)} /><circle cx={d * 20} cy={-166} r={5} fill={INK} /><circle cx={d * 36} cy={-166} r={5} fill={INK} /><path d={`M${d * 14} -140 Q${d * 28} ${-136 + talk} ${d * 38} -142`} fill="none" {...st(5)} /></g>; })}
       <Desk t={t} n={n} />
+      {!late && [[455, 0], [560, 1], [680, 2]].map(([x, i]) => { const on = w(c2, 'minefield') - 0.55 + i * 0.16, u = seg(t, on, on + 0.18), pop = w(c3, 'answers') + i * 0.28, v = (t - pop) / 0.45; return u <= 0 || v >= 1 ? null : v >= 0 ? <g key={x} opacity={1 - v}>{[-1, 0, 1].map((q) => <circle key={q} cx={x + q * (18 + 46 * v)} cy={786 - 60 * v - (q ? 0 : 26 * v)} r={14 + 26 * v} fill="#fff3d6" {...st(5)} />)}</g> : <g key={x} transform={`translate(${x} 806) scale(1 ${u})`}><path d="M-34 0 Q-32 -30 0 -30 Q32 -30 34 0Z" fill="#3a3d47" {...st(6)} /><circle cy={-36} r={9} fill={Math.sin(t * 14 + i * 2) > 0 ? '#ff4b3e' : '#7c2a26'} {...st(4)} /></g>; })}
       {late && t > 255.6 && <Paper x={lerp(560, 575, seg(t, 257.0, 257.6))} y={lerp(700, 790, seg(t, 257.0, 257.6))} s={0.9} r={lerp(-4, 84, seg(t, 257.0, 257.6))} />}
     </Layer></>;
 };
@@ -84,14 +87,14 @@ const Lap: React.FC<{t: number}> = ({t}) => <Hall t={t}>
 export const S07: Scene = {
   id: 'S07', title: 'The corridor', from: 214.05, bg: '#3f4a72',
   shots: [
-    {from: 214.05, tempo: 'calm', keys: [[214.05, cam(1020, 700, 2.9)], [216.2, cam(1000, 700, 2.7)], [219.2, cam(610, 680, 1.6)], [224.0, cam(620, 660, 1.75)]], note: 'from the phone to his face'},
-    {from: 224.1, tempo: 'calm', keys: [[224.1, cam(640, 660, 1.6)], [227.3, cam(660, 660, 1.6)], [229.2, cam(1590, 420, 2.4)], [231.0, cam(1610, 410, 2.7)]], note: 'yes; and far away, two committees'},
-    {from: 231.3, tempo: 'calm', keys: [[231.3, cam(620, 650, 1.7)], [236.6, cam(620, 640, 1.95)], [237.6, cam(640, 640, 1.9)], [238.9, cam(1080, 560, 1.12)], [239.6, cam(1080, 560, 1.14)]], note: 'kabuki; far away the door shuts', hold: true},
+    {from: 214.05, tempo: 'calm', keys: [[214.05, cam(1020, 700, 2.9)], [216.2, cam(1000, 700, 2.7)], [218.6, cam(610, 680, 1.6)], [220.4, cam(615, 670, 1.65)], [222.2, cam(590, 720, 2.1)], [224.0, cam(590, 715, 2.2)]], note: 'from the phone to his face'},
+    {from: 224.1, tempo: 'calm', keys: [[224.1, cam(590, 715, 2.0)], [226.0, cam(640, 660, 1.6)], [227.3, cam(660, 660, 1.6)], [229.2, cam(1590, 420, 2.4)], [231.0, cam(1610, 410, 2.7)]], note: 'yes; and far away, two committees'},
+    {from: 231.3, tempo: 'calm', keys: [[231.3, cam(620, 650, 1.9)], [233.4, cam(625, 670, 1.45)], [236.6, cam(625, 665, 1.6)], [237.6, cam(640, 640, 1.9)], [238.9, cam(1080, 560, 1.12)], [239.6, cam(1080, 560, 1.14)]], note: 'kabuki; far away the door shuts', hold: true},
     {from: 239.65, tempo: 'calm', keys: [[239.65, cam(960, 560, 1.0)], [242.4, cam(980, 640, 1.3)], [245.4, cam(900, 690, 1.7)]], note: 'his chair is in the corridor'},
     {from: 245.4, tempo: 'calm', keys: [[245.4, cam(930, 790, 2.6)], [249.4, cam(945, 800, 3.4)], [250.9, cam(930, 760, 2.7)], [252.4, cam(870, 690, 1.75)], [255.6, cam(890, 680, 1.9)]], note: 'the page, then he can say no'},
     {from: 255.7, keys: [[255.7, cam(1010, 700, 2.8)], [257.3, cam(760, 690, 1.9)], [259.4, cam(740, 670, 1.7)], [264.8, cam(640, 660, 1.6)]], note: '48 days forward, then back'},
   ],
-  ev: [[214.1, 'phone line hiss'], [238.8, 'a door shuts, far away'], [239.8, 'chair in an empty corridor'], [256.0, 'soft ticks forward'], [258.0, 'ticks back']],
+  ev: [[214.1, 'phone line hiss'], [w(c2, 'minefield') - 0.4, 'three small mines, beeps'], [w(c3, 'answers'), 'three little pops'], [w(c4, 'kabuki') - 0.2, 'two puppets come up'], [238.8, 'a door shuts, far away'], [239.8, 'chair in an empty corridor'], [256.0, 'soft ticks forward'], [258.0, 'ticks back']],
   draw: ({t}) => t >= 239.65 && t < 255.7 ? <Lap t={t} /> : <Evening t={t} />,
 };
 
@@ -195,7 +198,8 @@ const BBox: React.FC<{x: number; y: number; name: string; c: string; his: number
   {half > 0 && <g opacity={half}><path d="M-150 -125 H150" {...st(8, '#17181c')} strokeDasharray="18 14" /><path d="M150 -152 H468 V-98 H150Z" fill="#fffdf6" {...st(5)} /><T x={309} y={-115} z={30}>half of ALL shares</T></g>}
   <Box x={-96} y={14} w={192} h={56} f="#fffdf6" sw={6} /><T x={0} y={55} z={38}>{name}</T></g>;
 const Seat: React.FC<{x: number; y: number; s: number; on: number}> = ({x, y, s, on}) => <g transform={`translate(${x} ${y}) scale(${s})`}><path d="M-46 0 V-60 Q-46 -92 0 -94 Q46 -92 46 -60 V0Z" fill="#8c2f3d" {...st(7)} />{on > 0 && <><path d="M-46 0 V-60 Q-46 -92 0 -94 Q46 -92 46 -60 V0Z" fill="#ffd95e" opacity={on} {...st(7)} /><circle cy={-54} r={90} fill="#ffe9ad" opacity={0.16 * on} /></>}</g>;
-const Hall10: React.FC<{t: number}> = ({t}) => {
+const PR = say('L10.02.03', 'price');
+const Hall10: React.FC<{t: number; T: number}> = ({t, T: now}) => {
   const own = w(k2, 'owns'), votes = w(k2, 'votes'), no = w(k4, "that's"), dark = seg(t, 404.6, 405.6), cols = 26, rows = 8;
   return <>
     <Layer depth={1}><Stage /></Layer>
@@ -207,6 +211,7 @@ const Hall10: React.FC<{t: number}> = ({t}) => {
     <Layer>
       <Person c={MUSK} x={470} y={830} s={0.72} t={t} seed={1} tn={0.5} ex={[[0, 'neutral'], [votes - 0.6, 'smug'], [w(k3, 'other'), 'worried'], [411, 'skeptic']]} beats={[{t: w(k2, 'eighty') - 0.2, pose: 'hips', hold: 3}, {t: w(l2, 'high') - 0.3, pose: 'shrug', hold: 1}]} />
       {t > 404.6 && <g transform="translate(960 300)"><path d="M-150 -900 V-90 M150 -900 V-90" {...st(7)} /><path d={box(-270, -96, 540, 210, 4, 4)} fill="#fffdf6" {...st(9)} /><rect x={-230} y={36} width={460} height={42} rx={6} fill="#d9dade" {...st(5)} /><rect x={-230} y={36} width={460 * 0.39 * seg(t, w(l1, 'thirtynine') - 1.6, w(l1, 'thirtynine'))} height={42} rx={6} fill="#ffc94a" {...st(5)} /><path d="M0 26 V88" {...st(6)} strokeDasharray="10 8" /><T x={0} y={10} z={62} o={seg(t, w(l1, 'thirtynine') - 0.2, w(l1, 'thirtynine') + 0.1)}>39%</T><T x={0} y={-52} z={28} f="#55565b">yes, of ALL shares</T></g>}
+      {now > PR - 0.5 && <g transform={`translate(1390 ${lerp(-260, 420, 1 - Math.pow(1 - clamp((now - PR + 0.45) / 0.55), 3))}) rotate(${5 * Math.sin((now - PR) * 5) * Math.exp(-(now - PR) * 1.1)})`}><path d="M0 -900 V-110" {...st(7)} /><path d="M-120 -50 L-60 -112 H60 L120 -50 V100 H-120Z" fill="#ffd95e" {...st(9)} /><circle cy={-84} r={12} fill="#fffdf6" {...st(6)} /><T x={0} y={-6} z={40}>PRICE</T><T x={0} y={76} z={78} f="#d8362f">?</T></g>}
       {Array.from({length: rows}, (_, r) => Array.from({length: cols}, (_, i) => { const s = 0.5 + r * 0.13, y = 960 + r * 92 + r * r * 5, x = 960 + (i - (cols - 1) / 2) * 112 * s * 1.25 + (r % 2) * 40; const id = r * cols + i, on = rnd(r * 17.3 + i * 5.7 + 2) < 0.39 ? seg(t, 406.2 + rnd(id) * 4, 406.5 + rnd(id) * 4) : 0; const gag = r === 3 && i === 13;
         return <g key={id}><Seat x={x} y={y} s={s} on={on} />{gag && t > no - 0.2 && t < 405 && <g transform={`translate(${x} ${y - 86 * s}) scale(${s})`}><g transform={`translate(0 ${130 * (1 - seg(t, no - 0.2, no + 0.15))})`}><path d="M0 0 V-60" {...st(11, '#8a5a3c')} /><path d={box(-66, -140, 132, 84, 3, 3)} fill="#fffdf6" {...st(8)} /><T x={0} y={-78} z={60} f="#d8362f">NO</T></g><Seat x={0} y={86} s={1} on={0} /></g>}</g>; }))}
     </Layer></>;
@@ -217,9 +222,9 @@ export const S10: Scene = {
     {from: 374.45, tempo: 'calm', keys: [[374.45, cam(965, 650, 2.3)], [378.4, cam(965, 650, 2.05)], [380.6, cam(720, 640, 1.7)], [385.6, cam(740, 640, 1.8)], [387.6, cam(1080, 640, 1.55)], [389.1, cam(1100, 640, 1.6)]], note: 'two ballot boxes: his share, his votes'},
     {from: 389.2, tempo: 'calm', keys: [[389.2, cam(960, 640, 1.5)], [392.4, cam(1160, 640, 1.7)], [396.2, cam(1160, 660, 1.75)], [399.9, cam(960, 800, 1.0)]], note: 'half of everything; pull back'},
     {from: 400.2, tempo: 'calm', keys: [[400.2, cam(1000, 1130, 1.7)], [404.8, cam(1000, 1130, 1.85)]], note: 'the empty seat says no'},
-    {from: 404.95, tempo: 'calm', keys: [[404.95, cam(960, 760, 0.92)], [411.4, cam(960, 660, 1.1)], [415.0, cam(800, 560, 1.4)]], note: 'thirty-nine percent light up'},
+    {from: 404.95, tempo: 'calm', keys: [[404.95, cam(960, 760, 0.92)], [411.4, cam(960, 660, 1.1)], [414.3, cam(800, 560, 1.4)], [N(429.3), cam(860, 540, 1.35)], [N(430.8), cam(1180, 560, 1.2)], [N(432.4), cam(1040, 820, 0.95)]], note: 'thirty-nine percent light up'},
   ],
-  ev: [[374.6, 'big empty room'], [noAt(), 'one small click'], [406.3, 'seat lamps, soft']],
+  ev: [[374.6, 'big empty room'], [noAt(), 'one small click'], [406.3, 'seat lamps, soft'], [N(PR), 'price tag drops on its rope']],
   draw: Hall10,
 };
 function noAt() { return w(k4, "that's") - 0.1; }

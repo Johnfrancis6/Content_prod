@@ -3,6 +3,7 @@ import React from 'react';
 import {Layer} from '../camera/camera';
 import {B, FH, Floor, Roof, Sign} from '../review/Step3';
 import {Box, Calendar, Chair, Crowd, Folder, Frame, Glow, INK, Line, MUSK, Paper, Person, Phone, Rise, Scene, Screen, Seated, T, Table, Tent, Veil, anon, cam, clamp, keys, lerp, real, rnd, s0, s1, seg, st, w, walkX} from './lib';
+import {N} from './clock';
 import {Exchange, Court, Bench, Rocket, Room, Skyline, cal7Dec} from './sets';
 
 export const TY = 965; // floor line of the table
@@ -108,8 +109,8 @@ const Solar2: React.FC<{t: number}> = ({t}) => {
 export const S02: Scene = {
   id: 'S02', title: 'The first time', from: 27.75, bg: '#e8cf9f',
   shots: [
-    {from: 27.75, tempo: 'calm', keys: [[27.75, cam(925, 330, 2.3)], [30.0, cam(925, 340, 2.1)], [31.4, cam(560, 640, 1.6)], [33.0, cam(570, 650, 1.65)]], note: 'years count back; his chair'},
-    {from: 33.0, tempo: 'calm', keys: [[33.0, cam(570, 650, 1.65)], [34.6, cam(1180, 650, 1.6)], [37.4, cam(1170, 650, 1.65)], [38.6, cam(700, 680, 1.65)], [41.6, cam(690, 685, 1.7)], [44.9, cam(650, 690, 1.85)]], note: 'cousins, then his two cards'},
+    {from: 27.75, tempo: 'calm', keys: [[27.75, cam(925, 330, 2.3)], [30.0, cam(925, 340, 2.1)], [31.4, cam(560, 640, 1.6)], [N(39.35), cam(570, 650, 1.7)], [N(41.3), cam(860, 640, 1.3)], [N(44.5), cam(880, 640, 1.42)], [33.0, cam(880, 645, 1.35)]], note: 'years count back; his chair; how did he do it? (student over it)'},
+    {from: 33.0, tempo: 'calm', keys: [[33.0, cam(880, 645, 1.35)], [34.6, cam(1180, 650, 1.6)], [37.4, cam(1170, 650, 1.65)], [38.6, cam(700, 680, 1.65)], [41.6, cam(690, 685, 1.7)], [44.9, cam(650, 690, 1.85)]], note: 'cousins, then his two cards'},
     {from: 45.0, keys: [[45.0, cam(1010, 690, 1.7)], [47.2, cam(690, 670, 1.75)], [49.9, cam(620, 670, 1.9)]], note: 'the pen, hesitates'},
     {from: 50.0, keys: [[50.0, cam(820, 640, 1.6)], [52.3, cam(860, 640, 1.55)], [53.8, cam(1130, 640, 1.2)], [55.4, cam(1130, 640, 1.22)]], note: 'he wins over the room'},
     {from: 55.5, keys: [[55.5, cam(170, 330, 1.9)], [57.8, cam(140, 310, 2.15)]], note: '85 percent'},

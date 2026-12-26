@@ -1,4 +1,4 @@
-# Le rythme du récit : règle proposée (25/12/2026, en attente de l'avis de Franco)
+# Le rythme du récit : règle proposée (25/12/2026, validé par Franco le 26/12, D-140)
 
 Constat : la relance « toutes les 60 à 90 s » est dans la bible (§4), pas dans la fiche du script, et rien ne la contrôle. Mesuré sur les voix (questions, révélations et relances marquées dans le script) : plus long passage sans relance = 74 s dans 006 (11:12), 76 s dans 007 (14:36). Les relances existent donc ; ce qui manque est l'alternance et un contrôle.
 Brouillon de 008 (temps estimés à 160 mots/min, environ 10 min 45) : F, G, H sont trois scènes posées de suite (3:18 à 6:16, près de 3 min) ; J, K, L encore trois (6:58 à 8:44). J et K finissent sur une phrase qui ferme.

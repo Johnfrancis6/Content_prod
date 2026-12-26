@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent)]
 from make_fr import script, wer  # noqa: E402
 MAXT, GAP, INNER, SR = 1.12, .16, .14, 24000
-LOW = 2 ** (-1.5 / 12)  # quoted men: 1.5 semitones lower, formants kept, as in English (D-115)
+UP = 1.04  # quoted men and the student: 4 % faster and higher by resampling, never a pitch shifter (D-138)
 
 
 def letters(s):
@@ -89,10 +89,13 @@ def cut(y, said, wm, key, cache):
     return out
 
 
-def tempo(y, r, pitch=1.0):
-    if abs(r - 1) < .005 and pitch == 1:
+def tempo(y, r, up=False):
+    if up:
+        import librosa
+        y = librosa.resample(y.astype(np.float32), orig_sr=int(SR * UP), target_sr=SR).astype(float)
+    if abs(r - 1) < .005:
         return y
-    q = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=tempo={r:.4f}:pitch={pitch:.5f}:formant=preserved:pitchq=quality", "-f", "f32le", "-"],
+    q = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=tempo={r:.4f}:formant=preserved:pitchq=quality", "-f", "f32le", "-"],
                        input=y.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
     return trim(np.frombuffer(q, np.float32).astype(float))
 
@@ -143,7 +146,7 @@ def main(root, out):
         t0, end = max(l["start"], prev + GAP), l["start"] + slot
         need = sum(len(y) for _, y in parts) / SR + INNER * (len(parts) - 1)
         r = min(max(need / max(end - t0, .3), 1), MAXT)
-        parts = [tempo(y, r, LOW if x["ref"].endswith("male_line") else 1) for _, y in parts]
+        parts = [tempo(y, r, x["up"]) for _, y in parts]
         d = [len(y) / SR for y in parts]
         if tgt is None:  # no pair of sentences: the pauses of the take, shared out
             room = max(min(l["end"], end) - t0 - sum(d) , INNER * (len(d) - 1))

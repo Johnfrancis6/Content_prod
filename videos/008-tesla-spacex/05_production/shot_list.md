@@ -12,212 +12,235 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 006 | 0:13.1 | 3.0 s | cut | x1.5 to x1.8 | folders shut; the figure falls |
 | 007 | 0:16.1 | 4.6 s | continue | x1.8 to x2.3 | folders shut; the figure falls |
 | 008 | 0:20.7 | 2.7 s | cut | x2.0 to x2.2 | three photos, one empty frame (HOLD) |
-| 009 | 0:23.4 | 4.4 s | continue | x2.2 to x3.1 | three photos, one empty frame (HOLD) |
+| 009 | 0:23.4 | 3.8 s | continue | x2.2 to x3.1 | three photos, one empty frame (HOLD) |
+| 010 | 0:27.1 | 3.8 s | cut | x1.6 to x1.7 | the lit door, then the man outside it |
+| 011 | 0:30.9 | 2.0 s | cut | x1.4 to x1.9 | the money on the table (HOLD) |
+
+## S01 · The questions
+| # | Start | Length | Cut | Camera | Note |
+|---|---|---|---|---|---|
+| 001 | 0:00.0 | 3.0 s | cut | x1.8 to x1.8 | Musk, table, Musk again |
+| 002 | 0:03.0 | 2.5 s | cut | x1.6 to x1.0 | he builds, then pulls |
+| 003 | 0:05.4 | 2.3 s | continue | x1.0 to x1.1 | he builds, then pulls |
+| 004 | 0:07.7 | 2.5 s | cut | x1.1 to x1.9 | link breaks; two committees |
+| 005 | 0:10.2 | 2.9 s | continue | x1.9 to x1.1 | link breaks; two committees |
+| 006 | 0:13.1 | 3.0 s | cut | x1.5 to x1.8 | folders shut; the figure falls |
+| 007 | 0:16.1 | 4.6 s | continue | x1.8 to x2.3 | folders shut; the figure falls |
+| 008 | 0:20.7 | 2.7 s | cut | x2.0 to x2.2 | three photos, one empty frame (HOLD) |
+| 009 | 0:23.4 | 3.8 s | continue | x2.2 to x3.1 | three photos, one empty frame (HOLD) |
+| 010 | 0:27.1 | 3.8 s | cut | x1.6 to x1.7 | the lit door, then the man outside it |
+| 011 | 0:30.9 | 2.0 s | cut | x1.4 to x1.9 | the money on the table (HOLD) |
 
 ## S02 · The first time
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 010 | 0:27.8 | 2.3 s | cut | x2.3 to x2.1 | years count back; his chair |
-| 011 | 0:30.0 | 3.0 s | continue | x2.1 to x1.6 | years count back; his chair |
-| 012 | 0:33.0 | 4.4 s | cut | x1.6 to x1.6 | cousins, then his two cards |
-| 013 | 0:37.4 | 4.2 s | continue | x1.6 to x1.7 | cousins, then his two cards |
-| 014 | 0:41.6 | 3.4 s | continue | x1.7 to x1.9 | cousins, then his two cards |
-| 015 | 0:45.0 | 2.2 s | cut | x1.7 to x1.8 | the pen, hesitates |
-| 016 | 0:47.2 | 2.8 s | continue | x1.8 to x1.9 | the pen, hesitates |
-| 017 | 0:50.0 | 2.3 s | cut | x1.6 to x1.6 | he wins over the room |
-| 018 | 0:52.3 | 3.2 s | continue | x1.6 to x1.2 | he wins over the room |
-| 019 | 0:55.5 | 2.4 s | cut | x1.9 to x2.1 | 85 percent |
-| 020 | 0:57.9 | 3.9 s | cut | x1.4 to x1.9 | long handshake (HOLD) |
+| 012 | 0:33.0 | 3.9 s | cut | x2.3 to x2.1 | years count back; his chair; how did he do it? (student over it) |
+| 013 | 0:36.9 | 2.5 s | continue | x2.1 to x1.7 | years count back; his chair; how did he do it? (student over it) |
+| 014 | 0:39.4 | 5.1 s | continue | x1.7 to x1.4 | years count back; his chair; how did he do it? (student over it) |
+| 015 | 0:44.5 | 2.8 s | continue | x1.4 to x1.4 | years count back; his chair; how did he do it? (student over it) |
+| 016 | 0:47.3 | 4.5 s | cut | x1.4 to x1.6 | cousins, then his two cards |
+| 017 | 0:51.8 | 4.2 s | continue | x1.6 to x1.7 | cousins, then his two cards |
+| 018 | 0:56.0 | 3.4 s | continue | x1.7 to x1.9 | cousins, then his two cards |
+| 019 | 0:59.4 | 2.2 s | cut | x1.7 to x1.8 | the pen, hesitates |
+| 020 | 1:01.6 | 2.8 s | continue | x1.8 to x1.9 | the pen, hesitates |
+| 021 | 1:04.4 | 2.3 s | cut | x1.6 to x1.6 | he wins over the room |
+| 022 | 1:06.7 | 3.2 s | continue | x1.6 to x1.2 | he wins over the room |
+| 023 | 1:09.9 | 2.3 s | cut | x1.9 to x2.1 | 85 percent |
+| 024 | 1:12.2 | 4.0 s | cut | x1.4 to x1.9 | long handshake (HOLD) |
 
 ## S03 · The courtroom
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 021 | 1:01.8 | 2.6 s | cut | x1.0 to x1.1 | court; the exhibit is that handshake |
-| 022 | 1:04.4 | 2.3 s | continue | x1.1 to x1.7 | court; the exhibit is that handshake |
-| 023 | 1:06.7 | 2.1 s | cut | x1.7 to x1.6 | the shareholders, the photo |
-| 024 | 1:08.8 | 3.3 s | continue | x1.6 to x1.4 | the shareholders, the photo |
-| 025 | 1:12.1 | 2.5 s | cut | x1.5 to x1.6 | they pay, he stays |
-| 026 | 1:14.6 | 4.7 s | continue | x1.6 to x1.9 | they pay, he stays |
-| 027 | 1:19.3 | 5.5 s | cut | x1.6 to x1.8 | he wins; a year later |
-| 028 | 1:24.8 | 2.1 s | cut | x1.9 to x2.1 | the judge turns a page |
-| 029 | 1:26.9 | 2.8 s | cut | x2.2 to x2.5 | his face (HOLD) |
-| 030 | 1:29.7 | 4.3 s | cut | x1.5 to x1.6 | usher moves his chair (HOLD) |
+| 025 | 1:16.2 | 2.6 s | cut | x1.0 to x1.1 | court; the exhibit is that handshake |
+| 026 | 1:18.8 | 2.3 s | continue | x1.1 to x1.7 | court; the exhibit is that handshake |
+| 027 | 1:21.1 | 2.1 s | cut | x1.7 to x1.6 | the shareholders, the photo |
+| 028 | 1:23.2 | 3.3 s | continue | x1.6 to x1.4 | the shareholders, the photo |
+| 029 | 1:26.5 | 2.5 s | cut | x1.5 to x1.6 | they pay, he stays |
+| 030 | 1:29.0 | 4.7 s | continue | x1.6 to x1.9 | they pay, he stays |
+| 031 | 1:33.7 | 5.5 s | cut | x1.6 to x1.8 | he wins; a year later |
+| 032 | 1:39.2 | 2.1 s | cut | x1.9 to x2.1 | the judge turns a page |
+| 033 | 1:41.3 | 2.8 s | cut | x2.2 to x2.5 | his face (HOLD) |
+| 034 | 1:44.1 | 4.3 s | cut | x1.5 to x1.6 | usher moves his chair (HOLD) |
 
 ## S04 · The second time
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 031 | 1:34.0 | 2.4 s | cut | x2.2 to x2.1 | two armchairs, one man |
-| 032 | 1:36.4 | 4.5 s | continue | x2.1 to x1.4 | two armchairs, one man |
-| 033 | 1:40.9 | 5.5 s | continue | x1.4 to x1.7 | two armchairs, one man |
-| 034 | 1:46.4 | 4.8 s | cut | x1.7 to x1.9 | he changes chairs, one move |
-| 035 | 1:51.2 | 2.0 s | cut | x1.7 to x1.6 | who is not there |
-| 036 | 1:53.2 | 2.4 s | continue | x1.6 to x1.2 | who is not there |
-| 037 | 1:55.6 | 2.0 s | continue | x1.2 to x1.3 | who is not there |
-| 038 | 1:57.6 | 2.0 s | continue | x1.3 to x2.1 | who is not there |
-| 039 | 1:59.6 | 2.6 s | continue | x2.1 to x1.4 | who is not there |
-| 040 | 2:02.2 | 3.1 s | cut | x1.6 to x1.9 | nobody moves his chair |
+| 035 | 1:48.4 | 2.4 s | cut | x2.2 to x2.1 | two armchairs, one man |
+| 036 | 1:50.8 | 4.5 s | continue | x2.1 to x1.4 | two armchairs, one man |
+| 037 | 1:55.3 | 5.5 s | continue | x1.4 to x1.7 | two armchairs, one man |
+| 038 | 2:00.8 | 5.1 s | cut | x1.7 to x1.9 | he changes chairs, one move |
+| 039 | 2:05.8 | 2.1 s | cut | x1.7 to x1.6 | who is not there |
+| 040 | 2:07.9 | 2.4 s | continue | x1.6 to x1.2 | who is not there |
+| 041 | 2:10.3 | 2.0 s | continue | x1.2 to x1.3 | who is not there |
+| 042 | 2:12.3 | 2.0 s | continue | x1.3 to x2.1 | who is not there |
+| 043 | 2:14.3 | 2.6 s | continue | x2.1 to x1.4 | who is not there |
+| 044 | 2:16.9 | 3.1 s | cut | x1.6 to x1.9 | nobody moves his chair |
 
 ## S05 · The third time
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 041 | 2:05.3 | 2.3 s | cut | x1.6 to x1.4 | X in xAI, xAI in the rocket |
-| 042 | 2:07.6 | 2.6 s | continue | x1.4 to x1.6 | X in xAI, xAI in the rocket |
-| 043 | 2:10.2 | 3.0 s | continue | x1.6 to x1.4 | X in xAI, xAI in the rocket |
-| 044 | 2:13.2 | 2.4 s | cut | x1.4 to x1.8 | the price tag |
-| 045 | 2:15.6 | 2.0 s | continue | x1.8 to x1.4 | the price tag |
-| 046 | 2:17.6 | 3.2 s | continue | x1.4 to x1.4 | the price tag |
-| 047 | 2:20.8 | 2.8 s | cut | x1.8 to x2.0 | screen still off: private |
-| 048 | 2:23.5 | 2.3 s | cut | x2.4 to x2.5 | three photos; the red car alone |
-| 049 | 2:25.8 | 2.9 s | continue | x2.5 to x1.9 | three photos; the red car alone |
-| 050 | 2:28.7 | 2.9 s | cut | x1.0 to x1.5 | guests in front, then Musk |
-| 051 | 2:31.6 | 4.4 s | continue | x1.5 to x1.4 | guests in front, then Musk |
-| 052 | 2:36.0 | 2.6 s | cut | x1.4 to x1.1 | strangers walk in; he turns (HOLD) |
-| 053 | 2:38.6 | 4.8 s | continue | x1.1 to x1.8 | strangers walk in; he turns (HOLD) |
-| 054 | 2:43.4 | 2.2 s | cut | x1.5 to x1.1 | a crowd on each side |
-| 055 | 2:45.6 | 2.8 s | continue | x1.1 to x1.1 | a crowd on each side |
+| 045 | 2:20.0 | 2.3 s | cut | x1.6 to x1.4 | X in xAI, xAI in the rocket |
+| 046 | 2:22.3 | 2.6 s | continue | x1.4 to x1.6 | X in xAI, xAI in the rocket |
+| 047 | 2:24.9 | 3.0 s | continue | x1.6 to x1.4 | X in xAI, xAI in the rocket |
+| 048 | 2:27.9 | 2.4 s | cut | x1.4 to x1.8 | the price tag |
+| 049 | 2:30.3 | 2.0 s | continue | x1.8 to x1.4 | the price tag |
+| 050 | 2:32.3 | 3.2 s | continue | x1.4 to x1.4 | the price tag |
+| 051 | 2:35.5 | 2.8 s | cut | x1.8 to x2.0 | screen still off: private |
+| 052 | 2:38.2 | 2.3 s | cut | x2.4 to x2.5 | three photos; the red car alone |
+| 053 | 2:40.5 | 2.9 s | continue | x2.5 to x1.9 | three photos; the red car alone |
+| 054 | 2:43.4 | 2.9 s | cut | x1.0 to x1.5 | guests in front, then Musk |
+| 055 | 2:46.3 | 4.4 s | continue | x1.5 to x1.4 | guests in front, then Musk |
+| 056 | 2:50.7 | 2.6 s | cut | x1.4 to x1.1 | strangers walk in; he turns (HOLD) |
+| 057 | 2:53.3 | 4.8 s | continue | x1.1 to x1.8 | strangers walk in; he turns (HOLD) |
+| 058 | 2:58.1 | 2.2 s | cut | x1.5 to x1.1 | a crowd on each side |
+| 059 | 3:00.3 | 2.8 s | continue | x1.1 to x1.1 | a crowd on each side |
 
 ## S06 · Whose money is it
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 056 | 2:48.3 | 4.4 s | cut | x1.0 to x1.6 | a car park, a red car |
-| 057 | 2:52.8 | 2.8 s | cut | x1.6 to x1.5 | the keys, then the wallet |
-| 058 | 2:55.6 | 4.3 s | continue | x1.5 to x1.4 | the keys, then the wallet |
-| 059 | 2:59.9 | 2.5 s | cut | x1.4 to x1.5 | too high, too low |
-| 060 | 3:02.4 | 3.0 s | continue | x1.5 to x1.4 | too high, too low |
-| 061 | 3:05.4 | 2.7 s | continue | x1.4 to x1.3 | too high, too low |
-| 062 | 3:08.1 | 2.9 s | cut | x1.8 to x2.0 | which pocket; wide (HOLD) |
-| 063 | 3:11.0 | 2.2 s | continue | x2.0 to x1.1 | which pocket; wide (HOLD) |
-| 064 | 3:13.2 | 3.8 s | continue | x1.1 to x1.2 | which pocket; wide (HOLD) |
-| 065 | 3:17.0 | 4.7 s | cut | x1.3 to x1.4 | nobody can be sure |
-| 066 | 3:21.7 | 2.1 s | cut | x1.7 to x1.4 | the plate, then the sign |
-| 067 | 3:23.8 | 5.0 s | continue | x1.4 to x1.4 | the plate, then the sign |
-| 068 | 3:28.8 | 2.6 s | cut | x1.4 to x1.6 | please wait outside |
-| 069 | 3:31.4 | 2.7 s | continue | x1.6 to x1.8 | please wait outside |
+| 060 | 3:03.1 | 4.4 s | cut | x1.0 to x1.6 | a car park, a red car |
+| 061 | 3:07.5 | 2.8 s | cut | x1.6 to x1.5 | the keys, then the wallet |
+| 062 | 3:10.3 | 4.3 s | continue | x1.5 to x1.4 | the keys, then the wallet |
+| 063 | 3:14.6 | 2.5 s | cut | x1.4 to x1.5 | too high, too low |
+| 064 | 3:17.1 | 3.0 s | continue | x1.5 to x1.4 | too high, too low |
+| 065 | 3:20.1 | 2.7 s | continue | x1.4 to x1.3 | too high, too low |
+| 066 | 3:22.7 | 3.0 s | cut | x1.8 to x2.0 | which pocket; wide (HOLD) |
+| 067 | 3:25.7 | 2.2 s | continue | x2.0 to x1.1 | which pocket; wide (HOLD) |
+| 068 | 3:27.9 | 3.8 s | continue | x1.1 to x1.2 | which pocket; wide (HOLD) |
+| 069 | 3:31.7 | 4.7 s | cut | x1.3 to x1.4 | nobody can be sure |
+| 070 | 3:36.4 | 2.1 s | cut | x1.7 to x1.4 | the plate, then the sign |
+| 071 | 3:38.5 | 5.0 s | continue | x1.4 to x1.4 | the plate, then the sign |
+| 072 | 3:43.5 | 2.6 s | cut | x1.4 to x1.6 | please wait outside |
+| 073 | 3:46.1 | 2.7 s | continue | x1.6 to x1.8 | please wait outside |
 
 ## S07 · The corridor
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 070 | 3:34.1 | 2.1 s | cut | x2.9 to x2.7 | from the phone to his face |
-| 071 | 3:36.2 | 3.0 s | continue | x2.7 to x1.6 | from the phone to his face |
-| 072 | 3:39.2 | 4.9 s | continue | x1.6 to x1.8 | from the phone to his face |
-| 073 | 3:44.1 | 3.2 s | cut | x1.6 to x1.6 | yes; and far away, two committees |
-| 074 | 3:47.3 | 4.0 s | continue | x1.6 to x2.7 | yes; and far away, two committees |
-| 075 | 3:51.3 | 5.3 s | cut | x1.7 to x1.9 | kabuki; far away the door shuts (HOLD) |
-| 076 | 3:56.6 | 3.1 s | continue | x1.9 to x1.1 | kabuki; far away the door shuts (HOLD) |
-| 077 | 3:59.7 | 2.8 s | cut | x1.0 to x1.3 | his chair is in the corridor |
-| 078 | 4:02.4 | 3.0 s | continue | x1.3 to x1.7 | his chair is in the corridor |
-| 079 | 4:05.4 | 4.0 s | cut | x2.6 to x3.4 | the page, then he can say no |
-| 080 | 4:09.4 | 3.0 s | continue | x3.4 to x1.8 | the page, then he can say no |
-| 081 | 4:12.4 | 3.3 s | continue | x1.8 to x1.9 | the page, then he can say no |
-| 082 | 4:15.7 | 3.7 s | cut | x2.8 to x1.7 | 48 days forward, then back |
-| 083 | 4:19.4 | 5.4 s | continue | x1.7 to x1.6 | 48 days forward, then back |
+| 074 | 3:48.7 | 2.1 s | cut | x2.9 to x2.7 | from the phone to his face |
+| 075 | 3:50.9 | 2.4 s | continue | x2.7 to x1.6 | from the phone to his face |
+| 076 | 3:53.3 | 5.5 s | continue | x1.6 to x2.2 | from the phone to his face |
+| 077 | 3:58.8 | 3.2 s | cut | x2.0 to x1.6 | yes; and far away, two committees |
+| 078 | 4:02.0 | 4.0 s | continue | x1.6 to x2.7 | yes; and far away, two committees |
+| 079 | 4:06.0 | 2.1 s | cut | x1.9 to x1.4 | kabuki; far away the door shuts (HOLD) |
+| 080 | 4:08.1 | 3.1 s | continue | x1.4 to x1.6 | kabuki; far away the door shuts (HOLD) |
+| 081 | 4:11.2 | 3.0 s | continue | x1.6 to x1.1 | kabuki; far away the door shuts (HOLD) |
+| 082 | 4:14.3 | 2.8 s | cut | x1.0 to x1.3 | his chair is in the corridor |
+| 083 | 4:17.0 | 3.0 s | continue | x1.3 to x1.7 | his chair is in the corridor |
+| 084 | 4:20.0 | 4.0 s | cut | x2.6 to x3.4 | the page, then he can say no |
+| 085 | 4:24.0 | 3.0 s | continue | x3.4 to x1.8 | the page, then he can say no |
+| 086 | 4:27.0 | 3.3 s | continue | x1.8 to x1.9 | the page, then he can say no |
+| 087 | 4:30.3 | 3.7 s | cut | x2.8 to x1.7 | 48 days forward, then back |
+| 088 | 4:34.0 | 5.4 s | continue | x1.7 to x1.6 | 48 days forward, then back |
 
 ## S08 · The scale
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 084 | 4:24.8 | 2.6 s | cut | x2.0 to x1.1 | through the door; five, the case |
-| 085 | 4:27.4 | 3.2 s | continue | x1.1 to x1.1 | through the door; five, the case |
-| 086 | 4:30.6 | 3.0 s | continue | x1.1 to x1.4 | through the door; five, the case |
-| 087 | 4:33.6 | 2.4 s | continue | x1.4 to x1.6 | through the door; five, the case |
-| 088 | 4:36.0 | 3.2 s | continue | x1.6 to x1.5 | through the door; five, the case |
-| 089 | 4:39.2 | 5.8 s | cut | x1.5 to x1.8 | the scale: how many for one |
-| 090 | 4:45.0 | 4.4 s | cut | x1.3 to x1.8 | the weight falls (HOLD) |
-| 091 | 4:49.4 | 4.2 s | continue | x1.8 to x1.8 | the weight falls (HOLD) |
-| 092 | 4:53.6 | 2.9 s | continue | x1.8 to x1.5 | the weight falls (HOLD) |
-| 093 | 4:56.6 | 3.1 s | cut | x1.9 to x1.9 | little; $327 billion |
-| 094 | 4:59.6 | 3.2 s | continue | x1.9 to x2.1 | little; $327 billion |
-| 095 | 5:02.8 | 2.2 s | cut | x1.2 to x1.3 | bigger slice, smaller slice |
-| 096 | 5:05.0 | 4.7 s | continue | x1.3 to x2.0 | bigger slice, smaller slice |
-| 097 | 5:09.7 | 2.8 s | continue | x2.0 to x1.1 | bigger slice, smaller slice |
-| 098 | 5:12.4 | 2.6 s | cut | x1.7 to x1.9 | Musk behind the glass; the envelope |
-| 099 | 5:15.0 | 2.0 s | continue | x1.9 to x1.9 | Musk behind the glass; the envelope |
-| 100 | 5:17.0 | 5.6 s | continue | x1.9 to x2.1 | Musk behind the glass; the envelope |
-| 101 | 5:22.6 | 5.7 s | continue | x2.1 to x2.3 | Musk behind the glass; the envelope |
-| 102 | 5:28.3 | 3.9 s | cut | x1.6 to x1.9 | his reflection between the pans (HOLD) |
+| 089 | 4:39.4 | 2.6 s | cut | x2.0 to x1.1 | through the door; five, the case |
+| 090 | 4:42.0 | 3.2 s | continue | x1.1 to x1.1 | through the door; five, the case |
+| 091 | 4:45.2 | 3.0 s | continue | x1.1 to x1.4 | through the door; five, the case |
+| 092 | 4:48.2 | 2.4 s | continue | x1.4 to x1.6 | through the door; five, the case |
+| 093 | 4:50.6 | 3.2 s | continue | x1.6 to x1.5 | through the door; five, the case |
+| 094 | 4:53.8 | 5.8 s | cut | x1.5 to x1.8 | the scale: how many for one |
+| 095 | 4:59.6 | 4.4 s | cut | x1.3 to x1.8 | the weight falls (HOLD) |
+| 096 | 5:04.0 | 4.2 s | continue | x1.8 to x1.8 | the weight falls (HOLD) |
+| 097 | 5:08.2 | 2.9 s | continue | x1.8 to x1.5 | the weight falls (HOLD) |
+| 098 | 5:11.2 | 3.1 s | cut | x1.9 to x1.9 | little; $327 billion |
+| 099 | 5:14.2 | 3.2 s | continue | x1.9 to x2.1 | little; $327 billion |
+| 100 | 5:17.4 | 2.2 s | cut | x1.2 to x1.3 | bigger slice, smaller slice |
+| 101 | 5:19.6 | 4.7 s | continue | x1.3 to x2.0 | bigger slice, smaller slice |
+| 102 | 5:24.3 | 2.8 s | continue | x2.0 to x1.1 | bigger slice, smaller slice |
+| 103 | 5:27.1 | 2.6 s | cut | x1.7 to x1.9 | Musk behind the glass; the envelope |
+| 104 | 5:29.6 | 2.0 s | continue | x1.9 to x1.9 | Musk behind the glass; the envelope |
+| 105 | 5:31.6 | 5.6 s | continue | x1.9 to x2.1 | Musk behind the glass; the envelope |
+| 106 | 5:37.2 | 5.7 s | continue | x2.1 to x2.3 | Musk behind the glass; the envelope |
+| 107 | 5:42.9 | 4.0 s | cut | x1.6 to x1.9 | his reflection between the pans (HOLD) |
 
 ## S09 · November
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 103 | 5:32.3 | 3.9 s | cut | x1.5 to x1.4 | November in the window |
-| 104 | 5:36.2 | 2.8 s | continue | x1.4 to x1.6 | November in the window |
-| 105 | 5:39.0 | 2.9 s | continue | x1.6 to x1.8 | November in the window |
-| 106 | 5:41.9 | 3.7 s | cut | x1.6 to x1.7 | the figure; one up, one down |
-| 107 | 5:45.6 | 2.8 s | continue | x1.7 to x1.8 | the figure; one up, one down |
-| 108 | 5:48.4 | 4.1 s | continue | x1.8 to x2.1 | the figure; one up, one down |
-| 109 | 5:52.4 | 3.9 s | cut | x1.1 to x1.6 | the bill grows; chalk in the air (HOLD) |
-| 110 | 5:56.4 | 3.6 s | continue | x1.6 to x1.7 | the bill grows; chalk in the air (HOLD) |
-| 111 | 6:00.0 | 2.0 s | continue | x1.7 to x1.3 | the bill grows; chalk in the air (HOLD) |
-| 112 | 6:02.0 | 5.2 s | continue | x1.3 to x1.6 | the bill grows; chalk in the air (HOLD) |
-| 113 | 6:07.2 | 3.4 s | cut | x1.3 to x1.6 | from the corridor, to nobody |
-| 114 | 6:10.6 | 3.8 s | continue | x1.6 to x1.2 | from the corridor, to nobody |
+| 108 | 5:46.9 | 3.9 s | cut | x1.5 to x1.4 | November in the window |
+| 109 | 5:50.8 | 2.8 s | continue | x1.4 to x1.6 | November in the window |
+| 110 | 5:53.6 | 2.9 s | continue | x1.6 to x1.8 | November in the window |
+| 111 | 5:56.5 | 3.7 s | cut | x1.6 to x1.7 | the figure; one up, one down |
+| 112 | 6:00.2 | 2.8 s | continue | x1.7 to x1.8 | the figure; one up, one down |
+| 113 | 6:03.0 | 4.1 s | continue | x1.8 to x2.1 | the figure; one up, one down |
+| 114 | 6:07.0 | 3.9 s | cut | x1.1 to x1.6 | the bill grows; chalk in the air (HOLD) |
+| 115 | 6:11.0 | 3.6 s | continue | x1.6 to x1.7 | the bill grows; chalk in the air (HOLD) |
+| 116 | 6:14.6 | 2.0 s | continue | x1.7 to x1.3 | the bill grows; chalk in the air (HOLD) |
+| 117 | 6:16.6 | 5.2 s | continue | x1.3 to x1.6 | the bill grows; chalk in the air (HOLD) |
+| 118 | 6:21.8 | 3.4 s | cut | x1.3 to x1.6 | from the corridor, to nobody |
+| 119 | 6:25.2 | 3.8 s | continue | x1.6 to x1.2 | from the corridor, to nobody |
 
 ## S10 · The vote
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 115 | 6:14.4 | 3.9 s | cut | x2.3 to x2.0 | two ballot boxes: his share, his votes |
-| 116 | 6:18.4 | 2.2 s | continue | x2.0 to x1.7 | two ballot boxes: his share, his votes |
-| 117 | 6:20.6 | 5.0 s | continue | x1.7 to x1.8 | two ballot boxes: his share, his votes |
-| 118 | 6:25.6 | 3.6 s | continue | x1.8 to x1.6 | two ballot boxes: his share, his votes |
-| 119 | 6:29.2 | 3.2 s | cut | x1.5 to x1.7 | half of everything; pull back |
-| 120 | 6:32.4 | 3.8 s | continue | x1.7 to x1.8 | half of everything; pull back |
-| 121 | 6:36.2 | 4.0 s | continue | x1.8 to x1.0 | half of everything; pull back |
-| 122 | 6:40.2 | 4.8 s | cut | x1.7 to x1.9 | the empty seat says no |
-| 123 | 6:44.9 | 6.4 s | cut | x0.9 to x1.1 | thirty-nine percent light up |
-| 124 | 6:51.4 | 3.6 s | continue | x1.1 to x1.4 | thirty-nine percent light up |
+| 120 | 6:29.0 | 3.9 s | cut | x2.3 to x2.0 | two ballot boxes: his share, his votes |
+| 121 | 6:33.0 | 2.2 s | continue | x2.0 to x1.7 | two ballot boxes: his share, his votes |
+| 122 | 6:35.2 | 5.0 s | continue | x1.7 to x1.8 | two ballot boxes: his share, his votes |
+| 123 | 6:40.2 | 3.6 s | continue | x1.8 to x1.6 | two ballot boxes: his share, his votes |
+| 124 | 6:43.8 | 3.2 s | cut | x1.5 to x1.7 | half of everything; pull back |
+| 125 | 6:47.0 | 3.8 s | continue | x1.7 to x1.8 | half of everything; pull back |
+| 126 | 6:50.8 | 4.0 s | continue | x1.8 to x1.0 | half of everything; pull back |
+| 127 | 6:54.8 | 4.8 s | cut | x1.7 to x1.9 | the empty seat says no |
+| 128 | 6:59.5 | 6.4 s | cut | x0.9 to x1.1 | thirty-nine percent light up |
+| 129 | 7:06.0 | 3.1 s | continue | x1.1 to x1.4 | thirty-nine percent light up |
+| 130 | 7:09.1 | 3.4 s | continue | x1.4 to x0.9 | thirty-nine percent light up |
 
 ## S11 · The map
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 125 | 6:54.9 | 2.7 s | cut | x1.1 to x1.5 | from one pin to the other |
-| 126 | 6:57.6 | 2.4 s | continue | x1.5 to x1.9 | from one pin to the other |
-| 127 | 7:00.0 | 2.6 s | continue | x1.9 to x1.9 | from one pin to the other |
-| 128 | 7:02.6 | 2.1 s | continue | x1.9 to x1.9 | from one pin to the other |
-| 129 | 7:04.7 | 4.7 s | cut | x1.2 to x1.3 | in the drawer |
-| 130 | 7:09.4 | 4.0 s | continue | x1.3 to x1.4 | in the drawer |
+| 131 | 7:12.5 | 2.8 s | cut | x1.1 to x1.5 | from one pin to the other |
+| 132 | 7:15.2 | 2.4 s | continue | x1.5 to x1.9 | from one pin to the other |
+| 133 | 7:17.6 | 2.6 s | continue | x1.9 to x1.9 | from one pin to the other |
+| 134 | 7:20.2 | 2.1 s | continue | x1.9 to x1.9 | from one pin to the other |
+| 135 | 7:22.3 | 4.7 s | cut | x1.2 to x1.3 | in the drawer |
+| 136 | 7:27.0 | 2.0 s | continue | x1.3 to x1.3 | in the drawer |
+| 137 | 7:29.0 | 7.4 s | continue | x1.3 to x1.4 | in the drawer |
 
 ## S12 · The meeting
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 131 | 7:13.4 | 4.0 s | cut | x1.1 to x1.2 | the stage, then the chair |
-| 132 | 7:17.4 | 4.2 s | continue | x1.2 to x1.6 | the stage, then the chair |
-| 133 | 7:21.6 | 6.6 s | cut | x1.8 to x1.9 | the official voice, almost still |
-| 134 | 7:28.1 | 4.1 s | cut | x1.5 to x1.2 | the silent room (HOLD) |
-| 135 | 7:32.2 | 2.8 s | cut | x1.9 to x2.0 | her second line |
-| 136 | 7:35.0 | 2.4 s | cut | x1.0 to x1.3 | the hall empties, one phone |
-| 137 | 7:37.4 | 5.5 s | continue | x1.3 to x1.5 | the hall empties, one phone |
+| 138 | 7:36.4 | 4.0 s | cut | x1.1 to x1.2 | the stage, then the chair |
+| 139 | 7:40.4 | 4.1 s | continue | x1.2 to x1.6 | the stage, then the chair |
+| 140 | 7:44.5 | 6.6 s | cut | x1.8 to x1.9 | the official voice, almost still |
+| 141 | 7:51.1 | 4.1 s | cut | x1.5 to x1.2 | the silent room (HOLD) |
+| 142 | 7:55.2 | 2.8 s | cut | x1.9 to x2.0 | her second line |
+| 143 | 7:58.0 | 2.4 s | cut | x1.0 to x1.3 | the hall empties, one phone |
+| 144 | 8:00.4 | 3.3 s | continue | x1.3 to x1.2 | the hall empties, one phone |
+| 145 | 8:03.7 | 2.1 s | continue | x1.2 to x2.3 | the hall empties, one phone |
 
 ## S13 · Back to the start
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 138 | 7:42.9 | 3.8 s | cut | x1.6 to x1.5 | the opening move, the other way |
-| 139 | 7:46.6 | 2.3 s | continue | x1.5 to x1.5 | the opening move, the other way |
-| 140 | 7:48.9 | 3.9 s | cut | x1.2 to x1.5 | the two folders, together (HOLD) |
-| 141 | 7:52.8 | 3.5 s | continue | x1.5 to x1.7 | the two folders, together (HOLD) |
-| 142 | 7:56.3 | 5.6 s | cut | x1.8 to x2.1 | the figures drop |
-| 143 | 8:01.9 | 3.7 s | cut | x1.1 to x1.5 | closed folders: we do not know |
-| 144 | 8:05.6 | 3.6 s | continue | x1.5 to x2.3 | closed folders: we do not know |
+| 146 | 8:05.8 | 3.8 s | cut | x1.6 to x1.5 | the opening move, the other way |
+| 147 | 8:09.6 | 2.3 s | continue | x1.5 to x1.5 | the opening move, the other way |
+| 148 | 8:11.9 | 3.9 s | cut | x1.2 to x1.5 | the two folders, together (HOLD) |
+| 149 | 8:15.8 | 3.5 s | continue | x1.5 to x1.7 | the two folders, together (HOLD) |
+| 150 | 8:19.3 | 5.7 s | cut | x1.8 to x2.1 | the figures drop |
+| 151 | 8:24.9 | 3.6 s | cut | x1.1 to x1.5 | closed folders: we do not know |
+| 152 | 8:28.6 | 3.7 s | continue | x1.5 to x2.3 | closed folders: we do not know |
 
 ## S14 · The chair
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 145 | 8:09.3 | 2.4 s | cut | x1.3 to x1.2 | 2016, 2025, 2026, the corridor: one move, no cut |
-| 146 | 8:11.6 | 2.8 s | continue | x1.2 to x1.3 | 2016, 2025, 2026, the corridor: one move, no cut |
-| 147 | 8:14.4 | 2.0 s | continue | x1.3 to x1.3 | 2016, 2025, 2026, the corridor: one move, no cut |
-| 148 | 8:16.4 | 4.5 s | continue | x1.3 to x1.2 | 2016, 2025, 2026, the corridor: one move, no cut |
-| 149 | 8:20.9 | 5.1 s | continue | x1.2 to x1.1 | 2016, 2025, 2026, the corridor: one move, no cut |
-| 150 | 8:26.0 | 3.2 s | continue | x1.1 to x1.4 | 2016, 2025, 2026, the corridor: one move, no cut |
-| 151 | 8:29.2 | 7.3 s | continue | x1.4 to x1.3 | 2016, 2025, 2026, the corridor: one move, no cut |
-| 152 | 8:36.5 | 5.1 s | cut | x1.3 to x1.8 | the paper: his company |
-| 153 | 8:41.6 | 5.8 s | continue | x1.8 to x1.9 | the paper: his company |
-| 154 | 8:47.4 | 6.1 s | cut | x1.5 to x1.6 | he could say no |
-| 155 | 8:53.5 | 2.5 s | cut | x1.1 to x1.7 | he looks at the door (HOLD) |
-| 156 | 8:56.0 | 2.0 s | continue | x1.7 to x1.3 | he looks at the door (HOLD) |
-| 157 | 8:58.0 | 2.9 s | continue | x1.3 to x1.4 | he looks at the door (HOLD) |
-| 158 | 9:00.9 | 2.3 s | cut | x1.1 to x2.2 | the phone, line by line |
-| 159 | 9:03.2 | 2.2 s | continue | x2.2 to x3.5 | the phone, line by line |
-| 160 | 9:05.4 | 7.4 s | continue | x3.5 to x3.6 | the phone, line by line |
-| 161 | 9:12.8 | 2.0 s | cut | x2.0 to x1.7 | he smiles, looks at the door (HOLD) |
-| 162 | 9:14.8 | 3.2 s | cut | x1.2 to x1.3 | he folds his chair and keeps it |
-| 163 | 9:18.0 | 2.4 s | cut | x1.6 to x1.2 | the table, the empty frame (HOLD) |
-| 164 | 9:20.4 | 2.2 s | continue | x1.2 to x2.3 | the table, the empty frame (HOLD) |
-| 165 | 9:22.6 | 2.4 s | continue | x2.3 to x2.9 | the table, the empty frame (HOLD) |
+| 153 | 8:32.2 | 2.3 s | cut | x1.3 to x1.2 | 2016, 2025, 2026, the corridor: one move, no cut |
+| 154 | 8:34.6 | 2.8 s | continue | x1.2 to x1.3 | 2016, 2025, 2026, the corridor: one move, no cut |
+| 155 | 8:37.4 | 2.0 s | continue | x1.3 to x1.3 | 2016, 2025, 2026, the corridor: one move, no cut |
+| 156 | 8:39.4 | 4.5 s | continue | x1.3 to x1.2 | 2016, 2025, 2026, the corridor: one move, no cut |
+| 157 | 8:43.9 | 5.1 s | continue | x1.2 to x1.1 | 2016, 2025, 2026, the corridor: one move, no cut |
+| 158 | 8:49.0 | 3.2 s | continue | x1.1 to x1.4 | 2016, 2025, 2026, the corridor: one move, no cut |
+| 159 | 8:52.2 | 7.3 s | continue | x1.4 to x1.3 | 2016, 2025, 2026, the corridor: one move, no cut |
+| 160 | 8:59.5 | 5.1 s | cut | x1.3 to x1.8 | the paper: his company |
+| 161 | 9:04.6 | 5.8 s | continue | x1.8 to x1.9 | the paper: his company |
+| 162 | 9:10.4 | 6.0 s | cut | x1.5 to x1.6 | he could say no |
+| 163 | 9:16.4 | 2.6 s | cut | x1.1 to x1.7 | he looks at the door (HOLD) |
+| 164 | 9:19.0 | 2.0 s | continue | x1.7 to x1.3 | he looks at the door (HOLD) |
+| 165 | 9:21.0 | 2.9 s | continue | x1.3 to x1.4 | he looks at the door (HOLD) |
+| 166 | 9:23.9 | 2.3 s | cut | x1.1 to x2.2 | the phone, line by line |
+| 167 | 9:26.2 | 2.2 s | continue | x2.2 to x3.5 | the phone, line by line |
+| 168 | 9:28.4 | 7.4 s | continue | x3.5 to x3.6 | the phone, line by line |
+| 169 | 9:35.8 | 2.1 s | cut | x2.0 to x1.7 | he smiles, looks at the door (HOLD) |
+| 170 | 9:37.8 | 3.2 s | cut | x1.2 to x1.3 | he folds his chair and keeps it |
+| 171 | 9:41.0 | 2.4 s | cut | x1.6 to x1.2 | the table, the empty frame (HOLD) |
+| 172 | 9:43.4 | 2.2 s | continue | x1.2 to x2.3 | the table, the empty frame (HOLD) |
+| 173 | 9:45.6 | 7.1 s | continue | x2.3 to x2.9 | the table, the empty frame (HOLD) |

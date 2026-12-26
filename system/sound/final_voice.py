@@ -45,7 +45,7 @@ END_DB = -30.0  # last 80 ms vs the take's RMS: recorded only. 38 % of takes end
 # ("Not the start you'd exp-", measured 2026-12-06). Every line gets a 20 ms fade-out (no click).  # words per second of speech: outside, the take is refused (a skip or a stall)
 
 # Whisper's spellings of words the voice says right (table read verdicts, session 06c), in canonical words
-EQUIV = [("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", "krizhevsky"), ("krizhevskys", "krizhevskys"),
+EQUIV = [("wanna", "want to"), ("in video", "nvidia"), ("krzyzewskis", "krizhevskys"), ("krzyzewski", "krizhevsky"), ("krizhevskys", "krizhevskys"),
          ("iramajiri", "irimajiri"), ("ira majiri", "irimajiri"), ("irimajiri", "irimajiri"), ("kuda", "cuda"),
          ("license", "licence"), ("favor", "favour"), ("startup", "start up"), ("boardmaker", "board maker"),
          ("anymore", "any more"), ("deep seek", "deepseek"), ("malachowski", "malachowsky"), ("malakowski", "malachowsky"), ("malakowsky", "malachowsky"), ("priam", "priem"),

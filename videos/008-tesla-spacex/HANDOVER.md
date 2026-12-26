@@ -1,7 +1,6 @@
-# 008-tesla-spacex — handover (block C session 3: animatic v1 made, V3 open, 2026-12-26)
+# 008-tesla-spacex — handover (redesign session: resumed, animatic v2, 2026-12-26)
 
-**PAUSED by Franco, 2026-12-26 (N0023): « Met  le processus  de cette video en pause et ouvre une nouvelle session je vais   effectuer une refonte  du systeme ». Start nothing until he says to resume. Read the redesigned system first.**
-**Redesign rules D-132 to D-139 apply when it resumes: step by step in `views/reprise_fr.md`. No Shorts now (D-139).**
+**Resumed by Franco, 2026-12-26 (N0028): « Reprendre SpaceX ». Rules D-132 to D-140 are applied in v3 of the script and v2 of the animatic; steps in `views/reprise_fr.md`. No Shorts now (D-139).**
 
 ## Franco's words (copy into every handover)
 - 2026-12-25, style review session (N0018, transcript checked): « je valide . […] le  processus  de cette  video peut continuer je validerai l'animatique . » Read as: go on through voice to the animatic (V3). Later: « Créer Denholm. je valide le script. » (N0022): V1 and V2 recorded; gate P is not.
@@ -11,22 +10,22 @@
 - Thumbnail (N0014): Musk standing left, facing us, arms crossed, in a jacket, faithful drawing; the two companies on the right with chains breaking between them.
 
 ## Done
-- Script v2 (EN, FR), fact-check and braintrust closed (N0019, N0020), voices v1 EN and FR (`04_audio/`, checked by Whisper only).
-- **Animatic v1**, 9 min 25 s, 540p, English voice, no music or effects: `05_production/008_animatic_v1.mp4` on Drive (`media.json`). Page for Franco: `views/V3_review_fr.md`. E7 pass, on data and on the render. Checked on stills and on frame-by-frame jumps; nobody has watched it at speed or listened to it.
-- Scenes in code: `system/remotion/src/v008/` (README there); tool `system/v3/a008.mjs` (`sheet`, `render`, `data`). `voice.wav` must be in `system/remotion/public/v3/008-tesla-spacex/` (git-ignored, on Drive).
-- `05_production/`: `shot_list.md`, `sound_events.tsv` (64 cues for sound, D-130), set prompts `prompts/P1` to `P9` and `prompts/decors_gemini_fr.md`.
+- Script v3 = v2 (approved) + hook D-134, three calls D-135, one relaunch (S10). Reader test of the hook: who, what is strange and the main question understood; it found one question too many (« How did the most powerful man… ») and the call right after a question a risk. New lines fact-checked (relaunch reworded).
+- Voices v3, EN 9 min 53 s and FR same length: unchanged lines kept, new lines and men's replies new takes (D-138). `fr/carry.py` moves the kept French lines. Checked by Whisper only.
+- Animatic v2: the scenes keep the clock of voice v1; `system/remotion/src/v008/clock.ts` maps it to today's voice; additions in `extra.tsx` (hook questions, calls, 3D clips). S07 and the end of S12 livelier, price tag in S10.
+- 3D (`06_tests/blender/`): `link3d.py` 6.4 s, `chair3d.py` 1:44, `vote3d.py` 6:51; 10 s in all. Frames, the student and the profile picture must be in `system/remotion/public/v3/008-tesla-spacex/` (Drive `05_production/public_v2.tar`).
+- Draft sound: `06_sound/mix_animatic.py` (4 catalogue tracks, about 90 effects); ambiences and the final mix are for block D.
 
 ## Open for Franco
-0. **V3**: verdict, score 1 to 5, one sentence, minutes to change; is the hook clear in 30 s?
+0. **V3, animatic v2**: verdict, score 1 to 5, one sentence, minutes to change; is the hook clear in 30 s?
 1. The voice, EN and FR (sent 2026-12-25): no answer yet.
 2. Robyn Denholm's sheet (sent 2026-12-25): no answer yet. On his OK only: `status: "franco_ok"` in `characters.json`.
 3. Gate P done 2026-12-26 (N0025): thumbnails N1, N2, N4.
 
 ## Next step
-1. On his word: `views/reprise_fr.md`, step 1.
-2. Franco's V3 notes: record his exact words, change the scenes, `data`, render, E7 again.
-3. After V3 OK: illustrated sets (slots `IMG` in `v008/sets.tsx`), final picture, sound.
-4. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/place.py`; the scenes follow `words.json`, but fixed times in the scenes and `camKeys` must be checked.
+1. Franco's V3 notes: record his exact words, change the scenes, `data`, render, E7 again.
+2. After V3 OK: illustrated sets (slots `IMG` in `v008/sets.tsx`), final picture, sound.
+3. A line to redo: change `timing.txt` or the script, make its takes, assemble (docstring of `make_voice.py`), then `fr/carry.py`; a line whose words change in the middle of a scene may need an anchor in `clock.ts`.
 
 ## Watch
 - Never say or show: a record loss for Tesla, who walked away, the price gap, China as the cause, that Musk used his veto. The two folders close together, unlabelled.

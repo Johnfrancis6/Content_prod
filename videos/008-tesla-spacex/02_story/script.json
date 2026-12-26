@@ -1,6 +1,6 @@
 {
  "video": "008-tesla-spacex",
- "version": 2,
+ "version": 4,
  "locked": false,
  "sections": [
   {
@@ -149,6 +149,10 @@
       {
        "text": "three framed photos of handshakes; the fourth frame is empty; HOLD",
        "facts": []
+      },
+      {
+       "text": "on \"outside it\" the camera finds Musk behind the closed door, through the glass; on \"whose money\" it comes back to the empty table",
+       "facts": []
       }
      ],
      "sound": [
@@ -180,6 +184,17 @@
        "facts": [],
        "keywords": [],
        "words": 5
+      },
+      {
+       "id": "L01.04.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "How did the most powerful man in the room end up outside it? And whose money is it?",
+       "facts": [],
+       "keywords": [],
+       "words": 18
       }
      ]
     }
@@ -207,7 +222,13 @@
       }
      ],
      "sound": [
-      "soft ticks of the calendar"
+      "soft ticks of the calendar; pop, click"
+     ],
+     "beats": [
+      {
+       "line": "L02.01.03",
+       "action": "the channel's student in 3D, first call to subscribe (D-135, student): comes up, points down, button, click, drops out; 6 s at most"
+      }
      ],
      "lines": [
       {
@@ -216,13 +237,35 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Go back ten years. Same table. And look: Musk has a chair.",
+       "text": "To understand, we have to go back ten years. Same table. And look: Musk has a chair.",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 17
       },
       {
        "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So how did he pull it off the first time?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Before we go on, subscribe, right down here.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L02.01.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -235,7 +278,7 @@
        "words": 23
       },
       {
-       "id": "L02.01.03",
+       "id": "L02.01.05",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -1553,6 +1596,17 @@
        ],
        "keywords": [],
        "words": 9
+      },
+      {
+       "id": "L10.02.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "So the price had to win a lot of people over.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
       }
      ]
     }
@@ -1609,6 +1663,39 @@
        ],
        "keywords": [],
        "words": 22
+      }
+     ]
+    },
+    {
+     "id": "B11.02",
+     "context": "Second call",
+     "where": "over the closed drawer",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "second call to subscribe (D-135), no mascot",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "subscribe button and click, then the channel picture with one new subscriber",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "pop, click, soft blips"
+     ],
+     "lines": [
+      {
+       "id": "L11.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Still with us? Subscribe, so you don't miss the next story.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
       }
      ]
     }
@@ -2120,14 +2207,47 @@
        "words": 16
       }
      ]
+    },
+    {
+     "id": "B14.05",
+     "context": "Last call",
+     "where": "over the empty room",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "end call (D-135), before YouTube's end screen",
+     "recon": true,
+     "hook": false,
+     "show": [
+      {
+       "text": "bell, like and share appear together, then each moves on its word",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "bell, click, swoosh"
+     ],
+     "lines": [
+      {
+       "id": "L14.05.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Liked it? Bell, like, share!",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
     }
    ]
   }
  ],
  "stats": {
-  "words": 1505,
-  "dialogue_share": 0.018,
-  "est_duration_s": 579.375,
+  "words": 1573,
+  "dialogue_share": 0.017,
+  "est_duration_s": 604.875,
   "wpm_used": 160
  }
 }

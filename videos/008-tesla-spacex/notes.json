@@ -376,5 +376,19 @@
   "evidence": "docs/v3/briefs/2d_3d_proposition_fr.md, 06_tests/blender/link3d.py",
   "reason": null,
   "closed_by": "producer"
+ },
+ {
+  "id": "N0028",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "video 008, resume",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-26, redesign session, to \"do I resume SpaceX now, with the rhythm rule?\": 'Reprendre SpaceX'",
+  "status": "closed",
+  "resolution": "Pause of N0023 lifted. Order of work: views/reprise_fr.md. Script v3 = v2 + approved hook (N0026), three calls to subscribe (D-135), one relaunch at the end of S10 (D-140).",
+  "evidence": "redesign session, 2026-12-26",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]

@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
-"""008 English voice: reference clip of each line, male lines lowered, and the pauses of timing.txt (D-111, D-115).
+"""008 English voice: reference clip of each line, male lines raised, and the pauses of timing.txt (D-111, D-138).
 
     python3 make_voice.py plan WORK          WORK/line_voices.json + WORK/groups.json (main / male)
     python3 make_voice.py args SAMPLES       the --voice arguments of the female clips, one per line
-    python3 make_voice.py lower RAW OUT      male lines: RAW takes lowered by 1.5 semitones, formants kept
+    python3 make_voice.py raise RAW OUT      male lines and the student: RAW takes 4 % faster and higher by resampling (D-138)
+    python3 make_voice.py keep OLD OUT       lines already voiced and unchanged: OLD = Drive 04_audio/lines, OUT = a candidate folder
     python3 make_voice.py timed WORK         WORK/script_timed.json: script.json + timing.txt, for final_voice.py assemble
 
-- narrator line: the clip of its tone; male line (beat "male line"): NARRATOR_calm, then lowered;
+- narrator line: the clip of its tone; male line and student (beats "male line", "student"): the clip of their tone, own take, then raised; never `rubberband` for pitch;
 - CH02 (Robyn Denholm): the female clip of the line's tone.
 Same method as 007, except the pauses: final_voice.py now reads them itself (pause_s, breaks, rate of a line).
 """
 import importlib.util
 import json
+import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -23,21 +27,60 @@ voice006.HERE = HERE  # script() and male_lines() read this video's script
 FEMALE = voice006.FEMALE  # calm, irony: the two tones of CH02
 
 
+RAISE = 1.04
+
+
+def raised():
+    return {x["line"] for b in voice006.script() for x in b.get("beats", []) if re.search("male line|student", x["action"])}
+
+
 def plan(work):
-    male, voices, groups = voice006.male_lines(), {}, {"main": [], "male": []}
+    up, voices, groups = raised(), {}, {"main": [], "male": []}
     for b in voice006.script():
         for l in b.get("lines", []):
-            if l["id"] in male:
-                assert l["speaker"] == "NARRATOR", l["id"]
-                voices[l["id"]] = "NARRATOR:calm"
-            elif l["speaker"] == "CH02":
+            if l["speaker"] == "CH02":
                 voices[l["id"]] = f"CH02:{l['tone']}"
-            groups["male" if l["id"] in male else "main"].append(l["id"])
+            groups["male" if l["id"] in up else "main"].append(l["id"])
     work = Path(work)
     work.mkdir(parents=True, exist_ok=True)
     (work / "line_voices.json").write_text(json.dumps(voices, indent=1))
     (work / "groups.json").write_text(json.dumps(groups, indent=1))
     print({k: len(v) for k, v in groups.items()})
+
+
+def raise_(raw, out):
+    """One waveform read 4 % faster: higher and quicker, nothing that can double the voice (Franco heard "other voices")."""
+    raw, out, up = Path(raw), Path(out), raised()
+    out.mkdir(parents=True, exist_ok=True)
+    meta = json.loads((raw / "takes.json").read_text(encoding="utf-8"))
+    for t in meta["takes"]:
+        if t["line"] in up:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw / t["file"]), "-af", f"asetrate=24000*{RAISE},aresample=24000", str(out / t["file"])], check=True)
+            t["raised"] = RAISE
+        else:
+            shutil.copy(raw / t["file"], out / t["file"])
+    meta["note"] = f"male lines and student x{RAISE} by resampling, from {raw.name}"
+    (out / "takes.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def keep(old, out):
+    """Final lines of the last voice whose words did not change, under today's line ids (ids move when a line is added)."""
+    old, out, up = Path(old), Path(out), raised()
+    out.mkdir(parents=True, exist_ok=True)
+    was = {}
+    for x in json.loads((HERE / "lines.json").read_text(encoding="utf-8"))["lines"]:
+        was.setdefault(x["text"], x)
+    takes, checks, new = [], {}, []
+    for b in voice006.script():
+        for l in b.get("lines", []):
+            x = was.get(l["text"])
+            if not x or l["id"] in up or timing()[l["id"]]["rate"] != 1:
+                new.append(l["id"])
+                continue
+            shutil.copy(old / Path(x["file"]).name, out / f"{l['id']}.wav")
+            takes.append({"line": l["id"], "speaker": l["speaker"], "ref": x["ref_clip"], "text": l["text"], "said": x["spoken"], "file": f"{l['id']}.wav", "seed": x["seed"], "audio_s": x["duration_s"], "compute_s": 0})
+    (out / "takes.json").write_text(json.dumps({"model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base", "seed": 1235, "note": "kept from the previous voice", "takes": takes}, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(len(takes), "kept; to make:", ",".join(new))
 
 
 def timing():
@@ -73,7 +116,9 @@ if __name__ == "__main__":
     elif cmd == "args":
         for tone, text in FEMALE.items():
             print(f"--voice\nCH02:{tone}={args[0]}/FEMALE_{tone}.mp3|{text}")
-    elif cmd == "lower":
-        voice006.lower(*args)
+    elif cmd == "raise":
+        raise_(*args)
+    elif cmd == "keep":
+        keep(*args)
     elif cmd == "timed":
         timed(args[0])

@@ -71,710 +71,710 @@
  },
  {
   "path": "04_audio/fr/008_voice_FR.mp3",
-  "sha256": "68c0d63b6813dafb5050e9d452be58f1e0966a4f7b3e88b15b61443ee8542ee3",
+  "sha256": "4ddd8c7ae50cbff5da734958d3549a0f4bad9dd3316015a5bf47c9f592541c83",
   "drive_id": "1wuwnyzQ4Dq9iaL-qikDgDyfSvIFeexXg",
-  "added": "2026-12-25",
-  "by": "block C s2, French voice (same method as 007)"
+  "added": "2026-12-26",
+  "by": "redesign session, French voice v3 (fr/carry.py)"
  },
  {
   "path": "04_audio/fr/voice_fr.wav",
-  "sha256": "842d2eaddb01d5f543201cca95708d1dd2fe862420e3e6f51deb09ca81fb6919",
+  "sha256": "91cdac7a6b32f9bd31e0b4f0c1c1f025ceb6c26b193cf9993643221fc54012b5",
   "drive_id": "1O8B4QwAXK548g0Sh3ccKhTIOql6cTgHI",
-  "added": "2026-12-25",
-  "by": "block C s2, French voice (same method as 007)"
+  "added": "2026-12-26",
+  "by": "redesign session, French voice v3 (fr/carry.py)"
  },
  {
   "path": "04_audio/lines/L01.01.01.wav",
-  "sha256": "e7073f2fcf4f45102bfc07c963f00456050ad0d818332b2fdc4692bf32813347",
+  "sha256": "eca99b5ec3abc825f275b86c4df8dceb2a4fe34599401c5b68bbe07607b2cd5b",
   "drive_id": "1p8Uv-uMgq_ZzaFaYqcnl546cWZ90xyrY",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L01.02.01.wav",
-  "sha256": "4854c5ea3087ed15d2f8642f5a814fcb453bcc6200693a2fe73ae8ad482b458f",
+  "sha256": "b71557643a9b36de8db5c018627eb5fec56ae3d3c0b749a6766551dde5fb10ca",
   "drive_id": "1d-qyidtcM8vw_kOqfX1L6rGUZ3hl50zL",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L01.02.02.wav",
-  "sha256": "9cee9de0058ee94f49828abeb6b129e2aead2cb4939c7ef0aae19d3430d9a9ac",
+  "sha256": "ae82707d35ab1c4fee1fa5c55dfee17d58de00eebeab6b6cdba4095770ae27c0",
   "drive_id": "1XZ73ySSrk-NGdi48ttXXgGMPTkSV1j1T",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L01.03.01.wav",
-  "sha256": "8d2169e298e225533b404db0fe8d6c4147cee83b1fad86aba2ef35763d6d46e8",
+  "sha256": "703e135bb90aca1c6e9c7215269fc16de8dc59fa7bd61bf88b7bf15aacda9f34",
   "drive_id": "1fPGTIH9jpsxVzGoOgKgHyrCG2XEXBV-g",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L01.04.01.wav",
-  "sha256": "2ac90cb46a8456417b60f5c67b4d4792305c3525925f06d35699efd1fff6fc39",
+  "sha256": "4f4fa7fc3a4b3fc4165fe5f0961cd99eb95ccb2289e1ecb67da45e44b53aa560",
   "drive_id": "1XiB9ukIZ90sy4hOB3tERuPJ7-Fw-GrXu",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L01.04.02.wav",
-  "sha256": "f6a36e713051483cbf9d477505ebd34c1df17e4fe520049046f655c1779d0c36",
+  "sha256": "2df155edf389862e0c1dc415d3222ca5f6f65d0b8889634ccf029ccad805f0cc",
   "drive_id": "1Mm8FyODE0ix-VVgpjrOiFffoXV6sgCxh",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L02.01.01.wav",
-  "sha256": "0b67bfe22b74fd0dfbd94ab877706490ee3f694f85f5130ca02992ee21d290d7",
+  "sha256": "4448704e7eba1b221b6f3fee46f331f57d4d619097dd594a34ca7968067efdae",
   "drive_id": "1mxfnFjoFjcABu0F8o1gLB4834WT1GPzx",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L02.01.02.wav",
-  "sha256": "0db7bd988088b72fe931eb21aed22d0d9a20e359295dd836eb6a8deab4934e18",
+  "sha256": "f2fe02d39272c9e82a1e2450b2818aa0f1071dd55951d36af0c17c10a3258920",
   "drive_id": "1Hl3cZFyFyvTyHdOGh56-Bi89t7f_u-5b",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L02.01.03.wav",
-  "sha256": "33c9d545fcc6787c6671df0145ca2c323790b164023b741ba45c1981c4aeac02",
+  "sha256": "af5608e069a99b81fa823c932e95156c2c02dcf6fbd7b6f0aa79311f2b917821",
   "drive_id": "14b-gEWx89U7nqPvXGYv8da48-322UNLH",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L02.02.01.wav",
-  "sha256": "b5d5816587193a131c7b7552c34aed183675f923a3cf71847a42e1951ad2a809",
+  "sha256": "c7667e1bd738352bc20fac50016ce62eebae3d1fb418930b9291802bd5a216ed",
   "drive_id": "12RWroLvbNnpQ4Zz6eS-OLAKL1ro4wsJ8",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L02.02.02.wav",
-  "sha256": "0dde0f2a84c248335295fd21f9c7f1faf78217d9719ab0e519f39208e9e9a006",
+  "sha256": "8e8190fa9dd3bb038625fdc9eb5878904eb296118e317b06a0ada975fa11ad60",
   "drive_id": "1EjZP8POLjPONM-FizC56xwlsDTfLbNvE",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L02.02.03.wav",
-  "sha256": "567849db3efd735e3321b77f8f863ad88cb17635aeaece03518eeb7a4cdad635",
+  "sha256": "812a409506904997ffa18bfdcc27b1d2da99e3c40d1ec3c6a1e6ca4ac0ac894a",
   "drive_id": "1vN9cbGGWDAS221R5YFv3JJTqoWS176bc",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L03.01.01.wav",
-  "sha256": "0c7d31b788a7bc9d018fddbd749bbc2c00f96c5247f970232366a20b201d9c51",
+  "sha256": "0ff027c60a8b7a8b61dec029a871dcdbdc27b6ba088ba76f202ddbb7faf2a5ca",
   "drive_id": "1GEGxUOfywRg6cvSkQl6x7d6KwO8mZaN2",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L03.01.02.wav",
-  "sha256": "e7a4ee159ec0222ff78f7ad9f7ae93330b7b63fb9f8f4a9bc2306227d378877e",
+  "sha256": "4ee66419981fd599fb904eb129e8abea1941eb6f869fbfd0d7bb4f967ee1bf29",
   "drive_id": "1S-URzwM2WDbzxrKZjp9eRq311ijabw5N",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L03.01.03.wav",
-  "sha256": "e46b886e2bebff53c065cce82d1ba3cfada1211d0bfd13dc046737817977a046",
+  "sha256": "eeddf3e545965c66dc4c3ea348a10f331173577e023bd4645b7859ff34e049a0",
   "drive_id": "1UE6qc98_Dk74hY8OzsI4xANFcSal2xYe",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L03.02.01.wav",
-  "sha256": "b30cac742885a33a4281d428516b9ae373726ff8048e1391a71f146a5f8ace66",
+  "sha256": "f3c529818489151633765f2f5d7e8fe2214ffc77e01b0da141e463ed7cc6c403",
   "drive_id": "1FsYI20N6RO7G1pAKc8JJKpvH_bBXsHYj",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L03.02.02.wav",
-  "sha256": "d7e0854016d8a7e45613d62950e01955e2f76fd9f4554f6a023830b55fa675b8",
+  "sha256": "02d3f5ef021e9b685ec486b003c69b2fe26fe1f4ba8c66c6b51920a82403a33c",
   "drive_id": "1AeyKTE-ck8GGlzKG7Dq7Bu_eC3DRDaRc",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L03.02.03.wav",
-  "sha256": "551232bf2f8e2dd00be31b2b823326603714bbe9ca565a144290f73324dc574b",
+  "sha256": "305660e40af91beb4e6f7579c3eb74777f0e70b7de1ba583264fa7716488582a",
   "drive_id": "1J72YQQQamC_fTcR6_eu01zE71Yr79NJS",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.01.01.wav",
-  "sha256": "d05152554be1a52f83ccd2e3851f31230241890e4732e8925d50b28ba0259495",
+  "sha256": "631fe7a16b84511ac066f669ca1a4b1b00733c17b5c0a49bbbdaf1ced91e5a4c",
   "drive_id": "1uYSyeCg7hzTMDgj9P8UXm0K7Ski8YXSM",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.01.02.wav",
-  "sha256": "ace89a286da3bfd038f35aa4de7a675e71987b5f206d7e6161d62bcd2b282206",
+  "sha256": "c9dd055964da3c7dfc36afad6690d3c5d3e0b7be37963f9dcdec90feb373ceeb",
   "drive_id": "1RGW9l-jOoNbrNTY90G7ry-1a1H47QgZZ",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.01.03.wav",
-  "sha256": "a2c06b1771ad7c35e92a0d7b0ebf80e8a9e573e52d95bc7b29b5a03088750cf1",
+  "sha256": "51043a24fc2b22c4825ae3256ea7af75548c3aa4d9547cc90c40521e07328bd3",
   "drive_id": "1_1X7pc9l3iI-HDn5FG75VgsMsW4y9X2R",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.01.04.wav",
-  "sha256": "663937617fe2876c1f6896ea0887cdfec2025c618849922a4164d5e4911a7791",
+  "sha256": "e88322c55b1bb590a3a5bb0a23be8420b3c67420f4b14c34087d12246ce426d3",
   "drive_id": "1QYMOFe04gQt1OCGlnjFQTznVLAKafu8z",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.01.05.wav",
-  "sha256": "fbea9ddb5b8cd7990bb8cb2bd97931b03cb2cc8fb91464cb01abdebfd57fbd6b",
+  "sha256": "45e529e0259545c5d05c8b37210b63eeeefadfca70b3d95194d7e66c28c22929",
   "drive_id": "1yP_BXRXmq8oNjzXd4eATZ0yu1QB0yp0k",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.02.01.wav",
-  "sha256": "9a1b27bedf4c8c1ef281f2c99da1151bc9d6ed80c6b3acd0ab61d894b2cf9a92",
+  "sha256": "24326ee00ca910844c191b3ccdbe6202fd3d68682945227e17f6ef10366d6a33",
   "drive_id": "1O7-4AgvnjZGfTfN8EW8fP6P4fk9Lvdvd",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.02.02.wav",
-  "sha256": "ba85998e14db46c4eb0997da4af3acdfb6d9f0db021011aed6130ce267109b71",
+  "sha256": "af43df9686ee6665236e63d26f7f9cc6eaa8abc47a694903ec62451b63acedb0",
   "drive_id": "1Z_nh3WXKeT5P1HxKXBjndwJuSmYBbwV0",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L04.02.03.wav",
-  "sha256": "095a7768734703cce2474ded469ce33a04a2bcd05185efb081c52c3b3f6fbfc5",
+  "sha256": "f06a7f0ed58f8464aa8d7679441fdc3f0976bc7a6544bb39dac9973ee412fff1",
   "drive_id": "1Roix14WP-Gxy5eflwxNVCvOL1lQ8ZLCq",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L05.01.01.wav",
-  "sha256": "b301c4055ae72c39d8de96366545d261287e6c877a2f0f82e6241f2cd5c99b4e",
+  "sha256": "b333378178ca8fc85abbc47015d3e7e3233efa1492fdce261a3fc43f09946d7f",
   "drive_id": "1AofwFfHTrRbjvFtvnqBUBMl-jZij-A1I",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L05.01.02.wav",
-  "sha256": "77ebfb6b472f55dc4b23ee58f33241a2214486327d1c798158098e9e73b785e9",
+  "sha256": "130587141a5c53984bb4ec0f40ae5ec8f03fa4c1ddd2532ec167a7852f0738ad",
   "drive_id": "17rK8fBSVPfxRR56vwzIWLjQAVpWw9jg7",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L05.01.03.wav",
-  "sha256": "52e0478aa87b9b125b2eccc712d1cb6e93d752fd12e3e07e2a7b81a4abfa8878",
+  "sha256": "1a9db99fff994008e9b226a3eacec2afe6cca594b91af9dfdf3f8694d5f1b414",
   "drive_id": "1sLGFRNrPU3-xSnCmlOTCtISXxGwW1YmL",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L05.01.04.wav",
-  "sha256": "991e368ac5ce268f194c15eecd070544d4c50ae991ebb2d8ad25dc95a9ba51a9",
+  "sha256": "4d8acb664b56c6c2b352fc637ff25075cb4f78318af9fd8394b26d41ea0b971c",
   "drive_id": "1TgkI7HDlrLPgQ7ta4uGJsQS5qcXb4Ffg",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L05.02.01.wav",
-  "sha256": "0ff140c4be4dda6e2b331adf207974365ed1be3b9f88e46b4f93b7048d640008",
+  "sha256": "16d0c60844d3ecd4df963ab90e16db0c95dbb02898c93480ee43d48e4eb28c68",
   "drive_id": "1UuPh3KyyP0na6aIJALk5IKw2AlAvkA34",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L05.02.02.wav",
-  "sha256": "6871e3dfefe095d02c0ecf7a39fb13eef0a8080916d50d9a625089ed29278ffd",
+  "sha256": "98688db0ed57238e99ac1a9406f71e7acc5173525139e45240e22ff0e8f93787",
   "drive_id": "1GmM_wb1FVkk__KMZFdwLPeDddfhWuUZK",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L05.02.03.wav",
-  "sha256": "f9febac7191e05b8b3ae5cffbf9c806b83ed2928514a4eb6cd6e3515d6a2ebfc",
+  "sha256": "bc6cca99b14521c3a6f3cbc6f9b076dcb1e0fe3836ff66e0c84df2b9e532a205",
   "drive_id": "1YBeQtpdnjXlJVu6xzVOolZGY9NWrRih-",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.01.01.wav",
-  "sha256": "fddb5086b780c0001afc31b83822e3e4890cd0fa27674b664f2923258f6f7364",
+  "sha256": "589e29953eb65af9804d273bd865a20c6cad6f2ec14a908d48cb1aca9d4c6449",
   "drive_id": "1VtW-MhHJ_ySw0CiXNFY5qQdk8HiVWPa0",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.01.02.wav",
-  "sha256": "385e857d300a4016953d317a193d4dcec67aff89c31bdeb5f7f864722dda8195",
+  "sha256": "6a1960b96d4fc17c494f3109bfd7d315e10a8c8929b0e896eb446972859daa44",
   "drive_id": "1ykKShdyV26oD5r6caWVe-uCdw0v3Oz3H",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.01.03.wav",
-  "sha256": "4dd0c993f0a742239bad16fe5cb562a3d6363e8bea7860a8756ec492e941c02f",
+  "sha256": "f7644af88132e85bb21fb7c22b2b1a09adb9b34549e4fe2e8267627d0ccee509",
   "drive_id": "1yZ5T6B5t0BIqATi1uhTOKvFgboSPpXOv",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.01.04.wav",
-  "sha256": "11956c763b372cd55af8d8e4705be5c537f0aab9f83922754a260f49d6312345",
+  "sha256": "511ca7c4da7cb08dcabfed5e6f5639fd8db6f64157d2b86e5fa0e54e4aeb2730",
   "drive_id": "1HSAUplMOE6lwoka_suCP8qX-8oAI9gHq",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.01.05.wav",
-  "sha256": "0cc182f0b2b9cb4c4ad1a2c9622d22e556327364fb96b505e8fa46a094d9b9d9",
+  "sha256": "ab28781370d07ed6eac8b9498ed98d0455e650245fa110308a6600f5b72616a7",
   "drive_id": "1Ef2uoaEgSt8NCOpgUfnnePNU5h_5l8fg",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.02.01.wav",
-  "sha256": "bde72b4493530c6b3dfb534080613cf9a9bb61fe11a6c6d8aef4a6b3f2979bfc",
+  "sha256": "c942327f40ed1a13366f553339727ce7219a339cf7b13abbe8ac2e65b643d72d",
   "drive_id": "16I_Y8AMaX-1QKtGMdXii3VJxtBrhGC0B",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.02.02.wav",
-  "sha256": "affd82f85eb64dcf02f1ebfae93bcb10612ce9b7f01f4a38d30df93b428c818e",
+  "sha256": "97937a50fa7d30840eedecb5fe3b78ac7217a0c7c03fec330b8d1528964e03e4",
   "drive_id": "1HR3lhKX0CC3QOveCDn8mgidj7ioKRSxL",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L06.02.03.wav",
-  "sha256": "629cc00945df40d240813fed9b0863f060884f153b72fe0cc5fa7715479e1ed6",
+  "sha256": "c4e66df9a0abe6527a8ff71cb617c3288ad2807273af386404a2bd69acfa87ed",
   "drive_id": "1owTmRnfmd5WUAr5DBUNXw482VWYD0Cwu",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.01.01.wav",
-  "sha256": "bde695c0e9fd97533dedc5e056420f074706d5a29354ca668bed8ce9069ec353",
+  "sha256": "2cb6b0e181b55198d55c27340eab63ab23394dd69c069eaa10b0c1efe95cad12",
   "drive_id": "1GD8KPQ1ka5lF0T8LE5QM8qcJYPgJvxid",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.01.02.wav",
-  "sha256": "51e7058d9c01a8a0be02e0897592dea203e61bb10865f01201850043acd8c05b",
+  "sha256": "a5ce0b576d7845024a655a4a5c85a9f12ed8a19f30919cc1e32e625e2623be4a",
   "drive_id": "1DLWpaQBNYvI8JAALwCegsRNgrz5qJFH6",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.01.03.wav",
-  "sha256": "9cd98e790dec17ccb7e810b16fbf7c44557dd3a428f94ba2b70275220b283a75",
+  "sha256": "f0cb9373ecc4c0e665cf73c3e8fb6dea2c26ae7877a5b187c3f110556351d564",
   "drive_id": "1wuE4JsnfVHYGPv3p1-8ErdHaXRGgWcIj",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.01.04.wav",
-  "sha256": "9ec3b5d80d79e248fe64bfc5f821ea8031d0b8c121242f19787fc95c7d408001",
+  "sha256": "cd3d08eb97d5dbb65533122af6b2dcc7374d9105980efe5b14807dfc67561bca",
   "drive_id": "10_GK-Ews7pq2tHXrZUHAxka23fxkIr4n",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.02.01.wav",
-  "sha256": "aa4f2c09e82930e7a82207288750e8ca63b8f2f6913248e03f1e2430f9b8d994",
+  "sha256": "7523f7c1f99ec666a704f764cbe61b8309d86c1e458c598566c4a8cb8fa0870a",
   "drive_id": "15IiwfxuhP33Flb3bbOgxd6gjVFpQ97y9",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.02.02.wav",
-  "sha256": "89247339c546b3af85c37610a844682f7f11dbe7f2c5250c5e20d20e93a11f75",
+  "sha256": "f6628c9b584e6a34f7cefc85678f4550d3f0ece57ee4686012af29d04c062a95",
   "drive_id": "1XuYlDXfDBpAHC51OEczurcvLr8z-JpMO",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.02.03.wav",
-  "sha256": "522c49ad2f8f7e4cc1fd6b66f056169c7519a882fc184b99274ebc1ca4d85718",
+  "sha256": "fa0bff5976777b021c6c4c4ddf34318f0b7006e21713eada67cdea36b1d60400",
   "drive_id": "1YqLB_jpaoymznYNR4CItqwDyDgCLX-Ty",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.03.01.wav",
-  "sha256": "243ebc9b629ccc44cdc536f8d3381267da251d3b85d366141261454e71048942",
+  "sha256": "5118488baa2c774d3fff8cb65bf3b49ad06175f4def71dc8ea417b5f5ef9533e",
   "drive_id": "1wdudmjUzYtJTBDYFdlfkuF9AfEOuqqlM",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L07.03.02.wav",
-  "sha256": "6c18ddbdcb67b6dde0ed2b1743f48483b42c8c54387ef1d2247e64dfd9b652ad",
+  "sha256": "cbb4c542188a91015ad5436cdd57aeb57d6300323995853b27e74491af73d87b",
   "drive_id": "1MZwaLyD6YIVpBMmZGkze5nF75VgEli7h",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.01.01.wav",
-  "sha256": "23e25c14a3866cdcfab1f2391ecc1d912e3816f5e9d541b013502afcc3669ce8",
+  "sha256": "76d9e6fbdd8e8f3a7760cc6d356c44e1a6b1ca4e4d040ed2f09e221a44d983bb",
   "drive_id": "1whGyt60nTsvqqPyzu5vt4EQiScpuZuWL",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.01.02.wav",
-  "sha256": "4959067e4cc7be647242eafd4c10cf9678842250472f8200f7c6ceae71b4494b",
+  "sha256": "fb6c89dc0e40b3c272bd4a8174dfb282d40ca9748d08445a2b3bc6aa151f68de",
   "drive_id": "1cje5VikgGDCRrlwkiJO_QFL0MSUNBSxs",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.01.03.wav",
-  "sha256": "5b0c34e86b3421da87ce86ee1a436cc92008efeb6b4ddd649534edf1a9035f5a",
+  "sha256": "9ace06afcf7abcc04c77a43aa46dd041d31b9ee84ddf8017924d3de637a2d73d",
   "drive_id": "1VPOzdEE-Gkf-5fz8U-7des4oDsoQmygD",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.01.04.wav",
-  "sha256": "f4e75688f728f55bdb0c18d7d68b8766f2eeaa8a0f9caee5226107935f46701f",
+  "sha256": "edaa0515d18c978096a598fbc474c37bed50d49368f9c441bdd7d49cb7cf8af6",
   "drive_id": "1Yl_j5jNW4spv9ynptWxBzcYdt01-Fgfe",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.02.01.wav",
-  "sha256": "098c2cc59d47b630512906dbb1c8ba4573de74a2ac5329e7fed3db74299f3536",
+  "sha256": "74b7335aa8ec5b695ce404f743a766d6e5f9dba5e8f42bac98fee8fe7f67cef1",
   "drive_id": "1wy9T4ENdx9IWYM4tJASSpamnoQAnWDPo",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.02.02.wav",
-  "sha256": "c520a8b17e65ffd3270981aec6b35e8fcf7b365838581b74c0aa473a18d3cafd",
+  "sha256": "dd39151ad6800bb186d530963cef832afc018b46255dff2e1831fb9c5117632c",
   "drive_id": "1xdv97ZQNekrseAg8xem59P39d1IM7tMD",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.02.03.wav",
-  "sha256": "53ec42a5d5d6cd441a99daf5f7c478e9d781beb76f931ca6f0d252fa8f982e06",
+  "sha256": "b351fc13d8bf594b5990a1a44d98cc050c8546dd8704f4f7a2bf7f2bc1699f7c",
   "drive_id": "1slXFpEZ52egYaESYBKPS4i66DbRmaWjp",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.03.01.wav",
-  "sha256": "260e2d737e5e7c4aba0e7b4c9aa2d7fe3ac2d34306a2ad5d6ea49654ad7f198d",
+  "sha256": "7603b6b1db13e62cf35893defd070aede97274126a89c7708d5618fde87b0a21",
   "drive_id": "1RqA98ecYkrIrG8BA555AT5C4Gui1_V1j",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.03.02.wav",
-  "sha256": "0fe99fd6b243af846eb146baf8293d419803fbaac0ef8748319bf24a069a6d70",
+  "sha256": "b194661b7eaf14f3a0f31a7343dea7fd7c3138e89b6d94216bddfa32e495b20d",
   "drive_id": "18CwZ_O8ZNzVQZcWHEWSApmumBchE6qux",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L08.03.03.wav",
-  "sha256": "915fca7787417132bfbd2fd4a45742e0017a51286d39e513ded16cfd0afbedb6",
+  "sha256": "bab75c6b9ee4ef4f2c9e620c5a020e01bb2d450439f20e4d9af011324b6527f7",
   "drive_id": "1VjoyzjPwSVN6OnPHvWe5AzQkfYEs8_As",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L09.01.01.wav",
-  "sha256": "54682d6ad0a58c1d4d0f212feace05e7ae88e071618736970e7597ed5f77b2eb",
+  "sha256": "38a14a02a61a2e9eed4d76817990c4366784fd6a809d947fec82d17abb0a7288",
   "drive_id": "191YF4enF35PEFiBMgT3PhBWY0qJHSMZ6",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L09.01.02.wav",
-  "sha256": "3ab9ddbbabdc51a2dbcaa17ba69a3d633c67b524b019feda32c344c81e0fb575",
+  "sha256": "7c6af392ac625809cd9bbea1bbc633ad650a24a70dc44afb14d6734fae346e95",
   "drive_id": "1anOyKH3K4ZvwGLRHo_OKI8dqqXPRb_aX",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L09.01.03.wav",
-  "sha256": "144cce0bd45064326229c7558b4ed95cf9ac5efdb67cb7549e353365aaf65054",
+  "sha256": "3e4c391e9de7ff086af2128b1f4bb7b551f4833a0be7216bc1817405f919d900",
   "drive_id": "1s5NagzAiOkhSrAQt8bcJl_-9bHYmRzVI",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L09.01.04.wav",
-  "sha256": "05ad820739137cfb171427e3da614648261bb27b72cb3dd2291074a535365145",
+  "sha256": "0fffad3ca09d65909dc8a53640622f1cd48823b73c5beb74548c35f5cb209e4f",
   "drive_id": "1GfsUpY9ZqmMoJ7cmn4eKWox0HQgJ1XbZ",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L09.01.05.wav",
-  "sha256": "3aa610b842e292672793b97a662ce3ec021785ff9eb989446d3703f32e5552c0",
+  "sha256": "ccdda9cf8249f8158b94e21953863078dbf2f8e1cf9357e74d70a0e155f7235e",
   "drive_id": "19WNy7NhD34Qsw9ItedfqF5gRphEt3MqX",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L09.02.01.wav",
-  "sha256": "9f1a12bc2b882393b806125be7a69f367c45e9ba3ab9c951e69b68cc8c7239df",
+  "sha256": "48de328dfdd1be5a60bbd1851e6f1481c103ad2c6fa9ce3cdf9f1e4246d97639",
   "drive_id": "1Pnc9JsmTPKOHwDWnB8dTuKYSGeIzjU6a",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L10.01.01.wav",
-  "sha256": "c5085e4319b2a517ba2d6a7f27a0e7db02aaa57d5db6c3e9006ac5c7f79c98aa",
+  "sha256": "002012f279ea06b386a84de972b903979a92fc666bdd1418d20e75c08ddf3db1",
   "drive_id": "1wBwhcUgT9RTcyRJC5jYDp8trevM6iCdB",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L10.01.02.wav",
-  "sha256": "e5115b34fcfa4e420759bbb31f77eabb20cfa8ebb05e7c330ba4458029c88ffc",
+  "sha256": "f37d01d1197d635af0ae0878bb845890bddd31c5b0a7cce147bfc126e5c5537e",
   "drive_id": "1eSxpepDDIyHExMCbt_BmcFNb7Woippcz",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L10.01.03.wav",
-  "sha256": "0712bba647613e31c431bd6641ce2cc22cb10512bcf4e3ac4d4d4ea914570a83",
+  "sha256": "09720b78e7ace4555be0326d9e9aa78e2625bd45dd73ee3764f38336d9394e14",
   "drive_id": "1NrLhe9MmQ3mGyEh2d_KMxgqF445iTJ2L",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L10.01.04.wav",
-  "sha256": "e0b7db83206375dad5f9278105ca6822ff6586f009963d64a706e8f8aabd823a",
+  "sha256": "4edcad5df503bbcaa438e956a4c99a756e8d52fbe9c7c26d6e13182d21f62329",
   "drive_id": "1sq5onq7AONNzDcO1PTipKifIeWszxPhM",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L10.02.01.wav",
-  "sha256": "6d281e76f4a012bf2776c83ea411ada3f35431c54fb51b0f9d7dcb7a7912124e",
+  "sha256": "0d0805375194821a7bffa1719d4cb09ca4dc327134f8fda4948010831e59afcc",
   "drive_id": "1mQDrfFPC9dvk1cN3oEDa_RoTGjqC6n9d",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L10.02.02.wav",
-  "sha256": "84a14ace238d646e0381842b56c64258cf6b02bfbc7426fd93c511f2fa83e855",
+  "sha256": "a9828e2e3bce4b7e4a8ad70878b687e8db1fb9b5daf844641bec653d979d1d39",
   "drive_id": "14JUHxvr52GXv-4k9RKaP62XbOVjyHcC6",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L11.01.01.wav",
-  "sha256": "8b79544ec52495f65c09c67f5eb8b7cb747fc49c5c81ceb51d2418498f3ec584",
+  "sha256": "610cb40c429bb34cad500301794994e4339e2725a42b6633132003af2ee30bbb",
   "drive_id": "100QNoaVKMjek3jvmYfSUo1wxg0I40mxR",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L11.01.02.wav",
-  "sha256": "855961cf44c6c8448bc2cd1a3f748f450bb1df832f7a6adfabfa6a60c0cce0a9",
+  "sha256": "b7ab3a06cbd613d1fc6a0711ac1cf6412a1e89eee5a4730b5238f246e5a41d81",
   "drive_id": "13k-8oaOKnwi-YfkALb0kgZ9HNDGNNqZi",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L12.01.01.wav",
-  "sha256": "0ea023ced0093a1c0a54ea4c3ab57638566972ab18425e8cf79af6c262298e16",
+  "sha256": "fb3f01cf83817877df2aa0830a61ab9cb8d647061e0fba3216cd395a5f2c5da8",
   "drive_id": "1spFBYXOXlsR7Ql1jL04tP10Q6MfTSmAh",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L12.01.02.wav",
-  "sha256": "ba9464cbac5f8b68116ea404a83b3e5b83055e0d02e01f61a419db3bb0e96b91",
+  "sha256": "0bfd038758ad6cd45961234438f830a45319ed5c2b76b2836ecbf2d8fcfd89d3",
   "drive_id": "1Y-rtXgXH6AO8WePLu0VE0LN_tbAeXvrc",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L12.01.03.wav",
-  "sha256": "edb3c3a9c2c2801e1d530b9dc7905ce1dd8595d6ef0a13bef56e87819d46c15f",
+  "sha256": "caa99670fbef0a89a2e98a5cee26dfe913edf26252c3b10477cb406968c27a84",
   "drive_id": "1rHlX4QDQJwlRi2n1OfCa6trWRIvartKr",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L12.01.04.wav",
-  "sha256": "124db75210227fb5c3021c2e436e494f34e97e348dc702f3dc1a0651234da538",
+  "sha256": "70aa5fe29c57dc521d1de0ac1faf2f23fe05538bb29e14cd81f404babed50096",
   "drive_id": "1UYJE58QgHsonYA35Erw7jSe_YdvyfC8S",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L12.02.01.wav",
-  "sha256": "1772a2bd1bf8b13db6f8b251cfb0a744773b27da3709372d1c73d18f225c5bd2",
+  "sha256": "9f1bf9a9f2064d41f9ea620c8252965a9aca632e180fc3509e8e3506ce51a767",
   "drive_id": "1ng6Wv0mhYzPftTnGhJbjOOwKIMI7L47I",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L12.02.02.wav",
-  "sha256": "91830988167530c8b3ce8a6a6e8e1b3ae89ace068659cc25ac8dfa35a5081a8a",
+  "sha256": "2869d7146cf786009320544ee34c90f3f9406189d336b9459986afa2247dffa9",
   "drive_id": "12bD64Ou_hqLCZ7gKdkluGVfbSKZ3T37u",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L13.01.01.wav",
-  "sha256": "6ea17a6c71b39d4a34d8eed2b9b03132701831aed793203c855d640b0b373969",
+  "sha256": "2ec5b443767d44aa6da8a2bdc3510629d6b89caf4ebec4c101a4b589bc57604d",
   "drive_id": "1j4qlWpa3yWsnU4vqQrofmr6Wf79j6lDQ",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L13.01.02.wav",
-  "sha256": "61c13ef33d8aa8d4e62f730cb1e210b5b44126c768eedbcd7a2255e1980dba17",
+  "sha256": "d385a1ccddd371ed290e3ce6258f5cd947c51069476181fcb5470fe0a8b82a28",
   "drive_id": "1fjUfPg3QFWH4Ab0c3PCSwDY93PrCRjJl",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L13.02.01.wav",
-  "sha256": "49501a894f2f6e9f6ccbb3861acb686bf7514f2babbe2a9d9594d6a143c1de92",
+  "sha256": "767eac54afe990890f95c01687232ac4408ea618c2b65d67db448a1d363e1589",
   "drive_id": "17EWnaT6T80jjT-_RbmHFptBTdryRwYa7",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L13.02.02.wav",
-  "sha256": "9a94ebfe3657faaf823d78d11b9de02387907923701c4f12a4c67dffe2d02e8c",
+  "sha256": "f054cc2da92ae98fda11b6df8574238fb4a63944a0faad189963bcf15fd2146b",
   "drive_id": "1ensZayll-gnBmgxeSlh6ldSmF3fkBs42",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L13.02.03.wav",
-  "sha256": "9c9edf983dbbcc8823554564df210f1ea4e2244270a63a6284b94e088a3df88f",
+  "sha256": "44395508342903fc04191631f799699e61c19142346c374782dda94abfc79399",
   "drive_id": "1RsaZ_Zogh80dO7xXZSQx7YN2d3rCbTB6",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.01.01.wav",
-  "sha256": "90e703f1fae5922cadc55065d8e29d8d479721434a57189d7956c7b9a8878259",
+  "sha256": "3ea75be7317b59c49b71bdefc89f9c54d8ee3432a7babfcc6b9aa8e88ce920b5",
   "drive_id": "1jL2_Pr3faDqGgeF5rdtsfEijtyjSDBln",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.01.02.wav",
-  "sha256": "795b5a050e4fe4ea5c4f5a0b986277039018192e1c20b6ea51cbba225303c3a9",
+  "sha256": "c2c4eb1fe4be5af615f234b4437993e88ca94aeb843504b506c52bafa4265d5d",
   "drive_id": "1cnu5-U24rc_jegLI0khhgljCPdM3PR5w",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.01.03.wav",
-  "sha256": "58a6fc6c53fedf3bb4f57c0071bdc54bc29ab5ebf98e417b086ab0810c564469",
+  "sha256": "a422fda1538b8ab550089b917f947c0a68c9c86e71e2dbf5710583b1f0935cd2",
   "drive_id": "1fDCXLmhmj8QZy_XQQB4ZMJbODK7HZfGU",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.01.04.wav",
-  "sha256": "ea6c237fb59f9c1686349bbbfeae80fa045c8627f2e0f381261d579f0c588450",
+  "sha256": "6ed62108c47532989895b3b3a105b8ce22942515ea1617397e667c5c56d2f7d4",
   "drive_id": "1taMh4TxGJ4gCsHieINhu40MusLCkgKOx",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.01.05.wav",
-  "sha256": "6bb81e4e504973b402e7cdab9e3cd2739d53c32be82d0f9026cacca403c1a2db",
+  "sha256": "ce209e2f45512d64cccfb0302b91718fe017ab0797fa892c7a92b63c52e09011",
   "drive_id": "1dW0AY6jBEyayy2cRVfWbDivYoy7ib4qM",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.02.01.wav",
-  "sha256": "68af1897995de6e6ba9175d44f66337bb1797f8a19d57eab24c6e954b4da71de",
+  "sha256": "d97b5d6d434b5cb221146a05a0165af2433c36cad344ec7100531d9f8ce7aa04",
   "drive_id": "1AJzSsONxFRrqs6oMtCX_Vg1s2GLwf2u6",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.02.02.wav",
-  "sha256": "01a990ce30189a3ad8ee90b6a14fe1ef7f09abc8530629b40c0f770c9792fcd9",
+  "sha256": "64525c688eaa20b57cd78a153cb418ab52c9e935a419aefd47d194c6f5a2b32b",
   "drive_id": "1u-kqDnGSr1Ydxqg2ia3kTuAJYZebWALI",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.02.03.wav",
-  "sha256": "355dd729d6ccce8eb3092c3dbd43232508218af29237a5d15bbaf9ddfabe1da3",
+  "sha256": "232195fab2968c01a4a2ca434c0203378d6cf80b05edbcfbd9b4934d28c361e0",
   "drive_id": "1nrDcOwAWhlcoYISchW8_gaIDWHf6Osy4",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.03.01.wav",
-  "sha256": "6b5c1ac9bf20eb558d0521c23b5b9f574499e318e284e2dc949a249dc2efc285",
+  "sha256": "e4b0c7fd4d199fb89ee74b57ddfea3cf53a7a4584b35daabb29ffdbdb5a3ef60",
   "drive_id": "1IQg6X9wtpDaAcgjSVLl8ALFCX6UYbowX",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.03.02.wav",
-  "sha256": "973525a8958661efb038a18f32fc9e4366f01dab888630fb1141eb42e039b79f",
+  "sha256": "68dfa4f92e8983e2e381150fa2351be0bc0f9389b801a5cfdda8c7933bcc0a32",
   "drive_id": "1ALL6Bi5JpKT5VgvNUhtwDg0OeOgoUr9p",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.04.01.wav",
-  "sha256": "9b9c40f013a187d012518af45152bffb8e5f1852d4ce5c74be932c059c658c2a",
+  "sha256": "7cdd1bdf8b0ef063f6a4eac5f016e82abb8c187fe59d5158bef07c1f1a635e30",
   "drive_id": "1a0oU5oYVj4a0g3GQo___Si1fW0DwI1UB",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/lines/L14.04.02.wav",
-  "sha256": "4ea18abd9b971447470347f583588b09c42f00d53f0be3093c705d4be082c4cf",
+  "sha256": "392c9449f8562d378e9e8074fdc21ec20a61a2b90e8d764d03edcf5cde6fb40f",
   "drive_id": "1P2893xHyBWhXHOwa8zraW8ifK4KA5a82",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  },
  {
   "path": "04_audio/voice.mp3",
-  "sha256": "51d0e39d573c855ef92077e7a63c9642af53365c33c885d60201f8ea203ba9a3",
+  "sha256": "96316742e7b62db4cc9f22a1bc772576373a200bb7df80b39c7e84a6f7874e34",
   "drive_id": "1wBZTz7ZGA_tafTz8HNg1EpDmipWeXEUa",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 assembled"
  },
  {
   "path": "04_audio/voice.wav",
-  "sha256": "d68d899f1d1eb18d755e542463c2da3a6e6cbe6e9325aeda6edd6d0a20d636d6",
+  "sha256": "6de4d83e6ba0e7701e2cd772a1f3f55e3ac8a468851a3cf0efcffc50731670ed",
   "drive_id": "1KwoxeNfHlBpp5oBEe0tonymsdANZjcLC",
-  "added": "2026-12-25",
-  "by": "block C s2, English voice, Qwen3-TTS clone per tone, script v2"
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 assembled"
  },
  {
   "path": "05_production/008_animatic_v1.mp4",
@@ -894,5 +894,47 @@
   "drive_id": "1MqRHxgtenQ1AjnsoFrBCSAx-tbaY7OO9",
   "added": "2026-12-26",
   "by": "raw N5 (Franco, Gemini app) + title set in code"
+ },
+ {
+  "path": "04_audio/lines/L14.05.01.wav",
+  "sha256": "c197a7e9c5b71250609979abd8eb1264bed927af95014ac2919de5af76be6049",
+  "drive_id": "16Q193ko5M4xMfNVVYCf-Q5TtKDHUWoyI",
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
+ },
+ {
+  "path": "04_audio/lines/L11.02.01.wav",
+  "sha256": "797cd4094721b784b1283bd3036db10fc2e58fa36f3906ffc484c31ef9e68824",
+  "drive_id": "15Wogtv1v3yhpQELyLmmz8XcmvE0M4vm1",
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
+ },
+ {
+  "path": "04_audio/lines/L10.02.03.wav",
+  "sha256": "aeec6cef56c991b060ef1ae9d86a66be8a5d024021b8990b3bb67a26e93c0e66",
+  "drive_id": "1msAN81c8XD2BV05DU2naOo6UBMpMU4M0",
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
+ },
+ {
+  "path": "04_audio/lines/L02.01.05.wav",
+  "sha256": "0d29083ecc865719ed5dcac0654f2f2d17aac2cb9f5872743c1a61a6ea870a50",
+  "drive_id": "1vEMRsOODNEe2p5HSQMv5jGIbutxYZYqm",
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
+ },
+ {
+  "path": "04_audio/lines/L02.01.04.wav",
+  "sha256": "fa10b0b51481d50e7759e40a335a17e1dbd521820beffbb6c75d54bb30dea317",
+  "drive_id": "1OGYz6mySS1NxYSzuP8b54402yNSgHJEV",
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
+ },
+ {
+  "path": "04_audio/lines/L01.04.03.wav",
+  "sha256": "11869dee91100f0404b348f124c112a140be48593000f8a06947ccdd858ad46a",
+  "drive_id": "109Mm1ux2cnh3cQVIoG4zVd-BwK8UAFq6",
+  "added": "2026-12-26",
+  "by": "redesign session, English voice v3 (new lines and men D-138, others kept), Qwen3-TTS clone per tone"
  }
 ]

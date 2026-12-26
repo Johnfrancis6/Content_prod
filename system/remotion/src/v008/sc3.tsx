@@ -32,7 +32,7 @@ export const S11: Scene = {
     {from: 414.95, keys: [[414.95, cam(960, 560, 1.15)], [417.6, cam(1150, 540, 1.5)], [420.0, cam(1240, 500, 1.85)], [422.6, cam(760, 500, 1.85)], [424.6, cam(760, 505, 1.9)]], note: 'from one pin to the other'},
     {from: 424.7, keys: [[424.7, cam(960, 580, 1.2)], [429.4, cam(960, 600, 1.3)], [431.4, cam(860, 680, 1.25)], [433.3, cam(860, 710, 1.4)]], note: 'in the drawer'},
   ],
-  ev: [[w('L11.01.02', 'drawer') + 0.4, 'drawer']], draw: MapRoom,
+  ev: [[w('L11.01.02', 'drawer') + 0.1, 'drawer']], draw: MapRoom,
 };
 
 // ================= S12 =================
@@ -49,7 +49,8 @@ const Meet: React.FC<{t: number}> = ({t}) => {
     </Layer>
     <Layer depth={1.15}>
       {[0, 1].map((r) => Array.from({length: 11}, (_, i) => { const id = 500 + r * 20 + i, q = out ? u(id) : 0, side = i < 5.5 ? -1 : 1; if (q >= 1) return null; return <Person key={id} c={anon(id, {dim: true})} x={120 + i * 170 + r * 80 + side * 1500 * q * q} y={1330 + r * 150 - (q > 0 ? 5 * Math.abs(Math.sin(t * 7 + i)) : 0)} s={0.95} t={t} seed={id} view={q > 0 ? 'profile' : 'back'} flip={q > 0 && side < 0} sh={0} />; }))}
-      {out && <g opacity={seg(t, 455.9, 456.4)}><Phone x={1100} y={800} s={1.9} r={-4}><rect width={100} height={170} fill="#fffdf6" /><rect width={100} height={26} fill="#17324f" /><T x={50} y={19} z={15} f="#fff">CNBC report</T><T x={50} y={54} z={11.4}>Both companies</T><T x={50} y={72} z={11.4}>rush to announce</T><T x={50} y={90} z={11.4}>a deal before</T><T x={50} y={112} z={17} f="#d8362f">Christmas</T><T x={50} y={150} z={12} f="#55565b">3 Dec 2026</T></Phone><Person c={anon(560, {dim: true, hair: 'none'})} x={890} y={1410} s={1.1} t={t} seed={9} view="back" sh={0} hands={{R: [1078, 990]}} /></g>}
+      {out && [[330, 900, 0], [620, 1010, 1], [1420, 960, 2], [1660, 880, 3], [1290, 1080, 4]].map(([x, y, i]) => { const a = 456.6 + i * 0.42, u = seg(t, a, a + 0.25); return u <= 0 ? null : <g key={x}><Glow x={x} y={y} r={150 * u} c="#bfe6ff" o={0.5} /><Phone x={x + 3 * Math.sin((t - a) * 60) * Math.exp(-(t - a) * 1.6)} y={y + 60 * (1 - u)} s={0.8 * u} r={[-8, 6, 9, -6, 4][i]}>{t > w(c2, 'Four') - 0.1 + i * 0.05 ? <g><rect width={100} height={170} fill="#d8362f" /><T x={50} y={112} z={90} f="#fff">4</T></g> : <g><rect width={100} height={40} fill="#17324f" /><path d="M14 66 H86 M14 88 H86 M14 110 H60" {...st(7, '#9a9ca5')} /></g>}</Phone></g>; })}
+      {out && <g opacity={seg(t, 455.9, 456.4)}><Phone x={1100} y={800} s={1.9} r={-4}><rect width={100} height={170} fill="#fffdf6" /><rect width={100} height={26} fill="#17324f" /><T x={50} y={19} z={15} f="#fff">CNBC report</T><T x={50} y={54} z={11.4}>Both companies</T><T x={50} y={72} z={11.4}>rush to announce</T><T x={50} y={90} z={11.4}>a deal before</T><T x={50} y={112} z={17} f="#d8362f">Christmas</T><T x={50} y={150} z={12} f="#55565b">3 Dec 2026</T>{t > w(c2, 'Four') - 0.1 && <g><rect width={100} height={170} fill="#d8362f" /><T x={50} y={104} z={96} f="#fff">4</T><T x={50} y={142} z={17} f="#fff">days left</T></g>}</Phone><Person c={anon(560, {dim: true, hair: 'none'})} x={890} y={1410} s={1.1} t={t} seed={9} view="back" sh={0} hands={{R: [1078, 990]}} /></g>}
     </Layer></>;
 };
 export const S12: Scene = {
@@ -59,9 +60,9 @@ export const S12: Scene = {
     {from: 441.55, tempo: 'calm', keys: [[441.55, cam(960, 570, 1.75)], [448.0, cam(960, 560, 1.95)]], note: 'the official voice, almost still'},
     {from: 448.1, tempo: 'calm', keys: [[448.1, cam(1120, 600, 1.5)], [450.4, cam(1110, 640, 1.3)], [452.1, cam(1080, 660, 1.2)]], note: 'the silent room', hold: true},
     {from: 452.2, tempo: 'calm', keys: [[452.2, cam(960, 560, 1.9)], [454.9, cam(960, 555, 2.05)]], note: 'her second line'},
-    {from: 455.0, keys: [[455.0, cam(960, 700, 1.0)], [457.4, cam(1060, 760, 1.25)], [462.7, cam(1070, 770, 1.5)]], note: 'the hall empties, one phone'},
+    {from: 455.0, keys: [[455.0, cam(960, 700, 1.0)], [457.4, cam(1060, 760, 1.25)], [460.7, cam(1040, 830, 1.2)], [461.6, cam(1090, 800, 2.1)], [462.7, cam(1095, 800, 2.25)]], note: 'the hall empties, one phone'},
   ],
-  ev: [[434, 'microphone'], [451.2, 'one cough'], [455.2, 'steps, doors']], draw: Meet,
+  ev: [[434, 'microphone'], [451.2, 'one cough'], [455.2, 'steps, doors'], [456.6, 'phones buzz, one after the other'], [w(c2, 'Four') - 0.1, 'one low hit']], draw: Meet,
 };
 
 // ================= S13 =================

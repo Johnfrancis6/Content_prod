@@ -1,16 +1,16 @@
 {
- "total_s": 563.524,
+ "total_s": 592.77,
  "lines": [
   {
    "id": "L01.01.01",
    "voice": "N:hook",
    "text": "Elon Musk a raté un accord avec Elon Musk.",
    "start": 0.0,
-   "end": 2.56,
+   "end": 2.62,
    "en_start": 0.0,
    "rate": 1,
    "wer": 0.03,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
     0.0
    ],
@@ -21,12 +21,12 @@
    "id": "L01.02.01",
    "voice": "N:tension",
    "text": "Il dirige Tesla. Il dirige SpaceX. Et il voulait réunir les deux.",
-   "start": 3.16,
-   "end": 7.401,
+   "start": 3.13,
+   "end": 7.461,
    "en_start": 3.16,
    "rate": 1,
    "wer": 0.0,
-   "take": "s4242",
+   "take": "v1",
    "sentences": [
     3.16,
     4.62,
@@ -39,12 +39,12 @@
    "id": "L01.02.02",
    "voice": "N:irony",
    "text": "Mais il est des deux côtés de la table. Alors il attend dehors, pendant que deux comités négocient sans lui.",
-   "start": 7.78,
-   "end": 13.108,
+   "start": 7.75,
+   "end": 13.168,
    "en_start": 7.78,
    "rate": 1.072,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
     7.78,
     9.539
@@ -56,12 +56,12 @@
    "id": "L01.03.01",
    "voice": "N:reveal",
    "text": "Résultat : pas d'accord. Et ce jour-là, Tesla perd environ 168 milliards de dollars en Bourse.",
-   "start": 13.4,
-   "end": 19.93,
+   "start": 13.37,
+   "end": 19.99,
    "en_start": 13.4,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
     13.4,
     14.36,
@@ -74,12 +74,12 @@
    "id": "L01.04.01",
    "voice": "N:calm",
    "text": "Pourtant, il avait déjà réuni ses entreprises trois fois. Et ça avait marché.",
-   "start": 20.896,
-   "end": 24.987,
+   "start": 20.866,
+   "end": 25.047,
    "en_start": 20.896,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
     20.896,
     24.184
@@ -91,12 +91,12 @@
    "id": "L01.04.02",
    "voice": "N:question",
    "text": "Alors pourquoi pas la quatrième ?",
-   "start": 25.345,
-   "end": 26.82,
+   "start": 25.315,
+   "end": 26.88,
    "en_start": 25.345,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
     25.345
    ],
@@ -104,56 +104,101 @@
    "gain_db": 3.1
   },
   {
-   "id": "L02.01.01",
-   "voice": "N:calm",
-   "text": "Dix ans plus tôt. La même table. Et regardez : Musk a une chaise.",
-   "start": 28.156,
-   "end": 32.77,
-   "en_start": 28.156,
-   "rate": 1,
-   "wer": 0.0,
-   "take": "s1235",
-   "sentences": [
-    28.156,
-    29.636,
-    30.656,
-    31.676
-   ],
-   "aligned": true,
-   "gain_db": 4.8
-  },
-  {
-   "id": "L02.01.02",
-   "voice": "N:calm",
-   "text": "En face, SolarCity, une entreprise de panneaux solaires. Ses cousins la dirigent. Le président, c'est Musk. Le plus gros actionnaire, c'est Musk aussi.",
-   "start": 33.151,
-   "end": 41.394,
-   "en_start": 33.151,
-   "rate": 1.022,
+   "id": "L01.04.03",
+   "voice": "N:question",
+   "text": "Comment l'homme le plus puissant de la pièce s'est-il retrouvé dehors ? Et à qui est l'argent ?",
+   "rate": 1.0,
    "wer": 0.0,
    "take": "s77",
    "sentences": [
-    33.151,
-    36.742,
-    37.964,
-    39.484
+    27.356
+   ],
+   "aligned": false,
+   "gain_db": 2.4,
+   "start": 27.356,
+   "end": 31.749,
+   "en_start": 27.356
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "Pour comprendre, il faut remonter dix ans. La même table. Et regardez : Musk a une chaise.",
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "s4242",
+   "sentences": [
+    33.243
+   ],
+   "aligned": false,
+   "gain_db": 5.0,
+   "start": 33.243,
+   "end": 39.048,
+   "en_start": 33.243
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:question",
+   "text": "Alors, comment a-t-il réussi la première fois ?",
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "s77",
+   "sentences": [
+    39.752
+   ],
+   "aligned": false,
+   "gain_db": 2.9,
+   "start": 39.752,
+   "end": 42.165,
+   "en_start": 39.752
+  },
+  {
+   "id": "L02.01.03",
+   "voice": "N:irony",
+   "text": "Avant de continuer, abonnez-vous, juste en dessous.",
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "s77",
+   "sentences": [
+    42.691
+   ],
+   "aligned": false,
+   "gain_db": 6.1,
+   "start": 42.691,
+   "end": 45.816,
+   "en_start": 42.691
+  },
+  {
+   "id": "L02.01.04",
+   "voice": "N:calm",
+   "text": "En face, SolarCity, une entreprise de panneaux solaires. Ses cousins la dirigent. Le président, c'est Musk. Le plus gros actionnaire, c'est Musk aussi.",
+   "start": 47.508,
+   "end": 55.841,
+   "en_start": 47.538,
+   "rate": 1.022,
+   "wer": 0.0,
+   "take": "v1",
+   "sentences": [
+    47.538,
+    51.129,
+    52.351,
+    53.871
    ],
    "aligned": true,
    "gain_db": 6.9
   },
   {
-   "id": "L02.01.03",
+   "id": "L02.01.05",
    "voice": "N:irony",
    "text": "Et l'acheteur, c'est Tesla. Vous connaissez le patron.",
-   "start": 41.554,
-   "end": 44.373,
-   "en_start": 41.545,
+   "start": 55.911,
+   "end": 58.82,
+   "en_start": 55.932,
    "rate": 1,
    "wer": 0.0,
-   "take": "s77",
+   "take": "v1",
    "sentences": [
-    41.554,
-    43.349
+    55.941,
+    57.736
    ],
    "aligned": true,
    "gain_db": 8.9
@@ -162,14 +207,14 @@
    "id": "L02.02.01",
    "voice": "N:irony",
    "text": "C'est un peu un repas de famille, sauf que l'addition est de 2,6 milliards de dollars.",
-   "start": 45.095,
-   "end": 49.635,
-   "en_start": 45.095,
+   "start": 59.452,
+   "end": 64.082,
+   "en_start": 59.482,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    45.095
+    59.482
    ],
    "aligned": true,
    "gain_db": 5.6
@@ -178,15 +223,15 @@
    "id": "L02.02.02",
    "voice": "N:calm",
    "text": "Musk ne participe pas au vote des actionnaires. Mais il fait campagne, et il y met du cœur.",
-   "start": 50.263,
-   "end": 55.135,
-   "en_start": 50.263,
+   "start": 64.62,
+   "end": 69.582,
+   "en_start": 64.65,
    "rate": 1,
    "wer": 0.029,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    50.263,
-    52.786
+    64.65,
+    67.173
    ],
    "aligned": true,
    "gain_db": 5.3
@@ -195,16 +240,16 @@
    "id": "L02.02.03",
    "voice": "N:calm",
    "text": "Tesla compte environ quatre-vingt-cinq pour cent de oui. Tout le monde se serre la main. Fin de l'histoire ?",
-   "start": 55.864,
-   "end": 61.176,
-   "en_start": 55.864,
+   "start": 70.221,
+   "end": 75.623,
+   "en_start": 70.251,
    "rate": 1,
    "wer": 0.028,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    55.864,
-    58.639,
-    60.384
+    70.251,
+    73.026,
+    74.771
    ],
    "aligned": true,
    "gain_db": 4.7
@@ -213,15 +258,15 @@
    "id": "L03.01.01",
    "voice": "N:reveal",
    "text": "Avançons un peu. On est en 2022, et un juge se prononce sur cette poignée de main.",
-   "start": 62.015,
-   "end": 66.579,
-   "en_start": 62.015,
+   "start": 76.372,
+   "end": 81.026,
+   "en_start": 76.402,
    "rate": 1,
    "wer": 0.0,
-   "take": "s4242",
+   "take": "v1",
    "sentences": [
-    62.015,
-    63.335
+    76.402,
+    77.722
    ],
    "aligned": true,
    "gain_db": 5.3
@@ -230,15 +275,15 @@
    "id": "L03.01.02",
    "voice": "N:calm",
    "text": "Des actionnaires de Tesla ont porté plainte. Pour eux, une de ses entreprises a servi à en sauver une autre.",
-   "start": 66.875,
-   "end": 72.139,
-   "en_start": 66.875,
+   "start": 81.232,
+   "end": 86.586,
+   "en_start": 81.262,
    "rate": 1.061,
    "wer": 0.012,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    66.875,
-    69.236
+    81.262,
+    83.623
    ],
    "aligned": true,
    "gain_db": 5.6
@@ -247,15 +292,15 @@
    "id": "L03.01.03",
    "voice": "N:calm",
    "text": "Les autres administrateurs ont réglé l'affaire pour soixante millions de dollars, couverts par l'assurance. Musk, lui, est allé au procès.",
-   "start": 72.299,
-   "end": 79.132,
-   "en_start": 72.291,
+   "start": 86.656,
+   "end": 93.579,
+   "en_start": 86.678,
    "rate": 1.098,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    72.299,
-    77.08
+    86.686,
+    91.467
    ],
    "aligned": true,
    "gain_db": 6.2
@@ -264,16 +309,16 @@
    "id": "L03.02.01",
    "voice": "N:reveal",
    "text": "Et il a gagné. Le prix était juste. La plus haute cour de l'État l'a confirmé un an plus tard.",
-   "start": 79.422,
-   "end": 84.908,
-   "en_start": 79.422,
+   "start": 93.779,
+   "end": 99.355,
+   "en_start": 93.809,
    "rate": 1,
    "wer": 0.0,
-   "take": "s4242",
+   "take": "v1",
    "sentences": [
-    79.422,
-    80.644,
-    81.906
+    93.809,
+    95.031,
+    96.293
    ],
    "aligned": true,
    "gain_db": 5.2
@@ -282,16 +327,16 @@
    "id": "L03.02.02",
    "voice": "N:tension",
    "text": "Mais le juge a fait une remarque. Musk aurait dû se tenir vraiment à l'écart. Il ne l'a pas fait.",
-   "start": 85.068,
-   "end": 90.248,
-   "en_start": 85.068,
+   "start": 99.425,
+   "end": 104.695,
+   "en_start": 99.455,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    85.068,
-    87.028,
-    89.528
+    99.455,
+    101.415,
+    103.915
    ],
    "aligned": true,
    "gain_db": 1.4
@@ -300,15 +345,15 @@
    "id": "L03.02.03",
    "voice": "N:hook",
    "text": "Gardez cette phrase en tête. Elle va revenir.",
-   "start": 90.699,
-   "end": 93.197,
-   "en_start": 90.699,
+   "start": 105.056,
+   "end": 107.644,
+   "en_start": 105.086,
    "rate": 1,
    "wer": 0.0,
-   "take": "s77",
+   "take": "v1",
    "sentences": [
-    90.699,
-    92.219
+    105.086,
+    106.606
    ],
    "aligned": true,
    "gain_db": 3.4
@@ -317,15 +362,15 @@
    "id": "L04.01.01",
    "voice": "N:calm",
    "text": "La deuxième fois, maintenant. Mars 2025.",
-   "start": 94.404,
-   "end": 97.662,
-   "en_start": 94.404,
+   "start": 108.762,
+   "end": 112.11,
+   "en_start": 108.792,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    94.404,
-    96.284
+    108.792,
+    110.672
    ],
    "aligned": true,
    "gain_db": 5.0
@@ -334,82 +379,82 @@
    "id": "L04.01.02",
    "voice": "N:calm",
    "text": "Musk contrôle un réseau social, X. Il contrôle aussi une entreprise d'intelligence artificielle, xAI. Et xAI achète X.",
-   "start": 97.967,
-   "end": 106.648,
-   "en_start": 97.967,
+   "start": 112.325,
+   "end": 121.096,
+   "en_start": 112.355,
    "rate": 1.086,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    97.967,
-    100.535,
-    104.481
+    112.355,
+    114.923,
+    118.869
    ],
    "aligned": true,
    "gain_db": 8.3
   },
   {
    "id": "L04.01.03",
-   "voice": "N:male_line",
+   "voice": "N:irony",
    "text": "« Trente-trois milliards ? »",
-   "start": 106.808,
-   "end": 107.866,
-   "en_start": 106.786,
-   "rate": 1,
+   "rate": 1.0,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "s77",
    "sentences": [
-    106.808
+    121.196
    ],
-   "aligned": true,
-   "gain_db": 4.8
+   "aligned": false,
+   "gain_db": 8.5,
+   "start": 121.196,
+   "end": 122.271,
+   "en_start": 121.174
   },
   {
    "id": "L04.01.04",
    "voice": "N:calm",
    "text": "Il change de fauteuil.",
-   "start": 108.2,
-   "end": 109.16,
-   "en_start": 108.2,
+   "start": 122.856,
+   "end": 123.906,
+   "en_start": 122.886,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    108.2
+    122.886
    ],
    "aligned": true,
    "gain_db": 7.0
   },
   {
    "id": "L04.01.05",
-   "voice": "N:male_line",
+   "voice": "N:irony",
    "text": "« Vendu. »",
-   "start": 109.755,
-   "end": 110.211,
-   "en_start": 109.755,
-   "rate": 1,
+   "rate": 1.0,
    "wer": 0.0,
    "take": "s77",
    "sentences": [
-    109.755
+    124.441
    ],
-   "aligned": true,
-   "gain_db": 3.7
+   "aligned": false,
+   "gain_db": 11.2,
+   "start": 124.441,
+   "end": 124.935,
+   "en_start": 124.441
   },
   {
    "id": "L04.02.01",
    "voice": "N:calm",
    "text": "Bon, dans la vraie vie, il y a eu des papiers. Mais regardez qui n'est pas là : la Bourse.",
-   "start": 111.236,
-   "end": 116.057,
-   "en_start": 111.236,
+   "start": 125.916,
+   "end": 130.827,
+   "en_start": 125.946,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    111.236,
-    113.928,
-    115.303
+    125.946,
+    128.638,
+    130.013
    ],
    "aligned": true,
    "gain_db": 4.7
@@ -418,16 +463,16 @@
    "id": "L04.02.02",
    "voice": "N:calm",
    "text": "Les deux entreprises sont privées. Pas de cours affiché chaque seconde. Pas de foule de petits actionnaires.",
-   "start": 116.251,
-   "end": 121.719,
-   "en_start": 116.251,
+   "start": 130.931,
+   "end": 136.489,
+   "en_start": 130.961,
    "rate": 1,
    "wer": 0.012,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    116.251,
-    117.831,
-    120.151
+    130.961,
+    132.541,
+    134.861
    ],
    "aligned": true,
    "gain_db": 6.0
@@ -436,14 +481,14 @@
    "id": "L04.02.03",
    "voice": "N:irony",
    "text": "Et cette fois, personne ne recule sa chaise.",
-   "start": 122.456,
-   "end": 124.92,
-   "en_start": 122.456,
+   "start": 137.136,
+   "end": 139.69,
+   "en_start": 137.166,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    122.456
+    137.166
    ],
    "aligned": true,
    "gain_db": 7.9
@@ -452,16 +497,16 @@
    "id": "L05.01.01",
    "voice": "N:calm",
    "text": "La troisième arrive moins d'un an après. xAI, qui vient d'avaler X, est avalée à son tour. Par SpaceX.",
-   "start": 125.776,
-   "end": 132.809,
-   "en_start": 125.776,
+   "start": 140.456,
+   "end": 147.579,
+   "en_start": 140.486,
    "rate": 1,
    "wer": 0.013,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    125.776,
-    128.396,
-    131.981
+    140.486,
+    143.106,
+    146.691
    ],
    "aligned": true,
    "gain_db": 4.9
@@ -470,16 +515,16 @@
    "id": "L05.01.02",
    "voice": "N:reveal",
    "text": "Le prix, selon une source de Reuters : deux cent cinquante milliards de dollars. Reuters parle du plus gros rachat jamais réalisé.",
-   "start": 133.286,
-   "end": 140.375,
-   "en_start": 133.286,
+   "start": 147.966,
+   "end": 155.145,
+   "en_start": 147.996,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    133.286,
-    135.753,
-    137.805
+    147.996,
+    150.463,
+    152.515
    ],
    "aligned": true,
    "gain_db": 5.6
@@ -488,14 +533,14 @@
    "id": "L05.01.03",
    "voice": "N:calm",
    "text": "Et, encore une fois, les deux entreprises sont privées.",
-   "start": 140.875,
-   "end": 143.699,
-   "en_start": 140.875,
+   "start": 155.555,
+   "end": 158.469,
+   "en_start": 155.585,
    "rate": 1.042,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    140.875
+    155.585
    ],
    "aligned": true,
    "gain_db": 5.7
@@ -504,16 +549,16 @@
    "id": "L05.01.04",
    "voice": "N:tension",
    "text": "Trois accords, trois réussites. Il manque encore une entreprise : Tesla.",
-   "start": 143.86,
-   "end": 148.467,
-   "en_start": 143.86,
+   "start": 158.54,
+   "end": 163.237,
+   "en_start": 158.57,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    143.86,
-    146.18,
-    148.0
+    158.57,
+    160.89,
+    162.71
    ],
    "aligned": true,
    "gain_db": 2.4
@@ -522,15 +567,15 @@
    "id": "L05.02.01",
    "voice": "N:calm",
    "text": "Puis, en juin, Musk fait entrer SpaceX en Bourse. Elle vaut 1 770 milliards de dollars.",
-   "start": 149.397,
-   "end": 155.492,
-   "en_start": 149.397,
+   "start": 164.077,
+   "end": 170.262,
+   "en_start": 164.107,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    149.397,
-    153.229
+    164.107,
+    167.939
    ],
    "aligned": true,
    "gain_db": 6.9
@@ -539,17 +584,17 @@
    "id": "L05.02.02",
    "voice": "N:irony",
    "text": "C'est une fête. C'est aussi le jour où des inconnus entrent dans la salle. Ils ont acheté des actions. C'est leur argent, maintenant.",
-   "start": 156.157,
-   "end": 162.848,
-   "en_start": 156.157,
+   "start": 170.837,
+   "end": 177.618,
+   "en_start": 170.867,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    156.157,
-    157.397,
-    160.08,
-    161.394
+    170.867,
+    172.107,
+    174.79,
+    176.104
    ],
    "aligned": true,
    "gain_db": 6.3
@@ -558,15 +603,15 @@
    "id": "L05.02.03",
    "voice": "N:tension",
    "text": "Tesla avait déjà une foule comme ça. Maintenant, il y en a une de chaque côté de la table.",
-   "start": 163.474,
-   "end": 167.829,
-   "en_start": 163.474,
+   "start": 178.154,
+   "end": 182.599,
+   "en_start": 178.184,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    163.474,
-    165.634
+    178.184,
+    180.344
    ],
    "aligned": true,
    "gain_db": 1.6
@@ -575,15 +620,15 @@
    "id": "L06.01.01",
    "voice": "N:calm",
    "text": "Pour comprendre la suite, oubliez les fusées. Prenez une voiture.",
-   "start": 168.686,
-   "end": 172.716,
-   "en_start": 168.686,
+   "start": 183.366,
+   "end": 187.486,
+   "en_start": 183.396,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    168.686,
-    171.846
+    183.396,
+    186.556
    ],
    "aligned": true,
    "gain_db": 5.5
@@ -592,16 +637,16 @@
    "id": "L06.01.02",
    "voice": "N:explain",
    "text": "Vous l'avez achetée avec des amis, et vous en possédez un cinquième. Vous voulez la vendre à un garage. Et ce garage est presque à moitié à vous.",
-   "start": 173.007,
-   "end": 179.613,
-   "en_start": 173.007,
+   "start": 187.687,
+   "end": 194.383,
+   "en_start": 187.717,
    "rate": 1,
    "wer": 0.009,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    173.007,
-    176.241,
-    177.743
+    187.717,
+    190.951,
+    192.453
    ],
    "aligned": true,
    "gain_db": 3.1
@@ -610,14 +655,14 @@
    "id": "L06.01.03",
    "voice": "N:question",
    "text": "Alors, quel est le bon prix ?",
-   "start": 180.169,
-   "end": 181.705,
-   "en_start": 180.169,
+   "start": 194.817,
+   "end": 196.443,
+   "en_start": 194.847,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    180.169
+    194.847
    ],
    "aligned": true,
    "gain_db": 0.5
@@ -626,15 +671,15 @@
    "id": "L06.01.04",
    "voice": "N:explain",
    "text": "Trop cher, et vos associés du garage se font avoir. Pas assez cher, et ce sont vos amis.",
-   "start": 182.803,
-   "end": 187.5,
-   "en_start": 182.803,
+   "start": 197.451,
+   "end": 202.238,
+   "en_start": 197.481,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    182.803,
-    185.894
+    197.481,
+    200.572
    ],
    "aligned": true,
    "gain_db": 3.6
@@ -643,16 +688,16 @@
    "id": "L06.01.05",
    "voice": "N:tension",
    "text": "Et quel que soit votre chiffre, les deux camps se demanderont à quelle poche vous pensiez. Alors, avant de donner un prix : c'est l'argent de qui ?",
-   "start": 188.149,
-   "end": 195.708,
-   "en_start": 188.149,
+   "start": 202.797,
+   "end": 210.446,
+   "en_start": 202.827,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    188.149,
-    192.929,
-    194.802
+    202.827,
+    207.607,
+    209.48
    ],
    "aligned": true,
    "gain_db": 2.3
@@ -661,15 +706,15 @@
    "id": "L06.02.01",
    "voice": "N:irony",
    "text": "Vous pouvez être la personne la plus honnête du monde. Sur ce parking, personne ne peut en être sûr.",
-   "start": 197.017,
-   "end": 201.784,
-   "en_start": 197.017,
+   "start": 211.665,
+   "end": 216.522,
+   "en_start": 211.695,
    "rate": 1.033,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    197.017,
-    199.363
+    211.695,
+    214.041
    ],
    "aligned": true,
    "gain_db": 7.0
@@ -678,17 +723,17 @@
    "id": "L06.02.02",
    "voice": "N:reveal",
    "text": "La voiture, c'est Tesla : il en a environ un cinquième. Le garage, c'est SpaceX : il en a un peu moins de la moitié.",
-   "start": 201.944,
-   "end": 208.825,
-   "en_start": 201.94,
+   "start": 216.592,
+   "end": 223.563,
+   "en_start": 216.618,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    201.944,
-    203.669,
-    205.376,
-    207.238
+    216.622,
+    218.347,
+    220.054,
+    221.916
    ],
    "aligned": true,
    "gain_db": 4.8
@@ -697,15 +742,15 @@
    "id": "L06.02.03",
    "voice": "N:irony",
    "text": "Il reste donc une solution simple. On vous demande, très poliment, d'attendre dehors.",
-   "start": 209.025,
-   "end": 213.863,
-   "en_start": 209.025,
+   "start": 223.673,
+   "end": 228.601,
+   "en_start": 223.703,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    209.025,
-    210.908
+    223.703,
+    225.586
    ],
    "aligned": true,
    "gain_db": 6.4
@@ -714,15 +759,15 @@
    "id": "L07.01.01",
    "voice": "N:calm",
    "text": "Vingt octobre. Musk est au téléphone avec les analystes de SpaceX, et quelqu'un l'interroge sur la fusion.",
-   "start": 214.514,
-   "end": 220.238,
-   "en_start": 214.514,
+   "start": 229.162,
+   "end": 234.976,
+   "en_start": 229.192,
    "rate": 1.053,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    214.514,
-    215.315
+    229.192,
+    229.993
    ],
    "aligned": true,
    "gain_db": 6.0
@@ -731,14 +776,14 @@
    "id": "L07.01.02",
    "voice": "N:irony",
    "text": "Répondre à ça, dit-il, c'est comme faire des claquettes dans un champ de mines.",
-   "start": 220.398,
-   "end": 223.737,
-   "en_start": 220.394,
+   "start": 235.056,
+   "end": 238.485,
+   "en_start": 235.082,
    "rate": 1,
    "wer": 0.016,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    220.398
+    235.086
    ],
    "aligned": true,
    "gain_db": 5.3
@@ -747,52 +792,51 @@
    "id": "L07.01.03",
    "voice": "N:calm",
    "text": "Puis il répond quand même. Oui, ce serait une bonne idée. Oui, deux comités d'administrateurs indépendants discutent. Et lui ?",
-   "start": 224.397,
-   "end": 231.956,
-   "en_start": 224.397,
+   "start": 239.055,
+   "end": 246.704,
+   "en_start": 239.085,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    224.397,
-    226.117,
-    228.097,
-    231.577
+    239.085,
+    240.805,
+    242.785,
+    246.265
    ],
    "aligned": true,
    "gain_db": 4.2
   },
   {
    "id": "L07.01.04",
-   "voice": "N:male_line",
+   "voice": "N:tension",
    "text": "« C'est un drôle de théâtre kabuki : deux groupes de gens parlent, et je ne peux pas être dans la conversation. »",
-   "start": 232.791,
-   "end": 237.671,
-   "en_start": 232.791,
-   "rate": 1,
+   "rate": 1.0,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "s77",
    "sentences": [
-    232.791,
-    234.614
+    247.479
    ],
-   "aligned": true,
-   "gain_db": 2.8
+   "aligned": false,
+   "gain_db": 1.7,
+   "start": 247.479,
+   "end": 252.348,
+   "en_start": 247.479
   },
   {
    "id": "L07.02.01",
    "voice": "N:irony",
    "text": "Vous vous souvenez de la remarque du juge ? Se tenir vraiment à l'écart ? Cette fois, il est dans le couloir.",
-   "start": 239.671,
-   "end": 244.947,
-   "en_start": 239.671,
+   "start": 254.246,
+   "end": 259.612,
+   "en_start": 254.276,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    239.671,
-    241.611,
-    243.111
+    254.276,
+    256.216,
+    257.716
    ],
    "aligned": true,
    "gain_db": 6.1
@@ -801,16 +845,16 @@
    "id": "L07.02.02",
    "voice": "N:calm",
    "text": "Il y a un détail savoureux. Un document de SpaceX dit que tout accord doit être approuvé par l'actionnaire de contrôle. C'est lui.",
-   "start": 245.306,
-   "end": 252.044,
-   "en_start": 245.306,
+   "start": 259.881,
+   "end": 266.709,
+   "en_start": 259.911,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    245.306,
-    247.006,
-    251.597
+    259.911,
+    261.611,
+    266.202
    ],
    "aligned": true,
    "gain_db": 5.0
@@ -819,15 +863,15 @@
    "id": "L07.02.03",
    "voice": "N:reveal",
    "text": "Il ne peut pas parler. Mais il peut dire non.",
-   "start": 252.636,
-   "end": 255.069,
-   "en_start": 252.636,
+   "start": 267.211,
+   "end": 269.734,
+   "en_start": 267.241,
    "rate": 1,
    "wer": 0.0,
-   "take": "s77",
+   "take": "v1",
    "sentences": [
-    252.636,
-    254.016
+    267.241,
+    268.621
    ],
    "aligned": true,
    "gain_db": 3.6
@@ -836,14 +880,14 @@
    "id": "L07.03.01",
    "voice": "N:tension",
    "text": "Dans quarante-huit jours, ce sera fini.",
-   "start": 255.899,
-   "end": 257.928,
-   "en_start": 255.899,
+   "start": 270.474,
+   "end": 272.593,
+   "en_start": 270.504,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    255.899
+    270.504
    ],
    "aligned": true,
    "gain_db": 4.7
@@ -852,15 +896,15 @@
    "id": "L07.03.02",
    "voice": "N:calm",
    "text": "Mais ce soir, on est encore en octobre. Et une source raconte à Reuters que son petit discours a mis la pagaille.",
-   "start": 258.556,
-   "end": 264.341,
-   "en_start": 258.556,
+   "start": 273.131,
+   "end": 279.006,
+   "en_start": 273.161,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    258.556,
-    260.709
+    273.161,
+    275.314
    ],
    "aligned": true,
    "gain_db": 5.3
@@ -869,14 +913,14 @@
    "id": "L08.01.01",
    "voice": "N:calm",
    "text": "Entrons, puisque lui ne peut pas.",
-   "start": 265.231,
-   "end": 267.453,
-   "en_start": 265.231,
+   "start": 279.807,
+   "end": 282.119,
+   "en_start": 279.837,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    265.231
+    279.837
    ],
    "aligned": true,
    "gain_db": 5.8
@@ -885,15 +929,15 @@
    "id": "L08.01.02",
    "voice": "N:calm",
    "text": "D'après le Financial Times, cinq administrateurs mènent les discussions. Trois pour Tesla, deux pour SpaceX.",
-   "start": 267.715,
-   "end": 273.922,
-   "en_start": 267.715,
+   "start": 282.291,
+   "end": 288.588,
+   "en_start": 282.321,
    "rate": 1.049,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    267.715,
-    271.691
+    282.321,
+    286.297
    ],
    "aligned": true,
    "gain_db": 6.1
@@ -902,15 +946,15 @@
    "id": "L08.01.03",
    "voice": "N:explain",
    "text": "Ils ne se disputent pas une valise de billets. SpaceX devait payer avec ses propres actions.",
-   "start": 274.082,
-   "end": 279.288,
-   "en_start": 274.076,
+   "start": 288.658,
+   "end": 293.954,
+   "en_start": 288.682,
    "rate": 1,
    "wer": 0.04,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    274.082,
-    276.836
+    288.688,
+    291.442
    ],
    "aligned": true,
    "gain_db": 2.6
@@ -919,15 +963,15 @@
    "id": "L08.01.04",
    "voice": "N:question",
    "text": "Tout tient donc en une ligne : combien d'actions SpaceX pour une action Tesla ?",
-   "start": 279.654,
-   "end": 284.302,
-   "en_start": 279.654,
+   "start": 294.23,
+   "end": 298.968,
+   "en_start": 294.26,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    279.654,
-    281.634
+    294.26,
+    296.24
    ],
    "aligned": true,
    "gain_db": 3.9
@@ -936,16 +980,16 @@
    "id": "L08.02.01",
    "voice": "N:explain",
    "text": "CNBC, qui cite des sources anonymes, parle d'une prime possible pour les actionnaires de Tesla : dix à trente pour cent au-dessus du prix en Bourse. C'est le petit plus qui fait dire oui.",
-   "start": 284.965,
-   "end": 294.232,
-   "en_start": 284.965,
+   "start": 299.54,
+   "end": 308.897,
+   "en_start": 299.57,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    284.965,
-    289.778,
-    292.785
+    299.57,
+    304.383,
+    307.39
    ],
    "aligned": true,
    "gain_db": 5.0
@@ -954,15 +998,15 @@
    "id": "L08.02.02",
    "voice": "N:irony",
    "text": "Petit, façon de parler. À vingt pour cent, ce plus vaut environ 327 milliards de dollars.",
-   "start": 296.548,
-   "end": 301.799,
-   "en_start": 296.548,
+   "start": 311.123,
+   "end": 316.464,
+   "en_start": 311.153,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    296.548,
-    298.094
+    311.153,
+    312.699
    ],
    "aligned": true,
    "gain_db": 8.1
@@ -971,16 +1015,16 @@
    "id": "L08.02.03",
    "voice": "N:tension",
    "text": "Et il ne tombe pas du ciel. Quand on paie en actions, une plus grosse part pour Tesla, c'est une plus petite part pour l'autre camp. Alors, c'est l'argent de qui ?",
-   "start": 302.998,
-   "end": 312.344,
-   "en_start": 302.998,
+   "start": 317.573,
+   "end": 327.009,
+   "en_start": 317.603,
    "rate": 1,
    "wer": 0.008,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    302.998,
-    305.158,
-    310.978
+    317.603,
+    319.763,
+    325.583
    ],
    "aligned": true,
    "gain_db": 3.3
@@ -989,15 +1033,15 @@
    "id": "L08.03.01",
    "voice": "N:explain",
    "text": "Le plus gros actionnaire de l'autre camp, c'est Musk. Poussez ce plus de dix à trente pour cent, et trente à quarante milliards de dollars environ, sur le papier, passent de lui aux autres actionnaires de Tesla.",
-   "start": 312.787,
-   "end": 323.048,
-   "en_start": 312.787,
+   "start": 327.362,
+   "end": 337.713,
+   "en_start": 327.392,
    "rate": 1,
    "wer": 0.02,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    312.787,
-    315.61
+    327.392,
+    330.215
    ],
    "aligned": true,
    "gain_db": 4.2
@@ -1006,15 +1050,15 @@
    "id": "L08.03.02",
    "voice": "N:calm",
    "text": "C'est notre propre calcul, à la louche. Il ne dit pas ce que Musk voulait.",
-   "start": 324.404,
-   "end": 328.074,
-   "en_start": 324.404,
+   "start": 338.979,
+   "end": 342.739,
+   "en_start": 339.009,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    324.404,
-    326.564
+    339.009,
+    341.169
    ],
    "aligned": true,
    "gain_db": 4.5
@@ -1023,14 +1067,14 @@
    "id": "L08.03.03",
    "voice": "N:reveal",
    "text": "Mais il dit pourquoi personne ne pouvait lui laisser tenir la balance.",
-   "start": 328.684,
-   "end": 332.034,
-   "en_start": 328.684,
+   "start": 343.259,
+   "end": 346.699,
+   "en_start": 343.289,
    "rate": 1,
    "wer": 0.0,
-   "take": "s4242",
+   "take": "v1",
    "sentences": [
-    328.684
+    343.289
    ],
    "aligned": true,
    "gain_db": 5.2
@@ -1039,15 +1083,15 @@
    "id": "L09.01.01",
    "voice": "N:calm",
    "text": "Novembre passe. Et il se produit une chose un peu cruelle.",
-   "start": 332.577,
-   "end": 335.869,
-   "en_start": 332.577,
+   "start": 347.153,
+   "end": 350.535,
+   "en_start": 347.183,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    332.577,
-    333.917
+    347.183,
+    348.523
    ],
    "aligned": true,
    "gain_db": 5.4
@@ -1056,15 +1100,15 @@
    "id": "L09.01.02",
    "voice": "N:calm",
    "text": "Dehors, raconte Bloomberg, les investisseurs parient sur l'accord. Alors ils achètent du Tesla.",
-   "start": 336.583,
-   "end": 341.819,
-   "en_start": 336.583,
+   "start": 351.149,
+   "end": 356.475,
+   "en_start": 351.179,
    "rate": 1.003,
    "wer": 0.038,
-   "take": "s4242",
+   "take": "v1",
    "sentences": [
-    336.583,
-    340.431
+    351.179,
+    355.027
    ],
    "aligned": true,
    "gain_db": 4.1
@@ -1073,16 +1117,16 @@
    "id": "L09.01.03",
    "voice": "N:explain",
    "text": "Le vingt octobre, une action Tesla vaut environ deux actions et demie de SpaceX. Début décembre, plus de trois. Tesla a monté, et SpaceX a baissé.",
-   "start": 341.979,
-   "end": 352.019,
-   "en_start": 341.963,
+   "start": 356.545,
+   "end": 366.675,
+   "en_start": 356.559,
    "rate": 1,
    "wer": 0.01,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    341.979,
-    347.043,
-    349.863
+    356.575,
+    361.639,
+    364.459
    ],
    "aligned": true,
    "gain_db": 3.4
@@ -1091,17 +1135,17 @@
    "id": "L09.01.04",
    "voice": "N:reveal",
    "text": "Regardez ce que ça fait. Plus les gens croient à l'accord, plus Tesla coûte cher. Et le petit plus vient encore par-dessus. D'après le même article, ça a compliqué les discussions.",
-   "start": 352.514,
-   "end": 363.099,
-   "en_start": 352.514,
+   "start": 367.08,
+   "end": 377.755,
+   "en_start": 367.11,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    352.514,
-    354.074,
-    357.774,
-    360.814
+    367.11,
+    368.67,
+    372.37,
+    375.41
    ],
    "aligned": true,
    "gain_db": 4.9
@@ -1110,14 +1154,14 @@
    "id": "L09.01.05",
    "voice": "N:irony",
    "text": "L'espoir a fait monter l'addition.",
-   "start": 365.307,
-   "end": 366.897,
-   "en_start": 365.307,
+   "start": 379.873,
+   "end": 381.553,
+   "en_start": 379.903,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    365.307
+    379.903
    ],
    "aligned": true,
    "gain_db": 6.1
@@ -1126,16 +1170,16 @@
    "id": "L09.02.01",
    "voice": "N:irony",
    "text": "Musk, lui, continue de le dire en public : les deux seraient sans doute mieux ensemble. Il le dit depuis le couloir.",
-   "start": 367.498,
-   "end": 373.848,
-   "en_start": 367.498,
+   "start": 382.064,
+   "end": 388.504,
+   "en_start": 382.094,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    367.498,
-    370.28,
-    372.518
+    382.094,
+    384.876,
+    387.114
    ],
    "aligned": true,
    "gain_db": 6.0
@@ -1144,15 +1188,15 @@
    "id": "L10.01.01",
    "voice": "N:calm",
    "text": "Et même avec un prix, il restait une marche. Une haute.",
-   "start": 374.755,
-   "end": 378.497,
-   "en_start": 374.755,
+   "start": 389.321,
+   "end": 393.153,
+   "en_start": 389.351,
    "rate": 1.023,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    374.755,
-    377.738
+    389.351,
+    392.334
    ],
    "aligned": true,
    "gain_db": 5.6
@@ -1161,17 +1205,17 @@
    "id": "L10.01.02",
    "voice": "N:explain",
    "text": "Posséder et voter, ce n'est pas la même chose. Musk possède un peu moins de la moitié de SpaceX. Mais juste après l'entrée en Bourse, il avait plus de quatre-vingts pour cent des voix. Chez Tesla, il en a environ un cinquième.",
-   "start": 378.657,
-   "end": 389.157,
-   "en_start": 378.654,
+   "start": 393.223,
+   "end": 403.813,
+   "en_start": 393.25,
    "rate": 1.063,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    378.657,
-    380.981,
-    383.588,
-    386.972
+    393.253,
+    395.577,
+    398.184,
+    401.568
    ],
    "aligned": true,
    "gain_db": 3.9
@@ -1180,18 +1224,18 @@
    "id": "L10.01.03",
    "voice": "N:tension",
    "text": "Un côté dépendait donc presque de lui seul. L'autre, non. Et il aurait fallu le oui de plus de la moitié de toutes les actions Tesla. Pas la moitié des votants. La moitié de tout.",
-   "start": 389.317,
-   "end": 399.688,
-   "en_start": 389.291,
+   "start": 403.883,
+   "end": 414.344,
+   "en_start": 403.887,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    389.317,
-    391.811,
-    393.191,
-    397.131,
-    398.891
+    403.913,
+    406.407,
+    407.787,
+    411.727,
+    413.487
    ],
    "aligned": true,
    "gain_db": 2.0
@@ -1200,17 +1244,17 @@
    "id": "L10.01.04",
    "voice": "N:irony",
    "text": "Vous oubliez de voter ? C'est un non. Vous dormez ? C'est un non aussi.",
-   "start": 400.398,
-   "end": 404.593,
-   "en_start": 400.398,
+   "start": 414.964,
+   "end": 419.249,
+   "en_start": 414.994,
    "rate": 1,
    "wer": 0.038,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    400.398,
-    401.555,
-    402.858,
-    403.738
+    414.994,
+    416.151,
+    417.454,
+    418.334
    ],
    "aligned": true,
    "gain_db": 5.9
@@ -1219,14 +1263,14 @@
    "id": "L10.02.01",
    "voice": "N:calm",
    "text": "Un an plus tôt, un texte soutenu par la direction de Tesla n'avait réuni que trente-neuf pour cent de toutes les actions.",
-   "start": 405.225,
-   "end": 411.465,
-   "en_start": 405.225,
+   "start": 419.791,
+   "end": 426.121,
+   "en_start": 419.821,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    405.225
+    419.821
    ],
    "aligned": true,
    "gain_db": 5.3
@@ -1235,32 +1279,48 @@
    "id": "L10.02.02",
    "voice": "N:calm",
    "text": "Même Musk parlait d'un obstacle assez haut.",
-   "start": 411.701,
-   "end": 413.766,
-   "en_start": 411.701,
+   "start": 426.267,
+   "end": 428.422,
+   "en_start": 426.297,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    411.701
+    426.297
    ],
    "aligned": true,
    "gain_db": 5.4
   },
   {
+   "id": "L10.02.03",
+   "voice": "N:tension",
+   "text": "Il fallait donc un prix qui convainque beaucoup de monde.",
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "s77",
+   "sentences": [
+    429.594
+   ],
+   "aligned": false,
+   "gain_db": 1.8,
+   "start": 429.594,
+   "end": 431.889,
+   "en_start": 429.594
+  },
+  {
    "id": "L11.01.01",
    "voice": "N:calm",
    "text": "La presse posait aussi la question de la Chine. Plus de la moitié des Tesla sort de Shanghai, d'après un analyste. Et environ un cinquième des ventes de SpaceX vont au gouvernement américain.",
-   "start": 415.398,
-   "end": 424.745,
-   "en_start": 415.398,
+   "start": 432.99,
+   "end": 442.427,
+   "en_start": 433.02,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    415.398,
-    417.684,
-    421.137
+    433.02,
+    435.306,
+    438.759
    ],
    "aligned": true,
    "gain_db": 6.0
@@ -1269,36 +1329,52 @@
    "id": "L11.01.02",
    "voice": "N:calm",
    "text": "Est-ce que ça a compté ? Les analystes d'une banque pensent que c'est possible. Aucune des deux entreprises ne l'a mis en cause. Personne ne l'a prouvé. Donc, dans le tiroir.",
-   "start": 424.905,
-   "end": 433.576,
-   "en_start": 424.905,
+   "start": 442.497,
+   "end": 451.258,
+   "en_start": 442.527,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    424.905,
-    426.025,
-    428.625,
-    430.897,
-    432.146
+    442.527,
+    443.647,
+    446.247,
+    448.519,
+    449.768
    ],
    "aligned": true,
    "gain_db": 5.7
   },
   {
+   "id": "L11.02.01",
+   "voice": "N:irony",
+   "text": "Vous êtes encore là ? Abonnez-vous, pour ne pas manquer la prochaine histoire.",
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "s77",
+   "sentences": [
+    451.789
+   ],
+   "aligned": false,
+   "gain_db": 6.7,
+   "start": 451.789,
+   "end": 455.24,
+   "en_start": 451.789
+  },
+  {
    "id": "L12.01.01",
    "voice": "N:calm",
    "text": "Trois décembre. Tesla réunit ses actionnaires. Au micro, Robyn Denholm, la présidente, l'une des cinq de la salle.",
-   "start": 433.967,
-   "end": 441.14,
-   "en_start": 433.967,
+   "start": 456.921,
+   "end": 464.184,
+   "en_start": 456.951,
    "rate": 1,
    "wer": 0.0,
-   "take": "s4242",
+   "take": "v1",
    "sentences": [
-    433.967,
-    435.247,
-    436.927
+    456.951,
+    458.231,
+    459.911
    ],
    "aligned": true,
    "gain_db": 4.5
@@ -1307,14 +1383,14 @@
    "id": "L12.01.02",
    "voice": "F:sample",
    "text": "« Nous progressons, mais nous n'avons pas encore d'accord, et nous ne pouvons pas garantir que nous en aurons un. »",
-   "start": 441.687,
-   "end": 446.759,
-   "en_start": 441.687,
+   "start": 464.641,
+   "end": 469.803,
+   "en_start": 464.671,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    441.687
+    464.671
    ],
    "aligned": true,
    "gain_db": 2.8
@@ -1323,14 +1399,14 @@
    "id": "L12.01.03",
    "voice": "N:irony",
    "text": "Et pas de questions sur la fusion, s'il vous plaît.",
-   "start": 448.214,
-   "end": 450.023,
-   "en_start": 448.214,
+   "start": 471.168,
+   "end": 473.067,
+   "en_start": 471.198,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    448.214
+    471.198
    ],
    "aligned": true,
    "gain_db": 7.6
@@ -1339,14 +1415,14 @@
    "id": "L12.01.04",
    "voice": "F:irony",
    "text": "« Je pensais me faire huer, mais ça va. »",
-   "start": 452.26,
-   "end": 454.422,
-   "en_start": 452.26,
+   "start": 475.214,
+   "end": 477.466,
+   "en_start": 475.244,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    452.26
+    475.244
    ],
    "aligned": true,
    "gain_db": 5.1
@@ -1355,14 +1431,14 @@
    "id": "L12.02.01",
    "voice": "N:tension",
    "text": "Le même jour, CNBC raconte que les deux entreprises se dépêchent pour annoncer un accord avant Noël.",
-   "start": 455.42,
-   "end": 461.067,
-   "en_start": 455.42,
+   "start": 478.374,
+   "end": 484.111,
+   "en_start": 478.404,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    455.42
+    478.404
    ],
    "aligned": true,
    "gain_db": 1.8
@@ -1371,14 +1447,14 @@
    "id": "L12.02.02",
    "voice": "N:tension",
    "text": "Il reste quatre jours.",
-   "start": 461.249,
-   "end": 462.329,
-   "en_start": 461.249,
+   "start": 484.203,
+   "end": 485.373,
+   "en_start": 484.233,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    461.249
+    484.233
    ],
    "aligned": true,
    "gain_db": 7.9
@@ -1387,16 +1463,16 @@
    "id": "L13.01.01",
    "voice": "N:calm",
    "text": "Et nous y revoilà. Un lundi matin, avant l'ouverture de la Bourse. Deux courts documents.",
-   "start": 463.378,
-   "end": 468.772,
-   "en_start": 463.378,
+   "start": 486.332,
+   "end": 491.816,
+   "en_start": 486.362,
    "rate": 1,
    "wer": 0.015,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    463.378,
-    464.918,
-    467.672
+    486.362,
+    487.902,
+    490.656
    ],
    "aligned": true,
    "gain_db": 4.2
@@ -1405,15 +1481,15 @@
    "id": "L13.01.02",
    "voice": "N:reveal",
    "text": "Ils n'ont pas pu s'entendre sur les conditions. Et l'une de ces conditions, c'était le prix.",
-   "start": 469.077,
-   "end": 473.582,
-   "en_start": 469.077,
+   "start": 492.031,
+   "end": 496.626,
+   "en_start": 492.061,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    469.077,
-    471.197
+    492.061,
+    494.181
    ],
    "aligned": true,
    "gain_db": 6.1
@@ -1422,15 +1498,15 @@
    "id": "L13.02.01",
    "voice": "N:calm",
    "text": "À la fin de la journée, Tesla a perdu plus de dix pour cent. SpaceX, presque trois.",
-   "start": 476.547,
-   "end": 481.722,
-   "en_start": 476.547,
+   "start": 499.501,
+   "end": 504.766,
+   "en_start": 499.531,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    476.547,
-    480.247
+    499.531,
+    503.231
    ],
    "aligned": true,
    "gain_db": 6.7
@@ -1439,15 +1515,15 @@
    "id": "L13.02.02",
    "voice": "N:question",
    "text": "Qui a dit non le premier ? Quel était l'écart ?",
-   "start": 482.246,
-   "end": 484.775,
-   "en_start": 482.246,
+   "start": 505.2,
+   "end": 507.819,
+   "en_start": 505.23,
    "rate": 1,
    "wer": 0.0,
-   "take": "s77",
+   "take": "v1",
    "sentences": [
-    482.246,
-    483.926
+    505.23,
+    506.91
    ],
    "aligned": true,
    "gain_db": 2.2
@@ -1456,15 +1532,15 @@
    "id": "L13.02.03",
    "voice": "N:calm",
    "text": "On ne sait pas. Les documents ne le disent pas.",
-   "start": 486.046,
-   "end": 488.763,
-   "en_start": 486.046,
+   "start": 509.0,
+   "end": 511.807,
+   "en_start": 509.03,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    486.046,
-    487.146
+    509.03,
+    510.13
    ],
    "aligned": true,
    "gain_db": 4.0
@@ -1473,14 +1549,14 @@
    "id": "L14.01.01",
    "voice": "N:question",
    "text": "Alors, pourquoi pas la quatrième fois ?",
-   "start": 489.544,
-   "end": 491.628,
-   "en_start": 489.544,
+   "start": 512.498,
+   "end": 514.672,
+   "en_start": 512.528,
    "rate": 1.011,
    "wer": 0.0,
-   "take": "s77",
+   "take": "v1",
    "sentences": [
-    489.544
+    512.528
    ],
    "aligned": true,
    "gain_db": 3.4
@@ -1489,15 +1565,15 @@
    "id": "L14.01.02",
    "voice": "N:calm",
    "text": "La première, il y avait des actionnaires à convaincre. Il s'en est mêlé, et ça a fini au tribunal.",
-   "start": 491.788,
-   "end": 496.866,
-   "en_start": 491.788,
+   "start": 514.742,
+   "end": 519.91,
+   "en_start": 514.772,
    "rate": 1.012,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    491.788,
-    494.503
+    514.772,
+    517.487
    ],
    "aligned": true,
    "gain_db": 4.6
@@ -1506,15 +1582,15 @@
    "id": "L14.01.03",
    "voice": "N:calm",
    "text": "La deuxième et la troisième, les entreprises étaient privées. Loin de la Bourse.",
-   "start": 497.026,
-   "end": 501.137,
-   "en_start": 497.024,
+   "start": 519.981,
+   "end": 524.182,
+   "en_start": 520.009,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    497.026,
-    500.104
+    520.011,
+    523.089
    ],
    "aligned": true,
    "gain_db": 4.4
@@ -1523,14 +1599,14 @@
    "id": "L14.01.04",
    "voice": "N:tension",
    "text": "La quatrième, il y avait une foule de chaque côté, deux prix qui bougeaient chaque jour, et des milliards à prendre dans une poche pour les mettre dans l'autre.",
-   "start": 501.648,
-   "end": 508.852,
-   "en_start": 501.648,
+   "start": 524.603,
+   "end": 531.897,
+   "en_start": 524.633,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    501.648
+    524.633
    ],
    "aligned": true,
    "gain_db": 2.5
@@ -1539,16 +1615,16 @@
    "id": "L14.01.05",
    "voice": "N:reveal",
    "text": "Alors on a fermé la porte. Et derrière cette porte, personne ne s'est entendu sur les conditions. À commencer par le prix.",
-   "start": 509.903,
-   "end": 516.002,
-   "en_start": 509.903,
+   "start": 532.858,
+   "end": 539.047,
+   "en_start": 532.888,
    "rate": 1,
    "wer": 0.0,
-   "take": "s4242",
+   "take": "v1",
    "sentences": [
-    509.903,
-    511.763,
-    514.963
+    532.888,
+    534.748,
+    537.948
    ],
    "aligned": true,
    "gain_db": 6.9
@@ -1557,17 +1633,17 @@
    "id": "L14.02.01",
    "voice": "N:irony",
    "text": "Et elle était solide, cette porte ? À propos du choix des patrons après une fusion, une source anonyme dit au Financial Times : « Personne ne se fait d'illusions : c'est son entreprise. »",
-   "start": 516.991,
-   "end": 526.976,
-   "en_start": 516.991,
+   "start": 539.946,
+   "end": 550.021,
+   "en_start": 539.976,
    "rate": 1,
    "wer": 0.007,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    516.991,
-    518.951,
-    524.231,
-    526.031
+    539.976,
+    541.936,
+    547.216,
+    549.016
    ],
    "aligned": true,
    "gain_db": 7.4
@@ -1576,16 +1652,16 @@
    "id": "L14.02.02",
    "voice": "N:calm",
    "text": "Mais regardez le résultat. Sur le papier, il pouvait dire non tout seul. Les documents ne disent pas qu'il l'a fait.",
-   "start": 527.656,
-   "end": 533.388,
-   "en_start": 527.656,
+   "start": 550.611,
+   "end": 556.433,
+   "en_start": 550.641,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    527.656,
-    529.116,
-    531.62
+    550.641,
+    552.101,
+    554.605
    ],
    "aligned": true,
    "gain_db": 4.2
@@ -1594,15 +1670,15 @@
    "id": "L14.02.03",
    "voice": "N:reveal",
    "text": "Ce qu'il ne pouvait pas faire tout seul, c'est dire oui. Son pouvoir, des deux côtés, c'est ce qui l'a mis dehors.",
-   "start": 533.743,
-   "end": 539.225,
-   "en_start": 533.743,
+   "start": 556.698,
+   "end": 562.27,
+   "en_start": 556.728,
    "rate": 1,
    "wer": 0.024,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    533.743,
-    536.612
+    556.728,
+    559.597
    ],
    "aligned": true,
    "gain_db": 6.6
@@ -1611,48 +1687,48 @@
    "id": "L14.03.01",
    "voice": "N:calm",
    "text": "Ensuite, quelqu'un sur X a une idée : mettre les patrons des deux entreprises dans la même pièce pour régler ça. Plus de quatorze heures après la nouvelle, Musk répond.",
-   "start": 540.998,
-   "end": 549.736,
-   "en_start": 540.998,
+   "start": 563.953,
+   "end": 572.781,
+   "en_start": 563.983,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    540.998,
-    543.478,
-    547.058
+    563.983,
+    566.463,
+    570.043
    ],
    "aligned": true,
    "gain_db": 6.1
   },
   {
    "id": "L14.03.02",
-   "voice": "N:male_line",
+   "voice": "N:irony",
    "text": "« Cet Elon est vraiment difficile en affaires. »",
-   "start": 550.677,
-   "end": 552.635,
-   "en_start": 550.677,
-   "rate": 1,
-   "wer": 0.081,
+   "rate": 1.0,
+   "wer": 0.027,
    "take": "s1235",
    "sentences": [
-    550.677
+    573.662
    ],
-   "aligned": true,
-   "gain_db": 2.8
+   "aligned": false,
+   "gain_db": 5.4,
+   "start": 573.662,
+   "end": 576.206,
+   "en_start": 573.662
   },
   {
    "id": "L14.04.01",
    "voice": "N:calm",
    "text": "Pour l'instant, les deux entreprises construisent encore ensemble une usine de puces.",
-   "start": 554.814,
-   "end": 558.452,
-   "en_start": 554.814,
+   "start": 577.831,
+   "end": 581.559,
+   "en_start": 577.861,
    "rate": 1.12,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    554.814
+    577.861
    ],
    "aligned": true,
    "gain_db": 8.7,
@@ -1662,19 +1738,35 @@
    "id": "L14.04.02",
    "voice": "N:hook",
    "text": "Alors il y aura peut-être une autre table. Et la même question dessus. C'est l'argent de qui ?",
-   "start": 558.612,
-   "end": 563.419,
-   "en_start": 558.477,
+   "start": 581.629,
+   "end": 586.526,
+   "en_start": 581.524,
    "rate": 1,
    "wer": 0.0,
-   "take": "s1235",
+   "take": "v1",
    "sentences": [
-    558.612,
-    560.783,
-    562.557
+    581.659,
+    583.83,
+    585.604
    ],
    "aligned": true,
    "gain_db": 4.2
+  },
+  {
+   "id": "L14.05.01",
+   "voice": "N:irony",
+   "text": "Ça vous a plu ? Cloche, like, partage !",
+   "rate": 1.0,
+   "wer": 0.0,
+   "take": "s77",
+   "sentences": [
+    588.576
+   ],
+   "aligned": false,
+   "gain_db": 4.8,
+   "start": 588.576,
+   "end": 591.429,
+   "en_start": 588.576
   }
  ]
 }
