@@ -1,6 +1,6 @@
 {
  "video": "010-sony-sensor",
- "version": 5,
+ "version": 6,
  "locked": false,
  "sections": [
   {
@@ -302,10 +302,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Guess for what.",
+       "text": "You can guess why.",
        "facts": [],
        "keywords": [],
-       "words": 3
+       "words": 4
       }
      ]
     },
@@ -389,7 +389,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "By about 1979, the eye has swallowed twenty billion yen. Sony doesn't expect to see that money again this century.",
+       "text": "By about 1979, the eye has swallowed twenty billion yen. Sony doesn't expect to earn that money back this century.",
        "facts": [
         "F031"
        ],
@@ -584,13 +584,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So here's another way. You put a ruler in every bucket. No line. It's much faster, and it needs less power.",
+       "text": "Here's another way. You put a ruler in every bucket. No line. It's much faster, and it needs less power.",
        "facts": [
         "F077",
         "F076"
        ],
        "keywords": [],
-       "words": 21
+       "words": 20
       },
       {
        "id": "L03.02.04",
@@ -913,13 +913,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "So you have to shave it off. Picture a thick wooden door. Now plane it down until it's as thin as a sheet of paper. That's about how much has to go. And don't scratch it, because every scratch can end up in the picture.",
+       "text": "You have to shave it off. Picture a thick wooden door. Now plane it down until it's as thin as a sheet of paper. That's about how much has to go. And don't scratch it, because every scratch can end up in the picture.",
        "facts": [
         "F043",
         "F079"
        ],
        "keywords": [],
-       "words": 45
+       "words": 44
       }
      ]
     },
@@ -1103,12 +1103,12 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "So his boss gives him an easy one. It has to do more. It can't get bigger. And it can't cost more.",
+       "text": "His boss gives him an easy one. It has to do more. It can't get bigger. And it can't cost more.",
        "facts": [
         "F048"
        ],
        "keywords": [],
-       "words": 22
+       "words": 21
       },
       {
        "id": "L06.01.03",
@@ -1481,7 +1481,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So it stops chasing size. And down it goes. Thirty-nine million. Fifteen. Three.",
+       "text": "Sony stops chasing size. And down it goes. Thirty-nine million. Fifteen. Three.",
        "facts": [
         "F074",
         "F001",
@@ -1489,7 +1489,7 @@
         "F002"
        ],
        "keywords": [],
-       "words": 13
+       "words": 12
       },
       {
        "id": "L07.02.03",
@@ -1523,10 +1523,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "And the eye in the basement? Well, all that time, somebody had been ringing the bell.",
+       "text": "And the eye business downstairs? All that time, customers had been ringing the bell.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 14
       }
      ]
     }
@@ -1605,12 +1605,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So for years, it's an open secret. Then in December 2022, Apple's boss, Tim Cook, visits the factory in Japan, and says it out loud.",
+       "text": "For years, it's an open secret. Then in December 2022, Apple's boss, Tim Cook, visits the factory in Japan, and says it out loud.",
        "facts": [
         "F020"
        ],
        "keywords": [],
-       "words": 25
+       "words": 24
       },
       {
        "id": "L08.01.04",
@@ -1644,7 +1644,7 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "So Sony's phone was a great advert. For everybody else's phones.",
+       "text": "Sony's phone was a great advert. For the eye inside it.",
        "facts": [],
        "keywords": [],
        "words": 11
@@ -1688,10 +1688,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "So Sony lost the part you can see. It kept the part that sees.",
+       "text": "Sony lost the part you can see. It kept the part that sees.",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 13
       },
       {
        "id": "L08.02.02",
@@ -1820,13 +1820,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So who's the customer? We don't know. But something's going on in Texas. Apple says it's working with Samsung there, on a new way of making chips. A Korean site reports that they're eyes for the iPhone. Neither company has confirmed it.",
+       "text": "Who's the customer? We don't know. But something's going on in Texas. Apple says it's working with Samsung there, on a new way of making chips. A Korean site reports that they're eyes for the iPhone. Neither company has confirmed it.",
        "facts": [
         "F059",
         "F060"
        ],
        "keywords": [],
-       "words": 42
+       "words": 41
       },
       {
        "id": "L09.01.05",
@@ -1898,13 +1898,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "It plans to put in about three billion dollars, in cash and in buildings, step by step. The sensors' best year ever brought in less than that.",
+       "text": "It plans to put in about three billion dollars, in cash and in buildings, step by step. Even in its best year ever, the sensor business made less than that.",
        "facts": [
         "F089",
         "F070"
        ],
        "keywords": [],
-       "words": 27
+       "words": 30
       },
       {
        "id": "L09.02.04",
@@ -2107,9 +2107,9 @@
   }
  ],
  "stats": {
-  "words": 1983,
+  "words": 1978,
   "dialogue_share": 0.0,
-  "est_duration_s": 770.125,
+  "est_duration_s": 768.25,
   "wpm_used": 160
  }
 }

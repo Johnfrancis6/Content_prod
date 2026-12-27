@@ -73,7 +73,7 @@ NARRATOR (irony): Before we find out, subscribe, right down here!
 NARRATOR (calm): His name's Kazuo Iwama. Before Sony, he worked at an institute that studied earthquakes [F026]. So he's not afraid of shaky ground.
 NARRATOR (calm): In 1970, Sony starts work on a brand-new American invention: a chip that could learn to see [F027] [F086]. They call it an electronic eye [F027].
 NARRATOR (reveal): Two years later, it sees. Sixty-four dots. The eye in that iPhone has forty-eight million [F084]. But sixty-four is just enough for one letter. An S [F072].
-NARRATOR (irony): Guess for what.
+NARRATOR (irony): You can guess why.
 
 ### B02.03 · The bill
 > where: a corridor of labs, doors closing one after another; then a jumbo jet cabin, 1980
@@ -90,7 +90,7 @@ NARRATOR (irony): Guess for what.
 NARRATOR (tension): But it costs a fortune. Sony says other companies drop out, one after another [F029]. And more and more people tell Iwama to stop [F030].
 NARRATOR (irony): "Who's ever going to buy this?"
 NARRATOR (calm): But in 1976, Iwama becomes president of Sony [F026]. And the eye stays open.
-NARRATOR (calm): By about 1979, the eye has swallowed twenty billion yen [F031]. Sony doesn't expect to see that money again this century [F031].
+NARRATOR (calm): By about 1979, the eye has swallowed twenty billion yen [F031]. Sony doesn't expect to earn that money back this century [F031].
 NARRATOR (calm): He keeps going. In 1980, it gets a job, on jumbo jets: it films the take-off [F032]. In 1982, Iwama dies [F033]. And his project's still in the red [F035].
 NARRATOR (reveal): So the next year, his team brings him the news the only way they can. It works. Here it is. One chip. And some glue [F034].
 NARRATOR (tension, relaunch): It pays off in 1989 [F035]. And then, says Japan's chip museum, that eye becomes Sony's biggest source of profit [F035]. So why would Sony stop betting on it? To see that, we need some rain.
@@ -126,7 +126,7 @@ NARRATOR (question, relaunch): There's just one problem. Somebody has to measure
 
 NARRATOR (calm): The old eye, the one on the grave, does it like a line of firemen. Each bucket's passed to the next person, and the next, all the way to one guy with a ruler [F075].
 NARRATOR (calm): The picture's beautiful. But the line is slow. And video won't wait.
-NARRATOR (calm): So here's another way. You put a ruler in every bucket [F077]. No line. It's much faster, and it needs less power [F076].
+NARRATOR (calm): Here's another way. You put a ruler in every bucket [F077]. No line. It's much faster, and it needs less power [F076].
 NARRATOR (irony): Except the picture comes out dark, and full of noise [F037].
 NARRATOR (question, relaunch): So you've got the best-selling bucket line in the world. And next door, something fast, and ugly. Which one do you pay for?
 ## S04 · D · Dropping the winner
@@ -183,7 +183,7 @@ NARRATOR (reveal): A hundred. Twice the light, by Sony's own count [F045].
 NARRATOR (question, relaunch): So why wasn't everybody doing it?
 NARRATOR (calm): The idea was more than twenty years old [F039]. Some telescopes used it [F080]. But nobody could turn it out by the million [F080].
 NARRATOR (calm): Because a flipped chip makes more noise [F087]. And because those buckets are dug into solid silicon, like holes in the ground. Turn it over, and all that ground ends up on top, between the rain and the buckets.
-NARRATOR (tension): So you have to shave it off. Picture a thick wooden door. Now plane it down until it's as thin as a sheet of paper. That's about how much has to go [F043]. And don't scratch it, because every scratch can end up in the picture [F079].
+NARRATOR (tension): You have to shave it off. Picture a thick wooden door. Now plane it down until it's as thin as a sheet of paper. That's about how much has to go [F043]. And don't scratch it, because every scratch can end up in the picture [F079].
 
 ### B05.03 · "That can't be done"
 > where: a meeting room high above Tokyo at night, a long table; then a clean corridor, 2009
@@ -218,7 +218,7 @@ NARRATOR (tension, relaunch): So Sony has a better eye. And the next big idea wi
 > sound: a lift going down, a ding
 
 NARRATOR (calm): His name's Taku Umebayashi. He's designed plenty of chips, and in 2008, he's just joined the team [F047].
-NARRATOR (irony): So his boss gives him an easy one. It has to do more. It can't get bigger. And it can't cost more [F048].
+NARRATOR (irony): His boss gives him an easy one. It has to do more. It can't get bigger. And it can't cost more [F048].
 NARRATOR (calm): Look at the roof again. Half of it is buckets. The other half is the office, where they do the sums. And the bigger the roof, the more every chip costs [F088].
 NARRATOR (question, relaunch): So where do you put the office?
 NARRATOR (reveal): In the basement! Buckets on top, office underneath. On his drawing, the chip shrinks to almost half [F049].
@@ -286,10 +286,10 @@ NARRATOR (tension): It's running flat out, and it isn't moving. And all around i
 > sound: a drop, three steps, a click, click, click
 
 NARRATOR (tension): In the year to March 2015, the phone business loses about two billion dollars [F069]. Most of that's on paper: Sony admits the business is worth less than it thought [F007].
-NARRATOR (calm): So it stops chasing size [F074]. And down it goes. Thirty-nine million [F001]. Fifteen [F083]. Three [F002].
+NARRATOR (calm): Sony stops chasing size [F074]. And down it goes. Thirty-nine million [F001]. Fifteen [F083]. Three [F002].
 NARRATOR (calm): Line up thirteen of those phones. Now switch off twelve. That's what's left after six years [F068].
 NARRATOR (calm): It still makes them today [F012]. But the war's lost.
-NARRATOR (question, relaunch): And the eye in the basement? Well, all that time, somebody had been ringing the bell.
+NARRATOR (question, relaunch): And the eye business downstairs? All that time, customers had been ringing the bell.
 ## S08 · H · The name under the chip
 
 ### B08.01 · Infrared
@@ -306,10 +306,10 @@ NARRATOR (question, relaunch): And the eye in the basement? Well, all that time,
 
 NARRATOR (calm): October 2011 [F022]. A lab opens an iPhone 4S, and puts its camera chip under an infrared microscope [F022]. And there, below the surface, there's a name. Sony [F022].
 NARRATOR (irony): Apple usually doesn't tell you who makes its parts [F021].
-NARRATOR (calm): So for years, it's an open secret. Then in December 2022 [F020], Apple's boss, Tim Cook, visits the factory in Japan, and says it out loud [F020].
+NARRATOR (calm): For years, it's an open secret. Then in December 2022 [F020], Apple's boss, Tim Cook, visits the factory in Japan, and says it out loud [F020].
 NARRATOR (calm): "We've been partnering with Sony for over a decade to create the world's leading camera sensors for iPhone [F020]."
 NARRATOR (calm): And Apple wasn't the only one. Remember the Xperia Z? By Sony's own account, its eye got so much praise that more and more phone makers wanted one [F058].
-NARRATOR (irony): So Sony's phone was a great advert. For everybody else's phones.
+NARRATOR (irony): Sony's phone was a great advert. For the eye inside it.
 
 ### B08.02 · The house
 > where: a two-storey house cut open: upstairs a flooded phone shop, downstairs the Eye's workshop, warm light
@@ -322,7 +322,7 @@ NARRATOR (irony): So Sony's phone was a great advert. For everybody else's phone
 > show: a scale: on the left the bag "phones, worst year: 2 billion lost" [F069], on the right "sensors, last year: 2.4 billion earned" [F070]; the scale tips to the right; small labels "year to March 2015", "year to March 2026, operating profit", "Yole Group estimate, 2025" [F018]
 > sound: water dripping upstairs, coins downstairs
 
-NARRATOR (reveal): So Sony lost the part you can see. It kept the part that sees.
+NARRATOR (reveal): Sony lost the part you can see. It kept the part that sees.
 NARRATOR (calm): Today, out of all the money spent on these chips in the world, about half goes to Sony [F018].
 NARRATOR (calm): Remember the two billion lost on phones, in that one bad year [F069]? In the year to March 2026, the sensor business made two point four billion [F070]. Its best year ever [F016].
 NARRATOR (tension, relaunch): But downstairs, people have started to whisper. One of the big customers may be looking around.
@@ -343,7 +343,7 @@ NARRATOR (tension, relaunch): But downstairs, people have started to whisper. On
 NARRATOR (tension): November 2026 [F061]. Sony presents its results, and an analyst brings up one big customer. It buys these chips only from Sony. But from next April, the analyst understands, it'll buy from somebody else too [F061].
 NARRATOR (calm): Sony doesn't name anybody. It just says that using several suppliers is, quote:
 NARRATOR (calm): "A standard business practice that we need to anticipate [F062]."
-NARRATOR (calm): So who's the customer? We don't know. But something's going on in Texas. Apple says it's working with Samsung there, on a new way of making chips [F059]. A Korean site reports that they're eyes for the iPhone. Neither company has confirmed it [F060].
+NARRATOR (calm): Who's the customer? We don't know. But something's going on in Texas. Apple says it's working with Samsung there, on a new way of making chips [F059]. A Korean site reports that they're eyes for the iPhone. Neither company has confirmed it [F060].
 NARRATOR (irony): Samsung. The one with a Sony eye behind its own long zoom [F024].
 
 ### B09.02 · The next roof
@@ -358,7 +358,7 @@ NARRATOR (irony): Samsung. The one with a Sony eye behind its own long zoom [F02
 
 NARRATOR (question): So what's Sony doing about it? Well, it had already made a move.
 NARRATOR (calm): In August, it signed with TSMC, the giant chipmaker, to build the next eyes together, in Japan [F063]. If regulators agree, Sony stays in control [F065].
-NARRATOR (calm): It plans to put in about three billion dollars, in cash and in buildings, step by step [F089]. The sensors' best year ever brought in less than that [F070].
+NARRATOR (calm): It plans to put in about three billion dollars, in cash and in buildings, step by step [F089]. Even in its best year ever, the sensor business made less than that [F070].
 NARRATOR (tension, relaunch): But those eyes aren't expected before 2029 [F063]. And Samsung already knows how to stack an eye [F085].
 ## S10 · J · The answer
 
