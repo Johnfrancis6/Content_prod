@@ -2,9 +2,13 @@ seconds	scene	sound
 0.35	S01	hinge
 1.50	S01	blink
 6.42	S01	soft ping
+8.28	S01	card pop
 10.74	S01	tumble
 12.97	S01	last bounce
+14.88	S01	card pop
 17.69	S01	hinge
+19.96	S01	spot on
+27.51	S01	blink
 30.99	S02	birds
 37.33	S02	stone tap
 41.86	S02	cta pop
@@ -12,72 +16,119 @@ seconds	scene	sound
 45.26	S02	cta click
 47.20	S02	tape hum
 51.70	S02	rattle
+54.91	S02	tape hum
 59.90	S02	blink
 64.23	S02	sixty-four ticks
 66.17	S02	shimmer
+67.65	S02	card pop
+70.55	S02	screen on
 77.42	S02	doors
 77.84	S02	doors
 78.26	S02	doors
 78.68	S02	doors
+84.53	S02	set down
+90.91	S02	paper stack
 92.93	S02	paper stack
+93.87	S02	card pop
+98.28	S02	cabin chime
 101.34	S02	jet engines
 104.66	S02	wind
+109.39	S02	birds
 116.13	S02	stone tap
 119.16	S02	coins
+122.64	S02	label tick
+124.02	S02	coins
 126.62	S02	far thunder
+131.89	S03	bucket clanks
 134.56	S03	rain burst
 136.24	S03	drips
 141.06	S03	brick scrape
+149.30	S03	drips
+150.34	S03	spot on
+151.34	S03	two pops
 152.82	S03	drip
 153.82	S03	dull tap
 161.25	S03	water pass
 162.49	S03	water pass
 163.73	S03	water pass
+166.21	S03	water pass
+168.61	S03	wood tap
 172.41	S03	film camera
 175.15	S03	rulers
 178.25	S03	fast ticks
 180.86	S03	paper
 183.40	S03	static
+184.64	S03	neon
+188.83	S03	fast ticks
+191.31	S03	coin
 192.71	S04	crowd
+198.13	S04	papers up
 202.49	S04	sign turns
 206.31	S04	lights on
+209.00	S04	water pass
+213.72	S04	label tick
 215.92	S04	wind
 217.66	S04	torch click
+222.42	S04	soft ping
 228.22	S05	wire twang
 228.63	S05	wire twang
 232.43	S05	drops on metal
 235.27	S05	drops on metal
+239.05	S05	chalk
 241.38	S05	chalk
 247.04	S05	great creak
 251.22	S05	clear rain
 253.64	S05	chalk
 258.00	S05	night crickets
+264.01	S05	set down
 267.75	S05	static
+270.29	S05	drips
+273.07	S05	earth slide
 275.05	S05	earth thud
+279.46	S05	card pop
 281.56	S05	wood plane
 282.66	S05	wood plane
 287.08	S05	scratch
 290.85	S05	room tone
+295.79	S05	label tick
+299.27	S05	chair creak
+305.33	S05	chair creak
 308.13	S05	stamp
 309.23	S05	ticks
 311.62	S05	blink
 317.50	S05	bright note
+323.68	S05	card pop
+324.68	S05	card pop
 326.38	S05	pen drop
 330.88	S05	lift ding
 335.45	S06	office morning
+335.50	S06	box down
 341.88	S06	paper
+344.26	S06	pen line
+345.46	S06	pen line
+347.10	S06	pen line
+349.57	S06	card pop
+351.06	S06	card pop
 352.83	S06	adding machine
+353.85	S06	pen line
+355.58	S06	label tick
 360.57	S06	deep thud
 364.17	S06	paper cut
+368.19	S06	soft turn
 372.27	S06	stadium crowd
+373.51	S06	card pop
 376.21	S06	soft thud
+377.47	S06	pen line
 381.10	S06	pen crosses
 383.82	S06	stamp
 385.38	S06	fridge hum
 388.48	S06	cup rattle
+391.49	S06	label tick
+395.34	S06	label tick
 396.60	S06	screen on
 399.69	S06	small cheer
 403.00	S06	telephone blips
+405.07	S06	set down
 409.09	S06	whoosh
 410.91	S06	sparkles
 413.80	S06	cta pop
@@ -86,20 +137,26 @@ seconds	scene	sound
 416.30	S06	cta blips
 420.36	S06	hammer
 423.30	S06	digging
+424.44	S06	digging
 429.62	S06	war drum
 431.06	S07	stadium roar
+435.96	S07	small cheer
 437.38	S07	coins
+438.08	S07	card pop
 442.20	S07	flap board
 447.09	S07	dull tap
 448.86	S07	running steps
 451.74	S07	whooshes
+456.35	S07	paper
 460.10	S07	paper slam
 462.72	S07	stamp
 468.55	S07	cable
+469.89	S07	card pop
 471.26	S07	lift drop
 472.34	S07	crash
 475.83	S07	twelve switches
 479.76	S07	wind
+481.50	S07	flag flap
 486.36	S07	door bell
 487.06	S07	door bell
 490.08	S08	phone pried open
@@ -107,32 +164,61 @@ seconds	scene	sound
 498.34	S08	low hit
 500.72	S08	drawer locked
 504.17	S08	hall crowd
+505.11	S08	card pop
 511.81	S08	phone buzz
+512.59	S08	key tick
+514.23	S08	key tick
+515.23	S08	key tick
+517.76	S08	set down
+520.06	S08	blink
 524.54	S08	many steps
 527.14	S08	neon
 531.94	S08	sand
+533.54	S08	soft ping
 539.17	S08	coins
+541.37	S08	set down
+542.32	S08	label tick
 549.08	S08	balance creak
 549.58	S08	coins
 553.27	S08	whispers
+555.41	S08	spot on
 558.49	S09	conference room
+561.87	S09	label tick
+564.25	S09	rope
 569.51	S09	rope
 575.84	S09	glass door
+577.08	S09	key tick
 579.84	S09	dry wind
+583.40	S09	card pop
+584.28	S09	card pop
+587.06	S09	label tick
 588.44	S09	tarpaulin
+594.17	S09	blink
 596.74	S09	building site
+602.61	S09	soft turn
+608.89	S09	building site
 611.43	S09	coins
+612.15	S09	label tick
 616.33	S09	coins
+621.49	S09	card pop
 623.89	S09	heavy steps
 629.48	S10	blinks
 634.97	S10	window light
 637.70	S10	window light
 639.83	S10	window light
+641.13	S10	box down
 645.98	S10	market
+647.94	S10	many steps
+650.44	S10	many steps
 652.30	S10	coins
 655.83	S10	five clicks
+658.30	S10	four taps
+660.20	S10	label tick
+661.24	S10	ladder
 663.58	S10	ladder
 665.89	S10	evening crickets
+667.47	S10	blink
+674.84	S10	soft turn
 678.62	S10	soft turn
 680.94	S10	blink
 685.22	S10	wood tap

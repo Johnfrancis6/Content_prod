@@ -1,21 +1,21 @@
 [
  {
   "path": "00_PUBLISH/010-sony-sensor_final.mp4",
-  "sha256": "40e071ad8079d2511eb6c5d32fa38422f868298c14a94fe05c57148d62b84945",
+  "sha256": "82a75a6c667c01978949e788a3cc47ae1ed00b8375b25390cd533222e447bb39",
   "drive_id": "1OrJaBACEmg1ooiPqml6M9vNZPwWKoSBG",
   "added": "2026-12-27",
   "by": "agent, code of the repository"
  },
  {
   "path": "00_PUBLISH/audio_fr.m4a",
-  "sha256": "a763f349a9a208c6e0807830adffe4e90d69a3a04f636615b28343e11f109f40",
+  "sha256": "887ad9217d5a0164775d82324e930d679e9d1d4cea6a5c29f29b0bf3cddc9f79",
   "drive_id": "17Y6m_tBADYy7PUeqt-OMGcfdBYmI2J-X",
   "added": "2026-12-27",
   "by": "final_mix.py"
  },
  {
   "path": "00_PUBLISH/audio_fr.wav",
-  "sha256": "71d1d642d895889ecd4a6ce027495e0c503eaba14e4296f4c485d1410087ac30",
+  "sha256": "242ab368c7e5c7740cafae5cc31c5f843c12e7a77537becd2561745ca592b3dd",
   "drive_id": "132GXisxAoAoCv-NcRiMBuyK3x1oKuHCz",
   "added": "2026-12-27",
   "by": "final_mix.py"
@@ -1772,7 +1772,7 @@
  },
  {
   "path": "06_sound/final_en.wav",
-  "sha256": "0b8d6b8e1d3f9abd32e682c91c990fd49f7bbb9d1a69409a073413111b292f55",
+  "sha256": "c93372f0d1bde9e49ab7a399179c6d5a6823ce9d09134aab166b1771aabf2bcf",
   "drive_id": "1mdgaANIb9Ulc1gVk2Q2o0d5WLybd63qJ",
   "added": "2026-12-27",
   "by": "agent, code of the repository"

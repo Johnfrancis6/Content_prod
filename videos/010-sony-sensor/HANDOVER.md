@@ -7,12 +7,12 @@ One session goes from block A to V4. Franco approved only the subject (N0001) an
 - C: script v3 (105 lines, 10 scenes), fact-check, hook test, Braintrust, judge applied; French text; pauses `04_audio/timing.txt`.
 - D, voice: English voice assembled (11:33), real `words.json`.
 - D, picture: ten scenes, four 3D passages wired, E7 pass, two independent reviews applied (D-144, E3).
-- D, sound: English mix done (-14.3 LUFS, E8 pass).
+- D, sound: English mix done (-14.3 LUFS, E8 pass). Completed after D-145: 143 to 229 cues (188 to 289 effects), `src/v010/cues.ts`, N0022; same picture, voice and timing.
 - D, French: 105 lines, track placed and mixed, `subtitles_fr.srt`.
 - D, package: `07_publish/` complete; clearance 11/11.
 
 ## Finished, waiting for V4
-- Film 11:41, 1080p, -14.7 LUFS, true peak -1.7 dBTP: Drive `00_PUBLISH/010-sony-sensor_final.mp4` (id 1OrJaBACEmg1ooiPqml6M9vNZPwWKoSBG), with thumbnails, titles, description, sources, subtitles EN/FR, French audio, upload guide.
+- Film 11:41, 1080p, -14.7 LUFS, true peak -1.4 dBTP: Drive `00_PUBLISH/010-sony-sensor_final.mp4` (id 1OrJaBACEmg1ooiPqml6M9vNZPwWKoSBG), with thumbnails, titles, description, sources, subtitles EN/FR, French audio, upload guide.
 - Second judge: 4.1/5 average (`02_story/judge.md`). Clearance 11/11. One session, no false start.
 
 ## Next

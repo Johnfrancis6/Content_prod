@@ -292,5 +292,19 @@
   "target": "independent picture reviews (D-144, E3)",
   "problem": "Framing and places against 009; every text on screen against facts.json",
   "resolution": "010 judged better than 009 on framing, clearly better on places. No wrong figure; 9 wordings and a dozen framings corrected. Left: a few signs cut for an instant while the camera moves."
+ },
+ {
+  "id": "N0022",
+  "stage": "review",
+  "author": "producer",
+  "to": "producer",
+  "severity": "major",
+  "status": "closed",
+  "evidence": "05_production/sound_events.tsv",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "sound effects (D-145)",
+  "problem": "47 stretches over 6 s without an effect; cards, labels, writing and objects put down were silent",
+  "resolution": "143 to 229 cues (188 to 289 effects with repeats), added in system/remotion/src/v010/cues.ts; soft families: cards, labels, writing, things set down. Measured: every effect at least 6 dB (A-weighted) above music and ambience; Whisper still hears every line. Same effects on the French track. Silent on purpose, 17 stretches, 9.2 s at most: end screen (calm); 2:21 and 2:34 (the dry chimney from above, one little man: holds); 0:31 and 1:49 (mourning); the others (6 to 7.6 s) are talk or camera moves where nothing new appears."
  }
 ]

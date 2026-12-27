@@ -37,7 +37,7 @@
    "status": "pass",
    "note": "",
    "evidence": [
-    "82 assets checked against channel/licences.json",
+    "84 assets checked against channel/licences.json",
     "voices: reference clips brought by Franco, cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision (003 N0061); no voice imitates a real person: quotes are read by the channel's narrator"
    ]
   },
@@ -61,7 +61,7 @@
    "check": "Final mix loudness (bible §7: -14 LUFS, true peak < -1 dBTP)",
    "status": "pass",
    "evidence": [
-    "measured -14.7 LUFS, -1.7 dBTP (06_sound/mix.json or measured.json)"
+    "measured -14.7 LUFS, -1.4 dBTP (06_sound/mix.json or measured.json)"
    ]
   },
   {

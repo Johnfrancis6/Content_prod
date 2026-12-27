@@ -34,7 +34,8 @@ PART = {'ROOM': (2, 60), 'HALL': (2, 98), 'COURT': (10, 90), 'MURMUR': (6, 30), 
 NEW = {**dict.fromkeys(('HANGAR', 'KITCHEN', 'WORKSHOP', 'CABIN'), 'new'), **dict.fromkeys(('CITYN', 'WINDA', 'NIGHT', 'CRICKET', 'STADIUM', 'OFFICE', 'SEA', 'SITE'), 'n10')}  # the others in amb/
 LIC = {'1_calm': 'LIC-MUS-0001', '2_poised': 'LIC-MUS-0002', '3_playful': 'LIC-MUS-0003', '3_playful_alt': 'LIC-MUS-0004', '6_energy': 'LIC-MUS-0005', 'BELL': 'LIC-FS-0052', 'BILLS': 'LIC-FS-0024', 'BIRDS': 'LIC-OV-0011', 'BOOM': 'LIC-FS-0034', 'BREAKER': 'LIC-FS-0028', 'BUZZ': 'LIC-FS-0097', 'CABIN': 'LIC-FS-0083', 'CHAIR': 'LIC-FS-0063', 'CHEER': 'LIC-FS-0022', 'CHEW': 'LIC-FS-0045', 'CITYN': 'LIC-FS-0105', 'CLICK': 'LIC-FS-0043', 'CLUCK': 'LIC-FS-0085', 'CLUCK2': 'LIC-FS-0086', 'COIN': 'LIC-FS-0027', 'CORK': 'LIC-FS-0056', 'COURT': 'LIC-FS-0020', 'CRICKET': 'LIC-FS-0094', 'DOOR': 'LIC-FS-0029', 'DRIP': 'LIC-FS-0005', 'FIREW': 'LIC-FS-0035', 'HAIL': 'LIC-FS-0079', 'HAILA': 'LIC-FS-0080', 'HALL': 'LIC-FS-0074', 'HAMMER': 'LIC-FS-0064', 'HANGAR': 'LIC-FS-0089', 'JET': 'LIC-FS-0077', 'KETTLE': 'LIC-FS-0057', 'KEYS': 'LIC-FS-0048', 'KITCHEN': 'LIC-FS-0084', 'LID': 'LIC-FS-0065', 'METALDROP': 'LIC-FS-0108', 'MURMUR': 'LIC-OV-0060', 'NIGHT': 'LIC-FS-0109', 'OFFICE': 'LIC-FS-0107', 'PAGE': 'LIC-FS-0037', 'PASS': 'LIC-FS-0078', 'PING': 'LIC-FS-0033', 'PLANE': 'LIC-FS-0099', 'PLATES': 'LIC-FS-0032', 'POP': 'LIC-FS-0003', 'PROJ': 'LIC-FS-0095', 'RAIN': 'LIC-FS-0018', 'RATCHET': 'LIC-FS-0088', 'ROLL': 'LIC-FS-0059', 'ROOM': 'LIC-FS-0073', 'SCRATCH': 'LIC-FS-0040', 'SCRIBBLE': 'LIC-FS-0050', 'SEA': 'LIC-FS-0101', 'SHOVEL': 'LIC-FS-0036', 'SITE': 'LIC-FS-0103', 'SLAM': 'LIC-FS-0054', 'SLIDE': 'LIC-FS-0062', 'STADIUM': 'LIC-FS-0096', 'STAMP': 'LIC-OV-0004', 'STAMPEDE': 'LIC-FS-0030', 'STATIC': 'LIC-FS-0100', 'STEPS': 'LIC-FS-0051', 'STRETCH': 'LIC-FS-0038', 'STRETCHS': 'LIC-FS-0039', 'SUITCASE': 'LIC-FS-0060', 'SWITCH': 'LIC-FS-0055', 'THUMP': 'LIC-FS-0087', 'THUNDER': 'LIC-FS-0081', 'TILL': 'LIC-FS-0026', 'TREAD': 'LIC-FS-0104', 'TYPE': 'LIC-FS-0049', 'WALKCROWD': 'LIC-FS-0061', 'WATER': 'LIC-FS-0098', 'WHISPER': 'LIC-FS-0106', 'WHOOSH': 'LIC-FS-0001', 'WIND': 'LIC-FS-0047', 'WINDA': 'LIC-FS-0102', 'WORKSHOP': 'LIC-FS-0082', 'ZIP': 'LIC-FS-0066', 'blips': 'LIC-CTA-0004', 'c1': 'LIC-CTA-0006', 'click': 'LIC-CTA-0001', 'ding': 'LIC-CTA-0002', 'pop': 'LIC-CTA-0005', 'swoosh': 'LIC-CTA-0003'}
 OFF = {}
-G, C, H = -21., -17., -13.  # peak dBFS: gestures, comic and calls, hits
+G, C, H = -19., -17., -13.  # peak dBFS: gestures (up 2 dB, D-145: never under -20 for a contact), comic and calls, hits
+ABOVE, CAP = 8., -14.  # D-145: an effect stands 8 dB (A-weighted) above music + ambience at its place; a lift never goes over this peak
 CUES = {  # cue: file, peak, length (s), repeats (s)
  'hinge': ('sfx/LID', G, .6), 'blink': ('cta/pop', C, .4), 'blinks': ('cta/pop', C, .4, (0, .18, .36)), 'soft ping': ('sfx/PING', C, .9), 'tumble': ('sfx/SUITCASE', G, .5, (0, .45, .9, 1.35)), 'last bounce': ('new/THUMP', C, .8), 'birds': ('amb/BIRDS', G-4, 3.), 'stone tap': ('new/THUMP', G, .5), 'tape hum': ('sfx/KETTLE', G-3, 1.5), 'rattle': ('sfx/PLATES', G-2, 1.4),
  'sixty-four ticks': ('sfx/TYPE', G, 1.4), 'shimmer': ('sfx/PING', G, 1.2, (0, .35)), 'doors': ('sfx/DOOR', G, .7), 'paper stack': ('sfx/BILLS', G, 1.4), 'jet engines': ('new/PASS', G-1, 5.), 'wind': ('sfx/WIND', G-3, 2.5), 'coins': ('sfx/COIN', G, .7, (0, .4)), 'far thunder': ('new/THUNDER', G+2, 3.5), 'rain burst': ('new/HAIL', G+1, 1.6), 'drips': ('sfx/DRIP', G, .8, (0, .7)), 'brick scrape': ('sfx/SHOVEL', C, 1.),
@@ -45,6 +46,9 @@ CUES = {  # cue: file, peak, length (s), repeats (s)
  'hammer': ('sfx/HAMMER', G, .5, (0, .52, 1.04)), 'digging': ('sfx/SHOVEL', G, 1., (0, 1.05)), 'war drum': ('sfx/BOOM', H, 1.4, (0, .55)), 'flap board': ('sfx/TYPE', G, 1.2), 'running steps': ('n10/TREAD', G-1, 4.), 'whooshes': ('sfx/WHOOSH', G, .6, (0, .7, 1.4)), 'cable': ('sfx/STRETCH', G, .7), 'lift drop': ('sfx/ROLL', G, .9), 'crash': ('sfx/SLAM', H, 1.2), 'twelve switches': ('sfx/SWITCH', G, .3, tuple(round(.09*i, 2) for i in range(12))),
  'door bell': ('sfx/BELL', C, .7), 'phone pried open': ('sfx/CLICK', G, .3), 'glass tap': ('sfx/PLATES', G, .4), 'low hit': ('sfx/BOOM', H, 1.5), 'drawer locked': ('sfx/KEYS', G, .7), 'phone buzz': ('n10/BUZZ', G, .9), 'neon': ('sfx/BREAKER', G, .6), 'sand': ('sfx/SHOVEL', G, 1.2), 'balance creak': ('sfx/STRETCHS', C, .7), 'whispers': ('n10/WHISPER', G-1, 4.), 'rope': ('sfx/ZIP', G, .9), 'glass door': ('sfx/DOOR', G, .8), 'dry wind': ('sfx/WIND', G-2, 2.5), 'tarpaulin': ('sfx/PAGE', C, .7),
  'building site': ('n10/SITE', G-4, 4.), 'heavy steps': ('new/THUMP', C, .6, (0, .4, .8)), 'window light': ('sfx/SWITCH', G+2, .4), 'five clicks': ('sfx/CLICK', G, .3, (0, .1, .2, .3, .4)), 'ladder': ('sfx/STEPS', G, 1.4), 'soft turn': ('sfx/WHOOSH', G, .6), 'wood tap': ('sfx/HAMMER', G, .4),
+ # D-145, soft families: cards pop (POP), small labels tick (CLICK), writing (SCRIBBLE, TYPE on a screen), things set down (THUMP, LID)
+ 'card pop': ('sfx/POP', C, .3), 'two pops': ('sfx/POP', C, .3, (0, .2)), 'label tick': ('sfx/CLICK', G, .25), 'pen line': ('sfx/SCRIBBLE', G, .45), 'key tick': ('sfx/TYPE', G, .4), 'set down': ('new/THUMP', G, .4), 'box down': ('new/THUMP', C, .6), 'four taps': ('new/THUMP', G, .3, (0, .5, 1., 1.5)), 'bucket clanks': ('sfx/LID', G, .4, (0, .3, .6)),
+ 'spot on': ('sfx/SWITCH', C, .4), 'cabin chime': ('sfx/BELL', G, .9), 'coin': ('sfx/COIN', C, .7), 'papers up': ('sfx/PAGE', C, .6), 'earth slide': ('sfx/SHOVEL', G, 1.1), 'chair creak': ('sfx/CHAIR', G, .7), 'flag flap': ('sfx/PAGE', G, .7),
  'cta pop': ('cta/pop', C, .5), 'cta click': ('cta/click', C, .4), 'cta swoosh': ('cta/swoosh', C, .7), 'cta blips': ('cta/blips', C, .8), 'cta bell': ('cta/ding', C, .9)}
 
 
@@ -83,7 +87,10 @@ def main(d, out, voice_file='voice.wav'):
         seg[:fi] *= np.linspace(0, 1, fi)[:, None]; seg[-o:] *= np.linspace(1, 0, o)[:, None]; i = int(a*SR); seg = seg[:n-i]
         mix[i:i+len(seg)] += seg*env[i:i+len(seg), None]
         plan.append({'id': '', 'layer': 'music', 'sound': name, 'at': a, 'end': b, 'rel': BED+16, 'action': 'story turn', 'want': name[2:]})
-    none, done, seen = [], 0, {}
+    none, done, seen, over, bed = [], 0, {}, [], mix-voice  # bed = music + ambience, to measure each effect against it (D-145)
+    def ear(x):  # A-weighted, as the ear hears it: a small click against a bass line
+        f = np.maximum(np.fft.rfftfreq(len(x), 1/SR), 1.)**2; g = 1.2589*12194.**2*f**2/((f+20.6**2)*np.sqrt((f+107.7**2)*(f+737.9**2))*(f+12194.**2)); return np.fft.irfft(np.fft.rfft(x.mean(1))*g, len(x))**2
+    top = lambda x: 10*np.log10(max(np.convolve(ear(x), np.ones(960)/960, 'valid').max(), 1e-12))  # loudest 20 ms
     for row in (HERE.parent/'05_production/sound_events.tsv').read_text().splitlines()[1:]:
         t, _, what = row.split('\t'); hit = CUES.get(what)
         if not hit: none.append(what); continue
@@ -92,7 +99,11 @@ def main(d, out, voice_file='voice.wav'):
         plan.append({'id': '', 'layer': 'sfx', 'sound': name.split('/')[-1], 'at': float(t), 'end': round(float(t)+length, 2), 'rel': peak, 'action': what, 'want': what}); y0 = y
         for q in (hit[3] if len(hit) > 3 else (0,)):
             k = seen[name] = seen.get(name, -1)+1; sp = 1+(0, .035, -.03, .055, -.05)[k % 5]*(not name.startswith('cta')); y = np.stack([np.interp(np.arange(0, len(y0)-1, sp), np.arange(len(y0)), y0[:, c]) for c in (0, 1)], 1)  # never identical twice in a row
-            i = int((float(t)+q)*SR); z = y[:max(0, n-i)]; mix[i:i+len(z)] += z; done += 1
+            i = int((float(t)+q)*SR); z = y[:max(0, n-i)]; up = top(z)-10*np.log10(max(ear(bed[i:i+max(len(z), 9600)]).mean(), 1e-12))
+            if up < ABOVE: g = min(ABOVE-up, max(0., CAP-peak)); z = z*10**(g/20); up += g  # too close to the music: lifted, never above CAP
+            if up < ABOVE-.01:  # still close: music and ambience step back for the length of the effect, 7 dB at most
+                dip = min(7., ABOVE-up); up += dip; r = int(.15*SR); a0 = max(0, i-r); e = np.convolve(np.pad(np.ones(len(z)), r), np.hanning(r)/np.hanning(r).sum(), 'same')[r-(i-a0):]; q2 = mix[a0:a0+len(e)]; q2 -= bed[a0:a0+len(q2)]*(e[:len(q2)]*(1-10**(-dip/20)))[:, None]; bed[a0:a0+len(q2)] *= 1-(e[:len(q2)]*(1-10**(-dip/20)))[:, None]
+            over.append((up, float(t)+q, what)); mix[i:i+len(z)] += z; done += 1
     sf.write(str(d/'mix_raw.wav'), mix, SR, subtype='FLOAT')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(d/'mix_raw.wav'), '-af', 'volume=2dB,alimiter=limit=0.80:level=false', '-ar', str(SR), '-c:a', 'pcm_s16le', str(out)], check=True)
     if 'fr' not in voice_file:
@@ -100,6 +111,7 @@ def main(d, out, voice_file='voice.wav'):
         for e in sorted(plan, key=lambda e: e['at']): k = c[e['sound']] = c.get(e['sound'], 0)+1; e['id'] = re.sub(r'^[0-9]_', '', e['sound']).upper()+f'.{k}'; e['file'] = e['sound']; e['at'] = round(e['at'], 2); e['length'] = f"{e['end']-e['at']:.1f} s"; e['place'] = next(r['scene'] for r in reversed(json.loads((HERE.parent/'05_production/animatic.json').read_text())['shots']) if r['from'] <= e['at']+.01)
         (HERE/'sound.plan.json').write_text(json.dumps({'version': 1, 'scene': '010-sony-sensor, final picture', 'duration': round(n/SR, 2), 'voice': 'voice.wav', 'franco_folder': 'channel/music/', 'mix': {'attack_s': 0.15, 'release_s': 0.3, 'gap_min_s': 0.8, 'gap_lift_lu': LIFT, 'amb_duck_db': 0}, 'target': {'lufs': -14.0, 'tp': -1.0},
             'note_fr': 'Rien à fournir : tous les sons sont trouvés et placés. Le mixage est fait par final_mix.py.', 'sounds': {k: {'file': k, 'licence': LIC.get(k)} for k in sorted(c)}, 'events': sorted(plan, key=lambda e: e['at'])}, ensure_ascii=False, indent=1)+'\n')
+    o = sorted(over); print('effects above music + ambience, dB: least', round(o[0][0], 1), 'median', round(o[len(o)//2][0], 1), '; under 6 dB:', [(round(float(a), 1), round(b, 1), c) for a, b, c in o if a < 6])
     print(done, 'effects; no sound for:', sorted(set(none))); print('mix', lufs(out), 'LUFS')
 
 
