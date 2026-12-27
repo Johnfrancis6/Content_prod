@@ -239,7 +239,7 @@
  },
  {
   "id": "N0018",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -253,7 +253,7 @@
  },
  {
   "id": "N0019",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -267,7 +267,7 @@
  },
  {
   "id": "N0020",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -281,7 +281,7 @@
  },
  {
   "id": "N0021",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -295,7 +295,7 @@
  },
  {
   "id": "N0022",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -309,7 +309,7 @@
  },
  {
   "id": "N0023",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -323,7 +323,7 @@
  },
  {
   "id": "N0024",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -337,7 +337,7 @@
  },
  {
   "id": "N0025",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -351,7 +351,7 @@
  },
  {
   "id": "N0026",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -365,7 +365,7 @@
  },
  {
   "id": "N0027",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -379,7 +379,7 @@
  },
  {
   "id": "N0028",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -393,7 +393,7 @@
  },
  {
   "id": "N0029",
-  "stage": "script",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -407,7 +407,7 @@
  },
  {
   "id": "N0030",
-  "stage": "script",
+  "stage": "c1",
   "author": "producer",
   "to": "producer",
   "severity": "minor",

@@ -21,6 +21,7 @@ export const ProfileHead: React.FC<{def: CharacterDef; ex: Expr; blink: number; 
   // styles whose front drawing does not turn: their own side view
   const own = def.hair.style === 'receding' ? P('M80 204 Q62 112 124 78 Q160 62 200 78 Q178 112 182 152 Q158 160 150 214 Q108 228 80 204Z', def.hair.color, 6)
     : def.hair.style === 'long' ? P('M284 104 Q246 46 164 54 Q72 64 66 180 Q50 256 62 322 Q102 344 144 318 Q166 262 168 214 Q178 162 220 136 Q256 122 284 104Z', def.hair.color, 6)
+    : def.hair.style === 'curtains' ? <>{P('M300 128 Q290 44 194 44 Q80 48 70 158 Q64 218 92 252 Q126 256 148 232 Q144 200 160 174 Q200 160 226 124 Q262 136 300 128Z', def.hair.color, 6)}{L('M104 170 Q110 92 196 74 M140 186 Q150 128 214 100', 4.5, shade(def.hair.color, 1.7))}</>
     : def.hair.style === 'crop' ? P('M298 112 Q282 48 190 48 Q84 52 76 150 Q72 206 96 236 Q124 244 142 222 Q140 190 156 166 Q176 166 184 150 Q186 124 206 118 Q222 130 236 112 Q250 126 264 108 Q280 122 298 112Z', def.hair.color, 6)
     : def.hair.style === 'pixie' ? <>{P('M300 134 Q304 44 196 40 Q78 42 66 140 Q62 200 92 238 Q124 246 144 224 Q150 206 152 178 Q166 152 186 166 Q200 176 204 150 Q256 152 300 134Z', def.hair.color, 6)}{L('M94 150 Q120 78 206 72 M128 160 Q160 104 262 104', 4.5, shade(def.hair.color, 0.8))}</> : null;
   const ex0 = 274 + 4 * look, ey = FACE.eyeY;

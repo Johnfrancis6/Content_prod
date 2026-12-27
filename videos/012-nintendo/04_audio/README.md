@@ -1,1 +1,1 @@
-Owner: A4 (wd-sound): `lines.json`, `blocks.json`. WAV files in Drive `audio/`.
+English and French voice of 012: make_voice.py, timing.txt, lines.json, words.json. WAV files on Drive (media.json).

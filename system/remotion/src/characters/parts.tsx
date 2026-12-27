@@ -64,6 +64,8 @@ export const hairLayers = (style: HairStyle, c: string, accent = '#e63946'): {ba
         back: P('M74 176 Q54 40 200 44 Q346 40 326 176 Q350 250 338 322 Q310 344 280 318 L276 190 L124 190 L120 318 Q90 344 62 322 Q50 250 74 176Z', c, 6),
         front: <>{P('M76 196 Q66 54 206 50 Q334 54 324 196 Q318 146 288 122 Q246 104 222 76 Q188 116 132 126 Q92 146 76 196Z', c, 6)}{L('M222 76 Q216 62 206 54 M108 122 Q132 84 184 76 M250 84 Q290 96 306 132', 4.5, shade(c, 1.5))}</>,
       };
+    case 'curtains': // thick straight hair, middle part, falling on both sides (Satoru Iwata, 012)
+      return {front: <>{P('M78 206 Q56 92 116 58 Q156 34 200 48 Q246 32 288 60 Q344 96 322 206 Q312 200 308 176 Q304 132 268 108 Q226 92 204 64 Q178 98 134 112 Q98 132 94 178 Q90 200 78 206Z', c, 6)}{L('M202 64 Q200 54 200 48 M112 104 Q138 74 184 68 M222 68 Q268 80 294 116 M96 140 Q104 118 122 106', 4.5, shade(c, 1.7))}</>};
     case 'crop': // short hair, fringe in small uneven locks (Kinoshita, Fouquet; 007)
       return {front: <>{P('M82 176 Q70 96 112 68 Q150 38 214 46 Q300 46 318 108 Q324 140 318 176 Q308 160 304 134 Q290 128 280 106 Q264 122 246 102 Q232 120 212 100 Q196 118 176 100 Q160 120 142 104 Q128 126 106 122 Q98 150 82 176Z', c, 6)}{L('M130 84 Q172 58 222 64 M196 82 Q244 64 288 88', 4.5, shade(c, 1.6))}</>};
     case 'pixie': // short, full on top, fringe swept to the viewer's left over the brow (Robyn Denholm, 008)
