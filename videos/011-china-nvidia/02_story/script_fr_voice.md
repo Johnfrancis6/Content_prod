@@ -1,0 +1,94 @@
+# 011: French voice text (D-138): one entry per line of script.json
+
+- `L01.01.01` (accroche) Un technicien chauffe une pièce d'ordinateur jusqu'à faire fondre le métal. Il garde un tout petit bloc. Le processeur ? Directement à la poubelle.
+- `L01.02.01` (tension) Selon la presse, ça se passe en Chine. Et la Chine ne manque pas de puces Nvidia. Plus de six cent mille y ont été livrées rien qu'au premier semestre 2026.
+- `L01.03.01` (question) Alors pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ? Que lui manque-t-il ?
+- `L01.03.02` (question) Et qui jette le processeur ?
+- `L02.01.01` (calme) Pour comprendre son geste, il faut une cuisine. La vôtre. Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.
+- `L02.01.02` (calme) C'est une puce Nvidia. Un fourneau pour l'intelligence artificielle. On y verse des nombres, des montagnes de nombres. Il les cuit, très vite. Et il en sort un chatbot.
+- `L02.01.03` (question) Vous voulez fabriquer le même. Alors, vous prenez un tournevis.
+- `L02.01.04` (ironie · voix aiguë) Abonnez-vous, juste ici ! On démonte les géants, pour voir comment ils marchent.
+- `L02.02.01` (calme) Vous retirez toutes les vis. Vous regardez partout. Et il n'y a aucun secret. Personne n'a caché de cristal magique au fond.
+- `L02.02.02` (révélation) Vous pourriez même construire le vôtre. La Chine l'a fait, au début avec des pièces étrangères. Huawei, le géant du téléphone, en fabrique un.
+- `L02.02.03` (calme) Il est plus lent. Sur le papier, sa meilleure puce fait environ la moitié du travail de celle que Nvidia a lancée en 2022. Le fondateur de Huawei ne s'en cache pas :
+- `L02.02.04` (calme · voix aiguë) « Nous avons encore une génération de retard sur la performance d'une puce seule. »
+- `L02.02.05` (ironie) Bon. Le dîner sera un peu en retard. Ça reste un dîner.
+- `L02.03.01` (tension) Alors, expliquez-moi ceci. En octobre 2026, selon Reuters, trois géants chinois de la tech ont commandé plus de trois millions de cartes graphiques Nvidia. Commandé, pas reçu. Nvidia ne peut pas tout leur promettre.
+- `L02.03.02` (ironie) Et ce ne sont même pas les gros fourneaux. L'Amérique bloque les meilleurs. Ceux-là, ce sont plutôt des réchauds de camping.
+- `L02.03.03` (question) Pourquoi faire la queue pour le réchaud du rival, quand il y a un gros fourneau fait à la maison ? En partie parce que Huawei n'en fabrique pas assez. Pour le reste, demandez au cuisinier.
+- `L03.01.01` (calme) Il a une recette qu'il connaît par cœur. Bouton de gauche sur sept. Attendre le clic. Puis mettre le beurre.
+- `L03.01.02` (calme) Il passe au nouveau fourneau. Le bouton est à droite. Il n'y a pas de sept. Et rien ne fait clic.
+- `L03.01.03` (ironie) Il trouve où est la flamme.
+- `L03.01.04` (calme) Ça, c'est le logiciel. Chaque IA est une recette, écrite pour un type de fourneau. Celles de Nvidia sont écrites avec un outil nommé CUDA, sorti en 2006. Aujourd'hui, Nvidia compte sept millions et demi de personnes qui cuisinent avec ses outils.
+- `L03.01.05` (révélation) Quand un nouveau cuisinier est bloqué, quelqu'un, quelque part, a déjà brûlé ce plat pour lui.
+- `L03.02.01` (calme) Et on ne peut pas juste déplacer le livre. Ce code ne tourne pas sur les puces de Huawei. Il faut en réécrire une bonne partie.
+- `L03.02.02` (question) Ça prend combien de temps ?
+- `L03.02.03` (calme) Un ingénieur donne un exemple. Pour un modèle au code ouvert, deux ou trois personnes, environ un mois. Pour un gros modèle au code fermé, dix personnes. Pendant plus de six mois. Prenez un sac de couchage.
+- `L03.02.04` (ironie) Et au bout de ces six mois, vous avez cuisiné exactement le même plat qu'avant.
+- `L03.03.01` (tension) Une cuisine a essayé pour de vrai. DeepSeek, le plus célèbre labo d'IA chinois. Selon le Financial Times, les autorités l'ont poussé à entraîner son modèle sur les puces de Huawei.
+- `L03.03.02` (calme) L'entraînement, c'est comme ça qu'une IA apprend. C'est un soufflé géant. Des milliers de fourneaux travaillent ensemble, des semaines. Si un seul lâche, on repart de la dernière sauvegarde.
+- `L03.03.03` (tension) Huawei envoie toute une équipe. Ils travaillent des mois. Et, selon le journal, ils n'arrivent jamais au bout d'un seul entraînement complet.
+- `L03.03.04` (révélation) Alors DeepSeek revient à Nvidia. À une puce plus faible, faite pour la Chine. Sur le papier, le meilleur fourneau de Huawei aurait dû la battre.
+- `L03.03.05` (question) Ce qui est écrit sur la boîte n'est donc pas ce qui se passe en cuisine. Il faut des fourneaux stables, et un livre qui les connaît. Mais disons que la Chine y arrive, page après page. Là, le cuisinier cherche le beurre.
+- `L04.01.01` (calme) Le frigo est au bout d'un très long couloir. Il court. Il rapporte un œuf. Il repart en courant.
+- `L04.01.02` (ironie) Pendant ce temps, le fourneau est à fond. Il cuit de l'air.
+- `L04.01.03` (calme) Les puces d'IA ont exactement ce problème. Elles calculent si vite qu'elles passent leur temps à attendre les prochains nombres, qui sortent de la mémoire.
+- `L04.01.04` (révélation) Alors, on déplace le frigo. On le colle au fourneau, on en fait une tour de tiroirs, et on en ouvre des milliers à la fois. C'est la mémoire à haute bande passante. Des puces de mémoire empilées, à quelques millimètres du processeur.
+- `L04.01.05` (calme) Nvidia l'achète à trois entreprises. Deux en Corée du Sud, une en Amérique.
+- `L04.02.01` (tension) En décembre 2024, Washington annonce que la Chine ne peut plus en acheter. Mais la porte reste ouverte quelques semaines.
+- `L04.02.02` (ironie) Vous avez déjà vu une liquidation avant fermeture.
+- `L04.02.03` (révélation) En un mois environ, Samsung à lui seul expédie près de sept millions de ces tours en Chine, estime un cabinet. Puis le rideau tombe.
+- `L04.02.04` (tension) Depuis, la Chine cuisine en partie sur ce stock. Et le reste devait s'épuiser en 2026. Alors, que fait-on quand personne ne veut vous vendre un frigo ?
+- `L04.03.01` (calme) Vous vous souvenez du technicien ? Selon The Information, la règle américaine regarde le processeur, pas la mémoire fixée dessus.
+- `L04.03.02` (ironie) Les contrebandiers prennent donc la meilleure mémoire possible. Et ils la fixent sur un très mauvais processeur.
+- `L04.03.03` (calme) La douane voit un fourneau minable. Allez, circulez. Il passerait dans une valise, ou un coffre de voiture. Ensuite, quelqu'un le chauffe, et décolle la mémoire. Le frigo que personne n'a le droit de vous vendre. Le mauvais fourneau part à la poubelle.
+- `L04.03.04` (révélation) Le processeur, c'était juste le papier cadeau.
+- `L04.03.05` (calme) Selon un courtier, une seule pièce est passée de quelques centaines de dollars à environ quatre mille, en un an.
+- `L04.04.01` (tension) C'est devenu si rare que Huawei aurait demandé un petit service à certains clients.
+- `L04.04.02` (ironie · voix aiguë) « Excellent choix, monsieur. Pourriez-vous apporter votre frigo ? »
+- `L04.04.03` (ironie) Encore faim ? Abonnez-vous, le prochain est au four.
+- `L04.04.04` (question) Pourquoi la Chine ne fabrique-t-elle pas ces frigos ? Elle le fait. Venez voir dans la poubelle.
+- `L05.01.01` (calme) Cette mémoire, c'est une pile de crêpes. Très fines, collées les unes sur les autres. Impossible de décoller la mauvaise. S'il y en a une de brûlée, on jette toute la pile.
+- `L05.01.02` (calme) Faites dix piles. SK Hynix, le champion coréen, en réussit environ sept.
+- `L05.01.03` (révélation) CXMT, le champion chinois, deux. Peut-être trois, disaient les sources de Reuters en octobre.
+- `L05.01.04` (calme) Faire une crêpe n'a rien de secret. Une pile parfaite, à chaque fois ? Il faut des années de pratique.
+- `L05.02.01` (question) Et le fourneau lui-même ?
+- `L05.02.02` (calme) Les puces sont découpées dans une feuille ronde, comme des biscuits. Disons que cinq miettes tombent sur la pâte. Vous coupez quatre biscuits géants. Une miette dans chacun. Poubelle.
+- `L05.02.03` (révélation) Même pâte, mêmes miettes. Mais coupez-en vingt petits, et vous en perdez cinq au plus. Vous en gardez quinze.
+- `L05.02.04` (calme) Plus la puce est grande, plus elle risque d'attraper une miette. Et la meilleure usine chinoise en a encore beaucoup. Huawei a donc fait ses nouvelles puces plus petites. Sans doute pour ça.
+- `L05.03.01` (tension) Il y a aussi une place vide dans l'atelier. Celle d'une machine d'ASML. La Chine l'a commandée. Elle n'est jamais venue. Une telle histoire qu'on en a fait un film entier.
+- `L05.03.02` (calme) Cette machine dessine les traits d'une puce, avec de la lumière. Des traits plus fins, plus de puce au même endroit. L'usine de la dernière puce Nvidia en met environ deux fois plus que la meilleure de Chine.
+- `L05.03.03` (question) Votre fourneau est donc plus petit, plus lent, et dur à fabriquer. Vous feriez quoi ? Vous en mettriez plus.
+- `L06.01.01` (tension) Et ça marche ! En 2025, Huawei relie trois cent quatre-vingt-quatre de ses puces. L'armoire de Nvidia en a soixante-douze.
+- `L06.01.02` (révélation) Ensemble, sur le papier, elles cuisent environ soixante-dix pour cent de plus.
+- `L06.01.03` (ironie) Avec environ quatre fois plus d'électricité. Mais la Chine en a beaucoup.
+- `L06.01.04` (question) Problème réglé ? C'était une salle contre une salle. Pour en remplir d'autres, il faut plus de fourneaux. Et chaque fourneau veut son frigo. C'est ce qui freine le plus la Chine. Comptons donc une année entière.
+- `L06.02.01` (calme) Faites-le avec moi. Pour chaque puce d'IA de Huawei cette année, combien Nvidia en fait-il ? Environ quatre, estime Epoch.
+- `L06.02.02` (calme) Et combien d'assiettes sert chacune, quand celle de Huawei en sert une ? Vous vous rappelez, la moitié ? C'était un fourneau de 2022. Face à un neuf, sur le papier, c'est environ sept.
+- `L06.02.03` (question) Donc, quatre fois sept ?
+- `L06.02.04` (révélation) Vingt-huit. Vingt-huit assiettes contre une. Avec les chiffres exacts, Epoch trouve environ vingt-cinq.
+- `L06.02.05` (calme) Epoch est un groupe de recherche, et c'est Nvidia pour le monde entier. Mais cela veut dire que cette année, Huawei produit moins de quatre pour cent de la puissance de calcul de Nvidia.
+- `L06.02.06` (tension) Alors, c'est fini ? Cuisine fermée ? Pas tout à fait. Car en décembre, quelqu'un repasse la porte.
+- `L07.01.01` (calme) C'est le même cuisinier. DeepSeek. Celui qui serait retourné chez Nvidia.
+- `L07.01.02` (révélation) Le 14 décembre 2026, il annonce que son dernier modèle a été entraîné sur les deux. Les puces de Nvidia, et celles de Huawei.
+- `L07.01.03` (calme) Il ne dit pas qui a fait quelle part du travail. Le fourneau de Huawei a peut-être juste chauffé les assiettes. Mais seize mois plus tôt, il n'arrivait pas, dit-on, à finir un soufflé.
+- `L07.01.04` (calme) Et il n'est pas seul. En juin, un autre groupe chinois, Meituan, dit avoir entraîné un énorme modèle, du début à la fin, sur des puces chinoises. Sans dire lesquelles.
+- `L07.02.01` (question) Et le livre de recettes que personne n'avait le temps de réécrire ? Devinez qui l'écrit.
+- `L07.02.02` (révélation) L'IA.
+- `L07.02.03` (calme) DeepSeek a demandé à son propre modèle d'écrire des recettes parmi les plus dures pour la puce de Huawei. Un modèle DeepSeek plus gros en réussissait environ sept sur cent du premier coup. La version d'octobre, cinquante. Celle-ci, soixante-cinq. C'est le test de DeepSeek, donc ajoutez du sel.
+- `L07.02.04` (ironie) Mais voilà un cuisinier qui n'a pas besoin de sac de couchage.
+- `L07.03.01` (tension) Regardez la boutique de Nvidia. Washington limite ce qu'elle peut vendre. Pékin limite ce que la Chine peut acheter. Et les réchauds que tout le monde attendait ? En décembre, selon Reuters, même les premières petites livraisons ont été annulées.
+- `L07.03.02` (calme) Et en face, Huawei a des clients. Au premier semestre 2026, IDC compte vingt-huit pour cent des puces d'IA en Chine pour Huawei. Trente-quatre pour Nvidia.
+- `L07.03.03` (calme) En avril, le patron de Nvidia, Jensen Huang, parlait du jour où DeepSeek passerait d'abord chez Huawei. Pour l'Amérique, ce serait
+- `L07.03.04` (tension · voix aiguë) « un résultat horrible ».
+- `L07.03.05` (ironie) Bon, il vend des fourneaux. Mais il sait ce qui fait revenir les gens. Ce n'est pas le fourneau. C'est le livre de recettes.
+- `L08.01.01` (tension) Et un autre cadenas arrive. En décembre, le Congrès américain a voté une loi avec des contrôles plus stricts sur les puces d'IA. Le président dit qu'il la signera.
+- `L08.01.02` (calme) Chaque cadenas ralentit le cuisinier. Et lui donne une raison de plus de finir son livre.
+- `L09.01.01` (calme) Retour dans votre cuisine. Le meilleur fourneau du monde est toujours sur la table. Et vous ne pouvez toujours pas ouvrir de restaurant.
+- `L09.01.02` (calme) Il vous manque le livre de recettes, vingt ans de pages. Il vous manque le frigo, car personne n'a le droit de vous en vendre un bon. Et il vous manque l'atelier, où presque toute la meilleure mémoire finissait à la poubelle.
+- `L09.01.03` (révélation) La Chine avait la puce de Nvidia depuis le début. La puce n'a jamais été toute la machine.
+- `L09.02.01` (calme) Va-t-elle rattraper son retard ? Epoch pense que les puces de Huawei garderont trois à quatre ans de retard, au moins jusqu'en 2030.
+- `L09.02.02` (tension) Mais regardez le cuisinier. Il a arrêté de copier le fourneau. Il écrit son propre livre.
+- `L09.02.03` (question) Alors, qu'est-ce qui arrivera en premier : le livre, le frigo ou l'atelier ? Un mot, en commentaire.
+- `L09.02.04` (révélation) On ne peut pas copier une cuisine. Mais on peut en construire une autre.
+- `L09.02.05` (ironie) Vérifiez la poubelle en sortant. Cloche, like, partage !

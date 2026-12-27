@@ -1,0 +1,2597 @@
+{
+ "video": "011-china-nvidia",
+ "script_version": 5,
+ "date": "2026-12-27",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "A technician heats a computer part until the metal melts. He keeps one tiny block. The processor? Straight in the bin.",
+   "spoken": "A technician heats a computer part until the metal melts. He keeps one tiny block. The processor? Straight in the bin.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L01.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 8.164,
+   "words_per_s": 2.56,
+   "heard": "A technician heats a computer part until the metal melts. He keeps one tiny block, the processor, straight in the bin.",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -14.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "That's reportedly happening in China. And China isn't short of Nvidia chips. More than six hundred thousand were delivered there in the first half of 2026 alone.",
+   "spoken": "That's reportedly happening in China. And China isn't short of Nvidia chips. More than six hundred thousand were delivered there in the first half of twenty twenty-six alone.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L01.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.015
+    }
+   ],
+   "duration_s": 8.671,
+   "words_per_s": 3.51,
+   "heard": "That's reportedly happening in China. And China isn't short of Nvidia chips. More than 600,000 were delivered there in the first half of 2026 alone.",
+   "wer": 0.0,
+   "f0_ratio": 1.015,
+   "end_db": -19.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why can't China just make its own Nvidia? What's missing?",
+   "spoken": "So why can't China just make its own Nvidia? What's missing?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 1,
+   "take_file": "en1235/L01.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 4.08,
+   "words_per_s": 2.81,
+   "heard": "So why can't China just make its own NVIDIA? What's missing?",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -46.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And who throws away the processor?",
+   "spoken": "And who throws away the processor?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.02.wav",
+   "take": 1,
+   "take_file": "en1235/L01.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 1.638,
+   "words_per_s": 3.66,
+   "heard": "And who throws away the processor?",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -25.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "To see why he bins it, you need a kitchen. Yours. One morning, the best stove in the world is sitting in it. Don't ask how it got there.",
+   "spoken": "To see why he bins it, you need a kitchen. Yours. One morning, the best stove in the world is sitting in it. Don't ask how it got there.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L02.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 7.901,
+   "words_per_s": 3.44,
+   "heard": "To see why he bins it, you need a kitchen, yours. One morning, the best stove in the world is sitting in it. Don't ask how it got there.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -69.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's an Nvidia chip. It's a stove for artificial intelligence. You pour in numbers, mountains of them. It cooks them, very fast. And out comes a chatbot.",
+   "spoken": "That's an Nvidia chip. It's a stove for artificial intelligence. You pour in numbers, mountains of them. It cooks them, very fast. And out comes a chatbot.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L02.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 9.573,
+   "words_per_s": 2.82,
+   "heard": "That's an Nvidia chip. It's a stove for artificial intelligence. You pour in numbers, mountains of them, it cooks them very fast, and out comes a chatbot.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -23.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "You want to build one just like it. So you grab a screwdriver.",
+   "spoken": "You want to build one just like it. So you grab a screwdriver.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.03.wav",
+   "take": 2,
+   "take_file": "en1237/L02.01.03.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.077,
+     "f0_ratio": 1.006
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    }
+   ],
+   "duration_s": 3.4,
+   "words_per_s": 3.82,
+   "heard": "You want to build one, just like it, so you grab a screwdriver.",
+   "wer": 0.0,
+   "f0_ratio": 1.196,
+   "end_db": -13.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Subscribe, right down here! We take giants apart, so you see how they really work.",
+   "spoken": "Subscribe, right down here! We take giants apart, so you see how they really work.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.04.wav",
+   "take": 2,
+   "take_file": "en1237/L02.01.04.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.414
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.217
+    }
+   ],
+   "duration_s": 4.699,
+   "words_per_s": 3.19,
+   "heard": "Subscribe right down here. We take giants apart so you see how they really work.",
+   "wer": 0.0,
+   "f0_ratio": 1.217,
+   "end_db": -51.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You take out every screw. You look everywhere. And there's no secret inside. Nobody hid a magic crystal at the back.",
+   "spoken": "You take out every screw. You look everywhere. And there's no secret inside. Nobody hid a magic crystal at the back.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 6.503,
+   "words_per_s": 3.23,
+   "heard": "You take out every screw, you look everywhere, and there's no secret inside. Nobody hid a magic crystal at the back.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -34.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "You could even build your own. China has, at first with some foreign parts. Huawei, the phone giant, makes one.",
+   "spoken": "You could even build your own. China has, at first with some foreign parts. Huawei, the phone giant, makes one.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 1,
+   "take_file": "en1235/L02.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.925
+    }
+   ],
+   "duration_s": 5.974,
+   "words_per_s": 3.43,
+   "heard": "You could even build your own. China has at first with some foreign parts. Huawei, the phone giant, makes one.",
+   "wer": 0.0,
+   "f0_ratio": 0.925,
+   "end_db": -20.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's slower. On paper, its best chip does about half the work of the one Nvidia launched in 2022. Huawei's founder doesn't hide it:",
+   "spoken": "It's slower. On paper, its best chip does about half the work of the one Nvidia launched in twenty twenty-two. Huawei's founder doesn't hide it:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 1,
+   "take_file": "en1235/L02.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.881
+    }
+   ],
+   "duration_s": 7.236,
+   "words_per_s": 3.59,
+   "heard": "It's slower. On paper, its best chip does about half the work of the one Nvidia launched in 2022. Huawei's founder doesn't hide it.",
+   "wer": 0.0,
+   "f0_ratio": 0.881,
+   "end_db": -63.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"We're still one generation behind in single-chip performance.\"",
+   "spoken": "\"We're still one generation behind in single-chip performance.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.04.wav",
+   "take": 1,
+   "take_file": "en1235/L02.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 2.861,
+   "words_per_s": 3.15,
+   "heard": "We're still one generation behind in single chip performance.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -22.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Fine. So dinner's a bit late. It's still dinner.",
+   "spoken": "Fine. So dinner's a bit late. It's still dinner.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.05.wav",
+   "take": 1,
+   "take_file": "en1235/L02.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 3.408,
+   "words_per_s": 2.64,
+   "heard": "Fine. So dinner's a bit late. It's still dinner.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -30.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Then explain this. In October 2026, Reuters reports that three of China's biggest tech companies have ordered more than three million Nvidia graphics cards. Ordered, not received. Nvidia can't promise them all.",
+   "spoken": "Then explain this. In October twenty twenty-six, Reuters reports that three of China's biggest tech companies have ordered more than three million Nvidia graphics cards. Ordered, not received. Nvidia can't promise them all.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 1,
+   "take_file": "en1235/L02.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.038
+    }
+   ],
+   "duration_s": 12.129,
+   "words_per_s": 2.8,
+   "heard": "Then explain this. In October 2026, Reuters reports that three of China's biggest tech companies have ordered more than three million NVIDIA graphics cards ordered, not received. NVIDIA can't promise them all.",
+   "wer": 0.0,
+   "f0_ratio": 1.038,
+   "end_db": -32.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And those aren't even the big stoves. America won't let the best ones through. These are more like camping stoves.",
+   "spoken": "And those aren't even the big stoves. America won't let the best ones through. These are more like camping stoves.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.02.wav",
+   "take": 1,
+   "take_file": "en1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.231
+    }
+   ],
+   "duration_s": 5.979,
+   "words_per_s": 3.34,
+   "heard": "And those aren't even the big stoves. America won't let the best ones through. These are more like camping stoves.",
+   "wer": 0.0,
+   "f0_ratio": 1.231,
+   "end_db": -22.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why queue for the rival's camping stove, when there's a big one made at home? Partly because Huawei can't make enough. For the rest, ask the cook.",
+   "spoken": "So why queue for the rival's camping stove, when there's a big one made at home? Partly because Huawei can't make enough. For the rest, ask the cook.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.03.wav",
+   "take": 1,
+   "take_file": "en1235/L02.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 9.029,
+   "words_per_s": 3.1,
+   "heard": "So why queue for the rival's camping stove, when there's a big one made at home? Partly because Huawei can't make enough, for the rest, ask the cook.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -28.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He's got a recipe he knows by heart. Left knob on seven. Wait for the click. Then drop in the butter.",
+   "spoken": "He's got a recipe he knows by heart. Left knob on seven. Wait for the click. Then drop in the butter.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L03.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 6.654,
+   "words_per_s": 3.16,
+   "heard": "He's got a recipe he knows by heart. Left knob on seven. Wait for the click, then drop in the butter.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -40.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He moves to the new stove. The knob's on the right. There's no seven. And nothing clicks.",
+   "spoken": "He moves to the new stove. The knob's on the right. There's no seven. And nothing clicks.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L03.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 4.985,
+   "words_per_s": 3.41,
+   "heard": "He moves to the new stove, the knobs on the right, there's no seven, and nothing clicks.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -66.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He finds out where the flame is.",
+   "spoken": "He finds out where the flame is.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 1,
+   "take_file": "en1235/L03.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.253
+    }
+   ],
+   "duration_s": 1.811,
+   "words_per_s": 3.87,
+   "heard": "He finds out where the flame is.",
+   "wer": 0.0,
+   "f0_ratio": 1.253,
+   "end_db": -16.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's software. Every AI is a recipe, written for one kind of stove. Nvidia's recipes are written in something called CUDA. It came out in 2006. Today, Nvidia counts seven and a half million people who cook with its tools.",
+   "spoken": "That's software. Every AI is a recipe, written for one kind of stove. Nvidia's recipes are written in something called CUDA. It came out in two thousand six. Today, Nvidia counts seven and a half million people who cook with its tools.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.04.wav",
+   "take": 1,
+   "take_file": "en1235/L03.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 14.947,
+   "words_per_s": 2.81,
+   "heard": "That's software. Every AI is a recipe, written for one kind of stove. NVIDIA's recipes are written in something called CUDA. It came out in 2006. Today, NVIDIA counts seven and a half million people who cook with its tools.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -19.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So when a new cook gets stuck, somebody, somewhere, has already burnt that dish for him.",
+   "spoken": "So when a new cook gets stuck, somebody, somewhere, has already burnt that dish for him.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.05.wav",
+   "take": 1,
+   "take_file": "en1235/L03.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 4.877,
+   "words_per_s": 3.28,
+   "heard": "So when a new cook gets stuck, somebody, somewhere, has already burnt that dish for him.",
+   "wer": 0.0,
+   "f0_ratio": 1.11,
+   "end_db": -21.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And you can't just move the book across. That code won't run on Huawei's chips. A lot of it has to be rewritten.",
+   "spoken": "And you can't just move the book across. That code won't run on Huawei's chips. A lot of it has to be rewritten.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L03.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 5.608,
+   "words_per_s": 4.1,
+   "heard": "and you can't just move the book across. That code won't run on Huawei's chips. A lot of it has to be rewritten.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -15.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "How long does that take?",
+   "spoken": "How long does that take?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 1,
+   "take_file": "en1235/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 1.274,
+   "words_per_s": 3.92,
+   "heard": "How long does that take?",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -67.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "One engineer gives an example. For a model with open code, two or three people, about a month. For a big one whose code isn't public, ten people. For more than six months. Bring a sleeping bag.",
+   "spoken": "One engineer gives an example. For a model with open code, two or three people, about a month. For a big one whose code isn't public, ten people. For more than six months. Bring a sleeping bag.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "en1235/L03.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 11.575,
+   "words_per_s": 3.2,
+   "heard": "One engineer gives an example. For a model with open code, two or three people, about a month. For a big one whose code isn't public, 10 people. For more than six months, bring a sleeping bag.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -31.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And at the end of those six months, you've cooked exactly the same dish as before.",
+   "spoken": "And at the end of those six months, you've cooked exactly the same dish as before.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.04.wav",
+   "take": 1,
+   "take_file": "en1235/L03.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 4.191,
+   "words_per_s": 3.82,
+   "heard": "And at the end of those six months, you've cooked exactly the same dish as before.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -31.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "One kitchen tried it for real. DeepSeek, China's most famous AI lab. According to the Financial Times, the authorities pushed it to train its next model on Huawei's chips.",
+   "spoken": "One kitchen tried it for real. DeepSeek, China's most famous AI lab. According to the Financial Times, the authorities pushed it to train its next model on Huawei's chips.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.01.wav",
+   "take": 1,
+   "take_file": "en1235/L03.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 10.218,
+   "words_per_s": 2.84,
+   "heard": "One kitchen tried it for real. Deep-Seek, China's most famous AI lab. According to the Financial Times, the authorities pushed it to train its next model on Huawei's chips.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -28.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Training is how an AI learns. It's like baking a giant soufflé. Thousands of stoves work together, for weeks. If one lets go, you go back to where you last saved.",
+   "spoken": "Training is how an AI learns. It's like baking a giant soufflé. Thousands of stoves work together, for weeks. If one lets go, you go back to where you last saved.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.02.wav",
+   "take": 1,
+   "take_file": "en1235/L03.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.032,
+     "f0_ratio": 1.113
+    }
+   ],
+   "duration_s": 9.715,
+   "words_per_s": 3.19,
+   "heard": "Training is how an AI learns. It's like baking a giant souffle. Thousands of stoves work together for weeks. If one lets go, you go back to where you last saved.",
+   "wer": 0.032,
+   "f0_ratio": 1.113,
+   "end_db": -25.3,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Huawei sends a whole team to help. They work for months. And they reportedly never get one full training run to the end.",
+   "spoken": "Huawei sends a whole team to help. They work for months. And they reportedly never get one full training run to the end.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.03.wav",
+   "take": 1,
+   "take_file": "en1235/L03.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 6.375,
+   "words_per_s": 3.61,
+   "heard": "Huawei sends a whole team to help. They work for months, and they reportedly never get one full training run to the end.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -20.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So DeepSeek goes back to Nvidia. To a weaker chip, made for China. On paper, Huawei's best stove should've beaten it.",
+   "spoken": "So DeepSeek goes back to Nvidia. To a weaker chip, made for China. On paper, Huawei's best stove should've beaten it.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.04.wav",
+   "take": 1,
+   "take_file": "en1235/L03.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.095,
+     "f0_ratio": 0.831
+    }
+   ],
+   "duration_s": 7.84,
+   "words_per_s": 2.68,
+   "heard": "So DeepSeek goes back to NVIDIA to a weaker chip made for China. On paper, Huawei's best stove should have beaten it.",
+   "wer": 0.095,
+   "f0_ratio": 0.831,
+   "end_db": -16.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L03.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So what's written on the box isn't what happens in the kitchen. You need steady stoves, and a cookbook that knows them. But say China gets there, page after page. Then the cook reaches for the butter.",
+   "spoken": "So what's written on the box isn't what happens in the kitchen. You need steady stoves, and a cookbook that knows them. But say China gets there, page after page. Then the cook reaches for the butter.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.05.wav",
+   "take": 1,
+   "take_file": "en1235/L03.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 10.292,
+   "words_per_s": 3.6,
+   "heard": "So what's written on the box isn't what happens in the kitchen. You need steady stoves and a cookbook that knows them. But say China gets there, page after page, then the cook reaches for the butter.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -25.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The fridge is at the end of a very long corridor. He runs. He brings back one egg. He runs again.",
+   "spoken": "The fridge is at the end of a very long corridor. He runs. He brings back one egg. He runs again.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 6.289,
+   "words_per_s": 3.51,
+   "heard": "The fridge is at the end of a very long corridor. He runs. He brings back one egg. He runs again.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -16.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Meanwhile, the stove's on full blast. Cooking air.",
+   "spoken": "Meanwhile, the stove's on full blast. Cooking air.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    }
+   ],
+   "duration_s": 3.27,
+   "words_per_s": 2.45,
+   "heard": "Meanwhile, the stove's on full blast, cooking air.",
+   "wer": 0.0,
+   "f0_ratio": 1.176,
+   "end_db": -53.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "AI chips have exactly that problem. They compute so fast that they spend their time waiting for the next numbers to come out of the memory.",
+   "spoken": "AI chips have exactly that problem. They compute so fast that they spend their time waiting for the next numbers to come out of the memory.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "en1235/L04.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 7.586,
+   "words_per_s": 3.43,
+   "heard": "AI chips have exactly that problem. They compute so fast that they spend their time waiting for the next numbers to come out of the memory.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -46.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So you move the fridge. You put it right against the stove, you make it a tower of drawers, and you open thousands of them at once. That's called high-bandwidth memory. It's stacked memory chips, millimetres from the processor.",
+   "spoken": "So you move the fridge. You put it right against the stove, you make it a tower of drawers, and you open thousands of them at once. That's called high-bandwidth memory. It's stacked memory chips, millimetres from the processor.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 1,
+   "take_file": "en1235/L04.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.025,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 12.245,
+   "words_per_s": 3.27,
+   "heard": "So you move the fridge, you put it right against the stove, you make it a tower of drawers, and you open thousands of them at once. That's called high bandwidth memory. It's stacked memory chips millimeters from the processor.",
+   "wer": 0.025,
+   "f0_ratio": 1.017,
+   "end_db": -22.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And Nvidia buys it from three companies. Two in South Korea, one in America.",
+   "spoken": "And Nvidia buys it from three companies. Two in South Korea, one in America.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.05.wav",
+   "take": 1,
+   "take_file": "en1235/L04.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.873
+    }
+   ],
+   "duration_s": 4.585,
+   "words_per_s": 3.05,
+   "heard": "and Nvidia buys it from three companies, two in South Korea, one in America.",
+   "wer": 0.0,
+   "f0_ratio": 0.873,
+   "end_db": -48.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In December 2024, Washington announces that China can't buy it any more. But the door stays open for a few more weeks.",
+   "spoken": "In December twenty twenty-four, Washington announces that China can't buy it any more. But the door stays open for a few more weeks.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L04.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 6.996,
+   "words_per_s": 3.43,
+   "heard": "In December 2024, Washington announces that China can't buy it anymore. But the door stays open for a few more weeks.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -50.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "You've seen people at a closing-down sale.",
+   "spoken": "You've seen people at a closing-down sale.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 1,
+   "take_file": "en1235/L04.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 2.023,
+   "words_per_s": 3.95,
+   "heard": "You've seen people at a closing down sale.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -61.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "In about a month, Samsung alone ships around seven million of those towers to China, one research firm estimates. Then the shutter comes down.",
+   "spoken": "In about a month, Samsung alone ships around seven million of those towers to China, one research firm estimates. Then the shutter comes down.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.03.wav",
+   "take": 1,
+   "take_file": "en1235/L04.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.881
+    }
+   ],
+   "duration_s": 8.459,
+   "words_per_s": 2.84,
+   "heard": "In about a month, Samsung alone ships around 7 million of those towers to China. One research firm estimates. Then the shutter comes down.",
+   "wer": 0.0,
+   "f0_ratio": 0.881,
+   "end_db": -28.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "China's been cooking partly on that stock ever since. And what's left was expected to run out in 2026. So what do you do when nobody will sell you a fridge?",
+   "spoken": "China's been cooking partly on that stock ever since. And what's left was expected to run out in twenty twenty-six. So what do you do when nobody will sell you a fridge?",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.04.wav",
+   "take": 1,
+   "take_file": "en1235/L04.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 8.294,
+   "words_per_s": 3.98,
+   "heard": "China's been cooking partly on that stock ever since, and what's left was expected to run out in 2026. So what do you do when nobody will sell you a fridge?",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -14.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Remember our technician. According to The Information, the American rule looks at the processor, not at the memory attached to it.",
+   "spoken": "Remember our technician. According to The Information, the American rule looks at the processor, not at the memory attached to it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.01.wav",
+   "take": 1,
+   "take_file": "en1235/L04.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 6.324,
+   "words_per_s": 3.32,
+   "heard": "Remember our technician. According to the information, the American rule looks at the processor, not at the memory attached to it.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -50.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So smugglers, it says, take the best memory they can find. And they attach it to a really bad processor.",
+   "spoken": "So smugglers, it says, take the best memory they can find. And they attach it to a really bad processor.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.02.wav",
+   "take": 1,
+   "take_file": "en1235/L04.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 6.062,
+   "words_per_s": 3.3,
+   "heard": "So smugglers, it says, take the best memory they can find and they attach it to a really bad processor.",
+   "wer": 0.0,
+   "f0_ratio": 0.896,
+   "end_db": -21.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Border control sees a terrible stove. Off you go. It reportedly crosses in luggage, or in the boot of a car. Then somebody warms it up, and lifts off the memory. The fridge nobody's allowed to sell you. The bad stove goes in the bin.",
+   "spoken": "Border control sees a terrible stove. Off you go. It reportedly crosses in luggage, or in the boot of a car. Then somebody warms it up, and lifts off the memory. The fridge nobody's allowed to sell you. The bad stove goes in the bin.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.03.wav",
+   "take": 1,
+   "take_file": "en1235/L04.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 14.042,
+   "words_per_s": 3.45,
+   "heard": "Border control sees a terrible stove. Off you go, it reportedly crosses in luggage or in the boot of a car. Then somebody warms it up and lifts off the memory. The fridge nobody's allowed to sell you. The bad stove goes in the bin.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -21.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The processor was just the wrapping paper.",
+   "spoken": "The processor was just the wrapping paper.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.04.wav",
+   "take": 1,
+   "take_file": "en1235/L04.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 2.305,
+   "words_per_s": 3.04,
+   "heard": "The processor was just the wrapping paper.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -21.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "One broker says a single piece went from a few hundred dollars to about four thousand, in a year.",
+   "spoken": "One broker says a single piece went from a few hundred dollars to about four thousand, in a year.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.05.wav",
+   "take": 1,
+   "take_file": "en1235/L04.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 4.867,
+   "words_per_s": 3.9,
+   "heard": "One broker says a single piece went from a few hundred dollars to about four thousand in a year.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -62.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "It's got so tight that Huawei has reportedly asked some customers for a small favour.",
+   "spoken": "It's got so tight that Huawei has reportedly asked some customers for a small favour.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.04.01.wav",
+   "take": 1,
+   "take_file": "en1235/L04.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 4.842,
+   "words_per_s": 3.1,
+   "heard": "It's got so tight that Huawei has reportedly asked some customers for a small favor.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -23.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Lovely choice, sir. Could you bring your own fridge?\"",
+   "spoken": "\"Lovely choice, sir. Could you bring your own fridge?\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.04.02.wav",
+   "take": 1,
+   "take_file": "en1235/L04.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.21
+    }
+   ],
+   "duration_s": 2.498,
+   "words_per_s": 3.6,
+   "heard": "Lovely choice, sir. Could you bring your own fridge?",
+   "wer": 0.0,
+   "f0_ratio": 1.21,
+   "end_db": -33.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Still hungry? Subscribe, the next one's in the oven.",
+   "spoken": "Still hungry? Subscribe, the next one's in the oven.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.04.03.wav",
+   "take": 1,
+   "take_file": "en1235/L04.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.224
+    }
+   ],
+   "duration_s": 3.516,
+   "words_per_s": 2.56,
+   "heard": "Still hungry? Subscribe! The next one's in the oven!",
+   "wer": 0.0,
+   "f0_ratio": 1.224,
+   "end_db": -19.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.04.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why doesn't China just make the fridges itself? It does. Come and look in the bin.",
+   "spoken": "So why doesn't China just make the fridges itself? It does. Come and look in the bin.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.04.04.wav",
+   "take": 1,
+   "take_file": "en1235/L04.04.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 5.097,
+   "words_per_s": 3.34,
+   "heard": "So why doesn't China just make the fridges itself? It does. Come and look in the bin.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -19.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Memory like that is a stack of pancakes. Very thin ones, glued on top of each other. And you can't peel off the bad one. If one's burnt, you throw away the whole stack.",
+   "spoken": "Memory like that is a stack of pancakes. Very thin ones, glued on top of each other. And you can't peel off the bad one. If one's burnt, you throw away the whole stack.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 9.866,
+   "words_per_s": 3.45,
+   "heard": "Memory like that is a stack of pancakes. Very thin ones, glued on top of each other, and you can't peel off the bad one. If one's burnt, you throw away the whole stack.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -64.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So make ten stacks. SK Hynix, the Korean champion, gets about seven good ones.",
+   "spoken": "So make ten stacks. SK Hynix, the Korean champion, gets about seven good ones.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L05.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.224
+    }
+   ],
+   "duration_s": 4.916,
+   "words_per_s": 2.85,
+   "heard": "So make 10 stacks. SK Hynix, the Korean champion, gets about 7 good ones.",
+   "wer": 0.0,
+   "f0_ratio": 1.224,
+   "end_db": -64.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "CXMT, China's champion, got two. Maybe three, Reuters' sources said in October.",
+   "spoken": "CXMT, China's champion, got two. Maybe three, Reuters' sources said in October.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "en1235/L05.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.803
+    }
+   ],
+   "duration_s": 5.749,
+   "words_per_s": 2.12,
+   "heard": "CXMT, China's champion, got two, maybe three Reuters sources said in October.",
+   "wer": 0.0,
+   "f0_ratio": 0.803,
+   "end_db": -34.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "How to make a pancake is no secret. A perfect stack, every single time? That takes years of practice.",
+   "spoken": "How to make a pancake is no secret. A perfect stack, every single time? That takes years of practice.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.04.wav",
+   "take": 1,
+   "take_file": "en1235/L05.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 6.19,
+   "words_per_s": 3.07,
+   "heard": "How to make a pancake is no secret. A perfect stack every single time. That takes years of practice.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -27.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And the stove itself?",
+   "spoken": "And the stove itself?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L05.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.986,
+   "words_per_s": 4.06,
+   "heard": "and the stove itself.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -24.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Chips are cut out of a round sheet, like biscuits. Let's say five crumbs fall on the dough. You cut four giant biscuits. There's a crumb in every one. Bin.",
+   "spoken": "Chips are cut out of a round sheet, like biscuits. Let's say five crumbs fall on the dough. You cut four giant biscuits. There's a crumb in every one. Bin.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.02.wav",
+   "take": 1,
+   "take_file": "en1235/L05.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 9.242,
+   "words_per_s": 3.25,
+   "heard": "Chips are cut out of a round sheet, like biscuits. Let's say five crumbs fall on the dough. You cut four giant biscuits. There's a crumb in every one. Bin.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -43.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Same dough, same crumbs. But cut it into twenty small ones, and you lose five at most. You keep fifteen.",
+   "spoken": "Same dough, same crumbs. But cut it into twenty small ones, and you lose five at most. You keep fifteen.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.03.wav",
+   "take": 1,
+   "take_file": "en1235/L05.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    }
+   ],
+   "duration_s": 6.694,
+   "words_per_s": 2.99,
+   "heard": "Same dough, same crumbs, but cut it into 20 small ones, and you lose five at most. You keep 15.",
+   "wer": 0.0,
+   "f0_ratio": 1.176,
+   "end_db": -25.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The bigger the chip, the more likely it catches a crumb. And China's best chip factory still has a lot of crumbs. So Huawei made its newest chips smaller. Probably for that reason.",
+   "spoken": "The bigger the chip, the more likely it catches a crumb. And China's best chip factory still has a lot of crumbs. So Huawei made its newest chips smaller. Probably for that reason.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.04.wav",
+   "take": 1,
+   "take_file": "en1235/L05.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.03,
+     "f0_ratio": 1.267
+    }
+   ],
+   "duration_s": 10.436,
+   "words_per_s": 3.16,
+   "heard": "The bigger the chip, the more likely it catches a crumb, and China's best chip factory still has a lot of crumbs, so Huawei made its newest chip smaller, probably for that reason.",
+   "wer": 0.03,
+   "f0_ratio": 1.267,
+   "end_db": -39.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "There's also an empty space in the workshop. That's where a machine from ASML should be. China ordered it. It never came. It's such a story that we made a whole film about it.",
+   "spoken": "There's also an empty space in the workshop. That's where a machine from ASML should be. China ordered it. It never came. It's such a story that we made a whole film about it.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.01.wav",
+   "take": 1,
+   "take_file": "en1235/L05.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 9.57,
+   "words_per_s": 3.55,
+   "heard": "There's also an empty space in the workshop. That's where a machine from ASML should be. China ordered it. It never came. It's such a story that we made a whole film about it.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -27.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That machine draws the lines on a chip, with light. Finer lines, more chip in the same space. The factory behind Nvidia's newest chip fits in about twice as much as China's best.",
+   "spoken": "That machine draws the lines on a chip, with light. Finer lines, more chip in the same space. The factory behind Nvidia's newest chip fits in about twice as much as China's best.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.02.wav",
+   "take": 1,
+   "take_file": "en1235/L05.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 10.922,
+   "words_per_s": 3.02,
+   "heard": "That machine draws the lines on a chip, with light. Finer lines, more chip in the same space. The factory behind NVIDIA's newest chip fits in about twice as much as China's best.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -56.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So your stove is smaller, slower, and hard to make. What would you do? You'd use more of them.",
+   "spoken": "So your stove is smaller, slower, and hard to make. What would you do? You'd use more of them.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.03.wav",
+   "take": 1,
+   "take_file": "en1235/L05.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 5.898,
+   "words_per_s": 3.22,
+   "heard": "So your stove is smaller, slower, and hard to make. What would you do? You'd use more of them.",
+   "wer": 0.0,
+   "f0_ratio": 0.896,
+   "end_db": -69.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And it works! In 2025, Huawei ties three hundred and eighty-four of its chips together. Nvidia's rack has seventy-two.",
+   "spoken": "And it works! In twenty twenty-five, Huawei ties three hundred and eighty-four of its chips together. Nvidia's rack has seventy-two.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 7.838,
+   "words_per_s": 2.81,
+   "heard": "and it works. In 2025, Huawei ties 384 of its chips together. Nvidia's rack has 72.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -66.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Together, on paper, they cook about seventy percent more.",
+   "spoken": "Together, on paper, they cook about seventy percent more.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.868
+    }
+   ],
+   "duration_s": 3.577,
+   "words_per_s": 2.52,
+   "heard": "Together, on paper, they cook about 70% more.",
+   "wer": 0.0,
+   "f0_ratio": 0.868,
+   "end_db": -56.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "On about four times the electricity. But China has a lot of electricity.",
+   "spoken": "On about four times the electricity. But China has a lot of electricity.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "en1235/L06.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 4.1,
+   "words_per_s": 3.17,
+   "heard": "on about four times the electricity, but China has a lot of electricity.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -26.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So problem solved? That was one room against one room. To fill more rooms, you have to make more stoves. And every stove needs a fridge. That's what holds China back most. So let's count a whole year.",
+   "spoken": "So problem solved? That was one room against one room. To fill more rooms, you have to make more stoves. And every stove needs a fridge. That's what holds China back most. So let's count a whole year.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.04.wav",
+   "take": 1,
+   "take_file": "en1235/L06.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 11.36,
+   "words_per_s": 3.35,
+   "heard": "So problem solved. That was one room against one room. To fill more rooms you have to make more stoves and every stove needs a fridge. That's what holds China back most, so let's count a whole year.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -14.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Do it with me. For every AI chip Huawei makes this year, how many does Nvidia make? About four, Epoch estimates.",
+   "spoken": "Do it with me. For every AI chip Huawei makes this year, how many does Nvidia make? About four, Epoch estimates.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.1
+    }
+   ],
+   "duration_s": 7.243,
+   "words_per_s": 2.9,
+   "heard": "Do it with me, for every AI chip Huawei makes this year, how many does NVIDIA make? About four epoch estimates.",
+   "wer": 0.0,
+   "f0_ratio": 1.1,
+   "end_db": -26.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And how many plates does each one serve, when Huawei's serves one? Remember \"half\"? That was a 2022 stove. Against a new one, on paper, it's about seven.",
+   "spoken": "And how many plates does each one serve, when Huawei's serves one? Remember \"half\"? That was a twenty twenty-two stove. Against a new one, on paper, it's about seven.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "en1235/L06.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.033,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 9.459,
+   "words_per_s": 3.24,
+   "heard": "And how many plates does each one serve when Huawei serves one? Remember half? That was a 2022 stove against a new one. On paper, it's about seven.",
+   "wer": 0.033,
+   "f0_ratio": 0.96,
+   "end_db": -56.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So, four times seven?",
+   "spoken": "So, four times seven?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 1,
+   "take_file": "en1235/L06.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 1.574,
+   "words_per_s": 2.54,
+   "heard": "So, 4 times 7",
+   "wer": 0.0,
+   "f0_ratio": 0.912,
+   "end_db": -59.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Twenty-eight. Twenty-eight plates against one. With the exact figures, Epoch gets about twenty-five.",
+   "spoken": "Twenty-eight. Twenty-eight plates against one. With the exact figures, Epoch gets about twenty-five.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.04.wav",
+   "take": 1,
+   "take_file": "en1235/L06.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 6.222,
+   "words_per_s": 2.69,
+   "heard": "28. 28 plates against 1. With the exact figures, Epoch gets about 25.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -32.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's Epoch, a research group, and that's Nvidia for the whole world. But it means this: this year, Huawei makes less than four percent of Nvidia's computing power.",
+   "spoken": "That's Epoch, a research group, and that's Nvidia for the whole world. But it means this: this year, Huawei makes less than four percent of Nvidia's computing power.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.05.wav",
+   "take": 1,
+   "take_file": "en1235/L06.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.036,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 9.679,
+   "words_per_s": 2.89,
+   "heard": "That's EPOC, a research group, and that's NVIDIA for the whole world. But it means this. This year, Huawei makes less than 4% of NVIDIA's computing power.",
+   "wer": 0.036,
+   "f0_ratio": 0.938,
+   "end_db": -47.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L06.02.06",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So that's it. Kitchen closed? Not quite. Because in December, somebody comes back through the door.",
+   "spoken": "So that's it. Kitchen closed? Not quite. Because in December, somebody comes back through the door.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.06.wav",
+   "take": 1,
+   "take_file": "en1235/L06.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 5.17,
+   "words_per_s": 3.09,
+   "heard": "So that's it. Kitchen closed? Not quite. Because in December, somebody comes back through the door.",
+   "wer": 0.0,
+   "f0_ratio": 1.149,
+   "end_db": -34.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's the same cook. DeepSeek. The one that had reportedly gone back to Nvidia.",
+   "spoken": "It's the same cook. DeepSeek. The one that had reportedly gone back to Nvidia.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L07.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.063
+    }
+   ],
+   "duration_s": 4.636,
+   "words_per_s": 3.02,
+   "heard": "It's the same cook, DeepSeek, the one that had reportedly gone back to Nvidia.",
+   "wer": 0.0,
+   "f0_ratio": 1.063,
+   "end_db": -69.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "On the fourteenth of December, 2026, it says its latest model was trained on both. Nvidia's chips, and Huawei's.",
+   "spoken": "On the fourteenth of December, twenty twenty-six, it says its latest model was trained on both. Nvidia's chips, and Huawei's.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L07.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.19,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 7.064,
+   "words_per_s": 2.97,
+   "heard": "On December 14, 2026, it says its latest model was trained on both, NVIDIA's chips and Huawei's",
+   "wer": 0.19,
+   "f0_ratio": 0.955,
+   "end_db": -13.8,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It doesn't say who did how much of the work. Maybe Huawei's stove only warmed the plates. But sixteen months earlier, it reportedly couldn't finish one soufflé.",
+   "spoken": "It doesn't say who did how much of the work. Maybe Huawei's stove only warmed the plates. But sixteen months earlier, it reportedly couldn't finish one soufflé.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "en1235/L07.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.037,
+     "f0_ratio": 1.21
+    }
+   ],
+   "duration_s": 8.183,
+   "words_per_s": 3.3,
+   "heard": "It doesn't say who did how much of the work. Maybe Huawei's stove only warmed the plates, but 16 months earlier, it reportedly couldn't finish one souffle.",
+   "wer": 0.037,
+   "f0_ratio": 1.21,
+   "end_db": -68.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And it's not alone. In June, another Chinese company, Meituan, says it trained a huge model from start to finish on Chinese chips only. It doesn't say whose.",
+   "spoken": "And it's not alone. In June, another Chinese company, Meituan, says it trained a huge model from start to finish on Chinese chips only. It doesn't say whose.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.04.wav",
+   "take": 1,
+   "take_file": "en1235/L07.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.036,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 9.573,
+   "words_per_s": 2.92,
+   "heard": "And it's not alone. In June, another Chinese company, Maichuan, says it trained a huge model from start to finish on Chinese chips only. It doesn't say whose.",
+   "wer": 0.036,
+   "f0_ratio": 0.972,
+   "end_db": -52.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And remember the cookbook nobody had time to rewrite? Guess who's writing it now.",
+   "spoken": "And remember the cookbook nobody had time to rewrite? Guess who's writing it now.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L07.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 4.409,
+   "words_per_s": 3.18,
+   "heard": "And remember the cookbook, nobody had time to rewrite. Guess who's writing it now?",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -68.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The AI.",
+   "spoken": "The AI.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 1,
+   "take_file": "en1235/L07.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.779,
+   "words_per_s": 2.57,
+   "heard": "the AI",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -17.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. A bigger DeepSeek model got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five. That's DeepSeek's own test, so add some salt.",
+   "spoken": "DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. A bigger DeepSeek model got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five. That's DeepSeek's own test, so add some salt.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.03.wav",
+   "take": 1,
+   "take_file": "en1235/L07.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 15.312,
+   "words_per_s": 2.94,
+   "heard": "DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. A bigger DeepSeek model got about 7 in 100 right at the first try. October's version, 50. This one, 65. That's DeepSeek's own test, so add some salt.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -27.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Still, that's one cook who doesn't need a sleeping bag.",
+   "spoken": "Still, that's one cook who doesn't need a sleeping bag.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.04.wav",
+   "take": 1,
+   "take_file": "en1235/L07.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.038
+    }
+   ],
+   "duration_s": 2.704,
+   "words_per_s": 3.7,
+   "heard": "Still, that's one cook who doesn't need a sleeping bag.",
+   "wer": 0.0,
+   "f0_ratio": 1.038,
+   "end_db": -52.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Now look at Nvidia's shop. Washington limits what it can sell. Beijing limits what China can buy. And those camping stoves everybody was queuing for? In December, Reuters reports, even the first small deliveries were called off.",
+   "spoken": "Now look at Nvidia's shop. Washington limits what it can sell. Beijing limits what China can buy. And those camping stoves everybody was queuing for? In December, Reuters reports, even the first small deliveries were called off.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.01.wav",
+   "take": 1,
+   "take_file": "en1235/L07.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 12.881,
+   "words_per_s": 2.87,
+   "heard": "Now look at Nvidia's shop. Washington limits what it can sell. Beijing limits what China can buy. And those camping stoves everybody was queuing for? In December, Reuters reports even the first small deliveries were called off.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -18.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And across the street, Huawei has customers. In the first half of 2026, IDC counts twenty-eight percent of China's AI chips for Huawei. Thirty-four for Nvidia.",
+   "spoken": "And across the street, Huawei has customers. In the first half of twenty twenty-six, IDC counts twenty-eight percent of China's AI chips for Huawei. Thirty-four for Nvidia.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.02.wav",
+   "take": 1,
+   "take_file": "en1235/L07.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.033,
+     "f0_ratio": 1.081
+    }
+   ],
+   "duration_s": 9.876,
+   "words_per_s": 3.04,
+   "heard": "And across the street, Huawei has customers. In the first half of 2026, IDC counts 28% of China's AI chips for Huawei, 34% for Nvidia.",
+   "wer": 0.033,
+   "f0_ratio": 1.081,
+   "end_db": -20.3,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L07.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In April, Nvidia's boss, Jensen Huang, talked about DeepSeek moving to Huawei first. For America, he said, that would be",
+   "spoken": "In April, Nvidia's boss, Jensen Huang, talked about DeepSeek moving to Huawei first. For America, he said, that would be",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.03.wav",
+   "take": 1,
+   "take_file": "en1235/L07.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 8.415,
+   "words_per_s": 2.38,
+   "heard": "In April, NVIDIA's boss Jensen Huang talked about DeepSeek moving to Huawei first. For America, he said, that would be.",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -62.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"a horrible outcome.\"",
+   "spoken": "\"a horrible outcome.\"",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.04.wav",
+   "take": 1,
+   "take_file": "en1235/L07.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.866
+    }
+   ],
+   "duration_s": 1.117,
+   "words_per_s": 2.69,
+   "heard": "a horrible outcome.",
+   "wer": 0.0,
+   "f0_ratio": 0.866,
+   "end_db": -32.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "He does sell stoves. But he knows what makes people come back to his. It isn't the stove. It's the cookbook.",
+   "spoken": "He does sell stoves. But he knows what makes people come back to his. It isn't the stove. It's the cookbook.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.05.wav",
+   "take": 1,
+   "take_file": "en1235/L07.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 6.051,
+   "words_per_s": 3.47,
+   "heard": "He does sell stoves, but he knows what makes people come back to his. It isn't the stove, it's the cookbook.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -24.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And there's another padlock on the way. In December, the American Congress passed a bill with tighter controls on AI chips. The president says he'll sign it.",
+   "spoken": "And there's another padlock on the way. In December, the American Congress passed a bill with tighter controls on AI chips. The president says he'll sign it.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 8.461,
+   "words_per_s": 3.19,
+   "heard": "And there's another padlock on the way. In December, the American Congress passed a bill with tighter controls on AI chips. The president says he'll sign it.",
+   "wer": 0.0,
+   "f0_ratio": 1.11,
+   "end_db": -9.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Every lock slows the cook down. And gives him one more reason to finish his own book.",
+   "spoken": "Every lock slows the cook down. And gives him one more reason to finish his own book.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L08.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 4.422,
+   "words_per_s": 3.84,
+   "heard": "Every lock slows the cook down and gives him one more reason to finish his own book.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -60.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So, back to your kitchen. The best stove in the world's still on the table. And you still can't open a restaurant.",
+   "spoken": "So, back to your kitchen. The best stove in the world's still on the table. And you still can't open a restaurant.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "en1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 5.802,
+   "words_per_s": 3.79,
+   "heard": "So back to your kitchen. The best stove in the world's still on the table and you still can't open a restaurant.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -29.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You're missing the cookbook, twenty years of it. You're missing the fridge, because nobody's allowed to sell you a good one. And you're missing the workshop, where most of the best memory was ending up in the bin.",
+   "spoken": "You're missing the cookbook, twenty years of it. You're missing the fridge, because nobody's allowed to sell you a good one. And you're missing the workshop, where most of the best memory was ending up in the bin.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "en1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 10.008,
+   "words_per_s": 3.8,
+   "heard": "You're missing the cookbook, 20 years of it. You're missing the fridge, because nobody's allowed to sell you a good one. And you're missing the workshop, where most of the best memory was ending up in the bin.",
+   "wer": 0.0,
+   "f0_ratio": 1.149,
+   "end_db": -61.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "China had Nvidia's chip all along. The chip was never the whole machine.",
+   "spoken": "China had Nvidia's chip all along. The chip was never the whole machine.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.03.wav",
+   "take": 1,
+   "take_file": "en1235/L09.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 4.23,
+   "words_per_s": 3.07,
+   "heard": "China had Nvidia's chip all along. The chip was never the whole machine.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -12.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Will it catch up? Epoch thinks Huawei's chips stay three to four years behind until at least 2030.",
+   "spoken": "Will it catch up? Epoch thinks Huawei's chips stay three to four years behind until at least twenty thirty.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 1,
+   "take_file": "en1235/L09.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 5.453,
+   "words_per_s": 3.48,
+   "heard": "Will it catch up? Epoch thinks Huawei's chips stay three to four years behind until at least 2030.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -61.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But look at what the cook's doing now. He's stopped copying the stove. He's writing his own book.",
+   "spoken": "But look at what the cook's doing now. He's stopped copying the stove. He's writing his own book.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 1,
+   "take_file": "en1235/L09.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 4.521,
+   "words_per_s": 3.98,
+   "heard": "But look at what the cook's doing now. He's stopped copying the stove. He's writing his own book.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -55.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So which comes first: the cookbook, the fridge, or the workshop? One word, in the comments.",
+   "spoken": "So which comes first: the cookbook, the fridge, or the workshop? One word, in the comments.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 1,
+   "take_file": "en1235/L09.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 5.912,
+   "words_per_s": 2.71,
+   "heard": "So which comes first, the cookbook, the fridge, or the workshop? One word in the comments.",
+   "wer": 0.0,
+   "f0_ratio": 0.912,
+   "end_db": -17.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "You can't copy a kitchen. But you can build another one.",
+   "spoken": "You can't copy a kitchen. But you can build another one.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.04.wav",
+   "take": 1,
+   "take_file": "en1235/L09.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 3.67,
+   "words_per_s": 3.12,
+   "heard": "You can't copy a kitchen, but you can build another one.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -21.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Check the bin on your way out. Bell, like, share!",
+   "spoken": "Check the bin on your way out. Bell, like, share!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.05.wav",
+   "take": 1,
+   "take_file": "en1235/L09.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.235
+    }
+   ],
+   "duration_s": 2.829,
+   "words_per_s": 4.08,
+   "heard": "Check the bin on your way out. Bell like, share.",
+   "wer": 0.0,
+   "f0_ratio": 1.235,
+   "end_db": -23.4,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}
