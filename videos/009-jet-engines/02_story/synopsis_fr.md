@@ -6,7 +6,7 @@
 
 **L'image de la vidéo : un moteur avec des yeux, et un compteur d'argent.** On suit le même moteur, de sa vente à sa dernière réparation. Le compteur commence en rouge. À chaque chapitre, il bouge. Aucun montant inventé : il montre seulement rouge ou vert.
 
-**Durée visée** : 10 à 11 minutes.
+**Durée visée** : 14 à 16 minutes, pour laisser la place aux explications (demande de Franco ; détail dans `explanations.md`).
 
 1. **A · Accroche, 2026** : un avion de 4 ans est démonté pour ses pièces. Un vendeur sourit : ses moteurs, il les vend à perte. Pourquoi ? Comment cette perte devient-elle une fortune ? Et qui paie ? [F039, F001, F002]
 2. **B · 1962, le moteur jetable** : comment vendre un moteur qui tombe souvent en panne ? On fait payer l'heure de vol, pas la panne. [F014, F015, F016]
@@ -25,4 +25,4 @@
 
 **Fin** : en 1971, une perte que personne n'avait prévue a fait tomber Rolls-Royce. Aujourd'hui, la perte est dans le plan.
 
-**Rythme** : moments forts vers 3 min (le poulet), 5 min (la chute) et 7 min 30 (les avions démontés). Passages possibles en 3D : la pale, le poulet, l'avion démonté.
+**Rythme** : moments forts vers 3 min, 6 min et aux deux tiers (à placer avec la carte du rythme). Passages possibles en 3D : la pale, le poulet, l'avion démonté.

@@ -1,6 +1,6 @@
 {
  "video": "009-jet-engines",
- "stage": "V2_pending",
+ "stage": "block_C_script",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "franco: V2 (synopsis and cast), then his scenes (02_story/scenes_template_fr.md) or his go-ahead for the agent to write them",
+ "waiting_for": "agent: scenes and script (block C, session 1), with 02_story/explanations.md; then Franco reads the French version",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
-  "major": 0,
+  "major": 1,
   "minor": 0
  },
- "updated": "2026-12-27T08:00:00Z"
+ "updated": "2026-12-27T08:30:00Z"
 }
