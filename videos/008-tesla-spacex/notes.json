@@ -446,5 +446,19 @@
   "target": "main thumbnail",
   "problem": "Franco, 2026-12-26, redesign session, asked whether he keeps MUSK vs MUSK (with the title Elon Musk Lost a Deal With Himself) as the main thumbnail: « Garder MUSK vs MUSK »",
   "resolution": "N2 is the main thumbnail. N1 and N4 serve for Test & Compare if the account has it."
+ },
+ {
+  "id": "N0033",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "target": "thumbnails R1, R2, R3",
+  "severity": "minor",
+  "problem": "Franco, 2026-12-27, shown R1, R2 and R3 (ASML style, company names) and asked which one: 'je les valide tous'",
+  "status": "closed",
+  "resolution": "All three approved; he named no main one. Agent's advice: R1 first with 'Elon Musk Lost a Deal With Himself', the other two for an A/B test (needs YouTube advanced features). Franco uploads.",
+  "evidence": "session C 3, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer"
  }
 ]
