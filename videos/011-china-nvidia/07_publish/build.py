@@ -22,12 +22,12 @@ P = 'delegated (D-143), Franco decides at V4'
 pub = {'video': '011-china-nvidia', 'promise': 'China has Nvidia chips [F001] and its own [F003]; what it lacks is around the chip: the software [F019], the memory [F033] and the factory [F046]. The video shows the three, one after the other, and what China already does without them [F058].',
   'running_time_s': A['duration'], 'final_file': '00_PUBLISH/011-china-nvidia_final.mp4', 'titles': TITLES,
   'title_pick': {'main': 0, 'by': P, 'test_compare': [1, 2], 'facts': {'0': ['F001', 'F033'], '1': ['F019', 'F033', 'F046'], '2': ['F055', 'F067', 'F070']}},
-  'thumbnail': {'file': '07_publish/thumbnails/thumb_N1.png', 'text': 'WRONG PART?', 'status': 'generated'},
-  'thumbnail_options': [T('T1', 'N1', 'WRONG PART?', 'the golden memory is lifted, the processor is in the bin', 'the famous part goes to the bin', 'curiosity', 'main; '+P),
-    T('T2', 'N3', 'NOW COPY IT', 'the narrator in front of the opened chip', 'you have it, you cannot copy it', 'challenge', 'Test & Compare; '+P), T('T3', 'N5', '28x', 'a huge green stove, a tiny red one', 'a giant against a tiny one', 'surprise', 'Test & Compare; '+P)],
+  'thumbnail': {'file': '07_publish/thumbnails/thumb_R1.png', 'text': 'WRONG PART?', 'status': 'generated'},
+  'thumbnail_options': [T('T1', 'R1', 'WRONG PART?', 'the golden memory is lifted, the processor is in the bin', 'the famous part goes to the bin', 'curiosity', 'main; '+P),
+    T('T2', 'R3', 'NOW COPY IT', 'the narrator in front of the opened chip', 'you have it, you cannot copy it', 'challenge', 'Test & Compare; '+P), T('T3', 'R5', '28x', 'a huge green stove, a tiny red one', 'a giant against a tiny one', 'surprise', 'Test & Compare; '+P)],
   'description': desc, 'chapters': chapters, 'srt': '07_publish/subtitles.srt',
   'ai_disclosure': {'altered_or_synthetic': False, 'reason': "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."},
   'end_screen': {'from_s': round(A['duration']-7, 1), 'to_s': A['duration'], 'elements': [{'type': 'video', 'target': '003-nvidia (https://youtu.be/2731fs5nl3A) or 007-asml once online', 'place': 'left'}, {'type': 'subscribe', 'place': 'right, in the sky'}], 'note': 'calm restaurant front on the left; the red stove stays on the right'},
-  'playlist': {'name': 'Company stories'}, 'test_compare': {'available': None, 'plan': 'thumbnails N1 (main), N3, N5, each with its title', 'checked': '2026-12-27'},
+  'playlist': {'name': 'Company stories'}, 'test_compare': {'available': None, 'plan': 'thumbnails R1 (main), R3, R5, each with its title', 'checked': '2026-12-27'},
   'tags': ['Nvidia', 'Huawei', 'China chips', 'AI chips', 'CUDA', 'HBM', 'high bandwidth memory', 'DeepSeek', 'Ascend', 'export controls', 'company story'], 'hashtags': tags}
 (H/'publish.json').write_text(json.dumps(pub, indent=1, ensure_ascii=False)+'\n'); print(len(desc), 'chars;', len(pin), 'pinned;', [mm(c['t']) for c in chapters])

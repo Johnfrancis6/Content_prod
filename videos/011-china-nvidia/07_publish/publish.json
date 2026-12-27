@@ -33,7 +33,7 @@
   }
  },
  "thumbnail": {
-  "file": "07_publish/thumbnails/thumb_N1.png",
+  "file": "07_publish/thumbnails/thumb_R1.png",
   "text": "WRONG PART?",
   "status": "generated"
  },
@@ -41,7 +41,7 @@
   {
    "id": "T1",
    "pick": "main; delegated (D-143), Franco decides at V4",
-   "image": "thumb_N1.png: the golden memory is lifted, the processor is in the bin",
+   "image": "thumb_R1.png: the golden memory is lifted, the processor is in the bin",
    "text": "WRONG PART?",
    "status": "generated",
    "conflict": "the famous part goes to the bin",
@@ -50,7 +50,7 @@
   {
    "id": "T2",
    "pick": "Test & Compare; delegated (D-143), Franco decides at V4",
-   "image": "thumb_N3.png: the narrator in front of the opened chip",
+   "image": "thumb_R3.png: the narrator in front of the opened chip",
    "text": "NOW COPY IT",
    "status": "generated",
    "conflict": "you have it, you cannot copy it",
@@ -59,7 +59,7 @@
   {
    "id": "T3",
    "pick": "Test & Compare; delegated (D-143), Franco decides at V4",
-   "image": "thumb_N5.png: a huge green stove, a tiny red one",
+   "image": "thumb_R5.png: a huge green stove, a tiny red one",
    "text": "28x",
    "status": "generated",
    "conflict": "a giant against a tiny one",
@@ -127,7 +127,7 @@
  },
  "test_compare": {
   "available": null,
-  "plan": "thumbnails N1 (main), N3, N5, each with its title",
+  "plan": "thumbnails R1 (main), R3, R5, each with its title",
   "checked": "2026-12-27"
  },
  "tags": [

@@ -295,21 +295,21 @@
  },
  {
   "path": "00_PUBLISH/thumbnail_1_WRONG_PART.png",
-  "sha256": "c3315fb603a6819ff687817c342dd094e19f206969837baaa49ef17ca44e66fc",
+  "sha256": "55ea6287516ad2efa548be284b527c811fa21d6a2ec36af2163992d61f2590f6",
   "drive_id": "1ES3Mz7LkqUYHYs7P17o4wFxgxTzLFV9c",
   "added": "2026-12-27",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/thumbnail_2_NOW_COPY_IT.png",
-  "sha256": "a8c65d1749f83b13e3afb238956284cba120aaf8511756efbe4f0fd84a94ac6c",
+  "sha256": "3147bb1ecc05e7f26408159c38ac1d5614bdc67550f53a7a2bcdbef883fe5aac",
   "drive_id": "1GXohxfAE_Hkj3cNcMYs6FboI7JfLgg3z",
   "added": "2026-12-27",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/thumbnail_3_28x.png",
-  "sha256": "c64d5ba8ba14dd1cd4dc795fb3702a3aceb4e84a1d4e383a2704f7608ebbb0ce",
+  "sha256": "010960629a8858540c444263e20068083d731cc39d28c8570d22e36598d09b4b",
   "drive_id": "1IZfuE8K92Rab60tWwioJE-m2Ck6nBCuf",
   "added": "2026-12-27",
   "by": "final files"
@@ -374,6 +374,27 @@
   "path": "07_publish/thumbnails/thumb_N5.png",
   "sha256": "c64d5ba8ba14dd1cd4dc795fb3702a3aceb4e84a1d4e383a2704f7608ebbb0ce",
   "drive_id": "1fIoPMupFPh0oEFMcSQt1h2MDUz_A6IlH",
+  "added": "2026-12-27",
+  "by": "passages.py and title.js"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R1.png",
+  "sha256": "55ea6287516ad2efa548be284b527c811fa21d6a2ec36af2163992d61f2590f6",
+  "drive_id": "1WGhaLOJh4AZMWLCFdSzrpZtsbSmtRoD1",
+  "added": "2026-12-27",
+  "by": "passages.py and title.js"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R3.png",
+  "sha256": "3147bb1ecc05e7f26408159c38ac1d5614bdc67550f53a7a2bcdbef883fe5aac",
+  "drive_id": "1YanVSd9yOs_sSl34ndWlAGDc534-O0Q7",
+  "added": "2026-12-27",
+  "by": "passages.py and title.js"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R5.png",
+  "sha256": "010960629a8858540c444263e20068083d731cc39d28c8570d22e36598d09b4b",
+  "drive_id": "14uA1sY-GLttmupJnH7aezO5L5g6EqUdD",
   "added": "2026-12-27",
   "by": "passages.py and title.js"
  },

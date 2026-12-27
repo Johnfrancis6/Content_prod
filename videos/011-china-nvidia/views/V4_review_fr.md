@@ -11,6 +11,8 @@ Film fait seul de A à V4 (D-143) : tu n'as encore rien relu, ni le script, ni l
 2. [NOW COPY IT](https://drive.google.com/file/d/1GXohxfAE_Hkj3cNcMYs6FboI7JfLgg3z/view) + *If You Had Nvidia's Chip, Could You Copy It?*
 3. [28x](https://drive.google.com/file/d/1IZfuE8K92Rab60tWwioJE-m2Ck6nBCuf/view) + *Why China Still Can't Replace Nvidia*
 
+Mises à jour après la première livraison : NVIDIA et HUAWEI sont maintenant écrits sur les miniatures, comme tu l'avais demandé pour la 008. Les versions sans nom restent dans Drive `07_publish/thumbnails/` (`thumb_N1`, `N3`, `N5`).
+
 ## Notes du juge (il a lu, il n'a ni vu ni entendu)
 | | Accroche | Clarté | Rythme | Émotion | Fin |
 |---|---|---|---|---|---|
