@@ -1,6 +1,6 @@
 {
  "video": "010-sony-sensor",
- "version": 1,
+ "version": 3,
  "locked": false,
  "sections": [
   {
@@ -211,7 +211,7 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "Who's under that stone? And why a chip?",
        "facts": [],
        "keywords": [],
@@ -872,7 +872,7 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "So why wasn't everybody doing it?",
        "facts": [],
        "keywords": [],

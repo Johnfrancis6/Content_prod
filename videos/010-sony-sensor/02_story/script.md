@@ -57,7 +57,7 @@ NARRATOR (question): What's so hard about that little chip? And how long can Son
 > sound: gravel, birds; pop, click
 
 NARRATOR (calm): The answer starts in a cemetery. Japan, 1983 [F034]. A few engineers walk up to a grave, and they glue a chip to the stone [F034].
-NARRATOR (question): Who's under that stone? And why a chip?
+NARRATOR (question, relaunch): Who's under that stone? And why a chip?
 NARRATOR (irony): Before we find out, subscribe, right down here!
 
 ### B02.02 · The electronic eye
@@ -180,7 +180,7 @@ NARRATOR (reveal): A hundred. Twice the light [F045].
 > show: small gauge "750 → 3 micrometres" [F043]
 > sound: plane on wood, one long shaving
 
-NARRATOR (question): So why wasn't everybody doing it?
+NARRATOR (question, relaunch): So why wasn't everybody doing it?
 NARRATOR (calm): The idea was more than twenty years old [F039]. Some telescopes used it [F080]. But nobody could turn it out by the million [F080].
 NARRATOR (calm): Because when you flip a chip, you find the ground it was built on. Solid silicon. And now that's what's in the way.
 NARRATOR (calm): So you shave it off. You start at seven hundred and fifty micrometres. You stop at about three [F043].
