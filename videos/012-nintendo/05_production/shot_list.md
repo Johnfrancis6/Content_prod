@@ -179,49 +179,49 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 132 | 5:24.0 | 2.3 s | cut | x1.8 to x1.9 | the heads tilt left, then right |
 | 133 | 5:26.4 | 2.6 s | cut | x1.1 to x1.2 | the heads tilt left, then right |
 | 134 | 5:29.0 | 2.7 s | cut | x1.4 to x1.4 | he pays the difference himself; then Grandma passes, eyes on her phone |
-| 135 | 5:31.6 | 1.1 s | cut | x2.2 to x2.3 | he pays the difference himself; then Grandma passes, eyes on her phone |
+| 135 | 5:31.7 | 1.1 s | cut | x2.2 to x2.3 | he pays the difference himself; then Grandma passes, eyes on her phone |
 | 136 | 5:32.7 | 1.7 s | cut | x1.6 to x1.7 | he pays the difference himself; then Grandma passes, eyes on her phone |
-| 137 | 5:34.4 | 2.3 s | cut | x1.3 to x1.1 | he pays the difference himself; then Grandma passes, eyes on her phone |
+| 137 | 5:34.5 | 2.3 s | cut | x1.3 to x1.1 | he pays the difference himself; then Grandma passes, eyes on her phone |
 | 138 | 5:36.7 | 1.9 s | cut | x1.5 to x1.7 | he pays the difference himself; then Grandma passes, eyes on her phone |
-| 139 | 5:38.5 | 3.4 s | cut | x1.7 to x1.8 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
-| 140 | 5:41.9 | 2.4 s | cut | x1.6 to x1.7 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
-| 141 | 5:44.3 | 2.2 s | cut | x1.0 to x1.1 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
+| 139 | 5:38.6 | 3.4 s | cut | x1.7 to x1.8 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
+| 140 | 5:42.0 | 2.4 s | cut | x1.6 to x1.7 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
+| 141 | 5:44.4 | 2.2 s | cut | x1.0 to x1.1 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
 | 142 | 5:46.6 | 2.2 s | cut | x1.7 to x1.8 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
 | 143 | 5:48.8 | 1.6 s | cut | x1.5 to x1.7 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
-| 144 | 5:50.4 | 3.0 s | cut | x1.2 to x1.0 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
-| 145 | 5:53.4 | 4.6 s | cut | x1.1 to x1.6 | three red years; a finger pushes the scissors towards the paper people |
-| 146 | 5:58.0 | 1.9 s | cut | x1.4 to x1.5 | three red years; a finger pushes the scissors towards the paper people |
-| 147 | 5:59.9 | 1.8 s | cut | x1.7 to x2.1 | three red years; a finger pushes the scissors towards the paper people |
-| 148 | 6:01.7 | 3.4 s | cut | x1.6 to x1.7 | three red years; a finger pushes the scissors towards the paper people |
-| 149 | 6:05.1 | 2.2 s | cut | x1.2 to x1.4 | three red years; a finger pushes the scissors towards the paper people |
+| 144 | 5:50.5 | 3.0 s | cut | x1.2 to x1.0 | nine million crossed out; a forest of unsold bikes, cold tea on each table |
+| 145 | 5:53.5 | 4.6 s | cut | x1.1 to x1.6 | three red years; a finger pushes the scissors towards the paper people |
+| 146 | 5:58.1 | 1.9 s | cut | x1.4 to x1.5 | three red years; a finger pushes the scissors towards the paper people |
+| 147 | 5:60.0 | 1.8 s | cut | x1.7 to x2.1 | three red years; a finger pushes the scissors towards the paper people |
+| 148 | 6:01.8 | 3.4 s | cut | x1.6 to x1.7 | three red years; a finger pushes the scissors towards the paper people |
+| 149 | 6:05.2 | 2.2 s | cut | x1.2 to x1.4 | three red years; a finger pushes the scissors towards the paper people |
 | 150 | 6:07.3 | 3.1 s | cut | x2.0 to x2.2 | three red years; a finger pushes the scissors towards the paper people |
-| 151 | 6:10.4 | 1.1 s | cut | x2.0 to x2.1 | three red years; a finger pushes the scissors towards the paper people |
-| 152 | 6:11.5 | 3.1 s | cut | x1.1 to x1.3 | three red years; a finger pushes the scissors towards the paper people |
-| 153 | 6:14.6 | 3.2 s | cut | x1.1 to x1.3 | the bicycle waits, he packs his things |
+| 151 | 6:10.5 | 1.1 s | cut | x2.0 to x2.1 | three red years; a finger pushes the scissors towards the paper people |
+| 152 | 6:11.6 | 3.1 s | cut | x1.1 to x1.3 | three red years; a finger pushes the scissors towards the paper people |
+| 153 | 6:14.7 | 3.2 s | cut | x1.1 to x1.3 | the bicycle waits, he packs his things |
 | 154 | 6:17.8 | 2.2 s | cut | x1.6 to x1.8 | the bicycle waits, he packs his things |
 | 155 | 6:20.0 | 2.0 s | cut | x1.0 to x1.3 | who pays? he cuts his own banknote (HOLD) |
-| 156 | 6:22.0 | 1.2 s | cut | x2.1 to x2.1 | who pays? he cuts his own banknote (HOLD) |
+| 156 | 6:22.1 | 1.2 s | cut | x2.1 to x2.1 | who pays? he cuts his own banknote (HOLD) |
 | 157 | 6:23.2 | 1.8 s | cut | x2.4 to x2.6 | who pays? he cuts his own banknote (HOLD) |
-| 158 | 6:25.0 | 2.9 s | cut | x1.1 to x1.2 | who pays? he cuts his own banknote (HOLD) |
+| 158 | 6:25.1 | 2.9 s | cut | x1.1 to x1.2 | who pays? he cuts his own banknote (HOLD) |
 | 159 | 6:27.9 | 3.2 s | cut | x1.2 to x1.2 | who pays? he cuts his own banknote (HOLD) |
 | 160 | 6:31.1 | 3.2 s | cut | x1.1 to x1.4 | the light goes off; heads turn; HOLD on his face (HOLD) |
 | 161 | 6:34.3 | 3.2 s | cut | x1.1 to x1.3 | the light goes off; heads turn; HOLD on his face (HOLD) |
 | 162 | 6:37.5 | 1.2 s | cut | x1.8 to x2.0 | the light goes off; heads turn; HOLD on his face (HOLD) |
 | 163 | 6:38.7 | 3.7 s | cut | x2.5 to x2.9 | the light goes off; heads turn; HOLD on his face (HOLD) |
-| 164 | 6:42.3 | 4.6 s | cut | x1.5 to x2.8 | LINK the two halves of the banknote curl into a wheel |
+| 164 | 6:42.4 | 4.6 s | cut | x1.5 to x2.8 | LINK the two halves of the banknote curl into a wheel |
 
 ## S07 · The folding bicycle
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
 | 165 | 6:47.0 | 1.2 s | cut | x1.4 to x1.0 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
 | 166 | 6:48.2 | 3.0 s | cut | x1.7 to x1.8 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
-| 167 | 6:51.1 | 2.6 s | cut | x1.1 to x1.1 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
-| 168 | 6:53.7 | 1.3 s | cut | x1.9 to x1.9 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
-| 169 | 6:55.0 | 1.2 s | cut | x1.9 to x2.1 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
+| 167 | 6:51.2 | 2.6 s | cut | x1.1 to x1.1 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
+| 168 | 6:53.8 | 1.3 s | cut | x1.9 to x1.9 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
+| 169 | 6:55.1 | 1.2 s | cut | x1.9 to x2.1 | the same workshop at night; Iwata sits apart and hands over a tool before they ask |
 | 170 | 6:56.2 | 1.8 s | cut | x1.1 to x1.3 | two bicycles become one; it folds, a click (HOLD) |
 | 171 | 6:58.0 | 1.4 s | cut | x1.3 to x1.4 | two bicycles become one; it folds, a click (HOLD) |
-| 172 | 6:59.4 | 1.1 s | cut | x1.6 to x1.7 | two bicycles become one; it folds, a click (HOLD) |
-| 173 | 7:00.5 | 1.6 s | cut | x1.3 to x1.4 | two bicycles become one; it folds, a click (HOLD) |
+| 172 | 6:59.5 | 1.1 s | cut | x1.6 to x1.7 | two bicycles become one; it folds, a click (HOLD) |
+| 173 | 7:00.6 | 1.6 s | cut | x1.3 to x1.4 | two bicycles become one; it folds, a click (HOLD) |
 | 174 | 7:02.2 | 1.8 s | cut | x1.1 to x1.1 | three younger colleagues carry it out; he stays with his notes |
 | 175 | 7:04.0 | 2.9 s | cut | x1.4 to x1.4 | three younger colleagues carry it out; he stays with his notes |
 | 176 | 7:06.9 | 1.6 s | cut | x1.8 to x1.9 | three younger colleagues carry it out; he stays with his notes |
@@ -230,47 +230,47 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 179 | 7:13.1 | 5.0 s | cut | x1.0 to x1.1 | the same picture, his stool empty, the lamp still on; HOLD, no music (HOLD) |
 | 180 | 7:18.1 | 2.3 s | cut | x2.2 to x2.5 | the same picture, his stool empty, the lamp still on; HOLD, no music (HOLD) |
 | 181 | 7:20.4 | 1.5 s | cut | x1.1 to x1.1 | LINK the calendar leaves blow through the workshop and out into the street |
-| 182 | 7:21.8 | 3.2 s | cut | x1.1 to x2.1 | sunrise, the blind goes up |
+| 182 | 7:21.9 | 3.2 s | cut | x1.1 to x2.1 | sunrise, the blind goes up |
 | 183 | 7:25.1 | 1.9 s | cut | x1.5 to x2.0 | chain, slipper, ticket: the three parts come back |
 | 184 | 7:27.0 | 2.0 s | cut | x1.4 to x1.5 | chain, slipper, ticket: the three parts come back |
-| 185 | 7:28.9 | 3.1 s | cut | x1.7 to x1.9 | chain, slipper, ticket: the three parts come back |
-| 186 | 7:32.0 | 1.0 s | cut | x1.9 to x1.7 | chain, slipper, ticket: the three parts come back |
+| 185 | 7:29.0 | 3.1 s | cut | x1.7 to x1.9 | chain, slipper, ticket: the three parts come back |
+| 186 | 7:32.1 | 1.1 s | cut | x1.9 to x1.7 | chain, slipper, ticket: the three parts come back |
 | 187 | 7:33.1 | 1.4 s | cut | x1.0 to x1.1 | chain, slipper, ticket: the three parts come back |
 | 188 | 7:34.5 | 1.1 s | cut | x1.2 to x1.6 | the train again; the bored worker unfolds a small box and smiles |
-| 189 | 7:35.5 | 3.2 s | cut | x1.3 to x1.0 | the street rides (HOLD) |
-| 190 | 7:38.7 | 3.7 s | cut | x1.3 to x1.4 | the lamp, the bench, the folded bicycle, the empty stool (HOLD) |
+| 189 | 7:35.6 | 3.2 s | cut | x1.3 to x1.0 | the street rides (HOLD) |
+| 190 | 7:38.8 | 3.7 s | cut | x1.3 to x1.4 | the lamp, the bench, the folded bicycle, the empty stool (HOLD) |
 
 ## S08 · The heavier bicycle
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
 | 191 | 7:42.5 | 2.2 s | cut | x1.0 to x1.3 | a small engine strapped to the bicycle; it leaves without Grandma |
 | 192 | 7:44.7 | 1.4 s | cut | x1.9 to x2.0 | a small engine strapped to the bicycle; it leaves without Grandma |
-| 193 | 7:46.0 | 2.4 s | cut | x1.4 to x1.1 | a small engine strapped to the bicycle; it leaves without Grandma |
-| 194 | 7:48.4 | 1.8 s | cut | x1.2 to x1.6 | the tag turns: 450 becomes 500; twice the Wii |
+| 193 | 7:46.1 | 2.4 s | cut | x1.4 to x1.1 | a small engine strapped to the bicycle; it leaves without Grandma |
+| 194 | 7:48.5 | 1.8 s | cut | x1.2 to x1.6 | the tag turns: 450 becomes 500; twice the Wii |
 | 195 | 7:50.2 | 1.6 s | cut | x2.0 to x2.1 | the tag turns: 450 becomes 500; twice the Wii |
-| 196 | 7:51.7 | 2.1 s | cut | x1.3 to x1.4 | the tag turns: 450 becomes 500; twice the Wii |
-| 197 | 7:53.8 | 2.0 s | cut | x1.4 to x1.2 | the crowd in front of the race car |
-| 198 | 7:55.8 | 1.2 s | cut | x1.6 to x1.7 | the crowd in front of the race car |
+| 196 | 7:51.8 | 2.1 s | cut | x1.3 to x1.4 | the tag turns: 450 becomes 500; twice the Wii |
+| 197 | 7:53.9 | 2.0 s | cut | x1.4 to x1.2 | the crowd in front of the race car |
+| 198 | 7:55.9 | 1.2 s | cut | x1.6 to x1.7 | the crowd in front of the race car |
 | 199 | 7:57.0 | 3.1 s | cut | x1.1 to x1.0 | the crowd in front of the race car |
 | 200 | 8:00.1 | 1.8 s | cut | x1.1 to x1.3 | LINK the price tag flips over: its back is a business card (HOLD) |
-| 201 | 8:01.9 | 2.1 s | cut | x1.7 to x2.6 | LINK the price tag flips over: its back is a business card (HOLD) |
+| 201 | 8:02.0 | 2.1 s | cut | x1.7 to x2.6 | LINK the price tag flips over: its back is a business card (HOLD) |
 
 ## S09 · The card
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
 | 202 | 8:04.0 | 3.1 s | cut | x1.0 to x1.1 | the four parts, one per sentence |
 | 203 | 8:07.1 | 1.9 s | cut | x1.8 to x1.5 | the four parts, one per sentence |
-| 204 | 8:08.9 | 1.8 s | cut | x1.4 to x1.8 | the four parts, one per sentence |
-| 205 | 8:10.7 | 2.9 s | cut | x1.3 to x1.4 | the four parts, one per sentence |
-| 206 | 8:13.6 | 2.5 s | cut | x1.4 to x1.1 | the four parts, one per sentence |
-| 207 | 8:16.1 | 1.8 s | cut | x1.4 to x1.4 | the four parts, one per sentence |
-| 208 | 8:17.9 | 1.8 s | cut | x1.2 to x1.3 | the four parts, one per sentence |
+| 204 | 8:09.0 | 1.8 s | cut | x1.4 to x1.8 | the four parts, one per sentence |
+| 205 | 8:10.8 | 2.9 s | cut | x1.3 to x1.4 | the four parts, one per sentence |
+| 206 | 8:13.7 | 2.5 s | cut | x1.4 to x1.1 | the four parts, one per sentence |
+| 207 | 8:16.2 | 1.8 s | cut | x1.4 to x1.4 | the four parts, one per sentence |
+| 208 | 8:18.0 | 1.8 s | cut | x1.2 to x1.3 | the four parts, one per sentence |
 | 209 | 8:19.7 | 4.1 s | cut | x1.0 to x1.2 | the same stage, empty seats |
-| 210 | 8:23.8 | 1.8 s | cut | x1.9 to x2.3 | the same stage, empty seats |
+| 210 | 8:23.9 | 1.8 s | cut | x1.9 to x2.3 | the same stage, empty seats |
 | 211 | 8:25.7 | 3.2 s | cut | x2.0 to x2.4 | the card, only his name; the calculator lights up on "gamer"; HOLD (HOLD) |
-| 212 | 8:28.8 | 2.2 s | cut | x1.7 to x1.9 | the card, only his name; the calculator lights up on "gamer"; HOLD (HOLD) |
-| 213 | 8:31.0 | 3.0 s | cut | x1.3 to x1.6 | the card, only his name; the calculator lights up on "gamer"; HOLD (HOLD) |
-| 214 | 8:34.0 | 2.6 s | cut | x1.6 to x1.5 | the weak machines in a row in the grass |
-| 215 | 8:36.6 | 1.5 s | cut | x1.1 to x1.0 | the weak machines in a row in the grass |
+| 212 | 8:28.9 | 2.2 s | cut | x1.7 to x1.9 | the card, only his name; the calculator lights up on "gamer"; HOLD (HOLD) |
+| 213 | 8:31.1 | 3.0 s | cut | x1.3 to x1.6 | the card, only his name; the calculator lights up on "gamer"; HOLD (HOLD) |
+| 214 | 8:34.1 | 2.6 s | cut | x1.6 to x1.5 | the weak machines in a row in the grass |
+| 215 | 8:36.7 | 1.5 s | cut | x1.1 to x1.0 | the weak machines in a row in the grass |
 | 216 | 8:38.2 | 4.8 s | cut | x1.0 to x1.0 | the call; the lamp wobbles; then a calm window for the end screen |
 | 217 | 8:43.0 | 6.5 s | continue | x1.0 to x1.1 | the call; the lamp wobbles; then a calm window for the end screen |

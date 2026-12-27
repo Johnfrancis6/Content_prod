@@ -7,10 +7,10 @@
  "vo1_max_wer": 0.03,
  "first_seed": 1235,
  "throughput": {
-  "takes": 82,
-  "compute_s": 2441,
-  "audio_s": 459,
-  "x_real_time": 5.32,
+  "takes": 83,
+  "compute_s": 2513,
+  "audio_s": 463,
+  "x_real_time": 5.42,
   "where": "session container, 4 CPU, no GPU, in the background"
  },
  "lines": [
@@ -1451,22 +1451,27 @@
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L06.01.04.wav",
-   "take": 1,
-   "take_file": "enR/L06.01.04.wav",
-   "seed": 1235,
+   "take": 2,
+   "take_file": "en1240R/L06.01.04.wav",
+   "seed": 1240,
    "candidates": [
     {
      "seed": 1235,
      "wer": 0.0,
      "f0_ratio": 1.464
+    },
+    {
+     "seed": 1240,
+     "wer": 0.0,
+     "f0_ratio": 1.047
     }
    ],
-   "duration_s": 4.374,
-   "words_per_s": 3.43,
+   "duration_s": 4.427,
+   "words_per_s": 3.39,
    "heard": "Iwata admits it himself. Some people think it's just the old machine with a pad.",
    "wer": 0.0,
-   "f0_ratio": 1.464,
-   "end_db": -62.4,
+   "f0_ratio": 1.047,
+   "end_db": -64.2,
    "retake": false,
    "status": "ok"
   },

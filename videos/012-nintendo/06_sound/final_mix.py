@@ -43,7 +43,8 @@ T = [0.0] + [round(a(l) - .4, 2) for l, _ in P[1:]] + [N]
 m.AMB = [(T[i], T[i + 1], P[i][1]) for i in range(len(P))]
 m.NEW |= {"TRAIN", "NIGHT", "CITYN", "STREET", "FAIR"}
 m.PART.update({"TRAIN": (4, 55), "NIGHT": (2, 40), "CITYN": (3, 40), "STREET": (2, 26), "FAIR": (2, 40), "RAIN": (2, 33)})
-G, C, H = m.G, m.C, m.H
+G, C, H = -18.5, m.C, m.H  # D-145: pop-ins and contacts peak at -16 to -20 dBFS
+m.CUES = {k: (v[0], G if v[1] == m.G else v[1], *v[2:]) for k, v in m.CUES.items()}
 pop = lambda *t: ("sfx/POP", G, .3, t or (0,))
 m.CUES.update({
     "engines idle": ("new/RACE", G, 2.6), "flag": ("sfx/WHOOSH", G, .6), "tokens": ("sfx/COIN", G, .8), "squeaky wheel": ("new/BIKE", G - 2, 1.6), "bicycle bell": ("new/BIKEBELL", C, 1.2), "wheel comes off": ("sfx/CLICK", C, .3),
@@ -55,7 +56,7 @@ m.CUES.update({
     "ticket punch": ("sfx/CLICK", C, .3), "park": ("new/FAIR", G - 3, 2.5), "ticket torn": ("sfx/PAGE", G, .4), "soft bump": ("sfx/SUITCASE", G + 2, .6), "chalk": ("sfx/SCRATCH", G, .8), "ten tickets": pop(0, .15, .3, .45, .6), "phone buzz": ("new/BUZZ", G - 3, .8), "wind": ("sfx/WIND", G - 3, 2.0),
     "paper lands": ("sfx/PAGE", G, .4), "rain": ("amb/RAIN", G - 5, 2.0), "small slide": ("sfx/SLIDE", G - 2, .5), "pen": ("sfx/SCRIBBLE", G, .7), "footsteps": ("sfx/STEPS", G, 1.4), "clock": ("sfx/SWITCH", G - 3, .3, (0, .6, 1.2)), "red bar": ("sfx/SUITCASE", G, .5), "scissors slide": ("sfx/SLIDE", G, .8), "scissors": ("new/SCISSORS", G, .5),
     "one clean cut": ("new/SCISSORS", C, .8), "cardboard box": ("sfx/SUITCASE", G - 2, .5), "light switch": ("sfx/SWITCH", G + 2, .4), "chair": ("sfx/CHAIR", G, 1.0), "paper curls": ("sfx/PAGE", G - 2, .5), "tools": ("new/RATCHET", G - 3, .9), "one perfect click": ("sfx/CLICK", H, .35), "lamp hum": ("sfx/PING", -90., .1),
-    "heavy box": ("sfx/SUITCASE", H - 4, .7), "heavy fall": ("sfx/HAMMER", H - 2, 1.0), "metal blind": ("sfx/ZIP", C, 1.2), "small cheer": ("sfx/CHEER", G - 4, 1.2), "wheel rolls": ("new/BIKE", G, 1.4),
+    "plate": ("sfx/SUITCASE", G - 1, .35), "soft pop": pop(0), "heavy box": ("sfx/SUITCASE", H - 4, .7), "heavy fall": ("sfx/HAMMER", H - 2, 1.0), "metal blind": ("sfx/ZIP", C, 1.2), "small cheer": ("sfx/CHEER", G - 4, 1.2), "wheel rolls": ("new/BIKE", G, 1.4),
     "paper": ("sfx/PAGE", G, .4, (0, .25, .5, .75, 1.0)), "blind": ("sfx/ZIP", C, 1.2), "neon": ("new/CITYN", G - 4, 2.0), "small motor": ("new/MOTOR", C - 2, 2.6), "tag flips": ("sfx/PAGE", G + 2, .4), "engine idles": ("new/RACE", G, 2.4), "crowd": ("sfx/WALKCROWD", G - 4, 2.5),
     "soft click": ("sfx/CLICK", G, .3), "part out": ("sfx/STRETCHS", C, .6), "hall goes quiet": ("amb/HALL", G - 6, 1.5), "birds": ("amb/BIRDS", G - 4, 2.0), "lamp wobbles": ("sfx/PLATES", G - 2, .8)})
 m.OFF.update({"FAN": 7.4, "TRAIN": 8.0, "MOTOR": 5.0, "RACEPASS": 1.2})
