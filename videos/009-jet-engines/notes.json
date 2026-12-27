@@ -516,5 +516,19 @@
   "target": "stops of blocks C and D",
   "problem": "Franco, 2026-12-27, during the voice step: « continue le process jusqu'a la video finale »",
   "resolution": "Read as: do not wait for him between steps (voice, French text, animatic, picture, sound) up to the final film; each result is still sent to him. It is not V3 nor V4: neither is recorded as approved, and publication stays his."
+ },
+ {
+  "id": "N0038",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "open",
+  "evidence": "session C 2, 2026-12-27",
+  "reason": null,
+  "closed_by": null,
+  "target": "music of the final mix",
+  "problem": "Franco, 2026-12-27: « je valide .mais refais  moi  ecouter les differents sont . certains  sont a enlever ( je parle des musics) », to: « Valides-tu la vidéo finale de la 009, avec sa piste française ? »",
+  "resolution": null
  }
 ]
