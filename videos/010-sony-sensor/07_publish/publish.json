@@ -1,0 +1,150 @@
+{
+ "video": "010-sony-sensor",
+ "promise": "Sony sold 39 million phones a year, then 3 million [F001] [F002], yet the main camera of the iPhone 18 Pro Max is a Sony sensor [F023]: the video shows how the eye was built, how the phones lost, and who wants to replace it.",
+ "running_time_s": 701.4,
+ "final_file": "00_PUBLISH/010-sony-sensor_final.mp4",
+ "titles": [
+  "Sony Lost the Phone War. It's Still Inside the iPhone.",
+  "Who Really Made the Camera in Your Phone?",
+  "Why Sony Phones Failed (and Its Camera Won)"
+ ],
+ "title_pick": {
+  "main": 0,
+  "by": "agent, delegated (D-143, N0004)",
+  "test_compare": [
+   1,
+   2
+  ],
+  "facts": {
+   "0": [
+    "F001",
+    "F002",
+    "F023"
+   ],
+   "1": [
+    "F018",
+    "F023",
+    "F024"
+   ],
+   "2": [
+    "F006",
+    "F015"
+   ]
+  }
+ },
+ "thumbnail": {
+  "file": "07_publish/thumbnails/thumb_N1.png",
+  "text": "NOT APPLE’S",
+  "status": "imported"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "pick": "main (agent, D-143)",
+   "image": "thumb_N1.png: the lens opens, a Sony chip with a living eye looks out",
+   "text": "NOT APPLE’S",
+   "status": "generated",
+   "conflict": "an eye that is not at home",
+   "emotion": "surprise"
+  },
+  {
+   "id": "T2",
+   "pick": "Test & Compare (agent, D-143)",
+   "image": "thumb_N2.png: one giant sensor",
+   "text": "THEY NEED THIS",
+   "status": "generated",
+   "conflict": "one part, everybody wants it",
+   "emotion": "curiosity"
+  },
+  {
+   "id": "T3",
+   "pick": "Test & Compare (agent, D-143)",
+   "image": "thumb_N3.png: a broken Sony phone falls down the steps",
+   "text": "39M / 3M",
+   "status": "generated",
+   "conflict": "the fall",
+   "emotion": "shock"
+  }
+ ],
+ "description": "Sony lost the phone war, yet the phones that beat it buy its camera sensor. How do you lose a war and end up inside the winners, and how long can it last?\n\n0:00 The eye in your phone\n0:30 A chip on a grave\n2:10 Rain on a roof\n3:43 Flip it over\n5:35 The office in the basement\n7:10 Losing the phone war\n8:08 Selling eyes to rivals\n9:18 Who comes next?\n\nGo further\nThe engineers tell how the sensor went to the basement (Sony): https://www.sony-semicon.com/en/feature/2022120203.html\nKazuo Iwama and the chip on his grave (Semiconductor History Museum of Japan): https://www.shmj.or.jp/english/pioneers/pnr08.html\nTim Cook at the Sony plant (MacRumors): https://www.macrumors.com/2022/12/13/tim-cook-apple-sony-camera-partnership/\n\nVoices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 27 December 2026. All sources: pinned comment.\n\n#Sony #iPhone #Smartphones",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "The eye in your phone"
+  },
+  {
+   "t": 30.393,
+   "title": "A chip on a grave"
+  },
+  {
+   "t": 130.95,
+   "title": "Rain on a roof"
+  },
+  {
+   "t": 223.965,
+   "title": "Flip it over"
+  },
+  {
+   "t": 335.046,
+   "title": "The office in the basement"
+  },
+  {
+   "t": 430.657,
+   "title": "Losing the phone war"
+  },
+  {
+   "t": 488.06,
+   "title": "Selling eyes to rivals"
+  },
+  {
+   "t": 558.089,
+   "title": "Who comes next?"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."
+ },
+ "end_screen": {
+  "from_s": 694.4,
+  "to_s": 701.4,
+  "elements": [
+   {
+    "type": "video",
+    "target": "007-asml, 008-tesla-spacex or 009-jet-engines once online, or 003-nvidia (https://youtu.be/2731fs5nl3A)",
+    "place": "left"
+   },
+   {
+    "type": "subscribe",
+    "place": "right"
+   }
+  ],
+  "note": "see the end screen of S10"
+ },
+ "playlist": {
+  "name": "Company stories"
+ },
+ "test_compare": {
+  "available": null,
+  "plan": "thumbnails N1 (main), N2, N3, each with its title",
+  "checked": "2026-12-27"
+ },
+ "tags": [
+  "Sony",
+  "image sensor",
+  "iPhone camera",
+  "Sony Xperia",
+  "Samsung",
+  "CMOS sensor",
+  "Kazuo Iwama",
+  "TSMC",
+  "smartphone camera",
+  "company story"
+ ],
+ "hashtags": [
+  "#Sony",
+  "#iPhone",
+  "#Smartphones"
+ ]
+}

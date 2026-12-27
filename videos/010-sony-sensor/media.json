@@ -910,6 +910,20 @@
   "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235, 1237, 1239, final_voice.py"
  },
  {
+  "path": "05_production/frames3d.zip",
+  "sha256": "67740a64a06d25dc1a060e16b194441192b891b725da1057c338ce78b5270324",
+  "drive_id": "11K1q2E8gUBsC7PrF4UgsXFyvBNgvmLLa",
+  "added": "2026-12-27",
+  "by": "passages.py (Blender), jpg frames"
+ },
+ {
+  "path": "06_sound/final_en.wav",
+  "sha256": "0b8d6b8e1d3f9abd32e682c91c990fd49f7bbb9d1a69409a073413111b292f55",
+  "drive_id": "1mdgaANIb9Ulc1gVk2Q2o0d5WLybd63qJ",
+  "added": "2026-12-27",
+  "by": "agent, code of the repository"
+ },
+ {
   "path": "06_sound/new/BUZZ.mp3",
   "sha256": "0125e5aac83f431305263569134611567f6823ef29ac52446b23ccac210b60f4",
   "drive_id": "1MNxd5WQ3QTUX2acYoHr2OW_Y7ztsiRiy",
