@@ -13,7 +13,7 @@ spec.loader.exec_module(v)
 EXPLAIN = set("L02.01.02 L02.02.02 L02.02.03 L03.01.04 L03.02.01 L03.03.02 L04.01.03 L04.01.04 L05.01.01 L05.02.02 L05.02.03 L05.02.04 L05.03.02 L06.01.04 L06.02.02".split())
 SAY = [(r"\b2006\b", "deux mille six"), (r"\b2022\b", "deux mille vingt-deux"), (r"\b2024\b", "deux mille vingt-quatre"), (r"\b2025\b", "deux mille vingt-cinq"), (r"\b2026\b", "deux mille vingt-six"), (r"\b2030\b", "deux mille trente"),
        (r"\bLe 14 décembre", "Le quatorze décembre"), (r"\bCUDA\b", "Couda"), (r"\bIA\b", "I.A."), (r"\bCXMT\b", "C.X.M.T."), (r"\bIDC\b", "I.D.C."), (r"\bASML\b", "A.S.M.L."), (r"\bSK Hynix\b", "S.K. Hynix"), (r"\bNvidia\b", "Envidia"), (r"\bHuawei\b", "Oua-oué"),
-       (r"\bchatbot\b", "tchatbotte"), (r"[«»]", ""), (r"\s+([.,])", r"\1")]
+       (r"\bEpoch\b", "Époque"), (r"\bchatbot\b", "tchatbotte"), (r"[«»]", ""), (r"\s+([.,])", r"\1")]
 
 
 def script():

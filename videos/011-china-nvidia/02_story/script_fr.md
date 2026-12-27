@@ -130,7 +130,7 @@ Retour dans votre cuisine. Le meilleur fourneau du monde est toujours sur la tab
 Il vous manque le livre de recettes, vingt ans de pages. Il vous manque le frigo, car personne n'a le droit de vous en vendre un bon. Et il vous manque l'atelier, où presque toute la meilleure mémoire finissait à la poubelle.
 La Chine avait la puce de Nvidia depuis le début. La puce n'a jamais été toute la machine.
 
-Va-t-elle rattraper son retard ? Epoch pense que les puces de Huawei garderont trois à quatre ans de retard, au moins jusqu'en 2030.
+Va-t-elle rattraper son retard ? Selon Epoch, Huawei gardera trois à quatre ans de retard, jusqu'en 2030 au moins.
 Mais regardez le cuisinier. Il a arrêté de copier le fourneau. Il écrit son propre livre.
 Alors, qu'est-ce qui arrivera en premier : le livre, le frigo ou l'atelier ? Un mot, en commentaire.
 On ne peut pas copier une cuisine. Mais on peut en construire une autre.

@@ -1,0 +1,1641 @@
+{
+ "total_s": 678.956,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "voice": "N:hook",
+   "text": "Un technicien chauffe une pièce d'ordinateur jusqu'à faire fondre le métal. Il garde un tout petit bloc. Le processeur ? Directement à la poubelle.",
+   "start": 0.0,
+   "end": 8.414,
+   "en_start": 0.0,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    0.0,
+    4.0,
+    6.0,
+    7.208
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L01.02.01",
+   "voice": "N:tension",
+   "text": "Selon la presse, ça se passe en Chine. Et la Chine ne manque pas de puces Nvidia. Plus de six cent mille y ont été livrées rien qu'au premier semestre 2026.",
+   "start": 8.714,
+   "end": 17.164,
+   "en_start": 8.714,
+   "rate": 1,
+   "wer": 0.103,
+   "take": "s1235",
+   "sentences": [
+    8.714,
+    10.974,
+    13.414
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L01.03.01",
+   "voice": "N:question",
+   "text": "Alors pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ? Que lui manque-t-il ?",
+   "start": 18.285,
+   "end": 22.408,
+   "en_start": 18.285,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    18.285,
+    21.565
+   ],
+   "aligned": true,
+   "gain_db": 3.8
+  },
+  {
+   "id": "L01.03.02",
+   "voice": "N:question",
+   "text": "Et qui jette le processeur ?",
+   "start": 23.265,
+   "end": 24.762,
+   "en_start": 23.265,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    23.265
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "Pour comprendre son geste, il faut une cuisine. La vôtre. Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.",
+   "start": 26.003,
+   "end": 34.256,
+   "en_start": 26.003,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    26.003,
+    28.663,
+    29.483,
+    32.743
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:explain",
+   "text": "C'est une puce Nvidia. Un fourneau pour l'intelligence artificielle. On y verse des nombres, des montagnes de nombres. Il les cuit, très vite. Et il en sort un chatbot.",
+   "start": 34.454,
+   "end": 43.968,
+   "en_start": 34.454,
+   "rate": 1,
+   "wer": 0.03,
+   "take": "s1235",
+   "sentences": [
+    34.454,
+    36.234,
+    38.694,
+    41.154,
+    42.794
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L02.01.03",
+   "voice": "N:question",
+   "text": "Vous voulez fabriquer le même. Alors, vous prenez un tournevis.",
+   "start": 44.577,
+   "end": 48.817,
+   "en_start": 44.577,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    44.577,
+    46.545
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L02.01.04",
+   "voice": "N:irony",
+   "text": "Abonnez-vous, juste ici ! On démonte les géants, pour voir comment ils marchent.",
+   "start": 48.977,
+   "end": 53.29,
+   "en_start": 48.977,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    48.977,
+    50.837
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L02.02.01",
+   "voice": "N:calm",
+   "text": "Vous retirez toutes les vis. Vous regardez partout. Et il n'y a aucun secret. Personne n'a caché de cristal magique au fond.",
+   "start": 55.676,
+   "end": 62.573,
+   "en_start": 55.676,
+   "rate": 1.026,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    55.676,
+    57.277,
+    58.537,
+    60.022
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L02.02.02",
+   "voice": "N:explain",
+   "text": "Vous pourriez même construire le vôtre. La Chine l'a fait, au début avec des pièces étrangères. Huawei, le géant du téléphone, en fabrique un.",
+   "start": 62.733,
+   "end": 69.267,
+   "en_start": 62.729,
+   "rate": 1.097,
+   "wer": 0.035,
+   "take": "s1235",
+   "sentences": [
+    62.733,
+    64.453,
+    66.891
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L02.02.03",
+   "voice": "N:explain",
+   "text": "Il est plus lent. Sur le papier, sa meilleure puce fait environ la moitié du travail de celle que Nvidia a lancée en 2022. Le fondateur de Huawei ne s'en cache pas :",
+   "start": 69.427,
+   "end": 77.045,
+   "en_start": 69.403,
+   "rate": 1.072,
+   "wer": 0.008,
+   "take": "s1235",
+   "sentences": [
+    69.427,
+    70.166,
+    75.218
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L02.02.04",
+   "voice": "N:calm",
+   "text": "« Nous avons encore une génération de retard sur la performance d'une puce seule. »",
+   "start": 77.205,
+   "end": 80.316,
+   "en_start": 77.189,
+   "rate": 1.066,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    77.205
+   ],
+   "aligned": true,
+   "gain_db": 5.9
+  },
+  {
+   "id": "L02.02.05",
+   "voice": "N:irony",
+   "text": "Bon. Le dîner sera un peu en retard. Ça reste un dîner.",
+   "start": 80.6,
+   "end": 84.589,
+   "en_start": 80.6,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    80.6,
+    81.34,
+    83.691
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L02.03.01",
+   "voice": "N:tension",
+   "text": "Alors, expliquez-moi ceci. En octobre 2026, selon Reuters, trois géants chinois de la tech ont commandé plus de trois millions de cartes graphiques Nvidia. Commandé, pas reçu. Nvidia ne peut pas tout leur promettre.",
+   "start": 85.009,
+   "end": 97.5,
+   "en_start": 85.009,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    85.009,
+    86.849,
+    94.383,
+    95.888
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L02.03.02",
+   "voice": "N:irony",
+   "text": "Et ce ne sont même pas les gros fourneaux. L'Amérique bloque les meilleurs. Ceux-là, ce sont plutôt des réchauds de camping.",
+   "start": 97.688,
+   "end": 104.129,
+   "en_start": 97.688,
+   "rate": 1,
+   "wer": 0.02,
+   "take": "s1235",
+   "sentences": [
+    97.688,
+    99.648,
+    102.048
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L02.03.03",
+   "voice": "N:question",
+   "text": "Pourquoi faire la queue pour le réchaud du rival, quand il y a un gros fourneau fait à la maison ? En partie parce que Huawei n'en fabrique pas assez. Pour le reste, demandez au cuisinier.",
+   "start": 104.367,
+   "end": 113.833,
+   "en_start": 104.367,
+   "rate": 1,
+   "wer": 0.014,
+   "take": "s1235",
+   "sentences": [
+    104.367,
+    109.487,
+    111.991
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L03.01.01",
+   "voice": "N:calm",
+   "text": "Il a une recette qu'il connaît par cœur. Bouton de gauche sur sept. Attendre le clic. Puis mettre le beurre.",
+   "start": 114.397,
+   "end": 120.998,
+   "en_start": 114.397,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    114.397,
+    116.917,
+    118.631,
+    119.837
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L03.01.02",
+   "voice": "N:calm",
+   "text": "Il passe au nouveau fourneau. Le bouton est à droite. Il n'y a pas de sept. Et rien ne fait clic.",
+   "start": 121.601,
+   "end": 126.827,
+   "en_start": 121.601,
+   "rate": 1,
+   "wer": 0.057,
+   "take": "s1235",
+   "sentences": [
+    121.601,
+    123.321,
+    124.626,
+    125.85
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L03.01.03",
+   "voice": "N:irony",
+   "text": "Il trouve où est la flamme.",
+   "start": 127.136,
+   "end": 128.728,
+   "en_start": 127.136,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    127.136
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L03.01.04",
+   "voice": "N:explain",
+   "text": "Ça, c'est le logiciel. Chaque IA est une recette, écrite pour un type de fourneau. Celles de Nvidia sont écrites avec un outil nommé CUDA, sorti en 2006. Aujourd'hui, Nvidia compte sept millions et demi de personnes qui cuisinent avec ses outils.",
+   "start": 129.847,
+   "end": 144.794,
+   "en_start": 129.847,
+   "rate": 1,
+   "wer": 0.052,
+   "take": "s1235",
+   "sentences": [
+    129.847,
+    131.791,
+    135.568,
+    140.298
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L03.01.05",
+   "voice": "N:reveal",
+   "text": "Quand un nouveau cuisinier est bloqué, quelqu'un, quelque part, a déjà brûlé ce plat pour lui.",
+   "start": 145.344,
+   "end": 149.923,
+   "en_start": 145.344,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    145.344
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L03.02.01",
+   "voice": "N:explain",
+   "text": "Et on ne peut pas juste déplacer le livre. Ce code ne tourne pas sur les puces de Huawei. Il faut en réécrire une bonne partie.",
+   "start": 151.221,
+   "end": 157.053,
+   "en_start": 151.221,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    151.221,
+    153.217,
+    155.445
+   ],
+   "aligned": true,
+   "gain_db": 1.6
+  },
+  {
+   "id": "L03.02.02",
+   "voice": "N:question",
+   "text": "Ça prend combien de temps ?",
+   "start": 157.379,
+   "end": 158.462,
+   "en_start": 157.379,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    157.379
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L03.02.03",
+   "voice": "N:calm",
+   "text": "Un ingénieur donne un exemple. Pour un modèle au code ouvert, deux ou trois personnes, environ un mois. Pour un gros modèle au code fermé, dix personnes. Pendant plus de six mois. Prenez un sac de couchage.",
+   "start": 159.353,
+   "end": 171.253,
+   "en_start": 159.353,
+   "rate": 1,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    159.353,
+    161.473,
+    165.473,
+    168.553,
+    170.073
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L03.02.04",
+   "voice": "N:irony",
+   "text": "Et au bout de ces six mois, vous avez cuisiné exactement le même plat qu'avant.",
+   "start": 171.478,
+   "end": 175.506,
+   "en_start": 171.478,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    171.478
+   ],
+   "aligned": true,
+   "gain_db": 6.8
+  },
+  {
+   "id": "L03.03.01",
+   "voice": "N:tension",
+   "text": "Une cuisine a essayé pour de vrai. DeepSeek, le plus célèbre labo d'IA chinois. Selon le Financial Times, les autorités l'ont poussé à entraîner son modèle sur les puces de Huawei.",
+   "start": 176.469,
+   "end": 186.809,
+   "en_start": 176.469,
+   "rate": 1,
+   "wer": 0.041,
+   "take": "s1235",
+   "sentences": [
+    176.469,
+    178.286,
+    182.109
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L03.03.02",
+   "voice": "N:explain",
+   "text": "L'entraînement, c'est comme ça qu'une IA apprend. C'est un soufflé géant. Des milliers de fourneaux travaillent ensemble, des semaines. Si un seul lâche, on repart de la dernière sauvegarde.",
+   "start": 187.237,
+   "end": 197.342,
+   "en_start": 187.237,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    187.237,
+    190.139,
+    191.717,
+    194.702
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L03.03.03",
+   "voice": "N:tension",
+   "text": "Huawei envoie toute une équipe. Ils travaillent des mois. Et, selon le journal, ils n'arrivent jamais au bout d'un seul entraînement complet.",
+   "start": 197.502,
+   "end": 204.617,
+   "en_start": 197.502,
+   "rate": 1,
+   "wer": 0.052,
+   "take": "s1235",
+   "sentences": [
+    197.502,
+    199.527,
+    200.7
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L03.03.04",
+   "voice": "N:reveal",
+   "text": "Alors DeepSeek revient à Nvidia. À une puce plus faible, faite pour la Chine. Sur le papier, le meilleur fourneau de Huawei aurait dû la battre.",
+   "start": 204.777,
+   "end": 212.457,
+   "en_start": 204.777,
+   "rate": 1,
+   "wer": 0.035,
+   "take": "s1235",
+   "sentences": [
+    204.777,
+    207.097,
+    209.417
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L03.03.05",
+   "voice": "N:question",
+   "text": "Ce qui est écrit sur la boîte n'est donc pas ce qui se passe en cuisine. Il faut des fourneaux stables, et un livre qui les connaît. Mais disons que la Chine y arrive, page après page. Là, le cuisinier cherche le beurre.",
+   "start": 213.817,
+   "end": 224.388,
+   "en_start": 213.817,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    213.817,
+    216.995,
+    219.957,
+    222.526
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L04.01.01",
+   "voice": "N:calm",
+   "text": "Le frigo est au bout d'un très long couloir. Il court. Il rapporte un œuf. Il repart en courant.",
+   "start": 226.109,
+   "end": 232.511,
+   "en_start": 226.109,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    226.109,
+    228.789,
+    229.789,
+    231.629
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L04.01.02",
+   "voice": "N:irony",
+   "text": "Pendant ce temps, le fourneau est à fond. Il cuit de l'air.",
+   "start": 232.948,
+   "end": 236.291,
+   "en_start": 232.948,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    232.948,
+    235.448
+   ],
+   "aligned": true,
+   "gain_db": 7.5
+  },
+  {
+   "id": "L04.01.03",
+   "voice": "N:explain",
+   "text": "Les puces d'IA ont exactement ce problème. Elles calculent si vite qu'elles passent leur temps à attendre les prochains nombres, qui sortent de la mémoire.",
+   "start": 237.018,
+   "end": 244.362,
+   "en_start": 237.018,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    237.018,
+    239.741
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L04.01.04",
+   "voice": "N:explain",
+   "text": "Alors, on déplace le frigo. On le colle au fourneau, on en fait une tour de tiroirs, et on en ouvre des milliers à la fois. C'est la mémoire à haute bande passante. Des puces de mémoire empilées, à quelques millimètres du processeur.",
+   "start": 245.154,
+   "end": 257.447,
+   "en_start": 245.154,
+   "rate": 1,
+   "wer": 0.005,
+   "take": "s1235",
+   "sentences": [
+    245.154,
+    246.788,
+    251.994,
+    254.214
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L04.01.05",
+   "voice": "N:calm",
+   "text": "Nvidia l'achète à trois entreprises. Deux en Corée du Sud, une en Amérique.",
+   "start": 258.099,
+   "end": 262.814,
+   "en_start": 258.099,
+   "rate": 1,
+   "wer": 0.057,
+   "take": "s1235",
+   "sentences": [
+    258.099,
+    260.459
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L04.02.01",
+   "voice": "N:tension",
+   "text": "En décembre 2024, Washington annonce que la Chine ne peut plus en acheter. Mais la porte reste ouverte quelques semaines.",
+   "start": 263.684,
+   "end": 270.253,
+   "en_start": 263.684,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    263.684,
+    268.344
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L04.02.02",
+   "voice": "N:irony",
+   "text": "Vous avez déjà vu une liquidation avant fermeture.",
+   "start": 271.23,
+   "end": 273.761,
+   "en_start": 271.23,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    271.23
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L04.02.03",
+   "voice": "N:reveal",
+   "text": "En un mois environ, Samsung à lui seul expédie près de sept millions de ces tours en Chine, estime un cabinet. Puis le rideau tombe.",
+   "start": 273.953,
+   "end": 282.805,
+   "en_start": 273.953,
+   "rate": 1,
+   "wer": 0.02,
+   "take": "s1235",
+   "sentences": [
+    273.953,
+    281.213
+   ],
+   "aligned": true,
+   "gain_db": 7.5
+  },
+  {
+   "id": "L04.02.04",
+   "voice": "N:tension",
+   "text": "Depuis, la Chine cuisine en partie sur ce stock. Et le reste devait s'épuiser en 2026. Alors, que fait-on quand personne ne veut vous vendre un frigo ?",
+   "start": 283.112,
+   "end": 292.106,
+   "en_start": 283.112,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    283.112,
+    286.075,
+    289.084
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L04.03.01",
+   "voice": "N:calm",
+   "text": "Vous vous souvenez du technicien ? Selon The Information, la règle américaine regarde le processeur, pas la mémoire fixée dessus.",
+   "start": 292.406,
+   "end": 299.129,
+   "en_start": 292.406,
+   "rate": 1.07,
+   "wer": 0.038,
+   "take": "s1235",
+   "sentences": [
+    292.406,
+    293.847
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L04.03.02",
+   "voice": "N:irony",
+   "text": "Les contrebandiers prennent donc la meilleure mémoire possible. Et ils la fixent sur un très mauvais processeur.",
+   "start": 299.289,
+   "end": 305.251,
+   "en_start": 299.28,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    299.289,
+    303.08
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L04.03.03",
+   "voice": "N:calm",
+   "text": "La douane voit un fourneau minable. Allez, circulez. Il passerait dans une valise, ou un coffre de voiture. Ensuite, quelqu'un le chauffe, et décolle la mémoire. Le frigo que personne n'a le droit de vous vendre. Le mauvais fourneau part à la poubelle.",
+   "start": 306.042,
+   "end": 320.731,
+   "en_start": 306.042,
+   "rate": 1,
+   "wer": 0.005,
+   "take": "s1235",
+   "sentences": [
+    306.042,
+    308.682,
+    309.902,
+    313.342,
+    316.483,
+    318.861
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L04.03.04",
+   "voice": "N:reveal",
+   "text": "Le processeur, c'était juste le papier cadeau.",
+   "start": 320.984,
+   "end": 323.658,
+   "en_start": 320.984,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    320.984
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L04.03.05",
+   "voice": "N:calm",
+   "text": "Selon un courtier, une seule pièce est passée de quelques centaines de dollars à environ quatre mille, en un an.",
+   "start": 324.689,
+   "end": 330.193,
+   "en_start": 324.689,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    324.689
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L04.04.01",
+   "voice": "N:tension",
+   "text": "C'est devenu si rare que Huawei aurait demandé un petit service à certains clients.",
+   "start": 331.556,
+   "end": 335.926,
+   "en_start": 331.556,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    331.556
+   ],
+   "aligned": true,
+   "gain_db": 0.6
+  },
+  {
+   "id": "L04.04.02",
+   "voice": "N:irony",
+   "text": "« Excellent choix, monsieur. Pourriez-vous apporter votre frigo ? »",
+   "start": 336.948,
+   "end": 339.828,
+   "en_start": 336.948,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    336.948,
+    338.348
+   ],
+   "aligned": true,
+   "gain_db": 7.2
+  },
+  {
+   "id": "L04.04.03",
+   "voice": "N:irony",
+   "text": "Encore faim ? Abonnez-vous, le prochain est au four.",
+   "start": 340.446,
+   "end": 344.5,
+   "en_start": 340.446,
+   "rate": 1,
+   "wer": 0.05,
+   "take": "s1235",
+   "sentences": [
+    340.446,
+    342.186
+   ],
+   "aligned": true,
+   "gain_db": 7.7
+  },
+  {
+   "id": "L04.04.04",
+   "voice": "N:question",
+   "text": "Pourquoi la Chine ne fabrique-t-elle pas ces frigos ? Elle le fait. Venez voir dans la poubelle.",
+   "start": 345.662,
+   "end": 350.863,
+   "en_start": 345.662,
+   "rate": 1,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    345.662,
+    348.762,
+    349.642
+   ],
+   "aligned": true,
+   "gain_db": 3.8
+  },
+  {
+   "id": "L05.01.01",
+   "voice": "N:explain",
+   "text": "Cette mémoire, c'est une pile de crêpes. Très fines, collées les unes sur les autres. Impossible de décoller la mauvaise. S'il y en a une de brûlée, on jette toute la pile.",
+   "start": 351.76,
+   "end": 361.636,
+   "en_start": 351.76,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    351.76,
+    354.72,
+    357.34,
+    359.24
+   ],
+   "aligned": true,
+   "gain_db": 2.1
+  },
+  {
+   "id": "L05.01.02",
+   "voice": "N:calm",
+   "text": "Faites dix piles. SK Hynix, le champion coréen, en réussit environ sept.",
+   "start": 362.176,
+   "end": 367.482,
+   "en_start": 362.176,
+   "rate": 1,
+   "wer": 0.038,
+   "take": "s1235",
+   "sentences": [
+    362.176,
+    363.708
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L05.01.03",
+   "voice": "N:reveal",
+   "text": "CXMT, le champion chinois, deux. Peut-être trois, disaient les sources de Reuters en octobre.",
+   "start": 367.642,
+   "end": 373.522,
+   "en_start": 367.642,
+   "rate": 1,
+   "wer": 0.104,
+   "take": "s1235",
+   "sentences": [
+    367.642,
+    371.122
+   ],
+   "aligned": true,
+   "gain_db": 7.4
+  },
+  {
+   "id": "L05.01.04",
+   "voice": "N:calm",
+   "text": "Faire une crêpe n'a rien de secret. Une pile parfaite, à chaque fois ? Il faut des années de pratique.",
+   "start": 374.091,
+   "end": 380.031,
+   "en_start": 374.091,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    374.091,
+    376.491,
+    378.628
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L05.02.01",
+   "voice": "N:question",
+   "text": "Et le fourneau lui-même ?",
+   "start": 381.281,
+   "end": 382.418,
+   "en_start": 381.281,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    381.281
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L05.02.02",
+   "voice": "N:explain",
+   "text": "Les puces sont découpées dans une feuille ronde, comme des biscuits. Disons que cinq miettes tombent sur la pâte. Vous coupez quatre biscuits géants. Une miette dans chacun. Poubelle.",
+   "start": 382.967,
+   "end": 392.239,
+   "en_start": 382.967,
+   "rate": 1,
+   "wer": 0.021,
+   "take": "s1235",
+   "sentences": [
+    382.967,
+    386.074,
+    388.307,
+    390.307,
+    391.807
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L05.02.03",
+   "voice": "N:explain",
+   "text": "Même pâte, mêmes miettes. Mais coupez-en vingt petits, et vous en perdez cinq au plus. Vous en gardez quinze.",
+   "start": 392.759,
+   "end": 399.468,
+   "en_start": 392.759,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    392.759,
+    394.839,
+    398.499
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L05.02.04",
+   "voice": "N:explain",
+   "text": "Plus la puce est grande, plus elle risque d'attraper une miette. Et la meilleure usine chinoise en a encore beaucoup. Huawei a donc fait ses nouvelles puces plus petites. Sans doute pour ça.",
+   "start": 400.153,
+   "end": 410.191,
+   "en_start": 400.153,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    400.153,
+    403.333,
+    406.893,
+    409.433
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L05.03.01",
+   "voice": "N:tension",
+   "text": "Il y a aussi une place vide dans l'atelier. Celle d'une machine d'ASML. La Chine l'a commandée. Elle n'est jamais venue. Une telle histoire qu'on en a fait un film entier.",
+   "start": 411.589,
+   "end": 421.299,
+   "en_start": 411.589,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    411.589,
+    414.249,
+    416.549,
+    417.843,
+    419.099
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L05.03.02",
+   "voice": "N:explain",
+   "text": "Cette machine dessine les traits d'une puce, avec de la lumière. Des traits plus fins, plus de puce au même endroit. L'usine de la dernière puce Nvidia en met environ deux fois plus que la meilleure de Chine.",
+   "start": 421.709,
+   "end": 432.593,
+   "en_start": 421.709,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    421.709,
+    425.209,
+    428.069
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L05.03.03",
+   "voice": "N:question",
+   "text": "Votre fourneau est donc plus petit, plus lent, et dur à fabriquer. Vous feriez quoi ? Vous en mettriez plus.",
+   "start": 433.181,
+   "end": 439.082,
+   "en_start": 433.181,
+   "rate": 1,
+   "wer": 0.024,
+   "take": "s1235",
+   "sentences": [
+    433.181,
+    436.981,
+    438.021
+   ],
+   "aligned": true,
+   "gain_db": 2.1
+  },
+  {
+   "id": "L06.01.01",
+   "voice": "N:tension",
+   "text": "Et ça marche ! En 2025, Huawei relie trois cent quatre-vingt-quatre de ses puces. L'armoire de Nvidia en a soixante-douze.",
+   "start": 439.88,
+   "end": 447.883,
+   "en_start": 439.88,
+   "rate": 1,
+   "wer": 0.048,
+   "take": "s1235",
+   "sentences": [
+    439.88,
+    441.26,
+    446.0
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L06.01.02",
+   "voice": "N:reveal",
+   "text": "Ensemble, sur le papier, elles cuisent environ soixante-dix pour cent de plus.",
+   "start": 448.268,
+   "end": 452.381,
+   "en_start": 448.268,
+   "rate": 1.03,
+   "wer": 0.057,
+   "take": "s1235",
+   "sentences": [
+    448.268
+   ],
+   "aligned": true,
+   "gain_db": 7.1
+  },
+  {
+   "id": "L06.01.03",
+   "voice": "N:irony",
+   "text": "Avec environ quatre fois plus d'électricité. Mais la Chine en a beaucoup.",
+   "start": 452.545,
+   "end": 456.506,
+   "en_start": 452.545,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    452.545,
+    455.27
+   ],
+   "aligned": true,
+   "gain_db": 7.2
+  },
+  {
+   "id": "L06.01.04",
+   "voice": "N:explain",
+   "text": "Problème réglé ? C'était une salle contre une salle. Pour en remplir d'autres, il faut plus de fourneaux. Et chaque fourneau veut son frigo. C'est ce qui freine le plus la Chine. Comptons donc une année entière.",
+   "start": 457.345,
+   "end": 468.789,
+   "en_start": 457.345,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    457.345,
+    458.985,
+    461.305,
+    463.625,
+    465.765,
+    467.55
+   ],
+   "aligned": true,
+   "gain_db": 3.8
+  },
+  {
+   "id": "L06.02.01",
+   "voice": "N:calm",
+   "text": "Faites-le avec moi. Pour chaque puce d'IA de Huawei cette année, combien Nvidia en fait-il ? Environ quatre, estime Epoch.",
+   "start": 469.705,
+   "end": 477.336,
+   "en_start": 469.705,
+   "rate": 1,
+   "wer": 0.099,
+   "take": "s1235",
+   "sentences": [
+    469.705,
+    470.984,
+    475.455
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L06.02.02",
+   "voice": "N:explain",
+   "text": "Et combien d'assiettes sert chacune, quand celle de Huawei en sert une ? Vous vous rappelez, la moitié ? C'était un fourneau de 2022. Face à un neuf, sur le papier, c'est environ sept.",
+   "start": 477.498,
+   "end": 487.304,
+   "en_start": 477.498,
+   "rate": 1,
+   "wer": 0.05,
+   "take": "s1235",
+   "sentences": [
+    477.498,
+    481.418,
+    482.689,
+    484.658
+   ],
+   "aligned": true,
+   "gain_db": 3.5
+  },
+  {
+   "id": "L06.02.03",
+   "voice": "N:question",
+   "text": "Donc, quatre fois sept ?",
+   "start": 487.507,
+   "end": 488.998,
+   "en_start": 487.507,
+   "rate": 1,
+   "wer": 0.4,
+   "take": "s1235",
+   "sentences": [
+    487.507
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L06.02.04",
+   "voice": "N:reveal",
+   "text": "Vingt-huit. Vingt-huit assiettes contre une. Avec les chiffres exacts, Epoch trouve environ vingt-cinq.",
+   "start": 490.581,
+   "end": 497.536,
+   "en_start": 490.581,
+   "rate": 1,
+   "wer": 0.111,
+   "take": "s1235",
+   "sentences": [
+    490.581,
+    491.661,
+    493.941
+   ],
+   "aligned": true,
+   "gain_db": 7.3
+  },
+  {
+   "id": "L06.02.05",
+   "voice": "N:calm",
+   "text": "Epoch est un groupe de recherche, et c'est Nvidia pour le monde entier. Mais cela veut dire que cette année, Huawei produit moins de quatre pour cent de la puissance de calcul de Nvidia.",
+   "start": 497.703,
+   "end": 507.081,
+   "en_start": 497.703,
+   "rate": 1,
+   "wer": 0.028,
+   "take": "s1235",
+   "sentences": [
+    497.703,
+    501.568
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L06.02.06",
+   "voice": "N:tension",
+   "text": "Alors, c'est fini ? Cuisine fermée ? Pas tout à fait. Car en décembre, quelqu'un repasse la porte.",
+   "start": 507.932,
+   "end": 512.996,
+   "en_start": 507.932,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    507.932,
+    509.246,
+    510.134,
+    510.881
+   ],
+   "aligned": true,
+   "gain_db": 1.4
+  },
+  {
+   "id": "L07.01.01",
+   "voice": "N:calm",
+   "text": "C'est le même cuisinier. DeepSeek. Celui qui serait retourné chez Nvidia.",
+   "start": 515.102,
+   "end": 519.302,
+   "en_start": 515.102,
+   "rate": 1,
+   "wer": 0.033,
+   "take": "s1235",
+   "sentences": [
+    515.102,
+    516.494,
+    517.442
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L07.01.02",
+   "voice": "N:reveal",
+   "text": "Le 14 décembre 2026, il annonce que son dernier modèle a été entraîné sur les deux. Les puces de Nvidia, et celles de Huawei.",
+   "start": 520.288,
+   "end": 528.051,
+   "en_start": 520.288,
+   "rate": 1,
+   "wer": 0.021,
+   "take": "s1235",
+   "sentences": [
+    520.288,
+    525.688
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L07.01.03",
+   "voice": "N:calm",
+   "text": "Il ne dit pas qui a fait quelle part du travail. Le fourneau de Huawei a peut-être juste chauffé les assiettes. Mais seize mois plus tôt, il n'arrivait pas, dit-on, à finir un soufflé.",
+   "start": 528.252,
+   "end": 536.84,
+   "en_start": 528.252,
+   "rate": 1.057,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    528.252,
+    530.468,
+    533.671
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L07.01.04",
+   "voice": "N:calm",
+   "text": "Et il n'est pas seul. En juin, un autre groupe chinois, Meituan, dit avoir entraîné un énorme modèle, du début à la fin, sur des puces chinoises. Sans dire lesquelles.",
+   "start": 537.0,
+   "end": 547.759,
+   "en_start": 536.985,
+   "rate": 1,
+   "wer": 0.008,
+   "take": "s1235",
+   "sentences": [
+    537.0,
+    538.202,
+    546.854
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L07.02.01",
+   "voice": "N:question",
+   "text": "Et le livre de recettes que personne n'avait le temps de réécrire ? Devinez qui l'écrit.",
+   "start": 548.059,
+   "end": 552.294,
+   "en_start": 548.059,
+   "rate": 1,
+   "wer": 0.014,
+   "take": "s1235",
+   "sentences": [
+    548.059,
+    551.319
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L07.02.02",
+   "voice": "N:reveal",
+   "text": "L'IA.",
+   "start": 553.168,
+   "end": 553.763,
+   "en_start": 553.168,
+   "rate": 1,
+   "wer": 0.5,
+   "take": "s1235",
+   "sentences": [
+    553.168
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L07.02.03",
+   "voice": "N:calm",
+   "text": "DeepSeek a demandé à son propre modèle d'écrire des recettes parmi les plus dures pour la puce de Huawei. Un modèle DeepSeek plus gros en réussissait environ sept sur cent du premier coup. La version d'octobre, cinquante. Celle-ci, soixante-cinq. C'est le test de DeepSeek, donc ajoutez du sel.",
+   "start": 554.747,
+   "end": 570.347,
+   "en_start": 554.747,
+   "rate": 1,
+   "wer": 0.06,
+   "take": "s1235",
+   "sentences": [
+    554.747,
+    560.607,
+    564.597,
+    566.496,
+    567.978
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L07.02.04",
+   "voice": "N:irony",
+   "text": "Mais voilà un cuisinier qui n'a pas besoin de sac de couchage.",
+   "start": 570.609,
+   "end": 573.484,
+   "en_start": 570.609,
+   "rate": 1,
+   "wer": 0.02,
+   "take": "s1235",
+   "sentences": [
+    570.609
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L07.03.01",
+   "voice": "N:tension",
+   "text": "Regardez la boutique de Nvidia. Washington limite ce qu'elle peut vendre. Pékin limite ce que la Chine peut acheter. Et les réchauds que tout le monde attendait ? En décembre, selon Reuters, même les premières petites livraisons ont été annulées.",
+   "start": 574.313,
+   "end": 587.285,
+   "en_start": 574.313,
+   "rate": 1,
+   "wer": 0.01,
+   "take": "s1235",
+   "sentences": [
+    574.313,
+    576.213,
+    578.373,
+    580.393,
+    583.173
+   ],
+   "aligned": true,
+   "gain_db": 1.5
+  },
+  {
+   "id": "L07.03.02",
+   "voice": "N:calm",
+   "text": "Et en face, Huawei a des clients. Au premier semestre 2026, IDC compte vingt-huit pour cent des puces d'IA en Chine pour Huawei. Trente-quatre pour Nvidia.",
+   "start": 587.744,
+   "end": 598.025,
+   "en_start": 587.744,
+   "rate": 1.065,
+   "wer": 0.019,
+   "take": "s1235",
+   "sentences": [
+    587.744,
+    590.216,
+    596.767
+   ],
+   "aligned": true,
+   "gain_db": 6.1
+  },
+  {
+   "id": "L07.03.03",
+   "voice": "N:calm",
+   "text": "En avril, le patron de Nvidia, Jensen Huang, parlait du jour où DeepSeek passerait d'abord chez Huawei. Pour l'Amérique, ce serait",
+   "start": 598.185,
+   "end": 606.426,
+   "en_start": 598.17,
+   "rate": 1,
+   "wer": 0.057,
+   "take": "s1235",
+   "sentences": [
+    598.185,
+    605.023
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L07.03.04",
+   "voice": "N:tension",
+   "text": "« un résultat horrible ».",
+   "start": 606.735,
+   "end": 607.821,
+   "en_start": 606.735,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    606.735
+   ],
+   "aligned": true,
+   "gain_db": 2.1
+  },
+  {
+   "id": "L07.03.05",
+   "voice": "N:irony",
+   "text": "Bon, il vend des fourneaux. Mais il sait ce qui fait revenir les gens. Ce n'est pas le fourneau. C'est le livre de recettes.",
+   "start": 608.652,
+   "end": 614.927,
+   "en_start": 608.652,
+   "rate": 1,
+   "wer": 0.083,
+   "take": "s1235",
+   "sentences": [
+    608.652,
+    610.273,
+    612.532,
+    613.752
+   ],
+   "aligned": true,
+   "gain_db": 6.3
+  },
+  {
+   "id": "L08.01.01",
+   "voice": "N:tension",
+   "text": "Et un autre cadenas arrive. En décembre, le Congrès américain a voté une loi avec des contrôles plus stricts sur les puces d'IA. Le président dit qu'il la signera.",
+   "start": 615.703,
+   "end": 624.554,
+   "en_start": 615.703,
+   "rate": 1,
+   "wer": 0.008,
+   "take": "s1235",
+   "sentences": [
+    615.703,
+    617.604,
+    623.043
+   ],
+   "aligned": true,
+   "gain_db": 2.3
+  },
+  {
+   "id": "L08.01.02",
+   "voice": "N:calm",
+   "text": "Chaque cadenas ralentit le cuisinier. Et lui donne une raison de plus de finir son livre.",
+   "start": 624.714,
+   "end": 628.797,
+   "en_start": 624.714,
+   "rate": 1,
+   "wer": 0.014,
+   "take": "s1235",
+   "sentences": [
+    624.714,
+    626.596
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L09.01.01",
+   "voice": "N:calm",
+   "text": "Retour dans votre cuisine. Le meilleur fourneau du monde est toujours sur la table. Et vous ne pouvez toujours pas ouvrir de restaurant.",
+   "start": 629.936,
+   "end": 636.128,
+   "en_start": 629.936,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    629.936,
+    631.706,
+    634.121
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L09.01.02",
+   "voice": "N:calm",
+   "text": "Il vous manque le livre de recettes, vingt ans de pages. Il vous manque le frigo, car personne n'a le droit de vous en vendre un bon. Et il vous manque l'atelier, où presque toute la meilleure mémoire finissait à la poubelle.",
+   "start": 636.288,
+   "end": 646.324,
+   "en_start": 636.288,
+   "rate": 1,
+   "wer": 0.011,
+   "take": "s1235",
+   "sentences": [
+    636.288,
+    639.114,
+    642.572
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L09.01.03",
+   "voice": "N:reveal",
+   "text": "La Chine avait la puce de Nvidia depuis le début. La puce n'a jamais été toute la machine.",
+   "start": 646.846,
+   "end": 651.491,
+   "en_start": 646.846,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    646.846,
+    649.564
+   ],
+   "aligned": true,
+   "gain_db": 7.1
+  },
+  {
+   "id": "L09.02.01",
+   "voice": "N:calm",
+   "text": "Va-t-elle rattraper son retard ? Epoch pense que les puces de Huawei garderont trois à quatre ans de retard, au moins jusqu'en 2030.",
+   "start": 652.776,
+   "end": 660.0,
+   "en_start": 652.776,
+   "rate": 1.12,
+   "wer": 0.031,
+   "take": "s1235",
+   "sentences": [
+    652.776,
+    654.318
+   ],
+   "aligned": true,
+   "gain_db": 6.0,
+   "over_s": 1.27
+  },
+  {
+   "id": "L09.02.02",
+   "voice": "N:tension",
+   "text": "Mais regardez le cuisinier. Il a arrêté de copier le fourneau. Il écrit son propre livre.",
+   "start": 660.16,
+   "end": 663.966,
+   "en_start": 658.779,
+   "rate": 1.12,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    660.16,
+    661.373,
+    662.876
+   ],
+   "aligned": true,
+   "gain_db": 2.8,
+   "over_s": 0.17
+  },
+  {
+   "id": "L09.02.03",
+   "voice": "N:question",
+   "text": "Alors, qu'est-ce qui arrivera en premier : le livre, le frigo ou l'atelier ? Un mot, en commentaire.",
+   "start": 664.126,
+   "end": 670.203,
+   "en_start": 663.85,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    664.126,
+    666.042,
+    668.724
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L09.02.04",
+   "voice": "N:reveal",
+   "text": "On ne peut pas copier une cuisine. Mais on peut en construire une autre.",
+   "start": 670.662,
+   "end": 674.168,
+   "en_start": 670.662,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    670.662,
+    672.702
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L09.02.05",
+   "voice": "N:irony",
+   "text": "Vérifiez la poubelle en sortant. Cloche, like, partage !",
+   "start": 676.132,
+   "end": 679.822,
+   "en_start": 676.132,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    676.132,
+    678.092
+   ],
+   "aligned": true,
+   "gain_db": 6.1
+  }
+ ]
+}
