@@ -1,0 +1,2126 @@
+{
+ "video": "010-sony-sensor",
+ "version": 1,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "A · The hook",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "The eye in the lens",
+     "where": "a workbench, an iPhone face down, very close",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "show what the title promises in the first two seconds",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "extreme close-up of the big lens; it swings open like a porthole; the Eye blinks, then looks at us; a tiny \"SONY\" is engraved on its board",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a small hinge, a blink"
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Open the big lens of an iPhone 18 Pro Max, and there's an eye in there.",
+       "facts": [
+        "F023"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "It isn't Apple's. It's Sony's.",
+       "facts": [
+        "F023"
+       ],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "Thirty-nine to three",
+     "where": "the same bench; the Sony phone falls down a staircase of boxes; a big Samsung stands by",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "the paradox, one figure shown by a picture",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "the Sony phone tumbles from \"39 million a year\" to \"3 million\"; then the zoom lens of a second phone opens: another Eye, embarrassed",
+       "facts": [
+        "F001",
+        "F002",
+        "F024"
+       ]
+      }
+     ],
+     "sound": [
+      "tumbling, a last small bounce"
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Yes, that Sony. The one whose own phones went from thirty-nine million a year to three.",
+       "facts": [
+        "F001",
+        "F002"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And Samsung's Galaxy S26 Ultra? Sony's in there too, behind the zoom.",
+       "facts": [
+        "F024"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    },
+    {
+     "id": "B01.03",
+     "context": "Three questions",
+     "where": "the same bench, dark around the Eye",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the central question, then two short ones",
+     "recon": true,
+     "hook": true,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "HOLD, close-up on the Eye, wide open; it looks at the broken phone, then at us",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "silence before the question"
+     ],
+     "lines": [
+      {
+       "id": "L01.03.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So how do you lose the phone war, and end up inside the phones that beat you?",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L01.03.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "What's so hard about that little chip? And how long can Sony hold on to it?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "B · The chip on the grave",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "Glue",
+     "where": "a Japanese cemetery, morning mist, 1983",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "back in time with a strange image, the chapter's question, the first call",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "anonymous engineers in dark suits, seen from behind; one takes a tube of glue out of his pocket; insert: a chip pressed on the stone",
+       "facts": [
+        "F034"
+       ]
+      }
+     ],
+     "sound": [
+      "gravel, birds; pop, click"
+     ],
+     "beats": [
+      {
+       "line": "L02.01.03",
+       "action": "the channel's student in 3D, first call to subscribe (D-135, T2 plain): comes up, points down, button, click, drops out; 6 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The answer starts in a cemetery. Japan, 1983. A few engineers walk up to a grave, and they glue a chip to the stone.",
+       "facts": [
+        "F034"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Who's under that stone? And why a chip?",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Before we find out, subscribe, right down here!",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "The electronic eye",
+     "where": "a 1970 laboratory full of bulky machines",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the man, the crazy idea, the first picture",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a desk plate \"Kazuo Iwama\", a chair seen from behind; the old Eye opens for the first time; insert on a round green screen: 8 by 8 squares light up one after the other and make an S",
+       "facts": [
+        "F026",
+        "F072"
+       ]
+      }
+     ],
+     "sound": [
+      "switch, hum, sixty-four soft ticks"
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "His name's Kazuo Iwama. Before Sony, he worked at an institute that studied earthquakes. So he's not afraid of shaky ground.",
+       "facts": [
+        "F026"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 1970, Sony starts work on something odd: a chip that can see. They call it an electronic eye.",
+       "facts": [
+        "F027"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Two years later, it sees. Sixty-four dots. Just enough for one letter. An S.",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L02.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Guess for what.",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L02.02.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The one in that iPhone has forty-eight million.",
+       "facts": [
+        "F084"
+       ],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    },
+    {
+     "id": "B02.03",
+     "context": "The bill",
+     "where": "a corridor of labs, doors closing one after another; then a jumbo jet cabin, 1980",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the price of insisting; the grave explained",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "door after door closes and the lights go out; one stays lit; a pile of bills climbs around the old Eye: \"20 billion yen\"",
+       "facts": [
+        "F031"
+       ]
+      },
+      {
+       "text": "a cabin screen shows the runway; then the cemetery again, closer: the hand lets go, the chip stays on the stone",
+       "facts": [
+        "F032"
+       ]
+      }
+     ],
+     "sound": [
+      "doors, switches; engines; then silence"
+     ],
+     "beats": [
+      {
+       "line": "L02.03.02",
+       "action": "mimed by the crowd in the corridor, invented (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "But it costs a fortune. One after another, the other companies give up. And more and more people tell Iwama to stop.",
+       "facts": [
+        "F029",
+        "F030"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L02.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Who's ever going to buy this?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L02.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By about 1979, the eye has swallowed twenty billion yen. Sony doesn't expect to see that money again this century.",
+       "facts": [
+        "F031"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L02.03.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He keeps going. In 1980, it gets a job, on jumbo jets: it films the take-off. Two years later, Iwama dies. And his project's still in the red.",
+       "facts": [
+        "F032",
+        "F033",
+        "F035"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L02.03.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "So when the eye finally goes into mass production, his team brings him the news the only way they can. One chip. And some glue.",
+       "facts": [
+        "F034"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L02.03.06",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "In the end, that eye becomes Sony's biggest source of profit. And then Sony turns its back on it. To see why, we need some rain.",
+       "facts": [
+        "F035"
+       ],
+       "keywords": [],
+       "words": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "C · Rain",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "A thousand buckets",
+     "where": "a flat city roof at night, storm light, rows of buckets",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "what a sensor does, step by step",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the camera flies down over rows of buckets; rain for one second, except under a chimney; seen from the top, full buckets shine, empty ones stay dark: the shape of the chimney appears",
+       "facts": []
+      },
+      {
+       "text": "insert: one full bucket, one empty; the view from the top becomes the Eye's iris",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "rain starts, rain stops, drips"
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Put a thousand buckets on a roof, in neat rows. Now it rains. For one second.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Most of them are full. But the ones behind the chimney stayed dry. So now look at them from above.",
+       "facts": [],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "You can see the chimney.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L03.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's a camera. The rain is light. The buckets are the dots. Full is bright, empty is dark.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L03.01.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "There's just one problem. Somebody has to measure every single bucket.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "The bucket line",
+     "where": "the same roof; a line of people in raincoats",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "the old eye against the new one",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the buckets go from hand to hand to one little man with a ruler; the queue grows; he sweats; then on the roof next door each bucket has its own ruler, all read at once",
+       "facts": []
+      },
+      {
+       "text": "insert: the picture from the second roof comes out: dark and grainy",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "water, a stopwatch"
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The old eye, the one on the grave, does it like a line of firemen. Each bucket's passed to the next person, and the next, all the way to one guy with a ruler.",
+       "facts": [
+        "F075"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The picture's beautiful. But the line is slow. And video won't wait.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So here's another way. You put a ruler in every bucket. No line. It's much faster, and it needs less power.",
+       "facts": [
+        "F077",
+        "F076"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L03.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Except the picture comes out dark, and full of noise.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L03.02.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So you've got the best bucket line in the world. And next door, something fast, and ugly. Which one do you pay for?",
+       "facts": [],
+       "keywords": [],
+       "words": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "D · Dropping the winner",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "The queue at the door",
+     "where": "a factory gate, 2004, a queue of buyers in the sun",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH03"
+     ],
+     "intent": "Sony stops investing in what works",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "buyers with order forms pile up at the gate; from inside, somebody turns the sign: \"NO NEW LINES\"; the old Eye, in its box, watches the lights of the hall go out; sign on the gate \"2004\"",
+       "facts": [
+        "F036"
+       ]
+      }
+     ],
+     "sound": [
+      "crowd, a sign turning, one switch"
+     ],
+     "beats": [
+      {
+       "line": "L04.01.02",
+       "action": "mimed by the first buyer, invented (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2004, Sony's number one in the world with the old eye. The camera makers are at the door, and they want more.",
+       "facts": [
+        "F036"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We'll take everything you've got!\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And Sony stops. Not one more yen for new bucket lines. It bets on the ugly one.",
+       "facts": [
+        "F036"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L04.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It sounds crazy. But speed was coming, and the old eye couldn't follow. One of its engineers said it later: if we'd only done that, we'd have slowly gone under.",
+       "facts": [
+        "F078"
+       ],
+       "keywords": [],
+       "words": 30
+      },
+      {
+       "id": "L04.01.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Fine. But now Sony's stuck with an eye that can't see in the dark. And the reason's almost silly.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "E · Turn it over",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "The wires",
+     "where": "the roof again, seen from inside a bucket",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "the viewer finds the fault, does the sum, finds the solution",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "low angle from the bottom of a bucket: a tangle of wires between us and the sky; drops hit the wires and splash away",
+       "facts": []
+      },
+      {
+       "text": "chalk on the chimney: a hundred, then fifty, small label \"example\"; the whole roof flips over like a pancake; wires underneath, buckets facing the sky; a hundred again",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "drops on wires, a great creak, then clear rain"
+     ],
+     "beats": [
+      {
+       "line": "L05.01.06",
+       "action": "3D passage or a full turn of the set: the roof turns over"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Go back up on the roof. Every bucket has its own ruler now. And rulers need wires. So where did everybody put the wires?",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Over the buckets.",
+       "facts": [
+        "F038"
+       ],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Do it with me. A hundred drops fall on your bucket. The wires stop half of them. How many get in?",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L05.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Fifty. And there's your dark picture.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L05.01.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So what would you do?",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L05.01.06",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "You turn the whole thing over. Wires at the bottom, buckets facing the sky. Same rain. Now count.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L05.01.07",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "A hundred. Twice the light.",
+       "facts": [
+        "F045"
+       ],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "The door",
+     "where": "a carpenter's workshop, a thick wooden door on trestles",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "why nobody could sell it: thinning the silicon",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a telescope looks in through the window; under the flipped roof, a thick slab of ground hides the buckets; it becomes a door; the plane passes, shavings fly, the door gets thinner until light shines through it; insert: one scratch, and one white dot in the picture",
+       "facts": [
+        "F080"
+       ]
+      },
+      {
+       "text": "small gauge \"750 → 3 micrometres\"",
+       "facts": [
+        "F043"
+       ]
+      }
+     ],
+     "sound": [
+      "plane on wood, one long shaving"
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So why wasn't everybody doing it?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The idea was more than twenty years old. Some telescopes used it. But nobody could turn it out by the million.",
+       "facts": [
+        "F039",
+        "F080"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L05.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Because when you flip a chip, you find the ground it was built on. Solid silicon. And now that's what's in the way.",
+       "facts": [],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L05.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So you shave it off. You start at seven hundred and fifty micrometres. You stop at about three.",
+       "facts": [
+        "F043"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L05.02.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Picture a wooden door. Now plane it down until it's as thin as a sheet of paper. All of it. And don't scratch it, because every scratch can end up in the picture.",
+       "facts": [
+        "F079"
+       ],
+       "keywords": [],
+       "words": 33
+      }
+     ]
+    },
+    {
+     "id": "B05.03",
+     "context": "\"That can't be done\"",
+     "where": "a meeting room high above Tokyo at night, a long table; then a clean corridor, 2009",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the opposition comes from the experts of the old eye",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "one small figure at the end of a long table, everybody shakes their head; small label \"Hirayama, Sony engineer, 2009 interview\"; behind a glass door somebody slides an envelope along the table",
+       "facts": [
+        "F040"
+       ]
+      },
+      {
+       "text": "the new Eye opens in the dark, very close; its pupil grows; the whole room lights up",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "chairs, a cough; then a soft bright note"
+     ],
+     "beats": [
+      {
+       "line": "L05.03.02",
+       "action": "mimed by the row of heads; real quote, translated (male line)"
+      },
+      {
+       "line": "L05.03.06",
+       "action": "a journalist with a notepad, the figure zips his mouth"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "An engineer named Hirayama wants to try. And what he hears, again and again, is this.",
+       "facts": [
+        "F040"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L05.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Surely that can't be done.\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L05.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Some of the strongest resistance comes from inside Sony, from people set in the old way of thinking.",
+       "facts": [
+        "F041"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L05.03.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "But there are also people there who believe in new things, he says, and they pay. It takes seven years of trial and error.",
+       "facts": [
+        "F042",
+        "F046"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L05.03.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2009, the flipped eye goes into mass production. A world first, says Sony. And now, it can see in the dark.",
+       "facts": [
+        "F046"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L05.03.06",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "A reporter asks him how you shave silicon that thin. Do you grind it? Do you melt it? He laughs. He can't say.",
+       "facts": [
+        "F044"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L05.03.07",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So Sony has the eye everybody wants. But can it fit in your pocket?",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "F · The basement",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "The office on the roof",
+     "where": "a small roof between towers, half buckets, half office; estate-agent sign",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "the second trick: circuits under the pixels",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a man arrives with a cardboard box, desk plate \"Taku Umebayashi, April 2008\"; half the roof is a crowded office with calculators; the office sinks through the roof into the basement; the building next door shrinks to half its width",
+       "facts": [
+        "F047"
+       ]
+      }
+     ],
+     "sound": [
+      "a lift going down, a ding"
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "April 2008. A new man joins the team, Taku Umebayashi. He's never worked on an eye in his life.",
+       "facts": [
+        "F047"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "So his boss gives him an easy one. It has to do more. It can't get bigger. And it can't cost more.",
+       "facts": [
+        "F048"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Look at the roof again. Half of it is buckets. The other half is the office, where they do the sums. And in a phone, a roof like that costs a fortune.",
+       "facts": [],
+       "keywords": [],
+       "words": 32
+      },
+      {
+       "id": "L06.01.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So where do you put the office?",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L06.01.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "In the basement! Buckets on top, office underneath. On his drawing, the chip shrinks to almost half.",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "Two baseball grounds",
+     "where": "a baseball stadium at night, seen from the sky; then a small flat at New Year",
+     "who": [
+      "NARRATOR",
+      "CH03"
+     ],
+     "intent": "how precise; how afraid",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "a second stadium comes down from the sky on the first one; insert: a ruler, the two edges, less than a millimetre",
+       "facts": [
+        "F050"
+       ]
+      },
+      {
+       "text": "HOLD: a kitchen at night, a man from behind smiles to his family, his hands shake under the table; calendar \"December 2009\"; label \"Umebayashi, Sony\"",
+       "facts": [
+        "F052"
+       ]
+      }
+     ],
+     "sound": [
+      "stadium lights, a deep hum; then a clock"
+     ],
+     "beats": [
+      {
+       "line": "L06.02.04",
+       "action": "a figure seen from behind mimes it; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Easy to draw. But then you have to lay one layer on the other, without a single bubble. He compares it to two baseball grounds, a hundred and twenty metres wide. You put one on top of the other. And you can't be off by a millimetre.",
+       "facts": [
+        "F081",
+        "F050"
+       ],
+       "keywords": [],
+       "words": 47
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "They start with five people. They have until the end of 2009. And they miss it.",
+       "facts": [
+        "F051"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L06.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "At home, he acts as if everything's fine.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L06.02.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Deep down, I was panicking.\"",
+       "facts": [
+        "F052"
+       ],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L06.02.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "If it fails, he thinks, he may have to resign.",
+       "facts": [
+        "F053"
+       ],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B06.03",
+     "context": "Black and white",
+     "where": "a test bench, March 2010; then a shop shelf, 2012",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "it works; the bridge to the phone war; second call",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "an old monitor: grey snow, then a black-and-white picture appears; insert on the screen; the basement light and the roof light blink at each other",
+       "facts": [
+        "F054"
+       ]
+      },
+      {
+       "text": "2012, a tablet on a shelf with the Eye in it, price tag without a name",
+       "facts": [
+        "F055"
+       ]
+      }
+     ],
+     "sound": [
+      "static, a clear tone; pop, click"
+     ],
+     "beats": [
+      {
+       "line": "L06.03.04",
+       "action": "second call to subscribe (D-135): button, click, the channel picture with +1; 5 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In March 2010, a test picture comes out. It's in black and white.",
+       "facts": [
+        "F054"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.03.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And it's wonderful. Because it means the roof and the basement are talking to each other.",
+       "facts": [
+        "F054"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L06.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It ships in 2012. And the first device to use it is a tablet. Sony doesn't say whose.",
+       "facts": [
+        "F082",
+        "F055"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L06.03.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Still with us? Subscribe, so you don't miss the next story.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L06.03.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "So downstairs, Sony is building the best eye it's ever had. And upstairs? Upstairs, it's going to war.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "G · The phone war",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "The podium",
+     "where": "a stadium podium, 2013, floodlights, confetti cannon",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "the ambition, then the plateau",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the Sony phone in a tracksuit runs up to a podium; signs \"1\", \"2\", \"3\"; it warms up in front of the third step; scoreboard \"39 million\", then \"39 million\" again; behind it, a crowd of small bright phones runs past",
+       "facts": [
+        "F004",
+        "F001"
+       ]
+      }
+     ],
+     "sound": [
+      "crowd, starting pistol, a scoreboard flap"
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2011, Sony pays about a billion and a half dollars for the other half of its phone company. Now it owns the whole thing.",
+       "facts": [
+        "F011"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By early 2013, it's fourth in the world, and its boss of phones wants to be third.",
+       "facts": [
+        "F005",
+        "F004"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L07.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And it sells. Thirty-nine million phones in one year.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L07.01.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the next year? Thirty-nine million.",
+       "facts": [
+        "F001"
+       ],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L07.01.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's running flat out, and it isn't moving. Because Chinese brands are growing fast right behind it. Sony says so itself.",
+       "facts": [
+        "F073"
+       ],
+       "keywords": [],
+       "words": 21
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "The stairs",
+     "where": "a long red staircase in the dark",
+     "who": [
+      "NARRATOR",
+      "CH02"
+     ],
+     "intent": "the fall, one sum, then what is not claimed",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "a trapdoor: the phone business drops, \"a loss of about 2 billion dollars, year to March 2015\"; then the stairs with figures painted on the steps: 39, 15, 3; insert: the cracked phone at the bottom, one eye still open",
+       "facts": [
+        "F069",
+        "F001",
+        "F083",
+        "F002"
+       ]
+      },
+      {
+       "text": "thirteen phones in a row; twelve switch off",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a drop, three steps, a click, click, click"
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In the year to March 2015, the phone business loses about two billion dollars. Most of that's on paper: Sony admits the business is worth less than it thought.",
+       "facts": [
+        "F069",
+        "F007"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So it stops chasing size. And down it goes. Thirty-nine million. Two years later, fifteen. Four years after that, three.",
+       "facts": [
+        "F074",
+        "F001",
+        "F083",
+        "F002"
+       ],
+       "keywords": [],
+       "words": 20
+      },
+      {
+       "id": "L07.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "For every thirteen phones Sony used to sell, there's one left.",
+       "facts": [
+        "F068"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L07.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It still makes them today. But the war's lost.",
+       "facts": [
+        "F012"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L07.02.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So what happens to the eye in the basement? Well, somebody rings the bell.",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "H · The name under the chip",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "Infrared",
+     "where": "a dark analysis lab, October 2011, a microscope glowing red",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the rival is a customer; an open secret",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "an iPhone 4S in pieces on a tray; insert through the eyepiece: under the grey surface, letters appear: SONY",
+       "facts": [
+        "F022"
+       ]
+      },
+      {
+       "text": "a factory hall in Kumamoto; a visitor seen from behind takes a photo; the tweet on a wall, label \"Tim Cook, 13 December 2022\"",
+       "facts": [
+        "F020"
+       ]
+      }
+     ],
+     "sound": [
+      "microscope click; camera shutter"
+     ],
+     "beats": [
+      {
+       "line": "L08.01.04",
+       "action": "a figure seen from behind mimes it; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "October 2011. A lab opens an iPhone 4S, and puts its camera chip under an infrared microscope. And there, below the surface, there's a name. Sony.",
+       "facts": [
+        "F022"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Apple usually doesn't tell you who makes its parts.",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So for years, it's an open secret. Until December 2022. Apple's boss, Tim Cook, visits the factory in Japan, and says it out loud.",
+       "facts": [
+        "F020"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L08.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"We've been partnering with Sony for over a decade to create the world's leading camera sensors for iPhone.\"",
+       "facts": [
+        "F020"
+       ],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    },
+    {
+     "id": "B08.02",
+     "context": "Half the answer",
+     "where": "a two-storey house cut open: upstairs a flooded phone shop, downstairs the Eye's workshop, warm light",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02"
+     ],
+     "intent": "half of the answer; the money, one visible result",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "wide on the cut house; push to the basement; close-up on the Eye on \"the part that sees\"",
+       "facts": []
+      },
+      {
+       "text": "a scale: on the left the bag \"phones, worst year: 2 billion lost\", on the right \"sensors, last year: 2.4 billion earned\"; the scale tips to the right; seventeen coins out of a hundred stay in the Eye's box",
+       "facts": [
+        "F069",
+        "F070",
+        "F071"
+       ]
+      }
+     ],
+     "sound": [
+      "water dripping upstairs, coins downstairs"
+     ],
+     "lines": [
+      {
+       "id": "L08.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And that's half the answer. Sony lost the part you can see. It kept the part that sees.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L08.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Today, out of all the money spent on these chips in the world, about half goes to Sony.",
+       "facts": [
+        "F018"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L08.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Remember the two billion lost on phones, in that one bad year? In the year to March 2026, the sensor business made two point four billion. Its best year ever.",
+       "facts": [
+        "F069",
+        "F070",
+        "F016"
+       ],
+       "keywords": [],
+       "words": 30
+      },
+      {
+       "id": "L08.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "For every hundred dollars it sells, about seventeen stay in the box.",
+       "facts": [
+        "F071"
+       ],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L08.02.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now, did the phones fail because of the eye? Nothing we've read says that. They're two stories, in the same house.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L08.02.06",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "But in that house, people have started to whisper. One of the big customers may be looking around.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "I · The other eye",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "The analyst",
+     "where": "a results conference, November 2026, rows of phones and headsets; then a Texas plain with a huge factory",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the threat, with exactly what is known",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a hand goes up; the speaker's microphone, very close; an empty name plate \"a big customer\"; label \"Sony, 5 November 2026\"",
+       "facts": [
+        "F061",
+        "F062"
+       ]
+      },
+      {
+       "text": "Texas: a factory with a tarpaulin, something round and shining behind it; a second, red-irised Eye peeks out; label \"The Elec, not confirmed\"",
+       "facts": [
+        "F060"
+       ]
+      }
+     ],
+     "sound": [
+      "murmur, microphone; wind, a tarpaulin"
+     ],
+     "beats": [
+      {
+       "line": "L09.01.03",
+       "action": "a speaker seen from behind mimes it; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "November 2026. Sony presents its results. An analyst asks about one big customer, that only buys from Sony. From next April, he understands, that's over.",
+       "facts": [
+        "F061"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Sony won't comment on that customer. It says that having several suppliers is, quote:",
+       "facts": [],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L09.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"A standard business practice that we need to anticipate.\"",
+       "facts": [
+        "F062"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L09.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nobody says a name. But look at Texas. In 2025, Apple said it was working with Samsung there, on a way of making chips never used before. A Korean site says it's an eye for the iPhone. Neither of them has confirmed it.",
+       "facts": [
+        "F059",
+        "F060"
+       ],
+       "keywords": [],
+       "words": 43
+      },
+      {
+       "id": "L09.01.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Samsung. The one with a Sony eye in its own zoom.",
+       "facts": [
+        "F024"
+       ],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "The next roof",
+     "where": "a building site in Kumamoto at sunrise, cranes",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "Sony's answer; the race is open",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "two crews carry one beam: \"Sony\" and \"TSMC\" on their helmets; sign \"volume production: 2029\"; the new Eye looks at a calendar with three empty years; far away, the Texas lights",
+       "facts": [
+        "F063"
+       ]
+      }
+     ],
+     "sound": [
+      "crane, a hammer"
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So what does Sony do? What it always does. It changes the way it works.",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In August 2026, it signs with TSMC, the giant chipmaker, to build the next eyes together, in Japan. Sony stays in control.",
+       "facts": [
+        "F063",
+        "F065"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L09.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It plans to put in about four hundred and sixty-five billion yen. That's more than the sensors earned in their best year ever.",
+       "facts": [
+        "F064",
+        "F015"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L09.02.04",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "But those chips are due in 2029. That leaves the others about three years to learn the trick.",
+       "facts": [
+        "F063"
+       ],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "J · The answer",
+   "blocks": [
+    {
+     "id": "B10.01",
+     "context": "Three times",
+     "where": "the roof at dawn, dry, all the buckets full of sky",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH03"
+     ],
+     "intent": "the answer to the title, in three steps",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the three versions of the roof in one move of the camera: the bucket line, the roof upside down, the basement; end very close on the Eye",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "three soft notes"
+     ],
+     "lines": [
+      {
+       "id": "L10.01.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So how do you lose the phone war, and end up inside the phones that beat you?",
+       "facts": [],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L10.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "You keep paying for a chip when everyone tells you to stop. Then you drop the version that made you rich. You turn the next one upside down. And then you put half of it in the basement.",
+       "facts": [],
+       "keywords": [],
+       "words": 38
+      },
+      {
+       "id": "L10.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And a phone has to be loved. An eye just has to see better. It doesn't care whose pocket it's in.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L10.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Can Sony hold on to it? In its own report, it warns that rivals could catch up.",
+       "facts": [
+        "F066"
+       ],
+       "keywords": [],
+       "words": 17
+      }
+     ]
+    },
+    {
+     "id": "B10.02",
+     "context": "The old chip",
+     "where": "the cemetery, evening",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the last twist, then the viewer's own phone",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "close on the stone and its chip, evening light; the camera rises: a visitor takes a picture of it with a phone; in the lens, the new Eye looks at the old one; HOLD",
+       "facts": [
+        "F034"
+       ]
+      }
+     ],
+     "sound": [
+      "wind, one camera click"
+     ],
+     "beats": [
+      {
+       "line": "L10.02.05",
+       "action": "third call (D-135): bell, like and share appear together, then each moves in turn; 4 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L10.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the chip on the grave? It's the old kind. The one Sony walked away from in 2004.",
+       "facts": [
+        "F034",
+        "F036"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L10.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Iwama never saw it pay off. But that's where the eye learned to see.",
+       "facts": [
+        "F033",
+        "F035"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L10.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So tonight, turn your phone over, and look into the lens. Maybe it's Sony looking back.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L10.02.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "If you ran a phone company, would you buy your eyes from a rival, or build your own? Tell me in the comments.",
+       "facts": [],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L10.02.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Liked it? Bell, like, share!",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1846,
+  "dialogue_share": 0.0,
+  "est_duration_s": 718.75,
+  "wpm_used": 160
+ }
+}

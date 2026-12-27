@@ -1,0 +1,131 @@
+{
+ "video": "010-sony-sensor",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "b49f203",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "The Eye",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the sensor everybody follows; it opens, sees, grows, changes shape",
+    "temperament": "curious, a little shy, proud of what it sees",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "A small green circuit board with gold pins, and on it one big white eyeball with a blue iris and heavy lids (from thumbnail prompt N1). No mouth, no limbs: acts with lids, gaze, tilt. Old version (B, J): a brown ceramic chip with gold legs, amber iris.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH02",
+   "label": "The Sony phone",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the loser everybody can see",
+    "temperament": "proud, then lost",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "F",
+    "G",
+    "H"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "A black slab phone with two eyes and a small mouth on its screen, a crack when it falls. No logo.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH03",
+   "label": "The bucket people",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the crew on the roof; they carry the explanation",
+    "temperament": "busy, stubborn",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Anonymous black-and-white stickers (anon, D-117), yellow raincoats.",
+    "status": "draft"
+   }
+  }
+ ]
+}
