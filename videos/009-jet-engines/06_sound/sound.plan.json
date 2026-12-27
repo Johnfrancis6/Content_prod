@@ -33,10 +33,6 @@
    "file": "3_playful_alt",
    "licence": "LIC-MUS-0004"
   },
-  "4_tension": {
-   "file": "4_tension",
-   "licence": "LIC-PIX-0002"
-  },
   "6_energy": {
    "file": "6_energy",
    "licence": "LIC-MUS-0005"
@@ -281,15 +277,15 @@
    "place": "S01"
   },
   {
-   "id": "TENSION.1",
+   "id": "POISED.1",
    "layer": "music",
-   "sound": "4_tension",
+   "sound": "2_poised",
    "at": 0.0,
    "end": 7.8,
    "rel": -16.0,
    "action": "story turn",
-   "want": "tension",
-   "file": "4_tension",
+   "want": "poised",
+   "file": "2_poised",
    "length": "7.8 s",
    "place": "S01"
   },
@@ -645,7 +641,7 @@
    "place": "S02"
   },
   {
-   "id": "POISED.1",
+   "id": "POISED.2",
    "layer": "music",
    "sound": "2_poised",
    "at": 106.0,
@@ -749,15 +745,15 @@
    "place": "S03"
   },
   {
-   "id": "TENSION.2",
+   "id": "POISED.3",
    "layer": "music",
-   "sound": "4_tension",
+   "sound": "2_poised",
    "at": 168.0,
    "end": 183.0,
    "rel": -16.0,
    "action": "story turn",
-   "want": "tension",
-   "file": "4_tension",
+   "want": "poised",
+   "file": "2_poised",
    "length": "15.0 s",
    "place": "S03"
   },
@@ -775,7 +771,7 @@
    "place": "S03"
   },
   {
-   "id": "POISED.2",
+   "id": "POISED.4",
    "layer": "music",
    "sound": "2_poised",
    "at": 183.8,
@@ -983,15 +979,15 @@
    "place": "S04"
   },
   {
-   "id": "TENSION.3",
+   "id": "POISED.5",
    "layer": "music",
-   "sound": "4_tension",
+   "sound": "2_poised",
    "at": 277.0,
    "end": 294.65,
    "rel": -16.0,
    "action": "story turn",
-   "want": "tension",
-   "file": "4_tension",
+   "want": "poised",
+   "file": "2_poised",
    "length": "17.6 s",
    "place": "S05"
   },
@@ -1178,15 +1174,15 @@
    "place": "S06"
   },
   {
-   "id": "TENSION.4",
+   "id": "CALM.1",
    "layer": "music",
-   "sound": "4_tension",
+   "sound": "1_calm",
    "at": 337.0,
    "end": 352.6,
    "rel": -16.0,
    "action": "story turn",
-   "want": "tension",
-   "file": "4_tension",
+   "want": "calm",
+   "file": "1_calm",
    "length": "15.6 s",
    "place": "S06"
   },
@@ -1282,7 +1278,7 @@
    "place": "S06"
   },
   {
-   "id": "POISED.3",
+   "id": "POISED.6",
    "layer": "music",
    "sound": "2_poised",
    "at": 375.5,
@@ -1607,7 +1603,7 @@
    "place": "S08"
   },
   {
-   "id": "POISED.4",
+   "id": "POISED.7",
    "layer": "music",
    "sound": "2_poised",
    "at": 456.6,
@@ -1958,7 +1954,7 @@
    "place": "S09"
   },
   {
-   "id": "POISED.5",
+   "id": "POISED.8",
    "layer": "music",
    "sound": "2_poised",
    "at": 607.0,
@@ -2218,15 +2214,15 @@
    "place": "S10"
   },
   {
-   "id": "TENSION.5",
+   "id": "CALM.2",
    "layer": "music",
-   "sound": "4_tension",
+   "sound": "1_calm",
    "at": 667.6,
    "end": 712.8,
    "rel": -16.0,
    "action": "story turn",
-   "want": "tension",
-   "file": "4_tension",
+   "want": "calm",
+   "file": "1_calm",
    "length": "45.2 s",
    "place": "S10"
   },
@@ -2361,7 +2357,7 @@
    "place": "S11"
   },
   {
-   "id": "POISED.6",
+   "id": "POISED.9",
    "layer": "music",
    "sound": "2_poised",
    "at": 714.4,
@@ -2439,15 +2435,15 @@
    "place": "S11"
   },
   {
-   "id": "TENSION.6",
+   "id": "CALM.3",
    "layer": "music",
-   "sound": "4_tension",
+   "sound": "1_calm",
    "at": 751.8,
    "end": 761.2,
    "rel": -16.0,
    "action": "story turn",
-   "want": "tension",
-   "file": "4_tension",
+   "want": "calm",
+   "file": "1_calm",
    "length": "9.4 s",
    "place": "S11"
   },
@@ -2712,7 +2708,7 @@
    "place": "S13"
   },
   {
-   "id": "CALM.1",
+   "id": "CALM.4",
    "layer": "music",
    "sound": "1_calm",
    "at": 841.0,
@@ -2816,7 +2812,7 @@
    "place": "S14"
   },
   {
-   "id": "CALM.2",
+   "id": "CALM.5",
    "layer": "music",
    "sound": "1_calm",
    "at": 880.6,
@@ -2946,7 +2942,7 @@
    "place": "S14"
   },
   {
-   "id": "CALM.3",
+   "id": "CALM.6",
    "layer": "music",
    "sound": "1_calm",
    "at": 906.6,

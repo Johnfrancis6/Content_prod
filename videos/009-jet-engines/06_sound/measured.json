@@ -15,8 +15,8 @@
    "rel_db": -26.0
   },
   {
-   "id": "TENSION.1",
-   "sound": "4_tension",
+   "id": "POISED.1",
+   "sound": "2_poised",
    "layer": "music",
    "at": 0.0,
    "rel_db": -16.0
@@ -211,7 +211,7 @@
    "rel_db": -26.0
   },
   {
-   "id": "POISED.1",
+   "id": "POISED.2",
    "sound": "2_poised",
    "layer": "music",
    "at": 106.0,
@@ -267,8 +267,8 @@
    "rel_db": -23.0
   },
   {
-   "id": "TENSION.2",
-   "sound": "4_tension",
+   "id": "POISED.3",
+   "sound": "2_poised",
    "layer": "music",
    "at": 168.0,
    "rel_db": -16.0
@@ -281,7 +281,7 @@
    "rel_db": -21.0
   },
   {
-   "id": "POISED.2",
+   "id": "POISED.4",
    "sound": "2_poised",
    "layer": "music",
    "at": 183.8,
@@ -393,8 +393,8 @@
    "rel_db": -26.0
   },
   {
-   "id": "TENSION.3",
-   "sound": "4_tension",
+   "id": "POISED.5",
+   "sound": "2_poised",
    "layer": "music",
    "at": 277.0,
    "rel_db": -16.0
@@ -498,8 +498,8 @@
    "rel_db": -21.0
   },
   {
-   "id": "TENSION.4",
-   "sound": "4_tension",
+   "id": "CALM.1",
+   "sound": "1_calm",
    "layer": "music",
    "at": 337.0,
    "rel_db": -16.0
@@ -554,7 +554,7 @@
    "rel_db": -26.0
   },
   {
-   "id": "POISED.3",
+   "id": "POISED.6",
    "sound": "2_poised",
    "layer": "music",
    "at": 375.5,
@@ -729,7 +729,7 @@
    "rel_db": -21.0
   },
   {
-   "id": "POISED.4",
+   "id": "POISED.7",
    "sound": "2_poised",
    "layer": "music",
    "at": 456.6,
@@ -918,7 +918,7 @@
    "rel_db": -21.0
   },
   {
-   "id": "POISED.5",
+   "id": "POISED.8",
    "sound": "2_poised",
    "layer": "music",
    "at": 607.0,
@@ -1058,8 +1058,8 @@
    "rel_db": -19.0
   },
   {
-   "id": "TENSION.5",
-   "sound": "4_tension",
+   "id": "CALM.2",
+   "sound": "1_calm",
    "layer": "music",
    "at": 667.6,
    "rel_db": -16.0
@@ -1135,7 +1135,7 @@
    "rel_db": -21.0
   },
   {
-   "id": "POISED.6",
+   "id": "POISED.9",
    "sound": "2_poised",
    "layer": "music",
    "at": 714.4,
@@ -1177,8 +1177,8 @@
    "rel_db": -21.0
   },
   {
-   "id": "TENSION.6",
-   "sound": "4_tension",
+   "id": "CALM.3",
+   "sound": "1_calm",
    "layer": "music",
    "at": 751.8,
    "rel_db": -16.0
@@ -1324,7 +1324,7 @@
    "rel_db": -17.0
   },
   {
-   "id": "CALM.1",
+   "id": "CALM.4",
    "sound": "1_calm",
    "layer": "music",
    "at": 841.0,
@@ -1380,7 +1380,7 @@
    "rel_db": -21.0
   },
   {
-   "id": "CALM.2",
+   "id": "CALM.5",
    "sound": "1_calm",
    "layer": "music",
    "at": 880.6,
@@ -1450,7 +1450,7 @@
    "rel_db": -17.0
   },
   {
-   "id": "CALM.3",
+   "id": "CALM.6",
    "sound": "1_calm",
    "layer": "music",
    "at": 906.6,
@@ -1459,7 +1459,7 @@
  ],
  "mp4": {
   "file": "00_PUBLISH/009-jet-engines_final.mp4",
-  "lufs_integrated": -14.3,
-  "true_peak_dbtp": -1.6
+  "lufs_integrated": -14.4,
+  "true_peak_dbtp": -1.5
  }
 }

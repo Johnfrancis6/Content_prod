@@ -9,10 +9,10 @@ import json, re, subprocess, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
 HERE = Path(__file__).resolve().parent; SR = 48000
-# one music per story turn, cut on the reveal (time in the film, s): start, end, track, fade out
-BEDS = [(0.0, 7.8, '4_tension', .15), (10.3, 17.6, '3_playful', .3), (24.8, 104.6, '3_playful', .8), (106.0, 167.0, '2_poised', 1.0), (168.0, 183.0, '4_tension', .5), (183.8, 240.5, '2_poised', .8), (242.0, 275.5, '3_playful_alt', .3),
-        (277.0, 294.65, '4_tension', .08), (302.0, 334.6, '3_playful_alt', .2), (337.0, 352.6, '4_tension', .4), (375.5, 416.4, '2_poised', .4), (425.0, 455.6, '3_playful', .6), (456.6, 498.9, '2_poised', .12), (505.0, 550.9, '3_playful', .1),
-        (552.4, 560.8, '6_energy', .8), (561.6, 606.0, '3_playful_alt', .8), (607.0, 635.0, '2_poised', .6), (638.6, 663.9, '3_playful', .12), (667.6, 712.8, '4_tension', .8), (714.4, 743.6, '2_poised', .12), (751.8, 761.2, '4_tension', .5),
+# one music per story turn, cut on the reveal (time in the film, s): start, end, track, fade out, [seconds into the track]. 4_tension is out: claimed on YouTube (Franco, N0039)
+BEDS = [(0.0, 7.8, '2_poised', .15), (10.3, 17.6, '3_playful', .3), (24.8, 104.6, '3_playful', .8), (106.0, 167.0, '2_poised', 1.0), (168.0, 183.0, '2_poised', .5, 62.), (183.8, 240.5, '2_poised', .8, 78.), (242.0, 275.5, '3_playful_alt', .3),
+        (277.0, 294.65, '2_poised', .08), (302.0, 334.6, '3_playful_alt', .2), (337.0, 352.6, '1_calm', .4), (375.5, 416.4, '2_poised', .4), (425.0, 455.6, '3_playful', .6), (456.6, 498.9, '2_poised', .12), (505.0, 550.9, '3_playful', .1),
+        (552.4, 560.8, '6_energy', .8), (561.6, 606.0, '3_playful_alt', .8), (607.0, 635.0, '2_poised', .6), (638.6, 663.9, '3_playful', .12), (667.6, 712.8, '1_calm', .8), (714.4, 743.6, '2_poised', .12), (751.8, 761.2, '1_calm', .5),
         (762.6, 805.6, '3_playful_alt', .4), (808.0, 836.6, '3_playful', .6), (841.0, 878.8, '1_calm', 1.0), (880.6, 902.8, '1_calm', .5), (906.6, 914.7, '1_calm', 2.5)]
 BED, LIFT = -32., 5.   # LUFS under the voice (-16), and how much it rises in a silence of 0.8 s or more
 # one ambience per place, steady part [from, length] of the file (s); -26 LU under the voice
@@ -22,7 +22,7 @@ AMB = [(0, 24.2, 'HANGAR'), (24.2, 46.0, 'BIRDS'), (46.0, 66.0, 'ROOM'), (66.0, 
        (651.4, 667.0, 'ROOM'), (667.0, 672.0, 'HAILA'), (672.0, 714.0, 'WORKSHOP'), (714.0, 762.0, 'HANGAR'), (762.0, 807.5, 'MURMUR'), (807.5, 836.0, 'BIRDS'), (836.0, 886.0, 'ROOM'), (886.0, 914.7, 'CABIN')]
 PART = {'ROOM': (2, 60), 'HALL': (2, 98), 'COURT': (10, 90), 'MURMUR': (6, 30), 'BIRDS': (2, 58), 'HANGAR': (5, 90), 'KITCHEN': (5, 95), 'WORKSHOP': (10, 90), 'HAILA': (3, 26), 'CABIN': (10, 120)}
 NEW = {'HANGAR', 'KITCHEN', 'WORKSHOP', 'HAILA', 'CABIN'}  # in new/, the others in amb/
-LIC = {'1_calm': 'LIC-MUS-0001', '2_poised': 'LIC-MUS-0002', '3_playful': 'LIC-MUS-0003', '3_playful_alt': 'LIC-MUS-0004', '4_tension': 'LIC-PIX-0002', '6_energy': 'LIC-MUS-0005', 'BELL': 'LIC-FS-0052', 'BIRDS': 'LIC-OV-0011', 'BOOM': 'LIC-FS-0034', 'CABIN': 'LIC-FS-0083', 'CHAIR': 'LIC-FS-0063', 'CHEW': 'LIC-FS-0045', 'CLICK': 'LIC-FS-0043', 'CLUCK': 'LIC-FS-0085', 'CLUCK2': 'LIC-FS-0086', 'COIN': 'LIC-FS-0027', 'CORK': 'LIC-FS-0056', 'COURT': 'LIC-FS-0020', 'DOOR': 'LIC-FS-0029', 'DRIP': 'LIC-FS-0005', 'FIREW': 'LIC-FS-0035', 'HAIL': 'LIC-FS-0079', 'HAILA': 'LIC-FS-0080', 'HALL': 'LIC-FS-0074', 'HAMMER': 'LIC-FS-0064', 'HANGAR': 'LIC-FS-0089', 'JET': 'LIC-FS-0077', 'KETTLE': 'LIC-FS-0057', 'KEYS': 'LIC-FS-0048', 'KITCHEN': 'LIC-FS-0084', 'LID': 'LIC-FS-0065', 'MURMUR': 'LIC-OV-0060', 'PAGE': 'LIC-FS-0037', 'PASS': 'LIC-FS-0078', 'PING': 'LIC-FS-0033', 'POP': 'LIC-FS-0003', 'RATCHET': 'LIC-FS-0088', 'ROLL': 'LIC-FS-0059', 'ROOM': 'LIC-FS-0073', 'SCRATCH': 'LIC-FS-0040', 'SCRIBBLE': 'LIC-FS-0050', 'SHOVEL': 'LIC-FS-0036', 'SLAM': 'LIC-FS-0054', 'SLIDE': 'LIC-FS-0062', 'STEPS': 'LIC-FS-0051', 'STRETCH': 'LIC-FS-0038', 'STRETCHS': 'LIC-FS-0039', 'SUITCASE': 'LIC-FS-0060', 'SWITCH': 'LIC-FS-0055', 'THUMP': 'LIC-FS-0087', 'THUNDER': 'LIC-FS-0081', 'WALKCROWD': 'LIC-FS-0061', 'WHOOSH': 'LIC-FS-0001', 'WIND': 'LIC-FS-0047', 'WORKSHOP': 'LIC-FS-0082', 'ZIP': 'LIC-FS-0066', 'blips': 'LIC-CTA-0004', 'c1': 'LIC-CTA-0006', 'click': 'LIC-CTA-0001', 'ding': 'LIC-CTA-0002', 'pop': 'LIC-CTA-0005', 'swoosh': 'LIC-CTA-0003'}
+LIC = {'1_calm': 'LIC-MUS-0001', '2_poised': 'LIC-MUS-0002', '3_playful': 'LIC-MUS-0003', '3_playful_alt': 'LIC-MUS-0004', '6_energy': 'LIC-MUS-0005', 'BELL': 'LIC-FS-0052', 'BIRDS': 'LIC-OV-0011', 'BOOM': 'LIC-FS-0034', 'CABIN': 'LIC-FS-0083', 'CHAIR': 'LIC-FS-0063', 'CHEW': 'LIC-FS-0045', 'CLICK': 'LIC-FS-0043', 'CLUCK': 'LIC-FS-0085', 'CLUCK2': 'LIC-FS-0086', 'COIN': 'LIC-FS-0027', 'CORK': 'LIC-FS-0056', 'COURT': 'LIC-FS-0020', 'DOOR': 'LIC-FS-0029', 'DRIP': 'LIC-FS-0005', 'FIREW': 'LIC-FS-0035', 'HAIL': 'LIC-FS-0079', 'HAILA': 'LIC-FS-0080', 'HALL': 'LIC-FS-0074', 'HAMMER': 'LIC-FS-0064', 'HANGAR': 'LIC-FS-0089', 'JET': 'LIC-FS-0077', 'KETTLE': 'LIC-FS-0057', 'KEYS': 'LIC-FS-0048', 'KITCHEN': 'LIC-FS-0084', 'LID': 'LIC-FS-0065', 'MURMUR': 'LIC-OV-0060', 'PAGE': 'LIC-FS-0037', 'PASS': 'LIC-FS-0078', 'PING': 'LIC-FS-0033', 'POP': 'LIC-FS-0003', 'RATCHET': 'LIC-FS-0088', 'ROLL': 'LIC-FS-0059', 'ROOM': 'LIC-FS-0073', 'SCRATCH': 'LIC-FS-0040', 'SCRIBBLE': 'LIC-FS-0050', 'SHOVEL': 'LIC-FS-0036', 'SLAM': 'LIC-FS-0054', 'SLIDE': 'LIC-FS-0062', 'STEPS': 'LIC-FS-0051', 'STRETCH': 'LIC-FS-0038', 'STRETCHS': 'LIC-FS-0039', 'SUITCASE': 'LIC-FS-0060', 'SWITCH': 'LIC-FS-0055', 'THUMP': 'LIC-FS-0087', 'THUNDER': 'LIC-FS-0081', 'WALKCROWD': 'LIC-FS-0061', 'WHOOSH': 'LIC-FS-0001', 'WIND': 'LIC-FS-0047', 'WORKSHOP': 'LIC-FS-0082', 'ZIP': 'LIC-FS-0066', 'blips': 'LIC-CTA-0004', 'c1': 'LIC-CTA-0006', 'click': 'LIC-CTA-0001', 'ding': 'LIC-CTA-0002', 'pop': 'LIC-CTA-0005', 'swoosh': 'LIC-CTA-0003'}
 OFF = {'JET': 18.6}  # s into the file: where the engine starts
 G, C, H = -21., -17., -13.  # peak dBFS: gestures, comic and calls, hits
 CUES = {  # cue: file, peak, length (s), repeats (s)
@@ -64,10 +64,10 @@ def main(d, out, voice_file='voice.wav'):
         seg = seg[:m]*10**((AMBL-lufs(d/'tmp.wav'))/20); r = int(.3*SR); seg[:r] *= np.linspace(0, 1, r)[:, None]; seg[-r:] *= np.linspace(1, 0, r)[:, None]; i = int(a*SR); seg = seg[:n-i]; mix[i:i+len(seg)] += seg
         plan.append({'id': '', 'layer': 'amb', 'sound': name, 'at': a, 'end': b, 'rel': AMBL+16, 'action': 'place', 'want': name.lower()})
     cache = {}
-    for a, b, name, fo in BEDS:
+    for a, b, name, fo, *off in BEDS:
         f = d/'music'/f'{name}.mp3'
         if name not in cache: cache[name] = (load(f), lufs(f))
-        y, l = cache[name]; m = int((b-a)*SR); x = 2*SR; seg = y[:m]
+        y, l = cache[name]; y = y[int((off or [0])[0]*SR):]; m = int((b-a)*SR); x = 2*SR; seg = y[:m]
         while len(seg) < m:                                        # loop with a 2 s cross-fade
             r = np.linspace(0, 1, x)[:, None]; seg = np.concatenate([seg[:-x], seg[-x:]*np.sqrt(1-r)+y[:x]*np.sqrt(r), y[x:]])
         seg = seg[:m]*10**((BED-l)/20); fi = int(.05*SR if a == 0 else .4*SR); o = int(fo*SR)

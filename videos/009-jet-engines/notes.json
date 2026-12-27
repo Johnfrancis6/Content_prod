@@ -523,12 +523,26 @@
   "author": "franco",
   "to": "producer",
   "severity": "minor",
-  "status": "open",
+  "status": "closed",
   "evidence": "session C 2, 2026-12-27",
   "reason": null,
-  "closed_by": null,
+  "closed_by": "producer",
   "target": "music of the final mix",
   "problem": "Franco, 2026-12-27: « je valide .mais refais  moi  ecouter les differents sont . certains  sont a enlever ( je parle des musics) », to: « Valides-tu la vidéo finale de la 009, avec sa piste française ? »",
-  "resolution": null
+  "resolution": "Tracks sent to him alone; he named one, tension (N0039). The other five stay unless he says otherwise."
+ },
+ {
+  "id": "N0039",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "session C 2, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "track 4_tension",
+  "problem": "Franco, 2026-12-27: « tension est relver  comme claimed », after listening to the six tracks",
+  "resolution": "4_tension removed from the six places (2_poised at 0:00, 2:48, 4:37; 1_calm at 5:37, 11:07, 12:31); EN and FR mixed again, same Drive links. He has not listened to the new mix yet."
  }
 ]

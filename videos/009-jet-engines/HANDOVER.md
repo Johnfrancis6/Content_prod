@@ -6,6 +6,7 @@
 - « Valider avec la scène M », to « Valides-tu le script, avec la scène M et les 4 passages en 3D ? » (N0035, N0036).
 - « continue le process jusqu'a la video finale » (N0037): no stop between the steps. It is not a V3 or V4 approval, nor an approval of the French text.
 - « je valide .mais refais  moi  ecouter les differents sont . certains  sont a enlever ( je parle des musics) » (N0038): V4 approved, except the music; six tracks sent to him alone, he says which go.
+- « tension est relver  comme claimed » (N0039, D-141): `4_tension` removed, EN and FR mixed again.
 
 ## Done
 - English voice: 126 lines, 15:06, Qwen3-TTS seeds 1235 and 1237, Whisper checked; question at 18.2 s. `02_story/rhythm_map.md`.
@@ -17,10 +18,10 @@
 ## Careful
 - The 1971 losses were forecasts; « at or near a loss »; nothing proves what the passenger pays; the counter shows red or green, never an amount; birthday and insurer sums labelled "example"; invented lines never shown as real quotes; real bosses named, not drawn.
 - Independent workshops exist; the engine shortage has several causes; the Pratt bill is compensation for a defect.
-- `LIC-GEM-0009` and `LIC-PIX-0002` are still `to_check` (Gemini image terms; tension track page), as on 008.
+- `LIC-GEM-0009` is still `to_check` (Gemini image terms).
 - Rendering the picture again needs `system/remotion/public/v3/009-jet-engines/` (git-ignored): voice.wav, `student/` and `profile.png` (from 008's `public_v2.tar` on Drive), 3D frames (made again by `passages.py`, about 30 min).
 
 ## Next step
-1. Franco names the tracks to remove: change `BEDS` in `06_sound/final_mix.py`, mix EN and FR again, mux, upload over the same Drive files.
+1. Franco listens to the new music (same Drive links); any change: `BEDS` in `06_sound/final_mix.py`.
 2. After V4: he uploads with `07_publish/upload_guide.md`; check the news that day.
 3. Shorts later, in their own session (D-139).
