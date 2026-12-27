@@ -1,7 +1,7 @@
 # 009-jet-engines · V4 : la vidéo finale, à valider
 
 - **Vidéo finale** (15 min 15 s, 1080p, anglais) : [voir sur Drive](https://drive.google.com/file/d/1EnhMU46LvzhaVzAtCBA0zORfr37Qoc8d/view)
-- **Piste française** : en cours de fabrication
+- **Piste française** : [écouter](https://drive.google.com/file/d/1fWO2A1REhPQ-rG10PXIn5l0YSxwHzQ9k/view) ; phrases changées : `04_audio/fr/changes_fr.md`
 - Tout ce qu'il faut mettre en ligne : Drive `videos/009-jet-engines/00_PUBLISH/` ; le mode d'emploi : `07_publish/upload_guide.md`.
 - Pour une remarque, donne le minutage.
 

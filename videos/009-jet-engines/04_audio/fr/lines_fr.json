@@ -1,0 +1,2227 @@
+{
+ "total_s": 905.9,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "voice": "N:hook",
+   "text": "Cet avion a quatre ans. On le démonte pour ses pièces.",
+   "start": 0.0,
+   "end": 3.133,
+   "en_start": 0.0,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    0.0,
+    1.84
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L01.02.01",
+   "voice": "N:irony",
+   "text": "Maintenant, regardez sous l'aile. Les moteurs comme celui-ci sont souvent vendus à perte, ou presque. Exprès.",
+   "start": 4.086,
+   "end": 10.052,
+   "en_start": 4.086,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    4.086,
+    6.089,
+    9.528
+   ],
+   "aligned": true,
+   "gain_db": 8.1
+  },
+  {
+   "id": "L01.02.02",
+   "voice": "N:reveal",
+   "text": "Et pourtant, en 2025, un fabricant de moteurs, GE, a fait près de neuf milliards de dollars de profit dans ce métier.",
+   "start": 10.413,
+   "end": 17.108,
+   "en_start": 10.413,
+   "rate": 1,
+   "wer": 0.055,
+   "take": "s1235",
+   "sentences": [
+    10.413
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L01.03.01",
+   "voice": "N:question",
+   "text": "Alors, pourquoi vendre un moteur d'avion à perte ?",
+   "start": 18.163,
+   "end": 21.008,
+   "en_start": 18.163,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    18.163
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L01.03.02",
+   "voice": "N:question",
+   "text": "Comment cette perte devient-elle une fortune ? Et qui finit par payer ?",
+   "start": 21.303,
+   "end": 24.529,
+   "en_start": 21.303,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    21.303,
+    23.523
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "Tout commence avec un moteur fait pour être jeté. Le Viper était destiné à un drone-cible. Son plan de carrière : se faire tirer dessus.",
+   "start": 25.709,
+   "end": 32.854,
+   "en_start": 25.709,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    25.709,
+    28.165,
+    30.527,
+    31.768
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:question",
+   "text": "Puis quelqu'un l'a mis sur un avion d'affaires. Maintenant, il doit durer. Et il a sans cesse besoin de réparations. Alors, comment vendre un moteur pareil ?",
+   "start": 33.139,
+   "end": 40.967,
+   "en_start": 33.139,
+   "rate": 1,
+   "wer": 0.008,
+   "take": "s1236",
+   "sentences": [
+    33.139,
+    35.539,
+    37.204,
+    39.079
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L02.01.03",
+   "voice": "N:irony",
+   "text": "Avant d'ouvrir le moteur, abonnez-vous, juste en dessous !",
+   "start": 41.313,
+   "end": 44.804,
+   "en_start": 41.313,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    41.313
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L02.02.01",
+   "voice": "N:calm",
+   "text": "Pensez à votre voiture. Elle tombe en panne. Vous payez le garage. À chaque fois.",
+   "start": 46.342,
+   "end": 50.755,
+   "en_start": 46.342,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    46.342,
+    47.575,
+    48.822,
+    50.182
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L02.02.02",
+   "voice": "N:question",
+   "text": "Alors, qui passe une bonne journée quand votre voiture tombe en panne ?",
+   "start": 51.745,
+   "end": 54.814,
+   "en_start": 51.745,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    51.745
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L02.02.03",
+   "voice": "N:irony",
+   "text": "Pas vous.",
+   "start": 55.258,
+   "end": 55.574,
+   "en_start": 55.258,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    55.258
+   ],
+   "aligned": true,
+   "gain_db": 9.5
+  },
+  {
+   "id": "L02.02.04",
+   "voice": "N:explain",
+   "text": "Les moteurs pouvaient marcher de la même façon. Le propriétaire veut un moteur qui ne casse jamais. L'atelier, lui, vit de ceux qui cassent.",
+   "start": 56.518,
+   "end": 63.199,
+   "en_start": 56.518,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    56.518,
+    58.578,
+    61.098
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L02.03.01",
+   "voice": "N:explain",
+   "text": "En 1962, son fabricant essaie autre chose. Il lui visse un compteur de taxi. Le client paie un prix fixe pour chaque heure de vol.",
+   "start": 63.871,
+   "end": 71.328,
+   "en_start": 63.871,
+   "rate": 1,
+   "wer": 0.02,
+   "take": "s1235",
+   "sentences": [
+    63.871,
+    67.351,
+    69.066
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L02.03.02",
+   "voice": "N:explain",
+   "text": "On rejoue la scène. Le moteur vole, le compteur tourne, le fabricant est payé. Le moteur casse, l'avion s'arrête, et le compteur aussi. Et la réparation ? C'est pour le fabricant.",
+   "start": 72.267,
+   "end": 82.938,
+   "en_start": 72.267,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    72.267,
+    73.627,
+    77.347,
+    81.067,
+    82.107
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L02.03.03",
+   "voice": "N:reveal",
+   "text": "Même panne. Mais maintenant, elle fait mal à celui qui peut l'éviter. D'un coup, lui aussi veut un moteur qui dure.",
+   "start": 83.721,
+   "end": 90.19,
+   "en_start": 83.721,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    83.721,
+    84.964,
+    87.691
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L02.03.04",
+   "voice": "N:calm",
+   "text": "Ils ont appelé ça « Power by the Hour ». Le client a moins de mauvaises surprises. Et le fabricant a mieux qu'une vente : il est payé pendant des années.",
+   "start": 90.35,
+   "end": 98.731,
+   "en_start": 90.35,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    90.35,
+    92.696,
+    94.796,
+    97.13
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L02.03.05",
+   "voice": "N:question",
+   "text": "Mais attendez. Pourquoi un moteur coûte-t-il si cher à entretenir ? Pour ça, il faut aller là où c'est le plus chaud.",
+   "start": 99.066,
+   "end": 105.45,
+   "en_start": 99.066,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    99.066,
+    100.271,
+    103.009
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L03.01.01",
+   "voice": "N:calm",
+   "text": "Mettez un glaçon dans un four chaud. Revenez plus tard. C'est toujours un glaçon.",
+   "start": 105.894,
+   "end": 110.361,
+   "en_start": 105.894,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    105.894,
+    107.994,
+    109.214
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L03.01.02",
+   "voice": "N:explain",
+   "text": "Voilà le travail de cette petite pale. Un moteur avale de l'air, le comprime et y met le feu. Le gaz brûlant s'échappe et pousse une roue de pales. Cette roue fait tourner le reste du moteur.",
+   "start": 110.869,
+   "end": 122.607,
+   "en_start": 110.869,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    110.869,
+    113.029,
+    117.189,
+    120.429
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L03.01.03",
+   "voice": "N:explain",
+   "text": "Et plus le gaz est chaud, moins on gaspille de carburant. Alors les ingénieurs ont monté le four, encore et encore. Aujourd'hui, la pale travaille deux cents degrés au-dessus du point où elle devrait fondre, dit Rolls-Royce.",
+   "start": 122.789,
+   "end": 133.486,
+   "en_start": 122.789,
+   "rate": 1.096,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    122.789,
+    125.525,
+    128.939
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L03.01.04",
+   "voice": "N:question",
+   "text": "Alors, pourquoi n'est-ce pas une flaque ?",
+   "start": 133.646,
+   "end": 135.623,
+   "en_start": 133.627,
+   "rate": 1,
+   "wer": 0.094,
+   "take": "s1236",
+   "sentences": [
+    133.646
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L03.02.01",
+   "voice": "N:explain",
+   "text": "Premier truc. Vous connaissez ces magasins qui laissent la porte ouverte en été ? Un rideau d'air frais souffle dans l'entrée. La chaleur est juste là. Et presque toute reste dehors.",
+   "start": 136.007,
+   "end": 145.628,
+   "en_start": 136.007,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    136.007,
+    137.127,
+    139.991,
+    142.833,
+    144.25
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L03.02.02",
+   "voice": "N:explain",
+   "text": "La pale fait pareil. Elle est creuse. De l'air plus frais, pris à l'avant du moteur, est poussé à l'intérieur, et il sort par des centaines de trous minuscules. Dehors, il s'étale en un film très mince.",
+   "start": 145.788,
+   "end": 156.552,
+   "en_start": 145.788,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    145.788,
+    147.182,
+    148.178,
+    154.011
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L03.02.03",
+   "voice": "N:reveal",
+   "text": "Donc le feu ne touche jamais tout à fait le métal. Il glisse sur un rideau d'air. Ajoutez une couche de céramique, comme un gant de cuisine, et le glaçon survit.",
+   "start": 156.712,
+   "end": 165.391,
+   "en_start": 156.712,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    156.712,
+    159.555,
+    161.332
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L03.03.01",
+   "voice": "N:tension",
+   "text": "Mais il n'y a pas que la chaleur. La roue tourne à plus de douze mille tours par minute, et chaque pale est tirée vers l'extérieur par plus de douze tonnes. Imaginez un bus suspendu à un objet qui tient dans votre paume.",
+   "start": 166.285,
+   "end": 177.633,
+   "en_start": 166.285,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    166.285,
+    167.945,
+    174.566
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L03.03.02",
+   "voice": "N:explain",
+   "text": "Prenez un morceau de sucre roux. Ce sont des milliers de petits cristaux collés. Tirez : il cède aux jointures. Le métal ordinaire est fait pareil. Chauffez-le, tirez dessus, et il s'étire lentement, jointure après jointure.",
+   "start": 177.793,
+   "end": 190.445,
+   "en_start": 177.793,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    177.793,
+    179.65,
+    182.041,
+    182.959,
+    184.481,
+    186.35
+   ],
+   "aligned": true,
+   "gain_db": 0.9
+  },
+  {
+   "id": "L03.03.03",
+   "voice": "N:question",
+   "text": "Alors, comment se débarrasser des jointures faibles ? On supprime les jointures.",
+   "start": 192.149,
+   "end": 196.327,
+   "en_start": 192.149,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    192.149,
+    195.026
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L03.03.04",
+   "voice": "N:explain",
+   "text": "On fait pousser toute la pale en un seul cristal. On verse le métal dans un moule, et il durcit en partant du bas. Les cristaux montent, côte à côte. Puis ils arrivent à un minuscule tire-bouchon, si étroit qu'un seul passe. Celui-là remplit le reste du moule. Plus de jointures. La pale peut durer jusqu'à neuf fois plus longtemps qu'une pale faite de nombreux cristaux.",
+   "start": 197.008,
+   "end": 216.366,
+   "en_start": 197.008,
+   "rate": 1,
+   "wer": 0.037,
+   "take": "s1235",
+   "sentences": [
+    197.008,
+    199.748,
+    203.108,
+    205.708,
+    209.788,
+    211.768,
+    212.868
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L03.04.01",
+   "voice": "N:irony",
+   "text": "Rolls-Royce a dit un jour qu'une pale comme ça vaut vingt fois son poids en argent. Et un moteur d'avion de ligne en a typiquement cent à deux cents.",
+   "start": 217.458,
+   "end": 225.383,
+   "en_start": 217.458,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    217.458,
+    222.558
+   ],
+   "aligned": true,
+   "gain_db": 7.2
+  },
+  {
+   "id": "L03.04.02",
+   "voice": "N:calm",
+   "text": "Et un jour, même elles s'usent. Vous n'en trouverez pas à la quincaillerie.",
+   "start": 226.041,
+   "end": 229.849,
+   "en_start": 226.041,
+   "rate": 1,
+   "wer": 0.083,
+   "take": "s1235",
+   "sentences": [
+    226.041,
+    228.181
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L03.04.03",
+   "voice": "N:tension",
+   "text": "Retenez ça, parce que ça vaut une fortune. Mais d'abord, une entreprise a promis un moteur à prix fixe, avant de savoir ce qu'il coûterait. Et c'était l'un des noms les plus célèbres du monde.",
+   "start": 230.622,
+   "end": 240.52,
+   "en_start": 230.622,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    230.622,
+    233.202,
+    238.562
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L04.01.01",
+   "voice": "N:calm",
+   "text": "Imaginez un boulanger. Un énorme client entre et commande des centaines de gâteaux de mariage. Le boulanger dit oui. Il fixe le prix aujourd'hui. La recette, il la trouvera plus tard.",
+   "start": 241.683,
+   "end": 251.499,
+   "en_start": 241.683,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    241.683,
+    243.159,
+    246.834,
+    248.143,
+    249.703
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L04.01.02",
+   "voice": "N:irony",
+   "text": "Vous sentez venir le problème.",
+   "start": 251.659,
+   "end": 252.845,
+   "en_start": 251.659,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    251.659
+   ],
+   "aligned": true,
+   "gain_db": 9.8
+  },
+  {
+   "id": "L04.01.03",
+   "voice": "N:calm",
+   "text": "En 1968, ce boulanger, c'est Rolls-Royce. Il veut l'Amérique. Alors il signe avec Lockheed, pour un moteur géant qui n'existe pas encore.",
+   "start": 253.541,
+   "end": 262.148,
+   "en_start": 253.541,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    253.541,
+    257.061,
+    258.261
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L04.01.04",
+   "voice": "N:tension",
+   "text": "Le prix est fixé. Trois cent cinquante mille livres pièce. En 1971, l'engagement est de cinq cent quarante moteurs, à l'heure, avec des pénalités de retard.",
+   "start": 262.848,
+   "end": 273.097,
+   "en_start": 262.848,
+   "rate": 1,
+   "wer": 0.011,
+   "take": "s1235",
+   "sentences": [
+    262.848,
+    264.268,
+    266.808
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L04.01.05",
+   "voice": "N:question",
+   "text": "« Et s'il vous coûte plus cher à fabriquer ? »",
+   "start": 273.552,
+   "end": 275.134,
+   "en_start": 273.552,
+   "rate": 1.12,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    273.552
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L04.01.06",
+   "voice": "N:irony",
+   "text": "« Pourquoi donc ? »",
+   "start": 275.294,
+   "end": 275.898,
+   "en_start": 275.248,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    275.294
+   ],
+   "aligned": true,
+   "gain_db": 9.5
+  },
+  {
+   "id": "L05.01.01",
+   "voice": "N:calm",
+   "text": "Parce que ce moteur est nouveau. Ses grandes pales avant ne sont pas en métal. Elles sont en fibre de carbone, et ça économise beaucoup de poids. Sur le papier, c'est brillant.",
+   "start": 276.971,
+   "end": 284.935,
+   "en_start": 276.971,
+   "rate": 1.1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    276.971,
+    278.405,
+    280.418,
+    283.676
+   ],
+   "aligned": true,
+   "gain_db": 6.9
+  },
+  {
+   "id": "L05.01.02",
+   "voice": "N:tension",
+   "text": "Mais les avions croisent des oiseaux. Alors, avant qu'un moteur transporte des passagers, on tire un poulet mort dedans, à grande vitesse.",
+   "start": 285.095,
+   "end": 292.161,
+   "en_start": 285.065,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    285.095,
+    286.865
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L05.01.03",
+   "voice": "N:reveal",
+   "text": "Mai 1970. La soufflante vole en éclats.",
+   "start": 292.39,
+   "end": 295.757,
+   "en_start": 292.39,
+   "rate": 1,
+   "wer": 0.065,
+   "take": "s1235",
+   "sentences": [
+    292.39,
+    294.31
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L05.01.04",
+   "voice": "N:calm",
+   "text": "Le plan B, en titane, est plus lourd et coûte plus cher. Et ce n'est qu'un problème parmi d'autres.",
+   "start": 296.569,
+   "end": 301.97,
+   "en_start": 296.569,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    296.569,
+    300.409
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L05.01.05",
+   "voice": "N:irony",
+   "text": "Mais le poulet n'a pas tué Rolls-Royce. Le poulet a juste fait une bosse.",
+   "start": 302.554,
+   "end": 306.502,
+   "en_start": 302.554,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    302.554,
+    304.814
+   ],
+   "aligned": true,
+   "gain_db": 7.2
+  },
+  {
+   "id": "L05.01.06",
+   "voice": "N:tension",
+   "text": "Ce qui l'a tué, c'est le calcul.",
+   "start": 306.703,
+   "end": 308.537,
+   "en_start": 306.703,
+   "rate": 1,
+   "wer": 0.083,
+   "take": "s1235",
+   "sentences": [
+    306.703
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L06.01.01",
+   "voice": "N:calm",
+   "text": "Faites-le avec moi. Le boulanger a promis son gâteau à trois cent cinquante. Mais la recette est plus dure que prévu. En novembre 1970, on estime qu'un gâteau va lui coûter quatre cent dix. Alors, combien perd-il sur chacun ?",
+   "start": 309.625,
+   "end": 323.121,
+   "en_start": 309.625,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    309.625,
+    310.765,
+    313.585,
+    316.185,
+    321.172
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L06.01.02",
+   "voice": "N:calm",
+   "text": "Soixante.",
+   "start": 323.797,
+   "end": 324.421,
+   "en_start": 323.797,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    323.797
+   ],
+   "aligned": true,
+   "gain_db": 9.4
+  },
+  {
+   "id": "L06.01.03",
+   "voice": "N:calm",
+   "text": "Trois mois plus tard, c'est environ quatre cent soixante. Il perd maintenant cent dix.",
+   "start": 324.942,
+   "end": 329.834,
+   "en_start": 324.942,
+   "rate": 1,
+   "wer": 0.041,
+   "take": "s1235",
+   "sentences": [
+    324.942,
+    328.302
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L06.01.04",
+   "voice": "N:irony",
+   "text": "Donc il devrait vendre plus de gâteaux, non ?",
+   "start": 330.517,
+   "end": 332.494,
+   "en_start": 330.517,
+   "rate": 1,
+   "wer": 0.029,
+   "take": "s1235",
+   "sentences": [
+    330.517
+   ],
+   "aligned": true,
+   "gain_db": 6.1
+  },
+  {
+   "id": "L06.01.05",
+   "voice": "N:reveal",
+   "text": "Non ! Chaque gâteau vendu aggrave son cas. Remettez les zéros : cent dix mille livres sur chaque moteur. Fois cinq cent quarante moteurs. Environ soixante millions de livres.",
+   "start": 332.68,
+   "end": 343.731,
+   "en_start": 332.68,
+   "rate": 1,
+   "wer": 0.103,
+   "take": "s1235",
+   "sentences": [
+    332.68,
+    333.478,
+    335.878,
+    337.219,
+    339.644,
+    341.816
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L06.01.06",
+   "voice": "N:tension",
+   "text": "Et ça, c'est une prévision, juste pour les fabriquer. Les coûts de lancement s'ajoutent, et ils sont plus gros : au moins cent soixante-dix millions.",
+   "start": 344.896,
+   "end": 352.106,
+   "en_start": 344.896,
+   "rate": 1,
+   "wer": 0.019,
+   "take": "s1235",
+   "sentences": [
+    344.896,
+    347.704,
+    350.368
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L06.02.01",
+   "voice": "N:tension",
+   "text": "Le 4 février 1971, le conseil de Rolls-Royce demande un administrateur judiciaire. C'est celui qui prend la main quand on ne peut plus continuer.",
+   "start": 353.384,
+   "end": 361.431,
+   "en_start": 353.384,
+   "rate": 1.011,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    353.384,
+    358.804
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L06.02.02",
+   "voice": "N:reveal",
+   "text": "Rolls-Royce. Le nom qu'on emploie pour dire « le meilleur ». Brisé par une commande dont il était fier.",
+   "start": 361.591,
+   "end": 367.98,
+   "en_start": 361.59,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    361.591,
+    363.17,
+    365.95
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L06.02.03",
+   "voice": "N:question",
+   "text": "Donc, vendre à perte peut vous détruire. Alors, pourquoi les fabricants de moteurs le font-ils encore aujourd'hui ?",
+   "start": 369.06,
+   "end": 374.751,
+   "en_start": 369.06,
+   "rate": 1,
+   "wer": 0.022,
+   "take": "s1235",
+   "sentences": [
+    369.06,
+    371.46
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L07.01.01",
+   "voice": "N:calm",
+   "text": "Voici le premier indice. En mai 1971, le gouvernement veut sauver le moteur. Lockheed accepte de payer environ cinquante millions de livres de plus au total, et abandonne les pénalités.",
+   "start": 375.733,
+   "end": 385.484,
+   "en_start": 375.733,
+   "rate": 1.12,
+   "wer": 0.0,
+   "take": "s77",
+   "sentences": [
+    375.733,
+    377.018,
+    380.65
+   ],
+   "aligned": true,
+   "gain_db": 7.4
+  },
+  {
+   "id": "L07.01.02",
+   "voice": "N:calm",
+   "text": "Ça aide. Ça ne bouche pas le trou. Mais quand le ministre fait ses comptes, il pose une chose de plus sur la balance.",
+   "start": 385.644,
+   "end": 391.481,
+   "en_start": 385.611,
+   "rate": 1,
+   "wer": 0.022,
+   "take": "s1235",
+   "sentences": [
+    385.644,
+    386.531,
+    387.851
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L07.01.03",
+   "voice": "N:reveal",
+   "text": "Les pièces de rechange.",
+   "start": 392.437,
+   "end": 393.579,
+   "en_start": 392.437,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    392.437
+   ],
+   "aligned": true,
+   "gain_db": 8.6
+  },
+  {
+   "id": "L07.02.01",
+   "voice": "N:question",
+   "text": "Combien vont-elles rapporter, demande quelqu'un. Le ministre refuse de le dire.",
+   "start": 394.477,
+   "end": 398.744,
+   "en_start": 394.477,
+   "rate": 1.002,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    394.477,
+    397.115
+   ],
+   "aligned": true,
+   "gain_db": 2.6
+  },
+  {
+   "id": "L07.02.02",
+   "voice": "N:calm",
+   "text": "« On ne peut pas prévoir ce que rapporteront les pièces de rechange. »",
+   "start": 398.904,
+   "end": 401.39,
+   "en_start": 398.897,
+   "rate": 1.086,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    398.904
+   ],
+   "aligned": true,
+   "gain_db": 7.5
+  },
+  {
+   "id": "L07.02.03",
+   "voice": "N:calm",
+   "text": "L'argent arrive, explique-t-il, longtemps après l'investissement. Et c'est ça, le piège. On perd maintenant, on gagne plus tard. Rolls-Royce n'est pas arrivé jusqu'à « plus tard ».",
+   "start": 401.65,
+   "end": 410.713,
+   "en_start": 401.65,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    401.65,
+    405.207,
+    406.548,
+    408.687
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L07.02.04",
+   "voice": "N:reveal",
+   "text": "Voilà donc la moitié de la réponse. L'argent n'est pas dans la vente. Il est dans tout ce qui vient après.",
+   "start": 410.873,
+   "end": 415.593,
+   "en_start": 410.873,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    410.873,
+    412.785,
+    414.353
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L07.02.05",
+   "voice": "N:irony",
+   "text": "Toujours à bord ? Abonnez-vous, pour ne pas rater la prochaine.",
+   "start": 416.777,
+   "end": 420.78,
+   "en_start": 416.777,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    416.777,
+    418.797
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L07.02.06",
+   "voice": "N:question",
+   "text": "Mais comment transformer un accident en plan ?",
+   "start": 422.01,
+   "end": 423.941,
+   "en_start": 422.01,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    422.01
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L08.01.01",
+   "voice": "N:calm",
+   "text": "Suivons un moteur. Premier jour. Il est livré au constructeur de l'avion, et il est souvent dans le rouge. Voici le patron de Safran, un fabricant français, qui en parle ouvertement :",
+   "start": 425.352,
+   "end": 435.275,
+   "en_start": 425.352,
+   "rate": 1.019,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    425.352,
+    426.701,
+    427.588,
+    431.074
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L08.01.02",
+   "voice": "N:calm",
+   "text": "« On fait ça à perte, et on ne fait de profit qu'au moment des visites en atelier. »",
+   "start": 435.435,
+   "end": 439.076,
+   "en_start": 435.426,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    435.435
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L08.01.03",
+   "voice": "N:calm",
+   "text": "Une visite en atelier, c'est une grosse révision. C'est là qu'est l'argent. Et vous avez peut-être un objet pareil chez vous. Une imprimante pas chère. Et puis vous découvrez le prix de l'encre.",
+   "start": 439.933,
+   "end": 449.625,
+   "en_start": 439.933,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    439.933,
+    443.153,
+    444.573,
+    446.596,
+    447.943
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L08.01.04",
+   "voice": "N:tension",
+   "text": "Mais une imprimante, ça se jette. Un moteur peut travailler des dizaines d'années, et il faut s'en occuper tout le temps.",
+   "start": 449.844,
+   "end": 455.395,
+   "en_start": 449.844,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    449.844,
+    451.804
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L08.02.01",
+   "voice": "N:calm",
+   "text": "Des années plus tard, donc, vient la première grande visite. Le moteur quitte l'aile, et on le démonte.",
+   "start": 456.615,
+   "end": 461.614,
+   "en_start": 456.615,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    456.615,
+    459.779
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L08.02.02",
+   "voice": "N:explain",
+   "text": "Ensuite, on contrôle les pièces. Les pièces usées partent. Mais certaines partent même si elles ont l'air parfaites. Elles ont une date de péremption, comme les yaourts. Après quinze à vingt mille vols, en général, dehors. Pour un avion court-courrier très actif, ça fait cinq à sept ans.",
+   "start": 462.171,
+   "end": 476.228,
+   "en_start": 462.171,
+   "rate": 1,
+   "wer": 0.023,
+   "take": "s1235",
+   "sentences": [
+    462.171,
+    464.092,
+    465.423,
+    467.798,
+    470.11,
+    473.251
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L08.02.03",
+   "voice": "N:irony",
+   "text": "« Mais il est encore bon ! »",
+   "start": 476.462,
+   "end": 477.508,
+   "en_start": 476.462,
+   "rate": 1.12,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    476.462
+   ],
+   "aligned": true,
+   "gain_db": 7.1
+  },
+  {
+   "id": "L08.02.04",
+   "voice": "N:irony",
+   "text": "Non. Pas à dix mille mètres.",
+   "start": 477.686,
+   "end": 479.621,
+   "en_start": 477.686,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    477.686,
+    478.448
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L08.02.05",
+   "voice": "N:calm",
+   "text": "On remonte, on teste, et on envoie la facture. Pour un moteur d'Airbus A320 ancien, une révision complète dépasse facilement dix millions de dollars, dit un homme qui loue des moteurs. Et plus de la moitié du coût direct, ce sont des pièces et des matériaux, d'après un cabinet de conseil.",
+   "start": 480.732,
+   "end": 497.117,
+   "en_start": 480.732,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    480.732,
+    484.312,
+    492.105
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L08.02.06",
+   "voice": "N:question",
+   "text": "Et qui vend les pièces neuves ?",
+   "start": 497.277,
+   "end": 498.748,
+   "en_start": 497.277,
+   "rate": 1,
+   "wer": 0.125,
+   "take": "s1235",
+   "sentences": [
+    497.277
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L08.02.07",
+   "voice": "N:reveal",
+   "text": "Souvent, ceux qui vous ont vendu le moteur à perte, ou presque.",
+   "start": 499.465,
+   "end": 502.367,
+   "en_start": 499.465,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    499.465
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L08.03.01",
+   "voice": "N:calm",
+   "text": "Pas toujours. Il y a des ateliers indépendants et des pièces d'occasion. Et tout le monde ne paie pas à la visite. Beaucoup de compagnies signent tôt un contrat tout compris, ce qui laisse moins de place aux indépendants.",
+   "start": 504.842,
+   "end": 515.715,
+   "en_start": 504.842,
+   "rate": 1.02,
+   "wer": 0.011,
+   "take": "s1235",
+   "sentences": [
+    504.842,
+    505.598,
+    508.29,
+    510.354
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L08.03.02",
+   "voice": "N:explain",
+   "text": "Ce contrat, vous le connaissez déjà. C'est le compteur de taxi de 1962. La compagnie paie chaque heure, et le fabricant s'occupe des réparations. Si elles coûtent moins que ce que rapporte le compteur, il garde la différence. En 2025, Rolls-Royce a facturé six milliards de livres d'heures de vol.",
+   "start": 515.875,
+   "end": 532.279,
+   "en_start": 515.867,
+   "rate": 1,
+   "wer": 0.038,
+   "take": "s1235",
+   "sentences": [
+    515.875,
+    517.756,
+    520.13,
+    524.487,
+    528.029
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L08.03.03",
+   "voice": "N:calm",
+   "text": "Et chez GE, pour un dollar de moteurs et d'équipements neufs vendus, il y a eu trois dollars de services.",
+   "start": 532.701,
+   "end": 538.069,
+   "en_start": 532.701,
+   "rate": 1,
+   "wer": 0.051,
+   "take": "s1235",
+   "sentences": [
+    532.701
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L08.03.04",
+   "voice": "N:question",
+   "text": "Alors, refaisons le calcul du boulanger. Disons qu'il perd toujours cent dix sur le gâteau de mariage. Mais maintenant, il fait aussi vos anniversaires, et il gagne dix sur chacun. Combien d'anniversaires avant d'être à zéro ?",
+   "start": 539.001,
+   "end": 549.866,
+   "en_start": 539.001,
+   "rate": 1,
+   "wer": 0.011,
+   "take": "s1235",
+   "sentences": [
+    539.001,
+    541.43,
+    544.072,
+    548.102
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L08.03.05",
+   "voice": "N:calm",
+   "text": "Onze.",
+   "start": 551.142,
+   "end": 551.576,
+   "en_start": 551.142,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    551.142
+   ],
+   "aligned": true,
+   "gain_db": 12.7
+  },
+  {
+   "id": "L08.03.06",
+   "voice": "N:reveal",
+   "text": "Et à partir du douzième, il gagne de l'argent. C'est là que le compteur passe au vert.",
+   "start": 552.386,
+   "end": 556.656,
+   "en_start": 552.386,
+   "rate": 1,
+   "wer": 0.104,
+   "take": "s1235",
+   "sentences": [
+    552.386,
+    554.88
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L08.03.07",
+   "voice": "N:question",
+   "text": "Alors, si c'est si bien, pourquoi tout le monde n'ouvre-t-il pas une boulangerie ?",
+   "start": 557.397,
+   "end": 561.34,
+   "en_start": 557.397,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    557.397
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L09.01.01",
+   "voice": "N:calm",
+   "text": "Parce que d'abord, il faut survivre aux gâteaux de mariage.",
+   "start": 561.774,
+   "end": 564.326,
+   "en_start": 561.774,
+   "rate": 1,
+   "wer": 0.042,
+   "take": "s1235",
+   "sentences": [
+    561.774
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L09.01.02",
+   "voice": "N:explain",
+   "text": "Étape une, construire la boulangerie. Un nouveau moteur peut coûter plus de dix milliards de dollars à développer. Étape deux, vendre les gâteaux à perte, ou presque. Étape trois, attendre les anniversaires. Des années.",
+   "start": 564.741,
+   "end": 576.121,
+   "en_start": 564.741,
+   "rate": 1,
+   "wer": 0.018,
+   "take": "s1235",
+   "sentences": [
+    564.741,
+    566.908,
+    570.345,
+    573.301,
+    575.601
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L09.01.03",
+   "voice": "N:calm",
+   "text": "GE a environ cinquante mille moteurs dans le monde, avions à l'arrêt compris. Ça fait cinquante mille anniversaires dans le carnet. Commencez aujourd'hui, et vous en avez zéro. Que des gâteaux, aucun anniversaire.",
+   "start": 576.737,
+   "end": 587.63,
+   "en_start": 576.737,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    576.737,
+    581.017,
+    583.577,
+    585.79
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L09.01.04",
+   "voice": "N:reveal",
+   "text": "Donc la perte n'est pas seulement une façon d'entrer. C'est aussi un mur, pour celui qui vient après.",
+   "start": 588.05,
+   "end": 592.694,
+   "en_start": 588.05,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    588.05,
+    590.583
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L09.01.05",
+   "voice": "N:calm",
+   "text": "Pour les avions les plus courants, deux fabricants se partagent le marché : Pratt et Whitney et CFM, moitié GE, moitié Safran.",
+   "start": 593.626,
+   "end": 601.503,
+   "en_start": 593.626,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    593.626,
+    597.036
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L09.02.01",
+   "voice": "N:calm",
+   "text": "La Chine a construit son propre avion de ligne, le C919. Mais il ne vole qu'avec un moteur de CFM. En mai 2025, Washington a suspendu les licences. Ça a duré environ cinq semaines.",
+   "start": 601.958,
+   "end": 613.662,
+   "en_start": 601.958,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    601.958,
+    605.803,
+    608.342,
+    612.178
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L09.02.02",
+   "voice": "N:calm",
+   "text": "Alors la Chine fabrique le sien. Elle a montré une maquette en 2011, et espérait finir en 2016. Il n'est toujours pas approuvé. Une source parle de 2027 ou 2028.",
+   "start": 614.296,
+   "end": 624.396,
+   "en_start": 614.296,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    614.296,
+    615.936,
+    620.136,
+    621.636
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L09.02.03",
+   "voice": "N:question",
+   "text": "Vous vous souvenez du glaçon, du rideau d'air, du cristal unique ? Ce n'est que l'examen d'entrée. Ensuite viennent les années de gâteaux.",
+   "start": 625.081,
+   "end": 632.502,
+   "en_start": 625.081,
+   "rate": 1,
+   "wer": 0.009,
+   "take": "s1235",
+   "sentences": [
+    625.081,
+    628.861,
+    630.801
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L09.02.04",
+   "voice": "N:tension",
+   "text": "Le club a donc l'air intouchable. Sauf que parfois, la facture part dans l'autre sens.",
+   "start": 633.17,
+   "end": 638.122,
+   "en_start": 633.17,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    633.17,
+    635.33
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L10.01.01",
+   "voice": "N:calm",
+   "text": "Pensez à un assureur. Quand il fait beau, tout le monde paie et rien n'arrive. Puis une nuit, la grêle tombe sur toute la ville.",
+   "start": 638.893,
+   "end": 646.279,
+   "en_start": 638.893,
+   "rate": 1.064,
+   "wer": 0.03,
+   "take": "s1235",
+   "sentences": [
+    638.893,
+    640.385,
+    643.373
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L10.01.02",
+   "voice": "N:explain",
+   "text": "Un fabricant de moteurs payé à prix fixe par heure, c'est une sorte d'assureur. Disons que cent moteurs lui versent une pièce chacun, et qu'une réparation coûte vingt. Un seul casse ? Il paie vingt et garde quatre-vingts.",
+   "start": 646.439,
+   "end": 658.638,
+   "en_start": 646.427,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    646.439,
+    651.127,
+    655.787,
+    656.927
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L10.01.03",
+   "voice": "N:question",
+   "text": "Maintenant, dix cassent, avec le même problème. Combien doit-il ?",
+   "start": 659.399,
+   "end": 663.093,
+   "en_start": 659.399,
+   "rate": 1,
+   "wer": 0.04,
+   "take": "s1236",
+   "sentences": [
+    659.399,
+    662.274
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L10.01.04",
+   "voice": "N:reveal",
+   "text": "Deux cents. Et il n'a toujours que cent.",
+   "start": 664.033,
+   "end": 666.106,
+   "en_start": 664.033,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    664.033,
+    664.762
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L10.02.01",
+   "voice": "N:tension",
+   "text": "En 2023, il grêle sur Pratt et Whitney. Certaines de ses pièces sont faites de poudre de métal pressée. Et une partie de cette poudre avait un défaut rare, du genre qui peut finir en fissure.",
+   "start": 667.511,
+   "end": 678.064,
+   "en_start": 667.511,
+   "rate": 1,
+   "wer": 0.033,
+   "take": "s1235",
+   "sentences": [
+    667.511,
+    670.831,
+    673.791
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L10.02.02",
+   "voice": "N:explain",
+   "text": "Un coup d'œil ne suffit pas. Il faut retirer les moteurs des avions, les ouvrir, et regarder.",
+   "start": 678.403,
+   "end": 683.383,
+   "en_start": 678.403,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    678.403,
+    680.063
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L10.02.03",
+   "voice": "N:reveal",
+   "text": "Six à sept cents moteurs, attendus en atelier d'ici 2026. La facture prévue ? Six à sept milliards de dollars.",
+   "start": 683.991,
+   "end": 690.73,
+   "en_start": 683.991,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    683.991,
+    688.211,
+    689.391
+   ],
+   "aligned": true,
+   "gain_db": 7.0
+  },
+  {
+   "id": "L10.02.04",
+   "voice": "N:calm",
+   "text": "Et cette fois, c'est le fabricant qui doit dédommager les compagnies. Ça dépasse le contrat à l'heure : le défaut est dans son propre métal. Mais la leçon est la même. Quand tout casse en même temps, c'est le fabricant qui paie.",
+   "start": 692.256,
+   "end": 703.07,
+   "en_start": 692.256,
+   "rate": 1,
+   "wer": 0.011,
+   "take": "s1235",
+   "sentences": [
+    692.256,
+    695.756,
+    697.496,
+    699.362,
+    700.627
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L10.02.05",
+   "voice": "N:tension",
+   "text": "Mais l'argent ne remet pas un avion en l'air. Pour ça, il faut un moteur. Et entre la mauvaise poudre, les moteurs qui s'usent trop tôt et les pièces qui manquent, il n'y en a pas assez.",
+   "start": 703.854,
+   "end": 713.316,
+   "en_start": 703.854,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    703.854,
+    706.354,
+    708.17
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L11.01.01",
+   "voice": "N:calm",
+   "text": "Certains de ces moteurs peuvent passer deux à trois cents jours à l'atelier, dit une compagnie. Pendant ce temps, l'avion reste là. Une serre très chère.",
+   "start": 714.322,
+   "end": 722.764,
+   "en_start": 714.322,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    714.322,
+    719.402,
+    721.541
+   ],
+   "aligned": true,
+   "gain_db": 6.3
+  },
+  {
+   "id": "L11.01.02",
+   "voice": "N:tension",
+   "text": "Alors les compagnies louent. Deux cent mille dollars par mois, pour un seul moteur. Et sur certains de ces avions, rapporte un magazine spécialisé, les deux moteurs pouvaient valoir plus que l'avion entier, prêt à voler.",
+   "start": 723.067,
+   "end": 734.562,
+   "en_start": 723.067,
+   "rate": 1,
+   "wer": 0.03,
+   "take": "s1235",
+   "sentences": [
+    723.067,
+    724.368,
+    727.39
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L11.01.03",
+   "voice": "N:calm",
+   "text": "Comment deux pièces peuvent-elles valoir plus que le tout ? Parce que d'autres avions sont à l'arrêt et attendent des moteurs comme ces deux-là.",
+   "start": 734.722,
+   "end": 741.013,
+   "en_start": 734.722,
+   "rate": 1.014,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    734.722,
+    737.321
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L11.01.04",
+   "voice": "N:question",
+   "text": "Alors, que fait-on d'un avion pareil ?",
+   "start": 741.173,
+   "end": 743.305,
+   "en_start": 741.171,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    741.173
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L11.01.05",
+   "voice": "N:reveal",
+   "text": "On le démonte.",
+   "start": 743.684,
+   "end": 744.349,
+   "en_start": 743.684,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    743.684
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L11.01.06",
+   "voice": "N:calm",
+   "text": "Voilà le monde où est tombé notre avion de quatre ans. Les pièces de toutes sortes sont si rares qu'un avion presque neuf peut valoir plus en morceaux.",
+   "start": 745.481,
+   "end": 753.001,
+   "en_start": 745.481,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    745.481,
+    748.401
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L11.01.07",
+   "voice": "N:irony",
+   "text": "Donc les deux moteurs vendus à perte, ou presque, peuvent finir par valoir plus que l'avion avec lequel ils sont arrivés.",
+   "start": 753.54,
+   "end": 759.251,
+   "en_start": 753.54,
+   "rate": 1.094,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    753.54
+   ],
+   "aligned": true,
+   "gain_db": 7.6
+  },
+  {
+   "id": "L11.01.08",
+   "voice": "N:tension",
+   "text": "Alors devinez qui est furieux.",
+   "start": 759.411,
+   "end": 760.874,
+   "en_start": 759.411,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    759.411
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L12.01.01",
+   "voice": "N:calm",
+   "text": "Juin 2026, Rio. Les compagnies se réunissent, et le patron de leur association a un message pour les fabricants de moteurs :",
+   "start": 762.513,
+   "end": 769.771,
+   "en_start": 762.513,
+   "rate": 1,
+   "wer": 0.01,
+   "take": "s1235",
+   "sentences": [
+    762.513,
+    764.599
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L12.01.02",
+   "voice": "N:tension",
+   "text": "« Arrêtez de nous plumer. »",
+   "start": 769.931,
+   "end": 770.834,
+   "en_start": 769.931,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    769.931
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L12.01.03",
+   "voice": "N:calm",
+   "text": "Dans six grandes compagnies américaines, de 2019 à 2025, les heures de vol ont augmenté d'environ dix pour cent. Les dépenses de moteurs, d'environ soixante-huit. Les données ne disent pas pourquoi.",
+   "start": 771.822,
+   "end": 783.078,
+   "en_start": 771.822,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    771.822,
+    779.242,
+    781.804
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L12.01.04",
+   "voice": "N:question",
+   "text": "Les fabricants ont-ils trop de pouvoir sur les prix ? Et profitent-ils de la pénurie pour facturer plus ? Quelqu'un pose la question au patron de United. C'est un client, donc il n'est pas neutre.",
+   "start": 783.608,
+   "end": 793.333,
+   "en_start": 783.608,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    783.608,
+    786.568,
+    789.387,
+    791.603
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L12.01.05",
+   "voice": "N:irony",
+   "text": "« Oui et oui. »",
+   "start": 793.832,
+   "end": 795.055,
+   "en_start": 793.832,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    793.832
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L12.01.06",
+   "voice": "N:calm",
+   "text": "Les fabricants voient ça autrement. Le patron de GE dit que les prix reflètent l'énorme investissement nécessaire.",
+   "start": 795.599,
+   "end": 801.027,
+   "en_start": 795.599,
+   "rate": 1.112,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    795.599,
+    797.154
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L12.01.07",
+   "voice": "N:question",
+   "text": "Alors, c'est du vol, ou une facture en retard ? Pendant qu'ils se disputent, quelqu'un d'autre veut une part du gâteau.",
+   "start": 801.187,
+   "end": 806.634,
+   "en_start": 801.187,
+   "rate": 1,
+   "wer": 0.032,
+   "take": "s1235",
+   "sentences": [
+    801.187,
+    803.959
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L13.01.01",
+   "voice": "N:calm",
+   "text": "Juillet 2026. Airbus est payé quand il livre l'avion. Ensuite, il regarde le moteur rapporter pendant trente ou quarante ans. Et le patron de ses avions de ligne y voit, je cite :",
+   "start": 807.633,
+   "end": 818.759,
+   "en_start": 807.633,
+   "rate": 1,
+   "wer": 0.015,
+   "take": "s1235",
+   "sentences": [
+    807.633,
+    809.493,
+    812.013,
+    816.113
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L13.01.02",
+   "voice": "N:calm",
+   "text": "« Probablement une occasion unique dans une vie de rééquilibrer le modèle économique. »",
+   "start": 819.02,
+   "end": 822.823,
+   "en_start": 819.02,
+   "rate": 1.045,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    819.02
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L13.01.03",
+   "voice": "N:irony",
+   "text": "En langage d'affaires, ça veut dire : pousse-toi, j'ai apporté une fourchette.",
+   "start": 823.135,
+   "end": 826.738,
+   "en_start": 823.135,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    823.135,
+    824.935
+   ],
+   "aligned": true,
+   "gain_db": 6.9
+  },
+  {
+   "id": "L13.01.04",
+   "voice": "N:tension",
+   "text": "Et le groupe derrière Pratt et Whitney veut aussi un autre modèle, mais le sien. Il semble vouloir plus d'argent dès le départ.",
+   "start": 826.914,
+   "end": 833.47,
+   "en_start": 826.914,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    826.914,
+    831.354
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L13.01.05",
+   "voice": "N:question",
+   "text": "Donc le compteur ne commencera peut-être pas toujours dans le rouge. Aujourd'hui, c'est souvent le cas. Réglons l'addition.",
+   "start": 833.965,
+   "end": 839.935,
+   "en_start": 833.965,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    833.965,
+    836.994,
+    838.865
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L14.01.01",
+   "voice": "N:question",
+   "text": "Pourquoi vendre un moteur d'avion à perte ?",
+   "start": 840.978,
+   "end": 842.755,
+   "en_start": 840.978,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    840.978
+   ],
+   "aligned": true,
+   "gain_db": 2.4
+  },
+  {
+   "id": "L14.01.02",
+   "voice": "N:reveal",
+   "text": "Parce que c'est comme ça qu'on installe son compteur sur l'aile. Ensuite, il tourne pendant des dizaines d'années, et il rembourse la perte, heure après heure, réparation après réparation.",
+   "start": 844.035,
+   "end": 852.866,
+   "en_start": 844.035,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    844.035,
+    846.635
+   ],
+   "aligned": true,
+   "gain_db": 7.2
+  },
+  {
+   "id": "L14.01.03",
+   "voice": "N:calm",
+   "text": "Qui paie ? Les compagnies. Et quand la tempête arrive, le fabricant paie aussi. Et vous, dans votre billet ? Les compagnies doivent bien trouver cet argent quelque part. Mais rien de ce que nous avons lu ne prouve quelle part vient de vous.",
+   "start": 853.288,
+   "end": 864.715,
+   "en_start": 853.288,
+   "rate": 1,
+   "wer": 0.032,
+   "take": "s1235",
+   "sentences": [
+    853.288,
+    854.088,
+    855.295,
+    858.061,
+    859.292,
+    861.712
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L14.01.04",
+   "voice": "N:tension",
+   "text": "En 1971, la perte n'était pas dans le plan, et elle a contribué à faire tomber Rolls-Royce, bien avant que l'argent puisse revenir. Aujourd'hui, la perte est dans le plan. Et l'attente aussi.",
+   "start": 864.875,
+   "end": 875.103,
+   "en_start": 864.875,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    864.875,
+    872.357,
+    874.36
+   ],
+   "aligned": true,
+   "gain_db": 3.5
+  },
+  {
+   "id": "L14.02.01",
+   "voice": "N:calm",
+   "text": "Et ce moteur, celui de 1971 ? Ils l'ont terminé. Il a volé. Et il est devenu le début de toute une famille, les Trent. La pale dans le four, le glaçon ? C'est un Trent.",
+   "start": 876.637,
+   "end": 887.099,
+   "en_start": 876.637,
+   "rate": 1,
+   "wer": 0.016,
+   "take": "s1235",
+   "sentences": [
+    876.637,
+    879.554,
+    880.497,
+    881.477,
+    884.428,
+    886.518
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L14.02.02",
+   "voice": "N:reveal",
+   "text": "Alors, la prochaine fois que vous avez le hublot, regardez l'aile. Quelqu'un a peut-être perdu de l'argent pour mettre ce moteur là.",
+   "start": 887.912,
+   "end": 894.041,
+   "en_start": 887.912,
+   "rate": 1.033,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    887.912,
+    891.414
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L14.02.03",
+   "voice": "N:irony",
+   "text": "Ne le plaignez pas. Le compteur tourne.",
+   "start": 894.201,
+   "end": 896.668,
+   "en_start": 894.197,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    894.201,
+    895.677
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L14.02.04",
+   "voice": "N:question",
+   "text": "Si vous dirigiez une compagnie aérienne, vous paieriez à l'heure, ou à la panne ? Dites-le-moi en commentaire.",
+   "start": 897.779,
+   "end": 903.224,
+   "en_start": 897.779,
+   "rate": 1,
+   "wer": 0.034,
+   "take": "s1235",
+   "sentences": [
+    897.779,
+    901.959
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L14.02.05",
+   "voice": "N:irony",
+   "text": "Ça vous a plu ? Cloche, like, partage !",
+   "start": 903.762,
+   "end": 906.562,
+   "en_start": 903.762,
+   "rate": 1,
+   "wer": 0.037,
+   "take": "s1235",
+   "sentences": [
+    903.762,
+    904.822
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  }
+ ]
+}

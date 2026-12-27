@@ -11,7 +11,7 @@
 - Picture: 14 scenes in code (`system/remotion/src/v009/`, `system/v3/a009.mjs`), three calls, four 3D passages (`06_tests/blender/`); 15:15, E7 pass.
 - Sound: `06_sound/final_mix.py`, 13 new CC0 sounds (LIC-FS-0077 to 0089); -14.3 LUFS, -1.6 dBTP.
 - Package: `07_publish/build.py`, clearance 0 fail; Drive `00_PUBLISH/`.
-- French track (D-111): takes being made; fit, mix and subtitles still to do.
+- French track (D-111): 126 lines, all fit the English timing (at most x1.12), mixed at -14.3 LUFS; text not reviewed by Franco (three wordings changed, `04_audio/fr/changes_fr.md`).
 
 ## Careful
 - The 1971 losses were forecasts; « at or near a loss »; nothing proves what the passenger pays; the counter shows red or green, never an amount; birthday and insurer sums labelled "example"; invented lines never shown as real quotes; real bosses named, not drawn.

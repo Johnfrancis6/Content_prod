@@ -1055,5 +1055,26 @@
   "drive_id": "1edg9meAICXufC2JJ2jL0AcIf8tuyn9N2",
   "added": "2026-12-27",
   "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.m4a",
+  "sha256": "ae99462e55a65320c2567dbdc12730851a43f9e1cce1a775f622b13739a69bfc",
+  "drive_id": "1fWO2A1REhPQ-rG10PXIn5l0YSxwHzQ9k",
+  "added": "2026-12-27",
+  "by": "final_mix.py, voice_fr.wav"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.wav",
+  "sha256": "fde8a30e1f32533d3be16e6b2f4eb18dc50abed403838232b150d1c2a2cde408",
+  "drive_id": "1KaQS1bTiJtYe5Wf3N9Xj_DOC7Jfzn6Ji",
+  "added": "2026-12-27",
+  "by": "final_mix.py, voice_fr.wav"
+ },
+ {
+  "path": "04_audio/fr/voice_fr.wav",
+  "sha256": "8f0b7a0eb04cc0fbcba2f5107ec4a65ca995f5800fc4f1e57e91af00b5b18191",
+  "drive_id": "1tJigFutDNdbpN5U8ufkTKmBvnzrO2AeU",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS seeds 1235, 1236, 77"
  }
 ]
