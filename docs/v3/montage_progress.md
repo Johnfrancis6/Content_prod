@@ -40,3 +40,4 @@ A gain is kept in the following films. D-122, D-123 and D-125 still hold: no pop
 | 008 | ≈ 11 | ≈ 22 s | — | V3 4.5/5 |
 | 009 | ≈ 12 | ≈ 20 s | — | V4 approved, no score |
 | 010 | ≈ 12 (shot list) | ≈ 11 s | framing: better than 009; places: clearly better (independent comparison) | waiting for V4 |
+| 012 | ≈ 24.6 (shot list) | ≈ 6.5 s | links between scenes and acting: comparable to 010 on 36 stills (the agent's own judgement, no independent comparison) | waiting for V4 |

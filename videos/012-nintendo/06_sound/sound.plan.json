@@ -2748,19 +2748,6 @@
    "place": "S06"
   },
   {
-   "id": "SUITCASE.22",
-   "layer": "sfx",
-   "sound": "SUITCASE",
-   "at": 384.3,
-   "end": 384.65,
-   "rel": -19.5,
-   "action": "plate",
-   "want": "plate",
-   "file": "SUITCASE",
-   "length": "0.3 s",
-   "place": "S06"
-  },
-  {
    "id": "CALM.5",
    "layer": "music",
    "sound": "1_calm",
@@ -2771,6 +2758,19 @@
    "want": "calm",
    "file": "1_calm",
    "length": "5.9 s",
+   "place": "S06"
+  },
+  {
+   "id": "SUITCASE.22",
+   "layer": "sfx",
+   "sound": "SUITCASE",
+   "at": 385.21,
+   "end": 385.56,
+   "rel": -19.5,
+   "action": "plate",
+   "want": "plate",
+   "file": "SUITCASE",
+   "length": "0.4 s",
    "place": "S06"
   },
   {

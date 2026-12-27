@@ -1,4 +1,4 @@
-# State — 2026-12-20 (≤ 1 page)
+# State — 2026-12-20
 System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_brief.md`). Older history: Git log.
 
 ## Where we are
@@ -9,8 +9,9 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 - Franco's answers (2026-12-20): images by Cloudflare (« utilise cloudflare »), sound heard at V4 only, two tracks (light: animatic not cut; videos up to ≈ 20 min), hook workshop lightened; weekly amended: Sunday ≤ 4 h = full packaging of 6 videos + thumbnail ideas described, thumbnails generated on each video's day.
 
 ## Open points
+- **012-nintendo** (2026-12-27): final film (8:49), waiting for V4.
 - **010-sony-sensor** (2026-12-27): final film (11:41) on Drive, waiting for V4 (`HANDOVER.md`).
-- **009-jet-engines** (2026-12-27): final film made (15:15), V4 approved, Franco uploads (`videos/009-jet-engines/HANDOVER.md`).
+- **009-jet-engines** (2026-12-27): final film made (15:15), V4 approved, Franco uploads.
 - Cloudflare allocation: 5 FLUX.2 images/day free; 3 thumbnails per video day fit it.
 - YouTube Analytics: Franco's steps in `research_notes/youtube_analytics_acces_fr.md` (env names `YT_OAUTH_CLIENT_ID`, `YT_OAUTH_CLIENT_SECRET`, `YT_OAUTH_REFRESH_TOKEN`); then add `wd-yt stats`.
 - Languages: `research_notes/languages_fr.md` (check auto-dubbing on 001/002 first; French dub test on 004; Qwen3-TTS in French untested).
@@ -25,7 +26,7 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 - Sharpness gate: 99.5th pct |Laplacian| at 1280 px ≥ 110 (accepted images 127–208; blurred ≤ 33; 1/3 upscale ≤ 82).
 - YouTube Data API: `wd-yt outliers "Warren Buffett"` = 172 units (log `research_notes/yt/quota_log.jsonl`); `relevanceLanguage` does not separate languages.
 - Render ≈ 1.1 s per video second, 0 API calls; mix 40 s in ≈ 11 s; 3D toon only with `--gl=swangle`.
-- Environment: 4 CPU, no GPU, ≈ 15 GB RAM.
+- Machine: 4 CPU, no GPU, 15 GB.
 
 ## Not verified
 - YouTube's own loudness page (−14 LUFS from secondary sources).

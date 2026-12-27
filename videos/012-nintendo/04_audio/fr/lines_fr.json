@@ -1,0 +1,1453 @@
+{
+ "total_s": 520.578,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "voice": "N:hook",
+   "text": "Deux consoles sur la ligne de départ. La GameCube de Nintendo, et la PlayStation 2. Sur le papier, celle de Nintendo est la plus puissante. Elle se vend à vingt-deux millions.",
+   "start": 0.0,
+   "end": 9.284,
+   "en_start": 0.0,
+   "rate": 1.053,
+   "wer": 0.023,
+   "take": "s1235",
+   "sentences": [
+    0.0,
+    2.045,
+    4.934,
+    7.812
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L01.01.02",
+   "voice": "N:irony",
+   "text": "La plus faible, à plus de cent soixante millions.",
+   "start": 9.444,
+   "end": 11.878,
+   "en_start": 9.43,
+   "rate": 1,
+   "wer": 0.062,
+   "take": "s1235",
+   "sentences": [
+    9.444
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L01.02.01",
+   "voice": "N:reveal",
+   "text": "Alors Nintendo fait une chose étrange. La fois d'après, il en construit une faible. Exprès. Elle se vend à plus de cent millions.",
+   "start": 12.87,
+   "end": 20.079,
+   "en_start": 12.87,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    12.87,
+    15.33,
+    17.681,
+    18.41
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L01.02.02",
+   "voice": "N:tension",
+   "text": "L'homme de ce pari s'appelle Satoru Iwata. Il en sort gagnant. Quelques années plus tard, le même pari lui coûte la moitié de son salaire.",
+   "start": 21.039,
+   "end": 28.818,
+   "en_start": 21.039,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    21.039,
+    23.959,
+    25.359
+   ],
+   "aligned": true,
+   "gain_db": 1.2
+  },
+  {
+   "id": "L01.03.01",
+   "voice": "N:question",
+   "text": "Pourquoi Nintendo gagne-t-il avec la machine la plus faible ?",
+   "start": 29.422,
+   "end": 32.044,
+   "en_start": 29.422,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    29.422
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L01.03.02",
+   "voice": "N:question",
+   "text": "Et pourquoi, un jour, ça ne marche plus ?",
+   "start": 32.674,
+   "end": 34.662,
+   "en_start": 32.674,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    32.674
+   ],
+   "aligned": true,
+   "gain_db": 3.7
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "C'est un ado avec une calculatrice de poche. Les autres s'en servent pour les maths. Lui, il y écrit un jeu de baseball. Pas de joueurs, pas de balle, juste des chiffres. Ses copains adorent.",
+   "start": 36.811,
+   "end": 46.566,
+   "en_start": 36.811,
+   "rate": 1.019,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    36.811,
+    39.116,
+    40.981,
+    43.122,
+    45.679
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:irony",
+   "text": "Des années plus tard, il dira que personne ne pouvait critiquer les graphismes. Il n'y en avait pas.",
+   "start": 46.726,
+   "end": 51.349,
+   "en_start": 46.716,
+   "rate": 1.12,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    46.726,
+    50.616
+   ],
+   "aligned": true,
+   "gain_db": 7.4,
+   "over_s": 0.01
+  },
+  {
+   "id": "L02.02.01",
+   "voice": "N:calm",
+   "text": "Il entre dans un tout petit studio de jeux. Employé numéro cinq. Son père n'est pas vraiment ravi.",
+   "start": 51.525,
+   "end": 56.594,
+   "en_start": 51.525,
+   "rate": 1,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    51.525,
+    53.805,
+    55.121
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L02.02.02",
+   "voice": "N:tension",
+   "text": "Son père n'a pas tort. En 1993, le studio frôle la faillite. On nomme Iwata patron. Drôle de promotion.",
+   "start": 57.179,
+   "end": 64.755,
+   "en_start": 57.179,
+   "rate": 1,
+   "wer": 0.025,
+   "take": "s1235",
+   "sentences": [
+    57.179,
+    58.539,
+    62.079,
+    63.812
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L02.02.03",
+   "voice": "N:calm",
+   "text": "Il le redresse, avec l'aide de Nintendo. En 2002, on lui confie un problème plus gros. Nintendo lui-même.",
+   "start": 65.083,
+   "end": 71.852,
+   "en_start": 65.083,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    65.083,
+    67.503,
+    70.723
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L02.03.01",
+   "voice": "N:calm",
+   "text": "Imaginez Nintendo comme une boutique, dans une rue où tout le monde vend des bolides. Et tous les cinq ou six ans, un plus gros moteur.",
+   "start": 72.733,
+   "end": 79.252,
+   "en_start": 72.733,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    72.733,
+    77.066
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L02.03.02",
+   "voice": "N:tension",
+   "text": "Nintendo aussi vend des bolides. Regardez ses quatre derniers. Chacun s'est moins vendu que le précédent. Si c'était un escalier, Iwata vient d'être embauché tout en bas.",
+   "start": 79.814,
+   "end": 88.881,
+   "en_start": 79.814,
+   "rate": 1,
+   "wer": 0.03,
+   "take": "s1235",
+   "sentences": [
+    79.814,
+    81.874,
+    83.271,
+    85.474
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L02.04.01",
+   "voice": "N:calm",
+   "text": "Genyo Takeda construit les machines. Il sait ce qui arrive quand on vend de la puissance.",
+   "start": 89.842,
+   "end": 94.104,
+   "en_start": 89.842,
+   "rate": 1,
+   "wer": 0.014,
+   "take": "s1235",
+   "sentences": [
+    89.842,
+    91.962
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L02.04.02",
+   "voice": "N:irony",
+   "text": "« Donnez-leur-en un, ils en demandent deux. Donnez-leur-en deux, la fois d'après ils en voudront cinq, pas trois. »",
+   "start": 94.465,
+   "end": 100.044,
+   "en_start": 94.465,
+   "rate": 1.051,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    94.465,
+    96.654
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L02.04.03",
+   "voice": "N:question",
+   "text": "Cette course, on ne la gagne pas. On ne fait que la payer. Et si on descendait de la voiture ?",
+   "start": 100.415,
+   "end": 105.107,
+   "en_start": 100.415,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    100.415,
+    102.5,
+    103.68
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L03.01.01",
+   "voice": "N:calm",
+   "text": "La réponse est dans la maison depuis plus de vingt ans. Elle commence dans un train.",
+   "start": 106.513,
+   "end": 110.42,
+   "en_start": 106.513,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    106.513,
+    109.373
+   ],
+   "aligned": true,
+   "gain_db": 6.3
+  },
+  {
+   "id": "L03.01.02",
+   "voice": "N:calm",
+   "text": "On raconte que Gunpei Yokoi, qui fait des jouets pour Nintendo, regarde un employé qui s'ennuie. L'homme joue avec sa calculatrice. Il ne calcule rien. Il appuie sur les touches.",
+   "start": 110.964,
+   "end": 121.675,
+   "en_start": 110.964,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    110.964,
+    116.964,
+    118.964,
+    120.604
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L03.01.03",
+   "voice": "N:reveal",
+   "text": "Yokoi, lui, voit un jouet.",
+   "start": 122.581,
+   "end": 124.542,
+   "en_start": 122.581,
+   "rate": 1.07,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    122.581
+   ],
+   "aligned": true,
+   "gain_db": 7.9
+  },
+  {
+   "id": "L03.01.04",
+   "voice": "N:calm",
+   "text": "Un petit écran pas cher, quelques boutons. Les usines savent déjà les faire. Il en fait un jeu de poche. Il s'en vend plus de quarante millions.",
+   "start": 124.702,
+   "end": 133.22,
+   "en_start": 124.702,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    124.702,
+    127.282,
+    129.482,
+    131.442
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L03.02.01",
+   "voice": "N:calm",
+   "text": "Il appelle ça la technologie fanée. On dirait une insulte. Il veut dire de vieilles pièces : pas chères, et testées depuis des années. Pensez à un vélo.",
+   "start": 134.25,
+   "end": 142.149,
+   "en_start": 134.25,
+   "rate": 1,
+   "wer": 0.05,
+   "take": "s1235",
+   "sentences": [
+    134.25,
+    136.23,
+    137.83,
+    139.223,
+    141.298
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L03.02.02",
+   "voice": "N:explain",
+   "text": "Personne n'a besoin de réinventer la roue pour vous. La chaîne ? Votre grand-mère l'a testée. Tout ce qui peut casser a déjà cassé, sur le vélo d'un autre.",
+   "start": 142.638,
+   "end": 150.017,
+   "en_start": 142.638,
+   "rate": 1,
+   "wer": 0.008,
+   "take": "s1235",
+   "sentences": [
+    142.638,
+    144.815,
+    145.522,
+    147.258
+   ],
+   "aligned": true,
+   "gain_db": 2.1
+  },
+  {
+   "id": "L03.02.03",
+   "voice": "N:explain",
+   "text": "Les vieilles pièces ont trois avantages. Elles coûtent moins, elles marchent, et elles laissent de l'argent et du temps pour une seule pièce nouvelle, que personne n'attend.",
+   "start": 150.908,
+   "end": 158.291,
+   "en_start": 150.908,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    150.908,
+    152.928
+   ],
+   "aligned": true,
+   "gain_db": 1.5
+  },
+  {
+   "id": "L03.02.04",
+   "voice": "N:reveal",
+   "text": "Voilà la moitié de la réponse. Faible, ce n'est pas le but. C'est ce qui reste quand on garde son argent pour l'idée.",
+   "start": 158.89,
+   "end": 165.123,
+   "en_start": 158.89,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    158.89,
+    161.13,
+    163.034
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L03.02.05",
+   "voice": "N:irony",
+   "text": "La balade vous plaît ? Abonnez-vous, juste ici !",
+   "start": 166.69,
+   "end": 169.051,
+   "en_start": 166.69,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    166.69,
+    167.87
+   ],
+   "aligned": true,
+   "gain_db": 6.5
+  },
+  {
+   "id": "L03.02.06",
+   "voice": "N:question",
+   "text": "D'accord. Mais dans une rue pleine de bolides, qui veut d'un vélo ?",
+   "start": 171.218,
+   "end": 174.828,
+   "en_start": 171.218,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    171.218,
+    172.318
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L04.01.01",
+   "voice": "N:calm",
+   "text": "En 2005, devant une salle pleine de créateurs de jeux, Iwata pose une question gênante.",
+   "start": 176.542,
+   "end": 181.513,
+   "en_start": 176.542,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    176.542
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L04.01.02",
+   "voice": "N:question",
+   "text": "« Pendant que nous dépensons toujours plus de temps et d'argent pour les mêmes joueurs, qui laissons-nous de côté ? »",
+   "start": 182.79,
+   "end": 188.0,
+   "en_start": 182.79,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    182.79
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L04.01.03",
+   "voice": "N:calm",
+   "text": "Regardez encore la rue. Vous voyez les voitures. Vous voyez les pilotes. Maintenant, regardez le trottoir.",
+   "start": 189.128,
+   "end": 194.255,
+   "en_start": 189.128,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    189.128,
+    190.3,
+    191.417,
+    192.54
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L04.01.04",
+   "voice": "N:reveal",
+   "text": "Votre mère. Votre voisine. Votre grand-père. Personne ne leur vend rien. Ils n'ont jamais demandé un plus gros moteur. Ils n'ont jamais voulu d'un bolide.",
+   "start": 194.415,
+   "end": 204.184,
+   "en_start": 194.415,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    194.415,
+    195.635,
+    196.777,
+    198.255,
+    200.275,
+    202.735
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L04.02.01",
+   "voice": "N:calm",
+   "text": "La prochaine machine est faite pour leur salon. Elle s'appelle la Wii. Elle est petite, et elle reste allumée la nuit. Iwata veut donc que son ventilateur se taise. Il explique, en riant :",
+   "start": 205.424,
+   "end": 215.03,
+   "en_start": 205.424,
+   "rate": 1,
+   "wer": 0.054,
+   "take": "s1235",
+   "sentences": [
+    205.424,
+    207.704,
+    208.844,
+    211.25,
+    213.844
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L04.02.02",
+   "voice": "N:irony",
+   "text": "« J'imaginais déjà les mères, partout, arracher la prise du mur. »",
+   "start": 215.8,
+   "end": 218.995,
+   "en_start": 215.8,
+   "rate": 1,
+   "wer": 0.04,
+   "take": "s1235",
+   "sentences": [
+    215.8
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L04.02.03",
+   "voice": "N:calm",
+   "text": "Et puis il y a la pièce nouvelle : une manette qu'on agite. Le tennis ? On frappe. Le bowling ? On lance. Mamie n'ouvre pas le mode d'emploi. Elle frappe.",
+   "start": 219.809,
+   "end": 229.142,
+   "en_start": 219.809,
+   "rate": 1,
+   "wer": 0.009,
+   "take": "s1235",
+   "sentences": [
+    219.809,
+    221.413,
+    223.409,
+    224.175,
+    225.289,
+    226.068,
+    226.795,
+    228.579
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L04.02.04",
+   "voice": "N:irony",
+   "text": "Adieu, la lampe.",
+   "start": 229.359,
+   "end": 230.602,
+   "en_start": 229.359,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    229.359
+   ],
+   "aligned": true,
+   "gain_db": 10.6
+  },
+  {
+   "id": "L04.03.01",
+   "voice": "N:calm",
+   "text": "En face, Sony vend la PlayStation 3. Une merveille. Selon une estimation, au lancement, chaque grand modèle lui coûte environ deux cent quarante dollars de plus que son prix.",
+   "start": 231.535,
+   "end": 242.008,
+   "en_start": 231.535,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    231.535,
+    234.695,
+    235.595
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L04.03.02",
+   "voice": "N:irony",
+   "text": "Drôle de boutique. Plus elle vend, plus la caisse est vide.",
+   "start": 242.855,
+   "end": 245.913,
+   "en_start": 242.855,
+   "rate": 1,
+   "wer": 0.065,
+   "take": "s1235",
+   "sentences": [
+    242.855,
+    244.295
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L04.03.03",
+   "voice": "N:calm",
+   "text": "La machine d'Iwata coûte moins de la moitié. Et Nintendo dit qu'elle rapportera dès le premier jour.",
+   "start": 247.418,
+   "end": 252.544,
+   "en_start": 247.418,
+   "rate": 1,
+   "wer": 0.012,
+   "take": "s1235",
+   "sentences": [
+    247.418,
+    250.078
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L04.03.04",
+   "voice": "N:reveal",
+   "text": "Plus de cent millions de vélos. Dans une rue de bolides.",
+   "start": 252.945,
+   "end": 255.767,
+   "en_start": 252.945,
+   "rate": 1,
+   "wer": 0.023,
+   "take": "s1235",
+   "sentences": [
+    252.945,
+    254.645
+   ],
+   "aligned": true,
+   "gain_db": 7.1
+  },
+  {
+   "id": "L05.01.01",
+   "voice": "N:question",
+   "text": "Mais y a-t-il vraiment de l'argent dans les vélos ? Regardez où ils vont tous.",
+   "start": 257.984,
+   "end": 261.304,
+   "en_start": 257.984,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    257.984,
+    260.044
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L05.01.02",
+   "voice": "N:explain",
+   "text": "Au bout de la rue, il y a un parc. Les manèges, ce sont les jeux. Et chaque manège demande un ticket.",
+   "start": 261.55,
+   "end": 266.403,
+   "en_start": 261.55,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    261.55,
+    263.358,
+    264.99
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L05.01.03",
+   "voice": "N:reveal",
+   "text": "Et dans le parc de Nintendo, on n'entre que sur un vélo Nintendo.",
+   "start": 266.563,
+   "end": 269.917,
+   "en_start": 266.563,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    266.563
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L05.02.01",
+   "voice": "N:calm",
+   "text": "Prenez un vélo plus récent, la Switch. Cent cinquante-sept millions vendues. Et combien de tickets ? Presque un milliard six cents millions de jeux.",
+   "start": 270.841,
+   "end": 279.123,
+   "en_start": 270.841,
+   "rate": 1,
+   "wer": 0.049,
+   "take": "s1238",
+   "sentences": [
+    270.841,
+    273.059,
+    275.861,
+    277.021
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L05.02.02",
+   "voice": "N:question",
+   "text": "Combien de tickets, pour chaque vélo ?",
+   "start": 279.678,
+   "end": 281.414,
+   "en_start": 279.678,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    279.678
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L05.02.03",
+   "voice": "N:reveal",
+   "text": "Dix.",
+   "start": 283.415,
+   "end": 283.885,
+   "en_start": 283.415,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    283.415
+   ],
+   "aligned": true,
+   "gain_db": 11.2
+  },
+  {
+   "id": "L05.02.04",
+   "voice": "N:explain",
+   "text": "On vend le vélo une fois. Le ticket, dix fois. Et récemment, environ les trois quarts de l'argent des jeux viennent des manèges de Nintendo.",
+   "start": 284.889,
+   "end": 292.54,
+   "en_start": 284.889,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    284.889,
+    286.569,
+    288.649
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L05.03.01",
+   "voice": "N:calm",
+   "text": "De vieilles pièces. De nouveaux cyclistes. Son propre parc. Voilà comment la machine la plus faible gagne.",
+   "start": 293.756,
+   "end": 299.258,
+   "en_start": 293.756,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    293.756,
+    294.938,
+    296.101,
+    297.203
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L05.03.02",
+   "voice": "N:irony",
+   "text": "Vous avez votre ticket ? Abonnez-vous, pour ne pas rater le prochain tour.",
+   "start": 299.653,
+   "end": 302.521,
+   "en_start": 299.653,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    299.653,
+    300.816
+   ],
+   "aligned": true,
+   "gain_db": 6.5
+  },
+  {
+   "id": "L05.03.03",
+   "voice": "N:tension",
+   "text": "Iwata a la recette. Il recommence. Cette fois, il tombe.",
+   "start": 304.201,
+   "end": 308.192,
+   "en_start": 304.201,
+   "rate": 1,
+   "wer": 0.023,
+   "take": "s1236",
+   "sentences": [
+    304.201,
+    305.701,
+    306.861
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L06.01.01",
+   "voice": "N:calm",
+   "text": "En 2012, il sort la suivante. La Wii U. Sa manette a un écran au milieu.",
+   "start": 309.204,
+   "end": 314.428,
+   "en_start": 309.204,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    309.204,
+    312.004,
+    312.824
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L06.01.02",
+   "voice": "N:irony",
+   "text": "En langage vélo : le même vélo, avec une petite table sur le guidon.",
+   "start": 315.262,
+   "end": 319.08,
+   "en_start": 315.262,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    315.262,
+    316.582
+   ],
+   "aligned": true,
+   "gain_db": 7.3
+  },
+  {
+   "id": "L06.01.03",
+   "voice": "N:question",
+   "text": "« Pardon. C'est un nouveau vélo ? Ou une table pour l'ancien ? »",
+   "start": 319.782,
+   "end": 322.855,
+   "en_start": 319.782,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    319.782,
+    320.742,
+    321.765
+   ],
+   "aligned": true,
+   "gain_db": 0.5
+  },
+  {
+   "id": "L06.01.04",
+   "voice": "N:calm",
+   "text": "Iwata l'admet lui-même : certains croient que c'est l'ancienne machine, avec une tablette.",
+   "start": 324.281,
+   "end": 329.098,
+   "en_start": 324.281,
+   "rate": 1,
+   "wer": 0.041,
+   "take": "s1235",
+   "sentences": [
+    324.281,
+    326.032
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L06.01.05",
+   "voice": "N:tension",
+   "text": "Et la table n'est pas donnée. Au lancement, chaque machine est vendue moins cher qu'elle ne coûte. Pendant ce temps, les téléphones changent les habitudes de tout le monde. Même celles de Mamie.",
+   "start": 329.258,
+   "end": 338.629,
+   "en_start": 329.258,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    329.258,
+    330.664,
+    334.658,
+    337.739
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L06.02.01",
+   "voice": "N:calm",
+   "text": "Nintendo espérait en vendre neuf millions en un an. Il doit barrer le chiffre, et écrire moins de trois.",
+   "start": 338.994,
+   "end": 344.483,
+   "en_start": 338.994,
+   "rate": 1.041,
+   "wer": 0.051,
+   "take": "s1235",
+   "sentences": [
+    338.994,
+    341.911
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L06.02.02",
+   "voice": "N:reveal",
+   "text": "Faible, ça n'a jamais été le secret. Ça offre seulement de la place pour une idée. Si personne ne comprend l'idée, il ne reste qu'une machine faible.",
+   "start": 344.643,
+   "end": 352.095,
+   "en_start": 344.641,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    344.643,
+    346.821,
+    349.041
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L06.03.01",
+   "voice": "N:tension",
+   "text": "L'entreprise perd de l'argent. Un an, puis deux. Bientôt trois. Dans beaucoup d'entreprises, on connaît la suite. On licencie.",
+   "start": 353.855,
+   "end": 361.379,
+   "en_start": 353.855,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    353.855,
+    355.695,
+    357.095,
+    358.175,
+    360.635
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L06.03.02",
+   "voice": "N:calm",
+   "text": "En 2013, quelqu'un demande à Iwata pourquoi Nintendo n'a supprimé aucun poste. Il répond :",
+   "start": 362.024,
+   "end": 367.123,
+   "en_start": 362.024,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    362.024,
+    366.614
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L06.03.03",
+   "voice": "N:calm",
+   "text": "« Je doute sincèrement que des employés qui ont peur d'être licenciés puissent créer des jeux capables d'impressionner le monde entier. »",
+   "start": 367.534,
+   "end": 373.912,
+   "en_start": 367.534,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    367.534
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L06.03.04",
+   "voice": "N:calm",
+   "text": "En langage de boutique : personne n'invente un bon vélo en faisant ses cartons.",
+   "start": 374.982,
+   "end": 378.917,
+   "en_start": 374.982,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    374.982,
+    376.322
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L06.03.05",
+   "voice": "N:question",
+   "text": "Alors, qui paie ?",
+   "start": 380.373,
+   "end": 381.38,
+   "en_start": 380.373,
+   "rate": 1,
+   "wer": 0.083,
+   "take": "s1235",
+   "sentences": [
+    380.373
+   ],
+   "aligned": true,
+   "gain_db": 1.7
+  },
+  {
+   "id": "L06.03.06",
+   "voice": "N:reveal",
+   "text": "Lui. Il avait déjà coupé son salaire en deux, en 2012, après un autre mauvais départ. En janvier 2014, il recommence.",
+   "start": 382.302,
+   "end": 390.269,
+   "en_start": 382.302,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    382.302,
+    383.422,
+    387.942
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L06.04.01",
+   "voice": "N:calm",
+   "text": "Quelqu'un lui rappelle le petit studio qu'il a sauvé. Cette fois, il aurait pu choisir la facilité, et démissionner. Pourquoi ne l'a-t-il pas fait ?",
+   "start": 391.648,
+   "end": 398.882,
+   "en_start": 391.648,
+   "rate": 1.035,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    391.648,
+    394.072,
+    397.673
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L06.04.02",
+   "voice": "N:calm",
+   "text": "« Je n'ai jamais envisagé la démission. »",
+   "start": 399.042,
+   "end": 400.875,
+   "en_start": 399.033,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    399.042
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L06.04.03",
+   "voice": "N:question",
+   "text": "Mais que construire, quand votre dernière idée est encore en vitrine ?",
+   "start": 402.745,
+   "end": 406.031,
+   "en_start": 402.745,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    402.745
+   ],
+   "aligned": true,
+   "gain_db": 2.3
+  },
+  {
+   "id": "L07.01.01",
+   "voice": "N:calm",
+   "text": "À l'atelier, une équipe prépare quelque chose. Pendant des années, Nintendo a fait deux sortes de machines : une pour la maison, une pour la poche.",
+   "start": 407.532,
+   "end": 416.045,
+   "en_start": 407.532,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    407.532,
+    410.412,
+    413.732
+   ],
+   "aligned": true,
+   "gain_db": 3.8
+  },
+  {
+   "id": "L07.01.02",
+   "voice": "N:reveal",
+   "text": "Et s'il n'y en avait qu'une ? On roule à la maison. On le plie. On l'emmène dans le train.",
+   "start": 416.505,
+   "end": 421.736,
+   "en_start": 416.505,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    416.505,
+    418.105,
+    419.665,
+    420.665
+   ],
+   "aligned": true,
+   "gain_db": 5.9
+  },
+  {
+   "id": "L07.01.03",
+   "voice": "N:calm",
+   "text": "Ce n'est pas l'œuvre d'Iwata seul. Les décisions finales reviennent à trois collègues plus jeunes. Mais il y a mis beaucoup d'idées, et beaucoup de temps.",
+   "start": 422.539,
+   "end": 429.641,
+   "en_start": 422.539,
+   "rate": 1,
+   "wer": 0.042,
+   "take": "s1235",
+   "sentences": [
+    422.539,
+    424.295,
+    427.174
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L07.02.01",
+   "voice": "N:calm",
+   "text": "Et le temps, c'est justement ce qui lui manque.",
+   "start": 430.567,
+   "end": 433.018,
+   "en_start": 430.567,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    430.567
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L07.02.02",
+   "voice": "N:calm",
+   "text": "Le 11 juillet 2015, Satoru Iwata meurt. Il a cinquante-cinq ans.",
+   "start": 433.5,
+   "end": 439.549,
+   "en_start": 433.5,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    433.5,
+    438.46
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L07.03.01",
+   "voice": "N:calm",
+   "text": "Vingt mois plus tard, le vélo est en vitrine. C'est la Switch.",
+   "start": 441.534,
+   "end": 444.766,
+   "en_start": 441.534,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    441.534,
+    443.994
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L07.03.02",
+   "voice": "N:calm",
+   "text": "De vieilles pièces ? Sa puce avait été annoncée deux ans plus tôt. Une idée nouvelle ? On la comprend en une seconde. Et le parc attend, au bout de la rue.",
+   "start": 445.387,
+   "end": 453.769,
+   "en_start": 445.387,
+   "rate": 1,
+   "wer": 0.017,
+   "take": "s1235",
+   "sentences": [
+    445.387,
+    446.607,
+    449.267,
+    450.527,
+    452.171
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L07.03.03",
+   "voice": "N:reveal",
+   "text": "Elle devient la machine la plus vendue de l'histoire de Nintendo.",
+   "start": 454.824,
+   "end": 457.567,
+   "en_start": 454.824,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    454.824
+   ],
+   "aligned": true,
+   "gain_db": 8.9
+  },
+  {
+   "id": "L07.03.04",
+   "voice": "N:calm",
+   "text": "Il n'en a jamais vu une seule se vendre.",
+   "start": 459.124,
+   "end": 461.005,
+   "en_start": 459.124,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    459.124
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L08.01.01",
+   "voice": "N:tension",
+   "text": "Aujourd'hui, le vélo de Nintendo a pris un moteur. Il s'appelle Switch 2. Ce n'est pas un moteur de bolide. Mais en septembre, son prix américain est monté à cinq cents dollars. Le double de la Wii.",
+   "start": 462.97,
+   "end": 472.93,
+   "en_start": 462.97,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    462.97,
+    465.91,
+    467.41,
+    468.845,
+    472.039
+   ],
+   "aligned": true,
+   "gain_db": 1.6
+  },
+  {
+   "id": "L08.01.02",
+   "voice": "N:calm",
+   "text": "Et les bolides ne sont pas morts. La puissance peut gagner aussi : la PlayStation 5 vient de passer les cent millions.",
+   "start": 474.179,
+   "end": 480.125,
+   "en_start": 474.179,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    474.179,
+    475.979,
+    477.498
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L08.01.03",
+   "voice": "N:question",
+   "text": "Nintendo se souvient-il encore pourquoi il est descendu de la voiture ?",
+   "start": 480.445,
+   "end": 483.372,
+   "en_start": 480.445,
+   "rate": 1,
+   "wer": 0.017,
+   "take": "s1235",
+   "sentences": [
+    480.445
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L09.01.01",
+   "voice": "N:explain",
+   "text": "Pourquoi Nintendo gagne-t-il avec la machine la plus faible ? Les vieilles pièces la rendent bon marché. Ça laisse de la place pour une idée. L'idée amène des gens à qui personne ne vendait rien. Et les tickets paient l'idée suivante.",
+   "start": 484.416,
+   "end": 495.21,
+   "en_start": 484.416,
+   "rate": 1,
+   "wer": 0.048,
+   "take": "s1235",
+   "sentences": [
+    484.416,
+    487.356,
+    489.358,
+    491.096,
+    493.736
+   ],
+   "aligned": true,
+   "gain_db": 2.1
+  },
+  {
+   "id": "L09.01.02",
+   "voice": "N:tension",
+   "text": "Enlevez l'idée, et ce n'est plus qu'un vélo lent.",
+   "start": 496.356,
+   "end": 498.601,
+   "en_start": 496.356,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    496.356
+   ],
+   "aligned": true,
+   "gain_db": 0.7
+  },
+  {
+   "id": "L09.02.01",
+   "voice": "N:calm",
+   "text": "Vous vous souvenez de la salle pleine de créateurs, en 2005 ? Voilà comment il s'était présenté.",
+   "start": 500.228,
+   "end": 505.384,
+   "en_start": 500.228,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    500.228,
+    504.068
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L09.02.02",
+   "voice": "N:calm",
+   "text": "« Sur ma carte de visite, je suis président d'entreprise. Dans ma tête, je suis créateur de jeux. Mais dans mon cœur, je suis un joueur. »",
+   "start": 506.005,
+   "end": 513.439,
+   "en_start": 506.005,
+   "rate": 1,
+   "wer": 0.01,
+   "take": "s1235",
+   "sentences": [
+    506.005,
+    509.025,
+    511.34
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L09.02.03",
+   "voice": "N:question",
+   "text": "Et vous, quelle machine faible avez-vous le plus aimée ? Dites-le en commentaire.",
+   "start": 514.457,
+   "end": 518.36,
+   "en_start": 514.457,
+   "rate": 1.02,
+   "wer": 0.016,
+   "take": "s1235",
+   "sentences": [
+    514.457,
+    517.2
+   ],
+   "aligned": true,
+   "gain_db": 3.8
+  },
+  {
+   "id": "L09.02.04",
+   "voice": "N:irony",
+   "text": "Cloche, like, partage. Et attention à la lampe.",
+   "start": 518.52,
+   "end": 521.813,
+   "en_start": 518.518,
+   "rate": 1,
+   "wer": 0.056,
+   "take": "s1235",
+   "sentences": [
+    518.52,
+    520.78
+   ],
+   "aligned": true,
+   "gain_db": 9.6
+  }
+ ]
+}

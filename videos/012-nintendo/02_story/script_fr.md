@@ -66,7 +66,7 @@ Mais y a-t-il vraiment de l'argent dans les vélos ? Regardez où ils vont tous.
 Au bout de la rue, il y a un parc. Les manèges, ce sont les jeux. Et chaque manège demande un ticket.
 Et dans le parc de Nintendo, on n'entre que sur un vélo Nintendo.
 
-Prenez un vélo plus récent, la Switch. Cent cinquante-sept millions vendues. Et les tickets ? Presque un milliard six cents millions de jeux.
+Prenez un vélo plus récent, la Switch. Cent cinquante-sept millions vendues. Et combien de tickets ? Presque un milliard six cents millions de jeux.
 Combien de tickets, pour chaque vélo ?
 Dix.
 On vend le vélo une fois. Le ticket, dix fois. Et récemment, environ les trois quarts de l'argent des jeux viennent des manèges de Nintendo.

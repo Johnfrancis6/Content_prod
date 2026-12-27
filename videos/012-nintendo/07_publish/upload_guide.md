@@ -9,7 +9,7 @@ Préparé le 2026-12-27. Je ne publie rien : c'est toi qui mets la vidéo en lig
 ## Les fichiers
 | Quoi | Fichier |
 |---|---|
-| Vidéo finale | `012-nintendo_final.mp4` : @DUR@, 1080p |
+| Vidéo finale | `012-nintendo_final.mp4` : 8 min 49 s, 1080p |
 | Miniatures | `thumbnail_1_THE_WEAK_ONE.png` (principale), `thumbnail_2_THIS_ONE_WON.png`, `thumbnail_3_157M.png` |
 | Titres | `titles.txt`, dans le même ordre que les miniatures |
 | Description | `description.txt` (courte, 8 chapitres, 3 liens) |
@@ -27,7 +27,7 @@ Préparé le 2026-12-27. Je ne publie rien : c'est toi qui mets la vidéo en lig
    - **Contenu modifié** : **Non**, ta décision pour la chaîne (D-79, D-84 Q15). Tu peux cocher « Oui » par prudence.
    - **Langue** : anglais. **Sous-titres** : « Avec code temporel » → `subtitles_en.srt`. **Catégorie** : Éducation.
    - **Tags** : `Nintendo, Switch 2, Nintendo Switch, Satoru Iwata, Wii, Wii U, GameCube, console sales, Gunpei Yokoi, business story, company story`
-7. **Écran de fin** : de **@E0@ à @E1@**. Une **vidéo** au centre gauche, dans le ciel (la 010 ou la 011 si elle est en ligne), **S'abonner** à droite, dans le ciel.
+7. **Écran de fin** : de **8:42 à 8:49**. Une **vidéo** au centre gauche, dans le ciel (la 010 ou la 011 si elle est en ligne), **S'abonner** à droite, dans le ciel.
 8. **Vérifications** : attends la fin du contrôle des droits d'auteur. Le film ne contient ni image, ni son, ni musique de Nintendo : si YouTube signale quelque chose, envoie-moi une capture avant de publier.
 9. **Test des miniatures** (si ton compte l'a) : les 3 miniatures.
 10. **Visibilité** : d'abord **Non répertoriée**. Regarde-la une fois en entier, puis passe-la en **Publique**.

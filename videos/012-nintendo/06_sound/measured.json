@@ -1352,18 +1352,18 @@
    "rel_db": -17.0
   },
   {
-   "id": "SUITCASE.22",
-   "sound": "SUITCASE",
-   "layer": "sfx",
-   "at": 384.3,
-   "rel_db": -19.5
-  },
-  {
    "id": "CALM.5",
    "sound": "1_calm",
    "layer": "music",
    "at": 384.86,
    "rel_db": -16.0
+  },
+  {
+   "id": "SUITCASE.22",
+   "sound": "SUITCASE",
+   "layer": "sfx",
+   "at": 385.21,
+   "rel_db": -19.5
   },
   {
    "id": "SCISSORS.5",
@@ -1824,6 +1824,6 @@
  "mp4": {
   "file": "00_PUBLISH/012-nintendo_final.mp4",
   "lufs_integrated": -14.3,
-  "true_peak_dbtp": -1.7
+  "true_peak_dbtp": -1.2
  }
 }

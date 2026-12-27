@@ -1,0 +1,688 @@
+[
+ {
+  "path": "00_PUBLISH/012-nintendo_final.mp4",
+  "sha256": "734f02f9dce629bf4ce0642288c119750c4feec3f57a5ab543abaa5e7a0965a8",
+  "drive_id": "1BSr9-lhsJXB3izKZDiHydOO6uZ6EVBBj",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.m4a",
+  "sha256": "adb7a85b0b0973f69a83f726993dc944bcc0406d8fed8e57151bfece8ecd81d1",
+  "drive_id": "1e9aHRcI5aZ-gadS-qPUnlQnR70wwvQcd",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.wav",
+  "sha256": "596e81e9e3af51d0e84d787e3294386985b70bf5f634b4cf7b1355abecfe2fe7",
+  "drive_id": "1467g31zE8Gyw2shvB1uc26pVUuggjv3i",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/description.txt",
+  "sha256": "fc4ebac38bf27789f56de53ac623eb73eb7f3b2fd20cd9554f34223fc67bef5d",
+  "drive_id": "1BmBGt9N025tvEqxUxM7Olq7HMAbgkVtz",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/pinned_comment.txt",
+  "sha256": "7a8aae6b19edd6d189b2219138c8c5ba5f7795f2bce4a69897ffd73aac9442ed",
+  "drive_id": "13MvtiWm5aNFbNvPkoEX27hUgjlCd0nAL",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/subtitles_en.srt",
+  "sha256": "a86edb4d088cfd63a83e250f9ebe15af59fc63409316f7be9e2d63a6563326ea",
+  "drive_id": "1F1FAdqGGNDxSIkyM-pBgKYhaq7C3hUIW",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/subtitles_fr.srt",
+  "sha256": "a5ab8e7eda80a60b7324548b55b7f3766322e831cb37d842e9ae68a47062dc2a",
+  "drive_id": "1n6yMHcD-3ZY6Sxmnj842xMbM3KrbG5Mo",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_1_THE_WEAK_ONE.png",
+  "sha256": "b46d7284ee42badac7dd6ab5f3adbdbcf855ae5b56f3529a09291b8d4d2d24a2",
+  "drive_id": "1G0_DenaMJ2oqjJhMn9MuGhaKWZ-ZQpcY",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_2_THIS_ONE_WON.png",
+  "sha256": "dce99376e84c85c17e141ac659feb7bb3893df67a3678f9b31ba60c6401a9866",
+  "drive_id": "1klkk3LtBy7gbKBDt6DtMBdVF5RWHyUTh",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_3_157M.png",
+  "sha256": "9d2b2af81ab076d4bd6aea18bb0f9357568887eada6d381cdd4c2b4295e0753b",
+  "drive_id": "1b7jn5ny7usJJZraLqFnG3AEHPXT8nbuQ",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/titles.txt",
+  "sha256": "1728bd911376b25a021852b1f455fe166c3bd263e9b10c4c3b4a2ed7fd35312c",
+  "drive_id": "1bwDokWSWcl0NF74RTtjcaazlCm48fBu2",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "00_PUBLISH/upload_guide.md",
+  "sha256": "0d96177d3df800712cda991c587fa65975b9bc7060357d2dc67729fd182e52c2",
+  "drive_id": "1jSsxOrlWhtnoM2t2AQjIGkEWOsF2-b_Z",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "04_audio/fr/voice_fr.flac",
+  "sha256": "c11a9dcc373034ea97cbad2d910f2f3fa893bb77e67d5fa3f7422ed3896588c0",
+  "drive_id": "1Jakao9q_lzFYN5ICofBUF3j9L3qzd6Mn",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "04_audio/voice_en.flac",
+  "sha256": "212a1179b8dec964cc3923210f45138e268dab1a3992aec2c51685077f93cfbf",
+  "drive_id": "1fnSIz8C0eoiWvnlKK3gApXlA_C--AuII",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "05_production/passages3d.tar",
+  "sha256": "1d5e1c451576bb21ba0fe6b0ddb159622d382cc99e617d768c8cf17bc251b206",
+  "drive_id": "1uWI0rWLJEtW7jNmeHsiyQRNxP5VBirLe",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/BIKE.mp3",
+  "sha256": "069ecf92e5cd4396d1a45cd52693489074c99af71791fb2dfaf7f01d094c63f9",
+  "drive_id": "1LodnGT_gRxPedHa2crtlekswfIaqApt9",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/BIKEBELL.mp3",
+  "sha256": "39003d721a537a31259ba550c4d45657b2760df788277244e2addc04d129695a",
+  "drive_id": "1uThmrvJb8jNE6S7yTKPBj-QxCJek-WZJ",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/BUZZ.mp3",
+  "sha256": "0125e5aac83f431305263569134611567f6823ef29ac52446b23ccac210b60f4",
+  "drive_id": "1GUnbZjbB18ThHII8dmbtXldeIfDRftnw",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/CABIN.mp3",
+  "sha256": "09d5148b025596e4b182b04fb1b97c6add7a1e46224f6a467c7bfa30e469f4f2",
+  "drive_id": "1QbvP1gWtcgaudZToJ14wNofg-7LtKjco",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/CALC.mp3",
+  "sha256": "6b0803c6da0ef318636bd2d3c9a19204e72b067b81d50d9480fe587a9f225348",
+  "drive_id": "1ehF8P9wjBToiOBIQ0hhKXvWoSblqkUUD",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/CERAMIC.mp3",
+  "sha256": "c7b13a90932a9401003f79591d36815c1ce6075bd15b9df1822268a2b21fb240",
+  "drive_id": "18lNPOtXfCuYyLSZY2NBO7OyOpepe4XkA",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/CITYN.mp3",
+  "sha256": "9f174e75723676046b9384610b2bec10f8be200fba539bea023887ca35705116",
+  "drive_id": "1-RDAJomSkEiv0o7ZrgUU1COzeE7w4kgR",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/CLUCK.mp3",
+  "sha256": "4b715c8d0972058fc5cd898548fa8160c613731f8de5301b9c4ac42fbce92ac9",
+  "drive_id": "1OOjmVo6jc7vXE8Vk2WDr7IwfntcENTg0",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/CLUCK2.mp3",
+  "sha256": "1fae7cb912471f28204c5e200883f1362a6bf452da4605be5514e24821c0cf19",
+  "drive_id": "15BQ4XBMclkRbUztmVE_s_qWmykCwyfhW",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/FAIR.mp3",
+  "sha256": "f40e369fe66ab6a3230d5e52bb05f21e8bbd8912772badab53ffec5517d6e69c",
+  "drive_id": "1rjZTtHb4JXh4mzKhvJMVUVaDoawYhOlT",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/FAN.mp3",
+  "sha256": "114263c6f7cff264b2733ccf333c9cfe4d880a3e7e6d4bb8517824826be29e30",
+  "drive_id": "1QowmXhEyX9prEY0RFE0yFQtky5I9sNX-",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/FRIDGE.mp3",
+  "sha256": "8c21515880286cab9dd125de0cecf2c43852b4e6668bcf9811662d167a206697",
+  "drive_id": "1O-_8qxdjEnqFEKFLwbKsYkukJtLA4pfQ",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/HAIL.mp3",
+  "sha256": "375e9029d09728b3f563e83c3598ece2c57098b9630aab0d970d81db579863f5",
+  "drive_id": "1MSaHqx9mH7E0yhxbp6v7YA7TUy4C1IHQ",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/HAILA.mp3",
+  "sha256": "08875b505ac10da36512d1dc8645f21719b4d27f015d2e632fcd66642aeb9bc3",
+  "drive_id": "10JJq6GAwbw_7kI7yc1Bh_8kBTELYWLCQ",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/HANGAR.mp3",
+  "sha256": "a9f55e7abdfea5a0dcbe4cae926c147e96b5082c6f9309aebe9e579086b40b09",
+  "drive_id": "1ibW4Zr6xvGgz6xmeCwicVWlaSTkihXM2",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/IGNITE.mp3",
+  "sha256": "cc3c3e12969fc77a9b96073e9c5287b7d9a1d79b90e94c8ead628b2e50f40e4a",
+  "drive_id": "15s-rUpmjKAn5JQ9j4cdesHxcCctnMLbW",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/JET.mp3",
+  "sha256": "77228d1cf7a4977d317167555840d2b4a38440a901bbc9b6cadb10e2deedf699",
+  "drive_id": "10qLD0j9PGOEzO48WwQjdKFbpXGgtmNac",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/KITCHEN.mp3",
+  "sha256": "f10bd55ec22fc496c05a35e48028b9538bc2c9d05a0532b4931ad68b7f7292fa",
+  "drive_id": "1-jY2x1utcQ2jr1djKOQngu-2gjA6q7z_",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/METALDROP.mp3",
+  "sha256": "186e46c27931988b057f9de08fb0448cd90098a0cf9e69fb12452ffa6f6b3fd7",
+  "drive_id": "1-mHol_vtYCDIQSL6yuzCUodU-Haayu-b",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/MOTOR.mp3",
+  "sha256": "5821ba9fe0dd560d57c8bad353bdbb38bf9a2979be7329583a7d487437603550",
+  "drive_id": "13p8TB7OVAD6BvMjvPwtvn5j9AaqOU_2S",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/NIGHT.mp3",
+  "sha256": "f2ee065f4da77cf2ce3384ba1fa502cbea06898282219a2ff296ebf015b0471e",
+  "drive_id": "1MCleUI460UpFfvJauTKrS5RopE--37_-",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/PASS.mp3",
+  "sha256": "f08724d7459919f4794be210618d9b284a831cc478e8f30caa73638d624791cc",
+  "drive_id": "1gUk-jtexeJ_Gxhf7vYyb_ThMuBTiOUqu",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/RACE.mp3",
+  "sha256": "3d4b6b50703432733353439e0699ebdf5b4244969543537e9e1c806a20507f88",
+  "drive_id": "1_p71aCJngvdyFevwZwL_sd3Gl8615jp5",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/RACEPASS.mp3",
+  "sha256": "398f6f21940da4271c4abb8dab16185a770afa4f4f00d0872b92cde80204fdd8",
+  "drive_id": "1lq5dVKOolqvhGp3RhSqVSmL-4_EaHy_7",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/RATCHET.mp3",
+  "sha256": "9c4b32a58173d8f53894632e19ffdcf6e98f349bfcb6fb8ebb2075560c5b4544",
+  "drive_id": "1tWOHdbavF5CxXTaaCJTOz4nOym0tPZ2_",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/SCISSORS.mp3",
+  "sha256": "da4148e9a47f07bf25ab8fa38f253ba9c9d169aeb66952d02c91205b2fc07b4f",
+  "drive_id": "1Uh9b_WIbzoES7v5B8i8EK3UEhj-Fddvx",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/SIZZLE.mp3",
+  "sha256": "f866753637f9a19124fea8fb0b9ee114cef066032e64f4684722c7a3d8ba7697",
+  "drive_id": "1dLFZAOER7Rcp7on4-Nw0dp3ngHEcKN8y",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/STREET.mp3",
+  "sha256": "41456adcff6be27a3f82d2dcbbc46ecea054d18bedbe4811b911a7919cadc856",
+  "drive_id": "18t5TGyvjVR6YGESRR2OP8Mo1VV3u2XPD",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/THUMP.mp3",
+  "sha256": "d85991979134a32a5a91f6712566c5a70ed47bd7754963d2f856798bd30fa383",
+  "drive_id": "1DMvo3upqPzJFxeJpfpAIrbHUJ0CBAhCl",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/THUNDER.mp3",
+  "sha256": "8036733e48a347e0a36d249f4b783dafaf09d7a69ab3962f43e51ac8c0af796c",
+  "drive_id": "1ZZhoZFUXmKJfksTqh65tu21Ve95jJ6WG",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/TRAIN.mp3",
+  "sha256": "c4bbea81e86e6b3f7b1f87e4395c6480593383703adb2c186c657a8953eb4759",
+  "drive_id": "1YIeNV5a--vWimLGtOpVGezKR6zZWSwDJ",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/TRASH.mp3",
+  "sha256": "0c5f115309bbb9b3b38b1d018fe14f2e5b4d0a406eed7544c2640623c32b2955",
+  "drive_id": "1H9J_p61s144XCA4WJpcdqn9Wow3MEcwE",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "06_sound/new/WORKSHOP.mp3",
+  "sha256": "45ccc23fb217e577aeb386a6214c7008b6d1fa44a4904d1a5a19bf52a7ccb92d",
+  "drive_id": "1hrQe_dom9f7ICNrA61SrvQOhiHP3tpQ7",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/N1_raw.png",
+  "sha256": "50c7f489290556d0f7b17319654d062f874023dd4c550136975b3c704e63be39",
+  "drive_id": "1hzM-1L4tawJaZa3y5ok8eCjRhRB3pXiC",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/N3_raw.png",
+  "sha256": "1d704926a8258a3d5207b61beb33608fdd3dda251806f63b5347c2a575e12005",
+  "drive_id": "1rYjwguH85-zkIzHwCH5NTxt991VSxfYp",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/N5_raw.png",
+  "sha256": "58a4016b6bb3dc990dfab5bb1e8906100f90d9df4b0e1f4c01539b3c8ff77369",
+  "drive_id": "1VRGwnk9ZJ88wIFeAGLF31ZJRbb2TUJr1",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/all.jpg",
+  "sha256": "17a583e445b206347bd536f650d24fba47f87c221197193d2a4faca5f1e06d02",
+  "drive_id": "1TTRigJ3jxHoBVln-GhgxziY57RoduwmH",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_N1.png",
+  "sha256": "6850948e27be86baf48074b4ce8d421ab01b9a3aed620655e30e7674393dee29",
+  "drive_id": "1vicLB6GPdJvpYOX_Oc7YU1Liamrx8mzP",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_N1_160.png",
+  "sha256": "4a84ba1b56cc19d56f673f0658c69f2303228b602d4329faa4b63246c96c0845",
+  "drive_id": "16qkHNI37--6QH7OZKTjlkUa2gCAG-LDC",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_N3.png",
+  "sha256": "2352b404534877eb58be79b2b02f8932f6d26e58ddcd1371ff497880060b9022",
+  "drive_id": "1bHzfYPb5XPAa4RXHVp_2nUnFQbPCXZOY",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_N3_160.png",
+  "sha256": "c40072930e349b0b2e86c37d2004060872f218061fe4b1e999fe1673738f806c",
+  "drive_id": "1WFwdb-TU6LfPlYRVpbiBzCzwSdqz7Zdn",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_N5.png",
+  "sha256": "f23168b07c91094ed916bb90dc3f3ceb2001f85ca464e5f3ba208aa5ea9074ae",
+  "drive_id": "198nwZB3lub31IWpTQXUs4lp9orQw5baV",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_N5_160.png",
+  "sha256": "1c0aab77ee8a9d9d522ef1193349328146725d1b2e23bfecdaedefb7583d7120",
+  "drive_id": "1AZ5LpkY46zF-3cRaQuKlr1ETeSvpe9Du",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R1.png",
+  "sha256": "b46d7284ee42badac7dd6ab5f3adbdbcf855ae5b56f3529a09291b8d4d2d24a2",
+  "drive_id": "1QHvcdihW0GJsO83m2SPMXJFQM07mg_Qc",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R1_160.png",
+  "sha256": "f35cd83dd8e3922ad5b8f63dccae3ce2efafb776a8d4c0b5e76086f5dcae4cb9",
+  "drive_id": "1BSNl_bnznJOgc7pIV1iyBhCY5reoxvbG",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R3.png",
+  "sha256": "dce99376e84c85c17e141ac659feb7bb3893df67a3678f9b31ba60c6401a9866",
+  "drive_id": "1QHqIa-ECGaXO2EeVE3_xIDySmluSJNw-",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R3_160.png",
+  "sha256": "c3a0e8c8c1f23e587dcf988b24510a08cb6bde717b8e73172de46eddcbb59017",
+  "drive_id": "1qiaxKPgvMjzkYITJ_ymEvcf__QFyKYh8",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R5.png",
+  "sha256": "9d2b2af81ab076d4bd6aea18bb0f9357568887eada6d381cdd4c2b4295e0753b",
+  "drive_id": "1IAm8Pt5NhB-YbVAEO-n8Pok9LLHjm85t",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_R5_160.png",
+  "sha256": "03d6a8d89e2b24f503811696cd27f9f87e56c8f56915753b21bc0571c3d08f21",
+  "drive_id": "12Z0VL5x-39rdzwok2CTuaSpWYfErTzQY",
+  "added": "2026-12-27",
+  "by": "production"
+ },
+ {
+  "path": "sources/SRC01_dedicated_video_game_sales_units_30_sept.html",
+  "sha256": "2ad00c891d16d2c8207d9ec34d62f2b90a5dc9f8c8b3fe9f056b969034c2d1b2",
+  "drive_id": "1XE6JtpUMn4IGW6KOeBxf5Lk1k0YobuUK",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC02_consolidated_sales_transition_by_region_.pdf",
+  "sha256": "60921297b824da59d4dba3ba08fec663edaa851ad463562e9aaadd91e93f7018",
+  "drive_id": "1B_8pN-bs1DLTXjtvMkV-dlwXqNMCX3zo",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC03_satoru_iwata_gdc_2005_keynote_official_t.html",
+  "sha256": "a07b01ad5ecaabcce77bc8e0ead45fc5b69895c1034927c173e90746006df808",
+  "drive_id": "1Kxbpr7vpPku-E_7PvwyTofiGJB6UFN4-",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC04_iwata_asks_wii_hardware_part_1.html",
+  "sha256": "d59cfca6fae4117fe12875b7f88393359edd75fd20a73ccc202607d1e86acda9",
+  "drive_id": "1R6W9VqvtNUvW2_fAkSpwTd-UqhfKZQ_U",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC05_iwata_asks_wii_hardware_part_3.html",
+  "sha256": "79d25243ca80feb1c0ab60ec41ea23b979581f558e5f39a84a3aed3c17168e13",
+  "drive_id": "1sMWjYHj-SBqfSy8RPfxuGSOoSysrlLgi",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC06_73rd_annual_general_meeting_q_a_june_201.html",
+  "sha256": "a0352dff422e9914ac796e88ac089b10ebc608e95902469da85a648938e9aaee",
+  "drive_id": "1kQKgeJAp6ItPwZlsA7kgxm_FIWAuqSLj",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC07_third_quarter_results_briefing_q_a_30_ja.html",
+  "sha256": "1a677e73face189c84ab2ffc2bd08c651468fdfb7fc2bf571c907ce6b7645230",
+  "drive_id": "115cnLNlS0NLxtAZoeDnjoDFRXkmi3_yB",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC08_results_briefing_29_july_2011_remarks_by.html",
+  "sha256": "acfcafb7bea502286a827a7e49afb848dae8f40107975996c869c90de3ba3fe2",
+  "drive_id": "1uYEwQ4t8KXF5A9fFCFYZfHGTHYt53Be5",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC09_results_briefing_25_april_2013_remarks_b.html",
+  "sha256": "01d8f89460b4bfa72b5c765af2ace3a7909e4a899d1ba25f232e06606d7789a7",
+  "drive_id": "1ODmPdPLwQB6jnX6Ps-ZmAIrvtj7xrU4H",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC10_notification_of_death_of_a_representativ.pdf",
+  "sha256": "bfd0e9ed0cbf6b7640cd4d594b0418ba3a6e76ea54b34fe11bc0486060011b54",
+  "drive_id": "16AqrbZ9g4Ia8ujFNju1-HjSEe-NV41SK",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC11_consolidated_financial_highlights_year_t.pdf",
+  "sha256": "98865290eded77af7de01a595211943f1fcc1df7b1c4b21502500d495c235566",
+  "drive_id": "1UUNIK08kV1doJewA4IRFW7FjoiZ6Wd1J",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC12_consolidated_financial_highlights_year_t.pdf",
+  "sha256": "8e3211c1db6a43b26b7b6b9bfa5e2b39dae0c156e29ad0122164dda6cfc60a2d",
+  "drive_id": "1JEaUHFMzo68N8EfTfSElOesc0SUiRAN5",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC13_results_briefing_presentation_november_2.pdf",
+  "sha256": "d4f626d18a1626a2d20223807dfbae802254ddc4bbf84eeef1b335c0a46814f0",
+  "drive_id": "1suZGdXBYTnHjQGYEu4sogkraAuq8nNH0",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC14_notice_regarding_price_revisions_8_may_2.html",
+  "sha256": "39f7d77e21c485361080714aa9a3b1c0e42a79e7532db38db1c8a435426d698e",
+  "drive_id": "1sk_HpwxAnrJYgD_l6N1DSXXp__fEjDS5",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC15_business_data_and_sales.html",
+  "sha256": "aceaca4c27e3ef669ff0adc407bced7c8aafabba08010bc0407c949c4573ff52",
+  "drive_id": "1A7IGFnWkwQ9lNQVXgXEchrXOgJ_sAUPh",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC16_sony_s_loss_is_at_least_240_dollars_on_e.html",
+  "sha256": "af9dad781efb340d48e69db4db67a94cb05389ffb66d9f7f055febc20a4f429a",
+  "drive_id": "1VZwhMWuXQeeFqG8mG_wu96EmKffGyJsx",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC17_fils_aime_wii_console_profitable_at_laun.html",
+  "sha256": "651baa40eb7e8c83ec0b15771fa0421dbc8a9035c7478ad7e8a27690b2c2fcfe",
+  "drive_id": "1HuNIcUJzmkYAZMGU0PKO0fb3HgKTTBG-",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC18_gamecube_vs_ps2_which_is_more_powerful.html",
+  "sha256": "c72a0a7d7c0cf4b51478e2942ce359da9323953b0b016b542bcabb228be53129",
+  "drive_id": "1bz3DB5TcWizvxseGiO9UAsS5aWyGC5Dn",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC19_gunpei_yokoi.html",
+  "sha256": "d5c70c9d1eb7ae9adff117ae3d6d0de86f395c767bd62950705f1bb046c9d76d",
+  "drive_id": "15mIVeqTFWJyK0BEe4118qUcnuW_LsYO-",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC20_game_watch_explained.html",
+  "sha256": "f7ff838406de8e46f652733d5f98dd49bbb84c806232b206d56e5ea924605af0",
+  "drive_id": "1kjZeGkif5JrPB5fNHUAyisvDAxjrV17i",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC21_dismal_wii_u_sales_prompt_pay_cuts_for_n.html",
+  "sha256": "7d0471441588906d490bafdb6a6d742f361c28b39dc03f33fb57cbc2ef89447d",
+  "drive_id": "1arE1-tZ9_pyOIlR2Y5Z6EhAGClJ3cTAe",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC22_nvidia_s_mysterious_nintendo_switch_chip.html",
+  "sha256": "659d24240458653b216ab78b4d4f95fa06de902ca05f62eb34ec393bfbcb0df2",
+  "drive_id": "1hee5lA0NMqV50VGti0HjmlhDiT1VXh_W",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC23_miyamoto_on_iwata_s_switch_legacy.html",
+  "sha256": "948519e8070228b0416a943ae61048739c8b594856a7939ace492c1c7bbfbbab",
+  "drive_id": "1lO97ZQ01k8R6Rbe7tPXn6nNr75mJxEP0",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC24_how_iwata_s_passing_affected_switch_deve.html",
+  "sha256": "cecc68496e9b21423c06bbeddea8b091cad2f91e8b8864bb74a5553e15ea8460",
+  "drive_id": "1f31xaQsVFhu4Rf4UfvgBHiAinAnXNuGy",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC25_nintendo_switch.html",
+  "sha256": "40cb81f3dc68390f1ba5c64d923973d7f7bc5344bf55ef94cfa6821cdbf437aa",
+  "drive_id": "1_iUHe9p-dhKVEKtOmHBvHotBk8ypHN5A",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC26_satoru_iwata.html",
+  "sha256": "20fc57b5d78cc61291058a7cfc92950f494f6660c18ef5032599218b0c40fdcf",
+  "drive_id": "15caFIOdhb6mdUtY-07TkThIASzHUWxz8",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC27_switch_2_roughly_a_ps4_level_system.html",
+  "sha256": "f07e4a4bc7ce582a05779b9d39955cb9a8a03958d2753e90af597c5adc9ee26b",
+  "drive_id": "1wYudWfWsTK3X6LZorelC-CFEN_obPQmG",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC28_forecast_modification_17_january_2014.pdf",
+  "sha256": "eb690586773d7385df62775120ad0818bea644684a0795e5837e85cec53f1a7d",
+  "drive_id": "1Cw7JHwnvfSI4yMDYSXBGeMNjrK_pXddK",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC29_nvidia_launches_tegra_x1_4_january_2015.html",
+  "sha256": "344fec52fa1b552878dbd7aa62c231e8a7a2fa50e9e3319c531f7ef3b8b823da",
+  "drive_id": "1M0PCGL4BVREBDFKcvMG-wFKEuaHyz_a_",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC30_wii.html",
+  "sha256": "60a677d3d81b1a0a9178cad33d68152f4779be8d710f25cc579f33b6fb824031",
+  "drive_id": "1ajxDIcBH0fQ32oozp2wjCtfAq_XOWCKy",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC31_wii_u.html",
+  "sha256": "08786f6ce44d82ceabef32de2001f9f7ca31c77a098a80f54543ebfcb77535d8",
+  "drive_id": "1o0hyp40J-JAG0A_mvkj3-cCsg-lDjgYn",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC32_corporate_management_policy_briefing_30_.html",
+  "sha256": "38e0858854cd000556bfec305dae848f23de4455a52d114cb90762def45a7b3e",
+  "drive_id": "1cjMSRWfwN0DQWnp5Bu-Xm5tk3H4XEVsU",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC33_results_briefing_25_october_2012_remarks.html",
+  "sha256": "d03ac5a418aba26fe26deaa2ae7df9f7c4f42aa7882622ca6fc7573e4586de5a",
+  "drive_id": "1SdfNGWno4QaHbWBszuVA0KnskN69SL9S",
+  "added": "2026-12-27",
+  "by": "research"
+ },
+ {
+  "path": "sources/SRC34_explanatory_material_six_months_to_septe.pdf",
+  "sha256": "63778e6ac9d20f43750c6351bd057555e3327b3c58ac5b63bf22c6390540f46d",
+  "drive_id": "1YgPS0WvDtZiGJesaiQEmmToOUB40cBUA",
+  "added": "2026-12-27",
+  "by": "research"
+ }
+]

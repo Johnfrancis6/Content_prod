@@ -1,8 +1,9 @@
 # 012-nintendo — handover (autonomous, D-143)
-One session from A to V4. Franco approved the subject and the angle only (N0001); the rest is delegated, reasons in `notes.json`.
-- Done: brief, facts (58), story, cast, script v2 (fact-check, Braintrust, hook test, judge before the voice), French text, Gemini prompts sent to Franco.
-- Drawn: all nine scenes, `system/remotion/src/v012/`, driver `system/v3/a012.mjs`. Links and acting: `05_production/d144.md`.
-- Done too: picture review against 011 (once), three thumbnails (N1 main, N3, N5), `07_publish/build.py`, news re-checked on 27 December, sound cues.
-- English voice, timing, mix with D-145 cues, second judge, clearance 11/11, texts: done. Final picture rendering in 40 s pieces (scratch `out/seg_*.mp4`).
-- Next: last 3D passage, French voice (`04_audio/fr/make_fr.py`, `place.py`, `check_track.py`), French mix, stills every 2 s, Drive `00_PUBLISH/`, V4.
+**Waiting for V4** (Franco: score 1–5 and one sentence). Franco approved the subject and the angle only (N0001); the rest is delegated, reasons in `notes.json`.
+- Final film: 8:49, 1080p, −14.3 LUFS, −1.2 dBTP; Drive `videos/012-nintendo/00_PUBLISH/` (video, 3 thumbnails, texts, subtitles EN/FR, French audio, guide). What he reads: `views/V4_review_fr.md`.
+- Checks: E3 (still every 2 s + 38 enlarged), E7 pass (217 shots, 24.6/min), E8, E9 11/11, `wd-ci` and unit tests green. Nobody has listened to the whole film.
+- Picture: `system/remotion/src/v012/`, driver `system/v3/a012.mjs` (`final OUT from to`, in seconds; 40 s pieces, then concat). Three 3D passages: `06_tests/blender/passages.py`, frames on Drive `05_production/passages3d.tar`.
+- Sound: `06_sound/final_mix.py DIR OUT.wav [VOICE]`. Voices: Drive `04_audio/`. French: `04_audio/fr/` (`make_fr.py`, `place.py`, `check_track.py`).
+- Known weak points: no single reason for the GameCube's defeat (none sourced), monotone short sentences, news part before the end, two close mid calls.
+- After V4: record his score in `validations.json`, one row in `docs/v3/montage_progress.md`, lessons if he gives any; on upload day check the news again (Switch 2 price, sales; Nintendo results on 4 February 2027).
 - Rights: only our drawings; plain invented boxes; no character, logo, music, sound or traced console of Nintendo.
