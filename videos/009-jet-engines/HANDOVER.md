@@ -1,4 +1,4 @@
-# 009-jet-engines — handover (final film made, V4 approved except the music, 2026-12-27)
+# 009-jet-engines — handover (final film made, V4 approved, 2026-12-27)
 
 ## Franco's words (copy into every handover)
 - Subject « Moteurs d'avion » (N0001); « Valider l'angle » (N0002); « Valider angle et 2 3 5 » (N0003): angle 1 « La même perte », thumbnails N2 (default), N3, N5 with their titles.
@@ -7,6 +7,7 @@
 - « continue le process jusqu'a la video finale » (N0037): no stop between the steps. It is not a V3 or V4 approval, nor an approval of the French text.
 - « je valide .mais refais  moi  ecouter les differents sont . certains  sont a enlever ( je parle des musics) » (N0038): V4 approved, except the music; six tracks sent to him alone, he says which go.
 - « tension est relver  comme claimed » (N0039, D-141): `4_tension` removed, EN and FR mixed again.
+- « Garder les 5 musiques » (N0040): music settled.
 
 ## Done
 - English voice: 126 lines, 15:06, Qwen3-TTS seeds 1235 and 1237, Whisper checked; question at 18.2 s. `02_story/rhythm_map.md`.
@@ -22,6 +23,6 @@
 - Rendering the picture again needs `system/remotion/public/v3/009-jet-engines/` (git-ignored): voice.wav, `student/` and `profile.png` (from 008's `public_v2.tar` on Drive), 3D frames (made again by `passages.py`, about 30 min).
 
 ## Next step
-1. Franco listens to the new music (same Drive links); any change: `BEDS` in `06_sound/final_mix.py`.
-2. After V4: he uploads with `07_publish/upload_guide.md`; check the news that day.
+1. Franco uploads, private first (rights check). Any music change: `BEDS` in `06_sound/final_mix.py`.
+2. He follows `07_publish/upload_guide.md`; check the news that day.
 3. Shorts later, in their own session (D-139).

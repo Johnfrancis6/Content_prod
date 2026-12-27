@@ -544,5 +544,19 @@
   "target": "track 4_tension",
   "problem": "Franco, 2026-12-27: « tension est relver  comme claimed », after listening to the six tracks",
   "resolution": "4_tension removed from the six places (2_poised at 0:00, 2:48, 4:37; 1_calm at 5:37, 11:07, 12:31); EN and FR mixed again, same Drive links. He has not listened to the new mix yet."
+ },
+ {
+  "id": "N0040",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "session C 2, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "music of the final mix",
+  "problem": "Franco, 2026-12-27: « Garder les 5 musiques », to: « Gardes-tu les 5 autres musiques dans la 009 ? »",
+  "resolution": "1_calm, 2_poised, 3_playful, 3_playful_alt, 6_energy stay. V4 has no reserve left; he uploads."
  }
 ]
