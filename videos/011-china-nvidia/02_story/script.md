@@ -1,4 +1,4 @@
-# 011-china-nvidia — Script v2 (2026-12-27)
+# 011-china-nvidia — Script v3 (2026-12-27)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on synopsis_fr.md, cast.json, facts.json. The agent wrote the scenes (D-143). Title: "China Has Nvidia's Chips. So What's Missing?", thumbnail N1. -->
 <!-- Voices (D-111, D-138): NARRATOR says everything, characters' lines and the student included (beat "male line" or "student" = its own take, slightly higher). Nobody else speaks. Lines marked "invented" in the beats are never shown as real quotes. -->
@@ -321,7 +321,7 @@ NARRATOR (calm): And it's not alone. In June, another Chinese company, Meituan, 
 
 NARRATOR (question, relaunch): And remember the cookbook nobody had time to rewrite? Guess who's writing it now.
 NARRATOR (reveal): The AI.
-NARRATOR (calm): DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. Its bigger brother got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five [F060]. That's DeepSeek's own test, so add some salt.
+NARRATOR (calm): DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. A bigger DeepSeek model got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five [F060]. That's DeepSeek's own test, so add some salt.
 NARRATOR (irony): Still, that's one cook who doesn't need a sleeping bag.
 
 ### B07.03 · Nobody at the counter
@@ -385,6 +385,6 @@ NARRATOR (reveal): China had Nvidia's chip all along. The chip was never the who
 
 NARRATOR (calm): Will it catch up? Epoch thinks Huawei's chips stay three to four years behind until at least 2030 [F057].
 NARRATOR (tension, relaunch): But look at what the cook's doing now. He's stopped copying the stove. He's writing his own book.
-NARRATOR (reveal): You can't copy a kitchen. But you can build another one.
 NARRATOR (question): So which comes first: the cookbook, the fridge, or the workshop? One word, in the comments.
-NARRATOR (irony): Enjoyed the meal? Bell, like, share!
+NARRATOR (reveal): You can't copy a kitchen. But you can build another one.
+NARRATOR (irony): Check the bin on your way out. Bell, like, share!

@@ -1,6 +1,6 @@
 {
  "video": "011-china-nvidia",
- "version": 4,
+ "version": 5,
  "locked": false,
  "sections": [
   {
@@ -1579,12 +1579,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. Its bigger brother got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five. That's DeepSeek's own test, so add some salt.",
+       "text": "DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. A bigger DeepSeek model got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five. That's DeepSeek's own test, so add some salt.",
        "facts": [
         "F060"
        ],
        "keywords": [],
-       "words": 43
+       "words": 44
       },
       {
        "id": "L07.02.04",
@@ -1892,17 +1892,6 @@
       {
        "id": "L09.02.03",
        "speaker": "NARRATOR",
-       "tone": "reveal",
-       "thought": false,
-       "relaunch": false,
-       "text": "You can't copy a kitchen. But you can build another one.",
-       "facts": [],
-       "keywords": [],
-       "words": 11
-      },
-      {
-       "id": "L09.02.04",
-       "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
        "relaunch": false,
@@ -1912,15 +1901,26 @@
        "words": 16
       },
       {
+       "id": "L09.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "You can't copy a kitchen. But you can build another one.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
        "id": "L09.02.05",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Enjoyed the meal? Bell, like, share!",
+       "text": "Check the bin on your way out. Bell, like, share!",
        "facts": [],
        "keywords": [],
-       "words": 6
+       "words": 10
       }
      ]
     }
@@ -1928,9 +1928,9 @@
   }
  ],
  "stats": {
-  "words": 1879,
+  "words": 1884,
   "dialogue_share": 0.0,
-  "est_duration_s": 729.625,
+  "est_duration_s": 731.5,
   "wpm_used": 160
  }
 }

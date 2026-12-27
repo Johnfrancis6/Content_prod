@@ -113,7 +113,7 @@
  },
  {
   "id": "N0009",
-  "stage": "C1",
+  "stage": "c1",
   "author": "factcheck",
   "to": "producer",
   "severity": "blocking",
@@ -127,7 +127,7 @@
  },
  {
   "id": "N0010",
-  "stage": "C1",
+  "stage": "c1",
   "author": "factcheck",
   "to": "producer",
   "severity": "major",
@@ -141,7 +141,7 @@
  },
  {
   "id": "N0011",
-  "stage": "C1",
+  "stage": "c1",
   "author": "factcheck",
   "to": "producer",
   "severity": "minor",
@@ -155,7 +155,7 @@
  },
  {
   "id": "N0012",
-  "stage": "C1",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "major",
@@ -169,7 +169,7 @@
  },
  {
   "id": "N0013",
-  "stage": "C1",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
@@ -183,7 +183,7 @@
  },
  {
   "id": "N0014",
-  "stage": "C1",
+  "stage": "c1",
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",

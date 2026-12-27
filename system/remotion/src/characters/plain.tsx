@@ -33,7 +33,7 @@ export const PlainHead: React.FC<{def: CharacterDef}> = ({def}) => (
     {/* 009: the Salesman (cast.json CH02), pink cheeks; his 1962 variant wears a hat */}
     {def.id.startsWith('salesman') && <><ellipse cx={116} cy={214} rx={19} ry={12} fill="#f6a5b8" /><ellipse cx={270} cy={214} rx={19} ry={12} fill="#f6a5b8" /></>}
     {/* 011: the Cook (cast.json CH01), pink cheeks and a chef's hat; "burnt" = soot where the flame passed */}
-    {def.id.startsWith('cook') && <><ellipse cx={116} cy={214} rx={19} ry={12} fill="#f6a5b8" /><ellipse cx={270} cy={214} rx={19} ry={12} fill="#f6a5b8" />{P('M112 78 Q60 40 92 -14 Q120 -52 162 -34 Q200 -84 246 -36 Q300 -48 314 4 Q328 48 288 78Z', '#ffffff', LW)}{P('M292 -36 Q330 40 288 78 L262 78 Q300 30 268 -40Z', '#d5d6da', 0)}{P('M106 66 Q200 40 294 66 L290 104 Q200 78 110 104Z', '#ffffff', LW)}</>}
+    {def.id.startsWith('cook') && <>{!def.id.endsWith('-back') && <><ellipse cx={116} cy={214} rx={19} ry={12} fill="#f6a5b8" /><ellipse cx={270} cy={214} rx={19} ry={12} fill="#f6a5b8" /></>}{P('M112 78 Q60 40 92 -14 Q120 -52 162 -34 Q200 -84 246 -36 Q300 -48 314 4 Q328 48 288 78Z', '#ffffff', LW)}{P('M292 -36 Q330 40 288 78 L262 78 Q300 30 268 -40Z', '#d5d6da', 0)}{P('M106 66 Q200 40 294 66 L290 104 Q200 78 110 104Z', '#ffffff', LW)}</>}
     {def.id.includes('burnt') && <><path d="M92 122 Q130 96 176 116 Q230 98 304 124 Q300 150 262 142 Q204 158 150 144 Q104 154 92 122Z" fill="#3a3a3e" opacity={0.82} /><path d="M120 60 Q150 10 190 40 Q240 0 270 50 Q230 70 190 58 Q150 76 120 60Z" fill="#3a3a3e" opacity={0.7} /></>}
     {def.id === 'salesman-60' && <>{P('M104 84 Q106 0 140 -8 Q200 14 260 -8 Q294 0 296 84Z', '#7a5236', LW)}{P('M100 60 H300 V88 H100Z', '#3a2a20', 6)}{P('M46 92 Q200 62 354 92 Q360 116 200 112 Q40 116 46 92Z', '#7a5236', LW)}</>}
   </>
@@ -57,7 +57,7 @@ export const PlainProfile: React.FC<{def: CharacterDef; ex: Expr; blink: number;
   );
 };
 export const PlainBack: React.FC<{def: CharacterDef}> = ({def}) => (
-  <><PlainHead def={def} />{def.hair.style !== 'bald' && P('M84 214 Q70 60 200 54 Q330 60 316 214 Q300 244 200 250 Q100 244 84 214Z', INK)}{def.hair.style === 'bun' && hairFront(def).back}</>
+  <><PlainHead def={def.id.startsWith('cook') ? {...def, id: `${def.id}-back`} : def} />{def.hair.style !== 'bald' && P('M84 214 Q70 60 200 54 Q330 60 316 214 Q300 244 200 250 Q100 244 84 214Z', INK)}{def.hair.style === 'bun' && hairFront(def).back}</>
 );
 
 // ---------- contact: put a hand exactly on a point (D-117: hands touch what they use) ----------
