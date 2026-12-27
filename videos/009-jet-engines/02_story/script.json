@@ -1,6 +1,6 @@
 {
  "video": "009-jet-engines",
- "version": 1,
+ "version": 5,
  "locked": false,
  "sections": [
   {
@@ -39,12 +39,12 @@
        "tone": "hook",
        "thought": false,
        "relaunch": false,
-       "text": "This plane is four years old. And it's being taken apart for parts.",
+       "text": "This plane is four years old. They're taking it apart for parts.",
        "facts": [
         "F039"
        ],
        "keywords": [],
-       "words": 13
+       "words": 12
       }
      ]
     },
@@ -62,11 +62,11 @@
      "hook": true,
      "show": [
       {
-       "text": "the Salesman pulls a cloth off the Engine; it blinks; its counter drops into the red; he smiles even wider",
+       "text": "the camera slides under the wing; the Salesman pulls a cloth off the Engine; it blinks; its counter drops into the red; he smiles even wider",
        "facts": []
       },
       {
-       "text": "behind him a safe door opens: \"$8.9 billion · GE, commercial engines, 2025\"",
+       "text": "behind him a safe door opens: \"$8.9 billion profit · GE, commercial engines and services, 2025\"",
        "facts": [
         "F009"
        ]
@@ -82,13 +82,13 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Now look at the engine. The company that built it often sells it at a loss, or close to it. On purpose.",
+       "text": "Now look under the wing. Engines like this one are often sold at a loss, or close. On purpose.",
        "facts": [
         "F001",
-        "F003"
+        "F070"
        ],
        "keywords": [],
-       "words": 22
+       "words": 19
       },
       {
        "id": "L01.02.02",
@@ -96,12 +96,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "And yet in 2025, one engine maker, GE, earned almost nine billion dollars in that business.",
+       "text": "And yet in 2025, one engine maker, GE, made almost nine billion dollars of profit in that business.",
        "facts": [
         "F009"
        ],
        "keywords": [],
-       "words": 16
+       "words": 18
       }
      ]
     },
@@ -206,14 +206,14 @@
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
-       "text": "Then somebody put it on a business jet. So how do you sell an engine that keeps needing repairs?",
+       "relaunch": true,
+       "text": "Then somebody put it on a business jet. Now it has to last. And it keeps needing repairs. So how do you sell an engine like that?",
        "facts": [
         "F014",
         "F016"
        ],
        "keywords": [],
-       "words": 19
+       "words": 27
       },
       {
        "id": "L02.01.03",
@@ -221,10 +221,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Before the engine starts, subscribe, right down here!",
+       "text": "Before we open the engine, subscribe, right down here!",
        "facts": [],
        "keywords": [],
-       "words": 8
+       "words": 9
       }
      ]
     },
@@ -256,10 +256,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Think about your car. It breaks down. You pay the garage. It breaks down again. You pay again.",
+       "text": "Think about your car. It breaks down. You pay the garage. Every single time.",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 14
       },
       {
        "id": "L02.02.02",
@@ -289,10 +289,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Engines worked the same way. The owner wants an engine that never breaks. The repair shop lives off the ones that do.",
+       "text": "Engines could work the same way. The owner wants an engine that never breaks. The repair shop lives off the ones that do.",
        "facts": [],
        "keywords": [],
-       "words": 22
+       "words": 23
       }
      ]
     },
@@ -349,10 +349,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Same breakdown. But now it hurts the one who can prevent it. So he builds an engine that lasts.",
+       "text": "Same breakdown. But now it hurts the one who can prevent it. Suddenly, he wants an engine that lasts too.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 20
       },
       {
        "id": "L02.03.04",
@@ -360,7 +360,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "They called it Power by the Hour. The customer gets no nasty surprises. And the maker gets something better than a sale: he gets paid for years.",
+       "text": "They called it Power by the Hour. The customer gets fewer nasty surprises. And the maker gets something better than a sale: he gets paid for years.",
        "facts": [
         "F014"
        ],
@@ -431,12 +431,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "That's the job of this little blade. An engine swallows air, squeezes it, and sets fuel on fire in it. The burning gas rushes out and pushes a wheel of blades. That wheel keeps the whole engine turning.",
+       "text": "That's the job of this little blade. An engine swallows air, squeezes it, and sets fuel on fire in it. The burning gas rushes out and pushes a wheel of blades. That wheel keeps the rest of the engine turning.",
        "facts": [
-        "F051"
+        "F080"
        ],
        "keywords": [],
-       "words": 38
+       "words": 40
       },
       {
        "id": "L03.01.03",
@@ -444,20 +444,20 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And the hotter the gas, the less fuel you waste. So engineers kept turning up the oven. Until it went past the point where the blade itself should melt. Two hundred degrees Celsius past it, says Rolls-Royce.",
+       "text": "And the hotter the gas, the less fuel you waste. So engineers kept turning up the oven. Now the blade works two hundred degrees Celsius above the point where it should melt, says Rolls-Royce.",
        "facts": [
         "F074",
         "F025"
        ],
        "keywords": [],
-       "words": 37
+       "words": 34
       },
       {
        "id": "L03.01.04",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "So why isn't it a puddle?",
        "facts": [],
        "keywords": [],
@@ -478,7 +478,7 @@
      "silence_s": 0.5,
      "show": [
       {
-       "text": "a shop with its door wide open in a heatwave; an air curtain above the door; the heat stops at the line; a man steps back and forth across it, delighted",
+       "text": "a shop with its door wide open in a heatwave; an air curtain above the door; most of the heat stays behind the line; a man steps back and forth across it, delighted",
        "facts": []
       },
       {
@@ -504,10 +504,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "First trick. You know those shops that leave the door open in summer? There's a curtain of cool air blowing across the doorway. The heat's right there. It just can't get in.",
+       "text": "First trick. You know those shops that leave the door open in summer? There's a curtain of cool air blowing across the doorway. The heat's right there. And most of it stays out.",
        "facts": [],
        "keywords": [],
-       "words": 32
+       "words": 33
       },
       {
        "id": "L03.02.02",
@@ -541,7 +541,7 @@
     },
     {
      "id": "B03.03",
-     "context": "The sugar cube",
+     "context": "The lump of brown sugar",
      "where": "a café table, then a foundry",
      "who": [
       "NARRATOR",
@@ -557,11 +557,11 @@
        "facts": []
       },
       {
-       "text": "fingers pull on a sugar cube: it comes apart along its grains; next to it, one big clear crystal holds",
+       "text": "fingers pull on a lump of brown sugar: it comes apart along its grains; next to it, one big clear crystal holds",
        "facts": []
       },
       {
-       "text": "liquid metal climbs a tiny corkscrew: a crowd of crystals at the bottom, a single one at the top",
+       "text": "in the mould, the metal sets from the bottom up, through a tiny corkscrew: a crowd of crystals at the bottom, a single one at the top",
        "facts": []
       }
      ],
@@ -589,19 +589,19 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Now look at a sugar cube. It's thousands of tiny crystals, stuck together. Pull on it, and it gives way at the joints. Ordinary metal's built like that too. Heat it, pull on it, and it slowly stretches, joint by joint.",
+       "text": "Now take a lump of brown sugar. It's thousands of tiny crystals, stuck together. Pull on it, and it gives way at the joints. Ordinary metal's built like that too. Heat it, pull on it, and it slowly stretches, joint by joint.",
        "facts": [
         "F053"
        ],
        "keywords": [],
-       "words": 41
+       "words": 42
       },
       {
        "id": "L03.03.03",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "So how do you get rid of weak joints? You get rid of the joints.",
        "facts": [],
        "keywords": [],
@@ -613,14 +613,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "You grow the whole blade as one single crystal. The liquid metal has to climb through a tiny corkscrew, so tight that only one crystal gets through. That one fills the entire mould. No joints. It can last up to nine times longer.",
+       "text": "You grow the whole blade as one single crystal. You pour the metal into a mould, and it sets from the bottom. Crystals grow upwards, side by side. Then they hit a tiny corkscrew, so tight that only one gets through. That one fills the rest of the mould. No joints. It can last up to nine times longer than a blade made of many crystals.",
        "facts": [
         "F027",
         "F055",
         "F054"
        ],
        "keywords": [],
-       "words": 43
+       "words": 66
       }
      ]
     },
@@ -677,10 +677,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "Remember that, because it's worth a fortune. But first, one company forgot to charge for it. And it was the most famous name in the business.",
-       "facts": [],
+       "text": "Remember that, because it's worth a fortune. But first, one company promised an engine at a fixed price, before it knew what it would cost. And it was one of the most famous names in the world.",
+       "facts": [
+        "F017"
+       ],
        "keywords": [],
-       "words": 26
+       "words": 37
       }
      ]
     }
@@ -771,13 +773,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "The price is fixed. Three hundred and fifty thousand pounds each. The commitment is five hundred and forty engines, on time, with penalties if they're late.",
+       "text": "The price is fixed. Three hundred and fifty thousand pounds each. By 1971, the commitment is five hundred and forty engines, on time, with penalties if they're late.",
        "facts": [
         "F017",
         "F023"
        ],
        "keywords": [],
-       "words": 26
+       "words": 28
       },
       {
        "id": "L04.01.05",
@@ -863,12 +865,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "But planes meet birds. So before an engine flies, you fire a dead chicken into it, at high speed.",
+       "text": "But planes meet birds. So before an engine can carry passengers, you fire a dead chicken into it, at high speed.",
        "facts": [
         "F022"
        ],
        "keywords": [],
-       "words": 19
+       "words": 21
       },
       {
        "id": "L05.01.03",
@@ -889,12 +891,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "There's a plan B, in titanium. It's heavier, and it costs more. And that's just one of the problems.",
+       "text": "Plan B, in titanium, is heavier and costs more. And that's just one of the problems.",
        "facts": [
         "F072"
        ],
        "keywords": [],
-       "words": 19
+       "words": 16
       },
       {
        "id": "L05.01.05",
@@ -913,10 +915,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "What killed it was a subtraction.",
+       "text": "What killed it was arithmetic.",
        "facts": [],
        "keywords": [],
-       "words": 6
+       "words": 5
       }
      ]
     }
@@ -924,7 +926,7 @@
   },
   {
    "id": "S06",
-   "title": "F · The subtraction",
+   "title": "F · The arithmetic",
    "blocks": [
     {
      "id": "B06.01",
@@ -940,7 +942,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "flour sacks climb on one side of a scale, the promised price sits on the other; signs on the sacks: \"350\", then \"410 · Nov 1970\", then \"460 · Feb 1971\"; at each sack the Engine's counter sinks deeper into the red",
+       "text": "eggs, butter and sugar pile up on one side of a scale, the promised price sits on the other; signs on the pile: \"350\", then \"410 · estimate, Nov 1970\", then \"about 460 · estimate, Feb 1971\"; at each new sign the Engine's counter sinks deeper into the red",
        "facts": [
         "F017",
         "F069",
@@ -948,12 +950,12 @@
        ]
       },
       {
-       "text": "cakes leave the shop; each one that leaves takes a coin out of the till; the baker runs to close the door",
+       "text": "the baker imagines the cakes leaving the shop, in a thought bubble: each one takes a coin out of the till; he runs to close the door",
        "facts": []
       }
      ],
      "sound": [
-      "sacks landing, coins leaving"
+      "bags landing, coins leaving"
      ],
      "lines": [
       {
@@ -962,15 +964,26 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Do it with me. The baker promised his cake at three hundred and fifty. But flour goes up, and in November 1970, one cake costs him four hundred and ten to make. He's losing sixty on each.",
+       "text": "Do it with me. The baker promised his cake at three hundred and fifty. But the recipe turns out harder than he thought. In November 1970, one cake is expected to cost him four hundred and ten. So how much does he lose on each?",
        "facts": [
         "F069"
        ],
        "keywords": [],
-       "words": 37
+       "words": 45
       },
       {
        "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Sixty.",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L06.01.03",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -983,7 +996,7 @@
        "words": 16
       },
       {
-       "id": "L06.01.03",
+       "id": "L06.01.04",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
@@ -994,7 +1007,7 @@
        "words": 7
       },
       {
-       "id": "L06.01.04",
+       "id": "L06.01.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1009,17 +1022,17 @@
        "words": 33
       },
       {
-       "id": "L06.01.05",
+       "id": "L06.01.06",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And that's a forecast, just for building them. The launch costs come on top: at least a hundred and seventy million.",
+       "text": "And that's a forecast, just for building them. The launch costs come on top, and they're bigger: at least a hundred and seventy million.",
        "facts": [
         "F019"
        ],
        "keywords": [],
-       "words": 21
+       "words": 24
       }
      ]
     },
@@ -1053,12 +1066,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "On the fourth of February, 1971, the board of Rolls-Royce asks for a receiver.",
+       "text": "On the fourth of February, 1971, the board of Rolls-Royce asks for a receiver. That's somebody who takes over when you can't go on.",
        "facts": [
         "F020"
        ],
        "keywords": [],
-       "words": 14
+       "words": 24
       },
       {
        "id": "L06.02.02",
@@ -1074,26 +1087,13 @@
       {
        "id": "L06.02.03",
        "speaker": "NARRATOR",
-       "tone": "calm",
-       "thought": false,
-       "relaunch": false,
-       "text": "The government says it'll take over the essential parts.",
-       "facts": [
-        "F021"
-       ],
-       "keywords": [],
-       "words": 9
-      },
-      {
-       "id": "L06.02.04",
-       "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So selling at a loss can destroy you. Then why does everybody do it today?",
+       "text": "So selling at a loss can destroy you. Then why do engine makers still do it today?",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 17
       }
      ]
     }
@@ -1131,12 +1131,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Here's the first clue. In May 1971, the government wants to save the engine. Lockheed agrees to pay about fifty million pounds more, and drops the penalties.",
+       "text": "Here's the first clue. In May 1971, the government wants to save the engine. Lockheed agrees to pay about fifty million pounds more in all, and drops the penalties.",
        "facts": [
         "F023"
        ],
        "keywords": [],
-       "words": 27
+       "words": 29
       },
       {
        "id": "L07.01.02",
@@ -1209,10 +1209,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "How much will they bring in, somebody asks? He won't say.",
+       "text": "\"How much will they bring in?\" somebody asks. The minister won't say.",
        "facts": [],
        "keywords": [],
-       "words": 11
+       "words": 12
       },
       {
        "id": "L07.02.02",
@@ -1233,12 +1233,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "They come, he explains, a long time after the investment. But he's looking in the right place.",
+       "text": "The money comes, he explains, a long time after the investment. And that's the trap. You lose now, you earn later. Rolls-Royce didn't make it to later.",
        "facts": [
         "F064"
        ],
        "keywords": [],
-       "words": 17
+       "words": 27
       },
       {
        "id": "L07.02.04",
@@ -1246,10 +1246,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "So that's half the answer. The money was never in the sale. It's in everything that comes after.",
+       "text": "So that's half the answer. The money isn't in the sale. It's in everything that comes after.",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 17
       },
       {
        "id": "L07.02.05",
@@ -1300,7 +1300,7 @@
        "facts": []
       },
       {
-       "text": "small label \"Olivier Andriès, chief executive of Safran, July 2026\" on the quote",
+       "text": "small label \"Olivier Andriès, chief executive of Safran, July 2026\" on the quote, the card opens with \"...\"",
        "facts": [
         "F002"
        ]
@@ -1326,10 +1326,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Let's follow one engine. Day one. It's delivered to the plane maker, and it's in the red. Here's the boss of Safran, a French engine maker, talking about it openly:",
+       "text": "Let's follow one engine. Day one. It's delivered to the plane maker, and it's often in the red. Here's the boss of Safran, a French engine maker, talking about it openly:",
        "facts": [],
        "keywords": [],
-       "words": 30
+       "words": 31
       },
       {
        "id": "L08.01.02",
@@ -1350,10 +1350,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "You may own something like that. A cheap printer. And then you meet the price of the ink.",
+       "text": "A shop visit is a big service, in a workshop. That's where the money is. And you may own something like that. A cheap printer. And then you meet the price of the ink.",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 34
       },
       {
        "id": "L08.01.04",
@@ -1361,12 +1361,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "But an engine goes much further. If your printer annoys you, you buy another one. An engine can work for decades. And it has to be looked after the whole time.",
+       "text": "But you can throw a printer away. An engine can work for decades, and it has to be looked after the whole time.",
        "facts": [
         "F063"
        ],
        "keywords": [],
-       "words": 31
+       "words": 23
       }
      ]
     },
@@ -1412,12 +1412,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So, years later, comes the first big visit. The engine leaves the wing. It's taken apart. At one GE workshop, that alone used to take more than two weeks.",
-       "facts": [
-        "F059"
-       ],
+       "text": "So, years later, comes the first big visit. The engine leaves the wing, and it's taken apart.",
+       "facts": [],
        "keywords": [],
-       "words": 29
+       "words": 17
       },
       {
        "id": "L08.02.02",
@@ -1449,20 +1447,20 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "You rebuild it, you test it, and you send the bill. For an older Airbus A320 engine, a full overhaul can easily pass ten million dollars, says a man who rents engines out. And most of the direct cost is parts.",
+       "text": "You rebuild it, you test it, and you send the bill. For an older Airbus A320 engine, a full overhaul can easily pass ten million dollars, says a man who rents engines out. And more than half of the direct cost is parts and materials, one consultancy says.",
        "facts": [
         "F031",
         "F060"
        ],
        "keywords": [],
-       "words": 41
+       "words": 48
       },
       {
        "id": "L08.02.05",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
-       "relaunch": false,
+       "relaunch": true,
        "text": "And who sells the new parts?",
        "facts": [],
        "keywords": [],
@@ -1474,10 +1472,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Very often, the people who sold you the engine at a loss.",
-       "facts": [],
+       "text": "Often, the same people who sold you the engine at a loss, or close to it.",
+       "facts": [
+        "F079"
+       ],
        "keywords": [],
-       "words": 12
+       "words": 16
       }
      ]
     },
@@ -1500,9 +1500,15 @@
        "facts": []
       },
       {
-       "text": "one coin on the left, three on the right; the Engine's counter climbs, hesitates at zero, and turns green; the 1962 taxi meter is still screwed to its side",
+       "text": "one coin on the left, three on the right, small label \"sales, 2025\"",
        "facts": [
         "F067"
+       ]
+      },
+      {
+       "text": "birthday cakes line up, small label \"example\"; at each one the Engine's counter climbs a notch; it hesitates, and turns green after the eleventh; the 1962 taxi meter is still screwed to its side",
+       "facts": [
+        "F014"
        ]
       }
      ],
@@ -1516,12 +1522,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Not always. There are independent workshops, and used parts. But many airlines sign an all-inclusive deal early on, and that leaves the independents less room.",
+       "text": "Not always. There are independent workshops, and used parts. And not everybody pays by the visit. Many airlines sign an all-inclusive deal early on, which leaves the independents less room.",
        "facts": [
         "F062"
        ],
        "keywords": [],
-       "words": 25
+       "words": 30
       },
       {
        "id": "L08.03.02",
@@ -1529,41 +1535,65 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And you know that deal already. It's the taxi meter from 1962. In 2025, Rolls-Royce billed six billion pounds for hours flown.",
+       "text": "You know that deal already. It's the taxi meter from 1962. The airline pays for every hour, and the maker looks after the repairs. If they cost less than the meter brings in, he keeps the difference. In 2025, Rolls-Royce billed six billion pounds for hours flown.",
        "facts": [
         "F014",
         "F013"
        ],
        "keywords": [],
-       "words": 22
+       "words": 47
       },
       {
        "id": "L08.03.03",
        "speaker": "NARRATOR",
-       "tone": "reveal",
+       "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And at GE, for every dollar of new engines and equipment, there were three dollars of services.",
+       "text": "And at GE, for every dollar of new engines and equipment sold, there were three dollars of services.",
        "facts": [
         "F010",
         "F067"
        ],
        "keywords": [],
-       "words": 17
+       "words": 18
       },
       {
        "id": "L08.03.04",
        "speaker": "NARRATOR",
-       "tone": "irony",
+       "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Remember the baker? Same loss on the cake. But this time, he's sold you the plates, the candles, and every birthday for thirty years.",
-       "facts": [],
+       "text": "So let's redo the baker's sum. He still loses a hundred and ten on the wedding cake. But now he does your birthdays too. Say he makes ten on each one. How many birthdays before he's even?",
+       "facts": [
+        "F018"
+       ],
        "keywords": [],
-       "words": 24
+       "words": 37
       },
       {
        "id": "L08.03.05",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Eleven.",
+       "facts": [],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L08.03.06",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And from the twelfth, he's making money. That's when the counter turns green.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L08.03.07",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -1583,19 +1613,23 @@
    "blocks": [
     {
      "id": "B09.01",
-     "context": "The free restaurant",
-     "where": "a beautiful restaurant with no till",
+     "context": "All cakes, no birthdays",
+     "where": "an empty street; the baker's shop, full of guests, on one side",
      "who": [
       "NARRATOR",
       "CH01"
      ],
-     "intent": "the price of entry: billions, then years without profit",
+     "intent": "the price of entry: billions, then years at a loss, with nothing old to pay for it",
      "recon": true,
      "hook": false,
      "silence_s": 1.0,
      "show": [
       {
-       "text": "a chef in black and white builds a palace of a kitchen, then serves a full room; every guest leaves without paying and says \"see you in seven years\"",
+       "text": "a newcomer in black and white builds a palace of a bakery and serves his first wedding cakes; the till empties; he opens his birthday diary: blank pages",
+       "facts": []
+      },
+      {
+       "text": "across the street, the old baker's diary is so full that it won't close",
        "facts": []
       },
       {
@@ -1604,7 +1638,7 @@
       }
      ],
      "sound": [
-      "cutlery, a door, an empty till"
+      "an oven, coins leaving, a blank page turning"
      ],
      "lines": [
       {
@@ -1613,10 +1647,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Because first, you have to open a restaurant and feed people for free.",
+       "text": "Because first, you have to survive the wedding cakes.",
        "facts": [],
        "keywords": [],
-       "words": 13
+       "words": 9
       },
       {
        "id": "L09.01.02",
@@ -1624,13 +1658,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Step one, build the kitchen. A new engine can cost more than ten billion dollars to develop. Step two, serve the meals at a loss, or close to it. Step three, wait. Years.",
+       "text": "Step one, build the bakery. A new engine can cost more than ten billion dollars to develop. Step two, sell the cakes at a loss, or close to it. Step three, wait for the birthdays. Years.",
        "facts": [
         "F043",
         "F001"
        ],
        "keywords": [],
-       "words": 33
+       "words": 36
       },
       {
        "id": "L09.01.03",
@@ -1638,12 +1672,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And one customer won't save you. You need thousands of engines in the air, all coming back for repairs. GE has about fifty thousand. Start today, and you have zero.",
+       "text": "GE has about fifty thousand engines out there, parked ones included. While the new ones lose money, the old ones bring it in. Start today, and you have zero. All cakes, no birthdays.",
        "facts": [
         "F007"
        ],
        "keywords": [],
-       "words": 30
+       "words": 33
       },
       {
        "id": "L09.01.04",
@@ -1651,10 +1685,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "So the loss isn't just generosity. It's also a wall.",
+       "text": "So the loss isn't just a way in. It's also a wall, for whoever comes next.",
        "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 16
       },
       {
        "id": "L09.01.05",
@@ -1662,13 +1696,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "For the most common jets, two makers share the market: Pratt and Whitney, and CFM, which is half GE, half Safran. Even Rolls-Royce has been shut out of that one for fifteen years.",
+       "text": "For the most common jets, two makers share the market: Pratt and Whitney, and CFM, which is half GE, half Safran.",
        "facts": [
         "F040",
         "F041"
        ],
        "keywords": [],
-       "words": 33
+       "words": 21
       }
      ]
     },
@@ -1719,17 +1753,6 @@
       {
        "id": "L09.02.02",
        "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "Imagine buying a car, and your neighbour keeps the key.",
-       "facts": [],
-       "keywords": [],
-       "words": 10
-      },
-      {
-       "id": "L09.02.03",
-       "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
@@ -1742,26 +1765,26 @@
        "words": 27
       },
       {
-       "id": "L09.02.04",
+       "id": "L09.02.03",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Remember the ice cube, the curtain of air, the single crystal? That's the entrance exam. And after that, you still have to lose money for years.",
+       "text": "Remember the ice cube, the curtain of air, the single crystal? That's just the entrance exam. After that come the years of cakes.",
        "facts": [],
        "keywords": [],
-       "words": 26
+       "words": 23
       },
       {
-       "id": "L09.02.05",
+       "id": "L09.02.04",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "So the club looks untouchable. Except its magic meter has one flaw. It runs both ways.",
+       "text": "So the club looks untouchable. Except that sometimes, the bill runs the other way.",
        "facts": [],
        "keywords": [],
-       "words": 16
+       "words": 14
       }
      ]
     }
@@ -1785,7 +1808,7 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "the Salesman sits behind an insurance counter, coins fall in the sun; one drop lands on his desk; he looks up",
+       "text": "the Salesman sits behind an insurance counter, coins fall in the sun, small label \"example\"; one drop lands on his desk; he looks up",
        "facts": []
       }
      ],
@@ -1799,10 +1822,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Think about an insurer. When the sun shines, everybody pays, and nothing happens. Lovely job. Then one night, hail falls on the whole city.",
+       "text": "Think about an insurer. When the sun shines, everybody pays, and nothing happens. Then one night, hail falls on the whole city.",
        "facts": [],
        "keywords": [],
-       "words": 24
+       "words": 22
       },
       {
        "id": "L10.01.02",
@@ -1810,12 +1833,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "An engine maker with a fixed price per hour is a kind of insurer. If one engine breaks, he pays, and the others cover it.",
+       "text": "An engine maker with a fixed price per hour is a kind of insurer. Say a hundred engines pay him one coin each, and a repair costs twenty. One breaks? He pays twenty, and keeps eighty.",
        "facts": [
         "F006"
        ],
        "keywords": [],
-       "words": 25
+       "words": 36
       },
       {
        "id": "L10.01.03",
@@ -1823,7 +1846,18 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "But what if they all have the same problem?",
+       "text": "Now ten break, with the same problem. How much does he owe?",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L10.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Two hundred. And he's still only got a hundred.",
        "facts": [],
        "keywords": [],
        "words": 9
@@ -1832,8 +1866,8 @@
     },
     {
      "id": "B10.02",
-     "context": "Bad flour",
-     "where": "a flour mill that is a metal powder factory, 2023",
+     "context": "Bad powder",
+     "where": "a metal powder workshop, 2023",
      "who": [
       "NARRATOR",
       "CH01",
@@ -1869,12 +1903,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "In 2023, it hails on Pratt and Whitney. Some of its engine parts are made from metal powder, pressed together. A bit like flour.",
+       "text": "In 2023, it hails on Pratt and Whitney. Some of its engine parts are made from pressed metal powder. And some of that powder had a rare flaw, the kind that can turn into a crack.",
        "facts": [
-        "F036"
+        "F036",
+        "F066"
        ],
        "keywords": [],
-       "words": 24
+       "words": 36
       },
       {
        "id": "L10.02.02",
@@ -1882,12 +1917,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "But some of the flour was bad. And a rare flaw in the powder can turn into a crack. You can't see it from outside. So you have to take the engines off the planes, and look.",
-       "facts": [
-        "F066"
-       ],
+       "text": "You can't just glance at it. You have to take the engines off the planes, open them, and look.",
+       "facts": [],
        "keywords": [],
-       "words": 37
+       "words": 19
       },
       {
        "id": "L10.02.03",
@@ -1895,7 +1928,7 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Six to seven hundred extra engines, all heading for the workshops. The expected bill? Six to seven billion dollars.",
+       "text": "Six to seven hundred engines, due in the workshops by 2026. The expected bill? Six to seven billion dollars.",
        "facts": [
         "F036"
        ],
@@ -1908,12 +1941,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And this time, the maker has to compensate the airlines. That's the risk engine makers say they're paid for.",
+       "text": "And this time, the maker has to compensate the airlines. It's not about the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.",
        "facts": [
         "F071"
        ],
        "keywords": [],
-       "words": 19
+       "words": 34
       },
       {
        "id": "L10.02.05",
@@ -1921,10 +1954,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "But money doesn't put a plane back in the sky. For that, you need an engine. And suddenly, there aren't enough.",
-       "facts": [],
+       "text": "But money doesn't put a plane back in the sky. For that, you need an engine. And between the bad powder, engines wearing out too early, and missing parts, there aren't enough.",
+       "facts": [
+        "F082"
+       ],
        "keywords": [],
-       "words": 21
+       "words": 32
       }
      ]
     }
@@ -1957,8 +1992,10 @@
        "facts": []
       },
       {
-       "text": "back in the hangar of the opening: the last worker leaves, the Engine sits alone under the light, astonished; HOLD",
-       "facts": []
+       "text": "back in the hangar of the opening, small label \"former Spirit Airlines jets, 2026\": the last worker leaves, the Engine sits alone under the light, astonished; HOLD",
+       "facts": [
+        "F039"
+       ]
       }
      ],
      "sound": [
@@ -1984,16 +2021,27 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "So airlines rent. Two hundred thousand dollars a month, for one engine. And one trade magazine worked out something absurd. On some of these jets, the two engines could be worth more than the whole plane, ready to fly.",
+       "text": "So airlines rent. Two hundred thousand dollars a month, for one engine. And on some of these jets, one trade magazine reported, the two engines could be worth more than the whole plane, ready to fly.",
        "facts": [
         "F038",
         "F037"
        ],
        "keywords": [],
-       "words": 39
+       "words": 36
       },
       {
        "id": "L11.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "How can two parts be worth more than the whole? Because other planes are parked, waiting for exactly those two engines.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L11.01.04",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -2004,7 +2052,7 @@
        "words": 10
       },
       {
-       "id": "L11.01.04",
+       "id": "L11.01.05",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -2015,32 +2063,34 @@
        "words": 4
       },
       {
-       "id": "L11.01.05",
+       "id": "L11.01.06",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "That's the world our four-year-old plane landed in. Parts are so scarce that a nearly new jet can be worth more in pieces.",
+       "text": "That's the world our four-year-old plane landed in. Parts of every kind are so scarce that a nearly new jet can be worth more in pieces.",
        "facts": [
         "F039",
         "F077"
        ],
        "keywords": [],
-       "words": 23
+       "words": 26
       },
       {
-       "id": "L11.01.06",
+       "id": "L11.01.07",
        "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Think about that. The thing they sell at a loss can be worth more than the plane it came with.",
-       "facts": [],
+       "text": "So the two engines they sold at a loss, or close to it, can end up worth more than the plane they came with.",
+       "facts": [
+        "F037"
+       ],
        "keywords": [],
-       "words": 20
+       "words": 24
       },
       {
-       "id": "L11.01.07",
+       "id": "L11.01.08",
        "speaker": "NARRATOR",
        "tone": "tension",
        "thought": false,
@@ -2109,12 +2159,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "June 2026, Rio. The airlines meet, and their spokesman has a message for the engine makers:",
+       "text": "June 2026, Rio. The airlines meet, and the head of their association has a message for the engine makers:",
        "facts": [
         "F034"
        ],
        "keywords": [],
-       "words": 16
+       "words": 19
       },
       {
        "id": "L12.01.02",
@@ -2135,12 +2185,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Look at six big American operations. From 2019 to 2025, they flew about ten percent more hours. Their engine spending went up about sixty-eight percent. The data doesn't say why.",
+       "text": "At six big American airline operations, from 2019 to 2025, hours flown went up about ten percent. Engine spending, about sixty-eight. The data doesn't say why.",
        "facts": [
         "F032"
        ],
        "keywords": [],
-       "words": 30
+       "words": 26
       },
       {
        "id": "L12.01.04",
@@ -2148,10 +2198,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "Did the makers use the shortage to charge more? Somebody asks the boss of United.",
+       "text": "Do the makers have too much power over prices? And are they using the shortage to charge more? Somebody asks the boss of United. He's a customer, so he's not neutral.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 31
       },
       {
        "id": "L12.01.05",
@@ -2172,12 +2222,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "The makers see it differently. GE's boss says the prices reflect the huge investment it takes. And remember the restaurant: they fed everybody for years before the first paid meal.",
+       "text": "The makers see it differently. GE's boss says the prices reflect the huge investment it takes.",
        "facts": [
         "F035"
        ],
        "keywords": [],
-       "words": 30
+       "words": 16
       },
       {
        "id": "L12.01.07",
@@ -2185,10 +2235,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So, robbery, or a late bill? While they argue, somebody else has smelled the ink.",
+       "text": "So, robbery, or a late bill? While they argue, somebody else wants a slice of the cake.",
        "facts": [],
        "keywords": [],
-       "words": 15
+       "words": 17
       }
      ]
     }
@@ -2196,7 +2246,7 @@
   },
   {
    "id": "S13",
-   "title": "M · Everybody wants the ink",
+   "title": "M · Everybody wants a slice",
    "blocks": [
     {
      "id": "B13.01",
@@ -2217,7 +2267,7 @@
        "facts": []
       },
       {
-       "text": "small labels \"Lars Wagner, Airbus, July 2026\" and \"Chris Calio, RTX, July 2026\"",
+       "text": "small labels \"Lars Wagner, head of commercial aircraft, Airbus, July 2026\" and \"Chris Calio, RTX, July 2026\"",
        "facts": [
         "F049",
         "F050"
@@ -2240,14 +2290,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "July 2026. Airbus gets paid when it delivers the plane. Then it watches the engine earn money for thirty or forty years. And its boss sees, quote:",
+       "text": "July 2026. Airbus gets paid when it delivers the plane. Then it watches the engine earn money for thirty or forty years. And the head of its airliner business sees, quote:",
        "facts": [
         "F049",
         "F005",
         "F078"
        ],
        "keywords": [],
-       "words": 27
+       "words": 31
       },
       {
        "id": "L13.01.02",
@@ -2279,12 +2329,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And the group behind Pratt and Whitney, after its storm, says the next engine will need a different model too.",
+       "text": "And the group behind Pratt and Whitney wants a different model too, but its own. It seems to want more of the money upfront.",
        "facts": [
         "F050"
        ],
        "keywords": [],
-       "words": 20
+       "words": 24
       },
       {
        "id": "L13.01.05",
@@ -2292,10 +2342,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So maybe the counter won't always start in the red. But today, it does. So let's settle the bill.",
+       "text": "So the counter may not always start in the red. Today, it often does. Let's settle the bill.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 18
       }
      ]
     }
@@ -2320,7 +2370,7 @@
      "silence_s": 1.5,
      "show": [
       {
-       "text": "the Engine between its two lives: on the left, 1971, the lights off; on the right, today, the counter climbing to green; the same red number at the start, unreadable, on both sides",
+       "text": "the Engine between its two lives: on the left, 1971, the lights off; on the right, today, the counter climbing to green; both counters start in the red, with no number",
        "facts": [
         "F020"
        ]
@@ -2347,10 +2397,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Because the loss is the price of the ticket in. The engine takes its place on the wing. Then the airlines pay it back, hour after hour, repair after repair.",
+       "text": "Because that's how you get your meter on the wing. Then it turns for decades, and it pays back the loss, hour after hour, repair after repair.",
        "facts": [],
        "keywords": [],
-       "words": 30
+       "words": 27
       },
       {
        "id": "L14.01.03",
@@ -2358,10 +2408,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And do you pay, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.",
+       "text": "Who pays? The airlines. And when a storm hits, the maker. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.",
        "facts": [],
        "keywords": [],
-       "words": 26
+       "words": 35
       },
       {
        "id": "L14.01.04",
@@ -2369,13 +2419,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "In 1971, the loss was a surprise, and it brought down Rolls-Royce. Today, the loss is in the plan.",
+       "text": "In 1971, the loss wasn't in the plan, and it helped bring down Rolls-Royce, long before the money could come back. Today, the loss is in the plan. And so is the wait.",
        "facts": [
         "F018",
         "F020"
        ],
        "keywords": [],
-       "words": 19
+       "words": 33
       }
      ]
     },
@@ -2419,13 +2469,14 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And the engine that ruined it? They finished it. It flew. And it became the start of a whole family, the Trent. The blade in the oven, the ice cube? That's a Trent.",
+       "text": "And that engine, the one from 1971? They finished it. It flew. And it became the start of a whole family, the Trent. The blade in the oven, the ice cube? That's a Trent.",
        "facts": [
+        "F020",
         "F065",
         "F025"
        ],
        "keywords": [],
-       "words": 33
+       "words": 34
       },
       {
        "id": "L14.02.02",
@@ -2477,9 +2528,9 @@
   }
  ],
  "stats": {
-  "words": 2413,
+  "words": 2624,
   "dialogue_share": 0.0,
-  "est_duration_s": 935.875,
+  "est_duration_s": 1015.0,
   "wpm_used": 160
  }
 }

@@ -1,6 +1,6 @@
 {
  "video": "009-jet-engines",
- "version": 2,
+ "version": 3,
  "sources": [
   {
    "id": "SRC01",
@@ -1126,7 +1126,7 @@
    "risk": "normal",
    "wording": "the air is only cool next to the gas; 'cooler air'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -1142,7 +1142,7 @@
    "risk": "normal",
    "wording": "encyclopedia; same principle in SRC24",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -1151,14 +1151,14 @@
    "value": null,
    "unit": null,
    "as_of": "2026-12-27",
-   "quote": "insidious life limiter",
+   "quote": "grain boundaries",
    "source": "SRC26",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "'creep'; the brochure explains the grain boundaries in the same passage",
+   "wording": "the blade starts to deform as the grain boundaries weaken (text in columns in the copy)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F054",
@@ -1174,7 +1174,7 @@
    "risk": "normal",
    "wording": "'as much as nine times', against creep and thermal fatigue, compared to multi-grain parts",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F055",
@@ -1190,7 +1190,7 @@
    "risk": "normal",
    "wording": "'only one crystal gets through'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F056",
@@ -1206,7 +1206,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F057",
@@ -1222,12 +1222,12 @@
    "risk": "normal",
    "wording": "attribute to Rolls-Royce, brochure for schools, about 2014: 'Rolls-Royce once said'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F058",
    "type": "fact",
-   "claim": "Some parts have a fixed life counted in flights and must then be replaced, typically after 15,000 to 20,000 flights for the hot core; for a single-aisle plane that is about 5 to 7 years",
+   "claim": "Some parts have a fixed life counted in flights and must then be replaced, typically after 15,000 to 20,000 flights for high-pressure parts on mature engines; for a single-aisle plane that is typically 5 to 7 years",
    "value": null,
    "unit": null,
    "as_of": "2026-12-27",
@@ -1238,7 +1238,7 @@
    "risk": "normal",
    "wording": "'typically'; mature engines, high-pressure parts; one cycle = one flight",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F059",
@@ -1254,7 +1254,7 @@
    "risk": "normal",
    "wording": "one GE site, wide-body engines",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F060",
@@ -1270,7 +1270,7 @@
    "risk": "normal",
    "wording": "consultancy estimate",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F061",
@@ -1286,7 +1286,7 @@
    "risk": "normal",
    "wording": "'some engines', said by one airline",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F062",
@@ -1302,7 +1302,7 @@
    "risk": "normal",
    "wording": "never say only the maker can repair; CFM expects at least 50% of LEAP visits to go to shops it does not control",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F063",
@@ -1318,7 +1318,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F064",
@@ -1334,7 +1334,7 @@
    "risk": "normal",
    "wording": "real quotes: \"One cannot forecast the return on spares.\" and \"they arise a long time after the initial investment\"",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F065",
@@ -1350,7 +1350,7 @@
    "risk": "normal",
    "wording": "encyclopedia",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F066",
@@ -1366,7 +1366,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F067",
@@ -1377,7 +1377,7 @@
    "as_of": "2026-12-27",
    "quote": null,
    "source": "SRC04",
-   "locator": null,
+   "locator": "computed from F010",
    "status": "verified",
    "risk": "normal",
    "wording": "revenue, not profit",
@@ -1388,7 +1388,7 @@
     ],
     "code": "calc/F067.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F068",
@@ -1399,7 +1399,7 @@
    "as_of": "2026-12-27",
    "quote": null,
    "source": "SRC06",
-   "locator": null,
+   "locator": "computed from F017, F018",
    "status": "verified",
    "risk": "normal",
    "wording": "say 'about sixty million'; forecast",
@@ -1411,7 +1411,7 @@
     ],
     "code": "calc/F068.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F069",
@@ -1427,12 +1427,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F070",
    "type": "fact",
-   "claim": "Manufacturers often discount engines heavily upfront, expecting to recover the investment over years through parts and maintenance",
+   "claim": "Industry executives say manufacturers often discount engines heavily upfront, expecting to recover that investment over years through parts and maintenance",
    "value": null,
    "unit": null,
    "as_of": "2026-12-27",
@@ -1443,12 +1443,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F071",
    "type": "fact",
-   "claim": "Pratt & Whitney had to compensate its customers for the disruption",
+   "claim": "Pratt & Whitney's parent RTX will have to compensate its customers for the disruption (September 2023)",
    "value": null,
    "unit": null,
    "as_of": "2026-12-27",
@@ -1459,7 +1459,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F072",
@@ -1475,7 +1475,7 @@
    "risk": "normal",
    "wording": "encyclopedia",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F073",
@@ -1491,7 +1491,7 @@
    "risk": "normal",
    "wording": "encyclopedia",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F074",
@@ -1507,23 +1507,23 @@
    "risk": "normal",
    "wording": "about 1,650 °C against 1,260 to 1,370 °C",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F075",
    "type": "fact",
-   "claim": "The price increase agreed by Lockheed did not cover all the extra costs; the state was to add support for the first engines",
+   "claim": "In May 1971 the price increase (50 million pounds) did not cover the estimated production costs of the first 555 engines (about 80 million)",
    "value": null,
    "unit": null,
    "as_of": "2026-12-27",
-   "quote": "additional support for initial production engines",
+   "quote": "approximately £80 million",
    "source": "SRC07",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F076",
@@ -1539,7 +1539,7 @@
    "risk": "normal",
    "wording": "light visits do not need it",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F077",
@@ -1555,7 +1555,7 @@
    "risk": "normal",
    "wording": "'can'; the article speaks of all parts, not only engines",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F078",
@@ -1566,6 +1566,54 @@
    "as_of": "2026-07-24",
    "quote": "three to four decades of aftermarket",
    "source": "SRC01",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F079",
+   "type": "fact",
+   "claim": "Airlines depend more on new parts sold by the engine manufacturers now that used parts are scarce",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-27",
+   "quote": "leaving airlines more dependent on new parts from manufacturers",
+   "source": "SRC15",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "'often the same people'; never 'only'",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F080",
+   "type": "fact",
+   "claim": "The turbine takes energy from the hot gas and turns the compressor",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-27",
+   "quote": "energy from the hot flow and turn the",
+   "source": "SRC24",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F082",
+   "type": "fact",
+   "claim": "The engine shortage has several causes: newer engines wearing out early, the powder-metal defect, and a lack of labour, parts and repair capacity",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-27",
+   "quote": "compounded by shortages of labor, parts and repair capacity",
+   "source": "SRC15",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
@@ -1731,6 +1779,26 @@
   {
    "fact": "F046",
    "why": "independent fact-check, 2026-12-26"
+  },
+  {
+   "fact": "F053",
+   "why": "independent fact-check C1, 2026-12-27"
+  },
+  {
+   "fact": "F058",
+   "why": "independent fact-check C1, 2026-12-27"
+  },
+  {
+   "fact": "F070",
+   "why": "independent fact-check C1, 2026-12-27"
+  },
+  {
+   "fact": "F071",
+   "why": "independent fact-check C1, 2026-12-27"
+  },
+  {
+   "fact": "F075",
+   "why": "independent fact-check C1, 2026-12-27"
   }
  ]
 }

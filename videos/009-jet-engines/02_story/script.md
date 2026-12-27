@@ -1,10 +1,10 @@
-# 009-jet-engines — Script v1 (2026-12-27)
+# 009-jet-engines — Script v2 (v1 + fact-check, Braintrust and hook test, 2026-12-27)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on synopsis_fr.md (V2, 2026-12-27), explanations.md (N0004), cast.json, facts.json. The agent wrote the scenes, with Franco's OK. Title: "They Sell Jet Engines at a Loss. On Purpose.", thumbnail N2. -->
 <!-- Voices (D-111, D-138): NARRATOR says everything, characters' lines and the student included (beat "male line" or "student" = its own take, slightly higher). Nobody else speaks. Lines marked "invented" in the beats are never shown as real quotes. -->
 <!-- One image all along: an engine with eyes and its money counter. The counter only shows red or green, never an amount. -->
 <!-- Real bosses are named, not drawn: their lines come with a small source label. Unnamed people = anon(seed), black and white (D-117). -->
-<!-- Picture (D-125 to D-129): calm bodies, one continuous camera, dates and names on objects of the set. PACE in the show lines: lively, settled, or HOLD. 3D passages proposed (D-136): four, 17 s in all, marked "3D". -->
+<!-- Picture (D-125 to D-129): calm bodies, one continuous camera, dates and names on objects of the set. PACE in the show lines: lively, settled, or HOLD. 3D passages proposed (D-136): four, 17 s in all, marked "3D". The baker carries every sum (S04, S06, S08, S09, S12, S14); his numbers after S06 are an example, labelled so. -->
 
 ## S01 · A · The hook
 ### B01.01 · Four years old
@@ -17,7 +17,7 @@
 > beat L01.01.01: 3D passage, 4 s (D-136): the plane comes apart in the air
 > sound: one bolt drops, then a wrench
 
-NARRATOR (hook): This plane is four years old. And it's being taken apart for parts [F039].
+NARRATOR (hook): This plane is four years old. They're taking it apart for parts [F039].
 
 ### B01.02 · Sold at a loss
 > where: the same hangar; the Salesman's stand in front of it
@@ -25,12 +25,12 @@ NARRATOR (hook): This plane is four years old. And it's being taken apart for pa
 > intent: the title's paradox, then the stake in one figure
 > recon: yes
 > hook: yes
-> show: the Salesman pulls a cloth off the Engine; it blinks; its counter drops into the red; he smiles even wider
-> show: behind him a safe door opens: "$8.9 billion · GE, commercial engines, 2025" [F009]
+> show: the camera slides under the wing; the Salesman pulls a cloth off the Engine; it blinks; its counter drops into the red; he smiles even wider
+> show: behind him a safe door opens: "$8.9 billion profit · GE, commercial engines and services, 2025" [F009]
 > sound: cloth, counter ticking down, heavy door
 
-NARRATOR (irony): Now look at the engine. The company that built it often sells it at a loss, or close to it [F001] [F003]. On purpose.
-NARRATOR (reveal): And yet in 2025, one engine maker, GE, earned almost nine billion dollars in that business [F009].
+NARRATOR (irony): Now look under the wing. Engines like this one are often sold at a loss, or close [F001] [F070]. On purpose.
+NARRATOR (reveal): And yet in 2025, one engine maker, GE, made almost nine billion dollars of profit in that business [F009].
 
 ### B01.03 · Three questions
 > where: the same stand
@@ -58,8 +58,8 @@ NARRATOR (question): How does that loss become a fortune? And who ends up paying
 > sound: soft ticks; pop, click
 
 NARRATOR (calm): It starts with an engine that was built to be thrown away. The Viper was made for a target drone [F073]. Its career plan was to get shot at.
-NARRATOR (question): Then somebody put it on a business jet [F014]. So how do you sell an engine that keeps needing repairs [F016]?
-NARRATOR (irony): Before the engine starts, subscribe, right down here!
+NARRATOR (question, relaunch): Then somebody put it on a business jet [F014]. Now it has to last. And it keeps needing repairs [F016]. So how do you sell an engine like that?
+NARRATOR (irony): Before we open the engine, subscribe, right down here!
 
 ### B02.02 · The garage
 > where: a 1962 garage, a car with smoke under the bonnet, then the Viper in its place
@@ -71,10 +71,10 @@ NARRATOR (irony): Before the engine starts, subscribe, right down here!
 > show: a mechanic hums as he writes a bill; the car becomes the Viper; each time it coughs, a coin jumps from the owner's pocket to the garage's till; PACE lively
 > sound: cough, coin, cough, coin
 
-NARRATOR (calm): Think about your car. It breaks down. You pay the garage. It breaks down again. You pay again.
+NARRATOR (calm): Think about your car. It breaks down. You pay the garage. Every single time.
 NARRATOR (question): So who's having a good day when your car breaks down?
 NARRATOR (irony): Not you.
-NARRATOR (calm): Engines worked the same way. The owner wants an engine that never breaks. The repair shop lives off the ones that do.
+NARRATOR (calm): Engines could work the same way. The owner wants an engine that never breaks. The repair shop lives off the ones that do.
 
 ### B02.03 · The taxi
 > where: the same airfield; a taxi meter is screwed onto the Viper
@@ -88,8 +88,8 @@ NARRATOR (calm): Engines worked the same way. The owner wants an engine that nev
 
 NARRATOR (calm): In 1962, its maker tries something else [F014]. It bolts on a taxi meter. The customer pays a fixed price for every hour in the air [F014].
 NARRATOR (calm): Now play it again. The engine flies, the meter turns, the maker gets paid. The engine breaks, the plane stops, and so does the meter. And the repair? That's on the maker.
-NARRATOR (reveal): Same breakdown. But now it hurts the one who can prevent it. So he builds an engine that lasts.
-NARRATOR (calm): They called it Power by the Hour [F014]. The customer gets no nasty surprises. And the maker gets something better than a sale: he gets paid for years.
+NARRATOR (reveal): Same breakdown. But now it hurts the one who can prevent it. Suddenly, he wants an engine that lasts too.
+NARRATOR (calm): They called it Power by the Hour [F014]. The customer gets fewer nasty surprises. And the maker gets something better than a sale: he gets paid for years.
 NARRATOR (question, relaunch): But wait. Why does an engine cost so much to keep alive? For that, we have to go where it's hottest.
 
 ## S03 · C · The ice cube
@@ -105,9 +105,9 @@ NARRATOR (question, relaunch): But wait. Why does an engine cost so much to keep
 > sound: oven door, fire, a timer "ding"
 
 NARRATOR (calm): Put an ice cube in a hot oven. Come back later. It's still an ice cube.
-NARRATOR (calm): That's the job of this little blade. An engine swallows air, squeezes it, and sets fuel on fire in it. The burning gas rushes out and pushes a wheel of blades. That wheel keeps the whole engine turning [F051].
-NARRATOR (calm): And the hotter the gas, the less fuel you waste [F074]. So engineers kept turning up the oven. Until it went past the point where the blade itself should melt. Two hundred degrees Celsius past it, says Rolls-Royce [F025].
-NARRATOR (question): So why isn't it a puddle?
+NARRATOR (calm): That's the job of this little blade. An engine swallows air, squeezes it, and sets fuel on fire in it. The burning gas rushes out and pushes a wheel of blades. That wheel keeps the rest of the engine turning [F080].
+NARRATOR (calm): And the hotter the gas, the less fuel you waste [F074]. So engineers kept turning up the oven. Now the blade works two hundred degrees Celsius above the point where it should melt, says Rolls-Royce [F025].
+NARRATOR (question, relaunch): So why isn't it a puddle?
 
 ### B03.02 · The curtain of air
 > where: a shop door in summer, then the surface of the blade
@@ -116,16 +116,16 @@ NARRATOR (question): So why isn't it a puddle?
 > recon: yes
 > hook: no
 > silence: 0.5
-> show: a shop with its door wide open in a heatwave; an air curtain above the door; the heat stops at the line; a man steps back and forth across it, delighted
+> show: a shop with its door wide open in a heatwave; an air curtain above the door; most of the heat stays behind the line; a man steps back and forth across it, delighted
 > show: blue air climbs inside the blade, comes out of hundreds of holes [F026] and lies flat on the metal; the orange gas slides over it
 > beat L03.02.02: 3D passage, 5 s (D-136): the camera turns around the blade
 > sound: a soft blow of air
 
-NARRATOR (calm): First trick. You know those shops that leave the door open in summer? There's a curtain of cool air blowing across the doorway. The heat's right there. It just can't get in.
+NARRATOR (calm): First trick. You know those shops that leave the door open in summer? There's a curtain of cool air blowing across the doorway. The heat's right there. And most of it stays out.
 NARRATOR (calm): The blade does the same. It's hollow. Cooler air from the front of the engine is pushed inside it, and it escapes through hundreds of tiny holes [F026] [F051]. Outside, it spreads into a thin film [F052].
 NARRATOR (reveal): So the fire never quite touches the metal. It slides over a curtain of air. Add a ceramic coat, like an oven glove [F026], and the ice cube survives.
 
-### B03.03 · The sugar cube
+### B03.03 · The lump of brown sugar
 > where: a café table, then a foundry
 > who: NARRATOR, CH01
 > intent: heat is only half of it; why one crystal is stronger
@@ -133,14 +133,14 @@ NARRATOR (reveal): So the fire never quite touches the metal. It slides over a c
 > hook: no
 > silence: 1.0
 > show: a whole bus hangs from a blade no bigger than a hand; the Engine watches, sweating
-> show: fingers pull on a sugar cube: it comes apart along its grains; next to it, one big clear crystal holds
-> show: liquid metal climbs a tiny corkscrew: a crowd of crystals at the bottom, a single one at the top
+> show: fingers pull on a lump of brown sugar: it comes apart along its grains; next to it, one big clear crystal holds
+> show: in the mould, the metal sets from the bottom up, through a tiny corkscrew: a crowd of crystals at the bottom, a single one at the top
 > sound: sugar crunch, then one clear ring
 
 NARRATOR (tension): But it isn't just hot. It spins more than twelve thousand times a minute, and each blade is pulled outwards with over twelve tons of force [F029]. Picture a bus hanging from something that fits in your palm [F057].
-NARRATOR (calm): Now look at a sugar cube. It's thousands of tiny crystals, stuck together. Pull on it, and it gives way at the joints. Ordinary metal's built like that too. Heat it, pull on it, and it slowly stretches, joint by joint [F053].
-NARRATOR (question): So how do you get rid of weak joints? You get rid of the joints.
-NARRATOR (calm): You grow the whole blade as one single crystal [F027]. The liquid metal has to climb through a tiny corkscrew, so tight that only one crystal gets through [F055]. That one fills the entire mould. No joints. It can last up to nine times longer [F054].
+NARRATOR (calm): Now take a lump of brown sugar. It's thousands of tiny crystals, stuck together. Pull on it, and it gives way at the joints. Ordinary metal's built like that too. Heat it, pull on it, and it slowly stretches, joint by joint [F053].
+NARRATOR (question, relaunch): So how do you get rid of weak joints? You get rid of the joints.
+NARRATOR (calm): You grow the whole blade as one single crystal [F027]. You pour the metal into a mould, and it sets from the bottom. Crystals grow upwards, side by side. Then they hit a tiny corkscrew, so tight that only one gets through [F055]. That one fills the rest of the mould. No joints. It can last up to nine times longer than a blade made of many crystals [F054].
 
 ### B03.04 · Its weight in silver
 > where: a jeweller's scales
@@ -154,7 +154,7 @@ NARRATOR (calm): You grow the whole blade as one single crystal [F027]. The liqu
 
 NARRATOR (irony): Rolls-Royce once said a blade like that is worth twenty times its weight in silver [F057]. And a typical airliner engine has one to two hundred of them [F056].
 NARRATOR (calm): And one day, even they wear out. You won't find a spare at the hardware store.
-NARRATOR (tension, relaunch): Remember that, because it's worth a fortune. But first, one company forgot to charge for it. And it was the most famous name in the business.
+NARRATOR (tension, relaunch): Remember that, because it's worth a fortune. But first, one company promised an engine at a fixed price, before it knew what it would cost [F017]. And it was one of the most famous names in the world.
 
 ## S04 · D · The promise
 ### B04.01 · The baker
@@ -173,7 +173,7 @@ NARRATOR (tension, relaunch): Remember that, because it's worth a fortune. But f
 NARRATOR (calm): Imagine a baker. A huge customer walks in and orders hundreds of wedding cakes. The baker says yes. He fixes the price today. He'll work out the recipe later.
 NARRATOR (irony): You can smell the problem.
 NARRATOR (calm): In 1968, that baker's Rolls-Royce [F017]. It wants America. So it signs with Lockheed, for a giant engine that doesn't exist yet [F017].
-NARRATOR (tension): The price is fixed. Three hundred and fifty thousand pounds each. The commitment is five hundred and forty engines, on time, with penalties if they're late [F017] [F023].
+NARRATOR (tension): The price is fixed. Three hundred and fifty thousand pounds each. By 1971, the commitment is five hundred and forty engines, on time, with penalties if they're late [F017] [F023].
 NARRATOR (question): "And if it costs you more to build?"
 NARRATOR (irony): "Why would it?"
 
@@ -191,13 +191,13 @@ NARRATOR (irony): "Why would it?"
 > sound: rising whine, one dull thud, splinters; then a cluck
 
 NARRATOR (calm): Because this engine's new. Its big front blades aren't metal. They're carbon fibre, and that saves a lot of weight [F072]. On paper, it's brilliant.
-NARRATOR (tension): But planes meet birds. So before an engine flies, you fire a dead chicken into it, at high speed [F022].
+NARRATOR (tension): But planes meet birds. So before an engine can carry passengers, you fire a dead chicken into it, at high speed [F022].
 NARRATOR (reveal): May 1970 [F022]. The fan shatters [F022].
-NARRATOR (calm): There's a plan B, in titanium. It's heavier, and it costs more [F072]. And that's just one of the problems.
+NARRATOR (calm): Plan B, in titanium, is heavier and costs more [F072]. And that's just one of the problems.
 NARRATOR (irony): The chicken didn't kill Rolls-Royce, though. The chicken just made a dent.
-NARRATOR (tension, relaunch): What killed it was a subtraction.
+NARRATOR (tension, relaunch): What killed it was arithmetic.
 
-## S06 · F · The subtraction
+## S06 · F · The arithmetic
 ### B06.01 · Do the sum
 > where: the bakery; a blackboard becomes the price list on the wall
 > who: NARRATOR, CH01
@@ -205,15 +205,16 @@ NARRATOR (tension, relaunch): What killed it was a subtraction.
 > recon: yes
 > hook: no
 > silence: 1.5
-> show: flour sacks climb on one side of a scale, the promised price sits on the other; signs on the sacks: "350" [F017], then "410 · Nov 1970" [F069], then "460 · Feb 1971" [F018]; at each sack the Engine's counter sinks deeper into the red
-> show: cakes leave the shop; each one that leaves takes a coin out of the till; the baker runs to close the door
-> sound: sacks landing, coins leaving
+> show: eggs, butter and sugar pile up on one side of a scale, the promised price sits on the other; signs on the pile: "350" [F017], then "410 · estimate, Nov 1970" [F069], then "about 460 · estimate, Feb 1971" [F018]; at each new sign the Engine's counter sinks deeper into the red
+> show: the baker imagines the cakes leaving the shop, in a thought bubble: each one takes a coin out of the till; he runs to close the door
+> sound: bags landing, coins leaving
 
-NARRATOR (calm): Do it with me. The baker promised his cake at three hundred and fifty. But flour goes up, and in November 1970, one cake costs him four hundred and ten to make [F069]. He's losing sixty on each.
+NARRATOR (calm): Do it with me. The baker promised his cake at three hundred and fifty. But the recipe turns out harder than he thought. In November 1970, one cake is expected to cost him four hundred and ten [F069]. So how much does he lose on each?
+NARRATOR (calm): Sixty.
 NARRATOR (calm): Three months later, it's about four hundred and sixty [F018]. Now he's losing a hundred and ten.
 NARRATOR (irony): So he should sell more cakes, right?
 NARRATOR (reveal): No! Every cake he sells makes it worse. Add the zeros back, and that's a hundred and ten thousand pounds on every engine [F018]. Times five hundred and forty engines. About sixty million pounds [F019] [F068].
-NARRATOR (tension): And that's a forecast, just for building them. The launch costs come on top: at least a hundred and seventy million [F019].
+NARRATOR (tension): And that's a forecast, just for building them. The launch costs come on top, and they're bigger: at least a hundred and seventy million [F019].
 
 ### B06.02 · 4 February 1971
 > where: the bakery at night; then a factory gate
@@ -225,10 +226,9 @@ NARRATOR (tension): And that's a forecast, just for building them. The launch co
 > show: HOLD: the lights go out one by one; a newspaper on the ground: "4 February 1971" [F020]; the Engine alone, its counter black
 > sound: switches, one after the other; silence
 
-NARRATOR (tension): On the fourth of February, 1971, the board of Rolls-Royce asks for a receiver [F020].
+NARRATOR (tension): On the fourth of February, 1971, the board of Rolls-Royce asks for a receiver [F020]. That's somebody who takes over when you can't go on.
 NARRATOR (reveal): Rolls-Royce. The name people use to say "the best". Broken by an order it was proud of.
-NARRATOR (calm): The government says it'll take over the essential parts [F021].
-NARRATOR (question, relaunch): So selling at a loss can destroy you. Then why does everybody do it today?
+NARRATOR (question, relaunch): So selling at a loss can destroy you. Then why do engine makers still do it today?
 
 ## S07 · G · The other side of the scale
 ### B07.01 · Fifty million more
@@ -241,7 +241,7 @@ NARRATOR (question, relaunch): So selling at a loss can destroy you. Then why do
 > show: a Lockheed envoy, black and white, puts a bag on the scale; it moves, not enough; then somebody puts a small box of bolts on it; everybody looks at the box; PACE settled
 > sound: a scale that creaks, one bolt
 
-NARRATOR (calm): Here's the first clue. In May 1971, the government wants to save the engine [F023]. Lockheed agrees to pay about fifty million pounds more, and drops the penalties [F023].
+NARRATOR (calm): Here's the first clue. In May 1971, the government wants to save the engine [F023]. Lockheed agrees to pay about fifty million pounds more in all, and drops the penalties [F023].
 NARRATOR (calm): It helps. It doesn't fill the hole [F075]. But when the minister does his sums, he puts one more thing on the scale [F024].
 NARRATOR (reveal): Spare parts.
 
@@ -258,10 +258,10 @@ NARRATOR (reveal): Spare parts.
 > beat L07.02.05: second call to subscribe (D-135): button, click, the channel picture with +1; 5 s at most, no mascot
 > sound: murmur, a paper; then pop, click
 
-NARRATOR (question): How much will they bring in, somebody asks? He won't say.
+NARRATOR (question): "How much will they bring in?" somebody asks. The minister won't say.
 NARRATOR (calm): "One cannot forecast the return on spares [F064]."
-NARRATOR (calm): They come, he explains, a long time after the investment [F064]. But he's looking in the right place.
-NARRATOR (reveal): So that's half the answer. The money was never in the sale. It's in everything that comes after.
+NARRATOR (calm): The money comes, he explains, a long time after the investment [F064]. And that's the trap. You lose now, you earn later. Rolls-Royce didn't make it to later.
+NARRATOR (reveal): So that's half the answer. The money isn't in the sale. It's in everything that comes after.
 NARRATOR (irony): Still flying with us? Subscribe, so you don't miss the next one.
 NARRATOR (question, relaunch): But how do you turn an accident into a plan?
 
@@ -274,15 +274,15 @@ NARRATOR (question, relaunch): But how do you turn an accident into a plan?
 > hook: no
 > silence: 1.0
 > show: the Salesman hands over the Engine with a ribbon; its counter falls into the red; he opens champagne
-> show: small label "Olivier Andriès, chief executive of Safran, July 2026" on the quote [F002]
+> show: small label "Olivier Andriès, chief executive of Safran, July 2026" on the quote [F002], the card opens with "..."
 > show: a tiny cheap printer; next to it, a cartridge under glass, with a guard
 > beat L08.01.02: CH02 holds up a card with the quote's label; real quote (male line)
 > sound: cork, printer noise
 
-NARRATOR (calm): Let's follow one engine. Day one. It's delivered to the plane maker, and it's in the red. Here's the boss of Safran, a French engine maker, talking about it openly:
+NARRATOR (calm): Let's follow one engine. Day one. It's delivered to the plane maker, and it's often in the red. Here's the boss of Safran, a French engine maker, talking about it openly:
 NARRATOR (calm): "We do that at a loss, and we only make a profit at the time when shop visits come up [F002]."
-NARRATOR (calm): You may own something like that. A cheap printer. And then you meet the price of the ink.
-NARRATOR (tension): But an engine goes much further. If your printer annoys you, you buy another one. An engine can work for decades [F063]. And it has to be looked after the whole time.
+NARRATOR (calm): A shop visit is a big service, in a workshop. That's where the money is. And you may own something like that. A cheap printer. And then you meet the price of the ink.
+NARRATOR (tension): But you can throw a printer away. An engine can work for decades [F063], and it has to be looked after the whole time.
 
 ### B08.02 · Going in for a service
 > where: an engine workshop
@@ -297,12 +297,12 @@ NARRATOR (tension): But an engine goes much further. If your printer annoys you,
 > show: the bill rolls out across the floor to the feet of an airline boss in black and white
 > sound: wheels, clicks, a fridge door, a very long receipt
 
-NARRATOR (calm): So, years later, comes the first big visit. The engine leaves the wing. It's taken apart. At one GE workshop, that alone used to take more than two weeks [F059].
+NARRATOR (calm): So, years later, comes the first big visit. The engine leaves the wing, and it's taken apart.
 NARRATOR (calm): Then you check the parts. The worn ones go. But some go even if they look perfect. They have an expiry date, like yogurt. After fifteen to twenty thousand flights, typically, out they go. On a busy short-haul jet, that's five to seven years [F058].
 NARRATOR (irony): "But it's still good!" No. Not at ten thousand metres.
-NARRATOR (calm): You rebuild it, you test it, and you send the bill. For an older Airbus A320 engine, a full overhaul can easily pass ten million dollars, says a man who rents engines out [F031]. And most of the direct cost is parts [F060].
-NARRATOR (question): And who sells the new parts?
-NARRATOR (reveal): Very often, the people who sold you the engine at a loss.
+NARRATOR (calm): You rebuild it, you test it, and you send the bill. For an older Airbus A320 engine, a full overhaul can easily pass ten million dollars, says a man who rents engines out [F031]. And more than half of the direct cost is parts and materials, one consultancy says [F060].
+NARRATOR (question, relaunch): And who sells the new parts?
+NARRATOR (reveal): Often, the same people who sold you the engine at a loss, or close to it [F079].
 
 ### B08.03 · Three to one
 > where: the workshop, then the sky with thousands of meters turning
@@ -312,32 +312,36 @@ NARRATOR (reveal): Very often, the people who sold you the engine at a loss.
 > hook: no
 > silence: 1.5
 > show: a small independent garage across the street, open; an all-inclusive contract unrolls like a red carpet to the maker's door
-> show: one coin on the left, three on the right [F067]; the Engine's counter climbs, hesitates at zero, and turns green; the 1962 taxi meter is still screwed to its side
+> show: one coin on the left, three on the right, small label "sales, 2025" [F067]
+> show: birthday cakes line up, small label "example"; at each one the Engine's counter climbs a notch; it hesitates, and turns green after the eleventh; the 1962 taxi meter [F014] is still screwed to its side
 > sound: three coins, a rising tick, a clear bell
 
-NARRATOR (calm): Not always. There are independent workshops, and used parts. But many airlines sign an all-inclusive deal early on, and that leaves the independents less room [F062].
-NARRATOR (calm): And you know that deal already. It's the taxi meter from 1962 [F014]. In 2025, Rolls-Royce billed six billion pounds for hours flown [F013].
-NARRATOR (reveal): And at GE, for every dollar of new engines and equipment, there were three dollars of services [F010] [F067].
-NARRATOR (irony): Remember the baker? Same loss on the cake. But this time, he's sold you the plates, the candles, and every birthday for thirty years.
+NARRATOR (calm): Not always. There are independent workshops, and used parts. And not everybody pays by the visit. Many airlines sign an all-inclusive deal early on, which leaves the independents less room [F062].
+NARRATOR (calm): You know that deal already. It's the taxi meter from 1962 [F014]. The airline pays for every hour, and the maker looks after the repairs. If they cost less than the meter brings in, he keeps the difference. In 2025, Rolls-Royce billed six billion pounds for hours flown [F013].
+NARRATOR (calm): And at GE, for every dollar of new engines and equipment sold, there were three dollars of services [F010] [F067].
+NARRATOR (question): So let's redo the baker's sum. He still loses a hundred and ten on the wedding cake [F018]. But now he does your birthdays too. Say he makes ten on each one. How many birthdays before he's even?
+NARRATOR (calm): Eleven.
+NARRATOR (reveal): And from the twelfth, he's making money. That's when the counter turns green.
 NARRATOR (question, relaunch): So if it's that good, why doesn't everybody open a bakery?
 
 ## S09 · I · The club
-### B09.01 · The free restaurant
-> where: a beautiful restaurant with no till
+### B09.01 · All cakes, no birthdays
+> where: an empty street; the baker's shop, full of guests, on one side
 > who: NARRATOR, CH01
-> intent: the price of entry: billions, then years without profit
+> intent: the price of entry: billions, then years at a loss, with nothing old to pay for it
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: a chef in black and white builds a palace of a kitchen, then serves a full room; every guest leaves without paying and says "see you in seven years"
+> show: a newcomer in black and white builds a palace of a bakery and serves his first wedding cakes; the till empties; he opens his birthday diary: blank pages
+> show: across the street, the old baker's diary is so full that it won't close
 > show: three engines with blue, red and gold rings stand at the door like doormen
-> sound: cutlery, a door, an empty till
+> sound: an oven, coins leaving, a blank page turning
 
-NARRATOR (calm): Because first, you have to open a restaurant and feed people for free.
-NARRATOR (calm): Step one, build the kitchen. A new engine can cost more than ten billion dollars to develop [F043]. Step two, serve the meals at a loss, or close to it [F001]. Step three, wait. Years.
-NARRATOR (calm): And one customer won't save you. You need thousands of engines in the air, all coming back for repairs. GE has about fifty thousand [F007]. Start today, and you have zero.
-NARRATOR (reveal): So the loss isn't just generosity. It's also a wall.
-NARRATOR (calm): For the most common jets, two makers share the market: Pratt and Whitney, and CFM, which is half GE, half Safran [F040] [F041]. Even Rolls-Royce has been shut out of that one for fifteen years [F041].
+NARRATOR (calm): Because first, you have to survive the wedding cakes.
+NARRATOR (calm): Step one, build the bakery. A new engine can cost more than ten billion dollars to develop [F043]. Step two, sell the cakes at a loss, or close to it [F001]. Step three, wait for the birthdays. Years.
+NARRATOR (calm): GE has about fifty thousand engines out there, parked ones included [F007]. While the new ones lose money, the old ones bring it in. Start today, and you have zero. All cakes, no birthdays.
+NARRATOR (reveal): So the loss isn't just a way in. It's also a wall, for whoever comes next.
+NARRATOR (calm): For the most common jets, two makers share the market: Pratt and Whitney, and CFM, which is half GE, half Safran [F040] [F041].
 
 ### B09.02 · The plane without its engine
 > where: a runway in Shanghai
@@ -351,10 +355,9 @@ NARRATOR (calm): For the most common jets, two makers share the market: Pratt an
 > sound: a switch, clack; five weeks of silence; clack
 
 NARRATOR (calm): China has built its own airliner, the C919 [F044]. But it only flies with an engine from CFM [F044]. In May 2025, Washington suspended the licences for it [F045]. It lasted about five weeks [F045].
-NARRATOR (irony): Imagine buying a car, and your neighbour keeps the key.
 NARRATOR (calm): So China's making its own. It showed a model in 2011, and hoped to finish in 2016 [F047]. It's still not approved. One source says 2027 or 2028 [F048].
-NARRATOR (question): Remember the ice cube, the curtain of air, the single crystal? That's the entrance exam. And after that, you still have to lose money for years.
-NARRATOR (tension, relaunch): So the club looks untouchable. Except its magic meter has one flaw. It runs both ways.
+NARRATOR (question): Remember the ice cube, the curtain of air, the single crystal? That's just the entrance exam. After that come the years of cakes.
+NARRATOR (tension, relaunch): So the club looks untouchable. Except that sometimes, the bill runs the other way.
 
 ## S10 · J · The storm
 ### B10.01 · The insurer
@@ -364,15 +367,16 @@ NARRATOR (tension, relaunch): So the club looks untouchable. Except its magic me
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: the Salesman sits behind an insurance counter, coins fall in the sun; one drop lands on his desk; he looks up
+> show: the Salesman sits behind an insurance counter, coins fall in the sun, small label "example"; one drop lands on his desk; he looks up
 > sound: birds, then one drop
 
-NARRATOR (calm): Think about an insurer. When the sun shines, everybody pays, and nothing happens. Lovely job. Then one night, hail falls on the whole city.
-NARRATOR (calm): An engine maker with a fixed price per hour is a kind of insurer [F006]. If one engine breaks, he pays, and the others cover it.
-NARRATOR (question): But what if they all have the same problem?
+NARRATOR (calm): Think about an insurer. When the sun shines, everybody pays, and nothing happens. Then one night, hail falls on the whole city.
+NARRATOR (calm): An engine maker with a fixed price per hour is a kind of insurer [F006]. Say a hundred engines pay him one coin each, and a repair costs twenty. One breaks? He pays twenty, and keeps eighty.
+NARRATOR (question): Now ten break, with the same problem. How much does he owe?
+NARRATOR (reveal): Two hundred. And he's still only got a hundred.
 
-### B10.02 · Bad flour
-> where: a flour mill that is a metal powder factory, 2023
+### B10.02 · Bad powder
+> where: a metal powder workshop, 2023
 > who: NARRATOR, CH01, CH02
 > intent: the defect, step by step; this time the maker pays
 > recon: yes
@@ -383,11 +387,11 @@ NARRATOR (question): But what if they all have the same problem?
 > show: label "$6–7 billion · estimate, September 2023" [F036]
 > sound: soft powder, a press, one small crack
 
-NARRATOR (tension): In 2023, it hails on Pratt and Whitney [F036]. Some of its engine parts are made from metal powder, pressed together. A bit like flour.
-NARRATOR (calm): But some of the flour was bad. And a rare flaw in the powder can turn into a crack [F066]. You can't see it from outside. So you have to take the engines off the planes, and look.
-NARRATOR (reveal): Six to seven hundred extra engines, all heading for the workshops [F036]. The expected bill? Six to seven billion dollars [F036].
-NARRATOR (calm): And this time, the maker has to compensate the airlines [F071]. That's the risk engine makers say they're paid for.
-NARRATOR (tension, relaunch): But money doesn't put a plane back in the sky. For that, you need an engine. And suddenly, there aren't enough.
+NARRATOR (tension): In 2023, it hails on Pratt and Whitney [F036]. Some of its engine parts are made from pressed metal powder. And some of that powder had a rare flaw, the kind that can turn into a crack [F066].
+NARRATOR (calm): You can't just glance at it. You have to take the engines off the planes, open them, and look.
+NARRATOR (reveal): Six to seven hundred engines, due in the workshops by 2026 [F036]. The expected bill? Six to seven billion dollars [F036].
+NARRATOR (calm): And this time, the maker has to compensate the airlines [F071]. It's not about the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.
+NARRATOR (tension, relaunch): But money doesn't put a plane back in the sky. For that, you need an engine. And between the bad powder, engines wearing out too early, and missing parts, there aren't enough [F082].
 
 ## S11 · K · Back to the hangar
 ### B11.01 · Worth more than the plane
@@ -399,15 +403,16 @@ NARRATOR (tension, relaunch): But money doesn't put a plane back in the sky. For
 > silence: 2.0
 > show: planes sit in a waiting room with a ticket number; under each wing, an empty hook; the calendar sheds its pages
 > show: an auction: on the left, a whole plane; on the right, two engines on a velvet cushion; the hammer falls on the right; PACE lively
-> show: back in the hangar of the opening: the last worker leaves, the Engine sits alone under the light, astonished; HOLD
+> show: back in the hangar of the opening, small label "former Spirit Airlines jets, 2026" [F039]: the last worker leaves, the Engine sits alone under the light, astonished; HOLD
 > sound: ticket machine, auction hammer, footsteps
 
 NARRATOR (calm): Some of these engines can spend two to three hundred days in the workshop, one airline says [F061]. Meanwhile, the plane sits there. A very expensive greenhouse.
-NARRATOR (tension): So airlines rent. Two hundred thousand dollars a month, for one engine [F038]. And one trade magazine worked out something absurd. On some of these jets, the two engines could be worth more than the whole plane, ready to fly [F037].
+NARRATOR (tension): So airlines rent. Two hundred thousand dollars a month, for one engine [F038]. And on some of these jets, one trade magazine reported, the two engines could be worth more than the whole plane, ready to fly [F037].
+NARRATOR (calm): How can two parts be worth more than the whole? Because other planes are parked, waiting for exactly those two engines.
 NARRATOR (question): So what do you do with a plane like that?
 NARRATOR (reveal): You take it apart.
-NARRATOR (calm): That's the world our four-year-old plane landed in. Parts are so scarce that a nearly new jet can be worth more in pieces [F039] [F077].
-NARRATOR (irony): Think about that. The thing they sell at a loss can be worth more than the plane it came with.
+NARRATOR (calm): That's the world our four-year-old plane landed in. Parts of every kind are so scarce that a nearly new jet can be worth more in pieces [F039] [F077].
+NARRATOR (irony): So the two engines they sold at a loss, or close to it, can end up worth more than the plane they came with [F037].
 NARRATOR (tension, relaunch): So guess who's furious.
 
 ## S12 · L · The bill
@@ -425,15 +430,15 @@ NARRATOR (tension, relaunch): So guess who's furious.
 > beat L12.01.05: a figure seen from behind mimes it; real quote (male line)
 > sound: a crowd, paper, then two dry words
 
-NARRATOR (calm): June 2026, Rio [F034]. The airlines meet, and their spokesman has a message for the engine makers [F034]:
+NARRATOR (calm): June 2026, Rio [F034]. The airlines meet, and the head of their association has a message for the engine makers [F034]:
 NARRATOR (tension): "Stop gouging us [F034]."
-NARRATOR (calm): Look at six big American operations. From 2019 to 2025, they flew about ten percent more hours [F032]. Their engine spending went up about sixty-eight percent [F032]. The data doesn't say why [F032].
-NARRATOR (question): Did the makers use the shortage to charge more? Somebody asks the boss of United.
+NARRATOR (calm): At six big American airline operations, from 2019 to 2025, hours flown went up about ten percent [F032]. Engine spending, about sixty-eight [F032]. The data doesn't say why [F032].
+NARRATOR (question): Do the makers have too much power over prices? And are they using the shortage to charge more? Somebody asks the boss of United. He's a customer, so he's not neutral.
 NARRATOR (irony): "Yes and yes [F033]."
-NARRATOR (calm): The makers see it differently. GE's boss says the prices reflect the huge investment it takes [F035]. And remember the restaurant: they fed everybody for years before the first paid meal.
-NARRATOR (question, relaunch): So, robbery, or a late bill? While they argue, somebody else has smelled the ink.
+NARRATOR (calm): The makers see it differently. GE's boss says the prices reflect the huge investment it takes [F035].
+NARRATOR (question, relaunch): So, robbery, or a late bill? While they argue, somebody else wants a slice of the cake.
 
-## S13 · M · Everybody wants the ink
+## S13 · M · Everybody wants a slice
 ### B13.01 · A place at the table
 > where: the Farnborough air show, July 2026
 > who: NARRATOR, CH01, CH02
@@ -442,15 +447,15 @@ NARRATOR (question, relaunch): So, robbery, or a late bill? While they argue, so
 > hook: no
 > silence: 1.0
 > show: the Salesman eats alone in front of a cake; a black-and-white man with a plane-shaped briefcase pulls up a chair, with his own fork
-> show: small labels "Lars Wagner, Airbus, July 2026" [F049] and "Chris Calio, RTX, July 2026" [F050]
+> show: small labels "Lars Wagner, head of commercial aircraft, Airbus, July 2026" [F049] and "Chris Calio, RTX, July 2026" [F050]
 > beat L13.01.02: a figure seen from behind mimes it; real quote (male line)
 > sound: chair, fork on a plate
 
-NARRATOR (calm): July 2026 [F049]. Airbus gets paid when it delivers the plane [F005]. Then it watches the engine earn money for thirty or forty years [F078]. And its boss sees, quote:
+NARRATOR (calm): July 2026 [F049]. Airbus gets paid when it delivers the plane [F005]. Then it watches the engine earn money for thirty or forty years [F078]. And the head of its airliner business sees, quote:
 NARRATOR (calm): "Probably a once-in-a-lifetime opportunity to rebalance the business model [F049]."
 NARRATOR (irony): That's business talk for: move over, I brought a fork.
-NARRATOR (tension): And the group behind Pratt and Whitney, after its storm, says the next engine will need a different model too [F050].
-NARRATOR (question, relaunch): So maybe the counter won't always start in the red. But today, it does. So let's settle the bill.
+NARRATOR (tension): And the group behind Pratt and Whitney wants a different model too, but its own. It seems to want more of the money upfront [F050].
+NARRATOR (question, relaunch): So the counter may not always start in the red. Today, it often does. Let's settle the bill.
 
 ## S14 · N · The answer
 ### B14.01 · In the plan
@@ -460,13 +465,13 @@ NARRATOR (question, relaunch): So maybe the counter won't always start in the re
 > recon: yes
 > hook: no
 > silence: 1.5
-> show: the Engine between its two lives: on the left, 1971 [F020], the lights off; on the right, today, the counter climbing to green; the same red number at the start, unreadable, on both sides
+> show: the Engine between its two lives: on the left, 1971 [F020], the lights off; on the right, today, the counter climbing to green; both counters start in the red, with no number
 > sound: two meters, one stops, the other goes on
 
 NARRATOR (question): Why sell a jet engine at a loss?
-NARRATOR (reveal): Because the loss is the price of the ticket in. The engine takes its place on the wing. Then the airlines pay it back, hour after hour, repair after repair.
-NARRATOR (calm): And do you pay, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.
-NARRATOR (tension): In 1971, the loss was a surprise, and it brought down Rolls-Royce [F018] [F020]. Today, the loss is in the plan.
+NARRATOR (reveal): Because that's how you get your meter on the wing. Then it turns for decades, and it pays back the loss, hour after hour, repair after repair.
+NARRATOR (calm): Who pays? The airlines. And when a storm hits, the maker. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.
+NARRATOR (tension): In 1971, the loss wasn't in the plan, and it helped bring down Rolls-Royce, long before the money could come back [F018] [F020]. Today, the loss is in the plan. And so is the wait.
 
 ### B14.02 · By the window
 > where: a plane cabin at night, a window, the wing outside
@@ -480,7 +485,7 @@ NARRATOR (tension): In 1971, the loss was a surprise, and it brought down Rolls-
 > beat L14.02.05: third call (D-135): bell, like and share appear together, then each moves in turn; 4 s at most
 > sound: cabin hum, tick, tick, tick
 
-NARRATOR (calm): And the engine that ruined it? They finished it. It flew. And it became the start of a whole family, the Trent [F065]. The blade in the oven, the ice cube? That's a Trent [F025].
+NARRATOR (calm): And that engine, the one from 1971 [F020]? They finished it. It flew. And it became the start of a whole family, the Trent [F065]. The blade in the oven, the ice cube? That's a Trent [F025].
 NARRATOR (reveal): So next time you get the window seat, look at the wing. Somebody may have lost money to put that engine there.
 NARRATOR (irony): Don't feel bad for them. The meter's running.
 NARRATOR (question): If you ran an airline, would you pay by the hour, or by the breakdown? Tell me in the comments.
