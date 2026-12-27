@@ -950,5 +950,110 @@
   "drive_id": "1Vt3y9qMkNsYefTXVF33YVKFY561jEGg5",
   "added": "2026-12-27",
   "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235 and 1237, final_voice.py"
+ },
+ {
+  "path": "00_PUBLISH/009-jet-engines_final.mp4",
+  "sha256": "5b4fdc227bb08bf21fbd65b20437682dd857b5a47a2281c3dc9f71eef63a0570",
+  "drive_id": "1EnhMU46LvzhaVzAtCBA0zORfr37Qoc8d",
+  "added": "2026-12-27",
+  "by": "a009.mjs final + final_mix.py"
+ },
+ {
+  "path": "06_sound/final_en.wav",
+  "sha256": "5a8f271bd3b799bea2f4ea826f610d11bc8e811ad4ae220edb43317993ba6fe7",
+  "drive_id": "18ZP-1psbZrnniLV3XeYCwLOmkJEh5rI6",
+  "added": "2026-12-27",
+  "by": "final_mix.py"
+ },
+ {
+  "path": "06_sound/new/CABIN.mp3",
+  "sha256": "09d5148b025596e4b182b04fb1b97c6add7a1e46224f6a467c7bfa30e469f4f2",
+  "drive_id": "1OUYt7WatpLFAP_jB75HiZ5NF3sn90Xhh",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/CLUCK.mp3",
+  "sha256": "4b715c8d0972058fc5cd898548fa8160c613731f8de5301b9c4ac42fbce92ac9",
+  "drive_id": "1o0-CW2PWiwFb_o3NG7YC2ZBi_JRubABJ",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/CLUCK2.mp3",
+  "sha256": "1fae7cb912471f28204c5e200883f1362a6bf452da4605be5514e24821c0cf19",
+  "drive_id": "1Uimi4kVu-q-U7XC7nptI1oq6MzMgp4Z9",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/HAIL.mp3",
+  "sha256": "375e9029d09728b3f563e83c3598ece2c57098b9630aab0d970d81db579863f5",
+  "drive_id": "1Gy4_Nmc3f_NdENxLXy0jsEOBpwAUMs8X",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/HAILA.mp3",
+  "sha256": "08875b505ac10da36512d1dc8645f21719b4d27f015d2e632fcd66642aeb9bc3",
+  "drive_id": "1BxMbaLowSOSrdSlbCwbBhvo9v-FfQveV",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/HANGAR.mp3",
+  "sha256": "a9f55e7abdfea5a0dcbe4cae926c147e96b5082c6f9309aebe9e579086b40b09",
+  "drive_id": "1jUGP1L0wNZINu4vIHLh6At4uLdKVKzUx",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/JET.mp3",
+  "sha256": "77228d1cf7a4977d317167555840d2b4a38440a901bbc9b6cadb10e2deedf699",
+  "drive_id": "1_b7gR1sBD5eT-7lZmI6EMxonERlLFwqR",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/KITCHEN.mp3",
+  "sha256": "f10bd55ec22fc496c05a35e48028b9538bc2c9d05a0532b4931ad68b7f7292fa",
+  "drive_id": "1KYTTH91riU6-ivutQm5oWHUvAnire1_-",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/PASS.mp3",
+  "sha256": "f08724d7459919f4794be210618d9b284a831cc478e8f30caa73638d624791cc",
+  "drive_id": "1GPzV0l-xxqYTEHE83plIvZlmPX1bwYpl",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/RATCHET.mp3",
+  "sha256": "9c4b32a58173d8f53894632e19ffdcf6e98f349bfcb6fb8ebb2075560c5b4544",
+  "drive_id": "1ZcBW1NP8IvxbRHGmj83KhZGU49FmVlg0",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/THUMP.mp3",
+  "sha256": "d85991979134a32a5a91f6712566c5a70ed47bd7754963d2f856798bd30fa383",
+  "drive_id": "15oWtQFz9XGbElU5MmW7KaPfaemjvFGDC",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/THUNDER.mp3",
+  "sha256": "8036733e48a347e0a36d249f4b783dafaf09d7a69ab3962f43e51ac8c0af796c",
+  "drive_id": "1RZl8waeZcs1SrSgqxjKb2dd05oxWjCdH",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_sound/new/WORKSHOP.mp3",
+  "sha256": "45ccc23fb217e577aeb386a6214c7008b6d1fa44a4904d1a5a19bf52a7ccb92d",
+  "drive_id": "1edg9meAICXufC2JJ2jL0AcIf8tuyn9N2",
+  "added": "2026-12-27",
+  "by": "Freesound CC0, channel/licences.json"
  }
 ]

@@ -9,7 +9,7 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 - Franco's answers (2026-12-20): images by Cloudflare (« utilise cloudflare »), sound heard at V4 only, two tracks (light: animatic not cut; videos up to ≈ 20 min), hook workshop lightened; weekly amended: Sunday ≤ 4 h = full packaging of 6 videos + thumbnail ideas described, thumbnails generated on each video's day.
 
 ## Open points
-- **First Sunday** (2026-12-20, Franco: « sera fait aujourd'hui »): run in a new session (week 2026-W52).
+- **009-jet-engines** (2026-12-27): final film made (15:15), Franco's V4 awaited (`videos/009-jet-engines/HANDOVER.md`).
 - Cloudflare allocation: 5 FLUX.2 images/day free; 3 thumbnails per video day fit it.
 - YouTube Analytics: Franco's steps in `research_notes/youtube_analytics_acces_fr.md` (env names `YT_OAUTH_CLIENT_ID`, `YT_OAUTH_CLIENT_SECRET`, `YT_OAUTH_REFRESH_TOKEN`); then add `wd-yt stats`.
 - Languages: `research_notes/languages_fr.md` (check auto-dubbing on 001/002 first; French dub test on 004; Qwen3-TTS in French untested).

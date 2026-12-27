@@ -2,7 +2,12 @@
  "video": "009-jet-engines",
  "by": "blocks C and D, 2026-12-27",
  "note": "Lines that cite a contested fact without an attribution word in the line itself; each is attributed by its context.",
- "lines": {},
+ "lines": {
+  "July 2026 [F049]. Airbus gets": "F005, F049, F078: Reuters, 24 July 2026; the quote is introduced as a quote",
+  "But it isn't just hot. It spins": "F029: Rolls-Royce's own figures",
+  "The price is fixed. Three hundred": "F017: Hansard, 4 and 8 February 1971",
+  "Here's the first clue. In May 1971": "F023, F024: Hansard, 10 May 1971"
+ },
  "assets": [
   "LIC-BLE-0001",
   "LIC-CTA-0001",

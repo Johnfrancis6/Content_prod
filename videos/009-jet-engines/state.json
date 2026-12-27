@@ -1,19 +1,19 @@
 {
  "video": "009-jet-engines",
- "stage": "block_D_picture",
+ "stage": "block_D_V4",
  "locks": {
   "facts": null,
   "script": 7,
   "audio": 1,
-  "picture": null,
-  "mix": null
+  "picture": 1,
+  "mix": 1
  },
- "waiting_for": "agent: final picture, French track, package (Franco: « continue le process jusqu'a la video finale », N0037)",
+ "waiting_for": "franco: V4 (final film); agent: French track",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-27T10:30:00Z"
+ "updated": "2026-12-27T10:50:00Z"
 }

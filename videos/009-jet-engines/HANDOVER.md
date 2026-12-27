@@ -1,23 +1,25 @@
-# 009-jet-engines — handover (block C, session 2 to start: the voice, 2026-12-27)
+# 009-jet-engines — handover (final film made, V4 is Franco's, 2026-12-27)
 
 ## Franco's words (copy into every handover)
-- Subject « Moteurs d'avion » (N0001); « Valider l'angle » (N0002); « Valider angle et 2 3 5 » (N0003): angle 1 « La même perte », thumbnails N2 (default), N3, N5 with their titles (`07_publish/packaging_fr.md`).
-- « je valide . Mais veille a ce que les explication soient bien elaboree  comme dans ma video avec asml » (N0004): plan and three characters approved, the agent writes the scenes, explanations as developed as in 007.
-- « Valider avec la scène M », to « Valides-tu le script, avec la scène M et les 4 passages en 3D ? »: script v2, hook, scene M and four 3D passages approved; N0004 closed.
+- Subject « Moteurs d'avion » (N0001); « Valider l'angle » (N0002); « Valider angle et 2 3 5 » (N0003): angle 1 « La même perte », thumbnails N2 (default), N3, N5 with their titles.
+- « je valide . Mais veille a ce que les explication soient bien elaboree  comme dans ma video avec asml » (N0004).
+- « Valider avec la scène M », to « Valides-tu le script, avec la scène M et les 4 passages en 3D ? » (N0035, N0036).
+- « continue le process jusqu'a la video finale » (N0037): no stop between the steps. It is not a V3 or V4 approval, nor an approval of the French text.
 
 ## Done
-- 82 facts, 28 sources; F051 to F082 are new (cooling film, single crystal, workshop visit, 1971 details), checked by an independent subagent; copies on Drive.
-- `02_story/script.md` (English, converts without error) and `script_fr.md` (French, same lines). About 16.5 min estimated at 007's measured rate (target 14 to 16; no voice yet).
-- Reviews: `factcheck_C1.md` (34 notes, then a second pass with 6; all applied), `braintrust_C1.md` (14 notes applied, one option left to Franco), `hook_test_C1.md` (passed on v1; the hook changed a little since and was not tested again). Decisions in `notes.json`.
-- `rhythm_map.md` (D-140), `script_changes_fr.md`.
+- English voice: 126 lines, 15:06, Qwen3-TTS seeds 1235 and 1237, Whisper checked; question at 18.2 s. `02_story/rhythm_map.md`.
+- Picture: 14 scenes in code (`system/remotion/src/v009/`, `system/v3/a009.mjs`), three calls, four 3D passages (`06_tests/blender/`); 15:15, E7 pass.
+- Sound: `06_sound/final_mix.py`, 13 new CC0 sounds (LIC-FS-0077 to 0089); -14.3 LUFS, -1.6 dBTP.
+- Package: `07_publish/build.py`, clearance 0 fail; Drive `00_PUBLISH/`.
+- French track (D-111): takes being made; fit, mix and subtitles still to do.
 
 ## Careful
-- The 1971 losses were forecasts; « at or near a loss »; nothing proves what the passenger pays; the counter shows red or green, never an invented amount; the birthday and insurer sums are labelled "example"; invented lines are never shown as real quotes; real bosses are named, not drawn.
-- Independent workshops exist: never say only the maker can repair. The engine shortage has several causes. The Pratt bill is compensation for a defect, not the result of hourly contracts.
+- The 1971 losses were forecasts; « at or near a loss »; nothing proves what the passenger pays; the counter shows red or green, never an amount; birthday and insurer sums labelled "example"; invented lines never shown as real quotes; real bosses named, not drawn.
+- Independent workshops exist; the engine shortage has several causes; the Pratt bill is compensation for a defect.
+- `LIC-GEM-0009` and `LIC-PIX-0002` are still `to_check` (Gemini image terms; tension track page), as on 008.
+- Rendering the picture again needs `system/remotion/public/v3/009-jet-engines/` (git-ignored): voice.wav, `student/` and `profile.png` (from 008's `public_v2.tar` on Drive), 3D frames (made again by `passages.py`, about 30 min).
 
-## Next step (session « 009-jet-engines · C 2 »)
-Card `docs/v3/blocks/C.md` step 2, the voice, with `channel/voices/VOICES.md`.
-1. English narrator from `02_story/script.md` v2, one tone per line; characters' lines and the student slightly higher, each its own take, no pitch shifter (D-138). Nobody else speaks in this script.
-2. Whisper check (E6), regenerate failing lines. Measure the real length (estimate 16.5 min; limit 17.6) and hook times (question before 30 s).
-3. French audio track (D-111): voice text from `script_fr.md`, same length; Franco reviews it before it is voiced.
-4. Change no approved line without asking him. No paid tool without asking him.
+## Next step
+1. Franco watches: `views/V4_review_fr.md`. His remarks, with times, are applied in the scene files; his corrections of the French text mean new takes (`04_audio/fr/`).
+2. After V4: he uploads with `07_publish/upload_guide.md`; check the news that day.
+3. Shorts later, in their own session (D-139).
