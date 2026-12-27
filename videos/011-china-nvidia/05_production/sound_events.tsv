@@ -3,10 +3,15 @@ seconds	scene	sound
 4.16	S01	solder crack
 7.93	S01	bin clang
 13.11	S01	switches row after row
+13.57	S01	plate
+18.98	S01	eyelid
 21.21	S01	panel slides
 23.07	S01	bin pop
+25.80	S02	morning birds
+29.36	S02	soft steps
 30.96	S02	door scrapes
 31.56	S02	table groans
+32.26	S02	eyelid
 38.75	S02	numbers pour
 41.03	S02	burner lights
 43.33	S02	plate pop
@@ -15,56 +20,92 @@ seconds	scene	sound
 50.23	S02	cta pop
 51.73	S02	cta click
 55.68	S02	screws
+57.08	S02	torch
+62.53	S02	torch
 66.39	S02	cloth
 66.99	S02	plate
 69.80	S02	pots
+73.00	S02	plate
 76.69	S02	newspaper
+80.30	S02	plate down
 85.01	S02	trolleys
+90.29	S02	cart creak
 91.91	S02	plate
+95.71	S02	cart creak
 100.19	S02	barrier
 102.33	S02	pop
+104.57	S02	cart creak
 110.49	S02	plate
 113.90	S03	page
 119.12	S03	click
+120.22	S03	butter
 125.50	S03	knob
 127.39	S03	flame whoosh
+131.83	S03	page
 137.07	S03	plate
 141.87	S03	crowd arrives
+145.44	S03	bin lid
 148.96	S03	pan in bin
 153.46	S03	buzzer
 155.38	S03	pencil
+157.38	S03	pencil
+161.35	S03	note
 162.89	S03	footsteps
+166.83	S03	soft steps
 167.75	S03	calendar pages
 169.77	S03	sleeping bag
 173.30	S03	plate pop
+176.37	S03	light switch
+182.45	S03	note
 183.07	S03	footsteps
 184.01	S03	stove hop
+187.04	S03	plate down
 190.12	S03	slow rise
+191.66	S03	stove pops
 194.58	S03	puff of air
 195.50	S03	rewind
 197.50	S03	footsteps
+199.20	S03	small puff
 203.10	S03	puff of air
 205.74	S03	cloth
 206.64	S03	burner lights
+209.42	S03	plate
+213.62	S03	box down
+217.02	S03	page
 220.96	S03	pages
 223.66	S03	empty plate
 226.11	S04	running steps
+229.31	S04	fridge door
 230.83	S04	egg pop
+231.65	S04	soft steps
 232.95	S04	big burner
+237.92	S04	eggs
 242.02	S04	clock ticks
+242.92	S04	note
 245.43	S04	fridge drag
 248.21	S04	stack pop
 249.89	S04	drawers
+251.99	S04	plate
+254.39	S04	note
+258.10	S04	stack pop
 260.64	S04	plate
 261.80	S04	plate
+263.82	S04	plate
 265.68	S04	hammer
 271.23	S04	crowd
+274.15	S04	soft steps
+276.47	S04	plate
 281.11	S04	metal shutter
 283.11	S04	fridge hum
+285.41	S04	drawers
+286.69	S04	plate
+288.81	S04	light switch
+292.61	S04	tool down
 296.53	S04	stamp
 297.87	S04	plate
 303.32	S04	tweezers
 304.34	S04	solder
+306.98	S04	plate
 308.48	S04	stamp
 308.78	S04	barrier
 310.26	S04	car leaves
@@ -72,73 +113,116 @@ seconds	scene	sound
 314.76	S04	solder crack
 319.78	S04	bin clang
 321.98	S04	paper
+326.57	S04	plate
 327.69	S04	price tag
 331.56	S04	restaurant
+333.74	S04	note
 338.79	S04	bubble pop
 340.75	S04	cta pop
 341.90	S04	cta click
 342.55	S04	cta swoosh
 343.25	S04	cta blips
+348.88	S04	bin lid
 349.64	S04	footsteps
 352.88	S05	soft flops
+357.60	S05	peel
 359.72	S05	sizzle
 360.92	S05	bin clang
+362.08	S05	soft flops
 365.88	S05	plates fall
+366.30	S05	plate
+367.44	S05	soft flops
 370.04	S05	plates fall
 374.09	S05	pan flips
+379.11	S05	soft flops
+383.33	S05	cutter
 386.73	S05	crumbs
 388.65	S05	cutter
 391.81	S05	stamp
 394.90	S05	cutter
+396.92	S05	plate
 398.78	S05	ding
+402.63	S05	crumbs
 408.13	S05	shrink
 412.33	S05	wind
+417.51	S05	small puff
 419.95	S05	pop
 422.31	S05	light hum
 425.21	S05	light hum
+430.69	S05	plate
+431.45	S05	plate
 438.16	S05	stove pops
 442.50	S06	stove pops
 445.60	S06	stove pops
+446.86	S06	plate
 449.69	S06	plates
+450.21	S06	plate
 452.55	S06	power hum
+452.78	S06	plate
 454.70	S06	pylon buzz
 461.34	S06	stove pops
 464.71	S06	empty pops
+470.00	S06	chalk
 475.32	S06	chalk
+475.80	S06	plate
+477.40	S06	chalk
+481.32	S06	chalk
 485.88	S06	chalk
 488.09	S06	chalk
 490.58	S06	chalk
 491.66	S06	plates
+493.84	S06	plate
+497.60	S06	plate down
 504.78	S06	cake cut
 509.05	S06	switch off
 511.75	S06	door opens
 515.10	S07	morning birds
 520.39	S07	calendar page
+523.75	S07	slow rise
+526.61	S07	stove nod
 531.45	S07	plates
 535.63	S07	puff of air
+540.11	S07	note
 541.44	S07	crates
+548.36	S07	page
 551.12	S07	pen on paper
+557.13	S07	pen on paper
 561.09	S07	pages
 565.05	S07	pages
 566.27	S07	pages
+568.23	S07	note
 569.17	S07	salt shaker
+570.81	S07	stove hop
 576.11	S07	plate
 578.27	S07	plate
+580.87	S07	stove nod
 586.43	S07	stamp
+587.84	S07	crowd arrives
 593.26	S07	plate
 596.16	S07	plate
+600.93	S07	flame near
+606.44	S07	bubble pop
 613.75	S07	book lands
 616.38	S08	chain
+619.26	S08	plate
 623.72	S08	padlock click
 624.71	S08	pen on paper
+626.43	S08	pen on paper
+629.74	S09	home door
+636.09	S09	empty pops
 636.69	S09	book lands
 639.03	S09	fridge door
 642.77	S09	soft flops
+647.79	S09	eyelid
+649.85	S09	light switch
 652.78	S09	running steps
+655.46	S09	plate
+658.88	S09	far hammer
 662.04	S09	pen on paper
 665.45	S09	pop
 666.15	S09	pop
 667.05	S09	pop
+672.60	S09	far hammer
 676.48	S09	cta pop
 678.09	S09	cta bell
 678.19	S09	cta click

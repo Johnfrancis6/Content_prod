@@ -13,6 +13,8 @@ Film fait seul de A à V4 (D-143) : tu n'as encore rien relu, ni le script, ni l
 
 Mises à jour après la première livraison : NVIDIA et HUAWEI sont maintenant écrits sur les miniatures, comme tu l'avais demandé pour la 008. Les versions sans nom restent dans Drive `07_publish/thumbnails/` (`thumb_N1`, `N3`, `N5`).
 
+Ta remarque sur les sons (27 décembre) est appliquée : 228 effets au lieu de 144, en anglais et en français. Les passages de plus de 6 secondes sans effet passent de 44 à 10 ; rien de nouveau n'apparaît dans ceux qui restent. L'image n'a pas changé.
+
 ## Notes du juge (il a lu, il n'a ni vu ni entendu)
 | | Accroche | Clarté | Rythme | Émotion | Fin |
 |---|---|---|---|---|---|
@@ -38,7 +40,7 @@ Mises à jour après la première livraison : NVIDIA et HUAWEI sont maintenant �
 
 ## Contrôles
 - Une image toutes les 2 s regardée sur tout le film ; aucune image noire ni figée ; 223 plans, 19,5 par minute, aucun défaut au contrôle automatique.
-- -14,3 LUFS, crête -1,7 dBTP après encodage ; `4_tension` absente ; contrôle avant publication : 11 points sur 11.
+- -14,3 LUFS, crête -1,6 dBTP après encodage ; `4_tension` absente ; contrôle avant publication : 11 points sur 11.
 - Voix vérifiées par transcription automatique : **personne n'a encore écouté le film en entier**.
 - Comparaison avec la 009 par un relecteur neuf : mieux sur les plans longs ou vides, mieux aussi sur la lumière, mais inégal.
 

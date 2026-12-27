@@ -26,7 +26,7 @@
    "sound": "IGNITE",
    "layer": "sfx",
    "at": 0.1,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "CLICK.1",
@@ -54,21 +54,35 @@
    "sound": "SWITCH",
    "layer": "sfx",
    "at": 13.11,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.1",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 13.57,
+   "rel_db": -19.0
+  },
+  {
+   "id": "STRETCHS.1",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 18.98,
+   "rel_db": -20.0
   },
   {
    "id": "SLIDE.1",
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 21.21,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "POP.1",
    "sound": "POP",
    "layer": "sfx",
    "at": 23.07,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL.1",
@@ -85,46 +99,67 @@
    "rel_db": -26.0
   },
   {
+   "id": "BIRDS.1",
+   "sound": "BIRDS",
+   "layer": "sfx",
+   "at": 25.8,
+   "rel_db": -23.0
+  },
+  {
+   "id": "STEPS.1",
+   "sound": "STEPS",
+   "layer": "sfx",
+   "at": 29.36,
+   "rel_db": -17.0
+  },
+  {
    "id": "CHAIR.1",
    "sound": "CHAIR",
    "layer": "sfx",
    "at": 30.96,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "STRETCHS.1",
+   "id": "STRETCHS.2",
    "sound": "STRETCHS",
    "layer": "sfx",
    "at": 31.56,
-   "rel_db": -19.0
+   "rel_db": -17.0
+  },
+  {
+   "id": "STRETCHS.3",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 32.26,
+   "rel_db": -20.0
   },
   {
    "id": "KEYS.1",
    "sound": "KEYS",
    "layer": "sfx",
    "at": 38.75,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "IGNITE.2",
    "sound": "IGNITE",
    "layer": "sfx",
    "at": 41.03,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "PLATES.1",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 43.33,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "RATCHET.1",
    "sound": "RATCHET",
    "layer": "sfx",
    "at": 47.3,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "POP.1",
@@ -152,35 +187,63 @@
    "sound": "KEYS",
    "layer": "sfx",
    "at": 55.68,
-   "rel_db": -23.0
+   "rel_db": -21.0
+  },
+  {
+   "id": "SWITCH.2",
+   "sound": "SWITCH",
+   "layer": "sfx",
+   "at": 57.08,
+   "rel_db": -19.0
+  },
+  {
+   "id": "SWITCH.3",
+   "sound": "SWITCH",
+   "layer": "sfx",
+   "at": 62.53,
+   "rel_db": -19.0
   },
   {
    "id": "WHOOSH.1",
    "sound": "WHOOSH",
    "layer": "sfx",
    "at": 66.39,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.1",
+   "id": "PAGE.2",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 66.99,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "LID.1",
    "sound": "LID",
    "layer": "sfx",
    "at": 69.8,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.2",
+   "id": "PAGE.3",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 73.0,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.4",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 76.69,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PLATES.2",
+   "sound": "PLATES",
+   "layer": "sfx",
+   "at": 80.3,
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL_ALT.1",
@@ -201,42 +264,63 @@
    "sound": "ROLL",
    "layer": "sfx",
    "at": 85.01,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.3",
+   "id": "STRETCHS.4",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 90.29,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.5",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 91.91,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "STRETCHS.5",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 95.71,
+   "rel_db": -19.0
   },
   {
    "id": "SLAM.1",
    "sound": "SLAM",
    "layer": "sfx",
    "at": 100.19,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "POP.2",
    "sound": "POP",
    "layer": "sfx",
    "at": 102.33,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.4",
+   "id": "STRETCHS.6",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 104.57,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.6",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 110.49,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.5",
+   "id": "PAGE.7",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 113.9,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL.2",
@@ -260,11 +344,18 @@
    "rel_db": -17.0
   },
   {
-   "id": "SWITCH.2",
+   "id": "DRIP.1",
+   "sound": "DRIP",
+   "layer": "sfx",
+   "at": 120.22,
+   "rel_db": -19.0
+  },
+  {
+   "id": "SWITCH.4",
    "sound": "SWITCH",
    "layer": "sfx",
    "at": 125.5,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "IGNITE.3",
@@ -281,39 +372,60 @@
    "rel_db": -16.0
   },
   {
-   "id": "PAGE.6",
+   "id": "PAGE.8",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 131.83,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.9",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 137.07,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "WALKCROWD.1",
    "sound": "WALKCROWD",
    "layer": "sfx",
    "at": 141.87,
-   "rel_db": -25.0
+   "rel_db": -23.0
+  },
+  {
+   "id": "LID.2",
+   "sound": "LID",
+   "layer": "sfx",
+   "at": 145.44,
+   "rel_db": -19.0
   },
   {
    "id": "TRASH.2",
    "sound": "TRASH",
    "layer": "sfx",
    "at": 148.96,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "BREAKER.1",
    "sound": "BREAKER",
    "layer": "sfx",
    "at": 153.46,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "SCRIBBLE.1",
    "sound": "SCRIBBLE",
    "layer": "sfx",
    "at": 155.38,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "SCRIBBLE.2",
+   "sound": "SCRIBBLE",
+   "layer": "sfx",
+   "at": 157.38,
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL_ALT.2",
@@ -323,32 +435,46 @@
    "rel_db": -16.0
   },
   {
-   "id": "STEPS.1",
+   "id": "PAGE.10",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 161.35,
+   "rel_db": -20.0
+  },
+  {
+   "id": "STEPS.2",
    "sound": "STEPS",
    "layer": "sfx",
    "at": 162.89,
-   "rel_db": -21.0
+   "rel_db": -16.0
   },
   {
-   "id": "PAGE.7",
+   "id": "STEPS.3",
+   "sound": "STEPS",
+   "layer": "sfx",
+   "at": 166.83,
+   "rel_db": -17.0
+  },
+  {
+   "id": "PAGE.11",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 167.75,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "ZIP.1",
    "sound": "ZIP",
    "layer": "sfx",
    "at": 169.77,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PLATES.2",
+   "id": "PLATES.3",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 173.3,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "KITCHEN.2",
@@ -365,29 +491,57 @@
    "rel_db": -16.0
   },
   {
-   "id": "STEPS.2",
+   "id": "SWITCH.5",
+   "sound": "SWITCH",
+   "layer": "sfx",
+   "at": 176.37,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.12",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 182.45,
+   "rel_db": -20.0
+  },
+  {
+   "id": "STEPS.4",
    "sound": "STEPS",
    "layer": "sfx",
    "at": 183.07,
-   "rel_db": -21.0
+   "rel_db": -16.0
   },
   {
-   "id": "LID.2",
+   "id": "LID.3",
    "sound": "LID",
    "layer": "sfx",
    "at": 184.01,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PLATES.4",
+   "sound": "PLATES",
+   "layer": "sfx",
+   "at": 187.04,
+   "rel_db": -19.0
   },
   {
    "id": "STRETCH.1",
    "sound": "STRETCH",
    "layer": "sfx",
    "at": 190.12,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "WIND.1",
-   "sound": "WIND",
+   "id": "POP.3",
+   "sound": "POP",
+   "layer": "sfx",
+   "at": 191.66,
+   "rel_db": -19.0
+  },
+  {
+   "id": "WHOOSH.2",
+   "sound": "WHOOSH",
    "layer": "sfx",
    "at": 194.58,
    "rel_db": -17.0
@@ -397,7 +551,7 @@
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 195.5,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "CALM.1",
@@ -407,32 +561,46 @@
    "rel_db": -16.0
   },
   {
-   "id": "STEPS.3",
+   "id": "STEPS.5",
    "sound": "STEPS",
    "layer": "sfx",
    "at": 197.5,
-   "rel_db": -21.0
+   "rel_db": -16.0
   },
   {
-   "id": "WIND.2",
-   "sound": "WIND",
+   "id": "WHOOSH.3",
+   "sound": "WHOOSH",
+   "layer": "sfx",
+   "at": 199.2,
+   "rel_db": -19.0
+  },
+  {
+   "id": "WHOOSH.4",
+   "sound": "WHOOSH",
    "layer": "sfx",
    "at": 203.1,
    "rel_db": -17.0
   },
   {
-   "id": "WHOOSH.2",
+   "id": "WHOOSH.5",
    "sound": "WHOOSH",
    "layer": "sfx",
    "at": 205.74,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "IGNITE.4",
    "sound": "IGNITE",
    "layer": "sfx",
    "at": 206.64,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.13",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 209.42,
+   "rel_db": -19.0
   },
   {
    "id": "ROOM.2",
@@ -442,6 +610,13 @@
    "rel_db": -26.0
   },
   {
+   "id": "SUITCASE.1",
+   "sound": "SUITCASE",
+   "layer": "sfx",
+   "at": 213.62,
+   "rel_db": -19.0
+  },
+  {
    "id": "POISED.4",
    "sound": "2_poised",
    "layer": "music",
@@ -449,18 +624,25 @@
    "rel_db": -16.0
   },
   {
-   "id": "PAGE.8",
+   "id": "PAGE.14",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 217.02,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.15",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 220.96,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PLATES.3",
+   "id": "PLATES.5",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 223.66,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL.3",
@@ -477,67 +659,116 @@
    "rel_db": -26.0
   },
   {
-   "id": "STEPS.4",
+   "id": "STEPS.6",
    "sound": "STEPS",
    "layer": "sfx",
    "at": 226.11,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "POP.3",
+   "id": "DOOR.1",
+   "sound": "DOOR",
+   "layer": "sfx",
+   "at": 229.31,
+   "rel_db": -19.0
+  },
+  {
+   "id": "POP.4",
    "sound": "POP",
    "layer": "sfx",
    "at": 230.83,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "STEPS.7",
+   "sound": "STEPS",
+   "layer": "sfx",
+   "at": 231.65,
+   "rel_db": -17.0
   },
   {
    "id": "IGNITE.5",
    "sound": "IGNITE",
    "layer": "sfx",
    "at": 232.95,
-   "rel_db": -19.0
+   "rel_db": -17.0
   },
   {
-   "id": "SWITCH.3",
+   "id": "POP.5",
+   "sound": "POP",
+   "layer": "sfx",
+   "at": 237.92,
+   "rel_db": -20.0
+  },
+  {
+   "id": "SWITCH.6",
    "sound": "SWITCH",
    "layer": "sfx",
    "at": 242.02,
-   "rel_db": -23.0
+   "rel_db": -21.0
+  },
+  {
+   "id": "PAGE.16",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 242.92,
+   "rel_db": -20.0
   },
   {
    "id": "ROLL.2",
    "sound": "ROLL",
    "layer": "sfx",
    "at": 245.43,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "POP.4",
+   "id": "POP.6",
    "sound": "POP",
    "layer": "sfx",
    "at": 248.21,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "SLIDE.3",
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 249.89,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.9",
+   "id": "PAGE.17",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 251.99,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.18",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 254.39,
+   "rel_db": -20.0
+  },
+  {
+   "id": "POP.7",
+   "sound": "POP",
+   "layer": "sfx",
+   "at": 258.1,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.19",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 260.64,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.10",
+   "id": "PAGE.20",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 261.8,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "COURT.2",
@@ -547,11 +778,18 @@
    "rel_db": -26.0
   },
   {
+   "id": "PAGE.21",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 263.82,
+   "rel_db": -19.0
+  },
+  {
    "id": "HAMMER.1",
    "sound": "HAMMER",
    "layer": "sfx",
    "at": 265.68,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "ENERGY.1",
@@ -565,7 +803,21 @@
    "sound": "STAMPEDE",
    "layer": "sfx",
    "at": 271.23,
-   "rel_db": -24.0
+   "rel_db": -22.0
+  },
+  {
+   "id": "STEPS.8",
+   "sound": "STEPS",
+   "layer": "sfx",
+   "at": 274.15,
+   "rel_db": -17.0
+  },
+  {
+   "id": "PAGE.22",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 276.47,
+   "rel_db": -19.0
   },
   {
    "id": "ZIP.2",
@@ -593,10 +845,31 @@
    "sound": "FRIDGE",
    "layer": "sfx",
    "at": 283.11,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "BIRDS.1",
+   "id": "SLIDE.4",
+   "sound": "SLIDE",
+   "layer": "sfx",
+   "at": 285.41,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.23",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 286.69,
+   "rel_db": -19.0
+  },
+  {
+   "id": "SWITCH.7",
+   "sound": "SWITCH",
+   "layer": "sfx",
+   "at": 288.81,
+   "rel_db": -19.0
+  },
+  {
+   "id": "BIRDS.2",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 292.11,
@@ -610,18 +883,25 @@
    "rel_db": -16.0
   },
   {
+   "id": "CLICK.3",
+   "sound": "CLICK",
+   "layer": "sfx",
+   "at": 292.61,
+   "rel_db": -19.0
+  },
+  {
    "id": "STAMP.1",
    "sound": "STAMP",
    "layer": "sfx",
    "at": 296.53,
-   "rel_db": -19.0
+   "rel_db": -17.0
   },
   {
-   "id": "PAGE.11",
+   "id": "PAGE.24",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 297.87,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "ROOM.3",
@@ -631,56 +911,63 @@
    "rel_db": -26.0
   },
   {
-   "id": "CLICK.3",
+   "id": "CLICK.4",
    "sound": "CLICK",
    "layer": "sfx",
    "at": 303.32,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "SIZZLE.1",
    "sound": "SIZZLE",
    "layer": "sfx",
    "at": 304.34,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "BIRDS.2",
+   "id": "BIRDS.3",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 305.74,
    "rel_db": -26.0
   },
   {
+   "id": "PAGE.25",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 306.98,
+   "rel_db": -19.0
+  },
+  {
    "id": "STAMP.2",
    "sound": "STAMP",
    "layer": "sfx",
    "at": 308.48,
-   "rel_db": -19.0
+   "rel_db": -17.0
   },
   {
    "id": "SLAM.2",
    "sound": "SLAM",
    "layer": "sfx",
    "at": 308.78,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "ROLL.3",
    "sound": "ROLL",
    "layer": "sfx",
    "at": 310.26,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "IGNITE.6",
    "sound": "IGNITE",
    "layer": "sfx",
    "at": 313.86,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "CLICK.4",
+   "id": "CLICK.5",
    "sound": "CLICK",
    "layer": "sfx",
    "at": 314.76,
@@ -701,11 +988,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "PAGE.12",
+   "id": "PAGE.26",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 321.98,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "POISED.6",
@@ -715,11 +1002,18 @@
    "rel_db": -16.0
   },
   {
+   "id": "PAGE.27",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 326.57,
+   "rel_db": -19.0
+  },
+  {
    "id": "TILL.1",
    "sound": "TILL",
    "layer": "sfx",
    "at": 327.69,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "MURMUR.1",
@@ -729,18 +1023,25 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLATES.4",
+   "id": "PLATES.6",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 331.56,
-   "rel_db": -23.0
+   "rel_db": -21.0
   },
   {
-   "id": "POP.5",
+   "id": "PAGE.28",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 333.74,
+   "rel_db": -20.0
+  },
+  {
+   "id": "POP.8",
    "sound": "POP",
    "layer": "sfx",
    "at": 338.79,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL_ALT.3",
@@ -778,11 +1079,18 @@
    "rel_db": -17.0
   },
   {
-   "id": "STEPS.5",
+   "id": "LID.4",
+   "sound": "LID",
+   "layer": "sfx",
+   "at": 348.88,
+   "rel_db": -19.0
+  },
+  {
+   "id": "STEPS.9",
    "sound": "STEPS",
    "layer": "sfx",
    "at": 349.64,
-   "rel_db": -21.0
+   "rel_db": -16.0
   },
   {
    "id": "KITCHEN.3",
@@ -799,18 +1107,25 @@
    "rel_db": -16.0
   },
   {
-   "id": "PAGE.13",
+   "id": "PAGE.29",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 352.88,
-   "rel_db": -23.0
+   "rel_db": -21.0
+  },
+  {
+   "id": "STRETCHS.7",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 357.6,
+   "rel_db": -19.0
   },
   {
    "id": "SIZZLE.2",
    "sound": "SIZZLE",
    "layer": "sfx",
    "at": 359.72,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "TRASH.4",
@@ -827,25 +1142,53 @@
    "rel_db": -16.0
   },
   {
-   "id": "PLATES.5",
-   "sound": "PLATES",
+   "id": "PAGE.30",
+   "sound": "PAGE",
    "layer": "sfx",
-   "at": 365.88,
+   "at": 362.08,
    "rel_db": -21.0
   },
   {
-   "id": "PLATES.6",
+   "id": "PLATES.7",
+   "sound": "PLATES",
+   "layer": "sfx",
+   "at": 365.88,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.31",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 366.3,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.32",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 367.44,
+   "rel_db": -21.0
+  },
+  {
+   "id": "PLATES.8",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 370.04,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "SIZZLE.3",
    "sound": "SIZZLE",
    "layer": "sfx",
    "at": 374.09,
-   "rel_db": -24.0
+   "rel_db": -22.0
+  },
+  {
+   "id": "PAGE.33",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 379.11,
+   "rel_db": -21.0
   },
   {
    "id": "ROOM.5",
@@ -862,32 +1205,46 @@
    "rel_db": -16.0
   },
   {
-   "id": "POP.6",
+   "id": "SUITCASE.2",
+   "sound": "SUITCASE",
+   "layer": "sfx",
+   "at": 383.33,
+   "rel_db": -19.0
+  },
+  {
+   "id": "POP.9",
    "sound": "POP",
    "layer": "sfx",
    "at": 386.73,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "SUITCASE.1",
+   "id": "SUITCASE.3",
    "sound": "SUITCASE",
    "layer": "sfx",
    "at": 388.65,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "STAMP.3",
    "sound": "STAMP",
    "layer": "sfx",
    "at": 391.81,
-   "rel_db": -19.0
+   "rel_db": -17.0
   },
   {
-   "id": "SUITCASE.2",
+   "id": "SUITCASE.4",
    "sound": "SUITCASE",
    "layer": "sfx",
    "at": 394.9,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.34",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 396.92,
+   "rel_db": -19.0
   },
   {
    "id": "BELL.1",
@@ -904,11 +1261,18 @@
    "rel_db": -26.0
   },
   {
+   "id": "POP.10",
+   "sound": "POP",
+   "layer": "sfx",
+   "at": 402.63,
+   "rel_db": -19.0
+  },
+  {
    "id": "STRETCH.2",
    "sound": "STRETCH",
    "layer": "sfx",
    "at": 408.13,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "CALM.3",
@@ -918,32 +1282,53 @@
    "rel_db": -16.0
   },
   {
-   "id": "WIND.3",
+   "id": "WIND.1",
    "sound": "WIND",
    "layer": "sfx",
    "at": 412.33,
-   "rel_db": -24.0
+   "rel_db": -14.0
   },
   {
-   "id": "POP.7",
+   "id": "WHOOSH.6",
+   "sound": "WHOOSH",
+   "layer": "sfx",
+   "at": 417.51,
+   "rel_db": -19.0
+  },
+  {
+   "id": "POP.11",
    "sound": "POP",
    "layer": "sfx",
    "at": 419.95,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "PING.1",
    "sound": "PING",
    "layer": "sfx",
    "at": 422.31,
-   "rel_db": -23.0
+   "rel_db": -21.0
   },
   {
    "id": "PING.2",
    "sound": "PING",
    "layer": "sfx",
    "at": 425.21,
-   "rel_db": -23.0
+   "rel_db": -21.0
+  },
+  {
+   "id": "PAGE.35",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 430.69,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.36",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 431.45,
+   "rel_db": -19.0
   },
   {
    "id": "ENERGY.2",
@@ -953,11 +1338,11 @@
    "rel_db": -16.0
   },
   {
-   "id": "POP.8",
+   "id": "POP.12",
    "sound": "POP",
    "layer": "sfx",
    "at": 438.16,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "HALL.2",
@@ -967,39 +1352,60 @@
    "rel_db": -26.0
   },
   {
-   "id": "POP.9",
+   "id": "POP.13",
    "sound": "POP",
    "layer": "sfx",
    "at": 442.5,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "POP.10",
+   "id": "POP.14",
    "sound": "POP",
    "layer": "sfx",
    "at": 445.6,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PLATES.7",
+   "id": "PAGE.37",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 446.86,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PLATES.9",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 449.69,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.38",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 450.21,
+   "rel_db": -19.0
   },
   {
    "id": "BREAKER.2",
    "sound": "BREAKER",
    "layer": "sfx",
    "at": 452.55,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.39",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 452.78,
+   "rel_db": -19.0
   },
   {
    "id": "FIREW.1",
    "sound": "FIREW",
    "layer": "sfx",
    "at": 454.7,
-   "rel_db": -25.0
+   "rel_db": -18.0
   },
   {
    "id": "POISED.8",
@@ -1009,53 +1415,81 @@
    "rel_db": -16.0
   },
   {
-   "id": "POP.11",
+   "id": "POP.15",
    "sound": "POP",
    "layer": "sfx",
    "at": 461.34,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "POP.12",
+   "id": "POP.16",
    "sound": "POP",
    "layer": "sfx",
    "at": 464.71,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "SCRATCH.1",
    "sound": "SCRATCH",
    "layer": "sfx",
-   "at": 475.32,
-   "rel_db": -21.0
+   "at": 470.0,
+   "rel_db": -19.0
   },
   {
    "id": "SCRATCH.2",
    "sound": "SCRATCH",
    "layer": "sfx",
-   "at": 485.88,
-   "rel_db": -21.0
+   "at": 475.32,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.40",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 475.8,
+   "rel_db": -19.0
   },
   {
    "id": "SCRATCH.3",
    "sound": "SCRATCH",
    "layer": "sfx",
-   "at": 488.09,
-   "rel_db": -21.0
+   "at": 477.4,
+   "rel_db": -19.0
   },
   {
    "id": "SCRATCH.4",
    "sound": "SCRATCH",
    "layer": "sfx",
-   "at": 490.58,
-   "rel_db": -21.0
+   "at": 481.32,
+   "rel_db": -19.0
   },
   {
-   "id": "PLATES.8",
+   "id": "SCRATCH.5",
+   "sound": "SCRATCH",
+   "layer": "sfx",
+   "at": 485.88,
+   "rel_db": -19.0
+  },
+  {
+   "id": "SCRATCH.6",
+   "sound": "SCRATCH",
+   "layer": "sfx",
+   "at": 488.09,
+   "rel_db": -19.0
+  },
+  {
+   "id": "SCRATCH.7",
+   "sound": "SCRATCH",
+   "layer": "sfx",
+   "at": 490.58,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PLATES.10",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 491.66,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "CALM.4",
@@ -1063,6 +1497,20 @@
    "layer": "music",
    "at": 493.84,
    "rel_db": -16.0
+  },
+  {
+   "id": "PAGE.41",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 493.84,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PLATES.11",
+   "sound": "PLATES",
+   "layer": "sfx",
+   "at": 497.6,
+   "rel_db": -19.0
   },
   {
    "id": "PING.3",
@@ -1076,7 +1524,7 @@
    "sound": "BREAKER",
    "layer": "sfx",
    "at": 509.05,
-   "rel_db": -19.0
+   "rel_db": -17.0
   },
   {
    "id": "POISED.9",
@@ -1086,53 +1534,74 @@
    "rel_db": -16.0
   },
   {
-   "id": "DOOR.1",
+   "id": "DOOR.2",
    "sound": "DOOR",
    "layer": "sfx",
    "at": 511.75,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "BIRDS.3",
+   "id": "BIRDS.4",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 514.8,
    "rel_db": -26.0
   },
   {
-   "id": "BIRDS.4",
+   "id": "BIRDS.5",
    "sound": "BIRDS",
    "layer": "sfx",
    "at": 515.1,
-   "rel_db": -25.0
+   "rel_db": -23.0
   },
   {
-   "id": "PAGE.14",
+   "id": "PAGE.42",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 520.39,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PLATES.9",
+   "id": "STRETCH.3",
+   "sound": "STRETCH",
+   "layer": "sfx",
+   "at": 523.75,
+   "rel_db": -19.0
+  },
+  {
+   "id": "LID.5",
+   "sound": "LID",
+   "layer": "sfx",
+   "at": 526.61,
+   "rel_db": -20.0
+  },
+  {
+   "id": "PLATES.12",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 531.45,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "WIND.4",
-   "sound": "WIND",
+   "id": "WHOOSH.7",
+   "sound": "WHOOSH",
    "layer": "sfx",
    "at": 535.63,
    "rel_db": -17.0
   },
   {
-   "id": "SUITCASE.3",
+   "id": "PAGE.43",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 540.11,
+   "rel_db": -20.0
+  },
+  {
+   "id": "SUITCASE.5",
    "sound": "SUITCASE",
    "layer": "sfx",
    "at": 541.44,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "ROOM.6",
@@ -1142,11 +1611,18 @@
    "rel_db": -26.0
   },
   {
-   "id": "SCRIBBLE.2",
+   "id": "PAGE.44",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 548.36,
+   "rel_db": -19.0
+  },
+  {
+   "id": "SCRIBBLE.3",
    "sound": "SCRIBBLE",
    "layer": "sfx",
    "at": 551.12,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL.5",
@@ -1156,32 +1632,53 @@
    "rel_db": -16.0
   },
   {
-   "id": "PAGE.15",
+   "id": "SCRIBBLE.4",
+   "sound": "SCRIBBLE",
+   "layer": "sfx",
+   "at": 557.13,
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.45",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 561.09,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.16",
+   "id": "PAGE.46",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 565.05,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.17",
+   "id": "PAGE.47",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 566.27,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "PAGE.48",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 568.23,
+   "rel_db": -20.0
   },
   {
    "id": "KEYS.3",
    "sound": "KEYS",
    "layer": "sfx",
    "at": 569.17,
-   "rel_db": -25.0
+   "rel_db": -23.0
+  },
+  {
+   "id": "LID.6",
+   "sound": "LID",
+   "layer": "sfx",
+   "at": 570.81,
+   "rel_db": -19.0
   },
   {
    "id": "PLAYFUL_ALT.5",
@@ -1191,25 +1688,32 @@
    "rel_db": -16.0
   },
   {
-   "id": "PAGE.18",
+   "id": "PAGE.49",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 576.11,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.19",
+   "id": "PAGE.50",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 578.27,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "LID.7",
+   "sound": "LID",
+   "layer": "sfx",
+   "at": 580.87,
+   "rel_db": -20.0
   },
   {
    "id": "STAMP.4",
    "sound": "STAMP",
    "layer": "sfx",
    "at": 586.43,
-   "rel_db": -19.0
+   "rel_db": -17.0
   },
   {
    "id": "MURMUR.2",
@@ -1219,18 +1723,25 @@
    "rel_db": -26.0
   },
   {
-   "id": "PAGE.20",
+   "id": "WALKCROWD.2",
+   "sound": "WALKCROWD",
+   "layer": "sfx",
+   "at": 587.84,
+   "rel_db": -23.0
+  },
+  {
+   "id": "PAGE.51",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 593.26,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.21",
+   "id": "PAGE.52",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 596.16,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "ROOM.7",
@@ -1240,6 +1751,20 @@
    "rel_db": -26.0
   },
   {
+   "id": "IGNITE.7",
+   "sound": "IGNITE",
+   "layer": "sfx",
+   "at": 600.93,
+   "rel_db": -20.0
+  },
+  {
+   "id": "POP.17",
+   "sound": "POP",
+   "layer": "sfx",
+   "at": 606.44,
+   "rel_db": -19.0
+  },
+  {
    "id": "CALM.5",
    "sound": "1_calm",
    "layer": "music",
@@ -1247,11 +1772,11 @@
    "rel_db": -16.0
   },
   {
-   "id": "SUITCASE.4",
+   "id": "SUITCASE.6",
    "sound": "SUITCASE",
    "layer": "sfx",
    "at": 613.75,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
    "id": "HANGAR.4",
@@ -1272,21 +1797,35 @@
    "sound": "KEYS",
    "layer": "sfx",
    "at": 616.38,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "CLICK.5",
+   "id": "PAGE.53",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 619.26,
+   "rel_db": -19.0
+  },
+  {
+   "id": "CLICK.6",
    "sound": "CLICK",
    "layer": "sfx",
    "at": 623.72,
    "rel_db": -17.0
   },
   {
-   "id": "SCRIBBLE.3",
+   "id": "SCRIBBLE.5",
    "sound": "SCRIBBLE",
    "layer": "sfx",
    "at": 624.71,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "SCRIBBLE.6",
+   "sound": "SCRIBBLE",
+   "layer": "sfx",
+   "at": 626.43,
+   "rel_db": -19.0
   },
   {
    "id": "CALM.6",
@@ -1303,25 +1842,53 @@
    "rel_db": -26.0
   },
   {
-   "id": "SUITCASE.5",
+   "id": "DOOR.3",
+   "sound": "DOOR",
+   "layer": "sfx",
+   "at": 629.74,
+   "rel_db": -20.0
+  },
+  {
+   "id": "POP.18",
+   "sound": "POP",
+   "layer": "sfx",
+   "at": 636.09,
+   "rel_db": -19.0
+  },
+  {
+   "id": "SUITCASE.7",
    "sound": "SUITCASE",
    "layer": "sfx",
    "at": 636.69,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "DOOR.2",
+   "id": "DOOR.4",
    "sound": "DOOR",
    "layer": "sfx",
    "at": 639.03,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "PAGE.22",
+   "id": "PAGE.54",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 642.77,
-   "rel_db": -23.0
+   "rel_db": -21.0
+  },
+  {
+   "id": "STRETCHS.8",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 647.79,
+   "rel_db": -20.0
+  },
+  {
+   "id": "SWITCH.8",
+   "sound": "SWITCH",
+   "layer": "sfx",
+   "at": 649.85,
+   "rel_db": -19.0
   },
   {
    "id": "HALL.3",
@@ -1338,46 +1905,67 @@
    "rel_db": -16.0
   },
   {
-   "id": "STEPS.6",
+   "id": "STEPS.10",
    "sound": "STEPS",
    "layer": "sfx",
    "at": 652.78,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "BIRDS.5",
+   "id": "PAGE.55",
+   "sound": "PAGE",
+   "layer": "sfx",
+   "at": 655.46,
+   "rel_db": -19.0
+  },
+  {
+   "id": "BIRDS.6",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 658.48,
    "rel_db": -26.0
   },
   {
-   "id": "SCRIBBLE.4",
+   "id": "HAMMER.2",
+   "sound": "HAMMER",
+   "layer": "sfx",
+   "at": 658.88,
+   "rel_db": -20.0
+  },
+  {
+   "id": "SCRIBBLE.7",
    "sound": "SCRIBBLE",
    "layer": "sfx",
    "at": 662.04,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "POP.13",
+   "id": "POP.19",
    "sound": "POP",
    "layer": "sfx",
    "at": 665.45,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "POP.14",
+   "id": "POP.20",
    "sound": "POP",
    "layer": "sfx",
    "at": 666.15,
-   "rel_db": -21.0
+   "rel_db": -19.0
   },
   {
-   "id": "POP.15",
+   "id": "POP.21",
    "sound": "POP",
    "layer": "sfx",
    "at": 667.05,
-   "rel_db": -21.0
+   "rel_db": -19.0
+  },
+  {
+   "id": "HAMMER.3",
+   "sound": "HAMMER",
+   "layer": "sfx",
+   "at": 672.6,
+   "rel_db": -20.0
   },
   {
    "id": "POP.4",
@@ -1410,7 +1998,7 @@
  ],
  "mp4": {
   "file": "00_PUBLISH/011-china-nvidia_final.mp4",
-  "lufs_integrated": -14.4,
-  "true_peak_dbtp": -1.7
+  "lufs_integrated": -14.3,
+  "true_peak_dbtp": -1.6
  }
 }
