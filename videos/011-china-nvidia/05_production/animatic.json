@@ -1168,18 +1168,18 @@
    "scene": "S02",
    "block": "B02.03",
    "from": 90.289,
-   "to": 90.949,
+   "to": 95.659,
    "cam": {
     "x": 540,
     "y": 700,
     "zoom": 1.45
    },
    "pan": {
-    "x": 567.0487222476243,
-    "y": 678.3610222019006,
-    "zoom": 1.4222424551193074
+    "x": 680,
+    "y": 610,
+    "zoom": 1.5
    },
-   "tempo": "fast",
+   "tempo": "normal",
    "trans": "cut",
    "note": "the queue at the rival shop"
   },
@@ -1187,19 +1187,19 @@
    "id": "031",
    "scene": "S02",
    "block": "B02.03",
-   "from": 90.949,
+   "from": 95.659,
    "to": 97.438,
    "cam": {
-    "x": 900,
-    "y": 640,
-    "zoom": 1.8
+    "x": 880,
+    "y": 720,
+    "zoom": 2
    },
    "pan": {
-    "x": 880,
-    "y": 660,
-    "zoom": 1.95
+    "x": 870,
+    "y": 720,
+    "zoom": 2.15
    },
-   "tempo": "normal",
+   "tempo": "fast",
    "trans": "cut",
    "note": "the queue at the rival shop"
   },
@@ -1710,14 +1710,14 @@
    "from": 169.773,
    "to": 171.228,
    "cam": {
-    "x": 760,
-    "y": 900,
-    "zoom": 1.5
+    "x": 780,
+    "y": 780,
+    "zoom": 1.3
    },
    "pan": {
-    "x": 700,
-    "y": 920,
-    "zoom": 1.7
+    "x": 740,
+    "y": 820,
+    "zoom": 1.42
    },
    "tempo": "fast",
    "trans": "cut",
@@ -1888,30 +1888,10 @@
    "scene": "S03",
    "block": "B03.03",
    "from": 194.327,
-   "to": 195.097,
+   "to": 197.202,
    "cam": {
     "x": 960,
     "y": 760,
-    "zoom": 1.7
-   },
-   "pan": {
-    "x": 960,
-    "y": 818.3674821402542,
-    "zoom": 1.942734113772693
-   },
-   "tempo": "fast",
-   "trans": "cut",
-   "note": "a giant souffle; one stove lets go"
-  },
-  {
-   "id": "067",
-   "scene": "S03",
-   "block": "B03.03",
-   "from": 195.097,
-   "to": 197.202,
-   "cam": {
-    "x": 560,
-    "y": 700,
     "zoom": 1.6
    },
    "pan": {
@@ -1924,7 +1904,7 @@
    "note": "a giant souffle; one stove lets go"
   },
   {
-   "id": "068",
+   "id": "067",
    "scene": "S03",
    "block": "B03.03",
    "from": 197.202,
@@ -1944,7 +1924,7 @@
    "note": "months in front of the glass (HOLD) (HOLD)"
   },
   {
-   "id": "069",
+   "id": "068",
    "scene": "S03",
    "block": "B03.03",
    "from": 199.322,
@@ -1964,7 +1944,7 @@
    "note": "months in front of the glass (HOLD) (HOLD)"
   },
   {
-   "id": "070",
+   "id": "069",
    "scene": "S03",
    "block": "B03.03",
    "from": 200.642,
@@ -1984,7 +1964,7 @@
    "note": "months in front of the glass (HOLD) (HOLD)"
   },
   {
-   "id": "071",
+   "id": "070",
    "scene": "S03",
    "block": "B03.03",
    "from": 204.377,
@@ -2004,7 +1984,7 @@
    "note": "back to the green stove"
   },
   {
-   "id": "072",
+   "id": "071",
    "scene": "S03",
    "block": "B03.03",
    "from": 207.017,
@@ -2024,7 +2004,7 @@
    "note": "back to the green stove"
   },
   {
-   "id": "073",
+   "id": "072",
    "scene": "S03",
    "block": "B03.03",
    "from": 209.167,
@@ -2035,16 +2015,16 @@
     "zoom": 1.45
    },
    "pan": {
-    "x": 440,
-    "y": 720,
-    "zoom": 1.9
+    "x": 460,
+    "y": 700,
+    "zoom": 1.6
    },
    "tempo": "normal",
    "trans": "cut",
    "note": "back to the green stove"
   },
   {
-   "id": "074",
+   "id": "073",
    "scene": "S03",
    "block": "B03.03",
    "from": 213.417,
@@ -2064,7 +2044,7 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "075",
+   "id": "074",
    "scene": "S03",
    "block": "B03.03",
    "from": 216.777,
@@ -2084,7 +2064,7 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "076",
+   "id": "075",
    "scene": "S03",
    "block": "B03.03",
    "from": 219.757,
@@ -2104,7 +2084,7 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "077",
+   "id": "076",
    "scene": "S03",
    "block": "B03.03",
    "from": 222.367,
@@ -2124,7 +2104,7 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "078",
+   "id": "077",
    "scene": "S04",
    "block": "B04.01",
    "from": 225.509,
@@ -2144,7 +2124,7 @@
    "note": "one egg at a time"
   },
   {
-   "id": "079",
+   "id": "078",
    "scene": "S04",
    "block": "B04.01",
    "from": 228.639,
@@ -2164,7 +2144,7 @@
    "note": "one egg at a time"
   },
   {
-   "id": "080",
+   "id": "079",
    "scene": "S04",
    "block": "B04.01",
    "from": 230.149,
@@ -2184,7 +2164,7 @@
    "note": "one egg at a time"
   },
   {
-   "id": "081",
+   "id": "080",
    "scene": "S04",
    "block": "B04.01",
    "from": 232.698,
@@ -2204,7 +2184,7 @@
    "note": "the stove cooks air"
   },
   {
-   "id": "082",
+   "id": "081",
    "scene": "S04",
    "block": "B04.01",
    "from": 235.298,
@@ -2224,7 +2204,7 @@
    "note": "the stove cooks air"
   },
   {
-   "id": "083",
+   "id": "082",
    "scene": "S04",
    "block": "B04.01",
    "from": 236.718,
@@ -2244,7 +2224,7 @@
    "note": "numbers arrive one by one"
   },
   {
-   "id": "084",
+   "id": "083",
    "scene": "S04",
    "block": "B04.01",
    "from": 240.978,
@@ -2264,7 +2244,7 @@
    "note": "numbers arrive one by one"
   },
   {
-   "id": "085",
+   "id": "084",
    "scene": "S04",
    "block": "B04.01",
    "from": 242.638,
@@ -2284,7 +2264,7 @@
    "note": "numbers arrive one by one"
   },
   {
-   "id": "086",
+   "id": "085",
    "scene": "S04",
    "block": "B04.01",
    "from": 244.904,
@@ -2304,7 +2284,7 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "087",
+   "id": "086",
    "scene": "S04",
    "block": "B04.01",
    "from": 247.994,
@@ -2324,7 +2304,7 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "088",
+   "id": "087",
    "scene": "S04",
    "block": "B04.01",
    "from": 249.594,
@@ -2344,7 +2324,7 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "089",
+   "id": "088",
    "scene": "S04",
    "block": "B04.01",
    "from": 251.794,
@@ -2364,7 +2344,7 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "090",
+   "id": "089",
    "scene": "S04",
    "block": "B04.01",
    "from": 257.849,
@@ -2384,7 +2364,7 @@
    "note": "three makers"
   },
   {
-   "id": "091",
+   "id": "090",
    "scene": "S04",
    "block": "B04.01",
    "from": 261.449,
@@ -2404,7 +2384,7 @@
    "note": "three makers"
   },
   {
-   "id": "092",
+   "id": "091",
    "scene": "S04",
    "block": "B04.02",
    "from": 263.284,
@@ -2424,7 +2404,7 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "093",
+   "id": "092",
    "scene": "S04",
    "block": "B04.02",
    "from": 266.224,
@@ -2444,7 +2424,7 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "094",
+   "id": "093",
    "scene": "S04",
    "block": "B04.02",
    "from": 268.194,
@@ -2464,7 +2444,7 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "095",
+   "id": "094",
    "scene": "S04",
    "block": "B04.02",
    "from": 270.98,
@@ -2484,7 +2464,7 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "096",
+   "id": "095",
    "scene": "S04",
    "block": "B04.02",
    "from": 273.703,
@@ -2504,7 +2484,7 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "097",
+   "id": "096",
    "scene": "S04",
    "block": "B04.02",
    "from": 280.963,
@@ -2524,7 +2504,7 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "098",
+   "id": "097",
    "scene": "S04",
    "block": "B04.02",
    "from": 282.812,
@@ -2544,7 +2524,7 @@
    "note": "the shelves empty"
   },
   {
-   "id": "099",
+   "id": "098",
    "scene": "S04",
    "block": "B04.02",
    "from": 285.772,
@@ -2564,7 +2544,7 @@
    "note": "the shelves empty"
   },
   {
-   "id": "100",
+   "id": "099",
    "scene": "S04",
    "block": "B04.02",
    "from": 288.912,
@@ -2584,7 +2564,7 @@
    "note": "the shelves empty"
   },
   {
-   "id": "101",
+   "id": "100",
    "scene": "S04",
    "block": "B04.03",
    "from": 292.056,
@@ -2604,7 +2584,7 @@
    "note": "the inspector looks at the wrong part"
   },
   {
-   "id": "102",
+   "id": "101",
    "scene": "S04",
    "block": "B04.03",
    "from": 295.026,
@@ -2624,7 +2604,7 @@
    "note": "the inspector looks at the wrong part"
   },
   {
-   "id": "103",
+   "id": "102",
    "scene": "S04",
    "block": "B04.03",
    "from": 297.106,
@@ -2644,7 +2624,7 @@
    "note": "the inspector looks at the wrong part"
   },
   {
-   "id": "104",
+   "id": "103",
    "scene": "S04",
    "block": "B04.03",
    "from": 299.03,
@@ -2655,16 +2635,16 @@
     "zoom": 1.4
    },
    "pan": {
-    "x": 1400,
+    "x": 1420,
     "y": 700,
-    "zoom": 1.75
+    "zoom": 1.7
    },
    "tempo": "normal",
    "trans": "cut",
    "note": "the best memory on a bad processor"
   },
   {
-   "id": "105",
+   "id": "104",
    "scene": "S04",
    "block": "B04.03",
    "from": 302.93,
@@ -2684,7 +2664,7 @@
    "note": "the best memory on a bad processor"
   },
   {
-   "id": "106",
+   "id": "105",
    "scene": "S04",
    "block": "B04.03",
    "from": 305.792,
@@ -2704,7 +2684,7 @@
    "note": "a terrible stove? off you go"
   },
   {
-   "id": "107",
+   "id": "106",
    "scene": "S04",
    "block": "B04.03",
    "from": 308.382,
@@ -2724,7 +2704,7 @@
    "note": "a terrible stove? off you go"
   },
   {
-   "id": "108",
+   "id": "107",
    "scene": "S04",
    "block": "B04.03",
    "from": 310.062,
@@ -2744,7 +2724,7 @@
    "note": "a terrible stove? off you go"
   },
   {
-   "id": "109",
+   "id": "108",
    "scene": "S04",
    "block": "B04.03",
    "from": 313.142,
@@ -2764,7 +2744,7 @@
    "note": "the hook again, now understood"
   },
   {
-   "id": "110",
+   "id": "109",
    "scene": "S04",
    "block": "B04.03",
    "from": 314.662,
@@ -2784,7 +2764,7 @@
    "note": "the hook again, now understood"
   },
   {
-   "id": "111",
+   "id": "110",
    "scene": "S04",
    "block": "B04.03",
    "from": 318.372,
@@ -2804,7 +2784,7 @@
    "note": "the hook again, now understood"
   },
   {
-   "id": "112",
+   "id": "111",
    "scene": "S04",
    "block": "B04.03",
    "from": 320.784,
@@ -2824,7 +2804,7 @@
    "note": "wrapping paper"
   },
   {
-   "id": "113",
+   "id": "112",
    "scene": "S04",
    "block": "B04.03",
    "from": 324.439,
@@ -2844,7 +2824,7 @@
    "note": "four thousand dollars"
   },
   {
-   "id": "114",
+   "id": "113",
    "scene": "S04",
    "block": "B04.03",
    "from": 327.639,
@@ -2864,7 +2844,7 @@
    "note": "four thousand dollars"
   },
   {
-   "id": "115",
+   "id": "114",
    "scene": "S04",
    "block": "B04.04",
    "from": 331.156,
@@ -2884,7 +2864,7 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "116",
+   "id": "115",
    "scene": "S04",
    "block": "B04.04",
    "from": 336.648,
@@ -2904,7 +2884,7 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "117",
+   "id": "116",
    "scene": "S04",
    "block": "B04.04",
    "from": 338.198,
@@ -2924,7 +2904,7 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "118",
+   "id": "117",
    "scene": "S04",
    "block": "B04.04",
    "from": 340.246,
@@ -2944,7 +2924,7 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "119",
+   "id": "118",
    "scene": "S04",
    "block": "B04.04",
    "from": 345.362,
@@ -2964,7 +2944,7 @@
    "note": "towers in the bin"
   },
   {
-   "id": "120",
+   "id": "119",
    "scene": "S04",
    "block": "B04.04",
    "from": 349.442,
@@ -2984,7 +2964,7 @@
    "note": "towers in the bin"
   },
   {
-   "id": "121",
+   "id": "120",
    "scene": "S05",
    "block": "B05.01",
    "from": 351.26,
@@ -3004,7 +2984,7 @@
    "note": "the stack and the burnt one"
   },
   {
-   "id": "122",
+   "id": "121",
    "scene": "S05",
    "block": "B05.01",
    "from": 354.44,
@@ -3024,7 +3004,7 @@
    "note": "the stack and the burnt one"
   },
   {
-   "id": "123",
+   "id": "122",
    "scene": "S05",
    "block": "B05.01",
    "from": 357.5,
@@ -3044,47 +3024,27 @@
    "note": "the stack and the burnt one"
   },
   {
-   "id": "124",
+   "id": "123",
    "scene": "S05",
    "block": "B05.01",
    "from": 359.57,
-   "to": 360.17,
+   "to": 361.926,
    "cam": {
     "x": 900,
     "y": 720,
     "zoom": 2.3
    },
    "pan": {
-    "x": 900,
-    "y": 700,
-    "zoom": 2.4
-   },
-   "tempo": "fast",
-   "trans": "cut",
-   "note": "the stack and the burnt one"
-  },
-  {
-   "id": "125",
-   "scene": "S05",
-   "block": "B05.01",
-   "from": 360.17,
-   "to": 361.926,
-   "cam": {
-    "x": 1140,
-    "y": 660,
-    "zoom": 1.2
-   },
-   "pan": {
     "x": 1460,
     "y": 760,
     "zoom": 1.7
    },
-   "tempo": "fast",
+   "tempo": "normal",
    "trans": "cut",
    "note": "the stack and the burnt one"
   },
   {
-   "id": "126",
+   "id": "124",
    "scene": "S05",
    "block": "B05.01",
    "from": 361.926,
@@ -3104,7 +3064,7 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "127",
+   "id": "125",
    "scene": "S05",
    "block": "B05.01",
    "from": 365.676,
@@ -3124,7 +3084,7 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "128",
+   "id": "126",
    "scene": "S05",
    "block": "B05.01",
    "from": 367.392,
@@ -3144,7 +3104,7 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "129",
+   "id": "127",
    "scene": "S05",
    "block": "B05.01",
    "from": 369.842,
@@ -3164,7 +3124,7 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "130",
+   "id": "128",
    "scene": "S05",
    "block": "B05.01",
    "from": 373.841,
@@ -3184,7 +3144,7 @@
    "note": "years of practice"
   },
   {
-   "id": "131",
+   "id": "129",
    "scene": "S05",
    "block": "B05.01",
    "from": 377.191,
@@ -3204,7 +3164,7 @@
    "note": "years of practice"
   },
   {
-   "id": "132",
+   "id": "130",
    "scene": "S05",
    "block": "B05.02",
    "from": 380.931,
@@ -3224,7 +3184,7 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "133",
+   "id": "131",
    "scene": "S05",
    "block": "B05.02",
    "from": 385.987,
@@ -3244,11 +3204,11 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "134",
+   "id": "132",
    "scene": "S05",
    "block": "B05.02",
    "from": 388.247,
-   "to": 391.657,
+   "to": 392.609,
    "cam": {
     "x": 960,
     "y": 560,
@@ -3257,34 +3217,14 @@
    "pan": {
     "x": 960,
     "y": 540,
-    "zoom": 1.25
+    "zoom": 1.65
    },
    "tempo": "normal",
    "trans": "cut",
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "135",
-   "scene": "S05",
-   "block": "B05.02",
-   "from": 391.657,
-   "to": 392.609,
-   "cam": {
-    "x": 960,
-    "y": 540,
-    "zoom": 1.55
-   },
-   "pan": {
-    "x": 960,
-    "y": 540,
-    "zoom": 1.7
-   },
-   "tempo": "fast",
-   "trans": "cut",
-   "note": "four giants, five crumbs; twenty small ones"
-  },
-  {
-   "id": "136",
+   "id": "133",
    "scene": "S05",
    "block": "B05.02",
    "from": 392.609,
@@ -3304,7 +3244,7 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "137",
+   "id": "134",
    "scene": "S05",
    "block": "B05.02",
    "from": 396.719,
@@ -3324,7 +3264,7 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "138",
+   "id": "135",
    "scene": "S05",
    "block": "B05.02",
    "from": 399.903,
@@ -3344,7 +3284,7 @@
    "note": "crumbs in the factory, a smaller stove"
   },
   {
-   "id": "139",
+   "id": "136",
    "scene": "S05",
    "block": "B05.02",
    "from": 403.183,
@@ -3364,7 +3304,7 @@
    "note": "crumbs in the factory, a smaller stove"
   },
   {
-   "id": "140",
+   "id": "137",
    "scene": "S05",
    "block": "B05.02",
    "from": 406.743,
@@ -3384,7 +3324,7 @@
    "note": "crumbs in the factory, a smaller stove"
   },
   {
-   "id": "141",
+   "id": "138",
    "scene": "S05",
    "block": "B05.03",
    "from": 411.239,
@@ -3404,7 +3344,7 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "142",
+   "id": "139",
    "scene": "S05",
    "block": "B05.03",
    "from": 414.099,
@@ -3424,7 +3364,7 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "143",
+   "id": "140",
    "scene": "S05",
    "block": "B05.03",
    "from": 417.359,
@@ -3444,7 +3384,7 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "144",
+   "id": "141",
    "scene": "S05",
    "block": "B05.03",
    "from": 418.649,
@@ -3464,7 +3404,7 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "145",
+   "id": "142",
    "scene": "S05",
    "block": "B05.03",
    "from": 421.459,
@@ -3484,7 +3424,7 @@
    "note": "fine lines and thick lines"
   },
   {
-   "id": "146",
+   "id": "143",
    "scene": "S05",
    "block": "B05.03",
    "from": 425.059,
@@ -3504,7 +3444,7 @@
    "note": "fine lines and thick lines"
   },
   {
-   "id": "147",
+   "id": "144",
    "scene": "S05",
    "block": "B05.03",
    "from": 427.919,
@@ -3524,7 +3464,7 @@
    "note": "fine lines and thick lines"
   },
   {
-   "id": "148",
+   "id": "145",
    "scene": "S05",
    "block": "B05.03",
    "from": 432.931,
@@ -3544,7 +3484,7 @@
    "note": "then use more of them"
   },
   {
-   "id": "149",
+   "id": "146",
    "scene": "S05",
    "block": "B05.03",
    "from": 436.831,
@@ -3564,7 +3504,7 @@
    "note": "then use more of them"
   },
   {
-   "id": "150",
+   "id": "147",
    "scene": "S05",
    "block": "B05.03",
    "from": 437.851,
@@ -3584,7 +3524,7 @@
    "note": "then use more of them"
   },
   {
-   "id": "151",
+   "id": "148",
    "scene": "S06",
    "block": "B06.01",
    "from": 439.48,
@@ -3604,7 +3544,7 @@
    "note": "384 against 72"
   },
   {
-   "id": "152",
+   "id": "149",
    "scene": "S06",
    "block": "B06.01",
    "from": 441.11,
@@ -3624,7 +3564,7 @@
    "note": "384 against 72"
   },
   {
-   "id": "153",
+   "id": "150",
    "scene": "S06",
    "block": "B06.01",
    "from": 445.8,
@@ -3644,7 +3584,7 @@
    "note": "384 against 72"
   },
   {
-   "id": "154",
+   "id": "151",
    "scene": "S06",
    "block": "B06.01",
    "from": 448.018,
@@ -3664,7 +3604,7 @@
    "note": "two stacks of plates"
   },
   {
-   "id": "155",
+   "id": "152",
    "scene": "S06",
    "block": "B06.01",
    "from": 452.345,
@@ -3684,7 +3624,7 @@
    "note": "four times the electricity"
   },
   {
-   "id": "156",
+   "id": "153",
    "scene": "S06",
    "block": "B06.01",
    "from": 454.555,
@@ -3704,7 +3644,7 @@
    "note": "four times the electricity"
   },
   {
-   "id": "157",
+   "id": "154",
    "scene": "S06",
    "block": "B06.01",
    "from": 457.095,
@@ -3724,7 +3664,7 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "158",
+   "id": "155",
    "scene": "S06",
    "block": "B06.01",
    "from": 458.835,
@@ -3744,7 +3684,7 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "159",
+   "id": "156",
    "scene": "S06",
    "block": "B06.01",
    "from": 463.475,
@@ -3764,7 +3704,7 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "160",
+   "id": "157",
    "scene": "S06",
    "block": "B06.01",
    "from": 467.285,
@@ -3784,7 +3724,7 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "161",
+   "id": "158",
    "scene": "S06",
    "block": "B06.02",
    "from": 469.305,
@@ -3804,7 +3744,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "162",
+   "id": "159",
    "scene": "S06",
    "block": "B06.02",
    "from": 474.245,
@@ -3824,7 +3764,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "163",
+   "id": "160",
    "scene": "S06",
    "block": "B06.02",
    "from": 477.298,
@@ -3844,7 +3784,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "164",
+   "id": "161",
    "scene": "S06",
    "block": "B06.02",
    "from": 481.268,
@@ -3864,7 +3804,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "165",
+   "id": "162",
    "scene": "S06",
    "block": "B06.02",
    "from": 484.458,
@@ -3884,7 +3824,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "166",
+   "id": "163",
    "scene": "S06",
    "block": "B06.02",
    "from": 487.257,
@@ -3904,7 +3844,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "167",
+   "id": "164",
    "scene": "S06",
    "block": "B06.02",
    "from": 490.481,
@@ -3924,7 +3864,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "168",
+   "id": "165",
    "scene": "S06",
    "block": "B06.02",
    "from": 491.511,
@@ -3944,7 +3884,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "169",
+   "id": "166",
    "scene": "S06",
    "block": "B06.02",
    "from": 493.791,
@@ -3964,7 +3904,7 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "170",
+   "id": "167",
    "scene": "S06",
    "block": "B06.02",
    "from": 497.453,
@@ -3984,7 +3924,7 @@
    "note": "the thin slice"
   },
   {
-   "id": "171",
+   "id": "168",
    "scene": "S06",
    "block": "B06.02",
    "from": 501.733,
@@ -4004,7 +3944,7 @@
    "note": "the thin slice"
   },
   {
-   "id": "172",
+   "id": "169",
    "scene": "S06",
    "block": "B06.02",
    "from": 504.863,
@@ -4024,7 +3964,7 @@
    "note": "the thin slice"
   },
   {
-   "id": "173",
+   "id": "170",
    "scene": "S06",
    "block": "B06.02",
    "from": 507.632,
@@ -4044,7 +3984,7 @@
    "note": "lights down, then the door"
   },
   {
-   "id": "174",
+   "id": "171",
    "scene": "S06",
    "block": "B06.02",
    "from": 510.372,
@@ -4064,7 +4004,7 @@
    "note": "lights down, then the door"
   },
   {
-   "id": "175",
+   "id": "172",
    "scene": "S07",
    "block": "B07.01",
    "from": 514.702,
@@ -4084,7 +4024,7 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "176",
+   "id": "173",
    "scene": "S07",
    "block": "B07.01",
    "from": 520.088,
@@ -4104,47 +4044,27 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "177",
+   "id": "174",
    "scene": "S07",
    "block": "B07.01",
    "from": 525.388,
-   "to": 526.348,
-   "cam": {
-    "x": 620,
-    "y": 680,
-    "zoom": 1.5
-   },
-   "pan": {
-    "x": 640,
-    "y": 680,
-    "zoom": 1.55
-   },
-   "tempo": "fast",
-   "trans": "cut",
-   "note": "the same cook, both stoves"
-  },
-  {
-   "id": "178",
-   "scene": "S07",
-   "block": "B07.01",
-   "from": 526.348,
    "to": 528.052,
    "cam": {
-    "x": 1300,
-    "y": 700,
-    "zoom": 1.5
+    "x": 700,
+    "y": 680,
+    "zoom": 1.4
    },
    "pan": {
     "x": 1360,
     "y": 700,
     "zoom": 1.65
    },
-   "tempo": "fast",
+   "tempo": "normal",
    "trans": "cut",
    "note": "the same cook, both stoves"
   },
   {
-   "id": "179",
+   "id": "175",
    "scene": "S07",
    "block": "B07.01",
    "from": 528.052,
@@ -4164,7 +4084,7 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "180",
+   "id": "176",
    "scene": "S07",
    "block": "B07.01",
    "from": 530.342,
@@ -4184,7 +4104,7 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "181",
+   "id": "177",
    "scene": "S07",
    "block": "B07.01",
    "from": 532.782,
@@ -4204,7 +4124,7 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "182",
+   "id": "178",
    "scene": "S07",
    "block": "B07.01",
    "from": 536.685,
@@ -4224,7 +4144,7 @@
    "note": "Meituan, chips of an unnamed make"
   },
   {
-   "id": "183",
+   "id": "179",
    "scene": "S07",
    "block": "B07.01",
    "from": 541.245,
@@ -4244,7 +4164,7 @@
    "note": "Meituan, chips of an unnamed make"
   },
   {
-   "id": "184",
+   "id": "180",
    "scene": "S07",
    "block": "B07.01",
    "from": 545.305,
@@ -4264,7 +4184,7 @@
    "note": "Meituan, chips of an unnamed make"
   },
   {
-   "id": "185",
+   "id": "181",
    "scene": "S07",
    "block": "B07.02",
    "from": 547.709,
@@ -4284,7 +4204,7 @@
    "note": "guess who writes it"
   },
   {
-   "id": "186",
+   "id": "182",
    "scene": "S07",
    "block": "B07.02",
    "from": 551.169,
@@ -4304,7 +4224,7 @@
    "note": "guess who writes it"
   },
   {
-   "id": "187",
+   "id": "183",
    "scene": "S07",
    "block": "B07.02",
    "from": 552.968,
@@ -4324,7 +4244,7 @@
    "note": "guess who writes it"
   },
   {
-   "id": "188",
+   "id": "184",
    "scene": "S07",
    "block": "B07.02",
    "from": 554.497,
@@ -4344,7 +4264,7 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "189",
+   "id": "185",
    "scene": "S07",
    "block": "B07.02",
    "from": 559.447,
@@ -4364,7 +4284,7 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "190",
+   "id": "186",
    "scene": "S07",
    "block": "B07.02",
    "from": 564.127,
@@ -4384,7 +4304,7 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "191",
+   "id": "187",
    "scene": "S07",
    "block": "B07.02",
    "from": 567.377,
@@ -4404,7 +4324,7 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "192",
+   "id": "188",
    "scene": "S07",
    "block": "B07.02",
    "from": 570.359,
@@ -4424,7 +4344,7 @@
    "note": "no sleeping bag"
   },
   {
-   "id": "193",
+   "id": "189",
    "scene": "S07",
    "block": "B07.03",
    "from": 573.963,
@@ -4444,7 +4364,7 @@
    "note": "the shop half shut"
   },
   {
-   "id": "194",
+   "id": "190",
    "scene": "S07",
    "block": "B07.03",
    "from": 578.173,
@@ -4464,7 +4384,7 @@
    "note": "the shop half shut"
   },
   {
-   "id": "195",
+   "id": "191",
    "scene": "S07",
    "block": "B07.03",
    "from": 580.243,
@@ -4484,7 +4404,7 @@
    "note": "the shop half shut"
   },
   {
-   "id": "196",
+   "id": "192",
    "scene": "S07",
    "block": "B07.03",
    "from": 583.073,
@@ -4504,7 +4424,7 @@
    "note": "the shop half shut"
   },
   {
-   "id": "197",
+   "id": "193",
    "scene": "S07",
    "block": "B07.03",
    "from": 587.494,
@@ -4524,7 +4444,7 @@
    "note": "customers across the street"
   },
   {
-   "id": "198",
+   "id": "194",
    "scene": "S07",
    "block": "B07.03",
    "from": 590.454,
@@ -4544,7 +4464,7 @@
    "note": "customers across the street"
   },
   {
-   "id": "199",
+   "id": "195",
    "scene": "S07",
    "block": "B07.03",
    "from": 595.764,
@@ -4564,7 +4484,7 @@
    "note": "customers across the street"
   },
   {
-   "id": "200",
+   "id": "196",
    "scene": "S07",
    "block": "B07.03",
    "from": 597.87,
@@ -4584,7 +4504,7 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "201",
+   "id": "197",
    "scene": "S07",
    "block": "B07.03",
    "from": 600.83,
@@ -4604,7 +4524,7 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "202",
+   "id": "198",
    "scene": "S07",
    "block": "B07.03",
    "from": 606.485,
@@ -4624,7 +4544,7 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "203",
+   "id": "199",
    "scene": "S07",
    "block": "B07.03",
    "from": 608.452,
@@ -4644,7 +4564,7 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "204",
+   "id": "200",
    "scene": "S07",
    "block": "B07.03",
    "from": 609.862,
@@ -4664,7 +4584,7 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "205",
+   "id": "201",
    "scene": "S07",
    "block": "B07.03",
    "from": 613.652,
@@ -4684,7 +4604,7 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "206",
+   "id": "202",
    "scene": "S08",
    "block": "B08.01",
    "from": 615.303,
@@ -4704,7 +4624,7 @@
    "note": "one more lock"
   },
   {
-   "id": "207",
+   "id": "203",
    "scene": "S08",
    "block": "B08.01",
    "from": 617.873,
@@ -4724,7 +4644,7 @@
    "note": "one more lock"
   },
   {
-   "id": "208",
+   "id": "204",
    "scene": "S08",
    "block": "B08.01",
    "from": 622.793,
@@ -4744,7 +4664,7 @@
    "note": "one more lock"
   },
   {
-   "id": "209",
+   "id": "205",
    "scene": "S08",
    "block": "B08.01",
    "from": 624.464,
@@ -4764,7 +4684,7 @@
    "note": "he keeps writing"
   },
   {
-   "id": "210",
+   "id": "206",
    "scene": "S08",
    "block": "B08.01",
    "from": 626.234,
@@ -4784,7 +4704,7 @@
    "note": "he keeps writing"
   },
   {
-   "id": "211",
+   "id": "207",
    "scene": "S09",
    "block": "B09.01",
    "from": 629.436,
@@ -4804,7 +4724,7 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "212",
+   "id": "208",
    "scene": "S09",
    "block": "B09.01",
    "from": 634.006,
@@ -4824,7 +4744,7 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "213",
+   "id": "209",
    "scene": "S09",
    "block": "B09.01",
    "from": 636.088,
@@ -4844,7 +4764,7 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "214",
+   "id": "210",
    "scene": "S09",
    "block": "B09.01",
    "from": 638.598,
@@ -4864,7 +4784,7 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "215",
+   "id": "211",
    "scene": "S09",
    "block": "B09.01",
    "from": 642.178,
@@ -4884,7 +4804,7 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "216",
+   "id": "212",
    "scene": "S09",
    "block": "B09.01",
    "from": 646.596,
@@ -4904,7 +4824,7 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "217",
+   "id": "213",
    "scene": "S09",
    "block": "B09.01",
    "from": 649.336,
@@ -4924,7 +4844,7 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "218",
+   "id": "214",
    "scene": "S09",
    "block": "B09.02",
    "from": 652.376,
@@ -4944,7 +4864,7 @@
    "note": "three to four years"
   },
   {
-   "id": "219",
+   "id": "215",
    "scene": "S09",
    "block": "B09.02",
    "from": 655.356,
@@ -4964,7 +4884,7 @@
    "note": "three to four years"
   },
   {
-   "id": "220",
+   "id": "216",
    "scene": "S09",
    "block": "B09.02",
    "from": 658.479,
@@ -4984,7 +4904,7 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "221",
+   "id": "217",
    "scene": "S09",
    "block": "B09.02",
    "from": 661.999,
@@ -5004,7 +4924,7 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "222",
+   "id": "218",
    "scene": "S09",
    "block": "B09.02",
    "from": 663.6,
@@ -5024,7 +4944,7 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "223",
+   "id": "219",
    "scene": "S09",
    "block": "B09.02",
    "from": 668.11,
@@ -5044,7 +4964,7 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "224",
+   "id": "220",
    "scene": "S09",
    "block": "B09.02",
    "from": 670.362,
@@ -5064,7 +4984,7 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "225",
+   "id": "221",
    "scene": "S09",
    "block": "B09.02",
    "from": 672.602,
@@ -5084,11 +5004,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "226",
+   "id": "222",
    "scene": "S09",
    "block": "B09.02",
    "from": 675.832,
-   "to": 687.8,
+   "to": 683.012,
    "cam": {
     "x": 960,
     "y": 640,
@@ -5098,6 +5018,26 @@
     "x": 900,
     "y": 620,
     "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a new restaurant at sunrise (HOLD)"
+  },
+  {
+   "id": "223",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 683.012,
+   "to": 687.8,
+   "cam": {
+    "x": 1480,
+    "y": 740,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 1400,
+    "y": 690,
+    "zoom": 1.4
    },
    "tempo": "normal",
    "trans": "cut",

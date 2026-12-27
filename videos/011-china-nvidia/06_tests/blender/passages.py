@@ -80,4 +80,27 @@ if SHOT == 'tower':
         for i, o in enumerate(fl): k = (.8 if t < HIT else 1.6+.25*math.sin(t*17+i)); key(o, f, scale=(k, k, k*(1+.12*math.sin(t*13+i*2))))
         look(e, f, .8, .1 if t < HIT else -.1, 1 if t < HIT else 1.15)
         yaw = kf(t, (0, -.35), (HIT, .1), (N/FPS, .5)); d = kf(t, (0, 12.6), (HIT, 11.6), (N/FPS, 12.4)); aim(cam, f, (d*math.sin(yaw), -d*math.cos(yaw), 3.2), (-.1, 0, 1.85), shake=.04*math.exp(-abs(t-HIT*.62)*8))
+if SHOT == 'thumb1':  # thumbnail 1: the golden memory taken, the processor in the bin
+    Y = '#ffd21f'; room(Y, Y, 9); PCB = mat('#2f8a63'); TR = mat('#8fd9b4')
+    B = empty('B', None, (1.5, 0, 0)); ol(box((6.0, 3.8, .3), PCB, B, (0, 0, .25)), .06)
+    for i in range(6):
+        for sx in (-1, 1): box((1.0, .07, .02), TR, B, (sx*2.2, -1.3+i*.52, .42), 0)
+    ol(box((2.0, 1.9, .08), mat('#1c5239'), B, (-1.1, .1, .43), 0), .03)
+    K = empty('K', None, (2.75, -.1, 2.1)); K.rotation_euler = (.12, .1, .35); [ol(box((1.5, 1.5, .24), GOLD if i % 2 == 0 else mat('#d79a2c'), K, (0, 0, i*.27), .02), .045) for i in range(5)]
+    for x in (-1, 1): ol(rod((2.75+x*.95, -.1, 2.6), (3.6+x*.12, .6, 7.2), .11, STEEL), .04)
+    Q = empty('Q', None, (-1.0, -3.6, .1)); ol(lathe([(0, 0), (.95, 0), (1.25, 1.9), (1.32, 1.9), (1.32, 2.0), (1.12, 2.0), (.85, .1), (0, .1)], STEEL, Q, n=48), .05)
+    G = empty('G', Q, (0, 0, 2.25)); G.rotation_euler = (.75, .5, .3); ol(box((1.6, 1.6, .24), GREEN, G), .05); box((.95, .95, .05), mat('#9be36a'), G, (0, 0, .13), 0)
+    aim(cam, 0, (.2, -19, 8.6), (.3, 0, 1.9))
+if SHOT == 'thumb5':  # thumbnail 5: the huge green stove, the tiny red one
+    Y = '#2f7de0'; room(Y, Y, 9); P = empty('P', None, (-2.6, .5, 0)); s, e = stove(P, True, 2.6); P.rotation_euler = (0, 0, .15); look(e, 0, .9, -.7)
+    [ol(lathe([(0, .75), (.13, .4), (.2, .15), (.13, 0), (0, 0)], mat('#58b4ff'), s, (-.55+i*.55, 0, 2.08), n=20), .03) for i in range(3)]
+    R = empty('R', None, (3.0, -1.6, 0)); s2, e2 = stove(R, False, .62); R.rotation_euler = (0, 0, -.2); look(e2, 0, -.7, .8, 1.25)
+    aim(cam, 0, (.6, -22, 4.2), (.6, 0, 2.6))
+if SHOT == 'thumb3':  # thumbnail 3: the opened chip, the narrator is laid over it afterwards
+    Y = '#e2352f'; room(Y, Y, 9); PCB = mat('#2f8a63'); TR = mat('#8fd9b4'); B = empty('B', None, (2.6, 0, 1.75)); B.rotation_euler = (1.25, -.12, -.12)
+    ol(box((4.6, 3.3, .3), PCB, B), .06); ol(box((1.7, 1.7, .4), GREEN, B, (-.9, 0, .3)), .05); box((1.0, 1.0, .05), mat('#9be36a'), B, (-.9, 0, .52), 0); ol(box((1.05, 1.5, .08), mat('#1c5239'), B, (1.1, 0, .18), 0), .03)
+    for i in range(5): box((.28, .08, .02), TR, B, (.17, -1+i*.5, .17), 0)
+    K = empty('K', None, (4.6, -2.6, .25)); K.rotation_euler = (0, 0, .5); [ol(box((1.0, 1.2, .2), GOLD if i % 2 == 0 else mat('#d79a2c'), K, (0, 0, i*.22), .02), .04) for i in range(5)]
+    for x, y in ((.6, -3.2), (1.6, -3.6), (2.6, -3.1)): ol(blob((.16, .16, .1), STEEL, None, (x, y, .1)), .03); box((.24, .05, .02), INK, None, (x, y, .2), 0)
+    aim(cam, 0, (.2, -19, 5), (.3, 0, 2.0))
 run(N, blur=False)

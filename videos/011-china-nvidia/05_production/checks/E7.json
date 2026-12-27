@@ -1,18 +1,11 @@
 {
  "criterion": "E7",
  "video": "011-china-nvidia",
- "shots": 226,
+ "shots": 223,
  "duration_s": 687.8,
- "shots_per_min": 19.7,
- "fails": [
-  "shot 030: 0.66 s",
-  "shot 066: 0.77 s",
-  "shot 124: 0.60 s",
-  "shot 135: 0.95 s",
-  "shot 177: 0.96 s",
-  "shot 226: 11.97 s"
- ],
+ "shots_per_min": 19.5,
+ "fails": [],
  "warnings": [],
  "render": {},
- "verdict": "fail"
+ "verdict": "pass"
 }

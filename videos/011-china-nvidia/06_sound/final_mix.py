@@ -2,7 +2,7 @@
 """011 final mix: the engine of 009 (voice + catalogue tracks D-137 + one ambience per place + light recorded effects D-130) with this film's cues.
 Every time is read from 04_audio/words.json, so a new voice moves the music with it. 4_tension is out (D-141).
 
-    python3 final_mix.py DIR OUT.wav [VOICE]   DIR as for 009 (voice.wav, voice_fr.wav, music/, sfx/, cta/, amb/, new/); new/ also holds IGNITE, SIZZLE, TRASH"""
+    python3 final_mix.py DIR OUT.wav [VOICE]   DIR as for 009 (voice.wav, voice_fr.wav, music/, sfx/, cta/, amb/, new/); new/ also holds IGNITE, SIZZLE, TRASH, FRIDGE"""
 import importlib.util
 import json
 import sys
@@ -49,13 +49,13 @@ m.CUES.update({
     "knob": ("sfx/SWITCH", G, .3, (0, .25)), "flame whoosh": ("new/IGNITE", C, 1.4), "crowd arrives": ("sfx/WALKCROWD", G - 4, 2.5), "pan in bin": ("new/TRASH", G, .9), "buzzer": ("sfx/BREAKER", G, .5), "pencil": ("sfx/SCRIBBLE", G, 1.6), "footsteps": ("sfx/STEPS", G, 1.4),
     "calendar pages": ("sfx/PAGE", G, .4, (0, .5, 1.0, 1.5)), "calendar page": ("sfx/PAGE", G, .5), "sleeping bag": ("sfx/ZIP", G, .8), "stove hop": ("sfx/LID", G, .4, (0, .4)), "slow rise": ("sfx/STRETCH", G, 1.0), "puff of air": ("sfx/WIND", C, 1.0), "rewind": ("sfx/SLIDE", G, .6),
     "pages": ("sfx/PAGE", G, .5, (0, .35)), "empty plate": ("sfx/PLATES", G, .5), "running steps": ("sfx/STEPS", G, 1.6), "egg pop": pop(), "clock ticks": ("sfx/SWITCH", G - 2, .3, (0, .6, 1.2, 1.8)), "fridge drag": ("sfx/ROLL", G, 1.1), "stack pop": pop(0, .12, .24), "drawers": ("sfx/SLIDE", G, .5, (0, .18, .36)),
-    "hammer": ("sfx/HAMMER", G, .5), "crowd": ("sfx/STAMPEDE", G - 3, 3.0), "metal shutter": ("sfx/ZIP", C, 1.2), "fridge hum": ("sfx/WIND", G - 6, 2.0), "stamp": ("sfx/STAMP", G + 2, .5), "tweezers": ("sfx/CLICK", G, .3), "solder": ("new/SIZZLE", G, 1.0), "car leaves": ("sfx/ROLL", G, 1.8),
+    "hammer": ("sfx/HAMMER", G, .5), "crowd": ("sfx/STAMPEDE", G - 3, 3.0), "metal shutter": ("sfx/ZIP", C, 1.2), "fridge hum": ("new/FRIDGE", G, 3.0), "stamp": ("sfx/STAMP", G + 2, .5), "tweezers": ("sfx/CLICK", G, .3), "solder": ("new/SIZZLE", G, 1.0), "car leaves": ("sfx/ROLL", G, 1.8),
     "price tag": ("sfx/TILL", G, .9), "restaurant": ("sfx/PLATES", G - 2, .8), "bubble pop": pop(), "soft flops": ("sfx/PAGE", G - 2, .3, (0, .3, .6, .9)), "sizzle": ("new/SIZZLE", G, 1.6), "plates fall": ("sfx/PLATES", G, .9), "pan flips": ("new/SIZZLE", G - 3, 2.5), "crumbs": pop(0, .15, .3, .45, .6),
     "cutter": ("sfx/SUITCASE", G, .5), "ding": ("sfx/BELL", C, .9), "shrink": ("sfx/STRETCH", G, .7), "wind": ("sfx/WIND", G - 3, 2.5), "light hum": ("sfx/PING", G - 2, 1.0), "stove pops": pop(0, .12, .24, .36), "plates": ("sfx/PLATES", G, .8), "power hum": ("sfx/BREAKER", G, .8), "pylon buzz": ("sfx/FIREW", G - 4, 1.0),
     "empty pops": pop(0, .2, .4), "cake cut": ("sfx/PING", C, .8), "switch off": ("sfx/BREAKER", G + 2, .7), "door opens": ("sfx/DOOR", G, 1.0), "morning birds": ("amb/BIRDS", G - 4, 2.5), "crates": ("sfx/SUITCASE", G, .5, (0, .2, .4)), "pen on paper": ("sfx/SCRIBBLE", G, 1.8), "salt shaker": ("sfx/KEYS", G - 4, .8),
     "book lands": ("sfx/SUITCASE", G, .6), "chain": ("sfx/KEYS", G, 1.0), "padlock click": ("sfx/CLICK", C, .4), "fridge door": ("sfx/DOOR", G, .7), "stamp called off": ("sfx/STAMP", G + 2, .5)})
-m.LIC.update({"IGNITE": "LIC-FS-0090", "SIZZLE": "LIC-FS-0091", "TRASH": "LIC-FS-0092"})
-ALL = {k: v["licence"] for v_ in ("006-openai", "008-tesla-spacex", "009-jet-engines") for k, v in json.loads((HERE.parents[1] / v_ / "06_sound/sound.plan.json").read_text())["sounds"].items() if v.get("licence")} if True else {}
+m.LIC.update({"IGNITE": "LIC-FS-0090", "SIZZLE": "LIC-FS-0091", "TRASH": "LIC-FS-0092", "FRIDGE": "LIC-FS-0093", "STAMP": "LIC-FS-0014"})
+ALL = {k: v["licence"] for v_ in ("006-openai", "008-tesla-spacex", "009-jet-engines") for k, v in json.loads((HERE.parents[1] / v_ / "06_sound/sound.plan.json").read_text())["sounds"].items() if v.get("licence")}
 for k, v in ALL.items():
     m.LIC.setdefault(k, v)
 if __name__ == "__main__":
