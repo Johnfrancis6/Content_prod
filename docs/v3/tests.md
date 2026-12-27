@@ -24,7 +24,8 @@ Approved by Franco on 2026-12-27 (« Valider le programme »). Aim: find which f
 |---|---|---|---|---|---|---|---|---|---|
 | start | 007 | thumbnail A (character), before T1 | D+2 (2026-12-27) | ≈ 200 (23.3 h ÷ 7:00) | 3,800 | 3.2 | 38 | +1 | 606 public views; no spoken subscribe call |
 | start | 008 Short 1 (MUSK vs MUSK) | — | 11 h (2026-12-27) | ≈ 527 (70.6 % of 747) | — | — | — | +1 | 70.6 % stayed to watch; 8 likes |
+| start | 008 Short 1 (MUSK vs MUSK) | — | ≈ 17 h (2026-12-27) | ≈ 850 (70.6 % of 1.2K) | — | — | — | +2 | 523 views in the last 60 minutes; 95 % Shorts feed; 11 likes; 5.0 h |
 
 ## Status
-- T1 on 007: thumbnails A, C, D ready (`videos/007-asml/07_publish/thumbnails/`); waiting for Franco's OK on D, then he starts the test in Studio.
+- T1 on 007: thumbnails A, C, D ready (`videos/007-asml/07_publish/thumbnails/`); approved by Franco on 2026-12-27 (« je valide les miniature »); he starts the test in Studio.
 - T2: for the sessions of 010 and 011. T3, T4: not started; videos not chosen.

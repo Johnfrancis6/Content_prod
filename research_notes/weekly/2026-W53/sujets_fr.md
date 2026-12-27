@@ -55,3 +55,17 @@ ARM (552 856 pour Tradeoff Layer, mais les copies font 25 à 449 vues) · quartz
 
 ## Limites
 On voit les réussites mieux que les échecs ; l'API ne sépare pas la publicité ; les vidéos citées n'ont pas été regardées, seules 9 miniatures l'ont été. Les 5 miniatures par vidéo et les prompts Gemini viennent après le choix.
+
+## Complément pour la vidéo 011 (27/12, 12:50 UTC)
+Statut : **proposition, Franco n'a rien choisi**. La 010 est le capteur Sony. Neuf recherches de plus (`wd-yt outliers`, vidéos depuis le 1er juin, 40 résultats chacune), surtout sur les « affaires d'argent » de marques connues. Vidéos non regardées, faits non vérifiés.
+
+| Sujet | Meilleure preuve longue trouvée | Lecture |
+|---|---|---|
+| Nintendo | Nerdzynga (456 abonnés) 388 347, ×1 097, « How Nintendo Survived 135 Years by Refusing to Compete » ; les autres histoires de l'entreprise font 3 à 241 vues | une seule réussite, forte |
+| LEGO | Lark Docs (57 abonnés) 9 292, ×29 | faible à moyen |
+| IKEA | 2 030 871 vues, mais 1 min 49 et 253 000 abonnés ; vidéos longues de 12 à 339 vues | court seulement |
+| Ferrari | 29 238 et 36 852 vues en 1 min ; vidéos longues de 11 à 381 vues | court seulement |
+| Red Bull | 2 830 au mieux | écarté |
+| Costco, Rolex, Toys R Us, WeWork | 212 à 1 139 vues au mieux (hors une interview de très grosse chaîne) | écartés |
+
+Conclusion : chez les petites chaînes, « qui possède cette marque ? » marche mal en long, et la question « pourquoi personne ne peut copier… » dans la technologie marche mieux. Ordre proposé pour la 011 : 1. la Chine et Nvidia ; 2. les aimants chinois (terres rares) ; 3. Nintendo.
