@@ -320,6 +320,61 @@
    "file": "sources/SRC29_nvidia_launches_tegra_x1_4_january_2015.html",
    "sha256": "344fec52fa1b552878dbd7aa62c231e8a7a2fa50e9e3319c531f7ef3b8b823da",
    "read_in_full": true
+  },
+  {
+   "id": "SRC30",
+   "kind": "other",
+   "title": "Wii",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wii",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC30_wii.html",
+   "sha256": "60a677d3d81b1a0a9178cad33d68152f4779be8d710f25cc579f33b6fb824031",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC31",
+   "kind": "other",
+   "title": "Wii U",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wii_U",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC31_wii_u.html",
+   "sha256": "08786f6ce44d82ceabef32de2001f9f7ca31c77a098a80f54543ebfcb77535d8",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC32",
+   "kind": "primary",
+   "title": "Corporate management policy briefing, 30 January 2014",
+   "publisher": "Nintendo",
+   "url": "https://www.nintendo.co.jp/ir/en/events/140130/index.html",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC32_corporate_management_policy_briefing_30_.html",
+   "sha256": "38e0858854cd000556bfec305dae848f23de4455a52d114cb90762def45a7b3e",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC33",
+   "kind": "primary",
+   "title": "Results briefing, 25 October 2012, remarks by Satoru Iwata",
+   "publisher": "Nintendo",
+   "url": "https://www.nintendo.co.jp/ir/en/events/121025/04.html",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC33_results_briefing_25_october_2012_remarks.html",
+   "sha256": "d03ac5a418aba26fe26deaa2ae7df9f7c4f42aa7882622ca6fc7573e4586de5a",
+   "read_in_full": true
+  },
+  {
+   "id": "SRC34",
+   "kind": "primary",
+   "title": "Explanatory material, six months to September 2026",
+   "publisher": "Nintendo",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC34_explanatory_material_six_months_to_septe.pdf",
+   "sha256": "63778e6ac9d20f43750c6351bd057555e3327b3c58ac5b63bf22c6390540f46d",
+   "read_in_full": false
   }
  ],
  "facts": [
@@ -337,7 +392,7 @@
    "risk": "normal",
    "wording": "sell-in, worldwide",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F002",
@@ -353,7 +408,7 @@
    "risk": "normal",
    "wording": "includes games bundled with consoles",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F003",
@@ -369,7 +424,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
@@ -385,7 +440,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F005",
@@ -401,7 +456,7 @@
    "risk": "normal",
    "wording": "round to 22 million",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F006",
@@ -417,7 +472,7 @@
    "risk": "normal",
    "wording": "each TV console sold less than the one before: 62, 49, 33, 22 million",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F007",
@@ -433,7 +488,7 @@
    "risk": "normal",
    "wording": "more than 100 million",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -449,7 +504,7 @@
    "risk": "normal",
    "wording": "so the Switch, at 157.20, is Nintendo's best-selling machine",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
@@ -465,7 +520,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F010",
@@ -481,7 +536,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F011",
@@ -497,7 +552,7 @@
    "risk": "normal",
    "wording": "a powerful console can also win: say it",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F012",
@@ -513,7 +568,7 @@
    "risk": "sensitive",
    "wording": "on paper; less powerful than the Xbox by most accounts, so never \"the most powerful of its generation\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "corrected"
   },
   {
    "id": "F013",
@@ -529,7 +584,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F014",
@@ -545,7 +600,7 @@
    "risk": "sensitive",
    "wording": "sober, no joke",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -561,7 +616,7 @@
    "risk": "normal",
    "wording": "real quote, exact words; continues: \"But in my heart—I am a gamer.\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F016",
@@ -577,7 +632,7 @@
    "risk": "normal",
    "wording": "\"I don't think anyone can say it had bad graphics. Because it had no graphics!\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F017",
@@ -593,7 +648,7 @@
    "risk": "normal",
    "wording": "\"it was not the happiest moment in the history of my family\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F018",
@@ -609,7 +664,7 @@
    "risk": "normal",
    "wording": "with Nintendo's help",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F019",
@@ -625,12 +680,12 @@
    "risk": "normal",
    "wording": "real quote",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F020",
    "type": "fact",
-   "claim": "Iwata, 2005: big games now cost eight digits before marketing; only the biggest companies can pay",
+   "claim": "Iwata, 2005, forecast for the next generation: big games will regularly cost eight digits before marketing; only the biggest companies can pay",
    "value": 10,
    "unit": "million dollars",
    "as_of": "2005-03-10",
@@ -641,7 +696,7 @@
    "risk": "normal",
    "wording": "ten million dollars and more",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "corrected"
   },
   {
    "id": "F021",
@@ -657,7 +712,7 @@
    "risk": "normal",
    "wording": "Genyo Takeda, Nintendo engineer",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F022",
@@ -673,7 +728,7 @@
    "risk": "normal",
    "wording": "about the endless wish for more power",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F023",
@@ -689,7 +744,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F024",
@@ -705,7 +760,7 @@
    "risk": "normal",
    "wording": "he laughs; exact words \"I could just imagine mothers everywhere pulling the plug right out of the wall\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F025",
@@ -721,7 +776,7 @@
    "risk": "normal",
    "wording": "US price, 2006",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F026",
@@ -737,7 +792,7 @@
    "risk": "normal",
    "wording": "estimate by iSuppli at launch, parts and assembly only: \"about 240 dollars, by one estimate\". The cost fell later",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F027",
@@ -753,7 +808,7 @@
    "risk": "sensitive",
    "wording": "said by Reggie Fils-Aime before launch; not true of every Nintendo console",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "corrected"
   },
   {
    "id": "F028",
@@ -769,7 +824,7 @@
    "risk": "normal",
    "wording": "\"the story goes\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F029",
@@ -785,7 +840,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -793,7 +848,7 @@
    "claim": "Yokoi: the Nintendo way is mature technology that can be mass-produced cheaply, not the state of the art",
    "value": null,
    "unit": null,
-   "as_of": "1997",
+   "as_of": null,
    "quote": "not to look for the state of the art but to utilize mature technology that can be mass-produced cheaply",
    "source": "SRC19",
    "locator": "text search on the quote",
@@ -801,7 +856,7 @@
    "risk": "normal",
    "wording": "his phrase: \"lateral thinking with withered technology\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "corrected"
   },
   {
    "id": "F031",
@@ -817,7 +872,7 @@
    "risk": "normal",
    "wording": "years to March 2012, 2013, 2014 (SRC11 for the first); operating losses, not net",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F032",
@@ -833,7 +888,7 @@
    "risk": "normal",
    "wording": "forecast; 2.72 million in the end",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F033",
@@ -849,7 +904,7 @@
    "risk": "normal",
    "wording": "said by Iwata; \"some\", not \"most\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F034",
@@ -865,7 +920,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -881,7 +936,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F036",
@@ -897,7 +952,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F037",
@@ -913,7 +968,7 @@
    "risk": "normal",
    "wording": "real quote, answer to a shareholder",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F038",
@@ -929,7 +984,7 @@
    "risk": "normal",
    "wording": "answer to a shareholder who recalled HAL",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F039",
@@ -945,7 +1000,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F040",
@@ -961,7 +1016,7 @@
    "risk": "sensitive",
    "wording": "never \"his console\": the final decisions were taken by Takahashi, Koizumi and Shiota (SRC24)",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F041",
@@ -977,7 +1032,7 @@
    "risk": "normal",
    "wording": "two years old at launch (SRC29: 4 January 2015)",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -993,7 +1048,7 @@
    "risk": "normal",
    "wording": "reason given: \"changes in market conditions\"",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F043",
@@ -1009,7 +1064,7 @@
    "risk": "normal",
    "wording": "compared with its launch period; the 25 million sold to players in 17 months is still fast",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F044",
@@ -1025,12 +1080,12 @@
    "risk": "normal",
    "wording": "still weaker than a PS5",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": "confirmed"
   },
   {
    "id": "F045",
    "type": "fact",
-   "claim": "About ten games sold for each Switch",
+   "claim": "About ten games sold for each Switch, all publishers, bundled games included",
    "value": 10.1,
    "unit": "games",
    "as_of": "2026-09-30",
@@ -1048,23 +1103,183 @@
     ],
     "code": "calc/F045.py"
    },
-   "counter_check": "pending"
+   "counter_check": "corrected"
   },
   {
    "id": "F046",
    "type": "fact",
-   "claim": "Nintendo keeps its own games on its own machines: platforms which integrate hardware and software",
+   "claim": "Nintendo's own games make 76.6 % of the software sales of its machines, April to September 2026 (67.2 % a year before)",
+   "value": 76.6,
+   "unit": "%",
+   "as_of": "2026-09-30",
+   "quote": null,
+   "source": "SRC34",
+   "locator": "table of variable factors, Proportion of first-party software sales, FY27/Q1-Q2",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "\"about three quarters of the money\", over the last six months reported; other publishers sell there too",
+   "calc": null,
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F047",
+   "type": "fact",
+   "claim": "Switch 2 has better processing and graphics than the Switch",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-06",
+   "quote": "improved its processing and graphics performance",
+   "source": "SRC13",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F048",
+   "type": "fact",
+   "claim": "The Switch merged Nintendo's home and handheld machines",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-06",
+   "quote": "we integrated our home console and handheld platforms",
+   "source": "SRC13",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F049",
+   "type": "fact",
+   "claim": "January 2014, a shareholder recalls HAL and says he could have chosen the easier option, resigning",
    "value": null,
    "unit": null,
    "as_of": "2014-01-30",
-   "quote": "Nintendo leads an integrated hardware-software business",
+   "quote": "similar to the time he was tasked with rebuilding HAL Laboratory",
    "source": "SRC07",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "a few phone games exist: say \"its big games\"",
+   "wording": "paraphrase of the shareholder",
    "calc": null,
-   "counter_check": "pending"
+   "counter_check": null
+  },
+  {
+   "id": "F050",
+   "type": "fact",
+   "claim": "Takeda: give them two, and next time they will ask for five",
+   "value": null,
+   "unit": null,
+   "as_of": "2006",
+   "quote": "Give them two, and next time they will ask for five instead of three.",
+   "source": "SRC04",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F051",
+   "type": "fact",
+   "claim": "The final decisions on the Switch were taken by Takahashi, Koizumi and Shiota",
+   "value": null,
+   "unit": null,
+   "as_of": "2017-12",
+   "quote": "There are 3 people in the final decision making of the development: Me, Koizumi",
+   "source": "SRC24",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "said by Shinya Takahashi",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F052",
+   "type": "fact",
+   "claim": "The Wii controller follows the player's movements",
+   "value": null,
+   "unit": null,
+   "as_of": "2006-11",
+   "quote": "featured motion-tracking controls and could recognize gestures",
+   "source": "SRC30",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F053",
+   "type": "fact",
+   "claim": "The Wii U came out in November 2012, with a controller that has a touchscreen",
+   "value": null,
+   "unit": null,
+   "as_of": "2012-11",
+   "quote": "November 18, 2012",
+   "source": "SRC31",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F054",
+   "type": "fact",
+   "claim": "Iwata, January 2014: the Internet and smart devices are changing people's lives; video games must change too",
+   "value": null,
+   "unit": null,
+   "as_of": "2014-01-30",
+   "quote": "the popularization of the Internet and smart devices shows that",
+   "source": "SRC32",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "phones as a rival for casual players: \"they have something else to play with\"",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F055",
+   "type": "fact",
+   "claim": "The Wii U was sold below cost at launch",
+   "value": null,
+   "unit": null,
+   "as_of": "2012-10-25",
+   "quote": "we had to book a loss on the hardware, which is currently in production and will be sold below cost",
+   "source": "SRC33",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "so weak did not mean cheap that time; the 3DS too, after its price cut",
+   "calc": null,
+   "counter_check": null
+  },
+  {
+   "id": "F056",
+   "type": "fact",
+   "claim": "The games made to widen the audience, on the DS and the Wii, were accepted by a great variety of consumers",
+   "value": null,
+   "unit": null,
+   "as_of": "2014-01-30",
+   "quote": "accepted by a great variety of consumers",
+   "source": "SRC32",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "the company's own words; Wikipedia (SRC30) also says it reached a broader audience",
+   "calc": null,
+   "counter_check": null
   }
  ],
  "colour": [],
@@ -1136,7 +1351,7 @@
  ],
  "central_question": {
   "question": "Why does Nintendo win with weaker machines?",
-  "answer": "Weak is not what wins. Weak and old parts make the machine cheap and safe to build; that money and freedom buy one new idea that brings in people nobody was selling to; and once they are in, only Nintendo sells them its games. Without the idea, the weak machine sinks: the Wii U.",
+  "answer": "Weak is not what wins. Mature parts make the machine cheap and safe to build; that leaves room for one new idea; the idea brings in people nobody was selling to; and the big Nintendo games come out there. When the idea does not land, and the machine is not even cheap to build, it sinks: the Wii U.",
   "facts": [
    "F030",
    "F019",
@@ -1144,6 +1359,6 @@
    "F003",
    "F033"
   ],
-  "confidence": "high"
+  "confidence": "documented"
  }
 }

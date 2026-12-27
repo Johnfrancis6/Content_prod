@@ -1,0 +1,204 @@
+{
+ "video": "012-nintendo",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "b49f203",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "Z"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "Satoru Iwata",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "president of Nintendo 2002-2015, the man we follow; cartoon, kind, never mocked",
+    "temperament": "gentle, stubborn, a player at heart",
+    "real_person": true,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Long oval sticker head, thick black hair parted in the middle and falling on both sides, thin rectangular glasses, small calm smile, dark suit, white shirt, plain tie. Teenager version in B: school jacket, same glasses. Name badge once, in the hook.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH03",
+   "label": "Genyo Takeda",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "engineer who led the Wii's hardware; cartoon",
+    "temperament": "dry, precise",
+    "real_person": true,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "B"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Square sticker head, short grey hair, round glasses, grey work jacket. Badge. One line, a real quote.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH04",
+   "label": "Gunpei Yokoi",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "maker of toys at Nintendo; cartoon",
+    "temperament": "curious, light",
+    "real_person": true,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "C"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Round sticker head, short black hair with a wave, seventies brown suit, wide tie, newspaper. Badge. No line.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH05",
+   "label": "Grandma",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "stands for everybody nobody was selling to; invented",
+    "temperament": "fearless, delighted",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Round sticker head, white bun, round pink glasses, flowered cardigan, flat shoes; always arrives by bicycle.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH06",
+   "label": "Mother",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the mother of Iwata's joke; invented",
+    "temperament": "suspicious, half asleep",
+    "real_person": false,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "D"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Sticker head, tied dark hair, dressing gown, slippers.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH07",
+   "label": "The colleague",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "one of the younger people who finish the Switch; invented, nobody in particular",
+    "temperament": "focused, shy",
+    "real_person": false,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "G",
+    "H"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Sticker head, short black hair, green overalls, screwdriver behind the ear.",
+    "status": "draft"
+   }
+  }
+ ]
+}
