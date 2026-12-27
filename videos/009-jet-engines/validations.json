@@ -1,0 +1,30 @@
+[
+ {
+  "gate": "V1",
+  "date": "2026-12-27",
+  "verdict": "approved",
+  "versions": {
+   "facts": 2
+  },
+  "franco_notes": [
+   "« Valider angle et 2 3 5 », to: is the research validated with the angle « La même perte », and thumbnails 2, 3 and 5, with 2 as the default? Score, sentence and minutes not given."
+  ],
+  "notes_decided": [
+   "N0003"
+  ],
+  "scores": []
+ },
+ {
+  "gate": "P",
+  "date": "2026-12-27",
+  "verdict": "approved",
+  "versions": {},
+  "franco_notes": [
+   "« Valider angle et 2 3 5 »: N2 (default), N3, N5, each shown with its title in the same table."
+  ],
+  "notes_decided": [
+   "N0003"
+  ],
+  "scores": []
+ }
+]

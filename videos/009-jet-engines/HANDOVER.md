@@ -1,7 +1,6 @@
-# 009-jet-engines — handover (V1_pending, 2026-12-26)
+# 009-jet-engines — handover (V2_pending, 2026-12-27)
 
-- Franco: subject « Moteurs d'avion » (N0001), angle « Valider l'angle » (N0002). Nothing else is validated: track, titles, thumbnails and research wait for him.
-- Research done: 50 facts, 23 sources (copies on Drive `sources/`), independent check applied. `story_fr.html` (built by `build_story.py`), `summary_fr.md`.
-- Careful: the 1971 losses were forecasts, no TriStar was in service; say « at or near a loss »; nothing proves what the passenger pays (thumbnail 3 asks, it must not affirm).
-- Thumbnails: `07_publish/thumbnails/titles.sh DIR` sets the texts. N1 raw is refused by the sharpness gate (99 < 110, preview file) and its base melts; N4 not received.
-- Next: V1 and gate P, then block B.
+- Franco approved V1 with angle 1 « La même perte », and P: thumbnails N2 (default), N3, N5 with their titles (N0003).
+- Block B proposed, not validated: `02_story/synopsis_fr.md` (14 parts), `03_cast/cast.json` (the Engine, the Salesman, the Chicken; described, not drawn; real people quoted by name, not caricatured), `scenes_template_fr.md`.
+- Careful: the 1971 losses were forecasts; say « at or near a loss »; nothing proves what the passenger pays; the counter shows red or green, never an invented amount; key lines of the template are invented, never shown as quotes.
+- Next: V2, then his scenes or his go-ahead, then block C.

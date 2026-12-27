@@ -26,5 +26,19 @@
   "target": "angle of video 009",
   "problem": "Franco, 2026-12-26, asked whether the angle (engine makers sell their engines at a loss, on purpose) is right: « Valider l'angle »",
   "resolution": "Research started on this angle. It validates the angle only: not the titles, the thumbnails, the track or gate P."
+ },
+ {
+  "id": "N0003",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "redesign session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "V1, angle 1 and gate P",
+  "problem": "Franco, 2026-12-27: « Valider angle et 2 3 5 »",
+  "resolution": "V1 approved with angle 1 (La même perte); thumbnails N2 (default), N3, N5 with their titles. Synopsis and cast are proposals (V2)."
  }
 ]

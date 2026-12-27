@@ -1,0 +1,137 @@
+{
+ "video": "009-jet-engines",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "b49f203",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "The Engine",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the product everybody follows; its money counter runs from red to green",
+    "temperament": "shy, anxious, endearing",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "N"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Front view of a jet engine, grey ring with rivets, dark curved blades, two big white eyes with thick worried brows on the fan, sweat drops when scared (from thumbnail N5). No mouth, no limbs: acts with eyes, tilt, spin and shake. Small variant with a 1962 plate (Viper); blue, red and gold rings for the three doormen of scene I.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH02",
+   "label": "The Salesman",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "sells at a loss and smiles",
+    "temperament": "cheerful, sure of himself",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "D",
+    "F",
+    "H",
+    "L",
+    "M"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Round white head, no hair, pink cheeks, wide smile, blue suit, white shirt, red tie (from thumbnail N2). Stands for the trade, never for one real company or person. 1960s variant: hat.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH03",
+   "label": "The Chicken",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the test nobody wants to fail",
+    "temperament": "blank, unbothered",
+    "real_person": false,
+    "tier": "tertiary",
+    "speech": "free"
+   },
+   "scenes": [
+    "E"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Plump white hen, red comb, yellow legs, fixed stare (from thumbnail N5). Seen alive as a gag; the test itself uses a carcass and is never shown up close.",
+    "status": "draft"
+   }
+  }
+ ]
+}
