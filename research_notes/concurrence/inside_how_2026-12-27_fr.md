@@ -21,7 +21,7 @@ Chaîne créée le 17/12/2026, 26 abonnés, 10 vidéos, toutes des Shorts (48 à
 ## Lecture
 - Recette : marque ou objet connu + petit mystère (« Why… »), une seule personne, un seul retournement, moins d'une minute.
 - Image : personnages 2D très proches des nôtres (tête blanche ronde, contour noir) posés dans des **décors 3D éclairés** : matières, ombres portées, profondeur, chaque lieu différent. Nom de la chaîne glissé dans le décor. Sous-titres de 2 à 4 mots, mot fort en orange.
-- Point faible : environ 1 abonné pour 4 000 vues, presque pas de commentaires, aucune vidéo longue. Trois sujets sur dix portent surtout sur Noël.
+- Point faible : environ 1 abonné pour 4 000 vues, presque pas de commentaires, aucune vidéo longue. Quatre sujets sur dix portent sur Noël (KFC, papier cadeau, carte, Rudolph).
 - Sources et versions contestées dites dans la description.
 - Dix vidéos en cinq jours : tendance, pas une preuve.
 
