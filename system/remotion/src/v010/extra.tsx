@@ -14,7 +14,7 @@ const clip = (dir: keyof typeof CLIPS, at: number, sky: [string, string], ev: Ev
   return <AbsoluteFill style={{opacity: Math.min(at < 0.01 ? 1 : clamp(u / 0.25), clamp((len - u) / 0.25)), background: `linear-gradient(${sky[0]}, ${sky[1]})`}}><Img src={staticFile(`${DIR}/${dir}/f${pad(Math.min(n - 1, Math.floor(u * 24)))}.jpg`)} style={{width: '100%', height: '100%'}} /></AbsoluteFill>;
 }});
 // The seconds before each event are the HIT of passages.py (06_tests/blender): keep both together.
-export const AT = {lens: 0, stack: w('L06.01.05', 'basement') - 1.15, stadium: w('L06.02.01', 'other', 2) - 2.2, lens2: w('L10.02.03', 'lens') - 0.35};
+export const AT = {lens: 0, stack: w('L06.01.05', 'basement') - 1.15, stadium: w("L06.02.01", "other", 2) - 4.2, lens2: w("L10.02.03", "lens") - 1.1};
 export const Lens3D = clip('lens', AT.lens, ['#2a3566', '#2a3566']);
 export const Stack3D = clip('stack', AT.stack, ['#cfe9f5', '#cfe9f5']);
 export const Stadium3D = clip('stadium', AT.stadium, ['#ffe9b8', '#ffe9b8']);

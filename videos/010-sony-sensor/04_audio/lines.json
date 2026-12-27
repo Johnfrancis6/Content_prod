@@ -1,0 +1,3056 @@
+{
+ "video": "010-sony-sensor",
+ "script_version": 6,
+ "date": "2026-12-27",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Open the main lens of an iPhone 18 Pro Max, and there's an eye in there.",
+   "spoken": "Open the main lens of an iPhone eighteen Pro Max, and there's an eye in there.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L01.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 4.234,
+   "words_per_s": 3.78,
+   "heard": "Open the main lens of an iPhone 18 Pro Max and there's an eye in there.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -23.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It isn't Apple's. It's Sony's.",
+   "spoken": "It isn't Apple's. It's Sony's.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.02.wav",
+   "take": 2,
+   "take_file": "s1237/L01.01.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.597
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 2.297,
+   "words_per_s": 2.52,
+   "heard": "It isn't Apples, it's Sony's.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -19.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Yes, that Sony. The one whose own phones went from thirty-nine million a year to three million.",
+   "spoken": "Yes, that Sony. The one whose own phones went from thirty-nine million a year to three million.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 2,
+   "take_file": "s1237/L01.02.01.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.056,
+     "f0_ratio": 1.116
+    },
+    {
+     "seed": 1237,
+     "wer": 0.056,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1239,
+     "wer": 0.056,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 6.052,
+   "words_per_s": 3.04,
+   "heard": "Yes, that's Sony. The one whose own phones went from $39 million a year to $3 million?",
+   "wer": 0.056,
+   "f0_ratio": 1.029,
+   "end_db": -14.1,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And Samsung's Galaxy S26 Ultra? Sony's in there too, behind the long zoom.",
+   "spoken": "And Samsung's Galaxy S26 Ultra? Sony's in there too, behind the long zoom.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L01.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 5.276,
+   "words_per_s": 2.85,
+   "heard": "and Samsung's Galaxy S26 Ultra, Sony's in there too behind the long zoom.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -56.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So how do you lose the phone war, and end up inside the phones that beat you?",
+   "spoken": "So how do you lose the phone war, and end up inside the phones that beat you?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 2,
+   "take_file": "s1235/L10.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 4.012,
+   "words_per_s": 4.24,
+   "heard": "So how do you lose the phone war and end up inside the phones that beat you?",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -26.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "What's so hard about one little chip that can see? And how long can Sony hold on to it?",
+   "spoken": "What's so hard about one little chip that can see? And how long can Sony hold on to it?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L01.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.159
+    }
+   ],
+   "duration_s": 4.822,
+   "words_per_s": 4.14,
+   "heard": "What's so hard about one little chip that can see, and how long can Sony hold on to it?",
+   "wer": 0.0,
+   "f0_ratio": 1.159,
+   "end_db": -22.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The answer starts in a cemetery. Japan, 1983. A few engineers walk up to a grave, and they glue a chip to the stone.",
+   "spoken": "The answer starts in a cemetery. Japan, nineteen eighty-three. A few engineers walk up to a grave, and they glue a chip to the stone.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    }
+   ],
+   "duration_s": 7.739,
+   "words_per_s": 3.36,
+   "heard": "The answer starts in a cemetery, Japan, 1983. A few engineers walk up to a grave and they glue a chip to the stone.",
+   "wer": 0.0,
+   "f0_ratio": 0.886,
+   "end_db": -16.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Who's under that stone? And why a chip?",
+   "spoken": "Who's under that stone? And why a chip?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L02.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.044
+    }
+   ],
+   "duration_s": 2.275,
+   "words_per_s": 4.11,
+   "heard": "Who's under that stone and why a chip?",
+   "wer": 0.0,
+   "f0_ratio": 1.044,
+   "end_db": -65.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Before we find out, subscribe, right down here!",
+   "spoken": "Before we find out, subscribe, right down here!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L02.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 2.69,
+   "words_per_s": 2.97,
+   "heard": "Before we find out, subscribe right down here.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -19.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "His name's Kazuo Iwama. Before Sony, he worked at an institute that studied earthquakes. So he's not afraid of shaky ground.",
+   "spoken": "His name's Kazuo Iwama. Before Sony, he worked at an institute that studied earthquakes. So he's not afraid of shaky ground.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.193
+    }
+   ],
+   "duration_s": 7.118,
+   "words_per_s": 2.94,
+   "heard": "his name's Kazuo Iwama. Before Sony, he worked at an institute that studied earthquakes, so he's not afraid of shaky ground.",
+   "wer": 0.0,
+   "f0_ratio": 1.193,
+   "end_db": -42.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 1970, Sony starts work on a brand-new American invention: a chip that could learn to see. They call it an electronic eye.",
+   "spoken": "In nineteen seventy, Sony starts work on a brand-new American invention: a chip that could learn to see. They call it an electronic eye.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L02.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.925
+    }
+   ],
+   "duration_s": 7.658,
+   "words_per_s": 3.21,
+   "heard": "In 1970, Sony starts work on a brand new American invention, a chip that could learn to see. They call it an electronic eye.",
+   "wer": 0.0,
+   "f0_ratio": 0.925,
+   "end_db": -65.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Two years later, it sees. Sixty-four dots. The eye in that iPhone has forty-eight million. But sixty-four is just enough for one letter. An S.",
+   "spoken": "Two years later, it sees. Sixty-four dots. The eye in that iPhone has forty-eight million. But sixty-four is just enough for one letter. An S.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 2,
+   "take_file": "s1237/L02.02.03.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.107,
+     "f0_ratio": 0.933
+    },
+    {
+     "seed": 1237,
+     "wer": 0.036,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 9.32,
+   "words_per_s": 3.3,
+   "heard": "Two years later, it sees 64 dots. The I in that iPhone has 48 million, but 64 is just enough for one letter, an S.",
+   "wer": 0.036,
+   "f0_ratio": 1.116,
+   "end_db": -11.2,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "You can guess why.",
+   "spoken": "You can guess why.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L02.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.956,
+   "words_per_s": 4.18,
+   "heard": "You can guess why.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -18.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But it costs a fortune. Sony says other companies drop out, one after another. And more and more people tell Iwama to stop.",
+   "spoken": "But it costs a fortune. Sony says other companies drop out, one after another. And more and more people tell Iwama to stop.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L02.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 7.079,
+   "words_per_s": 3.36,
+   "heard": "but it costs a fortune. Sony says other companies drop out one after another and more and more people tell iWAMA to stop.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -48.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Who's ever going to buy this?\"",
+   "spoken": "\"Who's ever going to buy this?\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.316
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.382
+    }
+   ],
+   "duration_s": 1.298,
+   "words_per_s": 4.62,
+   "heard": "Who's ever going to buy this?",
+   "wer": 0.0,
+   "f0_ratio": 1.316,
+   "end_db": -56.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But in 1976, Iwama becomes president of Sony. And the eye stays open.",
+   "spoken": "But in nineteen seventy-six, Iwama becomes president of Sony. And the eye stays open.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.03.wav",
+   "take": 1,
+   "take_file": "s1235/L02.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 5.029,
+   "words_per_s": 2.98,
+   "heard": "But in 1976, Iwama becomes president of Sony, and the eye stays open.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -60.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By about 1979, the eye has swallowed twenty billion yen. Sony doesn't expect to earn that money back this century.",
+   "spoken": "By about nineteen seventy-nine, the eye has swallowed twenty billion yen. Sony doesn't expect to earn that money back this century.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.04.wav",
+   "take": 1,
+   "take_file": "s1235/L02.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 7.476,
+   "words_per_s": 2.95,
+   "heard": "By about 1979, the eye has swallowed 20 billion yen. Sony doesn't expect to earn that money back this century.",
+   "wer": 0.0,
+   "f0_ratio": 1.11,
+   "end_db": -56.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He keeps going. In 1980, it gets a job, on jumbo jets: it films the take-off. In 1982, Iwama dies. And his project's still in the red.",
+   "spoken": "He keeps going. In nineteen eighty, it gets a job, on jumbo jets: it films the take-off. In nineteen eighty-two, Iwama dies. And his project's still in the red.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.05.wav",
+   "take": 2,
+   "take_file": "s1237/L02.03.05.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.065,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1237,
+     "wer": 0.065,
+     "f0_ratio": 1.0
+    },
+    {
+     "seed": 1239,
+     "wer": 0.065,
+     "f0_ratio": 1.172
+    }
+   ],
+   "duration_s": 10.311,
+   "words_per_s": 3.01,
+   "heard": "He keeps going. In 1980, it gets a job on jumbo jets. It films the takeoff. In 1982, Iwama dies, and his project's still in the red.",
+   "wer": 0.065,
+   "f0_ratio": 1.0,
+   "end_db": -68.0,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.03.06",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So the next year, his team brings him the news the only way they can. It works. Here it is. One chip. And some glue.",
+   "spoken": "So the next year, his team brings him the news the only way they can. It works. Here it is. One chip. And some glue.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.06.wav",
+   "take": 1,
+   "take_file": "s1235/L02.03.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 7.867,
+   "words_per_s": 3.38,
+   "heard": "So the next year, his team brings him the news the only way they can. It works, here it is, one chip, and some glue.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -39.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.07",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "It pays off in 1989. And then, says Japan's chip museum, that eye becomes Sony's biggest source of profit. So why would Sony stop betting on it? To see that, we need some rain.",
+   "spoken": "It pays off in nineteen eighty-nine. And then, says Japan's chip museum, that eye becomes Sony's biggest source of profit. So why would Sony stop betting on it? To see that, we need some rain.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.07.wav",
+   "take": 1,
+   "take_file": "s1235/L02.03.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 11.69,
+   "words_per_s": 3.15,
+   "heard": "It pays off in 1989. And then, says Japan's chip museum, that eye becomes Sony's biggest source of profit. So why would Sony stop betting on it? To see that, we need some rain.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -23.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Put a thousand buckets on a roof, in neat rows. Now it rains. For one second.",
+   "spoken": "Put a thousand buckets on a roof, in neat rows. Now it rains. For one second.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L03.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 4.828,
+   "words_per_s": 3.53,
+   "heard": "Put a thousand buckets on a roof in neat rows. Now it rains for one second.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -26.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Most of them are full. But the ones behind the chimney stayed dry. Now take the chimney away, and look at the buckets from above.",
+   "spoken": "Most of them are full. But the ones behind the chimney stayed dry. Now take the chimney away, and look at the buckets from above.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 2,
+   "take_file": "s1237/L03.01.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.04,
+     "f0_ratio": 1.238
+    },
+    {
+     "seed": 1237,
+     "wer": 0.04,
+     "f0_ratio": 1.015
+    },
+    {
+     "seed": 1239,
+     "wer": 0.04,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 6.722,
+   "words_per_s": 3.74,
+   "heard": "Most of them are full, but the ones behind the chimney stay dry. Now take the chimney away and look at the buckets from above.",
+   "wer": 0.04,
+   "f0_ratio": 1.015,
+   "end_db": -25.3,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It's still there. A chimney, drawn in dry buckets.",
+   "spoken": "It's still there. A chimney, drawn in dry buckets.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L03.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 3.698,
+   "words_per_s": 2.49,
+   "heard": "It's still there, a chimney drawn in dry buckets.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -58.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's a camera. The rain is light. The buckets are the dots. Full is bright, empty is dark.",
+   "spoken": "That's a camera. The rain is light. The buckets are the dots. Full is bright, empty is dark.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L03.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 5.424,
+   "words_per_s": 3.51,
+   "heard": "That's a camera. The rain is light. The buckets are the dots. Full is bright, empty is dark.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -65.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "There's just one problem. Somebody has to measure every single bucket.",
+   "spoken": "There's just one problem. Somebody has to measure every single bucket.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L03.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 4.331,
+   "words_per_s": 2.7,
+   "heard": "There's just one problem, somebody has to measure every single bucket.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -23.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The old eye, the one on the grave, does it like a line of firemen. Each bucket's passed to the next person, and the next, all the way to one guy with a ruler.",
+   "spoken": "The old eye, the one on the grave, does it like a line of firemen. Each bucket's passed to the next person, and the next, all the way to one guy with a ruler.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 2,
+   "take_file": "s1237/L03.02.01.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.059,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 8.936,
+   "words_per_s": 3.77,
+   "heard": "The old eye, the one on the grave, does it like a line of firemen. Each bucket's passed to the next person and the next, all the way to one guy with a ruler.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -53.4,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The picture's beautiful. But the line is slow. And video won't wait.",
+   "spoken": "The picture's beautiful. But the line is slow. And video won't wait.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 3.837,
+   "words_per_s": 3.14,
+   "heard": "The picture's beautiful, but the line is slow, and video won't wait.",
+   "wer": 0.0,
+   "f0_ratio": 1.162,
+   "end_db": -23.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Here's another way. You put a ruler in every bucket. No line. It's much faster, and it needs less power.",
+   "spoken": "Here's another way. You put a ruler in every bucket. No line. It's much faster, and it needs less power.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L03.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 6.237,
+   "words_per_s": 3.36,
+   "heard": "Here's another way, you put a ruler in every bucket, no line. It's much faster and it needs less power.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -33.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Except the picture comes out dark, and full of noise.",
+   "spoken": "Except the picture comes out dark, and full of noise.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L03.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.846
+    }
+   ],
+   "duration_s": 3.022,
+   "words_per_s": 3.31,
+   "heard": "except the picture comes out dark and full of noise.",
+   "wer": 0.0,
+   "f0_ratio": 0.846,
+   "end_db": -20.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So you've got the best-selling bucket line in the world. And next door, something fast, and ugly. Which one do you pay for?",
+   "spoken": "So you've got the best-selling bucket line in the world. And next door, something fast, and ugly. Which one do you pay for?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.05.wav",
+   "take": 1,
+   "take_file": "s1235/L03.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 7.023,
+   "words_per_s": 3.35,
+   "heard": "So you've got the best selling bucket line in the world. And next door, something fast and ugly, which one do you pay for?",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -39.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2004, Sony's number one in the world with the old eye. The camera makers are at the door, and they want more.",
+   "spoken": "In two thousand four, Sony's number one in the world with the old eye. The camera makers are at the door, and they want more.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 6.337,
+   "words_per_s": 3.9,
+   "heard": "In 2004, Sony's number one in the world with the old eye. The camera makers are at the door, and they want more.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -38.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"We'll take everything you've got!\"",
+   "spoken": "\"We'll take everything you've got!\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.327
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.456
+    }
+   ],
+   "duration_s": 1.584,
+   "words_per_s": 3.16,
+   "heard": "We'll take everything you've got.",
+   "wer": 0.0,
+   "f0_ratio": 1.327,
+   "end_db": -37.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And Sony says no. Not one more yen for new bucket lines. It bets on the ugly one.",
+   "spoken": "And Sony says no. Not one more yen for new bucket lines. It bets on the ugly one.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.969
+    }
+   ],
+   "duration_s": 5.429,
+   "words_per_s": 3.37,
+   "heard": "And Sony says no, not one more yen for new bucket lines. It bets on the ugly one.",
+   "wer": 0.0,
+   "f0_ratio": 0.969,
+   "end_db": -25.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It sounds crazy. But however good your bucket line is, it's still a line. One of its sensor bosses said it later: with the old eye alone, we'd have slowly faded away.",
+   "spoken": "It sounds crazy. But however good your bucket line is, it's still a line. One of its sensor bosses said it later: with the old eye alone, we'd have slowly faded away.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 8.997,
+   "words_per_s": 3.49,
+   "heard": "It sounds crazy, but however good your bucket line is, it's still a line. One of its sensor bosses said it later. With the old eye alone, we'd have slowly faded away.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -62.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Fine. But now Sony's stuck with an eye that's bad in the dark. And the reason's almost silly.",
+   "spoken": "Fine. But now Sony's stuck with an eye that's bad in the dark. And the reason's almost silly.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L04.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 5.809,
+   "words_per_s": 3.21,
+   "heard": "Fine, but now Sony's stuck with an eye that's bad in the dark. And the reason's almost silly.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -31.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Go back up on the roof. Every bucket has its own ruler now. And rulers need wires. So where did almost everybody put the wires?",
+   "spoken": "Go back up on the roof. Every bucket has its own ruler now. And rulers need wires. So where did almost everybody put the wires?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 7.164,
+   "words_per_s": 3.29,
+   "heard": "Go back up on the roof. Every bucket has its own ruler now. And rulers need wires. So where did almost everybody put the wires?",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -59.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Over the buckets.",
+   "spoken": "Over the buckets.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L05.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.924,
+   "words_per_s": 3.25,
+   "heard": "over the buckets.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -29.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Do it with me. A hundred drops fall on your bucket. The wires stop half of them. How many get in?",
+   "spoken": "Do it with me. A hundred drops fall on your bucket. The wires stop half of them. How many get in?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L05.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.828,
+   "words_per_s": 3.6,
+   "heard": "Do it with me. A hundred drops fall on your bucket. The wires stop half of them. How many get in?",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -49.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Fifty. And there's your dark picture.",
+   "spoken": "Fifty. And there's your dark picture.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.04.wav",
+   "take": 2,
+   "take_file": "s1237/L05.01.04.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.167,
+     "f0_ratio": 0.966
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 2.14,
+   "words_per_s": 2.88,
+   "heard": "50 and there's your dark picture",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -17.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So what would you do?",
+   "spoken": "So what would you do?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L05.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.597
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 1.094,
+   "words_per_s": 4.57,
+   "heard": "So what would you do?",
+   "wer": 0.0,
+   "f0_ratio": 1.597,
+   "end_db": -21.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.06",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "You turn the whole thing over. Wires at the bottom, buckets facing the sky. Same rain. Now count.",
+   "spoken": "You turn the whole thing over. Wires at the bottom, buckets facing the sky. Same rain. Now count.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.06.wav",
+   "take": 1,
+   "take_file": "s1235/L05.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.801
+    }
+   ],
+   "duration_s": 6.025,
+   "words_per_s": 3.04,
+   "heard": "You turn the whole thing over. Wires at the bottom, buckets facing the sky. Same rain. Now count.",
+   "wer": 0.0,
+   "f0_ratio": 0.801,
+   "end_db": -13.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.07",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "A hundred. Twice the light, by Sony's own count.",
+   "spoken": "A hundred. Twice the light, by Sony's own count.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.07.wav",
+   "take": 1,
+   "take_file": "s1235/L05.01.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.834
+    }
+   ],
+   "duration_s": 3.261,
+   "words_per_s": 3.09,
+   "heard": "a hundred twice the light by Sony's own count.",
+   "wer": 0.0,
+   "f0_ratio": 0.834,
+   "end_db": -67.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why wasn't everybody doing it?",
+   "spoken": "So why wasn't everybody doing it?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L05.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.182
+    }
+   ],
+   "duration_s": 1.743,
+   "words_per_s": 3.44,
+   "heard": "So why wasn't everybody doing it?",
+   "wer": 0.0,
+   "f0_ratio": 1.182,
+   "end_db": -37.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The idea was more than twenty years old. Some telescopes used it. But nobody could turn it out by the million.",
+   "spoken": "The idea was more than twenty years old. Some telescopes used it. But nobody could turn it out by the million.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L05.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 5.469,
+   "words_per_s": 3.74,
+   "heard": "The idea was more than 20 years old. Some telescopes used it, but nobody could turn it out by the million.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -62.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Because a flipped chip makes more noise. And because those buckets are dug into solid silicon, like holes in the ground. Turn it over, and all that ground ends up on top, between the rain and the buckets.",
+   "spoken": "Because a flipped chip makes more noise. And because those buckets are dug into solid silicon, like holes in the ground. Turn it over, and all that ground ends up on top, between the rain and the buckets.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L05.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 11.146,
+   "words_per_s": 3.43,
+   "heard": "because a flipped chip makes more noise, and because those buckets are dug into solid silicon like holes in the ground, turn it over and all that ground ends up on top between the rain and the buckets.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -32.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "You have to shave it off. Picture a thick wooden door. Now plane it down until it's as thin as a sheet of paper. That's about how much has to go. And don't scratch it, because every scratch can end up in the picture.",
+   "spoken": "You have to shave it off. Picture a thick wooden door. Now plane it down until it's as thin as a sheet of paper. That's about how much has to go. And don't scratch it, because every scratch can end up in the picture.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L05.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 11.891,
+   "words_per_s": 3.67,
+   "heard": "You have to shave it off. Picture a thick wooden door. Now plane it down until it's as thin as a sheet of paper. That's about how much has to go. And don't scratch it because every scratch can end up in the picture.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -14.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "One Sony engineer wants to try anyway. And what he hears, again and again, is this.",
+   "spoken": "One Sony engineer wants to try anyway. And what he hears, again and again, is this.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L05.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.145
+    }
+   ],
+   "duration_s": 4.838,
+   "words_per_s": 3.33,
+   "heard": "One Sony engineer wants to try anyway, and what he hears, again and again, is this.",
+   "wer": 0.0,
+   "f0_ratio": 1.145,
+   "end_db": -17.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Surely that can't be done.\"",
+   "spoken": "\"Surely that can't be done.\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L05.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.997
+    }
+   ],
+   "duration_s": 1.201,
+   "words_per_s": 4.16,
+   "heard": "Surely that can't be done.",
+   "wer": 0.0,
+   "f0_ratio": 0.997,
+   "end_db": -29.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "There's huge resistance inside Sony itself, a colleague says, from people set in the old way of thinking.",
+   "spoken": "There's huge resistance inside Sony itself, a colleague says, from people set in the old way of thinking.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.03.wav",
+   "take": 2,
+   "take_file": "s1237/L05.03.03.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.056,
+     "f0_ratio": 0.949
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 5.996,
+   "words_per_s": 3.0,
+   "heard": "There's huge resistance inside Sony itself, a colleague says, from people set in the old way of thinking.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -53.1,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "But there are also people there who believe in new things, says the engineer, and they pay. It takes seven years of trial and error.",
+   "spoken": "But there are also people there who believe in new things, says the engineer, and they pay. It takes seven years of trial and error.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.04.wav",
+   "take": 1,
+   "take_file": "s1235/L05.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 6.432,
+   "words_per_s": 3.89,
+   "heard": "But there are also people there who believe in new things, says the engineer, and they pay. It takes seven years of trial and error.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -32.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "In 2009, the flipped eye goes into mass production. A world first, says Sony. And in low light, it sees twice as well.",
+   "spoken": "In two thousand nine, the flipped eye goes into mass production. A world first, says Sony. And in low light, it sees twice as well.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.05.wav",
+   "take": 1,
+   "take_file": "s1235/L05.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.969
+    }
+   ],
+   "duration_s": 8.005,
+   "words_per_s": 3.11,
+   "heard": "In 2009, the flipped eye goes into mass production. A world first, says Sony. And in low light, it sees twice as well.",
+   "wer": 0.0,
+   "f0_ratio": 0.969,
+   "end_db": -28.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "A reporter asks how you shave silicon that thin. Do you grind it? Do you melt it? The engineer just laughs. Can't say.",
+   "spoken": "A reporter asks how you shave silicon that thin. Do you grind it? Do you melt it? The engineer just laughs. Can't say.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.06.wav",
+   "take": 2,
+   "take_file": "s1237/L05.03.06.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.043,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 7.613,
+   "words_per_s": 3.06,
+   "heard": "A reporter asks how you shave silicon that thin. Do you grind it? Do you melt it? The engineer just laughs, can't say.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -54.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.07",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So Sony has a better eye. And the next big idea will come from a man who's never worked on an eye in his life.",
+   "spoken": "So Sony has a better eye. And the next big idea will come from a man who's never worked on an eye in his life.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.07.wav",
+   "take": 1,
+   "take_file": "s1235/L05.03.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 5.51,
+   "words_per_s": 4.51,
+   "heard": "So Sony has a better eye, and the next big idea will come from a man who's never worked on an eye in his life.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -22.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "His name's Taku Umebayashi. He's designed plenty of chips, and in 2008, he's just joined the team.",
+   "spoken": "His name's Taku Umebayashi. He's designed plenty of chips, and in two thousand eight, he's just joined the team.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.242
+    }
+   ],
+   "duration_s": 5.937,
+   "words_per_s": 3.18,
+   "heard": "his name's Taku Umebayashi. He's designed plenty of chips, and in 2008, he's just joined the team.",
+   "wer": 0.0,
+   "f0_ratio": 1.242,
+   "end_db": -54.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "His boss gives him an easy one. It has to do more. It can't get bigger. And it can't cost more.",
+   "spoken": "His boss gives him an easy one. It has to do more. It can't get bigger. And it can't cost more.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 5.872,
+   "words_per_s": 3.72,
+   "heard": "His boss gives him an easy one. It has to do more, it can't get bigger, and it can't cost more.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -29.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Look at the roof again. Half of it is buckets. The other half is the office, where they do the sums. And the bigger the roof, the more every chip costs.",
+   "spoken": "Look at the roof again. Half of it is buckets. The other half is the office, where they do the sums. And the bigger the roof, the more every chip costs.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 8.324,
+   "words_per_s": 3.89,
+   "heard": "Look at the roof again. Half of it is buckets. The other half is the office, where they do the sums. And the bigger the roof, the more every chip costs.",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -23.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So where do you put the office?",
+   "spoken": "So where do you put the office?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L06.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    }
+   ],
+   "duration_s": 1.679,
+   "words_per_s": 4.17,
+   "heard": "So where do you put the office?",
+   "wer": 0.0,
+   "f0_ratio": 1.238,
+   "end_db": -53.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "In the basement! Buckets on top, office underneath. On his drawing, the chip shrinks to almost half.",
+   "spoken": "In the basement! Buckets on top, office underneath. On his drawing, the chip shrinks to almost half.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.05.wav",
+   "take": 2,
+   "take_file": "s1237/L06.01.05.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.059,
+     "f0_ratio": 0.922
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.81
+    }
+   ],
+   "duration_s": 5.75,
+   "words_per_s": 2.99,
+   "heard": "in the basement, buckets on top office underneath. On his drawing, the chip shrinks to almost half-",
+   "wer": 0.0,
+   "f0_ratio": 0.81,
+   "end_db": -0.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Easy to draw. But then you have to lay one layer on the other, without a single bubble. He compares it to two baseball grounds, a hundred and twenty metres wide. You put one on top of the other. And you can't be off by a millimetre.",
+   "spoken": "Easy to draw. But then you have to lay one layer on the other, without a single bubble. He compares it to two baseball grounds, a hundred and twenty metres wide. You put one on top of the other. And you can't be off by a millimetre.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.022,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 11.989,
+   "words_per_s": 3.89,
+   "heard": "easy to draw, but then you have to lay one layer on the other without a single bubble. He compares it to two baseball grounds, 120 meters wide. You put one on top of the other, and you can't be off by a millimeter.",
+   "wer": 0.022,
+   "f0_ratio": 0.944,
+   "end_db": -46.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "They start with five people. They're told to be ready by the end of 2009. And they miss it.",
+   "spoken": "They start with five people. They're told to be ready by the end of two thousand nine. And they miss it.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L06.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 5.286,
+   "words_per_s": 4.11,
+   "heard": "They start with five people, they're told to be ready by the end of 2009, and they miss it.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -42.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "At home, he acts as if everything's fine. But if it fails, he thinks, he may have to resign.",
+   "spoken": "At home, he acts as if everything's fine. But if it fails, he thinks, he may have to resign.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L06.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 5.609,
+   "words_per_s": 3.29,
+   "heard": "At home, he acts as if everything's fine, but if it fails, he thinks he may have to resign.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -34.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"Deep down, I was panicking.\"",
+   "spoken": "\"Deep down, I was panicking.\"",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L06.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.991
+    }
+   ],
+   "duration_s": 1.548,
+   "words_per_s": 3.23,
+   "heard": "Deep down, I was panicking.",
+   "wer": 0.0,
+   "f0_ratio": 0.991,
+   "end_db": -27.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In March 2010, a test picture comes out. It's in black and white.",
+   "spoken": "In March twenty ten, a test picture comes out. It's in black and white.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.01.wav",
+   "take": 1,
+   "take_file": "s1235/L06.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 3.978,
+   "words_per_s": 3.4,
+   "heard": "In March 2010, a test picture comes out. It's in black and white.",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -54.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And it's wonderful. Because it means the roof and the basement are talking to each other.",
+   "spoken": "And it's wonderful. Because it means the roof and the basement are talking to each other.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.02.wav",
+   "take": 1,
+   "take_file": "s1235/L06.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 4.813,
+   "words_per_s": 3.24,
+   "heard": "And it's wonderful because it means the roof and the basement are talking to each other.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -27.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It ships in 2012. And Sony puts it in one of its own phones, the Xperia Z. That eye gets a lot of praise. Remember it.",
+   "spoken": "It ships in twenty twelve. And Sony puts it in one of its own phones, the Xperia Z. That eye gets a lot of praise. Remember it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.03.wav",
+   "take": 1,
+   "take_file": "s1235/L06.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 7.473,
+   "words_per_s": 3.88,
+   "heard": "It ships in 2012, and Sony puts it in one of its own phones. The Xperia Z, that eye gets a lot of praise. Remember it.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -49.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Still with us? Subscribe, so you don't miss the next story.",
+   "spoken": "Still with us? Subscribe, so you don't miss the next story.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.04.wav",
+   "take": 1,
+   "take_file": "s1235/L06.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.149
+    }
+   ],
+   "duration_s": 3.336,
+   "words_per_s": 3.52,
+   "heard": "Still with us, subscribe so you don't miss the next story.",
+   "wer": 0.0,
+   "f0_ratio": 1.149,
+   "end_db": -37.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So there's half the answer. Downstairs, Sony keeps rebuilding its own eye. And its rivals, says Umebayashi, needed two years to build a basement of their own. And upstairs? Upstairs, Sony's going to war.",
+   "spoken": "So there's half the answer. Downstairs, Sony keeps rebuilding its own eye. And its rivals, says Umebayashi, needed two years to build a basement of their own. And upstairs? Upstairs, Sony's going to war.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.05.wav",
+   "take": 1,
+   "take_file": "s1235/L06.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 11.716,
+   "words_per_s": 2.79,
+   "heard": "so there's half the answer. Downstairs, Sony keeps rebuilding its own eye. And its rivals, says Umebayashi, needed two years to build a basement of their own. And upstairs? Upstairs, Sony's going to war.",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -43.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Early 2013. Sony's fourth in the world in smartphones, and its head of mobile wants to be third. It's already paid about a billion and a half dollars for the half of the phone company it didn't own.",
+   "spoken": "Early twenty thirteen. Sony's fourth in the world in smartphones, and its head of mobile wants to be third. It's already paid about a billion and a half dollars for the half of the phone company it didn't own.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L07.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 10.38,
+   "words_per_s": 3.68,
+   "heard": "Early 2013. Sony's fourth in the world in smartphones and its head of mobile wants to be third. It's already paid about a billion and a half dollars for the half of the phone company it didn't own.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -63.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And it sells. Thirty-nine million phones in one year.",
+   "spoken": "And it sells. Thirty-nine million phones in one year.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L07.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.836
+    }
+   ],
+   "duration_s": 3.433,
+   "words_per_s": 2.78,
+   "heard": "and it sells 39 million phones in one year.",
+   "wer": 0.0,
+   "f0_ratio": 0.836,
+   "end_db": -16.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "And the next year? Thirty-nine million.",
+   "spoken": "And the next year? Thirty-nine million.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L07.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    }
+   ],
+   "duration_s": 2.09,
+   "words_per_s": 3.55,
+   "heard": "and the next year, 39 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.176,
+   "end_db": -26.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "It's running flat out, and it isn't moving. And all around it, Chinese brands are growing fast. Sony says so itself.",
+   "spoken": "It's running flat out, and it isn't moving. And all around it, Chinese brands are growing fast. Sony says so itself.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L07.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 6.939,
+   "words_per_s": 3.04,
+   "heard": "It's running flat out, and it isn't moving. And all around it, Chinese brands are growing fast. Sony says so itself.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -25.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In the year to March 2015, the phone business loses about two billion dollars. Most of that's on paper: Sony admits the business is worth less than it thought.",
+   "spoken": "In the year to March twenty fifteen, the phone business loses about two billion dollars. Most of that's on paper: Sony admits the business is worth less than it thought.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 9.388,
+   "words_per_s": 3.14,
+   "heard": "In the year to March 2015, the phone business loses about $2 billion. Most of that's on paper. Sony admits the business is worth less than it thought.",
+   "wer": 0.0,
+   "f0_ratio": 1.026,
+   "end_db": -34.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Sony stops chasing size. And down it goes. Thirty-nine million. Fifteen. Three.",
+   "spoken": "Sony stops chasing size. And down it goes. Thirty-nine million. Fifteen. Three.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 2,
+   "take_file": "s1237/L07.02.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.077,
+     "f0_ratio": 1.072
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.888
+    }
+   ],
+   "duration_s": 6.186,
+   "words_per_s": 2.23,
+   "heard": "Sony stops chasing size, and down it goes, 39 million, 15, 3.",
+   "wer": 0.0,
+   "f0_ratio": 0.888,
+   "end_db": -63.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Line up thirteen of those phones. Now switch off twelve. That's what's left after six years.",
+   "spoken": "Line up thirteen of those phones. Now switch off twelve. That's what's left after six years.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 5.386,
+   "words_per_s": 3.02,
+   "heard": "Line up 13 of those phones. Now switch off 12. That's what's left after six years.",
+   "wer": 0.0,
+   "f0_ratio": 1.162,
+   "end_db": -50.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It still makes them today. But the war's lost.",
+   "spoken": "It still makes them today. But the war's lost.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    }
+   ],
+   "duration_s": 2.52,
+   "words_per_s": 3.54,
+   "heard": "It still makes them today, but the war's lost.",
+   "wer": 0.0,
+   "f0_ratio": 1.032,
+   "end_db": -17.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And the eye business downstairs? All that time, customers had been ringing the bell.",
+   "spoken": "And the eye business downstairs? All that time, customers had been ringing the bell.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.05.wav",
+   "take": 1,
+   "take_file": "s1235/L07.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 4.481,
+   "words_per_s": 3.08,
+   "heard": "and the eye business downstairs, all that time customers had been ringing the bell.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -17.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "October 2011. A lab opens an iPhone 4S, and puts its camera chip under an infrared microscope. And there, below the surface, there's a name. Sony.",
+   "spoken": "October twenty eleven. A lab opens an iPhone 4S, and puts its camera chip under an infrared microscope. And there, below the surface, there's a name. Sony.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 10.361,
+   "words_per_s": 2.78,
+   "heard": "October 2011. A lab opens an iPhone 4s and puts its camera chip under an infrared microscope. And there, below the surface, there's a name. Sony.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -68.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Apple usually doesn't tell you who makes its parts.",
+   "spoken": "Apple usually doesn't tell you who makes its parts.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 2.451,
+   "words_per_s": 3.67,
+   "heard": "Apple usually doesn't tell you who makes its parts.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -68.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "For years, it's an open secret. Then in December 2022, Apple's boss, Tim Cook, visits the factory in Japan, and says it out loud.",
+   "spoken": "For years, it's an open secret. Then in December twenty twenty-two, Apple's boss, Tim Cook, visits the factory in Japan, and says it out loud.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 8.742,
+   "words_per_s": 3.01,
+   "heard": "For years, it's an open secret. Then, in December 2022, Apple's boss, Tim Cook, visits the factory in Japan and says it out loud.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -61.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"We've been partnering with Sony for over a decade to create the world's leading camera sensors for iPhone.\"",
+   "spoken": "\"We've been partnering with Sony for over a decade to create the world's leading camera sensors for iPhone.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 5.046,
+   "words_per_s": 3.57,
+   "heard": "We've been partnering with Sony for over a decade to create the world's leading camera sensors for iPhone.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -25.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And Apple wasn't the only one. Remember the Xperia Z? By Sony's own account, its eye got so much praise that more and more phone makers wanted one.",
+   "spoken": "And Apple wasn't the only one. Remember the Xperia Z? By Sony's own account, its eye got so much praise that more and more phone makers wanted one.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 8.781,
+   "words_per_s": 3.2,
+   "heard": "and Apple wasn't the only one. Remember the Xperia Z? By Sony's own account, its eye got so much praise that more and more phone makers wanted one.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -28.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Sony's phone was a great advert. For the eye inside it.",
+   "spoken": "Sony's phone was a great advert. For the eye inside it.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.06.wav",
+   "take": 1,
+   "take_file": "s1235/L08.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 3.523,
+   "words_per_s": 3.28,
+   "heard": "Sony's phone was a great advert for the eye inside it.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -26.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Sony lost the part you can see. It kept the part that sees.",
+   "spoken": "Sony lost the part you can see. It kept the part that sees.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L08.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.98
+    }
+   ],
+   "duration_s": 3.41,
+   "words_per_s": 3.78,
+   "heard": "Sony lost the part you can see. It kept the part that sees",
+   "wer": 0.0,
+   "f0_ratio": 0.98,
+   "end_db": -14.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Today, out of all the money spent on these chips in the world, about half goes to Sony.",
+   "spoken": "Today, out of all the money spent on these chips in the world, about half goes to Sony.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L08.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 4.847,
+   "words_per_s": 3.71,
+   "heard": "Today, out of all the money spent on these chips in the world, about half goes to Sony.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -27.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Remember the two billion lost on phones, in that one bad year? In the year to March 2026, the sensor business made two point four billion. Its best year ever.",
+   "spoken": "Remember the two billion lost on phones, in that one bad year? In the year to March twenty twenty-six, the sensor business made two point four billion. Its best year ever.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L08.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 10.245,
+   "words_per_s": 3.03,
+   "heard": "Remember the 2 billion lost on phones in that one bad year? In the year to March 2026, the sensor business made 2.4 billion. It's best year ever.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -47.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But downstairs, people have started to whisper. One of the big customers may be looking around.",
+   "spoken": "But downstairs, people have started to whisper. One of the big customers may be looking around.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L08.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 5.122,
+   "words_per_s": 3.18,
+   "heard": "But downstairs, people have started to whisper. One of the big customers may be looking around.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -65.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "November 2026. Sony presents its results, and an analyst brings up one big customer. It buys these chips only from Sony. But from next April, the analyst understands, it'll buy from somebody else too.",
+   "spoken": "November twenty twenty-six. Sony presents its results, and an analyst brings up one big customer. It buys these chips only from Sony. But from next April, the analyst understands, it'll buy from somebody else too.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 12.128,
+   "words_per_s": 3.09,
+   "heard": "November 2026, Sony presents its results, and an analyst brings up one big customer. It buys these chips only from Sony, but from next April, the analyst understands it'll buy from somebody else too.",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -32.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Sony doesn't name anybody. It just says that using several suppliers is, quote:",
+   "spoken": "Sony doesn't name anybody. It just says that using several suppliers is, quote:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 4.377,
+   "words_per_s": 2.98,
+   "heard": "Sony doesn't name anybody, it just says that using several suppliers is, quote,",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -55.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"A standard business practice that we need to anticipate.\"",
+   "spoken": "\"A standard business practice that we need to anticipate.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    }
+   ],
+   "duration_s": 2.4,
+   "words_per_s": 3.75,
+   "heard": "a standard business practice that we need to anticipate.",
+   "wer": 0.0,
+   "f0_ratio": 1.238,
+   "end_db": -30.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Who's the customer? We don't know. But something's going on in Texas. Apple says it's working with Samsung there, on a new way of making chips. A Korean site reports that they're eyes for the iPhone. Neither company has confirmed it.",
+   "spoken": "Who's the customer? We don't know. But something's going on in Texas. Apple says it's working with Samsung there, on a new way of making chips. A Korean site reports that they're eyes for the iPhone. Neither company has confirmed it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 12.465,
+   "words_per_s": 3.31,
+   "heard": "Who's the customer? We don't know, but something's going on in Texas. Apple says it's working with Samsung there, on a new way of making chips. A Korean site reports that they're eyes for the iPhone. Neither company has confirmed it.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -32.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Samsung. The one with a Sony eye behind its own long zoom.",
+   "spoken": "Samsung. The one with a Sony eye behind its own long zoom.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L09.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 3.635,
+   "words_per_s": 3.62,
+   "heard": "Samsung, the one with a Sony eye behind its own long zoom.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -65.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So what's Sony doing about it? Well, it had already made a move.",
+   "spoken": "So what's Sony doing about it? Well, it had already made a move.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 2,
+   "take_file": "s1237/L09.02.01.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.312
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 4.148,
+   "words_per_s": 3.21,
+   "heard": "So what's Sony doing about it? Well, it had already made a move.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -27.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In August, it signed with TSMC, the giant chipmaker, to build the next eyes together, in Japan. If regulators agree, Sony stays in control.",
+   "spoken": "In August, it signed with TSMC, the giant chipmaker, to build the next eyes together, in Japan. If regulators agree, Sony stays in control.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 2,
+   "take_file": "s1237/L09.02.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.042,
+     "f0_ratio": 0.944
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 9.239,
+   "words_per_s": 2.52,
+   "heard": "In August, it signed with TSMC, the giant chip maker, to build the next eyes together in Japan. If regulators agree, Sony stays in control.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -45.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It plans to put in about three billion dollars, in cash and in buildings, step by step. Even in its best year ever, the sensor business made less than that.",
+   "spoken": "It plans to put in about three billion dollars, in cash and in buildings, step by step. Even in its best year ever, the sensor business made less than that.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L09.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 8.881,
+   "words_per_s": 3.19,
+   "heard": "It plans to put in about $3 billion in cash and in buildings step by step. Even in its best year ever, the sensor business made less than that.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -24.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But those eyes aren't expected before 2029. And Samsung already knows how to stack an eye.",
+   "spoken": "But those eyes aren't expected before twenty twenty-nine. And Samsung already knows how to stack an eye.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L09.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    }
+   ],
+   "duration_s": 5.426,
+   "words_per_s": 3.41,
+   "heard": "But those eyes aren't expected before 2029, and Samsung already knows how to stack an eye.",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -20.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So how do you lose the phone war, and end up inside the phones that beat you?",
+   "spoken": "So how do you lose the phone war, and end up inside the phones that beat you?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.01.wav",
+   "take": 2,
+   "take_file": "s1235/L10.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 4.012,
+   "words_per_s": 4.24,
+   "heard": "So how do you lose the phone war and end up inside the phones that beat you?",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -26.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "You keep paying for a chip when everyone tells you to stop. Then you stop betting on the version that made you rich. You turn the next one upside down. And then you put half of it in the basement.",
+   "spoken": "You keep paying for a chip when everyone tells you to stop. Then you stop betting on the version that made you rich. You turn the next one upside down. And then you put half of it in the basement.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.02.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.863
+    }
+   ],
+   "duration_s": 9.872,
+   "words_per_s": 4.16,
+   "heard": "You keep paying for a chip when everyone tells you to stop. Then you stop betting on the version that made you rich. You turn the next one upside down and then you put half of it in the basement.",
+   "wer": 0.0,
+   "f0_ratio": 0.863,
+   "end_db": -31.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "But why did the eye win, when the phone lost? Well, when Sony sells phones, every rival takes customers away. When it sells eyes, every rival can be a customer.",
+   "spoken": "But why did the eye win, when the phone lost? Well, when Sony sells phones, every rival takes customers away. When it sells eyes, every rival can be a customer.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.03.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 10.472,
+   "words_per_s": 2.88,
+   "heard": "But why did the eye win when the phone lost? Well, when Sony sells phones, every rival takes customers away. When it sells eyes, every rival can be a customer.",
+   "wer": 0.0,
+   "f0_ratio": 0.896,
+   "end_db": -37.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And the phones that beat Sony still needed an eye.",
+   "spoken": "And the phones that beat Sony still needed an eye.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.04.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 2.504,
+   "words_per_s": 3.99,
+   "heard": "And the phones that beat Sony still needed an eye.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -38.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So how long can Sony hold on to that lead? In its own report, it warns that rivals could catch up. So it has to reach the next roof first.",
+   "spoken": "So how long can Sony hold on to that lead? In its own report, it warns that rivals could catch up. So it has to reach the next roof first.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.05.wav",
+   "take": 1,
+   "take_file": "s1235/L10.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 7.694,
+   "words_per_s": 4.07,
+   "heard": "So how long can Sony hold on to that lead? In its own report, it warns that rivals could catch up, so it has to reach the next roof first.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And the chip on the grave? It's the old kind. The one Sony stopped betting on in 2004.",
+   "spoken": "And the chip on the grave? It's the old kind. The one Sony stopped betting on in two thousand four.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.01.wav",
+   "take": 1,
+   "take_file": "s1235/L10.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.211,
+   "words_per_s": 3.94,
+   "heard": "And the chip on the grave? It's the old kind, the one Sony stopped betting on in 2004.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -64.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Iwama never saw it pay off. He just never let anybody close that eye.",
+   "spoken": "Iwama never saw it pay off. He just never let anybody close that eye.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.02.wav",
+   "take": 1,
+   "take_file": "s1235/L10.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 4.56,
+   "words_per_s": 3.12,
+   "heard": "Iwama never saw it pay off. He just never let anybody close that eye.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -17.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So tonight, turn your phone over, and look into the lens. Maybe it's Sony looking back.",
+   "spoken": "So tonight, turn your phone over, and look into the lens. Maybe it's Sony looking back.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.03.wav",
+   "take": 1,
+   "take_file": "s1235/L10.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    }
+   ],
+   "duration_s": 4.621,
+   "words_per_s": 3.46,
+   "heard": "So tonight, turn your phone over and look into the lens. Maybe it's Sony looking back.",
+   "wer": 0.0,
+   "f0_ratio": 1.196,
+   "end_db": -65.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "If you ran a phone company, would you buy your eyes from a rival, or build your own? Tell me in the comments.",
+   "spoken": "If you ran a phone company, would you buy your eyes from a rival, or build your own? Tell me in the comments.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.04.wav",
+   "take": 1,
+   "take_file": "s1235/L10.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 5.872,
+   "words_per_s": 3.85,
+   "heard": "If you ran a phone company, would you buy your eyes from a rival or build your own? Tell me in the comments.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -13.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Liked it? Bell, like, share!",
+   "spoken": "Liked it? Bell, like, share!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.05.wav",
+   "take": 1,
+   "take_file": "s1235/L10.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 2.458,
+   "words_per_s": 2.03,
+   "heard": "Liked it? Bell? Like? Share!",
+   "wer": 0.0,
+   "f0_ratio": 0.912,
+   "end_db": -18.4,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}
