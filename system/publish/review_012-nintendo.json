@@ -1,0 +1,92 @@
+{
+ "video": "012-nintendo",
+ "by": "blocks C and D, 2026-12-27",
+ "note": "Lines that cite a contested fact without an attribution word in the line itself; each is attributed by its context.",
+ "lines": {
+  "Somebody reminds him of the little stud": "F049: a question put to him in January 2014 (Nintendo's own Q&A); the line says somebody reminds him"
+ },
+ "assets": [
+  "LIC-BLE-0001",
+  "LIC-CTA-0001",
+  "LIC-CTA-0002",
+  "LIC-CTA-0003",
+  "LIC-CTA-0004",
+  "LIC-CTA-0005",
+  "LIC-CTA-0006",
+  "LIC-FONT-0001",
+  "LIC-FONT-0002",
+  "LIC-FONT-0003",
+  "LIC-FONT-0004",
+  "LIC-FS-0001",
+  "LIC-FS-0003",
+  "LIC-FS-0018",
+  "LIC-FS-0020",
+  "LIC-FS-0022",
+  "LIC-FS-0024",
+  "LIC-FS-0026",
+  "LIC-FS-0027",
+  "LIC-FS-0029",
+  "LIC-FS-0030",
+  "LIC-FS-0032",
+  "LIC-FS-0033",
+  "LIC-FS-0037",
+  "LIC-FS-0039",
+  "LIC-FS-0040",
+  "LIC-FS-0043",
+  "LIC-FS-0047",
+  "LIC-FS-0048",
+  "LIC-FS-0050",
+  "LIC-FS-0051",
+  "LIC-FS-0054",
+  "LIC-FS-0055",
+  "LIC-FS-0060",
+  "LIC-FS-0061",
+  "LIC-FS-0062",
+  "LIC-FS-0063",
+  "LIC-FS-0064",
+  "LIC-FS-0066",
+  "LIC-FS-0070",
+  "LIC-FS-0071",
+  "LIC-FS-0073",
+  "LIC-FS-0074",
+  "LIC-FS-0082",
+  "LIC-FS-0088",
+  "LIC-FS-0097",
+  "LIC-FS-0105",
+  "LIC-FS-0109",
+  "LIC-FS-0110",
+  "LIC-FS-0111",
+  "LIC-FS-0112",
+  "LIC-FS-0113",
+  "LIC-FS-0114",
+  "LIC-FS-0115",
+  "LIC-FS-0116",
+  "LIC-FS-0117",
+  "LIC-FS-0118",
+  "LIC-FS-0119",
+  "LIC-MUS-0001",
+  "LIC-MUS-0002",
+  "LIC-MUS-0003",
+  "LIC-MUS-0004",
+  "LIC-MUS-0005",
+  "LIC-OV-0011",
+  "LIC-OV-0060",
+  "LIC-QWEN-0001"
+ ],
+ "music": [],
+ "voices": [],
+ "voices_note": [
+  "voices: reference clips brought by Franco, cloned in Qwen3-TTS (LIC-QWEN-0001); no licence entry by Franco's decision (003 N0061); no voice imitates a real person: quotes are read by the channel's narrator"
+ ],
+ "real_people": {
+  "video": [
+   "Satoru Iwata, Genyo Takeda, Gunpei Yokoi: channel cartoons with a name badge, their own published words [F022] [F037] [F038] [F015]; the PlayStation 3 shopkeeper is a generic character"
+  ],
+  "thumbnail": [
+   "thumbnails R1, R3, R5: objects modelled in code and the channel's own narrator; no real person"
+  ]
+ },
+ "logos": [
+  "NINTENDO, Wii, PLAYSTATION and other names in plain letters of the channel font, no logo; consoles are plain invented boxes; no character, picture, sound or music of Nintendo"
+ ]
+}
