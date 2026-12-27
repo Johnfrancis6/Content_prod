@@ -320,6 +320,39 @@
    "file": "sources/SRC30_huawei_s_cloudmatrix_beats_nvidia_s_gb20.html",
    "sha256": "f56a459d970c3d0630bf41f48f9bf8a63a35e1cad96ae80ecb90df8362679d3e",
    "read_in_full": false
+  },
+  {
+   "id": "SRC31",
+   "kind": "press",
+   "title": "Nvidia halts China shipments of export-compliant chips",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC31_nvidia_halts_china_shipments_of_export_c.html",
+   "sha256": "a83a5651f526d965d1783cd433f0c7b75075042699f39a163cf931704c373db8",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC32",
+   "kind": "press",
+   "title": "Trump says he'll sign chip export control bill",
+   "publisher": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC32_trump_says_he_ll_sign_chip_export_contro.html",
+   "sha256": "1ce198d65f714fa471aa0ea1d5b4213df8272d2609f6edce0709409cb302e23a",
+   "read_in_full": false
+  },
+  {
+   "id": "SRC33",
+   "kind": "press",
+   "title": "Meituan says new AI model trained on domestic chips",
+   "publisher": "The Star",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/06/30/china039s-meituan-says-new-ai-model-trained-on-domestic-chips",
+   "accessed": "2026-12-27",
+   "file": "sources/SRC33_meituan_says_new_ai_model_trained_on_dom.html",
+   "sha256": "012c82b27a2655f5023985d53777d0dd884775ffef8ade56e2ffd20a8c6dc458",
+   "read_in_full": false
   }
  ],
  "facts": [
@@ -337,7 +370,7 @@
    "risk": "normal",
    "wording": "IDC, seen by Reuters",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F002",
@@ -351,9 +384,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "IDC counts units; other sources say far less; Huang said zero for some chips. Always say IDC and first half of 2026",
+   "wording": "IDC counts units; it did not say which Nvidia products are counted. Nvidia is the largest single supplier, it does not dominate. Always say IDC and first half of 2026",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F003",
@@ -369,7 +402,7 @@
    "risk": "normal",
    "wording": "IDC, seen by Reuters",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F004",
@@ -383,9 +416,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "keep \"at present\"; Nvidia is not pursuing licences for a successor either",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F005",
@@ -401,7 +434,7 @@
    "risk": "normal",
    "wording": "both governments limit the trade, not only Washington",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F006",
@@ -417,7 +450,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F007",
@@ -431,9 +464,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "people familiar with the matter; the companies did not respond; graphics cards, not the big AI chips",
+   "wording": "ordered, never \"bought\" or \"received\"; sources of Reuters; mainly wanted to run AI models. MUST be followed in the film by F069 (December pause)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F008",
@@ -447,9 +480,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "always with: Nvidia said it cannot guarantee to fill the orders",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F009",
@@ -465,7 +498,7 @@
    "risk": "normal",
    "wording": "FT via TrendForce; different count from the 3 million ordered, never add them",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F010",
@@ -479,9 +512,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "allegation; Megaspeed says it runs a legitimate business",
+   "wording": "allegation; Megaspeed says it runs a legitimate business. Re-check on publication day (hearing announced in Singapore on 28 December)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F011",
@@ -497,7 +530,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F012",
@@ -513,7 +546,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F013",
@@ -529,7 +562,7 @@
    "risk": "normal",
    "wording": "on paper, FP8, Epoch AI",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F014",
@@ -545,7 +578,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F015",
@@ -561,7 +594,7 @@
    "risk": "normal",
    "wording": "quote: \"The US overstates our achievements — we're still one generation behind in single-chip performance.\" People's Daily, English version",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F016",
@@ -577,7 +610,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F017",
@@ -593,7 +626,7 @@
    "risk": "normal",
    "wording": "Nvidia's own count",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F018",
@@ -609,7 +642,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F019",
@@ -623,9 +656,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "a researcher to the South China Morning Post",
+   "wording": "one researcher to the South China Morning Post, via Interesting Engineering",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F020",
@@ -639,14 +672,14 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "one researcher",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F021",
    "type": "fact",
-   "claim": "An engineer estimates about 10 engineers and more than six months to move a model whose source code is not public (Kimi K3)",
+   "claim": "One engineer estimates about 10 engineers and more than six months to move a model whose source code is not public (Kimi K3)",
    "value": 6,
    "unit": "months",
    "as_of": "2026",
@@ -655,9 +688,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "one engineer; the weights are public, only the source code is not: never say \"closed model\"",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F022",
@@ -673,7 +706,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F023",
@@ -689,7 +722,7 @@
    "risk": "normal",
    "wording": "three unnamed sources; DeepSeek did not comment",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F024",
@@ -705,7 +738,7 @@
    "risk": "normal",
    "wording": "reported; say reportedly",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F025",
@@ -721,7 +754,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F026",
@@ -737,7 +770,7 @@
    "risk": "normal",
    "wording": "The Register does not know which Huawei chip DeepSeek used",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F027",
@@ -753,7 +786,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F028",
@@ -767,9 +800,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "FT 2024, through a translation: say \"in 2024\", never the present tense",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F029",
@@ -785,7 +818,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F030",
@@ -799,9 +832,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "training DeepSeek-V4-Pro on CloudMatrix384; from the open recipe 11.67 % to 34.22 %, 2.93 times; their own measurement",
+   "wording": "share of the theoretical peak doing useful work (MFU), further training of DeepSeek-V4-Pro on CloudMatrix384; their own measurement; no Nvidia figure in the paper: never present it as the gap to Nvidia",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F031",
@@ -817,7 +850,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F032",
@@ -833,7 +866,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F033",
@@ -849,7 +882,7 @@
    "risk": "normal",
    "wording": "SemiAnalysis says the same (SRC06)",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F034",
@@ -865,7 +898,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F035",
@@ -879,14 +912,14 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "estimate by SemiAnalysis; it was still legal",
+   "wording": "SemiAnalysis estimate; say \"before the ban took effect\"",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F036",
    "type": "fact",
-   "claim": "China had stockpiled about 13 million stacks, enough for 1.6 million Ascend 910C",
+   "claim": "China had bought about 13 million stacks in all, enough for 1.6 million Ascend 910C",
    "value": 13,
    "unit": "million stacks",
    "as_of": "2025",
@@ -895,9 +928,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "SemiAnalysis estimate",
+   "wording": "SemiAnalysis estimate; cumulative purchases, partly used already: not a stock on the shelf",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F037",
@@ -911,15 +944,15 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "Epoch AI: what is left is expected to run out in 2026",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F038",
    "type": "fact",
    "claim": "CXMT's yield on HBM3E is 20 to 30 %, against about 70 % at SK Hynix",
-   "value": 25,
+   "value": null,
    "unit": "%",
    "as_of": "2026-10",
    "quote": "remain at just 20%–30%, well below the approximately 70% achieved by South Korea’s SK hynix",
@@ -927,9 +960,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "Reuters sources, via TrendForce; Morgan Stanley says about 40 %",
+   "wording": "Reuters sources in October, via TrendForce: say 20 to 30 %. In December Morgan Stanley said about 40 % at the start of mass production, Nomura about 25 %; CXMT confirms none. Date it",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F039",
@@ -937,7 +970,7 @@
    "claim": "The Information: Huawei has asked some customers to source the memory themselves",
    "value": null,
    "unit": null,
-   "as_of": "2026-12",
+   "as_of": "2026-11-04",
    "quote": "Huawei has asked some customers to source the memory themselves",
    "source": "SRC08",
    "locator": "text search on the quote",
@@ -945,7 +978,7 @@
    "risk": "sensitive",
    "wording": "The Information, not independently verified; say reportedly",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F040",
@@ -959,9 +992,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "anonymous sources; extent unclear",
+   "wording": "one route, described by one report; anonymous sources; extent unclear; \"reportedly\" must cover the whole sequence F040 to F043",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F041",
@@ -977,7 +1010,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F042",
@@ -993,7 +1026,7 @@
    "risk": "sensitive",
    "wording": "many stacks crack or warp on the way",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F043",
@@ -1009,7 +1042,7 @@
    "risk": "sensitive",
    "wording": "one broker, quoted by The Information",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F044",
@@ -1025,7 +1058,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F045",
@@ -1041,7 +1074,7 @@
    "risk": "normal",
    "wording": "told in 007: one line only",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F046",
@@ -1055,9 +1088,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "N3P, the process for Nvidia's newest chip",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F047",
@@ -1073,7 +1106,7 @@
    "risk": "normal",
    "wording": "the reason is Epoch’s reading: \"The likely reason is yield\"",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F048",
@@ -1089,7 +1122,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F049",
@@ -1103,9 +1136,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "TSMC says the die was an older one; all three say they follow the rules",
+   "wording": "TSMC says the die was the same older one analysed in 2024",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F050",
@@ -1121,12 +1154,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F051",
    "type": "fact",
-   "claim": "CloudMatrix gives almost double the computing power of the Nvidia GB200 rack",
+   "claim": "CloudMatrix 384 gives about 1.7 times the computing power of the Nvidia GB200 rack",
    "value": 1.7,
    "unit": "times",
    "as_of": "2025-04",
@@ -1135,9 +1168,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "300 against 180 petaflops; against the 2025 rack, not the newest one",
+   "wording": "300 against 180 petaflops on paper, 2025 machines: say \"about 1.7 times\" or \"seventy percent more\" and date it",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -1153,7 +1186,7 @@
    "risk": "normal",
    "wording": "SemiAnalysis: 3.9x or 4.1x depending on the version",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -1169,7 +1202,7 @@
    "risk": "normal",
    "wording": "estimate for the full year",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1183,9 +1216,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": null,
+   "wording": "on paper, Ascend 950 against B300; Huawei alone against Nvidia WORLDWIDE",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F055",
@@ -1201,7 +1234,7 @@
    "risk": "normal",
    "wording": "at most 6 % at the edge of their range",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F056",
@@ -1217,7 +1250,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F057",
@@ -1233,7 +1266,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F058",
@@ -1249,7 +1282,7 @@
    "risk": "normal",
    "wording": "DeepSeek's own statement; it does not say how the work was shared",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F059",
@@ -1265,7 +1298,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F060",
@@ -1281,7 +1314,7 @@
    "risk": "normal",
    "wording": "DeepSeek's internal test, not checked by others",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F061",
@@ -1297,7 +1330,7 @@
    "risk": "normal",
    "wording": "Dwarkesh Podcast, April 2026; he sells the chips",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F062",
@@ -1313,7 +1346,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F063",
@@ -1329,7 +1362,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F064",
@@ -1343,9 +1376,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
-   "wording": "RE-CHECK before publication; on 27 December no signature confirmed",
+   "wording": "RE-CHECK before publication; on 27 December no signature confirmed; the deadline date is uncertain, do not say it; tighter control, not a total ban",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F065",
@@ -1361,7 +1394,7 @@
    "risk": "sensitive",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F066",
@@ -1383,7 +1416,7 @@
     ],
     "code": "calc/F066.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F067",
@@ -1397,7 +1430,7 @@
    "locator": "computed from F054",
    "status": "verified",
    "risk": "normal",
-   "wording": "the viewer sum: 4 x 7 = 28. Epoch rounds to 25 times and less than 4 %",
+   "wording": "the viewer sum: 4 x 7 = 28; always followed by \"with the exact figures, about 25\" (F070). Huawei against Nvidia worldwide",
    "calc": {
     "formula": "4 x 7",
     "inputs": [
@@ -1405,7 +1438,7 @@
     ],
     "code": "calc/F067.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F068",
@@ -1427,7 +1460,71 @@
     ],
     "code": "calc/F068.py"
    },
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F069",
+   "type": "fact",
+   "claim": "Reuters, 15 December 2026: Nvidia paused several chips allowed for China and called off the small December shipments of the RTX Pro 5500",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-15",
+   "quote": "Nvidia also called off small shipments of the sought-after RTX Pro 5500 planned for December",
+   "source": "SRC31",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "two anonymous sources of Reuters; reason and duration unknown; the 3 million orders are not said to be cancelled. Re-check before publication",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F070",
+   "type": "fact",
+   "claim": "Epoch AI: Huawei produces roughly 25 times less computing power than Nvidia in 2026",
+   "value": 25,
+   "unit": "times",
+   "as_of": "2026-09",
+   "quote": "leaving Huawei producing roughly 25× less compute than Nvidia in 2026",
+   "source": "SRC03",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "on paper, Huawei against Nvidia worldwide",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F071",
+   "type": "fact",
+   "claim": "Meituan says it trained a very large AI model from start to finish on 50,000 domestic chips",
+   "value": 50000,
+   "unit": "chips",
+   "as_of": "2026-06-30",
+   "quote": "complete end-to-end training and inference on a 50,000-chip domestic compute cluster",
+   "source": "SRC33",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "company statement; it did not name the chip maker",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F072",
+   "type": "fact",
+   "claim": "Under the bill, the best Nvidia chips cannot be licensed for China, older ones such as the H200 still can",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-25",
+   "quote": "could issue licenses for covered chips with 15 days",
+   "source": "SRC32",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "sensitive",
+   "wording": "not a total ban",
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],

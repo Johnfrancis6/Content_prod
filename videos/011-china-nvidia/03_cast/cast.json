@@ -1,0 +1,159 @@
+{
+ "video": "011-china-nvidia",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "b49f203",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "Z"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "The Cook",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "stands for the AI engineers who have to change stoves; invented, nobody in particular",
+    "temperament": "stubborn, hopeful, a little burnt",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Round sticker head, short dark hair, white apron over a hoodie, pencil behind the ear, rolled sleeves, flour on the cheek; eyebrows burnt off in scene C, grown back in scene G. Modern clothes, no accent, no cliché: only the kitchen tells the story.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH02",
+   "label": "The Big Stove",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the Nvidia chip: everybody wants it, and it does not care",
+    "temperament": "sleepy, calm, enormous",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "G",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Big green cast-iron stove, two half-closed eyes on the oven door, one round window as a mouth-less face, brass knobs with numbers on the left, warm glow inside. No logo. Small camping version in B and G.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH03",
+   "label": "The Little Stove",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "the Huawei chip: made at home, wants to be chosen",
+    "temperament": "eager, proud, easily hurt",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Small red enamel stove, two big round eyes, knobs with letters on the right, a flame that jumps when it is happy, two short legs. Gets a tape measure in E, a pen behind the pipe in G and Z. No logo; a separate sign says HUAWEI.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH04",
+   "label": "Jensen Huang",
+   "base_id": "jensen-huang",
+   "status": "base",
+   "story": {
+    "archetype": "boss of Nvidia, real quote only (F061)",
+    "temperament": "calm, sales smile that fades",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "free"
+   },
+   "scenes": [
+    "G"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "cartoon from the channel base",
+    "status": "draft"
+   }
+  }
+ ]
+}
