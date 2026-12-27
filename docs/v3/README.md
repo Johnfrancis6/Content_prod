@@ -9,6 +9,7 @@ The production system from video 003 on (CLAUDE.md points here since 2026-12-14)
 | `sessions.md` | start, one active session, handover, how sessions are counted |
 | `evaluation.md` | the 10 criteria |
 | `autonomous.md` | autonomous mode from 010 (D-143): who decides, when to stop, order of sessions |
+| `montage_progress.md` | how the picture improves film after film, and the log (D-144) |
 | `tests.md` | running audience tests, rules and readings (D-142) |
 | `blocks/A.md` … `D.md` | one card per block |
 | `setup.sh` | one setup script (tested 2026-12-13, ≈ 11 s) |

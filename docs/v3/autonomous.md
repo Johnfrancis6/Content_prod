@@ -22,7 +22,7 @@ Since 2026-12-27, "for the moment" (« pour  le moment »): **the system designs
 2. **Models**: 007 for explaining, 008 and 009 for picture and rhythm. Their files are open; copy the method, not the jokes.
 3. **Narration judge** (trial): after the Braintrust fixes and before the voice, a fresh subagent that sees only the script and the title scores 1–5: hook, clarity, rhythm, emotion, ending, each with one quoted line as proof. Under 3: one correction pass, no second judging. On the final film, a fresh subagent scores again on the transcript with its real times. Both go to `02_story/judge.md`; neither blocks. They will be compared with Franco's score and the retention. It reads; it does not hear the voice: say so.
 4. Watch the whole final film as stills (one every 2 s at most) and read the transcript at its real times before V4. List known weak points honestly for Franco.
-5. The tests of `docs/v3/tests.md` run as written (T2: 010 plain call, 011 call with a reason). No other system change.
+5. The tests of `docs/v3/tests.md` run as written (T2: 010 plain call, 011 call with a reason). No other system change, except the picture: **`docs/v3/montage_progress.md`** (D-144), two weak points fixed per film.
 
 ## One session per video, in order
 - One session does the video from block A to V4 (autocompaction on). A new session only when the old one cannot go on; then the handover of `sessions.md`.
