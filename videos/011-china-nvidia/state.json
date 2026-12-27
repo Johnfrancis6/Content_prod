@@ -1,6 +1,6 @@
 {
  "video": "011-china-nvidia",
- "stage": "block_D_running",
+ "stage": "V4",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": null,
+ "waiting_for": "franco: V4 (final film: score 1-5 and one sentence)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-27T14:36:00Z"
+ "updated": "2026-12-27T17:20:00Z"
 }

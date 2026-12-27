@@ -25,18 +25,18 @@
    "voice": "N:tension",
    "text": "Selon la presse, ça se passe en Chine. Et la Chine ne manque pas de puces Nvidia. Plus de six cent mille y ont été livrées rien qu'au premier semestre 2026.",
    "start": 8.714,
-   "end": 17.164,
+   "end": 17.172,
    "en_start": 8.714,
    "rate": 1,
-   "wer": 0.103,
-   "take": "s1235",
+   "wer": 0.009,
+   "take": "s1237",
    "sentences": [
     8.714,
     10.974,
     13.414
    ],
    "aligned": true,
-   "gain_db": 3.9
+   "gain_db": 4.6
   },
   {
    "id": "L01.03.01",
@@ -892,17 +892,17 @@
    "voice": "N:reveal",
    "text": "CXMT, le champion chinois, deux. Peut-être trois, disaient les sources de Reuters en octobre.",
    "start": 367.642,
-   "end": 373.522,
+   "end": 373.931,
    "en_start": 367.642,
    "rate": 1,
    "wer": 0.104,
-   "take": "s1235",
+   "take": "s1237",
    "sentences": [
     367.642,
-    371.122
+    370.933
    ],
    "aligned": true,
-   "gain_db": 7.4
+   "gain_db": 6.1
   },
   {
    "id": "L05.01.04",
@@ -1128,31 +1128,31 @@
    "voice": "N:calm",
    "text": "Faites-le avec moi. Pour chaque puce d'IA de Huawei cette année, combien Nvidia en fait-il ? Environ quatre, estime Epoch.",
    "start": 469.705,
-   "end": 477.336,
+   "end": 477.365,
    "en_start": 469.705,
-   "rate": 1,
-   "wer": 0.099,
-   "take": "s1235",
+   "rate": 1.106,
+   "wer": 0.077,
+   "take": "s1237",
    "sentences": [
     469.705,
-    470.984,
-    475.455
+    470.765,
+    475.307
    ],
    "aligned": true,
-   "gain_db": 4.6
+   "gain_db": 6.6
   },
   {
    "id": "L06.02.02",
    "voice": "N:explain",
    "text": "Et combien d'assiettes sert chacune, quand celle de Huawei en sert une ? Vous vous rappelez, la moitié ? C'était un fourneau de 2022. Face à un neuf, sur le papier, c'est environ sept.",
-   "start": 477.498,
+   "start": 477.525,
    "end": 487.304,
    "en_start": 477.498,
    "rate": 1,
    "wer": 0.05,
    "take": "s1235",
    "sentences": [
-    477.498,
+    477.525,
     481.418,
     482.689,
     484.658
@@ -1181,35 +1181,35 @@
    "voice": "N:reveal",
    "text": "Vingt-huit. Vingt-huit assiettes contre une. Avec les chiffres exacts, Epoch trouve environ vingt-cinq.",
    "start": 490.581,
-   "end": 497.536,
+   "end": 496.627,
    "en_start": 490.581,
    "rate": 1,
-   "wer": 0.111,
-   "take": "s1235",
+   "wer": 0.048,
+   "take": "s1237",
    "sentences": [
     490.581,
     491.661,
     493.941
    ],
    "aligned": true,
-   "gain_db": 7.3
+   "gain_db": 5.8
   },
   {
    "id": "L06.02.05",
    "voice": "N:calm",
    "text": "Epoch est un groupe de recherche, et c'est Nvidia pour le monde entier. Mais cela veut dire que cette année, Huawei produit moins de quatre pour cent de la puissance de calcul de Nvidia.",
    "start": 497.703,
-   "end": 507.081,
+   "end": 506.99,
    "en_start": 497.703,
    "rate": 1,
-   "wer": 0.028,
-   "take": "s1235",
+   "wer": 0.021,
+   "take": "s1237",
    "sentences": [
     497.703,
-    501.568
+    501.633
    ],
    "aligned": true,
-   "gain_db": 5.8
+   "gain_db": 5.7
   },
   {
    "id": "L06.02.06",
@@ -1551,54 +1551,52 @@
   {
    "id": "L09.02.01",
    "voice": "N:calm",
-   "text": "Va-t-elle rattraper son retard ? Epoch pense que les puces de Huawei garderont trois à quatre ans de retard, au moins jusqu'en 2030.",
+   "text": "Va-t-elle rattraper son retard ? Selon Epoch, Huawei gardera trois à quatre ans de retard, jusqu'en 2030 au moins.",
    "start": 652.776,
-   "end": 660.0,
+   "end": 658.692,
    "en_start": 652.776,
    "rate": 1.12,
-   "wer": 0.031,
-   "take": "s1235",
+   "wer": 0.037,
+   "take": "s1237",
    "sentences": [
     652.776,
-    654.318
+    654.163
    ],
    "aligned": true,
-   "gain_db": 6.0,
-   "over_s": 1.27
+   "gain_db": 5.6
   },
   {
    "id": "L09.02.02",
    "voice": "N:tension",
    "text": "Mais regardez le cuisinier. Il a arrêté de copier le fourneau. Il écrit son propre livre.",
-   "start": 660.16,
-   "end": 663.966,
+   "start": 658.852,
+   "end": 663.427,
    "en_start": 658.779,
-   "rate": 1.12,
+   "rate": 1,
    "wer": 0.0,
    "take": "s1235",
    "sentences": [
-    660.16,
-    661.373,
-    662.876
+    658.852,
+    660.539,
+    662.206
    ],
    "aligned": true,
-   "gain_db": 2.8,
-   "over_s": 0.17
+   "gain_db": 1.8
   },
   {
    "id": "L09.02.03",
    "voice": "N:question",
    "text": "Alors, qu'est-ce qui arrivera en premier : le livre, le frigo ou l'atelier ? Un mot, en commentaire.",
-   "start": 664.126,
-   "end": 670.203,
+   "start": 663.85,
+   "end": 669.926,
    "en_start": 663.85,
    "rate": 1,
    "wer": 0.0,
    "take": "s1235",
    "sentences": [
-    664.126,
-    666.042,
-    668.724
+    663.85,
+    665.765,
+    668.447
    ],
    "aligned": true,
    "gain_db": 4.8

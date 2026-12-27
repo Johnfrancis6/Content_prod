@@ -203,6 +203,27 @@
   "by": "research, SRC30"
  },
  {
+  "path": "sources/SRC31_nvidia_halts_china_shipments_of_export_c.html",
+  "sha256": "a83a5651f526d965d1783cd433f0c7b75075042699f39a163cf931704c373db8",
+  "drive_id": "1FdkQwtrHFIzQU_L4m7_hGrPimTzPVauk",
+  "added": "2026-12-27",
+  "by": "research, SRC31"
+ },
+ {
+  "path": "sources/SRC32_trump_says_he_ll_sign_chip_export_contro.html",
+  "sha256": "1ce198d65f714fa471aa0ea1d5b4213df8272d2609f6edce0709409cb302e23a",
+  "drive_id": "1vGsma3B6tq7E9c8Bas9NrNds3lNhO_ZY",
+  "added": "2026-12-27",
+  "by": "research, SRC32"
+ },
+ {
+  "path": "sources/SRC33_meituan_says_new_ai_model_trained_on_dom.html",
+  "sha256": "012c82b27a2655f5023985d53777d0dd884775ffef8ade56e2ffd20a8c6dc458",
+  "drive_id": "1J8lBi20RtPgPrJ3Nr_nfneuqpEe-3hUR",
+  "added": "2026-12-27",
+  "by": "research, SRC33"
+ },
+ {
   "path": "04_audio/voice.mp3",
   "sha256": "be4dab2b1646366f2fee02bea02c0ac713b4cad4122298d21f7e881f63ebbf27",
   "drive_id": "1GcCFvjmBNaPVVAZJs1PoU9ZSkgQC85fj",
@@ -215,6 +236,62 @@
   "drive_id": "1oEdwCdh1rqZus1SYuyPwfZ7DMe3ivcnq",
   "added": "2026-12-27",
   "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235 and 1237"
+ },
+ {
+  "path": "04_audio/fr/voice_fr.wav",
+  "sha256": "0d5b63f28d4117a0772b40ab825de2f752f41bded5fd559e3973073d6ea98e3c",
+  "drive_id": "1AmLlj0YWd5yiXthf0k2a9BBLi0dDDcjA",
+  "added": "2026-12-27",
+  "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235 and 1237"
+ },
+ {
+  "path": "00_PUBLISH/011-china-nvidia_final.mp4",
+  "sha256": "dd987ba068ec012a26f17a198c6fa64563e6be5c29697723d615093df7e758e7",
+  "drive_id": "1a9TWkqIUkJdFNs3E9i1L3_H56hFzKjtW",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.m4a",
+  "sha256": "b348aa685a4b01483e8c232e14996b4ebee24cf13084bcbbe78a0ceab9cb85e2",
+  "drive_id": "1w-XIbhpfkD788jq7K5kH7CdB74ECy4KW",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.wav",
+  "sha256": "22bb393e5b7e2a14940404296a1e0419b9a501150c361d85dbbc8e74a3599a26",
+  "drive_id": "1cZOS8rcZP_Pbc07eLTNVf7u4RUEXW1Mt",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/description.txt",
+  "sha256": "a93cf6a9597f1bbf80dfcb39b0c58bdc561e987957437de6baa94a849428a37d",
+  "drive_id": "1VN5H_P2Hlq93ApRv4-FiXX3ncT4Nj2rS",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/pinned_comment.txt",
+  "sha256": "a65289596e3fc95a23f7f7839a6dd636b709dab5b98b35e5ffe9dfd4b9ed5da0",
+  "drive_id": "1wi_kQft3sEKjaUoFQJyMyE9l3-ZKUDpP",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/subtitles_en.srt",
+  "sha256": "37780b50aa93214691d5d737b56b70dcab2131f0284d698fe0da96fdbece0ca0",
+  "drive_id": "1IIdeaQo7MWviPpSYMG0CmQ7BptVH9kxP",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/subtitles_fr.srt",
+  "sha256": "015871fc0bd76a62c485de623c94b1d27cf2efe650e7e13f66ba50c5dd67f191",
+  "drive_id": "15mA2aYPygnXAdfLrtJwWmVdnWbqmmdd2",
+  "added": "2026-12-27",
+  "by": "final files"
  },
  {
   "path": "00_PUBLISH/thumbnail_1_WRONG_PART.png",
@@ -234,6 +311,20 @@
   "path": "00_PUBLISH/thumbnail_3_28x.png",
   "sha256": "c64d5ba8ba14dd1cd4dc795fb3702a3aceb4e84a1d4e383a2704f7608ebbb0ce",
   "drive_id": "1IZfuE8K92Rab60tWwioJE-m2Ck6nBCuf",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/titles.txt",
+  "sha256": "37b06d91daee74b99fca828ba0c2db5dbe518c265a3f6062c8489478c77c09ae",
+  "drive_id": "1SPjpncbUcVrzrAlJmOjgTnz_LeWrmfli",
+  "added": "2026-12-27",
+  "by": "final files"
+ },
+ {
+  "path": "00_PUBLISH/upload_guide.md",
+  "sha256": "afa11425447b2f5256df191ceacedce8ccc7a7417f152f4312d7b218ecfcb6d8",
+  "drive_id": "1eMAB97jqMRz-OWeJXX1dvSC3e1ePW3Vo",
   "added": "2026-12-27",
   "by": "final files"
  },

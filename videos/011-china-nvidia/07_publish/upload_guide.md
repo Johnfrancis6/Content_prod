@@ -5,6 +5,7 @@ Préparé le 2026-12-27. Je ne publie rien : c'est toi qui mets la vidéo en lig
 ## Avant de publier
 1. **Demande-moi de revérifier l'actualité le jour même.** La loi américaine sur les puces est votée ; au 27 décembre 2026 je n'ai pas trouvé de signature. La vidéo dit qu'il manque la signature : si la loi est signée avant la mise en ligne, je refais cette phrase.
 2. **Ouvre toi-même les 3 liens de la description.**
+3. **La 007 (ASML) doit être en ligne avant** : à 7:00, le film la montre (« our ASML film »).
 
 ## Les fichiers
 | Quoi | Fichier |
