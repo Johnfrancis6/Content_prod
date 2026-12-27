@@ -1,0 +1,72 @@
+[
+ {
+  "id": "N0001",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "system redesign session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "subject and angle of video 012",
+  "problem": "Franco, 2026-12-27: « Nintendo » (which subject for 012), then « je valide l'angle mais veille a ce que la qualite du montage s'ameliore au fure et mesure »",
+  "resolution": "Subject and angle approved: the weakest console wins. Everything else before V4 delegated (D-143); picture: D-144."
+ },
+ {
+  "id": "N0002",
+  "stage": "producer_pick",
+  "author": "producer",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "this session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "titles and thumbnails (P)",
+  "problem": "Which title and thumbnail by default?",
+  "resolution": "Delegated (D-143). Default: \"Nintendo Had the Stronger Console. It Lost.\" with N1: about ten channels already say \"weaker console wins\"; the defeat is the untold half, and it is true."
+ },
+ {
+  "id": "N0003",
+  "stage": "producer_pick",
+  "author": "producer",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "this session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "person followed",
+  "problem": "Whom do we follow?",
+  "resolution": "Delegated (D-143). Satoru Iwata: he lost with the strong machine, won with the weak one, lost again, and paid with his own salary. Every step has a primary source."
+ },
+ {
+  "id": "N0004",
+  "stage": "producer_pick",
+  "author": "producer",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "this session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "object of the film",
+  "problem": "Which everyday object carries the explanations?",
+  "resolution": "Delegated (D-143). A bicycle in a street of race cars: old parts = mature chips, riders who never drive = new players, a park with tickets = the games. Its wheel also gives links between scenes (D-144). Never used before on the channel."
+ },
+ {
+  "id": "N0005",
+  "stage": "producer_pick",
+  "author": "producer",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "this session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "subscribe call",
+  "problem": "Which wording for the first call (T2 covers 010 and 011 only)?",
+  "resolution": "Delegated (D-143). Plain and short, right after the first real answer (the old parts), because the 011 judge placed a likely exit on an early call at 0:48."
+ }
+]
