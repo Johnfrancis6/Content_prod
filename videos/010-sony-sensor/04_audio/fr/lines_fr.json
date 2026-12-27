@@ -1,0 +1,1851 @@
+{
+ "total_s": 692.61,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "voice": "N:hook",
+   "text": "Ouvrez l'objectif principal d'un iPhone 18 Pro Max : il y a un œil dedans.",
+   "start": 0.0,
+   "end": 4.528,
+   "en_start": 0.0,
+   "rate": 1.024,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    0.0,
+    3.353
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L01.01.02",
+   "voice": "N:reveal",
+   "text": "Il n'est pas à Apple. Il est à Sony.",
+   "start": 4.688,
+   "end": 6.893,
+   "en_start": 4.684,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    4.688,
+    6.124
+   ],
+   "aligned": true,
+   "gain_db": 7.4
+  },
+  {
+   "id": "L01.02.01",
+   "voice": "N:irony",
+   "text": "Oui, ce Sony-là. Celui dont les téléphones sont passés de trente-neuf millions par an à trois millions.",
+   "start": 7.781,
+   "end": 12.555,
+   "en_start": 7.781,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    7.781,
+    9.521
+   ],
+   "aligned": true,
+   "gain_db": 9.2
+  },
+  {
+   "id": "L01.02.02",
+   "voice": "N:irony",
+   "text": "Et le Galaxy S26 Ultra de Samsung ? Sony y est aussi, derrière le grand zoom.",
+   "start": 14.283,
+   "end": 19.85,
+   "en_start": 14.283,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    14.283,
+    17.483
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L01.03.01",
+   "voice": "N:question",
+   "text": "Alors, comment perdre la guerre du téléphone, et finir dans les téléphones qui vous ont battu ?",
+   "start": 20.459,
+   "end": 24.965,
+   "en_start": 20.459,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    20.459
+   ],
+   "aligned": true,
+   "gain_db": 3.8
+  },
+  {
+   "id": "L01.03.02",
+   "voice": "N:question",
+   "text": "Pourquoi est-ce si dur, une petite puce qui voit ? Et combien de temps Sony peut-il la garder ?",
+   "start": 25.171,
+   "end": 30.029,
+   "en_start": 25.171,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    25.171,
+    28.171
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "La réponse commence dans un cimetière. Japon, 1983. Des ingénieurs s'approchent d'une tombe, et collent une puce sur la pierre.",
+   "start": 30.993,
+   "end": 38.994,
+   "en_start": 30.993,
+   "rate": 1,
+   "wer": 0.01,
+   "take": "s1235",
+   "sentences": [
+    30.993,
+    33.073,
+    35.358
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:question",
+   "text": "Qui est sous cette pierre ? Et pourquoi une puce ?",
+   "start": 39.332,
+   "end": 41.685,
+   "en_start": 39.332,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    39.332,
+    40.644
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L02.01.03",
+   "voice": "N:irony",
+   "text": "Avant de le savoir, abonnez-vous, juste en dessous !",
+   "start": 42.507,
+   "end": 45.032,
+   "en_start": 42.507,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    42.507
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L02.02.01",
+   "voice": "N:calm",
+   "text": "Il s'appelle Kazuo Iwama. Avant Sony, il travaillait dans un institut qui étudiait les séismes. Un sol qui tremble ne lui fait pas peur.",
+   "start": 47.197,
+   "end": 54.773,
+   "en_start": 47.197,
+   "rate": 1.067,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    47.197,
+    48.943,
+    52.575
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L02.02.02",
+   "voice": "N:calm",
+   "text": "En 1970, Sony se met à une toute nouvelle invention américaine : une puce qui pourrait apprendre à voir. Ils l'appellent l'œil électronique.",
+   "start": 54.933,
+   "end": 62.835,
+   "en_start": 54.915,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1235",
+   "sentences": [
+    54.933,
+    59.383,
+    61.313
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L02.02.03",
+   "voice": "N:reveal",
+   "text": "Deux ans plus tard, elle voit. Soixante-quatre points. L'œil de cet iPhone en a quarante-huit millions. Mais soixante-quatre, ça suffit pour une lettre. Un S.",
+   "start": 63.173,
+   "end": 72.548,
+   "en_start": 63.173,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    63.173,
+    64.743,
+    66.293,
+    69.253,
+    71.933
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L02.02.04",
+   "voice": "N:irony",
+   "text": "Vous devinez pourquoi.",
+   "start": 73.043,
+   "end": 73.999,
+   "en_start": 73.043,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    73.043
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L02.03.01",
+   "voice": "N:tension",
+   "text": "Mais ça coûte une fortune. D'après Sony, les autres abandonnent, l'un après l'autre. Et de plus en plus de gens disent à Iwama d'arrêter.",
+   "start": 75.0,
+   "end": 82.042,
+   "en_start": 75.0,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    75.0,
+    76.76,
+    79.898
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L02.03.02",
+   "voice": "N:irony",
+   "text": "« Mais qui va acheter ça ? »",
+   "start": 82.679,
+   "end": 83.699,
+   "en_start": 82.679,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    82.679
+   ],
+   "aligned": true,
+   "gain_db": 8.3
+  },
+  {
+   "id": "L02.03.03",
+   "voice": "N:calm",
+   "text": "Mais en 1976, Iwama devient président de Sony. Et l'œil reste ouvert.",
+   "start": 84.677,
+   "end": 89.879,
+   "en_start": 84.677,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    84.677,
+    88.757
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L02.03.04",
+   "voice": "N:calm",
+   "text": "Vers 1979, l'œil a avalé vingt milliards de yens. Sony ne pense pas les regagner avant la fin du siècle.",
+   "start": 90.306,
+   "end": 97.746,
+   "en_start": 90.306,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    90.306,
+    95.226
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L02.03.05",
+   "voice": "N:calm",
+   "text": "Il continue. En 1980, l'œil a un travail, dans des avions de ligne : il filme le décollage. En 1982, Iwama meurt. Et son projet perd toujours de l'argent.",
+   "start": 98.382,
+   "end": 108.864,
+   "en_start": 98.382,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    98.382,
+    99.522,
+    103.261,
+    104.662,
+    107.281
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L02.03.06",
+   "voice": "N:reveal",
+   "text": "Alors, l'année suivante, son équipe lui annonce la nouvelle comme elle peut. Ça marche. La voilà. Une puce. Et un peu de colle.",
+   "start": 109.593,
+   "end": 117.501,
+   "en_start": 109.593,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    109.593,
+    113.793,
+    114.59,
+    115.713,
+    116.773
+   ],
+   "aligned": true,
+   "gain_db": 6.8
+  },
+  {
+   "id": "L02.03.07",
+   "voice": "N:tension",
+   "text": "Tout est remboursé en 1989. Puis, dit le musée japonais des puces, cet œil devient la plus grosse source de profit de Sony. Alors pourquoi cesser de miser dessus ? Pour le voir, il nous faut de la pluie.",
+   "start": 118.86,
+   "end": 130.483,
+   "en_start": 118.86,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    118.86,
+    121.239,
+    126.62,
+    128.76
+   ],
+   "aligned": true,
+   "gain_db": 2.6
+  },
+  {
+   "id": "L03.01.01",
+   "voice": "N:explain",
+   "text": "Posez mille seaux sur un toit, bien en rangs. Il pleut. Pendant une seconde.",
+   "start": 131.45,
+   "end": 136.179,
+   "en_start": 131.45,
+   "rate": 1,
+   "wer": 0.069,
+   "take": "s1235",
+   "sentences": [
+    131.45,
+    134.53,
+    135.173
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L03.01.02",
+   "voice": "N:explain",
+   "text": "La plupart sont pleins. Mais ceux derrière la cheminée sont restés secs. Enlevez la cheminée, et regardez les seaux d'en haut.",
+   "start": 137.178,
+   "end": 143.39,
+   "en_start": 137.178,
+   "rate": 1,
+   "wer": 0.029,
+   "take": "s1235",
+   "sentences": [
+    137.178,
+    138.538,
+    141.038
+   ],
+   "aligned": true,
+   "gain_db": 3.4
+  },
+  {
+   "id": "L03.01.03",
+   "voice": "N:reveal",
+   "text": "Elle est toujours là. Une cheminée, dessinée en seaux secs.",
+   "start": 144.7,
+   "end": 148.084,
+   "en_start": 144.7,
+   "rate": 1,
+   "wer": 0.064,
+   "take": "s1235",
+   "sentences": [
+    144.7,
+    146.0
+   ],
+   "aligned": true,
+   "gain_db": 7.3
+  },
+  {
+   "id": "L03.01.04",
+   "voice": "N:explain",
+   "text": "C'est ça, un appareil photo. La pluie, c'est la lumière. Les seaux, ce sont les points. Plein, c'est clair. Vide, c'est sombre.",
+   "start": 149.198,
+   "end": 155.117,
+   "en_start": 149.198,
+   "rate": 1.114,
+   "wer": 0.052,
+   "take": "s1235",
+   "sentences": [
+    149.198,
+    150.692,
+    151.881,
+    153.074,
+    154.175
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L03.01.05",
+   "voice": "N:question",
+   "text": "Il y a juste un problème. Quelqu'un doit mesurer chaque seau.",
+   "start": 155.277,
+   "end": 158.834,
+   "en_start": 155.222,
+   "rate": 1,
+   "wer": 0.041,
+   "take": "s1235",
+   "sentences": [
+    155.277,
+    157.302
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L03.02.01",
+   "voice": "N:explain",
+   "text": "Le vieil œil, celui de la tombe, fait comme une chaîne de pompiers. Chaque seau passe au suivant, puis au suivant, jusqu'à un seul type avec une règle.",
+   "start": 160.254,
+   "end": 168.631,
+   "en_start": 160.254,
+   "rate": 1,
+   "wer": 0.017,
+   "take": "s1235",
+   "sentences": [
+    160.254,
+    164.434
+   ],
+   "aligned": true,
+   "gain_db": 2.5
+  },
+  {
+   "id": "L03.02.02",
+   "voice": "N:calm",
+   "text": "L'image est belle. Mais la chaîne est lente. Et la vidéo n'attend pas.",
+   "start": 169.69,
+   "end": 173.491,
+   "en_start": 169.69,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    169.69,
+    170.95,
+    172.402
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L03.02.03",
+   "voice": "N:explain",
+   "text": "Voici une autre façon. On met une règle dans chaque seau. Plus de chaîne. C'est bien plus rapide, et ça consomme moins.",
+   "start": 174.127,
+   "end": 180.414,
+   "en_start": 174.127,
+   "rate": 1,
+   "wer": 0.022,
+   "take": "s1235",
+   "sentences": [
+    174.127,
+    175.626,
+    177.176,
+    178.207
+   ],
+   "aligned": true,
+   "gain_db": 1.2
+  },
+  {
+   "id": "L03.02.04",
+   "voice": "N:irony",
+   "text": "Sauf que l'image sort sombre, et pleine de bruit.",
+   "start": 180.864,
+   "end": 183.542,
+   "en_start": 180.864,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    180.864
+   ],
+   "aligned": true,
+   "gain_db": 7.1
+  },
+  {
+   "id": "L03.02.05",
+   "voice": "N:question",
+   "text": "Vous avez donc la chaîne de seaux la plus vendue au monde. Et à côté, un truc rapide, et moche. Vous payez pour lequel ?",
+   "start": 184.686,
+   "end": 191.791,
+   "en_start": 184.686,
+   "rate": 1,
+   "wer": 0.022,
+   "take": "s1235",
+   "sentences": [
+    184.686,
+    187.886,
+    190.746
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L04.01.01",
+   "voice": "N:calm",
+   "text": "En 2004, Sony est numéro un mondial avec le vieil œil. Les fabricants d'appareils sont à la porte, et ils en veulent plus.",
+   "start": 192.709,
+   "end": 199.39,
+   "en_start": 192.709,
+   "rate": 1.029,
+   "wer": 0.021,
+   "take": "s1235",
+   "sentences": [
+    192.709,
+    196.394
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L04.01.02",
+   "voice": "N:irony",
+   "text": "« On prend tout ce que vous avez ! »",
+   "start": 199.55,
+   "end": 200.925,
+   "en_start": 199.546,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    199.55
+   ],
+   "aligned": true,
+   "gain_db": 7.3
+  },
+  {
+   "id": "L04.01.03",
+   "voice": "N:reveal",
+   "text": "Et Sony dit non. Plus un yen pour de nouvelles chaînes. Il mise sur le moche.",
+   "start": 201.93,
+   "end": 207.178,
+   "en_start": 201.93,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    201.93,
+    203.57,
+    206.07
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L04.01.04",
+   "voice": "N:calm",
+   "text": "Ça a l'air fou. Mais une chaîne, même excellente, reste une chaîne. Un de ses chefs des capteurs le dira plus tard : avec le vieil œil seul, on se serait éteints à petit feu.",
+   "start": 208.059,
+   "end": 217.496,
+   "en_start": 208.059,
+   "rate": 1,
+   "wer": 0.023,
+   "take": "s1235",
+   "sentences": [
+    208.059,
+    209.394,
+    212.305,
+    214.502
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L04.01.05",
+   "voice": "N:tension",
+   "text": "D'accord. Mais voilà Sony avec un œil qui voit mal dans le noir. Et la raison est presque bête.",
+   "start": 217.656,
+   "end": 223.12,
+   "en_start": 217.656,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    217.656,
+    218.456,
+    221.876
+   ],
+   "aligned": true,
+   "gain_db": 3.5
+  },
+  {
+   "id": "L05.01.01",
+   "voice": "N:explain",
+   "text": "Remontez sur le toit. Chaque seau a sa règle, maintenant. Et une règle, ça demande des fils. Alors, où presque tout le monde a mis les fils ?",
+   "start": 224.365,
+   "end": 232.185,
+   "en_start": 224.365,
+   "rate": 1,
+   "wer": 0.019,
+   "take": "s1235",
+   "sentences": [
+    224.365,
+    225.945,
+    228.085,
+    230.023
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L05.01.02",
+   "voice": "N:irony",
+   "text": "Au-dessus des seaux.",
+   "start": 232.429,
+   "end": 233.391,
+   "en_start": 232.429,
+   "rate": 1,
+   "wer": 0.188,
+   "take": "s1235",
+   "sentences": [
+    232.429
+   ],
+   "aligned": true,
+   "gain_db": 9.7
+  },
+  {
+   "id": "L05.01.03",
+   "voice": "N:explain",
+   "text": "Faites-le avec moi. Cent gouttes tombent sur votre seau. Les fils en arrêtent la moitié. Combien entrent ?",
+   "start": 234.153,
+   "end": 239.758,
+   "en_start": 234.153,
+   "rate": 1,
+   "wer": 0.157,
+   "take": "s1235",
+   "sentences": [
+    234.153,
+    235.21,
+    237.233,
+    239.093
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L05.01.04",
+   "voice": "N:calm",
+   "text": "Cinquante. Et voilà votre image sombre.",
+   "start": 241.381,
+   "end": 243.612,
+   "en_start": 241.381,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    241.381,
+    242.169
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L05.01.05",
+   "voice": "N:question",
+   "text": "Alors, vous feriez quoi ?",
+   "start": 244.221,
+   "end": 245.711,
+   "en_start": 244.221,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    244.221
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L05.01.06",
+   "voice": "N:reveal",
+   "text": "On retourne le tout. Les fils en bas, les seaux face au ciel. Même pluie. Recomptez.",
+   "start": 246.615,
+   "end": 252.721,
+   "en_start": 246.615,
+   "rate": 1,
+   "wer": 0.078,
+   "take": "s1235",
+   "sentences": [
+    246.615,
+    248.635,
+    251.195,
+    252.175
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L05.01.07",
+   "voice": "N:reveal",
+   "text": "Cent. Deux fois plus de lumière, d'après Sony.",
+   "start": 253.64,
+   "end": 256.133,
+   "en_start": 253.64,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    253.64,
+    254.164
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L05.02.01",
+   "voice": "N:question",
+   "text": "Alors pourquoi tout le monde ne le faisait pas ?",
+   "start": 258.001,
+   "end": 259.783,
+   "en_start": 258.001,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    258.001
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L05.02.02",
+   "voice": "N:calm",
+   "text": "L'idée avait plus de vingt ans. Des télescopes l'utilisaient. Mais personne ne savait la produire par millions.",
+   "start": 260.244,
+   "end": 265.982,
+   "en_start": 260.244,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    260.244,
+    262.464,
+    263.924
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L05.02.03",
+   "voice": "N:explain",
+   "text": "Parce qu'une puce retournée fait plus de bruit. Et parce que ces seaux sont creusés dans du silicium, comme des trous dans le sol. Retournez-le, et tout ce sol se retrouve en haut, entre la pluie et les seaux.",
+   "start": 266.313,
+   "end": 277.179,
+   "en_start": 266.313,
+   "rate": 1,
+   "wer": 0.037,
+   "take": "s1235",
+   "sentences": [
+    266.313,
+    268.793,
+    273.173
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L05.02.04",
+   "voice": "N:tension",
+   "text": "Il faut le raboter. Imaginez une grosse porte en bois. Rabotez-la jusqu'à l'épaisseur d'une feuille de papier. Il y a à peu près ça à enlever. Et ne la rayez pas : chaque rayure peut finir dans l'image.",
+   "start": 278.059,
+   "end": 289.712,
+   "en_start": 278.059,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    278.059,
+    279.432,
+    281.672,
+    284.556,
+    286.514,
+    287.838
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L05.03.01",
+   "voice": "N:calm",
+   "text": "Chez Sony, quelqu'un veut quand même essayer. Et voici ce qu'il entend, encore et encore.",
+   "start": 290.851,
+   "end": 295.933,
+   "en_start": 290.851,
+   "rate": 1.031,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    290.851,
+    293.184
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L05.03.02",
+   "voice": "N:irony",
+   "text": "« Ça, c'est sûrement impossible. »",
+   "start": 296.093,
+   "end": 297.859,
+   "en_start": 296.089,
+   "rate": 1.035,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    296.093
+   ],
+   "aligned": true,
+   "gain_db": 9.8
+  },
+  {
+   "id": "L05.03.03",
+   "voice": "N:tension",
+   "text": "Il y a une énorme résistance chez Sony même, dit un collègue, chez ceux qui pensent à l'ancienne.",
+   "start": 298.09,
+   "end": 302.736,
+   "en_start": 298.09,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    298.09
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L05.03.04",
+   "voice": "N:calm",
+   "text": "Mais là aussi, des gens croient aux choses nouvelles, dit l'ingénieur, et ils paient. Il faut sept ans d'essais et d'erreurs.",
+   "start": 304.586,
+   "end": 310.905,
+   "en_start": 304.586,
+   "rate": 1,
+   "wer": 0.052,
+   "take": "s1235",
+   "sentences": [
+    304.586,
+    308.966
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L05.03.05",
+   "voice": "N:reveal",
+   "text": "En 2009, l'œil retourné est produit en série. Une première mondiale, dit Sony. Et quand il fait sombre, il voit deux fois mieux.",
+   "start": 311.618,
+   "end": 319.477,
+   "en_start": 311.618,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    311.618,
+    315.518,
+    317.378
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L05.03.06",
+   "voice": "N:irony",
+   "text": "Un journaliste demande comment on rabote du silicium aussi fin. En le ponçant ? En le faisant fondre ? L'ingénieur rit. Secret.",
+   "start": 320.423,
+   "end": 328.074,
+   "en_start": 320.423,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    320.423,
+    323.788,
+    324.683,
+    325.835,
+    327.503
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L05.03.07",
+   "voice": "N:tension",
+   "text": "Sony a donc un meilleur œil. Et la prochaine grande idée viendra d'un homme qui n'a jamais travaillé sur un œil.",
+   "start": 329.036,
+   "end": 334.125,
+   "en_start": 329.036,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    329.036,
+    330.816
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L06.01.01",
+   "voice": "N:calm",
+   "text": "Il s'appelle Taku Umebayashi. Il a conçu plein de puces, et en 2008, il arrive dans l'équipe.",
+   "start": 335.446,
+   "end": 341.703,
+   "en_start": 335.446,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    335.446,
+    337.726
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L06.01.02",
+   "voice": "N:irony",
+   "text": "Son chef lui donne un truc facile. Elle doit faire plus. Sans grandir. Et sans coûter plus.",
+   "start": 341.883,
+   "end": 347.443,
+   "en_start": 341.883,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    341.883,
+    343.863,
+    345.183,
+    346.403
+   ],
+   "aligned": true,
+   "gain_db": 8.4
+  },
+  {
+   "id": "L06.01.03",
+   "voice": "N:explain",
+   "text": "Regardez encore le toit. Une moitié, ce sont les seaux. L'autre, c'est le bureau où on fait les calculs. Et plus le toit est grand, plus chaque puce coûte cher.",
+   "start": 348.355,
+   "end": 356.4,
+   "en_start": 348.355,
+   "rate": 1,
+   "wer": 0.024,
+   "take": "s1235",
+   "sentences": [
+    348.355,
+    349.775,
+    351.149,
+    353.935
+   ],
+   "aligned": true,
+   "gain_db": 1.2
+  },
+  {
+   "id": "L06.01.04",
+   "voice": "N:question",
+   "text": "Alors, où mettre le bureau ?",
+   "start": 357.279,
+   "end": 358.957,
+   "en_start": 357.279,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    357.279
+   ],
+   "aligned": true,
+   "gain_db": 2.0
+  },
+  {
+   "id": "L06.01.05",
+   "voice": "N:reveal",
+   "text": "À la cave ! Les seaux en haut, le bureau dessous. Sur son dessin, la puce rétrécit de presque la moitié.",
+   "start": 359.958,
+   "end": 366.208,
+   "en_start": 359.958,
+   "rate": 1,
+   "wer": 0.051,
+   "take": "s1235",
+   "sentences": [
+    359.958,
+    361.238,
+    363.276
+   ],
+   "aligned": true,
+   "gain_db": 8.4
+  },
+  {
+   "id": "L06.02.01",
+   "voice": "N:explain",
+   "text": "Facile à dessiner. Mais il faut poser une couche sur l'autre, sans une seule bulle. Il parle de deux terrains de baseball, de cent vingt mètres. On pose l'un sur l'autre. Et on n'a pas droit à un millimètre d'écart.",
+   "start": 366.508,
+   "end": 378.781,
+   "en_start": 366.508,
+   "rate": 1,
+   "wer": 0.074,
+   "take": "s1235",
+   "sentences": [
+    366.508,
+    367.668,
+    371.348,
+    375.088,
+    376.828
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L06.02.02",
+   "voice": "N:tension",
+   "text": "Ils sont cinq au départ. On leur dit d'être prêts fin 2009. Et ils ratent la date.",
+   "start": 379.297,
+   "end": 384.676,
+   "en_start": 379.297,
+   "rate": 1,
+   "wer": 0.017,
+   "take": "s1235",
+   "sentences": [
+    379.297,
+    380.957,
+    383.657
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L06.02.03",
+   "voice": "N:calm",
+   "text": "À la maison, il fait comme si tout allait bien. Mais si ça rate, pense-t-il, il devra peut-être démissionner.",
+   "start": 385.383,
+   "end": 391.532,
+   "en_start": 385.383,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    385.383,
+    388.231
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L06.02.04",
+   "voice": "N:tension",
+   "text": "« Au fond de moi, je paniquais. »",
+   "start": 391.692,
+   "end": 393.317,
+   "en_start": 391.692,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    391.692
+   ],
+   "aligned": true,
+   "gain_db": 1.6
+  },
+  {
+   "id": "L06.03.01",
+   "voice": "N:calm",
+   "text": "En mars 2010, une image de test sort. Elle est en noir et blanc.",
+   "start": 395.041,
+   "end": 398.898,
+   "en_start": 395.041,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    395.041,
+    398.009
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L06.03.02",
+   "voice": "N:reveal",
+   "text": "Et elle est magnifique. Parce que le toit et la cave se parlent enfin.",
+   "start": 399.519,
+   "end": 403.056,
+   "en_start": 399.519,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    399.519,
+    400.762
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L06.03.03",
+   "voice": "N:calm",
+   "text": "La puce sort en 2012. Et Sony la met dans un de ses téléphones, le Xperia Z. Cet œil est très applaudi. Retenez-le.",
+   "start": 405.232,
+   "end": 412.947,
+   "en_start": 405.232,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    405.232,
+    406.965,
+    410.799,
+    412.317
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L06.03.04",
+   "voice": "N:irony",
+   "text": "Toujours là ? Abonnez-vous, pour ne pas rater la prochaine histoire.",
+   "start": 413.505,
+   "end": 417.596,
+   "en_start": 413.505,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    413.505,
+    415.265
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L06.03.05",
+   "voice": "N:tension",
+   "text": "Voilà la moitié de la réponse. En bas, Sony refait sans cesse son propre œil. Et ses rivaux, dit Umebayashi, ont mis deux ans à creuser leur cave. Et en haut ? En haut, Sony part en guerre.",
+   "start": 418.441,
+   "end": 430.04,
+   "en_start": 418.441,
+   "rate": 1,
+   "wer": 0.022,
+   "take": "s1235",
+   "sentences": [
+    418.441,
+    420.361,
+    423.081,
+    427.701,
+    428.701
+   ],
+   "aligned": true,
+   "gain_db": 1.0
+  },
+  {
+   "id": "L07.01.01",
+   "voice": "N:calm",
+   "text": "Début 2013. Sony est quatrième mondial des smartphones, et son patron du mobile veut être troisième. Il a déjà payé environ un milliard et demi de dollars pour la moitié de l'entreprise qui lui manquait.",
+   "start": 431.057,
+   "end": 441.753,
+   "en_start": 431.057,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    431.057,
+    432.777,
+    437.447
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L07.01.02",
+   "voice": "N:reveal",
+   "text": "Et ça se vend. Trente-neuf millions de téléphones en un an.",
+   "start": 441.937,
+   "end": 444.856,
+   "en_start": 441.937,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    441.937,
+    442.686
+   ],
+   "aligned": true,
+   "gain_db": 5.7
+  },
+  {
+   "id": "L07.01.03",
+   "voice": "N:irony",
+   "text": "Et l'année suivante ? Trente-neuf millions.",
+   "start": 445.97,
+   "end": 448.229,
+   "en_start": 445.97,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    445.97,
+    447.09
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L07.01.04",
+   "voice": "N:tension",
+   "text": "Il court à fond, et il n'avance pas. Et tout autour, les marques chinoises grandissent vite. C'est Sony qui le dit.",
+   "start": 448.86,
+   "end": 455.563,
+   "en_start": 448.86,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    448.86,
+    451.52,
+    454.52
+   ],
+   "aligned": true,
+   "gain_db": 2.6
+  },
+  {
+   "id": "L07.02.01",
+   "voice": "N:tension",
+   "text": "Dans l'année qui finit en mars 2015, les téléphones perdent environ deux milliards de dollars. Surtout sur le papier : Sony admet que cette activité vaut moins que prévu.",
+   "start": 456.599,
+   "end": 466.22,
+   "en_start": 456.599,
+   "rate": 1,
+   "wer": 0.007,
+   "take": "s1235",
+   "sentences": [
+    456.599,
+    461.819,
+    463.679
+   ],
+   "aligned": true,
+   "gain_db": 2.2
+  },
+  {
+   "id": "L07.02.02",
+   "voice": "N:calm",
+   "text": "Sony arrête de courir après la taille. Et ça descend. Trente-neuf millions. Quinze. Trois.",
+   "start": 466.587,
+   "end": 472.604,
+   "en_start": 466.587,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    466.587,
+    468.705,
+    470.087,
+    471.407,
+    472.287
+   ],
+   "aligned": true,
+   "gain_db": 6.3
+  },
+  {
+   "id": "L07.02.03",
+   "voice": "N:calm",
+   "text": "Alignez treize de ces téléphones. Éteignez-en douze. Voilà ce qui reste après six ans.",
+   "start": 473.673,
+   "end": 478.945,
+   "en_start": 473.673,
+   "rate": 1,
+   "wer": 0.05,
+   "take": "s1235",
+   "sentences": [
+    473.673,
+    475.873,
+    477.373
+   ],
+   "aligned": true,
+   "gain_db": 7.0
+  },
+  {
+   "id": "L07.02.04",
+   "voice": "N:calm",
+   "text": "Il en fabrique encore aujourd'hui. Mais la guerre est perdue.",
+   "start": 479.759,
+   "end": 482.51,
+   "en_start": 479.759,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    479.759,
+    481.405
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L07.02.05",
+   "voice": "N:question",
+   "text": "Et les yeux, en bas ? Pendant tout ce temps, des clients sonnaient à la porte.",
+   "start": 483.079,
+   "end": 487.872,
+   "en_start": 483.079,
+   "rate": 1,
+   "wer": 0.068,
+   "take": "s1235",
+   "sentences": [
+    483.079,
+    485.159
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L08.01.01",
+   "voice": "N:calm",
+   "text": "Octobre 2011. Un labo ouvre un iPhone 4S, et met la puce de l'appareil photo sous un microscope infrarouge. Et là, sous la surface, il y a un nom. Sony.",
+   "start": 488.46,
+   "end": 499.029,
+   "en_start": 488.46,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    488.46,
+    490.04,
+    495.838,
+    498.534
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L08.01.02",
+   "voice": "N:irony",
+   "text": "D'habitude, Apple ne dit pas qui fabrique ses pièces.",
+   "start": 499.721,
+   "end": 502.512,
+   "en_start": 499.721,
+   "rate": 1.021,
+   "wer": 0.023,
+   "take": "s1235",
+   "sentences": [
+    499.721
+   ],
+   "aligned": true,
+   "gain_db": 7.0
+  },
+  {
+   "id": "L08.01.03",
+   "voice": "N:calm",
+   "text": "Pendant des années, c'est un secret bien connu. Puis, en décembre 2022, le patron d'Apple, Tim Cook, visite l'usine au Japon, et le dit tout haut.",
+   "start": 502.672,
+   "end": 511.796,
+   "en_start": 502.672,
+   "rate": 1.005,
+   "wer": 0.0,
+   "take": "s1237",
+   "sentences": [
+    502.672,
+    505.127
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L08.01.04",
+   "voice": "N:calm",
+   "text": "« Nous travaillons avec Sony depuis plus de dix ans pour créer les meilleurs capteurs photo du monde pour l'iPhone. »",
+   "start": 511.956,
+   "end": 516.829,
+   "en_start": 511.914,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    511.956
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L08.01.05",
+   "voice": "N:calm",
+   "text": "Et Apple n'était pas seul. Vous vous souvenez du Xperia Z ? D'après Sony, son œil a été si applaudi que de plus en plus de fabricants en ont voulu un.",
+   "start": 517.86,
+   "end": 526.664,
+   "en_start": 517.86,
+   "rate": 1,
+   "wer": 0.026,
+   "take": "s1235",
+   "sentences": [
+    517.86,
+    519.96,
+    521.93
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L08.01.06",
+   "voice": "N:irony",
+   "text": "Le téléphone de Sony était une superbe pub. Pour l'œil qu'il avait dedans.",
+   "start": 527.141,
+   "end": 531.372,
+   "en_start": 527.141,
+   "rate": 1.002,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    527.141,
+    530.122
+   ],
+   "aligned": true,
+   "gain_db": 8.8
+  },
+  {
+   "id": "L08.02.01",
+   "voice": "N:reveal",
+   "text": "Sony a perdu ce qu'on voit. Il a gardé ce qui voit.",
+   "start": 531.664,
+   "end": 534.705,
+   "en_start": 531.664,
+   "rate": 1,
+   "wer": 0.053,
+   "take": "s1235",
+   "sentences": [
+    531.664,
+    533.744
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L08.02.02",
+   "voice": "N:calm",
+   "text": "Aujourd'hui, sur tout l'argent dépensé dans le monde pour ces puces, environ la moitié va à Sony.",
+   "start": 536.074,
+   "end": 541.364,
+   "en_start": 536.074,
+   "rate": 1.001,
+   "wer": 0.013,
+   "take": "s1235",
+   "sentences": [
+    536.074
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L08.02.03",
+   "voice": "N:calm",
+   "text": "Vous vous rappelez les deux milliards perdus avec les téléphones, cette année-là ? Dans l'année qui finit en mars 2026, les capteurs en ont gagné deux virgule quatre. Leur record.",
+   "start": 541.524,
+   "end": 551.465,
+   "en_start": 541.521,
+   "rate": 1,
+   "wer": 0.053,
+   "take": "s1235",
+   "sentences": [
+    541.524,
+    545.761,
+    550.761
+   ],
+   "aligned": true,
+   "gain_db": 4.7
+  },
+  {
+   "id": "L08.02.04",
+   "voice": "N:tension",
+   "text": "Mais en bas, on commence à murmurer. Un des gros clients regarderait ailleurs.",
+   "start": 552.466,
+   "end": 557.45,
+   "en_start": 552.466,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    552.466,
+    555.506
+   ],
+   "aligned": true,
+   "gain_db": 1.6
+  },
+  {
+   "id": "L09.01.01",
+   "voice": "N:tension",
+   "text": "Novembre 2026. Sony présente ses résultats, et un analyste parle d'un gros client. Il n'achète ces puces que chez Sony. Mais dès avril, croit comprendre l'analyste, il en achètera aussi ailleurs.",
+   "start": 558.489,
+   "end": 570.141,
+   "en_start": 558.489,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1235",
+   "sentences": [
+    558.489,
+    560.469,
+    564.449,
+    566.669
+   ],
+   "aligned": true,
+   "gain_db": 2.6
+  },
+  {
+   "id": "L09.01.02",
+   "voice": "N:calm",
+   "text": "Sony ne nomme personne. Il dit juste qu'avoir plusieurs fournisseurs, c'est, je cite :",
+   "start": 571.117,
+   "end": 575.684,
+   "en_start": 571.117,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    571.117,
+    572.726
+   ],
+   "aligned": true,
+   "gain_db": 4.6
+  },
+  {
+   "id": "L09.01.03",
+   "voice": "N:calm",
+   "text": "« Une pratique normale des affaires, que nous devons anticiper. »",
+   "start": 575.844,
+   "end": 578.684,
+   "en_start": 575.844,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    575.844
+   ],
+   "aligned": true,
+   "gain_db": 7.1
+  },
+  {
+   "id": "L09.01.04",
+   "voice": "N:calm",
+   "text": "Qui est ce client ? On ne sait pas. Mais il se passe quelque chose au Texas. Apple dit y travailler avec Samsung, sur une nouvelle façon de faire des puces. Un site coréen parle d'yeux pour l'iPhone. Aucun des deux ne l'a confirmé.",
+   "start": 579.044,
+   "end": 591.838,
+   "en_start": 579.044,
+   "rate": 1,
+   "wer": 0.017,
+   "take": "s1237",
+   "sentences": [
+    579.044,
+    580.284,
+    581.284,
+    583.504,
+    587.62,
+    590.244
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L09.01.05",
+   "voice": "N:irony",
+   "text": "Samsung. Celui qui a un œil Sony derrière son propre grand zoom.",
+   "start": 592.209,
+   "end": 596.236,
+   "en_start": 592.209,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    592.209,
+    593.369
+   ],
+   "aligned": true,
+   "gain_db": 7.8
+  },
+  {
+   "id": "L09.02.01",
+   "voice": "N:question",
+   "text": "Et que fait Sony ? Eh bien, il avait déjà bougé.",
+   "start": 596.744,
+   "end": 600.791,
+   "en_start": 596.744,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    596.744,
+    599.144
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L09.02.02",
+   "voice": "N:calm",
+   "text": "En août, il a signé avec TSMC, le géant des puces, pour construire ensemble les prochains yeux, au Japon. Si les autorités acceptent, Sony garde le contrôle.",
+   "start": 601.392,
+   "end": 610.972,
+   "en_start": 601.392,
+   "rate": 1.009,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    601.392,
+    608.199
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L09.02.03",
+   "voice": "N:calm",
+   "text": "Il prévoit d'y mettre environ trois milliards de dollars, en argent et en bâtiments, étape par étape. Même dans leur meilleure année, les capteurs ont gagné moins que ça.",
+   "start": 611.132,
+   "end": 619.594,
+   "en_start": 611.131,
+   "rate": 1,
+   "wer": 0.015,
+   "take": "s1235",
+   "sentences": [
+    611.132,
+    616.571
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L09.02.04",
+   "voice": "N:tension",
+   "text": "Mais ces yeux ne sont pas attendus avant 2029. Et Samsung sait déjà empiler un œil.",
+   "start": 620.612,
+   "end": 625.573,
+   "en_start": 620.612,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1237",
+   "sentences": [
+    620.612,
+    623.712
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L10.01.01",
+   "voice": "N:question",
+   "text": "Alors, comment perdre la guerre du téléphone, et finir dans les téléphones qui vous ont battu ?",
+   "start": 627.038,
+   "end": 631.622,
+   "en_start": 627.038,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    627.038
+   ],
+   "aligned": true,
+   "gain_db": 3.2
+  },
+  {
+   "id": "L10.01.02",
+   "voice": "N:reveal",
+   "text": "On continue à payer une puce quand tout le monde dit d'arrêter. Puis on cesse de miser sur la version qui a rapporté. On retourne la suivante. Et on en met la moitié à la cave.",
+   "start": 631.85,
+   "end": 641.473,
+   "en_start": 631.85,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    631.85,
+    635.17,
+    637.97,
+    640.03
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L10.01.03",
+   "voice": "N:explain",
+   "text": "Mais pourquoi l'œil a gagné, quand le téléphone a perdu ? Quand Sony vend des téléphones, chaque rival lui prend des clients. Quand il vend des yeux, chaque rival peut être un client.",
+   "start": 642.622,
+   "end": 652.698,
+   "en_start": 642.622,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    642.622,
+    645.982,
+    650.182
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L10.01.04",
+   "voice": "N:reveal",
+   "text": "Et les téléphones qui ont battu Sony avaient quand même besoin d'un œil.",
+   "start": 653.694,
+   "end": 656.552,
+   "en_start": 653.694,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1237",
+   "sentences": [
+    653.694
+   ],
+   "aligned": true,
+   "gain_db": 4.2
+  },
+  {
+   "id": "L10.01.05",
+   "voice": "N:calm",
+   "text": "Combien de temps Sony gardera-t-il cette avance ? Dans son propre rapport, il prévient que ses rivaux pourraient le rattraper. Il doit donc atteindre le prochain toit le premier.",
+   "start": 657.298,
+   "end": 665.599,
+   "en_start": 657.298,
+   "rate": 1.031,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    657.298,
+    659.847,
+    663.521
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L10.02.01",
+   "voice": "N:calm",
+   "text": "Et la puce sur la tombe ? C'est l'ancien modèle. Celui sur lequel Sony a cessé de miser en 2004.",
+   "start": 665.892,
+   "end": 671.535,
+   "en_start": 665.892,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    665.892,
+    667.372,
+    668.632
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L10.02.02",
+   "voice": "N:reveal",
+   "text": "Iwama ne l'a jamais vue rapporter. Il n'a juste jamais laissé personne fermer cet œil.",
+   "start": 671.703,
+   "end": 676.459,
+   "en_start": 671.703,
+   "rate": 1,
+   "wer": 0.014,
+   "take": "s1235",
+   "sentences": [
+    671.703,
+    674.003
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L10.02.03",
+   "voice": "N:calm",
+   "text": "Alors ce soir, retournez votre téléphone, et regardez dans l'objectif. C'est peut-être Sony qui vous regarde.",
+   "start": 677.663,
+   "end": 683.36,
+   "en_start": 677.663,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1235",
+   "sentences": [
+    677.663,
+    681.652
+   ],
+   "aligned": true,
+   "gain_db": 4.3
+  },
+  {
+   "id": "L10.02.04",
+   "voice": "N:question",
+   "text": "Si vous dirigiez une marque de téléphones, vous achèteriez vos yeux à un rival, ou vous feriez les vôtres ? Dites-le en commentaire.",
+   "start": 683.584,
+   "end": 690.004,
+   "en_start": 683.584,
+   "rate": 1.054,
+   "wer": 0.029,
+   "take": "s1235",
+   "sentences": [
+    683.584,
+    688.816
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L10.02.05",
+   "voice": "N:irony",
+   "text": "Ça vous a plu ? Cloche, like, partage !",
+   "start": 690.164,
+   "end": 692.828,
+   "en_start": 690.156,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1237",
+   "sentences": [
+    690.164,
+    691.046
+   ],
+   "aligned": true,
+   "gain_db": 7.6
+  }
+ ]
+}

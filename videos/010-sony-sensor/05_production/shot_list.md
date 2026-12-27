@@ -12,7 +12,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 002 | 0:02.4 | 2.1 s | continue | x2.1 to x2.3 | the lens opens, an eye looks at us |
 | 003 | 0:04.5 | 2.9 s | cut | x1.1 to x2.9 | the lens opens, an eye looks at us |
 | 004 | 0:07.4 | 3.3 s | cut | x1.9 to x1.8 | thirty-nine million to three: the phone falls down the steps |
-| 005 | 0:10.7 | 3.3 s | continue | x1.8 to x2.3 | thirty-nine million to three: the phone falls down the steps |
+| 005 | 0:10.7 | 3.3 s | continue | x1.8 to x1.7 | thirty-nine million to three: the phone falls down the steps |
 | 006 | 0:14.0 | 3.5 s | cut | x1.0 to x1.7 | the long zoom opens: another Eye |
 | 007 | 0:17.5 | 2.4 s | continue | x1.7 to x3.1 | the long zoom opens: another Eye |
 | 008 | 0:19.9 | 2.4 s | cut | x1.0 to x1.5 | the question (HOLD) |

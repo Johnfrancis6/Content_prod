@@ -13,3 +13,14 @@ A fresh reader who saw only the title and the script; it reads, it does not hear
 - Ending: "He just never let anybody close that eye." The comment question and the call after it drain the line.
 
 Nothing under 3: no compulsory pass. Applied anyway in v3: five lines reworded, six "So" removed. Refused: the last call without "Bell, like, share" (the picture of the call shows these three, D-135).
+
+## 2. Final film (2026-12-27)
+A second fresh reader: transcript with real times, frames every 2 s and about 85 full-size frames; not the voice, the music or the motion.
+| Hook | Clarity | Rhythm | Emotion | Ending | Average |
+|---|---|---|---|---|---|
+| 4.5 | 4.5 | 4 | 3.5 | 4 | 4.1 |
+
+- Strongest: 2:11 to 2:35, the chimney goes and its shape stays in dry buckets.
+- Weakest: 9:15 to 10:27, a run of news (unnamed customer, Texas, TSMC, 2029) with nobody at stake.
+- Title promise: kept.
+- Picture: nothing blocking. Corrected before the final render: museum label, people now sit behind the table, "3 million" shown earlier, "about" before the figure, the names Apple and Samsung on the Texas shed, a stand under the chip, the road edge. Left: a chip as large as the telescope tube (4:18), the phone at the foot of the pile (10:27), the closed-eye chip over the box (5:32).

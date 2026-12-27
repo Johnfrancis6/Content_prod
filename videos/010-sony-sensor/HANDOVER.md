@@ -11,10 +11,10 @@ One session goes from block A to V4. Franco approved only the subject (N0001) an
 - D, package: `07_publish/` complete except French subtitles; clearance 11/11.
 
 ## Running (this session's machine only)
-- Final 1080p render; French voice takes (`04_audio/fr/make_fr.py`, seed 1235).
+- Final 1080p render, version 2 (after the second judge, `02_story/judge.md`).
 
 ## Next
-1. French: second seed for bad lines, `place.py`, `check_track.py`, French mix, `subtitles_fr.srt`.
+1. French: voice placed (`04_audio/fr/lines_fr.json`), French mix and `subtitles_fr.srt` to finish.
 2. Mux the film, look at it every 2 s, second independent judge, `06_sound/measure.py` on the file.
 3. `00_PUBLISH/` and `docs/` on Drive, STATE, V4 message to Franco.
 
