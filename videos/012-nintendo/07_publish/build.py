@@ -21,12 +21,12 @@ P = 'delegated (D-143), Franco decides at V4'
 pub = {'video': '012-nintendo', 'promise': 'The GameCube was stronger than the PlayStation 2 [F012] and sold seven times less [F005] [F009]; the weaker Wii [F007] and Switch [F001] sold more than a hundred million. The video shows why, and why the Wii U [F003] failed.',
   'running_time_s': A['duration'], 'final_file': '00_PUBLISH/012-nintendo_final.mp4', 'titles': TITLES,
   'title_pick': {'main': 0, 'by': P, 'test_compare': [1, 2], 'facts': {'0': ['F005', 'F009', 'F012'], '1': ['F001'], '2': ['F001', 'F007', 'F057']}},
-  'thumbnail': {'file': '07_publish/thumbnails/thumb_N1.png', 'text': 'THE WEAK ONE?', 'status': 'generated'},
-  'thumbnail_options': [T('T1', 'N1', 'THE WEAK ONE?', 'a small box wears the gold medal, a huge one is furious', 'the small one beat the big one', 'curiosity', 'main; '+P),
-    T('T2', 'N3', 'THIS ONE WON?', "the channel's narrator points at the small box on the podium", 'he cannot believe the winner', 'surprise', 'Test & Compare; '+P), T('T3', 'N5', '157,000,000', 'an old bicycle under a museum light', 'a cheap thing, a huge number', 'wonder', 'Test & Compare; '+P)],
+  'thumbnail': {'file': '07_publish/thumbnails/thumb_R1.png', 'text': 'THE WEAK ONE?', 'status': 'generated'},
+  'thumbnail_options': [T('T1', 'R1', 'THE WEAK ONE?', 'a small box wears the gold medal, a huge one is furious', 'the small one beat the big one', 'curiosity', 'main; '+P),
+    T('T2', 'R3', 'THIS ONE WON?', "the channel's narrator points at the small box on the podium", 'he cannot believe the winner', 'surprise', 'Test & Compare; '+P), T('T3', 'R5', '157,000,000', 'an old bicycle under a museum light', 'a cheap thing, a huge number', 'wonder', 'Test & Compare; '+P)],
   'description': desc, 'chapters': chapters, 'srt': '07_publish/subtitles.srt',
   'ai_disclosure': {'altered_or_synthetic': False, 'reason': "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."},
   'end_screen': {'from_s': round(A['duration']-7, 1), 'to_s': A['duration'], 'elements': [{'type': 'video', 'target': '010-sony-sensor or 011-china-nvidia once online', 'place': 'centre left, in the sky'}, {'type': 'subscribe', 'place': 'right, in the sky'}], 'note': 'calm meadow at sunrise; the lamp stays on the left, the bicycle on the right'},
-  'playlist': {'name': 'Company stories'}, 'test_compare': {'available': None, 'plan': 'thumbnails N1 (main), N3, N5, each with its title', 'checked': '2026-12-27'},
+  'playlist': {'name': 'Company stories'}, 'test_compare': {'available': None, 'plan': 'thumbnails R1 (main), R3, R5, each with its title', 'checked': '2026-12-27'},
   'tags': ['Nintendo', 'Switch 2', 'Nintendo Switch', 'Satoru Iwata', 'Wii', 'Wii U', 'GameCube', 'console sales', 'Gunpei Yokoi', 'business story', 'company story'], 'hashtags': tags}
 (H/'publish.json').write_text(json.dumps(pub, indent=1, ensure_ascii=False)+'\n'); print(len(desc), 'chars;', len(pin), 'pinned;', [mm(c['t']) for c in chapters])
