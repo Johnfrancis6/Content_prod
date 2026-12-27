@@ -1,0 +1,108 @@
+# 010 · French text of the voice, one line per English line (script v3)
+<!-- `id` (tone · voice) text. Not reviewed by Franco (D-143: the French text is delegated until V4). -->
+
+- `L01.01.01` (accroche) Ouvrez l'objectif principal d'un iPhone 18 Pro Max : il y a un œil dedans.
+- `L01.01.02` (révélation) Il n'est pas à Apple. Il est à Sony.
+- `L01.02.01` (ironie) Oui, ce Sony-là. Celui dont les téléphones sont passés de trente-neuf millions par an à trois millions.
+- `L01.02.02` (ironie) Et le Galaxy S26 Ultra de Samsung ? Sony y est aussi, derrière le grand zoom.
+- `L01.03.01` (question) Alors, comment perdre la guerre du téléphone, et finir dans les téléphones qui vous ont battu ?
+- `L01.03.02` (question) Pourquoi est-ce si dur, une petite puce qui voit ? Et combien de temps Sony peut-il la garder ?
+- `L02.01.01` (calme) La réponse commence dans un cimetière. Japon, 1983. Des ingénieurs s'approchent d'une tombe, et collent une puce sur la pierre.
+- `L02.01.02` (question) Qui est sous cette pierre ? Et pourquoi une puce ?
+- `L02.01.03` (ironie · étudiant) Avant de le savoir, abonnez-vous, juste en dessous !
+- `L02.02.01` (calme) Il s'appelle Kazuo Iwama. Avant Sony, il travaillait dans un institut qui étudiait les séismes. Un sol qui tremble ne lui fait pas peur.
+- `L02.02.02` (calme) En 1970, Sony se met à une toute nouvelle invention américaine : une puce qui pourrait apprendre à voir. Ils l'appellent l'œil électronique.
+- `L02.02.03` (révélation) Deux ans plus tard, elle voit. Soixante-quatre points. L'œil de cet iPhone en a quarante-huit millions. Mais soixante-quatre, ça suffit pour une lettre. Un S.
+- `L02.02.04` (ironie) Vous devinez pourquoi.
+- `L02.03.01` (tension) Mais ça coûte une fortune. D'après Sony, les autres abandonnent, l'un après l'autre. Et de plus en plus de gens disent à Iwama d'arrêter.
+- `L02.03.02` (ironie · aiguë) « Mais qui va acheter ça ? »
+- `L02.03.03` (calme) Mais en 1976, Iwama devient président de Sony. Et l'œil reste ouvert.
+- `L02.03.04` (calme) Vers 1979, l'œil a avalé vingt milliards de yens. Sony ne pense pas les regagner avant la fin du siècle.
+- `L02.03.05` (calme) Il continue. En 1980, l'œil a un travail, dans des avions de ligne : il filme le décollage. En 1982, Iwama meurt. Et son projet perd toujours de l'argent.
+- `L02.03.06` (révélation) Alors, l'année suivante, son équipe lui annonce la nouvelle comme elle peut. Ça marche. La voilà. Une puce. Et un peu de colle.
+- `L02.03.07` (tension) Tout est remboursé en 1989. Puis, dit le musée japonais des puces, cet œil devient la plus grosse source de profit de Sony. Alors pourquoi cesser de miser dessus ? Pour le voir, il nous faut de la pluie.
+- `L03.01.01` (calme) Posez mille seaux sur un toit, bien en rangs. Il pleut. Pendant une seconde.
+- `L03.01.02` (calme) La plupart sont pleins. Mais ceux derrière la cheminée sont restés secs. Enlevez la cheminée, et regardez les seaux d'en haut.
+- `L03.01.03` (révélation) Elle est toujours là. Une cheminée, dessinée en seaux secs.
+- `L03.01.04` (calme) C'est ça, un appareil photo. La pluie, c'est la lumière. Les seaux, ce sont les points. Plein, c'est clair. Vide, c'est sombre.
+- `L03.01.05` (question) Il y a juste un problème. Quelqu'un doit mesurer chaque seau.
+- `L03.02.01` (calme) Le vieil œil, celui de la tombe, fait comme une chaîne de pompiers. Chaque seau passe au suivant, puis au suivant, jusqu'à un seul type avec une règle.
+- `L03.02.02` (calme) L'image est belle. Mais la chaîne est lente. Et la vidéo n'attend pas.
+- `L03.02.03` (calme) Voici une autre façon. On met une règle dans chaque seau. Plus de chaîne. C'est bien plus rapide, et ça consomme moins.
+- `L03.02.04` (ironie) Sauf que l'image sort sombre, et pleine de bruit.
+- `L03.02.05` (question) Vous avez donc la chaîne de seaux la plus vendue au monde. Et à côté, un truc rapide, et moche. Vous payez pour lequel ?
+- `L04.01.01` (calme) En 2004, Sony est numéro un mondial avec le vieil œil. Les fabricants d'appareils sont à la porte, et ils en veulent plus.
+- `L04.01.02` (ironie · aiguë) « On prend tout ce que vous avez ! »
+- `L04.01.03` (révélation) Et Sony dit non. Plus un yen pour de nouvelles chaînes. Il mise sur le moche.
+- `L04.01.04` (calme) Ça a l'air fou. Mais une chaîne, même excellente, reste une chaîne. Un de ses chefs des capteurs le dira plus tard : avec le vieil œil seul, on se serait éteints à petit feu.
+- `L04.01.05` (tension) D'accord. Mais voilà Sony avec un œil qui voit mal dans le noir. Et la raison est presque bête.
+- `L05.01.01` (calme) Remontez sur le toit. Chaque seau a sa règle, maintenant. Et une règle, ça demande des fils. Alors, où presque tout le monde a mis les fils ?
+- `L05.01.02` (ironie) Au-dessus des seaux.
+- `L05.01.03` (calme) Faites-le avec moi. Cent gouttes tombent sur votre seau. Les fils en arrêtent la moitié. Combien entrent ?
+- `L05.01.04` (calme) Cinquante. Et voilà votre image sombre.
+- `L05.01.05` (question) Alors, vous feriez quoi ?
+- `L05.01.06` (révélation) On retourne le tout. Les fils en bas, les seaux face au ciel. Même pluie. Recomptez.
+- `L05.01.07` (révélation) Cent. Deux fois plus de lumière, d'après Sony.
+- `L05.02.01` (question) Alors pourquoi tout le monde ne le faisait pas ?
+- `L05.02.02` (calme) L'idée avait plus de vingt ans. Des télescopes l'utilisaient. Mais personne ne savait la produire par millions.
+- `L05.02.03` (calme) Parce qu'une puce retournée fait plus de bruit. Et parce que ces seaux sont creusés dans du silicium, comme des trous dans le sol. Retournez-le, et tout ce sol se retrouve en haut, entre la pluie et les seaux.
+- `L05.02.04` (tension) Il faut le raboter. Imaginez une grosse porte en bois. Rabotez-la jusqu'à l'épaisseur d'une feuille de papier. Il y a à peu près ça à enlever. Et ne la rayez pas : chaque rayure peut finir dans l'image.
+- `L05.03.01` (calme) Chez Sony, quelqu'un veut quand même essayer. Et voici ce qu'il entend, encore et encore.
+- `L05.03.02` (ironie · aiguë) « Ça, c'est sûrement impossible. »
+- `L05.03.03` (tension) Il y a une énorme résistance chez Sony même, dit un collègue, chez ceux qui pensent à l'ancienne.
+- `L05.03.04` (calme) Mais là aussi, des gens croient aux choses nouvelles, dit l'ingénieur, et ils paient. Il faut sept ans d'essais et d'erreurs.
+- `L05.03.05` (révélation) En 2009, l'œil retourné est produit en série. Une première mondiale, dit Sony. Et quand il fait sombre, il voit deux fois mieux.
+- `L05.03.06` (ironie) Un journaliste demande comment on rabote du silicium aussi fin. En le ponçant ? En le faisant fondre ? L'ingénieur rit. Secret.
+- `L05.03.07` (tension) Sony a donc un meilleur œil. Et la prochaine grande idée viendra d'un homme qui n'a jamais travaillé sur un œil.
+- `L06.01.01` (calme) Il s'appelle Taku Umebayashi. Il a conçu plein de puces, et en 2008, il arrive dans l'équipe.
+- `L06.01.02` (ironie) Son chef lui donne un truc facile. Elle doit faire plus. Sans grandir. Et sans coûter plus.
+- `L06.01.03` (calme) Regardez encore le toit. Une moitié, ce sont les seaux. L'autre, c'est le bureau où on fait les calculs. Et plus le toit est grand, plus chaque puce coûte cher.
+- `L06.01.04` (question) Alors, où mettre le bureau ?
+- `L06.01.05` (révélation) À la cave ! Les seaux en haut, le bureau dessous. Sur son dessin, la puce rétrécit de presque la moitié.
+- `L06.02.01` (calme) Facile à dessiner. Mais il faut poser une couche sur l'autre, sans une seule bulle. Il parle de deux terrains de baseball, de cent vingt mètres. On pose l'un sur l'autre. Et on n'a pas droit à un millimètre d'écart.
+- `L06.02.02` (tension) Ils sont cinq au départ. On leur dit d'être prêts fin 2009. Et ils ratent la date.
+- `L06.02.03` (calme) À la maison, il fait comme si tout allait bien. Mais si ça rate, pense-t-il, il devra peut-être démissionner.
+- `L06.02.04` (tension · aiguë) « Au fond de moi, je paniquais. »
+- `L06.03.01` (calme) En mars 2010, une image de test sort. Elle est en noir et blanc.
+- `L06.03.02` (révélation) Et elle est magnifique. Parce que le toit et la cave se parlent enfin.
+- `L06.03.03` (calme) La puce sort en 2012. Et Sony la met dans un de ses téléphones, le Xperia Z. Cet œil est très applaudi. Retenez-le.
+- `L06.03.04` (ironie) Toujours là ? Abonnez-vous, pour ne pas rater la prochaine histoire.
+- `L06.03.05` (tension) Voilà la moitié de la réponse. En bas, Sony refait sans cesse son propre œil. Et ses rivaux, dit Umebayashi, ont mis deux ans à creuser leur cave. Et en haut ? En haut, Sony part en guerre.
+- `L07.01.01` (calme) Début 2013. Sony est quatrième mondial des smartphones, et son patron du mobile veut être troisième. Il a déjà payé environ un milliard et demi de dollars pour la moitié de l'entreprise qui lui manquait.
+- `L07.01.02` (révélation) Et ça se vend. Trente-neuf millions de téléphones en un an.
+- `L07.01.03` (ironie) Et l'année suivante ? Trente-neuf millions.
+- `L07.01.04` (tension) Il court à fond, et il n'avance pas. Et tout autour, les marques chinoises grandissent vite. C'est Sony qui le dit.
+- `L07.02.01` (tension) Dans l'année qui finit en mars 2015, les téléphones perdent environ deux milliards de dollars. Surtout sur le papier : Sony admet que cette activité vaut moins que prévu.
+- `L07.02.02` (calme) Sony arrête de courir après la taille. Et ça descend. Trente-neuf millions. Quinze. Trois.
+- `L07.02.03` (calme) Alignez treize de ces téléphones. Éteignez-en douze. Voilà ce qui reste après six ans.
+- `L07.02.04` (calme) Il en fabrique encore aujourd'hui. Mais la guerre est perdue.
+- `L07.02.05` (question) Et les yeux, en bas ? Pendant tout ce temps, des clients sonnaient à la porte.
+- `L08.01.01` (calme) Octobre 2011. Un labo ouvre un iPhone 4S, et met la puce de l'appareil photo sous un microscope infrarouge. Et là, sous la surface, il y a un nom. Sony.
+- `L08.01.02` (ironie) D'habitude, Apple ne dit pas qui fabrique ses pièces.
+- `L08.01.03` (calme) Pendant des années, c'est un secret bien connu. Puis, en décembre 2022, le patron d'Apple, Tim Cook, visite l'usine au Japon, et le dit tout haut.
+- `L08.01.04` (calme · aiguë) « Nous travaillons avec Sony depuis plus de dix ans pour créer les meilleurs capteurs photo du monde pour l'iPhone. »
+- `L08.01.05` (calme) Et Apple n'était pas seul. Vous vous souvenez du Xperia Z ? D'après Sony, son œil a été si applaudi que de plus en plus de fabricants en ont voulu un.
+- `L08.01.06` (ironie) Le téléphone de Sony était une superbe pub. Pour l'œil qu'il avait dedans.
+- `L08.02.01` (révélation) Sony a perdu ce qu'on voit. Il a gardé ce qui voit.
+- `L08.02.02` (calme) Aujourd'hui, sur tout l'argent dépensé dans le monde pour ces puces, environ la moitié va à Sony.
+- `L08.02.03` (calme) Vous vous rappelez les deux milliards perdus avec les téléphones, cette année-là ? Dans l'année qui finit en mars 2026, les capteurs en ont gagné deux virgule quatre. Leur record.
+- `L08.02.04` (tension) Mais en bas, on commence à murmurer. Un des gros clients regarderait ailleurs.
+- `L09.01.01` (tension) Novembre 2026. Sony présente ses résultats, et un analyste parle d'un gros client. Il n'achète ces puces que chez Sony. Mais dès avril, croit comprendre l'analyste, il en achètera aussi ailleurs.
+- `L09.01.02` (calme) Sony ne nomme personne. Il dit juste qu'avoir plusieurs fournisseurs, c'est, je cite :
+- `L09.01.03` (calme · aiguë) « Une pratique normale des affaires, que nous devons anticiper. »
+- `L09.01.04` (calme) Qui est ce client ? On ne sait pas. Mais il se passe quelque chose au Texas. Apple dit y travailler avec Samsung, sur une nouvelle façon de faire des puces. Un site coréen parle d'yeux pour l'iPhone. Aucun des deux ne l'a confirmé.
+- `L09.01.05` (ironie) Samsung. Celui qui a un œil Sony derrière son propre grand zoom.
+- `L09.02.01` (question) Et que fait Sony ? Eh bien, il avait déjà bougé.
+- `L09.02.02` (calme) En août, il a signé avec TSMC, le géant des puces, pour construire ensemble les prochains yeux, au Japon. Si les autorités acceptent, Sony garde le contrôle.
+- `L09.02.03` (calme) Il prévoit d'y mettre environ trois milliards de dollars, en argent et en bâtiments, étape par étape. Même dans leur meilleure année, les capteurs ont gagné moins que ça.
+- `L09.02.04` (tension) Mais ces yeux ne sont pas attendus avant 2029. Et Samsung sait déjà empiler un œil.
+- `L10.01.01` (question) Alors, comment perdre la guerre du téléphone, et finir dans les téléphones qui vous ont battu ?
+- `L10.01.02` (révélation) On continue à payer une puce quand tout le monde dit d'arrêter. Puis on cesse de miser sur la version qui a rapporté. On retourne la suivante. Et on en met la moitié à la cave.
+- `L10.01.03` (question) Mais pourquoi l'œil a gagné, quand le téléphone a perdu ? Quand Sony vend des téléphones, chaque rival lui prend des clients. Quand il vend des yeux, chaque rival peut être un client.
+- `L10.01.04` (révélation) Et les téléphones qui ont battu Sony avaient quand même besoin d'un œil.
+- `L10.01.05` (calme) Combien de temps Sony gardera-t-il cette avance ? Dans son propre rapport, il prévient que ses rivaux pourraient le rattraper. Il doit donc atteindre le prochain toit le premier.
+- `L10.02.01` (calme) Et la puce sur la tombe ? C'est l'ancien modèle. Celui sur lequel Sony a cessé de miser en 2004.
+- `L10.02.02` (révélation) Iwama ne l'a jamais vue rapporter. Il n'a juste jamais laissé personne fermer cet œil.
+- `L10.02.03` (calme) Alors ce soir, retournez votre téléphone, et regardez dans l'objectif. C'est peut-être Sony qui vous regarde.
+- `L10.02.04` (question) Si vous dirigiez une marque de téléphones, vous achèteriez vos yeux à un rival, ou vous feriez les vôtres ? Dites-le en commentaire.
+- `L10.02.05` (ironie) Ça vous a plu ? Cloche, like, partage !
