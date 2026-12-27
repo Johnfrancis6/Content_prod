@@ -1457,7 +1457,7 @@
   {
    "id": "F072",
    "type": "fact",
-   "claim": "Sony's first sensor picture, in 1972, was the letter S, made of 64 pixels",
+   "claim": "In 1972 Sony's 64-pixel CCD imaged the character S, the initial of Sony",
    "value": 64,
    "unit": "pixels",
    "as_of": "1972",
@@ -1468,12 +1468,12 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F073",
    "type": "fact",
-   "claim": "Sony itself explained the phone write-down mainly by the rapid growth of Chinese smartphone competitors",
+   "claim": "Sony linked the phone write-down to a change of strategy, forced by tougher competition, mainly the rapid growth of Chinese smartphone makers",
    "value": null,
    "unit": null,
    "as_of": "2015-03-31",
@@ -1484,7 +1484,7 @@
    "risk": "normal",
    "wording": "Sony's own explanation",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F074",
@@ -1500,7 +1500,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F075",
@@ -1516,7 +1516,7 @@
    "risk": "normal",
    "wording": "Sony's own comparison",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F076",
@@ -1532,7 +1532,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F077",
@@ -1548,7 +1548,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F078",
@@ -1564,7 +1564,7 @@
    "risk": "normal",
    "wording": "translated from Japanese",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F079",
@@ -1580,7 +1580,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F080",
@@ -1596,7 +1596,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F081",
@@ -1612,7 +1612,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F082",
@@ -1628,7 +1628,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F083",
@@ -1637,14 +1637,14 @@
    "value": 14.6,
    "unit": "million phones",
    "as_of": "2017-03-31",
-   "quote": null,
+   "quote": "39.1 24.9 14.6",
    "source": "SRC25",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F084",
@@ -1652,15 +1652,102 @@
    "claim": "The new iPhone main camera has 48 million pixels",
    "value": 48,
    "unit": "million pixels",
-   "as_of": "2025",
-   "quote": "48 MP",
-   "source": "SRC22",
+   "as_of": "2026",
+   "quote": "rear main camera uses Sony’s IMX905, a 48 MP",
+   "source": "SRC12",
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "iPhone 17 Pro Max source; same count reported for the 18 Pro Max",
+   "wording": "iPhone 18 Pro Max, main camera",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
+  },
+  {
+   "id": "F085",
+   "type": "fact",
+   "claim": "Only Sony and Samsung have made three-layer sensors like this commercially",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-11-16",
+   "quote": "only Sony and Samsung have made sensors like this commercially",
+   "source": "SRC18",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "so Samsung already knows how to stack an eye",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F086",
+   "type": "fact",
+   "claim": "The CCD was invented at Bell Telephone Laboratories; Iwama learnt of it at once",
+   "value": null,
+   "unit": null,
+   "as_of": "1969",
+   "quote": "a new semiconductor device developed by Bell Telephone Laboratories",
+   "source": "SRC26",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "never imply that Sony invented it",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F087",
+   "type": "fact",
+   "claim": "Lighting a sensor from the back brings more noise, the first obstacle Hirayama names",
+   "value": null,
+   "unit": null,
+   "as_of": "2009-10",
+   "quote": "裏面照射型にするとノイズが多くなってしまう欠点があり",
+   "source": "SRC09",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F088",
+   "type": "fact",
+   "claim": "A smaller chip means more chips per wafer and a lower cost for each",
+   "value": null,
+   "unit": null,
+   "as_of": "2008",
+   "quote": "more chips being formed on a wafer and lower the unit cost",
+   "source": "SRC07",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F089",
+   "type": "fact",
+   "claim": "Sony's planned share of the joint company is about 3 billion dollars",
+   "value": 3.1,
+   "unit": "billion dollars",
+   "as_of": "2026-08-11",
+   "quote": null,
+   "source": "SRC04",
+   "locator": "computed from F064, F017",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "rounded, at the average rate of the year to March 2026; cash and assets, planned, in phases",
+   "calc": {
+    "formula": "465 / 150.7",
+    "inputs": [
+     "F064",
+     "F017"
+    ],
+    "code": "calc/F089.py"
+   },
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
@@ -1807,6 +1894,22 @@
   },
   {
    "fact": "F060",
+   "why": "independent fact-check, 2026-12-27"
+  },
+  {
+   "fact": "F072",
+   "why": "independent fact-check, 2026-12-27"
+  },
+  {
+   "fact": "F073",
+   "why": "independent fact-check, 2026-12-27"
+  },
+  {
+   "fact": "F083",
+   "why": "independent fact-check, 2026-12-27"
+  },
+  {
+   "fact": "F084",
    "why": "independent fact-check, 2026-12-27"
   }
  ]

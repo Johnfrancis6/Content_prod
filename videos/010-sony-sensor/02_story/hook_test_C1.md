@@ -1,0 +1,3 @@
+# 010 · Hook reader test (E5, D-134), 2026-12-27
+A reader who saw only the title and the hook text (v1) answered: who = Sony, its camera sensor business; strange = its phones collapsed, yet its chips sit inside the phones that beat it; question = how do you lose the phone war and end up inside the winners' phones. Title kept: yes. **Pass.**
+Confusions, fixed in v2: "an eye" is not known to be a chip before the third question; "to three" (three what?). Kept: "behind the zoom" (true and short). The reader would leave at the call to subscribe, as on 009 (its place is Franco's rule D-135; its wording is test T2).
