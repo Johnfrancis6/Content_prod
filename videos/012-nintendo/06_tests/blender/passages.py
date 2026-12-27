@@ -82,4 +82,40 @@ if SHOT == 'fold':
         q = cl((t-done)/.35); 
         for i, o in enumerate(ray): a = math.pi*(i+.5)/9; k = 1.9+.7*q; p = o.parent; key(p, f, location=(-.75+k*math.cos(a), .3, 1.1+k*math.sin(a)) if 0 < q < 1 else (0, 0, -4), rotation_euler=(0, math.pi/2-a, 0), scale=(1, 1, max(.01, math.sin(math.pi*q))))
         yaw = kf(t, (0, .35), (HIT, .15), (N/FPS, -.4)); d = kf(t, (0, 11.0), (HIT, 10.0), (done, 8.8), (N/FPS, 7.4)); aim(cam, f, (-.2+d*math.sin(yaw), -d*math.cos(yaw), 2.3+.5*u), (kf(t, (0, -.8), (HIT, 0), (done, -.5), (N/FPS, -.6)), 0, 1.45), shake=.03*math.exp(-abs(t-done)*9))
+def eyes(p, y, z, r=.2, gap=.27, at=(0, 0), lid=0):
+    """Two sticker eyes on a face looking to -Y; lid > 0: angry brows."""
+    for x in (-1, 1):
+        e = empty('eye', p, (x*gap, y, z)); blob((r*1.13, r*.35, r*1.3), INK, e, (0, .012, 0)); blob((r, r*.38, r*1.16), W, e); blob((r*.45, r*.14, r*.52), INK, e, (at[0]*r*.45, -r*.36, at[1]*r*.5))
+        if lid: b = box((r*2.7, r*.5, r*.5), INK, e, (0, -r*.35, r*1.15), .02); b.rotation_euler = (0, -x*lid, 0)
+def limb(p, *pts, w=.05): c = tube(len(pts), INK, w, p); setpts(c, pts); return c
+def small(p, s=1.0, at=(.6, .5), medal=True):
+    L = .55 if medal else 0; g0 = empty('b0', p); g0.scale = (s,)*3; b = empty('b', g0, (0, 0, L)); ol(box((1.7, .9, 1.15), mat('#dfe4ec'), b, (0, 0, 1.05), .08), .05); box((.9, .03, .05), INK, b, (.1, -.46, .68), 0); blob((.06, .03, .06), mat('#3fc46b'), b, (.68, -.47, .68), nu=14, nv=10)
+    eyes(b, -.47, 1.28, .2, .3, at); limb(b, (-.13, -.5, .96), (0, -.52, .9), (.13, -.5, .96), w=.025)
+    for x in (-1, 1): limb(b, (x*.42, 0, .5), (x*.5, -.02, .25-L/2), (x*.52, -.1, .04-L))
+    if medal: [setpts(ol(tube(3, RED, .09, b), .03), [(x*.42, -.3, .52), (x*.24, -.5, .4), (0, -.56, .2)]) for x in (-1, 1)]; k = empty('k', b, (0, -.62, -.02)); k.rotation_euler = (math.pi/2, 0, 0); ol(lathe([(0, -.05), (.42, -.05), (.42, .05), (0, .05)], GOLD, k, n=40, smooth=False), .035); text('1', .55, INK, b, (0, -.69, -.02))
+    return b
+def big(p, s=1.0, at=(-.7, -.8)):
+    b = empty('b', p); b.scale = (s,)*3; DK, D2 = mat('#30333d'), mat('#4a4e5b'); ol(box((3.2, 1.8, 3.4), DK, b, (0, 0, 1.9), .1), .06)
+    for i in range(4): box((2.5, .05, .07), D2, b, (0, -.92, .6+i*.2), 0)
+    eyes(b, -.93, 2.7, .42, .62, at, .42); limb(b, (-.5, -.98, 1.62), (0, -1.0, 1.84), (.5, -.98, 1.62), w=.06)
+    for x in (-1, 0, 1): rod((x*.9, .2, 3.6), (x*.9, .2, 4.5), .22, STEEL, b, .04); rod((x*.9, .2, 4.35), (x*.9, .2, 4.55), .26, RED, b, .03)
+    for i, (x, z, r) in enumerate(((-.9, 5.0, .42), (-.6, 5.55, .55), (0, 5.1, .4), (.35, 5.7, .6), (.95, 5.05, .45), (1.35, 5.6, .5))): ol(blob((r, r, r), mat('#d8dbe2'), b, (x, .2, z), nu=24, nv=16), .04)
+    for x in (-1, 1): limb(b, (x*1.6, 0, 2.0), (x*2.15, -.3, 1.7), (x*1.75, -.6, 1.15), w=.1); ol(blob((.24, .24, .24), W, b, (x*1.72, -.62, 1.08), nu=20, nv=14), .035)
+    return b
+if SHOT == 'thumb1':  # object alone: the small box has the gold medal, the big one is furious
+    Y = '#ffd21f'; room(Y, Y, 9); g = empty('g', None, (4.1, 1.8, 0)); g.rotation_euler = (0, 0, .12); big(g, 1.28, (-.8, -.9)); q = empty('q', None, (.95, -2.2, .1)); q.rotation_euler = (0, 0, -.12); small(q, 1.35, (-.5, .3))
+    aim(cam, 0, (.2, -19.5, 4.6), (.2, 0, 2.85))
+if SHOT == 'thumb3':  # the narrator (laid over it afterwards) points at the small box; the big one lies broken behind
+    Y = '#2f7de0'; room(Y, Y, 11); q = empty('q', None, (2.6, -2.6, .9)); q.rotation_euler = (0, 0, -.1); small(q, 1.25, (-.7, .5)); ol(lathe([(0, 0), (1.5, 0), (1.5, .85), (0, .85)], GOLD, empty('pd', None, (2.6, -2.6, 0)), n=56, smooth=False), .05)
+    g = empty('g', None, (5.0, 3.6, .7)); g.rotation_euler = (0, .5, .15); big(g, .95, (-.6, -.3)); aim(cam, 0, (.2, -19, 4.6), (.2, 0, 2.75))
+if SHOT == 'thumb5':  # one object, one number: the old bicycle under a museum light
+    room('#8f2030', '#5c1420', 8); ol(box((6.6, 3.4, .5), mat('#f1e6cf'), None, (2.6, 0, .25), .06), .05); area((2.6, -3, 11), (2.6, 0, 0), 2600, 2.0, '#fff0c0')
+    B = empty('B', None, (2.5, 0, .5)); B.scale = (1.45,)*3; B.rotation_euler = (0, 0, -.15); wheel(B, .84, (-1.24, 0, .94)); wheel(B, .84, (1.3, 0, .94)); R, BB, S, H, F = (-1.24, 0, .94), (-.2, 0, .92), (-.66, 0, 2.0), (.9, 0, 2.1), (1.3, 0, .94)
+    for a, b in ((R, BB), (R, S), (BB, S), (BB, H), (S, H), ((.92, 0, 2.25), F)): rod(a, b, .085, YEL, B, .035)
+    rod((-.66, 0, 1.9), (-.7, 0, 2.3), .05, STEEL, B, .02); saddle(B, (-.72, 0, 2.38)); rod((.92, 0, 2.2), (.84, 0, 2.72), .05, STEEL, B, .02); rod((.84, -.42, 2.72), (.84, .42, 2.72), .055, STEEL, B, .02); [ol(rod((.84, k*.3, 2.72), (.84, k*.56, 2.72), .085, RUB, B, 0), .02) for k in (-1, 1)]
+    kk = empty('kk', B, (-.2, -.12, .92)); kk.rotation_euler = (math.pi/2, 0, 0); ol(lathe([(0, -.03), (.27, -.03), (.27, .03), (0, .03)], STEEL, kk, n=24, smooth=False), .02); rod((0, 0, .06), (0, .4, .06), .045, STEEL, kk, .015); rod((0, 0, -.06), (0, -.4, -.06), .045, STEEL, kk, .015)
+    rod((-1.75, 0, 1.95), (-.75, 0, 1.95), .04, STEEL, B, .02); q = empty('q', B, (-1.45, 0, 1.75)); small(q, .62, (.4, .2), False)
+    for x in (-1.3, 6.4): rod((x, -3.0, 0), (x, -3.0, 1.7), .09, GOLD, None, .03); ol(blob((.18, .18, .18), GOLD, None, (x, -3.0, 1.8), nu=20, nv=14), .03)
+    c = tube(5, mat('#e0413a'), .1, None); setpts(c, [(-1.3, -3, 1.55), (.6, -3, .95), (2.55, -3, .78), (4.5, -3, .95), (6.4, -3, 1.55)]); ol(c, .03) if False else None
+    aim(cam, 0, (.2, -19, 5.2), (.2, 0, 2.9))
 run(N, blur=False)
