@@ -78,3 +78,17 @@ Franco, 27/12 : « Nintendo » (réponse à « quel sujet pour la 012 »). **Suj
 - Écarté : « Nintendo a failli faire faillite » : 15 à 318 vues en long sur les résultats de cette recherche.
 - À surveiller : faits non vérifiés ; « keep winning » est faux pour la Wii U ; vendre à perte ou avec profit change selon la console ; Nintendo défend fortement ses droits : personnages, logos, musiques et images de jeux jamais repris, dessins à nous.
 - File : 010 → 011 → 012, deux vidéos à la fois au maximum.
+
+## Pour la 013 : première recherche avec le filtre D-146 (27/12, soir)
+Statut : **proposition, Franco n'a rien choisi**. Neuf recherches (`wd-yt outliers`, vidéos depuis le 1er janvier 2026, `research_notes/yt/*_2026-12-27/`). Vidéos non regardées, faits non vérifiés. « × » = vues ÷ médiane de la chaîne.
+
+| Sujet | Preuves | Filtre |
+|---|---|---|
+| **Coca-Cola** | CEOzoned (50 000 abonnés) 2 245 475, ×28, octobre ; Old Money Dynasty (103 000) 886 417, ×74 ; Old Money Documentaries (121 000) 179 317, ×16 | passe |
+| Disney | Business Insider (très grosse chaîne) 2 816 516, ×315 ; Old Money Dynasty 306 878, ×26 | passe ; droits à surveiller |
+| Boeing | Jet Crumbs (37 900) 2 013 507, ×8 (A380) ; Beyond Sky (42 100) 1 369 063, ×3,6 (777X) | passe, mais trop proche de la 009 |
+| Samsung | 1 453 430 et 329 290, mais ×1,9 et ×2,7, grosses chaînes | limite |
+| Enron, Lehman, Apple au bord de la faillite, McDonald's, Aramco | moins de 100 000 vues chez les petites chaînes | écartés |
+
+- Angle proposé pour Coca-Cola : en 1899, l'entreprise aurait cédé le droit de mettre le Coca en bouteille pour **un dollar** ; qui a gagné l'argent ? Titre de travail : *Coca-Cola Sold Its Biggest Business for $1*. **À vérifier au bloc A** (contrat, étendue des droits, rachat) avant de promettre quoi que ce soit.
+- Limite : une vidéo sur toute l'histoire de Coca-Cola a très bien marché ; rien ne prouve que l'angle du dollar marche autant.
