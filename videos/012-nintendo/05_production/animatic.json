@@ -1,0 +1,4951 @@
+{
+ "video": "012-nintendo",
+ "kind": "custom scenes: system/remotion/src/v012",
+ "fps": 30,
+ "duration": 529.4666666666667,
+ "audio": "v3/012-nintendo/voice.wav",
+ "blocks": [
+  {
+   "id": "B01.01",
+   "from": 0,
+   "to": 12.87,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B01.02",
+   "from": 12.87,
+   "to": 29.422,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B01.03",
+   "from": 29.422,
+   "to": 36.811,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.01",
+   "from": 36.811,
+   "to": 51.525,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.02",
+   "from": 51.525,
+   "to": 72.733,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.03",
+   "from": 72.733,
+   "to": 89.842,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.04",
+   "from": 89.842,
+   "to": 106.513,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.01",
+   "from": 106.513,
+   "to": 134.25,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.02",
+   "from": 134.25,
+   "to": 176.542,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B04.01",
+   "from": 176.542,
+   "to": 205.424,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B04.02",
+   "from": 205.424,
+   "to": 231.535,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B04.03",
+   "from": 231.535,
+   "to": 257.984,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B05.01",
+   "from": 257.984,
+   "to": 270.841,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B05.02",
+   "from": 270.841,
+   "to": 293.756,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B05.03",
+   "from": 293.756,
+   "to": 309.204,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.01",
+   "from": 309.204,
+   "to": 338.941,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.02",
+   "from": 338.941,
+   "to": 353.802,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.03",
+   "from": 353.802,
+   "to": 391.596,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.04",
+   "from": 391.596,
+   "to": 407.479,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B07.01",
+   "from": 407.479,
+   "to": 430.514,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B07.02",
+   "from": 430.514,
+   "to": 441.481,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B07.03",
+   "from": 441.481,
+   "to": 462.917,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B08.01",
+   "from": 462.917,
+   "to": 484.363,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B09.01",
+   "from": 484.363,
+   "to": 500.175,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B09.02",
+   "from": 500.175,
+   "to": 529.4666666666667,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  }
+ ],
+ "shots": [
+  {
+   "id": "001",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 0,
+   "to": 3.23,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.02
+   },
+   "pan": {
+    "x": 800,
+    "y": 780,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the flag drops, Nintendo roars and smokes, the crowd runs after the other one"
+  },
+  {
+   "id": "002",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 3.23,
+   "to": 4.41,
+   "cam": {
+    "x": 1420,
+    "y": 820,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1420,
+    "y": 820,
+    "zoom": 1.75
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the flag drops, Nintendo roars and smokes, the crowd runs after the other one"
+  },
+  {
+   "id": "003",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 4.41,
+   "to": 7.03,
+   "cam": {
+    "x": 900,
+    "y": 720,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 640,
+    "y": 800,
+    "zoom": 1.7075133742466
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the flag drops, Nintendo roars and smokes, the crowd runs after the other one"
+  },
+  {
+   "id": "004",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 7.03,
+   "to": 9.23,
+   "cam": {
+    "x": 560,
+    "y": 930,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 570,
+    "y": 940,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two heaps of tokens: 22 and 160 million"
+  },
+  {
+   "id": "005",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 9.23,
+   "to": 12.52,
+   "cam": {
+    "x": 940,
+    "y": 860,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1060,
+    "y": 800,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two heaps of tokens: 22 and 160 million"
+  },
+  {
+   "id": "006",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 12.52,
+   "to": 17,
+   "cam": {
+    "x": 1100,
+    "y": 680,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1020,
+    "y": 760,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "out of the smoke, a man on a squeaky bicycle"
+  },
+  {
+   "id": "007",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 17,
+   "to": 18.01,
+   "cam": {
+    "x": 940,
+    "y": 720,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 930,
+    "y": 700,
+    "zoom": 2.3
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "out of the smoke, a man on a squeaky bicycle"
+  },
+  {
+   "id": "008",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 18.01,
+   "to": 20.739,
+   "cam": {
+    "x": 960,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "out of the smoke, a man on a squeaky bicycle"
+  },
+  {
+   "id": "009",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 20.739,
+   "to": 23.519,
+   "cam": {
+    "x": 990,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1010,
+    "y": 800,
+    "zoom": 3.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "badge: Satoru Iwata; half a banknote falls"
+  },
+  {
+   "id": "010",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 23.519,
+   "to": 26.679,
+   "cam": {
+    "x": 1010,
+    "y": 800,
+    "zoom": 3.6
+   },
+   "pan": {
+    "x": 1010,
+    "y": 580,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "badge: Satoru Iwata; half a banknote falls"
+  },
+  {
+   "id": "011",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 26.679,
+   "to": 28.922,
+   "cam": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1000,
+    "y": 690,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "badge: Satoru Iwata; half a banknote falls"
+  },
+  {
+   "id": "012",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 28.922,
+   "to": 32.374,
+   "cam": {
+    "x": 1010,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1040,
+    "y": 620,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he stops, one foot down; the front wheel leaves and fills the picture (HOLD)"
+  },
+  {
+   "id": "013",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 32.374,
+   "to": 36.261,
+   "cam": {
+    "x": 980,
+    "y": 740,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he stops, one foot down; the front wheel leaves and fills the picture (HOLD)"
+  },
+  {
+   "id": "014",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 36.261,
+   "to": 39.131,
+   "cam": {
+    "x": 982,
+    "y": 726,
+    "zoom": 3.6
+   },
+   "pan": {
+    "x": 920,
+    "y": 660,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the wheel is now the zero of a calculator; a match made of numbers"
+  },
+  {
+   "id": "015",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 39.131,
+   "to": 40.871,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the wheel is now the zero of a calculator; a match made of numbers"
+  },
+  {
+   "id": "016",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 40.871,
+   "to": 42.531,
+   "cam": {
+    "x": 940,
+    "y": 690,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 950,
+    "y": 740,
+    "zoom": 3.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the wheel is now the zero of a calculator; a match made of numbers"
+  },
+  {
+   "id": "017",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 42.531,
+   "to": 45.081,
+   "cam": {
+    "x": 1300,
+    "y": 760,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1330,
+    "y": 800,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the wheel is now the zero of a calculator; a match made of numbers"
+  },
+  {
+   "id": "018",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 45.081,
+   "to": 46.466,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 840,
+    "y": 610,
+    "zoom": 1.45
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the wheel is now the zero of a calculator; a match made of numbers"
+  },
+  {
+   "id": "019",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 46.466,
+   "to": 48.576,
+   "cam": {
+    "x": 1000,
+    "y": 700,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 860,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the screen, empty: nothing to complain about"
+  },
+  {
+   "id": "020",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 48.576,
+   "to": 51.125,
+   "cam": {
+    "x": 1140,
+    "y": 600,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1140,
+    "y": 560.0116263664985,
+    "zoom": 2.199835137312984
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the screen, empty: nothing to complain about"
+  },
+  {
+   "id": "021",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 51.125,
+   "to": 53.255,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 940,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "badge number five; the father looks at the noodles and closes the door"
+  },
+  {
+   "id": "022",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 53.255,
+   "to": 54.345,
+   "cam": {
+    "x": 1180,
+    "y": 700,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 1199.8583884394616,
+    "y": 709.9291942197308,
+    "zoom": 2.2985189716608363
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "badge number five; the father looks at the noodles and closes the door"
+  },
+  {
+   "id": "023",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 54.345,
+   "to": 56.979,
+   "cam": {
+    "x": 1330,
+    "y": 600,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1420,
+    "y": 580,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "badge number five; the father looks at the noodles and closes the door"
+  },
+  {
+   "id": "024",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 56.979,
+   "to": 62.169,
+   "cam": {
+    "x": 1060,
+    "y": 760,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 800,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "bills up to the knees, a paper crown"
+  },
+  {
+   "id": "025",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 62.169,
+   "to": 64.883,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 960,
+    "y": 480,
+    "zoom": 2.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "bills up to the knees, a paper crown"
+  },
+  {
+   "id": "026",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 64.883,
+   "to": 68.533,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "bills up to the knees, a paper crown"
+  },
+  {
+   "id": "027",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 68.533,
+   "to": 72.383,
+   "cam": {
+    "x": 960,
+    "y": 680,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "bills up to the knees, a paper crown"
+  },
+  {
+   "id": "028",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 72.383,
+   "to": 74.593,
+   "cam": {
+    "x": 1100,
+    "y": 420,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 760,
+    "y": 500,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a street of race cars; his own shop sells one too"
+  },
+  {
+   "id": "029",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 74.593,
+   "to": 76.733,
+   "cam": {
+    "x": 760,
+    "y": 500,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 420,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a street of race cars; his own shop sells one too"
+  },
+  {
+   "id": "030",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 76.733,
+   "to": 79.564,
+   "cam": {
+    "x": 1560,
+    "y": 540,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 2240,
+    "y": 520,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a street of race cars; his own shop sells one too"
+  },
+  {
+   "id": "031",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 79.564,
+   "to": 81.574,
+   "cam": {
+    "x": 1010,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1118.9502791986142,
+    "y": 579.8091416724753,
+    "zoom": 1.546218975453365
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a street of race cars; his own shop sells one too"
+  },
+  {
+   "id": "032",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 81.574,
+   "to": 83.214,
+   "cam": {
+    "x": 700,
+    "y": 420,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 620,
+    "y": 440,
+    "zoom": 1.5
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the last four, like stairs; he walks down them"
+  },
+  {
+   "id": "033",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 83.214,
+   "to": 85.274,
+   "cam": {
+    "x": 760,
+    "y": 560,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1240,
+    "y": 700,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the last four, like stairs; he walks down them"
+  },
+  {
+   "id": "034",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 85.274,
+   "to": 89.492,
+   "cam": {
+    "x": 1000,
+    "y": 620,
+    "zoom": 0.95
+   },
+   "pan": {
+    "x": 1560,
+    "y": 700,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the last four, like stairs; he walks down them"
+  },
+  {
+   "id": "035",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 89.492,
+   "to": 94.265,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 600,
+    "y": 650,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Takeda hands over one engine, then two; the arms are six"
+  },
+  {
+   "id": "036",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 94.265,
+   "to": 96.205,
+   "cam": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1180,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Takeda hands over one engine, then two; the arms are six"
+  },
+  {
+   "id": "037",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 96.205,
+   "to": 98.235,
+   "cam": {
+    "x": 1300,
+    "y": 600,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1340,
+    "y": 580,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Takeda hands over one engine, then two; the arms are six"
+  },
+  {
+   "id": "038",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 98.235,
+   "to": 100.115,
+   "cam": {
+    "x": 1180,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1040,
+    "y": 580,
+    "zoom": 1.35
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Takeda hands over one engine, then two; the arms are six"
+  },
+  {
+   "id": "039",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 100.115,
+   "to": 101.735,
+   "cam": {
+    "x": 950,
+    "y": 600,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 950,
+    "y": 590,
+    "zoom": 2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Takeda hands over one engine, then two; the arms are six"
+  },
+  {
+   "id": "040",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 101.735,
+   "to": 103.335,
+   "cam": {
+    "x": 980,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 990,
+    "y": 760,
+    "zoom": 1.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Takeda hands over one engine, then two; the arms are six"
+  },
+  {
+   "id": "041",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 103.335,
+   "to": 105.135,
+   "cam": {
+    "x": 950,
+    "y": 600,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 950,
+    "y": 580,
+    "zoom": 2.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Takeda hands over one engine, then two; the arms are six"
+  },
+  {
+   "id": "042",
+   "scene": "S02",
+   "block": "B02.04",
+   "from": 105.135,
+   "to": 106.163,
+   "cam": {
+    "x": 980,
+    "y": 900,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 970.0112170698723,
+    "y": 1029.8541780916605,
+    "zoom": 3.3960304183960273
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the hole in the floor becomes a train window in the rain"
+  },
+  {
+   "id": "043",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 106.163,
+   "to": 110.764,
+   "cam": {
+    "x": 960,
+    "y": 260,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 880,
+    "y": 560,
+    "zoom": 1.12
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a train in the rain; a newspaper comes down"
+  },
+  {
+   "id": "044",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 110.764,
+   "to": 114.664,
+   "cam": {
+    "x": 530,
+    "y": 680,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 540,
+    "y": 700,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a train in the rain; a newspaper comes down"
+  },
+  {
+   "id": "045",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 114.664,
+   "to": 117.104,
+   "cam": {
+    "x": 930,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1200,
+    "y": 680,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a train in the rain; a newspaper comes down"
+  },
+  {
+   "id": "046",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 117.104,
+   "to": 118.804,
+   "cam": {
+    "x": 1330,
+    "y": 840,
+    "zoom": 3.2
+   },
+   "pan": {
+    "x": 1330,
+    "y": 852,
+    "zoom": 3.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a train in the rain; a newspaper comes down"
+  },
+  {
+   "id": "047",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 118.804,
+   "to": 121.014,
+   "cam": {
+    "x": 1330,
+    "y": 640,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1330,
+    "y": 660,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a train in the rain; a newspaper comes down"
+  },
+  {
+   "id": "048",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 121.014,
+   "to": 122.331,
+   "cam": {
+    "x": 550,
+    "y": 620,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 560,
+    "y": 600,
+    "zoom": 2.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a train in the rain; a newspaper comes down"
+  },
+  {
+   "id": "049",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 122.331,
+   "to": 124.452,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1079.9999112849084,
+    "y": 560.0000369646215,
+    "zoom": 2.1999992057220346
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the calculator turns: a stick man walks his dog (HOLD)"
+  },
+  {
+   "id": "050",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 124.452,
+   "to": 127.082,
+   "cam": {
+    "x": 760,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a screen, a few buttons, a pocket game; then forty million"
+  },
+  {
+   "id": "051",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 127.082,
+   "to": 129.492,
+   "cam": {
+    "x": 760,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 800,
+    "y": 660,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a screen, a few buttons, a pocket game; then forty million"
+  },
+  {
+   "id": "052",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 129.492,
+   "to": 131.002,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 960,
+    "y": 690,
+    "zoom": 2.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a screen, a few buttons, a pocket game; then forty million"
+  },
+  {
+   "id": "053",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 131.002,
+   "to": 133.9,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 0.98
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a screen, a few buttons, a pocket game; then forty million"
+  },
+  {
+   "id": "054",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 133.9,
+   "to": 136.09,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.02
+   },
+   "pan": {
+    "x": 940,
+    "y": 600,
+    "zoom": 1.12
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the bicycle: old parts"
+  },
+  {
+   "id": "055",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 136.09,
+   "to": 137.93,
+   "cam": {
+    "x": 580,
+    "y": 600,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 600,
+    "y": 600,
+    "zoom": 2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the bicycle: old parts"
+  },
+  {
+   "id": "056",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 137.93,
+   "to": 141.15,
+   "cam": {
+    "x": 1180,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1190,
+    "y": 690,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the bicycle: old parts"
+  },
+  {
+   "id": "057",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 141.15,
+   "to": 142.388,
+   "cam": {
+    "x": 1060,
+    "y": 720,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1080,
+    "y": 760,
+    "zoom": 1.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the bicycle: old parts"
+  },
+  {
+   "id": "058",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 142.388,
+   "to": 145.298,
+   "cam": {
+    "x": 500,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 460,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Grandma rides down the stairs; Yokoi ticks the boxes"
+  },
+  {
+   "id": "059",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 145.298,
+   "to": 147.158,
+   "cam": {
+    "x": 620,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 840,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Grandma rides down the stairs; Yokoi ticks the boxes"
+  },
+  {
+   "id": "060",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 147.158,
+   "to": 148.608,
+   "cam": {
+    "x": 1100,
+    "y": 700,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1340,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Grandma rides down the stairs; Yokoi ticks the boxes"
+  },
+  {
+   "id": "061",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 148.608,
+   "to": 150.658,
+   "cam": {
+    "x": 1510,
+    "y": 560,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1540,
+    "y": 590,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Grandma rides down the stairs; Yokoi ticks the boxes"
+  },
+  {
+   "id": "062",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 150.658,
+   "to": 152.678,
+   "cam": {
+    "x": 940,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 820,
+    "y": 700,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three gains on the bench: a bag, a tick, an empty lit place"
+  },
+  {
+   "id": "063",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 152.678,
+   "to": 154.718,
+   "cam": {
+    "x": 440,
+    "y": 760,
+    "zoom": 2.3
+   },
+   "pan": {
+    "x": 620,
+    "y": 750,
+    "zoom": 2.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three gains on the bench: a bag, a tick, an empty lit place"
+  },
+  {
+   "id": "064",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 154.718,
+   "to": 158.64,
+   "cam": {
+    "x": 980,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1310,
+    "y": 740,
+    "zoom": 2.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three gains on the bench: a bag, a tick, an empty lit place"
+  },
+  {
+   "id": "065",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 158.64,
+   "to": 162.61,
+   "cam": {
+    "x": 820,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 700,
+    "y": 660,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the first half of the answer: the money goes to the idea (HOLD)"
+  },
+  {
+   "id": "066",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 162.61,
+   "to": 165.94,
+   "cam": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1030,
+    "y": 640,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the first half of the answer: the money goes to the idea (HOLD)"
+  },
+  {
+   "id": "067",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 165.94,
+   "to": 170.918,
+   "cam": {
+    "x": 940,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 940,
+    "y": 660,
+    "zoom": 1.14
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "first call, the student"
+  },
+  {
+   "id": "068",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 170.918,
+   "to": 174.298,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 980,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a bicycle in the window, race cars outside; the bell"
+  },
+  {
+   "id": "069",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 174.298,
+   "to": 176.192,
+   "cam": {
+    "x": 1240,
+    "y": 580,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1186,
+    "y": 560,
+    "zoom": 3.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a bicycle in the window, race cars outside; the bell"
+  },
+  {
+   "id": "070",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 176.192,
+   "to": 180.582,
+   "cam": {
+    "x": 760,
+    "y": 340,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 980,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the bell rings in a dark hall; racing helmets in the seats; the exit opens"
+  },
+  {
+   "id": "071",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 180.582,
+   "to": 184.01,
+   "cam": {
+    "x": 700,
+    "y": 420,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 700,
+    "y": 400,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the bell rings in a dark hall; racing helmets in the seats; the exit opens"
+  },
+  {
+   "id": "072",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 184.01,
+   "to": 186.41,
+   "cam": {
+    "x": 900,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 940,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the bell rings in a dark hall; racing helmets in the seats; the exit opens"
+  },
+  {
+   "id": "073",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 186.41,
+   "to": 188.828,
+   "cam": {
+    "x": 700,
+    "y": 380,
+    "zoom": 2.4
+   },
+   "pan": {
+    "x": 1560,
+    "y": 540,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the bell rings in a dark hall; racing helmets in the seats; the exit opens"
+  },
+  {
+   "id": "074",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 188.828,
+   "to": 191.648,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "075",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 191.648,
+   "to": 192.968,
+   "cam": {
+    "x": 980,
+    "y": 1030,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 1010,
+    "y": 1025,
+    "zoom": 2.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "076",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 192.968,
+   "to": 194.245,
+   "cam": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.3
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "077",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 194.245,
+   "to": 195.325,
+   "cam": {
+    "x": 430,
+    "y": 560,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 440,
+    "y": 560,
+    "zoom": 2.15
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "078",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 195.325,
+   "to": 196.485,
+   "cam": {
+    "x": 690,
+    "y": 560,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 700,
+    "y": 560,
+    "zoom": 2.15
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "079",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 196.485,
+   "to": 198.105,
+   "cam": {
+    "x": 960,
+    "y": 570,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 960,
+    "y": 570,
+    "zoom": 2.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "080",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 198.105,
+   "to": 201.615,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "081",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 201.615,
+   "to": 205.074,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the cars, the drivers, then the people nobody sells to"
+  },
+  {
+   "id": "082",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 205.074,
+   "to": 208.604,
+   "cam": {
+    "x": 700,
+    "y": 480,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1000,
+    "y": 540,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "night: a small light, a fan held by one finger, a hand towards the plug"
+  },
+  {
+   "id": "083",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 208.604,
+   "to": 211.044,
+   "cam": {
+    "x": 1200,
+    "y": 520,
+    "zoom": 2.8
+   },
+   "pan": {
+    "x": 1200,
+    "y": 520,
+    "zoom": 3.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "night: a small light, a fan held by one finger, a hand towards the plug"
+  },
+  {
+   "id": "084",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 211.044,
+   "to": 213.484,
+   "cam": {
+    "x": 1420,
+    "y": 560,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1330,
+    "y": 520,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "night: a small light, a fan held by one finger, a hand towards the plug"
+  },
+  {
+   "id": "085",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 213.484,
+   "to": 215.55,
+   "cam": {
+    "x": 1560,
+    "y": 560,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1560,
+    "y": 560,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "night: a small light, a fan held by one finger, a hand towards the plug"
+  },
+  {
+   "id": "086",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 215.55,
+   "to": 217.38,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "night: a small light, a fan held by one finger, a hand towards the plug"
+  },
+  {
+   "id": "087",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 217.38,
+   "to": 218.53,
+   "cam": {
+    "x": 800,
+    "y": 700,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 830,
+    "y": 690,
+    "zoom": 2.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "night: a small light, a fan held by one finger, a hand towards the plug"
+  },
+  {
+   "id": "088",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 218.53,
+   "to": 219.559,
+   "cam": {
+    "x": 1000,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1060,
+    "y": 600,
+    "zoom": 1.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "night: a small light, a fan held by one finger, a hand towards the plug"
+  },
+  {
+   "id": "089",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 219.559,
+   "to": 221.189,
+   "cam": {
+    "x": 1060,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1050,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Grandma swings; grandpa ducks; the cat has left; the lamp goes"
+  },
+  {
+   "id": "090",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 221.189,
+   "to": 223.309,
+   "cam": {
+    "x": 1010,
+    "y": 560,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1050,
+    "y": 560,
+    "zoom": 2.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Grandma swings; grandpa ducks; the cat has left; the lamp goes"
+  },
+  {
+   "id": "091",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 223.309,
+   "to": 225.189,
+   "cam": {
+    "x": 1020,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1080,
+    "y": 580,
+    "zoom": 1.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Grandma swings; grandpa ducks; the cat has left; the lamp goes"
+  },
+  {
+   "id": "092",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 225.189,
+   "to": 226.459,
+   "cam": {
+    "x": 1040,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1060,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Grandma swings; grandpa ducks; the cat has left; the lamp goes"
+  },
+  {
+   "id": "093",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 226.459,
+   "to": 227.819,
+   "cam": {
+    "x": 820,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 800,
+    "y": 660,
+    "zoom": 1.8
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Grandma swings; grandpa ducks; the cat has left; the lamp goes"
+  },
+  {
+   "id": "094",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 227.819,
+   "to": 230.199,
+   "cam": {
+    "x": 1060,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1180,
+    "y": 600,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Grandma swings; grandpa ducks; the cat has left; the lamp goes"
+  },
+  {
+   "id": "095",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 230.199,
+   "to": 231.235,
+   "cam": {
+    "x": 980,
+    "y": 560,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 980,
+    "y": 550,
+    "zoom": 2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Grandma swings; grandpa ducks; the cat has left; the lamp goes"
+  },
+  {
+   "id": "096",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 231.235,
+   "to": 235.715,
+   "cam": {
+    "x": 760,
+    "y": 560,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 600,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the odd shop: a pile of notes goes with every car"
+  },
+  {
+   "id": "097",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 235.715,
+   "to": 239.045,
+   "cam": {
+    "x": 380,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 400,
+    "y": 660,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the odd shop: a pile of notes goes with every car"
+  },
+  {
+   "id": "098",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 239.045,
+   "to": 242.655,
+   "cam": {
+    "x": 440,
+    "y": 760,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 400,
+    "y": 790,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the odd shop: a pile of notes goes with every car"
+  },
+  {
+   "id": "099",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 242.655,
+   "to": 247.118,
+   "cam": {
+    "x": 250,
+    "y": 600,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 100,
+    "y": 700,
+    "zoom": 2.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the odd shop: a pile of notes goes with every car"
+  },
+  {
+   "id": "100",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 247.118,
+   "to": 250.018,
+   "cam": {
+    "x": 1060,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 850,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a small bicycle, a coin that stays in the till"
+  },
+  {
+   "id": "101",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 250.018,
+   "to": 251.498,
+   "cam": {
+    "x": 1160,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1300,
+    "y": 700,
+    "zoom": 2.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a small bicycle, a coin that stays in the till"
+  },
+  {
+   "id": "102",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 251.498,
+   "to": 252.545,
+   "cam": {
+    "x": 1640,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1680,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a small bicycle, a coin that stays in the till"
+  },
+  {
+   "id": "103",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 252.545,
+   "to": 256.565,
+   "cam": {
+    "x": 960,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 600.0764184545176,
+    "zoom": 1.0498042736251314
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the pavement rides (HOLD)"
+  },
+  {
+   "id": "104",
+   "scene": "S04",
+   "block": "B04.03",
+   "from": 256.565,
+   "to": 257.584,
+   "cam": {
+    "x": 760,
+    "y": 860,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the coin rolls up to us: a round hole in a ticket"
+  },
+  {
+   "id": "105",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 257.584,
+   "to": 259.844,
+   "cam": {
+    "x": 1370,
+    "y": 440,
+    "zoom": 3.6
+   },
+   "pan": {
+    "x": 1080,
+    "y": 610,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the coin is the hole of a ticket; Iwata holds the ticket"
+  },
+  {
+   "id": "106",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 259.844,
+   "to": 261.35,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 580,
+    "zoom": 1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "everybody rides to a gate shaped like a bicycle"
+  },
+  {
+   "id": "107",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 261.35,
+   "to": 263.84,
+   "cam": {
+    "x": 700,
+    "y": 400,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 900,
+    "y": 420,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "everybody rides to a gate shaped like a bicycle"
+  },
+  {
+   "id": "108",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 263.84,
+   "to": 264.85,
+   "cam": {
+    "x": 1120,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1100,
+    "y": 740,
+    "zoom": 1.55
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "tickets; grandpa wears the strip like a scarf"
+  },
+  {
+   "id": "109",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 264.85,
+   "to": 266.313,
+   "cam": {
+    "x": 520,
+    "y": 720,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 520,
+    "y": 760,
+    "zoom": 1.85
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "tickets; grandpa wears the strip like a scarf"
+  },
+  {
+   "id": "110",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 266.313,
+   "to": 267.383,
+   "cam": {
+    "x": 1100,
+    "y": 760,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1140,
+    "y": 800,
+    "zoom": 1.35
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the race car does not fit through"
+  },
+  {
+   "id": "111",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 267.383,
+   "to": 270.491,
+   "cam": {
+    "x": 900,
+    "y": 660,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 900,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the race car does not fit through"
+  },
+  {
+   "id": "112",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 270.491,
+   "to": 273.241,
+   "cam": {
+    "x": 960,
+    "y": 540,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 860,
+    "y": 440,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the sum on the board; the narrator waits; 10 (HOLD)"
+  },
+  {
+   "id": "113",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 273.241,
+   "to": 275.761,
+   "cam": {
+    "x": 860,
+    "y": 440,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 850,
+    "y": 430,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the sum on the board; the narrator waits; 10 (HOLD)"
+  },
+  {
+   "id": "114",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 275.761,
+   "to": 279.478,
+   "cam": {
+    "x": 740,
+    "y": 330,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 780,
+    "y": 340,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the sum on the board; the narrator waits; 10 (HOLD)"
+  },
+  {
+   "id": "115",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 279.478,
+   "to": 283.015,
+   "cam": {
+    "x": 1200,
+    "y": 560,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1260,
+    "y": 510,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the sum on the board; the narrator waits; 10 (HOLD)"
+  },
+  {
+   "id": "116",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 283.015,
+   "to": 284.439,
+   "cam": {
+    "x": 930,
+    "y": 420,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 959.9204895564659,
+    "y": 400.05300696235605,
+    "zoom": 1.549432576827513
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the sum on the board; the narrator waits; 10 (HOLD)"
+  },
+  {
+   "id": "117",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 284.439,
+   "to": 286.569,
+   "cam": {
+    "x": 420,
+    "y": 800,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 700,
+    "y": 800,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one bicycle, ten tickets behind it; three quarters turn red"
+  },
+  {
+   "id": "118",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 286.569,
+   "to": 288.549,
+   "cam": {
+    "x": 940,
+    "y": 780,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1000,
+    "y": 780,
+    "zoom": 1.05
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one bicycle, ten tickets behind it; three quarters turn red"
+  },
+  {
+   "id": "119",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 288.549,
+   "to": 293.356,
+   "cam": {
+    "x": 860,
+    "y": 760,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 800,
+    "y": 760,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one bicycle, ten tickets behind it; three quarters turn red"
+  },
+  {
+   "id": "120",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 293.356,
+   "to": 294.506,
+   "cam": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 620,
+    "y": 860,
+    "zoom": 1.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "three objects on the grass; small screens light up behind him (HOLD)"
+  },
+  {
+   "id": "121",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 294.506,
+   "to": 296.866,
+   "cam": {
+    "x": 520,
+    "y": 960,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 590,
+    "y": 960,
+    "zoom": 2.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three objects on the grass; small screens light up behind him (HOLD)"
+  },
+  {
+   "id": "122",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 296.866,
+   "to": 299.453,
+   "cam": {
+    "x": 1090,
+    "y": 660,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1090,
+    "y": 650,
+    "zoom": 1.85
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three objects on the grass; small screens light up behind him (HOLD)"
+  },
+  {
+   "id": "123",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 299.453,
+   "to": 303.851,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 540,
+    "zoom": 1.06
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three objects on the grass; small screens light up behind him (HOLD)"
+  },
+  {
+   "id": "124",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 303.851,
+   "to": 307.161,
+   "cam": {
+    "x": 1050,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1070,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three objects on the grass; small screens light up behind him (HOLD)"
+  },
+  {
+   "id": "125",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 307.161,
+   "to": 308.804,
+   "cam": {
+    "x": 860,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1000,
+    "y": 690,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the ticket flies away and lands flat on a small table"
+  },
+  {
+   "id": "126",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 308.804,
+   "to": 312.914,
+   "cam": {
+    "x": 1114,
+    "y": 470,
+    "zoom": 2.6
+   },
+   "pan": {
+    "x": 1040,
+    "y": 700,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the ticket lands on the little table; same bike, a table on it"
+  },
+  {
+   "id": "127",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 312.914,
+   "to": 315.062,
+   "cam": {
+    "x": 1114,
+    "y": 470,
+    "zoom": 2.3
+   },
+   "pan": {
+    "x": 1114,
+    "y": 455,
+    "zoom": 2.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the ticket lands on the little table; same bike, a table on it"
+  },
+  {
+   "id": "128",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 315.062,
+   "to": 317.542,
+   "cam": {
+    "x": 1040,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1000,
+    "y": 710,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the ticket lands on the little table; same bike, a table on it"
+  },
+  {
+   "id": "129",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 317.542,
+   "to": 319.532,
+   "cam": {
+    "x": 1200,
+    "y": 610,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1250,
+    "y": 610,
+    "zoom": 1.75
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the ticket lands on the little table; same bike, a table on it"
+  },
+  {
+   "id": "130",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 319.532,
+   "to": 321.362,
+   "cam": {
+    "x": 860,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 850,
+    "y": 700,
+    "zoom": 1.35
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the heads tilt left, then right"
+  },
+  {
+   "id": "131",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 321.362,
+   "to": 324.031,
+   "cam": {
+    "x": 860,
+    "y": 740,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 860,
+    "y": 740,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the heads tilt left, then right"
+  },
+  {
+   "id": "132",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 324.031,
+   "to": 326.361,
+   "cam": {
+    "x": 1500,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1500,
+    "y": 640,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the heads tilt left, then right"
+  },
+  {
+   "id": "133",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 326.361,
+   "to": 328.955,
+   "cam": {
+    "x": 1100,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1060,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the heads tilt left, then right"
+  },
+  {
+   "id": "134",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 328.955,
+   "to": 331.625,
+   "cam": {
+    "x": 940,
+    "y": 740,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 940,
+    "y": 740,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he pays the difference himself; then Grandma passes, eyes on her phone"
+  },
+  {
+   "id": "135",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 331.625,
+   "to": 332.685,
+   "cam": {
+    "x": 740,
+    "y": 700,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 759.9487473861167,
+    "y": 700,
+    "zoom": 2.2997380139844488
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "he pays the difference himself; then Grandma passes, eyes on her phone"
+  },
+  {
+   "id": "136",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 332.685,
+   "to": 334.405,
+   "cam": {
+    "x": 1040,
+    "y": 740,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1040,
+    "y": 740,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "he pays the difference himself; then Grandma passes, eyes on her phone"
+  },
+  {
+   "id": "137",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 334.405,
+   "to": 336.675,
+   "cam": {
+    "x": 900,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he pays the difference himself; then Grandma passes, eyes on her phone"
+  },
+  {
+   "id": "138",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 336.675,
+   "to": 338.541,
+   "cam": {
+    "x": 1560,
+    "y": 760,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1679.8235016940248,
+    "y": 700.0882491529876,
+    "zoom": 1.699687071799785
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "he pays the difference himself; then Grandma passes, eyes on her phone"
+  },
+  {
+   "id": "139",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 338.541,
+   "to": 341.911,
+   "cam": {
+    "x": 1030,
+    "y": 380,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1030,
+    "y": 390,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "nine million crossed out; a forest of unsold bikes, cold tea on each table"
+  },
+  {
+   "id": "140",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 341.911,
+   "to": 344.338,
+   "cam": {
+    "x": 850,
+    "y": 480,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 900,
+    "y": 440,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "nine million crossed out; a forest of unsold bikes, cold tea on each table"
+  },
+  {
+   "id": "141",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 344.338,
+   "to": 346.568,
+   "cam": {
+    "x": 880,
+    "y": 640,
+    "zoom": 0.96
+   },
+   "pan": {
+    "x": 800,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "nine million crossed out; a forest of unsold bikes, cold tea on each table"
+  },
+  {
+   "id": "142",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 346.568,
+   "to": 348.788,
+   "cam": {
+    "x": 700,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 700,
+    "y": 610,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "nine million crossed out; a forest of unsold bikes, cold tea on each table"
+  },
+  {
+   "id": "143",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 348.788,
+   "to": 350.408,
+   "cam": {
+    "x": 1340,
+    "y": 760,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1370,
+    "y": 740,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "nine million crossed out; a forest of unsold bikes, cold tea on each table"
+  },
+  {
+   "id": "144",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 350.408,
+   "to": 353.402,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "nine million crossed out; a forest of unsold bikes, cold tea on each table"
+  },
+  {
+   "id": "145",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 353.402,
+   "to": 358.022,
+   "cam": {
+    "x": 960,
+    "y": 380,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 290,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "146",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 358.022,
+   "to": 359.932,
+   "cam": {
+    "x": 520,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 540,
+    "y": 560,
+    "zoom": 1.5
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "147",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 359.932,
+   "to": 361.721,
+   "cam": {
+    "x": 860,
+    "y": 770,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 760,
+    "zoom": 2.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "148",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 361.721,
+   "to": 365.111,
+   "cam": {
+    "x": 420,
+    "y": 600,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 420,
+    "y": 600,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "149",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 365.111,
+   "to": 367.281,
+   "cam": {
+    "x": 1060,
+    "y": 620,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1300,
+    "y": 600,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "150",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 367.281,
+   "to": 370.401,
+   "cam": {
+    "x": 1460,
+    "y": 560,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1460,
+    "y": 560,
+    "zoom": 2.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "151",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 370.401,
+   "to": 371.521,
+   "cam": {
+    "x": 1060,
+    "y": 740,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1070,
+    "y": 740,
+    "zoom": 2.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "152",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 371.521,
+   "to": 374.629,
+   "cam": {
+    "x": 1160,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1250,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three red years; a finger pushes the scissors towards the paper people"
+  },
+  {
+   "id": "153",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 374.629,
+   "to": 377.789,
+   "cam": {
+    "x": 760,
+    "y": 700,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 740,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the bicycle waits, he packs his things"
+  },
+  {
+   "id": "154",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 377.789,
+   "to": 379.97,
+   "cam": {
+    "x": 420,
+    "y": 760,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 420,
+    "y": 770,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the bicycle waits, he packs his things"
+  },
+  {
+   "id": "155",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 379.97,
+   "to": 381.999,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1200,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "who pays? he cuts his own banknote (HOLD)"
+  },
+  {
+   "id": "156",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 381.999,
+   "to": 383.189,
+   "cam": {
+    "x": 1440,
+    "y": 560,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 1440,
+    "y": 560,
+    "zoom": 2.14746612070659
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "who pays? he cuts his own banknote (HOLD)"
+  },
+  {
+   "id": "157",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 383.189,
+   "to": 385.009,
+   "cam": {
+    "x": 1190,
+    "y": 800,
+    "zoom": 2.4
+   },
+   "pan": {
+    "x": 1200,
+    "y": 810,
+    "zoom": 2.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "who pays? he cuts his own banknote (HOLD)"
+  },
+  {
+   "id": "158",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 385.009,
+   "to": 387.889,
+   "cam": {
+    "x": 1000,
+    "y": 690,
+    "zoom": 1.12
+   },
+   "pan": {
+    "x": 980,
+    "y": 690,
+    "zoom": 1.16
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "who pays? he cuts his own banknote (HOLD)"
+  },
+  {
+   "id": "159",
+   "scene": "S06",
+   "block": "B06.03",
+   "from": 387.889,
+   "to": 391.096,
+   "cam": {
+    "x": 1010,
+    "y": 690,
+    "zoom": 1.16
+   },
+   "pan": {
+    "x": 1080,
+    "y": 680,
+    "zoom": 1.22
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "who pays? he cuts his own banknote (HOLD)"
+  },
+  {
+   "id": "160",
+   "scene": "S06",
+   "block": "B06.04",
+   "from": 391.096,
+   "to": 394.296,
+   "cam": {
+    "x": 760,
+    "y": 520,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 560,
+    "y": 540,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the light goes off; heads turn; HOLD on his face (HOLD)"
+  },
+  {
+   "id": "161",
+   "scene": "S06",
+   "block": "B06.04",
+   "from": 394.296,
+   "to": 397.456,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1000,
+    "y": 560,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the light goes off; heads turn; HOLD on his face (HOLD)"
+  },
+  {
+   "id": "162",
+   "scene": "S06",
+   "block": "B06.04",
+   "from": 397.456,
+   "to": 398.681,
+   "cam": {
+    "x": 1420,
+    "y": 540,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1440,
+    "y": 540,
+    "zoom": 2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the light goes off; heads turn; HOLD on his face (HOLD)"
+  },
+  {
+   "id": "163",
+   "scene": "S06",
+   "block": "B06.04",
+   "from": 398.681,
+   "to": 402.343,
+   "cam": {
+    "x": 1470,
+    "y": 530,
+    "zoom": 2.5
+   },
+   "pan": {
+    "x": 1470,
+    "y": 520,
+    "zoom": 2.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the light goes off; heads turn; HOLD on his face (HOLD)"
+  },
+  {
+   "id": "164",
+   "scene": "S06",
+   "block": "B06.04",
+   "from": 402.343,
+   "to": 406.979,
+   "cam": {
+    "x": 960,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 769.9997758077891,
+    "zoom": 2.79997565858252
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the two halves of the banknote curl into a wheel"
+  },
+  {
+   "id": "165",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 406.979,
+   "to": 408.159,
+   "cam": {
+    "x": 960,
+    "y": 180,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 997.1059374999986,
+    "y": 569.6123437499855,
+    "zoom": 1.0219504795721917
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the same workshop at night; Iwata sits apart and hands over a tool before they ask"
+  },
+  {
+   "id": "166",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 408.159,
+   "to": 411.139,
+   "cam": {
+    "x": 1330,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1360,
+    "y": 700,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the same workshop at night; Iwata sits apart and hands over a tool before they ask"
+  },
+  {
+   "id": "167",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 411.139,
+   "to": 413.749,
+   "cam": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 440,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the same workshop at night; Iwata sits apart and hands over a tool before they ask"
+  },
+  {
+   "id": "168",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 413.749,
+   "to": 414.999,
+   "cam": {
+    "x": 520,
+    "y": 250,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 540,
+    "y": 250,
+    "zoom": 1.95
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the same workshop at night; Iwata sits apart and hands over a tool before they ask"
+  },
+  {
+   "id": "169",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 414.999,
+   "to": 416.152,
+   "cam": {
+    "x": 1420,
+    "y": 250,
+    "zoom": 1.95
+   },
+   "pan": {
+    "x": 1420,
+    "y": 250,
+    "zoom": 2.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the same workshop at night; Iwata sits apart and hands over a tool before they ask"
+  },
+  {
+   "id": "170",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 416.152,
+   "to": 417.972,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.3
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "two bicycles become one; it folds, a click (HOLD)"
+  },
+  {
+   "id": "171",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 417.972,
+   "to": 419.402,
+   "cam": {
+    "x": 860,
+    "y": 760,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 940,
+    "y": 780,
+    "zoom": 1.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "two bicycles become one; it folds, a click (HOLD)"
+  },
+  {
+   "id": "172",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 419.402,
+   "to": 420.542,
+   "cam": {
+    "x": 960,
+    "y": 820,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 930.4516872427982,
+    "y": 820,
+    "zoom": 1.74764045311659
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "two bicycles become one; it folds, a click (HOLD)"
+  },
+  {
+   "id": "173",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 420.542,
+   "to": 422.186,
+   "cam": {
+    "x": 1100,
+    "y": 720,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1140,
+    "y": 690,
+    "zoom": 1.45
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "two bicycles become one; it folds, a click (HOLD)"
+  },
+  {
+   "id": "174",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 422.186,
+   "to": 423.966,
+   "cam": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1060,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "three younger colleagues carry it out; he stays with his notes"
+  },
+  {
+   "id": "175",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 423.966,
+   "to": 426.886,
+   "cam": {
+    "x": 800,
+    "y": 600,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 640,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "three younger colleagues carry it out; he stays with his notes"
+  },
+  {
+   "id": "176",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 426.886,
+   "to": 428.486,
+   "cam": {
+    "x": 1500,
+    "y": 600,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1490,
+    "y": 600,
+    "zoom": 1.95
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "three younger colleagues carry it out; he stays with his notes"
+  },
+  {
+   "id": "177",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 428.486,
+   "to": 429.964,
+   "cam": {
+    "x": 1080,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1179.9999990128917,
+    "y": 660,
+    "zoom": 1.2999999989728594
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "three younger colleagues carry it out; he stays with his notes"
+  },
+  {
+   "id": "178",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 429.964,
+   "to": 433.097,
+   "cam": {
+    "x": 1180,
+    "y": 660,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1200,
+    "y": 670,
+    "zoom": 1.38
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the same picture, his stool empty, the lamp still on; HOLD, no music (HOLD)"
+  },
+  {
+   "id": "179",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 433.097,
+   "to": 438.057,
+   "cam": {
+    "x": 1000,
+    "y": 560,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 1010,
+    "y": 580,
+    "zoom": 1.06
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the same picture, his stool empty, the lamp still on; HOLD, no music (HOLD)"
+  },
+  {
+   "id": "180",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 438.057,
+   "to": 440.381,
+   "cam": {
+    "x": 1130,
+    "y": 770,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 1140,
+    "y": 768,
+    "zoom": 2.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the same picture, his stool empty, the lamp still on; HOLD, no music (HOLD)"
+  },
+  {
+   "id": "181",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 440.381,
+   "to": 441.841,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1060,
+    "y": 600,
+    "zoom": 1.12
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the calendar leaves blow through the workshop and out into the street"
+  },
+  {
+   "id": "182",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 441.841,
+   "to": 445.084,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 880,
+    "y": 550,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "sunrise, the blind goes up"
+  },
+  {
+   "id": "183",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 445.084,
+   "to": 446.954,
+   "cam": {
+    "x": 640,
+    "y": 660,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 540,
+    "y": 760,
+    "zoom": 2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "chain, slipper, ticket: the three parts come back"
+  },
+  {
+   "id": "184",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 446.954,
+   "to": 448.944,
+   "cam": {
+    "x": 700,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 740,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "chain, slipper, ticket: the three parts come back"
+  },
+  {
+   "id": "185",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 448.944,
+   "to": 452.004,
+   "cam": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "chain, slipper, ticket: the three parts come back"
+  },
+  {
+   "id": "186",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 452.004,
+   "to": 453.054,
+   "cam": {
+    "x": 1400,
+    "y": 760,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1380,
+    "y": 740,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "chain, slipper, ticket: the three parts come back"
+  },
+  {
+   "id": "187",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 453.054,
+   "to": 454.471,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 659.9864465303704,
+    "zoom": 1.0799436746556017
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "chain, slipper, ticket: the three parts come back"
+  },
+  {
+   "id": "188",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 454.471,
+   "to": 455.521,
+   "cam": {
+    "x": 1060,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1130,
+    "y": 680,
+    "zoom": 1.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the train again; the bored worker unfolds a small box and smiles"
+  },
+  {
+   "id": "189",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 455.521,
+   "to": 458.721,
+   "cam": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the street rides (HOLD)"
+  },
+  {
+   "id": "190",
+   "scene": "S07",
+   "block": "B07.03",
+   "from": 458.721,
+   "to": 462.467,
+   "cam": {
+    "x": 1150,
+    "y": 660,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1170,
+    "y": 670,
+    "zoom": 1.36
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the lamp, the bench, the folded bicycle, the empty stool (HOLD)"
+  },
+  {
+   "id": "191",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 462.467,
+   "to": 464.657,
+   "cam": {
+    "x": 960,
+    "y": 420,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 920,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a small engine strapped to the bicycle; it leaves without Grandma"
+  },
+  {
+   "id": "192",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 464.657,
+   "to": 466.017,
+   "cam": {
+    "x": 780,
+    "y": 860,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 800,
+    "y": 850,
+    "zoom": 2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a small engine strapped to the bicycle; it leaves without Grandma"
+  },
+  {
+   "id": "193",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 466.017,
+   "to": 468.407,
+   "cam": {
+    "x": 860,
+    "y": 760,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1160,
+    "y": 740,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a small engine strapped to the bicycle; it leaves without Grandma"
+  },
+  {
+   "id": "194",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 468.407,
+   "to": 470.157,
+   "cam": {
+    "x": 1080,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1020,
+    "y": 500,
+    "zoom": 1.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the tag turns: 450 becomes 500; twice the Wii"
+  },
+  {
+   "id": "195",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 470.157,
+   "to": 471.737,
+   "cam": {
+    "x": 960,
+    "y": 460,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 960,
+    "y": 460,
+    "zoom": 2.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the tag turns: 450 becomes 500; twice the Wii"
+  },
+  {
+   "id": "196",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 471.737,
+   "to": 473.826,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the tag turns: 450 becomes 500; twice the Wii"
+  },
+  {
+   "id": "197",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 473.826,
+   "to": 475.826,
+   "cam": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the crowd in front of the race car"
+  },
+  {
+   "id": "198",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 475.826,
+   "to": 476.986,
+   "cam": {
+    "x": 960,
+    "y": 860,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 960,
+    "y": 850,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the crowd in front of the race car"
+  },
+  {
+   "id": "199",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 476.986,
+   "to": 480.092,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 960,
+    "y": 580,
+    "zoom": 0.98
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the crowd in front of the race car"
+  },
+  {
+   "id": "200",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 480.092,
+   "to": 481.912,
+   "cam": {
+    "x": 900,
+    "y": 660,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 880,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK the price tag flips over: its back is a business card (HOLD)"
+  },
+  {
+   "id": "201",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 481.912,
+   "to": 483.963,
+   "cam": {
+    "x": 960,
+    "y": 500,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 460,
+    "zoom": 2.5977163086832573
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK the price tag flips over: its back is a business card (HOLD)"
+  },
+  {
+   "id": "202",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 483.963,
+   "to": 487.053,
+   "cam": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 940,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the four parts, one per sentence"
+  },
+  {
+   "id": "203",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 487.053,
+   "to": 488.943,
+   "cam": {
+    "x": 420,
+    "y": 860,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 600,
+    "y": 840,
+    "zoom": 1.5
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the four parts, one per sentence"
+  },
+  {
+   "id": "204",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 488.943,
+   "to": 490.723,
+   "cam": {
+    "x": 940,
+    "y": 760,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 680,
+    "zoom": 1.75
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the four parts, one per sentence"
+  },
+  {
+   "id": "205",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 490.723,
+   "to": 493.603,
+   "cam": {
+    "x": 1160,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1240,
+    "y": 700,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the four parts, one per sentence"
+  },
+  {
+   "id": "206",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 493.603,
+   "to": 496.103,
+   "cam": {
+    "x": 1420,
+    "y": 780,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1180,
+    "y": 700,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the four parts, one per sentence"
+  },
+  {
+   "id": "207",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 496.103,
+   "to": 497.923,
+   "cam": {
+    "x": 980,
+    "y": 700,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 740,
+    "zoom": 1.35
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the four parts, one per sentence"
+  },
+  {
+   "id": "208",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 497.923,
+   "to": 499.675,
+   "cam": {
+    "x": 1060,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1060,
+    "y": 680,
+    "zoom": 1.28
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the four parts, one per sentence"
+  },
+  {
+   "id": "209",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 499.675,
+   "to": 503.815,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 860,
+    "y": 480,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the same stage, empty seats"
+  },
+  {
+   "id": "210",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 503.815,
+   "to": 505.652,
+   "cam": {
+    "x": 700,
+    "y": 400,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 720,
+    "y": 400,
+    "zoom": 2.3
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the same stage, empty seats"
+  },
+  {
+   "id": "211",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 505.652,
+   "to": 508.822,
+   "cam": {
+    "x": 600,
+    "y": 670,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 580,
+    "y": 680,
+    "zoom": 2.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the card, only his name; the calculator lights up on \"gamer\"; HOLD (HOLD)"
+  },
+  {
+   "id": "212",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 508.822,
+   "to": 511.042,
+   "cam": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 470,
+    "zoom": 1.85
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the card, only his name; the calculator lights up on \"gamer\"; HOLD (HOLD)"
+  },
+  {
+   "id": "213",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 511.042,
+   "to": 514.004,
+   "cam": {
+    "x": 1100,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1160,
+    "y": 610,
+    "zoom": 1.598691416516985
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the card, only his name; the calculator lights up on \"gamer\"; HOLD (HOLD)"
+  },
+  {
+   "id": "214",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 514.004,
+   "to": 516.644,
+   "cam": {
+    "x": 640,
+    "y": 860,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1100,
+    "y": 860,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the weak machines in a row in the grass"
+  },
+  {
+   "id": "215",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 516.644,
+   "to": 518.165,
+   "cam": {
+    "x": 860,
+    "y": 700,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 880,
+    "y": 700,
+    "zoom": 1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the weak machines in a row in the grass"
+  },
+  {
+   "id": "216",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 518.165,
+   "to": 522.965,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.03
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the call; the lamp wobbles; then a calm window for the end screen"
+  },
+  {
+   "id": "217",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 522.965,
+   "to": 529.467,
+   "cam": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.03
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the call; the lamp wobbles; then a calm window for the end screen"
+  }
+ ]
+}

@@ -1,0 +1,2314 @@
+{
+ "video": "012-nintendo",
+ "script_version": 4,
+ "date": "2026-12-27",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "throughput": {
+  "takes": 82,
+  "compute_s": 2441,
+  "audio_s": 459,
+  "x_real_time": 5.32,
+  "where": "session container, 4 CPU, no GPU, in the background"
+ },
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Two consoles on the start line. Nintendo's GameCube, and the PlayStation 2. On paper, Nintendo's is the stronger one. It sells twenty-two million.",
+   "spoken": "Two consoles on the start line. Nintendo's GameCube, and the PlayStation two. On paper, Nintendo's is the stronger one. It sells twenty-two million.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L01.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 8.88,
+   "words_per_s": 2.7,
+   "heard": "two consoles on the start line, Nintendo's GameCube and the PlayStation 2. On paper, Nintendo's is the stronger one. It sells 22 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -17.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "The weaker one sells more than a hundred and sixty.",
+   "spoken": "The weaker one sells more than a hundred and sixty.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L01.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.044
+    }
+   ],
+   "duration_s": 2.44,
+   "words_per_s": 3.69,
+   "heard": "The weaker one sells more than 160.",
+   "wer": 0.0,
+   "f0_ratio": 1.044,
+   "end_db": -69.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Then Nintendo does something strange. Next time, it builds a weak one. On purpose. That one sells more than a hundred million.",
+   "spoken": "Then Nintendo does something strange. Next time, it builds a weak one. On purpose. That one sells more than a hundred million.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L01.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 7.469,
+   "words_per_s": 2.91,
+   "heard": "Then Nintendo does something strange. Next time, it builds a weak one. On purpose. That one sells more than a hundred million.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -28.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The man behind that bet is Satoru Iwata. It makes him a winner. A few years later, the same bet costs him half his pay.",
+   "spoken": "The man behind that bet is Satoru Iwata. It makes him a winner. A few years later, the same bet costs him half his pay.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L01.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.04,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 7.283,
+   "words_per_s": 3.43,
+   "heard": "The man behind that bet is Satoru Iwata. It makes him a winner. A few years later, the same bet cost him half his pay.",
+   "wer": 0.04,
+   "f0_ratio": 1.142,
+   "end_db": -52.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Why does Nintendo win with the weaker machine?",
+   "spoken": "Why does Nintendo win with the weaker machine?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 1,
+   "take_file": "enR/L01.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.834
+    }
+   ],
+   "duration_s": 2.352,
+   "words_per_s": 3.4,
+   "heard": "Why does Nintendo win with the weaker machine?",
+   "wer": 0.0,
+   "f0_ratio": 0.834,
+   "end_db": -60.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And why, one day, does it stop working?",
+   "spoken": "And why, one day, does it stop working?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.02.wav",
+   "take": 1,
+   "take_file": "enR/L01.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    }
+   ],
+   "duration_s": 2.637,
+   "words_per_s": 3.03,
+   "heard": "And why one day does it stop working?",
+   "wer": 0.0,
+   "f0_ratio": 1.155,
+   "end_db": -65.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He's a teenager with a pocket calculator. Everybody else uses it for maths. He writes a baseball game on it. No players, no ball, just numbers. His friends love it.",
+   "spoken": "He's a teenager with a pocket calculator. Everybody else uses it for maths. He writes a baseball game on it. No players, no ball, just numbers. His friends love it.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L02.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 9.355,
+   "words_per_s": 3.21,
+   "heard": "He's a teenager with a pocket calculator. Everybody else uses it for maths. He writes a baseball game on it. No players, no ball, just numbers. His friends love it.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -50.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Years later, he'd say that nobody could complain about the graphics. There weren't any.",
+   "spoken": "Years later, he'd say that nobody could complain about the graphics. There weren't any.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L02.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.145
+    }
+   ],
+   "duration_s": 3.809,
+   "words_per_s": 3.68,
+   "heard": "Years later, he'd say that nobody could complain about the graphics. There weren't any.",
+   "wer": 0.0,
+   "f0_ratio": 1.145,
+   "end_db": -59.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He joins a tiny game studio. Employee number five. His father isn't exactly thrilled.",
+   "spoken": "He joins a tiny game studio. Employee number five. His father isn't exactly thrilled.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.132
+    }
+   ],
+   "duration_s": 5.104,
+   "words_per_s": 2.74,
+   "heard": "He joins a tiny game studio. Employee number five. His father isn't exactly thrilled.",
+   "wer": 0.0,
+   "f0_ratio": 1.132,
+   "end_db": -21.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "His father has a point. By 1993, the studio's close to bankruptcy. They make Iwata the boss. Some promotion.",
+   "spoken": "His father has a point. By nineteen ninety-three, the studio's close to bankruptcy. They make Iwata the boss. Some promotion.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L02.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 7.354,
+   "words_per_s": 2.86,
+   "heard": "His father has a point. By 1993, the studios close to bankruptcy. They make Iwata the boss. Some promotion.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -19.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He turns it around, with Nintendo's help. In 2002, he's handed a bigger problem. Nintendo itself.",
+   "spoken": "He turns it around, with Nintendo's help. In two thousand two, he's handed a bigger problem. Nintendo itself.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 1,
+   "take_file": "enR/L02.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    }
+   ],
+   "duration_s": 6.649,
+   "words_per_s": 2.71,
+   "heard": "he turns it around with Nintendo's help. In 2002, he's handed a bigger problem, Nintendo itself.",
+   "wer": 0.0,
+   "f0_ratio": 1.196,
+   "end_db": -51.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Think of Nintendo as a shop, in a street where everybody sells race cars. Every few years, they come back with a bigger engine.",
+   "spoken": "Think of Nintendo as a shop, in a street where everybody sells race cars. Every few years, they come back with a bigger engine.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 1,
+   "take_file": "enR/L02.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 6.531,
+   "words_per_s": 3.67,
+   "heard": "Think of Nintendo as a shop, in a street where everybody sells race cars. Every few years, they come back with a bigger engine.",
+   "wer": 0.0,
+   "f0_ratio": 1.142,
+   "end_db": -40.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Nintendo sells race cars too. Look at its last four. Each one sold less than the one before. If this were a staircase, Iwata has just been given the job at the bottom.",
+   "spoken": "Nintendo sells race cars too. Look at its last four. Each one sold less than the one before. If this were a staircase, Iwata has just been given the job at the bottom.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.02.wav",
+   "take": 1,
+   "take_file": "enR/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.169
+    }
+   ],
+   "duration_s": 9.028,
+   "words_per_s": 3.66,
+   "heard": "Nintendo sells race cars, too. Look at its last four. Each one sold less than the one before. If this were a staircase, Iwata has just been given the job at the bottom.",
+   "wer": 0.0,
+   "f0_ratio": 1.169,
+   "end_db": -19.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Genyo Takeda builds the machines. He knows what happens when you sell power.",
+   "spoken": "Genyo Takeda builds the machines. He knows what happens when you sell power.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.04.01.wav",
+   "take": 1,
+   "take_file": "enR/L02.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.947
+    }
+   ],
+   "duration_s": 4.073,
+   "words_per_s": 3.19,
+   "heard": "Genyo Takeda builds the machines. He knows what happens when you sell power.",
+   "wer": 0.0,
+   "f0_ratio": 0.947,
+   "end_db": -66.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Give them one, they ask for two. Give them two, and next time they will ask for five instead of three.\"",
+   "spoken": "\"Give them one, they ask for two. Give them two, and next time they will ask for five instead of three.\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.04.02.wav",
+   "take": 1,
+   "take_file": "enR/L02.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 5.15,
+   "words_per_s": 4.08,
+   "heard": "Give them one, they ask for two, give them two, and next time they will ask for five instead of three.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -42.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.04.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "You can't win that race. You can only pay for it. What if you got out of the car?",
+   "spoken": "You can't win that race. You can only pay for it. What if you got out of the car?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.04.03.wav",
+   "take": 1,
+   "take_file": "enR/L02.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 4.598,
+   "words_per_s": 4.13,
+   "heard": "You can't win that race. You can only pay for it. What if you got out of the car?",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -67.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The answer's been in the house for more than twenty years. It starts on a train.",
+   "spoken": "The answer's been in the house for more than twenty years. It starts on a train.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L03.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 3.901,
+   "words_per_s": 4.1,
+   "heard": "The answer's been in the house for more than 20 years. It starts on a train.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -45.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The story goes that Gunpei Yokoi, who makes toys for Nintendo, is watching a bored office worker. The man's playing with his calculator. He isn't calculating anything. He's just pressing the keys.",
+   "spoken": "The story goes that Gunpei Yokoi, who makes toys for Nintendo, is watching a bored office worker. The man's playing with his calculator. He isn't calculating anything. He's just pressing the keys.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L03.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    }
+   ],
+   "duration_s": 11.067,
+   "words_per_s": 2.89,
+   "heard": "The story goes that Gunpei Yokoi, who makes toys for Nintendo, is watching a bored office worker. The man's playing with his calculator. He isn't calculating anything. He's just pressing the keys.",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -64.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Yokoi sees a toy.",
+   "spoken": "Yokoi sees a toy.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 1,
+   "take_file": "enR/L03.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 1.221,
+   "words_per_s": 3.28,
+   "heard": "Yokoi sees a toy.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -37.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A small cheap screen, a few buttons. The factories already know how to make them. He turns them into a pocket game. It sells more than forty million.",
+   "spoken": "A small cheap screen, a few buttons. The factories already know how to make them. He turns them into a pocket game. It sells more than forty million.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.04.wav",
+   "take": 1,
+   "take_file": "enR/L03.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.165
+    }
+   ],
+   "duration_s": 8.448,
+   "words_per_s": 3.31,
+   "heard": "a small cheap screen, a few buttons. The factories already know how to make them. He turns them into a pocket game. It sells more than 40 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.165,
+   "end_db": -20.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He calls it withered technology. It sounds like an insult. He means old parts: cheap, and tested for years. Think of a bicycle.",
+   "spoken": "He calls it withered technology. It sounds like an insult. He means old parts: cheap, and tested for years. Think of a bicycle.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L03.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    }
+   ],
+   "duration_s": 7.838,
+   "words_per_s": 2.93,
+   "heard": "He calls it withered technology. It sounds like an insult. He means old parts, cheap, and tested for years. Think of a bicycle.",
+   "wer": 0.0,
+   "f0_ratio": 1.196,
+   "end_db": -50.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Nobody has to invent the wheel for you. The chain? Your grandmother tested it. Whatever can break has already broken, on somebody else's bike.",
+   "spoken": "Nobody has to invent the wheel for you. The chain? Your grandmother tested it. Whatever can break has already broken, on somebody else's bike.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.997
+    }
+   ],
+   "duration_s": 7.72,
+   "words_per_s": 3.11,
+   "heard": "Nobody has to invent the wheel for you the chain your grandmother tested it Whatever can break has already broken on somebody else's bike",
+   "wer": 0.0,
+   "f0_ratio": 0.997,
+   "end_db": -61.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Old parts do three things for you. They cost less, they work, and they leave you money and time for one new part that nobody expects.",
+   "spoken": "Old parts do three things for you. They cost less, they work, and they leave you money and time for one new part that nobody expects.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "enR/L03.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 7.282,
+   "words_per_s": 3.57,
+   "heard": "Old parts do three things for you. They cost less, they work, and they leave you money and time for one new part that nobody expects.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -66.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "That's the first half of the answer. Weak isn't the goal. Weak is what's left when you save your money for the idea.",
+   "spoken": "That's the first half of the answer. Weak isn't the goal. Weak is what's left when you save your money for the idea.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.04.wav",
+   "take": 1,
+   "take_file": "enR/L03.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 6.4,
+   "words_per_s": 3.59,
+   "heard": "That's the first half of the answer. Weak isn't the goal. Weak is what's left when you save your money for the idea.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -17.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Enjoying the ride? Subscribe, right down here!",
+   "spoken": "Enjoying the ride? Subscribe, right down here!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.05.wav",
+   "take": 1,
+   "take_file": "enR/L03.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 2.528,
+   "words_per_s": 2.77,
+   "heard": "Enjoying the ride? Subscribe right down here.",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -16.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.06",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Fine. But who, in a street full of race cars, wants a bicycle?",
+   "spoken": "Fine. But who, in a street full of race cars, wants a bicycle?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.06.wav",
+   "take": 1,
+   "take_file": "enR/L03.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.841
+    }
+   ],
+   "duration_s": 4.124,
+   "words_per_s": 3.15,
+   "heard": "Fine. But who, in a street full of race cars, wants a bicycle?",
+   "wer": 0.0,
+   "f0_ratio": 0.841,
+   "end_db": -55.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2005, Iwata stands in front of a room full of game makers, and asks them something awkward.",
+   "spoken": "In two thousand five, Iwata stands in front of a room full of game makers, and asks them something awkward.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.952
+    }
+   ],
+   "duration_s": 5.698,
+   "words_per_s": 3.51,
+   "heard": "In 2005, Iwata stands in front of a room full of game makers and asks them something awkward.",
+   "wer": 0.0,
+   "f0_ratio": 0.952,
+   "end_db": -61.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"As we spend more time and money chasing exactly the same players, who are we leaving behind?\"",
+   "spoken": "\"As we spend more time and money chasing exactly the same players, who are we leaving behind?\"",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 5.138,
+   "words_per_s": 3.31,
+   "heard": "As we spend more time and money chasing exactly the same players, who are we leaving behind?",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -44.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Look at the street again. You see the cars. You see the drivers. Now look at the pavement.",
+   "spoken": "Look at the street again. You see the cars. You see the drivers. Now look at the pavement.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "enR/L04.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.21
+    }
+   ],
+   "duration_s": 4.737,
+   "words_per_s": 3.8,
+   "heard": "Look at the street again. You see the cars. You see the drivers. Now look at the pavement.",
+   "wer": 0.0,
+   "f0_ratio": 1.21,
+   "end_db": -63.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Your mother. Your neighbour. Your grandfather. Nobody's selling them anything. They've never asked for a bigger engine. They've never wanted a race car.",
+   "spoken": "Your mother. Your neighbour. Your grandfather. Nobody's selling them anything. They've never asked for a bigger engine. They've never wanted a race car.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 1,
+   "take_file": "enR/L04.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 9.908,
+   "words_per_s": 2.29,
+   "heard": "your mother, your neighbor, your grandfather. Nobody's selling them anything. They've never asked for a bigger engine. They've never wanted a race car.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -23.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The next machine's made for their living room. It's called the Wii. It's small, and it stays on at night. That's why Iwata wants its fan to stand still. He laughs, and explains:",
+   "spoken": "The next machine's made for their living room. It's called the Wii. It's small, and it stays on at night. That's why Iwata wants its fan to stand still. He laughs, and explains:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L04.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.925
+    }
+   ],
+   "duration_s": 9.826,
+   "words_per_s": 3.36,
+   "heard": "The next machine's made for their living room. It's called the Wii. It's small and it stays on at night. That's why Iwata wants its fan to stand still. He laughs and explains.",
+   "wer": 0.0,
+   "f0_ratio": 0.925,
+   "end_db": -52.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"I could just imagine mothers everywhere pulling the plug right out of the wall.\"",
+   "spoken": "\"I could just imagine mothers everywhere pulling the plug right out of the wall.\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L04.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.217
+    }
+   ],
+   "duration_s": 3.459,
+   "words_per_s": 4.05,
+   "heard": "I could just imagine mothers everywhere pulling the plug right out of the wall.",
+   "wer": 0.0,
+   "f0_ratio": 1.217,
+   "end_db": -37.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then there's the new part: a controller you swing. Tennis? You swing. Bowling? You swing. Grandma doesn't open the manual. She just swings.",
+   "spoken": "Then there's the new part: a controller you swing. Tennis? You swing. Bowling? You swing. Grandma doesn't open the manual. She just swings.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.03.wav",
+   "take": 1,
+   "take_file": "enR/L04.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 8.95,
+   "words_per_s": 2.58,
+   "heard": "Then there's the new part. A controller you swing. Tennis, you swing. Bowling, you swing. Grandma doesn't open the manual. She just swings.",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -13.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Goodbye, lamp.",
+   "spoken": "Goodbye, lamp.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.04.wav",
+   "take": 1,
+   "take_file": "enR/L04.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.876,
+   "words_per_s": 2.28,
+   "heard": "Goodbye, lamp.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -21.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Across the street, Sony's selling the PlayStation 3. A marvel. By one estimate, at launch, every big model it sells costs it about two hundred and forty dollars more than the price.",
+   "spoken": "Across the street, Sony's selling the PlayStation three. A marvel. By one estimate, at launch, every big model it sells costs it about two hundred and forty dollars more than the price.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.01.wav",
+   "take": 1,
+   "take_file": "enR/L04.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 10.77,
+   "words_per_s": 2.88,
+   "heard": "Across the street, Sony's selling the PlayStation 3, a marvel. By one estimate at launch, every big model it sells costs it about $240 more than the price.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -24.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "It's an odd shop. The more it sells, the emptier the till.",
+   "spoken": "It's an odd shop. The more it sells, the emptier the till.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.02.wav",
+   "take": 1,
+   "take_file": "enR/L04.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.256
+    }
+   ],
+   "duration_s": 3.663,
+   "words_per_s": 3.28,
+   "heard": "It's an odd shop. The more it sells, the emptier the till.",
+   "wer": 0.0,
+   "f0_ratio": 1.256,
+   "end_db": -20.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Iwata's machine is less than half the price. And Nintendo says it'll make money from day one.",
+   "spoken": "Iwata's machine is less than half the price. And Nintendo says it'll make money from day one.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.03.wav",
+   "take": 1,
+   "take_file": "enR/L04.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.05
+    }
+   ],
+   "duration_s": 4.827,
+   "words_per_s": 3.52,
+   "heard": "Iwata's machine is less than half the price, and Nintendo says it'll make money from day one.",
+   "wer": 0.0,
+   "f0_ratio": 1.05,
+   "end_db": -36.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "More than a hundred million bicycles. In a street of race cars.",
+   "spoken": "More than a hundred million bicycles. In a street of race cars.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.03.04.wav",
+   "take": 1,
+   "take_file": "enR/L04.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 3.639,
+   "words_per_s": 3.3,
+   "heard": "More than a hundred million bicycles in a street of race cars.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -30.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Is there real money in bicycles? Look where they're all going.",
+   "spoken": "Is there real money in bicycles? Look where they're all going.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.876
+    }
+   ],
+   "duration_s": 3.016,
+   "words_per_s": 3.65,
+   "heard": "Is there real money in bicycles? Look where they're all going.",
+   "wer": 0.0,
+   "f0_ratio": 0.876,
+   "end_db": -29.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "At the end of the street, there's a park. The rides are the games. Every ride needs a ticket.",
+   "spoken": "At the end of the street, there's a park. The rides are the games. Every ride needs a ticket.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L05.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 4.463,
+   "words_per_s": 4.26,
+   "heard": "At the end of the street, there's a park. The rides are the games. Every ride needs a ticket.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -54.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And you only get into Nintendo's park on a Nintendo bicycle.",
+   "spoken": "And you only get into Nintendo's park on a Nintendo bicycle.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "enR/L05.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.059
+    }
+   ],
+   "duration_s": 3.278,
+   "words_per_s": 3.36,
+   "heard": "and you only get into Nintendo's park on a Nintendo bicycle.",
+   "wer": 0.0,
+   "f0_ratio": 1.059,
+   "end_db": -33.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Take a later bicycle, the Switch. A hundred and fifty-seven million sold. And the tickets? Nearly one point six billion games.",
+   "spoken": "Take a later bicycle, the Switch. A hundred and fifty-seven million sold. And the tickets? Nearly one point six billion games.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L05.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    }
+   ],
+   "duration_s": 8.237,
+   "words_per_s": 2.55,
+   "heard": "Take a later bicycle, the Switch. 157 million sold. And the tickets? Nearly 1.6 billion games?",
+   "wer": 0.0,
+   "f0_ratio": 1.155,
+   "end_db": -52.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "How many tickets is that, for each bicycle?",
+   "spoken": "How many tickets is that, for each bicycle?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L05.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 2.237,
+   "words_per_s": 3.58,
+   "heard": "How many tickets is that for each bicycle?",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -40.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Ten.",
+   "spoken": "Ten.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.03.wav",
+   "take": 1,
+   "take_file": "enR/L05.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.374,
+   "words_per_s": 2.67,
+   "heard": "10.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -23.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You sell the bicycle once. You sell the ticket ten times. And lately, about three quarters of the game money comes from Nintendo's own rides.",
+   "spoken": "You sell the bicycle once. You sell the ticket ten times. And lately, about three quarters of the game money comes from Nintendo's own rides.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.04.wav",
+   "take": 1,
+   "take_file": "enR/L05.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 7.866,
+   "words_per_s": 3.18,
+   "heard": "You sell the bicycle once. You sell the ticket 10 times. And lately, about three quarters of the game, money comes from Nintendo's own rides.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -41.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Old parts. New riders. Your own park. That's how the weaker machine wins.",
+   "spoken": "Old parts. New riders. Your own park. That's how the weaker machine wins.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.01.wav",
+   "take": 1,
+   "take_file": "enR/L05.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 5.097,
+   "words_per_s": 2.59,
+   "heard": "old parts, new riders, your own park, that's how the weaker machine wins.",
+   "wer": 0.0,
+   "f0_ratio": 1.142,
+   "end_db": -69.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Got your ticket? Subscribe, so you don't miss the next ride.",
+   "spoken": "Got your ticket? Subscribe, so you don't miss the next ride.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.02.wav",
+   "take": 1,
+   "take_file": "enR/L05.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 2.748,
+   "words_per_s": 4.0,
+   "heard": "Got your ticket? Subscribe so you don't miss the next ride.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -26.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Iwata has the recipe. He does it again. This time, he falls off.",
+   "spoken": "Iwata has the recipe. He does it again. This time, he falls off.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.03.wav",
+   "take": 1,
+   "take_file": "enR/L05.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 3.803,
+   "words_per_s": 3.42,
+   "heard": "Iwata has the recipe. He does it again. This time he falls off.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -44.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2012, he brings out the next one. The Wii U. It's got a controller with a screen in the middle.",
+   "spoken": "In twenty twelve, he brings out the next one. The Wii U. It's got a controller with a screen in the middle.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 5.508,
+   "words_per_s": 3.99,
+   "heard": "In 2012, he brings out the next one. The Wii U, it's got a controller with a screen in the middle.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -38.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "In bicycle terms: the same bike, with a little table on the handlebar.",
+   "spoken": "In bicycle terms: the same bike, with a little table on the handlebar.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 3.92,
+   "words_per_s": 3.32,
+   "heard": "in bicycle terms, the same bike, with a little table on the handlebar.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -18.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"Sorry. Is that a new bike? Or a table for my old one?\"",
+   "spoken": "\"Sorry. Is that a new bike? Or a table for my old one?\"",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "enR/L06.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 3.599,
+   "words_per_s": 3.86,
+   "heard": "Sorry, is that a new bike or a table for my old one?",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -52.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Iwata admits it himself: some people think it's just the old machine with a pad.",
+   "spoken": "Iwata admits it himself: some people think it's just the old machine with a pad.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.04.wav",
+   "take": 1,
+   "take_file": "enR/L06.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.464
+    }
+   ],
+   "duration_s": 4.374,
+   "words_per_s": 3.43,
+   "heard": "Iwata admits it himself. Some people think it's just the old machine with a pad.",
+   "wer": 0.0,
+   "f0_ratio": 1.464,
+   "end_db": -62.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And the table isn't cheap. At launch, every machine's sold below what it costs to make. Meanwhile, phones are changing everybody's habits. Even Grandma's.",
+   "spoken": "And the table isn't cheap. At launch, every machine's sold below what it costs to make. Meanwhile, phones are changing everybody's habits. Even Grandma's.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.05.wav",
+   "take": 1,
+   "take_file": "enR/L06.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 8.636,
+   "words_per_s": 2.78,
+   "heard": "and the table isn't cheap at launch. Every machine's sold below what it costs to make. Meanwhile, phones are changing everybody's habits. Even grandma's-",
+   "wer": 0.0,
+   "f0_ratio": 1.122,
+   "end_db": -23.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Nintendo was hoping to sell nine million in a year. It has to cross that out, and write less than three.",
+   "spoken": "Nintendo was hoping to sell nine million in a year. It has to cross that out, and write less than three.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.048,
+     "f0_ratio": 1.087
+    }
+   ],
+   "duration_s": 4.847,
+   "words_per_s": 4.33,
+   "heard": "Nintendo was hoping to sell $9 million in a year. It has to cross that out and write less than $3 million.",
+   "wer": 0.048,
+   "f0_ratio": 1.087,
+   "end_db": -14.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Weak was never the secret. Weak only buys you room for an idea. If nobody understands the idea, all you've got left is a weak machine.",
+   "spoken": "Weak was never the secret. Weak only buys you room for an idea. If nobody understands the idea, all you've got left is a weak machine.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L06.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 8.014,
+   "words_per_s": 3.31,
+   "heard": "Weak was never the secret. Weak only buys you room for an idea. If nobody understands the idea, all you've got left is a weak machine.",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -38.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The business loses money. One year, then two. It'll be three. In a lot of companies, you know what comes next. People get fired.",
+   "spoken": "The business loses money. One year, then two. It'll be three. In a lot of companies, you know what comes next. People get fired.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.01.wav",
+   "take": 1,
+   "take_file": "enR/L06.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 7.619,
+   "words_per_s": 3.15,
+   "heard": "The business loses money. One year, then two. It'll be three. In a lot of companies, you know what comes next. People get fired.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -51.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 2013, somebody asks Iwata why Nintendo hasn't cut any jobs. He answers:",
+   "spoken": "In twenty thirteen, somebody asks Iwata why Nintendo hasn't cut any jobs. He answers:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.02.wav",
+   "take": 1,
+   "take_file": "enR/L06.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 4.96,
+   "words_per_s": 2.82,
+   "heard": "In 2013, somebody asks Iwata why Nintendo hasn't cut any jobs. He answers.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -7.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"I sincerely doubt employees who fear that they may be laid off will be able to develop software titles that could impress people around the world.\"",
+   "spoken": "\"I sincerely doubt employees who fear that they may be laid off will be able to develop software titles that could impress people around the world.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.03.wav",
+   "take": 1,
+   "take_file": "enR/L06.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 6.648,
+   "words_per_s": 3.91,
+   "heard": "I sincerely doubt employees who fear that they may be laid off will be able to develop software titles that could impress people around the world.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -66.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In shop language: nobody invents a good bicycle while he's packing his things.",
+   "spoken": "In shop language: nobody invents a good bicycle while he's packing his things.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.04.wav",
+   "take": 1,
+   "take_file": "enR/L06.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 4.491,
+   "words_per_s": 2.89,
+   "heard": "In shop language, nobody invents a good bicycle while he's packing his things.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -48.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Then who pays?",
+   "spoken": "Then who pays?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.05.wav",
+   "take": 1,
+   "take_file": "enR/L06.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.929,
+   "words_per_s": 3.23,
+   "heard": "then who pays?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -54.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.03.06",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "He does. He'd already cut his pay in half once, in 2011, after another bad start. In January 2014, he does it again.",
+   "spoken": "He does. He'd already cut his pay in half once, in twenty eleven, after another bad start. In January twenty fourteen, he does it again.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.03.06.wav",
+   "take": 1,
+   "take_file": "enR/L06.03.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    }
+   ],
+   "duration_s": 8.146,
+   "words_per_s": 3.13,
+   "heard": "He does. He'd already cut his pay in half once in 2011, after another bad start. In January 2014, he does it again.",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -14.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Somebody reminds him of the little studio he once saved. He could've taken the easy way out this time, and resigned. Why didn't he?",
+   "spoken": "Somebody reminds him of the little studio he once saved. He could've taken the easy way out this time, and resigned. Why didn't he?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.04.01.wav",
+   "take": 1,
+   "take_file": "enR/L06.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 6.685,
+   "words_per_s": 3.59,
+   "heard": "somebody reminds him of the little studio he once saved. He could have taken the easy way out this time and resigned. Why didn't he?",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -52.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"I have never thought of resignation as an option.\"",
+   "spoken": "\"I have never thought of resignation as an option.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.04.02.wav",
+   "take": 1,
+   "take_file": "enR/L06.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 2.412,
+   "words_per_s": 3.73,
+   "heard": "I have never thought of resignation as an option.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -26.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.04.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "But what do you build, when your last idea is still sitting in the window?",
+   "spoken": "But what do you build, when your last idea is still sitting in the window?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.04.03.wav",
+   "take": 1,
+   "take_file": "enR/L06.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.896
+    }
+   ],
+   "duration_s": 3.586,
+   "words_per_s": 4.18,
+   "heard": "But what do you build when your last idea is still sitting in the window?",
+   "wer": 0.0,
+   "f0_ratio": 0.896,
+   "end_db": -21.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In the workshop, a team's working on something. For years, Nintendo has made two kinds of machines: one for home, one for your pocket.",
+   "spoken": "In the workshop, a team's working on something. For years, Nintendo has made two kinds of machines: one for home, one for your pocket.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L07.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 8.423,
+   "words_per_s": 2.85,
+   "heard": "In the workshop, a team's working on something. For years, Nintendo has made two kinds of machines, one for home, one for your pocket.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -37.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "What if it was one? You ride it at home. You fold it. You take it on the train.",
+   "spoken": "What if it was one? You ride it at home. You fold it. You take it on the train.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L07.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 5.234,
+   "words_per_s": 4.11,
+   "heard": "What if it was one? You ride it at home. You fold it. You take it on the train.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -16.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It isn't Iwata's alone. The final decisions belong to three younger colleagues. But he's put a lot of thought into it, and a lot of time.",
+   "spoken": "It isn't Iwata's alone. The final decisions belong to three younger colleagues. But he's put a lot of thought into it, and a lot of time.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "enR/L07.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 6.927,
+   "words_per_s": 3.75,
+   "heard": "It isn't Iwata's alone. The final decisions belong to three younger colleagues. But he's put a lot of thought into it, and a lot of time.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -32.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Time's the one thing he's running out of.",
+   "spoken": "Time's the one thing he's running out of.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L07.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 1.733,
+   "words_per_s": 4.62,
+   "heard": "times the one thing he's running out of.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -24.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "On the eleventh of July, 2015, Satoru Iwata dies. He's fifty-five.",
+   "spoken": "On the eleventh of July, twenty fifteen, Satoru Iwata dies. He's fifty-five.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L07.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.308,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 5.834,
+   "words_per_s": 2.39,
+   "heard": "On the 11th of July, 2015, Satoru Iwata dies. He's 55.",
+   "wer": 0.308,
+   "f0_ratio": 1.006,
+   "end_db": -64.1,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L07.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Twenty months later, it's in the window. The Switch.",
+   "spoken": "Twenty months later, it's in the window. The Switch.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.01.wav",
+   "take": 1,
+   "take_file": "enR/L07.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.815
+    }
+   ],
+   "duration_s": 3.153,
+   "words_per_s": 2.85,
+   "heard": "20 months later, it's in the window, the switch.",
+   "wer": 0.0,
+   "f0_ratio": 0.815,
+   "end_db": -63.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Old parts? Its main chip was announced two years before. A new idea? You get it in one second. And the park's waiting, at the end of the street.",
+   "spoken": "Old parts? Its main chip was announced two years before. A new idea? You get it in one second. And the park's waiting, at the end of the street.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.02.wav",
+   "take": 1,
+   "take_file": "enR/L07.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.034,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 8.887,
+   "words_per_s": 3.26,
+   "heard": "Old Parts? Its main ship was announced two years before. A new idea? You get it in one second, and the park's waiting at the end of the street.",
+   "wer": 0.034,
+   "f0_ratio": 1.023,
+   "end_db": -49.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L07.03.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It becomes the best-selling machine Nintendo has ever made.",
+   "spoken": "It becomes the best-selling machine Nintendo has ever made.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.03.wav",
+   "take": 1,
+   "take_file": "enR/L07.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 3.2,
+   "words_per_s": 3.12,
+   "heard": "it becomes the best-selling machine Nintendo has ever made.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -24.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "He never saw a single one sold.",
+   "spoken": "He never saw a single one sold.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.03.04.wav",
+   "take": 1,
+   "take_file": "enR/L07.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 2.046,
+   "words_per_s": 3.42,
+   "heard": "He never saw a single one sold.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -39.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Today, Nintendo's bicycle has grown an engine. It's called the Switch 2. Not a race car's engine. But in September, the American price went up to five hundred dollars. That's twice what the Wii cost.",
+   "spoken": "Today, Nintendo's bicycle has grown an engine. It's called the Switch two. Not a race car's engine. But in September, the American price went up to five hundred dollars. That's twice what the Wii cost.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 10.509,
+   "words_per_s": 3.33,
+   "heard": "Today, Nintendo's bicycle has grown an engine. It's called the Switch 2, not a race car's engine, but in September, the American price went up to $500. That's twice what the Wii cost.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -34.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The race cars aren't dead, either. Power can win too: the PlayStation 5 has just passed a hundred million.",
+   "spoken": "The race cars aren't dead, either. Power can win too: the PlayStation five has just passed a hundred million.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L08.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 5.466,
+   "words_per_s": 3.48,
+   "heard": "The race cars aren't dead either. Power can win too. The PlayStation 5 has just passed 100 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -35.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Does Nintendo still remember why it got out of the car?",
+   "spoken": "Does Nintendo still remember why it got out of the car?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.03.wav",
+   "take": 1,
+   "take_file": "enR/L08.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 2.671,
+   "words_per_s": 4.12,
+   "heard": "Does Nintendo still remember why it got out of the car?",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -69.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Why does Nintendo win with the weaker machine? Old parts keep it cheap. Cheap leaves room for one idea. The idea brings in people nobody was selling to. And the tickets pay for the next idea.",
+   "spoken": "Why does Nintendo win with the weaker machine? Old parts keep it cheap. Cheap leaves room for one idea. The idea brings in people nobody was selling to. And the tickets pay for the next idea.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "enR/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 11.04,
+   "words_per_s": 3.26,
+   "heard": "Why does Nintendo win with the weaker machine? Old parts keep it cheap. Cheap leaves room for one idea. The idea brings in people nobody was selling to, and the tickets pay for the next idea.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -52.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Take away the idea, and it's just a slow bike.",
+   "spoken": "Take away the idea, and it's just a slow bike.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "enR/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.947
+    }
+   ],
+   "duration_s": 2.572,
+   "words_per_s": 3.89,
+   "heard": "Take away the idea, and it's just a slow bike.",
+   "wer": 0.0,
+   "f0_ratio": 0.947,
+   "end_db": -28.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Remember that room full of game makers, back in 2005? This is how he'd introduced himself.",
+   "spoken": "Remember that room full of game makers, back in two thousand five? This is how he'd introduced himself.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 1,
+   "take_file": "enR/L09.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 5.227,
+   "words_per_s": 3.44,
+   "heard": "Remember that room full of game makers? Back in 2005, this is how he'd introduced himself.",
+   "wer": 0.0,
+   "f0_ratio": 1.162,
+   "end_db": -27.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"On my business card, I am a corporate president. In my mind, I am a game developer. But in my heart, I am a gamer.\"",
+   "spoken": "\"On my business card, I am a corporate president. In my mind, I am a game developer. But in my heart, I am a gamer.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 1,
+   "take_file": "enR/L09.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.196
+    }
+   ],
+   "duration_s": 6.852,
+   "words_per_s": 3.76,
+   "heard": "On my business card, I am a corporate president. In my mind, I am a game developer, but in my heart, I am a gamer.",
+   "wer": 0.0,
+   "f0_ratio": 1.196,
+   "end_db": -25.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Which weak machine did you love the most? Tell us in the comments.",
+   "spoken": "Which weak machine did you love the most? Tell us in the comments.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 1,
+   "take_file": "enR/L09.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.794
+    }
+   ],
+   "duration_s": 3.361,
+   "words_per_s": 3.87,
+   "heard": "Which weak machine did you love the most? Tell us in the comments.",
+   "wer": 0.0,
+   "f0_ratio": 0.794,
+   "end_db": -58.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Bell, like, share. And mind the lamp.",
+   "spoken": "Bell, like, share. And mind the lamp.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.04.wav",
+   "take": 1,
+   "take_file": "enR/L09.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 2.063,
+   "words_per_s": 3.39,
+   "heard": "Bell like, share, and mind the lamp.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -20.5,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}
