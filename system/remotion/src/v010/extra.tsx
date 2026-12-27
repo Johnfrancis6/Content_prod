@@ -17,7 +17,8 @@ const clip = (dir: keyof typeof CLIPS, at: number, sky: [string, string], ev: Ev
 export const AT = {lens: 0, stack: w('L06.01.05', 'basement') - 1.15, stadium: w("L06.02.01", "other", 2) - 4.2, lens2: w("L10.02.03", "lens") - 1.1};
 export const Lens3D = clip('lens', AT.lens, ['#2a3566', '#2a3566']);
 export const Stack3D = clip('stack', AT.stack, ['#cfe9f5', '#cfe9f5']);
-export const Stadium3D = clip('stadium', AT.stadium, ['#ffe9b8', '#ffe9b8']);
+const Field = clip('stadium', AT.stadium, ['#ffe9b8', '#ffe9b8']), M0 = w('L06.02.01', 'hundred') - 0.1, M1 = w('L06.02.01', 'You', 2) + 0.1;
+export const Stadium3D: Over = {ev: Field.ev, over: ({T}) => <><Field.over T={T} />{T > M0 && T < M1 && <AbsoluteFill><div style={{position: 'absolute', left: 660, top: 900, width: 600, textAlign: 'center', fontFamily: 'Inter, sans-serif', fontWeight: 800, fontSize: 72, color: '#141414', background: '#fff', border: '7px solid #141414', borderRadius: 18, padding: '8px 0', transform: `scale(${clamp((T - M0) / 0.2) * clamp((M1 - T) / 0.15)})`}}>120 metres</div></AbsoluteFill>}</>};
 export const Eye3D = clip('lens2', AT.lens2, ['#241f4a', '#241f4a']);
 
 const ss = (t: number, a: number, b: number) => { const x = clamp((t - a) / (b - a)); return x * x * (3 - 2 * x); };
