@@ -1,0 +1,44 @@
+[
+ {
+  "id": "N0001",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "system redesign session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "subject and short angle of video 011",
+  "problem": "Franco, 2026-12-27: « Je valide sont angle .  et ta proposition. », in reply to a proposal recommending \"Why China Can't Just Copy Nvidia\"",
+  "resolution": "Subject and short angle approved. Titles, thumbnails, track, length, object of the film: not named, delegated to the session (D-143)."
+ },
+ {
+  "id": "N0002",
+  "stage": "producer_pick",
+  "author": "producer",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "this session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "titles and thumbnails (P)",
+  "problem": "Which title and thumbnail by default?",
+  "resolution": "Delegated (D-143). Default: \"China Has Nvidia's Chips. So What's Missing?\" with N1: it states the paradox searched on YouTube, promises an answer the first scene shows, and differs from yaggi's title."
+ },
+ {
+  "id": "N0003",
+  "stage": "producer_pick",
+  "author": "producer",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "this session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "object of the film",
+  "problem": "Which everyday object carries the explanations?",
+  "resolution": "Delegated (D-143). A stolen stove in a kitchen: recipes = software, fridge next to the stove = memory, workshop that bakes the stoves = factory. 007 used bricks, 003 a chef for one scene."
+ }
+]

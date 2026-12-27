@@ -1,0 +1,19 @@
+{
+ "video": "011-china-nvidia",
+ "stage": "block_A_running",
+ "locks": {
+  "facts": null,
+  "script": null,
+  "audio": null,
+  "picture": null,
+  "mix": null
+ },
+ "waiting_for": null,
+ "blocked": [],
+ "open_notes": {
+  "blocking": 0,
+  "major": 0,
+  "minor": 0
+ },
+ "updated": "2026-12-27T13:20:00Z"
+}

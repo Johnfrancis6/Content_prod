@@ -350,7 +350,7 @@
    "source": "SRC19",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "IDC counts units; other sources say far less; Huang said zero for some chips. Always say IDC and first half of 2026",
    "calc": null,
    "counter_check": null
@@ -478,7 +478,7 @@
    "source": "SRC24",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "allegation; Megaspeed says it runs a legitimate business",
    "calc": null,
    "counter_check": null
@@ -878,7 +878,7 @@
    "source": "SRC06",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "estimate by SemiAnalysis; it was still legal",
    "calc": null,
    "counter_check": null
@@ -926,7 +926,7 @@
    "source": "SRC23",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "Reuters sources, via TrendForce; Morgan Stanley says about 40 %",
    "calc": null,
    "counter_check": null
@@ -942,7 +942,7 @@
    "source": "SRC08",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "The Information, not independently verified; say reportedly",
    "calc": null,
    "counter_check": null
@@ -958,7 +958,7 @@
    "source": "SRC08",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "anonymous sources; extent unclear",
    "calc": null,
    "counter_check": null
@@ -974,7 +974,7 @@
    "source": "SRC08",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": null,
    "calc": null,
    "counter_check": null
@@ -990,7 +990,7 @@
    "source": "SRC08",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "many stacks crack or warp on the way",
    "calc": null,
    "counter_check": null
@@ -1006,7 +1006,7 @@
    "source": "SRC08",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "one broker, quoted by The Information",
    "calc": null,
    "counter_check": null
@@ -1342,7 +1342,7 @@
    "source": "SRC09",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": "RE-CHECK before publication; on 27 December no signature confirmed",
    "calc": null,
    "counter_check": null
@@ -1358,7 +1358,7 @@
    "source": "SRC09",
    "locator": "text search on the quote",
    "status": "verified",
-   "risk": "contested",
+   "risk": "sensitive",
    "wording": null,
    "calc": null,
    "counter_check": null
