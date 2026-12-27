@@ -25,3 +25,4 @@ Standalone on purpose: video 002 still uses `system/sound/` (not touched). Card:
 Other files of the plan: kit (`channel/sound_kit/`), music M4/M7 (`videos/002-anthropic/sound/`), voice taken from `channel/animation/v1/SceneTest30.mp4`.
 
 Measured 2026-12-14 (4 CPU): mix of the 40 s scene ≈ 11 s; Openverse throttles after ≈ 3 quick searches (≈ 10 min wait), then answered 4 more.
+- `coverage.py`: stretches without an effect and places in the code where something appears (D-145).

@@ -44,6 +44,13 @@ Franco: the sound editor (block D session 3) sets all effects, fine and harmonis
 - Times come from the acting code: the animation session leaves the list of events (time, action, object) for the sound editor.
 - Recorded and licensed sounds only (D-98); trimming, level and small pitch changes are fine.
 
+## Coverage check (D-145), before every mix
+1. `python3 system/sound_v3/coverage.py videos/<id>`: lists the stretches over 6 s without an effect. The film keeps no such stretch where something visibly appears, is written, falls, opens or touches.
+2. Look at each stretch on stills (one every 0.5 s) and go through the code of the scene (`pop`, labels, writing, lines): a cue for each, or one line saying why it stays silent (a hold, an emotion, a key word).
+3. Not flooded: several blocks one after the other = one family in soft variants, or one sound for the group; at most 1 every 0.5 s; never on a key word.
+4. Audible: pop-ins and contacts peak at −16 to −20 dBFS (not lower), then listen by measure: the effect must rise above the music and ambience at its place.
+5. The French track gets the same effects.
+
 ## Mix (measured on the test scene, 2026-12-14)
 - Ducking: voice activity from the voice stem (20 ms RMS > −45 dBFS); attack 0.15 s with look-ahead, release 0.6 s.
 - Target **−14 LUFS integrated, true peak ≤ −1 dBTP** (secondary sources; no official YouTube page found). Linear gain, then 4x-oversampled limiter.

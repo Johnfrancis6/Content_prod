@@ -14,3 +14,4 @@ Read by block D session 3 before writing `sound_plan_fr.md`. Newest last. Format
 - 2026-12-19 · 003 D2 · **3 main music tracks only** (Franco brings them, reused across the story turns); **the agent finds the effects and ambiences** in free libraries of recorded sounds, never code-made (D-98).
 - 2026-12-19 · 003 D2 · Give Franco **only the link of the current version** (Drive view link checked, not trashed); never point him to an older render.
 - 2026-12-20 · 003 after v5 · **Sound on every chalk writing, every pop-in (block, card, text) and every line touching an object**; in text-only or paper-only scenes calibrate the effects against boredom (varied, quiet, thinned out when they pile up) (D-110).
+- 2026-12-27 · 009 online · Some block appearances and other actions had **no sound**: each one gets its short quiet effect, without flooding the film (D-145). Measured: up to 23 s without any effect in 009, 17 s in 010 and 011.
