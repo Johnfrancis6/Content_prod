@@ -1,6 +1,6 @@
 {
  "video": "011-china-nvidia",
- "version": 3,
+ "version": 4,
  "locked": false,
  "sections": [
   {
@@ -73,12 +73,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "That's reportedly happening in China. A country that already has Nvidia's chips. More than six hundred thousand of them, in the first half of 2026 alone.",
+       "text": "That's reportedly happening in China. And China isn't short of Nvidia chips. More than six hundred thousand were delivered there in the first half of 2026 alone.",
        "facts": [
         "F001"
        ],
        "keywords": [],
-       "words": 26
+       "words": 27
       }
      ]
     },
@@ -174,10 +174,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Imagine it's morning, and the best stove in the world is sitting in your kitchen. Don't ask how it got there.",
+       "text": "To see why he bins it, you need a kitchen. Yours. One morning, the best stove in the world is sitting in it. Don't ask how it got there.",
        "facts": [],
        "keywords": [],
-       "words": 21
+       "words": 29
       },
       {
        "id": "L02.01.02",
@@ -207,10 +207,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Subscribe, right down here! We take one company apart in every video.",
+       "text": "Subscribe, right down here! We take giants apart, so you see how they really work.",
        "facts": [],
        "keywords": [],
-       "words": 12
+       "words": 15
       }
      ]
     },
@@ -274,10 +274,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "You could even build your own. China has. Huawei, the phone giant, makes one too.",
-       "facts": [],
+       "text": "You could even build your own. China has, at first with some foreign parts. Huawei, the phone giant, makes one.",
+       "facts": [
+        "F049"
+       ],
        "keywords": [],
-       "words": 15
+       "words": 20
       },
       {
        "id": "L02.02.03",
@@ -333,8 +335,9 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "three men in black and white, with name signs \"TENCENT\", \"ALIBABA\", \"BYTEDANCE\", queue with trolleys for small green camping stoves; the Little Stove watches from the window of its own empty shop; label \"Reuters, October 2026\"",
+       "text": "three men in black and white, with name signs \"TENCENT\", \"ALIBABA\", \"BYTEDANCE\", queue with trolleys for small green camping stoves; across the street the Little Stove stands in its own window, behind a sign \"SOLD OUT\"; label \"Reuters, October 2026\"",
        "facts": [
+        "F063",
         "F007"
        ]
       }
@@ -376,10 +379,12 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So why queue for the rival's camping stove, when there's a big one made at home? Ask the cook.",
-       "facts": [],
+       "text": "So why queue for the rival's camping stove, when there's a big one made at home? Partly because Huawei can't make enough. For the rest, ask the cook.",
+       "facts": [
+        "F063"
+       ],
        "keywords": [],
-       "words": 19
+       "words": 28
       }
      ]
     }
@@ -530,12 +535,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "One engineer gives an example. For one big model whose code isn't public, ten people. For more than six months.",
+       "text": "One engineer gives an example. For a model with open code, two or three people, about a month. For a big one whose code isn't public, ten people. For more than six months. Bring a sleeping bag.",
        "facts": [
+        "F022",
         "F021"
        ],
        "keywords": [],
-       "words": 20
+       "words": 37
       },
       {
        "id": "L03.02.04",
@@ -569,7 +575,7 @@
        "facts": []
       },
       {
-       "text": "HOLD on the Cook; then, without a word, he pulls the cloth off the green stove; label \"Financial Times, August 2025; DeepSeek did not comment\"",
+       "text": "HOLD on the Cook; then, without a word, he pulls the cloth off the green stove; label \"Financial Times, August 2025; DeepSeek had not replied\"",
        "facts": [
         "F023"
        ]
@@ -604,12 +610,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Training an AI is like baking a giant soufflé. Thousands of stoves work together, for weeks. If one lets go, you go back to where you last saved.",
+       "text": "Training is how an AI learns. It's like baking a giant soufflé. Thousands of stoves work together, for weeks. If one lets go, you go back to where you last saved.",
        "facts": [
         "F027"
        ],
        "keywords": [],
-       "words": 28
+       "words": 31
       },
       {
        "id": "L03.03.03",
@@ -630,13 +636,13 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "So DeepSeek goes back to Nvidia. To a weaker model, made for China. On paper, Huawei's stove should've beaten it.",
+       "text": "So DeepSeek goes back to Nvidia. To a weaker chip, made for China. On paper, Huawei's best stove should've beaten it.",
        "facts": [
         "F025",
         "F026"
        ],
        "keywords": [],
-       "words": 20
+       "words": 21
       },
       {
        "id": "L03.03.05",
@@ -644,10 +650,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So a good cookbook can beat a better stove. But say China rewrites every page. Then the cook reaches for the butter.",
+       "text": "So what's written on the box isn't what happens in the kitchen. You need steady stoves, and a cookbook that knows them. But say China gets there, page after page. Then the cook reaches for the butter.",
        "facts": [],
        "keywords": [],
-       "words": 22
+       "words": 37
       }
      ]
     }
@@ -824,12 +830,12 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "China's been cooking on that stock ever since. And what's left was expected to run out in 2026. So what do you do when nobody will sell you a fridge?",
+       "text": "China's been cooking partly on that stock ever since. And what's left was expected to run out in 2026. So what do you do when nobody will sell you a fridge?",
        "facts": [
         "F037"
        ],
        "keywords": [],
-       "words": 30
+       "words": 31
       }
      ]
     },
@@ -881,10 +887,10 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "So smugglers take the best memory they can find. And they attach it to a really bad processor.",
+       "text": "So smugglers, it says, take the best memory they can find. And they attach it to a really bad processor.",
        "facts": [],
        "keywords": [],
-       "words": 18
+       "words": 20
       },
       {
        "id": "L04.03.03",
@@ -892,13 +898,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Border control sees a terrible stove. Off you go. It crosses in luggage, or in the boot of a car. Then somebody warms it up, lifts off the memory, and bins the rest.",
+       "text": "Border control sees a terrible stove. Off you go. It reportedly crosses in luggage, or in the boot of a car. Then somebody warms it up, and lifts off the memory. The fridge nobody's allowed to sell you. The bad stove goes in the bin.",
        "facts": [
         "F041",
         "F042"
        ],
        "keywords": [],
-       "words": 33
+       "words": 45
       },
       {
        "id": "L04.03.04",
@@ -906,10 +912,10 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "The processor was the wrapping paper.",
+       "text": "The processor was just the wrapping paper.",
        "facts": [],
        "keywords": [],
-       "words": 6
+       "words": 7
       },
       {
        "id": "L04.03.05",
@@ -955,7 +961,7 @@
        "action": "the waiter mimes it, invented (male line)"
       },
       {
-       "line": "L04.04.04",
+       "line": "L04.04.03",
        "action": "second call to subscribe (D-135): button, click, the channel picture with +1; 5 s at most, no mascot"
       }
      ],
@@ -987,17 +993,6 @@
       {
        "id": "L04.04.03",
        "speaker": "NARRATOR",
-       "tone": "question",
-       "thought": false,
-       "relaunch": true,
-       "text": "So why doesn't China just make the fridges itself? It does. Come and see the kitchen.",
-       "facts": [],
-       "keywords": [],
-       "words": 16
-      },
-      {
-       "id": "L04.04.04",
-       "speaker": "NARRATOR",
        "tone": "irony",
        "thought": false,
        "relaunch": false,
@@ -1005,6 +1000,17 @@
        "facts": [],
        "keywords": [],
        "words": 9
+      },
+      {
+       "id": "L04.04.04",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So why doesn't China just make the fridges itself? It does. Come and look in the bin.",
+       "facts": [],
+       "keywords": [],
+       "words": 17
       }
      ]
     }
@@ -1072,12 +1078,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "CXMT, China's champion, gets two. Maybe three.",
+       "text": "CXMT, China's champion, got two. Maybe three, Reuters' sources said in October.",
        "facts": [
         "F038"
        ],
        "keywords": [],
-       "words": 7
+       "words": 12
       },
       {
        "id": "L05.01.04",
@@ -1085,10 +1091,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Same flour. Same recipe. It's the hand that's different. And a hand takes years.",
+       "text": "How to make a pancake is no secret. A perfect stack, every single time? That takes years of practice.",
        "facts": [],
        "keywords": [],
-       "words": 14
+       "words": 19
       }
      ]
     },
@@ -1124,16 +1130,27 @@
       {
        "id": "L05.02.01",
        "speaker": "NARRATOR",
-       "tone": "calm",
+       "tone": "question",
        "thought": false,
-       "relaunch": false,
-       "text": "And the stove? Chips are cut out of a round sheet, like biscuits. Let's say five crumbs fall on the dough. You cut four giant biscuits. There's a crumb in every one. Bin.",
+       "relaunch": true,
+       "text": "And the stove itself?",
        "facts": [],
        "keywords": [],
-       "words": 33
+       "words": 4
       },
       {
        "id": "L05.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Chips are cut out of a round sheet, like biscuits. Let's say five crumbs fall on the dough. You cut four giant biscuits. There's a crumb in every one. Bin.",
+       "facts": [],
+       "keywords": [],
+       "words": 30
+      },
+      {
+       "id": "L05.02.03",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
@@ -1144,7 +1161,7 @@
        "words": 20
       },
       {
-       "id": "L05.02.03",
+       "id": "L05.02.04",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1157,17 +1174,6 @@
        ],
        "keywords": [],
        "words": 33
-      },
-      {
-       "id": "L05.02.04",
-       "speaker": "NARRATOR",
-       "tone": "irony",
-       "thought": false,
-       "relaunch": false,
-       "text": "It's the only diet in the world ordered by a biscuit.",
-       "facts": [],
-       "keywords": [],
-       "words": 11
       }
      ]
     },
@@ -1215,12 +1221,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Without it, the factory behind Nvidia's newest chip fits about twice as much into the same space.",
+       "text": "That machine draws the lines on a chip, with light. Finer lines, more chip in the same space. The factory behind Nvidia's newest chip fits in about twice as much as China's best.",
        "facts": [
         "F046"
        ],
        "keywords": [],
-       "words": 17
+       "words": 33
       },
       {
        "id": "L05.03.03",
@@ -1286,12 +1292,12 @@
        "tone": "reveal",
        "thought": false,
        "relaunch": false,
-       "text": "Together, they cook about seventy percent more.",
+       "text": "Together, on paper, they cook about seventy percent more.",
        "facts": [
         "F051"
        ],
        "keywords": [],
-       "words": 7
+       "words": 9
       },
       {
        "id": "L06.01.03",
@@ -1312,10 +1318,12 @@
        "tone": "question",
        "thought": false,
        "relaunch": true,
-       "text": "So problem solved? Just keep adding stoves. Let's count how many it would take.",
-       "facts": [],
+       "text": "So problem solved? That was one room against one room. To fill more rooms, you have to make more stoves. And every stove needs a fridge. That's what holds China back most. So let's count a whole year.",
+       "facts": [
+        "F033"
+       ],
        "keywords": [],
-       "words": 14
+       "words": 38
       }
      ]
     },
@@ -1372,12 +1380,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And how many plates does each one of those serve, when Huawei's serves one? On paper, about seven.",
+       "text": "And how many plates does each one serve, when Huawei's serves one? Remember \"half\"? That was a 2022 stove. Against a new one, on paper, it's about seven.",
        "facts": [
+        "F014",
         "F054"
        ],
        "keywords": [],
-       "words": 18
+       "words": 28
       },
       {
        "id": "L06.02.03",
@@ -1468,10 +1477,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "It's the same cook. DeepSeek. The one that had gone back to Nvidia.",
-       "facts": [],
+       "text": "It's the same cook. DeepSeek. The one that had reportedly gone back to Nvidia.",
+       "facts": [
+        "F025"
+       ],
        "keywords": [],
-       "words": 13
+       "words": 14
       },
       {
        "id": "L07.01.02",
@@ -1492,13 +1503,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "It doesn't say who did how much of the work. Maybe the red stove only warmed the plates. But sixteen months earlier, it reportedly couldn't finish one soufflé.",
+       "text": "It doesn't say who did how much of the work. Maybe Huawei's stove only warmed the plates. But sixteen months earlier, it reportedly couldn't finish one soufflé.",
        "facts": [
         "F059",
         "F024"
        ],
        "keywords": [],
-       "words": 28
+       "words": 27
       },
       {
        "id": "L07.01.04",
@@ -1506,12 +1517,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And it's not alone. In June, another Chinese company, Meituan, says it trained a huge model from start to finish on Chinese chips only.",
+       "text": "And it's not alone. In June, another Chinese company, Meituan, says it trained a huge model from start to finish on Chinese chips only. It doesn't say whose.",
        "facts": [
         "F071"
        ],
        "keywords": [],
-       "words": 24
+       "words": 28
       }
      ]
     },
@@ -1530,7 +1541,7 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "the Cook sleeps on the empty red cookbook; the Little Stove takes the pen; pages fill; it burns one, starts again; a pile of a hundred orders: seven come out right, then sixty-five; label \"DeepSeek's own test, not checked by others\"",
+       "text": "the Cook sleeps on the empty red cookbook; the Little Stove takes the pen; pages fill; it burns one, starts again; a pile of a hundred orders: seven come out right, then fifty, then sixty-five; label \"DeepSeek's own test, not checked by others\"",
        "facts": [
         "F060"
        ]
@@ -1568,12 +1579,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. An earlier version got about seven in a hundred right at the first try. This one gets sixty-five. That's DeepSeek's own test, so add some salt.",
+       "text": "DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. Its bigger brother got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five. That's DeepSeek's own test, so add some salt.",
        "facts": [
         "F060"
        ],
        "keywords": [],
-       "words": 41
+       "words": 43
       },
       {
        "id": "L07.02.04",
@@ -1604,15 +1615,16 @@
      "silence_s": 1.0,
      "show": [
       {
-       "text": "two hands from two sides pull the shutter of the green shop, one with a stars-and-stripes cuff, one with a red cuff; the last delivery van leaves; label \"November 2026\"",
+       "text": "two hands from two sides pull the shutter of the green shop, one with a stars-and-stripes cuff, one with a red cuff; the shutter stops half way down; the shelf of camping stoves is empty, the others are not; label \"Reuters, 15 December 2026\"",
        "facts": [
         "F005",
-        "F004"
+        "F069"
        ]
       },
       {
-       "text": "across the street, the Little Stove has customers; sign \"28% of the AI chips shipped in China · IDC, first half of 2026\"",
+       "text": "across the street, the Little Stove has customers; sign \"Huawei 28% · Nvidia 34% · AI chips shipped in China, IDC, first half of 2026\"",
        "facts": [
+        "F002",
         "F003"
        ]
       },
@@ -1639,14 +1651,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "Now look at Nvidia's shop. Washington restricts what it can sell. Beijing restricts what China can buy. In November, Nvidia said it's no longer shipping its H200 chip there. And in December, Reuters reports, even the first of those camping stoves were called off.",
+       "text": "Now look at Nvidia's shop. Washington limits what it can sell. Beijing limits what China can buy. And those camping stoves everybody was queuing for? In December, Reuters reports, even the first small deliveries were called off.",
        "facts": [
         "F005",
-        "F004",
         "F069"
        ],
        "keywords": [],
-       "words": 44
+       "words": 37
       },
       {
        "id": "L07.03.02",
@@ -1654,13 +1665,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And across the street, Huawei has customers. In the first half of 2026, it shipped twenty-eight percent of China's AI chips. Nvidia, thirty-four.",
+       "text": "And across the street, Huawei has customers. In the first half of 2026, IDC counts twenty-eight percent of China's AI chips for Huawei. Thirty-four for Nvidia.",
        "facts": [
         "F003",
         "F002"
        ],
        "keywords": [],
-       "words": 23
+       "words": 26
       },
       {
        "id": "L07.03.03",
@@ -1668,7 +1679,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "In April, Nvidia's boss, Jensen Huang, was asked about DeepSeek moving to Huawei. For America, he said, that would be",
+       "text": "In April, Nvidia's boss, Jensen Huang, talked about DeepSeek moving to Huawei first. For America, he said, that would be",
        "facts": [],
        "keywords": [],
        "words": 20
@@ -1735,13 +1746,13 @@
        "tone": "tension",
        "thought": false,
        "relaunch": false,
-       "text": "And the door's getting another padlock. In December, the American Congress passed a law with tighter controls on AI chips. The president says he'll sign it.",
+       "text": "And there's another padlock on the way. In December, the American Congress passed a bill with tighter controls on AI chips. The president says he'll sign it.",
        "facts": [
         "F064",
         "F065"
        ],
        "keywords": [],
-       "words": 26
+       "words": 27
       },
       {
        "id": "L08.01.02",
@@ -1749,10 +1760,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Every lock slows the copy down. And every lock gives the cook one more reason to finish his own book.",
+       "text": "Every lock slows the cook down. And gives him one more reason to finish his own book.",
        "facts": [],
        "keywords": [],
-       "words": 20
+       "words": 17
       }
      ]
     }
@@ -1792,10 +1803,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "So, back to your kitchen. The best stove in the world's still on the table. And now you know why you can't open a restaurant.",
+       "text": "So, back to your kitchen. The best stove in the world's still on the table. And you still can't open a restaurant.",
        "facts": [],
        "keywords": [],
-       "words": 25
+       "words": 22
       },
       {
        "id": "L09.01.02",
@@ -1803,13 +1814,13 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "You're missing the cookbook, twenty years of it. You're missing the fridge, because nobody's allowed to sell you a good one. And you're missing the workshop, where most of the work ends up in the bin.",
+       "text": "You're missing the cookbook, twenty years of it. You're missing the fridge, because nobody's allowed to sell you a good one. And you're missing the workshop, where most of the best memory was ending up in the bin.",
        "facts": [
         "F016",
         "F038"
        ],
        "keywords": [],
-       "words": 36
+       "words": 38
       },
       {
        "id": "L09.01.03",
@@ -1873,10 +1884,10 @@
        "tone": "tension",
        "thought": false,
        "relaunch": true,
-       "text": "But look at what the cook's doing. He isn't copying the stove any more. He's writing his own book.",
+       "text": "But look at what the cook's doing now. He's stopped copying the stove. He's writing his own book.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 18
       },
       {
        "id": "L09.02.03",
@@ -1895,10 +1906,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "So which one does China get first: the cookbook, the fridge, or the workshop? One word, in the comments.",
+       "text": "So which comes first: the cookbook, the fridge, or the workshop? One word, in the comments.",
        "facts": [],
        "keywords": [],
-       "words": 19
+       "words": 16
       },
       {
        "id": "L09.02.05",
@@ -1917,9 +1928,9 @@
   }
  ],
  "stats": {
-  "words": 1753,
+  "words": 1879,
   "dialogue_share": 0.0,
-  "est_duration_s": 682.375,
+  "est_duration_s": 729.625,
   "wpm_used": 160
  }
 }

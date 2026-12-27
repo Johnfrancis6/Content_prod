@@ -1,4 +1,4 @@
-# 011-china-nvidia — Script v1 (2026-12-27)
+# 011-china-nvidia — Script v2 (2026-12-27)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on synopsis_fr.md, cast.json, facts.json. The agent wrote the scenes (D-143). Title: "China Has Nvidia's Chips. So What's Missing?", thumbnail N1. -->
 <!-- Voices (D-111, D-138): NARRATOR says everything, characters' lines and the student included (beat "male line" or "student" = its own take, slightly higher). Nobody else speaks. Lines marked "invented" in the beats are never shown as real quotes. -->
@@ -26,7 +26,7 @@ NARRATOR (hook): A technician heats a computer part until the metal melts. He ke
 > show: the lamp swings and lights a wall of green stoves, hundreds of them; the Cook walks in between, tiny; sign on the wall "678,000 · first half of 2026, IDC" [F001]
 > sound: switches, row after row
 
-NARRATOR (tension): That's reportedly happening in China. A country that already has Nvidia's chips. More than six hundred thousand of them, in the first half of 2026 alone [F001].
+NARRATOR (tension): That's reportedly happening in China. And China isn't short of Nvidia chips. More than six hundred thousand were delivered there in the first half of 2026 alone [F001].
 
 ### B01.03 · The question
 > where: the warehouse
@@ -54,10 +54,10 @@ NARRATOR (question): And who throws away the processor?
 > beat L02.01.04: the channel's student in 3D, first call to subscribe (D-135, student; T2: with a reason): comes up, points down, button, click, drops out; 6 s at most
 > sound: a scraping door, a table that groans; pop, click
 
-NARRATOR (calm): Imagine it's morning, and the best stove in the world is sitting in your kitchen. Don't ask how it got there.
+NARRATOR (calm): To see why he bins it, you need a kitchen. Yours. One morning, the best stove in the world is sitting in it. Don't ask how it got there.
 NARRATOR (calm): That's an Nvidia chip. It's a stove for artificial intelligence. You pour in numbers, mountains of them. It cooks them, very fast. And out comes a chatbot.
 NARRATOR (question, relaunch): You want to build one just like it. So you grab a screwdriver.
-NARRATOR (irony): Subscribe, right down here! We take one company apart in every video.
+NARRATOR (irony): Subscribe, right down here! We take giants apart, so you see how they really work.
 
 ### B02.02 · No secret inside
 > where: the same kitchen, the stove in pieces on the floor
@@ -73,7 +73,7 @@ NARRATOR (irony): Subscribe, right down here! We take one company apart in every
 > sound: screws, a cloth, two pots
 
 NARRATOR (calm): You take out every screw. You look everywhere. And there's no secret inside. Nobody hid a magic crystal at the back.
-NARRATOR (reveal): You could even build your own. China has. Huawei, the phone giant, makes one too.
+NARRATOR (reveal): You could even build your own. China has, at first with some foreign parts [F049]. Huawei, the phone giant, makes one.
 NARRATOR (calm): It's slower. On paper, its best chip does about half the work of the one Nvidia launched in 2022 [F013] [F014]. Huawei's founder doesn't hide it:
 NARRATOR (calm): "We're still one generation behind in single-chip performance [F015]."
 NARRATOR (irony): Fine. So dinner's a bit late. It's still dinner.
@@ -85,12 +85,12 @@ NARRATOR (irony): Fine. So dinner's a bit late. It's still dinner.
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: three men in black and white, with name signs "TENCENT", "ALIBABA", "BYTEDANCE", queue with trolleys for small green camping stoves; the Little Stove watches from the window of its own empty shop; label "Reuters, October 2026" [F007]
+> show: three men in black and white, with name signs "TENCENT", "ALIBABA", "BYTEDANCE", queue with trolleys for small green camping stoves; across the street the Little Stove stands in its own window, behind a sign "SOLD OUT" [F063]; label "Reuters, October 2026" [F007]
 > sound: trolley wheels, a shop bell
 
 NARRATOR (tension): Then explain this. In October 2026, Reuters reports that three of China's biggest tech companies have ordered more than three million Nvidia graphics cards [F007]. Ordered, not received. Nvidia can't promise them all [F008].
 NARRATOR (irony): And those aren't even the big stoves. America won't let the best ones through [F006]. These are more like camping stoves.
-NARRATOR (question, relaunch): So why queue for the rival's camping stove, when there's a big one made at home? Ask the cook.
+NARRATOR (question, relaunch): So why queue for the rival's camping stove, when there's a big one made at home? Partly because Huawei can't make enough [F063]. For the rest, ask the cook.
 
 ## S03 · C · The cookbook
 ### B03.01 · Turn the left knob
@@ -122,7 +122,7 @@ NARRATOR (reveal): So when a new cook gets stuck, somebody, somewhere, has alrea
 
 NARRATOR (calm): And you can't just move the book across. That code won't run on Huawei's chips. A lot of it has to be rewritten [F019].
 NARRATOR (question, relaunch): How long does that take?
-NARRATOR (calm): One engineer gives an example. For one big model whose code isn't public, ten people. For more than six months [F021].
+NARRATOR (calm): One engineer gives an example. For a model with open code, two or three people, about a month [F022]. For a big one whose code isn't public, ten people. For more than six months [F021]. Bring a sleeping bag.
 NARRATOR (irony): And at the end of those six months, you've cooked exactly the same dish as before.
 
 ### B03.03 · The soufflé
@@ -133,15 +133,15 @@ NARRATOR (irony): And at the end of those six months, you've cooked exactly the 
 > hook: no
 > silence: 2.0
 > show: an official in black and white, seen from behind, points at the Little Stove; the Cook puts in a giant soufflé and shuts the door; men with "HUAWEI" on their backs come to help and all stare through the glass; it rises, rises; one wire pops; it falls; they start again; behind them the row of flat soufflés grows
-> show: HOLD on the Cook; then, without a word, he pulls the cloth off the green stove; label "Financial Times, August 2025; DeepSeek did not comment" [F023]
+> show: HOLD on the Cook; then, without a word, he pulls the cloth off the green stove; label "Financial Times, August 2025; DeepSeek had not replied" [F023]
 > beat L03.03.03: 3D passage, 4 s (D-136): the soufflé rises, then collapses
 > sound: oven door, a slow rise, a sad puff of air
 
 NARRATOR (tension): One kitchen tried it for real. DeepSeek, China's most famous AI lab. According to the Financial Times, the authorities pushed it to train its next model on Huawei's chips [F023].
-NARRATOR (calm): Training an AI is like baking a giant soufflé. Thousands of stoves work together, for weeks. If one lets go, you go back to where you last saved [F027].
+NARRATOR (calm): Training is how an AI learns. It's like baking a giant soufflé. Thousands of stoves work together, for weeks. If one lets go, you go back to where you last saved [F027].
 NARRATOR (tension): Huawei sends a whole team to help. They work for months [F024]. And they reportedly never get one full training run to the end [F024].
-NARRATOR (reveal): So DeepSeek goes back to Nvidia [F025]. To a weaker model, made for China. On paper, Huawei's stove should've beaten it [F026].
-NARRATOR (question, relaunch): So a good cookbook can beat a better stove. But say China rewrites every page. Then the cook reaches for the butter.
+NARRATOR (reveal): So DeepSeek goes back to Nvidia [F025]. To a weaker chip, made for China. On paper, Huawei's best stove should've beaten it [F026].
+NARRATOR (question, relaunch): So what's written on the box isn't what happens in the kitchen. You need steady stoves, and a cookbook that knows them. But say China gets there, page after page. Then the cook reaches for the butter.
 
 ## S04 · D · The fridge
 ### B04.01 · Down the corridor
@@ -176,7 +176,7 @@ NARRATOR (calm): And Nvidia buys it from three companies. Two in South Korea, on
 NARRATOR (tension): In December 2024, Washington announces that China can't buy it any more [F034]. But the door stays open for a few more weeks.
 NARRATOR (irony): You've seen people at a closing-down sale.
 NARRATOR (reveal): In about a month, Samsung alone ships around seven million of those towers to China, one research firm estimates [F035]. Then the shutter comes down.
-NARRATOR (tension, relaunch): China's been cooking on that stock ever since. And what's left was expected to run out in 2026 [F037]. So what do you do when nobody will sell you a fridge?
+NARRATOR (tension, relaunch): China's been cooking partly on that stock ever since. And what's left was expected to run out in 2026 [F037]. So what do you do when nobody will sell you a fridge?
 
 ### B04.03 · The wrapping paper
 > where: a packing room, then a border crossing at dawn, then the workshop of the opening
@@ -190,9 +190,9 @@ NARRATOR (tension, relaunch): China's been cooking on that stock ever since. And
 > sound: stamp, suitcase wheels, hot air gun, the same clang as in S01
 
 NARRATOR (calm): Remember our technician. According to The Information, the American rule looks at the processor, not at the memory attached to it [F040].
-NARRATOR (irony): So smugglers take the best memory they can find. And they attach it to a really bad processor.
-NARRATOR (calm): Border control sees a terrible stove. Off you go. It crosses in luggage, or in the boot of a car [F041]. Then somebody warms it up, lifts off the memory, and bins the rest [F042].
-NARRATOR (reveal): The processor was the wrapping paper.
+NARRATOR (irony): So smugglers, it says, take the best memory they can find. And they attach it to a really bad processor.
+NARRATOR (calm): Border control sees a terrible stove. Off you go. It reportedly crosses in luggage, or in the boot of a car [F041]. Then somebody warms it up, and lifts off the memory. The fridge nobody's allowed to sell you. The bad stove goes in the bin [F042].
+NARRATOR (reveal): The processor was just the wrapping paper.
 NARRATOR (calm): One broker says a single piece went from a few hundred dollars to about four thousand, in a year [F043].
 
 ### B04.04 · Bring your own
@@ -204,13 +204,13 @@ NARRATOR (calm): One broker says a single piece went from a few hundred dollars 
 > silence: 1.0
 > show: a couple at a table reads the menu; the waiter leans in; the man leaves and comes back pushing a fridge between the tables; the Little Stove hides behind the bread; label "as reported by The Information, November 2026" [F039]
 > beat L04.04.02: the waiter mimes it, invented (male line)
-> beat L04.04.04: second call to subscribe (D-135): button, click, the channel picture with +1; 5 s at most, no mascot
+> beat L04.04.03: second call to subscribe (D-135): button, click, the channel picture with +1; 5 s at most, no mascot
 > sound: cutlery, a fridge on a parquet floor; then pop, click
 
 NARRATOR (tension): It's got so tight that Huawei has reportedly asked some customers for a small favour [F039].
 NARRATOR (irony): "Lovely choice, sir. Could you bring your own fridge?"
-NARRATOR (question, relaunch): So why doesn't China just make the fridges itself? It does. Come and see the kitchen.
 NARRATOR (irony): Still hungry? Subscribe, the next one's in the oven.
+NARRATOR (question, relaunch): So why doesn't China just make the fridges itself? It does. Come and look in the bin.
 
 ## S05 · E · The pancakes
 ### B05.01 · One bad pancake
@@ -226,8 +226,8 @@ NARRATOR (irony): Still hungry? Subscribe, the next one's in the oven.
 
 NARRATOR (calm): Memory like that is a stack of pancakes. Very thin ones, glued on top of each other. And you can't peel off the bad one. If one's burnt, you throw away the whole stack.
 NARRATOR (calm): So make ten stacks. SK Hynix, the Korean champion, gets about seven good ones [F038].
-NARRATOR (reveal): CXMT, China's champion, gets two. Maybe three [F038].
-NARRATOR (calm): Same flour. Same recipe. It's the hand that's different. And a hand takes years.
+NARRATOR (reveal): CXMT, China's champion, got two. Maybe three, Reuters' sources said in October [F038].
+NARRATOR (calm): How to make a pancake is no secret. A perfect stack, every single time? That takes years of practice.
 
 ### B05.02 · Crumbs in the dough
 > where: a big round sheet of dough under one hanging lamp
@@ -240,10 +240,10 @@ NARRATOR (calm): Same flour. Same recipe. It's the hand that's different. And a 
 > show: the Little Stove, with a tape measure round its waist, is told to lose weight; label "two parts of about 665 mm², then two of about 400 mm²" [F047]
 > sound: five small ticks, a biscuit cutter, a tape measure
 
-NARRATOR (calm): And the stove? Chips are cut out of a round sheet, like biscuits. Let's say five crumbs fall on the dough. You cut four giant biscuits. There's a crumb in every one. Bin.
+NARRATOR (question, relaunch): And the stove itself?
+NARRATOR (calm): Chips are cut out of a round sheet, like biscuits. Let's say five crumbs fall on the dough. You cut four giant biscuits. There's a crumb in every one. Bin.
 NARRATOR (reveal): Same dough, same crumbs. But cut it into twenty small ones, and you lose five at most. You keep fifteen.
 NARRATOR (calm): The bigger the chip, the more likely it catches a crumb [F048]. And China's best chip factory still has a lot of crumbs [F044]. So Huawei made its newest chips smaller. Probably for that reason [F047].
-NARRATOR (irony): It's the only diet in the world ordered by a biscuit.
 
 ### B05.03 · The machine
 > where: the workshop, an empty place on the floor with dust marks the size of a bus
@@ -256,7 +256,7 @@ NARRATOR (irony): It's the only diet in the world ordered by a biscuit.
 > sound: wind, a padlock
 
 NARRATOR (tension): There's also an empty space in the workshop. That's where a machine from ASML should be. China ordered it. It never came [F045]. It's such a story that we made a whole film about it.
-NARRATOR (calm): Without it, the factory behind Nvidia's newest chip fits about twice as much into the same space [F046].
+NARRATOR (calm): That machine draws the lines on a chip, with light. Finer lines, more chip in the same space. The factory behind Nvidia's newest chip fits in about twice as much as China's best [F046].
 NARRATOR (question, relaunch): So your stove is smaller, slower, and hard to make. What would you do? You'd use more of them.
 
 ## S06 · F · More stoves
@@ -271,9 +271,9 @@ NARRATOR (question, relaunch): So your stove is smaller, slower, and hard to mak
 > sound: hundreds of clicks, a hum that rises, a meter whirring
 
 NARRATOR (tension): And it works! In 2025, Huawei ties three hundred and eighty-four of its chips together [F050]. Nvidia's rack has seventy-two [F050].
-NARRATOR (reveal): Together, they cook about seventy percent more [F051].
+NARRATOR (reveal): Together, on paper, they cook about seventy percent more [F051].
 NARRATOR (irony): On about four times the electricity [F052]. But China has a lot of electricity.
-NARRATOR (question, relaunch): So problem solved? Just keep adding stoves. Let's count how many it would take.
+NARRATOR (question, relaunch): So problem solved? That was one room against one room. To fill more rooms, you have to make more stoves. And every stove needs a fridge. That's what holds China back most [F033]. So let's count a whole year.
 
 ### B06.02 · Four times seven
 > where: the banquet hall, a chalkboard menu on the wall, one spotlight
@@ -287,7 +287,7 @@ NARRATOR (question, relaunch): So problem solved? Just keep adding stoves. Let's
 > sound: doors, plates, chalk, silence, one stroke of chalk
 
 NARRATOR (calm): Do it with me. For every AI chip Huawei makes this year, how many does Nvidia make? About four, Epoch estimates [F053].
-NARRATOR (calm): And how many plates does each one of those serve, when Huawei's serves one? On paper, about seven [F054].
+NARRATOR (calm): And how many plates does each one serve, when Huawei's serves one? Remember "half"? That was a 2022 stove [F014]. Against a new one, on paper, it's about seven [F054].
 NARRATOR (question): So, four times seven?
 NARRATOR (reveal): Twenty-eight. Twenty-eight plates against one [F067]. With the exact figures, Epoch gets about twenty-five [F070].
 NARRATOR (calm): That's Epoch, a research group, and that's Nvidia for the whole world. But it means this: this year, Huawei makes less than four percent of Nvidia's computing power [F055].
@@ -304,10 +304,10 @@ NARRATOR (tension, relaunch): So that's it. Kitchen closed? Not quite. Because i
 > show: the back door opens, long shadow; it is the Cook, new eyebrows; he lights the green stove, then, after a pause, the red one; the soufflé rises across both and holds; the Little Stove does not dare to breathe; calendar "14 December 2026" [F058]
 > sound: a door, two clicks, a slow rise, no puff
 
-NARRATOR (calm): It's the same cook. DeepSeek. The one that had gone back to Nvidia.
+NARRATOR (calm): It's the same cook. DeepSeek. The one that had reportedly gone back to Nvidia [F025].
 NARRATOR (reveal): On the fourteenth of December, 2026, it says its latest model was trained on both [F058]. Nvidia's chips, and Huawei's.
-NARRATOR (calm): It doesn't say who did how much of the work [F059]. Maybe the red stove only warmed the plates. But sixteen months earlier, it reportedly couldn't finish one soufflé [F024].
-NARRATOR (calm): And it's not alone. In June, another Chinese company, Meituan, says it trained a huge model from start to finish on Chinese chips only [F071].
+NARRATOR (calm): It doesn't say who did how much of the work [F059]. Maybe Huawei's stove only warmed the plates. But sixteen months earlier, it reportedly couldn't finish one soufflé [F024].
+NARRATOR (calm): And it's not alone. In June, another Chinese company, Meituan, says it trained a huge model from start to finish on Chinese chips only. It doesn't say whose [F071].
 
 ### B07.02 · A stove that writes recipes
 > where: the bookshelf at night, lit by the Little Stove's own flame
@@ -316,12 +316,12 @@ NARRATOR (calm): And it's not alone. In June, another Chinese company, Meituan, 
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: the Cook sleeps on the empty red cookbook; the Little Stove takes the pen; pages fill; it burns one, starts again; a pile of a hundred orders: seven come out right, then sixty-five; label "DeepSeek's own test, not checked by others" [F060]
+> show: the Cook sleeps on the empty red cookbook; the Little Stove takes the pen; pages fill; it burns one, starts again; a pile of a hundred orders: seven come out right, then fifty, then sixty-five [F060]; label "DeepSeek's own test, not checked by others" [F060]
 > sound: pen, pages, a small proud click
 
 NARRATOR (question, relaunch): And remember the cookbook nobody had time to rewrite? Guess who's writing it now.
 NARRATOR (reveal): The AI.
-NARRATOR (calm): DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. An earlier version got about seven in a hundred right at the first try. This one gets sixty-five [F060]. That's DeepSeek's own test, so add some salt.
+NARRATOR (calm): DeepSeek asked its own model to write some of the hardest recipes for Huawei's chip. Its bigger brother got about seven in a hundred right at the first try. October's version, fifty. This one, sixty-five [F060]. That's DeepSeek's own test, so add some salt.
 NARRATOR (irony): Still, that's one cook who doesn't need a sleeping bag.
 
 ### B07.03 · Nobody at the counter
@@ -331,15 +331,15 @@ NARRATOR (irony): Still, that's one cook who doesn't need a sleeping bag.
 > recon: yes
 > hook: no
 > silence: 1.0
-> show: two hands from two sides pull the shutter of the green shop, one with a stars-and-stripes cuff, one with a red cuff [F005]; the last delivery van leaves; label "November 2026" [F004]
-> show: across the street, the Little Stove has customers; sign "28% of the AI chips shipped in China · IDC, first half of 2026" [F003]
+> show: two hands from two sides pull the shutter of the green shop, one with a stars-and-stripes cuff, one with a red cuff [F005]; the shutter stops half way down; the shelf of camping stoves is empty, the others are not; label "Reuters, 15 December 2026" [F069]
+> show: across the street, the Little Stove has customers; sign "Huawei 28% · Nvidia 34% · AI chips shipped in China, IDC, first half of 2026" [F002] [F003]
 > show: Jensen Huang, leather jacket, alone behind his counter; label "Jensen Huang, April 2026" [F061]
 > beat L07.03.04: CH04 mimes it; real quote (male line)
 > sound: shutter, a van, a doorbell across the street
 
-NARRATOR (tension): Now look at Nvidia's shop. Washington restricts what it can sell. Beijing restricts what China can buy [F005]. In November, Nvidia said it's no longer shipping its H200 chip there [F004]. And in December, Reuters reports, even the first of those camping stoves were called off [F069].
-NARRATOR (calm): And across the street, Huawei has customers. In the first half of 2026, it shipped twenty-eight percent of China's AI chips [F003]. Nvidia, thirty-four [F002].
-NARRATOR (calm): In April, Nvidia's boss, Jensen Huang, was asked about DeepSeek moving to Huawei. For America, he said, that would be
+NARRATOR (tension): Now look at Nvidia's shop. Washington limits what it can sell. Beijing limits what China can buy [F005]. And those camping stoves everybody was queuing for? In December, Reuters reports, even the first small deliveries were called off [F069].
+NARRATOR (calm): And across the street, Huawei has customers. In the first half of 2026, IDC counts twenty-eight percent of China's AI chips for Huawei [F003]. Thirty-four for Nvidia [F002].
+NARRATOR (calm): In April, Nvidia's boss, Jensen Huang, talked about DeepSeek moving to Huawei first. For America, he said, that would be
 NARRATOR (tension): "a horrible outcome [F061]."
 NARRATOR (irony, relaunch): He does sell stoves. But he knows what makes people come back to his. It isn't the stove. It's the cookbook.
 
@@ -354,8 +354,8 @@ NARRATOR (irony, relaunch): He does sell stoves. But he knows what makes people 
 > show: a new padlock is hung next to a dozen old ones; a pen lies next to it; label "as of 27 December 2026" [F064] [F065]
 > sound: padlock, a pen cap
 
-NARRATOR (tension): And the door's getting another padlock. In December, the American Congress passed a law with tighter controls on AI chips. The president says he'll sign it [F064] [F065].
-NARRATOR (calm): Every lock slows the copy down. And every lock gives the cook one more reason to finish his own book.
+NARRATOR (tension): And there's another padlock on the way. In December, the American Congress passed a bill with tighter controls on AI chips. The president says he'll sign it [F064] [F065].
+NARRATOR (calm): Every lock slows the cook down. And gives him one more reason to finish his own book.
 
 ## S09 · Z · The kitchen
 ### B09.01 · What was missing
@@ -368,8 +368,8 @@ NARRATOR (calm): Every lock slows the copy down. And every lock gives the cook o
 > show: the Cook closes the last screw of the Big Stove, whole again; one by one, the light finds the cookbook, the fridge, the workshop; then the camera pulls back: all of it was the machine
 > sound: one screw, three soft clicks
 
-NARRATOR (calm): So, back to your kitchen. The best stove in the world's still on the table. And now you know why you can't open a restaurant.
-NARRATOR (calm): You're missing the cookbook, twenty years of it [F016]. You're missing the fridge, because nobody's allowed to sell you a good one. And you're missing the workshop, where most of the work ends up in the bin [F038].
+NARRATOR (calm): So, back to your kitchen. The best stove in the world's still on the table. And you still can't open a restaurant.
+NARRATOR (calm): You're missing the cookbook, twenty years of it [F016]. You're missing the fridge, because nobody's allowed to sell you a good one. And you're missing the workshop, where most of the best memory was ending up in the bin [F038].
 NARRATOR (reveal): China had Nvidia's chip all along. The chip was never the whole machine.
 
 ### B09.02 · Another kitchen
@@ -384,7 +384,7 @@ NARRATOR (reveal): China had Nvidia's chip all along. The chip was never the who
 > sound: a door, birds; then bell, pop, pop
 
 NARRATOR (calm): Will it catch up? Epoch thinks Huawei's chips stay three to four years behind until at least 2030 [F057].
-NARRATOR (tension, relaunch): But look at what the cook's doing. He isn't copying the stove any more. He's writing his own book.
+NARRATOR (tension, relaunch): But look at what the cook's doing now. He's stopped copying the stove. He's writing his own book.
 NARRATOR (reveal): You can't copy a kitchen. But you can build another one.
-NARRATOR (question): So which one does China get first: the cookbook, the fridge, or the workshop? One word, in the comments.
+NARRATOR (question): So which comes first: the cookbook, the fridge, or the workshop? One word, in the comments.
 NARRATOR (irony): Enjoyed the meal? Bell, like, share!
