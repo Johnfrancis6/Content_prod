@@ -460,5 +460,19 @@
   "target": "S13",
   "problem": "Option: drop scene M (Airbus wants a share), 36 s, to get back to 16 min.",
   "resolution": null
+ },
+ {
+  "id": "N0034",
+  "stage": "factcheck",
+  "author": "factcheck",
+  "to": "producer",
+  "severity": "major",
+  "status": "closed",
+  "evidence": "02_story/factcheck_C1.md, second pass",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "script v2, 6 changed lines",
+  "problem": "2 major (B09.01 GE's new engines said to lose money; B07.02 a paraphrase in quotation marks) and 4 minor.",
+  "resolution": "All six applied; F081 added."
  }
 ]

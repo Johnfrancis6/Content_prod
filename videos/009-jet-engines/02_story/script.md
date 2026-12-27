@@ -258,7 +258,7 @@ NARRATOR (reveal): Spare parts.
 > beat L07.02.05: second call to subscribe (D-135): button, click, the channel picture with +1; 5 s at most, no mascot
 > sound: murmur, a paper; then pop, click
 
-NARRATOR (question): "How much will they bring in?" somebody asks. The minister won't say.
+NARRATOR (question): How much will they bring in, somebody asks. The minister won't say.
 NARRATOR (calm): "One cannot forecast the return on spares [F064]."
 NARRATOR (calm): The money comes, he explains, a long time after the investment [F064]. And that's the trap. You lose now, you earn later. Rolls-Royce didn't make it to later.
 NARRATOR (reveal): So that's half the answer. The money isn't in the sale. It's in everything that comes after.
@@ -313,13 +313,13 @@ NARRATOR (reveal): Often, the same people who sold you the engine at a loss, or 
 > silence: 1.5
 > show: a small independent garage across the street, open; an all-inclusive contract unrolls like a red carpet to the maker's door
 > show: one coin on the left, three on the right, small label "sales, 2025" [F067]
-> show: birthday cakes line up, small label "example"; at each one the Engine's counter climbs a notch; it hesitates, and turns green after the eleventh; the 1962 taxi meter [F014] is still screwed to its side
+> show: birthday cakes line up, small label "example"; at each one the Engine's counter climbs a notch; it reaches zero at the eleventh, and turns green at the twelfth; the 1962 taxi meter [F014] is still screwed to its side
 > sound: three coins, a rising tick, a clear bell
 
 NARRATOR (calm): Not always. There are independent workshops, and used parts. And not everybody pays by the visit. Many airlines sign an all-inclusive deal early on, which leaves the independents less room [F062].
 NARRATOR (calm): You know that deal already. It's the taxi meter from 1962 [F014]. The airline pays for every hour, and the maker looks after the repairs. If they cost less than the meter brings in, he keeps the difference. In 2025, Rolls-Royce billed six billion pounds for hours flown [F013].
 NARRATOR (calm): And at GE, for every dollar of new engines and equipment sold, there were three dollars of services [F010] [F067].
-NARRATOR (question): So let's redo the baker's sum. He still loses a hundred and ten on the wedding cake [F018]. But now he does your birthdays too. Say he makes ten on each one. How many birthdays before he's even?
+NARRATOR (question): So let's redo the baker's sum. Say he still loses a hundred and ten on the wedding cake. But now he does your birthdays too, and he makes ten on each one. How many birthdays before he's even?
 NARRATOR (calm): Eleven.
 NARRATOR (reveal): And from the twelfth, he's making money. That's when the counter turns green.
 NARRATOR (question, relaunch): So if it's that good, why doesn't everybody open a bakery?
@@ -339,7 +339,7 @@ NARRATOR (question, relaunch): So if it's that good, why doesn't everybody open 
 
 NARRATOR (calm): Because first, you have to survive the wedding cakes.
 NARRATOR (calm): Step one, build the bakery. A new engine can cost more than ten billion dollars to develop [F043]. Step two, sell the cakes at a loss, or close to it [F001]. Step three, wait for the birthdays. Years.
-NARRATOR (calm): GE has about fifty thousand engines out there, parked ones included [F007]. While the new ones lose money, the old ones bring it in. Start today, and you have zero. All cakes, no birthdays.
+NARRATOR (calm): GE has about fifty thousand engines out there, parked ones included [F007]. That's fifty thousand birthdays in the diary. Start today, and you have zero. All cakes, no birthdays.
 NARRATOR (reveal): So the loss isn't just a way in. It's also a wall, for whoever comes next.
 NARRATOR (calm): For the most common jets, two makers share the market: Pratt and Whitney, and CFM, which is half GE, half Safran [F040] [F041].
 
@@ -390,7 +390,7 @@ NARRATOR (reveal): Two hundred. And he's still only got a hundred.
 NARRATOR (tension): In 2023, it hails on Pratt and Whitney [F036]. Some of its engine parts are made from pressed metal powder. And some of that powder had a rare flaw, the kind that can turn into a crack [F066].
 NARRATOR (calm): You can't just glance at it. You have to take the engines off the planes, open them, and look.
 NARRATOR (reveal): Six to seven hundred engines, due in the workshops by 2026 [F036]. The expected bill? Six to seven billion dollars [F036].
-NARRATOR (calm): And this time, the maker has to compensate the airlines [F071]. It's not about the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.
+NARRATOR (calm): And this time, the maker has to compensate the airlines [F071]. This goes beyond the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.
 NARRATOR (tension, relaunch): But money doesn't put a plane back in the sky. For that, you need an engine. And between the bad powder, engines wearing out too early, and missing parts, there aren't enough [F082].
 
 ## S11 · K · Back to the hangar
@@ -408,7 +408,7 @@ NARRATOR (tension, relaunch): But money doesn't put a plane back in the sky. For
 
 NARRATOR (calm): Some of these engines can spend two to three hundred days in the workshop, one airline says [F061]. Meanwhile, the plane sits there. A very expensive greenhouse.
 NARRATOR (tension): So airlines rent. Two hundred thousand dollars a month, for one engine [F038]. And on some of these jets, one trade magazine reported, the two engines could be worth more than the whole plane, ready to fly [F037].
-NARRATOR (calm): How can two parts be worth more than the whole? Because other planes are parked, waiting for exactly those two engines.
+NARRATOR (calm): How can two parts be worth more than the whole? Because other planes are parked, waiting for engines just like those two [F081].
 NARRATOR (question): So what do you do with a plane like that?
 NARRATOR (reveal): You take it apart.
 NARRATOR (calm): That's the world our four-year-old plane landed in. Parts of every kind are so scarce that a nearly new jet can be worth more in pieces [F039] [F077].
@@ -470,7 +470,7 @@ NARRATOR (question, relaunch): So the counter may not always start in the red. T
 
 NARRATOR (question): Why sell a jet engine at a loss?
 NARRATOR (reveal): Because that's how you get your meter on the wing. Then it turns for decades, and it pays back the loss, hour after hour, repair after repair.
-NARRATOR (calm): Who pays? The airlines. And when a storm hits, the maker. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.
+NARRATOR (calm): Who pays? The airlines. And when a storm hits, the maker pays too. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.
 NARRATOR (tension): In 1971, the loss wasn't in the plan, and it helped bring down Rolls-Royce, long before the money could come back [F018] [F020]. Today, the loss is in the plan. And so is the wait.
 
 ### B14.02 · By the window

@@ -1,6 +1,6 @@
 {
  "video": "009-jet-engines",
- "version": 5,
+ "version": 6,
  "locked": false,
  "sections": [
   {
@@ -1209,7 +1209,7 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "\"How much will they bring in?\" somebody asks. The minister won't say.",
+       "text": "How much will they bring in, somebody asks. The minister won't say.",
        "facts": [],
        "keywords": [],
        "words": 12
@@ -1506,7 +1506,7 @@
        ]
       },
       {
-       "text": "birthday cakes line up, small label \"example\"; at each one the Engine's counter climbs a notch; it hesitates, and turns green after the eleventh; the 1962 taxi meter is still screwed to its side",
+       "text": "birthday cakes line up, small label \"example\"; at each one the Engine's counter climbs a notch; it reaches zero at the eleventh, and turns green at the twelfth; the 1962 taxi meter is still screwed to its side",
        "facts": [
         "F014"
        ]
@@ -1563,12 +1563,10 @@
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "So let's redo the baker's sum. He still loses a hundred and ten on the wedding cake. But now he does your birthdays too. Say he makes ten on each one. How many birthdays before he's even?",
-       "facts": [
-        "F018"
-       ],
+       "text": "So let's redo the baker's sum. Say he still loses a hundred and ten on the wedding cake. But now he does your birthdays too, and he makes ten on each one. How many birthdays before he's even?",
+       "facts": [],
        "keywords": [],
-       "words": 37
+       "words": 38
       },
       {
        "id": "L08.03.05",
@@ -1672,12 +1670,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "GE has about fifty thousand engines out there, parked ones included. While the new ones lose money, the old ones bring it in. Start today, and you have zero. All cakes, no birthdays.",
+       "text": "GE has about fifty thousand engines out there, parked ones included. That's fifty thousand birthdays in the diary. Start today, and you have zero. All cakes, no birthdays.",
        "facts": [
         "F007"
        ],
        "keywords": [],
-       "words": 33
+       "words": 28
       },
       {
        "id": "L09.01.04",
@@ -1941,7 +1939,7 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "And this time, the maker has to compensate the airlines. It's not about the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.",
+       "text": "And this time, the maker has to compensate the airlines. This goes beyond the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.",
        "facts": [
         "F071"
        ],
@@ -2035,10 +2033,12 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "How can two parts be worth more than the whole? Because other planes are parked, waiting for exactly those two engines.",
-       "facts": [],
+       "text": "How can two parts be worth more than the whole? Because other planes are parked, waiting for engines just like those two.",
+       "facts": [
+        "F081"
+       ],
        "keywords": [],
-       "words": 21
+       "words": 22
       },
       {
        "id": "L11.01.04",
@@ -2408,10 +2408,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "Who pays? The airlines. And when a storm hits, the maker. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.",
+       "text": "Who pays? The airlines. And when a storm hits, the maker pays too. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.",
        "facts": [],
        "keywords": [],
-       "words": 35
+       "words": 37
       },
       {
        "id": "L14.01.04",
@@ -2528,9 +2528,9 @@
   }
  ],
  "stats": {
-  "words": 2624,
+  "words": 2623,
   "dialogue_share": 0.0,
-  "est_duration_s": 1015.0,
+  "est_duration_s": 1014.625,
   "wpm_used": 160
  }
 }

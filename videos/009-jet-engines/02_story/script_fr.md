@@ -113,7 +113,7 @@
 - Voici le premier indice. En mai 1971, le gouvernement veut sauver le moteur. Lockheed accepte de payer environ cinquante millions de livres de plus au total, et abandonne les pénalités.
 - Ça aide. Ça ne bouche pas le trou. Mais quand le ministre fait ses comptes, il pose une chose de plus sur la balance.
 - Les pièces de rechange.
-- « Combien vont-elles rapporter ? », demande quelqu'un. Le ministre refuse de le dire.
+- Combien vont-elles rapporter, demande quelqu'un. Le ministre refuse de le dire.
 - « On ne peut pas prévoir ce que rapporteront les pièces de rechange. » (citation réelle, Frederick Corfield, ministre de l'Aérospatiale, 10 mai 1971)
 - L'argent arrive, explique-t-il, longtemps après l'investissement. Et c'est ça, le piège. On perd maintenant, on gagne plus tard. Rolls-Royce n'est pas arrivé jusqu'à « plus tard ».
 - Voilà donc la moitié de la réponse. L'argent n'est pas dans la vente. Il est dans tout ce qui vient après.
@@ -145,7 +145,7 @@
 
 **À l'image :** les gâteaux d'anniversaire s'alignent (petite étiquette « exemple »). À chaque gâteau, le compteur monte d'un cran.
 
-- Alors, refaisons le calcul du boulanger. Il perd toujours cent dix sur le gâteau de mariage. Mais maintenant, il fait aussi vos anniversaires. Disons qu'il gagne dix sur chacun. Combien d'anniversaires avant d'être à zéro ?
+- Alors, refaisons le calcul du boulanger. Disons qu'il perd toujours cent dix sur le gâteau de mariage. Mais maintenant, il fait aussi vos anniversaires, et il gagne dix sur chacun. Combien d'anniversaires avant d'être à zéro ?
 
 **Arrêt.**
 
@@ -159,7 +159,7 @@
 
 - Parce que d'abord, il faut survivre aux gâteaux de mariage.
 - Étape une, construire la boulangerie. Un nouveau moteur peut coûter plus de dix milliards de dollars à développer. Étape deux, vendre les gâteaux à perte, ou presque. Étape trois, attendre les anniversaires. Des années.
-- GE a environ cinquante mille moteurs dans le monde, avions à l'arrêt compris. Pendant que les nouveaux perdent de l'argent, les anciens en rapportent. Commencez aujourd'hui, et vous en avez zéro. Que des gâteaux, aucun anniversaire.
+- GE a environ cinquante mille moteurs dans le monde, avions à l'arrêt compris. Ça fait cinquante mille anniversaires dans le carnet. Commencez aujourd'hui, et vous en avez zéro. Que des gâteaux, aucun anniversaire.
 - Donc la perte n'est pas seulement une façon d'entrer. C'est aussi un mur, pour celui qui vient après.
 - Pour les avions les plus courants, deux fabricants se partagent le marché : Pratt & Whitney et CFM, moitié GE, moitié Safran.
 
@@ -184,7 +184,7 @@
 - En 2023, il grêle sur Pratt & Whitney. Certaines de ses pièces sont faites de poudre de métal pressée. Et une partie de cette poudre avait un défaut rare, du genre qui peut finir en fissure.
 - Un coup d'œil ne suffit pas. Il faut retirer les moteurs des avions, les ouvrir, et regarder.
 - Six à sept cents moteurs, attendus en atelier d'ici 2026. La facture prévue ? Six à sept milliards de dollars.
-- Et cette fois, c'est le fabricant qui doit dédommager les compagnies. Ce n'est pas le contrat à l'heure : le défaut est dans son propre métal. Mais la leçon est la même. Quand tout casse en même temps, c'est le fabricant qui paie.
+- Et cette fois, c'est le fabricant qui doit dédommager les compagnies. Ça dépasse le contrat à l'heure : le défaut est dans son propre métal. Mais la leçon est la même. Quand tout casse en même temps, c'est le fabricant qui paie.
 - Mais l'argent ne remet pas un avion en l'air. Pour ça, il faut un moteur. Et entre la mauvaise poudre, les moteurs qui s'usent trop tôt et les pièces qui manquent, il n'y en a pas assez.
 
 ## K · Retour au hangar · 13:19
@@ -193,7 +193,7 @@
 
 - Certains de ces moteurs peuvent passer deux à trois cents jours à l'atelier, dit une compagnie. Pendant ce temps, l'avion reste là. Une serre très chère.
 - Alors les compagnies louent. Deux cent mille dollars par mois, pour un seul moteur. Et sur certains de ces avions, rapporte un magazine spécialisé, les deux moteurs pouvaient valoir plus que l'avion entier, prêt à voler.
-- Comment deux pièces peuvent-elles valoir plus que le tout ? Parce que d'autres avions sont à l'arrêt et attendent exactement ces deux moteurs.
+- Comment deux pièces peuvent-elles valoir plus que le tout ? Parce que d'autres avions sont à l'arrêt et attendent des moteurs comme ces deux-là.
 - Alors, que fait-on d'un avion pareil ?
 - On le démonte.
 - Voilà le monde où est tombé notre avion de quatre ans. Les pièces de toutes sortes sont si rares qu'un avion presque neuf peut valoir plus en morceaux.
@@ -228,7 +228,7 @@
 
 - Pourquoi vendre un moteur d'avion à perte ?
 - Parce que c'est comme ça qu'on installe son compteur sur l'aile. Ensuite, il tourne pendant des dizaines d'années, et il rembourse la perte, heure après heure, réparation après réparation.
-- Qui paie ? Les compagnies. Et quand la tempête arrive, le fabricant. Et vous, dans votre billet ? Les compagnies doivent bien trouver cet argent quelque part. Mais rien de ce que nous avons lu ne prouve quelle part vient de vous.
+- Qui paie ? Les compagnies. Et quand la tempête arrive, le fabricant paie aussi. Et vous, dans votre billet ? Les compagnies doivent bien trouver cet argent quelque part. Mais rien de ce que nous avons lu ne prouve quelle part vient de vous.
 - En 1971, la perte n'était pas dans le plan, et elle a contribué à faire tomber Rolls-Royce, bien avant que l'argent puisse revenir. Aujourd'hui, la perte est dans le plan. Et l'attente aussi.
 
 **À l'image :** un mur de photos : le moteur de 1971, puis ses descendants, jusqu'à la pale dans le four. Puis une cabine, la nuit. Un passager, le front contre le hublot. Sous l'aile, le Moteur lui fait un clin d'œil. Le petit compteur tourne.

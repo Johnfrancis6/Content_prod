@@ -170,7 +170,7 @@ Replace with: "And the head of its airliner business sees, quote:". Label: "Lars
 ### Open points
 
 **S1 (major). B09.01: "GE has about fifty thousand engines out there ... While the new ones lose money, the old ones bring it in."**
-Problem: this says GE's own new engines lose money. No source read says so. F004 warns: "GE says it of its competitors, not of itself".
+Problem: this says GE's own new engines lose money. The nearest source says only that profit growth was "partially offset by the impact of higher install engine deliveries" (SRC04): new engines weigh on profit, a loss is not stated. F004 warns: "GE says it of its competitors, not of itself".
 Replace with: "GE has about fifty thousand engines out there, parked ones included [F007]. That's fifty thousand birthdays in the diary. Start today, and you have zero. All cakes, no birthdays."
 
 **S2 (major). B07.02: "How much will they bring in?" in quotation marks.**

@@ -1587,7 +1587,7 @@
    "risk": "normal",
    "wording": "'often the same people'; never 'only'",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F080",
@@ -1603,7 +1603,23 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F081",
+   "type": "fact",
+   "claim": "Many aircraft are parked, waiting for spare engines",
+   "value": null,
+   "unit": null,
+   "as_of": "2026-12-27",
+   "quote": "waiting for engine spares",
+   "source": "SRC27",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
   },
   {
    "id": "F082",
@@ -1619,7 +1635,7 @@
    "risk": "normal",
    "wording": null,
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],

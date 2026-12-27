@@ -22,4 +22,4 @@ Les 14 parties, dans l'ordre. Le Moteur avec son compteur rouge ou vert, le Vend
 - Supprimer la scène M (Airbus veut sa part) : elle est dans ton plan, c'est à toi de choisir.
 
 ## Faits ajoutés
-F051 à F082 (sans F081) dans `facts.json`. Contrôles : `factcheck_C1.md`, `braintrust_C1.md`, test de l'accroche ; décisions dans `notes.json`.
+F051 à F082 dans `facts.json`. Contrôles : `factcheck_C1.md`, `braintrust_C1.md`, test de l'accroche ; décisions dans `notes.json`.
