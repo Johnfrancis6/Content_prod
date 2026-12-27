@@ -1,6 +1,6 @@
 {
  "video": "009-jet-engines",
- "stage": "block_C_script_pending",
+ "stage": "block_C_voice",
  "locks": {
   "facts": null,
   "script": null,
@@ -8,12 +8,12 @@
   "picture": null,
   "mix": null
  },
- "waiting_for": "Franco: read 02_story/script_fr.md, answer the choices (OK of the text and hook, scene M, 3D passages); no voice before his OK",
+ "waiting_for": "agent: voice (block C, session 2)",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
-  "major": 1,
-  "minor": 1
+  "major": 0,
+  "minor": 0
  },
- "updated": "2026-12-27T09:30:00Z"
+ "updated": "2026-12-27T10:00:00Z"
 }

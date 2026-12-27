@@ -47,13 +47,13 @@
   "author": "franco",
   "to": "producer",
   "severity": "major",
-  "status": "open",
+  "status": "closed",
   "evidence": "redesign session, 2026-12-27",
   "reason": null,
-  "closed_by": null,
+  "closed_by": "producer",
   "target": "explanations of the script",
   "problem": "Franco, 2026-12-27: « je valide . Mais veille a ce que les explication soient bien elaboree  comme dans ma video avec asml »",
-  "resolution": null
+  "resolution": "Explanations rewritten on the model of 007 (script v2); Franco, 2026-12-27: « Valider avec la scène M », to: « Valides-tu le script, avec la scène M et les 4 passages en 3D ? » (the recap question also named the hook)"
  },
  {
   "id": "N0005",
@@ -453,13 +453,13 @@
   "author": "braintrust",
   "to": "producer",
   "severity": "minor",
-  "status": "open",
+  "status": "closed",
   "evidence": "02_story/braintrust_C1.md",
   "reason": null,
-  "closed_by": null,
+  "closed_by": "producer",
   "target": "S13",
   "problem": "Option: drop scene M (Airbus wants a share), 36 s, to get back to 16 min.",
-  "resolution": null
+  "resolution": "Scene M kept. Franco, 2026-12-27: « Valider avec la scène M », to: « Valides-tu le script, avec la scène M et les 4 passages en 3D ? » (the recap question also named the hook)"
  },
  {
   "id": "N0034",
@@ -474,5 +474,33 @@
   "target": "script v2, 6 changed lines",
   "problem": "2 major (B09.01 GE's new engines said to lose money; B07.02 a paraphrase in quotation marks) and 4 minor.",
   "resolution": "All six applied; F081 added."
+ },
+ {
+  "id": "N0035",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "session C 1, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "hook",
+  "problem": "Franco, 2026-12-27: « Valider avec la scène M », to: « Valides-tu le script, avec la scène M et les 4 passages en 3D ? » (the recap question also named the hook)",
+  "resolution": "Hook text approved with the script."
+ },
+ {
+  "id": "N0036",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "session C 1, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "script v2",
+  "problem": "Franco, 2026-12-27: « Valider avec la scène M », to: « Valides-tu le script, avec la scène M et les 4 passages en 3D ? » (the recap question also named the hook)",
+  "resolution": "Script approved: scene M kept, four 3D passages (plane in pieces, blade, fan and chicken, engine opening). Voice may start. Not V3: he still validates the animatic."
  }
 ]
