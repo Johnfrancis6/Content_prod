@@ -69,3 +69,12 @@ Statut : **proposition, Franco n'a rien choisi**. La 010 est le capteur Sony. Ne
 | Costco, Rolex, Toys R Us, WeWork | 212 à 1 139 vues au mieux (hors une interview de très grosse chaîne) | écartés |
 
 Conclusion : chez les petites chaînes, « qui possède cette marque ? » marche mal en long, et la question « pourquoi personne ne peut copier… » dans la technologie marche mieux. Ordre proposé pour la 011 : 1. la Chine et Nvidia ; 2. les aimants chinois (terres rares) ; 3. Nintendo.
+
+## Vidéo 012 : Nintendo
+Franco, 27/12 : « Nintendo » (réponse à « quel sujet pour la 012 »). **Sujet choisi ; l'angle ci-dessous est une proposition, pas encore validée.** Aucune session ouverte.
+
+- Angle proposé : **la console la moins puissante gagne**. Question : pourquoi Nintendo gagne-t-il avec des machines plus faibles ? Titre de travail : *Nintendo Sells the Weaker Console. Why Does It Keep Winning?* (à varier : MarginStoryLab a un titre proche, D-103).
+- Preuves (27/12, API YouTube) : Strategy 101 (1 110 abonnés) 41 364, ×24 ; MarginStoryLab (72) 10 362, ×610 ; Game Bureau (82) 18 556, ×12 ; vidéo courte Rygy (21 700) 1 067 704, ×196 ; Nerdzynga (456) 388 347, ×1 097, « refuser la compétition ».
+- Écarté : « Nintendo a failli faire faillite » : 15 à 318 vues en long sur les résultats de cette recherche.
+- À surveiller : faits non vérifiés ; « keep winning » est faux pour la Wii U ; vendre à perte ou avec profit change selon la console ; Nintendo défend fortement ses droits : personnages, logos, musiques et images de jeux jamais repris, dessins à nous.
+- File : 010 → 011 → 012, deux vidéos à la fois au maximum.
