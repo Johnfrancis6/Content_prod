@@ -1,0 +1,129 @@
+# 009 — French text of the voice, one line per English line (from script_fr.md, script v2)
+<!-- `id` (tone · voice) text. Tones of script.json. Same words as script_fr.md, the text Franco reads, except the lines listed in 04_audio/fr/changes_fr.md; stage notes removed. Waiting for Franco's review: do not voice before (D-111). -->
+
+- `L01.01.01` (accroche) Cet avion a quatre ans. On le démonte pour ses pièces.
+- `L01.02.01` (ironie) Maintenant, regardez sous l'aile. Les moteurs comme celui-ci sont souvent vendus à perte, ou presque. Exprès.
+- `L01.02.02` (révélation) Et pourtant, en 2025, un fabricant de moteurs, GE, a fait près de neuf milliards de dollars de profit dans ce métier.
+- `L01.03.01` (question) Alors, pourquoi vendre un moteur d'avion à perte ?
+- `L01.03.02` (question) Comment cette perte devient-elle une fortune ? Et qui finit par payer ?
+- `L02.01.01` (calme) Tout commence avec un moteur fait pour être jeté. Le Viper était destiné à un drone-cible. Son plan de carrière : se faire tirer dessus.
+- `L02.01.02` (question) Puis quelqu'un l'a mis sur un avion d'affaires. Maintenant, il doit durer. Et il a sans cesse besoin de réparations. Alors, comment vendre un moteur pareil ?
+- `L02.01.03` (ironie · étudiant) Avant d'ouvrir le moteur, abonnez-vous, juste en dessous !
+- `L02.02.01` (calme) Pensez à votre voiture. Elle tombe en panne. Vous payez le garage. À chaque fois.
+- `L02.02.02` (question) Alors, qui passe une bonne journée quand votre voiture tombe en panne ?
+- `L02.02.03` (ironie) Pas vous.
+- `L02.02.04` (calme) Les moteurs pouvaient marcher de la même façon. Le propriétaire veut un moteur qui ne casse jamais. L'atelier, lui, vit de ceux qui cassent.
+- `L02.03.01` (calme) En 1962, son fabricant essaie autre chose. Il lui visse un compteur de taxi. Le client paie un prix fixe pour chaque heure de vol.
+- `L02.03.02` (calme) On rejoue la scène. Le moteur vole, le compteur tourne, le fabricant est payé. Le moteur casse, l'avion s'arrête, et le compteur aussi. Et la réparation ? C'est pour le fabricant.
+- `L02.03.03` (révélation) Même panne. Mais maintenant, elle fait mal à celui qui peut l'éviter. D'un coup, lui aussi veut un moteur qui dure.
+- `L02.03.04` (calme) Ils ont appelé ça « Power by the Hour ». Le client a moins de mauvaises surprises. Et le fabricant a mieux qu'une vente : il est payé pendant des années.
+- `L02.03.05` (question) Mais attendez. Pourquoi un moteur coûte-t-il si cher à entretenir ? Pour ça, il faut aller là où c'est le plus chaud.
+- `L03.01.01` (calme) Mettez un glaçon dans un four chaud. Revenez plus tard. C'est toujours un glaçon.
+- `L03.01.02` (calme) Voilà le travail de cette petite pale. Un moteur avale de l'air, le comprime et y met le feu. Le gaz brûlant s'échappe et pousse une roue de pales. Cette roue fait tourner le reste du moteur.
+- `L03.01.03` (calme) Et plus le gaz est chaud, moins on gaspille de carburant. Alors les ingénieurs ont monté le four, encore et encore. Aujourd'hui, la pale travaille deux cents degrés au-dessus du point où elle devrait fondre, dit Rolls-Royce.
+- `L03.01.04` (question) Alors, pourquoi n'est-ce pas une flaque ?
+- `L03.02.01` (calme) Premier truc. Vous connaissez ces magasins qui laissent la porte ouverte en été ? Un rideau d'air frais souffle dans l'entrée. La chaleur est juste là. Et presque toute reste dehors.
+- `L03.02.02` (calme) La pale fait pareil. Elle est creuse. De l'air plus frais, pris à l'avant du moteur, est poussé à l'intérieur, et il sort par des centaines de trous minuscules. Dehors, il s'étale en un film très mince.
+- `L03.02.03` (révélation) Donc le feu ne touche jamais tout à fait le métal. Il glisse sur un rideau d'air. Ajoutez une couche de céramique, comme un gant de cuisine, et le glaçon survit.
+- `L03.03.01` (tension) Mais il n'y a pas que la chaleur. La roue tourne à plus de douze mille tours par minute, et chaque pale est tirée vers l'extérieur par plus de douze tonnes. Imaginez un bus suspendu à un objet qui tient dans votre paume.
+- `L03.03.02` (calme) Prenez un morceau de sucre roux. Ce sont des milliers de petits cristaux collés. Tirez : il cède aux jointures. Le métal ordinaire est fait pareil. Chauffez-le, tirez dessus, et il s'étire lentement, jointure après jointure.
+- `L03.03.03` (question) Alors, comment se débarrasser des jointures faibles ? On supprime les jointures.
+- `L03.03.04` (calme) On fait pousser toute la pale en un seul cristal. On verse le métal dans un moule, et il durcit en partant du bas. Les cristaux montent, côte à côte. Puis ils arrivent à un minuscule tire-bouchon, si étroit qu'un seul passe. Celui-là remplit le reste du moule. Plus de jointures. La pale peut durer jusqu'à neuf fois plus longtemps qu'une pale faite de nombreux cristaux.
+- `L03.04.01` (ironie) Rolls-Royce a dit un jour qu'une pale comme ça vaut vingt fois son poids en argent. Et un moteur d'avion de ligne en a typiquement cent à deux cents.
+- `L03.04.02` (calme) Et un jour, même elles s'usent. Vous n'en trouverez pas à la quincaillerie.
+- `L03.04.03` (tension) Retenez ça, parce que ça vaut une fortune. Mais d'abord, une entreprise a promis un moteur à prix fixe, avant de savoir ce qu'il coûterait. Et c'était l'un des noms les plus célèbres du monde.
+- `L04.01.01` (calme) Imaginez un boulanger. Un énorme client entre et commande des centaines de gâteaux de mariage. Le boulanger dit oui. Il fixe le prix aujourd'hui. La recette, il la trouvera plus tard.
+- `L04.01.02` (ironie) Vous sentez venir le problème.
+- `L04.01.03` (calme) En 1968, ce boulanger, c'est Rolls-Royce. Il veut l'Amérique. Alors il signe avec Lockheed, pour un moteur géant qui n'existe pas encore.
+- `L04.01.04` (tension) Le prix est fixé. Trois cent cinquante mille livres pièce. En 1971, l'engagement est de cinq cent quarante moteurs, à l'heure, avec des pénalités de retard.
+- `L04.01.05` (question · un peu plus aiguë) « Et s'il vous coûte plus cher à fabriquer ? »
+- `L04.01.06` (ironie · un peu plus aiguë) « Pourquoi donc ? »
+- `L05.01.01` (calme) Parce que ce moteur est nouveau. Ses grandes pales avant ne sont pas en métal. Elles sont en fibre de carbone, et ça économise beaucoup de poids. Sur le papier, c'est brillant.
+- `L05.01.02` (tension) Mais les avions croisent des oiseaux. Alors, avant qu'un moteur transporte des passagers, on tire un poulet mort dedans, à grande vitesse.
+- `L05.01.03` (révélation) Mai 1970. La soufflante vole en éclats.
+- `L05.01.04` (calme) Le plan B, en titane, est plus lourd et coûte plus cher. Et ce n'est qu'un problème parmi d'autres.
+- `L05.01.05` (ironie) Mais le poulet n'a pas tué Rolls-Royce. Le poulet a juste fait une bosse.
+- `L05.01.06` (tension) Ce qui l'a tué, c'est le calcul.
+- `L06.01.01` (calme) Faites-le avec moi. Le boulanger a promis son gâteau à trois cent cinquante. Mais la recette est plus dure que prévu. En novembre 1970, on estime qu'un gâteau va lui coûter quatre cent dix. Alors, combien perd-il sur chacun ?
+- `L06.01.02` (calme) Soixante.
+- `L06.01.03` (calme) Trois mois plus tard, c'est environ quatre cent soixante. Il perd maintenant cent dix.
+- `L06.01.04` (ironie) Donc il devrait vendre plus de gâteaux, non ?
+- `L06.01.05` (révélation) Non ! Chaque gâteau vendu aggrave son cas. Remettez les zéros : cent dix mille livres sur chaque moteur. Fois cinq cent quarante moteurs. Environ soixante millions de livres.
+- `L06.01.06` (tension) Et ça, c'est une prévision, juste pour les fabriquer. Les coûts de lancement s'ajoutent, et ils sont plus gros : au moins cent soixante-dix millions.
+- `L06.02.01` (tension) Le 4 février 1971, le conseil de Rolls-Royce demande un administrateur judiciaire. C'est celui qui prend la main quand on ne peut plus continuer.
+- `L06.02.02` (révélation) Rolls-Royce. Le nom qu'on emploie pour dire « le meilleur ». Brisé par une commande dont il était fier.
+- `L06.02.03` (question) Donc, vendre à perte peut vous détruire. Alors, pourquoi les fabricants de moteurs le font-ils encore aujourd'hui ?
+- `L07.01.01` (calme) Voici le premier indice. En mai 1971, le gouvernement veut sauver le moteur. Lockheed accepte de payer environ cinquante millions de livres de plus au total, et abandonne les pénalités.
+- `L07.01.02` (calme) Ça aide. Ça ne bouche pas le trou. Mais quand le ministre fait ses comptes, il pose une chose de plus sur la balance.
+- `L07.01.03` (révélation) Les pièces de rechange.
+- `L07.02.01` (question) Combien vont-elles rapporter, demande quelqu'un. Le ministre refuse de le dire.
+- `L07.02.02` (calme · un peu plus aiguë) « On ne peut pas prévoir ce que rapporteront les pièces de rechange. »
+- `L07.02.03` (calme) L'argent arrive, explique-t-il, longtemps après l'investissement. Et c'est ça, le piège. On perd maintenant, on gagne plus tard. Rolls-Royce n'est pas arrivé jusqu'à « plus tard ».
+- `L07.02.04` (révélation) Voilà donc la moitié de la réponse. L'argent n'est pas dans la vente. Il est dans tout ce qui vient après.
+- `L07.02.05` (ironie) Toujours à bord ? Abonnez-vous, pour ne pas rater la prochaine.
+- `L07.02.06` (question) Mais comment transformer un accident en plan ?
+- `L08.01.01` (calme) Suivons un moteur. Premier jour. Il est livré au constructeur de l'avion, et il est souvent dans le rouge. Voici le patron de Safran, un fabricant français, qui en parle ouvertement :
+- `L08.01.02` (calme · un peu plus aiguë) « On fait ça à perte, et on ne fait de profit qu'au moment des visites en atelier. »
+- `L08.01.03` (calme) Une visite en atelier, c'est une grosse révision. C'est là qu'est l'argent. Et vous avez peut-être un objet pareil chez vous. Une imprimante pas chère. Et puis vous découvrez le prix de l'encre.
+- `L08.01.04` (tension) Mais une imprimante, ça se jette. Un moteur peut travailler des dizaines d'années, et il faut s'en occuper tout le temps.
+- `L08.02.01` (calme) Des années plus tard, donc, vient la première grande visite. Le moteur quitte l'aile, et on le démonte.
+- `L08.02.02` (calme) Ensuite, on contrôle les pièces. Les pièces usées partent. Mais certaines partent même si elles ont l'air parfaites. Elles ont une date de péremption, comme les yaourts. Après quinze à vingt mille vols, en général, dehors. Pour un avion court-courrier très actif, ça fait cinq à sept ans.
+- `L08.02.03` (ironie · un peu plus aiguë) « Mais il est encore bon ! »
+- `L08.02.04` (ironie) Non. Pas à dix mille mètres.
+- `L08.02.05` (calme) On remonte, on teste, et on envoie la facture. Pour un moteur d'Airbus A320 ancien, une révision complète dépasse facilement dix millions de dollars, dit un homme qui loue des moteurs. Et plus de la moitié du coût direct, ce sont des pièces et des matériaux, d'après un cabinet de conseil.
+- `L08.02.06` (question) Et qui vend les pièces neuves ?
+- `L08.02.07` (révélation) Souvent, ceux qui vous ont vendu le moteur à perte, ou presque.
+- `L08.03.01` (calme) Pas toujours. Il y a des ateliers indépendants et des pièces d'occasion. Et tout le monde ne paie pas à la visite. Beaucoup de compagnies signent tôt un contrat tout compris, ce qui laisse moins de place aux indépendants.
+- `L08.03.02` (calme) Ce contrat, vous le connaissez déjà. C'est le compteur de taxi de 1962. La compagnie paie chaque heure, et le fabricant s'occupe des réparations. Si elles coûtent moins que ce que rapporte le compteur, il garde la différence. En 2025, Rolls-Royce a facturé six milliards de livres d'heures de vol.
+- `L08.03.03` (calme) Et chez GE, pour un dollar de moteurs et d'équipements neufs vendus, il y a eu trois dollars de services.
+- `L08.03.04` (question) Alors, refaisons le calcul du boulanger. Disons qu'il perd toujours cent dix sur le gâteau de mariage. Mais maintenant, il fait aussi vos anniversaires, et il gagne dix sur chacun. Combien d'anniversaires avant d'être à zéro ?
+- `L08.03.05` (calme) Onze.
+- `L08.03.06` (révélation) Et à partir du douzième, il gagne de l'argent. C'est là que le compteur passe au vert.
+- `L08.03.07` (question) Alors, si c'est si bien, pourquoi tout le monde n'ouvre-t-il pas une boulangerie ?
+- `L09.01.01` (calme) Parce que d'abord, il faut survivre aux gâteaux de mariage.
+- `L09.01.02` (calme) Étape une, construire la boulangerie. Un nouveau moteur peut coûter plus de dix milliards de dollars à développer. Étape deux, vendre les gâteaux à perte, ou presque. Étape trois, attendre les anniversaires. Des années.
+- `L09.01.03` (calme) GE a environ cinquante mille moteurs dans le monde, avions à l'arrêt compris. Ça fait cinquante mille anniversaires dans le carnet. Commencez aujourd'hui, et vous en avez zéro. Que des gâteaux, aucun anniversaire.
+- `L09.01.04` (révélation) Donc la perte n'est pas seulement une façon d'entrer. C'est aussi un mur, pour celui qui vient après.
+- `L09.01.05` (calme) Pour les avions les plus courants, deux fabricants se partagent le marché : Pratt et Whitney et CFM, moitié GE, moitié Safran.
+- `L09.02.01` (calme) La Chine a construit son propre avion de ligne, le C919. Mais il ne vole qu'avec un moteur de CFM. En mai 2025, Washington a suspendu les licences. Ça a duré environ cinq semaines.
+- `L09.02.02` (calme) Alors la Chine fabrique le sien. Elle a montré une maquette en 2011, et espérait finir en 2016. Il n'est toujours pas approuvé. Une source parle de 2027 ou 2028.
+- `L09.02.03` (question) Vous vous souvenez du glaçon, du rideau d'air, du cristal unique ? Ce n'est que l'examen d'entrée. Ensuite viennent les années de gâteaux.
+- `L09.02.04` (tension) Le club a donc l'air intouchable. Sauf que parfois, la facture part dans l'autre sens.
+- `L10.01.01` (calme) Pensez à un assureur. Quand il fait beau, tout le monde paie et rien n'arrive. Puis une nuit, la grêle tombe sur toute la ville.
+- `L10.01.02` (calme) Un fabricant de moteurs payé à prix fixe par heure, c'est une sorte d'assureur. Disons que cent moteurs lui versent une pièce chacun, et qu'une réparation coûte vingt. Un seul casse ? Il paie vingt et garde quatre-vingts.
+- `L10.01.03` (question) Maintenant, dix cassent, avec le même problème. Combien doit-il ?
+- `L10.01.04` (révélation) Deux cents. Et il n'a toujours que cent.
+- `L10.02.01` (tension) En 2023, il grêle sur Pratt et Whitney. Certaines de ses pièces sont faites de poudre de métal pressée. Et une partie de cette poudre avait un défaut rare, du genre qui peut finir en fissure.
+- `L10.02.02` (calme) Un coup d'œil ne suffit pas. Il faut retirer les moteurs des avions, les ouvrir, et regarder.
+- `L10.02.03` (révélation) Six à sept cents moteurs, attendus en atelier d'ici 2026. La facture prévue ? Six à sept milliards de dollars.
+- `L10.02.04` (calme) Et cette fois, c'est le fabricant qui doit dédommager les compagnies. Ça dépasse le contrat à l'heure : le défaut est dans son propre métal. Mais la leçon est la même. Quand tout casse en même temps, c'est le fabricant qui paie.
+- `L10.02.05` (tension) Mais l'argent ne remet pas un avion en l'air. Pour ça, il faut un moteur. Et entre la mauvaise poudre, les moteurs qui s'usent trop tôt et les pièces qui manquent, il n'y en a pas assez.
+- `L11.01.01` (calme) Certains de ces moteurs peuvent passer deux à trois cents jours à l'atelier, dit une compagnie. Pendant ce temps, l'avion reste là. Une serre très chère.
+- `L11.01.02` (tension) Alors les compagnies louent. Deux cent mille dollars par mois, pour un seul moteur. Et sur certains de ces avions, rapporte un magazine spécialisé, les deux moteurs pouvaient valoir plus que l'avion entier, prêt à voler.
+- `L11.01.03` (calme) Comment deux pièces peuvent-elles valoir plus que le tout ? Parce que d'autres avions sont à l'arrêt et attendent des moteurs comme ces deux-là.
+- `L11.01.04` (question) Alors, que fait-on d'un avion pareil ?
+- `L11.01.05` (révélation) On le démonte.
+- `L11.01.06` (calme) Voilà le monde où est tombé notre avion de quatre ans. Les pièces de toutes sortes sont si rares qu'un avion presque neuf peut valoir plus en morceaux.
+- `L11.01.07` (ironie) Donc les deux moteurs vendus à perte, ou presque, peuvent finir par valoir plus que l'avion avec lequel ils sont arrivés.
+- `L11.01.08` (tension) Alors devinez qui est furieux.
+- `L12.01.01` (calme) Juin 2026, Rio. Les compagnies se réunissent, et le patron de leur association a un message pour les fabricants de moteurs :
+- `L12.01.02` (tension · un peu plus aiguë) « Arrêtez de nous plumer. »
+- `L12.01.03` (calme) Dans six grandes compagnies américaines, de 2019 à 2025, les heures de vol ont augmenté d'environ dix pour cent. Les dépenses de moteurs, d'environ soixante-huit. Les données ne disent pas pourquoi.
+- `L12.01.04` (question) Les fabricants ont-ils trop de pouvoir sur les prix ? Et profitent-ils de la pénurie pour facturer plus ? Quelqu'un pose la question au patron de United. C'est un client, donc il n'est pas neutre.
+- `L12.01.05` (ironie · un peu plus aiguë) « Oui et oui. »
+- `L12.01.06` (calme) Les fabricants voient ça autrement. Le patron de GE dit que les prix reflètent l'énorme investissement nécessaire.
+- `L12.01.07` (question) Alors, c'est du vol, ou une facture en retard ? Pendant qu'ils se disputent, quelqu'un d'autre veut une part du gâteau.
+- `L13.01.01` (calme) Juillet 2026. Airbus est payé quand il livre l'avion. Ensuite, il regarde le moteur rapporter pendant trente ou quarante ans. Et le patron de ses avions de ligne y voit, je cite :
+- `L13.01.02` (calme · un peu plus aiguë) « Probablement une occasion unique dans une vie de rééquilibrer le modèle économique. »
+- `L13.01.03` (ironie) En langage d'affaires, ça veut dire : pousse-toi, j'ai apporté une fourchette.
+- `L13.01.04` (tension) Et le groupe derrière Pratt et Whitney veut aussi un autre modèle, mais le sien. Il semble vouloir plus d'argent dès le départ.
+- `L13.01.05` (question) Donc le compteur ne commencera peut-être pas toujours dans le rouge. Aujourd'hui, c'est souvent le cas. Réglons l'addition.
+- `L14.01.01` (question) Pourquoi vendre un moteur d'avion à perte ?
+- `L14.01.02` (révélation) Parce que c'est comme ça qu'on installe son compteur sur l'aile. Ensuite, il tourne pendant des dizaines d'années, et il rembourse la perte, heure après heure, réparation après réparation.
+- `L14.01.03` (calme) Qui paie ? Les compagnies. Et quand la tempête arrive, le fabricant paie aussi. Et vous, dans votre billet ? Les compagnies doivent bien trouver cet argent quelque part. Mais rien de ce que nous avons lu ne prouve quelle part vient de vous.
+- `L14.01.04` (tension) En 1971, la perte n'était pas dans le plan, et elle a contribué à faire tomber Rolls-Royce, bien avant que l'argent puisse revenir. Aujourd'hui, la perte est dans le plan. Et l'attente aussi.
+- `L14.02.01` (calme) Et ce moteur, celui de 1971 ? Ils l'ont terminé. Il a volé. Et il est devenu le début de toute une famille, les Trent. La pale dans le four, le glaçon ? C'est un Trent.
+- `L14.02.02` (révélation) Alors, la prochaine fois que vous avez le hublot, regardez l'aile. Quelqu'un a peut-être perdu de l'argent pour mettre ce moteur là.
+- `L14.02.03` (ironie) Ne le plaignez pas. Le compteur tourne.
+- `L14.02.04` (question) Si vous dirigiez une compagnie aérienne, vous paieriez à l'heure, ou à la panne ? Dites-le-moi en commentaire.
+- `L14.02.05` (ironie) Ça vous a plu ? Cloche, like, partage !

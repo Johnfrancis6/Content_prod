@@ -293,13 +293,15 @@ NARRATOR (tension): But you can throw a printer away. An engine can work for dec
 > silence: 1.0
 > show: the Engine, in a hospital gown, is rolled in; it opens up, module after module, hanging in the air
 > beat L08.02.01: 3D passage, 4 s (D-136): the engine opens up
+> beat L08.02.03: mimed by a character of the workshop, invented (male line)
 > show: a fridge: a mechanic reads the date on a shining metal disc as if it were a yogurt, and throws it out; the Engine is hurt
 > show: the bill rolls out across the floor to the feet of an airline boss in black and white
 > sound: wheels, clicks, a fridge door, a very long receipt
 
 NARRATOR (calm): So, years later, comes the first big visit. The engine leaves the wing, and it's taken apart.
 NARRATOR (calm): Then you check the parts. The worn ones go. But some go even if they look perfect. They have an expiry date, like yogurt. After fifteen to twenty thousand flights, typically, out they go. On a busy short-haul jet, that's five to seven years [F058].
-NARRATOR (irony): "But it's still good!" No. Not at ten thousand metres.
+NARRATOR (irony): "But it's still good!"
+NARRATOR (irony): No. Not at ten thousand metres.
 NARRATOR (calm): You rebuild it, you test it, and you send the bill. For an older Airbus A320 engine, a full overhaul can easily pass ten million dollars, says a man who rents engines out [F031]. And more than half of the direct cost is parts and materials, one consultancy says [F060].
 NARRATOR (question, relaunch): And who sells the new parts?
 NARRATOR (reveal): Often, the same people who sold you the engine at a loss, or close to it [F079].

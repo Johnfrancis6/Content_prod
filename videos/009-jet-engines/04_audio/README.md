@@ -1,1 +1,1 @@
-Owner: A4 (wd-sound): `lines.json`, `blocks.json`. WAV files in Drive `audio/`.
+English voice of 009 (block C session 2): `make_voice.py` + `timing.txt` (pauses), takes by `system/sound/qwen_takes.py`, check and assembly by `final_voice.py`; `lines.json`, `blocks.json`, `words.json`. WAV files on Drive `04_audio/` (`media.json`). French voice: `fr/`, once Franco has reviewed the text (D-111).

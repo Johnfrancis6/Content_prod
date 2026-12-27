@@ -1,6 +1,6 @@
 {
  "video": "009-jet-engines",
- "version": 6,
+ "version": 7,
  "locked": false,
  "sections": [
   {
@@ -1403,6 +1403,10 @@
       {
        "line": "L08.02.01",
        "action": "3D passage, 4 s (D-136): the engine opens up"
+      },
+      {
+       "line": "L08.02.03",
+       "action": "mimed by a character of the workshop, invented (male line)"
       }
      ],
      "lines": [
@@ -1436,13 +1440,24 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "\"But it's still good!\" No. Not at ten thousand metres.",
+       "text": "\"But it's still good!\"",
        "facts": [],
        "keywords": [],
-       "words": 10
+       "words": 4
       },
       {
        "id": "L08.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "No. Not at ten thousand metres.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L08.02.05",
        "speaker": "NARRATOR",
        "tone": "calm",
        "thought": false,
@@ -1456,7 +1471,7 @@
        "words": 48
       },
       {
-       "id": "L08.02.05",
+       "id": "L08.02.06",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
@@ -1467,7 +1482,7 @@
        "words": 6
       },
       {
-       "id": "L08.02.06",
+       "id": "L08.02.07",
        "speaker": "NARRATOR",
        "tone": "reveal",
        "thought": false,
