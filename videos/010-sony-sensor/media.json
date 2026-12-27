@@ -1,5 +1,47 @@
 [
  {
+  "path": "00_PUBLISH/010-sony-sensor_final.mp4",
+  "sha256": "40e071ad8079d2511eb6c5d32fa38422f868298c14a94fe05c57148d62b84945",
+  "drive_id": "1OrJaBACEmg1ooiPqml6M9vNZPwWKoSBG",
+  "added": "2026-12-27",
+  "by": "agent, code of the repository"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.m4a",
+  "sha256": "a763f349a9a208c6e0807830adffe4e90d69a3a04f636615b28343e11f109f40",
+  "drive_id": "17Y6m_tBADYy7PUeqt-OMGcfdBYmI2J-X",
+  "added": "2026-12-27",
+  "by": "final_mix.py"
+ },
+ {
+  "path": "00_PUBLISH/audio_fr.wav",
+  "sha256": "71d1d642d895889ecd4a6ce027495e0c503eaba14e4296f4c485d1410087ac30",
+  "drive_id": "132GXisxAoAoCv-NcRiMBuyK3x1oKuHCz",
+  "added": "2026-12-27",
+  "by": "final_mix.py"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_1_NOT_APPLES.png",
+  "sha256": "c3b4e7738ff7c97485797de004b3f3f4fe1394352bdc5e514693ccf08f4c2a86",
+  "drive_id": "1Pa2R1Erj_28Fh4ZxUGvYAf23Fycr6CHq",
+  "added": "2026-12-27",
+  "by": "passages.py, titles.sh (code)"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_2_THEY_NEED_THIS.png",
+  "sha256": "7443dd75de49cb1abb48ecaf444ab8174f2de1f4297a786760831a385c11d553",
+  "drive_id": "16kHV9JotI5DVvnf9Np60w5fHkZSi_alj",
+  "added": "2026-12-27",
+  "by": "passages.py, titles.sh (code)"
+ },
+ {
+  "path": "00_PUBLISH/thumbnail_3_39M_3M.png",
+  "sha256": "8aed7d250e5ba8c9cbbd799bee65fe79b4d30b4bf3ce2818f65660b70a41721d",
+  "drive_id": "17B5uW2qMLYzJ2NnLDMa43rs0sE5teP1e",
+  "added": "2026-12-27",
+  "by": "passages.py, titles.sh (code)"
+ },
+ {
   "path": "04_audio/blocks/B01.01.wav",
   "sha256": "7cecb6a20b547884a19a021392da3e64c09dd96568c968d4793a02126975c645",
   "drive_id": "1Q-2r3CBiaTVYhrhZHyYKs1I-k1pH4Aq4",
@@ -159,6 +201,818 @@
   "drive_id": "1iCSJCWc3wHSEU7k3JJZG7QSDzHRNX0bW",
   "added": "2026-12-27",
   "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235, 1237, 1239, final_voice.py"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L01.01.01.wav",
+  "sha256": "5a4d8eba1134beafaf5f2899d08ec851845dca8f9aee3d0eefb20164d02fa7ab",
+  "drive_id": "1N5DhpBiPVQ5qDaHQ0c5P0O6Uw07Ib_sf",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L01.01.02.wav",
+  "sha256": "c912e0a945b5acb885839d2e74ad4960b3f1088ecd752bbc89fbf74d4d0b4cf9",
+  "drive_id": "10ummNSfJyAJdARXcxx744HcWtjG5L-iH",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L01.02.01.wav",
+  "sha256": "c0fd495eb9de9a7d8093a799dc69c8a7d7fb0232c20db496ca828cfb27c31acd",
+  "drive_id": "1WdTXj6qg4AaMyakiHNccmu_aClfXoqwr",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L01.02.02.wav",
+  "sha256": "3cc5d9ae442c131bb91d012ba12781c8f5dba82a18f7a52472936089005cb905",
+  "drive_id": "1XYPoDJ2zJkKyVy-Oj4sSo-8vxfwbx5y2",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L01.03.01.wav",
+  "sha256": "49977a583812186286bd9c984c2c5a93fc6580339195264db63e9aad4d9383f1",
+  "drive_id": "10zm_93-NpYdPsEEy3tTimJ2u8551TCo_",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L01.03.02.wav",
+  "sha256": "2d0945c4addbf4beb3c1e3592e6d08f595ff758204f8e274f18116b120a2a4f4",
+  "drive_id": "1RkO0ofwruqYGTYCyM4PEs7azxWoF16X5",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.01.01.wav",
+  "sha256": "ed426125e3048c25f7ef29be915a2f243d64c58dcd8842380ffb3a09cd8b5ad7",
+  "drive_id": "1A2yxT7RkKy9WO8S8hCvr8ybbL4t_woJl",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.01.02.wav",
+  "sha256": "953c3ef2039f2dc0e6a976088ffcb66882323457041e62295b393a4a9c9db4cd",
+  "drive_id": "11r3ksylLlwvY31H85YYkh2xXV_E5HvXS",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.01.03.wav",
+  "sha256": "3e11cc53c6faa042d950a1c7bbcbf1f0df857c45a42e222e8092940dec705b14",
+  "drive_id": "1L7swGG05TD9Q5nUi6T2fwWqBjAzNewtz",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.02.01.wav",
+  "sha256": "d8bbc93b8d12974de11b455ffb3615b6a63e26cebbe44c9d02ccd4401a970712",
+  "drive_id": "1r0mJvZPf_pxi5pbUC6HunQvZ4K8jRvDK",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.02.02.wav",
+  "sha256": "3a171c7b15de69c708ed4caa29266997b3e9db9cec9e862e64d01580e860d10c",
+  "drive_id": "1w20GtwKWdUmXQyduBs51elr5TDPnD9ux",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.02.03.wav",
+  "sha256": "d42d74f9027136b18c86777c9aa1f3028c69ec4d7f3e6520258ec613bf3ebbcc",
+  "drive_id": "1675JbcR4GpdR9OLhEDlTH9FYl9cZV8oL",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.02.04.wav",
+  "sha256": "92c70fe619df08e8f9ac07711c1f2c5a8497fe1a4315b67e421594c9b7520b95",
+  "drive_id": "1k5-Jn8mNIuiBIgqNvYYWAyYzrErCDpiP",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.03.01.wav",
+  "sha256": "04b6f1750f456743bbda4ce8a34f206077c20e7d17e0b1260fbeb4d1779e9816",
+  "drive_id": "1bxjQ1vb7UrO2L0nNG9u6GYsqYeqNfCTv",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.03.02.wav",
+  "sha256": "88dab4e82f5c420b9fc75e249e7d02f94cebbd79f25c503d3de681ef4ea687e2",
+  "drive_id": "1xUQ4qfhRYEZi-KyPeT3ElwV7vqxoZFfY",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.03.03.wav",
+  "sha256": "bd22e656d8992700b394fdf1fa8f18ba9a6bb777b68cd6a32a62a49f7d109fda",
+  "drive_id": "1WUJX_0lwHJT3RjXsgPjNuq3Kdx3BNdcs",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.03.04.wav",
+  "sha256": "22c2287ebceffd802db0a223cf24f181f30f4a7a7c6a658e8ed3e9d2e510bdc4",
+  "drive_id": "1-4vtA4LKTr05PSJjMB2djOj56JLEIlIx",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.03.05.wav",
+  "sha256": "37b2f28e8af13c6c966727d48440547aba1f59f26e4d822163f9d87e2ef9ca3f",
+  "drive_id": "16tvPZqxJmND0nVkRv0XzHUZSctaEGogK",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.03.06.wav",
+  "sha256": "b4c9f3fcf6da4f6be59f89a82589ee3f031958a98b37b5495f571e509888104e",
+  "drive_id": "1NLjNTeHK9XioyQ3aMnyujvQ5uii2bCOv",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L02.03.07.wav",
+  "sha256": "6c386c0f6b67ed57e5c1e2e3e84a32cea5ad7258733c90567c786f1df0701805",
+  "drive_id": "1cJOCrhLpuzAOyzFCD3SwMS8QXVz1vc-J",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.01.01.wav",
+  "sha256": "8bed5986ed00da35229af19152cbd78fd5cd7f1f0b61b4b7ea06a4038b5e5b0b",
+  "drive_id": "1VqqDKA1-7PuHNef_jX7JgDPH81mVRO0o",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.01.02.wav",
+  "sha256": "e1a3b2230f3f2693e6159fd4c354b85d9051e2ad0058ec34a518835a12935f43",
+  "drive_id": "1ptqPi7saiZzXwlR8ZD3ZlVtL8p4YdaXn",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.01.03.wav",
+  "sha256": "f080edb47bff14cce3d90a91a9b7cec0b9b793bb5e680aaf0c66b82885ba5fb8",
+  "drive_id": "1IHaJdwZ4cjr_Ysy5iSvCLM2y-mY6o_Q7",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.01.04.wav",
+  "sha256": "450a38fecefbccb65aad6817f5c43e9d8e05350a63d352e41e655ba56c5dec94",
+  "drive_id": "17BIffWXTBYGzXKjbS3_9wANpYbDC4Yb6",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.01.05.wav",
+  "sha256": "b77902673f6d7c7ff9b45ec2795335a6be132ad5bdbbd6debebb9dc8c90e8041",
+  "drive_id": "1Hknoy4aFdWbvtIK7gnLVb3o2sVYMHgI3",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.02.01.wav",
+  "sha256": "8678c5b2876b5abf5204c65e249077e7386ae32197c48eeee683ae08641a9c09",
+  "drive_id": "1hk4Txz1pJI6QHMKNwpp9ABvEn0v2ZMtf",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.02.02.wav",
+  "sha256": "e38c8ed99908df021584e4fa155bd6413a886539a13f98e858223e131f8addf7",
+  "drive_id": "10JGlDlR7cXVzk7DHO_tF_I7MSXMkHcKZ",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.02.03.wav",
+  "sha256": "5e156aff4db77ca291cbf0e0213d1413ba6c95938393ebb201bcf260cf999922",
+  "drive_id": "1-g-DUaYdpNhcM4xrm_EJhoNXRRgfvr2x",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.02.04.wav",
+  "sha256": "7cfce70cac0393fadb49169c5963b1bbc78acdc94864f776cda31dab22a70d0a",
+  "drive_id": "1_iKhss1GgoNlve0ousuei2v7LhLuA9B4",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L03.02.05.wav",
+  "sha256": "40d638c6cdefda7e64ae549e148e9e5729cb2ee90dc726efbd19b26ca9c25fe9",
+  "drive_id": "1Nez0XE5piq7Lonxy3Ssa5nf1WOgGJFiE",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L04.01.01.wav",
+  "sha256": "0e5fe377bb770bbfacd7a1ea632823e2f2ab7e208e2f61ba15835715f050c7f1",
+  "drive_id": "1wv-k7am5yrpkdHRAFLAa7jCFSi1f5-v-",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L04.01.02.wav",
+  "sha256": "87502fd4acb3d0b5fc80c219dd2f8b1c283cb6f8c441dc7029e9ee3fc39f5daf",
+  "drive_id": "1QokUz6V8_0rog0VbE9NUfpggQwqOnBDe",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L04.01.03.wav",
+  "sha256": "f4fac271c1980d8d6aae39af3224c2d36bfbd032d962387d4c751a39249290c0",
+  "drive_id": "1qN6m_y-w1RGrRW-P11MvcI2ufLVhaDsg",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L04.01.04.wav",
+  "sha256": "c6b0b8973c6d51702e035bfa9e5b82d3e672f9a8136201e564f56ed95a252e68",
+  "drive_id": "1IX3bFKutRlF4c1lWsuok99bzsu2-abJx",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L04.01.05.wav",
+  "sha256": "d6937b06dad323aa1dd32a4181530c4bfc0451ca3d56b4bd4384555d7e84e452",
+  "drive_id": "13YsU-bnJ9czgOFHGKzLvkeQQv2LJdg0q",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.01.01.wav",
+  "sha256": "c89a9505aabb2779870970ded6db9618885cc8950e40e22cbc15e0825da8969f",
+  "drive_id": "1g6ba7DF1WHmdMF9-K2rgb_3vSu1c6cyi",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.01.02.wav",
+  "sha256": "a4a5ad52f35795d671797e1cbb7231a1a9e0d3f328c7917f00a8eeee3235d435",
+  "drive_id": "1Lb9ZeY23S5miQQtlUsqtQf-Gc52P8XTi",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.01.03.wav",
+  "sha256": "d42a6a7d439ba94ab35c671597d26f9a50f86a3f89852631e6cfd2b7c0977c89",
+  "drive_id": "1nbFh2UTC7x8oWObxl5HszrwnzOAWQ0rT",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.01.04.wav",
+  "sha256": "5cdd858d4e8dde34a4af3a25012c4bc2c043f0ed29966cf1eb3050e0c0beb483",
+  "drive_id": "1HwqPQYn0paZ5QS0e0-PmQ541movW_Tza",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.01.05.wav",
+  "sha256": "e6d2609931fa864e9f9749154dd1c8eeab18e14e87882d8f87dfbe10896f7f29",
+  "drive_id": "1jyw54lCjqYUmRJhNRqfdlf_l0q3-Zi7Q",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.01.06.wav",
+  "sha256": "eb5f88c272429bfeaf76d2a5b2606c5b581a71df905efa9cccdd58e0ae135329",
+  "drive_id": "1zdKR_myPjSSBdcNjsUhCakPYw5v6lpQT",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.01.07.wav",
+  "sha256": "416ead706b969b7f830d87592a0cd8da4d4033e15949cf3dec26c7777a371851",
+  "drive_id": "1yqRq4LQLL1nE9JIbz3CDZk35waKhwvFq",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.02.01.wav",
+  "sha256": "890287dcdc550957029743d8d3bd29c822e736db763a62d2e31e6626dc88c50d",
+  "drive_id": "1kbSJV2YaBTK9_GvN27xk4PugWWWhFbv-",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.02.02.wav",
+  "sha256": "c52ed2b98cb59fb9e9898ab2d4a1a9dcb4680c051a52ca16bfe020d5414cc27d",
+  "drive_id": "1hP88OzL50tONEOLF4n019iEiDTv6-VKf",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.02.03.wav",
+  "sha256": "7edc3251d6e4b46771b78812ff67fcf01e5629ff18758a75a15ca1d08be3b59a",
+  "drive_id": "1U2MIUi2dnedJ9QXJQBfK3-Dier0ERaug",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.02.04.wav",
+  "sha256": "81b12d71266cd7c5393dfcbf91da08e474a57e0105a712d6206e1ae78209dc8a",
+  "drive_id": "1bK7KnK9mhcUdKxqAb421tYqvnP-5Q2Gb",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.03.01.wav",
+  "sha256": "06f4a10405ec7e9a34d70c8046a528f63e29c2aca4c5642fc271dcbf66520bd1",
+  "drive_id": "1DdEOM3004J6twwsqLKYvqaC0Jkl14l49",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.03.02.wav",
+  "sha256": "4c5e3e6b683233a52a5d6a9abe7014c45eb97509260d29b444ec5cd8f82fcce2",
+  "drive_id": "1TA3iUlstvFopu-Ov9oPrdKbfR-oYpHpC",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.03.03.wav",
+  "sha256": "e68f3742d957430b395e07347ebf6d6f4d505b5248bb81e4772fde3effbbcbc2",
+  "drive_id": "1UdwmuvDXvYynOCGDVZ9gbpthwe4PbZpq",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.03.04.wav",
+  "sha256": "02d9b2cfbc25a56d4f06673a055b8967b3dfbcfe3803611cbc5c74bf43c2c918",
+  "drive_id": "19j8By9D1goFi6Xfr9QoY9jOLZLhXaJXV",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.03.05.wav",
+  "sha256": "32b71be1a66f147f0d2064b5cce25f6836973fc9ff88790061c03e472d732492",
+  "drive_id": "17lekdszc1eeRAF-SER5Iql8hx0qtg_Um",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.03.06.wav",
+  "sha256": "8735195857ec11824972d676fe05dcc7ad1dafdfec5434fab13ba68a2f67c2f9",
+  "drive_id": "1ya2SXCRpLd3d9X1R0Zv4E0Ph5x2tGDeD",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L05.03.07.wav",
+  "sha256": "208cb263428349cf9665ef3dc8e9c174b3c7137fb4539fe494f8c8f188b61c92",
+  "drive_id": "1VdECt87-2lBVRMOQXs4jR58MUj4jOpSw",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.01.01.wav",
+  "sha256": "5566efcfcc2de73b2f61dd4ce9228e30f1dfc6a3340a854e8da257766b9337ca",
+  "drive_id": "1hZVMuXcdSuHFqIaX4hqNbbF9HMZWV84H",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.01.02.wav",
+  "sha256": "b5403d126f8cbcac78c8ee1dad830c5f02c7fb1f0d52c85d77751431cb16e82c",
+  "drive_id": "1YcOvRr-IsUm-ozJIIJIBqO8bITcmk4E5",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.01.03.wav",
+  "sha256": "e0dddbaf9cbe1c90d7c6eb587503415265f256f7ba7a93f15efd9ba9a7919d7d",
+  "drive_id": "1JLhIwZtnlYDvFMlnTDD5TRcc0X7x25s2",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.01.04.wav",
+  "sha256": "daf8ce2d6cafc5cf9eb06f134ec16c81ec0a4c2c9ed2766837d0b414484bae73",
+  "drive_id": "1PK_8Y8HYg1iPrepBqJR4huw-GjSPedcb",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.01.05.wav",
+  "sha256": "8c9741bfedc2526dff6a8bce7e32a0f7c063c64c1cf84b6ff9512bd3d698a9ad",
+  "drive_id": "1HKZoOt0J-J3QFIAlLOZXKr5nZJNn94UB",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.02.01.wav",
+  "sha256": "60470f061c1e86e230847af1fa026a5384c710a01d3e8ecb3a2a7794436f1c51",
+  "drive_id": "1v8GmvITHCY5GJwTxpL8wAk3NhmbKntRv",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.02.02.wav",
+  "sha256": "b1aefc2dba39ce48dc1fe4db5e0fe01e8407a5dd03993b56fbd3bef2de60e47c",
+  "drive_id": "1nNtBbjx19QFq9nRYfCZVMLA_tElVfd9k",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.02.03.wav",
+  "sha256": "b97a5a64f3df835bbc727e10c074fb331cfa566ca7d4a52f5d9c00228876dce9",
+  "drive_id": "1TJ3hhMNiZj4y4j0wDn6sY5t2NRtUxrjr",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.02.04.wav",
+  "sha256": "65cbdc1013fc7c0bf13d6f5afc0612bca7e9713ad311beeab7b7128fa8260b86",
+  "drive_id": "1vb2LfzwmCpS895BNOiN9q10AtzN3ho0k",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.03.01.wav",
+  "sha256": "ae47f4da48a887e532df9ecc479395953969b8a079058788538a598a16deb9af",
+  "drive_id": "1WRvf_YpRCdjDVGOZ_WBhZLbNM2RvDWxh",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.03.02.wav",
+  "sha256": "a06034c508be3f83b7835fe0cdb34734a38da8b410aa26dfbd265cc51779f696",
+  "drive_id": "1Q8UvynwLkjZy8P0km99Zo7lac_loqKSo",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.03.03.wav",
+  "sha256": "c4c660dad25614fcdbb33c2d05e7ce7a9acd6b237c635f2a16e6346bb805c1c5",
+  "drive_id": "1pNLD4rKXpFKCKhfS-cYRNeTRxymiys3C",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.03.04.wav",
+  "sha256": "c8119eeeb9cfc18ec1d400af96bba99eaf437516ccd20163f551982fdfb5b7d6",
+  "drive_id": "18nu4xKcStOh-8hcNOtgdGYkYaYQ0WcNa",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L06.03.05.wav",
+  "sha256": "2447550ed79d95a08873f5f8b1cb628089ed07811fa3fe13b42c52ac3067fddf",
+  "drive_id": "17ZTjVBMHuZGcyUKysVO14Xewbx6dToId",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.01.01.wav",
+  "sha256": "bb58999f3eef88f0c78b0aa90e2dd04dfe234bb9e9f0ab3ffde952297027a510",
+  "drive_id": "18juNctUdFn7JGjOCnaYrBRS21ylgykxU",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.01.02.wav",
+  "sha256": "aad641a7acbbc3573fc0de2890b87d57632218e8d23f22c7297bf71541fb76d4",
+  "drive_id": "1-p99POXjPifjb2U9KlBbCYVteZW8nxhH",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.01.03.wav",
+  "sha256": "394d5951b14a36ce2920572661ce26538e43a92a503f757df49e4e6f8e82d18b",
+  "drive_id": "19aczMXGcO7BK1J4584HOUpCA4BlQeJZ9",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.01.04.wav",
+  "sha256": "8e92cfd21b63af87ee30e8844d0e4b847335e1470a38698e0e5e78ef3c7112c7",
+  "drive_id": "1C3iDfwm9yW-Augbuaw8UHOP7S-oyNUay",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.02.01.wav",
+  "sha256": "b07fbc5d7a1661f305c091d117eb69dac143122614bcc2ccbea8de766d4d0fb1",
+  "drive_id": "1SAD9iMUntHaROagYHl9jeDs4M3OdlHA1",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.02.02.wav",
+  "sha256": "478899bd21ff8b000db4a5c6cf9bbd12cd6806d77f910afb19f6195497ebeb01",
+  "drive_id": "119MY8NK7xtxQ6_QWDyLyNtRu0DRDbCEd",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.02.03.wav",
+  "sha256": "66cc0f16109056983c3a5b16ae2e5fc6b8c8da6113914dfadf2501ed6ccea79c",
+  "drive_id": "1UIzch7yvvERfr7x4-bBpJUDCzVQPeFlG",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.02.04.wav",
+  "sha256": "5095853b97efd27545aed3e178aa1ce79e0db3840d98f973029b48694971ac26",
+  "drive_id": "1z166LJ-FRyEYN_-oZ00JNjYtVf20uYM1",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L07.02.05.wav",
+  "sha256": "4ef3c7342237b492a58012e99b20b7c4fa7d07e5a4a63dad662d05480be030ee",
+  "drive_id": "1LoNMNhdfQWce4Drjyle1Gad03VL_dlrr",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.01.01.wav",
+  "sha256": "f7fcffb6b116cf4a60bfa95ff1bb35700485d1cd15df8be747e9aa551bf2bd43",
+  "drive_id": "1h0RtUw6O4p_ed2js-8yWt2vjDjvkKzO4",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.01.02.wav",
+  "sha256": "2134797c7ba9825d9d9e322c8ce75b0389aa64a9780e9f01a23af0011c377bd5",
+  "drive_id": "1Ug71HXPeo55dahw2Q_byoqadb2cN2aeY",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.01.03.wav",
+  "sha256": "6b33ffc0bddc8d8940221ff9c6a0f7accb2da8cff43aaa214269c92770e41708",
+  "drive_id": "1dNXtSXYKwNrFrTrPFN5VhenwEYt_hiVp",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.01.04.wav",
+  "sha256": "5ad6e50adfc6d735736efd31f2d40250b0955634f6a8a38962590929836e04bb",
+  "drive_id": "1NO1EiArMbmTWZw64H-aWN4uRAnooEbcx",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.01.05.wav",
+  "sha256": "7c67fa82daa32dfc625c65ef0db18ce14cfef6d05ed89247b8bb59719b6f8987",
+  "drive_id": "1j10H92kHuoZ4CoQcCBQItcV8zDlP1MuO",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.01.06.wav",
+  "sha256": "609907ac721657983fbba41f26b718173bde8bcbe6697037832f156b7b047fa8",
+  "drive_id": "15qf_JL3coml4ygD7D_wiawSBpi1QytUA",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.02.01.wav",
+  "sha256": "d443f573f2adea481463e0e5b1dcd217d7c018f628d5b5cfa5d33a3199cf6417",
+  "drive_id": "12WBDXGiTKFQp0wK7JFXHeLTXTJO4mI4_",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.02.02.wav",
+  "sha256": "741a9d681ee50e47d1925ce61272b6eff6b6d373b9bc30ec76b733704ef3de68",
+  "drive_id": "1FSL2YQnORNF8K7g00_YMHNovcDLRHe2h",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.02.03.wav",
+  "sha256": "a01c2dbce6d0a6804586f03046917dab8dabdf5e4c68883d74a09149b2d97afd",
+  "drive_id": "1UZPt1JG79F5JgAGrAVQ46BDMm5X9VzR9",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L08.02.04.wav",
+  "sha256": "00db03eb205490827aa0fb21d6058d32e6130d1dbc1d846f26857d1c012020f2",
+  "drive_id": "1-EO8W64Pn-5PTyFWDJ9-XGvAbDI1Ih5f",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.01.01.wav",
+  "sha256": "8bc74bb736df6140d4438ece40281edd219e424a16d975373de44093ecce9021",
+  "drive_id": "1vMLAcX-f1N-nRMOdfRK3jzB7ttvG24qo",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.01.02.wav",
+  "sha256": "678ac8c36ee623bdfac33d8bac755bd1bcc15450bcbfd8329b07ae0325e76330",
+  "drive_id": "1zKUkrS-1jNohutjq3HbTcv08-wPcKt_Z",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.01.03.wav",
+  "sha256": "1048737bc6e38ec5bf0c8bf421b792f1bb4a0c8517f2cd492de80434f5a45d34",
+  "drive_id": "1QZljrPgZ8a9AS4dkgcevRuY2qd7EQWEE",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.01.04.wav",
+  "sha256": "2771cd6d5bf02a776666caa387e67f4fe6681765fa3f0d702c588aee56256d0f",
+  "drive_id": "1Ikq_bwd5-pVl8VY1eDUnSkcyJMXFFw91",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.01.05.wav",
+  "sha256": "fb1cc04ba7f86d68402f1aaf9b24e559cdf6067c4095aa01d38c047c5cfcdd86",
+  "drive_id": "1mTCjPyZLmyK6xuD4ZPZEIPixZrfe02ef",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.02.01.wav",
+  "sha256": "68c1aa35649c2b220ec09345c21fad440d488f20bcea66bf0bf53fdefccc8346",
+  "drive_id": "1b6O4eJ5xE_egsax8no7tAnKC7xTXu7LY",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.02.02.wav",
+  "sha256": "3ed07097a1056893787bad524e4b9b2c90add7a8651ce2be89eab7d6959c84bc",
+  "drive_id": "16UBvbHg8GSAPUjLOnof_3FJwYRS1yVvK",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.02.03.wav",
+  "sha256": "e7ec02f9aaf8c731d08bdbe2e7a30b9cd4b1fa25470e569ed3aff11e76acf01b",
+  "drive_id": "1q65xtITHVXwnIrCPqCv74tPNQRyVlrQs",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L09.02.04.wav",
+  "sha256": "b9a511cdd76bec0e82b262ac0cfaf82b16bd6048fad74950a8c57e784eff0d51",
+  "drive_id": "13FxBKa9fk1hI6JZdfU6lTxx-yhH2Pwow",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.01.01.wav",
+  "sha256": "d15f308c05c9999f8bffbb999bda62c61ef440fce4499f7635af7797bb3a3dd5",
+  "drive_id": "1sk2sXBvO3ZO4fJ2aQzeS8YWtcx84oCP7",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.01.02.wav",
+  "sha256": "0884e69ca01f75006f8b4d2b4d66936a19b554798249bc4ae28610beba359ff1",
+  "drive_id": "1pXK6sdLjI1YgpF8yB6HMvUrv_fQQ7_1W",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.01.03.wav",
+  "sha256": "9bf47e9ea4770ecc3347cfbc72b68a10b8e36eb6c372f57a11a50c39a9037148",
+  "drive_id": "1WqMB-LfH-EZLNY4FhtaIyaLopb_xCjKP",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.01.04.wav",
+  "sha256": "8fe3a1972ecf8cc31d0830569cb27ee08338a6c4a4b0482c341a709341c0630f",
+  "drive_id": "1A-dJlgg-xUOWhfAbGMGN1kzcJx4iklTy",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.01.05.wav",
+  "sha256": "0c8d562cb68c888d7452f0e7276a56a0e78395d9514e5f6b74fe2f6499354d40",
+  "drive_id": "105xFNH9Nqbtw8J2-bMeimUX-erUhFlX0",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.02.01.wav",
+  "sha256": "37a4dc6e079c4ec13f3c0a1e5067abea97975a9825da3619dfb00c37c80693ab",
+  "drive_id": "1jyY36xwcTGPW3HPX8w5JH6b7rIDPQ6KH",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.02.02.wav",
+  "sha256": "024ddf5f8d3f7039ddbe3a604c4ecdc9f1e9b62f79727c1b2dc522fc7b85a9db",
+  "drive_id": "1fGd3rfaFJH4Rx9RAa5wSUxnkGbQKI14e",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.02.03.wav",
+  "sha256": "e8eceb7853989727cab883d242748b486056e46be5433380699eab2a48ab9a53",
+  "drive_id": "1pkUPijVyh96gpP0mTYLT1BDx9jNgUqY-",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.02.04.wav",
+  "sha256": "320e9d8d37487884bb7ea07659e0b9a0b955973a6ef218b54970332d7d3de96f",
+  "drive_id": "1uE86_cYt8viMvQnEZV_ns8M-X9JnGtg6",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1235/L10.02.05.wav",
+  "sha256": "11b68c52ec4614892a5a3272010d396f68c107f47c495cb6cabbe8685f772a47",
+  "drive_id": "1w7aM56YUMSUO6gxBbkm1wGLqGHHjmOMN",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L05.01.02.wav",
+  "sha256": "e7af8c8b5dddbf84dfdd7c041106bb6c868982033f5e55cad1cdbc3270ea9c4d",
+  "drive_id": "1LZmoZoPVcWVmW_Mk_hQ7cS6Qh4tH6HnB",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L05.01.03.wav",
+  "sha256": "1b1531168268604738340588319c785e6950e31e50c0429906f356cb6b0ce171",
+  "drive_id": "1kwZJ6RBBO8ATSV7PSDZhKSidFreATk3W",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L05.03.04.wav",
+  "sha256": "c9001ab80a8540dbca097b11411bbcd41bb59527872dfb29d39c84daa1bc69ea",
+  "drive_id": "12j94xpXAXXVGmlTKpI8JjZ_jQo3wkgej",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L07.02.03.wav",
+  "sha256": "c4ebd46e7e9654f2e36dd887804b16ab883dbe395009e7fde24d71ed88601017",
+  "drive_id": "1PcAl5eEbjt8WrcIQrwfzbYMGFYqsnIke",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L07.02.05.wav",
+  "sha256": "a0211e3b274809f930a19d88ddcbdf43c3383bf33dc85deb93769ed5aea8d98f",
+  "drive_id": "1ellAVCxTdvWLEEpif3JRBc8VKxsDj5Uk",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L08.01.03.wav",
+  "sha256": "f665c8876c443baef1abb692ffe114a10cb831249422f777d637182e34859c37",
+  "drive_id": "1_HqGtDvWol-6g-g-gZVLm2-G2YCf8aen",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L09.01.04.wav",
+  "sha256": "313d0332167a0b544a615865f3fed3d7c0a1a879f6c0b69231550696d66f90ee",
+  "drive_id": "1UUpaPL664eMEbITWD_a1YYXdp8rf0s5N",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L09.02.04.wav",
+  "sha256": "68b24fc7b6d933e286823f41abd23c0fe5f2bd626449b10e78c7a379493ab98c",
+  "drive_id": "1iMNj4W_mH8OhkHXwsL9VTVv3yYQFlvU-",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L10.01.04.wav",
+  "sha256": "4c2daf0bfab5bd3a46de516bf9ef7c862c44f53376f44f2b36403948f75e2527",
+  "drive_id": "1C5v8PB_LROAnNTblmyzlk-vG6zDzdIox",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/takes/s1237/L10.02.05.wav",
+  "sha256": "1c1f48293a91a3b5189bf271b0aba46ce9c97b61ea88c484f2779996be53c462",
+  "drive_id": "1SPqrGshRssfV1HW5EOWI42lPnPGSxvCl",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
+ },
+ {
+  "path": "04_audio/fr/voice_fr.wav",
+  "sha256": "255a6bb74fdbf159602638891ba5fa7db0e7848ced6e9e692a8702c2dfc52a75",
+  "drive_id": "1W27zgtjjB1xHw-11W2jiXkFrM5zN7BME",
+  "added": "2026-12-27",
+  "by": "place.py, Qwen3-TTS"
  },
  {
   "path": "04_audio/lines/L01.01.01.wav",

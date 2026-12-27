@@ -1,19 +1,19 @@
 {
  "video": "010-sony-sensor",
- "stage": "block_C",
+ "stage": "V4",
  "locks": {
-  "facts": null,
-  "script": null,
-  "audio": null,
-  "picture": null,
-  "mix": null
+  "facts": 1,
+  "script": 6,
+  "audio": 1,
+  "picture": 2,
+  "mix": 1
  },
- "waiting_for": null,
+ "waiting_for": "franco: V4, score 1-5 and one sentence",
  "blocked": [],
  "open_notes": {
   "blocking": 0,
   "major": 0,
   "minor": 0
  },
- "updated": "2026-12-27T14:00:00Z"
+ "updated": "2026-12-27T18:00:00Z"
 }

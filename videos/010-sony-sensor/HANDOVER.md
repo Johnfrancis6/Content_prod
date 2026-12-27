@@ -8,18 +8,20 @@ One session goes from block A to V4. Franco approved only the subject (N0001) an
 - D, voice: English voice assembled (11:33), real `words.json`.
 - D, picture: ten scenes, four 3D passages wired, E7 pass, two independent reviews applied (D-144, E3).
 - D, sound: English mix done (-14.3 LUFS, E8 pass).
-- D, package: `07_publish/` complete except French subtitles; clearance 11/11.
+- D, French: 105 lines, track placed and mixed, `subtitles_fr.srt`.
+- D, package: `07_publish/` complete; clearance 11/11.
 
-## Running (this session's machine only)
-- Final 1080p render, version 2 (after the second judge, `02_story/judge.md`).
+## Finished, waiting for V4
+- Film 11:41, 1080p, -14.7 LUFS, true peak -1.7 dBTP: Drive `00_PUBLISH/010-sony-sensor_final.mp4` (id 1OrJaBACEmg1ooiPqml6M9vNZPwWKoSBG), with thumbnails, titles, description, sources, subtitles EN/FR, French audio, upload guide.
+- Second judge: 4.1/5 average (`02_story/judge.md`). Clearance 11/11. One session, no false start.
 
 ## Next
-1. French: voice placed (`04_audio/fr/lines_fr.json`), French mix and `subtitles_fr.srt` to finish.
-2. Mux the film, look at it every 2 s, second independent judge, `06_sound/measure.py` on the file.
-3. `00_PUBLISH/` and `docs/` on Drive, STATE, V4 message to Franco.
+1. Franco's V4: score 1 to 5 and one sentence. Record it in `validations.json`, `evals.json` and `docs/v3/montage_progress.md`; compare with the judge.
+2. His corrections if any, then he uploads himself (`07_publish/upload_guide.md`), private first.
+3. If his Gemini thumbnails arrive, compare them with N1 to N3.
 
 ## Known by design
 S7 (Franco's OK of the hook) fails until V4, never faked. S2 (dialogue share) fails: narrator-only film, as 009. S4: 89.0 s on the real voice, pass.
 
 ## Waiting for Franco
-Nothing. The lit 3D sets trial (`system/remotion/src/review/bakery3d/`) has no answer from him: not used here.
+V4. The lit 3D sets trial (`system/remotion/src/review/bakery3d/`) has no answer from him: not used here.
