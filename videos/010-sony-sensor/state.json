@@ -1,0 +1,19 @@
+{
+ "video": "010-sony-sensor",
+ "stage": "block_A_running",
+ "locks": {
+  "facts": null,
+  "script": null,
+  "audio": null,
+  "picture": null,
+  "mix": null
+ },
+ "waiting_for": "Franco: angle, then the five Gemini images",
+ "blocked": [],
+ "open_notes": {
+  "blocking": 0,
+  "major": 0,
+  "minor": 0
+ },
+ "updated": "2026-12-27T08:58:15Z"
+}
