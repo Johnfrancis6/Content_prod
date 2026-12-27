@@ -502,5 +502,19 @@
   "target": "script v2",
   "problem": "Franco, 2026-12-27: « Valider avec la scène M », to: « Valides-tu le script, avec la scène M et les 4 passages en 3D ? » (the recap question also named the hook)",
   "resolution": "Script approved: scene M kept, four 3D passages (plane in pieces, blade, fan and chicken, engine opening). Voice may start. Not V3: he still validates the animatic."
+ },
+ {
+  "id": "N0037",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "session C 2, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "stops of blocks C and D",
+  "problem": "Franco, 2026-12-27, during the voice step: « continue le process jusqu'a la video finale »",
+  "resolution": "Read as: do not wait for him between steps (voice, French text, animatic, picture, sound) up to the final film; each result is still sent to him. It is not V3 nor V4: neither is recorded as approved, and publication stays his."
  }
 ]

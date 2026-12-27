@@ -1,0 +1,3564 @@
+{
+ "video": "009-jet-engines",
+ "script_version": 7,
+ "date": "2026-12-27",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "This plane is four years old. They're taking it apart for parts.",
+   "spoken": "This plane is four years old. They're taking it apart for parts.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L01.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.165
+    }
+   ],
+   "duration_s": 3.586,
+   "words_per_s": 3.39,
+   "heard": "This plane is four years old. They're taking it apart for parts.",
+   "wer": 0.0,
+   "f0_ratio": 1.165,
+   "end_db": -47.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Now look under the wing. Engines like this one are often sold at a loss, or close. On purpose.",
+   "spoken": "Now look under the wing. Engines like this one are often sold at a loss, or close. On purpose.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L01.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 5.877,
+   "words_per_s": 3.43,
+   "heard": "Now look under the wing engines like this one are often sold at a loss or close on purpose",
+   "wer": 0.0,
+   "f0_ratio": 1.189,
+   "end_db": -27.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And yet in 2025, one engine maker, GE, made almost nine billion dollars of profit in that business.",
+   "spoken": "And yet in twenty twenty-five, one engine maker, G E, made almost nine billion dollars of profit in that business.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L01.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 6.95,
+   "words_per_s": 2.73,
+   "heard": "And yet in 2025, one engine maker GE made almost $9 billion of profit in that business.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -24.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why sell a jet engine at a loss?",
+   "spoken": "So why sell a jet engine at a loss?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L01.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 2.44,
+   "words_per_s": 3.69,
+   "heard": "So why sell a jet engine at a loss?",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -67.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L01.03.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "How does that loss become a fortune? And who ends up paying?",
+   "spoken": "How does that loss become a fortune? And who ends up paying?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.03.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L01.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.097
+    }
+   ],
+   "duration_s": 3.406,
+   "words_per_s": 3.74,
+   "heard": "How does that loss become a fortune and who ends up paying?",
+   "wer": 0.0,
+   "f0_ratio": 1.097,
+   "end_db": -59.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It starts with an engine that was built to be thrown away. The Viper was made for a target drone. Its career plan was to get shot at.",
+   "spoken": "It starts with an engine that was built to be thrown away. The Viper was made for a target drone. Its career plan was to get shot at.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 6.93,
+   "words_per_s": 4.06,
+   "heard": "It starts with an engine that was built to be thrown away. The Viper was made for a target drone. Its career plan was to get shot at.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -63.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Then somebody put it on a business jet. Now it has to last. And it keeps needing repairs. So how do you sell an engine like that?",
+   "spoken": "Then somebody put it on a business jet. Now it has to last. And it keeps needing repairs. So how do you sell an engine like that?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 7.274,
+   "words_per_s": 3.75,
+   "heard": "Then somebody put it on a business jet. Now it has to last and it keeps needing repairs. So how do you sell an engine like that?",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -33.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Before we open the engine, subscribe, right down here!",
+   "spoken": "Before we open the engine, subscribe, right down here!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 3.029,
+   "words_per_s": 2.97,
+   "heard": "Before we open the engine, subscribe, right down here.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -30.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Think about your car. It breaks down. You pay the garage. Every single time.",
+   "spoken": "Think about your car. It breaks down. You pay the garage. Every single time.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 4.803,
+   "words_per_s": 3.17,
+   "heard": "Think about your car, it breaks down, you pay the garage, every single time.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -18.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So who's having a good day when your car breaks down?",
+   "spoken": "So who's having a good day when your car breaks down?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 2,
+   "take_file": "take_1237/L02.02.02.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.861
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.876
+    }
+   ],
+   "duration_s": 2.813,
+   "words_per_s": 3.91,
+   "heard": "So who's having a good day when your car breaks down?",
+   "wer": 0.0,
+   "f0_ratio": 0.876,
+   "end_db": -64.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Not you.",
+   "spoken": "Not you.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.56,
+   "words_per_s": 3.57,
+   "heard": "Not you.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -12.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Engines could work the same way. The owner wants an engine that never breaks. The repair shop lives off the ones that do.",
+   "spoken": "Engines could work the same way. The owner wants an engine that never breaks. The repair shop lives off the ones that do.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 6.353,
+   "words_per_s": 3.62,
+   "heard": "Engines could work the same way. The owner wants an engine that never breaks. The repair shop lives off the ones that do.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -58.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 1962, its maker tries something else. It bolts on a taxi meter. The customer pays a fixed price for every hour in the air.",
+   "spoken": "In nineteen sixty-two, its maker tries something else. It bolts on a taxi meter. The customer pays a fixed price for every hour in the air.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.074,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 7.796,
+   "words_per_s": 3.47,
+   "heard": "In 1962, its maker tries something else. It bolts on a taximeter. The customer pays a fixed price for every hour in the air.",
+   "wer": 0.074,
+   "f0_ratio": 1.006,
+   "end_db": -15.3,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now play it again. The engine flies, the meter turns, the maker gets paid. The engine breaks, the plane stops, and so does the meter. And the repair? That's on the maker.",
+   "spoken": "Now play it again. The engine flies, the meter turns, the maker gets paid. The engine breaks, the plane stops, and so does the meter. And the repair? That's on the maker.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 10.754,
+   "words_per_s": 2.95,
+   "heard": "Now play it again. The engine flies. The meter turns. The maker gets paid. The engine breaks. The plane stops. And so does the meter. And the repair? That's on the maker.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -18.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Same breakdown. But now it hurts the one who can prevent it. Suddenly, he wants an engine that lasts too.",
+   "spoken": "Same breakdown. But now it hurts the one who can prevent it. Suddenly, he wants an engine that lasts too.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.05,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 5.929,
+   "words_per_s": 3.34,
+   "heard": "same breakdown. But now it hurts the one who can prevent it. Suddenly, he wants an engine that lasts two.",
+   "wer": 0.05,
+   "f0_ratio": 0.906,
+   "end_db": -20.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "They called it Power by the Hour. The customer gets fewer nasty surprises. And the maker gets something better than a sale: he gets paid for years.",
+   "spoken": "They called it Power by the Hour. The customer gets fewer nasty surprises. And the maker gets something better than a sale: he gets paid for years.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 8.116,
+   "words_per_s": 3.39,
+   "heard": "They called it power by the hour. The customer gets fewer nasty surprises and the maker gets something better than a sale. He gets paid for years.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -18.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "But wait. Why does an engine cost so much to keep alive? For that, we have to go where it's hottest.",
+   "spoken": "But wait. Why does an engine cost so much to keep alive? For that, we have to go where it's hottest.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L02.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 5.828,
+   "words_per_s": 3.72,
+   "heard": "But wait, why does an engine cost so much to keep alive? For that, we have to go where it's hottest.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -25.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Put an ice cube in a hot oven. Come back later. It's still an ice cube.",
+   "spoken": "Put an ice cube in a hot oven. Come back later. It's still an ice cube.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 4.375,
+   "words_per_s": 3.91,
+   "heard": "Put an ice cube in a hot oven. Come back later. It's still an ice cube.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -13.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's the job of this little blade. An engine swallows air, squeezes it, and sets fuel on fire in it. The burning gas rushes out and pushes a wheel of blades. That wheel keeps the rest of the engine turning.",
+   "spoken": "That's the job of this little blade. An engine swallows air, squeezes it, and sets fuel on fire in it. The burning gas rushes out and pushes a wheel of blades. That wheel keeps the rest of the engine turning.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 11.42,
+   "words_per_s": 3.52,
+   "heard": "That's the job of this little blade. An engine swallows air, squeezes it, and sets fuel on fire in it. The burning gas rushes out and pushes a wheel of blades. That wheel keeps the rest of the engine turning.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -17.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And the hotter the gas, the less fuel you waste. So engineers kept turning up the oven. Now the blade works two hundred degrees Celsius above the point where it should melt, says Rolls-Royce.",
+   "spoken": "And the hotter the gas, the less fuel you waste. So engineers kept turning up the oven. Now the blade works two hundred degrees Celsius above the point where it should melt, says Rolls-Royce.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.928
+    }
+   ],
+   "duration_s": 10.338,
+   "words_per_s": 3.37,
+   "heard": "and the hotter the gas, the less fuel you waste. So engineers kept turning up the oven. Now the blade works 200 degrees Celsius above the point where it should melt, says Rolls-Royce.",
+   "wer": 0.0,
+   "f0_ratio": 0.928,
+   "end_db": -62.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So why isn't it a puddle?",
+   "spoken": "So why isn't it a puddle?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.834
+    }
+   ],
+   "duration_s": 1.38,
+   "words_per_s": 4.35,
+   "heard": "So why isn't it a puddle?",
+   "wer": 0.0,
+   "f0_ratio": 1.834,
+   "end_db": -34.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "First trick. You know those shops that leave the door open in summer? There's a curtain of cool air blowing across the doorway. The heat's right there. And most of it stays out.",
+   "spoken": "First trick. You know those shops that leave the door open in summer? There's a curtain of cool air blowing across the doorway. The heat's right there. And most of it stays out.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 9.281,
+   "words_per_s": 3.55,
+   "heard": "First trick, you know those shops that leave the door open in summer? There's a curtain of cool air blowing across the doorway. The heat's right there, and most of it stays out.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -24.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The blade does the same. It's hollow. Cooler air from the front of the engine is pushed inside it, and it escapes through hundreds of tiny holes. Outside, it spreads into a thin film.",
+   "spoken": "The blade does the same. It's hollow. Cooler air from the front of the engine is pushed inside it, and it escapes through hundreds of tiny holes. Outside, it spreads into a thin film.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    }
+   ],
+   "duration_s": 10.424,
+   "words_per_s": 3.21,
+   "heard": "The blade does the same. It's hollow. Cooler air from the front of the engine is pushed inside it, and it escapes through hundreds of tiny holes. Outside, it spreads into a thin film.",
+   "wer": 0.0,
+   "f0_ratio": 0.886,
+   "end_db": -21.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So the fire never quite touches the metal. It slides over a curtain of air. Add a ceramic coat, like an oven glove, and the ice cube survives.",
+   "spoken": "So the fire never quite touches the metal. It slides over a curtain of air. Add a ceramic coat, like an oven glove, and the ice cube survives.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 8.673,
+   "words_per_s": 3.34,
+   "heard": "So the fire never quite touches the metal, it slides over a curtain of air. Add a ceramic coat, like an oven glove, and the ice cube survives.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -14.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But it isn't just hot. It spins more than twelve thousand times a minute, and each blade is pulled outwards with over twelve tons of force. Picture a bus hanging from something that fits in your palm.",
+   "spoken": "But it isn't just hot. It spins more than twelve thousand times a minute, and each blade is pulled outwards with over twelve tons of force. Picture a bus hanging from something that fits in your palm.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.182
+    }
+   ],
+   "duration_s": 10.908,
+   "words_per_s": 3.48,
+   "heard": "but it isn't just hot. It spins more than 12,000 times a minute and each blade is pulled outwards with over 12 tons of force. Picture a bus hanging from something that fits in your palm.",
+   "wer": 0.0,
+   "f0_ratio": 1.182,
+   "end_db": -19.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now take a lump of brown sugar. It's thousands of tiny crystals, stuck together. Pull on it, and it gives way at the joints. Ordinary metal's built like that too. Heat it, pull on it, and it slowly stretches, joint by joint.",
+   "spoken": "Now take a lump of brown sugar. It's thousands of tiny crystals, stuck together. Pull on it, and it gives way at the joints. Ordinary metal's built like that too. Heat it, pull on it, and it slowly stretches, joint by joint.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 13.756,
+   "words_per_s": 3.03,
+   "heard": "Now take a lump of brown sugar. It's thousands of tiny crystals stuck together. Pull on it, and it gives way at the joints. Ordinary metals built like that, too. Heat it, pull on it, and it slowly stretches, joint by joint.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -22.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So how do you get rid of weak joints? You get rid of the joints.",
+   "spoken": "So how do you get rid of weak joints? You get rid of the joints.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 4.259,
+   "words_per_s": 3.85,
+   "heard": "So, how do you get rid of weak joints? You get rid of the joints.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -21.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You grow the whole blade as one single crystal. You pour the metal into a mould, and it sets from the bottom. Crystals grow upwards, side by side. Then they hit a tiny corkscrew, so tight that only one gets through. That one fills the rest of the mould. No joints. It can last up to nine times longer than a blade made of many crystals.",
+   "spoken": "You grow the whole blade as one single crystal. You pour the metal into a mould, and it sets from the bottom. Crystals grow upwards, side by side. Then they hit a tiny corkscrew, so tight that only one gets through. That one fills the rest of the mould. No joints. It can last up to nine times longer than a blade made of many crystals.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.03,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 19.45,
+   "words_per_s": 3.37,
+   "heard": "You grow the whole blade as one single crystal. You pour the metal into a mold and it sets from the bottom. Crystals grow upwards, side by side. Then they hit a tiny corkscrew, so tight that only one gets through. That one fills the rest of the mold. No joints. It can last up to nine times longer than a blade made of many crystals.",
+   "wer": 0.03,
+   "f0_ratio": 0.917,
+   "end_db": -10.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.01",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Rolls-Royce once said a blade like that is worth twenty times its weight in silver. And a typical airliner engine has one to two hundred of them.",
+   "spoken": "Rolls-Royce once said a blade like that is worth twenty times its weight in silver. And a typical airliner engine has one to two hundred of them.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.04.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.04.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.966
+    }
+   ],
+   "duration_s": 7.983,
+   "words_per_s": 3.49,
+   "heard": "Rolls Royce once said a blade like that is worth 20 times its weight in silver, and a typical airliner engine has 1 to 200 of them.",
+   "wer": 0.0,
+   "f0_ratio": 0.966,
+   "end_db": -31.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And one day, even they wear out. You won't find a spare at the hardware store.",
+   "spoken": "And one day, even they wear out. You won't find a spare at the hardware store.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.04.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.04.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 3.981,
+   "words_per_s": 3.93,
+   "heard": "And one day, even they wear out. You won't find a spare at the hardware store.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -56.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.04.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Remember that, because it's worth a fortune. But first, one company promised an engine at a fixed price, before it knew what it would cost. And it was one of the most famous names in the world.",
+   "spoken": "Remember that, because it's worth a fortune. But first, one company promised an engine at a fixed price, before it knew what it would cost. And it was one of the most famous names in the world.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.04.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L03.04.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.293
+    }
+   ],
+   "duration_s": 10.061,
+   "words_per_s": 3.76,
+   "heard": "Remember that, because it's worth a fortune? But first, one company promised an engine at a fixed price before it knew what it would cost. And it was one of the most famous names in the world.",
+   "wer": 0.0,
+   "f0_ratio": 1.293,
+   "end_db": -28.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Imagine a baker. A huge customer walks in and orders hundreds of wedding cakes. The baker says yes. He fixes the price today. He'll work out the recipe later.",
+   "spoken": "Imagine a baker. A huge customer walks in and orders hundreds of wedding cakes. The baker says yes. He fixes the price today. He'll work out the recipe later.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L04.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.139
+    }
+   ],
+   "duration_s": 9.476,
+   "words_per_s": 3.15,
+   "heard": "Imagine a baker. A huge customer walks in and orders hundreds of wedding cakes. The baker says yes. He fixes the price today. He'll work out the recipe later.",
+   "wer": 0.0,
+   "f0_ratio": 1.139,
+   "end_db": -49.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "You can smell the problem.",
+   "spoken": "You can smell the problem.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L04.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.253
+    }
+   ],
+   "duration_s": 1.282,
+   "words_per_s": 3.9,
+   "heard": "You can smell the problem.",
+   "wer": 0.0,
+   "f0_ratio": 1.253,
+   "end_db": -53.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "In 1968, that baker's Rolls-Royce. It wants America. So it signs with Lockheed, for a giant engine that doesn't exist yet.",
+   "spoken": "In nineteen sixty-eight, that baker's Rolls-Royce. It wants America. So it signs with Lockheed, for a giant engine that doesn't exist yet.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L04.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.93
+    }
+   ],
+   "duration_s": 8.807,
+   "words_per_s": 2.77,
+   "heard": "In 1968, that baker's Rolls-Royce. It wants America, so it signs with Lockheed for a giant engine that doesn't exist yet.",
+   "wer": 0.0,
+   "f0_ratio": 0.93,
+   "end_db": -45.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "The price is fixed. Three hundred and fifty thousand pounds each. By 1971, the commitment is five hundred and forty engines, on time, with penalties if they're late.",
+   "spoken": "The price is fixed. Three hundred and fifty thousand pounds each. By nineteen seventy-one, the commitment is five hundred and forty engines, on time, with penalties if they're late.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L04.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.036,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 10.104,
+   "words_per_s": 2.86,
+   "heard": "The price is fixed, £350,000 each. By 1971, the commitment is 540 engines, on time, with penalties if they're late.",
+   "wer": 0.036,
+   "f0_ratio": 1.078,
+   "end_db": -43.9,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L04.01.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "\"And if it costs you more to build?\"",
+   "spoken": "\"And if it costs you more to build?\"",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.05.wav",
+   "take": 2,
+   "take_file": "take_1237/L04.01.05.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.176
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 1.346,
+   "words_per_s": 5.94,
+   "heard": "And if it costs you more to build?",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -17.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.06",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Why would it?\"",
+   "spoken": "\"Why would it?\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L04.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.722,
+   "words_per_s": 4.15,
+   "heard": "Why would it?",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -34.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Because this engine's new. Its big front blades aren't metal. They're carbon fibre, and that saves a lot of weight. On paper, it's brilliant.",
+   "spoken": "Because this engine's new. Its big front blades aren't metal. They're carbon fibre, and that saves a lot of weight. On paper, it's brilliant.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L05.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.042,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 7.594,
+   "words_per_s": 3.17,
+   "heard": "because this engine's new. Its big front blades aren't metal. They're carbon fiber, and that saves a lot of weight. On paper, it's brilliant.",
+   "wer": 0.042,
+   "f0_ratio": 0.912,
+   "end_db": -23.3,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But planes meet birds. So before an engine can carry passengers, you fire a dead chicken into it, at high speed.",
+   "spoken": "But planes meet birds. So before an engine can carry passengers, you fire a dead chicken into it, at high speed.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L05.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 6.625,
+   "words_per_s": 3.29,
+   "heard": "But planes meet birds, so before an engine can carry passengers, you fire a dead chicken into it at high speed.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -17.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "May 1970. The fan shatters.",
+   "spoken": "May nineteen seventy. The fan shatters.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L05.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 2.979,
+   "words_per_s": 2.42,
+   "heard": "May 1970. The fan shatters.",
+   "wer": 0.0,
+   "f0_ratio": 1.162,
+   "end_db": -56.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Plan B, in titanium, is heavier and costs more. And that's just one of the problems.",
+   "spoken": "Plan B, in titanium, is heavier and costs more. And that's just one of the problems.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L05.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 5.385,
+   "words_per_s": 2.97,
+   "heard": "Plan B in titanium is heavier and costs more, and that's just one of the problems.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -67.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "The chicken didn't kill Rolls-Royce, though. The chicken just made a dent.",
+   "spoken": "The chicken didn't kill Rolls-Royce, though. The chicken just made a dent.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L05.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.938
+    }
+   ],
+   "duration_s": 3.649,
+   "words_per_s": 3.61,
+   "heard": "The chicken didn't kill Rolls Royce though, the chicken just made a dent.",
+   "wer": 0.0,
+   "f0_ratio": 0.938,
+   "end_db": -16.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.06",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "What killed it was arithmetic.",
+   "spoken": "What killed it was arithmetic.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L05.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 1.622,
+   "words_per_s": 3.08,
+   "heard": "What killed it was arithmetic.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -37.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Do it with me. The baker promised his cake at three hundred and fifty. But the recipe turns out harder than he thought. In November 1970, one cake is expected to cost him four hundred and ten. So how much does he lose on each?",
+   "spoken": "Do it with me. The baker promised his cake at three hundred and fifty. But the recipe turns out harder than he thought. In November nineteen seventy, one cake is expected to cost him four hundred and ten. So how much does he lose on each?",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.045,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 12.772,
+   "words_per_s": 3.43,
+   "heard": "Do it with me. The baker promised his cake at $350, but the recipe turns out harder than he thought. In November 1970, one cake is expected to cost him $410. So how much does he lose on each?",
+   "wer": 0.045,
+   "f0_ratio": 1.066,
+   "end_db": -26.5,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Sixty.",
+   "spoken": "Sixty.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.545,
+   "words_per_s": 1.83,
+   "heard": "60",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -29.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Three months later, it's about four hundred and sixty. Now he's losing a hundred and ten.",
+   "spoken": "Three months later, it's about four hundred and sixty. Now he's losing a hundred and ten.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 4.975,
+   "words_per_s": 2.8,
+   "heard": "Three months later, it's about 460. Now he's losing 110.",
+   "wer": 0.0,
+   "f0_ratio": 1.142,
+   "end_db": -61.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So he should sell more cakes, right?",
+   "spoken": "So he should sell more cakes, right?",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.04.wav",
+   "take": 2,
+   "take_file": "take_1237/L06.01.04.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.143,
+     "f0_ratio": 1.012
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 1.113
+    }
+   ],
+   "duration_s": 1.713,
+   "words_per_s": 4.09,
+   "heard": "so he should sell more cakes, right?",
+   "wer": 0.0,
+   "f0_ratio": 1.113,
+   "end_db": -36.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "No! Every cake he sells makes it worse. Add the zeros back, and that's a hundred and ten thousand pounds on every engine. Times five hundred and forty engines. About sixty million pounds.",
+   "spoken": "No! Every cake he sells makes it worse. Add the zeros back, and that's a hundred and ten thousand pounds on every engine. Times five hundred and forty engines. About sixty million pounds.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 11.616,
+   "words_per_s": 2.63,
+   "heard": "No, every cake he sells makes it worse. Add the zeros back, and that's 110,000 pounds on every engine, times 540 engines, about 60 million pounds.",
+   "wer": 0.0,
+   "f0_ratio": 0.922,
+   "end_db": -54.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.06",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And that's a forecast, just for building them. The launch costs come on top, and they're bigger: at least a hundred and seventy million.",
+   "spoken": "And that's a forecast, just for building them. The launch costs come on top, and they're bigger: at least a hundred and seventy million.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 6.987,
+   "words_per_s": 3.37,
+   "heard": "And that's a forecast just for building them. The launch costs come on top, and they're bigger, at least $170 million.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -17.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "On the fourth of February, 1971, the board of Rolls-Royce asks for a receiver. That's somebody who takes over when you can't go on.",
+   "spoken": "On the fourth of February, nineteen seventy-one, the board of Rolls-Royce asks for a receiver. That's somebody who takes over when you can't go on.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.148,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 7.506,
+   "words_per_s": 3.62,
+   "heard": "On the 4th of February 1971, the board of Rolls-Royce asks for a receiver. That's somebody who takes over when you can't go on.",
+   "wer": 0.148,
+   "f0_ratio": 1.078,
+   "end_db": -29.7,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Rolls-Royce. The name people use to say \"the best\". Broken by an order it was proud of.",
+   "spoken": "Rolls-Royce. The name people use to say \"the best\". Broken by an order it was proud of.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.056,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 6.27,
+   "words_per_s": 3.21,
+   "heard": "Rolls-Royce, the name people used to say the best, broken by an order it was proud of.",
+   "wer": 0.056,
+   "f0_ratio": 0.994,
+   "end_db": -48.2,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So selling at a loss can destroy you. Then why do engine makers still do it today?",
+   "spoken": "So selling at a loss can destroy you. Then why do engine makers still do it today?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L06.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 4.673,
+   "words_per_s": 3.88,
+   "heard": "So selling at a loss can destroy you, then why do engine makers still do it today?",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -45.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Here's the first clue. In May 1971, the government wants to save the engine. Lockheed agrees to pay about fifty million pounds more in all, and drops the penalties.",
+   "spoken": "Here's the first clue. In May nineteen seventy-one, the government wants to save the engine. Lockheed agrees to pay about fifty million pounds more in all, and drops the penalties.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.891
+    }
+   ],
+   "duration_s": 9.378,
+   "words_per_s": 3.21,
+   "heard": "Here's the first clue. In May 1971, the government wants to save the engine. Lockheed agrees to pay about 50 million pounds more in all and drops the penalties.",
+   "wer": 0.0,
+   "f0_ratio": 0.891,
+   "end_db": -20.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It helps. It doesn't fill the hole. But when the minister does his sums, he puts one more thing on the scale.",
+   "spoken": "It helps. It doesn't fill the hole. But when the minister does his sums, he puts one more thing on the scale.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.238
+    }
+   ],
+   "duration_s": 6.026,
+   "words_per_s": 3.71,
+   "heard": "It helps. It doesn't fill the hole, but when the minister does his sums, he puts one more thing on the scale.",
+   "wer": 0.0,
+   "f0_ratio": 1.238,
+   "end_db": -41.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Spare parts.",
+   "spoken": "Spare parts.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 1.04,
+   "words_per_s": 1.92,
+   "heard": "spare parts.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -27.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "How much will they bring in, somebody asks. The minister won't say.",
+   "spoken": "How much will they bring in, somebody asks. The minister won't say.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.98
+    }
+   ],
+   "duration_s": 4.02,
+   "words_per_s": 3.01,
+   "heard": "How much will they bring in? Somebody asks. The minister won't say.",
+   "wer": 0.0,
+   "f0_ratio": 0.98,
+   "end_db": -66.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"One cannot forecast the return on spares.\"",
+   "spoken": "\"One cannot forecast the return on spares.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 2.253,
+   "words_per_s": 3.11,
+   "heard": "One cannot forecast the return on spares.",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -34.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The money comes, he explains, a long time after the investment. And that's the trap. You lose now, you earn later. Rolls-Royce didn't make it to later.",
+   "spoken": "The money comes, he explains, a long time after the investment. And that's the trap. You lose now, you earn later. Rolls-Royce didn't make it to later.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 8.623,
+   "words_per_s": 3.26,
+   "heard": "The money comes, he explains, a long time after the investment. And that's the trap. You lose now. You earn later. Rolls Royce didn't make it to later.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -36.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So that's half the answer. The money isn't in the sale. It's in everything that comes after.",
+   "spoken": "So that's half the answer. The money isn't in the sale. It's in everything that comes after.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 5.104,
+   "words_per_s": 3.58,
+   "heard": "So that's half the answer. The money isn't in the sale, it's in everything that comes after.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -69.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Still flying with us? Subscribe, so you don't miss the next one.",
+   "spoken": "Still flying with us? Subscribe, so you don't miss the next one.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 4.033,
+   "words_per_s": 2.88,
+   "heard": "Still flying with us? Subscribe so you don't miss the next one.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -49.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L07.02.06",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "But how do you turn an accident into a plan?",
+   "spoken": "But how do you turn an accident into a plan?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.02.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L07.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 2.341,
+   "words_per_s": 4.27,
+   "heard": "But how do you turn an accident into a plan?",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -45.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Let's follow one engine. Day one. It's delivered to the plane maker, and it's often in the red. Here's the boss of Safran, a French engine maker, talking about it openly:",
+   "spoken": "Let's follow one engine. Day one. It's delivered to the plane maker, and it's often in the red. Here's the boss of Safran, a French engine maker, talking about it openly:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.065,
+     "f0_ratio": 0.958
+    }
+   ],
+   "duration_s": 9.674,
+   "words_per_s": 3.12,
+   "heard": "Let's follow one engine. Day one, it's delivered to the planemaker and it's often in the red. Here's the boss of Safran, a French engine maker, talking about it openly.",
+   "wer": 0.065,
+   "f0_ratio": 0.958,
+   "end_db": -68.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"We do that at a loss, and we only make a profit at the time when shop visits come up.\"",
+   "spoken": "\"We do that at a loss, and we only make a profit at the time when shop visits come up.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.113
+    }
+   ],
+   "duration_s": 4.007,
+   "words_per_s": 4.99,
+   "heard": "We do that at a loss, and we only make a profit at the time when shop visits come up.",
+   "wer": 0.0,
+   "f0_ratio": 1.113,
+   "end_db": -63.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "A shop visit is a big service, in a workshop. That's where the money is. And you may own something like that. A cheap printer. And then you meet the price of the ink.",
+   "spoken": "A shop visit is a big service, in a workshop. That's where the money is. And you may own something like that. A cheap printer. And then you meet the price of the ink.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.11
+    }
+   ],
+   "duration_s": 9.311,
+   "words_per_s": 3.74,
+   "heard": "A shop visit is a big service in a workshop. That's where the money is. And you may own something like that, a cheap printer, and then you meet the price of the ink.",
+   "wer": 0.0,
+   "f0_ratio": 1.11,
+   "end_db": -66.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But you can throw a printer away. An engine can work for decades, and it has to be looked after the whole time.",
+   "spoken": "But you can throw a printer away. An engine can work for decades, and it has to be looked after the whole time.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 5.771,
+   "words_per_s": 4.05,
+   "heard": "but you can throw a printer away. An engine can work for decades and it has to be looked after the whole time.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -27.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So, years later, comes the first big visit. The engine leaves the wing, and it's taken apart.",
+   "spoken": "So, years later, comes the first big visit. The engine leaves the wing, and it's taken apart.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 5.056,
+   "words_per_s": 3.26,
+   "heard": "So, years later, comes the first big visit. The engine leaves the wing and it's taken apart.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -64.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Then you check the parts. The worn ones go. But some go even if they look perfect. They have an expiry date, like yogurt. After fifteen to twenty thousand flights, typically, out they go. On a busy short-haul jet, that's five to seven years.",
+   "spoken": "Then you check the parts. The worn ones go. But some go even if they look perfect. They have an expiry date, like yogurt. After fifteen to twenty thousand flights, typically, out they go. On a busy short-haul jet, that's five to seven years.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 13.791,
+   "words_per_s": 3.26,
+   "heard": "Then you check the parts. The worn ones go. But some go even if they look perfect. They have an expiry date, like yogurt. After 15 to 20,000 flights, typically out they go. On a busy short-haul jet, that's five to seven years.",
+   "wer": 0.0,
+   "f0_ratio": 0.977,
+   "end_db": -34.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"But it's still good!\"",
+   "spoken": "\"But it's still good!\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.874,
+   "words_per_s": 4.57,
+   "heard": "but it's still good.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -56.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "No. Not at ten thousand metres.",
+   "spoken": "No. Not at ten thousand metres.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.167,
+     "f0_ratio": 1.308
+    }
+   ],
+   "duration_s": 2.446,
+   "words_per_s": 2.23,
+   "heard": "No, not at 10,000 meters.",
+   "wer": 0.167,
+   "f0_ratio": 1.308,
+   "end_db": -31.5,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L08.02.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You rebuild it, you test it, and you send the bill. For an older Airbus A320 engine, a full overhaul can easily pass ten million dollars, says a man who rents engines out. And more than half of the direct cost is parts and materials, one consultancy says.",
+   "spoken": "You rebuild it, you test it, and you send the bill. For an older Airbus A three twenty engine, a full overhaul can easily pass ten million dollars, says a man who rents engines out. And more than half of the direct cost is parts and materials, one consultancy says.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.02,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 15.945,
+   "words_per_s": 3.09,
+   "heard": "You rebuild it, you test it, and you send the bill. For an older Airbus A320 engine, a full overhaul can easily pass $10 million, says a man who rents engines out. And more than half of the direct cost is parts and materials. One consultancy says",
+   "wer": 0.02,
+   "f0_ratio": 1.012,
+   "end_db": -45.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.06",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "And who sells the new parts?",
+   "spoken": "And who sells the new parts?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.02.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.009
+    }
+   ],
+   "duration_s": 1.488,
+   "words_per_s": 4.03,
+   "heard": "and who sells the new parts.",
+   "wer": 0.0,
+   "f0_ratio": 1.009,
+   "end_db": -64.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.07",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Often, the same people who sold you the engine at a loss, or close to it.",
+   "spoken": "Often, the same people who sold you the engine at a loss, or close to it.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.07.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.02.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 4.377,
+   "words_per_s": 3.66,
+   "heard": "Often, the same people who sold you the engine at a loss or close to it.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -22.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Not always. There are independent workshops, and used parts. And not everybody pays by the visit. Many airlines sign an all-inclusive deal early on, which leaves the independents less room.",
+   "spoken": "Not always. There are independent workshops, and used parts. And not everybody pays by the visit. Many airlines sign an all-inclusive deal early on, which leaves the independents less room.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.03.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.032,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 10.425,
+   "words_per_s": 2.94,
+   "heard": "Not always. There are independent workshops and used parts, and not everybody pays by the visit. Many airlines sign an all-inclusive deal early on which leaves the independence less room.",
+   "wer": 0.032,
+   "f0_ratio": 0.994,
+   "end_db": -54.8,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L08.03.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You know that deal already. It's the taxi meter from 1962. The airline pays for every hour, and the maker looks after the repairs. If they cost less than the meter brings in, he keeps the difference. In 2025, Rolls-Royce billed six billion pounds for hours flown.",
+   "spoken": "You know that deal already. It's the taxi meter from nineteen sixty-two. The airline pays for every hour, and the maker looks after the repairs. If they cost less than the meter brings in, he keeps the difference. In twenty twenty-five, Rolls-Royce billed six billion pounds for hours flown.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.019,
+     "f0_ratio": 1.041
+    },
+    {
+     "seed": 1237,
+     "wer": 0.019,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 16.234,
+   "words_per_s": 3.27,
+   "heard": "You know that deal already? It's the taxi meter from 1962. The airline pays for every hour and the maker looks after the repairs. If they cost less than the meter brings in, he keeps the difference. In 2025, Rolls-Royce builds six billion pounds for hours flown.",
+   "wer": 0.019,
+   "f0_ratio": 1.041,
+   "end_db": -69.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And at GE, for every dollar of new engines and equipment sold, there were three dollars of services.",
+   "spoken": "And at G E, for every dollar of new engines and equipment sold, there were three dollars of services.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.165
+    }
+   ],
+   "duration_s": 5.5,
+   "words_per_s": 3.27,
+   "heard": "and at GE, for every dollar of new engines and equipment sold, there were three dollars of services.",
+   "wer": 0.0,
+   "f0_ratio": 1.165,
+   "end_db": -70.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So let's redo the baker's sum. Say he still loses a hundred and ten on the wedding cake. But now he does your birthdays too, and he makes ten on each one. How many birthdays before he's even?",
+   "spoken": "So let's redo the baker's sum. Say he still loses a hundred and ten on the wedding cake. But now he does your birthdays too, and he makes ten on each one. How many birthdays before he's even?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.03.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 10.341,
+   "words_per_s": 3.54,
+   "heard": "So let's redo the baker's sum. Say he still loses 110 on the wedding cake. But now he does your birthdays too, and he makes 10 on each one. How many birthdays before he's even?",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -17.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Eleven.",
+   "spoken": "Eleven.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.03.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.544,
+   "words_per_s": 1.84,
+   "heard": "11",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -17.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L08.03.06",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "And from the twelfth, he's making money. That's when the counter turns green.",
+   "spoken": "And from the twelfth, he's making money. That's when the counter turns green.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.03.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.077,
+     "f0_ratio": 1.122
+    }
+   ],
+   "duration_s": 4.211,
+   "words_per_s": 3.06,
+   "heard": "And from the 12th, he's making money. That's when the counter turns green.",
+   "wer": 0.077,
+   "f0_ratio": 1.122,
+   "end_db": -18.7,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L08.03.07",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So if it's that good, why doesn't everybody open a bakery?",
+   "spoken": "So if it's that good, why doesn't everybody open a bakery?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.03.07.wav",
+   "take": 1,
+   "take_file": "take_1235/L08.03.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 3.177,
+   "words_per_s": 3.46,
+   "heard": "So if it's that good, why doesn't everybody open a bakery?",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -30.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Because first, you have to survive the wedding cakes.",
+   "spoken": "Because first, you have to survive the wedding cakes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 2.467,
+   "words_per_s": 3.65,
+   "heard": "Because first, you have to survive the wedding cakes.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -28.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Step one, build the bakery. A new engine can cost more than ten billion dollars to develop. Step two, sell the cakes at a loss, or close to it. Step three, wait for the birthdays. Years.",
+   "spoken": "Step one, build the bakery. A new engine can cost more than ten billion dollars to develop. Step two, sell the cakes at a loss, or close to it. Step three, wait for the birthdays. Years.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 11.296,
+   "words_per_s": 3.3,
+   "heard": "Step one, build the bakery. A new engine can cost more than $10 billion to develop. Step two, sell the cakes at a loss or close to it. Step three, wait for the birthdays, years.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -18.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "GE has about fifty thousand engines out there, parked ones included. That's fifty thousand birthdays in the diary. Start today, and you have zero. All cakes, no birthdays.",
+   "spoken": "G E has about fifty thousand engines out there, parked ones included. That's fifty thousand birthdays in the diary. Start today, and you have zero. All cakes, no birthdays.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.878
+    }
+   ],
+   "duration_s": 10.613,
+   "words_per_s": 2.68,
+   "heard": "GE has about 50,000 engines out there, parked ones included. That's 50,000 birthdays in the diary. Start today, and you have zero. All cakes, no birthdays.",
+   "wer": 0.0,
+   "f0_ratio": 0.878,
+   "end_db": -27.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So the loss isn't just a way in. It's also a wall, for whoever comes next.",
+   "spoken": "So the loss isn't just a way in. It's also a wall, for whoever comes next.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.991
+    }
+   ],
+   "duration_s": 4.976,
+   "words_per_s": 3.28,
+   "heard": "So the loss isn't just a way in, it's also a wall for whoever comes next.",
+   "wer": 0.0,
+   "f0_ratio": 0.991,
+   "end_db": -22.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.01.05",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "For the most common jets, two makers share the market: Pratt and Whitney, and CFM, which is half GE, half Safran.",
+   "spoken": "For the most common jets, two makers share the market: Pratt and Whitney, and C F M, which is half G E, half Safran.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.01.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.095,
+     "f0_ratio": 1.015
+    }
+   ],
+   "duration_s": 7.331,
+   "words_per_s": 2.86,
+   "heard": "For the most common jets, two makers share the market, Pratt & Whitney, and CFM, which is half GE, half Saffron.",
+   "wer": 0.095,
+   "f0_ratio": 1.015,
+   "end_db": -55.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L09.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "China has built its own airliner, the C919. But it only flies with an engine from CFM. In May 2025, Washington suspended the licences for it. It lasted about five weeks.",
+   "spoken": "China has built its own airliner, the C nine one nine. But it only flies with an engine from C F M. In May twenty twenty-five, Washington suspended the licences for it. It lasted about five weeks.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.083,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 11.738,
+   "words_per_s": 3.13,
+   "heard": "China has built its own airliner, the C919, but it only flies with an engine from CFM in May 2025. Washington suspended the licenses for it. It lasted about five weeks.",
+   "wer": 0.083,
+   "f0_ratio": 0.977,
+   "end_db": -18.0,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L09.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So China's making its own. It showed a model in 2011, and hoped to finish in 2016. It's still not approved. One source says 2027 or 2028.",
+   "spoken": "So China's making its own. It showed a model in twenty eleven, and hoped to finish in twenty sixteen. It's still not approved. One source says twenty twenty-seven or twenty twenty-eight.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 10.185,
+   "words_per_s": 3.21,
+   "heard": "So China's making its own. It showed a model in 2011 and hoped to finish in 2016. It's still not approved. One source says 2027 or 2028.",
+   "wer": 0.0,
+   "f0_ratio": 0.955,
+   "end_db": -31.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Remember the ice cube, the curtain of air, the single crystal? That's just the entrance exam. After that come the years of cakes.",
+   "spoken": "Remember the ice cube, the curtain of air, the single crystal? That's just the entrance exam. After that come the years of cakes.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.282
+    }
+   ],
+   "duration_s": 7.489,
+   "words_per_s": 3.1,
+   "heard": "Remember the ice cube, the curtain of air, the single crystal? That's just the entrance exam. After that come the years of cakes.",
+   "wer": 0.0,
+   "f0_ratio": 1.282,
+   "end_db": -25.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L09.02.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So the club looks untouchable. Except that sometimes, the bill runs the other way.",
+   "spoken": "So the club looks untouchable. Except that sometimes, the bill runs the other way.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L09.02.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L09.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.941
+    }
+   ],
+   "duration_s": 4.723,
+   "words_per_s": 3.05,
+   "heard": "so the club looks untouchable, except that sometimes the bill runs the other way.",
+   "wer": 0.0,
+   "f0_ratio": 0.941,
+   "end_db": -47.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Think about an insurer. When the sun shines, everybody pays, and nothing happens. Then one night, hail falls on the whole city.",
+   "spoken": "Think about an insurer. When the sun shines, everybody pays, and nothing happens. Then one night, hail falls on the whole city.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 7.034,
+   "words_per_s": 3.16,
+   "heard": "Think about an insurer. When the sun shines, everybody pays and nothing happens. Then one night, hail falls on the whole city.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -69.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "An engine maker with a fixed price per hour is a kind of insurer. Say a hundred engines pay him one coin each, and a repair costs twenty. One breaks? He pays twenty, and keeps eighty.",
+   "spoken": "An engine maker with a fixed price per hour is a kind of insurer. Say a hundred engines pay him one coin each, and a repair costs twenty. One breaks? He pays twenty, and keeps eighty.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.032
+    }
+   ],
+   "duration_s": 12.472,
+   "words_per_s": 2.8,
+   "heard": "An engine maker with a fixed price per hour is a kind of insurer. Say a hundred engines pay him one coin each and a repair costs 20. One breaks, he pays 20 and keeps 80.",
+   "wer": 0.0,
+   "f0_ratio": 1.032,
+   "end_db": -51.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Now ten break, with the same problem. How much does he owe?",
+   "spoken": "Now ten break, with the same problem. How much does he owe?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 3.434,
+   "words_per_s": 3.4,
+   "heard": "Now 10 break with the same problem. How much does he owe?",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -19.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.01.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Two hundred. And he's still only got a hundred.",
+   "spoken": "Two hundred. And he's still only got a hundred.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.235
+    }
+   ],
+   "duration_s": 2.478,
+   "words_per_s": 3.87,
+   "heard": "200 and he's still only got a hundred",
+   "wer": 0.0,
+   "f0_ratio": 1.235,
+   "end_db": -29.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In 2023, it hails on Pratt and Whitney. Some of its engine parts are made from pressed metal powder. And some of that powder had a rare flaw, the kind that can turn into a crack.",
+   "spoken": "In twenty twenty-three, it hails on Pratt and Whitney. Some of its engine parts are made from pressed metal powder. And some of that powder had a rare flaw, the kind that can turn into a crack.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.072
+    }
+   ],
+   "duration_s": 10.292,
+   "words_per_s": 3.75,
+   "heard": "In 2023, it hails on Pratt and Whitney. Some of its engine parts are made from pressed metal powder, and some of that powder had a rare flaw, the kind that can turn into a crack.",
+   "wer": 0.0,
+   "f0_ratio": 1.072,
+   "end_db": -38.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "You can't just glance at it. You have to take the engines off the planes, open them, and look.",
+   "spoken": "You can't just glance at it. You have to take the engines off the planes, open them, and look.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.983
+    }
+   ],
+   "duration_s": 4.988,
+   "words_per_s": 3.79,
+   "heard": "You can't just glance at it. You have to take the engines off the planes. Open them and look.",
+   "wer": 0.0,
+   "f0_ratio": 0.983,
+   "end_db": -67.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Six to seven hundred engines, due in the workshops by 2026. The expected bill? Six to seven billion dollars.",
+   "spoken": "Six to seven hundred engines, due in the workshops by twenty twenty-six. The expected bill? Six to seven billion dollars.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 7.365,
+   "words_per_s": 2.88,
+   "heard": "6 to 700 engines due in the workshops by 2026, the expected bill $6 to $7 billion.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -17.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And this time, the maker has to compensate the airlines. This goes beyond the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.",
+   "spoken": "And this time, the maker has to compensate the airlines. This goes beyond the hourly deal: the flaw's in his own metal. But same lesson. When they all break at once, the maker pays.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 10.898,
+   "words_per_s": 3.18,
+   "heard": "And this time, the maker has to compensate the airlines. This goes beyond the hourly deal, the flaws in his own metal. But, same lesson, when they all break at once, the maker pays...",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -40.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L10.02.05",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "But money doesn't put a plane back in the sky. For that, you need an engine. And between the bad powder, engines wearing out too early, and missing parts, there aren't enough.",
+   "spoken": "But money doesn't put a plane back in the sky. For that, you need an engine. And between the bad powder, engines wearing out too early, and missing parts, there aren't enough.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L10.02.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L10.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.066
+    }
+   ],
+   "duration_s": 8.868,
+   "words_per_s": 3.71,
+   "heard": "But money doesn't put a plane back in the sky. For that, you need an engine. And between the bad powder engines wearing out too early and missing parts, there aren't enough.",
+   "wer": 0.0,
+   "f0_ratio": 1.066,
+   "end_db": -39.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Some of these engines can spend two to three hundred days in the workshop, one airline says. Meanwhile, the plane sits there. A very expensive greenhouse.",
+   "spoken": "Some of these engines can spend two to three hundred days in the workshop, one airline says. Meanwhile, the plane sits there. A very expensive greenhouse.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.947
+    }
+   ],
+   "duration_s": 8.245,
+   "words_per_s": 3.21,
+   "heard": "Some of these engines can spend two to 300 days in the workshop, one airline says. Meanwhile, the plane sits there, a very expensive greenhouse.",
+   "wer": 0.0,
+   "f0_ratio": 0.947,
+   "end_db": -36.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So airlines rent. Two hundred thousand dollars a month, for one engine. And on some of these jets, one trade magazine reported, the two engines could be worth more than the whole plane, ready to fly.",
+   "spoken": "So airlines rent. Two hundred thousand dollars a month, for one engine. And on some of these jets, one trade magazine reported, the two engines could be worth more than the whole plane, ready to fly.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 11.055,
+   "words_per_s": 3.25,
+   "heard": "so airlines rent $200,000 a month for one engine. And on some of these jets, One Trade Magazine reported, the two engines could be worth more than the whole plane, ready to fly.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "How can two parts be worth more than the whole? Because other planes are parked, waiting for engines just like those two.",
+   "spoken": "How can two parts be worth more than the whole? Because other planes are parked, waiting for engines just like those two.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 5.849,
+   "words_per_s": 3.76,
+   "heard": "How can two parts be worth more than the whole? Because other planes are parked waiting for engines just like those two.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -34.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So what do you do with a plane like that?",
+   "spoken": "So what do you do with a plane like that?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 1.813,
+   "words_per_s": 5.52,
+   "heard": "So what do you do with a plane like that?",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -46.8,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "You take it apart.",
+   "spoken": "You take it apart.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.797,
+   "words_per_s": 5.02,
+   "heard": "You take it apart.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -18.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "That's the world our four-year-old plane landed in. Parts of every kind are so scarce that a nearly new jet can be worth more in pieces.",
+   "spoken": "That's the world our four-year-old plane landed in. Parts of every kind are so scarce that a nearly new jet can be worth more in pieces.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.053
+    }
+   ],
+   "duration_s": 7.459,
+   "words_per_s": 3.77,
+   "heard": "That's the world our four-year-old plane landed in. Parts of every kind are so scarce that a nearly new jet can be worth more in pieces.",
+   "wer": 0.0,
+   "f0_ratio": 1.053,
+   "end_db": -44.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.07",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "So the two engines they sold at a loss, or close to it, can end up worth more than the plane they came with.",
+   "spoken": "So the two engines they sold at a loss, or close to it, can end up worth more than the plane they came with.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.07.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.07.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 5.071,
+   "words_per_s": 4.73,
+   "heard": "So the two engines they sold at a loss, or close to it, can end up worth more than the plane they came with.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -36.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L11.01.08",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "So guess who's furious.",
+   "spoken": "So guess who's furious.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L11.01.08.wav",
+   "take": 1,
+   "take_file": "take_1235/L11.01.08.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    }
+   ],
+   "duration_s": 1.302,
+   "words_per_s": 3.07,
+   "heard": "So guess who's furious?",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -14.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "June 2026, Rio. The airlines meet, and the head of their association has a message for the engine makers:",
+   "spoken": "June twenty twenty-six, Rio. The airlines meet, and the head of their association has a message for the engine makers:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L12.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.169
+    }
+   ],
+   "duration_s": 7.018,
+   "words_per_s": 3.09,
+   "heard": "June 2026. Rio, the airlines meet, and the head of their association has a message for the engine makers.",
+   "wer": 0.0,
+   "f0_ratio": 1.169,
+   "end_db": -53.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"Stop gouging us.\"",
+   "spoken": "\"Stop gouging us.\"",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L12.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    }
+   ],
+   "duration_s": 1.091,
+   "words_per_s": 2.75,
+   "heard": "Stop gouging us.",
+   "wer": 0.0,
+   "f0_ratio": 1.155,
+   "end_db": -57.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "At six big American airline operations, from 2019 to 2025, hours flown went up about ten percent. Engine spending, about sixty-eight. The data doesn't say why.",
+   "spoken": "At six big American airline operations, from twenty nineteen to twenty twenty-five, hours flown went up about ten percent. Engine spending, about sixty-eight. The data doesn't say why.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L12.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 11.186,
+   "words_per_s": 2.76,
+   "heard": "At six big American airline operations from 2019 to 2025, hours flown went up about 10%, engine spending about 68. The data doesn't say why.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -21.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Do the makers have too much power over prices? And are they using the shortage to charge more? Somebody asks the boss of United. He's a customer, so he's not neutral.",
+   "spoken": "Do the makers have too much power over prices? And are they using the shortage to charge more? Somebody asks the boss of United. He's a customer, so he's not neutral.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L12.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.886
+    }
+   ],
+   "duration_s": 9.724,
+   "words_per_s": 3.15,
+   "heard": "Do the makers have too much power over prices, and are they using the shortage to charge more? Somebody asks the boss of United. He's a customer, so he's not neutral.",
+   "wer": 0.0,
+   "f0_ratio": 0.886,
+   "end_db": -65.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"Yes and yes.\"",
+   "spoken": "\"Yes and yes.\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L12.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": null
+    }
+   ],
+   "duration_s": 0.967,
+   "words_per_s": 3.1,
+   "heard": "Yes and yes.",
+   "wer": 0.0,
+   "f0_ratio": null,
+   "end_db": -28.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.06",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The makers see it differently. GE's boss says the prices reflect the huge investment it takes.",
+   "spoken": "The makers see it differently. G E's boss says the prices reflect the huge investment it takes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.06.wav",
+   "take": 1,
+   "take_file": "take_1235/L12.01.06.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 4.988,
+   "words_per_s": 3.23,
+   "heard": "The makers see it differently. GE's boss says the prices reflect the huge investment it takes.",
+   "wer": 0.0,
+   "f0_ratio": 0.922,
+   "end_db": -15.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L12.01.07",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So, robbery, or a late bill? While they argue, somebody else wants a slice of the cake.",
+   "spoken": "So, robbery, or a late bill? While they argue, somebody else wants a slice of the cake.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L12.01.07.wav",
+   "take": 2,
+   "take_file": "take_1237/L12.01.07.wav",
+   "seed": 1237,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.059,
+     "f0_ratio": 1.091
+    },
+    {
+     "seed": 1237,
+     "wer": 0.0,
+     "f0_ratio": 0.871
+    }
+   ],
+   "duration_s": 5.446,
+   "words_per_s": 3.12,
+   "heard": "So, robbery or a late bill. While they argue, somebody else wants a slice of the cake.",
+   "wer": 0.0,
+   "f0_ratio": 0.871,
+   "end_db": -27.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "July 2026. Airbus gets paid when it delivers the plane. Then it watches the engine earn money for thirty or forty years. And the head of its airliner business sees, quote:",
+   "spoken": "July twenty twenty-six. Airbus gets paid when it delivers the plane. Then it watches the engine earn money for thirty or forty years. And the head of its airliner business sees, quote:",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L13.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.917
+    }
+   ],
+   "duration_s": 10.987,
+   "words_per_s": 2.98,
+   "heard": "July 2026. Airbus gets paid when it delivers the plane. Then it watches the engine earn money for 30 or 40 years, and the head of its airliner business sees quote",
+   "wer": 0.0,
+   "f0_ratio": 0.917,
+   "end_db": -37.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "\"Probably a once-in-a-lifetime opportunity to rebalance the business model.\"",
+   "spoken": "\"Probably a once-in-a-lifetime opportunity to rebalance the business model.\"",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L13.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.103
+    }
+   ],
+   "duration_s": 3.615,
+   "words_per_s": 3.32,
+   "heard": "probably a once-in-a-lifetime opportunity to rebalance the business model.",
+   "wer": 0.0,
+   "f0_ratio": 1.103,
+   "end_db": -17.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "That's business talk for: move over, I brought a fork.",
+   "spoken": "That's business talk for: move over, I brought a fork.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L13.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.941
+    }
+   ],
+   "duration_s": 3.179,
+   "words_per_s": 3.15,
+   "heard": "That's business talk for. Move over, I brought a fork.",
+   "wer": 0.0,
+   "f0_ratio": 0.941,
+   "end_db": -24.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L13.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And the group behind Pratt and Whitney wants a different model too, but its own. It seems to want more of the money upfront.",
+   "spoken": "And the group behind Pratt and Whitney wants a different model too, but its own. It seems to want more of the money upfront.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L13.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.125,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 6.451,
+   "words_per_s": 3.81,
+   "heard": "and the group behind Pratt & Whitney wants a different model too, but its own. It seems to want more of the money up front.",
+   "wer": 0.125,
+   "f0_ratio": 1.0,
+   "end_db": -31.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L13.01.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So the counter may not always start in the red. Today, it often does. Let's settle the bill.",
+   "spoken": "So the counter may not always start in the red. Today, it often does. Let's settle the bill.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L13.01.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L13.01.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 5.813,
+   "words_per_s": 3.07,
+   "heard": "So the counter may not always start in the red. Today, it often does. Let's settle the bill.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -30.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Why sell a jet engine at a loss?",
+   "spoken": "Why sell a jet engine at a loss?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.01.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 2.357,
+   "words_per_s": 3.39,
+   "heard": "Why sell a jet engine at a loss?",
+   "wer": 0.0,
+   "f0_ratio": 0.933,
+   "end_db": -28.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Because that's how you get your meter on the wing. Then it turns for decades, and it pays back the loss, hour after hour, repair after repair.",
+   "spoken": "Because that's how you get your meter on the wing. Then it turns for decades, and it pays back the loss, hour after hour, repair after repair.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.01.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.891
+    }
+   ],
+   "duration_s": 8.553,
+   "words_per_s": 3.22,
+   "heard": "because that's how you get your meter on the wing. Then it turns for decades and it pays back the loss hour after hour, repair after repair.",
+   "wer": 0.0,
+   "f0_ratio": 0.891,
+   "end_db": -24.2,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Who pays? The airlines. And when a storm hits, the maker pays too. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.",
+   "spoken": "Who pays? The airlines. And when a storm hits, the maker pays too. And you, in your ticket? Airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.01.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 10.887,
+   "words_per_s": 3.53,
+   "heard": "Who pays the airlines? And when a storm hits, the maker pays too. And you, in your ticket, airlines have to find that money somewhere. But nothing we've read proves how much of it comes from you.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -35.4,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.01.04",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In 1971, the loss wasn't in the plan, and it helped bring down Rolls-Royce, long before the money could come back. Today, the loss is in the plan. And so is the wait.",
+   "spoken": "In nineteen seventy-one, the loss wasn't in the plan, and it helped bring down Rolls-Royce, long before the money could come back. Today, the loss is in the plan. And so is the wait.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.01.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.01.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 10.262,
+   "words_per_s": 3.67,
+   "heard": "In 1971, the loss wasn't in the plan, and it helped bring down Rolls-Royce long before the money could come back. Today, the loss is in the plan, and so is the wait.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -34.1,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And that engine, the one from 1971? They finished it. It flew. And it became the start of a whole family, the Trent. The blade in the oven, the ice cube? That's a Trent.",
+   "spoken": "And that engine, the one from nineteen seventy-one? They finished it. It flew. And it became the start of a whole family, the Trent. The blade in the oven, the ice cube? That's a Trent.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.01.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.02.01.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 10.575,
+   "words_per_s": 3.36,
+   "heard": "And that engine, the one from 1971, they finished it. It flew, and it became the start of a whole family, the Trent, the blade in the oven, the ice cube, that's a Trent.",
+   "wer": 0.0,
+   "f0_ratio": 1.189,
+   "end_db": -20.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So next time you get the window seat, look at the wing. Somebody may have lost money to put that engine there.",
+   "spoken": "So next time you get the window seat, look at the wing. Somebody may have lost money to put that engine there.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.02.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.084
+    }
+   ],
+   "duration_s": 5.585,
+   "words_per_s": 3.91,
+   "heard": "So next time you get the window seat, look at the wing. Somebody may have lost money to put that engine there.",
+   "wer": 0.0,
+   "f0_ratio": 1.084,
+   "end_db": -34.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Don't feel bad for them. The meter's running.",
+   "spoken": "Don't feel bad for them. The meter's running.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.03.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 2.382,
+   "words_per_s": 3.6,
+   "heard": "Don't feel bad for them, the meter's running.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -25.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.04",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "If you ran an airline, would you pay by the hour, or by the breakdown? Tell me in the comments.",
+   "spoken": "If you ran an airline, would you pay by the hour, or by the breakdown? Tell me in the comments.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.04.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.02.04.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 5.183,
+   "words_per_s": 3.75,
+   "heard": "If you ran an airline, would you pay by the hour or by the breakdown? Tell me in the comments.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -16.0,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L14.02.05",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Liked it? Bell, like, share!",
+   "spoken": "Liked it? Bell, like, share!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L14.02.05.wav",
+   "take": 1,
+   "take_file": "take_1235/L14.02.05.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 2.147,
+   "words_per_s": 2.49,
+   "heard": "Liked it? Bell like share?",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -43.1,
+   "retake": false,
+   "status": "ok"
+  }
+ ]
+}

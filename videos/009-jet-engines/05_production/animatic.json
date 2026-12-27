@@ -1,0 +1,5623 @@
+{
+ "video": "009-jet-engines",
+ "kind": "custom scenes: system/remotion/src/v009",
+ "fps": 30,
+ "duration": 914.7333333333333,
+ "audio": "v3/009-jet-engines/voice.wav",
+ "blocks": [
+  {
+   "id": "B01.01",
+   "from": 0,
+   "to": 4.086,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B01.02",
+   "from": 4.086,
+   "to": 18.163,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B01.03",
+   "from": 18.163,
+   "to": 25.709,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.01",
+   "from": 25.709,
+   "to": 46.342,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.02",
+   "from": 46.342,
+   "to": 63.871,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.03",
+   "from": 63.871,
+   "to": 105.894,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.01",
+   "from": 105.894,
+   "to": 136.007,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.02",
+   "from": 136.007,
+   "to": 166.285,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.03",
+   "from": 166.285,
+   "to": 217.458,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.04",
+   "from": 217.458,
+   "to": 241.683,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B04.01",
+   "from": 241.683,
+   "to": 276.971,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B05.01",
+   "from": 276.971,
+   "to": 309.625,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.01",
+   "from": 309.625,
+   "to": 353.384,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.02",
+   "from": 353.384,
+   "to": 375.733,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B07.01",
+   "from": 375.733,
+   "to": 394.477,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B07.02",
+   "from": 394.477,
+   "to": 425.352,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B08.01",
+   "from": 425.352,
+   "to": 456.615,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B08.02",
+   "from": 456.615,
+   "to": 504.842,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B08.03",
+   "from": 504.842,
+   "to": 561.774,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B09.01",
+   "from": 561.774,
+   "to": 601.958,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B09.02",
+   "from": 601.958,
+   "to": 638.893,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B10.01",
+   "from": 638.893,
+   "to": 667.511,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B10.02",
+   "from": 667.511,
+   "to": 714.322,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B11.01",
+   "from": 714.322,
+   "to": 762.513,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B12.01",
+   "from": 762.513,
+   "to": 807.633,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B13.01",
+   "from": 807.633,
+   "to": 840.978,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B14.01",
+   "from": 840.978,
+   "to": 876.637,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B14.02",
+   "from": 876.637,
+   "to": 914.7333333333333,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  }
+ ],
+ "shots": [
+  {
+   "id": "001",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 0,
+   "to": 3.736,
+   "cam": {
+    "x": 1010,
+    "y": 600,
+    "zoom": 1.12
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 0.98
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plane comes apart"
+  },
+  {
+   "id": "002",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 3.736,
+   "to": 10.263,
+   "cam": {
+    "x": 700,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "cloth, red counter, the safe"
+  },
+  {
+   "id": "003",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 10.263,
+   "to": 13.813,
+   "cam": {
+    "x": 1080,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1520,
+    "y": 610,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "cloth, red counter, the safe"
+  },
+  {
+   "id": "004",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 13.813,
+   "to": 17.613,
+   "cam": {
+    "x": 1520,
+    "y": 610,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1650,
+    "y": 590,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "cloth, red counter, the safe"
+  },
+  {
+   "id": "005",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 17.613,
+   "to": 21.103,
+   "cam": {
+    "x": 1080,
+    "y": 610,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1080,
+    "y": 590,
+    "zoom": 2.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the question (HOLD)"
+  },
+  {
+   "id": "006",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 21.103,
+   "to": 24.959,
+   "cam": {
+    "x": 900,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 661.9339699664674,
+    "y": 560.5801909899402,
+    "zoom": 2.0931784678073293
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the question (HOLD)"
+  },
+  {
+   "id": "007",
+   "scene": "S02",
+   "block": "B01.03",
+   "from": 24.959,
+   "to": 27.089,
+   "cam": {
+    "x": 520,
+    "y": 330,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 560,
+    "y": 380,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "years back to 1962; the Viper meets its drone"
+  },
+  {
+   "id": "008",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 27.089,
+   "to": 29.769,
+   "cam": {
+    "x": 560,
+    "y": 380,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1190,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "years back to 1962; the Viper meets its drone"
+  },
+  {
+   "id": "009",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 29.769,
+   "to": 32.939,
+   "cam": {
+    "x": 1190,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1180,
+    "y": 720,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "years back to 1962; the Viper meets its drone"
+  },
+  {
+   "id": "010",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 32.939,
+   "to": 36.179,
+   "cam": {
+    "x": 1100,
+    "y": 700,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1000,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "years back to 1962; the Viper meets its drone"
+  },
+  {
+   "id": "011",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 36.179,
+   "to": 39.439,
+   "cam": {
+    "x": 1000,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 730,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "years back to 1962; the Viper meets its drone"
+  },
+  {
+   "id": "012",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 39.439,
+   "to": 46.042,
+   "cam": {
+    "x": 960,
+    "y": 730,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "years back to 1962; the Viper meets its drone"
+  },
+  {
+   "id": "013",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 46.042,
+   "to": 48.882,
+   "cam": {
+    "x": 700,
+    "y": 720,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1100,
+    "y": 700,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the garage gets paid at each breakdown"
+  },
+  {
+   "id": "014",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 48.882,
+   "to": 51.595,
+   "cam": {
+    "x": 1100,
+    "y": 700,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1300,
+    "y": 720,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the garage gets paid at each breakdown"
+  },
+  {
+   "id": "015",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 51.595,
+   "to": 55.008,
+   "cam": {
+    "x": 1560,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1560,
+    "y": 620,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the garage gets paid at each breakdown"
+  },
+  {
+   "id": "016",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 55.008,
+   "to": 56.218,
+   "cam": {
+    "x": 340,
+    "y": 600,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 340,
+    "y": 600,
+    "zoom": 2.15
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the garage gets paid at each breakdown"
+  },
+  {
+   "id": "017",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 56.218,
+   "to": 63.571,
+   "cam": {
+    "x": 960,
+    "y": 690,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1000,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the garage gets paid at each breakdown"
+  },
+  {
+   "id": "018",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 63.571,
+   "to": 68.521,
+   "cam": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1080,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "019",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 68.521,
+   "to": 72.017,
+   "cam": {
+    "x": 1080,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1120,
+    "y": 660,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "020",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 72.017,
+   "to": 77.767,
+   "cam": {
+    "x": 960,
+    "y": 540,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.02
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "021",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 77.767,
+   "to": 81.267,
+   "cam": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.02
+   },
+   "pan": {
+    "x": 800,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "022",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 81.267,
+   "to": 83.471,
+   "cam": {
+    "x": 800,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 720,
+    "y": 620,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "023",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 83.471,
+   "to": 87.461,
+   "cam": {
+    "x": 720,
+    "y": 580,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "024",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 87.461,
+   "to": 90.1,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 940,
+    "y": 660,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "025",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 90.1,
+   "to": 95.07,
+   "cam": {
+    "x": 1180,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1000,
+    "y": 610,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "026",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 95.07,
+   "to": 98.866,
+   "cam": {
+    "x": 1000,
+    "y": 610,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1080,
+    "y": 590,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "027",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 98.866,
+   "to": 105.444,
+   "cam": {
+    "x": 1120,
+    "y": 740,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1120,
+    "y": 720,
+    "zoom": 3.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the taxi meter: the same breakdown changes sides"
+  },
+  {
+   "id": "028",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 105.444,
+   "to": 108.414,
+   "cam": {
+    "x": 1080,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "an ice cube in the oven"
+  },
+  {
+   "id": "029",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 108.414,
+   "to": 110.669,
+   "cam": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 960,
+    "y": 770,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "an ice cube in the oven"
+  },
+  {
+   "id": "030",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 110.669,
+   "to": 112.829,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "what the blade does; the oven turned up"
+  },
+  {
+   "id": "031",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 112.829,
+   "to": 116.129,
+   "cam": {
+    "x": 560,
+    "y": 600,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1000,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "what the blade does; the oven turned up"
+  },
+  {
+   "id": "032",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 116.129,
+   "to": 119.229,
+   "cam": {
+    "x": 1000,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1240,
+    "y": 600,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "what the blade does; the oven turned up"
+  },
+  {
+   "id": "033",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 119.229,
+   "to": 122.589,
+   "cam": {
+    "x": 1240,
+    "y": 600,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "what the blade does; the oven turned up"
+  },
+  {
+   "id": "034",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 122.589,
+   "to": 126.749,
+   "cam": {
+    "x": 1120,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1240,
+    "y": 610,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "what the blade does; the oven turned up"
+  },
+  {
+   "id": "035",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 126.749,
+   "to": 133.427,
+   "cam": {
+    "x": 1240,
+    "y": 610,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1200,
+    "y": 630,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "what the blade does; the oven turned up"
+  },
+  {
+   "id": "036",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 133.427,
+   "to": 135.707,
+   "cam": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 480,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "what the blade does; the oven turned up"
+  },
+  {
+   "id": "037",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 135.707,
+   "to": 140.327,
+   "cam": {
+    "x": 1000,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1060,
+    "y": 540,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the curtain of air of a shop"
+  },
+  {
+   "id": "038",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 140.327,
+   "to": 145.538,
+   "cam": {
+    "x": 1060,
+    "y": 540,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 860,
+    "y": 610,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the curtain of air of a shop"
+  },
+  {
+   "id": "039",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 145.538,
+   "to": 150.428,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the film of air on the blade"
+  },
+  {
+   "id": "040",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 150.428,
+   "to": 152.968,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 980,
+    "y": 560,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the film of air on the blade"
+  },
+  {
+   "id": "041",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 152.968,
+   "to": 156.512,
+   "cam": {
+    "x": 980,
+    "y": 560,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1000,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the film of air on the blade"
+  },
+  {
+   "id": "042",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 156.512,
+   "to": 161.332,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the film of air on the blade"
+  },
+  {
+   "id": "043",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 161.332,
+   "to": 165.985,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1120,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the film of air on the blade"
+  },
+  {
+   "id": "044",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 165.985,
+   "to": 173.165,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a bus hangs from one blade"
+  },
+  {
+   "id": "045",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 173.165,
+   "to": 177.543,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 520,
+    "zoom": 0.95
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a bus hangs from one blade"
+  },
+  {
+   "id": "046",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 177.543,
+   "to": 184.853,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 960,
+    "y": 690,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "sugar, metal, then one crystal"
+  },
+  {
+   "id": "047",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 184.853,
+   "to": 191.949,
+   "cam": {
+    "x": 960,
+    "y": 690,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 690,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "sugar, metal, then one crystal"
+  },
+  {
+   "id": "048",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 191.949,
+   "to": 196.758,
+   "cam": {
+    "x": 960,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "sugar, metal, then one crystal"
+  },
+  {
+   "id": "049",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 196.758,
+   "to": 202.268,
+   "cam": {
+    "x": 960,
+    "y": 500,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 780,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one crystal gets through the corkscrew"
+  },
+  {
+   "id": "050",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 202.268,
+   "to": 206.608,
+   "cam": {
+    "x": 960,
+    "y": 780,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 2.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "one crystal gets through the corkscrew"
+  },
+  {
+   "id": "051",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 206.608,
+   "to": 209.368,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 2.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 2.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "one crystal gets through the corkscrew"
+  },
+  {
+   "id": "052",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 209.368,
+   "to": 211.768,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 2.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "one crystal gets through the corkscrew"
+  },
+  {
+   "id": "053",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 211.768,
+   "to": 217.158,
+   "cam": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1130,
+    "y": 450,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "one crystal gets through the corkscrew"
+  },
+  {
+   "id": "054",
+   "scene": "S03",
+   "block": "B03.04",
+   "from": 217.158,
+   "to": 221.678,
+   "cam": {
+    "x": 760,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1100,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "its weight in silver"
+  },
+  {
+   "id": "055",
+   "scene": "S03",
+   "block": "B03.04",
+   "from": 221.678,
+   "to": 225.841,
+   "cam": {
+    "x": 1100,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1240,
+    "y": 590,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "its weight in silver"
+  },
+  {
+   "id": "056",
+   "scene": "S03",
+   "block": "B03.04",
+   "from": 225.841,
+   "to": 230.322,
+   "cam": {
+    "x": 1480,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1560,
+    "y": 650,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "its weight in silver"
+  },
+  {
+   "id": "057",
+   "scene": "S03",
+   "block": "B03.04",
+   "from": 230.322,
+   "to": 233.862,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a fixed price, before the cost"
+  },
+  {
+   "id": "058",
+   "scene": "S03",
+   "block": "B03.04",
+   "from": 233.862,
+   "to": 241.283,
+   "cam": {
+    "x": 860,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a fixed price, before the cost"
+  },
+  {
+   "id": "059",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 241.283,
+   "to": 245.383,
+   "cam": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1130,
+    "y": 520,
+    "zoom": 1.02
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the baker signs before the recipe"
+  },
+  {
+   "id": "060",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 245.383,
+   "to": 248.723,
+   "cam": {
+    "x": 1130,
+    "y": 520,
+    "zoom": 1.02
+   },
+   "pan": {
+    "x": 960,
+    "y": 780,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the baker signs before the recipe"
+  },
+  {
+   "id": "061",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 248.723,
+   "to": 251.459,
+   "cam": {
+    "x": 960,
+    "y": 780,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1250,
+    "y": 480,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the baker signs before the recipe"
+  },
+  {
+   "id": "062",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 251.459,
+   "to": 253.241,
+   "cam": {
+    "x": 700,
+    "y": 620,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 700,
+    "y": 610,
+    "zoom": 2.05
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the baker signs before the recipe"
+  },
+  {
+   "id": "063",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 253.241,
+   "to": 258.801,
+   "cam": {
+    "x": 1400,
+    "y": 330,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1040,
+    "y": 720,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Rolls-Royce signs with Lockheed"
+  },
+  {
+   "id": "064",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 258.801,
+   "to": 262.648,
+   "cam": {
+    "x": 1040,
+    "y": 720,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 700,
+    "y": 540,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "Rolls-Royce signs with Lockheed"
+  },
+  {
+   "id": "065",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 262.648,
+   "to": 266.808,
+   "cam": {
+    "x": 1030,
+    "y": 740,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1070,
+    "y": 730,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Rolls-Royce signs with Lockheed"
+  },
+  {
+   "id": "066",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 266.808,
+   "to": 273.302,
+   "cam": {
+    "x": 1070,
+    "y": 730,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1160,
+    "y": 700,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "Rolls-Royce signs with Lockheed"
+  },
+  {
+   "id": "067",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 273.302,
+   "to": 275.048,
+   "cam": {
+    "x": 1330,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1330,
+    "y": 630,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Rolls-Royce signs with Lockheed"
+  },
+  {
+   "id": "068",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 275.048,
+   "to": 276.671,
+   "cam": {
+    "x": 780,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 780,
+    "y": 630,
+    "zoom": 1.8
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Rolls-Royce signs with Lockheed"
+  },
+  {
+   "id": "069",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 276.671,
+   "to": 279.271,
+   "cam": {
+    "x": 1080,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1080,
+    "y": 590,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "black carbon blades, the hen walks in, the fan bursts"
+  },
+  {
+   "id": "070",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 279.271,
+   "to": 282.751,
+   "cam": {
+    "x": 1080,
+    "y": 590,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1080,
+    "y": 590,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "black carbon blades, the hen walks in, the fan bursts"
+  },
+  {
+   "id": "071",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 282.751,
+   "to": 284.815,
+   "cam": {
+    "x": 1080,
+    "y": 590,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 1040,
+    "y": 620,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "black carbon blades, the hen walks in, the fan bursts"
+  },
+  {
+   "id": "072",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 284.815,
+   "to": 288.805,
+   "cam": {
+    "x": 800,
+    "y": 680,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 720,
+    "y": 660,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "black carbon blades, the hen walks in, the fan bursts"
+  },
+  {
+   "id": "073",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 288.805,
+   "to": 292.09,
+   "cam": {
+    "x": 720,
+    "y": 660,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 760,
+    "y": 650,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "black carbon blades, the hen walks in, the fan bursts"
+  },
+  {
+   "id": "074",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 292.09,
+   "to": 296.319,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1080,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "black carbon blades, the hen walks in, the fan bursts"
+  },
+  {
+   "id": "075",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 296.319,
+   "to": 302.254,
+   "cam": {
+    "x": 1080,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1160,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "black carbon blades, the hen walks in, the fan bursts"
+  },
+  {
+   "id": "076",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 302.254,
+   "to": 306.503,
+   "cam": {
+    "x": 640,
+    "y": 830,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 990,
+    "y": 560,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the hen has not moved; only a dent"
+  },
+  {
+   "id": "077",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 306.503,
+   "to": 309.325,
+   "cam": {
+    "x": 1150,
+    "y": 760,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1150,
+    "y": 890,
+    "zoom": 2.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the hen has not moved; only a dent"
+  },
+  {
+   "id": "078",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 309.325,
+   "to": 312.245,
+   "cam": {
+    "x": 900,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 700,
+    "y": 420,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the sum on the blackboard, the scale"
+  },
+  {
+   "id": "079",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 312.245,
+   "to": 314.725,
+   "cam": {
+    "x": 700,
+    "y": 420,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1180,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the sum on the blackboard, the scale"
+  },
+  {
+   "id": "080",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 314.725,
+   "to": 319.645,
+   "cam": {
+    "x": 1180,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1330,
+    "y": 600,
+    "zoom": 1.3500000000000003
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the sum on the blackboard, the scale"
+  },
+  {
+   "id": "081",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 319.645,
+   "to": 323.647,
+   "cam": {
+    "x": 1330,
+    "y": 600,
+    "zoom": 1.3500000000000003
+   },
+   "pan": {
+    "x": 620,
+    "y": 370,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the sum on the blackboard, the scale"
+  },
+  {
+   "id": "082",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 323.647,
+   "to": 324.742,
+   "cam": {
+    "x": 640,
+    "y": 370,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 640,
+    "y": 370,
+    "zoom": 2.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the sum on the blackboard, the scale"
+  },
+  {
+   "id": "083",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 324.742,
+   "to": 327.349,
+   "cam": {
+    "x": 1330,
+    "y": 590,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1350,
+    "y": 580,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the sum on the blackboard, the scale"
+  },
+  {
+   "id": "084",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 327.349,
+   "to": 330.267,
+   "cam": {
+    "x": 1350,
+    "y": 580,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 650,
+    "y": 390,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the sum on the blackboard, the scale"
+  },
+  {
+   "id": "085",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 330.267,
+   "to": 332.68,
+   "cam": {
+    "x": 1250,
+    "y": 700,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1200,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "every cake takes a coin out"
+  },
+  {
+   "id": "086",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 332.68,
+   "to": 335.1,
+   "cam": {
+    "x": 1200,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1380,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "every cake takes a coin out"
+  },
+  {
+   "id": "087",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 335.1,
+   "to": 342.52,
+   "cam": {
+    "x": 1380,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 680,
+    "y": 380,
+    "zoom": 1.5500000000000003
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "every cake takes a coin out"
+  },
+  {
+   "id": "088",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 342.52,
+   "to": 344.696,
+   "cam": {
+    "x": 680,
+    "y": 380,
+    "zoom": 1.5500000000000003
+   },
+   "pan": {
+    "x": 640,
+    "y": 330,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "every cake takes a coin out"
+  },
+  {
+   "id": "089",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 344.696,
+   "to": 347.756,
+   "cam": {
+    "x": 900,
+    "y": 500,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 720,
+    "y": 360,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "every cake takes a coin out"
+  },
+  {
+   "id": "090",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 347.756,
+   "to": 352.934,
+   "cam": {
+    "x": 720,
+    "y": 360,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 640,
+    "y": 340,
+    "zoom": 1.85
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "every cake takes a coin out"
+  },
+  {
+   "id": "091",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 352.934,
+   "to": 356.584,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the lights go out one by one (HOLD)"
+  },
+  {
+   "id": "092",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 356.584,
+   "to": 361.29,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1380,
+    "y": 700,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the lights go out one by one (HOLD)"
+  },
+  {
+   "id": "093",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 361.29,
+   "to": 368.76,
+   "cam": {
+    "x": 1080,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1080,
+    "y": 680,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the lights go out one by one (HOLD)"
+  },
+  {
+   "id": "094",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 368.76,
+   "to": 371.46,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "then why still today"
+  },
+  {
+   "id": "095",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 371.46,
+   "to": 375.433,
+   "cam": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 860,
+    "y": 650,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "then why still today"
+  },
+  {
+   "id": "096",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 375.433,
+   "to": 380.473,
+   "cam": {
+    "x": 700,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 720,
+    "y": 720,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the envoy, the bag, then the box of bolts"
+  },
+  {
+   "id": "097",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 380.473,
+   "to": 385.411,
+   "cam": {
+    "x": 720,
+    "y": 720,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1200,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the envoy, the bag, then the box of bolts"
+  },
+  {
+   "id": "098",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 385.411,
+   "to": 388.231,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 560,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the envoy, the bag, then the box of bolts"
+  },
+  {
+   "id": "099",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 388.231,
+   "to": 392.287,
+   "cam": {
+    "x": 560,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1370,
+    "y": 740,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the envoy, the bag, then the box of bolts"
+  },
+  {
+   "id": "100",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 392.287,
+   "to": 394.077,
+   "cam": {
+    "x": 1370,
+    "y": 750,
+    "zoom": 2.6
+   },
+   "pan": {
+    "x": 1370,
+    "y": 750,
+    "zoom": 2.9
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the envoy, the bag, then the box of bolts"
+  },
+  {
+   "id": "101",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 394.077,
+   "to": 396.257,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1330,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the Commons; a minister seen from behind"
+  },
+  {
+   "id": "102",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 396.257,
+   "to": 398.647,
+   "cam": {
+    "x": 1330,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1000,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the Commons; a minister seen from behind"
+  },
+  {
+   "id": "103",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 398.647,
+   "to": 401.35,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 540.0000773915132,
+    "zoom": 1.3999993860526434
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the Commons; a minister seen from behind"
+  },
+  {
+   "id": "104",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 401.35,
+   "to": 403.67,
+   "cam": {
+    "x": 520,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1100,
+    "y": 690,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "lose now, earn later: the road is too long"
+  },
+  {
+   "id": "105",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 403.67,
+   "to": 406.85,
+   "cam": {
+    "x": 1100,
+    "y": 690,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 420,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "lose now, earn later: the road is too long"
+  },
+  {
+   "id": "106",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 406.85,
+   "to": 410.573,
+   "cam": {
+    "x": 420,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1030,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "lose now, earn later: the road is too long"
+  },
+  {
+   "id": "107",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 410.573,
+   "to": 413.513,
+   "cam": {
+    "x": 900,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 780,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the first green spark"
+  },
+  {
+   "id": "108",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 413.513,
+   "to": 416.427,
+   "cam": {
+    "x": 780,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 800,
+    "y": 760,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the first green spark"
+  },
+  {
+   "id": "109",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 416.427,
+   "to": 421.71,
+   "cam": {
+    "x": 1080,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1080,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "second call, then: an accident into a plan?"
+  },
+  {
+   "id": "110",
+   "scene": "S07",
+   "block": "B07.02",
+   "from": 421.71,
+   "to": 425.052,
+   "cam": {
+    "x": 1060,
+    "y": 620,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1000,
+    "y": 560,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "second call, then: an accident into a plan?"
+  },
+  {
+   "id": "111",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 425.052,
+   "to": 428.092,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1180,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "delivery day, the counter falls, the quote"
+  },
+  {
+   "id": "112",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 428.092,
+   "to": 430.412,
+   "cam": {
+    "x": 1180,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1040,
+    "y": 740,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "delivery day, the counter falls, the quote"
+  },
+  {
+   "id": "113",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 430.412,
+   "to": 435.276,
+   "cam": {
+    "x": 1040,
+    "y": 740,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 720,
+    "y": 520,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "delivery day, the counter falls, the quote"
+  },
+  {
+   "id": "114",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 435.276,
+   "to": 439.683,
+   "cam": {
+    "x": 680,
+    "y": 460,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 660,
+    "y": 430,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "delivery day, the counter falls, the quote"
+  },
+  {
+   "id": "115",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 439.683,
+   "to": 443.733,
+   "cam": {
+    "x": 1300,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1420,
+    "y": 700,
+    "zoom": 1.7000000000000002
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the workshop, the printer and its ink"
+  },
+  {
+   "id": "116",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 443.733,
+   "to": 446.813,
+   "cam": {
+    "x": 1420,
+    "y": 700,
+    "zoom": 1.7000000000000002
+   },
+   "pan": {
+    "x": 660,
+    "y": 690,
+    "zoom": 1.7000000000000002
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the workshop, the printer and its ink"
+  },
+  {
+   "id": "117",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 446.813,
+   "to": 449.644,
+   "cam": {
+    "x": 660,
+    "y": 690,
+    "zoom": 1.7000000000000002
+   },
+   "pan": {
+    "x": 1080,
+    "y": 720,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the workshop, the printer and its ink"
+  },
+  {
+   "id": "118",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 449.644,
+   "to": 452.104,
+   "cam": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1040,
+    "y": 620,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the workshop, the printer and its ink"
+  },
+  {
+   "id": "119",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 452.104,
+   "to": 456.315,
+   "cam": {
+    "x": 1040,
+    "y": 620,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1010,
+    "y": 610,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the workshop, the printer and its ink"
+  },
+  {
+   "id": "120",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 456.315,
+   "to": 461.971,
+   "cam": {
+    "x": 860,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 850,
+    "y": 530,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "taken apart; the disc with an expiry date"
+  },
+  {
+   "id": "121",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 461.971,
+   "to": 464.411,
+   "cam": {
+    "x": 820,
+    "y": 540,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 640,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "taken apart; the disc with an expiry date"
+  },
+  {
+   "id": "122",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 464.411,
+   "to": 468.711,
+   "cam": {
+    "x": 640,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1480,
+    "y": 540,
+    "zoom": 1.6999999999999997
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "taken apart; the disc with an expiry date"
+  },
+  {
+   "id": "123",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 468.711,
+   "to": 471.651,
+   "cam": {
+    "x": 1480,
+    "y": 540,
+    "zoom": 1.6999999999999997
+   },
+   "pan": {
+    "x": 1420,
+    "y": 540,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "taken apart; the disc with an expiry date"
+  },
+  {
+   "id": "124",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 471.651,
+   "to": 476.212,
+   "cam": {
+    "x": 1420,
+    "y": 540,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1240,
+    "y": 600,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "taken apart; the disc with an expiry date"
+  },
+  {
+   "id": "125",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 476.212,
+   "to": 477.536,
+   "cam": {
+    "x": 700,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 720,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "still good? not at ten thousand metres"
+  },
+  {
+   "id": "126",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 477.536,
+   "to": 480.432,
+   "cam": {
+    "x": 1180,
+    "y": 560,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1120.0089245394704,
+    "y": 540.0029748464901,
+    "zoom": 1.399976400717984
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "still good? not at ten thousand metres"
+  },
+  {
+   "id": "127",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 480.432,
+   "to": 482.972,
+   "cam": {
+    "x": 520,
+    "y": 620,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 640,
+    "y": 760,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the bill rolls across the floor"
+  },
+  {
+   "id": "128",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 482.972,
+   "to": 488.512,
+   "cam": {
+    "x": 640,
+    "y": 760,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1330,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the bill rolls across the floor"
+  },
+  {
+   "id": "129",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 488.512,
+   "to": 491.592,
+   "cam": {
+    "x": 1330,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1400,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the bill rolls across the floor"
+  },
+  {
+   "id": "130",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 491.592,
+   "to": 497.027,
+   "cam": {
+    "x": 1400,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1240,
+    "y": 460,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the bill rolls across the floor"
+  },
+  {
+   "id": "131",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 497.027,
+   "to": 499.065,
+   "cam": {
+    "x": 1100,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1020,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the parts shop: the same people"
+  },
+  {
+   "id": "132",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 499.065,
+   "to": 501.605,
+   "cam": {
+    "x": 980,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 960,
+    "y": 650,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the parts shop: the same people"
+  },
+  {
+   "id": "133",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 501.605,
+   "to": 504.542,
+   "cam": {
+    "x": 960,
+    "y": 650,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the parts shop: the same people"
+  },
+  {
+   "id": "134",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 504.542,
+   "to": 507.562,
+   "cam": {
+    "x": 640,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 480,
+    "y": 680,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "independents, and the red carpet"
+  },
+  {
+   "id": "135",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 507.562,
+   "to": 511.082,
+   "cam": {
+    "x": 480,
+    "y": 680,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1200,
+    "y": 700,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "independents, and the red carpet"
+  },
+  {
+   "id": "136",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 511.082,
+   "to": 513.082,
+   "cam": {
+    "x": 1200,
+    "y": 700,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1300,
+    "y": 740,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "independents, and the red carpet"
+  },
+  {
+   "id": "137",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 513.082,
+   "to": 515.617,
+   "cam": {
+    "x": 1300,
+    "y": 740,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 620,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "independents, and the red carpet"
+  },
+  {
+   "id": "138",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 515.617,
+   "to": 520.647,
+   "cam": {
+    "x": 1100,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 760,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the taxi meter of 1962 on a wing"
+  },
+  {
+   "id": "139",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 520.647,
+   "to": 523.587,
+   "cam": {
+    "x": 760,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter of 1962 on a wing"
+  },
+  {
+   "id": "140",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 523.587,
+   "to": 526.967,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1460,
+    "y": 720,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter of 1962 on a wing"
+  },
+  {
+   "id": "141",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 526.967,
+   "to": 532.451,
+   "cam": {
+    "x": 1460,
+    "y": 720,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1340,
+    "y": 500,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the taxi meter of 1962 on a wing"
+  },
+  {
+   "id": "142",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 532.451,
+   "to": 535.661,
+   "cam": {
+    "x": 760,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 660,
+    "y": 730,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one coin, three coins"
+  },
+  {
+   "id": "143",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 535.661,
+   "to": 538.701,
+   "cam": {
+    "x": 660,
+    "y": 730,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 980,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "one coin, three coins"
+  },
+  {
+   "id": "144",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 538.701,
+   "to": 541.761,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1360,
+    "y": 740,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "birthday cakes line up; eleven, then green"
+  },
+  {
+   "id": "145",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 541.761,
+   "to": 544.961,
+   "cam": {
+    "x": 1360,
+    "y": 740,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 620,
+    "y": 760,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "birthday cakes line up; eleven, then green"
+  },
+  {
+   "id": "146",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 544.961,
+   "to": 547.641,
+   "cam": {
+    "x": 620,
+    "y": 760,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 900,
+    "y": 760,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "birthday cakes line up; eleven, then green"
+  },
+  {
+   "id": "147",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 547.641,
+   "to": 551.092,
+   "cam": {
+    "x": 900,
+    "y": 760,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 940,
+    "y": 760,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "birthday cakes line up; eleven, then green"
+  },
+  {
+   "id": "148",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 551.092,
+   "to": 552.236,
+   "cam": {
+    "x": 960,
+    "y": 820,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 800,
+    "zoom": 1.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "birthday cakes line up; eleven, then green"
+  },
+  {
+   "id": "149",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 552.236,
+   "to": 557.097,
+   "cam": {
+    "x": 1000,
+    "y": 780,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "birthday cakes line up; eleven, then green"
+  },
+  {
+   "id": "150",
+   "scene": "S08",
+   "block": "B08.03",
+   "from": 557.097,
+   "to": 561.474,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "why not everybody?"
+  },
+  {
+   "id": "151",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 561.474,
+   "to": 564.541,
+   "cam": {
+    "x": 700,
+    "y": 760,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 720,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a newcomer builds a palace of a bakery"
+  },
+  {
+   "id": "152",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 564.541,
+   "to": 569.301,
+   "cam": {
+    "x": 1080,
+    "y": 620,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a newcomer builds a palace of a bakery"
+  },
+  {
+   "id": "153",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 569.301,
+   "to": 573.281,
+   "cam": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 660,
+    "y": 780,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a newcomer builds a palace of a bakery"
+  },
+  {
+   "id": "154",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 573.281,
+   "to": 576.437,
+   "cam": {
+    "x": 660,
+    "y": 780,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1320,
+    "y": 690,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a newcomer builds a palace of a bakery"
+  },
+  {
+   "id": "155",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 576.437,
+   "to": 582.637,
+   "cam": {
+    "x": 480,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 500,
+    "y": 780,
+    "zoom": 1.7000000000000002
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a full diary, an empty diary, a wall"
+  },
+  {
+   "id": "156",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 582.637,
+   "to": 587.85,
+   "cam": {
+    "x": 500,
+    "y": 780,
+    "zoom": 1.7000000000000002
+   },
+   "pan": {
+    "x": 1460,
+    "y": 760,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a full diary, an empty diary, a wall"
+  },
+  {
+   "id": "157",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 587.85,
+   "to": 593.326,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1100,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a full diary, an empty diary, a wall"
+  },
+  {
+   "id": "158",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 593.326,
+   "to": 596.906,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 620,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the club: two makers at the door"
+  },
+  {
+   "id": "159",
+   "scene": "S09",
+   "block": "B09.01",
+   "from": 596.906,
+   "to": 601.658,
+   "cam": {
+    "x": 620,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1340,
+    "y": 590,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the club: two makers at the door"
+  },
+  {
+   "id": "160",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 601.658,
+   "to": 604.218,
+   "cam": {
+    "x": 700,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 800,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the C919 and the switch"
+  },
+  {
+   "id": "161",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 604.218,
+   "to": 606.978,
+   "cam": {
+    "x": 800,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1080,
+    "y": 780,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the C919 and the switch"
+  },
+  {
+   "id": "162",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 606.978,
+   "to": 609.958,
+   "cam": {
+    "x": 1080,
+    "y": 780,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1440,
+    "y": 620,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the C919 and the switch"
+  },
+  {
+   "id": "163",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 609.958,
+   "to": 613.996,
+   "cam": {
+    "x": 1440,
+    "y": 620,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1360,
+    "y": 660,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the C919 and the switch"
+  },
+  {
+   "id": "164",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 613.996,
+   "to": 616.916,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the model under glass gathers dust"
+  },
+  {
+   "id": "165",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 616.916,
+   "to": 620.716,
+   "cam": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1200,
+    "y": 460,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the model under glass gathers dust"
+  },
+  {
+   "id": "166",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 620.716,
+   "to": 624.831,
+   "cam": {
+    "x": 1200,
+    "y": 460,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1240,
+    "y": 430,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the model under glass gathers dust"
+  },
+  {
+   "id": "167",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 624.831,
+   "to": 627.901,
+   "cam": {
+    "x": 620,
+    "y": 720,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1240,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the entrance exam, then the cakes"
+  },
+  {
+   "id": "168",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 627.901,
+   "to": 632.92,
+   "cam": {
+    "x": 1240,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the entrance exam, then the cakes"
+  },
+  {
+   "id": "169",
+   "scene": "S09",
+   "block": "B09.02",
+   "from": 632.92,
+   "to": 638.593,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the bill runs the other way"
+  },
+  {
+   "id": "170",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 638.593,
+   "to": 641.573,
+   "cam": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "an insurance shop; then hail"
+  },
+  {
+   "id": "171",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 641.573,
+   "to": 643.933,
+   "cam": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "an insurance shop; then hail"
+  },
+  {
+   "id": "172",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 643.933,
+   "to": 646.127,
+   "cam": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1000,
+    "y": 600.0039849829891,
+    "zoom": 1.0000181638725203
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "an insurance shop; then hail"
+  },
+  {
+   "id": "173",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 646.127,
+   "to": 651.587,
+   "cam": {
+    "x": 1380,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 700,
+    "y": 480,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a hundred coins, one repair, ten repairs"
+  },
+  {
+   "id": "174",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 651.587,
+   "to": 655.967,
+   "cam": {
+    "x": 700,
+    "y": 480,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 620,
+    "y": 460,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a hundred coins, one repair, ten repairs"
+  },
+  {
+   "id": "175",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 655.967,
+   "to": 659.149,
+   "cam": {
+    "x": 620,
+    "y": 460,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1430,
+    "y": 680,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a hundred coins, one repair, ten repairs"
+  },
+  {
+   "id": "176",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 659.149,
+   "to": 663.983,
+   "cam": {
+    "x": 620,
+    "y": 460,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1300,
+    "y": 620,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a hundred coins, one repair, ten repairs"
+  },
+  {
+   "id": "177",
+   "scene": "S10",
+   "block": "B10.01",
+   "from": 663.983,
+   "to": 667.211,
+   "cam": {
+    "x": 1440,
+    "y": 560,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1440,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a hundred coins, one repair, ten repairs"
+  },
+  {
+   "id": "178",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 667.211,
+   "to": 670.531,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1060,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "powder, press, disc, one dark speck"
+  },
+  {
+   "id": "179",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 670.531,
+   "to": 673.031,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "powder, press, disc, one dark speck"
+  },
+  {
+   "id": "180",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 673.031,
+   "to": 675.391,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1040,
+    "y": 560,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "powder, press, disc, one dark speck"
+  },
+  {
+   "id": "181",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 675.391,
+   "to": 678.153,
+   "cam": {
+    "x": 1040,
+    "y": 560,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1120,
+    "y": 630,
+    "zoom": 2.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "powder, press, disc, one dark speck"
+  },
+  {
+   "id": "182",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 678.153,
+   "to": 681.623,
+   "cam": {
+    "x": 800,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1080,
+    "y": 680,
+    "zoom": 1.2999999999999998
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "engines off, opened, checked"
+  },
+  {
+   "id": "183",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 681.623,
+   "to": 683.741,
+   "cam": {
+    "x": 1080,
+    "y": 680,
+    "zoom": 1.2999999999999998
+   },
+   "pan": {
+    "x": 1200,
+    "y": 620,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "engines off, opened, checked"
+  },
+  {
+   "id": "184",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 683.741,
+   "to": 688.291,
+   "cam": {
+    "x": 1400,
+    "y": 640,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 780,
+    "y": 520,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the queue at one door"
+  },
+  {
+   "id": "185",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 688.291,
+   "to": 692.006,
+   "cam": {
+    "x": 780,
+    "y": 520,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 760,
+    "y": 480,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the queue at one door"
+  },
+  {
+   "id": "186",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 692.006,
+   "to": 694.436,
+   "cam": {
+    "x": 1020,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1100,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the maker pays; no smile (HOLD)"
+  },
+  {
+   "id": "187",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 694.436,
+   "to": 697.596,
+   "cam": {
+    "x": 1100,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 820,
+    "y": 660,
+    "zoom": 1.4000000000000001
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the maker pays; no smile (HOLD)"
+  },
+  {
+   "id": "188",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 697.596,
+   "to": 700.596,
+   "cam": {
+    "x": 820,
+    "y": 660,
+    "zoom": 1.4000000000000001
+   },
+   "pan": {
+    "x": 760,
+    "y": 640,
+    "zoom": 1.4999999999999998
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the maker pays; no smile (HOLD)"
+  },
+  {
+   "id": "189",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 700.596,
+   "to": 703.554,
+   "cam": {
+    "x": 760,
+    "y": 640,
+    "zoom": 1.4999999999999998
+   },
+   "pan": {
+    "x": 630.2801170877301,
+    "y": 560.1723797462954,
+    "zoom": 2.198185195987601
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the maker pays; no smile (HOLD)"
+  },
+  {
+   "id": "190",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 703.554,
+   "to": 707.434,
+   "cam": {
+    "x": 1000,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 930,
+    "y": 720,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "an empty hook under the wing"
+  },
+  {
+   "id": "191",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 707.434,
+   "to": 711.614,
+   "cam": {
+    "x": 930,
+    "y": 720,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1240,
+    "y": 540,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "an empty hook under the wing"
+  },
+  {
+   "id": "192",
+   "scene": "S10",
+   "block": "B10.02",
+   "from": 711.614,
+   "to": 714.022,
+   "cam": {
+    "x": 1240,
+    "y": 540,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 940,
+    "y": 740,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "an empty hook under the wing"
+  },
+  {
+   "id": "193",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 714.022,
+   "to": 716.602,
+   "cam": {
+    "x": 960,
+    "y": 500,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 260,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "planes in a waiting room; the greenhouse"
+  },
+  {
+   "id": "194",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 716.602,
+   "to": 719.702,
+   "cam": {
+    "x": 960,
+    "y": 260,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "planes in a waiting room; the greenhouse"
+  },
+  {
+   "id": "195",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 719.702,
+   "to": 722.767,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 960,
+    "y": 580,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "planes in a waiting room; the greenhouse"
+  },
+  {
+   "id": "196",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 722.767,
+   "to": 727.447,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1080,
+    "y": 650,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one engine for rent; then the auction"
+  },
+  {
+   "id": "197",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 727.447,
+   "to": 734.472,
+   "cam": {
+    "x": 1242.790175405203,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1220,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one engine for rent; then the auction"
+  },
+  {
+   "id": "198",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 734.472,
+   "to": 737.262,
+   "cam": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "other planes wait for those two"
+  },
+  {
+   "id": "199",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 737.262,
+   "to": 740.871,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 580,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "other planes wait for those two"
+  },
+  {
+   "id": "200",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 740.871,
+   "to": 743.434,
+   "cam": {
+    "x": 960,
+    "y": 580,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plane of the hook, taken apart; the two engines alone (HOLD)"
+  },
+  {
+   "id": "201",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 743.434,
+   "to": 745.281,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 0.98
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the plane of the hook, taken apart; the two engines alone (HOLD)"
+  },
+  {
+   "id": "202",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 745.281,
+   "to": 748.401,
+   "cam": {
+    "x": 700,
+    "y": 540,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plane of the hook, taken apart; the two engines alone (HOLD)"
+  },
+  {
+   "id": "203",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 748.401,
+   "to": 753.24,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1100,
+    "y": 580,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the plane of the hook, taken apart; the two engines alone (HOLD)"
+  },
+  {
+   "id": "204",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 753.24,
+   "to": 756.64,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 740,
+    "zoom": 1.3500000000000003
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plane of the hook, taken apart; the two engines alone (HOLD)"
+  },
+  {
+   "id": "205",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 756.64,
+   "to": 759.111,
+   "cam": {
+    "x": 960,
+    "y": 740,
+    "zoom": 1.3500000000000003
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the plane of the hook, taken apart; the two engines alone (HOLD)"
+  },
+  {
+   "id": "206",
+   "scene": "S11",
+   "block": "B11.01",
+   "from": 759.111,
+   "to": 762.213,
+   "cam": {
+    "x": 900,
+    "y": 660,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 620,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the airlines arrive"
+  },
+  {
+   "id": "207",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 762.213,
+   "to": 765.333,
+   "cam": {
+    "x": 760,
+    "y": 460,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Rio: the airlines and the stage"
+  },
+  {
+   "id": "208",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 765.333,
+   "to": 769.731,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 940,
+    "y": 600,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "Rio: the airlines and the stage"
+  },
+  {
+   "id": "209",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 769.731,
+   "to": 771.522,
+   "cam": {
+    "x": 960,
+    "y": 470,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 960,
+    "y": 460,
+    "zoom": 1.65
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Rio: the airlines and the stage"
+  },
+  {
+   "id": "210",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 771.522,
+   "to": 777.082,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1040,
+    "y": 500,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two lines on the glass"
+  },
+  {
+   "id": "211",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 777.082,
+   "to": 780.742,
+   "cam": {
+    "x": 1040,
+    "y": 500,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1200,
+    "y": 340,
+    "zoom": 1.4500000000000002
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "two lines on the glass"
+  },
+  {
+   "id": "212",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 780.742,
+   "to": 783.308,
+   "cam": {
+    "x": 1200,
+    "y": 340,
+    "zoom": 1.4500000000000002
+   },
+   "pan": {
+    "x": 900,
+    "y": 460,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "two lines on the glass"
+  },
+  {
+   "id": "213",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 783.308,
+   "to": 786.768,
+   "cam": {
+    "x": 700,
+    "y": 620,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1240,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the question; two dry words from behind"
+  },
+  {
+   "id": "214",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 786.768,
+   "to": 789.488,
+   "cam": {
+    "x": 1240,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the question; two dry words from behind"
+  },
+  {
+   "id": "215",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 789.488,
+   "to": 793.632,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 980,
+    "y": 540,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the question; two dry words from behind"
+  },
+  {
+   "id": "216",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 793.632,
+   "to": 795.299,
+   "cam": {
+    "x": 980,
+    "y": 500,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 980,
+    "y": 490,
+    "zoom": 1.55
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the question; two dry words from behind"
+  },
+  {
+   "id": "217",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 795.299,
+   "to": 800.887,
+   "cam": {
+    "x": 780,
+    "y": 620,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1160,
+    "y": 520,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the makers answer: the investment"
+  },
+  {
+   "id": "218",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 800.887,
+   "to": 804.607,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "robbery or a late bill; a fork comes in"
+  },
+  {
+   "id": "219",
+   "scene": "S12",
+   "block": "B12.01",
+   "from": 804.607,
+   "to": 807.333,
+   "cam": {
+    "x": 900,
+    "y": 680,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1040,
+    "y": 660,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "robbery or a late bill; a fork comes in"
+  },
+  {
+   "id": "220",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 807.333,
+   "to": 809.973,
+   "cam": {
+    "x": 760,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1240,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the cake, a chair, a fork"
+  },
+  {
+   "id": "221",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 809.973,
+   "to": 812.653,
+   "cam": {
+    "x": 1240,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1000,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the cake, a chair, a fork"
+  },
+  {
+   "id": "222",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 812.653,
+   "to": 818.77,
+   "cam": {
+    "x": 1000,
+    "y": 680,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1120,
+    "y": 660,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the cake, a chair, a fork"
+  },
+  {
+   "id": "223",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 818.77,
+   "to": 822.935,
+   "cam": {
+    "x": 1240,
+    "y": 540,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1290,
+    "y": 520,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the cake, a chair, a fork"
+  },
+  {
+   "id": "224",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 822.935,
+   "to": 826.614,
+   "cam": {
+    "x": 1080,
+    "y": 700,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1030,
+    "y": 730,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the cake, a chair, a fork"
+  },
+  {
+   "id": "225",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 826.614,
+   "to": 828.974,
+   "cam": {
+    "x": 1240,
+    "y": 580,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1440,
+    "y": 580,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the cake, a chair, a fork"
+  },
+  {
+   "id": "226",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 828.974,
+   "to": 833.665,
+   "cam": {
+    "x": 1440,
+    "y": 580,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1480,
+    "y": 560,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the cake, a chair, a fork"
+  },
+  {
+   "id": "227",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 833.665,
+   "to": 836.645,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 780,
+    "zoom": 1.8500000000000003
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the counter may not always start in the red"
+  },
+  {
+   "id": "228",
+   "scene": "S13",
+   "block": "B13.01",
+   "from": 836.645,
+   "to": 840.678,
+   "cam": {
+    "x": 960,
+    "y": 780,
+    "zoom": 1.8500000000000003
+   },
+   "pan": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the counter may not always start in the red"
+  },
+  {
+   "id": "229",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 840.678,
+   "to": 843.785,
+   "cam": {
+    "x": 1020,
+    "y": 660,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1020,
+    "y": 650,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the meter on the wing pays back the loss"
+  },
+  {
+   "id": "230",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 843.785,
+   "to": 845.815,
+   "cam": {
+    "x": 1080,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1100,
+    "y": 660,
+    "zoom": 1.7000000000000002
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the meter on the wing pays back the loss"
+  },
+  {
+   "id": "231",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 845.815,
+   "to": 848.375,
+   "cam": {
+    "x": 1100,
+    "y": 660,
+    "zoom": 1.7000000000000002
+   },
+   "pan": {
+    "x": 1040,
+    "y": 780,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the meter on the wing pays back the loss"
+  },
+  {
+   "id": "232",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 848.375,
+   "to": 852.988,
+   "cam": {
+    "x": 1040,
+    "y": 780,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the meter on the wing pays back the loss"
+  },
+  {
+   "id": "233",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 852.988,
+   "to": 856.688,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1240,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "who pays: the airlines, the maker, and you?"
+  },
+  {
+   "id": "234",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 856.688,
+   "to": 859.088,
+   "cam": {
+    "x": 1240,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1520,
+    "y": 680,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "who pays: the airlines, the maker, and you?"
+  },
+  {
+   "id": "235",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 859.088,
+   "to": 864.575,
+   "cam": {
+    "x": 1520,
+    "y": 680,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1560,
+    "y": 680,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "who pays: the airlines, the maker, and you?"
+  },
+  {
+   "id": "236",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 864.575,
+   "to": 868.615,
+   "cam": {
+    "x": 480,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 480,
+    "y": 680,
+    "zoom": 1.4999999999999998
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "1971 and today, side by side"
+  },
+  {
+   "id": "237",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 868.615,
+   "to": 871.695,
+   "cam": {
+    "x": 480,
+    "y": 680,
+    "zoom": 1.4999999999999998
+   },
+   "pan": {
+    "x": 480,
+    "y": 680,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "1971 and today, side by side"
+  },
+  {
+   "id": "238",
+   "scene": "S14",
+   "block": "B14.01",
+   "from": 871.695,
+   "to": 876.337,
+   "cam": {
+    "x": 1261.2565413957554,
+    "y": 678.4293190166577,
+    "zoom": 1.2689741050877383
+   },
+   "pan": {
+    "x": 1450,
+    "y": 700,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "1971 and today, side by side"
+  },
+  {
+   "id": "239",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 876.337,
+   "to": 880.777,
+   "cam": {
+    "x": 400,
+    "y": 420,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 420,
+    "y": 420,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the engine of 1971 and its children"
+  },
+  {
+   "id": "240",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 880.777,
+   "to": 884.317,
+   "cam": {
+    "x": 420,
+    "y": 420,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1200,
+    "y": 480,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the engine of 1971 and its children"
+  },
+  {
+   "id": "241",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 884.317,
+   "to": 887.612,
+   "cam": {
+    "x": 1200,
+    "y": 480,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1540,
+    "y": 420,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the engine of 1971 and its children"
+  },
+  {
+   "id": "242",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 887.612,
+   "to": 890.092,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 1020,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the window seat; the Engine winks (HOLD)"
+  },
+  {
+   "id": "243",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 890.092,
+   "to": 893.997,
+   "cam": {
+    "x": 1020,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1040,
+    "y": 620,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the window seat; the Engine winks (HOLD)"
+  },
+  {
+   "id": "244",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 893.997,
+   "to": 897.479,
+   "cam": {
+    "x": 1040,
+    "y": 660,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1070,
+    "y": 640,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the window seat; the Engine winks (HOLD)"
+  },
+  {
+   "id": "245",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 897.479,
+   "to": 903.562,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 970,
+    "y": 555,
+    "zoom": 0.9799999999999999
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the window seat; the Engine winks (HOLD)"
+  },
+  {
+   "id": "246",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 903.562,
+   "to": 907.742,
+   "cam": {
+    "x": 970,
+    "y": 555,
+    "zoom": 0.9799999999999999
+   },
+   "pan": {
+    "x": 980,
+    "y": 550,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the window seat; the Engine winks (HOLD)"
+  },
+  {
+   "id": "247",
+   "scene": "S14",
+   "block": "B14.02",
+   "from": 907.742,
+   "to": 914.733,
+   "cam": {
+    "x": 980,
+    "y": 550,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 980,
+    "y": 540.000000075914,
+    "zoom": 1.0399999996903502
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the window seat; the Engine winks (HOLD)"
+  }
+ ]
+}

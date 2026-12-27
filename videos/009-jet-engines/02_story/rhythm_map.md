@@ -22,3 +22,23 @@ Rate: 158.5 words per minute, silences included, measured on 007.
 Checks: two settled scenes in a row at most (C-D, M-N). Longest stretch without a scene relaunch: C (165 s) and H (154 s), each with a question to the viewer inside (2:35 "why isn't it a puddle?", 9:20 "who sells the new parts?", 10:20 "how many birthdays?"). Calls: 0:50, 7:55, end. 3D: A, C, E, H = 17 s.
 Weak point: C and D are both settled, about 3 min 20 together; the bus, sugar and silver gags must stay.
 E4: about 16.5 min for a target of 14 to 16 (limit with 10 %: 17.6).
+
+## Measured on the voice (2026-12-27)
+Voice 15:06 (906 s, 173.7 words per minute, silences included); picture 915 s with the end screen. Target 14 to 16 min, limit 17.6: inside. Hook: sold at a loss, "on purpose" heard by 9.7 s; main question 18.2 to 20.3 s. Calls: 0:41, 6:57, 15:04.
+
+| Scene | Start | Length |
+|---|---|---|
+| S01 | 0:00 | 25 s |
+| S02 | 0:24 | 80 s |
+| S03 | 1:45 | 136 s |
+| S04 | 4:01 | 35 s |
+| S05 | 4:36 | 33 s |
+| S06 | 5:09 | 66 s |
+| S07 | 6:15 | 50 s |
+| S08 | 7:05 | 136 s |
+| S09 | 9:21 | 77 s |
+| S10 | 10:38 | 75 s |
+| S11 | 11:54 | 48 s |
+| S12 | 12:42 | 45 s |
+| S13 | 13:27 | 33 s |
+| S14 | 14:00 | 74 s |

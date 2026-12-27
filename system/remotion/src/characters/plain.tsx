@@ -30,6 +30,9 @@ export const PlainHead: React.FC<{def: CharacterDef}> = ({def}) => (
     {P(HEAD, def.skin)}
     {P('M262 77 A122 110 0 0 1 262 267 Q312 172 262 77Z', def.plain === 'dim' ? '#434449' : '#b4b5b9')}
     {P(HEAD, 'none', LW)}
+    {/* 009: the Salesman (cast.json CH02), pink cheeks; his 1962 variant wears a hat */}
+    {def.id.startsWith('salesman') && <><ellipse cx={116} cy={214} rx={19} ry={12} fill="#f6a5b8" /><ellipse cx={270} cy={214} rx={19} ry={12} fill="#f6a5b8" /></>}
+    {def.id === 'salesman-60' && <>{P('M104 84 Q106 0 140 -8 Q200 14 260 -8 Q294 0 296 84Z', '#7a5236', LW)}{P('M100 60 H300 V88 H100Z', '#3a2a20', 6)}{P('M46 92 Q200 62 354 92 Q360 116 200 112 Q40 116 46 92Z', '#7a5236', LW)}</>}
   </>
 );
 const hairFront = (def: CharacterDef) => (def.hair.style === 'bald' ? {} : hairLayers(def.hair.style, def.hair.color, def.accent));

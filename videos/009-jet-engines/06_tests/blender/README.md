@@ -1,0 +1,1 @@
+`passages.py`: the four 3D passages (plane, blade, fan, engine), toolkit of 008 (`../../../008-tesla-spacex/06_tests/blender/lib.py`). Usage and settings in its first lines; final settings: plane N=94 HIT=2.2, blade N=124 HIT=3.6, fan N=104 HIT=2.6, engine N=96 HIT=1.5, 960 wide, 8 samples.
