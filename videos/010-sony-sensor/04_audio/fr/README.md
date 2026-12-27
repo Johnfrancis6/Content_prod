@@ -1,0 +1,2 @@
+# 04_audio/fr/ (010)
+French voice, a second audio track for the same picture. Text: `../../02_story/script_fr_voice.md`; wordings that differ from the French script Franco read: `changes_fr.md`. Method and voices of 007 and 008: `make_fr.py` makes and checks the takes, `place.py` lays them on the English timing, `check_track.py` checks the finished track. Audio on Drive (`media.json`). Owner: block C session 2.
