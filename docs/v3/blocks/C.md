@@ -16,7 +16,7 @@
    - 0–5 s: a strong moment taken from later in the story, one strange line, clear without context; no date, greeting or introduction. Show the shock, never the explanation.
    - 5–20 s: simple context (who, the title's paradox by 12 s), then the stake, one figure shown by a picture.
    - 20–33 s: the problem as questions (why, how, who), 3 at most, the strongest one (the title's) before 30 s; each is answered in a named chapter, otherwise not asked.
-   - ≈ 4 s: back in time, with a striking image, worded differently in each video; then the first chapter's question; then the first call to subscribe, ≤ 6 s; then the answer starts. Three calls in all: `animation.md` (D-135).
+   - ≈ 4 s: back in time, with a striking image, worded differently in each video; then the first chapter's question; then the first call to subscribe, ≤ 6 s; then the answer starts. Three calls in all: `animation.md` (D-135). 010 and 011 test the wording of the first call: `docs/v3/tests.md` T2 (D-142).
    - A useful change about every 3 s by camera, light or gesture (D-125), no pop-ups; a short silence before the main question.
    - Test before the voice: a reader (subagent) who sees only this text says who, what is strange, what the main question is; and Franco approves the text.
    **Rhythm** (D-140): before the voice, map the scenes (length, settled/lively, last line): 2 settled in a row at most, last lines open, a relaunch every 90 s.

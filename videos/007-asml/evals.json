@@ -67,5 +67,21 @@
    "version": "final v1",
    "note": "clearance.py: 11 checks, 10 pass, 1 warning (LIC-GEM-0005, Gemini terms not read in full, as for 003 and 006)"
   }
+ ],
+ "audience": [
+  {
+   "day": 2,
+   "date": "2026-12-27",
+   "views": 606,
+   "impressions": 3800,
+   "ctr_pct": 3.2,
+   "retention_30s_pct": null,
+   "retention_mid_pct": 43,
+   "avg_view_pct": 38,
+   "traffic_sources": {"browse": 88, "suggested": 10, "other": 1},
+   "test_compare_winner": null,
+   "source": "franco_youtube_studio",
+   "note": "screenshot of the overview; impressions rounded by Studio (3.8K); mid-point read on a small curve, approximate; 23.3 h watched, +1 subscriber"
+  }
  ]
 }

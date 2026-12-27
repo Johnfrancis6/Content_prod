@@ -17,7 +17,7 @@
 3. **Session 4 — packaging**: finish the package chosen at P (D-97): keep the 3 pairs picked at P, retouch if needed (`wd-image check`), description, chapters, subtitles, end screen + playlist; clearance (E9).
 4. **Upload folder** (Franco, 2026-12-14; example: Drive `videos/002-anthropic/`): Drive `videos/<id>/00_PUBLISH/` holds everything to upload: `<id>_final.mp4`, `thumbnail.png`, `subtitles_en.srt`, `description.txt` (with chapters), `titles.txt`, `upload_guide.md` (step by step in YouTube Studio); `docs/` = copy of the repo folder `videos/<id>/`; `README.md` = index of the Drive folder. Server-side `rclone copy`; the repo stays the master of the text files.
 5. Publish after V4 (Franco uploads or confirms the upload); `state.json` `published`; session count in `validations.json`.
-6. **Measurement** (D-97): give Franco `docs/v3/audience_template_fr.md`; at D+2, D+7, D+28 his YouTube Studio numbers (CTR, 30-s retention, mid-point retention, traffic sources, Test & Compare winner) go to `evals.json` `audience`.
+6. **Measurement** (D-97): give Franco `docs/v3/audience_template_fr.md`; at D+2, D+7, D+28 his YouTube Studio numbers (CTR, 30-s retention, mid-point retention, traffic sources, Test & Compare winner) go to `evals.json` `audience`. Running tests and their readings: `docs/v3/tests.md` (D-142).
 
 **Done when**: E3, E7, E8, E9 pass; V4 recorded; video published.
 

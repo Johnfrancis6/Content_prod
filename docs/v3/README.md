@@ -8,6 +8,7 @@ The production system from video 003 on (CLAUDE.md points here since 2026-12-14)
 | `overview.md` | pipeline v3 (diagram), the rules written once, budgets |
 | `sessions.md` | start, one active session, handover, how sessions are counted |
 | `evaluation.md` | the 10 criteria |
+| `tests.md` | running audience tests, rules and readings (D-142) |
 | `blocks/A.md` … `D.md` | one card per block |
 | `setup.sh` | one setup script (tested 2026-12-13, ≈ 11 s) |
 | `resume_fr.md` | summary for Franco, in French, and his open questions |

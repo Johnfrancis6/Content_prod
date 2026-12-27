@@ -1713,5 +1713,12 @@
   "drive_id": "17vok_MGLVhnAanfVc-h4pIelwESvE9aR",
   "added": "2026-12-24",
   "by": "block C s3, French voice (N0048)"
+ },
+ {
+  "path": "07_publish/thumbnails/thumb_D_v1.png",
+  "sha256": "23f0fc8e48ce9fa3e36d957b3cfeaff4da282b291eb8bb2ab249e0d3badd5a5f",
+  "drive_id": "158OOnLWvOffR30DVYb6HyTK4DleYKSMc",
+  "added": "2026-12-27",
+  "by": "agent (number.js, from thumb_A_v2; test 1)"
  }
 ]
