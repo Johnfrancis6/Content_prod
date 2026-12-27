@@ -12,6 +12,7 @@ Since 2026-12-27, "for the moment" (« pour  le moment »): **the system designs
 
 - **Never record his approval of a step he did not see.** Nothing goes to `validations.json` for P, V1, V2 or V3; write "delegated (D-143)" in the note and in `state.json` `waiting_for`: null.
 - The session writes the scenes itself (as for 004, D-100): `scenes_template_fr.md` is filled by the agent.
+- **From 013, thumbnail formula (D-146)**: `blocks/A.md`; it replaces "3 very different ones" below.
 - Thumbnails (D-133 holds): Gemini prompts are sent to Franco early, **without waiting**. His images are used if they arrive before packaging. If not, the session makes 3 very different ones itself (code from our drawings, `wd-image gen` free allocation): character, object alone, big number (test T1).
 
 ## Stop and ask Franco only for
@@ -33,4 +34,5 @@ Since 2026-12-27, "for the moment" (« pour  le moment »): **the system designs
 - Commit and push after each step: a session can stop at any time on the quota limit. `HANDOVER.md` up to date at each block's end.
 
 ## What Franco receives at V4 (in French, short)
+**He watches the whole film (D-146)**, then **one single round of corrections**: ask for all his remarks at once, with times; fix, check, send the new link; no second round unless something is wrong in fact, rights or sound. Then the upload, **one long video every 3 or 4 days**: give him the date. Shorts are not counted (agent's reading).
 Link to the film, 3 thumbnails with their titles, the judge's scores, known weak points, the French track, then one question: his score 1–5 and one sentence. `00_PUBLISH/` complete, upload guide included.

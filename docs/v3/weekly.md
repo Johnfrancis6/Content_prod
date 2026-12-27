@@ -7,6 +7,7 @@ Outputs: `research_notes/weekly/YYYY-Www/` (ISO week of the coming Monday; text 
 1. **Last week**: Studio numbers of published videos (`audience_template_fr.md` → `evals.json`), lesson → `lessons.md`.
 2. **Channels and trends**: `wd-yt outliers` on 3–5 subjects in our lane (company stories, money, founders) with `--after` = 90 days ago; plus the watch list `research_notes/concurrence/`. Keep score ≥ 2 (views ÷ channel median, last 30 long uploads) → `trends.md`: topics, angles, formats that win this month.
 3. **Demand**: for each candidate subject, outliers over all time, search phrases people type (YouTube autocomplete), what comments ask for. A subject with no outlier anywhere is a weak bet. → `demand.md`.
+   **Subject gate (D-146, from 013)**, both needed or the subject is not proposed: (a) the general public knows the name or the event without explanation (a company, product, person or event; a little-known company may enter only through a known one, and the known name carries the title); (b) at least 2 similar videos from 2 different channels over 100,000 views and at 2 times their channel's median or more, one of them less than 12 months old if possible (thresholds: the agent's). Show Franco the proof with each subject.
 4. **Packaging of 6 ideas** → `ideas.md`, one block per idea, D-109:
    - **validated pair**: outlier proving this subject in this packaging (title + thumbnail); channel traits are no filter;
    - subject + angle (5 lines), central question;

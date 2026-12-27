@@ -27,5 +27,6 @@ Approved by Franco on 2026-12-27 (« Valider le programme »). Aim: find which f
 | start | 008 Short 1 (MUSK vs MUSK) | — | ≈ 17 h (2026-12-27) | ≈ 850 (70.6 % of 1.2K) | — | — | — | +2 | 523 views in the last 60 minutes; 95 % Shorts feed; 11 likes; 5.0 h |
 
 ## Status
+- **From 013 (D-146)**: thumbnails keep one formula (known name, drawn face, same style). T1 goes on with 007 and the thumbnails already made for 009 to 012; later A/B tests change one thing inside the formula (expression, or the object behind, or the words).
 - T1 on 007: thumbnails A, C, D ready (`videos/007-asml/07_publish/thumbnails/`); approved by Franco on 2026-12-27 (« je valide les miniature »); he starts the test in Studio.
 - T2: for the sessions of 010 and 011. T3, T4: not started; videos not chosen.
