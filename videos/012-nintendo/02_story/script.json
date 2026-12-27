@@ -1,0 +1,1922 @@
+{
+ "video": "012-nintendo",
+ "version": 4,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "A · The hook",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "The stronger one loses",
+     "where": "the start line of a street race, low sun at the end of the road",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "the title's promise in the first seconds: stronger, and beaten",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "two race cars, each with a plain box as its body: the box NINTENDO with a huge engine, the box PLAYSTATION 2 with a small one; the flag drops; Nintendo roars, wheels smoke; the crowd on the pavement all turn and run after the other one",
+       "facts": [
+        "F012"
+       ]
+      },
+      {
+       "text": "two heaps of tokens grow on the road, seven times higher on the right; small signs \"22 million\" and \"160 million +\"",
+       "facts": [
+        "F005",
+        "F009"
+       ]
+      }
+     ],
+     "sound": [
+      "engines, a flag, a crowd running"
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Two consoles on the start line. Nintendo's GameCube, and the PlayStation 2. On paper, Nintendo's is the stronger one. It sells twenty-two million.",
+       "facts": [
+        "F012",
+        "F005"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "The weaker one sells more than a hundred and sixty.",
+       "facts": [
+        "F009"
+       ],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "On purpose",
+     "where": "the same road, the smoke clears",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "who, the paradox, the stake for one man",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "out of the smoke comes Satoru Iwata, in a suit, on a small squeaky bicycle, calm; he rings the bell; the race drivers look at each other (REACT); behind him, riders, more and more of them",
+       "facts": []
+      },
+      {
+       "text": "badge reveal on \"Satoru Iwata\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a squeaky wheel, a bell"
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then Nintendo does something strange. Next time, it builds a weak one. On purpose. That one sells more than a hundred million.",
+       "facts": [
+        "F057",
+        "F007"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The man behind that bet is Satoru Iwata. It makes him a winner. A few years later, the same bet costs him half his pay.",
+       "facts": [
+        "F036"
+       ],
+       "keywords": [],
+       "words": 25
+      }
+     ]
+    },
+    {
+     "id": "B01.03",
+     "context": "Two questions",
+     "where": "the road, closer",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the central question, then its reverse",
+     "recon": true,
+     "hook": true,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "HOLD on Iwata, who stops and puts one foot on the ground; on \"stop working\", the front wheel comes off and rolls away towards us",
+       "facts": []
+      },
+      {
+       "text": "LINK the wheel fills the picture, spins, and becomes the round zero on a calculator screen",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "silence, then a wheel on tarmac"
+     ],
+     "lines": [
+      {
+       "id": "L01.03.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Why does Nintendo win with the weaker machine?",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L01.03.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "And why, one day, does it stop working?",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "B · The man in the shop",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "A game with no pictures",
+     "where": "a schoolroom in Japan at the end of the day, orange light through tall windows",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "meet Iwata: he loved a game without graphics",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "teenage Iwata, same glasses, holds his calculator like a treasure; on the screen only digits; two friends bend over it, one throws his arms up as if at a stadium (REACT: a third one looks for the ball under the table)",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "small keys, a tiny crowd made of three boys"
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He's a teenager with a pocket calculator. Everybody else uses it for maths. He writes a baseball game on it. No players, no ball, just numbers. His friends love it.",
+       "facts": [
+        "F016"
+       ],
+       "keywords": [],
+       "words": 30
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Years later, he'd say that nobody could complain about the graphics. There weren't any.",
+       "facts": [
+        "F016"
+       ],
+       "keywords": [],
+       "words": 14
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "Some promotion",
+     "where": "a tiny studio in an apartment, boxes of noodles, one desk lamp; then the same room with bills up to the window",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "he takes over a sinking company once already",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "Iwata shows his work badge \"HAL · 5\" to his father at the door; the father looks at the badge, then at the noodles, and slowly closes the door (REACT)",
+       "facts": [
+        "F017"
+       ]
+      },
+      {
+       "text": "a pile of bills slides in under the door until Iwata stands knee-deep; somebody puts a paper crown on his head: \"PRESIDENT, 1993\"",
+       "facts": [
+        "F018"
+       ]
+      }
+     ],
+     "sound": [
+      "a door, paper sliding"
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He joins a tiny game studio. Employee number five. His father isn't exactly thrilled.",
+       "facts": [
+        "F017"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "His father has a point. By 1993, the studio's close to bankruptcy. They make Iwata the boss. Some promotion.",
+       "facts": [
+        "F018"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He turns it around, with Nintendo's help. In 2002, he's handed a bigger problem. Nintendo itself.",
+       "facts": [
+        "F018",
+        "F013"
+       ],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    },
+    {
+     "id": "B02.03",
+     "context": "The street of race cars",
+     "where": "a wide shopping street at noon, race cars in every window; Nintendo's shop in the middle",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the power race; Nintendo slides, console after console",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "every shop has a bigger engine in its window than the one before; Iwata lifts the blind of his own shop: a race car called GAMECUBE",
+       "facts": []
+      },
+      {
+       "text": "customers walk past without turning their heads; Iwata's wave slowly becomes scratching his neck",
+       "facts": []
+      },
+      {
+       "text": "four plain boxes go down like stairs across the shop floor, names and small figures on the steps: NES 62, SUPER NES 49, NINTENDO 64 33, GAMECUBE 22, \"million sold\"; Iwata walks down them, one step per beat",
+       "facts": [
+        "F005",
+        "F006"
+       ]
+      }
+     ],
+     "sound": [
+      "engines behind glass, four steps"
+     ],
+     "lines": [
+      {
+       "id": "L02.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Think of Nintendo as a shop, in a street where everybody sells race cars. Every few years, they come back with a bigger engine.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L02.03.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nintendo sells race cars too. Look at its last four. Each one sold less than the one before. If this were a staircase, Iwata has just been given the job at the bottom.",
+       "facts": [
+        "F005",
+        "F006"
+       ],
+       "keywords": [],
+       "words": 33
+      }
+     ]
+    },
+    {
+     "id": "B02.04",
+     "context": "They ask for two",
+     "where": "the back workshop, evening, engines hanging from chains",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH03"
+     ],
+     "intent": "why the power race can't be won",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Genyo Takeda, engineer, badge; he hands one engine to a customer whose arms want two; hands two: the arms are now six; Iwata, behind, counts and takes off his glasses (REACT)",
+       "facts": []
+      },
+      {
+       "text": "the chain breaks: an engine falls through the floor; LINK the clack of the chain becomes the clack of train wheels, and the round hole a train window",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "chains, a very heavy fall, train wheels"
+     ],
+     "beats": [
+      {
+       "line": "L02.04.02",
+       "action": "Takeda says it; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Genyo Takeda builds the machines. He knows what happens when you sell power.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L02.04.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Give them one, they ask for two. Give them two, and next time they will ask for five instead of three.\"",
+       "facts": [
+        "F050"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L02.04.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "You can't win that race. You can only pay for it. What if you got out of the car?",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "C · The old parts",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "A bored man on a train",
+     "where": "a Japanese express train, late seventies, rain on the window",
+     "who": [
+      "NARRATOR",
+      "CH04"
+     ],
+     "intent": "where the idea of old parts comes from",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "a grey, tired office worker presses calculator keys for no reason; Gunpei Yokoi, badge, two seats away, lowers his newspaper; his eyebrows go up; label \"the story goes\"",
+       "facts": [
+        "F028"
+       ]
+      },
+      {
+       "text": "his hand turns the calculator round: on the back, tiny doodles come alive: a stick man juggles",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "rain, rails, keys"
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The answer's been in the house for more than twenty years. It starts on a train.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The story goes that Gunpei Yokoi, who makes toys for Nintendo, is watching a bored office worker. The man's playing with his calculator. He isn't calculating anything. He's just pressing the keys.",
+       "facts": [
+        "F028"
+       ],
+       "keywords": [],
+       "words": 32
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Yokoi sees a toy.",
+       "facts": [],
+       "keywords": [],
+       "words": 4
+      },
+      {
+       "id": "L03.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "A small cheap screen, a few buttons. The factories already know how to make them. He turns them into a pocket game. It sells more than forty million.",
+       "facts": [
+        "F029"
+       ],
+       "keywords": [],
+       "words": 28
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "Your grandmother tested it",
+     "where": "a bicycle workshop, morning, dusty sunbeam, drawers up to the ceiling",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04",
+      "CH05"
+     ],
+     "intent": "the mechanism: why old parts are an advantage; three effects, shown",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "DEPTH PASSAGE: a bicycle comes apart in the air, wheel, chain, bell, saddle, and each part goes back in place",
+       "facts": []
+      },
+      {
+       "text": "Grandma rides through the workshop on the old bike, over a hole, down three stairs, waves; nothing breaks; Yokoi ticks a box each time (REACT)",
+       "facts": []
+      },
+      {
+       "text": "on the bench: a small bag of coins, a green tick, and an empty space lit by the sunbeam: the space stays empty",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "ratchet, bell, bump, bump, bump; pop, click"
+     ],
+     "beats": [
+      {
+       "line": "L03.02.05",
+       "action": "the channel's student in 3D, first call to subscribe (D-135, student): comes up, points down, button, click, drops out; 5 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He calls it withered technology. It sounds like an insult. He means old parts: cheap, and tested for years. Think of a bicycle.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nobody has to invent the wheel for you. The chain? Your grandmother tested it. Whatever can break has already broken, on somebody else's bike.",
+       "facts": [],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Old parts do three things for you. They cost less, they work, and they leave you money and time for one new part that nobody expects.",
+       "facts": [],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L03.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's the first half of the answer. Weak isn't the goal. Weak is what's left when you save your money for the idea.",
+       "facts": [],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L03.02.05",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Enjoying the ride? Subscribe, right down here!",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      },
+      {
+       "id": "L03.02.06",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "Fine. But who, in a street full of race cars, wants a bicycle?",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "D · The people on the pavement",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "Who are we leaving behind?",
+     "where": "a dark conference hall, one spotlight on a stage",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the second part: people nobody sells to",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "LINK the bicycle bell becomes the stage bell; Iwata at the lectern in front of rows of game makers in racing helmets; label \"Game Developers Conference, 2005\"",
+       "facts": [
+        "F019"
+       ]
+      },
+      {
+       "text": "on the question, the helmets turn, one by one, towards the exit door: through it, daylight, a pavement and ordinary people who wait (REACT)",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a bell, a cough, helmets that creak"
+     ],
+     "beats": [
+      {
+       "line": "L04.01.02",
+       "action": "Iwata says it; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2005, Iwata stands in front of a room full of game makers, and asks them something awkward.",
+       "facts": [
+        "F019"
+       ],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"As we spend more time and money chasing exactly the same players, who are we leaving behind?\"",
+       "facts": [
+        "F019"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L04.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Look at the street again. You see the cars. You see the drivers. Now look at the pavement.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      },
+      {
+       "id": "L04.01.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Your mother. Your neighbour. Your grandfather. Nobody's selling them anything. They've never asked for a bigger engine. They've never wanted a race car.",
+       "facts": [],
+       "keywords": [],
+       "words": 23
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "Mothers everywhere",
+     "where": "a living room at night, blue moonlight, one tiny glowing light on the shelf",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05",
+      "CH06"
+     ],
+     "intent": "a machine made for the house, told with Iwata's own joke",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "a small white plain box WII sleeps on the shelf; Iwata, in the picture like a ghost in pyjamas, holds the fan still with one finger; Mother comes down in slippers, hand out towards the plug, listens: nothing; she goes back to bed",
+       "facts": []
+      },
+      {
+       "text": "morning: Grandma swings a plain white stick like a tennis racket; the lamp goes; grandpa ducks, the cat has already left (REACT)",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "night, slippers, a held breath; whoosh, lamp"
+     ],
+     "beats": [
+      {
+       "line": "L04.02.02",
+       "action": "Iwata says it, laughing; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The next machine's made for their living room. It's called the Wii. It's small, and it stays on at night. That's why Iwata wants its fan to stand still. He laughs, and explains:",
+       "facts": [],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"I could just imagine mothers everywhere pulling the plug right out of the wall.\"",
+       "facts": [
+        "F024"
+       ],
+       "keywords": [],
+       "words": 14
+      },
+      {
+       "id": "L04.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then there's the new part: a controller you swing. Tennis? You swing. Bowling? You swing. Grandma doesn't open the manual. She just swings.",
+       "facts": [
+        "F052"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L04.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Goodbye, lamp.",
+       "facts": [],
+       "keywords": [],
+       "words": 2
+      }
+     ]
+    },
+    {
+     "id": "B04.03",
+     "context": "The strange shop",
+     "where": "the street at dusk, two shop counters facing each other, warm light and cold light",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the money: the strong machine loses on each sale",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "on the cold side, a huge shiny car with a box PLAYSTATION 3; price tags 599 there, 250 here; at each sale the cold shopkeeper hands over the car and has to add a pile of notes on the back seat; sign \"about $240 on each, estimate by iSuppli, 2006\"",
+       "facts": [
+        "F025",
+        "F026"
+       ]
+      },
+      {
+       "text": "Iwata's counter: one bicycle, one coin in the drawer; the other shopkeeper stares at the coin (REACT)",
+       "facts": []
+      },
+      {
+       "text": "the pavement empties: everybody is riding; sign \"100 million +\"",
+       "facts": [
+        "F007"
+       ]
+      },
+      {
+       "text": "LINK the coin rolls out of the drawer, down the street, and turns into a park ticket's punched hole",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a till, notes, a till, a bell, then dozens of bells"
+     ],
+     "lines": [
+      {
+       "id": "L04.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Across the street, Sony's selling the PlayStation 3. A marvel. By one estimate, at launch, every big model it sells costs it about two hundred and forty dollars more than the price.",
+       "facts": [
+        "F010",
+        "F026"
+       ],
+       "keywords": [],
+       "words": 32
+      },
+      {
+       "id": "L04.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's an odd shop. The more it sells, the emptier the till.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      },
+      {
+       "id": "L04.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Iwata's machine is less than half the price. And Nintendo says it'll make money from day one.",
+       "facts": [
+        "F025",
+        "F027"
+       ],
+       "keywords": [],
+       "words": 17
+      },
+      {
+       "id": "L04.03.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "More than a hundred million bicycles. In a street of race cars.",
+       "facts": [
+        "F007"
+       ],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "E · The park",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "Tickets, please",
+     "where": "the gate of a park at the end of the street, golden afternoon, trees and hills",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "the third part: the machine is the way in, the games are the business",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "bicycles stream towards a gate that is exactly the shape of a bicycle; a race car tries, too wide, reverses politely; at the kiosk, Iwata tears tickets",
+       "facts": []
+      },
+      {
+       "text": "Grandma buys one, comes back, buys another; Grandpa holds the growing strip of tickets like a scarf (REACT)",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "bells, a gate, tickets torn"
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Is there real money in bicycles? Look where they're all going.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "At the end of the street, there's a park. The rides are the games. Every ride needs a ticket.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "And you only get into Nintendo's park on a Nintendo bicycle.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "Do the sum",
+     "where": "the ticket kiosk, close, a wall of tickets behind",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "the viewer does one sum: ten games for each machine",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "a chalkboard on the kiosk: \"157 million Switch consoles\" under \"1,594 million games\"; Grandma holds the chalk, tongue out, ready; the narrator waits; she writes a big \"10\"",
+       "facts": [
+        "F001",
+        "F002",
+        "F045"
+       ]
+      },
+      {
+       "text": "small line \"all publishers, games in the box included, September 2026\"",
+       "facts": [
+        "F045"
+       ]
+      },
+      {
+       "text": "one bicycle rolls by, ten tickets fall behind it one after the other",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "chalk, a pause, ten soft pops"
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Take a later bicycle, the Switch. A hundred and fifty-seven million sold. And the tickets? Nearly one point six billion games.",
+       "facts": [
+        "F001",
+        "F002"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "How many tickets is that, for each bicycle?",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L05.02.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Ten.",
+       "facts": [
+        "F045"
+       ],
+       "keywords": [],
+       "words": 1
+      },
+      {
+       "id": "L05.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "You sell the bicycle once. You sell the ticket ten times. And lately, about three quarters of the game money comes from Nintendo's own rides.",
+       "facts": [
+        "F046"
+       ],
+       "keywords": [],
+       "words": 25
+      }
+     ]
+    },
+    {
+     "id": "B05.03",
+     "context": "The recipe",
+     "where": "the park at sunset, from the hill",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the full mechanism in one breath; the pride before the fall",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "Iwata on the hill with his bicycle, three objects on the grass: an old chain, a slipper, a ticket; he looks at the lit park; behind him the first small screens of phones light up in the crowd, one by one; he does not see them",
+       "facts": []
+      },
+      {
+       "text": "LINK a ticket flies in the wind and lands flat on a small tray",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "evening, far bells, a phone buzz; pop, click"
+     ],
+     "beats": [
+      {
+       "line": "L05.03.02",
+       "action": "second call (D-135, student): button, click, channel picture with +1; short"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Old parts. New riders. Your own park. That's how the weaker machine wins.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L05.03.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Got your ticket? Subscribe, so you don't miss the next ride.",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L05.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": true,
+       "text": "Iwata has the recipe. He does it again. This time, he falls off.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "F · The tray",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "Is it a new bike?",
+     "where": "the shop window on a grey morning, rain",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "the Wii U: the idea does not land, and the machine is not even cheap",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "in the window, last year's bicycle with a small table screwed on the handlebar, sign \"WII U\"; people stop, tilt their heads together, left, then right (REACT)",
+       "facts": []
+      },
+      {
+       "text": "Iwata opens his mouth to explain, holds up a finger, puts it down",
+       "facts": []
+      },
+      {
+       "text": "he turns the price tag over: the back says \"costs more to make\"; he pays the difference himself from the drawer",
+       "facts": [
+        "F055"
+       ]
+      },
+      {
+       "text": "Grandma rides past, looking at the phone in her hand; she waves without looking up",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "rain, a bell that nobody answers, a phone"
+     ],
+     "beats": [
+      {
+       "line": "L06.01.03",
+       "action": "a passer-by says it; invented (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2012, he brings out the next one. The Wii U. It's got a controller with a screen in the middle.",
+       "facts": [
+        "F053"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "In bicycle terms: the same bike, with a little table on the handlebar.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Sorry. Is that a new bike? Or a table for my old one?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Iwata admits it himself: some people think it's just the old machine with a pad.",
+       "facts": [
+        "F033"
+       ],
+       "keywords": [],
+       "words": 15
+      },
+      {
+       "id": "L06.01.05",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And the table isn't cheap. At launch, every machine's sold below what it costs to make. Meanwhile, phones are changing everybody's habits. Even Grandma's.",
+       "facts": [
+        "F055",
+        "F054"
+       ],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "The second answer",
+     "where": "the shop at closing time, a forest of unsold bikes with tables",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the answer to the second question",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a sign on the wall, \"this year: 9 million\", is crossed out by Iwata's own hand: \"2.8 million\"; he walks between the unsold bikes; each little table has a cup of cold tea on it",
+       "facts": [
+        "F032"
+       ]
+      }
+     ],
+     "sound": [
+      "a pen, footsteps, a clock"
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nintendo was hoping to sell nine million in a year. It has to cross that out, and write less than three.",
+       "facts": [
+        "F032"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Weak was never the secret. Weak only buys you room for an idea. If nobody understands the idea, all you've got left is a weak machine.",
+       "facts": [
+        "F058"
+       ],
+       "keywords": [],
+       "words": 26
+      }
+     ]
+    },
+    {
+     "id": "B06.03",
+     "context": "Somebody has to pay",
+     "where": "a cold meeting room, long table, one strip light, shareholders in black and white",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the man has something to lose, and chooses who pays",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "three red rows on the wall, \"operating loss, years to March 2012, 2013, 2014\"; a long finger slides a pair of scissors across the table towards a small paper chain of employees; nobody breathes",
+       "facts": [
+        "F031"
+       ]
+      },
+      {
+       "text": "Iwata picks up the scissors, looks at the paper people, puts his own banknote on the table and cuts it in two; the paper people breathe out (REACT)",
+       "facts": []
+      },
+      {
+       "text": "label \"July 2011: half his fixed pay. January 2014: half, for five months\"",
+       "facts": [
+        "F035",
+        "F036"
+       ]
+      }
+     ],
+     "sound": [
+      "strip light, scissors sliding, one clean cut"
+     ],
+     "beats": [
+      {
+       "line": "L06.03.03",
+       "action": "Iwata says it; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.03.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "The business loses money. One year, then two. It'll be three. In a lot of companies, you know what comes next. People get fired.",
+       "facts": [
+        "F031"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L06.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 2013, somebody asks Iwata why Nintendo hasn't cut any jobs. He answers:",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"I sincerely doubt employees who fear that they may be laid off will be able to develop software titles that could impress people around the world.\"",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L06.03.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In shop language: nobody invents a good bicycle while he's packing his things.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L06.03.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then who pays?",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      },
+      {
+       "id": "L06.03.06",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "He does. He'd already cut his pay in half once, in 2011, after another bad start. In January 2014, he does it again.",
+       "facts": [
+        "F035",
+        "F036"
+       ],
+       "keywords": [],
+       "words": 23
+      }
+     ]
+    },
+    {
+     "id": "B06.04",
+     "context": "Not an option",
+     "where": "the same room; the light goes off, only the window is left",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the emotional low point, very short",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "one shareholder stands; all heads turn to Iwata; HOLD on his face, close, no gag",
+       "facts": []
+      },
+      {
+       "text": "LINK the half banknote on the table curls into a half circle; a second half joins it: a small wheel",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a chair, silence"
+     ],
+     "beats": [
+      {
+       "line": "L06.04.02",
+       "action": "Iwata says it; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.04.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Somebody reminds him of the little studio he once saved. He could've taken the easy way out this time, and resigned. Why didn't he?",
+       "facts": [
+        "F049"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L06.04.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"I have never thought of resignation as an option.\"",
+       "facts": [
+        "F038"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L06.04.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "But what do you build, when your last idea is still sitting in the window?",
+       "facts": [],
+       "keywords": [],
+       "words": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "G · The folding bicycle",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "You fold it",
+     "where": "the bicycle workshop at night, one lamp, the empty lit space on the bench from S03",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH07"
+     ],
+     "intent": "the Switch: one idea you understand in one second; not his alone",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "two bikes hang on the wall, a big one \"HOME\", a small one \"POCKET\"; three younger colleagues work at the bench; Iwata sits a little apart, hands them a tool before they ask",
+       "facts": [
+        "F048"
+       ]
+      },
+      {
+       "text": "DEPTH PASSAGE: the bicycle folds in one move, click, and stands by itself",
+       "facts": []
+      },
+      {
+       "text": "one colleague tucks it under an arm and walks through the door; Iwata looks at the empty space on the bench, now filled (REACT: a very small smile)",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "night, tools, one perfect click"
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "In the workshop, a team's working on something. For years, Nintendo has made two kinds of machines: one for home, one for your pocket.",
+       "facts": [
+        "F048"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "What if it was one? You ride it at home. You fold it. You take it on the train.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L07.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It isn't Iwata's alone. The final decisions belong to three younger colleagues. But he's put a lot of thought into it, and a lot of time.",
+       "facts": [
+        "F051",
+        "F040"
+       ],
+       "keywords": [],
+       "words": 26
+      }
+     ]
+    },
+    {
+     "id": "B07.02",
+     "context": "The lamp",
+     "where": "the same workshop, same angle",
+     "who": [
+      "NARRATOR"
+     ],
+     "intent": "his death, sober, almost no words",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.5,
+     "show": [
+      {
+       "text": "the same picture, his chair empty, his glasses' case on the bench; the lamp is still on; no music for a moment; no face, no tears, no symbol",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "the lamp's hum, nothing else"
+     ],
+     "lines": [
+      {
+       "id": "L07.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Time's the one thing he's running out of.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      },
+      {
+       "id": "L07.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "On the eleventh of July, 2015, Satoru Iwata dies. He's fifty-five.",
+       "facts": [
+        "F014"
+       ],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    },
+    {
+     "id": "B07.03",
+     "context": "Twenty months later",
+     "where": "the street at sunrise, the shop's blind going up; then a train like in S03",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH07"
+     ],
+     "intent": "the triumph he never saw; the three parts return",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the calendar leaves of twenty months blow past the lamp and out of the door; the blind goes up on a folding bicycle, sign \"SWITCH\"",
+       "facts": [
+        "F039"
+       ]
+      },
+      {
+       "text": "the old chain, the slipper, the ticket of the hill come back, one on each word",
+       "facts": []
+      },
+      {
+       "text": "train: a bored office worker sits down, unfolds a plain small box and smiles; in the window's reflection, Yokoi's empty seat",
+       "facts": []
+      },
+      {
+       "text": "sign \"157 million: Nintendo's best-selling machine\"",
+       "facts": [
+        "F001",
+        "F008"
+       ]
+      }
+     ],
+     "sound": [
+      "paper, blind, rails"
+     ],
+     "lines": [
+      {
+       "id": "L07.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Twenty months later, it's in the window. The Switch.",
+       "facts": [
+        "F039"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L07.03.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Old parts? Its main chip was announced two years before. A new idea? You get it in one second. And the park's waiting, at the end of the street.",
+       "facts": [
+        "F041"
+       ],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L07.03.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "It becomes the best-selling machine Nintendo has ever made.",
+       "facts": [
+        "F001",
+        "F008"
+       ],
+       "keywords": [],
+       "words": 9
+      },
+      {
+       "id": "L07.03.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "He never saw a single one sold.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "H · The heavier bicycle",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "A bigger engine",
+     "where": "the street today, evening, neon, race cars again in every window",
+     "who": [
+      "NARRATOR",
+      "CH05",
+      "CH07"
+     ],
+     "intent": "honest present: power can win too; the new bike is heavier and dearer",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a race car with a box PLAYSTATION 5 and a crowd in front, sign \"100 million +\"",
+       "facts": [
+        "F011"
+       ]
+      },
+      {
+       "text": "Nintendo's window: the folding bicycle with a small engine strapped on, \"SWITCH 2\"; Grandma tries the engine: it pulls the bike away without her (REACT: the race drivers step aside); the colleague turns the price tag: 450 becomes 500",
+       "facts": [
+        "F047",
+        "F042"
+       ]
+      },
+      {
+       "text": "LINK the price tag flips over: its back is a business card",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "neon, a small motor that coughs, a tag"
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Today, Nintendo's bicycle has grown an engine. It's called the Switch 2. Not a race car's engine. But in September, the American price went up to five hundred dollars. That's twice what the Wii cost.",
+       "facts": [
+        "F047",
+        "F044",
+        "F042",
+        "F025"
+       ],
+       "keywords": [],
+       "words": 35
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The race cars aren't dead, either. Power can win too: the PlayStation 5 has just passed a hundred million.",
+       "facts": [
+        "F011"
+       ],
+       "keywords": [],
+       "words": 19
+      },
+      {
+       "id": "L08.01.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Does Nintendo still remember why it got out of the car?",
+       "facts": [],
+       "keywords": [],
+       "words": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "Z · The card",
+   "blocks": [
+    {
+     "id": "B09.01",
+     "context": "What was weak",
+     "where": "the hill above the park, sunrise; the calculator of S02 in the grass",
+     "who": [
+      "NARRATOR",
+      "CH05"
+     ],
+     "intent": "the full answer in four short steps, then the question to the viewer",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the bicycle rebuilds itself in the grass, one part per sentence: chain, new part, rider, gate",
+       "facts": []
+      },
+      {
+       "text": "on \"slow bike\", the new part is lifted out and the bicycle leans over",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "four soft clicks"
+     ],
+     "lines": [
+      {
+       "id": "L09.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Why does Nintendo win with the weaker machine? Old parts keep it cheap. Cheap leaves room for one idea. The idea brings in people nobody was selling to. And the tickets pay for the next idea.",
+       "facts": [],
+       "keywords": [],
+       "words": 36
+      },
+      {
+       "id": "L09.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Take away the idea, and it's just a slow bike.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      }
+     ]
+    },
+    {
+     "id": "B09.02",
+     "context": "In my heart",
+     "where": "the stage of S04, empty but for one light, and Iwata, from the back, then his card in close-up",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the last word is his",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "the same speech again: he starts; the card, blank but for his name; on \"gamer\", the calculator lights up in his other hand",
+       "facts": []
+      },
+      {
+       "text": "HOLD, then the closing call: bell, like, share appear together, each moves in turn",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a hall that goes quiet; one key of a calculator; then bell, pop, pop"
+     ],
+     "beats": [
+      {
+       "line": "L09.02.02",
+       "action": "Iwata says it; real quote (male line)"
+      },
+      {
+       "line": "L09.02.04",
+       "action": "end call (D-135, student): bell, like, share; 4 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L09.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Remember that room full of game makers, back in 2005? This is how he'd introduced himself.",
+       "facts": [
+        "F015"
+       ],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L09.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"On my business card, I am a corporate president. In my mind, I am a game developer. But in my heart, I am a gamer.\"",
+       "facts": [
+        "F015"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L09.02.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Which weak machine did you love the most? Tell us in the comments.",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L09.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bell, like, share. And mind the lamp.",
+       "facts": [],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1446,
+  "dialogue_share": 0.0,
+  "est_duration_s": 568.25,
+  "wpm_used": 160
+ }
+}

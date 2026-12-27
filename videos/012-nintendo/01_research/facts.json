@@ -1117,7 +1117,7 @@
    "locator": "table of variable factors, Proportion of first-party software sales, FY27/Q1-Q2",
    "status": "verified",
    "risk": "normal",
-   "wording": "\"about three quarters of the money\", over the last six months reported; other publishers sell there too",
+   "wording": "Nintendo's game sales in money, all its machines, last six months reported; not Switch only, not players' spending",
    "calc": null,
    "counter_check": "corrected"
   },
@@ -1135,7 +1135,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F048",
@@ -1151,12 +1151,12 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F049",
    "type": "fact",
-   "claim": "January 2014, a shareholder recalls HAL and says he could have chosen the easier option, resigning",
+   "claim": "January 2014, a questioner recalls HAL and says he could have chosen the easier option, resigning",
    "value": null,
    "unit": null,
    "as_of": "2014-01-30",
@@ -1167,7 +1167,7 @@
    "risk": "normal",
    "wording": "paraphrase of the shareholder",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F050",
@@ -1183,7 +1183,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F051",
@@ -1199,7 +1199,7 @@
    "risk": "sensitive",
    "wording": "said by Shinya Takahashi",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F052",
@@ -1215,7 +1215,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F053",
@@ -1231,7 +1231,7 @@
    "risk": "normal",
    "wording": "",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
   },
   {
    "id": "F054",
@@ -1245,9 +1245,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "phones as a rival for casual players: \"they have something else to play with\"",
+   "wording": "say only that phones change habits; not that they took the Wii players",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F055",
@@ -1261,9 +1261,9 @@
    "locator": "text search on the quote",
    "status": "verified",
    "risk": "normal",
-   "wording": "so weak did not mean cheap that time; the 3DS too, after its price cut",
+   "wording": "at launch; do not say it for the whole life of the console",
    "calc": null,
-   "counter_check": null
+   "counter_check": "corrected"
   },
   {
    "id": "F056",
@@ -1279,7 +1279,39 @@
    "risk": "normal",
    "wording": "the company's own words; Wikipedia (SRC30) also says it reached a broader audience",
    "calc": null,
-   "counter_check": null
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F057",
+   "type": "fact",
+   "claim": "The Wii was built with less focus on computing power, so it cost less to make than its rivals' machines",
+   "value": null,
+   "unit": null,
+   "as_of": "2006-11",
+   "quote": "the Wii and its games were less expensive to produce than those of its competitors",
+   "source": "SRC30",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "",
+   "calc": null,
+   "counter_check": "confirmed"
+  },
+  {
+   "id": "F058",
+   "type": "fact",
+   "claim": "January 2014: people described the Wii U's technical specifications as low (question to Nintendo)",
+   "value": null,
+   "unit": null,
+   "as_of": "2014-01-30",
+   "quote": "technical specifications as low",
+   "source": "SRC07",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": "said in a question to Iwata and Takeda; Takeda did not dispute it",
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],
