@@ -1748,6 +1748,22 @@
     "code": "calc/F089.py"
    },
    "counter_check": "confirmed"
+  },
+  {
+   "id": "F090",
+   "type": "fact",
+   "claim": "On 13 December 2022 Tim Cook posted that he had been shown around the Sony facility in Kumamoto, Japan, that day",
+   "value": null,
+   "unit": null,
+   "as_of": "2022-12-13",
+   "quote": "showing me around the cutting-edge facility in Kumamoto today",
+   "source": "SRC10",
+   "locator": "text search on the quote",
+   "status": "verified",
+   "risk": "normal",
+   "wording": null,
+   "calc": null,
+   "counter_check": "confirmed"
   }
  ],
  "colour": [],

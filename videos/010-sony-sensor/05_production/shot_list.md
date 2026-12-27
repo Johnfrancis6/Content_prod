@@ -28,7 +28,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 014 | 0:36.8 | 2.4 s | cut | x1.1 to x1.6 | insert: the chip pressed on the stone |
 | 015 | 0:39.2 | 2.5 s | cut | x1.9 to x2.3 | the stone, then the trees and the path |
 | 016 | 0:41.7 | 5.2 s | cut | x1.1 to x1.3 | the stone, then the trees and the path |
-| 017 | 0:46.9 | 2.3 s | cut | x2.4 to x1.6 | 1970: a laboratory, a name on a desk, the old Eye opens |
+| 017 | 0:46.9 | 2.3 s | cut | x2.6 to x1.6 | 1970: a laboratory, a name on a desk, the old Eye opens |
 | 018 | 0:49.2 | 2.5 s | continue | x1.6 to x1.1 | 1970: a laboratory, a name on a desk, the old Eye opens |
 | 019 | 0:51.7 | 2.9 s | continue | x1.1 to x1.3 | 1970: a laboratory, a name on a desk, the old Eye opens |
 | 020 | 0:54.6 | 4.6 s | cut | x1.1 to x1.9 | 1970: a laboratory, a name on a desk, the old Eye opens |
@@ -41,8 +41,8 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 027 | 1:19.2 | 3.3 s | continue | x1.3 to x1.7 | a corridor: doors close, two stay lit |
 | 028 | 1:22.5 | 1.9 s | cut | x1.9 to x2.0 | a corridor: doors close, two stay lit |
 | 029 | 1:24.4 | 5.6 s | cut | x2.1 to x2.3 | the president's floor; the bill climbs |
-| 030 | 1:30.1 | 4.5 s | cut | x1.1 to x1.4 | the president's floor; the bill climbs |
-| 031 | 1:34.5 | 3.6 s | continue | x1.4 to x1.7 | the president's floor; the bill climbs |
+| 030 | 1:30.1 | 4.5 s | cut | x1.3 to x1.4 | the president's floor; the bill climbs |
+| 031 | 1:34.5 | 3.6 s | continue | x1.4 to x1.1 | the president's floor; the bill climbs |
 | 032 | 1:38.1 | 3.5 s | cut | x1.0 to x1.2 | a jumbo jet, the runway on a screen |
 | 033 | 1:41.6 | 2.8 s | continue | x1.2 to x1.9 | a jumbo jet, the runway on a screen |
 | 034 | 1:44.4 | 4.9 s | cut | x1.0 to x1.4 | the stone: he is gone; the news; the chip (HOLD) |
@@ -110,15 +110,15 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 084 | 4:28.4 | 4.8 s | continue | x1.7 to x1.1 | noise in the buckets, then the ground on top |
 | 085 | 4:33.2 | 2.2 s | cut | x1.1 to x1.6 | noise in the buckets, then the ground on top |
 | 086 | 4:35.4 | 2.5 s | continue | x1.6 to x1.3 | noise in the buckets, then the ground on top |
-| 087 | 4:37.8 | 2.8 s | cut | x1.0 to x1.5 | the door planed down to a sheet of paper |
-| 088 | 4:40.6 | 3.5 s | continue | x1.5 to x1.4 | the door planed down to a sheet of paper |
-| 089 | 4:44.0 | 2.6 s | cut | x3.0 to x1.2 | the door planed down to a sheet of paper |
-| 090 | 4:46.6 | 3.9 s | cut | x2.4 to x1.5 | the door planed down to a sheet of paper |
+| 087 | 4:37.8 | 2.8 s | cut | x1.0 to x1.3 | the door planed down to a sheet of paper |
+| 088 | 4:40.6 | 3.5 s | continue | x1.3 to x1.4 | the door planed down to a sheet of paper |
+| 089 | 4:44.0 | 2.6 s | cut | x1.6 to x1.1 | the door planed down to a sheet of paper |
+| 090 | 4:46.6 | 3.9 s | cut | x2.4 to x1.4 | the door planed down to a sheet of paper |
 | 091 | 4:50.6 | 2.6 s | cut | x1.0 to x2.6 | a long table at night, heads shake |
 | 092 | 4:53.2 | 4.7 s | cut | x1.3 to x1.1 | a long table at night, heads shake |
 | 093 | 4:57.8 | 4.2 s | cut | x1.8 to x1.8 | a long table at night, heads shake |
 | 094 | 5:02.1 | 2.3 s | continue | x1.8 to x1.9 | a long table at night, heads shake |
-| 095 | 5:04.4 | 4.4 s | cut | x1.5 to x2.4 | a long table at night, heads shake |
+| 095 | 5:04.4 | 4.4 s | cut | x1.5 to x1.6 | a long table at night, heads shake |
 | 096 | 5:08.8 | 2.6 s | cut | x1.7 to x1.6 | seven years of failed wafers |
 | 097 | 5:11.3 | 3.2 s | cut | x2.2 to x1.4 | the new Eye opens; night becomes a landscape (HOLD) |
 | 098 | 5:14.5 | 2.8 s | continue | x1.4 to x1.2 | the new Eye opens; night becomes a landscape (HOLD) |
@@ -140,7 +140,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 110 | 5:57.0 | 2.8 s | cut | x1.9 to x2.0 | the lot: half buckets, half office; then the basement (HOLD) |
 | 111 | 5:59.9 | 4.2 s | cut | x1.1 to x1.1 | the lot: half buckets, half office; then the basement (HOLD) |
 | 112 | 6:04.1 | 2.1 s | continue | x1.1 to x1.1 | the lot: half buckets, half office; then the basement (HOLD) |
-| 113 | 6:06.2 | 4.9 s | cut | x1.7 to x1.9 | two baseball grounds from the sky |
+| 113 | 6:06.2 | 4.9 s | cut | x2.5 to x1.1 | two baseball grounds from the sky |
 | 114 | 6:11.1 | 2.4 s | cut | x1.0 to x1.4 | two baseball grounds from the sky |
 | 115 | 6:13.6 | 5.5 s | cut | x1.1 to x2.1 | insert: one millimetre on a ruler |
 | 116 | 6:19.0 | 2.0 s | cut | x1.4 to x1.0 | five people, a year of crosses |
@@ -168,8 +168,8 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 134 | 7:10.7 | 4.0 s | cut | x1.0 to x1.9 | a stadium, a podium, ours at the foot |
 | 135 | 7:14.7 | 4.4 s | cut | x1.3 to x1.6 | a stadium, a podium, ours at the foot |
 | 136 | 7:19.1 | 2.6 s | continue | x1.6 to x2.0 | a stadium, a podium, ours at the foot |
-| 137 | 7:21.7 | 3.6 s | cut | x1.4 to x1.5 | the scoreboard: thirty-nine, thirty-nine |
-| 138 | 7:25.3 | 3.3 s | continue | x1.5 to x1.1 | the scoreboard: thirty-nine, thirty-nine |
+| 137 | 7:21.7 | 3.6 s | cut | x1.1 to x1.2 | the scoreboard: thirty-nine, thirty-nine |
+| 138 | 7:25.3 | 3.3 s | continue | x1.2 to x1.1 | the scoreboard: thirty-nine, thirty-nine |
 | 139 | 7:28.7 | 2.2 s | cut | x1.9 to x1.5 | a treadmill; bright phones run past |
 | 140 | 7:30.8 | 5.4 s | continue | x1.5 to x1.1 | a treadmill; bright phones run past |
 | 141 | 7:36.2 | 4.8 s | cut | x1.1 to x1.6 | the bill |
@@ -185,7 +185,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 ## S08 · The bell
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 150 | 8:08.1 | 3.6 s | cut | x1.0 to x1.8 | a teardown lab in violet light |
+| 150 | 8:08.1 | 3.6 s | cut | x1.1 to x2.1 | a teardown lab in violet light |
 | 151 | 8:11.7 | 5.8 s | cut | x1.1 to x1.3 | infrared: four letters |
 | 152 | 8:17.5 | 2.0 s | cut | x1.7 to x1.9 | infrared: four letters |
 | 153 | 8:19.5 | 3.0 s | cut | x1.2 to x2.2 | locked drawers |
@@ -196,8 +196,8 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 158 | 8:37.6 | 3.7 s | cut | x1.1 to x2.6 | the Xperia Z on a plinth, makers queue |
 | 159 | 8:41.3 | 5.6 s | cut | x1.7 to x1.0 | the Xperia Z on a plinth, makers queue |
 | 160 | 8:46.9 | 4.4 s | cut | x1.6 to x1.0 | a poster on a roof: the phone, then its Eye |
-| 161 | 8:51.3 | 2.3 s | cut | x1.1 to x1.6 | the phone turns to dust, the Eye stays (HOLD) |
-| 162 | 8:53.6 | 2.2 s | continue | x1.6 to x2.4 | the phone turns to dust, the Eye stays (HOLD) |
+| 161 | 8:51.3 | 2.3 s | cut | x1.1 to x2.2 | the phone turns to dust, the Eye stays (HOLD) |
+| 162 | 8:53.6 | 2.2 s | continue | x2.2 to x0.9 | the phone turns to dust, the Eye stays (HOLD) |
 | 163 | 8:55.8 | 3.3 s | cut | x1.4 to x1.0 | half the coins go to one side |
 | 164 | 8:59.1 | 2.2 s | continue | x1.0 to x1.1 | half the coins go to one side |
 | 165 | 9:01.3 | 3.7 s | cut | x1.7 to x1.3 | the balance tips |
@@ -216,7 +216,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 174 | 9:35.6 | 3.1 s | cut | x1.0 to x1.2 | the quote on a glass door |
 | 175 | 9:38.8 | 3.6 s | cut | x1.0 to x1.3 | Texas: a plain factory, a tarpaulin (HOLD) |
 | 176 | 9:42.4 | 4.6 s | continue | x1.3 to x1.4 | Texas: a plain factory, a tarpaulin (HOLD) |
-| 177 | 9:47.1 | 4.9 s | cut | x1.7 to x1.1 | Texas: a plain factory, a tarpaulin (HOLD) |
+| 177 | 9:47.1 | 4.9 s | cut | x2.7 to x1.1 | Texas: a plain factory, a tarpaulin (HOLD) |
 | 178 | 9:52.0 | 4.5 s | cut | x1.0 to x2.3 | the long zoom again |
 | 179 | 9:56.4 | 4.7 s | cut | x1.0 to x1.8 | a building site at sunrise, two helmets |
 | 180 | 10:01.2 | 2.0 s | cut | x1.3 to x1.9 | a building site at sunrise, two helmets |
