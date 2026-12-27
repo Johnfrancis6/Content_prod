@@ -41,7 +41,7 @@
    "pick": "main (Franco, N0003)",
    "image": "thumb_N2.png: a delighted salesman, a giant engine on sale",
    "text": "SOLD AT A LOSS",
-   "status": "imported",
+   "status": "generated",
    "conflict": "a salesman happy to lose money",
    "emotion": "surprise"
   },
@@ -50,7 +50,7 @@
    "pick": "Test & Compare (Franco, N0003)",
    "image": "thumb_N3.png: the student, his coin sucked into the engine",
    "text": "WHO PAYS?",
-   "status": "imported",
+   "status": "generated",
    "conflict": "your coin, their engine",
    "emotion": "worry"
   },
@@ -59,7 +59,7 @@
    "pick": "Test & Compare (Franco, N0003)",
    "image": "thumb_N5.png: a chicken facing a giant engine",
    "text": "1 BIRD",
-   "status": "imported",
+   "status": "generated",
    "conflict": "a bird against a giant",
    "emotion": "curiosity"
   }

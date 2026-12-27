@@ -15,7 +15,7 @@ desc = ("Jet engines are often sold at a loss, or close to it. So how do the com
 F = json.loads((V/'01_research/facts.json').read_text())['sources']
 pin = 'Sources (accessed December 2026). The 1971 losses are forecasts of the time. The bakery birthdays and the insurer are examples.\n' + '\n'.join(f"{i}. {s['publisher']}, {s['title']}: {s['url']}" for i, s in enumerate(F, 1))
 (H/'description.txt').write_text(desc+'\n'); (H/'pinned_comment.txt').write_text(pin+'\n'); (H/'titles.txt').write_text('\n'.join(TITLES)+'\n')
-T = lambda i, n, text, img, conf, emo, pick: {'id': i, 'pick': pick, 'image': f'thumb_{n}.png: {img}', 'text': text, 'status': 'imported', 'conflict': conf, 'emotion': emo}
+T = lambda i, n, text, img, conf, emo, pick: {'id': i, 'pick': pick, 'image': f'thumb_{n}.png: {img}', 'text': text, 'status': 'generated', 'conflict': conf, 'emotion': emo}
 pub = {'video': '009-jet-engines', 'promise': 'Jet engines are sold at or near a loss [F001] [F002], and the money comes back over decades of flying hours and repairs [F009] [F063] [F067]: the video shows how it works, how it sank Rolls-Royce in 1971 [F018] [F020] and who pays.',
   'running_time_s': A['duration'], 'final_file': '00_PUBLISH/009-jet-engines_final.mp4', 'titles': TITLES,
   'title_pick': {'main': 0, 'by': 'Franco, 2026-12-27 (N0003): thumbnails 2, 3, 5 with their titles', 'test_compare': [1, 2], 'facts': {'0': ['F001', 'F002'], '1': ['F001', 'F063'], '2': ['F025', 'F027']}},
