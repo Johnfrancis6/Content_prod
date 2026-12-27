@@ -1,0 +1,144 @@
+{
+ "video": "009-jet-engines",
+ "promise": "Jet engines are sold at or near a loss [F001] [F002], and the money comes back over decades of flying hours and repairs [F009] [F063] [F067]: the video shows how it works, how it sank Rolls-Royce in 1971 [F018] [F020] and who pays.",
+ "running_time_s": 914.7333333333333,
+ "final_file": "00_PUBLISH/009-jet-engines_final.mp4",
+ "titles": [
+  "They Sell Jet Engines at a Loss. On Purpose.",
+  "Who Really Pays for the Engine on Your Plane?",
+  "Why Jet Engines Are So Hard to Build"
+ ],
+ "title_pick": {
+  "main": 0,
+  "by": "Franco, 2026-12-27 (N0003): thumbnails 2, 3, 5 with their titles",
+  "test_compare": [
+   1,
+   2
+  ],
+  "facts": {
+   "0": [
+    "F001",
+    "F002"
+   ],
+   "1": [
+    "F001",
+    "F063"
+   ],
+   "2": [
+    "F025",
+    "F027"
+   ]
+  }
+ },
+ "thumbnail": {
+  "file": "07_publish/thumbnails/thumb_N2.png",
+  "text": "SOLD AT A LOSS",
+  "status": "imported"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "pick": "main (Franco, N0003)",
+   "image": "thumb_N2.png: a delighted salesman, a giant engine on sale",
+   "text": "SOLD AT A LOSS",
+   "status": "imported",
+   "conflict": "a salesman happy to lose money",
+   "emotion": "surprise"
+  },
+  {
+   "id": "T2",
+   "pick": "Test & Compare (Franco, N0003)",
+   "image": "thumb_N3.png: the student, his coin sucked into the engine",
+   "text": "WHO PAYS?",
+   "status": "imported",
+   "conflict": "your coin, their engine",
+   "emotion": "worry"
+  },
+  {
+   "id": "T3",
+   "pick": "Test & Compare (Franco, N0003)",
+   "image": "thumb_N5.png: a chicken facing a giant engine",
+   "text": "1 BIRD",
+   "status": "imported",
+   "conflict": "a bird against a giant",
+   "emotion": "curiosity"
+  }
+ ],
+ "description": "Jet engines are often sold at a loss, or close to it. So how do the companies that make them earn billions, and who ends up paying?\n\n0:00 Sold at a loss\n0:24 The taxi meter\n1:45 An ice cube in the oven\n4:01 The promise that sank Rolls-Royce\n7:05 Where the money is\n10:38 When it hails on everybody\n12:42 Who gets the bill?\n\nGo further\nPlane and engine makers in tug of war over servicing profits (Reuters): https://www.globalbankingandfinance.com/analysis-plane-engine-makers-tug-war-over-future-jet/\nParliament, 4 February 1971 (Hansard): https://api.parliament.uk/historic-hansard/commons/1971/feb/04/rolls-royce-ltd\nHow a turbine works (NASA): https://www.grc.nasa.gov/www/k-12/airplane/powturb.html\n\nVoices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 27 December 2026. All sources: pinned comment.\n\n#Aviation #JetEngines #RollsRoyce",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Sold at a loss"
+  },
+  {
+   "t": 24.959,
+   "title": "The taxi meter"
+  },
+  {
+   "t": 105.444,
+   "title": "An ice cube in the oven"
+  },
+  {
+   "t": 241.283,
+   "title": "The promise that sank Rolls-Royce"
+  },
+  {
+   "t": 425.052,
+   "title": "Where the money is"
+  },
+  {
+   "t": 638.593,
+   "title": "When it hails on everybody"
+  },
+  {
+   "t": 762.213,
+   "title": "Who gets the bill?"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."
+ },
+ "end_screen": {
+  "from_s": 907.7,
+  "to_s": 914.7333333333333,
+  "elements": [
+   {
+    "type": "video",
+    "target": "007-asml or 008-tesla-spacex once online, or 003-nvidia (https://youtu.be/2731fs5nl3A)",
+    "place": "left"
+   },
+   {
+    "type": "subscribe",
+    "place": "right"
+   }
+  ],
+  "note": "on the dark cabin wall, left and right of the window"
+ },
+ "playlist": {
+  "name": "Company stories"
+ },
+ "test_compare": {
+  "available": null,
+  "plan": "thumbnails N2 (main), N3, N5, each with its title",
+  "checked": "2026-12-27"
+ },
+ "tags": [
+  "jet engines",
+  "Rolls-Royce",
+  "GE Aerospace",
+  "Pratt & Whitney",
+  "CFM",
+  "Power by the Hour",
+  "aviation business",
+  "airlines",
+  "RB211",
+  "company story"
+ ],
+ "hashtags": [
+  "#Aviation",
+  "#JetEngines",
+  "#RollsRoyce"
+ ]
+}
