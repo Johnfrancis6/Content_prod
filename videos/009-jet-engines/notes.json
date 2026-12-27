@@ -482,7 +482,7 @@
   "to": "producer",
   "severity": "minor",
   "status": "closed",
-  "evidence": "session C 1, 2026-12-27",
+  "evidence": "session C 1, 2026-12-27; hook_sha256=d8ccc5376842d4bceec864a1c14dfac896b9d69493ab1d119f8433e464b5e45e",
   "reason": null,
   "closed_by": "producer",
   "target": "hook",
