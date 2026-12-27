@@ -10,8 +10,8 @@ chapters = [{'t': round(start[k], 3), 'title': t} for k, t in CH]; mm = lambda t
 TITLES = ['Nintendo Had the Stronger Console. It Lost.', 'Would You Buy the Weaker Console? 157 Million People Did.', 'Why Nintendo Is Winning With a Weaker Console']
 tags = ['#Nintendo', '#Switch2', '#Business']
 F = json.loads((V/'01_research/facts.json').read_text())['sources']; url = lambda i: next(s['url'] for s in F if s['id'] == i)
-desc = ("Nintendo's strongest machines lost. Its weaker ones sold more than a hundred million each. Then one weak machine failed too. The story of Satoru Iwata's bet, told with a bicycle.\n\n" + '\n'.join(f"{mm(c['t'])} {c['title']}" for c in chapters) +
-  f"\n\nGo further\nEvery Nintendo console, sales to September 2026 (Nintendo): {url('SRC01')}\nIwata's 2005 speech, \"Heart of a Gamer\" (transcription): {url('SRC03')}\nIwata answers on pay cuts and resignation, January 2014 (Nintendo): {url('SRC07')}\n\n"
+desc = ("Nintendo's GameCube was stronger than the PlayStation 2, and sold seven times less. So Nintendo built weaker machines, and won. Then one of them failed too. The story of Satoru Iwata's bet, told with a bicycle.\n\n" + '\n'.join(f"{mm(c['t'])} {c['title']}" for c in chapters) +
+  f"\n\nGo further\nSales of Nintendo's consoles, to September 2026 (Nintendo): {url('SRC01')}\nIwata's 2005 speech, \"Heart of a Gamer\" (transcription): {url('SRC03')}\nIwata answers on pay cuts and resignation, January 2014 (Nintendo): {url('SRC07')}\n\n"
   'Not affiliated with Nintendo; every drawing is ours. Voices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 27 December 2026. All sources: pinned comment.\n\n' + ' '.join(tags))
 pin = ('Sources (accessed December 2026). "Stronger" compares the GameCube with the PlayStation 2 only: the first Xbox was stronger than both. The PlayStation 3 loss is an outside estimate (iSuppli). The train story is told by Yokoi and those who worked with him. The shop, the bicycle and the park are comparisons.\n'
   + '\n'.join(f"{i}. {s['publisher']}, {s['title']}: {s['url']}" for i, s in enumerate(F, 1)))

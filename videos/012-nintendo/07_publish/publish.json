@@ -1,0 +1,150 @@
+{
+ "video": "012-nintendo",
+ "promise": "The GameCube was stronger than the PlayStation 2 [F012] and sold seven times less [F005] [F009]; the weaker Wii [F007] and Switch [F001] sold more than a hundred million. The video shows why, and why the Wii U [F003] failed.",
+ "running_time_s": 529.5333333333333,
+ "final_file": "00_PUBLISH/012-nintendo_final.mp4",
+ "titles": [
+  "Nintendo Had the Stronger Console. It Lost.",
+  "Would You Buy the Weaker Console? 157 Million People Did.",
+  "Why Nintendo Is Winning With a Weaker Console"
+ ],
+ "title_pick": {
+  "main": 0,
+  "by": "delegated (D-143), Franco decides at V4",
+  "test_compare": [
+   1,
+   2
+  ],
+  "facts": {
+   "0": [
+    "F005",
+    "F009",
+    "F012"
+   ],
+   "1": [
+    "F001"
+   ],
+   "2": [
+    "F001",
+    "F007",
+    "F057"
+   ]
+  }
+ },
+ "thumbnail": {
+  "file": "07_publish/thumbnails/thumb_R1.png",
+  "text": "THE WEAK ONE?",
+  "status": "generated"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "pick": "main; delegated (D-143), Franco decides at V4",
+   "image": "thumb_R1.png: a small box wears the gold medal, a huge one is furious",
+   "text": "THE WEAK ONE?",
+   "status": "generated",
+   "conflict": "the small one beat the big one",
+   "emotion": "curiosity"
+  },
+  {
+   "id": "T2",
+   "pick": "Test & Compare; delegated (D-143), Franco decides at V4",
+   "image": "thumb_R3.png: the channel's narrator points at the small box on the podium",
+   "text": "THIS ONE WON?",
+   "status": "generated",
+   "conflict": "he cannot believe the winner",
+   "emotion": "surprise"
+  },
+  {
+   "id": "T3",
+   "pick": "Test & Compare; delegated (D-143), Franco decides at V4",
+   "image": "thumb_R5.png: an old bicycle under a museum light",
+   "text": "157,000,000",
+   "status": "generated",
+   "conflict": "a cheap thing, a huge number",
+   "emotion": "wonder"
+  }
+ ],
+ "description": "Nintendo's GameCube was stronger than the PlayStation 2, and sold seven times less. So Nintendo built weaker machines, and won. Then one of them failed too. The story of Satoru Iwata's bet, told with a bicycle.\n\n0:00 The stronger console lost\n0:36 The man in the shop\n1:46 Withered technology\n2:56 The people nobody was selling to\n4:17 Where the money is\n5:08 The day it stopped working\n6:47 The folding bicycle\n7:42 The bicycle grows an engine\n\nGo further\nSales of Nintendo's consoles, to September 2026 (Nintendo): https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html\nIwata's 2005 speech, \"Heart of a Gamer\" (transcription): https://www.nintendoworldreport.com/pr/10378/satoru-iwata-gdc-keynote-transcription\nIwata answers on pay cuts and resignation, January 2014 (Nintendo): https://www.nintendo.co.jp/ir/en/events/140130qa/02.html\n\nNot affiliated with Nintendo; every drawing is ours. Voices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 27 December 2026. All sources: pinned comment.\n\n#Nintendo #Switch2 #Business",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "The stronger console lost"
+  },
+  {
+   "t": 36.261,
+   "title": "The man in the shop"
+  },
+  {
+   "t": 106.163,
+   "title": "Withered technology"
+  },
+  {
+   "t": 176.192,
+   "title": "The people nobody was selling to"
+  },
+  {
+   "t": 257.584,
+   "title": "Where the money is"
+  },
+  {
+   "t": 308.804,
+   "title": "The day it stopped working"
+  },
+  {
+   "t": 407.032,
+   "title": "The folding bicycle"
+  },
+  {
+   "t": 462.52,
+   "title": "The bicycle grows an engine"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."
+ },
+ "end_screen": {
+  "from_s": 522.5,
+  "to_s": 529.5333333333333,
+  "elements": [
+   {
+    "type": "video",
+    "target": "010-sony-sensor or 011-china-nvidia once online",
+    "place": "centre left, in the sky"
+   },
+   {
+    "type": "subscribe",
+    "place": "right, in the sky"
+   }
+  ],
+  "note": "calm meadow at sunrise; the lamp stays on the left, the bicycle on the right"
+ },
+ "playlist": {
+  "name": "Company stories"
+ },
+ "test_compare": {
+  "available": null,
+  "plan": "thumbnails R1 (main), R3, R5, each with its title",
+  "checked": "2026-12-27"
+ },
+ "tags": [
+  "Nintendo",
+  "Switch 2",
+  "Nintendo Switch",
+  "Satoru Iwata",
+  "Wii",
+  "Wii U",
+  "GameCube",
+  "console sales",
+  "Gunpei Yokoi",
+  "business story",
+  "company story"
+ ],
+ "hashtags": [
+  "#Nintendo",
+  "#Switch2",
+  "#Business"
+ ]
+}
