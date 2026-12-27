@@ -38,7 +38,7 @@ Niveaux conseillés, relatifs à la voix : musique et ambiance en LU, effets en 
 | **CALM** | 102,6–514,1 s | S02 | story turn | calm (×7) | 7.9 s | -16.0 LU | `CALM.wav` |
 | **TRAIN** | 105,4–458,7 s | S02 | train | train (×5) | 2.5 s | -18.5 dB | `TRAIN.wav` |
 | **POP** | 126,2–519,4 s | S03 | buttons | buttons (×11) | 0.3 s | -18.5 dB | `POP.wav` |
-| **PING** | 156,5–458,9 s | S03 | soft chime | soft chime (×4) | 0.8 s | -18.5 dB | `PING.wav` |
+| **PING** | 156,5–284,5 s | S03 | soft chime | soft chime (×2) | 0.8 s | -18.5 dB | `PING.wav` |
 | **SLIDE** | 163,5–421,1 s | S03 | small slide | small slide (×6) | 0.5 s | -20.5 dB | `SLIDE.wav` |
 | **RACEPASS** | 171,2–204,5 s | S03 | race cars pass | race cars pass (×4) | 3.5 s | -17.5 dB | `RACEPASS.wav` |
 | **HALL** | 176,1–514,1 s | S03 | place | hall (×5) | 12.6 s | -26.0 LU | `HALL.wav` |

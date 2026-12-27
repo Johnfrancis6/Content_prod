@@ -40,7 +40,7 @@ L'émotion était à 2 sur la 011 : cette fois on suit une vraie personne, Sator
 
 ## Contrôles
 - Une image toutes les 2 s regardée sur tout le film, plus 38 images agrandies ; aucune image noire ni figée ; 217 plans, 24,6 par minute, aucun défaut au contrôle automatique.
-- -14,3 LUFS, crête -1,2 dBTP après encodage ; `4_tension` absente ; 240 effets placés (D-145) ; contrôle avant publication : 11 points sur 11.
+- -14,3 LUFS, crête -1,6 dBTP après encodage ; `4_tension` absente ; 238 effets placés (D-145), mesurés un par un contre la musique et relevés quand ils étaient masqués ; contrôle avant publication : 11 points sur 11.
 - Droits : que nos dessins, des boîtes simples avec le nom écrit dans notre police ; aucun personnage, logo, son ni image de Nintendo.
 - Décors 3D éclairés : non utilisés, tu n'as pas encore répondu sur l'essai.
 

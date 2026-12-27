@@ -3021,19 +3021,6 @@
    "place": "S07"
   },
   {
-   "id": "PING.3",
-   "layer": "sfx",
-   "sound": "PING",
-   "at": 430.07,
-   "end": 430.17,
-   "rel": -90.0,
-   "action": "lamp hum",
-   "want": "lamp hum",
-   "file": "PING",
-   "length": "0.1 s",
-   "place": "S07"
-  },
-  {
    "id": "PAGE.15",
    "layer": "sfx",
    "sound": "PAGE",
@@ -3187,19 +3174,6 @@
    "want": "night",
    "file": "NIGHT",
    "length": "3.8 s",
-   "place": "S07"
-  },
-  {
-   "id": "PING.4",
-   "layer": "sfx",
-   "sound": "PING",
-   "at": 458.82,
-   "end": 458.92,
-   "rel": -90.0,
-   "action": "lamp hum",
-   "want": "lamp hum",
-   "file": "PING",
-   "length": "0.1 s",
    "place": "S07"
   },
   {

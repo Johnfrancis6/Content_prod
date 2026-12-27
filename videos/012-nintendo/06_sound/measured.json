@@ -3,7 +3,7 @@
  "master_gain_db": 2.0,
  "wav": {
   "lufs_integrated": -14.3,
-  "lra_lu": 3.1,
+  "lra_lu": 3.0,
   "true_peak_dbtp": -1.7
  },
  "events": [
@@ -1499,13 +1499,6 @@
    "rel_db": -18.5
   },
   {
-   "id": "PING.3",
-   "sound": "PING",
-   "layer": "sfx",
-   "at": 430.07,
-   "rel_db": -90.0
-  },
-  {
    "id": "PAGE.15",
    "sound": "PAGE",
    "layer": "sfx",
@@ -1588,13 +1581,6 @@
    "layer": "amb",
    "at": 458.72,
    "rel_db": -26.0
-  },
-  {
-   "id": "PING.4",
-   "sound": "PING",
-   "layer": "sfx",
-   "at": 458.82,
-   "rel_db": -90.0
   },
   {
    "id": "CITYN.2",
@@ -1824,6 +1810,6 @@
  "mp4": {
   "file": "00_PUBLISH/012-nintendo_final.mp4",
   "lufs_integrated": -14.3,
-  "true_peak_dbtp": -1.2
+  "true_peak_dbtp": -1.6
  }
 }

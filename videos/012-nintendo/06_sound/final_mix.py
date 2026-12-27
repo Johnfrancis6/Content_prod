@@ -65,8 +65,17 @@ m.LIC.update({"RACE": "LIC-FS-0110", "RACEPASS": "LIC-FS-0111", "BIKEBELL": "LIC
 ALL = {k: v["licence"] for v_ in ("006-openai", "008-tesla-spacex", "009-jet-engines", "011-china-nvidia") for k, v in json.loads((HERE.parents[1] / v_ / "06_sound/sound.plan.json").read_text())["sounds"].items() if v.get("licence")}
 for k, v in ALL.items():
     m.LIC.setdefault(k, v)
+# Engine of 010 (after D-145): each effect is measured against music + ambience at its place, lifted (peak <= -14 dBFS), then the music dips if it is still masked.
+SOFT = {"hall", "hall goes quiet", "night", "rain", "park", "neon", "wind", "birds", "street", "crowd"}  # places coming in, not things appearing: they stay in the background
+f10 = HERE.parents[1] / "010-sony-sensor/06_sound/final_mix.py"
+src = f10.read_text()
+assert src.count("if up < ABOVE:") == 1 and src.count("if up < ABOVE-.01:") == 1
+e = {"__name__": "mix010", "__file__": str(f10)}
+exec(compile(src.replace("if up < ABOVE:", "if up < ABOVE and what not in SOFT:").replace("if up < ABOVE-.01:", "if up < ABOVE-.01 and what not in SOFT:"), str(f10), "exec"), e)
+del m.CUES["lamp hum"]  # silent on purpose; the engine would lift it
+e.update(HERE=HERE, SOFT=SOFT, BEDS=m.BEDS, AMB=m.AMB, PART=m.PART, NEW={k: "new" for k in m.NEW}, LIC=m.LIC, OFF=m.OFF, CUES=m.CUES)
 if __name__ == "__main__":
-    m.main(*sys.argv[1:4])
+    e["main"](*sys.argv[1:4])
     f = HERE / "sound.plan.json"
     if f.exists():
         d = json.loads(f.read_text()); d["scene"] = "012-nintendo, final picture"; f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
