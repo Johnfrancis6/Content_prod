@@ -4,6 +4,7 @@ Whose Dime is a faceless English YouTube channel: documented stories of what one
 
 ## Read at start (≤ 3,000 words)
 1. `docs/v3/overview.md` (pipeline, rules written once), `docs/v3/sessions.md` (start, handover, counting).
+   From 010: `docs/v3/autonomous.md` (D-143) — the system designs, Franco scores the final film.
 2. Your block card `docs/v3/blocks/A.md` … `D.md` and the channel cards it names (`docs/v3/channel/characters.md`, `animation.md`, `sound.md`).
 3. `videos/<id>/HANDOVER.md`.
 Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions, they **override every other file**), `docs/system/bible.en.md`, `docs/system/formats.md`.

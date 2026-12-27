@@ -12,5 +12,19 @@
   "target": "subject of video 010",
   "problem": "Franco, 2026-12-27, asked which subject for video 010, among six ranked ones: « Capteur Sony »",
   "resolution": "Video 010-sony-sensor opened, block A. It validates the subject only: not the angle, the titles, the thumbnails, the track or gate P."
+ },
+ {
+  "id": "N0002",
+  "stage": "franco_pick",
+  "author": "franco",
+  "to": "producer",
+  "severity": "minor",
+  "status": "closed",
+  "evidence": "system redesign session, 2026-12-27",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "angle of video 010",
+  "problem": "Franco, 2026-12-27: « Je valide sont angle »",
+  "resolution": "Angle of 00_brief/brief.md approved: Sony lost the phone war, yet its rivals buy its camera sensor. Titles, thumbnails, track and length were not named: delegated to the session (D-143)."
  }
 ]

@@ -1,5 +1,7 @@
 # Session rules v3 (D-90)
 
+**From 010, autonomous mode (D-143) comes first: `autonomous.md`** (no stop before V4, one session per video, in order).
+
 ## Start
 1. `bash docs/v3/setup.sh`. Then `git pull --rebase`, `system/bin/wd-ci` green.
 2. Read: CLAUDE.md, `docs/v3/overview.md`, this file, your block card, `videos/<id>/HANDOVER.md`. Nothing else in full: search the bible, DECISIONS and formats only for what a step needs.
