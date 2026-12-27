@@ -69,6 +69,10 @@
    "file": "FIREW",
    "licence": "LIC-FS-0035"
   },
+  "FRIDGE": {
+   "file": "FRIDGE",
+   "licence": "LIC-FS-0093"
+  },
   "HALL": {
    "file": "HALL",
    "licence": "LIC-FS-0074"
@@ -151,7 +155,7 @@
   },
   "STAMP": {
    "file": "STAMP",
-   "licence": null
+   "licence": "LIC-FS-0014"
   },
   "STAMPEDE": {
    "file": "STAMPEDE",
@@ -1307,16 +1311,16 @@
    "place": "S04"
   },
   {
-   "id": "WIND.3",
+   "id": "FRIDGE.1",
    "layer": "sfx",
-   "sound": "WIND",
+   "sound": "FRIDGE",
    "at": 283.11,
-   "end": 285.11,
-   "rel": -27.0,
+   "end": 286.11,
+   "rel": -21.0,
    "action": "fridge hum",
    "want": "fridge hum",
-   "file": "WIND",
-   "length": "2.0 s",
+   "file": "FRIDGE",
+   "length": "3.0 s",
    "place": "S04"
   },
   {
@@ -1918,7 +1922,7 @@
    "place": "S05"
   },
   {
-   "id": "WIND.4",
+   "id": "WIND.3",
    "layer": "sfx",
    "sound": "WIND",
    "at": 412.33,
@@ -2295,7 +2299,7 @@
    "place": "S07"
   },
   {
-   "id": "WIND.5",
+   "id": "WIND.4",
    "layer": "sfx",
    "sound": "WIND",
    "at": 535.63,

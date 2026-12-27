@@ -56,8 +56,8 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 032 | 1:37.4 | 4.4 s | cut | x1.5 to x1.4 | the big ones are stopped, the camping ones pass |
 | 033 | 1:41.8 | 2.2 s | cut | x1.7 to x2.1 | the big ones are stopped, the camping ones pass |
 | 034 | 1:44.1 | 3.3 s | cut | x1.2 to x1.3 | across the street: sold out |
-| 035 | 1:47.4 | 4.1 s | cut | x1.5 to x2.0 | across the street: sold out |
-| 036 | 1:51.5 | 2.3 s | continue | x2.0 to x2.1 | across the street: sold out |
+| 035 | 1:47.4 | 4.1 s | cut | x1.5 to x1.6 | across the street: sold out |
+| 036 | 1:51.5 | 2.3 s | continue | x1.6 to x1.7 | across the street: sold out |
 
 ## S03 · The cookbook
 | # | Start | Length | Cut | Camera | Note |
@@ -101,7 +101,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 073 | 3:33.4 | 3.4 s | cut | x1.6 to x1.4 | the box, the book, the butter |
 | 074 | 3:36.8 | 3.0 s | cut | x1.5 to x1.8 | the box, the book, the butter |
 | 075 | 3:39.8 | 2.6 s | cut | x1.2 to x1.3 | the box, the book, the butter |
-| 076 | 3:42.4 | 3.1 s | cut | x1.6 to x2.1 | the box, the book, the butter |
+| 076 | 3:42.4 | 3.1 s | cut | x1.3 to x1.5 | the box, the book, the butter |
 
 ## S04 · The fridge
 | # | Start | Length | Cut | Camera | Note |
@@ -198,10 +198,10 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 158 | 7:49.3 | 4.9 s | cut | x1.1 to x1.4 | the viewer does the sum (HOLD) |
 | 159 | 7:54.2 | 3.1 s | continue | x1.4 to x1.5 | the viewer does the sum (HOLD) |
 | 160 | 7:57.3 | 4.0 s | cut | x1.1 to x1.1 | the viewer does the sum (HOLD) |
-| 161 | 8:01.3 | 3.2 s | cut | x1.7 to x1.8 | the viewer does the sum (HOLD) |
-| 162 | 8:04.5 | 2.8 s | cut | x1.5 to x1.6 | the viewer does the sum (HOLD) |
-| 163 | 8:07.3 | 3.2 s | cut | x1.2 to x1.7 | the viewer does the sum (HOLD) |
-| 164 | 8:10.5 | 1.0 s | cut | x1.9 to x2.0 | the viewer does the sum (HOLD) |
+| 161 | 8:01.3 | 2.5 s | cut | x1.3 to x1.4 | the viewer does the sum (HOLD) |
+| 162 | 8:03.7 | 3.5 s | continue | x1.4 to x1.3 | the viewer does the sum (HOLD) |
+| 163 | 8:07.3 | 3.2 s | cut | x1.2 to x1.4 | the viewer does the sum (HOLD) |
+| 164 | 8:10.5 | 1.0 s | cut | x1.9 to x1.9 | the viewer does the sum (HOLD) |
 | 165 | 8:11.5 | 2.3 s | cut | x1.1 to x1.3 | the viewer does the sum (HOLD) |
 | 166 | 8:13.8 | 3.7 s | cut | x1.1 to x1.4 | the viewer does the sum (HOLD) |
 | 167 | 8:17.5 | 4.3 s | cut | x1.2 to x1.4 | the thin slice |
@@ -231,10 +231,10 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 187 | 9:27.4 | 3.0 s | cut | x1.1 to x1.4 | 7, 50, 65 |
 | 188 | 9:30.4 | 3.6 s | cut | x1.3 to x1.4 | no sleeping bag |
 | 189 | 9:34.0 | 4.2 s | cut | x1.1 to x1.4 | the shop half shut |
-| 190 | 9:38.2 | 2.1 s | cut | x1.4 to x1.4 | the shop half shut |
+| 190 | 9:38.2 | 2.1 s | cut | x1.1 to x1.2 | the shop half shut |
 | 191 | 9:40.2 | 2.8 s | cut | x1.4 to x1.5 | the shop half shut |
 | 192 | 9:43.1 | 4.4 s | cut | x1.6 to x1.9 | the shop half shut |
-| 193 | 9:47.5 | 3.0 s | cut | x1.1 to x1.4 | customers across the street |
+| 193 | 9:47.5 | 3.0 s | cut | x1.1 to x1.2 | customers across the street |
 | 194 | 9:50.5 | 5.3 s | cut | x1.2 to x1.5 | customers across the street |
 | 195 | 9:55.8 | 2.1 s | continue | x1.5 to x1.6 | customers across the street |
 | 196 | 9:57.9 | 3.0 s | cut | x1.1 to x1.7 | Jensen Huang, his own words |
@@ -268,7 +268,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 216 | 10:58.5 | 3.5 s | cut | x1.0 to x1.2 | a new restaurant at sunrise (HOLD) |
 | 217 | 11:02.0 | 1.6 s | cut | x1.7 to x1.9 | a new restaurant at sunrise (HOLD) |
 | 218 | 11:03.6 | 4.5 s | cut | x1.1 to x1.1 | a new restaurant at sunrise (HOLD) |
-| 219 | 11:08.1 | 2.3 s | cut | x1.6 to x1.7 | a new restaurant at sunrise (HOLD) |
+| 219 | 11:08.1 | 2.3 s | cut | x1.2 to x1.3 | a new restaurant at sunrise (HOLD) |
 | 220 | 11:10.4 | 2.2 s | cut | x1.4 to x1.1 | a new restaurant at sunrise (HOLD) |
 | 221 | 11:12.6 | 3.2 s | continue | x1.1 to x1.0 | a new restaurant at sunrise (HOLD) |
 | 222 | 11:15.8 | 7.2 s | cut | x1.2 to x1.4 | a new restaurant at sunrise (HOLD) |
