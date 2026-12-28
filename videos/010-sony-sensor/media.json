@@ -1,23 +1,23 @@
 [
  {
   "path": "00_PUBLISH/010-sony-sensor_final.mp4",
-  "sha256": "82a75a6c667c01978949e788a3cc47ae1ed00b8375b25390cd533222e447bb39",
+  "sha256": "74d32648dc399cb18de39e250eaead7fef80f0351e6dd6947428e3d6f1e76156",
   "drive_id": "1OrJaBACEmg1ooiPqml6M9vNZPwWKoSBG",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "agent, code of the repository"
  },
  {
   "path": "00_PUBLISH/audio_fr.m4a",
-  "sha256": "887ad9217d5a0164775d82324e930d679e9d1d4cea6a5c29f29b0bf3cddc9f79",
+  "sha256": "f2d51fd83d8ae7057d6feb1b34e3e229e590ee09368f32316cd68a6f858d445a",
   "drive_id": "17Y6m_tBADYy7PUeqt-OMGcfdBYmI2J-X",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final_mix.py"
  },
  {
   "path": "00_PUBLISH/audio_fr.wav",
-  "sha256": "242ab368c7e5c7740cafae5cc31c5f843c12e7a77537becd2561745ca592b3dd",
+  "sha256": "b83d35f8754881766addb620d76c988dd1ec409777373a42993493072ec0ae1a",
   "drive_id": "132GXisxAoAoCv-NcRiMBuyK3x1oKuHCz",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final_mix.py"
  },
  {
@@ -1772,9 +1772,9 @@
  },
  {
   "path": "06_sound/final_en.wav",
-  "sha256": "c93372f0d1bde9e49ab7a399179c6d5a6823ce9d09134aab166b1771aabf2bcf",
+  "sha256": "c5ab4545a842b135446d1efd1ca0fc3e2e74fa778eaa06f16602c841e998bacb",
   "drive_id": "1mdgaANIb9Ulc1gVk2Q2o0d5WLybd63qJ",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "agent, code of the repository"
  },
  {
@@ -1888,6 +1888,20 @@
   "drive_id": "1RXEVtb_j6bDSSG5o66dhUzOUCwBeYDNK",
   "added": "2026-12-27",
   "by": "Freesound CC0, channel/licences.json"
+ },
+ {
+  "path": "06_tests/010_v4_corrections_720p.mp4",
+  "sha256": "e0737fae8e094e4daaf31e3ae996d935fe5f5c362f06d8a7daefbebc4e88b71f",
+  "drive_id": "1HYdtf4z246xR8hMDa1Deuk6abdIPrey0",
+  "added": "2026-12-28",
+  "by": "agent, code of the repository"
+ },
+ {
+  "path": "06_tests/final_mix_d149_example.py",
+  "sha256": "094f5125f6364b2e636085250400670fb9002cba0d1266bd4dc444ba1fb7103e",
+  "drive_id": "1ScGTfytZP-IOsDrrPVHFcW9Iqcnz51q5",
+  "added": "2026-12-28",
+  "by": "agent, code of the repository"
  },
  {
   "path": "07_publish/thumbnails/N1_raw.png",

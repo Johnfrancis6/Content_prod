@@ -977,7 +977,7 @@
    "id": "DRIP.6",
    "sound": "DRIP",
    "layer": "sfx",
-   "at": 288.6,
+   "at": 289.24,
    "rel_db": -17.0
   },
   {
@@ -1588,13 +1588,6 @@
    "layer": "sfx",
    "at": 460.1,
    "rel_db": -17.0
-  },
-  {
-   "id": "SLIDE.4",
-   "sound": "SLIDE",
-   "layer": "sfx",
-   "at": 460.25,
-   "rel_db": -19.0
   },
   {
    "id": "STAMP.3",

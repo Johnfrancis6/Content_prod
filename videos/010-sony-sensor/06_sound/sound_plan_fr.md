@@ -48,7 +48,7 @@ Niveaux conseillés, relatifs à la voix : musique et ambiance en LU, effets en 
 | **STATIC** | 183,4–269,4 s | S03 | static | static (×2) | 1.6 s | -22.0 dB | `STATIC.wav` |
 | **BREAKER** | 184,6–527,7 s | S03 | neon | neon (×3) | 0.6 s | -19.0 dB | `BREAKER.wav` |
 | **STEPS** | 192,7–665,0 s | S04 | few steps | few steps (×7) | 1.2 s | -21.0 dB | `STEPS.wav` |
-| **SLIDE** | 202,5–460,6 s | S04 | sign turns | sign turns (×4) | 0.7 s | -17.0 dB | `SLIDE.wav` |
+| **SLIDE** | 202,5–437,7 s | S04 | sign turns | sign turns (×3) | 0.7 s | -17.0 dB | `SLIDE.wav` |
 | **STRETCHS** | 228,2–549,8 s | S05 | wire twang | wire twang (×3) | 0.5 s | -19.0 dB | `STRETCHS.wav` |
 | **METALDROP** | 232,4–238,3 s | S05 | drops on metal | drops on metal (×2) | 3.0 s | -19.0 dB | `METALDROP.wav` |
 | **SCRATCH** | 239,1–287,6 s | S05 | chalk | chalk (×4) | 0.8 s | -19.0 dB | `SCRATCH.wav` |
