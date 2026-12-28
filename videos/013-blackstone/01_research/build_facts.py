@@ -124,7 +124,7 @@ f('That is about 0.06 % of American single-family homes, by its own count', 21, 
 # F069-F072 the exit door
 f('January 2023: people ask a Blackstone property fund for more than $5 billion back', 23, 'north of $5 billion', 5, 'billion USD', '2023-01')
 f('That month they get about a quarter of what they asked; the fund pays out 2 % of its value', 23, 'fulfilled repurchase requests for 2% of its net asset value', 25, 'percent', '2023-01')
-f('February 2024: every request is paid', 24, as_of='2024-02', wording='title and search extract only; the page itself could not be read', risk='sensitive')
+f('February 2024: every request is paid', 24, 'BREIT fulfilled every redemption request in February', as_of='2024-02', wording='title and search extract only; the page itself could not be read', risk='sensitive')
 f('Money managed for individual investors: $330 billion', 25, 'to a record $330 billion', 330, 'billion USD', '2026-09-30')
 # F073-F078 added for the script
 f("Schwarzman on the calorie menu: he did not know why the desserts cost so much", 8, "didn't know why the desserts cost so much", typ=q)

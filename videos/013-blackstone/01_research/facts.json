@@ -263,7 +263,7 @@
    "url": "https://therealdeal.com/national/2024/03/04/breit-fulfilled-every-redemption-request-in-february",
    "accessed": "2026-12-28",
    "file": "extracts/SRC24.md",
-   "sha256": "a08bf1a5997da1f115cfc8be291cec24c35762febdb482da31c1f02cf2f06fb9",
+   "sha256": "5a2df60bc46a8f7fded6076c3be6b6d8247bc6979e1c5887e2b387d86b45aa76",
    "read_in_full": false
   },
   {
@@ -1483,9 +1483,9 @@
    "value": null,
    "unit": null,
    "as_of": "2024-02",
-   "quote": null,
+   "quote": "BREIT fulfilled every redemption request in February",
    "source": "SRC24",
-   "locator": "read on the page",
+   "locator": "text search on the quote",
    "status": "verified",
    "risk": "sensitive",
    "wording": "title and search extract only; the page itself could not be read",
