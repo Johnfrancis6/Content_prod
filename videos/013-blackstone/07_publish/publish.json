@@ -1,0 +1,152 @@
+{
+ "video": "013-blackstone",
+ "promise": "Blackstone held half of BlackRock [F030] and it was sold in 1994 [F037]; it now manages eleven times less [F011] and brings in 56 % as much [F012]. The video explains how [F045] [F046] [F052] and with whose money [F025] [F027].",
+ "running_time_s": 627.3666666666667,
+ "final_file": "00_PUBLISH/013-blackstone_final.mp4",
+ "titles": [
+  "Blackstone Explained: The Company That Sold BlackRock",
+  "Blackstone Sold BlackRock. Which One Got Richer?",
+  "Why Blackstone Sold BlackRock, and What It Kept"
+ ],
+ "title_pick": {
+  "main": 0,
+  "by": "delegated (D-143), Franco decides at V4",
+  "test_compare": [
+   1,
+   2
+  ],
+  "facts": {
+   "0": [
+    "F030",
+    "F037",
+    "F040"
+   ],
+   "1": [
+    "F011",
+    "F012",
+    "F037"
+   ],
+   "2": [
+    "F036",
+    "F037",
+    "F045"
+   ]
+  }
+ },
+ "thumbnail": {
+  "file": "07_publish/thumbnails/thumb_1.png",
+  "text": "HEROIC MISTAKE",
+  "status": "generated"
+ },
+ "thumbnail_options": [
+  {
+   "id": "T1",
+   "pick": "main; delegated (D-143), Franco decides at V4",
+   "image": "thumb_1.png: Steve Schwarzman, channel cartoon, a long face; behind him the lit BLACKROCK tower; BLACKSTONE in capitals at the top (D-146); only the yellow words change",
+   "text": "HEROIC MISTAKE",
+   "status": "generated",
+   "conflict": "his own words about the sale [F041]",
+   "emotion": "regret"
+  },
+  {
+   "id": "T2",
+   "pick": "Test & Compare; delegated (D-143), Franco decides at V4",
+   "image": "thumb_2.png: Steve Schwarzman, channel cartoon, a long face; behind him the lit BLACKROCK tower; BLACKSTONE in capitals at the top (D-146); only the yellow words change",
+   "text": "WHO GOT RICHER?",
+   "status": "generated",
+   "conflict": "the seller or the sold",
+   "emotion": "regret"
+  },
+  {
+   "id": "T3",
+   "pick": "Test & Compare; delegated (D-143), Franco decides at V4",
+   "image": "thumb_3.png: Steve Schwarzman, channel cartoon, a long face; behind him the lit BLACKROCK tower; BLACKSTONE in capitals at the top (D-146); only the yellow words change",
+   "text": "SOLD TOO SOON?",
+   "status": "generated",
+   "conflict": "a sale he may regret",
+   "emotion": "regret"
+  }
+ ],
+ "description": "Blackstone once owned half of BlackRock, and let it go. Today it looks after eleven times less money, and takes in more than half as much. How? And with whose money? We follow one nurse's piggy bank through the machine.\n\n0:00 Two names, two prices\n0:36 Two desks and a telephone\n2:32 The cake called BlackRock\n4:30 The price list\n5:56 The hotel machine\n7:27 Houses on your street\n8:31 The small door\n9:15 How you sell BlackRock and stay a giant\n\nGo further\nThe sale of BlackRock, June 1994 (SEC filing): https://www.sec.gov/Archives/edgar/data/0000713676/000095012894000123/0000950128-94-000123.txt\nBlackstone's annual report for 2025 (SEC): https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm\nSteve Schwarzman tells the early years (ICE podcast, transcript): https://www.ice.com/insights/conversations/inside-the-ice-house/stephen-schwarzman-learned-what-it-takes-the-hard-way\n\nNot affiliated with Blackstone or BlackRock; every drawing is ours. The money is managed, not owned. Rosa and Penny are invented. Voices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 28 December 2026. All sources: pinned comment.\n\n#Blackstone #BlackRock #Business",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Two names, two prices"
+  },
+  {
+   "t": 36.652,
+   "title": "Two desks and a telephone"
+  },
+  {
+   "t": 152.038,
+   "title": "The cake called BlackRock"
+  },
+  {
+   "t": 270.369,
+   "title": "The price list"
+  },
+  {
+   "t": 356.345,
+   "title": "The hotel machine"
+  },
+  {
+   "t": 447.775,
+   "title": "Houses on your street"
+  },
+  {
+   "t": 511.136,
+   "title": "The small door"
+  },
+  {
+   "t": 555.979,
+   "title": "How you sell BlackRock and stay a giant"
+  }
+ ],
+ "srt": "07_publish/subtitles.srt",
+ "ai_disclosure": {
+  "altered_or_synthetic": false,
+  "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."
+ },
+ "end_screen": {
+  "from_s": 620.4,
+  "to_s": 627.3666666666667,
+  "elements": [
+   {
+    "type": "video",
+    "target": "the latest film online",
+    "place": "left, on the dark wall"
+   },
+   {
+    "type": "subscribe",
+    "place": "right"
+   }
+  ],
+  "note": "the locker room, calm"
+ },
+ "playlist": {
+  "name": "Company stories"
+ },
+ "test_compare": {
+  "available": null,
+  "plan": "thumbnails 1 (main), 2, 3 with the same title",
+  "checked": "2026-12-28"
+ },
+ "tags": [
+  "Blackstone",
+  "BlackRock",
+  "Steve Schwarzman",
+  "Larry Fink",
+  "private equity",
+  "Hilton",
+  "BREIT",
+  "pension funds",
+  "asset management",
+  "business story",
+  "company story"
+ ],
+ "hashtags": [
+  "#Blackstone",
+  "#BlackRock",
+  "#Business"
+ ]
+}

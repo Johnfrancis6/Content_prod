@@ -1,0 +1,4683 @@
+{
+ "video": "013-blackstone",
+ "kind": "custom scenes: system/remotion/src/v013",
+ "fps": 30,
+ "duration": 626.8333333333334,
+ "audio": "v3/013-blackstone/voice.wav",
+ "blocks": [
+  {
+   "id": "B01.01",
+   "from": 0,
+   "to": 22.628,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B01.02",
+   "from": 22.628,
+   "to": 37.769,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.01",
+   "from": 37.769,
+   "to": 76.565,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.02",
+   "from": 76.565,
+   "to": 119.173,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B02.03",
+   "from": 119.173,
+   "to": 151.607,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.01",
+   "from": 151.607,
+   "to": 190.319,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.02",
+   "from": 190.319,
+   "to": 210.948,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B03.03",
+   "from": 210.948,
+   "to": 270.194,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B04.01",
+   "from": 270.194,
+   "to": 293.358,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B04.02",
+   "from": 293.358,
+   "to": 356.17,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B05.01",
+   "from": 356.17,
+   "to": 386.901,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B05.02",
+   "from": 386.901,
+   "to": 409.556,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B05.03",
+   "from": 409.556,
+   "to": 447.6,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.01",
+   "from": 447.6,
+   "to": 487.113,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B06.02",
+   "from": 487.113,
+   "to": 510.961,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B07.01",
+   "from": 510.961,
+   "to": 555.804,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B08.01",
+   "from": 555.804,
+   "to": 594.671,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B08.02",
+   "from": 594.671,
+   "to": 626.8333333333334,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  }
+ ],
+ "shots": [
+  {
+   "id": "001",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 0,
+   "to": 2.04,
+   "cam": {
+    "x": 760,
+    "y": 560,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 760,
+    "y": 120,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the camera climbs a tower too tall for the frame; the windows light up, a pig in each"
+  },
+  {
+   "id": "002",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 2.04,
+   "to": 8.116,
+   "cam": {
+    "x": 760,
+    "y": 120,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1230,
+    "y": 0,
+    "zoom": 0.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the camera climbs a tower too tall for the frame; the windows light up, a pig in each"
+  },
+  {
+   "id": "003",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 8.116,
+   "to": 9.466,
+   "cam": {
+    "x": 1960,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1980,
+    "y": 330,
+    "zoom": 1.35
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the lower tower, across the street"
+  },
+  {
+   "id": "004",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 9.466,
+   "to": 12.316,
+   "cam": {
+    "x": 560,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 520,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "an empty place on his shelf; he looks at it, at the tower, and closes the blind"
+  },
+  {
+   "id": "005",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 12.316,
+   "to": 15.354,
+   "cam": {
+    "x": 1010,
+    "y": 560,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1010,
+    "y": 540,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "an empty place on his shelf; he looks at it, at the tower, and closes the blind"
+  },
+  {
+   "id": "006",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 15.354,
+   "to": 19.364,
+   "cam": {
+    "x": 900,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 700,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one hundred dollars in each till: one coin, then six"
+  },
+  {
+   "id": "007",
+   "scene": "S01",
+   "block": "B01.01",
+   "from": 19.364,
+   "to": 22.278,
+   "cam": {
+    "x": 1450,
+    "y": 690,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 900,
+    "y": 590.1143754825283,
+    "zoom": 0.9997689572547049
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one hundred dollars in each till: one coin, then six"
+  },
+  {
+   "id": "008",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 22.278,
+   "to": 26.038,
+   "cam": {
+    "x": 1010,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 900,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a nurse walks home; a pig in the window looks at her; it wears her name (HOLD)"
+  },
+  {
+   "id": "009",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 26.038,
+   "to": 27.854,
+   "cam": {
+    "x": 420,
+    "y": 480,
+    "zoom": 2.6
+   },
+   "pan": {
+    "x": 420,
+    "y": 490,
+    "zoom": 3.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a nurse walks home; a pig in the window looks at her; it wears her name (HOLD)"
+  },
+  {
+   "id": "010",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 27.854,
+   "to": 30.137,
+   "cam": {
+    "x": 830,
+    "y": 640,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 820,
+    "y": 630,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a nurse walks home; a pig in the window looks at her; it wears her name (HOLD)"
+  },
+  {
+   "id": "011",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 30.137,
+   "to": 33.437,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 760,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: her locker opens, the same pig inside"
+  },
+  {
+   "id": "012",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 33.437,
+   "to": 35.317,
+   "cam": {
+    "x": 985,
+    "y": 690,
+    "zoom": 2.5
+   },
+   "pan": {
+    "x": 985,
+    "y": 690,
+    "zoom": 2.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK: her locker opens, the same pig inside"
+  },
+  {
+   "id": "013",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 35.317,
+   "to": 37.419,
+   "cam": {
+    "x": 870,
+    "y": 590,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 984.9997184420696,
+    "y": 639.9998775835086,
+    "zoom": 1.7999983930208159
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: her locker opens, the same pig inside"
+  },
+  {
+   "id": "014",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 37.419,
+   "to": 41.749,
+   "cam": {
+    "x": 960,
+    "y": 260,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 960,
+    "y": 280,
+    "zoom": 1.4999999999999998
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a lift climbs to 34; the doors open on almost nothing"
+  },
+  {
+   "id": "015",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 41.749,
+   "to": 44.979,
+   "cam": {
+    "x": 960,
+    "y": 280,
+    "zoom": 1.4999999999999998
+   },
+   "pan": {
+    "x": 860,
+    "y": 720,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a lift climbs to 34; the doors open on almost nothing"
+  },
+  {
+   "id": "016",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 44.979,
+   "to": 46.774,
+   "cam": {
+    "x": 470,
+    "y": 760,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 460,
+    "y": 750,
+    "zoom": 2.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a lift climbs to 34; the doors open on almost nothing"
+  },
+  {
+   "id": "017",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 46.774,
+   "to": 49.664,
+   "cam": {
+    "x": 560,
+    "y": 700,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 580,
+    "y": 690,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he opens the door himself; he holds out his hand for the parcel; there is no parcel"
+  },
+  {
+   "id": "018",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 49.664,
+   "to": 51.884,
+   "cam": {
+    "x": 570,
+    "y": 600,
+    "zoom": 1.85
+   },
+   "pan": {
+    "x": 570,
+    "y": 600,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he opens the door himself; he holds out his hand for the parcel; there is no parcel"
+  },
+  {
+   "id": "019",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 51.884,
+   "to": 56.024,
+   "cam": {
+    "x": 900,
+    "y": 660,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1000,
+    "y": 650,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he opens the door himself; he holds out his hand for the parcel; there is no parcel"
+  },
+  {
+   "id": "020",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 56.024,
+   "to": 58.644,
+   "cam": {
+    "x": 1180,
+    "y": 620,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1230,
+    "y": 600,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he opens the door himself; he holds out his hand for the parcel; there is no parcel"
+  },
+  {
+   "id": "021",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 58.644,
+   "to": 59.954,
+   "cam": {
+    "x": 1430,
+    "y": 790,
+    "zoom": 2.8
+   },
+   "pan": {
+    "x": 1440,
+    "y": 790,
+    "zoom": 3
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "he opens the door himself; he holds out his hand for the parcel; there is no parcel"
+  },
+  {
+   "id": "022",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 59.954,
+   "to": 61.204,
+   "cam": {
+    "x": 1010,
+    "y": 600,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 1010,
+    "y": 600,
+    "zoom": 1.95
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "he opens the door himself; he holds out his hand for the parcel; there is no parcel"
+  },
+  {
+   "id": "023",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 61.204,
+   "to": 62.704,
+   "cam": {
+    "x": 1400,
+    "y": 500,
+    "zoom": 2.3
+   },
+   "pan": {
+    "x": 1390,
+    "y": 520,
+    "zoom": 2.5
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "he opens the door himself; he holds out his hand for the parcel; there is no parcel"
+  },
+  {
+   "id": "024",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 62.704,
+   "to": 65.184,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a suit and a pair of boots on the carpet, papers all around"
+  },
+  {
+   "id": "025",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 65.184,
+   "to": 67.237,
+   "cam": {
+    "x": 1540,
+    "y": 830,
+    "zoom": 1.65
+   },
+   "pan": {
+    "x": 1540,
+    "y": 840,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a suit and a pair of boots on the carpet, papers all around"
+  },
+  {
+   "id": "026",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 67.237,
+   "to": 69.447,
+   "cam": {
+    "x": 400,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 760,
+    "y": 340,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two names become a pebble and a stone, then one name; wrong delivery: a barbecue"
+  },
+  {
+   "id": "027",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 69.447,
+   "to": 71.487,
+   "cam": {
+    "x": 760,
+    "y": 340,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 740,
+    "y": 360,
+    "zoom": 1.4999999999999998
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "two names become a pebble and a stone, then one name; wrong delivery: a barbecue"
+  },
+  {
+   "id": "028",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 71.487,
+   "to": 74.167,
+   "cam": {
+    "x": 740,
+    "y": 360,
+    "zoom": 1.4999999999999998
+   },
+   "pan": {
+    "x": 960,
+    "y": 380,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "two names become a pebble and a stone, then one name; wrong delivery: a barbecue"
+  },
+  {
+   "id": "029",
+   "scene": "S02",
+   "block": "B02.01",
+   "from": 74.167,
+   "to": 76.215,
+   "cam": {
+    "x": 900,
+    "y": 620,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 760,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two names become a pebble and a stone, then one name; wrong delivery: a barbecue"
+  },
+  {
+   "id": "030",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 76.215,
+   "to": 81.065,
+   "cam": {
+    "x": 700,
+    "y": 420,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1200,
+    "y": 440,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plan on a board: buy, improve, sell; then the price"
+  },
+  {
+   "id": "031",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 81.065,
+   "to": 84.705,
+   "cam": {
+    "x": 900,
+    "y": 480,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plan on a board: buy, improve, sell; then the price"
+  },
+  {
+   "id": "032",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 84.705,
+   "to": 86.975,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "letters leave as paper planes; HOLD on a telephone and a spider (HOLD)"
+  },
+  {
+   "id": "033",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 86.975,
+   "to": 89.373,
+   "cam": {
+    "x": 990,
+    "y": 660,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1000,
+    "y": 650,
+    "zoom": 2.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "letters leave as paper planes; HOLD on a telephone and a spider (HOLD)"
+  },
+  {
+   "id": "034",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 89.373,
+   "to": 91.373,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "noon, white tablecloths, he talks with both hands"
+  },
+  {
+   "id": "035",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 91.373,
+   "to": 93.023,
+   "cam": {
+    "x": 1300,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1300,
+    "y": 620,
+    "zoom": 1.85
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "noon, white tablecloths, he talks with both hands"
+  },
+  {
+   "id": "036",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 93.023,
+   "to": 94.273,
+   "cam": {
+    "x": 960,
+    "y": 740,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 740.7126365446396,
+    "zoom": 1.1534217755440643
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "noon, white tablecloths, he talks with both hands"
+  },
+  {
+   "id": "037",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 94.273,
+   "to": 96.853,
+   "cam": {
+    "x": 960,
+    "y": 400,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the menu in close-up; the word that changes everything lands on it"
+  },
+  {
+   "id": "038",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 96.853,
+   "to": 99.84,
+   "cam": {
+    "x": 1000,
+    "y": 660,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 960,
+    "y": 790,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the menu in close-up; the word that changes everything lands on it"
+  },
+  {
+   "id": "039",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 99.84,
+   "to": 103.09,
+   "cam": {
+    "x": 1290,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1310,
+    "y": 600,
+    "zoom": 2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the fork stops, the whole room listens"
+  },
+  {
+   "id": "040",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 103.09,
+   "to": 104.246,
+   "cam": {
+    "x": 620,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 620,
+    "y": 640,
+    "zoom": 1.9
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the fork stops, the whole room listens"
+  },
+  {
+   "id": "041",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 104.246,
+   "to": 109.766,
+   "cam": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "signed on the 15th; the line falls on the 19th; they look at the signature"
+  },
+  {
+   "id": "042",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 109.766,
+   "to": 110.836,
+   "cam": {
+    "x": 930,
+    "y": 760,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 930,
+    "y": 760,
+    "zoom": 2.3913070909255554
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "signed on the 15th; the line falls on the 19th; they look at the signature"
+  },
+  {
+   "id": "043",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 110.836,
+   "to": 113.416,
+   "cam": {
+    "x": 860,
+    "y": 330,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1080,
+    "y": 330,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "signed on the 15th; the line falls on the 19th; they look at the signature"
+  },
+  {
+   "id": "044",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 113.416,
+   "to": 116.673,
+   "cam": {
+    "x": 1200,
+    "y": 640,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "signed on the 15th; the line falls on the 19th; they look at the signature"
+  },
+  {
+   "id": "045",
+   "scene": "S02",
+   "block": "B02.02",
+   "from": 116.673,
+   "to": 118.823,
+   "cam": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "signed on the 15th; the line falls on the 19th; they look at the signature"
+  },
+  {
+   "id": "046",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 118.823,
+   "to": 123.593,
+   "cam": {
+    "x": 760,
+    "y": 860,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 860,
+    "y": 820,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "behind the wall, a belt of pigs; two small piles, one huge"
+  },
+  {
+   "id": "047",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 123.593,
+   "to": 127.503,
+   "cam": {
+    "x": 860,
+    "y": 820,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1000,
+    "y": 720,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "behind the wall, a belt of pigs; two small piles, one huge"
+  },
+  {
+   "id": "048",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 127.503,
+   "to": 130.813,
+   "cam": {
+    "x": 760,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1100,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "behind the wall, a belt of pigs; two small piles, one huge"
+  },
+  {
+   "id": "049",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 130.813,
+   "to": 133.823,
+   "cam": {
+    "x": 640,
+    "y": 560,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.55
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "end of a night shift: a coin, a closed door, and the pig falls through the back of the locker"
+  },
+  {
+   "id": "050",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 133.823,
+   "to": 135.743,
+   "cam": {
+    "x": 985,
+    "y": 690,
+    "zoom": 2.6
+   },
+   "pan": {
+    "x": 985,
+    "y": 690,
+    "zoom": 2.7984450326279893
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "end of a night shift: a coin, a closed door, and the pig falls through the back of the locker"
+  },
+  {
+   "id": "051",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 135.743,
+   "to": 138.169,
+   "cam": {
+    "x": 860,
+    "y": 620,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 900,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "end of a night shift: a coin, a closed door, and the pig falls through the back of the locker"
+  },
+  {
+   "id": "052",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 138.169,
+   "to": 142.229,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "both hands hold the pig; the thumb leaves the name"
+  },
+  {
+   "id": "053",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 142.229,
+   "to": 143.369,
+   "cam": {
+    "x": 960,
+    "y": 740,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "both hands hold the pig; the thumb leaves the name"
+  },
+  {
+   "id": "054",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 143.369,
+   "to": 146.652,
+   "cam": {
+    "x": 1000,
+    "y": 880,
+    "zoom": 2.9
+   },
+   "pan": {
+    "x": 1000,
+    "y": 880,
+    "zoom": 3.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "both hands hold the pig; the thumb leaves the name"
+  },
+  {
+   "id": "055",
+   "scene": "S02",
+   "block": "B02.03",
+   "from": 146.652,
+   "to": 151.257,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "both hands hold the pig; the thumb leaves the name"
+  },
+  {
+   "id": "056",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 151.257,
+   "to": 154.627,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 900,
+    "y": 620,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "rain; his last six months are drawn on his umbrella; a door opens"
+  },
+  {
+   "id": "057",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 154.627,
+   "to": 157.117,
+   "cam": {
+    "x": 680,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 660,
+    "y": 640,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "rain; his last six months are drawn on his umbrella; a door opens"
+  },
+  {
+   "id": "058",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 157.117,
+   "to": 161.497,
+   "cam": {
+    "x": 760,
+    "y": 300,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 780,
+    "y": 320,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "rain; his last six months are drawn on his umbrella; a door opens"
+  },
+  {
+   "id": "059",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 161.497,
+   "to": 164.855,
+   "cam": {
+    "x": 900,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1000,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "rain; his last six months are drawn on his umbrella; a door opens"
+  },
+  {
+   "id": "060",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 164.855,
+   "to": 167.855,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1000,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a small sack one way, half of an empty plate the other way"
+  },
+  {
+   "id": "061",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 167.855,
+   "to": 170.271,
+   "cam": {
+    "x": 980,
+    "y": 800,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 980,
+    "y": 800,
+    "zoom": 2.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a small sack one way, half of an empty plate the other way"
+  },
+  {
+   "id": "062",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 170.271,
+   "to": 171.651,
+   "cam": {
+    "x": 1240,
+    "y": 560,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 1200,
+    "y": 560,
+    "zoom": 0.9
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow"
+  },
+  {
+   "id": "063",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 171.651,
+   "to": 174.911,
+   "cam": {
+    "x": 760,
+    "y": 520,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 780,
+    "y": 560,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow"
+  },
+  {
+   "id": "064",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 174.911,
+   "to": 177.351,
+   "cam": {
+    "x": 780,
+    "y": 560,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 780,
+    "y": 580,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow"
+  },
+  {
+   "id": "065",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 177.351,
+   "to": 179.511,
+   "cam": {
+    "x": 760,
+    "y": 740,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 760,
+    "y": 740,
+    "zoom": 2.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow"
+  },
+  {
+   "id": "066",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 179.511,
+   "to": 181.291,
+   "cam": {
+    "x": 1200,
+    "y": 560,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 1120,
+    "y": 580,
+    "zoom": 0.95
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow"
+  },
+  {
+   "id": "067",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 181.291,
+   "to": 186.701,
+   "cam": {
+    "x": 700,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 900,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "quiet pigs arrive, many of them"
+  },
+  {
+   "id": "068",
+   "scene": "S03",
+   "block": "B03.01",
+   "from": 186.701,
+   "to": 189.969,
+   "cam": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 960,
+    "y": 500,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "quiet pigs arrive, many of them"
+  },
+  {
+   "id": "069",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 189.969,
+   "to": 192.479,
+   "cam": {
+    "x": 760,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 760,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one sign the size of a biscuit, one the size of a door; in the window a tower starts to grow"
+  },
+  {
+   "id": "070",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 192.479,
+   "to": 194.279,
+   "cam": {
+    "x": 1240,
+    "y": 610,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1240,
+    "y": 610,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one sign the size of a biscuit, one the size of a door; in the window a tower starts to grow"
+  },
+  {
+   "id": "071",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 194.279,
+   "to": 195.359,
+   "cam": {
+    "x": 760,
+    "y": 600,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 741.4105296169579,
+    "y": 618.5894703830421,
+    "zoom": 1.5389133580217396
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one sign the size of a biscuit, one the size of a door; in the window a tower starts to grow"
+  },
+  {
+   "id": "072",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 195.359,
+   "to": 196.649,
+   "cam": {
+    "x": 520,
+    "y": 740,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 540,
+    "y": 750,
+    "zoom": 2.15
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one sign the size of a biscuit, one the size of a door; in the window a tower starts to grow"
+  },
+  {
+   "id": "073",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 196.649,
+   "to": 200.098,
+   "cam": {
+    "x": 850,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 560,
+    "y": 580,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one sign the size of a biscuit, one the size of a door; in the window a tower starts to grow"
+  },
+  {
+   "id": "074",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 200.098,
+   "to": 204.014,
+   "cam": {
+    "x": 420,
+    "y": 620,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 430,
+    "y": 610,
+    "zoom": 1.9
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one sign the size of a biscuit, one the size of a door; in the window a tower starts to grow"
+  },
+  {
+   "id": "075",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 204.014,
+   "to": 207.817,
+   "cam": {
+    "x": 1240,
+    "y": 610,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1330,
+    "y": 560,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one sign the size of a biscuit, one the size of a door; in the window a tower starts to grow"
+  },
+  {
+   "id": "076",
+   "scene": "S03",
+   "block": "B03.02",
+   "from": 207.817,
+   "to": 210.598,
+   "cam": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the sentence goes into a safe"
+  },
+  {
+   "id": "077",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 210.598,
+   "to": 214.168,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 900,
+    "y": 620,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one lamp; every new face gets a slice; the black part shrinks"
+  },
+  {
+   "id": "078",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 214.168,
+   "to": 216.188,
+   "cam": {
+    "x": 940,
+    "y": 540,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 940,
+    "y": 560,
+    "zoom": 1.85
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one lamp; every new face gets a slice; the black part shrinks"
+  },
+  {
+   "id": "079",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 216.188,
+   "to": 218.968,
+   "cam": {
+    "x": 1200,
+    "y": 620,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1120,
+    "y": 640,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one lamp; every new face gets a slice; the black part shrinks"
+  },
+  {
+   "id": "080",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 218.968,
+   "to": 221.468,
+   "cam": {
+    "x": 1500,
+    "y": 600,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1480,
+    "y": 600,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one lamp; every new face gets a slice; the black part shrinks"
+  },
+  {
+   "id": "081",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 221.468,
+   "to": 225.508,
+   "cam": {
+    "x": 800,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 780,
+    "y": 620,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one lamp; every new face gets a slice; the black part shrinks"
+  },
+  {
+   "id": "082",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 225.508,
+   "to": 227.055,
+   "cam": {
+    "x": 660,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 680,
+    "y": 650,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one lamp; every new face gets a slice; the black part shrinks"
+  },
+  {
+   "id": "083",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 227.055,
+   "to": 230.315,
+   "cam": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 900,
+    "y": 440,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "behind their backs the cake keeps rising; only we see it"
+  },
+  {
+   "id": "084",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 230.315,
+   "to": 231.475,
+   "cam": {
+    "x": 1250,
+    "y": 400,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1250,
+    "y": 400,
+    "zoom": 1.8
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "behind their backs the cake keeps rising; only we see it"
+  },
+  {
+   "id": "085",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 231.475,
+   "to": 233.705,
+   "cam": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "behind their backs the cake keeps rising; only we see it"
+  },
+  {
+   "id": "086",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 233.705,
+   "to": 235.105,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.12
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "behind their backs the cake keeps rising; only we see it"
+  },
+  {
+   "id": "087",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 235.105,
+   "to": 237.695,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1060,
+    "y": 600,
+    "zoom": 1.12
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a third man lifts the whole cake and leaves a pile"
+  },
+  {
+   "id": "088",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 237.695,
+   "to": 240.285,
+   "cam": {
+    "x": 1160,
+    "y": 500,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1160,
+    "y": 500,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a third man lifts the whole cake and leaves a pile"
+  },
+  {
+   "id": "089",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 240.285,
+   "to": 243.684,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a third man lifts the whole cake and leaves a pile"
+  },
+  {
+   "id": "090",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 243.684,
+   "to": 249.634,
+   "cam": {
+    "x": 1000,
+    "y": 470,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1020,
+    "y": 420,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "3D first (the plate on the table, the tower behind the glass), then one man, one lamp, crumbs; the tower goes on growing in the window"
+  },
+  {
+   "id": "091",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 249.634,
+   "to": 252.594,
+   "cam": {
+    "x": 900,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 760,
+    "y": 570,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a photograph of 1988, torn in two"
+  },
+  {
+   "id": "092",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 252.594,
+   "to": 254.004,
+   "cam": {
+    "x": 1120,
+    "y": 600,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1130,
+    "y": 590,
+    "zoom": 1.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a photograph of 1988, torn in two"
+  },
+  {
+   "id": "093",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 254.004,
+   "to": 256.564,
+   "cam": {
+    "x": 700,
+    "y": 640,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 860,
+    "y": 560,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he turns round and sees it (HOLD)"
+  },
+  {
+   "id": "094",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 256.564,
+   "to": 259.164,
+   "cam": {
+    "x": 860,
+    "y": 560,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1000,
+    "y": 480,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "he turns round and sees it (HOLD)"
+  },
+  {
+   "id": "095",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 259.164,
+   "to": 262.034,
+   "cam": {
+    "x": 940,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1020,
+    "y": 480,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: the empty plate; the pig jumps on it; a price list (HOLD)"
+  },
+  {
+   "id": "096",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 262.034,
+   "to": 264.334,
+   "cam": {
+    "x": 1390,
+    "y": 260,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 1390,
+    "y": 240,
+    "zoom": 2.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: the empty plate; the pig jumps on it; a price list (HOLD)"
+  },
+  {
+   "id": "097",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 264.334,
+   "to": 267.414,
+   "cam": {
+    "x": 760,
+    "y": 680,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 900,
+    "y": 740,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: the empty plate; the pig jumps on it; a price list (HOLD)"
+  },
+  {
+   "id": "098",
+   "scene": "S03",
+   "block": "B03.03",
+   "from": 267.414,
+   "to": 269.844,
+   "cam": {
+    "x": 1150,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1280,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: the empty plate; the pig jumps on it; a price list (HOLD)"
+  },
+  {
+   "id": "099",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 269.844,
+   "to": 273.264,
+   "cam": {
+    "x": 760,
+    "y": 740,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 860,
+    "y": 660,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plate has become a bell on a desk; she jumps"
+  },
+  {
+   "id": "100",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 273.264,
+   "to": 277.174,
+   "cam": {
+    "x": 960,
+    "y": 380,
+    "zoom": 0.9
+   },
+   "pan": {
+    "x": 960,
+    "y": 350,
+    "zoom": 0.98
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the plate has become a bell on a desk; she jumps"
+  },
+  {
+   "id": "101",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 277.174,
+   "to": 281.284,
+   "cam": {
+    "x": 900,
+    "y": 700,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1090.668800000002,
+    "y": 680.46656,
+    "zoom": 1.1532937849928078
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one list, copied on nearly every bed; one bed has its own"
+  },
+  {
+   "id": "102",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 281.284,
+   "to": 284.714,
+   "cam": {
+    "x": 960,
+    "y": 440,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the list itself"
+  },
+  {
+   "id": "103",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 284.714,
+   "to": 286.672,
+   "cam": {
+    "x": 1000,
+    "y": 540,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1060,
+    "y": 500,
+    "zoom": 1.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "its name"
+  },
+  {
+   "id": "104",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 286.672,
+   "to": 290.422,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 950,
+    "y": 650,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a hundred goes in, eighteen cents stay"
+  },
+  {
+   "id": "105",
+   "scene": "S04",
+   "block": "B04.01",
+   "from": 290.422,
+   "to": 293.008,
+   "cam": {
+    "x": 950,
+    "y": 650,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1040,
+    "y": 720,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "a hundred goes in, eighteen cents stay"
+  },
+  {
+   "id": "106",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 293.008,
+   "to": 297.618,
+   "cam": {
+    "x": 860,
+    "y": 640,
+    "zoom": 0.95
+   },
+   "pan": {
+    "x": 990,
+    "y": 500,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "dawn; she trots in; the gate closes with a date on it (HOLD)"
+  },
+  {
+   "id": "107",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 297.618,
+   "to": 300.358,
+   "cam": {
+    "x": 760,
+    "y": 660,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1020,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Rosa with a lead, on a Tuesday; he shakes his head, kindly"
+  },
+  {
+   "id": "108",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 300.358,
+   "to": 301.798,
+   "cam": {
+    "x": 560,
+    "y": 620,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 560,
+    "y": 620,
+    "zoom": 2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "Rosa with a lead, on a Tuesday; he shakes his head, kindly"
+  },
+  {
+   "id": "109",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 301.798,
+   "to": 304.386,
+   "cam": {
+    "x": 1010,
+    "y": 480,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 440,
+    "zoom": 1.12
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two prices on a board; she gets thinner, the first price stays"
+  },
+  {
+   "id": "110",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 304.386,
+   "to": 307.526,
+   "cam": {
+    "x": 980,
+    "y": 350,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 980,
+    "y": 350,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two prices on a board; she gets thinner, the first price stays"
+  },
+  {
+   "id": "111",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 307.526,
+   "to": 311.471,
+   "cam": {
+    "x": 560,
+    "y": 760,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 480,
+    "y": 820,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two prices on a board; she gets thinner, the first price stays"
+  },
+  {
+   "id": "112",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 311.471,
+   "to": 313.511,
+   "cam": {
+    "x": 1050,
+    "y": 520,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1250,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two prices on a board; she gets thinner, the first price stays"
+  },
+  {
+   "id": "113",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 313.511,
+   "to": 318.551,
+   "cam": {
+    "x": 420,
+    "y": 680,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 860,
+    "y": 600,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the gain as ten notes; HOLD on the two that shine, before he takes them (HOLD)"
+  },
+  {
+   "id": "114",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 318.551,
+   "to": 323.044,
+   "cam": {
+    "x": 1080,
+    "y": 540,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 1130,
+    "y": 530,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the gain as ten notes; HOLD on the two that shine, before he takes them (HOLD)"
+  },
+  {
+   "id": "115",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 323.044,
+   "to": 325.594,
+   "cam": {
+    "x": 1200,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1180,
+    "y": 590,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the gain as ten notes; HOLD on the two that shine, before he takes them (HOLD)"
+  },
+  {
+   "id": "116",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 325.594,
+   "to": 328.094,
+   "cam": {
+    "x": 700,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 800,
+    "y": 640,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the gain as ten notes; HOLD on the two that shine, before he takes them (HOLD)"
+  },
+  {
+   "id": "117",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 328.094,
+   "to": 332.334,
+   "cam": {
+    "x": 970,
+    "y": 660,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 970,
+    "y": 640,
+    "zoom": 1.12
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a bar to clear; she misses it; no share"
+  },
+  {
+   "id": "118",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 332.334,
+   "to": 334.094,
+   "cam": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.8
+   },
+   "pan": {
+    "x": 960,
+    "y": 750,
+    "zoom": 1.95
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a bar to clear; she misses it; no share"
+  },
+  {
+   "id": "119",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 334.094,
+   "to": 337.224,
+   "cam": {
+    "x": 1150,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1240,
+    "y": 680,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a bar to clear; she misses it; no share"
+  },
+  {
+   "id": "120",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 337.224,
+   "to": 341.924,
+   "cam": {
+    "x": 1240,
+    "y": 660,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 1400,
+    "y": 680,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the two tills of the hook come back"
+  },
+  {
+   "id": "121",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 341.924,
+   "to": 343.374,
+   "cam": {
+    "x": 560,
+    "y": 700,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 520.2487993499803,
+    "y": 719.8756003250098,
+    "zoom": 1.5986716507678065
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the two tills of the hook come back"
+  },
+  {
+   "id": "122",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 343.374,
+   "to": 345.904,
+   "cam": {
+    "x": 760,
+    "y": 520,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 780,
+    "y": 520,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "eleven times less money, more than half the income"
+  },
+  {
+   "id": "123",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 345.904,
+   "to": 349.317,
+   "cam": {
+    "x": 780,
+    "y": 520,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "eleven times less money, more than half the income"
+  },
+  {
+   "id": "124",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 349.317,
+   "to": 352.817,
+   "cam": {
+    "x": 720,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 640,
+    "y": 640,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: she runs, and stays where she is (HOLD)"
+  },
+  {
+   "id": "125",
+   "scene": "S04",
+   "block": "B04.02",
+   "from": 352.817,
+   "to": 355.82,
+   "cam": {
+    "x": 960,
+    "y": 760,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 980,
+    "y": 760,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: she runs, and stays where she is (HOLD)"
+  },
+  {
+   "id": "126",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 355.82,
+   "to": 359.07,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK to a small hotel by the sea; two piles of hers, eight of the bank"
+  },
+  {
+   "id": "127",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 359.07,
+   "to": 362.31,
+   "cam": {
+    "x": 540,
+    "y": 800,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1150,
+    "y": 720,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK to a small hotel by the sea; two piles of hers, eight of the bank"
+  },
+  {
+   "id": "128",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 362.31,
+   "to": 365.49,
+   "cam": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 480,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK to a small hotel by the sea; two piles of hers, eight of the bank"
+  },
+  {
+   "id": "129",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 365.49,
+   "to": 367.31,
+   "cam": {
+    "x": 960,
+    "y": 340,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 960,
+    "y": 330,
+    "zoom": 1.85
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "LINK to a small hotel by the sea; two piles of hers, eight of the bank"
+  },
+  {
+   "id": "130",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 367.31,
+   "to": 369.99,
+   "cam": {
+    "x": 1300,
+    "y": 780,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 520,
+    "y": 780,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK to a small hotel by the sea; two piles of hers, eight of the bank"
+  },
+  {
+   "id": "131",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 369.99,
+   "to": 372.358,
+   "cam": {
+    "x": 520,
+    "y": 780,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 460,
+    "y": 780,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "LINK to a small hotel by the sea; two piles of hers, eight of the bank"
+  },
+  {
+   "id": "132",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 372.358,
+   "to": 375.678,
+   "cam": {
+    "x": 960,
+    "y": 540,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the film rewinds; storm; the bank takes its eight; HOLD on the soap (HOLD)"
+  },
+  {
+   "id": "133",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 375.678,
+   "to": 377.418,
+   "cam": {
+    "x": 1220,
+    "y": 700,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 1260,
+    "y": 700,
+    "zoom": 1.55
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the film rewinds; storm; the bank takes its eight; HOLD on the soap (HOLD)"
+  },
+  {
+   "id": "134",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 377.418,
+   "to": 380.089,
+   "cam": {
+    "x": 480,
+    "y": 860,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 560,
+    "y": 920,
+    "zoom": 2.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the film rewinds; storm; the bank takes its eight; HOLD on the soap (HOLD)"
+  },
+  {
+   "id": "135",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 380.089,
+   "to": 382.879,
+   "cam": {
+    "x": 1000,
+    "y": 620,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1000,
+    "y": 620,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a magnifying glass: the win looks huge, then the mistake"
+  },
+  {
+   "id": "136",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 382.879,
+   "to": 384.399,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1.6498520487260666
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a magnifying glass: the win looks huge, then the mistake"
+  },
+  {
+   "id": "137",
+   "scene": "S05",
+   "block": "B05.01",
+   "from": 384.399,
+   "to": 386.551,
+   "cam": {
+    "x": 980,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a magnifying glass: the win looks huge, then the mistake"
+  },
+  {
+   "id": "138",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 386.551,
+   "to": 393.291,
+   "cam": {
+    "x": 800,
+    "y": 600,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 860,
+    "y": 640,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "3D first, then a thin layer of pig money under a mountain of loans, she stands on top"
+  },
+  {
+   "id": "139",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 393.291,
+   "to": 397.084,
+   "cam": {
+    "x": 1050,
+    "y": 900,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 1100,
+    "y": 560,
+    "zoom": 0.95
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "3D first, then a thin layer of pig money under a mountain of loans, she stands on top"
+  },
+  {
+   "id": "140",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 397.084,
+   "to": 400.484,
+   "cam": {
+    "x": 960,
+    "y": 260,
+    "zoom": 0.9
+   },
+   "pan": {
+    "x": 960,
+    "y": 180,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the lights go out floor by floor"
+  },
+  {
+   "id": "141",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 400.484,
+   "to": 403.544,
+   "cam": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 1000,
+    "y": 600,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "an empty lobby, a swinging light, a pig as thin as a coin"
+  },
+  {
+   "id": "142",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 403.544,
+   "to": 405.283,
+   "cam": {
+    "x": 1060,
+    "y": 840,
+    "zoom": 2
+   },
+   "pan": {
+    "x": 1060,
+    "y": 850,
+    "zoom": 2.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "an empty lobby, a swinging light, a pig as thin as a coin"
+  },
+  {
+   "id": "143",
+   "scene": "S05",
+   "block": "B05.02",
+   "from": 405.283,
+   "to": 409.206,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "HOLD: lunch on a bench, two pigeons; she has no idea (HOLD)"
+  },
+  {
+   "id": "144",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 409.206,
+   "to": 414.076,
+   "cam": {
+    "x": 980,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 980,
+    "y": 760,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the gate that was a prison becomes a shelter"
+  },
+  {
+   "id": "145",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 414.076,
+   "to": 416.076,
+   "cam": {
+    "x": 980,
+    "y": 760,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1119.999456469517,
+    "y": 700.0002329416355,
+    "zoom": 1.14999980153558
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the gate that was a prison becomes a shelter"
+  },
+  {
+   "id": "146",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 416.076,
+   "to": 419.276,
+   "cam": {
+    "x": 700,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 800,
+    "y": 720,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "Hilton buys its own debt back from a nervous lender"
+  },
+  {
+   "id": "147",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 419.276,
+   "to": 422.576,
+   "cam": {
+    "x": 800,
+    "y": 720,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 800,
+    "y": 760,
+    "zoom": 1.5
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "Hilton buys its own debt back from a nervous lender"
+  },
+  {
+   "id": "148",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 422.576,
+   "to": 426.616,
+   "cam": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "new keys on the board"
+  },
+  {
+   "id": "149",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 426.616,
+   "to": 431.516,
+   "cam": {
+    "x": 960,
+    "y": 380,
+    "zoom": 1.3
+   },
+   "pan": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "eleven years in one calendar"
+  },
+  {
+   "id": "150",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 431.516,
+   "to": 435.496,
+   "cam": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "eleven years in one calendar"
+  },
+  {
+   "id": "151",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 435.496,
+   "to": 438.416,
+   "cam": {
+    "x": 1500,
+    "y": 480,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1240,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "down the stairs in a hotel bathrobe; a bow, a bill"
+  },
+  {
+   "id": "152",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 438.416,
+   "to": 442.127,
+   "cam": {
+    "x": 700,
+    "y": 700,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 740,
+    "y": 740,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "down the stairs in a hotel bathrobe; a bow, a bill"
+  },
+  {
+   "id": "153",
+   "scene": "S05",
+   "block": "B05.03",
+   "from": 442.127,
+   "to": 447.25,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.08
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "down the stairs in a hotel bathrobe; a bow, a bill"
+  },
+  {
+   "id": "154",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 447.25,
+   "to": 449.34,
+   "cam": {
+    "x": 960,
+    "y": 600,
+    "zoom": 0.95
+   },
+   "pan": {
+    "x": 1040,
+    "y": 800,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "LINK: the hotel key falls on a doormat"
+  },
+  {
+   "id": "155",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 449.34,
+   "to": 452.74,
+   "cam": {
+    "x": 760,
+    "y": 700,
+    "zoom": 0.95
+   },
+   "pan": {
+    "x": 960,
+    "y": 680,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the signs flip along the street: FORECLOSED, SOLD, FOR RENT; a family leaves"
+  },
+  {
+   "id": "156",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 452.74,
+   "to": 456.88,
+   "cam": {
+    "x": 1330,
+    "y": 760,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1400,
+    "y": 800,
+    "zoom": 1.4
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the signs flip along the street: FORECLOSED, SOLD, FOR RENT; a family leaves"
+  },
+  {
+   "id": "157",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 456.88,
+   "to": 460.915,
+   "cam": {
+    "x": 960,
+    "y": 620,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 1100,
+    "y": 640,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the signs flip along the street: FORECLOSED, SOLD, FOR RENT; a family leaves"
+  },
+  {
+   "id": "158",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 460.915,
+   "to": 465.215,
+   "cam": {
+    "x": 760,
+    "y": 760,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 820,
+    "y": 740,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one pile in, two and a bit out"
+  },
+  {
+   "id": "159",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 465.215,
+   "to": 467.115,
+   "cam": {
+    "x": 1040,
+    "y": 700,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 1060,
+    "y": 700,
+    "zoom": 1.2
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "one pile in, two and a bit out"
+  },
+  {
+   "id": "160",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 467.115,
+   "to": 469.139,
+   "cam": {
+    "x": 1120,
+    "y": 640,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1120,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "one pile in, two and a bit out"
+  },
+  {
+   "id": "161",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 469.139,
+   "to": 474.099,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 760,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two letters in one mailbox, two readers; nobody is a monster"
+  },
+  {
+   "id": "162",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 474.099,
+   "to": 476.449,
+   "cam": {
+    "x": 480,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 500,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two letters in one mailbox, two readers; nobody is a monster"
+  },
+  {
+   "id": "163",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 476.449,
+   "to": 479.759,
+   "cam": {
+    "x": 960,
+    "y": 440,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 420,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two letters in one mailbox, two readers; nobody is a monster"
+  },
+  {
+   "id": "164",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 479.759,
+   "to": 482.209,
+   "cam": {
+    "x": 1180,
+    "y": 520,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1230,
+    "y": 540,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two letters in one mailbox, two readers; nobody is a monster"
+  },
+  {
+   "id": "165",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 482.209,
+   "to": 483.609,
+   "cam": {
+    "x": 480,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 480,
+    "y": 620,
+    "zoom": 1.8
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "two letters in one mailbox, two readers; nobody is a monster"
+  },
+  {
+   "id": "166",
+   "scene": "S06",
+   "block": "B06.01",
+   "from": 483.609,
+   "to": 486.813,
+   "cam": {
+    "x": 1300,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1320,
+    "y": 600,
+    "zoom": 1.45
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "two letters in one mailbox, two readers; nobody is a monster"
+  },
+  {
+   "id": "167",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 486.813,
+   "to": 490.153,
+   "cam": {
+    "x": 760,
+    "y": 620,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 760,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "ten thousand roofs; six light up"
+  },
+  {
+   "id": "168",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 490.153,
+   "to": 495.556,
+   "cam": {
+    "x": 760,
+    "y": 560,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 760,
+    "y": 500,
+    "zoom": 0.9
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "ten thousand roofs; six light up"
+  },
+  {
+   "id": "169",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 495.556,
+   "to": 499.186,
+   "cam": {
+    "x": 760,
+    "y": 660,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 760,
+    "y": 680,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the rent leaves by the window; a crumb of it comes back into her pig; they look at each other (HOLD)"
+  },
+  {
+   "id": "170",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 499.186,
+   "to": 501.626,
+   "cam": {
+    "x": 760,
+    "y": 680,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the rent leaves by the window; a crumb of it comes back into her pig; they look at each other (HOLD)"
+  },
+  {
+   "id": "171",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 501.626,
+   "to": 504.018,
+   "cam": {
+    "x": 1100,
+    "y": 520,
+    "zoom": 0.95
+   },
+   "pan": {
+    "x": 1160,
+    "y": 620,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the rent leaves by the window; a crumb of it comes back into her pig; they look at each other (HOLD)"
+  },
+  {
+   "id": "172",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 504.018,
+   "to": 506.606,
+   "cam": {
+    "x": 620,
+    "y": 640,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 630,
+    "y": 640,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the rent leaves by the window; a crumb of it comes back into her pig; they look at each other (HOLD)"
+  },
+  {
+   "id": "173",
+   "scene": "S06",
+   "block": "B06.02",
+   "from": 506.606,
+   "to": 510.611,
+   "cam": {
+    "x": 1000,
+    "y": 700,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1200,
+    "y": 760,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the rent leaves by the window; a crumb of it comes back into her pig; they look at each other (HOLD)"
+  },
+  {
+   "id": "174",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 510.611,
+   "to": 513.301,
+   "cam": {
+    "x": 800,
+    "y": 700,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 760,
+    "y": 700,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "she is ready, suitcase packed; the camp offers a chair"
+  },
+  {
+   "id": "175",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 513.301,
+   "to": 515.301,
+   "cam": {
+    "x": 920,
+    "y": 880,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 920,
+    "y": 880,
+    "zoom": 2.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "she is ready, suitcase packed; the camp offers a chair"
+  },
+  {
+   "id": "176",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 515.301,
+   "to": 516.561,
+   "cam": {
+    "x": 1160,
+    "y": 700,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 1199.9953390987712,
+    "y": 759.9930086481565,
+    "zoom": 1.3499747774682747
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "she is ready, suitcase packed; the camp offers a chair"
+  },
+  {
+   "id": "177",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 516.561,
+   "to": 518.461,
+   "cam": {
+    "x": 700,
+    "y": 560,
+    "zoom": 0.95
+   },
+   "pan": {
+    "x": 700,
+    "y": 560,
+    "zoom": 1.02
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a warm hall, snow outside, small suitcases, and one very small door"
+  },
+  {
+   "id": "178",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 518.461,
+   "to": 520.481,
+   "cam": {
+    "x": 760,
+    "y": 900,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 780,
+    "y": 900,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a warm hall, snow outside, small suitcases, and one very small door"
+  },
+  {
+   "id": "179",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 520.481,
+   "to": 522.801,
+   "cam": {
+    "x": 700,
+    "y": 560,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 700,
+    "y": 550,
+    "zoom": 1.12
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a warm hall, snow outside, small suitcases, and one very small door"
+  },
+  {
+   "id": "180",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 522.801,
+   "to": 528.314,
+   "cam": {
+    "x": 1100,
+    "y": 620,
+    "zoom": 1.05
+   },
+   "pan": {
+    "x": 1480,
+    "y": 560,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a warm hall, snow outside, small suitcases, and one very small door"
+  },
+  {
+   "id": "181",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 528.314,
+   "to": 531.894,
+   "cam": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 0.95
+   },
+   "pan": {
+    "x": 960,
+    "y": 620,
+    "zoom": 1.02
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "everybody at once; four get through"
+  },
+  {
+   "id": "182",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 531.894,
+   "to": 534.674,
+   "cam": {
+    "x": 900,
+    "y": 880,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 940,
+    "y": 870,
+    "zoom": 1.75
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "everybody at once; four get through"
+  },
+  {
+   "id": "183",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 534.674,
+   "to": 536.924,
+   "cam": {
+    "x": 1360,
+    "y": 700,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 1420,
+    "y": 690,
+    "zoom": 1.65
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "everybody at once; four get through"
+  },
+  {
+   "id": "184",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 536.924,
+   "to": 539.569,
+   "cam": {
+    "x": 860,
+    "y": 540,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 760,
+    "y": 480,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "everybody at once; four get through"
+  },
+  {
+   "id": "185",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 539.569,
+   "to": 542.429,
+   "cam": {
+    "x": 960,
+    "y": 480,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 960,
+    "y": 520,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "behind the wall there is no cash, only buildings; a pig tries to leave with a staircase"
+  },
+  {
+   "id": "186",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 542.429,
+   "to": 545.029,
+   "cam": {
+    "x": 900,
+    "y": 860,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1100,
+    "y": 700,
+    "zoom": 1.1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "behind the wall there is no cash, only buildings; a pig tries to leave with a staircase"
+  },
+  {
+   "id": "187",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 545.029,
+   "to": 550.079,
+   "cam": {
+    "x": 960,
+    "y": 580,
+    "zoom": 0.92
+   },
+   "pan": {
+    "x": 1040,
+    "y": 580,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "snow turns to blossom; the last suitcase leaves, the others sleep by the fire"
+  },
+  {
+   "id": "188",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 550.079,
+   "to": 552.109,
+   "cam": {
+    "x": 1040,
+    "y": 860,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1050,
+    "y": 840,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "HOLD: a fat pig, a small door; two measuring lines (HOLD)"
+  },
+  {
+   "id": "189",
+   "scene": "S07",
+   "block": "B07.01",
+   "from": 552.109,
+   "to": 555.454,
+   "cam": {
+    "x": 1050,
+    "y": 840,
+    "zoom": 1.6
+   },
+   "pan": {
+    "x": 1230,
+    "y": 760,
+    "zoom": 1.15
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "HOLD: a fat pig, a small door; two measuring lines (HOLD)"
+  },
+  {
+   "id": "190",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 555.454,
+   "to": 559.414,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 600,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he asks himself; then a mountain with one coin, a small pile with six"
+  },
+  {
+   "id": "191",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 559.414,
+   "to": 563.144,
+   "cam": {
+    "x": 560,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 680,
+    "y": 700,
+    "zoom": 1.28
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he asks himself; then a mountain with one coin, a small pile with six"
+  },
+  {
+   "id": "192",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 563.144,
+   "to": 565.524,
+   "cam": {
+    "x": 1360,
+    "y": 720,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 1360,
+    "y": 720,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "he asks himself; then a mountain with one coin, a small pile with six"
+  },
+  {
+   "id": "193",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 565.524,
+   "to": 566.744,
+   "cam": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 0.98
+   },
+   "pan": {
+    "x": 1000,
+    "y": 640,
+    "zoom": 1.0231638432809198
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "he asks himself; then a mountain with one coin, a small pile with six"
+  },
+  {
+   "id": "194",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 566.744,
+   "to": 571.024,
+   "cam": {
+    "x": 420,
+    "y": 740,
+    "zoom": 1.4
+   },
+   "pan": {
+    "x": 960,
+    "y": 720,
+    "zoom": 1.05
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the recipe on one table, with the objects of the film"
+  },
+  {
+   "id": "195",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 571.024,
+   "to": 574.364,
+   "cam": {
+    "x": 1360,
+    "y": 700,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1420,
+    "y": 690,
+    "zoom": 1.3500000000000003
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the recipe on one table, with the objects of the film"
+  },
+  {
+   "id": "196",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 574.364,
+   "to": 577.094,
+   "cam": {
+    "x": 1420,
+    "y": 690,
+    "zoom": 1.3500000000000003
+   },
+   "pan": {
+    "x": 1000,
+    "y": 700,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "the recipe on one table, with the objects of the film"
+  },
+  {
+   "id": "197",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 577.094,
+   "to": 582.324,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.3
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "collars pass in front of us; then she gets thin first"
+  },
+  {
+   "id": "198",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 582.324,
+   "to": 584.204,
+   "cam": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.05
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "collars pass in front of us; then she gets thin first"
+  },
+  {
+   "id": "199",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 584.204,
+   "to": 585.344,
+   "cam": {
+    "x": 900,
+    "y": 690,
+    "zoom": 1.45
+   },
+   "pan": {
+    "x": 960,
+    "y": 690,
+    "zoom": 1.5
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "collars pass in front of us; then she gets thin first"
+  },
+  {
+   "id": "200",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 585.344,
+   "to": 591.164,
+   "cam": {
+    "x": 960,
+    "y": 700,
+    "zoom": 1.65
+   },
+   "pan": {
+    "x": 960,
+    "y": 660,
+    "zoom": 1.25
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "collars pass in front of us; then she gets thin first"
+  },
+  {
+   "id": "201",
+   "scene": "S08",
+   "block": "B08.01",
+   "from": 591.164,
+   "to": 594.321,
+   "cam": {
+    "x": 960,
+    "y": 680,
+    "zoom": 1.15
+   },
+   "pan": {
+    "x": 800,
+    "y": 700,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "collars pass in front of us; then she gets thin first"
+  },
+  {
+   "id": "202",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 594.321,
+   "to": 597.511,
+   "cam": {
+    "x": 900,
+    "y": 560,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 680,
+    "zoom": 1.8
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "she is home, a bill on her tail; a tiny hotel bathrobe hangs on the hook; Rosa looks at it, at the pig, at us (HOLD)"
+  },
+  {
+   "id": "203",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 597.511,
+   "to": 599.191,
+   "cam": {
+    "x": 985,
+    "y": 700,
+    "zoom": 2.5
+   },
+   "pan": {
+    "x": 985,
+    "y": 700,
+    "zoom": 2.7
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "she is home, a bill on her tail; a tiny hotel bathrobe hangs on the hook; Rosa looks at it, at the pig, at us (HOLD)"
+  },
+  {
+   "id": "204",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 599.191,
+   "to": 601.811,
+   "cam": {
+    "x": 700,
+    "y": 620,
+    "zoom": 1.5
+   },
+   "pan": {
+    "x": 720,
+    "y": 610,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "she is home, a bill on her tail; a tiny hotel bathrobe hangs on the hook; Rosa looks at it, at the pig, at us (HOLD)"
+  },
+  {
+   "id": "205",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 601.811,
+   "to": 603.061,
+   "cam": {
+    "x": 985,
+    "y": 280,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 985,
+    "y": 280,
+    "zoom": 2.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "she is home, a bill on her tail; a tiny hotel bathrobe hangs on the hook; Rosa looks at it, at the pig, at us (HOLD)"
+  },
+  {
+   "id": "206",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 603.061,
+   "to": 604.068,
+   "cam": {
+    "x": 680,
+    "y": 600,
+    "zoom": 1.7
+   },
+   "pan": {
+    "x": 660,
+    "y": 600,
+    "zoom": 1.85
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "she is home, a bill on her tail; a tiny hotel bathrobe hangs on the hook; Rosa looks at it, at the pig, at us (HOLD)"
+  },
+  {
+   "id": "207",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 604.068,
+   "to": 605.628,
+   "cam": {
+    "x": 940,
+    "y": 640,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 1000,
+    "y": 740,
+    "zoom": 1.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a wet letter, two names, two windows; each points at the other"
+  },
+  {
+   "id": "208",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 605.628,
+   "to": 609.468,
+   "cam": {
+    "x": 920,
+    "y": 420,
+    "zoom": 0.9
+   },
+   "pan": {
+    "x": 920,
+    "y": 400,
+    "zoom": 0.95
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a wet letter, two names, two windows; each points at the other"
+  },
+  {
+   "id": "209",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 609.468,
+   "to": 611.022,
+   "cam": {
+    "x": 1560,
+    "y": 210,
+    "zoom": 1.9
+   },
+   "pan": {
+    "x": 1550,
+    "y": 200,
+    "zoom": 2.1
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a wet letter, two names, two windows; each points at the other"
+  },
+  {
+   "id": "210",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 611.022,
+   "to": 615.722,
+   "cam": {
+    "x": 760,
+    "y": 600,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 640,
+    "y": 600,
+    "zoom": 1.7
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "she asks us; then calm: the pig falls asleep in the bathrobe (HOLD)"
+  },
+  {
+   "id": "211",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 615.722,
+   "to": 620.222,
+   "cam": {
+    "x": 880,
+    "y": 580,
+    "zoom": 1.1
+   },
+   "pan": {
+    "x": 890,
+    "y": 575,
+    "zoom": 1.06
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "she asks us; then calm: the pig falls asleep in the bathrobe (HOLD)"
+  },
+  {
+   "id": "212",
+   "scene": "S08",
+   "block": "B08.02",
+   "from": 620.222,
+   "to": 626.833,
+   "cam": {
+    "x": 890,
+    "y": 575,
+    "zoom": 1.06
+   },
+   "pan": {
+    "x": 899.9931530405097,
+    "y": 570.0034234797452,
+    "zoom": 1.0200268648145676
+   },
+   "tempo": "normal",
+   "trans": "continue",
+   "note": "she asks us; then calm: the pig falls asleep in the bathrobe (HOLD)"
+  }
+ ]
+}

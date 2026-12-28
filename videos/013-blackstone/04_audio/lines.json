@@ -1,0 +1,1787 @@
+{
+ "video": "013-blackstone",
+ "script_version": 5,
+ "date": "2026-12-28",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
+ "vo1_max_wer": 0.03,
+ "first_seed": 1235,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "This is BlackRock. It looks after fifteen and a half trillion dollars of other people's money. Nobody on Earth looks after more.",
+   "spoken": "This is BlackRock. It looks after fifteen and a half trillion dollars of other people's money. Nobody on Earth looks after more.",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L01.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.143,
+     "f0_ratio": 1.162
+    }
+   ],
+   "duration_s": 7.816,
+   "words_per_s": 2.69,
+   "heard": "This is BlackRock. It looks after $15.5 trillion of other people's money. Nobody on Earth looks after more.",
+   "wer": 0.143,
+   "f0_ratio": 1.162,
+   "end_db": -41.6,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L01.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "And this is Blackstone. It once owned half of BlackRock, and let it go. Its boss calls that \"a heroic mistake\".",
+   "spoken": "And this is Blackstone. It once owned half of BlackRock, and let it go. Its boss calls that \"a heroic mistake\".",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L01.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.029
+    }
+   ],
+   "duration_s": 6.288,
+   "words_per_s": 3.34,
+   "heard": "And this is Blackstone, it once owned half of Blackrock and let it go. Its boss calls that a heroic mistake.",
+   "wer": 0.0,
+   "f0_ratio": 1.029,
+   "end_db": -29.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L01.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Sad story? For every hundred dollars it looks after, Blackstone takes in about six times more than BlackRock.",
+   "spoken": "Sad story? For every hundred dollars it looks after, Blackstone takes in about six times more than BlackRock.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.01.03.wav",
+   "take": 1,
+   "take_file": "s1236/L01.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.169
+    }
+   ],
+   "duration_s": 6.274,
+   "words_per_s": 2.87,
+   "heard": "Sad story? For every hundred dollars it looks after, Blackstone takes in about 6 times more than BlackRock.",
+   "wer": 0.0,
+   "f0_ratio": 1.169,
+   "end_db": -34.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So how does the company that sold BlackRock make that much? And with whose money?",
+   "spoken": "So how does the company that sold BlackRock make that much? And with whose money?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.01.wav",
+   "take": 1,
+   "take_file": "s1236/L01.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.221
+    }
+   ],
+   "duration_s": 4.576,
+   "words_per_s": 3.28,
+   "heard": "So, how does the company that sold BlackRock make that much? And with whose money?",
+   "wer": 0.0,
+   "f0_ratio": 1.221,
+   "end_db": -52.7,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.02",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "\"Hang on. Is that my pension?\"",
+   "spoken": "\"Hang on. Is that my pension?\"",
+   "ref_clip": "FEMALE_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.02.wav",
+   "take": 1,
+   "take_file": "s1236/L01.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.075
+    }
+   ],
+   "duration_s": 1.633,
+   "words_per_s": 3.67,
+   "heard": "Hang on, is that my pension?",
+   "wer": 0.0,
+   "f0_ratio": 1.075,
+   "end_db": -25.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L01.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Could be. So let's follow it. One nurse, one piggy bank, into Blackstone, and out the other side.",
+   "spoken": "Could be. So let's follow it. One nurse, one piggy bank, into Blackstone, and out the other side.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L01.02.03.wav",
+   "take": 2,
+   "take_file": "s1235/L01.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.056,
+     "f0_ratio": 0.983
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 6.132,
+   "words_per_s": 2.94,
+   "heard": "could be. So let's follow it. One nurse, one piggy bank, into Blackstone and out the other side.",
+   "wer": 0.0,
+   "f0_ratio": 1.116,
+   "end_db": -22.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "New York, 1985. Park Avenue, thirty-fourth floor. Behind the door there are two desks, a second-hand table, and a telephone that doesn't ring.",
+   "spoken": "New York, nineteen eighty-five. Park Avenue, thirty-fourth floor. Behind the door there are two desks, a second-hand table, and a telephone that doesn't ring.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L02.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.037,
+     "f0_ratio": 0.933
+    }
+   ],
+   "duration_s": 8.655,
+   "words_per_s": 3.12,
+   "heard": "New York, 1985. Park Avenue, 34th floor. Behind the door, there are two desks, a secondhand table and a telephone that doesn't ring.",
+   "wer": 0.037,
+   "f0_ratio": 0.933,
+   "end_db": -28.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Pete Peterson and Steve Schwarzman have put in two hundred thousand dollars each. There's nobody to open the door, so Schwarzman does it himself, for two years. One day it's a man in motorcycle leathers. The delivery guy? No. A property tycoon, Sam Zell. They talk for hours, sitting on the floor, because there isn't enough furniture.",
+   "spoken": "Pete Peterson and Steve Schwarzman have put in two hundred thousand dollars each. There's nobody to open the door, so Schwarzman does it himself, for two years. One day it's a man in motorcycle leathers. The delivery guy? No. A property tycoon, Sam Zell. They talk for hours, sitting on the floor, because there isn't enough furniture.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L02.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.036,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 19.663,
+   "words_per_s": 2.85,
+   "heard": "Pete Peterson and Steve Schwartzman have put in $200,000 each. There's nobody to open the door, so Schwartzman does it himself for two years. One day, it's a man in motorcycle leathers. The delivery guy? No. A property tycoon? Sam Zell. They talk for hours, sitting on the floor, because there isn't enough furniture.",
+   "wer": 0.036,
+   "f0_ratio": 1.006,
+   "end_db": -26.1,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.01.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "They even squeeze both their names into one. Schwarz is German for black. Peter, in Greek, is a stone. Blackstone. Not the barbecue.",
+   "spoken": "They even squeeze both their names into one. Schwarz is German for black. Peter, in Greek, is a stone. Blackstone. Not the barbecue.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.01.03.wav",
+   "take": 1,
+   "take_file": "s1236/L02.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.043,
+     "f0_ratio": 1.026
+    }
+   ],
+   "duration_s": 7.878,
+   "words_per_s": 2.92,
+   "heard": "They even squeeze both their names into one. Schwartz is German for black. Peter in Greek is a stone. Blackstone, not the barbecue.",
+   "wer": 0.043,
+   "f0_ratio": 1.026,
+   "end_db": -33.1,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The plan is simple. Buy a whole company, make it better, sell it for more. But companies cost hundreds of millions, so they need other people's money. They write to about five hundred investors. And nobody calls.",
+   "spoken": "The plan is simple. Buy a whole company, make it better, sell it for more. But companies cost hundreds of millions, so they need other people's money. They write to about five hundred investors. And nobody calls.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.01.wav",
+   "take": 1,
+   "take_file": "s1236/L02.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.155
+    }
+   ],
+   "duration_s": 11.708,
+   "words_per_s": 3.16,
+   "heard": "The plan is simple, buy a whole company, make it better, sell it for more. But companies cost hundreds of millions, so they need other people's money. They write to about 500 investors, and nobody calls.",
+   "wer": 0.0,
+   "f0_ratio": 1.155,
+   "end_db": -18.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Then Schwarzman gets a lunch with a man from Prudential, the insurance giant. The numbers on the menu look steep, especially the desserts. They're not prices. They're calories.",
+   "spoken": "Then Schwarzman gets a lunch with a man from Prudential, the insurance giant. The numbers on the menu look steep, especially the desserts. They're not prices. They're calories.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.02.wav",
+   "take": 1,
+   "take_file": "s1236/L02.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.036,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 9.817,
+   "words_per_s": 2.98,
+   "heard": "Then Schwartzman gets a lunch with a man from Prudential, the insurance giant. The numbers on the menu look steep, especially the desserts. They're not prices, they're calories.",
+   "wer": 0.036,
+   "f0_ratio": 0.977,
+   "end_db": -54.8,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.02.03",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "\"Why don't you put me down for a hundred million dollars?\"",
+   "spoken": "\"Why don't you put me down for a hundred million dollars?\"",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.03.wav",
+   "take": 2,
+   "take_file": "s1235/L02.02.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.374
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 2.856,
+   "words_per_s": 3.5,
+   "heard": "Why don't you put me down for a hundred million dollars?",
+   "wer": 0.0,
+   "f0_ratio": 1.142,
+   "end_db": -20.9,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L02.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Schwarzman says that lunch is \"really what made the firm\". In October 1987, the first investors sign. Four days later, the stock market crashes. That was close. In the end, the fund reaches eight hundred and fifty million dollars.",
+   "spoken": "Schwarzman says that lunch is \"really what made the firm\". In October nineteen eighty-seven, the first investors sign. Four days later, the stock market crashes. That was close. In the end, the fund reaches eight hundred and fifty million dollars.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.02.04.wav",
+   "take": 1,
+   "take_file": "s1236/L02.02.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.912
+    }
+   ],
+   "duration_s": 13.527,
+   "words_per_s": 2.9,
+   "heard": "Schwarzman says that lunch is really what made the firm. In October 1987, the first investors sign. Four days later, the stock market crashes. That was close. In the end, the fund reaches $850 million.",
+   "wer": 0.0,
+   "f0_ratio": 0.912,
+   "end_db": -24.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Now look at what they're holding. Two men who started with four hundred thousand dollars, and eight hundred and fifty million that's nearly all other people's. It belongs to insurers and pension funds. And behind them, to people like Rosa. She's a nurse. Every month she puts a little aside, in a pig called Penny, and she never sees where it goes.",
+   "spoken": "Now look at what they're holding. Two men who started with four hundred thousand dollars, and eight hundred and fifty million that's nearly all other people's. It belongs to insurers and pension funds. And behind them, to people like Rosa. She's a nurse. Every month she puts a little aside, in a pig called Penny, and she never sees where it goes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.01.wav",
+   "take": 1,
+   "take_file": "s1236/L02.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 18.496,
+   "words_per_s": 3.24,
+   "heard": "Now look at what they're holding. Two men who started with $400,000 and $850 million that's nearly all other people's. It belongs to insurers and pension funds and behind them to people like Rosa. She's a nurse. Every month she puts a little aside in a pig called Penny and she never sees where it goes.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -19.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L02.03.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "So here's the word to remember. Blackstone manages the money. It gets to hold Penny. But read the collar. She still belongs to Rosa.",
+   "spoken": "So here's the word to remember. Blackstone manages the money. It gets to hold Penny. But read the collar. She still belongs to Rosa.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.02.wav",
+   "take": 2,
+   "take_file": "s1235/L02.03.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.042,
+     "f0_ratio": 0.886
+    },
+    {
+     "seed": 1235,
+     "wer": 0.042,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 7.733,
+   "words_per_s": 3.06,
+   "heard": "So here's the word to remember. Blackstone manages the money. It gets to hold Penny, but read the caller. She still belongs to Rosa.",
+   "wer": 0.042,
+   "f0_ratio": 1.035,
+   "end_db": -18.2,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L02.03.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Subscribe, right down here, and help me keep an eye on that pig!",
+   "spoken": "Subscribe, right down here, and help me keep an eye on that pig!",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L02.03.03.wav",
+   "take": 2,
+   "take_file": "s1235/L02.03.03.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.077,
+     "f0_ratio": 1.116
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.136
+    }
+   ],
+   "duration_s": 3.104,
+   "words_per_s": 4.19,
+   "heard": "Subscribe right down here and help me keep an eye on that pig.",
+   "wer": 0.0,
+   "f0_ratio": 1.136,
+   "end_db": -55.6,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In 1988, another man needs a fresh start. Larry Fink is a bond trader. In three months, he made his bank a hundred million dollars. In the next three, he lost even more. Now he wants to build a firm that watches the danger first.",
+   "spoken": "In nineteen eighty-eight, another man needs a fresh start. Larry Fink is a bond trader. In three months, he made his bank a hundred million dollars. In the next three, he lost even more. Now he wants to build a firm that watches the danger first.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L03.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.142
+    }
+   ],
+   "duration_s": 12.848,
+   "words_per_s": 3.58,
+   "heard": "In 1988, another man needs a fresh start. Larry Fink is a bond trader. In three months, he made his bank $100 million. In the next three, he lost even more. Now he wants to build a firm that watches the danger first.",
+   "wer": 0.0,
+   "f0_ratio": 1.142,
+   "end_db": -30.8,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Blackstone lets him borrow up to five million dollars, and takes half of the business in return.",
+   "spoken": "Blackstone lets him borrow up to five million dollars, and takes half of the business in return.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L03.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.888
+    }
+   ],
+   "duration_s": 4.716,
+   "words_per_s": 3.39,
+   "heard": "Blackstone lets him borrow up to $5 million and takes half of the business in return.",
+   "wer": 0.0,
+   "f0_ratio": 0.888,
+   "end_db": -46.7,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "It's a different trade. A bond is just an IOU. You lend a thousand dollars, you get a little interest every year, and one day you get your thousand back. Nobody makes a film about it. But the world is full of people who want exactly that for their savings. By 1994, Fink is looking after twenty-three billion dollars.",
+   "spoken": "It's a different trade. A bond is just an IOU. You lend a thousand dollars, you get a little interest every year, and one day you get your thousand back. Nobody makes a film about it. But the world is full of people who want exactly that for their savings. By nineteen ninety-four, Fink is looking after twenty-three billion dollars.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.01.03.wav",
+   "take": 1,
+   "take_file": "s1236/L03.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.017,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 18.748,
+   "words_per_s": 3.2,
+   "heard": "It's a different trade. A bond is just an IOU. You lend $1,000, you get a little interest every year, and one day, you get your $1,000 back. Nobody makes a film about it. But the world is full of people who want exactly that for their savings. By 1994, Fink is looking after $23 billion.",
+   "wer": 0.017,
+   "f0_ratio": 1.041,
+   "end_db": -15.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The business needs its own name, with some black in it, for the family. There are two left on the list: BlackPebble, or BlackRock. And as Schwarzman tells it, Fink has a doubt.",
+   "spoken": "The business needs its own name, with some black in it, for the family. There are two left on the list: BlackPebble, or BlackRock. And as Schwarzman tells it, Fink has a doubt.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.01.wav",
+   "take": 1,
+   "take_file": "s1236/L03.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.121,
+     "f0_ratio": 0.955
+    }
+   ],
+   "duration_s": 9.529,
+   "words_per_s": 3.46,
+   "heard": "The business needs its own name, with some black in it for the family. There are two left on the list, Black Pebble or Black Rock, and as Schwarzman tells it, Fink has a doubt.",
+   "wer": 0.121,
+   "f0_ratio": 0.955,
+   "end_db": -23.0,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L03.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "\"If we do something like this, all of our people will kill us.\"",
+   "spoken": "\"If we do something like this, all of our people will kill us.\"",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.02.wav",
+   "take": 2,
+   "take_file": "s1235/L03.02.02.wav",
+   "seed": 1235,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.625
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.597
+    }
+   ],
+   "duration_s": 3.266,
+   "words_per_s": 3.98,
+   "heard": "If we do something like this, all of our people will kill us.",
+   "wer": 0.0,
+   "f0_ratio": 1.597,
+   "end_db": -48.5,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.03",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "\"I'm not worried about you being successful. I think you're remarkable.\"",
+   "spoken": "\"I'm not worried about you being successful. I think you're remarkable.\"",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.03.wav",
+   "take": 1,
+   "take_file": "s1236/L03.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.949
+    }
+   ],
+   "duration_s": 2.853,
+   "words_per_s": 3.85,
+   "heard": "I'm not worried about you being successful. I think you're remarkable.",
+   "wer": 0.0,
+   "f0_ratio": 0.949,
+   "end_db": -19.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "Keep that sentence somewhere safe.",
+   "spoken": "Keep that sentence somewhere safe.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.02.04.wav",
+   "take": 1,
+   "take_file": "s1236/L03.02.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.374
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.406
+    }
+   ],
+   "duration_s": 1.781,
+   "words_per_s": 2.81,
+   "heard": "Keep that sentence somewhere safe.",
+   "wer": 0.0,
+   "f0_ratio": 1.374,
+   "end_db": -36.3,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The trouble starts with a cake. The cake is BlackRock, and Blackstone began with half. But every time Fink hires somebody good, he wants to give them a slice. And each new slice makes Blackstone's smaller. It's down to about a third, and Schwarzman says that's enough.",
+   "spoken": "The trouble starts with a cake. The cake is BlackRock, and Blackstone began with half. But every time Fink hires somebody good, he wants to give them a slice. And each new slice makes Blackstone's smaller. It's down to about a third, and Schwarzman says that's enough.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.01.wav",
+   "take": 1,
+   "take_file": "s1236/L03.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.064,
+     "f0_ratio": 1.116
+    }
+   ],
+   "duration_s": 15.607,
+   "words_per_s": 3.01,
+   "heard": "The trouble starts with a cake. The cake is black rock, and Blackstone began with half. But every time Fink hires somebody good, he wants to give them a slice, and each new slice makes Blackstone smaller. It's down to about a third, and Schwarzman says that's enough.",
+   "wer": 0.064,
+   "f0_ratio": 1.116,
+   "end_db": -39.7,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L03.03.02",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "What would you rather have? A big slice of a small cake, or a thin slice of one that's still rising?",
+   "spoken": "What would you rather have? A big slice of a small cake, or a thin slice of one that's still rising?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.02.wav",
+   "take": 1,
+   "take_file": "s1236/L03.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.868
+    }
+   ],
+   "duration_s": 5.1,
+   "words_per_s": 4.12,
+   "heard": "What would you rather have? A big slice of a small cake or a thin slice of one that's still rising?",
+   "wer": 0.0,
+   "f0_ratio": 0.868,
+   "end_db": -49.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "They can't agree. In 1994, the whole cake is sold, to a bank from Pittsburgh called PNC. Two hundred and forty million dollars, for all of it.",
+   "spoken": "They can't agree. In nineteen ninety-four, the whole cake is sold, to a bank from Pittsburgh called PNC. Two hundred and forty million dollars, for all of it.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.03.wav",
+   "take": 1,
+   "take_file": "s1236/L03.03.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.091
+    }
+   ],
+   "duration_s": 8.929,
+   "words_per_s": 3.02,
+   "heard": "They can't agree. In 1994, the whole cake is sold to a bank from Pittsburgh called PNC, $240 million for all of it.",
+   "wer": 0.0,
+   "f0_ratio": 1.091,
+   "end_db": -15.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Today, BlackRock looks after about six hundred and seventy times more money than it did then. Fink calls the split \"a very bitter divorce\", though he doesn't regret it. And Schwarzman, the man who wasn't worried? You know what he calls it.",
+   "spoken": "Today, BlackRock looks after about six hundred and seventy times more money than it did then. Fink calls the split \"a very bitter divorce\", though he doesn't regret it. And Schwarzman, the man who wasn't worried? You know what he calls it.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.04.wav",
+   "take": 1,
+   "take_file": "s1236/L03.03.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.024,
+     "f0_ratio": 0.881
+    }
+   ],
+   "duration_s": 14.03,
+   "words_per_s": 3.0,
+   "heard": "Today, BlackRock looks after about 670 times more money than it did then. Fink calls the split a very bitter divorce, though he doesn't regret it. And Schwartzman, the man who wasn't worried, you know what he calls it?",
+   "wer": 0.024,
+   "f0_ratio": 0.881,
+   "end_db": -8.1,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L03.03.05",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So Blackstone has just let go of what will become the biggest money manager on Earth. What's it got left? Well, it's still got Penny. And it's got a very different price list.",
+   "spoken": "So Blackstone has just let go of what will become the biggest money manager on Earth. What's it got left? Well, it's still got Penny. And it's got a very different price list.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L03.03.05.wav",
+   "take": 1,
+   "take_file": "s1236/L03.03.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.96
+    }
+   ],
+   "duration_s": 9.68,
+   "words_per_s": 3.41,
+   "heard": "So Blackstone has just let go of what will become the biggest money manager on earth. What's it got left? Well, it's still got penny and it's got a very different price list.",
+   "wer": 0.0,
+   "f0_ratio": 0.96,
+   "end_db": -40.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "To see it, let's check her in at both places. BlackRock is a boarding house. It's enormous, and it's tidy. Most of the money there isn't trying to be clever. It just copies a list, like the five hundred big American companies you hear about on the news. That's called an index fund.",
+   "spoken": "To see it, let's check her in at both places. BlackRock is a boarding house. It's enormous, and it's tidy. Most of the money there isn't trying to be clever. It just copies a list, like the five hundred big American companies you hear about on the news. That's called an index fund.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L04.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 16.178,
+   "words_per_s": 3.28,
+   "heard": "To see it, let's check her in at both places. BlackRock is a boarding house. It's enormous, and it's tidy. Most of the money there isn't trying to be clever. It just copies a list, like the 500 big American companies you hear about on the news. That's called an index fund.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -21.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And copying a list is cheap. For every hundred dollars, BlackRock takes in about eighteen cents a year.",
+   "spoken": "And copying a list is cheap. For every hundred dollars, BlackRock takes in about eighteen cents a year.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L04.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.056,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 5.336,
+   "words_per_s": 3.37,
+   "heard": "and copying a list is cheap. For every $100, BlackRock takes in about 18 cents a year.",
+   "wer": 0.056,
+   "f0_ratio": 0.994,
+   "end_db": -59.5,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L04.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Blackstone is more of a training camp. Penny goes in for years. Rosa can't come and fetch her on a Tuesday because she's changed her mind. And there are two prices on the board.",
+   "spoken": "Blackstone is more of a training camp. Penny goes in for years. Rosa can't come and fetch her on a Tuesday because she's changed her mind. And there are two prices on the board.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.01.wav",
+   "take": 1,
+   "take_file": "s1236/L04.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.856
+    }
+   ],
+   "duration_s": 10.368,
+   "words_per_s": 3.28,
+   "heard": "Blackstone is more of a training camp. Penny goes in for years. Rosa can't come and fetch her on a Tuesday because she's changed her mind. And there are two prices on the board.",
+   "wer": 0.0,
+   "f0_ratio": 0.856,
+   "end_db": -17.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The first one is small: often one or two percent a year. That's for keeping her, and it's owed even if she comes back thinner.",
+   "spoken": "The first one is small: often one or two percent a year. That's for keeping her, and it's owed even if she comes back thinner.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.02.wav",
+   "take": 1,
+   "take_file": "s1236/L04.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 6.745,
+   "words_per_s": 3.71,
+   "heard": "The first one is small, often 1 or 2% a year. That's for keeping her, and it's owed even if she comes back thinner.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -21.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "The second one is where it gets interesting. Say Penny goes in with a hundred dollars, and comes out with two hundred. The camp keeps a fifth of the gain. How much is that?",
+   "spoken": "The second one is where it gets interesting. Say Penny goes in with a hundred dollars, and comes out with two hundred. The camp keeps a fifth of the gain. How much is that?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.03.wav",
+   "take": 1,
+   "take_file": "s1236/L04.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.029,
+     "f0_ratio": 0.922
+    }
+   ],
+   "duration_s": 9.423,
+   "words_per_s": 3.74,
+   "heard": "The second one is where it gets interesting. Say Penny goes in with $100 and comes out with $200. The camp keeps a fifth of the gain, how much is that?",
+   "wer": 0.029,
+   "f0_ratio": 0.922,
+   "end_db": -22.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.04",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Twenty dollars. Leaving the yearly fee aside, Rosa keeps her hundred, and eighty more. And in many funds, there's a rule. Penny has to grow a minimum first, often five to eight percent a year. If she doesn't, the camp gets no share.",
+   "spoken": "Twenty dollars. Leaving the yearly fee aside, Rosa keeps her hundred, and eighty more. And in many funds, there's a rule. Penny has to grow a minimum first, often five to eight percent a year. If she doesn't, the camp gets no share.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.04.wav",
+   "take": 1,
+   "take_file": "s1236/L04.02.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.048,
+     "f0_ratio": 0.977
+    }
+   ],
+   "duration_s": 13.63,
+   "words_per_s": 3.08,
+   "heard": "$20, leaving the yearly fee aside, Rosa keeps her $180 more. And in many funds, there's a rule. Penny has to grow a minimum first, often 5 to 8% a year. If she doesn't, the camp gets no share.",
+   "wer": 0.048,
+   "f0_ratio": 0.977,
+   "end_db": -38.0,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L04.02.05",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "Put it all together, and Blackstone takes in more than a dollar a year for every hundred, against eighteen cents. So with eleven times less money to look after, it brings in more than half as much as BlackRock.",
+   "spoken": "Put it all together, and Blackstone takes in more than a dollar a year for every hundred, against eighteen cents. So with eleven times less money to look after, it brings in more than half as much as BlackRock.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.05.wav",
+   "take": 1,
+   "take_file": "s1236/L04.02.05.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 11.193,
+   "words_per_s": 3.48,
+   "heard": "put it all together, and Blackstone takes in more than a dollar a year for every hundred against 18 cents. So with 11 times less money to look after, it brings in more than half as much as Blackrock.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -33.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L04.02.06",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "But a fifth of the gain is only worth having if the gain is big. How do you make a pig grow that fast?",
+   "spoken": "But a fifth of the gain is only worth having if the gain is big. How do you make a pig grow that fast?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L04.02.06.wav",
+   "take": 1,
+   "take_file": "s1236/L04.02.06.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.035
+    }
+   ],
+   "duration_s": 5.353,
+   "words_per_s": 4.48,
+   "heard": "But a fifth of the gain is only worth having if the gain is big. How do you make a pig grow that fast?",
+   "wer": 0.0,
+   "f0_ratio": 1.035,
+   "end_db": -47.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "You borrow. Take a small hotel that costs a hundred. You put in twenty, and the bank puts in eighty. A few years later, you sell it for a hundred and twenty. The hotel has only gone up by a fifth. But once the bank's got its eighty back, you're left with forty. Your money's doubled.",
+   "spoken": "You borrow. Take a small hotel that costs a hundred. You put in twenty, and the bank puts in eighty. A few years later, you sell it for a hundred and twenty. The hotel has only gone up by a fifth. But once the bank's got its eighty back, you're left with forty. Your money's doubled.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L05.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 15.388,
+   "words_per_s": 3.57,
+   "heard": "You borrow, take a small hotel that costs a hundred. You put in 20 and the bank puts in 80. A few years later, you sell it for 120. The hotel has only gone up by a fifth, but once the bank's got its 80 back, you're left with 40. Your money's doubled.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -28.1,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Now play it the other way. The hotel sells for eighty. The bank takes its eighty. And you're left with the little soap.",
+   "spoken": "Now play it the other way. The hotel sells for eighty. The bank takes its eighty. And you're left with the little soap.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L05.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.043,
+     "f0_ratio": 1.029
+    },
+    {
+     "seed": 1235,
+     "wer": 0.087,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 6.081,
+   "words_per_s": 4.17,
+   "heard": "Now play it the other way. The hotel sells for 80, the bank takes its 80, and you're left with a little soap.",
+   "wer": 0.043,
+   "f0_ratio": 1.029,
+   "end_db": -40.8,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L05.01.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "I've left out the interest, but that's the machine. It makes everything bigger. The wins, and the mistakes.",
+   "spoken": "I've left out the interest, but that's the machine. It makes everything bigger. The wins, and the mistakes.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.01.03.wav",
+   "take": 1,
+   "take_file": "s1236/L05.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 5.261,
+   "words_per_s": 3.42,
+   "heard": "I've left out the interest, but that's the machine. It makes everything bigger. The wins and the mistakes.",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -19.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.01",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "October 2007. Blackstone buys Hilton, the whole hotel company, for twenty-six billion dollars. Its funds bring less than six. All the rest is borrowed.",
+   "spoken": "October two thousand seven. Blackstone buys Hilton, the whole hotel company, for twenty-six billion dollars. Its funds bring less than six. All the rest is borrowed.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.01.wav",
+   "take": 1,
+   "take_file": "s1236/L05.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.0
+    }
+   ],
+   "duration_s": 9.583,
+   "words_per_s": 2.71,
+   "heard": "October 2007, Blackstone buys Hilton, the whole hotel company, for $26 billion. Its funds bring less than six. All the rest is borrowed.",
+   "wer": 0.0,
+   "f0_ratio": 1.0,
+   "end_db": -23.1,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Then comes the financial crisis. Rooms sit empty. On paper, about seventy percent of the investors' money ends up gone.",
+   "spoken": "Then comes the financial crisis. Rooms sit empty. On paper, about seventy percent of the investors' money ends up gone.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.02.wav",
+   "take": 1,
+   "take_file": "s1236/L05.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.129
+    }
+   ],
+   "duration_s": 7.149,
+   "words_per_s": 2.8,
+   "heard": "Then comes the financial crisis. Rooms sit empty, on paper. About 70% of the investor's money ends up gone.",
+   "wer": 0.0,
+   "f0_ratio": 1.129,
+   "end_db": -21.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.02.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And Rosa has no idea.",
+   "spoken": "And Rosa has no idea.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.02.03.wav",
+   "take": 1,
+   "take_file": "s1236/L05.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.989
+    }
+   ],
+   "duration_s": 1.523,
+   "words_per_s": 3.28,
+   "heard": "And Rosa has no idea.",
+   "wer": 0.0,
+   "f0_ratio": 0.989,
+   "end_db": -21.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.01",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "But remember the gate. Nobody can come and take their pig out in the middle of the storm. For once, that helps. Blackstone waits. It even puts in about eight hundred million more, so Hilton can buy back some of its own debt for less than half price. And Hilton keeps opening rooms: a third more in six years.",
+   "spoken": "But remember the gate. Nobody can come and take their pig out in the middle of the storm. For once, that helps. Blackstone waits. It even puts in about eight hundred million more, so Hilton can buy back some of its own debt for less than half price. And Hilton keeps opening rooms: a third more in six years.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.01.wav",
+   "take": 1,
+   "take_file": "s1236/L05.03.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.078
+    }
+   ],
+   "duration_s": 16.56,
+   "words_per_s": 3.56,
+   "heard": "But remember the gate. Nobody can come and take their pig out in the middle of the storm. For once, that helps. Blackstone waits. It even puts in about 800 million more, so Hilton can buy back some of its own debt for less than half price. And Hilton keeps opening rooms. A third more in six years.",
+   "wer": 0.0,
+   "f0_ratio": 1.078,
+   "end_db": -12.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "It takes eleven years. In 2018, Blackstone sells its last share. Hilton has made about fourteen billion dollars for the investors. Penny comes down the stairs in a hotel bathrobe. And at the door, very polite, there's a man with a bill.",
+   "spoken": "It takes eleven years. In twenty eighteen, Blackstone sells its last share. Hilton has made about fourteen billion dollars for the investors. Penny comes down the stairs in a hotel bathrobe. And at the door, very polite, there's a man with a bill.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.02.wav",
+   "take": 1,
+   "take_file": "s1236/L05.03.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.017
+    }
+   ],
+   "duration_s": 14.711,
+   "words_per_s": 2.85,
+   "heard": "It takes 11 years. In 2018, Blackstone sells its last share. Hilton has made about $14 billion for the investors. Penny comes down the stairs in a hotel bathrobe, and at the door, very polite, there's a man with a bill.",
+   "wer": 0.0,
+   "f0_ratio": 1.017,
+   "end_db": -59.7,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L05.03.03",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Subscribe, and we'll find out if she ever gives that bathrobe back.",
+   "spoken": "Subscribe, and we'll find out if she ever gives that bathrobe back.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L05.03.03.wav",
+   "take": 1,
+   "take_file": "s1236/L05.03.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.02
+    }
+   ],
+   "duration_s": 3.572,
+   "words_per_s": 3.36,
+   "heard": "Subscribe, and we'll find out if she ever gives that bathrobe back.",
+   "wer": 0.0,
+   "f0_ratio": 1.02,
+   "end_db": -45.4,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "The next one might be on your street. In 2012, Blackstone goes shopping for houses. After the crisis, a lot of American families have lost theirs, and prices are low. It buys twenty-four thousand homes in about a year, and rents them out.",
+   "spoken": "The next one might be on your street. In twenty twelve, Blackstone goes shopping for houses. After the crisis, a lot of American families have lost theirs, and prices are low. It buys twenty-four thousand homes in about a year, and rents them out.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L06.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.023
+    }
+   ],
+   "duration_s": 13.015,
+   "words_per_s": 3.46,
+   "heard": "The next one might be on your street. In 2012, Blackstone goes shopping for houses. After the crisis, a lot of American families have lost theirs, and prices are low. It buys 24,000 homes in about a year and rents them out.",
+   "wer": 0.0,
+   "f0_ratio": 1.023,
+   "end_db": -16.6,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "By the end of 2019, it's sold its last share of that business. It's collected about seven billion dollars, more than twice what it put in.",
+   "spoken": "By the end of twenty nineteen, it's sold its last share of that business. It's collected about seven billion dollars, more than twice what it put in.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L06.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.038,
+     "f0_ratio": 1.146
+    }
+   ],
+   "duration_s": 7.524,
+   "words_per_s": 3.46,
+   "heard": "By the end of 2019, it sold its last share of that business. It's collected about $7 billion, more than twice what it put in.",
+   "wer": 0.038,
+   "f0_ratio": 1.146,
+   "end_db": -65.4,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L06.01.03",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "Not everybody claps. Independent UN experts accuse it, and firms like it, of pushing up rents and pushing out tenants. \"While gold is a commodity, housing is not,\" they write. Blackstone says their letter is full of false claims, and that it brings well-run homes to places that don't have enough of them.",
+   "spoken": "Not everybody claps. Independent UN experts accuse it, and firms like it, of pushing up rents and pushing out tenants. \"While gold is a commodity, housing is not,\" they write. Blackstone says their letter is full of false claims, and that it brings well-run homes to places that don't have enough of them.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.01.03.wav",
+   "take": 1,
+   "take_file": "s1236/L06.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 16.473,
+   "words_per_s": 3.28,
+   "heard": "Not everybody claps. Independent UN experts accuse it, and firms like it, of pushing up rents and pushing out tenants. While gold is a commodity, housing is not. They write, Blackstone says their letter is full of false claims and that it brings well-run homes to places that don't have enough of them.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -20.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "Blackstone probably doesn't own your street. It now has about fifty-eight thousand houses in America. By its own count, that's six in every ten thousand.",
+   "spoken": "Blackstone probably doesn't own your street. It now has about fifty-eight thousand houses in America. By its own count, that's six in every ten thousand.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.01.wav",
+   "take": 1,
+   "take_file": "s1236/L06.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.994
+    }
+   ],
+   "duration_s": 7.993,
+   "words_per_s": 3.25,
+   "heard": "Blackstone probably doesn't own your street. It now has about 58,000 houses in America. By its own count, that's six in every 10,000.",
+   "wer": 0.0,
+   "f0_ratio": 0.994,
+   "end_db": -21.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.02",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "But here's a strange thought. If Rosa rents one of them, and her pension fund is invested in it, then part of her rent goes to her own pig.",
+   "spoken": "But here's a strange thought. If Rosa rents one of them, and her pension fund is invested in it, then part of her rent goes to her own pig.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.02.wav",
+   "take": 1,
+   "take_file": "s1236/L06.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.006
+    }
+   ],
+   "duration_s": 7.762,
+   "words_per_s": 3.74,
+   "heard": "But here's a strange thought, if Rosa rents one of them and her pension fund is invested in it, then part of her rent goes to her own pig.",
+   "wer": 0.0,
+   "f0_ratio": 1.006,
+   "end_db": -23.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.03",
+   "speaker": "CH02",
+   "tone": "irony",
+   "text": "\"So I'm my own landlady?\"",
+   "spoken": "\"So I'm my own landlady?\"",
+   "ref_clip": "FEMALE_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.03.wav",
+   "take": 1,
+   "take_file": "s1236/L06.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.32
+    },
+    {
+     "seed": 1235,
+     "wer": 0.0,
+     "f0_ratio": 1.464
+    }
+   ],
+   "duration_s": 1.938,
+   "words_per_s": 2.58,
+   "heard": "So I'm my own landlady?",
+   "wer": 0.0,
+   "f0_ratio": 1.32,
+   "end_db": -66.7,
+   "retake": false,
+   "status": "ok"
+  },
+  {
+   "id": "L06.02.04",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "A very, very small one. After the bill.",
+   "spoken": "A very, very small one. After the bill.",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L06.02.04.wav",
+   "take": 1,
+   "take_file": "s1236/L06.02.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.858
+    }
+   ],
+   "duration_s": 2.755,
+   "words_per_s": 3.16,
+   "heard": "a very, very small one, after the bill.",
+   "wer": 0.0,
+   "f0_ratio": 0.858,
+   "end_db": -23.1,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.01",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "Which leaves one question. What if you want your pig back early? In the big camps, you wait. But Blackstone also takes money from individual investors now, three hundred and thirty billion dollars of it. And one of its property funds has a small door, where people can take a little out every month.",
+   "spoken": "Which leaves one question. What if you want your pig back early? In the big camps, you wait. But Blackstone also takes money from individual investors now, three hundred and thirty billion dollars of it. And one of its property funds has a small door, where people can take a little out every month.",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L07.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.906
+    }
+   ],
+   "duration_s": 16.753,
+   "words_per_s": 3.1,
+   "heard": "Which leaves one question. What if you want your pig back early? In the big camps, you wait. But Blackstone also takes money from individual investors now, $330 billion of it, and one of its property funds has a small door where people can take a little out every month.",
+   "wer": 0.0,
+   "f0_ratio": 0.906,
+   "end_db": -26.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.02",
+   "speaker": "NARRATOR",
+   "tone": "tension",
+   "text": "In January 2023, a crowd wants that door. They ask for more than five billion dollars. The fund pays out two percent of its value. They get about a quarter of what they asked for.",
+   "spoken": "In January twenty twenty-three, a crowd wants that door. They ask for more than five billion dollars. The fund pays out two percent of its value. They get about a quarter of what they asked for.",
+   "ref_clip": "NARRATOR_tension.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L07.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.012
+    }
+   ],
+   "duration_s": 10.455,
+   "words_per_s": 3.44,
+   "heard": "In January, 2023, a crowd wants that door. They ask for more than $5 billion. The fund pays out 2% of its value. They get about a quarter of what they asked for.",
+   "wer": 0.0,
+   "f0_ratio": 1.012,
+   "end_db": -19.4,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.03",
+   "speaker": "NARRATOR",
+   "tone": "reveal",
+   "text": "The money hasn't vanished. It's inside buildings, and you can't sell a staircase on a Monday morning. It takes until February 2024 for everybody who asks to be paid in full.",
+   "spoken": "The money hasn't vanished. It's inside buildings, and you can't sell a staircase on a Monday morning. It takes until February twenty twenty-four for everybody who asks to be paid in full.",
+   "ref_clip": "NARRATOR_reveal.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.03.wav",
+   "take": 1,
+   "take_file": "s1236/L07.01.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.972
+    }
+   ],
+   "duration_s": 9.76,
+   "words_per_s": 3.38,
+   "heard": "The money hasn't vanished, it's inside buildings, and you can't sell a staircase on a Monday morning. It takes until February 2024 for everybody who asks to be paid in full.",
+   "wer": 0.0,
+   "f0_ratio": 0.972,
+   "end_db": -18.5,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L07.01.04",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So before you ask how fast a pig grows, look at the size of the door.",
+   "spoken": "So before you ask how fast a pig grows, look at the size of the door.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L07.01.04.wav",
+   "take": 1,
+   "take_file": "s1236/L07.01.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.901
+    }
+   ],
+   "duration_s": 3.575,
+   "words_per_s": 4.48,
+   "heard": "So before you ask how fast a pig grows, look at the size of the door.",
+   "wer": 0.0,
+   "f0_ratio": 0.901,
+   "end_db": -20.9,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "So how do you sell BlackRock, and still end up a giant? BlackRock grew by looking after a mountain of money for a few cents. Blackstone looks after far less, and charges far more. It takes other people's savings, adds borrowed money, and shuts the gate for years. If the pig has grown, it keeps up to a fifth of the gain. And it takes its yearly fee either way.",
+   "spoken": "So how do you sell BlackRock, and still end up a giant? BlackRock grew by looking after a mountain of money for a few cents. Blackstone looks after far less, and charges far more. It takes other people's savings, adds borrowed money, and shuts the gate for years. If the pig has grown, it keeps up to a fifth of the gain. And it takes its yearly fee either way.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.01.wav",
+   "take": 1,
+   "take_file": "s1236/L08.01.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 0.944
+    }
+   ],
+   "duration_s": 20.84,
+   "words_per_s": 3.36,
+   "heard": "So how do you sell BlackRock and still end up a giant? BlackRock grew by looking after a mountain of money for a few cents. BlackStone looks after far less and charges far more. It takes other people's savings, adds borrowed money, and shuts the gate for years. If the pig has grown, it keeps up to a fifth of the gain, and it takes its yearly fee either way.",
+   "wer": 0.0,
+   "f0_ratio": 0.944,
+   "end_db": -53.3,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.01.02",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And whose money is it? Insurers', wealthy people's, and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig pays first.",
+   "spoken": "And whose money is it? Insurers', wealthy people's, and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig pays first.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.01.02.wav",
+   "take": 1,
+   "take_file": "s1236/L08.01.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.179
+    }
+   ],
+   "duration_s": 15.727,
+   "words_per_s": 2.8,
+   "heard": "And whose money is it? Insurers, wealthy peoples, and a lot of pensions. Its own annual report talks about tens of millions of pensioners, teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig pays first.",
+   "wer": 0.0,
+   "f0_ratio": 1.179,
+   "end_db": -21.2,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.01",
+   "speaker": "NARRATOR",
+   "tone": "calm",
+   "text": "And Penny? She's back in the locker, a little fatter, with a bill tied to her tail. Rosa never even knew she'd been away. But she does wonder about the bathrobe.",
+   "spoken": "And Penny? She's back in the locker, a little fatter, with a bill tied to her tail. Rosa never even knew she'd been away. But she does wonder about the bathrobe.",
+   "ref_clip": "NARRATOR_calm.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.01.wav",
+   "take": 1,
+   "take_file": "s1236/L08.02.01.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.047
+    }
+   ],
+   "duration_s": 8.597,
+   "words_per_s": 3.61,
+   "heard": "And Penny? She's back in the locker, a little fatter, with a bill tied to her tail. Rosa never even knew she'd been away, but she does wonder about the bathrobe.",
+   "wer": 0.0,
+   "f0_ratio": 1.047,
+   "end_db": -49.4,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.02",
+   "speaker": "NARRATOR",
+   "tone": "irony",
+   "text": "As for the two names, people still mix them up. Schwarzman says that every time it happens, he gets \"a real chuckle\".",
+   "spoken": "As for the two names, people still mix them up. Schwarzman says that every time it happens, he gets \"a real chuckle\".",
+   "ref_clip": "NARRATOR_irony.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.02.wav",
+   "take": 1,
+   "take_file": "s1236/L08.02.02.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.045,
+     "f0_ratio": 1.189
+    }
+   ],
+   "duration_s": 6.354,
+   "words_per_s": 3.46,
+   "heard": "As for the two names, people still mix them up. Schwartzman says that every time it happens, he gets a real chuckle.",
+   "wer": 0.045,
+   "f0_ratio": 1.189,
+   "end_db": -16.5,
+   "retake": true,
+   "status": "flagged"
+  },
+  {
+   "id": "L08.02.03",
+   "speaker": "NARRATOR",
+   "tone": "question",
+   "text": "So tell me in the comments. Before this film, which one did you think was which?",
+   "spoken": "So tell me in the comments. Before this film, which one did you think was which?",
+   "ref_clip": "NARRATOR_question.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.03.wav",
+   "take": 1,
+   "take_file": "s1236/L08.02.03.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.041
+    }
+   ],
+   "duration_s": 4.181,
+   "words_per_s": 3.83,
+   "heard": "So tell me in the comments, before this film, which one did you think was which?",
+   "wer": 0.0,
+   "f0_ratio": 1.041,
+   "end_db": -62.0,
+   "retake": true,
+   "status": "ok"
+  },
+  {
+   "id": "L08.02.04",
+   "speaker": "NARRATOR",
+   "tone": "hook",
+   "text": "Bell, like, share!",
+   "spoken": "Bell, like, share!",
+   "ref_clip": "NARRATOR_hook.mp3",
+   "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "file": "audio/lines/L08.02.04.wav",
+   "take": 1,
+   "take_file": "s1236/L08.02.04.wav",
+   "seed": 1236,
+   "candidates": [
+    {
+     "seed": 1236,
+     "wer": 0.0,
+     "f0_ratio": 1.473
+    }
+   ],
+   "duration_s": 1.838,
+   "words_per_s": 1.63,
+   "heard": "bell, like, share.",
+   "wer": 0.0,
+   "f0_ratio": 1.473,
+   "end_db": -17.8,
+   "retake": true,
+   "status": "ok"
+  }
+ ]
+}

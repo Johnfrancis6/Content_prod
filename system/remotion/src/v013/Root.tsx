@@ -7,6 +7,7 @@ import '../fonts';
 import '@fontsource/inter/800.css';
 import {LIVE} from '../v008/clock';
 import {SCENES, END} from './scenes';
+import {Thumbs} from './thumbs';
 
 const Shot: React.FC<{t: number; label?: boolean}> = ({t, label}) => {
   const i = SCENES.reduce((k, s, n) => (t >= s.from - 1e-6 ? n : k), 0), s = SCENES[i];
@@ -25,5 +26,5 @@ const Film: React.FC<{label?: boolean; sound?: boolean; at?: number[]}> = ({labe
   const f = useCurrentFrame();
   return <>{sound && <Audio src={staticFile('v3/013-blackstone/voice.wav')} />}<Shot t={at ? at[f] ?? 0 : f / 30} label={label} /></>;
 };
-const Root: React.FC = () => <><Composition id="A013" component={Film as any} fps={30} width={1920} height={1080} durationInFrames={Math.round(END * 30)} defaultProps={{label: true, sound: true}} calculateMetadata={({props}) => ((props as any).at ? {durationInFrames: (props as any).at.length} : {})} /></>;
+const Root: React.FC = () => <><Composition id="A013" component={Film as any} fps={30} width={1920} height={1080} durationInFrames={Math.round(END * 30)} defaultProps={{label: true, sound: true}} calculateMetadata={({props}) => ((props as any).at ? {durationInFrames: (props as any).at.length} : {})} /><Composition id="T013" component={Thumbs} fps={30} width={1920} height={1080} durationInFrames={3} /></>;
 registerRoot(Root);
