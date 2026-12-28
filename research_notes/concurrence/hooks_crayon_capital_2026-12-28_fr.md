@@ -29,5 +29,15 @@ Durée comparable (31 s, 26 s, 36 s). Ce qui les rend mécaniques, lecture de l'
 - peu d'enjeu pour le spectateur ; pas de promesse de voyage ;
 - appel à s'abonner à 0:42 (010) et 0:49 (011), au moment où l'histoire démarre.
 
-## Essai proposé (non validé)
-Hook de la 011 réécrit avec les mêmes faits ; puis, s'il plaît, les 010 et 012, et la règle pour la suite.
+## L'image (six captures envoyées par Franco, 28/12, et liste des plans par Gemini, non recomptée à la main)
+Ses mots : « ces  animations sont tres bien  illustres  pas de rythme fixe , une contenue assez captivant par ses illustration pas justes des dessins  mais des dessins qui refletes  des effets reconnaissable.   certaines de ses videos ressembles a des  seances d'enquettes ,  une parcours des phonomes,  une bonne cohesion  et illustrations narrative. »
+
+- **Rythme** : environ 14 plans en 33 s, de 1 à 4 s, une dizaine de lieux ; puis la chambre garde le même lieu environ 11 s. 011 : 7 plans en 26 s, 2 lieux ; ensuite la même cuisine (détection de coupes, seuil 0,25).
+- **Lumière qui raconte** : projecteurs jaunes sur les transformateurs, halo de l'incendie et gyrophare rouge, chambre bleue à 3 h 07. Chez nous, éclairage plat.
+- **Choses reconnaissables** : isolateurs, tours de refroidissement, journal télévisé, facture, réveil. Personnages très simples, objets précis.
+- **L'image ajoute** : bulle « This isn't enough. » que le narrateur ne dit pas ; le ventilateur à côté de la facture.
+- **Enquête** : une question suivie de lieu en lieu (téléphone, antenne, fibre, data center) ; le même objet lumineux relie les plans.
+- **À ne pas reprendre** : la boule de feu sur Three Mile Island. L'accident de 1979 fut une fusion partielle du coeur, sans explosion de ce type (connaissance de l'agent, à sourcer si on en parle).
+
+## Hook de la 011 : accord de Franco
+« on refait le hook des videos  11  en allant ». **Correction** : l'exemple montré avant disait qu'on jetait le cerveau d'une puce Nvidia ; F042 et la suite du film disent un processeur faible servant de couverture. Texte corrigé envoyé à la session 011. Règle pour la suite : à proposer après qu'il a vu ce hook.
