@@ -279,6 +279,31 @@
     "style": "Anonymous, black and white, T-shirt.",
     "status": "draft"
    }
+  },
+  {
+   "id": "CH10",
+   "label": "Sam Zell",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "property investor in motorcycle leathers, taken for a delivery man",
+    "temperament": "relaxed, at home anywhere",
+    "real_person": true,
+    "tier": "tertiary",
+    "speech": "free"
+   },
+   "scenes": [
+    "B"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Cartoon only: black motorcycle leathers, helmet under the arm, short grey beard, boots.",
+    "status": "draft"
+   }
   }
  ]
 }

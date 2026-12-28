@@ -12,3 +12,4 @@ Read 2026-12-28 with the web-fetch tool. Extract: the passages used, not the pag
 - F074: that was really what made the firm
 - F077: I didn't have furniture left
 - F078: (paraphrase) About 17 presentations before the first investor
+- F079: It ended up as Sam Zell
