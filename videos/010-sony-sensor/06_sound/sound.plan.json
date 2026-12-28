@@ -2101,8 +2101,8 @@
    "id": "DRIP.6",
    "layer": "sfx",
    "sound": "DRIP",
-   "at": 288.6,
-   "end": 289.4,
+   "at": 289.24,
+   "end": 290.04,
    "rel": -17.0,
    "action": "drip",
    "want": "drip",
@@ -3239,19 +3239,6 @@
    "want": "paper slam",
    "file": "SLAM",
    "length": "0.8 s",
-   "place": "S07"
-  },
-  {
-   "id": "SLIDE.4",
-   "layer": "sfx",
-   "sound": "SLIDE",
-   "at": 460.25,
-   "end": 460.65,
-   "rel": -19.0,
-   "action": "jump back",
-   "want": "jump back",
-   "file": "SLIDE",
-   "length": "0.4 s",
    "place": "S07"
   },
   {
