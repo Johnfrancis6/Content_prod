@@ -34,5 +34,5 @@ Since 2026-12-27, "for the moment" (« pour  le moment »): **the system designs
 - Commit and push after each step: a session can stop at any time on the quota limit. `HANDOVER.md` up to date at each block's end.
 
 ## What Franco receives at V4 (in French, short)
-**He watches the whole film (D-146)**, then **one single round of corrections**: ask for all his remarks at once, with times; fix, check, send the new link; no second round unless something is wrong in fact, rights or sound. Then the upload, **one long video every 3 or 4 days**: give him the date. Shorts are not counted (agent's reading).
+**He watches the whole film (D-146)**, then **one single round of corrections**: ask for all his remarks at once, with times; fix, check, send the new link; no second round unless something is wrong in fact, rights or sound. Then the upload, **one long video every 3 or 4 days** (one long video and one Short every 2 days during the experiment, D-147): give him the date. Shorts are not counted (agent's reading).
 Link to the film, 3 thumbnails with their titles, the judge's scores, known weak points, the French track, then one question: his score 1–5 and one sentence. `00_PUBLISH/` complete, upload guide included.
