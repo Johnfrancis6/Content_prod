@@ -306,5 +306,33 @@
   "target": "sound effects (D-145)",
   "problem": "47 stretches over 6 s without an effect; cards, labels, writing and objects put down were silent",
   "resolution": "143 to 229 cues (188 to 289 effects with repeats), added in system/remotion/src/v010/cues.ts; soft families: cards, labels, writing, things set down. Measured: every effect at least 6 dB (A-weighted) above music and ambience; Whisper still hears every line. Same effects on the French track. Silent on purpose, 17 stretches, 9.2 s at most: end screen (calm); 2:21 and 2:34 (the dry chimney from above, one little man: holds); 0:31 and 1:49 (mourning); the others (6 to 7.6 s) are talk or camera moves where nothing new appears."
+ },
+ {
+  "id": "N0023",
+  "stage": "review",
+  "author": "franco",
+  "to": "producer",
+  "severity": "major",
+  "status": "closed",
+  "evidence": "system/remotion/src/v010/sc1.tsx",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "characters react (D-148)",
+  "problem": "Characters stood still while only the camera moved",
+  "resolution": "Every shot with people or the Sony phone: a look, a face change, one gesture or a lean, 0.2 to 0.5 s after the word that causes it; the others answer one after the other. Seven comic symbols in 11:41 (six drops of sweat, one exclamation mark). The two helmets now step in and shake hands. Same voice, texts and timing; no camera changed."
+ },
+ {
+  "id": "N0024",
+  "stage": "review",
+  "author": "franco",
+  "to": "producer",
+  "severity": "major",
+  "status": "closed",
+  "evidence": "videos/010-sony-sensor/06_sound/final_mix.py",
+  "reason": null,
+  "closed_by": "producer",
+  "target": "clean effects, music, crowds, keyboard (D-149)",
+  "problem": "Effects harsh or cut short, music too low, shouting crowd in the Kumamoto hall, no keyboard under the written quote",
+  "resolution": "Mix on system/sound_v3/effects.py. No crowd effect left in the film (hall, gate, stadium, market: removed, or a few footsteps); only the quiet place ambiences stay. Quotes of 8:32 and 9:36 are written letter by letter with the keyboard as long as the writing lasts. Music at -24 LUFS per passage; each start point is checked for quiet seconds (6:00 and 9:18 fixed). 3_playful also plays at 3:13, 4:38, 7:29 and 8:20."
  }
 ]

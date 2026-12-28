@@ -22,16 +22,19 @@ seconds	scene	sound
 66.17	S02	shimmer
 67.65	S02	card pop
 70.55	S02	screen on
+76.98	S02	soft turn
 77.42	S02	doors
 77.84	S02	doors
 78.26	S02	doors
 78.68	S02	doors
+82.63	S02	soft turn
 84.53	S02	set down
 90.91	S02	paper stack
 92.93	S02	paper stack
 93.87	S02	card pop
 98.28	S02	cabin chime
 101.34	S02	jet engines
+103.49	S02	chair creak
 104.66	S02	wind
 109.39	S02	birds
 116.13	S02	stone tap
@@ -52,6 +55,7 @@ seconds	scene	sound
 162.49	S03	water pass
 163.73	S03	water pass
 166.21	S03	water pass
+166.81	S03	drip
 168.61	S03	wood tap
 172.41	S03	film camera
 175.15	S03	rulers
@@ -60,10 +64,14 @@ seconds	scene	sound
 183.40	S03	static
 184.64	S03	neon
 188.83	S03	fast ticks
+189.07	S03	soft turn
 191.31	S03	coin
-192.71	S04	crowd
+192.71	S04	few steps
 198.13	S04	papers up
+199.45	S04	soft turn
 202.49	S04	sign turns
+202.89	S04	jump back
+204.05	S04	palm
 206.31	S04	lights on
 209.00	S04	water pass
 213.72	S04	label tick
@@ -89,8 +97,11 @@ seconds	scene	sound
 281.56	S05	wood plane
 282.66	S05	wood plane
 287.08	S05	scratch
+288.60	S05	drip
 290.85	S05	room tone
 295.79	S05	label tick
+296.19	S05	chair creak
+298.53	S05	soft turn
 299.27	S05	chair creak
 305.33	S05	chair creak
 308.13	S05	stamp
@@ -115,18 +126,19 @@ seconds	scene	sound
 360.57	S06	deep thud
 364.17	S06	paper cut
 368.19	S06	soft turn
-372.27	S06	stadium crowd
 373.51	S06	card pop
 376.21	S06	soft thud
 377.47	S06	pen line
 381.10	S06	pen crosses
+382.96	S06	drip
 383.82	S06	stamp
+384.72	S06	palm
 385.38	S06	fridge hum
 388.48	S06	cup rattle
 391.49	S06	label tick
 395.34	S06	label tick
 396.60	S06	screen on
-399.69	S06	small cheer
+399.69	S06	bright note
 403.00	S06	telephone blips
 405.07	S06	set down
 409.09	S06	whoosh
@@ -138,9 +150,11 @@ seconds	scene	sound
 420.36	S06	hammer
 423.30	S06	digging
 424.44	S06	digging
+425.24	S06	palm
 429.62	S06	war drum
-431.06	S07	stadium roar
-435.96	S07	small cheer
+429.85	S06	palm
+435.66	S07	soft turn
+437.33	S07	jump back
 437.38	S07	coins
 438.08	S07	card pop
 442.20	S07	flap board
@@ -149,6 +163,7 @@ seconds	scene	sound
 451.74	S07	whooshes
 456.35	S07	paper
 460.10	S07	paper slam
+460.25	S07	jump back
 462.72	S07	stamp
 468.55	S07	cable
 469.89	S07	card pop
@@ -162,16 +177,14 @@ seconds	scene	sound
 490.08	S08	phone pried open
 492.96	S08	glass tap
 498.34	S08	low hit
+500.64	S08	soft turn
 500.72	S08	drawer locked
-504.17	S08	hall crowd
 505.11	S08	card pop
 511.81	S08	phone buzz
-512.59	S08	key tick
-514.23	S08	key tick
-515.23	S08	key tick
+511.83	S08	quote typed
 517.76	S08	set down
 520.06	S08	blink
-524.54	S08	many steps
+524.54	S08	few steps
 527.14	S08	neon
 531.94	S08	sand
 533.54	S08	soft ping
@@ -182,12 +195,14 @@ seconds	scene	sound
 549.58	S08	coins
 553.27	S08	whispers
 555.41	S08	spot on
+555.76	S08	soft ping
 558.49	S09	conference room
 561.87	S09	label tick
 564.25	S09	rope
 569.51	S09	rope
+571.32	S09	drip
+575.66	S09	line typed
 575.84	S09	glass door
-577.08	S09	key tick
 579.84	S09	dry wind
 583.40	S09	card pop
 584.28	S09	card pop
@@ -195,7 +210,9 @@ seconds	scene	sound
 588.44	S09	tarpaulin
 594.17	S09	blink
 596.74	S09	building site
+602.31	S09	two steps
 602.61	S09	soft turn
+602.86	S09	palm
 608.89	S09	building site
 611.43	S09	coins
 612.15	S09	label tick
@@ -207,9 +224,9 @@ seconds	scene	sound
 637.70	S10	window light
 639.83	S10	window light
 641.13	S10	box down
-645.98	S10	market
-647.94	S10	many steps
-650.44	S10	many steps
+647.94	S10	few steps
+648.58	S10	soft turn
+650.44	S10	few steps
 652.30	S10	coins
 655.83	S10	five clicks
 658.30	S10	four taps
