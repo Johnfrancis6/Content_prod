@@ -225,8 +225,15 @@
  },
  {
   "path": "06_tests/011_film_720p_d149.mp4",
-  "sha256": "edec5cfbbfcbc98108c958625b81c40ed8c6eca13d8126332cb4c52fd41d1496",
+  "sha256": "8da7c2415ffd7368b7696cd0c2442cdbb4472f207a6f5e0041a72cc3a387d767",
   "drive_id": "1_EWPrWWage9Um4FTO81N0jWt6I_dTObT",
+  "added": "2026-12-28",
+  "by": "a011.mjs and final_mix.py"
+ },
+ {
+  "path": "06_tests/011_hook_v2_720p.mp4",
+  "sha256": "a09f203fd6cf111fe81bf79e40250ec03a0755f3e4c47a920dec1026987a932a",
+  "drive_id": "1rfY3QruNjpRKsWVdX0XSro47h-1h0lXD",
   "added": "2026-12-28",
   "by": "a011.mjs and final_mix.py"
  },
@@ -239,51 +246,51 @@
  },
  {
   "path": "04_audio/voice.mp3",
-  "sha256": "be4dab2b1646366f2fee02bea02c0ac713b4cad4122298d21f7e881f63ebbf27",
+  "sha256": "98ddb5b06e8beef88beb12f063d8e0a7d806da960bd552fecf0086a811e67096",
   "drive_id": "1GcCFvjmBNaPVVAZJs1PoU9ZSkgQC85fj",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235 and 1237"
  },
  {
   "path": "04_audio/voice.wav",
-  "sha256": "86833fe08f19d6a1a27e34f63862996e5cb0aeead80f45aaea0ee75c6325ca0e",
+  "sha256": "fc07d3f034c437e8b1c56c2b8401e129ce7c090041e73326fdbae3fceb2470fa",
   "drive_id": "1oEdwCdh1rqZus1SYuyPwfZ7DMe3ivcnq",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235 and 1237"
  },
  {
   "path": "04_audio/fr/voice_fr.wav",
-  "sha256": "0d5b63f28d4117a0772b40ab825de2f752f41bded5fd559e3973073d6ea98e3c",
+  "sha256": "7e509c5f259f6ae2f0cda8b710f8357c2564488904477fc65723354ded3a3017",
   "drive_id": "1AmLlj0YWd5yiXthf0k2a9BBLi0dDDcjA",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "Qwen3-TTS clone of Franco's clips (LIC-QWEN-0001), seeds 1235 and 1237"
  },
  {
   "path": "00_PUBLISH/011-china-nvidia_final.mp4",
-  "sha256": "4dd1cb6e5d2b3df1e1c962e82fa677577d8f7e9d891827dd7779ce6339fba901",
+  "sha256": "a417e85284c9e75e0a7ce3859ad5172dcb66f9c6c5b36ffdaf985d33fa5b4092",
   "drive_id": "1a9TWkqIUkJdFNs3E9i1L3_H56hFzKjtW",
   "added": "2026-12-28",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/audio_fr.m4a",
-  "sha256": "f4abf7913358a4615c51a781b933c05fdedbb2e2298de86b369cb1bb0a87e37d",
+  "sha256": "6ea97ae3033e1c388591c4896433996da5944ddc99937d4cf598536038db80bc",
   "drive_id": "1w-XIbhpfkD788jq7K5kH7CdB74ECy4KW",
   "added": "2026-12-28",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/audio_fr.wav",
-  "sha256": "13967405b479c434de7b0f759100a2091fd6be05e27a6b24e21c72225db34851",
+  "sha256": "0d64bb53553557b006ce18b93998178f1232e348e992ad1f489f45fa036148c0",
   "drive_id": "1cZOS8rcZP_Pbc07eLTNVf7u4RUEXW1Mt",
   "added": "2026-12-28",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/description.txt",
-  "sha256": "a93cf6a9597f1bbf80dfcb39b0c58bdc561e987957437de6baa94a849428a37d",
+  "sha256": "3025c7efcd0f458ceebef14dec2afc96c377e9cdf1eac0b41b5352d051efe345",
   "drive_id": "1VN5H_P2Hlq93ApRv4-FiXX3ncT4Nj2rS",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final files"
  },
  {
@@ -295,16 +302,16 @@
  },
  {
   "path": "00_PUBLISH/subtitles_en.srt",
-  "sha256": "37780b50aa93214691d5d737b56b70dcab2131f0284d698fe0da96fdbece0ca0",
+  "sha256": "87129f8f41a9b82f2f6ebb31df1b5d15108dedc45c753a1105e009c5b7526f67",
   "drive_id": "1IIdeaQo7MWviPpSYMG0CmQ7BptVH9kxP",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/subtitles_fr.srt",
-  "sha256": "015871fc0bd76a62c485de623c94b1d27cf2efe650e7e13f66ba50c5dd67f191",
+  "sha256": "e6f4197555e25df4276e1ca744da1326d1cca8d4ec8b625b7d180fa3c8405350",
   "drive_id": "15mA2aYPygnXAdfLrtJwWmVdnWbqmmdd2",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final files"
  },
  {
@@ -337,9 +344,9 @@
  },
  {
   "path": "00_PUBLISH/upload_guide.md",
-  "sha256": "afa11425447b2f5256df191ceacedce8ccc7a7417f152f4312d7b218ecfcb6d8",
+  "sha256": "866b6f422f19b8001b68ed1440c9cc1b19e47cf636dc5593a22a885eb9390cec",
   "drive_id": "1eMAB97jqMRz-OWeJXX1dvSC3e1ePW3Vo",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final files"
  },
  {
@@ -414,7 +421,7 @@
  },
  {
   "path": "06_sound/final_en.wav",
-  "sha256": "8b5d1e01ce8bf09da4ee0d142c50ee0c2de18d9ad176d13b9e51b9c9fcb24af5",
+  "sha256": "81ea7fa014215c8f7b6f0ee0ebfa582441b7b4341175b247b80608aae9906e49",
   "drive_id": "1XOYb3ovkQchA-dXLkNhsJTkVGFjOJeMa",
   "added": "2026-12-28",
   "by": "final_mix.py"
