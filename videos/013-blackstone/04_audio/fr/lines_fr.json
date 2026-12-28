@@ -1,0 +1,1150 @@
+{
+ "total_s": 617.808,
+ "lines": [
+  {
+   "id": "L01.01.01",
+   "voice": "N:hook",
+   "text": "Voici BlackRock. Il s'occupe de quinze mille cinq cents milliards de dollars, l'argent des autres. Personne sur Terre n'en garde autant.",
+   "start": 0.0,
+   "end": 7.939,
+   "en_start": 0.0,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    0.0,
+    1.76,
+    6.044
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L01.01.02",
+   "voice": "N:tension",
+   "text": "Et voici Blackstone. Autrefois, la moitié de BlackRock était à lui. Et il l'a laissé partir. Son patron appelle ça « une erreur héroïque ».",
+   "start": 8.366,
+   "end": 15.528,
+   "en_start": 8.366,
+   "rate": 1.005,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    8.366,
+    9.659,
+    12.158,
+    13.425
+   ],
+   "aligned": true,
+   "gain_db": 1.4
+  },
+  {
+   "id": "L01.01.03",
+   "voice": "N:irony",
+   "text": "Triste histoire ? Pas vraiment. Sur cent dollars confiés, Blackstone encaisse environ six fois ce qu'encaisse BlackRock.",
+   "start": 15.688,
+   "end": 22.121,
+   "en_start": 15.654,
+   "rate": 1.118,
+   "wer": 0.021,
+   "take": "s1236",
+   "sentences": [
+    15.688,
+    16.392,
+    17.04
+   ],
+   "aligned": true,
+   "gain_db": 9.5
+  },
+  {
+   "id": "L01.02.01",
+   "voice": "N:question",
+   "text": "Alors comment celui qui a vendu BlackRock gagne-t-il autant ? Et avec l'argent de qui ?",
+   "start": 22.391,
+   "end": 27.093,
+   "en_start": 22.391,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    22.391,
+    26.051
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L01.02.02",
+   "voice": "F:irony",
+   "text": "« Attendez. C'est ma retraite, ça ? »",
+   "start": 28.067,
+   "end": 29.892,
+   "en_start": 28.067,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    28.067,
+    28.906
+   ],
+   "aligned": true,
+   "gain_db": 4.0
+  },
+  {
+   "id": "L01.02.03",
+   "voice": "N:calm",
+   "text": "Ça se pourrait. Alors on la suit. Une infirmière, une tirelire, on entre chez Blackstone, et on ressort de l'autre côté.",
+   "start": 30.2,
+   "end": 37.227,
+   "en_start": 30.2,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    30.2,
+    31.22,
+    32.44
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L02.01.01",
+   "voice": "N:calm",
+   "text": "New York, 1985. Park Avenue, trente-quatrième étage. Derrière la porte, deux bureaux, une table d'occasion, et un téléphone qui ne sonne pas.",
+   "start": 37.532,
+   "end": 46.748,
+   "en_start": 37.532,
+   "rate": 1.08,
+   "wer": 0.096,
+   "take": "s1236",
+   "sentences": [
+    37.532,
+    39.593,
+    41.826
+   ],
+   "aligned": true,
+   "gain_db": 5.5
+  },
+  {
+   "id": "L02.01.02",
+   "voice": "N:calm",
+   "text": "Pete Peterson et Steve Schwarzman ont mis deux cent mille dollars chacun. Il n'y a personne pour ouvrir, alors Schwarzman s'en charge, pendant deux ans. Un jour, c'est un homme en cuir de motard. Le livreur ? Non. Un géant de l'immobilier, Sam Zell. Ils parlent pendant des heures, assis par terre, parce qu'il manque des meubles.",
+   "start": 46.908,
+   "end": 66.515,
+   "en_start": 46.887,
+   "rate": 1,
+   "wer": 0.04,
+   "take": "s1236",
+   "sentences": [
+    46.908,
+    51.727,
+    56.387,
+    58.807,
+    59.767,
+    60.347,
+    62.767
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L02.01.03",
+   "voice": "N:irony",
+   "text": "Même leurs deux noms tiennent en un seul. Schwarz, en allemand, c'est noir. Peter, en grec, c'est une pierre. Blackstone. Rien à voir avec le barbecue.",
+   "start": 67.35,
+   "end": 76.028,
+   "en_start": 67.35,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    67.35,
+    69.572,
+    71.567,
+    73.578,
+    74.462
+   ],
+   "aligned": true,
+   "gain_db": 7.5
+  },
+  {
+   "id": "L02.02.01",
+   "voice": "N:calm",
+   "text": "Le plan est simple. Acheter une entreprise entière, l'améliorer, la revendre plus cher. Mais une entreprise coûte des centaines de millions. Il leur faut donc l'argent des autres. Ils écrivent à environ cinq cents investisseurs. Et personne n'appelle.",
+   "start": 76.328,
+   "end": 88.401,
+   "en_start": 76.328,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    76.328,
+    77.322,
+    81.272,
+    83.488,
+    85.161,
+    87.504
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  },
+  {
+   "id": "L02.02.02",
+   "voice": "N:irony",
+   "text": "Puis Schwarzman décroche un déjeuner avec un homme de Prudential, le géant de l'assurance. Les chiffres du menu sont salés, surtout les desserts. Ce ne sont pas des prix. Ce sont des calories.",
+   "start": 89.436,
+   "end": 99.282,
+   "en_start": 89.436,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    89.436,
+    94.619,
+    97.347,
+    98.362
+   ],
+   "aligned": true,
+   "gain_db": 7.4
+  },
+  {
+   "id": "L02.02.03",
+   "voice": "N:hook",
+   "text": "« Et si vous m'inscriviez pour cent millions de dollars ? »",
+   "start": 100.153,
+   "end": 102.291,
+   "en_start": 100.153,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    100.153
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L02.02.04",
+   "voice": "N:reveal",
+   "text": "Schwarzman dit que ce déjeuner a « vraiment fait l'entreprise ». En octobre 1987, les premiers investisseurs signent. Quatre jours plus tard, la bourse s'effondre. Il était temps. Au final, le fonds atteint huit cent cinquante millions de dollars.",
+   "start": 104.309,
+   "end": 117.832,
+   "en_start": 104.309,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1236",
+   "sentences": [
+    104.309,
+    107.629,
+    111.301,
+    113.708,
+    114.849
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L02.03.01",
+   "voice": "N:calm",
+   "text": "Regardez ce qu'ils ont dans les mains. Deux hommes partis avec quatre cent mille dollars, et huit cent cinquante millions qui sont presque tous aux autres. À des assureurs, à des fonds de pension. Et derrière eux, à des gens comme Rosa. Elle est infirmière. Chaque mois, elle met un peu de côté, dans un cochon qui s'appelle Penny, et elle ne voit jamais où il va.",
+   "start": 118.936,
+   "end": 138.072,
+   "en_start": 118.936,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    118.936,
+    120.676,
+    126.976,
+    129.245,
+    131.566,
+    132.603
+   ],
+   "aligned": true,
+   "gain_db": 5.0
+  },
+  {
+   "id": "L02.03.02",
+   "voice": "N:reveal",
+   "text": "Voilà le mot à retenir. Blackstone gère l'argent. Il a le droit de tenir Penny. Mais lisez le collier. Elle est toujours à Rosa.",
+   "start": 138.232,
+   "end": 145.904,
+   "en_start": 138.232,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    138.232,
+    140.252,
+    141.992,
+    143.684,
+    144.789
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L02.03.03",
+   "voice": "N:irony",
+   "text": "Abonnez-vous, juste ici, et aidez-moi à garder un œil sur ce cochon !",
+   "start": 146.965,
+   "end": 150.536,
+   "en_start": 146.965,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    146.965
+   ],
+   "aligned": true,
+   "gain_db": 6.1
+  },
+  {
+   "id": "L03.01.01",
+   "voice": "N:tension",
+   "text": "En 1988, un autre homme a besoin d'un nouveau départ. Larry Fink vend et achète des obligations. En trois mois, il a fait gagner cent millions à sa banque. Les trois mois suivants, il a perdu encore plus. Maintenant, il veut une entreprise qui regarde d'abord le danger.",
+   "start": 151.369,
+   "end": 164.759,
+   "en_start": 151.369,
+   "rate": 1.028,
+   "wer": 0.01,
+   "take": "s1236",
+   "sentences": [
+    151.369,
+    154.916,
+    157.301,
+    159.883,
+    162.095
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L03.01.02",
+   "voice": "N:calm",
+   "text": "Blackstone lui permet d'emprunter jusqu'à cinq millions de dollars, et prend la moitié de l'affaire en échange.",
+   "start": 164.919,
+   "end": 170.173,
+   "en_start": 164.917,
+   "rate": 1.109,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    164.919
+   ],
+   "aligned": true,
+   "gain_db": 6.9
+  },
+  {
+   "id": "L03.01.03",
+   "voice": "N:explain",
+   "text": "C'est un autre métier. Une obligation, c'est une reconnaissance de dette. Vous prêtez mille dollars, vous touchez un petit intérêt chaque année, et un jour on vous rend vos mille. Personne n'en fait un film. Mais le monde est plein de gens qui veulent exactement ça pour leurs économies. En 1994, Fink s'occupe de vingt-trois milliards de dollars.",
+   "start": 170.333,
+   "end": 188.823,
+   "en_start": 170.333,
+   "rate": 1,
+   "wer": 0.022,
+   "take": "s1236",
+   "sentences": [
+    170.333,
+    171.693,
+    174.158,
+    179.573,
+    181.353,
+    185.133
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L03.02.01",
+   "voice": "N:calm",
+   "text": "Il faut un nom à l'affaire, avec un peu de noir dedans, pour la famille. Il en reste deux sur la liste : BlackPebble, le caillou, ou BlackRock, le rocher. Et d'après Schwarzman, Fink a un doute.",
+   "start": 190.082,
+   "end": 200.427,
+   "en_start": 190.082,
+   "rate": 1.12,
+   "wer": 0.048,
+   "take": "s1236",
+   "sentences": [
+    190.082,
+    193.662,
+    194.99,
+    198.25
+   ],
+   "aligned": true,
+   "gain_db": 6.7,
+   "over_s": 0.27
+  },
+  {
+   "id": "L03.02.02",
+   "voice": "N:tension",
+   "text": "« Si on fait un truc pareil, tous nos gens vont nous tuer. »",
+   "start": 200.587,
+   "end": 202.941,
+   "en_start": 200.21,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    200.587
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L03.02.03",
+   "voice": "N:irony",
+   "text": "« Votre réussite ne m'inquiète pas. Je vous trouve remarquable. »",
+   "start": 204.077,
+   "end": 207.386,
+   "en_start": 204.077,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    204.077,
+    206.057
+   ],
+   "aligned": true,
+   "gain_db": 8.0
+  },
+  {
+   "id": "L03.02.04",
+   "voice": "N:irony",
+   "text": "Gardez cette phrase en lieu sûr.",
+   "start": 207.73,
+   "end": 209.412,
+   "en_start": 207.73,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    207.73
+   ],
+   "aligned": true,
+   "gain_db": 7.4
+  },
+  {
+   "id": "L03.03.01",
+   "voice": "N:calm",
+   "text": "Les ennuis commencent avec un gâteau. Le gâteau, c'est BlackRock, et Blackstone en avait la moitié. Mais chaque fois que Fink embauche quelqu'un de bon, il veut lui donner une part. Et chaque nouvelle part rétrécit celle de Blackstone. Il ne lui reste qu'un tiers environ, et Schwarzman dit stop.",
+   "start": 210.71,
+   "end": 226.337,
+   "en_start": 210.71,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    210.71,
+    212.515,
+    216.25,
+    220.53,
+    223.254
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L03.03.02",
+   "voice": "N:question",
+   "text": "Vous préférez quoi ? Une grosse part d'un petit gâteau, ou une part fine d'un gâteau qui gonfle encore ?",
+   "start": 227.118,
+   "end": 232.76,
+   "en_start": 227.118,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    227.118,
+    228.498
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L03.03.03",
+   "voice": "N:tension",
+   "text": "Ils n'arrivent pas à s'entendre. En 1994, le gâteau entier est vendu, à une banque de Pittsburgh, PNC. Deux cent quarante millions de dollars, pour le tout.",
+   "start": 233.718,
+   "end": 243.165,
+   "en_start": 233.718,
+   "rate": 1,
+   "wer": 0.027,
+   "take": "s1236",
+   "sentences": [
+    233.718,
+    235.036,
+    240.663
+   ],
+   "aligned": true,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L03.03.04",
+   "voice": "N:reveal",
+   "text": "Aujourd'hui, BlackRock s'occupe d'environ six cent soixante-dix fois plus d'argent qu'à l'époque. Fink parle d'« un divorce très amer », mais il ne le regrette pas. Et Schwarzman, celui qui n'était pas inquiet ? Vous savez comment il appelle ça.",
+   "start": 243.746,
+   "end": 257.865,
+   "en_start": 243.746,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    243.746,
+    249.746,
+    254.066,
+    256.766
+   ],
+   "aligned": true,
+   "gain_db": 6.8
+  },
+  {
+   "id": "L03.03.05",
+   "voice": "N:question",
+   "text": "Blackstone vient donc de lâcher le futur plus grand gestionnaire d'argent du monde. Il lui reste quoi ? Eh bien, il lui reste Penny. Et une tout autre liste de prix.",
+   "start": 259.276,
+   "end": 268.777,
+   "en_start": 259.276,
+   "rate": 1,
+   "wer": 0.008,
+   "take": "s1236",
+   "sentences": [
+    259.276,
+    264.296,
+    265.576,
+    267.199
+   ],
+   "aligned": true,
+   "gain_db": 3.0
+  },
+  {
+   "id": "L04.01.01",
+   "voice": "N:explain",
+   "text": "Pour la voir, déposons Penny aux deux endroits. BlackRock, c'est une pension de famille. C'est immense, et c'est bien rangé. La plus grande partie de l'argent n'y cherche pas à être malin. Il copie une liste, comme les cinq cents grandes entreprises américaines dont parlent les infos. On appelle ça un fonds indiciel.",
+   "start": 269.957,
+   "end": 286.504,
+   "en_start": 269.957,
+   "rate": 1,
+   "wer": 0.008,
+   "take": "s1236",
+   "sentences": [
+    269.957,
+    273.277,
+    275.326,
+    277.237,
+    280.109,
+    284.777
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L04.01.02",
+   "voice": "N:calm",
+   "text": "Et copier une liste, ça ne coûte pas cher. Pour chaque centaine de dollars, BlackRock encaisse environ dix-huit cents par an.",
+   "start": 286.685,
+   "end": 292.823,
+   "en_start": 286.685,
+   "rate": 1.028,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    286.685,
+    288.958
+   ],
+   "aligned": true,
+   "gain_db": 6.6
+  },
+  {
+   "id": "L04.02.01",
+   "voice": "N:calm",
+   "text": "Blackstone, c'est plutôt un camp d'entraînement. Penny y entre pour des années. Rosa ne peut pas venir la chercher un mardi parce qu'elle a changé d'avis. Et sur le panneau, il y a deux prix.",
+   "start": 293.121,
+   "end": 303.352,
+   "en_start": 293.121,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    293.121,
+    295.781,
+    297.681,
+    301.861
+   ],
+   "aligned": true,
+   "gain_db": 4.8
+  },
+  {
+   "id": "L04.02.02",
+   "voice": "N:explain",
+   "text": "Le premier est petit : souvent un ou deux pour cent par an. C'est pour la garder, et ça se paie même si elle revient plus maigre.",
+   "start": 304.089,
+   "end": 310.594,
+   "en_start": 304.089,
+   "rate": 1,
+   "wer": 0.021,
+   "take": "s1236",
+   "sentences": [
+    304.089,
+    305.549,
+    307.589
+   ],
+   "aligned": true,
+   "gain_db": 3.3
+  },
+  {
+   "id": "L04.02.03",
+   "voice": "N:question",
+   "text": "Le deuxième est plus intéressant. Disons que Penny entre avec cent dollars, et ressort avec deux cents. Le camp garde un cinquième du gain. Ça fait combien ?",
+   "start": 311.534,
+   "end": 320.99,
+   "en_start": 311.534,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    311.534,
+    313.574,
+    317.914,
+    320.214
+   ],
+   "aligned": true,
+   "gain_db": 4.4
+  },
+  {
+   "id": "L04.02.04",
+   "voice": "N:explain",
+   "text": "Vingt dollars. Sans compter les frais annuels, Rosa garde ses cent dollars, et quatre-vingts de plus. Et dans beaucoup de fonds, il y a une règle. Penny doit d'abord grandir d'un minimum, souvent cinq à huit pour cent par an. Sinon, le camp n'a pas sa part.",
+   "start": 322.857,
+   "end": 335.87,
+   "en_start": 322.857,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    322.857,
+    323.817,
+    328.157,
+    330.377,
+    334.285
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L04.02.05",
+   "voice": "N:reveal",
+   "text": "Mettez tout ensemble, et Blackstone encaisse plus d'un dollar par an pour chaque centaine, contre dix-huit cents. Alors, avec onze fois moins d'argent à garder, il encaisse plus de la moitié de ce que touche BlackRock.",
+   "start": 337.287,
+   "end": 348.996,
+   "en_start": 337.287,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    337.287,
+    343.727
+   ],
+   "aligned": true,
+   "gain_db": 5.9
+  },
+  {
+   "id": "L04.02.06",
+   "voice": "N:question",
+   "text": "Mais un cinquième du gain, ça ne vaut le coup que si le gain est gros. Comment fait-on grandir un cochon aussi vite ?",
+   "start": 349.38,
+   "end": 354.801,
+   "en_start": 349.38,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    349.38,
+    352.88
+   ],
+   "aligned": true,
+   "gain_db": 3.1
+  },
+  {
+   "id": "L05.01.01",
+   "voice": "N:explain",
+   "text": "On emprunte. Prenez un petit hôtel qui coûte cent. Vous mettez vingt, et la banque met quatre-vingts. Quelques années plus tard, vous le vendez cent vingt. L'hôtel n'a pris qu'un cinquième. Mais une fois que la banque a récupéré ses quatre-vingts, il vous reste quarante. Votre argent a doublé.",
+   "start": 355.933,
+   "end": 371.675,
+   "en_start": 355.933,
+   "rate": 1,
+   "wer": 0.075,
+   "take": "s1236",
+   "sentences": [
+    355.933,
+    356.743,
+    359.053,
+    361.913,
+    364.733,
+    366.993,
+    370.493
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L05.01.02",
+   "voice": "N:tension",
+   "text": "Maintenant, dans l'autre sens. L'hôtel se vend quatre-vingts. La banque prend ses quatre-vingts. Et il vous reste le petit savon.",
+   "start": 372.421,
+   "end": 378.581,
+   "en_start": 372.421,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    372.421,
+    374.316,
+    375.738,
+    377.346
+   ],
+   "aligned": true,
+   "gain_db": 2.7
+  },
+  {
+   "id": "L05.01.03",
+   "voice": "N:calm",
+   "text": "J'ai laissé les intérêts de côté, mais c'est ça, la machine. Elle rend tout plus grand. Les victoires, et les erreurs.",
+   "start": 380.102,
+   "end": 386.014,
+   "en_start": 380.102,
+   "rate": 1,
+   "wer": 0.043,
+   "take": "s1236",
+   "sentences": [
+    380.102,
+    382.967,
+    384.229
+   ],
+   "aligned": true,
+   "gain_db": 6.2
+  },
+  {
+   "id": "L05.02.01",
+   "voice": "N:tension",
+   "text": "Octobre 2007. Blackstone achète Hilton, toute la compagnie d'hôtels, pour vingt-six milliards de dollars. Ses fonds en apportent moins de six. Tout le reste est emprunté.",
+   "start": 386.664,
+   "end": 396.801,
+   "en_start": 386.664,
+   "rate": 1,
+   "wer": 0.015,
+   "take": "s1236",
+   "sentences": [
+    386.664,
+    388.624,
+    393.204,
+    395.667
+   ],
+   "aligned": true,
+   "gain_db": 2.8
+  },
+  {
+   "id": "L05.02.02",
+   "voice": "N:tension",
+   "text": "Puis vient la crise financière. Les chambres sont vides. Sur le papier, environ soixante-dix pour cent de l'argent des investisseurs finit par disparaître.",
+   "start": 397.147,
+   "end": 405.251,
+   "en_start": 397.147,
+   "rate": 1.058,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    397.147,
+    398.736,
+    400.027
+   ],
+   "aligned": true,
+   "gain_db": 4.5
+  },
+  {
+   "id": "L05.02.03",
+   "voice": "N:calm",
+   "text": "Et Rosa n'en sait rien.",
+   "start": 405.411,
+   "end": 406.689,
+   "en_start": 405.396,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    405.411
+   ],
+   "aligned": true,
+   "gain_db": 7.8
+  },
+  {
+   "id": "L05.03.01",
+   "voice": "N:reveal",
+   "text": "Mais souvenez-vous de la grille. Personne ne peut sortir son cochon au milieu de la tempête. Pour une fois, ça aide. Blackstone attend. Il ajoute même environ huit cents millions, pour que Hilton rachète une partie de sa dette à moins de la moitié du prix. Et Hilton continue d'ouvrir des chambres : un tiers de plus en six ans.",
+   "start": 409.319,
+   "end": 425.832,
+   "en_start": 409.319,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    409.319,
+    410.698,
+    413.759,
+    415.199,
+    416.259,
+    422.639,
+    424.641
+   ],
+   "aligned": true,
+   "gain_db": 6.7
+  },
+  {
+   "id": "L05.03.02",
+   "voice": "N:reveal",
+   "text": "Ça prend onze ans. En 2018, Blackstone vend sa dernière action. Hilton a rapporté environ quatorze milliards de dollars aux investisseurs. Penny descend l'escalier en peignoir d'hôtel. Et à la porte, très poli, un homme attend avec une facture.",
+   "start": 426.679,
+   "end": 441.011,
+   "en_start": 426.679,
+   "rate": 1,
+   "wer": 0.011,
+   "take": "s1236",
+   "sentences": [
+    426.679,
+    428.679,
+    432.119,
+    435.759,
+    438.019
+   ],
+   "aligned": true,
+   "gain_db": 5.6
+  },
+  {
+   "id": "L05.03.03",
+   "voice": "N:calm",
+   "text": "Abonnez-vous, et on verra bien si elle rend le peignoir.",
+   "start": 442.09,
+   "end": 444.996,
+   "en_start": 442.09,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    442.09
+   ],
+   "aligned": true,
+   "gain_db": 4.1
+  },
+  {
+   "id": "L06.01.01",
+   "voice": "N:calm",
+   "text": "La suite se passe peut-être dans votre rue. En 2012, Blackstone fait ses courses, au rayon maisons. Après la crise, beaucoup de familles américaines ont perdu la leur, et les prix sont bas. Il en achète vingt-quatre mille en un an environ, et il les loue.",
+   "start": 447.363,
+   "end": 460.346,
+   "en_start": 447.363,
+   "rate": 1,
+   "wer": 0.005,
+   "take": "s1236",
+   "sentences": [
+    447.363,
+    449.403,
+    452.803,
+    457.321
+   ],
+   "aligned": true,
+   "gain_db": 5.3
+  },
+  {
+   "id": "L06.01.02",
+   "voice": "N:calm",
+   "text": "Fin 2019, il a vendu sa dernière part de cette affaire. Il a encaissé environ sept milliards de dollars, plus du double de ce qu'il avait mis.",
+   "start": 460.978,
+   "end": 469.042,
+   "en_start": 460.978,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    460.978,
+    464.69
+   ],
+   "aligned": true,
+   "gain_db": 6.1
+  },
+  {
+   "id": "L06.01.03",
+   "voice": "N:tension",
+   "text": "Tout le monde n'applaudit pas. Des experts indépendants de l'O.N.U. l'accusent, lui et d'autres, de faire monter les loyers et de pousser des locataires dehors. « L'or est une marchandise, le logement non », écrivent-ils. Blackstone répond que leur lettre est pleine de fausses accusations, et qu'il apporte des logements bien tenus là où il en manque.",
+   "start": 469.202,
+   "end": 486.635,
+   "en_start": 469.202,
+   "rate": 1.003,
+   "wer": 0.007,
+   "take": "s1236",
+   "sentences": [
+    469.202,
+    470.546,
+    477.046,
+    480.273
+   ],
+   "aligned": false,
+   "gain_db": 1.9
+  },
+  {
+   "id": "L06.02.01",
+   "voice": "N:calm",
+   "text": "Blackstone ne possède sans doute pas votre rue. Il a aujourd'hui environ cinquante-huit mille maisons en Amérique. D'après son propre calcul, c'est six sur dix mille.",
+   "start": 486.876,
+   "end": 494.998,
+   "en_start": 486.876,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    486.876,
+    489.273,
+    492.069
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L06.02.02",
+   "voice": "N:reveal",
+   "text": "Mais voici une drôle d'idée. Si Rosa loue l'une d'elles, et que son fonds de pension y a mis de l'argent, alors une partie de son loyer va dans son propre cochon.",
+   "start": 495.669,
+   "end": 503.973,
+   "en_start": 495.669,
+   "rate": 1.023,
+   "wer": 0.016,
+   "take": "s1236",
+   "sentences": [
+    495.669,
+    497.108
+   ],
+   "aligned": true,
+   "gain_db": 5.4
+  },
+  {
+   "id": "L06.02.03",
+   "voice": "F:irony",
+   "text": "« Je suis ma propre propriétaire, alors ? »",
+   "start": 504.133,
+   "end": 505.947,
+   "en_start": 504.131,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    504.133
+   ],
+   "aligned": true,
+   "gain_db": 3.6
+  },
+  {
+   "id": "L06.02.04",
+   "voice": "N:irony",
+   "text": "Une toute, toute petite propriétaire. Après la facture.",
+   "start": 506.569,
+   "end": 509.798,
+   "en_start": 506.569,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    506.569,
+    508.993
+   ],
+   "aligned": true,
+   "gain_db": 6.0
+  },
+  {
+   "id": "L07.01.01",
+   "voice": "N:question",
+   "text": "Reste une question. Et si vous voulez reprendre votre cochon plus tôt ? Dans les grands camps, on attend. Mais Blackstone prend aussi l'argent des particuliers, maintenant : trois cent trente milliards de dollars. Et l'un de ses fonds immobiliers a une petite porte, par où l'on peut retirer un peu chaque mois.",
+   "start": 510.724,
+   "end": 526.698,
+   "en_start": 510.724,
+   "rate": 1,
+   "wer": 0.004,
+   "take": "s1236",
+   "sentences": [
+    510.724,
+    512.053,
+    514.455,
+    516.322,
+    519.839,
+    522.119
+   ],
+   "aligned": true,
+   "gain_db": 5.8
+  },
+  {
+   "id": "L07.01.02",
+   "voice": "N:tension",
+   "text": "En janvier 2023, c'est la foule devant cette porte. Elle réclame plus de cinq milliards de dollars. Le fonds verse deux pour cent de sa valeur. Les gens reçoivent environ un quart de ce qu'ils ont demandé.",
+   "start": 528.377,
+   "end": 539.45,
+   "en_start": 528.377,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    528.377,
+    531.957,
+    534.337,
+    536.937
+   ],
+   "aligned": true,
+   "gain_db": 2.9
+  },
+  {
+   "id": "L07.01.03",
+   "voice": "N:reveal",
+   "text": "L'argent n'a pas disparu. Il est dans des immeubles, et on ne vend pas un escalier un lundi matin. Il faut attendre février 2024 pour que tous ceux qui demandent soient payés en entier.",
+   "start": 539.632,
+   "end": 549.316,
+   "en_start": 539.632,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    539.632,
+    541.112,
+    545.092
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L07.01.04",
+   "voice": "N:calm",
+   "text": "Alors, avant de demander à quelle vitesse un cochon grandit, regardez la taille de la porte.",
+   "start": 550.192,
+   "end": 555.027,
+   "en_start": 550.192,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    550.192
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L08.01.01",
+   "voice": "N:calm",
+   "text": "Alors, comment vend-on BlackRock, en devenant quand même un géant ? BlackRock a grandi en gardant une montagne d'argent pour quelques centimes. Blackstone en garde beaucoup moins, et se fait payer beaucoup plus. Il prend les économies des autres, ajoute de l'argent emprunté, et ferme la grille pendant des années. Si le cochon a grossi, il garde jusqu'à un cinquième du gain. Et il touche ses frais annuels dans tous les cas.",
+   "start": 555.567,
+   "end": 576.569,
+   "en_start": 555.567,
+   "rate": 1,
+   "wer": 0.006,
+   "take": "s1236",
+   "sentences": [
+    555.567,
+    559.427,
+    563.09,
+    566.601,
+    571.219,
+    574.609
+   ],
+   "aligned": true,
+   "gain_db": 5.2
+  },
+  {
+   "id": "L08.01.02",
+   "voice": "N:calm",
+   "text": "Et c'est l'argent de qui ? Des assureurs, des gens riches, et beaucoup de retraites. Son propre rapport annuel parle de dizaines de millions de retraités : des enseignants, des infirmières, des pompiers. Quand ça marche, ça marche aussi pour eux. Quand ça rate, le cochon paie quand même.",
+   "start": 577.207,
+   "end": 593.036,
+   "en_start": 577.207,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    577.207,
+    578.827,
+    582.047,
+    585.472,
+    588.067,
+    590.867
+   ],
+   "aligned": true,
+   "gain_db": 6.4
+  },
+  {
+   "id": "L08.02.01",
+   "voice": "N:calm",
+   "text": "Et Penny ? Elle est de retour dans le casier, un peu plus grosse, une facture attachée à la queue. Rosa n'a jamais su qu'elle était partie. Mais elle se pose des questions sur le peignoir.",
+   "start": 594.44,
+   "end": 603.005,
+   "en_start": 594.44,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    594.44,
+    595.32,
+    599.311,
+    601.24
+   ],
+   "aligned": true,
+   "gain_db": 3.9
+  },
+  {
+   "id": "L08.02.02",
+   "voice": "N:irony",
+   "text": "Quant aux deux noms, on les confond encore. Schwarzman dit que chaque fois que ça arrive, ça le fait « bien rire ».",
+   "start": 604.137,
+   "end": 610.611,
+   "en_start": 604.137,
+   "rate": 1,
+   "wer": 0.012,
+   "take": "s1236",
+   "sentences": [
+    604.137,
+    607.277
+   ],
+   "aligned": true,
+   "gain_db": 7.9
+  },
+  {
+   "id": "L08.02.03",
+   "voice": "N:question",
+   "text": "Alors, dites-moi en commentaire. Avant ce film, vous croyiez que c'était lequel ?",
+   "start": 611.091,
+   "end": 615.486,
+   "en_start": 611.091,
+   "rate": 1,
+   "wer": 0.016,
+   "take": "s1236",
+   "sentences": [
+    611.091,
+    613.162
+   ],
+   "aligned": true,
+   "gain_db": 4.9
+  },
+  {
+   "id": "L08.02.04",
+   "voice": "N:hook",
+   "text": "Cloche, j'aime, partage !",
+   "start": 615.972,
+   "end": 617.643,
+   "en_start": 615.972,
+   "rate": 1,
+   "wer": 0.0,
+   "take": "s1236",
+   "sentences": [
+    615.972
+   ],
+   "aligned": true,
+   "gain_db": 5.1
+  }
+ ]
+}
