@@ -57,6 +57,7 @@ Use `effect()` and `music()` of `system/sound_v3/effects.py` in every final mix 
 - text written on a screen = `kb/KEYBOARD` (Drive `channel/sound_kit/v3/kb/`), for as long as the writing lasts, a different passage each time.
 - not one sound for everything: no effect over about 8 % of the cues (PAGE was 55 of 228 in 011, SUITCASE 30 of 191 in 012).
 - music at -24 LUFS per passage (voice at -16), +3 LU in the gaps, 4 dB dip at 2.2 kHz; effects 8 dB above it, peak at most -10 dBFS. `3_playful` gets the light and lively moments first, in Shorts too.
+- check each passage of a track: no silent stretch inside it (010 has two: 6:00, where the chosen part of `3_playful` is empty, and one inside the `1_calm` of 9:18); move the start point in the track.
 
 ## Mix (measured on the test scene, 2026-12-14)
 - Ducking: voice activity from the voice stem (20 ms RMS > −45 dBFS); attack 0.15 s with look-ahead, release 0.6 s.
