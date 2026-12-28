@@ -11,6 +11,7 @@ Voix, textes, titres et durée n'ont pas changé.
 - **Effets** : attaque et fin naturelles ; clavier réel quand un texte s'écrit ; la valise passe de 30 usages à 3, aucun son au-dessus de 7 %.
 - **Foules** : bruits de foule retirés à 2:57, 4:19, 7:59 et 8:20 ; à 0:45, un petit « hourra » très bas, avec les amis qui lèvent les bras à l'image.
 - **Image** : l'étiquette « Millions sold » ne passe plus devant le visage d'Iwata (1:23).
+- **Bords de l'image** : les formes noires qui ressemblaient à des bandes (salle de classe, rue, atelier, salon, parc) sont enlevées, et la rue ne s'arrête plus après « ULTRA » (1:18).
 - À parcourir vite : [copie légère 720p](https://drive.google.com/file/d/1azuHpGZI_LvLNnSWR3hAkj1-7Or1CKrP/view)
 
 Film fait seul de A à V4 (D-143). Tu as validé le sujet et l'angle ; tu n'as encore relu ni le script, ni les voix, ni les titres. **À donner : une note de 1 à 5 et une phrase.**
