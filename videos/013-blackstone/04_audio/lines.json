@@ -1,6 +1,6 @@
 {
  "video": "013-blackstone",
- "script_version": 5,
+ "script_version": 7,
  "date": "2026-12-28",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
  "mode": "ICL voice clone with ref_text (per line: source, ref_clip)",
@@ -67,27 +67,27 @@
    "id": "L01.01.03",
    "speaker": "NARRATOR",
    "tone": "irony",
-   "text": "Sad story? For every hundred dollars it looks after, Blackstone takes in about six times more than BlackRock.",
-   "spoken": "Sad story? For every hundred dollars it looks after, Blackstone takes in about six times more than BlackRock.",
+   "text": "Sad story? Not really. On every hundred dollars, Blackstone takes in about six times what BlackRock does.",
+   "spoken": "Sad story? Not really. On every hundred dollars, Blackstone takes in about six times what BlackRock does.",
    "ref_clip": "NARRATOR_irony.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L01.01.03.wav",
    "take": 1,
-   "take_file": "s1236/L01.01.03.wav",
+   "take_file": "f1236/L01.01.03.wav",
    "seed": 1236,
    "candidates": [
     {
      "seed": 1236,
      "wer": 0.0,
-     "f0_ratio": 1.169
+     "f0_ratio": 1.142
     }
    ],
-   "duration_s": 6.274,
-   "words_per_s": 2.87,
-   "heard": "Sad story? For every hundred dollars it looks after, Blackstone takes in about 6 times more than BlackRock.",
+   "duration_s": 6.037,
+   "words_per_s": 2.82,
+   "heard": "Sad story? Not really. On every hundred dollars, Blackstone takes in about six times what BlackRock does.",
    "wer": 0.0,
-   "f0_ratio": 1.169,
-   "end_db": -34.8,
+   "f0_ratio": 1.142,
+   "end_db": -52.4,
    "retake": true,
    "status": "ok"
   },
@@ -1647,27 +1647,27 @@
    "id": "L08.01.02",
    "speaker": "NARRATOR",
    "tone": "calm",
-   "text": "And whose money is it? Insurers', wealthy people's, and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig pays first.",
-   "spoken": "And whose money is it? Insurers', wealthy people's, and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig pays first.",
+   "text": "And whose money is it? Insurers', wealthy people's, and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig still pays.",
+   "spoken": "And whose money is it? Insurers', wealthy people's, and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig still pays.",
    "ref_clip": "NARRATOR_calm.mp3",
    "source": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
    "file": "audio/lines/L08.01.02.wav",
    "take": 1,
-   "take_file": "s1236/L08.01.02.wav",
+   "take_file": "f1236/L08.01.02.wav",
    "seed": 1236,
    "candidates": [
     {
      "seed": 1236,
      "wer": 0.0,
-     "f0_ratio": 1.179
+     "f0_ratio": 0.989
     }
    ],
-   "duration_s": 15.727,
+   "duration_s": 15.733,
    "words_per_s": 2.8,
-   "heard": "And whose money is it? Insurers, wealthy peoples, and a lot of pensions. Its own annual report talks about tens of millions of pensioners, teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig pays first.",
+   "heard": "and whose money is it? Insurers, wealthy peoples, and a lot of pensions. Its own annual report talks about tens of millions of pensioners, teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig still pays.",
    "wer": 0.0,
-   "f0_ratio": 1.179,
-   "end_db": -21.2,
+   "f0_ratio": 0.989,
+   "end_db": -24.8,
    "retake": true,
    "status": "ok"
   },
