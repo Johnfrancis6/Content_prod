@@ -6,7 +6,7 @@
 
 Voici BlackRock. Il s'occupe de quinze mille cinq cents milliards de dollars, l'argent des autres. Personne sur Terre n'en garde autant.
 Et voici Blackstone. Autrefois, la moitié de BlackRock était à lui. Et il l'a laissé partir. Son patron appelle ça « une erreur héroïque ».
-Triste histoire ? Pour chaque centaine de dollars qu'on lui confie, Blackstone encaisse environ six fois plus que BlackRock.
+Triste histoire ? Pas vraiment. Sur cent dollars confiés, Blackstone encaisse environ six fois ce qu'encaisse BlackRock.
 
 Alors comment celui qui a vendu BlackRock gagne-t-il autant ? Et avec l'argent de qui ?
 « Attendez. C'est ma retraite, ça ? »

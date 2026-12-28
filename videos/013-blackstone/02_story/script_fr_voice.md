@@ -2,7 +2,7 @@
 
 - `L01.01.01` (accroche) Voici BlackRock. Il s'occupe de quinze mille cinq cents milliards de dollars, l'argent des autres. Personne sur Terre n'en garde autant.
 - `L01.01.02` (tension) Et voici Blackstone. Autrefois, la moitié de BlackRock était à lui. Et il l'a laissé partir. Son patron appelle ça « une erreur héroïque ».
-- `L01.01.03` (ironie) Triste histoire ? Pour chaque centaine de dollars qu'on lui confie, Blackstone encaisse environ six fois plus que BlackRock.
+- `L01.01.03` (ironie) Triste histoire ? Pas vraiment. Sur cent dollars confiés, Blackstone encaisse environ six fois ce qu'encaisse BlackRock.
 - `L01.02.01` (question) Alors comment celui qui a vendu BlackRock gagne-t-il autant ? Et avec l'argent de qui ?
 - `L01.02.02` (ironie · voix féminine) « Attendez. C'est ma retraite, ça ? »
 - `L01.02.03` (calme) Ça se pourrait. Alors on la suit. Une infirmière, une tirelire, on entre chez Blackstone, et on ressort de l'autre côté.

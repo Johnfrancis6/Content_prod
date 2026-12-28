@@ -1,6 +1,6 @@
 {
  "video": "013-blackstone",
- "version": 6,
+ "version": 7,
  "locked": false,
  "sections": [
   {
@@ -82,13 +82,13 @@
        "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "Sad story? For every hundred dollars it looks after, Blackstone takes in about six times more than BlackRock.",
+       "text": "Sad story? Not really. On every hundred dollars, Blackstone takes in about six times what BlackRock does.",
        "facts": [
         "F009",
         "F010"
        ],
        "keywords": [],
-       "words": 18
+       "words": 17
       }
      ]
     },
@@ -1556,9 +1556,9 @@
   }
  ],
  "stats": {
-  "words": 1810,
+  "words": 1809,
   "dialogue_share": 0.006,
-  "est_duration_s": 697.25,
+  "est_duration_s": 696.875,
   "wpm_used": 160
  }
 }

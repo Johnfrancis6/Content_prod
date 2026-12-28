@@ -21,7 +21,7 @@
 
 NARRATOR (hook): This is BlackRock. It looks after fifteen and a half trillion dollars of other people's money [F001]. Nobody on Earth looks after more [F003].
 NARRATOR (tension): And this is Blackstone. It once owned half of BlackRock [F030], and let it go [F040]. Its boss calls that "a heroic mistake" [F041].
-NARRATOR (irony): Sad story? For every hundred dollars it looks after, Blackstone takes in about six times more than BlackRock [F009] [F010].
+NARRATOR (irony): Sad story? Not really. On every hundred dollars, Blackstone takes in about six times what BlackRock does [F009] [F010].
 
 ### B01.02 · The strange part
 > where: the pavement between the two towers, night, the light of the windows
