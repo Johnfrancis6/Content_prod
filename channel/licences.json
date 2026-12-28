@@ -3030,6 +3030,17 @@
    "licence": "CC0 1.0 (public domain dedication): commercial use, no attribution",
    "notes": "D-98 (agent finds ambiences and effects); licence field 'publicdomain/zero/1.0' read from the sound's own Freesound record (API) on 2026-12-27; HQ preview, Drive videos/012-nintendo/06_sound/new/FAN.mp3, sha256 114263c6f7cff264…",
    "video": "012-nintendo"
+  },
+  {
+   "id": "LIC-FS-0120",
+   "item": "'Computer keyboard typing close up' by khenshom (Freesound 565204), channel KEYBOARD: text written on a screen",
+   "kind": "sfx",
+   "source": "Freesound, uploaded by khenshom",
+   "url": "https://freesound.org/people/khenshom/sounds/565204",
+   "checked": "2026-12-28",
+   "status": "to_check",
+   "licence": "CC0 according to Openverse (2026-12-28); Openverse can be wrong",
+   "notes": "To read on the sound's own Freesound record before any publication: Freesound refused the API key on 2026-12-28 (403). HQ preview, Drive channel/sound_kit/v3/kb/KEYBOARD.mp3, sha256 eb9fd4e998a8a055…"
   }
  ]
 }

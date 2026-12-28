@@ -51,6 +51,13 @@ Franco: the sound editor (block D session 3) sets all effects, fine and harmonis
 4. Audible: pop-ins and contacts peak at −16 to −20 dBFS (not lower), then listen by measure: the effect must rise above the music and ambience at its place.
 5. The French track gets the same effects.
 
+## Clean effects and audible music (D-148, on trial until Franco has heard it)
+Use `effect()` and `music()` of `system/sound_v3/effects.py` in every final mix (they replace the cut of the file, the pitch by interpolation and the fixed music gain):
+- the attack is whole, the end is the sound's own (up to 1.8 times the length asked), a little room, five variants; `INSTEAD` swaps the weak files.
+- text written on a screen = `kb/KEYBOARD` (Drive `channel/sound_kit/v3/kb/`), for as long as the writing lasts, a different passage each time.
+- not one sound for everything: no effect over about 8 % of the cues (PAGE was 55 of 228 in 011, SUITCASE 30 of 191 in 012).
+- music at -24 LUFS per passage (voice at -16), +3 LU in the gaps, 4 dB dip at 2.2 kHz; effects 8 dB above it, peak at most -10 dBFS. `3_playful` gets the light and lively moments first, in Shorts too.
+
 ## Mix (measured on the test scene, 2026-12-14)
 - Ducking: voice activity from the voice stem (20 ms RMS > −45 dBFS); attack 0.15 s with look-ahead, release 0.6 s.
 - Target **−14 LUFS integrated, true peak ≤ −1 dBTP** (secondary sources; no official YouTube page found). Linear gain, then 4x-oversampled limiter.

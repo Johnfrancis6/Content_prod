@@ -69,6 +69,7 @@ Profile/back views, seated, lectern, run, jump, typing, signing, counting, hands
 ## Movement from 008 (D-125; example `src/review/Step1.tsx`, `R1-C`)
 - Bodies calm: no slide, no hop to show who speaks, no idle gesture. Breathing, blinks, looks, and the one action of the shot.
 - The camera carries the movement: one continuous move that follows the action, rather than a cut.
+- **Amended by D-148 (2026-12-28)**: the camera is not the only thing that moves. In 010–012 no comic symbol was used and most moods never changed within a shot. From now on, each shot with a character on screen over 2 s: he does or feels something the narration calls for (look, change of face, one gesture, recoil, lean, shrug), 0.2–0.5 s after its cause; the others look or answer, one after the other. About one comic symbol per 20–30 s, on a strong moment only. Not everyone at once, no loop, no gesture without a cause.
 - Objects never travel alone: someone carries, hands over, takes the weight (lean, small settle).
 - Replaces the "Faster" default above; gags stay for the funny moments.
 
