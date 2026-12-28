@@ -4,6 +4,15 @@
 - **Piste française** : [écouter](https://drive.google.com/file/d/1e9aHRcI5aZ-gadS-qPUnlQnR70wwvQcd/view) ; choix de prononciation : `04_audio/fr/changes_fr.md`
 - **Tout pour la mise en ligne** : [dossier 00_PUBLISH](https://drive.google.com/drive/folders/1p5MLgxLaJEVwUevxP5axAR_7bGOXV-9c) ; mode d'emploi : `07_publish/upload_guide.md`
 
+## Corrigé le 28 décembre, après ton visionnage
+Voix, textes, titres et durée n'ont pas changé.
+- **Personnages** : ils réagissent à ce qui est dit (recul, tête qui tombe, rire, haussement d'épaules, regard vers le voisin) et les groupes répondent l'un après l'autre. Une quinzaine de petits symboles sur tout le film. Rien d'ajouté sur la question du début ni sur la carte de visite ; un léger « non » de la tête sur sa phrase « jamais pensé à démissionner ».
+- **Musique** : bien plus présente sous la voix, sans creux ; `3_playful` en premier sur les moments légers.
+- **Effets** : attaque et fin naturelles ; clavier réel quand un texte s'écrit ; la valise passe de 30 usages à 3, aucun son au-dessus de 7 %.
+- **Foules** : bruits de foule retirés à 2:57, 4:19, 7:59 et 8:20 ; à 0:45, un petit « hourra » très bas, avec les amis qui lèvent les bras à l'image.
+- **Image** : l'étiquette « Millions sold » ne passe plus devant le visage d'Iwata (1:23).
+- À parcourir vite : [copie légère 720p](https://drive.google.com/file/d/1azuHpGZI_LvLNnSWR3hAkj1-7Or1CKrP/view)
+
 Film fait seul de A à V4 (D-143). Tu as validé le sujet et l'angle ; tu n'as encore relu ni le script, ni les voix, ni les titres. **À donner : une note de 1 à 5 et une phrase.**
 
 ## Titres et miniatures (choix délégués, tu peux changer)
@@ -40,7 +49,7 @@ L'émotion était à 2 sur la 011 : cette fois on suit une vraie personne, Sator
 
 ## Contrôles
 - Une image toutes les 2 s regardée sur tout le film, plus 38 images agrandies ; aucune image noire ni figée ; 217 plans, 24,6 par minute, aucun défaut au contrôle automatique.
-- -14,3 LUFS, crête -1,6 dBTP après encodage ; `4_tension` absente ; 238 effets placés (D-145), mesurés un par un contre la musique et relevés quand ils étaient masqués ; contrôle avant publication : 11 points sur 11.
+- -14,1 LUFS, crête -1,5 dBTP après encodage ; `4_tension` absente ; 258 effets, en général 8 dB au-dessus de la musique ; contrôle avant publication : 11 points sur 11.
 - Droits : que nos dessins, des boîtes simples avec le nom écrit dans notre police ; aucun personnage, logo, son ni image de Nintendo.
 - Décors 3D éclairés : non utilisés, tu n'as pas encore répondu sur l'essai.
 

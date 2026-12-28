@@ -1,23 +1,23 @@
 [
  {
   "path": "00_PUBLISH/012-nintendo_final.mp4",
-  "sha256": "239cce9c6ac79e04d03efe0d253a82492ed896313d61cef7768abdad6453f695",
+  "sha256": "a2931945bda466e7af1ce9269f0a4b9b2bd5b5769695c17bd31bc20e54eb8bd5",
   "drive_id": "1BSr9-lhsJXB3izKZDiHydOO6uZ6EVBBj",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "production"
  },
  {
   "path": "00_PUBLISH/audio_fr.m4a",
-  "sha256": "366ec7d7ee6ea9574d12a929b99ccfa25732b2a55b4097d24e3fac46ab5e6539",
+  "sha256": "a1a9db67f0644ef3cbb8cd328392065f407a0fe47acdbb3528bcbe7875dff392",
   "drive_id": "1e9aHRcI5aZ-gadS-qPUnlQnR70wwvQcd",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "production"
  },
  {
   "path": "00_PUBLISH/audio_fr.wav",
-  "sha256": "084fa9c3dd09a9e48f4582c91e67d2042d7c0709753fb0eba901017a062b7527",
+  "sha256": "dc9b7d7cd087407455ae84e86008dfcea556a9a6728768730b81238466edd80d",
   "drive_id": "1467g31zE8Gyw2shvB1uc26pVUuggjv3i",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "production"
  },
  {
@@ -684,5 +684,12 @@
   "drive_id": "1YgPS0WvDtZiGJesaiQEmmToOUB40cBUA",
   "added": "2026-12-27",
   "by": "research"
+ },
+ {
+  "path": "06_tests/012_v4_corrections_720p.mp4",
+  "sha256": "6a776643ef2dfe077ee97b1cf40c43ee55c89c6b2d340a74e598cc18eb1aadd7",
+  "drive_id": "1azuHpGZI_LvLNnSWR3hAkj1-7Or1CKrP",
+  "added": "2026-12-28",
+  "by": "production"
  }
 ]

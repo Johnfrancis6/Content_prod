@@ -2,9 +2,9 @@
  "voice_speech_lufs": -16.0,
  "master_gain_db": 2.0,
  "wav": {
-  "lufs_integrated": -14.3,
-  "lra_lu": 3.0,
-  "true_peak_dbtp": -1.7
+  "lufs_integrated": -14.1,
+  "lra_lu": 3.2,
+  "true_peak_dbtp": -1.5
  },
  "events": [
   {
@@ -19,7 +19,7 @@
    "sound": "6_energy",
    "layer": "music",
    "at": 0.0,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "RACE.1",
@@ -68,7 +68,7 @@
    "sound": "3_playful",
    "layer": "music",
    "at": 13.47,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "BIKEBELL.1",
@@ -92,8 +92,8 @@
    "rel_db": -17.0
   },
   {
-   "id": "PAGE.1",
-   "sound": "PAGE",
+   "id": "BILLS.1",
+   "sound": "BILLS",
    "layer": "sfx",
    "at": 26.78,
    "rel_db": -18.5
@@ -106,8 +106,15 @@
    "rel_db": -18.5
   },
   {
+   "id": "DRIP.1",
+   "sound": "DRIP",
+   "layer": "sfx",
+   "at": 28.08,
+   "rel_db": -18.5
+  },
+  {
    "id": "CLICK.1",
-   "sound": "CLICK",
+   "sound": "click",
    "layer": "sfx",
    "at": 34.25,
    "rel_db": -17.0
@@ -120,18 +127,18 @@
    "rel_db": -18.5
   },
   {
-   "id": "COURT.1",
-   "sound": "COURT",
+   "id": "ROOM.1",
+   "sound": "ROOM",
    "layer": "amb",
    "at": 36.41,
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL_ALT.1",
-   "sound": "3_playful_alt",
+   "id": "PLAYFUL.2",
+   "sound": "3_playful",
    "layer": "music",
    "at": 36.41,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "CALC.1",
@@ -152,7 +159,7 @@
    "sound": "CHEER",
    "layer": "sfx",
    "at": 45.43,
-   "rel_db": -22.5
+   "rel_db": -30.0
   },
   {
    "id": "CALC.3",
@@ -162,7 +169,7 @@
    "rel_db": -18.5
   },
   {
-   "id": "ROOM.1",
+   "id": "ROOM.2",
    "sound": "ROOM",
    "layer": "amb",
    "at": 51.12,
@@ -173,7 +180,7 @@
    "sound": "2_poised",
    "layer": "music",
    "at": 51.23,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "DOOR.1",
@@ -194,24 +201,31 @@
    "sound": "2_poised",
    "layer": "music",
    "at": 57.08,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "PAGE.2",
+   "id": "PAGE.1",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 59.64,
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.3",
+   "id": "PAGE.2",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 62.52,
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.4",
+   "id": "WHOOSH.2",
+   "sound": "WHOOSH",
+   "layer": "sfx",
+   "at": 63.37,
+   "rel_db": -19.5
+  },
+  {
+   "id": "PAGE.3",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 64.98,
@@ -225,6 +239,13 @@
    "rel_db": -17.0
   },
   {
+   "id": "STRETCHS.1",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 69.03,
+   "rel_db": -18.5
+  },
+  {
    "id": "STREET.1",
    "sound": "STREET",
    "layer": "amb",
@@ -232,11 +253,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL.2",
+   "id": "PLAYFUL.3",
    "sound": "3_playful",
    "layer": "music",
    "at": 72.43,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "STREET.2",
@@ -251,6 +272,13 @@
    "layer": "sfx",
    "at": 78.63,
    "rel_db": -17.0
+  },
+  {
+   "id": "WHOOSH.3",
+   "sound": "WHOOSH",
+   "layer": "sfx",
+   "at": 78.91,
+   "rel_db": -19.5
   },
   {
    "id": "STREET.3",
@@ -295,11 +323,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL.3",
+   "id": "PLAYFUL.4",
    "sound": "3_playful",
    "layer": "music",
    "at": 89.54,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "KEYS.1",
@@ -316,6 +344,13 @@
    "rel_db": -16.0
   },
   {
+   "id": "THUMP.1",
+   "sound": "THUMP",
+   "layer": "sfx",
+   "at": 95.06,
+   "rel_db": -19.5
+  },
+  {
    "id": "HAMMER.2",
    "sound": "HAMMER",
    "layer": "sfx",
@@ -323,8 +358,22 @@
    "rel_db": -16.0
   },
   {
-   "id": "CLICK.2",
-   "sound": "CLICK",
+   "id": "THUMP.2",
+   "sound": "THUMP",
+   "layer": "sfx",
+   "at": 96.98,
+   "rel_db": -19.5
+  },
+  {
+   "id": "THUMP.3",
+   "sound": "THUMP",
+   "layer": "sfx",
+   "at": 98.78,
+   "rel_db": -19.5
+  },
+  {
+   "id": "KEYS.2",
+   "sound": "KEYS",
    "layer": "sfx",
    "at": 102.23,
    "rel_db": -17.0
@@ -334,7 +383,7 @@
    "sound": "1_calm",
    "layer": "music",
    "at": 102.62,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "HAMMER.3",
@@ -342,6 +391,13 @@
    "layer": "sfx",
    "at": 102.78,
    "rel_db": -15.0
+  },
+  {
+   "id": "DING.1",
+   "sound": "ding",
+   "layer": "sfx",
+   "at": 103.84,
+   "rel_db": -18.5
   },
   {
    "id": "TRAIN.1",
@@ -376,10 +432,10 @@
    "sound": "2_poised",
    "layer": "music",
    "at": 110.76,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "PAGE.5",
+   "id": "PAGE.4",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 114.72,
@@ -393,7 +449,7 @@
    "rel_db": -21.5
   },
   {
-   "id": "WHOOSH.2",
+   "id": "WHOOSH.4",
    "sound": "WHOOSH",
    "layer": "sfx",
    "at": 122.38,
@@ -407,32 +463,39 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL_ALT.2",
-   "sound": "3_playful_alt",
+   "id": "PLAYFUL.5",
+   "sound": "3_playful",
    "layer": "music",
    "at": 124.5,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.2",
-   "sound": "SUITCASE",
+   "id": "PLATES.1",
+   "sound": "PLATES",
    "layer": "sfx",
    "at": 124.7,
    "rel_db": -18.5
   },
   {
    "id": "POP.1",
-   "sound": "POP",
+   "sound": "pop",
    "layer": "sfx",
    "at": 126.2,
    "rel_db": -18.5
   },
   {
-   "id": "CLICK.3",
-   "sound": "CLICK",
+   "id": "CLICK.2",
+   "sound": "click",
    "layer": "sfx",
    "at": 130.46,
    "rel_db": -17.0
+  },
+  {
+   "id": "WHOOSH.5",
+   "sound": "WHOOSH",
+   "layer": "sfx",
+   "at": 131.3,
+   "rel_db": -19.5
   },
   {
    "id": "COIN.3",
@@ -442,32 +505,32 @@
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.3",
-   "sound": "SUITCASE",
+   "id": "POP.2",
+   "sound": "pop",
    "layer": "sfx",
    "at": 132.16,
-   "rel_db": -19.5
+   "rel_db": -18.5
   },
   {
    "id": "POISED.4",
    "sound": "2_poised",
    "layer": "music",
    "at": 133.95,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.4",
-   "sound": "SUITCASE",
+   "id": "KEYBOARD.1",
+   "sound": "KEYBOARD",
    "layer": "sfx",
    "at": 134.45,
-   "rel_db": -19.5
+   "rel_db": -13.0
   },
   {
-   "id": "PLAYFUL.4",
+   "id": "PLAYFUL.6",
    "sound": "3_playful",
    "layer": "music",
    "at": 141.15,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "BIKE.3",
@@ -484,32 +547,32 @@
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.5",
-   "sound": "SUITCASE",
+   "id": "THUMP.4",
+   "sound": "THUMP",
    "layer": "sfx",
    "at": 147.26,
-   "rel_db": -20.5
+   "rel_db": -19.5
   },
   {
-   "id": "SUITCASE.6",
-   "sound": "SUITCASE",
+   "id": "THUMP.5",
+   "sound": "THUMP",
    "layer": "sfx",
    "at": 147.92,
-   "rel_db": -20.5
+   "rel_db": -19.5
   },
   {
-   "id": "SUITCASE.7",
-   "sound": "SUITCASE",
+   "id": "THUMP.6",
+   "sound": "THUMP",
    "layer": "sfx",
    "at": 148.4,
-   "rel_db": -20.5
+   "rel_db": -19.5
   },
   {
    "id": "POISED.5",
    "sound": "2_poised",
    "layer": "music",
    "at": 150.81,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "COIN.4",
@@ -519,22 +582,22 @@
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.8",
-   "sound": "SUITCASE",
+   "id": "POP.3",
+   "sound": "pop",
    "layer": "sfx",
    "at": 154.09,
    "rel_db": -18.5
   },
   {
-   "id": "POP.2",
-   "sound": "POP",
+   "id": "POP.4",
+   "sound": "pop",
    "layer": "sfx",
    "at": 154.77,
    "rel_db": -18.5
   },
   {
-   "id": "PING.1",
-   "sound": "PING",
+   "id": "DING.2",
+   "sound": "ding",
    "layer": "sfx",
    "at": 156.51,
    "rel_db": -18.5
@@ -547,28 +610,28 @@
    "rel_db": -20.5
   },
   {
-   "id": "CLICK.4",
-   "sound": "CLICK",
+   "id": "CLICK.3",
+   "sound": "click",
    "layer": "sfx",
    "at": 164.51,
    "rel_db": -17.0
   },
   {
-   "id": "POP.1",
+   "id": "POP.5",
    "sound": "pop",
    "layer": "sfx",
    "at": 166.04,
    "rel_db": -17.0
   },
   {
-   "id": "POP.2",
+   "id": "POP.6",
    "sound": "pop",
    "layer": "sfx",
    "at": 167.94,
    "rel_db": -17.0
   },
   {
-   "id": "CLICK.1",
+   "id": "CLICK.4",
    "sound": "click",
    "layer": "sfx",
    "at": 169.44,
@@ -587,6 +650,13 @@
    "layer": "sfx",
    "at": 171.22,
    "rel_db": -17.5
+  },
+  {
+   "id": "STRETCHS.2",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 173.74,
+   "rel_db": -18.5
   },
   {
    "id": "BIKEBELL.3",
@@ -614,18 +684,11 @@
    "sound": "1_calm",
    "layer": "music",
    "at": 176.44,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "HALL.2",
-   "sound": "HALL",
-   "layer": "sfx",
-   "at": 177.14,
-   "rel_db": -22.5
-  },
-  {
-   "id": "CLICK.5",
-   "sound": "CLICK",
+   "id": "SWITCH.1",
+   "sound": "SWITCH",
    "layer": "sfx",
    "at": 182.49,
    "rel_db": -18.5
@@ -638,7 +701,7 @@
    "rel_db": -18.5
   },
   {
-   "id": "STRETCHS.1",
+   "id": "STRETCHS.3",
    "sound": "STRETCHS",
    "layer": "sfx",
    "at": 187.11,
@@ -652,11 +715,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL_ALT.3",
-   "sound": "3_playful_alt",
+   "id": "PLAYFUL.7",
+   "sound": "3_playful",
    "layer": "music",
    "at": 188.93,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "RACEPASS.2",
@@ -673,22 +736,22 @@
    "rel_db": -17.5
   },
   {
-   "id": "POP.3",
-   "sound": "POP",
+   "id": "POP.7",
+   "sound": "pop",
    "layer": "sfx",
    "at": 194.29,
    "rel_db": -18.5
   },
   {
-   "id": "POP.4",
-   "sound": "POP",
+   "id": "POP.8",
+   "sound": "pop",
    "layer": "sfx",
    "at": 195.38,
    "rel_db": -18.5
   },
   {
-   "id": "POP.5",
-   "sound": "POP",
+   "id": "POP.9",
+   "sound": "pop",
    "layer": "sfx",
    "at": 196.53,
    "rel_db": -18.5
@@ -699,6 +762,13 @@
    "layer": "sfx",
    "at": 201.03,
    "rel_db": -17.5
+  },
+  {
+   "id": "SLIDE.2",
+   "sound": "SLIDE",
+   "layer": "sfx",
+   "at": 203.58,
+   "rel_db": -20.5
   },
   {
    "id": "NIGHT.1",
@@ -712,7 +782,7 @@
    "sound": "1_calm",
    "layer": "music",
    "at": 205.12,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "NIGHT.2",
@@ -722,15 +792,15 @@
    "rel_db": -24.5
   },
   {
-   "id": "FAN.1",
-   "sound": "FAN",
+   "id": "FANH.1",
+   "sound": "FANH",
    "layer": "sfx",
    "at": 211.8,
-   "rel_db": -20.5
+   "rel_db": -18.5
   },
   {
-   "id": "CLICK.6",
-   "sound": "CLICK",
+   "id": "SWITCH.2",
+   "sound": "SWITCH",
    "layer": "sfx",
    "at": 212.96,
    "rel_db": -18.5
@@ -743,8 +813,15 @@
    "rel_db": -22.5
   },
   {
-   "id": "CLICK.7",
-   "sound": "CLICK",
+   "id": "KETTLE.1",
+   "sound": "KETTLE",
+   "layer": "sfx",
+   "at": 217.38,
+   "rel_db": -19.5
+  },
+  {
+   "id": "SWITCH.3",
+   "sound": "SWITCH",
    "layer": "sfx",
    "at": 217.58,
    "rel_db": -18.5
@@ -757,49 +834,49 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL.5",
+   "id": "PLAYFUL.8",
    "sound": "3_playful",
    "layer": "music",
    "at": 219.61,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "POP.6",
-   "sound": "POP",
+   "id": "POP.10",
+   "sound": "pop",
    "layer": "sfx",
    "at": 221.19,
    "rel_db": -18.5
   },
   {
-   "id": "WHOOSH.3",
+   "id": "WHOOSH.6",
    "sound": "WHOOSH",
    "layer": "sfx",
    "at": 224.01,
    "rel_db": -18.5
   },
   {
-   "id": "WHOOSH.4",
+   "id": "WHOOSH.7",
    "sound": "WHOOSH",
    "layer": "sfx",
    "at": 225.71,
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.6",
+   "id": "PAGE.5",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 226.65,
    "rel_db": -18.5
   },
   {
-   "id": "STAMPEDE.1",
-   "sound": "STAMPEDE",
+   "id": "SCRATCH.1",
+   "sound": "SCRATCH",
    "layer": "sfx",
    "at": 227.87,
-   "rel_db": -24.5
+   "rel_db": -20.5
   },
   {
-   "id": "WHOOSH.5",
+   "id": "WHOOSH.8",
    "sound": "WHOOSH",
    "layer": "sfx",
    "at": 228.27,
@@ -820,11 +897,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "POISED.6",
-   "sound": "2_poised",
+   "id": "PLAYFUL_ALT.1",
+   "sound": "3_playful_alt",
    "layer": "music",
    "at": 231.34,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "RACE.4",
@@ -834,24 +911,31 @@
    "rel_db": -18.5
   },
   {
-   "id": "BILLS.1",
+   "id": "BILLS.2",
    "sound": "BILLS",
    "layer": "sfx",
    "at": 238.8,
    "rel_db": -18.5
   },
   {
-   "id": "BILLS.2",
+   "id": "BILLS.3",
    "sound": "BILLS",
    "layer": "sfx",
    "at": 239.84,
    "rel_db": -18.5
   },
   {
-   "id": "BILLS.3",
+   "id": "BILLS.4",
    "sound": "BILLS",
    "layer": "sfx",
    "at": 242.85,
+   "rel_db": -18.5
+  },
+  {
+   "id": "LID.1",
+   "sound": "LID",
+   "layer": "sfx",
+   "at": 245.21,
    "rel_db": -18.5
   },
   {
@@ -862,18 +946,25 @@
    "rel_db": -18.5
   },
   {
+   "id": "DRIP.2",
+   "sound": "DRIP",
+   "layer": "sfx",
+   "at": 245.56,
+   "rel_db": -18.5
+  },
+  {
    "id": "ENERGY.2",
    "sound": "6_energy",
    "layer": "music",
    "at": 247.22,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.9",
-   "sound": "SUITCASE",
+   "id": "TILL.2",
+   "sound": "TILL",
    "layer": "sfx",
    "at": 248.56,
-   "rel_db": -19.5
+   "rel_db": -18.5
   },
   {
    "id": "COIN.5",
@@ -904,18 +995,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "CLICK.8",
-   "sound": "CLICK",
+   "id": "STAMP.1",
+   "sound": "STAMP",
    "layer": "sfx",
    "at": 258.08,
-   "rel_db": -17.0
-  },
-  {
-   "id": "FAIR.2",
-   "sound": "FAIR",
-   "layer": "sfx",
-   "at": 258.78,
-   "rel_db": -21.5
+   "rel_db": -18.5
   },
   {
    "id": "BIKEBELL.6",
@@ -925,35 +1009,35 @@
    "rel_db": -18.5
   },
   {
-   "id": "PLAYFUL_ALT.4",
-   "sound": "3_playful_alt",
+   "id": "PLAYFUL.9",
+   "sound": "3_playful",
    "layer": "music",
    "at": 260.18,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "PAGE.7",
-   "sound": "PAGE",
+   "id": "ZIP.2",
+   "sound": "ZIP",
    "layer": "sfx",
    "at": 264.19,
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.8",
-   "sound": "PAGE",
+   "id": "ZIP.3",
+   "sound": "ZIP",
    "layer": "sfx",
    "at": 264.85,
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.9",
-   "sound": "PAGE",
+   "id": "ZIP.4",
+   "sound": "ZIP",
    "layer": "sfx",
    "at": 265.69,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.10",
+   "id": "SUITCASE.2",
    "sound": "SUITCASE",
    "layer": "sfx",
    "at": 266.64,
@@ -967,53 +1051,67 @@
    "rel_db": -17.0
   },
   {
-   "id": "FAIR.3",
-   "sound": "FAIR",
+   "id": "BIRDS.2",
+   "sound": "BIRDS",
    "layer": "amb",
    "at": 270.44,
    "rel_db": -26.0
   },
   {
-   "id": "POISED.7",
+   "id": "POISED.6",
    "sound": "2_poised",
    "layer": "music",
    "at": 270.64,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SCRATCH.1",
+   "id": "SCRATCH.2",
    "sound": "SCRATCH",
    "layer": "sfx",
    "at": 271.86,
    "rel_db": -18.5
   },
   {
-   "id": "SCRATCH.2",
+   "id": "SCRATCH.3",
    "sound": "SCRATCH",
    "layer": "sfx",
    "at": 277.02,
    "rel_db": -18.5
   },
   {
-   "id": "SCRATCH.3",
+   "id": "BLIPS.1",
+   "sound": "blips",
+   "layer": "sfx",
+   "at": 280.48,
+   "rel_db": -18.5
+  },
+  {
+   "id": "SCRATCH.4",
    "sound": "SCRATCH",
    "layer": "sfx",
    "at": 283.06,
    "rel_db": -18.5
   },
   {
-   "id": "PLAYFUL.6",
+   "id": "PLAYFUL.10",
    "sound": "3_playful",
    "layer": "music",
    "at": 283.72,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "PING.2",
-   "sound": "PING",
+   "id": "DING.3",
+   "sound": "ding",
    "layer": "sfx",
    "at": 283.72,
    "rel_db": -18.5
+  },
+  {
+   "id": "WHOOSH.9",
+   "sound": "WHOOSH",
+   "layer": "sfx",
+   "at": 283.77,
+   "rel_db": -19.5
   },
   {
    "id": "BIKEBELL.8",
@@ -1023,21 +1121,21 @@
    "rel_db": -17.0
   },
   {
-   "id": "POP.7",
-   "sound": "POP",
+   "id": "POP.11",
+   "sound": "pop",
    "layer": "sfx",
    "at": 287.05,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.11",
-   "sound": "SUITCASE",
+   "id": "STAMP.2",
+   "sound": "STAMP",
    "layer": "sfx",
    "at": 289.49,
    "rel_db": -18.5
   },
   {
-   "id": "BIRDS.2",
+   "id": "BIRDS.3",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 293.36,
@@ -1048,25 +1146,25 @@
    "sound": "6_energy",
    "layer": "music",
    "at": 293.46,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.12",
-   "sound": "SUITCASE",
+   "id": "KEYS.3",
+   "sound": "KEYS",
    "layer": "sfx",
    "at": 293.76,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.13",
-   "sound": "SUITCASE",
+   "id": "THUMP.7",
+   "sound": "THUMP",
    "layer": "sfx",
    "at": 294.86,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.14",
-   "sound": "SUITCASE",
+   "id": "PAGE.6",
+   "sound": "PAGE",
    "layer": "sfx",
    "at": 295.98,
    "rel_db": -18.5
@@ -1079,14 +1177,14 @@
    "rel_db": -21.5
   },
   {
-   "id": "POP.3",
+   "id": "POP.12",
    "sound": "pop",
    "layer": "sfx",
    "at": 299.95,
    "rel_db": -17.0
   },
   {
-   "id": "CLICK.2",
+   "id": "CLICK.5",
    "sound": "click",
    "layer": "sfx",
    "at": 301.1,
@@ -1100,7 +1198,7 @@
    "rel_db": -17.0
   },
   {
-   "id": "BLIPS.1",
+   "id": "BLIPS.2",
    "sound": "blips",
    "layer": "sfx",
    "at": 302.45,
@@ -1121,11 +1219,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL_ALT.5",
+   "id": "PLAYFUL_ALT.2",
    "sound": "3_playful_alt",
    "layer": "music",
    "at": 309.1,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "RAIN.2",
@@ -1135,21 +1233,21 @@
    "rel_db": -23.5
   },
   {
-   "id": "PAGE.10",
+   "id": "PAGE.7",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 309.7,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.15",
-   "sound": "SUITCASE",
+   "id": "LID.2",
+   "sound": "LID",
    "layer": "sfx",
    "at": 312.86,
    "rel_db": -18.5
   },
   {
-   "id": "SLIDE.2",
+   "id": "SLIDE.3",
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 317.44,
@@ -1163,50 +1261,64 @@
    "rel_db": -23.5
   },
   {
-   "id": "SLIDE.3",
+   "id": "BLIPS.3",
+   "sound": "blips",
+   "layer": "sfx",
+   "at": 320.18,
+   "rel_db": -18.5
+  },
+  {
+   "id": "SLIDE.4",
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 321.56,
    "rel_db": -20.5
   },
   {
-   "id": "SLIDE.4",
+   "id": "SLIDE.5",
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 322.28,
    "rel_db": -20.5
   },
   {
-   "id": "POISED.8",
+   "id": "POISED.7",
    "sound": "2_poised",
    "layer": "music",
    "at": 324.18,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.16",
-   "sound": "SUITCASE",
+   "id": "STAMP.3",
+   "sound": "STAMP",
    "layer": "sfx",
    "at": 326.58,
-   "rel_db": -16.5
-  },
-  {
-   "id": "SUITCASE.17",
-   "sound": "SUITCASE",
-   "layer": "sfx",
-   "at": 329.06,
    "rel_db": -19.5
   },
   {
-   "id": "PAGE.11",
+   "id": "SLIDE.6",
+   "sound": "SLIDE",
+   "layer": "sfx",
+   "at": 329.06,
+   "rel_db": -18.5
+  },
+  {
+   "id": "PAGE.8",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 332.54,
    "rel_db": -18.5
   },
   {
-   "id": "BILLS.4",
+   "id": "BILLS.5",
    "sound": "BILLS",
+   "layer": "sfx",
+   "at": 333.14,
+   "rel_db": -18.5
+  },
+  {
+   "id": "DRIP.3",
+   "sound": "DRIP",
    "layer": "sfx",
    "at": 333.14,
    "rel_db": -18.5
@@ -1226,8 +1338,8 @@
    "rel_db": -17.0
   },
   {
-   "id": "HALL.3",
-   "sound": "HALL",
+   "id": "ROOM.3",
+   "sound": "ROOM",
    "layer": "amb",
    "at": 338.59,
    "rel_db": -26.0
@@ -1251,7 +1363,7 @@
    "sound": "1_calm",
    "layer": "music",
    "at": 344.44,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "STEPS.5",
@@ -1261,56 +1373,56 @@
    "rel_db": -18.5
   },
   {
-   "id": "SWITCH.1",
+   "id": "SWITCH.4",
    "sound": "SWITCH",
    "layer": "sfx",
    "at": 350.76,
    "rel_db": -21.5
   },
   {
-   "id": "ROOM.2",
+   "id": "ROOM.4",
    "sound": "ROOM",
    "layer": "amb",
    "at": 353.46,
    "rel_db": -26.0
   },
   {
-   "id": "POISED.9",
+   "id": "POISED.8",
    "sound": "2_poised",
    "layer": "music",
    "at": 353.66,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.18",
-   "sound": "SUITCASE",
+   "id": "KEYBOARD.2",
+   "sound": "KEYBOARD",
    "layer": "sfx",
    "at": 355.69,
-   "rel_db": -18.5
+   "rel_db": -13.0
   },
   {
-   "id": "SUITCASE.19",
-   "sound": "SUITCASE",
+   "id": "KEYBOARD.3",
+   "sound": "KEYBOARD",
    "layer": "sfx",
    "at": 356.33,
-   "rel_db": -18.5
+   "rel_db": -13.0
   },
   {
-   "id": "SUITCASE.20",
-   "sound": "SUITCASE",
+   "id": "KEYBOARD.4",
+   "sound": "KEYBOARD",
    "layer": "sfx",
    "at": 357.44,
-   "rel_db": -18.5
+   "rel_db": -13.0
   },
   {
-   "id": "PAGE.12",
+   "id": "PAGE.9",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 359.44,
    "rel_db": -18.5
   },
   {
-   "id": "SLIDE.5",
+   "id": "SLIDE.7",
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 360.03,
@@ -1324,14 +1436,14 @@
    "rel_db": -18.5
   },
   {
-   "id": "POISED.10",
+   "id": "POISED.9",
    "sound": "2_poised",
    "layer": "music",
    "at": 374.78,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.21",
+   "id": "SUITCASE.3",
    "sound": "SUITCASE",
    "layer": "sfx",
    "at": 378.44,
@@ -1352,18 +1464,25 @@
    "rel_db": -17.0
   },
   {
+   "id": "STRETCHS.4",
+   "sound": "STRETCHS",
+   "layer": "sfx",
+   "at": 384.29,
+   "rel_db": -18.5
+  },
+  {
    "id": "CALM.5",
    "sound": "1_calm",
    "layer": "music",
    "at": 384.86,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SUITCASE.22",
-   "sound": "SUITCASE",
+   "id": "KEYBOARD.5",
+   "sound": "KEYBOARD",
    "layer": "sfx",
    "at": 385.21,
-   "rel_db": -19.5
+   "rel_db": -13.0
   },
   {
    "id": "SCISSORS.5",
@@ -1373,14 +1492,14 @@
    "rel_db": -17.0
   },
   {
-   "id": "ROOM.3",
+   "id": "ROOM.5",
    "sound": "ROOM",
    "layer": "amb",
    "at": 391.25,
    "rel_db": -26.0
   },
   {
-   "id": "SWITCH.2",
+   "id": "SWITCH.5",
    "sound": "SWITCH",
    "layer": "sfx",
    "at": 391.35,
@@ -1394,7 +1513,7 @@
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.13",
+   "id": "PAGE.10",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 404.05,
@@ -1415,11 +1534,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "POISED.11",
+   "id": "POISED.10",
    "sound": "2_poised",
    "layer": "music",
    "at": 407.13,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "NIGHT.4",
@@ -1436,21 +1555,21 @@
    "rel_db": -21.5
   },
   {
-   "id": "SUITCASE.23",
-   "sound": "SUITCASE",
+   "id": "METALDROP.1",
+   "sound": "METALDROP",
    "layer": "sfx",
    "at": 411.91,
-   "rel_db": -19.5
+   "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.24",
-   "sound": "SUITCASE",
+   "id": "METALDROP.2",
+   "sound": "METALDROP",
    "layer": "sfx",
    "at": 412.25,
-   "rel_db": -19.5
+   "rel_db": -18.5
   },
   {
-   "id": "WHOOSH.6",
+   "id": "WHOOSH.10",
    "sound": "WHOOSH",
    "layer": "sfx",
    "at": 416.81,
@@ -1464,8 +1583,8 @@
    "rel_db": -18.5
   },
   {
-   "id": "CLICK.9",
-   "sound": "CLICK",
+   "id": "CLICK.6",
+   "sound": "click",
    "layer": "sfx",
    "at": 420.0,
    "rel_db": -13.0
@@ -1475,10 +1594,10 @@
    "sound": "1_calm",
    "layer": "music",
    "at": 420.56,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "SLIDE.6",
+   "id": "SLIDE.8",
    "sound": "SLIDE",
    "layer": "sfx",
    "at": 420.64,
@@ -1492,21 +1611,21 @@
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.14",
+   "id": "PAGE.11",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 428.5,
    "rel_db": -18.5
   },
   {
-   "id": "PAGE.15",
+   "id": "PAGE.12",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 440.53,
    "rel_db": -18.5
   },
   {
-   "id": "BIRDS.3",
+   "id": "BIRDS.4",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 441.13,
@@ -1517,32 +1636,32 @@
    "sound": "6_energy",
    "layer": "music",
    "at": 441.33,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "ZIP.2",
+   "id": "ZIP.5",
    "sound": "ZIP",
    "layer": "sfx",
    "at": 442.39,
    "rel_db": -17.0
   },
   {
-   "id": "SUITCASE.25",
-   "sound": "SUITCASE",
+   "id": "KEYS.4",
+   "sound": "KEYS",
    "layer": "sfx",
    "at": 445.19,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.26",
-   "sound": "SUITCASE",
+   "id": "THUMP.8",
+   "sound": "THUMP",
    "layer": "sfx",
    "at": 449.05,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.27",
-   "sound": "SUITCASE",
+   "id": "PAGE.13",
+   "sound": "PAGE",
    "layer": "sfx",
    "at": 452.11,
    "rel_db": -18.5
@@ -1555,8 +1674,8 @@
    "rel_db": -26.0
   },
   {
-   "id": "CLICK.10",
-   "sound": "CLICK",
+   "id": "CLICK.7",
+   "sound": "click",
    "layer": "sfx",
    "at": 454.54,
    "rel_db": -17.0
@@ -1590,11 +1709,11 @@
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL.7",
+   "id": "PLAYFUL.11",
    "sound": "3_playful",
    "layer": "music",
    "at": 462.67,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "CITYN.3",
@@ -1604,18 +1723,18 @@
    "rel_db": -22.5
   },
   {
-   "id": "SUITCASE.28",
-   "sound": "SUITCASE",
+   "id": "RATCHET.2",
+   "sound": "RATCHET",
    "layer": "sfx",
    "at": 464.91,
    "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.29",
-   "sound": "SUITCASE",
+   "id": "KEYBOARD.6",
+   "sound": "KEYBOARD",
    "layer": "sfx",
    "at": 466.07,
-   "rel_db": -19.5
+   "rel_db": -13.0
   },
   {
    "id": "MOTOR.1",
@@ -1625,15 +1744,15 @@
    "rel_db": -19.0
   },
   {
-   "id": "PAGE.16",
-   "sound": "PAGE",
+   "id": "WHOOSH.11",
+   "sound": "WHOOSH",
    "layer": "sfx",
    "at": 470.11,
-   "rel_db": -16.5
+   "rel_db": -18.5
   },
   {
-   "id": "SUITCASE.30",
-   "sound": "SUITCASE",
+   "id": "SWITCH.6",
+   "sound": "SWITCH",
    "layer": "sfx",
    "at": 472.27,
    "rel_db": -18.5
@@ -1643,7 +1762,7 @@
    "sound": "6_energy",
    "layer": "music",
    "at": 473.98,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
    "id": "RACE.5",
@@ -1653,91 +1772,91 @@
    "rel_db": -18.5
   },
   {
-   "id": "WALKCROWD.1",
-   "sound": "WALKCROWD",
+   "id": "WHOOSH.12",
+   "sound": "WHOOSH",
    "layer": "sfx",
-   "at": 478.91,
-   "rel_db": -22.5
+   "at": 478.96,
+   "rel_db": -19.5
   },
   {
-   "id": "PAGE.17",
-   "sound": "PAGE",
+   "id": "BLIPS.4",
+   "sound": "blips",
+   "layer": "sfx",
+   "at": 480.75,
+   "rel_db": -18.5
+  },
+  {
+   "id": "WHOOSH.13",
+   "sound": "WHOOSH",
    "layer": "sfx",
    "at": 482.9,
-   "rel_db": -16.5
+   "rel_db": -18.5
   },
   {
-   "id": "BIRDS.4",
+   "id": "BIRDS.5",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 484.02,
    "rel_db": -26.0
   },
   {
-   "id": "POISED.12",
+   "id": "POISED.11",
    "sound": "2_poised",
    "layer": "music",
    "at": 484.22,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "CLICK.11",
-   "sound": "CLICK",
+   "id": "BIKE.7",
+   "sound": "BIKE",
    "layer": "sfx",
    "at": 487.16,
    "rel_db": -18.5
   },
   {
-   "id": "CLICK.12",
-   "sound": "CLICK",
+   "id": "KEYS.5",
+   "sound": "KEYS",
    "layer": "sfx",
    "at": 489.16,
    "rel_db": -18.5
   },
   {
-   "id": "CLICK.13",
-   "sound": "CLICK",
+   "id": "RATCHET.3",
+   "sound": "RATCHET",
    "layer": "sfx",
    "at": 491.54,
    "rel_db": -18.5
   },
   {
-   "id": "CLICK.14",
-   "sound": "CLICK",
+   "id": "CLICK.8",
+   "sound": "click",
    "layer": "sfx",
    "at": 493.76,
    "rel_db": -18.5
   },
   {
-   "id": "STRETCHS.2",
+   "id": "STRETCHS.5",
    "sound": "STRETCHS",
    "layer": "sfx",
    "at": 496.16,
    "rel_db": -17.0
   },
   {
-   "id": "HALL.4",
+   "id": "HALL.2",
    "sound": "HALL",
    "layer": "amb",
    "at": 499.83,
    "rel_db": -26.0
   },
   {
-   "id": "HALL.5",
-   "sound": "HALL",
-   "layer": "sfx",
-   "at": 499.93,
-   "rel_db": -24.5
-  },
-  {
    "id": "CALM.7",
    "sound": "1_calm",
    "layer": "music",
    "at": 500.03,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "PAGE.18",
+   "id": "PAGE.14",
    "sound": "PAGE",
    "layer": "sfx",
    "at": 504.09,
@@ -1751,42 +1870,42 @@
    "rel_db": -18.5
   },
   {
-   "id": "BIRDS.5",
+   "id": "BIRDS.6",
    "sound": "BIRDS",
    "layer": "amb",
    "at": 514.06,
    "rel_db": -26.0
   },
   {
-   "id": "PLAYFUL.8",
+   "id": "PLAYFUL.12",
    "sound": "3_playful",
    "layer": "music",
    "at": 514.26,
-   "rel_db": -16.0
+   "rel_db": -8.0
   },
   {
-   "id": "BIRDS.6",
+   "id": "BIRDS.7",
    "sound": "BIRDS",
    "layer": "sfx",
    "at": 514.26,
    "rel_db": -22.5
   },
   {
-   "id": "DING.1",
+   "id": "DING.4",
    "sound": "ding",
    "layer": "sfx",
    "at": 518.52,
    "rel_db": -17.0
   },
   {
-   "id": "CLICK.3",
+   "id": "CLICK.9",
    "sound": "click",
    "layer": "sfx",
    "at": 518.78,
    "rel_db": -17.0
   },
   {
-   "id": "POP.4",
+   "id": "POP.13",
    "sound": "pop",
    "layer": "sfx",
    "at": 518.87,
@@ -1800,7 +1919,7 @@
    "rel_db": -17.0
   },
   {
-   "id": "PLATES.1",
+   "id": "PLATES.2",
    "sound": "PLATES",
    "layer": "sfx",
    "at": 520.32,
@@ -1809,7 +1928,7 @@
  ],
  "mp4": {
   "file": "00_PUBLISH/012-nintendo_final.mp4",
-  "lufs_integrated": -14.3,
-  "true_peak_dbtp": -1.6
+  "lufs_integrated": -14.1,
+  "true_peak_dbtp": -1.5
  }
 }
