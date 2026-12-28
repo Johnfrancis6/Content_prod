@@ -224,11 +224,18 @@
   "by": "research, SRC33"
  },
  {
+  "path": "06_tests/011_film_720p_d149.mp4",
+  "sha256": "edec5cfbbfcbc98108c958625b81c40ed8c6eca13d8126332cb4c52fd41d1496",
+  "drive_id": "1_EWPrWWage9Um4FTO81N0jWt6I_dTObT",
+  "added": "2026-12-28",
+  "by": "a011.mjs and final_mix.py"
+ },
+ {
   "path": "06_tests/011_pilot_reactions_avant_apres.mp4",
   "sha256": "caf733a36682b9701492f2c762bddca6d12791530bb46078a9ae9e3720e1b57d",
   "drive_id": "1GTeuAnlvfPN57K6UQR90wtfekqt1h-Ec",
   "added": "2026-12-27",
-  "by": "final_mix.py"
+  "by": "a011.mjs and final_mix.py"
  },
  {
   "path": "04_audio/voice.mp3",
@@ -253,23 +260,23 @@
  },
  {
   "path": "00_PUBLISH/011-china-nvidia_final.mp4",
-  "sha256": "ffc81dd1e89660f7ac9e5de1fee212c6fa1dafd51ef833f0d6feba0580234cdc",
+  "sha256": "4dd1cb6e5d2b3df1e1c962e82fa677577d8f7e9d891827dd7779ce6339fba901",
   "drive_id": "1a9TWkqIUkJdFNs3E9i1L3_H56hFzKjtW",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/audio_fr.m4a",
-  "sha256": "fe14f64d62bb3f850550ac4461085d5651b8b36984b68fe95728cc5e8a518f1c",
+  "sha256": "f4abf7913358a4615c51a781b933c05fdedbb2e2298de86b369cb1bb0a87e37d",
   "drive_id": "1w-XIbhpfkD788jq7K5kH7CdB74ECy4KW",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final files"
  },
  {
   "path": "00_PUBLISH/audio_fr.wav",
-  "sha256": "eb045ceaff092dcacb655b24552365b6d5aafc3e1ec079240f46a8bda6204dae",
+  "sha256": "13967405b479c434de7b0f759100a2091fd6be05e27a6b24e21c72225db34851",
   "drive_id": "1cZOS8rcZP_Pbc07eLTNVf7u4RUEXW1Mt",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final files"
  },
  {
@@ -407,9 +414,9 @@
  },
  {
   "path": "06_sound/final_en.wav",
-  "sha256": "bec5d8ff3f135451857cbcb07d420a440e9e273226f3c2e89ae0b2f6a9a19103",
+  "sha256": "8b5d1e01ce8bf09da4ee0d142c50ee0c2de18d9ad176d13b9e51b9c9fcb24af5",
   "drive_id": "1XOYb3ovkQchA-dXLkNhsJTkVGFjOJeMa",
-  "added": "2026-12-27",
+  "added": "2026-12-28",
   "by": "final_mix.py"
  },
  {

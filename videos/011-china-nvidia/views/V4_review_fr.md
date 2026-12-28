@@ -1,6 +1,7 @@
 # 011-china-nvidia · V4 : la vidéo finale, à noter
 
 - **Vidéo finale** (11 min 28 s, 1080p, anglais) : [voir sur Drive](https://drive.google.com/file/d/1a9TWkqIUkJdFNs3E9i1L3_H56hFzKjtW/view)
+- **Copie légère** (720p, même son) : [voir sur Drive](https://drive.google.com/file/d/1_EWPrWWage9Um4FTO81N0jWt6I_dTObT/view)
 - **Piste française** : [écouter](https://drive.google.com/file/d/1w-XIbhpfkD788jq7K5kH7CdB74ECy4KW/view) ; choix de prononciation : `04_audio/fr/changes_fr.md`
 - **Tout pour la mise en ligne** : [dossier 00_PUBLISH](https://drive.google.com/drive/folders/13ahrlPPxkGrVbhxu69MBzEmliWjBHHrj) ; mode d'emploi : `07_publish/upload_guide.md`
 
@@ -13,7 +14,11 @@ Film fait seul de A à V4 (D-143) : tu n'as encore rien relu, ni le script, ni l
 
 Mises à jour après la première livraison : NVIDIA et HUAWEI sont maintenant écrits sur les miniatures, comme tu l'avais demandé pour la 008. Les versions sans nom restent dans Drive `07_publish/thumbnails/` (`thumb_N1`, `N3`, `N5`).
 
-Ta remarque sur les sons (27 décembre) est appliquée : 228 effets au lieu de 144, en anglais et en français. Les passages de plus de 6 secondes sans effet passent de 44 à 10 ; rien de nouveau n'apparaît dans ceux qui restent. L'image n'a pas changé.
+**Corrections du 28 décembre (D-149), sur tout le film :**
+- **Personnages** : ils réagissent à ce qui se dit, l'un après l'autre, comme dans le pilote que tu as validé. Un symbole comique toutes les 35 s environ, sur les moments forts. Voix, textes, minutage et accroche n'ont pas changé.
+- **Musique** : plus forte et égale d'un passage à l'autre ; la joyeuse passe en premier sur les moments légers.
+- **Effets** : débuts et fins naturels, plus de variété (le bruit de papier passe de 55 à 13), clavier audible quand un chiffre écrit est le sujet du plan.
+- **Foule** : retirée à 4:31, presque inaudible à 2:22 et 9:48.
 
 ## Notes du juge (il a lu, il n'a ni vu ni entendu)
 | | Accroche | Clarté | Rythme | Émotion | Fin |
@@ -40,7 +45,7 @@ Ta remarque sur les sons (27 décembre) est appliquée : 228 effets au lieu de 1
 
 ## Contrôles
 - Une image toutes les 2 s regardée sur tout le film ; aucune image noire ni figée ; 223 plans, 19,5 par minute, aucun défaut au contrôle automatique.
-- -14,3 LUFS, crête -1,6 dBTP après encodage ; `4_tension` absente ; contrôle avant publication : 11 points sur 11.
+- -14,2 LUFS, crête -1,5 dBTP après encodage ; `4_tension` absente ; contrôle avant publication : 11 points sur 11.
 - Voix vérifiées par transcription automatique : **personne n'a encore écouté le film en entier**.
 - Comparaison avec la 009 par un relecteur neuf : mieux sur les plans longs ou vides, mieux aussi sur la lumière, mais inégal.
 

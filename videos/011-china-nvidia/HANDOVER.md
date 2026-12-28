@@ -7,4 +7,4 @@
 - The day he publishes: news again (US chip law: passed, no signing found on 27 December); 007 must be online first (the film shows "our ASML film" at 7:00).
 - Thumbnails: series R (company names on plates) replaced series N in `00_PUBLISH/`, same file names; N kept in `07_publish/thumbnails/` on Drive.
 - Sound corrected for D-145 (2026-12-27): cues in `system/remotion/src/v011/cues.ts`, 144 to 228, details in `06_sound/README.md`; new EN and FR mixes, same picture stream (md5 equal). Still at V4.
-- D-148 pilot (2026-12-28): characters react, 1:24.6 to 1:53.6 only, `06_tests/011_pilot_reactions_avant_apres.mp4` on Drive. **The scene code is now ahead of the film in `00_PUBLISH` for that passage.** Rest of the film waits for Franco's OK; no remix yet; V4 open, no score.
+- Correction round D-149 (2026-12-28, Franco approved the pilot): the acting of the pilot on the whole film (`lib.tsx` `Person`: lean, recoil, nod, no, symbol), new EN and FR mixes (`06_sound/README.md`), film replaced in `00_PUBLISH`, light copy in `06_tests/`. Same voice, texts, timing, hook. No score yet.
