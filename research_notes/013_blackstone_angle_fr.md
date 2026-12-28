@@ -1,4 +1,4 @@
-# 013 Blackstone : angle proposé (28/12/2026, pas encore validé)
+# 013 Blackstone : angle validé par Franco le 28/12/2026 (D-151)
 
 **Angle** : Blackstone a vendu BlackRock. En 1994, son unité de titres hypothécaires (23 Md$ gérés) part chez PNC pour 240 M$. Aujourd'hui BlackRock gère 15,5 billions de dollars, environ 11 fois Blackstone (près de 1,4 billion). Schwarzman : « a heroic mistake ». Comment rate-t-on BlackRock et devient-on quand même un géant, présent jusque dans un loyer ou un hôtel ?
 
