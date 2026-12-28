@@ -10,11 +10,11 @@ Niveaux conseillés, relatifs à la voix : musique et ambiance en LU, effets en 
 |---|---|---|---|---|---|---|---|
 | **CITYN** | 0,0–610,8 s | S01 | place | cityn (×2) | 15.3 s | -26.0 LU | `CITYN.wav` |
 | **ENERGY** | 0,0–537,4 s | S01 | story turn | energy (×5) | 13.5 s | -8.0 LU | `ENERGY.wav` |
-| **SWITCH** | 0,2–585,5 s | S01 | windows | windows (×21) | 0.3 s | -18.5 dB | `SWITCH.wav` |
+| **SWITCH** | 0,2–541,6 s | S01 | windows | windows (×17) | 0.3 s | -18.5 dB | `SWITCH.wav` |
 | **POP** | 2,2–616,8 s | S01 | plate | plate (×16) | 0.3 s | -18.5 dB | `POP.wav` |
 | **STEPS** | 4,6–611,6 s | S01 | crowd looks up | crowd looks up (×5) | 0.6 s | -21.5 dB | `STEPS.wav` |
 | **BREAKER** | 8,2–398,9 s | S01 | neon on | neon on (×2) | 0.6 s | -20.5 dB | `BREAKER.wav` |
-| **PAGE** | 11,4–598,2 s | S01 | paper lands | paper lands (×15) | 0.4 s | -18.5 dB | `PAGE.wav` |
+| **PAGE** | 11,4–598,2 s | S01 | paper lands | paper lands (×19) | 0.4 s | -18.5 dB | `PAGE.wav` |
 | **ZIP** | 13,9–553,0 s | S01 | blind | blind (×3) | 1.0 s | -17.0 dB | `ZIP.wav` |
 | **NIGHT** | 15,3–349,1 s | S01 | place | night (×3) | 14.5 s | -26.0 LU | `NIGHT.wav` |
 | **PLAYFUL** | 15,4–626,6 s | S01 | story turn | playful (×15) | 10.5 s | -8.0 LU | `PLAYFUL.wav` |

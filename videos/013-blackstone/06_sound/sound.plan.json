@@ -1156,29 +1156,29 @@
    "place": "S02"
   },
   {
-   "id": "SWITCH.2",
+   "id": "PAGE.7",
    "layer": "sfx",
-   "sound": "SWITCH",
+   "sound": "PAGE",
    "at": 127.32,
-   "end": 127.62,
+   "end": 127.72,
    "rel": -19.5,
    "action": "name tags",
    "want": "name tags",
-   "file": "SWITCH",
-   "length": "0.3 s",
+   "file": "PAGE",
+   "length": "0.4 s",
    "place": "S02"
   },
   {
-   "id": "SWITCH.3",
+   "id": "PAGE.8",
    "layer": "sfx",
-   "sound": "SWITCH",
+   "sound": "PAGE",
    "at": 128.22,
-   "end": 128.52,
+   "end": 128.62,
    "rel": -19.5,
    "action": "name tags",
    "want": "name tags",
-   "file": "SWITCH",
-   "length": "0.3 s",
+   "file": "PAGE",
+   "length": "0.4 s",
    "place": "S02"
   },
   {
@@ -1572,7 +1572,7 @@
    "place": "S03"
   },
   {
-   "id": "SWITCH.4",
+   "id": "SWITCH.2",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 187.35,
@@ -1754,7 +1754,7 @@
    "place": "S03"
   },
   {
-   "id": "SWITCH.5",
+   "id": "SWITCH.3",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 214.95,
@@ -1806,7 +1806,7 @@
    "place": "S03"
   },
   {
-   "id": "SWITCH.6",
+   "id": "SWITCH.4",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 223.89,
@@ -1988,7 +1988,7 @@
    "place": "S03"
   },
   {
-   "id": "SWITCH.7",
+   "id": "SWITCH.5",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 261.8,
@@ -2157,7 +2157,7 @@
    "place": "S04"
   },
   {
-   "id": "PAGE.7",
+   "id": "PAGE.9",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 281.3,
@@ -2170,7 +2170,7 @@
    "place": "S04"
   },
   {
-   "id": "SWITCH.8",
+   "id": "SWITCH.6",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 285.2,
@@ -2664,7 +2664,7 @@
    "place": "S05"
   },
   {
-   "id": "SWITCH.9",
+   "id": "SWITCH.7",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 358.03,
@@ -2794,7 +2794,7 @@
    "place": "S05"
   },
   {
-   "id": "SWITCH.10",
+   "id": "SWITCH.8",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 374.76,
@@ -3171,7 +3171,7 @@
    "place": "S05"
   },
   {
-   "id": "PAGE.8",
+   "id": "PAGE.10",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 426.68,
@@ -3184,7 +3184,7 @@
    "place": "S05"
   },
   {
-   "id": "PAGE.9",
+   "id": "PAGE.11",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 430.14,
@@ -3223,7 +3223,7 @@
    "place": "S05"
   },
   {
-   "id": "PAGE.10",
+   "id": "PAGE.12",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 438.94,
@@ -3522,7 +3522,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.11",
+   "id": "SWITCH.9",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 466.88,
@@ -3561,7 +3561,7 @@
    "place": "S06"
   },
   {
-   "id": "PAGE.11",
+   "id": "PAGE.13",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 473.96,
@@ -3652,7 +3652,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.12",
+   "id": "SWITCH.10",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 493.04,
@@ -3665,7 +3665,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.13",
+   "id": "SWITCH.11",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 493.2,
@@ -3678,7 +3678,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.14",
+   "id": "SWITCH.12",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 493.36,
@@ -3691,7 +3691,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.15",
+   "id": "SWITCH.13",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 493.52,
@@ -3704,7 +3704,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.16",
+   "id": "SWITCH.14",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 493.68,
@@ -3717,7 +3717,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.17",
+   "id": "SWITCH.15",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 493.74,
@@ -3730,7 +3730,7 @@
    "place": "S06"
   },
   {
-   "id": "SWITCH.18",
+   "id": "SWITCH.16",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 493.84,
@@ -3821,7 +3821,7 @@
    "place": "S06"
   },
   {
-   "id": "PAGE.12",
+   "id": "PAGE.14",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 508.27,
@@ -4042,7 +4042,7 @@
    "place": "S07"
   },
   {
-   "id": "SWITCH.19",
+   "id": "SWITCH.17",
    "layer": "sfx",
    "sound": "SWITCH",
    "at": 541.39,
@@ -4068,7 +4068,7 @@
    "place": "S07"
   },
   {
-   "id": "PAGE.13",
+   "id": "PAGE.15",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 545.39,
@@ -4224,7 +4224,7 @@
    "place": "S08"
   },
   {
-   "id": "PAGE.14",
+   "id": "PAGE.16",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 572.67,
@@ -4276,29 +4276,29 @@
    "place": "S08"
   },
   {
-   "id": "SWITCH.20",
+   "id": "PAGE.17",
    "layer": "sfx",
-   "sound": "SWITCH",
+   "sound": "PAGE",
    "at": 579.57,
-   "end": 579.87,
+   "end": 579.97,
    "rel": -19.5,
    "action": "name tags",
    "want": "name tags",
-   "file": "SWITCH",
-   "length": "0.3 s",
+   "file": "PAGE",
+   "length": "0.4 s",
    "place": "S08"
   },
   {
-   "id": "SWITCH.21",
+   "id": "PAGE.18",
    "layer": "sfx",
-   "sound": "SWITCH",
+   "sound": "PAGE",
    "at": 585.19,
-   "end": 585.49,
+   "end": 585.59,
    "rel": -19.5,
    "action": "name tags",
    "want": "name tags",
-   "file": "SWITCH",
-   "length": "0.3 s",
+   "file": "PAGE",
+   "length": "0.4 s",
    "place": "S08"
   },
   {
@@ -4367,7 +4367,7 @@
    "place": "S08"
   },
   {
-   "id": "PAGE.15",
+   "id": "PAGE.19",
    "layer": "sfx",
    "sound": "PAGE",
    "at": 597.76,
