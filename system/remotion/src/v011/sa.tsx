@@ -30,7 +30,7 @@ const P4: React.FC<{t: number}> = ({t}) => { const u = seg(t, land - 2.3, land),
   {t > w(e2, 'pour') - 0.4 && t < w(e2, 'cooks') + 0.4 && <G x={556} y={600} r={58}><path d="M-70 -80 H70 L52 40 H-52Z" fill="#4f8fd0" {...st(9)} /></G>}<Nums t={t} t0={w(e2, 'pour')} t1={w(e2, 'cooks') + 0.5} />
   <Chat x={1450} y={690} k={pop(t, w(e2, 'chatbot') - 0.2)} />
   {grab && <G x={566} y={540} r={24} s={pop(t, w(e3, 'grab') - 0.4)}><path d="M-14 60 H14 V-20 H-14Z" fill="#e0413a" {...st(8)} /><path d="M-6 -20 H6 V-120 H-6Z" fill={STEEL} {...st(6)} /></G>}</Layer>
-  <Fore><g transform="translate(1900 1160)"><path d="M-150 0 V-190 Q-140 -230 -90 -230 H60 Q110 -230 120 -190 V0Z M120 -170 Q220 -170 210 -90 Q200 -30 120 -40 M120 -140 Q180 -140 176 -90 Q170 -60 120 -70" fill={SHD} stroke={SHD} strokeWidth={8} fillRule="evenodd" /></g></Fore></>; };
+  {t >= w(e1, 'ask') - 0.1 && <Fore><g transform="translate(1900 1160)"><path d="M-150 0 V-190 Q-140 -230 -90 -230 H60 Q110 -230 120 -190 V0Z M120 -170 Q220 -170 210 -90 Q200 -30 120 -40 M120 -140 Q180 -140 176 -90 Q170 -60 120 -70" fill={SHD} stroke={SHD} strokeWidth={8} fillRule="evenodd" /></g></Fore>}</>; };
 const Q1 = w(f3, 'half'), rd = s0(f4) - 0.5, un = w(f2, 'Huawei') - 0.6;
 const Screw: React.FC<{x: number; y: number}> = ({x, y}) => <g transform={`translate(${x} ${y})`}><ellipse cx={0} cy={-26} rx={15} ry={7} fill={STEEL} {...st(5)} /><path d="M-6 -22 L0 8 L6 -22Z" fill="#8a939f" {...st(4)} /></g>;
 const P5: React.FC<{t: number}> = ({t}) => { const lk = t >= w(f1, 'look') - 0.3001 && t < s0(f2) - 0.2001, nb = Math.floor(16 * seg(t, s0(f1) - 0.2, w(f1, 'look'))); const u = seg(t, un, un + 0.7); return <><Back><Home /></Back><Layer>

@@ -70,7 +70,7 @@ const P5: React.FC<{t: number}> = ({t}) => { const pin = s0(d) - 0.05, u = seg(t
   {H.map(([x, y], i) => <g key={i}>{q(i) > 0.02 && <path d={`M960 560 L${lerp(960, x, q(i))} ${lerp(560, y + 120, q(i))}`} {...st(8, '#d9342b')} />}<g opacity={0.35 + 0.65 * q(i)} transform={`translate(${x} ${y}) rotate(${[-5, 2, 5][i]})`}><rect x={-130} y={-110} width={260} height={230} fill={CREAM} {...st(8)} /><rect x={-108} y={-90} width={216} height={160} fill="#23253f" {...st(6)} /><T x={0} y={24} z={112} f="#ffd87a" o={q(i)}>?</T></g>{q(i) > 0.9 && <circle cx={x} cy={y + 120} r={14} fill={RED} {...st(6)} />}</g>)}
   <Bag x={960} y={lerp(1000, 660, u)} s={0.95} r={lerp(14, -3, u)} />{t > pin && <circle cx={960} cy={540} r={17} fill={RED} {...st(7)} />}
   <Person c={COOK} x={420} y={1230} s={1.35} t={t} seed={2} view="back" le={mv(8, [pin + 0.5, 0])} tl={mv(0, [why, 8])} hands={{R: [lerp(800, 850, u), lerp(1000, 690, u), 1 - seg(t, pin + 0.35, pin + 0.8)]}} beats={[{t: why - 0.1, pose: 'think', hold: 4}]} />
-  <Glow x={960} y={420} r={900} c="#ffdf9a" o={0.32} /><Only id="wl" x={lerp(960, 960, u)} y={440} r={1120} o={0.9} c="#0d0714" /></Layer><Fore><path d="M1250 -400 L1500 -120 L1420 -60 Q1330 -90 1210 -20 L1180 -400Z" fill={SHD} /></Fore></>; };
+  <Glow x={960} y={420} r={900} c="#ffdf9a" o={0.32} /><Only id="wl" x={lerp(960, 960, u)} y={440} r={1120} o={0.9} c="#0d0714" /></Layer></>; };
 
 // ---------- your kitchen, at night: the light comes on ----------
 const li = w(e, 'your') - 0.12, dr = w(e, 'taking') - 0.1;
