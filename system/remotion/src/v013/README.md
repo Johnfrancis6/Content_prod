@@ -1,0 +1,1 @@
+013 Blackstone, custom scenes. `clock.ts` = words of the voice; `sets.tsx` = places alone; `props.tsx` = Penny, objects, people; `sa`–`sd.tsx` = scenes; `extra.tsx` = 3D passages and the three calls; `cues.ts` = quiet effects. Driver: `system/v3/a013.mjs`.

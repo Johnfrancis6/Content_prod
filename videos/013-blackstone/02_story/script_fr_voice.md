@@ -1,0 +1,64 @@
+# 013: French voice text (D-138): one entry per line of script.json
+
+- `L01.01.01` (accroche) Voici BlackRock. Il s'occupe de quinze mille cinq cents milliards de dollars, l'argent des autres. Personne sur Terre n'en garde autant.
+- `L01.01.02` (tension) Et voici Blackstone. Autrefois, la moitié de BlackRock était à lui. Et il l'a laissé partir. Son patron appelle ça « une erreur héroïque ».
+- `L01.01.03` (ironie) Triste histoire ? Pour chaque centaine de dollars qu'on lui confie, Blackstone encaisse environ six fois plus que BlackRock.
+- `L01.02.01` (question) Alors comment celui qui a vendu BlackRock gagne-t-il autant ? Et avec l'argent de qui ?
+- `L01.02.02` (ironie · voix féminine) « Attendez. C'est ma retraite, ça ? »
+- `L01.02.03` (calme) Ça se pourrait. Alors on la suit. Une infirmière, une tirelire, on entre chez Blackstone, et on ressort de l'autre côté.
+- `L02.01.01` (calme) New York, 1985. Park Avenue, trente-quatrième étage. Derrière la porte, deux bureaux, une table d'occasion, et un téléphone qui ne sonne pas.
+- `L02.01.02` (calme) Pete Peterson et Steve Schwarzman ont mis deux cent mille dollars chacun. Il n'y a personne pour ouvrir, alors Schwarzman s'en charge, pendant deux ans. Un jour, c'est un homme en cuir de motard. Le livreur ? Non. Un géant de l'immobilier, Sam Zell. Ils parlent pendant des heures, assis par terre, parce qu'il manque des meubles.
+- `L02.01.03` (ironie) Même leurs deux noms tiennent en un seul. Schwarz, en allemand, c'est noir. Peter, en grec, c'est une pierre. Blackstone. Rien à voir avec le barbecue.
+- `L02.02.01` (calme) Le plan est simple. Acheter une entreprise entière, l'améliorer, la revendre plus cher. Mais une entreprise coûte des centaines de millions. Il leur faut donc l'argent des autres. Ils écrivent à environ cinq cents investisseurs. Et personne n'appelle.
+- `L02.02.02` (ironie) Puis Schwarzman décroche un déjeuner avec un homme de Prudential, le géant de l'assurance. Les chiffres du menu sont salés, surtout les desserts. Ce ne sont pas des prix. Ce sont des calories.
+- `L02.02.03` (accroche · voix plus aiguë) « Et si vous m'inscriviez pour cent millions de dollars ? »
+- `L02.02.04` (révélation) Schwarzman dit que ce déjeuner a « vraiment fait l'entreprise ». En octobre 1987, les premiers investisseurs signent. Quatre jours plus tard, la bourse s'effondre. Il était temps. Au final, le fonds atteint huit cent cinquante millions de dollars.
+- `L02.03.01` (calme) Regardez ce qu'ils ont dans les mains. Deux hommes partis avec quatre cent mille dollars, et huit cent cinquante millions qui sont presque tous aux autres. À des assureurs, à des fonds de pension. Et derrière eux, à des gens comme Rosa. Elle est infirmière. Chaque mois, elle met un peu de côté, dans un cochon qui s'appelle Penny, et elle ne voit jamais où il va.
+- `L02.03.02` (révélation) Voilà le mot à retenir. Blackstone gère l'argent. Il a le droit de tenir Penny. Mais lisez le collier. Elle est toujours à Rosa.
+- `L02.03.03` (ironie · étudiant, voix plus aiguë) Abonnez-vous, juste ici, et aidez-moi à garder un œil sur ce cochon !
+- `L03.01.01` (tension) En 1988, un autre homme a besoin d'un nouveau départ. Larry Fink vend et achète des obligations. En trois mois, il a fait gagner cent millions à sa banque. Les trois mois suivants, il a perdu encore plus. Maintenant, il veut une entreprise qui regarde d'abord le danger.
+- `L03.01.02` (calme) Blackstone lui permet d'emprunter jusqu'à cinq millions de dollars, et prend la moitié de l'affaire en échange.
+- `L03.01.03` (calme) C'est un autre métier. Une obligation, c'est une reconnaissance de dette. Vous prêtez mille dollars, vous touchez un petit intérêt chaque année, et un jour on vous rend vos mille. Personne n'en fait un film. Mais le monde est plein de gens qui veulent exactement ça pour leurs économies. En 1994, Fink s'occupe de vingt-trois milliards de dollars.
+- `L03.02.01` (calme) Il faut un nom à l'affaire, avec un peu de noir dedans, pour la famille. Il en reste deux sur la liste : BlackPebble, le caillou, ou BlackRock, le rocher. Et d'après Schwarzman, Fink a un doute.
+- `L03.02.02` (tension · voix plus aiguë) « Si on fait un truc pareil, tous nos gens vont nous tuer. »
+- `L03.02.03` (ironie · voix plus aiguë) « Votre réussite ne m'inquiète pas. Je vous trouve remarquable. »
+- `L03.02.04` (ironie) Gardez cette phrase en lieu sûr.
+- `L03.03.01` (calme) Les ennuis commencent avec un gâteau. Le gâteau, c'est BlackRock, et Blackstone en avait la moitié. Mais chaque fois que Fink embauche quelqu'un de bon, il veut lui donner une part. Et chaque nouvelle part rétrécit celle de Blackstone. Il ne lui reste qu'un tiers environ, et Schwarzman dit stop.
+- `L03.03.02` (question) Vous préférez quoi ? Une grosse part d'un petit gâteau, ou une part fine d'un gâteau qui gonfle encore ?
+- `L03.03.03` (tension) Ils n'arrivent pas à s'entendre. En 1994, le gâteau entier est vendu, à une banque de Pittsburgh, PNC. Deux cent quarante millions de dollars, pour le tout.
+- `L03.03.04` (révélation) Aujourd'hui, BlackRock s'occupe d'environ six cent soixante-dix fois plus d'argent qu'à l'époque. Fink parle d'« un divorce très amer », mais il ne le regrette pas. Et Schwarzman, celui qui n'était pas inquiet ? Vous savez comment il appelle ça.
+- `L03.03.05` (question) Blackstone vient donc de lâcher le futur plus grand gestionnaire d'argent du monde. Il lui reste quoi ? Eh bien, il lui reste Penny. Et une tout autre liste de prix.
+- `L04.01.01` (calme) Pour la voir, déposons Penny aux deux endroits. BlackRock, c'est une pension de famille. C'est immense, et c'est bien rangé. La plus grande partie de l'argent n'y cherche pas à être malin. Il copie une liste, comme les cinq cents grandes entreprises américaines dont parlent les infos. On appelle ça un fonds indiciel.
+- `L04.01.02` (calme) Et copier une liste, ça ne coûte pas cher. Pour chaque centaine de dollars, BlackRock encaisse environ dix-huit cents par an.
+- `L04.02.01` (calme) Blackstone, c'est plutôt un camp d'entraînement. Penny y entre pour des années. Rosa ne peut pas venir la chercher un mardi parce qu'elle a changé d'avis. Et sur le panneau, il y a deux prix.
+- `L04.02.02` (calme) Le premier est petit : souvent un ou deux pour cent par an. C'est pour la garder, et ça se paie même si elle revient plus maigre.
+- `L04.02.03` (question) Le deuxième est plus intéressant. Disons que Penny entre avec cent dollars, et ressort avec deux cents. Le camp garde un cinquième du gain. Ça fait combien ?
+- `L04.02.04` (révélation) Vingt dollars. Sans compter les frais annuels, Rosa garde ses cent dollars, et quatre-vingts de plus. Et dans beaucoup de fonds, il y a une règle. Penny doit d'abord grandir d'un minimum, souvent cinq à huit pour cent par an. Sinon, le camp n'a pas sa part.
+- `L04.02.05` (révélation) Mettez tout ensemble, et Blackstone encaisse plus d'un dollar par an pour chaque centaine, contre dix-huit cents. Alors, avec onze fois moins d'argent à garder, il encaisse plus de la moitié de ce que touche BlackRock.
+- `L04.02.06` (question) Mais un cinquième du gain, ça ne vaut le coup que si le gain est gros. Comment fait-on grandir un cochon aussi vite ?
+- `L05.01.01` (révélation) On emprunte. Prenez un petit hôtel qui coûte cent. Vous mettez vingt, et la banque met quatre-vingts. Quelques années plus tard, vous le vendez cent vingt. L'hôtel n'a pris qu'un cinquième. Mais une fois que la banque a récupéré ses quatre-vingts, il vous reste quarante. Votre argent a doublé.
+- `L05.01.02` (tension) Maintenant, dans l'autre sens. L'hôtel se vend quatre-vingts. La banque prend ses quatre-vingts. Et il vous reste le petit savon.
+- `L05.01.03` (calme) J'ai laissé les intérêts de côté, mais c'est ça, la machine. Elle rend tout plus grand. Les victoires, et les erreurs.
+- `L05.02.01` (tension) Octobre 2007. Blackstone achète Hilton, toute la compagnie d'hôtels, pour vingt-six milliards de dollars. Ses fonds en apportent moins de six. Tout le reste est emprunté.
+- `L05.02.02` (tension) Puis vient la crise financière. Les chambres sont vides. Sur le papier, environ soixante-dix pour cent de l'argent des investisseurs finit par disparaître.
+- `L05.02.03` (calme) Et Rosa n'en sait rien.
+- `L05.03.01` (révélation) Mais souvenez-vous de la grille. Personne ne peut sortir son cochon au milieu de la tempête. Pour une fois, ça aide. Blackstone attend. Il ajoute même environ huit cents millions, pour que Hilton rachète une partie de sa dette à moins de la moitié du prix. Et Hilton continue d'ouvrir des chambres : un tiers de plus en six ans.
+- `L05.03.02` (révélation) Ça prend onze ans. En 2018, Blackstone vend sa dernière action. Hilton a rapporté environ quatorze milliards de dollars aux investisseurs. Penny descend l'escalier en peignoir d'hôtel. Et à la porte, très poli, un homme attend avec une facture.
+- `L05.03.03` (calme) Abonnez-vous, et on verra bien si elle rend le peignoir.
+- `L06.01.01` (calme) La suite se passe peut-être dans votre rue. En 2012, Blackstone fait ses courses, au rayon maisons. Après la crise, beaucoup de familles américaines ont perdu la leur, et les prix sont bas. Il en achète vingt-quatre mille en un an environ, et il les loue.
+- `L06.01.02` (calme) Fin 2019, il a vendu sa dernière part de cette affaire. Il a encaissé environ sept milliards de dollars, plus du double de ce qu'il avait mis.
+- `L06.01.03` (tension) Tout le monde n'applaudit pas. Des experts indépendants de l'O.N.U. l'accusent, lui et d'autres, de faire monter les loyers et de pousser des locataires dehors. « L'or est une marchandise, le logement non », écrivent-ils. Blackstone répond que leur lettre est pleine de fausses accusations, et qu'il apporte des logements bien tenus là où il en manque.
+- `L06.02.01` (calme) Blackstone ne possède sans doute pas votre rue. Il a aujourd'hui environ cinquante-huit mille maisons en Amérique. D'après son propre calcul, c'est six sur dix mille.
+- `L06.02.02` (révélation) Mais voici une drôle d'idée. Si Rosa loue l'une d'elles, et que son fonds de pension y a mis de l'argent, alors une partie de son loyer va dans son propre cochon.
+- `L06.02.03` (ironie · voix féminine) « Je suis ma propre propriétaire, alors ? »
+- `L06.02.04` (ironie) Une toute, toute petite propriétaire. Après la facture.
+- `L07.01.01` (question) Reste une question. Et si vous voulez reprendre votre cochon plus tôt ? Dans les grands camps, on attend. Mais Blackstone prend aussi l'argent des particuliers, maintenant : trois cent trente milliards de dollars. Et l'un de ses fonds immobiliers a une petite porte, par où l'on peut retirer un peu chaque mois.
+- `L07.01.02` (tension) En janvier 2023, c'est la foule devant cette porte. Elle réclame plus de cinq milliards de dollars. Le fonds verse deux pour cent de sa valeur. Les gens reçoivent environ un quart de ce qu'ils ont demandé.
+- `L07.01.03` (révélation) L'argent n'a pas disparu. Il est dans des immeubles, et on ne vend pas un escalier un lundi matin. Il faut attendre février 2024 pour que tous ceux qui demandent soient payés en entier.
+- `L07.01.04` (calme) Alors, avant de demander à quelle vitesse un cochon grandit, regardez la taille de la porte.
+- `L08.01.01` (calme) Alors, comment vend-on BlackRock, en devenant quand même un géant ? BlackRock a grandi en gardant une montagne d'argent pour quelques centimes. Blackstone en garde beaucoup moins, et se fait payer beaucoup plus. Il prend les économies des autres, ajoute de l'argent emprunté, et ferme la grille pendant des années. Si le cochon a grossi, il garde jusqu'à un cinquième du gain. Et il touche ses frais annuels dans tous les cas.
+- `L08.01.02` (calme) Et c'est l'argent de qui ? Des assureurs, des gens riches, et beaucoup de retraites. Son propre rapport annuel parle de dizaines de millions de retraités : des enseignants, des infirmières, des pompiers. Quand ça marche, ça marche aussi pour eux. Quand ça rate, c'est le cochon qui paie en premier.
+- `L08.02.01` (calme) Et Penny ? Elle est de retour dans le casier, un peu plus grosse, une facture attachée à la queue. Rosa n'a jamais su qu'elle était partie. Mais elle se pose des questions sur le peignoir.
+- `L08.02.02` (ironie) Quant aux deux noms, on les confond encore. Schwarzman dit que chaque fois que ça arrive, ça le fait « bien rire ».
+- `L08.02.03` (question) Alors, dites-moi en commentaire. Avant ce film, vous croyiez que c'était lequel ?
+- `L08.02.04` (accroche) Cloche, j'aime, partage !
