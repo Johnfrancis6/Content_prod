@@ -1,0 +1,1 @@
+Thumbnails in the D-153 style: strong faces over our characters (`faces.mjs`), one page per video that sets the picture, the face, the glow and the name (`nvidia.mjs`), cut-out of the generated picture (`cut_nvidia.py`, run next to `raw.png`). The frames come from `system/remotion/src/thumbs/ref.tsx` (`ref-clear`). Pictures stay on Drive. Name in Inter (OFL).
