@@ -11,6 +11,7 @@ Look up only (search, never read whole): `docs/DECISIONS.md` (Franco's decisions
 
 ## Rules
 - Talk to Franco **in French**; video and system files in English.
+- Every message that leaves work running gives him the **waiting time** (« a  chaque fois precise moi le nombre de temps a attendre pour que je puisse vaquer a autre chose », 2026-12-28): a range per item, based on measured durations; say if it slips.
 - First step of every session: `bash docs/v3/setup.sh`, then `git pull --rebase`, `system/bin/wd-ci` green.
 - Verify before stating that a tool, model, quota or API works, and date it; keep decided / measured / assumed apart.
 - Never drop one of Franco's choices without asking him. Franco brings the voices and 3 main music tracks, the agent finds the sound effects (recorded, never code-made, D-98); he adds playful ideas, the agent translates them to the content (D-94).
