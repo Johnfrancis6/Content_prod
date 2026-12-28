@@ -41,3 +41,4 @@ A gain is kept in the following films. D-122, D-123 and D-125 still hold: no pop
 | 009 | ≈ 12 | ≈ 20 s | — | V4 approved, no score |
 | 010 | ≈ 12 (shot list) | ≈ 11 s | framing: better than 009; places: clearly better (independent comparison) | V4 4/5, no sentence (corrected film) |
 | 012 | ≈ 24.6 (shot list) | ≈ 6.5 s | links between scenes and acting: comparable to 010 on 36 stills (the agent's own judgement, no independent comparison) | waiting for V4 |
+| 011 | ≈ 19.1 (220 shots) | see `shot_list.md` | film and light: better than 009, uneven (independent comparison); judge 4/3/3/2/4; weakest: no person to follow, lists of figures at 7:03-8:29 and 9:36-10:26 | version of 27/12: 3.5/5, no sentence. New hook, acting and sound (28/12): waiting for V4 |

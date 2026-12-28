@@ -5,7 +5,7 @@ Préparé le 2026-12-27. Je ne publie rien : c'est toi qui mets la vidéo en lig
 ## Avant de publier
 1. **Demande-moi de revérifier l'actualité le jour même.** La loi américaine sur les puces est votée ; au 27 décembre 2026 je n'ai pas trouvé de signature. La vidéo dit qu'il manque la signature : si la loi est signée avant la mise en ligne, je refais cette phrase.
 2. **Ouvre toi-même les 3 liens de la description.**
-3. **La 007 (ASML) doit être en ligne avant** : à 7:00, le film la montre (« our ASML film »).
+3. **La 007 (ASML) doit être en ligne avant** : à 7:02, le film la montre (« our ASML film »).
 
 ## Les fichiers
 | Quoi | Fichier |
@@ -28,7 +28,7 @@ Préparé le 2026-12-27. Je ne publie rien : c'est toi qui mets la vidéo en lig
    - **Contenu modifié** : **Non**, ta décision pour la chaîne (D-79, D-84 Q15). Tu peux cocher « Oui » par prudence.
    - **Langue** : anglais. **Sous-titres** : « Avec code temporel » → `subtitles_en.srt`. **Catégorie** : Éducation.
    - **Tags** : `Nvidia, Huawei, China chips, AI chips, CUDA, HBM, high bandwidth memory, DeepSeek, Ascend, export controls, company story`
-7. **Écran de fin** : de **11:21 à 11:28**. Une **vidéo** à gauche (la 003 sur Nvidia, ou la 007 si elle est en ligne), **S'abonner** à droite, dans le ciel.
+7. **Écran de fin** : de **11:22 à 11:29**. Une **vidéo** à gauche (la 003 sur Nvidia, ou la 007 si elle est en ligne), **S'abonner** à droite, dans le ciel.
 8. **Vérifications** : attends la fin du contrôle des droits d'auteur. Il y a de la musique : si YouTube signale quelque chose, envoie-moi une capture avant de publier.
 9. **Test des miniatures** (si ton compte l'a) : les 3 miniatures.
 10. **Visibilité** : d'abord **Non répertoriée**. Regarde-la une fois en entier, puis passe-la en **Publique**.

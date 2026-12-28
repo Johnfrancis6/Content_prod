@@ -68,7 +68,7 @@
    "check": "Package fits YouTube limits (title <= 100, description <= 5000 without < >, chapters from 0:00, >= 3, >= 10 s)",
    "status": "pass",
    "evidence": [
-    "description 944 characters",
+    "description 950 characters",
     "8 chapters, first at 0",
     "subtitles.srt: PU3 100 % (system/publish/subtitles.py --check)"
    ]

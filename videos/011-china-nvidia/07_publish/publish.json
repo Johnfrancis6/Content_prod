@@ -1,7 +1,7 @@
 {
  "video": "011-china-nvidia",
  "promise": "China has Nvidia chips [F001] and its own [F003]; what it lacks is around the chip: the software [F019], the memory [F033] and the factory [F046]. The video shows the three, one after the other, and what China already does without them [F058].",
- "running_time_s": 687.8,
+ "running_time_s": 689.4333333333333,
  "final_file": "00_PUBLISH/011-china-nvidia_final.mp4",
  "titles": [
   "China Has Nvidia's Chips. So What's Missing?",
@@ -66,38 +66,38 @@
    "emotion": "surprise"
   }
  ],
- "description": "China has Nvidia's chips in its hands, and it even makes its own. So why can't it replace them? A cook, a stove and three missing things.\n\n0:00 The chip in the bin\n0:25 The best stove in the world\n1:53 The cookbook\n3:45 The fridge\n5:51 The pancake workshop\n7:19 384 stoves against 72\n8:34 What China cooks anyway\n10:15 So what is missing?\n\nGo further\nWill Huawei catch up to Nvidia by 2030? (Epoch AI): https://epoch.ai/publications/huaweis-roadmap-to-2031\nWhat happened to DeepSeek's model on Huawei chips (The Register): https://www.theregister.com/2025/08/14/dodgy_huawei_deepseek/\nThe US rule on high-bandwidth memory (Commerce Department): https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military\n\nVoices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 27 December 2026. All sources: pinned comment.\n\n#Nvidia #Huawei #AI",
+ "description": "China has Nvidia's chips in its hands, and it even makes its own. So why can't it replace them? A cook, a stove and three missing things.\n\n0:00 An Nvidia chip, and a bin\n0:30 The best stove in the world\n1:55 The cookbook\n3:47 The fridge\n5:52 The pancake workshop\n7:21 384 stoves against 72\n8:36 What China cooks anyway\n10:16 So what is missing?\n\nGo further\nWill Huawei catch up to Nvidia by 2030? (Epoch AI): https://epoch.ai/publications/huaweis-roadmap-to-2031\nWhat happened to DeepSeek's model on Huawei chips (The Register): https://www.theregister.com/2025/08/14/dodgy_huawei_deepseek/\nThe US rule on high-bandwidth memory (Commerce Department): https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military\n\nVoices are synthetic; people are drawn as cartoons. Not financial advice. The facts stop on 27 December 2026. All sources: pinned comment.\n\n#Nvidia #Huawei #AI",
  "chapters": [
   {
    "t": 0,
-   "title": "The chip in the bin"
+   "title": "An Nvidia chip, and a bin"
   },
   {
-   "t": 25.503,
+   "t": 30.68,
    "title": "The best stove in the world"
   },
   {
-   "t": 113.797,
+   "t": 115.423,
    "title": "The cookbook"
   },
   {
-   "t": 225.509,
+   "t": 227.135,
    "title": "The fridge"
   },
   {
-   "t": 351.26,
+   "t": 352.886,
    "title": "The pancake workshop"
   },
   {
-   "t": 439.48,
+   "t": 441.106,
    "title": "384 stoves against 72"
   },
   {
-   "t": 514.702,
+   "t": 516.328,
    "title": "What China cooks anyway"
   },
   {
-   "t": 615.303,
+   "t": 616.929,
    "title": "So what is missing?"
   }
  ],
@@ -107,8 +107,8 @@
   "reason": "Franco's decision for the channel (D-79, confirmed D-84 Q15): box unticked; drawn, non-realistic cartoon animation; synthetic voices that imitate nobody, stated in the description. Franco may tick it."
  },
  "end_screen": {
-  "from_s": 680.8,
-  "to_s": 687.8,
+  "from_s": 682.4,
+  "to_s": 689.4333333333333,
   "elements": [
    {
     "type": "video",

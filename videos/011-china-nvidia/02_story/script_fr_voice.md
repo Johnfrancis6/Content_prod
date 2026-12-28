@@ -2,7 +2,7 @@
 
 - `L01.01.01` (accroche) Voici une puce Nvidia. La Chine en a reçu plus de six cent mille en six mois.
 - `L01.02.01` (accroche) Pourtant, quelque part en Chine, un technicien ferait fondre une puce d'IA. Il garde un tout petit bloc. Le cerveau ? À la poubelle.
-- `L01.02.02` (question) Attends. C'est pas la partie importante ?
+- `L01.02.02` (question · voix aiguë) Attends. C'est pas la partie importante ?
 - `L01.03.01` (ironie) Pas ici. Selon un courtier, un bloc pareil est passé de quelques centaines de dollars à environ quatre mille. En un an.
 - `L01.04.01` (question) Alors, qu'y a-t-il dedans ? Et pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ?
 - `L01.04.02` (révélation) Pour le savoir, on va en démonter une. Dans votre cuisine.

@@ -5,7 +5,7 @@ from pathlib import Path
 H = Path(__file__).resolve().parent; V = H.parent
 A = json.loads((V/'05_production/animatic.json').read_text()); start = {}
 for s in A['shots']: start.setdefault(s['scene'], s['from'])
-CH = [('S01', 'The chip in the bin'), ('S02', 'The best stove in the world'), ('S03', 'The cookbook'), ('S04', 'The fridge'), ('S05', 'The pancake workshop'), ('S06', '384 stoves against 72'), ('S07', 'What China cooks anyway'), ('S08', 'So what is missing?')]
+CH = [('S01', 'An Nvidia chip, and a bin'), ('S02', 'The best stove in the world'), ('S03', 'The cookbook'), ('S04', 'The fridge'), ('S05', 'The pancake workshop'), ('S06', '384 stoves against 72'), ('S07', 'What China cooks anyway'), ('S08', 'So what is missing?')]
 chapters = [{'t': round(start[k], 3), 'title': t} for k, t in CH]; mm = lambda t: f'{int(t)//60}:{int(t)%60:02d}'
 TITLES = ["China Has Nvidia's Chips. So What's Missing?", "If You Had Nvidia's Chip, Could You Copy It?", "Why China Still Can't Replace Nvidia"]
 tags = ['#Nvidia', '#Huawei', '#AI']

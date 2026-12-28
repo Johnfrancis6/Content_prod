@@ -98,7 +98,7 @@ FR = {
 "09.02.04": "On ne peut pas copier une cuisine. Mais on peut en construire une autre.",
 "09.02.05": "Vérifiez la poubelle en sortant. Cloche, like, partage !",
 }
-UP = ("L02.01.04", "L02.02.04", "L04.04.02", "L07.03.04")
+UP = ("L01.02.02", "L02.01.04", "L02.02.04", "L04.04.02", "L07.03.04")
 TONE = {"hook": "accroche", "calm": "calme", "irony": "ironie", "reveal": "révélation", "tension": "tension", "question": "question"}
 if __name__ == "__main__":
     s = json.loads((V / "02_story/script.json").read_text()); voice = ["# 011: French voice text (D-138): one entry per line of script.json", ""]; read = ["# 011 : le script en français, à lire", "", "> « Pourquoi la Chine ne peut pas juste copier Nvidia ». La voix anglaise fait foi ; ce texte est celui de la piste française.", ""]
