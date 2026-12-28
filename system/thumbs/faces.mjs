@@ -15,6 +15,9 @@ export const faceSvg = (who, mood) => {
     s += b('M375 500 L575 590 M825 500 L625 590');
     s += teeth('t' + who, 'M385 740 Q600 830 815 725 Q800 925 600 930 Q410 925 385 740Z', P('M385 830 Q600 895 815 820', 'none', 9) + [450, 510, 570, 630, 690, 750].map((x) => P(`M${x} 730 V940`, 'none', 8)).join(''));
     s += P('M368 715 Q352 745 372 775 M830 700 Q848 732 828 765', 'none', 12);
+  } else if (mood === 'sly') { // the level Franco chose for Nvidia (version A): half-closed eyes, one brow up, toothy side smile
+    s += eye(480, 620, 88, 84, 10, 10, 40) + eye(720, 620, 88, 84, 10, 10, 40) + P(who === 'sony' ? 'M412 530 H560 L590 598 H370Z M640 530 H788 L830 592 H610Z' : 'M370 500 H590 V598 H370Z M610 490 H830 V592 H610Z', k, 0, 'none') + P('M384 598 H576 M624 592 H816', 'none', 15) + P(`M385 ${who === "sony" ? 540 : 520} Q470 ${who === "sony" ? 520 : 490} 565 ${who === "sony" ? 572 : 545}`, 'none', 26, w.brow) + P(`M630 ${who === "sony" ? 540 : 492} Q710 ${who === "sony" ? 475 : 420} 815 ${who === "sony" ? 505 : 455}`, 'none', 26, w.brow);
+    s += teeth('t' + who, 'M440 800 Q600 835 770 745 Q745 895 600 900 Q470 895 440 800Z', P('M455 850 Q610 880 760 800', 'none', 6, '#9a9794')) + P('M752 728 Q772 738 790 764', 'none', 12);
   } else if (mood === 'rage') { // furious, teeth clenched
     s += eye(470, 610, 92, 86, 26, 6, 24) + eye(730, 610, 92, 86, -26, 6, 24) + P('M360 480 L585 600 V500Z M840 480 L615 600 V500Z', k, 0, 'none') + b('M362 490 L582 606 M838 490 L618 606');
     s += P('M590 520 V560 M612 520 V560', 'none', 10, dark) + P('M400 690 Q470 725 540 695 M800 690 Q730 725 660 695', 'none', 9, dark);
@@ -29,7 +32,7 @@ export const faceSvg = (who, mood) => {
     s += P('M400 735 Q600 785 800 735 Q800 955 600 960 Q400 955 400 735Z', '#4a0f12', 18) + P('M412 742 Q600 790 788 742 L782 800 Q600 838 418 800Z', '#fff', 9) + `<path d="M480 925 Q600 840 720 925 Q600 975 480 925Z" fill="#ee5a52"/>`;
   }
   const g = w.glasses ? `<g fill="rgba(255,255,255,.10)" stroke="${INK}" stroke-width="15"><rect x="345" y="${mood === 'joy' || mood === 'panic' ? 478 : 505}" width="235" height="215" rx="42"/><rect x="620" y="${mood === 'joy' || mood === 'panic' ? 478 : 505}" width="235" height="215" rx="42"/><path d="M580 590 H620"/></g>` : '';
-  const cover = who === 'sony' ? `<ellipse cx="600" cy="742" rx="275" ry="212" fill="${k}"/><rect x="335" y="700" width="530" height="140" rx="50" fill="${k}"/>` : `<ellipse cx="600" cy="705" rx="272" ry="245" fill="${k}"/><rect x="405" y="445" width="390" height="120" rx="30" fill="${k}"/><rect x="342" y="515" width="516" height="120" rx="20" fill="${k}"/><rect x="322" y="560" width="556" height="250" rx="60" fill="${k}"/>`;
+  const cover = who === 'sony' ? `<ellipse cx="600" cy="742" rx="275" ry="212" fill="${k}"/><rect x="328" y="700" width="544" height="172" rx="50" fill="${k}"/>` : `<ellipse cx="600" cy="705" rx="272" ry="245" fill="${k}"/><rect x="405" y="445" width="390" height="120" rx="30" fill="${k}"/><rect x="342" y="515" width="516" height="120" rx="20" fill="${k}"/><rect x="322" y="560" width="556" height="250" rx="60" fill="${k}"/>`;
   return `<g transform="translate(0 ${w.y})">${cover}${`<ellipse cx="372" cy="745" rx="44" ry="26" fill="#ee5a52" opacity=".28"/><ellipse cx="828" cy="745" rx="44" ry="26" fill="#ee5a52" opacity=".28"/>`}${s}${g}${P('M578 690 Q560 722 600 724 Q640 722 622 690', 'none', 11, '#b07a55')}</g>`;
 };
 export const headSvg = (dir, who, mood) => `<image href="data:image/png;base64,${readFileSync(`${dir}/element-${String(WHO[who].n * 6).padStart(2, '0')}.png`).toString('base64')}" width="1200" height="1200"/>${faceSvg(who, mood)}`;
