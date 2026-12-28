@@ -1,0 +1,1556 @@
+{
+ "video": "013-blackstone",
+ "version": 1,
+ "locked": false,
+ "sections": [
+  {
+   "id": "S01",
+   "title": "A · The hook",
+   "blocks": [
+    {
+     "id": "B01.01",
+     "context": "The biggest and the seller",
+     "where": "a street of towers at dusk; then a marble hall at night",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "the subject named and shown at once, one huge fact, then the reversal",
+     "recon": true,
+     "hook": true,
+     "show": [
+      {
+       "text": "a black tower so tall that the camera has to climb; its windows light up one by one, a piggy bank in each; sign BLACKROCK; small label \"$15.5 trillion managed, 30 Sept 2026\"",
+       "facts": [
+        "F001"
+       ]
+      },
+      {
+       "text": "across the street a lower black tower, sign BLACKSTONE; on its shelf an empty dusty place with a price tag \"BLACKROCK · 1994 · $240,000,000\"",
+       "facts": [
+        "F037"
+       ]
+      },
+      {
+       "text": "Steve Schwarzman, badge, looks at the empty place, then at the tower through the window; he closes the blind; bubble-free: the picture says what he thinks",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "windows, tick after tick; a blind"
+     ],
+     "beats": [
+      {
+       "line": "L01.01.03",
+       "action": "the two words are his, said by the narrator"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L01.01.01",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "This is BlackRock. It looks after fifteen and a half trillion dollars of other people's money. Nobody on Earth looks after more.",
+       "facts": [
+        "F001",
+        "F003"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L01.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "And this is Blackstone. It once owned half of BlackRock. Then BlackRock was sold, for two hundred and forty million dollars.",
+       "facts": [
+        "F030",
+        "F037"
+       ],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L01.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Blackstone's boss calls that \"a heroic mistake\".",
+       "facts": [
+        "F041"
+       ],
+       "keywords": [],
+       "words": 7
+      }
+     ]
+    },
+    {
+     "id": "B01.02",
+     "context": "The strange part",
+     "where": "the pavement between the two towers, night, the light of the windows",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH04"
+     ],
+     "intent": "the second reversal, then the question alone, then the viewer's stake and the journey",
+     "recon": true,
+     "hook": true,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "two tills on the pavement; into each a hundred-dollar note; the big till gives a few coins, the small one a pile six times higher",
+       "facts": [
+        "F009",
+        "F010"
+       ]
+      },
+      {
+       "text": "a nurse going home stops; one of the pigs in the window looks at her; it wears her name; HOLD",
+       "facts": []
+      },
+      {
+       "text": "LINK she opens her locker: the pig is inside, collar \"ROSA'S PENSION\"",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "coins, a very small oink"
+     ],
+     "beats": [
+      {
+       "line": "L01.02.03",
+       "action": "the nurse, invented line, female voice"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L01.02.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "So Blackstone should be the sad one. Except that for every hundred dollars it's trusted with, it brings in about six times more than BlackRock does.",
+       "facts": [
+        "F009",
+        "F010"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "How does it do that? And whose money is it?",
+       "facts": [],
+       "keywords": [],
+       "words": 10
+      },
+      {
+       "id": "L01.02.03",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Hang on. Is that my pension?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      },
+      {
+       "id": "L01.02.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It could be. So let's follow it. One nurse, one piggy bank, all the way through Blackstone, and back.",
+       "facts": [],
+       "keywords": [],
+       "words": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "B · Two men on the floor",
+   "blocks": [
+    {
+     "id": "B02.01",
+     "context": "A very smart address",
+     "where": "Park Avenue, New York, 1985, morning; then an empty office on the 34th floor, low sun through tall windows",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH03"
+     ],
+     "intent": "who they are, how small it is; the name",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "a yellow taxi, a doorman, a lift that climbs to 34; the doors open on nothing: carpet, one telephone, two men in suits sitting on the floor",
+       "facts": [
+        "F015",
+        "F016",
+        "F077"
+       ]
+      },
+      {
+       "text": "a knock; Schwarzman gets up, straightens his tie, opens the door himself: a parcel boy; Peterson, on the floor, applauds",
+       "facts": []
+      },
+      {
+       "text": "on the glass door a painter writes SCHWARZ then PETER; the letters turn into a black pebble and a stone: BLACKSTONE; a man brings a barbecue, Schwarzman points at the exit",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "lift bell, knock, brush on glass"
+     ],
+     "lines": [
+      {
+       "id": "L02.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "New York, 1985. Park Avenue, thirty-fourth floor. Behind the door there's a carpet, a telephone, and two men sitting on the floor, because the furniture hasn't come.",
+       "facts": [
+        "F013",
+        "F015",
+        "F016",
+        "F077"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L02.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Pete Peterson and Steve Schwarzman have put in two hundred thousand dollars each. When somebody knocks, it's Schwarzman who opens. He'll do that for two years.",
+       "facts": [
+        "F014",
+        "F017"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L02.01.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "They even squeeze both their names into one. Schwarz is German for black. Peter, in Greek, is a stone. So: Blackstone. Not the barbecue.",
+       "facts": [
+        "F018"
+       ],
+       "keywords": [],
+       "words": 24
+      }
+     ]
+    },
+    {
+     "id": "B02.02",
+     "context": "The price of a dessert",
+     "where": "the office at night; then a white dining room at noon, silver light",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH05"
+     ],
+     "intent": "they need other people's money, and one lunch changes everything",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "letters fold themselves into planes and leave by the window; the two men stare at the telephone; a spider lowers itself onto it",
+       "facts": [
+        "F019"
+       ]
+      },
+      {
+       "text": "the menu in close-up, a number next to each dish: 610, 840; Schwarzman's eyes go to his wallet; Keith cuts a tuna sandwich in two, calm",
+       "facts": [
+        "F020",
+        "F073"
+       ]
+      },
+      {
+       "text": "Schwarzman talks with both hands; Keith chews; the whole restaurant seems to wait for that mouthful; the fork stops in the air",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "paper wings, silence, cutlery"
+     ],
+     "beats": [
+      {
+       "line": "L02.02.03",
+       "action": "Garnett Keith; real quote as Schwarzman tells it (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The plan's simple. Buy a whole company, make it better, sell it for more. But companies cost hundreds of millions, so they need other people's money. They write to about five hundred investors. And nobody calls.",
+       "facts": [
+        "F019"
+       ],
+       "keywords": [],
+       "words": 36
+      },
+      {
+       "id": "L02.02.02",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Then Schwarzman gets a lunch with a man from Prudential, the insurance giant. The numbers on the menu look steep, especially the desserts. They're not prices. They're calories.",
+       "facts": [
+        "F020",
+        "F073"
+       ],
+       "keywords": [],
+       "words": 28
+      },
+      {
+       "id": "L02.02.03",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"Why don't you put me down for a hundred million dollars?\"",
+       "facts": [
+        "F021"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L02.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "He says that lunch is \"really what made the firm\". In October 1987, the first fund closes, at eight hundred and fifty million dollars. Four days later, the stock market crashes.",
+       "facts": [
+        "F074",
+        "F023",
+        "F024"
+       ],
+       "keywords": [],
+       "words": 31
+      }
+     ]
+    },
+    {
+     "id": "B02.03",
+     "context": "Read the collar",
+     "where": "a hospital locker room at the end of a night shift, blue light; then a counter with a conveyor belt",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH04"
+     ],
+     "intent": "managed is not owned; the pig enters the story",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the nurse drops a coin in the pig and shuts the locker; behind the locker a chute: the pig slides onto a belt with thousands of others, each with a collar: FIREFIGHTER, TEACHER, NURSE",
+       "facts": [
+        "F027"
+       ]
+      },
+      {
+       "text": "Schwarzman takes her in both hands; close-up of the collar: it still says ROSA'S PENSION; his thumb moves away from the name",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "coin, slide, belt; pop, click"
+     ],
+     "beats": [
+      {
+       "line": "L02.03.03",
+       "action": "the channel's student in 3D, first call to subscribe (D-135, student): comes up, points down, button, click, drops out; 5 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L02.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So look at what they're holding. Two men who started with four hundred thousand dollars, and eight hundred and fifty million that isn't theirs. It belongs to insurers and pension funds. To people like our nurse, who puts a little aside every month and never sees where it goes.",
+       "facts": [
+        "F014",
+        "F025"
+       ],
+       "keywords": [],
+       "words": 49
+      },
+      {
+       "id": "L02.03.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "That's the word to remember. Blackstone manages the money. It holds the pig. But read the collar. The pig's still hers.",
+       "facts": [],
+       "keywords": [],
+       "words": 21
+      },
+      {
+       "id": "L02.03.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Subscribe, right down here, and help me keep an eye on that pig!",
+       "facts": [],
+       "keywords": [],
+       "words": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "C · The cake",
+   "blocks": [
+    {
+     "id": "B03.01",
+     "context": "A corner of the house",
+     "where": "the same office in 1988, now furnished, desk lamps; a small side room behind a half-open door",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH06"
+     ],
+     "intent": "Fink, his fall, his idea; what a bond is",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "Larry Fink, badge, stands at the door in the rain with a box of his things; behind him a graph on an umbrella: up a hundred, down more than a hundred",
+       "facts": [
+        "F029"
+       ]
+      },
+      {
+       "text": "Schwarzman gives him a key and a small sack \"$5 million credit line\"; Fink gives half of an empty plate: 50 %",
+       "facts": [
+        "F030"
+       ]
+      },
+      {
+       "text": "side room: Fink stamps papers one by one, very happy; next door a wrecking ball swings through a cardboard factory; both share one wall, a picture frame jumps at each blow",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "rain, stamp, a far thud"
+     ],
+     "lines": [
+      {
+       "id": "L03.01.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In 1988, another man needs a fresh start. Larry Fink's a bond trader. In one quarter, he made his bank a hundred million dollars. In the next, he lost more than that. Now he wants to build a firm that watches the danger first.",
+       "facts": [
+        "F030",
+        "F029",
+        "F076"
+       ],
+       "keywords": [],
+       "words": 44
+      },
+      {
+       "id": "L03.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Blackstone gives him a five-million-dollar credit line, and takes half of the business.",
+       "facts": [
+        "F030"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L03.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And it's a different trade. A bond's just an IOU. You lend a thousand dollars, you get a little interest every year, and one day you get your thousand back. Nobody makes a film about it. But the world's full of savings that want exactly that. By 1994, Fink's looking after twenty-three billion dollars.",
+       "facts": [
+        "F039"
+       ],
+       "keywords": [],
+       "words": 54
+      }
+     ]
+    },
+    {
+     "id": "B03.02",
+     "context": "All of our people will kill us",
+     "where": "a sign maker's workshop, sparks and warm light",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH06"
+     ],
+     "intent": "why the names look alike; Schwarzman is not worried",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "two signs on trestles: BLACKPEBBLE, the size of a biscuit, and BLACKROCK; Fink holds the small one, disappointed",
+       "facts": [
+        "F032"
+       ]
+      },
+      {
+       "text": "Fink bites his nails; Schwarzman pats his shoulder, looks at the camera a little too confident; behind them, through the window, the first floor of a tower goes up",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "grinder, sparks, one letter that falls"
+     ],
+     "beats": [
+      {
+       "line": "L03.02.02",
+       "action": "Larry Fink; real quote as Schwarzman tells it (male line)"
+      },
+      {
+       "line": "L03.02.03",
+       "action": "Steve Schwarzman; real quote (male line)"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L03.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It needs its own name, with some black in it, for the family. The shortlist's BlackPebble or BlackRock. And as Schwarzman tells it, Fink has a doubt.",
+       "facts": [
+        "F032"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L03.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"If we do something like this, all of our people will kill us.\"",
+       "facts": [
+        "F033"
+       ],
+       "keywords": [],
+       "words": 13
+      },
+      {
+       "id": "L03.02.03",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"I'm not worried about you being successful. I think you're remarkable.\"",
+       "facts": [
+        "F075"
+       ],
+       "keywords": [],
+       "words": 11
+      },
+      {
+       "id": "L03.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "Keep that sentence somewhere safe.",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      }
+     ]
+    },
+    {
+     "id": "B03.03",
+     "context": "Who gets a slice",
+     "where": "a kitchen table at night, one hanging lamp, a birthday cake",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH06",
+      "CH07"
+     ],
+     "intent": "the fight over shares, explained with a cake; the sale",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "the cake BLACKROCK; Blackstone's half is black icing; new people sit down one by one, Fink cuts for each; the black part shrinks to about a third",
+       "facts": [
+        "F035",
+        "F036"
+       ]
+      },
+      {
+       "text": "Schwarzman puts his hand over his slice; Fink's knife stays in the air; the cake, behind them, quietly grows a layer, only the viewer sees it",
+       "facts": []
+      },
+      {
+       "text": "a banker in a coat, sign PNC BANK, lifts the whole cake and leaves money; label \"signed June 1994, completed February 1995\"",
+       "facts": [
+        "F037",
+        "F038"
+       ]
+      },
+      {
+       "text": "two men, one lamp, crumbs; far away in the window the cake is taller than the buildings: \"about 670 times more money managed\"",
+       "facts": [
+        "F043"
+       ]
+      }
+     ],
+     "sound": [
+      "knife on plate, chairs, a door, an empty plate"
+     ],
+     "lines": [
+      {
+       "id": "L03.03.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The trouble starts with a cake. The cake's BlackRock, and Blackstone began with half. But every time Fink finds somebody good, he wants to give them a slice. So Blackstone's half shrinks to about a third. Fink wants to keep cutting. Schwarzman says that's enough.",
+       "facts": [
+        "F035",
+        "F036"
+       ],
+       "keywords": [],
+       "words": 45
+      },
+      {
+       "id": "L03.03.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So what would you rather have? A big slice of a small cake, or a thin slice of one that's still rising?",
+       "facts": [],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L03.03.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "They can't agree. So the whole cake's sold, to a bank from Pittsburgh called PNC. Two hundred and forty million dollars, for all of it.",
+       "facts": [
+        "F037"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L03.03.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Today, that cake's about six hundred and seventy times bigger. Fink calls the split \"a very bitter divorce\". And Schwarzman, well. You know what he calls it.",
+       "facts": [
+        "F043",
+        "F042"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L03.03.05",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "So Blackstone's just let go of the biggest money manager on Earth. What's it got left?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "title": "D · The price list",
+   "blocks": [
+    {
+     "id": "B04.01",
+     "context": "The boarding house",
+     "where": "a huge bright boarding house for piggy banks, rows of small beds up to the ceiling, morning sun",
+     "who": [
+      "NARRATOR",
+      "CH04",
+      "CH06"
+     ],
+     "intent": "what BlackRock does and why it is cheap",
+     "recon": true,
+     "hook": false,
+     "silence_s": 0.5,
+     "show": [
+      {
+       "text": "LINK the empty plate becomes the round bell on a reception desk; Penny is on the desk, small, looking up",
+       "facts": []
+      },
+      {
+       "text": "Fink, in a caretaker's apron, walks along the beds with a list and copies it on each door; two beds in three have the same list",
+       "facts": [
+        "F051"
+       ]
+      },
+      {
+       "text": "his till: a hundred-dollar note goes in, eighteen cents stay, ting",
+       "facts": [
+        "F009"
+       ]
+      }
+     ],
+     "sound": [
+      "bell, small snores, pencil"
+     ],
+     "lines": [
+      {
+       "id": "L04.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "It's got another way to charge. To see it, let's check our pig in at both. BlackRock's a boarding house. It's enormous, and it's tidy. About two thirds of the money there sits in index funds and ETFs. Most of them just copy a list, like the five hundred big American companies you hear about on the news.",
+       "facts": [
+        "F051"
+       ],
+       "keywords": [],
+       "words": 58
+      },
+      {
+       "id": "L04.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Copying a list isn't expensive. So for every hundred dollars, BlackRock brings in about eighteen cents a year.",
+       "facts": [
+        "F009"
+       ],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    },
+    {
+     "id": "B04.02",
+     "context": "The training camp",
+     "where": "a training camp in the hills, dawn, whistle, a gate that shuts",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04"
+     ],
+     "intent": "what Blackstone does; the two prices; the viewer does the sum",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "Schwarzman with a whistle; Penny on a treadmill; the gate closes behind her with a calendar on it: years",
+       "facts": [
+        "F048"
+       ]
+      },
+      {
+       "text": "a board with two lines: \"1 to 2 % a year\" and \"up to 20 % of the gain\"; the owner comes to the fence with a lead, Schwarzman shakes his head, kindly",
+       "facts": [
+        "F045",
+        "F046"
+       ]
+      },
+      {
+       "text": "the scales, example: one hundred goes in, two hundred come out; the extra hundred is laid out as ten notes; two go to the camp, eight to the owner; HOLD on the two notes before he takes them",
+       "facts": []
+      },
+      {
+       "text": "the two tills of the hook come back: 18 cents, 1 dollar 18",
+       "facts": [
+        "F009",
+        "F010"
+       ]
+      }
+     ],
+     "sound": [
+      "whistle, gate, ten soft notes"
+     ],
+     "lines": [
+      {
+       "id": "L04.02.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Blackstone's more of a training camp. The pig goes in for years. You can't come and fetch her on a Tuesday because you've changed your mind. And there are two prices on the board.",
+       "facts": [
+        "F048"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L04.02.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "The first one's small: often one or two percent a year. That's for keeping her, and you owe it even if she comes back thinner.",
+       "facts": [
+        "F045"
+       ],
+       "keywords": [],
+       "words": 25
+      },
+      {
+       "id": "L04.02.03",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "The second one's where it gets interesting. Say she goes in with a hundred dollars, and comes out with two hundred. The camp keeps a fifth of the gain. How much is that?",
+       "facts": [
+        "F046"
+       ],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L04.02.04",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Twenty dollars. The nurse keeps her hundred, and eighty more. In many funds, the camp only gets its share once she's had a minimum first, something like five to eight percent a year.",
+       "facts": [
+        "F047"
+       ],
+       "keywords": [],
+       "words": 33
+      },
+      {
+       "id": "L04.02.05",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Add both prices together, and it's more than a dollar a year for every hundred, against eighteen cents. So a company eleven times smaller brings in more than half as much money as BlackRock.",
+       "facts": [
+        "F009",
+        "F010",
+        "F011",
+        "F012"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L04.02.06",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": true,
+       "text": "But a fifth of the gain's only worth having if the gain's big. So how do you fatten a pig that fast?",
+       "facts": [],
+       "keywords": [],
+       "words": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "title": "E · The hotel",
+   "blocks": [
+    {
+     "id": "B05.01",
+     "context": "The little soap",
+     "where": "a small seaside hotel, afternoon; a bank counter in front of it",
+     "who": [
+      "NARRATOR",
+      "CH04",
+      "CH08"
+     ],
+     "intent": "borrowing explained with one small hotel, both ways",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "LINK the treadmill's belt becomes the revolving door of a hotel, sign \"HOTEL\" and a price tag, example",
+       "facts": []
+      },
+      {
+       "text": "Penny puts in two piles, a banker as wide as a door puts in eight; the hotel grows a floor: twelve; the banker takes his eight back; on Penny's side four: she has doubled, she looks behind her to see whose money it is",
+       "facts": []
+      },
+      {
+       "text": "the film rewinds; same hotel, a storm, eight piles; the banker takes his eight, folds up the lobby and leaves; Penny is alone on the pavement with a tiny bar of hotel soap",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "revolving door, notes, rewind, wind, one small squeak of soap"
+     ],
+     "lines": [
+      {
+       "id": "L05.01.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "You borrow. Take a small hotel that costs a hundred. You put in twenty, and the bank puts in eighty. A few years later, you sell it for a hundred and twenty. The hotel's only gone up by a fifth. But once the bank's got its eighty back, you're left with forty. Your money's doubled.",
+       "facts": [
+        "F052"
+       ],
+       "keywords": [],
+       "words": 55
+      },
+      {
+       "id": "L05.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Now play it the other way. The hotel sells for eighty. The bank takes its eighty. And you're left with the little soap.",
+       "facts": [],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L05.01.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "I've left out the interest, but that's the machine. It makes everything bigger. The wins, and the mistakes.",
+       "facts": [],
+       "keywords": [],
+       "words": 18
+      }
+     ]
+    },
+    {
+     "id": "B05.02",
+     "context": "Twenty-six billion",
+     "where": "a grand hotel at night, October 2007, golden light; then the same lobby in the dark",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04"
+     ],
+     "intent": "Hilton: the biggest bet, the worst moment",
+     "recon": true,
+     "hook": false,
+     "silence_s": 2.0,
+     "show": [
+      {
+       "text": "a real giant of a hotel, sign HILTON; Schwarzman puts down a thin layer of pig money, 5.6, under a mountain of borrowed notes, 20.5; Penny is on top, waving",
+       "facts": [
+        "F055",
+        "F056"
+       ]
+      },
+      {
+       "text": "the lights of the hotel go out floor by floor; newspapers blow through the lobby; a chandelier swings; Penny, thin as a coin; label \"on paper\"",
+       "facts": [
+        "F057"
+       ]
+      },
+      {
+       "text": "HOLD: the nurse, far away, eats her sandwich on a bench; she does not know",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "brass door, switches going off, wind, a chandelier"
+     ],
+     "lines": [
+      {
+       "id": "L05.02.01",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "October 2007. Blackstone buys Hilton, the whole hotel company, for twenty-six billion dollars. Its funds bring less than six. All the rest is borrowed.",
+       "facts": [
+        "F054",
+        "F055",
+        "F056"
+       ],
+       "keywords": [],
+       "words": 24
+      },
+      {
+       "id": "L05.02.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "A year later, the world's in a financial crisis. Hotels are empty. On paper, about seventy percent of the investors' money has gone.",
+       "facts": [
+        "F057"
+       ],
+       "keywords": [],
+       "words": 23
+      },
+      {
+       "id": "L05.02.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And nobody's told the pig's owner.",
+       "facts": [],
+       "keywords": [],
+       "words": 6
+      }
+     ]
+    },
+    {
+     "id": "B05.03",
+     "context": "Eleven years",
+     "where": "the same hotel, dawn after dawn, scaffolding, then full light",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04",
+      "CH08"
+     ],
+     "intent": "why it could wait; the result",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "pigs run to the camp's gate: shut; the gate that was a prison is now a shelter from the storm",
+       "facts": []
+      },
+      {
+       "text": "Hilton buys back its own IOUs from a nervous banker at less than half price; new floors, new keys on the board: \"+36 % rooms by 2013\"",
+       "facts": [
+        "F058",
+        "F059"
+       ]
+      },
+      {
+       "text": "years on the keys: 2010, 2013, 2018; Penny comes down the stairs, fat, in a bathrobe, slippers; Schwarzman holds out a bill, very politely",
+       "facts": [
+        "F058",
+        "F060",
+        "F061"
+       ]
+      }
+     ],
+     "sound": [
+      "gate, keys, slippers, a paper unrolling; pop, click"
+     ],
+     "beats": [
+      {
+       "line": "L05.03.03",
+       "action": "second call to subscribe (D-135): button and click, then the channel picture with +1; 5 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L05.03.01",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "But remember the gate. Nobody can come and take their pig out in the middle of the storm. For once, that helps. Blackstone waits. Hilton buys back some of its own debt for less than half price, and keeps opening rooms: a third more in six years.",
+       "facts": [
+        "F058",
+        "F059"
+       ],
+       "keywords": [],
+       "words": 47
+      },
+      {
+       "id": "L05.03.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "It takes eleven years. In 2018, Blackstone sells its last share. Hilton's made about fourteen billion dollars for the investors. And at the door there's a man with a bill, for up to a fifth of it.",
+       "facts": [
+        "F061",
+        "F062",
+        "F046"
+       ],
+       "keywords": [],
+       "words": 37
+      },
+      {
+       "id": "L05.03.03",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "Still with us? Subscribe, so you don't lose track of the pig.",
+       "facts": [],
+       "keywords": [],
+       "words": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "F · Your street",
+   "blocks": [
+    {
+     "id": "B06.01",
+     "context": "For rent",
+     "where": "a suburban street in Phoenix, 2012, dry evening light, FORECLOSED signs",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04",
+      "CH09"
+     ],
+     "intent": "from hotels to homes; both sides heard",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "LINK the hotel key drops on a doormat; signs flip along the street, one house after the other: FORECLOSED, SOLD, FOR RENT",
+       "facts": [
+        "F063"
+       ]
+      },
+      {
+       "text": "two letters in one mailbox: one from the UN, one from Blackstone; a tenant reads the first, a man in a suit reads the second; nobody is a monster",
+       "facts": [
+        "F065",
+        "F066"
+       ]
+      }
+     ],
+     "sound": [
+      "key, signs that flip, mailbox"
+     ],
+     "lines": [
+      {
+       "id": "L06.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So far it's all been offices and hotels. In 2012, it's houses. After the crisis, a lot of American families have lost theirs, and prices are low. Blackstone buys, twenty-four thousand homes in about a year, and rents them out.",
+       "facts": [
+        "F063"
+       ],
+       "keywords": [],
+       "words": 40
+      },
+      {
+       "id": "L06.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "By the end of 2019, it's sold its last share of that business. It's collected about seven billion dollars, more than twice what it put in.",
+       "facts": [
+        "F064"
+       ],
+       "keywords": [],
+       "words": 26
+      },
+      {
+       "id": "L06.01.03",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "Not everybody claps. UN experts accuse it, and firms like it, of pushing up rents and pushing out tenants. \"While gold is a commodity, housing is not,\" they write. Blackstone answers that it's bringing well-run homes to places that don't have enough of them.",
+       "facts": [
+        "F065",
+        "F066"
+       ],
+       "keywords": [],
+       "words": 44
+      }
+     ]
+    },
+    {
+     "id": "B06.02",
+     "context": "Six in ten thousand",
+     "where": "above the suburb at night, a carpet of small roofs",
+     "who": [
+      "NARRATOR",
+      "CH02",
+      "CH04"
+     ],
+     "intent": "the true size, then the twist about whose money",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "the camera goes up: ten thousand roofs; six light up, one after the other; label \"by Blackstone's own count\"",
+       "facts": [
+        "F068"
+       ]
+      },
+      {
+       "text": "back down to one lit window: the nurse signs a cheque for her rent; the cheque flies to the camp, a crumb of it falls into Penny; the nurse and the pig look at each other",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "six soft switches, pen"
+     ],
+     "beats": [
+      {
+       "line": "L06.02.03",
+       "action": "the nurse, invented line, female voice"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L06.02.01",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So does Blackstone own your street? Probably not. It now has about fifty-eight thousand houses in America. By its own count, that's six in every ten thousand.",
+       "facts": [
+        "F067",
+        "F068"
+       ],
+       "keywords": [],
+       "words": 27
+      },
+      {
+       "id": "L06.02.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "But here's a strange thought. If our nurse rents one of them, and her pension fund's invested in it, then part of her rent goes to her own pig.",
+       "facts": [],
+       "keywords": [],
+       "words": 29
+      },
+      {
+       "id": "L06.02.03",
+       "speaker": "CH02",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "\"So I'm my own landlady?\"",
+       "facts": [],
+       "keywords": [],
+       "words": 5
+      },
+      {
+       "id": "L06.02.04",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "A very, very small one. After the bill.",
+       "facts": [],
+       "keywords": [],
+       "words": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "G · The small door",
+   "blocks": [
+    {
+     "id": "B07.01",
+     "context": "Everybody at once",
+     "where": "a warm hall full of pigs, one low small door at the end, winter light, January 2023",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04"
+     ],
+     "intent": "when savers want out; what the gate costs",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.5,
+     "show": [
+      {
+       "text": "individual pigs queue with little suitcases; sign over the door \"2 % A MONTH\"; one pig gets stuck, the others push",
+       "facts": [
+        "F070"
+       ]
+      },
+      {
+       "text": "behind the wall there is no cash at all, only buildings: a pig tries to carry a staircase away",
+       "facts": []
+      },
+      {
+       "text": "a clock, snow, then spring; the last pig walks out, nobody left; Schwarzman holds the door",
+       "facts": [
+        "F071"
+       ]
+      }
+     ],
+     "sound": [
+      "small feet, a door too small, a clock"
+     ],
+     "lines": [
+      {
+       "id": "L07.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "For a long time, camps like this were for the big owners. Now individual investors have three hundred and thirty billion dollars at Blackstone. And one of its property funds has a small door, so people can take some money out every month.",
+       "facts": [
+        "F072"
+       ],
+       "keywords": [],
+       "words": 43
+      },
+      {
+       "id": "L07.01.02",
+       "speaker": "NARRATOR",
+       "tone": "tension",
+       "thought": false,
+       "relaunch": false,
+       "text": "In January 2023, everybody wants that door. They ask for more than five billion dollars. The fund pays out two percent of its value. They get about a quarter of what they asked for.",
+       "facts": [
+        "F069",
+        "F070"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L07.01.03",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "Nobody's stolen it. It's just that the money's inside buildings, and you can't sell a staircase on a Monday morning. It takes until February 2024 for everybody who asks to be paid in full.",
+       "facts": [
+        "F071"
+       ],
+       "keywords": [],
+       "words": 34
+      },
+      {
+       "id": "L07.01.04",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So before you ask how fast a pig grows, look at the size of the door.",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "title": "Z · The answer",
+   "blocks": [
+    {
+     "id": "B08.01",
+     "context": "Four things on a table",
+     "where": "the empty office of S02, today, evening, the same low sun",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH04"
+     ],
+     "intent": "the full answer, short, one object per part",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "on the carpet, one after the other: the pig, the banker's sack, the camp's calendar, the bill",
+       "facts": []
+      },
+      {
+       "text": "collars pass in front of us: TEACHER, NURSE, FIREFIGHTER",
+       "facts": [
+        "F027"
+       ]
+      }
+     ],
+     "sound": [
+      "four soft sounds"
+     ],
+     "lines": [
+      {
+       "id": "L08.01.01",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "So, how does Blackstone make its money? It takes other people's savings. It adds borrowed money. It waits. Then it keeps up to a fifth of what's grown, and a little every year, even when nothing has.",
+       "facts": [],
+       "keywords": [],
+       "words": 37
+      },
+      {
+       "id": "L08.01.02",
+       "speaker": "NARRATOR",
+       "tone": "calm",
+       "thought": false,
+       "relaunch": false,
+       "text": "And whose money is it? Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters. When it goes well, it goes well for them too. When it doesn't, the pig pays first.",
+       "facts": [
+        "F027"
+       ],
+       "keywords": [],
+       "words": 36
+      }
+     ]
+    },
+    {
+     "id": "B08.02",
+     "context": "One letter",
+     "where": "the pavement between the two towers, early morning; a postman; then the nurse's locker",
+     "who": [
+      "NARRATOR",
+      "CH01",
+      "CH02",
+      "CH04",
+      "CH06"
+     ],
+     "intent": "back to BlackRock, the smile, the last question",
+     "recon": true,
+     "hook": false,
+     "silence_s": 1.0,
+     "show": [
+      {
+       "text": "a postman with a letter \"BLACK…\", the rest is wet; he looks left, looks right; at one window Schwarzman, at the other Fink; both point at the other one",
+       "facts": []
+      },
+      {
+       "text": "the nurse opens her locker: Penny is home, a little fatter, still in the bathrobe; the nurse reads the collar, then the bill tied to the tail",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "birds, a letter, a locker, a small oink"
+     ],
+     "beats": [
+      {
+       "line": "L08.02.03",
+       "action": "third call (D-135): bell, like, share appear together, each moves in turn; 4 s at most"
+      }
+     ],
+     "lines": [
+      {
+       "id": "L08.02.01",
+       "speaker": "NARRATOR",
+       "tone": "irony",
+       "thought": false,
+       "relaunch": false,
+       "text": "As for BlackRock, people still mix up the two names. Schwarzman says that every time it happens, he gets \"a real chuckle\".",
+       "facts": [
+        "F034"
+       ],
+       "keywords": [],
+       "words": 22
+      },
+      {
+       "id": "L08.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "So tell me in the comments. Before this film, which one did you think was which?",
+       "facts": [],
+       "keywords": [],
+       "words": 16
+      },
+      {
+       "id": "L08.02.03",
+       "speaker": "NARRATOR",
+       "tone": "hook",
+       "thought": false,
+       "relaunch": false,
+       "text": "Bell, like, share!",
+       "facts": [],
+       "keywords": [],
+       "words": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "words": 1601,
+  "dialogue_share": 0.007,
+  "est_duration_s": 618.875,
+  "wpm_used": 160
+ }
+}

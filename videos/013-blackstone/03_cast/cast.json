@@ -1,0 +1,284 @@
+{
+ "video": "013-blackstone",
+ "system": "v3",
+ "base_version": "2.1",
+ "base_commit": "b49f203",
+ "characters": [
+  {
+   "id": "CH00",
+   "label": "narrator",
+   "base_id": null,
+   "status": "base",
+   "story": {
+    "archetype": "the storyteller (voice only)",
+    "temperament": "curious, playful, explains",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Z"
+   ],
+   "voice_group": "NARRATOR",
+   "voice": {
+    "brief": "channel narrator (channel/narrator/narrator.json, D-96), fixed",
+    "status": "draft"
+   },
+   "look": {
+    "style": "v3 sticker base 2.1, look sticker3 (D-116)",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH01",
+   "label": "Steve Schwarzman",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "co-founder of Blackstone; cartoon, elegant, never mocked",
+    "temperament": "quick, proud, sure of himself; learns to laugh at one mistake",
+    "real_person": true,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Round sticker head, short grey-white hair combed back, bright blue eyes, wide confident smile, blue suit, white shirt, light tie. Younger in B, C and the first half of D: brown hair. Name badge once, in the hook.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH02",
+   "label": "Rosa, the nurse",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "invented; the savings are hers; the viewer in the film",
+    "temperament": "tired, funny, nobody's fool",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "E",
+    "F",
+    "Z"
+   ],
+   "voice_group": "CH02",
+   "voice": {
+    "brief": "channel female voice, channel/female (LIC-EL-0015), tone irony",
+    "status": "draft"
+   },
+   "look": {
+    "style": "Sticker head, dark curly hair tied up, teal nurse tunic, name badge ROSA, tired eyes, quick smile. In colour.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH03",
+   "label": "Pete Peterson",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "co-founder of Blackstone; cartoon",
+    "temperament": "calm, older, amused",
+    "real_person": true,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "B"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Long head, thinning dark hair, large dark-rimmed glasses, grey suit. Name badge once.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH04",
+   "label": "Penny",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "a pink piggy bank with a name on her collar; no voice",
+    "temperament": "trusting, then thin, then fat; looks at the viewer",
+    "real_person": false,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "no line; mimes",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Pink china pig, big round eyes, coin slot on the back, red collar with a white tag. Body changes: normal, thin, fat, bathrobe.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH05",
+   "label": "Garnett Keith",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "chief investment officer at Prudential in 1987; cartoon",
+    "temperament": "unhurried, eats while he decides",
+    "real_person": true,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "B"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Square head, grey side parting, brown suit, napkin in the collar.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH06",
+   "label": "Larry Fink",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "founder of BlackRock, once inside Blackstone; cartoon",
+    "temperament": "careful, stubborn, generous with slices",
+    "real_person": true,
+    "tier": "key",
+    "speech": "free"
+   },
+   "scenes": [
+    "C",
+    "D",
+    "Z"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "mimes; lines by the narrator, slightly higher (D-138)",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Long oval head, high forehead, dark hair (grey today), thin rimless glasses, navy suit. Name badge once.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH07",
+   "label": "the banker from PNC",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "anonymous man in a coat",
+    "temperament": "polite, strong arms",
+    "real_person": false,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "C"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "no line; mimes",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Anonymous, black and white, long coat, hat.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH08",
+   "label": "the lender",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "anonymous banker, wide as a door",
+    "temperament": "always takes his part first",
+    "real_person": false,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "E"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "no line; mimes",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Anonymous, black and white, very wide, bow tie.",
+    "status": "draft"
+   }
+  },
+  {
+   "id": "CH09",
+   "label": "the tenant",
+   "base_id": null,
+   "status": "described",
+   "story": {
+    "archetype": "anonymous",
+    "temperament": "reads slowly",
+    "real_person": false,
+    "tier": "support",
+    "speech": "free"
+   },
+   "scenes": [
+    "F"
+   ],
+   "voice_group": null,
+   "voice": {
+    "brief": "no line; mimes",
+    "status": "not_needed"
+   },
+   "look": {
+    "style": "Anonymous, black and white, T-shirt.",
+    "status": "draft"
+   }
+  }
+ ]
+}

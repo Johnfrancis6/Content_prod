@@ -1,0 +1,19 @@
+{
+ "video": "013-blackstone",
+ "stage": "block_A",
+ "locks": {
+  "facts": null,
+  "script": null,
+  "audio": null,
+  "picture": null,
+  "mix": null
+ },
+ "waiting_for": null,
+ "blocked": [],
+ "open_notes": {
+  "blocking": 0,
+  "major": 0,
+  "minor": 0
+ },
+ "updated": "2026-12-28T20:00:00Z"
+}
