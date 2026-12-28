@@ -13,7 +13,7 @@ const clip = (dir: keyof typeof CLIPS, at: number, sky: [string, string], ev: Ev
   const n = CLIPS[dir], u = T - at, len = n / 24; if (!n || u < 0 || u >= len) return null;
   return <AbsoluteFill style={{opacity: Math.min(at < 0.01 ? 1 : clamp(u / 0.25), clamp((len - u) / 0.25)), background: `linear-gradient(${sky[0]}, ${sky[1]})`}}><Img src={staticFile(`${DIR}/${dir}/f${pad(Math.min(n - 1, Math.floor(u * 24)))}.jpg`)} style={{width: '100%', height: '100%'}} /></AbsoluteFill>;
 }});
-export const AT = {block: w('L01.01.01', 'keeps') - 0.45, souffle: w('L03.03.02', 'If') - 2.3, tower: w('L04.01.04', 'against') - 0.6};
+export const AT = {block: w('L01.02.01', 'keeps') - 0.45, souffle: w('L03.03.02', 'If') - 2.3, tower: w('L04.01.04', 'against') - 0.6};
 export const Block3D = clip('block', AT.block, ['#6b4a35', '#c08a58']), Souffle3D = clip('souffle', AT.souffle, ['#4c587c', '#39415e']), Tower3D = clip('tower', AT.tower, ['#7f97b4', '#46607f']);
 
 const ss = (t: number, a: number, b: number) => { const x = clamp((t - a) / (b - a)); return x * x * (3 - 2 * x); };

@@ -1,6 +1,6 @@
 {
  "video": "011-china-nvidia",
- "version": 5,
+ "version": 6,
  "locked": false,
  "sections": [
   {
@@ -9,24 +9,24 @@
    "blocks": [
     {
      "id": "B01.01",
-     "context": "Into the bin",
-     "where": "a small workshop at night, one lamp over a bench",
+     "context": "This is an Nvidia chip",
+     "where": "a black table, one white light from above; then a customs hall at night, crates under one searchlight",
      "who": [
       "NARRATOR"
      ],
-     "intent": "a strange gesture, clear without context",
+     "intent": "the subject named and shown in the first sentence, then the enormous figure",
      "recon": true,
      "hook": true,
      "show": [
       {
-       "text": "gloved hands heat a green computer part until the metal shines; tweezers lift one small golden block; the processor slides into a metal bin; small label \"as reported by The Information\"; PACE lively",
+       "text": "one chip alone in the light, its small gold blocks shine; then crates, rows of them, the light sweeping over; label \"678,000 · Jan-June 2026, IDC\"",
        "facts": [
-        "F042"
+        "F001"
        ]
       }
      ],
      "sound": [
-      "hot air gun, a tiny crack, a clang in the bin"
+      "a deep lamp switch, a trolley far away"
      ],
      "lines": [
       {
@@ -35,97 +35,149 @@
        "tone": "hook",
        "thought": false,
        "relaunch": false,
-       "text": "A technician heats a computer part until the metal melts. He keeps one tiny block. The processor? Straight in the bin.",
+       "text": "This is an Nvidia chip. China got more than six hundred thousand of them in six months.",
        "facts": [
-        "F042"
+        "F001"
        ],
        "keywords": [],
-       "words": 21
+       "words": 17
       }
      ]
     },
     {
      "id": "B01.02",
-     "context": "A kitchen full of them",
-     "where": "the workshop, then a huge dark warehouse whose lights come on",
+     "context": "Straight in the bin",
+     "where": "a dark workshop, lit only by the glow of the heat gun",
      "who": [
-      "NARRATOR",
-      "CH01"
+      "NARRATOR"
      ],
-     "intent": "who, the title's paradox, then the stake in one figure",
+     "intent": "the strange gesture; the one who asks what the viewer thinks",
      "recon": true,
      "hook": true,
      "show": [
       {
-       "text": "the lamp swings and lights a wall of green stoves, hundreds of them; the Cook walks in between, tiny; sign on the wall \"678,000 · first half of 2026, IDC\"",
+       "text": "the glow on a face; tweezers lift one small golden block; the processor drops into a metal bin; label \"as reported by The Information\" the whole time; the board is NOT an Nvidia: no green stove, no name",
        "facts": [
-        "F001"
+        "F042"
        ]
       }
      ],
      "sound": [
-      "switches, row after row"
+      "hot air gun, a tiny crack, a clang in the bin"
+     ],
+     "beats": [
+      {
+       "line": "L01.02.02",
+       "action": "the technician's young helper, invented line (male line); he leans over the bin with a torch"
+      }
      ],
      "lines": [
       {
        "id": "L01.02.01",
        "speaker": "NARRATOR",
-       "tone": "tension",
+       "tone": "hook",
        "thought": false,
        "relaunch": false,
-       "text": "That's reportedly happening in China. And China isn't short of Nvidia chips. More than six hundred thousand were delivered there in the first half of 2026 alone.",
+       "text": "And yet, somewhere in China, a technician is reportedly melting an AI chip apart. He keeps one tiny block. The brain? Straight in the bin.",
        "facts": [
-        "F001"
+        "F042"
        ],
        "keywords": [],
-       "words": 27
+       "words": 25
+      },
+      {
+       "id": "L01.02.02",
+       "speaker": "NARRATOR",
+       "tone": "question",
+       "thought": false,
+       "relaunch": false,
+       "text": "Wait. Isn't that the important bit?",
+       "facts": [],
+       "keywords": [],
+       "words": 6
       }
      ]
     },
     {
      "id": "B01.03",
-     "context": "The question",
-     "where": "the warehouse",
+     "context": "Four thousand dollars",
+     "where": "a night counter, lit by a till",
      "who": [
-      "NARRATOR",
-      "CH01",
-      "CH02"
+      "NARRATOR"
      ],
-     "intent": "the central question, then one short one",
+     "intent": "the block is worth a fortune: the stake",
      "recon": true,
      "hook": true,
-     "silence_s": 1.0,
      "show": [
       {
-       "text": "HOLD: the Cook puts his hand on one green stove; it opens one sleepy eye; on \"missing\", the camera goes round behind it: three empty sockets on the wall",
-       "facts": []
+       "text": "the block in a small evidence bag on the counter; the till counts up and lights the broker's face; label \"one broker, quoted by The Information\"",
+       "facts": [
+        "F043"
+       ]
       }
      ],
      "sound": [
-      "silence before the question"
+      "till keys, a drawer"
      ],
      "lines": [
       {
        "id": "L01.03.01",
        "speaker": "NARRATOR",
-       "tone": "question",
+       "tone": "irony",
        "thought": false,
        "relaunch": false,
-       "text": "So why can't China just make its own Nvidia? What's missing?",
-       "facts": [],
+       "text": "Not here. According to one broker, a block like that went from a few hundred dollars to about four thousand. In a year.",
+       "facts": [
+        "F043"
+       ],
        "keywords": [],
-       "words": 11
-      },
+       "words": 23
+      }
+     ]
+    },
+    {
+     "id": "B01.04",
+     "context": "In your kitchen",
+     "where": "an investigator's wall with one lamp; then a dark home kitchen, one light comes on",
+     "who": [
+      "NARRATOR",
+      "CH01"
+     ],
+     "intent": "two questions, then the promise of the trip",
+     "recon": true,
+     "hook": true,
+     "silence_s": 0.8,
+     "show": [
       {
-       "id": "L01.03.02",
+       "text": "a hand pins the evidence bag on a map wall, threads run to three empty frames; then the bag lands on a kitchen table, the light comes on, the Cook in pyjama hat blinks at it",
+       "facts": []
+      }
+     ],
+     "sound": [
+      "a pin, a thread, a light switch"
+     ],
+     "lines": [
+      {
+       "id": "L01.04.01",
        "speaker": "NARRATOR",
        "tone": "question",
        "thought": false,
        "relaunch": false,
-       "text": "And who throws away the processor?",
+       "text": "So what's inside it? And why can't China just build its own Nvidia?",
        "facts": [],
        "keywords": [],
-       "words": 6
+       "words": 13
+      },
+      {
+       "id": "L01.04.02",
+       "speaker": "NARRATOR",
+       "tone": "reveal",
+       "thought": false,
+       "relaunch": false,
+       "text": "To find out, we're taking one apart. In your kitchen.",
+       "facts": [],
+       "keywords": [],
+       "words": 10
       }
      ]
     }
@@ -174,10 +226,10 @@
        "tone": "calm",
        "thought": false,
        "relaunch": false,
-       "text": "To see why he bins it, you need a kitchen. Yours. One morning, the best stove in the world is sitting in it. Don't ask how it got there.",
+       "text": "One morning, the best stove in the world is sitting in it. Don't ask how it got there.",
        "facts": [],
        "keywords": [],
-       "words": 29
+       "words": 18
       },
       {
        "id": "L02.01.02",
@@ -1928,9 +1980,9 @@
   }
  ],
  "stats": {
-  "words": 1884,
+  "words": 1902,
   "dialogue_share": 0.0,
-  "est_duration_s": 731.5,
+  "est_duration_s": 738.05,
   "wpm_used": 160
  }
 }

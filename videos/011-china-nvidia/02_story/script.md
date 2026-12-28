@@ -1,4 +1,4 @@
-# 011-china-nvidia — Script v3 (2026-12-27)
+# 011-china-nvidia — Script v4 (2026-12-28, new hook)
 <!-- Master file. script.json is generated from it by `wd-validate convert`; never edit script.json by hand. Readable French version for Franco: script_fr.md. -->
 <!-- Built on synopsis_fr.md, cast.json, facts.json. The agent wrote the scenes (D-143). Title: "China Has Nvidia's Chips. So What's Missing?", thumbnail N1. -->
 <!-- Voices (D-111, D-138): NARRATOR says everything, characters' lines and the student included (beat "male line" or "student" = its own take, slightly higher). Nobody else speaks. Lines marked "invented" in the beats are never shown as real quotes. -->
@@ -6,40 +6,53 @@
 <!-- Picture (D-125 to D-129, D-144 for 011): no shot over 10 s without a new action, angle or object; no empty set over 1.5 s; one clear light source per place, a foreground object in each establishing shot. 3D passages (D-136) marked "3D". -->
 
 ## S01 · A · The hook
-### B01.01 · Into the bin
-> where: a small workshop at night, one lamp over a bench
+### B01.01 · This is an Nvidia chip
+> where: a black table, one white light from above; then a customs hall at night, crates under one searchlight
 > who: NARRATOR
-> intent: a strange gesture, clear without context
+> intent: the subject named and shown in the first sentence, then the enormous figure
 > recon: yes
 > hook: yes
-> show: gloved hands heat a green computer part until the metal shines; tweezers lift one small golden block; the processor slides into a metal bin; small label "as reported by The Information" [F042]; PACE lively
+> show: one chip alone in the light, its small gold blocks shine; then crates, rows of them, the light sweeping over; label "678,000 · Jan-June 2026, IDC" [F001]
+> sound: a deep lamp switch, a trolley far away
+
+NARRATOR (hook): This is an Nvidia chip. China got more than six hundred thousand of them in six months [F001].
+
+### B01.02 · Straight in the bin
+> where: a dark workshop, lit only by the glow of the heat gun
+> who: NARRATOR
+> intent: the strange gesture; the one who asks what the viewer thinks
+> recon: yes
+> hook: yes
+> show: the glow on a face; tweezers lift one small golden block; the processor drops into a metal bin; label "as reported by The Information" the whole time [F042]; the board is NOT an Nvidia: no green stove, no name
+> beat L01.02.02: the technician's young helper, invented line (male line); he leans over the bin with a torch
 > sound: hot air gun, a tiny crack, a clang in the bin
 
-NARRATOR (hook): A technician heats a computer part until the metal melts. He keeps one tiny block. The processor? Straight in the bin [F042].
+NARRATOR (hook): And yet, somewhere in China, a technician is reportedly melting an AI chip apart [F042]. He keeps one tiny block. The brain? Straight in the bin.
+NARRATOR (question): Wait. Isn't that the important bit?
 
-### B01.02 · A kitchen full of them
-> where: the workshop, then a huge dark warehouse whose lights come on
+### B01.03 · Four thousand dollars
+> where: a night counter, lit by a till
+> who: NARRATOR
+> intent: the block is worth a fortune: the stake
+> recon: yes
+> hook: yes
+> show: the block in a small evidence bag on the counter; the till counts up and lights the broker's face; label "one broker, quoted by The Information" [F043]
+> sound: till keys, a drawer
+
+NARRATOR (irony): Not here. According to one broker, a block like that went from a few hundred dollars to about four thousand. In a year [F043].
+
+### B01.04 · In your kitchen
+> where: an investigator's wall with one lamp; then a dark home kitchen, one light comes on
 > who: NARRATOR, CH01
-> intent: who, the title's paradox, then the stake in one figure
+> intent: two questions, then the promise of the trip
 > recon: yes
 > hook: yes
-> show: the lamp swings and lights a wall of green stoves, hundreds of them; the Cook walks in between, tiny; sign on the wall "678,000 · first half of 2026, IDC" [F001]
-> sound: switches, row after row
+> silence: 0.8
+> show: a hand pins the evidence bag on a map wall, threads run to three empty frames; then the bag lands on a kitchen table, the light comes on, the Cook in pyjama hat blinks at it
+> sound: a pin, a thread, a light switch
 
-NARRATOR (tension): That's reportedly happening in China. And China isn't short of Nvidia chips. More than six hundred thousand were delivered there in the first half of 2026 alone [F001].
-
-### B01.03 · The question
-> where: the warehouse
-> who: NARRATOR, CH01, CH02
-> intent: the central question, then one short one
-> recon: yes
-> hook: yes
-> silence: 1.0
-> show: HOLD: the Cook puts his hand on one green stove; it opens one sleepy eye; on "missing", the camera goes round behind it: three empty sockets on the wall
-> sound: silence before the question
-
-NARRATOR (question): So why can't China just make its own Nvidia? What's missing?
-NARRATOR (question): And who throws away the processor?
+NARRATOR (question): So what's inside it? And why can't China just build its own Nvidia?
+NARRATOR (reveal): To find out, we're taking one apart. In your kitchen.
 
 ## S02 · B · The best stove in the world
 ### B02.01 · On your kitchen table
@@ -54,7 +67,7 @@ NARRATOR (question): And who throws away the processor?
 > beat L02.01.04: the channel's student in 3D, first call to subscribe (D-135, student; T2: with a reason): comes up, points down, button, click, drops out; 6 s at most
 > sound: a scraping door, a table that groans; pop, click
 
-NARRATOR (calm): To see why he bins it, you need a kitchen. Yours. One morning, the best stove in the world is sitting in it. Don't ask how it got there.
+NARRATOR (calm): One morning, the best stove in the world is sitting in it. Don't ask how it got there.
 NARRATOR (calm): That's an Nvidia chip. It's a stove for artificial intelligence. You pour in numbers, mountains of them. It cooks them, very fast. And out comes a chatbot.
 NARRATOR (question, relaunch): You want to build one just like it. So you grab a screwdriver.
 NARRATOR (irony): Subscribe, right down here! We take giants apart, so you see how they really work.

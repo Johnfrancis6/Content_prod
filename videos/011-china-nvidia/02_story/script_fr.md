@@ -4,16 +4,19 @@
 
 ## A · The hook
 
-Un technicien chauffe une pièce d'ordinateur jusqu'à faire fondre le métal. Il garde un tout petit bloc. Le processeur ? Directement à la poubelle.
+Voici une puce Nvidia. La Chine en a reçu plus de six cent mille en six mois.
 
-Selon la presse, ça se passe en Chine. Et la Chine ne manque pas de puces Nvidia. Plus de six cent mille y ont été livrées rien qu'au premier semestre 2026.
+Pourtant, quelque part en Chine, un technicien ferait fondre une puce d'IA. Il garde un tout petit bloc. Le cerveau ? À la poubelle.
+Attends. C'est pas la partie importante ?
 
-Alors pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ? Que lui manque-t-il ?
-Et qui jette le processeur ?
+Pas ici. Selon un courtier, un bloc pareil est passé de quelques centaines de dollars à environ quatre mille. En un an.
+
+Alors, qu'y a-t-il dedans ? Et pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ?
+Pour le savoir, on va en démonter une. Dans votre cuisine.
 
 ## B · The best stove in the world
 
-Pour comprendre son geste, il faut une cuisine. La vôtre. Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.
+Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.
 C'est une puce Nvidia. Un fourneau pour l'intelligence artificielle. On y verse des nombres, des montagnes de nombres. Il les cuit, très vite. Et il en sort un chatbot.
 Vous voulez fabriquer le même. Alors, vous prenez un tournevis.
 Abonnez-vous, juste ici ! On démonte les géants, pour voir comment ils marchent.

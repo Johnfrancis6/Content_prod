@@ -18,258 +18,267 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 ## S01 · The hook
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 001 | 0:00.0 | 4.0 s | cut | x1.6 to x2.8 | solder melts, the golden block, the bin |
-| 002 | 0:04.0 | 2.0 s | cut | x1.5 to x2.3 | solder melts, the golden block, the bin |
-| 003 | 0:06.0 | 2.5 s | cut | x1.3 to x2.1 | solder melts, the golden block, the bin |
-| 004 | 0:08.4 | 4.7 s | cut | x2.1 to x1.9 | the depot lights up row by row |
-| 005 | 0:13.1 | 4.8 s | cut | x1.3 to x1.1 | the depot lights up row by row |
-| 006 | 0:17.9 | 3.2 s | cut | x1.4 to x1.6 | one eye opens; three empty sockets (HOLD) |
-| 007 | 0:21.1 | 1.8 s | cut | x1.0 to x1.4 | one eye opens; three empty sockets (HOLD) |
-| 008 | 0:22.9 | 2.6 s | cut | x1.3 to x1.8 | one eye opens; three empty sockets (HOLD) |
+| 001 | 0:00.0 | 1.5 s | cut | x1.7 to x1.1 | an Nvidia chip, alone under one lamp |
+| 002 | 0:01.5 | 0.6 s | cut | x1.9 to x1.6 | the cargo yard: crates under a searchlight |
+| 003 | 0:02.1 | 2.6 s | cut | x1.1 to x1.0 | the cargo yard: crates under a searchlight |
+| 004 | 0:04.7 | 2.2 s | cut | x2.9 to x2.3 | a dark workshop, lit by the heat gun |
+| 005 | 0:06.8 | 3.0 s | cut | x1.4 to x1.5 | a dark workshop, lit by the heat gun |
+| 006 | 0:09.8 | 1.9 s | cut | x1.9 to x2.7 | a dark workshop, lit by the heat gun |
+| 007 | 0:11.7 | 2.1 s | cut | x1.4 to x1.9 | a dark workshop, lit by the heat gun |
+| 008 | 0:13.8 | 1.5 s | cut | x1.4 to x1.6 | a dark workshop, lit by the heat gun |
+| 009 | 0:15.3 | 0.7 s | cut | x2.3 to x2.4 | a dark workshop, lit by the heat gun |
+| 010 | 0:16.0 | 2.2 s | cut | x1.8 to x1.6 | a night counter, lit by the till |
+| 011 | 0:18.2 | 1.1 s | cut | x2.6 to x2.4 | a night counter, lit by the till |
+| 012 | 0:19.3 | 1.4 s | cut | x1.4 to x1.6 | a night counter, lit by the till |
+| 013 | 0:20.7 | 0.4 s | cut | x2.1 to x2.0 | a night counter, lit by the till |
+| 014 | 0:21.1 | 1.4 s | cut | x1.1 to x1.2 | a night counter, lit by the till |
+| 015 | 0:22.6 | 1.7 s | cut | x2.2 to x1.9 | the wall of the inquiry: the block, three empty frames |
+| 016 | 0:24.2 | 2.8 s | cut | x1.3 to x1.0 | the wall of the inquiry: the block, three empty frames |
+| 017 | 0:27.1 | 2.6 s | cut | x1.2 to x1.4 | the kitchen at night; the light comes on |
+| 018 | 0:29.7 | 1.0 s | cut | x1.1 to x1.2 | the kitchen at night; the light comes on |
 
 ## S02 · The best stove in the world
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 009 | 0:25.5 | 4.7 s | cut | x1.3 to x1.1 | the best stove lands on the table |
-| 010 | 0:30.2 | 2.7 s | continue | x1.1 to x1.2 | the best stove lands on the table |
-| 011 | 0:32.8 | 1.4 s | cut | x2.0 to x2.1 | the best stove lands on the table |
-| 012 | 0:34.3 | 4.3 s | cut | x1.8 to x1.4 | the best stove lands on the table |
-| 013 | 0:38.6 | 2.5 s | cut | x1.4 to x1.5 | the best stove lands on the table |
-| 014 | 0:41.1 | 1.5 s | cut | x2.4 to x2.6 | the best stove lands on the table |
-| 015 | 0:42.6 | 1.7 s | cut | x1.4 to x1.6 | the best stove lands on the table |
-| 016 | 0:44.4 | 3.8 s | cut | x1.3 to x1.7 | the best stove lands on the table |
-| 017 | 0:48.2 | 7.1 s | cut | x1.6 to x1.8 | the best stove lands on the table |
-| 018 | 0:55.3 | 1.6 s | cut | x1.6 to x1.8 | all the screws out, no crystal; the red stove |
-| 019 | 0:57.0 | 3.0 s | cut | x1.7 to x2.2 | all the screws out, no crystal; the red stove |
-| 020 | 1:00.0 | 2.5 s | cut | x1.6 to x1.8 | all the screws out, no crystal; the red stove |
-| 021 | 1:02.5 | 4.8 s | cut | x1.1 to x1.3 | all the screws out, no crystal; the red stove |
-| 022 | 1:07.3 | 1.8 s | cut | x1.9 to x2.1 | all the screws out, no crystal; the red stove |
-| 023 | 1:09.2 | 1.8 s | cut | x1.1 to x1.1 | two pots: one boils, one is half way |
-| 024 | 1:10.9 | 2.1 s | cut | x1.9 to x1.8 | two pots: one boils, one is half way |
-| 025 | 1:13.0 | 3.7 s | cut | x1.7 to x1.4 | two pots: one boils, one is half way |
-| 026 | 1:16.7 | 3.6 s | cut | x1.4 to x1.6 | the founder says it himself; late dinner |
-| 027 | 1:20.3 | 4.3 s | cut | x1.3 to x1.5 | the founder says it himself; late dinner |
-| 028 | 1:24.6 | 3.5 s | cut | x1.1 to x1.1 | the queue at the rival shop |
-| 029 | 1:28.1 | 2.2 s | continue | x1.1 to x1.3 | the queue at the rival shop |
-| 030 | 1:30.3 | 5.4 s | cut | x1.4 to x1.5 | the queue at the rival shop |
-| 031 | 1:35.7 | 1.8 s | cut | x2.0 to x2.1 | the queue at the rival shop |
-| 032 | 1:37.4 | 4.4 s | cut | x1.5 to x1.4 | the big ones are stopped, the camping ones pass |
-| 033 | 1:41.8 | 2.2 s | cut | x1.7 to x2.1 | the big ones are stopped, the camping ones pass |
-| 034 | 1:44.1 | 3.3 s | cut | x1.2 to x1.3 | across the street: sold out |
-| 035 | 1:47.4 | 4.1 s | cut | x1.5 to x1.6 | across the street: sold out |
-| 036 | 1:51.5 | 2.3 s | continue | x1.6 to x1.7 | across the street: sold out |
+| 019 | 0:30.7 | 3.7 s | cut | x1.3 to x1.2 | the best stove lands on the table |
+| 020 | 0:34.4 | 1.5 s | cut | x2.0 to x2.1 | the best stove lands on the table |
+| 021 | 0:35.9 | 4.3 s | cut | x1.8 to x1.4 | the best stove lands on the table |
+| 022 | 0:40.2 | 2.5 s | cut | x1.4 to x1.5 | the best stove lands on the table |
+| 023 | 0:42.7 | 1.5 s | cut | x2.4 to x2.6 | the best stove lands on the table |
+| 024 | 0:44.3 | 1.7 s | cut | x1.4 to x1.6 | the best stove lands on the table |
+| 025 | 0:46.0 | 3.8 s | cut | x1.3 to x1.7 | the best stove lands on the table |
+| 026 | 0:49.8 | 7.1 s | cut | x1.6 to x1.8 | the best stove lands on the table |
+| 027 | 0:57.0 | 1.6 s | cut | x1.6 to x1.8 | all the screws out, no crystal; the red stove |
+| 028 | 0:58.6 | 3.0 s | cut | x1.7 to x2.2 | all the screws out, no crystal; the red stove |
+| 029 | 1:01.6 | 2.5 s | cut | x1.6 to x1.8 | all the screws out, no crystal; the red stove |
+| 030 | 1:04.2 | 4.8 s | cut | x1.1 to x1.3 | all the screws out, no crystal; the red stove |
+| 031 | 1:09.0 | 1.8 s | cut | x1.9 to x2.1 | all the screws out, no crystal; the red stove |
+| 032 | 1:10.8 | 1.8 s | cut | x1.1 to x1.1 | two pots: one boils, one is half way |
+| 033 | 1:12.5 | 2.1 s | cut | x1.9 to x1.8 | two pots: one boils, one is half way |
+| 034 | 1:14.6 | 3.7 s | cut | x1.7 to x1.4 | two pots: one boils, one is half way |
+| 035 | 1:18.4 | 3.6 s | cut | x1.4 to x1.6 | the founder says it himself; late dinner |
+| 036 | 1:21.9 | 4.3 s | cut | x1.3 to x1.5 | the founder says it himself; late dinner |
+| 037 | 1:26.2 | 3.5 s | cut | x1.1 to x1.1 | the queue at the rival shop |
+| 038 | 1:29.7 | 2.2 s | continue | x1.1 to x1.3 | the queue at the rival shop |
+| 039 | 1:31.9 | 5.4 s | cut | x1.4 to x1.5 | the queue at the rival shop |
+| 040 | 1:37.3 | 1.8 s | cut | x2.0 to x2.1 | the queue at the rival shop |
+| 041 | 1:39.1 | 4.4 s | cut | x1.5 to x1.4 | the big ones are stopped, the camping ones pass |
+| 042 | 1:43.5 | 2.2 s | cut | x1.7 to x2.1 | the big ones are stopped, the camping ones pass |
+| 043 | 1:45.7 | 3.3 s | cut | x1.2 to x1.3 | across the street: sold out |
+| 044 | 1:49.0 | 4.1 s | cut | x1.5 to x1.6 | across the street: sold out |
+| 045 | 1:53.1 | 2.3 s | continue | x1.6 to x1.7 | across the street: sold out |
 
 ## S03 · The cookbook
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 037 | 1:53.8 | 2.9 s | cut | x1.2 to x1.4 | a recipe known by heart |
-| 038 | 1:56.7 | 3.0 s | cut | x2.4 to x2.6 | a recipe known by heart |
-| 039 | 1:59.7 | 1.6 s | cut | x1.6 to x1.9 | a recipe known by heart |
-| 040 | 2:01.3 | 1.8 s | cut | x1.1 to x1.3 | the knob is on the other side; the flame |
-| 041 | 2:03.1 | 2.4 s | cut | x2.3 to x2.7 | the knob is on the other side; the flame |
-| 042 | 2:05.4 | 2.3 s | cut | x1.7 to x1.8 | the knob is on the other side; the flame |
-| 043 | 2:07.7 | 1.8 s | cut | x2.3 to x2.5 | the knob is on the other side; the flame |
-| 044 | 2:09.5 | 2.5 s | cut | x1.5 to x1.2 | the wall of books, the cooks |
-| 045 | 2:12.0 | 2.8 s | continue | x1.2 to x1.5 | the wall of books, the cooks |
-| 046 | 2:14.9 | 5.6 s | cut | x1.1 to x1.4 | the wall of books, the cooks |
-| 047 | 2:20.4 | 4.6 s | cut | x1.1 to x1.4 | the wall of books, the cooks |
-| 048 | 2:25.0 | 3.7 s | cut | x1.4 to x1.7 | somebody already burnt it |
-| 049 | 2:28.8 | 2.2 s | continue | x1.7 to x2.0 | somebody already burnt it |
-| 050 | 2:30.9 | 2.1 s | cut | x1.3 to x1.4 | copy by hand |
-| 051 | 2:33.0 | 2.2 s | cut | x1.9 to x2.2 | copy by hand |
-| 052 | 2:35.2 | 3.9 s | cut | x1.7 to x1.4 | copy by hand |
-| 053 | 2:39.1 | 2.3 s | cut | x1.9 to x2.0 | three people, one month; ten people, six months |
-| 054 | 2:41.4 | 4.1 s | cut | x1.1 to x1.2 | three people, one month; ten people, six months |
-| 055 | 2:45.5 | 3.0 s | cut | x1.3 to x1.1 | three people, one month; ten people, six months |
-| 056 | 2:48.5 | 1.3 s | cut | x2.0 to x2.2 | three people, one month; ten people, six months |
-| 057 | 2:49.8 | 1.5 s | cut | x1.3 to x1.4 | three people, one month; ten people, six months |
-| 058 | 2:51.2 | 2.3 s | cut | x1.6 to x1.4 | the same dish |
-| 059 | 2:53.5 | 2.6 s | continue | x1.4 to x1.5 | the same dish |
-| 060 | 2:56.1 | 2.6 s | cut | x1.4 to x1.1 | DeepSeek is pushed to the red stove |
-| 061 | 2:58.7 | 3.2 s | continue | x1.1 to x1.3 | DeepSeek is pushed to the red stove |
-| 062 | 3:01.9 | 2.5 s | cut | x1.1 to x1.3 | DeepSeek is pushed to the red stove |
-| 063 | 3:04.4 | 2.5 s | cut | x1.7 to x1.9 | DeepSeek is pushed to the red stove |
-| 064 | 3:06.9 | 4.6 s | cut | x1.3 to x1.4 | a giant souffle; one stove lets go |
-| 065 | 3:11.6 | 2.8 s | cut | x1.4 to x1.1 | a giant souffle; one stove lets go |
-| 066 | 3:14.3 | 2.9 s | cut | x1.6 to x1.4 | a giant souffle; one stove lets go |
-| 067 | 3:17.2 | 2.1 s | cut | x1.1 to x1.3 | months in front of the glass (HOLD) (HOLD) |
-| 068 | 3:19.3 | 1.3 s | cut | x2.1 to x2.4 | months in front of the glass (HOLD) (HOLD) |
-| 069 | 3:20.6 | 3.7 s | cut | x2.0 to x2.1 | months in front of the glass (HOLD) (HOLD) |
-| 070 | 3:24.4 | 2.6 s | cut | x1.2 to x1.4 | back to the green stove |
-| 071 | 3:27.0 | 2.2 s | cut | x1.7 to x1.9 | back to the green stove |
-| 072 | 3:29.2 | 4.3 s | cut | x1.4 to x1.6 | back to the green stove |
-| 073 | 3:33.4 | 3.4 s | cut | x1.6 to x1.4 | the box, the book, the butter |
-| 074 | 3:36.8 | 3.0 s | cut | x1.5 to x1.8 | the box, the book, the butter |
-| 075 | 3:39.8 | 2.6 s | cut | x1.2 to x1.3 | the box, the book, the butter |
-| 076 | 3:42.4 | 3.1 s | cut | x1.3 to x1.5 | the box, the book, the butter |
+| 046 | 1:55.4 | 2.9 s | cut | x1.2 to x1.4 | a recipe known by heart |
+| 047 | 1:58.3 | 3.0 s | cut | x2.4 to x2.6 | a recipe known by heart |
+| 048 | 2:01.3 | 1.6 s | cut | x1.6 to x1.9 | a recipe known by heart |
+| 049 | 2:02.9 | 1.8 s | cut | x1.1 to x1.3 | the knob is on the other side; the flame |
+| 050 | 2:04.7 | 2.4 s | cut | x2.3 to x2.7 | the knob is on the other side; the flame |
+| 051 | 2:07.1 | 2.3 s | cut | x1.7 to x1.8 | the knob is on the other side; the flame |
+| 052 | 2:09.4 | 1.8 s | cut | x2.3 to x2.5 | the knob is on the other side; the flame |
+| 053 | 2:11.1 | 2.5 s | cut | x1.5 to x1.2 | the wall of books, the cooks |
+| 054 | 2:13.7 | 2.8 s | continue | x1.2 to x1.5 | the wall of books, the cooks |
+| 055 | 2:16.5 | 5.6 s | cut | x1.1 to x1.4 | the wall of books, the cooks |
+| 056 | 2:22.1 | 4.6 s | cut | x1.1 to x1.4 | the wall of books, the cooks |
+| 057 | 2:26.7 | 3.7 s | cut | x1.4 to x1.7 | somebody already burnt it |
+| 058 | 2:30.4 | 2.2 s | continue | x1.7 to x2.0 | somebody already burnt it |
+| 059 | 2:32.5 | 2.1 s | cut | x1.3 to x1.4 | copy by hand |
+| 060 | 2:34.7 | 2.1 s | cut | x1.9 to x2.2 | copy by hand |
+| 061 | 2:36.8 | 3.9 s | cut | x1.7 to x1.4 | copy by hand |
+| 062 | 2:40.7 | 2.3 s | cut | x1.9 to x2.0 | three people, one month; ten people, six months |
+| 063 | 2:43.0 | 4.1 s | cut | x1.1 to x1.2 | three people, one month; ten people, six months |
+| 064 | 2:47.1 | 3.0 s | cut | x1.3 to x1.1 | three people, one month; ten people, six months |
+| 065 | 2:50.1 | 1.3 s | cut | x2.0 to x2.2 | three people, one month; ten people, six months |
+| 066 | 2:51.4 | 1.5 s | cut | x1.3 to x1.4 | three people, one month; ten people, six months |
+| 067 | 2:52.9 | 2.3 s | cut | x1.6 to x1.4 | the same dish |
+| 068 | 2:55.1 | 2.6 s | continue | x1.4 to x1.5 | the same dish |
+| 069 | 2:57.7 | 2.6 s | cut | x1.4 to x1.1 | DeepSeek is pushed to the red stove |
+| 070 | 3:00.3 | 3.2 s | continue | x1.1 to x1.3 | DeepSeek is pushed to the red stove |
+| 071 | 3:03.5 | 2.5 s | cut | x1.1 to x1.3 | DeepSeek is pushed to the red stove |
+| 072 | 3:06.1 | 2.5 s | cut | x1.7 to x1.9 | DeepSeek is pushed to the red stove |
+| 073 | 3:08.6 | 4.6 s | cut | x1.3 to x1.4 | a giant souffle; one stove lets go |
+| 074 | 3:13.2 | 2.8 s | cut | x1.4 to x1.1 | a giant souffle; one stove lets go |
+| 075 | 3:16.0 | 2.9 s | cut | x1.6 to x1.4 | a giant souffle; one stove lets go |
+| 076 | 3:18.8 | 2.1 s | cut | x1.1 to x1.3 | months in front of the glass (HOLD) (HOLD) |
+| 077 | 3:20.9 | 1.3 s | cut | x2.1 to x2.4 | months in front of the glass (HOLD) (HOLD) |
+| 078 | 3:22.3 | 3.7 s | cut | x2.0 to x2.1 | months in front of the glass (HOLD) (HOLD) |
+| 079 | 3:26.0 | 2.6 s | cut | x1.2 to x1.4 | back to the green stove |
+| 080 | 3:28.6 | 2.2 s | cut | x1.7 to x1.9 | back to the green stove |
+| 081 | 3:30.8 | 4.3 s | cut | x1.4 to x1.6 | back to the green stove |
+| 082 | 3:35.0 | 3.4 s | cut | x1.6 to x1.4 | the box, the book, the butter |
+| 083 | 3:38.4 | 3.0 s | cut | x1.5 to x1.8 | the box, the book, the butter |
+| 084 | 3:41.4 | 2.6 s | cut | x1.2 to x1.3 | the box, the book, the butter |
+| 085 | 3:44.0 | 3.1 s | cut | x1.3 to x1.5 | the box, the book, the butter |
 
 ## S04 · The fridge
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 077 | 3:45.5 | 3.1 s | cut | x1.0 to x1.7 | one egg at a time |
-| 078 | 3:48.6 | 1.5 s | cut | x1.3 to x1.6 | one egg at a time |
-| 079 | 3:50.1 | 2.5 s | cut | x1.4 to x1.4 | one egg at a time |
-| 080 | 3:52.7 | 2.6 s | cut | x1.2 to x1.6 | the stove cooks air |
-| 081 | 3:55.3 | 1.4 s | cut | x2.2 to x2.4 | the stove cooks air |
-| 082 | 3:56.7 | 4.3 s | cut | x1.2 to x1.4 | numbers arrive one by one |
-| 083 | 4:01.0 | 1.7 s | cut | x1.1 to x1.4 | numbers arrive one by one |
-| 084 | 4:02.6 | 2.3 s | cut | x1.9 to x2.2 | numbers arrive one by one |
-| 085 | 4:04.9 | 3.1 s | cut | x1.2 to x1.3 | the fridge becomes a tower against the stove |
-| 086 | 4:08.0 | 1.6 s | cut | x1.6 to x1.8 | the fridge becomes a tower against the stove |
-| 087 | 4:09.6 | 2.2 s | cut | x1.5 to x1.3 | the fridge becomes a tower against the stove |
-| 088 | 4:11.8 | 6.1 s | cut | x1.2 to x1.3 | the fridge becomes a tower against the stove |
-| 089 | 4:17.8 | 3.6 s | cut | x1.1 to x1.3 | three makers |
-| 090 | 4:21.4 | 1.8 s | cut | x1.5 to x1.8 | three makers |
-| 091 | 4:23.3 | 2.9 s | cut | x1.1 to x1.3 | the notice, the sale, the shutter |
-| 092 | 4:26.2 | 2.0 s | cut | x1.6 to x1.8 | the notice, the sale, the shutter |
-| 093 | 4:28.2 | 2.8 s | cut | x1.8 to x2.0 | the notice, the sale, the shutter |
-| 094 | 4:31.0 | 2.7 s | cut | x1.0 to x1.3 | the notice, the sale, the shutter |
-| 095 | 4:33.7 | 7.3 s | cut | x1.1 to x1.3 | the notice, the sale, the shutter |
-| 096 | 4:41.0 | 1.8 s | cut | x1.1 to x1.4 | the notice, the sale, the shutter |
-| 097 | 4:42.8 | 3.0 s | cut | x1.1 to x1.2 | the shelves empty |
-| 098 | 4:45.8 | 3.1 s | cut | x1.6 to x1.4 | the shelves empty |
-| 099 | 4:48.9 | 3.1 s | cut | x1.8 to x2.1 | the shelves empty |
-| 100 | 4:52.1 | 3.0 s | cut | x1.1 to x1.4 | the inspector looks at the wrong part |
-| 101 | 4:55.0 | 2.1 s | cut | x1.4 to x1.5 | the inspector looks at the wrong part |
-| 102 | 4:57.1 | 1.9 s | cut | x1.5 to x1.6 | the inspector looks at the wrong part |
-| 103 | 4:59.0 | 3.9 s | cut | x1.4 to x1.7 | the best memory on a bad processor |
-| 104 | 5:02.9 | 2.9 s | cut | x1.6 to x2.0 | the best memory on a bad processor |
-| 105 | 5:05.8 | 2.6 s | cut | x1.3 to x1.4 | a terrible stove? off you go |
-| 106 | 5:08.4 | 1.7 s | cut | x1.6 to x1.6 | a terrible stove? off you go |
-| 107 | 5:10.1 | 3.1 s | cut | x1.2 to x1.4 | a terrible stove? off you go |
-| 108 | 5:13.1 | 1.5 s | cut | x1.5 to x2.1 | the hook again, now understood |
-| 109 | 5:14.7 | 3.7 s | cut | x1.7 to x2.6 | the hook again, now understood |
-| 110 | 5:18.4 | 2.4 s | cut | x1.2 to x1.8 | the hook again, now understood |
-| 111 | 5:20.8 | 3.7 s | cut | x1.1 to x1.4 | wrapping paper |
-| 112 | 5:24.4 | 3.2 s | cut | x1.4 to x1.7 | four thousand dollars |
-| 113 | 5:27.6 | 3.5 s | cut | x2.0 to x2.2 | four thousand dollars |
-| 114 | 5:31.2 | 5.5 s | cut | x1.0 to x1.2 | bring your own fridge |
-| 115 | 5:36.6 | 1.5 s | cut | x1.9 to x2.0 | bring your own fridge |
-| 116 | 5:38.2 | 2.0 s | cut | x1.2 to x1.4 | bring your own fridge |
-| 117 | 5:40.2 | 5.1 s | cut | x1.4 to x1.4 | bring your own fridge |
-| 118 | 5:45.4 | 4.1 s | cut | x1.4 to x1.5 | towers in the bin |
-| 119 | 5:49.4 | 1.8 s | cut | x1.4 to x2.0 | towers in the bin |
+| 086 | 3:47.1 | 3.1 s | cut | x1.0 to x1.7 | one egg at a time |
+| 087 | 3:50.3 | 1.5 s | cut | x1.3 to x1.6 | one egg at a time |
+| 088 | 3:51.8 | 2.5 s | cut | x1.4 to x1.4 | one egg at a time |
+| 089 | 3:54.3 | 2.6 s | cut | x1.2 to x1.6 | the stove cooks air |
+| 090 | 3:56.9 | 1.4 s | cut | x2.2 to x2.4 | the stove cooks air |
+| 091 | 3:58.3 | 4.3 s | cut | x1.2 to x1.4 | numbers arrive one by one |
+| 092 | 4:02.6 | 1.7 s | cut | x1.1 to x1.4 | numbers arrive one by one |
+| 093 | 4:04.3 | 2.3 s | cut | x1.9 to x2.2 | numbers arrive one by one |
+| 094 | 4:06.5 | 3.1 s | cut | x1.2 to x1.3 | the fridge becomes a tower against the stove |
+| 095 | 4:09.6 | 1.6 s | cut | x1.6 to x1.8 | the fridge becomes a tower against the stove |
+| 096 | 4:11.2 | 2.2 s | cut | x1.5 to x1.3 | the fridge becomes a tower against the stove |
+| 097 | 4:13.4 | 6.1 s | cut | x1.2 to x1.3 | the fridge becomes a tower against the stove |
+| 098 | 4:19.5 | 3.6 s | cut | x1.1 to x1.3 | three makers |
+| 099 | 4:23.1 | 1.8 s | cut | x1.5 to x1.8 | three makers |
+| 100 | 4:24.9 | 2.9 s | cut | x1.1 to x1.3 | the notice, the sale, the shutter |
+| 101 | 4:27.9 | 2.0 s | cut | x1.6 to x1.8 | the notice, the sale, the shutter |
+| 102 | 4:29.8 | 2.8 s | cut | x1.8 to x2.0 | the notice, the sale, the shutter |
+| 103 | 4:32.6 | 2.7 s | cut | x1.0 to x1.3 | the notice, the sale, the shutter |
+| 104 | 4:35.3 | 7.3 s | cut | x1.1 to x1.3 | the notice, the sale, the shutter |
+| 105 | 4:42.6 | 1.8 s | cut | x1.1 to x1.4 | the notice, the sale, the shutter |
+| 106 | 4:44.4 | 3.0 s | cut | x1.1 to x1.2 | the shelves empty |
+| 107 | 4:47.4 | 3.1 s | cut | x1.6 to x1.4 | the shelves empty |
+| 108 | 4:50.5 | 3.1 s | cut | x1.8 to x2.1 | the shelves empty |
+| 109 | 4:53.7 | 3.0 s | cut | x1.1 to x1.4 | the inspector looks at the wrong part |
+| 110 | 4:56.7 | 2.1 s | cut | x1.4 to x1.5 | the inspector looks at the wrong part |
+| 111 | 4:58.7 | 1.9 s | cut | x1.5 to x1.6 | the inspector looks at the wrong part |
+| 112 | 5:00.7 | 3.9 s | cut | x1.4 to x1.7 | the best memory on a bad processor |
+| 113 | 5:04.6 | 2.9 s | cut | x1.6 to x2.0 | the best memory on a bad processor |
+| 114 | 5:07.4 | 2.6 s | cut | x1.3 to x1.4 | a terrible stove? off you go |
+| 115 | 5:10.0 | 1.7 s | cut | x1.6 to x1.6 | a terrible stove? off you go |
+| 116 | 5:11.7 | 3.1 s | cut | x1.2 to x1.4 | a terrible stove? off you go |
+| 117 | 5:14.8 | 1.5 s | cut | x1.5 to x2.1 | the hook again, now understood |
+| 118 | 5:16.3 | 3.7 s | cut | x1.7 to x2.6 | the hook again, now understood |
+| 119 | 5:20.0 | 2.4 s | cut | x1.2 to x1.8 | the hook again, now understood |
+| 120 | 5:22.4 | 3.7 s | cut | x1.1 to x1.4 | wrapping paper |
+| 121 | 5:26.1 | 3.2 s | cut | x1.4 to x1.7 | four thousand dollars |
+| 122 | 5:29.3 | 3.5 s | cut | x2.0 to x2.2 | four thousand dollars |
+| 123 | 5:32.8 | 5.5 s | cut | x1.0 to x1.2 | bring your own fridge |
+| 124 | 5:38.3 | 1.6 s | cut | x1.9 to x2.0 | bring your own fridge |
+| 125 | 5:39.8 | 2.0 s | cut | x1.2 to x1.4 | bring your own fridge |
+| 126 | 5:41.9 | 5.1 s | cut | x1.4 to x1.4 | bring your own fridge |
+| 127 | 5:47.0 | 4.1 s | cut | x1.4 to x1.5 | towers in the bin |
+| 128 | 5:51.1 | 1.8 s | cut | x1.4 to x2.0 | towers in the bin |
 
 ## S05 · The workshop
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 120 | 5:51.3 | 3.2 s | cut | x1.1 to x1.4 | the stack and the burnt one |
-| 121 | 5:54.4 | 3.1 s | cut | x2.0 to x2.2 | the stack and the burnt one |
-| 122 | 5:57.5 | 2.1 s | cut | x1.5 to x1.7 | the stack and the burnt one |
-| 123 | 5:59.6 | 2.4 s | cut | x2.3 to x1.7 | the stack and the burnt one |
-| 124 | 6:01.9 | 3.8 s | cut | x1.4 to x1.3 | seven against two or three, in ten |
-| 125 | 6:05.7 | 1.7 s | cut | x1.6 to x1.7 | seven against two or three, in ten |
-| 126 | 6:07.4 | 2.4 s | cut | x1.4 to x1.4 | seven against two or three, in ten |
-| 127 | 6:09.8 | 4.0 s | cut | x1.4 to x1.1 | seven against two or three, in ten |
-| 128 | 6:13.8 | 3.3 s | cut | x1.3 to x1.5 | years of practice |
-| 129 | 6:17.2 | 3.7 s | cut | x1.9 to x1.2 | years of practice |
-| 130 | 6:20.9 | 5.1 s | cut | x1.3 to x1.1 | four giants, five crumbs; twenty small ones |
-| 131 | 6:26.0 | 2.3 s | cut | x1.5 to x1.3 | four giants, five crumbs; twenty small ones |
-| 132 | 6:28.2 | 4.4 s | cut | x1.0 to x1.6 | four giants, five crumbs; twenty small ones |
-| 133 | 6:32.6 | 4.1 s | cut | x1.0 to x1.3 | four giants, five crumbs; twenty small ones |
-| 134 | 6:36.7 | 3.2 s | cut | x1.1 to x1.1 | four giants, five crumbs; twenty small ones |
-| 135 | 6:39.9 | 3.3 s | cut | x1.1 to x1.4 | crumbs in the factory, a smaller stove |
-| 136 | 6:43.2 | 3.6 s | cut | x1.6 to x1.8 | crumbs in the factory, a smaller stove |
-| 137 | 6:46.7 | 4.5 s | cut | x1.4 to x1.6 | crumbs in the factory, a smaller stove |
-| 138 | 6:51.2 | 2.9 s | cut | x1.1 to x1.3 | the empty place since 2019 |
-| 139 | 6:54.1 | 3.3 s | cut | x1.7 to x1.9 | the empty place since 2019 |
-| 140 | 6:57.4 | 1.3 s | cut | x1.6 to x1.8 | the empty place since 2019 |
-| 141 | 6:58.6 | 2.8 s | cut | x1.1 to x1.3 | the empty place since 2019 |
-| 142 | 7:01.5 | 3.6 s | cut | x1.2 to x1.4 | fine lines and thick lines |
-| 143 | 7:05.1 | 2.9 s | cut | x1.5 to x1.6 | fine lines and thick lines |
-| 144 | 7:07.9 | 5.0 s | cut | x1.2 to x1.3 | fine lines and thick lines |
-| 145 | 7:12.9 | 3.9 s | cut | x1.5 to x1.6 | then use more of them |
-| 146 | 7:16.8 | 1.0 s | cut | x1.9 to x2.0 | then use more of them |
-| 147 | 7:17.9 | 1.6 s | cut | x1.1 to x1.0 | then use more of them |
+| 129 | 5:52.9 | 3.2 s | cut | x1.1 to x1.4 | the stack and the burnt one |
+| 130 | 5:56.1 | 3.1 s | cut | x2.0 to x2.2 | the stack and the burnt one |
+| 131 | 5:59.1 | 2.1 s | cut | x1.5 to x1.7 | the stack and the burnt one |
+| 132 | 6:01.2 | 2.4 s | cut | x2.3 to x1.7 | the stack and the burnt one |
+| 133 | 6:03.6 | 3.8 s | cut | x1.4 to x1.3 | seven against two or three, in ten |
+| 134 | 6:07.3 | 1.7 s | cut | x1.6 to x1.7 | seven against two or three, in ten |
+| 135 | 6:09.0 | 2.5 s | cut | x1.4 to x1.4 | seven against two or three, in ten |
+| 136 | 6:11.5 | 4.0 s | cut | x1.4 to x1.1 | seven against two or three, in ten |
+| 137 | 6:15.5 | 3.4 s | cut | x1.3 to x1.5 | years of practice |
+| 138 | 6:18.8 | 3.7 s | cut | x1.9 to x1.2 | years of practice |
+| 139 | 6:22.6 | 5.1 s | cut | x1.3 to x1.1 | four giants, five crumbs; twenty small ones |
+| 140 | 6:27.6 | 2.3 s | cut | x1.5 to x1.3 | four giants, five crumbs; twenty small ones |
+| 141 | 6:29.9 | 4.4 s | cut | x1.0 to x1.6 | four giants, five crumbs; twenty small ones |
+| 142 | 6:34.2 | 4.1 s | cut | x1.0 to x1.3 | four giants, five crumbs; twenty small ones |
+| 143 | 6:38.3 | 3.2 s | cut | x1.1 to x1.1 | four giants, five crumbs; twenty small ones |
+| 144 | 6:41.5 | 3.3 s | cut | x1.1 to x1.4 | crumbs in the factory, a smaller stove |
+| 145 | 6:44.8 | 3.6 s | cut | x1.6 to x1.8 | crumbs in the factory, a smaller stove |
+| 146 | 6:48.4 | 4.5 s | cut | x1.4 to x1.6 | crumbs in the factory, a smaller stove |
+| 147 | 6:52.9 | 2.9 s | cut | x1.1 to x1.3 | the empty place since 2019 |
+| 148 | 6:55.7 | 3.3 s | cut | x1.7 to x1.9 | the empty place since 2019 |
+| 149 | 6:59.0 | 1.3 s | cut | x1.6 to x1.8 | the empty place since 2019 |
+| 150 | 7:00.3 | 2.8 s | cut | x1.1 to x1.3 | the empty place since 2019 |
+| 151 | 7:03.1 | 3.6 s | cut | x1.2 to x1.4 | fine lines and thick lines |
+| 152 | 7:06.7 | 2.9 s | cut | x1.5 to x1.6 | fine lines and thick lines |
+| 153 | 7:09.5 | 5.0 s | cut | x1.2 to x1.3 | fine lines and thick lines |
+| 154 | 7:14.6 | 3.9 s | cut | x1.5 to x1.6 | then use more of them |
+| 155 | 7:18.5 | 1.0 s | cut | x1.9 to x2.0 | then use more of them |
+| 156 | 7:19.5 | 1.6 s | cut | x1.1 to x1.0 | then use more of them |
 
 ## S06 · Use more of them
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 148 | 7:19.5 | 1.6 s | cut | x1.7 to x1.4 | 384 against 72 |
-| 149 | 7:21.1 | 4.7 s | cut | x1.4 to x1.2 | 384 against 72 |
-| 150 | 7:25.8 | 2.2 s | cut | x1.1 to x1.5 | 384 against 72 |
-| 151 | 7:28.0 | 4.3 s | cut | x1.3 to x1.4 | two stacks of plates |
-| 152 | 7:32.3 | 2.2 s | cut | x1.1 to x1.4 | four times the electricity |
-| 153 | 7:34.6 | 2.5 s | cut | x1.1 to x1.0 | four times the electricity |
-| 154 | 7:37.1 | 1.7 s | cut | x1.7 to x1.9 | more stoves, no fridge |
-| 155 | 7:38.8 | 4.6 s | cut | x1.2 to x1.1 | more stoves, no fridge |
-| 156 | 7:43.5 | 3.8 s | cut | x1.5 to x1.7 | more stoves, no fridge |
-| 157 | 7:47.3 | 2.0 s | cut | x1.7 to x1.8 | more stoves, no fridge |
-| 158 | 7:49.3 | 4.9 s | cut | x1.1 to x1.4 | the viewer does the sum (HOLD) |
-| 159 | 7:54.2 | 3.1 s | continue | x1.4 to x1.5 | the viewer does the sum (HOLD) |
-| 160 | 7:57.3 | 4.0 s | cut | x1.1 to x1.1 | the viewer does the sum (HOLD) |
-| 161 | 8:01.3 | 2.5 s | cut | x1.3 to x1.4 | the viewer does the sum (HOLD) |
-| 162 | 8:03.7 | 3.5 s | continue | x1.4 to x1.3 | the viewer does the sum (HOLD) |
-| 163 | 8:07.3 | 3.2 s | cut | x1.2 to x1.4 | the viewer does the sum (HOLD) |
-| 164 | 8:10.5 | 1.0 s | cut | x1.9 to x1.9 | the viewer does the sum (HOLD) |
-| 165 | 8:11.5 | 2.3 s | cut | x1.1 to x1.3 | the viewer does the sum (HOLD) |
-| 166 | 8:13.8 | 3.7 s | cut | x1.1 to x1.4 | the viewer does the sum (HOLD) |
-| 167 | 8:17.5 | 4.3 s | cut | x1.2 to x1.4 | the thin slice |
-| 168 | 8:21.7 | 3.1 s | cut | x1.2 to x1.5 | the thin slice |
-| 169 | 8:24.9 | 2.8 s | continue | x1.5 to x1.6 | the thin slice |
-| 170 | 8:27.6 | 2.7 s | cut | x1.1 to x1.5 | lights down, then the door |
-| 171 | 8:30.4 | 4.3 s | cut | x1.1 to x1.7 | lights down, then the door |
+| 157 | 7:21.1 | 1.6 s | cut | x1.7 to x1.4 | 384 against 72 |
+| 158 | 7:22.7 | 4.7 s | cut | x1.4 to x1.2 | 384 against 72 |
+| 159 | 7:27.4 | 2.2 s | cut | x1.1 to x1.5 | 384 against 72 |
+| 160 | 7:29.6 | 4.3 s | cut | x1.3 to x1.4 | two stacks of plates |
+| 161 | 7:34.0 | 2.2 s | cut | x1.1 to x1.4 | four times the electricity |
+| 162 | 7:36.2 | 2.5 s | cut | x1.1 to x1.0 | four times the electricity |
+| 163 | 7:38.7 | 1.7 s | cut | x1.7 to x1.9 | more stoves, no fridge |
+| 164 | 7:40.5 | 4.6 s | cut | x1.2 to x1.1 | more stoves, no fridge |
+| 165 | 7:45.1 | 3.8 s | cut | x1.5 to x1.7 | more stoves, no fridge |
+| 166 | 7:48.9 | 2.0 s | cut | x1.7 to x1.8 | more stoves, no fridge |
+| 167 | 7:50.9 | 4.9 s | cut | x1.1 to x1.4 | the viewer does the sum (HOLD) |
+| 168 | 7:55.9 | 3.1 s | continue | x1.4 to x1.5 | the viewer does the sum (HOLD) |
+| 169 | 7:58.9 | 4.0 s | cut | x1.1 to x1.1 | the viewer does the sum (HOLD) |
+| 170 | 8:02.9 | 2.5 s | cut | x1.3 to x1.4 | the viewer does the sum (HOLD) |
+| 171 | 8:05.4 | 3.5 s | continue | x1.4 to x1.3 | the viewer does the sum (HOLD) |
+| 172 | 8:08.9 | 3.2 s | cut | x1.2 to x1.4 | the viewer does the sum (HOLD) |
+| 173 | 8:12.1 | 1.0 s | cut | x1.9 to x1.9 | the viewer does the sum (HOLD) |
+| 174 | 8:13.1 | 2.3 s | cut | x1.1 to x1.3 | the viewer does the sum (HOLD) |
+| 175 | 8:15.4 | 3.7 s | cut | x1.1 to x1.4 | the viewer does the sum (HOLD) |
+| 176 | 8:19.1 | 4.3 s | cut | x1.2 to x1.4 | the thin slice |
+| 177 | 8:23.4 | 3.1 s | cut | x1.2 to x1.5 | the thin slice |
+| 178 | 8:26.5 | 2.8 s | continue | x1.5 to x1.6 | the thin slice |
+| 179 | 8:29.3 | 2.7 s | cut | x1.1 to x1.5 | lights down, then the door |
+| 180 | 8:32.0 | 4.3 s | cut | x1.1 to x1.7 | lights down, then the door |
 
 ## S07 · December
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 172 | 8:34.7 | 5.4 s | cut | x1.7 to x1.4 | the same cook, both stoves |
-| 173 | 8:40.1 | 5.3 s | cut | x1.3 to x1.1 | the same cook, both stoves |
-| 174 | 8:45.4 | 2.7 s | cut | x1.4 to x1.6 | the same cook, both stoves |
-| 175 | 8:48.1 | 2.3 s | cut | x1.4 to x1.6 | the same cook, both stoves |
-| 176 | 8:50.3 | 2.4 s | cut | x1.6 to x1.8 | the same cook, both stoves |
-| 177 | 8:52.8 | 3.9 s | cut | x1.6 to x2.0 | the same cook, both stoves |
-| 178 | 8:56.7 | 4.6 s | cut | x1.2 to x1.4 | Meituan, chips of an unnamed make |
-| 179 | 9:01.2 | 4.1 s | cut | x1.2 to x1.4 | Meituan, chips of an unnamed make |
-| 180 | 9:05.3 | 2.4 s | cut | x1.6 to x1.8 | Meituan, chips of an unnamed make |
-| 181 | 9:07.7 | 3.5 s | cut | x1.1 to x1.4 | guess who writes it |
-| 182 | 9:11.2 | 1.8 s | cut | x1.6 to x1.8 | guess who writes it |
-| 183 | 9:13.0 | 1.5 s | cut | x1.9 to x2.1 | guess who writes it |
-| 184 | 9:14.5 | 5.0 s | cut | x1.3 to x1.3 | 7, 50, 65 |
-| 185 | 9:19.4 | 4.7 s | cut | x1.5 to x1.6 | 7, 50, 65 |
-| 186 | 9:24.1 | 3.3 s | cut | x1.3 to x1.1 | 7, 50, 65 |
-| 187 | 9:27.4 | 3.0 s | cut | x1.1 to x1.4 | 7, 50, 65 |
-| 188 | 9:30.4 | 3.6 s | cut | x1.3 to x1.4 | no sleeping bag |
-| 189 | 9:34.0 | 4.2 s | cut | x1.1 to x1.4 | the shop half shut |
-| 190 | 9:38.2 | 2.1 s | cut | x1.1 to x1.2 | the shop half shut |
-| 191 | 9:40.2 | 2.8 s | cut | x1.4 to x1.5 | the shop half shut |
-| 192 | 9:43.1 | 4.4 s | cut | x1.6 to x1.9 | the shop half shut |
-| 193 | 9:47.5 | 3.0 s | cut | x1.1 to x1.2 | customers across the street |
-| 194 | 9:50.5 | 5.3 s | cut | x1.2 to x1.5 | customers across the street |
-| 195 | 9:55.8 | 2.1 s | continue | x1.5 to x1.6 | customers across the street |
-| 196 | 9:57.9 | 3.0 s | cut | x1.1 to x1.7 | Jensen Huang, his own words |
-| 197 | 10:00.8 | 5.7 s | cut | x1.3 to x1.3 | Jensen Huang, his own words |
-| 198 | 10:06.5 | 2.0 s | cut | x1.4 to x1.4 | Jensen Huang, his own words |
-| 199 | 10:08.5 | 1.4 s | cut | x1.8 to x1.9 | Jensen Huang, his own words |
-| 200 | 10:09.9 | 3.8 s | cut | x1.2 to x1.3 | Jensen Huang, his own words |
-| 201 | 10:13.7 | 1.7 s | cut | x1.6 to x1.9 | Jensen Huang, his own words |
+| 181 | 8:36.3 | 5.4 s | cut | x1.7 to x1.4 | the same cook, both stoves |
+| 182 | 8:41.7 | 5.3 s | cut | x1.3 to x1.1 | the same cook, both stoves |
+| 183 | 8:47.0 | 2.7 s | cut | x1.4 to x1.6 | the same cook, both stoves |
+| 184 | 8:49.7 | 2.3 s | cut | x1.4 to x1.6 | the same cook, both stoves |
+| 185 | 8:52.0 | 2.4 s | cut | x1.6 to x1.8 | the same cook, both stoves |
+| 186 | 8:54.4 | 3.9 s | cut | x1.6 to x2.0 | the same cook, both stoves |
+| 187 | 8:58.3 | 4.6 s | cut | x1.2 to x1.4 | Meituan, chips of an unnamed make |
+| 188 | 9:02.9 | 4.1 s | cut | x1.2 to x1.4 | Meituan, chips of an unnamed make |
+| 189 | 9:06.9 | 2.4 s | cut | x1.6 to x1.8 | Meituan, chips of an unnamed make |
+| 190 | 9:09.3 | 3.5 s | cut | x1.1 to x1.4 | guess who writes it |
+| 191 | 9:12.8 | 1.8 s | cut | x1.6 to x1.8 | guess who writes it |
+| 192 | 9:14.6 | 1.5 s | cut | x1.9 to x2.1 | guess who writes it |
+| 193 | 9:16.1 | 4.9 s | cut | x1.3 to x1.3 | 7, 50, 65 |
+| 194 | 9:21.1 | 4.7 s | cut | x1.5 to x1.6 | 7, 50, 65 |
+| 195 | 9:25.8 | 3.3 s | cut | x1.3 to x1.1 | 7, 50, 65 |
+| 196 | 9:29.0 | 3.0 s | cut | x1.1 to x1.4 | 7, 50, 65 |
+| 197 | 9:32.0 | 3.6 s | cut | x1.3 to x1.4 | no sleeping bag |
+| 198 | 9:35.6 | 4.2 s | cut | x1.1 to x1.4 | the shop half shut |
+| 199 | 9:39.8 | 2.1 s | cut | x1.1 to x1.2 | the shop half shut |
+| 200 | 9:41.9 | 2.8 s | cut | x1.4 to x1.5 | the shop half shut |
+| 201 | 9:44.7 | 4.4 s | cut | x1.6 to x1.9 | the shop half shut |
+| 202 | 9:49.1 | 3.0 s | cut | x1.1 to x1.2 | customers across the street |
+| 203 | 9:52.1 | 5.3 s | cut | x1.2 to x1.5 | customers across the street |
+| 204 | 9:57.4 | 2.1 s | continue | x1.5 to x1.6 | customers across the street |
+| 205 | 9:59.5 | 3.0 s | cut | x1.1 to x1.7 | Jensen Huang, his own words |
+| 206 | 10:02.5 | 5.7 s | cut | x1.3 to x1.3 | Jensen Huang, his own words |
+| 207 | 10:08.1 | 2.0 s | cut | x1.4 to x1.4 | Jensen Huang, his own words |
+| 208 | 10:10.1 | 1.4 s | cut | x1.8 to x1.9 | Jensen Huang, his own words |
+| 209 | 10:11.5 | 3.8 s | cut | x1.2 to x1.3 | Jensen Huang, his own words |
+| 210 | 10:15.3 | 1.7 s | cut | x1.6 to x1.9 | Jensen Huang, his own words |
 
 ## S08 · The padlock
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 202 | 10:15.3 | 2.6 s | cut | x1.1 to x1.4 | one more lock |
-| 203 | 10:17.9 | 4.9 s | cut | x1.3 to x1.4 | one more lock |
-| 204 | 10:22.8 | 1.7 s | cut | x1.9 to x2.2 | one more lock |
-| 205 | 10:24.5 | 1.8 s | cut | x1.1 to x1.3 | he keeps writing |
-| 206 | 10:26.2 | 3.2 s | cut | x1.7 to x1.9 | he keeps writing |
+| 211 | 10:16.9 | 2.6 s | cut | x1.1 to x1.4 | one more lock |
+| 212 | 10:19.5 | 4.9 s | cut | x1.3 to x1.4 | one more lock |
+| 213 | 10:24.4 | 1.7 s | cut | x1.9 to x2.2 | one more lock |
+| 214 | 10:26.1 | 1.8 s | cut | x1.1 to x1.3 | he keeps writing |
+| 215 | 10:27.9 | 3.2 s | cut | x1.7 to x1.9 | he keeps writing |
 
 ## S09 · Another kitchen
 | # | Start | Length | Cut | Camera | Note |
 |---|---|---|---|---|---|
-| 207 | 10:29.4 | 4.6 s | cut | x1.1 to x1.3 | the three empty sockets get a name |
-| 208 | 10:34.0 | 2.1 s | cut | x1.7 to x1.9 | the three empty sockets get a name |
-| 209 | 10:36.1 | 2.5 s | cut | x1.3 to x1.6 | the three empty sockets get a name |
-| 210 | 10:38.6 | 3.6 s | cut | x1.5 to x1.6 | the three empty sockets get a name |
-| 211 | 10:42.2 | 4.4 s | cut | x1.6 to x1.8 | the three empty sockets get a name |
-| 212 | 10:46.6 | 2.7 s | cut | x1.5 to x1.8 | the three empty sockets get a name |
-| 213 | 10:49.3 | 3.0 s | cut | x1.3 to x1.0 | the three empty sockets get a name |
-| 214 | 10:52.4 | 3.0 s | cut | x1.3 to x1.2 | three to four years |
-| 215 | 10:55.4 | 3.1 s | continue | x1.2 to x1.1 | three to four years |
-| 216 | 10:58.5 | 3.5 s | cut | x1.0 to x1.2 | a new restaurant at sunrise (HOLD) |
-| 217 | 11:02.0 | 1.6 s | cut | x1.7 to x1.9 | a new restaurant at sunrise (HOLD) |
-| 218 | 11:03.6 | 4.5 s | cut | x1.1 to x1.1 | a new restaurant at sunrise (HOLD) |
-| 219 | 11:08.1 | 2.3 s | cut | x1.2 to x1.3 | a new restaurant at sunrise (HOLD) |
-| 220 | 11:10.4 | 2.2 s | cut | x1.4 to x1.1 | a new restaurant at sunrise (HOLD) |
-| 221 | 11:12.6 | 3.2 s | continue | x1.1 to x1.0 | a new restaurant at sunrise (HOLD) |
-| 222 | 11:15.8 | 7.2 s | cut | x1.2 to x1.4 | a new restaurant at sunrise (HOLD) |
-| 223 | 11:23.0 | 4.8 s | cut | x1.8 to x1.4 | a new restaurant at sunrise (HOLD) |
+| 216 | 10:31.1 | 4.6 s | cut | x1.1 to x1.3 | the three empty sockets get a name |
+| 217 | 10:35.6 | 2.1 s | cut | x1.7 to x1.9 | the three empty sockets get a name |
+| 218 | 10:37.7 | 2.5 s | cut | x1.3 to x1.6 | the three empty sockets get a name |
+| 219 | 10:40.2 | 3.6 s | cut | x1.5 to x1.6 | the three empty sockets get a name |
+| 220 | 10:43.8 | 4.4 s | cut | x1.6 to x1.8 | the three empty sockets get a name |
+| 221 | 10:48.2 | 2.7 s | cut | x1.5 to x1.8 | the three empty sockets get a name |
+| 222 | 10:51.0 | 3.0 s | cut | x1.3 to x1.0 | the three empty sockets get a name |
+| 223 | 10:54.0 | 3.0 s | cut | x1.3 to x1.2 | three to four years |
+| 224 | 10:57.0 | 3.1 s | continue | x1.2 to x1.1 | three to four years |
+| 225 | 11:00.1 | 3.5 s | cut | x1.0 to x1.2 | a new restaurant at sunrise (HOLD) |
+| 226 | 11:03.6 | 1.6 s | cut | x1.7 to x1.9 | a new restaurant at sunrise (HOLD) |
+| 227 | 11:05.2 | 4.5 s | cut | x1.1 to x1.1 | a new restaurant at sunrise (HOLD) |
+| 228 | 11:09.7 | 2.3 s | cut | x1.2 to x1.3 | a new restaurant at sunrise (HOLD) |
+| 229 | 11:12.0 | 2.2 s | cut | x1.4 to x1.1 | a new restaurant at sunrise (HOLD) |
+| 230 | 11:14.2 | 3.2 s | continue | x1.1 to x1.0 | a new restaurant at sunrise (HOLD) |
+| 231 | 11:17.5 | 7.2 s | cut | x1.2 to x1.4 | a new restaurant at sunrise (HOLD) |
+| 232 | 11:24.6 | 4.8 s | cut | x1.8 to x1.4 | a new restaurant at sunrise (HOLD) |

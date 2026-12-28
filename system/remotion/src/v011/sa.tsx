@@ -1,12 +1,11 @@
-// 011, S01 (the bin, the depot, the question) and S02 (the best stove, Huawei's stove, the queue).
+// 011, S02 (the best stove, Huawei's stove, the queue).
 import React from 'react';
 import {Back, Crowd, Glow, Layer, Person, T, clamp, cut, keys, lerp, mk, mv, rnd, s0, s1, seg, st, w, walkX} from './lib';
 import {walkDistance} from '../characters/anim';
 import {BenchBack, BenchTop, Dark, Depot, Fore, HTable, Home, NightStreet, SHD, Lamp} from './sets';
 import {BigStove, Bin, Board, CREAM, COOK, Camp, G, GOLD, GREEN, LittleStove, Note, Plate, Pot, STEEL, TECH, man, pop} from './props';
 const L = (s: string) => 'L' + s;
-// ================= S01 =================
-const a = L('01.01.01'), b = L('01.02.01'), c = L('01.03.01'), d = L('01.03.02');
+// ================= the bench (S04 uses it; S01 is in s1.tsx) =================
 const Gun: React.FC<{x: number; y: number; r?: number; on: number; t: number}> = ({x, y, r = 0, on, t}) => <G x={x} y={y} r={r}><path d="M20 10 L70 190 H124 L92 4Z" fill="#33353d" {...st(9)} /><path d="M-150 -34 H96 Q130 -30 124 14 H-150Z" fill={GOLD} {...st(9)} /><path d="M-210 -26 H-150 V8 H-210Z" fill={STEEL} {...st(8)} />{on > 0.02 && [0, 1, 2].map((i) => <path key={i} d={`M-226 ${-22 + i * 13} q-34 ${6 * Math.sin(t * 22 + i)} -80 ${14 + 8 * i}`} fill="none" {...st(8, '#ffb03a')} opacity={on * 0.85} />)}</G>;
 export const Tweezers: React.FC<{x: number; y: number; r?: number}> = ({x, y, r = 0}) => <G x={x} y={y} r={r}><path d="M-22 0 L-8 -210 H8 L22 0" fill="none" {...st(17)} /><path d="M-22 0 L-8 -210 H8 L22 0" fill="none" {...st(8, STEEL)} /></G>;
 export const Bench1: React.FC<{t: number; hot: number; lift: number; toss: number; label?: string; lu?: number; tag?: number; mood?: React.ComponentProps<typeof Person>['ex']; sym?: React.ComponentProps<typeof Person>['sym']; jolt?: number[]}> = ({t, hot, lift, toss, label, lu = 0, tag = 0, mood, sym, jolt}) => <><Back><BenchBack swing={1.6 * Math.sin(t * 0.9)} /></Back><Layer>
@@ -17,22 +16,6 @@ export const Bench1: React.FC<{t: number; hot: number; lift: number; toss: numbe
   <Bin x={1640} y={1040} s={1.1}>{toss > 0.02 && toss < 1 && <g transform={`scale(${1 / 1.1}) translate(${lerp(900, 1640, seg(toss, 0, 0.8)) - 1640} ${lerp(640, 760, toss) - 300 * Math.sin(Math.PI * toss * 0.9) + 250 * seg(toss, 0.7, 1) ** 2 - 1040}) rotate(${toss * 420})`}><path d="M-60 -44 H60 V44 H-60Z" fill="#79808c" {...st(9)} /><path d="M-34 -22 H34 V22 H-34Z" fill="#a7afba" {...st(6)} /></g>}</Bin>
   {label && <Note x={1010} y={905} z={30} u={lu}>{label}</Note>}</Layer>
   <Fore><g opacity={0.96}><path d="M-120 1500 V820 Q-60 760 60 780 L90 1500Z M60 800 L30 500 L56 496 L96 800Z M0 800 L-40 560 L-16 552 L40 800Z" fill={SHD} /></g></Fore></>;
-const kp = w(a, 'keeps'), bn = w(a, 'bin') - 0.55;
-const P1: React.FC<{t: number}> = ({t}) => <Bench1 t={t} hot={seg(t, 0.2, w(a, 'melts')) * (1 - seg(t, kp + 0.5, kp + 1.6))} lift={seg(t, kp - 0.1, kp + 0.8)} toss={seg(t, bn, bn + 0.7)} label="as reported by The Information" lu={pop(t, w(a, 'metal'))} />;
-const P2: React.FC<{t: number}> = ({t}) => { const k0 = w(b, 'More') - 0.3; return <><Back><Depot t={t} on={(r) => Math.max(r === 3 ? 0.35 : 0, seg(t, k0 + (3 - r) * 0.42, k0 + (3 - r) * 0.42 + 0.25))} /></Back><Layer>
-  <Person c={COOK} x={620} y={1010} s={0.62} t={t} seed={2} view={t > k0 && t < w(b, 'first') ? 'back' : undefined} tn={0.4} ex={[[0, 'neutral'], [w(b, 'first') + 0.1, 'surprised'], [w(b, '2026') + 0.2, 'skeptic']]} go={{t0: s0(b) - 0.2, steps: 5}} le={mv(0, [k0 + 0.5, -4], [w(b, 'first') - 0.3, 0])} beats={[{t: w(b, 'first') + 0.1, pose: 'shrug', hold: 1.2}]} />
-  <Plate x={1420} y={900} u={pop(t, w(b, 'six') - 0.1)} z={64} f="#17210f" c="#c9ff9a" lines={['678,000 Nvidia chips', 'delivered in China, Jan–June 2026']} src="IDC" /></Layer><Fore><path d="M-300 -200 H60 V1500 H-300Z" fill={SHD} /><path d="M60 200 H150 V260 H60Z M60 620 H150 V680 H60Z" fill={SHD} /></Fore></>; };
-const ms = w(c, 'missing') - 0.7;
-const P3: React.FC<{t: number}> = ({t}) => { const o = seg(t, ms, ms + 1.0), q = seg(t, s0(d) - 0.3, s0(d) + 0.3); return <><Back><Depot t={t} on={(r) => (r === 3 ? 0.5 : 0.25)} /><Dark o={0.35} /></Back><Layer>
-  <g>{[0, 1, 2].map((i) => <G key={i} x={940 + i * 330} y={560} o={o}><rect x={-120} y={-150} width={240} height={250} rx={20} fill="#1a1e3a" {...st(10)} /><rect x={-94} y={-124} width={188} height={198} rx={12} fill="none" {...st(7, '#ffe08a')} strokeDasharray="22 16" />{[-38, 38].map((k) => <circle key={k} cx={k} cy={-34} r={13} fill="#ffe08a" {...st(5)} />)}<path d="M0 100 Q10 190 -60 240 T-90 330" fill="none" {...st(13)} /></G>)}</g>
-  <BigStove x={lerp(1010, 520, o)} y={1010} s={1.25} t={t} lid={keys(t, [[0, 1], [s0(c) + 0.7, 1], [s0(c) + 1.1, 0.35], [s0(d), 0.35], [s0(d) + 0.2, 0]])} look={[o > 0.5 ? 0.9 : -0.6, 0]} heat={0} mood={t > s0(d) ? 'wow' : 'calm'} />
-  <Person c={COOK} x={lerp(560, 150, o)} y={1030} s={1.12} t={t} seed={2} tn={0.5} lk={mv(0.8, [s0(c) + 0.5, 0.2], [ms, 0.9])} jolt={[s0(d) + 0.15]} sym={['question', ms + 0.15, 1.0]} ex={[[0, 'neutral'], [s0(c) + 0.6, 'surprised'], [ms, 'skeptic'], [s0(d) + 0.1, 'surprised']]} hands={o < 0.6 ? {R: [770, 700, 1 - o]} : undefined} beats={[{t: ms + 0.8, pose: 'think', hold: 4}]} />
-  {q > 0 && <Bin x={1500} y={1080} s={1.2 * q} />}</Layer></>; };
-export const S01 = mk('S01', 'The hook', '#2c3352', [
-  {from: 0, draw: P1, note: 'solder melts, the golden block, the bin', cams: [[[0, 1040, 600, 1.55], [w(a, 'melts') - 0.2, 1080, 650, 2.6], [w(a, 'melts') + 0.4, 1080, 655, 2.8]], [[kp - 0.2, 1040, 560, 1.5], [w(a, 'block') + 0.2, 1080, 480, 2.3]], [[w(a, 'processor') - 0.2, 1000, 640, 1.3], [bn, 1080, 640, 1.25], [bn + 0.6, 1560, 760, 1.7], [s1(a) + 0.4, 1620, 800, 2.1]]], ev: [[0.1, 'hot air gun'], [kp, 'solder crack'], [bn + 0.6, 'bin clang']]},
-  {from: cut(b, 0.3), draw: P2, note: 'the depot lights up row by row', cams: [[[0, 620, 780, 2.1], [w(b, 'More') - 0.4, 640, 800, 1.9]], [[w(b, 'More') - 0.3, 960, 600, 1.25], [w(b, 'delivered'), 960, 560, 1.0], [s1(b) + 0.6, 1010, 600, 1.08]]], ev: [[w(b, 'More') - 0.3, 'switches row after row']]},
-  {from: cut(c, 0.35), draw: P3, note: 'one eye opens; three empty sockets', hold: true, cams: [[[0, 900, 640, 1.35], [ms - 0.2, 980, 620, 1.6]], [[ms - 0.1, 880, 600, 1.0], [s1(c) + 0.5, 1180, 560, 1.35]], [[s0(d) - 0.35, 900, 620, 1.25], [s1(d) + 0.7, 520, 620, 1.75]]], ev: [[ms, 'panel slides'], [s0(d) - 0.2, 'bin pop']]},
-]);
 // ================= S02 =================
 const e1 = L('02.01.01'), e2 = L('02.01.02'), e3 = L('02.01.03'), e4 = L('02.01.04'), f1 = L('02.02.01'), f2 = L('02.02.02'), f3 = L('02.02.03'), f4 = L('02.02.04'), f5 = L('02.02.05'), g1 = L('02.03.01'), g2 = L('02.03.02'), g3 = L('02.03.03');
 const land = w(e1, 'sitting') - 0.2;

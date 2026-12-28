@@ -2,13 +2,13 @@
  "video": "011-china-nvidia",
  "kind": "custom scenes: system/remotion/src/v011",
  "fps": 30,
- "duration": 687.8,
+ "duration": 689.4333333333333,
  "audio": "v3/011-china-nvidia/voice.wav",
  "blocks": [
   {
    "id": "B01.01",
    "from": 0,
-   "to": 8.714,
+   "to": 5.027,
    "stations": [
     {
      "id": "w0",
@@ -31,8 +31,8 @@
   },
   {
    "id": "B01.02",
-   "from": 8.714,
-   "to": 18.285,
+   "from": 5.027,
+   "to": 16.307,
    "stations": [
     {
      "id": "w0",
@@ -55,8 +55,32 @@
   },
   {
    "id": "B01.03",
-   "from": 18.285,
-   "to": 26.003,
+   "from": 16.307,
+   "to": 22.921,
+   "stations": [
+    {
+     "id": "w0",
+     "kind": "custom",
+     "x": -500
+    },
+    {
+     "id": "w1",
+     "kind": "custom",
+     "x": 0
+    },
+    {
+     "id": "w2",
+     "kind": "custom",
+     "x": 500
+    }
+   ],
+   "cast": [],
+   "els": []
+  },
+  {
+   "id": "B01.04",
+   "from": 22.921,
+   "to": 31.18,
    "stations": [
     {
      "id": "w0",
@@ -79,8 +103,8 @@
   },
   {
    "id": "B02.01",
-   "from": 26.003,
-   "to": 55.676,
+   "from": 31.18,
+   "to": 57.302,
    "stations": [
     {
      "id": "w0",
@@ -103,8 +127,8 @@
   },
   {
    "id": "B02.02",
-   "from": 55.676,
-   "to": 85.009,
+   "from": 57.302,
+   "to": 86.635,
    "stations": [
     {
      "id": "w0",
@@ -127,8 +151,8 @@
   },
   {
    "id": "B02.03",
-   "from": 85.009,
-   "to": 114.397,
+   "from": 86.635,
+   "to": 116.023,
    "stations": [
     {
      "id": "w0",
@@ -151,8 +175,8 @@
   },
   {
    "id": "B03.01",
-   "from": 114.397,
-   "to": 151.221,
+   "from": 116.023,
+   "to": 152.847,
    "stations": [
     {
      "id": "w0",
@@ -175,8 +199,8 @@
   },
   {
    "id": "B03.02",
-   "from": 151.221,
-   "to": 176.469,
+   "from": 152.847,
+   "to": 178.095,
    "stations": [
     {
      "id": "w0",
@@ -199,8 +223,8 @@
   },
   {
    "id": "B03.03",
-   "from": 176.469,
-   "to": 226.109,
+   "from": 178.095,
+   "to": 227.735,
    "stations": [
     {
      "id": "w0",
@@ -223,8 +247,8 @@
   },
   {
    "id": "B04.01",
-   "from": 226.109,
-   "to": 263.684,
+   "from": 227.735,
+   "to": 265.31,
    "stations": [
     {
      "id": "w0",
@@ -247,8 +271,8 @@
   },
   {
    "id": "B04.02",
-   "from": 263.684,
-   "to": 292.406,
+   "from": 265.31,
+   "to": 294.032,
    "stations": [
     {
      "id": "w0",
@@ -271,8 +295,8 @@
   },
   {
    "id": "B04.03",
-   "from": 292.406,
-   "to": 331.556,
+   "from": 294.032,
+   "to": 333.182,
    "stations": [
     {
      "id": "w0",
@@ -295,8 +319,8 @@
   },
   {
    "id": "B04.04",
-   "from": 331.556,
-   "to": 351.76,
+   "from": 333.182,
+   "to": 353.386,
    "stations": [
     {
      "id": "w0",
@@ -319,8 +343,8 @@
   },
   {
    "id": "B05.01",
-   "from": 351.76,
-   "to": 381.281,
+   "from": 353.386,
+   "to": 382.907,
    "stations": [
     {
      "id": "w0",
@@ -343,8 +367,8 @@
   },
   {
    "id": "B05.02",
-   "from": 381.281,
-   "to": 411.589,
+   "from": 382.907,
+   "to": 413.215,
    "stations": [
     {
      "id": "w0",
@@ -367,8 +391,8 @@
   },
   {
    "id": "B05.03",
-   "from": 411.589,
-   "to": 439.88,
+   "from": 413.215,
+   "to": 441.506,
    "stations": [
     {
      "id": "w0",
@@ -391,8 +415,8 @@
   },
   {
    "id": "B06.01",
-   "from": 439.88,
-   "to": 469.705,
+   "from": 441.506,
+   "to": 471.331,
    "stations": [
     {
      "id": "w0",
@@ -415,8 +439,8 @@
   },
   {
    "id": "B06.02",
-   "from": 469.705,
-   "to": 515.102,
+   "from": 471.331,
+   "to": 516.728,
    "stations": [
     {
      "id": "w0",
@@ -439,8 +463,8 @@
   },
   {
    "id": "B07.01",
-   "from": 515.102,
-   "to": 548.059,
+   "from": 516.728,
+   "to": 549.685,
    "stations": [
     {
      "id": "w0",
@@ -463,8 +487,8 @@
   },
   {
    "id": "B07.02",
-   "from": 548.059,
-   "to": 574.313,
+   "from": 549.685,
+   "to": 575.939,
    "stations": [
     {
      "id": "w0",
@@ -487,8 +511,8 @@
   },
   {
    "id": "B07.03",
-   "from": 574.313,
-   "to": 615.703,
+   "from": 575.939,
+   "to": 617.329,
    "stations": [
     {
      "id": "w0",
@@ -511,8 +535,8 @@
   },
   {
    "id": "B08.01",
-   "from": 615.703,
-   "to": 629.936,
+   "from": 617.329,
+   "to": 631.562,
    "stations": [
     {
      "id": "w0",
@@ -535,8 +559,8 @@
   },
   {
    "id": "B09.01",
-   "from": 629.936,
-   "to": 652.776,
+   "from": 631.562,
+   "to": 654.402,
    "stations": [
     {
      "id": "w0",
@@ -559,8 +583,8 @@
   },
   {
    "id": "B09.02",
-   "from": 652.776,
-   "to": 687.8,
+   "from": 654.402,
+   "to": 689.4333333333333,
    "stations": [
     {
      "id": "w0",
@@ -588,191 +612,371 @@
    "scene": "S01",
    "block": "B01.01",
    "from": 0,
-   "to": 3.96,
+   "to": 1.48,
    "cam": {
-    "x": 1040,
-    "y": 600,
-    "zoom": 1.55
+    "x": 960,
+    "y": 540,
+    "zoom": 1.7
    },
    "pan": {
-    "x": 1080,
-    "y": 655,
-    "zoom": 2.8
+    "x": 990,
+    "y": 520,
+    "zoom": 1.12
    },
-   "tempo": "normal",
+   "tempo": "fast",
    "trans": "cut",
-   "note": "solder melts, the golden block, the bin"
+   "note": "an Nvidia chip, alone under one lamp"
   },
   {
    "id": "002",
    "scene": "S01",
    "block": "B01.01",
-   "from": 3.96,
-   "to": 5.96,
+   "from": 1.48,
+   "to": 2.12,
    "cam": {
-    "x": 1040,
-    "y": 560,
-    "zoom": 1.5
+    "x": 760,
+    "y": 860,
+    "zoom": 1.9
    },
    "pan": {
-    "x": 1080,
-    "y": 480,
-    "zoom": 2.3
+    "x": 900,
+    "y": 840,
+    "zoom": 1.6
    },
-   "tempo": "normal",
+   "tempo": "fast",
    "trans": "cut",
-   "note": "solder melts, the golden block, the bin"
+   "note": "the cargo yard: crates under a searchlight"
   },
   {
    "id": "003",
    "scene": "S01",
    "block": "B01.01",
-   "from": 5.96,
-   "to": 8.414,
+   "from": 2.12,
+   "to": 4.677,
    "cam": {
-    "x": 1000,
+    "x": 960,
     "y": 640,
-    "zoom": 1.3
+    "zoom": 1.15
    },
    "pan": {
-    "x": 1619.8430876495363,
-    "y": 799.8953917663574,
-    "zoom": 2.0988398253658485
+    "x": 960,
+    "y": 560.0002267119271,
+    "zoom": 0.9800004442573022
    },
    "tempo": "normal",
    "trans": "cut",
-   "note": "solder melts, the golden block, the bin"
+   "note": "the cargo yard: crates under a searchlight"
   },
   {
    "id": "004",
    "scene": "S01",
    "block": "B01.02",
-   "from": 8.414,
-   "to": 13.114,
+   "from": 4.677,
+   "to": 6.827,
    "cam": {
-    "x": 620,
-    "y": 780,
-    "zoom": 2.1
+    "x": 1090,
+    "y": 640,
+    "zoom": 2.9
    },
    "pan": {
-    "x": 640,
-    "y": 800,
-    "zoom": 1.9
+    "x": 1080,
+    "y": 620,
+    "zoom": 2.3
    },
    "tempo": "normal",
    "trans": "cut",
-   "note": "the depot lights up row by row"
+   "note": "a dark workshop, lit by the heat gun"
   },
   {
    "id": "005",
    "scene": "S01",
    "block": "B01.02",
-   "from": 13.114,
-   "to": 17.935,
+   "from": 6.827,
+   "to": 9.787,
    "cam": {
-    "x": 960,
-    "y": 600,
-    "zoom": 1.25
+    "x": 1000,
+    "y": 560,
+    "zoom": 1.35
    },
    "pan": {
-    "x": 1010,
-    "y": 600,
-    "zoom": 1.08
+    "x": 1020,
+    "y": 570,
+    "zoom": 1.5
    },
    "tempo": "normal",
    "trans": "cut",
-   "note": "the depot lights up row by row"
+   "note": "a dark workshop, lit by the heat gun"
   },
   {
    "id": "006",
    "scene": "S01",
-   "block": "B01.03",
-   "from": 17.935,
-   "to": 21.105,
+   "block": "B01.02",
+   "from": 9.787,
+   "to": 11.737,
    "cam": {
-    "x": 900,
-    "y": 640,
-    "zoom": 1.35
+    "x": 1080,
+    "y": 500,
+    "zoom": 1.9
    },
    "pan": {
-    "x": 980,
-    "y": 620,
-    "zoom": 1.6
+    "x": 1090,
+    "y": 440,
+    "zoom": 2.7
    },
-   "tempo": "normal",
+   "tempo": "fast",
    "trans": "cut",
-   "note": "one eye opens; three empty sockets (HOLD)"
+   "note": "a dark workshop, lit by the heat gun"
   },
   {
    "id": "007",
    "scene": "S01",
-   "block": "B01.03",
-   "from": 21.105,
-   "to": 22.915,
+   "block": "B01.02",
+   "from": 11.737,
+   "to": 13.816,
    "cam": {
-    "x": 880,
-    "y": 600,
-    "zoom": 1
-   },
-   "pan": {
-    "x": 1180,
-    "y": 560,
+    "x": 1000,
+    "y": 620,
     "zoom": 1.35
    },
-   "tempo": "fast",
+   "pan": {
+    "x": 1620,
+    "y": 800,
+    "zoom": 1.95
+   },
+   "tempo": "normal",
    "trans": "cut",
-   "note": "one eye opens; three empty sockets (HOLD)"
+   "note": "a dark workshop, lit by the heat gun"
   },
   {
    "id": "008",
    "scene": "S01",
-   "block": "B01.03",
-   "from": 22.915,
-   "to": 25.503,
+   "block": "B01.02",
+   "from": 13.816,
+   "to": 15.326,
    "cam": {
-    "x": 900,
-    "y": 620,
-    "zoom": 1.25
+    "x": 1700,
+    "y": 700,
+    "zoom": 1.35
    },
    "pan": {
-    "x": 520,
-    "y": 620,
-    "zoom": 1.75
+    "x": 1700,
+    "y": 660,
+    "zoom": 1.6
    },
-   "tempo": "normal",
+   "tempo": "fast",
    "trans": "cut",
-   "note": "one eye opens; three empty sockets (HOLD)"
+   "note": "a dark workshop, lit by the heat gun"
   },
   {
    "id": "009",
+   "scene": "S01",
+   "block": "B01.02",
+   "from": 15.326,
+   "to": 16.007,
+   "cam": {
+    "x": 900,
+    "y": 470,
+    "zoom": 2.3
+   },
+   "pan": {
+    "x": 900,
+    "y": 465.28816074074075,
+    "zoom": 2.3941204887782135
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a dark workshop, lit by the heat gun"
+  },
+  {
+   "id": "010",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 16.007,
+   "to": 18.207,
+   "cam": {
+    "x": 780,
+    "y": 520,
+    "zoom": 1.75
+   },
+   "pan": {
+    "x": 800,
+    "y": 540,
+    "zoom": 1.6
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "a night counter, lit by the till"
+  },
+  {
+   "id": "011",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 18.207,
+   "to": 19.307,
+   "cam": {
+    "x": 930,
+    "y": 630,
+    "zoom": 2.6
+   },
+   "pan": {
+    "x": 950,
+    "y": 620,
+    "zoom": 2.4
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a night counter, lit by the till"
+  },
+  {
+   "id": "012",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 19.307,
+   "to": 20.747,
+   "cam": {
+    "x": 1120,
+    "y": 560,
+    "zoom": 1.35
+   },
+   "pan": {
+    "x": 1220,
+    "y": 520,
+    "zoom": 1.6
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a night counter, lit by the till"
+  },
+  {
+   "id": "013",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 20.747,
+   "to": 21.147,
+   "cam": {
+    "x": 1300,
+    "y": 480,
+    "zoom": 2.1
+   },
+   "pan": {
+    "x": 1290.9329446064141,
+    "y": 480,
+    "zoom": 1.9635287474821859
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a night counter, lit by the till"
+  },
+  {
+   "id": "014",
+   "scene": "S01",
+   "block": "B01.03",
+   "from": 21.147,
+   "to": 22.571,
+   "cam": {
+    "x": 1180,
+    "y": 560,
+    "zoom": 1.12
+   },
+   "pan": {
+    "x": 1239.939536375565,
+    "y": 550.0100772707392,
+    "zoom": 1.1999165717188447
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "a night counter, lit by the till"
+  },
+  {
+   "id": "015",
+   "scene": "S01",
+   "block": "B01.04",
+   "from": 22.571,
+   "to": 24.231,
+   "cam": {
+    "x": 960,
+    "y": 640,
+    "zoom": 2.2
+   },
+   "pan": {
+    "x": 960,
+    "y": 610,
+    "zoom": 1.9
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the wall of the inquiry: the block, three empty frames"
+  },
+  {
+   "id": "016",
+   "scene": "S01",
+   "block": "B01.04",
+   "from": 24.231,
+   "to": 27.055,
+   "cam": {
+    "x": 960,
+    "y": 440,
+    "zoom": 1.25
+   },
+   "pan": {
+    "x": 960,
+    "y": 430,
+    "zoom": 1
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the wall of the inquiry: the block, three empty frames"
+  },
+  {
+   "id": "017",
+   "scene": "S01",
+   "block": "B01.04",
+   "from": 27.055,
+   "to": 29.665,
+   "cam": {
+    "x": 900,
+    "y": 620,
+    "zoom": 1.2
+   },
+   "pan": {
+    "x": 940,
+    "y": 660,
+    "zoom": 1.35
+   },
+   "tempo": "normal",
+   "trans": "cut",
+   "note": "the kitchen at night; the light comes on"
+  },
+  {
+   "id": "018",
+   "scene": "S01",
+   "block": "B01.04",
+   "from": 29.665,
+   "to": 30.68,
+   "cam": {
+    "x": 900,
+    "y": 600,
+    "zoom": 1.12
+   },
+   "pan": {
+    "x": 860.7591053876756,
+    "y": 619.6204473061622,
+    "zoom": 1.1984298423312105
+   },
+   "tempo": "fast",
+   "trans": "cut",
+   "note": "the kitchen at night; the light comes on"
+  },
+  {
+   "id": "019",
    "scene": "S02",
    "block": "B02.01",
-   "from": 25.503,
-   "to": 30.163,
+   "from": 30.68,
+   "to": 34.4,
    "cam": {
     "x": 560,
     "y": 520,
     "zoom": 1.25
-   },
-   "pan": {
-    "x": 900,
-    "y": 600,
-    "zoom": 1.05
-   },
-   "tempo": "normal",
-   "trans": "cut",
-   "note": "the best stove lands on the table"
-  },
-  {
-   "id": "010",
-   "scene": "S02",
-   "block": "B02.01",
-   "from": 30.163,
-   "to": 32.843,
-   "cam": {
-    "x": 900,
-    "y": 600,
-    "zoom": 1.05
    },
    "pan": {
     "x": 860,
@@ -780,15 +984,15 @@
     "zoom": 1.2
    },
    "tempo": "normal",
-   "trans": "continue",
+   "trans": "cut",
    "note": "the best stove lands on the table"
   },
   {
-   "id": "011",
+   "id": "020",
    "scene": "S02",
    "block": "B02.01",
-   "from": 32.843,
-   "to": 34.254,
+   "from": 34.4,
+   "to": 35.88,
    "cam": {
     "x": 470,
     "y": 590,
@@ -804,11 +1008,11 @@
    "note": "the best stove lands on the table"
   },
   {
-   "id": "012",
+   "id": "021",
    "scene": "S02",
    "block": "B02.01",
-   "from": 34.254,
-   "to": 38.554,
+   "from": 35.88,
+   "to": 40.18,
    "cam": {
     "x": 1000,
     "y": 600,
@@ -824,11 +1028,11 @@
    "note": "the best stove lands on the table"
   },
   {
-   "id": "013",
+   "id": "022",
    "scene": "S02",
    "block": "B02.01",
-   "from": 38.554,
-   "to": 41.084,
+   "from": 40.18,
+   "to": 42.71,
    "cam": {
     "x": 760,
     "y": 560,
@@ -844,11 +1048,11 @@
    "note": "the best stove lands on the table"
   },
   {
-   "id": "014",
+   "id": "023",
    "scene": "S02",
    "block": "B02.01",
-   "from": 41.084,
-   "to": 42.634,
+   "from": 42.71,
+   "to": 44.26,
    "cam": {
     "x": 1000,
     "y": 470,
@@ -864,11 +1068,11 @@
    "note": "the best stove lands on the table"
   },
   {
-   "id": "015",
+   "id": "024",
    "scene": "S02",
    "block": "B02.01",
-   "from": 42.634,
-   "to": 44.377,
+   "from": 44.26,
+   "to": 46.003,
    "cam": {
     "x": 1200,
     "y": 620,
@@ -884,11 +1088,11 @@
    "note": "the best stove lands on the table"
   },
   {
-   "id": "016",
+   "id": "025",
    "scene": "S02",
    "block": "B02.01",
-   "from": 44.377,
-   "to": 48.177,
+   "from": 46.003,
+   "to": 49.803,
    "cam": {
     "x": 780,
     "y": 600,
@@ -904,11 +1108,11 @@
    "note": "the best stove lands on the table"
   },
   {
-   "id": "017",
+   "id": "026",
    "scene": "S02",
    "block": "B02.01",
-   "from": 48.177,
-   "to": 55.326,
+   "from": 49.803,
+   "to": 56.952,
    "cam": {
     "x": 980,
     "y": 560,
@@ -924,11 +1128,11 @@
    "note": "the best stove lands on the table"
   },
   {
-   "id": "018",
+   "id": "027",
    "scene": "S02",
    "block": "B02.02",
-   "from": 55.326,
-   "to": 56.976,
+   "from": 56.952,
+   "to": 58.602,
    "cam": {
     "x": 480,
     "y": 790,
@@ -944,11 +1148,11 @@
    "note": "all the screws out, no crystal; the red stove"
   },
   {
-   "id": "019",
+   "id": "028",
    "scene": "S02",
    "block": "B02.02",
-   "from": 56.976,
-   "to": 60.016,
+   "from": 58.602,
+   "to": 61.642,
    "cam": {
     "x": 860,
     "y": 640,
@@ -964,11 +1168,11 @@
    "note": "all the screws out, no crystal; the red stove"
   },
   {
-   "id": "020",
+   "id": "029",
    "scene": "S02",
    "block": "B02.02",
-   "from": 60.016,
-   "to": 62.529,
+   "from": 61.642,
+   "to": 64.155,
    "cam": {
     "x": 700,
     "y": 660,
@@ -984,11 +1188,11 @@
    "note": "all the screws out, no crystal; the red stove"
   },
   {
-   "id": "021",
+   "id": "030",
    "scene": "S02",
    "block": "B02.02",
-   "from": 62.529,
-   "to": 67.339,
+   "from": 64.155,
+   "to": 68.965,
    "cam": {
     "x": 1080,
     "y": 660,
@@ -1004,11 +1208,11 @@
    "note": "all the screws out, no crystal; the red stove"
   },
   {
-   "id": "022",
+   "id": "031",
    "scene": "S02",
    "block": "B02.02",
-   "from": 67.339,
-   "to": 69.153,
+   "from": 68.965,
+   "to": 70.779,
    "cam": {
     "x": 1560,
     "y": 760,
@@ -1024,11 +1228,11 @@
    "note": "all the screws out, no crystal; the red stove"
   },
   {
-   "id": "023",
+   "id": "032",
    "scene": "S02",
    "block": "B02.02",
-   "from": 69.153,
-   "to": 70.903,
+   "from": 70.779,
+   "to": 72.529,
    "cam": {
     "x": 900,
     "y": 620,
@@ -1044,11 +1248,11 @@
    "note": "two pots: one boils, one is half way"
   },
   {
-   "id": "024",
+   "id": "033",
    "scene": "S02",
    "block": "B02.02",
-   "from": 70.903,
-   "to": 73.003,
+   "from": 72.529,
+   "to": 74.629,
    "cam": {
     "x": 1240,
     "y": 560,
@@ -1064,11 +1268,11 @@
    "note": "two pots: one boils, one is half way"
   },
   {
-   "id": "025",
+   "id": "034",
    "scene": "S02",
    "block": "B02.02",
-   "from": 73.003,
-   "to": 76.739,
+   "from": 74.629,
+   "to": 78.365,
    "cam": {
     "x": 620,
     "y": 480,
@@ -1084,11 +1288,11 @@
    "note": "two pots: one boils, one is half way"
   },
   {
-   "id": "026",
+   "id": "035",
    "scene": "S02",
    "block": "B02.02",
-   "from": 76.739,
-   "to": 80.3,
+   "from": 78.365,
+   "to": 81.926,
    "cam": {
     "x": 965,
     "y": 800,
@@ -1104,11 +1308,11 @@
    "note": "the founder says it himself; late dinner"
   },
   {
-   "id": "027",
+   "id": "036",
    "scene": "S02",
    "block": "B02.02",
-   "from": 80.3,
-   "to": 84.559,
+   "from": 81.926,
+   "to": 86.185,
    "cam": {
     "x": 960,
     "y": 700,
@@ -1124,11 +1328,11 @@
    "note": "the founder says it himself; late dinner"
   },
   {
-   "id": "028",
+   "id": "037",
    "scene": "S02",
    "block": "B02.03",
-   "from": 84.559,
-   "to": 88.109,
+   "from": 86.185,
+   "to": 89.735,
    "cam": {
     "x": 1150,
     "y": 420,
@@ -1144,11 +1348,11 @@
    "note": "the queue at the rival shop"
   },
   {
-   "id": "029",
+   "id": "038",
    "scene": "S02",
    "block": "B02.03",
-   "from": 88.109,
-   "to": 90.289,
+   "from": 89.735,
+   "to": 91.915,
    "cam": {
     "x": 1080,
     "y": 470,
@@ -1164,11 +1368,11 @@
    "note": "the queue at the rival shop"
   },
   {
-   "id": "030",
+   "id": "039",
    "scene": "S02",
    "block": "B02.03",
-   "from": 90.289,
-   "to": 95.659,
+   "from": 91.915,
+   "to": 97.285,
    "cam": {
     "x": 540,
     "y": 700,
@@ -1184,11 +1388,11 @@
    "note": "the queue at the rival shop"
   },
   {
-   "id": "031",
+   "id": "040",
    "scene": "S02",
    "block": "B02.03",
-   "from": 95.659,
-   "to": 97.438,
+   "from": 97.285,
+   "to": 99.064,
    "cam": {
     "x": 880,
     "y": 720,
@@ -1204,11 +1408,11 @@
    "note": "the queue at the rival shop"
   },
   {
-   "id": "032",
+   "id": "041",
    "scene": "S02",
    "block": "B02.03",
-   "from": 97.438,
-   "to": 101.848,
+   "from": 99.064,
+   "to": 103.474,
    "cam": {
     "x": 1000,
     "y": 660,
@@ -1224,11 +1428,11 @@
    "note": "the big ones are stopped, the camping ones pass"
   },
   {
-   "id": "033",
+   "id": "042",
    "scene": "S02",
    "block": "B02.03",
-   "from": 101.848,
-   "to": 104.067,
+   "from": 103.474,
+   "to": 105.693,
    "cam": {
     "x": 1440,
     "y": 800,
@@ -1244,11 +1448,11 @@
    "note": "the big ones are stopped, the camping ones pass"
   },
   {
-   "id": "034",
+   "id": "043",
    "scene": "S02",
    "block": "B02.03",
-   "from": 104.067,
-   "to": 107.367,
+   "from": 105.693,
+   "to": 108.993,
    "cam": {
     "x": 640,
     "y": 640,
@@ -1264,11 +1468,11 @@
    "note": "across the street: sold out"
   },
   {
-   "id": "035",
+   "id": "044",
    "scene": "S02",
    "block": "B02.03",
-   "from": 107.367,
-   "to": 111.487,
+   "from": 108.993,
+   "to": 113.113,
    "cam": {
     "x": 1800,
     "y": 520,
@@ -1284,11 +1488,11 @@
    "note": "across the street: sold out"
   },
   {
-   "id": "036",
+   "id": "045",
    "scene": "S02",
    "block": "B02.03",
-   "from": 111.487,
-   "to": 113.797,
+   "from": 113.113,
+   "to": 115.423,
    "cam": {
     "x": 1830,
     "y": 470,
@@ -1304,11 +1508,11 @@
    "note": "across the street: sold out"
   },
   {
-   "id": "037",
+   "id": "046",
    "scene": "S03",
    "block": "B03.01",
-   "from": 113.797,
-   "to": 116.667,
+   "from": 115.423,
+   "to": 118.293,
    "cam": {
     "x": 1080,
     "y": 480,
@@ -1324,11 +1528,11 @@
    "note": "a recipe known by heart"
   },
   {
-   "id": "038",
+   "id": "047",
    "scene": "S03",
    "block": "B03.01",
-   "from": 116.667,
-   "to": 119.687,
+   "from": 118.293,
+   "to": 121.313,
    "cam": {
     "x": 980,
     "y": 700,
@@ -1344,11 +1548,11 @@
    "note": "a recipe known by heart"
   },
   {
-   "id": "039",
+   "id": "048",
    "scene": "S03",
    "block": "B03.01",
-   "from": 119.687,
-   "to": 121.301,
+   "from": 121.313,
+   "to": 122.927,
    "cam": {
     "x": 1010,
     "y": 680,
@@ -1364,11 +1568,11 @@
    "note": "a recipe known by heart"
   },
   {
-   "id": "040",
+   "id": "049",
    "scene": "S03",
    "block": "B03.01",
-   "from": 121.301,
-   "to": 123.061,
+   "from": 122.927,
+   "to": 124.687,
    "cam": {
     "x": 930,
     "y": 680,
@@ -1384,11 +1588,11 @@
    "note": "the knob is on the other side; the flame"
   },
   {
-   "id": "041",
+   "id": "050",
    "scene": "S03",
    "block": "B03.01",
-   "from": 123.061,
-   "to": 125.431,
+   "from": 124.687,
+   "to": 127.057,
    "cam": {
     "x": 1180,
     "y": 580,
@@ -1404,11 +1608,11 @@
    "note": "the knob is on the other side; the flame"
   },
   {
-   "id": "042",
+   "id": "051",
    "scene": "S03",
    "block": "B03.01",
-   "from": 125.431,
-   "to": 127.736,
+   "from": 127.057,
+   "to": 129.362,
    "cam": {
     "x": 900,
     "y": 620,
@@ -1424,11 +1628,11 @@
    "note": "the knob is on the other side; the flame"
   },
   {
-   "id": "043",
+   "id": "052",
    "scene": "S03",
    "block": "B03.01",
-   "from": 127.736,
-   "to": 129.497,
+   "from": 129.362,
+   "to": 131.123,
    "cam": {
     "x": 720,
     "y": 620,
@@ -1444,11 +1648,11 @@
    "note": "the knob is on the other side; the flame"
   },
   {
-   "id": "044",
+   "id": "053",
    "scene": "S03",
    "block": "B03.01",
-   "from": 129.497,
-   "to": 132.027,
+   "from": 131.123,
+   "to": 133.653,
    "cam": {
     "x": 700,
     "y": 660,
@@ -1464,11 +1668,11 @@
    "note": "the wall of books, the cooks"
   },
   {
-   "id": "045",
+   "id": "054",
    "scene": "S03",
    "block": "B03.01",
-   "from": 132.027,
-   "to": 134.867,
+   "from": 133.653,
+   "to": 136.493,
    "cam": {
     "x": 960,
     "y": 640,
@@ -1484,11 +1688,11 @@
    "note": "the wall of books, the cooks"
   },
   {
-   "id": "046",
+   "id": "055",
    "scene": "S03",
    "block": "B03.01",
-   "from": 134.867,
-   "to": 140.427,
+   "from": 136.493,
+   "to": 142.053,
    "cam": {
     "x": 900,
     "y": 420,
@@ -1504,11 +1708,11 @@
    "note": "the wall of books, the cooks"
   },
   {
-   "id": "047",
+   "id": "056",
    "scene": "S03",
    "block": "B03.01",
-   "from": 140.427,
-   "to": 145.044,
+   "from": 142.053,
+   "to": 146.67,
    "cam": {
     "x": 1080,
     "y": 680,
@@ -1524,11 +1728,11 @@
    "note": "the wall of books, the cooks"
   },
   {
-   "id": "048",
+   "id": "057",
    "scene": "S03",
    "block": "B03.01",
-   "from": 145.044,
-   "to": 148.764,
+   "from": 146.67,
+   "to": 150.39,
    "cam": {
     "x": 760,
     "y": 680,
@@ -1544,11 +1748,11 @@
    "note": "somebody already burnt it"
   },
   {
-   "id": "049",
+   "id": "058",
    "scene": "S03",
    "block": "B03.01",
-   "from": 148.764,
-   "to": 150.921,
+   "from": 150.39,
+   "to": 152.547,
    "cam": {
     "x": 860,
     "y": 720,
@@ -1564,11 +1768,11 @@
    "note": "somebody already burnt it"
   },
   {
-   "id": "050",
+   "id": "059",
    "scene": "S03",
    "block": "B03.02",
-   "from": 150.921,
-   "to": 153.031,
+   "from": 152.547,
+   "to": 154.657,
    "cam": {
     "x": 960,
     "y": 700,
@@ -1584,11 +1788,11 @@
    "note": "copy by hand"
   },
   {
-   "id": "051",
+   "id": "060",
    "scene": "S03",
    "block": "B03.02",
-   "from": 153.031,
-   "to": 155.181,
+   "from": 154.657,
+   "to": 156.807,
    "cam": {
     "x": 1100,
     "y": 720,
@@ -1604,11 +1808,11 @@
    "note": "copy by hand"
   },
   {
-   "id": "052",
+   "id": "061",
    "scene": "S03",
    "block": "B03.02",
-   "from": 155.181,
-   "to": 159.103,
+   "from": 156.807,
+   "to": 160.729,
    "cam": {
     "x": 1130,
     "y": 740,
@@ -1624,11 +1828,11 @@
    "note": "copy by hand"
   },
   {
-   "id": "053",
+   "id": "062",
    "scene": "S03",
    "block": "B03.02",
-   "from": 159.103,
-   "to": 161.353,
+   "from": 160.729,
+   "to": 162.979,
    "cam": {
     "x": 300,
     "y": 640,
@@ -1644,11 +1848,11 @@
    "note": "three people, one month; ten people, six months"
   },
   {
-   "id": "054",
+   "id": "063",
    "scene": "S03",
    "block": "B03.02",
-   "from": 161.353,
-   "to": 165.473,
+   "from": 162.979,
+   "to": 167.099,
    "cam": {
     "x": 760,
     "y": 620,
@@ -1664,11 +1868,11 @@
    "note": "three people, one month; ten people, six months"
   },
   {
-   "id": "055",
+   "id": "064",
    "scene": "S03",
    "block": "B03.02",
-   "from": 165.473,
-   "to": 168.453,
+   "from": 167.099,
+   "to": 170.079,
    "cam": {
     "x": 900,
     "y": 760,
@@ -1684,11 +1888,11 @@
    "note": "three people, one month; ten people, six months"
   },
   {
-   "id": "056",
+   "id": "065",
    "scene": "S03",
    "block": "B03.02",
-   "from": 168.453,
-   "to": 169.773,
+   "from": 170.079,
+   "to": 171.399,
    "cam": {
     "x": 1560,
     "y": 340,
@@ -1704,11 +1908,11 @@
    "note": "three people, one month; ten people, six months"
   },
   {
-   "id": "057",
+   "id": "066",
    "scene": "S03",
    "block": "B03.02",
-   "from": 169.773,
-   "to": 171.228,
+   "from": 171.399,
+   "to": 172.854,
    "cam": {
     "x": 780,
     "y": 780,
@@ -1724,11 +1928,11 @@
    "note": "three people, one month; ten people, six months"
   },
   {
-   "id": "058",
+   "id": "067",
    "scene": "S03",
    "block": "B03.02",
-   "from": 171.228,
-   "to": 173.498,
+   "from": 172.854,
+   "to": 175.124,
    "cam": {
     "x": 760,
     "y": 760,
@@ -1744,11 +1948,11 @@
    "note": "the same dish"
   },
   {
-   "id": "059",
+   "id": "068",
    "scene": "S03",
    "block": "B03.02",
-   "from": 173.498,
-   "to": 176.069,
+   "from": 175.124,
+   "to": 177.695,
    "cam": {
     "x": 960,
     "y": 720,
@@ -1764,11 +1968,11 @@
    "note": "the same dish"
   },
   {
-   "id": "060",
+   "id": "069",
    "scene": "S03",
    "block": "B03.03",
-   "from": 176.069,
-   "to": 178.669,
+   "from": 177.695,
+   "to": 180.295,
    "cam": {
     "x": 960,
     "y": 420,
@@ -1784,11 +1988,11 @@
    "note": "DeepSeek is pushed to the red stove"
   },
   {
-   "id": "061",
+   "id": "070",
    "scene": "S03",
    "block": "B03.03",
-   "from": 178.669,
-   "to": 181.909,
+   "from": 180.295,
+   "to": 183.535,
    "cam": {
     "x": 960,
     "y": 520,
@@ -1804,11 +2008,11 @@
    "note": "DeepSeek is pushed to the red stove"
   },
   {
-   "id": "062",
+   "id": "071",
    "scene": "S03",
    "block": "B03.03",
-   "from": 181.909,
-   "to": 184.449,
+   "from": 183.535,
+   "to": 186.075,
    "cam": {
     "x": 860,
     "y": 640,
@@ -1824,11 +2028,11 @@
    "note": "DeepSeek is pushed to the red stove"
   },
   {
-   "id": "063",
+   "id": "072",
    "scene": "S03",
    "block": "B03.03",
-   "from": 184.449,
-   "to": 186.937,
+   "from": 186.075,
+   "to": 188.563,
    "cam": {
     "x": 1280,
     "y": 720,
@@ -1844,11 +2048,11 @@
    "note": "DeepSeek is pushed to the red stove"
   },
   {
-   "id": "064",
+   "id": "073",
    "scene": "S03",
    "block": "B03.03",
-   "from": 186.937,
-   "to": 191.557,
+   "from": 188.563,
+   "to": 193.183,
    "cam": {
     "x": 700,
     "y": 740,
@@ -1864,11 +2068,11 @@
    "note": "a giant souffle; one stove lets go"
   },
   {
-   "id": "065",
+   "id": "074",
    "scene": "S03",
    "block": "B03.03",
-   "from": 191.557,
-   "to": 194.327,
+   "from": 193.183,
+   "to": 195.953,
    "cam": {
     "x": 960,
     "y": 560,
@@ -1884,11 +2088,11 @@
    "note": "a giant souffle; one stove lets go"
   },
   {
-   "id": "066",
+   "id": "075",
    "scene": "S03",
    "block": "B03.03",
-   "from": 194.327,
-   "to": 197.202,
+   "from": 195.953,
+   "to": 198.828,
    "cam": {
     "x": 960,
     "y": 760,
@@ -1904,11 +2108,11 @@
    "note": "a giant souffle; one stove lets go"
   },
   {
-   "id": "067",
+   "id": "076",
    "scene": "S03",
    "block": "B03.03",
-   "from": 197.202,
-   "to": 199.322,
+   "from": 198.828,
+   "to": 200.948,
    "cam": {
     "x": 960,
     "y": 640,
@@ -1924,11 +2128,11 @@
    "note": "months in front of the glass (HOLD) (HOLD)"
   },
   {
-   "id": "068",
+   "id": "077",
    "scene": "S03",
    "block": "B03.03",
-   "from": 199.322,
-   "to": 200.642,
+   "from": 200.948,
+   "to": 202.268,
    "cam": {
     "x": 960,
     "y": 740,
@@ -1944,11 +2148,11 @@
    "note": "months in front of the glass (HOLD) (HOLD)"
   },
   {
-   "id": "069",
+   "id": "078",
    "scene": "S03",
    "block": "B03.03",
-   "from": 200.642,
-   "to": 204.377,
+   "from": 202.268,
+   "to": 206.003,
    "cam": {
     "x": 900,
     "y": 420,
@@ -1964,11 +2168,11 @@
    "note": "months in front of the glass (HOLD) (HOLD)"
   },
   {
-   "id": "070",
+   "id": "079",
    "scene": "S03",
    "block": "B03.03",
-   "from": 204.377,
-   "to": 207.017,
+   "from": 206.003,
+   "to": 208.643,
    "cam": {
     "x": 980,
     "y": 700,
@@ -1984,11 +2188,11 @@
    "note": "back to the green stove"
   },
   {
-   "id": "071",
+   "id": "080",
    "scene": "S03",
    "block": "B03.03",
-   "from": 207.017,
-   "to": 209.167,
+   "from": 208.643,
+   "to": 210.793,
    "cam": {
     "x": 1330,
     "y": 700,
@@ -2004,11 +2208,11 @@
    "note": "back to the green stove"
   },
   {
-   "id": "072",
+   "id": "081",
    "scene": "S03",
    "block": "B03.03",
-   "from": 209.167,
-   "to": 213.417,
+   "from": 210.793,
+   "to": 215.043,
    "cam": {
     "x": 560,
     "y": 680,
@@ -2024,11 +2228,11 @@
    "note": "back to the green stove"
   },
   {
-   "id": "073",
+   "id": "082",
    "scene": "S03",
    "block": "B03.03",
-   "from": 213.417,
-   "to": 216.777,
+   "from": 215.043,
+   "to": 218.403,
    "cam": {
     "x": 1000,
     "y": 700,
@@ -2044,11 +2248,11 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "074",
+   "id": "083",
    "scene": "S03",
    "block": "B03.03",
-   "from": 216.777,
-   "to": 219.757,
+   "from": 218.403,
+   "to": 221.383,
    "cam": {
     "x": 980,
     "y": 690,
@@ -2064,11 +2268,11 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "075",
+   "id": "084",
    "scene": "S03",
    "block": "B03.03",
-   "from": 219.757,
-   "to": 222.367,
+   "from": 221.383,
+   "to": 223.993,
    "cam": {
     "x": 860,
     "y": 620,
@@ -2084,11 +2288,11 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "076",
+   "id": "085",
    "scene": "S03",
    "block": "B03.03",
-   "from": 222.367,
-   "to": 225.509,
+   "from": 223.993,
+   "to": 227.135,
    "cam": {
     "x": 880,
     "y": 690,
@@ -2104,11 +2308,11 @@
    "note": "the box, the book, the butter"
   },
   {
-   "id": "077",
+   "id": "086",
    "scene": "S04",
    "block": "B04.01",
-   "from": 225.509,
-   "to": 228.639,
+   "from": 227.135,
+   "to": 230.265,
    "cam": {
     "x": 960,
     "y": 640,
@@ -2124,11 +2328,11 @@
    "note": "one egg at a time"
   },
   {
-   "id": "078",
+   "id": "087",
    "scene": "S04",
    "block": "B04.01",
-   "from": 228.639,
-   "to": 230.149,
+   "from": 230.265,
+   "to": 231.775,
    "cam": {
     "x": 960,
     "y": 640,
@@ -2144,11 +2348,11 @@
    "note": "one egg at a time"
   },
   {
-   "id": "079",
+   "id": "088",
    "scene": "S04",
    "block": "B04.01",
-   "from": 230.149,
-   "to": 232.698,
+   "from": 231.775,
+   "to": 234.324,
    "cam": {
     "x": 960,
     "y": 760,
@@ -2164,11 +2368,11 @@
    "note": "one egg at a time"
   },
   {
-   "id": "080",
+   "id": "089",
    "scene": "S04",
    "block": "B04.01",
-   "from": 232.698,
-   "to": 235.298,
+   "from": 234.324,
+   "to": 236.924,
    "cam": {
     "x": 960,
     "y": 640,
@@ -2184,11 +2388,11 @@
    "note": "the stove cooks air"
   },
   {
-   "id": "081",
+   "id": "090",
    "scene": "S04",
    "block": "B04.01",
-   "from": 235.298,
-   "to": 236.718,
+   "from": 236.924,
+   "to": 238.344,
    "cam": {
     "x": 960,
     "y": 390,
@@ -2204,11 +2408,11 @@
    "note": "the stove cooks air"
   },
   {
-   "id": "082",
+   "id": "091",
    "scene": "S04",
    "block": "B04.01",
-   "from": 236.718,
-   "to": 240.978,
+   "from": 238.344,
+   "to": 242.604,
    "cam": {
     "x": 880,
     "y": 660,
@@ -2224,11 +2428,11 @@
    "note": "numbers arrive one by one"
   },
   {
-   "id": "083",
+   "id": "092",
    "scene": "S04",
    "block": "B04.01",
-   "from": 240.978,
-   "to": 242.638,
+   "from": 242.604,
+   "to": 244.264,
    "cam": {
     "x": 960,
     "y": 680,
@@ -2244,11 +2448,11 @@
    "note": "numbers arrive one by one"
   },
   {
-   "id": "084",
+   "id": "093",
    "scene": "S04",
    "block": "B04.01",
-   "from": 242.638,
-   "to": 244.904,
+   "from": 244.264,
+   "to": 246.53,
    "cam": {
     "x": 920,
     "y": 580,
@@ -2264,11 +2468,11 @@
    "note": "numbers arrive one by one"
   },
   {
-   "id": "085",
+   "id": "094",
    "scene": "S04",
    "block": "B04.01",
-   "from": 244.904,
-   "to": 247.994,
+   "from": 246.53,
+   "to": 249.62,
    "cam": {
     "x": 1240,
     "y": 720,
@@ -2284,11 +2488,11 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "086",
+   "id": "095",
    "scene": "S04",
    "block": "B04.01",
-   "from": 247.994,
-   "to": 249.594,
+   "from": 249.62,
+   "to": 251.22,
    "cam": {
     "x": 1160,
     "y": 680,
@@ -2304,11 +2508,11 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "087",
+   "id": "096",
    "scene": "S04",
    "block": "B04.01",
-   "from": 249.594,
-   "to": 251.794,
+   "from": 251.22,
+   "to": 253.42,
    "cam": {
     "x": 1000,
     "y": 680,
@@ -2324,11 +2528,11 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "088",
+   "id": "097",
    "scene": "S04",
    "block": "B04.01",
-   "from": 251.794,
-   "to": 257.849,
+   "from": 253.42,
+   "to": 259.475,
    "cam": {
     "x": 900,
     "y": 500,
@@ -2344,11 +2548,11 @@
    "note": "the fridge becomes a tower against the stove"
   },
   {
-   "id": "089",
+   "id": "098",
    "scene": "S04",
    "block": "B04.01",
-   "from": 257.849,
-   "to": 261.449,
+   "from": 259.475,
+   "to": 263.075,
    "cam": {
     "x": 700,
     "y": 720,
@@ -2364,11 +2568,11 @@
    "note": "three makers"
   },
   {
-   "id": "090",
+   "id": "099",
    "scene": "S04",
    "block": "B04.01",
-   "from": 261.449,
-   "to": 263.284,
+   "from": 263.075,
+   "to": 264.91,
    "cam": {
     "x": 1300,
     "y": 800,
@@ -2384,11 +2588,11 @@
    "note": "three makers"
   },
   {
-   "id": "091",
+   "id": "100",
    "scene": "S04",
    "block": "B04.02",
-   "from": 263.284,
-   "to": 266.224,
+   "from": 264.91,
+   "to": 267.85,
    "cam": {
     "x": 960,
     "y": 560,
@@ -2404,11 +2608,11 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "092",
+   "id": "101",
    "scene": "S04",
    "block": "B04.02",
-   "from": 266.224,
-   "to": 268.194,
+   "from": 267.85,
+   "to": 269.82,
    "cam": {
     "x": 1040,
     "y": 660,
@@ -2424,11 +2628,11 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "093",
+   "id": "102",
    "scene": "S04",
    "block": "B04.02",
-   "from": 268.194,
-   "to": 270.98,
+   "from": 269.82,
+   "to": 272.606,
    "cam": {
     "x": 620,
     "y": 680,
@@ -2444,11 +2648,11 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "094",
+   "id": "103",
    "scene": "S04",
    "block": "B04.02",
-   "from": 270.98,
-   "to": 273.703,
+   "from": 272.606,
+   "to": 275.329,
    "cam": {
     "x": 960,
     "y": 600,
@@ -2464,11 +2668,11 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "095",
+   "id": "104",
    "scene": "S04",
    "block": "B04.02",
-   "from": 273.703,
-   "to": 280.963,
+   "from": 275.329,
+   "to": 282.589,
    "cam": {
     "x": 960,
     "y": 640,
@@ -2484,11 +2688,11 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "096",
+   "id": "105",
    "scene": "S04",
    "block": "B04.02",
-   "from": 280.963,
-   "to": 282.812,
+   "from": 282.589,
+   "to": 284.438,
    "cam": {
     "x": 960,
     "y": 640,
@@ -2504,11 +2708,11 @@
    "note": "the notice, the sale, the shutter"
   },
   {
-   "id": "097",
+   "id": "106",
    "scene": "S04",
    "block": "B04.02",
-   "from": 282.812,
-   "to": 285.772,
+   "from": 284.438,
+   "to": 287.398,
    "cam": {
     "x": 900,
     "y": 620,
@@ -2524,11 +2728,11 @@
    "note": "the shelves empty"
   },
   {
-   "id": "098",
+   "id": "107",
    "scene": "S04",
    "block": "B04.02",
-   "from": 285.772,
-   "to": 288.912,
+   "from": 287.398,
+   "to": 290.538,
    "cam": {
     "x": 760,
     "y": 560,
@@ -2544,11 +2748,11 @@
    "note": "the shelves empty"
   },
   {
-   "id": "099",
+   "id": "108",
    "scene": "S04",
    "block": "B04.02",
-   "from": 288.912,
-   "to": 292.056,
+   "from": 290.538,
+   "to": 293.682,
    "cam": {
     "x": 1240,
     "y": 640,
@@ -2564,11 +2768,11 @@
    "note": "the shelves empty"
   },
   {
-   "id": "100",
+   "id": "109",
    "scene": "S04",
    "block": "B04.03",
-   "from": 292.056,
-   "to": 295.026,
+   "from": 293.682,
+   "to": 296.652,
    "cam": {
     "x": 900,
     "y": 620,
@@ -2584,11 +2788,11 @@
    "note": "the inspector looks at the wrong part"
   },
   {
-   "id": "101",
+   "id": "110",
    "scene": "S04",
    "block": "B04.03",
-   "from": 295.026,
-   "to": 297.106,
+   "from": 296.652,
+   "to": 298.732,
    "cam": {
     "x": 960,
     "y": 600,
@@ -2604,11 +2808,11 @@
    "note": "the inspector looks at the wrong part"
   },
   {
-   "id": "102",
+   "id": "111",
    "scene": "S04",
    "block": "B04.03",
-   "from": 297.106,
-   "to": 299.03,
+   "from": 298.732,
+   "to": 300.656,
    "cam": {
     "x": 1110,
     "y": 640,
@@ -2624,11 +2828,11 @@
    "note": "the inspector looks at the wrong part"
   },
   {
-   "id": "103",
+   "id": "112",
    "scene": "S04",
    "block": "B04.03",
-   "from": 299.03,
-   "to": 302.93,
+   "from": 300.656,
+   "to": 304.556,
    "cam": {
     "x": 1240,
     "y": 700,
@@ -2644,11 +2848,11 @@
    "note": "the best memory on a bad processor"
   },
   {
-   "id": "104",
+   "id": "113",
    "scene": "S04",
    "block": "B04.03",
-   "from": 302.93,
-   "to": 305.792,
+   "from": 304.556,
+   "to": 307.418,
    "cam": {
     "x": 1040,
     "y": 740,
@@ -2664,11 +2868,11 @@
    "note": "the best memory on a bad processor"
   },
   {
-   "id": "105",
+   "id": "114",
    "scene": "S04",
    "block": "B04.03",
-   "from": 305.792,
-   "to": 308.382,
+   "from": 307.418,
+   "to": 310.008,
    "cam": {
     "x": 820,
     "y": 700,
@@ -2684,11 +2888,11 @@
    "note": "a terrible stove? off you go"
   },
   {
-   "id": "106",
+   "id": "115",
    "scene": "S04",
    "block": "B04.03",
-   "from": 308.382,
-   "to": 310.062,
+   "from": 310.008,
+   "to": 311.688,
    "cam": {
     "x": 620,
     "y": 620,
@@ -2704,11 +2908,11 @@
    "note": "a terrible stove? off you go"
   },
   {
-   "id": "107",
+   "id": "116",
    "scene": "S04",
    "block": "B04.03",
-   "from": 310.062,
-   "to": 313.142,
+   "from": 311.688,
+   "to": 314.768,
    "cam": {
     "x": 1120,
     "y": 760,
@@ -2724,11 +2928,11 @@
    "note": "a terrible stove? off you go"
   },
   {
-   "id": "108",
+   "id": "117",
    "scene": "S04",
    "block": "B04.03",
-   "from": 313.142,
-   "to": 314.662,
+   "from": 314.768,
+   "to": 316.288,
    "cam": {
     "x": 1080,
     "y": 620,
@@ -2744,11 +2948,11 @@
    "note": "the hook again, now understood"
   },
   {
-   "id": "109",
+   "id": "118",
    "scene": "S04",
    "block": "B04.03",
-   "from": 314.662,
-   "to": 318.372,
+   "from": 316.288,
+   "to": 319.998,
    "cam": {
     "x": 1080,
     "y": 560,
@@ -2764,11 +2968,11 @@
    "note": "the hook again, now understood"
   },
   {
-   "id": "110",
+   "id": "119",
    "scene": "S04",
    "block": "B04.03",
-   "from": 318.372,
-   "to": 320.784,
+   "from": 319.998,
+   "to": 322.41,
    "cam": {
     "x": 1000,
     "y": 640,
@@ -2784,11 +2988,11 @@
    "note": "the hook again, now understood"
   },
   {
-   "id": "111",
+   "id": "120",
    "scene": "S04",
    "block": "B04.03",
-   "from": 320.784,
-   "to": 324.439,
+   "from": 322.41,
+   "to": 326.065,
    "cam": {
     "x": 960,
     "y": 640,
@@ -2804,11 +3008,11 @@
    "note": "wrapping paper"
   },
   {
-   "id": "112",
+   "id": "121",
    "scene": "S04",
    "block": "B04.03",
-   "from": 324.439,
-   "to": 327.639,
+   "from": 326.065,
+   "to": 329.265,
    "cam": {
     "x": 940,
     "y": 520,
@@ -2824,11 +3028,11 @@
    "note": "four thousand dollars"
   },
   {
-   "id": "113",
+   "id": "122",
    "scene": "S04",
    "block": "B04.03",
-   "from": 327.639,
-   "to": 331.156,
+   "from": 329.265,
+   "to": 332.782,
    "cam": {
     "x": 1220,
     "y": 400,
@@ -2844,11 +3048,11 @@
    "note": "four thousand dollars"
   },
   {
-   "id": "114",
+   "id": "123",
    "scene": "S04",
    "block": "B04.04",
-   "from": 331.156,
-   "to": 336.648,
+   "from": 332.782,
+   "to": 338.274,
    "cam": {
     "x": 860,
     "y": 600,
@@ -2864,11 +3068,11 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "115",
+   "id": "124",
    "scene": "S04",
    "block": "B04.04",
-   "from": 336.648,
-   "to": 338.198,
+   "from": 338.274,
+   "to": 339.824,
    "cam": {
     "x": 1180,
     "y": 600,
@@ -2884,11 +3088,11 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "116",
+   "id": "125",
    "scene": "S04",
    "block": "B04.04",
-   "from": 338.198,
-   "to": 340.246,
+   "from": 339.824,
+   "to": 341.872,
    "cam": {
     "x": 860,
     "y": 600,
@@ -2904,11 +3108,11 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "117",
+   "id": "126",
    "scene": "S04",
    "block": "B04.04",
-   "from": 340.246,
-   "to": 345.362,
+   "from": 341.872,
+   "to": 346.988,
    "cam": {
     "x": 780,
     "y": 600,
@@ -2924,11 +3128,11 @@
    "note": "bring your own fridge"
   },
   {
-   "id": "118",
+   "id": "127",
    "scene": "S04",
    "block": "B04.04",
-   "from": 345.362,
-   "to": 349.442,
+   "from": 346.988,
+   "to": 351.068,
    "cam": {
     "x": 1100,
     "y": 660,
@@ -2944,11 +3148,11 @@
    "note": "towers in the bin"
   },
   {
-   "id": "119",
+   "id": "128",
    "scene": "S04",
    "block": "B04.04",
-   "from": 349.442,
-   "to": 351.26,
+   "from": 351.068,
+   "to": 352.886,
    "cam": {
     "x": 860,
     "y": 700,
@@ -2964,11 +3168,11 @@
    "note": "towers in the bin"
   },
   {
-   "id": "120",
+   "id": "129",
    "scene": "S05",
    "block": "B05.01",
-   "from": 351.26,
-   "to": 354.44,
+   "from": 352.886,
+   "to": 356.066,
    "cam": {
     "x": 860,
     "y": 640,
@@ -2984,11 +3188,11 @@
    "note": "the stack and the burnt one"
   },
   {
-   "id": "121",
+   "id": "130",
    "scene": "S05",
    "block": "B05.01",
-   "from": 354.44,
-   "to": 357.5,
+   "from": 356.066,
+   "to": 359.126,
    "cam": {
     "x": 900,
     "y": 740,
@@ -3004,11 +3208,11 @@
    "note": "the stack and the burnt one"
   },
   {
-   "id": "122",
+   "id": "131",
    "scene": "S05",
    "block": "B05.01",
-   "from": 357.5,
-   "to": 359.57,
+   "from": 359.126,
+   "to": 361.196,
    "cam": {
     "x": 760,
     "y": 660,
@@ -3024,11 +3228,11 @@
    "note": "the stack and the burnt one"
   },
   {
-   "id": "123",
+   "id": "132",
    "scene": "S05",
    "block": "B05.01",
-   "from": 359.57,
-   "to": 361.926,
+   "from": 361.196,
+   "to": 363.552,
    "cam": {
     "x": 900,
     "y": 720,
@@ -3044,11 +3248,11 @@
    "note": "the stack and the burnt one"
   },
   {
-   "id": "124",
+   "id": "133",
    "scene": "S05",
    "block": "B05.01",
-   "from": 361.926,
-   "to": 365.676,
+   "from": 363.552,
+   "to": 367.302,
    "cam": {
     "x": 700,
     "y": 500,
@@ -3064,11 +3268,11 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "125",
+   "id": "134",
    "scene": "S05",
    "block": "B05.01",
-   "from": 365.676,
-   "to": 367.392,
+   "from": 367.302,
+   "to": 369.018,
    "cam": {
     "x": 1240,
     "y": 500,
@@ -3084,11 +3288,11 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "126",
+   "id": "135",
    "scene": "S05",
    "block": "B05.01",
-   "from": 367.392,
-   "to": 369.842,
+   "from": 369.018,
+   "to": 371.468,
    "cam": {
     "x": 560,
     "y": 800,
@@ -3104,11 +3308,11 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "127",
+   "id": "136",
    "scene": "S05",
    "block": "B05.01",
-   "from": 369.842,
-   "to": 373.841,
+   "from": 371.468,
+   "to": 375.467,
    "cam": {
     "x": 1100,
     "y": 760,
@@ -3124,11 +3328,11 @@
    "note": "seven against two or three, in ten"
   },
   {
-   "id": "128",
+   "id": "137",
    "scene": "S05",
    "block": "B05.01",
-   "from": 373.841,
-   "to": 377.191,
+   "from": 375.467,
+   "to": 378.817,
    "cam": {
     "x": 940,
     "y": 620,
@@ -3144,11 +3348,11 @@
    "note": "years of practice"
   },
   {
-   "id": "129",
+   "id": "138",
    "scene": "S05",
    "block": "B05.01",
-   "from": 377.191,
-   "to": 380.931,
+   "from": 378.817,
+   "to": 382.557,
    "cam": {
     "x": 760,
     "y": 600,
@@ -3164,11 +3368,11 @@
    "note": "years of practice"
   },
   {
-   "id": "130",
+   "id": "139",
    "scene": "S05",
    "block": "B05.02",
-   "from": 380.931,
-   "to": 385.987,
+   "from": 382.557,
+   "to": 387.613,
    "cam": {
     "x": 1100,
     "y": 640,
@@ -3184,11 +3388,11 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "131",
+   "id": "140",
    "scene": "S05",
    "block": "B05.02",
-   "from": 385.987,
-   "to": 388.247,
+   "from": 387.613,
+   "to": 389.873,
    "cam": {
     "x": 960,
     "y": 520,
@@ -3204,11 +3408,11 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "132",
+   "id": "141",
    "scene": "S05",
    "block": "B05.02",
-   "from": 388.247,
-   "to": 392.609,
+   "from": 389.873,
+   "to": 394.235,
    "cam": {
     "x": 960,
     "y": 560,
@@ -3224,11 +3428,11 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "133",
+   "id": "142",
    "scene": "S05",
    "block": "B05.02",
-   "from": 392.609,
-   "to": 396.719,
+   "from": 394.235,
+   "to": 398.345,
    "cam": {
     "x": 960,
     "y": 540,
@@ -3244,11 +3448,11 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "134",
+   "id": "143",
    "scene": "S05",
    "block": "B05.02",
-   "from": 396.719,
-   "to": 399.903,
+   "from": 398.345,
+   "to": 401.529,
    "cam": {
     "x": 820,
     "y": 540,
@@ -3264,11 +3468,11 @@
    "note": "four giants, five crumbs; twenty small ones"
   },
   {
-   "id": "135",
+   "id": "144",
    "scene": "S05",
    "block": "B05.02",
-   "from": 399.903,
-   "to": 403.183,
+   "from": 401.529,
+   "to": 404.809,
    "cam": {
     "x": 800,
     "y": 520,
@@ -3284,11 +3488,11 @@
    "note": "crumbs in the factory, a smaller stove"
   },
   {
-   "id": "136",
+   "id": "145",
    "scene": "S05",
    "block": "B05.02",
-   "from": 403.183,
-   "to": 406.743,
+   "from": 404.809,
+   "to": 408.369,
    "cam": {
     "x": 860,
     "y": 460,
@@ -3304,11 +3508,11 @@
    "note": "crumbs in the factory, a smaller stove"
   },
   {
-   "id": "137",
+   "id": "146",
    "scene": "S05",
    "block": "B05.02",
-   "from": 406.743,
-   "to": 411.239,
+   "from": 408.369,
+   "to": 412.865,
    "cam": {
     "x": 1000,
     "y": 680,
@@ -3324,11 +3528,11 @@
    "note": "crumbs in the factory, a smaller stove"
   },
   {
-   "id": "138",
+   "id": "147",
    "scene": "S05",
    "block": "B05.03",
-   "from": 411.239,
-   "to": 414.099,
+   "from": 412.865,
+   "to": 415.725,
    "cam": {
     "x": 960,
     "y": 560,
@@ -3344,11 +3548,11 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "139",
+   "id": "148",
    "scene": "S05",
    "block": "B05.03",
-   "from": 414.099,
-   "to": 417.359,
+   "from": 415.725,
+   "to": 418.985,
    "cam": {
     "x": 1010,
     "y": 680,
@@ -3364,11 +3568,11 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "140",
+   "id": "149",
    "scene": "S05",
    "block": "B05.03",
-   "from": 417.359,
-   "to": 418.649,
+   "from": 418.985,
+   "to": 420.275,
    "cam": {
     "x": 560,
     "y": 640,
@@ -3384,11 +3588,11 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "141",
+   "id": "150",
    "scene": "S05",
    "block": "B05.03",
-   "from": 418.649,
-   "to": 421.459,
+   "from": 420.275,
+   "to": 423.085,
    "cam": {
     "x": 1000,
     "y": 620,
@@ -3404,11 +3608,11 @@
    "note": "the empty place since 2019"
   },
   {
-   "id": "142",
+   "id": "151",
    "scene": "S05",
    "block": "B05.03",
-   "from": 421.459,
-   "to": 425.059,
+   "from": 423.085,
+   "to": 426.685,
    "cam": {
     "x": 860,
     "y": 420,
@@ -3424,11 +3628,11 @@
    "note": "fine lines and thick lines"
   },
   {
-   "id": "143",
+   "id": "152",
    "scene": "S05",
    "block": "B05.03",
-   "from": 425.059,
-   "to": 427.919,
+   "from": 426.685,
+   "to": 429.545,
    "cam": {
     "x": 1240,
     "y": 640,
@@ -3444,11 +3648,11 @@
    "note": "fine lines and thick lines"
   },
   {
-   "id": "144",
+   "id": "153",
    "scene": "S05",
    "block": "B05.03",
-   "from": 427.919,
-   "to": 432.931,
+   "from": 429.545,
+   "to": 434.557,
    "cam": {
     "x": 960,
     "y": 660,
@@ -3464,11 +3668,11 @@
    "note": "fine lines and thick lines"
   },
   {
-   "id": "145",
+   "id": "154",
    "scene": "S05",
    "block": "B05.03",
-   "from": 432.931,
-   "to": 436.831,
+   "from": 434.557,
+   "to": 438.457,
    "cam": {
     "x": 940,
     "y": 740,
@@ -3484,11 +3688,11 @@
    "note": "then use more of them"
   },
   {
-   "id": "146",
+   "id": "155",
    "scene": "S05",
    "block": "B05.03",
-   "from": 436.831,
-   "to": 437.851,
+   "from": 438.457,
+   "to": 439.477,
    "cam": {
     "x": 340,
     "y": 640,
@@ -3504,11 +3708,11 @@
    "note": "then use more of them"
   },
   {
-   "id": "147",
+   "id": "156",
    "scene": "S05",
    "block": "B05.03",
-   "from": 437.851,
-   "to": 439.48,
+   "from": 439.477,
+   "to": 441.106,
    "cam": {
     "x": 900,
     "y": 700,
@@ -3524,11 +3728,11 @@
    "note": "then use more of them"
   },
   {
-   "id": "148",
+   "id": "157",
    "scene": "S06",
    "block": "B06.01",
-   "from": 439.48,
-   "to": 441.11,
+   "from": 441.106,
+   "to": 442.736,
    "cam": {
     "x": 1160,
     "y": 700,
@@ -3544,11 +3748,11 @@
    "note": "384 against 72"
   },
   {
-   "id": "149",
+   "id": "158",
    "scene": "S06",
    "block": "B06.01",
-   "from": 441.11,
-   "to": 445.8,
+   "from": 442.736,
+   "to": 447.426,
    "cam": {
     "x": 560,
     "y": 640,
@@ -3564,11 +3768,11 @@
    "note": "384 against 72"
   },
   {
-   "id": "150",
+   "id": "159",
    "scene": "S06",
    "block": "B06.01",
-   "from": 445.8,
-   "to": 448.018,
+   "from": 447.426,
+   "to": 449.644,
    "cam": {
     "x": 1200,
     "y": 640,
@@ -3584,11 +3788,11 @@
    "note": "384 against 72"
   },
   {
-   "id": "151",
+   "id": "160",
    "scene": "S06",
    "block": "B06.01",
-   "from": 448.018,
-   "to": 452.345,
+   "from": 449.644,
+   "to": 453.971,
    "cam": {
     "x": 900,
     "y": 720,
@@ -3604,11 +3808,11 @@
    "note": "two stacks of plates"
   },
   {
-   "id": "152",
+   "id": "161",
    "scene": "S06",
    "block": "B06.01",
-   "from": 452.345,
-   "to": 454.555,
+   "from": 453.971,
+   "to": 456.181,
    "cam": {
     "x": 900,
     "y": 620,
@@ -3624,11 +3828,11 @@
    "note": "four times the electricity"
   },
   {
-   "id": "153",
+   "id": "162",
    "scene": "S06",
    "block": "B06.01",
-   "from": 454.555,
-   "to": 457.095,
+   "from": 456.181,
+   "to": 458.721,
    "cam": {
     "x": 960,
     "y": 640,
@@ -3644,11 +3848,11 @@
    "note": "four times the electricity"
   },
   {
-   "id": "154",
+   "id": "163",
    "scene": "S06",
    "block": "B06.01",
-   "from": 457.095,
-   "to": 458.835,
+   "from": 458.721,
+   "to": 460.461,
    "cam": {
     "x": 260,
     "y": 640,
@@ -3664,11 +3868,11 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "155",
+   "id": "164",
    "scene": "S06",
    "block": "B06.01",
-   "from": 458.835,
-   "to": 463.475,
+   "from": 460.461,
+   "to": 465.101,
    "cam": {
     "x": 760,
     "y": 660,
@@ -3684,11 +3888,11 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "156",
+   "id": "165",
    "scene": "S06",
    "block": "B06.01",
-   "from": 463.475,
-   "to": 467.285,
+   "from": 465.101,
+   "to": 468.911,
    "cam": {
     "x": 1180,
     "y": 760,
@@ -3704,11 +3908,11 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "157",
+   "id": "166",
    "scene": "S06",
    "block": "B06.01",
-   "from": 467.285,
-   "to": 469.305,
+   "from": 468.911,
+   "to": 470.931,
    "cam": {
     "x": 220,
     "y": 640,
@@ -3724,11 +3928,11 @@
    "note": "more stoves, no fridge"
   },
   {
-   "id": "158",
+   "id": "167",
    "scene": "S06",
    "block": "B06.02",
-   "from": 469.305,
-   "to": 474.245,
+   "from": 470.931,
+   "to": 475.871,
    "cam": {
     "x": 760,
     "y": 620,
@@ -3744,11 +3948,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "159",
+   "id": "168",
    "scene": "S06",
    "block": "B06.02",
-   "from": 474.245,
-   "to": 477.298,
+   "from": 475.871,
+   "to": 478.924,
    "cam": {
     "x": 640,
     "y": 520,
@@ -3764,11 +3968,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "160",
+   "id": "169",
    "scene": "S06",
    "block": "B06.02",
-   "from": 477.298,
-   "to": 481.268,
+   "from": 478.924,
+   "to": 482.894,
    "cam": {
     "x": 900,
     "y": 620,
@@ -3784,11 +3988,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "161",
+   "id": "170",
    "scene": "S06",
    "block": "B06.02",
-   "from": 481.268,
-   "to": 483.738,
+   "from": 482.894,
+   "to": 485.364,
    "cam": {
     "x": 1080,
     "y": 500,
@@ -3804,11 +4008,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "162",
+   "id": "171",
    "scene": "S06",
    "block": "B06.02",
-   "from": 483.738,
-   "to": 487.257,
+   "from": 485.364,
+   "to": 488.883,
    "cam": {
     "x": 1100,
     "y": 490,
@@ -3824,11 +4028,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "163",
+   "id": "172",
    "scene": "S06",
    "block": "B06.02",
-   "from": 487.257,
-   "to": 490.481,
+   "from": 488.883,
+   "to": 492.107,
    "cam": {
     "x": 960,
     "y": 640,
@@ -3844,11 +4048,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "164",
+   "id": "173",
    "scene": "S06",
    "block": "B06.02",
-   "from": 490.481,
-   "to": 491.511,
+   "from": 492.107,
+   "to": 493.137,
    "cam": {
     "x": 960,
     "y": 760,
@@ -3864,11 +4068,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "165",
+   "id": "174",
    "scene": "S06",
    "block": "B06.02",
-   "from": 491.511,
-   "to": 493.791,
+   "from": 493.137,
+   "to": 495.417,
    "cam": {
     "x": 860,
     "y": 560,
@@ -3884,11 +4088,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "166",
+   "id": "175",
    "scene": "S06",
    "block": "B06.02",
-   "from": 493.791,
-   "to": 497.453,
+   "from": 495.417,
+   "to": 499.079,
    "cam": {
     "x": 980,
     "y": 700,
@@ -3904,11 +4108,11 @@
    "note": "the viewer does the sum (HOLD)"
   },
   {
-   "id": "167",
+   "id": "176",
    "scene": "S06",
    "block": "B06.02",
-   "from": 497.453,
-   "to": 501.733,
+   "from": 499.079,
+   "to": 503.359,
    "cam": {
     "x": 760,
     "y": 640,
@@ -3924,11 +4128,11 @@
    "note": "the thin slice"
   },
   {
-   "id": "168",
+   "id": "177",
    "scene": "S06",
    "block": "B06.02",
-   "from": 501.733,
-   "to": 504.863,
+   "from": 503.359,
+   "to": 506.489,
    "cam": {
     "x": 1100,
     "y": 640,
@@ -3944,11 +4148,11 @@
    "note": "the thin slice"
   },
   {
-   "id": "169",
+   "id": "178",
    "scene": "S06",
    "block": "B06.02",
-   "from": 504.863,
-   "to": 507.632,
+   "from": 506.489,
+   "to": 509.258,
    "cam": {
     "x": 1300,
     "y": 600,
@@ -3964,11 +4168,11 @@
    "note": "the thin slice"
   },
   {
-   "id": "170",
+   "id": "179",
    "scene": "S06",
    "block": "B06.02",
-   "from": 507.632,
-   "to": 510.372,
+   "from": 509.258,
+   "to": 511.998,
    "cam": {
     "x": 860,
     "y": 560,
@@ -3984,11 +4188,11 @@
    "note": "lights down, then the door"
   },
   {
-   "id": "171",
+   "id": "180",
    "scene": "S06",
    "block": "B06.02",
-   "from": 510.372,
-   "to": 514.702,
+   "from": 511.998,
+   "to": 516.328,
    "cam": {
     "x": 1100,
     "y": 600,
@@ -4004,11 +4208,11 @@
    "note": "lights down, then the door"
   },
   {
-   "id": "172",
+   "id": "181",
    "scene": "S07",
    "block": "B07.01",
-   "from": 514.702,
-   "to": 520.088,
+   "from": 516.328,
+   "to": 521.714,
    "cam": {
     "x": 960,
     "y": 500,
@@ -4024,11 +4228,11 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "173",
+   "id": "182",
    "scene": "S07",
    "block": "B07.01",
-   "from": 520.088,
-   "to": 525.388,
+   "from": 521.714,
+   "to": 527.014,
    "cam": {
     "x": 960,
     "y": 560,
@@ -4044,11 +4248,11 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "174",
+   "id": "183",
    "scene": "S07",
    "block": "B07.01",
-   "from": 525.388,
-   "to": 528.052,
+   "from": 527.014,
+   "to": 529.678,
    "cam": {
     "x": 700,
     "y": 680,
@@ -4064,11 +4268,11 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "175",
+   "id": "184",
    "scene": "S07",
    "block": "B07.01",
-   "from": 528.052,
-   "to": 530.342,
+   "from": 529.678,
+   "to": 531.968,
    "cam": {
     "x": 960,
     "y": 600,
@@ -4084,11 +4288,11 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "176",
+   "id": "185",
    "scene": "S07",
    "block": "B07.01",
-   "from": 530.342,
-   "to": 532.782,
+   "from": 531.968,
+   "to": 534.408,
    "cam": {
     "x": 1380,
     "y": 700,
@@ -4104,11 +4308,11 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "177",
+   "id": "186",
    "scene": "S07",
    "block": "B07.01",
-   "from": 532.782,
-   "to": 536.685,
+   "from": 534.408,
+   "to": 538.311,
    "cam": {
     "x": 960,
     "y": 760,
@@ -4124,11 +4328,11 @@
    "note": "the same cook, both stoves"
   },
   {
-   "id": "178",
+   "id": "187",
    "scene": "S07",
    "block": "B07.01",
-   "from": 536.685,
-   "to": 541.245,
+   "from": 538.311,
+   "to": 542.871,
    "cam": {
     "x": 860,
     "y": 560,
@@ -4144,11 +4348,11 @@
    "note": "Meituan, chips of an unnamed make"
   },
   {
-   "id": "179",
+   "id": "188",
    "scene": "S07",
    "block": "B07.01",
-   "from": 541.245,
-   "to": 545.305,
+   "from": 542.871,
+   "to": 546.931,
    "cam": {
     "x": 900,
     "y": 740,
@@ -4164,11 +4368,11 @@
    "note": "Meituan, chips of an unnamed make"
   },
   {
-   "id": "180",
+   "id": "189",
    "scene": "S07",
    "block": "B07.01",
-   "from": 545.305,
-   "to": 547.709,
+   "from": 546.931,
+   "to": 549.335,
    "cam": {
     "x": 480,
     "y": 640,
@@ -4184,11 +4388,11 @@
    "note": "Meituan, chips of an unnamed make"
   },
   {
-   "id": "181",
+   "id": "190",
    "scene": "S07",
    "block": "B07.02",
-   "from": 547.709,
-   "to": 551.169,
+   "from": 549.335,
+   "to": 552.795,
    "cam": {
     "x": 700,
     "y": 580,
@@ -4204,11 +4408,11 @@
    "note": "guess who writes it"
   },
   {
-   "id": "182",
+   "id": "191",
    "scene": "S07",
    "block": "B07.02",
-   "from": 551.169,
-   "to": 552.968,
+   "from": 552.795,
+   "to": 554.594,
    "cam": {
     "x": 1240,
     "y": 760,
@@ -4224,11 +4428,11 @@
    "note": "guess who writes it"
   },
   {
-   "id": "183",
+   "id": "192",
    "scene": "S07",
    "block": "B07.02",
-   "from": 552.968,
-   "to": 554.497,
+   "from": 554.594,
+   "to": 556.123,
    "cam": {
     "x": 930,
     "y": 700,
@@ -4244,11 +4448,11 @@
    "note": "guess who writes it"
   },
   {
-   "id": "184",
+   "id": "193",
    "scene": "S07",
    "block": "B07.02",
-   "from": 554.497,
-   "to": 559.447,
+   "from": 556.123,
+   "to": 561.073,
    "cam": {
     "x": 560,
     "y": 700,
@@ -4264,11 +4468,11 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "185",
+   "id": "194",
    "scene": "S07",
    "block": "B07.02",
-   "from": 559.447,
-   "to": 564.127,
+   "from": 561.073,
+   "to": 565.753,
    "cam": {
     "x": 700,
     "y": 700,
@@ -4284,11 +4488,11 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "186",
+   "id": "195",
    "scene": "S07",
    "block": "B07.02",
-   "from": 564.127,
-   "to": 567.377,
+   "from": 565.753,
+   "to": 569.003,
    "cam": {
     "x": 900,
     "y": 620,
@@ -4304,11 +4508,11 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "187",
+   "id": "196",
    "scene": "S07",
    "block": "B07.02",
-   "from": 567.377,
-   "to": 570.359,
+   "from": 569.003,
+   "to": 571.985,
    "cam": {
     "x": 1100,
     "y": 640,
@@ -4324,11 +4528,11 @@
    "note": "7, 50, 65"
   },
   {
-   "id": "188",
+   "id": "197",
    "scene": "S07",
    "block": "B07.02",
-   "from": 570.359,
-   "to": 573.963,
+   "from": 571.985,
+   "to": 575.589,
    "cam": {
     "x": 760,
     "y": 680,
@@ -4344,11 +4548,11 @@
    "note": "no sleeping bag"
   },
   {
-   "id": "189",
+   "id": "198",
    "scene": "S07",
    "block": "B07.03",
-   "from": 573.963,
-   "to": 578.173,
+   "from": 575.589,
+   "to": 579.799,
    "cam": {
     "x": 960,
     "y": 560,
@@ -4364,11 +4568,11 @@
    "note": "the shop half shut"
   },
   {
-   "id": "190",
+   "id": "199",
    "scene": "S07",
    "block": "B07.03",
-   "from": 578.173,
-   "to": 580.243,
+   "from": 579.799,
+   "to": 581.869,
    "cam": {
     "x": 960,
     "y": 560,
@@ -4384,11 +4588,11 @@
    "note": "the shop half shut"
   },
   {
-   "id": "191",
+   "id": "200",
    "scene": "S07",
    "block": "B07.03",
-   "from": 580.243,
-   "to": 583.073,
+   "from": 581.869,
+   "to": 584.699,
    "cam": {
     "x": 1360,
     "y": 740,
@@ -4404,11 +4608,11 @@
    "note": "the shop half shut"
   },
   {
-   "id": "192",
+   "id": "201",
    "scene": "S07",
    "block": "B07.03",
-   "from": 583.073,
-   "to": 587.494,
+   "from": 584.699,
+   "to": 589.12,
    "cam": {
     "x": 1040,
     "y": 800,
@@ -4424,11 +4628,11 @@
    "note": "the shop half shut"
   },
   {
-   "id": "193",
+   "id": "202",
    "scene": "S07",
    "block": "B07.03",
-   "from": 587.494,
-   "to": 590.454,
+   "from": 589.12,
+   "to": 592.08,
    "cam": {
     "x": 800,
     "y": 560,
@@ -4444,11 +4648,11 @@
    "note": "customers across the street"
   },
   {
-   "id": "194",
+   "id": "203",
    "scene": "S07",
    "block": "B07.03",
-   "from": 590.454,
-   "to": 595.764,
+   "from": 592.08,
+   "to": 597.39,
    "cam": {
     "x": 1160,
     "y": 620,
@@ -4464,11 +4668,11 @@
    "note": "customers across the street"
   },
   {
-   "id": "195",
+   "id": "204",
    "scene": "S07",
    "block": "B07.03",
-   "from": 595.764,
-   "to": 597.87,
+   "from": 597.39,
+   "to": 599.496,
    "cam": {
     "x": 1400,
     "y": 600,
@@ -4484,11 +4688,11 @@
    "note": "customers across the street"
   },
   {
-   "id": "196",
+   "id": "205",
    "scene": "S07",
    "block": "B07.03",
-   "from": 597.87,
-   "to": 600.83,
+   "from": 599.496,
+   "to": 602.456,
    "cam": {
     "x": 960,
     "y": 580,
@@ -4504,11 +4708,11 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "197",
+   "id": "206",
    "scene": "S07",
    "block": "B07.03",
-   "from": 600.83,
-   "to": 606.485,
+   "from": 602.456,
+   "to": 608.111,
    "cam": {
     "x": 900,
     "y": 620,
@@ -4524,11 +4728,11 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "198",
+   "id": "207",
    "scene": "S07",
    "block": "B07.03",
-   "from": 606.485,
-   "to": 608.452,
+   "from": 608.111,
+   "to": 610.078,
    "cam": {
     "x": 1080,
     "y": 540,
@@ -4544,11 +4748,11 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "199",
+   "id": "208",
    "scene": "S07",
    "block": "B07.03",
-   "from": 608.452,
-   "to": 609.862,
+   "from": 610.078,
+   "to": 611.488,
    "cam": {
     "x": 760,
     "y": 560,
@@ -4564,11 +4768,11 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "200",
+   "id": "209",
    "scene": "S07",
    "block": "B07.03",
-   "from": 609.862,
-   "to": 613.652,
+   "from": 611.488,
+   "to": 615.278,
    "cam": {
     "x": 1000,
     "y": 640,
@@ -4584,11 +4788,11 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "201",
+   "id": "210",
    "scene": "S07",
    "block": "B07.03",
-   "from": 613.652,
-   "to": 615.303,
+   "from": 615.278,
+   "to": 616.929,
    "cam": {
     "x": 1420,
     "y": 760,
@@ -4604,11 +4808,11 @@
    "note": "Jensen Huang, his own words"
   },
   {
-   "id": "202",
+   "id": "211",
    "scene": "S08",
    "block": "B08.01",
-   "from": 615.303,
-   "to": 617.873,
+   "from": 616.929,
+   "to": 619.499,
    "cam": {
     "x": 960,
     "y": 520,
@@ -4624,11 +4828,11 @@
    "note": "one more lock"
   },
   {
-   "id": "203",
+   "id": "212",
    "scene": "S08",
    "block": "B08.01",
-   "from": 617.873,
-   "to": 622.793,
+   "from": 619.499,
+   "to": 624.419,
    "cam": {
     "x": 1180,
     "y": 560,
@@ -4644,11 +4848,11 @@
    "note": "one more lock"
   },
   {
-   "id": "204",
+   "id": "213",
    "scene": "S08",
    "block": "B08.01",
-   "from": 622.793,
-   "to": 624.464,
+   "from": 624.419,
+   "to": 626.09,
    "cam": {
     "x": 960,
     "y": 580,
@@ -4664,11 +4868,11 @@
    "note": "one more lock"
   },
   {
-   "id": "205",
+   "id": "214",
    "scene": "S08",
    "block": "B08.01",
-   "from": 624.464,
-   "to": 626.234,
+   "from": 626.09,
+   "to": 627.86,
    "cam": {
     "x": 960,
     "y": 640,
@@ -4684,11 +4888,11 @@
    "note": "he keeps writing"
   },
   {
-   "id": "206",
+   "id": "215",
    "scene": "S08",
    "block": "B08.01",
-   "from": 626.234,
-   "to": 629.436,
+   "from": 627.86,
+   "to": 631.062,
    "cam": {
     "x": 960,
     "y": 860,
@@ -4704,11 +4908,11 @@
    "note": "he keeps writing"
   },
   {
-   "id": "207",
+   "id": "216",
    "scene": "S09",
    "block": "B09.01",
-   "from": 629.436,
-   "to": 634.006,
+   "from": 631.062,
+   "to": 635.632,
    "cam": {
     "x": 700,
     "y": 580,
@@ -4724,11 +4928,11 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "208",
+   "id": "217",
    "scene": "S09",
    "block": "B09.01",
-   "from": 634.006,
-   "to": 636.088,
+   "from": 635.632,
+   "to": 637.714,
    "cam": {
     "x": 380,
     "y": 640,
@@ -4744,11 +4948,11 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "209",
+   "id": "218",
    "scene": "S09",
    "block": "B09.01",
-   "from": 636.088,
-   "to": 638.598,
+   "from": 637.714,
+   "to": 640.224,
    "cam": {
     "x": 1160,
     "y": 700,
@@ -4764,11 +4968,11 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "210",
+   "id": "219",
    "scene": "S09",
    "block": "B09.01",
-   "from": 638.598,
-   "to": 642.178,
+   "from": 640.224,
+   "to": 643.804,
    "cam": {
     "x": 1380,
     "y": 700,
@@ -4784,11 +4988,11 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "211",
+   "id": "220",
    "scene": "S09",
    "block": "B09.01",
-   "from": 642.178,
-   "to": 646.596,
+   "from": 643.804,
+   "to": 648.222,
    "cam": {
     "x": 1600,
     "y": 780,
@@ -4804,11 +5008,11 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "212",
+   "id": "221",
    "scene": "S09",
    "block": "B09.01",
-   "from": 646.596,
-   "to": 649.336,
+   "from": 648.222,
+   "to": 650.962,
    "cam": {
     "x": 910,
     "y": 640,
@@ -4824,11 +5028,11 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "213",
+   "id": "222",
    "scene": "S09",
    "block": "B09.01",
-   "from": 649.336,
-   "to": 652.376,
+   "from": 650.962,
+   "to": 654.002,
    "cam": {
     "x": 1020,
     "y": 680,
@@ -4844,11 +5048,11 @@
    "note": "the three empty sockets get a name"
   },
   {
-   "id": "214",
+   "id": "223",
    "scene": "S09",
    "block": "B09.02",
-   "from": 652.376,
-   "to": 655.356,
+   "from": 654.002,
+   "to": 656.982,
    "cam": {
     "x": 900,
     "y": 700,
@@ -4864,11 +5068,11 @@
    "note": "three to four years"
   },
   {
-   "id": "215",
+   "id": "224",
    "scene": "S09",
    "block": "B09.02",
-   "from": 655.356,
-   "to": 658.479,
+   "from": 656.982,
+   "to": 660.105,
    "cam": {
     "x": 940,
     "y": 660,
@@ -4884,11 +5088,11 @@
    "note": "three to four years"
   },
   {
-   "id": "216",
+   "id": "225",
    "scene": "S09",
    "block": "B09.02",
-   "from": 658.479,
-   "to": 661.999,
+   "from": 660.105,
+   "to": 663.625,
    "cam": {
     "x": 960,
     "y": 600,
@@ -4904,11 +5108,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "217",
+   "id": "226",
    "scene": "S09",
    "block": "B09.02",
-   "from": 661.999,
-   "to": 663.6,
+   "from": 663.625,
+   "to": 665.226,
    "cam": {
     "x": 1060,
     "y": 760,
@@ -4924,11 +5128,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "218",
+   "id": "227",
    "scene": "S09",
    "block": "B09.02",
-   "from": 663.6,
-   "to": 668.11,
+   "from": 665.226,
+   "to": 669.736,
    "cam": {
     "x": 960,
     "y": 600,
@@ -4944,11 +5148,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "219",
+   "id": "228",
    "scene": "S09",
    "block": "B09.02",
-   "from": 668.11,
-   "to": 670.362,
+   "from": 669.736,
+   "to": 671.988,
    "cam": {
     "x": 1010,
     "y": 640,
@@ -4964,11 +5168,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "220",
+   "id": "229",
    "scene": "S09",
    "block": "B09.02",
-   "from": 670.362,
-   "to": 672.602,
+   "from": 671.988,
+   "to": 674.228,
    "cam": {
     "x": 860,
     "y": 620,
@@ -4984,11 +5188,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "221",
+   "id": "230",
    "scene": "S09",
    "block": "B09.02",
-   "from": 672.602,
-   "to": 675.832,
+   "from": 674.228,
+   "to": 677.458,
    "cam": {
     "x": 900,
     "y": 580,
@@ -5004,11 +5208,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "222",
+   "id": "231",
    "scene": "S09",
    "block": "B09.02",
-   "from": 675.832,
-   "to": 683.012,
+   "from": 677.458,
+   "to": 684.638,
    "cam": {
     "x": 960,
     "y": 640,
@@ -5024,11 +5228,11 @@
    "note": "a new restaurant at sunrise (HOLD)"
   },
   {
-   "id": "223",
+   "id": "232",
    "scene": "S09",
    "block": "B09.02",
-   "from": 683.012,
-   "to": 687.8,
+   "from": 684.638,
+   "to": 689.433,
    "cam": {
     "x": 1480,
     "y": 740,

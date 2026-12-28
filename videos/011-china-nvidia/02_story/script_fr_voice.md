@@ -1,10 +1,12 @@
 # 011: French voice text (D-138): one entry per line of script.json
 
-- `L01.01.01` (accroche) Un technicien chauffe une pièce d'ordinateur jusqu'à faire fondre le métal. Il garde un tout petit bloc. Le processeur ? Directement à la poubelle.
-- `L01.02.01` (tension) Selon la presse, ça se passe en Chine. Et la Chine ne manque pas de puces Nvidia. Plus de six cent mille y ont été livrées rien qu'au premier semestre 2026.
-- `L01.03.01` (question) Alors pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ? Que lui manque-t-il ?
-- `L01.03.02` (question) Et qui jette le processeur ?
-- `L02.01.01` (calme) Pour comprendre son geste, il faut une cuisine. La vôtre. Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.
+- `L01.01.01` (accroche) Voici une puce Nvidia. La Chine en a reçu plus de six cent mille en six mois.
+- `L01.02.01` (accroche) Pourtant, quelque part en Chine, un technicien ferait fondre une puce d'IA. Il garde un tout petit bloc. Le cerveau ? À la poubelle.
+- `L01.02.02` (question) Attends. C'est pas la partie importante ?
+- `L01.03.01` (ironie) Pas ici. Selon un courtier, un bloc pareil est passé de quelques centaines de dollars à environ quatre mille. En un an.
+- `L01.04.01` (question) Alors, qu'y a-t-il dedans ? Et pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ?
+- `L01.04.02` (révélation) Pour le savoir, on va en démonter une. Dans votre cuisine.
+- `L02.01.01` (calme) Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.
 - `L02.01.02` (calme) C'est une puce Nvidia. Un fourneau pour l'intelligence artificielle. On y verse des nombres, des montagnes de nombres. Il les cuit, très vite. Et il en sort un chatbot.
 - `L02.01.03` (question) Vous voulez fabriquer le même. Alors, vous prenez un tournevis.
 - `L02.01.04` (ironie · voix aiguë) Abonnez-vous, juste ici ! On démonte les géants, pour voir comment ils marchent.

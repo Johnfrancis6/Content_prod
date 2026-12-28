@@ -3,8 +3,7 @@ import {s0, w} from './clock';
 type Ev = [number, string][];
 const L = (s: string) => 'L' + s, land = w(L('02.01.01'), 'sitting') - 0.2;
 export const CUES: Record<string, Ev> = {
-  S01: [[w(L('01.03.01'), 'missing') - 0.55, 'ask'], [s0(L('01.02.01')) - 0.2, 'soft steps'],
-    [w(L('01.02.01'), 'six') - 0.1, 'typed'], [s0(L('01.03.01')) + 0.7, 'eyelid']],
+  S01: [],
   S02: [[land + 0.52, 'drop'], [w(L('02.02.01'), 'no') + 0.1, 'ask'], [w(L('02.03.01'), 'ordered'), 'cloth'],
     [s0(L('02.01.01')) - 0.2, 'morning birds'], [land - 2.2, 'soft steps'], [w(L('02.02.01'), 'look') - 0.2, 'torch'], [s0(L('02.02.02')) - 0.2, 'torch'], [w(L('02.02.03'), 'Nvidia') - 0.1, 'board'],
     [s0(L('02.02.05')) - 0.3, 'plate down'], [w(L('02.03.01'), 'companies') - 0.1, 'cart creak'], [w(L('02.03.01'), 'Nvidia', 2) - 0.1, 'cart creak'], [s0(L('02.03.03')) + 0.2, 'cart creak']],

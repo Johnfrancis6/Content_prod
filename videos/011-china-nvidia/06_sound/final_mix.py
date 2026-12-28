@@ -18,7 +18,7 @@ def w(l, word, n=1): return [x for x in W['L'+l] if x[0].lower().strip(".,?!:;\"
 
 
 BEDS = [  # one music per story turn; silence on the questions, the falls and the sum
-    (0.0, z("01.02.01") + .4, "2_poised", .5), (a("02.01.01") - .4, z("02.02.03") + .2, "3_playful", .3), (a("02.02.05") - .1, z("02.03.02") + .3, "3_playful", .6, 30.),
+    (0.0, z("01.02.01") + .1, "2_poised", .15), (a("01.03.01") - .2, z("01.03.01") + .2, "3_playful", .3, 36.), (a("01.04.01") - .1, z("01.04.02") + .5, "2_poised", .4, 62.), (a("02.01.01") - .4, z("02.02.03") + .2, "3_playful", .3), (a("02.02.05") - .1, z("02.03.02") + .3, "3_playful", .6, 30.),
     (a("03.01.01") - .4, w("03.01.03", "flame") - .5, "3_playful", .1, 12.), (a("03.01.04") - .2, z("03.02.01") + .1, "2_poised", .5), (a("03.02.03") - .1, z("03.02.04") + .4, "3_playful_alt", .8),
     (a("03.03.01") - .3, w("03.03.02", "lets") - .2, "2_poised", .08, 78.), (a("03.03.03") - .2, z("03.03.04") + .3, "1_calm", 1.0), (a("03.03.05"), z("03.03.05") + .6, "2_poised", .8, 62.),
     (a("04.01.01") - .4, z("04.01.05") + .4, "3_playful", .6, 4.), (a("04.02.02") - .3, w("04.02.03", "then") - .05, "6_energy", .1), (a("04.02.04") - .1, z("04.02.04") + .1, "1_calm", .6),
@@ -31,7 +31,7 @@ BEDS = [  # one music per story turn; silence on the questions, the falls and th
 LAST = {'1_calm': 81., '2_poised': 167.5, '3_playful': 68., '3_playful_alt': 51., '6_energy': 82.}  # s: the track dies after this, never played (D-149: no silent stretch inside a passage)
 BED, LIFT = -24., 3.   # LUFS of each passage (voice -16), and how much it rises in a silence of 0.8 s or more
 AMBL = -42.            # LUFS of the ambience, one per place; no crowd among them (D-149)
-P = [("01.01.01", "WORKSHOP"), ("01.02.01", "HANGAR"), ("02.01.01", "KITCHEN"), ("02.03.01", "CITYN"), ("03.01.01", "ROOM"), ("03.03.01", "KITCHEN"), ("03.03.05", "ROOM"), ("04.01.01", "ROOM"), ("04.02.01", "CITYN"), ("04.02.04", "HANGAR"),
+P = [("01.01.01", "HANGAR"), ("01.02.01", "WORKSHOP"), ("01.03.01", "CITYN"), ("01.04.01", "ROOM"), ("01.04.02", "KITCHEN"), ("02.01.01", "KITCHEN"), ("02.03.01", "CITYN"), ("03.01.01", "ROOM"), ("03.03.01", "KITCHEN"), ("03.03.05", "ROOM"), ("04.01.01", "ROOM"), ("04.02.01", "CITYN"), ("04.02.04", "HANGAR"),
      ("04.03.01", "NIGHT"), ("04.03.02", "ROOM"), ("04.03.03", "NIGHT"), ("04.03.04", "ROOM"), ("04.04.01", "KITCHEN"), ("05.01.01", "KITCHEN"), ("05.02.02", "ROOM"), ("05.02.04", "HANGAR"), ("06.01.01", "HANGAR"), ("07.01.01", "BIRDS"), ("07.02.01", "ROOM"),
      ("07.03.02", "CITYN"), ("07.03.03", "ROOM"), ("08.01.01", "HANGAR"), ("09.01.01", "KITCHEN"), ("09.02.01", "WINDA"), ("09.02.02", "BIRDS")]
 T = [0.0]+[round(a(l)-.3, 2) for l, _ in P[1:]]+[N]; AMB = [(T[i], T[i+1], P[i][1]) for i in range(len(P))]
@@ -63,7 +63,8 @@ CUES = {  # cue: file, peak dBFS, length (s), repeats (s). 'typed' = text that i
  'solder': ('new/SIZZLE', -19.0, 1.0), 'solder crack': ('sfx/CLICK', -17.0, 0.3), 'stack pop': ('new/THUMP', -19.0, 0.3, (0, 0.18, 0.36)), 'stamp': ('sfx/STAMP', -17.0, 0.5), 'stars': ('cta/ding', -21.0, 1.0, (0, 0.35)),
  'stove hop': ('sfx/LID', -19.0, 0.4, (0, 0.4)), 'stove nod': ('sfx/LID', -20.0, 0.4), 'stove pops': ('sfx/LID', -22.0, 0.3, (0, 0.18, 0.36)), 'switch off': ('sfx/BREAKER', -17.0, 0.7),
  'switches row after row': ('sfx/SWITCH', -19.0, 0.4, (0, 0.42, 0.84, 1.26)), 'table groans': ('sfx/STRETCHS', -17.0, 0.7), 'tag': ('sfx/SLIDE', -19.0, 0.4), 'tool down': ('sfx/CLICK', -19.0, 0.3),
- 'torch': ('sfx/SWITCH', -19.0, 0.3), 'trolleys': ('sfx/ROLL', -19.0, 1.6), 'tweezers': ('sfx/CLICK', -19.0, 0.3), 'typed': ('kb/KEYBOARD', -12.0, 1.1), 'typed small': ('kb/KEYBOARD', -17.0, 0.7), 'wind': ('sfx/WIND', -14.0, 2.5),}
+ 'torch': ('sfx/SWITCH', -19.0, 0.3), 'trolleys': ('sfx/ROLL', -19.0, 1.6), 'tweezers': ('sfx/CLICK', -19.0, 0.3), 'typed': ('kb/KEYBOARD', -12.0, 1.1), 'typed small': ('kb/KEYBOARD', -17.0, 0.7), 'spot on': ('sfx/BREAKER', -15.0, 0.6), 'gold shine': ('cta/ding', -20.0, 1.0), 'forklift': ('sfx/ROLL', -17.0, 1.6), 'crates land': ('sfx/SUITCASE', -17.0, 0.5, (0, 0.16, 0.32, 0.48)), 'till keys': ('sfx/SWITCH', -19.0, 0.25, (0, 0.14, 0.28, 0.42)),
+ 'pin': ('new/THUMP', -17.0, 0.3), 'thread': ('sfx/STRETCHS', -19.0, 0.4, (0, 0.42, 0.84)), 'thread end': ('sfx/BELL', -20.0, 0.9), 'bag lands': ('new/THUMP', -15.0, 0.5), 'wind': ('sfx/WIND', -14.0, 2.5),}
 
 
 def load(f):

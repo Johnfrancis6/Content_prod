@@ -3,11 +3,13 @@ import json
 from pathlib import Path
 V = Path(__file__).resolve().parents[2]
 FR = {
-"01.01.01": "Un technicien chauffe une pièce d'ordinateur jusqu'à faire fondre le métal. Il garde un tout petit bloc. Le processeur ? Directement à la poubelle.",
-"01.02.01": "Selon la presse, ça se passe en Chine. Et la Chine ne manque pas de puces Nvidia. Plus de six cent mille y ont été livrées rien qu'au premier semestre 2026.",
-"01.03.01": "Alors pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ? Que lui manque-t-il ?",
-"01.03.02": "Et qui jette le processeur ?",
-"02.01.01": "Pour comprendre son geste, il faut une cuisine. La vôtre. Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.",
+"01.01.01": "Voici une puce Nvidia. La Chine en a reçu plus de six cent mille en six mois.",
+"01.02.01": "Pourtant, quelque part en Chine, un technicien ferait fondre une puce d'IA. Il garde un tout petit bloc. Le cerveau ? À la poubelle.",
+"01.02.02": "Attends. C'est pas la partie importante ?",
+"01.03.01": "Pas ici. Selon un courtier, un bloc pareil est passé de quelques centaines de dollars à environ quatre mille. En un an.",
+"01.04.01": "Alors, qu'y a-t-il dedans ? Et pourquoi la Chine ne fabrique-t-elle pas son propre Nvidia ?",
+"01.04.02": "Pour le savoir, on va en démonter une. Dans votre cuisine.",
+"02.01.01": "Un matin, le meilleur fourneau du monde est posé là. Ne demandez pas comment il est arrivé.",
 "02.01.02": "C'est une puce Nvidia. Un fourneau pour l'intelligence artificielle. On y verse des nombres, des montagnes de nombres. Il les cuit, très vite. Et il en sort un chatbot.",
 "02.01.03": "Vous voulez fabriquer le même. Alors, vous prenez un tournevis.",
 "02.01.04": "Abonnez-vous, juste ici ! On démonte les géants, pour voir comment ils marchent.",
