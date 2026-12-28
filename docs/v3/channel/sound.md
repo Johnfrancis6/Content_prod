@@ -51,12 +51,13 @@ Franco: the sound editor (block D session 3) sets all effects, fine and harmonis
 4. Audible: pop-ins and contacts peak at −16 to −20 dBFS (not lower), then listen by measure: the effect must rise above the music and ambience at its place.
 5. The French track gets the same effects.
 
-## Clean effects and audible music (D-148, on trial until Franco has heard it)
+## Clean effects and audible music (D-148, approved D-149)
 Use `effect()` and `music()` of `system/sound_v3/effects.py` in every final mix (they replace the cut of the file, the pitch by interpolation and the fixed music gain):
 - the attack is whole, the end is the sound's own (up to 1.8 times the length asked), a little room, five variants; `INSTEAD` swaps the weak files.
 - text written on a screen = `kb/KEYBOARD` (Drive `channel/sound_kit/v3/kb/`), for as long as the writing lasts, a different passage each time.
 - not one sound for everything: no effect over about 8 % of the cues (PAGE was 55 of 228 in 011, SUITCASE 30 of 191 in 012).
 - music at -24 LUFS per passage (voice at -16), +3 LU in the gaps, 4 dB dip at 2.2 kHz; effects 8 dB above it, peak at most -10 dBFS. `3_playful` gets the light and lively moments first, in Shorts too.
+- **crowds** (D-149): `CROWD` sounds are never lifted and peak at -30 dBFS at most; no crowd effect over a crowd ambience; a cheer only when people are seen cheering, once. The keyboard must be heard when the text being written is the subject of the shot, softer when it is a detail.
 - check each passage of a track: no silent stretch inside it (010 has two: 6:00, where the chosen part of `3_playful` is empty, and one inside the `1_calm` of 9:18); move the start point in the track.
 
 ## Mix (measured on the test scene, 2026-12-14)

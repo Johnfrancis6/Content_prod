@@ -15,6 +15,8 @@ from scipy.signal import fftconvolve, lfilter, resample_poly
 
 SR = 48000
 INSTEAD = {'sfx/TYPE': 'kb/KEYBOARD', 'sfx/POP': 'cta/pop', 'sfx/PING': 'cta/ding', 'sfx/CLICK': 'cta/click'}  # weak file: better file
+CROWD = {'WALKCROWD', 'CHEER', 'STAMPEDE', 'STADIUM', 'MURMUR', 'HALL', 'COURT', 'FAIR'}  # voices of many people: never lifted, never longer (D-149)
+CROWD_PEAK = -30.  # dBFS at most
 LIVE = 1.8          # an effect may ring up to this many times the length asked, if the recording does
 RATIO = ((1, 1), (28, 29), (33, 32), (18, 19), (20, 19))  # pitch variants, about +-5 %
 
