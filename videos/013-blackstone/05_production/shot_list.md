@@ -34,7 +34,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 003 | 0:08.1 | 1.3 s | cut | x1.1 to x1.4 | the lower tower, across the street |
 | 004 | 0:09.5 | 2.9 s | cut | x1.4 to x1.7 | an empty place on his shelf; he looks at it, at the tower, and closes the blind |
 | 005 | 0:12.3 | 3.0 s | cut | x1.4 to x1.8 | an empty place on his shelf; he looks at it, at the tower, and closes the blind |
-| 006 | 0:15.4 | 4.0 s | cut | x1.0 to x1.3 | one hundred dollars in each till: one coin, then six |
+| 006 | 0:15.4 | 4.0 s | cut | x0.9 to x1.1 | one hundred dollars in each till: one coin, then six |
 | 007 | 0:19.4 | 2.9 s | cut | x1.6 to x1.0 | one hundred dollars in each till: one coin, then six |
 | 008 | 0:22.3 | 3.8 s | cut | x1.1 to x1.2 | a nurse walks home; a pig in the window looks at her; it wears her name (HOLD) |
 | 009 | 0:26.0 | 1.8 s | cut | x2.6 to x3.1 | a nurse walks home; a pig in the window looks at her; it wears her name (HOLD) |
@@ -57,7 +57,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 022 | 0:60.0 | 1.3 s | cut | x1.8 to x1.9 | he opens the door himself; he holds out his hand for the parcel; there is no parcel |
 | 023 | 1:01.2 | 1.5 s | cut | x2.3 to x2.5 | he opens the door himself; he holds out his hand for the parcel; there is no parcel |
 | 024 | 1:02.7 | 2.5 s | cut | x1.1 to x1.3 | a suit and a pair of boots on the carpet, papers all around |
-| 025 | 1:05.2 | 2.1 s | cut | x1.6 to x1.8 | a suit and a pair of boots on the carpet, papers all around |
+| 025 | 1:05.2 | 2.1 s | cut | x1.4 to x1.5 | a suit and a pair of boots on the carpet, papers all around |
 | 026 | 1:07.2 | 2.2 s | cut | x1.8 to x1.4 | two names become a pebble and a stone, then one name; wrong delivery: a barbecue |
 | 027 | 1:09.4 | 2.0 s | continue | x1.4 to x1.5 | two names become a pebble and a stone, then one name; wrong delivery: a barbecue |
 | 028 | 1:11.5 | 2.7 s | continue | x1.5 to x1.2 | two names become a pebble and a stone, then one name; wrong delivery: a barbecue |
@@ -97,7 +97,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 058 | 2:37.1 | 4.4 s | cut | x1.7 to x1.8 | rain; his last six months are drawn on his umbrella; a door opens |
 | 059 | 2:41.5 | 3.4 s | cut | x1.1 to x1.1 | rain; his last six months are drawn on his umbrella; a door opens |
 | 060 | 2:44.9 | 3.0 s | cut | x1.1 to x1.3 | a small sack one way, half of an empty plate the other way |
-| 061 | 2:47.9 | 2.4 s | cut | x1.9 to x2.1 | a small sack one way, half of an empty plate the other way |
+| 061 | 2:47.9 | 2.4 s | cut | x1.4 to x1.5 | a small sack one way, half of an empty plate the other way |
 | 062 | 2:50.3 | 1.4 s | cut | x0.9 to x0.9 | one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow |
 | 063 | 2:51.7 | 3.3 s | cut | x1.3 to x1.4 | one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow |
 | 064 | 2:54.9 | 2.4 s | continue | x1.4 to x1.4 | one wall: paper on this side, a wrecking ball on the other; the picture frame jumps at each blow |
@@ -148,7 +148,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 105 | 4:50.4 | 2.6 s | continue | x1.3 to x1.6 | a hundred goes in, eighteen cents stay |
 | 106 | 4:53.0 | 4.6 s | cut | x0.9 to x1.7 | dawn; she trots in; the gate closes with a date on it (HOLD) |
 | 107 | 4:57.6 | 2.7 s | cut | x1.2 to x1.1 | Rosa with a lead, on a Tuesday; he shakes his head, kindly |
-| 108 | 5:00.4 | 1.4 s | cut | x1.9 to x2.0 | Rosa with a lead, on a Tuesday; he shakes his head, kindly |
+| 108 | 5:00.4 | 1.4 s | cut | x1.5 to x1.6 | Rosa with a lead, on a Tuesday; he shakes his head, kindly |
 | 109 | 5:01.8 | 2.6 s | cut | x1.0 to x1.1 | two prices on a board; she gets thinner, the first price stays |
 | 110 | 5:04.4 | 3.1 s | cut | x1.8 to x1.9 | two prices on a board; she gets thinner, the first price stays |
 | 111 | 5:07.5 | 3.9 s | cut | x1.4 to x1.7 | two prices on a board; she gets thinner, the first price stays |
@@ -162,8 +162,8 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 119 | 5:34.1 | 3.1 s | cut | x1.3 to x1.4 | a bar to clear; she misses it; no share |
 | 120 | 5:37.2 | 4.7 s | cut | x1.3 to x1.5 | the two tills of the hook come back |
 | 121 | 5:41.9 | 1.5 s | cut | x1.4 to x1.6 | the two tills of the hook come back |
-| 122 | 5:43.4 | 2.5 s | cut | x1.3 to x1.3 | eleven times less money, more than half the income |
-| 123 | 5:45.9 | 3.4 s | continue | x1.3 to x1.1 | eleven times less money, more than half the income |
+| 122 | 5:43.4 | 2.5 s | cut | x1.1 to x1.1 | eleven times less money, more than half the income |
+| 123 | 5:45.9 | 3.4 s | continue | x1.1 to x1.2 | eleven times less money, more than half the income |
 | 124 | 5:49.3 | 3.5 s | cut | x1.1 to x1.3 | LINK: she runs, and stays where she is (HOLD) |
 | 125 | 5:52.8 | 3.0 s | cut | x1.7 to x1.9 | LINK: she runs, and stays where she is (HOLD) |
 
@@ -193,8 +193,8 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 146 | 6:56.1 | 3.2 s | cut | x1.3 to x1.2 | Hilton buys its own debt back from a nervous lender |
 | 147 | 6:59.3 | 3.3 s | continue | x1.2 to x1.5 | Hilton buys its own debt back from a nervous lender |
 | 148 | 7:02.6 | 4.0 s | cut | x1.1 to x1.2 | new keys on the board |
-| 149 | 7:06.6 | 4.9 s | cut | x1.3 to x1.4 | eleven years in one calendar |
-| 150 | 7:11.5 | 4.0 s | continue | x1.4 to x1.0 | eleven years in one calendar |
+| 149 | 7:06.6 | 4.9 s | cut | x1.2 to x1.3 | eleven years in one calendar |
+| 150 | 7:11.5 | 4.0 s | continue | x1.3 to x1.0 | eleven years in one calendar |
 | 151 | 7:15.5 | 2.9 s | cut | x1.2 to x1.2 | down the stairs in a hotel bathrobe; a bow, a bill |
 | 152 | 7:18.4 | 3.7 s | cut | x1.1 to x1.4 | down the stairs in a hotel bathrobe; a bow, a bill |
 | 153 | 7:22.1 | 5.1 s | cut | x1.0 to x1.1 | down the stairs in a hotel bathrobe; a bow, a bill |
@@ -208,7 +208,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 157 | 7:36.9 | 4.0 s | cut | x0.9 to x1.0 | the signs flip along the street: FORECLOSED, SOLD, FOR RENT; a family leaves |
 | 158 | 7:40.9 | 4.3 s | cut | x1.1 to x1.3 | one pile in, two and a bit out |
 | 159 | 7:45.2 | 1.9 s | cut | x1.1 to x1.2 | one pile in, two and a bit out |
-| 160 | 7:47.1 | 2.0 s | cut | x1.6 to x1.7 | one pile in, two and a bit out |
+| 160 | 7:47.1 | 2.0 s | cut | x1.2 to x1.3 | one pile in, two and a bit out |
 | 161 | 7:49.1 | 5.0 s | cut | x1.0 to x1.2 | two letters in one mailbox, two readers; nobody is a monster |
 | 162 | 7:54.1 | 2.4 s | cut | x1.7 to x1.8 | two letters in one mailbox, two readers; nobody is a monster |
 | 163 | 7:56.4 | 3.3 s | cut | x1.0 to x1.1 | two letters in one mailbox, two readers; nobody is a monster |
@@ -256,7 +256,7 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 197 | 9:37.1 | 5.2 s | cut | x1.1 to x1.3 | collars pass in front of us; then she gets thin first |
 | 198 | 9:42.3 | 1.9 s | cut | x1.0 to x1.1 | collars pass in front of us; then she gets thin first |
 | 199 | 9:44.2 | 1.1 s | cut | x1.4 to x1.5 | collars pass in front of us; then she gets thin first |
-| 200 | 9:45.3 | 5.8 s | cut | x1.6 to x1.3 | collars pass in front of us; then she gets thin first |
+| 200 | 9:45.3 | 5.8 s | cut | x1.4 to x1.2 | collars pass in front of us; then she gets thin first |
 | 201 | 9:51.2 | 3.2 s | cut | x1.1 to x1.7 | collars pass in front of us; then she gets thin first |
 | 202 | 9:54.3 | 3.2 s | cut | x1.2 to x1.8 | she is home, a bill on her tail; a tiny hotel bathrobe hangs on the hook; Rosa looks at it, at the pig, at us (HOLD) |
 | 203 | 9:57.5 | 1.7 s | cut | x2.5 to x2.7 | she is home, a bill on her tail; a tiny hotel bathrobe hangs on the hook; Rosa looks at it, at the pig, at us (HOLD) |
@@ -267,5 +267,5 @@ A "continue" row is the same camera move going on (D-125), not a cut.
 | 208 | 10:05.6 | 3.8 s | cut | x0.9 to x0.9 | a wet letter, two names, two windows; each points at the other |
 | 209 | 10:09.5 | 1.6 s | cut | x1.9 to x2.1 | a wet letter, two names, two windows; each points at the other |
 | 210 | 10:11.0 | 4.7 s | cut | x1.3 to x1.7 | she asks us; then calm: the pig falls asleep in the bathrobe (HOLD) |
-| 211 | 10:15.7 | 4.5 s | cut | x1.1 to x1.1 | she asks us; then calm: the pig falls asleep in the bathrobe (HOLD) |
-| 212 | 10:20.2 | 6.6 s | continue | x1.1 to x1.0 | she asks us; then calm: the pig falls asleep in the bathrobe (HOLD) |
+| 211 | 10:15.7 | 4.5 s | cut | x1.3 to x1.2 | she asks us; then calm: the pig falls asleep in the bathrobe (HOLD) |
+| 212 | 10:20.2 | 6.6 s | continue | x1.2 to x1.1 | she asks us; then calm: the pig falls asleep in the bathrobe (HOLD) |

@@ -91,7 +91,7 @@ Alors, avant de demander à quelle vitesse un cochon grandit, regardez la taille
 ## La réponse
 
 Alors, comment vend-on BlackRock, en devenant quand même un géant ? BlackRock a grandi en gardant une montagne d'argent pour quelques centimes. Blackstone en garde beaucoup moins, et se fait payer beaucoup plus. Il prend les économies des autres, ajoute de l'argent emprunté, et ferme la grille pendant des années. Si le cochon a grossi, il garde jusqu'à un cinquième du gain. Et il touche ses frais annuels dans tous les cas.
-Et c'est l'argent de qui ? Des assureurs, des gens riches, et beaucoup de retraites. Son propre rapport annuel parle de dizaines de millions de retraités : des enseignants, des infirmières, des pompiers. Quand ça marche, ça marche aussi pour eux. Quand ça rate, c'est le cochon qui paie en premier.
+Et c'est l'argent de qui ? Des assureurs, des gens riches, et beaucoup de retraites. Son propre rapport annuel parle de dizaines de millions de retraités : des enseignants, des infirmières, des pompiers. Quand ça marche, ça marche aussi pour eux. Quand ça rate, le cochon paie quand même.
 
 Et Penny ? Elle est de retour dans le casier, un peu plus grosse, une facture attachée à la queue. Rosa n'a jamais su qu'elle était partie. Mais elle se pose des questions sur le peignoir.
 Quant aux deux noms, on les confond encore. Schwarzman dit que chaque fois que ça arrive, ça le fait « bien rire ».

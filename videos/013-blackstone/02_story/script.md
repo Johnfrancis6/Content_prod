@@ -295,7 +295,7 @@ NARRATOR (calm): So before you ask how fast a pig grows, look at the size of the
 > sound: four soft sounds
 
 NARRATOR (calm): So how do you sell BlackRock, and still end up a giant? BlackRock grew by looking after a mountain of money for a few cents. Blackstone looks after far less, and charges far more. It takes other people's savings, adds borrowed money, and shuts the gate for years. If the pig has grown, it keeps up to a fifth of the gain [F046]. And it takes its yearly fee either way.
-NARRATOR (calm): And whose money is it? Insurers', wealthy people's [F025], and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters [F027]. When it goes well, it goes well for them too. When it doesn't, the pig pays first.
+NARRATOR (calm): And whose money is it? Insurers', wealthy people's [F025], and a lot of pensions. Its own annual report talks about tens of millions of pensioners: teachers, nurses, firefighters [F027]. When it goes well, it goes well for them too. When it doesn't, the pig still pays.
 
 ### B08.02 · One letter
 > where: the pavement between the two towers, early morning; the nurse's locker, then a postman between the two towers

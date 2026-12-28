@@ -14,7 +14,9 @@ const clip = (dir: keyof typeof CLIPS, at: number, sky: [string, string], ev: Ev
   return <AbsoluteFill style={{opacity: Math.min(at < 0.01 ? 1 : clamp(u / 0.25), clamp((len - u) / 0.25)), background: `linear-gradient(${sky[0]}, ${sky[1]})`}}><Img src={staticFile(`${DIR}/${dir}/f${pad(Math.min(n - 1, Math.floor(u * 24)))}.jpg`)} style={{width: '100%', height: '100%'}} /></AbsoluteFill>;
 }});
 export const AT = {tower: 0, cake: s0('L03.03.04') - 0.3, hotel: s0('L05.02.01') - 0.3, roofs: s0('L06.02.01') - 0.3};
-export const ClipTower = clip('tower', AT.tower, ['#2b2f6e', '#f0906a']);
+const TW = clip('tower', AT.tower, ['#2b2f6e', '#f0906a']);
+/** the tower's sign only shows at the end of the climb: its name is written on the picture from the first word */
+export const ClipTower: Over = {ev: TW.ev, over: ({T}) => { const D = TW.over, k = bk(T, 0.25, 0.55) * (1 - ss(T, 2.6, 2.85)); return <><D T={T} />{k > 0.01 && <div style={{position: 'absolute', left: 1050, top: 780, padding: '10px 44px', background: '#0f1017', border: '10px solid #fff', borderRadius: 10, color: '#fff', font: '800 104px Inter, sans-serif', letterSpacing: -2, transform: `scale(${k})`}}>BLACKROCK</div>}</>; }};
 export const ClipCake = clip('cake', AT.cake, ['#1a1a36', '#3a3454']);
 export const ClipHotel = clip('hotel', AT.hotel, ['#14163c', '#5a3f70']);
 export const ClipRoofs = clip('roofs', AT.roofs, ['#141a44', '#2c3358']);
@@ -36,8 +38,8 @@ const C2 = s0('L05.03.03') - 0.1;
 export const CallMiddle: Over = {over: ({T}) => {
   const t = T - C2; if (t < 0 || t >= 4.8) return null;
   const u = bk(t, 0.4, 0.75) - ss(t, 2.0, 2.25), a = ss(t, 0.9, 1.4) - ss(t, 1.8, 2.1), p = t > 1.45 && t < 1.68 ? 0.93 : 1, k = bk(t, 2.2, 2.6) * (1 - ss(t, 4.4, 4.7));
-  return <Frame720 dark={0.35 * (ss(t, 0, 0.4) - ss(t, 4.4, 4.8))}>{t < 2.3 && <Btn x={450} y={760 - 350 * u} on={t >= 1.55} k={p} />}{a > 0 && <Hand x={680 + 120 * (1 - a)} y={465 + 130 * (1 - a)} o={1} k={p} />}
-    {t > 2.2 && <svg width={1280} height={720} viewBox="0 0 1280 720" style={{position: 'absolute', left: 0, top: 0}}><clipPath id="pf"><circle cx={0} cy={0} r={144} /></clipPath><g transform={`translate(640 355) scale(${k})`}><circle r={145} fill="#fff" /><image href={staticFile(`${DIR}/profile.png`)} x={-144} y={-144} width={288} height={288} clipPath="url(#pf)" /><circle r={145} fill="none" stroke={K} strokeWidth={9} />
+  return <Frame720 dark={0.35 * (ss(t, 0, 0.4) - ss(t, 4.4, 4.8))}>{t < 2.3 && <Btn x={850} y={760 - 190 * u} on={t >= 1.55} k={p} />}{a > 0 && <Hand x={1080 + 120 * (1 - a)} y={625 + 130 * (1 - a)} o={1} k={p} />}
+    {t > 2.2 && <svg width={1280} height={720} viewBox="0 0 1280 720" style={{position: 'absolute', left: 0, top: 0}}><clipPath id="pf"><circle cx={0} cy={0} r={144} /></clipPath><g transform={`translate(1070 220) scale(${k})`}><circle r={145} fill="#fff" /><image href={staticFile(`${DIR}/profile.png`)} x={-144} y={-144} width={288} height={288} clipPath="url(#pf)" /><circle r={145} fill="none" stroke={K} strokeWidth={9} />
       {t > 2.9 && <g transform={`translate(148 -130) scale(${bk(t, 2.9, 3.2)})`}><rect x={-62} y={-42} width={124} height={84} rx={40} fill="#e5232b" stroke={K} strokeWidth={7} /><text y={18} textAnchor="middle" fontSize={50} fill="#fff">+1</text></g>}</g></svg>}</Frame720>;
 }, ev: [[C2 + 0.4, 'cta pop'], [C2 + 1.55, 'cta click'], [C2 + 2.2, 'cta swoosh'], [C2 + 2.9, 'cta blips']]};
 const z = 'L08.02.04', C3 = s0(z) + 0.2, HIT = [w(z, 'Bell'), w(z, 'like'), w(z, 'share')].map((x) => x - C3);
@@ -46,7 +48,7 @@ const ICON = [<><path d="M50 10c-18 0-26 14-26 30 0 22-12 26-12 34h76c0-8-12-12-
   <path d="M56 16l34 32-34 32V62C34 62 20 68 10 84c2-28 18-46 46-48z" fill="#3fc46b" stroke={K} strokeWidth={7} strokeLinejoin="round" />];
 export const CallEnd: Over = {over: ({T}) => {
   const t = T - C3; if (t < 0) return null; const off = ss(t, 3.6, 3.9), k = bk(t, 0.15, 0.5);
-  return <Frame720 dark={0.35 * (ss(t, 0, 0.4) - off)}>{t > 0.15 && off < 1 && ICON.map((ic, i) => { const u = t - HIT[i], hit = u > 0, j = hit && u < 0.6 ? Math.sin(Math.PI * u / 0.6) : 0, e = Math.exp(-u * 3), x = 330 + i * 235;
+  return <Frame720 dark={0.35 * (ss(t, 0, 0.4) - off)}>{t > 0.15 && off < 1 && ICON.map((ic, i) => { const u = t - HIT[i], hit = u > 0, j = hit && u < 0.6 ? Math.sin(Math.PI * u / 0.6) : 0, e = Math.exp(-u * 3), x = 450 + i * 235;
     const m = !hit ? 'none' : i === 0 ? `rotate(${Math.sin(u * 28) * 24 * e}deg)` : i === 1 ? `translateY(${-16 * j}px) rotate(${-14 * j}deg)` : `translateX(${18 * j}px)`;
     return <React.Fragment key={i}><div style={{position: 'absolute', left: x, top: 285, width: 150, height: 150, boxSizing: 'border-box', border: `7px solid ${K}`, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', background: hit ? '#ffe48a' : '#fff', transform: `scale(${k * (1 + 0.2 * j) * (1 - off)})`}}><svg width={96} height={96} viewBox="0 0 100 100" style={{transform: m}}>{ic}</svg></div>
       <div style={{position: 'absolute', left: x - 35, top: 455, width: 220, textAlign: 'center', fontSize: 28, color: '#fff', WebkitTextStroke: `7px ${K}`, paintOrder: 'stroke fill', opacity: clamp(k) * (1 - off)}}>{['Bell on', 'Like', 'Share'][i]}</div></React.Fragment>; })}</Frame720>;

@@ -12,4 +12,4 @@ def m(f):
 
 wav = m(sys.argv[1]); mp4 = m(sys.argv[2]) if len(sys.argv) > 2 else dict(wav); mp4.pop('lra_lu')
 ev = [{'id': e['id'], 'sound': e['sound'], 'layer': e['layer'], 'at': e['at'], 'rel_db': e['rel']} for e in json.loads((H/'sound.plan.json').read_text())['events']]
-(H/'measured.json').write_text(json.dumps({'voice_speech_lufs': -16.0, 'master_gain_db': 2.0, 'wav': wav, 'events': ev, 'mp4': {'file': '00_PUBLISH/012-nintendo_final.mp4', **mp4}}, indent=1)+'\n'); print(wav, mp4)
+(H/'measured.json').write_text(json.dumps({'voice_speech_lufs': -16.0, 'master_gain_db': 2.0, 'wav': wav, 'events': ev, 'mp4': {'file': '00_PUBLISH/013-blackstone_final.mp4', **mp4}}, indent=1)+'\n'); print(wav, mp4)
