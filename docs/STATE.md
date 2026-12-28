@@ -10,7 +10,7 @@ System **v3.2** (`docs/v3/`, D-102–D-108, brief `docs/v3/briefs/system_v3_2_br
 
 ## Open points
 - **012-nintendo** (2026-12-27): final film (8:49), waiting for V4.
-- **010-sony-sensor** (2026-12-27): final film (11:41) on Drive, waiting for V4 (`HANDOVER.md`).
+- **010-sony-sensor** (2026-12-27): final film (11:41) on Drive, V4 scored 4/5, go-ahead to publish not given (`HANDOVER.md`).
 - **009-jet-engines** (2026-12-27): final film made (15:15), V4 approved, Franco uploads.
 - Cloudflare allocation: 5 FLUX.2 images/day free; 3 thumbnails per video day fit it.
 - YouTube Analytics: Franco's steps in `research_notes/youtube_analytics_acces_fr.md` (env names `YT_OAUTH_CLIENT_ID`, `YT_OAUTH_CLIENT_SECRET`, `YT_OAUTH_REFRESH_TOKEN`); then add `wd-yt stats`.

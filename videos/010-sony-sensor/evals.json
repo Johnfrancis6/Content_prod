@@ -1,0 +1,16 @@
+{
+ "video": "010-sony-sensor",
+ "results": [
+  {
+   "id": "E10",
+   "stage": "10",
+   "value": 4,
+   "threshold": "recorded",
+   "pass": null,
+   "method": "franco",
+   "date": "2026-12-28",
+   "version": "V4, corrected film (D-148, D-149), light copy 06_tests/010_v4_corrections_720p.mp4",
+   "note": "« sony : 4/5, Nvidia : 3.5/5 », given in the redesign session about 18:57 UTC, after the corrected film was sent at 18:41; Franco did not name the version. No sentence, minutes, title or thumbnail pick, and no go-ahead to publish: no verdict written in validations.json."
+  }
+ ]
+}
