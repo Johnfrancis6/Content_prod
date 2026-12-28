@@ -1,0 +1,1 @@
+Our own characters drawn alone, as models to join to the thumbnail prompts (D-153). `npx remotion still src/thumbs/ref.tsx ref-musk OUT.png` from `system/remotion/`; ids: ref-musk, ref-huang, ref-iwata, ref-sony.
