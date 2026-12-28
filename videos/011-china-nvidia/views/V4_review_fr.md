@@ -45,7 +45,7 @@ Mises à jour après la première livraison : NVIDIA et HUAWEI sont maintenant �
 
 ## Contrôles
 - Une image toutes les 2 s regardée sur tout le film ; aucune image noire ni figée ; 223 plans, 19,5 par minute, aucun défaut au contrôle automatique.
-- -14,2 LUFS, crête -1,5 dBTP après encodage ; `4_tension` absente ; contrôle avant publication : 11 points sur 11.
+- -14,2 LUFS, crête -1,5 dBTP après encodage ; `4_tension` absente ; contrôle avant publication : 10 points sur 11, le 11e est un avertissement sur la licence du son de clavier, que tu as choisi de garder (D-149).
 - Voix vérifiées par transcription automatique : **personne n'a encore écouté le film en entier**.
 - Comparaison avec la 009 par un relecteur neuf : mieux sur les plans longs ou vides, mieux aussi sur la lumière, mais inégal.
 
